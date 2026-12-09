@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 import "./globals.css";
-import { GlobalCopyGuard } from "@/app/global-copy-guard";
+import { GlobalIntegrityGuard } from "@/components/layout/GlobalIntegrityGuard";
 
 export const metadata: Metadata = {
-  title: "PL Tutor",
+  title: "PL Academy",
   description: "A learning platform connecting students and tutors.",
 };
 
@@ -15,7 +15,7 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body>
-        <GlobalCopyGuard />
+        <GlobalIntegrityGuard />
         {children}
       </body>
     </html>

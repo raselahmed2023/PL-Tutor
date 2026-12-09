@@ -8,7 +8,7 @@ function isCopyAllowed(target: EventTarget | null): boolean {
   return target instanceof Element && target.closest(ALLOW_COPY_SELECTOR) !== null;
 }
 
-export function GlobalCopyGuard() {
+export function useGlobalIntegrity() {
   useEffect(() => {
     const blockClipboardEvent = (event: ClipboardEvent) => {
       if (!isCopyAllowed(event.target)) event.preventDefault();
@@ -38,5 +38,5 @@ export function GlobalCopyGuard() {
     };
   }, []);
 
-  return null;
+
 }

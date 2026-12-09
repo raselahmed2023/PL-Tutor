@@ -1,13 +1,5 @@
-import {
-  boolean,
-  index,
-  pgTable,
-  text,
-  timestamp,
-  uniqueIndex,
-  uuid,
-  varchar,
-} from "drizzle-orm/pg-core";
+import { nanoid } from "nanoid";
+import { pgTable, index, boolean, text, timestamp, integer, date } from "drizzle-orm/pg-core";
 
 const timestamps = {
   createdAt: timestamp("created_at", { withTimezone: true }).defaultNow().notNull(),
@@ -20,6 +12,14 @@ export const user = pgTable("user", {
   email: text("email").notNull().unique(),
   emailVerified: boolean("email_verified").default(false).notNull(),
   image: text("image"),
+  studentCode: text("student_code").notNull().unique().$defaultFn(() => `PLA-${new Date().getUTCFullYear()}-${nanoid(10)}`),
+  role: text("role", { enum: ["learner", "admin"] }).default("learner").notNull(),
+  timezone: text("timezone").default("UTC").notNull(),
+  gemsBalance: integer("gems_balance").default(0).notNull(),
+  currentStreak: integer("current_streak").default(0).notNull(),
+  longestStreak: integer("longest_streak").default(0).notNull(),
+  lastStreakDate: date("last_streak_date"),
+  welcomeEmailSentAt: timestamp("welcome_email_sent_at", { withTimezone: true }),
   ...timestamps,
 });
 
@@ -72,18 +72,3 @@ export const verification = pgTable(
   },
   (table) => [index("verification_identifier_idx").on(table.identifier)],
 );
-
-export const courses = pgTable(
-  "courses",
-  {
-    id: uuid("id").defaultRandom().primaryKey(),
-    code: varchar("code", { length: 32 }).notNull(),
-    title: varchar("title", { length: 160 }).notNull(),
-    description: text("description").notNull(),
-    isPublished: boolean("is_published").default(false).notNull(),
-    ...timestamps,
-  },
-  (table) => [uniqueIndex("courses_code_unique").on(table.code)],
-);
-
-export const schema = { user, session, account, verification, courses };
