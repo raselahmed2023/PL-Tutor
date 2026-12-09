@@ -1,0 +1,48 @@
+import { nanoid } from "nanoid";
+import { integer, jsonb, pgTable, text, timestamp } from "drizzle-orm/pg-core";
+import { courses, moduleItems } from "./courses";
+import { user } from "./auth";
+
+export const quizzes = pgTable("quizzes", {
+  id: text("id").primaryKey().$defaultFn(nanoid),
+  moduleItemId: text("module_item_id").references(() => moduleItems.id, { onDelete: "cascade" }).unique().notNull(),
+  questionBank: jsonb("question_bank").notNull(),
+  passThreshold: integer("pass_threshold").notNull().default(90),
+});
+
+export const quizAttempts = pgTable("quiz_attempts", {
+  id: text("id").primaryKey().$defaultFn(nanoid),
+  userId: text("user_id").references(() => user.id, { onDelete: "cascade" }).notNull(),
+  quizId: text("quiz_id").references(() => quizzes.id, { onDelete: "cascade" }).notNull(),
+  questionsSnapshot: jsonb("questions_snapshot").notNull(),
+  answers: jsonb("answers"),
+  scorePercent: integer("score_percent"),
+  status: text("status").notNull(),
+  cooldownUntil: timestamp("cooldown_until", { withTimezone: true }),
+  startedAt: timestamp("started_at", { withTimezone: true }).notNull().defaultNow(),
+  submittedAt: timestamp("submitted_at", { withTimezone: true }),
+});
+
+export const assignments = pgTable("assignments", {
+  id: text("id").primaryKey().$defaultFn(nanoid),
+  moduleItemId: text("module_item_id").references(() => moduleItems.id, { onDelete: "cascade" }).unique().notNull(),
+  courseId: text("course_id").references(() => courses.id, { onDelete: "cascade" }).notNull(),
+  type: text("type").notNull(),
+  prompt: text("prompt").notNull(),
+  rubric: jsonb("rubric").notNull().default([]),
+});
+
+export const assignmentSubmissions = pgTable("assignment_submissions", {
+  id: text("id").primaryKey().$defaultFn(nanoid),
+  assignmentId: text("assignment_id").references(() => assignments.id, { onDelete: "cascade" }).notNull(),
+  userId: text("user_id").references(() => user.id, { onDelete: "cascade" }).notNull(),
+  submissionUrl: text("submission_url"),
+  demoUrl: text("demo_url"),
+  submissionContent: text("submission_content"),
+  scoreOutOf_100: integer("score_out_of_100"),
+  aiFeedback: jsonb("ai_feedback"),
+  adminStatus: text("admin_status").notNull().default("pending"),
+  reviewedByAdminId: text("reviewed_by_admin_id").references(() => user.id),
+  createdAt: timestamp("created_at", { withTimezone: true }).notNull().defaultNow(),
+});
+

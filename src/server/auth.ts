@@ -8,6 +8,8 @@ export const auth = betterAuth({
     provider: "pg",
     schema: { user, session, account, verification },
   }),
+  session: { cookieCache: { enabled: true, strategy: "jwt", maxAge: 300 } },
+  user: { additionalFields: { role: { type: "string", input: false, defaultValue: "learner" } } },
   baseURL: process.env.BETTER_AUTH_URL,
   secret: process.env.BETTER_AUTH_SECRET,
   socialProviders: {
