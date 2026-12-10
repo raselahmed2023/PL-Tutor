@@ -1,5 +1,9 @@
 import { nanoid } from "nanoid";
-import { pgTable, index, boolean, text, timestamp, integer, date } from "drizzle-orm/pg-core";
+import { sql } from "drizzle-orm";
+import { pgTable, pgSequence, index, uniqueIndex, boolean, text, timestamp, integer, date } from "drizzle-orm/pg-core";
+import { roles } from "./domains";
+
+export const studentCodeSequence = pgSequence("student_code_seq");
 
 const timestamps = {
   createdAt: timestamp("created_at", { withTimezone: true }).defaultNow().notNull(),
@@ -7,13 +11,16 @@ const timestamps = {
 };
 
 export const user = pgTable("user", {
-  id: text("id").primaryKey(),
+  id: text("id").primaryKey().$defaultFn(nanoid),
   name: text("name").notNull(),
   email: text("email").notNull().unique(),
   emailVerified: boolean("email_verified").default(false).notNull(),
   image: text("image"),
-  studentCode: text("student_code").notNull().unique().$defaultFn(() => `PLA-${new Date().getUTCFullYear()}-${nanoid(10)}`),
-  role: text("role", { enum: ["learner", "admin"] }).default("learner").notNull(),
+  studentCode: text("student_code").notNull().unique().default(sql`
+    'PLA-' || to_char(current_timestamp AT TIME ZONE 'UTC', 'YYYY') || '-' ||
+    replace(format('%4s', nextval('student_code_seq')), ' ', '0')
+  `),
+  role: text("role", roles).default("learner").notNull(),
   timezone: text("timezone").default("UTC").notNull(),
   gemsBalance: integer("gems_balance").default(0).notNull(),
   currentStreak: integer("current_streak").default(0).notNull(),
@@ -21,12 +28,12 @@ export const user = pgTable("user", {
   lastStreakDate: date("last_streak_date"),
   welcomeEmailSentAt: timestamp("welcome_email_sent_at", { withTimezone: true }),
   ...timestamps,
-});
+}, (t) => [roles.check(t.role)]);
 
 export const session = pgTable(
   "session",
   {
-    id: text("id").primaryKey(),
+    id: text("id").primaryKey().$defaultFn(nanoid),
     expiresAt: timestamp("expires_at", { withTimezone: true }).notNull(),
     token: text("token").notNull().unique(),
     createdAt: timestamp("created_at", { withTimezone: true }).defaultNow().notNull(),
@@ -43,7 +50,7 @@ export const session = pgTable(
 export const account = pgTable(
   "account",
   {
-    id: text("id").primaryKey(),
+    id: text("id").primaryKey().$defaultFn(nanoid),
     accountId: text("account_id").notNull(),
     providerId: text("provider_id").notNull(),
     userId: text("user_id")
@@ -58,13 +65,16 @@ export const account = pgTable(
     password: text("password"),
     ...timestamps,
   },
-  (table) => [index("account_user_id_idx").on(table.userId)],
+  (table) => [
+    index("account_user_id_idx").on(table.userId),
+    uniqueIndex("account_provider_account_key").on(table.providerId, table.accountId),
+  ],
 );
 
 export const verification = pgTable(
   "verification",
   {
-    id: text("id").primaryKey(),
+    id: text("id").primaryKey().$defaultFn(nanoid),
     identifier: text("identifier").notNull(),
     value: text("value").notNull(),
     expiresAt: timestamp("expires_at", { withTimezone: true }).notNull(),

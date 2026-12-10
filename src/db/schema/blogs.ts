@@ -1,6 +1,7 @@
 import { nanoid } from "nanoid";
 import { jsonb, pgTable, text, timestamp } from "drizzle-orm/pg-core";
 import { user } from "./auth";
+import { blogCategories } from "./domains";
 
 export const blogPosts = pgTable("blog_posts", {
   id: text("id").primaryKey().$defaultFn(nanoid),
@@ -9,11 +10,11 @@ export const blogPosts = pgTable("blog_posts", {
   title: text("title").notNull(),
   excerpt: text("excerpt").notNull(),
   contentMd: text("content_md").notNull(),
-  category: text("category").notNull(),
-  tags: jsonb("tags").notNull().default([]),
+  category: text("category", blogCategories).notNull(),
+  tags: jsonb("tags").$type<string[]>().notNull().default([]),
   createdAt: timestamp("created_at", { withTimezone: true }).notNull().defaultNow(),
   updatedAt: timestamp("updated_at", { withTimezone: true }).notNull().defaultNow(),
-});
+}, (t) => [blogCategories.check(t.category)]);
 
 export const blogComments = pgTable("blog_comments", {
   id: text("id").primaryKey().$defaultFn(nanoid),

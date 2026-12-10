@@ -1,14 +1,16 @@
 import { nanoid } from "nanoid";
-import { integer, jsonb, pgTable, text, timestamp } from "drizzle-orm/pg-core";
+import { sql } from "drizzle-orm";
+import { check, integer, jsonb, pgTable, text, timestamp } from "drizzle-orm/pg-core";
 import { courses, moduleItems } from "./courses";
 import { user } from "./auth";
+import { assignmentTypes, quizStatuses, reviewStatuses } from "./domains";
 
 export const quizzes = pgTable("quizzes", {
   id: text("id").primaryKey().$defaultFn(nanoid),
   moduleItemId: text("module_item_id").references(() => moduleItems.id, { onDelete: "cascade" }).unique().notNull(),
   questionBank: jsonb("question_bank").notNull(),
   passThreshold: integer("pass_threshold").notNull().default(90),
-});
+}, (t) => [check("quizzes_pass_threshold_check", sql`${t.passThreshold} between 90 and 100`)]);
 
 export const quizAttempts = pgTable("quiz_attempts", {
   id: text("id").primaryKey().$defaultFn(nanoid),
@@ -17,20 +19,20 @@ export const quizAttempts = pgTable("quiz_attempts", {
   questionsSnapshot: jsonb("questions_snapshot").notNull(),
   answers: jsonb("answers"),
   scorePercent: integer("score_percent"),
-  status: text("status").notNull(),
+  status: text("status", quizStatuses).notNull(),
   cooldownUntil: timestamp("cooldown_until", { withTimezone: true }),
   startedAt: timestamp("started_at", { withTimezone: true }).notNull().defaultNow(),
   submittedAt: timestamp("submitted_at", { withTimezone: true }),
-});
+}, (t) => [quizStatuses.check(t.status)]);
 
 export const assignments = pgTable("assignments", {
   id: text("id").primaryKey().$defaultFn(nanoid),
   moduleItemId: text("module_item_id").references(() => moduleItems.id, { onDelete: "cascade" }).unique().notNull(),
   courseId: text("course_id").references(() => courses.id, { onDelete: "cascade" }).notNull(),
-  type: text("type").notNull(),
+  type: text("type", assignmentTypes).notNull(),
   prompt: text("prompt").notNull(),
   rubric: jsonb("rubric").notNull().default([]),
-});
+}, (t) => [assignmentTypes.check(t.type)]);
 
 export const assignmentSubmissions = pgTable("assignment_submissions", {
   id: text("id").primaryKey().$defaultFn(nanoid),
@@ -41,8 +43,8 @@ export const assignmentSubmissions = pgTable("assignment_submissions", {
   submissionContent: text("submission_content"),
   scoreOutOf_100: integer("score_out_of_100"),
   aiFeedback: jsonb("ai_feedback"),
-  adminStatus: text("admin_status").notNull().default("pending"),
+  adminStatus: text("admin_status", reviewStatuses).notNull().default("pending"),
   reviewedByAdminId: text("reviewed_by_admin_id").references(() => user.id),
   createdAt: timestamp("created_at", { withTimezone: true }).notNull().defaultNow(),
-});
+}, (t) => [reviewStatuses.check(t.adminStatus)]);
 

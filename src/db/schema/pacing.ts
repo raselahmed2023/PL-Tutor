@@ -1,18 +1,22 @@
 import { nanoid } from "nanoid";
 import { sql } from "drizzle-orm";
-import { boolean, integer, jsonb, pgTable, text, timestamp, uniqueIndex } from "drizzle-orm/pg-core";
+import { boolean, check, integer, jsonb, pgTable, text, timestamp, uniqueIndex } from "drizzle-orm/pg-core";
 import { user } from "./auth";
 import { courses, moduleItems, modules } from "./courses";
+import { selectedTracks } from "./domains";
 
 export const enrollments = pgTable("enrollments", {
   id: text("id").primaryKey().$defaultFn(nanoid),
   userId: text("user_id").references(() => user.id, { onDelete: "cascade" }).notNull(),
   courseId: text("course_id").references(() => courses.id, { onDelete: "cascade" }).notNull(),
-  selectedTrack: text("selected_track"),
+  selectedTrack: text("selected_track", selectedTracks),
   startedAt: timestamp("started_at", { withTimezone: true }).notNull().defaultNow(),
   completedAt: timestamp("completed_at", { withTimezone: true }),
   softCancelledAt: timestamp("soft_cancelled_at", { withTimezone: true }),
-}, (t) => [uniqueIndex("enrollments_key").on(t.userId, t.courseId).where(sql`${t.softCancelledAt} is null`)]);
+}, (t) => [
+  uniqueIndex("enrollments_key").on(t.userId, t.courseId).where(sql`${t.softCancelledAt} is null`),
+  selectedTracks.check(t.selectedTrack),
+]);
 
 export const moduleProgress = pgTable("module_progress", {
   id: text("id").primaryKey().$defaultFn(nanoid),
@@ -32,7 +36,10 @@ export const itemProgress = pgTable("item_progress", {
   earlyUnlockHours: integer("early_unlock_hours").notNull().default(0),
   pluginState: jsonb("plugin_state"),
   updatedAt: timestamp("updated_at", { withTimezone: true }).notNull().defaultNow(),
-}, (t) => [uniqueIndex("item_progress_key").on(t.enrollmentId, t.moduleItemId)]);
+}, (t) => [
+  uniqueIndex("item_progress_key").on(t.enrollmentId, t.moduleItemId),
+  check("item_progress_early_unlock_hours_check", sql`${t.earlyUnlockHours} in (0, 2, 3)`),
+]);
 
 export const lessonNotes = pgTable("lesson_notes", {
   id: text("id").primaryKey().$defaultFn(nanoid),

@@ -8,12 +8,15 @@ export async function PATCH(request: Request) {
   const session = await getSession();
   if (!session) return apiError(401, "UNAUTHORIZED", "Sign in to continue.");
   const body = await request.json().catch(() => null);
+  const timezone = body?.timezone;
+  if (typeof timezone !== "string" || !/^[A-Za-z]/.test(timezone)) {
+    return apiError(400, "INVALID_TIMEZONE", "Supply an IANA timezone.");
+  }
   try {
-    if (typeof body?.timezone !== "string" || !body.timezone) throw new RangeError();
-    new Intl.DateTimeFormat("en", { timeZone: body.timezone });
+    new Intl.DateTimeFormat("en", { timeZone: timezone });
   } catch {
     return apiError(400, "INVALID_TIMEZONE", "Supply an IANA timezone.");
   }
-  await db.update(user).set({ timezone: body.timezone }).where(eq(user.id, session.user.id));
+  await db.update(user).set({ timezone }).where(eq(user.id, session.user.id));
   return new Response(null, { status: 204 });
 }

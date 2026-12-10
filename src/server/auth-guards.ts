@@ -1,11 +1,13 @@
 import { headers } from "next/headers";
 import { redirect } from "next/navigation";
-import { auth } from "./auth";
+import { getAuth } from "./auth";
 
-export function getSession() {
-  return headers().then((requestHeaders) => auth.api.getSession({
-    headers: requestHeaders, query: { disableCookieCache: true },
-  }));
+export async function getSession() {
+  const requestHeaders = await headers();
+  return getAuth().api.getSession({
+    headers: requestHeaders,
+    query: { disableCookieCache: true },
+  });
 }
 
 export async function requirePageAccess(adminOnly = false) {

@@ -22,3 +22,28 @@ body {
   background: var(--background);
   color: var(--foreground);
 }
+
+html[data-integrity-blurred] body::after,
+html[data-integrity-capture] body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 2147483647;
+  pointer-events: none;
+  background: rgb(9 9 11 / 40%);
+  backdrop-filter: blur(18px);
+}
+
+.integrity-watermark {
+  position: fixed;
+  right: 1rem;
+  bottom: 1rem;
+  z-index: 100;
+  max-width: calc(100vw - 2rem);
+  overflow-wrap: anywhere;
+  color: #a1a1aa;
+  opacity: 0.48;
+  font-size: 0.75rem;
+  pointer-events: none;
+  user-select: none;
+}
