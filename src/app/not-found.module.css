@@ -1,0 +1,15 @@
+.page { min-height: 90svh; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; padding: 1.5rem; background: #09090b; color: #eeeee4; }
+.beaker { width: min(16rem, 74vw); height: auto; }
+.page p { font: 600 .95rem monospace; color: #9bc6a8; letter-spacing: .18em; }
+.page h1 { font: 400 clamp(2.8rem, 7vw, 5rem)/1.15 "Instrument Serif", Georgia, serif; margin: .4rem 0 1.6rem; }
+.page a { padding: .78rem 1.15rem; background: #a8dfbc; color: #102d20; border-radius: 5px; font-weight: 600; font-size: .9rem; }
+.page a span { margin-left: .5rem; }
+@media (prefers-reduced-motion: no-preference) {
+  .wave { animation: wave 4s ease-in-out infinite alternate; }
+  .ripple { animation: wave 3s ease-in-out infinite alternate-reverse; }
+  .steam, .symbols, .bubbles { animation: rise 3.4s ease-out infinite; }
+  .symbols { animation-delay: -1.5s; }
+  .bubbles { animation-duration: 2.3s; }
+}
+@keyframes wave { to { transform: translateX(-23px); } }
+@keyframes rise { 0% { opacity: 0; } 35% { opacity: .9; } 100% { opacity: 0; transform: translateY(-15px); } }

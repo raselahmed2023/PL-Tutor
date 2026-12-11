@@ -1,0 +1,70 @@
+.paper {
+  --ink: #202922;
+  --muted: #566158;
+  --forest: #14532d;
+  --line: #d6d9cf;
+  background: #faf9f6;
+  color: var(--ink);
+  color-scheme: light;
+  min-height: 85vh;
+  padding: clamp(24px, 6vw, 80px) 5vw;
+  font-family: "DM Sans Variable", Arial, sans-serif;
+}
+.paper h1, .paper h2, .paper h3, .name, .course, .wordmark {
+  font-family: "Instrument Serif", Georgia, "Times New Roman", serif;
+  font-weight: 400;
+}
+.lookup { max-width: 43rem; margin: clamp(24px, 8vh, 100px) auto; }
+.emblem { width: 48px; height: 55px; color: var(--forest); }
+.wordmark { font-size: 1.45rem; line-height: 1.25; margin-top: .5rem; }
+.wordmark span { display: block; font: 600 .62rem/2 Arial, sans-serif; letter-spacing: .19em; text-transform: uppercase; }
+.lookup h1 { font-size: clamp(2.8rem, 6vw, 4.5rem); line-height: 1.04; letter-spacing: -.045em; margin: 2.4rem 0 1rem; }
+.lookup > p:not(.wordmark) { max-width: 36rem; color: var(--muted); line-height: 1.65; }
+.form { margin-top: 2.25rem; }
+.form label { display: block; margin-bottom: .5rem; font-size: .92rem; font-weight: 600; }
+.form > div { display: flex; gap: .65rem; }
+.form input, .form button { padding: .85rem 1rem; border-radius: 3px; font: inherit; }
+.form input { flex: 1; min-width: 0; background: #fff; border: 1px solid #919c90; color: var(--ink); }
+.form button { padding-inline: 1.6rem; color: white; background: var(--forest); font-weight: 600; cursor: pointer; }
+.form p { color: #923821; font-size: .9rem; margin-top: .6rem; }
+.record { max-width: 65rem; margin: auto; }
+.paper a { color: var(--forest); text-decoration: underline; text-underline-offset: 3px; }
+.paper a:hover { text-decoration-thickness: 2px; }
+.paper :is(input, button, a):focus-visible { outline: 2px solid var(--forest); outline-offset: 3px; }
+.backLink { display: inline-block; font-size: .9rem; margin: 1rem 0 2rem; }
+.face {
+  position: relative; isolation: isolate; overflow: hidden;
+  aspect-ratio: 1.55; display: flex; flex-direction: column; align-items: center; justify-content: center;
+  padding: clamp(24px, 5vw, 64px); background: #fcfbf8; box-shadow: 0 8px 30px #2e38280c; text-align: center;
+}
+.watermark { position: absolute; inset: 0; color: var(--forest); opacity: .045; z-index: -1; pointer-events: none; }
+.issuer { display: flex; align-items: center; text-align: left; gap: .7rem; margin-bottom: 1.7rem; }
+.issuer .wordmark { margin: 0; }
+.face h1 { font-size: clamp(1.8rem, 5vw, 3.6rem); line-height: 1.1; letter-spacing: -.035em; }
+.intro { font-size: .85rem; color: var(--muted); margin-top: 1rem; }
+.name { font-size: clamp(2rem, 5.3vw, 4rem); line-height: 1.15; color: var(--forest); overflow-wrap: anywhere; }
+.course { font-size: clamp(1.4rem, 3vw, 2.1rem); line-height: 1.3; }
+.details { margin-top: .9rem; font-size: .85rem; color: var(--muted); }
+.faceFoot { width: 100%; display: flex; align-items: flex-end; justify-content: space-between; gap: 12px; margin-top: 2.5rem; }
+.signatures { display: flex; flex-wrap: wrap; gap: clamp(18px, 4vw, 48px); text-align: left; }
+.signatures i { font-family: "Segoe Script", "Snell Roundhand", Georgia, cursive; font-size: clamp(1.1rem, 2vw, 1.65rem); }
+.signatures small, .tracking span { display: block; font-size: .68rem; color: var(--muted); }
+.tracking { display: grid; justify-items: end; text-align: right; }
+.tracking b { font-family: monospace; font-size: .72rem; overflow-wrap: anywhere; }
+.results { max-width: 54rem; margin: clamp(2.5rem, 7vw, 5rem) auto 2rem; }
+.results h2 { font-size: clamp(2rem, 4vw, 2.8rem); line-height: 1.1; }
+.metrics { display: flex; gap: 1.5rem 3rem; flex-wrap: wrap; padding: 1.5rem 0; }
+.metrics dt { color: var(--muted); font-size: .83rem; }
+.metrics dd { font: 1.55rem/1.5 Georgia, serif; }
+.work, .validation { border-top: 1px solid var(--line); padding: 1.15rem 0; }
+.results h3 { font-size: 1.35rem; }
+.work p { font-size: .9rem; color: var(--muted); margin-top: .4rem; }
+.work li, .validation > div { display: flex; flex-wrap: wrap; align-items: baseline; gap: .45rem 1rem; margin-top: .65rem; }
+.validation code { display: block; margin-top: .5rem; font-size: .82rem; overflow-wrap: anywhere; }
+@media (max-width: 600px) {
+  .paper { padding-inline: 1rem; }
+  .faceFoot { margin-top: 1.8rem; }
+  .signatures { flex-direction: column; gap: .65rem; }
+  .face { padding: 1.5rem 1rem; }
+  .form > div { flex-wrap: wrap; }
+}

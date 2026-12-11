@@ -1,9 +1,11 @@
+import { getSessionCookie } from "better-auth/cookies";
 import { headers } from "next/headers";
 import { redirect } from "next/navigation";
 import { getAuth } from "./auth";
 
 export async function getSession() {
   const requestHeaders = await headers();
+  if (!getSessionCookie(requestHeaders)) return null;
   return getAuth().api.getSession({
     headers: requestHeaders,
     query: { disableCookieCache: true },

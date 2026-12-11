@@ -1,5 +1,6 @@
-import { PageShell } from "@/components/layout/PageShell";
+import { BlogFeed } from "@/components/blog/BlogFeed";
 
+export const metadata = { title: "Admin Blog | PL Academy" };
 export default function Page() {
-  return <PageShell title="Academy blog"></PageShell>;
+  return <BlogFeed category="admin_update" />;
 }
