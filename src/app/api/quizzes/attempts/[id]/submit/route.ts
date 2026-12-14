@@ -1,3 +1,92 @@
-import { pendingEndpoint } from "@/server/api-skeleton";
+import { eq } from "drizzle-orm";
+import { db, modules, moduleItems, moduleProgress, quizAttempts, quizzes } from "@/db";
+import { apiError } from "@/server/api-skeleton";
+import { getSession } from "@/server/auth-guards";
+import { findActiveEnrollment } from "@/server/enrollment-service";
+import { awardGems } from "@/server/gems-service";
+import { gradeSnapshot, readSnapshot } from "@/server/quiz-service";
 
-export const POST = pendingEndpoint("learner");
+export async function POST(request: Request, { params }: { params: Promise<{ id: string }> }) {
+  const session = await getSession();
+  if (!session) return apiError(401, "UNAUTHORIZED", "Sign in to submit this quiz.");
+  const { id } = await params;
+
+  const body = await request.json().catch(() => null);
+  const rawAnswers = body?.answers;
+  if (!rawAnswers || typeof rawAnswers !== "object" || Array.isArray(rawAnswers)) {
+    return apiError(400, "INVALID_ANSWERS", "Submit answers keyed by question id.");
+  }
+  const answers: Record<string, number> = {};
+  for (const [key, value] of Object.entries(rawAnswers as Record<string, unknown>)) {
+    if (typeof value === "number" && Number.isInteger(value)) answers[key] = value;
+  }
+
+  const [attempt] = await db.select({
+    id: quizAttempts.id,
+    userId: quizAttempts.userId,
+    quizId: quizAttempts.quizId,
+    questionsSnapshot: quizAttempts.questionsSnapshot,
+    status: quizAttempts.status,
+    passThreshold: quizzes.passThreshold,
+    courseId: modules.courseId,
+    moduleId: modules.id,
+  }).from(quizAttempts)
+    .innerJoin(quizzes, eq(quizzes.id, quizAttempts.quizId))
+    .innerJoin(moduleItems, eq(moduleItems.id, quizzes.moduleItemId))
+    .innerJoin(modules, eq(modules.id, moduleItems.moduleId))
+    .where(eq(quizAttempts.id, id)).limit(1);
+
+  if (!attempt) return apiError(404, "ATTEMPT_NOT_FOUND", "This quiz attempt could not be found.");
+  if (attempt.userId !== session.user.id) return apiError(403, "FORBIDDEN", "This attempt does not belong to you.");
+  if (attempt.status !== "in_progress") return apiError(409, "ATTEMPT_CLOSED", "This attempt is already closed.");
+
+  const snapshot = readSnapshot(attempt.questionsSnapshot);
+  if (!snapshot.length) return apiError(503, "QUIZ_UNAVAILABLE", "This quiz has no questions.");
+
+  const enrollment = await findActiveEnrollment(session.user.id, attempt.courseId);
+  if (!enrollment) return apiError(403, "NOT_ENROLLED", "Enroll in this course to submit its quiz.");
+
+  const { correct, total, score } = gradeSnapshot(snapshot, answers);
+  const passed = score >= attempt.passThreshold;
+  const now = new Date();
+  const cooldownUntil = passed ? null : new Date(now.getTime() + 10 * 60 * 1000);
+
+  try {
+    const awardedGems = await db.transaction(async (tx) => {
+      await tx.update(quizAttempts).set({
+        answers,
+        scorePercent: score,
+        status: passed ? "passed" : "failed",
+        submittedAt: now,
+        cooldownUntil,
+      }).where(eq(quizAttempts.id, attempt.id));
+
+      if (!passed) return 0;
+
+      await tx.insert(moduleProgress).values({
+        enrollmentId: enrollment.id,
+        moduleId: attempt.moduleId,
+        unlockedAt: now,
+        quizPassedAt: now,
+      }).onConflictDoUpdate({
+        target: [moduleProgress.enrollmentId, moduleProgress.moduleId],
+        set: { quizPassedAt: now },
+      });
+
+      const credited = await awardGems(tx, session.user.id, 25, "quiz_pass", attempt.quizId);
+      return credited ? 25 : 0;
+    });
+
+    return Response.json({
+      score_percent: score,
+      correct,
+      total,
+      passed,
+      pass_threshold: attempt.passThreshold,
+      cooldown_until: cooldownUntil ? cooldownUntil.toISOString() : null,
+      awarded_gems: awardedGems,
+    });
+  } catch {
+    return apiError(503, "SUBMIT_UNAVAILABLE", "Your quiz could not be submitted. Please try again.");
+  }
+}

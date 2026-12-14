@@ -1,7 +1,88 @@
-import { pendingEndpoint } from "@/server/api-skeleton";
+import { and, asc, eq } from "drizzle-orm";
+import { db, lessonNotes } from "@/db";
+import { apiError } from "@/server/api-skeleton";
+import { getSession } from "@/server/auth-guards";
+import { getItemSchedule } from "@/server/workspace";
 
-export const GET = pendingEndpoint("learner");
+export async function GET(_request: Request, { params }: { params: Promise<{ id: string }> }) {
+  const session = await getSession();
+  if (!session) return apiError(401, "UNAUTHORIZED", "Sign in to view your notes.");
+  const { id } = await params;
+  if (!(await getItemSchedule(session.user.id, id).catch(() => null))) {
+    return apiError(404, "ITEM_NOT_FOUND", "This lesson is unavailable.");
+  }
 
-export const POST = pendingEndpoint("learner");
+  const notes = await db.select({
+    id: lessonNotes.id,
+    videoTimestamp: lessonNotes.videoTimestamp,
+    content: lessonNotes.content,
+    createdAt: lessonNotes.createdAt,
+  }).from(lessonNotes).where(and(
+    eq(lessonNotes.userId, session.user.id),
+    eq(lessonNotes.moduleItemId, id),
+  )).orderBy(asc(lessonNotes.createdAt), asc(lessonNotes.id));
 
-export const DELETE = pendingEndpoint("learner");
+  return Response.json({
+    notes: notes.map((note) => ({
+      id: note.id,
+      video_timestamp: note.videoTimestamp,
+      content: note.content,
+      created_at: note.createdAt,
+    })),
+  }, { headers: { "Cache-Control": "no-store" } });
+}
+
+export async function POST(request: Request, { params }: { params: Promise<{ id: string }> }) {
+  const session = await getSession();
+  if (!session) return apiError(401, "UNAUTHORIZED", "Sign in to keep notes.");
+  const { id } = await params;
+  const body = await request.json().catch(() => null);
+
+  const content = typeof body?.content === "string" ? body.content.trim() : "";
+  const timestamp = typeof body?.video_timestamp === "string" ? body.video_timestamp.trim() : "00:00";
+  if (!content || content.length > 5000) return apiError(400, "INVALID_NOTE", "Write a note between 1 and 5000 characters.");
+  if (!timestamp || timestamp.length > 32) return apiError(400, "INVALID_TIMESTAMP", "Provide a short video timestamp.");
+
+  if (!(await getItemSchedule(session.user.id, id).catch(() => null))) {
+    return apiError(404, "ITEM_NOT_FOUND", "This lesson is unavailable.");
+  }
+
+  try {
+    const [note] = await db.insert(lessonNotes).values({
+      userId: session.user.id,
+      moduleItemId: id,
+      videoTimestamp: timestamp,
+      content,
+    }).returning({
+      id: lessonNotes.id,
+      videoTimestamp: lessonNotes.videoTimestamp,
+      content: lessonNotes.content,
+      createdAt: lessonNotes.createdAt,
+    });
+    return Response.json({
+      id: note.id,
+      video_timestamp: note.videoTimestamp,
+      content: note.content,
+      created_at: note.createdAt,
+    }, { status: 201 });
+  } catch {
+    return apiError(503, "NOTE_UNAVAILABLE", "Your note could not be saved. Please try again.");
+  }
+}
+
+export async function DELETE(request: Request, { params }: { params: Promise<{ id: string }> }) {
+  const session = await getSession();
+  if (!session) return apiError(401, "UNAUTHORIZED", "Sign in to manage your notes.");
+  const { id } = await params;
+  const body = await request.json().catch(() => null);
+  const noteId = typeof body?.note_id === "string" ? body.note_id : null;
+  if (!noteId) return apiError(400, "INVALID_NOTE", "Identify the note to delete.");
+
+  const [deleted] = await db.delete(lessonNotes).where(and(
+    eq(lessonNotes.id, noteId),
+    eq(lessonNotes.userId, session.user.id),
+    eq(lessonNotes.moduleItemId, id),
+  )).returning({ id: lessonNotes.id });
+  if (!deleted) return apiError(404, "NOTE_NOT_FOUND", "That note could not be found.");
+  return new Response(null, { status: 204 });
+}
