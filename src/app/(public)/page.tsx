@@ -44,8 +44,8 @@ export default async function HomePage({ searchParams }: PageProps<"/">) {
           <div className={styles.sectionHeading}><h2 id="highlights">Academy highlights</h2></div>
           <div className={styles.highlights} data-allow-copy="true">
             <Link href="/news"><StudyIcon name="globe" /><h3>Daily News <span>↗</span></h3><p>Read the briefing across business, art, tech, and science.</p></Link>
-            <Link href="/blog/admin"><StudyIcon name="book" /><h3>Admin Blog <span>↗</span></h3><p>Articles and updates from the academy.</p></Link>
-            <Link href="/blog/student"><StudyIcon name="quill" /><h3>Student Blog <span>↗</span></h3><p>Projects, reflections, and field notes from fellow learners.</p></Link>
+            <Link href="/blog?tab=admin"><StudyIcon name="book" /><h3>Admin Blog <span>↗</span></h3><p>Articles and updates from the academy.</p></Link>
+            <Link href="/blog?tab=student"><StudyIcon name="quill" /><h3>Student Blog <span>↗</span></h3><p>Projects, reflections, and field notes from fellow learners.</p></Link>
           </div>
         </section>
       </div>

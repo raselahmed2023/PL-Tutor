@@ -31,7 +31,7 @@
   color: var(--chrome-text); display: inline-flex; align-items: center; gap: .45rem;
   white-space: nowrap; text-decoration: none;
 }
-.academy-brand svg { width: 34px; height: 40px; color: var(--chrome-accent); }
+.academy-brand svg { width: 30px; height: 30px; color: var(--chrome-accent); flex: none; }
 .academy-brand span { font-family: "Instrument Serif", Georgia, serif; font-size: 1.85rem; }
 .public-nav { display: flex; align-items: center; gap: clamp(.8rem, 2vw, 1.8rem); margin-left: auto; }
 .public-nav a, .nav-account, .nav-toggle { font-size: .85rem; white-space: nowrap; }
@@ -57,11 +57,3 @@
   .footer-columns { grid-template-columns: 1fr 1fr; }
 }
 @media (max-width: 480px) { .footer-columns { gap: 1.6rem 1rem; } }
-@media (prefers-reduced-motion: no-preference) {
-  [data-animated] .emblem-rays { animation: nav-rays 4s ease-in-out infinite; }
-  [data-animated] .emblem-liquid { animation: nav-liquid 3s ease-in-out infinite alternate; transform-origin: 50% 84%; }
-  [data-animated] .emblem-bubble { animation: nav-bubble 3s ease-in-out infinite; }
-}
-@keyframes nav-rays { 50% { opacity: .4; } }
-@keyframes nav-liquid { to { transform: rotate(5deg); } }
-@keyframes nav-bubble { 0% { opacity: 0; } 40% { opacity: 1; } 100% { transform: translateY(-10px); opacity: 0; } }

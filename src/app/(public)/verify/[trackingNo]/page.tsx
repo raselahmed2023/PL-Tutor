@@ -19,7 +19,7 @@ async function verificationUrl(trackingNumber: string) {
 const categories = [
   ["optional_assignment", "Assignment submissions"],
   ["module_project", "Foundation and module projects"],
-  ["final_capstone", "Final capstone or thesis"],
+  ["final_capstone", "Final capstone / Capstone Proof of Work"],
 ] as const;
 
 export default async function Page({ params }: { params: Promise<{ trackingNo: string }> }) {
@@ -44,7 +44,7 @@ export default async function Page({ params }: { params: Promise<{ trackingNo: s
         <div><dt>Quiz average</dt><dd>{certificate.quizAvgPercent}%</dd></div>
         <div><dt>On-time completion</dt><dd>{certificate.onTimeRatePercent}%</dd></div>
         {certificate.selectedTrack && <div><dt>Specialization</dt><dd>{certificate.selectedTrack === "thesis" ? "Academic / Thesis" : "Industry"}</dd></div>}
-        {certificate.handsOnBadge && <div><dt>Earned badge</dt><dd>Hands-On Experience</dd></div>}
+        {certificate.handsOnBadge && <div><dt>Hands-On Experience Badge</dt><dd>Awarded</dd></div>}
       </dl>
       {categories.map(([type, label]) => {
         const work = certificate.coursework.filter((entry) => entry.type === type);
@@ -60,7 +60,7 @@ export default async function Page({ params }: { params: Promise<{ trackingNo: s
               {entry.submissionUrl && <a href={entry.submissionUrl} target="_blank" rel="noopener noreferrer">Submission</a>}
               {entry.demoUrl && <a href={entry.demoUrl} target="_blank" rel="noopener noreferrer">Live demo</a>}
             </li>)}
-            {links.map((url, index) => <li key={url}><a href={url} target="_blank" rel="noopener noreferrer">Capstone evidence {index + 1}</a></li>)}
+            {links.map((url, index) => <li key={url}><a href={url} target="_blank" rel="noopener noreferrer">Capstone Proof of Work {index + 1}</a></li>)}
           </ul>
         </section>;
       })}

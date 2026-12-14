@@ -1,5 +1,19 @@
 import "./load-env";
-import { assignments, classVideos, courses, db, missions, moduleItems, modules, quizzes } from "./index";
+import { createHash } from "node:crypto";
+import { eq, or } from "drizzle-orm";
+import {
+  assignments,
+  badges,
+  certificates,
+  classVideos,
+  courses,
+  db,
+  missions,
+  moduleItems,
+  modules,
+  quizzes,
+  user,
+} from "./index";
 
 type ItemType =
   | "class"
@@ -80,6 +94,15 @@ interface SeedCourse {
 }
 
 type Tx = Parameters<Parameters<typeof db.transaction>[0]>[0];
+
+const DEMO_STUDENT_CODE = "PLA-2026-0412";
+const DEMO_LEARNER_NAME = "Demo Learner";
+const DEMO_LEARNER_EMAIL = "demo.learner@pl-academy.example";
+const DEMO_TRACKING_NUMBER = "PLA-2026-DEMO-00101";
+const DEMO_CAPSTONE_PROOF_URLS = [
+  "https://github.com/pl-academy/pl-demo-101-capstone",
+  "https://pl-academy-demo.github.io/pl-demo-101-capstone/",
+];
 
 const video = {
   sqlRelating: { title: "CS50 SQL — Relating", youtubeVideoId: "_2t18Hy9Z0Y", durationSeconds: 6100 },
@@ -1084,6 +1107,158 @@ async function seedDemo(tx: Tx) {
       rubric: [{ criterion: "Reproducible setup", points: 30 }, { criterion: "Correct circulation totals", points: 50 }, { criterion: "Documented edge cases", points: 20 }],
     },
   ]).onConflictDoNothing({ target: assignments.moduleItemId });
+
+  return demo.id;
+}
+
+async function seedDemoLearnerAndCertificate(tx: Tx, courseId: string) {
+  const [existingUser] = await tx.select({ id: user.id }).from(user)
+    .where(or(
+      eq(user.studentCode, DEMO_STUDENT_CODE),
+      eq(user.email, DEMO_LEARNER_EMAIL),
+    ))
+    .limit(1);
+
+  const [demoUser] = existingUser
+    ? await tx.update(user).set({
+        studentCode: DEMO_STUDENT_CODE,
+        name: DEMO_LEARNER_NAME,
+        email: DEMO_LEARNER_EMAIL,
+        emailVerified: true,
+        role: "learner",
+        updatedAt: new Date(),
+      }).where(eq(user.id, existingUser.id)).returning({ id: user.id })
+    : await tx.insert(user).values({
+        studentCode: DEMO_STUDENT_CODE,
+        name: DEMO_LEARNER_NAME,
+        email: DEMO_LEARNER_EMAIL,
+        emailVerified: true,
+        role: "learner",
+      }).returning({ id: user.id });
+  if (!demoUser) throw new Error("Could not seed the demo learner.");
+
+  const [demoCourse] = await tx.select({
+    id: courses.id,
+    code: courses.code,
+    title: courses.title,
+    summary: courses.summary,
+    totalHours: courses.totalHours,
+  }).from(courses).where(eq(courses.id, courseId)).limit(1);
+  if (!demoCourse) throw new Error("Could not find the demo course for certificate seeding.");
+
+  const startDate = "2026-12-01";
+  const finishedDate = "2026-12-10";
+  const issuedAt = new Date("2026-12-10T12:00:00.000Z");
+  const awardedAt = new Date("2026-12-10T12:05:00.000Z");
+  const quizAvgPercent = 95;
+  const onTimeRatePercent = 100;
+  const sha256Hash = createHash("sha256").update(JSON.stringify({
+    tracking_number: DEMO_TRACKING_NUMBER,
+    user_id: demoUser.id,
+    course_id: demoCourse.id,
+    course_code: demoCourse.code,
+    start_date: startDate,
+    finished_date: finishedDate,
+    quiz_avg_percent: quizAvgPercent,
+    on_time_rate_percent: onTimeRatePercent,
+  })).digest("hex");
+
+  const baseUrl = (process.env.NEXT_PUBLIC_APP_URL
+    || process.env.BETTER_AUTH_URL
+    || "http://localhost:3000").replace(/\/$/, "");
+  const verifyUrl = `${baseUrl}/verify/${encodeURIComponent(DEMO_TRACKING_NUMBER)}`;
+  const openBadgeJson = {
+    "@context": [
+      "https://www.w3.org/ns/credentials/v2",
+      "https://purl.imsglobal.org/spec/ob/v3p0/context-3.0.3.json",
+    ],
+    id: `${baseUrl}/api/verify/${encodeURIComponent(DEMO_TRACKING_NUMBER)}/badge.json`,
+    type: ["VerifiableCredential", "OpenBadgeCredential"],
+    name: demoCourse.title,
+    description: demoCourse.summary,
+    validFrom: issuedAt.toISOString(),
+    issuer: {
+      id: `${baseUrl}/`,
+      type: ["Profile"],
+      name: "PL Academy",
+      url: baseUrl,
+    },
+    credentialSubject: {
+      id: verifyUrl,
+      type: ["AchievementSubject"],
+      name: DEMO_LEARNER_NAME,
+      identifier: [{
+        type: "IdentityObject",
+        identityHash: sha256Hash,
+        identityType: "sha256Hash",
+        hashed: true,
+      }],
+      achievement: {
+        id: `${verifyUrl}#achievement`,
+        type: ["Achievement"],
+        name: demoCourse.title,
+        description: demoCourse.summary,
+        criteria: {
+          narrative: "Completed all required modules, passed every module quiz at 90% or above, and completed the final capstone project.",
+        },
+        creator: {
+          id: `${baseUrl}/`,
+          type: ["Profile"],
+          name: "PL Academy",
+        },
+      },
+    },
+  };
+
+  const certificateValues = {
+    trackingNumber: DEMO_TRACKING_NUMBER,
+    userId: demoUser.id,
+    courseId: demoCourse.id,
+    courseCode: demoCourse.code,
+    selectedTrack: null,
+    totalHours: demoCourse.totalHours,
+    startDate,
+    finishedDate,
+    quizAvgPercent,
+    onTimeRatePercent,
+    sha256Hash,
+    openBadgeJson,
+    capstoneProofUrls: DEMO_CAPSTONE_PROOF_URLS,
+    issuedAt,
+  };
+  await tx.insert(certificates).values(certificateValues).onConflictDoUpdate({
+    target: certificates.trackingNumber,
+    set: {
+      userId: certificateValues.userId,
+      courseId: certificateValues.courseId,
+      courseCode: certificateValues.courseCode,
+      selectedTrack: certificateValues.selectedTrack,
+      totalHours: certificateValues.totalHours,
+      startDate: certificateValues.startDate,
+      finishedDate: certificateValues.finishedDate,
+      quizAvgPercent: certificateValues.quizAvgPercent,
+      onTimeRatePercent: certificateValues.onTimeRatePercent,
+      sha256Hash: certificateValues.sha256Hash,
+      openBadgeJson: certificateValues.openBadgeJson,
+      capstoneProofUrls: certificateValues.capstoneProofUrls,
+      issuedAt: certificateValues.issuedAt,
+    },
+  });
+
+  const [admin] = await tx.select({ id: user.id }).from(user)
+    .where(eq(user.role, "admin"))
+    .limit(1);
+  const awardedByAdminId = admin?.id ?? demoUser.id;
+  await tx.insert(badges).values({
+    userId: demoUser.id,
+    courseId: demoCourse.id,
+    badgeType: "hands_on_experience",
+    awardedByAdminId,
+    awardedAt,
+  }).onConflictDoUpdate({
+    target: [badges.userId, badges.courseId, badges.badgeType],
+    set: { awardedByAdminId, awardedAt },
+  });
 }
 
 async function seedProductionCourse(tx: Tx, course: SeedCourse) {
@@ -1232,12 +1407,16 @@ async function seedProductionCourse(tx: Tx, course: SeedCourse) {
 
 async function seed() {
   await db.transaction(async (tx) => {
-    await seedDemo(tx);
+    const demoCourseId = await seedDemo(tx);
+    await seedDemoLearnerAndCertificate(tx, demoCourseId);
     for (const course of productionCourses) {
       await seedProductionCourse(tx, course);
     }
   });
-  console.log(`Seeded PL-DEMO-101 and ${productionCourses.length} production courses (${productionCourses.map((course) => course.code).join(", ")}).`);
+  console.log(
+    `Seeded PL-DEMO-101, demo learner ${DEMO_STUDENT_CODE}, certificate ${DEMO_TRACKING_NUMBER}, ` +
+    `and ${productionCourses.length} production courses (${productionCourses.map((course) => course.code).join(", ")}).`,
+  );
 }
 
 seed().catch((error: unknown) => {

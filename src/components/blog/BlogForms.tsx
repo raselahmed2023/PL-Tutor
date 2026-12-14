@@ -98,7 +98,7 @@ export function ArticleActions({ slug, category, canDelete }: { slug: string; ca
   function remove() {
     if (!window.confirm("Permanently delete this article and all its comments?")) return;
     void submit(`/api/blogs/${encodeURIComponent(slug)}`, { method: "DELETE" }, () => {
-      router.replace(blogFeeds[category].path);
+      router.replace(blogFeeds[category].tabPath);
       router.refresh();
     });
   }

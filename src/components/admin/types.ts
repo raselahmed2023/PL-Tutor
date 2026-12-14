@@ -109,3 +109,60 @@ export interface ReviewResponse {
   certificate_tracking_no: string | null;
   certificate_created: boolean;
 }
+
+export type AdminStudentStatus = "active" | "running" | "fall" | "backToCourse" | "completed";
+
+export interface AdminStudentCourseRow {
+  student_code: string;
+  name: string;
+  email: string;
+  status: AdminStudentStatus;
+  lastActiveAt: string | null;
+  progressPercent: number;
+  selectedTrack: string | null;
+  user_id: string;
+  course_id: string;
+  isActive: boolean;
+  isRunning: boolean;
+  isFall: boolean;
+  isBackToCourse: boolean;
+  isCompleted: boolean;
+}
+
+export interface AdminCourseStudentBreakdown {
+  courseId: string;
+  id: string;
+  code: string;
+  slug: string;
+  title: string;
+  category: string;
+  isPublished: boolean;
+  totalEnrolled: number;
+  running: number;
+  active: number;
+  fall: number;
+  backToCourse: number;
+  completed: number;
+  averageCompletionPercent: number;
+  students: AdminStudentCourseRow[];
+}
+
+export interface AdminStudentMetrics {
+  active: number;
+  running: number;
+  fall: number;
+  backToCourse: number;
+  totalLearners: number;
+  totalEnrollments: number;
+}
+
+export interface AdminStudentAnalytics {
+  metrics: AdminStudentMetrics;
+  active: number;
+  running: number;
+  fall: number;
+  backToCourse: number;
+  totalLearners: number;
+  totalEnrollments: number;
+  courses: AdminCourseStudentBreakdown[];
+}

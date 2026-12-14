@@ -1,6 +1,5 @@
-import { BlogFeed } from "@/components/blog/BlogFeed";
+import { redirect } from "next/navigation";
 
-export const metadata = { title: "Student Blog | PL Academy" };
 export default function Page() {
-  return <BlogFeed category="student_blog" />;
+  redirect("/blog?tab=student");
 }

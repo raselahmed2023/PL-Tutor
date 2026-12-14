@@ -524,3 +524,354 @@
     width: 100%;
   }
 }
+
+.kpiGrid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.kpiCard {
+  position: relative;
+  overflow: hidden;
+  padding: 18px 20px;
+  border: 1px solid #27272a;
+  border-radius: 16px;
+  background: #111113;
+}
+
+.kpiCard::before {
+  content: "";
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: 3px;
+  background: #27272a;
+}
+
+.kpiActive::before {
+  background: linear-gradient(180deg, #14532d, #10b981);
+}
+
+.kpiRunning::before {
+  background: linear-gradient(180deg, #0f766e, #34d399);
+}
+
+.kpiFall::before {
+  background: linear-gradient(180deg, #881337, #f43f5e);
+}
+
+.kpiBack::before {
+  background: linear-gradient(180deg, #92400e, #f59e0b);
+}
+
+.kpiLabel {
+  margin: 0;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+  color: #a1a1aa;
+}
+
+.kpiValue {
+  margin: 7px 0 0;
+  font-size: 2.25rem;
+  font-weight: 700;
+  line-height: 1;
+  color: #fafafa;
+  font-variant-numeric: tabular-nums;
+}
+
+.kpiActive .kpiValue {
+  color: #34d399;
+}
+
+.kpiRunning .kpiValue {
+  color: #6ee7b7;
+}
+
+.kpiFall .kpiValue {
+  color: #fb7185;
+}
+
+.kpiBack .kpiValue {
+  color: #fbbf24;
+}
+
+.kpiHint {
+  margin: 8px 0 0;
+  font-size: 0.73rem;
+  line-height: 1.4;
+  color: #71717a;
+}
+
+.tableWrap {
+  overflow-x: auto;
+}
+
+.table {
+  width: 100%;
+  min-width: 880px;
+  border-collapse: collapse;
+  font-size: 0.8rem;
+}
+
+.table th {
+  padding: 10px 12px;
+  border-bottom: 1px solid #27272a;
+  color: #a1a1aa;
+  font-size: 0.66rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-align: left;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.table td {
+  padding: 12px;
+  border-bottom: 1px solid #1f1f23;
+  color: #d4d4d8;
+  vertical-align: middle;
+}
+
+.table tbody tr:hover {
+  background: rgba(255, 255, 255, 0.025);
+}
+
+.courseCell {
+  display: grid;
+  gap: 3px;
+  min-width: 180px;
+}
+
+.courseCell strong {
+  color: #fafafa;
+  font-size: 0.84rem;
+  font-weight: 600;
+}
+
+.numCell {
+  font-variant-numeric: tabular-nums;
+  font-weight: 700;
+  color: #e4e4e7;
+}
+
+.cellRunning {
+  color: #6ee7b7;
+}
+
+.cellActive {
+  color: #34d399;
+}
+
+.cellFall {
+  color: #fb7185;
+}
+
+.cellBack {
+  color: #fbbf24;
+}
+
+.cellCompleted {
+  color: #10b981;
+}
+
+.avgCell {
+  font-variant-numeric: tabular-nums;
+  font-weight: 600;
+  color: #e4e4e7;
+  white-space: nowrap;
+}
+
+.badgeRose {
+  background: rgba(244, 63, 94, 0.14);
+  color: #fda4af;
+}
+
+.badgeRunning {
+  background: rgba(16, 185, 129, 0.08);
+  border: 1px solid rgba(16, 185, 129, 0.25);
+  color: #6ee7b7;
+}
+
+.drawerOverlay {
+  position: fixed;
+  inset: 0;
+  z-index: 90;
+  display: flex;
+  justify-content: flex-end;
+  background: rgba(9, 9, 11, 0.72);
+  backdrop-filter: blur(4px);
+}
+
+.drawer {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  width: min(780px, 100vw);
+  height: 100%;
+  padding: 24px;
+  overflow-y: auto;
+  border-left: 1px solid #27272a;
+  background: #111113;
+  box-shadow: -24px 0 60px rgba(0, 0, 0, 0.45);
+}
+
+.drawerHeader {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.drawerHeader .eyebrow {
+  margin-bottom: 4px;
+}
+
+.drawerTitle {
+  margin: 0;
+  font-family: "Instrument Serif", Georgia, "Times New Roman", serif;
+  font-size: 1.75rem;
+  font-weight: 400;
+  line-height: 1.1;
+  color: #fafafa;
+}
+
+.drawerStats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.miniStat {
+  display: grid;
+  gap: 4px;
+  padding: 10px 12px;
+  border: 1px solid #27272a;
+  border-radius: 12px;
+  background: #0f0f12;
+}
+
+.miniStatLabel {
+  font-size: 0.62rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #a1a1aa;
+}
+
+.miniStatValue {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: #fafafa;
+  font-variant-numeric: tabular-nums;
+}
+
+.filterBar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.filterChip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 12px;
+  border: 1px solid #27272a;
+  border-radius: 999px;
+  background: #0f0f12;
+  color: #a1a1aa;
+  font: inherit;
+  font-size: 0.76rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: border-color 0.15s ease, color 0.15s ease, background 0.15s ease;
+}
+
+.filterChip:hover {
+  border-color: #3f3f46;
+  color: #fafafa;
+}
+
+.filterChipActive {
+  border-color: rgba(16, 185, 129, 0.45);
+  background: #14532d;
+  color: #a7f3d0;
+}
+
+.filterCount {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 18px;
+  height: 18px;
+  padding: 0 5px;
+  border-radius: 999px;
+  background: #27272a;
+  color: #d4d4d8;
+  font-size: 0.64rem;
+  font-weight: 700;
+}
+
+.filterChipActive .filterCount {
+  background: rgba(16, 185, 129, 0.25);
+  color: #d1fae5;
+}
+
+.studentTable {
+  min-width: 700px;
+}
+
+.progressCell {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 110px;
+}
+
+.progressTrack {
+  flex: 1;
+  min-width: 62px;
+  height: 6px;
+  overflow: hidden;
+  border-radius: 999px;
+  background: #27272a;
+}
+
+.progressFill {
+  height: 100%;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #14532d, #10b981);
+}
+
+.progressValue {
+  min-width: 34px;
+  font-size: 0.74rem;
+  font-weight: 600;
+  color: #e4e4e7;
+  font-variant-numeric: tabular-nums;
+}
+
+@media (max-width: 1040px) {
+  .kpiGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .drawerStats {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 620px) {
+  .kpiGrid {
+    grid-template-columns: 1fr;
+  }
+  .drawer {
+    padding: 18px 14px;
+  }
+  .drawerStats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}

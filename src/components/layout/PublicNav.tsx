@@ -8,7 +8,7 @@ import { authClient } from "@/lib/auth-client";
 
 const destinations = [
   ["Home", "/"], ["Roadmap", "/roadmap/pl-demo-101"], ["Daily News", "/news"],
-  ["Admin Blog", "/blog/admin"], ["Student Blog", "/blog/student"], ["Verify", "/verify"],
+  ["Blog", "/blog"], ["Verify", "/verify"],
 ] as const;
 
 export function PublicNav() {
@@ -20,7 +20,7 @@ export function PublicNav() {
     <header className="public-header">
       <div className="public-bar">
         <Link className="academy-brand" href="/" aria-label="PL Academy home" onClick={() => setOpen(false)}>
-          <AcademyEmblem animated /><span>PL Academy</span>
+          <AcademyEmblem animated size={30} /><span>PL Academy</span>
         </Link>
         <button className="nav-toggle" type="button" aria-controls="public-nav" aria-expanded={open} onClick={() => setOpen(!open)}>
           {open ? "Close" : "Menu"}
@@ -28,9 +28,10 @@ export function PublicNav() {
         <nav id="public-nav" aria-label="Main" className="public-nav" data-open={open}>
           {destinations.map(([label, href]) => {
             const current = pathname === href || (label === "Roadmap" && pathname.startsWith("/roadmap/")) ||
-              (label === "Verify" && pathname.startsWith("/verify/"));
+              (label === "Verify" && pathname.startsWith("/verify/")) ||
+              (label === "Blog" && pathname.startsWith("/blog"));
             return <Link href={href} key={href} aria-current={current ? "page" : undefined}
-              data-allow-copy={href === "/news" || href.startsWith("/blog/") || undefined}
+              data-allow-copy={href === "/news" || href === "/blog" || href.startsWith("/blog/") || undefined}
               onClick={() => setOpen(false)}>{label}</Link>;
           })}
         </nav>

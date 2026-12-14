@@ -7,9 +7,13 @@ import {
   courseRequests,
   courses,
   db,
+  enrollments,
+  itemProgress,
   missions,
   moduleItems,
   modules,
+  quizAttempts,
+  quizzes,
   user,
 } from "@/db";
 import { missionTracks } from "@/db/schema/domains";
@@ -696,5 +700,394 @@ export async function swapDeadLink(body: Record<string, unknown>): Promise<SwapD
       youtube_video_id: updated.youtubeVideoId,
       youtube_status: updated.youtubeStatus,
     },
+  };
+}
+
+const RETENTION_WINDOW_MS = 7 * 24 * 60 * 60 * 1000;
+
+export type AdminStudentStatus = "active" | "running" | "fall" | "backToCourse" | "completed";
+
+export interface AdminStudentCourseRow {
+  student_code: string;
+  name: string;
+  email: string;
+  status: AdminStudentStatus;
+  lastActiveAt: string | null;
+  progressPercent: number;
+  selectedTrack: string | null;
+  user_id: string;
+  course_id: string;
+  isActive: boolean;
+  isRunning: boolean;
+  isFall: boolean;
+  isBackToCourse: boolean;
+  isCompleted: boolean;
+}
+
+export interface AdminCourseStudentBreakdown {
+  courseId: string;
+  id: string;
+  code: string;
+  slug: string;
+  title: string;
+  category: string;
+  isPublished: boolean;
+  totalEnrolled: number;
+  running: number;
+  active: number;
+  fall: number;
+  backToCourse: number;
+  completed: number;
+  averageCompletionPercent: number;
+  students: AdminStudentCourseRow[];
+}
+
+export interface AdminStudentMetrics {
+  active: number;
+  running: number;
+  fall: number;
+  backToCourse: number;
+  totalLearners: number;
+  totalEnrollments: number;
+}
+
+export interface AdminStudentAnalytics {
+  metrics: AdminStudentMetrics;
+  active: number;
+  running: number;
+  fall: number;
+  backToCourse: number;
+  totalLearners: number;
+  totalEnrollments: number;
+  courses: AdminCourseStudentBreakdown[];
+}
+
+interface EnrollmentAnalysis {
+  row: {
+    id: string;
+    userId: string;
+    courseId: string;
+    selectedTrack: string | null;
+    startedAt: Date;
+    completedAt: Date | null;
+    softCancelledAt: Date | null;
+    name: string;
+    email: string;
+    studentCode: string;
+  };
+  timestamps: number[];
+  lastTs: number | null;
+  running: boolean;
+  active: boolean;
+  fall: boolean;
+  backToCourse: boolean;
+  completed: boolean;
+}
+
+function matchesStudentFilter(student: AdminStudentCourseRow, status: string) {
+  const normalized = status.trim().toLowerCase().replace(/[\s_-]+/g, "");
+  if (!normalized || normalized === "all") return true;
+  if (normalized === "active") return student.isActive;
+  if (normalized === "running") return student.isRunning;
+  if (normalized === "fall") return student.isFall;
+  if (normalized === "backtocourse") return student.isBackToCourse;
+  if (normalized === "completed") return student.isCompleted;
+  return true;
+}
+
+export async function getAdminStudentAnalytics(options: {
+  course?: string | null;
+  status?: string | null;
+} = {}): Promise<AdminStudentAnalytics> {
+  const now = Date.now();
+
+  const publishedCourses = await db.select({
+    id: courses.id,
+    code: courses.code,
+    slug: courses.slug,
+    title: courses.title,
+    category: courses.category,
+  }).from(courses)
+    .where(eq(courses.isPublished, true))
+    .orderBy(asc(courses.title), asc(courses.code));
+  const publishedCourseIds = new Set(publishedCourses.map((course) => course.id));
+
+  const enrollmentRows = await db.select({
+    id: enrollments.id,
+    userId: enrollments.userId,
+    courseId: enrollments.courseId,
+    selectedTrack: enrollments.selectedTrack,
+    startedAt: enrollments.startedAt,
+    completedAt: enrollments.completedAt,
+    softCancelledAt: enrollments.softCancelledAt,
+    name: user.name,
+    email: user.email,
+    studentCode: user.studentCode,
+  }).from(enrollments)
+    .innerJoin(user, eq(user.id, enrollments.userId))
+    .where(eq(user.role, "learner"));
+
+  const [progressRows, quizRows] = await Promise.all([
+    db.select({
+      enrollmentId: itemProgress.enrollmentId,
+      isCompleted: itemProgress.isCompleted,
+      updatedAt: itemProgress.updatedAt,
+    }).from(itemProgress)
+      .innerJoin(enrollments, eq(enrollments.id, itemProgress.enrollmentId))
+      .innerJoin(user, eq(user.id, enrollments.userId))
+      .where(eq(user.role, "learner")),
+    db.select({
+      userId: quizAttempts.userId,
+      courseId: modules.courseId,
+      startedAt: quizAttempts.startedAt,
+    }).from(quizAttempts)
+      .innerJoin(quizzes, eq(quizzes.id, quizAttempts.quizId))
+      .innerJoin(moduleItems, eq(moduleItems.id, quizzes.moduleItemId))
+      .innerJoin(modules, eq(modules.id, moduleItems.moduleId))
+      .innerJoin(user, eq(user.id, quizAttempts.userId))
+      .where(eq(user.role, "learner")),
+  ]);
+
+  const itemCountRows = publishedCourses.length
+    ? await db.select({
+        courseId: modules.courseId,
+        count: sql<number>`count(${moduleItems.id})::int`,
+      }).from(modules)
+        .leftJoin(moduleItems, eq(moduleItems.moduleId, modules.id))
+        .where(inArray(modules.courseId, publishedCourses.map((course) => course.id)))
+        .groupBy(modules.courseId)
+    : [];
+  const totalItemsByCourse = new Map(itemCountRows.map((row) => [row.courseId, row.count]));
+
+  const eventsByEnrollment = new Map<string, number[]>();
+  const completedByEnrollment = new Map<string, number>();
+  for (const row of progressRows) {
+    const timestamp = row.updatedAt.getTime();
+    const existing = eventsByEnrollment.get(row.enrollmentId);
+    if (existing) existing.push(timestamp);
+    else eventsByEnrollment.set(row.enrollmentId, [timestamp]);
+    if (row.isCompleted) {
+      completedByEnrollment.set(row.enrollmentId, (completedByEnrollment.get(row.enrollmentId) ?? 0) + 1);
+    }
+  }
+
+  const enrollmentsByUserCourse = new Map<string, typeof enrollmentRows>();
+  for (const row of enrollmentRows) {
+    const key = `${row.userId}:${row.courseId}`;
+    const existing = enrollmentsByUserCourse.get(key);
+    if (existing) existing.push(row);
+    else enrollmentsByUserCourse.set(key, [row]);
+  }
+  for (const list of enrollmentsByUserCourse.values()) {
+    list.sort((a, b) => a.startedAt.getTime() - b.startedAt.getTime() || a.id.localeCompare(b.id));
+  }
+
+  // Attribute quiz activity to the enrollment that was active when the attempt started.
+  for (const quiz of quizRows) {
+    const candidates = enrollmentsByUserCourse.get(`${quiz.userId}:${quiz.courseId}`);
+    if (!candidates?.length) continue;
+    const attemptTime = quiz.startedAt.getTime();
+    let chosen: typeof enrollmentRows[number] | null = null;
+    for (const candidate of candidates) {
+      const start = candidate.startedAt.getTime();
+      const cancelledAt = candidate.softCancelledAt
+        ? candidate.softCancelledAt.getTime()
+        : Number.POSITIVE_INFINITY;
+      if (start <= attemptTime && attemptTime <= cancelledAt) chosen = candidate;
+    }
+    if (!chosen) continue;
+    const events = eventsByEnrollment.get(chosen.id);
+    if (events) events.push(attemptTime);
+    else eventsByEnrollment.set(chosen.id, [attemptTime]);
+  }
+
+  const reEnrolledIds = new Set<string>();
+  for (const list of enrollmentsByUserCourse.values()) {
+    let seenCancelled = false;
+    for (const row of list) {
+      if (!row.softCancelledAt && seenCancelled) reEnrolledIds.add(row.id);
+      if (row.softCancelledAt) seenCancelled = true;
+    }
+  }
+
+  const analyses: EnrollmentAnalysis[] = [];
+  for (const row of enrollmentRows) {
+    const timestamps = [...new Set(eventsByEnrollment.get(row.id) ?? [])].sort((a, b) => a - b);
+    const lastTs = timestamps.length ? timestamps[timestamps.length - 1] : null;
+    const startedTs = row.startedAt.getTime();
+    const cancelled = row.softCancelledAt !== null;
+    const completed = row.completedAt !== null;
+    const running = !cancelled && !completed;
+    const active = running && lastTs !== null && now - lastTs <= RETENTION_WINDOW_MS;
+    const inactivityReference = lastTs ?? startedTs;
+    const stale = running && now - inactivityReference > RETENTION_WINDOW_MS;
+    const fall = cancelled || stale;
+
+    let resumedAfterGap = false;
+    if (lastTs !== null && now - lastTs <= RETENTION_WINDOW_MS) {
+      const recentTimes = timestamps.filter((timestamp) => now - timestamp <= RETENTION_WINDOW_MS);
+      if (recentTimes.length) {
+        const firstRecent = recentTimes[0];
+        let previous: number | null = null;
+        for (const timestamp of timestamps) {
+          if (timestamp < firstRecent) previous = timestamp;
+          else break;
+        }
+        if (previous !== null && firstRecent - previous > RETENTION_WINDOW_MS) resumedAfterGap = true;
+      }
+    }
+
+    analyses.push({
+      row,
+      timestamps,
+      lastTs,
+      running,
+      active,
+      fall,
+      backToCourse: reEnrolledIds.has(row.id) || resumedAfterGap,
+      completed,
+    });
+  }
+
+  const activeUsers = new Set<string>();
+  const fallUsers = new Set<string>();
+  const backUsers = new Set<string>();
+  const allUsers = new Set<string>();
+  let runningEnrollments = 0;
+  for (const analysis of analyses) {
+    allUsers.add(analysis.row.userId);
+    if (analysis.active) activeUsers.add(analysis.row.userId);
+    if (analysis.running) runningEnrollments += 1;
+    if (analysis.fall) fallUsers.add(analysis.row.userId);
+    if (analysis.backToCourse) backUsers.add(analysis.row.userId);
+  }
+
+  const analysesByCourseUser = new Map<string, Map<string, EnrollmentAnalysis[]>>();
+  for (const analysis of analyses) {
+    if (!publishedCourseIds.has(analysis.row.courseId)) continue;
+    let userMap = analysesByCourseUser.get(analysis.row.courseId);
+    if (!userMap) {
+      userMap = new Map();
+      analysesByCourseUser.set(analysis.row.courseId, userMap);
+    }
+    const list = userMap.get(analysis.row.userId);
+    if (list) list.push(analysis);
+    else userMap.set(analysis.row.userId, [analysis]);
+  }
+
+  const courseBreakdowns: AdminCourseStudentBreakdown[] = publishedCourses.map((course) => {
+    const totalItems = totalItemsByCourse.get(course.id) ?? 0;
+    const userMap = analysesByCourseUser.get(course.id) ?? new Map<string, EnrollmentAnalysis[]>();
+    const students: AdminStudentCourseRow[] = [];
+
+    for (const [userId, userAnalyses] of userMap) {
+      const sorted = userAnalyses.slice().sort((a, b) =>
+        a.row.startedAt.getTime() - b.row.startedAt.getTime() || a.row.id.localeCompare(b.row.id));
+      const primary = sorted.find((analysis) => analysis.running)
+        ?? sorted.find((analysis) => analysis.completed)
+        ?? sorted[sorted.length - 1];
+      if (!primary) continue;
+
+      const isActive = userAnalyses.some((analysis) => analysis.active);
+      const isRunning = userAnalyses.some((analysis) => analysis.running);
+      const isFall = userAnalyses.some((analysis) => analysis.fall);
+      const isBackToCourse = userAnalyses.some((analysis) => analysis.backToCourse);
+      const isCompleted = userAnalyses.some((analysis) => analysis.completed);
+      const completedItems = completedByEnrollment.get(primary.row.id) ?? 0;
+      const progressPercent = totalItems > 0
+        ? Math.min(100, Math.round((completedItems / totalItems) * 100))
+        : isCompleted ? 100 : 0;
+      const latestActivity = userAnalyses.reduce<number | null>((latest, analysis) => {
+        if (analysis.lastTs === null) return latest;
+        return latest === null || analysis.lastTs > latest ? analysis.lastTs : latest;
+      }, null);
+      const status: AdminStudentStatus = primary.completed
+        ? "completed"
+        : primary.backToCourse
+          ? "backToCourse"
+          : primary.active
+            ? "active"
+            : primary.fall
+              ? "fall"
+              : primary.running
+                ? "running"
+                : "fall";
+
+      students.push({
+        student_code: primary.row.studentCode,
+        name: primary.row.name,
+        email: primary.row.email,
+        status,
+        lastActiveAt: latestActivity !== null ? new Date(latestActivity).toISOString() : null,
+        progressPercent,
+        selectedTrack: primary.row.selectedTrack,
+        user_id: userId,
+        course_id: course.id,
+        isActive,
+        isRunning,
+        isFall,
+        isBackToCourse,
+        isCompleted,
+      });
+    }
+
+    students.sort((a, b) => a.name.localeCompare(b.name) || a.email.localeCompare(b.email));
+    const totalEnrolled = students.length;
+
+    return {
+      courseId: course.id,
+      id: course.id,
+      code: course.code,
+      slug: course.slug,
+      title: course.title,
+      category: course.category,
+      isPublished: true,
+      totalEnrolled,
+      running: students.filter((student) => student.isRunning).length,
+      active: students.filter((student) => student.isActive).length,
+      fall: students.filter((student) => student.isFall).length,
+      backToCourse: students.filter((student) => student.isBackToCourse).length,
+      completed: students.filter((student) => student.isCompleted).length,
+      averageCompletionPercent: totalEnrolled
+        ? Math.round((students.reduce((sum, student) => sum + student.progressPercent, 0) / totalEnrolled) * 10) / 10
+        : 0,
+      students,
+    };
+  });
+
+  let filteredCourses = courseBreakdowns;
+  if (options.course) {
+    const target = options.course.trim().toLowerCase();
+    filteredCourses = filteredCourses.filter((course) =>
+      course.courseId.toLowerCase() === target
+      || course.code.toLowerCase() === target
+      || course.slug.toLowerCase() === target);
+  }
+  if (options.status) {
+    const statusFilter = options.status;
+    filteredCourses = filteredCourses.map((course) => ({
+      ...course,
+      students: course.students.filter((student) => matchesStudentFilter(student, statusFilter)),
+    }));
+  }
+
+  const metrics: AdminStudentMetrics = {
+    active: activeUsers.size,
+    running: runningEnrollments,
+    fall: fallUsers.size,
+    backToCourse: backUsers.size,
+    totalLearners: allUsers.size,
+    totalEnrollments: enrollmentRows.length,
+  };
+
+  return {
+    metrics,
+    active: metrics.active,
+    running: metrics.running,
+    fall: metrics.fall,
+    backToCourse: metrics.backToCourse,
+    totalLearners: metrics.totalLearners,
+    totalEnrollments: metrics.totalEnrollments,
+    courses: filteredCourses,
   };
 }

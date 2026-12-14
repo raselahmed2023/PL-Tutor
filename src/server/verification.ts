@@ -73,4 +73,10 @@ export async function getCertificateVerification(trackingNumber: string) {
   return { ...certificate, handsOnBadge: badge ?? null, coursework, capstoneProofUrls: [...new Set(proof)] };
 }
 
+export async function getCertificateByTrackingNumber(trackingNumber: string) {
+  const normalized = normalizeTrackingNumber(trackingNumber);
+  if (!normalized) return null;
+  return getCertificateVerification(normalized);
+}
+
 export type CertificateVerification = NonNullable<Awaited<ReturnType<typeof getCertificateVerification>>>;

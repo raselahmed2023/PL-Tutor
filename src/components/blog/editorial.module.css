@@ -13,6 +13,7 @@
 .back { display: inline-block; margin-bottom: 2rem; color: #70d8ac; }
 .filters, .actions, .tags { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; }
 .filters { border-bottom: 1px solid #2b312e; padding-bottom: 1.2rem; }
+.tabs { margin-bottom: 1.75rem; }
 .filters a, .button, .primary, .delete {
   display: inline-flex;
   align-items: center;
@@ -39,7 +40,26 @@
 .sources a:hover, .back:hover { text-decoration: underline; }
 .sources a span, .meta { color: #a3ada7; font-size: .8rem; }
 .sources a span { display: block; margin-bottom: .2rem; }
+.meta { display: flex; flex-wrap: wrap; align-items: center; gap: .35rem .5rem; }
 .meta span { color: #87d4ab; }
+.meta .sourceBadge,
+.meta .topicBadge,
+.meta .regionBadgeBD,
+.meta .regionBadgeIntl {
+  display: inline-flex;
+  align-items: center;
+  padding: .12rem .5rem;
+  border-radius: 999px;
+  font-size: .68rem;
+  font-weight: 650;
+  letter-spacing: .02em;
+  line-height: 1.5;
+  white-space: nowrap;
+}
+.meta .sourceBadge { background: #18181b; border: 1px solid #2f3532; color: #e4e4e7; }
+.meta .topicBadge { background: rgba(16, 185, 129, .1); color: #87d4ab; }
+.meta .regionBadgeBD { background: rgba(16, 185, 129, .14); color: #6ee7b7; }
+.meta .regionBadgeIntl { background: rgba(245, 158, 11, .14); color: #fcd34d; }
 .status, .empty { padding: 2rem 1.25rem; background: #111113; border-left: 2px solid #387052; margin-top: 1.75rem; }
 .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr)); gap: 1rem; }
 .card { display: flex; flex-direction: column; padding: 1.6rem; background: #111113; border: 1px solid #282e2b; border-radius: .6rem; }

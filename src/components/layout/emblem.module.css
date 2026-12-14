@@ -1,0 +1,58 @@
+.emblem {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-width: 100%;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .emblem[data-animated="true"] .wave {
+    animation: emblem-wave 4s ease-in-out infinite alternate;
+  }
+  .emblem[data-animated="true"] .ripple {
+    animation: emblem-wave 3s ease-in-out infinite alternate-reverse;
+  }
+  .emblem[data-animated="true"] .bubbles {
+    animation: emblem-bubbles 2.6s ease-out infinite;
+  }
+  .emblem[data-animated="true"] .steam {
+    animation: emblem-steam 3.4s ease-out infinite;
+  }
+  .emblem[data-animated="true"] .symbols {
+    animation: emblem-steam 3.4s ease-out infinite;
+    animation-delay: -1.5s;
+  }
+}
+
+@keyframes emblem-wave {
+  to {
+    transform: translateX(-23px);
+  }
+}
+
+@keyframes emblem-bubbles {
+  0% {
+    opacity: .35;
+    transform: translateY(0);
+  }
+  45% {
+    opacity: .95;
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-14px);
+  }
+}
+
+@keyframes emblem-steam {
+  0% {
+    opacity: 0;
+  }
+  35% {
+    opacity: .8;
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+}

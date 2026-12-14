@@ -15,8 +15,8 @@ export default async function Page({ params }: PageProps<"/blog/[slug]">) {
   if (!post) notFound();
   const feed = blogFeeds[post.category];
   return (
-    <main className={styles.article}>
-      <Link href={feed.path} className={styles.back}>← {feed.title}</Link>
+    <main className={styles.article} data-allow-copy="true">
+      <Link href={feed.tabPath} className={styles.back}>← {feed.title}</Link>
       <article>
         <header className={styles.heading}>
           <h1>{post.title}</h1>

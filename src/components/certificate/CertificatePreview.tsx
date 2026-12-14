@@ -13,7 +13,7 @@ export async function CertificatePreview({ certificate, verifyUrl }: { certifica
     <article className={styles.face} aria-label="Certificate of completion">
       <div className={styles.watermark}><GirihWatermark /></div>
       <div className={styles.issuer}>
-        <AcademyEmblem className={styles.emblem} />
+        <AcademyEmblem className={styles.emblem} animated={false} size={48} />
         <p className={styles.wordmark}>PL Academy <span>Professional Education</span></p>
       </div>
       <h1>Certificate of Completion</h1>
