@@ -1,9 +1,10 @@
 import { and, eq } from "drizzle-orm";
-import { db, itemProgress } from "@/db";
+import { db, gemTransactions, itemProgress, user } from "@/db";
 import { apiError } from "@/server/api-skeleton";
 import { getSession } from "@/server/auth-guards";
+import { dateKeyInZone, localUnlockHour, safeTimeZone, type EarlyUnlockHours } from "@/server/drip-engine";
 import { spendGems } from "@/server/gems-service";
-import { getItemSchedule } from "@/server/workspace";
+import { getItemSchedule, getWorkspace } from "@/server/workspace";
 
 export async function POST(request: Request) {
   const session = await getSession();
@@ -25,6 +26,25 @@ export async function POST(request: Request) {
     return apiError(409, "ALREADY_UNLOCKED", "This lesson is already available.");
   }
 
+  const workspace = await getWorkspace(session.user.id, schedule.courseSlug).catch(() => null);
+  if (workspace && workspace.status === "ok") {
+    let nextLockedId: string | null = null;
+    for (const mod of workspace.data.modules) {
+      if (mod.isBonusReward) continue;
+      for (const item of mod.items) {
+        if (item.itemType !== "class" && item.itemType !== "conceptual_session") continue;
+        if (item.unlocked || item.progress?.isCompleted) continue;
+        if (new Date(item.unlockAt).getTime() <= Date.now()) continue;
+        nextLockedId = item.id;
+        break;
+      }
+      if (nextLockedId) break;
+    }
+    if (nextLockedId && nextLockedId !== itemId) {
+      return apiError(409, "NOT_NEXT_DRIP", "Only the next scheduled class can be pulled forward.");
+    }
+  }
+
   const [existing] = await db.select({ earlyUnlockHours: itemProgress.earlyUnlockHours }).from(itemProgress)
     .where(and(eq(itemProgress.enrollmentId, schedule.enrollmentId), eq(itemProgress.moduleItemId, itemId)))
     .limit(1);
@@ -32,9 +52,28 @@ export async function POST(request: Request) {
     return apiError(409, "ALREADY_REDEEMED", "You have already pulled this class forward.");
   }
 
+  const [learner] = await db.select({ timezone: user.timezone, gemsBalance: user.gemsBalance })
+    .from(user).where(eq(user.id, session.user.id));
+  const timeZone = safeTimeZone(learner?.timezone);
+  const cycleDate = dateKeyInZone(schedule.unlockAt, timeZone);
+  const cycleReference = `drip:${cycleDate}`;
+
+  const [existingCycle] = await db.select({ id: gemTransactions.id }).from(gemTransactions)
+    .where(and(
+      eq(gemTransactions.userId, session.user.id),
+      eq(gemTransactions.reason, "early_unlock_redeem"),
+      eq(gemTransactions.referenceId, cycleReference),
+    )).limit(1);
+  if (existingCycle) {
+    return apiError(409, "ALREADY_REDEEMED_CYCLE", "You can redeem only one early unlock per drip cycle.");
+  }
+  if ((learner?.gemsBalance ?? 0) < 20) {
+    return apiError(409, "INSUFFICIENT_GEMS", "You need 20 Gems to pull a class forward.");
+  }
+
   try {
     const result = await db.transaction(async (tx) => {
-      const ok = await spendGems(tx, session.user.id, -20, "early_unlock_redeem", itemId);
+      const ok = await spendGems(tx, session.user.id, -20, "early_unlock_redeem", cycleReference);
       if (!ok) return null;
 
       await tx.insert(itemProgress).values({
@@ -48,12 +87,22 @@ export async function POST(request: Request) {
 
       return { ok: true };
     });
-    if (!result) return apiError(409, "INSUFFICIENT_GEMS", "You need 20 Gems to pull a class forward (one redemption per class).");
+    if (!result) {
+      const [fresh] = await db.select({ gemsBalance: user.gemsBalance }).from(user).where(eq(user.id, session.user.id));
+      if ((fresh?.gemsBalance ?? 0) < 20) {
+        return apiError(409, "INSUFFICIENT_GEMS", "You need 20 Gems to pull a class forward.");
+      }
+      return apiError(409, "ALREADY_REDEEMED_CYCLE", "You can redeem only one early unlock per drip cycle.");
+    }
 
     const unlockAt = new Date(schedule.unlockAt.getTime() - hours * 60 * 60 * 1000);
+    const [fresh] = await db.select({ gemsBalance: user.gemsBalance }).from(user).where(eq(user.id, session.user.id));
     return Response.json({
-      early_unlock_hours: hours,
+      early_unlock_hours: hours as EarlyUnlockHours,
       unlock_at: unlockAt.toISOString(),
+      unlock_hour_local: localUnlockHour(hours),
+      cycle_date: cycleDate,
+      gems_balance: fresh?.gemsBalance ?? 0,
     });
   } catch {
     return apiError(503, "REDEEM_UNAVAILABLE", "Early access could not be redeemed. Please try again.");

@@ -94,9 +94,7 @@ export function computeUnlockAt(ordinal: number, startedAt: Date, timeZone: stri
   const zone = safeTimeZone(timeZone);
   const local = localDigits(startedAt, zone);
   const target = addCalendarDays(local, ordinal - 1);
-  const unlock = zonedTimeToUtc(target.year, target.month, target.day, localUnlockHour(earlyHours), zone);
-  if (earlyHours > 0) return new Date(unlock.getTime() - earlyHours * 60 * 60 * 1000);
-  return unlock;
+  return zonedTimeToUtc(target.year, target.month, target.day, localUnlockHour(earlyHours), zone);
 }
 
 export function dateKeyInZone(date: Date, timeZone: string) {

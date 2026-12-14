@@ -2,6 +2,7 @@ import { eq } from "drizzle-orm";
 import { db, modules, moduleItems, moduleProgress, quizAttempts, quizzes } from "@/db";
 import { apiError } from "@/server/api-skeleton";
 import { getSession } from "@/server/auth-guards";
+import { issueCertificateIfEligible } from "@/server/certificate-service";
 import { findActiveEnrollment } from "@/server/enrollment-service";
 import { awardGems } from "@/server/gems-service";
 import { gradeSnapshot, readSnapshot } from "@/server/quiz-service";
@@ -77,6 +78,10 @@ export async function POST(request: Request, { params }: { params: Promise<{ id:
       return credited ? 25 : 0;
     });
 
+    const certificate = passed
+      ? await issueCertificateIfEligible(session.user.id, attempt.courseId).catch(() => null)
+      : null;
+
     return Response.json({
       score_percent: score,
       correct,
@@ -85,6 +90,7 @@ export async function POST(request: Request, { params }: { params: Promise<{ id:
       pass_threshold: attempt.passThreshold,
       cooldown_until: cooldownUntil ? cooldownUntil.toISOString() : null,
       awarded_gems: awardedGems,
+      certificate_tracking_no: certificate?.trackingNumber ?? null,
     });
   } catch {
     return apiError(503, "SUBMIT_UNAVAILABLE", "Your quiz could not be submitted. Please try again.");

@@ -1,5 +1,8 @@
-import { PageShell } from "@/components/layout/PageShell";
+import type { Metadata } from "next";
+import { AdminControlRoom } from "@/components/admin/AdminControlRoom";
+
+export const metadata: Metadata = { title: "Admin Control Room · PL Academy" };
 
 export default function Page() {
-  return <PageShell title="Admin control room"></PageShell>;
+  return <AdminControlRoom />;
 }

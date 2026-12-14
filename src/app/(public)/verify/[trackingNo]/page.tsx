@@ -67,6 +67,7 @@ export default async function Page({ params }: { params: Promise<{ trackingNo: s
       <div className={styles.validation}>
         <h3>SHA-256 credential hash</h3><code>{certificate.sha256Hash}</code>
         <div>
+          <a href={`/api/certificates/${encodeURIComponent(tracking)}/pdf`} target="_blank" rel="noopener noreferrer">Download certificate PDF</a>
           <a href={`/api/verify/${encodeURIComponent(tracking)}/badge.json`}>Open Badges 3.0 JSON</a>
           <a href={linkedIn.href} target="_blank" rel="noopener noreferrer">Add to LinkedIn ↗</a>
         </div>

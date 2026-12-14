@@ -192,8 +192,8 @@ function scheduleModules(
   let ordinal = options.startOrdinal ?? 0;
   let gate = true;
 
-  for (const module of moduleList) {
-    const items = itemsByModule.get(module.id) ?? [];
+  for (const mod of moduleList) {
+    const items = itemsByModule.get(mod.id) ?? [];
     let lastClassUnlock: Date | null = null;
     for (const item of items) {
       if (item.itemType === "class" || item.itemType === "conceptual_session") {
@@ -209,11 +209,11 @@ function scheduleModules(
     for (const item of items) {
       if (!itemUnlock.has(item.id)) itemUnlock.set(item.id, baseline);
     }
-    moduleUnlock.set(module.id, baseline);
-    moduleGate.set(module.id, options.ignoreGate ? true : gate);
+    moduleUnlock.set(mod.id, baseline);
+    moduleGate.set(mod.id, options.ignoreGate ? true : gate);
 
     const hasQuiz = items.some((item) => item.itemType === "quiz");
-    gate = options.ignoreGate ? true : !hasQuiz || options.passedModules.has(module.id);
+    gate = options.ignoreGate ? true : !hasQuiz || options.passedModules.has(mod.id);
   }
 
   return { itemUnlock, moduleUnlock, moduleGate, classCount: ordinal };
@@ -394,8 +394,8 @@ export async function getWorkspace(userId: string, slug: string): Promise<Worksp
   const earlyByItem = new Map(progressRows.map((row) => [row.moduleItemId, row.earlyUnlockHours]));
   const pacingModules = [...coreModules, ...bonusModules];
   const pacingItemsByModule = new Map<string, PacingItem[]>();
-  for (const module of pacingModules) {
-    pacingItemsByModule.set(module.id, (itemsByModule.get(module.id) ?? []).map((item) => ({
+  for (const mod of pacingModules) {
+    pacingItemsByModule.set(mod.id, (itemsByModule.get(mod.id) ?? []).map((item) => ({
       id: item.id, itemType: item.itemType,
     })));
   }
@@ -514,6 +514,7 @@ export async function getWorkspace(userId: string, slug: string): Promise<Worksp
 export interface ItemSchedule {
   enrollmentId: string;
   courseId: string;
+  courseSlug: string;
   itemType: WorkspaceItemType;
   unlockAt: Date;
   hasDualTrack: boolean;
@@ -533,7 +534,7 @@ export async function getItemSchedule(userId: string, itemId: string): Promise<I
   const enrollment = await findActiveEnrollment(userId, row.courseId);
   if (!enrollment) return null;
 
-  const [course] = await db.select({ hasDualTrack: courses.hasDualTrack }).from(courses)
+  const [course] = await db.select({ hasDualTrack: courses.hasDualTrack, slug: courses.slug }).from(courses)
     .where(eq(courses.id, row.courseId));
   const [learner] = await db.select({ timezone: user.timezone }).from(user).where(eq(user.id, userId));
   const timeZone = safeTimeZone(learner?.timezone);
@@ -585,6 +586,7 @@ export async function getItemSchedule(userId: string, itemId: string): Promise<I
   return {
     enrollmentId: enrollment.id,
     courseId: row.courseId,
+    courseSlug: course?.slug ?? "",
     itemType: row.itemType as WorkspaceItemType,
     unlockAt,
     hasDualTrack: course?.hasDualTrack ?? false,

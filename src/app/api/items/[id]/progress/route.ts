@@ -2,6 +2,7 @@ import { and, eq } from "drizzle-orm";
 import { db, itemProgress, user } from "@/db";
 import { apiError } from "@/server/api-skeleton";
 import { getSession } from "@/server/auth-guards";
+import { issueCertificateIfEligible } from "@/server/certificate-service";
 import { safeTimeZone } from "@/server/drip-engine";
 import { recordDailyCompletion } from "@/server/gems-service";
 import { getItemSchedule } from "@/server/workspace";
@@ -84,6 +85,10 @@ export async function PATCH(request: Request, { params }: { params: Promise<{ id
       };
     });
 
+    const certificate = result.isCompleted
+      ? await issueCertificateIfEligible(session.user.id, schedule.courseId).catch(() => null)
+      : null;
+
     return Response.json({
       is_completed: result.isCompleted,
       completed_on_time: result.completedOnTime,
@@ -91,6 +96,7 @@ export async function PATCH(request: Request, { params }: { params: Promise<{ id
       awarded_gems: result.awardedGems,
       streak: result.streak,
       gems_balance: result.gemsBalance,
+      certificate_tracking_no: certificate?.trackingNumber ?? null,
     });
   } catch {
     return apiError(503, "PROGRESS_UNAVAILABLE", "Progress could not be saved. Please try again.");

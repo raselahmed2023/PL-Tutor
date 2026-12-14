@@ -1,0 +1,203 @@
+"use client";
+
+import Link from "next/link";
+import { useCallback, useEffect, useState } from "react";
+import { AssignmentReviewTab } from "./AssignmentReviewTab";
+import { BlogModerationTab } from "./BlogModerationTab";
+import { DeadLinksTab } from "./DeadLinksTab";
+import { RequestsStudioTab } from "./RequestsStudioTab";
+import type { AdminBlogPost, AdminCourse, AdminCourseRequest, AdminDeadLink, AdminSubmission } from "./types";
+import styles from "./admin.module.css";
+
+type AdminTabKey = "requests" | "assignments" | "dead_links" | "blogs";
+
+export function AdminControlRoom() {
+  const [activeTab, setActiveTab] = useState<AdminTabKey>("requests");
+  const [requests, setRequests] = useState<AdminCourseRequest[]>([]);
+  const [courses, setCourses] = useState<AdminCourse[]>([]);
+  const [submissions, setSubmissions] = useState<AdminSubmission[]>([]);
+  const [deadLinks, setDeadLinks] = useState<AdminDeadLink[]>([]);
+  const [adminPosts, setAdminPosts] = useState<AdminBlogPost[]>([]);
+  const [studentPosts, setStudentPosts] = useState<AdminBlogPost[]>([]);
+  const [loading, setLoading] = useState(true);
+  const [notice, setNotice] = useState<{ text: string; ok: boolean } | null>(null);
+
+  const notify = useCallback((text: string, ok = true) => {
+    setNotice({ text, ok });
+  }, []);
+
+  const loadRequests = useCallback(async () => {
+    try {
+      const response = await fetch("/api/admin/requests", { cache: "no-store" });
+      if (!response.ok) return;
+      const data = await response.json() as { requests?: AdminCourseRequest[] };
+      setRequests(data.requests ?? []);
+    } catch {
+      // Leave the previous snapshot in place.
+    }
+  }, []);
+
+  const loadCourses = useCallback(async () => {
+    try {
+      const response = await fetch("/api/admin/courses", { cache: "no-store" });
+      if (!response.ok) return;
+      const data = await response.json() as { courses?: AdminCourse[] };
+      setCourses(data.courses ?? []);
+    } catch {
+      // Leave the previous snapshot in place.
+    }
+  }, []);
+
+  const loadSubmissions = useCallback(async () => {
+    try {
+      const response = await fetch("/api/admin/submissions", { cache: "no-store" });
+      if (!response.ok) return;
+      const data = await response.json() as { submissions?: AdminSubmission[] };
+      setSubmissions(data.submissions ?? []);
+    } catch {
+      // Leave the previous snapshot in place.
+    }
+  }, []);
+
+  const loadDeadLinks = useCallback(async () => {
+    try {
+      const response = await fetch("/api/admin/dead-links", { cache: "no-store" });
+      if (!response.ok) return;
+      const data = await response.json() as { dead_links?: AdminDeadLink[] };
+      setDeadLinks(data.dead_links ?? []);
+    } catch {
+      // Leave the previous snapshot in place.
+    }
+  }, []);
+
+  const loadBlogs = useCallback(async () => {
+    const [adminResponse, studentResponse] = await Promise.allSettled([
+      fetch("/api/blogs?category=admin_update", { cache: "no-store" }),
+      fetch("/api/blogs?category=student_blog", { cache: "no-store" }),
+    ]);
+    if (adminResponse.status === "fulfilled" && adminResponse.value.ok) {
+      const data = await adminResponse.value.json().catch(() => null) as { posts?: AdminBlogPost[] } | null;
+      setAdminPosts(data?.posts ?? []);
+    }
+    if (studentResponse.status === "fulfilled" && studentResponse.value.ok) {
+      const data = await studentResponse.value.json().catch(() => null) as { posts?: AdminBlogPost[] } | null;
+      setStudentPosts(data?.posts ?? []);
+    }
+  }, []);
+
+  useEffect(() => {
+    let cancelled = false;
+    void (async () => {
+      await Promise.allSettled([
+        loadRequests(),
+        loadCourses(),
+        loadSubmissions(),
+        loadDeadLinks(),
+        loadBlogs(),
+      ]);
+      if (!cancelled) setLoading(false);
+    })();
+    return () => { cancelled = true; };
+  }, [loadRequests, loadCourses, loadSubmissions, loadDeadLinks, loadBlogs]);
+
+  const tabs: Array<{ key: AdminTabKey; label: string; count: number }> = [
+    {
+      key: "requests",
+      label: "Course Requests & Studio",
+      count: requests.filter((request) => request.status === "pending").length,
+    },
+    {
+      key: "assignments",
+      label: "Assignment Review",
+      count: submissions.filter((submission) => submission.admin_status === "pending").length,
+    },
+    {
+      key: "dead_links",
+      label: "Dead-Link Audit",
+      count: deadLinks.length,
+    },
+    {
+      key: "blogs",
+      label: "Blog Moderation",
+      count: adminPosts.length + studentPosts.length,
+    },
+  ];
+
+  return (
+    <main className={styles.page}>
+      <div className={styles.topRow}>
+        <div>
+          <p className={styles.eyebrow}>Admin control room</p>
+          <h1 className={styles.title}>Operations Console</h1>
+          <p className={styles.subtitle}>
+            Four operational queues for curriculum requests, assignment approvals, video-link health, and blog
+            moderation.
+          </p>
+        </div>
+        <Link href="/dashboard" className={styles.backLink}>← Back to learner dashboard</Link>
+      </div>
+
+      {notice && (
+        <p
+          role="status"
+          className={`${styles.notice} ${notice.ok ? styles.noticeSuccess : styles.noticeError}`}
+        >
+          {notice.text}
+        </p>
+      )}
+
+      <nav className={styles.tabBar} role="tablist" aria-label="Admin queues">
+        {tabs.map((tab) => (
+          <button
+            key={tab.key}
+            type="button"
+            role="tab"
+            aria-selected={activeTab === tab.key}
+            className={`${styles.tab} ${activeTab === tab.key ? styles.tabActive : ""}`}
+            onClick={() => setActiveTab(tab.key)}
+          >
+            {tab.label}
+            <span className={styles.tabCount}>{tab.count}</span>
+          </button>
+        ))}
+      </nav>
+
+      <div role="tabpanel" className={styles.tabPanel}>
+        {loading && (
+          <p className={styles.emptyState}>Loading the control room queues…</p>
+        )}
+        {!loading && activeTab === "requests" && (
+          <RequestsStudioTab
+            requests={requests}
+            courses={courses}
+            onRefreshRequests={loadRequests}
+            onRefreshCourses={loadCourses}
+            onNotify={notify}
+          />
+        )}
+        {!loading && activeTab === "assignments" && (
+          <AssignmentReviewTab
+            submissions={submissions}
+            onRefresh={loadSubmissions}
+            onNotify={notify}
+          />
+        )}
+        {!loading && activeTab === "dead_links" && (
+          <DeadLinksTab
+            deadLinks={deadLinks}
+            onRefresh={loadDeadLinks}
+            onNotify={notify}
+          />
+        )}
+        {!loading && activeTab === "blogs" && (
+          <BlogModerationTab
+            adminPosts={adminPosts}
+            studentPosts={studentPosts}
+            onRefresh={loadBlogs}
+            onNotify={notify}
+          />
+        )}
+      </div>
+    </main>
+  );
+}
