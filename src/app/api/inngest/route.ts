@@ -5,5 +5,5 @@ import { dailyDeadLinkAudit } from "@/inngest/daily-dead-link-audit";
 
 export const { GET, POST, PUT } = serve({
   client: inngest,
-  functions: process.env.INNGEST_ENABLE_JOBS === "true" ? [generateCourse, dailyDeadLinkAudit] : [],
+  functions: [generateCourse, dailyDeadLinkAudit],
 });

@@ -16,6 +16,7 @@ import { missionTracks } from "@/db/schema/domains";
 import { inngest } from "@/inngest/client";
 import { ALLOWED_PLUGINS, type AllowedPlugin } from "@/lib/admin";
 import { issueCertificateIfEligible } from "./certificate-service";
+import { generateCourseFromRequest } from "./curriculum-engine";
 import { findActiveEnrollment } from "./enrollment-service";
 
 type MissionTrack = (typeof missionTracks.enum)[number];
@@ -73,7 +74,25 @@ export async function listCourseRequests() {
   }));
 }
 
-export async function startCourseGeneration(requestId: string) {
+async function isInngestDevServerRunning() {
+  const baseUrl = (process.env.INNGEST_BASE_URL
+    || process.env.INNGEST_DEV_URL
+    || "http://127.0.0.1:8288").replace(/\/$/, "");
+  for (const path of ["/health", "/"]) {
+    try {
+      const response = await fetch(`${baseUrl}${path}`, {
+        method: "GET",
+        signal: AbortSignal.timeout(600),
+      });
+      if (response.status < 500) return true;
+    } catch {
+      // Dev server is not listening on this path.
+    }
+  }
+  return false;
+}
+
+export async function startCourseGeneration(requestId: string, adminId?: string) {
   const [request] = await db.select({
     id: courseRequests.id,
     status: courseRequests.status,
@@ -86,15 +105,40 @@ export async function startCourseGeneration(requestId: string) {
     await db.update(courseRequests).set({ status: "generating" }).where(eq(courseRequests.id, requestId));
   }
 
-  if (process.env.INNGEST_ENABLE_JOBS === "true") {
+  const devServerRunning = await isInngestDevServerRunning();
+  const shouldQueue = devServerRunning
+    || process.env.INNGEST_ENABLE_JOBS === "true"
+    || (process.env.NODE_ENV === "production" && Boolean(process.env.INNGEST_EVENT_KEY));
+
+  if (shouldQueue) {
     try {
-      await inngest.send({ name: "academy/course.generate", data: { requestId } });
+      await inngest.send({ name: "academy/course.generate", data: { requestId, adminId } });
+      return { status: "queued", request: { ...request, status: "generating" } } as const;
     } catch (error) {
-      console.error("Curriculum generation event could not be dispatched.", requestId, error);
+      console.error("Inngest event dispatch failed; running synchronous fallback.", requestId, error);
     }
   }
 
-  return { status: "ok", request: { ...request, status: "generating" } } as const;
+  try {
+    const result = await generateCourseFromRequest(requestId, adminId);
+    if (result.status === "not_found") return { status: "not_found" } as const;
+    const [fresh] = await db.select({
+      id: courseRequests.id,
+      status: courseRequests.status,
+      title: courseRequests.title,
+    }).from(courseRequests).where(eq(courseRequests.id, requestId)).limit(1);
+    return {
+      status: "generated",
+      request: fresh ?? { ...request, status: "approved" },
+      course: result.course,
+    } as const;
+  } catch (error) {
+    console.error("Synchronous curriculum generation failed.", requestId, error);
+    return {
+      status: "failed",
+      message: error instanceof Error ? error.message : "Course generation failed.",
+    } as const;
+  }
 }
 
 export async function listAdminCourses() {

@@ -54,8 +54,12 @@ export function RequestsStudioTab({
         onNotify(result?.error?.message ?? "Draft generation could not be started.", false);
         return;
       }
-      onNotify("Draft generation started for the course request.", true);
-      await onRefreshRequests();
+      if (result?.mode === "sync" && result?.course) {
+        onNotify(`Draft course generated: ${result.course.code} — ${result.course.title}. Ready in Course Studio.`, true);
+      } else {
+        onNotify("Draft generation started for the course request.", true);
+      }
+      await Promise.all([onRefreshRequests(), onRefreshCourses()]);
     } catch {
       onNotify("Draft generation could not be started. Please try again.", false);
     } finally {

@@ -8,14 +8,31 @@ export async function POST(_request: Request, { params }: { params: Promise<{ id
   const { id } = await params;
 
   try {
-    const result = await startCourseGeneration(id);
+    const result = await startCourseGeneration(id, guard.session.user.id);
     if (result.status === "not_found") {
       return apiError(404, "REQUEST_NOT_FOUND", "This course request could not be found.");
     }
     if (result.status === "already_approved") {
       return apiError(409, "REQUEST_ALREADY_APPROVED", "This request has already been approved.");
     }
-    return Response.json(result.request, { status: 202 });
+    if (result.status === "failed") {
+      return apiError(502, "GENERATION_FAILED", result.message);
+    }
+    if (result.status === "queued") {
+      return Response.json({
+        ...result.request,
+        request: result.request,
+        queued: true,
+        mode: "inngest",
+      }, { status: 202 });
+    }
+    return Response.json({
+      ...result.request,
+      request: result.request,
+      queued: false,
+      mode: "sync",
+      course: result.course,
+    });
   } catch {
     return apiError(503, "GENERATION_UNAVAILABLE", "Draft generation could not be started. Please try again.");
   }
