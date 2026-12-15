@@ -221,6 +221,18 @@ function CourseStudioCard({
   );
   const [pending, setPending] = useState(false);
 
+  const [review,setReview] = useState<{revision:string;issues:string[];lessons:Array<{id:string;module:string;title:string;topics:string[];videos:{id:string;title:string}[];bank:unknown;prompt:string|null;rubric:unknown}>}|null>(null);
+  async function checkMaterials() {
+    setPending(true);
+    setReview(null);
+    try {
+      const response = await fetch("/api/admin/courses/"+encodeURIComponent(course.id)+"/publish",{cache:"no-store"});
+      if (!response.ok) throw Error();
+      setReview(await response.json());
+    } catch {onNotify("Could not review course materials.",false);}
+    finally {setPending(false);}
+  }
+
   function togglePlugin(plugin: AllowedPlugin) {
     setPlugins((current) =>
       current.includes(plugin) ? current.filter((item) => item !== plugin) : [...current, plugin]);
@@ -296,6 +308,7 @@ function CourseStudioCard({
           has_dual_track: dualTrack,
           missions: payloadMissions,
           is_published: true,
+          reviewed:true, review_revision:review?.revision,
         }),
       });
       const result = await response.json().catch(() => null);
@@ -431,13 +444,26 @@ function CourseStudioCard({
           </div>
         </div>
 
+        <button type="button" className={styles.button} disabled={pending} onClick={()=>void checkMaterials()}>Review course materials</button>
+        {review && <div className="max-h-96 overflow-auto break-words rounded border border-white/15 p-4">
+          <p role="status">{review.issues.length} issues · {review.lessons.length} items</p>
+          {review.issues.map((issue,i)=><p key={i} className="text-amber-300">{issue}</p>)}
+          {review.lessons.map(lesson=><details key={lesson.id} className="border-t border-white/10 py-2">
+            <summary>{lesson.module} / {lesson.title}</summary>
+            <p>{lesson.topics?.join(" · ")}</p>
+            {lesson.videos.map(v=><a className="block text-emerald-300 underline" key={v.id} target="_blank" rel="noreferrer" href={"https://www.youtube.com/watch?v="+encodeURIComponent(v.id)}>{v.title}</a>)}
+            <p>{lesson.prompt}</p>
+            {Boolean(lesson.bank || lesson.rubric) && <pre className="whitespace-pre-wrap">{JSON.stringify(lesson.bank ?? lesson.rubric,null,2)}</pre>}
+          </details>)}
+        </div>}
+        {review && !review.issues.length && <label><input required type="checkbox" key={review.revision}/> I checked topic coverage, video language, answers and grading rubrics.</label>}
         <div className={styles.buttonRow}>
           <button
             type="submit"
             className={`${styles.button} ${styles.buttonEmerald}`}
-            disabled={pending}
+            disabled={pending || !review || review.issues.length>0}
           >
-            {pending ? "Publishing…" : "Save & publish"}
+            {pending ? "Checking…" : "Save & publish"}
           </button>
         </div>
       </form>

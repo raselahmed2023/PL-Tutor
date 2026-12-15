@@ -1,4 +1,4 @@
-import { eq } from "drizzle-orm";
+import { and, desc, eq, gte } from "drizzle-orm";
 import { assignments, assignmentSubmissions, db, modules, moduleItems } from "@/db";
 import { apiError } from "@/server/api-skeleton";
 import { getSession } from "@/server/auth-guards";
@@ -37,7 +37,8 @@ export async function POST(request: Request, { params }: { params: Promise<{ id:
   const enrollment = await findActiveEnrollment(session.user.id, assignment.courseId);
   if (!enrollment) return apiError(403, "NOT_ENROLLED", "Enroll in this course to submit its work.");
   const schedule = await getItemSchedule(session.user.id, assignment.moduleItemId).catch(() => null);
-  if (schedule?.homeworkLock) {
+  if (!schedule || schedule.unlockAt.getTime() > Date.now()) return apiError(403, "LOCKED", "This lesson is still locked.");
+  if (schedule.homeworkLock) {
     return apiError(403, "HOMEWORK_REQUIRED", schedule.homeworkLock.message);
   }
 
@@ -54,7 +55,14 @@ export async function POST(request: Request, { params }: { params: Promise<{ id:
   }
 
   try {
-    const [created] = await db.insert(assignmentSubmissions).values({
+    const [created] = await db.transaction(async tx => {
+      await tx.select({id:assignments.id}).from(assignments).where(eq(assignments.id,id)).for("update");
+      const [latest] = await tx.select({status:assignmentSubmissions.adminStatus}).from(assignmentSubmissions)
+        .where(and(eq(assignmentSubmissions.assignmentId,id),eq(assignmentSubmissions.userId,session.user.id),
+          gte(assignmentSubmissions.createdAt,enrollment.startedAt)))
+        .orderBy(desc(assignmentSubmissions.createdAt),desc(assignmentSubmissions.id)).limit(1);
+      if (latest && latest.status !== "revision_requested") return [];
+      return tx.insert(assignmentSubmissions).values({
       assignmentId: assignment.id,
       userId: session.user.id,
       submissionUrl: submissionUrl.value,
@@ -66,6 +74,8 @@ export async function POST(request: Request, { params }: { params: Promise<{ id:
       createdAt: assignmentSubmissions.createdAt,
     });
 
+    });
+    if (!created) return apiError(409,"ALREADY_SUBMITTED","Wait for a revision request before resubmitting.");
     return Response.json({
       submission_id: created.id,
       admin_status: created.adminStatus,

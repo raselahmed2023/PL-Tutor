@@ -46,7 +46,7 @@ export async function POST(request: Request, { params }: { params: Promise<{ id:
   if (!snapshot.length) return apiError(503, "QUIZ_UNAVAILABLE", "This quiz has no questions.");
 
   const enrollment = await findActiveEnrollment(session.user.id, attempt.courseId);
-  if (!enrollment) return apiError(403, "NOT_ENROLLED", "Enroll in this course to submit its quiz.");
+  if (!enrollment || attempt.startedAt < enrollment.startedAt) return apiError(403, "NOT_ENROLLED", "Enroll in this course to submit its quiz.");
 
   const now = new Date();
   const QUIZ_DURATION_MS = 20 * 60 * 1000;
@@ -69,13 +69,14 @@ export async function POST(request: Request, { params }: { params: Promise<{ id:
 
   try {
     const awardedGems = await db.transaction(async (tx) => {
-      await tx.update(quizAttempts).set({
+      const [saved] = await tx.update(quizAttempts).set({
         answers,
         scorePercent: score,
         status: passed ? "passed" : "failed",
         submittedAt: now,
         cooldownUntil,
-      }).where(eq(quizAttempts.id, attempt.id));
+      }).where(and(eq(quizAttempts.id, attempt.id),eq(quizAttempts.status,"in_progress"))).returning({id:quizAttempts.id});
+      if (!saved) return null;
 
       if (!passed) return 0;
 
@@ -93,6 +94,7 @@ export async function POST(request: Request, { params }: { params: Promise<{ id:
       return credited ? 25 : 0;
     });
 
+    if (awardedGems === null) return apiError(409,"ATTEMPT_CLOSED","This attempt was already graded.");
     const certificate = passed
       ? await issueCertificateIfEligible(session.user.id, attempt.courseId).catch(() => null)
       : null;

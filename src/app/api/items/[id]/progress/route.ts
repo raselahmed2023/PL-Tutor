@@ -27,10 +27,12 @@ export async function PATCH(request: Request, { params }: { params: Promise<{ id
 
   const schedule = await getItemSchedule(session.user.id, id).catch(() => null);
   if (!schedule) return apiError(404, "ITEM_NOT_FOUND", "This lesson is unavailable.");
+  if (!schedule || schedule.unlockAt.getTime() > Date.now()) return apiError(403, "LOCKED", "This lesson is still locked.");
   if (schedule.homeworkLock) {
     return apiError(403, "HOMEWORK_REQUIRED", schedule.homeworkLock.message);
   }
 
+  if (["quiz","assignment","project","capstone"].includes(schedule.itemType)) return apiError(400, "GRADED", "Use the assessment form.");
   const [learner] = await db.select({ timezone: user.timezone }).from(user).where(eq(user.id, session.user.id));
   const now = new Date();
 

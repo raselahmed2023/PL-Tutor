@@ -1,4 +1,4 @@
-import { and, desc, eq } from "drizzle-orm";
+import { and, desc, eq, gte } from "drizzle-orm";
 import { db, modules, moduleItems, quizAttempts, quizzes } from "@/db";
 import { apiError } from "@/server/api-skeleton";
 import { getSession } from "@/server/auth-guards";
@@ -27,13 +27,14 @@ export async function POST(_request: Request, { params }: { params: Promise<{ id
   const enrollment = await findActiveEnrollment(session.user.id, quiz.courseId);
   if (!enrollment) return apiError(403, "NOT_ENROLLED", "Enroll in this course to take its quiz.");
   const schedule = await getItemSchedule(session.user.id, quiz.moduleItemId).catch(() => null);
-  if (schedule?.homeworkLock) {
+  if (!schedule || schedule.unlockAt.getTime() > Date.now()) return apiError(403, "LOCKED", "This lesson is still locked.");
+  if (schedule.homeworkLock) {
     return apiError(403, "HOMEWORK_REQUIRED", schedule.homeworkLock.message);
   }
 
   const [recent] = await db.select({ cooldownUntil: quizAttempts.cooldownUntil })
     .from(quizAttempts)
-    .where(and(eq(quizAttempts.userId, session.user.id), eq(quizAttempts.quizId, quiz.id)))
+    .where(and(eq(quizAttempts.userId, session.user.id), eq(quizAttempts.quizId, quiz.id), gte(quizAttempts.startedAt, enrollment.startedAt)))
     .orderBy(desc(quizAttempts.startedAt)).limit(1);
   if (recent?.cooldownUntil && recent.cooldownUntil.getTime() > Date.now()) {
     return Response.json({

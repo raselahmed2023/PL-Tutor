@@ -1,4 +1,4 @@
-import { Document, Image, Page, Path, renderToBuffer, StyleSheet, Svg, Text, View } from "@react-pdf/renderer";
+import { Document, Image as PdfImage, Page, Path, renderToBuffer, StyleSheet, Svg, Text, View } from "@react-pdf/renderer";
 
 export interface CertificatePdfData {
   trackingNumber: string;
@@ -248,7 +248,7 @@ export function CertificatePdfDocument({ data }: { data: CertificatePdfData }) {
               </View>
             </View>
             <View style={styles.tracking}>
-              <Image src={data.qrDataUrl} style={styles.qr} />
+              <PdfImage src={data.qrDataUrl} style={styles.qr} />
               <Text style={styles.trackingLabel}>VERIFICATION RECORD</Text>
               <Text style={styles.trackingNo}>{data.trackingNumber}</Text>
               <Text style={styles.hash}>{data.sha256Hash}</Text>

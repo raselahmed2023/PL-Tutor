@@ -57,7 +57,8 @@ export function CourseCatalogGrid({
               </div>
             </div>
             <div className="flex shrink-0 flex-wrap items-center gap-2 md:flex-col md:items-stretch">
-              <EnrollButton slug={course.slug} enrolled={enrolled} compact />
+              {!enrolled && enrolledCourseIds.length >= 3 ? <Link href="/dashboard">Manage your three active courses</Link> :
+                <EnrollButton slug={course.slug} enrolled={enrolled} compact />}
               <Link
                 href={`/courses/${encodeURIComponent(course.slug)}`}
                 className="inline-flex items-center justify-center rounded-lg border border-white/15 px-3 py-1.5 text-xs font-medium text-zinc-300 transition hover:border-emerald-500/50 hover:text-emerald-200"

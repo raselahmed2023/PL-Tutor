@@ -1,5 +1,5 @@
 import { createHash, randomInt } from "node:crypto";
-import { and, desc, eq, inArray, isNotNull, isNull } from "drizzle-orm";
+import { and, desc, eq, gte, inArray, isNotNull, isNull } from "drizzle-orm";
 import {
   assignments,
   assignmentSubmissions,
@@ -196,7 +196,7 @@ export async function issueCertificateIfEligible(userId: string, courseId: strin
         scorePercent: quizAttempts.scorePercent,
       }).from(quizAttempts)
         .where(and(
-          eq(quizAttempts.userId, userId),
+          eq(quizAttempts.userId, userId), gte(quizAttempts.startedAt, enrollment.startedAt),
           inArray(quizAttempts.quizId, quizRows.map((quiz) => quiz.quizId)),
         ))
     : [];
@@ -236,7 +236,7 @@ export async function issueCertificateIfEligible(userId: string, courseId: strin
     demoUrl: assignmentSubmissions.demoUrl,
   }).from(assignmentSubmissions)
     .where(and(
-      eq(assignmentSubmissions.userId, userId),
+      eq(assignmentSubmissions.userId, userId), gte(assignmentSubmissions.createdAt, enrollment.startedAt),
       inArray(assignmentSubmissions.assignmentId, capstoneRows.map((row) => row.id)),
       eq(assignmentSubmissions.adminStatus, "approved"),
     ))

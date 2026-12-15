@@ -1,21 +1,34 @@
 "use client";
-import { useEffect, useState } from "react";
+import { useSyncExternalStore } from "react";
 
 type Config = { provider: "gemini" | "openai" | "anthropic"; key: string };
 const storageKey = "pl:byok";
-
+function subscribe(notify: () => void) {
+  window.addEventListener("storage", notify);
+  window.addEventListener(storageKey, notify);
+  return () => {
+    window.removeEventListener("storage", notify);
+    window.removeEventListener(storageKey, notify);
+  };
+}
+function read() {
+  try { return localStorage.getItem(storageKey); } catch { return null; }
+}
+function parse(raw: string | null): Config | null {
+  try {
+    const value = JSON.parse(raw ?? "null");
+    if (value && ["gemini","openai","anthropic"].includes(value.provider) && typeof value.key === "string") return value;
+  } catch { /* Ignore malformed entries. */ }
+  return null;
+}
 export function useByokConfig() {
-  const [config, setConfig] = useState<Config | null>(null);
-  useEffect(() => {
-    try {
-      const value = JSON.parse(localStorage.getItem(storageKey) ?? "null");
-      if (value && ["gemini", "openai", "anthropic"].includes(value.provider) && typeof value.key === "string") setConfig(value);
-    } catch { /* Private browsing may disable storage. */ }
-  }, []);
+  const raw = useSyncExternalStore(subscribe, read, () => null);
   function save(value: Config | null) {
-    setConfig(value);
-    if (value) localStorage.setItem(storageKey, JSON.stringify(value));
-    else localStorage.removeItem(storageKey);
+    try {
+      if (value) localStorage.setItem(storageKey, JSON.stringify(value));
+      else localStorage.removeItem(storageKey);
+      window.dispatchEvent(new Event(storageKey));
+    } catch { /* Browser storage is disabled. */ }
   }
-  return { config, save };
+  return {config: parse(raw), save};
 }

@@ -1,5 +1,6 @@
 "use client";
 
+import { Rubric } from "../workspace/Rubric";
 import { useState } from "react";
 import type { AdminSubmission, ReviewResponse } from "./types";
 import { formatAdminDate } from "./format";
@@ -132,6 +133,7 @@ function SubmissionReviewCard({
         </div>
       </div>
 
+      <Rubric value={submission.rubric}/>
       <p className={styles.muted}><strong>Prompt:</strong> {submission.prompt}</p>
 
       <div data-allow-copy="true" className={styles.cardList}>
@@ -200,7 +202,7 @@ function SubmissionReviewCard({
         <button
           type="button"
           className={`${styles.button} ${styles.buttonEmerald}`}
-          disabled={pending !== null}
+          disabled={pending !== null || submission.admin_status !== "pending"}
           onClick={() => void review("approved")}
         >
           {pending === "approved" ? "Approving…" : "Approve"}
@@ -208,7 +210,7 @@ function SubmissionReviewCard({
         <button
           type="button"
           className={`${styles.button} ${styles.buttonAmber}`}
-          disabled={pending !== null}
+          disabled={pending !== null || submission.admin_status !== "pending"}
           onClick={() => void review("revision_requested")}
         >
           {pending === "revision_requested" ? "Saving…" : "Request revision"}

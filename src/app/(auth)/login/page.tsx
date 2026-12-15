@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { redirect } from "next/navigation";
 import { AcademyEmblem } from "@/components/layout/AcademyEmblem";
 import { SignInButtons } from "@/components/layout/SignInButtons";
@@ -15,7 +16,13 @@ export default async function LoginPage({ searchParams }: PageProps<"/login">) {
 
   if (session) {
     if (enrollSlug) {
-      await enrollInCourse(session.user.id, enrollSlug).catch(() => null);
+      const result = await enrollInCourse(session.user.id, enrollSlug).catch(() => null);
+      if (!result || !["ok", "already_enrolled"].includes(result.status)) {
+        return <main className="mx-auto max-w-lg p-10"><p role="alert">{result?.status === "limit_reached"
+          ? "All three slots are in use. Finish or cancel a course first."
+          : "Enrollment failed. Check the course and try again."}</p>
+          <Link href="/dashboard" className="text-emerald-300">My courses</Link></main>;
+      }
       redirect("/dashboard");
     }
     if (intent === "syllabus") redirect("/dashboard?tab=request#course-request");

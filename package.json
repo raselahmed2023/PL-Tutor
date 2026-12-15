@@ -7,12 +7,14 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint .",
+    "test": "node --import tsx --test tests/*.test.ts",
     "db:generate": "drizzle-kit generate",
     "db:migrate": "drizzle-kit migrate",
     "db:push": "drizzle-kit push",
     "db:studio": "drizzle-kit studio",
-    "db:seed": "tsx src/db/seed.ts",
-    "db:resync-videos": "tsx src/db/resync-youtube-links.ts",
+    "db:seed": "node --import tsx src/db/seed.ts",
+    "db:resync-videos": "node --import tsx src/db/resync-youtube-links.ts",
+    "db:review": "node --import tsx src/db/course-review.ts",
     "typecheck": "next typegen && tsc --noEmit"
   },
   "dependencies": {
