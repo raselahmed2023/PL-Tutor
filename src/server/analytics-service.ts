@@ -1,4 +1,4 @@
-import { and, desc, eq, inArray } from "drizzle-orm";
+import { and, desc, eq, gte, inArray } from "drizzle-orm";
 import {
   assignmentSubmissions,
   assignments,
@@ -304,7 +304,9 @@ export async function getAnalyticsDashboard(userId: string): Promise<AnalyticsDa
         .innerJoin(assignments, eq(assignments.id, assignmentSubmissions.assignmentId))
         .innerJoin(moduleItems, eq(moduleItems.id, assignments.moduleItemId))
         .innerJoin(courses, eq(courses.id, assignments.courseId))
+        .innerJoin(enrollments,and(eq(enrollments.courseId,assignments.courseId),inArray(enrollments.id,activeEnrollmentIds)))
         .where(and(
+          gte(assignmentSubmissions.createdAt,enrollments.startedAt),
           eq(assignmentSubmissions.userId, userId),
           inArray(assignments.courseId, activeCourseIds),
         ))
@@ -344,7 +346,9 @@ export async function getAnalyticsDashboard(userId: string): Promise<AnalyticsDa
         .innerJoin(moduleItems, eq(moduleItems.id, quizzes.moduleItemId))
         .innerJoin(modules, eq(modules.id, moduleItems.moduleId))
         .innerJoin(courses, eq(courses.id, modules.courseId))
+        .innerJoin(enrollments,and(eq(enrollments.courseId,modules.courseId),inArray(enrollments.id,activeEnrollmentIds)))
         .where(and(
+          gte(quizAttempts.startedAt,enrollments.startedAt),
           eq(quizAttempts.userId, userId),
           inArray(modules.courseId, activeCourseIds),
         ))

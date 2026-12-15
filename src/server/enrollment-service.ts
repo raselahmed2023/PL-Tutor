@@ -76,6 +76,7 @@ export async function cancelEnrollment(userId: string, slug: string): Promise<Ca
     .where(and(
       eq(enrollments.userId, userId),
       eq(enrollments.courseId, course.id),
+      isNull(enrollments.completedAt),
       isNull(enrollments.softCancelledAt),
     )).returning({ id: enrollments.id });
   return cancelled ? { status: "ok" } : { status: "not_enrolled" };
@@ -98,6 +99,7 @@ export async function setSelectedTrack(userId: string, slug: string, track: unkn
     .where(and(
       eq(enrollments.userId, userId),
       eq(enrollments.courseId, course.id),
+      isNull(enrollments.completedAt),
       isNull(enrollments.softCancelledAt),
     )).returning({ id: enrollments.id });
   return updated ? { status: "ok" } : { status: "not_enrolled" };

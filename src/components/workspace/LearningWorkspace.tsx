@@ -63,6 +63,12 @@ export function LearningWorkspace({data}: {data:WorkspaceData}) {
   const index = items.findIndex(i => i.id === item?.id);
   const previous = items.slice(0,index).filter(i => i.unlocked).at(-1);
   const next = items[index+1];
+  useEffect(() => {
+    const upcoming = items.filter(i=>!i.unlocked && !i.lockReason).map(i=>Date.parse(i.unlockAt)).filter(t=>t>Date.now());
+    if (!upcoming.length) return;
+    const timer = window.setTimeout(()=>router.refresh(),Math.min(2147483647,Math.min(...upcoming)-Date.now()+300));
+    return ()=>window.clearTimeout(timer);
+  },[items,router]);
   const path = "/api/courses/"+encodeURIComponent(data.course.slug);
   const refresh = () => transition(() => router.refresh());
   async function save(url:string,method:string,body?:unknown) {
@@ -97,7 +103,7 @@ export function LearningWorkspace({data}: {data:WorkspaceData}) {
         {item ? <>
           <InlineStageRenderer key={item.id} item={item} nextItem={next} submitting={busy || refreshing}
             onHomeworkSubmit={item.assignment ? payload => save("/api/assignments/"+item.assignment!.id+"/submit","POST",payload) : undefined}
-            onQuizSubmitted={refresh}
+            onQuizSubmitted={()=>{select(item.id);refresh();}}
             onPrevious={previous ? () => go(previous.id) : undefined}
             onNext={next?.unlocked ? () => go(next.id) : undefined}/>
           <div className="mt-4 flex flex-wrap items-center gap-3">

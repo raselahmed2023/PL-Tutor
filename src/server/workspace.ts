@@ -439,7 +439,7 @@ export async function getWorkspace(userId: string, slug: string): Promise<Worksp
     })));
   }
 
-  const submittedAssignmentIds = new Set(latestSubmission.keys());
+  const submittedAssignmentIds = new Set([...latestSubmission].filter(([,s])=>s.adminStatus !== "revision_requested").map(([id])=>id));
   const coreHomeworkGate = computeSequentialHomeworkGate(coreModules, gateItemsByModule, submittedAssignmentIds);
   const bonusHomeworkGate = computeSequentialHomeworkGate(bonusModules, gateItemsByModule, submittedAssignmentIds);
   const homeworkLockByItem = new Map([...coreHomeworkGate.lockByItemId, ...bonusHomeworkGate.lockByItemId]);
@@ -594,7 +594,8 @@ export async function getItemSchedule(userId: string, itemId: string): Promise<I
   if (!enrollment) return null;
 
   const [course] = await db.select({ hasDualTrack: courses.hasDualTrack, slug: courses.slug }).from(courses)
-    .where(eq(courses.id, row.courseId));
+    .where(and(eq(courses.id, row.courseId),eq(courses.isPublished,true)));
+  if (!course) return null;
   const [learner] = await db.select({ timezone: user.timezone }).from(user).where(eq(user.id, userId));
   const timeZone = safeTimeZone(learner?.timezone);
 
@@ -624,11 +625,12 @@ export async function getItemSchedule(userId: string, itemId: string): Promise<I
     .innerJoin(modules, eq(modules.id, moduleItems.moduleId))
     .where(eq(modules.courseId, row.courseId));
   const assignmentIdByItem = new Map(assignmentRows.map((entry) => [entry.moduleItemId, entry.id]));
-  const submissionRows = await db.select({ assignmentId: assignmentSubmissions.assignmentId })
+  const submissionRows = await db.selectDistinctOn([assignmentSubmissions.assignmentId],{ assignmentId: assignmentSubmissions.assignmentId, status:assignmentSubmissions.adminStatus })
     .from(assignmentSubmissions)
     .innerJoin(assignments, eq(assignments.id, assignmentSubmissions.assignmentId))
-    .where(and(eq(assignmentSubmissions.userId, userId), gte(assignmentSubmissions.createdAt, enrollment.startedAt), eq(assignments.courseId, row.courseId)));
-  const submittedAssignmentIds = new Set(submissionRows.map((entry) => entry.assignmentId));
+    .where(and(eq(assignmentSubmissions.userId, userId), gte(assignmentSubmissions.createdAt, enrollment.startedAt), eq(assignments.courseId, row.courseId)))
+    .orderBy(assignmentSubmissions.assignmentId,desc(assignmentSubmissions.createdAt),desc(assignmentSubmissions.id));
+  const submittedAssignmentIds = new Set(submissionRows.filter(s=>s.status !== "revision_requested").map((entry) => entry.assignmentId));
   const earlyRows = await db.select({
     moduleItemId: itemProgress.moduleItemId, earlyUnlockHours: itemProgress.earlyUnlockHours,
   }).from(itemProgress).where(eq(itemProgress.enrollmentId, enrollment.id));

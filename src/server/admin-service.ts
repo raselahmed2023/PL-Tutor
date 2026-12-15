@@ -378,6 +378,7 @@ export async function publishCourse(courseId: string, body: Record<string, unkno
 
   try {
     await db.transaction(async (tx) => {
+      await tx.select({id:courses.id}).from(courses).where(eq(courses.id,courseId)).for("update");
       if (updates.isPublished && (await courseQuality(courseId,tx)).revision !== body.review_revision) {
         throw new Error("Course changed after review");
       }

@@ -5,14 +5,12 @@ import { badges, certificates, courses, db, user } from "@/db";
 import { safeTimeZone } from "@/server/drip-engine";
 import { listActiveEnrollments } from "@/server/enrollment-service";
 import { getSession } from "@/server/auth-guards";
+import { interleaveCurriculumItems } from "@/lib/curriculum";
 import { getWorkspace, type WorkspaceModule } from "@/server/workspace";
 
 function isItemDone(item: WorkspaceModule["items"][number], moduleQuizPassed: boolean) {
-  if (item.progress?.isCompleted) return true;
   if (item.assignment) return item.submission?.adminStatus === "approved";
-  if (item.itemType === "quiz" && moduleQuizPassed) return true;
-
-  return false;
+  return item.quiz ? moduleQuizPassed : !!item.progress?.isCompleted;
 }
 
 function summarizeCourse(
@@ -30,10 +28,9 @@ function summarizeCourse(
     completedItems += done;
     if (mod.items.length > 0 && done === mod.items.length) modulesCompleted += 1;
   }
-  const allItems = coreModules.flatMap((mod) => mod.items.map((item) => ({ item, mod })));
+  const allItems = coreModules.flatMap((mod) => interleaveCurriculumItems(mod.items).map((item) => ({ item, mod })));
   const currentStep = allItems.find(({ item, mod }) =>
-    !isItemDone(item, mod.quizPassed) && item.unlocked && (item.itemType === "class" || item.itemType === "conceptual_session"))?.item
-    ?? allItems.find(({ item, mod }) => !isItemDone(item, mod.quizPassed) && item.unlocked)?.item
+    !isItemDone(item, mod.quizPassed) && item.unlocked && item.submission?.adminStatus !== "pending")?.item
     ?? null;
   const nextLockedClass = allItems.find(({ item, mod }) =>
     item.itemType === "class"
@@ -80,7 +77,7 @@ export default async function DashboardPage({ searchParams }: PageProps<"/dashbo
   }).from(user).where(eq(user.id, session.user.id)).limit(1);
   if (!profile) redirect("/login");
 
-  const activeEnrollments = await listActiveEnrollments(session.user.id).catch(() => []);
+  const activeEnrollments = await listActiveEnrollments(session.user.id);
 
 
   const [certificateRows, badgeRows] = await Promise.all([
@@ -93,8 +90,7 @@ export default async function DashboardPage({ searchParams }: PageProps<"/dashbo
         }).from(certificates)
           .innerJoin(courses, eq(courses.id, certificates.courseId))
           .where(eq(certificates.userId, session.user.id))
-          .orderBy(desc(certificates.issuedAt))
-    ,
+          .orderBy(desc(certificates.issuedAt)),
     db.select({
       id: badges.id,
       courseTitle: courses.title,
@@ -108,23 +104,11 @@ export default async function DashboardPage({ searchParams }: PageProps<"/dashbo
 
   const certificateByCourse = new Map(certificateRows.map((row) => [row.courseId, row.trackingNumber]));
 
-  const courseCards: DashboardCourseCard[] = [];
-  for (const enrollment of activeEnrollments) {
-    const workspace = await getWorkspace(session.user.id, enrollment.slug).catch(() => null);
-    if (!workspace || workspace.status !== "ok") continue;
-    courseCards.push(summarizeCourse(
-      {
-        courseId: enrollment.courseId,
-        slug: enrollment.slug,
-        code: enrollment.code,
-        title: enrollment.title,
-        category: enrollment.category,
-        totalHours: enrollment.totalHours,
-      },
-      workspace.data.modules,
-      certificateByCourse.get(enrollment.courseId) ?? null,
-    ));
-  }
+  const courseCards = await Promise.all(activeEnrollments.map(async enrollment => {
+    const workspace = await getWorkspace(session.user.id, enrollment.slug);
+    return summarizeCourse(enrollment, workspace.status === "ok" ? workspace.data.modules : [],
+      certificateByCourse.get(enrollment.courseId) ?? null);
+  }));
 
   const data: DashboardData = {
     user: {

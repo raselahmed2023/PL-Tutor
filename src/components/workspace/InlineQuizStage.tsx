@@ -160,6 +160,9 @@ export function InlineQuizStage({
   async function startQuiz() {
     if (!quizId || starting) return;
     setStarting(true);
+    setTerminated(false);
+    setResult(null);
+    setActiveAttemptId(null);
     setError(null);
     try {
       const response = await fetch(`/api/quizzes/${quizId}/start`, {
@@ -212,10 +215,10 @@ export function InlineQuizStage({
         </span>
       </header>
 
-      {!activeAttemptId && (
+      {(!activeAttemptId || terminated || (result && !result.passed)) && (
         <div className={styles.section}>
           <p>
-            20 high-rigor multiple-choice questions · 20-minute time limit · {threshold}% pass gate.
+            20 multiple-choice questions · 20-minute time limit · {threshold}% pass gate.
             Leaving the tab terminates the attempt with a 10-minute cooldown.
           </p>
           <button type="button" className={`${styles.button} ${styles.nextButton}`} onClick={() => void startQuiz()} disabled={starting || !quizId}>

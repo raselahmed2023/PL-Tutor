@@ -34,3 +34,31 @@ test("Day 1 instant, Day 2 at 21:00 Dhaka",()=>{
   assert.deepEqual(computeUnlockAt(1,start,"Asia/Dhaka"),start);
   assert.equal(computeUnlockAt(2,start,"Asia/Dhaka").toISOString(),"2026-12-16T15:00:00.000Z");
 });
+
+test("YouTube selection skips non-embeddable and previously used lectures",async t=>{
+  const {sourceClassVideos,auditYouTubeVideos}=await import("../src/server/youtube-sourcer");
+  const previous=process.env.YOUTUBE_API_KEY;
+  process.env.YOUTUBE_API_KEY="fixture-only";
+  t.after(()=>{
+    if (previous===undefined) delete process.env.YOUTUBE_API_KEY;
+    else process.env.YOUTUBE_API_KEY=previous;
+  });
+  const ids=["notAllowed1","alreadyUsed","suitable123"];
+  t.mock.method(globalThis,"fetch",async (url:URL)=>{
+    if (url.pathname.endsWith("/search")) {
+      assert.equal(url.searchParams.get("videoEmbeddable"),"true");
+      return Response.json({items:ids.map(videoId=>({id:{videoId}}))});
+    }
+    return Response.json({items:url.searchParams.get("id")!.split(",").map(id=>({
+      id, snippet:{title:"Relational algebra and outer joins",channelTitle:"Example",defaultAudioLanguage:"en"},
+      status:{privacyStatus:"public",embeddable:id!==ids[0]},contentDetails:{duration:"PT100M"}
+    }))});
+  });
+  const result=await sourceClassVideos({title:"SQL joins",requiredLanguage:"English",
+    topicBullets:["outer joins","relational algebra"],excludeVideoIds:[ids[1]]});
+  assert.equal(result.mode,"single");
+  assert.deepEqual(result.videos.map(v=>v.videoId),[ids[2]]);
+  const checks=await auditYouTubeVideos(ids);
+  assert.equal(checks.get(ids[0])?.available,false);
+  assert.equal(checks.get(ids[2])?.available,true);
+});
