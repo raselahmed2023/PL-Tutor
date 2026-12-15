@@ -4,6 +4,7 @@ import { apiError } from "@/server/api-skeleton";
 import { getSession } from "@/server/auth-guards";
 import { findActiveEnrollment } from "@/server/enrollment-service";
 import { buildSnapshot, parseQuestionBank, publicQuestions } from "@/server/quiz-service";
+import { getItemSchedule } from "@/server/workspace";
 
 export async function POST(_request: Request, { params }: { params: Promise<{ id: string }> }) {
   const session = await getSession();
@@ -12,6 +13,7 @@ export async function POST(_request: Request, { params }: { params: Promise<{ id
 
   const [quiz] = await db.select({
     id: quizzes.id,
+    moduleItemId: quizzes.moduleItemId,
     passThreshold: quizzes.passThreshold,
     questionBank: quizzes.questionBank,
     courseId: modules.courseId,
@@ -24,6 +26,10 @@ export async function POST(_request: Request, { params }: { params: Promise<{ id
 
   const enrollment = await findActiveEnrollment(session.user.id, quiz.courseId);
   if (!enrollment) return apiError(403, "NOT_ENROLLED", "Enroll in this course to take its quiz.");
+  const schedule = await getItemSchedule(session.user.id, quiz.moduleItemId).catch(() => null);
+  if (schedule?.homeworkLock) {
+    return apiError(403, "HOMEWORK_REQUIRED", schedule.homeworkLock.message);
+  }
 
   const [recent] = await db.select({ cooldownUntil: quizAttempts.cooldownUntil })
     .from(quizAttempts)
@@ -45,11 +51,14 @@ export async function POST(_request: Request, { params }: { params: Promise<{ id
     quizId: quiz.id,
     questionsSnapshot: snapshot,
     status: "in_progress",
-  }).returning({ id: quizAttempts.id });
+  }).returning({ id: quizAttempts.id, startedAt: quizAttempts.startedAt });
 
   return Response.json({
     attempt_id: attempt.id,
+    started_at: attempt.startedAt.toISOString(),
+    duration_seconds: 20 * 60,
     pass_threshold: quiz.passThreshold,
+    question_count: snapshot.length,
     questions: publicQuestions(snapshot),
   }, { headers: { "Cache-Control": "no-store" } });
 }

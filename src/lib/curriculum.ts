@@ -1,0 +1,52 @@
+type TypedItem = {
+  itemType?: string;
+  item_type?: string;
+};
+
+export function curriculumItemType(item: TypedItem) {
+  return item.itemType ?? item.item_type ?? "";
+}
+
+function isClassItem(item: TypedItem) {
+  const type = curriculumItemType(item);
+  return type === "class" || type === "conceptual_session";
+}
+
+function isAssignmentItem(item: TypedItem) {
+  return curriculumItemType(item) === "assignment";
+}
+
+export function interleaveCurriculumItems<T extends TypedItem>(items: T[]): T[] {
+  const assignments = items.filter(isAssignmentItem);
+  if (!assignments.length) return items;
+
+  const alreadyInterleaved = items.every((item, index) => {
+    if (!isAssignmentItem(item)) return true;
+    return index > 0 && isClassItem(items[index - 1]);
+  });
+  if (alreadyInterleaved) return items;
+
+  const nonAssignments = items.filter((item) => !isAssignmentItem(item));
+  const classCount = nonAssignments.filter(isClassItem).length;
+  if (!classCount) return items;
+
+  const result: T[] = [];
+  let assignmentIndex = 0;
+  let classOrdinal = 0;
+
+  for (const item of nonAssignments) {
+    result.push(item);
+    if (!isClassItem(item)) continue;
+    classOrdinal += 1;
+    const targetAssignments = Math.ceil((classOrdinal * assignments.length) / classCount);
+    while (assignmentIndex < targetAssignments) {
+      result.push(assignments[assignmentIndex]);
+      assignmentIndex += 1;
+    }
+  }
+  while (assignmentIndex < assignments.length) {
+    result.push(assignments[assignmentIndex]);
+    assignmentIndex += 1;
+  }
+  return result;
+}

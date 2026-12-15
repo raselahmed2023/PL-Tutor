@@ -93,7 +93,7 @@ const quizQuestionSchema = z.object({
 const pass2Schema = z.object({
   quizzes: z.array(z.object({
     module_index: z.number().int().min(0),
-    questions: z.array(quizQuestionSchema).min(12).max(15),
+    questions: z.array(quizQuestionSchema).min(20).max(25),
   })).optional().default([]),
   assignments: z.array(z.object({
     module_index: z.number().int().min(0),
@@ -289,7 +289,7 @@ function fallbackQuizBank(mod: ModuleBlueprint): BankQuestion[] {
     ? unique
     : [...unique, "Core mental model", "Hands-on implementation", "Debugging production failures", "Evaluation and iteration"];
 
-  return Array.from({ length: 12 }, (_, index) => {
+  return Array.from({ length: 20 }, (_, index) => {
     const correct = pool[index % pool.length];
     const distractors: string[] = [];
     for (let offset = 1; offset < pool.length && distractors.length < 3; offset += 1) {
@@ -525,7 +525,7 @@ Return ONLY one strict JSON object with this shape:
 }
 
 Rules:
-- For every module that contains a quiz item, produce 12-15 high-rigor multiple-choice questions in "quizzes" with 4 distinct options and 0-based correct_index.
+- For every module that contains a quiz item, produce 20-25 high-rigor multiple-choice questions in "quizzes" with 4 distinct options and 0-based correct_index.
 - For every assignment, project, and capstone item, produce a detailed prompt and a grading rubric whose points total 100.
 - module_index and item_index are 0-based indices into the provided course blueprint arrays.
 - Return JSON only, no markdown commentary.`;
@@ -612,10 +612,7 @@ async function mapLimit<T, R>(items: T[], limit: number, task: (item: T, index: 
   return results;
 }
 
-async function sourceCourseVideos(
-  blueprint: CourseBlueprint,
-  preferredLanguage: string,
-) {
+async function sourceCourseVideos(blueprint: CourseBlueprint) {
   const tasks: Array<{ key: string; item: ItemBlueprint; moduleTitle: string }> = [];
   blueprint.modules.forEach((mod, moduleIndex) => {
     mod.items.forEach((item, itemIndex) => {
@@ -632,7 +629,6 @@ async function sourceCourseVideos(
     const result = await sourceClassVideos({
       title: `${task.item.title} — ${task.moduleTitle}`,
       topicBullets: task.item.topic_bullets,
-      preferredLanguage,
       targetDurationMinutes: task.item.target_duration_minutes ?? 120,
     }).catch((): SourcedClassVideos => ({
       mode: "fallback",
@@ -717,7 +713,7 @@ export async function generateCourseFromRequest(
     const { blueprint } = await generatePass1(request, sourceText);
     const pass2 = await generatePass2(blueprint);
     const preferredLanguage = request.preferredLanguage || blueprint.language;
-    const sourcedVideos = await sourceCourseVideos(blueprint, preferredLanguage);
+    const sourcedVideos = await sourceCourseVideos(blueprint);
 
     const quizByModule = new Map<number, BankQuestion[]>();
     for (const quiz of pass2.quizzes) {
@@ -747,6 +743,7 @@ export async function generateCourseFromRequest(
       generated_at: new Date().toISOString(),
       source_mode: request.inputMode,
       preferred_language: preferredLanguage,
+      video_sourcing_policy: "quality-first-hi-en-bn",
     };
 
     const persisted = await db.transaction(async (tx) => {

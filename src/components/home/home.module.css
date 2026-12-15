@@ -47,6 +47,23 @@
 .highlights { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; }
 .highlights a, .empty { border: 1px solid #303632; border-radius: 6px; background: #111113; padding: 1.3rem; }
 .highlights h3 { font-size: 1.8rem; margin-bottom: .4rem; }
+.helpGrid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
+.helpCard {
+  padding: 1.3rem;
+  border: 1px solid #2f3b34;
+  border-radius: 12px;
+  background: linear-gradient(160deg, #131a16, #111113 65%);
+  box-shadow: 0 10px 26px rgb(0 0 0 / 26%);
+}
+.helpCard svg { color: #87c5a4; margin-bottom: .7rem; }
+.helpCard h3 { font-size: 1.08rem; font-weight: 600; margin-bottom: .45rem; }
+.helpCard p { color: #afb5b0; font-size: .9rem; line-height: 1.6; }
+@media (max-width: 900px) {
+  .helpGrid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 620px) {
+  .helpGrid { grid-template-columns: 1fr; }
+}
 .highlights h3 span { color: #86ad93; font: 1rem system-ui; }
 @media (prefers-reduced-motion: no-preference) {
   .heroImage { animation: settle 16s ease-out both; }

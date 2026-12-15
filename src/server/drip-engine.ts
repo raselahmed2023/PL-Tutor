@@ -101,3 +101,105 @@ export function dateKeyInZone(date: Date, timeZone: string) {
   const digits = localDigits(date, safeTimeZone(timeZone));
   return `${digits.year}-${String(digits.month).padStart(2, "0")}-${String(digits.day).padStart(2, "0")}`;
 }
+
+export interface SequentialHomeworkItem {
+  id: string;
+  moduleId: string;
+  orderIndex: number;
+  itemType: string;
+  title: string;
+  assignmentId?: string | null;
+}
+
+export interface HomeworkGateLock {
+  homeworkItemId: string;
+  homeworkTitle: string;
+  homeworkLabel: string;
+  assignmentId: string | null;
+  message: string;
+}
+
+export interface SequentialHomeworkGate {
+  homeworkItemIds: Set<string>;
+  submittedHomeworkItemIds: Set<string>;
+  lockedItemIds: Set<string>;
+  lockedModuleIds: Set<string>;
+  lockByItemId: Map<string, HomeworkGateLock>;
+  lockByModuleId: Map<string, HomeworkGateLock>;
+}
+
+export function homeworkLabelFromTitle(title: string) {
+  const match = title.match(/Homework\s+\d+/i);
+  if (match) return match[0];
+  const fallback = title.replace(/\s*[:.\-–—].*$/, "").trim();
+  return fallback || title;
+}
+
+export function homeworkGateMessage(title: string) {
+  return `Submit ${homeworkLabelFromTitle(title)} to unlock`;
+}
+
+export function isSequentialHomeworkPair(
+  previous: { itemType: string } | undefined,
+  current: { itemType: string },
+) {
+  return previous?.itemType === "class" && current.itemType === "assignment";
+}
+
+export function computeSequentialHomeworkGate(
+  modules: Array<{ id: string; orderIndex?: number }>,
+  itemsByModule: Map<string, SequentialHomeworkItem[]>,
+  submittedAssignmentIds: Set<string>,
+): SequentialHomeworkGate {
+  const result: SequentialHomeworkGate = {
+    homeworkItemIds: new Set<string>(),
+    submittedHomeworkItemIds: new Set<string>(),
+    lockedItemIds: new Set<string>(),
+    lockedModuleIds: new Set<string>(),
+    lockByItemId: new Map<string, HomeworkGateLock>(),
+    lockByModuleId: new Map<string, HomeworkGateLock>(),
+  };
+
+  const orderedModules = [...modules].sort((a, b) => (a.orderIndex ?? 0) - (b.orderIndex ?? 0));
+  let activeLock: HomeworkGateLock | null = null;
+
+  for (const mod of orderedModules) {
+    const moduleLock = activeLock;
+    if (moduleLock) {
+      result.lockedModuleIds.add(mod.id);
+      result.lockByModuleId.set(mod.id, moduleLock);
+    }
+
+    const items = [...(itemsByModule.get(mod.id) ?? [])].sort((a, b) => a.orderIndex - b.orderIndex);
+    for (let index = 0; index < items.length; index += 1) {
+      const item = items[index];
+      const previous = items[index - 1];
+
+      if (activeLock) {
+        result.lockedItemIds.add(item.id);
+        result.lockByItemId.set(item.id, activeLock);
+      }
+
+      if (isSequentialHomeworkPair(previous, item)) {
+        result.homeworkItemIds.add(item.id);
+        const submitted = (item.assignmentId !== undefined && item.assignmentId !== null
+          && submittedAssignmentIds.has(item.assignmentId))
+          || submittedAssignmentIds.has(item.id);
+        if (submitted) {
+          result.submittedHomeworkItemIds.add(item.id);
+        } else if (!activeLock) {
+          const lock: HomeworkGateLock = {
+            homeworkItemId: item.id,
+            homeworkTitle: item.title,
+            homeworkLabel: homeworkLabelFromTitle(item.title),
+            assignmentId: item.assignmentId ?? null,
+            message: homeworkGateMessage(item.title),
+          };
+          activeLock = lock;
+        }
+      }
+    }
+  }
+
+  return result;
+}

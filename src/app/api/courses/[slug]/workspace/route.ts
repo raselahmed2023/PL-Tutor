@@ -2,6 +2,8 @@ import { apiError } from "@/server/api-skeleton";
 import { getSession } from "@/server/auth-guards";
 import { getWorkspace } from "@/server/workspace";
 
+export const dynamic = "force-dynamic";
+
 export async function GET(_request: Request, { params }: { params: Promise<{ slug: string }> }) {
   const session = await getSession();
   if (!session) return apiError(401, "UNAUTHORIZED", "Sign in to open this workspace.");

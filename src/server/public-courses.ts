@@ -58,6 +58,7 @@ export async function getPublishedRoadmap(slug: string) {
       item_type: moduleItems.itemType,
       order_index: moduleItems.orderIndex,
       target_duration_minutes: moduleItems.targetDurationMinutes,
+      topic_bullets: moduleItems.topicBullets,
     }).from(moduleItems).innerJoin(modules, eq(modules.id, moduleItems.moduleId))
       .where(eq(modules.courseId, course.id)).orderBy(asc(modules.orderIndex), asc(moduleItems.orderIndex));
 

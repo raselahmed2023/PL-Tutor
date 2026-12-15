@@ -1,4 +1,4 @@
-import { eq } from "drizzle-orm";
+import { and, eq } from "drizzle-orm";
 import { db, modules, moduleItems, moduleProgress, quizAttempts, quizzes } from "@/db";
 import { apiError } from "@/server/api-skeleton";
 import { getSession } from "@/server/auth-guards";
@@ -28,6 +28,7 @@ export async function POST(request: Request, { params }: { params: Promise<{ id:
     quizId: quizAttempts.quizId,
     questionsSnapshot: quizAttempts.questionsSnapshot,
     status: quizAttempts.status,
+    startedAt: quizAttempts.startedAt,
     passThreshold: quizzes.passThreshold,
     courseId: modules.courseId,
     moduleId: modules.id,
@@ -47,9 +48,23 @@ export async function POST(request: Request, { params }: { params: Promise<{ id:
   const enrollment = await findActiveEnrollment(session.user.id, attempt.courseId);
   if (!enrollment) return apiError(403, "NOT_ENROLLED", "Enroll in this course to submit its quiz.");
 
+  const now = new Date();
+  const QUIZ_DURATION_MS = 20 * 60 * 1000;
+  const AUTO_SUBMIT_GRACE_MS = 10 * 1000;
+  if (now.getTime() - attempt.startedAt.getTime() > QUIZ_DURATION_MS + AUTO_SUBMIT_GRACE_MS) {
+    const expiredCooldown = new Date(now.getTime() + 10 * 60 * 1000);
+    await db.update(quizAttempts).set({
+      answers,
+      scorePercent: 0,
+      status: "failed",
+      submittedAt: now,
+      cooldownUntil: expiredCooldown,
+    }).where(and(eq(quizAttempts.id, attempt.id), eq(quizAttempts.status, "in_progress")));
+    return apiError(409, "QUIZ_TIME_EXPIRED", "The 20-minute quiz time limit has expired.");
+  }
+
   const { correct, total, score } = gradeSnapshot(snapshot, answers);
   const passed = score >= attempt.passThreshold;
-  const now = new Date();
   const cooldownUntil = passed ? null : new Date(now.getTime() + 10 * 60 * 1000);
 
   try {

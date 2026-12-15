@@ -40,7 +40,15 @@ function ProviderIcon({ provider }: { provider: Provider }) {
   );
 }
 
-export function SignInButtons({ callbackFailed }: { callbackFailed: boolean }) {
+export function SignInButtons({
+  callbackFailed,
+  callbackUrl = "/dashboard",
+  errorCallbackUrl = "/login",
+}: {
+  callbackFailed: boolean;
+  callbackUrl?: string;
+  errorCallbackUrl?: string;
+}) {
   const [pendingProvider, setPendingProvider] = useState<Provider | null>(null);
   const [failed, setFailed] = useState(callbackFailed);
 
@@ -50,8 +58,8 @@ export function SignInButtons({ callbackFailed }: { callbackFailed: boolean }) {
     try {
       const result = await authClient.signIn.social({
         provider,
-        callbackURL: "/dashboard",
-        errorCallbackURL: "/login",
+        callbackURL: callbackUrl,
+        errorCallbackURL: errorCallbackUrl,
       });
       setFailed(Boolean(result.error));
     } catch {

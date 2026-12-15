@@ -55,6 +55,14 @@ export interface WorkspaceItemProgress {
   pluginState: unknown;
 }
 
+export interface WorkspaceHomeworkLock {
+  homeworkItemId: string;
+  homeworkTitle: string;
+  homeworkLabel: string;
+  assignmentId: string | null;
+  message: string;
+}
+
 export interface WorkspaceItem {
   id: string;
   title: string;
@@ -74,6 +82,10 @@ export interface WorkspaceItem {
   unlocked: boolean;
   unlockAt: string;
   earlyUnlockHours: number;
+  lockReason: string | null;
+  blockedByHomework: WorkspaceHomeworkLock | null;
+  requiresSubmissionToAdvance: boolean;
+  homeworkSubmitted: boolean;
 }
 
 export interface WorkspaceModule {
@@ -90,6 +102,8 @@ export interface WorkspaceModule {
   unlockAt: string;
   quizPassed: boolean;
   hasQuiz: boolean;
+  lockReason: string | null;
+  blockedByHomework: WorkspaceHomeworkLock | null;
   items: WorkspaceItem[];
 }
 

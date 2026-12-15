@@ -14,7 +14,14 @@ import {
   quizzes,
   user,
 } from "@/db";
-import { computeUnlockAt, safeTimeZone, type EarlyUnlockHours } from "./drip-engine";
+import {
+  computeSequentialHomeworkGate,
+  computeUnlockAt,
+  safeTimeZone,
+  type EarlyUnlockHours,
+  type HomeworkGateLock,
+  type SequentialHomeworkItem,
+} from "./drip-engine";
 import { findActiveEnrollment, type SelectedTrack } from "./enrollment-service";
 
 export interface LearningInsights {
@@ -90,6 +97,10 @@ export interface WorkspaceItem {
   unlocked: boolean;
   unlockAt: string;
   earlyUnlockHours: EarlyUnlockHours;
+  lockReason: string | null;
+  blockedByHomework: HomeworkGateLock | null;
+  requiresSubmissionToAdvance: boolean;
+  homeworkSubmitted: boolean;
 }
 
 export interface WorkspaceModule {
@@ -106,6 +117,8 @@ export interface WorkspaceModule {
   unlockAt: string;
   quizPassed: boolean;
   hasQuiz: boolean;
+  lockReason: string | null;
+  blockedByHomework: HomeworkGateLock | null;
   items: WorkspaceItem[];
 }
 
@@ -152,6 +165,9 @@ interface PacingModule {
 interface PacingItem {
   id: string;
   itemType: string;
+  title: string;
+  orderIndex: number;
+  assignmentId: string | null;
 }
 
 function activeTrack(course: WorkspaceCourse, selectedTrack: SelectedTrack | null) {
@@ -193,7 +209,7 @@ function scheduleModules(
   let gate = true;
 
   for (const mod of moduleList) {
-    const items = itemsByModule.get(mod.id) ?? [];
+    const items = [...(itemsByModule.get(mod.id) ?? [])].sort((a, b) => a.orderIndex - b.orderIndex);
     let lastClassUnlock: Date | null = null;
     for (const item of items) {
       if (item.itemType === "class" || item.itemType === "conceptual_session") {
@@ -202,6 +218,8 @@ function scheduleModules(
         const unlock = computeUnlockAt(ordinal, options.startedAt, options.timeZone, early);
         itemUnlock.set(item.id, unlock);
         lastClassUnlock = unlock;
+      } else if (lastClassUnlock) {
+        itemUnlock.set(item.id, lastClassUnlock);
       }
     }
     const baseline = lastClassUnlock
@@ -371,6 +389,7 @@ export async function getWorkspace(userId: string, slug: string): Promise<Worksp
   const assignmentByItem = new Map(assignmentRows.map((row) => [row.moduleItemId, {
     id: row.id, type: row.type, prompt: row.prompt, rubric: row.rubric,
   }]));
+  const assignmentIdByItem = new Map(assignmentRows.map((row) => [row.moduleItemId, row.id]));
   const progressByItem = new Map(progressRows.map((row) => [row.moduleItemId, row]));
   const itemsByModule = new Map<string, typeof itemRows>();
   for (const item of itemRows) {
@@ -394,11 +413,36 @@ export async function getWorkspace(userId: string, slug: string): Promise<Worksp
   const earlyByItem = new Map(progressRows.map((row) => [row.moduleItemId, row.earlyUnlockHours]));
   const pacingModules = [...coreModules, ...bonusModules];
   const pacingItemsByModule = new Map<string, PacingItem[]>();
+  const gateItemsByModule = new Map<string, SequentialHomeworkItem[]>();
   for (const mod of pacingModules) {
-    pacingItemsByModule.set(mod.id, (itemsByModule.get(mod.id) ?? []).map((item) => ({
-      id: item.id, itemType: item.itemType,
+    const moduleItemsForPacing = itemsByModule.get(mod.id) ?? [];
+    pacingItemsByModule.set(mod.id, moduleItemsForPacing.map((item) => ({
+      id: item.id,
+      itemType: item.itemType,
+      title: item.title,
+      orderIndex: item.orderIndex,
+      assignmentId: assignmentIdByItem.get(item.id) ?? null,
+    })));
+    gateItemsByModule.set(mod.id, moduleItemsForPacing.map((item) => ({
+      id: item.id,
+      moduleId: item.moduleId,
+      orderIndex: item.orderIndex,
+      itemType: item.itemType,
+      title: item.title,
+      assignmentId: assignmentIdByItem.get(item.id) ?? null,
     })));
   }
+
+  const submittedAssignmentIds = new Set(latestSubmission.keys());
+  const coreHomeworkGate = computeSequentialHomeworkGate(coreModules, gateItemsByModule, submittedAssignmentIds);
+  const bonusHomeworkGate = computeSequentialHomeworkGate(bonusModules, gateItemsByModule, submittedAssignmentIds);
+  const homeworkLockByItem = new Map([...coreHomeworkGate.lockByItemId, ...bonusHomeworkGate.lockByItemId]);
+  const homeworkLockByModule = new Map([...coreHomeworkGate.lockByModuleId, ...bonusHomeworkGate.lockByModuleId]);
+  const homeworkGateItemIds = new Set([...coreHomeworkGate.homeworkItemIds, ...bonusHomeworkGate.homeworkItemIds]);
+  const submittedHomeworkItemIds = new Set([
+    ...coreHomeworkGate.submittedHomeworkItemIds,
+    ...bonusHomeworkGate.submittedHomeworkItemIds,
+  ]);
 
   const core = scheduleModules(coreModules, pacingItemsByModule, {
     startedAt: enrollment.startedAt,
@@ -424,14 +468,16 @@ export async function getWorkspace(userId: string, slug: string): Promise<Worksp
     const items = itemsByModule.get(module.id) ?? [];
     const moduleUnlockAt = moduleUnlock.get(module.id) ?? enrollment.startedAt;
     const gateOpen = moduleGate.get(module.id) ?? true;
-    const moduleIsUnlocked = gateOpen && now >= moduleUnlockAt.getTime();
+    const moduleHomeworkLock = homeworkLockByModule.get(module.id) ?? null;
+    const moduleIsUnlocked = gateOpen && !moduleHomeworkLock && now >= moduleUnlockAt.getTime();
     const quizPassed = passedModules.has(module.id);
 
     const builtItems: WorkspaceItem[] = items.map((item) => {
       const progress = progressByItem.get(item.id);
       const early = (progress?.earlyUnlockHours ?? 0) as EarlyUnlockHours;
       const unlockAt = itemUnlock.get(item.id) ?? moduleUnlockAt;
-      const itemIsUnlocked = gateOpen && now >= unlockAt.getTime();
+      const itemHomeworkLock = homeworkLockByItem.get(item.id) ?? null;
+      const itemIsUnlocked = gateOpen && !itemHomeworkLock && now >= unlockAt.getTime();
       const quiz = quizByItem.get(item.id) ?? null;
       const assignment = assignmentByItem.get(item.id) ?? null;
       return {
@@ -461,6 +507,10 @@ export async function getWorkspace(userId: string, slug: string): Promise<Worksp
         unlocked: itemIsUnlocked,
         unlockAt: unlockAt.toISOString(),
         earlyUnlockHours: early,
+        lockReason: itemHomeworkLock?.message ?? null,
+        blockedByHomework: itemHomeworkLock,
+        requiresSubmissionToAdvance: homeworkGateItemIds.has(item.id),
+        homeworkSubmitted: submittedHomeworkItemIds.has(item.id),
       };
     });
 
@@ -478,6 +528,8 @@ export async function getWorkspace(userId: string, slug: string): Promise<Worksp
       unlockAt: moduleUnlockAt.toISOString(),
       quizPassed,
       hasQuiz: items.some((item) => item.itemType === "quiz"),
+      lockReason: moduleHomeworkLock?.message ?? null,
+      blockedByHomework: moduleHomeworkLock,
       items: builtItems,
     };
   });
@@ -518,6 +570,7 @@ export interface ItemSchedule {
   itemType: WorkspaceItemType;
   unlockAt: Date;
   hasDualTrack: boolean;
+  homeworkLock: HomeworkGateLock | null;
 }
 
 export async function getItemSchedule(userId: string, itemId: string): Promise<ItemSchedule | null> {
@@ -549,10 +602,27 @@ export async function getItemSchedule(userId: string, itemId: string): Promise<I
     id: modules.id, missionId: modules.missionId, orderIndex: modules.orderIndex,
   }).from(modules).where(eq(modules.courseId, row.courseId)).orderBy(asc(modules.orderIndex));
   const itemRows = await db.select({
-    id: moduleItems.id, moduleId: moduleItems.moduleId, itemType: moduleItems.itemType,
+    id: moduleItems.id,
+    moduleId: moduleItems.moduleId,
+    itemType: moduleItems.itemType,
+    title: moduleItems.title,
+    orderIndex: moduleItems.orderIndex,
   }).from(moduleItems).innerJoin(modules, eq(modules.id, moduleItems.moduleId))
     .where(eq(modules.courseId, row.courseId))
     .orderBy(asc(modules.orderIndex), asc(moduleItems.orderIndex));
+  const assignmentRows = await db.select({
+    id: assignments.id,
+    moduleItemId: assignments.moduleItemId,
+  }).from(assignments)
+    .innerJoin(moduleItems, eq(moduleItems.id, assignments.moduleItemId))
+    .innerJoin(modules, eq(modules.id, moduleItems.moduleId))
+    .where(eq(modules.courseId, row.courseId));
+  const assignmentIdByItem = new Map(assignmentRows.map((entry) => [entry.moduleItemId, entry.id]));
+  const submissionRows = await db.select({ assignmentId: assignmentSubmissions.assignmentId })
+    .from(assignmentSubmissions)
+    .innerJoin(assignments, eq(assignments.id, assignmentSubmissions.assignmentId))
+    .where(and(eq(assignmentSubmissions.userId, userId), eq(assignments.courseId, row.courseId)));
+  const submittedAssignmentIds = new Set(submissionRows.map((entry) => entry.assignmentId));
   const earlyRows = await db.select({
     moduleItemId: itemProgress.moduleItemId, earlyUnlockHours: itemProgress.earlyUnlockHours,
   }).from(itemProgress).where(eq(itemProgress.enrollmentId, enrollment.id));
@@ -565,13 +635,34 @@ export async function getItemSchedule(userId: string, itemId: string): Promise<I
   const coreModules = included.filter((module) => !missionById.get(module.missionId ?? "")?.isBonusReward);
   const bonusModules = included.filter((module) => missionById.get(module.missionId ?? "")?.isBonusReward);
   const itemsByModule = new Map<string, PacingItem[]>();
+  const gateItemsByModule = new Map<string, SequentialHomeworkItem[]>();
   for (const item of itemRows) {
+    const assignmentId = assignmentIdByItem.get(item.id) ?? null;
     const list = itemsByModule.get(item.moduleId);
-    const entry = { id: item.id, itemType: item.itemType };
+    const entry = {
+      id: item.id,
+      itemType: item.itemType,
+      title: item.title,
+      orderIndex: item.orderIndex,
+      assignmentId,
+    };
     if (list) list.push(entry);
     else itemsByModule.set(item.moduleId, [entry]);
+    const gateList = gateItemsByModule.get(item.moduleId);
+    const gateEntry = {
+      id: item.id,
+      moduleId: item.moduleId,
+      orderIndex: item.orderIndex,
+      itemType: item.itemType,
+      title: item.title,
+      assignmentId,
+    };
+    if (gateList) gateList.push(gateEntry);
+    else gateItemsByModule.set(item.moduleId, [gateEntry]);
   }
   const earlyByItem = new Map(earlyRows.map((r) => [r.moduleItemId, r.earlyUnlockHours]));
+  const coreHomeworkGate = computeSequentialHomeworkGate(coreModules, gateItemsByModule, submittedAssignmentIds);
+  const bonusHomeworkGate = computeSequentialHomeworkGate(bonusModules, gateItemsByModule, submittedAssignmentIds);
 
   const core = scheduleModules(coreModules, itemsByModule, {
     startedAt: enrollment.startedAt, timeZone, earlyByItem, passedModules,
@@ -582,6 +673,9 @@ export async function getItemSchedule(userId: string, itemId: string): Promise<I
   });
   const unlockAt = core.itemUnlock.get(itemId) ?? bonus.itemUnlock.get(itemId);
   if (!unlockAt) return null;
+  const homeworkLock = coreHomeworkGate.lockByItemId.get(itemId)
+    ?? bonusHomeworkGate.lockByItemId.get(itemId)
+    ?? null;
 
   return {
     enrollmentId: enrollment.id,
@@ -590,6 +684,7 @@ export async function getItemSchedule(userId: string, itemId: string): Promise<I
     itemType: row.itemType as WorkspaceItemType,
     unlockAt,
     hasDualTrack: course?.hasDualTrack ?? false,
+    homeworkLock,
   };
 }
 

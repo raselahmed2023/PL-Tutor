@@ -1,13 +1,13 @@
 import Link from "next/link";
 import type { ReactNode } from "react";
 import { AcademyEmblem } from "@/components/layout/AcademyEmblem";
-import { PublicNav } from "@/components/layout/PublicNav";
+import { PublicNavbar } from "@/components/layout/PublicNavbar";
 import "./public.css";
 
 export default function PublicLayout({ children }: { children: ReactNode }) {
   return (
     <div className="public-site">
-      <PublicNav />
+      <PublicNavbar />
       {children}
       <footer className="public-footer">
         <div className="footer-columns">

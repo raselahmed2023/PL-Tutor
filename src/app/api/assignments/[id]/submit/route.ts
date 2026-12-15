@@ -3,6 +3,7 @@ import { assignments, assignmentSubmissions, db, modules, moduleItems } from "@/
 import { apiError } from "@/server/api-skeleton";
 import { getSession } from "@/server/auth-guards";
 import { findActiveEnrollment } from "@/server/enrollment-service";
+import { getItemSchedule } from "@/server/workspace";
 
 function httpUrl(value: unknown) {
   if (value === undefined || value === null || value === "") return { value: null };
@@ -24,6 +25,7 @@ export async function POST(request: Request, { params }: { params: Promise<{ id:
 
   const [assignment] = await db.select({
     id: assignments.id,
+    moduleItemId: assignments.moduleItemId,
     courseId: assignments.courseId,
     type: assignments.type,
   }).from(assignments)
@@ -34,6 +36,10 @@ export async function POST(request: Request, { params }: { params: Promise<{ id:
 
   const enrollment = await findActiveEnrollment(session.user.id, assignment.courseId);
   if (!enrollment) return apiError(403, "NOT_ENROLLED", "Enroll in this course to submit its work.");
+  const schedule = await getItemSchedule(session.user.id, assignment.moduleItemId).catch(() => null);
+  if (schedule?.homeworkLock) {
+    return apiError(403, "HOMEWORK_REQUIRED", schedule.homeworkLock.message);
+  }
 
   const body = await request.json().catch(() => null);
   const submissionUrl = httpUrl(body?.submission_url);

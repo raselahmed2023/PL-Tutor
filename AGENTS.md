@@ -16,6 +16,13 @@ Before creating or modifying any code, always read the locked specification docu
 - **AI & Voice:** Vercel AI SDK (Gemini, OpenAI, Anthropic with client-only BYOK headers) + Gemini Multimodal Live API
 - **Background Jobs & Email:** Inngest (async course generation & daily `03:00 UTC` dead-link cron) + Resend (Welcome Emails)
 
+### Global Quality-First YouTube Sourcing Policy
+- Treat **Hindi, English, and Bangla** as equal eligible high-quality pools; never force any single language as a rigid primary tier.
+- Search YouTube Data API v3 (`videoEmbeddable=true`) across Hindi, English, and Bangla candidate queries for each class/conceptual session's `topic_bullets`.
+- Score candidates by **syllabus topic-bullet coverage, educator/university rigor (MIT OCW, Stanford, Harvard, CMU, Princeton, and vetted Hindi/Bangla/English educators), clarity, and recency**—never by view count alone.
+- Pick the **best-fit language per class** (1 deep `90–120 min` lecture or `3–6` sequenced sub-videos totaling `~1.5–2.0 hours`). If the winning language covers the topic bullets well, do not append redundant videos from another language; combine languages only when a specific sub-topic lacks quality coverage in the winning language.
+- Populate `fallback_suggestions` with 3 highest-scoring runner-up academic backups spanning Hindi, English, and Bangla.
+
 ---
 
 ## 2. Strict UI, Routing & Content Separation Rules

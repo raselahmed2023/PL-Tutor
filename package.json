@@ -12,6 +12,7 @@
     "db:push": "drizzle-kit push",
     "db:studio": "drizzle-kit studio",
     "db:seed": "tsx src/db/seed.ts",
+    "db:resync-videos": "tsx src/db/resync-youtube-links.ts",
     "typecheck": "next typegen && tsc --noEmit"
   },
   "dependencies": {

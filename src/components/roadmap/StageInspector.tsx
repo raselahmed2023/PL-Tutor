@@ -1,3 +1,4 @@
+import { interleaveCurriculumItems } from "@/lib/curriculum";
 import type { RoadmapStage } from "./types";
 import styles from "./roadmap.module.css";
 
@@ -57,7 +58,7 @@ export function StageInspector({ stage }: { stage: RoadmapStage }) {
       <section>
         <h4>In this module</h4>
         {stage.items.length ? (
-          <ol className={styles.items}>{stage.items.map((item) => (
+          <ol className={styles.items}>{interleaveCurriculumItems(stage.items).map((item) => (
             <li key={item.id}><span>{activities[item.item_type]}</span>{item.title}</li>
           ))}</ol>
         ) : <p className={styles.empty}>Lessons for this module are being prepared.</p>}

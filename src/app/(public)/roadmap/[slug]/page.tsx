@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { InteractiveRoadmapCanvas } from "@/components/roadmap/InteractiveRoadmapCanvas";
+import { RoadmapShowcase } from "@/components/roadmap/RoadmapShowcase";
 import styles from "@/components/roadmap/roadmap.module.css";
 import { getPublishedRoadmap } from "@/server/public-courses";
 
@@ -24,7 +25,9 @@ export default async function RoadmapPage({ params }: PageProps<"/roadmap/[slug]
           <li>{course.total_hours} {course.total_hours === 1 ? "hour" : "hours"}</li>
         </ul>
       </header>
-      <InteractiveRoadmapCanvas key={course.id} roadmap={roadmap} />
+      {["PL-FIN-101", "PL-N8N-201", "PL-CSF-101", "PL-FDE-201", "PL-CYB-201", "PL-AIE-401", "PL-AISD-402", "PL-ENG-101", "PL-TUR-101", "PL-CHN-101", "PL-ARA-101"].includes(course.code)
+        ? <RoadmapShowcase roadmap={roadmap} />
+        : <InteractiveRoadmapCanvas key={course.id} roadmap={roadmap} />}
     </main>
   );
 }

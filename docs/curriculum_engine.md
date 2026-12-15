@@ -30,17 +30,18 @@ Every PL Academy course—regardless of discipline—is structured using a **6-l
 
 ## 2. How Each ~2-Hour Class Is Assembled from YouTube
 
-Because YouTube rarely has a single 2-hour video covering all 6–10 syllabus bullets cleanly, the **Option A Language-First Academic YouTube Sourcer** constructs each Class using one of two modes:
+Because YouTube rarely has a single 2-hour video covering all 6–10 syllabus bullets cleanly, the **Quality-First Multi-Language YouTube Sourcer** constructs each Class using one of two modes:
 
 | Assembly Mode | When to Use | Target Runtime | Quality Requirements |
 | :--- | :--- | :--- | :--- |
-| **Mode A: Single Deep Lecture** | One credible native-language masterclass or MIT/Stanford university lecture covers all Class bullets cleanly. | `90 – 120 mins` | `videoEmbeddable=true`, clear audio, high academic rigor, zero clickbait. |
+| **Mode A: Single Deep Lecture** | One credible masterclass or university lecture covers all Class bullets cleanly. | `90 – 120 mins` | `videoEmbeddable=true`, clear audio, high academic rigor, zero clickbait. |
 | **Mode B: Sequenced Sub-Videos** | Multiple focused lectures are needed to cover every syllabus bullet without fluff. | `3–6 sub-videos` totaling `~1.5 – 2.0 hours` | Ordered strictly as `Class X-1`, `Class X-2`, `Class X-3` matching the bullet sequence. |
 
-### Option A Language-First Priority Order
-1. **Tier 1 (Primary):** Best credible, high-rigor educators in the course's selected native language (**Bangla, English, Hindi, Urdu**, etc.).
-2. **Tier 2 (Academic Fallback):** Top-tier English university lectures (**MIT OpenCourseWare, Stanford Online, Harvard, UC Berkeley, CMU, Princeton**), paired with strictly on-demand **Professor Tou** explanations in the learner's preferred language.
-3. **Never Rank by View Count Alone:** Score candidate videos by educator credibility, syllabus-bullet coverage, recency, and `videoEmbeddable=true`.
+### Quality-First Multi-Language Policy (Hindi / English / Bangla)
+1. **Equal Eligible Pools:** Treat **Hindi, English, and Bangla** as eligible high-quality pools. Never force any single language as a rigid primary tier; Hindi and English are broadly available, and Bangla is included whenever a strong Bangla lecture excels on the topic.
+2. **Multi-Language Search & Best-Fit Quality Scoring:** Search YouTube Data API v3 (`videoEmbeddable=true`) across candidate queries in **Hindi, English, and Bangla** for the class's `topic_bullets`. Score every candidate by **syllabus topic-bullet coverage, educator/university rigor (MIT OCW, Stanford, Harvard, UC Berkeley, CMU, Princeton, NPTEL, and top vetted Hindi/Bangla/English domain educators), clarity, and recency**—never by view count alone.
+3. **Pick the Best Language per Class (No Redundant Mixing):** Select whichever language (**Hindi**, **English**, or **Bangla**) delivers the highest quality and cleanest full coverage of that class's `topic_bullets`—either **1 deep `90–120 min` lecture** or **`3–6` sequenced sub-videos totaling `~1.5–2.0 hours`**. If one language already covers the topic bullets well, do **not** append redundant videos from another language. Only combine across languages if a specific sub-topic lacks quality coverage in the winning language.
+4. **Fallback Suggestions:** Populate `fallback_suggestions` (3 academic backups per video) using the highest-scoring runner-up videos across Hindi, English, and Bangla.
 
 ---
 
@@ -97,7 +98,7 @@ All items inside a Module live in a single ordered sequence (`module_items.order
 
 ### Pass 2 — Assessment & YouTube Builder
 * Generates 12–15 high-rigor MCQ questions per Module Quiz (`pass_threshold: 90`) and structured rubrics for every Assignment, Project, and Capstone.
-* Executes **Option A YouTube Sourcing** for every `class` and `conceptual_session`, populating `class_videos` (`youtube_video_id`, `duration_seconds`, `order_index`) and `fallback_suggestions` (3 academic backups).
+* Executes **Quality-First Multi-Language YouTube Sourcing (Hindi / English / Bangla)** for every `class` and `conceptual_session`, picking the best-fit language per class and populating `class_videos` (`youtube_video_id`, `duration_seconds`, `order_index`) and `fallback_suggestions` (3 highest-scoring runner-up academic backups across Hindi, English, and Bangla).
 
 ---
 

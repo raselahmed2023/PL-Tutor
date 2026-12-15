@@ -1,6 +1,157 @@
-import { PageShell } from "@/components/layout/PageShell";
-import { SyllabusRequest } from "@/components/home/SyllabusRequest";
+import { and, desc, eq } from "drizzle-orm";
+import { redirect } from "next/navigation";
+import { DashboardClient, type DashboardBadge, type DashboardCertificate, type DashboardCourseCard, type DashboardData } from "@/components/dashboard/DashboardClient";
+import { badges, certificates, courses, db, user } from "@/db";
+import { safeTimeZone } from "@/server/drip-engine";
+import { listActiveEnrollments } from "@/server/enrollment-service";
+import { getSession } from "@/server/auth-guards";
+import { getWorkspace, type WorkspaceModule } from "@/server/workspace";
 
-export default function Page() {
-  return <PageShell title="Dashboard"><SyllabusRequest /></PageShell>;
+function isItemDone(item: WorkspaceModule["items"][number], moduleQuizPassed: boolean) {
+  if (item.progress?.isCompleted) return true;
+  if (item.submission) return true;
+  if (item.itemType === "quiz" && moduleQuizPassed) return true;
+  if (item.assignment && item.submission) return true;
+  return false;
+}
+
+function summarizeCourse(
+  enrollment: { courseId: string; slug: string; code: string; title: string; category: string; totalHours: number },
+  workspaceModules: WorkspaceModule[],
+  certificateTrackingNo: string | null,
+): DashboardCourseCard {
+  const coreModules = workspaceModules.filter((mod) => !mod.isBonusReward);
+  let totalItems = 0;
+  let completedItems = 0;
+  let modulesCompleted = 0;
+  for (const mod of coreModules) {
+    const done = mod.items.filter((item) => isItemDone(item, mod.quizPassed)).length;
+    totalItems += mod.items.length;
+    completedItems += done;
+    if (mod.items.length > 0 && done === mod.items.length) modulesCompleted += 1;
+  }
+  const allItems = coreModules.flatMap((mod) => mod.items.map((item) => ({ item, mod })));
+  const currentStep = allItems.find(({ item, mod }) =>
+    !isItemDone(item, mod.quizPassed) && item.unlocked && (item.itemType === "class" || item.itemType === "conceptual_session"))?.item
+    ?? allItems.find(({ item, mod }) => !isItemDone(item, mod.quizPassed) && item.unlocked)?.item
+    ?? null;
+  const nextLockedClass = allItems.find(({ item, mod }) =>
+    item.itemType === "class"
+    && !item.unlocked
+    && !isItemDone(item, mod.quizPassed));
+  const nextUnlockAt = nextLockedClass && !nextLockedClass.item.lockReason
+    ? nextLockedClass.item.unlockAt
+    : null;
+
+  return {
+    courseId: enrollment.courseId,
+    slug: enrollment.slug,
+    code: enrollment.code,
+    title: enrollment.title,
+    category: enrollment.category,
+    totalHours: enrollment.totalHours,
+    percent: totalItems ? Math.round((completedItems / totalItems) * 100) : 0,
+    completedItems,
+    totalItems,
+    modulesCompleted,
+    modulesTotal: coreModules.length,
+    currentStepTitle: currentStep?.title ?? null,
+    nextUnlockAt,
+    nextUnlockTitle: nextLockedClass?.item.title ?? null,
+    nextLockReason: nextLockedClass?.item.lockReason ?? null,
+    certificateTrackingNo,
+  };
+}
+
+export default async function DashboardPage({ searchParams }: PageProps<"/dashboard">) {
+  const session = await getSession();
+  if (!session) redirect("/login");
+  const params = await searchParams;
+  const initialTab = typeof params.tab === "string" ? params.tab : undefined;
+
+  const [profile] = await db.select({
+    name: user.name,
+    email: user.email,
+    studentCode: user.studentCode,
+    gemsBalance: user.gemsBalance,
+    currentStreak: user.currentStreak,
+    longestStreak: user.longestStreak,
+    timezone: user.timezone,
+  }).from(user).where(eq(user.id, session.user.id)).limit(1);
+  if (!profile) redirect("/login");
+
+  const activeEnrollments = await listActiveEnrollments(session.user.id).catch(() => []);
+  const activeIds = activeEnrollments.map((enrollment) => enrollment.courseId);
+
+  const [certificateRows, badgeRows] = await Promise.all([
+    activeIds.length
+      ? db.select({
+          trackingNumber: certificates.trackingNumber,
+          courseId: certificates.courseId,
+          courseCode: certificates.courseCode,
+          issuedAt: certificates.issuedAt,
+          courseTitle: courses.title,
+        }).from(certificates)
+          .innerJoin(courses, eq(courses.id, certificates.courseId))
+          .where(eq(certificates.userId, session.user.id))
+          .orderBy(desc(certificates.issuedAt))
+      : Promise.resolve([]),
+    db.select({
+      id: badges.id,
+      courseTitle: courses.title,
+      badgeType: badges.badgeType,
+      awardedAt: badges.awardedAt,
+    }).from(badges)
+      .innerJoin(courses, eq(courses.id, badges.courseId))
+      .where(eq(badges.userId, session.user.id))
+      .orderBy(desc(badges.awardedAt)),
+  ]);
+
+  const certificateByCourse = new Map(certificateRows.map((row) => [row.courseId, row.trackingNumber]));
+
+  const courseCards: DashboardCourseCard[] = [];
+  for (const enrollment of activeEnrollments) {
+    const workspace = await getWorkspace(session.user.id, enrollment.slug).catch(() => null);
+    if (!workspace || workspace.status !== "ok") continue;
+    courseCards.push(summarizeCourse(
+      {
+        courseId: enrollment.courseId,
+        slug: enrollment.slug,
+        code: enrollment.code,
+        title: enrollment.title,
+        category: enrollment.category,
+        totalHours: enrollment.totalHours,
+      },
+      workspace.data.modules,
+      certificateByCourse.get(enrollment.courseId) ?? null,
+    ));
+  }
+
+  const data: DashboardData = {
+    user: {
+      name: profile.name,
+      email: profile.email,
+      studentCode: profile.studentCode,
+      gemsBalance: profile.gemsBalance,
+      currentStreak: profile.currentStreak,
+      longestStreak: profile.longestStreak,
+      timezone: safeTimeZone(profile.timezone),
+    },
+    maxActive: 3,
+    courses: courseCards,
+    badges: badgeRows.map((row): DashboardBadge => ({
+      id: row.id,
+      courseTitle: row.courseTitle,
+      badgeType: row.badgeType,
+      awardedAt: row.awardedAt.toISOString(),
+    })),
+    certificates: certificateRows.map((row): DashboardCertificate => ({
+      trackingNumber: row.trackingNumber,
+      courseTitle: row.courseTitle,
+      courseCode: row.courseCode,
+      issuedAt: row.issuedAt.toISOString(),
+    })),
+  };
+
+  return <DashboardClient data={data} initialTab={initialTab} />;
 }

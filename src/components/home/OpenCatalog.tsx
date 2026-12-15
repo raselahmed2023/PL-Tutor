@@ -1,6 +1,8 @@
 import Link from "next/link";
+import { CourseCatalogGrid } from "@/components/courses/CourseCatalogGrid";
+import { getSession } from "@/server/auth-guards";
+import { listActiveEnrollments } from "@/server/enrollment-service";
 import { listPublishedCourses } from "@/server/public-courses";
-import { StudyIcon } from "./StudyIcon";
 import styles from "./home.module.css";
 
 const disciplines = ["All", "Science", "Business", "Art"] as const;
@@ -11,6 +13,10 @@ export async function OpenCatalog({ category }: { category?: string | string[] }
     console.error("Public course catalog could not be loaded.", error instanceof Error ? error.name : "database error");
     return null;
   });
+  const session = await getSession().catch(() => null);
+  const enrolledCourseIds = session
+    ? (await listActiveEnrollments(session.user.id).catch(() => [])).map((enrollment) => enrollment.courseId)
+    : [];
 
   return (
     <section id="catalog" className={styles.section} aria-labelledby="catalog-heading">
@@ -23,17 +29,12 @@ export async function OpenCatalog({ category }: { category?: string | string[] }
       </div>
       {courses === null ? <p className={styles.empty} role="status">The catalog is temporarily unavailable. Please try again shortly.</p>
         : courses.length === 0 ? <p className={styles.empty}>No published courses {selected === "All" ? "yet" : `in ${selected} yet`}.</p>
-        : <div className={styles.courses}>{courses.map(course => (
-          <Link className={styles.course} key={course.id} href={`/roadmap/${encodeURIComponent(course.slug)}`}>
-            <div className={styles.courseArt} aria-hidden="true"><StudyIcon name="layers" /></div>
-            <div className={styles.courseInfo}>
-              <p className={styles.courseMeta}>{course.category} <span> / </span> {course.code}</p>
-              <h3>{course.title}</h3><p>{course.summary}</p>
-              <span className={styles.courseFacts}>{course.totalHours} hours <span>·</span> {course.language}</span>
-            </div>
-            <span className={styles.courseLink}>View roadmap <StudyIcon name="arrow" /></span>
-          </Link>
-        ))}</div>}
+        : <CourseCatalogGrid courses={courses} enrolledCourseIds={enrolledCourseIds} />}
+      <p className="mt-5 text-sm">
+        <Link href="/courses" className="text-emerald-300 underline underline-offset-4 hover:text-emerald-200">
+          Browse all courses with search &amp; filters →
+        </Link>
+      </p>
     </section>
   );
 }
