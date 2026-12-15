@@ -1,5 +1,5 @@
 import "./load-env";
-import { asc, eq, sql } from "drizzle-orm";
+import { and, asc, eq } from "drizzle-orm";
 import { classVideos, courses, db, moduleItems, modules } from "./index";
 import {
   sourceClassVideos,
@@ -7,21 +7,6 @@ import {
   type SourcedClassVideos,
   type VideoCandidate,
 } from "../server/youtube-sourcer";
-
-async function mapLimit<T, R>(items: T[], limit: number, task: (item: T) => Promise<R>) {
-  const results = new Array<R>(items.length);
-  let nextIndex = 0;
-  const workers = Array.from({ length: Math.min(limit, items.length) }, async () => {
-    while (true) {
-      const current = nextIndex;
-      nextIndex += 1;
-      if (current >= items.length) return;
-      results[current] = await task(items[current]);
-    }
-  });
-  await Promise.all(workers);
-  return results;
-}
 
 function durationLabel(seconds: number) {
   const totalMinutes = Math.max(1, Math.round(seconds / 60));
@@ -41,12 +26,9 @@ async function syncCourseVideos(
   results: ResyncItemResult[],
 ) {
   const videoRows: Array<typeof classVideos.$inferInsert> = [];
-  const maxOrderByItem = new Map<string, number>();
-
   for (const result of results) {
     if (!result.sourced || !result.sourced.videos.length) continue;
     const { item, sourced } = result;
-    maxOrderByItem.set(item.id, sourced.videos.length);
     sourced.videos.forEach((video: VideoCandidate, index: number) => {
       const orderIndex = index + 1;
       videoRows.push({
@@ -64,33 +46,12 @@ async function syncCourseVideos(
   if (!videoRows.length) return;
 
   await db.transaction(async (tx) => {
-    const existing = await tx.select({
-      id: classVideos.id,
-      moduleItemId: classVideos.moduleItemId,
-      orderIndex: classVideos.orderIndex,
-    }).from(classVideos)
-      .innerJoin(moduleItems, eq(moduleItems.id, classVideos.moduleItemId))
-      .innerJoin(modules, eq(modules.id, moduleItems.moduleId))
-      .where(eq(modules.courseId, courseId));
-
-    await tx.insert(classVideos).values(videoRows)
-      .onConflictDoUpdate({
-        target: [classVideos.moduleItemId, classVideos.orderIndex],
-        set: {
-          title: sql`excluded.title`,
-          youtubeVideoId: sql`excluded.youtube_video_id`,
-          durationSeconds: sql`excluded.duration_seconds`,
-          youtubeStatus: sql`excluded.youtube_status`,
-          fallbackSuggestions: sql`excluded.fallback_suggestions`,
-        },
-      });
-
-    for (const row of existing) {
-      const maxOrder = maxOrderByItem.get(row.moduleItemId);
-      if (maxOrder !== undefined && row.orderIndex > maxOrder) {
-        await tx.delete(classVideos).where(eq(classVideos.id, row.id));
-      }
+    const [course] = await tx.select().from(courses).where(eq(courses.id,courseId)).for("update");
+    if (!course || course.isPublished) throw Error("Only draft courses may change.");
+    for (const item of results) {
+      await tx.delete(classVideos).where(and(eq(classVideos.moduleItemId,item.item.id),eq(classVideos.youtubeStatus,"broken")));
     }
+    await tx.insert(classVideos).values(videoRows);
   });
 }
 
@@ -101,7 +62,8 @@ async function main() {
     return;
   }
   if (!process.env.YOUTUBE_API_KEY?.trim()) {
-    console.log("Skipped YouTube resync: YOUTUBE_API_KEY is not configured.");
+    console.error("YOUTUBE_API_KEY is not configured. No videos changed.");
+    process.exitCode = 1;
     return;
   }
 
@@ -109,6 +71,7 @@ async function main() {
     id: courses.id,
     code: courses.code,
     title: courses.title,
+    published: courses.isPublished,
     category: courses.category,
     language: courses.language,
   }).from(courses).orderBy(asc(courses.code));
@@ -122,6 +85,10 @@ async function main() {
   let totalUpdatedVideos = 0;
 
   for (const course of targetCourses) {
+    if (course.published) {
+      console.log(course.code+" is published. Move it to draft before editing videos.");
+      continue;
+    }
     const items = (await db.select({
       id: moduleItems.id,
       title: moduleItems.title,
@@ -141,29 +108,36 @@ async function main() {
       continue;
     }
 
-    const results = await mapLimit<typeof items[number], ResyncItemResult>(items, 5, async (item) => {
+    const existing = await db.select({item:classVideos.moduleItemId,video:classVideos.youtubeVideoId,status:classVideos.youtubeStatus})
+      .from(classVideos).innerJoin(moduleItems,eq(moduleItems.id,classVideos.moduleItemId))
+      .innerJoin(modules,eq(modules.id,moduleItems.moduleId)).where(eq(modules.courseId,course.id));
+    const used = new Set(existing.map(row=>row.video));
+    const filled = new Set(existing.filter(row=>row.status==="active").map(row=>row.item));
+    const results: ResyncItemResult[] = [];
+    // Commit each match before the next search so quota-limited runs can resume.
+    for (const item of items) {
+      if (filled.has(item.id)) continue;
       try {
         const sourced = await sourceClassVideos({
-          title: `${item.title} — ${item.moduleTitle}`,
+          title: `${item.title} — ${item.moduleTitle} — ${course.title}`,
+          excludeVideoIds:[...used],
           topicBullets: item.topicBullets ?? [],
           requiredLanguage: course.language === "Bangla" ? "Bangla" : undefined,
           targetDurationMinutes: item.targetDurationMinutes ?? 120,
         });
-        return { item, sourced, error: null };
-      } catch (error) {
-        return {
-          item,
-          sourced: null,
-          error: error instanceof Error ? error.message : String(error),
-        };
+        if (sourced.mode==="fallback" || !sourced.videos.length || !sourced.coverage ||
+            sourced.coverage.matched < Math.max(1,Math.ceil(sourced.coverage.total/2)) ||
+            sourced.videos.some(v=>used.has(v.videoId))) {
+          throw Error("No unique high-coverage match. Check the API quota or review manually.");
+        }
+        const result = {item,sourced,error:null};
+        await syncCourseVideos(course.id,[result]);
+        sourced.videos.forEach(v=>used.add(v.videoId));
+        results.push(result);
+      } catch (e) {
+        results.push({item,sourced:null,error:e instanceof Error ? e.message : "Search failed"});
+        process.exitCode = 1;
       }
-    });
-
-    try {
-      await syncCourseVideos(course.id, results);
-    } catch (error) {
-      const message = error instanceof Error ? error.message : String(error);
-      for (const result of results) result.error = result.error ?? message;
     }
 
     console.log(`\n=== ${course.code} — ${course.title} (${course.category}) ===`);

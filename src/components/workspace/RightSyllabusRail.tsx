@@ -23,14 +23,14 @@ function lockBadgeLabel(item: WorkspaceItem) {
 
 export function RightSyllabusRail({ modules, activeItemId, onSelectItem }: RightSyllabusRailProps) {
   const missionGroups: Array<{ key: string; title: string; modules: WorkspaceModule[] }> = [];
-  for (const module of modules) {
-    const key = module.missionId ?? "course";
+  for (const unit of modules) {
+    const key = unit.missionId ?? "course";
     let group = missionGroups.find((entry) => entry.key === key);
     if (!group) {
-      group = { key, title: module.missionTitle ?? "Course Syllabus", modules: [] };
+      group = { key, title: unit.missionTitle ?? "Course Syllabus", modules: [] };
       missionGroups.push(group);
     }
-    group.modules.push(module);
+    group.modules.push(unit);
   }
 
   return (

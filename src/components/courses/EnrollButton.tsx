@@ -21,10 +21,10 @@ export function EnrollButton({ slug, enrolled = false, compact = false, classNam
   if (enrolled) {
     return (
       <Link
-        href="/dashboard"
+        href={`/courses/${encodeURIComponent(slug)}`}
         className={`inline-flex items-center justify-center rounded-lg border border-emerald-400/60 bg-emerald-500/15 px-4 py-2 text-sm font-semibold text-emerald-200 transition hover:bg-emerald-500/25 ${compact ? "px-3 py-1.5 text-xs" : ""} ${className}`}
       >
-        Go to Dashboard
+        Continue Class
       </Link>
     );
   }

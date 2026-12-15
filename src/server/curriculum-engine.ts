@@ -275,45 +275,6 @@ function fallbackInsights(item: ItemBlueprint) {
   };
 }
 
-function fallbackQuizBank(mod: ModuleBlueprint): BankQuestion[] {
-  const collected = mod.items.flatMap((item) => item.topic_bullets ?? []).filter(Boolean);
-  const unique = [...new Set(collected)];
-  const distractorPool = [
-    "Ignoring validation and edge cases",
-    "Skipping all testing and review",
-    "Hard-coding assumptions for a single dataset",
-    "Treating correlation as guaranteed causation",
-    "Copying an answer without verifying the result",
-  ];
-  const pool = unique.length >= 4
-    ? unique
-    : [...unique, "Core mental model", "Hands-on implementation", "Debugging production failures", "Evaluation and iteration"];
-
-  return Array.from({ length: 20 }, (_, index) => {
-    const correct = pool[index % pool.length];
-    const distractors: string[] = [];
-    for (let offset = 1; offset < pool.length && distractors.length < 3; offset += 1) {
-      const option = pool[(index + offset) % pool.length];
-      if (option !== correct && !distractors.includes(option)) distractors.push(option);
-    }
-    let distractorIndex = 0;
-    while (distractors.length < 3) {
-      const option = distractorPool[distractorIndex % distractorPool.length];
-      distractorIndex += 1;
-      if (option !== correct && !distractors.includes(option)) distractors.push(option);
-    }
-    const correctIndex = index % 4;
-    const options = [...distractors];
-    options.splice(correctIndex, 0, correct);
-    return {
-      id: `q${index + 1}`,
-      prompt: `Which concept belongs to the core workflow of ${mod.title}?`,
-      options,
-      correctIndex,
-    };
-  });
-}
-
 function normalizeQuizBank(questions: z.infer<typeof quizQuestionSchema>[]): BankQuestion[] {
   return questions
     .filter((question) => question.correct_index >= 0 && question.correct_index < question.options.length)
@@ -625,9 +586,11 @@ async function sourceCourseVideos(blueprint: CourseBlueprint) {
     });
   });
 
-  const sourced = await mapLimit(tasks, 3, async (task) => {
+  const used = new Set<string>();
+  const sourced = await mapLimit(tasks, 1, async (task) => {
     const result = await sourceClassVideos({
       title: `${task.item.title} — ${task.moduleTitle}`,
+      excludeVideoIds:[...used],
       topicBullets: task.item.topic_bullets,
       targetDurationMinutes: task.item.target_duration_minutes ?? 120,
     }).catch((): SourcedClassVideos => ({
@@ -636,6 +599,9 @@ async function sourceCourseVideos(blueprint: CourseBlueprint) {
       totalDurationSeconds: 0,
       fallbackSuggestions: [] as FallbackSuggestion[],
     }));
+    if (!result.coverage || result.coverage.matched < Math.max(1,Math.ceil(result.coverage.total/2))
+      || result.videos.some(v=>used.has(v.videoId))) result.videos=[];
+    result.videos.forEach(v=>used.add(v.videoId));
     return [task.key, result] as const;
   });
 
@@ -817,7 +783,7 @@ export async function generateCourseFromRequest(
 
           if (isSession) {
             const sourced = sourcedVideos.get(`${moduleIndex}:${itemIndex}`);
-            if (sourced?.videos.length) {
+            if (sourced?.videos.length && sourced.mode !== "fallback") {
               const rows = sourced.videos.map((video, videoIndex) => ({
                 moduleItemId: itemRow.id,
                 orderIndex: videoIndex + 1,
@@ -831,7 +797,7 @@ export async function generateCourseFromRequest(
               videoCount += rows.length;
             }
           } else if (item.item_type === "quiz") {
-            const bank = quizByModule.get(moduleIndex) ?? fallbackQuizBank(mod);
+            const bank = quizByModule.get(moduleIndex) ?? [];
             await tx.insert(quizzes).values({
               moduleItemId: itemRow.id,
               questionBank: bank,

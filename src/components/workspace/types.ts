@@ -31,6 +31,8 @@ export interface WorkspaceSubmission {
   submissionUrl: string | null;
   demoUrl: string | null;
   submissionContent: string | null;
+  score?: number | null;
+  feedback?: string | null;
   adminStatus: string;
   createdAt: string;
 }

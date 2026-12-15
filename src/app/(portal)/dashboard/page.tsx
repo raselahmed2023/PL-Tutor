@@ -1,4 +1,4 @@
-import { and, desc, eq } from "drizzle-orm";
+import { desc, eq } from "drizzle-orm";
 import { redirect } from "next/navigation";
 import { DashboardClient, type DashboardBadge, type DashboardCertificate, type DashboardCourseCard, type DashboardData } from "@/components/dashboard/DashboardClient";
 import { badges, certificates, courses, db, user } from "@/db";
@@ -9,9 +9,9 @@ import { getWorkspace, type WorkspaceModule } from "@/server/workspace";
 
 function isItemDone(item: WorkspaceModule["items"][number], moduleQuizPassed: boolean) {
   if (item.progress?.isCompleted) return true;
-  if (item.submission) return true;
+  if (item.assignment) return item.submission?.adminStatus === "approved";
   if (item.itemType === "quiz" && moduleQuizPassed) return true;
-  if (item.assignment && item.submission) return true;
+
   return false;
 }
 
@@ -81,11 +81,10 @@ export default async function DashboardPage({ searchParams }: PageProps<"/dashbo
   if (!profile) redirect("/login");
 
   const activeEnrollments = await listActiveEnrollments(session.user.id).catch(() => []);
-  const activeIds = activeEnrollments.map((enrollment) => enrollment.courseId);
+
 
   const [certificateRows, badgeRows] = await Promise.all([
-    activeIds.length
-      ? db.select({
+    db.select({
           trackingNumber: certificates.trackingNumber,
           courseId: certificates.courseId,
           courseCode: certificates.courseCode,
@@ -95,7 +94,7 @@ export default async function DashboardPage({ searchParams }: PageProps<"/dashbo
           .innerJoin(courses, eq(courses.id, certificates.courseId))
           .where(eq(certificates.userId, session.user.id))
           .orderBy(desc(certificates.issuedAt))
-      : Promise.resolve([]),
+    ,
     db.select({
       id: badges.id,
       courseTitle: courses.title,

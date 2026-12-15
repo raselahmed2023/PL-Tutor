@@ -690,20 +690,12 @@ export function RoadmapShowcase({ roadmap }: { roadmap: PublicRoadmap }) {
     ? config
     : genericShowcase(roadmap);
 
-  let classNumber = 0;
-  const modules = [...roadmap.stages]
-    .sort((a, b) => a.order_index - b.order_index)
-    .map((stage) => {
-      const classes = stage.items
-        .filter((item) => item.item_type === "class")
-        .sort((a, b) => a.order_index - b.order_index)
-        .map((item) => {
-          classNumber += 1;
-          return { item, classNumber };
-        });
-      return { stage, classes };
-    });
-  const totalClasses = classNumber;
+  const ordered = [...roadmap.stages].sort((a,b) => a.order_index - b.order_index);
+  const numbered = ordered.flatMap(stage => stage.items.filter(i => i.item_type === "class")
+    .sort((a,b) => a.order_index - b.order_index).map(item => ({stage,item})))
+    .map((entry,index) => ({...entry, classNumber:index+1}));
+  const modules = ordered.map(stage => ({stage, classes:numbered.filter(entry => entry.stage === stage)}));
+  const totalClasses = numbered.length;
   const classNumberById = new Map<string, number>();
   for (const mod of modules) {
     for (const entry of mod.classes) classNumberById.set(entry.item.id, entry.classNumber);

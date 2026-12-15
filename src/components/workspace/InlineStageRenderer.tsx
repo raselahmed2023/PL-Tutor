@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { Rubric } from "./Rubric";
 import { InlineQuizStage } from "./InlineQuizStage";
 import type { WorkspaceItem } from "./types";
 import styles from "./workspace.module.css";
@@ -17,6 +18,7 @@ export interface InlineStageRendererProps {
   onNext?: () => void;
   onPrevious?: () => void;
   onHomeworkSubmit?: (payload: HomeworkSubmissionPayload) => void | Promise<void>;
+  onQuizSubmitted?: () => void;
   submitting?: boolean;
   nextDisabled?: boolean;
 }
@@ -32,6 +34,7 @@ export function InlineStageRenderer({
   onNext,
   onPrevious,
   onHomeworkSubmit,
+  onQuizSubmitted,
   submitting = false,
   nextDisabled = false,
 }: InlineStageRendererProps) {
@@ -63,7 +66,13 @@ export function InlineStageRenderer({
           <h3>Class Videos</h3>
           <ul className={styles.bullets}>
             {item.videos.map((video) => (
-              <li key={video.id}>{video.title} ({Math.round(video.durationSeconds / 60)}m)</li>
+              <li key={video.id} className="mb-5">
+                <iframe className="mb-2 aspect-video w-full rounded-xl" title={video.title}
+                  src={`https://www.youtube.com/embed/${encodeURIComponent(video.youtubeVideoId)}?playsinline=1`}
+                  loading="lazy" allow="encrypted-media; picture-in-picture" allowFullScreen
+                  referrerPolicy="strict-origin-when-cross-origin" />
+                {video.title} ({Math.round(video.durationSeconds / 60)}m)
+              </li>
             ))}
           </ul>
         </div>
@@ -98,11 +107,15 @@ export function InlineStageRenderer({
         <div className={styles.section}>
           <h3>{item.requiresSubmissionToAdvance ? "Mandatory Homework" : "Assignment"}</h3>
           <p>{item.assignment.prompt}</p>
-          {item.submission ? (
+          <Rubric value={item.assignment.rubric}/>
+          {item.submission && (
             <p role="status">
-              Submitted ({item.submission.adminStatus}) on {new Date(item.submission.createdAt).toLocaleDateString()}.
+              {item.submission.adminStatus.replaceAll("_"," ")}
+              {item.submission.score != null && ` · ${item.submission.score}/100`}
+              {item.submission.feedback && <span className="block">{item.submission.feedback}</span>}
             </p>
-          ) : (
+          )}
+          {(!item.submission || item.submission.adminStatus === "revision_requested") && (
             <div className={styles.submissionBox} data-allow-copy="true">
               <textarea
                 value={submissionContent}
@@ -135,6 +148,7 @@ export function InlineStageRenderer({
       {item.quiz && (
         <div className={styles.section}>
           <InlineQuizStage
+            onSubmitted={onQuizSubmitted}
             quizId={item.quiz.id}
             quizTitle={item.title}
             passThreshold={item.quiz.passThreshold}

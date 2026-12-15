@@ -1,5 +1,5 @@
 import { and, asc, eq, isNull, sql } from "drizzle-orm";
-import { courses, db, enrollments, moduleProgress, modules } from "@/db";
+import { courses, db, enrollments, moduleProgress, modules, user } from "@/db";
 import type { selectedTracks } from "@/db/schema/domains";
 
 export const MAX_ACTIVE_COURSES = 3;
@@ -13,7 +13,7 @@ type Executor = typeof db | Parameters<Parameters<typeof db.transaction>[0]>[0];
 
 export async function countActiveEnrollments(userId: string, executor: Executor = db) {
   const [row] = await executor.select({ count: sql<number>`count(*)::int` }).from(enrollments)
-    .where(and(eq(enrollments.userId, userId), isNull(enrollments.softCancelledAt)));
+    .where(and(eq(enrollments.userId, userId), isNull(enrollments.softCancelledAt), isNull(enrollments.completedAt)));
   return row?.count ?? 0;
 }
 
@@ -38,6 +38,7 @@ export type EnrollResult =
 
 export async function enrollInCourse(userId: string, slug: string): Promise<EnrollResult> {
   return db.transaction(async (tx) => {
+    await tx.select({ id: user.id }).from(user).where(eq(user.id, userId)).for("update");
     const [course] = await tx.select({ id: courses.id }).from(courses)
       .where(and(eq(courses.slug, slug), eq(courses.isPublished, true))).limit(1);
     if (!course) return { status: "course_not_found" };
@@ -116,6 +117,6 @@ export async function listActiveEnrollments(userId: string) {
     totalHours: courses.totalHours,
     hasDualTrack: courses.hasDualTrack,
   }).from(enrollments).innerJoin(courses, eq(courses.id, enrollments.courseId))
-    .where(and(eq(enrollments.userId, userId), isNull(enrollments.softCancelledAt)))
+    .where(and(eq(enrollments.userId, userId), isNull(enrollments.softCancelledAt), isNull(enrollments.completedAt)))
     .orderBy(asc(enrollments.startedAt), asc(courses.title));
 }

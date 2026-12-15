@@ -1,4 +1,4 @@
-import { and, asc, desc, eq, inArray, sql } from "drizzle-orm";
+import { and, asc, desc, eq, gte, inArray, sql } from "drizzle-orm";
 import {
   assignmentSubmissions,
   assignments,
@@ -16,6 +16,7 @@ import {
   quizzes,
   user,
 } from "@/db";
+import { courseQuality } from "./course-quality";
 import { missionTracks } from "@/db/schema/domains";
 import { inngest } from "@/inngest/client";
 import { ALLOWED_PLUGINS, type AllowedPlugin } from "@/lib/admin";
@@ -321,6 +322,13 @@ export async function publishCourse(courseId: string, body: Record<string, unkno
   const updates: Partial<typeof courses.$inferInsert> = {};
   updates.isPublished = typeof body.is_published === "boolean" ? body.is_published : true;
 
+  if (updates.isPublished) {
+    const report = await courseQuality(courseId, db, true);
+    if (report.issues.length || report.revision !== body.review_revision || body.reviewed !== true) {
+      return {status:"invalid",code:"QUALITY_REVIEW",message:report.issues[0] ?? "Review and confirm the latest course materials first."};
+    }
+  }
+
   if (body.enabled_plugins !== undefined) {
     if (!Array.isArray(body.enabled_plugins)) {
       return { status: "invalid", code: "INVALID_PLUGINS", message: "enabled_plugins must be an array." };
@@ -370,6 +378,9 @@ export async function publishCourse(courseId: string, body: Record<string, unkno
 
   try {
     await db.transaction(async (tx) => {
+      if (updates.isPublished && (await courseQuality(courseId,tx)).revision !== body.review_revision) {
+        throw new Error("Course changed after review");
+      }
       await tx.update(courses).set(updates).where(eq(courses.id, courseId));
 
       if (missionUpdates?.length) {
@@ -476,6 +487,7 @@ async function awardHandsOnBadgeIfEligible(userId: string, courseId: string, adm
   const [course] = await db.select({ hasDualTrack: courses.hasDualTrack }).from(courses)
     .where(eq(courses.id, courseId)).limit(1);
   const enrollment = await findActiveEnrollment(userId, courseId);
+  if (!enrollment) return false;
   const track = course?.hasDualTrack ? enrollment?.selectedTrack ?? "industry" : null;
 
   const optionalRows = await db.select({
@@ -499,7 +511,7 @@ async function awardHandsOnBadgeIfEligible(userId: string, courseId: string, adm
   const approvedRows = await db.selectDistinct({ assignmentId: assignmentSubmissions.assignmentId })
     .from(assignmentSubmissions)
     .where(and(
-      eq(assignmentSubmissions.userId, userId),
+      eq(assignmentSubmissions.userId, userId), gte(assignmentSubmissions.createdAt, enrollment.startedAt),
       inArray(assignmentSubmissions.assignmentId, relevant.map((row) => row.assignmentId)),
       eq(assignmentSubmissions.adminStatus, "approved"),
     ));
@@ -573,6 +585,13 @@ export async function reviewSubmission(
     .where(eq(assignmentSubmissions.id, submissionId)).limit(1);
   if (!submission) return { status: "not_found" };
 
+  const enrollment = await findActiveEnrollment(submission.userId,submission.courseId);
+  if (!enrollment || submission.createdAt < enrollment.startedAt || submission.adminStatus !== "pending") {
+    return {status:"invalid",code:"STALE_REVIEW",message:"This submission is no longer pending in the current enrollment."};
+  }
+  if (adminStatus === "revision_requested" && !feedback) {
+    return {status:"invalid",code:"FEEDBACK_REQUIRED",message:"Describe the changes the learner should make."};
+  }
   const nextFeedback = feedback === undefined
     ? submission.aiFeedback
     : {
@@ -585,7 +604,7 @@ export async function reviewSubmission(
     scoreOutOf_100: score === undefined ? submission.scoreOutOf_100 : score,
     aiFeedback: nextFeedback,
     reviewedByAdminId: adminId,
-  }).where(eq(assignmentSubmissions.id, submissionId)).returning({
+  }).where(and(eq(assignmentSubmissions.id, submissionId),eq(assignmentSubmissions.adminStatus,"pending"))).returning({
     id: assignmentSubmissions.id,
     adminStatus: assignmentSubmissions.adminStatus,
     scoreOutOf_100: assignmentSubmissions.scoreOutOf_100,
@@ -593,6 +612,7 @@ export async function reviewSubmission(
     aiFeedback: assignmentSubmissions.aiFeedback,
   });
 
+  if (!updated) return {status:"invalid",code:"STALE_REVIEW",message:"Already reviewed."};
   let badgeAwarded = false;
   let certificateTrackingNo: string | null = null;
   let certificateCreated = false;

@@ -1,4 +1,4 @@
-import { and, asc, desc, eq, isNotNull } from "drizzle-orm";
+import { and, asc, desc, eq, gte, isNotNull } from "drizzle-orm";
 import {
   assignments,
   assignmentSubmissions,
@@ -54,6 +54,8 @@ export interface WorkspaceSubmission {
   submissionUrl: string | null;
   demoUrl: string | null;
   submissionContent: string | null;
+  score?: number | null;
+  feedback?: string | null;
   adminStatus: string;
   createdAt: string;
 }
@@ -109,7 +111,7 @@ export interface WorkspaceModule {
   orderIndex: number;
   missionId: string | null;
   missionTitle: string | null;
-  trackKey: string;
+  trackKey: typeof missions.$inferSelect.trackKey;
   isBonusReward: boolean;
   isCareerPrep: boolean;
   learningObjectives: string[];
@@ -126,7 +128,7 @@ export interface WorkspaceMission {
   id: string;
   title: string;
   orderIndex: number;
-  trackKey: string;
+  trackKey: typeof missions.$inferSelect.trackKey;
   isBonusReward: boolean;
 }
 
@@ -231,7 +233,7 @@ function scheduleModules(
     moduleGate.set(mod.id, options.ignoreGate ? true : gate);
 
     const hasQuiz = items.some((item) => item.itemType === "quiz");
-    gate = options.ignoreGate ? true : !hasQuiz || options.passedModules.has(mod.id);
+    gate = gate && (!hasQuiz || options.passedModules.has(mod.id));
   }
 
   return { itemUnlock, moduleUnlock, moduleGate, classCount: ordinal };
@@ -305,7 +307,7 @@ export async function getWorkspace(userId: string, slug: string): Promise<Worksp
   }).from(classVideos)
     .innerJoin(moduleItems, eq(moduleItems.id, classVideos.moduleItemId))
     .innerJoin(modules, eq(modules.id, moduleItems.moduleId))
-    .where(eq(modules.courseId, course.id))
+    .where(and(eq(modules.courseId, course.id),eq(classVideos.youtubeStatus,"active")))
     .orderBy(asc(classVideos.orderIndex), asc(classVideos.id));
 
   const quizRows = await db.select({
@@ -352,11 +354,13 @@ export async function getWorkspace(userId: string, slug: string): Promise<Worksp
     submissionUrl: assignmentSubmissions.submissionUrl,
     demoUrl: assignmentSubmissions.demoUrl,
     submissionContent: assignmentSubmissions.submissionContent,
+    score: assignmentSubmissions.scoreOutOf_100,
+    feedback: assignmentSubmissions.aiFeedback,
     adminStatus: assignmentSubmissions.adminStatus,
     createdAt: assignmentSubmissions.createdAt,
   }).from(assignmentSubmissions)
     .innerJoin(assignments, eq(assignments.id, assignmentSubmissions.assignmentId))
-    .where(and(eq(assignmentSubmissions.userId, userId), eq(assignments.courseId, course.id)))
+    .where(and(eq(assignmentSubmissions.userId, userId), gte(assignmentSubmissions.createdAt, enrollment.startedAt), eq(assignments.courseId, course.id)))
     .orderBy(desc(assignmentSubmissions.createdAt), desc(assignmentSubmissions.id));
   const latestSubmission = new Map<string, WorkspaceSubmission>();
   for (const row of submissionRows) {
@@ -366,6 +370,8 @@ export async function getWorkspace(userId: string, slug: string): Promise<Worksp
         submissionUrl: row.submissionUrl,
         demoUrl: row.demoUrl,
         submissionContent: row.submissionContent,
+        score: row.score,
+        feedback: typeof row.feedback === "object" && row.feedback && "admin_feedback" in row.feedback && typeof row.feedback.admin_feedback === "string" ? row.feedback.admin_feedback : null,
         adminStatus: row.adminStatus,
         createdAt: row.createdAt.toISOString(),
       });
@@ -490,7 +496,7 @@ export async function getWorkspace(userId: string, slug: string): Promise<Worksp
         learningInsights: item.learningInsights ?? null,
         instructionMarkdown: item.instructionMarkdown ?? null,
         pluginData: item.pluginData ?? null,
-        videos: videosByItem.get(item.id) ?? [],
+        videos: itemIsUnlocked ? videosByItem.get(item.id) ?? [] : [],
         quiz,
         assignment,
         submission: assignment ? latestSubmission.get(assignment.id) ?? null : null,
@@ -507,7 +513,7 @@ export async function getWorkspace(userId: string, slug: string): Promise<Worksp
         unlocked: itemIsUnlocked,
         unlockAt: unlockAt.toISOString(),
         earlyUnlockHours: early,
-        lockReason: itemHomeworkLock?.message ?? null,
+        lockReason: !gateOpen ? "Pass the previous quiz first" : itemHomeworkLock?.message ?? null,
         blockedByHomework: itemHomeworkLock,
         requiresSubmissionToAdvance: homeworkGateItemIds.has(item.id),
         homeworkSubmitted: submittedHomeworkItemIds.has(item.id),
@@ -621,7 +627,7 @@ export async function getItemSchedule(userId: string, itemId: string): Promise<I
   const submissionRows = await db.select({ assignmentId: assignmentSubmissions.assignmentId })
     .from(assignmentSubmissions)
     .innerJoin(assignments, eq(assignments.id, assignmentSubmissions.assignmentId))
-    .where(and(eq(assignmentSubmissions.userId, userId), eq(assignments.courseId, row.courseId)));
+    .where(and(eq(assignmentSubmissions.userId, userId), gte(assignmentSubmissions.createdAt, enrollment.startedAt), eq(assignments.courseId, row.courseId)));
   const submittedAssignmentIds = new Set(submissionRows.map((entry) => entry.assignmentId));
   const earlyRows = await db.select({
     moduleItemId: itemProgress.moduleItemId, earlyUnlockHours: itemProgress.earlyUnlockHours,
@@ -672,7 +678,7 @@ export async function getItemSchedule(userId: string, itemId: string): Promise<I
     startOrdinal: core.classCount, ignoreGate: true,
   });
   const unlockAt = core.itemUnlock.get(itemId) ?? bonus.itemUnlock.get(itemId);
-  if (!unlockAt) return null;
+  if (!unlockAt || !(core.moduleGate.get(row.moduleId) ?? bonus.moduleGate.get(row.moduleId))) return null;
   const homeworkLock = coreHomeworkGate.lockByItemId.get(itemId)
     ?? bonusHomeworkGate.lockByItemId.get(itemId)
     ?? null;

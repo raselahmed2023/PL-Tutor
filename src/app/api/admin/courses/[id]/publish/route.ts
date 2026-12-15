@@ -2,6 +2,15 @@ import { apiError } from "@/server/api-skeleton";
 import { requireAdminSession } from "@/server/admin-guard";
 import { publishCourse } from "@/server/admin-service";
 
+import { courseQuality } from "@/server/course-quality";
+
+export async function GET(_request: Request, { params }: { params: Promise<{ id: string }> }) {
+  const guard = await requireAdminSession();
+  if ("error" in guard) return guard.error;
+  const { id } = await params;
+  return Response.json(await courseQuality(id, undefined, true), { headers: { "Cache-Control": "no-store" } });
+}
+
 export async function PATCH(request: Request, { params }: { params: Promise<{ id: string }> }) {
   const guard = await requireAdminSession();
   if ("error" in guard) return guard.error;

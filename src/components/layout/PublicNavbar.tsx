@@ -26,6 +26,11 @@ type ByokProvider = "gemini" | "openai" | "anthropic";
 
 export function PublicNavbar() {
   const pathname = usePathname();
+  return <Navigation key={pathname} />;
+}
+
+function Navigation() {
+  const pathname = usePathname();
   const router = useRouter();
   const { data: session } = authClient.useSession();
   const byok = useByokConfig();
@@ -37,13 +42,8 @@ export function PublicNavbar() {
   const [byokKey, setByokKey] = useState("");
 
   useEffect(() => {
-    setNavOpen(false);
-    setMenuOpen(false);
-  }, [pathname]);
-
-  useEffect(() => {
     if (!session) {
-      setProfile(null);
+
       return;
     }
     let cancelled = false;
@@ -58,13 +58,8 @@ export function PublicNavbar() {
     };
   }, [session]);
 
-  useEffect(() => {
-    if (!byokOpen) return;
-    setByokProvider((byok.config?.provider as ByokProvider | undefined) ?? "gemini");
-    setByokKey(byok.config?.key ?? "");
-  }, [byokOpen, byok.config]);
-
   async function logout() {
+    byok.save(null);
     await authClient.signOut();
     setMenuOpen(false);
     setNavOpen(false);
@@ -147,7 +142,7 @@ export function PublicNavbar() {
                     type="button"
                     role="menuitem"
                     data-allow-copy="true"
-                    onClick={() => { setMenuOpen(false); setByokOpen(true); }}
+                    onClick={() => { setMenuOpen(false); setByokProvider(byok.config?.provider ?? "gemini"); setByokKey(byok.config?.key ?? ""); setByokOpen(true); }}
                   >
                     Professor Tou BYOK Settings
                   </button>

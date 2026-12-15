@@ -65,7 +65,7 @@ export function InlineQuizStage({
   const [questions, setQuestions] = useState<QuizStageQuestion[]>(initialQuestions ?? []);
   const [threshold, setThreshold] = useState(passThreshold);
   const [answers, setAnswers] = useState<Record<string, number>>({});
-  const [remaining, setRemaining] = useState(
+  const [remaining, setRemaining] = useState(() =>
     initialStartedAt
       ? Math.max(0, QUIZ_DURATION_SECONDS - Math.floor((Date.now() - new Date(initialStartedAt).getTime()) / 1000))
       : QUIZ_DURATION_SECONDS,
@@ -77,7 +77,7 @@ export function InlineQuizStage({
   const [terminated, setTerminated] = useState(false);
   const answersRef = useRef(answers);
   const submittedRef = useRef(false);
-  answersRef.current = answers;
+  useEffect(() => { answersRef.current = answers; }, [answers]);
 
   const active = Boolean(activeAttemptId && activeStartedAt && !result && !terminated);
 
