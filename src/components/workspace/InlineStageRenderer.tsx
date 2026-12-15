@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { YouTubeClassPlayer } from "./YouTubeClassPlayer";
 import { Rubric } from "./Rubric";
 import { InlineQuizStage } from "./InlineQuizStage";
 import type { WorkspaceItem } from "./types";
@@ -14,6 +15,13 @@ export interface HomeworkSubmissionPayload {
 
 export interface InlineStageRendererProps {
   item: WorkspaceItem;
+  enrollmentId: string;
+  maxPlaybackSpeed: number;
+  onComplete: () => Promise<void>;
+  onTimestamp: (value: string) => void;
+  onQuizActive: (itemId: string) => void;
+  quizPassed: boolean;
+  quizActive: boolean;
   nextItem?: WorkspaceItem | null;
   onNext?: () => void;
   onPrevious?: () => void;
@@ -30,6 +38,13 @@ function homeworkLabel(title: string) {
 
 export function InlineStageRenderer({
   item,
+  enrollmentId,
+  maxPlaybackSpeed,
+  onComplete,
+  onTimestamp,
+  onQuizActive,
+  quizActive,
+  quizPassed,
   nextItem,
   onNext,
   onPrevious,
@@ -40,6 +55,7 @@ export function InlineStageRenderer({
 }: InlineStageRendererProps) {
   const [submissionContent, setSubmissionContent] = useState("");
   const [submissionUrl, setSubmissionUrl] = useState("");
+  const [demoUrl, setDemoUrl] = useState("");
 
   const unsubmittedMandatoryHomework = item.requiresSubmissionToAdvance
     && !item.homeworkSubmitted
@@ -48,7 +64,7 @@ export function InlineStageRenderer({
   const lockedReason = unsubmittedMandatoryHomework
     ? `Submit ${homeworkLabel(item.title)} to unlock the next lesson`
     : nextItem?.lockReason ?? nextItem?.blockedByHomework?.message ?? null;
-  const disabled = nextDisabled || submitting || unsubmittedMandatoryHomework || nextBlocked || !nextItem;
+  const disabled = quizActive || nextDisabled || submitting || unsubmittedMandatoryHomework || nextBlocked || !nextItem;
 
   return (
     <section className={styles.stage} data-item-type={item.itemType} data-item-id={item.id}>
@@ -61,21 +77,9 @@ export function InlineStageRenderer({
         <p className={styles.lockNotice} role="status">{item.lockReason}</p>
       )}
 
-      {item.videos.length > 0 && (
-        <div className={styles.section}>
-          <h3>Class Videos</h3>
-          <ul className={styles.bullets}>
-            {item.videos.map((video) => (
-              <li key={video.id} className="mb-5">
-                <iframe className="mb-2 aspect-video w-full rounded-xl" title={video.title}
-                  src={`https://www.youtube.com/embed/${encodeURIComponent(video.youtubeVideoId)}?playsinline=1`}
-                  loading="lazy" allow="encrypted-media; picture-in-picture" allowFullScreen
-                  referrerPolicy="strict-origin-when-cross-origin" />
-                {video.title} ({Math.round(video.durationSeconds / 60)}m)
-              </li>
-            ))}
-          </ul>
-        </div>
+      {(item.itemType === "class" || item.itemType === "conceptual_session") && (
+        <YouTubeClassPlayer item={item} enrollmentId={enrollmentId} busy={submitting} maxPlaybackSpeed={maxPlaybackSpeed}
+          onTimestamp={onTimestamp} onComplete={onComplete}/>
       )}
 
       {item.topicBullets.length > 0 && (
@@ -92,6 +96,7 @@ export function InlineStageRenderer({
           <h3>Learning Insights</h3>
           <p>{item.learningInsights.whyLearn}</p>
           <p>{item.learningInsights.practicalConnection}</p>
+          <ul className={styles.bullets}>{item.learningInsights.applications?.map((application, index) => <li key={index}>{application}</li>)}</ul>
           <p><strong>Outcome:</strong> {item.learningInsights.outcome}</p>
         </div>
       )}
@@ -106,18 +111,30 @@ export function InlineStageRenderer({
       {item.assignment && (
         <div className={styles.section}>
           <h3>{item.requiresSubmissionToAdvance ? "Mandatory Homework" : "Assignment"}</h3>
-          <p>{item.assignment.prompt}</p>
+          <p className="whitespace-pre-wrap">{item.assignment.prompt}</p>
           <Rubric value={item.assignment.rubric}/>
+          {!item.submission && <p role="status">Not submitted</p>}
           {item.submission && (
             <p role="status">
-              {item.submission.adminStatus.replaceAll("_"," ")}
+              {item.submission.adminStatus === "pending" ? "Submitted · Under review" : item.submission.adminStatus === "revision_requested" ? "Revision required" : "Approved"}
               {item.submission.score != null && ` · ${item.submission.score}/100`}
               {item.submission.feedback && <span className="block">{item.submission.feedback}</span>}
             </p>
           )}
+          {item.submissionHistory.length > 0 && <details data-allow-copy="true" className="mt-3">
+            <summary>My submissions ({item.submissionHistory.length})</summary>
+            {item.submissionHistory.map(entry => <article key={entry.id} className="my-3 rounded-xl border border-white/10 p-3">
+              <p><time suppressHydrationWarning>{new Date(entry.createdAt).toLocaleString()}</time> · {entry.adminStatus.replaceAll("_", " ")} {entry.score != null && `· ${entry.score}/100`}</p>
+              <p className="whitespace-pre-wrap">{entry.submissionContent}</p>
+              {entry.submissionUrl && /^https?:\/\//i.test(entry.submissionUrl) && <a className="mr-4 underline" href={entry.submissionUrl} rel="noopener noreferrer" target="_blank">Submitted work</a>}
+              {entry.demoUrl && /^https?:\/\//i.test(entry.demoUrl) && <a className="underline" href={entry.demoUrl} rel="noopener noreferrer" target="_blank">Live demo</a>}
+              {entry.feedback && <p className="whitespace-pre-wrap">{entry.feedback}</p>}
+            </article>)}
+          </details>}
           {(!item.submission || item.submission.adminStatus === "revision_requested") && (
             <div className={styles.submissionBox} data-allow-copy="true">
               <textarea
+                maxLength={20000}
                 value={submissionContent}
                 onChange={(event) => setSubmissionContent(event.target.value)}
                 placeholder="Paste your written answer or paste your recording link..."
@@ -126,19 +143,21 @@ export function InlineStageRenderer({
               <input
                 value={submissionUrl}
                 onChange={(event) => setSubmissionUrl(event.target.value)}
-                placeholder="Optional audio/video or document link"
+                placeholder="GitHub, Google Drive, audio or video URL"
                 aria-label="Submission link"
               />
+              <input value={demoUrl} onChange={event => setDemoUrl(event.target.value)} placeholder="Optional live project URL" aria-label="Live project URL" type="url"/>
               <button
                 type="button"
                 className={styles.button}
-                disabled={submitting || (!submissionContent.trim() && !submissionUrl.trim())}
+                disabled={submitting || (!submissionContent.trim() && !submissionUrl.trim() && !demoUrl.trim())}
                 onClick={() => onHomeworkSubmit?.({
                   submission_content: submissionContent.trim() || undefined,
                   submission_url: submissionUrl.trim() || undefined,
+                  demo_url: demoUrl.trim() || undefined,
                 })}
               >
-                {submitting ? "Submitting..." : "Submit Homework"}
+                {submitting ? "Submitting..." : item.submission ? "Resubmit work" : "Submit work"}
               </button>
             </div>
           )}
@@ -148,6 +167,9 @@ export function InlineStageRenderer({
       {item.quiz && (
         <div className={styles.section}>
           <InlineQuizStage
+            onActive={onQuizActive}
+            itemId={item.id}
+            passed={quizPassed}
             onSubmitted={onQuizSubmitted}
             quizId={item.quiz.id}
             quizTitle={item.title}
@@ -161,7 +183,7 @@ export function InlineStageRenderer({
           type="button"
           className={styles.button}
           onClick={onPrevious}
-          disabled={!onPrevious}
+          disabled={quizActive || !onPrevious}
         >
           Previous
         </button>

@@ -2,6 +2,7 @@ import { getSessionCookie } from "better-auth/cookies";
 import { headers } from "next/headers";
 import { redirect } from "next/navigation";
 import { getAuth } from "./auth";
+import { loginLink } from "@/lib/return-to";
 
 export async function getSession() {
   const requestHeaders = await headers();
@@ -14,7 +15,10 @@ export async function getSession() {
 
 export async function requirePageAccess(adminOnly = false) {
   const session = await getSession();
-  if (!session) redirect("/login");
+  if (!session) {
+    const path = (await headers()).get("x-academy-next");
+    redirect(loginLink(path ? decodeURIComponent(path) : adminOnly ? "/admin" : "/dashboard"));
+  }
   if (adminOnly && session.user.role !== "admin") redirect("/dashboard");
   return session;
 }

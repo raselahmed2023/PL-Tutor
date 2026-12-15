@@ -246,6 +246,17 @@ function normalizeDate(value: string | undefined | null) {
   return Number.isFinite(timestamp) ? new Date(timestamp).toISOString() : null;
 }
 
+export function normalizedStoryUrl(raw: string) {
+  const url = URL.parse(raw);
+  if (!url || !["http:", "https:"].includes(url.protocol) || url.username || url.password) return null;
+  url.hash = "";
+  for (const key of Array.from(url.searchParams.keys())) {
+    if (/^(utm_|fbclid$|gclid$)/i.test(key)) url.searchParams.delete(key);
+  }
+  url.searchParams.sort();
+  return url.href;
+}
+
 async function fetchText(url: string, accept: string) {
   const response = await fetch(url, {
     next: { revalidate: REVALIDATE_SECONDS },
@@ -337,6 +348,7 @@ export async function getDailyNews(topic: NewsTopic) {
   const sources = newsSourcesForTopic(topic);
   const results = await Promise.allSettled(sources.map(readSource));
   const articles = new Map<string, NewsArticle>();
+  const titles = new Set<string>();
   const unavailableSources: NewsSource[] = [];
 
   results.forEach((result, index) => {
@@ -345,7 +357,11 @@ export async function getDailyNews(topic: NewsTopic) {
       return;
     }
     for (const story of result.value) {
-      if (!articles.has(story.url)) articles.set(story.url, story);
+      const url = normalizedStoryUrl(story.url);
+      const title = story.title.normalize("NFC").trim().toLowerCase();
+      if (!url || !title || articles.has(url) || titles.has(title)) continue;
+      articles.set(url, { ...story, url });
+      titles.add(title);
     }
   });
 

@@ -1,67 +1,197 @@
-import {createHash} from "node:crypto";
-import {asc,eq} from "drizzle-orm";
-import {db, modules, moduleItems, assignments, quizzes, classVideos} from "@/db";
-import {parseQuestionBank} from "./quiz-service";
-import {auditYouTubeVideos} from "./youtube-sourcer";
+import { createHash } from "node:crypto";
+import { asc, eq } from "drizzle-orm";
+import { assignments, classVideos, courses, db, missions, moduleItems, modules, quizzes } from "@/db";
+import { validQuiz, validRubric } from "@/lib/assessment-quality";
+import { auditYouTubeVideos } from "./youtube-sourcer";
 
-const normalize = (value:string) => value.normalize("NFKC").toLowerCase().replace(/[\s?!.,।]+/g," ").trim();
-export function validQuiz(value:unknown) {
-  const bank = parseQuestionBank(value);
-  return Array.isArray(value) && value.length === 20 && bank.length === 20 &&
-    new Set(bank.map(q=>q.id)).size === 20 &&
-    new Set(bank.map(q=>normalize(q.prompt))).size === 20 &&
-    bank.every(q=>normalize(q.prompt) && q.options.length >= 3 &&
-      new Set(q.options.map(normalize)).size === q.options.length);
-}
-export function validRubric(value:unknown) {
-  return Array.isArray(value) && value.length > 0 && value.every(row =>
-    typeof row?.criterion === "string" && row.criterion.trim() && Number.isInteger(row.points) && row.points>0)
-    && value.reduce((total,row)=>total+row.points,0)===100;
+export { validQuiz, validRubric };
+
+export function curriculumRevision(content: unknown) {
+  return createHash("sha256").update(JSON.stringify(content)).digest("hex");
 }
 
-export async function courseQuality(id:string, executor:Pick<typeof db,"select">=db, live=false) {
-  const rows = await executor.select({
-    id:moduleItems.id, module:modules.title, title:moduleItems.title, type:moduleItems.itemType,
-    topics:moduleItems.topicBullets, minutes:moduleItems.targetDurationMinutes, bank:quizzes.questionBank,
-    threshold:quizzes.passThreshold, prompt:assignments.prompt,rubric:assignments.rubric,kind:assignments.type
-  }).from(moduleItems).innerJoin(modules,eq(moduleItems.moduleId,modules.id))
-    .leftJoin(assignments,eq(assignments.moduleItemId,moduleItems.id)).leftJoin(quizzes,eq(quizzes.moduleItemId,moduleItems.id))
-    .where(eq(modules.courseId,id)).orderBy(asc(modules.orderIndex),asc(moduleItems.orderIndex),asc(moduleItems.id));
-  const videoRows = await executor.select({item:classVideos.moduleItemId,id:classVideos.youtubeVideoId,title:classVideos.title,
-    status:classVideos.youtubeStatus,duration:classVideos.durationSeconds}).from(classVideos)
-    .innerJoin(moduleItems,eq(moduleItems.id,classVideos.moduleItemId)).innerJoin(modules,eq(modules.id,moduleItems.moduleId))
-    .where(eq(modules.courseId,id)).orderBy(asc(classVideos.moduleItemId),asc(classVideos.orderIndex));
-  const issues:string[]=[];
-  const seen = new Set<string>();
-  const lessons = rows.map(row=>{
-    const videos = videoRows.filter(v=>v.item===row.id);
-    const label = row.module+" / "+row.title;
-    if (row.type==="class" || row.type==="conceptual_session") {
-      if (!videos.length) issues.push(label+" — missing video");
-      for (const v of videos) {
-        if (seen.has(v.id)) issues.push(label+" — repeated video "+v.id);
-        if (v.status!=="active" || !/^[\w-]{11}$/.test(v.id) || v.duration<=0) issues.push(label+" — invalid video");
-        seen.add(v.id);
-      }
-    }
-    if (row.type==="quiz" && (!validQuiz(row.bank) || (row.threshold??0)<90)) issues.push(label+" — supply 20 distinct valid questions and a 90%+ threshold");
-    if (["assignment","project","capstone"].includes(row.type) && (!row.prompt?.trim() || !validRubric(row.rubric)
-      || (row.type==="capstone" && row.kind!=="final_capstone"))) issues.push(label+" — check assignment and 100-point rubric");
-    return {...row,videos};
-  });
-  if (!rows.some(r=>r.type==="class") || !rows.some(r=>r.type==="quiz") || !rows.some(r=>r.type==="capstone")) {
-    issues.push("Include a class, quiz and final capstone.");
+export function validPlaylist(minutes: number, seconds: number, count: number, conceptual = false) {
+  if (!Number.isFinite(minutes) || minutes < 1 || count < 1 || count > 6) return false;
+  if (!conceptual && minutes >= 90 && minutes <= 120) {
+    return (count === 1 || count >= 3) && seconds >= 5400 && seconds <= 7200;
   }
-  if (live && !issues.length) {
-    const checks = await auditYouTubeVideos([...seen]);
-    for (const video of seen) {
-      const check = checks.get(video);
-      if (!check?.available || !check.detail) {
-        issues.push(check?.reason==="api_unavailable"?"YouTube verification unavailable. Check the API key and quota.":"Unavailable video "+video);
-        if (check?.reason==="api_unavailable") break;
-      }
-    }
-  }
-  const revision = createHash("sha256").update(JSON.stringify(lessons)).digest("hex");
-  return {lessons,issues,revision};
+  return seconds >= minutes * 60 * 0.8 && seconds <= minutes * 60 * 1.15;
 }
+
+export const assignmentKinds = {
+  assignment: "optional_assignment", project: "module_project", capstone: "final_capstone",
+} as const;
+
+export function validTeachingLanguage(code: string, language: unknown) {
+  if (typeof language !== "string") return false;
+  return /^PL-(TUR|ARA|CHN)-/.test(code)
+    ? /^(bn|bangla|bengali)$/i.test(language)
+    : /^(en|english|hi|hindi|bn|bangla|bengali)$/i.test(language);
+}
+
+async function readCourse(id: string, executor: Pick<typeof db, "select">) {
+  const [[course], missionRows, moduleRows, rows, videoRows] = await Promise.all([
+    executor.select({
+      id: courses.id, title: courses.title, code: courses.code, slug: courses.slug,
+      category: courses.category, summary: courses.summary, totalHours: courses.totalHours,
+      language: courses.language, hasDualTrack: courses.hasDualTrack, enabledPlugins: courses.enabledPlugins,
+      maxPlaybackSpeed: courses.maxPlaybackSpeed, roadmapMetadata: courses.roadmapMetadata,
+      isPublished: courses.isPublished, dripHourLocal: courses.dripHourLocal,
+    }).from(courses).where(eq(courses.id, id)),
+    executor.select().from(missions).where(eq(missions.courseId, id)).orderBy(asc(missions.orderIndex), asc(missions.id)),
+    executor.select().from(modules).where(eq(modules.courseId, id)).orderBy(asc(modules.orderIndex), asc(modules.id)),
+    executor.select({
+      id: moduleItems.id, moduleId: modules.id, module: modules.title, orderIndex: moduleItems.orderIndex,
+      title: moduleItems.title, type: moduleItems.itemType, topics: moduleItems.topicBullets,
+      minutes: moduleItems.targetDurationMinutes, insights: moduleItems.learningInsights, sourcing: moduleItems.sourcing,
+      instruction: moduleItems.instructionMarkdown, pluginData: moduleItems.pluginData, bank: quizzes.questionBank,
+      threshold: quizzes.passThreshold, prompt: assignments.prompt, rubric: assignments.rubric,
+      kind: assignments.type, assignmentCourseId: assignments.courseId,
+    }).from(moduleItems).innerJoin(modules, eq(moduleItems.moduleId, modules.id))
+      .leftJoin(assignments, eq(assignments.moduleItemId, moduleItems.id))
+      .leftJoin(quizzes, eq(quizzes.moduleItemId, moduleItems.id))
+      .where(eq(modules.courseId, id)).orderBy(asc(modules.orderIndex), asc(moduleItems.orderIndex), asc(moduleItems.id)),
+    executor.select({
+      key: classVideos.id, item: classVideos.moduleItemId, id: classVideos.youtubeVideoId,
+      title: classVideos.title, orderIndex: classVideos.orderIndex, metadata: classVideos.metadata,
+      status: classVideos.youtubeStatus, duration: classVideos.durationSeconds, backups: classVideos.fallbackSuggestions,
+    }).from(classVideos).innerJoin(moduleItems, eq(moduleItems.id, classVideos.moduleItemId))
+      .innerJoin(modules, eq(modules.id, moduleItems.moduleId)).where(eq(modules.courseId, id))
+      .orderBy(asc(classVideos.moduleItemId), asc(classVideos.orderIndex), asc(classVideos.id)),
+  ]);
+  if (!course) return null;
+  const byItem = new Map<string, typeof videoRows>();
+  for (const video of videoRows) {
+    const list = byItem.get(video.item) ?? [];
+    list.push(video);
+    byItem.set(video.item, list);
+  }
+  const lessons = rows.map(row => ({ ...row, videos: byItem.get(row.id) ?? [] }));
+  return { course, missions: missionRows, modules: moduleRows, lessons };
+}
+
+export type Curriculum = NonNullable<Awaited<ReturnType<typeof readCourse>>>;
+type Lesson = Curriculum["lessons"][number];
+
+export function inspectCurriculum({ course, missions, modules, lessons }: Curriculum) {
+  const issues: string[] = [];
+  if (!course.title.trim() || !course.summary.trim() || !course.language.trim() || !course.slug.trim()
+      || course.totalHours < 1) issues.push("Supply a course title, summary, language, slug and positive hours.");
+  if (!modules.length) issues.push("Add modules to the course roadmap.");
+  if (course.hasDualTrack && !["shared", "industry", "thesis"].every(key => missions.some(m => m.trackKey === key))) {
+    issues.push("Dual-track roadmaps need shared, industry and thesis missions.");
+  }
+  for (const mission of missions) {
+    if (!mission.title.trim() || !modules.some(m => m.missionId === mission.id)) {
+      issues.push(mission.title + " — name this mission and add modules.");
+    }
+    if (mission.isBonusReward !== (mission.trackKey === "bonus") ||
+        (!course.hasDualTrack && ["industry", "thesis"].includes(mission.trackKey))) {
+      issues.push(mission.title + " — check the mission track and bonus settings.");
+    }
+  }
+  const trackByModule = new Map<string, string>();
+  for (const mod of modules) {
+    const mission = missions.find(m => m.id === mod.missionId);
+    const track = mission?.trackKey ?? "shared";
+    trackByModule.set(mod.id, track);
+    const items = lessons.filter(row => row.moduleId === mod.id);
+    if (!mod.title.trim() || !items.length || (mod.missionId && !mission) ||
+        !Array.isArray(mod.learningObjectives) || !mod.learningObjectives.some(o => typeof o === "string" && o.trim())) {
+      issues.push(mod.title + " — check module title, mission, learning objectives and roadmap items.");
+    }
+    const taught = items.filter(item => item.type === "class" || item.type === "conceptual_session");
+    const gates = items.filter(item => item.type === "quiz");
+    if (taught.length && track !== "bonus" && !mod.isCareerPrep &&
+        (!gates.length || gates[gates.length - 1].orderIndex < taught[taught.length - 1].orderIndex)) {
+      issues.push(mod.title + " — place a quiz after the final teaching session.");
+    }
+  }
+  for (const key of course.hasDualTrack ? ["industry", "thesis"] : ["shared"]) {
+    const path = lessons.filter(row => ["shared", key].includes(trackByModule.get(row.moduleId) ?? ""));
+    if (!path.some(r => r.type === "class") || !path.some(r => r.type === "quiz")) {
+      issues.push(key + " path — include core classes and a checkpoint.");
+    }
+    if (path.filter(r => r.type === "capstone").length !== 1) issues.push(key + " path — require exactly one capstone.");
+    if (!path.some(r => r.type === "project")) issues.push(key + " path — add an applied module or mission project.");
+    if (!path.some(r => r.type === "assignment")) issues.push(key + " path — add a practical assignment.");
+  }
+  const seen = new Map<string, Array<{ item: string; start: number; end: number; justified: boolean }>>();
+  for (const row of lessons) {
+    const label = row.module + " / " + row.title + " — ";
+    if (!row.title.trim() || row.minutes < 1) issues.push(label + "check title and duration.");
+    if (row.type === "class" || row.type === "conceptual_session") {
+      if (!Array.isArray(row.topics) || row.topics.length < (row.type === "class" ? 6 : 1) ||
+          row.topics.length > 10 || row.topics.some(t => typeof t !== "string" || !t.trim()) ||
+          new Set(row.topics).size !== row.topics.length) issues.push(label + "check the syllabus bullets.");
+      if (!row.insights?.outcome?.trim() || !row.insights.whyLearn?.trim() || !row.insights.practicalConnection?.trim() ||
+          !row.insights.applications?.length) issues.push(label + "complete Learning Insights and the lesson outcome.");
+      if (!row.videos.length) {
+        issues.push(label + "missing video.");
+        continue;
+      }
+      if (row.sourcing?.status !== "approved" || row.sourcing?.coverageConfirmed !== true) {
+        issues.push(label + "review teaching language, topic coverage and playlist quality.");
+      }
+      let seconds = 0;
+      for (const video of row.videos) {
+        const data = video.metadata;
+        const start = Number(data?.startSeconds ?? 0);
+        const end = Number(data?.endSeconds ?? video.duration);
+        const segments = seen.get(video.id) ?? [];
+        const justified = typeof data?.reuseReason === "string" && !!data.reuseReason.trim();
+        if (segments.some(previous => previous.item === row.id || (!justified && !previous.justified) ||
+            (start < previous.end && end > previous.start))) issues.push(label + "repeated video " + video.id);
+        segments.push({ item: row.id, start, end, justified });
+        seen.set(video.id, segments);
+        if (video.status !== "active" || !/^[\w-]{11}$/.test(video.id) || video.duration < 1 ||
+            !data?.verifiedAt || data.embeddable !== true || data.privacyStatus !== "public" ||
+            !Number.isInteger(start) || !Number.isInteger(end) || start < 0 || start >= end || end > video.duration) {
+          issues.push(label + "unverified, broken or invalid video " + video.id);
+        }
+        if (!data?.approvedAt || !data.languageConfirmed || !validTeachingLanguage(course.code, data.language)) {
+          issues.push(label + "confirm teaching language and approve " + video.id);
+        }
+        seconds += end - start;
+      }
+      if (!validPlaylist(row.minutes, seconds, row.videos.length, row.type === "conceptual_session")) {
+        issues.push(label + "duration or sequence mismatch. " + Math.round(seconds / 60) + " min across "
+          + row.videos.length + " videos for a " + row.minutes + " min session.");
+      }
+    } else if (row.type === "quiz") {
+      if (!validQuiz(row.bank) || row.threshold !== 90 || row.minutes !== 20) {
+        issues.push(label + "supply 20 distinct questions with answer keys, explanations, objectives, topic, skill and difficulty. Set 20 minutes and 90%.");
+      }
+      if (Array.isArray(row.bank) && row.bank.some(q => q?.draft === true)) {
+        issues.push(label + "review the draft questions and confirm their educational accuracy.");
+      }
+    } else if (row.type === "assignment" || row.type === "project" || row.type === "capstone") {
+      if (!row.prompt?.trim() || !validRubric(row.rubric) || row.kind !== assignmentKinds[row.type] ||
+          row.assignmentCourseId !== course.id || row.prompt.startsWith('Complete "') && row.prompt.endsWith("evidence of verification.")) {
+        issues.push(label + "check deliverables, assignment type and 100-point rubric.");
+      }
+    } else if (!row.instruction?.trim()) issues.push(label + "add instructions.");
+  }
+  return issues;
+}
+
+export async function courseQuality(id: string, executor: Pick<typeof db, "select"> = db, live = false) {
+  const data = await readCourse(id, executor);
+  if (!data) throw new Error("COURSE_NOT_FOUND");
+  const issues = inspectCurriculum(data);
+  if (live) {
+    const videos = data.lessons.flatMap((lesson: Lesson) => lesson.videos.map(video => ({ video, lesson })));
+    const checks = await auditYouTubeVideos([...new Set(videos.map(v => v.video.id))]);
+    for (const { video, lesson } of videos) {
+      const check = checks.get(video.id);
+      if (!check?.available || !check.detail || check.reason === "api_unavailable" ||
+          check.detail.embeddable !== true || check.detail.privacyStatus !== "public" ||
+          check.detail.durationSeconds !== video.duration || check.detail.title !== video.title) {
+        issues.push(lesson.module + " / " + lesson.title + " — live verification failed or metadata changed for " + video.id);
+      }
+    }
+  }
+  return { ...data, issues, revision: curriculumRevision(data) };
+}
+
+export type CourseReview = Awaited<ReturnType<typeof courseQuality>>;

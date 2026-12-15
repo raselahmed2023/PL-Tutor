@@ -1,7 +1,6 @@
 "use client";
 
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
-import { useByokConfig } from "@/hooks/useByokConfig";
 import styles from "./workspace.module.css";
 
 export interface QuizStageQuestion {
@@ -11,6 +10,7 @@ export interface QuizStageQuestion {
 }
 
 export interface QuizSubmitResult {
+  review?: { prompt: string; explanation: string | null; correct_answer: string; correct: boolean }[];
   score_percent: number;
   correct: number;
   total: number;
@@ -22,6 +22,9 @@ export interface QuizSubmitResult {
 }
 
 export interface InlineQuizStageProps {
+  onActive?: (itemId: string) => void;
+  itemId?: string;
+  passed?: boolean;
   quizId?: string;
   quizTitle?: string;
   passThreshold?: number;
@@ -44,6 +47,9 @@ function formatTime(totalSeconds: number) {
 
 export function InlineQuizStage({
   quizId,
+  onActive,
+  itemId,
+  passed,
   quizTitle = "Module Quiz",
   passThreshold = 90,
   attemptId,
@@ -53,7 +59,6 @@ export function InlineQuizStage({
   questions: initialQuestions,
   onSubmitted,
 }: InlineQuizStageProps) {
-  const byok = useByokConfig();
   const initialAttemptId = attemptId ?? attempt_id ?? null;
   const initialStartedAt = startedAt ?? started_at ?? null;
   const [activeAttemptId, setActiveAttemptId] = useState<string | null>(
@@ -80,6 +85,10 @@ export function InlineQuizStage({
   useEffect(() => { answersRef.current = answers; }, [answers]);
 
   const active = Boolean(activeAttemptId && activeStartedAt && !result && !terminated);
+  useEffect(() => {
+    onActive?.((active || starting) && itemId ? itemId : "");
+    return () => onActive?.("");
+  }, [active, starting, onActive, itemId]);
 
   const submitQuiz = useCallback(async (auto = false) => {
     if (!activeAttemptId || submittedRef.current) return;
@@ -100,7 +109,7 @@ export function InlineQuizStage({
             ? "The 20-minute quiz timer expired and the attempt was closed."
             : payload?.error?.message ?? "Your quiz could not be submitted. Please try again.",
         );
-        if (code === "QUIZ_TIME_EXPIRED") setTerminated(true);
+        if (auto || code === "QUIZ_TIME_EXPIRED" || code === "ATTEMPT_CLOSED") setTerminated(true);
         submittedRef.current = false;
         return;
       }
@@ -108,6 +117,7 @@ export function InlineQuizStage({
       setResult(submitted);
       onSubmitted?.(submitted);
     } catch {
+      if (auto) setTerminated(true);
       setError("Your quiz could not be submitted. Check your connection and try again.");
       submittedRef.current = false;
     } finally {
@@ -167,14 +177,11 @@ export function InlineQuizStage({
     try {
       const response = await fetch(`/api/quizzes/${quizId}/start`, {
         method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
-          byok_provider: byok.config?.provider,
-        }),
+
       });
       const payload = await response.json().catch(() => null);
       if (!response.ok) {
-        setError(payload?.error?.message ?? "The quiz could not be started.");
+        setError(payload?.cooldown_until ? "Retry after " + new Date(payload.cooldown_until).toLocaleTimeString() : payload?.error?.message ?? "The quiz could not be started.");
         return;
       }
       const started = payload.started_at ?? new Date().toISOString();
@@ -215,7 +222,8 @@ export function InlineQuizStage({
         </span>
       </header>
 
-      {(!activeAttemptId || terminated || (result && !result.passed)) && (
+      {passed && !result && <p className={styles.section}>Checkpoint passed.</p>}
+      {!passed && (!activeAttemptId || terminated || (result && !result.passed)) && (
         <div className={styles.section}>
           <p>
             20 multiple-choice questions · 20-minute time limit · {threshold}% pass gate.
@@ -275,6 +283,14 @@ export function InlineQuizStage({
           <p>
             Score: <strong>{result.score_percent}%</strong> ({result.correct}/{result.total}) · Pass gate: {result.pass_threshold}%.
           </p>
+          {result.passed && result.review?.length ? <details className="mt-3">
+            <summary>Review answers and explanations</summary>
+            {result.review.map((entry, index) => <article className="my-3" key={index}>
+              <h3>{index + 1}. {entry.prompt}</h3>
+              <p>{entry.correct ? "Correct" : "Review"} · {entry.correct_answer}</p>
+              {entry.explanation && <p>{entry.explanation}</p>}
+            </article>)}
+          </details> : null}
           {result.awarded_gems ? <p>+{result.awarded_gems} Gems awarded.</p> : null}
           {result.cooldown_until ? (
             <p className={styles.lockNotice}>Cooldown active until {new Date(result.cooldown_until).toLocaleTimeString()}.</p>

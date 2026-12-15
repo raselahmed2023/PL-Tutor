@@ -42,8 +42,8 @@ function createAuth() {
             // A subsequent sign-in retries a delivery the provider did not accept.
             try {
               await sendPendingWelcomeEmail(userId);
-            } catch (error) {
-              console.error("PL Academy welcome email is pending.", userId, error);
+            } catch {
+              console.warn("PL Academy welcome email is pending.");
             }
           },
         },

@@ -1,4 +1,10 @@
-import { Document, Image as PdfImage, Page, Path, renderToBuffer, StyleSheet, Svg, Text, View } from "@react-pdf/renderer";
+import path from "node:path";
+import { Document, Font, Image as PdfImage, Page, Path, renderToBuffer, StyleSheet, Svg, Text, View } from "@react-pdf/renderer";
+
+Font.register({
+  family: "Noto Bengali",
+  src: path.join(process.cwd(), "node_modules/@fontsource-variable/noto-sans-bengali/files/noto-sans-bengali-bengali-wght-normal.woff2"),
+});
 
 export interface CertificatePdfData {
   trackingNumber: string;
@@ -72,7 +78,7 @@ const styles = StyleSheet.create({
     marginTop: 6,
   },
   name: {
-    fontFamily: "Times-Italic",
+    fontFamily: ["Times-Italic", "Noto Bengali"],
     fontSize: 45,
     color: "#14532D",
     marginTop: 2,
@@ -80,7 +86,7 @@ const styles = StyleSheet.create({
     textAlign: "center",
   },
   course: {
-    fontFamily: "Times-Roman",
+    fontFamily: ["Times-Roman", "Noto Bengali"],
     fontSize: 21,
     color: "#202922",
     marginTop: 4,
@@ -229,9 +235,9 @@ export function CertificatePdfDocument({ data }: { data: CertificatePdfData }) {
           </View>
           <Text style={styles.title}>Certificate of Completion</Text>
           <Text style={styles.intro}>This certifies that</Text>
-          <Text style={styles.name}>{data.learnerName}</Text>
+          <Text style={[styles.name, { fontSize: Math.max(16, Math.min(45, 1300 / data.learnerName.length)) }]}>{data.learnerName}</Text>
           <Text style={styles.intro}>has successfully completed</Text>
-          <Text style={styles.course}>{data.courseTitle}</Text>
+          <Text style={[styles.course, { fontSize: Math.max(12, Math.min(21, 1400 / data.courseTitle.length)) }]}>{data.courseTitle}</Text>
           <Text style={styles.details}>
             {data.courseCode} · {data.totalHours} Hours · {trackLabel}
             {readableDate(data.startDate)} – {readableDate(data.finishedDate)} · Tracking No: {data.trackingNumber}

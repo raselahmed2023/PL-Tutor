@@ -102,6 +102,15 @@ export function dateKeyInZone(date: Date, timeZone: string) {
   return `${digits.year}-${String(digits.month).padStart(2, "0")}-${String(digits.day).padStart(2, "0")}`;
 }
 
+export function adjacentDayKey(date: Date, timeZone: string, shift: -1 | 1) {
+  const { year, month, day } = addCalendarDays(localDigits(date, safeTimeZone(timeZone)), shift);
+  return `${year}-${String(month).padStart(2, "0")}-${String(day).padStart(2, "0")}`;
+}
+
+export function visibleStreak(streak: number, last: string | null, timeZone: string, now = new Date()) {
+  return last === dateKeyInZone(now, timeZone) || last === adjacentDayKey(now, timeZone, -1) ? streak : 0;
+}
+
 export interface SequentialHomeworkItem {
   id: string;
   moduleId: string;
@@ -136,14 +145,14 @@ export function homeworkLabelFromTitle(title: string) {
 }
 
 export function homeworkGateMessage(title: string) {
-  return `Submit ${homeworkLabelFromTitle(title)} to unlock`;
+  return `Approval required for ${homeworkLabelFromTitle(title)}`;
 }
 
 export function isSequentialHomeworkPair(
   previous: { itemType: string } | undefined,
   current: { itemType: string },
 ) {
-  return previous?.itemType === "class" && current.itemType === "assignment";
+  return (previous?.itemType === "class" || previous?.itemType === "conceptual_session") && current.itemType === "assignment";
 }
 
 export function computeSequentialHomeworkGate(

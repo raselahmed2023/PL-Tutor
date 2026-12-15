@@ -49,7 +49,7 @@
 .footer-columns p, .footer-columns a:not(.academy-brand) { color: var(--chrome-muted); font-size: .82rem; }
 .footer-columns p { margin-top: .65rem; }
 .footer-columns a:not(.academy-brand) { display: table; margin-top: .5rem; }
-@media (max-width: 840px) {
+@media (max-width: 1020px) {
   .public-bar { min-height: 63px; gap: .6rem; }
   .nav-toggle { display: block; margin-left: auto; }
   .public-nav { display: none; }
@@ -59,15 +59,6 @@
 @media (max-width: 480px) { .footer-columns { gap: 1.6rem 1rem; } }
 
 .nav-actions { position: relative; display: flex; align-items: center; gap: .55rem; flex-shrink: 0; }
-.nav-dashboard, .nav-logout {
-  display: inline-flex; align-items: center; justify-content: center;
-  border: 1px solid var(--chrome-line); border-radius: 6px; padding: .42rem .7rem;
-  color: var(--chrome-text); font-size: .8rem; white-space: nowrap; cursor: pointer;
-  background: transparent;
-}
-.nav-dashboard:hover { border-color: var(--chrome-accent); color: var(--chrome-accent); }
-.nav-logout { color: #fca5a5; border-color: #7f1d1d; background: rgb(127 29 29 / 18%); font-weight: 600; }
-.nav-logout:hover { border-color: #ef4444; color: #fecaca; }
 .gems-pill {
   display: inline-flex; align-items: center; gap: .3rem;
   border: 1px solid #2d5f45; border-radius: 999px; padding: .32rem .65rem;
@@ -84,7 +75,8 @@
 .profile-initials { font-size: .72rem; font-weight: 700; }
 .profile-dropdown {
   position: absolute; right: 0; top: calc(100% + .55rem); z-index: 60;
-  display: grid; min-width: 16rem; padding: .45rem;
+  display: grid; width: min(17rem, 92vw); padding: .45rem; overflow-wrap: anywhere;
+  max-height: calc(100dvh - 5rem); overflow-y: auto;
   border: 1px solid #303733; border-radius: .75rem; background: #111113;
   box-shadow: 0 20px 50px rgb(0 0 0 / 60%);
 }
@@ -101,9 +93,9 @@
 .profile-dropdown a:hover, .profile-dropdown button:hover { background: #18231d; color: #a7f3d0; }
 .profile-dropdown .dropdown-logout { color: #fca5a5; border-top: 1px solid #2c3230; border-radius: 0 0 .45rem .45rem; margin-top: .3rem; padding-top: .6rem; }
 .byok-overlay {
-  position: fixed; inset: 0; z-index: 80; display: grid; place-items: center;
-  padding: 1rem; background: rgb(9 9 11 / 78%); backdrop-filter: blur(8px);
+  margin: auto; width: min(92%, 27rem); background: transparent; border-radius: .9rem;
 }
+.byok-overlay::backdrop { background: rgb(9 9 11 / 78%); backdrop-filter: blur(8px); }
 .byok-modal {
   width: min(100%, 27rem); display: grid; gap: .9rem;
   padding: 1.25rem; border: 1px solid #303733; border-radius: .9rem;
@@ -120,8 +112,13 @@
 .byok-actions button { border-radius: .45rem; padding: .5rem .75rem; font-size: .78rem; font-weight: 600; cursor: pointer; }
 .byok-secondary { border: 1px solid #3a443e; background: transparent; color: #c2cbc6; }
 .byok-primary { border: 1px solid #10b981; background: #14532d; color: #d1fae5; }
-@media (max-width: 840px) {
+@media (max-width: 1020px) {
   .nav-actions { margin-left: auto; }
-  .nav-dashboard, .nav-logout { display: none; }
-  .profile-dropdown { right: -2.5rem; }
+}
+@media (max-width: 480px) {
+  .gems-pill, .nav-account span { display: none; }
+  .academy-brand span { font-size: 1.5rem; }
+  .nav-account, .nav-toggle { padding: .55rem .6rem; }
+  .footer-columns { grid-template-columns: minmax(0,1fr) minmax(0,1fr); }
+  .footer-columns > div:first-child { grid-column: 1 / -1; }
 }

@@ -5,3 +5,4 @@ export * from "./assessments";
 export * from "./gamification";
 export * from "./blogs";
 export * from "./credentials";
+export * from "./limits";

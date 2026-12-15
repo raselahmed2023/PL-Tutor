@@ -1,11 +1,12 @@
-import { and, eq } from "drizzle-orm";
-import { db, modules, moduleItems, moduleProgress, quizAttempts, quizzes } from "@/db";
+import { and, eq, isNull } from "drizzle-orm";
+import { db, enrollments, modules, moduleItems, moduleProgress, quizAttempts, quizzes } from "@/db";
 import { apiError } from "@/server/api-skeleton";
 import { getSession } from "@/server/auth-guards";
 import { issueCertificateIfEligible } from "@/server/certificate-service";
 import { findActiveEnrollment } from "@/server/enrollment-service";
 import { awardGems } from "@/server/gems-service";
-import { gradeSnapshot, readSnapshot } from "@/server/quiz-service";
+import { getItemSchedule } from "@/server/workspace";
+import { gradeSnapshot, readSnapshot, quizExpiry, QUIZ_COOLDOWN_MS, validCheckpoint } from "@/server/quiz-service";
 
 export async function POST(request: Request, { params }: { params: Promise<{ id: string }> }) {
   const session = await getSession();
@@ -24,6 +25,8 @@ export async function POST(request: Request, { params }: { params: Promise<{ id:
 
   const [attempt] = await db.select({
     id: quizAttempts.id,
+    enrollmentId: quizAttempts.enrollmentId,
+    moduleItemId: quizzes.moduleItemId,
     userId: quizAttempts.userId,
     quizId: quizAttempts.quizId,
     questionsSnapshot: quizAttempts.questionsSnapshot,
@@ -43,16 +46,18 @@ export async function POST(request: Request, { params }: { params: Promise<{ id:
   if (attempt.status !== "in_progress") return apiError(409, "ATTEMPT_CLOSED", "This attempt is already closed.");
 
   const snapshot = readSnapshot(attempt.questionsSnapshot);
-  if (!snapshot.length) return apiError(503, "QUIZ_UNAVAILABLE", "This quiz has no questions.");
+  if (!validCheckpoint(snapshot)) return apiError(503, "QUIZ_UNAVAILABLE", "This quiz has no questions.");
 
   const enrollment = await findActiveEnrollment(session.user.id, attempt.courseId);
-  if (!enrollment || attempt.startedAt < enrollment.startedAt) return apiError(403, "NOT_ENROLLED", "Enroll in this course to submit its quiz.");
+  if (!enrollment || attempt.enrollmentId !== enrollment.id) return apiError(403, "NOT_ENROLLED", "Enroll in this course to submit its quiz.");
 
+  const schedule = await getItemSchedule(session.user.id, attempt.moduleItemId);
   const now = new Date();
-  const QUIZ_DURATION_MS = 20 * 60 * 1000;
-  const AUTO_SUBMIT_GRACE_MS = 10 * 1000;
-  if (now.getTime() - attempt.startedAt.getTime() > QUIZ_DURATION_MS + AUTO_SUBMIT_GRACE_MS) {
-    const expiredCooldown = new Date(now.getTime() + 10 * 60 * 1000);
+  if (!schedule || schedule.enrollmentId !== enrollment.id || schedule.homeworkLock || schedule.unlockAt > now) {
+    return apiError(403, "LOCKED", "This checkpoint is no longer available.");
+  }
+  const { deadline, cooldownUntil: expiredCooldown } = quizExpiry(attempt.startedAt);
+  if (now.getTime() > deadline + 10000) {
     await db.update(quizAttempts).set({
       answers,
       scorePercent: 0,
@@ -65,10 +70,13 @@ export async function POST(request: Request, { params }: { params: Promise<{ id:
 
   const { correct, total, score } = gradeSnapshot(snapshot, answers);
   const passed = score >= attempt.passThreshold;
-  const cooldownUntil = passed ? null : new Date(now.getTime() + 10 * 60 * 1000);
+  const cooldownUntil = passed ? null : new Date(now.getTime() + QUIZ_COOLDOWN_MS);
 
   try {
     const awardedGems = await db.transaction(async (tx) => {
+      const [active] = await tx.select({ id: enrollments.id }).from(enrollments)
+        .where(and(eq(enrollments.id, enrollment.id), isNull(enrollments.softCancelledAt))).for("update");
+      if (!active) return null;
       const [saved] = await tx.update(quizAttempts).set({
         answers,
         scorePercent: score,
@@ -100,6 +108,12 @@ export async function POST(request: Request, { params }: { params: Promise<{ id:
       : null;
 
     return Response.json({
+      review: passed ? snapshot.map(question => ({
+        prompt: question.prompt,
+        explanation: typeof question.explanation === "string" ? question.explanation : null,
+        correct_answer: question.options[question.correctIndex],
+        correct: answers[question.id] === question.correctIndex,
+      })) : [],
       score_percent: score,
       correct,
       total,

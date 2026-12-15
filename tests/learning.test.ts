@@ -1,0 +1,138 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import { clockLabel, hasPlayedEveryChapter, isPlaybackEvent, recordPlayback, videoKey, type PlaybackEvent } from "../src/lib/playback";
+import { adjacentDayKey, computeSequentialHomeworkGate, computeUnlockAt, safeTimeZone, visibleStreak } from "../src/server/drip-engine";
+import { buildSnapshot, gradeSnapshot, publicQuestions, quizExpiry, validCheckpoint } from "../src/server/quiz-service";
+import { hasEnrollmentSlot } from "../src/server/enrollment-service";
+import { scheduleModules } from "../src/server/workspace";
+import { normalizeTrackingNumber } from "../src/server/verification";
+import { qualifiesForHandsOnBadge } from "../src/server/badge-service";
+import { workspaceVideo } from "../src/server/workspace-video";
+import { gemAmounts } from "../src/server/gems-service";
+import QRCode from "qrcode";
+import { renderCertificatePdf } from "../src/server/cert-pdf-template";
+
+test("Three enrollment slots, rewards and approvals", () => {
+  assert.deepEqual([0,1,2,3,4].map(hasEnrollmentSlot), [true,true,true,false,false]);
+  assert.deepEqual(gemAmounts, { daily_video: 10, quiz_pass: 25, early_unlock_redeem: -20 });
+  for (const state of [[], ["pending"], ["approved", "revision_requested"]]) assert.equal(qualifiesForHandsOnBadge(state), false);
+  assert.equal(qualifiesForHandsOnBadge(["approved", "approved"]), true);
+});
+
+test("Day boundaries and DST changes preserve local evening scheduling and streak dates", () => {
+  const beforeDst = new Date("2026-03-08T04:59:59Z");
+  const zone = "America/New_York";
+  assert.equal(computeUnlockAt(1, beforeDst, zone).toISOString(), beforeDst.toISOString());
+  assert.equal(computeUnlockAt(2, beforeDst, zone).toISOString(), "2026-03-09T01:00:00.000Z");
+  assert.equal(computeUnlockAt(2, beforeDst, zone, 3).toISOString(), "2026-03-08T22:00:00.000Z");
+  assert.equal(computeUnlockAt(2, beforeDst, "Asia/Dhaka", 2).toISOString(), "2026-03-09T13:00:00.000Z");
+  const midnight = new Date("2026-03-09T04:05:00Z");
+  assert.equal(adjacentDayKey(midnight, zone, -1), "2026-03-08");
+  assert.equal(visibleStreak(6, "2026-03-08", zone, midnight), 6);
+  assert.equal(visibleStreak(6, "2026-03-07", zone, midnight), 0);
+  assert.equal(adjacentDayKey(new Date("2026-12-31T15:59:00Z"), "Asia/Dhaka", 1), "2027-01-01");
+  assert.equal(safeTimeZone("invalid-zone"), "UTC");
+});
+
+const makeItem = (id: string, orderIndex: number, itemType: string, moduleId = "m1") => ({
+  id, orderIndex, itemType, moduleId, title: id, assignmentId: itemType === "assignment" ? "work" : null,
+});
+test("First lesson and introduction open together, prior quiz gates every following module", () => {
+  const modules = ["m1", "m2", "m3"].map(id => ({id, missionId:null}));
+  const items = new Map([
+    ["m1",[makeItem("intro", 1, "instruction"), makeItem("one", 2, "class"), makeItem("two", 3, "class"), makeItem("exam", 4, "quiz")]],
+    ["m2",[makeItem("three", 1, "class", "m2")]], ["m3",[makeItem("four", 1, "class", "m3")]],
+  ]);
+  const opts = { startedAt: new Date("2026-01-01T10:00:00Z"), timeZone: "UTC", earlyByItem: new Map<string, number>() };
+  const locked = scheduleModules(modules, items, {...opts, passedModules:new Set()});
+  assert.deepEqual(locked.moduleUnlock.get("m1"), opts.startedAt);
+  assert.deepEqual(locked.itemUnlock.get("intro"), opts.startedAt);
+  assert.equal(locked.itemUnlock.get("exam")?.toISOString(), "2026-01-02T21:00:00.000Z");
+  assert.equal(locked.moduleGate.get("m3"), false);
+  const passed = scheduleModules(modules, items, {...opts, passedModules:new Set(["m1"])});
+  assert.equal(passed.moduleGate.get("m2"), true);
+  assert.equal(passed.moduleGate.get("m3"), true);
+});
+
+test("Sequenced work blocks later lessons until the current enrollment has approval", () => {
+  const items = new Map([
+    ["m1", [makeItem("one",1,"class"), makeItem("homework",2,"assignment"), makeItem("exam",3,"quiz")]],
+    ["m2", [makeItem("two",1,"class","m2")]],
+  ]);
+  const modules = [{id:"m1"},{id:"m2"}];
+  const gate = computeSequentialHomeworkGate(modules, items, new Set());
+  assert.deepEqual([...gate.lockedItemIds], ["exam","two"]);
+  assert.equal(gate.lockedModuleIds.has("m2"), true);
+  assert.equal(computeSequentialHomeworkGate(modules, items, new Set(["work"])).lockedItemIds.size, 0);
+});
+
+test("Server quiz snapshot remaps answers, hides explanations and keys, and retains deadlines", () => {
+  const bank = Array.from({length:20}, (_, i) => ({id:"q"+i, prompt:"Prompt " + i,
+    options:["A","B","C","D"], correctIndex:i % 4, topic:"Topic " + i, explanation:"Feedback"}));
+  assert.ok(validCheckpoint(bank));
+  assert.ok(!validCheckpoint(bank.slice(1)));
+  assert.ok(!validCheckpoint([...bank.slice(1), bank[1]]));
+  const snapshot = buildSnapshot(bank);
+  assert.ok(snapshot.every(question => question.explanation === "Feedback"));
+  assert.ok(publicQuestions(snapshot).every(q => Object.keys(q).sort().join(",") === "id,options,prompt"));
+  const answers = Object.fromEntries(snapshot.map(q => [q.id, q.options.indexOf(bank.find(entry => entry.id === q.id)!.options[Number(q.id.slice(1)) % 4])]));
+  assert.equal(gradeSnapshot(snapshot, answers).score, 100);
+  delete answers.q0; delete answers.q1;
+  assert.equal(gradeSnapshot(snapshot, answers).score, 90);
+  delete answers.q2;
+  assert.equal(gradeSnapshot(snapshot, answers).score, 85);
+  const {deadline,cooldownUntil} = quizExpiry(new Date(0));
+  assert.equal(deadline, 1200000);
+  assert.equal(cooldownUntil.getTime() - deadline, 600000);
+});
+
+test("Progress tracks only plausible playback, preserves resume positions and isolates chapter replacements", () => {
+  const clip = { id:"lesson-1", youtubeVideoId:"fixtureOnly", title:"Fixture", durationSeconds:120, backups:[] };
+  const event: PlaybackEvent = { event:"start", videoId:clip.id, youtubeVideoId:clip.youtubeVideoId, rate:2, position:0 };
+  assert.equal(isPlaybackEvent(event), true);
+  assert.equal(isPlaybackEvent({...event,position:-8}), false);
+  assert.equal(isPlaybackEvent({...event,rate:4}), false);
+  const key = videoKey(clip.id,clip.youtubeVideoId);
+  let state = recordPlayback(null,event,clip,0);
+  assert.equal(hasPlayedEveryChapter(state,[clip]), false);
+  state = recordPlayback(state,{...event,event:"tick",position:80},clip,1000);
+  assert.equal(state.positions[key].watched, 0);
+  state = recordPlayback(state,{...event,event:"pause",position:90},clip,6000);
+  assert.equal(state.positions[key].position, 90);
+  assert.equal(state.studySeconds, 5);
+  assert.equal(state.positions[key].watched, 10);
+  assert.equal(hasPlayedEveryChapter(state,[clip]), true);
+  assert.equal(hasPlayedEveryChapter(state,[clip,{...clip,id:"different"}]), false);
+  assert.equal(hasPlayedEveryChapter(state,[{...clip,youtubeVideoId:"replacement"}]), false);
+  state = recordPlayback(state,{...event,event:"pause",position:95},clip,10000);
+  assert.equal(state.positions[key].watched, 10);
+  assert.equal(clockLabel(4021), "1:07:01");
+});
+
+test("Public verification validates tracking input and the workspace rejects unverified backups", () => {
+  assert.equal(normalizeTrackingNumber(" pla-2026-demo-00012 "), "PLA-2026-DEMO-00012");
+  assert.equal(normalizeTrackingNumber("../invalid"), null);
+  const verified = { youtubeVideoId:"fixtureOnly", title:"Test fixture", durationSeconds:60, verifiedAt:"2026-10-10T00:00:00Z" };
+  const result = workspaceVideo({ id:"fixture", title:"Test", youtubeVideoId:"testPrimary", youtubeStatus:"active", orderIndex:1,
+    moduleItemId:"item", durationSeconds:600, metadata:{startSeconds:10,endSeconds:100},
+    fallbackSuggestions:[{...verified, verifiedAt:null}, {...verified,available:false}, "invalid", verified] });
+  assert.equal(result.backups.length, 1);
+  assert.equal(result.durationSeconds, 90);
+});
+
+test("A long Bengali learner name and mixed-script title render a single-page PDF with embedded font and QR", async () => {
+  const trackingNumber = "PLA-2026-DEMO-12345";
+  const verifyUrl = "http://localhost:3000/verify/" + trackingNumber;
+  const result = await renderCertificatePdf({
+    trackingNumber, verifyUrl, qrDataUrl: await QRCode.toDataURL(verifyUrl),
+    learnerName: "নাফিসা রহমান খান মজুমদার · Example Learner",
+    courseTitle: "TypeScript প্রাথমিক কোর্স " + "Course Title ".repeat(10),
+    courseCode: "PL-DEMO-101", totalHours: 22, startDate: "2026-01-01", finishedDate: "2026-03-23",
+    issuedAt: new Date("2026-03-23T16:00:00Z"), selectedTrack: null, sha256Hash: "c".repeat(64),
+  });
+  const pdf = result.toString("latin1");
+  assert.match(pdf, /^%PDF-/);
+  assert.equal(pdf.match(/\/Type \/Page\b/g)?.length, 1);
+  assert.match(pdf, /Bengali/);
+  assert.match(pdf, /\/Subtype \/Image/);
+});

@@ -23,7 +23,7 @@ export async function PATCH(request: Request) {
   }
 
   try {
-    const result = await swapDeadLink(body as Record<string, unknown>);
+    const result = await swapDeadLink(body as Record<string, unknown>, guard.session.user.id);
     if (result.status === "invalid") return apiError(400, "INVALID_VIDEO", result.message);
     if (result.status === "not_found") return apiError(404, "VIDEO_NOT_FOUND", "This video could not be found.");
     return Response.json({ video: result.video });

@@ -1,107 +1,59 @@
-import { eq } from "drizzle-orm";
+import { and, eq, lt } from "drizzle-orm";
 import { inngest } from "./client";
-import { classVideos, courses, db, moduleItems, modules } from "@/db";
-import {
-  auditYouTubeVideos,
-  findAcademicFallbackSuggestions,
-  type FallbackSuggestion,
-} from "@/server/youtube-sourcer";
-
-async function mapLimit<T>(items: T[], limit: number, task: (item: T) => Promise<void>) {
-  let nextIndex = 0;
-  const workers = Array.from({ length: Math.min(limit, items.length) }, async () => {
-    while (true) {
-      const current = nextIndex;
-      nextIndex += 1;
-      if (current >= items.length) return;
-      await task(items[current]);
-    }
-  });
-  await Promise.all(workers);
-}
+import { classVideos, courses, db, moduleItems, modules, youtubeCache } from "@/db";
+import { auditYouTubeVideos, sourceClassVideos } from "@/server/youtube-sourcer";
+import { YouTubeError } from "@/server/youtube-api";
 
 export const dailyDeadLinkAudit = inngest.createFunction(
   { id: "daily-dead-link-audit", name: "Daily Dead-Link Audit", retries: 1 },
   { cron: "0 3 * * *" },
   async ({ step }) => {
-    const activeVideos = await step.run("load-active-class-videos", async () =>
-      db.select({
-        id: classVideos.id,
-        youtubeVideoId: classVideos.youtubeVideoId,
-        title: classVideos.title,
-        itemTitle: moduleItems.title,
-        moduleTitle: modules.title,
-        courseTitle: courses.title,
-        courseLanguage: courses.language,
-      }).from(classVideos)
-        .innerJoin(moduleItems, eq(moduleItems.id, classVideos.moduleItemId))
-        .innerJoin(modules, eq(modules.id, moduleItems.moduleId))
-        .innerJoin(courses, eq(courses.id, modules.courseId))
-        .where(eq(classVideos.youtubeStatus, "active")));
-
-    if (!activeVideos.length) {
-      return { checked: 0, broken: 0, skipped: false as const };
-    }
-    if (!process.env.YOUTUBE_API_KEY?.trim()) {
-      return { checked: 0, broken: 0, skipped: true as const };
-    }
-
-    const uniqueVideoIds = [...new Set(activeVideos.map((video) => video.youtubeVideoId))];
-    const audit = await step.run("audit-youtube-data-api", async () => {
-      const results = await auditYouTubeVideos(uniqueVideoIds);
-      return [...results.entries()].map(([videoId, result]) => ({
-        videoId,
-        available: result.available,
-        reason: result.reason ?? null,
-      }));
-    });
-
-    const auditByVideoId = new Map(audit.map((entry) => [entry.videoId, entry]));
-    const brokenRows = activeVideos.filter((video) => auditByVideoId.get(video.youtubeVideoId)?.available === false);
-    if (!brokenRows.length) {
-      return { checked: activeVideos.length, broken: 0, skipped: false as const };
-    }
-
-    const brokenIds = [...new Set(brokenRows.map((row) => row.youtubeVideoId))];
-    const contextByVideoId = new Map<string, typeof brokenRows[number]>();
-    for (const row of brokenRows) {
-      if (!contextByVideoId.has(row.youtubeVideoId)) contextByVideoId.set(row.youtubeVideoId, row);
-    }
-
-    const fallbackByVideoId = new Map<string, FallbackSuggestion[]>();
-    await step.run("fetch-academic-fallback-suggestions", async () => {
-      await mapLimit(brokenIds, 3, async (videoId) => {
-        const context = contextByVideoId.get(videoId);
-        if (!context) return;
-        const query = `${context.itemTitle} ${context.title} ${context.moduleTitle} ${context.courseTitle}`;
-        const suggestions = await findAcademicFallbackSuggestions(query, {
-          preferredLanguage: context.courseLanguage,
-          excludeVideoIds: uniqueVideoIds,
-          count: 3,
-        });
-        fallbackByVideoId.set(videoId, suggestions);
+    await step.run("expire-cache", () => db.delete(youtubeCache).where(lt(youtubeCache.expiresAt,new Date())).then(() => true));
+    if (!process.env.YOUTUBE_API_KEY?.trim()) return { skipped:true };
+    const audit = await step.run("audit-unique-ids", async () => {
+      const rows = await db.select({
+        id:classVideos.id, itemId:classVideos.moduleItemId, videoId:classVideos.youtubeVideoId,
+      }).from(classVideos).where(eq(classVideos.youtubeStatus,"active"));
+      const checks = await auditYouTubeVideos(rows.map(row => row.videoId));
+      const broken = rows.filter(row => {
+        const check = checks.get(row.videoId);
+        return check && !check.available && check.reason !== "api_unavailable";
       });
-      return [...fallbackByVideoId.entries()].map(([videoId, suggestions]) => ({ videoId, suggestions }));
-    });
-
-    const updated = await step.run("mark-broken-and-store-fallbacks", async () => {
-      let count = 0;
-      for (const row of brokenRows) {
-        const suggestions = fallbackByVideoId.get(row.youtubeVideoId) ?? [];
-        await db.update(classVideos).set({
-          youtubeStatus: "broken",
-          fallbackSuggestions: suggestions,
-        }).where(eq(classVideos.id, row.id));
-        count += 1;
+      // A quota or transport error cannot invalidate an existing lesson.
+      for (const row of broken) {
+        await db.update(classVideos).set({youtubeStatus:"broken"}).where(and(
+          eq(classVideos.id,row.id),eq(classVideos.youtubeVideoId,row.videoId)));
       }
-      return count;
+      return { checked:checks.size, unverifiable:[...checks.values()].filter(c => c.reason === "api_unavailable").length,
+        broken:broken.length };
     });
-
-    return {
-      checked: activeVideos.length,
-      broken: updated,
-      brokenVideoIds: brokenIds,
-      skipped: false as const,
-    };
+    // Retry previously deferred suggestions, always using the specific lesson's context.
+    const jobs = await step.run("pending-backups",async () => {
+      const rows = await db.select({id:classVideos.moduleItemId,backups:classVideos.fallbackSuggestions}).from(classVideos)
+        .where(eq(classVideos.youtubeStatus,"broken"));
+      return [...new Set(rows.filter(r => !Array.isArray(r.backups) || !r.backups.some(v => v.verifiedAt)).map(r => r.id))];
+    });
+    for (const id of jobs) {
+      const status = await step.run("backups-" + id,async () => {
+        const [lesson] = await db.select({title:moduleItems.title, moduleTitle:modules.title, courseTitle:courses.title,
+          courseCode:courses.code, topicBullets:moduleItems.topicBullets, targetDurationMinutes:moduleItems.targetDurationMinutes,
+        }).from(moduleItems).innerJoin(modules,eq(modules.id,moduleItems.moduleId))
+          .innerJoin(courses,eq(courses.id,modules.courseId)).where(eq(moduleItems.id,id));
+        if (!lesson) return "skip";
+        try {
+          const used = await db.selectDistinct({id:classVideos.youtubeVideoId}).from(classVideos);
+          const found = await sourceClassVideos({ ...lesson,excludeVideoIds:used.map(r => r.id) });
+          const suggestions = [...found.videos.map(v => ({...v,youtubeVideoId:v.videoId})),...found.fallbackSuggestions].slice(0,3);
+          if (suggestions.length) await db.update(classVideos).set({fallbackSuggestions:suggestions})
+            .where(and(eq(classVideos.moduleItemId,id),eq(classVideos.youtubeStatus,"broken")));
+          return "ok";
+        } catch (error) {
+          if (error instanceof YouTubeError) return "deferred";
+          throw error;
+        }
+      });
+      if (status === "deferred") break;
+    }
+    return audit;
   },
 );

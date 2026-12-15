@@ -1,6 +1,6 @@
 import { nanoid } from "nanoid";
 import { sql } from "drizzle-orm";
-import { boolean, check, integer, jsonb, pgTable, real, text, timestamp, uniqueIndex } from "drizzle-orm/pg-core";
+import { boolean, check, index, integer, jsonb, pgTable, real, text, timestamp, uniqueIndex } from "drizzle-orm/pg-core";
 import { user } from "./auth";
 import { categories, itemTypes, missionTracks, requestModes, requestStatuses, videoStatuses } from "./domains";
 
@@ -86,6 +86,7 @@ export const moduleItems = pgTable("module_items", {
   learningInsights: jsonb("learning_insights").$type<LearningInsights>(),
   instructionMarkdown: text("instruction_markdown"),
   pluginData: jsonb("plugin_data"),
+  sourcing: jsonb("sourcing").$type<Record<string, unknown>>(),
 }, (t) => [
   uniqueIndex("module_items_key").on(t.moduleId, t.orderIndex),
   itemTypes.check(t.itemType),
@@ -100,8 +101,22 @@ export const classVideos = pgTable("class_videos", {
   durationSeconds: integer("duration_seconds").notNull(),
   youtubeStatus: text("youtube_status", videoStatuses).notNull().default("active"),
   fallbackSuggestions: jsonb("fallback_suggestions").notNull().default([]),
+  metadata: jsonb("metadata").$type<Record<string, unknown>>(),
 }, (t) => [
+  index("video_lookup").on(t.youtubeVideoId),
   uniqueIndex("class_videos_key").on(t.moduleItemId, t.orderIndex),
   videoStatuses.check(t.youtubeStatus),
 ]);
+
+export const youtubeCache = pgTable("youtube_cache", {
+  id: text("id").primaryKey(),
+  payload: jsonb("payload").notNull(),
+  expiresAt: timestamp("expires_at", { withTimezone: true }).notNull(),
+}, (t) => [index("youtube_expiry").on(t.expiresAt)]);
+
+export const youtubeUsage = pgTable("youtube_usage", {
+  id: text("id").primaryKey(), // Pacific quota date and endpoint
+  requests: integer("requests").notNull().default(0),
+  exhausted: boolean("exhausted").notNull().default(false),
+});
 

@@ -1,8 +1,8 @@
-import { and, eq } from "drizzle-orm";
-import { db, gemTransactions, itemProgress, user } from "@/db";
+import { and, eq, inArray, isNull } from "drizzle-orm";
+import { db, enrollments, gemTransactions, itemProgress, user } from "@/db";
 import { apiError } from "@/server/api-skeleton";
 import { getSession } from "@/server/auth-guards";
-import { dateKeyInZone, localUnlockHour, safeTimeZone, type EarlyUnlockHours } from "@/server/drip-engine";
+import { adjacentDayKey, dateKeyInZone, localUnlockHour, safeTimeZone, type EarlyUnlockHours } from "@/server/drip-engine";
 import { spendGems } from "@/server/gems-service";
 import { getItemSchedule, getWorkspace } from "@/server/workspace";
 
@@ -27,7 +27,11 @@ export async function POST(request: Request) {
   }
 
   const workspace = await getWorkspace(session.user.id, schedule.courseSlug).catch(() => null);
-  if (workspace && workspace.status === "ok") {
+  if (schedule.homeworkLock || !workspace || workspace.status !== "ok"
+    || workspace.data.enrollment.id !== schedule.enrollmentId || workspace.data.enrollment.completedAt) {
+    return apiError(409, "LOCKED", "Complete the previous requirements to redeem early access.");
+  }
+  {
     let nextLockedId: string | null = null;
     for (const mod of workspace.data.modules) {
       if (mod.isBonusReward) continue;
@@ -40,7 +44,7 @@ export async function POST(request: Request) {
       }
       if (nextLockedId) break;
     }
-    if (nextLockedId && nextLockedId !== itemId) {
+    if (nextLockedId !== itemId) {
       return apiError(409, "NOT_NEXT_DRIP", "Only the next scheduled class can be pulled forward.");
     }
   }
@@ -56,16 +60,9 @@ export async function POST(request: Request) {
     .from(user).where(eq(user.id, session.user.id));
   const timeZone = safeTimeZone(learner?.timezone);
   const cycleDate = dateKeyInZone(schedule.unlockAt, timeZone);
-  const cycleReference = `drip:${cycleDate}`;
-
-  const [existingCycle] = await db.select({ id: gemTransactions.id }).from(gemTransactions)
-    .where(and(
-      eq(gemTransactions.userId, session.user.id),
-      eq(gemTransactions.reason, "early_unlock_redeem"),
-      eq(gemTransactions.referenceId, cycleReference),
-    )).limit(1);
-  if (existingCycle) {
-    return apiError(409, "ALREADY_REDEEMED_CYCLE", "You can redeem only one early unlock per drip cycle.");
+  const cycleReference = `drip:${cycleDate}:${schedule.enrollmentId}`;
+  if (cycleDate !== adjacentDayKey(new Date(), timeZone, 1)) {
+    return apiError(409, "NOT_TOMORROW", "Early access is available for tomorrow’s class only.");
   }
   if ((learner?.gemsBalance ?? 0) < 20) {
     return apiError(409, "INSUFFICIENT_GEMS", "You need 20 Gems to pull a class forward.");
@@ -73,6 +70,19 @@ export async function POST(request: Request) {
 
   try {
     const result = await db.transaction(async (tx) => {
+      // Same lock order as progress saves. Other active courses share this learner's daily limit.
+      const [current] = await tx.select({ id: enrollments.id }).from(enrollments).where(and(
+        eq(enrollments.id, schedule.enrollmentId), isNull(enrollments.completedAt), isNull(enrollments.softCancelledAt),
+      )).for("update");
+      if (!current) return null;
+      await tx.select({ id: user.id }).from(user).where(eq(user.id, session.user.id)).for("update");
+      const running = await tx.select({ id: enrollments.id }).from(enrollments)
+        .where(and(eq(enrollments.userId, session.user.id), isNull(enrollments.softCancelledAt)));
+      const [prior] = await tx.select({ id: gemTransactions.id }).from(gemTransactions).where(and(
+        eq(gemTransactions.userId, session.user.id), eq(gemTransactions.reason, "early_unlock_redeem"),
+        inArray(gemTransactions.referenceId, running.map(row => `drip:${cycleDate}:${row.id}`)),
+      )).limit(1);
+      if (prior) return null;
       const ok = await spendGems(tx, session.user.id, -20, "early_unlock_redeem", cycleReference);
       if (!ok) return null;
 

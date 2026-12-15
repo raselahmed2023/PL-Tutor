@@ -17,6 +17,8 @@ function httpUrl(value: unknown): string | null {
 
 export async function getCertificateVerification(trackingNumber: string) {
   const [record] = await db.select({
+    enrollmentId: certificates.enrollmentId,
+    badgeJson: certificates.openBadgeJson,
     trackingNumber: certificates.trackingNumber,
     learnerName: user.name,
     userId: certificates.userId,
@@ -38,7 +40,15 @@ export async function getCertificateVerification(trackingNumber: string) {
     .where(eq(certificates.trackingNumber, trackingNumber));
   if (!record) return null;
 
-  const { userId, courseId, capstoneProofUrls, ...certificate } = record;
+  const { userId, courseId, enrollmentId, badgeJson, capstoneProofUrls, ...certificate } = record;
+  // Preserve the names printed on the issued credential after profile or course edits.
+  if (badgeJson && typeof badgeJson === "object") {
+    if ("name" in badgeJson && typeof badgeJson.name === "string") certificate.courseTitle = badgeJson.name;
+    if ("credentialSubject" in badgeJson) {
+      const subject = badgeJson.credentialSubject;
+      if (subject && typeof subject === "object" && "name" in subject && typeof subject.name === "string") certificate.learnerName = subject.name;
+    }
+  }
   const [submitted, [badge]] = await Promise.all([
     db.select({
       assignmentId: assignments.id,
@@ -54,6 +64,7 @@ export async function getCertificateVerification(trackingNumber: string) {
       .where(and(
         eq(assignments.courseId, courseId), eq(modules.courseId, courseId),
         eq(assignmentSubmissions.userId, userId), eq(assignmentSubmissions.adminStatus, "approved"),
+        enrollmentId ? eq(assignmentSubmissions.enrollmentId, enrollmentId) : isNull(assignmentSubmissions.enrollmentId),
         lte(assignmentSubmissions.createdAt, certificate.issuedAt),
         or(isNull(missions.id), inArray(missions.trackKey, ["shared", "bonus"]),
           certificate.selectedTrack ? eq(missions.trackKey, certificate.selectedTrack) : undefined),

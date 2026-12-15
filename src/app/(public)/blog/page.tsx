@@ -1,15 +1,8 @@
-import type { Metadata } from "next";
-import { BlogFeed } from "@/components/blog/BlogFeed";
-
-export const metadata: Metadata = { title: "Blog | PL Academy" };
+import { redirect } from "next/navigation";
+import { pageNumber } from "@/lib/pagination";
 
 export default async function Page({ searchParams }: PageProps<"/blog">) {
-  const { tab } = await searchParams;
-  const activeTab = typeof tab === "string" && tab.toLowerCase() === "admin" ? "admin" : "student";
-  return (
-    <BlogFeed
-      category={activeTab === "admin" ? "admin_update" : "student_blog"}
-      showTabs
-    />
-  );
+  const { tab, page } = await searchParams;
+  const feed = tab === "admin" ? "/blog/admin" : "/blog/student";
+  redirect(feed + (pageNumber(page) > 1 ? "?page=" + pageNumber(page) : ""));
 }

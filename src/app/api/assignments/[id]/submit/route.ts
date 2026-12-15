@@ -1,5 +1,5 @@
-import { and, desc, eq, gte } from "drizzle-orm";
-import { assignments, assignmentSubmissions, db, modules, moduleItems } from "@/db";
+import { and, desc, eq, isNull } from "drizzle-orm";
+import { assignments, assignmentSubmissions, db, enrollments, modules, moduleItems } from "@/db";
 import { apiError } from "@/server/api-skeleton";
 import { getSession } from "@/server/auth-guards";
 import { findActiveEnrollment } from "@/server/enrollment-service";
@@ -37,7 +37,7 @@ export async function POST(request: Request, { params }: { params: Promise<{ id:
   const enrollment = await findActiveEnrollment(session.user.id, assignment.courseId);
   if (!enrollment) return apiError(403, "NOT_ENROLLED", "Enroll in this course to submit its work.");
   const schedule = await getItemSchedule(session.user.id, assignment.moduleItemId).catch(() => null);
-  if (!schedule || schedule.unlockAt.getTime() > Date.now()) return apiError(403, "LOCKED", "This lesson is still locked.");
+  if (!schedule || schedule.enrollmentId !== enrollment.id || schedule.unlockAt.getTime() > Date.now()) return apiError(403, "LOCKED", "This lesson is still locked.");
   if (schedule.homeworkLock) {
     return apiError(403, "HOMEWORK_REQUIRED", schedule.homeworkLock.message);
   }
@@ -56,13 +56,16 @@ export async function POST(request: Request, { params }: { params: Promise<{ id:
 
   try {
     const [created] = await db.transaction(async tx => {
-      await tx.select({id:assignments.id}).from(assignments).where(eq(assignments.id,id)).for("update");
+      const [current] = await tx.select({ id: enrollments.id }).from(enrollments)
+        .where(and(eq(enrollments.id, enrollment.id), isNull(enrollments.softCancelledAt))).for("update");
+      if (!current) return [];
       const [latest] = await tx.select({status:assignmentSubmissions.adminStatus}).from(assignmentSubmissions)
         .where(and(eq(assignmentSubmissions.assignmentId,id),eq(assignmentSubmissions.userId,session.user.id),
-          gte(assignmentSubmissions.createdAt,enrollment.startedAt)))
+          eq(assignmentSubmissions.enrollmentId, enrollment.id)))
         .orderBy(desc(assignmentSubmissions.createdAt),desc(assignmentSubmissions.id)).limit(1);
       if (latest && latest.status !== "revision_requested") return [];
       return tx.insert(assignmentSubmissions).values({
+      enrollmentId: enrollment.id,
       assignmentId: assignment.id,
       userId: session.user.id,
       submissionUrl: submissionUrl.value,

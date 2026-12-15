@@ -1,4 +1,4 @@
-import { and, desc, eq, gte, inArray } from "drizzle-orm";
+import { and, desc, eq, inArray, isNull } from "drizzle-orm";
 import {
   assignmentSubmissions,
   assignments,
@@ -25,7 +25,8 @@ import type {
   QuizMarkRow,
   VideoWatchRow,
 } from "@/components/analytics/types";
-import { dateKeyInZone, safeTimeZone } from "./drip-engine";
+import { readSnapshot } from "./quiz-service";
+import { adjacentDayKey, dateKeyInZone, safeTimeZone, visibleStreak } from "./drip-engine";
 import { listActiveEnrollments } from "./enrollment-service";
 import { getWorkspace, type WorkspaceItem, type WorkspaceModule } from "./workspace";
 
@@ -77,6 +78,7 @@ export async function getAnalyticsDashboard(userId: string): Promise<AnalyticsDa
   const [profile] = await db.select({
     timezone: user.timezone,
     currentStreak: user.currentStreak,
+    lastStreakDate: user.lastStreakDate,
     longestStreak: user.longestStreak,
     gemsBalance: user.gemsBalance,
   }).from(user).where(eq(user.id, userId)).limit(1);
@@ -97,10 +99,11 @@ export async function getAnalyticsDashboard(userId: string): Promise<AnalyticsDa
   const loadedWorkspaces = workspaceResults.flatMap(({ enrollment, workspace }) =>
     workspace.status === "ok" ? [{ enrollment, data: workspace.data }] : []);
 
-  const [completionRows, progressRows, certRows, redeemedRows] = await Promise.all([
+  const [completionRows, progressRows, certRows, transactionRows] = await Promise.all([
     db.select({
       moduleItemId: itemProgress.moduleItemId,
       completedOnTime: itemProgress.completedOnTime,
+      completedAt: itemProgress.completedAt,
       updatedAt: itemProgress.updatedAt,
       title: moduleItems.title,
       courseTitle: courses.title,
@@ -109,7 +112,7 @@ export async function getAnalyticsDashboard(userId: string): Promise<AnalyticsDa
       .innerJoin(moduleItems, eq(moduleItems.id, itemProgress.moduleItemId))
       .innerJoin(modules, eq(modules.id, moduleItems.moduleId))
       .innerJoin(courses, eq(courses.id, modules.courseId))
-      .where(and(eq(enrollments.userId, userId), eq(itemProgress.isCompleted, true))),
+      .where(and(eq(enrollments.userId, userId), isNull(enrollments.softCancelledAt), eq(itemProgress.isCompleted, true))),
     activeEnrollmentIds.length
       ? db.select({
           enrollmentId: itemProgress.enrollmentId,
@@ -121,19 +124,22 @@ export async function getAnalyticsDashboard(userId: string): Promise<AnalyticsDa
       courseId: certificates.courseId,
       trackingNumber: certificates.trackingNumber,
     }).from(certificates).where(eq(certificates.userId, userId)),
-    db.select({ referenceId: gemTransactions.referenceId }).from(gemTransactions)
-      .where(and(eq(gemTransactions.userId, userId), eq(gemTransactions.reason, "early_unlock_redeem"))),
+    db.select({
+      id: gemTransactions.id, reason: gemTransactions.reason, amount: gemTransactions.amount,
+      referenceId: gemTransactions.referenceId, createdAt: gemTransactions.createdAt,
+    }).from(gemTransactions).where(eq(gemTransactions.userId, userId)).orderBy(desc(gemTransactions.createdAt)).limit(100),
   ]);
 
   const eventsByDate = new Map<string, HeatmapEvent[]>();
   for (const row of completionRows) {
     if (row.completedOnTime === null) continue;
-    const key = dateKeyInZone(row.updatedAt, timeZone);
+    const completedAt = row.completedAt ?? row.updatedAt;
+    const key = dateKeyInZone(completedAt, timeZone);
     const event: HeatmapEvent = {
       item_id: row.moduleItemId,
       title: row.title,
       course_title: row.courseTitle,
-      completed_at: row.updatedAt.toISOString(),
+      completed_at: completedAt.toISOString(),
       on_time: row.completedOnTime,
     };
     const list = eventsByDate.get(key);
@@ -162,7 +168,8 @@ export async function getAnalyticsDashboard(userId: string): Promise<AnalyticsDa
     progressUpdatedAt.set(`${row.enrollmentId}:${row.moduleItemId}`, row.updatedAt.toISOString());
   }
   const certificateByCourse = new Map(certRows.map((row) => [row.courseId, row.trackingNumber]));
-  const redeemedRefs = new Set(redeemedRows.map((row) => row.referenceId));
+  const redeemedRefs = new Set(transactionRows.filter(t => t.reason === "early_unlock_redeem").map(t => t.referenceId));
+  let studySeconds = 0;
 
   const earlyAccessItems: EarlyAccessItem[] = [];
   const courseProgress: CourseProgressRow[] = [];
@@ -230,6 +237,7 @@ export async function getAnalyticsDashboard(userId: string): Promise<AnalyticsDa
         if (item.itemType !== "class" && item.itemType !== "conceptual_session" && item.videos.length === 0) continue;
         const totalDuration = item.videos.reduce((sum, video) => sum + video.durationSeconds, 0);
         const watched = item.progress?.watchedSeconds ?? 0;
+        studySeconds += item.progress?.playback?.studySeconds ?? 0;
         const isCompleted = item.progress?.isCompleted ?? false;
         videoWatchHistory.push({
           item_id: item.id,
@@ -259,9 +267,9 @@ export async function getAnalyticsDashboard(userId: string): Promise<AnalyticsDa
     }
 
     const nextItem = findNextLockedClass(data.modules, nowMillis);
-    if (nextItem) {
+    if (nextItem && !nextItem.lockReason && dateKeyInZone(new Date(nextItem.unlockAt), timeZone) === adjacentDayKey(now, timeZone, 1)) {
       const cycleDate = dateKeyInZone(new Date(nextItem.unlockAt), timeZone);
-      const alreadyRedeemed = nextItem.earlyUnlockHours > 0 || redeemedRefs.has(`drip:${cycleDate}`);
+      const alreadyRedeemed = nextItem.earlyUnlockHours > 0 || activeEnrollmentIds.some(id => redeemedRefs.has(`drip:${cycleDate}:${id}`));
       earlyAccessItems.push({
         module_item_id: nextItem.id,
         course_id: data.course.id,
@@ -304,9 +312,8 @@ export async function getAnalyticsDashboard(userId: string): Promise<AnalyticsDa
         .innerJoin(assignments, eq(assignments.id, assignmentSubmissions.assignmentId))
         .innerJoin(moduleItems, eq(moduleItems.id, assignments.moduleItemId))
         .innerJoin(courses, eq(courses.id, assignments.courseId))
-        .innerJoin(enrollments,and(eq(enrollments.courseId,assignments.courseId),inArray(enrollments.id,activeEnrollmentIds)))
         .where(and(
-          gte(assignmentSubmissions.createdAt,enrollments.startedAt),
+          inArray(assignmentSubmissions.enrollmentId, activeEnrollmentIds),
           eq(assignmentSubmissions.userId, userId),
           inArray(assignments.courseId, activeCourseIds),
         ))
@@ -328,8 +335,11 @@ export async function getAnalyticsDashboard(userId: string): Promise<AnalyticsDa
         }))
     : [];
 
+  const missedTopics = new Map<string, number>();
   const quizMarks: QuizMarkRow[] = activeCourseIds.length
     ? (await db.select({
+        answers: quizAttempts.answers,
+        snapshot: quizAttempts.questionsSnapshot,
         attemptId: quizAttempts.id,
         quizId: quizAttempts.quizId,
         courseId: modules.courseId,
@@ -346,13 +356,21 @@ export async function getAnalyticsDashboard(userId: string): Promise<AnalyticsDa
         .innerJoin(moduleItems, eq(moduleItems.id, quizzes.moduleItemId))
         .innerJoin(modules, eq(modules.id, moduleItems.moduleId))
         .innerJoin(courses, eq(courses.id, modules.courseId))
-        .innerJoin(enrollments,and(eq(enrollments.courseId,modules.courseId),inArray(enrollments.id,activeEnrollmentIds)))
         .where(and(
-          gte(quizAttempts.startedAt,enrollments.startedAt),
+          inArray(quizAttempts.enrollmentId, activeEnrollmentIds),
           eq(quizAttempts.userId, userId),
           inArray(modules.courseId, activeCourseIds),
         ))
-        .orderBy(desc(quizAttempts.startedAt))).map((row) => ({
+        .orderBy(desc(quizAttempts.startedAt))).map((row) => {
+          if (row.submittedAt && row.answers && typeof row.answers === "object") {
+            const answers = row.answers as Record<string, number>;
+            for (const question of readSnapshot(row.snapshot)) {
+              if (question.correctIndex === answers[question.id]) continue;
+              const topic = typeof question.topic === "string" ? question.topic : row.quizTitle;
+              missedTopics.set(topic, (missedTopics.get(topic) ?? 0) + 1);
+            }
+          }
+          return {
           attempt_id: row.attemptId,
           quiz_id: row.quizId,
           course_id: row.courseId,
@@ -364,7 +382,7 @@ export async function getAnalyticsDashboard(userId: string): Promise<AnalyticsDa
           started_at: row.startedAt.toISOString(),
           submitted_at: row.submittedAt ? row.submittedAt.toISOString() : null,
           cooldown_until: row.cooldownUntil ? row.cooldownUntil.toISOString() : null,
-        }))
+        }; })
     : [];
 
   const quizScores = quizMarks
@@ -380,14 +398,18 @@ export async function getAnalyticsDashboard(userId: string): Promise<AnalyticsDa
     ? Math.round((assignmentScores.reduce((sum, score) => sum + score, 0) / assignmentScores.length) * 10) / 10
     : 0;
 
+  const streak = visibleStreak(profile.currentStreak, profile.lastStreakDate, timeZone, now);
   return {
-    current_streak: profile.currentStreak,
+    current_streak: streak,
+    study_seconds: Math.floor(studySeconds),
+    weak_topics: [...missedTopics].sort((a,b) => b[1] - a[1]).slice(0, 10).map(([topic, missed]) => ({topic, missed})),
+    transactions: transactionRows.map(row => ({ id: row.id, reason: row.reason, amount: row.amount, created_at: row.createdAt.toISOString() })),
     longest_streak: profile.longestStreak,
     gems_balance: profile.gemsBalance,
     quiz_average: quizAverage,
     assignment_average: assignmentAverage,
     streak: {
-      current_streak: profile.currentStreak,
+      current_streak: streak,
       longest_streak: profile.longestStreak,
       gems_balance: profile.gemsBalance,
       timezone: timeZone,

@@ -6,10 +6,11 @@ const hour = 60 * 60 * 1000;
 
 export function useTouEphemeralChat() {
   const [messages, setMessages] = useState<TouMessage[]>([]);
+  const active = messages.length > 0;
   useEffect(() => {
-    if (!messages.length) return;
+    if (!active) return;
     const timer = window.setTimeout(() => setMessages([]), hour);
     return () => window.clearTimeout(timer);
-  }, [messages]);
+  }, [active]);
   return { messages, setMessages };
 }

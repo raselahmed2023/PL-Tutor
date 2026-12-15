@@ -142,6 +142,9 @@ export interface AnalyticsTabs {
 }
 
 export interface AnalyticsDashboardData {
+  transactions: Array<{ id: string; reason: string; amount: number; created_at: string }>;
+  study_seconds: number;
+  weak_topics: Array<{ topic: string; missed: number }>;
   current_streak: number;
   longest_streak: number;
   gems_balance: number;

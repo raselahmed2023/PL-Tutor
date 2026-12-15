@@ -1,33 +1,33 @@
+import { GoogleGenAI, Modality } from "@google/genai";
 import { apiError } from "@/server/api-skeleton";
 import { getSession } from "@/server/auth-guards";
+import { resolveProviders } from "@/server/ai-router";
+import { authorizeTou, touRequest } from "@/server/tou-access";
 
-export async function POST() {
+export async function POST(request: Request) {
   const session = await getSession();
   if (!session) return apiError(401, "UNAUTHORIZED", "Sign in to start a voice session.");
+  const input = touRequest.safeParse(await request.json().catch(() => null));
+  if (!input.success || input.data.provider !== "gemini") return apiError(400, "INVALID_VOICE", "Select Gemini and an unlocked lesson.");
+  const access = await authorizeTou(request, session.user.id, input.data, "voice");
+  if (access.error) return access.error;
+  const key = resolveProviders("gemini", access.key)[0]?.key;
+  if (!key) return apiError(503, "VOICE_NOT_CONFIGURED", "Configure a Gemini key to start voice.");
 
-  const key = process.env.GOOGLE_GENERATIVE_AI_API_KEY || process.env.GEMINI_API_KEY;
-  if (!key) {
-    return apiError(503, "VOICE_NOT_CONFIGURED", "Live voice needs a Gemini key configured on the server.");
-  }
-
-  const expiresAt = new Date(Date.now() + 30 * 60 * 1000);
+  const expiresAt = new Date(Date.now() + 30 * 60000).toISOString();
+  const model = process.env.GEMINI_LIVE_MODEL || "gemini-3.1-flash-live-preview";
+  const apiVersion = process.env.GEMINI_LIVE_API_VERSION || "v1beta";
   try {
-    const response = await fetch("https://generativelanguage.googleapis.com/v1alpha/auth_tokens", {
-      method: "POST",
-      headers: { "Content-Type": "application/json", "x-goog-api-key": key },
-      body: JSON.stringify({ uses: 1, expireTime: expiresAt.toISOString() }),
-      signal: AbortSignal.timeout(10000),
-    });
-    if (!response.ok) throw new Error(`Gemini returned HTTP ${response.status}.`);
-    const data = await response.json() as { name?: string };
-    if (!data.name) throw new Error("Gemini did not return a token.");
-
-    return Response.json({
-      token: data.name,
-      model: "gemini-2.0-flash-live-001",
-      expires_at: expiresAt.toISOString(),
-    }, { headers: { "Cache-Control": "no-store" } });
+    const client = new GoogleGenAI({ apiKey: key, httpOptions: { apiVersion, timeout: 10000 } });
+    const data = await client.authTokens.create({ config: {
+      uses: 1, expireTime: expiresAt, newSessionExpireTime: new Date(Date.now() + 60000).toISOString(),
+      liveConnectConstraints: { model, config: {
+        responseModalities: [Modality.AUDIO], systemInstruction: access.system,
+      } },
+    } });
+    if (!data.name?.startsWith("auth_tokens/")) throw new Error("Invalid token.");
+    return Response.json({ token: data.name, model, apiVersion, expires_at: expiresAt }, { headers: { "Cache-Control": "private, no-store" } });
   } catch {
-    return apiError(502, "VOICE_UNAVAILABLE", "Live voice is temporarily unavailable. Text chat still works.");
+    return apiError(502, "VOICE_UNAVAILABLE", "Live voice is temporarily unavailable. Text chat is still available.");
   }
 }

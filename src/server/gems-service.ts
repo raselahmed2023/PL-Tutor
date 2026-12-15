@@ -1,6 +1,6 @@
 import { eq, sql } from "drizzle-orm";
 import { db, gemTransactions, user } from "@/db";
-import { dateKeyInZone } from "./drip-engine";
+import { adjacentDayKey, dateKeyInZone } from "./drip-engine";
 
 export const gemAmounts = { daily_video: 10, quiz_pass: 25, early_unlock_redeem: -20 } as const;
 export type GemReason = "daily_video" | "quiz_pass" | "streak_bonus" | "early_unlock_redeem";
@@ -31,7 +31,7 @@ export async function spendGems(
   reason: GemReason,
   referenceId: string,
 ) {
-  const [learner] = await tx.select({ gemsBalance: user.gemsBalance }).from(user).where(eq(user.id, userId));
+  const [learner] = await tx.select({ gemsBalance: user.gemsBalance }).from(user).where(eq(user.id, userId)).for("update");
   if (!learner || learner.gemsBalance + amount < 0) return false;
 
   const [transaction] = await tx.insert(gemTransactions).values({ userId, amount, reason, referenceId })
@@ -53,11 +53,11 @@ export async function recordDailyCompletion(
     currentStreak: user.currentStreak,
     longestStreak: user.longestStreak,
     lastStreakDate: user.lastStreakDate,
-  }).from(user).where(eq(user.id, userId));
+  }).from(user).where(eq(user.id, userId)).for("update");
 
   let nextStreak = learner?.currentStreak ?? 0;
   if (learner && learner.lastStreakDate !== dateKeyInZone(new Date(), timeZone)) {
-    const yesterday = dateKeyInZone(new Date(Date.now() - 24 * 60 * 60 * 1000), timeZone);
+    const yesterday = adjacentDayKey(new Date(), timeZone, -1);
     nextStreak = learner.lastStreakDate === yesterday ? learner.currentStreak + 1 : 1;
     await tx.update(user).set({
       currentStreak: nextStreak,

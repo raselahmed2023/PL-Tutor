@@ -2,13 +2,13 @@ import { and, asc, eq } from "drizzle-orm";
 import { db, lessonNotes } from "@/db";
 import { apiError } from "@/server/api-skeleton";
 import { getSession } from "@/server/auth-guards";
-import { getItemSchedule } from "@/server/workspace";
+import { canAccessStudyTools } from "@/server/workspace";
 
 export async function GET(_request: Request, { params }: { params: Promise<{ id: string }> }) {
   const session = await getSession();
   if (!session) return apiError(401, "UNAUTHORIZED", "Sign in to view your notes.");
   const { id } = await params;
-  if (!(await getItemSchedule(session.user.id, id).catch(() => null))) {
+  if (!(await canAccessStudyTools(session.user.id, id).catch(() => null))) {
     return apiError(404, "ITEM_NOT_FOUND", "This lesson is unavailable.");
   }
 
@@ -43,7 +43,7 @@ export async function POST(request: Request, { params }: { params: Promise<{ id:
   if (!content || content.length > 5000) return apiError(400, "INVALID_NOTE", "Write a note between 1 and 5000 characters.");
   if (!timestamp || timestamp.length > 32) return apiError(400, "INVALID_TIMESTAMP", "Provide a short video timestamp.");
 
-  if (!(await getItemSchedule(session.user.id, id).catch(() => null))) {
+  if (!(await canAccessStudyTools(session.user.id, id).catch(() => null))) {
     return apiError(404, "ITEM_NOT_FOUND", "This lesson is unavailable.");
   }
 

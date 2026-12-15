@@ -1,4 +1,5 @@
-import { asc, desc, eq } from "drizzle-orm";
+import { and, asc, desc, eq, sql } from "drizzle-orm";
+import { PAGE_SIZE } from "@/lib/pagination";
 import { nanoid } from "nanoid";
 import { blogComments, blogPosts, db, user } from "@/db";
 import { isBlogCategory, type BlogCategory } from "@/lib/blog";
@@ -8,13 +9,16 @@ const summary = {
   category: blogPosts.category, tags: blogPosts.tags, author: user.name, created_at: blogPosts.createdAt,
 };
 
-export function listBlogPosts(category: BlogCategory) {
-  return db.select(summary).from(blogPosts).innerJoin(user, eq(blogPosts.authorId, user.id))
-    .where(eq(blogPosts.category, category)).orderBy(desc(blogPosts.createdAt), desc(blogPosts.id));
+export async function listBlogPosts(category: BlogCategory, page = 1) {
+  const posts = await db.select(summary).from(blogPosts).innerJoin(user, eq(blogPosts.authorId, user.id))
+    .where(eq(blogPosts.category, category)).orderBy(desc(blogPosts.createdAt), desc(blogPosts.id))
+    .limit(PAGE_SIZE + 1).offset((page - 1) * PAGE_SIZE);
+  return { posts: posts.slice(0, PAGE_SIZE), page, has_more: posts.length > PAGE_SIZE };
 }
 
-export async function getBlogPost(slug: string) {
-  const [post] = await db.select({ ...summary, id: blogPosts.id, content_md: blogPosts.contentMd })
+export async function getBlogPost(slug: string, viewerId?: string) {
+  const [post] = await db.select({ ...summary, id: blogPosts.id, content_md: blogPosts.contentMd,
+    isAuthor: sql<boolean>`${blogPosts.authorId} = ${viewerId ?? ""}`, updated_at: blogPosts.updatedAt })
     .from(blogPosts).innerJoin(user, eq(blogPosts.authorId, user.id)).where(eq(blogPosts.slug, slug));
   if (!post) return null;
   const comments = await db.select({
@@ -41,8 +45,30 @@ export async function publishBlogPost(authorId: string, post: NonNullable<Return
   const id = nanoid();
   const prefix = post.title.toLowerCase().normalize("NFKD").replace(/[^a-z0-9]+/g, "-").slice(0, 70).replace(/^-+|-+$/g, "");
   const slug = `${prefix || "article"}-${id}`;
-  await db.insert(blogPosts).values({ ...post, id, slug, authorId });
-  return slug;
+  return db.transaction(async tx => {
+    await tx.execute(sql`select pg_advisory_xact_lock(hashtext(${"blog:" + authorId}))`);
+    const [existing] = await tx.select({ slug: blogPosts.slug }).from(blogPosts).where(and(
+      eq(blogPosts.authorId, authorId), eq(blogPosts.category, post.category),
+      eq(blogPosts.title, post.title), eq(blogPosts.contentMd, post.contentMd),
+    )).limit(1);
+    if (existing) return existing.slug;
+    await tx.insert(blogPosts).values({ ...post, id, slug, authorId });
+    return slug;
+  });
+}
+
+export async function editBlogPost(slug: string, authorId: string, post: NonNullable<ReturnType<typeof readBlogPost>>) {
+  const [updated] = await db.update(blogPosts).set({ ...post, updatedAt: new Date() })
+    .where(and(eq(blogPosts.slug, slug), eq(blogPosts.authorId, authorId), eq(blogPosts.category, post.category)))
+    .returning({ slug: blogPosts.slug });
+  return updated;
+}
+
+export async function deleteBlogComment(slug: string, id: string) {
+  const [deleted] = await db.delete(blogComments).where(and(eq(blogComments.id, id),
+    eq(blogComments.postId, db.select({ id: blogPosts.id }).from(blogPosts).where(eq(blogPosts.slug, slug)))))
+    .returning({ id: blogComments.id });
+  return deleted;
 }
 
 export function commentOnPost(slug: string, userId: string, body: string) {

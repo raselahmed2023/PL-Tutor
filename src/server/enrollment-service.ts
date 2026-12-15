@@ -20,6 +20,8 @@ export async function countActiveEnrollments(userId: string, executor: Executor 
 export async function findActiveEnrollment(userId: string, courseId: string, executor: Executor = db) {
   const [row] = await executor.select({
     id: enrollments.id,
+    activeItemId: enrollments.activeItemId,
+    completedAt: enrollments.completedAt,
     selectedTrack: enrollments.selectedTrack,
     startedAt: enrollments.startedAt,
   }).from(enrollments).where(and(
@@ -108,6 +110,8 @@ export async function setSelectedTrack(userId: string, slug: string, track: unkn
 export async function listActiveEnrollments(userId: string) {
   return db.select({
     id: enrollments.id,
+    activeItemId: enrollments.activeItemId,
+    completedAt: enrollments.completedAt,
     selectedTrack: enrollments.selectedTrack,
     startedAt: enrollments.startedAt,
     courseId: courses.id,

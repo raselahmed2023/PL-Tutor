@@ -63,6 +63,25 @@ export function AnalyticsDashboard({ initialData }: { initialData: AnalyticsDash
       </div>
 
       <StreakHeader streak={data.streak} />
+      <div className={styles.analysisGrid}>
+        <section className={styles.panel}>
+          <h2 className={styles.panelTitle}>Active courses · {formatDuration(data.study_seconds)} of study time</h2>
+          <p className={styles.panelSub}>Time recorded during playback, adjusted for speed.</p>
+          <h3 className="mt-4 text-sm font-semibold text-emerald-200">Topics to revisit</h3>
+          {data.weak_topics.length ? <ul>{data.weak_topics.map(row =>
+            <li className={styles.rowSub} key={row.topic}>{row.topic} · {row.missed} missed</li>
+          )}</ul> : <p className={styles.panelSub}>Missed topics will appear after grading.</p>}
+        </section>
+        <details className={styles.panel}>
+          <summary className="cursor-pointer font-semibold">Recent Gem transactions</summary>
+          {!data.transactions.length && <p className={styles.emptyState}>No transactions yet.</p>}
+          <ol className="mt-3 max-h-56 overflow-auto">
+            {data.transactions.map(row => <li key={row.id} className={styles.rowSub}>
+              {formatLocalDateTime(row.created_at, timeZone)} · {humanizeToken(row.reason)} · {row.amount > 0 ? "+" : ""}{row.amount}
+            </li>)}
+          </ol>
+        </details>
+      </div>
 
       <div className={styles.analysisGrid}>
         <CompletionHeatmap cells={data.heatmap} timeZone={timeZone} />

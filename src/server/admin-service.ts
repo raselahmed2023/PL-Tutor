@@ -1,4 +1,4 @@
-import { and, asc, desc, eq, gte, inArray, sql } from "drizzle-orm";
+import { and, asc, desc, eq, inArray, isNull, or, sql } from "drizzle-orm";
 import {
   assignmentSubmissions,
   assignments,
@@ -15,24 +15,16 @@ import {
   quizAttempts,
   quizzes,
   user,
+  videoReports,
 } from "@/db";
 import { courseQuality } from "./course-quality";
-import { missionTracks } from "@/db/schema/domains";
+import { youtubeId } from "@/lib/studio";
+import { verifyVideo } from "./youtube-sourcer";
+import { validPlaylist, validTeachingLanguage } from "./course-quality";
 import { inngest } from "@/inngest/client";
-import { ALLOWED_PLUGINS, type AllowedPlugin } from "@/lib/admin";
 import { issueCertificateIfEligible } from "./certificate-service";
 import { generateCourseFromRequest } from "./curriculum-engine";
 import { findActiveEnrollment } from "./enrollment-service";
-
-type MissionTrack = (typeof missionTracks.enum)[number];
-
-interface MissionUpdate {
-  id?: string;
-  title?: string;
-  trackKey?: MissionTrack;
-  isBonusReward?: boolean;
-  orderIndex?: number;
-}
 
 function isPlainObject(value: unknown): value is Record<string, unknown> {
   return !!value && typeof value === "object" && !Array.isArray(value);
@@ -214,48 +206,6 @@ export async function listAdminCourses() {
   }));
 }
 
-function parseMissionUpdates(value: unknown):
-  | { ok: true; missions: MissionUpdate[] }
-  | { ok: false; message: string } {
-  if (!Array.isArray(value)) return { ok: false, message: "missions must be an array." };
-  const updates: MissionUpdate[] = [];
-  for (const raw of value) {
-    if (!isPlainObject(raw)) return { ok: false, message: "Each mission must be an object." };
-    const update: MissionUpdate = {};
-    if (raw.id !== undefined) {
-      if (typeof raw.id !== "string" || !raw.id.trim()) return { ok: false, message: "Mission id is invalid." };
-      update.id = raw.id;
-    }
-    if (raw.title !== undefined) {
-      if (typeof raw.title !== "string" || !raw.title.trim() || raw.title.trim().length > 200) {
-        return { ok: false, message: "Mission title is invalid." };
-      }
-      update.title = raw.title.trim();
-    }
-    if (raw.track_key !== undefined) {
-      const track = missionTracks.enum.find((value) => value === raw.track_key);
-      if (!track) return { ok: false, message: "Mission track_key must be shared, industry, thesis or bonus." };
-      update.trackKey = track;
-    }
-    if (raw.is_bonus_reward !== undefined) {
-      if (typeof raw.is_bonus_reward !== "boolean") return { ok: false, message: "is_bonus_reward must be a boolean." };
-      update.isBonusReward = raw.is_bonus_reward;
-    }
-    if (raw.order_index !== undefined) {
-      if (typeof raw.order_index !== "number" || !Number.isInteger(raw.order_index) || raw.order_index < 0) {
-        return { ok: false, message: "order_index must be a non-negative integer." };
-      }
-      update.orderIndex = raw.order_index;
-    }
-    if (!update.id && !update.title) return { ok: false, message: "New missions require a title." };
-    if (update.id && Object.keys(update).length === 1) {
-      return { ok: false, message: "Mission updates must change at least one field." };
-    }
-    updates.push(update);
-  }
-  return { ok: true, missions: updates };
-}
-
 export type PublishCourseResult =
   | { status: "ok"; course: Awaited<ReturnType<typeof getAdminCourse>> }
   | { status: "not_found" }
@@ -318,110 +268,31 @@ async function getAdminCourse(courseId: string) {
 export async function publishCourse(courseId: string, body: Record<string, unknown>): Promise<PublishCourseResult> {
   const [existing] = await db.select({ id: courses.id }).from(courses).where(eq(courses.id, courseId)).limit(1);
   if (!existing) return { status: "not_found" };
-
-  const updates: Partial<typeof courses.$inferInsert> = {};
-  updates.isPublished = typeof body.is_published === "boolean" ? body.is_published : true;
-
-  if (updates.isPublished) {
-    const report = await courseQuality(courseId, db, true);
-    if (report.issues.length || report.revision !== body.review_revision || body.reviewed !== true) {
-      return {status:"invalid",code:"QUALITY_REVIEW",message:report.issues[0] ?? "Review and confirm the latest course materials first."};
+  if (typeof body.is_published !== "boolean" || typeof body.review_revision !== "string" ||
+      Object.keys(body).some(key => !["is_published", "review_revision", "reviewed"].includes(key))) {
+    return { status: "invalid", code: "INVALID_PUBLICATION", message: "Save draft edits first. Review the current revision before changing publication." };
+  }
+  const publish = body.is_published;
+  const revision = body.review_revision;
+  if (publish) {
+    const report = await courseQuality(courseId, db);
+    if (report.issues.length || report.revision !== revision || body.reviewed !== true) {
+      return { status: "invalid", code: "QUALITY_REVIEW", message: report.issues[0] ?? "Confirm the latest editorial review." };
+    }
+    const checked = await courseQuality(courseId, db, true);
+    if (checked.issues.length || checked.revision !== revision) {
+      return { status: "invalid", code: "QUALITY_REVIEW", message: checked.issues[0] ?? "Materials changed. Reload the review." };
     }
   }
-
-  if (body.enabled_plugins !== undefined) {
-    if (!Array.isArray(body.enabled_plugins)) {
-      return { status: "invalid", code: "INVALID_PLUGINS", message: "enabled_plugins must be an array." };
-    }
-    const plugins: string[] = [];
-    for (const plugin of body.enabled_plugins) {
-      if (typeof plugin !== "string" || !ALLOWED_PLUGINS.includes(plugin as AllowedPlugin)) {
-        return { status: "invalid", code: "INVALID_PLUGINS", message: "Choose from the supported opt-in plugins." };
-      }
-      if (!plugins.includes(plugin)) plugins.push(plugin);
-    }
-    updates.enabledPlugins = plugins;
-  }
-
-  if (body.max_playback_speed !== undefined) {
-    const speed = typeof body.max_playback_speed === "number" ? body.max_playback_speed : Number(body.max_playback_speed);
-    if (speed !== 2 && speed !== 2.5) {
-      return { status: "invalid", code: "INVALID_SPEED", message: "max_playback_speed must be 2.0 or 2.5." };
-    }
-    updates.maxPlaybackSpeed = speed;
-  }
-
-  if (body.has_dual_track !== undefined) {
-    if (typeof body.has_dual_track !== "boolean") {
-      return { status: "invalid", code: "INVALID_DUAL_TRACK", message: "has_dual_track must be a boolean." };
-    }
-    updates.hasDualTrack = body.has_dual_track;
-  }
-
-  let missionUpdates: MissionUpdate[] | null = null;
-  if (body.missions !== undefined) {
-    const parsed = parseMissionUpdates(body.missions);
-    if (!parsed.ok) return { status: "invalid", code: "INVALID_MISSIONS", message: parsed.message };
-    missionUpdates = parsed.missions;
-  }
-
-  if (missionUpdates && missionUpdates.length) {
-    const existingMissions = await db.select({ id: missions.id }).from(missions)
-      .where(eq(missions.courseId, courseId));
-    const missionIds = new Set(existingMissions.map((mission) => mission.id));
-    for (const update of missionUpdates) {
-      if (update.id && !missionIds.has(update.id)) {
-        return { status: "invalid", code: "MISSION_NOT_FOUND", message: "A mission does not belong to this course." };
-      }
-    }
-  }
-
-  try {
-    await db.transaction(async (tx) => {
-      await tx.select({id:courses.id}).from(courses).where(eq(courses.id,courseId)).for("update");
-      if (updates.isPublished && (await courseQuality(courseId,tx)).revision !== body.review_revision) {
-        throw new Error("Course changed after review");
-      }
-      await tx.update(courses).set(updates).where(eq(courses.id, courseId));
-
-      if (missionUpdates?.length) {
-        const [maxRow] = await tx.select({
-          max: sql<number>`coalesce(max(${missions.orderIndex}), 0)::int`,
-        }).from(missions).where(eq(missions.courseId, courseId));
-        let nextIndex = (maxRow?.max ?? 0) + 1;
-
-        for (const update of missionUpdates) {
-          if (update.id) {
-            const set: Partial<typeof missions.$inferInsert> = {};
-            if (update.title !== undefined) set.title = update.title;
-            if (update.trackKey !== undefined) set.trackKey = update.trackKey;
-            if (update.isBonusReward !== undefined) set.isBonusReward = update.isBonusReward;
-            if (update.orderIndex !== undefined) set.orderIndex = update.orderIndex;
-            if (Object.keys(set).length) {
-              await tx.update(missions).set(set)
-                .where(and(eq(missions.id, update.id), eq(missions.courseId, courseId)));
-            }
-          } else if (update.title) {
-            const orderIndex = update.orderIndex ?? nextIndex;
-            await tx.insert(missions).values({
-              courseId,
-              title: update.title,
-              trackKey: update.trackKey ?? "shared",
-              isBonusReward: update.isBonusReward ?? false,
-              orderIndex,
-            });
-            nextIndex = Math.max(nextIndex, orderIndex + 1);
-          }
-        }
-      }
-    });
-  } catch {
-    return {
-      status: "conflict",
-      message: "That mission ordering conflicts with another mission in this course.",
-    };
-  }
-
+  const saved = await db.transaction(async tx => {
+    const [course] = await tx.select({ id: courses.id }).from(courses).where(eq(courses.id, courseId)).for("update");
+    if (!course) return false;
+    const final = await courseQuality(courseId, tx);
+    if (final.revision !== revision || (publish && final.issues.length)) return false;
+    await tx.update(courses).set({ isPublished: publish }).where(eq(courses.id, courseId));
+    return true;
+  });
+  if (!saved) return { status: "conflict", message: "The course changed since your review. Reload Course Studio." };
   return { status: "ok", course: await getAdminCourse(courseId) };
 }
 
@@ -454,6 +325,7 @@ export async function listAdminSubmissions() {
     .innerJoin(modules, eq(modules.id, moduleItems.moduleId))
     .innerJoin(courses, eq(courses.id, assignments.courseId))
     .innerJoin(user, eq(user.id, assignmentSubmissions.userId))
+    .innerJoin(enrollments, and(eq(enrollments.id, assignmentSubmissions.enrollmentId), isNull(enrollments.softCancelledAt)))
     .orderBy(sql`case when ${assignmentSubmissions.adminStatus} = 'pending' then 0 else 1 end`, desc(assignmentSubmissions.createdAt));
 
   return rows.map((row) => ({
@@ -489,7 +361,8 @@ async function awardHandsOnBadgeIfEligible(userId: string, courseId: string, adm
     .where(eq(courses.id, courseId)).limit(1);
   const enrollment = await findActiveEnrollment(userId, courseId);
   if (!enrollment) return false;
-  const track = course?.hasDualTrack ? enrollment?.selectedTrack ?? "industry" : null;
+  if (course?.hasDualTrack && !enrollment.selectedTrack) return false;
+  const track = course?.hasDualTrack ? enrollment.selectedTrack : null;
 
   const optionalRows = await db.select({
     assignmentId: assignments.id,
@@ -509,14 +382,16 @@ async function awardHandsOnBadgeIfEligible(userId: string, courseId: string, adm
   });
   if (!relevant.length) return false;
 
-  const approvedRows = await db.selectDistinct({ assignmentId: assignmentSubmissions.assignmentId })
+  const approvedRows = await db.selectDistinctOn([assignmentSubmissions.assignmentId], {
+    assignmentId: assignmentSubmissions.assignmentId,
+    status: assignmentSubmissions.adminStatus,
+  })
     .from(assignmentSubmissions)
     .where(and(
-      eq(assignmentSubmissions.userId, userId), gte(assignmentSubmissions.createdAt, enrollment.startedAt),
+      eq(assignmentSubmissions.userId, userId), eq(assignmentSubmissions.enrollmentId, enrollment.id),
       inArray(assignmentSubmissions.assignmentId, relevant.map((row) => row.assignmentId)),
-      eq(assignmentSubmissions.adminStatus, "approved"),
-    ));
-  const approvedIds = new Set(approvedRows.map((row) => row.assignmentId));
+    )).orderBy(assignmentSubmissions.assignmentId, desc(assignmentSubmissions.createdAt), desc(assignmentSubmissions.id));
+  const approvedIds = new Set(approvedRows.filter(row => row.status === "approved").map(row => row.assignmentId));
   if (!relevant.every((row) => approvedIds.has(row.assignmentId))) return false;
 
   const [awarded] = await db.insert(badges).values({
@@ -570,6 +445,7 @@ export async function reviewSubmission(
   }
 
   const [submission] = await db.select({
+    enrollmentId: assignmentSubmissions.enrollmentId,
     id: assignmentSubmissions.id,
     userId: assignmentSubmissions.userId,
     assignmentId: assignmentSubmissions.assignmentId,
@@ -587,7 +463,7 @@ export async function reviewSubmission(
   if (!submission) return { status: "not_found" };
 
   const enrollment = await findActiveEnrollment(submission.userId,submission.courseId);
-  if (!enrollment || submission.createdAt < enrollment.startedAt || submission.adminStatus !== "pending") {
+  if (!enrollment || submission.enrollmentId !== enrollment.id || submission.adminStatus !== "pending") {
     return {status:"invalid",code:"STALE_REVIEW",message:"This submission is no longer pending in the current enrollment."};
   }
   if (adminStatus === "revision_requested" && !feedback) {
@@ -600,7 +476,15 @@ export async function reviewSubmission(
         admin_feedback: feedback || null,
       };
 
-  const [updated] = await db.update(assignmentSubmissions).set({
+  const [updated] = await db.transaction(async tx => {
+    const [current] = await tx.select({ id: enrollments.id }).from(enrollments)
+      .where(and(eq(enrollments.id, enrollment.id), isNull(enrollments.softCancelledAt))).for("update");
+    if (!current) return [];
+    const [latest] = await tx.select({ id: assignmentSubmissions.id }).from(assignmentSubmissions)
+      .where(and(eq(assignmentSubmissions.enrollmentId, enrollment.id), eq(assignmentSubmissions.assignmentId, submission.assignmentId)))
+      .orderBy(desc(assignmentSubmissions.createdAt), desc(assignmentSubmissions.id)).limit(1);
+    if (latest?.id !== submission.id) return [];
+    return tx.update(assignmentSubmissions).set({
     adminStatus,
     scoreOutOf_100: score === undefined ? submission.scoreOutOf_100 : score,
     aiFeedback: nextFeedback,
@@ -613,6 +497,7 @@ export async function reviewSubmission(
     aiFeedback: assignmentSubmissions.aiFeedback,
   });
 
+  });
   if (!updated) return {status:"invalid",code:"STALE_REVIEW",message:"Already reviewed."};
   let badgeAwarded = false;
   let certificateTrackingNo: string | null = null;
@@ -663,7 +548,10 @@ export async function listDeadLinks() {
     .innerJoin(moduleItems, eq(moduleItems.id, classVideos.moduleItemId))
     .innerJoin(modules, eq(modules.id, moduleItems.moduleId))
     .innerJoin(courses, eq(courses.id, modules.courseId))
-    .where(eq(classVideos.youtubeStatus, "broken"))
+    .where(or(eq(classVideos.youtubeStatus, "broken"), sql`exists (
+      select 1 from ${videoReports} where ${videoReports.classVideoId} = ${classVideos.id}
+      and ${videoReports.youtubeVideoId} = ${classVideos.youtubeVideoId}
+    )`))
     .orderBy(asc(courses.title), asc(modules.orderIndex), asc(moduleItems.orderIndex), asc(classVideos.orderIndex));
 
   return rows.map((row) => ({
@@ -688,40 +576,50 @@ export type SwapDeadLinkResult =
   | { status: "not_found" }
   | { status: "invalid"; message: string };
 
-export async function swapDeadLink(body: Record<string, unknown>): Promise<SwapDeadLinkResult> {
-  const rawVideoId = [body.id, body.video_id, body.videoId]
-    .find((value): value is string => typeof value === "string" && value.trim().length > 0) ?? null;
-  const videoId = rawVideoId?.trim() ?? null;
-  const replacement = [body.youtube_video_id, body.replacement_video_id, body.new_video_id, body.replacement]
-    .find((value): value is string => typeof value === "string" && value.trim().length > 0);
-  const youtubeVideoId = replacement?.trim() ?? "";
-  if (!videoId) return { status: "invalid", message: "Choose a video to replace." };
-  if (!/^[A-Za-z0-9_-]{5,32}$/.test(youtubeVideoId)) {
-    return { status: "invalid", message: "Enter a valid YouTube video id." };
+export async function swapDeadLink(body: Record<string, unknown>, adminId: string): Promise<SwapDeadLinkResult> {
+  const replacement = typeof body.youtube_video_id === "string" ? youtubeId(body.youtube_video_id) : null;
+  const key = typeof body.id === "string" ? body.id : null;
+  if (!replacement || !key || !body.expected_id || body.reviewed !== true || replacement === body.expected_id) {
+    return { status: "invalid", message: "Review the replacement and confirm a different YouTube ID." };
   }
-
-  const [updated] = await db.update(classVideos).set({
-    youtubeVideoId,
-    youtubeStatus: "active",
-  }).where(eq(classVideos.id, videoId)).returning({
-    id: classVideos.id,
-    moduleItemId: classVideos.moduleItemId,
-    youtubeVideoId: classVideos.youtubeVideoId,
-    youtubeStatus: classVideos.youtubeStatus,
-    title: classVideos.title,
+  const [target] = await db.select({ courseId: modules.courseId }).from(classVideos)
+    .innerJoin(moduleItems, eq(moduleItems.id, classVideos.moduleItemId))
+    .innerJoin(modules, eq(modules.id, moduleItems.moduleId)).where(eq(classVideos.id, key));
+  if (!target) return { status: "not_found" };
+  const detail = await verifyVideo(replacement);
+  if (!detail) return { status: "invalid", message: "Could not verify the replacement on YouTube. The existing video is unchanged." };
+  return db.transaction(async tx => {
+    const [course] = await tx.select().from(courses).where(eq(courses.id, target.courseId)).for("update");
+    if (!course) return { status: "not_found" };
+    const review = await courseQuality(course.id, tx);
+    const lesson = review.lessons.find(l => l.videos.some(v => v.key === key));
+    const video = lesson?.videos.find(v => v.key === key);
+    const [reported] = video && video.status !== "broken"
+      ? await tx.select({ id: videoReports.id }).from(videoReports)
+        .where(and(eq(videoReports.classVideoId, video.key), eq(videoReports.youtubeVideoId, video.id))).limit(1)
+      : [];
+    if (!lesson || !video || video.id !== body.expected_id ||
+        (video.status !== "broken" && !reported)) {
+      return { status: "invalid", message: "This link changed or is no longer marked for review. Refresh the queue." };
+    }
+    if (review.lessons.some(l => l.videos.some(v => v.id === replacement))) {
+      return { status: "invalid", message: "That video already appears in the course." };
+    }
+    const duration = lesson.videos.reduce((sum, v) => sum + (v.key === key ? detail.durationSeconds :
+      Number(v.metadata?.endSeconds ?? v.duration) - Number(v.metadata?.startSeconds ?? 0)), 0);
+    if (!validPlaylist(lesson.minutes, duration, lesson.videos.length, lesson.type === "conceptual_session") ||
+        !validTeachingLanguage(course.code, detail.language) || !detail.languageConfirmed) {
+      return { status: "invalid", message: "Duration or teaching language needs review. Check the replacement in Course Studio." };
+    }
+    const replacedAt = new Date().toISOString();
+    const [updated] = await tx.update(classVideos).set({
+      youtubeVideoId: replacement, youtubeStatus: "active", title: detail.title, durationSeconds: detail.durationSeconds,
+      metadata: { ...detail, replacedAt, approvedAt: replacedAt, approvedBy: adminId }, fallbackSuggestions: [],
+    }).where(and(eq(classVideos.id, video.key), eq(classVideos.youtubeVideoId, video.id))).returning({ id: classVideos.id });
+    if (!updated) return { status: "invalid", message: "The video changed during verification. Refresh the queue." };
+    return { status: "ok", video: { id: video.key, module_item_id: lesson.id, title: detail.title,
+      youtube_video_id: replacement, youtube_status: "active" } };
   });
-  if (!updated) return { status: "not_found" };
-
-  return {
-    status: "ok",
-    video: {
-      id: updated.id,
-      module_item_id: updated.moduleItemId,
-      title: updated.title,
-      youtube_video_id: updated.youtubeVideoId,
-      youtube_status: updated.youtubeStatus,
-    },
-  };
 }
 
 const RETENTION_WINDOW_MS = 7 * 24 * 60 * 60 * 1000;

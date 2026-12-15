@@ -2,9 +2,11 @@ import { nanoid } from "nanoid";
 import { date, integer, jsonb, pgTable, real, text, timestamp, uniqueIndex } from "drizzle-orm/pg-core";
 import { user } from "./auth";
 import { courses } from "./courses";
+import { enrollments } from "./pacing";
 import { badgeTypes, selectedTracks } from "./domains";
 
 export const certificates = pgTable("certificates", {
+  enrollmentId: text("enrollment_id").references(() => enrollments.id).unique(),
   id: text("id").primaryKey().$defaultFn(nanoid),
   trackingNumber: text("tracking_number").unique().notNull(),
   userId: text("user_id").references(() => user.id).notNull(),

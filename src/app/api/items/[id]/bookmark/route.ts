@@ -5,7 +5,8 @@ import { getSession } from "@/server/auth-guards";
 import { getItemSchedule } from "@/server/workspace";
 
 async function access(sessionUserId: string, itemId: string) {
-  return getItemSchedule(sessionUserId, itemId).catch(() => null);
+  const access = await getItemSchedule(sessionUserId, itemId).catch(() => null);
+  return access && !access.homeworkLock && access.unlockAt.getTime() <= Date.now();
 }
 
 export async function POST(_request: Request, { params }: { params: Promise<{ id: string }> }) {

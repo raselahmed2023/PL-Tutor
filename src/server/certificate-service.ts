@@ -1,5 +1,5 @@
 import { createHash, randomInt } from "node:crypto";
-import { and, desc, eq, gte, inArray, isNotNull, isNull } from "drizzle-orm";
+import { and, desc, eq, inArray, isNull } from "drizzle-orm";
 import {
   assignments,
   assignmentSubmissions,
@@ -10,7 +10,6 @@ import {
   itemProgress,
   missions,
   moduleItems,
-  moduleProgress,
   modules,
   quizAttempts,
   quizzes,
@@ -113,7 +112,7 @@ export async function issueCertificateIfEligible(userId: string, courseId: strin
 
   const [existing] = await db.select({ trackingNumber: certificates.trackingNumber })
     .from(certificates)
-    .where(and(eq(certificates.userId, userId), eq(certificates.courseId, courseId)))
+    .where(eq(certificates.enrollmentId, enrollment.id))
     .limit(1);
   if (existing) return { trackingNumber: existing.trackingNumber, created: false };
 
@@ -137,7 +136,8 @@ export async function issueCertificateIfEligible(userId: string, courseId: strin
     isBonusReward: missions.isBonusReward,
   }).from(missions).where(eq(missions.courseId, courseId));
   const missionById = new Map(courseMissions.map((mission) => [mission.id, mission]));
-  const selectedTrack = course.hasDualTrack ? enrollment.selectedTrack ?? "industry" : null;
+  if (course.hasDualTrack && !enrollment.selectedTrack) return null;
+  const selectedTrack = course.hasDualTrack ? enrollment.selectedTrack : null;
 
   const isRequiredMission = (missionId: string | null) => {
     if (!missionId) return true;
@@ -185,10 +185,9 @@ export async function issueCertificateIfEligible(userId: string, courseId: strin
     .innerJoin(moduleItems, eq(moduleItems.id, quizzes.moduleItemId))
     .where(inArray(moduleItems.moduleId, requiredModuleIds));
 
-  const passedRows = await db.select({ moduleId: moduleProgress.moduleId })
-    .from(moduleProgress)
-    .where(and(eq(moduleProgress.enrollmentId, enrollment.id), isNotNull(moduleProgress.quizPassedAt)));
-  const passedModules = new Set(passedRows.map((row) => row.moduleId));
+  const quizModules = new Set(quizRows.map(row => row.moduleId));
+  if (!quizRows.length || quizRows.length !== itemRows.filter(item => item.itemType === "quiz").length
+    || classItems.some(item => !quizModules.has(item.moduleId))) return null;
 
   const attempts = quizRows.length
     ? await db.select({
@@ -196,7 +195,7 @@ export async function issueCertificateIfEligible(userId: string, courseId: strin
         scorePercent: quizAttempts.scorePercent,
       }).from(quizAttempts)
         .where(and(
-          eq(quizAttempts.userId, userId), gte(quizAttempts.startedAt, enrollment.startedAt),
+          eq(quizAttempts.userId, userId), eq(quizAttempts.enrollmentId, enrollment.id), eq(quizAttempts.status, "passed"),
           inArray(quizAttempts.quizId, quizRows.map((quiz) => quiz.quizId)),
         ))
     : [];
@@ -210,52 +209,51 @@ export async function issueCertificateIfEligible(userId: string, courseId: strin
 
   const quizzesPassed = quizRows.every((quiz) => {
     const best = bestScoreByQuiz.get(quiz.quizId);
-    if (best !== undefined) return best >= quiz.passThreshold;
-    return passedModules.has(quiz.moduleId);
+    return best !== undefined && best >= Math.max(90, quiz.passThreshold);
   });
   if (!quizzesPassed) return null;
 
-  const quizAvgPercent = quizRows.length
-    ? roundOne(quizRows.reduce((sum, quiz) => sum + (bestScoreByQuiz.get(quiz.quizId) ?? 100), 0) / quizRows.length)
-    : 100;
+  const quizAvgPercent = roundOne(quizRows.reduce((sum, quiz) => sum + bestScoreByQuiz.get(quiz.quizId)!, 0) / quizRows.length);
 
-  const capstoneRows = await db.select({
-    id: assignments.id,
+  const projects = await db.select({
+    id: assignments.id, type: assignments.type, itemId: assignments.moduleItemId,
   }).from(assignments)
     .innerJoin(moduleItems, eq(moduleItems.id, assignments.moduleItemId))
     .where(and(
       eq(assignments.courseId, courseId),
-      eq(assignments.type, "final_capstone"),
+      inArray(assignments.type, ["module_project", "final_capstone"]),
       inArray(moduleItems.moduleId, requiredModuleIds),
     ));
-  if (!capstoneRows.length) return null;
+  const capstones = projects.filter(project => project.type === "final_capstone");
+  if (capstones.length !== 1 || itemRows.some(item =>
+    (item.itemType === "project" || item.itemType === "capstone")
+    && !projects.some(project => project.itemId === item.id && project.type === (item.itemType === "project" ? "module_project" : "final_capstone"))
+  )) return null;
 
-  const approvedCapstones = await db.select({
+  const reviews = await db.selectDistinctOn([assignmentSubmissions.assignmentId], {
     assignmentId: assignmentSubmissions.assignmentId,
+    status: assignmentSubmissions.adminStatus,
     submissionUrl: assignmentSubmissions.submissionUrl,
     demoUrl: assignmentSubmissions.demoUrl,
   }).from(assignmentSubmissions)
     .where(and(
-      eq(assignmentSubmissions.userId, userId), gte(assignmentSubmissions.createdAt, enrollment.startedAt),
-      inArray(assignmentSubmissions.assignmentId, capstoneRows.map((row) => row.id)),
-      eq(assignmentSubmissions.adminStatus, "approved"),
+      eq(assignmentSubmissions.userId, userId), eq(assignmentSubmissions.enrollmentId, enrollment.id),
+      inArray(assignmentSubmissions.assignmentId, projects.map(row => row.id)),
     ))
-    .orderBy(desc(assignmentSubmissions.createdAt));
-
-  const approvedCapstoneIds = new Set(approvedCapstones.map((row) => row.assignmentId));
-  if (!capstoneRows.every((row) => approvedCapstoneIds.has(row.id))) return null;
+    .orderBy(assignmentSubmissions.assignmentId, desc(assignmentSubmissions.createdAt), desc(assignmentSubmissions.id));
+  if (!projects.every(project => reviews.some(row => row.assignmentId === project.id && row.status === "approved"))) return null;
 
   const capstoneProofUrls = [...new Set(
-    approvedCapstones.flatMap((row) => [row.submissionUrl, row.demoUrl])
+    reviews.filter(row => row.assignmentId === capstones[0].id).flatMap(row => [row.submissionUrl, row.demoUrl])
       .filter((url): url is string => typeof url === "string" && url.length > 0),
   )];
 
-  const requiredItemSet = new Set(requiredItemIds);
+  const requiredItemSet = new Set(classItems.map(item => item.id));
   const trackedCompletions = progressRows.filter((progress) =>
     requiredItemSet.has(progress.moduleItemId) && progress.completedOnTime !== null);
   const onTimeRatePercent = trackedCompletions.length
     ? roundOne((trackedCompletions.filter((progress) => progress.completedOnTime).length / trackedCompletions.length) * 100)
-    : 100;
+    : 0;
 
   const now = new Date();
   const issuedAt = now;
@@ -283,7 +281,11 @@ export async function issueCertificateIfEligible(userId: string, courseId: strin
 
     try {
       const [created] = await db.transaction(async (tx) => {
+        const [locked] = await tx.select({ track: enrollments.selectedTrack }).from(enrollments)
+          .where(and(eq(enrollments.id, enrollment.id), isNull(enrollments.softCancelledAt))).for("update");
+        if (!locked || locked.track !== enrollment.selectedTrack) return [];
         const [certificate] = await tx.insert(certificates).values({
+          enrollmentId: enrollment.id,
           trackingNumber,
           userId,
           courseId,
@@ -305,7 +307,8 @@ export async function issueCertificateIfEligible(userId: string, courseId: strin
           }),
           capstoneProofUrls,
           issuedAt,
-        }).returning({ trackingNumber: certificates.trackingNumber });
+        }).onConflictDoNothing().returning({ trackingNumber: certificates.trackingNumber });
+        if (!certificate) return [];
 
         await tx.update(enrollments).set({ completedAt: issuedAt }).where(and(
           eq(enrollments.id, enrollment.id),
@@ -314,10 +317,13 @@ export async function issueCertificateIfEligible(userId: string, courseId: strin
         return [certificate];
       });
       if (created) return { trackingNumber: created.trackingNumber, created: true };
-    } catch {
+    } catch (error) {
+      if (attempt === 4) throw error;
+    }
+    {
       const [raced] = await db.select({ trackingNumber: certificates.trackingNumber })
         .from(certificates)
-        .where(and(eq(certificates.userId, userId), eq(certificates.courseId, courseId)))
+        .where(eq(certificates.enrollmentId, enrollment.id))
         .limit(1);
       if (raced) return { trackingNumber: raced.trackingNumber, created: false };
     }

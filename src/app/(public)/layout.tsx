@@ -15,8 +15,8 @@ export default function PublicLayout({ children }: { children: ReactNode }) {
             <Link href="/" className="academy-brand"><AcademyEmblem size={30} /><span>PL Academy</span></Link>
             <p>Problem Lab · Professional Education</p>
           </div>
-          <div><h2>Study</h2><Link href="/#catalog">Course catalog</Link><Link href="/roadmap/pl-demo-101">Course roadmap</Link><Link href="/#syllabus">Request a syllabus</Link></div>
-          <div data-allow-copy="true"><h2>Publications</h2><Link href="/news">Daily News</Link><Link href="/blog">Blog</Link></div>
+          <div><h2>Study</h2><Link href="/#catalog">Course catalog</Link><Link href="/roadmap">Course roadmaps</Link><Link href="/#syllabus">Request a syllabus</Link></div>
+          <div data-allow-copy="true"><h2>Publications</h2><Link href="/news">Daily News</Link><Link href="/blog/admin">Admin Blog</Link><Link href="/blog/student">Student Blog</Link></div>
           <div><h2>Academy</h2><Link href="/verify">Verify a certificate</Link><Link href="/login">Sign in</Link></div>
         </div>
       </footer>

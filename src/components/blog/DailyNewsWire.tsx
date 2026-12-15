@@ -22,14 +22,17 @@ const dateFormatter = new Intl.DateTimeFormat("en", {
 
 export function DailyNewsWire({ articles }: { articles: DailyNewsItem[] }) {
   const [copiedUrl, setCopiedUrl] = useState<string | null>(null);
+  const [manualUrl, setManualUrl] = useState<string | null>(null);
 
   async function copyLink(url: string) {
     try {
+      setManualUrl(null);
       await navigator.clipboard.writeText(url);
       setCopiedUrl(url);
       window.setTimeout(() => setCopiedUrl((current) => (current === url ? null : current)), 1800);
     } catch {
       setCopiedUrl(null);
+      setManualUrl(url);
     }
   }
 
@@ -62,11 +65,11 @@ export function DailyNewsWire({ articles }: { articles: DailyNewsItem[] }) {
             </p>
           )}
 
-          <div className="mt-4 flex items-center justify-between gap-3 border-t border-white/5 pt-3">
-            <p className="truncate text-[0.72rem] text-zinc-500">
+          <div className="mt-4 flex flex-wrap items-center justify-between gap-3 border-t border-white/5 pt-3">
+            <p className="text-[0.76rem] text-zinc-400">
               {article.source_label || article.source} ·{" "}
               <time dateTime={article.published_at}>
-                {dateFormatter.format(new Date(article.published_at))}
+                {dateFormatter.format(new Date(article.published_at))} UTC
               </time>
             </p>
             <div className="flex shrink-0 items-center gap-1.5">
@@ -88,6 +91,7 @@ export function DailyNewsWire({ articles }: { articles: DailyNewsItem[] }) {
               </a>
             </div>
           </div>
+          {manualUrl === article.url && <input value={manualUrl} readOnly aria-label="Article link" onFocus={event => event.target.select()} />}
         </article>
       ))}
     </div>

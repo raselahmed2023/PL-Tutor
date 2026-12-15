@@ -27,28 +27,26 @@ async function main() {
     return;
   }
   if (action==="--prepare") {
-    if (!legacy.length || code==="PL-DEMO-101") throw Error("No legacy template quizzes. No changes.");
+    if (course.isPublished || !legacy.length || code==="PL-DEMO-101") throw Error("No legacy template quizzes. No changes.");
     await db.transaction(async tx=>{
       await tx.select().from(courses).where(eq(courses.id,course.id)).for("update");
       if ((await courseQuality(course.id,tx)).revision!==report.revision) throw Error("Materials changed. Retry.");
-      await tx.update(courses).set({isPublished:false}).where(eq(courses.id,course.id));
+
       for (const row of legacy) {
         await tx.update(quizzes).set({questionBank:reviewBank(code,row.title)}).where(eq(quizzes.moduleItemId,row.id));
       }
-      // Retain the rows for manual inspection. Resync only replaces flagged slots.
-      if (repeated.length) await tx.update(classVideos).set({youtubeStatus:"broken"}).where(and(
-        inArray(classVideos.moduleItemId,report.lessons.map(r=>r.id)),inArray(classVideos.youtubeVideoId,repeated)));
+
     });
     return;
   }
   const lesson = report.lessons.find(row=>row.id===itemId && ["class","conceptual_session"].includes(row.type));
-  if (!lesson || course.isPublished || !ids.length || new Set(ids).size!==ids.length ||
+  if (!lesson || lesson.videos.length || course.isPublished || !ids.length || new Set(ids).size!==ids.length ||
       ids.some(id=>!/^[\w-]{11}$/.test(id))) throw Error("Supply unique video IDs for a draft lesson.");
   const checks = await auditYouTubeVideos(ids);
   const values=ids.map((id,index)=>{
     const check=checks.get(id);
     if (!check?.available || !check.detail?.title || !check.detail.durationSeconds) throw Error("Cannot verify "+id);
-    return {moduleItemId:itemId,youtubeVideoId:id,title:check.detail.title,orderIndex:index+1,durationSeconds:check.detail.durationSeconds};
+    return {moduleItemId:itemId,youtubeVideoId:id,title:check.detail.title,orderIndex:index+1,durationSeconds:check.detail.durationSeconds,metadata:{...check.detail}};
   });
   await db.transaction(async tx=>{
     const [current]=await tx.select().from(courses).where(eq(courses.id,course.id)).for("update");
@@ -57,8 +55,8 @@ async function main() {
       .innerJoin(moduleItems,eq(classVideos.moduleItemId,moduleItems.id)).innerJoin(modules,eq(modules.id,moduleItems.moduleId))
       .where(and(eq(modules.courseId,course.id),inArray(classVideos.youtubeVideoId,ids)));
     if (duplicates.some(row=>row.item!==itemId)) throw Error("Video already used in another lesson");
-    await tx.delete(classVideos).where(eq(classVideos.moduleItemId,itemId));
+    await tx.update(moduleItems).set({sourcing:{status:"selected",reason:"Manual selection requires review."}}).where(eq(moduleItems.id,itemId));
     await tx.insert(classVideos).values(values);
   });
 }
-main().catch(error=>{ console.error(error);process.exitCode=1; }).finally(()=>db.$client.end());
+main().catch(error=>{ console.error("Review failed.", error.code ?? error.constructor.name);process.exitCode=1; }).finally(()=>db.$client.end());

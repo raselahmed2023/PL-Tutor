@@ -2,10 +2,12 @@ import { nanoid } from "nanoid";
 import { sql } from "drizzle-orm";
 import { boolean, check, integer, jsonb, pgTable, text, timestamp, uniqueIndex } from "drizzle-orm/pg-core";
 import { user } from "./auth";
-import { courses, moduleItems, modules } from "./courses";
+import { classVideos, courses, moduleItems, modules } from "./courses";
+import type { Playback } from "@/lib/playback";
 import { selectedTracks } from "./domains";
 
 export const enrollments = pgTable("enrollments", {
+  activeItemId: text("active_item_id").references(() => moduleItems.id, { onDelete: "set null" }),
   id: text("id").primaryKey().$defaultFn(nanoid),
   userId: text("user_id").references(() => user.id, { onDelete: "cascade" }).notNull(),
   courseId: text("course_id").references(() => courses.id, { onDelete: "cascade" }).notNull(),
@@ -27,6 +29,8 @@ export const moduleProgress = pgTable("module_progress", {
 }, (t) => [uniqueIndex("module_progress_key").on(t.enrollmentId, t.moduleId)]);
 
 export const itemProgress = pgTable("item_progress", {
+  playback: jsonb("playback").$type<Playback>(),
+  completedAt: timestamp("completed_at", { withTimezone: true }),
   id: text("id").primaryKey().$defaultFn(nanoid),
   enrollmentId: text("enrollment_id").references(() => enrollments.id, { onDelete: "cascade" }).notNull(),
   moduleItemId: text("module_item_id").references(() => moduleItems.id, { onDelete: "cascade" }).notNull(),
@@ -49,6 +53,14 @@ export const lessonNotes = pgTable("lesson_notes", {
   content: text("content").notNull(),
   createdAt: timestamp("created_at", { withTimezone: true }).notNull().defaultNow(),
 });
+
+export const videoReports = pgTable("video_reports", {
+  id: text("id").primaryKey().$defaultFn(nanoid),
+  enrollmentId: text("enrollment_id").references(() => enrollments.id, { onDelete: "cascade" }).notNull(),
+  classVideoId: text("class_video_id").references(() => classVideos.id, { onDelete: "cascade" }).notNull(),
+  youtubeVideoId: text("youtube_video_id").notNull(),
+  createdAt: timestamp("created_at", { withTimezone: true }).notNull().defaultNow(),
+}, (t) => [uniqueIndex("video_reports_key").on(t.classVideoId, t.youtubeVideoId, t.enrollmentId)]);
 
 export const lessonBookmarks = pgTable("lesson_bookmarks", {
   id: text("id").primaryKey().$defaultFn(nanoid),

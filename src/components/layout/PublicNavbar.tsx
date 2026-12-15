@@ -2,16 +2,19 @@
 
 import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { useByokConfig } from "@/hooks/useByokConfig";
 import { authClient } from "@/lib/auth-client";
 import { AcademyEmblem } from "./AcademyEmblem";
+import { loginLink } from "@/lib/return-to";
 
 const destinations = [
   ["Home", "/"],
   ["Courses", "/courses"],
+  ["Roadmap", "/roadmap"],
   ["Daily News", "/news"],
-  ["Blog", "/blog"],
+  ["Admin Blog", "/blog/admin"],
+  ["Student Blog", "/blog/student"],
   ["Verify", "/verify"],
 ] as const;
 
@@ -40,6 +43,34 @@ function Navigation() {
   const [profile, setProfile] = useState<ProfileSummary | null>(null);
   const [byokProvider, setByokProvider] = useState<ByokProvider>("gemini");
   const [byokKey, setByokKey] = useState("");
+  const [settingsError, setSettingsError] = useState("");
+  const dialog = useRef<HTMLDialogElement>(null);
+  const menu = useRef<HTMLDivElement>(null);
+  const profileButton = useRef<HTMLButtonElement>(null);
+
+  useEffect(() => {
+    if (byokOpen) dialog.current?.showModal();
+    else dialog.current?.close();
+  }, [byokOpen]);
+
+  useEffect(() => {
+    function outside(event: PointerEvent) {
+      if (event.target instanceof Node && !menu.current?.contains(event.target)) setMenuOpen(false);
+    }
+    function escape(event: KeyboardEvent) {
+      if (event.key === "Escape") {
+        if (menuOpen) profileButton.current?.focus();
+        setMenuOpen(false);
+        setNavOpen(false);
+      }
+    }
+    document.addEventListener("pointerdown", outside);
+    document.addEventListener("keydown", escape);
+    return () => {
+      document.removeEventListener("pointerdown", outside);
+      document.removeEventListener("keydown", escape);
+    };
+  }, [menuOpen]);
 
   useEffect(() => {
     if (!session) {
@@ -68,7 +99,10 @@ function Navigation() {
   }
 
   function saveByok() {
-    byok.save(byokKey.trim() ? { provider: byokProvider, key: byokKey.trim() } : null);
+    if (!byok.save(byokKey.trim() ? { provider: byokProvider, key: byokKey.trim() } : null)) {
+      setSettingsError("Check the key and allow temporary browser storage.");
+      return;
+    }
     setByokOpen(false);
   }
 
@@ -92,7 +126,7 @@ function Navigation() {
           type="button"
           aria-controls="public-nav"
           aria-expanded={navOpen}
-          onClick={() => setNavOpen(!navOpen)}
+          onClick={() => { setMenuOpen(false); setNavOpen(!navOpen); }}
         >
           {navOpen ? "Close" : "Menu"}
         </button>
@@ -102,7 +136,7 @@ function Navigation() {
               href={href}
               key={href}
               aria-current={isCurrent(href) ? "page" : undefined}
-              data-allow-copy={href === "/news" || href === "/blog" || href === "/courses" ? "true" : undefined}
+              data-allow-copy={href === "/news" || href.startsWith("/blog") ? "true" : undefined}
               onClick={() => setNavOpen(false)}
             >
               {label}
@@ -110,67 +144,66 @@ function Navigation() {
           ))}
         </nav>
 
-        <div className="nav-actions">
+        <div className="nav-actions" ref={menu}>
           {session ? (
             <>
-              <Link href="/dashboard" className="nav-dashboard">Dashboard</Link>
               <span className="gems-pill" data-allow-copy="true" aria-label="Gems balance">
                 <span className="gems-dot" aria-hidden="true">◆</span>
-                {profile?.gems_balance ?? 0} Gems
+                {profile?.gems_balance ?? "…"} Gems
               </span>
               <button
                 type="button"
                 className="profile-button"
+                ref={profileButton}
                 aria-label="Open profile menu"
                 aria-expanded={menuOpen}
-                onClick={() => setMenuOpen((open) => !open)}
+                onClick={() => { setNavOpen(false); setMenuOpen((open) => !open); }}
               >
                 <span className="profile-initials">{initials}</span>
               </button>
-              <button type="button" className="nav-logout" onClick={() => void logout()}>Logout</button>
 
               {menuOpen && (
-                <div className="profile-dropdown" role="menu" aria-label="Profile menu">
+                <div className="profile-dropdown" role="group" aria-label="Profile menu">
                   <div className="profile-dropdown-head">
                     <strong>{displayName}</strong>
                     <span>{profile?.student_code ?? session.user.email}</span>
                   </div>
-                  <Link href="/dashboard" role="menuitem" onClick={() => setMenuOpen(false)}>Dedicated Dashboard / My Courses</Link>
-                  <Link href="/analytics" role="menuitem" onClick={() => setMenuOpen(false)}>Actionable Analytics &amp; Gems</Link>
-                  <Link href="/dashboard?tab=request" role="menuitem" onClick={() => setMenuOpen(false)}>Request Custom Course</Link>
+                  <Link href="/dashboard" onClick={() => setMenuOpen(false)}>Dashboard</Link>
+                  <Link href="/analytics" onClick={() => setMenuOpen(false)}>Analytics &amp; Gems</Link>
+                  <Link href="/notifications" onClick={() => setMenuOpen(false)}>Notifications</Link>
+                  <Link href="/dashboard?tab=request" onClick={() => setMenuOpen(false)}>Request Custom Course</Link>
                   <button
                     type="button"
-                    role="menuitem"
                     data-allow-copy="true"
-                    onClick={() => { setMenuOpen(false); setByokProvider(byok.config?.provider ?? "gemini"); setByokKey(byok.config?.key ?? ""); setByokOpen(true); }}
+                    onClick={() => { setSettingsError(""); setMenuOpen(false); setByokProvider(byok.config?.provider ?? "gemini"); setByokKey(byok.config?.key ?? ""); setByokOpen(true); }}
                   >
                     Professor Tou BYOK Settings
                   </button>
                   {role === "admin" && (
-                    <Link href="/admin" role="menuitem" onClick={() => setMenuOpen(false)}>Admin Control Room</Link>
+                    <Link href="/admin" onClick={() => setMenuOpen(false)}>Admin Control Room</Link>
                   )}
-                  <button type="button" role="menuitem" className="dropdown-logout" onClick={() => void logout()}>
+                  <button type="button" className="dropdown-logout" onClick={() => void logout()}>
                     Logout
                   </button>
                 </div>
               )}
             </>
           ) : (
-            <Link href="/login" className="nav-account">Sign in <span aria-hidden="true">↗</span></Link>
+            <Link href={pathname === "/" ? "/login" : loginLink(pathname)} className="nav-account">Sign in <span aria-hidden="true">↗</span></Link>
           )}
         </div>
       </div>
 
-      {byokOpen && (
-        <div className="byok-overlay" role="dialog" aria-modal="true" aria-label="Professor Tou BYOK Settings">
+        <dialog ref={dialog} className="byok-overlay" aria-label="Professor Tou BYOK Settings"
+          onClose={() => { setByokOpen(false); setByokKey(""); profileButton.current?.focus(); }}>
           <div className="byok-modal" data-allow-copy="true">
             <header>
               <h2>Professor Tou BYOK Settings</h2>
-              <p>Your key is stored only in this browser (localStorage) and sent as request headers when you chat with Professor Tou.</p>
+              <p>Your key stays in this tab until logout or tab close. Professor Tou sends it to the academy in a request header only when you use that provider.</p>
             </header>
             <label>
               Provider
-              <select value={byokProvider} onChange={(event) => setByokProvider(event.target.value as ByokProvider)}>
+              <select value={byokProvider} onChange={(event) => { setByokProvider(event.target.value as ByokProvider); setByokKey(""); }}>
                 <option value="gemini">Gemini</option>
                 <option value="openai">OpenAI</option>
                 <option value="anthropic">Anthropic</option>
@@ -187,14 +220,14 @@ function Navigation() {
                 data-allow-copy="true"
               />
             </label>
+            {settingsError && <p role="alert">{settingsError}</p>}
             <div className="byok-actions">
               <button type="button" className="byok-secondary" onClick={() => { byok.save(null); setByokOpen(false); }}>Clear key</button>
               <button type="button" className="byok-secondary" onClick={() => setByokOpen(false)}>Cancel</button>
               <button type="button" className="byok-primary" onClick={saveByok}>Save settings</button>
             </div>
           </div>
-        </div>
-      )}
+        </dialog>
     </header>
   );
 }

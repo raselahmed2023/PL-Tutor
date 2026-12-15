@@ -6,6 +6,7 @@ import styles from "./workspace.module.css";
 
 export interface RightSyllabusRailProps {
   modules: WorkspaceModule[];
+  searching?: boolean;
   activeItemId?: string | null;
   onSelectItem?: (itemId: string) => void;
 }
@@ -21,7 +22,7 @@ function lockBadgeLabel(item: WorkspaceItem) {
   return null;
 }
 
-export function RightSyllabusRail({ modules, activeItemId, onSelectItem }: RightSyllabusRailProps) {
+export function RightSyllabusRail({ modules, activeItemId, onSelectItem, searching }: RightSyllabusRailProps) {
   const missionGroups: Array<{ key: string; title: string; modules: WorkspaceModule[] }> = [];
   for (const unit of modules) {
     const key = unit.missionId ?? "course";
@@ -36,16 +37,16 @@ export function RightSyllabusRail({ modules, activeItemId, onSelectItem }: Right
   return (
     <nav className={styles.rail} aria-label="Course syllabus">
       {missionGroups.map((group) => (
-        <section key={group.key} className={styles.missionGroup}>
-          <h2 className={styles.missionTitle}>{group.title}</h2>
+        <details key={group.key} className={styles.missionGroup} open={searching || group.modules.some(unit => unit.items.some(item => item.id === activeItemId))}>
+          <summary className={styles.missionTitle}>{group.title}</summary>
           {group.modules.map((module) => (
-            <div key={module.id} className={styles.module} data-module-id={module.id}>
-              <div className={styles.moduleHeader}>
-                <h3>{module.title}</h3>
+            <details key={module.id} className={styles.module} data-module-id={module.id} open={searching || module.items.some(item => item.id === activeItemId)}>
+              <summary className={styles.moduleHeader}>
+                <span>{module.title} {module.quizPassed && "✓"}</span>
                 {module.lockReason && (
                   <span className={styles.lockBadge}>{module.lockReason}</span>
                 )}
-              </div>
+              </summary>
               <ol className={styles.items}>
                 {interleaveCurriculumItems(module.items).map((item) => {
                   const badge = lockBadgeLabel(item);
@@ -72,9 +73,9 @@ export function RightSyllabusRail({ modules, activeItemId, onSelectItem }: Right
                   );
                 })}
               </ol>
-            </div>
+            </details>
           ))}
-        </section>
+        </details>
       ))}
     </nav>
   );

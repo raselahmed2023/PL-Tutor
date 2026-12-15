@@ -19,6 +19,7 @@ export interface DashboardCourseCard {
   modulesCompleted: number;
   modulesTotal: number;
   currentStepTitle: string | null;
+  currentStepId: string | null;
   nextUnlockAt: string | null;
   nextUnlockTitle: string | null;
   nextLockReason: string | null;
@@ -51,6 +52,7 @@ export interface DashboardData {
   };
   maxActive: number;
   courses: DashboardCourseCard[];
+  completedCourses: { title: string; slug: string; id: string; published: boolean }[];
   badges: DashboardBadge[];
   certificates: DashboardCertificate[];
 }
@@ -186,7 +188,7 @@ export function DashboardClient({
                     </div>
                     <div className="flex flex-wrap items-center gap-2">
                       <Link
-                        href={`/courses/${encodeURIComponent(course.slug)}`}
+                        href={`/courses/${encodeURIComponent(course.slug)}${course.currentStepId ? "?lesson=" + encodeURIComponent(course.currentStepId) : ""}`}
                         className="inline-flex rounded-lg border border-emerald-400/60 bg-emerald-500/15 px-3 py-2 text-sm font-semibold text-emerald-200 hover:bg-emerald-500/25"
                       >
                         Continue Class →
@@ -209,7 +211,7 @@ export function DashboardClient({
                     {course.nextLockReason ? (
                       <span className="font-medium text-amber-300">{course.nextLockReason}</span>
                     ) : countdown ? (
-                      <span className="font-mono text-emerald-300">Next 9:00 PM unlock in {countdown}</span>
+                      <span className="font-mono text-emerald-300" suppressHydrationWarning>Next unlock in {countdown}</span>
                     ) : (
                       <span className="text-emerald-300">Next lesson available now</span>
                     )}
@@ -229,6 +231,15 @@ export function DashboardClient({
         )}
       </section>
 
+      {data.completedCourses.length > 0 && <section className="mt-8 rounded-2xl border border-white/10 bg-[#111113] p-5">
+        <h2 className="text-lg font-semibold">Completed courses</h2>
+        <ul className="mt-3 grid gap-3">
+          {data.completedCourses.map(course => <li key={course.id}>
+            {course.published ? <Link className="text-emerald-300 underline" href={"/courses/" + encodeURIComponent(course.slug)}>{course.title}</Link> : course.title}
+            <span className="ml-2 text-sm text-zinc-400">Completed</span>
+          </li>)}
+        </ul>
+      </section>}
       <div className="mt-8 grid gap-4 lg:grid-cols-2">
         <section className="rounded-2xl border border-white/10 bg-[#111113] p-5">
           <h2 className="text-lg font-semibold">Earned Badges</h2>

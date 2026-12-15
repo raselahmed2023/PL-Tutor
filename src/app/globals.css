@@ -21,14 +21,14 @@ body {
   min-height: 100vh;
   background: var(--background);
   color: var(--foreground);
-  font-family: "DM Sans Variable", system-ui, sans-serif;
+  font-family: "DM Sans Variable", "Noto Sans Bengali Variable", system-ui, sans-serif;
 }
 
 :focus-visible { outline: 2px solid #10b981; outline-offset: 4px; }
 :where(section, main, form)[id] { scroll-margin-top: 6rem; }
 
-html[data-integrity-blurred] body::after,
-html[data-integrity-capture] body::after {
+html[data-integrity-blurred] body:has([data-protected-content="true"])::after,
+html[data-integrity-capture] body:has([data-protected-content="true"])::after {
   content: "";
   position: fixed;
   inset: 0;
@@ -39,6 +39,7 @@ html[data-integrity-capture] body::after {
 }
 
 .integrity-watermark {
+  display: none;
   position: fixed;
   right: 1rem;
   bottom: 1rem;
@@ -50,4 +51,12 @@ html[data-integrity-capture] body::after {
   font-size: 0.75rem;
   pointer-events: none;
   user-select: none;
+}
+
+body:has([data-protected-content="true"]) .integrity-watermark { display: block; }
+button:enabled, summary { cursor: pointer; }
+button:disabled { cursor: not-allowed; opacity: .65; }
+:where(main, article, p, h1, h2, h3) { overflow-wrap: anywhere; }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
 }

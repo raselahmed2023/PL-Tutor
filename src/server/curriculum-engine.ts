@@ -14,13 +14,9 @@ import {
   quizzes,
 } from "@/db";
 import { ALLOWED_PLUGINS } from "@/lib/admin";
+import { difficulties, rubricSchema, skills, type EditorialQuestion } from "@/lib/assessment-quality";
 import { chatWithFallback, resolveProviders, type ChatMessage } from "./ai-router";
 import { fetchDriveDocumentText } from "./drive-link-parser";
-import {
-  sourceClassVideos,
-  type FallbackSuggestion,
-  type SourcedClassVideos,
-} from "./youtube-sourcer";
 
 const ITEM_TYPE_VALUES = [
   "class",
@@ -84,8 +80,13 @@ const courseBlueprintSchema = z.object({
 
 const quizQuestionSchema = z.object({
   prompt: z.string().min(5),
-  options: z.array(z.string().min(1)).min(2).max(6),
+  options: z.array(z.string().min(1)).length(4).refine(options => new Set(options).size === 4),
   correct_index: z.number().int().min(0),
+  explanation: z.string().trim().min(5),
+  topic: z.string().trim().min(1),
+  objective: z.string().trim().min(1),
+  difficulty: z.enum(difficulties),
+  skill: z.enum(skills),
 }).refine((question) => question.correct_index < question.options.length, {
   message: "correct_index must point to an option",
 });
@@ -93,16 +94,14 @@ const quizQuestionSchema = z.object({
 const pass2Schema = z.object({
   quizzes: z.array(z.object({
     module_index: z.number().int().min(0),
-    questions: z.array(quizQuestionSchema).min(20).max(25),
+    questions: z.array(quizQuestionSchema).length(20)
+      .refine(bank => new Set(bank.map(q => q.prompt.trim().toLowerCase())).size === 20),
   })).optional().default([]),
   assignments: z.array(z.object({
     module_index: z.number().int().min(0),
     item_index: z.number().int().min(0),
     prompt: z.string().min(10).max(8000),
-    rubric: z.array(z.object({
-      criterion: z.string().min(1).max(300),
-      points: z.number().min(0).max(100),
-    })).min(1).max(10),
+    rubric: rubricSchema,
   })).optional().default([]),
 });
 
@@ -112,12 +111,7 @@ type ModuleBlueprint = z.infer<typeof moduleBlueprintSchema>;
 type ItemBlueprint = z.infer<typeof itemBlueprintSchema>;
 type Pass2Blueprint = z.infer<typeof pass2Schema>;
 
-export interface BankQuestion {
-  id: string;
-  prompt: string;
-  options: string[];
-  correctIndex: number;
-}
+export type BankQuestion = EditorialQuestion & { draft: boolean };
 
 export interface GeneratedQuiz {
   moduleIndex: number;
@@ -252,12 +246,12 @@ async function resolveUniqueIdentity(blueprint: CourseBlueprint, request: Course
 }
 
 function defaultDuration(item: ItemBlueprint) {
+  if (item.item_type === "quiz") return 20;
   if (item.target_duration_minutes) return item.target_duration_minutes;
   switch (item.item_type) {
     case "class": return 120;
     case "conceptual_session": return 60;
     case "assignment": return 30;
-    case "quiz": return 15;
     case "project": return 90;
     case "capstone": return 120;
     case "mock_interview": return 30;
@@ -280,8 +274,9 @@ function normalizeQuizBank(questions: z.infer<typeof quizQuestionSchema>[]): Ban
     .filter((question) => question.correct_index >= 0 && question.correct_index < question.options.length)
     .map((question, index) => ({
       id: `q${index + 1}`,
-      prompt: question.prompt,
-      options: question.options,
+      prompt: question.prompt, options: question.options, explanation: question.explanation,
+      topic: question.topic, objective: question.objective, difficulty: question.difficulty,
+      skill: question.skill, draft: true,
       correctIndex: question.correct_index,
     }));
 }
@@ -333,7 +328,7 @@ function fallbackBlueprint(request: CourseRequestRecord): CourseBlueprint {
           topic_bullets: [],
           instruction_markdown: `Apply the foundation concepts of ${request.title}.`,
         },
-        { item_type: "quiz", title: "Foundations Checkpoint Quiz", target_duration_minutes: 15, topic_bullets: [] },
+        { item_type: "quiz", title: "Foundations Checkpoint Quiz", target_duration_minutes: 20, topic_bullets: [] },
       ],
     },
   ];
@@ -475,7 +470,9 @@ Return ONLY one strict JSON object with this shape:
 {
   "quizzes": Array<{
     "module_index": number,
-    "questions": Array<{ "prompt": string, "options": string[], "correct_index": number }>
+    "questions": Array<{ "prompt": string, "options": string[], "correct_index": number, "explanation": string,
+      "topic": string, "objective": string, "difficulty": "beginner" | "intermediate" | "advanced",
+      "skill": "foundation" | "concept" | "application" | "scenario" | "advanced" }>
   }>,
   "assignments": Array<{
     "module_index": number,
@@ -486,8 +483,10 @@ Return ONLY one strict JSON object with this shape:
 }
 
 Rules:
-- For every module that contains a quiz item, produce 20-25 high-rigor multiple-choice questions in "quizzes" with 4 distinct options and 0-based correct_index.
-- For every assignment, project, and capstone item, produce a detailed prompt and a grading rubric whose points total 100.
+- For each module checkpoint generate exactly 20 independent questions based on its syllabus and learning objectives.
+- Use 4 foundation, 5 concept, 5 application, 4 scenario and 2 advanced questions. Provide four plausible options, one objectively correct zero-based index and a brief explanation of why the answer follows. Never reveal a different answer in the prompt.
+- Use short code traces, output predictions, debugging and design choices where relevant. Cybersecurity questions must be defensive. Language lessons should include authentic dialogue, translation, grammar, correction and comprehension in the designated teaching language.
+- Every assignment, project and capstone must specify the task, concrete deliverables, submission formats, a relevant example and measurable rubric criteria with positive integer points totaling 100.
 - module_index and item_index are 0-based indices into the provided course blueprint arrays.
 - Return JSON only, no markdown commentary.`;
 }
@@ -537,6 +536,7 @@ async function generatePass2(blueprint: CourseBlueprint): Promise<Pass2Blueprint
   const moduleSummary = blueprint.modules.map((mod, moduleIndex) => ({
     module_index: moduleIndex,
     title: mod.title,
+    learning_objectives: mod.learning_objectives,
     items: mod.items.map((item, itemIndex) => ({
       item_index: itemIndex,
       item_type: item.item_type,
@@ -552,60 +552,10 @@ async function generatePass2(blueprint: CourseBlueprint): Promise<Pass2Blueprint
       `Course: ${blueprint.title}\nModules: ${JSON.stringify(moduleSummary)}`,
       "Pass 2 assessments",
     );
-  } catch (error) {
-    console.warn("Pass 2 AI generation failed; using deterministic quizzes and rubrics.", error);
+  } catch {
+    console.warn("Assessment generation unavailable. The draft requires editorial completion.");
     return { quizzes: [], assignments: [] };
   }
-}
-
-async function mapLimit<T, R>(items: T[], limit: number, task: (item: T, index: number) => Promise<R>) {
-  const results = new Array<R>(items.length);
-  let nextIndex = 0;
-  const workers = Array.from({ length: Math.min(limit, items.length) }, async () => {
-    while (true) {
-      const current = nextIndex;
-      nextIndex += 1;
-      if (current >= items.length) return;
-      results[current] = await task(items[current], current);
-    }
-  });
-  await Promise.all(workers);
-  return results;
-}
-
-async function sourceCourseVideos(blueprint: CourseBlueprint) {
-  const tasks: Array<{ key: string; item: ItemBlueprint; moduleTitle: string }> = [];
-  blueprint.modules.forEach((mod, moduleIndex) => {
-    mod.items.forEach((item, itemIndex) => {
-      if (item.item_type !== "class" && item.item_type !== "conceptual_session") return;
-      tasks.push({
-        key: `${moduleIndex}:${itemIndex}`,
-        item,
-        moduleTitle: mod.title,
-      });
-    });
-  });
-
-  const used = new Set<string>();
-  const sourced = await mapLimit(tasks, 1, async (task) => {
-    const result = await sourceClassVideos({
-      title: `${task.item.title} — ${task.moduleTitle}`,
-      excludeVideoIds:[...used],
-      topicBullets: task.item.topic_bullets,
-      targetDurationMinutes: task.item.target_duration_minutes ?? 120,
-    }).catch((): SourcedClassVideos => ({
-      mode: "fallback",
-      videos: [],
-      totalDurationSeconds: 0,
-      fallbackSuggestions: [] as FallbackSuggestion[],
-    }));
-    if (!result.coverage || result.coverage.matched < Math.max(1,Math.ceil(result.coverage.total/2))
-      || result.videos.some(v=>used.has(v.videoId))) result.videos=[];
-    result.videos.forEach(v=>used.add(v.videoId));
-    return [task.key, result] as const;
-  });
-
-  return new Map<string, SourcedClassVideos>(sourced);
 }
 
 async function findExistingGeneratedCourse(requestId: string) {
@@ -679,7 +629,7 @@ export async function generateCourseFromRequest(
     const { blueprint } = await generatePass1(request, sourceText);
     const pass2 = await generatePass2(blueprint);
     const preferredLanguage = request.preferredLanguage || blueprint.language;
-    const sourcedVideos = await sourceCourseVideos(blueprint);
+    // Commit a recoverable draft before spending any YouTube quota.
 
     const quizByModule = new Map<number, BankQuestion[]>();
     for (const quiz of pass2.quizzes) {
@@ -746,7 +696,7 @@ export async function generateCourseFromRequest(
 
       let moduleCount = 0;
       let itemCount = 0;
-      let videoCount = 0;
+      const videoCount = 0;
       let quizCount = 0;
       let assignmentCount = 0;
 
@@ -781,22 +731,7 @@ export async function generateCourseFromRequest(
             pluginData: item.plugin_data ?? null,
           }).returning({ id: moduleItems.id });
 
-          if (isSession) {
-            const sourced = sourcedVideos.get(`${moduleIndex}:${itemIndex}`);
-            if (sourced?.videos.length && sourced.mode !== "fallback") {
-              const rows = sourced.videos.map((video, videoIndex) => ({
-                moduleItemId: itemRow.id,
-                orderIndex: videoIndex + 1,
-                title: video.title ?? `${item.title} — Part ${videoIndex + 1}`,
-                youtubeVideoId: video.videoId,
-                durationSeconds: video.durationSeconds,
-                youtubeStatus: "active" as const,
-                fallbackSuggestions: sourced.fallbackSuggestions,
-              }));
-              await tx.insert(classVideos).values(rows);
-              videoCount += rows.length;
-            }
-          } else if (item.item_type === "quiz") {
+          if (item.item_type === "quiz") {
             const bank = quizByModule.get(moduleIndex) ?? [];
             await tx.insert(quizzes).values({
               moduleItemId: itemRow.id,

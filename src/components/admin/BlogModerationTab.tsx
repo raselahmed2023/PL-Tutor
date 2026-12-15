@@ -22,6 +22,7 @@ export function BlogModerationTab({
 
   async function deletePost(slug: string, title: string) {
     if (deleting) return;
+    if (!window.confirm("Permanently delete this article and all its comments?")) return;
     setDeleting(slug);
     try {
       const response = await fetch(`/api/blogs/${encodeURIComponent(slug)}`, { method: "DELETE" });

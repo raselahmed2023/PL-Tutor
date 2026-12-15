@@ -23,7 +23,7 @@ export default async function HomePage({ searchParams }: PageProps<"/">) {
           <p>Guided courses in science, business, and art. Make time for a focused class, hands-on practice, and a project of your own.</p>
           <div className={styles.actions}>
             <Link href="#catalog" className={styles.primary}>Explore courses <StudyIcon name="arrow" /></Link>
-            <Link href="/roadmap/pl-demo-101" className={styles.secondary}>View roadmap <span aria-hidden="true">↗</span></Link>
+            <Link href="/roadmap" className={styles.secondary}>View roadmaps <span aria-hidden="true">↗</span></Link>
           </div>
         </div>
       </section>
@@ -38,7 +38,7 @@ export default async function HomePage({ searchParams }: PageProps<"/">) {
         <section className={styles.section} aria-labelledby="course-help-title">
           <div className={styles.sectionHeading}>
             <h2 id="course-help-title">
-              কোর্সগুলো কীভাবে স্টুডেন্টকে সাহায্য করবে — How PL Academy Courses Help You Succeed
+              <span lang="bn">কোর্সগুলো কীভাবে স্টুডেন্টকে সাহায্য করবে</span> — How PL Academy Courses Help You Succeed
             </h2>
           </div>
           <div className={styles.helpGrid}>
@@ -49,8 +49,8 @@ export default async function HomePage({ searchParams }: PageProps<"/">) {
             </article>
             <article className={styles.helpCard}>
               <StudyIcon name="pencil" />
-              <h3>Per-Class Hands-On Assignments</h3>
-              <p>Every class is followed by a graded assignment with clear rubrics. Completing and getting all assignments approved earns the Hands-On Experience Badge.</p>
+              <h3>Hands-On Assignments</h3>
+              <p>Practice with graded assignments and clear rubrics. Earn the Hands-On Experience Badge when your instructor approves all optional assignments.</p>
             </article>
             <article className={styles.helpCard}>
               <StudyIcon name="layers" />
@@ -83,8 +83,8 @@ export default async function HomePage({ searchParams }: PageProps<"/">) {
           <div className={styles.sectionHeading}><h2 id="highlights">Academy highlights</h2></div>
           <div className={styles.highlights} data-allow-copy="true">
             <Link href="/news"><StudyIcon name="globe" /><h3>Daily News <span>↗</span></h3><p>Read the briefing across business, art, tech, and science.</p></Link>
-            <Link href="/blog?tab=admin"><StudyIcon name="book" /><h3>Admin Blog <span>↗</span></h3><p>Articles and updates from the academy.</p></Link>
-            <Link href="/blog?tab=student"><StudyIcon name="quill" /><h3>Student Blog <span>↗</span></h3><p>Projects, reflections, and field notes from fellow learners.</p></Link>
+            <Link href="/blog/admin"><StudyIcon name="book" /><h3>Admin Blog <span>↗</span></h3><p>Articles and updates from the academy.</p></Link>
+            <Link href="/blog/student"><StudyIcon name="quill" /><h3>Student Blog <span>↗</span></h3><p>Projects, reflections, and field notes from fellow learners.</p></Link>
           </div>
         </section>
       </div>

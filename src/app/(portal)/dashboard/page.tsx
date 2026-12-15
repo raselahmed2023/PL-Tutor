@@ -1,8 +1,8 @@
-import { desc, eq } from "drizzle-orm";
+import { and, desc, eq, isNotNull, isNull } from "drizzle-orm";
 import { redirect } from "next/navigation";
 import { DashboardClient, type DashboardBadge, type DashboardCertificate, type DashboardCourseCard, type DashboardData } from "@/components/dashboard/DashboardClient";
-import { badges, certificates, courses, db, user } from "@/db";
-import { safeTimeZone } from "@/server/drip-engine";
+import { badges, certificates, courses, db, enrollments, user } from "@/db";
+import { safeTimeZone, visibleStreak } from "@/server/drip-engine";
 import { listActiveEnrollments } from "@/server/enrollment-service";
 import { getSession } from "@/server/auth-guards";
 import { interleaveCurriculumItems } from "@/lib/curriculum";
@@ -14,7 +14,7 @@ function isItemDone(item: WorkspaceModule["items"][number], moduleQuizPassed: bo
 }
 
 function summarizeCourse(
-  enrollment: { courseId: string; slug: string; code: string; title: string; category: string; totalHours: number },
+  enrollment: { courseId: string; slug: string; code: string; title: string; category: string; totalHours: number; activeItemId: string | null },
   workspaceModules: WorkspaceModule[],
   certificateTrackingNo: string | null,
 ): DashboardCourseCard {
@@ -29,11 +29,11 @@ function summarizeCourse(
     if (mod.items.length > 0 && done === mod.items.length) modulesCompleted += 1;
   }
   const allItems = coreModules.flatMap((mod) => interleaveCurriculumItems(mod.items).map((item) => ({ item, mod })));
-  const currentStep = allItems.find(({ item, mod }) =>
-    !isItemDone(item, mod.quizPassed) && item.unlocked && item.submission?.adminStatus !== "pending")?.item
-    ?? null;
+  const remaining = allItems.filter(({ item, mod }) =>
+    !isItemDone(item, mod.quizPassed) && item.unlocked && item.submission?.adminStatus !== "pending");
+  const currentStep = remaining.find(entry => entry.item.id === enrollment.activeItemId)?.item ?? remaining[0]?.item;
   const nextLockedClass = allItems.find(({ item, mod }) =>
-    item.itemType === "class"
+    (item.itemType === "class" || item.itemType === "conceptual_session")
     && !item.unlocked
     && !isItemDone(item, mod.quizPassed));
   const nextUnlockAt = nextLockedClass && !nextLockedClass.item.lockReason
@@ -53,6 +53,7 @@ function summarizeCourse(
     modulesCompleted,
     modulesTotal: coreModules.length,
     currentStepTitle: currentStep?.title ?? null,
+    currentStepId: currentStep?.id ?? null,
     nextUnlockAt,
     nextUnlockTitle: nextLockedClass?.item.title ?? null,
     nextLockReason: nextLockedClass?.item.lockReason ?? null,
@@ -72,6 +73,7 @@ export default async function DashboardPage({ searchParams }: PageProps<"/dashbo
     studentCode: user.studentCode,
     gemsBalance: user.gemsBalance,
     currentStreak: user.currentStreak,
+    lastStreakDate: user.lastStreakDate,
     longestStreak: user.longestStreak,
     timezone: user.timezone,
   }).from(user).where(eq(user.id, session.user.id)).limit(1);
@@ -80,7 +82,7 @@ export default async function DashboardPage({ searchParams }: PageProps<"/dashbo
   const activeEnrollments = await listActiveEnrollments(session.user.id);
 
 
-  const [certificateRows, badgeRows] = await Promise.all([
+  const [certificateRows, badgeRows, completedCourses] = await Promise.all([
     db.select({
           trackingNumber: certificates.trackingNumber,
           courseId: certificates.courseId,
@@ -100,6 +102,10 @@ export default async function DashboardPage({ searchParams }: PageProps<"/dashbo
       .innerJoin(courses, eq(courses.id, badges.courseId))
       .where(eq(badges.userId, session.user.id))
       .orderBy(desc(badges.awardedAt)),
+    db.select({ title: courses.title, slug: courses.slug, published: courses.isPublished, id: enrollments.id })
+      .from(enrollments).innerJoin(courses, eq(courses.id, enrollments.courseId))
+      .where(and(eq(enrollments.userId, session.user.id), isNull(enrollments.softCancelledAt), isNotNull(enrollments.completedAt)))
+      .orderBy(desc(enrollments.completedAt)),
   ]);
 
   const certificateByCourse = new Map(certificateRows.map((row) => [row.courseId, row.trackingNumber]));
@@ -116,12 +122,13 @@ export default async function DashboardPage({ searchParams }: PageProps<"/dashbo
       email: profile.email,
       studentCode: profile.studentCode,
       gemsBalance: profile.gemsBalance,
-      currentStreak: profile.currentStreak,
+      currentStreak: visibleStreak(profile.currentStreak, profile.lastStreakDate, profile.timezone),
       longestStreak: profile.longestStreak,
       timezone: safeTimeZone(profile.timezone),
     },
     maxActive: 3,
     courses: courseCards,
+    completedCourses,
     badges: badgeRows.map((row): DashboardBadge => ({
       id: row.id,
       courseTitle: row.courseTitle,

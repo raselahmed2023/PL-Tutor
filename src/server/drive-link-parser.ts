@@ -32,12 +32,13 @@ const ALLOWED_FETCH_HOSTS = new Set([
 ]);
 
 function isAllowedFetchUrl(url: URL) {
-  return ALLOWED_FETCH_HOSTS.has(url.hostname) || url.hostname.endsWith(".googleusercontent.com");
+  return url.protocol === "https:" && !url.port && !url.username && !url.password &&
+    (ALLOWED_FETCH_HOSTS.has(url.hostname) || url.hostname.endsWith(".googleusercontent.com"));
 }
 
 export function parseDriveDocumentLink(input: string): DriveDocumentInfo | null {
   const url = URL.parse(input.trim());
-  if (!url || url.protocol !== "https:" || url.username || url.password) return null;
+  if (!url || url.protocol !== "https:" || url.port || url.username || url.password) return null;
   if (url.hostname !== "drive.google.com" && url.hostname !== "docs.google.com") return null;
 
   const idPattern = "([A-Za-z0-9_-]+)";
@@ -179,7 +180,7 @@ export function extractPdfText(bytes: Uint8Array) {
     let content = "";
     if (header.includes("/FlateDecode")) {
       try {
-        content = inflateSync(Buffer.from(match[1], "latin1")).toString("latin1");
+        content = inflateSync(Buffer.from(match[1], "latin1"), { maxOutputLength: MAX_DOCUMENT_BYTES }).toString("latin1");
       } catch {
         continue;
       }
@@ -221,21 +222,28 @@ function looksLikePdf(bytes: Uint8Array) {
     && bytes[0] === 0x25 && bytes[1] === 0x50 && bytes[2] === 0x44 && bytes[3] === 0x46 && bytes[4] === 0x2d;
 }
 
-async function requestDriveBytes(url: string) {
-  const response = await fetch(url, {
-    redirect: "follow",
+async function requestDriveBytes(url: string, redirects = 0, signal = AbortSignal.timeout(20_000)): Promise<{
+  bytes: Uint8Array; contentType: string; finalUrl: string;
+}> {
+  const target = URL.parse(url);
+  if (!target || !isAllowedFetchUrl(target) || redirects > 5) {
+    throw new DriveReaderError("DRIVE_REDIRECT_BLOCKED", "The document redirected outside Google Drive.");
+  }
+  const response = await fetch(target, {
+    redirect: "manual",
     headers: {
       Accept: "text/plain, text/csv, application/pdf, text/html;q=0.8, */*;q=0.5",
       "User-Agent": "PL-Academy-Curriculum-Reader/1.0",
     },
-    signal: AbortSignal.timeout(20_000),
+    signal,
   });
 
-  if (response.url) {
-    const finalUrl = URL.parse(response.url);
-    if (finalUrl && !isAllowedFetchUrl(finalUrl)) {
-      throw new DriveReaderError("DRIVE_REDIRECT_BLOCKED", "The document redirected outside Google Drive.");
-    }
+  if ([301, 302, 303, 307, 308].includes(response.status)) {
+    await response.body?.cancel();
+    const location = response.headers.get("location");
+    const next = location && URL.parse(location, target);
+    if (!next) throw new DriveReaderError("DRIVE_REDIRECT_BLOCKED", "The document link is unavailable.");
+    return requestDriveBytes(next.href, redirects + 1, signal);
   }
   if (!response.ok) {
     throw new DriveReaderError("DRIVE_FETCH_FAILED", `Google Drive returned HTTP ${response.status}.`);
@@ -243,15 +251,25 @@ async function requestDriveBytes(url: string) {
 
   const declaredLength = Number(response.headers.get("content-length") ?? "0");
   if (Number.isFinite(declaredLength) && declaredLength > MAX_DOCUMENT_BYTES) {
+    await response.body?.cancel();
     throw new DriveReaderError("DRIVE_DOCUMENT_TOO_LARGE", "The source document exceeds the 15 MB limit.");
   }
 
-  const buffer = new Uint8Array(await response.arrayBuffer());
-  if (buffer.byteLength > MAX_DOCUMENT_BYTES) {
-    throw new DriveReaderError("DRIVE_DOCUMENT_TOO_LARGE", "The source document exceeds the 15 MB limit.");
+  const reader = response.body?.getReader();
+  const chunks: Uint8Array[] = [];
+  let size = 0;
+  while (reader) {
+    const { value, done } = await reader.read();
+    if (done) break;
+    size += value.byteLength;
+    if (size > MAX_DOCUMENT_BYTES) {
+      await reader.cancel();
+      throw new DriveReaderError("DRIVE_DOCUMENT_TOO_LARGE", "The source document exceeds the 15 MB limit.");
+    }
+    chunks.push(value);
   }
   return {
-    bytes: buffer,
+    bytes: Buffer.concat(chunks, size),
     contentType: (response.headers.get("content-type") ?? "").toLowerCase(),
     finalUrl: response.url || url,
   };

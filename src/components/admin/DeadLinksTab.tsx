@@ -44,7 +44,7 @@ function readSuggestions(value: unknown): SuggestionEntry[] {
       label = item;
     } else if (item && typeof item === "object" && !Array.isArray(item)) {
       const record = item as Record<string, unknown>;
-      const raw = [record.youtube_video_id, record.videoId, record.video_id, record.url]
+      const raw = [record.youtubeVideoId, record.youtube_video_id, record.videoId, record.video_id, record.url]
         .find((candidate): candidate is string => typeof candidate === "string");
       if (raw) videoId = extractVideoId(raw);
       const title = typeof record.title === "string" ? record.title : "";
@@ -68,17 +68,17 @@ export function DeadLinksTab({ deadLinks, onRefresh, onNotify }: DeadLinksTabPro
         <div>
           <h2 className={styles.panelTitle}>Dead-Link Audit Queue</h2>
           <p className={styles.panelSub}>
-            Broken YouTube classes detected by the daily 03:00 UTC cron. Swap a replacement ID without resetting any
+            YouTube classes flagged by learners or the daily 03:00 UTC audit. Swap a replacement ID without resetting any
             learner progress.
           </p>
         </div>
         <span className={`${styles.badge} ${deadLinks.length ? styles.badgeAmber : styles.badgeGreen}`}>
-          {deadLinks.length} {deadLinks.length === 1 ? "broken link" : "broken links"}
+          {deadLinks.length} awaiting review
         </span>
       </div>
 
       {deadLinks.length === 0 ? (
-        <p className={styles.emptyState}>Every class video link is healthy.</p>
+        <p className={styles.emptyState}>No outstanding reports or confirmed broken links.</p>
       ) : (
         <div className={styles.cardList}>
           {deadLinks.map((link) => (
@@ -110,12 +110,13 @@ function DeadLinkCard({
       onNotify("Enter a replacement YouTube video ID.", false);
       return;
     }
+    if (!window.confirm("Replace this video, including on a live course? Confirm you checked playback on YouTube, the teaching language and topic coverage.")) return;
     setPending(true);
     try {
       const response = await fetch("/api/admin/dead-links", {
         method: "PATCH",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ id: link.id, youtube_video_id: videoId }),
+        body: JSON.stringify({ id: link.id, youtube_video_id: videoId, expected_id: link.youtube_video_id, reviewed: true }),
       });
       const result = await response.json().catch(() => null);
       if (!response.ok) {
@@ -142,7 +143,7 @@ function DeadLinkCard({
             {formatAdminDuration(link.duration_seconds)}
           </p>
         </div>
-        <span className={`${styles.badge} ${styles.badgeRed}`}>Broken</span>
+        <span className={`${styles.badge} ${styles.badgeRed}`}>{link.youtube_status === "broken" ? "Broken" : "Reported"}</span>
       </div>
 
       <div className={styles.metaRow}>

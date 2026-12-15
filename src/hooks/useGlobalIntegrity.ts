@@ -2,11 +2,11 @@
 
 import { useEffect } from "react";
 
-const ALLOW_COPY_SELECTOR = '[data-allow-copy="true"]';
+const PROTECTED_SELECTOR = '[data-protected-content="true"]';
 
 function allowsClipboard(node: Node): boolean {
   const element = node instanceof Element ? node : node.parentElement;
-  return !!element?.closest(ALLOW_COPY_SELECTOR);
+  return !element?.closest(PROTECTED_SELECTOR) || !!element.closest('[data-allow-copy="true"]');
 }
 
 export function useGlobalIntegrity() {
@@ -21,7 +21,11 @@ export function useGlobalIntegrity() {
         const selection = window.getSelection();
         if (selection && !selection.isCollapsed && selection.rangeCount > 0) {
           for (let index = 0; index < selection.rangeCount; index++) {
-            if (!allowsClipboard(selection.getRangeAt(index).commonAncestorContainer)) {
+            const range = selection.getRangeAt(index);
+            const protectedRegion = document.querySelector(PROTECTED_SELECTOR);
+            if (!allowsClipboard(range.commonAncestorContainer) ||
+                (protectedRegion && range.intersectsNode(protectedRegion) &&
+                 !protectedRegion.contains(range.commonAncestorContainer))) {
               event.preventDefault();
               break;
             }
@@ -46,6 +50,7 @@ export function useGlobalIntegrity() {
       });
     }
     function deterPrintScreen(event: KeyboardEvent) {
+      if (!document.querySelector(PROTECTED_SELECTOR)) return;
       if (event.key !== "PrintScreen" && event.code !== "PrintScreen") return;
       event.preventDefault();
       root.setAttribute("data-integrity-capture", "");

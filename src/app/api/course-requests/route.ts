@@ -3,6 +3,7 @@ import { categories, requestModes } from "@/db/schema/domains";
 import { getSession } from "@/server/auth-guards";
 import { apiError } from "@/server/api-skeleton";
 import { driveDocumentId } from "@/server/drive-link-parser";
+import { checkLimit } from "@/server/api-limit";
 
 function readText(value: unknown, maxLength: number) {
   if (typeof value !== "string") return null;
@@ -35,6 +36,8 @@ export async function POST(request: Request) {
   if ((inputMode === "outline" && !rawOutline) || (body.goals && !goals)) {
     return apiError(400, "INVALID_REQUEST", "Check the outline and learning goals.");
   }
+  const limited = await checkLimit(session.user.id, "request");
+  if (limited) return limited;
   const [created] = await db.insert(courseRequests).values({
     userId: session.user.id, title, category, preferredLanguage, inputMode, sourceDriveUrl, rawOutline, goals,
     viewPermissionConfirmed: inputMode === "drive_link", enableDualTrack: body.enable_dual_track === true,

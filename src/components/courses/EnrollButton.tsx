@@ -29,11 +29,16 @@ export function EnrollButton({ slug, enrolled = false, compact = false, classNam
     );
   }
 
+  function signInToEnroll() {
+    try { sessionStorage.setItem("pl:enroll", slug); } catch { /* Confirm after sign-in if storage is disabled. */ }
+    router.push(`/login?enroll=${encodeURIComponent(slug)}`);
+  }
+
   async function enroll() {
     if (busy || isPending) return;
     setError(null);
     if (!session) {
-      router.push(`/login?enroll=${encodeURIComponent(slug)}`);
+      signInToEnroll();
       return;
     }
     setBusy(true);
@@ -44,14 +49,14 @@ export function EnrollButton({ slug, enrolled = false, compact = false, classNam
       });
       const payload = await response.json().catch(() => null);
       if (response.status === 401) {
-        router.push(`/login?enroll=${encodeURIComponent(slug)}`);
+        signInToEnroll();
         return;
       }
       if (!response.ok) {
         setError(payload?.error?.message ?? "Enrollment could not be completed.");
         return;
       }
-      router.push("/dashboard");
+      router.push(`/courses/${encodeURIComponent(slug)}`);
       router.refresh();
     } catch {
       setError("Enrollment could not be completed. Please try again.");

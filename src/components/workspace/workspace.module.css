@@ -219,3 +219,38 @@
   font: 600 .64rem/1.35 ui-monospace, monospace;
   letter-spacing: .02em;
 }
+
+.stage, .stageHeader, .itemButton, .rail, .module, .lockBadge, .submissionBox {
+  min-width: 0;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+.missionTitle, .moduleHeader, .drawer summary, .stage summary {
+  cursor: pointer;
+}
+.moduleHeader::before { content: "+"; color: #10b981; }
+.module[open] > .moduleHeader::before { content: "−"; }
+.moduleHeader > span:first-child { flex: 1; }
+.source, .submissionBox input {
+  display: block;
+  width: 100%;
+  min-width: 0;
+  padding: .65rem;
+  border-radius: 8px;
+  background: #09090b;
+  color: #f4f4f4;
+  border: 1px solid #303733;
+}
+.drawer {
+  position: fixed;
+  inset: 0 0 0 auto;
+  margin: 0;
+  padding: 1rem;
+  width: min(94vw, 380px);
+  height: 100dvh;
+  max-height: none;
+  color: #f4f4f4;
+  background: #09090b;
+  overflow: auto;
+}
+.drawer::backdrop { background: #000a; }

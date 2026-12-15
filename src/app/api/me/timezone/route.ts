@@ -1,4 +1,4 @@
-import { eq } from "drizzle-orm";
+import { and, eq, ne } from "drizzle-orm";
 import { db } from "@/db";
 import { user } from "@/db/schema";
 import { getSession } from "@/server/auth-guards";
@@ -9,7 +9,7 @@ export async function PATCH(request: Request) {
   if (!session) return apiError(401, "UNAUTHORIZED", "Sign in to continue.");
   const body = await request.json().catch(() => null);
   const timezone = body?.timezone;
-  if (typeof timezone !== "string" || !/^[A-Za-z]/.test(timezone)) {
+  if (typeof timezone !== "string" || timezone.length > 100 || !/^[A-Za-z]/.test(timezone)) {
     return apiError(400, "INVALID_TIMEZONE", "Supply an IANA timezone.");
   }
   try {
@@ -17,6 +17,6 @@ export async function PATCH(request: Request) {
   } catch {
     return apiError(400, "INVALID_TIMEZONE", "Supply an IANA timezone.");
   }
-  await db.update(user).set({ timezone }).where(eq(user.id, session.user.id));
+  await db.update(user).set({ timezone }).where(and(eq(user.id, session.user.id), ne(user.timezone, timezone)));
   return new Response(null, { status: 204 });
 }

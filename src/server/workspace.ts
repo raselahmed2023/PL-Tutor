@@ -1,10 +1,11 @@
-import { and, asc, desc, eq, gte, isNotNull } from "drizzle-orm";
+import { and, asc, desc, eq, isNotNull, isNull } from "drizzle-orm";
 import {
   assignments,
   assignmentSubmissions,
   classVideos,
   courses,
   db,
+  enrollments,
   itemProgress,
   lessonBookmarks,
   missions,
@@ -22,6 +23,8 @@ import {
   type HomeworkGateLock,
   type SequentialHomeworkItem,
 } from "./drip-engine";
+import { workspaceVideo } from "./workspace-video";
+import type { Playback } from "@/lib/playback";
 import { findActiveEnrollment, type SelectedTrack } from "./enrollment-service";
 
 export interface LearningInsights {
@@ -41,13 +44,7 @@ export type WorkspaceItemType =
   | "capstone"
   | "mock_interview";
 
-export interface WorkspaceVideo {
-  id: string;
-  orderIndex: number;
-  title: string;
-  youtubeVideoId: string;
-  durationSeconds: number;
-}
+export type WorkspaceVideo = ReturnType<typeof workspaceVideo>;
 
 export interface WorkspaceSubmission {
   id: string;
@@ -73,6 +70,7 @@ export interface WorkspaceAssignmentInfo {
 }
 
 export interface WorkspaceItemProgress {
+  playback: Playback | null;
   watchedSeconds: number;
   isCompleted: boolean;
   completedOnTime: boolean | null;
@@ -94,6 +92,7 @@ export interface WorkspaceItem {
   quiz: WorkspaceQuizInfo | null;
   assignment: WorkspaceAssignmentInfo | null;
   submission: WorkspaceSubmission | null;
+  submissionHistory: WorkspaceSubmission[];
   progress: WorkspaceItemProgress | null;
   bookmarked: boolean;
   unlocked: boolean;
@@ -147,7 +146,7 @@ export interface WorkspaceCourse {
 
 export interface WorkspaceData {
   course: WorkspaceCourse;
-  enrollment: { id: string; selectedTrack: SelectedTrack | null; startedAt: string };
+  enrollment: { id: string; activeItemId: string | null; completedAt: string | null; selectedTrack: SelectedTrack | null; startedAt: string };
   needsTrackSelection: boolean;
   gemsBalance: number;
   modules: WorkspaceModule[];
@@ -174,7 +173,7 @@ interface PacingItem {
 
 function activeTrack(course: WorkspaceCourse, selectedTrack: SelectedTrack | null) {
   if (!course.hasDualTrack) return null;
-  return selectedTrack ?? "industry";
+  return selectedTrack;
 }
 
 function isModuleInTrack(
@@ -192,7 +191,7 @@ interface ScheduleMaps {
   moduleGate: Map<string, boolean>;
 }
 
-function scheduleModules(
+export function scheduleModules(
   moduleList: PacingModule[],
   itemsByModule: Map<string, PacingItem[]>,
   options: {
@@ -213,18 +212,20 @@ function scheduleModules(
   for (const mod of moduleList) {
     const items = [...(itemsByModule.get(mod.id) ?? [])].sort((a, b) => a.orderIndex - b.orderIndex);
     let lastClassUnlock: Date | null = null;
+    let firstClassUnlock: Date | null = null;
     for (const item of items) {
       if (item.itemType === "class" || item.itemType === "conceptual_session") {
         ordinal += 1;
         const early = (options.earlyByItem.get(item.id) ?? 0) as EarlyUnlockHours;
         const unlock = computeUnlockAt(ordinal, options.startedAt, options.timeZone, early);
         itemUnlock.set(item.id, unlock);
+        firstClassUnlock ??= unlock;
         lastClassUnlock = unlock;
       } else if (lastClassUnlock) {
         itemUnlock.set(item.id, lastClassUnlock);
       }
     }
-    const baseline = lastClassUnlock
+    const baseline = firstClassUnlock
       ?? computeUnlockAt(Math.max(ordinal, 1), options.startedAt, options.timeZone);
     for (const item of items) {
       if (!itemUnlock.has(item.id)) itemUnlock.set(item.id, baseline);
@@ -270,7 +271,7 @@ export async function getWorkspace(userId: string, slug: string): Promise<Worksp
     isBonusReward: missions.isBonusReward,
   }).from(missions).where(eq(missions.courseId, course.id))
     .orderBy(asc(missions.orderIndex), asc(missions.id));
-  const missionById = new Map(courseMissions.map((mission) => [mission.id, mission]));
+  const missionById = new Map(courseMissions.map((mission) => [mission.id, { ...mission, isBonusReward: mission.isBonusReward || mission.trackKey === "bonus" }]));
 
   const courseModules = await db.select({
     id: modules.id,
@@ -297,17 +298,10 @@ export async function getWorkspace(userId: string, slug: string): Promise<Worksp
     .where(eq(modules.courseId, course.id))
     .orderBy(asc(modules.orderIndex), asc(moduleItems.orderIndex));
 
-  const videoRows = await db.select({
-    id: classVideos.id,
-    moduleItemId: classVideos.moduleItemId,
-    orderIndex: classVideos.orderIndex,
-    title: classVideos.title,
-    youtubeVideoId: classVideos.youtubeVideoId,
-    durationSeconds: classVideos.durationSeconds,
-  }).from(classVideos)
+  const videoRows = await db.select({ video: classVideos }).from(classVideos)
     .innerJoin(moduleItems, eq(moduleItems.id, classVideos.moduleItemId))
     .innerJoin(modules, eq(modules.id, moduleItems.moduleId))
-    .where(and(eq(modules.courseId, course.id),eq(classVideos.youtubeStatus,"active")))
+    .where(eq(modules.courseId, course.id))
     .orderBy(asc(classVideos.orderIndex), asc(classVideos.id));
 
   const quizRows = await db.select({
@@ -332,6 +326,7 @@ export async function getWorkspace(userId: string, slug: string): Promise<Worksp
 
   const progressRows = await db.select({
     moduleItemId: itemProgress.moduleItemId,
+    playback: itemProgress.playback,
     watchedSeconds: itemProgress.watchedSeconds,
     isCompleted: itemProgress.isCompleted,
     completedOnTime: itemProgress.completedOnTime,
@@ -360,12 +355,12 @@ export async function getWorkspace(userId: string, slug: string): Promise<Worksp
     createdAt: assignmentSubmissions.createdAt,
   }).from(assignmentSubmissions)
     .innerJoin(assignments, eq(assignments.id, assignmentSubmissions.assignmentId))
-    .where(and(eq(assignmentSubmissions.userId, userId), gte(assignmentSubmissions.createdAt, enrollment.startedAt), eq(assignments.courseId, course.id)))
+    .where(and(eq(assignmentSubmissions.userId, userId), eq(assignmentSubmissions.enrollmentId, enrollment.id), eq(assignments.courseId, course.id)))
     .orderBy(desc(assignmentSubmissions.createdAt), desc(assignmentSubmissions.id));
   const latestSubmission = new Map<string, WorkspaceSubmission>();
+  const submissionHistory = new Map<string, WorkspaceSubmission[]>();
   for (const row of submissionRows) {
-    if (!latestSubmission.has(row.assignmentId)) {
-      latestSubmission.set(row.assignmentId, {
+      const entry = {
         id: row.id,
         submissionUrl: row.submissionUrl,
         demoUrl: row.demoUrl,
@@ -374,22 +369,18 @@ export async function getWorkspace(userId: string, slug: string): Promise<Worksp
         feedback: typeof row.feedback === "object" && row.feedback && "admin_feedback" in row.feedback && typeof row.feedback.admin_feedback === "string" ? row.feedback.admin_feedback : null,
         adminStatus: row.adminStatus,
         createdAt: row.createdAt.toISOString(),
-      });
-    }
+      };
+      if (!latestSubmission.has(row.assignmentId)) latestSubmission.set(row.assignmentId, entry);
+      const history = submissionHistory.get(row.assignmentId) ?? [];
+      history.push(entry);
+      submissionHistory.set(row.assignmentId, history);
   }
 
   const videosByItem = new Map<string, WorkspaceVideo[]>();
-  for (const video of videoRows) {
-    const list = videosByItem.get(video.moduleItemId);
-    const entry: WorkspaceVideo = {
-      id: video.id,
-      orderIndex: video.orderIndex,
-      title: video.title,
-      youtubeVideoId: video.youtubeVideoId,
-      durationSeconds: video.durationSeconds,
-    };
-    if (list) list.push(entry);
-    else videosByItem.set(video.moduleItemId, [entry]);
+  for (const { video } of videoRows) {
+    const list = videosByItem.get(video.moduleItemId) ?? [];
+    list.push(workspaceVideo(video));
+    videosByItem.set(video.moduleItemId, list);
   }
   const quizByItem = new Map(quizRows.map((row) => [row.moduleItemId, { id: row.id, passThreshold: row.passThreshold }]));
   const assignmentByItem = new Map(assignmentRows.map((row) => [row.moduleItemId, {
@@ -439,7 +430,7 @@ export async function getWorkspace(userId: string, slug: string): Promise<Worksp
     })));
   }
 
-  const submittedAssignmentIds = new Set([...latestSubmission].filter(([,s])=>s.adminStatus !== "revision_requested").map(([id])=>id));
+  const submittedAssignmentIds = new Set([...latestSubmission].filter(([,s])=>s.adminStatus === "approved").map(([id])=>id));
   const coreHomeworkGate = computeSequentialHomeworkGate(coreModules, gateItemsByModule, submittedAssignmentIds);
   const bonusHomeworkGate = computeSequentialHomeworkGate(bonusModules, gateItemsByModule, submittedAssignmentIds);
   const homeworkLockByItem = new Map([...coreHomeworkGate.lockByItemId, ...bonusHomeworkGate.lockByItemId]);
@@ -492,16 +483,18 @@ export async function getWorkspace(userId: string, slug: string): Promise<Worksp
         itemType: item.itemType as WorkspaceItemType,
         orderIndex: item.orderIndex,
         targetDurationMinutes: item.targetDurationMinutes,
-        topicBullets: item.topicBullets ?? [],
-        learningInsights: item.learningInsights ?? null,
-        instructionMarkdown: item.instructionMarkdown ?? null,
-        pluginData: item.pluginData ?? null,
+        topicBullets: itemIsUnlocked ? item.topicBullets ?? [] : [],
+        learningInsights: itemIsUnlocked ? item.learningInsights ?? null : null,
+        instructionMarkdown: itemIsUnlocked ? item.instructionMarkdown ?? null : null,
+        pluginData: itemIsUnlocked ? item.pluginData ?? null : null,
         videos: itemIsUnlocked ? videosByItem.get(item.id) ?? [] : [],
         quiz,
-        assignment,
+        assignment: itemIsUnlocked ? assignment : null,
+        submissionHistory: assignment ? submissionHistory.get(assignment.id) ?? [] : [],
         submission: assignment ? latestSubmission.get(assignment.id) ?? null : null,
         progress: progress
           ? {
+              playback: progress.playback,
               watchedSeconds: progress.watchedSeconds,
               isCompleted: progress.isCompleted,
               completedOnTime: progress.completedOnTime,
@@ -552,6 +545,8 @@ export async function getWorkspace(userId: string, slug: string): Promise<Worksp
       course,
       enrollment: {
         id: enrollment.id,
+        activeItemId: enrollment.activeItemId,
+        completedAt: enrollment.completedAt?.toISOString() ?? null,
         selectedTrack: enrollment.selectedTrack,
         startedAt: enrollment.startedAt.toISOString(),
       },
@@ -576,107 +571,71 @@ export interface ItemSchedule {
   itemType: WorkspaceItemType;
   unlockAt: Date;
   hasDualTrack: boolean;
+  maxPlaybackSpeed: number;
   homeworkLock: HomeworkGateLock | null;
 }
 
 export async function getItemSchedule(userId: string, itemId: string): Promise<ItemSchedule | null> {
   const [row] = await db.select({
-    id: moduleItems.id,
-    itemType: moduleItems.itemType,
-    moduleId: moduleItems.moduleId,
-    courseId: modules.courseId,
-    missionId: modules.missionId,
-  }).from(moduleItems).innerJoin(modules, eq(modules.id, moduleItems.moduleId))
-    .where(eq(moduleItems.id, itemId)).limit(1);
-  if (!row) return null;
-
-  const enrollment = await findActiveEnrollment(userId, row.courseId);
-  if (!enrollment) return null;
-
-  const [course] = await db.select({ hasDualTrack: courses.hasDualTrack, slug: courses.slug }).from(courses)
-    .where(and(eq(courses.id, row.courseId),eq(courses.isPublished,true)));
-  if (!course) return null;
-  const [learner] = await db.select({ timezone: user.timezone }).from(user).where(eq(user.id, userId));
-  const timeZone = safeTimeZone(learner?.timezone);
-
-  const courseMissions = await db.select({
-    id: missions.id, trackKey: missions.trackKey, isBonusReward: missions.isBonusReward,
-  }).from(missions).where(eq(missions.courseId, row.courseId));
-  const missionById = new Map(courseMissions.map((mission) => [mission.id, mission]));
-  const track: SelectedTrack | null = course?.hasDualTrack ? enrollment.selectedTrack ?? "industry" : null;
-
-  const courseModules = await db.select({
-    id: modules.id, missionId: modules.missionId, orderIndex: modules.orderIndex,
-  }).from(modules).where(eq(modules.courseId, row.courseId)).orderBy(asc(modules.orderIndex));
-  const itemRows = await db.select({
-    id: moduleItems.id,
-    moduleId: moduleItems.moduleId,
-    itemType: moduleItems.itemType,
-    title: moduleItems.title,
-    orderIndex: moduleItems.orderIndex,
-  }).from(moduleItems).innerJoin(modules, eq(modules.id, moduleItems.moduleId))
-    .where(eq(modules.courseId, row.courseId))
-    .orderBy(asc(modules.orderIndex), asc(moduleItems.orderIndex));
-  const assignmentRows = await db.select({
-    id: assignments.id,
-    moduleItemId: assignments.moduleItemId,
-  }).from(assignments)
-    .innerJoin(moduleItems, eq(moduleItems.id, assignments.moduleItemId))
+    itemType: moduleItems.itemType, moduleId: modules.id,
+    courseId: courses.id, slug: courses.slug, hasDualTrack: courses.hasDualTrack,
+    maxPlaybackSpeed: courses.maxPlaybackSpeed, timezone: user.timezone,
+    enrollmentId: enrollments.id, selectedTrack: enrollments.selectedTrack, startedAt: enrollments.startedAt,
+  }).from(moduleItems)
     .innerJoin(modules, eq(modules.id, moduleItems.moduleId))
-    .where(eq(modules.courseId, row.courseId));
-  const assignmentIdByItem = new Map(assignmentRows.map((entry) => [entry.moduleItemId, entry.id]));
-  const submissionRows = await db.selectDistinctOn([assignmentSubmissions.assignmentId],{ assignmentId: assignmentSubmissions.assignmentId, status:assignmentSubmissions.adminStatus })
-    .from(assignmentSubmissions)
-    .innerJoin(assignments, eq(assignments.id, assignmentSubmissions.assignmentId))
-    .where(and(eq(assignmentSubmissions.userId, userId), gte(assignmentSubmissions.createdAt, enrollment.startedAt), eq(assignments.courseId, row.courseId)))
-    .orderBy(assignmentSubmissions.assignmentId,desc(assignmentSubmissions.createdAt),desc(assignmentSubmissions.id));
-  const submittedAssignmentIds = new Set(submissionRows.filter(s=>s.status !== "revision_requested").map((entry) => entry.assignmentId));
-  const earlyRows = await db.select({
-    moduleItemId: itemProgress.moduleItemId, earlyUnlockHours: itemProgress.earlyUnlockHours,
-  }).from(itemProgress).where(eq(itemProgress.enrollmentId, enrollment.id));
-  const passedRows = await db.select({ moduleId: moduleProgress.moduleId, quizPassedAt: moduleProgress.quizPassedAt })
-    .from(moduleProgress).where(eq(moduleProgress.enrollmentId, enrollment.id));
-  const passedModules = new Set(passedRows.filter((m) => m.quizPassedAt !== null).map((m) => m.moduleId));
-
-  const included = courseModules.filter((module) =>
-    isModuleInTrack(module.missionId ? missionById.get(module.missionId) : undefined, track));
-  const coreModules = included.filter((module) => !missionById.get(module.missionId ?? "")?.isBonusReward);
-  const bonusModules = included.filter((module) => missionById.get(module.missionId ?? "")?.isBonusReward);
-  const itemsByModule = new Map<string, PacingItem[]>();
-  const gateItemsByModule = new Map<string, SequentialHomeworkItem[]>();
+    .innerJoin(courses, eq(courses.id, modules.courseId))
+    .innerJoin(enrollments, eq(enrollments.courseId, courses.id))
+    .innerJoin(user, eq(user.id, enrollments.userId))
+    .where(and(eq(moduleItems.id, itemId), eq(user.id, userId), isNull(enrollments.softCancelledAt), eq(courses.isPublished, true))).limit(1);
+  if (!row) return null;
+  const timeZone = safeTimeZone(row.timezone);
+  // This path runs for every playback heartbeat. Fetch only pacing data, never video metadata or quiz banks.
+  const [itemRows, submissionRows] = await Promise.all([
+    db.select({
+      id: moduleItems.id, itemType: moduleItems.itemType, title: moduleItems.title, orderIndex: moduleItems.orderIndex,
+      moduleId: modules.id, moduleOrder: modules.orderIndex, missionId: modules.missionId,
+      track: missions.trackKey, isBonusReward: missions.isBonusReward, assignmentId: assignments.id,
+      early: itemProgress.earlyUnlockHours, passedAt: moduleProgress.quizPassedAt,
+    }).from(moduleItems)
+      .innerJoin(modules, eq(modules.id, moduleItems.moduleId))
+      .leftJoin(missions, eq(missions.id, modules.missionId))
+      .leftJoin(assignments, eq(assignments.moduleItemId, moduleItems.id))
+      .leftJoin(itemProgress, and(eq(itemProgress.enrollmentId, row.enrollmentId), eq(itemProgress.moduleItemId, moduleItems.id)))
+      .leftJoin(moduleProgress, and(eq(moduleProgress.enrollmentId, row.enrollmentId), eq(moduleProgress.moduleId, modules.id)))
+      .where(eq(modules.courseId, row.courseId))
+      .orderBy(asc(modules.orderIndex), asc(moduleItems.orderIndex)),
+    db.selectDistinctOn([assignmentSubmissions.assignmentId], {
+      assignmentId: assignmentSubmissions.assignmentId, status: assignmentSubmissions.adminStatus,
+    }).from(assignmentSubmissions)
+      .where(and(eq(assignmentSubmissions.userId, userId), eq(assignmentSubmissions.enrollmentId, row.enrollmentId)))
+      .orderBy(assignmentSubmissions.assignmentId, desc(assignmentSubmissions.createdAt), desc(assignmentSubmissions.id)),
+  ]);
+  const approvedIds = new Set(submissionRows.filter(s => s.status === "approved").map(entry => entry.assignmentId));
+  const track = row.hasDualTrack ? row.selectedTrack : null;
+  const coreModules: (PacingModule & {orderIndex:number})[] = [];
+  const bonusModules: typeof coreModules = [];
+  const itemsByModule = new Map<string, (SequentialHomeworkItem & PacingItem)[]>();
+  const earlyByItem = new Map<string, number>();
+  const passedModules = new Set<string>();
   for (const item of itemRows) {
-    const assignmentId = assignmentIdByItem.get(item.id) ?? null;
-    const list = itemsByModule.get(item.moduleId);
-    const entry = {
-      id: item.id,
-      itemType: item.itemType,
-      title: item.title,
-      orderIndex: item.orderIndex,
-      assignmentId,
-    };
-    if (list) list.push(entry);
-    else itemsByModule.set(item.moduleId, [entry]);
-    const gateList = gateItemsByModule.get(item.moduleId);
-    const gateEntry = {
-      id: item.id,
-      moduleId: item.moduleId,
-      orderIndex: item.orderIndex,
-      itemType: item.itemType,
-      title: item.title,
-      assignmentId,
-    };
-    if (gateList) gateList.push(gateEntry);
-    else gateItemsByModule.set(item.moduleId, [gateEntry]);
+    const bonus = item.isBonusReward === true || item.track === "bonus";
+    if (!isModuleInTrack({ trackKey: item.track ?? "shared", isBonusReward: bonus }, track)) continue;
+    if (item.passedAt) passedModules.add(item.moduleId);
+    if (item.early) earlyByItem.set(item.id, item.early);
+    if (!itemsByModule.has(item.moduleId)) {
+      (bonus ? bonusModules : coreModules).push({ id:item.moduleId, missionId:item.missionId, orderIndex:item.moduleOrder });
+      itemsByModule.set(item.moduleId, []);
+    }
+    itemsByModule.get(item.moduleId)!.push(item);
   }
-  const earlyByItem = new Map(earlyRows.map((r) => [r.moduleItemId, r.earlyUnlockHours]));
-  const coreHomeworkGate = computeSequentialHomeworkGate(coreModules, gateItemsByModule, submittedAssignmentIds);
-  const bonusHomeworkGate = computeSequentialHomeworkGate(bonusModules, gateItemsByModule, submittedAssignmentIds);
+  const coreHomeworkGate = computeSequentialHomeworkGate(coreModules, itemsByModule, approvedIds);
+  const bonusHomeworkGate = computeSequentialHomeworkGate(bonusModules, itemsByModule, approvedIds);
 
   const core = scheduleModules(coreModules, itemsByModule, {
-    startedAt: enrollment.startedAt, timeZone, earlyByItem, passedModules,
+    startedAt: row.startedAt, timeZone, earlyByItem, passedModules,
   });
   const bonus = scheduleModules(bonusModules, itemsByModule, {
-    startedAt: enrollment.startedAt, timeZone, earlyByItem, passedModules,
+    startedAt: row.startedAt, timeZone, earlyByItem, passedModules,
     startOrdinal: core.classCount, ignoreGate: true,
   });
   const unlockAt = core.itemUnlock.get(itemId) ?? bonus.itemUnlock.get(itemId);
@@ -686,14 +645,20 @@ export async function getItemSchedule(userId: string, itemId: string): Promise<I
     ?? null;
 
   return {
-    enrollmentId: enrollment.id,
+    enrollmentId: row.enrollmentId,
     courseId: row.courseId,
-    courseSlug: course?.slug ?? "",
+    courseSlug: row.slug,
     itemType: row.itemType as WorkspaceItemType,
     unlockAt,
-    hasDualTrack: course?.hasDualTrack ?? false,
+    hasDualTrack: row.hasDualTrack,
+    maxPlaybackSpeed: row.maxPlaybackSpeed,
     homeworkLock,
   };
+}
+
+export async function canAccessStudyTools(userId: string, itemId: string) {
+  const access = await getItemSchedule(userId, itemId);
+  return !!access && access.itemType !== "quiz" && !access.homeworkLock && access.unlockAt.getTime() <= Date.now();
 }
 
 export async function getCourseBySlugForEnrollment(slug: string) {

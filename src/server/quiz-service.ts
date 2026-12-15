@@ -3,6 +3,11 @@ export interface BankQuestion {
   prompt: string;
   options: string[];
   correctIndex: number;
+  explanation?: string;
+  difficulty?: string;
+  topic?: string;
+  objective?: string;
+  skill?: string;
 }
 
 export type AttemptQuestion = BankQuestion;
@@ -36,8 +41,7 @@ export function buildSnapshot(bank: BankQuestion[]): AttemptQuestion[] {
   return shuffle(bank).map((question) => {
     const order = shuffle(question.options.map((_, index) => index));
     return {
-      id: question.id,
-      prompt: question.prompt,
+      ...question,
       options: order.map((index) => question.options[index]),
       correctIndex: order.indexOf(question.correctIndex),
     };
@@ -59,4 +63,19 @@ export function gradeSnapshot(snapshot: AttemptQuestion[], answers: Record<strin
 
 export function publicQuestions(snapshot: AttemptQuestion[]) {
   return snapshot.map((question) => ({ id: question.id, prompt: question.prompt, options: question.options }));
+}
+
+export const QUIZ_DURATION_MS = 20 * 60 * 1000;
+export const QUIZ_COOLDOWN_MS = 10 * 60 * 1000;
+
+export function validCheckpoint(bank: BankQuestion[]) {
+  return bank.length === 20
+    && new Set(bank.map(question => question.id)).size === 20
+    && new Set(bank.map(question => question.prompt.trim().toLowerCase())).size === 20
+    && bank.every(question => new Set(question.options.map(option => option.trim().toLowerCase())).size === question.options.length);
+}
+
+export function quizExpiry(start: Date) {
+  const deadline = start.getTime() + QUIZ_DURATION_MS;
+  return { deadline, cooldownUntil: new Date(deadline + QUIZ_COOLDOWN_MS) };
 }

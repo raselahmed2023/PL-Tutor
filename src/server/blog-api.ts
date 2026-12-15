@@ -6,7 +6,7 @@ export function checkBlogMutation(request: Request) {
   if (origin && (!URL.canParse(origin) || new URL(origin).host !== host)) {
     return apiError(403, "FORBIDDEN", "Submit this request from PL Academy.");
   }
-  if (request.method === "POST" && request.headers.get("content-type")?.split(";")[0].trim().toLowerCase() !== "application/json") {
+  if (["POST", "PATCH"].includes(request.method) && request.headers.get("content-type")?.split(";")[0].trim().toLowerCase() !== "application/json") {
     return apiError(415, "UNSUPPORTED_MEDIA_TYPE", "Send a JSON object.");
   }
 }

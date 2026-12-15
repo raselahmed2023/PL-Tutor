@@ -1,14 +1,18 @@
 import Link from "next/link";
 import { DailyNewsWire } from "@/components/blog/DailyNewsWire";
+import { Pagination } from "@/components/blog/Pagination";
+import { pageNumber, pageOf } from "@/lib/pagination";
 import styles from "@/components/blog/editorial.module.css";
 import { getDailyNews, isNewsTopic, newsTopics } from "@/server/news-aggregator";
 
 export const metadata = { title: "Daily News | PL Academy" };
 
 export default async function Page({ searchParams }: PageProps<"/news">) {
-  const value = (await searchParams).topic;
+  const { topic: value, page: rawPage } = await searchParams;
+  const page = pageNumber(rawPage);
   const topic = typeof value === "string" && isNewsTopic(value) ? value : "All";
   const briefing = await getDailyNews(topic);
+  const articles = pageOf(briefing.articles, page);
   return (
     <main className={styles.page} data-allow-copy="true">
       <header className={styles.heading}>
@@ -27,11 +31,12 @@ export default async function Page({ searchParams }: PageProps<"/news">) {
         ))}
       </nav>
       <section aria-label="Headlines" className="mt-6">
-        {briefing.articles.length > 0 ? (
-          <DailyNewsWire articles={briefing.articles} />
+        {articles.items.length > 0 ? (
+          <DailyNewsWire articles={articles.items} />
         ) : (
           <p className={styles.status}>No headlines are available yet.</p>
         )}
+        <Pagination path={topic === "All" ? "/news" : "/news?topic=" + encodeURIComponent(topic)} page={page} hasMore={articles.hasMore}/>
         {briefing.unavailable_sources.length > 0 && (
           <p className={styles.status} role="status">
             These feeds are temporarily unavailable:{" "}

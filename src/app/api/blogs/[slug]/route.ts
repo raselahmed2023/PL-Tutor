@@ -2,8 +2,32 @@ import { revalidatePath } from "next/cache";
 import { blogFeeds } from "@/lib/blog";
 import { apiError } from "@/server/api-skeleton";
 import { getSession } from "@/server/auth-guards";
-import { blogUnavailable, checkBlogMutation } from "@/server/blog-api";
-import { deleteBlogPost, getBlogPost } from "@/server/blogs";
+import { blogUnavailable, checkBlogMutation, readJsonObject } from "@/server/blog-api";
+import { deleteBlogPost, editBlogPost, getBlogPost, readBlogPost } from "@/server/blogs";
+import { checkLimit } from "@/server/api-limit";
+
+export async function PATCH(request: Request, { params }: RouteContext<"/api/blogs/[slug]">) {
+  const session = await getSession();
+  if (!session) return apiError(401, "UNAUTHORIZED", "Sign in to edit your article.");
+  const invalid = checkBlogMutation(request);
+  if (invalid) return invalid;
+  const input = await readJsonObject(request);
+  const post = input && readBlogPost(input);
+  if (!post) return apiError(400, "INVALID_POST", "Check the title, article text and tags.");
+  if (post.category === "admin_update" && session.user.role !== "admin") {
+    return apiError(403, "FORBIDDEN", "Only administrators may edit official articles.");
+  }
+  const limited = await checkLimit(session.user.id, "post");
+  if (limited) return limited;
+  const { slug } = await params;
+  try {
+    const updated = await editBlogPost(slug, session.user.id, post);
+    if (!updated) return apiError(404, "POST_NOT_FOUND", "This article is unavailable for editing.");
+    revalidatePath(blogFeeds[post.category].path);
+    revalidatePath(`/blog/${slug}`);
+    return Response.json(updated);
+  } catch { return blogUnavailable(); }
+}
 
 export async function GET(_request: Request, { params }: RouteContext<"/api/blogs/[slug]">) {
   const { slug } = await params;

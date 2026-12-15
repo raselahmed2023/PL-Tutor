@@ -32,33 +32,51 @@ function jsonPost(body: object): RequestInit {
   return { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) };
 }
 
-export function PostComposer({ category }: { category: BlogCategory }) {
+type EditablePost = { slug: string; title: string; content_md: string; tags: string[] };
+
+export function PostComposer({ category, post }: { category: BlogCategory; post?: EditablePost }) {
   const router = useRouter();
   const { submit, pending, error } = useBlogMutation();
   function publish(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
     const fields = new FormData(event.currentTarget);
     const tags = String(fields.get("tags") ?? "").split(",").map((tag) => tag.trim()).filter(Boolean);
-    void submit("/api/blogs", jsonPost({
-      category, title: fields.get("title"), content_md: fields.get("content"), tags,
-    }), async (response) => {
+    const form = event.currentTarget;
+    const url = post ? "/api/blogs/" + encodeURIComponent(post.slug) : "/api/blogs";
+    const body = jsonPost({ category, title: fields.get("title"), content_md: fields.get("content"), tags });
+    void submit(url, { ...body, method: post ? "PATCH" : "POST" }, async (response) => {
       const { slug } = await response.json();
-      router.push(`/blog/${encodeURIComponent(slug)}`);
+      form.closest("details")?.removeAttribute("open");
+      if (!post) router.push(`/blog/${encodeURIComponent(slug)}`);
       router.refresh();
     });
   }
   return (
     <details className={styles.composer}>
-      <summary className={styles.button}>+ Write Post</summary>
+      <summary className={styles.button}>{post ? "Edit article" : "+ Write Post"}</summary>
       <form onSubmit={publish} className={styles.form}>
-        <label>Title<input name="title" required maxLength={200} /></label>
-        <label>Article<textarea name="content" required rows={9} maxLength={64000} placeholder="Write your article. Markdown is supported." /></label>
-        <label>Tags <span>(optional, comma-separated)</span><input name="tags" /></label>
+        <label>Title<input name="title" defaultValue={post?.title} required maxLength={200} /></label>
+        <label>Article<textarea name="content" defaultValue={post?.content_md} required rows={9} maxLength={64000} placeholder="Write your article. Markdown is supported." /></label>
+        <label>Tags <span>(optional, comma-separated)</span><input name="tags" defaultValue={post?.tags.join(", ")} /></label>
         {error && <p role="alert">{error}</p>}
-        <button className={styles.primary} disabled={pending}>{pending ? "Publishing…" : "Publish article"}</button>
+        <button className={styles.primary} disabled={pending}>{pending ? "Saving…" : post ? "Save changes" : "Publish article"}</button>
       </form>
     </details>
   );
+}
+
+export function RemoveComment({ slug, id }: { slug: string; id: string }) {
+  const router = useRouter();
+  const { submit, pending, error } = useBlogMutation();
+  function remove() {
+    if (!window.confirm("Permanently delete this comment?")) return;
+    void submit(`/api/blogs/${encodeURIComponent(slug)}/comments?id=${encodeURIComponent(id)}`,
+      { method: "DELETE" }, () => router.refresh());
+  }
+  return <>
+    <button onClick={remove} className={styles.delete} disabled={pending}>Delete comment</button>
+    {error && <p role="alert">{error}</p>}
+  </>;
 }
 
 export function CommentComposer({ slug }: { slug: string }) {
@@ -98,7 +116,7 @@ export function ArticleActions({ slug, category, canDelete }: { slug: string; ca
   function remove() {
     if (!window.confirm("Permanently delete this article and all its comments?")) return;
     void submit(`/api/blogs/${encodeURIComponent(slug)}`, { method: "DELETE" }, () => {
-      router.replace(blogFeeds[category].tabPath);
+      router.replace(blogFeeds[category].path);
       router.refresh();
     });
   }
