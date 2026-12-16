@@ -82,6 +82,7 @@ export function InlineQuizStage({
   const [terminated, setTerminated] = useState(false);
   const answersRef = useRef(answers);
   const submittedRef = useRef(false);
+  const serverOffset = useRef(0);
   useEffect(() => { answersRef.current = answers; }, [answers]);
 
   const active = Boolean(activeAttemptId && activeStartedAt && !result && !terminated);
@@ -144,9 +145,10 @@ export function InlineQuizStage({
     if (!active || !activeStartedAt) return;
     const deadline = new Date(activeStartedAt).getTime() + QUIZ_DURATION_SECONDS * 1000;
     const tick = () => {
-      const left = Math.max(0, Math.ceil((deadline - Date.now()) / 1000));
+      const left = Math.max(0, Math.ceil((deadline - Date.now() - serverOffset.current) / 1000));
       setRemaining(left);
-      if (left <= 0) void submitQuiz(true);
+      // Send in the final second so the answer body reaches the server before its hard deadline.
+      if (left <= 1) void submitQuiz(true);
     };
     tick();
     const interval = window.setInterval(tick, 250);
@@ -175,10 +177,11 @@ export function InlineQuizStage({
     setActiveAttemptId(null);
     setError(null);
     try {
+      const sentAt = Date.now();
       const response = await fetch(`/api/quizzes/${quizId}/start`, {
         method: "POST",
-
       });
+      const receivedAt = Date.now();
       const payload = await response.json().catch(() => null);
       if (!response.ok) {
         setError(payload?.cooldown_until ? "Retry after " + new Date(payload.cooldown_until).toLocaleTimeString() : payload?.error?.message ?? "The quiz could not be started.");
@@ -188,11 +191,13 @@ export function InlineQuizStage({
       const duration = typeof payload.duration_seconds === "number"
         ? payload.duration_seconds
         : QUIZ_DURATION_SECONDS;
+      const serverTime = Date.parse(payload.server_time);
+      serverOffset.current = Number.isFinite(serverTime) ? serverTime - (sentAt + receivedAt) / 2 : 0;
       setActiveAttemptId(payload.attempt_id);
       setActiveStartedAt(started);
       setQuestions(payload.questions ?? []);
       setThreshold(payload.pass_threshold ?? passThreshold);
-      setRemaining(duration);
+      setRemaining(Math.max(0, Math.ceil((Date.parse(started) + duration * 1000 - receivedAt - serverOffset.current) / 1000)));
       setAnswers({});
       submittedRef.current = false;
     } catch {

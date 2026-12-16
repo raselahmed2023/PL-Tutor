@@ -15,6 +15,9 @@ export async function POST(_request: Request, { params }: { params: Promise<{ id
     if (result.status === "already_approved") {
       return apiError(409, "REQUEST_ALREADY_APPROVED", "This request has already been approved.");
     }
+    if (result.status === "in_progress") {
+      return apiError(409, "REQUEST_IN_PROGRESS", "Generation is already in progress. Refresh to check its status.");
+    }
     if (result.status === "failed") {
       return apiError(502, "GENERATION_FAILED", result.message);
     }

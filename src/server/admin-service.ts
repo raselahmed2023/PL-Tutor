@@ -98,11 +98,16 @@ export async function startCourseGeneration(requestId: string, adminId?: string)
   if (!request) return { status: "not_found" } as const;
   if (request.status === "approved") return { status: "already_approved", request } as const;
 
-  if (request.status !== "generating") {
-    await db.update(courseRequests).set({ status: "generating" }).where(eq(courseRequests.id, requestId));
+  if (request.status === "generating") return { status:"in_progress" } as const;
+  if (process.env.NODE_ENV === "production" && !process.env.INNGEST_EVENT_KEY?.trim()) {
+    return { status:"failed", message:"Configure the course generation queue before starting a job." } as const;
   }
+  const [claim] = await db.update(courseRequests).set({ status: "generating" }).where(and(
+    eq(courseRequests.id, requestId), eq(courseRequests.status, request.status)
+  )).returning({ id:courseRequests.id });
+  if (!claim) return { status:"in_progress" } as const;
 
-  const devServerRunning = await isInngestDevServerRunning();
+  const devServerRunning = process.env.NODE_ENV !== "production" && await isInngestDevServerRunning();
   const shouldQueue = devServerRunning
     || process.env.INNGEST_ENABLE_JOBS === "true"
     || (process.env.NODE_ENV === "production" && Boolean(process.env.INNGEST_EVENT_KEY));
@@ -111,8 +116,12 @@ export async function startCourseGeneration(requestId: string, adminId?: string)
     try {
       await inngest.send({ name: "academy/course.generate", data: { requestId, adminId } });
       return { status: "queued", request: { ...request, status: "generating" } } as const;
-    } catch (error) {
-      console.error("Inngest event dispatch failed; running synchronous fallback.", requestId, error);
+    } catch {
+      if (process.env.NODE_ENV === "production") {
+        await db.update(courseRequests).set({status:request.status}).where(and(eq(courseRequests.id,requestId),eq(courseRequests.status,"generating")));
+        return { status:"failed", message:"Course generation could not be queued. Retry the request." } as const;
+      }
+      console.warn("Inngest dispatch failed. Running development fallback.");
     }
   }
 
@@ -129,11 +138,11 @@ export async function startCourseGeneration(requestId: string, adminId?: string)
       request: fresh ?? { ...request, status: "approved" },
       course: result.course,
     } as const;
-  } catch (error) {
-    console.error("Synchronous curriculum generation failed.", requestId, error);
+  } catch {
+    console.error("Synchronous curriculum generation failed.");
     return {
       status: "failed",
-      message: error instanceof Error ? error.message : "Course generation failed.",
+      message: "Course generation failed.",
     } as const;
   }
 }

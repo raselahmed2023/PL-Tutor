@@ -29,6 +29,47 @@ async function run() {
   if (action === "backup") return snapshot();
   const local = await localDatabase(dir, 55438, true);
   try {
+    if (action === "complete-checkpoints") {
+      const { completeCheckpoints } = await import("./complete-checkpoints");
+      return await completeCheckpoints(local.client, dir);
+    }
+    if (action === "checkpoints") {
+      const { prepareCheckpoints } = await import("./stage-checkpoints");
+      return await prepareCheckpoints(local.client, dir, args[0]);
+    }
+    if (action === "hold") {
+      // Withdraw only untouched automatic suggestions from this isolated draft copy.
+      if (!args.length || args.some(id => !/^[\w-]{11}$/.test(id))) throw Error("Expected proposal IDs.");
+      await local.client.query("BEGIN");
+      try {
+        const rows = (await local.client.query(`select v.*, i.sourcing, i.title as lesson
+          from class_videos v join module_items i on i.id=v.module_item_id
+          join modules m on i.module_id=m.id join courses c on c.id=m.course_id
+          where not c.is_published and i.id in
+          (select module_item_id from class_videos where youtube_video_id=any($1))
+          for update of c,i,v`,[args])).rows;
+        if (!rows.length || rows.some(r => r.sourcing?.status!=="selected" ||
+          typeof r.sourcing.searched !== "number" || !r.metadata?.estimated || r.metadata.approvedAt ||
+          r.metadata.reference || r.sourcing.coverageConfirmed || !args.includes(r.youtube_video_id))) {
+          throw Error("Specify each ID of a complete, unapproved search selection.");
+        }
+        writeFileSync(join(dir,"held-proposals-"+Date.now()+".json"), JSON.stringify(rows), { flag:"wx", mode:0o600 });
+        for (const id of new Set(rows.map(r=>r.module_item_id))) {
+          const group = rows.filter(r=>r.module_item_id===id);
+          const sourcing = { ...group[0].sourcing, status:"needs_review",
+            reason:"Playlist withdrawn after topic review. Find a closer lesson match.",
+            held:group.map(r => r.metadata), backups:[], candidates:[] };
+          await local.client.query("UPDATE module_items SET sourcing=$1 WHERE id=$2",[JSON.stringify(sourcing),id]);
+          await local.client.query("DELETE FROM class_videos WHERE id=any($1)",[group.map(r=>r.id)]);
+          console.log("Held for review:", group[0].lesson);
+        }
+        await local.client.query("COMMIT");
+      } catch (error) {
+        await local.client.query("ROLLBACK");
+        throw error;
+      }
+      return;
+    }
     if (action === "import") {
       if (!args[0] || basename(args[0]) !== args[0]) throw Error("Expected a catalog backup filename.");
       const data = JSON.parse(readFileSync(join(dir,args[0]), "utf8"));
@@ -43,8 +84,8 @@ async function run() {
       console.log("Imported", data.courses.length, "drafts, excluding learner and video rows.");
       return;
     }
-    const scripts:Record<string,string> = { source:"src/db/resync-youtube-links.ts", review:"src/db/course-review.ts", report:"scripts/catalog-report.ts", candidates:"scripts/recheck-catalog.ts" };
-    if (!Object.hasOwn(scripts,action)) throw Error("Use backup, import FILE, source [CODE], report FILE or review CODE.");
+    const scripts:Record<string,string> = { source:"src/db/resync-youtube-links.ts", review:"src/db/course-review.ts", report:"scripts/catalog-report.ts", candidates:"scripts/recheck-catalog.ts", academic:"scripts/academic-videos.ts" };
+    if (!Object.hasOwn(scripts,action)) throw Error("Expected backup, import, source, candidates, academic, checkpoints, report or review.");
     const child = spawn(process.execPath, ["--import","tsx",scripts[action],...args], { stdio:"inherit" });
     process.exitCode = await new Promise<number>((resolve) => child.on("exit", code => resolve(code ?? 1)));
   } finally { await local.close(); }

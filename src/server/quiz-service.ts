@@ -1,4 +1,5 @@
 export interface BankQuestion {
+  draft?: boolean;
   id: string;
   prompt: string;
   options: string[];
@@ -70,12 +71,13 @@ export const QUIZ_COOLDOWN_MS = 10 * 60 * 1000;
 
 export function validCheckpoint(bank: BankQuestion[]) {
   return bank.length === 20
+    && bank.every(question => question.draft !== true && !!question.id.trim() && !!question.prompt.trim())
     && new Set(bank.map(question => question.id)).size === 20
     && new Set(bank.map(question => question.prompt.trim().toLowerCase())).size === 20
     && bank.every(question => new Set(question.options.map(option => option.trim().toLowerCase())).size === question.options.length);
 }
 
-export function quizExpiry(start: Date) {
+export function quizExpiry(start: Date, nowMs = Date.now()) {
   const deadline = start.getTime() + QUIZ_DURATION_MS;
-  return { deadline, cooldownUntil: new Date(deadline + QUIZ_COOLDOWN_MS) };
+  return { deadline, expired: nowMs >= deadline, cooldownUntil: new Date(deadline + QUIZ_COOLDOWN_MS) };
 }

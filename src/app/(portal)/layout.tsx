@@ -1,6 +1,7 @@
 import Link from "next/link";
 import type { ReactNode } from "react";
 import { requirePageAccess } from "@/server/auth-guards";
+import { PortalNavigation } from "@/components/layout/PortalNavigation";
 
 export default async function Layout({ children }: { children: ReactNode }) {
   const session = await requirePageAccess();
@@ -11,15 +12,7 @@ export default async function Layout({ children }: { children: ReactNode }) {
           <Link href="/" className="text-lg font-semibold text-white">
             PL Academy <span className="text-[0.65rem] font-medium uppercase tracking-[0.2em] text-emerald-400">Portal</span>
           </Link>
-          <nav className="flex flex-wrap items-center gap-4 text-sm text-zinc-400" aria-label="Learner portal">
-            <Link href="/dashboard" className="transition hover:text-emerald-400">Dashboard</Link>
-            <Link href="/analytics" className="transition hover:text-emerald-400">Analytics</Link>
-            <Link href="/notifications" className="transition hover:text-emerald-400">Notifications</Link>
-            {session.user.role === "admin" && (
-              <Link href="/admin" className="transition hover:text-amber-400">Admin</Link>
-            )}
-            <span className="max-w-full break-all text-xs text-zinc-400">{session.user.name}</span>
-          </nav>
+          <PortalNavigation name={session.user.name} isAdmin={session.user.role === "admin"} />
         </div>
       </header>
       {children}

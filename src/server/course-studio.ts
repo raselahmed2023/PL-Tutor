@@ -3,6 +3,7 @@ import { assignments, classVideos, courses, db, missions, moduleItems, modules, 
 import { youtubeId, type StudioChange } from "@/lib/studio";
 import { assignmentKinds, courseQuality, validTeachingLanguage, type CourseReview } from "./course-quality";
 import { verifyVideo } from "./youtube-sourcer";
+import { hasVerifiedVideo } from "./video-verification";
 
 type Tx = Parameters<Parameters<typeof db.transaction>[0]>[0];
 type Lesson = CourseReview["lessons"][number];
@@ -95,7 +96,7 @@ async function approveVideos(tx: Tx, report: CourseReview, lesson: Lesson, langu
   const approvedAt = new Date().toISOString();
   for (const [i, video] of lesson.videos.entries()) {
     const data = video.metadata;
-    if (video.status !== "active" || !data?.verifiedAt || data.embeddable !== true || data.privacyStatus !== "public") {
+    if (video.status !== "active" || !hasVerifiedVideo(data, video.id, video.title, video.duration)) {
       throw new StudioError("Verify each video using a live YouTube check before approval.");
     }
     await tx.update(classVideos).set({

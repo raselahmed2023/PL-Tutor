@@ -3,6 +3,7 @@ import { z } from "zod";
 import { assignments, courses, db, enrollments, moduleItems, modules, quizAttempts } from "@/db";
 import { apiError } from "./api-skeleton";
 import { checkLimit } from "./api-limit";
+import { isAcademyRequest } from "./request-origin";
 import { getItemSchedule } from "./workspace";
 import { touModes, touSystemPrompt } from "./ai-router";
 
@@ -13,8 +14,7 @@ export const touRequest = z.object({
 });
 
 export async function authorizeTou(request: Request, userId: string, input: z.infer<typeof touRequest>, operation: "chat" | "voice") {
-  const origin = request.headers.get("origin");
-  if ((origin && origin !== new URL(request.url).origin) || request.headers.get("sec-fetch-site") === "cross-site") {
+  if (!isAcademyRequest(request)) {
     return { error: apiError(403, "FORBIDDEN", "Use the academy workspace.") };
   }
   const provider = request.headers.get("x-user-ai-provider");

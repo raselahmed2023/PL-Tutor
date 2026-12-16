@@ -19,8 +19,10 @@
     "db:stage": "node --import tsx scripts/staging.ts",
     "db:baseline": "node --import tsx src/db/baseline.ts",
     "test:journey": "node --import tsx scripts/learner-journey.ts",
+    "test:migrations": "node --import tsx scripts/verify-migrations.ts",
     "test:fixture": "node --import tsx scripts/fixture-server.ts --serve",
-    "test:viewports": "node --import tsx scripts/check-viewports.ts"
+    "test:viewports": "node --import tsx scripts/check-viewports.ts",
+    "test:portal": "node --import tsx scripts/check-portal.ts"
   },
   "dependencies": {
     "@ai-sdk/anthropic": "^4.0.120",
@@ -61,5 +63,16 @@
     "tailwindcss": "^4.1.0",
     "tsx": "^4.20.3",
     "typescript": "^5.9.2"
+  },
+  "overrides": {
+    "inngest": {
+      "zod": "$zod"
+    },
+    "gcp-metadata": {
+      "gaxios": "7.3.1"
+    },
+    "@esbuild-kit/core-utils": {
+      "esbuild": "0.25.12"
+    }
   }
 }

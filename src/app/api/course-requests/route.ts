@@ -4,6 +4,7 @@ import { getSession } from "@/server/auth-guards";
 import { apiError } from "@/server/api-skeleton";
 import { driveDocumentId } from "@/server/drive-link-parser";
 import { checkLimit } from "@/server/api-limit";
+import { isAcademyRequest } from "@/server/request-origin";
 
 function readText(value: unknown, maxLength: number) {
   if (typeof value !== "string") return null;
@@ -17,8 +18,7 @@ export async function POST(request: Request) {
   if (request.headers.get("content-type")?.split(";")[0].trim() !== "application/json") {
     return apiError(415, "UNSUPPORTED_MEDIA_TYPE", "Send the request as JSON.");
   }
-  const origin = request.headers.get("origin");
-  if (origin && origin !== new URL(request.url).origin) return apiError(403, "FORBIDDEN", "Use the academy request form.");
+  if (!isAcademyRequest(request)) return apiError(403, "FORBIDDEN", "Use the academy request form.");
   const body = await request.json().catch(() => null);
   const title = readText(body?.title, 180);
   const category = categories.enum.find(value => value === body?.category);

@@ -121,6 +121,8 @@
 }
 
 .panel {
+  min-width: 0;
+  overflow-wrap: anywhere;
   padding: 20px;
   border: 1px solid #27272a;
   border-radius: 16px;
@@ -181,7 +183,7 @@
   transition: transform 0.12s ease, outline-color 0.12s ease;
 }
 
-.cell:hover {
+.cell:hover, .cell:focus-visible {
   outline: 1px solid #fafafa;
   transform: scale(1.25);
   position: relative;
@@ -558,7 +560,7 @@
 
 @media (max-width: 940px) {
   .analysisGrid {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
 }
 

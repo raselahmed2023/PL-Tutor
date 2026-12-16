@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useRouter } from "next/navigation";
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { SyllabusRequest } from "@/components/home/SyllabusRequest";
 import { authClient } from "@/lib/auth-client";
 
@@ -78,6 +78,7 @@ export function DashboardClient({
   const router = useRouter();
   const [now, setNow] = useState(() => Date.now());
   const [cancelTarget, setCancelTarget] = useState<DashboardCourseCard | null>(null);
+  const cancelDialog = useRef<HTMLDialogElement>(null);
   const [cancelling, setCancelling] = useState(false);
   const [cancelError, setCancelError] = useState<string | null>(null);
 
@@ -87,10 +88,18 @@ export function DashboardClient({
   }, []);
 
   useEffect(() => {
+    const dialog = cancelDialog.current;
+    if (!cancelTarget || !dialog) return;
+    dialog.showModal();
+    return () => dialog.close();
+  }, [cancelTarget]);
+
+  useEffect(() => {
     if (initialTab === "request") {
-      window.setTimeout(() => {
+      const scroll = window.setTimeout(() => {
         document.getElementById("course-request")?.scrollIntoView({ behavior: "smooth", block: "start" });
       }, 150);
+      return () => window.clearTimeout(scroll);
     }
   }, [initialTab]);
 
@@ -274,20 +283,21 @@ export function DashboardClient({
         </section>
       </div>
 
-      <section id="course-request" className="mt-8">
+      <section className="mt-8">
         <SyllabusRequest />
       </section>
 
       {cancelTarget && (
-        <div className="fixed inset-0 z-50 grid place-items-center bg-black/75 p-4 backdrop-blur-sm" role="dialog" aria-modal="true" aria-label="Confirm soft cancel">
-          <div className="w-full max-w-md rounded-2xl border border-red-900/60 bg-[#111113] p-5 text-zinc-100">
-            <h2 className="text-lg font-semibold">Soft cancel {cancelTarget.title}?</h2>
+        <dialog ref={cancelDialog} aria-labelledby="cancel-title"
+          onCancel={event => { event.preventDefault(); if (!cancelling) setCancelTarget(null); }}
+          className="m-auto w-[calc(100%-2rem)] max-w-md rounded-2xl border border-red-900/60 bg-[#111113] p-5 text-zinc-100 backdrop:bg-black/75 backdrop:backdrop-blur-sm">
+            <h2 id="cancel-title" className="wrap-anywhere text-lg font-semibold">Soft cancel {cancelTarget.title}?</h2>
             <p className="mt-2 text-sm leading-relaxed text-zinc-400">
               This frees one of your 3 active focus slots immediately. Warning: if you re-enroll later, your progression resets to Day 1, Module 1.
             </p>
             {cancelError && <p className="mt-3 text-sm text-red-300" role="alert">{cancelError}</p>}
-            <div className="mt-5 flex justify-end gap-2">
-              <button type="button" className="rounded-lg border border-white/15 px-3 py-2 text-sm" onClick={() => setCancelTarget(null)}>
+            <div className="mt-5 flex flex-wrap justify-end gap-2">
+              <button type="button" disabled={cancelling} className="rounded-lg border border-white/15 px-3 py-2 text-sm" onClick={() => setCancelTarget(null)}>
                 Keep course
               </button>
               <button
@@ -299,8 +309,7 @@ export function DashboardClient({
                 {cancelling ? "Cancelling…" : "Confirm soft cancel"}
               </button>
             </div>
-          </div>
-        </div>
+        </dialog>
       )}
     </main>
   );

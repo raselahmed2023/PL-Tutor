@@ -1,6 +1,7 @@
 import { and, asc, eq, isNull, sql } from "drizzle-orm";
 import { courses, db, enrollments, moduleProgress, modules, user } from "@/db";
 import type { selectedTracks } from "@/db/schema/domains";
+import type { WorkspaceResult } from "./workspace";
 
 export const MAX_ACTIVE_COURSES = 3;
 export type SelectedTrack = (typeof selectedTracks.enum)[number];
@@ -88,17 +89,19 @@ export type TrackResult =
   | { status: "ok" }
   | { status: "not_enrolled" }
   | { status: "no_dual_track" }
+  | { status: "foundation_incomplete" }
   | { status: "invalid_track" };
 
-export async function setSelectedTrack(userId: string, slug: string, track: unknown): Promise<TrackResult> {
+export async function setSelectedTrack(userId: string, workspace: WorkspaceResult, track: unknown): Promise<TrackResult> {
   if (track !== "industry" && track !== "thesis") return { status: "invalid_track" };
-  const [course] = await db.select({ id: courses.id, hasDualTrack: courses.hasDualTrack }).from(courses)
-    .where(eq(courses.slug, slug)).limit(1);
-  if (!course) return { status: "not_enrolled" };
+  if (workspace.status !== "ok" || workspace.data.enrollment.completedAt) return { status: "not_enrolled" };
+  const { course, enrollment, canSelectTrack } = workspace.data;
   if (!course.hasDualTrack) return { status: "no_dual_track" };
+  if (!canSelectTrack) return { status: "foundation_incomplete" };
 
   const [updated] = await db.update(enrollments).set({ selectedTrack: track })
     .where(and(
+      eq(enrollments.id, enrollment.id),
       eq(enrollments.userId, userId),
       eq(enrollments.courseId, course.id),
       isNull(enrollments.completedAt),

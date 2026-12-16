@@ -1,8 +1,8 @@
 "use client";
 
 import Link from "next/link";
-import { usePathname, useRouter } from "next/navigation";
-import { useEffect, useRef, useState } from "react";
+import { usePathname, useRouter, useSearchParams } from "next/navigation";
+import { Suspense, useEffect, useRef, useState } from "react";
 import { useByokConfig } from "@/hooks/useByokConfig";
 import { authClient } from "@/lib/auth-client";
 import { AcademyEmblem } from "./AcademyEmblem";
@@ -26,6 +26,19 @@ interface ProfileSummary {
 }
 
 type ByokProvider = "gemini" | "openai" | "anthropic";
+
+function SignInLink({ path }: { path: string }) {
+  return (
+    <Link href={path === "/" ? "/login" : loginLink(path)} className="nav-account">
+      Sign in <span aria-hidden="true">↗</span>
+    </Link>
+  );
+}
+
+function SignInDestination({ pathname }: { pathname: string }) {
+  const params = useSearchParams().toString();
+  return <SignInLink path={pathname !== "/" && params ? pathname + "?" + params : pathname} />;
+}
 
 export function PublicNavbar() {
   const pathname = usePathname();
@@ -189,7 +202,9 @@ function Navigation() {
               )}
             </>
           ) : (
-            <Link href={pathname === "/" ? "/login" : loginLink(pathname)} className="nav-account">Sign in <span aria-hidden="true">↗</span></Link>
+            <Suspense fallback={<SignInLink path={pathname} />}>
+              <SignInDestination pathname={pathname} />
+            </Suspense>
           )}
         </div>
       </div>

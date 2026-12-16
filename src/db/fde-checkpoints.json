@@ -1,0 +1,520 @@
+{
+  "Getting Ready to Build": {
+    "cards": [
+      [
+        "Problem statement",
+        "a description of whose work is difficult, what happens and why it matters"
+      ],
+      [
+        "Success metric",
+        "a measurable outcome used to judge whether a change helped"
+      ],
+      [
+        "Feature branch",
+        "an isolated line of development for one change"
+      ],
+      [
+        "Pull request",
+        "a proposal to review and merge changes into another branch"
+      ],
+      [
+        "Deployment",
+        "the process of making a built application available in its target environment"
+      ],
+      [
+        "Browser",
+        "the application that renders a web page and runs its client scripts"
+      ],
+      [
+        "Web server",
+        "the service that receives HTTP requests and sends responses"
+      ],
+      [
+        "Repository",
+        "a project store with versioned files and their history"
+      ],
+      [
+        "Commit",
+        "a recorded snapshot of changes with a message and identifier"
+      ],
+      [
+        "Environment variable",
+        "a named configuration value supplied by the runtime environment"
+      ]
+    ],
+    "cases": [
+      "A customer asks for a chatbot. You first record that agents spend 20 minutes finding each refund policy. What have you begun drafting?",
+      "The support team wants median reply time below five minutes. What does the median reply time represent?",
+      "Two engineers need to experiment with different navigation designs without changing main. What should each create?",
+      "A colleague needs to compare your changes against main and comment before they go live. What should you open?",
+      "All checks passed. Which step makes the approved build available to customers?",
+      "A ticket includes a private access token and a short error message. What should an engineer share with a coding assistant to investigate a formatting bug?",
+      "A minimal example with synthetic values and a sanitized error",
+      "The full ticket including the token",
+      "A copy of the entire customer database",
+      "A small reproducible example isolates the formatting issue while keeping credentials and customer data private."
+    ],
+    "problem": [
+      "Before release, 100 cases took 12 minutes each on average. After release, the same number took 9 minutes each. How many staff-hours were saved?",
+      "5 hours",
+      "3 hours",
+      "30 hours",
+      "Each case saves three minutes. Three hundred minutes across the 100 cases equals five hours."
+    ],
+    "prior": [
+      "Which application lets you inspect the rendered page and its network requests using built-in developer tools?",
+      "An HTTP request reaches the service hosting a static page. Which component returns the HTML response?",
+      "You need the source files and a history of how they changed over six months. What project resource should you open?",
+      "You want to save a reviewed set of local changes as a named point in Git history. Which record do you create?",
+      "The same deployment artifact needs a different API base URL in each environment. Where can the runtime supply that configuration?"
+    ],
+    "topics": [
+      "Measuring time saved",
+      "Responsible use of a coding assistant"
+    ]
+  },
+  "Software Engineering Fundamentals": {
+    "cards": [
+      [
+        "Semantic HTML",
+        "using elements whose meaning describes the purpose of their content"
+      ],
+      [
+        "Flexbox",
+        "a layout model designed around a main axis and a cross axis"
+      ],
+      [
+        "CSS Grid",
+        "a layout model with explicit rows and columns"
+      ],
+      [
+        "Design token",
+        "a named design value shared across components"
+      ],
+      [
+        "Acceptance criterion",
+        "an observable condition that a feature must meet to be accepted"
+      ],
+      [
+        "HTML",
+        "the markup that describes the structure of a web document"
+      ],
+      [
+        "CSS",
+        "the rules that control presentation and layout"
+      ],
+      [
+        "JavaScript",
+        "the programming language used for browser interaction logic"
+      ],
+      [
+        "Alternative text",
+        "the text equivalent of a meaningful image"
+      ],
+      [
+        "Viewport",
+        "the browser area in which the document is displayed"
+      ]
+    ],
+    "cases": [
+      "A page uses generic containers throughout. You replace its main links container with a nav element and its primary content with main. What principle guides that change?",
+      "A toolbar should line up along one horizontal axis and distribute spare space between controls. Which layout model directly fits this one-dimensional task?",
+      "A gallery must align items down columns as well as across rows. Which layout model provides explicit tracks in both directions?",
+      "The brand accent changes once and all button themes update because they reference the same named color. What is the shared value called?",
+      "The design brief says, “At 320 px, submit must remain visible without horizontal scrolling.” What role does that statement play during review?",
+      "A box uses content-box sizing, width 200 px, left and right padding of 12 px each and a 2 px border on both sides. What is its border-box width?",
+      "228 px",
+      "224 px",
+      "200 px",
+      "Content width, two paddings and two borders total 200 + 24 + 4 = 228 px."
+    ],
+    "problem": [
+      "A design turns an ordinary div into a clickable menu toggle. It must work with a keyboard and announce whether its panel is open. Which replacement best meets both requirements?",
+      "A native button with an accurate aria-expanded state",
+      "A styled div with only a pointer click handler",
+      "A decorative image with the current state shown only by color",
+      "A native button supports keyboard activation. Updating aria-expanded exposes the current panel state to assistive technology."
+    ],
+    "prior": [
+      "Which document language would you edit to insert a heading before a list?",
+      "To change line height without changing document content, which language should you edit?",
+      "A button should update a counter after each click without reloading the page. Which browser language can handle the event?",
+      "An image contains a meaningful chart. Which image attribute's content should describe its essential message to someone who cannot see it?",
+      "When testing at 375 px, which visible browser region are you sizing?"
+    ],
+    "topics": [
+      "Accessible interaction",
+      "CSS box sizing"
+    ]
+  },
+  "Interactive Software Engineering": {
+    "cards": [
+      [
+        "Type narrowing",
+        "using a checked condition to refine a value’s possible types"
+      ],
+      [
+        "Runtime validation",
+        "checking an incoming value against a contract during execution"
+      ],
+      [
+        "Controlled input",
+        "a form control whose displayed value comes from application state"
+      ],
+      [
+        "Lifting state",
+        "moving shared state to the nearest common parent of its consumers"
+      ],
+      [
+        "Empty state",
+        "feedback shown when a successful request yields no records"
+      ],
+      [
+        "Union type",
+        "a type that permits any one of several declared alternatives"
+      ],
+      [
+        "Tuple",
+        "an array type whose positions have specified meanings and types"
+      ],
+      [
+        "Generic type parameter",
+        "a placeholder that connects related types across a reusable signature"
+      ],
+      [
+        "Prop",
+        "a value passed into a React component by its parent"
+      ],
+      [
+        "Event handler",
+        "a function invoked when a specified interaction occurs"
+      ]
+    ],
+    "cases": [
+      "A value can be a string or null. After checking it is non-null, the compiler permits string methods. Which mechanism made that possible?",
+      "A third-party response claims to contain an array, but actually contains an object. What should detect the mismatch before rendering?",
+      "A text field reads its value from React state, and its change event updates that state. Which form pattern does this illustrate?",
+      "A filter and a sibling results list must always agree on the selected category. What change lets their common parent own the selection?",
+      "The server replies successfully with an empty array. Which view should replace the loading spinner?",
+      "What does [0, 2, 3, 4].filter(x => x > 1).map(x => x * 2) produce in JavaScript?",
+      "[4, 6, 8]",
+      "[0, 4, 6, 8]",
+      "[2, 3, 4]",
+      "The filter retains 2, 3 and 4. The map then doubles each retained number."
+    ],
+    "problem": [
+      "Two requests search for “ca” and then “cat”. The second finishes first. How can the UI prevent the late first response from replacing the newer results?",
+      "Apply results only when their request identifier matches the latest search",
+      "Apply every response in arrival order",
+      "Clear the list whenever any request finishes",
+      "A monotonically assigned request identifier lets the component reject outdated responses, regardless of network timing."
+    ],
+    "prior": [
+      "A status field may hold exactly the strings “idle”, “loading” or “done”. Which type construction expresses these literal alternatives?",
+      "An ordered pair must contain a string at index zero and a number at index one. Which fixed-position type fits?",
+      "A reusable identity function should return exactly the input type for each invocation. What links its argument and result types?",
+      "The parent renders a child and supplies its caption through the caption attribute. What is that value to the child?",
+      "Which function should receive the submit event so it can validate a form before sending it?"
+    ],
+    "topics": [
+      "Stale response handling",
+      "Array transformations"
+    ]
+  },
+  "Full-Cycle Feature Development": {
+    "cards": [
+      [
+        "Server Component",
+        "a React component that renders on the server and can directly read private server resources"
+      ],
+      [
+        "Client Component",
+        "a React component that can use browser event handlers and local interactive state"
+      ],
+      [
+        "Route Handler",
+        "an App Router endpoint that responds to HTTP methods"
+      ],
+      [
+        "Shared layout",
+        "a persistent page wrapper reused across nested routes"
+      ],
+      [
+        "Error boundary",
+        "a component that presents fallback UI after a descendant fails to render"
+      ],
+      [
+        "Authentication",
+        "establishing the identity of a user"
+      ],
+      [
+        "Authorization",
+        "deciding whether an identified user may perform an action"
+      ],
+      [
+        "Session",
+        "a bounded period of authenticated interaction maintained across requests"
+      ],
+      [
+        "Callback URL",
+        "the destination where an identity provider returns the browser after sign-in"
+      ],
+      [
+        "Dynamic route segment",
+        "a variable portion of a route path such as a course slug"
+      ]
+    ],
+    "cases": [
+      "A page needs to load a public list from a database and has no browser interaction. Which component type can perform that private query without shipping its implementation to the browser?",
+      "A bookmark toggle needs an onClick handler and immediate local visual feedback. Which component type should own that interaction?",
+      "A mobile client needs a JSON response from GET /api/catalog. Which App Router file construct should implement the endpoint?",
+      "A sidebar should remain mounted while moving between sibling dashboard pages. Which App Router construct should wrap those pages?",
+      "A child chart throws during rendering. Which mechanism can present a retry view while keeping the surrounding navigation visible?",
+      "A public catalog page includes a private learner balance. What change avoids exposing one learner’s balance to another through shared page output?",
+      "Cache the public catalog separately and load the balance under the current authenticated identity",
+      "Cache the combined output once under a single shared key",
+      "Send every learner's balance and hide unrelated rows with CSS",
+      "Only the public data is identical for every visitor. The personal value must be scoped to the current learner."
+    ],
+    "problem": [
+      "A feature must let a learner edit only their own profile. Which acceptance test most directly checks that the write is correctly restricted?",
+      "Verify that the owner can save and that a different learner cannot change that same record",
+      "Verify only that a signed-in learner sees a Save button",
+      "Verify that the profile renders in a narrow browser window",
+      "The two identities exercise both the permitted and denied path for the same record. Checking the UI alone cannot confirm server enforcement."
+    ],
+    "prior": [
+      "A sign-in provider verifies which account is present. What process does that perform?",
+      "An identified learner requests a staff-only moderation action. Which decision determines whether it is allowed?",
+      "A valid cookie lets several page requests continue as the same signed-in learner until expiry. What does it maintain?",
+      "After a provider verifies an account, the application must receive the browser back at an agreed destination. What is that destination called?",
+      "The path /courses/sql and /courses/design share one page definition with a different final value. What varies in the route pattern?"
+    ],
+    "topics": [
+      "Record ownership",
+      "Private rendering and caching"
+    ]
+  },
+  "Backend Engineering with Python & FastAPI": {
+    "cards": [
+      [
+        "Virtual environment",
+        "a project-specific Python environment with isolated dependencies"
+      ],
+      [
+        "Pydantic model",
+        "a Python declaration of structured fields and their validation rules"
+      ],
+      [
+        "Path parameter",
+        "a value extracted from a variable segment of the URL path"
+      ],
+      [
+        "Query parameter",
+        "a named value in the URL search portion after the question mark"
+      ],
+      [
+        "TestClient",
+        "a client for exercising a FastAPI application in tests without a separate listening server"
+      ],
+      [
+        "List",
+        "an ordered mutable sequence that permits duplicates"
+      ],
+      [
+        "Tuple",
+        "an immutable sequence of positions"
+      ],
+      [
+        "Dictionary",
+        "a collection that maps unique keys to values"
+      ],
+      [
+        "Set",
+        "a collection of distinct elements with no positional indexing"
+      ],
+      [
+        "Exception",
+        "a signal that interrupts normal execution when an error occurs"
+      ]
+    ],
+    "cases": [
+      "Two projects need incompatible versions of the same Python library. What should each use to keep its installed packages separate?",
+      "An incoming product object must have a name and a positive integer quantity. Which FastAPI-compatible class can declare those fields and constraints together?",
+      "In GET /orders/19, the route pattern is /orders/{order_id}. How is 19 supplied to the function?",
+      "A client requests /orders?limit=25. How is the limit value supplied?",
+      "A pytest suite needs to exercise actual request validation and responses directly against an imported FastAPI app. Which helper fits?",
+      "In Python, what is the value of sum(x * x for x in [1, 2, 3, 4] if x % 2 == 0)?",
+      "20",
+      "10",
+      "30",
+      "Only 2 and 4 meet the condition. Their squares are 4 and 16, which sum to 20."
+    ],
+    "problem": [
+      "An endpoint requires a positive integer quantity. A regression made zero acceptable. Which pair of quantities most directly distinguishes the required boundary from the faulty one?",
+      "0 must fail and 1 must pass",
+      "1 and 2 must both pass",
+      "−2 and −1 must both fail",
+      "A check at zero detects the regression. A check at one confirms that the smallest permitted integer still succeeds."
+    ],
+    "prior": [
+      "A processing job appends readings in arrival order and must retain repeated values. Which built-in Python collection fits?",
+      "You want a two-position coordinate whose stored values cannot be reassigned in place. Which sequence fits?",
+      "A lookup must return a product name directly from its unique product ID. Which mapping should you use?",
+      "You need to deduplicate repeated tag strings without preserving their order. Which collection does that directly?",
+      "A failed conversion jumps to the matching except clause. What was raised by the conversion?"
+    ],
+    "topics": [
+      "Boundary testing",
+      "Python comprehensions"
+    ]
+  },
+  "Applied AI Engineering & Integrations": {
+    "cards": [
+      [
+        "Output schema",
+        "a machine-checkable contract for the fields and types of a response"
+      ],
+      [
+        "Embedding",
+        "a numerical representation used to compare semantic similarity"
+      ],
+      [
+        "Retrieval grounding",
+        "using retrieved evidence to support the claims in a response"
+      ],
+      [
+        "Evaluation set",
+        "a fixed collection of representative cases and expected outcomes for measuring quality"
+      ],
+      [
+        "Idempotency key",
+        "a stable identifier used to recognize repeated delivery of one logical operation"
+      ],
+      [
+        "Token budget",
+        "the maximum number of model input and output units available for a request"
+      ],
+      [
+        "Webhook",
+        "an HTTP notification sent by a service when an event occurs"
+      ],
+      [
+        "Queue",
+        "a buffer of pending work that can be processed asynchronously"
+      ],
+      [
+        "Latency",
+        "elapsed time between a request and its response"
+      ],
+      [
+        "Backoff",
+        "a delay strategy that increases the wait between repeated attempts"
+      ]
+    ],
+    "cases": [
+      "An automation expects a string summary and an integer priority. What contract should it check before passing a generated object to the next step?",
+      "Two tickets use different words for the same issue. What representation can a vector index compare to find semantically similar tickets?",
+      "A reply about company policy must cite the exact authorized passage supporting each conclusion. What practice links the generated claims to that evidence?",
+      "Before changing models, a team replays the same 80 reviewed examples and compares results with accepted answers. What are those cases collectively?",
+      "A supplier sends the same purchase notification more than once. Which stable request value should identify the repeated operation so the order is recorded once?",
+      "A request allows 4,096 tokens total. It reserves 600 for the answer and already uses 496 for instructions and the question. How many complete 400-token passages can it add?",
+      "7",
+      "8",
+      "9",
+      "There are 3,000 tokens left for passages. Seven fit in 2,800 tokens and an eighth would require 3,200."
+    ],
+    "problem": [
+      "Model A passes 90 of 100 review cases at a cost of 2 units each. Model B passes 96 at 3 units each. A release requires at least 95 passes. Which is the least costly eligible option?",
+      "Model B at a total cost of 300 units",
+      "Model A at a total cost of 200 units",
+      "Neither model qualifies",
+      "A falls below the required pass count. B clears it and costs three units for each of the hundred cases."
+    ],
+    "prior": [
+      "A long instruction leaves too little room for documents and the answer. Which shared request limit needs to be allocated among them?",
+      "An invoicing service calls your endpoint immediately after an invoice is approved. What integration mechanism delivered the event?",
+      "A workflow receives orders faster than workers can process them. Where can it hold accepted jobs until a worker is available?",
+      "The user submits a question at 12:00:00 and sees the entire response two seconds later. What does that two-second interval measure?",
+      "A transient service failure triggers retries after 1, 2 and 4 seconds. What retry timing strategy is this?"
+    ],
+    "topics": [
+      "Cost-constrained model selection",
+      "Token allocation"
+    ]
+  },
+  "Business Discovery & Solution Architecture": {
+    "cards": [
+      [
+        "Process map",
+        "a representation of workflow steps, owners, handoffs and decisions"
+      ],
+      [
+        "Bottleneck",
+        "the stage that limits the sustained output of a process"
+      ],
+      [
+        "Functional requirement",
+        "a behavior that the solution must perform"
+      ],
+      [
+        "Non-functional requirement",
+        "a quality or constraint such as a specified response-time target"
+      ],
+      [
+        "Minimum viable product",
+        "the smallest usable release that can test a core customer assumption"
+      ],
+      [
+        "Stakeholder",
+        "a person or group affected by or able to influence the proposed change"
+      ],
+      [
+        "Baseline",
+        "a measured starting point used for later comparison"
+      ],
+      [
+        "Acceptance criterion",
+        "a verifiable condition for deciding whether a feature meets the agreed need"
+      ],
+      [
+        "Prototype",
+        "an early representation built to explore or test an idea"
+      ],
+      [
+        "Change request",
+        "a documented proposal to alter the agreed scope, schedule or deliverables"
+      ]
+    ],
+    "cases": [
+      "Orders move among sales, finance and dispatch. You draw the decisions and handoffs to show where work waits. What have you created?",
+      "In a steady pipeline, the review desk handles fewer cases per hour than either surrounding stage. Which role does it play in limiting throughput?",
+      "A client specifies that staff must be able to export an approved invoice as a PDF. How should this requirement be classified?",
+      "The invoice export must finish within two seconds for 95% of requests at the agreed load. How should this target be classified?",
+      "The team needs to learn whether shops will use automatic reorder alerts. It releases working alerts for one product category and defers unrelated analytics. What kind of release is this?",
+      "Intake, review and dispatch can handle 24, 12 and 18 orders per hour respectively. Review capacity is increased to 30. What is the new maximum steady throughput?",
+      "18 orders per hour",
+      "24 orders per hour",
+      "30 orders per hour",
+      "All orders pass through each stage. After the increase, dispatch has the smallest capacity at 18 per hour."
+    ],
+    "problem": [
+      "A pilot must reduce average handling time by at least 25% from 16 minutes. The measured result is 13 minutes. What should the team report?",
+      "The target was missed by one minute",
+      "The target was met exactly",
+      "The target was exceeded by one minute",
+      "A quarter of 16 is four. The target is at most 12 minutes, so a result of 13 is one minute too slow."
+    ],
+    "prior": [
+      "An operations manager controls budget approval and a support agent will use the feature daily. What general term covers both people?",
+      "A team records current weekly resolution time before changing the workflow. What comparison point does that measurement provide?",
+      "A reviewer checks that an exported report includes every selected column in the specified order. Which agreed condition is being tested?",
+      "A designer shows a clickable mock-up to test navigation before any production service exists. What has the designer built?",
+      "After sign-off, the customer asks for an additional dashboard and a revised delivery date. What formal proposal should capture the impact for approval?"
+    ],
+    "topics": [
+      "Measurable success criteria",
+      "Process capacity"
+    ]
+  }
+}

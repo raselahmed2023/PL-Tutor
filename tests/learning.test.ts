@@ -4,7 +4,9 @@ import { clockLabel, hasPlayedEveryChapter, isPlaybackEvent, recordPlayback, vid
 import { adjacentDayKey, computeSequentialHomeworkGate, computeUnlockAt, safeTimeZone, visibleStreak } from "../src/server/drip-engine";
 import { buildSnapshot, gradeSnapshot, publicQuestions, quizExpiry, validCheckpoint } from "../src/server/quiz-service";
 import { hasEnrollmentSlot } from "../src/server/enrollment-service";
-import { scheduleModules } from "../src/server/workspace";
+import { foundationComplete, scheduleModules } from "../src/server/workspace";
+import { interleaveCurriculumItems } from "../src/lib/curriculum";
+import { hasVerifiedVideo } from "../src/server/video-verification";
 import { normalizeTrackingNumber } from "../src/server/verification";
 import { qualifiesForHandsOnBadge } from "../src/server/badge-service";
 import { workspaceVideo } from "../src/server/workspace-video";
@@ -66,12 +68,33 @@ test("Sequenced work blocks later lessons until the current enrollment has appro
   assert.equal(computeSequentialHomeworkGate(modules, items, new Set(["work"])).lockedItemIds.size, 0);
 });
 
+test("A saved mission-end assignment stays in the same order as the server's lesson gates", () => {
+  const items = [makeItem("intro", 1, "class"), makeItem("quiz", 2, "quiz"), makeItem("work", 3, "assignment")];
+  assert.deepEqual(interleaveCurriculumItems([...items].reverse()), items);
+  assert.deepEqual(interleaveCurriculumItems(items.map(item => ({item_type:item.itemType,order_index:item.orderIndex})))
+    .map(item => item.item_type), ["class","quiz","assignment"]);
+});
+
+test("Foundation progress requires completed lessons, approval and the checkpoint, excluding later shared work", () => {
+  const lesson = {itemType:"class" as const, requiresSubmissionToAdvance:false, progress:{isCompleted:true}};
+  const quiz = {itemType:"quiz" as const, requiresSubmissionToAdvance:false};
+  const work = {itemType:"assignment" as const, requiresSubmissionToAdvance:true, submission:{adminStatus:"approved"}};
+  const shared = {trackKey:"shared" as const, orderIndex:1, quizPassed:true, items:[lesson,work,quiz]};
+  assert.equal(foundationComplete([shared, {...shared, orderIndex:5, quizPassed:false}], 2), true);
+  assert.equal(foundationComplete([{...shared, quizPassed:false}], 2), false);
+  assert.equal(foundationComplete([{...shared, items:[{...lesson, progress:{isCompleted:false}},work,quiz]}], 2), false);
+  assert.equal(foundationComplete([{...shared, items:[lesson,{...work, submission:{adminStatus:"pending"}},quiz]}], 2), false);
+  assert.equal(foundationComplete([shared], 1), false);
+  assert.equal(foundationComplete([shared], Infinity), false);
+});
+
 test("Server quiz snapshot remaps answers, hides explanations and keys, and retains deadlines", () => {
   const bank = Array.from({length:20}, (_, i) => ({id:"q"+i, prompt:"Prompt " + i,
     options:["A","B","C","D"], correctIndex:i % 4, topic:"Topic " + i, explanation:"Feedback"}));
   assert.ok(validCheckpoint(bank));
   assert.ok(!validCheckpoint(bank.slice(1)));
   assert.ok(!validCheckpoint([...bank.slice(1), bank[1]]));
+  assert.ok(!validCheckpoint([{...bank[0],draft:true},...bank.slice(1)]));
   const snapshot = buildSnapshot(bank);
   assert.ok(snapshot.every(question => question.explanation === "Feedback"));
   assert.ok(publicQuestions(snapshot).every(q => Object.keys(q).sort().join(",") === "id,options,prompt"));
@@ -83,6 +106,8 @@ test("Server quiz snapshot remaps answers, hides explanations and keys, and reta
   assert.equal(gradeSnapshot(snapshot, answers).score, 85);
   const {deadline,cooldownUntil} = quizExpiry(new Date(0));
   assert.equal(deadline, 1200000);
+  assert.equal(quizExpiry(new Date(0), deadline - 1).expired, false);
+  assert.equal(quizExpiry(new Date(0), deadline).expired, true);
   assert.equal(cooldownUntil.getTime() - deadline, 600000);
 });
 
@@ -112,11 +137,21 @@ test("Progress tracks only plausible playback, preserves resume positions and is
 test("Public verification validates tracking input and the workspace rejects unverified backups", () => {
   assert.equal(normalizeTrackingNumber(" pla-2026-demo-00012 "), "PLA-2026-DEMO-00012");
   assert.equal(normalizeTrackingNumber("../invalid"), null);
-  const verified = { youtubeVideoId:"fixtureOnly", title:"Test fixture", durationSeconds:60, verifiedAt:"2026-10-10T00:00:00Z" };
+  const verified = { youtubeVideoId:"fixtureOnly", videoId:"fixtureOnly", title:"Test fixture", durationSeconds:60,
+    available:true, embeddable:true, privacyStatus:"public", languageConfirmed:true, verifiedAt:"2026-10-10T00:00:00Z" };
+  const verification = (metadata: Record<string,unknown>) => hasVerifiedVideo(metadata, "fixtureOnly", "Test fixture", 60);
+  assert.ok(verification(verified));
+  for (const changed of [{videoId:"testPrimary"}, {durationSeconds:45}, {title:"Another title"}, {verifiedAt:"invalid"},
+    {embeddable:undefined}, {available:undefined}, {available:false}, {privacyStatus:"private"}]) {
+    assert.equal(verification({...verified,...changed}), false);
+  }
   const result = workspaceVideo({ id:"fixture", title:"Test", youtubeVideoId:"testPrimary", youtubeStatus:"active", orderIndex:1,
     moduleItemId:"item", durationSeconds:600, metadata:{startSeconds:10,endSeconds:100},
-    fallbackSuggestions:[{...verified, verifiedAt:null}, {...verified,available:false}, "invalid", verified] });
-  assert.equal(result.backups.length, 1);
+    fallbackSuggestions:[{...verified, verifiedAt:null}, {...verified,available:false}, "invalid",
+      {...verified, videoId:"testPrimary", youtubeVideoId:"testPrimary"}, {...verified, videoId:"testPrimary"},
+      {...verified, embeddable:undefined}, {...verified, available:undefined}, {...verified, privacyStatus:"private"},
+      {...verified, languageConfirmed:false}, {...verified, regionRestriction:{allowed:[]}}, verified, verified] });
+  assert.deepEqual(result.backups, [{ youtubeVideoId:"fixtureOnly", title:"Test fixture", durationSeconds:60 }]);
   assert.equal(result.durationSeconds, 90);
 });
 

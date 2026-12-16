@@ -3,6 +3,7 @@ import { asc, eq } from "drizzle-orm";
 import { assignments, classVideos, courses, db, missions, moduleItems, modules, quizzes } from "@/db";
 import { validQuiz, validRubric } from "@/lib/assessment-quality";
 import { auditYouTubeVideos } from "./youtube-sourcer";
+import { hasVerifiedVideo } from "./video-verification";
 
 export { validQuiz, validRubric };
 
@@ -30,17 +31,18 @@ export function validTeachingLanguage(code: string, language: unknown) {
 }
 
 async function readCourse(id: string, executor: Pick<typeof db, "select">) {
-  const [[course], missionRows, moduleRows, rows, videoRows] = await Promise.all([
-    executor.select({
+  // A transaction uses a single pg client. Finish each query before sending the next.
+  const [course] = await executor.select({
       id: courses.id, title: courses.title, code: courses.code, slug: courses.slug,
       category: courses.category, summary: courses.summary, totalHours: courses.totalHours,
       language: courses.language, hasDualTrack: courses.hasDualTrack, enabledPlugins: courses.enabledPlugins,
       maxPlaybackSpeed: courses.maxPlaybackSpeed, roadmapMetadata: courses.roadmapMetadata,
       isPublished: courses.isPublished, dripHourLocal: courses.dripHourLocal,
-    }).from(courses).where(eq(courses.id, id)),
-    executor.select().from(missions).where(eq(missions.courseId, id)).orderBy(asc(missions.orderIndex), asc(missions.id)),
-    executor.select().from(modules).where(eq(modules.courseId, id)).orderBy(asc(modules.orderIndex), asc(modules.id)),
-    executor.select({
+    }).from(courses).where(eq(courses.id, id));
+  if (!course) return null;
+  const missionRows = await executor.select().from(missions).where(eq(missions.courseId, id)).orderBy(asc(missions.orderIndex), asc(missions.id));
+  const moduleRows = await executor.select().from(modules).where(eq(modules.courseId, id)).orderBy(asc(modules.orderIndex), asc(modules.id));
+  const rows = await executor.select({
       id: moduleItems.id, moduleId: modules.id, module: modules.title, orderIndex: moduleItems.orderIndex,
       title: moduleItems.title, type: moduleItems.itemType, topics: moduleItems.topicBullets,
       minutes: moduleItems.targetDurationMinutes, insights: moduleItems.learningInsights, sourcing: moduleItems.sourcing,
@@ -50,16 +52,14 @@ async function readCourse(id: string, executor: Pick<typeof db, "select">) {
     }).from(moduleItems).innerJoin(modules, eq(moduleItems.moduleId, modules.id))
       .leftJoin(assignments, eq(assignments.moduleItemId, moduleItems.id))
       .leftJoin(quizzes, eq(quizzes.moduleItemId, moduleItems.id))
-      .where(eq(modules.courseId, id)).orderBy(asc(modules.orderIndex), asc(moduleItems.orderIndex), asc(moduleItems.id)),
-    executor.select({
+      .where(eq(modules.courseId, id)).orderBy(asc(modules.orderIndex), asc(moduleItems.orderIndex), asc(moduleItems.id));
+  const videoRows = await executor.select({
       key: classVideos.id, item: classVideos.moduleItemId, id: classVideos.youtubeVideoId,
       title: classVideos.title, orderIndex: classVideos.orderIndex, metadata: classVideos.metadata,
       status: classVideos.youtubeStatus, duration: classVideos.durationSeconds, backups: classVideos.fallbackSuggestions,
     }).from(classVideos).innerJoin(moduleItems, eq(moduleItems.id, classVideos.moduleItemId))
       .innerJoin(modules, eq(modules.id, moduleItems.moduleId)).where(eq(modules.courseId, id))
-      .orderBy(asc(classVideos.moduleItemId), asc(classVideos.orderIndex), asc(classVideos.id)),
-  ]);
-  if (!course) return null;
+      .orderBy(asc(classVideos.moduleItemId), asc(classVideos.orderIndex), asc(classVideos.id));
   const byItem = new Map<string, typeof videoRows>();
   for (const video of videoRows) {
     const list = byItem.get(video.item) ?? [];
@@ -102,10 +102,19 @@ export function inspectCurriculum({ course, missions, modules, lessons }: Curric
     }
     const taught = items.filter(item => item.type === "class" || item.type === "conceptual_session");
     const gates = items.filter(item => item.type === "quiz");
-    if (taught.length && track !== "bonus" && !mod.isCareerPrep &&
-        (!gates.length || gates[gates.length - 1].orderIndex < taught[taught.length - 1].orderIndex)) {
+    // Progress has a single quizPassedAt per module. A second quiz would inherit the first pass.
+    if (gates.length > 1) {
+      issues.push(mod.title + " — use one checkpoint per module. Move additional quizzes into separate modules.");
+    } else if (taught.length && track !== "bonus" &&
+        (!gates.length || gates[0].orderIndex <= taught[taught.length - 1].orderIndex)) {
       issues.push(mod.title + " — place a quiz after the final teaching session.");
     }
+  }
+  if (course.hasDualTrack) {
+    const firstBranch = modules.find(mod => ["industry", "thesis"].includes(trackByModule.get(mod.id) ?? ""));
+    const hasFoundation = firstBranch && modules.some(mod => mod.orderIndex < firstBranch.orderIndex &&
+      trackByModule.get(mod.id) === "shared" && lessons.some(row => row.moduleId === mod.id && row.type === "class"));
+    if (!hasFoundation) issues.push("Place a shared foundation class before the Industry and Thesis branches.");
   }
   for (const key of course.hasDualTrack ? ["industry", "thesis"] : ["shared"]) {
     const path = lessons.filter(row => ["shared", key].includes(trackByModule.get(row.moduleId) ?? ""));
@@ -144,12 +153,11 @@ export function inspectCurriculum({ course, missions, modules, lessons }: Curric
             (start < previous.end && end > previous.start))) issues.push(label + "repeated video " + video.id);
         segments.push({ item: row.id, start, end, justified });
         seen.set(video.id, segments);
-        if (video.status !== "active" || !/^[\w-]{11}$/.test(video.id) || video.duration < 1 ||
-            !data?.verifiedAt || data.embeddable !== true || data.privacyStatus !== "public" ||
+        if (video.status !== "active" || !hasVerifiedVideo(data, video.id, video.title, video.duration) ||
             !Number.isInteger(start) || !Number.isInteger(end) || start < 0 || start >= end || end > video.duration) {
           issues.push(label + "unverified, broken or invalid video " + video.id);
         }
-        if (!data?.approvedAt || !data.languageConfirmed || !validTeachingLanguage(course.code, data.language)) {
+        if (!data?.approvedAt || data.languageConfirmed !== true || !validTeachingLanguage(course.code, data.language)) {
           issues.push(label + "confirm teaching language and approve " + video.id);
         }
         seconds += end - start;

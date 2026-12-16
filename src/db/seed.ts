@@ -1,5 +1,5 @@
 import "./load-env";
-import { reviewBank } from "./review-bank";
+import { checkpointTitle, reviewBank } from "./review-bank";
 import { readingQuiz, writingQuiz } from "./demo-questions";
 import { createHash } from "node:crypto";
 import { eq, or, sql } from "drizzle-orm";
@@ -6425,6 +6425,16 @@ const productionCourses: SeedCourse[] = [
             ["Pointer and iterator correctness", "Browser history feature completeness", "Cycle and edge-case handling", "Complexity analysis and tests"],
           ),
           quizItem("Data Structures Midterm Quiz"),
+        ],
+      },
+      {
+        title: "Stacks, Queues and Trees",
+        mission: "Milestone 03 — Introduction to Data Structures (6 Weeks, 4 Assignments)",
+        learningObjectives: [
+          "Implement and test stacks, queues, heaps and binary trees.",
+          "Compare traversal strategies and choose an appropriate container.",
+        ],
+        items: [
           classItem(
             "Week 04: Stack & Queue",
             [
@@ -8391,7 +8401,15 @@ async function seedProductionCourse(tx: Tx, course: SeedCourse) {
     course.modules.forEach((mod, moduleIndex) => {
       const moduleId = moduleIdByOrder.get(moduleIndex + 1);
       if (!moduleId) throw new Error(`Could not resolve module ${moduleIndex + 1} in ${course.code}.`);
-      mod.items.forEach((item, itemIndex) => {
+      const items = [...mod.items];
+      if (!items.some(item=>item.itemType==="quiz")) {
+        const title = checkpointTitle(mod.title);
+        if (!title) throw Error("Missing checkpoint for " + mod.title);
+        const lastClass = items.findLastIndex(i=>i.itemType==="class" || i.itemType==="conceptual_session");
+        const gate = items.findIndex((item,i)=>i>lastClass && ["capstone","project","mock_interview"].includes(item.itemType));
+        items.splice(gate < 0 ? items.length : gate, 0, quizItem(title));
+      }
+      items.forEach((item, itemIndex) => {
         flatItems.push({ mod, item, moduleId, orderIndex: itemIndex + 1 });
       });
     });

@@ -14,6 +14,8 @@ export async function POST(request: Request, { params }: { params: Promise<{ id:
   const { id } = await params;
 
   const body = await request.json().catch(() => null);
+  // A response received on time must not expire while the server checks the enrollment and schedule.
+  const now = new Date();
   const rawAnswers = body?.answers;
   if (!rawAnswers || typeof rawAnswers !== "object" || Array.isArray(rawAnswers)) {
     return apiError(400, "INVALID_ANSWERS", "Submit answers keyed by question id.");
@@ -46,23 +48,22 @@ export async function POST(request: Request, { params }: { params: Promise<{ id:
   if (attempt.status !== "in_progress") return apiError(409, "ATTEMPT_CLOSED", "This attempt is already closed.");
 
   const snapshot = readSnapshot(attempt.questionsSnapshot);
-  if (!validCheckpoint(snapshot)) return apiError(503, "QUIZ_UNAVAILABLE", "This quiz has no questions.");
+  if (attempt.passThreshold !== 90 || !validCheckpoint(snapshot)) return apiError(503, "QUIZ_UNAVAILABLE", "This checkpoint needs editorial review.");
 
   const enrollment = await findActiveEnrollment(session.user.id, attempt.courseId);
   if (!enrollment || attempt.enrollmentId !== enrollment.id) return apiError(403, "NOT_ENROLLED", "Enroll in this course to submit its quiz.");
 
   const schedule = await getItemSchedule(session.user.id, attempt.moduleItemId);
-  const now = new Date();
   if (!schedule || schedule.enrollmentId !== enrollment.id || schedule.homeworkLock || schedule.unlockAt > now) {
     return apiError(403, "LOCKED", "This checkpoint is no longer available.");
   }
-  const { deadline, cooldownUntil: expiredCooldown } = quizExpiry(attempt.startedAt);
-  if (now.getTime() > deadline + 10000) {
+  const { deadline, expired, cooldownUntil: expiredCooldown } = quizExpiry(attempt.startedAt, now.getTime());
+  if (expired) {
     await db.update(quizAttempts).set({
       answers,
       scorePercent: 0,
       status: "failed",
-      submittedAt: now,
+      submittedAt: new Date(deadline),
       cooldownUntil: expiredCooldown,
     }).where(and(eq(quizAttempts.id, attempt.id), eq(quizAttempts.status, "in_progress")));
     return apiError(409, "QUIZ_TIME_EXPIRED", "The 20-minute quiz time limit has expired.");

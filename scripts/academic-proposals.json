@@ -1,0 +1,101 @@
+[
+  {
+    "code": "PL-AIE-401",
+    "lesson": "Class 02: ML Landscape — Supervised, Unsupervised & Learning Workflow",
+    "video": "-g0iJjnO2_w",
+    "rationale": "Supervised learning, classification, regression, overfitting, regularization and clustering. Review coverage of dataset splitting and validation.",
+    "reference": "https://cs50.harvard.edu/ai/weeks/4/"
+  },
+  {
+    "code": "PL-AIE-401",
+    "lesson": "Class 09: Neural Network Foundations & MLP",
+    "video": "J1QD9hLDEDY",
+    "rationale": "Activation functions, gradient descent, multilayer networks, backpropagation and TensorFlow. Review additional vision and sequence examples.",
+    "reference": "https://cs50.harvard.edu/ai/weeks/5/"
+  },
+  {
+    "code": "PL-AIE-401",
+    "lesson": "Class 10: Backpropagation Math & Optimization",
+    "video": "q8SA3rM6ckI",
+    "rationale": "Hands-on differentiation of a training graph, cross-entropy and batch normalization. Supplement the optimizer comparison before approval.",
+    "reference": "https://karpathy.ai/zero-to-hero.html"
+  },
+  {
+    "code": "PL-AIE-401",
+    "lesson": "Class 11: Normalization, Regularization & Training Stability",
+    "video": "P6sfmUTpUmc",
+    "rationale": "Weight initialization, saturated activations, batch normalization, stability and gradient diagnostics. Check remaining regularizers.",
+    "reference": "https://karpathy.ai/zero-to-hero.html"
+  },
+  {
+    "code": "PL-AIE-401",
+    "lesson": "Class 15: BPE, Embeddings & Tokenization",
+    "video": "zduSFxRajkE",
+    "rationale": "Chapters on Unicode, BPE implementation, vocabulary, special tokens and SentencePiece. Stop before the closing discussion of tokenization quirks.",
+    "start": 0,
+    "end": 6701,
+    "reference": "https://karpathy.ai/zero-to-hero.html"
+  },
+  {
+    "code": "PL-AIE-401",
+    "lesson": "Class 16: Q/K/V Math, √d_k & Causal Masking",
+    "video": "kCc8FmEb1nY",
+    "rationale": "Causal attention, key/query/value projections, masked softmax and scaling in a working GPT model. Check padding and stability coverage.",
+    "reference": "https://karpathy.ai/zero-to-hero.html"
+  },
+  {
+    "code": "PL-FDE-201",
+    "lesson": "Class 19: Python Programming, Data Structures, Control Flow & Functions",
+    "video": "Rl0ludWTLxs",
+    "rationale": "Functions through dictionaries, including types, conditionals, loops and exceptions. End at the sys chapter.",
+    "start": 1011,
+    "end": 7715,
+    "reference": "https://cs50.harvard.edu/x/weeks/6/"
+  },
+  {
+    "code": "PL-FDE-201",
+    "lesson": "Class 22: SQL, Relational Database Design, Normalization & Advanced Queries",
+    "video": "oqRU2So6Z2Y",
+    "rationale": "Relational tables, schemas, constraints, primary and foreign keys, querying and indexes. Stop at the SQL integration chapter. Review advanced queries separately.",
+    "start": 43,
+    "end": 6356,
+    "reference": "https://cs50.harvard.edu/x/weeks/7/"
+  },
+  {
+    "code": "PL-FDE-201",
+    "lesson": "Class 24: CI/CD Pipeline Fundamentals & Backend Deployment",
+    "video": "WbRDkJ4lPdY",
+    "rationale": "Testing, GitHub Actions, CI/CD and Docker. Confirm deployment and rollback coverage.",
+    "reference": "https://cs50.harvard.edu/web/weeks/7/"
+  },
+  {
+    "code": "PL-CSF-101",
+    "lesson": "Week 01: C Programming Basic Syntax, Variables, Data Types, Operators, Conditional Statement and Loop",
+    "video": "SlqjA04_dpk",
+    "rationale": "C syntax, types, conditionals, loops and functions, up to the style review.",
+    "start": 43,
+    "end": 6981,
+    "reference": "https://cs50.harvard.edu/x/weeks/1/"
+  },
+  {
+    "code": "PL-CYB-201",
+    "lesson": "Class 09: Python Basics",
+    "video": "JP7ITIXGpHk",
+    "rationale": "General beginner Python lesson on functions, variables, strings and numerical input. Check missing control flow and data structures.",
+    "reference": "https://cs50.harvard.edu/python/weeks/0/"
+  },
+  {
+    "code": "PL-AIML-301",
+    "lesson": "Class 02: Python ML Pipelines with NumPy, Pandas & scikit-learn",
+    "video": "SIEaLBXr0rk",
+    "rationale": "The chapter list covers dataset splits, preprocessing, encoding, metrics, cross-validation, hyperparameter tuning and pipelines. Check the depth of NumPy and Pandas instruction.",
+    "reference": "https://www.youtube.com/watch?v=SIEaLBXr0rk"
+  },
+  {
+    "code": "PL-FDE-201",
+    "lesson": "Class 09: Modern JS, Asynchronous Programming, DOM Manipulation, API Integration & AI-Assisted Apps",
+    "video": "x5trGVMKTdY",
+    "rationale": "Events, DOM manipulation, intervals, local storage and calling APIs. Check async error handling and add a separate exercise on application integration.",
+    "reference": "https://cs50.harvard.edu/web/weeks/5/"
+  }
+]

@@ -9,6 +9,18 @@ import { parseByok } from "../src/hooks/useByokConfig";
 import { decodePcm } from "../src/components/tou/live-voice";
 import { readBlogPost } from "../src/server/blogs";
 import { parseDriveDocumentLink, readDriveDocument } from "../src/server/drive-link-parser";
+import { isAcademyRequest } from "../src/server/request-origin";
+
+test("Mentor and course requests use the configured public origin behind a proxy", () => {
+  const publicUrl = "https://academy.invalid/";
+  const request = (headers: Record<string, string>) => new Request("http://localhost:3000/api/tou/chat", { headers });
+  assert.equal(isAcademyRequest(request({ origin: "https://academy.invalid" }), publicUrl), true);
+  assert.equal(isAcademyRequest(request({ origin: "http://localhost:3000" }), publicUrl), false);
+  assert.equal(isAcademyRequest(request({ origin: "https://other.invalid", "x-forwarded-host": "other.invalid" }), publicUrl), false);
+  assert.equal(isAcademyRequest(request({ origin: "null" }), publicUrl), false);
+  assert.equal(isAcademyRequest(request({ "sec-fetch-site": "cross-site" }), publicUrl), false);
+  assert.equal(isAcademyRequest(request({}), publicUrl), true);
+});
 
 test("Drive reader bounds redirects and rejects non-Google destinations before requesting them", async t => {
   assert.equal(parseDriveDocumentLink("https://docs.google.com:8443/document/d/a/edit"), null);

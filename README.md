@@ -1,57 +1,55 @@
-# PL Tutor
+# PL Academy
 
-PL Tutor is a learning platform for students and tutors. Enrolled learners continue in the inline workspace at /courses/[slug]. Guests see the catalog and roadmap.
+A Next.js App Router learning platform with PostgreSQL, Drizzle, Better Auth and Inngest. Visitors can browse course roadmaps. Signed-in learners study in the same course URL, with timed quizzes, submissions, notes, feedback, achievements and a public certificate verifier.
 
-## Stack
+## Quick local preview
 
-- Next.js App Router with TypeScript
-- Tailwind CSS 4 dark theme (#09090B, accent green #14532D)
-- PostgreSQL with Drizzle ORM and Drizzle Kit
-- Better Auth with Google, GitHub, and Facebook OAuth providers
-- A global clipboard/context-menu guard. Add data-allow-copy="true" to a region where copy and paste should remain available.
+Use Node.js 24 and npm 11 to match the tested environment. Run these commands from the repository root in PowerShell.
 
-## Local setup
-
-1. Install Node.js 20.9 or newer and PostgreSQL.
-2. Copy .env.example to .env and set DATABASE_URL, BETTER_AUTH_URL, and a long random BETTER_AUTH_SECRET.
-3. Create OAuth credentials for Google, GitHub, and Facebook. Set the matching client IDs and secrets in .env. The callback URL for each provider is http://localhost:3000/api/auth/callback/{provider}.
-4. Install dependencies with npm install.
-5. Generate and apply the schema with npm run db:generate and npm run db:migrate.
-6. Insert the demo and draft courses with npm run db:seed.
-7. Start the app with npm run dev.
-
-The development seed publishes PL-DEMO-101 with a sample learner and certificate. It inserts 16 additional courses as drafts without placeholder video links. Existing non-demo courses are skipped. Do not run the demo seed against production.
-
-## Reviewing a course
-
-Keep DATABASE_URL and YOUTUBE_API_KEY server-side. Back up the target database and rehearse the upgrade in staging. Start with a read-only inventory.
-
-```sh
-npm run db:review -- PL-ENG-101
+```powershell
+npm install
+npm run test:fixture
 ```
 
-For a legacy seeded course, the following optional command **unpublishes that course**. It replaces only recognized repeated-prompt banks and flags repeated video IDs as broken for replacement. Enrolled learners cannot open an unpublished course until review finishes. Use a maintenance window. Fresh drafts skip this step.
+Open [the demo](http://127.0.0.1:3174/courses/pl-demo-101), [the roadmap](http://127.0.0.1:3174/roadmap/pl-demo-101) or [the sample certificate](http://127.0.0.1:3174/verify/PLA-2026-DEMO-00101). The fixture uses a disposable local PostgreSQL cluster, synthetic identities and disabled external services. Stop it with Ctrl+C. It has no interactive OAuth login. The browser and journey suites create their own signed test sessions.
 
-```sh
-npm run db:review -- PL-ENG-101 --prepare
+## Persistent development
+
+1. Configure a fresh local PostgreSQL database and follow [environment setup](docs/environment_setup.md). Keep existing environment files intact.
+2. Verify the database target. For a new local database only, run the following commands.
+
+```powershell
+npm run db:migrate
+npm run db:seed
+npm run dev
 ```
 
-Populate missing draft lessons and inspect the results. A run can be resumed after quota exhaustion. Existing active selections stay in place. Search failures and low coverage require manual review. To replace an entire lesson playlist, use its item ID from the inventory and one or more YouTube IDs in playback order.
+Visit [localhost](http://localhost:3000). Sign in at `/login`. Use the profile menu for `/dashboard`, and the course page for the inline workspace. A verified administrator can open `/admin`. The default seed creates one demo. To include sixteen additional unpublished review courses on localhost, run `npm run db:seed -- --drafts`. Re-running the seed skips existing courses.
 
-```sh
-npm run db:resync-videos -- PL-ENG-101
-npm run db:review -- PL-ENG-101
-npm run db:review -- PL-ENG-101 --video ITEM_ID VIDEO_ID
+**Upgrading an existing database requires a backup and the [migration guide](docs/database_migration_guide.md).** A catalog export contains no learner history. Never use a schema push to adopt the legacy database. Sourcing, draft preparation and publication are separate actions.
+
+## Checks and production preview
+
+```powershell
+npm run typecheck
+npm run lint
+npm test
+npm run test:migrations
+npm run build
+npm run test:journey
+$env:PLAYWRIGHT_CHANNEL = "chrome"
+npm run test:viewports
+npm run test:portal
+npm start
 ```
 
-In Admin → Requests Studio, load the materials review, check each video against the syllabus, confirm language and duration, and review answer keys and grading criteria. The server rechecks YouTube availability, duplicate IDs, completeness, 20-question banks, 100-point rubrics and the reviewed content revision at publication. The checks cannot assess pedagogy. The seeded checkpoints use bidirectional recall with five new and five prerequisite pairs. Review subject accuracy before launch. An AI draft with missing questions must receive a complete reviewed bank before publication.
+The browser checks use an installed Chrome. With Playwright Chromium, leave the channel unset and run `npx playwright install chromium` first. Stop other local servers before running a build. The final command runs the built application with your configured environment. The tests use isolated PostgreSQL and run independently of that command.
 
-Development checks use npm test, npm run lint, npm run typecheck and npm run build.
+## Engineering references
 
-## Useful commands
+- [Implementation status](docs/implementation_tracker.md) and [final audit](docs/final_audit_report.md)
+- [Video inventory and unresolved lessons](docs/video_sourcing_report.md), [quiz quality](docs/quiz_quality_report.md) and [course review](docs/course_quality_report.md)
+- [Testing evidence](docs/testing_report.md), [environment](docs/environment_setup.md), [migration and staging commands](docs/database_migration_guide.md) and [deployment](docs/deployment_guide.md)
+- [Product](docs/pl_academy_prd.md), [system design](docs/system_design_document.md), [schema](docs/database_design.md), [API](docs/api_documentation.md), [curriculum](docs/curriculum_engine.md) and [project structure](docs/project_structure.md)
 
-- npm run db:studio — open Drizzle Studio
-- npm run db:push — push schema directly during local prototyping
-- npm run build — create a production build
-
-OAuth callback URLs for deployment must use the deployed origin, for example https://your-domain.example/api/auth/callback/google.
+The rollout is gated on database adoption, content review and live integration checks. A successful local build alone does not authorize a production release.

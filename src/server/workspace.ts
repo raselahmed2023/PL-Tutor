@@ -148,6 +148,7 @@ export interface WorkspaceData {
   course: WorkspaceCourse;
   enrollment: { id: string; activeItemId: string | null; completedAt: string | null; selectedTrack: SelectedTrack | null; startedAt: string };
   needsTrackSelection: boolean;
+  canSelectTrack: boolean;
   gemsBalance: number;
   modules: WorkspaceModule[];
   missions: WorkspaceMission[];
@@ -179,10 +180,31 @@ function activeTrack(course: WorkspaceCourse, selectedTrack: SelectedTrack | nul
 function isModuleInTrack(
   mission: { trackKey: string; isBonusReward: boolean } | undefined,
   track: SelectedTrack | null,
+  orderIndex: number,
+  branchStart: number,
 ) {
-  if (!mission) return true;
-  if (mission.isBonusReward || mission.trackKey === "shared" || mission.trackKey === "bonus") return true;
+  if (mission?.isBonusReward || mission?.trackKey === "bonus") return true;
+  // Shared closing modules follow the selected branch. Hiding both branches must not unlock the finale.
+  if (!mission || mission.trackKey === "shared") return track !== null || orderIndex < branchStart;
   return track !== null && mission.trackKey === track;
+}
+
+type FoundationModule = Pick<WorkspaceModule, "trackKey" | "orderIndex" | "quizPassed"> & {
+  items: Array<Pick<WorkspaceItem, "itemType" | "requiresSubmissionToAdvance"> & {
+    progress?: { isCompleted: boolean } | null;
+    submission?: { adminStatus: string } | null;
+  }>;
+};
+
+export function foundationComplete(modules: FoundationModule[], branchStart: number) {
+  const foundation = modules.filter(m => m.trackKey === "shared" && m.orderIndex < branchStart);
+  if (!Number.isFinite(branchStart) || !foundation.length) return false;
+  return foundation.every(mod => mod.items.every(item => {
+    if (item.itemType === "quiz") return mod.quizPassed;
+    if (item.itemType === "class" || item.itemType === "conceptual_session") return item.progress?.isCompleted === true;
+    if (item.itemType === "project" || item.requiresSubmissionToAdvance) return item.submission?.adminStatus === "approved";
+    return true;
+  }));
 }
 
 interface ScheduleMaps {
@@ -396,8 +418,11 @@ export async function getWorkspace(userId: string, slug: string): Promise<Worksp
   }
 
   const track = activeTrack(course, enrollment.selectedTrack);
+  const branchStart = course.hasDualTrack ? courseModules.find(mod =>
+    mod.missionId && ["industry", "thesis"].includes(missionById.get(mod.missionId)?.trackKey ?? "")
+  )?.orderIndex ?? Infinity : Infinity;
   const includedModules = courseModules.filter((module) =>
-    isModuleInTrack(module.missionId ? missionById.get(module.missionId) : undefined, track));
+    isModuleInTrack(module.missionId ? missionById.get(module.missionId) : undefined, track, module.orderIndex, branchStart));
   const coreModules = includedModules.filter((module) => {
     const mission = module.missionId ? missionById.get(module.missionId) : undefined;
     return !mission?.isBonusReward;
@@ -539,6 +564,7 @@ export async function getWorkspace(userId: string, slug: string): Promise<Worksp
     return a.orderIndex - b.orderIndex;
   });
 
+  const canSelectTrack = course.hasDualTrack && !enrollment.completedAt && foundationComplete(builtModules, branchStart);
   return {
     status: "ok",
     data: {
@@ -550,7 +576,8 @@ export async function getWorkspace(userId: string, slug: string): Promise<Worksp
         selectedTrack: enrollment.selectedTrack,
         startedAt: enrollment.startedAt.toISOString(),
       },
-      needsTrackSelection: course.hasDualTrack && !enrollment.selectedTrack,
+      canSelectTrack,
+      needsTrackSelection: canSelectTrack && !enrollment.selectedTrack,
       gemsBalance: learner?.gemsBalance ?? 0,
       modules: builtModules,
       missions: courseMissions.map((mission) => ({
@@ -612,6 +639,9 @@ export async function getItemSchedule(userId: string, itemId: string): Promise<I
   ]);
   const approvedIds = new Set(submissionRows.filter(s => s.status === "approved").map(entry => entry.assignmentId));
   const track = row.hasDualTrack ? row.selectedTrack : null;
+  const branchStart = row.hasDualTrack
+    ? itemRows.find(item => item.track === "industry" || item.track === "thesis")?.moduleOrder ?? Infinity
+    : Infinity;
   const coreModules: (PacingModule & {orderIndex:number})[] = [];
   const bonusModules: typeof coreModules = [];
   const itemsByModule = new Map<string, (SequentialHomeworkItem & PacingItem)[]>();
@@ -619,7 +649,7 @@ export async function getItemSchedule(userId: string, itemId: string): Promise<I
   const passedModules = new Set<string>();
   for (const item of itemRows) {
     const bonus = item.isBonusReward === true || item.track === "bonus";
-    if (!isModuleInTrack({ trackKey: item.track ?? "shared", isBonusReward: bonus }, track)) continue;
+    if (!isModuleInTrack({ trackKey: item.track ?? "shared", isBonusReward: bonus }, track, item.moduleOrder, branchStart)) continue;
     if (item.passedAt) passedModules.add(item.moduleId);
     if (item.early) earlyByItem.set(item.id, item.early);
     if (!itemsByModule.has(item.moduleId)) {

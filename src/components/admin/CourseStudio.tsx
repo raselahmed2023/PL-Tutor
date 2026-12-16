@@ -178,7 +178,7 @@ function CurriculumEditor({ report, save, source }: { report: CourseReview; save
       <CourseEditor report={report} save={save} key={"info" + report.revision} />
       <details>
         <summary>Missions and tracks · {report.missions.length}</summary>
-        {report.missions.map((m, i) => <div key={m.id} className={styles.card}>
+        {report.missions.map((m, i) => <div key={m.id + report.revision} className={styles.card}>
           <MissionEditor mission={m} save={save} />
           <Move id={m.id} kind="mission" index={i} length={report.missions.length} save={save} />
         </div>)}
@@ -204,7 +204,7 @@ function CurriculumEditor({ report, save, source }: { report: CourseReview; save
       <p className={styles.muted}>{report.missions.find(m => m.id === active.missionId)?.title} · {active.learningObjectives.join(" · ")}</p>
       {!published && <>
         <details><summary>Edit or reorder module</summary>
-          <ModuleEditor mod={active} report={report} save={save} />
+          <ModuleEditor key={report.revision} mod={active} report={report} save={save} />
           <Move kind="module" id={active.id} index={report.modules.indexOf(active)} length={report.modules.length} save={save} />
         </details>
         <details><summary>Add class, assessment or other item</summary><LessonEditor key={report.revision} moduleId={active.id} save={save} /></details>
@@ -240,30 +240,43 @@ export function CourseStudioCard({ course, onRefresh, onNotify }: Actions & { co
   const [review, setReview] = useState<CourseReview | null>(null);
   const [job, setJob] = useState<JobResult | null>(null);
   const [sourcing, setSourcing] = useState(false);
+  const [needsReload, setNeedsReload] = useState(false);
   const pause = useRef(false);
   const [busy, setBusy] = useState(false);
   const [message, setMessage] = useState("");
   const path = "/api/admin/courses/" + encodeURIComponent(course.id);
-  async function run(action?: () => Promise<string>, refresh = false, live = false) {
+  async function run(action?: () => Promise<string>, {
+    refresh = false, live = false, sourcingJob = false,
+  }: { refresh?: boolean; live?: boolean; sourcingJob?: boolean } = {}) {
     if (busy) return;
     setBusy(true);
     setMessage("");
+    let saved = false;
     try {
       const notice = await action?.();
+      saved = !!action;
       const current = await api<CourseReview>(path + "/publish" + (live ? "?live=true" : ""));
       setReview(current);
+      setNeedsReload(false);
+      saved = false;
       if (refresh) await onRefresh();
       setMessage(notice ?? "");
     } catch (error) {
       const reason = error instanceof Error ? error.message : "Could not load course materials.";
-      setMessage(reason);
+      // A browser interruption can follow several committed classes. Never edit from that old preview.
+      if (saved || sourcingJob) {
+        const latest = await api<CourseReview>(path + "/publish").catch(() => null);
+        if (latest) setReview(latest);
+        setNeedsReload(!latest);
+        setMessage(reason + (latest ? " Saved progress reloaded." : " Reload the saved draft before continuing."));
+      } else setMessage(reason);
       onNotify(reason, false);
     } finally { setBusy(false); }
   }
   const save: Save = change => void run(async () => {
     await api(path, "PATCH", { revision: review?.revision, change });
     return "Draft saved. The quality report has been updated.";
-  }, ["course", "module", "mission"].includes(change.action));
+  }, { refresh: ["course", "module", "mission"].includes(change.action) });
   const source: Source = (mode, itemId) => void run(async () => {
     const queue = taught.filter(l => l.sourcing?.status !== "approved" && (mode === "retry"
       ? ["pending", "needs_review"].includes(String(l.sourcing?.status)) : !l.videos.length));
@@ -271,6 +284,7 @@ export function CourseStudioCard({ course, onRefresh, onNotify }: Actions & { co
     if (explicit && !queue.length) return "No matching classes to process.";
     pause.current = false;
     setSourcing(true);
+    setJob(null);
     let processed = 0;
     let selected = 0;
     try {
@@ -289,13 +303,13 @@ export function CourseStudioCard({ course, onRefresh, onNotify }: Actions & { co
       }
       return "Video checks updated.";
     } finally { setSourcing(false); }
-  });
+  }, { sourcingJob: true });
   function publish(next: boolean) {
     if (!next && !window.confirm("Unpublish this course? It will disappear from the public catalog.")) return;
     void run(async () => {
       await api(path + "/publish", "PATCH", { is_published: next, reviewed: next, review_revision: review?.revision });
       return next ? "Course published." : "Course returned to draft.";
-    }, true);
+    }, { refresh: true });
   }
   const taught = review?.lessons.filter(l => ["class", "conceptual_session"].includes(l.type)) ?? [];
   const missing = taught.filter(l => l.videos.length === 0).length;
@@ -316,11 +330,11 @@ export function CourseStudioCard({ course, onRefresh, onNotify }: Actions & { co
     </div>
     {(busy || message) && <p role="status" className={styles.noticeError}>{busy ? "Updating course materials…" : message}</p>}
     {sourcing && <button type="button" className={button} onClick={() => { pause.current = true; }}>Pause after this class</button>}
-    {review && <fieldset disabled={busy} className={styles.form}>
+    {review && <fieldset disabled={busy || needsReload} className={styles.form}>
       <details>
         <summary>Quality report · {review.issues.length} issues · {taught.length - missing}/{taught.length} sessions with videos</summary>
         <div className={styles.reviewIssues}>{review.issues.map((issue, i) => <p key={i}>{issue}</p>)}</div>
-        <button type="button" className={button} onClick={() => void run(undefined, false, true)}>Verify current videos on YouTube</button>
+        <button type="button" className={button} onClick={() => void run(undefined, { live: true })}>Verify current videos on YouTube</button>
       </details>
       <div className={styles.buttonRow}>
         {!review.course.isPublished && <>

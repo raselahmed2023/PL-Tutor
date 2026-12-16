@@ -60,7 +60,8 @@ export function describeVideo(item: RawVideo): VideoAuditResult {
     thumbnail: (snippet.thumbnails?.high ?? snippet.thumbnails?.default)?.url,
     defaultLanguage: snippet.defaultLanguage, defaultAudioLanguage: snippet.defaultAudioLanguage,
     captions: contentDetails?.caption === undefined ? undefined : contentDetails.caption === "true",
-    language: inferred ? languages[inferred] : "Unknown", languageConfirmed: !!audio,
+    language: inferred ? languages[inferred] : "Unknown",
+    languageConfirmed: !!audio && (!hint || hint === audio),
     regionRestriction: restriction, privacyStatus: status.privacyStatus, embeddable: status.embeddable,
     available: !reason, verifiedAt: new Date().toISOString(), coverage: 0, score: 0,
   };
@@ -101,11 +102,30 @@ function subjectTerms(request: ClassSourcingRequest) {
 
 export function buildSearchQuery(request: ClassSourcingRequest, pool: Pool) {
   const title = request.title.replace(/^(class|day|week|lesson|session)\s*[\d.-]+\s*[:-]?\s*/i, "");
-  const scope = [title, ...(request.topicBullets ?? []).slice(0,3), request.moduleTitle, request.objectives?.[0],
-    request.prerequisites?.[0]].filter(Boolean).join(" ");
-  const terms = words(scope).filter(w => !words(subjectTerms(request)).includes(w)).slice(0,8);
+  const subject = subjectTerms(request);
+  if (target(request)) {
+    // These lesson titles already contain the target-language term and the exact exercise.
+    // Repeated boilerplate from the generated Bangla objectives eliminates useful results.
+    return [subject, title.slice(0, 120), "বাংলায়"].join(" ");
+  }
+  const terms = new Set<string>();
+  const skip = new Set(words(subject));
+  function include(text: string | undefined, count: number) {
+    if (!text) return;
+    for (const word of words(text)) {
+      if (skip.has(word) || terms.has(word)) continue;
+      terms.add(word);
+      if (--count === 0) break;
+    }
+  }
+  include(title, 4);
+  for (const bullet of request.topicBullets?.slice(0, 3) ?? []) include(bullet, 1);
+  include(request.moduleTitle, 1);
+  include(request.objectives?.[0], 1);
+  include(request.prerequisites?.[0], 1);
   const format = (request.targetDurationMinutes ?? 120) <= 50 ? "lesson" : "lecture";
-  return [subjectTerms(request), ...terms, request.difficulty, format, languages[pool]].filter(Boolean).join(" ").slice(0,220);
+  const context = [subject, ...terms].join(" ").trim().slice(0,170);
+  return [context, request.difficulty?.slice(0,25), format, languages[pool]].filter(Boolean).join(" ");
 }
 
 export function scoreVideo(detail: VideoMetadata, request: ClassSourcingRequest): Candidate | null {
@@ -115,17 +135,22 @@ export function scoreVideo(detail: VideoMetadata, request: ClassSourcingRequest)
   const lang = languageCode(detail.language);
   if (required && lang !== required || !lang && detail.defaultAudioLanguage) return null;
   if (subject && !subject.pattern.test(detail.title + " " + detail.channelTitle)) return null;
+  if (/interview questions|technical mcqs|job interview|mock test/i.test(detail.title) &&
+      !/interview|mock test/i.test(request.title)) return null;
+  if (/\bexcel\b/i.test(request.title) && !/\bexcel\b/i.test(detail.title)) return null;
+  if (request.courseCode === "PL-CSF-101" && /\b(python|numpy|pandas|javascript)\b/i.test(detail.title) &&
+      !/\b(python|numpy|pandas|javascript)\b/i.test(request.title)) return null;
   const haystack = new Set(words(detail.title + " " + detail.description.slice(0,3000)));
   const bullets = request.topicBullets?.length ? request.topicBullets : [request.title];
   const matchedBullets = bullets.flatMap((bullet, index) => {
     const tokens = words(bullet);
     const hits = tokens.filter(token => haystack.has(token));
-    return tokens.length && hits.length >= Math.min(3, Math.ceil(tokens.length * 0.45)) ? [index] : [];
+    return tokens.length && hits.length >= Math.min(4, Math.ceil(tokens.length * 0.55)) ? [index] : [];
   });
   const coverage = matchedBullets.length / bullets.length;
   if (!coverage) return null;
   const titleWords = new Set(words(detail.title));
-  const relevant = words([request.title, request.moduleTitle, subjectTerms(request), ...bullets].join(" "));
+  const relevant = words([request.title, ...bullets].join(" "));
   if (!relevant.some(token => titleWords.has(token))) return null;
   const trusted = /MIT OpenCourseWare|Stanford|Harvard|CS50|UC Berkeley|Carnegie Mellon|Princeton|NPTEL|Khan Academy|10 Minute School|Gate Smashers|freeCodeCamp|Anisul Islam|Learn with Sumit|Programming Hero|CodeWithHarry|Apna College|3Blue1Brown|StatQuest/i.test(detail.channelTitle ?? "");
   const age = detail.publishedAt ? Math.max(0, (Date.now() - Date.parse(detail.publishedAt)) / 31557600000) : 10;
@@ -182,7 +207,13 @@ export async function sourceClassVideos(request: ClassSourcingRequest) {
   const standard = !request.conceptual && minutes >= 90 && minutes <= 120;
   const min = standard ? 5400 : minutes * 48;
   const max = standard ? 7200 : minutes * 69;
-  const eligible = candidates.filter(v => v.languageConfirmed && !v.regionRestriction);
+  const eligible = candidates.filter(v => {
+    if (!v.languageConfirmed || v.regionRestriction) return false;
+    const focal = words([request.title, ...v.matchedBullets.map(i=>request.topicBullets?.[i])].join(" "));
+    const title = new Set(words(v.title));
+    const common = new Set(["ai","ml","data","system","tool","first","code","new","problem","project","build"]);
+    return focal.some(w => !common.has(w) && title.has(w));
+  });
   const select = (list: Candidate[]) => assemble(list,min,max,standard ? 3 : 2,Math.ceil(total * 0.5));
   const qualified = pools.map(code => select(eligible.filter(v => v.language === languages[code]))).filter(list => list.length);
   const videos = qualified.sort((a,b) => rank(b) - rank(a))[0] ?? select(eligible);

@@ -1,0 +1,248 @@
+{
+  "Module 00: Must Know": {
+    "cards": [
+      ["Retrieval-augmented generation", "supply relevant source passages to a model when it answers a question"],
+      ["Model Context Protocol", "give clients a common interface for discovering the tools and resources a server offers"],
+      ["Agent loop", "choose an action, inspect its result and decide whether another step is needed"],
+      ["Supervised fine-tuning", "adjust model parameters using examples of desired responses"],
+      ["Weight quantization", "store model parameters using a smaller set of numeric values"],
+      ["Token", "one unit of text processed by a language model"],
+      ["Context window", "the maximum sequence length a model can consider in one request"],
+      ["Inference", "run a trained model to produce a prediction from new input"],
+      ["Training set", "the examples used to fit a model's parameters"],
+      ["Evaluation set", "held-out examples used to measure how well a model generalizes"]
+    ],
+    "cases": [
+      "A help desk must cite the latest edition of a manual that changes weekly. Which approach can bring the revised passages into each answer while keeping the model weights fixed?",
+      "Three different assistants each need to discover the same calendar tools without a custom integration for every pairing. Which interface addresses that requirement?",
+      "A scheduler checks a room, sees a conflict and tries the next acceptable time until it finds a vacancy or reaches a limit. What controls the repeated decisions?",
+      "Support agents have corrected thousands of draft responses. The team wants to train a consistent reply style from these input and output pairs. Which approach fits?",
+      "A model fits in memory only after its parameters are converted to four-bit representations. What change made this possible?",
+      "A model has 8 billion weights. Ignoring overhead, how much space is saved by changing every weight from 16 bits to 4 bits, using decimal gigabytes?",
+      "12 GB",
+      "4 GB",
+      "16 GB",
+      "Each weight saves 12 bits. Eight billion weights save 96 billion bits, or 12 billion bytes."
+    ],
+    "prior": [
+      "A tokenizer splits a long word into three pieces. What is each piece called in the model's input?",
+      "An assistant drops the beginning of a long conversation after reaching its sequence limit. Which model constraint explains this?",
+      "A deployed language model predicts the next word without updating its parameters. What stage is running?",
+      "The optimizer repeatedly reads the same labeled reviews to minimize error. Which part of the dataset is it using?",
+      "Which split should remain unseen during fitting so a final score can estimate performance on new examples?"
+    ],
+    "problem": [
+      "An assistant has a combined limit of 8,192 text units. Its instructions and conversation consume 2,200 units, and the reply needs 1,200. At most how many complete 800-unit passages fit?",
+      "5 passages",
+      "6 passages",
+      "7 passages",
+      "The remaining allowance is 4,792 units. Six passages need 4,800, which exceeds the limit by eight."
+    ],
+    "topics": ["Request budgeting", "Model storage"]
+  },
+  "Bonus Week — Advanced Algorithms": {
+    "cards": [
+      ["Unbounded knapsack", "maximize value within a capacity when each item type can be used any number of times"],
+      ["Merge sort", "order a sequence by recursively sorting its halves and combining the ordered runs"],
+      ["Longest common subsequence", "find the most symbols two sequences share in order while allowing gaps"],
+      ["Kruskal's algorithm", "build a spanning tree by scanning all edges by increasing weight and skipping cycles"],
+      ["Prim's algorithm", "grow a single tree by selecting a cheapest edge from the tree to an unvisited vertex"],
+      ["Dynamic programming", "reuse solutions to overlapping subproblems in a larger computation"],
+      ["Disjoint-set union", "maintain non-overlapping groups with operations to merge groups and find representatives"],
+      ["Stable ordering", "preserve the original relative order of records with equal sort keys"],
+      ["Inversion", "a pair of positions whose earlier value is larger than the later value"],
+      ["Connected component", "a maximal group of vertices joined to one another by paths in an undirected graph"]
+    ],
+    "cases": [
+      "A workshop has a fixed stock of wood and unlimited orders for each product. Each product consumes some wood and brings a profit. Which model finds the most profitable mix?",
+      "A sorting routine splits a list in two until each run has one element, then repeatedly compares the front elements of two runs. Which algorithm is this?",
+      "A comparison tool must retain the longest series of unchanged lines in their original order even when new lines appear between them. What should it compute?",
+      "A network planner starts with isolated towns, sorts every possible road by cost and adds a road only when it joins separate groups. Which algorithm is running?",
+      "A cable crew starts at one exchange and repeatedly extends the paid-for network by its cheapest link to an unconnected house. Which algorithm follows this rule?",
+      "A bag holds 7 kg. Each 2 kg item earns 3 points and each 3 kg item earns 5. With unlimited copies and no partial items, what is the largest score?",
+      "11 points",
+      "10 points",
+      "12 points",
+      "Two light items and one heavy item use 7 kg and earn 11. With zero or two heavy items the best totals are 9 and 10 respectively."
+    ],
+    "prior": [
+      "A sequence comparison stores the answer for each pair of prefix lengths so later steps can look it up. What technique makes that reuse possible?",
+      "A graph routine must repeatedly ask whether two nodes belong to the same group and then combine groups. Which data structure supports both operations?",
+      "A list already follows registration order. After sorting by score, tied entrants must keep that original order. Which property is required?",
+      "In the list [2, 5, 3], what is the standard name for the out-of-order pair formed by 5 and 3?",
+      "Five railway stations are reachable from one another, and no track connects them to any other station. What do the five stations form?"
+    ],
+    "problem": [
+      "An undirected graph has edges AB of cost 1, BC of cost 2, AC of cost 3, CD of cost 4 and AD of cost 8. What is the minimum cost of connecting all four vertices?",
+      "7",
+      "6",
+      "11",
+      "AB and BC connect the first three vertices for 3. Adding AC would leave D isolated. CD is the cheapest way to reach D and brings the total to 7."
+    ],
+    "topics": ["Minimum spanning tree cost", "Capacity optimization"]
+  },
+  "Career Prep & Final Capstone": {
+    "cards": [
+      ["Executive summary", "give a decision maker a brief account of the finding, its implications and the proposed action"],
+      ["Dashboard narrative", "arrange charts so a reader can follow a business question from the overview to its likely drivers"],
+      ["Sensitivity analysis", "check whether a recommendation changes when plausible assumptions vary"],
+      ["Portfolio README", "document the project question, data sources, setup and steps needed to reproduce the work"],
+      ["Outcome-focused résumé bullet", "describe a specific contribution and its measured effect in a concise application statement"],
+      ["Baseline", "the reference level against which a change is measured"],
+      ["Denominator", "the population or quantity used as the divisor in a rate"],
+      ["Cohort", "a group defined by a shared starting event or period and followed over time"],
+      ["Confounding variable", "a factor associated with both an exposure and an outcome that can distort their apparent relationship"],
+      ["Missing-value rate", "the share of expected observations for which a value is absent"]
+    ],
+    "cases": [
+      "A director has one minute before a budget meeting and needs the principal finding, the risk and the decision requested. Which deliverable should open the presentation?",
+      "A reviewer can see that sales fell but cannot tell where. You reorganize the charts from total revenue to regions to product categories. What have you improved?",
+      "A proposal depends on customer acquisition costing $12. The team asks what happens at $9, $15 and $18. Which analysis addresses that concern?",
+      "A recruiter clones the capstone repository and wants the data dictionary link, install steps and order for running SQL and Python. Where should this guide be placed?",
+      "You want an application to show that your automation reduced weekly reporting time from five hours to two. Which résumé element should convey this?",
+      "A pilot reduces weekly report preparation from 120 minutes to 75 minutes for each of eight analysts. If the improvement persists for four weeks, how many staff hours are saved?",
+      "24 hours",
+      "6 hours",
+      "40 hours",
+      "Each analyst saves 45 minutes per week. Multiplying by eight people and four weeks gives 1,440 minutes, which is 24 hours."
+    ],
+    "prior": [
+      "The team compares the new delivery time with the average from the four weeks preceding a process change. What role does the earlier average play?",
+      "Two dashboards report the same 30 renewals but one divides by all customers and the other by customers due to renew. What differs between the calculations?",
+      "You follow everyone who first subscribed in March and chart their retention for six months. What is this group called?",
+      "Customers who chose premium support renew more often. Larger firms both choose premium support more often and renew at higher rates for independent reasons. What role could firm size play?",
+      "A survey has 200 rows, and 30 lack an age. What quality measure for the age column equals 15%?"
+    ],
+    "problem": [
+      "A desktop campaign converts 40 of 200 visitors. A mobile campaign converts 30 of 600 visitors. Which conversion rate should appear in the combined headline?",
+      "8.75%",
+      "12.5%",
+      "25%",
+      "Pool the 70 conversions and 800 visitors. The simple average of the two rates gives each device group equal weight despite their different audiences."
+    ],
+    "topics": ["Aggregating conversion rates", "Quantifying project impact"]
+  },
+  "Generative AI & Vectorless RAG Elective": {
+    "cards": [
+      ["Lexical retrieval", "rank passages according to the query terms they contain and how informative those terms are"],
+      ["Reranking", "apply a second relevance scorer to reorder a small set of candidate passages"],
+      ["Groundedness check", "test whether the supplied evidence supports the claims in a generated answer"],
+      ["Abstention", "withhold an answer when the available evidence is insufficient"],
+      ["Human escalation", "send an unresolved case to an authorized reviewer for a decision"],
+      ["Retrieval recall", "the fraction of all known relevant passages returned by a search"],
+      ["Retrieval precision", "the fraction of returned passages judged relevant"],
+      ["Latency budget", "the time allowance for completing a request or one processing stage"],
+      ["Reference answer", "a reviewed response used as a comparison point when scoring outputs"],
+      ["Regression suite", "a repeatable collection of tests used to detect quality drops after changes"]
+    ],
+    "cases": [
+      "A parts catalog uses exact alphanumeric identifiers, and the team cannot maintain an embedding index. Which approach can rank documents by matches to those identifiers?",
+      "The correct paragraph is usually among the first 30 results but rarely among the three sent to the model. Which step can improve their order without expanding the prompt?",
+      "An answer states that refunds take five days. Reviewers must determine whether any cited paragraph supports that number. Which evaluation should they run?",
+      "No passage establishes the requested deadline. The product rule says to acknowledge that the documents do not establish a date and stop. Which response strategy fits?",
+      "Two current policy documents contradict each other. The workflow must open a case for a specialist with both passages attached. Which action is required?",
+      "An evaluation uses 200 questions. Search costs $0.002 per question. Generation costs $0.018 per answered question, and the system answers 150. What is the total cost?",
+      "$3.10",
+      "$3.00",
+      "$4.00",
+      "All 200 searches cost $0.40. The 150 generated responses cost $2.70, giving a total of $3.10."
+    ],
+    "prior": [
+      "A reviewer identifies eight relevant sections in a handbook. The search returns six of them. Which measure is 6 divided by 8?",
+      "A search returns ten paragraphs, and a reviewer judges seven useful. Which measure is 70%?",
+      "A service promises a two-second response. The team assigns 400 milliseconds to search and the rest to generation and delivery. What does the 400-millisecond figure represent?",
+      "An editor writes the expected response for each question before testing a new prompt. What is each reviewed response called?",
+      "A team replays previously solved cases each time it changes a retrieval rule. What is this collection of checks called?"
+    ],
+    "problem": [
+      "Of 100 evaluation questions, 80 receive the correct source passage. The model answers 75% of those correctly and gets every remaining question wrong. What is end-to-end accuracy?",
+      "60%",
+      "75%",
+      "80%",
+      "The model succeeds on 0.75 × 80 = 60 questions. The end-to-end score includes all 100 questions, including those that lacked the correct source."
+    ],
+    "topics": ["End-to-end answer accuracy", "Evaluation cost"]
+  },
+  "Deployment, CI/CD & Capstone": {
+    "cards": [
+      ["Container image", "package application files and runtime dependencies into a versioned artifact"],
+      ["Reverse proxy", "accept client requests at a public endpoint and forward them to the appropriate internal service"],
+      ["Continuous integration pipeline", "automatically build and test proposed changes before integration"],
+      ["Readiness check", "tell a traffic router whether an instance can currently accept requests"],
+      ["Rollback", "restore a previously working release when the latest deployment causes failures"],
+      ["Metric", "a numerical measurement recorded over time, often aggregated across requests"],
+      ["Structured log", "an event record with named fields that support filtering and analysis"],
+      ["Trace", "a linked set of timed operations showing the path of a request through services"],
+      ["Tenant isolation", "keep each customer organization's data accessible only within its authorized scope"],
+      ["Runtime configuration", "supply environment-specific settings when starting an application"]
+    ],
+    "cases": [
+      "A team wants to promote the exact same packaged app and runtime from staging to production by digest. What should it promote?",
+      "A single NGINX endpoint sends requests under /api to an application service and other paths to a web frontend. What role is NGINX performing?",
+      "Every pull request should compile the service and run its tests before reviewers can merge it. Which automation handles this?",
+      "A new instance is running but still loading its model. Which signal should keep it out of the load balancer's rotation until initialization finishes?",
+      "Errors spike immediately after a release. The database remains compatible with yesterday's working version. Which action restores that version?",
+      "A deployment needs at least four ready instances at all times. Six are ready initially. New instances take a minute to become ready. How many existing instances can be stopped before the first replacement becomes ready?",
+      "2",
+      "3",
+      "4",
+      "Stopping two leaves the required four. Starting a replacement provides no serving capacity until that replacement is ready."
+    ],
+    "prior": [
+      "An operations chart plots the number of failed requests each minute for the last day. What type of telemetry supplies this series?",
+      "An engineer filters individual events by request ID, status and deployment version, all stored as separate named fields. What is one such record?",
+      "A request spans a gateway, a retrieval service and a database. You want to see how much of its total time each operation consumed. Which signal fits?",
+      "An integration test signs in as one customer and confirms that a different customer's project is unavailable. What property is under test?",
+      "The same build needs a different service URL in each environment. What provides this value when the process starts?"
+    ],
+    "problem": [
+      "A new release serves 500 requests with 20 errors. The previous version serves 9,500 requests with 19 errors. The release policy stops a rollout when its own error rate exceeds 1%. What should happen?",
+      "Stop the rollout because the new version has a 4% error rate.",
+      "Continue because errors across both versions total 0.39%.",
+      "Continue because the previous version has a 0.2% error rate.",
+      "The policy applies to the new version alone. Its 20 errors in 500 requests exceed the limit even though the combined rate looks healthy."
+    ],
+    "topics": ["Release-specific error rates", "Rolling deployment capacity"]
+  },
+  "System Design & Testing Elective": {
+    "cards": [
+      ["Work queue", "hold pending tasks until a worker is available to process them"],
+      ["Response cache", "reuse a previously computed result while its key and freshness conditions still match"],
+      ["Bulkhead isolation", "reserve separate resource pools so one overloaded workload cannot exhaust every service slot"],
+      ["Contract test", "verify that a service provider still satisfies the interface expected by a consumer"],
+      ["Integration test", "exercise real interactions between components such as application code and a database"],
+      ["Throughput", "the number of operations a system completes per unit of time"],
+      ["Concurrency", "the number of operations in progress at the same instant"],
+      ["Test fixture", "a known starting state or dataset prepared for a test"],
+      ["Unit test", "check a small piece of logic independently of external services"],
+      ["Flaky test", "a check that sometimes passes and sometimes fails under apparently identical conditions"]
+    ],
+    "cases": [
+      "Report generation takes a minute. The API must acknowledge accepted requests immediately, and workers will pick them up as capacity becomes available. Where should pending jobs wait?",
+      "A public product description changes once an hour but is requested thousands of times per minute. Which layer can return the same computed response until it expires?",
+      "A surge in slow model requests consumes every worker and starves regular checkout requests. Which pattern reserves independent capacity for the two workloads?",
+      "A service renamed an output field and broke its mobile client. Which check compares provider responses with the fields that client requires?",
+      "A query passes with a stub but fails against PostgreSQL. Which test should run the repository method against an isolated real database?",
+      "A service receives 120 jobs per minute. Each worker completes 15 jobs per minute. What is the smallest whole number of workers that keeps average utilization at or below 80%?",
+      "10 workers",
+      "8 workers",
+      "9 workers",
+      "At 80% utilization a worker contributes 12 jobs per minute. Dividing 120 by 12 gives ten workers. Eight would run at full capacity."
+    ],
+    "prior": [
+      "A benchmark reports 600 completed requests per second over a ten-minute run. What does this number measure?",
+      "A debugger shows 24 unfinished tasks at a particular instant, including those waiting for network responses. What quantity is 24?",
+      "Each checkout test starts with the same two customers and three products in a temporary database. What is this prepared dataset called?",
+      "A developer calls a pure discount function with boundary values and compares its output with expected numbers. Which level of test is this?",
+      "An unchanged check passes on one run and fails on the next because its assertions depend on an unpredictable clock. What is this behavior called?"
+    ],
+    "problem": [
+      "A JavaScript service uses if (limit) return limit and otherwise returns 10. The requirements allow zero and specify 10 only for missing values. Which test exposes the defect?",
+      "Pass 0 and expect 0.",
+      "Pass undefined and expect 10.",
+      "Pass 5 and expect 5.",
+      "JavaScript treats zero as falsy, so the function incorrectly returns 10 for a valid zero. Both other inputs already produce their required results."
+    ],
+    "topics": ["Testing a valid zero", "Sizing worker pools"]
+  }
+}

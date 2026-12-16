@@ -1,6 +1,8 @@
 type TypedItem = {
   itemType?: string;
   item_type?: string;
+  orderIndex?: number;
+  order_index?: number;
 };
 
 export function curriculumItemType(item: TypedItem) {
@@ -17,6 +19,11 @@ function isAssignmentItem(item: TypedItem) {
 }
 
 export function interleaveCurriculumItems<T extends TypedItem>(items: T[]): T[] {
+  // Saved curriculum order also defines the server's homework and quiz gates.
+  // Only infer assignment positions for outlines that have no explicit order.
+  if (items.every(item => typeof (item.orderIndex ?? item.order_index) === "number")) {
+    return [...items].sort((a, b) => (a.orderIndex ?? a.order_index!) - (b.orderIndex ?? b.order_index!));
+  }
   const assignments = items.filter(isAssignmentItem);
   if (!assignments.length) return items;
 

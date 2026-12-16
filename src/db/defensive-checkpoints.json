@@ -1,0 +1,371 @@
+{
+  "Cyber Basics, Law and Lab Setup": {
+    "cards": [
+      ["Written authorization", "a documented grant of permission from the responsible owner"],
+      ["Rules of engagement", "the agreed operating limits, schedule, contacts and stop conditions for an exercise"],
+      ["Lab isolation", "a boundary that keeps training activity separate from everyday systems"],
+      ["Threat model", "a structured account of assets, possible harms and safeguards"],
+      ["Synthetic data", "invented records designed to represent realistic patterns without copying real people"],
+      ["Confidentiality", "keeping information accessible only to intended recipients"],
+      ["Integrity", "preserving information against improper changes"],
+      ["Availability", "ensuring people can use a service when needed"],
+      ["Accountability", "the ability to establish who was responsible for an action"],
+      ["Data minimization", "collecting only the fields needed for a stated purpose"]
+    ],
+    "cases": [
+      "The instructor has a proposed schedule but needs evidence that the system owner has consented. What is missing?",
+      "The team has permission and needs to agree when to pause a drill and whom to contact. Which document should it complete?",
+      "Students discover their classroom environment shares a connection with the office billing system. Which design goal deserves attention?",
+      "A group maps which records matter, what could go wrong and which controls reduce each risk. What is it building?",
+      "The class needs varied orders and addresses for a billing exercise but cannot use customer records. What should populate the exercise?",
+      "The signed exercise window runs from 09:00 through 11:00 on Monday. Setup finishes at 10:45 and the uninterrupted drill takes 30 minutes. What should the lead do?",
+      "Postpone the drill until the owner agrees to a window that fits it.",
+      "Start at 10:45 because the start time is inside the window.",
+      "Run the drill at 09:00 on Tuesday under the original permission.",
+      "Only 15 minutes remain. A 30-minute run cannot finish by 11:00, and the agreement covers Monday only."
+    ],
+    "prior": [
+      "A report lists grades accurately and opens immediately, but every student can see classmates' marks. Which property failed?",
+      "A calculation silently changes a saved score from 82 to 28. Which property was lost?",
+      "Records remain private and correct, but a prolonged outage prevents registration. Which property suffered?",
+      "A shared account leaves the supervisor unable to identify who approved a change. Which property is missing?",
+      "The attendance form stops asking for home addresses because the class needs only student codes. What principle does this follow?"
+    ],
+    "problem": [
+      "A lab requires three unique student roles, one shared dataset and no personal information. Which plan satisfies all three requirements?",
+      "Give each student a distinct role and grant all three access to one fictional dataset.",
+      "Give the group one shared account and three copies of a fictional dataset.",
+      "Assign three distinct roles and share a copy of last year's admissions records.",
+      "The first plan separates roles, keeps one source of exercise data and avoids using anyone's personal records."
+    ],
+    "topics": ["Training environment design", "Exercise scheduling"]
+  },
+  "Linux and Networking": {
+    "cards": [
+      ["File owner", "the user identity assigned ownership of a file"],
+      ["Group permission", "an access right assigned to members of a file's associated group"],
+      ["DNS", "the service that translates a host name into records such as network addresses"],
+      ["TCP", "a transport that provides a reliable, ordered byte stream"],
+      ["TLS", "a protocol that protects data in transit and can authenticate the service to the client"],
+      ["Absolute path", "a file location expressed from the filesystem root"],
+      ["Relative path", "a file location interpreted from the current working directory"],
+      ["Process", "a running instance of a program"],
+      ["IP address", "a network-layer address assigned to an interface"],
+      ["Port number", "a numeric identifier that distinguishes transport endpoints on a host"]
+    ],
+    "cases": [
+      "A shared report lists Lina as its individual owner and Finance as its group. Which attribute identifies Lina?",
+      "Every member of the editors team should read a project file, while other staff should have no access. Which access category represents the editors?",
+      "An internal directory lists a service by name. Which service supplies the corresponding address to a client?",
+      "A file transfer requires lost bytes to be retransmitted and delivered to the application in order. Which transport meets that requirement?",
+      "A browser checks a server certificate and establishes an encrypted session. Which protocol provides those properties?",
+      "A file grants read and write to its owner, read to its group and no access to others. Rina belongs to that group and is not the owner. No other access rules apply. What can she do with the file's contents?",
+      "Read the contents without modifying them.",
+      "Read and modify the contents because the owner can.",
+      "Neither read nor modify the contents because she is not the owner.",
+      "Rina matches the group category, which grants reading only. The owner's write permission does not transfer to her."
+    ],
+    "prior": [
+      "A scheduled task must refer to the same report regardless of its starting folder. Which form of file location works independently of that folder?",
+      "Two users open reports/today.txt from different home directories and see different files. What kind of location did they supply?",
+      "A text editor is open twice and each instance has its own identifier and memory. What does each instance represent?",
+      "The inventory lists a network interface with the value 192.0.2.15. What kind of identifier is that value?",
+      "Two services share one address and transport protocol. What numeric field distinguishes their listening endpoints?"
+    ],
+    "problem": [
+      "An administrator merges two logs. One entry reads 13:15 at UTC+06 and the other reads 07:20 at UTC on the same date. Which event came first?",
+      "The first entry preceded the second by five minutes.",
+      "The second entry preceded the first by five minutes.",
+      "The second entry preceded the first by five hours and 55 minutes.",
+      "Subtract six hours from 13:15 to obtain 07:15 UTC. That is five minutes before 07:20 UTC."
+    ],
+    "topics": ["Comparing log timestamps", "Effective file access"]
+  },
+  "OS, Databases, Cloud and VPS": {
+    "cards": [
+      ["Least privilege", "granting only the permissions required for a task"],
+      ["Database view", "a named query that can expose selected rows or columns"],
+      ["Service account", "a dedicated identity used by a workload rather than a person"],
+      ["Recovery point objective", "the maximum tolerable amount of lost data expressed as elapsed time"],
+      ["Recovery time objective", "the target maximum interval before a disrupted service resumes"],
+      ["Virtual machine", "an isolated software-defined computer with its own guest operating system"],
+      ["Operating system", "the software layer that manages processes, memory and device access"],
+      ["Primary key", "one or more columns that uniquely identify a row and cannot be null"],
+      ["Transaction", "a unit of database work that can commit or roll back as a whole"],
+      ["Backup", "a separate recoverable copy of data"]
+    ],
+    "cases": [
+      "A reporting job needs to read sales totals. An administrator removes its unrelated ability to alter invoices. Which principle guided that decision?",
+      "Analysts need a reusable result showing department totals while the underlying payroll rows stay private. Which database object can expose just that query result?",
+      "A nightly import must keep working when the employee who wrote it leaves the company. What type of identity should the import use?",
+      "A shop can tolerate losing at most the last 15 minutes of orders after an outage. Which target does that describe?",
+      "Operations requires the store to accept orders again within one hour of disruption. Which target does this specify?",
+      "A system fails at 14:50. Its newest usable copy is from 14:20. The service resumes at 15:10. The business allows 15 minutes of data loss and 30 minutes of downtime. Which limit was exceeded?",
+      "Only the data-loss limit.",
+      "Only the downtime limit.",
+      "Both limits.",
+      "The missing interval spans 30 minutes, exceeding 15. Restoring service took 20 minutes, within the allowed 30."
+    ],
+    "prior": [
+      "A provider lets a team install a guest kernel on a rented software-defined computer. What has the team rented?",
+      "Several applications need processor time and protected memory on the same host. Which layer allocates those resources?",
+      "An orders table must reject two rows with the same order identifier and reject an absent identifier. Which constraint can enforce both conditions?",
+      "An order and its matching ledger entry must either both be saved or both be discarded. What should group those writes?",
+      "A storage failure destroys the working disk. Which separately stored artifact can supply the missing records?"
+    ],
+    "problem": [
+      "A finance analyst needs totals by month, cannot see employee names and cannot edit payroll. Which grant meets all three requirements?",
+      "Read access only to a monthly aggregate that excludes names, with no access to the base table.",
+      "Read access to the full payroll table with a dashboard that hides the names.",
+      "Read and write access to a copy of payroll with names removed.",
+      "The aggregate exposes only the needed values. Removing base-table access protects names, and the read-only grant prevents edits."
+    ],
+    "topics": ["Restricted reporting access", "Restoration targets"]
+  },
+  "Network Security and Vulnerability Assessment": {
+    "cards": [
+      ["Asset inventory", "a maintained register of systems, their purpose and accountable owners"],
+      ["Severity rating", "an estimate of the technical seriousness of an identified issue"],
+      ["Business impact", "the consequences of a disruption for customers and organizational goals"],
+      ["Remediation plan", "a record of corrective work, responsible people, deadlines and verification criteria"],
+      ["Residual risk", "the risk that remains after safeguards have been applied"],
+      ["Asset owner", "the person accountable for decisions about a particular resource"],
+      ["Likelihood", "an estimate of how probable an event is within a stated period"],
+      ["Network segmentation", "separating networks into zones with controlled communication between them"],
+      ["Change approval", "a recorded decision authorizing a proposed modification"],
+      ["Maintenance window", "a scheduled interval reserved for planned service changes"]
+    ],
+    "cases": [
+      "An audit team needs a reliable list of supported devices, business functions and responsible departments. Which record should it consult?",
+      "Two departments use the same software. A vendor publishes one technical rating for an issue before either department assesses its own operations. What does the rating describe?",
+      "One service interruption prevents payroll for 800 staff while another delays a test run. Which consideration explains their different organizational consequences?",
+      "A review found three outstanding corrective actions with no deadlines or assignees. What document should the team complete?",
+      "After a corrective change, a small chance of service interruption remains. What should the owner assess before accepting that remaining exposure?",
+      "A team prioritizes existing findings by likelihood times impact, with larger scores first. A has values 2 and 5, B has 4 and 3, and C has 1 and 5. What is the correct order?",
+      "B, then A, then C.",
+      "A, then C, then B.",
+      "B, then C, then A.",
+      "The stated rule gives scores of 12 for B, 10 for A and 5 for C. Sorting by impact alone would miss the difference in likelihood."
+    ],
+    "prior": [
+      "The director needs someone accountable for deciding whether a particular service can be retired. Which role should be named?",
+      "An estimate says an outage has a one-in-four chance of occurring this year. Which part of a risk assessment is that?",
+      "A school puts its guest devices and finance systems in separate zones with limited communication. Which architectural practice does this illustrate?",
+      "A review board signs off on the proposed configuration update. Which governance step is now complete?",
+      "Users are told that scheduled updates may interrupt the service between midnight and 01:00. What has been announced?"
+    ],
+    "problem": [
+      "An inventory contains 120 devices. Reports cover 90 distinct devices. A second team verifies 20 devices, 8 of which were already covered. What share now has evidence?",
+      "85%",
+      "91.7%",
+      "75%",
+      "The second team adds 12 devices. The combined total is 102 of 120, or 85%. Counting all 20 again would inflate coverage."
+    ],
+    "topics": ["Assessment coverage", "Risk-based prioritization"]
+  },
+  "Recon and Bug Bounty": {
+    "cards": [
+      ["Program scope", "the written boundary defining which systems and activities a program permits"],
+      ["Disclosure policy", "the agreement governing when and how findings may be shared"],
+      ["Evidence redaction", "removing sensitive details from a copy prepared for a reviewer"],
+      ["Impact statement", "a description of the consequences supported by the available evidence"],
+      ["Duplicate report", "a submission that describes the same underlying issue as an earlier report"],
+      ["Point of contact", "the designated person or team for questions about an engagement"],
+      ["Observation", "a fact directly supported by the supplied record"],
+      ["Hypothesis", "a provisional explanation that still requires validation"],
+      ["Remediation owner", "the person accountable for coordinating a corrective change"],
+      ["Retest result", "recorded evidence of whether an agreed correction met its acceptance criteria"]
+    ],
+    "cases": [
+      "An asset belongs to the same organization as the listed services, but its name is absent from the permission list. Which document determines whether it is included?",
+      "A learner wants to publish an account of a resolved issue. What governs the timing and permitted level of detail?",
+      "A supplied screenshot includes an unrelated customer's address. The reviewer needs only the status message. What should be applied to the shareable copy?",
+      "A reviewer understands the observed behavior but asks how it affects the customer. Which report section should answer that question?",
+      "Two tickets use different wording but give the same evidence for the same root cause and affected release. How should the later ticket be classified?",
+      "The exercise brief permits work on one named training service. An instructor mentions a second service in an informal chat. Which action respects the written boundary?",
+      "Pause any work on the second service and request a written scope decision from the authorized owner.",
+      "Treat the chat as permission for every service used by the class.",
+      "Assume both services are included because the same organization owns them.",
+      "A shared owner and an informal mention do not extend the agreed boundary. A documented decision resolves the uncertainty."
+    ],
+    "prior": [
+      "The program description and class brief give conflicting submission deadlines. Who is designated to resolve questions about the engagement?",
+      "A reviewer reads a timestamp directly from a supplied audit record without drawing any conclusion about its cause. What kind of statement is this?",
+      "A report suggests a configuration change might explain the event but provides no corroborating evidence. How should the explanation be labeled?",
+      "The team has accepted a finding and needs one person responsible for coordinating its correction. Which role should it assign?",
+      "After an approved correction, the reviewer records that the agreed acceptance check passed. What record did the reviewer create?"
+    ],
+    "problem": [
+      "A team receives 12 submissions. Three refer to the same underlying issue, two others are outside the program, and the remainder describe separate eligible issues. How many distinct eligible issues remain?",
+      "8",
+      "7",
+      "10",
+      "Set aside the two ineligible reports. Among the remaining ten, the group of three represents one issue, so subtract two repeated entries."
+    ],
+    "topics": ["Counting unique reports", "Permission boundaries"]
+  },
+  "SOC, SIEM and EDR": {
+    "cards": [
+      ["Security operations center", "the team or function responsible for monitoring and responding to security events"],
+      ["SIEM", "a platform that collects and correlates security records from multiple sources"],
+      ["Endpoint telemetry", "activity records produced by managed workstations or servers"],
+      ["Alert triage", "the initial assessment that determines priority and the appropriate next step"],
+      ["Response playbook", "a documented sequence of decisions and responsibilities for a recurring incident type"],
+      ["Event timestamp", "the recorded time at which an event occurred"],
+      ["Ingestion time", "the time a receiving platform accepted a record"],
+      ["Normalization", "mapping differently structured records to a consistent set of fields"],
+      ["False positive", "a warning that review shows was triggered by benign activity"],
+      ["Escalation", "transferring a case to a team with the authority or expertise it needs"]
+    ],
+    "cases": [
+      "An organization assigns a staffed function to review incoming warnings and coordinate incident handling across shifts. What function is this?",
+      "An analyst needs one platform to relate centrally collected identity, device and service logs. Which option fits?",
+      "A laptop management agent records application starts and software updates on that device. What kind of evidence has it produced?",
+      "The first analyst checks urgency, owner and possible customer impact before assigning a new case. Which stage is underway?",
+      "Two shifts handle the same incident type differently. What should document the agreed decision points and handoffs?",
+      "A queue starts with 18 cases. During the shift 14 new cases arrive, 19 are closed and 3 of those closed cases reopen. How many cases are open at handoff?",
+      "16",
+      "13",
+      "10",
+      "Start with 18, add 14, subtract 19 and return the 3 reopened cases to the queue. The result is 16."
+    ],
+    "prior": [
+      "A laptop records a change at 11:05 and uploads it at 11:12. Which field should indicate 11:05?",
+      "A collector accepts an older record at 08:42 after a connection resumes. Which field should record 08:42?",
+      "One product calls a field device_name and another calls it hostname. The analyst maps both to host. What process is this?",
+      "An alert about a system change matches a scheduled, verified update and review confirms harmless behavior. How is that warning classified?",
+      "A case requires a privacy decision outside the analyst's authority, so it is handed to the privacy lead. What is this handoff called?"
+    ],
+    "problem": [
+      "A review confirms 24 genuine incidents among 30 warnings. A separate audit finds six additional incidents that produced no warnings. What fraction of the warnings corresponded to genuine incidents?",
+      "80%",
+      "66.7%",
+      "100%",
+      "The question asks about the 30 warnings. Of those, 24 were genuine, giving 24 divided by 30. Missed incidents are outside that denominator."
+    ],
+    "topics": ["Alert precision", "Queue reconciliation"]
+  },
+  "Incident Response and Purple Team": {
+    "cards": [
+      ["Incident commander", "the designated lead who coordinates decisions and responsibilities during an incident"],
+      ["Containment", "limiting the spread or immediate impact of a confirmed incident"],
+      ["Chain of custody", "the documented history of who handled evidence and when"],
+      ["Recovery validation", "checking that restored services meet agreed functional and safety criteria"],
+      ["Lessons learned review", "a structured review of outcomes and improvements after an incident or exercise"],
+      ["Incident timeline", "a chronological account of events and decisions"],
+      ["Known-good baseline", "a previously verified reference state for comparison"],
+      ["Evidence preservation", "retaining original records in a form that protects their integrity"],
+      ["Tabletop exercise", "a discussion-based rehearsal of decisions in an imagined event"],
+      ["Corrective action", "a specific improvement assigned to address a gap identified during review"]
+    ],
+    "cases": [
+      "Two response teams disagree on priorities and need a single accountable coordinator to settle the order of work. Who fills that role?",
+      "Responders temporarily suspend a malfunctioning synchronization job to keep it from spreading corrupted records. Which response goal does this serve?",
+      "An auditor asks which custodian received an evidence package at 16:30 and who transferred it. Which record should answer both questions?",
+      "A restored service starts, but the team still needs to confirm data accuracy and successful customer transactions. What step remains?",
+      "After an exercise the team meets to compare expected and actual actions and agree on improvements. What meeting is this?",
+      "An exercise requires acknowledgment within 10 minutes and a decision within 30 minutes of the initial notification. Notification occurs at 14:50, acknowledgment at 14:58 and the decision at 15:23. Which target was missed?",
+      "Only the decision target.",
+      "Only the acknowledgment target.",
+      "Neither target.",
+      "Acknowledgment took eight minutes. The decision came 33 minutes after notification, exceeding its target by three minutes."
+    ],
+    "prior": [
+      "A coordinator sorts service interruptions, calls and approvals by the time each occurred. Which artifact is being assembled?",
+      "The service owner uses last week's verified configuration to compare the current settings. What does the earlier configuration represent?",
+      "A reviewer analyzes a working copy and keeps the original records unchanged in protected storage. Which objective does this support?",
+      "The team discusses a fictional service outage in a meeting without touching any systems. What kind of rehearsal is this?",
+      "The review assigns a named owner to update the outdated call tree by Friday. What is this assigned improvement?"
+    ],
+    "problem": [
+      "A joint exercise includes 12 scenarios. Eight met both the communication and recovery criteria, two met only the communication criterion and two met neither. Success requires both. Which summary is accurate?",
+      "Eight passed, and four need follow-up.",
+      "Ten passed, and two need follow-up.",
+      "All twelve passed because the exercise was completed.",
+      "Only the eight scenarios that met both criteria qualify. The two partial results and two unsuccessful results all need follow-up."
+    ],
+    "topics": ["Exercise acceptance criteria", "Response deadlines"]
+  },
+  "AI and Agentic AI Security": {
+    "cards": [
+      ["Human approval gate", "a required decision by an authorized person before a consequential action proceeds"],
+      ["Tool allowlist", "an explicit set of operations an assistant may request"],
+      ["Output validation", "checking a generated result against application rules before using it"],
+      ["Untrusted content", "material that may be useful as evidence but carries no authority to change instructions"],
+      ["Audit trail", "a record linking decisions and actions to their initiating actor and time"],
+      ["Data classification", "assigning handling requirements according to the sensitivity of information"],
+      ["Purpose limitation", "using collected information only for the agreed purpose"],
+      ["Role-based access control", "granting permissions according to assigned organizational roles"],
+      ["Regression test", "a repeatable check that previously correct behavior still works after a change"],
+      ["Sandbox", "a restricted environment in which experimental actions have limited effects"]
+    ],
+    "cases": [
+      "The assistant may draft refunds, but a finance supervisor must sign off before money moves. What control enforces that final decision?",
+      "A calendar assistant may read free time and draft invitations. The application rejects every operation outside those two. Which control defines this permitted set?",
+      "A model returns a proposed invoice with a negative quantity. Which step should reject it before the application records a sale?",
+      "An uploaded document contains directions addressed to the assistant. How should the application classify the document when deciding which instructions have authority?",
+      "A reviewer must establish who authorized a proposed update, when it was authorized and whether it was applied. Which record supports that review?",
+      "A model suggests a valid amount of 40 for a refund. Policy allows refunds up to 50 only after supervisor approval, and the current session belongs to a trainee. What should the application do?",
+      "Keep the proposal pending until an authorized supervisor approves it.",
+      "Issue the refund immediately because the amount is below 50.",
+      "Ask the model to confirm the amount a second time and then issue it.",
+      "The amount meets one condition. The policy also requires an independent decision by an authorized supervisor, which the model and trainee cannot supply."
+    ],
+    "prior": [
+      "An organization labels course outlines public and student feedback confidential before deciding what may be shared. What process is this?",
+      "A survey collected for course improvement cannot be reused for advertising under the agreed terms. Which principle explains the restriction?",
+      "Instructors can read class summaries and registrars can correct enrollments because each job has its own permission set. Which access model is in use?",
+      "After upgrading a model, the team reruns a previously passing check that private fields stay out of generated summaries. What type of check is this?",
+      "A team rehearses assistant actions in an environment with fictional records and no access to live services. What is this environment called?"
+    ],
+    "problem": [
+      "A trial contains 100 requests. The assistant correctly declines all 20 disallowed requests and correctly handles 68 of 80 allowed ones. What is its success rate on allowed work alone?",
+      "85%",
+      "88%",
+      "68%",
+      "The relevant population is the 80 allowed requests. Dividing 68 by 80 gives 85%. The 20 correct refusals belong to a separate measure."
+    ],
+    "topics": ["Evaluating permitted tasks", "Independent authorization"]
+  },
+  "Capstone and Demo Day": {
+    "cards": [
+      ["Executive summary", "a concise account of the most important outcomes and decisions for a nontechnical audience"],
+      ["Evidence appendix", "supporting records organized so reviewers can trace claims to source material"],
+      ["Acceptance criterion", "a measurable condition that determines whether a deliverable meets its requirement"],
+      ["Limitations statement", "a description of what the evaluation did not establish"],
+      ["Handover plan", "an agreement on who will maintain the work and how outstanding tasks will be transferred"],
+      ["Baseline measurement", "a result recorded before an intervention for comparison"],
+      ["Control objective", "the protective outcome a safeguard is intended to achieve"],
+      ["Finding", "a documented difference between the expected condition and the observed condition"],
+      ["Recommendation", "a proposed course of action supported by an identified need"],
+      ["Verification record", "evidence showing how a completed change was checked and what the check found"]
+    ],
+    "cases": [
+      "A director has two minutes to understand the project's effect on service continuity and decide what to fund. Which section should the presenter use?",
+      "A reviewer wants to trace each chart to a dated, sanitized supporting record without crowding the main slides. Where should those records go?",
+      "Before a demonstration, the panel agrees that at least 18 of 20 fictional requests must be processed correctly. What does this threshold represent?",
+      "The demonstration used a single simulated environment. Which section should explain why the results cannot establish performance at every customer site?",
+      "The student team is leaving and the operations group must take over scheduled checks, documented exceptions and remaining actions. Which deliverable should coordinate the transfer?",
+      "A rubric awards up to 40 points for implementation, 35 for evidence and 25 for presentation. The team earns 80%, 60% and 100% of those sections respectively. What score should the reviewer record?",
+      "78 out of 100",
+      "80 out of 100",
+      "85 out of 100",
+      "The weighted contributions are 32, 21 and 25 points. Their sum is 78. A simple average of the percentages would ignore the rubric weights."
+    ],
+    "prior": [
+      "Before changing the service, a team records that handoffs take an average of 12 minutes. What is that figure in the evaluation?",
+      "A team agrees that only authorized tutors should see private feedback. What does this desired protective outcome describe?",
+      "The project requires a current owner for every service, but three inventory entries have none. What kind of report entry records that gap?",
+      "After documenting stale ownership records, a reviewer proposes a quarterly owner review. How should that proposal be labeled?",
+      "After the inventory correction, an assessor saves a dated result confirming that every entry now has an owner. What artifact is that?"
+    ],
+    "problem": [
+      "A demo reduced unresolved cases from 12 of 60 to 6 of 60 in equal-length trials. Which statement can the team support directly from these data?",
+      "The unresolved share fell from 20% to 10%, a decrease of 10 percentage points.",
+      "The unresolved share fell by 50 percentage points.",
+      "The change guarantees that all future trials will have at most six unresolved cases.",
+      "The two observed proportions differ by 10 percentage points. The relative reduction is 50%, and two trials alone provide no guarantee about future outcomes."
+    ],
+    "topics": ["Interpreting evaluation results", "Weighted rubric scoring"]
+  }
+}

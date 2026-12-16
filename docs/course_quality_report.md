@@ -1,0 +1,886 @@
+# Course quality review
+
+The December 15 catalog held 147 modules and 124 quizzes. This table describes isolated draft copies after adding missing checkpoints and separating the two CSF gates. No live course was unpublished or edited. Repeated counts original checkpoints with one distinct prompt. New drafts includes both unapproved replacements and additional checkpoints. Valid rubrics pass structural checks including the 100-point sum. A structural pass does not assess instructional quality.
+
+|Course|Missions|Modules|Sessions|Quizzes|Repeated|New drafts|Assignments and projects|Valid rubrics|Draft issues|
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+|PL-AIE-401|6|22|76|22|21|22|31|31|108|
+|PL-AIML-301|4|5|9|5|4|5|8|8|15|
+|PL-AISD-402|5|15|42|15|15|15|22|22|57|
+|PL-ARA-101|6|12|90|12|12|12|97|97|102|
+|PL-ART-102|3|4|4|4|3|4|4|4|9|
+|PL-CHN-101|6|12|90|12|12|12|97|97|102|
+|PL-CSF-101|5|6|18|6|5|6|13|13|25|
+|PL-CYB-201|14|14|52|14|5|14|23|23|67|
+|PL-DA-101|3|5|9|5|4|5|6|6|14|
+|PL-DEMO-101|1|2|2|2|0|1|2|2|7|
+|PL-DSA-101|3|4|8|4|4|4|6|6|15|
+|PL-ENG-101|4|8|60|8|8|8|65|65|69|
+|PL-FDE-201|11|11|33|11|4|11|19|19|48|
+|PL-FIN-101|1|3|12|3|3|3|6|6|15|
+|PL-FSAI-201|5|7|12|7|5|7|7|7|19|
+|PL-N8N-201|3|6|24|6|6|6|10|10|34|
+|PL-TUR-101|6|12|90|12|12|12|97|97|102|
+
+## Review findings by module and lesson
+
+All courses require editorial review. The publication check recomputes the revision after edits and revalidates videos with YouTube. A failed or unavailable verification blocks publication.
+
+### PL-AIE-401
+
+- Module 00: Must Know / Class 01: Must Know — LLM, RAG, MCP, Agent, Fine-Tuning, Quantization — review teaching language, topic coverage and playlist quality.
+- Module 00: Must Know / Class 01: Must Know — LLM, RAG, MCP, Agent, Fine-Tuning, Quantization — confirm teaching language and approve I7_WXKhyGms
+- Module 00: Must Know / Module 00: Must Know checkpoint — review the draft questions and confirm their educational accuracy.
+- Module 01: Machine Learning Foundations / Class 02: ML Landscape — Supervised, Unsupervised & Learning Workflow — review teaching language, topic coverage and playlist quality.
+- Module 01: Machine Learning Foundations / Class 02: ML Landscape — Supervised, Unsupervised & Learning Workflow — confirm teaching language and approve -g0iJjnO2_w
+- Module 01: Machine Learning Foundations / Class 03: Regression & Regularization — missing video.
+- Module 01: Machine Learning Foundations / Class 04: Tree Models & Classical ML — review teaching language, topic coverage and playlist quality.
+- Module 01: Machine Learning Foundations / Class 04: Tree Models & Classical ML — confirm teaching language and approve _L39rN6gz7Y
+- Module 01: Machine Learning Foundations / Class 04: Tree Models & Classical ML — confirm teaching language and approve SrZ6vifbmdc
+- Module 01: Machine Learning Foundations / Class 04: Tree Models & Classical ML — confirm teaching language and approve 3pkOMubnwA8
+- Module 01: Machine Learning Foundations / Class 04: Tree Models & Classical ML — confirm teaching language and approve zqQ_pi6j2jE
+- Module 01: Machine Learning Foundations / Class 05: Unsupervised Learning & Dimensionality Reduction — missing video.
+- Module 01: Machine Learning Foundations / Class 06: Self-Supervised, Contrastive & Representation Learning — missing video.
+- Module 01: Machine Learning Foundations / Class 07: Ranking, ARIMA & Causal Inference — missing video.
+- Module 01: Machine Learning Foundations / Class 08: Reinforcement Learning & Explainable AI — missing video.
+- Module 01: Machine Learning Foundations / Module 01 Quiz: Machine Learning Foundations (90% Gate) — review the draft questions and confirm their educational accuracy.
+- Module 02: Deep Learning and Neural Networks / Class 09: Neural Network Foundations & MLP — review teaching language, topic coverage and playlist quality.
+- Module 02: Deep Learning and Neural Networks / Class 09: Neural Network Foundations & MLP — confirm teaching language and approve J1QD9hLDEDY
+- Module 02: Deep Learning and Neural Networks / Class 10: Backpropagation Math & Optimization — review teaching language, topic coverage and playlist quality.
+- Module 02: Deep Learning and Neural Networks / Class 10: Backpropagation Math & Optimization — confirm teaching language and approve q8SA3rM6ckI
+- Module 02: Deep Learning and Neural Networks / Class 11: Normalization, Regularization & Training Stability — review teaching language, topic coverage and playlist quality.
+- Module 02: Deep Learning and Neural Networks / Class 11: Normalization, Regularization & Training Stability — confirm teaching language and approve P6sfmUTpUmc
+- Module 02: Deep Learning and Neural Networks / Class 12: CNNs, Detection & Segmentation — missing video.
+- Module 02: Deep Learning and Neural Networks / Class 13: LSTM, GRU & Sequence Modeling — missing video.
+- Module 02: Deep Learning and Neural Networks / Class 14: GNNs, PyTorch & TensorFlow — missing video.
+- Module 02: Deep Learning and Neural Networks / Module 02 Quiz: Deep Learning and Neural Networks (90% Gate) — review the draft questions and confirm their educational accuracy.
+- Module 03: Generative AI and the Transformer Architecture / Class 15: BPE, Embeddings & Tokenization — missing video.
+- Module 03: Generative AI and the Transformer Architecture / Class 16: Q/K/V Math, √d_k & Causal Masking — review teaching language, topic coverage and playlist quality.
+- Module 03: Generative AI and the Transformer Architecture / Class 16: Q/K/V Math, √d_k & Causal Masking — confirm teaching language and approve kCc8FmEb1nY
+- Module 03: Generative AI and the Transformer Architecture / Class 17: Multi-Head & Cross-Attention — missing video.
+- Module 03: Generative AI and the Transformer Architecture / Class 18: RoPE, ALiBi, YaRN & FFN — missing video.
+- Module 03: Generative AI and the Transformer Architecture / Module 03 Quiz: Generative AI and the Transformer Architecture (90% Gate) — review the draft questions and confirm their educational accuracy.
+- Module 04: How LLMs Generate Text / Class 19: Temperature, Top-k/Top-p, Beam Search & Logprobs — missing video.
+- Module 04: How LLMs Generate Text / Class 20: Constrained Decoding, Streaming & Hallucinations — missing video.
+- Module 04: How LLMs Generate Text / Module 04 Quiz: How LLMs Generate Text (90% Gate) — review the draft questions and confirm their educational accuracy.
+- Module 05: Modern LLM Architecture / Class 21: Flash Attention, Sliding Window, Attention Sinks & Mamba — missing video.
+- Module 05: Modern LLM Architecture / Class 22: MoE, GQA, MLA, SwiGLU & DeepSeek-V4 — missing video.
+- Module 05: Modern LLM Architecture / Class 23: Modern LLM Architecture Synthesis — missing video.
+- Module 05: Modern LLM Architecture / Module 05 Quiz: Modern LLM Architecture (90% Gate) — review the draft questions and confirm their educational accuracy.
+- Module 06: Types of Language Models / Class 24: SLMs & Large Reasoning Models — missing video.
+- Module 06: Types of Language Models / Class 25: Recursive LMs, Diffusion LMs & Jev System One Models — missing video.
+- Module 06: Types of Language Models / Module 06 Quiz: Types of Language Models (90% Gate) — review the draft questions and confirm their educational accuracy.
+- Module 07: Training, Fine-Tuning, and Alignment / Class 26: Pretraining, Chinchilla, Model Collapse & Synthetic Data — missing video.
+- Module 07: Training, Fine-Tuning, and Alignment / Class 27: Instruction Tuning, LoRA, QLoRA & Prefix Tuning — missing video.
+- Module 07: Training, Fine-Tuning, and Alignment / Class 28: Distillation, SLERP, TIES & DARE Merging — missing video.
+- Module 07: Training, Fine-Tuning, and Alignment / Class 29: RLHF, Reward Models, PPO & Reward Hacking — missing video.
+- Module 07: Training, Fine-Tuning, and Alignment / Class 30: DPO, GRPO, RLAIF, RLVR & AI Alignment — missing video.
+- Module 07: Training, Fine-Tuning, and Alignment / Module 07 Quiz: Training, Fine-Tuning, and Alignment (90% Gate) — review the draft questions and confirm their educational accuracy.
+- Module 08: Prompt Engineering and Context Engineering / Class 31: In-Context Learning, CoT, Self-Consistency & ToT — missing video.
+- Module 08: Prompt Engineering and Context Engineering / Class 32: Context Engineering, Compaction, Caching & System Prompts — missing video.
+- Module 08: Prompt Engineering and Context Engineering / Module 08 Quiz: Prompt Engineering and Context Engineering (90% Gate) — review the draft questions and confirm their educational accuracy.
+- Module 09: Vector Search and Retrieval-Augmented Generation (RAG) / Class 33: Embeddings, Matryoshka & Similarity — missing video.
+- Module 09: Vector Search and Retrieval-Augmented Generation (RAG) / Class 34: Vector Databases, ANN, HNSW & PQ — missing video.
+- Module 09: Vector Search and Retrieval-Augmented Generation (RAG) / Class 35: Inverted Index, BM25, Hybrid Search, Rerankers & ColBERT — missing video.
+- Module 09: Vector Search and Retrieval-Augmented Generation (RAG) / Class 36: Chunking, Contextual Retrieval, HyDE, Multi-Query & Caching — missing video.
+- Module 09: Vector Search and Retrieval-Augmented Generation (RAG) / Class 37: Agentic RAG, GraphRAG, Vectorless RAG & Text-to-SQL — missing video.
+- Module 09: Vector Search and Retrieval-Augmented Generation (RAG) / Module 09 Quiz: Vector Search and RAG (90% Gate) — review the draft questions and confirm their educational accuracy.
+- Module 10: AI Agents and Agentic Systems / Class 38: Function Calling, Agent Loop, ReAct & Plan-and-Execute — missing video.
+- Module 10: AI Agents and Agentic Systems / Class 39: Agent Memory Stack & ChatGPT Memory — missing video.
+- Module 10: AI Agents and Agentic Systems / Class 40: MCP, Agent Skills, OKF, Multi-Agent & A2A — missing video.
+- Module 10: AI Agents and Agentic Systems / Class 41: Sakana Fugu, Computer-Use, Browser, HITL & Deep Research Agents — missing video.
+- Module 10: AI Agents and Agentic Systems / Module 10 Quiz: AI Agents and Agentic Systems (90% Gate) — review the draft questions and confirm their educational accuracy.
+- Module 11: Agentic Engineering and Agent Frameworks / Class 42: Harness, Loop & Graph Engineering + Definition of Done — missing video.
+- Module 11: Agentic Engineering and Agent Frameworks / Class 43: LangChain, LangGraph, Claude Code & Cursor — missing video.
+- Module 11: Agentic Engineering and Agent Frameworks / Module 11 Quiz: Agentic Engineering and Agent Frameworks (90% Gate) — review the draft questions and confirm their educational accuracy.
+- Module 12: LLM Inference Engineering / Class 44: Prefill vs Decode, KV Cache, GPU VRAM & PagedAttention — missing video.
+- Module 12: LLM Inference Engineering / Class 45: Continuous Batching, Scheduling & Throughput — missing video.
+- Module 12: LLM Inference Engineering / Class 46: Speculative Decoding, N-gram, Medusa & EAGLE — missing video.
+- Module 12: LLM Inference Engineering / Class 47: Quantization, Pruning, GGUF, llama.cpp, Ollama, vLLM, SGLang & TensorRT-LLM — missing video.
+- Module 12: LLM Inference Engineering / Module 12 Quiz: LLM Inference Engineering (90% Gate) — review the draft questions and confirm their educational accuracy.
+- Module 13: Evaluation and Observability / Class 48: LLM Eval, Perplexity & LLM-as-a-Judge — missing video.
+- Module 13: Evaluation and Observability / Class 49: RAG Eval, Agent Eval & Observability — missing video.
+- Module 13: Evaluation and Observability / Module 13 Quiz: Evaluation and Observability (90% Gate) — review the draft questions and confirm their educational accuracy.
+- Module 14: AI Safety and Security / Class 50: Guardrails & Prompt Injection — missing video.
+- Module 14: AI Safety and Security / Class 51: Jailbreaking, Watermarking & Data Poisoning — missing video.
+- Module 14: AI Safety and Security / Module 14 Quiz: AI Safety and Security (90% Gate) — review the draft questions and confirm their educational accuracy.
+- Module 15: Multimodal AI and Generative Models / Class 52: Multimodal AI, ViT, Image Embeddings, CLIP, VLM & VLA — missing video.
+- Module 15: Multimodal AI and Generative Models / Class 53: Diffusion, Flow Matching, GANs, VAEs & Super-Resolution — missing video.
+- Module 15: Multimodal AI and Generative Models / Class 54: Text-to-Video, NeRF & Deepfake Detection — missing video.
+- Module 15: Multimodal AI and Generative Models / Module 15 Quiz: Multimodal AI and Generative Models (90% Gate) — review the draft questions and confirm their educational accuracy.
+- Module 16: AI Infrastructure, Deployment, and System Design / Class 55: GPU, CUDA, TPU, LPU, NPU & Distributed Training — missing video.
+- Module 16: AI Infrastructure, Deployment, and System Design / Class 56: Cloud vs On-Device, Federated Learning & Model Ops — missing video.
+- Module 16: AI Infrastructure, Deployment, and System Design / Class 57: Shadow Deployment, LLMOps vs MLOps, TFLite, LLM Routing & Gateway — missing video.
+- Module 16: AI Infrastructure, Deployment, and System Design / Class 58: AI System Design, SSE/WebSockets & WebRTC — missing video.
+- Module 16: AI Infrastructure, Deployment, and System Design / Module 16 Quiz: AI Infrastructure, Deployment, and System Design (90% Gate) — review the draft questions and confirm their educational accuracy.
+- Module 17: Voice AI Agents: Architecture, Turn-Taking, and Interruptions / Class 59: Cascaded vs S2S, Half vs Full-Duplex, Endpointing & VAD — missing video.
+- Module 17: Voice AI Agents: Architecture, Turn-Taking, and Interruptions / Class 60: Dynamic Endpointing, Long Pauses & Noise vs Interruption — missing video.
+- Module 17: Voice AI Agents: Architecture, Turn-Taking, and Interruptions / Class 61: Barge-In, Buffer Clearing, Backchannels & Overlap — missing video.
+- Module 17: Voice AI Agents: Architecture, Turn-Taking, and Interruptions / Class 62: Context Truncation, VAP & Turn Prediction — missing video.
+- Module 17: Voice AI Agents: Architecture, Turn-Taking, and Interruptions / Class 63: Full-Duplex GRPO Benchmarks & Voice Failure Modes — missing video.
+- Module 17: Voice AI Agents: Architecture, Turn-Taking, and Interruptions / Module 17 Quiz: Voice AI Agents — Architecture, Turn-Taking, and Interruptions (90% Gate) — review the draft questions and confirm their educational accuracy.
+- Module 18: Voice AI Agents: Latency, Audio, and Telephony / Class 64: Latency Budgets, TTFA, Streaming TTS & Quick Replies — missing video.
+- Module 18: Voice AI Agents: Latency, Audio, and Telephony / Class 65: Frames, Sample Rates, WebRTC, WebSocket, Opus & Jitter — missing video.
+- Module 18: Voice AI Agents: Latency, Audio, and Telephony / Class 66: Phone Calls, SIP/RTP, Phone ASR, DTMF, AMD & Outbound Agents — missing video.
+- Module 18: Voice AI Agents: Latency, Audio, and Telephony / Class 67: Reliability & Warm Call Transfer — missing video.
+- Module 18: Voice AI Agents: Latency, Audio, and Telephony / Module 18 Quiz: Voice AI Agents — Latency, Audio, and Telephony (90% Gate) — review the draft questions and confirm their educational accuracy.
+- Module 19: Voice AI Agents: Conversation Design, Speech Models, and Production / Class 68: Voice System Prompts, Function Calling, Call State & Ending — missing video.
+- Module 19: Voice AI Agents: Conversation Design, Speech Models, and Production / Class 69: SSML, Pronunciation, Emotion/Style TTS, Voice Fine-Tuning & DPO — missing video.
+- Module 19: Voice AI Agents: Conversation Design, Speech Models, and Production / Class 70: Streaming ASR, Keyword Boosting, Contextual Biasing, Conformer & TDT — missing video.
+- Module 19: Voice AI Agents: Conversation Design, Speech Models, and Production / Class 71: Audio Adapters, Speech Reasoning Gap, Codecs, S2S Data & Language Switching — missing video.
+- Module 19: Voice AI Agents: Conversation Design, Speech Models, and Production / Class 72: Simulated Callers, Voice Metrics, Call Debugging & Live Guardrails — missing video.
+- Module 19: Voice AI Agents: Conversation Design, Speech Models, and Production / Class 73: Scaling Voice Agents — Concurrency, Cost/Min, Load & Escalation — missing video.
+- Module 19: Voice AI Agents: Conversation Design, Speech Models, and Production / Class 74: Voice Production Synthesis & Architecture Review — missing video.
+- Module 19: Voice AI Agents: Conversation Design, Speech Models, and Production / Module 19 Quiz: Voice AI Agents — Conversation Design, Speech Models, and Production (90% Gate) — review the draft questions and confirm their educational accuracy.
+- Module 20: Frontier Ideas in AI / Class 75: JEPA, World Models, Recursive Self-Improvement, Mechanistic Interpretability & Sparse Autoencoders — missing video.
+- Module 20: Frontier Ideas in AI / Module 20 Quiz: Frontier Ideas in AI (90% Gate) — review the draft questions and confirm their educational accuracy.
+- Module 21: Prepare for AI Engineering Interviews / Class 76: AI Engineering Interview Questions & Architecture Trade-offs — missing video.
+- Module 21: Prepare for AI Engineering Interviews / Module 21 Final Mastery Quiz (90% Gate) — review the draft questions and confirm their educational accuracy.
+
+### PL-AIML-301
+
+- Python, Math & ML Foundations / Class 01: Linear Algebra, Probability & Optimization for ML — missing video.
+- Python, Math & ML Foundations / Class 02: Python ML Pipelines with NumPy, Pandas & scikit-learn — review teaching language, topic coverage and playlist quality.
+- Python, Math & ML Foundations / Class 02: Python ML Pipelines with NumPy, Pandas & scikit-learn — confirm teaching language and approve SIEaLBXr0rk
+- Python, Math & ML Foundations / ML Foundations Checkpoint — review the draft questions and confirm their educational accuracy.
+- Classical Machine Learning / Class 03: Regression, Classification & Model Evaluation — missing video.
+- Classical Machine Learning / Conceptual Deep Dive: Bias-Variance, Leakage & Debugging Models — missing video.
+- Classical Machine Learning / Classical ML Checkpoint — review the draft questions and confirm their educational accuracy.
+- Production ML Engineering & MLOps / Class 04: Feature Stores, Training Pipelines & Model Registry — missing video.
+- Production ML Engineering & MLOps / Class 05: Deploying Models with FastAPI, Docker & Monitoring — missing video.
+- Production ML Engineering & MLOps / MLOps Checkpoint — review the draft questions and confirm their educational accuracy.
+- Research Methods & Thesis Manuscript / Class 06: Research Problem Formulation & Literature Review — missing video.
+- Research Methods & Thesis Manuscript / Class 07: Experimental Design, Ablation Studies & Reproducibility — missing video.
+- Research Methods & Thesis Manuscript / Research Methods Checkpoint — review the draft questions and confirm their educational accuracy.
+- Generative AI & Vectorless RAG Elective / Bonus Class: Retrieval, Evaluation & Guardrails for LLM Apps — missing video.
+- Generative AI & Vectorless RAG Elective / Generative AI & Vectorless RAG Elective checkpoint — review the draft questions and confirm their educational accuracy.
+
+### PL-AISD-402
+
+- Module 01: AI System Design Foundations & LLM Inference Mechanics / Class 01: AI vs. Regular System Design, Tokens, BPE & QKV Recap — missing video.
+- Module 01: AI System Design Foundations & LLM Inference Mechanics / Class 02: Inference Engines — vLLM, SGLang, TensorRT-LLM, TGI, llama.cpp, GGUF & Ollama — missing video.
+- Module 01: AI System Design Foundations & LLM Inference Mechanics / Class 03: AI Hardware & Inference Metrics — GPU HBM, TPU, LPU SRAM, TTFT, TPS, TPOT & Token Billing — missing video.
+- Module 01: AI System Design Foundations & LLM Inference Mechanics / Module 01 Quiz: AI System Design Foundations & LLM Inference Mechanics (90% Gate) — review the draft questions and confirm their educational accuracy.
+- Module 02: Prefill & Decode Phases, Scaling & Auto-Scaling / Class 04: Compute-Bound Prefill vs. Memory-Bound Decode & Chunked Prefill — missing video.
+- Module 02: Prefill & Decode Phases, Scaling & Auto-Scaling / Class 05: Prefill-Decode Disaggregation, NVLink/InfiniBand/RDMA & Parallelism — missing video.
+- Module 02: Prefill & Decode Phases, Scaling & Auto-Scaling / Class 06: Auto-Scaling, Warm Pools & Capacity Planning — missing video.
+- Module 02: Prefill & Decode Phases, Scaling & Auto-Scaling / Module 02 Quiz: Prefill & Decode Phases, Scaling & Auto-Scaling (90% Gate) — review the draft questions and confirm their educational accuracy.
+- Module 03: Back-of-the-Envelope Estimation & LLM Load Balancing / Class 07: Back-of-the-Envelope Token, GPU & Cost Estimation — missing video.
+- Module 03: Back-of-the-Envelope Estimation & LLM Load Balancing / Class 08: LLM Load Balancing — Least Outstanding Tokens, Prefix-Aware Routing & Sticky Sessions — missing video.
+- Module 03: Back-of-the-Envelope Estimation & LLM Load Balancing / Module 03 Quiz: Back-of-the-Envelope Estimation & LLM Load Balancing (90% Gate) — review the draft questions and confirm their educational accuracy.
+- Module 04: Caching in AI & Model Routing / Class 09: KV Cache, PagedAttention & KV Cache Compression — missing video.
+- Module 04: Caching in AI & Model Routing / Class 10: Prompt Cache, Semantic Cache & Embedding Cache — missing video.
+- Module 04: Caching in AI & Model Routing / Class 11: LLM Routing — Rule, Classifier, Embedding, LLM-as-Router & Cascade — missing video.
+- Module 04: Caching in AI & Model Routing / Module 04 Quiz: Caching in AI & Model Routing (90% Gate) — review the draft questions and confirm their educational accuracy.
+- Module 05: Vector Databases & Embeddings Pipelines / Class 12: Vector Databases, Cosine/Dot Product, ANN, HNSW, IVF+PQ, DiskANN & ScaNN — missing video.
+- Module 05: Vector Databases & Embeddings Pipelines / Class 13: Embedding Pipelines, Model Selection & Matryoshka Embeddings — missing video.
+- Module 05: Vector Databases & Embeddings Pipelines / Module 05 Quiz: Vector Databases & Embeddings Pipelines (90% Gate) — review the draft questions and confirm their educational accuracy.
+- Module 06: Production & Next-Gen RAG Systems / Class 14: Document Parsing, OCR, Tables, Chunking & Contextual Retrieval — missing video.
+- Module 06: Production & Next-Gen RAG Systems / Class 15: Hybrid Search (BM25 + Vector/RRF), HyDE, Query Rewriting, Rerankers & ColBERT — missing video.
+- Module 06: Production & Next-Gen RAG Systems / Class 16: Agentic RAG, GraphRAG, Vectorless RAG & Retrieval Routing — missing video.
+- Module 06: Production & Next-Gen RAG Systems / Class 17: Context Window Management — Context Rot, Lost in the Middle, RoPE Decay & Compaction — missing video.
+- Module 06: Production & Next-Gen RAG Systems / Module 06 Quiz: Production & Next-Gen RAG Systems (90% Gate) — review the draft questions and confirm their educational accuracy.
+- Module 07: Streaming, Async Queues, Rate Limiting & The AI Gateway / Class 18: Streaming — SSE [DONE] vs WebSockets & Long LB Timeouts — missing video.
+- Module 07: Streaming, Async Queues, Rate Limiting & The AI Gateway / Class 19: Async Job Queues — Kafka vs SQS/RabbitMQ — missing video.
+- Module 07: Streaming, Async Queues, Rate Limiting & The AI Gateway / Class 20: Multi-Dimensional Rate Limiting & AI Gateway Architecture — missing video.
+- Module 07: Streaming, Async Queues, Rate Limiting & The AI Gateway / Module 07 Quiz: Streaming, Async Queues, Rate Limiting & The AI Gateway (90% Gate) — review the draft questions and confirm their educational accuracy.
+- Module 08: AI Agents, Tool Calling, MCP, Skills & Memory / Class 21: Agent Foundations, AI Orchestration vs Agents, Loop & Graph Engineering — missing video.
+- Module 08: AI Agents, Tool Calling, MCP, Skills & Memory / Class 22: ReAct, Plan-and-Execute, Reflection, Deep Research & Computer-Use Agents — missing video.
+- Module 08: AI Agents, Tool Calling, MCP, Skills & Memory / Class 23: Tool Calling, MCP, Agent Skills & Structured Output — missing video.
+- Module 08: AI Agents, Tool Calling, MCP, Skills & Memory / Class 24: 4-Layer Agent Memory Stack — Write, Read, Update & Forget — missing video.
+- Module 08: AI Agents, Tool Calling, MCP, Skills & Memory / Module 08 Quiz: AI Agents, Tool Calling, MCP, Skills & Memory (90% Gate) — review the draft questions and confirm their educational accuracy.
+- Module 09: Multi-Agent Systems, SubAgents & A2A Protocol / Class 25: Multi-Agent Principles, Roles & Orchestration Patterns — missing video.
+- Module 09: Multi-Agent Systems, SubAgents & A2A Protocol / Class 26: AI SubAgents & A2A Agent2Agent Protocol — missing video.
+- Module 09: Multi-Agent Systems, SubAgents & A2A Protocol / Module 09 Quiz: Multi-Agent Systems, SubAgents & A2A Protocol (90% Gate) — review the draft questions and confirm their educational accuracy.
+- Module 10: Multimodal Systems, Real-Time Voice AI & Edge Inference / Class 27: Multimodal Systems & Token Costs — missing video.
+- Module 10: Multimodal Systems, Real-Time Voice AI & Edge Inference / Class 28: Edge AI & On-Device Inference — missing video.
+- Module 10: Multimodal Systems, Real-Time Voice AI & Edge Inference / Class 29: Real-Time Voice AI Architecture, Latency & Turn-Taking — missing video.
+- Module 10: Multimodal Systems, Real-Time Voice AI & Edge Inference / Class 30: Voice Telephony, Spoken Prompts, SSML & Voice Scaling — missing video.
+- Module 10: Multimodal Systems, Real-Time Voice AI & Edge Inference / Module 10 Quiz: Multimodal Systems, Real-Time Voice AI & Edge Inference (90% Gate) — review the draft questions and confirm their educational accuracy.
+- Module 11: Guardrails, Prompt Injection Defense, Red Teaming & Watermarking / Class 31: Guardrails, Prompt Injection & Dual-LLM Pattern — missing video.
+- Module 11: Guardrails, Prompt Injection Defense, Red Teaming & Watermarking / Class 32: Data Poisoning, AI Red Teaming & LLM Watermarking — missing video.
+- Module 11: Guardrails, Prompt Injection Defense, Red Teaming & Watermarking / Module 11 Quiz: Guardrails, Prompt Injection Defense, Red Teaming & Watermarking (90% Gate) — review the draft questions and confirm their educational accuracy.
+- Module 12: Data Privacy, Compliance & Multi-Tenancy / Class 33: Privacy & Compliance — GDPR, HIPAA, EU AI Act, DPDP, PII Redaction & Data Residency — missing video.
+- Module 12: Data Privacy, Compliance & Multi-Tenancy / Class 34: Audit Logs & Multi-Tenant Isolation — missing video.
+- Module 12: Data Privacy, Compliance & Multi-Tenancy / Module 12 Quiz: Data Privacy, Compliance & Multi-Tenancy (90% Gate) — review the draft questions and confirm their educational accuracy.
+- Module 13: AI Observability, Evaluation Pipelines & Prompt Management / Class 35: AI Observability — OpenTelemetry Traces, Spans & Platforms — missing video.
+- Module 13: AI Observability, Evaluation Pipelines & Prompt Management / Class 36: Evals — LLM-as-a-Judge, Bias Mitigation, RAG Triad & Agent Evaluation — missing video.
+- Module 13: AI Observability, Evaluation Pipelines & Prompt Management / Class 37: Prompt Management, DSPy & Fault Tolerance — missing video.
+- Module 13: AI Observability, Evaluation Pipelines & Prompt Management / Module 13 Quiz: AI Observability, Evaluation Pipelines & Prompt Management (90% Gate) — review the draft questions and confirm their educational accuracy.
+- Module 14: Cost Optimization, Fine-Tuning Infrastructure & Inference Optimization / Class 38: Cost Optimization Levers, RAG vs. Fine-Tuning, LoRA/QLoRA & Registry — missing video.
+- Module 14: Cost Optimization, Fine-Tuning Infrastructure & Inference Optimization / Class 39: Inference Optimization — Quantization, Batching, Speculative Decoding & LRMs — missing video.
+- Module 14: Cost Optimization, Fine-Tuning Infrastructure & Inference Optimization / Class 40: Architecture-Level Optimization — Flash Attention, MoE, Distillation & GQA — missing video.
+- Module 14: Cost Optimization, Fine-Tuning Infrastructure & Inference Optimization / Module 14 Quiz: Cost Optimization, Fine-Tuning Infrastructure & Inference Optimization (90% Gate) — review the draft questions and confirm their educational accuracy.
+- Module 15: The 8-Step AI System Design Interview Framework & Real-World Case Studies / Class 41: The 8-Step AI System Design Interview Framework — missing video.
+- Module 15: The 8-Step AI System Design Interview Framework & Real-World Case Studies / Class 42: Real-World Case Studies — Claude Code, Cursor & 10k-Call Voice Agent + Top 12 Scenarios — missing video.
+- Module 15: The 8-Step AI System Design Interview Framework & Real-World Case Studies / Module 15 Final Mastery Quiz (90% Gate) — review the draft questions and confirm their educational accuracy.
+
+### PL-ARA-101
+
+- M01 (দিন ১–৭): আরবি অক্ষর, হরকত, তানوين, সুকুন ও শাদ্দাহ / Day 01: আরবি বর্ণমালা পরিচিতি: ২৮টি অক্ষর — missing video.
+- M01 (দিন ১–৭): আরবি অক্ষর, হরকত, তানوين, সুকুন ও শাদ্দাহ / Day 02: অক্ষরের রূপ: আলাদা, শুরু, মধ্য, শেষ — missing video.
+- M01 (দিন ১–৭): আরবি অক্ষর, হরকত, তানوين, সুকুন ও শাদ্দাহ / Day 03: হরকত: ফাতহা, কাসরা, দাম্মা — missing video.
+- M01 (দিন ১–৭): আরবি অক্ষর, হরকত, তানوين, সুকুন ও শাদ্দাহ / Day 04: তানوين, সুকুন ও শাদ্দাহ — missing video.
+- M01 (দিন ১–৭): আরবি অক্ষর, হরকত, তানوين, সুকুন ও শাদ্দাহ / Day 05: সংযুক্ত অক্ষর ও অ-সংযোগকারী — missing video.
+- M01 (দিন ১–৭): আরবি অক্ষর, হরকত, তানوين, সুকুন ও শাদ্দাহ / Day 06: ছোট হরকতযুক্ত শব্দ জোরে পড়া — missing video.
+- M01 (দিন ১–৭): আরবি অক্ষর, হরকত, তানوين, সুকুন ও শাদ্দাহ / Day 07: লিপি ও হরকত পাঠ ড্রিল — missing video.
+- M01 (দিন ১–৭): আরবি অক্ষর, হরকত, তানوين, সুকুন ও শাদ্দাহ / Quiz 01: আরবি অক্ষর, হরকত, তানوين, সুকুন ও শাদ্দাহ (৯০% গেট) — review the draft questions and confirm their educational accuracy.
+- M02 (দিন ৮–১৫): সূর্য/চন্দ্র অক্ষর, মাখারিজ, অভিবাদন ও পরিচয় / Day 08: সূর্য ও চন্দ্র অক্ষর (الشمسية والقمرية) — missing video.
+- M02 (দিন ৮–১৫): সূর্য/চন্দ্র অক্ষর, মাখারিজ, অভিবাদন ও পরিচয় / Day 09: জোরালো ব্যঞ্জন ও মাখারিজ উচ্চারণ — missing video.
+- M02 (দিন ৮–১৫): সূর্য/চন্দ্র অক্ষর, মাখারিজ, অভিবাদন ও পরিচয় / Day 10: গলার অক্ষর ও উচ্চারণের স্পষ্টতা — missing video.
+- M02 (দিন ৮–১৫): সূর্য/চন্দ্র অক্ষর, মাখারিজ, অভিবাদন ও পরিচয় / Day 11: অভিবাদন ও পরিচয় — missing video.
+- M02 (দিন ৮–১৫): সূর্য/চন্দ্র অক্ষর, মাখারিজ, অভিবাদন ও পরিচয় / Day 12: ভদ্রতা ও সাংস্কৃতিক অভিবাদন — missing video.
+- M02 (দিন ৮–১৫): সূর্য/চন্দ্র অক্ষর, মাখারিজ, অভিবাদন ও পরিচয় / Day 13: নিজের পরিচয় ও নাম জিজ্ঞাসা — missing video.
+- M02 (দিন ৮–১৫): সূর্য/চন্দ্র অক্ষর, মাখারিজ, অভিবাদন ও পরিচয় / Day 14: স্থানীয় অভিবাদন শোনা — missing video.
+- M02 (দিন ৮–১৫): সূর্য/চন্দ্র অক্ষর, মাখারিজ, অভিবাদন ও পরিচয় / Day 15: অভিবাদন ও পরিচয় রোলপ্লে — missing video.
+- M02 (দিন ৮–১৫): সূর্য/চন্দ্র অক্ষর, মাখারিজ, অভিবাদন ও পরিচয় / Quiz 02: সূর্য/চন্দ্র অক্ষর, মাখারিজ, অভিবাদন ও পরিচয় (৯০% গেট) — review the draft questions and confirm their educational accuracy.
+- M03 (দিন ১৬–২২): লিঙ্গ, একবচন/দ্বিবচন/বহুবচন, সর্বনাম ও ইদাফা / Day 16: ব্যাকরণিক লিঙ্গ: পুংলিঙ্গ ও স্ত্রীলিঙ্গ — missing video.
+- M03 (দিন ১৬–২২): লিঙ্গ, একবচন/দ্বিবচন/বহুবচন, সর্বনাম ও ইদাফা / Day 17: একবচন, দ্বিবচন ও বহুবচন — missing video.
+- M03 (দিন ১৬–২২): লিঙ্গ, একবচন/দ্বিবচন/বহুবচন, সর্বনাম ও ইদাফা / Day 18: সংযুক্ত অধিকারসূচক সর্বনাম — missing video.
+- M03 (দিন ১৬–২২): লিঙ্গ, একবচন/দ্বিবচন/বহুবচন, সর্বনাম ও ইদাফা / Day 19: ইদাফা গঠন (الإضافة) — missing video.
+- M03 (দিন ১৬–২২): লিঙ্গ, একবচন/দ্বিবচন/বহুবচন, সর্বনাম ও ইদাফা / Day 20: নির্দেশক ও সর্বনাম — missing video.
+- M03 (দিন ১৬–২২): লিঙ্গ, একবচন/দ্বিবচন/বহুবচন, সর্বনাম ও ইদাফা / Day 21: সর্বনাম দিয়ে পরিবার বর্ণনা — missing video.
+- M03 (দিন ১৬–২২): লিঙ্গ, একবচন/দ্বিবচন/বহুবচন, সর্বনাম ও ইদাফা / Day 22: পরিবার ও মালিকানা স্পিকিং ড্রিল — missing video.
+- M03 (দিন ১৬–২২): লিঙ্গ, একবচন/দ্বিবচন/বহুবচন, সর্বনাম ও ইদাফা / Quiz 03: লিঙ্গ, একবচন/দ্বিবচন/বহুবচন, সর্বনাম ও ইদাফা (৯০% গেট) — review the draft questions and confirm their educational accuracy.
+- M04 (দিন ২৩–৩০): সংখ্যা, সময়, অব্যয় ও দৈনন্দিন টিকে থাকা / Day 23: সংখ্যা ১–২০ ও গণনা — missing video.
+- M04 (দিন ২৩–৩০): সংখ্যা, সময়, অব্যয় ও দৈনন্দিন টিকে থাকা / Day 24: দশক, শতক ও দাম — missing video.
+- M04 (দিন ২৩–৩০): সংখ্যা, সময়, অব্যয় ও দৈনন্দিন টিকে থাকা / Day 25: সময় বলা ও সপ্তাহের দিন — missing video.
+- M04 (দিন ২৩–৩০): সংখ্যা, সময়, অব্যয় ও দৈনন্দিন টিকে থাকা / Day 26: অব্যয় في, من, إلى, على — missing video.
+- M04 (দিন ২৩–৩০): সংখ্যা, সময়, অব্যয় ও দৈনন্দিন টিকে থাকা / Day 27: সুক ও ক্যাফের কথোপকথন — missing video.
+- M04 (দিন ২৩–৩০): সংখ্যা, সময়, অব্যয় ও দৈনন্দিন টিকে থাকা / Day 28: ট্যাক্সি ও দিক জিজ্ঞাসা — missing video.
+- M04 (দিন ২৩–৩০): সংখ্যা, সময়, অব্যয় ও দৈনন্দিন টিকে থাকা / Day 29: দৈনন্দিন টিকে থাকার অনুরোধ — missing video.
+- M04 (দিন ২৩–৩০): সংখ্যা, সময়, অব্যয় ও দৈনন্দিন টিকে থাকা / Day 30: সুক, ক্যাফে ও ট্যাক্সি রোলপ্লে — missing video.
+- M04 (দিন ২৩–৩০): সংখ্যা, সময়, অব্যয় ও দৈনন্দিন টিকে থাকা / Quiz 04: সংখ্যা, সময়, অব্যয় ও দৈনন্দিন টিকে থাকা (৯০% গেট) — review the draft questions and confirm their educational accuracy.
+- M05 (দিন ৩১–৩৭): মূল-ছাঁদ পদ্ধতি ও অতীত কাল / Day 31: তিন-অক্ষর মূল ف-ع-ل গঠন — missing video.
+- M05 (দিন ৩১–৩৭): মূল-ছাঁদ পদ্ধতি ও অতীত কাল / Day 32: মূল পরিবার ও শব্দের ছাঁদ — missing video.
+- M05 (দিন ৩১–৩৭): মূল-ছাঁদ পদ্ধতি ও অতীত কাল / Day 33: অতীত কাল الماضي প্রয়োগ — missing video.
+- M05 (দিন ৩১–৩৭): মূল-ছাঁদ পদ্ধতি ও অতীত কাল / Day 34: সর্বনামসহ অতীত কাল — missing video.
+- M05 (দিন ৩১–৩৭): মূল-ছাঁদ পদ্ধতি ও অতীত কাল / Day 35: অতীত নেতিবাচকতা ও প্রশ্ন — missing video.
+- M05 (দিন ৩১–৩৭): মূল-ছাঁদ পদ্ধতি ও অতীত কাল / Day 36: গতকালের ঘটনা বর্ণনা — missing video.
+- M05 (দিন ৩১–৩৭): মূল-ছাঁদ পদ্ধতি ও অতীত কাল / Day 37: অতীত কাল গল্প বলার ড্রিল — missing video.
+- M05 (দিন ৩১–৩৭): মূল-ছাঁদ পদ্ধতি ও অতীত কাল / Quiz 05: মূল-ছাঁদ পদ্ধতি ও অতীত কাল (৯০% গেট) — review the draft questions and confirm their educational accuracy.
+- M06 (দিন ৩৮–৪৫): বর্তমান কাল, নেতিবাচকতা ও দৈনন্দিন রুটিন / Day 38: বর্তমান কাল المضارع প্রয়োগ — missing video.
+- M06 (দিন ৩৮–৪৫): বর্তমান কাল, নেতিবাচকতা ও দৈনন্দিন রুটিন / Day 39: বর্তমান কালের ব্যক্তিগত উপসর্গ — missing video.
+- M06 (দিন ৩৮–৪৫): বর্তমান কাল, নেতিবাচকতা ও দৈনন্দিন রুটিন / Day 40: নেতিবাচকতা لا, ما, لم, لن — missing video.
+- M06 (দিন ৩৮–৪৫): বর্তমান কাল, নেতিবাচকতা ও দৈনন্দিন রুটিন / Day 41: বর্তমান কালে দৈনন্দিন রুটিন — missing video.
+- M06 (দিন ৩৮–৪৫): বর্তমান কাল, নেতিবাচকতা ও দৈনন্দিন রুটিন / Day 42: সময় ও কম্পাঙ্কের প্রকাশ — missing video.
+- M06 (দিন ৩৮–৪৫): বর্তমান কাল, নেতিবাচকতা ও দৈনন্দিন রুটিন / Day 43: Professor Tou-এর সাথে রুটিনের স্পারিং — missing video.
+- M06 (দিন ৩৮–৪৫): বর্তমান কাল, নেতিবাচকতা ও দৈনন্দিন রুটিন / Day 44: দৈনন্দিন রুটিন আবার বলা — missing video.
+- M06 (দিন ৩৮–৪৫): বর্তমান কাল, নেতিবাচকতা ও দৈনন্দিন রুটিন / Day 45: বর্তমান কাল সাবলীলতা ড্রিল — missing video.
+- M06 (দিন ৩৮–৪৫): বর্তমান কাল, নেতিবাচকতা ও দৈনন্দিন রুটিন / Quiz 06: বর্তমান কাল, নেতিবাচকতা ও দৈনন্দিন রুটিন (৯০% গেট) — review the draft questions and confirm their educational accuracy.
+- M07 (দিন ৪৬–৫২): ভবিষ্যৎ, অনুজ্ঞা ও ভ্রমণ বুকিং / Day 46: ভবিষ্যৎ سـ / سوف — missing video.
+- M07 (দিন ৪৬–৫২): ভবিষ্যৎ, অনুজ্ঞা ও ভ্রমণ বুকিং / Day 47: ভবিষ্যৎ পরিকল্পনা ও ইচ্ছা — missing video.
+- M07 (দিন ৪৬–৫২): ভবিষ্যৎ, অনুজ্ঞা ও ভ্রমণ বুকিং / Day 48: অনুজ্ঞা الأمر গঠন — missing video.
+- M07 (দিন ৪৬–৫২): ভবিষ্যৎ, অনুজ্ঞা ও ভ্রমণ বুকিং / Day 49: ভদ্র আদেশ ও অনুরোধ — missing video.
+- M07 (দিন ৪৬–৫২): ভবিষ্যৎ, অনুজ্ঞা ও ভ্রমণ বুকিং / Day 50: দিকনির্দেশ ও চলাচল — missing video.
+- M07 (দিন ৪৬–৫২): ভবিষ্যৎ, অনুজ্ঞা ও ভ্রমণ বুকিং / Day 51: ভ্রমণ ও হোটেল বুকিং — missing video.
+- M07 (দিন ৪৬–৫২): ভবিষ্যৎ, অনুজ্ঞা ও ভ্রমণ বুকিং / Day 52: ভবিষ্যৎ, অনুজ্ঞা ও ভ্রমণ রোলপ্লে — missing video.
+- M07 (দিন ৪৬–৫২): ভবিষ্যৎ, অনুজ্ঞা ও ভ্রমণ বুকিং / Quiz 07: ভবিষ্যৎ, অনুজ্ঞা ও ভ্রমণ বুকিং (৯০% গেট) — review the draft questions and confirm their educational accuracy.
+- M08 (দিন ৫৩–৬০): MSA বনাম কথ্য উপভাষা সেতু / Day 53: MSA বনাম কথ্য আরবি পরিচিতি — missing video.
+- M08 (দিন ৫৩–৬০): MSA বনাম কথ্য উপভাষা সেতু / Day 54: লেভান্তিন উচ্চ-ব্যবহৃত phrase — missing video.
+- M08 (দিন ৫৩–৬০): MSA বনাম কথ্য উপভাষা সেতু / Day 55: মিশরীয় উচ্চ-ব্যবহৃত phrase — missing video.
+- M08 (দিন ৫৩–৬০): MSA বনাম কথ্য উপভাষা সেতু / Day 56: উপসাগরীয় উচ্চ-ব্যবহৃত phrase — missing video.
+- M08 (দিন ৫৩–৬০): MSA বনাম কথ্য উপভাষা সেতু / Day 57: বিভিন্ন উপভাষার শ্রবণ — missing video.
+- M08 (দিন ৫৩–৬০): MSA বনাম কথ্য উপভাষা সেতু / Day 58: কোড-সুইচিং ও ভাষার ধারা — missing video.
+- M08 (দিন ৫৩–৬০): MSA বনাম কথ্য উপভাষা সেতু / Day 59: উপভাষা বোঝাপড়ার অনুশীলন — missing video.
+- M08 (দিন ৫৩–৬০): MSA বনাম কথ্য উপভাষা সেতু / Day 60: উপভাষা সেতু রোলপ্লে — missing video.
+- M08 (দিন ৫৩–৬০): MSA বনাম কথ্য উপভাষা সেতু / Quiz 08: MSA বনাম কথ্য উপভাষা সেতু (৯০% গেট) — review the draft questions and confirm their educational accuracy.
+- M09 (দিন ৬১–৬৭): উদ্ভূত ক্রিয়ার রূপ II–X ও পড়া / Day 61: উদ্ভূত ক্রিয়ার রূপ II–IV — missing video.
+- M09 (দিন ৬১–৬৭): উদ্ভূত ক্রিয়ার রূপ II–X ও পড়া / Day 62: উদ্ভূত ক্রিয়ার রূপ V–VII — missing video.
+- M09 (দিন ৬১–৬৭): উদ্ভূত ক্রিয়ার রূপ II–X ও পড়া / Day 63: উদ্ভূত ক্রিয়ার রূপ VIII–X — missing video.
+- M09 (দিন ৬১–৬৭): উদ্ভূত ক্রিয়ার রূপ II–X ও পড়া / Day 64: সাধারণ উদ্ভূত ক্রিয়ার ছাঁদ — missing video.
+- M09 (দিন ৬১–৬৭): উদ্ভূত ক্রিয়ার রূপ II–X ও পড়া / Day 65: হরকতবিহীন লেখা পড়া — missing video.
+- M09 (দিন ৬১–৬৭): উদ্ভূত ক্রিয়ার রূপ II–X ও পড়া / Day 66: জোরে পড়া ও শব্দ অর্থ অনুমান — missing video.
+- M09 (দিন ৬১–৬৭): উদ্ভূত ক্রিয়ার রূপ II–X ও পড়া / Day 67: উদ্ভূত রূপ ড্রিল — missing video.
+- M09 (দিন ৬১–৬৭): উদ্ভূত ক্রিয়ার রূপ II–X ও পড়া / Quiz 09: উদ্ভূত ক্রিয়ার রূপ II–X ও পড়া (৯০% গেট) — review the draft questions and confirm their educational accuracy.
+- M10 (দিন ৬৮–৭৫): মতামত, বিতর্ক ও পেশাদার আরবি / Day 68: আরবিতে মতামত প্রকাশ — missing video.
+- M10 (দিন ৬৮–৭৫): মতামত, বিতর্ক ও পেশাদার আরবি / Day 69: ভদ্র একমত ও ভিন্নমত — missing video.
+- M10 (দিন ৬৮–৭৫): মতামত, বিতর্ক ও পেশাদার আরবি / Day 70: বিতর্কের সংযোগ ও যুক্তি — missing video.
+- M10 (দিন ৬৮–৭৫): মতামত, বিতর্ক ও পেশাদার আরবি / Day 71: আনুষ্ঠানিক ইমেইলের গঠন — missing video.
+- M10 (দিন ৬৮–৭৫): মতামত, বিতর্ক ও পেশাদার আরবি / Day 72: পেশাদার আরবি শব্দভাণ্ডার — missing video.
+- M10 (দিন ৬৮–৭৫): মতামত, বিতর্ক ও পেশাদার আরবি / Day 73: মিটিং ও কর্মক্ষেত্রের অনুরোধ — missing video.
+- M10 (দিন ৬৮–৭৫): মতামত, বিতর্ক ও পেশাদার আরবি / Day 74: সমস্যা সমাধান ও দরকষাকষি — missing video.
+- M10 (দিন ৬৮–৭৫): মতামত, বিতর্ক ও পেশাদার আরবি / Day 75: মতামত ও পেশাদার রোলপ্লে — missing video.
+- M10 (দিন ৬৮–৭৫): মতামত, বিতর্ক ও পেশাদার আরবি / Quiz 10: মতামত, বিতর্ক ও পেশাদার আরবি (৯০% গেট) — review the draft questions and confirm their educational accuracy.
+- M11 (দিন ৭৬–৮২): সংবাদ, পডকাস্ট, বাগধারা ও সাংস্কৃতিক সূক্ষ্মতা / Day 76: আরবি সংবাদের শিরোনাম — missing video.
+- M11 (দিন ৭৬–৮২): সংবাদ, পডকাস্ট, বাগধারা ও সাংস্কৃতিক সূক্ষ্মতা / Day 77: পডকাস্ট শোনা ও সারাংশ — missing video.
+- M11 (দিন ৭৬–৮২): সংবাদ, পডকাস্ট, বাগধারা ও সাংস্কৃতিক সূক্ষ্মতা / Day 78: বাগধারা ও প্রবাদ (১) — missing video.
+- M11 (দিন ৭৬–৮২): সংবাদ, পডকাস্ট, বাগধারা ও সাংস্কৃতিক সূক্ষ্মতা / Day 79: বাগধারা ও প্রবাদ (২) — missing video.
+- M11 (দিন ৭৬–৮২): সংবাদ, পডকাস্ট, বাগধারা ও সাংস্কৃতিক সূক্ষ্মতা / Day 80: সাংস্কৃতিক সূক্ষ্মতা ও ভদ্রতা — missing video.
+- M11 (দিন ৭৬–৮২): সংবাদ, পডকাস্ট, বাগধারা ও সাংস্কৃতিক সূক্ষ্মতা / Day 81: সংবাদ আলোচনা ও ভিন্নভাবে বলা — missing video.
+- M11 (দিন ৭৬–৮২): সংবাদ, পডকাস্ট, বাগধারা ও সাংস্কৃতিক সূক্ষ্মতা / Day 82: সংবাদ ও বাগধারার সারাংশ শোকেস — missing video.
+- M11 (দিন ৭৬–৮২): সংবাদ, পডকাস্ট, বাগধারা ও সাংস্কৃতিক সূক্ষ্মতা / Quiz 11: সংবাদ, পডকাস্ট, বাগধারা ও সাংস্কৃতিক সূক্ষ্মতা (৯০% গেট) — review the draft questions and confirm their educational accuracy.
+- M12 (দিন ৮৩–৯০): স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল দূরীকরণ ও ক্যাপস্টোন / Day 83: স্বতঃস্ফূর্ত প্রশ্নোত্তর ড্রিল — missing video.
+- M12 (দিন ৮৩–৯০): স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল দূরীকরণ ও ক্যাপস্টোন / Day 84: সময় নেওয়া ও ভিন্নভাবে বলা — missing video.
+- M12 (দিন ৮৩–৯০): স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল দূরীকরণ ও ক্যাপস্টোন / Day 85: ব্যক্তিগত ভুল দূরীকরণ বিশ্লেষণ — missing video.
+- M12 (দিন ৮৩–৯০): স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল দূরীকরণ ও ক্যাপস্টোন / Day 86: মাখারিজ ও উচ্চারণ পরিমার্জন — missing video.
+- M12 (দিন ৮৩–৯০): স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল দূরীকরণ ও ক্যাপস্টোন / Day 87: ক্যাপস্টোনের গঠন ও মহড়া — missing video.
+- M12 (দিন ৮৩–৯০): স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল দূরীকরণ ও ক্যাপস্টোন / Day 88: মক কথোপকথনের স্পিড রাউন্ড — missing video.
+- M12 (দিন ৮৩–৯০): স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল দূরীকরণ ও ক্যাপস্টোন / Day 89: চূড়ান্ত সাবলীলতা ড্রিল ও ফিডব্যাক — missing video.
+- M12 (দিন ৮৩–৯০): স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল দূরীকরণ ও ক্যাপস্টোন / Day 90: Graduation: স্বতঃস্ফূর্ত আরবি আলাপ — missing video.
+- M12 (দিন ৮৩–৯০): স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল দূরীকরণ ও ক্যাপস্টোন / Quiz 12: স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল দূরীকরণ ও ক্যাপস্টোন (৯০% গেট) — review the draft questions and confirm their educational accuracy.
+
+### PL-ART-102
+
+- shared path — add an applied module or mission project.
+- Swiss Grids & Visual Hierarchy / Class 01: Swiss Grid Systems & Modular Layouts — missing video.
+- Swiss Grids & Visual Hierarchy / Grid Systems Checkpoint — review the draft questions and confirm their educational accuracy.
+- Islamic Geometric Tessellations / Class 02: Islamic Geometric Patterns & Girih Construction — missing video.
+- Islamic Geometric Tessellations / Conceptual Deep Dive: From Compass Construction to Digital Tessellation — missing video.
+- Islamic Geometric Tessellations / Geometric Patterns Checkpoint — review the draft questions and confirm their educational accuracy.
+- Color, Typography & Architectural Drawing / Class 03: Color Systems, Typography & Spatial Drawing — missing video.
+- Color, Typography & Architectural Drawing / Architectural Composition Checkpoint — review the draft questions and confirm their educational accuracy.
+- Capstone Studio / Capstone Studio checkpoint — review the draft questions and confirm their educational accuracy.
+
+### PL-CHN-101
+
+- M01 (দিন ১–৭): পিনয়িন, ৪ টোন ও স্ট্রোক অর্ডার / Day 01: পিনয়িন ইনিশিয়াল ও ফাইনাল পরিচিতি — missing video.
+- M01 (দিন ১–৭): পিনয়িন, ৪ টোন ও স্ট্রোক অর্ডার / Day 02: চার টোন ও নিউট্রাল টোন ড্রিল — missing video.
+- M01 (দিন ১–৭): পিনয়িন, ৪ টোন ও স্ট্রোক অর্ডার / Day 03: টোন জোড়া ও টোন সান্ধি — missing video.
+- M01 (দিন ১–৭): পিনয়িন, ৪ টোন ও স্ট্রোক অর্ডার / Day 04: কঠিন ইনিশিয়াল: zh/ch/sh, z/c/s, j/q/x — missing video.
+- M01 (দিন ১–৭): পিনয়িন, ৪ টোন ও স্ট্রোক অর্ডার / Day 05: চীনা র‍্যাডিক্যাল ও অক্ষর গঠন — missing video.
+- M01 (দিন ১–৭): পিনয়িন, ৪ টোন ও স্ট্রোক অর্ডার / Day 06: স্ট্রোক অর্ডার ও হাতের লেখার বেসিক — missing video.
+- M01 (দিন ১–৭): পিনয়িন, ৪ টোন ও স্ট্রোক অর্ডার / Day 07: পিনয়িন ও টোন উচ্চারণ ড্রিল — missing video.
+- M01 (দিন ১–৭): পিনয়িন, ৪ টোন ও স্ট্রোক অর্ডার / Quiz 01: পিনয়িন, ৪ টোন ও স্ট্রোক অর্ডার (৯০% গেট) — review the draft questions and confirm their educational accuracy.
+- M02 (দিন ৮–১৫): কোর হানজি, সংখ্যা, সময় ও টিকে থাকার মান্দারিন / Day 08: কোর হানজি ১: মানুষ, সংখ্যা, সময় — missing video.
+- M02 (দিন ৮–১৫): কোর হানজি, সংখ্যা, সময় ও টিকে থাকার মান্দারিন / Day 09: কোর হানজি ২: স্থান, খাবার, ক্রিয়া — missing video.
+- M02 (দিন ৮–১৫): কোর হানজি, সংখ্যা, সময় ও টিকে থাকার মান্দারিন / Day 10: ০–১০০ সংখ্যা ও ফোন নম্বর — missing video.
+- M02 (দিন ৮–১৫): কোর হানজি, সংখ্যা, সময় ও টিকে থাকার মান্দারিন / Day 11: তারিখ, দিন ও ক্যালেন্ডারের প্রকাশ — missing video.
+- M02 (দিন ৮–১৫): কোর হানজি, সংখ্যা, সময় ও টিকে থাকার মান্দারিন / Day 12: সময় বলা ও শিডিউল — missing video.
+- M02 (দিন ৮–১৫): কোর হানজি, সংখ্যা, সময় ও টিকে থাকার মান্দারিন / Day 13: 是/有/在 মৌলিক বাক্যগঠন — missing video.
+- M02 (দিন ৮–১৫): কোর হানজি, সংখ্যা, সময় ও টিকে থাকার মান্দারিন / Day 14: খাবার ও চা অর্ডারের মান্দারিন — missing video.
+- M02 (দিন ৮–১৫): কোর হানজি, সংখ্যা, সময় ও টিকে থাকার মান্দারিন / Day 15: মান্দারিন ক্যাফে রোলপ্লে — missing video.
+- M02 (দিন ৮–১৫): কোর হানজি, সংখ্যা, সময় ও টিকে থাকার মান্দারিন / Quiz 02: কোর হানজি, সংখ্যা, সময় ও টিকে থাকার মান্দারিন (৯০% গেট) — review the draft questions and confirm their educational accuracy.
+- M03 (দিন ১৬–২২): মেজার ওয়ার্ড, প্রশ্ন ও পরিবার / Day 16: মেজার ওয়ার্ড 个, 本, 杯, 件, 张 — missing video.
+- M03 (দিন ১৬–২২): মেজার ওয়ার্ড, প্রশ্ন ও পরিবার / Day 17: আরও মেজার ওয়ার্ড ও ক্লাসিফায়ার — missing video.
+- M03 (দিন ১৬–২২): মেজার ওয়ার্ড, প্রশ্ন ও পরিবার / Day 18: প্রশ্নশব্দ 什么, 谁, 哪, 怎么, 为什么 — missing video.
+- M03 (দিন ১৬–২২): মেজার ওয়ার্ড, প্রশ্ন ও পরিবার / Day 19: হ্যাঁ/না প্রশ্ন ও 吗/呢 — missing video.
+- M03 (দিন ১৬–২২): মেজার ওয়ার্ড, প্রশ্ন ও পরিবার / Day 20: পরিবারের সদস্য ও সম্পর্ক — missing video.
+- M03 (দিন ১৬–২২): মেজার ওয়ার্ড, প্রশ্ন ও পরিবার / Day 21: পরিবার ও বন্ধুদের বর্ণনা — missing video.
+- M03 (দিন ১৬–২২): মেজার ওয়ার্ড, প্রশ্ন ও পরিবার / Day 22: মেজার ওয়ার্ড ও পরিবার কথোপকথন ড্রিল — missing video.
+- M03 (দিন ১৬–২২): মেজার ওয়ার্ড, প্রশ্ন ও পরিবার / Quiz 03: মেজার ওয়ার্ড, প্রশ্ন ও পরিবার (৯০% গেট) — review the draft questions and confirm their educational accuracy.
+- M04 (দিন ২৩–৩০): দিকনির্দেশনা, যাতায়াত, কেনাকাটা ও মোবাইল পেমেন্ট / Day 23: স্থান: 上/下/里/外/前/后/旁边 — missing video.
+- M04 (দিন ২৩–৩০): দিকনির্দেশনা, যাতায়াত, কেনাকাটা ও মোবাইল পেমেন্ট / Day 24: দিক জিজ্ঞাসা ও দিকনির্দেশ দেওয়া — missing video.
+- M04 (দিন ২৩–৩০): দিকনির্দেশনা, যাতায়াত, কেনাকাটা ও মোবাইল পেমেন্ট / Day 25: মেট্রো, বাস ও ট্যাক্সি যাতায়াত — missing video.
+- M04 (দিন ২৩–৩০): দিকনির্দেশনা, যাতায়াত, কেনাকাটা ও মোবাইল পেমেন্ট / Day 26: কেনাকাটার শব্দ ও দাম — missing video.
+- M04 (দিন ২৩–৩০): দিকনির্দেশনা, যাতায়াত, কেনাকাটা ও মোবাইল পেমেন্ট / Day 27: মোবাইল পেমেন্ট ও ডিজিটাল ওয়ালেট — missing video.
+- M04 (দিন ২৩–৩০): দিকনির্দেশনা, যাতায়াত, কেনাকাটা ও মোবাইল পেমেন্ট / Day 28: দাম-দর ও ভদ্র অনুরোধ — missing video.
+- M04 (দিন ২৩–৩০): দিকনির্দেশনা, যাতায়াত, কেনাকাটা ও মোবাইল পেমেন্ট / Day 29: হারানো জিনিস ও সাহায্য চাওয়া — missing video.
+- M04 (দিন ২৩–৩০): দিকনির্দেশনা, যাতায়াত, কেনাকাটা ও মোবাইল পেমেন্ট / Day 30: যাতায়াত ও কেনাকাটার রোলপ্লে — missing video.
+- M04 (দিন ২৩–৩০): দিকনির্দেশনা, যাতায়াত, কেনাকাটা ও মোবাইল পেমেন্ট / Quiz 04: দিকনির্দেশনা, যাতায়াত, কেনাকাটা ও মোবাইল পেমেন্ট (৯০% গেট) — review the draft questions and confirm their educational accuracy.
+- M05 (দিন ৩১–৩৭): অ্যাসপেক্ট 了, 过 ও সময়কাল / Day 31: সম্পন্ন ক্রিয়া 了 — missing video.
+- M05 (দিন ৩১–৩৭): অ্যাসপেক্ট 了, 过 ও সময়কাল / Day 32: অবস্থা-পরিবর্তন 了 ও বাক্যশেষ 了 — missing video.
+- M05 (দিন ৩১–৩৭): অ্যাসপেক্ট 了, 过 ও সময়কাল / Day 33: অভিজ্ঞতাসূচক 过 — missing video.
+- M05 (দিন ৩১–৩৭): অ্যাসপেক্ট 了, 过 ও সময়কাল / Day 34: 了 বনাম 过 পার্থক্য — missing video.
+- M05 (দিন ৩১–৩৭): অ্যাসপেক্ট 了, 过 ও সময়কাল / Day 35: সময়কাল প্রকাশ ও 多久 — missing video.
+- M05 (দিন ৩১–৩৭): অ্যাসপেক্ট 了, 过 ও সময়কাল / Day 36: অতীত অভিজ্ঞতা নিয়ে কথা বলা — missing video.
+- M05 (দিন ৩১–৩৭): অ্যাসপেক্ট 了, 过 ও সময়কাল / Day 37: অ্যাসপেক্ট পার্টিকেল সাবলীলতা ড্রিল — missing video.
+- M05 (দিন ৩১–৩৭): অ্যাসপেক্ট 了, 过 ও সময়কাল / Quiz 05: অ্যাসপেক্ট 了, 过 ও সময়কাল (৯০% গেট) — review the draft questions and confirm their educational accuracy.
+- M06 (দিন ৩৮–৪৫): 的 মডিফায়ার, বর্ণনা ও ডাক্তার দেখানো / Day 38: 的 মডিফায়ার ও অধিকার — missing video.
+- M06 (দিন ৩৮–৪৫): 的 মডিফায়ার, বর্ণনা ও ডাক্তার দেখানো / Day 39: মানুষের চেহারা ও ব্যক্তিত্ব বর্ণনা — missing video.
+- M06 (দিন ৩৮–৪৫): 的 মডিফায়ার, বর্ণনা ও ডাক্তার দেখানো / Day 40: স্থান ও বস্তুর বর্ণনা — missing video.
+- M06 (দিন ৩৮–৪৫): 的 মডিফায়ার, বর্ণনা ও ডাক্তার দেখানো / Day 41: ডাক্তার ও ফার্মেসি ভিজিটের বাক্য — missing video.
+- M06 (দিন ৩৮–৪৫): 的 মডিফায়ার, বর্ণনা ও ডাক্তার দেখানো / Day 42: স্বাস্থ্য উপসর্গ ও পরামর্শ — missing video.
+- M06 (দিন ৩৮–৪৫): 的 মডিফায়ার, বর্ণনা ও ডাক্তার দেখানো / Day 43: Professor Tou-এর সাথে বর্ণনার স্পারিং — missing video.
+- M06 (দিন ৩৮–৪৫): 的 মডিফায়ার, বর্ণনা ও ডাক্তার দেখানো / Day 44: অতীত স্বাস্থ্য ভিজিট আবার বলা — missing video.
+- M06 (দিন ৩৮–৪৫): 的 মডিফায়ার, বর্ণনা ও ডাক্তার দেখানো / Day 45: বর্ণনা ও স্বাস্থ্য রোলপ্লে — missing video.
+- M06 (দিন ৩৮–৪৫): 的 মডিফায়ার, বর্ণনা ও ডাক্তার দেখানো / Quiz 06: 的 মডিফায়ার, বর্ণনা ও ডাক্তার দেখানো (৯০% গেট) — review the draft questions and confirm their educational accuracy.
+- M07 (দিন ৪৬–৫২): কমপ্লিমেন্ট ও মোডাল ক্রিয়া / Day 46: রেজাল্টেটিভ কমপ্লিমেন্ট 完/到/好/见 — missing video.
+- M07 (দিন ৪৬–৫২): কমপ্লিমেন্ট ও মোডাল ক্রিয়া / Day 47: ডিরেকশনাল কমপ্লিমেন্ট 来/去/上/下 — missing video.
+- M07 (দিন ৪৬–৫২): কমপ্লিমেন্ট ও মোডাল ক্রিয়া / Day 48: পটেনশিয়াল কমপ্লিমেন্ট 得/不 — missing video.
+- M07 (দিন ৪৬–৫২): কমপ্লিমেন্ট ও মোডাল ক্রিয়া / Day 49: মোডাল ক্রিয়া 会, 能, 可以 — missing video.
+- M07 (দিন ৪৬–৫২): কমপ্লিমেন্ট ও মোডাল ক্রিয়া / Day 50: অনুমতি চাওয়া ও অনুরোধ করা — missing video.
+- M07 (দিন ৪৬–৫২): কমপ্লিমেন্ট ও মোডাল ক্রিয়া / Day 51: সামর্থ্য ও সম্ভাবনার কথোপকথন — missing video.
+- M07 (দিন ৪৬–৫২): কমপ্লিমেন্ট ও মোডাল ক্রিয়া / Day 52: কমপ্লিমেন্ট ও মোডাল রোলপ্লে — missing video.
+- M07 (দিন ৪৬–৫২): কমপ্লিমেন্ট ও মোডাল ক্রিয়া / Quiz 07: কমপ্লিমেন্ট ও মোডাল ক্রিয়া (৯০% গেট) — review the draft questions and confirm their educational accuracy.
+- M08 (দিন ৫৩–৬০): তুলনা, সংযোগ শব্দ ও মতামত / Day 53: তুলনা 比 — missing video.
+- M08 (দিন ৫৩–৬০): তুলনা, সংযোগ শব্দ ও মতামত / Day 54: নেতিবাচক তুলনা 没有 — missing video.
+- M08 (দিন ৫৩–৬০): তুলনা, সংযোগ শব্দ ও মতামত / Day 55: সমানতা 一样 ও 不如 — missing video.
+- M08 (দিন ৫৩–৬০): তুলনা, সংযোগ শব্দ ও মতামত / Day 56: সংযোগ শব্দ 因为/所以/但是 — missing video.
+- M08 (দিন ৫৩–৬০): তুলনা, সংযোগ শব্দ ও মতামত / Day 57: কারণ ও ফল যোগ করা — missing video.
+- M08 (দিন ৫৩–৬০): তুলনা, সংযোগ শব্দ ও মতামত / Day 58: ভদ্র ভিন্নমতের phrase — missing video.
+- M08 (দিন ৫৩–৬০): তুলনা, সংযোগ শব্দ ও মতামত / Day 59: মতামত প্রকাশ ও সমর্থন — missing video.
+- M08 (দিন ৫৩–৬০): তুলনা, সংযোগ শব্দ ও মতামত / Day 60: তুলনা ও মতামত বিতর্ক — missing video.
+- M08 (দিন ৫৩–৬০): তুলনা, সংযোগ শব্দ ও মতামত / Quiz 08: তুলনা, সংযোগ শব্দ ও মতামত (৯০% গেট) — review the draft questions and confirm their educational accuracy.
+- M09 (দিন ৬১–৬৭): 把, 被 ও ধারাবাহিক সংযোগ শব্দ / Day 61: 把 ডিসপোজাল গঠন — missing video.
+- M09 (দিন ৬১–৬৭): 把, 被 ও ধারাবাহিক সংযোগ শব্দ / Day 62: রেজাল্টেটিভ কমপ্লিমেন্টসহ 把 — missing video.
+- M09 (দিন ৬১–৬৭): 把, 被 ও ধারাবাহিক সংযোগ শব্দ / Day 63: প্যাসিভ 被 গঠন — missing video.
+- M09 (দিন ৬১–৬৭): 把, 被 ও ধারাবাহিক সংযোগ শব্দ / Day 64: বর্ণনায় 被-এর ব্যবহার — missing video.
+- M09 (দিন ৬১–৬৭): 把, 被 ও ধারাবাহিক সংযোগ শব্দ / Day 65: ধারাবাহিক সংযোগ 先/然后/再/最后 — missing video.
+- M09 (দিন ৬১–৬৭): 把, 被 ও ধারাবাহিক সংযোগ শব্দ / Day 66: গল্পের ধারাক্রম অনুশীলন — missing video.
+- M09 (দিন ৬১–৬৭): 把, 被 ও ধারাবাহিক সংযোগ শব্দ / Day 67: 把/被 রূপান্তর ড্রিল — missing video.
+- M09 (দিন ৬১–৬৭): 把, 被 ও ধারাবাহিক সংযোগ শব্দ / Quiz 09: 把, 被 ও ধারাবাহিক সংযোগ শব্দ (৯০% গেট) — review the draft questions and confirm their educational accuracy.
+- M10 (দিন ৬৮–৭৫): কর্মক্ষেত্র/বিশ্ববিদ্যালয়ের পিচ ও আনুষ্ঠানিক বার্তা / Day 68: কর্মক্ষেত্রে মান্দারিন সেলফ-পিচ — missing video.
+- M10 (দিন ৬৮–৭৫): কর্মক্ষেত্র/বিশ্ববিদ্যালয়ের পিচ ও আনুষ্ঠানিক বার্তা / Day 69: বিশ্ববিদ্যালয় পরিচিতি ও লক্ষ্য — missing video.
+- M10 (দিন ৬৮–৭৫): কর্মক্ষেত্র/বিশ্ববিদ্যালয়ের পিচ ও আনুষ্ঠানিক বার্তা / Day 70: আনুষ্ঠানিক বার্তা ও WeChat শিষ্টাচার — missing video.
+- M10 (দিন ৬৮–৭৫): কর্মক্ষেত্র/বিশ্ববিদ্যালয়ের পিচ ও আনুষ্ঠানিক বার্তা / Day 71: আনুষ্ঠানিক ইমেইলের গঠন — missing video.
+- M10 (দিন ৬৮–৭৫): কর্মক্ষেত্র/বিশ্ববিদ্যালয়ের পিচ ও আনুষ্ঠানিক বার্তা / Day 72: মিটিং phrase ও আপডেট — missing video.
+- M10 (দিন ৬৮–৭৫): কর্মক্ষেত্র/বিশ্ববিদ্যালয়ের পিচ ও আনুষ্ঠানিক বার্তা / Day 73: সংখ্যা ও প্রকল্প উপস্থাপন — missing video.
+- M10 (দিন ৬৮–৭৫): কর্মক্ষেত্র/বিশ্ববিদ্যালয়ের পিচ ও আনুষ্ঠানিক বার্তা / Day 74: সমস্যা সমাধান ও অনুরোধ — missing video.
+- M10 (দিন ৬৮–৭৫): কর্মক্ষেত্র/বিশ্ববিদ্যালয়ের পিচ ও আনুষ্ঠানিক বার্তা / Day 75: কর্মক্ষেত্র ও একাডেমিক রোলপ্লে — missing video.
+- M10 (দিন ৬৮–৭৫): কর্মক্ষেত্র/বিশ্ববিদ্যালয়ের পিচ ও আনুষ্ঠানিক বার্তা / Quiz 10: কর্মক্ষেত্র/বিশ্ববিদ্যালয়ের পিচ ও আনুষ্ঠানিক বার্তা (৯০% গেট) — review the draft questions and confirm their educational accuracy.
+- M11 (দিন ৭৬–৮২): ভ্লগ, সংবাদ, চেংইউ ও কথ্য ফিলার / Day 76: চীনা ভ্লগের শ্রবণ বোঝাপড়া — missing video.
+- M11 (দিন ৭৬–৮২): ভ্লগ, সংবাদ, চেংইউ ও কথ্য ফিলার / Day 77: সংবাদের শিরোনাম ও ছোট প্রতিবেদন — missing video.
+- M11 (দিন ৭৬–৮২): ভ্লগ, সংবাদ, চেংইউ ও কথ্য ফিলার / Day 78: সাক্ষাৎকার ও পথের কথোপকথন — missing video.
+- M11 (দিন ৭৬–৮২): ভ্লগ, সংবাদ, চেংইউ ও কথ্য ফিলার / Day 79: চেংইউ বাগধারা (সেট ১) — missing video.
+- M11 (দিন ৭৬–৮২): ভ্লগ, সংবাদ, চেংইউ ও কথ্য ফিলার / Day 80: চেংইউ বাগধারা (সেট ২) ও ব্যবহার — missing video.
+- M11 (দিন ৭৬–৮২): ভ্লগ, সংবাদ, চেংইউ ও কথ্য ফিলার / Day 81: কথ্য ফিলার ও স্বাভাবিক প্রবাহ — missing video.
+- M11 (দিন ৭৬–৮২): ভ্লগ, সংবাদ, চেংইউ ও কথ্য ফিলার / Day 82: শ্রবণ ও বাগধারার সারসংক্ষেপ শোকেস — missing video.
+- M11 (দিন ৭৬–৮২): ভ্লগ, সংবাদ, চেংইউ ও কথ্য ফিলার / Quiz 11: ভ্লগ, সংবাদ, চেংইউ ও কথ্য ফিলার (৯০% গেট) — review the draft questions and confirm their educational accuracy.
+- M12 (দিন ৮৩–৯০): অক্ষর সমন্বয়, তাৎক্ষণিক প্রশ্নোত্তর ও ক্যাপস্টোন / Day 83: ৮০০+ সক্রিয় অক্ষর সমন্বয় — missing video.
+- M12 (দিন ৮৩–৯০): অক্ষর সমন্বয়, তাৎক্ষণিক প্রশ্নোত্তর ও ক্যাপস্টোন / Day 84: শব্দ গঠন ও পড়ার সাবলীলতা — missing video.
+- M12 (দিন ৮৩–৯০): অক্ষর সমন্বয়, তাৎক্ষণিক প্রশ্নোত্তর ও ক্যাপস্টোন / Day 85: তাৎক্ষণিক প্রশ্নোত্তর ড্রিল — missing video.
+- M12 (দিন ৮৩–৯০): অক্ষর সমন্বয়, তাৎক্ষণিক প্রশ্নোত্তর ও ক্যাপস্টোন / Day 86: ভিন্নভাবে বলা ও মেরামতের কৌশল — missing video.
+- M12 (দিন ৮৩–৯০): অক্ষর সমন্বয়, তাৎক্ষণিক প্রশ্নোত্তর ও ক্যাপস্টোন / Day 87: ব্যক্তিগত ভুল বিশ্লেষণ (টোন/ব্যাকরণ) — missing video.
+- M12 (দিন ৮৩–৯০): অক্ষর সমন্বয়, তাৎক্ষণিক প্রশ্নোত্তর ও ক্যাপস্টোন / Day 88: ক্যাপস্টোনের গঠন ও মহড়া — missing video.
+- M12 (দিন ৮৩–৯০): অক্ষর সমন্বয়, তাৎক্ষণিক প্রশ্নোত্তর ও ক্যাপস্টোন / Day 89: মক কথোপকথনের স্পিড রাউন্ড — missing video.
+- M12 (দিন ৮৩–৯০): অক্ষর সমন্বয়, তাৎক্ষণিক প্রশ্নোত্তর ও ক্যাপস্টোন / Day 90: Graduation: স্বতঃস্ফূর্ত মান্দারিন আলাপ — missing video.
+- M12 (দিন ৮৩–৯০): অক্ষর সমন্বয়, তাৎক্ষণিক প্রশ্নোত্তর ও ক্যাপস্টোন / Quiz 12: অক্ষর সমন্বয়, তাৎক্ষণিক প্রশ্নোত্তর ও ক্যাপস্টোন (৯০% গেট) — review the draft questions and confirm their educational accuracy.
+
+### PL-CSF-101
+
+- Introduction to C Programming / Week 01: C Programming Basic Syntax, Variables, Data Types, Operators, Conditional Statement and Loop — review teaching language, topic coverage and playlist quality.
+- Introduction to C Programming / Week 01: C Programming Basic Syntax, Variables, Data Types, Operators, Conditional Statement and Loop — confirm teaching language and approve SlqjA04_dpk
+- Introduction to C Programming / Week 02: Recap (Conditional Statements, Loop) and Array — missing video.
+- Introduction to C Programming / Week 03: Array and String operations — missing video.
+- Introduction to C Programming / Week 04: Nested loop recap, Function & Pointer — missing video.
+- Introduction to C Programming / Week 05: 2D array and Recursion — missing video.
+- Introduction to C Programming / Milestone 01 Quiz: Introduction to C Programming — review the draft questions and confirm their educational accuracy.
+- Introduction to C++ for DSA / Week 01: Introduction to C++, Dynamic Memory Allocation — missing video.
+- Introduction to C++ for DSA / Week 02: String, Class & Objects — missing video.
+- Introduction to C++ for DSA / Milestone 02 Quiz: Introduction to C++ for DSA — review the draft questions and confirm their educational accuracy.
+- Introduction to Data Structures / Week 01: Complexity, Vector & Binary Search — missing video.
+- Introduction to Data Structures / Week 02: Singly Linked List — missing video.
+- Introduction to Data Structures / Week 03: STL List, Linked List Problem Solving & Midterm — missing video.
+- Introduction to Data Structures / Data Structures Midterm Quiz — review the draft questions and confirm their educational accuracy.
+- Stacks, Queues and Trees / Week 04: Stack & Queue — missing video.
+- Stacks, Queues and Trees / Week 05: Binary Tree — missing video.
+- Stacks, Queues and Trees / Week 06: BST, Heap & STL — missing video.
+- Stacks, Queues and Trees / Milestone 03 Quiz: Introduction to Data Structures — review the draft questions and confirm their educational accuracy.
+- Introduction to Algorithms / Week 01: Graph Representation & Traversal — missing video.
+- Introduction to Algorithms / Week 02: Cycle Detection & Dijkstra — missing video.
+- Introduction to Algorithms / Week 03: Bellman-Ford, Floyd-Warshall Algorithm & DSU — missing video.
+- Introduction to Algorithms / Week 04: Dynamic Programming, 0-1 Knapsack — missing video.
+- Introduction to Algorithms / Milestone 04 Quiz: Introduction to Algorithms — review the draft questions and confirm their educational accuracy.
+- Bonus Week — Advanced Algorithms / Bonus Week: Knapsack Variation, Merge Sort, LCS, MST — missing video.
+- Bonus Week — Advanced Algorithms / Bonus Week — Advanced Algorithms checkpoint — review the draft questions and confirm their educational accuracy.
+
+### PL-CYB-201
+
+- Cyber Basics, Law and Lab Setup / Class 01: Threats, Roles and Law — missing video.
+- Cyber Basics, Law and Lab Setup / Class 02: Lab Setup and AI Basics — missing video.
+- Cyber Basics, Law and Lab Setup / Cyber Basics, Law and Lab Setup checkpoint — review the draft questions and confirm their educational accuracy.
+- Linux and Networking / Class 03: Linux Basics — missing video.
+- Linux and Networking / Class 04: Text Tools and Windows CLI — missing video.
+- Linux and Networking / Class 05: Networking Models, IP and DNS — missing video.
+- Linux and Networking / Class 06: HTTP, TLS and Packets — missing video.
+- Linux and Networking / Linux and Networking checkpoint — review the draft questions and confirm their educational accuracy.
+- OS, Databases, Cloud and VPS / Class 07: Operating Systems and Databases — missing video.
+- OS, Databases, Cloud and VPS / Class 08: Cloud and VPS — missing video.
+- OS, Databases, Cloud and VPS / OS, Databases, Cloud and VPS checkpoint — review the draft questions and confirm their educational accuracy.
+- Python, Bash and SQL / Class 09: Python Basics — review teaching language, topic coverage and playlist quality.
+- Python, Bash and SQL / Class 09: Python Basics — confirm teaching language and approve JP7ITIXGpHk
+- Python, Bash and SQL / Class 10: Python for Networks — missing video.
+- Python, Bash and SQL / Class 11: Bash and Logs — missing video.
+- Python, Bash and SQL / Class 12: SQL for Analysts — missing video.
+- Python, Bash and SQL / Foundation Quiz (90% Gate) — review the draft questions and confirm their educational accuracy.
+- Network Security and Vulnerability Assessment / Class 13: Network Defences — missing video.
+- Network Security and Vulnerability Assessment / Class 14: Hardening and Attacks — missing video.
+- Network Security and Vulnerability Assessment / Class 15: Scanning — missing video.
+- Network Security and Vulnerability Assessment / Class 16: Scoring and Findings — missing video.
+- Network Security and Vulnerability Assessment / Network Security and Vulnerability Assessment checkpoint — review the draft questions and confirm their educational accuracy.
+- Web Application Security (OWASP Top 10) / Class 17: HTTP Internals — missing video.
+- Web Application Security (OWASP Top 10) / Class 18: Burp Suite and OWASP — missing video.
+- Web Application Security (OWASP Top 10) / Class 19: SQL Injection — missing video.
+- Web Application Security (OWASP Top 10) / Class 20: Command Injection and Fixes — missing video.
+- Web Application Security (OWASP Top 10) / Class 21: XSS, CSRF, CSP — missing video.
+- Web Application Security (OWASP Top 10) / Class 22: JavaScript Analysis — missing video.
+- Web Application Security (OWASP Top 10) / Class 23: Broken Access Control, Auth and IDOR — missing video.
+- Web Application Security (OWASP Top 10) / Class 24: SSRF, File Upload and Deserialization — missing video.
+- Web Application Security (OWASP Top 10) / Class 25: API Security, JWT and Rate-Limit Attacks — missing video.
+- Web Application Security (OWASP Top 10) / Class 26: OWASP Patch Verification and Secure Code Review — missing video.
+- Web Application Security (OWASP Top 10) / Web Security Quiz (90% Gate) — review the draft questions and confirm their educational accuracy.
+- Recon and Bug Bounty / Class 27: Bug Bounty and Recon — missing video.
+- Recon and Bug Bounty / Class 28: Reports and Checkpoint — missing video.
+- Recon and Bug Bounty / Recon and Bug Bounty checkpoint — review the draft questions and confirm their educational accuracy.
+- Penetration Testing and VAPT Reporting / Class 29: Method and Exploits — missing video.
+- Penetration Testing and VAPT Reporting / Class 30: Metasploit and Evidence — missing video.
+- Penetration Testing and VAPT Reporting / Class 31: Password Cracking — missing video.
+- Penetration Testing and VAPT Reporting / Class 32: Privilege Escalation — missing video.
+- Penetration Testing and VAPT Reporting / Class 33: The Engagement — missing video.
+- Penetration Testing and VAPT Reporting / Class 34: The Report — missing video.
+- Penetration Testing and VAPT Reporting / Offensive Quiz (90% Gate) — review the draft questions and confirm their educational accuracy.
+- SOC, SIEM and EDR / Class 35: SIEM and Endpoints — missing video.
+- SOC, SIEM and EDR / Class 36: Detection and Triage — missing video.
+- SOC, SIEM and EDR / SOC, SIEM and EDR checkpoint — review the draft questions and confirm their educational accuracy.
+- Incident Response and Purple Team / Class 37: IR, Forensics, Crypto — missing video.
+- Incident Response and Purple Team / Class 38: Purple Team — missing video.
+- Incident Response and Purple Team / Incident Response and Purple Team checkpoint — review the draft questions and confirm their educational accuracy.
+- Cloud Security and DevSecOps / Class 39: IAM — missing video.
+- Cloud Security and DevSecOps / Class 40: Cloud Misconfigurations — missing video.
+- Cloud Security and DevSecOps / Class 41: Design and Review — missing video.
+- Cloud Security and DevSecOps / Class 42: Security in CI — missing video.
+- Cloud Security and DevSecOps / Defensive & Cloud Quiz (90% Gate) — review the draft questions and confirm their educational accuracy.
+- AI and Agentic AI Security / Class 43: How LLM Apps Break — missing video.
+- AI and Agentic AI Security / Class 44: Prompt Injection and Defence — missing video.
+- AI and Agentic AI Security / Class 45: Agents and MCP — missing video.
+- AI and Agentic AI Security / Class 46: ARTEX and AI-Written Code — missing video.
+- AI and Agentic AI Security / AI and Agentic AI Security checkpoint — review the draft questions and confirm their educational accuracy.
+- GRC, Frameworks and Career Prep / Class 47: Frameworks — missing video.
+- GRC, Frameworks and Career Prep / Class 48: Law and Communication — missing video.
+- GRC, Frameworks and Career Prep / Class 49: Portfolio and CV — missing video.
+- GRC, Frameworks and Career Prep / Class 50: Interview and Path — missing video.
+- GRC, Frameworks and Career Prep / Final Mastery Quiz (90% Gate) — review the draft questions and confirm their educational accuracy.
+- Capstone and Demo Day / Class 51: Demonstrations — missing video.
+- Capstone and Demo Day / Class 52: Review and Next Steps — missing video.
+- Capstone and Demo Day / Capstone and Demo Day checkpoint — review the draft questions and confirm their educational accuracy.
+
+### PL-DA-101
+
+- Excel & Statistical Analysis / Class 01: Excel Formulas, Pivot Tables & Statistical Summaries — missing video.
+- Excel & Statistical Analysis / Class 02: Excel Data Cleaning & Scenario Modeling — missing video.
+- Excel & Statistical Analysis / Excel Analytics Checkpoint — review the draft questions and confirm their educational accuracy.
+- Power BI & Tableau Dashboards / Class 03: Power BI Data Models & DAX Measures — missing video.
+- Power BI & Tableau Dashboards / Conceptual Deep Dive: Designing Executive Dashboards — missing video.
+- Power BI & Tableau Dashboards / BI Dashboard Checkpoint — review the draft questions and confirm their educational accuracy.
+- SQL & PostgreSQL Foundations / Class 04: SQL Joins, Aggregations & CTEs — missing video.
+- SQL & PostgreSQL Foundations / Class 05: PostgreSQL Window Functions & Query Performance — missing video.
+- SQL & PostgreSQL Foundations / SQL & PostgreSQL Checkpoint — review the draft questions and confirm their educational accuracy.
+- Python EDA & Visualization / Class 06: Python Pandas EDA Workflow — missing video.
+- Python EDA & Visualization / Conceptual Deep Dive: From Raw CSV to Validated Insight — missing video.
+- Python EDA & Visualization / Python EDA Checkpoint — review the draft questions and confirm their educational accuracy.
+- Career Prep & Final Capstone / Class 07: Communicating Insights to Stakeholders — missing video.
+- Career Prep & Final Capstone / Career Prep & Final Capstone checkpoint — review the draft questions and confirm their educational accuracy.
+
+### PL-DEMO-101
+
+- shared path — add an applied module or mission project.
+- Read relational data / Relate books, readers and loans — review teaching language, topic coverage and playlist quality.
+- Read relational data / Relate books, readers and loans — confirm teaching language and approve _2t18Hy9Z0Y
+- Read relational data / Relational query checkpoint — supply 20 distinct questions with answer keys, explanations, objectives, topic, skill and difficulty. Set 20 minutes and 90%.
+- Maintain the catalog / Maintain a changing library catalog — review teaching language, topic coverage and playlist quality.
+- Maintain the catalog / Maintain a changing library catalog — confirm teaching language and approve BD08USRd2M8
+- Maintain the catalog / Catalog maintenance checkpoint — review the draft questions and confirm their educational accuracy.
+
+### PL-DSA-101
+
+- Arrays, Strings & Sliding Windows / Class 01: Arrays, Two Pointers & Sliding Windows — review teaching language, topic coverage and playlist quality.
+- Arrays, Strings & Sliding Windows / Class 01: Arrays, Two Pointers & Sliding Windows — confirm teaching language and approve ktM2hS5N_d8
+- Arrays, Strings & Sliding Windows / Class 01: Arrays, Two Pointers & Sliding Windows — confirm teaching language and approve N_9zby5DR1Y
+- Arrays, Strings & Sliding Windows / Class 01: Arrays, Two Pointers & Sliding Windows — confirm teaching language and approve rjP83yyzwRY
+- Arrays, Strings & Sliding Windows / Conceptual Deep Dive: Visualizing Complexity Trade-offs — missing video.
+- Arrays, Strings & Sliding Windows / Arrays & Windows Checkpoint — review the draft questions and confirm their educational accuracy.
+- Stacks, Queues & Linked Structures / Class 02: Stacks, Queues & Monotonic Patterns — missing video.
+- Stacks, Queues & Linked Structures / Class 03: Linked Lists & In-Place Reversal — missing video.
+- Stacks, Queues & Linked Structures / Linear Structures Checkpoint — review the draft questions and confirm their educational accuracy.
+- Trees & Graphs / Class 04: Binary Trees, BSTs & Traversals — missing video.
+- Trees & Graphs / Class 05: Graph BFS, DFS & Topological Sort — missing video.
+- Trees & Graphs / Trees & Graphs Checkpoint — review the draft questions and confirm their educational accuracy.
+- Dynamic Programming & Interview Week / Class 06: Dynamic Programming Patterns — missing video.
+- Dynamic Programming & Interview Week / Class 07: Greedy, Backtracking & Interview Synthesis — missing video.
+- Dynamic Programming & Interview Week / DP & Interview Checkpoint — review the draft questions and confirm their educational accuracy.
+
+### PL-ENG-101
+
+- Module 01 (Days 1–7): Thinking in English, Pronunciation & Daily Fluency Habits / Day 01: Why Fluency Is a Habit, Not Perfection — review teaching language, topic coverage and playlist quality.
+- Module 01 (Days 1–7): Thinking in English, Pronunciation & Daily Fluency Habits / Day 01: Why Fluency Is a Habit, Not Perfection — confirm teaching language and approve K_5f8u2eeHE
+- Module 01 (Days 1–7): Thinking in English, Pronunciation & Daily Fluency Habits / Day 02: Sound Map: Vowels & Consonant Clarity — missing video.
+- Module 01 (Days 1–7): Thinking in English, Pronunciation & Daily Fluency Habits / Day 03: Word Stress, Sentence Stress & Rhythm — missing video.
+- Module 01 (Days 1–7): Thinking in English, Pronunciation & Daily Fluency Habits / Day 04: Thinking in English Without Translating — missing video.
+- Module 01 (Days 1–7): Thinking in English, Pronunciation & Daily Fluency Habits / Day 05: Daily Fluency Habits & Shadowing Loop — missing video.
+- Module 01 (Days 1–7): Thinking in English, Pronunciation & Daily Fluency Habits / Day 06: Chunking & Collocations for Natural Speech — missing video.
+- Module 01 (Days 1–7): Thinking in English, Pronunciation & Daily Fluency Habits / Day 07: Pronunciation Polish, Fluency Baseline & Week Review — missing video.
+- Module 01 (Days 1–7): Thinking in English, Pronunciation & Daily Fluency Habits / Module 01 Quiz: Thinking in English, Pronunciation & Daily Fluency Habits (90% Gate) — review the draft questions and confirm their educational accuracy.
+- Module 02 (Days 8–15): Spontaneous Everyday Conversations & Social Ease / Day 08: Greetings, Small Talk & Warm Openers — missing video.
+- Module 02 (Days 8–15): Spontaneous Everyday Conversations & Social Ease / Day 09: Asking & Answering Everyday Questions — missing video.
+- Module 02 (Days 8–15): Spontaneous Everyday Conversations & Social Ease / Day 10: Describing Your Day & Routines Naturally — missing video.
+- Module 02 (Days 8–15): Spontaneous Everyday Conversations & Social Ease / Day 11: Opinions, Preferences & Polite Disagreement — missing video.
+- Module 02 (Days 8–15): Spontaneous Everyday Conversations & Social Ease / Day 12: Making Plans, Invitations & Responding — missing video.
+- Module 02 (Days 8–15): Spontaneous Everyday Conversations & Social Ease / Day 13: Social Confidence, Turn-Taking & Repair — missing video.
+- Module 02 (Days 8–15): Spontaneous Everyday Conversations & Social Ease / Day 14: Story Snippets: Sharing Experiences in Conversation — missing video.
+- Module 02 (Days 8–15): Spontaneous Everyday Conversations & Social Ease / Day 15: Everyday Conversation Simulation & Milestone 01 Recording — missing video.
+- Module 02 (Days 8–15): Spontaneous Everyday Conversations & Social Ease / Module 02 Quiz: Spontaneous Everyday Conversations & Social Ease (90% Gate) — review the draft questions and confirm their educational accuracy.
+- Module 03 (Days 16–22): Engaging Storytelling & Narrative Fluency / Day 16: Story Structure: Hook, Context, Build-Up & Punchline — missing video.
+- Module 03 (Days 16–22): Engaging Storytelling & Narrative Fluency / Day 17: Past Tenses for Vivid Storytelling — missing video.
+- Module 03 (Days 16–22): Engaging Storytelling & Narrative Fluency / Day 18: Adding Detail, Emotion & Sensory Language — missing video.
+- Module 03 (Days 16–22): Engaging Storytelling & Narrative Fluency / Day 19: Pacing, Pauses & Dramatic Delivery — missing video.
+- Module 03 (Days 16–22): Engaging Storytelling & Narrative Fluency / Day 20: Funny, Inspiring & Personal Stories — missing video.
+- Module 03 (Days 16–22): Engaging Storytelling & Narrative Fluency / Day 21: Active Listening & Follow-Up Story Questions — missing video.
+- Module 03 (Days 16–22): Engaging Storytelling & Narrative Fluency / Day 22: Storytelling Showcase & Peer Feedback — missing video.
+- Module 03 (Days 16–22): Engaging Storytelling & Narrative Fluency / Module 03 Quiz: Engaging Storytelling & Narrative Fluency (90% Gate) — review the draft questions and confirm their educational accuracy.
+- Module 04 (Days 23–30): Opinions, Debates, Persuasion & Global Accents / Day 23: Signposting Opinions Clearly — missing video.
+- Module 04 (Days 23–30): Opinions, Debates, Persuasion & Global Accents / Day 24: Compare, Contrast & Evaluate Ideas — missing video.
+- Module 04 (Days 23–30): Opinions, Debates, Persuasion & Global Accents / Day 25: Persuasion, Evidence & Counterarguments — missing video.
+- Module 04 (Days 23–30): Opinions, Debates, Persuasion & Global Accents / Day 26: Debate Practice & Handling Pushback — missing video.
+- Module 04 (Days 23–30): Opinions, Debates, Persuasion & Global Accents / Day 27: Global Accents: American, British & Indian English — missing video.
+- Module 04 (Days 23–30): Opinions, Debates, Persuasion & Global Accents / Day 28: Understanding Fast Speech & Connected Speech — missing video.
+- Module 04 (Days 23–30): Opinions, Debates, Persuasion & Global Accents / Day 29: Listening for Gist, Detail & Inference — missing video.
+- Module 04 (Days 23–30): Opinions, Debates, Persuasion & Global Accents / Day 30: Opinion Debate Showcase & Milestone 02 Recording — missing video.
+- Module 04 (Days 23–30): Opinions, Debates, Persuasion & Global Accents / Module 04 Quiz: Opinions, Debates, Persuasion & Global Accents (90% Gate) — review the draft questions and confirm their educational accuracy.
+- Module 05 (Days 31–37): Phone Calls, Video Meetings & High-Stakes Clarity / Day 31: Phone Calls: Openers, Spelling & Numbers — missing video.
+- Module 05 (Days 31–37): Phone Calls, Video Meetings & High-Stakes Clarity / Day 32: Clarity on Bad Connections & Rephrasing — missing video.
+- Module 05 (Days 31–37): Phone Calls, Video Meetings & High-Stakes Clarity / Day 33: Video Meetings: Agenda, Updates & Interruptions — missing video.
+- Module 05 (Days 31–37): Phone Calls, Video Meetings & High-Stakes Clarity / Day 34: Presenting Numbers, Data & Updates Concisely — missing video.
+- Module 05 (Days 31–37): Phone Calls, Video Meetings & High-Stakes Clarity / Day 35: High-Stakes Clarity: Requests, Deadlines & Follow-Ups — missing video.
+- Module 05 (Days 31–37): Phone Calls, Video Meetings & High-Stakes Clarity / Day 36: Handling Problems, Complaints & Solutions — missing video.
+- Module 05 (Days 31–37): Phone Calls, Video Meetings & High-Stakes Clarity / Day 37: Mock Phone Call & Meeting Simulation — missing video.
+- Module 05 (Days 31–37): Phone Calls, Video Meetings & High-Stakes Clarity / Module 05 Quiz: Phone Calls, Video Meetings & High-Stakes Clarity (90% Gate) — review the draft questions and confirm their educational accuracy.
+- Module 06 (Days 38–45): Idiomatic Fluency, Cultural Nuance & Persuasive Writing / Day 38: Everyday Idioms & Natural Expressions — missing video.
+- Module 06 (Days 38–45): Idiomatic Fluency, Cultural Nuance & Persuasive Writing / Day 39: Phrasal Verbs for Daily & Professional Life — missing video.
+- Module 06 (Days 38–45): Idiomatic Fluency, Cultural Nuance & Persuasive Writing / Day 40: Cultural Nuance, Politeness & Register — missing video.
+- Module 06 (Days 38–45): Idiomatic Fluency, Cultural Nuance & Persuasive Writing / Day 41: Persuasive Email & Message Writing — missing video.
+- Module 06 (Days 38–45): Idiomatic Fluency, Cultural Nuance & Persuasive Writing / Day 42: Storytelling in Writing & Personal Brand Posts — missing video.
+- Module 06 (Days 38–45): Idiomatic Fluency, Cultural Nuance & Persuasive Writing / Day 43: Editing for Clarity, Conciseness & Flow — missing video.
+- Module 06 (Days 38–45): Idiomatic Fluency, Cultural Nuance & Persuasive Writing / Day 44: Humor, Metaphors & Wordplay — missing video.
+- Module 06 (Days 38–45): Idiomatic Fluency, Cultural Nuance & Persuasive Writing / Day 45: Idiomatic Fluency & Writing Showcase — missing video.
+- Module 06 (Days 38–45): Idiomatic Fluency, Cultural Nuance & Persuasive Writing / Module 06 Quiz: Idiomatic Fluency, Cultural Nuance & Persuasive Writing (90% Gate) — review the draft questions and confirm their educational accuracy.
+- Module 07 (Days 46–52): Presentations, Interviews & Spontaneous Q&A / Day 46: Presentation Openers & Executive Presence — missing video.
+- Module 07 (Days 46–52): Presentations, Interviews & Spontaneous Q&A / Day 47: Structuring Talks with Signposts & Transitions — missing video.
+- Module 07 (Days 46–52): Presentations, Interviews & Spontaneous Q&A / Day 48: Slide Speak & Data Storytelling — missing video.
+- Module 07 (Days 46–52): Presentations, Interviews & Spontaneous Q&A / Day 49: Interview Introductions & STAR Stories — missing video.
+- Module 07 (Days 46–52): Presentations, Interviews & Spontaneous Q&A / Day 50: Behavioral & Situational Interview Answers — missing video.
+- Module 07 (Days 46–52): Presentations, Interviews & Spontaneous Q&A / Day 51: Spontaneous Q&A & Thinking on Your Feet — missing video.
+- Module 07 (Days 46–52): Presentations, Interviews & Spontaneous Q&A / Day 52: Presentation + Interview Simulation — missing video.
+- Module 07 (Days 46–52): Presentations, Interviews & Spontaneous Q&A / Module 07 Quiz: Presentations, Interviews & Spontaneous Q&A (90% Gate) — review the draft questions and confirm their educational accuracy.
+- Module 08 (Days 53–60): All-Round Natural Fluency Mastery & Graduation Capstone / Day 53: Advanced Vocabulary & Precision — missing video.
+- Module 08 (Days 53–60): All-Round Natural Fluency Mastery & Graduation Capstone / Day 54: Speed, Flow & Reducing Fillers — missing video.
+- Module 08 (Days 53–60): All-Round Natural Fluency Mastery & Graduation Capstone / Day 55: Natural Pronunciation in Long Speech — missing video.
+- Module 08 (Days 53–60): All-Round Natural Fluency Mastery & Graduation Capstone / Day 56: Social & Professional Roleplay Marathon — missing video.
+- Module 08 (Days 53–60): All-Round Natural Fluency Mastery & Graduation Capstone / Day 57: Thinking in English Under Pressure — missing video.
+- Module 08 (Days 53–60): All-Round Natural Fluency Mastery & Graduation Capstone / Day 58: Global Communication & Accent Flexibility — missing video.
+- Module 08 (Days 53–60): All-Round Natural Fluency Mastery & Graduation Capstone / Day 59: Final Fluency Audit & Showcase Rehearsal — missing video.
+- Module 08 (Days 53–60): All-Round Natural Fluency Mastery & Graduation Capstone / Day 60: Graduation: 10-Minute All-Round Fluency Showcase — missing video.
+- Module 08 (Days 53–60): All-Round Natural Fluency Mastery & Graduation Capstone / Module 08 Final Mastery Quiz (90% Gate) — review the draft questions and confirm their educational accuracy.
+
+### PL-FDE-201
+
+- Getting Ready to Build / Class 01: Engineering Mindset & The New Era of Software Development — missing video.
+- Getting Ready to Build / Class 02: FDE, GTM Engineering Mindset & AI-Native Development Environment — missing video.
+- Getting Ready to Build / Class 03: AI Coding Agent Fundamentals, Developer Tools, Git/GitHub & First Deployment — missing video.
+- Getting Ready to Build / Getting Ready to Build checkpoint — review the draft questions and confirm their educational accuracy.
+- Software Engineering Fundamentals / Class 04: Core Software Fundamentals & Software Interface Structure — missing video.
+- Software Engineering Fundamentals / Class 05: Interface Design, Responsive Layouts, Flexbox/Grid & Tailwind CSS — missing video.
+- Software Engineering Fundamentals / Class 06: Git/GitHub Workflow, AI Learning Companion & Practical Project Prep — missing video.
+- Software Engineering Fundamentals / Software Engineering Fundamentals checkpoint — review the draft questions and confirm their educational accuracy.
+- Programming Logic & Problem Solving / Class 07: JavaScript Fundamentals, Data Types, Variables, Operators, Conditionals & Loops — missing video.
+- Programming Logic & Problem Solving / Class 08: Arrays, Objects, Functions, String Manipulation, Scope & Closures — missing video.
+- Programming Logic & Problem Solving / Class 09: Modern JS, Asynchronous Programming, DOM Manipulation, API Integration & AI-Assisted Apps — review teaching language, topic coverage and playlist quality.
+- Programming Logic & Problem Solving / Class 09: Modern JS, Asynchronous Programming, DOM Manipulation, API Integration & AI-Assisted Apps — confirm teaching language and approve x5trGVMKTdY
+- Programming Logic & Problem Solving / Milestone 2 90% Quiz Gate — review the draft questions and confirm their educational accuracy.
+- Interactive Software Engineering / Class 10: TypeScript Fundamentals, Type Safety, Error Resolution & TypeScript with AI — missing video.
+- Interactive Software Engineering / Class 11: Component-Based Development with React, Event Handling & Interactive Forms — missing video.
+- Interactive Software Engineering / Class 12: REST API Integration, Data Flow, AI-Assisted Components, Project & Deployment — missing video.
+- Interactive Software Engineering / Interactive Software Engineering checkpoint — review the draft questions and confirm their educational accuracy.
+- AI-Native Engineering: Build Almost Anything / Class 13: Agentic Development Environment & Context Management — missing video.
+- AI-Native Engineering: Build Almost Anything / Class 14: Specification-Driven Development, Requirements & Task-Sized Prompting — missing video.
+- AI-Native Engineering: Build Almost Anything / Class 15: AI Plan Evaluation, Feature Development, Code Review, Recovery & Handover — missing video.
+- AI-Native Engineering: Build Almost Anything / Foundation 90% Quiz Gate — review the draft questions and confirm their educational accuracy.
+- Full-Cycle Feature Development / Class 16: Next.js Architecture, Routing, Rendering & Data Fetching — missing video.
+- Full-Cycle Feature Development / Class 17: UI Integration, shadcn/ui, Authentication & BetterAuth OAuth — missing video.
+- Full-Cycle Feature Development / Class 18: Specification-to-Deployment Workflow & Full-Cycle Development Project — missing video.
+- Full-Cycle Feature Development / Full-Cycle Feature Development checkpoint — review the draft questions and confirm their educational accuracy.
+- Backend Engineering with Python & FastAPI / Class 19: Python Programming, Data Structures, Control Flow & Functions — review teaching language, topic coverage and playlist quality.
+- Backend Engineering with Python & FastAPI / Class 19: Python Programming, Data Structures, Control Flow & Functions — confirm teaching language and approve Rl0ludWTLxs
+- Backend Engineering with Python & FastAPI / Class 20: Functions, Modules, Exception Handling, Data Processing & Virtual Environments — missing video.
+- Backend Engineering with Python & FastAPI / Class 21: FastAPI, REST API Design, Pydantic Validation & CRUD Testing — missing video.
+- Backend Engineering with Python & FastAPI / Backend Engineering with Python & FastAPI checkpoint — review the draft questions and confirm their educational accuracy.
+- Database Engineering & Security / Class 22: SQL, Relational Database Design, Normalization & Advanced Queries — review teaching language, topic coverage and playlist quality.
+- Database Engineering & Security / Class 22: SQL, Relational Database Design, Normalization & Advanced Queries — confirm teaching language and approve oqRU2So6Z2Y
+- Database Engineering & Security / Class 23: PostgreSQL, Supabase, API Security, JWT, Auth/RBAC & Transactions — missing video.
+- Database Engineering & Security / Class 24: CI/CD Pipeline Fundamentals & Backend Deployment — review teaching language, topic coverage and playlist quality.
+- Database Engineering & Security / Class 24: CI/CD Pipeline Fundamentals & Backend Deployment — confirm teaching language and approve WbRDkJ4lPdY
+- Database Engineering & Security / Backend 90% Quiz Gate — review the draft questions and confirm their educational accuracy.
+- Applied AI Engineering & Integrations / Class 25: LLMs, AI APIs, Model Selection, Context Engineering & Structured Outputs — missing video.
+- Applied AI Engineering & Integrations / Class 26: AI Feature Engineering, RAG/Embeddings, Semantic Search & Function Calling — missing video.
+- Applied AI Engineering & Integrations / Class 27: AI Evaluation, Guardrails, Third-Party APIs, Webhooks & n8n Automation — missing video.
+- Applied AI Engineering & Integrations / Applied AI Engineering & Integrations checkpoint — review the draft questions and confirm their educational accuracy.
+- Business Discovery & Solution Architecture / Class 28: Business & Customer Understanding, Business Models & Process Mapping — missing video.
+- Business Discovery & Solution Architecture / Class 29: Discovery Calls, Requirements Engineering, Scoping & Solution Architecture — missing video.
+- Business Discovery & Solution Architecture / Class 30: MVP Planning, SDLC, Proposals, Prototyping, Demos & Client Communication — missing video.
+- Business Discovery & Solution Architecture / Business Discovery & Solution Architecture checkpoint — review the draft questions and confirm their educational accuracy.
+- End-to-End Engineering & Solution Delivery / Class 31: Real-World Project Brief, Technical Architecture & AI Agent Setup — missing video.
+- End-to-End Engineering & Solution Delivery / Class 32: End-to-End Product Development, AI Features, Integrations & Change Requests — missing video.
+- End-to-End Engineering & Solution Delivery / Class 33: Testing, Code Review, QA, Production Readiness, Monitoring & Client Handover — missing video.
+- End-to-End Engineering & Solution Delivery / Core 90% Quiz Gate — review the draft questions and confirm their educational accuracy.
+
+### PL-FIN-101
+
+- Foundations / Class 01: Financial Modelling & Excel for Finance — missing video.
+- Foundations / Class 02: DSE Financial Statement Mapping & Accounting Foundations — missing video.
+- Foundations / Class 03: Building an Integrated 3-Statement Model — missing video.
+- Foundations / Class 04: Scenario Analysis, Sensitivity & Model Integrity Audits — missing video.
+- Foundations / Module 1 Quiz: Foundations — review the draft questions and confirm their educational accuracy.
+- Valuation / Class 05: DCF Foundations & Free Cash Flow Forecasting — missing video.
+- Valuation / Class 06: Bangladesh (BD) WACC & Cost of Capital Modelling — missing video.
+- Valuation / Class 07: DSE Comparable Companies & Market Multiples — missing video.
+- Valuation / Class 08: Football Field Valuation & Investment Memo Deck — missing video.
+- Valuation / Module 2 Quiz: Valuation — review the draft questions and confirm their educational accuracy.
+- FP&A / Class 09: FP&A Planning, Budgeting & Variance Analysis — missing video.
+- FP&A / Class 10: Capex Feasibility & Project Financial Evaluation — missing video.
+- FP&A / Class 11: Annual Budget Consolidation & Management Reporting — missing video.
+- FP&A / Class 12: FP&A Annual Cycle & Capstone — missing video.
+- FP&A / Module 3 Quiz: FP&A — review the draft questions and confirm their educational accuracy.
+
+### PL-FSAI-201
+
+- TypeScript Architecture & Node APIs / Class 01: TypeScript Architecture & Async Patterns — missing video.
+- TypeScript Architecture & Node APIs / Conceptual Deep Dive: Designing Typed Service Boundaries — missing video.
+- TypeScript Architecture & Node APIs / TypeScript Backend Checkpoint — review the draft questions and confirm their educational accuracy.
+- Express APIs, Validation & Error Contracts / Class 02: Express APIs, Validation & Error Contracts — missing video.
+- Express APIs, Validation & Error Contracts / API Design Checkpoint — review the draft questions and confirm their educational accuracy.
+- PostgreSQL & Drizzle Data Layer / Class 03: Relational Modeling & Drizzle Migrations — missing video.
+- PostgreSQL & Drizzle Data Layer / Class 04: Transactions, Indexes & Query Tuning — missing video.
+- PostgreSQL & Drizzle Data Layer / Data Layer Checkpoint — review the draft questions and confirm their educational accuracy.
+- Auth, Sessions & Multi-Tenancy / Class 05: Sessions, OAuth & Tenant Isolation — missing video.
+- Auth, Sessions & Multi-Tenancy / Auth & Tenancy Checkpoint — review the draft questions and confirm their educational accuracy.
+- Next.js, Streaming UI & AI Integration / Class 06: Next.js App Router & Streaming UI — missing video.
+- Next.js, Streaming UI & AI Integration / Conceptual Deep Dive: Designing RAG Pipelines & Tool Calling — missing video.
+- Next.js, Streaming UI & AI Integration / Class 07: AI SDK Integration with BYOK Failover — missing video.
+- Next.js, Streaming UI & AI Integration / AI RAG Checkpoint — review the draft questions and confirm their educational accuracy.
+- Deployment, CI/CD & Capstone / Class 08: Docker, NGINX, CI/CD & Observability — missing video.
+- Deployment, CI/CD & Capstone / Deployment, CI/CD & Capstone checkpoint — review the draft questions and confirm their educational accuracy.
+- System Design & Testing Elective / Bonus Class: System Design for AI Products — missing video.
+- System Design & Testing Elective / Bonus Class: Testing Strategy & Quality Gates — missing video.
+- System Design & Testing Elective / System Design & Testing Elective checkpoint — review the draft questions and confirm their educational accuracy.
+
+### PL-N8N-201
+
+- Deployment, Security, Evals & Career Finale — place a quiz after the final teaching session.
+- AI Foundations & Automation Mindset / Class 01: LLMs, Capabilities & Failure Modes — missing video.
+- AI Foundations & Automation Mindset / Class 02: Prompt Engineering & Structured Outputs — review teaching language, topic coverage and playlist quality.
+- AI Foundations & Automation Mindset / Class 02: Prompt Engineering & Structured Outputs — confirm teaching language and approve FQNUkIxzrpo
+- AI Foundations & Automation Mindset / Class 02: Prompt Engineering & Structured Outputs — confirm teaching language and approve n0VpK1RfYGA
+- AI Foundations & Automation Mindset / Class 02: Prompt Engineering & Structured Outputs — confirm teaching language and approve 5i2Hn8OG94o
+- AI Foundations & Automation Mindset / Class 03: Workflows vs. AI Agents — missing video.
+- AI Foundations & Automation Mindset / Class 04: n8n Core Mechanics & Debugging — missing video.
+- AI Foundations & Automation Mindset / Module 01 Quiz: AI Foundations & Automation Mindset — review the draft questions and confirm their educational accuracy.
+- Data Contracts, APIs & Reliable Orchestration / Class 05: JSON, Data Transformation & Routing — missing video.
+- Data Contracts, APIs & Reliable Orchestration / Class 06: HTTP, REST APIs & Webhooks — missing video.
+- Data Contracts, APIs & Reliable Orchestration / Class 07: Batching, Scheduling & State Control — missing video.
+- Data Contracts, APIs & Reliable Orchestration / Class 08: Error Handling, Retries & Human Gates — missing video.
+- Data Contracts, APIs & Reliable Orchestration / Module 02 Quiz: Data Contracts, APIs & Reliable Orchestration — review the draft questions and confirm their educational accuracy.
+- Single-Agent Engineering & Tool Use / Class 09: Agent Architecture & Execution Loops — missing video.
+- Single-Agent Engineering & Tool Use / Class 10: Tool Calling, Schemas & Validation — missing video.
+- Single-Agent Engineering & Tool Use / Class 11: Memory & Context Window Management — missing video.
+- Single-Agent Engineering & Tool Use / Class 12: Production Integrations & Agent Testing — missing video.
+- Single-Agent Engineering & Tool Use / Module 03 Quiz: Single-Agent Engineering & Tool Use — review the draft questions and confirm their educational accuracy.
+- RAG, MCP & Multi-Agent Systems / Class 13: Document Ingestion, Chunking & Vector Search — missing video.
+- RAG, MCP & Multi-Agent Systems / Class 14: Ground-Truth RAG Pipelines & Retrieval Eval — missing video.
+- RAG, MCP & Multi-Agent Systems / Class 15: Model Context Protocol (MCP) — missing video.
+- RAG, MCP & Multi-Agent Systems / Class 16: Multi-Agent Systems & Orchestration — missing video.
+- RAG, MCP & Multi-Agent Systems / Module 04 Quiz: RAG, MCP & Multi-Agent Systems — review the draft questions and confirm their educational accuracy.
+- Business Automation & AI Applications / Class 17: Support, Triage & Sales Workflows — missing video.
+- Business Automation & AI Applications / Class 18: Web Research, Extraction & Enrichment — missing video.
+- Business Automation & AI Applications / Class 19: Voice & Real-Time Communication Agents — missing video.
+- Business Automation & AI Applications / Class 20: End-to-End Business Automation & ROI — missing video.
+- Business Automation & AI Applications / Module 05 Quiz: Business Automation & AI Applications — review the draft questions and confirm their educational accuracy.
+- Deployment, Security, Evals & Career Finale / Class 21: Self-Hosting, Docker & Production Config — missing video.
+- Deployment, Security, Evals & Career Finale / Class 22: Security, Guardrails & Prompt Defense — missing video.
+- Deployment, Security, Evals & Career Finale / Class 23: Observability, Evals & Cost Optimization — missing video.
+- Deployment, Security, Evals & Career Finale / Module 06 Quiz: Deployment, Security, Evals & Career Finale — review the draft questions and confirm their educational accuracy.
+- Deployment, Security, Evals & Career Finale / Class 24: Capstone Demo, Portfolio & Career/Research Prep — missing video.
+
+### PL-TUR-101
+
+- M01 (দিন ১–৭): তুর্কি বর্ণমালা, ধ্বনি ও স্বরসঙ্গতি / Day 01: তুর্কি বর্ণমালা পরিচিতি: ২৯ অক্ষর ও ধ্বনি — missing video.
+- M01 (দিন ১–৭): তুর্কি বর্ণমালা, ধ্বনি ও স্বরসঙ্গতি / Day 02: বিশেষ অক্ষর ç, ğ, ı, İ, ö, ş, ü-এর উচ্চারণ — missing video.
+- M01 (দিন ১–৭): তুর্কি বর্ণমালা, ধ্বনি ও স্বরসঙ্গতি / Day 03: ২-মুখী স্বরসঙ্গতি: a/e ও মৌলিক নিয়ম — missing video.
+- M01 (দিন ১–৭): তুর্কি বর্ণমালা, ধ্বনি ও স্বরসঙ্গতি / Day 04: ৪-মুখী স্বরসঙ্গতি ও প্রত্যয় সংযোজন — missing video.
+- M01 (দিন ১–৭): তুর্কি বর্ণমালা, ধ্বনি ও স্বরসঙ্গতি / Day 05: অভিবাদন, পরিচয় ও ভদ্র বাক্য — missing video.
+- M01 (দিন ১–৭): তুর্কি বর্ণমালা, ধ্বনি ও স্বরসঙ্গতি / Day 06: ০–১০০ সংখ্যা, গণনা ও দাম — missing video.
+- M01 (দিন ১–৭): তুর্কি বর্ণমালা, ধ্বনি ও স্বরসঙ্গতি / Day 07: প্রথম সপ্তাহের উচ্চারণ ক্লিনিক ও টিকে থাকার সংলাপ — missing video.
+- M01 (দিন ১–৭): তুর্কি বর্ণমালা, ধ্বনি ও স্বরসঙ্গতি / Quiz 01: তুর্কি বর্ণমালা, ধ্বনি ও স্বরসঙ্গতি (৯০% গেট) — review the draft questions and confirm their educational accuracy.
+- M02 (দিন ৮–১৫): নামবাচক বাক্য, কারক ও টিকে থাকার কথাবার্তা / Day 08: নামবাচক বাক্য -im/-sin/-dir — missing video.
+- M02 (দিন ৮–১৫): নামবাচক বাক্য, কারক ও টিকে থাকার কথাবার্তা / Day 09: Var/Yok: অধিকার ও অস্তিত্ব — missing video.
+- M02 (দিন ৮–১৫): নামবাচক বাক্য, কারক ও টিকে থাকার কথাবার্তা / Day 10: অধিকরণ কারক -de/-da ও কোথায় জিজ্ঞাসা — missing video.
+- M02 (দিন ৮–১৫): নামবাচক বাক্য, কারক ও টিকে থাকার কথাবার্তা / Day 11: অপাদান কারক -den/-dan: থেকে/চেয়ে — missing video.
+- M02 (দিন ৮–১৫): নামবাচক বাক্য, কারক ও টিকে থাকার কথাবার্তা / Day 12: সম্প্রদান কারক -e/-a: দিকে/জন্য — missing video.
+- M02 (দিন ৮–১৫): নামবাচক বাক্য, কারক ও টিকে থাকার কথাবার্তা / Day 13: কর্ম কারক -i/-ı নির্দিষ্ট বস্তু — missing video.
+- M02 (দিন ৮–১৫): নামবাচক বাক্য, কারক ও টিকে থাকার কথাবার্তা / Day 14: ক্যাফে অর্ডার: kahve, çay, hesap — missing video.
+- M02 (দিন ৮–১৫): নামবাচক বাক্য, কারক ও টিকে থাকার কথাবার্তা / Day 15: বাজার ও দাম-দর নিয়ে টিকে থাকার রোলপ্লে — missing video.
+- M02 (দিন ৮–১৫): নামবাচক বাক্য, কারক ও টিকে থাকার কথাবার্তা / Quiz 02: নামবাচক বাক্য, কারক ও টিকে থাকার কথাবার্তা (৯০% গেট) — review the draft questions and confirm their educational accuracy.
+- M03 (দিন ১৬–২২): বর্তমান অসমাপ্ত কাল -iyor ও দৈনন্দিন রুটিন / Day 16: -iyor বর্তমান অসমাপ্ত কাল গঠন ও স্বরসঙ্গতি — missing video.
+- M03 (দিন ১৬–২২): বর্তমান অসমাপ্ত কাল -iyor ও দৈনন্দিন রুটিন / Day 17: -iyor-এর সাথে ব্যক্তিগত প্রত্যয় — missing video.
+- M03 (দিন ১৬–২২): বর্তমান অসমাপ্ত কাল -iyor ও দৈনন্দিন রুটিন / Day 18: নেতিবাচক রূপ -mıyor/-miyor — missing video.
+- M03 (দিন ১৬–২২): বর্তমান অসমাপ্ত কাল -iyor ও দৈনন্দিন রুটিন / Day 19: প্রশ্নবোধক mi ও বাক্যের শব্দক্রম — missing video.
+- M03 (দিন ১৬–২২): বর্তমান অসমাপ্ত কাল -iyor ও দৈনন্দিন রুটিন / Day 20: দৈনন্দিন কাজের ক্রিয়া ও সময়ের শব্দ — missing video.
+- M03 (দিন ১৬–২২): বর্তমান অসমাপ্ত কাল -iyor ও দৈনন্দিন রুটিন / Day 21: কাজ ও ক্লাসের রুটিন নিয়ে কথোপকথন — missing video.
+- M03 (দিন ১৬–২২): বর্তমান অসমাপ্ত কাল -iyor ও দৈনন্দিন রুটিন / Day 22: তৃতীয় সপ্তাহের -iyor সাবলীলতা রোলপ্লে — missing video.
+- M03 (দিন ১৬–২২): বর্তমান অসমাপ্ত কাল -iyor ও দৈনন্দিন রুটিন / Quiz 03: বর্তমান অসমাপ্ত কাল -iyor ও দৈনন্দিন রুটিন (৯০% গেট) — review the draft questions and confirm their educational accuracy.
+- M04 (দিন ২৩–৩০): অধিকারসূচক প্রত্যয়, পরিবার, বাসা ও দিকনির্দেশনা / Day 23: অধিকারসূচক প্রত্যয় benim/senin/onun — missing video.
+- M04 (দিন ২৩–৩০): অধিকারসূচক প্রত্যয়, পরিবার, বাসা ও দিকনির্দেশনা / Day 24: সম্বন্ধ পদ ও belirtili tamlama — missing video.
+- M04 (দিন ২৩–৩০): অধিকারসূচক প্রত্যয়, পরিবার, বাসা ও দিকনির্দেশনা / Day 25: পরিবারের শব্দ ও সম্পর্ক — missing video.
+- M04 (দিন ২৩–৩০): অধিকারসূচক প্রত্যয়, পরিবার, বাসা ও দিকনির্দেশনা / Day 26: বাসা, ঘর ও আসবাবের বর্ণনা — missing video.
+- M04 (দিন ২৩–৩০): অধিকারসূচক প্রত্যয়, পরিবার, বাসা ও দিকনির্দেশনা / Day 27: কোথাও আছে বোঝানোর গঠন — missing video.
+- M04 (দিন ২৩–৩০): অধিকারসূচক প্রত্যয়, পরিবার, বাসা ও দিকনির্দেশনা / Day 28: দিকনির্দেশ: sağ, sol, düz, yakın, uzak — missing video.
+- M04 (দিন ২৩–৩০): অধিকারসূচক প্রত্যয়, পরিবার, বাসা ও দিকনির্দেশনা / Day 29: দিক জিজ্ঞাসা ও দিকনির্দেশ দেওয়া — missing video.
+- M04 (দিন ২৩–৩০): অধিকারসূচক প্রত্যয়, পরিবার, বাসা ও দিকনির্দেশনা / Day 30: পরিবার ও বাসা নিয়ে স্পিকিং শোকেস — missing video.
+- M04 (দিন ২৩–৩০): অধিকারসূচক প্রত্যয়, পরিবার, বাসা ও দিকনির্দেশনা / Quiz 04: অধিকারসূচক প্রত্যয়, পরিবার, বাসা ও দিকনির্দেশনা (৯০% গেট) — review the draft questions and confirm their educational accuracy.
+- M05 (দিন ৩১–৩৭): নির্দিষ্ট অতীত কাল -di ও ঘটনা বর্ণনা / Day 31: নির্দিষ্ট অতীত কাল -di গঠন — missing video.
+- M05 (দিন ৩১–৩৭): নির্দিষ্ট অতীত কাল -di ও ঘটনা বর্ণনা / Day 32: অতীতকালের ব্যক্তিগত প্রত্যয় ও স্বরসঙ্গতি — missing video.
+- M05 (দিন ৩১–৩৭): নির্দিষ্ট অতীত কাল -di ও ঘটনা বর্ণনা / Day 33: অতীত নেতিবাচক -medi ও প্রশ্ন — missing video.
+- M05 (দিন ৩১–৩৭): নির্দিষ্ট অতীত কাল -di ও ঘটনা বর্ণনা / Day 34: সময়ের শব্দ: dün, geçen hafta, önce — missing video.
+- M05 (দিন ৩১–৩৭): নির্দিষ্ট অতীত কাল -di ও ঘটনা বর্ণনা / Day 35: গত দিন ও ঘটনা বর্ণনা — missing video.
+- M05 (দিন ৩১–৩৭): নির্দিষ্ট অতীত কাল -di ও ঘটনা বর্ণনা / Day 36: গল্পের সংযোগ: sonra, önce, bu yüzden — missing video.
+- M05 (দিন ৩১–৩৭): নির্দিষ্ট অতীত কাল -di ও ঘটনা বর্ণনা / Day 37: পঞ্চম সপ্তাহের অতীতকাল গল্প বলা — missing video.
+- M05 (দিন ৩১–৩৭): নির্দিষ্ট অতীত কাল -di ও ঘটনা বর্ণনা / Quiz 05: নির্দিষ্ট অতীত কাল -di ও ঘটনা বর্ণনা (৯০% গেট) — review the draft questions and confirm their educational accuracy.
+- M06 (দিন ৩৮–৪৫): অপ্রত্যক্ষ অতীত -miş, বাগধারা ও সাংস্কৃতিক প্রকাশ / Day 38: অপ্রত্যক্ষ অতীত -miş গঠন ও ব্যবহার — missing video.
+- M06 (দিন ৩৮–৪৫): অপ্রত্যক্ষ অতীত -miş, বাগধারা ও সাংস্কৃতিক প্রকাশ / Day 39: শোনা বা অনুমান করা গল্প বলা — missing video.
+- M06 (দিন ৩৮–৪৫): অপ্রত্যক্ষ অতীত -miş, বাগধারা ও সাংস্কৃতিক প্রকাশ / Day 40: অতীত -di বনাম -miş পার্থক্য — missing video.
+- M06 (দিন ৩৮–৪৫): অপ্রত্যক্ষ অতীত -miş, বাগধারা ও সাংস্কৃতিক প্রকাশ / Day 41: দৈনন্দিন তুর্কি বাগধারা ও সাংস্কৃতিক বাক্য — missing video.
+- M06 (দিন ৩৮–৪৫): অপ্রত্যক্ষ অতীত -miş, বাগধারা ও সাংস্কৃতিক প্রকাশ / Day 42: চা সংস্কৃতি, আতিথেয়তা ও ভদ্র phrase — missing video.
+- M06 (দিন ৩৮–৪৫): অপ্রত্যক্ষ অতীত -miş, বাগধারা ও সাংস্কৃতিক প্রকাশ / Day 43: Professor Tou-এর সাথে অতীত গল্পের স্পারিং — missing video.
+- M06 (দিন ৩৮–৪৫): অপ্রত্যক্ষ অতীত -miş, বাগধারা ও সাংস্কৃতিক প্রকাশ / Day 44: একই স্মৃতি দুই অতীত কালে বলা — missing video.
+- M06 (দিন ৩৮–৪৫): অপ্রত্যক্ষ অতীত -miş, বাগধারা ও সাংস্কৃতিক প্রকাশ / Day 45: অতীত ও অপ্রত্যক্ষ কালের স্পিচ শোকেস — missing video.
+- M06 (দিন ৩৮–৪৫): অপ্রত্যক্ষ অতীত -miş, বাগধারা ও সাংস্কৃতিক প্রকাশ / Quiz 06: অপ্রত্যক্ষ অতীত -miş, বাগধারা ও সাংস্কৃতিক প্রকাশ (৯০% গেট) — review the draft questions and confirm their educational accuracy.
+- M07 (দিন ৪৬–৫২): ভবিষ্যৎ -ecek ও ভ্রমণ পরিকল্পনা / Day 46: ভবিষ্যৎ কাল -ecek/-acak গঠন — missing video.
+- M07 (দিন ৪৬–৫২): ভবিষ্যৎ -ecek ও ভ্রমণ পরিকল্পনা / Day 47: ভবিষ্যৎ ব্যক্তিগত প্রত্যয় ও সময়সূচক — missing video.
+- M07 (দিন ৪৬–৫২): ভবিষ্যৎ -ecek ও ভ্রমণ পরিকল্পনা / Day 48: পরিকল্পনা ও আমন্ত্রণ করা — missing video.
+- M07 (দিন ৪৬–৫২): ভবিষ্যৎ -ecek ও ভ্রমণ পরিকল্পনা / Day 49: টিকিট ও রিজার্ভেশনের বাক্য — missing video.
+- M07 (দিন ৪৬–৫২): ভবিষ্যৎ -ecek ও ভ্রমণ পরিকল্পনা / Day 50: আনুষ্ঠানিক অনুরোধ: rica ederim, lütfen — missing video.
+- M07 (দিন ৪৬–৫২): ভবিষ্যৎ -ecek ও ভ্রমণ পরিকল্পনা / Day 51: হোটেল ও বিমানবন্দরের সংলাপ — missing video.
+- M07 (দিন ৪৬–৫২): ভবিষ্যৎ -ecek ও ভ্রমণ পরিকল্পনা / Day 52: ভবিষ্যৎ পরিকল্পনার রোলপ্লে ও ভ্রমণসূচি — missing video.
+- M07 (দিন ৪৬–৫২): ভবিষ্যৎ -ecek ও ভ্রমণ পরিকল্পনা / Quiz 07: ভবিষ্যৎ -ecek ও ভ্রমণ পরিকল্পনা (৯০% গেট) — review the draft questions and confirm their educational accuracy.
+- M08 (দিন ৫৩–৬০): সাধারণ বর্তমান -ir, ভদ্র অনুরোধ ও পরামর্শ / Day 53: সাধারণ বর্তমান -ir/-ar/-r গঠন — missing video.
+- M08 (দিন ৫৩–৬০): সাধারণ বর্তমান -ir, ভদ্র অনুরোধ ও পরামর্শ / Day 54: অভ্যাস, সাধারণ সত্য ও প্রবাদ — missing video.
+- M08 (দিন ৫৩–৬০): সাধারণ বর্তমান -ir, ভদ্র অনুরোধ ও পরামর্শ / Day 55: ভদ্র অনুরোধ -ebilir misiniz? — missing video.
+- M08 (দিন ৫৩–৬০): সাধারণ বর্তমান -ir, ভদ্র অনুরোধ ও পরামর্শ / Day 56: সামর্থ্য/সম্ভাবনা -ebilir/-abilir — missing video.
+- M08 (দিন ৫৩–৬০): সাধারণ বর্তমান -ir, ভদ্র অনুরোধ ও পরামর্শ / Day 57: পরামর্শ ও কর্তব্য -meli/-malı — missing video.
+- M08 (দিন ৫৩–৬০): সাধারণ বর্তমান -ir, ভদ্র অনুরোধ ও পরামর্শ / Day 58: প্রস্তাব -sek/-sak ও চলো — missing video.
+- M08 (দিন ৫৩–৬০): সাধারণ বর্তমান -ir, ভদ্র অনুরোধ ও পরামর্শ / Day 59: মতামত: bence, katılıyorum, katılmıyorum — missing video.
+- M08 (দিন ৫৩–৬০): সাধারণ বর্তমান -ir, ভদ্র অনুরোধ ও পরামর্শ / Day 60: সাধারণ বর্তমান ও ভদ্র কথার বিতর্ক অনুশীলন — missing video.
+- M08 (দিন ৫৩–৬০): সাধারণ বর্তমান -ir, ভদ্র অনুরোধ ও পরামর্শ / Quiz 08: সাধারণ বর্তমান -ir, ভদ্র অনুরোধ ও পরামর্শ (৯০% গেট) — review the draft questions and confirm their educational accuracy.
+- M09 (দিন ৬১–৬৭): ক্রিয়াবাচক বিশেষ্য -mek/-me ও কৃদন্ত / Day 61: ক্রিয়াবাচক বিশেষ্য -mek/-mak — missing video.
+- M09 (দিন ৬১–৬৭): ক্রিয়াবাচক বিশেষ্য -mek/-me ও কৃদন্ত / Day 62: ক্রিয়াবাচক বিশেষ্য -me/-ma ও ইচ্ছা — missing video.
+- M09 (দিন ৬১–৬৭): ক্রিয়াবাচক বিশেষ্য -mek/-me ও কৃদন্ত / Day 63: সম্পর্কবাচক কৃদন্ত -en/-an — missing video.
+- M09 (দিন ৬১–৬৭): ক্রিয়াবাচক বিশেষ্য -mek/-me ও কৃদন্ত / Day 64: কৃদন্ত -diği/-dığı গঠন — missing video.
+- M09 (দিন ৬১–৬৭): ক্রিয়াবাচক বিশেষ্য -mek/-me ও কৃদন্ত / Day 65: জটিল বাক্য জোড়া দেওয়ার অনুশীলন — missing video.
+- M09 (দিন ৬১–৬৭): ক্রিয়াবাচক বিশেষ্য -mek/-me ও কৃদন্ত / Day 66: ছোট তুর্কি অনুচ্ছেদ জোরে পড়া — missing video.
+- M09 (দিন ৬১–৬৭): ক্রিয়াবাচক বিশেষ্য -mek/-me ও কৃদন্ত / Day 67: বাক্য-জটিলতা স্পিকিং ড্রিল — missing video.
+- M09 (দিন ৬১–৬৭): ক্রিয়াবাচক বিশেষ্য -mek/-me ও কৃদন্ত / Quiz 09: ক্রিয়াবাচক বিশেষ্য -mek/-me ও কৃদন্ত (৯০% গেট) — review the draft questions and confirm their educational accuracy.
+- M10 (দিন ৬৮–৭৫): শর্তবাচক -se/-sa, কারণ-ফল ও কর্মক্ষেত্রের তুর্কি / Day 68: শর্তবাচক -se/-sa গঠন — missing video.
+- M10 (দিন ৬৮–৭৫): শর্তবাচক -se/-sa, কারণ-ফল ও কর্মক্ষেত্রের তুর্কি / Day 69: বাস্তব ও কল্পিত শর্তবাক্য — missing video.
+- M10 (দিন ৬৮–৭৫): শর্তবাচক -se/-sa, কারণ-ফল ও কর্মক্ষেত্রের তুর্কি / Day 70: কারণ-ফল: çünkü, bu yüzden, için — missing video.
+- M10 (দিন ৬৮–৭৫): শর্তবাচক -se/-sa, কারণ-ফল ও কর্মক্ষেত্রের তুর্কি / Day 71: আনুষ্ঠানিক ইমেইলের অভিবাদন ও সমাপ্তি — missing video.
+- M10 (দিন ৬৮–৭৫): শর্তবাচক -se/-sa, কারণ-ফল ও কর্মক্ষেত্রের তুর্কি / Day 72: কর্মক্ষেত্রের মিটিং phrase ও আপডেট — missing video.
+- M10 (দিন ৬৮–৭৫): শর্তবাচক -se/-sa, কারণ-ফল ও কর্মক্ষেত্রের তুর্কি / Day 73: ফোন ও অ্যাপয়েন্টমেন্টের তুর্কি — missing video.
+- M10 (দিন ৬৮–৭৫): শর্তবাচক -se/-sa, কারণ-ফল ও কর্মক্ষেত্রের তুর্কি / Day 74: সমস্যা সমাধান ও অনুরোধের escalation — missing video.
+- M10 (দিন ৬৮–৭৫): শর্তবাচক -se/-sa, কারণ-ফল ও কর্মক্ষেত্রের তুর্কি / Day 75: কর্মক্ষেত্রের রোলপ্লে ও ইমেইল রিভিউ — missing video.
+- M10 (দিন ৬৮–৭৫): শর্তবাচক -se/-sa, কারণ-ফল ও কর্মক্ষেত্রের তুর্কি / Quiz 10: শর্তবাচক -se/-sa, কারণ-ফল ও কর্মক্ষেত্রের তুর্কি (৯০% গেট) — review the draft questions and confirm their educational accuracy.
+- M11 (দিন ৭৬–৮২): সংবাদ, পডকাস্ট, ভাষার ধারা ও বিতর্ক / Day 76: তুর্কি সংবাদের শিরোনাম ও শ্রবণ — missing video.
+- M11 (দিন ৭৬–৮২): সংবাদ, পডকাস্ট, ভাষার ধারা ও বিতর্ক / Day 77: পডকাস্ট বোঝাপড়া ও নোট নেওয়া — missing video.
+- M11 (দিন ৭৬–৮২): সংবাদ, পডকাস্ট, ভাষার ধারা ও বিতর্ক / Day 78: তুর্কি নাটকের সংলাপ ও কথ্য ভাষা — missing video.
+- M11 (দিন ৭৬–৮২): সংবাদ, পডকাস্ট, ভাষার ধারা ও বিতর্ক / Day 79: আনুষ্ঠানিক বনাম কথ্য ধারা বদল — missing video.
+- M11 (দিন ৭৬–৮২): সংবাদ, পডকাস্ট, ভাষার ধারা ও বিতর্ক / Day 80: বিতর্কের বাক্য: একমত, ভিন্নমত, প্রশ্ন — missing video.
+- M11 (দিন ৭৬–৮২): সংবাদ, পডকাস্ট, ভাষার ধারা ও বিতর্ক / Day 81: স্বতঃস্ফূর্ত মতামত রাউন্ডটেবিল — missing video.
+- M11 (দিন ৭৬–৮২): সংবাদ, পডকাস্ট, ভাষার ধারা ও বিতর্ক / Day 82: সংবাদের সারসংক্ষেপ ও বিতর্ক শোকেস — missing video.
+- M11 (দিন ৭৬–৮২): সংবাদ, পডকাস্ট, ভাষার ধারা ও বিতর্ক / Quiz 11: সংবাদ, পডকাস্ট, ভাষার ধারা ও বিতর্ক (৯০% গেট) — review the draft questions and confirm their educational accuracy.
+- M12 (দিন ৮৩–৯০): স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল বিশ্লেষণ ও ক্যাপস্টোন / Day 83: স্বতঃস্ফূর্ত প্রশ্নোত্তর ড্রিল — missing video.
+- M12 (দিন ৮৩–৯০): স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল বিশ্লেষণ ও ক্যাপস্টোন / Day 84: ভিন্নভাবে বলা ও সময় নেওয়ার কৌশল — missing video.
+- M12 (দিন ৮৩–৯০): স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল বিশ্লেষণ ও ক্যাপস্টোন / Day 85: ব্যক্তিগত ভুল বিশ্লেষণ (ব্যাকরণ) — missing video.
+- M12 (দিন ৮৩–৯০): স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল বিশ্লেষণ ও ক্যাপস্টোন / Day 86: উচ্চারণ ও স্বরসঙ্গতির পরিমার্জন — missing video.
+- M12 (দিন ৮৩–৯০): স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল বিশ্লেষণ ও ক্যাপস্টোন / Day 87: ক্যাপস্টোনের গঠন ও বিষয় নির্বাচন — missing video.
+- M12 (দিন ৮৩–৯০): স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল বিশ্লেষণ ও ক্যাপস্টোন / Day 88: ফিডব্যাকসহ ক্যাপস্টোন মহড়া — missing video.
+- M12 (দিন ৮৩–৯০): স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল বিশ্লেষণ ও ক্যাপস্টোন / Day 89: মক কথোপকথনের স্পিড রাউন্ড — missing video.
+- M12 (দিন ৮৩–৯০): স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল বিশ্লেষণ ও ক্যাপস্টোন / Day 90: Graduation: স্বতঃস্ফূর্ত তুর্কি আলাপ — missing video.
+- M12 (দিন ৮৩–৯০): স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল বিশ্লেষণ ও ক্যাপস্টোন / Quiz 12: স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল বিশ্লেষণ ও ক্যাপস্টোন (৯০% গেট) — review the draft questions and confirm their educational accuracy.

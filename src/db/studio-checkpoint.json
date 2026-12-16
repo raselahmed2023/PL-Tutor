@@ -1,0 +1,39 @@
+{
+  "Capstone Studio": {
+    "cards": [
+      ["Identity system", "Reusable rules that keep different applications recognizably related"],
+      ["Modular grid", "Rows and columns that give content predictable positions across a series of boards"],
+      ["Tessellation", "An arrangement of tiles that covers a plane without gaps or overlaps"],
+      ["Typographic scale", "A set of recurring sizes that defines consistent levels in a text hierarchy"],
+      ["Design rationale", "An explanation connecting a design decision to audience needs and observable evidence"],
+      ["Negative space", "Unoccupied area that separates elements or establishes a visual shape"],
+      ["Alignment", "A shared edge or axis that visually connects separate elements"],
+      ["Contrast", "A visible difference in properties such as luminance or weight"],
+      ["Proximity", "Grouping elements by placing related material near one another"],
+      ["Repetition", "Reusing a visual element to create rhythm across a layout"]
+    ],
+    "cases": [
+      "The same institution needs signage, stationery and a web masthead. What should define shared colors, mark variants and usage rules?",
+      "Three boards have unequal amounts of text and imagery. What lets the designer place them within a consistent two-dimensional structure?",
+      "A facade pattern must extend in both directions. Which concept should the designer check by repeating a tile and inspecting every seam?",
+      "Headings vary between 26, 27 and 29 points across the boards. Which tool can make equivalent heading levels consistent?",
+      "A reviewer asks why a mark has a larger clear zone after testing at small sizes. Which part of the presentation addresses the question?",
+      "A board is 630 mm wide. Its two outside margins are 30 mm each and five gutters are 12 mm each. How wide is one of the six equal columns?",
+      "85 mm", "95 mm", "83 mm",
+      "The margins and gutters occupy 120 mm in total. The six columns divide the remaining 510 mm equally."
+    ],
+    "prior": [
+      "A poster needs a quiet area around a dense architectural drawing. What can the designer deliberately increase?",
+      "A caption floats a few pixels to the right of its photograph. Which principle suggests moving both left edges onto one guide?",
+      "Pale lettering disappears against an off-white panel. Which property should be checked first?",
+      "Visitors associate a dimension label with the wrong model. Which principle suggests moving it closer to its intended model?",
+      "The designer repeats the same notch in each divider to establish a predictable rhythm. Which principle is at work?"
+    ],
+    "problem": [
+      "A repeating facade motif occupies three grid units horizontally and two vertically. A panel spans 18 by 10 units. Without scaling, rotation or cropping, how many complete motifs fit?",
+      "30", "28", "60",
+      "Six motifs fit across and five fit down. Their product is thirty."
+    ],
+    "topics": ["Pattern repeats", "Board geometry"]
+  }
+}

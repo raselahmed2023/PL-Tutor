@@ -37,9 +37,12 @@ test("Day 1 instant, Day 2 at 21:00 Dhaka",()=>{
 
 test("YouTube selection skips non-embeddable and previously used lectures",async t=>{
   const {sourceClassVideos,auditYouTubeVideos}=await import("../src/server/youtube-sourcer");
+  const database = process.env.DATABASE_URL;
+  delete process.env.DATABASE_URL;
   const previous=process.env.YOUTUBE_API_KEY;
   process.env.YOUTUBE_API_KEY="fixture-only";
   t.after(()=>{
+    if (database !== undefined) process.env.DATABASE_URL = database;
     if (previous===undefined) delete process.env.YOUTUBE_API_KEY;
     else process.env.YOUTUBE_API_KEY=previous;
   });

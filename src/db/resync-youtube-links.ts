@@ -14,13 +14,14 @@ async function main() {
   let remaining = limit;
   // One lesson per course per round prevents the first long course consuming the day's entire budget.
   const pending = new Set(drafts);
+  const attempted = new Set<string>();
   while (pending.size && remaining > 0) {
     for (const course of pending) {
-      const stats = await sourceCourse(course.id,args.includes("--retry") ? "retry" : "resume",1);
+      const stats = await sourceCourse(course.id,args.includes("--retry") ? "retry" : "resume",1,undefined,attempted);
       console.log(course.code, JSON.stringify(stats));
       remaining -= stats.processed;
       if (stats.reason) { process.exitCode = 2; return; }
-      if (!stats.pending || !stats.processed || args.includes("--retry")) pending.delete(course);
+      if (!stats.pending || !stats.processed) pending.delete(course);
       if (!remaining) break;
     }
   }

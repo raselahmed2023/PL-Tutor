@@ -1,17 +1,23 @@
 import { strict as assert } from "node:assert";
-import { chromium } from "@playwright/test";
+import { chromium, type Browser } from "@playwright/test";
+import { fixtureServer } from "./fixture-server";
 
-const baseURL = process.env.TEST_BASE_URL || "http://127.0.0.1:3174";
-if (!["localhost", "127.0.0.1"].includes(new URL(baseURL).hostname)) throw Error("Run against a local fixture server.");
+const provided = process.env.TEST_BASE_URL;
+if (provided && !["localhost", "127.0.0.1"].includes(new URL(provided).hostname)) throw Error("Run against a local fixture server.");
 const widths = [320, 360, 375, 390, 414, 768, 1024, 1366, 1440, 1920];
 const routes = ["/", "/courses", "/courses/pl-demo-101", "/roadmap", "/roadmap/pl-demo-101", "/verify",
   "/verify/PLA-2026-DEMO-00101", "/login", "/blog/student", "/blog/admin", "/news"];
 
 async function main() {
-  const browser = await chromium.launch({ channel: process.env.PLAYWRIGHT_CHANNEL || undefined });
+  const fixture = provided ? undefined : await fixtureServer(process.env.TEST_DEV !== "1",3183);
+  const baseURL = new URL(provided || fixture!.url).origin;
+  let browser: Browser | undefined;
   const failures: string[] = [];
   try {
+    await fixture?.ready();
+    browser = await chromium.launch({ channel: process.env.PLAYWRIGHT_CHANNEL || undefined });
     const page = await browser.newPage({ baseURL, reducedMotion: "reduce" });
+    await page.route("**/*", route => new URL(route.request().url()).origin === baseURL ? route.continue() : route.abort());
     page.on("pageerror", error => failures.push(`${new URL(page.url()).pathname} · ${error.name}`));
     for (const route of routes) {
       const response = await page.goto(route, { waitUntil: "domcontentloaded", timeout: 120000 });
@@ -42,6 +48,18 @@ async function main() {
       }
       console.log(route, widths.length, "widths checked");
     }
+    const catalog = "/courses?category=Science&q=demo";
+    await page.goto(catalog);
+    await page.locator(".nav-account").click();
+    await page.waitForURL("**/login?next=*");
+    assert.equal(new URL(page.url()).searchParams.get("next"), catalog);
+    await page.goBack();
+    assert.equal(new URL(page.url()).pathname, "/courses");
+    await page.setViewportSize({ width: 320, height: 850 });
+    await page.getByRole("button", { name: "Menu", exact: true }).click();
+    await page.getByRole("navigation", { name: "Main" }).getByRole("link", { name: "Student Blog" }).click();
+    await page.waitForURL("**/blog/student");
+    assert.equal(await page.locator(".public-nav a[aria-current=page]").textContent(), "Student Blog");
     await page.goto("/dashboard?tab=request");
     const auth = new URL(page.url());
     assert.equal(auth.pathname, "/login");
@@ -51,7 +69,10 @@ async function main() {
     assert.equal(await page.locator("main h1").first().innerText(), "Admin Blog");
     assert.deepEqual(failures, []);
     console.log("Public viewport and navigation checks passed.");
-  } finally { await browser.close(); }
+  } finally {
+    try { await browser?.close(); }
+    finally { await fixture?.close(); }
+  }
 }
 
 main().catch(error => { console.error(error); process.exitCode = 1; });

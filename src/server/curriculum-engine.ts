@@ -521,8 +521,8 @@ Return the strict JSON blueprint.`;
       "Pass 1 curriculum",
     );
     return { blueprint, source: "ai" };
-  } catch (error) {
-    console.warn("Pass 1 AI generation failed; falling back to a deterministic blueprint.", error);
+  } catch {
+    console.warn("Curriculum generation unavailable. A draft outline needs review.");
     return { blueprint: fallbackBlueprint(request), source: "fallback" };
   }
 }

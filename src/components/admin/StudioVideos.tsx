@@ -56,7 +56,8 @@ export function VideoEditor({ lesson, save, source, published }: {
   const candidates = Array.isArray(sourcing?.candidates) ? sourcing.candidates : [];
   return <div className={styles.form}>
     <p className={styles.muted}>{String(sourcing?.status ?? "Unreviewed")} · {String(sourcing?.reason ?? "Check playlist and objectives.")}</p>
-    {!published && <button type="button" className={button} onClick={() => source("single", lesson.id)}>Fetch single class</button>}
+    {!published && sourcing?.status !== "approved" &&
+      <button type="button" className={button} onClick={() => source("single", lesson.id)}>Fetch single class</button>}
     {candidates.length > 0 && <details>
       <summary>Suggested videos · {candidates.length} metadata estimates</summary>
       {candidates.map(v => <div className={styles.card} key={v.videoId}>
@@ -70,8 +71,8 @@ export function VideoEditor({ lesson, save, source, published }: {
     {lesson.videos.map((video, index) => <article key={video.key} className={styles.card}>
       <strong>{index + 1}. {video.title}</strong>
       <div className={styles.metaRow}>
-        <span>{video.status} · {video.metadata?.approvedAt ? "Approved" : "Needs review"}</span>
-        <span>{Math.round(video.duration / 60)} min · {String(video.metadata?.language || "Language unknown")}</span>
+        <span>{video.status} · {sourcing?.status === "approved" && video.metadata?.approvedAt ? "Approved" : "Needs review"}</span>
+        <span>{Math.round((Number(video.metadata?.endSeconds ?? video.duration) - Number(video.metadata?.startSeconds ?? 0)) / 60)} min · {String(video.metadata?.language || "Language unknown")}</span>
         <span>Estimated coverage {typeof video.metadata?.coverage === "number" ? Math.round(video.metadata.coverage * 100) + "%" : "unknown"}</span>
         <span>Estimated score {typeof video.metadata?.score === "number" ? Math.round(video.metadata.score) + "/100" : "unknown"}</span>
       </div>

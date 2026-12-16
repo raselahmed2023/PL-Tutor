@@ -1,12 +1,14 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useMemo, useState, type KeyboardEvent } from "react";
 import type { HeatmapCell } from "./types";
 import { formatLocalDate, formatLocalTime } from "./format";
 import styles from "./analytics.module.css";
 
 export function CompletionHeatmap({ cells, timeZone }: { cells: HeatmapCell[]; timeZone: string }) {
   const [hoveredDate, setHoveredDate] = useState<string | null>(null);
+  const [focusedDate, setFocusedDate] = useState<string | null>(null);
+  const tabDate = cells.some(cell => cell.date === focusedDate) ? focusedDate : cells.at(-1)?.date;
   const hoveredCell = useMemo(
     () => cells.find((cell) => cell.date === hoveredDate) ?? null,
     [cells, hoveredDate],
@@ -19,6 +21,17 @@ export function CompletionHeatmap({ cells, timeZone }: { cells: HeatmapCell[]; t
 
   const onTimeDays = cells.filter((cell) => cell.completed_on_time > 0).length;
   const lateDays = cells.filter((cell) => cell.completed_late > 0).length;
+
+  function moveFocus(event: KeyboardEvent<HTMLButtonElement>, index: number) {
+    const destinations: Record<string, number> = {
+      ArrowLeft: index - 7, ArrowRight: index + 7, ArrowUp: index - 1,
+      ArrowDown: index + 1, Home: 0, End: cells.length - 1,
+    };
+    const target = destinations[event.key];
+    if (target === undefined) return;
+    event.preventDefault();
+    event.currentTarget.parentElement?.querySelectorAll("button")[target]?.focus();
+  }
 
   return (
     <section className={styles.panel} aria-label="On-time and late completion heatmap">
@@ -46,13 +59,13 @@ export function CompletionHeatmap({ cells, timeZone }: { cells: HeatmapCell[]; t
       <div className={styles.heatmapScroll}>
         <div
           className={styles.heatmapGrid}
-          role="grid"
+          role="group"
           aria-label="Daily completion activity, 53 weeks"
         >
           {Array.from({ length: leadingBlanks }).map((_, index) => (
             <span key={`blank-${index}`} aria-hidden="true" />
           ))}
-          {cells.map((cell) => {
+          {cells.map((cell, index) => {
             const hasOnTime = cell.completed_on_time > 0;
             const hasLate = cell.completed_late > 0;
             let colorClass = "";
@@ -70,13 +83,15 @@ export function CompletionHeatmap({ cells, timeZone }: { cells: HeatmapCell[]; t
               <button
                 key={cell.date}
                 type="button"
-                role="gridcell"
+                tabIndex={cell.date === tabDate ? 0 : -1}
+                onKeyDown={event => moveFocus(event, index)}
                 aria-label={title}
                 title={title}
                 className={`${styles.cell} ${colorClass}`}
                 onMouseEnter={() => setHoveredDate(cell.date)}
                 onMouseLeave={() => setHoveredDate((current) => (current === cell.date ? null : current))}
-                onFocus={() => setHoveredDate(cell.date)}
+                onFocus={() => { setHoveredDate(cell.date); setFocusedDate(cell.date); }}
+                onClick={() => setHoveredDate(cell.date)}
                 onBlur={() => setHoveredDate((current) => (current === cell.date ? null : current))}
               />
             );
@@ -101,7 +116,7 @@ export function CompletionHeatmap({ cells, timeZone }: { cells: HeatmapCell[]; t
             ))}
           </>
         ) : (
-          <span>Hover a square to see completion timestamps.</span>
+          <span>Select a day or use the arrow keys to explore completion times.</span>
         )}
       </div>
     </section>

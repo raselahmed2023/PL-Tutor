@@ -172,9 +172,10 @@ export function LearningWorkspace({data}: {data:WorkspaceData}) {
     <div className="mb-5 flex flex-wrap items-center gap-3 text-sm text-zinc-300">
       <progress className="accent-emerald-400" aria-label="Course completion" max={core.length || 1} value={core.filter(i=>i.done).length}/>
       {core.filter(i=>i.done).length} / {core.length} core items complete
-      {data.course.hasDualTrack && <select aria-label="Learning track" value={data.enrollment.selectedTrack ?? ""} disabled={quizActive || busy || refreshing || !!data.enrollment.completedAt}
+      {data.course.hasDualTrack && !quizActive && <select aria-label="Learning track" value={data.enrollment.selectedTrack ?? ""} disabled={!data.canSelectTrack || busy || refreshing}
         onChange={e=>void save(path+"/track","PATCH",{selected_track:e.target.value})}>
-        <option value="" disabled>Choose track</option><option value="industry">Industry</option><option value="thesis">Thesis</option>
+        <option value="" disabled>{data.canSelectTrack ? "Choose track" : "Complete foundation to choose a track"}</option>
+        <option value="industry">Industry</option><option value="thesis">Thesis</option>
       </select>}
     </div>
     {!quizActive && <>

@@ -1,6 +1,6 @@
 import Link from "next/link";
-import { desc, eq } from "drizzle-orm";
-import { certificates, courseRequests, db } from "@/db";
+import { and, desc, eq, sql } from "drizzle-orm";
+import { certificates, courseRequests, courses, db } from "@/db";
 import { requirePageAccess } from "@/server/auth-guards";
 import { listActiveEnrollments } from "@/server/enrollment-service";
 import { getWorkspace } from "@/server/workspace";
@@ -11,8 +11,10 @@ export default async function Notifications() {
   const { user } = await requirePageAccess();
   const [active, requests, issued] = await Promise.all([
     listActiveEnrollments(user.id),
-    db.select({ id: courseRequests.id, title: courseRequests.title, status: courseRequests.status })
-      .from(courseRequests).where(eq(courseRequests.userId, user.id)).orderBy(desc(courseRequests.createdAt)).limit(20),
+    db.select({ id: courseRequests.id, title: courseRequests.title, status: courseRequests.status, slug: courses.slug })
+      .from(courseRequests).leftJoin(courses, and(eq(courses.isPublished, true),
+        sql`${courses.roadmapMetadata}->>'generation_request_id' = ${courseRequests.id}`))
+      .where(eq(courseRequests.userId, user.id)).orderBy(desc(courseRequests.createdAt)).limit(20),
     db.select({ code: certificates.courseCode, tracking: certificates.trackingNumber })
       .from(certificates).where(eq(certificates.userId, user.id)).orderBy(desc(certificates.issuedAt)).limit(20),
   ]);
@@ -42,10 +44,13 @@ export default async function Notifications() {
       href: "/courses/" + encodeURIComponent(course.slug) + "?lesson=" + encodeURIComponent(latest.id),
     });
   }
-  for (const row of requests) notices.push({
-    id: "request-" + row.id, title: "Course request " + row.status, detail: row.title,
-    href: row.status === "approved" ? "/courses?q=" + encodeURIComponent(row.title) : "/dashboard?tab=request",
-  });
+  for (const row of requests) {
+    notices.push({
+      id: "request-" + row.id, title: row.slug ? "Course published" : "Course request " + row.status,
+      detail: row.status === "approved" && !row.slug ? row.title + " · Awaiting publication" : row.title,
+      href: row.slug ? "/courses/" + encodeURIComponent(row.slug) : "/dashboard?tab=request",
+    });
+  }
   for (const row of issued) notices.push({
     id: "credential-" + row.tracking, title: "Certificate issued", detail: row.code + " · " + row.tracking,
     href: "/verify/" + encodeURIComponent(row.tracking),
@@ -58,7 +63,7 @@ export default async function Notifications() {
       {notices.map(notice => <li key={notice.id}>
         <Link className="block py-4 hover:text-emerald-200" href={notice.href}>
           <h2 className="font-semibold text-emerald-300">{notice.title}</h2>
-          <p className="mt-1 line-clamp-3 text-sm">{notice.detail}</p>
+          <p className="mt-1 line-clamp-3 wrap-anywhere text-sm">{notice.detail}</p>
         </Link>
       </li>)}
     </ul> : <p>No updates yet.</p>}

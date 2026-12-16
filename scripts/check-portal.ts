@@ -1,21 +1,48 @@
 import assert from "node:assert/strict";
 import { createHmac, randomBytes } from "node:crypto";
-import { setTimeout as delay } from "node:timers/promises";
 import { chromium, type Browser, type Page } from "@playwright/test";
 import { fixtureServer } from "./fixture-server";
 
 const widths = [320, 360, 375, 390, 414, 768, 1024, 1366, 1440, 1920];
 
+async function checkDraftStudio(admin: Page, learner: Page) {
+  await admin.getByText("Create a course draft", { exact: true }).click();
+  const draft = admin.locator("form").filter({ has: admin.getByRole("button", { name:"Create draft" }) });
+  await draft.getByLabel("Course code").fill("PL-LOGIC-101");
+  await draft.getByLabel("Public URL slug").fill("logic-foundations");
+  await draft.getByLabel("Course title").fill("Logic foundations");
+  await draft.getByLabel("Language").fill("English");
+  await draft.getByLabel("Total hours").fill("2");
+  await draft.getByLabel("Course description").fill("Build truth tables and evaluate simple logical statements.");
+  await draft.getByRole("button", { name:"Create draft" }).click();
+  const card = admin.getByRole("article").filter({ has:admin.getByRole("heading", { name:"Logic foundations" }) });
+  await card.getByRole("button", { name:"Preview and review course" }).click();
+  await card.getByText("Add a module", { exact:true }).click();
+  await card.getByLabel("Module title").fill("Boolean operators");
+  await card.getByLabel("Learning objectives, one per line").fill("Construct a truth table");
+  await card.getByRole("button", { name:"Add module", exact:true }).click();
+  await card.getByText("Add class, assessment or other item").click();
+  await card.getByLabel("Item title").fill("Conjunction and disjunction");
+  await card.getByLabel("Syllabus bullets, one per line").fill("Truth tables\nLogical conjunction\nLogical disjunction");
+  await card.getByRole("button", { name:"Add curriculum item" }).click();
+  await card.getByText("Conjunction and disjunction · 120 min", { exact:true }).waitFor();
+  await card.getByText(/Quality report .*0\/1 sessions with videos/).waitFor();
+  await card.getByRole("status").filter({ hasText:/Draft saved/ }).waitFor();
+  assert.equal(await card.getByRole("button", { name:"Publish reviewed revision" }).isDisabled(), true);
+  const catalog = await learner.request.get("/api/courses");
+  assert.equal(catalog.status(), 200);
+  const data = await catalog.json();
+  assert.deepEqual(data.courses.map((course:{slug:string}) => course.slug), ["pl-demo-101"]);
+  console.log("PASS admin draft creation, curriculum editing and publication gate");
+}
+
 async function run() {
-  const fixture = await fixtureServer(true, 3182);
+  const fixture = await fixtureServer(process.env.TEST_DEV !== "1", 3182);
   const { client, secret, url } = fixture;
   let browser: Browser | undefined;
   const failures: string[] = [];
   try {
-    for (let i = 0; i < 60; i++) {
-      if (await fetch(url + "/api/courses").then(response => response.ok).catch(() => false)) break;
-      await delay(500);
-    }
+    await fixture.ready();
     browser = await chromium.launch({ channel: process.env.PLAYWRIGHT_CHANNEL || undefined });
     async function login(role: "learner" | "admin") {
       const token = randomBytes(32).toString("hex");
@@ -44,7 +71,13 @@ async function run() {
           await new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve)));
           return document.documentElement.scrollWidth - document.documentElement.clientWidth;
         });
-        if (extra > 1) failures.push(path + " · " + width + "px · horizontal overflow by " + extra);
+        if (extra > 1) {
+          const offenders = await page.evaluate(() => Array.from(document.querySelectorAll("body *"))
+            .filter(el => el.getBoundingClientRect().right > document.documentElement.clientWidth + 1)
+            .slice(0, 8).map(el => el.tagName + "." + el.getAttribute("class")?.slice(0, 95)
+              + " right=" + Math.round(el.getBoundingClientRect().right)));
+          failures.push(path + " · " + width + "px · horizontal overflow by " + extra + " · " + offenders.join(", "));
+        }
       }
       console.log(path, "10 widths checked");
     }
@@ -54,20 +87,42 @@ async function run() {
     const enrollment = await learner.request.post("/api/courses/pl-demo-101/enroll", { data: {} });
     assert.equal(enrollment.status(), 201);
     await checkWidths(learner, "/dashboard");
+    await learner.getByRole("button", { name: "Soft Cancel", exact: true }).click();
+    const cancel = learner.getByRole("dialog", { name: /^Soft cancel/ });
+    await cancel.getByText(/Day 1, Module 1/).waitFor();
+    await learner.keyboard.press("Escape");
+    await cancel.waitFor({ state: "detached" });
+    await learner.getByLabel("Course title").fill("Logic and reasoning");
+    await learner.getByLabel("Outline", { exact: true }).fill("Truth tables, inference rules and proof.");
+    await learner.getByRole("button", { name: "Submit request" }).click();
+    await learner.getByText("Your syllabus request is in the review queue.").waitFor();
     await checkWidths(learner, "/analytics");
+    const heatmap = learner.getByRole("group", { name: /Daily completion activity/ });
+    const lastDay = heatmap.getByRole("button").last();
+    await lastDay.focus();
+    await learner.keyboard.press("ArrowLeft");
+    assert.equal(await heatmap.locator("button[tabindex='0']").count(), 1);
+    assert.equal(await lastDay.evaluate(day => document.activeElement !== day), true);
     await checkWidths(learner, "/notifications");
+    await learner.getByRole("link", { name: /Course request pending.*Logic and reasoning/ }).waitFor();
     await learner.getByText("Class available").first().waitFor();
+    console.log("PASS authenticated syllabus request and learner notifications");
     await checkWidths(learner, "/courses/pl-demo-101");
     await learner.getByRole("button", { name: "Ask Professor Tou" }).click();
     const mentor = learner.getByRole("complementary", { name: "Professor Tou" });
     await mentor.getByLabel("Provider").selectOption("anthropic");
     await mentor.getByLabel("Ask about this lesson").fill("Explain the first objective.");
+    const reply = learner.waitForResponse("**/api/tou/chat", { timeout: 15000 });
     await mentor.getByRole("button", { name: "Send" }).click();
     // The fixture explicitly clears the Anthropic provider key, so this cannot invoke a paid provider.
+    const response = await reply;
+    const result = await response.json();
+    assert.equal(result?.error?.code, "AI_NOT_CONFIGURED", "Mentor response " + response.status() + " " + (result?.error?.code || "unexpected body"));
     await mentor.getByText(/provider is not configured/).waitFor({ timeout: 10000 });
     await mentor.getByRole("button", { name: "Close Professor Tou" }).click();
     console.log("PASS isolated mentor unconfigured state");
     await checkWidths(admin, "/admin");
+    await checkDraftStudio(admin, learner);
     await checkWidths(learner, "/blog/student");
     await learner.getByText("+ Write Post").click();
     await learner.getByLabel("Title", { exact: true }).fill("Practice journal");
@@ -75,6 +130,10 @@ async function run() {
     await learner.getByRole("button", { name: "Publish article" }).click();
     await learner.waitForURL(/\/blog\/practice-journal-/);
     const article = new URL(learner.url()).pathname;
+    // Test the manual copy fallback without touching the host clipboard.
+    await learner.evaluate(() => Object.defineProperty(navigator, "clipboard", { value: undefined, configurable: true }));
+    await learner.getByRole("button", { name: "Copy share link" }).click();
+    assert.equal(await learner.getByLabel("Share link", { exact: true }).inputValue(), url + article);
     await learner.getByText("Edit article").click();
     await learner.getByLabel("Title", { exact: true }).fill("Updated journal");
     await learner.getByRole("button", { name: "Save changes" }).click();
@@ -102,8 +161,8 @@ async function run() {
     console.log("PASS temporary credentials and dashboard logout");
     assert.deepEqual(failures, []);
   } finally {
-    await browser?.close();
-    await fixture.close();
+    try { await browser?.close(); }
+    finally { await fixture.close(); }
   }
 }
 

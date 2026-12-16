@@ -1,0 +1,1109 @@
+{
+  "feature": [
+    "Generalization",
+    "A tree's training error falls from 8% to 1% while its validation error rises from 10% to 16%. Which checkpoint should you retain if validation error is the sole selection rule?",
+    "The earlier tree",
+    "The later tree",
+    "Either gives the same validation result",
+    "The earlier tree has the lower held-out error. Lower training error alone does not justify the change.",
+    "Recall under class imbalance"
+  ],
+  "backpropagation": [
+    "Activation functions",
+    "A layer computes x = 2a − 5, clips negatives to zero, then adds a residual of 3. What reaches the next layer for a = 1?",
+    "3",
+    "0",
+    "−3",
+    "The affine output is −3. Clipping gives zero and the residual adds three.",
+    "Gradient descent"
+  ],
+  "self-attention": [
+    "Attention weights",
+    "A single attention head weights values 2 and 10 by 0.75 and 0.25 respectively. What scalar reaches its output projection?",
+    "4",
+    "6",
+    "8",
+    "The weighted sum is 0.75 × 2 + 0.25 × 10 = 4.",
+    "Causal masking"
+  ],
+  "token": [
+    "Probability normalization",
+    "Scores [2, 3, 3] are normalized with softmax. If 100 is added to every score, how do the exact probabilities change?",
+    "They stay the same",
+    "The first becomes highest",
+    "The last two become less likely",
+    "Each exponential gains the same multiplier, which cancels against the sum in the denominator.",
+    "Nucleus sampling"
+  ],
+  "RoPE": [
+    "Residual path",
+    "A block returns x + F(x). If x is [1, 3] and F(x) is [−1, 1], what is the result?",
+    "[0, 4]",
+    "[−1, 3]",
+    "[2, 2]",
+    "The addition pairs corresponding coordinates. The transformed branch offsets the first coordinate and increments the second.",
+    "Grouped-query attention"
+  ],
+  "encoder-only": [
+    "Model selection",
+    "A system must translate a fixed source sentence, encode the complete source once and generate the target one token at a time using cross-attention. Which arrangement fits?",
+    "A source encoder and a target decoder",
+    "Only a bidirectional classifier",
+    "A bag of words with one output class",
+    "The source provides contextual states. The target uses those states and its previously generated prefix.",
+    "Decoder token budget"
+  ],
+  "pretraining": [
+    "Preference training",
+    "A dataset contains one instruction and three candidate responses ranked A above B above C. How many distinct strict preference pairs can be extracted if every unordered pair is used once?",
+    "3",
+    "2",
+    "6",
+    "The usable pairs are A over B, A over C and B over C. Reversals contradict the ranking.",
+    "Low-rank updates"
+  ],
+  "few-shot": [
+    "Structured responses",
+    "A response contract requires an integer total and forbids extra keys. Which response satisfies both requirements?",
+    "{\"total\":7}",
+    "{\"total\":\"7\"}",
+    "{\"total\":7,\"unit\":\"kg\"}",
+    "The numeric value 7 is an integer. A quoted numeral is a string and an extra unit field violates the contract.",
+    "Prompt token budget"
+  ],
+  "embedding": [
+    "Embedding similarity",
+    "With a query [1, 0], which vector scores highest under cosine similarity?",
+    "[2, 0]",
+    "[10, 10]",
+    "[0, 5]",
+    "The vector [2, 0] is exactly aligned with the query. The diagonal and perpendicular directions have lower scores.",
+    "Precision at five"
+  ],
+  "tool call": [
+    "Recoverable tasks",
+    "A completed lookup has a saved result. A later formatting step crashes without side effects. What is the least work needed to recover while keeping that exact result?",
+    "Resume formatting from the saved result",
+    "Repeat the lookup and formatting",
+    "Discard the lookup and return an empty result",
+    "The saved output supplies all of the formatter's inputs and preserves the previous observation.",
+    "Retry budget"
+  ],
+  "node": [
+    "Concurrent state updates",
+    "Two branches independently produce new item sets {A, B} and {B, C}. A merge must retain every distinct item exactly once. What should it produce?",
+    "{A, B, C}",
+    "{B}",
+    "{A, B, B, C}",
+    "Set union retains elements from either branch and removes the repeated B.",
+    "Critical path"
+  ],
+  "prefill": [
+    "Weight storage",
+    "A model stores 8 million weights. Ignoring overhead, how much space is saved by changing each weight from 16 bits to 4 bits?",
+    "12 million bytes",
+    "4 million bytes",
+    "96 million bytes",
+    "Saving 12 bits per weight saves 96 million bits. Eight bits make a byte.",
+    "Token latency"
+  ],
+  "trace": [
+    "Trace analysis",
+    "Within a 900 ms trace, two child spans run from 100–600 ms and 400–800 ms. How much of the trace is outside both spans?",
+    "200 ms",
+    "0 ms",
+    "400 ms",
+    "The two spans together cover 100 through 800 ms. Their overlap counts only once.",
+    "Nearest-rank percentile"
+  ],
+  "least privilege": [
+    "Data minimization",
+    "A review team needs aggregate error counts by day, with no ability to identify an individual. Which export meets the need with the fewest fields?",
+    "Day and count only",
+    "Day, count and email address",
+    "Raw conversations and account IDs",
+    "Two aggregate fields answer the question without retaining individual records.",
+    "Permission scope"
+  ],
+  "vision encoder": [
+    "Audio segmentation",
+    "A 75-second recording is split into full 15-second windows starting every 10 seconds, without padding. How many windows are sent for transcription?",
+    "7",
+    "5",
+    "8",
+    "Starts 0 through 60 at ten-second intervals fit. A window starting at 70 would cross the end.",
+    "Image patch count"
+  ],
+  "replica": [
+    "Canary evaluation",
+    "A trial release serves 200 requests with six errors. The other 800 have eight errors. What is the trial's error rate relative to the other group?",
+    "Three times as high",
+    "One third as high",
+    "The same",
+    "Six of 200 is 3%. Eight of 800 is 1%. Compare rates because traffic volumes differ.",
+    "Redundant capacity"
+  ],
+  "VAD": [
+    "Turn detection",
+    "A speaker pauses for 300 ms, resumes for 200 ms, then pauses for 800 ms. With a 500 ms continuous silence rule, when does the turn end measured from the first pause's start?",
+    "1,000 ms",
+    "500 ms",
+    "800 ms",
+    "Speech at 300 ms resets the silence timer. The next pause starts at 500 ms and qualifies 500 ms later.",
+    "Silence detection"
+  ],
+  "jitter": [
+    "Audio buffering",
+    "Packets represent 20 ms of sound. A receiver waits for four full packets before playing. How much sound is buffered at startup?",
+    "80 ms",
+    "40 ms",
+    "100 ms",
+    "Four packets each contain 20 ms of audio. Arrival time can vary independently.",
+    "Audio data size"
+  ],
+  "confirmation": [
+    "Dialog corrections",
+    "A caller asks for Tuesday at six for two, then says “Make that four people, same time.” Which booking should the agent read back?",
+    "Tuesday at six for four",
+    "Tuesday at four for two",
+    "Tuesday at six for two",
+    "Only the party size was corrected. The day and time remain unchanged.",
+    "Slot completion"
+  ],
+  "speculative decoding": [
+    "Ablation design",
+    "A new system changes both retrieval and prompting. To estimate the effect of the new prompt with retrieval held at its new setting, what comparison is needed?",
+    "Both prompts with the same new retriever",
+    "Old system versus all new components",
+    "New prompt with both different retrievers",
+    "Only the prompt should vary across the two runs on the same cases.",
+    "Test-time budget"
+  ],
+  "constraint": [
+    "Pipeline throughput",
+    "Two serial stages can independently process 70 and 40 items per second in a pipelined system. With ample input and no extra overhead, what is the steady output rate?",
+    "40 items/s",
+    "55 items/s",
+    "110 items/s",
+    "Each item must pass through both stages. The slower stage limits sustained output.",
+    "Sequential latency"
+  ],
+  "dot product": [
+    "Population variance",
+    "Values [2, 4, 6] are each increased by 10. What happens to their population variance?",
+    "It stays the same",
+    "It increases by 10",
+    "It doubles",
+    "The mean also rises by 10, so each difference from the mean is unchanged.",
+    "Dot product"
+  ],
+  "decision tree": [
+    "Clustering",
+    "A one-dimensional cluster contains 2, 5 and 8. What is its updated center under the standard squared-distance objective?",
+    "5",
+    "3",
+    "15",
+    "The centroid is the arithmetic mean of these values, or 15 divided by three.",
+    "Nearest-neighbor voting"
+  ],
+  "model registry": [
+    "Pipeline parity",
+    "Training normalizes age in years. A new service passes age in months to the unchanged transform. Which repair restores the original feature meaning?",
+    "Convert months to years before normalization",
+    "Multiply years by 12 during training only",
+    "Change the displayed prediction label",
+    "The input must have the same units at both stages. A display change cannot repair a numerical mismatch.",
+    "Shadow evaluation"
+  ],
+  "null hypothesis": [
+    "Research design",
+    "A study compares two classes using different tutors and different textbooks. Which follow-up best isolates the textbook effect?",
+    "Randomly assign books within each tutor's class",
+    "Keep each tutor paired with only one book",
+    "Double both class sizes without changing the pairings",
+    "Exposing each tutor's learners to both book conditions separates the textbook comparison from tutor identity.",
+    "Significance decisions"
+  ],
+  "TTFT": [
+    "Concurrent throughput",
+    "Four independent workers each complete one request every 250 ms with no idle time. How many requests finish per second in steady state?",
+    "16",
+    "4",
+    "1",
+    "Each worker finishes four per second. Four workers deliver sixteen total.",
+    "Token timing"
+  ],
+  "scale out": [
+    "Queue capacity",
+    "A queue has 60 waiting tasks. Ten arrive each second while three workers each serve five per second. When will the queue first empty under uniform flow?",
+    "12 seconds",
+    "4 seconds",
+    "6 seconds",
+    "Service exceeds arrivals by five per second. Clearing sixty tasks takes twelve seconds.",
+    "Queue growth"
+  ],
+  "QPS": [
+    "Balanced routing",
+    "Nine identical requests arrive in order at three healthy servers A, B and C. Starting at A and cycling once per request, which server receives request eight?",
+    "B",
+    "A",
+    "C",
+    "After two complete cycles, request seven goes to A and eight to B.",
+    "Capacity headroom"
+  ],
+  "TTL": [
+    "Expiration",
+    "An entry stored at 09:00 expires after 15 minutes. Reads do not renew it. Requests arrive at 09:08, 09:14 and 09:16. Which is the first to require a refresh?",
+    "09:16",
+    "09:14",
+    "09:08",
+    "The fixed expiration is 09:15 regardless of previous reads.",
+    "Cache miss rate"
+  ],
+  "vector dimension": [
+    "Vector maintenance",
+    "An index starts with IDs A and B. A batch upserts B with a new vector and adds C. How many distinct IDs remain?",
+    "3",
+    "4",
+    "2",
+    "Updating B keeps its identity. Adding C increases the original count by one.",
+    "Vector storage"
+  ],
+  "hybrid search": [
+    "Chunking",
+    "A 500-token passage uses 200-token chunks with 50 tokens shared between adjacent chunks. How many chunks cover it without gaps?",
+    "3",
+    "2",
+    "4",
+    "Starts at 0, 150 and 300 produce three chunks, with the last ending at 500.",
+    "Retrieval recall"
+  ],
+  "backpressure": [
+    "Retry safety",
+    "A worker sends the same purchase event twice after losing its acknowledgment. Which design lets the consumer count the purchase once and persist the result across restarts?",
+    "Record a unique event ID atomically with the purchase",
+    "Use a fresh event ID for each delivery",
+    "Keep a counter only in worker memory",
+    "A durable, atomic record identifies redelivery even if a worker restarts.",
+    "Queue backlog"
+  ],
+  "tool schema": [
+    "Session scope",
+    "An assistant remembers a delivery city only for the active conversation. A new user starts another session on the same device. What should the assistant do?",
+    "Ask the new user for a city",
+    "Assume the previous user’s city",
+    "Copy the last conversation into the new session",
+    "A city belongs to the session in which it was provided. The device does not identify the new user.",
+    "Tool input validation"
+  ],
+  "supervisor": [
+    "Parallel work",
+    "A coordinator sends four tasks to two workers. Each task takes 3 seconds and a worker runs one task at a time. How soon can all tasks finish?",
+    "6 seconds",
+    "3 seconds",
+    "12 seconds",
+    "Two workers complete two tasks in each of two three-second rounds.",
+    "Parallel completion"
+  ],
+  "edge inference": [
+    "Frame sampling",
+    "A 30 fps stream is reduced to one frame in every five. How many frames are retained over two full seconds?",
+    "12",
+    "6",
+    "30",
+    "Sixty input frames are partitioned into twelve groups of five.",
+    "Frame timing"
+  ],
+  "output filter": [
+    "Safety evaluation",
+    "A review set has 40 known violations. A checker flags 30 of them and 10 compliant outputs. What fraction of known violations did it miss?",
+    "25%",
+    "10%",
+    "75%",
+    "Ten known violations were missed out of forty actual violations.",
+    "Classification precision"
+  ],
+  "tenant isolation": [
+    "Record retention",
+    "Policy keeps a record for exactly 72 hours after creation. It was created Monday at 14:00 UTC. When does retention end?",
+    "Thursday at 14:00 UTC",
+    "Wednesday at 14:00 UTC",
+    "Friday at 14:00 UTC",
+    "Seventy-two hours equals three full UTC days.",
+    "Reversible identifiers"
+  ],
+  "prompt version": [
+    "Regression analysis",
+    "Version A passes 93 of 100 cases and version B passes 95. Four formerly passing cases now fail. How many formerly failing cases improved?",
+    "6",
+    "2",
+    "4",
+    "The four lost passes leave 89. Six newly passing cases bring the total to 95.",
+    "Failure rate"
+  ],
+  "pruning": [
+    "Cost routing",
+    "Of 100 requests, 80 use a model costing 1 unit per call and 20 use one costing 5 units. What is the mean cost per request?",
+    "1.8 units",
+    "3 units",
+    "4.2 units",
+    "The total is 80 + 100 = 180 units for 100 requests.",
+    "Cost per completion"
+  ],
+  "SLO": [
+    "Reliability budget",
+    "A service can be unavailable for at most 20 minutes per month. Outages of 7 and 9 minutes do not overlap. How much downtime remains in the budget?",
+    "4 minutes",
+    "11 minutes",
+    "16 minutes",
+    "The two incidents consume 16 minutes in total, leaving four.",
+    "Service objectives"
+  ],
+  "بَ": [
+    "হরকত",
+    "প্রথম বর্ণে ‘বি’ আর দ্বিতীয় বর্ণে ‘বা’ ধ্বনি চাই। কোন ক্রমটি ঠিক?",
+    "بِبَ",
+    "بَبِ",
+    "بُبَ",
+    "প্রথম বা বর্ণের নিচে কাসরা দিয়ে ‘বি’ এবং পরেরটির ওপরে ফাতহা দিয়ে ‘বা’ পড়তে হয়।",
+    "হরকতের ক্রম"
+  ],
+  "مرحبا": [
+    "পরিচয়",
+    "“مرحبًا، اسمي مريم” শুনে বক্তার নাম জানতে চাইলে কী বলবেন?",
+    "মারিয়াম",
+    "মাহমুদ",
+    "আমিনা",
+    "اسمي অর্থ আমার নাম। এরপর مريم নামটি এসেছে।",
+    "চন্দ্রবর্ণ"
+  ],
+  "أنا": [
+    "মালিকানা",
+    "একজন নিজের একটি বই দেখিয়ে বলছেন ‘এটি আমার বই’। কোন বাক্যটি ঠিক?",
+    "هذا كتابي",
+    "هذا كتابها",
+    "هذا كتابنا",
+    "كتاب শব্দের শেষে ي বক্তার নিজের মালিকানা বোঝায়। অন্য দুটি প্রত্যয় যথাক্রমে তার ও আমাদের অর্থ দেয়।",
+    "দ্বিবচন"
+  ],
+  "ثلاثة": [
+    "সময়ের ক্রম",
+    "“الدرس قبل الغداء، والغداء قبل الاجتماع” অনুযায়ী সবার শেষে কোনটি ঘটে?",
+    "সভা",
+    "ক্লাস",
+    "দুপুরের খাবার",
+    "ক্লাসের পরে খাবার এবং খাবারের পরে সভা। তাই সভাই শেষ ঘটনা।",
+    "সময়"
+  ],
+  "كَتَبَ": [
+    "অতীত ঘটনা",
+    "“فَتَحَ عَلِيٌّ الْكِتَابَ ثُمَّ قَرَأَ” অনুযায়ী আলী পড়ার আগে কী করেছিল?",
+    "বই খুলেছিল",
+    "বই লিখেছিল",
+    "বই বন্ধ করেছিল",
+    "فَتَحَ অতীতে খোলা বোঝায় এবং ثُمَّ পরের ঘটনাটি নির্দেশ করে।",
+    "অতীত ক্রিয়া"
+  ],
+  "أكتب": [
+    "বর্তমান কাল",
+    "“أنا أكتب كل يوم، ونحن ___ معًا” বাক্যে ‘একসঙ্গে পড়ি’ বোঝাতে কী বসবে?",
+    "نقرأ",
+    "أقرأ",
+    "يقرأ",
+    "দ্বিতীয় অংশে কর্তা نحن। তাই প্রথম পুরুষ বহুবচনের ن দিয়ে ক্রিয়া শুরু হয়।",
+    "কর্তা অনুযায়ী ক্রিয়া"
+  ],
+  "سأسافر": [
+    "ভ্রমণ পরিকল্পনা",
+    "“سأسافر غدًا، لكنني سأحجز التذكرة اليوم” অনুযায়ী আজ কী হবে?",
+    "টিকিট বুক করা হবে",
+    "ভ্রমণ শেষ হবে",
+    "বিমানবন্দর বন্ধ হবে",
+    "اليوم বুকিংয়ের সময় নির্দেশ করে। ভ্রমণের জন্য غدًا বলা হয়েছে।",
+    "ভবিষ্যৎ কাল"
+  ],
+  "ماذا": [
+    "ভাষার রীতি",
+    "মিশরীয় কথ্য বাক্য “أنا هنا دلوقتي” প্রমিত আরবিতে একই অর্থে কী হবে?",
+    "أنا هنا الآن",
+    "أنا هنا غدًا",
+    "أنا هنا أمس",
+    "কথ্য دلوقتي ও প্রমিত الآن বর্তমান মুহূর্ত বোঝায়। অন্য দুটি ভবিষ্যৎ ও অতীত বোঝায়।",
+    "কথ্য ও প্রমিত রূপ"
+  ],
+  "عَلَّمَ": [
+    "ক্রিয়ার অর্থ",
+    "“أَرْسَلَتْ سَارَةُ رِسَالَةً إِلَى عَلِيٍّ” বাক্যটি সঠিকভাবে অনুবাদ করুন।",
+    "সারা আলীকে বার্তা পাঠিয়েছে",
+    "আলী সারাকে বার্তা পাঠিয়েছে",
+    "সারা আলীকে পড়িয়েছে",
+    "سارة প্রেরক। إلى-র পরে প্রাপকের নাম علي এসেছে।",
+    "ক্রিয়ার রূপ"
+  ],
+  "في رأيي": [
+    "মতামত",
+    "“أوافق على الفكرة، لكن الوقت غير مناسب” বক্তার অবস্থান কী?",
+    "ধারণায় সম্মত, সময় নিয়ে আপত্তি আছে",
+    "ধারণা ও সময় দুটোতেই সম্মত",
+    "ধারণায় অসম্মত, সময় উপযুক্ত",
+    "لكن-এর পরে সময় অনুপযুক্ত বলা হয়েছে। প্রথম অংশে ধারণাটি মেনে নেওয়া হয়েছে।",
+    "কারণ নির্দেশ"
+  ],
+  "أخبار": [
+    "সংবাদ পাঠ",
+    "“حسب المصدر، سيبدأ الاجتماع غدًا” এর সবচেয়ে নির্ভুল সারাংশ কোনটি?",
+    "সূত্র অনুযায়ী সভা কাল শুরু হবে",
+    "সভা আজ শেষ হয়েছে",
+    "প্রতিবেদক নিজে সভা বাতিল করেছেন",
+    "সূত্রের উল্লেখ ও আগামীকালের সময় দুটিই অনুবাদে রাখতে হবে।",
+    "তথ্যের উৎস"
+  ],
+  "لماذا": [
+    "ব্যাখ্যা চাওয়া",
+    "দিকনির্দেশ বুঝতে পারেননি। ভদ্রভাবে আবার বলতে বলার জন্য কোনটি বেছে নেবেন?",
+    "لم أفهم، هل يمكنك التكرار؟",
+    "فهمت كل شيء، شكرًا",
+    "متى يبدأ الاجتماع؟",
+    "প্রথমে না বোঝার কথা বলা হয়েছে। এরপর পুনরাবৃত্তি সম্ভব কি না জানতে চাওয়া হয়েছে।",
+    "সময় বিষয়ক প্রশ্ন"
+  ],
+  "gutter": [
+    "Page margins",
+    "A 1,200 px canvas holds a centered 960 px grid. If its internal gaps are already included in that width, how wide is each outer margin?",
+    "120 px",
+    "240 px",
+    "60 px",
+    "The unused 240 px is divided equally between the left and right edges.",
+    "Column width"
+  ],
+  "tessellation": [
+    "Rotational symmetry",
+    "A motif repeats exactly six times at equal angles around a center. What is the smallest step between neighboring copies?",
+    "60°",
+    "30°",
+    "120°",
+    "Six identical angular steps fill 360 degrees. Each step is 360 divided by six.",
+    "Angles at a vertex"
+  ],
+  "hue": [
+    "Type spacing",
+    "A heading has an awkward gap only between A and V. All other pairs and line spacing are correct. Which edit makes the smallest targeted change?",
+    "Adjust the spacing of that single pair",
+    "Increase spacing between all lines",
+    "Widen every letter space in the heading",
+    "A pair-specific spacing adjustment leaves unaffected pairs and baselines unchanged.",
+    "Baseline spacing"
+  ],
+  "mā": [
+    "স্বরের পার্থক্য",
+    "‘মা’ এবং ‘ঘোড়া’ বোঝাতে পিনইনে কোন ক্রমটি ঠিক?",
+    "mā, mǎ",
+    "mǎ, mā",
+    "má, mà",
+    "妈-তে প্রথম স্বর এবং 马-তে তৃতীয় স্বর হয়। তাই প্রথমে সমতল এবং পরে নিচে নেমে ওঠা স্বর লাগে।",
+    "প্রশ্নবোধক কণা"
+  ],
+  "三": [
+    "কেনাকাটা",
+    "“一本书十元，买三本” অনুযায়ী একই দামের বইগুলোর মোট দাম কত?",
+    "৩০ ইউয়ান",
+    "১৩ ইউয়ান",
+    "৩ ইউয়ান",
+    "প্রতি বইয়ের দাম 十元 অর্থাৎ দশ ইউয়ান। 三本 মানে তিনটি বই।",
+    "ঘড়ির সময়"
+  ],
+  "本": [
+    "পরিমাপক শব্দ",
+    "‘দুটি বই ও এক কাপ চা’ বোঝাতে শূন্যস্থান পূরণ করুন। 两___书，一___茶。",
+    "本、杯",
+    "张、本",
+    "杯、张",
+    "বইয়ের পরিমাপক 本 এবং পেয়ালাভর্তি চায়ের জন্য 杯 ব্যবহৃত হয়।",
+    "বস্তুর সংখ্যা"
+  ],
+  "左边": [
+    "দিকনির্দেশ",
+    "একই সারিতে “学校在银行左边，银行在医院左边” হলে সবচেয়ে ডানে কী আছে?",
+    "হাসপাতাল",
+    "স্কুল",
+    "ব্যাংক",
+    "স্কুল ব্যাংকের বামে এবং ব্যাংক হাসপাতালের বামে। তাই ডান প্রান্তে হাসপাতাল।",
+    "আপেক্ষিক অবস্থান"
+  ],
+  "我去过": [
+    "চলমান কাজ",
+    "“他已经吃了饭，现在正在看书” অনুযায়ী সে এখন কী করছে?",
+    "বই পড়ছে",
+    "খাবার খাচ্ছে",
+    "রান্না করছে",
+    "খাওয়ার কাজ শেষ হয়েছে। 正在 এখন চলমান পড়ার কাজটি নির্দেশ করে।",
+    "অভিজ্ঞতা"
+  ],
+  "我的书": [
+    "স্বাস্থ্যবিষয়ক পাঠ",
+    "“我妹妹头疼，妈妈带她去医院” বাক্যে কার মাথাব্যথা?",
+    "বক্তার ছোট বোনের",
+    "বক্তার মায়ের",
+    "বক্তার নিজের",
+    "প্রথম অংশের কর্তা 我妹妹। মা তাকে হাসপাতালে নিয়ে যাচ্ছেন।",
+    "সম্বন্ধসূচক 的"
+  ],
+  "听懂": [
+    "ফলসূচক ক্রিয়া",
+    "“我看完了书，但是没找到答案” থেকে কোন সিদ্ধান্তটি ঠিক?",
+    "বই পড়া শেষ, উত্তর মেলেনি",
+    "পড়া অসম্পূর্ণ, উত্তর মিলেছে",
+    "বই পাওয়া যায়নি",
+    "看完 কাজ শেষ হওয়া বোঝায়। 没找到 উত্তর খুঁজে না পাওয়া নির্দেশ করে।",
+    "বোঝার ফল"
+  ],
+  "比": [
+    "কারণ ও ফল",
+    "“因为下雨，所以比赛取消了” বাক্যে কোনটি কারণ এবং কোনটি ফল?",
+    "বৃষ্টির কারণে খেলা বাতিল",
+    "খেলা বাতিলের কারণে বৃষ্টি",
+    "বৃষ্টি হলেও খেলা চলছে",
+    "因为-এর পরে কারণ ও 所以-এর পরে তার ফল দেওয়া হয়েছে।",
+    "তুলনা"
+  ],
+  "被": [
+    "কর্মবাচ্য",
+    "“小王把门关上了” বাক্যের অর্থ অপরিবর্তিত রেখে দরজাকে সামনে আনলে কোনটি ঠিক?",
+    "门被小王关上了",
+    "小王被门关上了",
+    "门被小王打开了",
+    "প্রভাবিত বস্তু 门 প্রথমে বসে। 被-এর পরে কর্তা 小王 এবং বন্ধ করার ক্রিয়া থাকে।",
+    "কাজের ফল"
+  ],
+  "您好": [
+    "আনুষ্ঠানিক ইমেল",
+    "“您好，请在会议前发项目报告” কোন নির্দেশটি দিয়েছে?",
+    "সভার আগে প্রকল্পের প্রতিবেদন পাঠাতে",
+    "সভার পরে ইমেল মুছতে",
+    "প্রকল্পের সভা বাতিল করতে",
+    "会议前 সভার আগের সময় বোঝায়। 发项目报告 পাঠানোর কাজ ও বস্তু জানায়।",
+    "ইমেলের নির্দেশ"
+  ],
+  "新闻": [
+    "প্রতিবেদন",
+    "“据报道，火车晚点了。其实，火车准时到了。” বক্তার সংশোধনটি কী?",
+    "ট্রেন যথাসময়ে পৌঁছেছে",
+    "ট্রেন বাতিল হয়েছে",
+    "ট্রেন আরও দেরিতে আসবে",
+    "其实 দিয়ে প্রতিবেদনটির সংশোধন শুরু হয়েছে। 准时到了 সময়মতো পৌঁছানো বোঝায়।",
+    "সংবাদ বোঝা"
+  ],
+  "为什么": [
+    "প্রশ্নের ধরন",
+    "“我们星期五开会” উত্তরটি পাওয়ার জন্য কোন প্রশ্নটি সবচেয়ে উপযুক্ত?",
+    "你们什么时候开会？",
+    "你们为什么开会？",
+    "你们在哪儿开会？",
+    "星期五 সময় জানায়। তাই প্রশ্নে সময় জানতে চাওয়া দরকার, কারণ বা স্থান নয়।",
+    "কারণ বিষয়ক প্রশ্ন"
+  ],
+  "printf": [
+    "Array storage",
+    "In C, an array in its defining scope is declared as int a[6]. What does sizeof(a) / sizeof(a[0]) evaluate to?",
+    "6",
+    "5",
+    "24",
+    "The whole array occupies exactly six element sizes. Dividing cancels the size of one int.",
+    "Integer division"
+  ],
+  "std::vector": [
+    "Sorted vectors",
+    "A vector starts as {4, 1, 2}. After std::sort(v.begin(), v.end()) followed by v.push_back(0), what is v[1]?",
+    "2",
+    "1",
+    "0",
+    "Sorting gives [1, 2, 4]. Appending zero leaves the second element where it was.",
+    "Set cardinality"
+  ],
+  "array": [
+    "Key updates",
+    "A dictionary starts empty. Execute d[\"a\"]=4, d[\"b\"]=5, d[\"a\"]=9. What is the sum of its final values?",
+    "14",
+    "18",
+    "9",
+    "The last assignment replaces the prior value of a. The remaining values are 9 and 5.",
+    "Queue ordering"
+  ],
+  "deque": [
+    "Double-ended queues",
+    "A deque starts as [2, 3]. Add 1 at the front, remove the back, then add 4 at the back. What is its state from front to back?",
+    "[1, 2, 4]",
+    "[2, 3, 4]",
+    "[4, 1, 2]",
+    "The first insertion creates [1, 2, 3]. Removing 3 leaves [1, 2] before 4 is appended.",
+    "Graph representation"
+  ],
+  "binary search": [
+    "Traversal",
+    "In an unweighted graph, S connects to A and B, A connects to C, and C connects to D. There are no other edges. What is the shortest distance from S to D?",
+    "3 edges",
+    "2 edges",
+    "4 edges",
+    "The shortest route is S to A to C to D, traversing three edges.",
+    "Binary search"
+  ],
+  "Python len": [
+    "Dictionary lookup",
+    "What does {\"ok\":2}.get(\"pending\", 5) + 1 evaluate to in Python?",
+    "6",
+    "3",
+    "1",
+    "The requested key is absent, so get returns the provided default of five before the addition.",
+    "Python sequence length"
+  ],
+  "authorization": [
+    "Access control",
+    "A newly added role has no permissions assigned. A report is restricted to approved reviewers. Which behavior preserves that policy?",
+    "Withhold the report until permission is granted",
+    "Show it while the role is being configured",
+    "Show it to every signed-in learner",
+    "Access requires an explicit reviewer grant. A new role without permissions has none.",
+    "HTTP permission errors"
+  ],
+  "scope": [
+    "Review status",
+    "A team records 12 corrections. Reviewers verify eight and find that two of the remaining fixes still fail their acceptance checks. How many have verified success?",
+    "8",
+    "10",
+    "12",
+    "Only the eight confirmed results meet the acceptance rule. Failed and unchecked work remain open.",
+    "Correction coverage"
+  ],
+  "CI": [
+    "Recovery readiness",
+    "A team creates daily backups but has never restored one. Which check most directly demonstrates that an archived copy is usable?",
+    "Restore it in an isolated environment and compare expected records",
+    "Compare backup filenames",
+    "Count scheduled backup jobs",
+    "A successful recovery with verified data tests the outcome that matters.",
+    "Backup intervals"
+  ],
+  "governance": [
+    "Audit evidence",
+    "A monthly review requires dated approval for every change. Three approved changes lack dates and two other changes lack approval. How many fail the evidence rule?",
+    "5",
+    "3",
+    "2",
+    "Both fields are mandatory. The two sets of deficient records are disjoint.",
+    "Review coverage"
+  ],
+  "MEDIAN": [
+    "Numeric aggregation",
+    "A spreadsheet range contains 0, 4, one truly empty cell and 8. What does AVERAGE return for that range?",
+    "4",
+    "3",
+    "6",
+    "A blank is skipped but zero counts. The sum of 12 is divided by three numeric entries.",
+    "Median"
+  ],
+  "slicer": [
+    "Weighted rates",
+    "Branch A converts 1 of 2 visitors. Branch B converts 9 of 18. What is the overall conversion rate?",
+    "50%",
+    "25%",
+    "100%",
+    "Ten conversions among twenty visitors give one half. The denominator is the combined visitor count.",
+    "Filtered measures"
+  ],
+  "GROUP BY": [
+    "Grouped filtering",
+    "Rows have region and value pairs (A,2), (A,3), (B,4). Which regions survive GROUP BY region HAVING SUM(value) >= 5?",
+    "A only",
+    "B only",
+    "A and B",
+    "A sums to five. B sums to four, below the required threshold.",
+    "Outer join cardinality"
+  ],
+  "histogram": [
+    "Missing values",
+    "The series [1, missing, 0, missing, 2] is filtered to remove missing entries. What is the mean of the result?",
+    "1",
+    "0.6",
+    "1.5",
+    "The three retained values total three. Zero remains in the denominator.",
+    "Nonmissing count"
+  ],
+  "prefix sum": [
+    "Prefix sums",
+    "A zero-based array has prefix totals P = [0, 3, 8, 10, 14], where P[k] sums its first k values. What is the sum of array positions 1 through 3 inclusive?",
+    "11",
+    "7",
+    "14",
+    "Subtract P[1] from P[4] to exclude the first element and retain positions 1 through 3.",
+    "Window sums"
+  ],
+  "push": [
+    "Queue trace",
+    "An empty queue receives 4 and 9 in order, loses its front and receives 2. What is its next front value?",
+    "9",
+    "2",
+    "4",
+    "Removing 4 moves 9 to the front. The later 2 joins at the back.",
+    "Stack trace"
+  ],
+  "root": [
+    "Weighted paths",
+    "Routes have costs A–B = 4, A–C = 1 and C–B = 2. With no other edges, what is the minimum cost from A to B?",
+    "3",
+    "4",
+    "7",
+    "Going through C costs 1 + 2 = 3, which is cheaper than the direct edge.",
+    "Tree edges"
+  ],
+  "memoization": [
+    "Dynamic programming",
+    "A stairway allows steps of size one or two. Paths are ordered. With one way to stand at step 0 and one way to reach step 1, how many ways reach step 4?",
+    "5",
+    "4",
+    "8",
+    "A path arrives from one or two steps below. The counts through step four are 1, 1, 2, 3 and 5.",
+    "Recurrence"
+  ],
+  "stress": [
+    "Emphasis",
+    "A listener thought Ben sent the file. You say “MAYA sent the file,” stressing only the name. What are you correcting?",
+    "Who sent the file",
+    "Which file was sent",
+    "When the file arrived",
+    "Stressing the subject contrasts the actual sender with the person the listener expected.",
+    "Contractions"
+  ],
+  "How’s it going?": [
+    "Polite requests",
+    "A receptionist says, “The appointment is at fifteen past two.” You need to confirm the time without changing it. Which response fits?",
+    "“Just to confirm, is that 2:15?”",
+    "“Could we move it to 2:30?”",
+    "“I’ll arrive at 1:45.”",
+    "Fifteen minutes past two is 2:15. Repeating it as a question checks the current booking.",
+    "Agreeing to a request"
+  ],
+  "Once upon a time": [
+    "Narrative time",
+    "“When I reached the station, the train had already left. I called a taxi.” Which event happened second?",
+    "Reaching the station",
+    "The train leaving",
+    "Calling a taxi",
+    "Past perfect places departure before arrival. The call follows arrival in the narrative.",
+    "Past perfect"
+  ],
+  "In my view": [
+    "Arguments",
+    "“Only two participants answered. ___, we should be cautious about generalizing.” Which connector presents the second sentence as an inference?",
+    "For that reason",
+    "By comparison",
+    "For example",
+    "The small number of responses motivates the caution. The second sentence draws a conclusion.",
+    "Consequences"
+  ],
+  "You’re on mute.": [
+    "Phone clarity",
+    "A caller says the reference is B15, but you cannot distinguish B from D. Which reply most clearly checks the uncertain part?",
+    "“Was the first letter B as in Bravo or D as in Delta?”",
+    "“I heard the number fifteen.”",
+    "“I'll guess the first letter.”",
+    "The two example words distinguish the letters and leave the clear digits unchanged.",
+    "Meeting deadlines"
+  ],
+  "break the ice": [
+    "Idioms in context",
+    "A manager says “We’re cutting it close” after seeing that a task will finish one minute before its deadline. What is the concern?",
+    "There is almost no spare time",
+    "The task has been canceled",
+    "The task will finish days early",
+    "Finishing just before the deadline leaves very little room for a delay.",
+    "Idiomatic meaning"
+  ],
+  "hook": [
+    "Presentation structure",
+    "After explaining the results, you need to signal the transition to the limitations. Which sentence does that directly?",
+    "“Now that we have the results, let’s look at their limits.”",
+    "“Thank you for attending.”",
+    "“The next slide repeats the results.”",
+    "The transition closes one topic and previews the next one explicitly.",
+    "Evidence of impact"
+  ],
+  "clarify": [
+    "Faithful summaries",
+    "“Some participants found the guide useful, but two could not open it.” Which summary keeps both the benefit and the limitation?",
+    "“Some benefited, while two had access problems.”",
+    "“Everyone benefited from the guide.”",
+    "“Nobody could access the guide.”",
+    "The qualified statement preserves both the positive report and the two failures without extending either to all users.",
+    "Paraphrasing cause"
+  ],
+  "strict equality": [
+    "Control flow",
+    "In JavaScript, let s = 0. For each x in [1, 2, 3, 4], skip x when x === 2, stop when x === 4, and otherwise add x to s. What is s afterward?",
+    "4",
+    "6",
+    "8",
+    "Only 1 and 3 are added. The second value is skipped and the loop stops before adding four.",
+    "Array filtering"
+  ],
+  "prototype": [
+    "Behavioral equivalence",
+    "A function must return true for totals greater than or equal to 10. After a rewrite it returns total > 10. Which single input exposes the behavioral change?",
+    "10",
+    "9",
+    "11",
+    "At the threshold the old rule includes the value and the new rule excludes it. Both agree on either side.",
+    "Boundary testing"
+  ],
+  "primary key": [
+    "Referential integrity",
+    "Parent IDs start as {1, 2}. Under an immediate foreign key without cascading deletion, which sequence successfully removes parent 2 and its only child?",
+    "Delete the child, then parent 2",
+    "Delete parent 2, then the child",
+    "Insert another child of 2, then delete parent 2",
+    "The child must stop referring to the parent before the parent deletion is checked.",
+    "Transaction rollback"
+  ],
+  "discovery": [
+    "Release dependencies",
+    "A feature needs an approved specification, then two days of implementation, then one day of testing. Approval arrives at the end of day 3. What is the earliest finish, assuming full workdays?",
+    "End of day 6",
+    "End of day 5",
+    "End of day 4",
+    "Days four and five are needed for implementation. Testing can finish on day six.",
+    "Parallel release planning"
+  ],
+  "balance sheet": [
+    "Gross margin",
+    "A shop records revenue of 240 and cost of goods sold of 150. Operating expenses are 20. What is gross profit?",
+    "90",
+    "70",
+    "110",
+    "Subtract cost of goods sold from revenue. Operating expenses enter a later profit measure.",
+    "Net working capital"
+  ],
+  "discounting": [
+    "Discounted cash flow",
+    "An investment pays 110 after one year and 121 after two years. At a 10% annual discount rate, what is the sum of their present values?",
+    "200",
+    "210",
+    "231",
+    "The first inflow discounts to 100. The second also discounts to 100 after two periods.",
+    "Present value"
+  ],
+  "budget": [
+    "Sensitivity",
+    "Revenue equals price times units sold. At a constant price of 15, volume rises from 80 to 90 units. By how much does revenue grow?",
+    "150",
+    "10",
+    "1,350",
+    "The extra ten units earn 15 each. The final total is different from the increase.",
+    "Budget variance"
+  ],
+  "interface": [
+    "Type narrowing",
+    "A TypeScript value x has type string or number. Inside a branch guarded by typeof x === \"string\", which expression is valid and returns the string length?",
+    "x.length",
+    "x.toFixed(2)",
+    "x * 2",
+    "The branch narrows x to a string, whose length property is numeric.",
+    "Type parameters"
+  ],
+  "middleware": [
+    "Routing",
+    "A route /courses/:slug receives a request for /courses/sql-basics?page=2. Which value belongs to the path parameter?",
+    "sql-basics",
+    "2",
+    "courses",
+    "The variable segment follows /courses/ and ends before the query portion begins.",
+    "HTTP creation responses"
+  ],
+  "migration": [
+    "Transactions",
+    "A table starts with five rows. A transaction inserts three, rolls back and then a separate committed transaction inserts one. How many rows remain?",
+    "6",
+    "9",
+    "5",
+    "The first three additions are undone. The single committed addition remains.",
+    "Unique and required values"
+  ],
+  "session": [
+    "Session lifetime",
+    "A session expires exactly 30 minutes after sign-in at 14:10. There is no automatic renewal. At 14:41, which result follows?",
+    "Sign-in is required again",
+    "The session has 29 minutes remaining",
+    "The session is valid until midnight",
+    "The fixed lifetime ended at 14:40. The requested time is one minute later.",
+    "Data ownership"
+  ],
+  "server component": [
+    "Interactive UI",
+    "A course page loads private records on the server. Only a star button needs a browser click handler. Which split keeps that data server-side and limits browser code?",
+    "Render the page on the server and send only the button's allowed state to an interactive component",
+    "Send the entire private record to a browser script",
+    "Require the browser to connect directly to the database",
+    "The browser needs the permitted button state and action, while private query results stay on the server.",
+    "Public data selection"
+  ],
+  "trigger": [
+    "Scheduled workflows",
+    "A workflow runs every six hours starting at 00:00 UTC. With no retries, how many times does it start before 24:00 UTC on that same day?",
+    "4",
+    "3",
+    "5",
+    "It starts at 00:00, 06:00, 12:00 and 18:00. The following midnight belongs to the next day.",
+    "Action counts"
+  ],
+  "schema": [
+    "Retry delays",
+    "A workflow waits 2 seconds before the first retry, then doubles each wait. How much waiting occurs before the third retry, excluding task execution?",
+    "14 seconds",
+    "8 seconds",
+    "6 seconds",
+    "The waits are two, four and eight seconds. Their sum is fourteen.",
+    "Pagination"
+  ],
+  "agent": [
+    "Approval rules",
+    "An agent can draft replies, but sending requires a person's approval. The reviewer requests changes. Which next action respects the rule?",
+    "Revise the draft and request approval again",
+    "Send the first draft now",
+    "Treat silence as approval",
+    "The reviewer has not approved a send. A revised draft can be reviewed without any external action.",
+    "Loop limits"
+  ],
+  "retrieval": [
+    "Retrieval quality",
+    "A benchmark lists six relevant passages. The five retrieved results contain three relevant passages. What fraction of all relevant passages was retrieved?",
+    "One half",
+    "Three fifths",
+    "One third",
+    "Three of the six relevant passages were found. The returned list length is the denominator for a different metric.",
+    "Context capacity"
+  ],
+  "lead qualification": [
+    "Triage",
+    "A workflow sends high-priority tickets to people and the remaining tickets to a knowledge base. Of 80 tickets, 12 are high priority and four others lack a category and also need a person. How many reach the knowledge base?",
+    "64",
+    "68",
+    "76",
+    "Sixteen distinct tickets need a person, leaving sixty-four for automatic handling.",
+    "Invoice deduplication"
+  ],
+  "staging": [
+    "Release evaluation",
+    "A team permits release only when at least 98% of 250 checks pass. What is the maximum number of failures allowed?",
+    "5",
+    "2",
+    "10",
+    "At least 245 checks must pass, leaving room for five failures.",
+    "Failure-rate change"
+  ],
+  "ç": [
+    "বহুবচন",
+    "স্বরসঙ্গতি মেনে ‘বাড়িগুলো এবং বইগুলো’ ক্রমানুসারে কোনটি?",
+    "evler ve kitaplar",
+    "evlar ve kitapler",
+    "evler ve kitapler",
+    "ev-এর শেষ স্বর e বলে -ler বসে। kitap-এর শেষ স্বর a বলে -lar বসে।",
+    "স্বরসঙ্গতি"
+  ],
+  "evde": [
+    "দিক ও স্থান",
+    "“Evden çıkıyorum ve okula gidiyorum” বাক্যে যাত্রা কোথা থেকে কোথায়?",
+    "বাড়ি থেকে স্কুলে",
+    "স্কুল থেকে বাড়িতে",
+    "স্কুল থেকে অফিসে",
+    "Evden উৎস এবং okula গন্তব্য বোঝায়।",
+    "অপাদান"
+  ],
+  "geliyorum": [
+    "চলমান কাজ",
+    "“Ben kitap okuyorum, sen mektup yazıyorsun” অনুযায়ী কে চিঠি লিখছে?",
+    "যার সঙ্গে কথা হচ্ছে",
+    "বক্তা নিজে",
+    "বক্তার শিক্ষক",
+    "দ্বিতীয় অংশের কর্তা sen অর্থাৎ তুমি। yazıyorsun সেই কর্তার সঙ্গে মেলে।",
+    "পুরুষ ও বচন"
+  ],
+  "annem": [
+    "মালিকানা",
+    "“Annem evimizde, babam okulda” বাক্যটির অর্থ কোনটি?",
+    "মা আমাদের বাড়িতে, বাবা স্কুলে",
+    "বাবা আমাদের বাড়িতে, মা স্কুলে",
+    "মা ও বাবা দুজনেই স্কুলে",
+    "Annem আমার মা এবং babam আমার বাবা বোঝায়। evimizde মানে আমাদের বাড়িতে।",
+    "অধিকারসূচক প্রত্যয়"
+  ],
+  "geldim": [
+    "অতীত ঘটনা",
+    "“Dün eve geldim ve bir mektup yazdım” বক্তা গতকাল কী করেছিলেন?",
+    "বাড়ি এসে চিঠি লিখেছিলেন",
+    "বাড়ি থেকে স্কুলে গিয়েছিলেন",
+    "আগামীকাল চিঠি লিখবেন",
+    "Dün গতকাল নির্দেশ করে। geldim ও yazdım একই বক্তার অতীত কাজ।",
+    "অতীত বচন"
+  ],
+  "gelmiş": [
+    "পরোক্ষ অতীত",
+    "“Ayşe uyumuş” এমন একজন বললেন যিনি অন্যের কাছ থেকে খবরটি পেয়েছেন। কোন অনুবাদে খবরের উৎসের ইঙ্গিত আছে?",
+    "শুনেছি আয়শা ঘুমিয়েছে",
+    "আমি আয়শাকে ঘুমাতে দেখলাম",
+    "আয়শা ঘুমাবে",
+    "এই প্রসঙ্গে -muş অন্যের কাছ থেকে জানা অতীত ঘটনার ইঙ্গিত দেয়।",
+    "পরোক্ষ তথ্য"
+  ],
+  "geleceğim": [
+    "ভবিষ্যৎ পরিকল্পনা",
+    "“Yarın uçakla İzmir'e gideceğim” অনুযায়ী কখন এবং কীভাবে যাত্রা হবে?",
+    "আগামীকাল বিমানে",
+    "গতকাল ট্রেনে",
+    "আজ বাসে",
+    "Yarın আগামীকাল বোঝায়। uçakla ভ্রমণের মাধ্যম এবং gideceğim ভবিষ্যৎ কাজ জানায়।",
+    "ভবিষ্যৎ বচন"
+  ],
+  "gelir misiniz": [
+    "অভ্যাসের মাত্রা",
+    "“Genellikle yürürüm ama bazen otobüse binerim” বক্তা বেশি কী করেন?",
+    "হাঁটেন",
+    "বাসে ওঠেন",
+    "সব সময় গাড়ি চালান",
+    "Genellikle সাধারণত এবং bazen কখনো কখনো বোঝায়। তাই হাঁটাই বেশি ঘটে।",
+    "ভদ্র অনুরোধ"
+  ],
+  "okumak": [
+    "বিশেষণীয় রূপ",
+    "“Gelen kişi öğretmenim” বাক্যে শিক্ষককে কীভাবে চেনানো হয়েছে?",
+    "যিনি আসছেন",
+    "যিনি বই লিখছেন",
+    "যিনি কাজ করছেন",
+    "Gelen আগমন বোঝায় এবং kişi-কে বিশেষিত করে।",
+    "বিশেষণীয় ক্রিয়া"
+  ],
+  "eğer": [
+    "কারণ ও ফল",
+    "“Yağmur yağıyor, bu yüzden evdeyim” কোন সম্পর্কটি বোঝায়?",
+    "বৃষ্টির কারণে বাড়িতে আছি",
+    "বাড়িতে আছি বলে বৃষ্টি হচ্ছে",
+    "বৃষ্টি না হলে বাড়িতে থাকি",
+    "Bu yüzden আগের ঘটনার ফলের সঙ্গে পরের অংশকে যুক্ত করেছে।",
+    "শর্ত"
+  ],
+  "haber": [
+    "মতামত ও আপত্তি",
+    "“Bence fikir iyi, ancak zaman uygun değil” অনুযায়ী আপত্তি কোথায়?",
+    "সময় নিয়ে",
+    "ধারণাটি নিয়ে",
+    "কোনো আপত্তি নেই",
+    "বক্তা ধারণাটি ভালো বলেছেন। Ancak-এর পরে সময় নিয়ে আপত্তি প্রকাশ করেছেন।",
+    "অসম্মতি"
+  ],
+  "neden": [
+    "অর্থ পরিষ্কার করা",
+    "তুর্কিতে কোনো কথা না বুঝে ভদ্রভাবে আবার বলতে বলবেন কীভাবে?",
+    "Anlamadım, tekrar eder misiniz?",
+    "Anladım, teşekkür ederim.",
+    "Neden gelmediniz?",
+    "না বোঝার কথা জানিয়ে ভদ্রভাবে পুনরাবৃত্তির অনুরোধ করা হয়েছে। অন্য বিকল্পে বোঝা বা না আসার কারণ নিয়ে কথা বলা হয়েছে।",
+    "সময়ের প্রশ্ন"
+  ]
+}
