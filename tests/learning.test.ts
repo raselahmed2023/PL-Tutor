@@ -12,6 +12,7 @@ import { qualifiesForHandsOnBadge } from "../src/server/badge-service";
 import { workspaceVideo } from "../src/server/workspace-video";
 import { gemAmounts } from "../src/server/gems-service";
 import { courseBranchTracks, isBranchTrack, trackLabel } from "../src/lib/tracks";
+import { activityMeta, deriveNodeGateInfo, partitionRoadmapGroups } from "../src/components/roadmap/roadmap-flow";
 import QRCode from "qrcode";
 import { renderCertificatePdf } from "../src/server/cert-pdf-template";
 
@@ -184,4 +185,63 @@ test("Dual-track helpers support both technical/thesis and product tracks cleanl
   assert.equal(isBranchTrack("shared"), false);
   assert.equal(trackLabel("product_management"), "Product Management (Strategy & GTM)");
   assert.equal(trackLabel("product_design"), "Product Design (UI & Design Systems)");
+});
+
+test("Roadmap flow partitions dual-track foundation, branches, shared finale, and gate rules", () => {
+  const sampleRoadmap = {
+    course: {
+      id: "c1",
+      code: "PL-PDM-201",
+      slug: "product-design-management-mastery",
+      title: "Product Design & Management Mastery",
+      summary: "Dual-track product mastery.",
+      category: "Business" as const,
+      language: "English",
+      total_hours: 48,
+      has_dual_track: true,
+      enabled_plugins: ["excalidraw"],
+    },
+    missions: [
+      { id: "m1", title: "Mission 01: Shared Foundation", order_index: 1, track_key: "shared" as const, is_bonus_reward: false },
+      { id: "m2", title: "Track A: Product Management", order_index: 2, track_key: "product_management" as const, is_bonus_reward: false },
+      { id: "m3", title: "Track B: Product Design", order_index: 3, track_key: "product_design" as const, is_bonus_reward: false },
+      { id: "m4", title: "Finale: Shared Capstone", order_index: 4, track_key: "shared" as const, is_bonus_reward: false },
+      { id: "m5", title: "Bonus Elective", order_index: 5, track_key: "bonus" as const, is_bonus_reward: true },
+    ],
+    stages: [
+      {
+        id: "s1",
+        mission_id: "m1",
+        order_index: 1,
+        title: "Discovery",
+        learning_objectives: ["Frame JTBD"],
+        items: [
+          { module_id: "s1", id: "i1", title: "Class 01: Research", item_type: "class" as const, order_index: 1, target_duration_minutes: 120, topic_bullets: ["JTBD"] },
+          { module_id: "s1", id: "i2", title: "Homework 01", item_type: "assignment" as const, order_index: 2, target_duration_minutes: 30, topic_bullets: [] },
+          { module_id: "s1", id: "i3", title: "Discovery checkpoint", item_type: "quiz" as const, order_index: 3, target_duration_minutes: 20, topic_bullets: [] },
+        ],
+      },
+      { id: "s2", mission_id: "m2", order_index: 2, title: "PM Strategy", learning_objectives: [], items: [] },
+      { id: "s3", mission_id: "m3", order_index: 3, title: "Figma Systems", learning_objectives: [], items: [] },
+      { id: "s4", mission_id: "m4", order_index: 4, title: "Product Launch Capstone", learning_objectives: [], items: [] },
+      { id: "s5", mission_id: "m5", order_index: 5, title: "Growth Lab", learning_objectives: [], items: [] },
+    ],
+  };
+
+  const flow = partitionRoadmapGroups(sampleRoadmap);
+  assert.equal(flow.hasFork, true);
+  assert.deepEqual(flow.branchTracks, ["product_management", "product_design"]);
+  assert.deepEqual(flow.foundationGroups.map((g) => g.mission?.id), ["m1"]);
+  assert.deepEqual(flow.trackGroups.product_management.map((g) => g.mission?.id), ["m2"]);
+  assert.deepEqual(flow.trackGroups.product_design.map((g) => g.mission?.id), ["m3"]);
+  assert.deepEqual(flow.finaleGroups.map((g) => g.mission?.id), ["m4"]);
+  assert.deepEqual(flow.bonusGroups.map((g) => g.mission?.id), ["m5"]);
+
+  const classGate = deriveNodeGateInfo(sampleRoadmap.stages[0], sampleRoadmap.stages[0].items[0], sampleRoadmap.stages, sampleRoadmap.missions);
+  assert.ok(classGate.gateRules.some((r) => r.includes("Homework 01")));
+  assert.ok(classGate.gateRules.some((r) => r.includes("90%")));
+  const trackGate = deriveNodeGateInfo(sampleRoadmap.stages[1], null, sampleRoadmap.stages, sampleRoadmap.missions);
+  assert.ok(trackGate.prerequisites.some((r) => r.includes("Product Management")));
+  assert.ok(trackGate.prerequisites.some((r) => r.includes("Discovery")));
+  assert.equal(activityMeta("quiz").chipNote, "90% · 20m");
 });

@@ -1,4 +1,4 @@
-import { interleaveCurriculumItems } from "@/lib/curriculum";
+import { InteractiveRoadmapCanvas } from "./InteractiveRoadmapCanvas";
 import type { PublicRoadmap } from "./types";
 import styles from "./roadmap.module.css";
 
@@ -612,58 +612,17 @@ function genericShowcase(roadmap: PublicRoadmap): ShowcaseConfig {
   };
 }
 
-function classTitle(title: string) {
-  return title.replace(
-    /^(?:(?:Bonus\s+)?Week(?:\s+\d+)?|Day\s+\d+|Class\s+\d+|Homework\s+\d+|Assignment\s+\d+|Quiz\s+\d+|Project\s+\d+|Portfolio\s+\d+|Milestone Portfolio\s+\d+|Final Capstone)\s*[:.\-–—]\s*/i,
-    "",
-  );
+export interface RoadmapShowcaseProps {
+  roadmap: PublicRoadmap;
+  enrolled?: boolean;
+  slotsFull?: boolean;
 }
 
-function itemBadge(title: string, itemType: string, classNumber: number, config: ShowcaseConfig) {
-  if (itemType === "class" || itemType === "conceptual_session") {
-    return classBadge(title, classNumber, config);
-  }
-  const match = title.match(/^(Homework\s+\d+|Assignment\s+\d+|Quiz\s+\d+|Project\s+\d+|Portfolio\s+\d+|Milestone Portfolio\s+\d+|Final Capstone)/i);
-  return match ? match[1] : itemTypeLabel(itemType);
-}
-
-function itemNote(itemType: string) {
-  switch (itemType) {
-    case "assignment": return "Mandatory homework · submit to unlock the next lesson";
-    case "quiz": return "90% pass gate · 20 questions · 20 minutes";
-    case "project": return "Milestone portfolio deliverable";
-    case "capstone": return "Final capstone showcase";
-    case "mock_interview": return "Live voice assessment with Professor Tou";
-    default: return itemTypeLabel(itemType);
-  }
-}
-
-function itemTypeLabel(itemType: string) {
-  switch (itemType) {
-    case "assignment": return "Assignment";
-    case "quiz": return "Quiz Gate";
-    case "project": return "Project";
-    case "capstone": return "Capstone";
-    case "mock_interview": return "Mock Interview";
-    case "conceptual_session": return "Conceptual";
-    default: return "Item";
-  }
-}
-
-function classBadge(title: string, number: number, config: ShowcaseConfig) {
-  if (config.badgeFromTitle) {
-    const match = title.match(/^((?:Bonus\s+)?Week(?:\s+\d+)?|Day\s+\d+)\s*[:.\-–—]/i);
-    if (match) return match[1];
-  }
-  return `${config.classLabel ?? "Class"} ${String(number).padStart(2, "0")}`;
-}
-
-function durationText(minutes: number) {
-  const hours = Math.max(1, Math.round(minutes / 60));
-  return `${hours} ${hours === 1 ? "hour" : "hours"}`;
-}
-
-export function RoadmapShowcase({ roadmap }: { roadmap: PublicRoadmap }) {
+export function RoadmapShowcase({
+  roadmap,
+  enrolled = false,
+  slotsFull = false,
+}: RoadmapShowcaseProps) {
   const config = roadmap.course.code === "PL-N8N-201"
     ? n8nShowcase
     : roadmap.course.code === "PL-CSF-101"
@@ -690,107 +649,10 @@ export function RoadmapShowcase({ roadmap }: { roadmap: PublicRoadmap }) {
     ? config
     : genericShowcase(roadmap);
 
-  const ordered = [...roadmap.stages].sort((a,b) => a.order_index - b.order_index);
-  const numbered = ordered.flatMap(stage => stage.items.filter(i => i.item_type === "class")
-    .sort((a,b) => a.order_index - b.order_index).map(item => ({stage,item})))
-    .map((entry,index) => ({...entry, classNumber:index+1}));
-  const modules = ordered.map(stage => ({stage, classes:numbered.filter(entry => entry.stage === stage)}));
-  const totalClasses = numbered.length;
-  const classNumberById = new Map<string, number>();
-  for (const mod of modules) {
-    for (const entry of mod.classes) classNumberById.set(entry.item.id, entry.classNumber);
-  }
-
-  function renderModule({ stage, classes }: (typeof modules)[number]) {
-    const meta =
-      resolvedConfig.moduleMeta[(stage.order_index - 1) % resolvedConfig.moduleMeta.length] ?? {
-        accent: "emerald",
-        chip: "PL Academy Faculty",
-      };
-    const done = 0;
-    const percent = classes.length ? (done / classes.length) * 100 : 0;
-    const mission = roadmap.missions.find((entry) => entry.id === stage.mission_id);
-    const isBonus = mission?.is_bonus_reward || mission?.track_key === "bonus";
-    const missionMilestone = mission?.title.match(/^(Milestone\s+\d+)/i)?.[1];
-    const moduleTitleMatch = resolvedConfig.stripModulePrefix
-      ? stage.title.match(/^((?:Module|M)\s*\d+(?:\s*\([^)]*\))?)\s*[:.\-–—]\s*/i)
-      : null;
-    const moduleLabel = moduleTitleMatch
-      ? moduleTitleMatch[1]
-      : isBonus
-        ? "Bonus"
-        : missionMilestone ?? `${resolvedConfig.stageLabel ?? "Module"} ${String(stage.order_index).padStart(2, "0")}`;
-    const displayTitle = moduleTitleMatch ? stage.title.slice(moduleTitleMatch[0].length) : stage.title;
-    const orderedItems = interleaveCurriculumItems(
-      [...stage.items].sort((a, b) => a.order_index - b.order_index),
-    );
-
-    return (
-      <article key={stage.id} className={styles.moduleBlock} data-accent={meta.accent}>
-        <header className={styles.moduleBanner} aria-label={`${moduleLabel}: ${displayTitle}`}>
-          <span className={styles.moduleBadge}>{moduleLabel}</span>
-          <div className={styles.moduleBannerTitle}>
-            <h3>{displayTitle}</h3>
-            <span>{classes.length} {resolvedConfig.unitLabel ?? "classes"}</span>
-          </div>
-          <div className={styles.moduleProgress}>
-            <div
-              className={styles.progressTrack}
-              role="progressbar"
-              aria-valuemin={0}
-              aria-valuemax={classes.length}
-              aria-valuenow={done}
-              aria-label={`${displayTitle} completion`}
-            >
-              <span style={{ width: `${percent}%` }} />
-            </div>
-            <span>
-              {done} of {classes.length} done
-            </span>
-          </div>
-          <span className={styles.facultyChip}>{meta.chip}</span>
-        </header>
-        <svg className={styles.timelineConnector} viewBox="0 0 4 100" preserveAspectRatio="none" aria-hidden="true">
-          <line x1="2" y1="0" x2="2" y2="100" />
-        </svg>
-        <ol className={styles.classTimeline}>
-          {orderedItems.map((item) => {
-            const isSession = item.item_type === "class" || item.item_type === "conceptual_session";
-            const number = classNumberById.get(item.id) ?? 0;
-            return (
-              <li key={item.id} className={styles.classRow} data-item-type={item.item_type}>
-                <span className={styles.classBadge}>
-                  {itemBadge(item.title, item.item_type, number, resolvedConfig)}
-                </span>
-                <div className={styles.classMain}>
-                  <h4>{classTitle(item.title)}</h4>
-                  <p>
-                    {isSession
-                      ? `9:00 PM · ${durationText(item.target_duration_minutes)}`
-                      : itemNote(item.item_type)}
-                  </p>
-                </div>
-                <div className={styles.conceptBox}>
-                  <span className={styles.conceptLabel}>
-                    {isSession ? "Concepts & tools" : itemTypeLabel(item.item_type)}
-                  </span>
-                  {item.topic_bullets.length > 0 ? (
-                    <ul className={styles.conceptList}>
-                      {item.topic_bullets.map((bullet, index) => (
-                        <li key={index}>{bullet}</li>
-                      ))}
-                    </ul>
-                  ) : (
-                    <p>{itemNote(item.item_type)}</p>
-                  )}
-                </div>
-              </li>
-            );
-          })}
-        </ol>
-      </article>
-    );
-  }
+  const totalClasses = roadmap.stages.reduce(
+    (sum, stage) => sum + stage.items.filter((item) => item.item_type === "class").length,
+    0,
+  );
 
   return (
     <div className={styles.showcase}>
@@ -874,37 +736,15 @@ export function RoadmapShowcase({ roadmap }: { roadmap: PublicRoadmap }) {
         </div>
       </section>
 
-      <section className={styles.showcaseSection} aria-labelledby="curriculum-roadmap-title">
-        <header className={styles.showcaseHeader}>
-          <p className={styles.eyebrow}>{resolvedConfig.roadmapEyebrow ?? "CURRICULUM ROADMAP"}</p>
-          <h2 id="curriculum-roadmap-title">{resolvedConfig.roadmapHeading}</h2>
-        </header>
-        {resolvedConfig.groupByMission ? (
-          [...roadmap.missions]
-            .sort((a, b) => a.order_index - b.order_index)
-            .map((mission) => {
-              const missionModules = modules.filter(({ stage }) => stage.mission_id === mission.id);
-              if (!missionModules.length) return null;
-              const missionItems = missionModules.flatMap(({ stage }) => stage.items);
-              const classCount = missionItems.filter((item) => item.item_type === "class").length;
-              const assignmentCount = missionItems.filter((item) => item.item_type === "assignment").length;
-              const quizCount = missionItems.filter((item) => item.item_type === "quiz").length;
-              return (
-                <details key={mission.id} className={styles.missionGroup} open>
-                  <summary className={styles.missionSummary}>
-                    <span>{mission.title}</span>
-                    <span className={styles.missionMeta}>
-                      {missionModules.length} modules · {classCount} classes · {assignmentCount} assignments · {quizCount} quizzes
-                    </span>
-                  </summary>
-                  <div className={styles.moduleList}>{missionModules.map(renderModule)}</div>
-                </details>
-              );
-            })
-        ) : (
-          <div className={styles.moduleList}>{modules.map(renderModule)}</div>
-        )}
-      </section>
+      <InteractiveRoadmapCanvas
+        key={roadmap.course.id}
+        roadmap={roadmap}
+        enrolled={enrolled}
+        slotsFull={slotsFull}
+        embedded
+        eyebrow={resolvedConfig.roadmapEyebrow ?? "CURRICULUM ROADMAP"}
+        heading={resolvedConfig.roadmapHeading}
+      />
     </div>
   );
 }

@@ -23,7 +23,7 @@ The December 15 catalog held 147 modules, 124 quizzes and 513 assignments and pr
 |PL-LC-201|3|6|13|6|0|6|17|17|66|
 |PL-N8N-201|3|6|24|6|6|6|10|10|71|
 |PL-PDM-201|4|7|13|7|0|7|17|17|36|
-|PL-TUR-101|6|12|90|12|12|12|97|97|161|
+|PL-TUR-101|6|12|90|12|12|12|97|97|174|
 
 ## Review findings by module and lesson
 
@@ -1792,15 +1792,27 @@ All courses require editorial review. The publication check recomputes the revis
 - M06 (দিন ৩৮–৪৫): অপ্রত্যক্ষ অতীত -miş, বাগধারা ও সাংস্কৃতিক প্রকাশ / Day 38: অপ্রত্যক্ষ অতীত -miş গঠন ও ব্যবহার — confirm teaching language and approve TGeAlkKRBnA
 - M06 (দিন ৩৮–৪৫): অপ্রত্যক্ষ অতীত -miş, বাগধারা ও সাংস্কৃতিক প্রকাশ / Day 38: অপ্রত্যক্ষ অতীত -miş গঠন ও ব্যবহার — confirm teaching language and approve 6-pKGjOXFbU
 - M06 (দিন ৩৮–৪৫): অপ্রত্যক্ষ অতীত -miş, বাগধারা ও সাংস্কৃতিক প্রকাশ / Day 39: শোনা বা অনুমান করা গল্প বলা — missing video.
-- M06 (দিন ৩৮–৪৫): অপ্রত্যক্ষ অতীত -miş, বাগধারা ও সাংস্কৃতিক প্রকাশ / Day 40: অতীত -di বনাম -miş পার্থক্য — missing video.
+- M06 (দিন ৩৮–৪৫): অপ্রত্যক্ষ অতীত -miş, বাগধারা ও সাংস্কৃতিক প্রকাশ / Day 40: অতীত -di বনাম -miş পার্থক্য — review teaching language, topic coverage and playlist quality.
+- M06 (দিন ৩৮–৪৫): অপ্রত্যক্ষ অতীত -miş, বাগধারা ও সাংস্কৃতিক প্রকাশ / Day 40: অতীত -di বনাম -miş পার্থক্য — confirm teaching language and approve m5xNCVTTpZM
+- M06 (দিন ৩৮–৪৫): অপ্রত্যক্ষ অতীত -miş, বাগধারা ও সাংস্কৃতিক প্রকাশ / Day 40: অতীত -di বনাম -miş পার্থক্য — confirm teaching language and approve um9cHJWVTGc
 - M06 (দিন ৩৮–৪৫): অপ্রত্যক্ষ অতীত -miş, বাগধারা ও সাংস্কৃতিক প্রকাশ / Day 41: দৈনন্দিন তুর্কি বাগধারা ও সাংস্কৃতিক বাক্য — missing video.
 - M06 (দিন ৩৮–৪৫): অপ্রত্যক্ষ অতীত -miş, বাগধারা ও সাংস্কৃতিক প্রকাশ / Day 42: চা সংস্কৃতি, আতিথেয়তা ও ভদ্র phrase — missing video.
-- M06 (দিন ৩৮–৪৫): অপ্রত্যক্ষ অতীত -miş, বাগধারা ও সাংস্কৃতিক প্রকাশ / Day 43: Professor Tou-এর সাথে অতীত গল্পের স্পারিং — missing video.
-- M06 (দিন ৩৮–৪৫): অপ্রত্যক্ষ অতীত -miş, বাগধারা ও সাংস্কৃতিক প্রকাশ / Day 44: একই স্মৃতি দুই অতীত কালে বলা — missing video.
-- M06 (দিন ৩৮–৪৫): অপ্রত্যক্ষ অতীত -miş, বাগধারা ও সাংস্কৃতিক প্রকাশ / Day 45: অতীত ও অপ্রত্যক্ষ কালের স্পিচ শোকেস — missing video.
+- M06 (দিন ৩৮–৪৫): অপ্রত্যক্ষ অতীত -miş, বাগধারা ও সাংস্কৃতিক প্রকাশ / Day 43: Professor Tou-এর সাথে অতীত গল্পের স্পারিং — review teaching language, topic coverage and playlist quality.
+- M06 (দিন ৩৮–৪৫): অপ্রত্যক্ষ অতীত -miş, বাগধারা ও সাংস্কৃতিক প্রকাশ / Day 43: Professor Tou-এর সাথে অতীত গল্পের স্পারিং — confirm teaching language and approve P_AT7uWxzFI
+- M06 (দিন ৩৮–৪৫): অপ্রত্যক্ষ অতীত -miş, বাগধারা ও সাংস্কৃতিক প্রকাশ / Day 43: Professor Tou-এর সাথে অতীত গল্পের স্পারিং — confirm teaching language and approve 02FD_5e1jyc
+- M06 (দিন ৩৮–৪৫): অপ্রত্যক্ষ অতীত -miş, বাগধারা ও সাংস্কৃতিক প্রকাশ / Day 44: একই স্মৃতি দুই অতীত কালে বলা — review teaching language, topic coverage and playlist quality.
+- M06 (দিন ৩৮–৪৫): অপ্রত্যক্ষ অতীত -miş, বাগধারা ও সাংস্কৃতিক প্রকাশ / Day 44: একই স্মৃতি দুই অতীত কালে বলা — confirm teaching language and approve JuHK95_pQug
+- M06 (দিন ৩৮–৪৫): অপ্রত্যক্ষ অতীত -miş, বাগধারা ও সাংস্কৃতিক প্রকাশ / Day 44: একই স্মৃতি দুই অতীত কালে বলা — confirm teaching language and approve Ixv0kYlV788
+- M06 (দিন ৩৮–৪৫): অপ্রত্যক্ষ অতীত -miş, বাগধারা ও সাংস্কৃতিক প্রকাশ / Day 45: অতীত ও অপ্রত্যক্ষ কালের স্পিচ শোকেস — review teaching language, topic coverage and playlist quality.
+- M06 (দিন ৩৮–৪৫): অপ্রত্যক্ষ অতীত -miş, বাগধারা ও সাংস্কৃতিক প্রকাশ / Day 45: অতীত ও অপ্রত্যক্ষ কালের স্পিচ শোকেস — confirm teaching language and approve pPA0k2htGxY
+- M06 (দিন ৩৮–৪৫): অপ্রত্যক্ষ অতীত -miş, বাগধারা ও সাংস্কৃতিক প্রকাশ / Day 45: অতীত ও অপ্রত্যক্ষ কালের স্পিচ শোকেস — confirm teaching language and approve sE54oVZ29ng
 - M06 (দিন ৩৮–৪৫): অপ্রত্যক্ষ অতীত -miş, বাগধারা ও সাংস্কৃতিক প্রকাশ / Quiz 06: অপ্রত্যক্ষ অতীত -miş, বাগধারা ও সাংস্কৃতিক প্রকাশ (৯০% গেট) — review the draft questions and confirm their educational accuracy.
-- M07 (দিন ৪৬–৫২): ভবিষ্যৎ -ecek ও ভ্রমণ পরিকল্পনা / Day 46: ভবিষ্যৎ কাল -ecek/-acak গঠন — missing video.
-- M07 (দিন ৪৬–৫২): ভবিষ্যৎ -ecek ও ভ্রমণ পরিকল্পনা / Day 47: ভবিষ্যৎ ব্যক্তিগত প্রত্যয় ও সময়সূচক — missing video.
+- M07 (দিন ৪৬–৫২): ভবিষ্যৎ -ecek ও ভ্রমণ পরিকল্পনা / Day 46: ভবিষ্যৎ কাল -ecek/-acak গঠন — review teaching language, topic coverage and playlist quality.
+- M07 (দিন ৪৬–৫২): ভবিষ্যৎ -ecek ও ভ্রমণ পরিকল্পনা / Day 46: ভবিষ্যৎ কাল -ecek/-acak গঠন — confirm teaching language and approve DuJnLNzxweU
+- M07 (দিন ৪৬–৫২): ভবিষ্যৎ -ecek ও ভ্রমণ পরিকল্পনা / Day 46: ভবিষ্যৎ কাল -ecek/-acak গঠন — confirm teaching language and approve 4LAD-sV1dw0
+- M07 (দিন ৪৬–৫২): ভবিষ্যৎ -ecek ও ভ্রমণ পরিকল্পনা / Day 47: ভবিষ্যৎ ব্যক্তিগত প্রত্যয় ও সময়সূচক — review teaching language, topic coverage and playlist quality.
+- M07 (দিন ৪৬–৫২): ভবিষ্যৎ -ecek ও ভ্রমণ পরিকল্পনা / Day 47: ভবিষ্যৎ ব্যক্তিগত প্রত্যয় ও সময়সূচক — confirm teaching language and approve ZSwJ8VpxP5g
+- M07 (দিন ৪৬–৫২): ভবিষ্যৎ -ecek ও ভ্রমণ পরিকল্পনা / Day 47: ভবিষ্যৎ ব্যক্তিগত প্রত্যয় ও সময়সূচক — confirm teaching language and approve 7Is2GoTzLe8
 - M07 (দিন ৪৬–৫২): ভবিষ্যৎ -ecek ও ভ্রমণ পরিকল্পনা / Day 48: পরিকল্পনা ও আমন্ত্রণ করা — missing video.
 - M07 (দিন ৪৬–৫২): ভবিষ্যৎ -ecek ও ভ্রমণ পরিকল্পনা / Day 49: টিকিট ও রিজার্ভেশনের বাক্য — missing video.
 - M07 (দিন ৪৬–৫২): ভবিষ্যৎ -ecek ও ভ্রমণ পরিকল্পনা / Day 50: আনুষ্ঠানিক অনুরোধ: rica ederim, lütfen — missing video.
@@ -1824,7 +1836,8 @@ All courses require editorial review. The publication check recomputes the revis
 - M09 (দিন ৬১–৬৭): ক্রিয়াবাচক বিশেষ্য -mek/-me ও কৃদন্ত / Day 66: ছোট তুর্কি অনুচ্ছেদ জোরে পড়া — missing video.
 - M09 (দিন ৬১–৬৭): ক্রিয়াবাচক বিশেষ্য -mek/-me ও কৃদন্ত / Day 67: বাক্য-জটিলতা স্পিকিং ড্রিল — missing video.
 - M09 (দিন ৬১–৬৭): ক্রিয়াবাচক বিশেষ্য -mek/-me ও কৃদন্ত / Quiz 09: ক্রিয়াবাচক বিশেষ্য -mek/-me ও কৃদন্ত (৯০% গেট) — review the draft questions and confirm their educational accuracy.
-- M10 (দিন ৬৮–৭৫): শর্তবাচক -se/-sa, কারণ-ফল ও কর্মক্ষেত্রের তুর্কি / Day 68: শর্তবাচক -se/-sa গঠন — missing video.
+- M10 (দিন ৬৮–৭৫): শর্তবাচক -se/-sa, কারণ-ফল ও কর্মক্ষেত্রের তুর্কি / Day 68: শর্তবাচক -se/-sa গঠন — review teaching language, topic coverage and playlist quality.
+- M10 (দিন ৬৮–৭৫): শর্তবাচক -se/-sa, কারণ-ফল ও কর্মক্ষেত্রের তুর্কি / Day 68: শর্তবাচক -se/-sa গঠন — confirm teaching language and approve MXhFer7IRsM
 - M10 (দিন ৬৮–৭৫): শর্তবাচক -se/-sa, কারণ-ফল ও কর্মক্ষেত্রের তুর্কি / Day 69: বাস্তব ও কল্পিত শর্তবাক্য — missing video.
 - M10 (দিন ৬৮–৭৫): শর্তবাচক -se/-sa, কারণ-ফল ও কর্মক্ষেত্রের তুর্কি / Day 70: কারণ-ফল: çünkü, bu yüzden, için — missing video.
 - M10 (দিন ৬৮–৭৫): শর্তবাচক -se/-sa, কারণ-ফল ও কর্মক্ষেত্রের তুর্কি / Day 71: আনুষ্ঠানিক ইমেইলের অভিবাদন ও সমাপ্তি — missing video.
