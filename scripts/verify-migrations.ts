@@ -118,6 +118,13 @@ async function verifySeeds(database: URL, client: Client) {
   const absent = await client.query(`select m.title from modules m left join module_items i
     on i.module_id=m.id and i.item_type='quiz' group by m.id having count(i.id) <> 1`);
   assert.deepEqual(absent.rows, []);
+  const misplaced = await client.query(`select m.title from modules m join module_items i on i.module_id=m.id
+    group by m.id having max(i.order_index) filter (where i.item_type in ('class','conceptual_session'))
+    > max(i.order_index) filter (where i.item_type='quiz')`);
+  assert.deepEqual(misplaced.rows, []);
+  const noProject = await client.query(`select c.code from courses c where not exists
+    (select 1 from assignments a where a.course_id=c.id and a.type='module_project')`);
+  assert.deepEqual(noProject.rows, []);
 
   // Detect silent overwrites even when the second seed leaves row counts unchanged.
   await client.query("UPDATE courses SET summary='Edited after seeding' WHERE code IN ('PL-DEMO-101','PL-ENG-101')");

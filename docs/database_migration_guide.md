@@ -70,7 +70,7 @@ npm run db:stage -- source
 npm run db:stage -- report $backup
 ```
 
-The checkpoint commands recognize the original repeated template, save a private backup, add missing draft quizzes and split the known CSF midterm only on an unoccupied unpublished clone. The second step refuses unfamiliar gaps. The first command also accepts a private previous draft export of objects with `id` and `bank`, updating only unapproved exact matches. The candidate step checks known IDs with the API. The academic step rechecks the small lesson-specific proposal list. Review a complete unapproved automatic playlist with `npm run db:stage -- hold ID1 ID2 ID3` to withdraw its full selection after a relevance failure. It must match the current set of IDs and saves a private backup first.
+The checkpoint commands recognize the original repeated template, save a private backup, add missing draft quizzes and split the known CSF midterm only on an unoccupied unpublished clone. The second step also adds the two missing library and gallery projects and moves the final N8N lesson before its quiz. It refuses unfamiliar checkpoint gaps. The first command also accepts a private previous draft export of objects with `id` and `bank`, updating only unapproved exact matches. The candidate step checks known IDs with the API. The academic step rechecks the small lesson-specific proposal list. Review a complete unapproved automatic playlist with `npm run db:stage -- hold ID1 ID2 ID3` to withdraw its full selection after a relevance failure. It must match the current set of IDs and saves a private backup first.
 
 For the **existing** local clone used in this audit, continue from the checkpoint. Do not reimport.
 

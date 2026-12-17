@@ -113,7 +113,7 @@ async function main() {
     ...details,""].join("\n"));
   writeFileSync("docs/course_quality_report.md",[
     "# Course quality review", "",
-    "The December 15 catalog held 147 modules and 124 quizzes. This table describes isolated draft copies after adding missing checkpoints and separating the two CSF gates. No live course was unpublished or edited. Repeated counts original checkpoints with one distinct prompt. New drafts includes both unapproved replacements and additional checkpoints. Valid rubrics pass structural checks including the 100-point sum. A structural pass does not assess instructional quality.",
+    "The December 15 catalog held 147 modules, 124 quizzes and 513 assignments and projects. The isolated draft copies received missing checkpoints, separate CSF gates, a revised N8N finale order and two additional projects for the library and gallery. No live course was unpublished or edited. Repeated counts original checkpoints with one distinct prompt. New drafts includes both unapproved replacements and additional checkpoints. Valid rubrics pass structural checks including the 100-point sum. A structural pass does not assess instructional quality.",
     "",
     "|Course|Missions|Modules|Sessions|Quizzes|Repeated|New drafts|Assignments and projects|Valid rubrics|Draft issues|",
     "|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|", ...quality,"",

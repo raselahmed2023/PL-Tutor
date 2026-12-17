@@ -1,5 +1,6 @@
 import "./load-env";
 import { checkpointTitle, reviewBank } from "./review-bank";
+import { catalogProject, wayfindingProject } from "./project-briefs";
 import { readingQuiz, writingQuiz } from "./demo-questions";
 import { createHash } from "node:crypto";
 import { eq, or, sql } from "drizzle-orm";
@@ -7085,12 +7086,6 @@ const productionCourses: SeedCourse[] = [
             "Without evals, tracing and cost controls, AI agents silently drift, degrade or burn budget.",
             "Instrument an AI workflow with traces, automated evals and cost-aware model routing.",
           ),
-          quizItem("Module 06 Quiz: Deployment, Security, Evals & Career Finale"),
-          capstoneItem(
-            "Project 05: AI Customer Support Agent",
-            "Build and deploy a production-ready AI customer support agent with knowledge-grounded RAG, tool integrations, ticket triage/escalation, guardrails, human handoff, observability, automated evals, cost controls and documentation. Submit repository/workflow files, live demo, architecture diagram and evaluation/cost report.",
-            ["Production architecture and deployment", "RAG accuracy, citations and eval results", "Security, guardrails and escalation UX", "Observability, cost optimization and documentation", "Demo and architecture defense"],
-          ),
           classItem(
             "Class 24: Capstone Demo, Portfolio & Career/Research Prep",
             [
@@ -7105,6 +7100,12 @@ const productionCourses: SeedCourse[] = [
             ],
             "Candidates who present clear architecture stories, measurable evals and polished case studies stand out in AI automation roles and research applications.",
             "Present the capstone, publish portfolio case studies and prepare for AI engineering interviews or research/study-abroad applications.",
+          ),
+          quizItem("Module 06 Quiz: Deployment, Security, Evals & Career Finale"),
+          capstoneItem(
+            "Project 05: AI Customer Support Agent",
+            "Build and deploy a production-ready AI customer support agent with knowledge-grounded RAG, tool integrations, ticket triage/escalation, guardrails, human handoff, observability, automated evals, cost controls and documentation. Submit repository/workflow files, live demo, architecture diagram and evaluation/cost report.",
+            ["Production architecture and deployment", "RAG accuracy, citations and eval results", "Security, guardrails and escalation UX", "Observability, cost optimization and documentation", "Demo and architecture defense"],
           ),
           mockItem(
             "MOCK INTERVIEW: Professor Tou Live Voice",
@@ -8042,6 +8043,7 @@ const productionCourses: SeedCourse[] = [
             ["Spatial legibility", "Grid and typography", "Color and material coherence"],
           ),
           quizItem("Architectural Composition Checkpoint"),
+          projectItem(wayfindingProject.title, wayfindingProject.prompt, wayfindingProject.rubric.map(r=>r.criterion)),
         ],
       },
       {
@@ -8149,7 +8151,7 @@ async function seedDemo(tx: Tx) {
   });
   await tx.insert(quizzes).values({ moduleItemId: writingGate, questionBank: writingQuiz, passThreshold: 90 });
   const project = await putItem({
-    moduleId: writing, orderIndex: 4, itemType: "project", title: "Reconcile a catalog import", targetDurationMinutes: 45,
+    moduleId: writing, orderIndex: 4, itemType: "project", title: catalogProject.title, targetDurationMinutes: 45,
   });
   const capstone = await putItem({
     moduleId: writing, orderIndex: 5, itemType: "capstone", title: "Publish a library circulation report", targetDurationMinutes: 60,
@@ -8162,8 +8164,7 @@ async function seedDemo(tx: Tx) {
     },
     {
       moduleItemId: project, courseId: demo.id, type: "module_project",
-      prompt: "Build an import that accepts valid copies, flags duplicate IDs and quarantines malformed loan dates. Include a five-row sample with one duplicate and one invalid date. Submit the SQL, accepted and rejected row counts, and a short explanation of how a rerun avoids duplicating records.",
-      rubric: [{ criterion: "Valid typed staging and sample input", points: 25 }, { criterion: "Correct duplicate and date checks", points: 35 }, { criterion: "Idempotent rerun", points: 25 }, { criterion: "Reconciled counts and explanation", points: 15 }],
+      prompt: catalogProject.prompt, rubric: catalogProject.rubric,
     },
     {
       moduleItemId: capstone, courseId: demo.id, type: "final_capstone",

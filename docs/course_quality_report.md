@@ -1,6 +1,6 @@
 # Course quality review
 
-The December 15 catalog held 147 modules and 124 quizzes. This table describes isolated draft copies after adding missing checkpoints and separating the two CSF gates. No live course was unpublished or edited. Repeated counts original checkpoints with one distinct prompt. New drafts includes both unapproved replacements and additional checkpoints. Valid rubrics pass structural checks including the 100-point sum. A structural pass does not assess instructional quality.
+The December 15 catalog held 147 modules, 124 quizzes and 513 assignments and projects. The isolated draft copies received missing checkpoints, separate CSF gates, a revised N8N finale order and two additional projects for the library and gallery. No live course was unpublished or edited. Repeated counts original checkpoints with one distinct prompt. New drafts includes both unapproved replacements and additional checkpoints. Valid rubrics pass structural checks including the 100-point sum. A structural pass does not assess instructional quality.
 
 |Course|Missions|Modules|Sessions|Quizzes|Repeated|New drafts|Assignments and projects|Valid rubrics|Draft issues|
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
@@ -8,18 +8,18 @@ The December 15 catalog held 147 modules and 124 quizzes. This table describes i
 |PL-AIML-301|4|5|9|5|4|5|8|8|15|
 |PL-AISD-402|5|15|42|15|15|15|22|22|57|
 |PL-ARA-101|6|12|90|12|12|12|97|97|102|
-|PL-ART-102|3|4|4|4|3|4|4|4|9|
+|PL-ART-102|3|4|4|4|3|4|5|5|8|
 |PL-CHN-101|6|12|90|12|12|12|97|97|102|
 |PL-CSF-101|5|6|18|6|5|6|13|13|25|
 |PL-CYB-201|14|14|52|14|5|14|23|23|67|
 |PL-DA-101|3|5|9|5|4|5|6|6|14|
-|PL-DEMO-101|1|2|2|2|0|1|2|2|7|
+|PL-DEMO-101|1|2|2|2|0|1|3|3|6|
 |PL-DSA-101|3|4|8|4|4|4|6|6|15|
 |PL-ENG-101|4|8|60|8|8|8|65|65|69|
 |PL-FDE-201|11|11|33|11|4|11|19|19|48|
 |PL-FIN-101|1|3|12|3|3|3|6|6|15|
 |PL-FSAI-201|5|7|12|7|5|7|7|7|19|
-|PL-N8N-201|3|6|24|6|6|6|10|10|34|
+|PL-N8N-201|3|6|24|6|6|6|10|10|33|
 |PL-TUR-101|6|12|90|12|12|12|97|97|102|
 
 ## Review findings by module and lesson
@@ -322,7 +322,6 @@ All courses require editorial review. The publication check recomputes the revis
 
 ### PL-ART-102
 
-- shared path — add an applied module or mission project.
 - Swiss Grids & Visual Hierarchy / Class 01: Swiss Grid Systems & Modular Layouts — missing video.
 - Swiss Grids & Visual Hierarchy / Grid Systems Checkpoint — review the draft questions and confirm their educational accuracy.
 - Islamic Geometric Tessellations / Class 02: Islamic Geometric Patterns & Girih Construction — missing video.
@@ -554,7 +553,6 @@ All courses require editorial review. The publication check recomputes the revis
 
 ### PL-DEMO-101
 
-- shared path — add an applied module or mission project.
 - Read relational data / Relate books, readers and loans — review teaching language, topic coverage and playlist quality.
 - Read relational data / Relate books, readers and loans — confirm teaching language and approve _2t18Hy9Z0Y
 - Read relational data / Relational query checkpoint — supply 20 distinct questions with answer keys, explanations, objectives, topic, skill and difficulty. Set 20 minutes and 90%.
@@ -745,7 +743,6 @@ All courses require editorial review. The publication check recomputes the revis
 
 ### PL-N8N-201
 
-- Deployment, Security, Evals & Career Finale — place a quiz after the final teaching session.
 - AI Foundations & Automation Mindset / Class 01: LLMs, Capabilities & Failure Modes — missing video.
 - AI Foundations & Automation Mindset / Class 02: Prompt Engineering & Structured Outputs — review teaching language, topic coverage and playlist quality.
 - AI Foundations & Automation Mindset / Class 02: Prompt Engineering & Structured Outputs — confirm teaching language and approve FQNUkIxzrpo
@@ -777,8 +774,8 @@ All courses require editorial review. The publication check recomputes the revis
 - Deployment, Security, Evals & Career Finale / Class 21: Self-Hosting, Docker & Production Config — missing video.
 - Deployment, Security, Evals & Career Finale / Class 22: Security, Guardrails & Prompt Defense — missing video.
 - Deployment, Security, Evals & Career Finale / Class 23: Observability, Evals & Cost Optimization — missing video.
-- Deployment, Security, Evals & Career Finale / Module 06 Quiz: Deployment, Security, Evals & Career Finale — review the draft questions and confirm their educational accuracy.
 - Deployment, Security, Evals & Career Finale / Class 24: Capstone Demo, Portfolio & Career/Research Prep — missing video.
+- Deployment, Security, Evals & Career Finale / Module 06 Quiz: Deployment, Security, Evals & Career Finale — review the draft questions and confirm their educational accuracy.
 
 ### PL-TUR-101
 
