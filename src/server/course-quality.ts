@@ -23,8 +23,19 @@ export const assignmentKinds = {
   assignment: "optional_assignment", project: "module_project", capstone: "final_capstone",
 } as const;
 
-export function validTeachingLanguage(code: string, language: unknown) {
+export function validTeachingLanguage(code: string, language: unknown, metadata?: {
+  englishFallback?: unknown; videoId?: unknown; languageConfirmed?: unknown; defaultAudioLanguage?: unknown;
+} | null) {
   if (typeof language !== "string") return false;
+  // An English proposal is scoped to the exact course and officially verified audio track.
+  // Manual uploads, regular sourcing and direct dead-link swaps keep their original policy.
+  if (/^PL-(TUR|ARA|CHN)-101$/.test(code) && /^(en|english)$/i.test(language)) {
+    const proof = metadata?.englishFallback;
+    return !!proof && typeof proof === "object" && "courseCode" in proof && proof.courseCode === code &&
+      "videoId" in proof && typeof proof.videoId === "string" && proof.videoId === metadata?.videoId &&
+      metadata.languageConfirmed === true && typeof metadata.defaultAudioLanguage === "string" &&
+      /^en(?:[-_]|$)/i.test(metadata.defaultAudioLanguage);
+  }
   return /^PL-(TUR|ARA|CHN)-/.test(code)
     ? /^(bn|bangla|bengali)$/i.test(language)
     : /^(en|english|hi|hindi|bn|bangla|bengali)$/i.test(language);
@@ -157,7 +168,7 @@ export function inspectCurriculum({ course, missions, modules, lessons }: Curric
             !Number.isInteger(start) || !Number.isInteger(end) || start < 0 || start >= end || end > video.duration) {
           issues.push(label + "unverified, broken or invalid video " + video.id);
         }
-        if (!data?.approvedAt || data.languageConfirmed !== true || !validTeachingLanguage(course.code, data.language) ||
+        if (!data?.approvedAt || data.languageConfirmed !== true || !validTeachingLanguage(course.code, data.language, data) ||
             !matchesTeachingAudio(data.defaultAudioLanguage, data.language)) {
           issues.push(label + "confirm teaching language and approve " + video.id);
         }
@@ -217,6 +228,7 @@ export async function courseQuality(id: string, executor: Pick<typeof db, "selec
           check.detail.embeddable !== true || check.detail.privacyStatus !== "public" ||
           hasRegionLimits(check.detail.regionRestriction) ||
           !matchesTeachingAudio(check.detail.defaultAudioLanguage,video.metadata?.language) ||
+          (video.metadata?.englishFallback && !check.detail.defaultAudioLanguage) ||
           check.detail.durationSeconds !== video.duration || check.detail.title !== video.title) {
         issues.push(lesson.module + " / " + lesson.title + " — live verification failed or metadata changed for " + video.id);
       }

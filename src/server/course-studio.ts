@@ -107,8 +107,8 @@ async function applyVideo(tx: Tx, lesson: Lesson, change: Extract<StudioChange, 
 
 async function approveVideos(tx: Tx, report: CourseReview, lesson: Lesson, languages: string[], adminId: string) {
   if (!lesson.videos.length || lesson.videos.length !== languages.length ||
-      languages.some(language => !validTeachingLanguage(report.course.code, language))) {
-    throw new StudioError("Confirm an eligible teaching language for each video. Bangla-medium lessons require Bangla instruction.");
+      languages.some((language, i) => !validTeachingLanguage(report.course.code, language, lesson.videos[i].metadata))) {
+    throw new StudioError("Confirm the teaching language. Bangla-medium lessons allow English only for verified beginner fallback proposals.");
   }
   const approvedAt = new Date().toISOString();
   for (const [i, video] of lesson.videos.entries()) {

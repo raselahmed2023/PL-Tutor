@@ -25,7 +25,17 @@ export interface VideoMetadata {
   language: string; languageConfirmed: boolean; embeddable: boolean; privacyStatus: string;
   available: boolean; verifiedAt: string; coverage: number; score: number;
 }
-type Candidate = VideoMetadata & { matchedBullets: number[]; estimated: true; evidence: Record<string,number> };
+export interface ReviewEvidence {
+  matchedBullets: number[];
+  focus: boolean;
+  episode?: { playlistId: string; position: number };
+}
+export interface ReviewPass {
+  audio?: "bn" | "en";
+  match(detail: VideoMetadata): ReviewEvidence | null;
+}
+type Candidate = VideoMetadata & { matchedBullets: number[]; estimated: true; evidence: Record<string,number>;
+  focus?: boolean; episode?: ReviewEvidence["episode"] };
 export type FallbackSuggestion = VideoMetadata & { youtubeVideoId: string };
 export interface VideoAuditResult {
   videoId: string; available: boolean; detail?: VideoMetadata;
@@ -91,6 +101,7 @@ function words(value: string) {
   const raw = value.normalize("NFKC").toLowerCase().match(/[\p{L}\p{M}\p{N}#+]+/gu) ?? [];
   return [...new Set(raw.filter(w => !stop.has(w) && !/^\d+$/.test(w)).map(w => w.replace(/([a-z]{3,})s$/, "$1")))];
 }
+export { words as topicWords };
 function target(request: ClassSourcingRequest) {
   const subject = (request.courseCode ?? "") + " " + (request.courseTitle ?? "");
   if (/PL-TUR-|turkish|তুর্কি/i.test(subject)) return { name: "Turkish তুর্কি", pattern: /turkish|türkçe|তুর্কি|তুর্কী/i };
@@ -130,13 +141,15 @@ export function buildSearchQuery(request: ClassSourcingRequest, pool: Pool) {
   return [context, request.difficulty?.slice(0,25), format, languages[pool]].filter(Boolean).join(" ");
 }
 
-export function scoreVideo(detail: VideoMetadata, request: ClassSourcingRequest): Candidate | null {
+export function scoreVideo(detail: VideoMetadata, request: ClassSourcingRequest, review?: ReviewPass): Candidate | null {
   if (!detail.available || detail.durationSeconds < 120) return null;
   const subject = target(request);
-  const required = subject ? "bn" : languageCode(request.requiredLanguage);
+  const fallback = review?.audio === "en" && /^PL-(ARA|CHN|TUR)-101$/.test(request.courseCode ?? "");
+  const required = subject ? (fallback ? "en" : "bn") : languageCode(request.requiredLanguage);
   const lang = languageCode(detail.language);
   if (required && lang !== required || !lang && detail.defaultAudioLanguage) return null;
-  if (subject && !subject.pattern.test(detail.title + " " + detail.channelTitle)) return null;
+  if (review && (!detail.languageConfirmed || detail.regionRestriction || detail.durationSeconds <= 180 ||
+      /#shorts?\b|\b(?:youtube shorts|tiktok|clickbait|prank|reaction video|gone viral|giveaway|guaranteed|no clickbait|earn money|get rich|you won't believe|watch till the end|secret trick|overnight|in one day)\b|মাত্র \d+ দিনে|রাতারাতি|😱/i.test(detail.title))) return null;
   if (/interview questions|technical mcqs|job interview|mock test/i.test(detail.title) &&
       !/interview|mock test/i.test(request.title)) return null;
   if (/\bexcel\b/i.test(request.title) && (!/\bexcel\b/i.test(detail.title) ||
@@ -153,9 +166,12 @@ export function scoreVideo(detail: VideoMetadata, request: ClassSourcingRequest)
       if (topic.test(detail.title) && !topic.test(syllabus)) return null;
     }
   }
+  const aligned = review?.match(detail);
+  if (review && !aligned) return null;
+  if (subject && !subject.pattern.test(detail.title + " " + detail.channelTitle) && !aligned?.episode) return null;
   const haystack = new Set(words(detail.title + " " + detail.description.slice(0,3000)));
   const bullets = request.topicBullets?.length ? request.topicBullets : [request.title];
-  const matchedBullets = bullets.flatMap((bullet, index) => {
+  const matchedBullets = aligned?.matchedBullets ?? bullets.flatMap((bullet, index) => {
     const tokens = words(bullet);
     const hits = tokens.filter(token => haystack.has(token));
     return tokens.length && hits.length >= Math.min(4, Math.ceil(tokens.length * 0.55)) ? [index] : [];
@@ -164,7 +180,7 @@ export function scoreVideo(detail: VideoMetadata, request: ClassSourcingRequest)
   if (!coverage) return null;
   const titleWords = new Set(words(detail.title));
   const relevant = words([request.title, ...bullets].join(" "));
-  if (!relevant.some(token => titleWords.has(token))) return null;
+  if (!aligned && !relevant.some(token => titleWords.has(token))) return null;
   const trusted = /MIT OpenCourseWare|Stanford|Harvard|CS50|UC Berkeley|Carnegie Mellon|Princeton|NPTEL|Khan Academy|10 Minute School|Gate Smashers|freeCodeCamp|Anisul Islam|Learn with Sumit|Programming Hero|CodeWithHarry|Apna College|3Blue1Brown|StatQuest/i.test(detail.channelTitle ?? "");
   const age = detail.publishedAt ? Math.max(0, (Date.now() - Date.parse(detail.publishedAt)) / 31557600000) : 10;
   const goal = (request.targetDurationMinutes ?? 120) * 60;
@@ -176,16 +192,34 @@ export function scoreVideo(detail: VideoMetadata, request: ClassSourcingRequest)
     duration: 10 * Math.max(0, 1 - Math.abs(detail.durationSeconds - goal) / goal),
     freshness: 10 * Math.max(0, 1 - age / 12), language: detail.languageConfirmed ? 10 : lang ? 5 : 0,
   };
-  return { ...detail, coverage, score: Math.round(Object.values(evidence).reduce((a,b) => a + b,0)), matchedBullets, estimated:true, evidence };
+  return { ...detail, ...aligned, coverage, score: Math.round(Object.values(evidence).reduce((a,b) => a + b,0)), matchedBullets, estimated:true, evidence };
 }
 
 function covered(list: Candidate[]) { return new Set(list.flatMap(v => v.matchedBullets)); }
 function rank(list: Candidate[]) {
   return covered(list).size * 100 + list.reduce((s,v) => s + v.score, 0) / list.length;
 }
-function assemble(pool: Candidate[], min: number, max: number, minCount: number, needed: number) {
-  const single = pool.find(v => v.durationSeconds >= min && v.durationSeconds <= max && v.matchedBullets.length >= needed);
+function assemble(pool: Candidate[], min: number, max: number, minCount: number, needed: number, sequential = false) {
+  const single = pool.find(v => v.focus !== false && v.durationSeconds >= min && v.durationSeconds <= max && v.matchedBullets.length >= needed);
   if (single) return [single];
+  if (sequential) {
+    // Only contiguous, individually aligned episodes from one verified series may repeat a topic.
+    const runs: Candidate[][] = [];
+    const series = pool.filter(v => v.episode).sort((a,b) => a.episode!.position - b.episode!.position);
+    for (const first of series) {
+      const sequence = [first];
+      let seconds = first.durationSeconds;
+      for (let n = 1; n < 6; n++) {
+        const next = series.find(v => v.episode!.playlistId === first.episode!.playlistId &&
+          v.episode!.position === first.episode!.position + n);
+        if (!next || (seconds += next.durationSeconds) > max) break;
+        sequence.push(next);
+        if (sequence.length >= minCount && seconds >= min && sequence.some(v => v.focus) && covered(sequence).size >= needed)
+          runs.push([...sequence]);
+      }
+    }
+    if (runs.length) return runs.sort((a,b) => rank(b) - rank(a))[0];
+  }
   // Bounded search. Each additional chapter must cover at least one new syllabus bullet.
   let beam: Candidate[][] = [[]];
   const complete: Candidate[][] = [];
@@ -197,7 +231,8 @@ function assemble(pool: Candidate[], min: number, max: number, minCount: number,
       for (const v of pool.slice(0,32)) {
         if (seconds + v.durationSeconds > max || !v.matchedBullets.some(i => !before.has(i))) continue;
         const option = [...sequence,v];
-        if (n >= minCount && seconds + v.durationSeconds >= min && covered(option).size >= needed) complete.push(option);
+        if (n >= minCount && seconds + v.durationSeconds >= min && covered(option).size >= needed &&
+            option.some(item => item.focus !== false)) complete.push(option);
         else next.push(option);
       }
     }
@@ -220,8 +255,8 @@ export async function sourceClassVideos(request: ClassSourcingRequest) {
 }
 
 /** Both discovery paths use the same verification, topic, language and assembly gates. */
-export function selectClassVideos(request: ClassSourcingRequest, details: VideoAuditResult[], searched = details.length) {
-  const pools = searchPools(request);
+export function selectClassVideos(request: ClassSourcingRequest, details: VideoAuditResult[], searched = details.length, review?: ReviewPass) {
+  const pools = review?.audio ? [review.audio] : searchPools(request);
   const excluded = new Set(request.excludeVideoIds);
   const moduleWords = words(request.moduleTitle ?? "");
   const moduleFit = (v: Candidate) => {
@@ -231,7 +266,7 @@ export function selectClassVideos(request: ClassSourcingRequest, details: VideoA
   const candidates = details.flatMap(({ available, videoId, detail }) =>
     available && detail && !excluded.has(videoId) &&
     hasVerifiedVideo({ ...detail }, videoId, detail.title, detail.durationSeconds)
-      ? scoreVideo(detail,request) ?? [] : [])
+      ? scoreVideo(detail,request,review) ?? [] : [])
     .sort((a,b) => b.score - a.score || b.coverage - a.coverage || moduleFit(b) - moduleFit(a));
   const total = request.topicBullets?.length || 1;
   const minutes = request.targetDurationMinutes || 120;
@@ -240,12 +275,14 @@ export function selectClassVideos(request: ClassSourcingRequest, details: VideoA
   const max = standard ? 7200 : minutes * 69;
   const eligible = candidates.filter(v => {
     if (!v.languageConfirmed || v.regionRestriction) return false;
+    if (review) return v.durationSeconds <= max;
     const focal = words([request.title, ...v.matchedBullets.map(i=>request.topicBullets?.[i])].join(" "));
     const title = new Set(words(v.title));
     const common = new Set(["ai","ml","data","system","tool","first","code","new","problem","project","build"]);
     return focal.some(w => !common.has(w) && title.has(w));
   });
-  const select = (list: Candidate[]) => assemble(list,min,max,standard ? 3 : 2,Math.ceil(total * 0.5));
+  const needed = review ? Math.min(total, total <= 6 ? 2 : 3) : Math.ceil(total * 0.5);
+  const select = (list: Candidate[]) => assemble(list,min,max,standard ? 3 : 2,needed,!!review?.audio);
   const qualified = pools.map(code => select(eligible.filter(v => v.language === languages[code]))).filter(list => list.length);
   const videos = qualified.sort((a,b) => rank(b) - rank(a))[0] ?? select(eligible);
   const backups = eligible.filter(v => !videos.includes(v) && v.durationSeconds <= max && v.coverage >= 0.25);

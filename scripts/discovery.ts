@@ -113,7 +113,10 @@ export function createDiscovery(directory: string) {
   }
 
   async function web(terms: string) {
-    const q = "site:youtube.com/watch " + clean(terms);
+    // Preserve our two generated phrases without allowing user-supplied search operators.
+    const bilingual = /^"([^"]+)" OR "([^"]+)"$/.exec(terms);
+    const q = "site:youtube.com/watch " + (bilingual
+      ? '("' + clean(bilingual[1]) + '" OR "' + clean(bilingual[2]) + '")' : clean(terms));
     let failed = false;
     for (const provider of ["serper", "tavily"] as const) {
       const key = keys[provider];
@@ -139,7 +142,7 @@ export function createDiscovery(directory: string) {
       for (const hit of hits) {
         if (!record(hit)) continue;
         const link = serper ? hit.link : hit.url;
-        const id = typeof link === "string" && extractVideoId(link);
+        const id = typeof link === "string" && !/\/shorts\//i.test(link) && extractVideoId(link);
         if (id) ids.add(id);
       }
       if (ids.size) return [...ids];

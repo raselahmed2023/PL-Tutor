@@ -7,6 +7,8 @@ import { fetchPlaylistItems, quotaDate, searchVideos, videoDetails, YouTubeError
 import { auditYouTubeVideos, buildSearchQuery, describeVideo, selectClassVideos, sourceClassVideos } from "../src/server/youtube-sourcer";
 import { createDiscovery, extractVideoId, normalizeLocalResults } from "../scripts/discovery";
 import { canSource, createWaterfall, playlistCache, sourceOptions } from "../scripts/video-waterfall";
+import { reviewPass, reviewQueries } from "../scripts/review-topics";
+import { validTeachingLanguage } from "../src/server/course-quality";
 import playlists from "../scripts/course-playlists.json";
 
 // The node test runner isolates files. No credentials, database or network are used.
@@ -109,7 +111,7 @@ const verifiedRow = (id: string, title: string, duration = "PT96M", language = "
   contentDetails: { duration }, status: { privacyStatus: "public", embeddable: true },
 });
 
-test("17 curated pools use distinct public identifiers per course and only Bangla hints for language tracks", () => {
+test("17 curated pools use distinct IDs and language tracks have Bangla and English options", () => {
   assert.equal(Object.keys(playlists).length, 17);
   for (const [slug, entries] of Object.entries(playlists)) {
     assert.ok(entries.length);
@@ -117,8 +119,8 @@ test("17 curated pools use distinct public identifiers per course and only Bangl
     for (const row of entries) {
       assert.match(row.id, /^[\w-]{10,80}$/);
       assert.ok(row.title && row.channel && ["hi","bn","en"].includes(row.language));
-      if (/^3-month-/.test(slug)) assert.equal(row.language, "bn");
     }
+    if (/^3-month-/.test(slug)) assert.deepEqual(new Set(entries.map(row => row.language)), new Set(["bn","en"]));
   }
 });
 
@@ -289,4 +291,112 @@ test("a malformed videos.list success cannot be saved as a completed check", asy
   t.mock.method(globalThis, "fetch", async () => Response.json({ items: [{ id: ids[0] }] }));
   await assert.rejects(flow.source(request, [fixturePlaylist]), /unavailable/);
   assert.equal(flow.stats.checked, 0);
+});
+
+const arabic = {
+  title: "Day 01: আরবি বর্ণমালা পরিচিতি: ২৮টি অক্ষর", courseCode: "PL-ARA-101", targetDurationMinutes: 45,
+  topicBullets: ["আরবি বর্ণমালা পরিচিতি: ২৮টি অক্ষর — সক্রিয় আরবি উচ্চারণ ও ব্যবহার অনুশীলন",
+    "অক্ষরের রূপ: আলাদা, শুরু, মধ্য, শেষ", "হরকত: ফাতহা, কাসরা, দাম্মা",
+    "সংযুক্ত অক্ষর ও অ-সংযোগকারী", "গলার অক্ষর ও উচ্চারণের স্পষ্টতা", "লিপি ও হরকত পাঠ ড্রিল"],
+};
+
+test("retry-review selects only machine review records, even in force retry mode", () => {
+  const review = { status: "needs_review", searched: 25, candidates: [] };
+  const flags = sourceOptions(["--retry-review", "--providers=playlist,web", "--retry", "--dry-run"]);
+  assert.equal(flags.retryReview, true);
+  assert.equal(flags.allowSearch, false);
+  assert.equal(canSource(review, false, true), true);
+  assert.equal(canSource({ ...review, status: "review" }, false, true), true);
+  assert.equal(canSource(review, true, true), false);
+  for (const protectedRecord of [null, { ...review, protected: true }, { ...review, reference: "editor" },
+    { ...review, status: "selected" }, { ...review, status: "approved" }, { ...review, status: "pending" },
+    { status: "needs_review", reason: "Review the changed lesson and its videos." }])
+    assert.equal(canSource(protectedRecord, false, true), false);
+  assert.throws(() => sourceOptions(["--retry-review=false"]));
+});
+
+test("bilingual phrases reach Serper with scoped OR, and split queries preserve technical identifiers", async t => {
+  const [q] = reviewQueries(arabic);
+  assert.equal(q, '"আরবি বর্ণমালা" OR "Arabic alphabet Bangla"');
+  assert.match(reviewQueries({ courseCode:"PL-CHN-101", title:"Day 02: চার টোন ও নিউট্রাল টোন ড্রিল" })[0], /Chinese pinyin tones Bangla/);
+  assert.match(reviewQueries({ courseCode:"PL-TUR-101", title:"Day 03: ২-মুখী স্বরসঙ্গতি: a\/e ও মৌলিক নিয়ম" })[0], /Turkish grammar vowel harmony Bangla/);
+  assert.match(reviewQueries(arabic, "en")[0], /Arabic alphabet.*beginner.*English/);
+  const split = reviewQueries({ courseCode: "PL-AIE-401", title: "Class 01: LLM, RAG, MCP, Agent, Fine-Tuning & Quantization" });
+  assert.equal(split.length, 3);
+  assert.ok(split.every(text => text.length < 80));
+  assert.match(split.join(" "), /LLM RAG.*MCP Agent.*Fine-Tuning Quantization/);
+  assert.match(reviewQueries({ title: "C++, FP&A, CI/CD & Q/K/V" }).join(" "), /C\+\+.*FP&A.*CI\/CD.*Q\/K\/V/);
+  const dir = mkdtempSync(join(tmpdir(), "pl-review-web-"));
+  const prior = process.env.SERPER_API_KEY;
+  process.env.SERPER_API_KEY = "fixture";
+  t.after(() => {
+    rmSync(dir, { recursive: true, force: true });
+    if (prior === undefined) delete process.env.SERPER_API_KEY; else process.env.SERPER_API_KEY = prior;
+  });
+  t.mock.method(globalThis, "fetch", async (_url: string, options: RequestInit) => {
+    assert.equal(JSON.parse(String(options.body)).q, "site:youtube.com/watch (" + q + ")");
+    return Response.json({ organic: [{ link: "https://youtube.com/shorts/" + ids[0] }, { link: "https://youtube.com/watch?v=" + ids[1] }] });
+  });
+  assert.deepEqual(await createDiscovery(dir).web(q), [ids[1]]);
+});
+
+test("Bangla discovery precedes any English fallback and an outage remains retryable", async t => {
+  const bn = { ...fixturePlaylist, id: "PLfixtureBangla", language: "bn" };
+  const en = { ...fixturePlaylist, id: "PLfixtureEnglish" };
+  const cache = new Map([[bn.id, [ids[0]]], [en.id, [ids[1]]]]);
+  const stats = { webConfigured: true, failures: 0 };
+  const opts = sourceOptions(["--retry-review","--providers=playlist,web"]);
+  let state = "bangla";
+  const discovery = { stats, web: async () => {
+    if (state === "failed") stats.failures++;
+    return state === "bangla" ? [ids[2]] : [];
+  }, local: async () => [] };
+  const fetched: string[] = [];
+  t.mock.method(globalThis, "fetch", async (url: URL) => {
+    assert.equal(url.pathname, "/youtube/v3/videos");
+    const batch = url.searchParams.get("id")!.split(",");
+    fetched.push(...batch);
+    return Response.json({ items: batch.map(id => verifiedRow(id, id === ids[0] ? "Arabic travel vocabulary" :
+      "Arabic alphabet isolated initial medial final letter forms for beginners", "PT40M", id === ids[1] ? "en" : "bn")) });
+  });
+  for (state of ["bangla", "failed", "fallback"]) {
+    fetched.length = 0;
+    const selection = await createWaterfall(opts, cache, discovery).source(arabic, [en, bn]);
+    assert.equal(selection.incomplete, state === "failed");
+    assert.equal(fetched.includes(ids[1]), state === "fallback");
+    if (state === "failed") { assert.equal(selection.videos.length, 0); continue; }
+    const first = selection.videos[0];
+    assert.equal(first.language, state === "bangla" ? "Bangla" : "English");
+    assert.equal(validTeachingLanguage(arabic.courseCode, first.language, first), true);
+    if (state === "fallback") {
+      assert.equal(validTeachingLanguage(arabic.courseCode, "English"), false);
+      assert.equal(validTeachingLanguage("PL-TUR-101", "English", first), false);
+      assert.equal(validTeachingLanguage(arabic.courseCode, "English", { ...first, defaultAudioLanguage: "" }), false);
+    }
+  }
+});
+
+test("sequential language fallback requires verified topical evidence and preserves source order", () => {
+  const episodes = new Map(ids.map((id,i) => [id,{ playlistId: fixturePlaylist.id, position: i+1 }]));
+  const rows = ["Arabic alphabet", "Arabic alphabet", "Arabic isolated initial medial final letter forms"].map((topic, i) => {
+    const row = verifiedRow(ids[i], "Lesson " + (i+1), "PT14M", "bn");
+    return describeVideo({ ...row, snippet: { ...row.snippet, description: topic } });
+  });
+  const pass = reviewPass(arabic, episodes, "bn");
+  const select = (items: typeof rows) => selectClassVideos(arabic, items, items.length, pass).videos;
+  assert.deepEqual(select([...rows].reverse()).map(v => v.videoId), ids.slice(0,3));
+  assert.equal(select([rows[0],describeVideo(verifiedRow(ids[1],"Lesson 2: Sports news","PT14M","bn")),rows[2]]).length, 0);
+  assert.equal(select([rows[0],describeVideo(verifiedRow(ids[1],"Arabic alphabet #shorts","PT14M","bn")),rows[2]]).length, 0);
+});
+
+test("second pass accepts strong two-bullet evidence but rejects clickbait, noise and weak alignment", () => {
+  const lesson = { title: "Excel Pivot Tables & Slicers", topicBullets: ["Pivot tables", "Slicers", "Lookup functions",
+    "Descriptive statistics", "Conditional aggregation", "Data validation"], targetDurationMinutes: 120 };
+  const select = (name: string, retry = true) => selectClassVideos(lesson, [describeVideo(verifiedRow(ids[0],name))], 1,
+    retry ? reviewPass(lesson,new Map()) : undefined).videos;
+  const name = "Excel Pivot Tables and Slicers tutorial";
+  assert.equal(select(name, false).length, 0);
+  assert.equal(select(name).length, 1);
+  for (const invalid of ["Excel pivot tables", name + " #shorts", name + " guaranteed giveaway", "Data mining " + name])
+    assert.equal(select(invalid).length, 0);
 });

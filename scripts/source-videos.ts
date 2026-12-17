@@ -31,7 +31,7 @@ async function save(lesson: Lesson, result: Selection, fingerprint: string) {
   const { videos, fallbackSuggestions, coverage, candidates, searched, incomplete } = result;
   if (videos.length && (!validPlaylist(item.targetDurationMinutes, result.totalDurationSeconds, videos.length,
     item.itemType === "conceptual_session") || [...videos, ...fallbackSuggestions].some(v =>
-      !v.languageConfirmed || !validTeachingLanguage(course.code, v.language)))) throw Error("Verification invariant");
+      !v.languageConfirmed || !validTeachingLanguage(course.code, v.language, v)))) throw Error("Verification invariant");
   return db.transaction(async tx => {
     const [current] = await tx.select(fields).from(moduleItems).innerJoin(modules, eq(modules.id, moduleItems.moduleId))
       .innerJoin(courses, eq(courses.id, modules.courseId)).where(eq(moduleItems.id, item.id)).for("update");
@@ -47,12 +47,12 @@ async function save(lesson: Lesson, result: Selection, fingerprint: string) {
       })));
     }
     const sourcing = {
-      ...item.sourcing, status: videos.length ? "selected" : incomplete ? "pending" : "needs_review",
+      ...item.sourcing, status: videos.length ? "selected" : incomplete && !result.retryReview ? "pending" : "needs_review",
       reason: videos.length ? "Metadata estimate. Confirm teaching quality and coverage." :
         incomplete ? "Discovery incomplete. Retry when providers recover." :
           "No verified playlist met topic, language and duration criteria.",
       checkedAt: new Date().toISOString(), coverage, searched, candidates, backups: fallbackSuggestions,
-      waterfall: incomplete ? null : fingerprint,
+      ...(result.retryReview ? { reviewPass: incomplete ? null : fingerprint } : { waterfall: incomplete ? null : fingerprint }),
     };
     await tx.update(moduleItems).set({ sourcing }).where(eq(moduleItems.id, item.id));
     return true;
@@ -93,15 +93,15 @@ async function main() {
     for (const lesson of scope) {
       const { course, mod, item } = lesson;
       const s = item.sourcing;
-      if (!canSource(s, filled.has(item.id))) {
+      if (!canSource(s, filled.has(item.id), options.retryReview)) {
         totals.protected++;
         continue;
       }
       const request = classRequest(course, mod, item);
       const playlists = pools[course.slug] ?? [];
-      const fingerprint = curriculumRevision({ version: 1, request, playlists, providers: options.enabled,
+      const fingerprint = curriculumRevision({ version: options.retryReview ? 2 : 1, request, playlists, providers: options.enabled,
         search: options.allowSearch, web: discovery.stats.webConfigured, held: s?.held });
-      if (!options.retry && s?.waterfall === fingerprint) { totals.resumedPast++; continue; }
+      if (!options.retry && (options.retryReview ? s?.reviewPass : s?.waterfall) === fingerprint) { totals.resumedPast++; continue; }
       if (totals.attempted >= options.limit) break;
       const result = await source({ ...request, excludeVideoIds: [...used] }, playlists);
       totals.attempted++;
@@ -118,7 +118,7 @@ async function main() {
       const outcome = result.videos.length ? "selected" : result.incomplete ? "retryable" : "review";
       totals[outcome]++;
       console.log(course.code, item.title, outcome, result.coverage.matched + "/" + result.coverage.total,
-        "bullets", result.videos.map(v => v.videoId).join(" "));
+        "bullets", result.videos.map(v => v.videoId + " (" + v.language + ") " + v.title).join(" | "));
     }
     if (totals.retryable || totals.changed) process.exitCode = 2;
   } finally {

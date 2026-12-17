@@ -6,6 +6,7 @@ import {
 import {
   buildSearchQuery, describeVideo, searchPools, selectClassVideos, type ClassSourcingRequest, type VideoAuditResult,
 } from "../src/server/youtube-sourcer";
+import { languageSubject, reviewPass, reviewQueries, type Episode } from "./review-topics";
 
 export interface Playlist { id: string; language: string; title: string; channel: string }
 export const providers = ["playlist", "web", "local"] as const;
@@ -18,12 +19,14 @@ interface Discovery {
 interface Origin { provider: Provider | "search"; playlistId?: string }
 
 /** Course Studio also uses needs_review when an editor removes the last video. */
-export function canSource(sourcing: Record<string, unknown> | null, hasVideo: boolean) {
-  if (hasVideo) return false;
+export function canSource(sourcing: Record<string, unknown> | null, hasVideo: boolean, retryReview = false) {
+  if (hasVideo || sourcing?.protected) return false;
+  const review = sourcing?.status === "needs_review" || sourcing?.status === "review";
+  if (retryReview && !review) return false;
   if (!sourcing || !Object.keys(sourcing).length) return true;
   if (sourcing.reference || sourcing.rationale || sourcing.approvedAt || sourcing.approvedBy || sourcing.coverageConfirmed) return false;
   return sourcing.status === "pending" ||
-    (sourcing.status === "needs_review" && typeof sourcing.searched === "number" && Array.isArray(sourcing.candidates));
+    (review && typeof sourcing.searched === "number" && Array.isArray(sourcing.candidates));
 }
 
 export function sourceOptions(args: string[]) {
@@ -42,11 +45,11 @@ export function sourceOptions(args: string[]) {
       const names = value.split(",");
       enabled = providers.filter(p => names.includes(p));
       if (enabled.length !== names.length) throw Error("Expected playlist,web,local or a subset");
-    } else if (!["--allow-yt-search","--dry-run","--retry"].includes(arg)) throw Error("Invalid source option");
+    } else if (!["--allow-yt-search","--dry-run","--retry","--retry-review"].includes(arg)) throw Error("Invalid source option");
   }
   if (course && codes.length) throw Error("Use a slug or course codes, not both");
   return { course, codes, limit, enabled, dryRun: seen.has("--dry-run"), retry: seen.has("--retry"),
-    allowSearch: seen.has("--allow-yt-search") };
+    retryReview: seen.has("--retry-review"), allowSearch: seen.has("--allow-yt-search") };
 }
 
 export function playlistCache(directory: string): PlaylistCache {
@@ -93,14 +96,21 @@ export function createWaterfall(
   const failedPlaylists = new Set<string>();
   const stats = { checked: 0, publicEmbeds: 0, failedPlaylists, searchStopped: "" };
 
-  async function source(request: ClassSourcingRequest, playlists: Playlist[]) {
-    const pools = searchPools(request);
+  async function pass(request: ClassSourcingRequest, playlists: Playlist[], audio?: "bn" | "en") {
+    const pools = audio ? [audio] : searchPools(request);
     const ids = new Map<string, Origin>();
+    const episodes = new Map<string, Episode>();
+    const review = options.retryReview ? reviewPass(request, episodes, audio) : undefined;
+    const queries = review ? reviewQueries(request, audio) : pools.map(pool => discoveryQuery(request, pool));
     const excluded = new Set(request.excludeVideoIds);
     const failures = discovery.stats.failures;
     let incomplete = false;
     function add(results: string[], origin: Origin) {
-      for (const id of results) if (/^[\w-]{11}$/.test(id) && !excluded.has(id) && !ids.has(id)) ids.set(id, origin);
+      for (const [index, id] of results.entries()) {
+        if (!/^[\w-]{11}$/.test(id) || excluded.has(id) || ids.has(id)) continue;
+        ids.set(id, origin);
+        if (audio && origin.playlistId) episodes.set(id, { playlistId: origin.playlistId, position: index + 1 });
+      }
     }
     async function verify() {
       const missing = [...ids.keys()].filter(id => !checked.has(id));
@@ -119,7 +129,7 @@ export function createWaterfall(
           if (check.available) stats.publicEmbeds++;
         }
       }
-      return selectClassVideos(request, [...ids.keys()].map(id => checked.get(id)!));
+      return selectClassVideos(request, [...ids.keys()].map(id => checked.get(id)!), ids.size, review);
     }
     let selection = selectClassVideos(request, []);
     for (const provider of options.enabled) {
@@ -138,7 +148,7 @@ export function createWaterfall(
         }
       } else {
         if (provider === "web" && !discovery.stats.webConfigured) continue;
-        for (const pool of pools) add(await discovery[provider](discoveryQuery(request, pool)), { provider });
+        for (const query of queries) add(await discovery[provider](query), { provider });
       }
       selection = await verify();
       if (selection.videos.length) break;
@@ -146,7 +156,7 @@ export function createWaterfall(
     if (options.allowSearch && !selection.videos.length && !stats.searchStopped) {
       for (const pool of pools) {
         try {
-          add(await searchVideos(discoveryQuery(request, pool), pool, meter), { provider: "search" });
+          add(await searchVideos(review ? queries[0] : discoveryQuery(request, pool), pool, meter), { provider: "search" });
         } catch (error) {
           if (!(error instanceof YouTubeError)) throw error;
           stats.searchStopped = error.kind;
@@ -155,11 +165,20 @@ export function createWaterfall(
       }
       selection = await verify();
     }
-    const withOrigin = <T extends { videoId: string }>(v: T) => ({ ...v, discovery: ids.get(v.videoId)! });
-    return { ...selection, videos: selection.videos.map(withOrigin),
+    const withOrigin = <T extends { videoId: string }>(v: T) => ({ ...v, discovery: ids.get(v.videoId)!,
+      ...(audio === "en" ? { englishFallback: { courseCode: request.courseCode, videoId: v.videoId } } : {}) });
+    return { ...selection, retryReview: options.retryReview, videos: selection.videos.map(withOrigin),
       fallbackSuggestions: selection.fallbackSuggestions.map(withOrigin),
       candidates: selection.candidates.map(withOrigin),
       incomplete: !selection.videos.length && (incomplete || !!stats.searchStopped || discovery.stats.failures > failures) };
+  }
+  async function source(request: ClassSourcingRequest, playlists: Playlist[]) {
+    if (!options.retryReview || !languageSubject(request)) return pass(request, playlists);
+    const primary = await pass(request, playlists, "bn");
+    if (primary.videos.length || primary.incomplete) return primary;
+    const fallback = await pass(request, playlists, "en");
+    return { ...fallback, searched: primary.searched + fallback.searched,
+      candidates: [...primary.candidates, ...fallback.candidates].slice(0, 5) };
   }
   return { source, meter, stats };
 }

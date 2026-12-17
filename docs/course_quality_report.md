@@ -4,22 +4,22 @@ The December 15 catalog held 147 modules, 124 quizzes and 513 assignments and pr
 
 |Course|Missions|Modules|Sessions|Quizzes|Repeated|New drafts|Assignments and projects|Valid rubrics|Draft issues|
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-|PL-AIE-401|6|22|76|22|21|22|31|31|108|
-|PL-AIML-301|4|5|9|5|4|5|8|8|15|
-|PL-AISD-402|5|15|42|15|15|15|22|22|57|
-|PL-ARA-101|6|12|90|12|12|12|97|97|102|
+|PL-AIE-401|6|22|76|22|21|22|31|31|212|
+|PL-AIML-301|4|5|9|5|4|5|8|8|22|
+|PL-AISD-402|5|15|42|15|15|15|22|22|124|
+|PL-ARA-101|6|12|90|12|12|12|97|97|105|
 |PL-ART-102|3|4|4|4|3|4|5|5|8|
 |PL-CHN-101|6|12|90|12|12|12|97|97|102|
-|PL-CSF-101|5|6|18|6|5|6|13|13|46|
-|PL-CYB-201|14|14|52|14|5|14|23|23|67|
-|PL-DA-101|3|5|9|5|4|5|6|6|14|
+|PL-CSF-101|5|6|18|6|5|6|13|13|60|
+|PL-CYB-201|14|14|52|14|5|14|23|23|85|
+|PL-DA-101|3|5|9|5|4|5|6|6|29|
 |PL-DEMO-101|1|2|2|2|0|1|3|3|6|
-|PL-DSA-101|3|4|8|4|4|4|6|6|15|
-|PL-ENG-101|4|8|60|8|8|8|65|65|69|
-|PL-FDE-201|11|11|33|11|4|11|19|19|48|
-|PL-FIN-101|1|3|12|3|3|3|6|6|15|
-|PL-FSAI-201|5|7|12|7|5|7|7|7|19|
-|PL-N8N-201|3|6|24|6|6|6|10|10|33|
+|PL-DSA-101|3|4|8|4|4|4|6|6|19|
+|PL-ENG-101|4|8|60|8|8|8|65|65|86|
+|PL-FDE-201|11|11|33|11|4|11|19|19|73|
+|PL-FIN-101|1|3|12|3|3|3|6|6|28|
+|PL-FSAI-201|5|7|12|7|5|7|7|7|22|
+|PL-N8N-201|3|6|24|6|6|6|10|10|45|
 |PL-TUR-101|6|12|90|12|12|12|97|97|102|
 
 ## Review findings by module and lesson
@@ -33,14 +33,25 @@ All courses require editorial review. The publication check recomputes the revis
 - Module 00: Must Know / Module 00: Must Know checkpoint — review the draft questions and confirm their educational accuracy.
 - Module 01: Machine Learning Foundations / Class 02: ML Landscape — Supervised, Unsupervised & Learning Workflow — review teaching language, topic coverage and playlist quality.
 - Module 01: Machine Learning Foundations / Class 02: ML Landscape — Supervised, Unsupervised & Learning Workflow — confirm teaching language and approve -g0iJjnO2_w
-- Module 01: Machine Learning Foundations / Class 03: Regression & Regularization — missing video.
+- Module 01: Machine Learning Foundations / Class 03: Regression & Regularization — review teaching language, topic coverage and playlist quality.
+- Module 01: Machine Learning Foundations / Class 03: Regression & Regularization — confirm teaching language and approve QpgJgiB8u7M
+- Module 01: Machine Learning Foundations / Class 03: Regression & Regularization — confirm teaching language and approve PAHui7lchMs
+- Module 01: Machine Learning Foundations / Class 03: Regression & Regularization — confirm teaching language and approve Aym1Gx2wVK4
+- Module 01: Machine Learning Foundations / Class 03: Regression & Regularization — confirm teaching language and approve btQWRNWRFJQ
 - Module 01: Machine Learning Foundations / Class 04: Tree Models & Classical ML — review teaching language, topic coverage and playlist quality.
 - Module 01: Machine Learning Foundations / Class 04: Tree Models & Classical ML — confirm teaching language and approve _L39rN6gz7Y
 - Module 01: Machine Learning Foundations / Class 04: Tree Models & Classical ML — confirm teaching language and approve SrZ6vifbmdc
 - Module 01: Machine Learning Foundations / Class 04: Tree Models & Classical ML — confirm teaching language and approve 3pkOMubnwA8
 - Module 01: Machine Learning Foundations / Class 04: Tree Models & Classical ML — confirm teaching language and approve zqQ_pi6j2jE
-- Module 01: Machine Learning Foundations / Class 05: Unsupervised Learning & Dimensionality Reduction — missing video.
-- Module 01: Machine Learning Foundations / Class 06: Self-Supervised, Contrastive & Representation Learning — missing video.
+- Module 01: Machine Learning Foundations / Class 05: Unsupervised Learning & Dimensionality Reduction — review teaching language, topic coverage and playlist quality.
+- Module 01: Machine Learning Foundations / Class 05: Unsupervised Learning & Dimensionality Reduction — confirm teaching language and approve YyXP7yCfOIU
+- Module 01: Machine Learning Foundations / Class 05: Unsupervised Learning & Dimensionality Reduction — confirm teaching language and approve wP1unM5Q0VI
+- Module 01: Machine Learning Foundations / Class 05: Unsupervised Learning & Dimensionality Reduction — confirm teaching language and approve uZTHYRM2SDc
+- Module 01: Machine Learning Foundations / Class 05: Unsupervised Learning & Dimensionality Reduction — confirm teaching language and approve 2VpKK_-o-xI
+- Module 01: Machine Learning Foundations / Class 06: Self-Supervised, Contrastive & Representation Learning — review teaching language, topic coverage and playlist quality.
+- Module 01: Machine Learning Foundations / Class 06: Self-Supervised, Contrastive & Representation Learning — confirm teaching language and approve i0vWOwrg2RI
+- Module 01: Machine Learning Foundations / Class 06: Self-Supervised, Contrastive & Representation Learning — confirm teaching language and approve MpdbFLXOOIw
+- Module 01: Machine Learning Foundations / Class 06: Self-Supervised, Contrastive & Representation Learning — confirm teaching language and approve WWcgHjuKVqA
 - Module 01: Machine Learning Foundations / Class 07: Ranking, ARIMA & Causal Inference — missing video.
 - Module 01: Machine Learning Foundations / Class 08: Reinforcement Learning & Explainable AI — missing video.
 - Module 01: Machine Learning Foundations / Module 01 Quiz: Machine Learning Foundations (90% Gate) — review the draft questions and confirm their educational accuracy.
@@ -50,8 +61,14 @@ All courses require editorial review. The publication check recomputes the revis
 - Module 02: Deep Learning and Neural Networks / Class 10: Backpropagation Math & Optimization — confirm teaching language and approve q8SA3rM6ckI
 - Module 02: Deep Learning and Neural Networks / Class 11: Normalization, Regularization & Training Stability — review teaching language, topic coverage and playlist quality.
 - Module 02: Deep Learning and Neural Networks / Class 11: Normalization, Regularization & Training Stability — confirm teaching language and approve P6sfmUTpUmc
-- Module 02: Deep Learning and Neural Networks / Class 12: CNNs, Detection & Segmentation — missing video.
-- Module 02: Deep Learning and Neural Networks / Class 13: LSTM, GRU & Sequence Modeling — missing video.
+- Module 02: Deep Learning and Neural Networks / Class 12: CNNs, Detection & Segmentation — review teaching language, topic coverage and playlist quality.
+- Module 02: Deep Learning and Neural Networks / Class 12: CNNs, Detection & Segmentation — confirm teaching language and approve GDx82IlsP74
+- Module 02: Deep Learning and Neural Networks / Class 12: CNNs, Detection & Segmentation — confirm teaching language and approve 5SKp6GVLXu0
+- Module 02: Deep Learning and Neural Networks / Class 12: CNNs, Detection & Segmentation — confirm teaching language and approve E3jK_hGzlcw
+- Module 02: Deep Learning and Neural Networks / Class 13: LSTM, GRU & Sequence Modeling — review teaching language, topic coverage and playlist quality.
+- Module 02: Deep Learning and Neural Networks / Class 13: LSTM, GRU & Sequence Modeling — confirm teaching language and approve FQGxPb0Tmx4
+- Module 02: Deep Learning and Neural Networks / Class 13: LSTM, GRU & Sequence Modeling — confirm teaching language and approve Akv3poqqwI4
+- Module 02: Deep Learning and Neural Networks / Class 13: LSTM, GRU & Sequence Modeling — confirm teaching language and approve o4ZVA0TuDRg
 - Module 02: Deep Learning and Neural Networks / Class 14: GNNs, PyTorch & TensorFlow — missing video.
 - Module 02: Deep Learning and Neural Networks / Module 02 Quiz: Deep Learning and Neural Networks (90% Gate) — review the draft questions and confirm their educational accuracy.
 - Module 03: Generative AI and the Transformer Architecture / Class 15: BPE, Embeddings & Tokenization — missing video.
@@ -63,53 +80,131 @@ All courses require editorial review. The publication check recomputes the revis
 - Module 04: How LLMs Generate Text / Class 19: Temperature, Top-k/Top-p, Beam Search & Logprobs — missing video.
 - Module 04: How LLMs Generate Text / Class 20: Constrained Decoding, Streaming & Hallucinations — missing video.
 - Module 04: How LLMs Generate Text / Module 04 Quiz: How LLMs Generate Text (90% Gate) — review the draft questions and confirm their educational accuracy.
-- Module 05: Modern LLM Architecture / Class 21: Flash Attention, Sliding Window, Attention Sinks & Mamba — missing video.
-- Module 05: Modern LLM Architecture / Class 22: MoE, GQA, MLA, SwiGLU & DeepSeek-V4 — missing video.
+- Module 05: Modern LLM Architecture / Class 21: Flash Attention, Sliding Window, Attention Sinks & Mamba — review teaching language, topic coverage and playlist quality.
+- Module 05: Modern LLM Architecture / Class 21: Flash Attention, Sliding Window, Attention Sinks & Mamba — confirm teaching language and approve UiX8K-xBUpE
+- Module 05: Modern LLM Architecture / Class 21: Flash Attention, Sliding Window, Attention Sinks & Mamba — confirm teaching language and approve TP6ilpNDMwI
+- Module 05: Modern LLM Architecture / Class 21: Flash Attention, Sliding Window, Attention Sinks & Mamba — confirm teaching language and approve y9x5vyW66Uo
+- Module 05: Modern LLM Architecture / Class 22: MoE, GQA, MLA, SwiGLU & DeepSeek-V4 — review teaching language, topic coverage and playlist quality.
+- Module 05: Modern LLM Architecture / Class 22: MoE, GQA, MLA, SwiGLU & DeepSeek-V4 — confirm teaching language and approve 3PubITQBfJw
+- Module 05: Modern LLM Architecture / Class 22: MoE, GQA, MLA, SwiGLU & DeepSeek-V4 — confirm teaching language and approve vbmTGqpkYvs
+- Module 05: Modern LLM Architecture / Class 22: MoE, GQA, MLA, SwiGLU & DeepSeek-V4 — confirm teaching language and approve suKWn5s3Wf8
 - Module 05: Modern LLM Architecture / Class 23: Modern LLM Architecture Synthesis — missing video.
 - Module 05: Modern LLM Architecture / Module 05 Quiz: Modern LLM Architecture (90% Gate) — review the draft questions and confirm their educational accuracy.
-- Module 06: Types of Language Models / Class 24: SLMs & Large Reasoning Models — missing video.
-- Module 06: Types of Language Models / Class 25: Recursive LMs, Diffusion LMs & Jev System One Models — missing video.
+- Module 06: Types of Language Models / Class 24: SLMs & Large Reasoning Models — review teaching language, topic coverage and playlist quality.
+- Module 06: Types of Language Models / Class 24: SLMs & Large Reasoning Models — confirm teaching language and approve R_vWqkwoXq8
+- Module 06: Types of Language Models / Class 24: SLMs & Large Reasoning Models — confirm teaching language and approve hEjFklOoq_w
+- Module 06: Types of Language Models / Class 24: SLMs & Large Reasoning Models — confirm teaching language and approve 9GWd3SAWLbA
+- Module 06: Types of Language Models / Class 25: Recursive LMs, Diffusion LMs & Jev System One Models — review teaching language, topic coverage and playlist quality.
+- Module 06: Types of Language Models / Class 25: Recursive LMs, Diffusion LMs & Jev System One Models — confirm teaching language and approve JF13pSE0KLA
+- Module 06: Types of Language Models / Class 25: Recursive LMs, Diffusion LMs & Jev System One Models — confirm teaching language and approve 0zFfcEr1e9U
+- Module 06: Types of Language Models / Class 25: Recursive LMs, Diffusion LMs & Jev System One Models — confirm teaching language and approve vygFgCNR7WA
 - Module 06: Types of Language Models / Module 06 Quiz: Types of Language Models (90% Gate) — review the draft questions and confirm their educational accuracy.
 - Module 07: Training, Fine-Tuning, and Alignment / Class 26: Pretraining, Chinchilla, Model Collapse & Synthetic Data — missing video.
-- Module 07: Training, Fine-Tuning, and Alignment / Class 27: Instruction Tuning, LoRA, QLoRA & Prefix Tuning — missing video.
+- Module 07: Training, Fine-Tuning, and Alignment / Class 27: Instruction Tuning, LoRA, QLoRA & Prefix Tuning — review teaching language, topic coverage and playlist quality.
+- Module 07: Training, Fine-Tuning, and Alignment / Class 27: Instruction Tuning, LoRA, QLoRA & Prefix Tuning — confirm teaching language and approve 6TF_00jiivk
+- Module 07: Training, Fine-Tuning, and Alignment / Class 27: Instruction Tuning, LoRA, QLoRA & Prefix Tuning — confirm teaching language and approve jxg4NWgDqUw
+- Module 07: Training, Fine-Tuning, and Alignment / Class 27: Instruction Tuning, LoRA, QLoRA & Prefix Tuning — confirm teaching language and approve YQgGBZmbIEQ
+- Module 07: Training, Fine-Tuning, and Alignment / Class 27: Instruction Tuning, LoRA, QLoRA & Prefix Tuning — confirm teaching language and approve 6S59Y0ckTm4
 - Module 07: Training, Fine-Tuning, and Alignment / Class 28: Distillation, SLERP, TIES & DARE Merging — missing video.
-- Module 07: Training, Fine-Tuning, and Alignment / Class 29: RLHF, Reward Models, PPO & Reward Hacking — missing video.
-- Module 07: Training, Fine-Tuning, and Alignment / Class 30: DPO, GRPO, RLAIF, RLVR & AI Alignment — missing video.
+- Module 07: Training, Fine-Tuning, and Alignment / Class 29: RLHF, Reward Models, PPO & Reward Hacking — review teaching language, topic coverage and playlist quality.
+- Module 07: Training, Fine-Tuning, and Alignment / Class 29: RLHF, Reward Models, PPO & Reward Hacking — confirm teaching language and approve Ak0vkBKOz0U
+- Module 07: Training, Fine-Tuning, and Alignment / Class 29: RLHF, Reward Models, PPO & Reward Hacking — confirm teaching language and approve P0lxTrGjJ3Y
+- Module 07: Training, Fine-Tuning, and Alignment / Class 29: RLHF, Reward Models, PPO & Reward Hacking — confirm teaching language and approve NsoFSPlzjxM
+- Module 07: Training, Fine-Tuning, and Alignment / Class 29: RLHF, Reward Models, PPO & Reward Hacking — confirm teaching language and approve Pslv4YjffA8
+- Module 07: Training, Fine-Tuning, and Alignment / Class 30: DPO, GRPO, RLAIF, RLVR & AI Alignment — review teaching language, topic coverage and playlist quality.
+- Module 07: Training, Fine-Tuning, and Alignment / Class 30: DPO, GRPO, RLAIF, RLVR & AI Alignment — confirm teaching language and approve AmRKNE1vLRs
+- Module 07: Training, Fine-Tuning, and Alignment / Class 30: DPO, GRPO, RLAIF, RLVR & AI Alignment — confirm teaching language and approve yovjPcjiZ-k
+- Module 07: Training, Fine-Tuning, and Alignment / Class 30: DPO, GRPO, RLAIF, RLVR & AI Alignment — confirm teaching language and approve 8dAry81Zvlo
 - Module 07: Training, Fine-Tuning, and Alignment / Module 07 Quiz: Training, Fine-Tuning, and Alignment (90% Gate) — review the draft questions and confirm their educational accuracy.
-- Module 08: Prompt Engineering and Context Engineering / Class 31: In-Context Learning, CoT, Self-Consistency & ToT — missing video.
-- Module 08: Prompt Engineering and Context Engineering / Class 32: Context Engineering, Compaction, Caching & System Prompts — missing video.
+- Module 08: Prompt Engineering and Context Engineering / Class 31: In-Context Learning, CoT, Self-Consistency & ToT — review teaching language, topic coverage and playlist quality.
+- Module 08: Prompt Engineering and Context Engineering / Class 31: In-Context Learning, CoT, Self-Consistency & ToT — confirm teaching language and approve walaQo84Evg
+- Module 08: Prompt Engineering and Context Engineering / Class 31: In-Context Learning, CoT, Self-Consistency & ToT — confirm teaching language and approve yNxcdiDSlu0
+- Module 08: Prompt Engineering and Context Engineering / Class 31: In-Context Learning, CoT, Self-Consistency & ToT — confirm teaching language and approve vD0E3EUb8-8
+- Module 08: Prompt Engineering and Context Engineering / Class 32: Context Engineering, Compaction, Caching & System Prompts — review teaching language, topic coverage and playlist quality.
+- Module 08: Prompt Engineering and Context Engineering / Class 32: Context Engineering, Compaction, Caching & System Prompts — confirm teaching language and approve nNr2wwZpea4
+- Module 08: Prompt Engineering and Context Engineering / Class 32: Context Engineering, Compaction, Caching & System Prompts — confirm teaching language and approve 6_BcCthVvb8
+- Module 08: Prompt Engineering and Context Engineering / Class 32: Context Engineering, Compaction, Caching & System Prompts — confirm teaching language and approve ySA9tJ8RfVM
 - Module 08: Prompt Engineering and Context Engineering / Module 08 Quiz: Prompt Engineering and Context Engineering (90% Gate) — review the draft questions and confirm their educational accuracy.
-- Module 09: Vector Search and Retrieval-Augmented Generation (RAG) / Class 33: Embeddings, Matryoshka & Similarity — missing video.
-- Module 09: Vector Search and Retrieval-Augmented Generation (RAG) / Class 34: Vector Databases, ANN, HNSW & PQ — missing video.
-- Module 09: Vector Search and Retrieval-Augmented Generation (RAG) / Class 35: Inverted Index, BM25, Hybrid Search, Rerankers & ColBERT — missing video.
-- Module 09: Vector Search and Retrieval-Augmented Generation (RAG) / Class 36: Chunking, Contextual Retrieval, HyDE, Multi-Query & Caching — missing video.
-- Module 09: Vector Search and Retrieval-Augmented Generation (RAG) / Class 37: Agentic RAG, GraphRAG, Vectorless RAG & Text-to-SQL — missing video.
+- Module 09: Vector Search and Retrieval-Augmented Generation (RAG) / Class 33: Embeddings, Matryoshka & Similarity — review teaching language, topic coverage and playlist quality.
+- Module 09: Vector Search and Retrieval-Augmented Generation (RAG) / Class 33: Embeddings, Matryoshka & Similarity — confirm teaching language and approve -0m2dZJ6zos
+- Module 09: Vector Search and Retrieval-Augmented Generation (RAG) / Class 33: Embeddings, Matryoshka & Similarity — confirm teaching language and approve mUwp6b6KFqQ
+- Module 09: Vector Search and Retrieval-Augmented Generation (RAG) / Class 33: Embeddings, Matryoshka & Similarity — confirm teaching language and approve 53SvTaXY9wc
+- Module 09: Vector Search and Retrieval-Augmented Generation (RAG) / Class 34: Vector Databases, ANN, HNSW & PQ — review teaching language, topic coverage and playlist quality.
+- Module 09: Vector Search and Retrieval-Augmented Generation (RAG) / Class 34: Vector Databases, ANN, HNSW & PQ — confirm teaching language and approve YitjkFRN20Q
+- Module 09: Vector Search and Retrieval-Augmented Generation (RAG) / Class 35: Inverted Index, BM25, Hybrid Search, Rerankers & ColBERT — review teaching language, topic coverage and playlist quality.
+- Module 09: Vector Search and Retrieval-Augmented Generation (RAG) / Class 35: Inverted Index, BM25, Hybrid Search, Rerankers & ColBERT — confirm teaching language and approve xta0HwbcnQQ
+- Module 09: Vector Search and Retrieval-Augmented Generation (RAG) / Class 35: Inverted Index, BM25, Hybrid Search, Rerankers & ColBERT — confirm teaching language and approve XvKiTfd6Xvo
+- Module 09: Vector Search and Retrieval-Augmented Generation (RAG) / Class 35: Inverted Index, BM25, Hybrid Search, Rerankers & ColBERT — confirm teaching language and approve D5GscpT1ars
+- Module 09: Vector Search and Retrieval-Augmented Generation (RAG) / Class 36: Chunking, Contextual Retrieval, HyDE, Multi-Query & Caching — review teaching language, topic coverage and playlist quality.
+- Module 09: Vector Search and Retrieval-Augmented Generation (RAG) / Class 36: Chunking, Contextual Retrieval, HyDE, Multi-Query & Caching — confirm teaching language and approve NYOTL-pjxZU
+- Module 09: Vector Search and Retrieval-Augmented Generation (RAG) / Class 36: Chunking, Contextual Retrieval, HyDE, Multi-Query & Caching — confirm teaching language and approve X6l328ExFLg
+- Module 09: Vector Search and Retrieval-Augmented Generation (RAG) / Class 36: Chunking, Contextual Retrieval, HyDE, Multi-Query & Caching — confirm teaching language and approve ONsaxqd5ILk
+- Module 09: Vector Search and Retrieval-Augmented Generation (RAG) / Class 37: Agentic RAG, GraphRAG, Vectorless RAG & Text-to-SQL — review teaching language, topic coverage and playlist quality.
+- Module 09: Vector Search and Retrieval-Augmented Generation (RAG) / Class 37: Agentic RAG, GraphRAG, Vectorless RAG & Text-to-SQL — confirm teaching language and approve K_-oWRYBkmE
+- Module 09: Vector Search and Retrieval-Augmented Generation (RAG) / Class 37: Agentic RAG, GraphRAG, Vectorless RAG & Text-to-SQL — confirm teaching language and approve gTCU9I6QqCE
+- Module 09: Vector Search and Retrieval-Augmented Generation (RAG) / Class 37: Agentic RAG, GraphRAG, Vectorless RAG & Text-to-SQL — confirm teaching language and approve kl6NwWYxvbM
+- Module 09: Vector Search and Retrieval-Augmented Generation (RAG) / Class 37: Agentic RAG, GraphRAG, Vectorless RAG & Text-to-SQL — confirm teaching language and approve 41XDn81nR5c
 - Module 09: Vector Search and Retrieval-Augmented Generation (RAG) / Module 09 Quiz: Vector Search and RAG (90% Gate) — review the draft questions and confirm their educational accuracy.
-- Module 10: AI Agents and Agentic Systems / Class 38: Function Calling, Agent Loop, ReAct & Plan-and-Execute — missing video.
-- Module 10: AI Agents and Agentic Systems / Class 39: Agent Memory Stack & ChatGPT Memory — missing video.
+- Module 10: AI Agents and Agentic Systems / Class 38: Function Calling, Agent Loop, ReAct & Plan-and-Execute — review teaching language, topic coverage and playlist quality.
+- Module 10: AI Agents and Agentic Systems / Class 38: Function Calling, Agent Loop, ReAct & Plan-and-Execute — confirm teaching language and approve s0S38lz6O7M
+- Module 10: AI Agents and Agentic Systems / Class 38: Function Calling, Agent Loop, ReAct & Plan-and-Execute — confirm teaching language and approve 2r4IcFhviGo
+- Module 10: AI Agents and Agentic Systems / Class 38: Function Calling, Agent Loop, ReAct & Plan-and-Execute — confirm teaching language and approve Y8t4fYqIDgs
+- Module 10: AI Agents and Agentic Systems / Class 38: Function Calling, Agent Loop, ReAct & Plan-and-Execute — confirm teaching language and approve AVPflFmRkd4
+- Module 10: AI Agents and Agentic Systems / Class 39: Agent Memory Stack & ChatGPT Memory — review teaching language, topic coverage and playlist quality.
+- Module 10: AI Agents and Agentic Systems / Class 39: Agent Memory Stack & ChatGPT Memory — confirm teaching language and approve 7CBLW0OAB9o
+- Module 10: AI Agents and Agentic Systems / Class 39: Agent Memory Stack & ChatGPT Memory — confirm teaching language and approve IiHknRHA-Gk
+- Module 10: AI Agents and Agentic Systems / Class 39: Agent Memory Stack & ChatGPT Memory — confirm teaching language and approve ORAecR4hXsQ
 - Module 10: AI Agents and Agentic Systems / Class 40: MCP, Agent Skills, OKF, Multi-Agent & A2A — missing video.
-- Module 10: AI Agents and Agentic Systems / Class 41: Sakana Fugu, Computer-Use, Browser, HITL & Deep Research Agents — missing video.
+- Module 10: AI Agents and Agentic Systems / Class 41: Sakana Fugu, Computer-Use, Browser, HITL & Deep Research Agents — review teaching language, topic coverage and playlist quality.
+- Module 10: AI Agents and Agentic Systems / Class 41: Sakana Fugu, Computer-Use, Browser, HITL & Deep Research Agents — confirm teaching language and approve 86Fk-i2gNPU
+- Module 10: AI Agents and Agentic Systems / Class 41: Sakana Fugu, Computer-Use, Browser, HITL & Deep Research Agents — confirm teaching language and approve Nwh8znrAYys
+- Module 10: AI Agents and Agentic Systems / Class 41: Sakana Fugu, Computer-Use, Browser, HITL & Deep Research Agents — confirm teaching language and approve j3XtmbuTnwI
+- Module 10: AI Agents and Agentic Systems / Class 41: Sakana Fugu, Computer-Use, Browser, HITL & Deep Research Agents — confirm teaching language and approve xxqZzVZ4gE0
+- Module 10: AI Agents and Agentic Systems / Class 41: Sakana Fugu, Computer-Use, Browser, HITL & Deep Research Agents — confirm teaching language and approve YBErIomQ7N4
 - Module 10: AI Agents and Agentic Systems / Module 10 Quiz: AI Agents and Agentic Systems (90% Gate) — review the draft questions and confirm their educational accuracy.
-- Module 11: Agentic Engineering and Agent Frameworks / Class 42: Harness, Loop & Graph Engineering + Definition of Done — missing video.
+- Module 11: Agentic Engineering and Agent Frameworks / Class 42: Harness, Loop & Graph Engineering + Definition of Done — review teaching language, topic coverage and playlist quality.
+- Module 11: Agentic Engineering and Agent Frameworks / Class 42: Harness, Loop & Graph Engineering + Definition of Done — confirm teaching language and approve dp38KsGVpgw
+- Module 11: Agentic Engineering and Agent Frameworks / Class 42: Harness, Loop & Graph Engineering + Definition of Done — confirm teaching language and approve SkyDuHeIvP0
+- Module 11: Agentic Engineering and Agent Frameworks / Class 42: Harness, Loop & Graph Engineering + Definition of Done — confirm teaching language and approve NbQKDfSw3gM
+- Module 11: Agentic Engineering and Agent Frameworks / Class 42: Harness, Loop & Graph Engineering + Definition of Done — confirm teaching language and approve ikzN6byFNWw
 - Module 11: Agentic Engineering and Agent Frameworks / Class 43: LangChain, LangGraph, Claude Code & Cursor — missing video.
 - Module 11: Agentic Engineering and Agent Frameworks / Module 11 Quiz: Agentic Engineering and Agent Frameworks (90% Gate) — review the draft questions and confirm their educational accuracy.
 - Module 12: LLM Inference Engineering / Class 44: Prefill vs Decode, KV Cache, GPU VRAM & PagedAttention — missing video.
 - Module 12: LLM Inference Engineering / Class 45: Continuous Batching, Scheduling & Throughput — missing video.
-- Module 12: LLM Inference Engineering / Class 46: Speculative Decoding, N-gram, Medusa & EAGLE — missing video.
+- Module 12: LLM Inference Engineering / Class 46: Speculative Decoding, N-gram, Medusa & EAGLE — review teaching language, topic coverage and playlist quality.
+- Module 12: LLM Inference Engineering / Class 46: Speculative Decoding, N-gram, Medusa & EAGLE — confirm teaching language and approve VWkoptLq7g0
+- Module 12: LLM Inference Engineering / Class 46: Speculative Decoding, N-gram, Medusa & EAGLE — confirm teaching language and approve kdo7KMAQcrE
+- Module 12: LLM Inference Engineering / Class 46: Speculative Decoding, N-gram, Medusa & EAGLE — confirm teaching language and approve iTCqJk5Ufmg
+- Module 12: LLM Inference Engineering / Class 46: Speculative Decoding, N-gram, Medusa & EAGLE — confirm teaching language and approve hm7VEgxhOvk
 - Module 12: LLM Inference Engineering / Class 47: Quantization, Pruning, GGUF, llama.cpp, Ollama, vLLM, SGLang & TensorRT-LLM — missing video.
 - Module 12: LLM Inference Engineering / Module 12 Quiz: LLM Inference Engineering (90% Gate) — review the draft questions and confirm their educational accuracy.
-- Module 13: Evaluation and Observability / Class 48: LLM Eval, Perplexity & LLM-as-a-Judge — missing video.
+- Module 13: Evaluation and Observability / Class 48: LLM Eval, Perplexity & LLM-as-a-Judge — review teaching language, topic coverage and playlist quality.
+- Module 13: Evaluation and Observability / Class 48: LLM Eval, Perplexity & LLM-as-a-Judge — confirm teaching language and approve b7SQViYCcII
+- Module 13: Evaluation and Observability / Class 48: LLM Eval, Perplexity & LLM-as-a-Judge — confirm teaching language and approve uQFLY8rQVYA
+- Module 13: Evaluation and Observability / Class 48: LLM Eval, Perplexity & LLM-as-a-Judge — confirm teaching language and approve 3gCTa0Li4ew
+- Module 13: Evaluation and Observability / Class 48: LLM Eval, Perplexity & LLM-as-a-Judge — confirm teaching language and approve trfUBIDeI1Y
 - Module 13: Evaluation and Observability / Class 49: RAG Eval, Agent Eval & Observability — missing video.
 - Module 13: Evaluation and Observability / Module 13 Quiz: Evaluation and Observability (90% Gate) — review the draft questions and confirm their educational accuracy.
-- Module 14: AI Safety and Security / Class 50: Guardrails & Prompt Injection — missing video.
+- Module 14: AI Safety and Security / Class 50: Guardrails & Prompt Injection — review teaching language, topic coverage and playlist quality.
+- Module 14: AI Safety and Security / Class 50: Guardrails & Prompt Injection — confirm teaching language and approve 9BjHVGqVxDE
+- Module 14: AI Safety and Security / Class 50: Guardrails & Prompt Injection — confirm teaching language and approve lIYJX7CpbJE
+- Module 14: AI Safety and Security / Class 50: Guardrails & Prompt Injection — confirm teaching language and approve cw26_XNmnJw
+- Module 14: AI Safety and Security / Class 50: Guardrails & Prompt Injection — confirm teaching language and approve YsO2PvNRghg
+- Module 14: AI Safety and Security / Class 50: Guardrails & Prompt Injection — confirm teaching language and approve S4SHQw4VhCI
 - Module 14: AI Safety and Security / Class 51: Jailbreaking, Watermarking & Data Poisoning — missing video.
 - Module 14: AI Safety and Security / Module 14 Quiz: AI Safety and Security (90% Gate) — review the draft questions and confirm their educational accuracy.
-- Module 15: Multimodal AI and Generative Models / Class 52: Multimodal AI, ViT, Image Embeddings, CLIP, VLM & VLA — missing video.
+- Module 15: Multimodal AI and Generative Models / Class 52: Multimodal AI, ViT, Image Embeddings, CLIP, VLM & VLA — review teaching language, topic coverage and playlist quality.
+- Module 15: Multimodal AI and Generative Models / Class 52: Multimodal AI, ViT, Image Embeddings, CLIP, VLM & VLA — confirm teaching language and approve ZRITnHziIrI
+- Module 15: Multimodal AI and Generative Models / Class 52: Multimodal AI, ViT, Image Embeddings, CLIP, VLM & VLA — confirm teaching language and approve S6X9_KWq_44
+- Module 15: Multimodal AI and Generative Models / Class 52: Multimodal AI, ViT, Image Embeddings, CLIP, VLM & VLA — confirm teaching language and approve 2JairFgKPb4
 - Module 15: Multimodal AI and Generative Models / Class 53: Diffusion, Flow Matching, GANs, VAEs & Super-Resolution — missing video.
 - Module 15: Multimodal AI and Generative Models / Class 54: Text-to-Video, NeRF & Deepfake Detection — missing video.
 - Module 15: Multimodal AI and Generative Models / Module 15 Quiz: Multimodal AI and Generative Models (90% Gate) — review the draft questions and confirm their educational accuracy.
 - Module 16: AI Infrastructure, Deployment, and System Design / Class 55: GPU, CUDA, TPU, LPU, NPU & Distributed Training — missing video.
-- Module 16: AI Infrastructure, Deployment, and System Design / Class 56: Cloud vs On-Device, Federated Learning & Model Ops — missing video.
+- Module 16: AI Infrastructure, Deployment, and System Design / Class 56: Cloud vs On-Device, Federated Learning & Model Ops — review teaching language, topic coverage and playlist quality.
+- Module 16: AI Infrastructure, Deployment, and System Design / Class 56: Cloud vs On-Device, Federated Learning & Model Ops — confirm teaching language and approve mxRRHxmAyYY
+- Module 16: AI Infrastructure, Deployment, and System Design / Class 56: Cloud vs On-Device, Federated Learning & Model Ops — confirm teaching language and approve qti0QPdaelg
+- Module 16: AI Infrastructure, Deployment, and System Design / Class 56: Cloud vs On-Device, Federated Learning & Model Ops — confirm teaching language and approve fHF22Wxuyw4
 - Module 16: AI Infrastructure, Deployment, and System Design / Class 57: Shadow Deployment, LLMOps vs MLOps, TFLite, LLM Routing & Gateway — missing video.
 - Module 16: AI Infrastructure, Deployment, and System Design / Class 58: AI System Design, SSE/WebSockets & WebRTC — missing video.
 - Module 16: AI Infrastructure, Deployment, and System Design / Module 16 Quiz: AI Infrastructure, Deployment, and System Design (90% Gate) — review the draft questions and confirm their educational accuracy.
@@ -125,25 +220,41 @@ All courses require editorial review. The publication check recomputes the revis
 - Module 18: Voice AI Agents: Latency, Audio, and Telephony / Class 67: Reliability & Warm Call Transfer — missing video.
 - Module 18: Voice AI Agents: Latency, Audio, and Telephony / Module 18 Quiz: Voice AI Agents — Latency, Audio, and Telephony (90% Gate) — review the draft questions and confirm their educational accuracy.
 - Module 19: Voice AI Agents: Conversation Design, Speech Models, and Production / Class 68: Voice System Prompts, Function Calling, Call State & Ending — missing video.
-- Module 19: Voice AI Agents: Conversation Design, Speech Models, and Production / Class 69: SSML, Pronunciation, Emotion/Style TTS, Voice Fine-Tuning & DPO — missing video.
+- Module 19: Voice AI Agents: Conversation Design, Speech Models, and Production / Class 69: SSML, Pronunciation, Emotion/Style TTS, Voice Fine-Tuning & DPO — review teaching language, topic coverage and playlist quality.
+- Module 19: Voice AI Agents: Conversation Design, Speech Models, and Production / Class 69: SSML, Pronunciation, Emotion/Style TTS, Voice Fine-Tuning & DPO — confirm teaching language and approve CwGzIb1sYyc
+- Module 19: Voice AI Agents: Conversation Design, Speech Models, and Production / Class 69: SSML, Pronunciation, Emotion/Style TTS, Voice Fine-Tuning & DPO — confirm teaching language and approve 5-Dk3ooxn2Q
+- Module 19: Voice AI Agents: Conversation Design, Speech Models, and Production / Class 69: SSML, Pronunciation, Emotion/Style TTS, Voice Fine-Tuning & DPO — confirm teaching language and approve ZA6ygagspjA
 - Module 19: Voice AI Agents: Conversation Design, Speech Models, and Production / Class 70: Streaming ASR, Keyword Boosting, Contextual Biasing, Conformer & TDT — missing video.
 - Module 19: Voice AI Agents: Conversation Design, Speech Models, and Production / Class 71: Audio Adapters, Speech Reasoning Gap, Codecs, S2S Data & Language Switching — missing video.
 - Module 19: Voice AI Agents: Conversation Design, Speech Models, and Production / Class 72: Simulated Callers, Voice Metrics, Call Debugging & Live Guardrails — missing video.
 - Module 19: Voice AI Agents: Conversation Design, Speech Models, and Production / Class 73: Scaling Voice Agents — Concurrency, Cost/Min, Load & Escalation — missing video.
 - Module 19: Voice AI Agents: Conversation Design, Speech Models, and Production / Class 74: Voice Production Synthesis & Architecture Review — missing video.
 - Module 19: Voice AI Agents: Conversation Design, Speech Models, and Production / Module 19 Quiz: Voice AI Agents — Conversation Design, Speech Models, and Production (90% Gate) — review the draft questions and confirm their educational accuracy.
-- Module 20: Frontier Ideas in AI / Class 75: JEPA, World Models, Recursive Self-Improvement, Mechanistic Interpretability & Sparse Autoencoders — missing video.
+- Module 20: Frontier Ideas in AI / Class 75: JEPA, World Models, Recursive Self-Improvement, Mechanistic Interpretability & Sparse Autoencoders — review teaching language, topic coverage and playlist quality.
+- Module 20: Frontier Ideas in AI / Class 75: JEPA, World Models, Recursive Self-Improvement, Mechanistic Interpretability & Sparse Autoencoders — confirm teaching language and approve jSdHmImyUjk
+- Module 20: Frontier Ideas in AI / Class 75: JEPA, World Models, Recursive Self-Improvement, Mechanistic Interpretability & Sparse Autoencoders — confirm teaching language and approve cBAkPRkLyDI
+- Module 20: Frontier Ideas in AI / Class 75: JEPA, World Models, Recursive Self-Improvement, Mechanistic Interpretability & Sparse Autoencoders — confirm teaching language and approve NZnYCleQX6w
 - Module 20: Frontier Ideas in AI / Module 20 Quiz: Frontier Ideas in AI (90% Gate) — review the draft questions and confirm their educational accuracy.
-- Module 21: Prepare for AI Engineering Interviews / Class 76: AI Engineering Interview Questions & Architecture Trade-offs — missing video.
+- Module 21: Prepare for AI Engineering Interviews / Class 76: AI Engineering Interview Questions & Architecture Trade-offs — review teaching language, topic coverage and playlist quality.
+- Module 21: Prepare for AI Engineering Interviews / Class 76: AI Engineering Interview Questions & Architecture Trade-offs — confirm teaching language and approve R1643i27GjM
+- Module 21: Prepare for AI Engineering Interviews / Class 76: AI Engineering Interview Questions & Architecture Trade-offs — confirm teaching language and approve mqPd8vcLOd0
+- Module 21: Prepare for AI Engineering Interviews / Class 76: AI Engineering Interview Questions & Architecture Trade-offs — confirm teaching language and approve OgvaKNyjBsU
 - Module 21: Prepare for AI Engineering Interviews / Module 21 Final Mastery Quiz (90% Gate) — review the draft questions and confirm their educational accuracy.
 
 ### PL-AIML-301
 
-- Python, Math & ML Foundations / Class 01: Linear Algebra, Probability & Optimization for ML — missing video.
+- Python, Math & ML Foundations / Class 01: Linear Algebra, Probability & Optimization for ML — review teaching language, topic coverage and playlist quality.
+- Python, Math & ML Foundations / Class 01: Linear Algebra, Probability & Optimization for ML — confirm teaching language and approve 0Qws8BuK3RQ
+- Python, Math & ML Foundations / Class 01: Linear Algebra, Probability & Optimization for ML — confirm teaching language and approve AeRwohPuUHQ
+- Python, Math & ML Foundations / Class 01: Linear Algebra, Probability & Optimization for ML — confirm teaching language and approve 4xRonrhtkzc
 - Python, Math & ML Foundations / Class 02: Python ML Pipelines with NumPy, Pandas & scikit-learn — review teaching language, topic coverage and playlist quality.
 - Python, Math & ML Foundations / Class 02: Python ML Pipelines with NumPy, Pandas & scikit-learn — confirm teaching language and approve SIEaLBXr0rk
 - Python, Math & ML Foundations / ML Foundations Checkpoint — review the draft questions and confirm their educational accuracy.
-- Classical Machine Learning / Class 03: Regression, Classification & Model Evaluation — missing video.
+- Classical Machine Learning / Class 03: Regression, Classification & Model Evaluation — review teaching language, topic coverage and playlist quality.
+- Classical Machine Learning / Class 03: Regression, Classification & Model Evaluation — confirm teaching language and approve -TG7A0U3kz4
+- Classical Machine Learning / Class 03: Regression, Classification & Model Evaluation — confirm teaching language and approve 0YdpwSYMY6I
+- Classical Machine Learning / Class 03: Regression, Classification & Model Evaluation — confirm teaching language and approve lt1YxJ_8Jzs
+- Classical Machine Learning / Class 03: Regression, Classification & Model Evaluation — confirm teaching language and approve pyl6fO4C7h4
 - Classical Machine Learning / Conceptual Deep Dive: Bias-Variance, Leakage & Debugging Models — missing video.
 - Classical Machine Learning / Classical ML Checkpoint — review the draft questions and confirm their educational accuracy.
 - Production ML Engineering & MLOps / Class 04: Feature Stores, Training Pipelines & Model Registry — missing video.
@@ -158,60 +269,127 @@ All courses require editorial review. The publication check recomputes the revis
 ### PL-AISD-402
 
 - Module 01: AI System Design Foundations & LLM Inference Mechanics / Class 01: AI vs. Regular System Design, Tokens, BPE & QKV Recap — missing video.
-- Module 01: AI System Design Foundations & LLM Inference Mechanics / Class 02: Inference Engines — vLLM, SGLang, TensorRT-LLM, TGI, llama.cpp, GGUF & Ollama — missing video.
-- Module 01: AI System Design Foundations & LLM Inference Mechanics / Class 03: AI Hardware & Inference Metrics — GPU HBM, TPU, LPU SRAM, TTFT, TPS, TPOT & Token Billing — missing video.
+- Module 01: AI System Design Foundations & LLM Inference Mechanics / Class 02: Inference Engines — vLLM, SGLang, TensorRT-LLM, TGI, llama.cpp, GGUF & Ollama — review teaching language, topic coverage and playlist quality.
+- Module 01: AI System Design Foundations & LLM Inference Mechanics / Class 02: Inference Engines — vLLM, SGLang, TensorRT-LLM, TGI, llama.cpp, GGUF & Ollama — confirm teaching language and approve y2W4FNAuPEA
+- Module 01: AI System Design Foundations & LLM Inference Mechanics / Class 02: Inference Engines — vLLM, SGLang, TensorRT-LLM, TGI, llama.cpp, GGUF & Ollama — confirm teaching language and approve WLl8D1nyaW8
+- Module 01: AI System Design Foundations & LLM Inference Mechanics / Class 02: Inference Engines — vLLM, SGLang, TensorRT-LLM, TGI, llama.cpp, GGUF & Ollama — confirm teaching language and approve lqqRoJK8YrQ
+- Module 01: AI System Design Foundations & LLM Inference Mechanics / Class 03: AI Hardware & Inference Metrics — GPU HBM, TPU, LPU SRAM, TTFT, TPS, TPOT & Token Billing — review teaching language, topic coverage and playlist quality.
+- Module 01: AI System Design Foundations & LLM Inference Mechanics / Class 03: AI Hardware & Inference Metrics — GPU HBM, TPU, LPU SRAM, TTFT, TPS, TPOT & Token Billing — confirm teaching language and approve dEZP1qUNTOk
+- Module 01: AI System Design Foundations & LLM Inference Mechanics / Class 03: AI Hardware & Inference Metrics — GPU HBM, TPU, LPU SRAM, TTFT, TPS, TPOT & Token Billing — confirm teaching language and approve VEk5x0ezlBc
+- Module 01: AI System Design Foundations & LLM Inference Mechanics / Class 03: AI Hardware & Inference Metrics — GPU HBM, TPU, LPU SRAM, TTFT, TPS, TPOT & Token Billing — confirm teaching language and approve cQM2RfT4VpY
 - Module 01: AI System Design Foundations & LLM Inference Mechanics / Module 01 Quiz: AI System Design Foundations & LLM Inference Mechanics (90% Gate) — review the draft questions and confirm their educational accuracy.
 - Module 02: Prefill & Decode Phases, Scaling & Auto-Scaling / Class 04: Compute-Bound Prefill vs. Memory-Bound Decode & Chunked Prefill — missing video.
-- Module 02: Prefill & Decode Phases, Scaling & Auto-Scaling / Class 05: Prefill-Decode Disaggregation, NVLink/InfiniBand/RDMA & Parallelism — missing video.
+- Module 02: Prefill & Decode Phases, Scaling & Auto-Scaling / Class 05: Prefill-Decode Disaggregation, NVLink/InfiniBand/RDMA & Parallelism — review teaching language, topic coverage and playlist quality.
+- Module 02: Prefill & Decode Phases, Scaling & Auto-Scaling / Class 05: Prefill-Decode Disaggregation, NVLink/InfiniBand/RDMA & Parallelism — confirm teaching language and approve 6mbE3XqaeQI
+- Module 02: Prefill & Decode Phases, Scaling & Auto-Scaling / Class 05: Prefill-Decode Disaggregation, NVLink/InfiniBand/RDMA & Parallelism — confirm teaching language and approve qJDwuKxkUas
+- Module 02: Prefill & Decode Phases, Scaling & Auto-Scaling / Class 05: Prefill-Decode Disaggregation, NVLink/InfiniBand/RDMA & Parallelism — confirm teaching language and approve dvRFHG2-uYs
+- Module 02: Prefill & Decode Phases, Scaling & Auto-Scaling / Class 05: Prefill-Decode Disaggregation, NVLink/InfiniBand/RDMA & Parallelism — confirm teaching language and approve Kjq2vCIH3S8
 - Module 02: Prefill & Decode Phases, Scaling & Auto-Scaling / Class 06: Auto-Scaling, Warm Pools & Capacity Planning — missing video.
 - Module 02: Prefill & Decode Phases, Scaling & Auto-Scaling / Module 02 Quiz: Prefill & Decode Phases, Scaling & Auto-Scaling (90% Gate) — review the draft questions and confirm their educational accuracy.
 - Module 03: Back-of-the-Envelope Estimation & LLM Load Balancing / Class 07: Back-of-the-Envelope Token, GPU & Cost Estimation — missing video.
 - Module 03: Back-of-the-Envelope Estimation & LLM Load Balancing / Class 08: LLM Load Balancing — Least Outstanding Tokens, Prefix-Aware Routing & Sticky Sessions — missing video.
 - Module 03: Back-of-the-Envelope Estimation & LLM Load Balancing / Module 03 Quiz: Back-of-the-Envelope Estimation & LLM Load Balancing (90% Gate) — review the draft questions and confirm their educational accuracy.
-- Module 04: Caching in AI & Model Routing / Class 09: KV Cache, PagedAttention & KV Cache Compression — missing video.
+- Module 04: Caching in AI & Model Routing / Class 09: KV Cache, PagedAttention & KV Cache Compression — review teaching language, topic coverage and playlist quality.
+- Module 04: Caching in AI & Model Routing / Class 09: KV Cache, PagedAttention & KV Cache Compression — confirm teaching language and approve Vb5up9FnoAQ
+- Module 04: Caching in AI & Model Routing / Class 09: KV Cache, PagedAttention & KV Cache Compression — confirm teaching language and approve -kiOWUJQk6w
+- Module 04: Caching in AI & Model Routing / Class 09: KV Cache, PagedAttention & KV Cache Compression — confirm teaching language and approve JnCGJcbpH-k
+- Module 04: Caching in AI & Model Routing / Class 09: KV Cache, PagedAttention & KV Cache Compression — confirm teaching language and approve SLYUBsZE72E
 - Module 04: Caching in AI & Model Routing / Class 10: Prompt Cache, Semantic Cache & Embedding Cache — missing video.
-- Module 04: Caching in AI & Model Routing / Class 11: LLM Routing — Rule, Classifier, Embedding, LLM-as-Router & Cascade — missing video.
+- Module 04: Caching in AI & Model Routing / Class 11: LLM Routing — Rule, Classifier, Embedding, LLM-as-Router & Cascade — review teaching language, topic coverage and playlist quality.
+- Module 04: Caching in AI & Model Routing / Class 11: LLM Routing — Rule, Classifier, Embedding, LLM-as-Router & Cascade — confirm teaching language and approve TmtNq5pELvk
+- Module 04: Caching in AI & Model Routing / Class 11: LLM Routing — Rule, Classifier, Embedding, LLM-as-Router & Cascade — confirm teaching language and approve Sep-9q4c7gg
+- Module 04: Caching in AI & Model Routing / Class 11: LLM Routing — Rule, Classifier, Embedding, LLM-as-Router & Cascade — confirm teaching language and approve 91sOXofmzRI
 - Module 04: Caching in AI & Model Routing / Module 04 Quiz: Caching in AI & Model Routing (90% Gate) — review the draft questions and confirm their educational accuracy.
-- Module 05: Vector Databases & Embeddings Pipelines / Class 12: Vector Databases, Cosine/Dot Product, ANN, HNSW, IVF+PQ, DiskANN & ScaNN — missing video.
+- Module 05: Vector Databases & Embeddings Pipelines / Class 12: Vector Databases, Cosine/Dot Product, ANN, HNSW, IVF+PQ, DiskANN & ScaNN — review teaching language, topic coverage and playlist quality.
+- Module 05: Vector Databases & Embeddings Pipelines / Class 12: Vector Databases, Cosine/Dot Product, ANN, HNSW, IVF+PQ, DiskANN & ScaNN — confirm teaching language and approve g7cfwAmsbrM
+- Module 05: Vector Databases & Embeddings Pipelines / Class 12: Vector Databases, Cosine/Dot Product, ANN, HNSW, IVF+PQ, DiskANN & ScaNN — confirm teaching language and approve RXzSaG7b5YE
+- Module 05: Vector Databases & Embeddings Pipelines / Class 12: Vector Databases, Cosine/Dot Product, ANN, HNSW, IVF+PQ, DiskANN & ScaNN — confirm teaching language and approve 5HJ5VB4RlI0
+- Module 05: Vector Databases & Embeddings Pipelines / Class 12: Vector Databases, Cosine/Dot Product, ANN, HNSW, IVF+PQ, DiskANN & ScaNN — confirm teaching language and approve eHeEiSdkIyI
 - Module 05: Vector Databases & Embeddings Pipelines / Class 13: Embedding Pipelines, Model Selection & Matryoshka Embeddings — missing video.
 - Module 05: Vector Databases & Embeddings Pipelines / Module 05 Quiz: Vector Databases & Embeddings Pipelines (90% Gate) — review the draft questions and confirm their educational accuracy.
-- Module 06: Production & Next-Gen RAG Systems / Class 14: Document Parsing, OCR, Tables, Chunking & Contextual Retrieval — missing video.
+- Module 06: Production & Next-Gen RAG Systems / Class 14: Document Parsing, OCR, Tables, Chunking & Contextual Retrieval — review teaching language, topic coverage and playlist quality.
+- Module 06: Production & Next-Gen RAG Systems / Class 14: Document Parsing, OCR, Tables, Chunking & Contextual Retrieval — confirm teaching language and approve Y-dlvv64mB8
+- Module 06: Production & Next-Gen RAG Systems / Class 14: Document Parsing, OCR, Tables, Chunking & Contextual Retrieval — confirm teaching language and approve sPEqdQM8RHw
+- Module 06: Production & Next-Gen RAG Systems / Class 14: Document Parsing, OCR, Tables, Chunking & Contextual Retrieval — confirm teaching language and approve SPl-_Z4_c9w
+- Module 06: Production & Next-Gen RAG Systems / Class 14: Document Parsing, OCR, Tables, Chunking & Contextual Retrieval — confirm teaching language and approve fzNSFuqtF_M
 - Module 06: Production & Next-Gen RAG Systems / Class 15: Hybrid Search (BM25 + Vector/RRF), HyDE, Query Rewriting, Rerankers & ColBERT — missing video.
-- Module 06: Production & Next-Gen RAG Systems / Class 16: Agentic RAG, GraphRAG, Vectorless RAG & Retrieval Routing — missing video.
-- Module 06: Production & Next-Gen RAG Systems / Class 17: Context Window Management — Context Rot, Lost in the Middle, RoPE Decay & Compaction — missing video.
+- Module 06: Production & Next-Gen RAG Systems / Class 16: Agentic RAG, GraphRAG, Vectorless RAG & Retrieval Routing — review teaching language, topic coverage and playlist quality.
+- Module 06: Production & Next-Gen RAG Systems / Class 16: Agentic RAG, GraphRAG, Vectorless RAG & Retrieval Routing — confirm teaching language and approve vT-DpLvf29Q
+- Module 06: Production & Next-Gen RAG Systems / Class 16: Agentic RAG, GraphRAG, Vectorless RAG & Retrieval Routing — confirm teaching language and approve Pn95eOlw5qk
+- Module 06: Production & Next-Gen RAG Systems / Class 16: Agentic RAG, GraphRAG, Vectorless RAG & Retrieval Routing — confirm teaching language and approve nkbtOplq9jM
+- Module 06: Production & Next-Gen RAG Systems / Class 17: Context Window Management — Context Rot, Lost in the Middle, RoPE Decay & Compaction — review teaching language, topic coverage and playlist quality.
+- Module 06: Production & Next-Gen RAG Systems / Class 17: Context Window Management — Context Rot, Lost in the Middle, RoPE Decay & Compaction — confirm teaching language and approve iOZcucwNhRg
+- Module 06: Production & Next-Gen RAG Systems / Class 17: Context Window Management — Context Rot, Lost in the Middle, RoPE Decay & Compaction — confirm teaching language and approve seU-C6lbuTA
+- Module 06: Production & Next-Gen RAG Systems / Class 17: Context Window Management — Context Rot, Lost in the Middle, RoPE Decay & Compaction — confirm teaching language and approve PYvtR0yPq6M
+- Module 06: Production & Next-Gen RAG Systems / Class 17: Context Window Management — Context Rot, Lost in the Middle, RoPE Decay & Compaction — confirm teaching language and approve mRqtmKA6Yhc
 - Module 06: Production & Next-Gen RAG Systems / Module 06 Quiz: Production & Next-Gen RAG Systems (90% Gate) — review the draft questions and confirm their educational accuracy.
-- Module 07: Streaming, Async Queues, Rate Limiting & The AI Gateway / Class 18: Streaming — SSE [DONE] vs WebSockets & Long LB Timeouts — missing video.
-- Module 07: Streaming, Async Queues, Rate Limiting & The AI Gateway / Class 19: Async Job Queues — Kafka vs SQS/RabbitMQ — missing video.
+- Module 07: Streaming, Async Queues, Rate Limiting & The AI Gateway / Class 18: Streaming — SSE [DONE] vs WebSockets & Long LB Timeouts — review teaching language, topic coverage and playlist quality.
+- Module 07: Streaming, Async Queues, Rate Limiting & The AI Gateway / Class 18: Streaming — SSE [DONE] vs WebSockets & Long LB Timeouts — confirm teaching language and approve GpOTaKdxamY
+- Module 07: Streaming, Async Queues, Rate Limiting & The AI Gateway / Class 18: Streaming — SSE [DONE] vs WebSockets & Long LB Timeouts — confirm teaching language and approve V4Z1BnttK8s
+- Module 07: Streaming, Async Queues, Rate Limiting & The AI Gateway / Class 18: Streaming — SSE [DONE] vs WebSockets & Long LB Timeouts — confirm teaching language and approve uHulfbxXnSU
+- Module 07: Streaming, Async Queues, Rate Limiting & The AI Gateway / Class 19: Async Job Queues — Kafka vs SQS/RabbitMQ — review teaching language, topic coverage and playlist quality.
+- Module 07: Streaming, Async Queues, Rate Limiting & The AI Gateway / Class 19: Async Job Queues — Kafka vs SQS/RabbitMQ — confirm teaching language and approve 1ISRd0bS714
+- Module 07: Streaming, Async Queues, Rate Limiting & The AI Gateway / Class 19: Async Job Queues — Kafka vs SQS/RabbitMQ — confirm teaching language and approve TEPEwrS3zHM
+- Module 07: Streaming, Async Queues, Rate Limiting & The AI Gateway / Class 19: Async Job Queues — Kafka vs SQS/RabbitMQ — confirm teaching language and approve BY7HVSojB3Q
+- Module 07: Streaming, Async Queues, Rate Limiting & The AI Gateway / Class 19: Async Job Queues — Kafka vs SQS/RabbitMQ — confirm teaching language and approve 7uwpHS678Jo
 - Module 07: Streaming, Async Queues, Rate Limiting & The AI Gateway / Class 20: Multi-Dimensional Rate Limiting & AI Gateway Architecture — missing video.
 - Module 07: Streaming, Async Queues, Rate Limiting & The AI Gateway / Module 07 Quiz: Streaming, Async Queues, Rate Limiting & The AI Gateway (90% Gate) — review the draft questions and confirm their educational accuracy.
-- Module 08: AI Agents, Tool Calling, MCP, Skills & Memory / Class 21: Agent Foundations, AI Orchestration vs Agents, Loop & Graph Engineering — missing video.
+- Module 08: AI Agents, Tool Calling, MCP, Skills & Memory / Class 21: Agent Foundations, AI Orchestration vs Agents, Loop & Graph Engineering — review teaching language, topic coverage and playlist quality.
+- Module 08: AI Agents, Tool Calling, MCP, Skills & Memory / Class 21: Agent Foundations, AI Orchestration vs Agents, Loop & Graph Engineering — confirm teaching language and approve BKVDdL1InsA
+- Module 08: AI Agents, Tool Calling, MCP, Skills & Memory / Class 21: Agent Foundations, AI Orchestration vs Agents, Loop & Graph Engineering — confirm teaching language and approve 2czYyrTzILg
+- Module 08: AI Agents, Tool Calling, MCP, Skills & Memory / Class 21: Agent Foundations, AI Orchestration vs Agents, Loop & Graph Engineering — confirm teaching language and approve bZzyPscbtI8
 - Module 08: AI Agents, Tool Calling, MCP, Skills & Memory / Class 22: ReAct, Plan-and-Execute, Reflection, Deep Research & Computer-Use Agents — missing video.
-- Module 08: AI Agents, Tool Calling, MCP, Skills & Memory / Class 23: Tool Calling, MCP, Agent Skills & Structured Output — missing video.
+- Module 08: AI Agents, Tool Calling, MCP, Skills & Memory / Class 23: Tool Calling, MCP, Agent Skills & Structured Output — review teaching language, topic coverage and playlist quality.
+- Module 08: AI Agents, Tool Calling, MCP, Skills & Memory / Class 23: Tool Calling, MCP, Agent Skills & Structured Output — confirm teaching language and approve RhTiAOGwbYE
+- Module 08: AI Agents, Tool Calling, MCP, Skills & Memory / Class 23: Tool Calling, MCP, Agent Skills & Structured Output — confirm teaching language and approve k5jYwyhDMxA
+- Module 08: AI Agents, Tool Calling, MCP, Skills & Memory / Class 23: Tool Calling, MCP, Agent Skills & Structured Output — confirm teaching language and approve HmneQx1maCI
+- Module 08: AI Agents, Tool Calling, MCP, Skills & Memory / Class 23: Tool Calling, MCP, Agent Skills & Structured Output — confirm teaching language and approve 4N4Q576i3zA
 - Module 08: AI Agents, Tool Calling, MCP, Skills & Memory / Class 24: 4-Layer Agent Memory Stack — Write, Read, Update & Forget — missing video.
 - Module 08: AI Agents, Tool Calling, MCP, Skills & Memory / Module 08 Quiz: AI Agents, Tool Calling, MCP, Skills & Memory (90% Gate) — review the draft questions and confirm their educational accuracy.
 - Module 09: Multi-Agent Systems, SubAgents & A2A Protocol / Class 25: Multi-Agent Principles, Roles & Orchestration Patterns — missing video.
-- Module 09: Multi-Agent Systems, SubAgents & A2A Protocol / Class 26: AI SubAgents & A2A Agent2Agent Protocol — missing video.
+- Module 09: Multi-Agent Systems, SubAgents & A2A Protocol / Class 26: AI SubAgents & A2A Agent2Agent Protocol — review teaching language, topic coverage and playlist quality.
+- Module 09: Multi-Agent Systems, SubAgents & A2A Protocol / Class 26: AI SubAgents & A2A Agent2Agent Protocol — confirm teaching language and approve CKI288L-EPg
+- Module 09: Multi-Agent Systems, SubAgents & A2A Protocol / Class 26: AI SubAgents & A2A Agent2Agent Protocol — confirm teaching language and approve 6igUbQ1cSJg
+- Module 09: Multi-Agent Systems, SubAgents & A2A Protocol / Class 26: AI SubAgents & A2A Agent2Agent Protocol — confirm teaching language and approve GJ2Ws5x9fXk
 - Module 09: Multi-Agent Systems, SubAgents & A2A Protocol / Module 09 Quiz: Multi-Agent Systems, SubAgents & A2A Protocol (90% Gate) — review the draft questions and confirm their educational accuracy.
 - Module 10: Multimodal Systems, Real-Time Voice AI & Edge Inference / Class 27: Multimodal Systems & Token Costs — missing video.
-- Module 10: Multimodal Systems, Real-Time Voice AI & Edge Inference / Class 28: Edge AI & On-Device Inference — missing video.
+- Module 10: Multimodal Systems, Real-Time Voice AI & Edge Inference / Class 28: Edge AI & On-Device Inference — review teaching language, topic coverage and playlist quality.
+- Module 10: Multimodal Systems, Real-Time Voice AI & Edge Inference / Class 28: Edge AI & On-Device Inference — confirm teaching language and approve crc3pmG86ko
+- Module 10: Multimodal Systems, Real-Time Voice AI & Edge Inference / Class 28: Edge AI & On-Device Inference — confirm teaching language and approve kOw0UgtWP9E
+- Module 10: Multimodal Systems, Real-Time Voice AI & Edge Inference / Class 28: Edge AI & On-Device Inference — confirm teaching language and approve 2P9DOtg4gP4
 - Module 10: Multimodal Systems, Real-Time Voice AI & Edge Inference / Class 29: Real-Time Voice AI Architecture, Latency & Turn-Taking — missing video.
 - Module 10: Multimodal Systems, Real-Time Voice AI & Edge Inference / Class 30: Voice Telephony, Spoken Prompts, SSML & Voice Scaling — missing video.
 - Module 10: Multimodal Systems, Real-Time Voice AI & Edge Inference / Module 10 Quiz: Multimodal Systems, Real-Time Voice AI & Edge Inference (90% Gate) — review the draft questions and confirm their educational accuracy.
-- Module 11: Guardrails, Prompt Injection Defense, Red Teaming & Watermarking / Class 31: Guardrails, Prompt Injection & Dual-LLM Pattern — missing video.
+- Module 11: Guardrails, Prompt Injection Defense, Red Teaming & Watermarking / Class 31: Guardrails, Prompt Injection & Dual-LLM Pattern — review teaching language, topic coverage and playlist quality.
+- Module 11: Guardrails, Prompt Injection Defense, Red Teaming & Watermarking / Class 31: Guardrails, Prompt Injection & Dual-LLM Pattern — confirm teaching language and approve -7VgYNiGxYw
+- Module 11: Guardrails, Prompt Injection Defense, Red Teaming & Watermarking / Class 31: Guardrails, Prompt Injection & Dual-LLM Pattern — confirm teaching language and approve xptmzzALBto
+- Module 11: Guardrails, Prompt Injection Defense, Red Teaming & Watermarking / Class 31: Guardrails, Prompt Injection & Dual-LLM Pattern — confirm teaching language and approve JfsoXIVJycs
 - Module 11: Guardrails, Prompt Injection Defense, Red Teaming & Watermarking / Class 32: Data Poisoning, AI Red Teaming & LLM Watermarking — missing video.
 - Module 11: Guardrails, Prompt Injection Defense, Red Teaming & Watermarking / Module 11 Quiz: Guardrails, Prompt Injection Defense, Red Teaming & Watermarking (90% Gate) — review the draft questions and confirm their educational accuracy.
-- Module 12: Data Privacy, Compliance & Multi-Tenancy / Class 33: Privacy & Compliance — GDPR, HIPAA, EU AI Act, DPDP, PII Redaction & Data Residency — missing video.
+- Module 12: Data Privacy, Compliance & Multi-Tenancy / Class 33: Privacy & Compliance — GDPR, HIPAA, EU AI Act, DPDP, PII Redaction & Data Residency — review teaching language, topic coverage and playlist quality.
+- Module 12: Data Privacy, Compliance & Multi-Tenancy / Class 33: Privacy & Compliance — GDPR, HIPAA, EU AI Act, DPDP, PII Redaction & Data Residency — confirm teaching language and approve 3vgHshL9m94
+- Module 12: Data Privacy, Compliance & Multi-Tenancy / Class 33: Privacy & Compliance — GDPR, HIPAA, EU AI Act, DPDP, PII Redaction & Data Residency — confirm teaching language and approve PLSr8EaMM5Y
+- Module 12: Data Privacy, Compliance & Multi-Tenancy / Class 33: Privacy & Compliance — GDPR, HIPAA, EU AI Act, DPDP, PII Redaction & Data Residency — confirm teaching language and approve dEF2lF4rHmg
 - Module 12: Data Privacy, Compliance & Multi-Tenancy / Class 34: Audit Logs & Multi-Tenant Isolation — missing video.
 - Module 12: Data Privacy, Compliance & Multi-Tenancy / Module 12 Quiz: Data Privacy, Compliance & Multi-Tenancy (90% Gate) — review the draft questions and confirm their educational accuracy.
 - Module 13: AI Observability, Evaluation Pipelines & Prompt Management / Class 35: AI Observability — OpenTelemetry Traces, Spans & Platforms — missing video.
-- Module 13: AI Observability, Evaluation Pipelines & Prompt Management / Class 36: Evals — LLM-as-a-Judge, Bias Mitigation, RAG Triad & Agent Evaluation — missing video.
+- Module 13: AI Observability, Evaluation Pipelines & Prompt Management / Class 36: Evals — LLM-as-a-Judge, Bias Mitigation, RAG Triad & Agent Evaluation — review teaching language, topic coverage and playlist quality.
+- Module 13: AI Observability, Evaluation Pipelines & Prompt Management / Class 36: Evals — LLM-as-a-Judge, Bias Mitigation, RAG Triad & Agent Evaluation — confirm teaching language and approve Aov5QczE3Vo
+- Module 13: AI Observability, Evaluation Pipelines & Prompt Management / Class 36: Evals — LLM-as-a-Judge, Bias Mitigation, RAG Triad & Agent Evaluation — confirm teaching language and approve DcZ-XCk-O_M
+- Module 13: AI Observability, Evaluation Pipelines & Prompt Management / Class 36: Evals — LLM-as-a-Judge, Bias Mitigation, RAG Triad & Agent Evaluation — confirm teaching language and approve 6W92_t9FveA
 - Module 13: AI Observability, Evaluation Pipelines & Prompt Management / Class 37: Prompt Management, DSPy & Fault Tolerance — missing video.
 - Module 13: AI Observability, Evaluation Pipelines & Prompt Management / Module 13 Quiz: AI Observability, Evaluation Pipelines & Prompt Management (90% Gate) — review the draft questions and confirm their educational accuracy.
-- Module 14: Cost Optimization, Fine-Tuning Infrastructure & Inference Optimization / Class 38: Cost Optimization Levers, RAG vs. Fine-Tuning, LoRA/QLoRA & Registry — missing video.
+- Module 14: Cost Optimization, Fine-Tuning Infrastructure & Inference Optimization / Class 38: Cost Optimization Levers, RAG vs. Fine-Tuning, LoRA/QLoRA & Registry — review teaching language, topic coverage and playlist quality.
+- Module 14: Cost Optimization, Fine-Tuning Infrastructure & Inference Optimization / Class 38: Cost Optimization Levers, RAG vs. Fine-Tuning, LoRA/QLoRA & Registry — confirm teaching language and approve m5FsWlrwFJM
+- Module 14: Cost Optimization, Fine-Tuning Infrastructure & Inference Optimization / Class 38: Cost Optimization Levers, RAG vs. Fine-Tuning, LoRA/QLoRA & Registry — confirm teaching language and approve KhBHVmmIV0Y
+- Module 14: Cost Optimization, Fine-Tuning Infrastructure & Inference Optimization / Class 38: Cost Optimization Levers, RAG vs. Fine-Tuning, LoRA/QLoRA & Registry — confirm teaching language and approve 6FYFRhYvlA8
 - Module 14: Cost Optimization, Fine-Tuning Infrastructure & Inference Optimization / Class 39: Inference Optimization — Quantization, Batching, Speculative Decoding & LRMs — missing video.
 - Module 14: Cost Optimization, Fine-Tuning Infrastructure & Inference Optimization / Class 40: Architecture-Level Optimization — Flash Attention, MoE, Distillation & GQA — missing video.
 - Module 14: Cost Optimization, Fine-Tuning Infrastructure & Inference Optimization / Module 14 Quiz: Cost Optimization, Fine-Tuning Infrastructure & Inference Optimization (90% Gate) — review the draft questions and confirm their educational accuracy.
-- Module 15: The 8-Step AI System Design Interview Framework & Real-World Case Studies / Class 41: The 8-Step AI System Design Interview Framework — missing video.
+- Module 15: The 8-Step AI System Design Interview Framework & Real-World Case Studies / Class 41: The 8-Step AI System Design Interview Framework — review teaching language, topic coverage and playlist quality.
+- Module 15: The 8-Step AI System Design Interview Framework & Real-World Case Studies / Class 41: The 8-Step AI System Design Interview Framework — confirm teaching language and approve wON2L2ZvKpE
+- Module 15: The 8-Step AI System Design Interview Framework & Real-World Case Studies / Class 41: The 8-Step AI System Design Interview Framework — confirm teaching language and approve o-k7h2G3Gco
+- Module 15: The 8-Step AI System Design Interview Framework & Real-World Case Studies / Class 41: The 8-Step AI System Design Interview Framework — confirm teaching language and approve pvlT056DAHs
 - Module 15: The 8-Step AI System Design Interview Framework & Real-World Case Studies / Class 42: Real-World Case Studies — Claude Code, Cursor & 10k-Call Voice Agent + Top 12 Scenarios — missing video.
 - Module 15: The 8-Step AI System Design Interview Framework & Real-World Case Studies / Module 15 Final Mastery Quiz (90% Gate) — review the draft questions and confirm their educational accuracy.
 
@@ -253,7 +431,10 @@ All courses require editorial review. The publication check recomputes the revis
 - M04 (দিন ২৩–৩০): সংখ্যা, সময়, অব্যয় ও দৈনন্দিন টিকে থাকা / Quiz 04: সংখ্যা, সময়, অব্যয় ও দৈনন্দিন টিকে থাকা (৯০% গেট) — review the draft questions and confirm their educational accuracy.
 - M05 (দিন ৩১–৩৭): মূল-ছাঁদ পদ্ধতি ও অতীত কাল / Day 31: তিন-অক্ষর মূল ف-ع-ل গঠন — missing video.
 - M05 (দিন ৩১–৩৭): মূল-ছাঁদ পদ্ধতি ও অতীত কাল / Day 32: মূল পরিবার ও শব্দের ছাঁদ — missing video.
-- M05 (দিন ৩১–৩৭): মূল-ছাঁদ পদ্ধতি ও অতীত কাল / Day 33: অতীত কাল الماضي প্রয়োগ — missing video.
+- M05 (দিন ৩১–৩৭): মূল-ছাঁদ পদ্ধতি ও অতীত কাল / Day 33: অতীত কাল الماضي প্রয়োগ — review teaching language, topic coverage and playlist quality.
+- M05 (দিন ৩১–৩৭): মূল-ছাঁদ পদ্ধতি ও অতীত কাল / Day 33: অতীত কাল الماضي প্রয়োগ — confirm teaching language and approve 8qjUg9GsT6Y
+- M05 (দিন ৩১–৩৭): মূল-ছাঁদ পদ্ধতি ও অতীত কাল / Day 33: অতীত কাল الماضي প্রয়োগ — confirm teaching language and approve gQTojpgsZic
+- M05 (দিন ৩১–৩৭): মূল-ছাঁদ পদ্ধতি ও অতীত কাল / Day 33: অতীত কাল الماضي প্রয়োগ — confirm teaching language and approve cLNuDL911HI
 - M05 (দিন ৩১–৩৭): মূল-ছাঁদ পদ্ধতি ও অতীত কাল / Day 34: সর্বনামসহ অতীত কাল — missing video.
 - M05 (দিন ৩১–৩৭): মূল-ছাঁদ পদ্ধতি ও অতীত কাল / Day 35: অতীত নেতিবাচকতা ও প্রশ্ন — missing video.
 - M05 (দিন ৩১–৩৭): মূল-ছাঁদ পদ্ধতি ও অতীত কাল / Day 36: গতকালের ঘটনা বর্ণনা — missing video.
@@ -459,8 +640,14 @@ All courses require editorial review. The publication check recomputes the revis
 - Introduction to C++ for DSA / Week 01: Introduction to C++, Dynamic Memory Allocation — missing video.
 - Introduction to C++ for DSA / Week 02: String, Class & Objects — missing video.
 - Introduction to C++ for DSA / Milestone 02 Quiz: Introduction to C++ for DSA — review the draft questions and confirm their educational accuracy.
-- Introduction to Data Structures / Week 01: Complexity, Vector & Binary Search — missing video.
-- Introduction to Data Structures / Week 02: Singly Linked List — missing video.
+- Introduction to Data Structures / Week 01: Complexity, Vector & Binary Search — review teaching language, topic coverage and playlist quality.
+- Introduction to Data Structures / Week 01: Complexity, Vector & Binary Search — confirm teaching language and approve 962GGIZ79p0
+- Introduction to Data Structures / Week 01: Complexity, Vector & Binary Search — confirm teaching language and approve WGvc0TKqdvA
+- Introduction to Data Structures / Week 01: Complexity, Vector & Binary Search — confirm teaching language and approve wAy6nDMPYAE
+- Introduction to Data Structures / Week 02: Singly Linked List — review teaching language, topic coverage and playlist quality.
+- Introduction to Data Structures / Week 02: Singly Linked List — confirm teaching language and approve _Vg_huqJrqA
+- Introduction to Data Structures / Week 02: Singly Linked List — confirm teaching language and approve oezsvufiEcw
+- Introduction to Data Structures / Week 02: Singly Linked List — confirm teaching language and approve Fsta_yh6Jas
 - Introduction to Data Structures / Week 03: STL List, Linked List Problem Solving & Midterm — missing video.
 - Introduction to Data Structures / Data Structures Midterm Quiz — review the draft questions and confirm their educational accuracy.
 - Stacks, Queues and Trees / Week 04: Stack & Queue — missing video.
@@ -470,7 +657,11 @@ All courses require editorial review. The publication check recomputes the revis
 - Stacks, Queues and Trees / Week 05: Binary Tree — confirm teaching language and approve eKJrXBCRuNQ
 - Stacks, Queues and Trees / Week 06: BST, Heap & STL — missing video.
 - Stacks, Queues and Trees / Milestone 03 Quiz: Introduction to Data Structures — review the draft questions and confirm their educational accuracy.
-- Introduction to Algorithms / Week 01: Graph Representation & Traversal — missing video.
+- Introduction to Algorithms / Week 01: Graph Representation & Traversal — review teaching language, topic coverage and playlist quality.
+- Introduction to Algorithms / Week 01: Graph Representation & Traversal — confirm teaching language and approve AfYqN3fGapc
+- Introduction to Algorithms / Week 01: Graph Representation & Traversal — confirm teaching language and approve ZdY1Fp9dKzs
+- Introduction to Algorithms / Week 01: Graph Representation & Traversal — confirm teaching language and approve G3md31tYnQ8
+- Introduction to Algorithms / Week 01: Graph Representation & Traversal — confirm teaching language and approve tWCZ_6hOedc
 - Introduction to Algorithms / Week 02: Cycle Detection & Dijkstra — review teaching language, topic coverage and playlist quality.
 - Introduction to Algorithms / Week 02: Cycle Detection & Dijkstra — confirm teaching language and approve WkTm8qu1lqU
 - Introduction to Algorithms / Week 02: Cycle Detection & Dijkstra — confirm teaching language and approve HuT-we8UH5Y
@@ -480,7 +671,11 @@ All courses require editorial review. The publication check recomputes the revis
 - Introduction to Algorithms / Week 03: Bellman-Ford, Floyd-Warshall Algorithm & DSU — confirm teaching language and approve oNI0rf2P9gE
 - Introduction to Algorithms / Week 03: Bellman-Ford, Floyd-Warshall Algorithm & DSU — confirm teaching language and approve wU6udHRIkcc
 - Introduction to Algorithms / Week 03: Bellman-Ford, Floyd-Warshall Algorithm & DSU — confirm teaching language and approve 5cF5Bgv59Sc
-- Introduction to Algorithms / Week 04: Dynamic Programming, 0-1 Knapsack — missing video.
+- Introduction to Algorithms / Week 04: Dynamic Programming, 0-1 Knapsack — review teaching language, topic coverage and playlist quality.
+- Introduction to Algorithms / Week 04: Dynamic Programming, 0-1 Knapsack — confirm teaching language and approve 5dRGRueKU3M
+- Introduction to Algorithms / Week 04: Dynamic Programming, 0-1 Knapsack — confirm teaching language and approve SfzYFfdv_64
+- Introduction to Algorithms / Week 04: Dynamic Programming, 0-1 Knapsack — confirm teaching language and approve kyLxTdsT8ws
+- Introduction to Algorithms / Week 04: Dynamic Programming, 0-1 Knapsack — confirm teaching language and approve KLBCUx1is2c
 - Introduction to Algorithms / Milestone 04 Quiz: Introduction to Algorithms — review the draft questions and confirm their educational accuracy.
 - Bonus Week — Advanced Algorithms / Bonus Week: Knapsack Variation, Merge Sort, LCS, MST — missing video.
 - Bonus Week — Advanced Algorithms / Bonus Week — Advanced Algorithms checkpoint — review the draft questions and confirm their educational accuracy.
@@ -492,7 +687,10 @@ All courses require editorial review. The publication check recomputes the revis
 - Cyber Basics, Law and Lab Setup / Cyber Basics, Law and Lab Setup checkpoint — review the draft questions and confirm their educational accuracy.
 - Linux and Networking / Class 03: Linux Basics — missing video.
 - Linux and Networking / Class 04: Text Tools and Windows CLI — missing video.
-- Linux and Networking / Class 05: Networking Models, IP and DNS — missing video.
+- Linux and Networking / Class 05: Networking Models, IP and DNS — review teaching language, topic coverage and playlist quality.
+- Linux and Networking / Class 05: Networking Models, IP and DNS — confirm teaching language and approve Q2iCBlF5x2o
+- Linux and Networking / Class 05: Networking Models, IP and DNS — confirm teaching language and approve yW_RL_bZG-w
+- Linux and Networking / Class 05: Networking Models, IP and DNS — confirm teaching language and approve qAyVND44jaE
 - Linux and Networking / Class 06: HTTP, TLS and Packets — missing video.
 - Linux and Networking / Linux and Networking checkpoint — review the draft questions and confirm their educational accuracy.
 - OS, Databases, Cloud and VPS / Class 07: Operating Systems and Databases — missing video.
@@ -510,14 +708,19 @@ All courses require editorial review. The publication check recomputes the revis
 - Network Security and Vulnerability Assessment / Class 16: Scoring and Findings — missing video.
 - Network Security and Vulnerability Assessment / Network Security and Vulnerability Assessment checkpoint — review the draft questions and confirm their educational accuracy.
 - Web Application Security (OWASP Top 10) / Class 17: HTTP Internals — missing video.
-- Web Application Security (OWASP Top 10) / Class 18: Burp Suite and OWASP — missing video.
+- Web Application Security (OWASP Top 10) / Class 18: Burp Suite and OWASP — review teaching language, topic coverage and playlist quality.
+- Web Application Security (OWASP Top 10) / Class 18: Burp Suite and OWASP — confirm teaching language and approve kggXlRIeRgo
 - Web Application Security (OWASP Top 10) / Class 19: SQL Injection — missing video.
 - Web Application Security (OWASP Top 10) / Class 20: Command Injection and Fixes — missing video.
 - Web Application Security (OWASP Top 10) / Class 21: XSS, CSRF, CSP — missing video.
 - Web Application Security (OWASP Top 10) / Class 22: JavaScript Analysis — missing video.
 - Web Application Security (OWASP Top 10) / Class 23: Broken Access Control, Auth and IDOR — missing video.
 - Web Application Security (OWASP Top 10) / Class 24: SSRF, File Upload and Deserialization — missing video.
-- Web Application Security (OWASP Top 10) / Class 25: API Security, JWT and Rate-Limit Attacks — missing video.
+- Web Application Security (OWASP Top 10) / Class 25: API Security, JWT and Rate-Limit Attacks — review teaching language, topic coverage and playlist quality.
+- Web Application Security (OWASP Top 10) / Class 25: API Security, JWT and Rate-Limit Attacks — confirm teaching language and approve Xo6-TGw1BS4
+- Web Application Security (OWASP Top 10) / Class 25: API Security, JWT and Rate-Limit Attacks — confirm teaching language and approve 6li9HLApim4
+- Web Application Security (OWASP Top 10) / Class 25: API Security, JWT and Rate-Limit Attacks — confirm teaching language and approve zOeulkVwu6w
+- Web Application Security (OWASP Top 10) / Class 25: API Security, JWT and Rate-Limit Attacks — confirm teaching language and approve r_h4v4i_E9A
 - Web Application Security (OWASP Top 10) / Class 26: OWASP Patch Verification and Secure Code Review — missing video.
 - Web Application Security (OWASP Top 10) / Web Security Quiz (90% Gate) — review the draft questions and confirm their educational accuracy.
 - Recon and Bug Bounty / Class 27: Bug Bounty and Recon — missing video.
@@ -526,11 +729,18 @@ All courses require editorial review. The publication check recomputes the revis
 - Penetration Testing and VAPT Reporting / Class 29: Method and Exploits — missing video.
 - Penetration Testing and VAPT Reporting / Class 30: Metasploit and Evidence — missing video.
 - Penetration Testing and VAPT Reporting / Class 31: Password Cracking — missing video.
-- Penetration Testing and VAPT Reporting / Class 32: Privilege Escalation — missing video.
+- Penetration Testing and VAPT Reporting / Class 32: Privilege Escalation — review teaching language, topic coverage and playlist quality.
+- Penetration Testing and VAPT Reporting / Class 32: Privilege Escalation — confirm teaching language and approve 6worDOlR-Uc
+- Penetration Testing and VAPT Reporting / Class 32: Privilege Escalation — confirm teaching language and approve DktNUaqzIkU
+- Penetration Testing and VAPT Reporting / Class 32: Privilege Escalation — confirm teaching language and approve BPrQtHJUUuk
+- Penetration Testing and VAPT Reporting / Class 32: Privilege Escalation — confirm teaching language and approve xHJ0_Vm7lK8
 - Penetration Testing and VAPT Reporting / Class 33: The Engagement — missing video.
 - Penetration Testing and VAPT Reporting / Class 34: The Report — missing video.
 - Penetration Testing and VAPT Reporting / Offensive Quiz (90% Gate) — review the draft questions and confirm their educational accuracy.
-- SOC, SIEM and EDR / Class 35: SIEM and Endpoints — missing video.
+- SOC, SIEM and EDR / Class 35: SIEM and Endpoints — review teaching language, topic coverage and playlist quality.
+- SOC, SIEM and EDR / Class 35: SIEM and Endpoints — confirm teaching language and approve F9WvZSrU59A
+- SOC, SIEM and EDR / Class 35: SIEM and Endpoints — confirm teaching language and approve pTvGrj3QOmU
+- SOC, SIEM and EDR / Class 35: SIEM and Endpoints — confirm teaching language and approve 8ZlHOZlNIKk
 - SOC, SIEM and EDR / Class 36: Detection and Triage — missing video.
 - SOC, SIEM and EDR / SOC, SIEM and EDR checkpoint — review the draft questions and confirm their educational accuracy.
 - Incident Response and Purple Team / Class 37: IR, Forensics, Crypto — missing video.
@@ -541,7 +751,10 @@ All courses require editorial review. The publication check recomputes the revis
 - Cloud Security and DevSecOps / Class 41: Design and Review — missing video.
 - Cloud Security and DevSecOps / Class 42: Security in CI — missing video.
 - Cloud Security and DevSecOps / Defensive & Cloud Quiz (90% Gate) — review the draft questions and confirm their educational accuracy.
-- AI and Agentic AI Security / Class 43: How LLM Apps Break — missing video.
+- AI and Agentic AI Security / Class 43: How LLM Apps Break — review teaching language, topic coverage and playlist quality.
+- AI and Agentic AI Security / Class 43: How LLM Apps Break — confirm teaching language and approve EWE7XVUplww
+- AI and Agentic AI Security / Class 43: How LLM Apps Break — confirm teaching language and approve yhUP1C4tI4Q
+- AI and Agentic AI Security / Class 43: How LLM Apps Break — confirm teaching language and approve 6HK7J7HxjJI
 - AI and Agentic AI Security / Class 44: Prompt Injection and Defence — missing video.
 - AI and Agentic AI Security / Class 45: Agents and MCP — missing video.
 - AI and Agentic AI Security / Class 46: ARTEX and AI-Written Code — missing video.
@@ -557,13 +770,28 @@ All courses require editorial review. The publication check recomputes the revis
 
 ### PL-DA-101
 
-- Excel & Statistical Analysis / Class 01: Excel Formulas, Pivot Tables & Statistical Summaries — missing video.
-- Excel & Statistical Analysis / Class 02: Excel Data Cleaning & Scenario Modeling — missing video.
+- Excel & Statistical Analysis / Class 01: Excel Formulas, Pivot Tables & Statistical Summaries — review teaching language, topic coverage and playlist quality.
+- Excel & Statistical Analysis / Class 01: Excel Formulas, Pivot Tables & Statistical Summaries — confirm teaching language and approve sFn0gE_y1U4
+- Excel & Statistical Analysis / Class 01: Excel Formulas, Pivot Tables & Statistical Summaries — confirm teaching language and approve YE1HBEY2upg
+- Excel & Statistical Analysis / Class 01: Excel Formulas, Pivot Tables & Statistical Summaries — confirm teaching language and approve Q3YY1Ue9j-k
+- Excel & Statistical Analysis / Class 01: Excel Formulas, Pivot Tables & Statistical Summaries — confirm teaching language and approve lkG1283Ev78
+- Excel & Statistical Analysis / Class 02: Excel Data Cleaning & Scenario Modeling — review teaching language, topic coverage and playlist quality.
+- Excel & Statistical Analysis / Class 02: Excel Data Cleaning & Scenario Modeling — confirm teaching language and approve Yv7QBZXEDDc
+- Excel & Statistical Analysis / Class 02: Excel Data Cleaning & Scenario Modeling — confirm teaching language and approve NdUZx_yyEqY
+- Excel & Statistical Analysis / Class 02: Excel Data Cleaning & Scenario Modeling — confirm teaching language and approve x7mzOYEn0XA
+- Excel & Statistical Analysis / Class 02: Excel Data Cleaning & Scenario Modeling — confirm teaching language and approve EwmuaqnoaKs
 - Excel & Statistical Analysis / Excel Analytics Checkpoint — review the draft questions and confirm their educational accuracy.
-- Power BI & Tableau Dashboards / Class 03: Power BI Data Models & DAX Measures — missing video.
+- Power BI & Tableau Dashboards / Class 03: Power BI Data Models & DAX Measures — review teaching language, topic coverage and playlist quality.
+- Power BI & Tableau Dashboards / Class 03: Power BI Data Models & DAX Measures — confirm teaching language and approve vUxWKReE5xg
+- Power BI & Tableau Dashboards / Class 03: Power BI Data Models & DAX Measures — confirm teaching language and approve sW5LoDA1ssM
+- Power BI & Tableau Dashboards / Class 03: Power BI Data Models & DAX Measures — confirm teaching language and approve TauUFV4JO_s
+- Power BI & Tableau Dashboards / Class 03: Power BI Data Models & DAX Measures — confirm teaching language and approve 5_PdaDgtpOY
 - Power BI & Tableau Dashboards / Conceptual Deep Dive: Designing Executive Dashboards — missing video.
 - Power BI & Tableau Dashboards / BI Dashboard Checkpoint — review the draft questions and confirm their educational accuracy.
-- SQL & PostgreSQL Foundations / Class 04: SQL Joins, Aggregations & CTEs — missing video.
+- SQL & PostgreSQL Foundations / Class 04: SQL Joins, Aggregations & CTEs — review teaching language, topic coverage and playlist quality.
+- SQL & PostgreSQL Foundations / Class 04: SQL Joins, Aggregations & CTEs — confirm teaching language and approve E7gQ-PgYkMc
+- SQL & PostgreSQL Foundations / Class 04: SQL Joins, Aggregations & CTEs — confirm teaching language and approve vHYeChEf2lA
+- SQL & PostgreSQL Foundations / Class 04: SQL Joins, Aggregations & CTEs — confirm teaching language and approve Vj6RqA_X-IE
 - SQL & PostgreSQL Foundations / Class 05: PostgreSQL Window Functions & Query Performance — missing video.
 - SQL & PostgreSQL Foundations / SQL & PostgreSQL Checkpoint — review the draft questions and confirm their educational accuracy.
 - Python EDA & Visualization / Class 06: Python Pandas EDA Workflow — missing video.
@@ -589,13 +817,17 @@ All courses require editorial review. The publication check recomputes the revis
 - Arrays, Strings & Sliding Windows / Class 01: Arrays, Two Pointers & Sliding Windows — confirm teaching language and approve rjP83yyzwRY
 - Arrays, Strings & Sliding Windows / Conceptual Deep Dive: Visualizing Complexity Trade-offs — missing video.
 - Arrays, Strings & Sliding Windows / Arrays & Windows Checkpoint — review the draft questions and confirm their educational accuracy.
-- Stacks, Queues & Linked Structures / Class 02: Stacks, Queues & Monotonic Patterns — missing video.
+- Stacks, Queues & Linked Structures / Class 02: Stacks, Queues & Monotonic Patterns — review teaching language, topic coverage and playlist quality.
+- Stacks, Queues & Linked Structures / Class 02: Stacks, Queues & Monotonic Patterns — confirm teaching language and approve rHQI4mrJ3cg
+- Stacks, Queues & Linked Structures / Class 02: Stacks, Queues & Monotonic Patterns — confirm teaching language and approve DtJVwbbicjQ
+- Stacks, Queues & Linked Structures / Class 02: Stacks, Queues & Monotonic Patterns — confirm teaching language and approve yRyumGu_owg
 - Stacks, Queues & Linked Structures / Class 03: Linked Lists & In-Place Reversal — missing video.
 - Stacks, Queues & Linked Structures / Linear Structures Checkpoint — review the draft questions and confirm their educational accuracy.
 - Trees & Graphs / Class 04: Binary Trees, BSTs & Traversals — missing video.
 - Trees & Graphs / Class 05: Graph BFS, DFS & Topological Sort — missing video.
 - Trees & Graphs / Trees & Graphs Checkpoint — review the draft questions and confirm their educational accuracy.
-- Dynamic Programming & Interview Week / Class 06: Dynamic Programming Patterns — missing video.
+- Dynamic Programming & Interview Week / Class 06: Dynamic Programming Patterns — review teaching language, topic coverage and playlist quality.
+- Dynamic Programming & Interview Week / Class 06: Dynamic Programming Patterns — confirm teaching language and approve 66hDgWottdA
 - Dynamic Programming & Interview Week / Class 07: Greedy, Backtracking & Interview Synthesis — missing video.
 - Dynamic Programming & Interview Week / DP & Interview Checkpoint — review the draft questions and confirm their educational accuracy.
 
@@ -604,23 +836,35 @@ All courses require editorial review. The publication check recomputes the revis
 - Module 01 (Days 1–7): Thinking in English, Pronunciation & Daily Fluency Habits / Day 01: Why Fluency Is a Habit, Not Perfection — review teaching language, topic coverage and playlist quality.
 - Module 01 (Days 1–7): Thinking in English, Pronunciation & Daily Fluency Habits / Day 01: Why Fluency Is a Habit, Not Perfection — confirm teaching language and approve K_5f8u2eeHE
 - Module 01 (Days 1–7): Thinking in English, Pronunciation & Daily Fluency Habits / Day 02: Sound Map: Vowels & Consonant Clarity — missing video.
-- Module 01 (Days 1–7): Thinking in English, Pronunciation & Daily Fluency Habits / Day 03: Word Stress, Sentence Stress & Rhythm — missing video.
-- Module 01 (Days 1–7): Thinking in English, Pronunciation & Daily Fluency Habits / Day 04: Thinking in English Without Translating — missing video.
+- Module 01 (Days 1–7): Thinking in English, Pronunciation & Daily Fluency Habits / Day 03: Word Stress, Sentence Stress & Rhythm — review teaching language, topic coverage and playlist quality.
+- Module 01 (Days 1–7): Thinking in English, Pronunciation & Daily Fluency Habits / Day 03: Word Stress, Sentence Stress & Rhythm — confirm teaching language and approve TFkt8aRVpfg
+- Module 01 (Days 1–7): Thinking in English, Pronunciation & Daily Fluency Habits / Day 03: Word Stress, Sentence Stress & Rhythm — confirm teaching language and approve vvdFF5PO1G8
+- Module 01 (Days 1–7): Thinking in English, Pronunciation & Daily Fluency Habits / Day 04: Thinking in English Without Translating — review teaching language, topic coverage and playlist quality.
+- Module 01 (Days 1–7): Thinking in English, Pronunciation & Daily Fluency Habits / Day 04: Thinking in English Without Translating — confirm teaching language and approve ux0AVQyaXqg
+- Module 01 (Days 1–7): Thinking in English, Pronunciation & Daily Fluency Habits / Day 04: Thinking in English Without Translating — confirm teaching language and approve rqhIQvNQ_SU
 - Module 01 (Days 1–7): Thinking in English, Pronunciation & Daily Fluency Habits / Day 05: Daily Fluency Habits & Shadowing Loop — missing video.
-- Module 01 (Days 1–7): Thinking in English, Pronunciation & Daily Fluency Habits / Day 06: Chunking & Collocations for Natural Speech — missing video.
+- Module 01 (Days 1–7): Thinking in English, Pronunciation & Daily Fluency Habits / Day 06: Chunking & Collocations for Natural Speech — review teaching language, topic coverage and playlist quality.
+- Module 01 (Days 1–7): Thinking in English, Pronunciation & Daily Fluency Habits / Day 06: Chunking & Collocations for Natural Speech — confirm teaching language and approve CxOeZxPHzJA
+- Module 01 (Days 1–7): Thinking in English, Pronunciation & Daily Fluency Habits / Day 06: Chunking & Collocations for Natural Speech — confirm teaching language and approve l19l7Mri6oI
+- Module 01 (Days 1–7): Thinking in English, Pronunciation & Daily Fluency Habits / Day 06: Chunking & Collocations for Natural Speech — confirm teaching language and approve 4CL4jL9dSjE
 - Module 01 (Days 1–7): Thinking in English, Pronunciation & Daily Fluency Habits / Day 07: Pronunciation Polish, Fluency Baseline & Week Review — missing video.
 - Module 01 (Days 1–7): Thinking in English, Pronunciation & Daily Fluency Habits / Module 01 Quiz: Thinking in English, Pronunciation & Daily Fluency Habits (90% Gate) — review the draft questions and confirm their educational accuracy.
 - Module 02 (Days 8–15): Spontaneous Everyday Conversations & Social Ease / Day 08: Greetings, Small Talk & Warm Openers — missing video.
 - Module 02 (Days 8–15): Spontaneous Everyday Conversations & Social Ease / Day 09: Asking & Answering Everyday Questions — missing video.
 - Module 02 (Days 8–15): Spontaneous Everyday Conversations & Social Ease / Day 10: Describing Your Day & Routines Naturally — missing video.
-- Module 02 (Days 8–15): Spontaneous Everyday Conversations & Social Ease / Day 11: Opinions, Preferences & Polite Disagreement — missing video.
+- Module 02 (Days 8–15): Spontaneous Everyday Conversations & Social Ease / Day 11: Opinions, Preferences & Polite Disagreement — review teaching language, topic coverage and playlist quality.
+- Module 02 (Days 8–15): Spontaneous Everyday Conversations & Social Ease / Day 11: Opinions, Preferences & Polite Disagreement — confirm teaching language and approve 9ByDByNoml4
+- Module 02 (Days 8–15): Spontaneous Everyday Conversations & Social Ease / Day 11: Opinions, Preferences & Polite Disagreement — confirm teaching language and approve whKyHP5vc3I
 - Module 02 (Days 8–15): Spontaneous Everyday Conversations & Social Ease / Day 12: Making Plans, Invitations & Responding — missing video.
 - Module 02 (Days 8–15): Spontaneous Everyday Conversations & Social Ease / Day 13: Social Confidence, Turn-Taking & Repair — missing video.
 - Module 02 (Days 8–15): Spontaneous Everyday Conversations & Social Ease / Day 14: Story Snippets: Sharing Experiences in Conversation — missing video.
 - Module 02 (Days 8–15): Spontaneous Everyday Conversations & Social Ease / Day 15: Everyday Conversation Simulation & Milestone 01 Recording — missing video.
 - Module 02 (Days 8–15): Spontaneous Everyday Conversations & Social Ease / Module 02 Quiz: Spontaneous Everyday Conversations & Social Ease (90% Gate) — review the draft questions and confirm their educational accuracy.
 - Module 03 (Days 16–22): Engaging Storytelling & Narrative Fluency / Day 16: Story Structure: Hook, Context, Build-Up & Punchline — missing video.
-- Module 03 (Days 16–22): Engaging Storytelling & Narrative Fluency / Day 17: Past Tenses for Vivid Storytelling — missing video.
+- Module 03 (Days 16–22): Engaging Storytelling & Narrative Fluency / Day 17: Past Tenses for Vivid Storytelling — review teaching language, topic coverage and playlist quality.
+- Module 03 (Days 16–22): Engaging Storytelling & Narrative Fluency / Day 17: Past Tenses for Vivid Storytelling — confirm teaching language and approve UoSQq6r_N6U
+- Module 03 (Days 16–22): Engaging Storytelling & Narrative Fluency / Day 17: Past Tenses for Vivid Storytelling — confirm teaching language and approve S-H34yP1Vhs
+- Module 03 (Days 16–22): Engaging Storytelling & Narrative Fluency / Day 17: Past Tenses for Vivid Storytelling — confirm teaching language and approve igOb9cSoUbo
 - Module 03 (Days 16–22): Engaging Storytelling & Narrative Fluency / Day 18: Adding Detail, Emotion & Sensory Language — missing video.
 - Module 03 (Days 16–22): Engaging Storytelling & Narrative Fluency / Day 19: Pacing, Pauses & Dramatic Delivery — missing video.
 - Module 03 (Days 16–22): Engaging Storytelling & Narrative Fluency / Day 20: Funny, Inspiring & Personal Stories — missing video.
@@ -631,7 +875,10 @@ All courses require editorial review. The publication check recomputes the revis
 - Module 04 (Days 23–30): Opinions, Debates, Persuasion & Global Accents / Day 24: Compare, Contrast & Evaluate Ideas — missing video.
 - Module 04 (Days 23–30): Opinions, Debates, Persuasion & Global Accents / Day 25: Persuasion, Evidence & Counterarguments — missing video.
 - Module 04 (Days 23–30): Opinions, Debates, Persuasion & Global Accents / Day 26: Debate Practice & Handling Pushback — missing video.
-- Module 04 (Days 23–30): Opinions, Debates, Persuasion & Global Accents / Day 27: Global Accents: American, British & Indian English — missing video.
+- Module 04 (Days 23–30): Opinions, Debates, Persuasion & Global Accents / Day 27: Global Accents: American, British & Indian English — review teaching language, topic coverage and playlist quality.
+- Module 04 (Days 23–30): Opinions, Debates, Persuasion & Global Accents / Day 27: Global Accents: American, British & Indian English — confirm teaching language and approve 1s8inryL7xQ
+- Module 04 (Days 23–30): Opinions, Debates, Persuasion & Global Accents / Day 27: Global Accents: American, British & Indian English — confirm teaching language and approve d2gitF9_CS4
+- Module 04 (Days 23–30): Opinions, Debates, Persuasion & Global Accents / Day 27: Global Accents: American, British & Indian English — confirm teaching language and approve oUWZP3QiiwM
 - Module 04 (Days 23–30): Opinions, Debates, Persuasion & Global Accents / Day 28: Understanding Fast Speech & Connected Speech — missing video.
 - Module 04 (Days 23–30): Opinions, Debates, Persuasion & Global Accents / Day 29: Listening for Gist, Detail & Inference — missing video.
 - Module 04 (Days 23–30): Opinions, Debates, Persuasion & Global Accents / Day 30: Opinion Debate Showcase & Milestone 02 Recording — missing video.
@@ -662,7 +909,9 @@ All courses require editorial review. The publication check recomputes the revis
 - Module 07 (Days 46–52): Presentations, Interviews & Spontaneous Q&A / Day 52: Presentation + Interview Simulation — missing video.
 - Module 07 (Days 46–52): Presentations, Interviews & Spontaneous Q&A / Module 07 Quiz: Presentations, Interviews & Spontaneous Q&A (90% Gate) — review the draft questions and confirm their educational accuracy.
 - Module 08 (Days 53–60): All-Round Natural Fluency Mastery & Graduation Capstone / Day 53: Advanced Vocabulary & Precision — missing video.
-- Module 08 (Days 53–60): All-Round Natural Fluency Mastery & Graduation Capstone / Day 54: Speed, Flow & Reducing Fillers — missing video.
+- Module 08 (Days 53–60): All-Round Natural Fluency Mastery & Graduation Capstone / Day 54: Speed, Flow & Reducing Fillers — review teaching language, topic coverage and playlist quality.
+- Module 08 (Days 53–60): All-Round Natural Fluency Mastery & Graduation Capstone / Day 54: Speed, Flow & Reducing Fillers — confirm teaching language and approve U_Oz1wLKCDg
+- Module 08 (Days 53–60): All-Round Natural Fluency Mastery & Graduation Capstone / Day 54: Speed, Flow & Reducing Fillers — confirm teaching language and approve wJHXHbqOfLA
 - Module 08 (Days 53–60): All-Round Natural Fluency Mastery & Graduation Capstone / Day 55: Natural Pronunciation in Long Speech — missing video.
 - Module 08 (Days 53–60): All-Round Natural Fluency Mastery & Graduation Capstone / Day 56: Social & Professional Roleplay Marathon — missing video.
 - Module 08 (Days 53–60): All-Round Natural Fluency Mastery & Graduation Capstone / Day 57: Thinking in English Under Pressure — missing video.
@@ -678,30 +927,49 @@ All courses require editorial review. The publication check recomputes the revis
 - Getting Ready to Build / Class 03: AI Coding Agent Fundamentals, Developer Tools, Git/GitHub & First Deployment — missing video.
 - Getting Ready to Build / Getting Ready to Build checkpoint — review the draft questions and confirm their educational accuracy.
 - Software Engineering Fundamentals / Class 04: Core Software Fundamentals & Software Interface Structure — missing video.
-- Software Engineering Fundamentals / Class 05: Interface Design, Responsive Layouts, Flexbox/Grid & Tailwind CSS — missing video.
+- Software Engineering Fundamentals / Class 05: Interface Design, Responsive Layouts, Flexbox/Grid & Tailwind CSS — review teaching language, topic coverage and playlist quality.
+- Software Engineering Fundamentals / Class 05: Interface Design, Responsive Layouts, Flexbox/Grid & Tailwind CSS — confirm teaching language and approve H_kSd4kn0E8
+- Software Engineering Fundamentals / Class 05: Interface Design, Responsive Layouts, Flexbox/Grid & Tailwind CSS — confirm teaching language and approve bCoGSt9zn4Y
+- Software Engineering Fundamentals / Class 05: Interface Design, Responsive Layouts, Flexbox/Grid & Tailwind CSS — confirm teaching language and approve rRzeygfoHI4
 - Software Engineering Fundamentals / Class 06: Git/GitHub Workflow, AI Learning Companion & Practical Project Prep — missing video.
 - Software Engineering Fundamentals / Software Engineering Fundamentals checkpoint — review the draft questions and confirm their educational accuracy.
-- Programming Logic & Problem Solving / Class 07: JavaScript Fundamentals, Data Types, Variables, Operators, Conditionals & Loops — missing video.
+- Programming Logic & Problem Solving / Class 07: JavaScript Fundamentals, Data Types, Variables, Operators, Conditionals & Loops — review teaching language, topic coverage and playlist quality.
+- Programming Logic & Problem Solving / Class 07: JavaScript Fundamentals, Data Types, Variables, Operators, Conditionals & Loops — confirm teaching language and approve _b6NgY_pMdw
+- Programming Logic & Problem Solving / Class 07: JavaScript Fundamentals, Data Types, Variables, Operators, Conditionals & Loops — confirm teaching language and approve ABI7xcDCnVs
+- Programming Logic & Problem Solving / Class 07: JavaScript Fundamentals, Data Types, Variables, Operators, Conditionals & Loops — confirm teaching language and approve 77YcUSLPqfc
 - Programming Logic & Problem Solving / Class 08: Arrays, Objects, Functions, String Manipulation, Scope & Closures — missing video.
 - Programming Logic & Problem Solving / Class 09: Modern JS, Asynchronous Programming, DOM Manipulation, API Integration & AI-Assisted Apps — review teaching language, topic coverage and playlist quality.
 - Programming Logic & Problem Solving / Class 09: Modern JS, Asynchronous Programming, DOM Manipulation, API Integration & AI-Assisted Apps — confirm teaching language and approve x5trGVMKTdY
 - Programming Logic & Problem Solving / Milestone 2 90% Quiz Gate — review the draft questions and confirm their educational accuracy.
-- Interactive Software Engineering / Class 10: TypeScript Fundamentals, Type Safety, Error Resolution & TypeScript with AI — missing video.
-- Interactive Software Engineering / Class 11: Component-Based Development with React, Event Handling & Interactive Forms — missing video.
+- Interactive Software Engineering / Class 10: TypeScript Fundamentals, Type Safety, Error Resolution & TypeScript with AI — review teaching language, topic coverage and playlist quality.
+- Interactive Software Engineering / Class 10: TypeScript Fundamentals, Type Safety, Error Resolution & TypeScript with AI — confirm teaching language and approve NNS4a9_nY44
+- Interactive Software Engineering / Class 10: TypeScript Fundamentals, Type Safety, Error Resolution & TypeScript with AI — confirm teaching language and approve DTR2p7D6tjk
+- Interactive Software Engineering / Class 10: TypeScript Fundamentals, Type Safety, Error Resolution & TypeScript with AI — confirm teaching language and approve OF1REdcRtq0
+- Interactive Software Engineering / Class 11: Component-Based Development with React, Event Handling & Interactive Forms — review teaching language, topic coverage and playlist quality.
+- Interactive Software Engineering / Class 11: Component-Based Development with React, Event Handling & Interactive Forms — confirm teaching language and approve 1KH5JCuKas0
 - Interactive Software Engineering / Class 12: REST API Integration, Data Flow, AI-Assisted Components, Project & Deployment — missing video.
 - Interactive Software Engineering / Interactive Software Engineering checkpoint — review the draft questions and confirm their educational accuracy.
 - AI-Native Engineering: Build Almost Anything / Class 13: Agentic Development Environment & Context Management — missing video.
-- AI-Native Engineering: Build Almost Anything / Class 14: Specification-Driven Development, Requirements & Task-Sized Prompting — missing video.
+- AI-Native Engineering: Build Almost Anything / Class 14: Specification-Driven Development, Requirements & Task-Sized Prompting — review teaching language, topic coverage and playlist quality.
+- AI-Native Engineering: Build Almost Anything / Class 14: Specification-Driven Development, Requirements & Task-Sized Prompting — confirm teaching language and approve 9MImID9o8MQ
+- AI-Native Engineering: Build Almost Anything / Class 14: Specification-Driven Development, Requirements & Task-Sized Prompting — confirm teaching language and approve HLfeqYsk7vg
+- AI-Native Engineering: Build Almost Anything / Class 14: Specification-Driven Development, Requirements & Task-Sized Prompting — confirm teaching language and approve yH-qzlkzPbs
 - AI-Native Engineering: Build Almost Anything / Class 15: AI Plan Evaluation, Feature Development, Code Review, Recovery & Handover — missing video.
 - AI-Native Engineering: Build Almost Anything / Foundation 90% Quiz Gate — review the draft questions and confirm their educational accuracy.
-- Full-Cycle Feature Development / Class 16: Next.js Architecture, Routing, Rendering & Data Fetching — missing video.
+- Full-Cycle Feature Development / Class 16: Next.js Architecture, Routing, Rendering & Data Fetching — review teaching language, topic coverage and playlist quality.
+- Full-Cycle Feature Development / Class 16: Next.js Architecture, Routing, Rendering & Data Fetching — confirm teaching language and approve ZVnjOPwW4ZA
+- Full-Cycle Feature Development / Class 16: Next.js Architecture, Routing, Rendering & Data Fetching — confirm teaching language and approve gSSsZReIFRk
+- Full-Cycle Feature Development / Class 16: Next.js Architecture, Routing, Rendering & Data Fetching — confirm teaching language and approve 9Ge9Wi99z3Q
 - Full-Cycle Feature Development / Class 17: UI Integration, shadcn/ui, Authentication & BetterAuth OAuth — missing video.
 - Full-Cycle Feature Development / Class 18: Specification-to-Deployment Workflow & Full-Cycle Development Project — missing video.
 - Full-Cycle Feature Development / Full-Cycle Feature Development checkpoint — review the draft questions and confirm their educational accuracy.
 - Backend Engineering with Python & FastAPI / Class 19: Python Programming, Data Structures, Control Flow & Functions — review teaching language, topic coverage and playlist quality.
 - Backend Engineering with Python & FastAPI / Class 19: Python Programming, Data Structures, Control Flow & Functions — confirm teaching language and approve Rl0ludWTLxs
 - Backend Engineering with Python & FastAPI / Class 20: Functions, Modules, Exception Handling, Data Processing & Virtual Environments — missing video.
-- Backend Engineering with Python & FastAPI / Class 21: FastAPI, REST API Design, Pydantic Validation & CRUD Testing — missing video.
+- Backend Engineering with Python & FastAPI / Class 21: FastAPI, REST API Design, Pydantic Validation & CRUD Testing — review teaching language, topic coverage and playlist quality.
+- Backend Engineering with Python & FastAPI / Class 21: FastAPI, REST API Design, Pydantic Validation & CRUD Testing — confirm teaching language and approve 7AMjmCTumuo
+- Backend Engineering with Python & FastAPI / Class 21: FastAPI, REST API Design, Pydantic Validation & CRUD Testing — confirm teaching language and approve VyoGAoxQhxM
+- Backend Engineering with Python & FastAPI / Class 21: FastAPI, REST API Design, Pydantic Validation & CRUD Testing — confirm teaching language and approve WRjXIA5pMtk
 - Backend Engineering with Python & FastAPI / Backend Engineering with Python & FastAPI checkpoint — review the draft questions and confirm their educational accuracy.
 - Database Engineering & Security / Class 22: SQL, Relational Database Design, Normalization & Advanced Queries — review teaching language, topic coverage and playlist quality.
 - Database Engineering & Security / Class 22: SQL, Relational Database Design, Normalization & Advanced Queries — confirm teaching language and approve oqRU2So6Z2Y
@@ -709,9 +977,15 @@ All courses require editorial review. The publication check recomputes the revis
 - Database Engineering & Security / Class 24: CI/CD Pipeline Fundamentals & Backend Deployment — review teaching language, topic coverage and playlist quality.
 - Database Engineering & Security / Class 24: CI/CD Pipeline Fundamentals & Backend Deployment — confirm teaching language and approve WbRDkJ4lPdY
 - Database Engineering & Security / Backend 90% Quiz Gate — review the draft questions and confirm their educational accuracy.
-- Applied AI Engineering & Integrations / Class 25: LLMs, AI APIs, Model Selection, Context Engineering & Structured Outputs — missing video.
+- Applied AI Engineering & Integrations / Class 25: LLMs, AI APIs, Model Selection, Context Engineering & Structured Outputs — review teaching language, topic coverage and playlist quality.
+- Applied AI Engineering & Integrations / Class 25: LLMs, AI APIs, Model Selection, Context Engineering & Structured Outputs — confirm teaching language and approve qvTvXpz6gGc
+- Applied AI Engineering & Integrations / Class 25: LLMs, AI APIs, Model Selection, Context Engineering & Structured Outputs — confirm teaching language and approve ajphjZ3Faaw
+- Applied AI Engineering & Integrations / Class 25: LLMs, AI APIs, Model Selection, Context Engineering & Structured Outputs — confirm teaching language and approve 2yi4mAN3CtE
 - Applied AI Engineering & Integrations / Class 26: AI Feature Engineering, RAG/Embeddings, Semantic Search & Function Calling — missing video.
-- Applied AI Engineering & Integrations / Class 27: AI Evaluation, Guardrails, Third-Party APIs, Webhooks & n8n Automation — missing video.
+- Applied AI Engineering & Integrations / Class 27: AI Evaluation, Guardrails, Third-Party APIs, Webhooks & n8n Automation — review teaching language, topic coverage and playlist quality.
+- Applied AI Engineering & Integrations / Class 27: AI Evaluation, Guardrails, Third-Party APIs, Webhooks & n8n Automation — confirm teaching language and approve iIVZemULfrc
+- Applied AI Engineering & Integrations / Class 27: AI Evaluation, Guardrails, Third-Party APIs, Webhooks & n8n Automation — confirm teaching language and approve YY-egxTQirA
+- Applied AI Engineering & Integrations / Class 27: AI Evaluation, Guardrails, Third-Party APIs, Webhooks & n8n Automation — confirm teaching language and approve 6CNpkQ2Lzv0
 - Applied AI Engineering & Integrations / Applied AI Engineering & Integrations checkpoint — review the draft questions and confirm their educational accuracy.
 - Business Discovery & Solution Architecture / Class 28: Business & Customer Understanding, Business Models & Process Mapping — missing video.
 - Business Discovery & Solution Architecture / Class 29: Discovery Calls, Requirements Engineering, Scoping & Solution Architecture — missing video.
@@ -726,15 +1000,28 @@ All courses require editorial review. The publication check recomputes the revis
 
 - Foundations / Class 01: Financial Modelling & Excel for Finance — missing video.
 - Foundations / Class 02: DSE Financial Statement Mapping & Accounting Foundations — missing video.
-- Foundations / Class 03: Building an Integrated 3-Statement Model — missing video.
+- Foundations / Class 03: Building an Integrated 3-Statement Model — review teaching language, topic coverage and playlist quality.
+- Foundations / Class 03: Building an Integrated 3-Statement Model — confirm teaching language and approve UMYDxmiVin4
+- Foundations / Class 03: Building an Integrated 3-Statement Model — confirm teaching language and approve 1KvrQOQPCDI
+- Foundations / Class 03: Building an Integrated 3-Statement Model — confirm teaching language and approve 1AUBZbbk53g
 - Foundations / Class 04: Scenario Analysis, Sensitivity & Model Integrity Audits — missing video.
 - Foundations / Module 1 Quiz: Foundations — review the draft questions and confirm their educational accuracy.
-- Valuation / Class 05: DCF Foundations & Free Cash Flow Forecasting — missing video.
+- Valuation / Class 05: DCF Foundations & Free Cash Flow Forecasting — review teaching language, topic coverage and playlist quality.
+- Valuation / Class 05: DCF Foundations & Free Cash Flow Forecasting — confirm teaching language and approve B7nP6ZX5B54
+- Valuation / Class 05: DCF Foundations & Free Cash Flow Forecasting — confirm teaching language and approve VqfJX4hcdnU
+- Valuation / Class 05: DCF Foundations & Free Cash Flow Forecasting — confirm teaching language and approve 8_qzPEnHZZI
+- Valuation / Class 05: DCF Foundations & Free Cash Flow Forecasting — confirm teaching language and approve M8cuAJYYnTM
 - Valuation / Class 06: Bangladesh (BD) WACC & Cost of Capital Modelling — missing video.
 - Valuation / Class 07: DSE Comparable Companies & Market Multiples — missing video.
-- Valuation / Class 08: Football Field Valuation & Investment Memo Deck — missing video.
+- Valuation / Class 08: Football Field Valuation & Investment Memo Deck — review teaching language, topic coverage and playlist quality.
+- Valuation / Class 08: Football Field Valuation & Investment Memo Deck — confirm teaching language and approve o3KtjjJsB1w
+- Valuation / Class 08: Football Field Valuation & Investment Memo Deck — confirm teaching language and approve 0e_9FwBih-Q
+- Valuation / Class 08: Football Field Valuation & Investment Memo Deck — confirm teaching language and approve Hf4niCYe1R8
 - Valuation / Module 2 Quiz: Valuation — review the draft questions and confirm their educational accuracy.
-- FP&A / Class 09: FP&A Planning, Budgeting & Variance Analysis — missing video.
+- FP&A / Class 09: FP&A Planning, Budgeting & Variance Analysis — review teaching language, topic coverage and playlist quality.
+- FP&A / Class 09: FP&A Planning, Budgeting & Variance Analysis — confirm teaching language and approve qc9JqTEH5p4
+- FP&A / Class 09: FP&A Planning, Budgeting & Variance Analysis — confirm teaching language and approve HPDBgabluLM
+- FP&A / Class 09: FP&A Planning, Budgeting & Variance Analysis — confirm teaching language and approve 4loX4CYyNBQ
 - FP&A / Class 10: Capex Feasibility & Project Financial Evaluation — missing video.
 - FP&A / Class 11: Annual Budget Consolidation & Management Reporting — missing video.
 - FP&A / Class 12: FP&A Annual Cycle & Capstone — missing video.
@@ -756,7 +1043,10 @@ All courses require editorial review. The publication check recomputes the revis
 - Next.js, Streaming UI & AI Integration / Conceptual Deep Dive: Designing RAG Pipelines & Tool Calling — missing video.
 - Next.js, Streaming UI & AI Integration / Class 07: AI SDK Integration with BYOK Failover — missing video.
 - Next.js, Streaming UI & AI Integration / AI RAG Checkpoint — review the draft questions and confirm their educational accuracy.
-- Deployment, CI/CD & Capstone / Class 08: Docker, NGINX, CI/CD & Observability — missing video.
+- Deployment, CI/CD & Capstone / Class 08: Docker, NGINX, CI/CD & Observability — review teaching language, topic coverage and playlist quality.
+- Deployment, CI/CD & Capstone / Class 08: Docker, NGINX, CI/CD & Observability — confirm teaching language and approve mEAcyo2qdm8
+- Deployment, CI/CD & Capstone / Class 08: Docker, NGINX, CI/CD & Observability — confirm teaching language and approve fkJE7GSkykw
+- Deployment, CI/CD & Capstone / Class 08: Docker, NGINX, CI/CD & Observability — confirm teaching language and approve Oh7yIKH2JGI
 - Deployment, CI/CD & Capstone / Deployment, CI/CD & Capstone checkpoint — review the draft questions and confirm their educational accuracy.
 - System Design & Testing Elective / Bonus Class: System Design for AI Products — missing video.
 - System Design & Testing Elective / Bonus Class: Testing Strategy & Quality Gates — missing video.
@@ -777,14 +1067,26 @@ All courses require editorial review. The publication check recomputes the revis
 - Data Contracts, APIs & Reliable Orchestration / Class 07: Batching, Scheduling & State Control — missing video.
 - Data Contracts, APIs & Reliable Orchestration / Class 08: Error Handling, Retries & Human Gates — missing video.
 - Data Contracts, APIs & Reliable Orchestration / Module 02 Quiz: Data Contracts, APIs & Reliable Orchestration — review the draft questions and confirm their educational accuracy.
-- Single-Agent Engineering & Tool Use / Class 09: Agent Architecture & Execution Loops — missing video.
+- Single-Agent Engineering & Tool Use / Class 09: Agent Architecture & Execution Loops — review teaching language, topic coverage and playlist quality.
+- Single-Agent Engineering & Tool Use / Class 09: Agent Architecture & Execution Loops — confirm teaching language and approve _IFipLedyiA
+- Single-Agent Engineering & Tool Use / Class 09: Agent Architecture & Execution Loops — confirm teaching language and approve Ou_v9lk0rxg
+- Single-Agent Engineering & Tool Use / Class 09: Agent Architecture & Execution Loops — confirm teaching language and approve xhvt1cfPS68
 - Single-Agent Engineering & Tool Use / Class 10: Tool Calling, Schemas & Validation — missing video.
 - Single-Agent Engineering & Tool Use / Class 11: Memory & Context Window Management — missing video.
 - Single-Agent Engineering & Tool Use / Class 12: Production Integrations & Agent Testing — missing video.
 - Single-Agent Engineering & Tool Use / Module 03 Quiz: Single-Agent Engineering & Tool Use — review the draft questions and confirm their educational accuracy.
-- RAG, MCP & Multi-Agent Systems / Class 13: Document Ingestion, Chunking & Vector Search — missing video.
-- RAG, MCP & Multi-Agent Systems / Class 14: Ground-Truth RAG Pipelines & Retrieval Eval — missing video.
-- RAG, MCP & Multi-Agent Systems / Class 15: Model Context Protocol (MCP) — missing video.
+- RAG, MCP & Multi-Agent Systems / Class 13: Document Ingestion, Chunking & Vector Search — review teaching language, topic coverage and playlist quality.
+- RAG, MCP & Multi-Agent Systems / Class 13: Document Ingestion, Chunking & Vector Search — confirm teaching language and approve jwWL3hy-Z7A
+- RAG, MCP & Multi-Agent Systems / Class 13: Document Ingestion, Chunking & Vector Search — confirm teaching language and approve 3p9UnvgR4DI
+- RAG, MCP & Multi-Agent Systems / Class 13: Document Ingestion, Chunking & Vector Search — confirm teaching language and approve uf1Oi6dua0I
+- RAG, MCP & Multi-Agent Systems / Class 14: Ground-Truth RAG Pipelines & Retrieval Eval — review teaching language, topic coverage and playlist quality.
+- RAG, MCP & Multi-Agent Systems / Class 14: Ground-Truth RAG Pipelines & Retrieval Eval — confirm teaching language and approve hzWv-apa4k4
+- RAG, MCP & Multi-Agent Systems / Class 14: Ground-Truth RAG Pipelines & Retrieval Eval — confirm teaching language and approve -_52DIIOsCE
+- RAG, MCP & Multi-Agent Systems / Class 14: Ground-Truth RAG Pipelines & Retrieval Eval — confirm teaching language and approve _uIzmNak7zg
+- RAG, MCP & Multi-Agent Systems / Class 15: Model Context Protocol (MCP) — review teaching language, topic coverage and playlist quality.
+- RAG, MCP & Multi-Agent Systems / Class 15: Model Context Protocol (MCP) — confirm teaching language and approve 7j_NE6Pjv-E
+- RAG, MCP & Multi-Agent Systems / Class 15: Model Context Protocol (MCP) — confirm teaching language and approve hSxdqkKZoqw
+- RAG, MCP & Multi-Agent Systems / Class 15: Model Context Protocol (MCP) — confirm teaching language and approve yzvLfHb0nqE
 - RAG, MCP & Multi-Agent Systems / Class 16: Multi-Agent Systems & Orchestration — missing video.
 - RAG, MCP & Multi-Agent Systems / Module 04 Quiz: RAG, MCP & Multi-Agent Systems — review the draft questions and confirm their educational accuracy.
 - Business Automation & AI Applications / Class 17: Support, Triage & Sales Workflows — missing video.
