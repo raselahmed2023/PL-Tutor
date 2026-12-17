@@ -45,6 +45,8 @@ npm start
 
 The browser checks use an installed Chrome. With Playwright Chromium, leave the channel unset and run `npx playwright install chromium` first. Stop other local servers before running a build. The final command runs the built application with your configured environment. The tests use isolated PostgreSQL and run independently of that command.
 
+With a configured YouTube key, `npm run test:publication` also exercises a full publication cycle on a disposable demo. It makes real metadata calls and uses no search quota. The other test commands above do not need a YouTube key.
+
 ## Engineering references
 
 - [Implementation status](docs/implementation_tracker.md) and [final audit](docs/final_audit_report.md)
