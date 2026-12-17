@@ -20,6 +20,8 @@ import {
 import { courseQuality } from "./course-quality";
 import { youtubeId } from "@/lib/studio";
 import { verifyVideo } from "./youtube-sourcer";
+import { assertCatalogVideoUsage, StudioError } from "./course-studio";
+import { hasRegionLimits, matchesTeachingAudio } from "./video-verification";
 import { validPlaylist, validTeachingLanguage } from "./course-quality";
 import { inngest } from "@/inngest/client";
 import { issueCertificateIfEligible } from "./certificate-service";
@@ -611,14 +613,19 @@ export async function swapDeadLink(body: Record<string, unknown>, adminId: strin
         (video.status !== "broken" && !reported)) {
       return { status: "invalid", message: "This link changed or is no longer marked for review. Refresh the queue." };
     }
-    if (review.lessons.some(l => l.videos.some(v => v.id === replacement))) {
-      return { status: "invalid", message: "That video already appears in the course." };
-    }
     const duration = lesson.videos.reduce((sum, v) => sum + (v.key === key ? detail.durationSeconds :
       Number(v.metadata?.endSeconds ?? v.duration) - Number(v.metadata?.startSeconds ?? 0)), 0);
     if (!validPlaylist(lesson.minutes, duration, lesson.videos.length, lesson.type === "conceptual_session") ||
-        !validTeachingLanguage(course.code, detail.language) || !detail.languageConfirmed) {
-      return { status: "invalid", message: "Duration or teaching language needs review. Check the replacement in Course Studio." };
+        !validTeachingLanguage(course.code, detail.language) || !detail.languageConfirmed ||
+        !matchesTeachingAudio(detail.defaultAudioLanguage, detail.language) || hasRegionLimits(detail.regionRestriction)) {
+      return { status: "invalid", message: "Duration, availability or teaching language needs review. Check the replacement in Course Studio." };
+    }
+    try {
+      await assertCatalogVideoUsage(tx, { videoId: replacement, itemId: lesson.id, key: video.key,
+        start: 0, end: detail.durationSeconds });
+    } catch (error) {
+      if (error instanceof StudioError) return { status:"invalid", message:error.message };
+      throw error;
     }
     const replacedAt = new Date().toISOString();
     const [updated] = await tx.update(classVideos).set({

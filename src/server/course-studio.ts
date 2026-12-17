@@ -1,9 +1,9 @@
-import { and, eq } from "drizzle-orm";
+import { and, eq, sql } from "drizzle-orm";
 import { assignments, classVideos, courses, db, missions, moduleItems, modules, quizzes } from "@/db";
 import { youtubeId, type StudioChange } from "@/lib/studio";
 import { assignmentKinds, courseQuality, validTeachingLanguage, type CourseReview } from "./course-quality";
 import { verifyVideo } from "./youtube-sourcer";
-import { hasVerifiedVideo } from "./video-verification";
+import { distinctSegment, hasRegionLimits, hasVerifiedVideo, matchesTeachingAudio } from "./video-verification";
 
 type Tx = Parameters<Parameters<typeof db.transaction>[0]>[0];
 type Lesson = CourseReview["lessons"][number];
@@ -59,24 +59,41 @@ function verifiedTimeRange(start: number, end: number, duration: number) {
   if (start >= end || end > duration) throw new StudioError("Choose a segment inside the verified video duration.");
 }
 
-async function applyVideo(tx: Tx, report: CourseReview, lesson: Lesson, change: Extract<StudioChange, { action: "video" }>,
+export async function assertCatalogVideoUsage(tx: Tx, proposed: {
+  videoId: string; itemId: string; key?: string; start: number; end: number; reuseReason?: string;
+}) {
+  // Share the automatic worker's lock, including when no placement exists yet.
+  await tx.execute(sql`SELECT pg_advisory_xact_lock(hashtext(${"yt:" + proposed.videoId}))`);
+  const placements = await tx.select({
+    key: classVideos.id, itemId: classVideos.moduleItemId, title: moduleItems.title, code: courses.code,
+    duration: classVideos.durationSeconds,
+    start: sql<string | null>`${classVideos.metadata}->>'startSeconds'`,
+    end: sql<string | null>`${classVideos.metadata}->>'endSeconds'`,
+  }).from(classVideos).innerJoin(moduleItems,eq(classVideos.moduleItemId,moduleItems.id))
+    .innerJoin(modules,eq(moduleItems.moduleId,modules.id)).innerJoin(courses,eq(courses.id,modules.courseId))
+    .where(eq(classVideos.youtubeVideoId,proposed.videoId));
+  for (const row of placements) {
+    if (row.key === proposed.key && row.itemId === proposed.itemId) continue;
+    if (row.itemId === proposed.itemId || !distinctSegment(proposed.start,proposed.end,
+        Number(row.start ?? 0),Number(row.end ?? row.duration),proposed.reuseReason)) {
+      throw new StudioError("Video already used in " + row.code + " / " + row.title +
+        ". Reuse requires separate lessons, non-overlapping segments and a reason.");
+    }
+  }
+}
+
+async function applyVideo(tx: Tx, lesson: Lesson, change: Extract<StudioChange, { action: "video" }>,
   details: Awaited<ReturnType<typeof verifyVideo>>) {
   const detail = requireValue(details, "YouTube could not verify a public, embeddable video. No changes were saved.");
+  if (hasRegionLimits(detail.regionRestriction)) throw new StudioError("Choose a lecture without regional restrictions.");
   const old = change.key ? requireValue(lesson.videos.find(v => v.key === change.key)) : null;
   if (old && !change.confirmReplace) throw new StudioError("Confirm the video replacement.");
   if (!old && lesson.videos.length >= 6) throw new StudioError("Each class can contain at most six videos.");
   const start = change.start ?? 0;
   const end = change.end ?? detail.durationSeconds;
   verifiedTimeRange(start, end, detail.durationSeconds);
-  for (const row of report.lessons) {
-    for (const video of row.videos) {
-      if (video.id !== detail.videoId || video.key === change.key) continue;
-      if (row.id === lesson.id || !change.reuseReason ||
-          (start < Number(video.metadata?.endSeconds ?? video.duration) && end > Number(video.metadata?.startSeconds ?? 0))) {
-        throw new StudioError("Video already used in " + row.title + ". Reuse requires distinct segments and a reason.");
-      }
-    }
-  }
+  await assertCatalogVideoUsage(tx, { videoId:detail.videoId, itemId:lesson.id, key:change.key,
+    start, end, reuseReason:change.reuseReason });
   const values = {
     title: detail.title, durationSeconds: detail.durationSeconds, youtubeVideoId: detail.videoId,
     youtubeStatus: "active" as const, fallbackSuggestions: [],
@@ -98,6 +115,9 @@ async function approveVideos(tx: Tx, report: CourseReview, lesson: Lesson, langu
     const data = video.metadata;
     if (video.status !== "active" || !hasVerifiedVideo(data, video.id, video.title, video.duration)) {
       throw new StudioError("Verify each video using a live YouTube check before approval.");
+    }
+    if (!matchesTeachingAudio(data?.defaultAudioLanguage,languages[i])) {
+      throw new StudioError("Teaching language conflicts with the verified audio track for " + video.title + ".");
     }
     await tx.update(classVideos).set({
       metadata: { ...data, approvedAt, approvedBy: adminId, language: languages[i], languageConfirmed: true },
@@ -175,7 +195,7 @@ export async function editCourse(courseId: string, revision: string, change: Stu
         await tx.update(moduleItems).set({ instructionMarkdown: change.prompt }).where(eq(moduleItems.id, lesson.id));
       } else {
         if (!["class", "conceptual_session"].includes(lesson.type)) throw new StudioError("Select a teaching session.");
-        if (change.action === "video") await applyVideo(tx, report, lesson, change, details);
+        if (change.action === "video") await applyVideo(tx, lesson, change, details);
         if (change.action === "removeVideo") {
           requireValue(lesson.videos.find(v => v.key === change.key));
           await tx.delete(classVideos).where(and(eq(classVideos.id, change.key), eq(classVideos.moduleItemId, lesson.id)));

@@ -1,6 +1,8 @@
 import "./load-env";
-import {and,eq,inArray} from "drizzle-orm";
-import {db,courses,moduleItems,modules,quizzes,classVideos} from "./index";
+import {eq} from "drizzle-orm";
+import {db,courses,moduleItems,quizzes,classVideos} from "./index";
+import {assertCatalogVideoUsage} from "../server/course-studio";
+import {hasRegionLimits} from "../server/video-verification";
 import {courseQuality} from "../server/course-quality";
 import {auditYouTubeVideos} from "../server/youtube-sourcer";
 import {reviewBank} from "./review-bank";
@@ -34,27 +36,29 @@ async function main() {
 
       for (const row of legacy) {
         await tx.update(quizzes).set({questionBank:reviewBank(code,row.title)}).where(eq(quizzes.moduleItemId,row.id));
+        await tx.update(moduleItems).set({targetDurationMinutes:20}).where(eq(moduleItems.id,row.id));
       }
 
     });
     return;
   }
   const lesson = report.lessons.find(row=>row.id===itemId && ["class","conceptual_session"].includes(row.type));
-  if (!lesson || lesson.videos.length || course.isPublished || !ids.length || new Set(ids).size!==ids.length ||
+  if (!lesson || lesson.sourcing?.status==="approved" || lesson.videos.length || course.isPublished || !ids.length ||
+      ids.length>6 || new Set(ids).size!==ids.length ||
       ids.some(id=>!/^[\w-]{11}$/.test(id))) throw Error("Supply unique video IDs for a draft lesson.");
   const checks = await auditYouTubeVideos(ids);
   const values=ids.map((id,index)=>{
     const check=checks.get(id);
-    if (!check?.available || !check.detail?.title || !check.detail.durationSeconds) throw Error("Cannot verify "+id);
+    if (!check?.available || !check.detail?.title || !check.detail.durationSeconds ||
+        hasRegionLimits(check.detail.regionRestriction)) throw Error("Cannot verify "+id);
     return {moduleItemId:itemId,youtubeVideoId:id,title:check.detail.title,orderIndex:index+1,durationSeconds:check.detail.durationSeconds,metadata:{...check.detail}};
   });
   await db.transaction(async tx=>{
     const [current]=await tx.select().from(courses).where(eq(courses.id,course.id)).for("update");
     if (current.isPublished || (await courseQuality(course.id,tx)).revision!==report.revision) throw Error("Review the updated draft before editing.");
-    const duplicates=await tx.select({item:classVideos.moduleItemId}).from(classVideos)
-      .innerJoin(moduleItems,eq(classVideos.moduleItemId,moduleItems.id)).innerJoin(modules,eq(modules.id,moduleItems.moduleId))
-      .where(and(eq(modules.courseId,course.id),inArray(classVideos.youtubeVideoId,ids)));
-    if (duplicates.some(row=>row.item!==itemId)) throw Error("Video already used in another lesson");
+    for (const id of [...ids].sort()) {
+      await assertCatalogVideoUsage(tx,{videoId:id,itemId,start:0,end:checks.get(id)!.detail!.durationSeconds});
+    }
     await tx.update(moduleItems).set({sourcing:{status:"selected",reason:"Manual selection requires review."}}).where(eq(moduleItems.id,itemId));
     await tx.insert(classVideos).values(values);
   });

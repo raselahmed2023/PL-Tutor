@@ -1,9 +1,9 @@
 import { createHash } from "node:crypto";
-import { asc, eq } from "drizzle-orm";
+import { and, asc, eq, inArray, ne, sql } from "drizzle-orm";
 import { assignments, classVideos, courses, db, missions, moduleItems, modules, quizzes } from "@/db";
 import { validQuiz, validRubric } from "@/lib/assessment-quality";
 import { auditYouTubeVideos } from "./youtube-sourcer";
-import { hasVerifiedVideo } from "./video-verification";
+import { distinctSegment, hasRegionLimits, hasVerifiedVideo, matchesTeachingAudio } from "./video-verification";
 
 export { validQuiz, validRubric };
 
@@ -157,7 +157,8 @@ export function inspectCurriculum({ course, missions, modules, lessons }: Curric
             !Number.isInteger(start) || !Number.isInteger(end) || start < 0 || start >= end || end > video.duration) {
           issues.push(label + "unverified, broken or invalid video " + video.id);
         }
-        if (!data?.approvedAt || data.languageConfirmed !== true || !validTeachingLanguage(course.code, data.language)) {
+        if (!data?.approvedAt || data.languageConfirmed !== true || !validTeachingLanguage(course.code, data.language) ||
+            !matchesTeachingAudio(data.defaultAudioLanguage, data.language)) {
           issues.push(label + "confirm teaching language and approve " + video.id);
         }
         seconds += end - start;
@@ -187,13 +188,35 @@ export async function courseQuality(id: string, executor: Pick<typeof db, "selec
   const data = await readCourse(id, executor);
   if (!data) throw new Error("COURSE_NOT_FOUND");
   const issues = inspectCurriculum(data);
+  const videos = data.lessons.flatMap((lesson: Lesson) => lesson.videos.map(video => ({ video, lesson })));
+  const ids = [...new Set(videos.map(v => v.video.id))];
+  if (ids.length) {
+    const others = await executor.select({
+      id: classVideos.youtubeVideoId, code: courses.code, duration: classVideos.durationSeconds,
+      start: sql<string | null>`${classVideos.metadata}->>'startSeconds'`,
+      end: sql<string | null>`${classVideos.metadata}->>'endSeconds'`,
+      reason: sql<string | null>`${classVideos.metadata}->>'reuseReason'`,
+    }).from(classVideos).innerJoin(moduleItems,eq(classVideos.moduleItemId,moduleItems.id))
+      .innerJoin(modules,eq(moduleItems.moduleId,modules.id)).innerJoin(courses,eq(courses.id,modules.courseId))
+      .where(and(ne(modules.courseId,id),inArray(classVideos.youtubeVideoId,ids)));
+    for (const {video,lesson} of videos) {
+      const meta = video.metadata;
+      const conflict = others.find(other => other.id === video.id && !distinctSegment(
+        Number(meta?.startSeconds ?? 0), Number(meta?.endSeconds ?? video.duration),
+        Number(other.start ?? 0), Number(other.end ?? other.duration), meta?.reuseReason || other.reason,
+      ));
+      if (conflict) issues.push(lesson.module + " / " + lesson.title + " — video " + video.id +
+        " also appears in " + conflict.code + ". Review the segment and reuse reason.");
+    }
+  }
   if (live) {
-    const videos = data.lessons.flatMap((lesson: Lesson) => lesson.videos.map(video => ({ video, lesson })));
-    const checks = await auditYouTubeVideos([...new Set(videos.map(v => v.video.id))]);
+    const checks = await auditYouTubeVideos(ids);
     for (const { video, lesson } of videos) {
       const check = checks.get(video.id);
       if (!check?.available || !check.detail || check.reason === "api_unavailable" ||
           check.detail.embeddable !== true || check.detail.privacyStatus !== "public" ||
+          hasRegionLimits(check.detail.regionRestriction) ||
+          !matchesTeachingAudio(check.detail.defaultAudioLanguage,video.metadata?.language) ||
           check.detail.durationSeconds !== video.duration || check.detail.title !== video.title) {
         issues.push(lesson.module + " / " + lesson.title + " — live verification failed or metadata changed for " + video.id);
       }

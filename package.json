@@ -20,6 +20,7 @@
     "db:baseline": "node --import tsx src/db/baseline.ts",
     "test:journey": "node --import tsx scripts/learner-journey.ts",
     "test:migrations": "node --import tsx scripts/verify-migrations.ts",
+    "test:publication": "node --import tsx scripts/verify-publication.ts",
     "test:fixture": "node --import tsx scripts/fixture-server.ts --serve",
     "test:viewports": "node --import tsx scripts/check-viewports.ts",
     "test:portal": "node --import tsx scripts/check-portal.ts"
