@@ -8,11 +8,18 @@ import { authClient } from "@/lib/auth-client";
 export interface EnrollButtonProps {
   slug: string;
   enrolled?: boolean;
+  enrolledLabel?: string;
   compact?: boolean;
   className?: string;
 }
 
-export function EnrollButton({ slug, enrolled = false, compact = false, className = "" }: EnrollButtonProps) {
+export function EnrollButton({
+  slug,
+  enrolled = false,
+  enrolledLabel = "Continue",
+  compact = false,
+  className = "",
+}: EnrollButtonProps) {
   const router = useRouter();
   const { data: session, isPending } = authClient.useSession();
   const [busy, setBusy] = useState(false);
@@ -22,9 +29,9 @@ export function EnrollButton({ slug, enrolled = false, compact = false, classNam
     return (
       <Link
         href={`/courses/${encodeURIComponent(slug)}`}
-        className={`inline-flex items-center justify-center rounded-lg border border-emerald-400/60 bg-emerald-500/15 px-4 py-2 text-sm font-semibold text-emerald-200 transition hover:bg-emerald-500/25 ${compact ? "px-3 py-1.5 text-xs" : ""} ${className}`}
+        className={`inline-flex items-center justify-center whitespace-nowrap rounded-lg border border-emerald-400/60 bg-emerald-500/15 px-4 py-2 text-sm font-semibold text-emerald-200 transition hover:bg-emerald-500/25 ${compact ? "px-3 py-1.5 text-xs" : ""} ${className}`}
       >
-        Continue Class
+        {enrolledLabel}
       </Link>
     );
   }
@@ -35,14 +42,15 @@ export function EnrollButton({ slug, enrolled = false, compact = false, classNam
   }
 
   async function enroll() {
-    if (busy || isPending) return;
+    if (busy) return;
     setError(null);
-    if (!session) {
-      signInToEnroll();
-      return;
-    }
     setBusy(true);
     try {
+      const currentSession = session ?? (isPending ? (await authClient.getSession()).data : null);
+      if (!currentSession) {
+        signInToEnroll();
+        return;
+      }
       const response = await fetch(`/api/courses/${encodeURIComponent(slug)}/enroll`, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
@@ -70,8 +78,8 @@ export function EnrollButton({ slug, enrolled = false, compact = false, classNam
       <button
         type="button"
         onClick={() => void enroll()}
-        disabled={busy || isPending}
-        className={`inline-flex items-center justify-center rounded-lg border border-emerald-300/70 bg-emerald-300 px-4 py-2 text-sm font-semibold text-emerald-950 transition hover:bg-emerald-200 disabled:opacity-60 ${compact ? "px-3 py-1.5 text-xs" : ""} ${className}`}
+        disabled={busy}
+        className={`inline-flex items-center justify-center whitespace-nowrap rounded-lg border border-emerald-300/70 bg-emerald-300 px-4 py-2 text-sm font-semibold text-emerald-950 transition hover:bg-emerald-200 disabled:opacity-60 ${compact ? "px-3 py-1.5 text-xs" : ""} ${className}`}
       >
         {busy ? "Enrolling…" : "Enroll Now"}
       </button>

@@ -32,6 +32,7 @@ export async function POST(request: Request) {
   if (limited) return limited;
   try {
     const slug = await publishBlogPost(session.user.id, post);
+    revalidatePath("/blog");
     revalidatePath(blogFeeds[post.category].path);
     return Response.json({ slug }, { status: 201, headers: { Location: `/api/blogs/${slug}` } });
   } catch {

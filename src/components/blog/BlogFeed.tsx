@@ -9,15 +9,32 @@ import styles from "./editorial.module.css";
 export async function BlogFeed({
   category,
   page,
+  paginationPath,
+  showTabs = true,
 }: {
   category: BlogCategory;
   page: number;
+  paginationPath?: string;
+  showTabs?: boolean;
 }) {
-  const [session, result] = await Promise.all([getSession(), listBlogPosts(category, page).catch(() => null)]);
+  const [session, result] = await Promise.all([
+    getSession().catch(() => null),
+    listBlogPosts(category, page).catch(() => null),
+  ]);
   const posts = result?.posts;
   const student = category === "student_blog";
   return (
     <main className={styles.page} data-allow-copy="true">
+      {showTabs && (
+        <nav aria-label="Blog feeds" className={`${styles.filters} ${styles.tabs}`}>
+          <Link href="/blog?tab=student" aria-current={student ? "page" : undefined}>
+            Student
+          </Link>
+          <Link href="/blog?tab=admin" aria-current={!student ? "page" : undefined}>
+            Admin
+          </Link>
+        </nav>
+      )}
       <header className={styles.heading}>
         <h1>{blogFeeds[category].title}</h1>
         <p>
@@ -44,7 +61,7 @@ export async function BlogFeed({
           <p>{posts ? "Published posts will appear here." : "Please try again shortly."}</p>
         </div>
       )}
-      {result && <Pagination path={blogFeeds[category].path} page={page} hasMore={result.has_more}/>}
+      {result && <Pagination path={paginationPath ?? blogFeeds[category].path} page={page} hasMore={result.has_more} />}
     </main>
   );
 }

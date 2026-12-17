@@ -649,8 +649,8 @@ export function RoadmapShowcase({
     ? config
     : genericShowcase(roadmap);
 
-  const totalClasses = roadmap.stages.reduce(
-    (sum, stage) => sum + stage.items.filter((item) => item.item_type === "class").length,
+  const totalClasses = (Array.isArray(roadmap.stages) ? roadmap.stages : []).reduce(
+    (sum, stage) => sum + (Array.isArray(stage.items) ? stage.items : []).filter((item) => item.item_type === "class").length,
     0,
   );
 

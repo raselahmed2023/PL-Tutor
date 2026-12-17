@@ -23,6 +23,7 @@ export async function PATCH(request: Request, { params }: RouteContext<"/api/blo
   try {
     const updated = await editBlogPost(slug, session.user.id, post);
     if (!updated) return apiError(404, "POST_NOT_FOUND", "This article is unavailable for editing.");
+    revalidatePath("/blog");
     revalidatePath(blogFeeds[post.category].path);
     revalidatePath(`/blog/${slug}`);
     return Response.json(updated);
@@ -49,6 +50,7 @@ export async function DELETE(request: Request, { params }: RouteContext<"/api/bl
   try {
     const deleted = await deleteBlogPost(slug);
     if (!deleted) return apiError(404, "POST_NOT_FOUND", "This article could not be found.");
+    revalidatePath("/blog");
     revalidatePath(blogFeeds[deleted.category].path);
     revalidatePath(`/blog/${slug}`);
     return new Response(null, { status: 204 });

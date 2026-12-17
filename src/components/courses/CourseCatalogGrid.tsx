@@ -57,19 +57,21 @@ export function CourseCatalogGrid({
               </div>
             </div>
             <div className="flex shrink-0 flex-wrap items-center gap-2 md:flex-col md:items-stretch">
-              {!enrolled && enrolledCourseIds.length >= 3 ? <Link href="/dashboard">Manage your three active courses</Link> :
-                <EnrollButton slug={course.slug} enrolled={enrolled} compact />}
-              <Link
-                href={`/courses/${encodeURIComponent(course.slug)}`}
-                className="inline-flex items-center justify-center rounded-lg border border-white/15 px-3 py-1.5 text-xs font-medium text-zinc-300 transition hover:border-emerald-500/50 hover:text-emerald-200"
-              >
-                Course details
-              </Link>
+              {!enrolled && enrolledCourseIds.length >= 3 ? (
+                <Link
+                  href="/dashboard"
+                  className="inline-flex items-center justify-center whitespace-nowrap rounded-lg border border-amber-400/50 bg-amber-500/10 px-3 py-1.5 text-xs font-semibold text-amber-200 transition hover:bg-amber-500/20"
+                >
+                  Go to Dashboard
+                </Link>
+              ) : (
+                <EnrollButton slug={course.slug} enrolled={enrolled} compact />
+              )}
               <Link
                 href={`/roadmap/${encodeURIComponent(course.slug)}`}
-                className="inline-flex items-center justify-center gap-1.5 rounded-lg px-3 py-1.5 text-xs font-medium text-emerald-300 transition hover:text-emerald-200"
+                className="inline-flex items-center justify-center gap-1.5 whitespace-nowrap rounded-lg border border-white/15 px-3 py-1.5 text-xs font-medium text-emerald-300 transition hover:border-emerald-500/50 hover:text-emerald-200"
               >
-                View roadmap <StudyIcon name="arrow" />
+                View Roadmap →
               </Link>
             </div>
           </article>

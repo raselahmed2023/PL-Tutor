@@ -1,3 +1,4 @@
+import { useId } from "react";
 import styles from "./emblem.module.css";
 
 type EmblemProps = {
@@ -13,6 +14,7 @@ export function AcademyEmblem({
   size,
   showSymbols = false,
 }: EmblemProps) {
+  const clipId = `pl-academy-flask-${useId()}`;
   const dimension = typeof size === "number" ? `${size}px` : size;
   return (
     <svg
@@ -24,7 +26,7 @@ export function AcademyEmblem({
       style={dimension ? { width: dimension, height: "auto" } : undefined}
     >
       <defs>
-        <clipPath id="pl-academy-flask-clip">
+        <clipPath id={clipId}>
           <path d="M101 89h58v40l42 77q9 17-10 17H69q-19 0-10-17l42-77z" />
         </clipPath>
       </defs>
@@ -38,7 +40,7 @@ export function AcademyEmblem({
           <text x="164" y="70">0101</text>
         </g>
       )}
-      <g clipPath="url(#pl-academy-flask-clip)">
+      <g clipPath={`url(#${clipId})`}>
         <rect x="53" y="80" width="152" height="150" fill="#101E17" />
         <path
           className={styles.wave}

@@ -70,9 +70,12 @@ export default async function CoursesPage({ searchParams }: PageProps<"/courses"
             defaultValue={query}
             placeholder="Search courses, codes, topics..."
             aria-label="Search courses"
-            className="w-full rounded-lg border border-white/15 bg-[#111113] px-3 py-2 text-sm text-zinc-100 outline-none focus:border-emerald-500"
+            className="min-w-0 flex-1 rounded-lg border border-white/15 bg-[#111113] px-3 py-2 text-sm text-zinc-100 outline-none focus:border-emerald-500"
           />
-          <button type="submit" className="rounded-lg border border-emerald-400/60 bg-emerald-500/15 px-4 py-2 text-sm font-semibold text-emerald-200">
+          <button
+            type="submit"
+            className="shrink-0 whitespace-nowrap rounded-lg border border-emerald-400/60 bg-emerald-500/15 px-4 py-2 text-sm font-semibold text-emerald-200 transition hover:bg-emerald-500/25"
+          >
             Search
           </button>
         </form>

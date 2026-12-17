@@ -15,9 +15,10 @@ export default async function Page({ params }: PageProps<"/blog/[slug]">) {
   if (post === undefined) return <main className={styles.page}><h1>Article temporarily unavailable</h1><p>Please try again shortly.</p></main>;
   if (!post) notFound();
   const feed = blogFeeds[post.category];
+  const backHref = `/blog?tab=${post.category === "admin_update" ? "admin" : "student"}`;
   return (
     <main className={styles.article} data-allow-copy="true">
-      <Link href={feed.path} className={styles.back}>← {feed.title}</Link>
+      <Link href={backHref} className={styles.back}>← {feed.title}</Link>
       <article>
         <header className={styles.heading}>
           <h1>{post.title}</h1>

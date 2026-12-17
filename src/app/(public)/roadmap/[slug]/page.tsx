@@ -27,11 +27,14 @@ export default async function RoadmapPage({ params }: PageProps<"/roadmap/[slug]
   if (!roadmap) notFound();
   const { course } = roadmap;
 
-  const session = await getSession();
-  const enrollment = session ? await findActiveEnrollment(session.user.id, course.id) : null;
-  const slotsFull = Boolean(
-    session && !enrollment && (await countActiveEnrollments(session.user.id)) >= 3,
-  );
+  const session = await getSession().catch(() => null);
+  const enrollment = session
+    ? await findActiveEnrollment(session.user.id, course.id).catch(() => null)
+    : null;
+  const activeCount = session && !enrollment
+    ? await countActiveEnrollments(session.user.id).catch(() => 0)
+    : 0;
+  const slotsFull = Boolean(session && !enrollment && activeCount >= 3);
   const enrolled = Boolean(enrollment);
 
   return (

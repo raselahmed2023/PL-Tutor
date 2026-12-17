@@ -476,6 +476,7 @@
   border: 1px solid transparent;
   border-radius: .65rem;
   background: rgb(9 9 11 / 55%);
+  scroll-margin-top: 6rem;
   transition: background-color .18s ease, border-color .18s ease;
 }
 .moduleTrigger:hover {
@@ -567,6 +568,7 @@
   border-left: 3px solid var(--act, #10b981);
   border-radius: .55rem;
   background: #0b0d0c;
+  scroll-margin-top: 6rem;
   transition: transform .18s ease, border-color .18s ease, background-color .18s ease, box-shadow .18s ease;
 }
 .itemNodeButton:hover {

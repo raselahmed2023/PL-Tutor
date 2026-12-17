@@ -76,15 +76,19 @@ export function DashboardClient({
   initialTab?: string;
 }) {
   const router = useRouter();
-  const [now, setNow] = useState(() => Date.now());
+  const [now, setNow] = useState<number | null>(null);
   const [cancelTarget, setCancelTarget] = useState<DashboardCourseCard | null>(null);
   const cancelDialog = useRef<HTMLDialogElement>(null);
   const [cancelling, setCancelling] = useState(false);
   const [cancelError, setCancelError] = useState<string | null>(null);
 
   useEffect(() => {
+    const initial = window.setTimeout(() => setNow(Date.now()), 0);
     const timer = window.setInterval(() => setNow(Date.now()), 1000);
-    return () => window.clearInterval(timer);
+    return () => {
+      window.clearTimeout(initial);
+      window.clearInterval(timer);
+    };
   }, []);
 
   useEffect(() => {
@@ -180,9 +184,10 @@ export function DashboardClient({
         ) : (
           <div className="grid gap-4">
             {data.courses.map((course) => {
-              const countdown = course.nextUnlockAt && new Date(course.nextUnlockAt).getTime() > now
-                ? formatCountdown(course.nextUnlockAt, now)
-                : null;
+              const countdown =
+                now !== null && course.nextUnlockAt && new Date(course.nextUnlockAt).getTime() > now
+                  ? formatCountdown(course.nextUnlockAt, now)
+                  : null;
               return (
                 <article key={course.courseId} className="rounded-2xl border border-emerald-900/40 bg-[#111317] p-5">
                   <div className="flex flex-wrap items-start justify-between gap-3">

@@ -6,15 +6,14 @@ import { Suspense, useEffect, useRef, useState } from "react";
 import { useByokConfig } from "@/hooks/useByokConfig";
 import { authClient } from "@/lib/auth-client";
 import { AcademyEmblem } from "./AcademyEmblem";
+import { ProfileDropdown } from "./ProfileDropdown";
 import { loginLink } from "@/lib/return-to";
 
 const destinations = [
   ["Home", "/"],
   ["Courses", "/courses"],
-  ["Roadmap", "/roadmap"],
   ["Daily News", "/news"],
-  ["Admin Blog", "/blog/admin"],
-  ["Student Blog", "/blog/student"],
+  ["Blog", "/blog"],
   ["Verify", "/verify"],
 ] as const;
 
@@ -164,42 +163,27 @@ function Navigation() {
                 <span className="gems-dot" aria-hidden="true">◆</span>
                 {profile?.gems_balance ?? "…"} Gems
               </span>
-              <button
-                type="button"
-                className="profile-button"
-                ref={profileButton}
-                aria-label="Open profile menu"
-                aria-expanded={menuOpen}
-                onClick={() => { setNavOpen(false); setMenuOpen((open) => !open); }}
-              >
-                <span className="profile-initials">{initials}</span>
-              </button>
-
-              {menuOpen && (
-                <div className="profile-dropdown" role="group" aria-label="Profile menu">
-                  <div className="profile-dropdown-head">
-                    <strong>{displayName}</strong>
-                    <span>{profile?.student_code ?? session.user.email}</span>
-                  </div>
-                  <Link href="/dashboard" onClick={() => setMenuOpen(false)}>Dashboard</Link>
-                  <Link href="/analytics" onClick={() => setMenuOpen(false)}>Analytics &amp; Gems</Link>
-                  <Link href="/notifications" onClick={() => setMenuOpen(false)}>Notifications</Link>
-                  <Link href="/dashboard?tab=request" onClick={() => setMenuOpen(false)}>Request Custom Course</Link>
-                  <button
-                    type="button"
-                    data-allow-copy="true"
-                    onClick={() => { setSettingsError(""); setMenuOpen(false); setByokProvider(byok.config?.provider ?? "gemini"); setByokKey(byok.config?.key ?? ""); setByokOpen(true); }}
-                  >
-                    Professor Tou BYOK Settings
-                  </button>
-                  {role === "admin" && (
-                    <Link href="/admin" onClick={() => setMenuOpen(false)}>Admin Control Room</Link>
-                  )}
-                  <button type="button" className="dropdown-logout" onClick={() => void logout()}>
-                    Logout
-                  </button>
-                </div>
-              )}
+              <ProfileDropdown
+                displayName={displayName}
+                subtitle={profile?.student_code ?? session.user.email}
+                initials={initials}
+                role={role}
+                open={menuOpen}
+                buttonRef={profileButton}
+                onToggle={() => {
+                  setNavOpen(false);
+                  setMenuOpen((open) => !open);
+                }}
+                onClose={() => setMenuOpen(false)}
+                onOpenByok={() => {
+                  setSettingsError("");
+                  setMenuOpen(false);
+                  setByokProvider(byok.config?.provider ?? "gemini");
+                  setByokKey(byok.config?.key ?? "");
+                  setByokOpen(true);
+                }}
+                onLogout={() => void logout()}
+              />
             </>
           ) : (
             <Suspense fallback={<SignInLink path={pathname} />}>

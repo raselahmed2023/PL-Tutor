@@ -10,6 +10,7 @@ import { COURSE_ROADMAP_FOLDERS, createRoadmapSource, extractPlaylistId, extract
 import { canSource, createWaterfall, playlistCache, sourceOptions } from "../scripts/video-waterfall";
 import { reviewPass, reviewQueries } from "../scripts/review-topics";
 import { validTeachingLanguage } from "../src/server/course-quality";
+import { buildSessionNaturalKey, parsePromoteOptions, PROMOTE_EXPANSION_CODES, videosEqual } from "../scripts/promote-staging";
 import playlists from "../scripts/course-playlists.json";
 
 // The node test runner isolates files. No credentials, database or network are used.
@@ -586,4 +587,44 @@ test("Expansion courses register roadmap folders, exclude prose, and build clean
     const queries = reviewQueries({ courseCode: code, title, topicBullets: [bullet] });
     assert.ok(queries.length >= 1 && queries.every((q) => q.length > 5 && !q.includes("undefined")));
   }
+});
+
+test("Promote staging option parser, natural keys, and idempotent video diff behave safely", () => {
+  assert.deepEqual([...PROMOTE_EXPANSION_CODES], ["PL-PDM-201", "PL-BI-201", "PL-LC-201"]);
+  assert.deepEqual(parsePromoteOptions([]), { apply: false, dryRun: true, publish: false, codes: [] });
+  assert.deepEqual(parsePromoteOptions(["--dry-run", "--publish"]), { apply: false, dryRun: true, publish: true, codes: [] });
+  assert.deepEqual(
+    parsePromoteOptions(["--apply", "--courses=PL-PDM-201,PL-LC-201"]),
+    { apply: true, dryRun: false, publish: false, codes: ["PL-PDM-201", "PL-LC-201"] },
+  );
+  assert.throws(() => parsePromoteOptions(["--apply", "--dry-run"]));
+  assert.throws(() => parsePromoteOptions(["--unknown-flag"]));
+  assert.equal(buildSessionNaturalKey("PL-LC-201", 1, 2), "PL-LC-201:1:2");
+
+  const existing = [{
+    order_index: 1,
+    title: "NeetCode Arrays",
+    youtube_video_id: ids[0],
+    duration_seconds: 1800,
+    youtube_status: "active",
+    fallback_suggestions: [{ videoId: ids[1], title: "Backup" }],
+    metadata: { b: 2, a: 1 },
+  }];
+  const matching = [{
+    courseCode: "PL-LC-201",
+    moduleOrder: 1,
+    itemOrder: 1,
+    itemType: "class",
+    itemTitle: "Class 01",
+    sourcing: { status: "selected" },
+    orderIndex: 1,
+    title: "NeetCode Arrays",
+    youtubeVideoId: ids[0],
+    durationSeconds: 1800,
+    youtubeStatus: "active",
+    fallbackSuggestions: [{ title: "Backup", videoId: ids[1] }],
+    metadata: { a: 1, b: 2 },
+  }];
+  assert.equal(videosEqual(existing, matching), true);
+  assert.equal(videosEqual(existing, [{ ...matching[0], youtubeVideoId: ids[2] }]), false);
 });

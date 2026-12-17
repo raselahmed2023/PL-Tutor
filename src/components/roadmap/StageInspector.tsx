@@ -71,12 +71,11 @@ export function StageInspector({
     total += minutes;
   }
 
-  const mission = missions.find((entry) => entry.id === stage.mission_id);
+  const mission = (Array.isArray(missions) ? missions : []).find((entry) => entry.id === stage.mission_id);
   const gateInfo = deriveNodeGateInfo(stage, activeItem, stages, missions);
   const activeMeta = activeItem ? activityMeta(activeItem.item_type) : null;
-  const activeBullets = activeItem?.topic_bullets.length
-    ? activeItem.topic_bullets
-    : [];
+  const activeBullets = Array.isArray(activeItem?.topic_bullets) ? activeItem.topic_bullets : [];
+  const objectives = Array.isArray(stage.learning_objectives) ? stage.learning_objectives : [];
 
   return (
     <>
@@ -181,11 +180,11 @@ export function StageInspector({
           </ul>
         </section>
 
-        {stage.learning_objectives.length > 0 && (
+        {objectives.length > 0 && (
           <section>
             <h4>Module learning objectives</h4>
             <ul className={styles.objectives}>
-              {stage.learning_objectives.map((objective, i) => (
+              {objectives.map((objective, i) => (
                 <li key={i}>{objective}</li>
               ))}
             </ul>

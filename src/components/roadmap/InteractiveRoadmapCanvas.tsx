@@ -269,8 +269,10 @@ export function InteractiveRoadmapCanvas({
   const [selectedItemId, setSelectedItemId] = useState<string | null>(null);
   const [mobileOpen, setMobileOpen] = useState(false);
 
-  const activeStage = roadmap.stages.find((candidate) => candidate.id === selectedStageId) ?? initialStage;
-  const allItems = roadmap.stages.flatMap((stage) => stage.items);
+  const stages = Array.isArray(roadmap.stages) ? roadmap.stages : [];
+  const missions = Array.isArray(roadmap.missions) ? roadmap.missions : [];
+  const activeStage = stages.find((candidate) => candidate.id === selectedStageId) ?? initialStage;
+  const allItems = stages.flatMap((stage) => (Array.isArray(stage.items) ? stage.items : []));
   const classCount = allItems.filter(
     (item) => item.item_type === "class" || item.item_type === "conceptual_session",
   ).length;
@@ -303,7 +305,7 @@ export function InteractiveRoadmapCanvas({
             <h2 id="curriculum-heading">{heading}</h2>
           </div>
           <span className={styles.graphSummary}>
-            {roadmap.stages.length} {roadmap.stages.length === 1 ? "module" : "modules"} · {classCount}{" "}
+            {stages.length} {stages.length === 1 ? "module" : "modules"} · {classCount}{" "}
             {classCount === 1 ? "session" : "sessions"} · {quizCount}{" "}
             {quizCount === 1 ? "quiz" : "quizzes"}
           </span>
@@ -318,7 +320,7 @@ export function InteractiveRoadmapCanvas({
           ))}
         </ul>
 
-        {roadmap.stages.length === 0 && (
+        {stages.length === 0 && (
           <p className={styles.empty}>The curriculum outline is being prepared.</p>
         )}
 
@@ -469,8 +471,8 @@ export function InteractiveRoadmapCanvas({
           stage={activeStage}
           selectedItemId={selectedItemId}
           onSelectItem={setSelectedItemId}
-          stages={roadmap.stages}
-          missions={roadmap.missions}
+          stages={stages}
+          missions={missions}
           enrolled={enrolled}
           slotsFull={slotsFull}
           mobileOpen={mobileOpen}

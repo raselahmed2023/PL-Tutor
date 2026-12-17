@@ -44,19 +44,22 @@ export function trackOfGroup(group: StageGroup): string {
 }
 
 export function orderedStageItems(stage: RoadmapStage): RoadmapItem[] {
+  const safeItems = Array.isArray(stage.items) ? stage.items : [];
   return interleaveCurriculumItems(
-    [...stage.items].sort((a, b) => a.order_index - b.order_index),
+    [...safeItems].sort((a, b) => a.order_index - b.order_index),
   );
 }
 
 export function partitionRoadmapGroups(roadmap: PublicRoadmap): PartitionedRoadmap {
-  const orderedMissions = [...roadmap.missions].sort((a, b) => a.order_index - b.order_index);
+  const orderedMissions = [...(Array.isArray(roadmap.missions) ? roadmap.missions : [])]
+    .sort((a, b) => a.order_index - b.order_index);
   const groups = new Map<string, StageGroup>(
     orderedMissions.map((mission) => [mission.id, { mission, stages: [] }]),
   );
   const flat: StageGroup = { mission: null, stages: [] };
 
-  const orderedStages = [...roadmap.stages].sort((a, b) => a.order_index - b.order_index);
+  const orderedStages = [...(Array.isArray(roadmap.stages) ? roadmap.stages : [])]
+    .sort((a, b) => a.order_index - b.order_index);
   for (const stage of orderedStages) {
     const group = stage.mission_id ? groups.get(stage.mission_id) : undefined;
     (group ?? flat).stages.push(stage);
@@ -66,7 +69,7 @@ export function partitionRoadmapGroups(roadmap: PublicRoadmap): PartitionedRoadm
   const core = allGroups.filter((group) => trackOfGroup(group) !== "bonus");
   const bonusGroups = allGroups.filter((group) => trackOfGroup(group) === "bonus");
 
-  const branchTracks = courseBranchTracks(roadmap.missions);
+  const branchTracks = courseBranchTracks(orderedMissions);
   const firstBranchIndex = core.findIndex((group) => isBranchTrack(trackOfGroup(group)));
   const lastBranchIndex = core.findLastIndex((group) => isBranchTrack(trackOfGroup(group)));
   const hasFork = Boolean(roadmap.course.has_dual_track && firstBranchIndex >= 0);
@@ -115,12 +118,13 @@ export function deriveNodeGateInfo(
   allStages: RoadmapStage[],
   missions: RoadmapMission[],
 ): NodeGateInfo {
-  const missionById = new Map(missions.map((mission) => [mission.id, mission]));
+  const missionById = new Map((Array.isArray(missions) ? missions : []).map((mission) => [mission.id, mission]));
   const mission = stage.mission_id ? missionById.get(stage.mission_id) : undefined;
   const trackKey = mission?.is_bonus_reward ? "bonus" : (mission?.track_key ?? "shared");
   const items = orderedStageItems(stage);
 
-  const orderedStages = [...allStages].sort((a, b) => a.order_index - b.order_index);
+  const orderedStages = [...(Array.isArray(allStages) ? allStages : [])]
+    .sort((a, b) => a.order_index - b.order_index);
   const sameLaneStages = orderedStages.filter((candidate) => {
     const candidateMission = candidate.mission_id ? missionById.get(candidate.mission_id) : undefined;
     const candidateTrack = candidateMission?.is_bonus_reward

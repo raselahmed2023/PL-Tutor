@@ -26,6 +26,7 @@ async function snapshot() {
 }
 
 async function run() {
+  const targetDatabaseUrl = process.env.DATABASE_URL ?? "";
   if (action === "backup") return snapshot();
   const local = await localDatabase(dir, 55438, true);
   try {
@@ -85,9 +86,12 @@ async function run() {
       console.log("Imported", data.courses.length, "drafts, excluding learner and video rows.");
       return;
     }
-    const scripts:Record<string,string> = { source:"scripts/source-videos.ts", review:"src/db/course-review.ts", report:"scripts/catalog-report.ts", candidates:"scripts/recheck-catalog.ts", academic:"scripts/academic-videos.ts", seed:"src/db/seed.ts" };
-    if (!Object.hasOwn(scripts,action)) throw Error("Expected backup, import, source, candidates, academic, checkpoints, seed, report or review.");
-    const child = spawn(process.execPath, ["--import","tsx",scripts[action],...args], { stdio:"inherit" });
+    const scripts:Record<string,string> = { source:"scripts/source-videos.ts", review:"src/db/course-review.ts", report:"scripts/catalog-report.ts", candidates:"scripts/recheck-catalog.ts", academic:"scripts/academic-videos.ts", seed:"src/db/seed.ts", promote:"scripts/promote-staging.ts" };
+    if (!Object.hasOwn(scripts,action)) throw Error("Expected backup, import, source, candidates, academic, checkpoints, seed, promote, report or review.");
+    const env = action === "promote"
+      ? { ...process.env, STAGING_DATABASE_URL: process.env.DATABASE_URL ?? "", TARGET_DATABASE_URL: targetDatabaseUrl }
+      : process.env;
+    const child = spawn(process.execPath, ["--import","tsx",scripts[action],...args], { stdio:"inherit", env });
     process.exitCode = await new Promise<number>((resolve) => child.on("exit", code => resolve(code ?? 1)));
   } finally { await local.close(); }
 }
