@@ -4,23 +4,26 @@ The December 15 catalog held 147 modules, 124 quizzes and 513 assignments and pr
 
 |Course|Missions|Modules|Sessions|Quizzes|Repeated|New drafts|Assignments and projects|Valid rubrics|Draft issues|
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-|PL-AIE-401|6|22|76|22|21|22|31|31|212|
-|PL-AIML-301|4|5|9|5|4|5|8|8|22|
-|PL-AISD-402|5|15|42|15|15|15|22|22|124|
-|PL-ARA-101|6|12|90|12|12|12|97|97|105|
+|PL-AIE-401|6|22|76|22|21|22|31|31|270|
+|PL-AIML-301|4|5|9|5|4|5|8|8|28|
+|PL-AISD-402|5|15|42|15|15|15|22|22|138|
+|PL-ARA-101|6|12|90|12|12|12|97|97|209|
 |PL-ART-102|3|4|4|4|3|4|5|5|8|
-|PL-CHN-101|6|12|90|12|12|12|97|97|102|
-|PL-CSF-101|5|6|18|6|5|6|13|13|60|
-|PL-CYB-201|14|14|52|14|5|14|23|23|85|
-|PL-DA-101|3|5|9|5|4|5|6|6|29|
+|PL-BI-201|2|4|8|4|0|4|11|11|22|
+|PL-CHN-101|6|12|90|12|12|12|97|97|193|
+|PL-CSF-101|5|6|18|6|5|6|13|13|79|
+|PL-CYB-201|14|14|52|14|5|14|23|23|127|
+|PL-DA-101|3|5|9|5|4|5|6|6|32|
 |PL-DEMO-101|1|2|2|2|0|1|3|3|6|
-|PL-DSA-101|3|4|8|4|4|4|6|6|19|
-|PL-ENG-101|4|8|60|8|8|8|65|65|86|
-|PL-FDE-201|11|11|33|11|4|11|19|19|73|
-|PL-FIN-101|1|3|12|3|3|3|6|6|28|
-|PL-FSAI-201|5|7|12|7|5|7|7|7|22|
-|PL-N8N-201|3|6|24|6|6|6|10|10|45|
-|PL-TUR-101|6|12|90|12|12|12|97|97|102|
+|PL-DSA-101|3|4|8|4|4|4|6|6|26|
+|PL-ENG-101|4|8|60|8|8|8|65|65|114|
+|PL-FDE-201|11|11|33|11|4|11|19|19|100|
+|PL-FIN-101|1|3|12|3|3|3|6|6|44|
+|PL-FSAI-201|5|7|12|7|5|7|7|7|32|
+|PL-LC-201|3|6|13|6|0|6|17|17|66|
+|PL-N8N-201|3|6|24|6|6|6|10|10|71|
+|PL-PDM-201|4|7|13|7|0|7|17|17|36|
+|PL-TUR-101|6|12|90|12|12|12|97|97|161|
 
 ## Review findings by module and lesson
 
@@ -52,8 +55,14 @@ All courses require editorial review. The publication check recomputes the revis
 - Module 01: Machine Learning Foundations / Class 06: Self-Supervised, Contrastive & Representation Learning — confirm teaching language and approve i0vWOwrg2RI
 - Module 01: Machine Learning Foundations / Class 06: Self-Supervised, Contrastive & Representation Learning — confirm teaching language and approve MpdbFLXOOIw
 - Module 01: Machine Learning Foundations / Class 06: Self-Supervised, Contrastive & Representation Learning — confirm teaching language and approve WWcgHjuKVqA
-- Module 01: Machine Learning Foundations / Class 07: Ranking, ARIMA & Causal Inference — missing video.
-- Module 01: Machine Learning Foundations / Class 08: Reinforcement Learning & Explainable AI — missing video.
+- Module 01: Machine Learning Foundations / Class 07: Ranking, ARIMA & Causal Inference — review teaching language, topic coverage and playlist quality.
+- Module 01: Machine Learning Foundations / Class 07: Ranking, ARIMA & Causal Inference — confirm teaching language and approve p-bXJIa7QVI
+- Module 01: Machine Learning Foundations / Class 07: Ranking, ARIMA & Causal Inference — confirm teaching language and approve EoqwkSt8qro
+- Module 01: Machine Learning Foundations / Class 07: Ranking, ARIMA & Causal Inference — confirm teaching language and approve RrOPYZ164wo
+- Module 01: Machine Learning Foundations / Class 08: Reinforcement Learning & Explainable AI — review teaching language, topic coverage and playlist quality.
+- Module 01: Machine Learning Foundations / Class 08: Reinforcement Learning & Explainable AI — confirm teaching language and approve AhyznRSDjw8
+- Module 01: Machine Learning Foundations / Class 08: Reinforcement Learning & Explainable AI — confirm teaching language and approve YZwDizPBFaM
+- Module 01: Machine Learning Foundations / Class 08: Reinforcement Learning & Explainable AI — confirm teaching language and approve RDA09a8ywic
 - Module 01: Machine Learning Foundations / Module 01 Quiz: Machine Learning Foundations (90% Gate) — review the draft questions and confirm their educational accuracy.
 - Module 02: Deep Learning and Neural Networks / Class 09: Neural Network Foundations & MLP — review teaching language, topic coverage and playlist quality.
 - Module 02: Deep Learning and Neural Networks / Class 09: Neural Network Foundations & MLP — confirm teaching language and approve J1QD9hLDEDY
@@ -69,13 +78,24 @@ All courses require editorial review. The publication check recomputes the revis
 - Module 02: Deep Learning and Neural Networks / Class 13: LSTM, GRU & Sequence Modeling — confirm teaching language and approve FQGxPb0Tmx4
 - Module 02: Deep Learning and Neural Networks / Class 13: LSTM, GRU & Sequence Modeling — confirm teaching language and approve Akv3poqqwI4
 - Module 02: Deep Learning and Neural Networks / Class 13: LSTM, GRU & Sequence Modeling — confirm teaching language and approve o4ZVA0TuDRg
-- Module 02: Deep Learning and Neural Networks / Class 14: GNNs, PyTorch & TensorFlow — missing video.
+- Module 02: Deep Learning and Neural Networks / Class 14: GNNs, PyTorch & TensorFlow — review teaching language, topic coverage and playlist quality.
+- Module 02: Deep Learning and Neural Networks / Class 14: GNNs, PyTorch & TensorFlow — confirm teaching language and approve 0niIwb37nF0
+- Module 02: Deep Learning and Neural Networks / Class 14: GNNs, PyTorch & TensorFlow — confirm teaching language and approve 9L1nTvS1guM
+- Module 02: Deep Learning and Neural Networks / Class 14: GNNs, PyTorch & TensorFlow — confirm teaching language and approve Mubj_fqiAv8
 - Module 02: Deep Learning and Neural Networks / Module 02 Quiz: Deep Learning and Neural Networks (90% Gate) — review the draft questions and confirm their educational accuracy.
 - Module 03: Generative AI and the Transformer Architecture / Class 15: BPE, Embeddings & Tokenization — missing video.
 - Module 03: Generative AI and the Transformer Architecture / Class 16: Q/K/V Math, √d_k & Causal Masking — review teaching language, topic coverage and playlist quality.
 - Module 03: Generative AI and the Transformer Architecture / Class 16: Q/K/V Math, √d_k & Causal Masking — confirm teaching language and approve kCc8FmEb1nY
-- Module 03: Generative AI and the Transformer Architecture / Class 17: Multi-Head & Cross-Attention — missing video.
-- Module 03: Generative AI and the Transformer Architecture / Class 18: RoPE, ALiBi, YaRN & FFN — missing video.
+- Module 03: Generative AI and the Transformer Architecture / Class 17: Multi-Head & Cross-Attention — review teaching language, topic coverage and playlist quality.
+- Module 03: Generative AI and the Transformer Architecture / Class 17: Multi-Head & Cross-Attention — confirm teaching language and approve XnGGmvpDLA0
+- Module 03: Generative AI and the Transformer Architecture / Class 17: Multi-Head & Cross-Attention — confirm teaching language and approve m6onaKFzF94
+- Module 03: Generative AI and the Transformer Architecture / Class 17: Multi-Head & Cross-Attention — confirm teaching language and approve smOnJtCevoU
+- Module 03: Generative AI and the Transformer Architecture / Class 18: RoPE, ALiBi, YaRN & FFN — review teaching language, topic coverage and playlist quality.
+- Module 03: Generative AI and the Transformer Architecture / Class 18: RoPE, ALiBi, YaRN & FFN — confirm teaching language and approve qKUobBR5R1A
+- Module 03: Generative AI and the Transformer Architecture / Class 18: RoPE, ALiBi, YaRN & FFN — confirm teaching language and approve jlGf2qieSk0
+- Module 03: Generative AI and the Transformer Architecture / Class 18: RoPE, ALiBi, YaRN & FFN — confirm teaching language and approve -Kgxv64aG3o
+- Module 03: Generative AI and the Transformer Architecture / Class 18: RoPE, ALiBi, YaRN & FFN — confirm teaching language and approve SMBkImDWOyQ
+- Module 03: Generative AI and the Transformer Architecture / Class 18: RoPE, ALiBi, YaRN & FFN — confirm teaching language and approve VZ-TvUvtDbg
 - Module 03: Generative AI and the Transformer Architecture / Module 03 Quiz: Generative AI and the Transformer Architecture (90% Gate) — review the draft questions and confirm their educational accuracy.
 - Module 04: How LLMs Generate Text / Class 19: Temperature, Top-k/Top-p, Beam Search & Logprobs — missing video.
 - Module 04: How LLMs Generate Text / Class 20: Constrained Decoding, Streaming & Hallucinations — missing video.
@@ -88,7 +108,12 @@ All courses require editorial review. The publication check recomputes the revis
 - Module 05: Modern LLM Architecture / Class 22: MoE, GQA, MLA, SwiGLU & DeepSeek-V4 — confirm teaching language and approve 3PubITQBfJw
 - Module 05: Modern LLM Architecture / Class 22: MoE, GQA, MLA, SwiGLU & DeepSeek-V4 — confirm teaching language and approve vbmTGqpkYvs
 - Module 05: Modern LLM Architecture / Class 22: MoE, GQA, MLA, SwiGLU & DeepSeek-V4 — confirm teaching language and approve suKWn5s3Wf8
-- Module 05: Modern LLM Architecture / Class 23: Modern LLM Architecture Synthesis — missing video.
+- Module 05: Modern LLM Architecture / Class 23: Modern LLM Architecture Synthesis — review teaching language, topic coverage and playlist quality.
+- Module 05: Modern LLM Architecture / Class 23: Modern LLM Architecture Synthesis — confirm teaching language and approve wxnHIK0rbqM
+- Module 05: Modern LLM Architecture / Class 23: Modern LLM Architecture Synthesis — confirm teaching language and approve B_RrXwDupIg
+- Module 05: Modern LLM Architecture / Class 23: Modern LLM Architecture Synthesis — confirm teaching language and approve TXzQ7PGpO6w
+- Module 05: Modern LLM Architecture / Class 23: Modern LLM Architecture Synthesis — confirm teaching language and approve x_2ehkP1GJk
+- Module 05: Modern LLM Architecture / Class 23: Modern LLM Architecture Synthesis — confirm teaching language and approve 7hbf4klU3ks
 - Module 05: Modern LLM Architecture / Module 05 Quiz: Modern LLM Architecture (90% Gate) — review the draft questions and confirm their educational accuracy.
 - Module 06: Types of Language Models / Class 24: SLMs & Large Reasoning Models — review teaching language, topic coverage and playlist quality.
 - Module 06: Types of Language Models / Class 24: SLMs & Large Reasoning Models — confirm teaching language and approve R_vWqkwoXq8
@@ -105,7 +130,10 @@ All courses require editorial review. The publication check recomputes the revis
 - Module 07: Training, Fine-Tuning, and Alignment / Class 27: Instruction Tuning, LoRA, QLoRA & Prefix Tuning — confirm teaching language and approve jxg4NWgDqUw
 - Module 07: Training, Fine-Tuning, and Alignment / Class 27: Instruction Tuning, LoRA, QLoRA & Prefix Tuning — confirm teaching language and approve YQgGBZmbIEQ
 - Module 07: Training, Fine-Tuning, and Alignment / Class 27: Instruction Tuning, LoRA, QLoRA & Prefix Tuning — confirm teaching language and approve 6S59Y0ckTm4
-- Module 07: Training, Fine-Tuning, and Alignment / Class 28: Distillation, SLERP, TIES & DARE Merging — missing video.
+- Module 07: Training, Fine-Tuning, and Alignment / Class 28: Distillation, SLERP, TIES & DARE Merging — review teaching language, topic coverage and playlist quality.
+- Module 07: Training, Fine-Tuning, and Alignment / Class 28: Distillation, SLERP, TIES & DARE Merging — confirm teaching language and approve riUYGZ-_fJY
+- Module 07: Training, Fine-Tuning, and Alignment / Class 28: Distillation, SLERP, TIES & DARE Merging — confirm teaching language and approve cvOpX75Kz4M
+- Module 07: Training, Fine-Tuning, and Alignment / Class 28: Distillation, SLERP, TIES & DARE Merging — confirm teaching language and approve F7_NcLPXLqs
 - Module 07: Training, Fine-Tuning, and Alignment / Class 29: RLHF, Reward Models, PPO & Reward Hacking — review teaching language, topic coverage and playlist quality.
 - Module 07: Training, Fine-Tuning, and Alignment / Class 29: RLHF, Reward Models, PPO & Reward Hacking — confirm teaching language and approve Ak0vkBKOz0U
 - Module 07: Training, Fine-Tuning, and Alignment / Class 29: RLHF, Reward Models, PPO & Reward Hacking — confirm teaching language and approve P0lxTrGjJ3Y
@@ -154,7 +182,10 @@ All courses require editorial review. The publication check recomputes the revis
 - Module 10: AI Agents and Agentic Systems / Class 39: Agent Memory Stack & ChatGPT Memory — confirm teaching language and approve 7CBLW0OAB9o
 - Module 10: AI Agents and Agentic Systems / Class 39: Agent Memory Stack & ChatGPT Memory — confirm teaching language and approve IiHknRHA-Gk
 - Module 10: AI Agents and Agentic Systems / Class 39: Agent Memory Stack & ChatGPT Memory — confirm teaching language and approve ORAecR4hXsQ
-- Module 10: AI Agents and Agentic Systems / Class 40: MCP, Agent Skills, OKF, Multi-Agent & A2A — missing video.
+- Module 10: AI Agents and Agentic Systems / Class 40: MCP, Agent Skills, OKF, Multi-Agent & A2A — review teaching language, topic coverage and playlist quality.
+- Module 10: AI Agents and Agentic Systems / Class 40: MCP, Agent Skills, OKF, Multi-Agent & A2A — confirm teaching language and approve DosHnyq78xY
+- Module 10: AI Agents and Agentic Systems / Class 40: MCP, Agent Skills, OKF, Multi-Agent & A2A — confirm teaching language and approve Lg-meK5IU8Q
+- Module 10: AI Agents and Agentic Systems / Class 40: MCP, Agent Skills, OKF, Multi-Agent & A2A — confirm teaching language and approve sWH0T4Zez6I
 - Module 10: AI Agents and Agentic Systems / Class 41: Sakana Fugu, Computer-Use, Browser, HITL & Deep Research Agents — review teaching language, topic coverage and playlist quality.
 - Module 10: AI Agents and Agentic Systems / Class 41: Sakana Fugu, Computer-Use, Browser, HITL & Deep Research Agents — confirm teaching language and approve 86Fk-i2gNPU
 - Module 10: AI Agents and Agentic Systems / Class 41: Sakana Fugu, Computer-Use, Browser, HITL & Deep Research Agents — confirm teaching language and approve Nwh8znrAYys
@@ -167,23 +198,35 @@ All courses require editorial review. The publication check recomputes the revis
 - Module 11: Agentic Engineering and Agent Frameworks / Class 42: Harness, Loop & Graph Engineering + Definition of Done — confirm teaching language and approve SkyDuHeIvP0
 - Module 11: Agentic Engineering and Agent Frameworks / Class 42: Harness, Loop & Graph Engineering + Definition of Done — confirm teaching language and approve NbQKDfSw3gM
 - Module 11: Agentic Engineering and Agent Frameworks / Class 42: Harness, Loop & Graph Engineering + Definition of Done — confirm teaching language and approve ikzN6byFNWw
-- Module 11: Agentic Engineering and Agent Frameworks / Class 43: LangChain, LangGraph, Claude Code & Cursor — missing video.
+- Module 11: Agentic Engineering and Agent Frameworks / Class 43: LangChain, LangGraph, Claude Code & Cursor — review teaching language, topic coverage and playlist quality.
+- Module 11: Agentic Engineering and Agent Frameworks / Class 43: LangChain, LangGraph, Claude Code & Cursor — confirm teaching language and approve gqvFmK7LpDo
+- Module 11: Agentic Engineering and Agent Frameworks / Class 43: LangChain, LangGraph, Claude Code & Cursor — confirm teaching language and approve bAWujyAl1Kk
+- Module 11: Agentic Engineering and Agent Frameworks / Class 43: LangChain, LangGraph, Claude Code & Cursor — confirm teaching language and approve RJZ5aTDpqKM
 - Module 11: Agentic Engineering and Agent Frameworks / Module 11 Quiz: Agentic Engineering and Agent Frameworks (90% Gate) — review the draft questions and confirm their educational accuracy.
-- Module 12: LLM Inference Engineering / Class 44: Prefill vs Decode, KV Cache, GPU VRAM & PagedAttention — missing video.
+- Module 12: LLM Inference Engineering / Class 44: Prefill vs Decode, KV Cache, GPU VRAM & PagedAttention — review teaching language, topic coverage and playlist quality.
+- Module 12: LLM Inference Engineering / Class 44: Prefill vs Decode, KV Cache, GPU VRAM & PagedAttention — confirm teaching language and approve 8fX3rOjTloc
+- Module 12: LLM Inference Engineering / Class 44: Prefill vs Decode, KV Cache, GPU VRAM & PagedAttention — confirm teaching language and approve o0gkdZBtwEg
+- Module 12: LLM Inference Engineering / Class 44: Prefill vs Decode, KV Cache, GPU VRAM & PagedAttention — confirm teaching language and approve Jqp5w_dQ9gg
 - Module 12: LLM Inference Engineering / Class 45: Continuous Batching, Scheduling & Throughput — missing video.
 - Module 12: LLM Inference Engineering / Class 46: Speculative Decoding, N-gram, Medusa & EAGLE — review teaching language, topic coverage and playlist quality.
 - Module 12: LLM Inference Engineering / Class 46: Speculative Decoding, N-gram, Medusa & EAGLE — confirm teaching language and approve VWkoptLq7g0
 - Module 12: LLM Inference Engineering / Class 46: Speculative Decoding, N-gram, Medusa & EAGLE — confirm teaching language and approve kdo7KMAQcrE
 - Module 12: LLM Inference Engineering / Class 46: Speculative Decoding, N-gram, Medusa & EAGLE — confirm teaching language and approve iTCqJk5Ufmg
 - Module 12: LLM Inference Engineering / Class 46: Speculative Decoding, N-gram, Medusa & EAGLE — confirm teaching language and approve hm7VEgxhOvk
-- Module 12: LLM Inference Engineering / Class 47: Quantization, Pruning, GGUF, llama.cpp, Ollama, vLLM, SGLang & TensorRT-LLM — missing video.
+- Module 12: LLM Inference Engineering / Class 47: Quantization, Pruning, GGUF, llama.cpp, Ollama, vLLM, SGLang & TensorRT-LLM — review teaching language, topic coverage and playlist quality.
+- Module 12: LLM Inference Engineering / Class 47: Quantization, Pruning, GGUF, llama.cpp, Ollama, vLLM, SGLang & TensorRT-LLM — confirm teaching language and approve 1GgAMQ7Bdbs
+- Module 12: LLM Inference Engineering / Class 47: Quantization, Pruning, GGUF, llama.cpp, Ollama, vLLM, SGLang & TensorRT-LLM — confirm teaching language and approve _g6DYVu7x1k
+- Module 12: LLM Inference Engineering / Class 47: Quantization, Pruning, GGUF, llama.cpp, Ollama, vLLM, SGLang & TensorRT-LLM — confirm teaching language and approve wFMZ4fuHFo0
 - Module 12: LLM Inference Engineering / Module 12 Quiz: LLM Inference Engineering (90% Gate) — review the draft questions and confirm their educational accuracy.
 - Module 13: Evaluation and Observability / Class 48: LLM Eval, Perplexity & LLM-as-a-Judge — review teaching language, topic coverage and playlist quality.
 - Module 13: Evaluation and Observability / Class 48: LLM Eval, Perplexity & LLM-as-a-Judge — confirm teaching language and approve b7SQViYCcII
 - Module 13: Evaluation and Observability / Class 48: LLM Eval, Perplexity & LLM-as-a-Judge — confirm teaching language and approve uQFLY8rQVYA
 - Module 13: Evaluation and Observability / Class 48: LLM Eval, Perplexity & LLM-as-a-Judge — confirm teaching language and approve 3gCTa0Li4ew
 - Module 13: Evaluation and Observability / Class 48: LLM Eval, Perplexity & LLM-as-a-Judge — confirm teaching language and approve trfUBIDeI1Y
-- Module 13: Evaluation and Observability / Class 49: RAG Eval, Agent Eval & Observability — missing video.
+- Module 13: Evaluation and Observability / Class 49: RAG Eval, Agent Eval & Observability — review teaching language, topic coverage and playlist quality.
+- Module 13: Evaluation and Observability / Class 49: RAG Eval, Agent Eval & Observability — confirm teaching language and approve O0x6AcImDpM
+- Module 13: Evaluation and Observability / Class 49: RAG Eval, Agent Eval & Observability — confirm teaching language and approve 6EtqsMcEhaw
+- Module 13: Evaluation and Observability / Class 49: RAG Eval, Agent Eval & Observability — confirm teaching language and approve GnXGKM4PXVk
 - Module 13: Evaluation and Observability / Module 13 Quiz: Evaluation and Observability (90% Gate) — review the draft questions and confirm their educational accuracy.
 - Module 14: AI Safety and Security / Class 50: Guardrails & Prompt Injection — review teaching language, topic coverage and playlist quality.
 - Module 14: AI Safety and Security / Class 50: Guardrails & Prompt Injection — confirm teaching language and approve 9BjHVGqVxDE
@@ -198,17 +241,30 @@ All courses require editorial review. The publication check recomputes the revis
 - Module 15: Multimodal AI and Generative Models / Class 52: Multimodal AI, ViT, Image Embeddings, CLIP, VLM & VLA — confirm teaching language and approve S6X9_KWq_44
 - Module 15: Multimodal AI and Generative Models / Class 52: Multimodal AI, ViT, Image Embeddings, CLIP, VLM & VLA — confirm teaching language and approve 2JairFgKPb4
 - Module 15: Multimodal AI and Generative Models / Class 53: Diffusion, Flow Matching, GANs, VAEs & Super-Resolution — missing video.
-- Module 15: Multimodal AI and Generative Models / Class 54: Text-to-Video, NeRF & Deepfake Detection — missing video.
+- Module 15: Multimodal AI and Generative Models / Class 54: Text-to-Video, NeRF & Deepfake Detection — review teaching language, topic coverage and playlist quality.
+- Module 15: Multimodal AI and Generative Models / Class 54: Text-to-Video, NeRF & Deepfake Detection — confirm teaching language and approve x_j55Ekyr2o
+- Module 15: Multimodal AI and Generative Models / Class 54: Text-to-Video, NeRF & Deepfake Detection — confirm teaching language and approve sQcrZHvrEnU
+- Module 15: Multimodal AI and Generative Models / Class 54: Text-to-Video, NeRF & Deepfake Detection — confirm teaching language and approve FI5JluMoBDE
 - Module 15: Multimodal AI and Generative Models / Module 15 Quiz: Multimodal AI and Generative Models (90% Gate) — review the draft questions and confirm their educational accuracy.
-- Module 16: AI Infrastructure, Deployment, and System Design / Class 55: GPU, CUDA, TPU, LPU, NPU & Distributed Training — missing video.
+- Module 16: AI Infrastructure, Deployment, and System Design / Class 55: GPU, CUDA, TPU, LPU, NPU & Distributed Training — review teaching language, topic coverage and playlist quality.
+- Module 16: AI Infrastructure, Deployment, and System Design / Class 55: GPU, CUDA, TPU, LPU, NPU & Distributed Training — confirm teaching language and approve VYf4XmKYUKs
+- Module 16: AI Infrastructure, Deployment, and System Design / Class 55: GPU, CUDA, TPU, LPU, NPU & Distributed Training — confirm teaching language and approve oeTT8JWWlW0
+- Module 16: AI Infrastructure, Deployment, and System Design / Class 55: GPU, CUDA, TPU, LPU, NPU & Distributed Training — confirm teaching language and approve FkDdm9zX-rc
 - Module 16: AI Infrastructure, Deployment, and System Design / Class 56: Cloud vs On-Device, Federated Learning & Model Ops — review teaching language, topic coverage and playlist quality.
 - Module 16: AI Infrastructure, Deployment, and System Design / Class 56: Cloud vs On-Device, Federated Learning & Model Ops — confirm teaching language and approve mxRRHxmAyYY
 - Module 16: AI Infrastructure, Deployment, and System Design / Class 56: Cloud vs On-Device, Federated Learning & Model Ops — confirm teaching language and approve qti0QPdaelg
 - Module 16: AI Infrastructure, Deployment, and System Design / Class 56: Cloud vs On-Device, Federated Learning & Model Ops — confirm teaching language and approve fHF22Wxuyw4
-- Module 16: AI Infrastructure, Deployment, and System Design / Class 57: Shadow Deployment, LLMOps vs MLOps, TFLite, LLM Routing & Gateway — missing video.
+- Module 16: AI Infrastructure, Deployment, and System Design / Class 57: Shadow Deployment, LLMOps vs MLOps, TFLite, LLM Routing & Gateway — review teaching language, topic coverage and playlist quality.
+- Module 16: AI Infrastructure, Deployment, and System Design / Class 57: Shadow Deployment, LLMOps vs MLOps, TFLite, LLM Routing & Gateway — confirm teaching language and approve woEnSwCUQt8
+- Module 16: AI Infrastructure, Deployment, and System Design / Class 57: Shadow Deployment, LLMOps vs MLOps, TFLite, LLM Routing & Gateway — confirm teaching language and approve Desgnq7MQt0
+- Module 16: AI Infrastructure, Deployment, and System Design / Class 57: Shadow Deployment, LLMOps vs MLOps, TFLite, LLM Routing & Gateway — confirm teaching language and approve U9XRcut6nUY
+- Module 16: AI Infrastructure, Deployment, and System Design / Class 57: Shadow Deployment, LLMOps vs MLOps, TFLite, LLM Routing & Gateway — confirm teaching language and approve zrZ1amZBSPw
 - Module 16: AI Infrastructure, Deployment, and System Design / Class 58: AI System Design, SSE/WebSockets & WebRTC — missing video.
 - Module 16: AI Infrastructure, Deployment, and System Design / Module 16 Quiz: AI Infrastructure, Deployment, and System Design (90% Gate) — review the draft questions and confirm their educational accuracy.
-- Module 17: Voice AI Agents: Architecture, Turn-Taking, and Interruptions / Class 59: Cascaded vs S2S, Half vs Full-Duplex, Endpointing & VAD — missing video.
+- Module 17: Voice AI Agents: Architecture, Turn-Taking, and Interruptions / Class 59: Cascaded vs S2S, Half vs Full-Duplex, Endpointing & VAD — review teaching language, topic coverage and playlist quality.
+- Module 17: Voice AI Agents: Architecture, Turn-Taking, and Interruptions / Class 59: Cascaded vs S2S, Half vs Full-Duplex, Endpointing & VAD — confirm teaching language and approve HQMa8LeRo-s
+- Module 17: Voice AI Agents: Architecture, Turn-Taking, and Interruptions / Class 59: Cascaded vs S2S, Half vs Full-Duplex, Endpointing & VAD — confirm teaching language and approve XsY_zFmci6k
+- Module 17: Voice AI Agents: Architecture, Turn-Taking, and Interruptions / Class 59: Cascaded vs S2S, Half vs Full-Duplex, Endpointing & VAD — confirm teaching language and approve VyTZ0dH2Rg8
 - Module 17: Voice AI Agents: Architecture, Turn-Taking, and Interruptions / Class 60: Dynamic Endpointing, Long Pauses & Noise vs Interruption — missing video.
 - Module 17: Voice AI Agents: Architecture, Turn-Taking, and Interruptions / Class 61: Barge-In, Buffer Clearing, Backchannels & Overlap — missing video.
 - Module 17: Voice AI Agents: Architecture, Turn-Taking, and Interruptions / Class 62: Context Truncation, VAP & Turn Prediction — missing video.
@@ -216,10 +272,15 @@ All courses require editorial review. The publication check recomputes the revis
 - Module 17: Voice AI Agents: Architecture, Turn-Taking, and Interruptions / Module 17 Quiz: Voice AI Agents — Architecture, Turn-Taking, and Interruptions (90% Gate) — review the draft questions and confirm their educational accuracy.
 - Module 18: Voice AI Agents: Latency, Audio, and Telephony / Class 64: Latency Budgets, TTFA, Streaming TTS & Quick Replies — missing video.
 - Module 18: Voice AI Agents: Latency, Audio, and Telephony / Class 65: Frames, Sample Rates, WebRTC, WebSocket, Opus & Jitter — missing video.
-- Module 18: Voice AI Agents: Latency, Audio, and Telephony / Class 66: Phone Calls, SIP/RTP, Phone ASR, DTMF, AMD & Outbound Agents — missing video.
+- Module 18: Voice AI Agents: Latency, Audio, and Telephony / Class 66: Phone Calls, SIP/RTP, Phone ASR, DTMF, AMD & Outbound Agents — review teaching language, topic coverage and playlist quality.
+- Module 18: Voice AI Agents: Latency, Audio, and Telephony / Class 66: Phone Calls, SIP/RTP, Phone ASR, DTMF, AMD & Outbound Agents — confirm teaching language and approve S2vUYLVJA-E
 - Module 18: Voice AI Agents: Latency, Audio, and Telephony / Class 67: Reliability & Warm Call Transfer — missing video.
 - Module 18: Voice AI Agents: Latency, Audio, and Telephony / Module 18 Quiz: Voice AI Agents — Latency, Audio, and Telephony (90% Gate) — review the draft questions and confirm their educational accuracy.
-- Module 19: Voice AI Agents: Conversation Design, Speech Models, and Production / Class 68: Voice System Prompts, Function Calling, Call State & Ending — missing video.
+- Module 19: Voice AI Agents: Conversation Design, Speech Models, and Production / Class 68: Voice System Prompts, Function Calling, Call State & Ending — review teaching language, topic coverage and playlist quality.
+- Module 19: Voice AI Agents: Conversation Design, Speech Models, and Production / Class 68: Voice System Prompts, Function Calling, Call State & Ending — confirm teaching language and approve m8DJQmH2QqQ
+- Module 19: Voice AI Agents: Conversation Design, Speech Models, and Production / Class 68: Voice System Prompts, Function Calling, Call State & Ending — confirm teaching language and approve UROwi-EjPFQ
+- Module 19: Voice AI Agents: Conversation Design, Speech Models, and Production / Class 68: Voice System Prompts, Function Calling, Call State & Ending — confirm teaching language and approve yS_hwnJusDk
+- Module 19: Voice AI Agents: Conversation Design, Speech Models, and Production / Class 68: Voice System Prompts, Function Calling, Call State & Ending — confirm teaching language and approve IL01YmLmFJQ
 - Module 19: Voice AI Agents: Conversation Design, Speech Models, and Production / Class 69: SSML, Pronunciation, Emotion/Style TTS, Voice Fine-Tuning & DPO — review teaching language, topic coverage and playlist quality.
 - Module 19: Voice AI Agents: Conversation Design, Speech Models, and Production / Class 69: SSML, Pronunciation, Emotion/Style TTS, Voice Fine-Tuning & DPO — confirm teaching language and approve CwGzIb1sYyc
 - Module 19: Voice AI Agents: Conversation Design, Speech Models, and Production / Class 69: SSML, Pronunciation, Emotion/Style TTS, Voice Fine-Tuning & DPO — confirm teaching language and approve 5-Dk3ooxn2Q
@@ -255,7 +316,10 @@ All courses require editorial review. The publication check recomputes the revis
 - Classical Machine Learning / Class 03: Regression, Classification & Model Evaluation — confirm teaching language and approve 0YdpwSYMY6I
 - Classical Machine Learning / Class 03: Regression, Classification & Model Evaluation — confirm teaching language and approve lt1YxJ_8Jzs
 - Classical Machine Learning / Class 03: Regression, Classification & Model Evaluation — confirm teaching language and approve pyl6fO4C7h4
-- Classical Machine Learning / Conceptual Deep Dive: Bias-Variance, Leakage & Debugging Models — missing video.
+- Classical Machine Learning / Conceptual Deep Dive: Bias-Variance, Leakage & Debugging Models — review teaching language, topic coverage and playlist quality.
+- Classical Machine Learning / Conceptual Deep Dive: Bias-Variance, Leakage & Debugging Models — confirm teaching language and approve O-qONAxkvK0
+- Classical Machine Learning / Conceptual Deep Dive: Bias-Variance, Leakage & Debugging Models — confirm teaching language and approve NIhevWtCmXc
+- Classical Machine Learning / Conceptual Deep Dive: Bias-Variance, Leakage & Debugging Models — confirm teaching language and approve R0e2dJSiO18
 - Classical Machine Learning / Classical ML Checkpoint — review the draft questions and confirm their educational accuracy.
 - Production ML Engineering & MLOps / Class 04: Feature Stores, Training Pipelines & Model Registry — missing video.
 - Production ML Engineering & MLOps / Class 05: Deploying Models with FastAPI, Docker & Monitoring — missing video.
@@ -263,7 +327,10 @@ All courses require editorial review. The publication check recomputes the revis
 - Research Methods & Thesis Manuscript / Class 06: Research Problem Formulation & Literature Review — missing video.
 - Research Methods & Thesis Manuscript / Class 07: Experimental Design, Ablation Studies & Reproducibility — missing video.
 - Research Methods & Thesis Manuscript / Research Methods Checkpoint — review the draft questions and confirm their educational accuracy.
-- Generative AI & Vectorless RAG Elective / Bonus Class: Retrieval, Evaluation & Guardrails for LLM Apps — missing video.
+- Generative AI & Vectorless RAG Elective / Bonus Class: Retrieval, Evaluation & Guardrails for LLM Apps — review teaching language, topic coverage and playlist quality.
+- Generative AI & Vectorless RAG Elective / Bonus Class: Retrieval, Evaluation & Guardrails for LLM Apps — confirm teaching language and approve RIGU1hy3UR8
+- Generative AI & Vectorless RAG Elective / Bonus Class: Retrieval, Evaluation & Guardrails for LLM Apps — confirm teaching language and approve KwOlkUEBdqs
+- Generative AI & Vectorless RAG Elective / Bonus Class: Retrieval, Evaluation & Guardrails for LLM Apps — confirm teaching language and approve 9iS-YYLIXiw
 - Generative AI & Vectorless RAG Elective / Generative AI & Vectorless RAG Elective checkpoint — review the draft questions and confirm their educational accuracy.
 
 ### PL-AISD-402
@@ -312,7 +379,10 @@ All courses require editorial review. The publication check recomputes the revis
 - Module 06: Production & Next-Gen RAG Systems / Class 14: Document Parsing, OCR, Tables, Chunking & Contextual Retrieval — confirm teaching language and approve sPEqdQM8RHw
 - Module 06: Production & Next-Gen RAG Systems / Class 14: Document Parsing, OCR, Tables, Chunking & Contextual Retrieval — confirm teaching language and approve SPl-_Z4_c9w
 - Module 06: Production & Next-Gen RAG Systems / Class 14: Document Parsing, OCR, Tables, Chunking & Contextual Retrieval — confirm teaching language and approve fzNSFuqtF_M
-- Module 06: Production & Next-Gen RAG Systems / Class 15: Hybrid Search (BM25 + Vector/RRF), HyDE, Query Rewriting, Rerankers & ColBERT — missing video.
+- Module 06: Production & Next-Gen RAG Systems / Class 15: Hybrid Search (BM25 + Vector/RRF), HyDE, Query Rewriting, Rerankers & ColBERT — review teaching language, topic coverage and playlist quality.
+- Module 06: Production & Next-Gen RAG Systems / Class 15: Hybrid Search (BM25 + Vector/RRF), HyDE, Query Rewriting, Rerankers & ColBERT — confirm teaching language and approve 02sb1M8slhQ
+- Module 06: Production & Next-Gen RAG Systems / Class 15: Hybrid Search (BM25 + Vector/RRF), HyDE, Query Rewriting, Rerankers & ColBERT — confirm teaching language and approve kT7nXO32L-Q
+- Module 06: Production & Next-Gen RAG Systems / Class 15: Hybrid Search (BM25 + Vector/RRF), HyDE, Query Rewriting, Rerankers & ColBERT — confirm teaching language and approve MFSXKJLPZOk
 - Module 06: Production & Next-Gen RAG Systems / Class 16: Agentic RAG, GraphRAG, Vectorless RAG & Retrieval Routing — review teaching language, topic coverage and playlist quality.
 - Module 06: Production & Next-Gen RAG Systems / Class 16: Agentic RAG, GraphRAG, Vectorless RAG & Retrieval Routing — confirm teaching language and approve vT-DpLvf29Q
 - Module 06: Production & Next-Gen RAG Systems / Class 16: Agentic RAG, GraphRAG, Vectorless RAG & Retrieval Routing — confirm teaching language and approve Pn95eOlw5qk
@@ -346,7 +416,10 @@ All courses require editorial review. The publication check recomputes the revis
 - Module 08: AI Agents, Tool Calling, MCP, Skills & Memory / Class 23: Tool Calling, MCP, Agent Skills & Structured Output — confirm teaching language and approve 4N4Q576i3zA
 - Module 08: AI Agents, Tool Calling, MCP, Skills & Memory / Class 24: 4-Layer Agent Memory Stack — Write, Read, Update & Forget — missing video.
 - Module 08: AI Agents, Tool Calling, MCP, Skills & Memory / Module 08 Quiz: AI Agents, Tool Calling, MCP, Skills & Memory (90% Gate) — review the draft questions and confirm their educational accuracy.
-- Module 09: Multi-Agent Systems, SubAgents & A2A Protocol / Class 25: Multi-Agent Principles, Roles & Orchestration Patterns — missing video.
+- Module 09: Multi-Agent Systems, SubAgents & A2A Protocol / Class 25: Multi-Agent Principles, Roles & Orchestration Patterns — review teaching language, topic coverage and playlist quality.
+- Module 09: Multi-Agent Systems, SubAgents & A2A Protocol / Class 25: Multi-Agent Principles, Roles & Orchestration Patterns — confirm teaching language and approve qQOPWd5oYak
+- Module 09: Multi-Agent Systems, SubAgents & A2A Protocol / Class 25: Multi-Agent Principles, Roles & Orchestration Patterns — confirm teaching language and approve iR4Cy-RURbo
+- Module 09: Multi-Agent Systems, SubAgents & A2A Protocol / Class 25: Multi-Agent Principles, Roles & Orchestration Patterns — confirm teaching language and approve l_i7icCA56c
 - Module 09: Multi-Agent Systems, SubAgents & A2A Protocol / Class 26: AI SubAgents & A2A Agent2Agent Protocol — review teaching language, topic coverage and playlist quality.
 - Module 09: Multi-Agent Systems, SubAgents & A2A Protocol / Class 26: AI SubAgents & A2A Agent2Agent Protocol — confirm teaching language and approve CKI288L-EPg
 - Module 09: Multi-Agent Systems, SubAgents & A2A Protocol / Class 26: AI SubAgents & A2A Agent2Agent Protocol — confirm teaching language and approve 6igUbQ1cSJg
@@ -370,7 +443,10 @@ All courses require editorial review. The publication check recomputes the revis
 - Module 12: Data Privacy, Compliance & Multi-Tenancy / Class 33: Privacy & Compliance — GDPR, HIPAA, EU AI Act, DPDP, PII Redaction & Data Residency — confirm teaching language and approve 3vgHshL9m94
 - Module 12: Data Privacy, Compliance & Multi-Tenancy / Class 33: Privacy & Compliance — GDPR, HIPAA, EU AI Act, DPDP, PII Redaction & Data Residency — confirm teaching language and approve PLSr8EaMM5Y
 - Module 12: Data Privacy, Compliance & Multi-Tenancy / Class 33: Privacy & Compliance — GDPR, HIPAA, EU AI Act, DPDP, PII Redaction & Data Residency — confirm teaching language and approve dEF2lF4rHmg
-- Module 12: Data Privacy, Compliance & Multi-Tenancy / Class 34: Audit Logs & Multi-Tenant Isolation — missing video.
+- Module 12: Data Privacy, Compliance & Multi-Tenancy / Class 34: Audit Logs & Multi-Tenant Isolation — review teaching language, topic coverage and playlist quality.
+- Module 12: Data Privacy, Compliance & Multi-Tenancy / Class 34: Audit Logs & Multi-Tenant Isolation — confirm teaching language and approve 7MRugm27CJo
+- Module 12: Data Privacy, Compliance & Multi-Tenancy / Class 34: Audit Logs & Multi-Tenant Isolation — confirm teaching language and approve ZB3lvAzUaTQ
+- Module 12: Data Privacy, Compliance & Multi-Tenancy / Class 34: Audit Logs & Multi-Tenant Isolation — confirm teaching language and approve l7JAUG4tdq0
 - Module 12: Data Privacy, Compliance & Multi-Tenancy / Module 12 Quiz: Data Privacy, Compliance & Multi-Tenancy (90% Gate) — review the draft questions and confirm their educational accuracy.
 - Module 13: AI Observability, Evaluation Pipelines & Prompt Management / Class 35: AI Observability — OpenTelemetry Traces, Spans & Platforms — missing video.
 - Module 13: AI Observability, Evaluation Pipelines & Prompt Management / Class 36: Evals — LLM-as-a-Judge, Bias Mitigation, RAG Triad & Agent Evaluation — review teaching language, topic coverage and playlist quality.
@@ -383,47 +459,94 @@ All courses require editorial review. The publication check recomputes the revis
 - Module 14: Cost Optimization, Fine-Tuning Infrastructure & Inference Optimization / Class 38: Cost Optimization Levers, RAG vs. Fine-Tuning, LoRA/QLoRA & Registry — confirm teaching language and approve m5FsWlrwFJM
 - Module 14: Cost Optimization, Fine-Tuning Infrastructure & Inference Optimization / Class 38: Cost Optimization Levers, RAG vs. Fine-Tuning, LoRA/QLoRA & Registry — confirm teaching language and approve KhBHVmmIV0Y
 - Module 14: Cost Optimization, Fine-Tuning Infrastructure & Inference Optimization / Class 38: Cost Optimization Levers, RAG vs. Fine-Tuning, LoRA/QLoRA & Registry — confirm teaching language and approve 6FYFRhYvlA8
-- Module 14: Cost Optimization, Fine-Tuning Infrastructure & Inference Optimization / Class 39: Inference Optimization — Quantization, Batching, Speculative Decoding & LRMs — missing video.
+- Module 14: Cost Optimization, Fine-Tuning Infrastructure & Inference Optimization / Class 39: Inference Optimization — Quantization, Batching, Speculative Decoding & LRMs — review teaching language, topic coverage and playlist quality.
+- Module 14: Cost Optimization, Fine-Tuning Infrastructure & Inference Optimization / Class 39: Inference Optimization — Quantization, Batching, Speculative Decoding & LRMs — confirm teaching language and approve k_tn-e6FWsU
+- Module 14: Cost Optimization, Fine-Tuning Infrastructure & Inference Optimization / Class 39: Inference Optimization — Quantization, Batching, Speculative Decoding & LRMs — confirm teaching language and approve m9D__rxPOl4
+- Module 14: Cost Optimization, Fine-Tuning Infrastructure & Inference Optimization / Class 39: Inference Optimization — Quantization, Batching, Speculative Decoding & LRMs — confirm teaching language and approve 5EjpJZsGTRo
+- Module 14: Cost Optimization, Fine-Tuning Infrastructure & Inference Optimization / Class 39: Inference Optimization — Quantization, Batching, Speculative Decoding & LRMs — confirm teaching language and approve 9tvJ_GYJA-o
 - Module 14: Cost Optimization, Fine-Tuning Infrastructure & Inference Optimization / Class 40: Architecture-Level Optimization — Flash Attention, MoE, Distillation & GQA — missing video.
 - Module 14: Cost Optimization, Fine-Tuning Infrastructure & Inference Optimization / Module 14 Quiz: Cost Optimization, Fine-Tuning Infrastructure & Inference Optimization (90% Gate) — review the draft questions and confirm their educational accuracy.
 - Module 15: The 8-Step AI System Design Interview Framework & Real-World Case Studies / Class 41: The 8-Step AI System Design Interview Framework — review teaching language, topic coverage and playlist quality.
 - Module 15: The 8-Step AI System Design Interview Framework & Real-World Case Studies / Class 41: The 8-Step AI System Design Interview Framework — confirm teaching language and approve wON2L2ZvKpE
 - Module 15: The 8-Step AI System Design Interview Framework & Real-World Case Studies / Class 41: The 8-Step AI System Design Interview Framework — confirm teaching language and approve o-k7h2G3Gco
 - Module 15: The 8-Step AI System Design Interview Framework & Real-World Case Studies / Class 41: The 8-Step AI System Design Interview Framework — confirm teaching language and approve pvlT056DAHs
-- Module 15: The 8-Step AI System Design Interview Framework & Real-World Case Studies / Class 42: Real-World Case Studies — Claude Code, Cursor & 10k-Call Voice Agent + Top 12 Scenarios — missing video.
+- Module 15: The 8-Step AI System Design Interview Framework & Real-World Case Studies / Class 42: Real-World Case Studies — Claude Code, Cursor & 10k-Call Voice Agent + Top 12 Scenarios — review teaching language, topic coverage and playlist quality.
+- Module 15: The 8-Step AI System Design Interview Framework & Real-World Case Studies / Class 42: Real-World Case Studies — Claude Code, Cursor & 10k-Call Voice Agent + Top 12 Scenarios — confirm teaching language and approve GjCCyEwuzmI
 - Module 15: The 8-Step AI System Design Interview Framework & Real-World Case Studies / Module 15 Final Mastery Quiz (90% Gate) — review the draft questions and confirm their educational accuracy.
 
 ### PL-ARA-101
 
-- M01 (দিন ১–৭): আরবি অক্ষর, হরকত, তানوين, সুকুন ও শাদ্দাহ / Day 01: আরবি বর্ণমালা পরিচিতি: ২৮টি অক্ষর — missing video.
-- M01 (দিন ১–৭): আরবি অক্ষর, হরকত, তানوين, সুকুন ও শাদ্দাহ / Day 02: অক্ষরের রূপ: আলাদা, শুরু, মধ্য, শেষ — missing video.
-- M01 (দিন ১–৭): আরবি অক্ষর, হরকত, তানوين, সুকুন ও শাদ্দাহ / Day 03: হরকত: ফাতহা, কাসরা, দাম্মা — missing video.
-- M01 (দিন ১–৭): আরবি অক্ষর, হরকত, তানوين, সুকুন ও শাদ্দাহ / Day 04: তানوين, সুকুন ও শাদ্দাহ — missing video.
-- M01 (দিন ১–৭): আরবি অক্ষর, হরকত, তানوين, সুকুন ও শাদ্দাহ / Day 05: সংযুক্ত অক্ষর ও অ-সংযোগকারী — missing video.
-- M01 (দিন ১–৭): আরবি অক্ষর, হরকত, তানوين, সুকুন ও শাদ্দাহ / Day 06: ছোট হরকতযুক্ত শব্দ জোরে পড়া — missing video.
-- M01 (দিন ১–৭): আরবি অক্ষর, হরকত, তানوين, সুকুন ও শাদ্দাহ / Day 07: লিপি ও হরকত পাঠ ড্রিল — missing video.
+- M01 (দিন ১–৭): আরবি অক্ষর, হরকত, তানوين, সুকুন ও শাদ্দাহ / Day 01: আরবি বর্ণমালা পরিচিতি: ২৮টি অক্ষর — review teaching language, topic coverage and playlist quality.
+- M01 (দিন ১–৭): আরবি অক্ষর, হরকত, তানوين, সুকুন ও শাদ্দাহ / Day 01: আরবি বর্ণমালা পরিচিতি: ২৮টি অক্ষর — confirm teaching language and approve D5fC06eBKOY
+- M01 (দিন ১–৭): আরবি অক্ষর, হরকত, তানوين, সুকুন ও শাদ্দাহ / Day 02: অক্ষরের রূপ: আলাদা, শুরু, মধ্য, শেষ — review teaching language, topic coverage and playlist quality.
+- M01 (দিন ১–৭): আরবি অক্ষর, হরকত, তানوين, সুকুন ও শাদ্দাহ / Day 02: অক্ষরের রূপ: আলাদা, শুরু, মধ্য, শেষ — confirm teaching language and approve 3tRYAk27ekI
+- M01 (দিন ১–৭): আরবি অক্ষর, হরকত, তানوين, সুকুন ও শাদ্দাহ / Day 03: হরকত: ফাতহা, কাসরা, দাম্মা — review teaching language, topic coverage and playlist quality.
+- M01 (দিন ১–৭): আরবি অক্ষর, হরকত, তানوين, সুকুন ও শাদ্দাহ / Day 03: হরকত: ফাতহা, কাসরা, দাম্মা — confirm teaching language and approve upFLVOImuwg
+- M01 (দিন ১–৭): আরবি অক্ষর, হরকত, তানوين, সুকুন ও শাদ্দাহ / Day 04: তানوين, সুকুন ও শাদ্দাহ — review teaching language, topic coverage and playlist quality.
+- M01 (দিন ১–৭): আরবি অক্ষর, হরকত, তানوين, সুকুন ও শাদ্দাহ / Day 04: তানوين, সুকুন ও শাদ্দাহ — confirm teaching language and approve SLOOXcDEfr4
+- M01 (দিন ১–৭): আরবি অক্ষর, হরকত, তানوين, সুকুন ও শাদ্দাহ / Day 05: সংযুক্ত অক্ষর ও অ-সংযোগকারী — review teaching language, topic coverage and playlist quality.
+- M01 (দিন ১–৭): আরবি অক্ষর, হরকত, তানوين, সুকুন ও শাদ্দাহ / Day 05: সংযুক্ত অক্ষর ও অ-সংযোগকারী — confirm teaching language and approve mZNVwSmD_JU
+- M01 (দিন ১–৭): আরবি অক্ষর, হরকত, তানوين, সুকুন ও শাদ্দাহ / Day 06: ছোট হরকতযুক্ত শব্দ জোরে পড়া — review teaching language, topic coverage and playlist quality.
+- M01 (দিন ১–৭): আরবি অক্ষর, হরকত, তানوين, সুকুন ও শাদ্দাহ / Day 06: ছোট হরকতযুক্ত শব্দ জোরে পড়া — confirm teaching language and approve qFmeIXh4eUY
+- M01 (দিন ১–৭): আরবি অক্ষর, হরকত, তানوين, সুকুন ও শাদ্দাহ / Day 07: লিপি ও হরকত পাঠ ড্রিল — review teaching language, topic coverage and playlist quality.
+- M01 (দিন ১–৭): আরবি অক্ষর, হরকত, তানوين, সুকুন ও শাদ্দাহ / Day 07: লিপি ও হরকত পাঠ ড্রিল — confirm teaching language and approve 5FaXA1GvgjM
 - M01 (দিন ১–৭): আরবি অক্ষর, হরকত, তানوين, সুকুন ও শাদ্দাহ / Quiz 01: আরবি অক্ষর, হরকত, তানوين, সুকুন ও শাদ্দাহ (৯০% গেট) — review the draft questions and confirm their educational accuracy.
-- M02 (দিন ৮–১৫): সূর্য/চন্দ্র অক্ষর, মাখারিজ, অভিবাদন ও পরিচয় / Day 08: সূর্য ও চন্দ্র অক্ষর (الشمسية والقمرية) — missing video.
-- M02 (দিন ৮–১৫): সূর্য/চন্দ্র অক্ষর, মাখারিজ, অভিবাদন ও পরিচয় / Day 09: জোরালো ব্যঞ্জন ও মাখারিজ উচ্চারণ — missing video.
-- M02 (দিন ৮–১৫): সূর্য/চন্দ্র অক্ষর, মাখারিজ, অভিবাদন ও পরিচয় / Day 10: গলার অক্ষর ও উচ্চারণের স্পষ্টতা — missing video.
-- M02 (দিন ৮–১৫): সূর্য/চন্দ্র অক্ষর, মাখারিজ, অভিবাদন ও পরিচয় / Day 11: অভিবাদন ও পরিচয় — missing video.
-- M02 (দিন ৮–১৫): সূর্য/চন্দ্র অক্ষর, মাখারিজ, অভিবাদন ও পরিচয় / Day 12: ভদ্রতা ও সাংস্কৃতিক অভিবাদন — missing video.
-- M02 (দিন ৮–১৫): সূর্য/চন্দ্র অক্ষর, মাখারিজ, অভিবাদন ও পরিচয় / Day 13: নিজের পরিচয় ও নাম জিজ্ঞাসা — missing video.
-- M02 (দিন ৮–১৫): সূর্য/চন্দ্র অক্ষর, মাখারিজ, অভিবাদন ও পরিচয় / Day 14: স্থানীয় অভিবাদন শোনা — missing video.
-- M02 (দিন ৮–১৫): সূর্য/চন্দ্র অক্ষর, মাখারিজ, অভিবাদন ও পরিচয় / Day 15: অভিবাদন ও পরিচয় রোলপ্লে — missing video.
+- M02 (দিন ৮–১৫): সূর্য/চন্দ্র অক্ষর, মাখারিজ, অভিবাদন ও পরিচয় / Day 08: সূর্য ও চন্দ্র অক্ষর (الشمسية والقمرية) — review teaching language, topic coverage and playlist quality.
+- M02 (দিন ৮–১৫): সূর্য/চন্দ্র অক্ষর, মাখারিজ, অভিবাদন ও পরিচয় / Day 08: সূর্য ও চন্দ্র অক্ষর (الشمسية والقمرية) — confirm teaching language and approve 3bWEoIS2Teg
+- M02 (দিন ৮–১৫): সূর্য/চন্দ্র অক্ষর, মাখারিজ, অভিবাদন ও পরিচয় / Day 09: জোরালো ব্যঞ্জন ও মাখারিজ উচ্চারণ — review teaching language, topic coverage and playlist quality.
+- M02 (দিন ৮–১৫): সূর্য/চন্দ্র অক্ষর, মাখারিজ, অভিবাদন ও পরিচয় / Day 09: জোরালো ব্যঞ্জন ও মাখারিজ উচ্চারণ — confirm teaching language and approve hjWu9Y9oJZ4
+- M02 (দিন ৮–১৫): সূর্য/চন্দ্র অক্ষর, মাখারিজ, অভিবাদন ও পরিচয় / Day 10: গলার অক্ষর ও উচ্চারণের স্পষ্টতা — review teaching language, topic coverage and playlist quality.
+- M02 (দিন ৮–১৫): সূর্য/চন্দ্র অক্ষর, মাখারিজ, অভিবাদন ও পরিচয় / Day 10: গলার অক্ষর ও উচ্চারণের স্পষ্টতা — confirm teaching language and approve ShDx0V7t26s
+- M02 (দিন ৮–১৫): সূর্য/চন্দ্র অক্ষর, মাখারিজ, অভিবাদন ও পরিচয় / Day 11: অভিবাদন ও পরিচয় — review teaching language, topic coverage and playlist quality.
+- M02 (দিন ৮–১৫): সূর্য/চন্দ্র অক্ষর, মাখারিজ, অভিবাদন ও পরিচয় / Day 11: অভিবাদন ও পরিচয় — confirm teaching language and approve RJWICGqukrw
+- M02 (দিন ৮–১৫): সূর্য/চন্দ্র অক্ষর, মাখারিজ, অভিবাদন ও পরিচয় / Day 12: ভদ্রতা ও সাংস্কৃতিক অভিবাদন — review teaching language, topic coverage and playlist quality.
+- M02 (দিন ৮–১৫): সূর্য/চন্দ্র অক্ষর, মাখারিজ, অভিবাদন ও পরিচয় / Day 12: ভদ্রতা ও সাংস্কৃতিক অভিবাদন — confirm teaching language and approve KvBVH5h80fk
+- M02 (দিন ৮–১৫): সূর্য/চন্দ্র অক্ষর, মাখারিজ, অভিবাদন ও পরিচয় / Day 13: নিজের পরিচয় ও নাম জিজ্ঞাসা — review teaching language, topic coverage and playlist quality.
+- M02 (দিন ৮–১৫): সূর্য/চন্দ্র অক্ষর, মাখারিজ, অভিবাদন ও পরিচয় / Day 13: নিজের পরিচয় ও নাম জিজ্ঞাসা — confirm teaching language and approve r1NM39CS7Ps
+- M02 (দিন ৮–১৫): সূর্য/চন্দ্র অক্ষর, মাখারিজ, অভিবাদন ও পরিচয় / Day 13: নিজের পরিচয় ও নাম জিজ্ঞাসা — confirm teaching language and approve TVRfyrjSucs
+- M02 (দিন ৮–১৫): সূর্য/চন্দ্র অক্ষর, মাখারিজ, অভিবাদন ও পরিচয় / Day 14: স্থানীয় অভিবাদন শোনা — review teaching language, topic coverage and playlist quality.
+- M02 (দিন ৮–১৫): সূর্য/চন্দ্র অক্ষর, মাখারিজ, অভিবাদন ও পরিচয় / Day 14: স্থানীয় অভিবাদন শোনা — confirm teaching language and approve cyynb7oXgfU
+- M02 (দিন ৮–১৫): সূর্য/চন্দ্র অক্ষর, মাখারিজ, অভিবাদন ও পরিচয় / Day 14: স্থানীয় অভিবাদন শোনা — confirm teaching language and approve f5S4otnIZhk
+- M02 (দিন ৮–১৫): সূর্য/চন্দ্র অক্ষর, মাখারিজ, অভিবাদন ও পরিচয় / Day 15: অভিবাদন ও পরিচয় রোলপ্লে — review teaching language, topic coverage and playlist quality.
+- M02 (দিন ৮–১৫): সূর্য/চন্দ্র অক্ষর, মাখারিজ, অভিবাদন ও পরিচয় / Day 15: অভিবাদন ও পরিচয় রোলপ্লে — confirm teaching language and approve mIEW8Q1O8vo
 - M02 (দিন ৮–১৫): সূর্য/চন্দ্র অক্ষর, মাখারিজ, অভিবাদন ও পরিচয় / Quiz 02: সূর্য/চন্দ্র অক্ষর, মাখারিজ, অভিবাদন ও পরিচয় (৯০% গেট) — review the draft questions and confirm their educational accuracy.
-- M03 (দিন ১৬–২২): লিঙ্গ, একবচন/দ্বিবচন/বহুবচন, সর্বনাম ও ইদাফা / Day 16: ব্যাকরণিক লিঙ্গ: পুংলিঙ্গ ও স্ত্রীলিঙ্গ — missing video.
-- M03 (দিন ১৬–২২): লিঙ্গ, একবচন/দ্বিবচন/বহুবচন, সর্বনাম ও ইদাফা / Day 17: একবচন, দ্বিবচন ও বহুবচন — missing video.
-- M03 (দিন ১৬–২২): লিঙ্গ, একবচন/দ্বিবচন/বহুবচন, সর্বনাম ও ইদাফা / Day 18: সংযুক্ত অধিকারসূচক সর্বনাম — missing video.
-- M03 (দিন ১৬–২২): লিঙ্গ, একবচন/দ্বিবচন/বহুবচন, সর্বনাম ও ইদাফা / Day 19: ইদাফা গঠন (الإضافة) — missing video.
-- M03 (দিন ১৬–২২): লিঙ্গ, একবচন/দ্বিবচন/বহুবচন, সর্বনাম ও ইদাফা / Day 20: নির্দেশক ও সর্বনাম — missing video.
-- M03 (দিন ১৬–২২): লিঙ্গ, একবচন/দ্বিবচন/বহুবচন, সর্বনাম ও ইদাফা / Day 21: সর্বনাম দিয়ে পরিবার বর্ণনা — missing video.
-- M03 (দিন ১৬–২২): লিঙ্গ, একবচন/দ্বিবচন/বহুবচন, সর্বনাম ও ইদাফা / Day 22: পরিবার ও মালিকানা স্পিকিং ড্রিল — missing video.
+- M03 (দিন ১৬–২২): লিঙ্গ, একবচন/দ্বিবচন/বহুবচন, সর্বনাম ও ইদাফা / Day 16: ব্যাকরণিক লিঙ্গ: পুংলিঙ্গ ও স্ত্রীলিঙ্গ — review teaching language, topic coverage and playlist quality.
+- M03 (দিন ১৬–২২): লিঙ্গ, একবচন/দ্বিবচন/বহুবচন, সর্বনাম ও ইদাফা / Day 16: ব্যাকরণিক লিঙ্গ: পুংলিঙ্গ ও স্ত্রীলিঙ্গ — confirm teaching language and approve 6O5KdhAW24M
+- M03 (দিন ১৬–২২): লিঙ্গ, একবচন/দ্বিবচন/বহুবচন, সর্বনাম ও ইদাফা / Day 16: ব্যাকরণিক লিঙ্গ: পুংলিঙ্গ ও স্ত্রীলিঙ্গ — confirm teaching language and approve ccZLX8lW_y8
+- M03 (দিন ১৬–২২): লিঙ্গ, একবচন/দ্বিবচন/বহুবচন, সর্বনাম ও ইদাফা / Day 17: একবচন, দ্বিবচন ও বহুবচন — review teaching language, topic coverage and playlist quality.
+- M03 (দিন ১৬–২২): লিঙ্গ, একবচন/দ্বিবচন/বহুবচন, সর্বনাম ও ইদাফা / Day 17: একবচন, দ্বিবচন ও বহুবচন — confirm teaching language and approve tnZhquFrSR8
+- M03 (দিন ১৬–২২): লিঙ্গ, একবচন/দ্বিবচন/বহুবচন, সর্বনাম ও ইদাফা / Day 18: সংযুক্ত অধিকারসূচক সর্বনাম — review teaching language, topic coverage and playlist quality.
+- M03 (দিন ১৬–২২): লিঙ্গ, একবচন/দ্বিবচন/বহুবচন, সর্বনাম ও ইদাফা / Day 18: সংযুক্ত অধিকারসূচক সর্বনাম — confirm teaching language and approve sqdan6T6Ky4
+- M03 (দিন ১৬–২২): লিঙ্গ, একবচন/দ্বিবচন/বহুবচন, সর্বনাম ও ইদাফা / Day 19: ইদাফা গঠন (الإضافة) — review teaching language, topic coverage and playlist quality.
+- M03 (দিন ১৬–২২): লিঙ্গ, একবচন/দ্বিবচন/বহুবচন, সর্বনাম ও ইদাফা / Day 19: ইদাফা গঠন (الإضافة) — confirm teaching language and approve At69NaM4xoM
+- M03 (দিন ১৬–২২): লিঙ্গ, একবচন/দ্বিবচন/বহুবচন, সর্বনাম ও ইদাফা / Day 19: ইদাফা গঠন (الإضافة) — confirm teaching language and approve j6D9IkLF1nA
+- M03 (দিন ১৬–২২): লিঙ্গ, একবচন/দ্বিবচন/বহুবচন, সর্বনাম ও ইদাফা / Day 20: নির্দেশক ও সর্বনাম — review teaching language, topic coverage and playlist quality.
+- M03 (দিন ১৬–২২): লিঙ্গ, একবচন/দ্বিবচন/বহুবচন, সর্বনাম ও ইদাফা / Day 20: নির্দেশক ও সর্বনাম — confirm teaching language and approve yH1TGi2dCSQ
+- M03 (দিন ১৬–২২): লিঙ্গ, একবচন/দ্বিবচন/বহুবচন, সর্বনাম ও ইদাফা / Day 20: নির্দেশক ও সর্বনাম — confirm teaching language and approve S9wLyf0rnxQ
+- M03 (দিন ১৬–২২): লিঙ্গ, একবচন/দ্বিবচন/বহুবচন, সর্বনাম ও ইদাফা / Day 20: নির্দেশক ও সর্বনাম — confirm teaching language and approve K6sV4Azdceo
+- M03 (দিন ১৬–২২): লিঙ্গ, একবচন/দ্বিবচন/বহুবচন, সর্বনাম ও ইদাফা / Day 21: সর্বনাম দিয়ে পরিবার বর্ণনা — review teaching language, topic coverage and playlist quality.
+- M03 (দিন ১৬–২২): লিঙ্গ, একবচন/দ্বিবচন/বহুবচন, সর্বনাম ও ইদাফা / Day 21: সর্বনাম দিয়ে পরিবার বর্ণনা — confirm teaching language and approve -923IhsRT08
+- M03 (দিন ১৬–২২): লিঙ্গ, একবচন/দ্বিবচন/বহুবচন, সর্বনাম ও ইদাফা / Day 21: সর্বনাম দিয়ে পরিবার বর্ণনা — confirm teaching language and approve gCq09YwSIiA
+- M03 (দিন ১৬–২২): লিঙ্গ, একবচন/দ্বিবচন/বহুবচন, সর্বনাম ও ইদাফা / Day 22: পরিবার ও মালিকানা স্পিকিং ড্রিল — review teaching language, topic coverage and playlist quality.
+- M03 (দিন ১৬–২২): লিঙ্গ, একবচন/দ্বিবচন/বহুবচন, সর্বনাম ও ইদাফা / Day 22: পরিবার ও মালিকানা স্পিকিং ড্রিল — confirm teaching language and approve P4Xsn8Q3bHk
+- M03 (দিন ১৬–২২): লিঙ্গ, একবচন/দ্বিবচন/বহুবচন, সর্বনাম ও ইদাফা / Day 22: পরিবার ও মালিকানা স্পিকিং ড্রিল — confirm teaching language and approve 4uAKBxWsP0w
+- M03 (দিন ১৬–২২): লিঙ্গ, একবচন/দ্বিবচন/বহুবচন, সর্বনাম ও ইদাফা / Day 22: পরিবার ও মালিকানা স্পিকিং ড্রিল — confirm teaching language and approve Ob6FfidZY18
+- M03 (দিন ১৬–২২): লিঙ্গ, একবচন/দ্বিবচন/বহুবচন, সর্বনাম ও ইদাফা / Day 22: পরিবার ও মালিকানা স্পিকিং ড্রিল — confirm teaching language and approve GnseYx8ELD8
+- M03 (দিন ১৬–২২): লিঙ্গ, একবচন/দ্বিবচন/বহুবচন, সর্বনাম ও ইদাফা / Day 22: পরিবার ও মালিকানা স্পিকিং ড্রিল — confirm teaching language and approve x-BgkBgPcgs
 - M03 (দিন ১৬–২২): লিঙ্গ, একবচন/দ্বিবচন/বহুবচন, সর্বনাম ও ইদাফা / Quiz 03: লিঙ্গ, একবচন/দ্বিবচন/বহুবচন, সর্বনাম ও ইদাফা (৯০% গেট) — review the draft questions and confirm their educational accuracy.
-- M04 (দিন ২৩–৩০): সংখ্যা, সময়, অব্যয় ও দৈনন্দিন টিকে থাকা / Day 23: সংখ্যা ১–২০ ও গণনা — missing video.
-- M04 (দিন ২৩–৩০): সংখ্যা, সময়, অব্যয় ও দৈনন্দিন টিকে থাকা / Day 24: দশক, শতক ও দাম — missing video.
-- M04 (দিন ২৩–৩০): সংখ্যা, সময়, অব্যয় ও দৈনন্দিন টিকে থাকা / Day 25: সময় বলা ও সপ্তাহের দিন — missing video.
-- M04 (দিন ২৩–৩০): সংখ্যা, সময়, অব্যয় ও দৈনন্দিন টিকে থাকা / Day 26: অব্যয় في, من, إلى, على — missing video.
+- M04 (দিন ২৩–৩০): সংখ্যা, সময়, অব্যয় ও দৈনন্দিন টিকে থাকা / Day 23: সংখ্যা ১–২০ ও গণনা — review teaching language, topic coverage and playlist quality.
+- M04 (দিন ২৩–৩০): সংখ্যা, সময়, অব্যয় ও দৈনন্দিন টিকে থাকা / Day 23: সংখ্যা ১–২০ ও গণনা — confirm teaching language and approve HWIyYJKiAqQ
+- M04 (দিন ২৩–৩০): সংখ্যা, সময়, অব্যয় ও দৈনন্দিন টিকে থাকা / Day 23: সংখ্যা ১–২০ ও গণনা — confirm teaching language and approve 4_kxs_CqoQU
+- M04 (দিন ২৩–৩০): সংখ্যা, সময়, অব্যয় ও দৈনন্দিন টিকে থাকা / Day 23: সংখ্যা ১–২০ ও গণনা — confirm teaching language and approve 7XC5GI845F4
+- M04 (দিন ২৩–৩০): সংখ্যা, সময়, অব্যয় ও দৈনন্দিন টিকে থাকা / Day 24: দশক, শতক ও দাম — review teaching language, topic coverage and playlist quality.
+- M04 (দিন ২৩–৩০): সংখ্যা, সময়, অব্যয় ও দৈনন্দিন টিকে থাকা / Day 24: দশক, শতক ও দাম — confirm teaching language and approve hSluSRWkj-4
+- M04 (দিন ২৩–৩০): সংখ্যা, সময়, অব্যয় ও দৈনন্দিন টিকে থাকা / Day 24: দশক, শতক ও দাম — confirm teaching language and approve WqcS2fnEdQQ
+- M04 (দিন ২৩–৩০): সংখ্যা, সময়, অব্যয় ও দৈনন্দিন টিকে থাকা / Day 25: সময় বলা ও সপ্তাহের দিন — review teaching language, topic coverage and playlist quality.
+- M04 (দিন ২৩–৩০): সংখ্যা, সময়, অব্যয় ও দৈনন্দিন টিকে থাকা / Day 25: সময় বলা ও সপ্তাহের দিন — confirm teaching language and approve wloej5W-gMY
+- M04 (দিন ২৩–৩০): সংখ্যা, সময়, অব্যয় ও দৈনন্দিন টিকে থাকা / Day 25: সময় বলা ও সপ্তাহের দিন — confirm teaching language and approve IireHPQW3rY
+- M04 (দিন ২৩–৩০): সংখ্যা, সময়, অব্যয় ও দৈনন্দিন টিকে থাকা / Day 26: অব্যয় في, من, إلى, على — review teaching language, topic coverage and playlist quality.
+- M04 (দিন ২৩–৩০): সংখ্যা, সময়, অব্যয় ও দৈনন্দিন টিকে থাকা / Day 26: অব্যয় في, من, إلى, على — confirm teaching language and approve xGSY7vg449g
+- M04 (দিন ২৩–৩০): সংখ্যা, সময়, অব্যয় ও দৈনন্দিন টিকে থাকা / Day 26: অব্যয় في, من, إلى, على — confirm teaching language and approve TGWgx3qJwsk
 - M04 (দিন ২৩–৩০): সংখ্যা, সময়, অব্যয় ও দৈনন্দিন টিকে থাকা / Day 27: সুক ও ক্যাফের কথোপকথন — missing video.
 - M04 (দিন ২৩–৩০): সংখ্যা, সময়, অব্যয় ও দৈনন্দিন টিকে থাকা / Day 28: ট্যাক্সি ও দিক জিজ্ঞাসা — missing video.
 - M04 (দিন ২৩–৩০): সংখ্যা, সময়, অব্যয় ও দৈনন্দিন টিকে থাকা / Day 29: দৈনন্দিন টিকে থাকার অনুরোধ — missing video.
@@ -435,17 +558,33 @@ All courses require editorial review. The publication check recomputes the revis
 - M05 (দিন ৩১–৩৭): মূল-ছাঁদ পদ্ধতি ও অতীত কাল / Day 33: অতীত কাল الماضي প্রয়োগ — confirm teaching language and approve 8qjUg9GsT6Y
 - M05 (দিন ৩১–৩৭): মূল-ছাঁদ পদ্ধতি ও অতীত কাল / Day 33: অতীত কাল الماضي প্রয়োগ — confirm teaching language and approve gQTojpgsZic
 - M05 (দিন ৩১–৩৭): মূল-ছাঁদ পদ্ধতি ও অতীত কাল / Day 33: অতীত কাল الماضي প্রয়োগ — confirm teaching language and approve cLNuDL911HI
-- M05 (দিন ৩১–৩৭): মূল-ছাঁদ পদ্ধতি ও অতীত কাল / Day 34: সর্বনামসহ অতীত কাল — missing video.
-- M05 (দিন ৩১–৩৭): মূল-ছাঁদ পদ্ধতি ও অতীত কাল / Day 35: অতীত নেতিবাচকতা ও প্রশ্ন — missing video.
+- M05 (দিন ৩১–৩৭): মূল-ছাঁদ পদ্ধতি ও অতীত কাল / Day 34: সর্বনামসহ অতীত কাল — review teaching language, topic coverage and playlist quality.
+- M05 (দিন ৩১–৩৭): মূল-ছাঁদ পদ্ধতি ও অতীত কাল / Day 34: সর্বনামসহ অতীত কাল — confirm teaching language and approve KLL0MLOOkZ8
+- M05 (দিন ৩১–৩৭): মূল-ছাঁদ পদ্ধতি ও অতীত কাল / Day 34: সর্বনামসহ অতীত কাল — confirm teaching language and approve zr0M0jPFazo
+- M05 (দিন ৩১–৩৭): মূল-ছাঁদ পদ্ধতি ও অতীত কাল / Day 34: সর্বনামসহ অতীত কাল — confirm teaching language and approve rniDMeqD9fI
+- M05 (দিন ৩১–৩৭): মূল-ছাঁদ পদ্ধতি ও অতীত কাল / Day 34: সর্বনামসহ অতীত কাল — confirm teaching language and approve 7JAxkOyrVCg
+- M05 (দিন ৩১–৩৭): মূল-ছাঁদ পদ্ধতি ও অতীত কাল / Day 35: অতীত নেতিবাচকতা ও প্রশ্ন — review teaching language, topic coverage and playlist quality.
+- M05 (দিন ৩১–৩৭): মূল-ছাঁদ পদ্ধতি ও অতীত কাল / Day 35: অতীত নেতিবাচকতা ও প্রশ্ন — confirm teaching language and approve gGXZcNuxL1Y
+- M05 (দিন ৩১–৩৭): মূল-ছাঁদ পদ্ধতি ও অতীত কাল / Day 35: অতীত নেতিবাচকতা ও প্রশ্ন — confirm teaching language and approve PKDV_ZhqXMg
 - M05 (দিন ৩১–৩৭): মূল-ছাঁদ পদ্ধতি ও অতীত কাল / Day 36: গতকালের ঘটনা বর্ণনা — missing video.
-- M05 (দিন ৩১–৩৭): মূল-ছাঁদ পদ্ধতি ও অতীত কাল / Day 37: অতীত কাল গল্প বলার ড্রিল — missing video.
+- M05 (দিন ৩১–৩৭): মূল-ছাঁদ পদ্ধতি ও অতীত কাল / Day 37: অতীত কাল গল্প বলার ড্রিল — review teaching language, topic coverage and playlist quality.
+- M05 (দিন ৩১–৩৭): মূল-ছাঁদ পদ্ধতি ও অতীত কাল / Day 37: অতীত কাল গল্প বলার ড্রিল — confirm teaching language and approve MwabQwEJms0
+- M05 (দিন ৩১–৩৭): মূল-ছাঁদ পদ্ধতি ও অতীত কাল / Day 37: অতীত কাল গল্প বলার ড্রিল — confirm teaching language and approve 78hwa27FI3A
+- M05 (দিন ৩১–৩৭): মূল-ছাঁদ পদ্ধতি ও অতীত কাল / Day 37: অতীত কাল গল্প বলার ড্রিল — confirm teaching language and approve bYKNHwRhAVI
 - M05 (দিন ৩১–৩৭): মূল-ছাঁদ পদ্ধতি ও অতীত কাল / Quiz 05: মূল-ছাঁদ পদ্ধতি ও অতীত কাল (৯০% গেট) — review the draft questions and confirm their educational accuracy.
-- M06 (দিন ৩৮–৪৫): বর্তমান কাল, নেতিবাচকতা ও দৈনন্দিন রুটিন / Day 38: বর্তমান কাল المضارع প্রয়োগ — missing video.
-- M06 (দিন ৩৮–৪৫): বর্তমান কাল, নেতিবাচকতা ও দৈনন্দিন রুটিন / Day 39: বর্তমান কালের ব্যক্তিগত উপসর্গ — missing video.
+- M06 (দিন ৩৮–৪৫): বর্তমান কাল, নেতিবাচকতা ও দৈনন্দিন রুটিন / Day 38: বর্তমান কাল المضارع প্রয়োগ — review teaching language, topic coverage and playlist quality.
+- M06 (দিন ৩৮–৪৫): বর্তমান কাল, নেতিবাচকতা ও দৈনন্দিন রুটিন / Day 38: বর্তমান কাল المضارع প্রয়োগ — confirm teaching language and approve NdLJipE_lRk
+- M06 (দিন ৩৮–৪৫): বর্তমান কাল, নেতিবাচকতা ও দৈনন্দিন রুটিন / Day 39: বর্তমান কালের ব্যক্তিগত উপসর্গ — review teaching language, topic coverage and playlist quality.
+- M06 (দিন ৩৮–৪৫): বর্তমান কাল, নেতিবাচকতা ও দৈনন্দিন রুটিন / Day 39: বর্তমান কালের ব্যক্তিগত উপসর্গ — confirm teaching language and approve kuf1MRcc4QE
+- M06 (দিন ৩৮–৪৫): বর্তমান কাল, নেতিবাচকতা ও দৈনন্দিন রুটিন / Day 39: বর্তমান কালের ব্যক্তিগত উপসর্গ — confirm teaching language and approve x9OsqK6jOIk
+- M06 (দিন ৩৮–৪৫): বর্তমান কাল, নেতিবাচকতা ও দৈনন্দিন রুটিন / Day 39: বর্তমান কালের ব্যক্তিগত উপসর্গ — confirm teaching language and approve nmnqlDl8j94
 - M06 (দিন ৩৮–৪৫): বর্তমান কাল, নেতিবাচকতা ও দৈনন্দিন রুটিন / Day 40: নেতিবাচকতা لا, ما, لم, لن — missing video.
-- M06 (দিন ৩৮–৪৫): বর্তমান কাল, নেতিবাচকতা ও দৈনন্দিন রুটিন / Day 41: বর্তমান কালে দৈনন্দিন রুটিন — missing video.
+- M06 (দিন ৩৮–৪৫): বর্তমান কাল, নেতিবাচকতা ও দৈনন্দিন রুটিন / Day 41: বর্তমান কালে দৈনন্দিন রুটিন — review teaching language, topic coverage and playlist quality.
+- M06 (দিন ৩৮–৪৫): বর্তমান কাল, নেতিবাচকতা ও দৈনন্দিন রুটিন / Day 41: বর্তমান কালে দৈনন্দিন রুটিন — confirm teaching language and approve RZo3ay1QRc8
+- M06 (দিন ৩৮–৪৫): বর্তমান কাল, নেতিবাচকতা ও দৈনন্দিন রুটিন / Day 41: বর্তমান কালে দৈনন্দিন রুটিন — confirm teaching language and approve -x83W9H5rBM
 - M06 (দিন ৩৮–৪৫): বর্তমান কাল, নেতিবাচকতা ও দৈনন্দিন রুটিন / Day 42: সময় ও কম্পাঙ্কের প্রকাশ — missing video.
-- M06 (দিন ৩৮–৪৫): বর্তমান কাল, নেতিবাচকতা ও দৈনন্দিন রুটিন / Day 43: Professor Tou-এর সাথে রুটিনের স্পারিং — missing video.
+- M06 (দিন ৩৮–৪৫): বর্তমান কাল, নেতিবাচকতা ও দৈনন্দিন রুটিন / Day 43: Professor Tou-এর সাথে রুটিনের স্পারিং — review teaching language, topic coverage and playlist quality.
+- M06 (দিন ৩৮–৪৫): বর্তমান কাল, নেতিবাচকতা ও দৈনন্দিন রুটিন / Day 43: Professor Tou-এর সাথে রুটিনের স্পারিং — confirm teaching language and approve f9N1AMX12T0
 - M06 (দিন ৩৮–৪৫): বর্তমান কাল, নেতিবাচকতা ও দৈনন্দিন রুটিন / Day 44: দৈনন্দিন রুটিন আবার বলা — missing video.
 - M06 (দিন ৩৮–৪৫): বর্তমান কাল, নেতিবাচকতা ও দৈনন্দিন রুটিন / Day 45: বর্তমান কাল সাবলীলতা ড্রিল — missing video.
 - M06 (দিন ৩৮–৪৫): বর্তমান কাল, নেতিবাচকতা ও দৈনন্দিন রুটিন / Quiz 06: বর্তমান কাল, নেতিবাচকতা ও দৈনন্দিন রুটিন (৯০% গেট) — review the draft questions and confirm their educational accuracy.
@@ -457,30 +596,66 @@ All courses require editorial review. The publication check recomputes the revis
 - M07 (দিন ৪৬–৫২): ভবিষ্যৎ, অনুজ্ঞা ও ভ্রমণ বুকিং / Day 51: ভ্রমণ ও হোটেল বুকিং — missing video.
 - M07 (দিন ৪৬–৫২): ভবিষ্যৎ, অনুজ্ঞা ও ভ্রমণ বুকিং / Day 52: ভবিষ্যৎ, অনুজ্ঞা ও ভ্রমণ রোলপ্লে — missing video.
 - M07 (দিন ৪৬–৫২): ভবিষ্যৎ, অনুজ্ঞা ও ভ্রমণ বুকিং / Quiz 07: ভবিষ্যৎ, অনুজ্ঞা ও ভ্রমণ বুকিং (৯০% গেট) — review the draft questions and confirm their educational accuracy.
-- M08 (দিন ৫৩–৬০): MSA বনাম কথ্য উপভাষা সেতু / Day 53: MSA বনাম কথ্য আরবি পরিচিতি — missing video.
+- M08 (দিন ৫৩–৬০): MSA বনাম কথ্য উপভাষা সেতু / Day 53: MSA বনাম কথ্য আরবি পরিচিতি — review teaching language, topic coverage and playlist quality.
+- M08 (দিন ৫৩–৬০): MSA বনাম কথ্য উপভাষা সেতু / Day 53: MSA বনাম কথ্য আরবি পরিচিতি — confirm teaching language and approve WBzy6U42yYg
+- M08 (দিন ৫৩–৬০): MSA বনাম কথ্য উপভাষা সেতু / Day 53: MSA বনাম কথ্য আরবি পরিচিতি — confirm teaching language and approve 4fqpDvTytDo
+- M08 (দিন ৫৩–৬০): MSA বনাম কথ্য উপভাষা সেতু / Day 53: MSA বনাম কথ্য আরবি পরিচিতি — confirm teaching language and approve SJcaJ9lfpjw
 - M08 (দিন ৫৩–৬০): MSA বনাম কথ্য উপভাষা সেতু / Day 54: লেভান্তিন উচ্চ-ব্যবহৃত phrase — missing video.
 - M08 (দিন ৫৩–৬০): MSA বনাম কথ্য উপভাষা সেতু / Day 55: মিশরীয় উচ্চ-ব্যবহৃত phrase — missing video.
-- M08 (দিন ৫৩–৬০): MSA বনাম কথ্য উপভাষা সেতু / Day 56: উপসাগরীয় উচ্চ-ব্যবহৃত phrase — missing video.
-- M08 (দিন ৫৩–৬০): MSA বনাম কথ্য উপভাষা সেতু / Day 57: বিভিন্ন উপভাষার শ্রবণ — missing video.
+- M08 (দিন ৫৩–৬০): MSA বনাম কথ্য উপভাষা সেতু / Day 56: উপসাগরীয় উচ্চ-ব্যবহৃত phrase — review teaching language, topic coverage and playlist quality.
+- M08 (দিন ৫৩–৬০): MSA বনাম কথ্য উপভাষা সেতু / Day 56: উপসাগরীয় উচ্চ-ব্যবহৃত phrase — confirm teaching language and approve aFXUjCBWxk4
+- M08 (দিন ৫৩–৬০): MSA বনাম কথ্য উপভাষা সেতু / Day 56: উপসাগরীয় উচ্চ-ব্যবহৃত phrase — confirm teaching language and approve 9iFgP2UKg50
+- M08 (দিন ৫৩–৬০): MSA বনাম কথ্য উপভাষা সেতু / Day 56: উপসাগরীয় উচ্চ-ব্যবহৃত phrase — confirm teaching language and approve WnKpL1uphlI
+- M08 (দিন ৫৩–৬০): MSA বনাম কথ্য উপভাষা সেতু / Day 56: উপসাগরীয় উচ্চ-ব্যবহৃত phrase — confirm teaching language and approve 0Xop5QQbTLg
+- M08 (দিন ৫৩–৬০): MSA বনাম কথ্য উপভাষা সেতু / Day 57: বিভিন্ন উপভাষার শ্রবণ — review teaching language, topic coverage and playlist quality.
+- M08 (দিন ৫৩–৬০): MSA বনাম কথ্য উপভাষা সেতু / Day 57: বিভিন্ন উপভাষার শ্রবণ — confirm teaching language and approve zQns4GdGR7E
+- M08 (দিন ৫৩–৬০): MSA বনাম কথ্য উপভাষা সেতু / Day 57: বিভিন্ন উপভাষার শ্রবণ — confirm teaching language and approve 2Xx88zXl5Ys
 - M08 (দিন ৫৩–৬০): MSA বনাম কথ্য উপভাষা সেতু / Day 58: কোড-সুইচিং ও ভাষার ধারা — missing video.
 - M08 (দিন ৫৩–৬০): MSA বনাম কথ্য উপভাষা সেতু / Day 59: উপভাষা বোঝাপড়ার অনুশীলন — missing video.
 - M08 (দিন ৫৩–৬০): MSA বনাম কথ্য উপভাষা সেতু / Day 60: উপভাষা সেতু রোলপ্লে — missing video.
 - M08 (দিন ৫৩–৬০): MSA বনাম কথ্য উপভাষা সেতু / Quiz 08: MSA বনাম কথ্য উপভাষা সেতু (৯০% গেট) — review the draft questions and confirm their educational accuracy.
-- M09 (দিন ৬১–৬৭): উদ্ভূত ক্রিয়ার রূপ II–X ও পড়া / Day 61: উদ্ভূত ক্রিয়ার রূপ II–IV — missing video.
-- M09 (দিন ৬১–৬৭): উদ্ভূত ক্রিয়ার রূপ II–X ও পড়া / Day 62: উদ্ভূত ক্রিয়ার রূপ V–VII — missing video.
-- M09 (দিন ৬১–৬৭): উদ্ভূত ক্রিয়ার রূপ II–X ও পড়া / Day 63: উদ্ভূত ক্রিয়ার রূপ VIII–X — missing video.
+- M09 (দিন ৬১–৬৭): উদ্ভূত ক্রিয়ার রূপ II–X ও পড়া / Day 61: উদ্ভূত ক্রিয়ার রূপ II–IV — review teaching language, topic coverage and playlist quality.
+- M09 (দিন ৬১–৬৭): উদ্ভূত ক্রিয়ার রূপ II–X ও পড়া / Day 61: উদ্ভূত ক্রিয়ার রূপ II–IV — confirm teaching language and approve Pwyxx22PQUI
+- M09 (দিন ৬১–৬৭): উদ্ভূত ক্রিয়ার রূপ II–X ও পড়া / Day 61: উদ্ভূত ক্রিয়ার রূপ II–IV — confirm teaching language and approve dP-G9wMwhEw
+- M09 (দিন ৬১–৬৭): উদ্ভূত ক্রিয়ার রূপ II–X ও পড়া / Day 61: উদ্ভূত ক্রিয়ার রূপ II–IV — confirm teaching language and approve 0WonPRM9Ypk
+- M09 (দিন ৬১–৬৭): উদ্ভূত ক্রিয়ার রূপ II–X ও পড়া / Day 61: উদ্ভূত ক্রিয়ার রূপ II–IV — confirm teaching language and approve wkUeY67uVtY
+- M09 (দিন ৬১–৬৭): উদ্ভূত ক্রিয়ার রূপ II–X ও পড়া / Day 62: উদ্ভূত ক্রিয়ার রূপ V–VII — review teaching language, topic coverage and playlist quality.
+- M09 (দিন ৬১–৬৭): উদ্ভূত ক্রিয়ার রূপ II–X ও পড়া / Day 62: উদ্ভূত ক্রিয়ার রূপ V–VII — confirm teaching language and approve 5eCuJR3OnI4
+- M09 (দিন ৬১–৬৭): উদ্ভূত ক্রিয়ার রূপ II–X ও পড়া / Day 62: উদ্ভূত ক্রিয়ার রূপ V–VII — confirm teaching language and approve zycjzweI8WQ
+- M09 (দিন ৬১–৬৭): উদ্ভূত ক্রিয়ার রূপ II–X ও পড়া / Day 62: উদ্ভূত ক্রিয়ার রূপ V–VII — confirm teaching language and approve IAmoswnvWZU
+- M09 (দিন ৬১–৬৭): উদ্ভূত ক্রিয়ার রূপ II–X ও পড়া / Day 62: উদ্ভূত ক্রিয়ার রূপ V–VII — confirm teaching language and approve HE-vEiY5prw
+- M09 (দিন ৬১–৬৭): উদ্ভূত ক্রিয়ার রূপ II–X ও পড়া / Day 62: উদ্ভূত ক্রিয়ার রূপ V–VII — confirm teaching language and approve cvGe-cm6Z_o
+- M09 (দিন ৬১–৬৭): উদ্ভূত ক্রিয়ার রূপ II–X ও পড়া / Day 63: উদ্ভূত ক্রিয়ার রূপ VIII–X — review teaching language, topic coverage and playlist quality.
+- M09 (দিন ৬১–৬৭): উদ্ভূত ক্রিয়ার রূপ II–X ও পড়া / Day 63: উদ্ভূত ক্রিয়ার রূপ VIII–X — confirm teaching language and approve 0Tn5v6LcPqg
+- M09 (দিন ৬১–৬৭): উদ্ভূত ক্রিয়ার রূপ II–X ও পড়া / Day 63: উদ্ভূত ক্রিয়ার রূপ VIII–X — confirm teaching language and approve rrFWwyvuyG4
 - M09 (দিন ৬১–৬৭): উদ্ভূত ক্রিয়ার রূপ II–X ও পড়া / Day 64: সাধারণ উদ্ভূত ক্রিয়ার ছাঁদ — missing video.
-- M09 (দিন ৬১–৬৭): উদ্ভূত ক্রিয়ার রূপ II–X ও পড়া / Day 65: হরকতবিহীন লেখা পড়া — missing video.
-- M09 (দিন ৬১–৬৭): উদ্ভূত ক্রিয়ার রূপ II–X ও পড়া / Day 66: জোরে পড়া ও শব্দ অর্থ অনুমান — missing video.
-- M09 (দিন ৬১–৬৭): উদ্ভূত ক্রিয়ার রূপ II–X ও পড়া / Day 67: উদ্ভূত রূপ ড্রিল — missing video.
+- M09 (দিন ৬১–৬৭): উদ্ভূত ক্রিয়ার রূপ II–X ও পড়া / Day 65: হরকতবিহীন লেখা পড়া — review teaching language, topic coverage and playlist quality.
+- M09 (দিন ৬১–৬৭): উদ্ভূত ক্রিয়ার রূপ II–X ও পড়া / Day 65: হরকতবিহীন লেখা পড়া — confirm teaching language and approve slX6cBqlp9I
+- M09 (দিন ৬১–৬৭): উদ্ভূত ক্রিয়ার রূপ II–X ও পড়া / Day 65: হরকতবিহীন লেখা পড়া — confirm teaching language and approve YX6sWFYfT04
+- M09 (দিন ৬১–৬৭): উদ্ভূত ক্রিয়ার রূপ II–X ও পড়া / Day 66: জোরে পড়া ও শব্দ অর্থ অনুমান — review teaching language, topic coverage and playlist quality.
+- M09 (দিন ৬১–৬৭): উদ্ভূত ক্রিয়ার রূপ II–X ও পড়া / Day 66: জোরে পড়া ও শব্দ অর্থ অনুমান — confirm teaching language and approve u2Gye1CTGM8
+- M09 (দিন ৬১–৬৭): উদ্ভূত ক্রিয়ার রূপ II–X ও পড়া / Day 66: জোরে পড়া ও শব্দ অর্থ অনুমান — confirm teaching language and approve 2alPwhxegcQ
+- M09 (দিন ৬১–৬৭): উদ্ভূত ক্রিয়ার রূপ II–X ও পড়া / Day 66: জোরে পড়া ও শব্দ অর্থ অনুমান — confirm teaching language and approve rCtMXlnNuTo
+- M09 (দিন ৬১–৬৭): উদ্ভূত ক্রিয়ার রূপ II–X ও পড়া / Day 66: জোরে পড়া ও শব্দ অর্থ অনুমান — confirm teaching language and approve DakJGL97gG0
+- M09 (দিন ৬১–৬৭): উদ্ভূত ক্রিয়ার রূপ II–X ও পড়া / Day 66: জোরে পড়া ও শব্দ অর্থ অনুমান — confirm teaching language and approve _VYXOlRli5I
+- M09 (দিন ৬১–৬৭): উদ্ভূত ক্রিয়ার রূপ II–X ও পড়া / Day 67: উদ্ভূত রূপ ড্রিল — review teaching language, topic coverage and playlist quality.
+- M09 (দিন ৬১–৬৭): উদ্ভূত ক্রিয়ার রূপ II–X ও পড়া / Day 67: উদ্ভূত রূপ ড্রিল — confirm teaching language and approve edEqf7PtyxE
+- M09 (দিন ৬১–৬৭): উদ্ভূত ক্রিয়ার রূপ II–X ও পড়া / Day 67: উদ্ভূত রূপ ড্রিল — confirm teaching language and approve zqBoroPD5tI
+- M09 (দিন ৬১–৬৭): উদ্ভূত ক্রিয়ার রূপ II–X ও পড়া / Day 67: উদ্ভূত রূপ ড্রিল — confirm teaching language and approve ijdQYjFfQnM
 - M09 (দিন ৬১–৬৭): উদ্ভূত ক্রিয়ার রূপ II–X ও পড়া / Quiz 09: উদ্ভূত ক্রিয়ার রূপ II–X ও পড়া (৯০% গেট) — review the draft questions and confirm their educational accuracy.
 - M10 (দিন ৬৮–৭৫): মতামত, বিতর্ক ও পেশাদার আরবি / Day 68: আরবিতে মতামত প্রকাশ — missing video.
 - M10 (দিন ৬৮–৭৫): মতামত, বিতর্ক ও পেশাদার আরবি / Day 69: ভদ্র একমত ও ভিন্নমত — missing video.
 - M10 (দিন ৬৮–৭৫): মতামত, বিতর্ক ও পেশাদার আরবি / Day 70: বিতর্কের সংযোগ ও যুক্তি — missing video.
 - M10 (দিন ৬৮–৭৫): মতামত, বিতর্ক ও পেশাদার আরবি / Day 71: আনুষ্ঠানিক ইমেইলের গঠন — missing video.
-- M10 (দিন ৬৮–৭৫): মতামত, বিতর্ক ও পেশাদার আরবি / Day 72: পেশাদার আরবি শব্দভাণ্ডার — missing video.
+- M10 (দিন ৬৮–৭৫): মতামত, বিতর্ক ও পেশাদার আরবি / Day 72: পেশাদার আরবি শব্দভাণ্ডার — review teaching language, topic coverage and playlist quality.
+- M10 (দিন ৬৮–৭৫): মতামত, বিতর্ক ও পেশাদার আরবি / Day 72: পেশাদার আরবি শব্দভাণ্ডার — confirm teaching language and approve FVCFDtYk-4o
+- M10 (দিন ৬৮–৭৫): মতামত, বিতর্ক ও পেশাদার আরবি / Day 72: পেশাদার আরবি শব্দভাণ্ডার — confirm teaching language and approve pgOkF9eTCoM
 - M10 (দিন ৬৮–৭৫): মতামত, বিতর্ক ও পেশাদার আরবি / Day 73: মিটিং ও কর্মক্ষেত্রের অনুরোধ — missing video.
-- M10 (দিন ৬৮–৭৫): মতামত, বিতর্ক ও পেশাদার আরবি / Day 74: সমস্যা সমাধান ও দরকষাকষি — missing video.
+- M10 (দিন ৬৮–৭৫): মতামত, বিতর্ক ও পেশাদার আরবি / Day 74: সমস্যা সমাধান ও দরকষাকষি — review teaching language, topic coverage and playlist quality.
+- M10 (দিন ৬৮–৭৫): মতামত, বিতর্ক ও পেশাদার আরবি / Day 74: সমস্যা সমাধান ও দরকষাকষি — confirm teaching language and approve kz17uFfR-vs
+- M10 (দিন ৬৮–৭৫): মতামত, বিতর্ক ও পেশাদার আরবি / Day 74: সমস্যা সমাধান ও দরকষাকষি — confirm teaching language and approve fI-GXMGFN5k
+- M10 (দিন ৬৮–৭৫): মতামত, বিতর্ক ও পেশাদার আরবি / Day 74: সমস্যা সমাধান ও দরকষাকষি — confirm teaching language and approve CbpWPtol_dU
+- M10 (দিন ৬৮–৭৫): মতামত, বিতর্ক ও পেশাদার আরবি / Day 74: সমস্যা সমাধান ও দরকষাকষি — confirm teaching language and approve fgzR0Q26zcw
 - M10 (দিন ৬৮–৭৫): মতামত, বিতর্ক ও পেশাদার আরবি / Day 75: মতামত ও পেশাদার রোলপ্লে — missing video.
 - M10 (দিন ৬৮–৭৫): মতামত, বিতর্ক ও পেশাদার আরবি / Quiz 10: মতামত, বিতর্ক ও পেশাদার আরবি (৯০% গেট) — review the draft questions and confirm their educational accuracy.
 - M11 (দিন ৭৬–৮২): সংবাদ, পডকাস্ট, বাগধারা ও সাংস্কৃতিক সূক্ষ্মতা / Day 76: আরবি সংবাদের শিরোনাম — missing video.
@@ -491,14 +666,24 @@ All courses require editorial review. The publication check recomputes the revis
 - M11 (দিন ৭৬–৮২): সংবাদ, পডকাস্ট, বাগধারা ও সাংস্কৃতিক সূক্ষ্মতা / Day 81: সংবাদ আলোচনা ও ভিন্নভাবে বলা — missing video.
 - M11 (দিন ৭৬–৮২): সংবাদ, পডকাস্ট, বাগধারা ও সাংস্কৃতিক সূক্ষ্মতা / Day 82: সংবাদ ও বাগধারার সারাংশ শোকেস — missing video.
 - M11 (দিন ৭৬–৮২): সংবাদ, পডকাস্ট, বাগধারা ও সাংস্কৃতিক সূক্ষ্মতা / Quiz 11: সংবাদ, পডকাস্ট, বাগধারা ও সাংস্কৃতিক সূক্ষ্মতা (৯০% গেট) — review the draft questions and confirm their educational accuracy.
-- M12 (দিন ৮৩–৯০): স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল দূরীকরণ ও ক্যাপস্টোন / Day 83: স্বতঃস্ফূর্ত প্রশ্নোত্তর ড্রিল — missing video.
+- M12 (দিন ৮৩–৯০): স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল দূরীকরণ ও ক্যাপস্টোন / Day 83: স্বতঃস্ফূর্ত প্রশ্নোত্তর ড্রিল — review teaching language, topic coverage and playlist quality.
+- M12 (দিন ৮৩–৯০): স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল দূরীকরণ ও ক্যাপস্টোন / Day 83: স্বতঃস্ফূর্ত প্রশ্নোত্তর ড্রিল — confirm teaching language and approve e1yVYR4lX24
+- M12 (দিন ৮৩–৯০): স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল দূরীকরণ ও ক্যাপস্টোন / Day 83: স্বতঃস্ফূর্ত প্রশ্নোত্তর ড্রিল — confirm teaching language and approve ypHdE-ctqzc
+- M12 (দিন ৮৩–৯০): স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল দূরীকরণ ও ক্যাপস্টোন / Day 83: স্বতঃস্ফূর্ত প্রশ্নোত্তর ড্রিল — confirm teaching language and approve U5_Ovai1pQo
 - M12 (দিন ৮৩–৯০): স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল দূরীকরণ ও ক্যাপস্টোন / Day 84: সময় নেওয়া ও ভিন্নভাবে বলা — missing video.
 - M12 (দিন ৮৩–৯০): স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল দূরীকরণ ও ক্যাপস্টোন / Day 85: ব্যক্তিগত ভুল দূরীকরণ বিশ্লেষণ — missing video.
-- M12 (দিন ৮৩–৯০): স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল দূরীকরণ ও ক্যাপস্টোন / Day 86: মাখারিজ ও উচ্চারণ পরিমার্জন — missing video.
+- M12 (দিন ৮৩–৯০): স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল দূরীকরণ ও ক্যাপস্টোন / Day 86: মাখারিজ ও উচ্চারণ পরিমার্জন — review teaching language, topic coverage and playlist quality.
+- M12 (দিন ৮৩–৯০): স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল দূরীকরণ ও ক্যাপস্টোন / Day 86: মাখারিজ ও উচ্চারণ পরিমার্জন — confirm teaching language and approve RAdjHamrjfA
+- M12 (দিন ৮৩–৯০): স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল দূরীকরণ ও ক্যাপস্টোন / Day 86: মাখারিজ ও উচ্চারণ পরিমার্জন — confirm teaching language and approve NUG_Z2Iz-nU
+- M12 (দিন ৮৩–৯০): স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল দূরীকরণ ও ক্যাপস্টোন / Day 86: মাখারিজ ও উচ্চারণ পরিমার্জন — confirm teaching language and approve uF9XPBt_3bc
 - M12 (দিন ৮৩–৯০): স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল দূরীকরণ ও ক্যাপস্টোন / Day 87: ক্যাপস্টোনের গঠন ও মহড়া — missing video.
 - M12 (দিন ৮৩–৯০): স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল দূরীকরণ ও ক্যাপস্টোন / Day 88: মক কথোপকথনের স্পিড রাউন্ড — missing video.
-- M12 (দিন ৮৩–৯০): স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল দূরীকরণ ও ক্যাপস্টোন / Day 89: চূড়ান্ত সাবলীলতা ড্রিল ও ফিডব্যাক — missing video.
-- M12 (দিন ৮৩–৯০): স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল দূরীকরণ ও ক্যাপস্টোন / Day 90: Graduation: স্বতঃস্ফূর্ত আরবি আলাপ — missing video.
+- M12 (দিন ৮৩–৯০): স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল দূরীকরণ ও ক্যাপস্টোন / Day 89: চূড়ান্ত সাবলীলতা ড্রিল ও ফিডব্যাক — review teaching language, topic coverage and playlist quality.
+- M12 (দিন ৮৩–৯০): স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল দূরীকরণ ও ক্যাপস্টোন / Day 89: চূড়ান্ত সাবলীলতা ড্রিল ও ফিডব্যাক — confirm teaching language and approve 3uRihRtjT3g
+- M12 (দিন ৮৩–৯০): স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল দূরীকরণ ও ক্যাপস্টোন / Day 89: চূড়ান্ত সাবলীলতা ড্রিল ও ফিডব্যাক — confirm teaching language and approve pZH7toJjGcc
+- M12 (দিন ৮৩–৯০): স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল দূরীকরণ ও ক্যাপস্টোন / Day 90: Graduation: স্বতঃস্ফূর্ত আরবি আলাপ — review teaching language, topic coverage and playlist quality.
+- M12 (দিন ৮৩–৯০): স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল দূরীকরণ ও ক্যাপস্টোন / Day 90: Graduation: স্বতঃস্ফূর্ত আরবি আলাপ — confirm teaching language and approve lhxHSOHSz30
+- M12 (দিন ৮৩–৯০): স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল দূরীকরণ ও ক্যাপস্টোন / Day 90: Graduation: স্বতঃস্ফূর্ত আরবি আলাপ — confirm teaching language and approve 8ReuMVNMDMg
 - M12 (দিন ৮৩–৯০): স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল দূরীকরণ ও ক্যাপস্টোন / Quiz 12: স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল দূরীকরণ ও ক্যাপস্টোন (৯০% গেট) — review the draft questions and confirm their educational accuracy.
 
 ### PL-ART-102
@@ -512,53 +697,161 @@ All courses require editorial review. The publication check recomputes the revis
 - Color, Typography & Architectural Drawing / Architectural Composition Checkpoint — review the draft questions and confirm their educational accuracy.
 - Capstone Studio / Capstone Studio checkpoint — review the draft questions and confirm their educational accuracy.
 
+### PL-BI-201
+
+- Data Warehousing & Star Schema Modeling / Class 01: Dimensional Modeling, Star Schema & Fact/Dimension Tables — missing video.
+- Data Warehousing & Star Schema Modeling / Class 02: SQL for Business Intelligence & Analytical Queries — review teaching language, topic coverage and playlist quality.
+- Data Warehousing & Star Schema Modeling / Class 02: SQL for Business Intelligence & Analytical Queries — confirm teaching language and approve Ejxam_CBY9U
+- Data Warehousing & Star Schema Modeling / Class 02: SQL for Business Intelligence & Analytical Queries — confirm teaching language and approve eib5X5xRlz8
+- Data Warehousing & Star Schema Modeling / Class 02: SQL for Business Intelligence & Analytical Queries — confirm teaching language and approve Ww71knvhQ-s
+- Data Warehousing & Star Schema Modeling / Class 02: SQL for Business Intelligence & Analytical Queries — confirm teaching language and approve GzRyOsQsugk
+- Data Warehousing & Star Schema Modeling / Data Warehousing & Star Schema Modeling checkpoint — review the draft questions and confirm their educational accuracy.
+- ETL/ELT Pipelines & Metric Architecture / Class 03: ETL vs. ELT Pipelines, Incremental Loads & Data Quality — missing video.
+- ETL/ELT Pipelines & Metric Architecture / Class 04: KPI Frameworks, Metric Trees & Semantic Layers — missing video.
+- ETL/ELT Pipelines & Metric Architecture / ETL/ELT Pipelines & Metric Architecture checkpoint — review the draft questions and confirm their educational accuracy.
+- Power BI: Power Query, Relationships & DAX / Class 05: Power Query M Transformations & BI Data Modeling — review teaching language, topic coverage and playlist quality.
+- Power BI: Power Query, Relationships & DAX / Class 05: Power Query M Transformations & BI Data Modeling — confirm teaching language and approve 77POcNaCrcI
+- Power BI: Power Query, Relationships & DAX / Class 05: Power Query M Transformations & BI Data Modeling — confirm teaching language and approve eg-Tb7jHyyk
+- Power BI: Power Query, Relationships & DAX / Class 05: Power Query M Transformations & BI Data Modeling — confirm teaching language and approve K-qhbO9mLFY
+- Power BI: Power Query, Relationships & DAX / Class 06: DAX Measures, CALCULATE & Time Intelligence — review teaching language, topic coverage and playlist quality.
+- Power BI: Power Query, Relationships & DAX / Class 06: DAX Measures, CALCULATE & Time Intelligence — confirm teaching language and approve VjtBTqnCQoI
+- Power BI: Power Query, Relationships & DAX / Class 06: DAX Measures, CALCULATE & Time Intelligence — confirm teaching language and approve RAKzkUV1u8Q
+- Power BI: Power Query, Relationships & DAX / Class 06: DAX Measures, CALCULATE & Time Intelligence — confirm teaching language and approve LYLG7fB0KlI
+- Power BI: Power Query, Relationships & DAX / Power BI: Power Query, Relationships & DAX checkpoint — review the draft questions and confirm their educational accuracy.
+- Tableau, Looker & Executive BI Storytelling / Class 07: Tableau & Looker Interactive Dashboards — missing video.
+- Tableau, Looker & Executive BI Storytelling / Class 08: Executive Reporting, Narrative Decks & BI Case Defense — missing video.
+- Tableau, Looker & Executive BI Storytelling / Tableau, Looker & Executive BI Storytelling checkpoint — review the draft questions and confirm their educational accuracy.
+
 ### PL-CHN-101
 
-- M01 (দিন ১–৭): পিনয়িন, ৪ টোন ও স্ট্রোক অর্ডার / Day 01: পিনয়িন ইনিশিয়াল ও ফাইনাল পরিচিতি — missing video.
-- M01 (দিন ১–৭): পিনয়িন, ৪ টোন ও স্ট্রোক অর্ডার / Day 02: চার টোন ও নিউট্রাল টোন ড্রিল — missing video.
-- M01 (দিন ১–৭): পিনয়িন, ৪ টোন ও স্ট্রোক অর্ডার / Day 03: টোন জোড়া ও টোন সান্ধি — missing video.
-- M01 (দিন ১–৭): পিনয়িন, ৪ টোন ও স্ট্রোক অর্ডার / Day 04: কঠিন ইনিশিয়াল: zh/ch/sh, z/c/s, j/q/x — missing video.
-- M01 (দিন ১–৭): পিনয়িন, ৪ টোন ও স্ট্রোক অর্ডার / Day 05: চীনা র‍্যাডিক্যাল ও অক্ষর গঠন — missing video.
-- M01 (দিন ১–৭): পিনয়িন, ৪ টোন ও স্ট্রোক অর্ডার / Day 06: স্ট্রোক অর্ডার ও হাতের লেখার বেসিক — missing video.
-- M01 (দিন ১–৭): পিনয়িন, ৪ টোন ও স্ট্রোক অর্ডার / Day 07: পিনয়িন ও টোন উচ্চারণ ড্রিল — missing video.
+- M01 (দিন ১–৭): পিনয়িন, ৪ টোন ও স্ট্রোক অর্ডার / Day 01: পিনয়িন ইনিশিয়াল ও ফাইনাল পরিচিতি — review teaching language, topic coverage and playlist quality.
+- M01 (দিন ১–৭): পিনয়িন, ৪ টোন ও স্ট্রোক অর্ডার / Day 01: পিনয়িন ইনিশিয়াল ও ফাইনাল পরিচিতি — confirm teaching language and approve bxqyZofcCA8
+- M01 (দিন ১–৭): পিনয়িন, ৪ টোন ও স্ট্রোক অর্ডার / Day 02: চার টোন ও নিউট্রাল টোন ড্রিল — review teaching language, topic coverage and playlist quality.
+- M01 (দিন ১–৭): পিনয়িন, ৪ টোন ও স্ট্রোক অর্ডার / Day 02: চার টোন ও নিউট্রাল টোন ড্রিল — confirm teaching language and approve FtGGRQohLPo
+- M01 (দিন ১–৭): পিনয়িন, ৪ টোন ও স্ট্রোক অর্ডার / Day 03: টোন জোড়া ও টোন সান্ধি — review teaching language, topic coverage and playlist quality.
+- M01 (দিন ১–৭): পিনয়িন, ৪ টোন ও স্ট্রোক অর্ডার / Day 03: টোন জোড়া ও টোন সান্ধি — confirm teaching language and approve VWHR1rOGuEs
+- M01 (দিন ১–৭): পিনয়িন, ৪ টোন ও স্ট্রোক অর্ডার / Day 03: টোন জোড়া ও টোন সান্ধি — confirm teaching language and approve owZgEkn7Uy0
+- M01 (দিন ১–৭): পিনয়িন, ৪ টোন ও স্ট্রোক অর্ডার / Day 03: টোন জোড়া ও টোন সান্ধি — confirm teaching language and approve CIkmJoHuVBo
+- M01 (দিন ১–৭): পিনয়িন, ৪ টোন ও স্ট্রোক অর্ডার / Day 03: টোন জোড়া ও টোন সান্ধি — confirm teaching language and approve iPWi-oqSH5g
+- M01 (দিন ১–৭): পিনয়িন, ৪ টোন ও স্ট্রোক অর্ডার / Day 03: টোন জোড়া ও টোন সান্ধি — confirm teaching language and approve Q8IGZVxRukk
+- M01 (দিন ১–৭): পিনয়িন, ৪ টোন ও স্ট্রোক অর্ডার / Day 03: টোন জোড়া ও টোন সান্ধি — confirm teaching language and approve Y9oMtWhnY_k
+- M01 (দিন ১–৭): পিনয়িন, ৪ টোন ও স্ট্রোক অর্ডার / Day 04: কঠিন ইনিশিয়াল: zh/ch/sh, z/c/s, j/q/x — review teaching language, topic coverage and playlist quality.
+- M01 (দিন ১–৭): পিনয়িন, ৪ টোন ও স্ট্রোক অর্ডার / Day 04: কঠিন ইনিশিয়াল: zh/ch/sh, z/c/s, j/q/x — confirm teaching language and approve JN0-wIrlERU
+- M01 (দিন ১–৭): পিনয়িন, ৪ টোন ও স্ট্রোক অর্ডার / Day 04: কঠিন ইনিশিয়াল: zh/ch/sh, z/c/s, j/q/x — confirm teaching language and approve 7FstQR2bDXg
+- M01 (দিন ১–৭): পিনয়িন, ৪ টোন ও স্ট্রোক অর্ডার / Day 04: কঠিন ইনিশিয়াল: zh/ch/sh, z/c/s, j/q/x — confirm teaching language and approve AKyu_qSOjVI
+- M01 (দিন ১–৭): পিনয়িন, ৪ টোন ও স্ট্রোক অর্ডার / Day 05: চীনা র‍্যাডিক্যাল ও অক্ষর গঠন — review teaching language, topic coverage and playlist quality.
+- M01 (দিন ১–৭): পিনয়িন, ৪ টোন ও স্ট্রোক অর্ডার / Day 05: চীনা র‍্যাডিক্যাল ও অক্ষর গঠন — confirm teaching language and approve CYyzeB0g_Yw
+- M01 (দিন ১–৭): পিনয়িন, ৪ টোন ও স্ট্রোক অর্ডার / Day 05: চীনা র‍্যাডিক্যাল ও অক্ষর গঠন — confirm teaching language and approve vO73dXhFKr4
+- M01 (দিন ১–৭): পিনয়িন, ৪ টোন ও স্ট্রোক অর্ডার / Day 05: চীনা র‍্যাডিক্যাল ও অক্ষর গঠন — confirm teaching language and approve POwzOOeG2Xo
+- M01 (দিন ১–৭): পিনয়িন, ৪ টোন ও স্ট্রোক অর্ডার / Day 06: স্ট্রোক অর্ডার ও হাতের লেখার বেসিক — review teaching language, topic coverage and playlist quality.
+- M01 (দিন ১–৭): পিনয়িন, ৪ টোন ও স্ট্রোক অর্ডার / Day 06: স্ট্রোক অর্ডার ও হাতের লেখার বেসিক — confirm teaching language and approve 4iwv9fHUAbQ
+- M01 (দিন ১–৭): পিনয়িন, ৪ টোন ও স্ট্রোক অর্ডার / Day 06: স্ট্রোক অর্ডার ও হাতের লেখার বেসিক — confirm teaching language and approve 5pPE8-R1v3E
+- M01 (দিন ১–৭): পিনয়িন, ৪ টোন ও স্ট্রোক অর্ডার / Day 06: স্ট্রোক অর্ডার ও হাতের লেখার বেসিক — confirm teaching language and approve Hez0ZHO-ff0
+- M01 (দিন ১–৭): পিনয়িন, ৪ টোন ও স্ট্রোক অর্ডার / Day 06: স্ট্রোক অর্ডার ও হাতের লেখার বেসিক — confirm teaching language and approve HOOncE7p1l4
+- M01 (দিন ১–৭): পিনয়িন, ৪ টোন ও স্ট্রোক অর্ডার / Day 07: পিনয়িন ও টোন উচ্চারণ ড্রিল — review teaching language, topic coverage and playlist quality.
+- M01 (দিন ১–৭): পিনয়িন, ৪ টোন ও স্ট্রোক অর্ডার / Day 07: পিনয়িন ও টোন উচ্চারণ ড্রিল — confirm teaching language and approve SWTmNXcLvdo
 - M01 (দিন ১–৭): পিনয়িন, ৪ টোন ও স্ট্রোক অর্ডার / Quiz 01: পিনয়িন, ৪ টোন ও স্ট্রোক অর্ডার (৯০% গেট) — review the draft questions and confirm their educational accuracy.
-- M02 (দিন ৮–১৫): কোর হানজি, সংখ্যা, সময় ও টিকে থাকার মান্দারিন / Day 08: কোর হানজি ১: মানুষ, সংখ্যা, সময় — missing video.
-- M02 (দিন ৮–১৫): কোর হানজি, সংখ্যা, সময় ও টিকে থাকার মান্দারিন / Day 09: কোর হানজি ২: স্থান, খাবার, ক্রিয়া — missing video.
-- M02 (দিন ৮–১৫): কোর হানজি, সংখ্যা, সময় ও টিকে থাকার মান্দারিন / Day 10: ০–১০০ সংখ্যা ও ফোন নম্বর — missing video.
-- M02 (দিন ৮–১৫): কোর হানজি, সংখ্যা, সময় ও টিকে থাকার মান্দারিন / Day 11: তারিখ, দিন ও ক্যালেন্ডারের প্রকাশ — missing video.
-- M02 (দিন ৮–১৫): কোর হানজি, সংখ্যা, সময় ও টিকে থাকার মান্দারিন / Day 12: সময় বলা ও শিডিউল — missing video.
-- M02 (দিন ৮–১৫): কোর হানজি, সংখ্যা, সময় ও টিকে থাকার মান্দারিন / Day 13: 是/有/在 মৌলিক বাক্যগঠন — missing video.
-- M02 (দিন ৮–১৫): কোর হানজি, সংখ্যা, সময় ও টিকে থাকার মান্দারিন / Day 14: খাবার ও চা অর্ডারের মান্দারিন — missing video.
-- M02 (দিন ৮–১৫): কোর হানজি, সংখ্যা, সময় ও টিকে থাকার মান্দারিন / Day 15: মান্দারিন ক্যাফে রোলপ্লে — missing video.
+- M02 (দিন ৮–১৫): কোর হানজি, সংখ্যা, সময় ও টিকে থাকার মান্দারিন / Day 08: কোর হানজি ১: মানুষ, সংখ্যা, সময় — review teaching language, topic coverage and playlist quality.
+- M02 (দিন ৮–১৫): কোর হানজি, সংখ্যা, সময় ও টিকে থাকার মান্দারিন / Day 08: কোর হানজি ১: মানুষ, সংখ্যা, সময় — confirm teaching language and approve pX356eZIaeY
+- M02 (দিন ৮–১৫): কোর হানজি, সংখ্যা, সময় ও টিকে থাকার মান্দারিন / Day 09: কোর হানজি ২: স্থান, খাবার, ক্রিয়া — review teaching language, topic coverage and playlist quality.
+- M02 (দিন ৮–১৫): কোর হানজি, সংখ্যা, সময় ও টিকে থাকার মান্দারিন / Day 09: কোর হানজি ২: স্থান, খাবার, ক্রিয়া — confirm teaching language and approve bSVrn-g06MA
+- M02 (দিন ৮–১৫): কোর হানজি, সংখ্যা, সময় ও টিকে থাকার মান্দারিন / Day 09: কোর হানজি ২: স্থান, খাবার, ক্রিয়া — confirm teaching language and approve UL0Q2MK5f1k
+- M02 (দিন ৮–১৫): কোর হানজি, সংখ্যা, সময় ও টিকে থাকার মান্দারিন / Day 09: কোর হানজি ২: স্থান, খাবার, ক্রিয়া — confirm teaching language and approve kY9YmdA9eQo
+- M02 (দিন ৮–১৫): কোর হানজি, সংখ্যা, সময় ও টিকে থাকার মান্দারিন / Day 10: ০–১০০ সংখ্যা ও ফোন নম্বর — review teaching language, topic coverage and playlist quality.
+- M02 (দিন ৮–১৫): কোর হানজি, সংখ্যা, সময় ও টিকে থাকার মান্দারিন / Day 10: ০–১০০ সংখ্যা ও ফোন নম্বর — confirm teaching language and approve up2uAHclK-Q
+- M02 (দিন ৮–১৫): কোর হানজি, সংখ্যা, সময় ও টিকে থাকার মান্দারিন / Day 10: ০–১০০ সংখ্যা ও ফোন নম্বর — confirm teaching language and approve 11bd0QyYsuY
+- M02 (দিন ৮–১৫): কোর হানজি, সংখ্যা, সময় ও টিকে থাকার মান্দারিন / Day 11: তারিখ, দিন ও ক্যালেন্ডারের প্রকাশ — review teaching language, topic coverage and playlist quality.
+- M02 (দিন ৮–১৫): কোর হানজি, সংখ্যা, সময় ও টিকে থাকার মান্দারিন / Day 11: তারিখ, দিন ও ক্যালেন্ডারের প্রকাশ — confirm teaching language and approve mRV_AxMEVqg
+- M02 (দিন ৮–১৫): কোর হানজি, সংখ্যা, সময় ও টিকে থাকার মান্দারিন / Day 11: তারিখ, দিন ও ক্যালেন্ডারের প্রকাশ — confirm teaching language and approve FZMSl6dkLj4
+- M02 (দিন ৮–১৫): কোর হানজি, সংখ্যা, সময় ও টিকে থাকার মান্দারিন / Day 12: সময় বলা ও শিডিউল — review teaching language, topic coverage and playlist quality.
+- M02 (দিন ৮–১৫): কোর হানজি, সংখ্যা, সময় ও টিকে থাকার মান্দারিন / Day 12: সময় বলা ও শিডিউল — confirm teaching language and approve fEoB2ljSIwM
+- M02 (দিন ৮–১৫): কোর হানজি, সংখ্যা, সময় ও টিকে থাকার মান্দারিন / Day 12: সময় বলা ও শিডিউল — confirm teaching language and approve yqojgBXJS3Q
+- M02 (দিন ৮–১৫): কোর হানজি, সংখ্যা, সময় ও টিকে থাকার মান্দারিন / Day 13: 是/有/在 মৌলিক বাক্যগঠন — review teaching language, topic coverage and playlist quality.
+- M02 (দিন ৮–১৫): কোর হানজি, সংখ্যা, সময় ও টিকে থাকার মান্দারিন / Day 13: 是/有/在 মৌলিক বাক্যগঠন — confirm teaching language and approve G6LXUNVo01E
+- M02 (দিন ৮–১৫): কোর হানজি, সংখ্যা, সময় ও টিকে থাকার মান্দারিন / Day 13: 是/有/在 মৌলিক বাক্যগঠন — confirm teaching language and approve iJWTjRksP00
+- M02 (দিন ৮–১৫): কোর হানজি, সংখ্যা, সময় ও টিকে থাকার মান্দারিন / Day 13: 是/有/在 মৌলিক বাক্যগঠন — confirm teaching language and approve SdDxh51n8t4
+- M02 (দিন ৮–১৫): কোর হানজি, সংখ্যা, সময় ও টিকে থাকার মান্দারিন / Day 14: খাবার ও চা অর্ডারের মান্দারিন — review teaching language, topic coverage and playlist quality.
+- M02 (দিন ৮–১৫): কোর হানজি, সংখ্যা, সময় ও টিকে থাকার মান্দারিন / Day 14: খাবার ও চা অর্ডারের মান্দারিন — confirm teaching language and approve k2cwkCIoTa8
+- M02 (দিন ৮–১৫): কোর হানজি, সংখ্যা, সময় ও টিকে থাকার মান্দারিন / Day 14: খাবার ও চা অর্ডারের মান্দারিন — confirm teaching language and approve Wxi5Qn-47jY
+- M02 (দিন ৮–১৫): কোর হানজি, সংখ্যা, সময় ও টিকে থাকার মান্দারিন / Day 14: খাবার ও চা অর্ডারের মান্দারিন — confirm teaching language and approve 3mBvFwMFSN0
+- M02 (দিন ৮–১৫): কোর হানজি, সংখ্যা, সময় ও টিকে থাকার মান্দারিন / Day 15: মান্দারিন ক্যাফে রোলপ্লে — review teaching language, topic coverage and playlist quality.
+- M02 (দিন ৮–১৫): কোর হানজি, সংখ্যা, সময় ও টিকে থাকার মান্দারিন / Day 15: মান্দারিন ক্যাফে রোলপ্লে — confirm teaching language and approve EuntMJ8gkEQ
+- M02 (দিন ৮–১৫): কোর হানজি, সংখ্যা, সময় ও টিকে থাকার মান্দারিন / Day 15: মান্দারিন ক্যাফে রোলপ্লে — confirm teaching language and approve 1NW-4WidG7Y
 - M02 (দিন ৮–১৫): কোর হানজি, সংখ্যা, সময় ও টিকে থাকার মান্দারিন / Quiz 02: কোর হানজি, সংখ্যা, সময় ও টিকে থাকার মান্দারিন (৯০% গেট) — review the draft questions and confirm their educational accuracy.
-- M03 (দিন ১৬–২২): মেজার ওয়ার্ড, প্রশ্ন ও পরিবার / Day 16: মেজার ওয়ার্ড 个, 本, 杯, 件, 张 — missing video.
-- M03 (দিন ১৬–২২): মেজার ওয়ার্ড, প্রশ্ন ও পরিবার / Day 17: আরও মেজার ওয়ার্ড ও ক্লাসিফায়ার — missing video.
-- M03 (দিন ১৬–২২): মেজার ওয়ার্ড, প্রশ্ন ও পরিবার / Day 18: প্রশ্নশব্দ 什么, 谁, 哪, 怎么, 为什么 — missing video.
-- M03 (দিন ১৬–২২): মেজার ওয়ার্ড, প্রশ্ন ও পরিবার / Day 19: হ্যাঁ/না প্রশ্ন ও 吗/呢 — missing video.
-- M03 (দিন ১৬–২২): মেজার ওয়ার্ড, প্রশ্ন ও পরিবার / Day 20: পরিবারের সদস্য ও সম্পর্ক — missing video.
+- M03 (দিন ১৬–২২): মেজার ওয়ার্ড, প্রশ্ন ও পরিবার / Day 16: মেজার ওয়ার্ড 个, 本, 杯, 件, 张 — review teaching language, topic coverage and playlist quality.
+- M03 (দিন ১৬–২২): মেজার ওয়ার্ড, প্রশ্ন ও পরিবার / Day 16: মেজার ওয়ার্ড 个, 本, 杯, 件, 张 — confirm teaching language and approve kv013AEqaM0
+- M03 (দিন ১৬–২২): মেজার ওয়ার্ড, প্রশ্ন ও পরিবার / Day 16: মেজার ওয়ার্ড 个, 本, 杯, 件, 张 — confirm teaching language and approve MU8wBKU0qf8
+- M03 (দিন ১৬–২২): মেজার ওয়ার্ড, প্রশ্ন ও পরিবার / Day 16: মেজার ওয়ার্ড 个, 本, 杯, 件, 张 — confirm teaching language and approve lNsrQsl-Y10
+- M03 (দিন ১৬–২২): মেজার ওয়ার্ড, প্রশ্ন ও পরিবার / Day 17: আরও মেজার ওয়ার্ড ও ক্লাসিফায়ার — review teaching language, topic coverage and playlist quality.
+- M03 (দিন ১৬–২২): মেজার ওয়ার্ড, প্রশ্ন ও পরিবার / Day 17: আরও মেজার ওয়ার্ড ও ক্লাসিফায়ার — confirm teaching language and approve OE7jQK2UCp8
+- M03 (দিন ১৬–২২): মেজার ওয়ার্ড, প্রশ্ন ও পরিবার / Day 17: আরও মেজার ওয়ার্ড ও ক্লাসিফায়ার — confirm teaching language and approve hH9pQHX5Vs0
+- M03 (দিন ১৬–২২): মেজার ওয়ার্ড, প্রশ্ন ও পরিবার / Day 18: প্রশ্নশব্দ 什么, 谁, 哪, 怎么, 为什么 — review teaching language, topic coverage and playlist quality.
+- M03 (দিন ১৬–২২): মেজার ওয়ার্ড, প্রশ্ন ও পরিবার / Day 18: প্রশ্নশব্দ 什么, 谁, 哪, 怎么, 为什么 — confirm teaching language and approve Z1T3QIgepyo
+- M03 (দিন ১৬–২২): মেজার ওয়ার্ড, প্রশ্ন ও পরিবার / Day 18: প্রশ্নশব্দ 什么, 谁, 哪, 怎么, 为什么 — confirm teaching language and approve q4sFri5jEhM
+- M03 (দিন ১৬–২২): মেজার ওয়ার্ড, প্রশ্ন ও পরিবার / Day 19: হ্যাঁ/না প্রশ্ন ও 吗/呢 — review teaching language, topic coverage and playlist quality.
+- M03 (দিন ১৬–২২): মেজার ওয়ার্ড, প্রশ্ন ও পরিবার / Day 19: হ্যাঁ/না প্রশ্ন ও 吗/呢 — confirm teaching language and approve JEy6OhhVu2M
+- M03 (দিন ১৬–২২): মেজার ওয়ার্ড, প্রশ্ন ও পরিবার / Day 19: হ্যাঁ/না প্রশ্ন ও 吗/呢 — confirm teaching language and approve EcgJvQbNva8
+- M03 (দিন ১৬–২২): মেজার ওয়ার্ড, প্রশ্ন ও পরিবার / Day 19: হ্যাঁ/না প্রশ্ন ও 吗/呢 — confirm teaching language and approve h29Dp2QfYvg
+- M03 (দিন ১৬–২২): মেজার ওয়ার্ড, প্রশ্ন ও পরিবার / Day 19: হ্যাঁ/না প্রশ্ন ও 吗/呢 — confirm teaching language and approve i06lZserLs4
+- M03 (দিন ১৬–২২): মেজার ওয়ার্ড, প্রশ্ন ও পরিবার / Day 20: পরিবারের সদস্য ও সম্পর্ক — review teaching language, topic coverage and playlist quality.
+- M03 (দিন ১৬–২২): মেজার ওয়ার্ড, প্রশ্ন ও পরিবার / Day 20: পরিবারের সদস্য ও সম্পর্ক — confirm teaching language and approve bR4tXgOOy5g
+- M03 (দিন ১৬–২২): মেজার ওয়ার্ড, প্রশ্ন ও পরিবার / Day 20: পরিবারের সদস্য ও সম্পর্ক — confirm teaching language and approve H-DB3Sm6Lu0
+- M03 (দিন ১৬–২২): মেজার ওয়ার্ড, প্রশ্ন ও পরিবার / Day 20: পরিবারের সদস্য ও সম্পর্ক — confirm teaching language and approve iUauIc8n8gs
+- M03 (দিন ১৬–২২): মেজার ওয়ার্ড, প্রশ্ন ও পরিবার / Day 20: পরিবারের সদস্য ও সম্পর্ক — confirm teaching language and approve vc3-FL_UgAI
 - M03 (দিন ১৬–২২): মেজার ওয়ার্ড, প্রশ্ন ও পরিবার / Day 21: পরিবার ও বন্ধুদের বর্ণনা — missing video.
-- M03 (দিন ১৬–২২): মেজার ওয়ার্ড, প্রশ্ন ও পরিবার / Day 22: মেজার ওয়ার্ড ও পরিবার কথোপকথন ড্রিল — missing video.
+- M03 (দিন ১৬–২২): মেজার ওয়ার্ড, প্রশ্ন ও পরিবার / Day 22: মেজার ওয়ার্ড ও পরিবার কথোপকথন ড্রিল — review teaching language, topic coverage and playlist quality.
+- M03 (দিন ১৬–২২): মেজার ওয়ার্ড, প্রশ্ন ও পরিবার / Day 22: মেজার ওয়ার্ড ও পরিবার কথোপকথন ড্রিল — confirm teaching language and approve qZNnIo0T9hQ
+- M03 (দিন ১৬–২২): মেজার ওয়ার্ড, প্রশ্ন ও পরিবার / Day 22: মেজার ওয়ার্ড ও পরিবার কথোপকথন ড্রিল — confirm teaching language and approve LLpFNz-cNM0
+- M03 (দিন ১৬–২২): মেজার ওয়ার্ড, প্রশ্ন ও পরিবার / Day 22: মেজার ওয়ার্ড ও পরিবার কথোপকথন ড্রিল — confirm teaching language and approve M6zZfahk6zA
+- M03 (দিন ১৬–২২): মেজার ওয়ার্ড, প্রশ্ন ও পরিবার / Day 22: মেজার ওয়ার্ড ও পরিবার কথোপকথন ড্রিল — confirm teaching language and approve fne3-QdqVYw
+- M03 (দিন ১৬–২২): মেজার ওয়ার্ড, প্রশ্ন ও পরিবার / Day 22: মেজার ওয়ার্ড ও পরিবার কথোপকথন ড্রিল — confirm teaching language and approve GMGtmS1_Ots
+- M03 (দিন ১৬–২২): মেজার ওয়ার্ড, প্রশ্ন ও পরিবার / Day 22: মেজার ওয়ার্ড ও পরিবার কথোপকথন ড্রিল — confirm teaching language and approve svY-_vrWZXU
 - M03 (দিন ১৬–২২): মেজার ওয়ার্ড, প্রশ্ন ও পরিবার / Quiz 03: মেজার ওয়ার্ড, প্রশ্ন ও পরিবার (৯০% গেট) — review the draft questions and confirm their educational accuracy.
-- M04 (দিন ২৩–৩০): দিকনির্দেশনা, যাতায়াত, কেনাকাটা ও মোবাইল পেমেন্ট / Day 23: স্থান: 上/下/里/外/前/后/旁边 — missing video.
+- M04 (দিন ২৩–৩০): দিকনির্দেশনা, যাতায়াত, কেনাকাটা ও মোবাইল পেমেন্ট / Day 23: স্থান: 上/下/里/外/前/后/旁边 — review teaching language, topic coverage and playlist quality.
+- M04 (দিন ২৩–৩০): দিকনির্দেশনা, যাতায়াত, কেনাকাটা ও মোবাইল পেমেন্ট / Day 23: স্থান: 上/下/里/外/前/后/旁边 — confirm teaching language and approve 22l63-lVTKg
+- M04 (দিন ২৩–৩০): দিকনির্দেশনা, যাতায়াত, কেনাকাটা ও মোবাইল পেমেন্ট / Day 23: স্থান: 上/下/里/外/前/后/旁边 — confirm teaching language and approve TpQMi-XQpJc
 - M04 (দিন ২৩–৩০): দিকনির্দেশনা, যাতায়াত, কেনাকাটা ও মোবাইল পেমেন্ট / Day 24: দিক জিজ্ঞাসা ও দিকনির্দেশ দেওয়া — missing video.
-- M04 (দিন ২৩–৩০): দিকনির্দেশনা, যাতায়াত, কেনাকাটা ও মোবাইল পেমেন্ট / Day 25: মেট্রো, বাস ও ট্যাক্সি যাতায়াত — missing video.
-- M04 (দিন ২৩–৩০): দিকনির্দেশনা, যাতায়াত, কেনাকাটা ও মোবাইল পেমেন্ট / Day 26: কেনাকাটার শব্দ ও দাম — missing video.
+- M04 (দিন ২৩–৩০): দিকনির্দেশনা, যাতায়াত, কেনাকাটা ও মোবাইল পেমেন্ট / Day 25: মেট্রো, বাস ও ট্যাক্সি যাতায়াত — review teaching language, topic coverage and playlist quality.
+- M04 (দিন ২৩–৩০): দিকনির্দেশনা, যাতায়াত, কেনাকাটা ও মোবাইল পেমেন্ট / Day 25: মেট্রো, বাস ও ট্যাক্সি যাতায়াত — confirm teaching language and approve _p37Dvj6Ot4
+- M04 (দিন ২৩–৩০): দিকনির্দেশনা, যাতায়াত, কেনাকাটা ও মোবাইল পেমেন্ট / Day 25: মেট্রো, বাস ও ট্যাক্সি যাতায়াত — confirm teaching language and approve 9kK0n_WCbnA
+- M04 (দিন ২৩–৩০): দিকনির্দেশনা, যাতায়াত, কেনাকাটা ও মোবাইল পেমেন্ট / Day 25: মেট্রো, বাস ও ট্যাক্সি যাতায়াত — confirm teaching language and approve tY-ApsBmGxU
+- M04 (দিন ২৩–৩০): দিকনির্দেশনা, যাতায়াত, কেনাকাটা ও মোবাইল পেমেন্ট / Day 26: কেনাকাটার শব্দ ও দাম — review teaching language, topic coverage and playlist quality.
+- M04 (দিন ২৩–৩০): দিকনির্দেশনা, যাতায়াত, কেনাকাটা ও মোবাইল পেমেন্ট / Day 26: কেনাকাটার শব্দ ও দাম — confirm teaching language and approve -azkILWhIEw
+- M04 (দিন ২৩–৩০): দিকনির্দেশনা, যাতায়াত, কেনাকাটা ও মোবাইল পেমেন্ট / Day 26: কেনাকাটার শব্দ ও দাম — confirm teaching language and approve ZswhgCMIBWA
+- M04 (দিন ২৩–৩০): দিকনির্দেশনা, যাতায়াত, কেনাকাটা ও মোবাইল পেমেন্ট / Day 26: কেনাকাটার শব্দ ও দাম — confirm teaching language and approve HhEoQT-TBdE
 - M04 (দিন ২৩–৩০): দিকনির্দেশনা, যাতায়াত, কেনাকাটা ও মোবাইল পেমেন্ট / Day 27: মোবাইল পেমেন্ট ও ডিজিটাল ওয়ালেট — missing video.
-- M04 (দিন ২৩–৩০): দিকনির্দেশনা, যাতায়াত, কেনাকাটা ও মোবাইল পেমেন্ট / Day 28: দাম-দর ও ভদ্র অনুরোধ — missing video.
-- M04 (দিন ২৩–৩০): দিকনির্দেশনা, যাতায়াত, কেনাকাটা ও মোবাইল পেমেন্ট / Day 29: হারানো জিনিস ও সাহায্য চাওয়া — missing video.
-- M04 (দিন ২৩–৩০): দিকনির্দেশনা, যাতায়াত, কেনাকাটা ও মোবাইল পেমেন্ট / Day 30: যাতায়াত ও কেনাকাটার রোলপ্লে — missing video.
+- M04 (দিন ২৩–৩০): দিকনির্দেশনা, যাতায়াত, কেনাকাটা ও মোবাইল পেমেন্ট / Day 28: দাম-দর ও ভদ্র অনুরোধ — review teaching language, topic coverage and playlist quality.
+- M04 (দিন ২৩–৩০): দিকনির্দেশনা, যাতায়াত, কেনাকাটা ও মোবাইল পেমেন্ট / Day 28: দাম-দর ও ভদ্র অনুরোধ — confirm teaching language and approve 6517_YsQTC4
+- M04 (দিন ২৩–৩০): দিকনির্দেশনা, যাতায়াত, কেনাকাটা ও মোবাইল পেমেন্ট / Day 28: দাম-দর ও ভদ্র অনুরোধ — confirm teaching language and approve GoMwpbS3EW0
+- M04 (দিন ২৩–৩০): দিকনির্দেশনা, যাতায়াত, কেনাকাটা ও মোবাইল পেমেন্ট / Day 28: দাম-দর ও ভদ্র অনুরোধ — confirm teaching language and approve NYlhztRs8Hc
+- M04 (দিন ২৩–৩০): দিকনির্দেশনা, যাতায়াত, কেনাকাটা ও মোবাইল পেমেন্ট / Day 29: হারানো জিনিস ও সাহায্য চাওয়া — review teaching language, topic coverage and playlist quality.
+- M04 (দিন ২৩–৩০): দিকনির্দেশনা, যাতায়াত, কেনাকাটা ও মোবাইল পেমেন্ট / Day 29: হারানো জিনিস ও সাহায্য চাওয়া — confirm teaching language and approve Q-DYCVUs42Y
+- M04 (দিন ২৩–৩০): দিকনির্দেশনা, যাতায়াত, কেনাকাটা ও মোবাইল পেমেন্ট / Day 29: হারানো জিনিস ও সাহায্য চাওয়া — confirm teaching language and approve mXGO5yPR_kw
+- M04 (দিন ২৩–৩০): দিকনির্দেশনা, যাতায়াত, কেনাকাটা ও মোবাইল পেমেন্ট / Day 29: হারানো জিনিস ও সাহায্য চাওয়া — confirm teaching language and approve Q12MEtAQ2es
+- M04 (দিন ২৩–৩০): দিকনির্দেশনা, যাতায়াত, কেনাকাটা ও মোবাইল পেমেন্ট / Day 29: হারানো জিনিস ও সাহায্য চাওয়া — confirm teaching language and approve MJSxUKGSKrc
+- M04 (দিন ২৩–৩০): দিকনির্দেশনা, যাতায়াত, কেনাকাটা ও মোবাইল পেমেন্ট / Day 30: যাতায়াত ও কেনাকাটার রোলপ্লে — review teaching language, topic coverage and playlist quality.
+- M04 (দিন ২৩–৩০): দিকনির্দেশনা, যাতায়াত, কেনাকাটা ও মোবাইল পেমেন্ট / Day 30: যাতায়াত ও কেনাকাটার রোলপ্লে — confirm teaching language and approve OfzrPx4BL5w
+- M04 (দিন ২৩–৩০): দিকনির্দেশনা, যাতায়াত, কেনাকাটা ও মোবাইল পেমেন্ট / Day 30: যাতায়াত ও কেনাকাটার রোলপ্লে — confirm teaching language and approve MeM6Zs4TwVk
+- M04 (দিন ২৩–৩০): দিকনির্দেশনা, যাতায়াত, কেনাকাটা ও মোবাইল পেমেন্ট / Day 30: যাতায়াত ও কেনাকাটার রোলপ্লে — confirm teaching language and approve TT2d_Do5RjQ
 - M04 (দিন ২৩–৩০): দিকনির্দেশনা, যাতায়াত, কেনাকাটা ও মোবাইল পেমেন্ট / Quiz 04: দিকনির্দেশনা, যাতায়াত, কেনাকাটা ও মোবাইল পেমেন্ট (৯০% গেট) — review the draft questions and confirm their educational accuracy.
 - M05 (দিন ৩১–৩৭): অ্যাসপেক্ট 了, 过 ও সময়কাল / Day 31: সম্পন্ন ক্রিয়া 了 — missing video.
 - M05 (দিন ৩১–৩৭): অ্যাসপেক্ট 了, 过 ও সময়কাল / Day 32: অবস্থা-পরিবর্তন 了 ও বাক্যশেষ 了 — missing video.
 - M05 (দিন ৩১–৩৭): অ্যাসপেক্ট 了, 过 ও সময়কাল / Day 33: অভিজ্ঞতাসূচক 过 — missing video.
 - M05 (দিন ৩১–৩৭): অ্যাসপেক্ট 了, 过 ও সময়কাল / Day 34: 了 বনাম 过 পার্থক্য — missing video.
 - M05 (দিন ৩১–৩৭): অ্যাসপেক্ট 了, 过 ও সময়কাল / Day 35: সময়কাল প্রকাশ ও 多久 — missing video.
-- M05 (দিন ৩১–৩৭): অ্যাসপেক্ট 了, 过 ও সময়কাল / Day 36: অতীত অভিজ্ঞতা নিয়ে কথা বলা — missing video.
+- M05 (দিন ৩১–৩৭): অ্যাসপেক্ট 了, 过 ও সময়কাল / Day 36: অতীত অভিজ্ঞতা নিয়ে কথা বলা — review teaching language, topic coverage and playlist quality.
+- M05 (দিন ৩১–৩৭): অ্যাসপেক্ট 了, 过 ও সময়কাল / Day 36: অতীত অভিজ্ঞতা নিয়ে কথা বলা — confirm teaching language and approve rFo8HN-b0SE
+- M05 (দিন ৩১–৩৭): অ্যাসপেক্ট 了, 过 ও সময়কাল / Day 36: অতীত অভিজ্ঞতা নিয়ে কথা বলা — confirm teaching language and approve FeU2lfRlC88
+- M05 (দিন ৩১–৩৭): অ্যাসপেক্ট 了, 过 ও সময়কাল / Day 36: অতীত অভিজ্ঞতা নিয়ে কথা বলা — confirm teaching language and approve jmP6b-yV8Y8
+- M05 (দিন ৩১–৩৭): অ্যাসপেক্ট 了, 过 ও সময়কাল / Day 36: অতীত অভিজ্ঞতা নিয়ে কথা বলা — confirm teaching language and approve 6vnmdHW6Wp4
 - M05 (দিন ৩১–৩৭): অ্যাসপেক্ট 了, 过 ও সময়কাল / Day 37: অ্যাসপেক্ট পার্টিকেল সাবলীলতা ড্রিল — missing video.
 - M05 (দিন ৩১–৩৭): অ্যাসপেক্ট 了, 过 ও সময়কাল / Quiz 05: অ্যাসপেক্ট 了, 过 ও সময়কাল (৯০% গেট) — review the draft questions and confirm their educational accuracy.
 - M06 (দিন ৩৮–৪৫): 的 মডিফায়ার, বর্ণনা ও ডাক্তার দেখানো / Day 38: 的 মডিফায়ার ও অধিকার — missing video.
 - M06 (দিন ৩৮–৪৫): 的 মডিফায়ার, বর্ণনা ও ডাক্তার দেখানো / Day 39: মানুষের চেহারা ও ব্যক্তিত্ব বর্ণনা — missing video.
-- M06 (দিন ৩৮–৪৫): 的 মডিফায়ার, বর্ণনা ও ডাক্তার দেখানো / Day 40: স্থান ও বস্তুর বর্ণনা — missing video.
+- M06 (দিন ৩৮–৪৫): 的 মডিফায়ার, বর্ণনা ও ডাক্তার দেখানো / Day 40: স্থান ও বস্তুর বর্ণনা — review teaching language, topic coverage and playlist quality.
+- M06 (দিন ৩৮–৪৫): 的 মডিফায়ার, বর্ণনা ও ডাক্তার দেখানো / Day 40: স্থান ও বস্তুর বর্ণনা — confirm teaching language and approve BVdClPseErw
+- M06 (দিন ৩৮–৪৫): 的 মডিফায়ার, বর্ণনা ও ডাক্তার দেখানো / Day 40: স্থান ও বস্তুর বর্ণনা — confirm teaching language and approve mZQugujxUr4
+- M06 (দিন ৩৮–৪৫): 的 মডিফায়ার, বর্ণনা ও ডাক্তার দেখানো / Day 40: স্থান ও বস্তুর বর্ণনা — confirm teaching language and approve RF8YMBbu8fE
 - M06 (দিন ৩৮–৪৫): 的 মডিফায়ার, বর্ণনা ও ডাক্তার দেখানো / Day 41: ডাক্তার ও ফার্মেসি ভিজিটের বাক্য — missing video.
 - M06 (দিন ৩৮–৪৫): 的 মডিফায়ার, বর্ণনা ও ডাক্তার দেখানো / Day 42: স্বাস্থ্য উপসর্গ ও পরামর্শ — missing video.
 - M06 (দিন ৩৮–৪৫): 的 মডিফায়ার, বর্ণনা ও ডাক্তার দেখানো / Day 43: Professor Tou-এর সাথে বর্ণনার স্পারিং — missing video.
@@ -569,7 +862,10 @@ All courses require editorial review. The publication check recomputes the revis
 - M07 (দিন ৪৬–৫২): কমপ্লিমেন্ট ও মোডাল ক্রিয়া / Day 47: ডিরেকশনাল কমপ্লিমেন্ট 来/去/上/下 — missing video.
 - M07 (দিন ৪৬–৫২): কমপ্লিমেন্ট ও মোডাল ক্রিয়া / Day 48: পটেনশিয়াল কমপ্লিমেন্ট 得/不 — missing video.
 - M07 (দিন ৪৬–৫২): কমপ্লিমেন্ট ও মোডাল ক্রিয়া / Day 49: মোডাল ক্রিয়া 会, 能, 可以 — missing video.
-- M07 (দিন ৪৬–৫২): কমপ্লিমেন্ট ও মোডাল ক্রিয়া / Day 50: অনুমতি চাওয়া ও অনুরোধ করা — missing video.
+- M07 (দিন ৪৬–৫২): কমপ্লিমেন্ট ও মোডাল ক্রিয়া / Day 50: অনুমতি চাওয়া ও অনুরোধ করা — review teaching language, topic coverage and playlist quality.
+- M07 (দিন ৪৬–৫২): কমপ্লিমেন্ট ও মোডাল ক্রিয়া / Day 50: অনুমতি চাওয়া ও অনুরোধ করা — confirm teaching language and approve _0i7su8Lqec
+- M07 (দিন ৪৬–৫২): কমপ্লিমেন্ট ও মোডাল ক্রিয়া / Day 50: অনুমতি চাওয়া ও অনুরোধ করা — confirm teaching language and approve 16YF1nw57bE
+- M07 (দিন ৪৬–৫২): কমপ্লিমেন্ট ও মোডাল ক্রিয়া / Day 50: অনুমতি চাওয়া ও অনুরোধ করা — confirm teaching language and approve QGuJfHobQa0
 - M07 (দিন ৪৬–৫২): কমপ্লিমেন্ট ও মোডাল ক্রিয়া / Day 51: সামর্থ্য ও সম্ভাবনার কথোপকথন — missing video.
 - M07 (দিন ৪৬–৫২): কমপ্লিমেন্ট ও মোডাল ক্রিয়া / Day 52: কমপ্লিমেন্ট ও মোডাল রোলপ্লে — missing video.
 - M07 (দিন ৪৬–৫২): কমপ্লিমেন্ট ও মোডাল ক্রিয়া / Quiz 07: কমপ্লিমেন্ট ও মোডাল ক্রিয়া (৯০% গেট) — review the draft questions and confirm their educational accuracy.
@@ -585,7 +881,10 @@ All courses require editorial review. The publication check recomputes the revis
 - M09 (দিন ৬১–৬৭): 把, 被 ও ধারাবাহিক সংযোগ শব্দ / Day 61: 把 ডিসপোজাল গঠন — missing video.
 - M09 (দিন ৬১–৬৭): 把, 被 ও ধারাবাহিক সংযোগ শব্দ / Day 62: রেজাল্টেটিভ কমপ্লিমেন্টসহ 把 — missing video.
 - M09 (দিন ৬১–৬৭): 把, 被 ও ধারাবাহিক সংযোগ শব্দ / Day 63: প্যাসিভ 被 গঠন — missing video.
-- M09 (দিন ৬১–৬৭): 把, 被 ও ধারাবাহিক সংযোগ শব্দ / Day 64: বর্ণনায় 被-এর ব্যবহার — missing video.
+- M09 (দিন ৬১–৬৭): 把, 被 ও ধারাবাহিক সংযোগ শব্দ / Day 64: বর্ণনায় 被-এর ব্যবহার — review teaching language, topic coverage and playlist quality.
+- M09 (দিন ৬১–৬৭): 把, 被 ও ধারাবাহিক সংযোগ শব্দ / Day 64: বর্ণনায় 被-এর ব্যবহার — confirm teaching language and approve Z-I5bBDG_N4
+- M09 (দিন ৬১–৬৭): 把, 被 ও ধারাবাহিক সংযোগ শব্দ / Day 64: বর্ণনায় 被-এর ব্যবহার — confirm teaching language and approve FlfNS64vZ78
+- M09 (দিন ৬১–৬৭): 把, 被 ও ধারাবাহিক সংযোগ শব্দ / Day 64: বর্ণনায় 被-এর ব্যবহার — confirm teaching language and approve XkyJFBB5pBo
 - M09 (দিন ৬১–৬৭): 把, 被 ও ধারাবাহিক সংযোগ শব্দ / Day 65: ধারাবাহিক সংযোগ 先/然后/再/最后 — missing video.
 - M09 (দিন ৬১–৬৭): 把, 被 ও ধারাবাহিক সংযোগ শব্দ / Day 66: গল্পের ধারাক্রম অনুশীলন — missing video.
 - M09 (দিন ৬১–৬৭): 把, 被 ও ধারাবাহিক সংযোগ শব্দ / Day 67: 把/被 রূপান্তর ড্রিল — missing video.
@@ -599,7 +898,9 @@ All courses require editorial review. The publication check recomputes the revis
 - M10 (দিন ৬৮–৭৫): কর্মক্ষেত্র/বিশ্ববিদ্যালয়ের পিচ ও আনুষ্ঠানিক বার্তা / Day 74: সমস্যা সমাধান ও অনুরোধ — missing video.
 - M10 (দিন ৬৮–৭৫): কর্মক্ষেত্র/বিশ্ববিদ্যালয়ের পিচ ও আনুষ্ঠানিক বার্তা / Day 75: কর্মক্ষেত্র ও একাডেমিক রোলপ্লে — missing video.
 - M10 (দিন ৬৮–৭৫): কর্মক্ষেত্র/বিশ্ববিদ্যালয়ের পিচ ও আনুষ্ঠানিক বার্তা / Quiz 10: কর্মক্ষেত্র/বিশ্ববিদ্যালয়ের পিচ ও আনুষ্ঠানিক বার্তা (৯০% গেট) — review the draft questions and confirm their educational accuracy.
-- M11 (দিন ৭৬–৮২): ভ্লগ, সংবাদ, চেংইউ ও কথ্য ফিলার / Day 76: চীনা ভ্লগের শ্রবণ বোঝাপড়া — missing video.
+- M11 (দিন ৭৬–৮২): ভ্লগ, সংবাদ, চেংইউ ও কথ্য ফিলার / Day 76: চীনা ভ্লগের শ্রবণ বোঝাপড়া — review teaching language, topic coverage and playlist quality.
+- M11 (দিন ৭৬–৮২): ভ্লগ, সংবাদ, চেংইউ ও কথ্য ফিলার / Day 76: চীনা ভ্লগের শ্রবণ বোঝাপড়া — confirm teaching language and approve 0p503rwh1Vk
+- M11 (দিন ৭৬–৮২): ভ্লগ, সংবাদ, চেংইউ ও কথ্য ফিলার / Day 76: চীনা ভ্লগের শ্রবণ বোঝাপড়া — confirm teaching language and approve enOrZzX0NRg
 - M11 (দিন ৭৬–৮২): ভ্লগ, সংবাদ, চেংইউ ও কথ্য ফিলার / Day 77: সংবাদের শিরোনাম ও ছোট প্রতিবেদন — missing video.
 - M11 (দিন ৭৬–৮২): ভ্লগ, সংবাদ, চেংইউ ও কথ্য ফিলার / Day 78: সাক্ষাৎকার ও পথের কথোপকথন — missing video.
 - M11 (দিন ৭৬–৮২): ভ্লগ, সংবাদ, চেংইউ ও কথ্য ফিলার / Day 79: চেংইউ বাগধারা (সেট ১) — missing video.
@@ -635,10 +936,19 @@ All courses require editorial review. The publication check recomputes the revis
 - Introduction to C Programming / Week 04: Nested loop recap, Function & Pointer — confirm teaching language and approve RhLSYjDXB4Q
 - Introduction to C Programming / Week 04: Nested loop recap, Function & Pointer — confirm teaching language and approve iaWMpHLQmDU
 - Introduction to C Programming / Week 04: Nested loop recap, Function & Pointer — confirm teaching language and approve sxTFSDAZM8s
-- Introduction to C Programming / Week 05: 2D array and Recursion — missing video.
+- Introduction to C Programming / Week 05: 2D array and Recursion — review teaching language, topic coverage and playlist quality.
+- Introduction to C Programming / Week 05: 2D array and Recursion — confirm teaching language and approve nVe2UJagQZE
+- Introduction to C Programming / Week 05: 2D array and Recursion — confirm teaching language and approve Mnl355LWDR4
+- Introduction to C Programming / Week 05: 2D array and Recursion — confirm teaching language and approve vtUfji35gY0
+- Introduction to C Programming / Week 05: 2D array and Recursion — confirm teaching language and approve tM3hANml0lo
 - Introduction to C Programming / Milestone 01 Quiz: Introduction to C Programming — review the draft questions and confirm their educational accuracy.
-- Introduction to C++ for DSA / Week 01: Introduction to C++, Dynamic Memory Allocation — missing video.
-- Introduction to C++ for DSA / Week 02: String, Class & Objects — missing video.
+- Introduction to C++ for DSA / Week 01: Introduction to C++, Dynamic Memory Allocation — review teaching language, topic coverage and playlist quality.
+- Introduction to C++ for DSA / Week 01: Introduction to C++, Dynamic Memory Allocation — confirm teaching language and approve _8-ht2AKyH4
+- Introduction to C++ for DSA / Week 01: Introduction to C++, Dynamic Memory Allocation — confirm teaching language and approve PAgnCAMY4t8
+- Introduction to C++ for DSA / Week 01: Introduction to C++, Dynamic Memory Allocation — confirm teaching language and approve 7D5A5ZMKRWw
+- Introduction to C++ for DSA / Week 01: Introduction to C++, Dynamic Memory Allocation — confirm teaching language and approve wKDvMcJiEPM
+- Introduction to C++ for DSA / Week 02: String, Class & Objects — review teaching language, topic coverage and playlist quality.
+- Introduction to C++ for DSA / Week 02: String, Class & Objects — confirm teaching language and approve wN0x9eZLix4
 - Introduction to C++ for DSA / Milestone 02 Quiz: Introduction to C++ for DSA — review the draft questions and confirm their educational accuracy.
 - Introduction to Data Structures / Week 01: Complexity, Vector & Binary Search — review teaching language, topic coverage and playlist quality.
 - Introduction to Data Structures / Week 01: Complexity, Vector & Binary Search — confirm teaching language and approve 962GGIZ79p0
@@ -648,14 +958,21 @@ All courses require editorial review. The publication check recomputes the revis
 - Introduction to Data Structures / Week 02: Singly Linked List — confirm teaching language and approve _Vg_huqJrqA
 - Introduction to Data Structures / Week 02: Singly Linked List — confirm teaching language and approve oezsvufiEcw
 - Introduction to Data Structures / Week 02: Singly Linked List — confirm teaching language and approve Fsta_yh6Jas
-- Introduction to Data Structures / Week 03: STL List, Linked List Problem Solving & Midterm — missing video.
+- Introduction to Data Structures / Week 03: STL List, Linked List Problem Solving & Midterm — review teaching language, topic coverage and playlist quality.
+- Introduction to Data Structures / Week 03: STL List, Linked List Problem Solving & Midterm — confirm teaching language and approve 58YbpRDc4yw
 - Introduction to Data Structures / Data Structures Midterm Quiz — review the draft questions and confirm their educational accuracy.
-- Stacks, Queues and Trees / Week 04: Stack & Queue — missing video.
+- Stacks, Queues and Trees / Week 04: Stack & Queue — review teaching language, topic coverage and playlist quality.
+- Stacks, Queues and Trees / Week 04: Stack & Queue — confirm teaching language and approve 2zQtymZV6dk
+- Stacks, Queues and Trees / Week 04: Stack & Queue — confirm teaching language and approve p-ss2JNynmw
+- Stacks, Queues and Trees / Week 04: Stack & Queue — confirm teaching language and approve 3XDfXNQjAwk
 - Stacks, Queues and Trees / Week 05: Binary Tree — review teaching language, topic coverage and playlist quality.
 - Stacks, Queues and Trees / Week 05: Binary Tree — confirm teaching language and approve H5JubkIy_p8
 - Stacks, Queues and Trees / Week 05: Binary Tree — confirm teaching language and approve 9RHO6jU--GU
 - Stacks, Queues and Trees / Week 05: Binary Tree — confirm teaching language and approve eKJrXBCRuNQ
-- Stacks, Queues and Trees / Week 06: BST, Heap & STL — missing video.
+- Stacks, Queues and Trees / Week 06: BST, Heap & STL — review teaching language, topic coverage and playlist quality.
+- Stacks, Queues and Trees / Week 06: BST, Heap & STL — confirm teaching language and approve IbNZ-x1I2IM
+- Stacks, Queues and Trees / Week 06: BST, Heap & STL — confirm teaching language and approve B7hVxCmfPtM
+- Stacks, Queues and Trees / Week 06: BST, Heap & STL — confirm teaching language and approve HqPJF2L5h9U
 - Stacks, Queues and Trees / Milestone 03 Quiz: Introduction to Data Structures — review the draft questions and confirm their educational accuracy.
 - Introduction to Algorithms / Week 01: Graph Representation & Traversal — review teaching language, topic coverage and playlist quality.
 - Introduction to Algorithms / Week 01: Graph Representation & Traversal — confirm teaching language and approve AfYqN3fGapc
@@ -677,21 +994,42 @@ All courses require editorial review. The publication check recomputes the revis
 - Introduction to Algorithms / Week 04: Dynamic Programming, 0-1 Knapsack — confirm teaching language and approve kyLxTdsT8ws
 - Introduction to Algorithms / Week 04: Dynamic Programming, 0-1 Knapsack — confirm teaching language and approve KLBCUx1is2c
 - Introduction to Algorithms / Milestone 04 Quiz: Introduction to Algorithms — review the draft questions and confirm their educational accuracy.
-- Bonus Week — Advanced Algorithms / Bonus Week: Knapsack Variation, Merge Sort, LCS, MST — missing video.
+- Bonus Week — Advanced Algorithms / Bonus Week: Knapsack Variation, Merge Sort, LCS, MST — review teaching language, topic coverage and playlist quality.
+- Bonus Week — Advanced Algorithms / Bonus Week: Knapsack Variation, Merge Sort, LCS, MST — confirm teaching language and approve Kg4bqzAqRBM
+- Bonus Week — Advanced Algorithms / Bonus Week: Knapsack Variation, Merge Sort, LCS, MST — confirm teaching language and approve sSno9rV8Rhg
+- Bonus Week — Advanced Algorithms / Bonus Week: Knapsack Variation, Merge Sort, LCS, MST — confirm teaching language and approve 4ZlRH0eK-qQ
 - Bonus Week — Advanced Algorithms / Bonus Week — Advanced Algorithms checkpoint — review the draft questions and confirm their educational accuracy.
 
 ### PL-CYB-201
 
-- Cyber Basics, Law and Lab Setup / Class 01: Threats, Roles and Law — missing video.
-- Cyber Basics, Law and Lab Setup / Class 02: Lab Setup and AI Basics — missing video.
+- Cyber Basics, Law and Lab Setup / Class 01: Threats, Roles and Law — review teaching language, topic coverage and playlist quality.
+- Cyber Basics, Law and Lab Setup / Class 01: Threats, Roles and Law — confirm teaching language and approve SBcDGb9l6yo
+- Cyber Basics, Law and Lab Setup / Class 01: Threats, Roles and Law — confirm teaching language and approve 7Vta9CwtVrw
+- Cyber Basics, Law and Lab Setup / Class 01: Threats, Roles and Law — confirm teaching language and approve oCUrkc_0tmw
+- Cyber Basics, Law and Lab Setup / Class 01: Threats, Roles and Law — confirm teaching language and approve cYOR2fhj-Go
+- Cyber Basics, Law and Lab Setup / Class 01: Threats, Roles and Law — confirm teaching language and approve Rt-4j8k6J2U
+- Cyber Basics, Law and Lab Setup / Class 02: Lab Setup and AI Basics — review teaching language, topic coverage and playlist quality.
+- Cyber Basics, Law and Lab Setup / Class 02: Lab Setup and AI Basics — confirm teaching language and approve bLfftbeGiXc
+- Cyber Basics, Law and Lab Setup / Class 02: Lab Setup and AI Basics — confirm teaching language and approve n0mvcP7FIto
+- Cyber Basics, Law and Lab Setup / Class 02: Lab Setup and AI Basics — confirm teaching language and approve aeXGBxDewCY
 - Cyber Basics, Law and Lab Setup / Cyber Basics, Law and Lab Setup checkpoint — review the draft questions and confirm their educational accuracy.
-- Linux and Networking / Class 03: Linux Basics — missing video.
-- Linux and Networking / Class 04: Text Tools and Windows CLI — missing video.
+- Linux and Networking / Class 03: Linux Basics — review teaching language, topic coverage and playlist quality.
+- Linux and Networking / Class 03: Linux Basics — confirm teaching language and approve 70VDhM9YfoQ
+- Linux and Networking / Class 03: Linux Basics — confirm teaching language and approve IkuPKJmhTi4
+- Linux and Networking / Class 03: Linux Basics — confirm teaching language and approve Oh7yuWVbLNQ
+- Linux and Networking / Class 03: Linux Basics — confirm teaching language and approve iYojIK1173k
+- Linux and Networking / Class 04: Text Tools and Windows CLI — review teaching language, topic coverage and playlist quality.
+- Linux and Networking / Class 04: Text Tools and Windows CLI — confirm teaching language and approve BkCJ-bkNIJU
+- Linux and Networking / Class 04: Text Tools and Windows CLI — confirm teaching language and approve R0wHCuVUQew
+- Linux and Networking / Class 04: Text Tools and Windows CLI — confirm teaching language and approve d8KtzcCRSkQ
 - Linux and Networking / Class 05: Networking Models, IP and DNS — review teaching language, topic coverage and playlist quality.
 - Linux and Networking / Class 05: Networking Models, IP and DNS — confirm teaching language and approve Q2iCBlF5x2o
 - Linux and Networking / Class 05: Networking Models, IP and DNS — confirm teaching language and approve yW_RL_bZG-w
 - Linux and Networking / Class 05: Networking Models, IP and DNS — confirm teaching language and approve qAyVND44jaE
-- Linux and Networking / Class 06: HTTP, TLS and Packets — missing video.
+- Linux and Networking / Class 06: HTTP, TLS and Packets — review teaching language, topic coverage and playlist quality.
+- Linux and Networking / Class 06: HTTP, TLS and Packets — confirm teaching language and approve QSeMT4RK62M
+- Linux and Networking / Class 06: HTTP, TLS and Packets — confirm teaching language and approve rmFX1V49K8U
+- Linux and Networking / Class 06: HTTP, TLS and Packets — confirm teaching language and approve HHWVTv2VTrk
 - Linux and Networking / Linux and Networking checkpoint — review the draft questions and confirm their educational accuracy.
 - OS, Databases, Cloud and VPS / Class 07: Operating Systems and Databases — missing video.
 - OS, Databases, Cloud and VPS / Class 08: Cloud and VPS — missing video.
@@ -699,15 +1037,25 @@ All courses require editorial review. The publication check recomputes the revis
 - Python, Bash and SQL / Class 09: Python Basics — review teaching language, topic coverage and playlist quality.
 - Python, Bash and SQL / Class 09: Python Basics — confirm teaching language and approve JP7ITIXGpHk
 - Python, Bash and SQL / Class 10: Python for Networks — missing video.
-- Python, Bash and SQL / Class 11: Bash and Logs — missing video.
+- Python, Bash and SQL / Class 11: Bash and Logs — review teaching language, topic coverage and playlist quality.
+- Python, Bash and SQL / Class 11: Bash and Logs — confirm teaching language and approve tK9Oc6AEnR4
+- Python, Bash and SQL / Class 11: Bash and Logs — confirm teaching language and approve z27o-pQSAhA
+- Python, Bash and SQL / Class 11: Bash and Logs — confirm teaching language and approve 7epDXc5XyvQ
 - Python, Bash and SQL / Class 12: SQL for Analysts — missing video.
 - Python, Bash and SQL / Foundation Quiz (90% Gate) — review the draft questions and confirm their educational accuracy.
-- Network Security and Vulnerability Assessment / Class 13: Network Defences — missing video.
+- Network Security and Vulnerability Assessment / Class 13: Network Defences — review teaching language, topic coverage and playlist quality.
+- Network Security and Vulnerability Assessment / Class 13: Network Defences — confirm teaching language and approve ikUPiQsy_aE
+- Network Security and Vulnerability Assessment / Class 13: Network Defences — confirm teaching language and approve W04IU02u6Os
+- Network Security and Vulnerability Assessment / Class 13: Network Defences — confirm teaching language and approve zIX_SzezCi0
+- Network Security and Vulnerability Assessment / Class 13: Network Defences — confirm teaching language and approve KxGfGA8B4oE
 - Network Security and Vulnerability Assessment / Class 14: Hardening and Attacks — missing video.
 - Network Security and Vulnerability Assessment / Class 15: Scanning — missing video.
 - Network Security and Vulnerability Assessment / Class 16: Scoring and Findings — missing video.
 - Network Security and Vulnerability Assessment / Network Security and Vulnerability Assessment checkpoint — review the draft questions and confirm their educational accuracy.
-- Web Application Security (OWASP Top 10) / Class 17: HTTP Internals — missing video.
+- Web Application Security (OWASP Top 10) / Class 17: HTTP Internals — review teaching language, topic coverage and playlist quality.
+- Web Application Security (OWASP Top 10) / Class 17: HTTP Internals — confirm teaching language and approve iYM2zFP3Zn0
+- Web Application Security (OWASP Top 10) / Class 17: HTTP Internals — confirm teaching language and approve vAuZwirKjWs
+- Web Application Security (OWASP Top 10) / Class 17: HTTP Internals — confirm teaching language and approve 2QZ3URGEIVE
 - Web Application Security (OWASP Top 10) / Class 18: Burp Suite and OWASP — review teaching language, topic coverage and playlist quality.
 - Web Application Security (OWASP Top 10) / Class 18: Burp Suite and OWASP — confirm teaching language and approve kggXlRIeRgo
 - Web Application Security (OWASP Top 10) / Class 19: SQL Injection — missing video.
@@ -728,7 +1076,10 @@ All courses require editorial review. The publication check recomputes the revis
 - Recon and Bug Bounty / Recon and Bug Bounty checkpoint — review the draft questions and confirm their educational accuracy.
 - Penetration Testing and VAPT Reporting / Class 29: Method and Exploits — missing video.
 - Penetration Testing and VAPT Reporting / Class 30: Metasploit and Evidence — missing video.
-- Penetration Testing and VAPT Reporting / Class 31: Password Cracking — missing video.
+- Penetration Testing and VAPT Reporting / Class 31: Password Cracking — review teaching language, topic coverage and playlist quality.
+- Penetration Testing and VAPT Reporting / Class 31: Password Cracking — confirm teaching language and approve F8a9LynliW8
+- Penetration Testing and VAPT Reporting / Class 31: Password Cracking — confirm teaching language and approve 4-272LqwvNs
+- Penetration Testing and VAPT Reporting / Class 31: Password Cracking — confirm teaching language and approve V405LPqqCCA
 - Penetration Testing and VAPT Reporting / Class 32: Privilege Escalation — review teaching language, topic coverage and playlist quality.
 - Penetration Testing and VAPT Reporting / Class 32: Privilege Escalation — confirm teaching language and approve 6worDOlR-Uc
 - Penetration Testing and VAPT Reporting / Class 32: Privilege Escalation — confirm teaching language and approve DktNUaqzIkU
@@ -741,15 +1092,26 @@ All courses require editorial review. The publication check recomputes the revis
 - SOC, SIEM and EDR / Class 35: SIEM and Endpoints — confirm teaching language and approve F9WvZSrU59A
 - SOC, SIEM and EDR / Class 35: SIEM and Endpoints — confirm teaching language and approve pTvGrj3QOmU
 - SOC, SIEM and EDR / Class 35: SIEM and Endpoints — confirm teaching language and approve 8ZlHOZlNIKk
-- SOC, SIEM and EDR / Class 36: Detection and Triage — missing video.
+- SOC, SIEM and EDR / Class 36: Detection and Triage — review teaching language, topic coverage and playlist quality.
+- SOC, SIEM and EDR / Class 36: Detection and Triage — confirm teaching language and approve 6-o541EAgoE
+- SOC, SIEM and EDR / Class 36: Detection and Triage — confirm teaching language and approve Yxv1suJYMI8
+- SOC, SIEM and EDR / Class 36: Detection and Triage — confirm teaching language and approve jgrET8JYylI
+- SOC, SIEM and EDR / Class 36: Detection and Triage — confirm teaching language and approve i2vOukyPp8c
 - SOC, SIEM and EDR / SOC, SIEM and EDR checkpoint — review the draft questions and confirm their educational accuracy.
 - Incident Response and Purple Team / Class 37: IR, Forensics, Crypto — missing video.
-- Incident Response and Purple Team / Class 38: Purple Team — missing video.
+- Incident Response and Purple Team / Class 38: Purple Team — review teaching language, topic coverage and playlist quality.
+- Incident Response and Purple Team / Class 38: Purple Team — confirm teaching language and approve wU7xaXDupZo
+- Incident Response and Purple Team / Class 38: Purple Team — confirm teaching language and approve GFNiKLVWCh4
+- Incident Response and Purple Team / Class 38: Purple Team — confirm teaching language and approve 7LX_3PZ_2XI
 - Incident Response and Purple Team / Incident Response and Purple Team checkpoint — review the draft questions and confirm their educational accuracy.
-- Cloud Security and DevSecOps / Class 39: IAM — missing video.
+- Cloud Security and DevSecOps / Class 39: IAM — review teaching language, topic coverage and playlist quality.
+- Cloud Security and DevSecOps / Class 39: IAM — confirm teaching language and approve vt5bJlP_mIA
 - Cloud Security and DevSecOps / Class 40: Cloud Misconfigurations — missing video.
 - Cloud Security and DevSecOps / Class 41: Design and Review — missing video.
-- Cloud Security and DevSecOps / Class 42: Security in CI — missing video.
+- Cloud Security and DevSecOps / Class 42: Security in CI — review teaching language, topic coverage and playlist quality.
+- Cloud Security and DevSecOps / Class 42: Security in CI — confirm teaching language and approve _8gC0EGjjko
+- Cloud Security and DevSecOps / Class 42: Security in CI — confirm teaching language and approve nGR8SdKsxu0
+- Cloud Security and DevSecOps / Class 42: Security in CI — confirm teaching language and approve mX7-BpQJnRE
 - Cloud Security and DevSecOps / Defensive & Cloud Quiz (90% Gate) — review the draft questions and confirm their educational accuracy.
 - AI and Agentic AI Security / Class 43: How LLM Apps Break — review teaching language, topic coverage and playlist quality.
 - AI and Agentic AI Security / Class 43: How LLM Apps Break — confirm teaching language and approve EWE7XVUplww
@@ -792,7 +1154,10 @@ All courses require editorial review. The publication check recomputes the revis
 - SQL & PostgreSQL Foundations / Class 04: SQL Joins, Aggregations & CTEs — confirm teaching language and approve E7gQ-PgYkMc
 - SQL & PostgreSQL Foundations / Class 04: SQL Joins, Aggregations & CTEs — confirm teaching language and approve vHYeChEf2lA
 - SQL & PostgreSQL Foundations / Class 04: SQL Joins, Aggregations & CTEs — confirm teaching language and approve Vj6RqA_X-IE
-- SQL & PostgreSQL Foundations / Class 05: PostgreSQL Window Functions & Query Performance — missing video.
+- SQL & PostgreSQL Foundations / Class 05: PostgreSQL Window Functions & Query Performance — review teaching language, topic coverage and playlist quality.
+- SQL & PostgreSQL Foundations / Class 05: PostgreSQL Window Functions & Query Performance — confirm teaching language and approve rIcB4zMYMas
+- SQL & PostgreSQL Foundations / Class 05: PostgreSQL Window Functions & Query Performance — confirm teaching language and approve gFV6QA7bWPQ
+- SQL & PostgreSQL Foundations / Class 05: PostgreSQL Window Functions & Query Performance — confirm teaching language and approve Wb_7U_wehNk
 - SQL & PostgreSQL Foundations / SQL & PostgreSQL Checkpoint — review the draft questions and confirm their educational accuracy.
 - Python EDA & Visualization / Class 06: Python Pandas EDA Workflow — missing video.
 - Python EDA & Visualization / Conceptual Deep Dive: From Raw CSV to Validated Insight — missing video.
@@ -823,8 +1188,15 @@ All courses require editorial review. The publication check recomputes the revis
 - Stacks, Queues & Linked Structures / Class 02: Stacks, Queues & Monotonic Patterns — confirm teaching language and approve yRyumGu_owg
 - Stacks, Queues & Linked Structures / Class 03: Linked Lists & In-Place Reversal — missing video.
 - Stacks, Queues & Linked Structures / Linear Structures Checkpoint — review the draft questions and confirm their educational accuracy.
-- Trees & Graphs / Class 04: Binary Trees, BSTs & Traversals — missing video.
-- Trees & Graphs / Class 05: Graph BFS, DFS & Topological Sort — missing video.
+- Trees & Graphs / Class 04: Binary Trees, BSTs & Traversals — review teaching language, topic coverage and playlist quality.
+- Trees & Graphs / Class 04: Binary Trees, BSTs & Traversals — confirm teaching language and approve e_Wv_pH4Se8
+- Trees & Graphs / Class 04: Binary Trees, BSTs & Traversals — confirm teaching language and approve EPwWrs8OtfI
+- Trees & Graphs / Class 04: Binary Trees, BSTs & Traversals — confirm teaching language and approve SQO6nugxLTk
+- Trees & Graphs / Class 05: Graph BFS, DFS & Topological Sort — review teaching language, topic coverage and playlist quality.
+- Trees & Graphs / Class 05: Graph BFS, DFS & Topological Sort — confirm teaching language and approve k1wraWzqtvQ
+- Trees & Graphs / Class 05: Graph BFS, DFS & Topological Sort — confirm teaching language and approve Q6pP5Bf6QzM
+- Trees & Graphs / Class 05: Graph BFS, DFS & Topological Sort — confirm teaching language and approve ZW3tb6sY5PI
+- Trees & Graphs / Class 05: Graph BFS, DFS & Topological Sort — confirm teaching language and approve EQjwWn-WrdI
 - Trees & Graphs / Trees & Graphs Checkpoint — review the draft questions and confirm their educational accuracy.
 - Dynamic Programming & Interview Week / Class 06: Dynamic Programming Patterns — review teaching language, topic coverage and playlist quality.
 - Dynamic Programming & Interview Week / Class 06: Dynamic Programming Patterns — confirm teaching language and approve 66hDgWottdA
@@ -835,27 +1207,41 @@ All courses require editorial review. The publication check recomputes the revis
 
 - Module 01 (Days 1–7): Thinking in English, Pronunciation & Daily Fluency Habits / Day 01: Why Fluency Is a Habit, Not Perfection — review teaching language, topic coverage and playlist quality.
 - Module 01 (Days 1–7): Thinking in English, Pronunciation & Daily Fluency Habits / Day 01: Why Fluency Is a Habit, Not Perfection — confirm teaching language and approve K_5f8u2eeHE
-- Module 01 (Days 1–7): Thinking in English, Pronunciation & Daily Fluency Habits / Day 02: Sound Map: Vowels & Consonant Clarity — missing video.
+- Module 01 (Days 1–7): Thinking in English, Pronunciation & Daily Fluency Habits / Day 02: Sound Map: Vowels & Consonant Clarity — review teaching language, topic coverage and playlist quality.
+- Module 01 (Days 1–7): Thinking in English, Pronunciation & Daily Fluency Habits / Day 02: Sound Map: Vowels & Consonant Clarity — confirm teaching language and approve jtsvomse_4A
+- Module 01 (Days 1–7): Thinking in English, Pronunciation & Daily Fluency Habits / Day 02: Sound Map: Vowels & Consonant Clarity — confirm teaching language and approve 9E6F57s-V7U
+- Module 01 (Days 1–7): Thinking in English, Pronunciation & Daily Fluency Habits / Day 02: Sound Map: Vowels & Consonant Clarity — confirm teaching language and approve RkVbqGjJxBM
 - Module 01 (Days 1–7): Thinking in English, Pronunciation & Daily Fluency Habits / Day 03: Word Stress, Sentence Stress & Rhythm — review teaching language, topic coverage and playlist quality.
 - Module 01 (Days 1–7): Thinking in English, Pronunciation & Daily Fluency Habits / Day 03: Word Stress, Sentence Stress & Rhythm — confirm teaching language and approve TFkt8aRVpfg
 - Module 01 (Days 1–7): Thinking in English, Pronunciation & Daily Fluency Habits / Day 03: Word Stress, Sentence Stress & Rhythm — confirm teaching language and approve vvdFF5PO1G8
 - Module 01 (Days 1–7): Thinking in English, Pronunciation & Daily Fluency Habits / Day 04: Thinking in English Without Translating — review teaching language, topic coverage and playlist quality.
 - Module 01 (Days 1–7): Thinking in English, Pronunciation & Daily Fluency Habits / Day 04: Thinking in English Without Translating — confirm teaching language and approve ux0AVQyaXqg
 - Module 01 (Days 1–7): Thinking in English, Pronunciation & Daily Fluency Habits / Day 04: Thinking in English Without Translating — confirm teaching language and approve rqhIQvNQ_SU
-- Module 01 (Days 1–7): Thinking in English, Pronunciation & Daily Fluency Habits / Day 05: Daily Fluency Habits & Shadowing Loop — missing video.
+- Module 01 (Days 1–7): Thinking in English, Pronunciation & Daily Fluency Habits / Day 05: Daily Fluency Habits & Shadowing Loop — review teaching language, topic coverage and playlist quality.
+- Module 01 (Days 1–7): Thinking in English, Pronunciation & Daily Fluency Habits / Day 05: Daily Fluency Habits & Shadowing Loop — confirm teaching language and approve szoPFcVl2KU
+- Module 01 (Days 1–7): Thinking in English, Pronunciation & Daily Fluency Habits / Day 05: Daily Fluency Habits & Shadowing Loop — confirm teaching language and approve TlWjfSsd_H8
+- Module 01 (Days 1–7): Thinking in English, Pronunciation & Daily Fluency Habits / Day 05: Daily Fluency Habits & Shadowing Loop — confirm teaching language and approve jEq3GmaUsIY
 - Module 01 (Days 1–7): Thinking in English, Pronunciation & Daily Fluency Habits / Day 06: Chunking & Collocations for Natural Speech — review teaching language, topic coverage and playlist quality.
 - Module 01 (Days 1–7): Thinking in English, Pronunciation & Daily Fluency Habits / Day 06: Chunking & Collocations for Natural Speech — confirm teaching language and approve CxOeZxPHzJA
 - Module 01 (Days 1–7): Thinking in English, Pronunciation & Daily Fluency Habits / Day 06: Chunking & Collocations for Natural Speech — confirm teaching language and approve l19l7Mri6oI
 - Module 01 (Days 1–7): Thinking in English, Pronunciation & Daily Fluency Habits / Day 06: Chunking & Collocations for Natural Speech — confirm teaching language and approve 4CL4jL9dSjE
 - Module 01 (Days 1–7): Thinking in English, Pronunciation & Daily Fluency Habits / Day 07: Pronunciation Polish, Fluency Baseline & Week Review — missing video.
 - Module 01 (Days 1–7): Thinking in English, Pronunciation & Daily Fluency Habits / Module 01 Quiz: Thinking in English, Pronunciation & Daily Fluency Habits (90% Gate) — review the draft questions and confirm their educational accuracy.
-- Module 02 (Days 8–15): Spontaneous Everyday Conversations & Social Ease / Day 08: Greetings, Small Talk & Warm Openers — missing video.
-- Module 02 (Days 8–15): Spontaneous Everyday Conversations & Social Ease / Day 09: Asking & Answering Everyday Questions — missing video.
+- Module 02 (Days 8–15): Spontaneous Everyday Conversations & Social Ease / Day 08: Greetings, Small Talk & Warm Openers — review teaching language, topic coverage and playlist quality.
+- Module 02 (Days 8–15): Spontaneous Everyday Conversations & Social Ease / Day 08: Greetings, Small Talk & Warm Openers — confirm teaching language and approve Yxnvq6dxXXw
+- Module 02 (Days 8–15): Spontaneous Everyday Conversations & Social Ease / Day 08: Greetings, Small Talk & Warm Openers — confirm teaching language and approve dEZkN0_6R1c
+- Module 02 (Days 8–15): Spontaneous Everyday Conversations & Social Ease / Day 09: Asking & Answering Everyday Questions — review teaching language, topic coverage and playlist quality.
+- Module 02 (Days 8–15): Spontaneous Everyday Conversations & Social Ease / Day 09: Asking & Answering Everyday Questions — confirm teaching language and approve 3jQ43BiIbX0
+- Module 02 (Days 8–15): Spontaneous Everyday Conversations & Social Ease / Day 09: Asking & Answering Everyday Questions — confirm teaching language and approve sHMQ6gqHP8Q
+- Module 02 (Days 8–15): Spontaneous Everyday Conversations & Social Ease / Day 09: Asking & Answering Everyday Questions — confirm teaching language and approve exBO-ydJ5D4
 - Module 02 (Days 8–15): Spontaneous Everyday Conversations & Social Ease / Day 10: Describing Your Day & Routines Naturally — missing video.
 - Module 02 (Days 8–15): Spontaneous Everyday Conversations & Social Ease / Day 11: Opinions, Preferences & Polite Disagreement — review teaching language, topic coverage and playlist quality.
 - Module 02 (Days 8–15): Spontaneous Everyday Conversations & Social Ease / Day 11: Opinions, Preferences & Polite Disagreement — confirm teaching language and approve 9ByDByNoml4
 - Module 02 (Days 8–15): Spontaneous Everyday Conversations & Social Ease / Day 11: Opinions, Preferences & Polite Disagreement — confirm teaching language and approve whKyHP5vc3I
-- Module 02 (Days 8–15): Spontaneous Everyday Conversations & Social Ease / Day 12: Making Plans, Invitations & Responding — missing video.
+- Module 02 (Days 8–15): Spontaneous Everyday Conversations & Social Ease / Day 12: Making Plans, Invitations & Responding — review teaching language, topic coverage and playlist quality.
+- Module 02 (Days 8–15): Spontaneous Everyday Conversations & Social Ease / Day 12: Making Plans, Invitations & Responding — confirm teaching language and approve ad-Iczjvys4
+- Module 02 (Days 8–15): Spontaneous Everyday Conversations & Social Ease / Day 12: Making Plans, Invitations & Responding — confirm teaching language and approve uW4UQ4vXCDs
+- Module 02 (Days 8–15): Spontaneous Everyday Conversations & Social Ease / Day 12: Making Plans, Invitations & Responding — confirm teaching language and approve VA5wylFUZmM
 - Module 02 (Days 8–15): Spontaneous Everyday Conversations & Social Ease / Day 13: Social Confidence, Turn-Taking & Repair — missing video.
 - Module 02 (Days 8–15): Spontaneous Everyday Conversations & Social Ease / Day 14: Story Snippets: Sharing Experiences in Conversation — missing video.
 - Module 02 (Days 8–15): Spontaneous Everyday Conversations & Social Ease / Day 15: Everyday Conversation Simulation & Milestone 01 Recording — missing video.
@@ -871,7 +1257,9 @@ All courses require editorial review. The publication check recomputes the revis
 - Module 03 (Days 16–22): Engaging Storytelling & Narrative Fluency / Day 21: Active Listening & Follow-Up Story Questions — missing video.
 - Module 03 (Days 16–22): Engaging Storytelling & Narrative Fluency / Day 22: Storytelling Showcase & Peer Feedback — missing video.
 - Module 03 (Days 16–22): Engaging Storytelling & Narrative Fluency / Module 03 Quiz: Engaging Storytelling & Narrative Fluency (90% Gate) — review the draft questions and confirm their educational accuracy.
-- Module 04 (Days 23–30): Opinions, Debates, Persuasion & Global Accents / Day 23: Signposting Opinions Clearly — missing video.
+- Module 04 (Days 23–30): Opinions, Debates, Persuasion & Global Accents / Day 23: Signposting Opinions Clearly — review teaching language, topic coverage and playlist quality.
+- Module 04 (Days 23–30): Opinions, Debates, Persuasion & Global Accents / Day 23: Signposting Opinions Clearly — confirm teaching language and approve 6J_lfU5jssQ
+- Module 04 (Days 23–30): Opinions, Debates, Persuasion & Global Accents / Day 23: Signposting Opinions Clearly — confirm teaching language and approve H6zzIBa36Mo
 - Module 04 (Days 23–30): Opinions, Debates, Persuasion & Global Accents / Day 24: Compare, Contrast & Evaluate Ideas — missing video.
 - Module 04 (Days 23–30): Opinions, Debates, Persuasion & Global Accents / Day 25: Persuasion, Evidence & Counterarguments — missing video.
 - Module 04 (Days 23–30): Opinions, Debates, Persuasion & Global Accents / Day 26: Debate Practice & Handling Pushback — missing video.
@@ -883,16 +1271,25 @@ All courses require editorial review. The publication check recomputes the revis
 - Module 04 (Days 23–30): Opinions, Debates, Persuasion & Global Accents / Day 29: Listening for Gist, Detail & Inference — missing video.
 - Module 04 (Days 23–30): Opinions, Debates, Persuasion & Global Accents / Day 30: Opinion Debate Showcase & Milestone 02 Recording — missing video.
 - Module 04 (Days 23–30): Opinions, Debates, Persuasion & Global Accents / Module 04 Quiz: Opinions, Debates, Persuasion & Global Accents (90% Gate) — review the draft questions and confirm their educational accuracy.
-- Module 05 (Days 31–37): Phone Calls, Video Meetings & High-Stakes Clarity / Day 31: Phone Calls: Openers, Spelling & Numbers — missing video.
+- Module 05 (Days 31–37): Phone Calls, Video Meetings & High-Stakes Clarity / Day 31: Phone Calls: Openers, Spelling & Numbers — review teaching language, topic coverage and playlist quality.
+- Module 05 (Days 31–37): Phone Calls, Video Meetings & High-Stakes Clarity / Day 31: Phone Calls: Openers, Spelling & Numbers — confirm teaching language and approve GZf30se0ssw
+- Module 05 (Days 31–37): Phone Calls, Video Meetings & High-Stakes Clarity / Day 31: Phone Calls: Openers, Spelling & Numbers — confirm teaching language and approve TeNTh1t7wVo
 - Module 05 (Days 31–37): Phone Calls, Video Meetings & High-Stakes Clarity / Day 32: Clarity on Bad Connections & Rephrasing — missing video.
 - Module 05 (Days 31–37): Phone Calls, Video Meetings & High-Stakes Clarity / Day 33: Video Meetings: Agenda, Updates & Interruptions — missing video.
 - Module 05 (Days 31–37): Phone Calls, Video Meetings & High-Stakes Clarity / Day 34: Presenting Numbers, Data & Updates Concisely — missing video.
-- Module 05 (Days 31–37): Phone Calls, Video Meetings & High-Stakes Clarity / Day 35: High-Stakes Clarity: Requests, Deadlines & Follow-Ups — missing video.
+- Module 05 (Days 31–37): Phone Calls, Video Meetings & High-Stakes Clarity / Day 35: High-Stakes Clarity: Requests, Deadlines & Follow-Ups — review teaching language, topic coverage and playlist quality.
+- Module 05 (Days 31–37): Phone Calls, Video Meetings & High-Stakes Clarity / Day 35: High-Stakes Clarity: Requests, Deadlines & Follow-Ups — confirm teaching language and approve 8jQbp0y14-w
+- Module 05 (Days 31–37): Phone Calls, Video Meetings & High-Stakes Clarity / Day 35: High-Stakes Clarity: Requests, Deadlines & Follow-Ups — confirm teaching language and approve ulNDOyx3KrA
 - Module 05 (Days 31–37): Phone Calls, Video Meetings & High-Stakes Clarity / Day 36: Handling Problems, Complaints & Solutions — missing video.
-- Module 05 (Days 31–37): Phone Calls, Video Meetings & High-Stakes Clarity / Day 37: Mock Phone Call & Meeting Simulation — missing video.
+- Module 05 (Days 31–37): Phone Calls, Video Meetings & High-Stakes Clarity / Day 37: Mock Phone Call & Meeting Simulation — review teaching language, topic coverage and playlist quality.
+- Module 05 (Days 31–37): Phone Calls, Video Meetings & High-Stakes Clarity / Day 37: Mock Phone Call & Meeting Simulation — confirm teaching language and approve AUZNmbKoKoE
+- Module 05 (Days 31–37): Phone Calls, Video Meetings & High-Stakes Clarity / Day 37: Mock Phone Call & Meeting Simulation — confirm teaching language and approve CPb_-66IAGA
 - Module 05 (Days 31–37): Phone Calls, Video Meetings & High-Stakes Clarity / Module 05 Quiz: Phone Calls, Video Meetings & High-Stakes Clarity (90% Gate) — review the draft questions and confirm their educational accuracy.
-- Module 06 (Days 38–45): Idiomatic Fluency, Cultural Nuance & Persuasive Writing / Day 38: Everyday Idioms & Natural Expressions — missing video.
-- Module 06 (Days 38–45): Idiomatic Fluency, Cultural Nuance & Persuasive Writing / Day 39: Phrasal Verbs for Daily & Professional Life — missing video.
+- Module 06 (Days 38–45): Idiomatic Fluency, Cultural Nuance & Persuasive Writing / Day 38: Everyday Idioms & Natural Expressions — review teaching language, topic coverage and playlist quality.
+- Module 06 (Days 38–45): Idiomatic Fluency, Cultural Nuance & Persuasive Writing / Day 38: Everyday Idioms & Natural Expressions — confirm teaching language and approve 8qXHgu0phJ0
+- Module 06 (Days 38–45): Idiomatic Fluency, Cultural Nuance & Persuasive Writing / Day 38: Everyday Idioms & Natural Expressions — confirm teaching language and approve Yp1vr5OF_vE
+- Module 06 (Days 38–45): Idiomatic Fluency, Cultural Nuance & Persuasive Writing / Day 39: Phrasal Verbs for Daily & Professional Life — review teaching language, topic coverage and playlist quality.
+- Module 06 (Days 38–45): Idiomatic Fluency, Cultural Nuance & Persuasive Writing / Day 39: Phrasal Verbs for Daily & Professional Life — confirm teaching language and approve ORHniANns7k
 - Module 06 (Days 38–45): Idiomatic Fluency, Cultural Nuance & Persuasive Writing / Day 40: Cultural Nuance, Politeness & Register — missing video.
 - Module 06 (Days 38–45): Idiomatic Fluency, Cultural Nuance & Persuasive Writing / Day 41: Persuasive Email & Message Writing — missing video.
 - Module 06 (Days 38–45): Idiomatic Fluency, Cultural Nuance & Persuasive Writing / Day 42: Storytelling in Writing & Personal Brand Posts — missing video.
@@ -904,7 +1301,8 @@ All courses require editorial review. The publication check recomputes the revis
 - Module 07 (Days 46–52): Presentations, Interviews & Spontaneous Q&A / Day 47: Structuring Talks with Signposts & Transitions — missing video.
 - Module 07 (Days 46–52): Presentations, Interviews & Spontaneous Q&A / Day 48: Slide Speak & Data Storytelling — missing video.
 - Module 07 (Days 46–52): Presentations, Interviews & Spontaneous Q&A / Day 49: Interview Introductions & STAR Stories — missing video.
-- Module 07 (Days 46–52): Presentations, Interviews & Spontaneous Q&A / Day 50: Behavioral & Situational Interview Answers — missing video.
+- Module 07 (Days 46–52): Presentations, Interviews & Spontaneous Q&A / Day 50: Behavioral & Situational Interview Answers — review teaching language, topic coverage and playlist quality.
+- Module 07 (Days 46–52): Presentations, Interviews & Spontaneous Q&A / Day 50: Behavioral & Situational Interview Answers — confirm teaching language and approve ZQoybMUt2_0
 - Module 07 (Days 46–52): Presentations, Interviews & Spontaneous Q&A / Day 51: Spontaneous Q&A & Thinking on Your Feet — missing video.
 - Module 07 (Days 46–52): Presentations, Interviews & Spontaneous Q&A / Day 52: Presentation + Interview Simulation — missing video.
 - Module 07 (Days 46–52): Presentations, Interviews & Spontaneous Q&A / Module 07 Quiz: Presentations, Interviews & Spontaneous Q&A (90% Gate) — review the draft questions and confirm their educational accuracy.
@@ -913,7 +1311,9 @@ All courses require editorial review. The publication check recomputes the revis
 - Module 08 (Days 53–60): All-Round Natural Fluency Mastery & Graduation Capstone / Day 54: Speed, Flow & Reducing Fillers — confirm teaching language and approve U_Oz1wLKCDg
 - Module 08 (Days 53–60): All-Round Natural Fluency Mastery & Graduation Capstone / Day 54: Speed, Flow & Reducing Fillers — confirm teaching language and approve wJHXHbqOfLA
 - Module 08 (Days 53–60): All-Round Natural Fluency Mastery & Graduation Capstone / Day 55: Natural Pronunciation in Long Speech — missing video.
-- Module 08 (Days 53–60): All-Round Natural Fluency Mastery & Graduation Capstone / Day 56: Social & Professional Roleplay Marathon — missing video.
+- Module 08 (Days 53–60): All-Round Natural Fluency Mastery & Graduation Capstone / Day 56: Social & Professional Roleplay Marathon — review teaching language, topic coverage and playlist quality.
+- Module 08 (Days 53–60): All-Round Natural Fluency Mastery & Graduation Capstone / Day 56: Social & Professional Roleplay Marathon — confirm teaching language and approve 3UQsFsc66yg
+- Module 08 (Days 53–60): All-Round Natural Fluency Mastery & Graduation Capstone / Day 56: Social & Professional Roleplay Marathon — confirm teaching language and approve ApI1rroJNeg
 - Module 08 (Days 53–60): All-Round Natural Fluency Mastery & Graduation Capstone / Day 57: Thinking in English Under Pressure — missing video.
 - Module 08 (Days 53–60): All-Round Natural Fluency Mastery & Graduation Capstone / Day 58: Global Communication & Accent Flexibility — missing video.
 - Module 08 (Days 53–60): All-Round Natural Fluency Mastery & Graduation Capstone / Day 59: Final Fluency Audit & Showcase Rehearsal — missing video.
@@ -924,9 +1324,15 @@ All courses require editorial review. The publication check recomputes the revis
 
 - Getting Ready to Build / Class 01: Engineering Mindset & The New Era of Software Development — missing video.
 - Getting Ready to Build / Class 02: FDE, GTM Engineering Mindset & AI-Native Development Environment — missing video.
-- Getting Ready to Build / Class 03: AI Coding Agent Fundamentals, Developer Tools, Git/GitHub & First Deployment — missing video.
+- Getting Ready to Build / Class 03: AI Coding Agent Fundamentals, Developer Tools, Git/GitHub & First Deployment — review teaching language, topic coverage and playlist quality.
+- Getting Ready to Build / Class 03: AI Coding Agent Fundamentals, Developer Tools, Git/GitHub & First Deployment — confirm teaching language and approve EH5jx5qPabU
+- Getting Ready to Build / Class 03: AI Coding Agent Fundamentals, Developer Tools, Git/GitHub & First Deployment — confirm teaching language and approve vA5TTz6BXhY
+- Getting Ready to Build / Class 03: AI Coding Agent Fundamentals, Developer Tools, Git/GitHub & First Deployment — confirm teaching language and approve Rv6UFGNmNZg
 - Getting Ready to Build / Getting Ready to Build checkpoint — review the draft questions and confirm their educational accuracy.
-- Software Engineering Fundamentals / Class 04: Core Software Fundamentals & Software Interface Structure — missing video.
+- Software Engineering Fundamentals / Class 04: Core Software Fundamentals & Software Interface Structure — review teaching language, topic coverage and playlist quality.
+- Software Engineering Fundamentals / Class 04: Core Software Fundamentals & Software Interface Structure — confirm teaching language and approve wgwi8mt8sCI
+- Software Engineering Fundamentals / Class 04: Core Software Fundamentals & Software Interface Structure — confirm teaching language and approve qSNUi7pRmWg
+- Software Engineering Fundamentals / Class 04: Core Software Fundamentals & Software Interface Structure — confirm teaching language and approve j8bK3rwKsng
 - Software Engineering Fundamentals / Class 05: Interface Design, Responsive Layouts, Flexbox/Grid & Tailwind CSS — review teaching language, topic coverage and playlist quality.
 - Software Engineering Fundamentals / Class 05: Interface Design, Responsive Layouts, Flexbox/Grid & Tailwind CSS — confirm teaching language and approve H_kSd4kn0E8
 - Software Engineering Fundamentals / Class 05: Interface Design, Responsive Layouts, Flexbox/Grid & Tailwind CSS — confirm teaching language and approve bCoGSt9zn4Y
@@ -949,7 +1355,11 @@ All courses require editorial review. The publication check recomputes the revis
 - Interactive Software Engineering / Class 11: Component-Based Development with React, Event Handling & Interactive Forms — confirm teaching language and approve 1KH5JCuKas0
 - Interactive Software Engineering / Class 12: REST API Integration, Data Flow, AI-Assisted Components, Project & Deployment — missing video.
 - Interactive Software Engineering / Interactive Software Engineering checkpoint — review the draft questions and confirm their educational accuracy.
-- AI-Native Engineering: Build Almost Anything / Class 13: Agentic Development Environment & Context Management — missing video.
+- AI-Native Engineering: Build Almost Anything / Class 13: Agentic Development Environment & Context Management — review teaching language, topic coverage and playlist quality.
+- AI-Native Engineering: Build Almost Anything / Class 13: Agentic Development Environment & Context Management — confirm teaching language and approve 7CKeFTbAxnE
+- AI-Native Engineering: Build Almost Anything / Class 13: Agentic Development Environment & Context Management — confirm teaching language and approve IS_y40zY-hc
+- AI-Native Engineering: Build Almost Anything / Class 13: Agentic Development Environment & Context Management — confirm teaching language and approve ymXswj3EcFc
+- AI-Native Engineering: Build Almost Anything / Class 13: Agentic Development Environment & Context Management — confirm teaching language and approve iCGrKFH2oeo
 - AI-Native Engineering: Build Almost Anything / Class 14: Specification-Driven Development, Requirements & Task-Sized Prompting — review teaching language, topic coverage and playlist quality.
 - AI-Native Engineering: Build Almost Anything / Class 14: Specification-Driven Development, Requirements & Task-Sized Prompting — confirm teaching language and approve 9MImID9o8MQ
 - AI-Native Engineering: Build Almost Anything / Class 14: Specification-Driven Development, Requirements & Task-Sized Prompting — confirm teaching language and approve HLfeqYsk7vg
@@ -960,12 +1370,18 @@ All courses require editorial review. The publication check recomputes the revis
 - Full-Cycle Feature Development / Class 16: Next.js Architecture, Routing, Rendering & Data Fetching — confirm teaching language and approve ZVnjOPwW4ZA
 - Full-Cycle Feature Development / Class 16: Next.js Architecture, Routing, Rendering & Data Fetching — confirm teaching language and approve gSSsZReIFRk
 - Full-Cycle Feature Development / Class 16: Next.js Architecture, Routing, Rendering & Data Fetching — confirm teaching language and approve 9Ge9Wi99z3Q
-- Full-Cycle Feature Development / Class 17: UI Integration, shadcn/ui, Authentication & BetterAuth OAuth — missing video.
+- Full-Cycle Feature Development / Class 17: UI Integration, shadcn/ui, Authentication & BetterAuth OAuth — review teaching language, topic coverage and playlist quality.
+- Full-Cycle Feature Development / Class 17: UI Integration, shadcn/ui, Authentication & BetterAuth OAuth — confirm teaching language and approve R80lT3GeXvI
+- Full-Cycle Feature Development / Class 17: UI Integration, shadcn/ui, Authentication & BetterAuth OAuth — confirm teaching language and approve wcTzlJi2Oz4
+- Full-Cycle Feature Development / Class 17: UI Integration, shadcn/ui, Authentication & BetterAuth OAuth — confirm teaching language and approve wd1wt2d0eus
 - Full-Cycle Feature Development / Class 18: Specification-to-Deployment Workflow & Full-Cycle Development Project — missing video.
 - Full-Cycle Feature Development / Full-Cycle Feature Development checkpoint — review the draft questions and confirm their educational accuracy.
 - Backend Engineering with Python & FastAPI / Class 19: Python Programming, Data Structures, Control Flow & Functions — review teaching language, topic coverage and playlist quality.
 - Backend Engineering with Python & FastAPI / Class 19: Python Programming, Data Structures, Control Flow & Functions — confirm teaching language and approve Rl0ludWTLxs
-- Backend Engineering with Python & FastAPI / Class 20: Functions, Modules, Exception Handling, Data Processing & Virtual Environments — missing video.
+- Backend Engineering with Python & FastAPI / Class 20: Functions, Modules, Exception Handling, Data Processing & Virtual Environments — review teaching language, topic coverage and playlist quality.
+- Backend Engineering with Python & FastAPI / Class 20: Functions, Modules, Exception Handling, Data Processing & Virtual Environments — confirm teaching language and approve V_NXT2-QIlE
+- Backend Engineering with Python & FastAPI / Class 20: Functions, Modules, Exception Handling, Data Processing & Virtual Environments — confirm teaching language and approve MrVCZixK154
+- Backend Engineering with Python & FastAPI / Class 20: Functions, Modules, Exception Handling, Data Processing & Virtual Environments — confirm teaching language and approve SO7m7nod0ts
 - Backend Engineering with Python & FastAPI / Class 21: FastAPI, REST API Design, Pydantic Validation & CRUD Testing — review teaching language, topic coverage and playlist quality.
 - Backend Engineering with Python & FastAPI / Class 21: FastAPI, REST API Design, Pydantic Validation & CRUD Testing — confirm teaching language and approve 7AMjmCTumuo
 - Backend Engineering with Python & FastAPI / Class 21: FastAPI, REST API Design, Pydantic Validation & CRUD Testing — confirm teaching language and approve VyoGAoxQhxM
@@ -973,7 +1389,12 @@ All courses require editorial review. The publication check recomputes the revis
 - Backend Engineering with Python & FastAPI / Backend Engineering with Python & FastAPI checkpoint — review the draft questions and confirm their educational accuracy.
 - Database Engineering & Security / Class 22: SQL, Relational Database Design, Normalization & Advanced Queries — review teaching language, topic coverage and playlist quality.
 - Database Engineering & Security / Class 22: SQL, Relational Database Design, Normalization & Advanced Queries — confirm teaching language and approve oqRU2So6Z2Y
-- Database Engineering & Security / Class 23: PostgreSQL, Supabase, API Security, JWT, Auth/RBAC & Transactions — missing video.
+- Database Engineering & Security / Class 23: PostgreSQL, Supabase, API Security, JWT, Auth/RBAC & Transactions — review teaching language, topic coverage and playlist quality.
+- Database Engineering & Security / Class 23: PostgreSQL, Supabase, API Security, JWT, Auth/RBAC & Transactions — confirm teaching language and approve dR9czWjUfck
+- Database Engineering & Security / Class 23: PostgreSQL, Supabase, API Security, JWT, Auth/RBAC & Transactions — confirm teaching language and approve C9kJwxhdw9A
+- Database Engineering & Security / Class 23: PostgreSQL, Supabase, API Security, JWT, Auth/RBAC & Transactions — confirm teaching language and approve Go4wYJJhR3k
+- Database Engineering & Security / Class 23: PostgreSQL, Supabase, API Security, JWT, Auth/RBAC & Transactions — confirm teaching language and approve UwjScniVGlw
+- Database Engineering & Security / Class 23: PostgreSQL, Supabase, API Security, JWT, Auth/RBAC & Transactions — confirm teaching language and approve DvJq4L41ru0
 - Database Engineering & Security / Class 24: CI/CD Pipeline Fundamentals & Backend Deployment — review teaching language, topic coverage and playlist quality.
 - Database Engineering & Security / Class 24: CI/CD Pipeline Fundamentals & Backend Deployment — confirm teaching language and approve WbRDkJ4lPdY
 - Database Engineering & Security / Backend 90% Quiz Gate — review the draft questions and confirm their educational accuracy.
@@ -981,13 +1402,19 @@ All courses require editorial review. The publication check recomputes the revis
 - Applied AI Engineering & Integrations / Class 25: LLMs, AI APIs, Model Selection, Context Engineering & Structured Outputs — confirm teaching language and approve qvTvXpz6gGc
 - Applied AI Engineering & Integrations / Class 25: LLMs, AI APIs, Model Selection, Context Engineering & Structured Outputs — confirm teaching language and approve ajphjZ3Faaw
 - Applied AI Engineering & Integrations / Class 25: LLMs, AI APIs, Model Selection, Context Engineering & Structured Outputs — confirm teaching language and approve 2yi4mAN3CtE
-- Applied AI Engineering & Integrations / Class 26: AI Feature Engineering, RAG/Embeddings, Semantic Search & Function Calling — missing video.
+- Applied AI Engineering & Integrations / Class 26: AI Feature Engineering, RAG/Embeddings, Semantic Search & Function Calling — review teaching language, topic coverage and playlist quality.
+- Applied AI Engineering & Integrations / Class 26: AI Feature Engineering, RAG/Embeddings, Semantic Search & Function Calling — confirm teaching language and approve hW13pWkh2tA
+- Applied AI Engineering & Integrations / Class 26: AI Feature Engineering, RAG/Embeddings, Semantic Search & Function Calling — confirm teaching language and approve 2Z5rO2lsig0
+- Applied AI Engineering & Integrations / Class 26: AI Feature Engineering, RAG/Embeddings, Semantic Search & Function Calling — confirm teaching language and approve gMeTK6zzaO4
 - Applied AI Engineering & Integrations / Class 27: AI Evaluation, Guardrails, Third-Party APIs, Webhooks & n8n Automation — review teaching language, topic coverage and playlist quality.
 - Applied AI Engineering & Integrations / Class 27: AI Evaluation, Guardrails, Third-Party APIs, Webhooks & n8n Automation — confirm teaching language and approve iIVZemULfrc
 - Applied AI Engineering & Integrations / Class 27: AI Evaluation, Guardrails, Third-Party APIs, Webhooks & n8n Automation — confirm teaching language and approve YY-egxTQirA
 - Applied AI Engineering & Integrations / Class 27: AI Evaluation, Guardrails, Third-Party APIs, Webhooks & n8n Automation — confirm teaching language and approve 6CNpkQ2Lzv0
 - Applied AI Engineering & Integrations / Applied AI Engineering & Integrations checkpoint — review the draft questions and confirm their educational accuracy.
-- Business Discovery & Solution Architecture / Class 28: Business & Customer Understanding, Business Models & Process Mapping — missing video.
+- Business Discovery & Solution Architecture / Class 28: Business & Customer Understanding, Business Models & Process Mapping — review teaching language, topic coverage and playlist quality.
+- Business Discovery & Solution Architecture / Class 28: Business & Customer Understanding, Business Models & Process Mapping — confirm teaching language and approve aytjMNt5W80
+- Business Discovery & Solution Architecture / Class 28: Business & Customer Understanding, Business Models & Process Mapping — confirm teaching language and approve L2aL8b6fGvg
+- Business Discovery & Solution Architecture / Class 28: Business & Customer Understanding, Business Models & Process Mapping — confirm teaching language and approve uIr34cmUtMM
 - Business Discovery & Solution Architecture / Class 29: Discovery Calls, Requirements Engineering, Scoping & Solution Architecture — missing video.
 - Business Discovery & Solution Architecture / Class 30: MVP Planning, SDLC, Proposals, Prototyping, Demos & Client Communication — missing video.
 - Business Discovery & Solution Architecture / Business Discovery & Solution Architecture checkpoint — review the draft questions and confirm their educational accuracy.
@@ -998,8 +1425,12 @@ All courses require editorial review. The publication check recomputes the revis
 
 ### PL-FIN-101
 
-- Foundations / Class 01: Financial Modelling & Excel for Finance — missing video.
-- Foundations / Class 02: DSE Financial Statement Mapping & Accounting Foundations — missing video.
+- Foundations / Class 01: Financial Modelling & Excel for Finance — review teaching language, topic coverage and playlist quality.
+- Foundations / Class 01: Financial Modelling & Excel for Finance — confirm teaching language and approve n0SEmyAwIM8
+- Foundations / Class 01: Financial Modelling & Excel for Finance — confirm teaching language and approve lDQL-JY7d38
+- Foundations / Class 01: Financial Modelling & Excel for Finance — confirm teaching language and approve v4i-2VffVZQ
+- Foundations / Class 02: DSE Financial Statement Mapping & Accounting Foundations — review teaching language, topic coverage and playlist quality.
+- Foundations / Class 02: DSE Financial Statement Mapping & Accounting Foundations — confirm teaching language and approve Rmi9fwkJjHw
 - Foundations / Class 03: Building an Integrated 3-Statement Model — review teaching language, topic coverage and playlist quality.
 - Foundations / Class 03: Building an Integrated 3-Statement Model — confirm teaching language and approve UMYDxmiVin4
 - Foundations / Class 03: Building an Integrated 3-Statement Model — confirm teaching language and approve 1KvrQOQPCDI
@@ -1011,7 +1442,10 @@ All courses require editorial review. The publication check recomputes the revis
 - Valuation / Class 05: DCF Foundations & Free Cash Flow Forecasting — confirm teaching language and approve VqfJX4hcdnU
 - Valuation / Class 05: DCF Foundations & Free Cash Flow Forecasting — confirm teaching language and approve 8_qzPEnHZZI
 - Valuation / Class 05: DCF Foundations & Free Cash Flow Forecasting — confirm teaching language and approve M8cuAJYYnTM
-- Valuation / Class 06: Bangladesh (BD) WACC & Cost of Capital Modelling — missing video.
+- Valuation / Class 06: Bangladesh (BD) WACC & Cost of Capital Modelling — review teaching language, topic coverage and playlist quality.
+- Valuation / Class 06: Bangladesh (BD) WACC & Cost of Capital Modelling — confirm teaching language and approve oeRtLInQTAM
+- Valuation / Class 06: Bangladesh (BD) WACC & Cost of Capital Modelling — confirm teaching language and approve 6vmtEv22Jko
+- Valuation / Class 06: Bangladesh (BD) WACC & Cost of Capital Modelling — confirm teaching language and approve vWEYtRMkmvA
 - Valuation / Class 07: DSE Comparable Companies & Market Multiples — missing video.
 - Valuation / Class 08: Football Field Valuation & Investment Memo Deck — review teaching language, topic coverage and playlist quality.
 - Valuation / Class 08: Football Field Valuation & Investment Memo Deck — confirm teaching language and approve o3KtjjJsB1w
@@ -1022,9 +1456,18 @@ All courses require editorial review. The publication check recomputes the revis
 - FP&A / Class 09: FP&A Planning, Budgeting & Variance Analysis — confirm teaching language and approve qc9JqTEH5p4
 - FP&A / Class 09: FP&A Planning, Budgeting & Variance Analysis — confirm teaching language and approve HPDBgabluLM
 - FP&A / Class 09: FP&A Planning, Budgeting & Variance Analysis — confirm teaching language and approve 4loX4CYyNBQ
-- FP&A / Class 10: Capex Feasibility & Project Financial Evaluation — missing video.
+- FP&A / Class 10: Capex Feasibility & Project Financial Evaluation — review teaching language, topic coverage and playlist quality.
+- FP&A / Class 10: Capex Feasibility & Project Financial Evaluation — confirm teaching language and approve JDdLdAUY-vc
+- FP&A / Class 10: Capex Feasibility & Project Financial Evaluation — confirm teaching language and approve qoFM--4khxw
+- FP&A / Class 10: Capex Feasibility & Project Financial Evaluation — confirm teaching language and approve pz2hF0_ygm4
 - FP&A / Class 11: Annual Budget Consolidation & Management Reporting — missing video.
-- FP&A / Class 12: FP&A Annual Cycle & Capstone — missing video.
+- FP&A / Class 12: FP&A Annual Cycle & Capstone — review teaching language, topic coverage and playlist quality.
+- FP&A / Class 12: FP&A Annual Cycle & Capstone — confirm teaching language and approve 2UV5XGf6na4
+- FP&A / Class 12: FP&A Annual Cycle & Capstone — confirm teaching language and approve 8LAEp8Q8LyE
+- FP&A / Class 12: FP&A Annual Cycle & Capstone — confirm teaching language and approve VggMfbdAh9E
+- FP&A / Class 12: FP&A Annual Cycle & Capstone — confirm teaching language and approve eiTXzaUlzJ4
+- FP&A / Class 12: FP&A Annual Cycle & Capstone — confirm teaching language and approve uuSQjZtoU-8
+- FP&A / Class 12: FP&A Annual Cycle & Capstone — confirm teaching language and approve N91AXV7LMrg
 - FP&A / Module 3 Quiz: FP&A — review the draft questions and confirm their educational accuracy.
 
 ### PL-FSAI-201
@@ -1034,12 +1477,19 @@ All courses require editorial review. The publication check recomputes the revis
 - TypeScript Architecture & Node APIs / TypeScript Backend Checkpoint — review the draft questions and confirm their educational accuracy.
 - Express APIs, Validation & Error Contracts / Class 02: Express APIs, Validation & Error Contracts — missing video.
 - Express APIs, Validation & Error Contracts / API Design Checkpoint — review the draft questions and confirm their educational accuracy.
-- PostgreSQL & Drizzle Data Layer / Class 03: Relational Modeling & Drizzle Migrations — missing video.
+- PostgreSQL & Drizzle Data Layer / Class 03: Relational Modeling & Drizzle Migrations — review teaching language, topic coverage and playlist quality.
+- PostgreSQL & Drizzle Data Layer / Class 03: Relational Modeling & Drizzle Migrations — confirm teaching language and approve rBPQ5fg_kiY
+- PostgreSQL & Drizzle Data Layer / Class 03: Relational Modeling & Drizzle Migrations — confirm teaching language and approve vLze97zZKsU
+- PostgreSQL & Drizzle Data Layer / Class 03: Relational Modeling & Drizzle Migrations — confirm teaching language and approve hIYNOiZXQ7Y
+- PostgreSQL & Drizzle Data Layer / Class 03: Relational Modeling & Drizzle Migrations — confirm teaching language and approve bb5r5a9LCak
 - PostgreSQL & Drizzle Data Layer / Class 04: Transactions, Indexes & Query Tuning — missing video.
 - PostgreSQL & Drizzle Data Layer / Data Layer Checkpoint — review the draft questions and confirm their educational accuracy.
 - Auth, Sessions & Multi-Tenancy / Class 05: Sessions, OAuth & Tenant Isolation — missing video.
 - Auth, Sessions & Multi-Tenancy / Auth & Tenancy Checkpoint — review the draft questions and confirm their educational accuracy.
-- Next.js, Streaming UI & AI Integration / Class 06: Next.js App Router & Streaming UI — missing video.
+- Next.js, Streaming UI & AI Integration / Class 06: Next.js App Router & Streaming UI — review teaching language, topic coverage and playlist quality.
+- Next.js, Streaming UI & AI Integration / Class 06: Next.js App Router & Streaming UI — confirm teaching language and approve jZInNd6djz4
+- Next.js, Streaming UI & AI Integration / Class 06: Next.js App Router & Streaming UI — confirm teaching language and approve ipmfUw8I2qc
+- Next.js, Streaming UI & AI Integration / Class 06: Next.js App Router & Streaming UI — confirm teaching language and approve 27Uj6BeIDV0
 - Next.js, Streaming UI & AI Integration / Conceptual Deep Dive: Designing RAG Pipelines & Tool Calling — missing video.
 - Next.js, Streaming UI & AI Integration / Class 07: AI SDK Integration with BYOK Failover — missing video.
 - Next.js, Streaming UI & AI Integration / AI RAG Checkpoint — review the draft questions and confirm their educational accuracy.
@@ -1049,17 +1499,97 @@ All courses require editorial review. The publication check recomputes the revis
 - Deployment, CI/CD & Capstone / Class 08: Docker, NGINX, CI/CD & Observability — confirm teaching language and approve Oh7yIKH2JGI
 - Deployment, CI/CD & Capstone / Deployment, CI/CD & Capstone checkpoint — review the draft questions and confirm their educational accuracy.
 - System Design & Testing Elective / Bonus Class: System Design for AI Products — missing video.
-- System Design & Testing Elective / Bonus Class: Testing Strategy & Quality Gates — missing video.
+- System Design & Testing Elective / Bonus Class: Testing Strategy & Quality Gates — review teaching language, topic coverage and playlist quality.
+- System Design & Testing Elective / Bonus Class: Testing Strategy & Quality Gates — confirm teaching language and approve r9HdJ8P6GQI
+- System Design & Testing Elective / Bonus Class: Testing Strategy & Quality Gates — confirm teaching language and approve F6rv0ZSmmbs
+- System Design & Testing Elective / Bonus Class: Testing Strategy & Quality Gates — confirm teaching language and approve xayF1JzrvUY
 - System Design & Testing Elective / System Design & Testing Elective checkpoint — review the draft questions and confirm their educational accuracy.
+
+### PL-LC-201
+
+- Arrays, Hashing, Two Pointers & Sliding Window / Class 01: Arrays, Hashing & Frequency Maps — review teaching language, topic coverage and playlist quality.
+- Arrays, Hashing, Two Pointers & Sliding Window / Class 01: Arrays, Hashing & Frequency Maps — confirm teaching language and approve IiDuXLqV6e4
+- Arrays, Hashing, Two Pointers & Sliding Window / Class 02: Two Pointers & Sliding Window Patterns — review teaching language, topic coverage and playlist quality.
+- Arrays, Hashing, Two Pointers & Sliding Window / Class 02: Two Pointers & Sliding Window Patterns — confirm teaching language and approve T8rD7XbUCLI
+- Arrays, Hashing, Two Pointers & Sliding Window / Class 02: Two Pointers & Sliding Window Patterns — confirm teaching language and approve U2ppEzBaMck
+- Arrays, Hashing, Two Pointers & Sliding Window / Class 02: Two Pointers & Sliding Window Patterns — confirm teaching language and approve 3E4JBHSLpYk
+- Arrays, Hashing, Two Pointers & Sliding Window / Class 02: Two Pointers & Sliding Window Patterns — confirm teaching language and approve E2-heUEnZKU
+- Arrays, Hashing, Two Pointers & Sliding Window / Arrays, Hashing, Two Pointers & Sliding Window checkpoint — review the draft questions and confirm their educational accuracy.
+- Stack, Binary Search & Linked Lists / Class 03: Stack & Monotonic Stack Patterns — review teaching language, topic coverage and playlist quality.
+- Stack, Binary Search & Linked Lists / Class 03: Stack & Monotonic Stack Patterns — confirm teaching language and approve RfMroCV17-4
+- Stack, Binary Search & Linked Lists / Class 03: Stack & Monotonic Stack Patterns — confirm teaching language and approve mcOXqqX6D54
+- Stack, Binary Search & Linked Lists / Class 03: Stack & Monotonic Stack Patterns — confirm teaching language and approve iQDJgmXVNYk
+- Stack, Binary Search & Linked Lists / Class 03: Stack & Monotonic Stack Patterns — confirm teaching language and approve Bzat9vgD0fs
+- Stack, Binary Search & Linked Lists / Class 04: Binary Search on Sorted Arrays & Answer Spaces — review teaching language, topic coverage and playlist quality.
+- Stack, Binary Search & Linked Lists / Class 04: Binary Search on Sorted Arrays & Answer Spaces — confirm teaching language and approve lFq5mYUWEBk
+- Stack, Binary Search & Linked Lists / Class 04: Binary Search on Sorted Arrays & Answer Spaces — confirm teaching language and approve 9ZbB397jU4k
+- Stack, Binary Search & Linked Lists / Class 04: Binary Search on Sorted Arrays & Answer Spaces — confirm teaching language and approve wvcQg43_V8U
+- Stack, Binary Search & Linked Lists / Class 05: Linked Lists, Fast-Slow Pointers & LRU Cache — review teaching language, topic coverage and playlist quality.
+- Stack, Binary Search & Linked Lists / Class 05: Linked Lists, Fast-Slow Pointers & LRU Cache — confirm teaching language and approve MHf6awe89xw
+- Stack, Binary Search & Linked Lists / Class 05: Linked Lists, Fast-Slow Pointers & LRU Cache — confirm teaching language and approve q570bKdrnlw
+- Stack, Binary Search & Linked Lists / Class 05: Linked Lists, Fast-Slow Pointers & LRU Cache — confirm teaching language and approve qp8u-frRAnU
+- Stack, Binary Search & Linked Lists / Stack, Binary Search & Linked Lists checkpoint — review the draft questions and confirm their educational accuracy.
+- Trees, Tries & Heaps / Priority Queues / Class 06: Binary Trees, BSTs & Recursive Traversals — review teaching language, topic coverage and playlist quality.
+- Trees, Tries & Heaps / Priority Queues / Class 06: Binary Trees, BSTs & Recursive Traversals — confirm teaching language and approve 80Zug6D1_r4
+- Trees, Tries & Heaps / Priority Queues / Class 06: Binary Trees, BSTs & Recursive Traversals — confirm teaching language and approve Oa4Srx9mDqs
+- Trees, Tries & Heaps / Priority Queues / Class 06: Binary Trees, BSTs & Recursive Traversals — confirm teaching language and approve _-QHfMDde90
+- Trees, Tries & Heaps / Priority Queues / Class 06: Binary Trees, BSTs & Recursive Traversals — confirm teaching language and approve FPu9Uld7W-E
+- Trees, Tries & Heaps / Priority Queues / Class 07: Tries (Prefix Trees) & Heap / Priority Queue Patterns — review teaching language, topic coverage and playlist quality.
+- Trees, Tries & Heaps / Priority Queues / Class 07: Tries (Prefix Trees) & Heap / Priority Queue Patterns — confirm teaching language and approve nLTqtBLhPbQ
+- Trees, Tries & Heaps / Priority Queues / Class 07: Tries (Prefix Trees) & Heap / Priority Queue Patterns — confirm teaching language and approve dXV83KXt7KA
+- Trees, Tries & Heaps / Priority Queues / Class 07: Tries (Prefix Trees) & Heap / Priority Queue Patterns — confirm teaching language and approve jC-6SmUkKnw
+- Trees, Tries & Heaps / Priority Queues / Class 07: Tries (Prefix Trees) & Heap / Priority Queue Patterns — confirm teaching language and approve ZHCP9vFOJiU
+- Trees, Tries & Heaps / Priority Queues / Trees, Tries & Heaps / Priority Queues checkpoint — review the draft questions and confirm their educational accuracy.
+- Backtracking & Graph Algorithms / Class 08: Backtracking, Subsets & Constraint Search — review teaching language, topic coverage and playlist quality.
+- Backtracking & Graph Algorithms / Class 08: Backtracking, Subsets & Constraint Search — confirm teaching language and approve yVdKa8dnKiE
+- Backtracking & Graph Algorithms / Class 08: Backtracking, Subsets & Constraint Search — confirm teaching language and approve SEN0Vj8tHP8
+- Backtracking & Graph Algorithms / Class 08: Backtracking, Subsets & Constraint Search — confirm teaching language and approve KEs5UyBJ39g
+- Backtracking & Graph Algorithms / Class 09: Graphs — BFS, DFS, Topological Sort & Union-Find — review teaching language, topic coverage and playlist quality.
+- Backtracking & Graph Algorithms / Class 09: Graphs — BFS, DFS, Topological Sort & Union-Find — confirm teaching language and approve Ji_ntO0qdZk
+- Backtracking & Graph Algorithms / Class 09: Graphs — BFS, DFS, Topological Sort & Union-Find — confirm teaching language and approve sdE0A2Oxofw
+- Backtracking & Graph Algorithms / Class 09: Graphs — BFS, DFS, Topological Sort & Union-Find — confirm teaching language and approve rxKcepXQgU4
+- Backtracking & Graph Algorithms / Class 09: Graphs — BFS, DFS, Topological Sort & Union-Find — confirm teaching language and approve ZUFQfFaU-8U
+- Backtracking & Graph Algorithms / Backtracking & Graph Algorithms checkpoint — review the draft questions and confirm their educational accuracy.
+- Dynamic Programming (1D & 2D) / Class 10: 1D Dynamic Programming & State Transitions — review teaching language, topic coverage and playlist quality.
+- Dynamic Programming (1D & 2D) / Class 10: 1D Dynamic Programming & State Transitions — confirm teaching language and approve IexN60k62jo
+- Dynamic Programming (1D & 2D) / Class 10: 1D Dynamic Programming & State Transitions — confirm teaching language and approve NPZn9jBrX8U
+- Dynamic Programming (1D & 2D) / Class 10: 1D Dynamic Programming & State Transitions — confirm teaching language and approve ucmqYGVGQK8
+- Dynamic Programming (1D & 2D) / Class 10: 1D Dynamic Programming & State Transitions — confirm teaching language and approve NNcN5X1wsaw
+- Dynamic Programming (1D & 2D) / Class 10: 1D Dynamic Programming & State Transitions — confirm teaching language and approve TK9pptFzH-A
+- Dynamic Programming (1D & 2D) / Class 11: 2D Dynamic Programming & Grid/String Recurrences — review teaching language, topic coverage and playlist quality.
+- Dynamic Programming (1D & 2D) / Class 11: 2D Dynamic Programming & Grid/String Recurrences — confirm teaching language and approve SCz-1TtYxDI
+- Dynamic Programming (1D & 2D) / Class 11: 2D Dynamic Programming & Grid/String Recurrences — confirm teaching language and approve e9tUPwZZSBI
+- Dynamic Programming (1D & 2D) / Class 11: 2D Dynamic Programming & Grid/String Recurrences — confirm teaching language and approve HwDXH35lr0o
+- Dynamic Programming (1D & 2D) / Class 11: 2D Dynamic Programming & Grid/String Recurrences — confirm teaching language and approve fWX9xDmIzRI
+- Dynamic Programming (1D & 2D) / Dynamic Programming (1D & 2D) checkpoint — review the draft questions and confirm their educational accuracy.
+- Greedy, Intervals, Bit Manipulation & Mock Synthesis / Class 12: Greedy Algorithms & Interval Scheduling — review teaching language, topic coverage and playlist quality.
+- Greedy, Intervals, Bit Manipulation & Mock Synthesis / Class 12: Greedy Algorithms & Interval Scheduling — confirm teaching language and approve Y6B-7ZctiW8
+- Greedy, Intervals, Bit Manipulation & Mock Synthesis / Class 12: Greedy Algorithms & Interval Scheduling — confirm teaching language and approve 2Vxl2HMpt2M
+- Greedy, Intervals, Bit Manipulation & Mock Synthesis / Class 12: Greedy Algorithms & Interval Scheduling — confirm teaching language and approve Y-2LstW3vv0
+- Greedy, Intervals, Bit Manipulation & Mock Synthesis / Class 12: Greedy Algorithms & Interval Scheduling — confirm teaching language and approve tt8yi8IwrzQ
+- Greedy, Intervals, Bit Manipulation & Mock Synthesis / Class 13: Bit Manipulation & Timed Interview Synthesis — review teaching language, topic coverage and playlist quality.
+- Greedy, Intervals, Bit Manipulation & Mock Synthesis / Class 13: Bit Manipulation & Timed Interview Synthesis — confirm teaching language and approve bYWLJb3vCWY
+- Greedy, Intervals, Bit Manipulation & Mock Synthesis / Class 13: Bit Manipulation & Timed Interview Synthesis — confirm teaching language and approve AACAzLKE9MI
+- Greedy, Intervals, Bit Manipulation & Mock Synthesis / Class 13: Bit Manipulation & Timed Interview Synthesis — confirm teaching language and approve 4JgtUf5ThqY
+- Greedy, Intervals, Bit Manipulation & Mock Synthesis / Class 13: Bit Manipulation & Timed Interview Synthesis — confirm teaching language and approve oO5uLE7EUlM
+- Greedy, Intervals, Bit Manipulation & Mock Synthesis / Greedy, Intervals, Bit Manipulation & Mock Synthesis checkpoint — review the draft questions and confirm their educational accuracy.
 
 ### PL-N8N-201
 
-- AI Foundations & Automation Mindset / Class 01: LLMs, Capabilities & Failure Modes — missing video.
+- AI Foundations & Automation Mindset / Class 01: LLMs, Capabilities & Failure Modes — review teaching language, topic coverage and playlist quality.
+- AI Foundations & Automation Mindset / Class 01: LLMs, Capabilities & Failure Modes — confirm teaching language and approve -QVoIxEpFkM
+- AI Foundations & Automation Mindset / Class 01: LLMs, Capabilities & Failure Modes — confirm teaching language and approve UpVs0MXopb4
+- AI Foundations & Automation Mindset / Class 01: LLMs, Capabilities & Failure Modes — confirm teaching language and approve jrHRe9lSqqA
+- AI Foundations & Automation Mindset / Class 01: LLMs, Capabilities & Failure Modes — confirm teaching language and approve THsGizLHrTs
+- AI Foundations & Automation Mindset / Class 01: LLMs, Capabilities & Failure Modes — confirm teaching language and approve Rg1Uwi61D9s
 - AI Foundations & Automation Mindset / Class 02: Prompt Engineering & Structured Outputs — review teaching language, topic coverage and playlist quality.
 - AI Foundations & Automation Mindset / Class 02: Prompt Engineering & Structured Outputs — confirm teaching language and approve FQNUkIxzrpo
 - AI Foundations & Automation Mindset / Class 02: Prompt Engineering & Structured Outputs — confirm teaching language and approve n0VpK1RfYGA
 - AI Foundations & Automation Mindset / Class 02: Prompt Engineering & Structured Outputs — confirm teaching language and approve 5i2Hn8OG94o
-- AI Foundations & Automation Mindset / Class 03: Workflows vs. AI Agents — missing video.
+- AI Foundations & Automation Mindset / Class 03: Workflows vs. AI Agents — review teaching language, topic coverage and playlist quality.
+- AI Foundations & Automation Mindset / Class 03: Workflows vs. AI Agents — confirm teaching language and approve D8ZcOC0lOZs
+- AI Foundations & Automation Mindset / Class 03: Workflows vs. AI Agents — confirm teaching language and approve 4LINhsEZEDI
+- AI Foundations & Automation Mindset / Class 03: Workflows vs. AI Agents — confirm teaching language and approve TFTLMQLozCI
 - AI Foundations & Automation Mindset / Class 04: n8n Core Mechanics & Debugging — missing video.
 - AI Foundations & Automation Mindset / Module 01 Quiz: AI Foundations & Automation Mindset — review the draft questions and confirm their educational accuracy.
 - Data Contracts, APIs & Reliable Orchestration / Class 05: JSON, Data Transformation & Routing — missing video.
@@ -1072,8 +1602,17 @@ All courses require editorial review. The publication check recomputes the revis
 - Single-Agent Engineering & Tool Use / Class 09: Agent Architecture & Execution Loops — confirm teaching language and approve Ou_v9lk0rxg
 - Single-Agent Engineering & Tool Use / Class 09: Agent Architecture & Execution Loops — confirm teaching language and approve xhvt1cfPS68
 - Single-Agent Engineering & Tool Use / Class 10: Tool Calling, Schemas & Validation — missing video.
-- Single-Agent Engineering & Tool Use / Class 11: Memory & Context Window Management — missing video.
-- Single-Agent Engineering & Tool Use / Class 12: Production Integrations & Agent Testing — missing video.
+- Single-Agent Engineering & Tool Use / Class 11: Memory & Context Window Management — review teaching language, topic coverage and playlist quality.
+- Single-Agent Engineering & Tool Use / Class 11: Memory & Context Window Management — confirm teaching language and approve YCzL96nL7j0
+- Single-Agent Engineering & Tool Use / Class 11: Memory & Context Window Management — confirm teaching language and approve CfQkDhkbiMY
+- Single-Agent Engineering & Tool Use / Class 11: Memory & Context Window Management — confirm teaching language and approve TeQDr4DkLYo
+- Single-Agent Engineering & Tool Use / Class 11: Memory & Context Window Management — confirm teaching language and approve 6F-UuUH5bcg
+- Single-Agent Engineering & Tool Use / Class 12: Production Integrations & Agent Testing — review teaching language, topic coverage and playlist quality.
+- Single-Agent Engineering & Tool Use / Class 12: Production Integrations & Agent Testing — confirm teaching language and approve FGGU8nB4Tfw
+- Single-Agent Engineering & Tool Use / Class 12: Production Integrations & Agent Testing — confirm teaching language and approve 9lNEoDFuw_o
+- Single-Agent Engineering & Tool Use / Class 12: Production Integrations & Agent Testing — confirm teaching language and approve nmXpGkC8ZLo
+- Single-Agent Engineering & Tool Use / Class 12: Production Integrations & Agent Testing — confirm teaching language and approve wgOCzHXKw4c
+- Single-Agent Engineering & Tool Use / Class 12: Production Integrations & Agent Testing — confirm teaching language and approve fIAdN8-A6C0
 - Single-Agent Engineering & Tool Use / Module 03 Quiz: Single-Agent Engineering & Tool Use — review the draft questions and confirm their educational accuracy.
 - RAG, MCP & Multi-Agent Systems / Class 13: Document Ingestion, Chunking & Vector Search — review teaching language, topic coverage and playlist quality.
 - RAG, MCP & Multi-Agent Systems / Class 13: Document Ingestion, Chunking & Vector Search — confirm teaching language and approve jwWL3hy-Z7A
@@ -1087,31 +1626,113 @@ All courses require editorial review. The publication check recomputes the revis
 - RAG, MCP & Multi-Agent Systems / Class 15: Model Context Protocol (MCP) — confirm teaching language and approve 7j_NE6Pjv-E
 - RAG, MCP & Multi-Agent Systems / Class 15: Model Context Protocol (MCP) — confirm teaching language and approve hSxdqkKZoqw
 - RAG, MCP & Multi-Agent Systems / Class 15: Model Context Protocol (MCP) — confirm teaching language and approve yzvLfHb0nqE
-- RAG, MCP & Multi-Agent Systems / Class 16: Multi-Agent Systems & Orchestration — missing video.
+- RAG, MCP & Multi-Agent Systems / Class 16: Multi-Agent Systems & Orchestration — review teaching language, topic coverage and playlist quality.
+- RAG, MCP & Multi-Agent Systems / Class 16: Multi-Agent Systems & Orchestration — confirm teaching language and approve BMDFPOyezH4
+- RAG, MCP & Multi-Agent Systems / Class 16: Multi-Agent Systems & Orchestration — confirm teaching language and approve hvnPWgfmvyI
+- RAG, MCP & Multi-Agent Systems / Class 16: Multi-Agent Systems & Orchestration — confirm teaching language and approve EAeUiipzCTE
 - RAG, MCP & Multi-Agent Systems / Module 04 Quiz: RAG, MCP & Multi-Agent Systems — review the draft questions and confirm their educational accuracy.
 - Business Automation & AI Applications / Class 17: Support, Triage & Sales Workflows — missing video.
 - Business Automation & AI Applications / Class 18: Web Research, Extraction & Enrichment — missing video.
-- Business Automation & AI Applications / Class 19: Voice & Real-Time Communication Agents — missing video.
+- Business Automation & AI Applications / Class 19: Voice & Real-Time Communication Agents — review teaching language, topic coverage and playlist quality.
+- Business Automation & AI Applications / Class 19: Voice & Real-Time Communication Agents — confirm teaching language and approve rpj1m0wYs8M
+- Business Automation & AI Applications / Class 19: Voice & Real-Time Communication Agents — confirm teaching language and approve -cdexJWN8YA
+- Business Automation & AI Applications / Class 19: Voice & Real-Time Communication Agents — confirm teaching language and approve Sxn0Hk5E6KU
 - Business Automation & AI Applications / Class 20: End-to-End Business Automation & ROI — missing video.
 - Business Automation & AI Applications / Module 05 Quiz: Business Automation & AI Applications — review the draft questions and confirm their educational accuracy.
 - Deployment, Security, Evals & Career Finale / Class 21: Self-Hosting, Docker & Production Config — missing video.
-- Deployment, Security, Evals & Career Finale / Class 22: Security, Guardrails & Prompt Defense — missing video.
+- Deployment, Security, Evals & Career Finale / Class 22: Security, Guardrails & Prompt Defense — review teaching language, topic coverage and playlist quality.
+- Deployment, Security, Evals & Career Finale / Class 22: Security, Guardrails & Prompt Defense — confirm teaching language and approve X9oLeT86GBE
+- Deployment, Security, Evals & Career Finale / Class 22: Security, Guardrails & Prompt Defense — confirm teaching language and approve ruiLq0OzjkI
+- Deployment, Security, Evals & Career Finale / Class 22: Security, Guardrails & Prompt Defense — confirm teaching language and approve rMUycP_cp9g
 - Deployment, Security, Evals & Career Finale / Class 23: Observability, Evals & Cost Optimization — missing video.
 - Deployment, Security, Evals & Career Finale / Class 24: Capstone Demo, Portfolio & Career/Research Prep — missing video.
 - Deployment, Security, Evals & Career Finale / Module 06 Quiz: Deployment, Security, Evals & Career Finale — review the draft questions and confirm their educational accuracy.
 
+### PL-PDM-201
+
+- Discovery, User Research & Information Architecture / Class 01: User Research, Empathy & Problem Discovery — missing video.
+- Discovery, User Research & Information Architecture / Class 02: Information Architecture, User Flows & Wireframing — missing video.
+- Discovery, User Research & Information Architecture / Discovery, User Research & Information Architecture checkpoint — review the draft questions and confirm their educational accuracy.
+- Usability Testing & Product Metrics / Class 03: Usability Testing & Qualitative Validation — missing video.
+- Usability Testing & Product Metrics / Class 04: Core Product Metrics, Funnels & Activation — review teaching language, topic coverage and playlist quality.
+- Usability Testing & Product Metrics / Class 04: Core Product Metrics, Funnels & Activation — confirm teaching language and approve 5RqCL_rFY8U
+- Usability Testing & Product Metrics / Class 04: Core Product Metrics, Funnels & Activation — confirm teaching language and approve HHJMn1hBiUU
+- Usability Testing & Product Metrics / Class 04: Core Product Metrics, Funnels & Activation — confirm teaching language and approve z7B-n43enhE
+- Usability Testing & Product Metrics / Class 04: Core Product Metrics, Funnels & Activation — confirm teaching language and approve LSja11N6wF0
+- Usability Testing & Product Metrics / Usability Testing & Product Metrics checkpoint — review the draft questions and confirm their educational accuracy.
+- Product Strategy, PRDs & Prioritization / Class 05: PRDs, Product Specs & Outcome-Driven Roadmapping — missing video.
+- Product Strategy, PRDs & Prioritization / Class 06: Prioritization Frameworks — RICE, Kano & Opportunity Sizing — missing video.
+- Product Strategy, PRDs & Prioritization / Product Strategy, PRDs & Prioritization checkpoint — review the draft questions and confirm their educational accuracy.
+- Experimentation, GTM Launch & PM Alignment / Class 07: North Star Metrics & A/B Testing Experimentation — missing video.
+- Experimentation, GTM Launch & PM Alignment / Class 08: Go-To-Market (GTM) Launch, Stakeholder Alignment & PM Cases — missing video.
+- Experimentation, GTM Launch & PM Alignment / Experimentation, GTM Launch & PM Alignment checkpoint — review the draft questions and confirm their educational accuracy.
+- Visual Hierarchy, Figma Auto-Layout & Components / Class 09: Visual Hierarchy, Typography, Grids & Layout Systems — missing video.
+- Visual Hierarchy, Figma Auto-Layout & Components / Class 10: Figma Auto-Layout, Constraints & Component Architecture — review teaching language, topic coverage and playlist quality.
+- Visual Hierarchy, Figma Auto-Layout & Components / Class 10: Figma Auto-Layout, Constraints & Component Architecture — confirm teaching language and approve HoKD1qIcchQ
+- Visual Hierarchy, Figma Auto-Layout & Components / Visual Hierarchy, Figma Auto-Layout & Components checkpoint — review the draft questions and confirm their educational accuracy.
+- Design Systems, Prototyping, WCAG & Handoff / Class 11: Design Tokens & Scalable Design Systems — review teaching language, topic coverage and playlist quality.
+- Design Systems, Prototyping, WCAG & Handoff / Class 11: Design Tokens & Scalable Design Systems — confirm teaching language and approve JyCmacSyDY4
+- Design Systems, Prototyping, WCAG & Handoff / Class 11: Design Tokens & Scalable Design Systems — confirm teaching language and approve tvObuIcAooE
+- Design Systems, Prototyping, WCAG & Handoff / Class 11: Design Tokens & Scalable Design Systems — confirm teaching language and approve sHF6JSPWbzM
+- Design Systems, Prototyping, WCAG & Handoff / Class 11: Design Tokens & Scalable Design Systems — confirm teaching language and approve _sTWtnNU1L0
+- Design Systems, Prototyping, WCAG & Handoff / Class 12: Interactive Prototyping, Accessibility (WCAG) & Dev Handoff — review teaching language, topic coverage and playlist quality.
+- Design Systems, Prototyping, WCAG & Handoff / Class 12: Interactive Prototyping, Accessibility (WCAG) & Dev Handoff — confirm teaching language and approve 2bA13vdv9h8
+- Design Systems, Prototyping, WCAG & Handoff / Class 12: Interactive Prototyping, Accessibility (WCAG) & Dev Handoff — confirm teaching language and approve M80jKhvooyY
+- Design Systems, Prototyping, WCAG & Handoff / Class 12: Interactive Prototyping, Accessibility (WCAG) & Dev Handoff — confirm teaching language and approve fv62IfCYqNw
+- Design Systems, Prototyping, WCAG & Handoff / Class 12: Interactive Prototyping, Accessibility (WCAG) & Dev Handoff — confirm teaching language and approve EoS30ZEJZ5s
+- Design Systems, Prototyping, WCAG & Handoff / Design Systems, Prototyping, WCAG & Handoff checkpoint — review the draft questions and confirm their educational accuracy.
+- Product Launch Capstone & Career Readiness / Class 13: Cross-Functional Product Delivery, Critique & Launch Reviews — review teaching language, topic coverage and playlist quality.
+- Product Launch Capstone & Career Readiness / Class 13: Cross-Functional Product Delivery, Critique & Launch Reviews — confirm teaching language and approve Z_JVGu3_nWQ
+- Product Launch Capstone & Career Readiness / Class 13: Cross-Functional Product Delivery, Critique & Launch Reviews — confirm teaching language and approve VBCYqp8l3Lc
+- Product Launch Capstone & Career Readiness / Class 13: Cross-Functional Product Delivery, Critique & Launch Reviews — confirm teaching language and approve Q2xJ5jJWI8U
+- Product Launch Capstone & Career Readiness / Product Launch Capstone & Career Readiness checkpoint — review the draft questions and confirm their educational accuracy.
+
 ### PL-TUR-101
 
-- M01 (দিন ১–৭): তুর্কি বর্ণমালা, ধ্বনি ও স্বরসঙ্গতি / Day 01: তুর্কি বর্ণমালা পরিচিতি: ২৯ অক্ষর ও ধ্বনি — missing video.
-- M01 (দিন ১–৭): তুর্কি বর্ণমালা, ধ্বনি ও স্বরসঙ্গতি / Day 02: বিশেষ অক্ষর ç, ğ, ı, İ, ö, ş, ü-এর উচ্চারণ — missing video.
-- M01 (দিন ১–৭): তুর্কি বর্ণমালা, ধ্বনি ও স্বরসঙ্গতি / Day 03: ২-মুখী স্বরসঙ্গতি: a/e ও মৌলিক নিয়ম — missing video.
-- M01 (দিন ১–৭): তুর্কি বর্ণমালা, ধ্বনি ও স্বরসঙ্গতি / Day 04: ৪-মুখী স্বরসঙ্গতি ও প্রত্যয় সংযোজন — missing video.
-- M01 (দিন ১–৭): তুর্কি বর্ণমালা, ধ্বনি ও স্বরসঙ্গতি / Day 05: অভিবাদন, পরিচয় ও ভদ্র বাক্য — missing video.
+- M01 (দিন ১–৭): তুর্কি বর্ণমালা, ধ্বনি ও স্বরসঙ্গতি / Day 01: তুর্কি বর্ণমালা পরিচিতি: ২৯ অক্ষর ও ধ্বনি — review teaching language, topic coverage and playlist quality.
+- M01 (দিন ১–৭): তুর্কি বর্ণমালা, ধ্বনি ও স্বরসঙ্গতি / Day 01: তুর্কি বর্ণমালা পরিচিতি: ২৯ অক্ষর ও ধ্বনি — confirm teaching language and approve j5fhKEmUQcE
+- M01 (দিন ১–৭): তুর্কি বর্ণমালা, ধ্বনি ও স্বরসঙ্গতি / Day 01: তুর্কি বর্ণমালা পরিচিতি: ২৯ অক্ষর ও ধ্বনি — confirm teaching language and approve EYWJ1O9VRcE
+- M01 (দিন ১–৭): তুর্কি বর্ণমালা, ধ্বনি ও স্বরসঙ্গতি / Day 02: বিশেষ অক্ষর ç, ğ, ı, İ, ö, ş, ü-এর উচ্চারণ — review teaching language, topic coverage and playlist quality.
+- M01 (দিন ১–৭): তুর্কি বর্ণমালা, ধ্বনি ও স্বরসঙ্গতি / Day 02: বিশেষ অক্ষর ç, ğ, ı, İ, ö, ş, ü-এর উচ্চারণ — confirm teaching language and approve GrqhMDbK3KE
+- M01 (দিন ১–৭): তুর্কি বর্ণমালা, ধ্বনি ও স্বরসঙ্গতি / Day 02: বিশেষ অক্ষর ç, ğ, ı, İ, ö, ş, ü-এর উচ্চারণ — confirm teaching language and approve JMqzf4hZoHQ
+- M01 (দিন ১–৭): তুর্কি বর্ণমালা, ধ্বনি ও স্বরসঙ্গতি / Day 02: বিশেষ অক্ষর ç, ğ, ı, İ, ö, ş, ü-এর উচ্চারণ — confirm teaching language and approve 4EYlMrpVqaE
+- M01 (দিন ১–৭): তুর্কি বর্ণমালা, ধ্বনি ও স্বরসঙ্গতি / Day 02: বিশেষ অক্ষর ç, ğ, ı, İ, ö, ş, ü-এর উচ্চারণ — confirm teaching language and approve XZqRVB1TII4
+- M01 (দিন ১–৭): তুর্কি বর্ণমালা, ধ্বনি ও স্বরসঙ্গতি / Day 03: ২-মুখী স্বরসঙ্গতি: a/e ও মৌলিক নিয়ম — review teaching language, topic coverage and playlist quality.
+- M01 (দিন ১–৭): তুর্কি বর্ণমালা, ধ্বনি ও স্বরসঙ্গতি / Day 03: ২-মুখী স্বরসঙ্গতি: a/e ও মৌলিক নিয়ম — confirm teaching language and approve nF1LIz2oZpo
+- M01 (দিন ১–৭): তুর্কি বর্ণমালা, ধ্বনি ও স্বরসঙ্গতি / Day 03: ২-মুখী স্বরসঙ্গতি: a/e ও মৌলিক নিয়ম — confirm teaching language and approve NXPsSWsBl8w
+- M01 (দিন ১–৭): তুর্কি বর্ণমালা, ধ্বনি ও স্বরসঙ্গতি / Day 03: ২-মুখী স্বরসঙ্গতি: a/e ও মৌলিক নিয়ম — confirm teaching language and approve uNezspg6_GU
+- M01 (দিন ১–৭): তুর্কি বর্ণমালা, ধ্বনি ও স্বরসঙ্গতি / Day 03: ২-মুখী স্বরসঙ্গতি: a/e ও মৌলিক নিয়ম — confirm teaching language and approve PALOaIMA_tw
+- M01 (দিন ১–৭): তুর্কি বর্ণমালা, ধ্বনি ও স্বরসঙ্গতি / Day 03: ২-মুখী স্বরসঙ্গতি: a/e ও মৌলিক নিয়ম — confirm teaching language and approve 5rcK8Uqi9Hs
+- M01 (দিন ১–৭): তুর্কি বর্ণমালা, ধ্বনি ও স্বরসঙ্গতি / Day 03: ২-মুখী স্বরসঙ্গতি: a/e ও মৌলিক নিয়ম — confirm teaching language and approve XiK6QjJ4S0g
+- M01 (দিন ১–৭): তুর্কি বর্ণমালা, ধ্বনি ও স্বরসঙ্গতি / Day 04: ৪-মুখী স্বরসঙ্গতি ও প্রত্যয় সংযোজন — review teaching language, topic coverage and playlist quality.
+- M01 (দিন ১–৭): তুর্কি বর্ণমালা, ধ্বনি ও স্বরসঙ্গতি / Day 04: ৪-মুখী স্বরসঙ্গতি ও প্রত্যয় সংযোজন — confirm teaching language and approve ydV61asoLOk
+- M01 (দিন ১–৭): তুর্কি বর্ণমালা, ধ্বনি ও স্বরসঙ্গতি / Day 04: ৪-মুখী স্বরসঙ্গতি ও প্রত্যয় সংযোজন — confirm teaching language and approve jRGT62cItkA
+- M01 (দিন ১–৭): তুর্কি বর্ণমালা, ধ্বনি ও স্বরসঙ্গতি / Day 04: ৪-মুখী স্বরসঙ্গতি ও প্রত্যয় সংযোজন — confirm teaching language and approve 22knONv3zrI
+- M01 (দিন ১–৭): তুর্কি বর্ণমালা, ধ্বনি ও স্বরসঙ্গতি / Day 04: ৪-মুখী স্বরসঙ্গতি ও প্রত্যয় সংযোজন — confirm teaching language and approve cz6tZVf8-GI
+- M01 (দিন ১–৭): তুর্কি বর্ণমালা, ধ্বনি ও স্বরসঙ্গতি / Day 04: ৪-মুখী স্বরসঙ্গতি ও প্রত্যয় সংযোজন — confirm teaching language and approve juvjCOCZFHo
+- M01 (দিন ১–৭): তুর্কি বর্ণমালা, ধ্বনি ও স্বরসঙ্গতি / Day 05: অভিবাদন, পরিচয় ও ভদ্র বাক্য — review teaching language, topic coverage and playlist quality.
+- M01 (দিন ১–৭): তুর্কি বর্ণমালা, ধ্বনি ও স্বরসঙ্গতি / Day 05: অভিবাদন, পরিচয় ও ভদ্র বাক্য — confirm teaching language and approve V6kwJrLKpjs
+- M01 (দিন ১–৭): তুর্কি বর্ণমালা, ধ্বনি ও স্বরসঙ্গতি / Day 05: অভিবাদন, পরিচয় ও ভদ্র বাক্য — confirm teaching language and approve K6BOBiuOzXU
+- M01 (দিন ১–৭): তুর্কি বর্ণমালা, ধ্বনি ও স্বরসঙ্গতি / Day 05: অভিবাদন, পরিচয় ও ভদ্র বাক্য — confirm teaching language and approve NgqySXfyH2Q
+- M01 (দিন ১–৭): তুর্কি বর্ণমালা, ধ্বনি ও স্বরসঙ্গতি / Day 05: অভিবাদন, পরিচয় ও ভদ্র বাক্য — confirm teaching language and approve -Ukm0B7gu2c
+- M01 (দিন ১–৭): তুর্কি বর্ণমালা, ধ্বনি ও স্বরসঙ্গতি / Day 05: অভিবাদন, পরিচয় ও ভদ্র বাক্য — confirm teaching language and approve acodGMXhJ38
 - M01 (দিন ১–৭): তুর্কি বর্ণমালা, ধ্বনি ও স্বরসঙ্গতি / Day 06: ০–১০০ সংখ্যা, গণনা ও দাম — missing video.
-- M01 (দিন ১–৭): তুর্কি বর্ণমালা, ধ্বনি ও স্বরসঙ্গতি / Day 07: প্রথম সপ্তাহের উচ্চারণ ক্লিনিক ও টিকে থাকার সংলাপ — missing video.
+- M01 (দিন ১–৭): তুর্কি বর্ণমালা, ধ্বনি ও স্বরসঙ্গতি / Day 07: প্রথম সপ্তাহের উচ্চারণ ক্লিনিক ও টিকে থাকার সংলাপ — review teaching language, topic coverage and playlist quality.
+- M01 (দিন ১–৭): তুর্কি বর্ণমালা, ধ্বনি ও স্বরসঙ্গতি / Day 07: প্রথম সপ্তাহের উচ্চারণ ক্লিনিক ও টিকে থাকার সংলাপ — confirm teaching language and approve qseMPE8zO8o
+- M01 (দিন ১–৭): তুর্কি বর্ণমালা, ধ্বনি ও স্বরসঙ্গতি / Day 07: প্রথম সপ্তাহের উচ্চারণ ক্লিনিক ও টিকে থাকার সংলাপ — confirm teaching language and approve QHBWDoY7EaE
+- M01 (দিন ১–৭): তুর্কি বর্ণমালা, ধ্বনি ও স্বরসঙ্গতি / Day 07: প্রথম সপ্তাহের উচ্চারণ ক্লিনিক ও টিকে থাকার সংলাপ — confirm teaching language and approve MiIvtCS9q8o
 - M01 (দিন ১–৭): তুর্কি বর্ণমালা, ধ্বনি ও স্বরসঙ্গতি / Quiz 01: তুর্কি বর্ণমালা, ধ্বনি ও স্বরসঙ্গতি (৯০% গেট) — review the draft questions and confirm their educational accuracy.
-- M02 (দিন ৮–১৫): নামবাচক বাক্য, কারক ও টিকে থাকার কথাবার্তা / Day 08: নামবাচক বাক্য -im/-sin/-dir — missing video.
-- M02 (দিন ৮–১৫): নামবাচক বাক্য, কারক ও টিকে থাকার কথাবার্তা / Day 09: Var/Yok: অধিকার ও অস্তিত্ব — missing video.
+- M02 (দিন ৮–১৫): নামবাচক বাক্য, কারক ও টিকে থাকার কথাবার্তা / Day 08: নামবাচক বাক্য -im/-sin/-dir — review teaching language, topic coverage and playlist quality.
+- M02 (দিন ৮–১৫): নামবাচক বাক্য, কারক ও টিকে থাকার কথাবার্তা / Day 08: নামবাচক বাক্য -im/-sin/-dir — confirm teaching language and approve L0mdOIdIpoM
+- M02 (দিন ৮–১৫): নামবাচক বাক্য, কারক ও টিকে থাকার কথাবার্তা / Day 08: নামবাচক বাক্য -im/-sin/-dir — confirm teaching language and approve vXIGXBQLUZY
+- M02 (দিন ৮–১৫): নামবাচক বাক্য, কারক ও টিকে থাকার কথাবার্তা / Day 08: নামবাচক বাক্য -im/-sin/-dir — confirm teaching language and approve XCyvVwvdmko
+- M02 (দিন ৮–১৫): নামবাচক বাক্য, কারক ও টিকে থাকার কথাবার্তা / Day 08: নামবাচক বাক্য -im/-sin/-dir — confirm teaching language and approve 7JEwidK0dUo
+- M02 (দিন ৮–১৫): নামবাচক বাক্য, কারক ও টিকে থাকার কথাবার্তা / Day 08: নামবাচক বাক্য -im/-sin/-dir — confirm teaching language and approve JSC73xB2DuE
+- M02 (দিন ৮–১৫): নামবাচক বাক্য, কারক ও টিকে থাকার কথাবার্তা / Day 09: Var/Yok: অধিকার ও অস্তিত্ব — review teaching language, topic coverage and playlist quality.
+- M02 (দিন ৮–১৫): নামবাচক বাক্য, কারক ও টিকে থাকার কথাবার্তা / Day 09: Var/Yok: অধিকার ও অস্তিত্ব — confirm teaching language and approve tSMM6cmakmA
+- M02 (দিন ৮–১৫): নামবাচক বাক্য, কারক ও টিকে থাকার কথাবার্তা / Day 09: Var/Yok: অধিকার ও অস্তিত্ব — confirm teaching language and approve 1Nq6KhDaGuA
+- M02 (দিন ৮–১৫): নামবাচক বাক্য, কারক ও টিকে থাকার কথাবার্তা / Day 09: Var/Yok: অধিকার ও অস্তিত্ব — confirm teaching language and approve SUSi4i9xLuM
+- M02 (দিন ৮–১৫): নামবাচক বাক্য, কারক ও টিকে থাকার কথাবার্তা / Day 09: Var/Yok: অধিকার ও অস্তিত্ব — confirm teaching language and approve ULc_EWuD98Q
 - M02 (দিন ৮–১৫): নামবাচক বাক্য, কারক ও টিকে থাকার কথাবার্তা / Day 10: অধিকরণ কারক -de/-da ও কোথায় জিজ্ঞাসা — missing video.
 - M02 (দিন ৮–১৫): নামবাচক বাক্য, কারক ও টিকে থাকার কথাবার্তা / Day 11: অপাদান কারক -den/-dan: থেকে/চেয়ে — missing video.
 - M02 (দিন ৮–১৫): নামবাচক বাক্য, কারক ও টিকে থাকার কথাবার্তা / Day 12: সম্প্রদান কারক -e/-a: দিকে/জন্য — missing video.
@@ -1119,13 +1740,25 @@ All courses require editorial review. The publication check recomputes the revis
 - M02 (দিন ৮–১৫): নামবাচক বাক্য, কারক ও টিকে থাকার কথাবার্তা / Day 14: ক্যাফে অর্ডার: kahve, çay, hesap — missing video.
 - M02 (দিন ৮–১৫): নামবাচক বাক্য, কারক ও টিকে থাকার কথাবার্তা / Day 15: বাজার ও দাম-দর নিয়ে টিকে থাকার রোলপ্লে — missing video.
 - M02 (দিন ৮–১৫): নামবাচক বাক্য, কারক ও টিকে থাকার কথাবার্তা / Quiz 02: নামবাচক বাক্য, কারক ও টিকে থাকার কথাবার্তা (৯০% গেট) — review the draft questions and confirm their educational accuracy.
-- M03 (দিন ১৬–২২): বর্তমান অসমাপ্ত কাল -iyor ও দৈনন্দিন রুটিন / Day 16: -iyor বর্তমান অসমাপ্ত কাল গঠন ও স্বরসঙ্গতি — missing video.
-- M03 (দিন ১৬–২২): বর্তমান অসমাপ্ত কাল -iyor ও দৈনন্দিন রুটিন / Day 17: -iyor-এর সাথে ব্যক্তিগত প্রত্যয় — missing video.
-- M03 (দিন ১৬–২২): বর্তমান অসমাপ্ত কাল -iyor ও দৈনন্দিন রুটিন / Day 18: নেতিবাচক রূপ -mıyor/-miyor — missing video.
-- M03 (দিন ১৬–২২): বর্তমান অসমাপ্ত কাল -iyor ও দৈনন্দিন রুটিন / Day 19: প্রশ্নবোধক mi ও বাক্যের শব্দক্রম — missing video.
+- M03 (দিন ১৬–২২): বর্তমান অসমাপ্ত কাল -iyor ও দৈনন্দিন রুটিন / Day 16: -iyor বর্তমান অসমাপ্ত কাল গঠন ও স্বরসঙ্গতি — review teaching language, topic coverage and playlist quality.
+- M03 (দিন ১৬–২২): বর্তমান অসমাপ্ত কাল -iyor ও দৈনন্দিন রুটিন / Day 16: -iyor বর্তমান অসমাপ্ত কাল গঠন ও স্বরসঙ্গতি — confirm teaching language and approve URWPt_0Fhrc
+- M03 (দিন ১৬–২২): বর্তমান অসমাপ্ত কাল -iyor ও দৈনন্দিন রুটিন / Day 16: -iyor বর্তমান অসমাপ্ত কাল গঠন ও স্বরসঙ্গতি — confirm teaching language and approve 9ntoxwB2iOY
+- M03 (দিন ১৬–২২): বর্তমান অসমাপ্ত কাল -iyor ও দৈনন্দিন রুটিন / Day 16: -iyor বর্তমান অসমাপ্ত কাল গঠন ও স্বরসঙ্গতি — confirm teaching language and approve td8cLPqph00
+- M03 (দিন ১৬–২২): বর্তমান অসমাপ্ত কাল -iyor ও দৈনন্দিন রুটিন / Day 17: -iyor-এর সাথে ব্যক্তিগত প্রত্যয় — review teaching language, topic coverage and playlist quality.
+- M03 (দিন ১৬–২২): বর্তমান অসমাপ্ত কাল -iyor ও দৈনন্দিন রুটিন / Day 17: -iyor-এর সাথে ব্যক্তিগত প্রত্যয় — confirm teaching language and approve bq-16zTR--I
+- M03 (দিন ১৬–২২): বর্তমান অসমাপ্ত কাল -iyor ও দৈনন্দিন রুটিন / Day 17: -iyor-এর সাথে ব্যক্তিগত প্রত্যয় — confirm teaching language and approve r4qoM7TmedY
+- M03 (দিন ১৬–২২): বর্তমান অসমাপ্ত কাল -iyor ও দৈনন্দিন রুটিন / Day 17: -iyor-এর সাথে ব্যক্তিগত প্রত্যয় — confirm teaching language and approve ZIs2y_THASU
+- M03 (দিন ১৬–২২): বর্তমান অসমাপ্ত কাল -iyor ও দৈনন্দিন রুটিন / Day 17: -iyor-এর সাথে ব্যক্তিগত প্রত্যয় — confirm teaching language and approve ZPDA-RzNA6A
+- M03 (দিন ১৬–২২): বর্তমান অসমাপ্ত কাল -iyor ও দৈনন্দিন রুটিন / Day 18: নেতিবাচক রূপ -mıyor/-miyor — review teaching language, topic coverage and playlist quality.
+- M03 (দিন ১৬–২২): বর্তমান অসমাপ্ত কাল -iyor ও দৈনন্দিন রুটিন / Day 18: নেতিবাচক রূপ -mıyor/-miyor — confirm teaching language and approve X7QH13ocRLE
+- M03 (দিন ১৬–২২): বর্তমান অসমাপ্ত কাল -iyor ও দৈনন্দিন রুটিন / Day 19: প্রশ্নবোধক mi ও বাক্যের শব্দক্রম — review teaching language, topic coverage and playlist quality.
+- M03 (দিন ১৬–২২): বর্তমান অসমাপ্ত কাল -iyor ও দৈনন্দিন রুটিন / Day 19: প্রশ্নবোধক mi ও বাক্যের শব্দক্রম — confirm teaching language and approve C4zzEAy82so
+- M03 (দিন ১৬–২২): বর্তমান অসমাপ্ত কাল -iyor ও দৈনন্দিন রুটিন / Day 19: প্রশ্নবোধক mi ও বাক্যের শব্দক্রম — confirm teaching language and approve _nRrBSy1LOQ
 - M03 (দিন ১৬–২২): বর্তমান অসমাপ্ত কাল -iyor ও দৈনন্দিন রুটিন / Day 20: দৈনন্দিন কাজের ক্রিয়া ও সময়ের শব্দ — missing video.
 - M03 (দিন ১৬–২২): বর্তমান অসমাপ্ত কাল -iyor ও দৈনন্দিন রুটিন / Day 21: কাজ ও ক্লাসের রুটিন নিয়ে কথোপকথন — missing video.
-- M03 (দিন ১৬–২২): বর্তমান অসমাপ্ত কাল -iyor ও দৈনন্দিন রুটিন / Day 22: তৃতীয় সপ্তাহের -iyor সাবলীলতা রোলপ্লে — missing video.
+- M03 (দিন ১৬–২২): বর্তমান অসমাপ্ত কাল -iyor ও দৈনন্দিন রুটিন / Day 22: তৃতীয় সপ্তাহের -iyor সাবলীলতা রোলপ্লে — review teaching language, topic coverage and playlist quality.
+- M03 (দিন ১৬–২২): বর্তমান অসমাপ্ত কাল -iyor ও দৈনন্দিন রুটিন / Day 22: তৃতীয় সপ্তাহের -iyor সাবলীলতা রোলপ্লে — confirm teaching language and approve mMBxbSSGsw0
+- M03 (দিন ১৬–২২): বর্তমান অসমাপ্ত কাল -iyor ও দৈনন্দিন রুটিন / Day 22: তৃতীয় সপ্তাহের -iyor সাবলীলতা রোলপ্লে — confirm teaching language and approve um8soM1rCEs
 - M03 (দিন ১৬–২২): বর্তমান অসমাপ্ত কাল -iyor ও দৈনন্দিন রুটিন / Quiz 03: বর্তমান অসমাপ্ত কাল -iyor ও দৈনন্দিন রুটিন (৯০% গেট) — review the draft questions and confirm their educational accuracy.
 - M04 (দিন ২৩–৩০): অধিকারসূচক প্রত্যয়, পরিবার, বাসা ও দিকনির্দেশনা / Day 23: অধিকারসূচক প্রত্যয় benim/senin/onun — missing video.
 - M04 (দিন ২৩–৩০): অধিকারসূচক প্রত্যয়, পরিবার, বাসা ও দিকনির্দেশনা / Day 24: সম্বন্ধ পদ ও belirtili tamlama — missing video.
@@ -1136,15 +1769,28 @@ All courses require editorial review. The publication check recomputes the revis
 - M04 (দিন ২৩–৩০): অধিকারসূচক প্রত্যয়, পরিবার, বাসা ও দিকনির্দেশনা / Day 29: দিক জিজ্ঞাসা ও দিকনির্দেশ দেওয়া — missing video.
 - M04 (দিন ২৩–৩০): অধিকারসূচক প্রত্যয়, পরিবার, বাসা ও দিকনির্দেশনা / Day 30: পরিবার ও বাসা নিয়ে স্পিকিং শোকেস — missing video.
 - M04 (দিন ২৩–৩০): অধিকারসূচক প্রত্যয়, পরিবার, বাসা ও দিকনির্দেশনা / Quiz 04: অধিকারসূচক প্রত্যয়, পরিবার, বাসা ও দিকনির্দেশনা (৯০% গেট) — review the draft questions and confirm their educational accuracy.
-- M05 (দিন ৩১–৩৭): নির্দিষ্ট অতীত কাল -di ও ঘটনা বর্ণনা / Day 31: নির্দিষ্ট অতীত কাল -di গঠন — missing video.
-- M05 (দিন ৩১–৩৭): নির্দিষ্ট অতীত কাল -di ও ঘটনা বর্ণনা / Day 32: অতীতকালের ব্যক্তিগত প্রত্যয় ও স্বরসঙ্গতি — missing video.
-- M05 (দিন ৩১–৩৭): নির্দিষ্ট অতীত কাল -di ও ঘটনা বর্ণনা / Day 33: অতীত নেতিবাচক -medi ও প্রশ্ন — missing video.
+- M05 (দিন ৩১–৩৭): নির্দিষ্ট অতীত কাল -di ও ঘটনা বর্ণনা / Day 31: নির্দিষ্ট অতীত কাল -di গঠন — review teaching language, topic coverage and playlist quality.
+- M05 (দিন ৩১–৩৭): নির্দিষ্ট অতীত কাল -di ও ঘটনা বর্ণনা / Day 31: নির্দিষ্ট অতীত কাল -di গঠন — confirm teaching language and approve 69I8WDeIba4
+- M05 (দিন ৩১–৩৭): নির্দিষ্ট অতীত কাল -di ও ঘটনা বর্ণনা / Day 31: নির্দিষ্ট অতীত কাল -di গঠন — confirm teaching language and approve are1h3DMxtc
+- M05 (দিন ৩১–৩৭): নির্দিষ্ট অতীত কাল -di ও ঘটনা বর্ণনা / Day 32: অতীতকালের ব্যক্তিগত প্রত্যয় ও স্বরসঙ্গতি — review teaching language, topic coverage and playlist quality.
+- M05 (দিন ৩১–৩৭): নির্দিষ্ট অতীত কাল -di ও ঘটনা বর্ণনা / Day 32: অতীতকালের ব্যক্তিগত প্রত্যয় ও স্বরসঙ্গতি — confirm teaching language and approve tO2vsVCiXeY
+- M05 (দিন ৩১–৩৭): নির্দিষ্ট অতীত কাল -di ও ঘটনা বর্ণনা / Day 32: অতীতকালের ব্যক্তিগত প্রত্যয় ও স্বরসঙ্গতি — confirm teaching language and approve sdp6nFXhAYM
+- M05 (দিন ৩১–৩৭): নির্দিষ্ট অতীত কাল -di ও ঘটনা বর্ণনা / Day 33: অতীত নেতিবাচক -medi ও প্রশ্ন — review teaching language, topic coverage and playlist quality.
+- M05 (দিন ৩১–৩৭): নির্দিষ্ট অতীত কাল -di ও ঘটনা বর্ণনা / Day 33: অতীত নেতিবাচক -medi ও প্রশ্ন — confirm teaching language and approve z5yTwIeIRYM
+- M05 (দিন ৩১–৩৭): নির্দিষ্ট অতীত কাল -di ও ঘটনা বর্ণনা / Day 33: অতীত নেতিবাচক -medi ও প্রশ্ন — confirm teaching language and approve gitD_sAzmbs
 - M05 (দিন ৩১–৩৭): নির্দিষ্ট অতীত কাল -di ও ঘটনা বর্ণনা / Day 34: সময়ের শব্দ: dün, geçen hafta, önce — missing video.
-- M05 (দিন ৩১–৩৭): নির্দিষ্ট অতীত কাল -di ও ঘটনা বর্ণনা / Day 35: গত দিন ও ঘটনা বর্ণনা — missing video.
+- M05 (দিন ৩১–৩৭): নির্দিষ্ট অতীত কাল -di ও ঘটনা বর্ণনা / Day 35: গত দিন ও ঘটনা বর্ণনা — review teaching language, topic coverage and playlist quality.
+- M05 (দিন ৩১–৩৭): নির্দিষ্ট অতীত কাল -di ও ঘটনা বর্ণনা / Day 35: গত দিন ও ঘটনা বর্ণনা — confirm teaching language and approve wk0-TNAe8-s
+- M05 (দিন ৩১–৩৭): নির্দিষ্ট অতীত কাল -di ও ঘটনা বর্ণনা / Day 35: গত দিন ও ঘটনা বর্ণনা — confirm teaching language and approve wbbPEgCEois
 - M05 (দিন ৩১–৩৭): নির্দিষ্ট অতীত কাল -di ও ঘটনা বর্ণনা / Day 36: গল্পের সংযোগ: sonra, önce, bu yüzden — missing video.
-- M05 (দিন ৩১–৩৭): নির্দিষ্ট অতীত কাল -di ও ঘটনা বর্ণনা / Day 37: পঞ্চম সপ্তাহের অতীতকাল গল্প বলা — missing video.
+- M05 (দিন ৩১–৩৭): নির্দিষ্ট অতীত কাল -di ও ঘটনা বর্ণনা / Day 37: পঞ্চম সপ্তাহের অতীতকাল গল্প বলা — review teaching language, topic coverage and playlist quality.
+- M05 (দিন ৩১–৩৭): নির্দিষ্ট অতীত কাল -di ও ঘটনা বর্ণনা / Day 37: পঞ্চম সপ্তাহের অতীতকাল গল্প বলা — confirm teaching language and approve t0QIYs23Jz0
+- M05 (দিন ৩১–৩৭): নির্দিষ্ট অতীত কাল -di ও ঘটনা বর্ণনা / Day 37: পঞ্চম সপ্তাহের অতীতকাল গল্প বলা — confirm teaching language and approve MgtDmNX3Hdw
 - M05 (দিন ৩১–৩৭): নির্দিষ্ট অতীত কাল -di ও ঘটনা বর্ণনা / Quiz 05: নির্দিষ্ট অতীত কাল -di ও ঘটনা বর্ণনা (৯০% গেট) — review the draft questions and confirm their educational accuracy.
-- M06 (দিন ৩৮–৪৫): অপ্রত্যক্ষ অতীত -miş, বাগধারা ও সাংস্কৃতিক প্রকাশ / Day 38: অপ্রত্যক্ষ অতীত -miş গঠন ও ব্যবহার — missing video.
+- M06 (দিন ৩৮–৪৫): অপ্রত্যক্ষ অতীত -miş, বাগধারা ও সাংস্কৃতিক প্রকাশ / Day 38: অপ্রত্যক্ষ অতীত -miş গঠন ও ব্যবহার — review teaching language, topic coverage and playlist quality.
+- M06 (দিন ৩৮–৪৫): অপ্রত্যক্ষ অতীত -miş, বাগধারা ও সাংস্কৃতিক প্রকাশ / Day 38: অপ্রত্যক্ষ অতীত -miş গঠন ও ব্যবহার — confirm teaching language and approve SuRXHJ6LHGo
+- M06 (দিন ৩৮–৪৫): অপ্রত্যক্ষ অতীত -miş, বাগধারা ও সাংস্কৃতিক প্রকাশ / Day 38: অপ্রত্যক্ষ অতীত -miş গঠন ও ব্যবহার — confirm teaching language and approve TGeAlkKRBnA
+- M06 (দিন ৩৮–৪৫): অপ্রত্যক্ষ অতীত -miş, বাগধারা ও সাংস্কৃতিক প্রকাশ / Day 38: অপ্রত্যক্ষ অতীত -miş গঠন ও ব্যবহার — confirm teaching language and approve 6-pKGjOXFbU
 - M06 (দিন ৩৮–৪৫): অপ্রত্যক্ষ অতীত -miş, বাগধারা ও সাংস্কৃতিক প্রকাশ / Day 39: শোনা বা অনুমান করা গল্প বলা — missing video.
 - M06 (দিন ৩৮–৪৫): অপ্রত্যক্ষ অতীত -miş, বাগধারা ও সাংস্কৃতিক প্রকাশ / Day 40: অতীত -di বনাম -miş পার্থক্য — missing video.
 - M06 (দিন ৩৮–৪৫): অপ্রত্যক্ষ অতীত -miş, বাগধারা ও সাংস্কৃতিক প্রকাশ / Day 41: দৈনন্দিন তুর্কি বাগধারা ও সাংস্কৃতিক বাক্য — missing video.
