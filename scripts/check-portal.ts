@@ -67,17 +67,18 @@ async function run() {
       assert.equal(new URL(page.url()).pathname, path);
       for (const width of widths) {
         await page.setViewportSize({ width, height: 850 });
-        const extra = await page.evaluate(async () => {
+        const overflow = await page.evaluate(async () => {
           await new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve)));
-          return document.documentElement.scrollWidth - document.documentElement.clientWidth;
-        });
-        if (extra > 1) {
-          const offenders = await page.evaluate(() => Array.from(document.querySelectorAll("body *"))
-            .filter(el => el.getBoundingClientRect().right > document.documentElement.clientWidth + 1)
+          const extra = document.documentElement.scrollWidth - document.documentElement.clientWidth;
+          if (extra <= 1) return null;
+          const offenders = Array.from(document.querySelectorAll("body *"))
+            .filter(el => el.getBoundingClientRect().right > document.documentElement.clientWidth + 1 ||
+              el.scrollWidth > el.clientWidth + 1 && el.clientWidth > 0)
             .slice(0, 8).map(el => el.tagName + "." + el.getAttribute("class")?.slice(0, 95)
-              + " right=" + Math.round(el.getBoundingClientRect().right)));
-          failures.push(path + " · " + width + "px · horizontal overflow by " + extra + " · " + offenders.join(", "));
-        }
+              + " right=" + Math.round(el.getBoundingClientRect().right) + " scroll=" + el.scrollWidth);
+          return "horizontal overflow by " + extra + " · " + offenders.join(", ");
+        });
+        if (overflow) failures.push(path + " · " + width + "px · " + overflow);
       }
       console.log(path, "10 widths checked");
     }
@@ -108,6 +109,21 @@ async function run() {
     await learner.getByText("Class available").first().waitFor();
     console.log("PASS authenticated syllabus request and learner notifications");
     await checkWidths(learner, "/courses/pl-demo-101");
+    // Check the hydrated failure state and opened drawer too. External IFrame requests are blocked.
+    await learner.setViewportSize({ width:320, height:850 });
+    await learner.locator("#lesson").getByRole("alert").filter({hasText:/YouTube player could not load/}).waitFor();
+    assert.ok(await learner.evaluate(() => document.documentElement.scrollWidth <= document.documentElement.clientWidth + 1));
+    await learner.getByRole("button", { name:"Open syllabus" }).click();
+    const drawer = learner.getByRole("dialog", { name:"Course syllabus" });
+    await drawer.getByLabel("Search lessons").fill("catalog");
+    await drawer.getByText("Maintain a changing library catalog", {exact:true}).waitFor();
+    assert.ok(await drawer.evaluate(el => el.scrollWidth <= el.clientWidth + 1));
+    // Escape in a populated native search field first clears the query in Chrome.
+    await drawer.getByRole("button",{name:"Close syllabus"}).focus();
+    await learner.keyboard.press("Escape");
+    await drawer.waitFor({state:"hidden"});
+    await learner.setViewportSize({ width:1366, height:850 });
+    console.log("PASS narrow player error, mobile syllabus search and Escape");
     await learner.getByRole("button", { name: "Ask Professor Tou" }).click();
     const mentor = learner.getByRole("complementary", { name: "Professor Tou" });
     await mentor.getByLabel("Provider").selectOption("anthropic");

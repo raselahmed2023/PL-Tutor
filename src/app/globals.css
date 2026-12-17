@@ -58,5 +58,11 @@ button:enabled, summary { cursor: pointer; }
 button:disabled { cursor: not-allowed; opacity: .65; }
 :where(main, article, p, h1, h2, h3) { overflow-wrap: anywhere; }
 @media (prefers-reduced-motion: reduce) {
-  *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+  /* A nonzero duration on every element also transitions responsive gaps and font sizes. */
+  *, *::before, *::after {
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0s !important;
+    transition-delay: 0s !important;
+  }
 }

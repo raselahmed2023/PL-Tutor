@@ -241,7 +241,7 @@ export function YouTubeClassPlayer({ item, enrollmentId, maxPlaybackSpeed, onTim
   if (!chapter || !selected) return <p className={styles.lockNotice}>This lesson has no playable videos yet. The course team needs to review it.</p>;
   return <div className={styles.section}>
     <h3>Video {index + 1} of {count} · {selected.title}</h3>
-    <div ref={mount} className="aspect-video min-h-[200px] w-full overflow-hidden rounded-xl bg-black" />
+    <div ref={mount} className="aspect-video min-h-[200px] w-full min-w-0 max-w-full overflow-hidden rounded-xl bg-black" />
     {error ? <p role="alert" className={styles.lockNotice}>{error}</p> : <p role="status">{status}</p>}
     {savingError && <p role="alert" className={styles.lockNotice}>Playback progress could not be saved. Check your connection and resume playback.</p>}
     <div className="my-3 flex flex-wrap items-center gap-2">

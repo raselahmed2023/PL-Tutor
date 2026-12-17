@@ -87,6 +87,7 @@
 
 .actions {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
   gap: .75rem;
@@ -96,6 +97,9 @@
 }
 
 .button {
+  min-width: 0;
+  max-width: 100%;
+  overflow-wrap: anywhere;
   color: #e6e8e0;
   background: #161a18;
   border: 1px solid #3b443f;
@@ -129,6 +133,7 @@
 
 .rail {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: .85rem;
   color: #f4f4f4;
 }
@@ -174,6 +179,7 @@
 
 .items {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: .35rem;
   margin: 0;
   padding: 0;
@@ -247,6 +253,7 @@
   margin: 0;
   padding: 1rem;
   width: min(94vw, 380px);
+  overflow-wrap: anywhere;
   height: 100dvh;
   max-height: none;
   color: #f4f4f4;

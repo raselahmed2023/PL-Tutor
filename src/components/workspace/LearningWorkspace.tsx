@@ -166,13 +166,13 @@ export function LearningWorkspace({data}: {data:WorkspaceData}) {
     window.history.replaceState(null, "", "?" + params);
     await save("/api/items/"+item.id+"/progress","PATCH",{is_completed:true, enrollment_id:data.enrollment.id});
   };
-  return <main data-protected-content="true" className="mx-auto max-w-7xl break-words px-4 py-8">
+  return <main data-protected-content="true" className="mx-auto w-full min-w-0 max-w-7xl break-words px-4 py-8">
     <Link href="/dashboard" className="text-emerald-300">← My courses</Link>
     <h1 className="my-3 text-2xl font-semibold">{data.course.title}</h1>
     <div className="mb-5 flex flex-wrap items-center gap-3 text-sm text-zinc-300">
       <progress className="accent-emerald-400" aria-label="Course completion" max={core.length || 1} value={core.filter(i=>i.done).length}/>
       {core.filter(i=>i.done).length} / {core.length} core items complete
-      {data.course.hasDualTrack && !quizActive && <select aria-label="Learning track" value={data.enrollment.selectedTrack ?? ""} disabled={!data.canSelectTrack || busy || refreshing}
+      {data.course.hasDualTrack && !quizActive && <select className="min-w-0 max-w-full" aria-label="Learning track" value={data.enrollment.selectedTrack ?? ""} disabled={!data.canSelectTrack || busy || refreshing}
         onChange={e=>void save(path+"/track","PATCH",{selected_track:e.target.value})}>
         <option value="" disabled>{data.canSelectTrack ? "Choose track" : "Complete foundation to choose a track"}</option>
         <option value="industry">Industry</option><option value="thesis">Thesis</option>
@@ -186,7 +186,7 @@ export function LearningWorkspace({data}: {data:WorkspaceData}) {
       </dialog>
     </>}
     {error && <p role="alert" className="mb-4 text-amber-300">{error}</p>}
-    <div className="grid gap-6 lg:grid-cols-[minmax(0,1fr)_340px]">
+    <div className="grid grid-cols-1 gap-6 lg:grid-cols-[minmax(0,1fr)_340px]">
       <section id="lesson" tabIndex={-1} className="min-w-0">
         {item ? <>
           <InlineStageRenderer key={item.id} item={item} nextItem={next} submitting={busy || refreshing}
