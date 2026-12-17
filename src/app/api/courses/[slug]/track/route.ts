@@ -16,7 +16,7 @@ export async function PATCH(request: Request, { params }: { params: Promise<{ sl
       case "ok":
         return Response.json({ selected_track: body?.selected_track });
       case "invalid_track":
-        return apiError(400, "INVALID_TRACK", "Choose the industry or thesis track.");
+        return apiError(400, "INVALID_TRACK", "Choose one of this course's specialization tracks.");
       case "no_dual_track":
         return apiError(409, "NO_DUAL_TRACK", "This course does not offer specializations.");
       case "foundation_incomplete":

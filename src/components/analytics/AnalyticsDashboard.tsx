@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { useCallback, useState } from "react";
+import { trackLabel } from "@/lib/tracks";
 import { CompletionHeatmap } from "./CompletionHeatmap";
 import { GemsEarlyAccessVault } from "./GemsEarlyAccessVault";
 import { StreakHeader } from "./StreakHeader";
@@ -131,7 +132,7 @@ function CourseProgressTab({ data, timeZone }: { data: AnalyticsDashboardData; t
               <h2 className={styles.rowTitle}>{row.title}</h2>
               <p className={styles.rowSub}>
                 {row.code} · {row.category}
-                {row.selected_track ? ` · ${row.selected_track === "thesis" ? "Academic / Thesis" : "Industry"} track` : ""}
+                {row.selected_track ? ` · ${trackLabel(row.selected_track)} track` : ""}
               </p>
             </div>
             <span className={`${styles.badge} ${row.percent === 100 ? styles.badgeGreen : styles.badgeMuted}`}>

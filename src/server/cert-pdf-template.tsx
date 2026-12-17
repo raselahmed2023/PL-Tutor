@@ -1,5 +1,6 @@
 import path from "node:path";
 import { Document, Font, Image as PdfImage, Page, Path, renderToBuffer, StyleSheet, Svg, Text, View } from "@react-pdf/renderer";
+import { trackLabel as formatTrackLabel } from "@/lib/tracks";
 
 Font.register({
   family: "Noto Bengali",
@@ -214,7 +215,7 @@ function readableDate(value: string) {
 
 export function CertificatePdfDocument({ data }: { data: CertificatePdfData }) {
   const trackLabel = data.selectedTrack
-    ? `${data.selectedTrack === "thesis" ? "Academic / Thesis" : "Industry"} Track · `
+    ? `${formatTrackLabel(data.selectedTrack)} Track · `
     : "";
   return (
     <Document

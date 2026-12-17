@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useRouter, useSearchParams } from "next/navigation";
 import { useCallback, useEffect, useRef, useState, useTransition, type RefObject } from "react";
 import { interleaveCurriculumItems } from "@/lib/curriculum";
+import { courseBranchTracks, trackLabel } from "@/lib/tracks";
 import { ProfessorTou } from "@/components/tou/ProfessorTou";
 import dynamic from "next/dynamic";
 import { InlineStageRenderer } from "./InlineStageRenderer";
@@ -175,7 +176,7 @@ export function LearningWorkspace({data}: {data:WorkspaceData}) {
       {data.course.hasDualTrack && !quizActive && <select className="min-w-0 max-w-full" aria-label="Learning track" value={data.enrollment.selectedTrack ?? ""} disabled={!data.canSelectTrack || busy || refreshing}
         onChange={e=>void save(path+"/track","PATCH",{selected_track:e.target.value})}>
         <option value="" disabled>{data.canSelectTrack ? "Choose track" : "Complete foundation to choose a track"}</option>
-        <option value="industry">Industry</option><option value="thesis">Thesis</option>
+        {courseBranchTracks(data.missions).map(t => <option key={t} value={t}>{trackLabel(t)}</option>)}
       </select>}
     </div>
     {!quizActive && <>

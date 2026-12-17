@@ -7,9 +7,10 @@ import {
   buildSearchQuery, describeVideo, searchPools, selectClassVideos, type ClassSourcingRequest, type VideoAuditResult,
 } from "../src/server/youtube-sourcer";
 import { languageSubject, reviewPass, reviewQueries, type Episode } from "./review-topics";
+import type { RoadmapSource } from "./roadmap-source";
 
 export interface Playlist { id: string; language: string; title: string; channel: string }
-export const providers = ["playlist", "web", "local"] as const;
+export const providers = ["roadmap", "playlist", "web", "local"] as const;
 type Provider = typeof providers[number];
 interface Discovery {
   stats: { failures: number; webConfigured: boolean };
@@ -17,6 +18,11 @@ interface Discovery {
   local(query: string): Promise<string[]>;
 }
 interface Origin { provider: Provider | "search"; playlistId?: string }
+const emptyRoadmap: RoadmapSource = {
+  configured: false,
+  stats: { nodesIndexed: 0, cacheHit: false, roadmapRequests: 0 },
+  match: () => ({ videoIds: [], playlistIds: [] }),
+};
 
 /** Course Studio also uses needs_review when an editor removes the last video. */
 export function canSource(sourcing: Record<string, unknown> | null, hasVideo: boolean, retryReview = false) {
@@ -32,23 +38,26 @@ export function canSource(sourcing: Record<string, unknown> | null, hasVideo: bo
 export function sourceOptions(args: string[]) {
   const seen = new Set<string>();
   const codes: string[] = [];
-  let limit = Number.MAX_SAFE_INTEGER, course = "";
+  let limit = Number.MAX_SAFE_INTEGER, course = "", roadmapDir = process.env.ROADMAP_REPO_DIR?.trim() ?? "";
   let enabled: Provider[] = [...providers];
   for (const arg of args) {
     if (/^PL-[A-Z0-9]+-\d+$/.test(arg)) { codes.push(arg); continue; }
-    const [key, value] = arg.split("=", 2);
-    if (seen.has(key) || arg.split("=").length > 2) throw Error("Invalid or duplicate option");
+    const eq = arg.indexOf("=");
+    const key = eq === -1 ? arg : arg.slice(0, eq);
+    const value = eq === -1 ? undefined : arg.slice(eq + 1);
+    if (seen.has(key)) throw Error("Invalid or duplicate option");
     seen.add(key);
-    if (key === "--course" && /^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(value ?? "")) course = value;
+    if (key === "--course" && /^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(value ?? "")) course = value!;
     else if (key === "--limit" && /^[1-9]\d*$/.test(value ?? "") && Number.isSafeInteger(Number(value))) limit = Number(value);
+    else if (key === "--roadmap-dir" && value?.trim()) roadmapDir = value.trim();
     else if (key === "--providers" && value) {
       const names = value.split(",");
       enabled = providers.filter(p => names.includes(p));
-      if (enabled.length !== names.length) throw Error("Expected playlist,web,local or a subset");
+      if (enabled.length !== names.length) throw Error("Expected roadmap,playlist,web,local or a subset");
     } else if (!["--allow-yt-search","--dry-run","--retry","--retry-review"].includes(arg)) throw Error("Invalid source option");
   }
   if (course && codes.length) throw Error("Use a slug or course codes, not both");
-  return { course, codes, limit, enabled, dryRun: seen.has("--dry-run"), retry: seen.has("--retry"),
+  return { course, codes, limit, enabled, roadmapDir, dryRun: seen.has("--dry-run"), retry: seen.has("--retry"),
     retryReview: seen.has("--retry-review"), allowSearch: seen.has("--allow-yt-search") };
 }
 
@@ -89,7 +98,7 @@ export function discoveryQuery(request: ClassSourcingRequest, pool: keyof typeof
 }
 
 export function createWaterfall(
-  options: ReturnType<typeof sourceOptions>, cache: PlaylistCache, discovery: Discovery,
+  options: ReturnType<typeof sourceOptions>, cache: PlaylistCache, discovery: Discovery, roadmap: RoadmapSource = emptyRoadmap,
 ) {
   const meter: RequestMeter = { search: 0, playlistItems: 0, videos: 0, searchLimit: options.allowSearch ? 9 : 0 };
   const checked = new Map<string, VideoAuditResult>();
@@ -118,7 +127,8 @@ export function createWaterfall(
         // Only videos.list can populate this map. A failed batch aborts the lesson before any write.
         const rows = await videoDetails(missing, true, meter);
         if (rows.some(row => !row.snippet?.title || !row.status?.privacyStatus ||
-            typeof row.status.embeddable !== "boolean" || !row.contentDetails?.duration)) {
+            typeof row.status.embeddable !== "boolean" || !row.contentDetails ||
+            (!row.contentDetails.duration && !["upcoming", "live"].includes(row.snippet.liveBroadcastContent ?? "")))) {
           throw new YouTubeError("unavailable");
         }
         const results = new Map(rows.map(row => [row.id, describeVideo(row)]));
@@ -133,7 +143,26 @@ export function createWaterfall(
     }
     let selection = selectClassVideos(request, []);
     for (const provider of options.enabled) {
-      if (provider === "playlist") {
+      if (provider === "roadmap") {
+        if (!roadmap.configured || audio) continue;
+        const matched = roadmap.match(request);
+        add(matched.videoIds, { provider });
+        if (matched.videoIds.length) {
+          selection = await verify();
+          if (selection.videos.length) break;
+        }
+        for (const pid of matched.playlistIds) {
+          if (!failedPlaylists.has(pid)) {
+            try {
+              add((await fetchPlaylistItems(pid, cache, meter)).slice(0, 25), { provider, playlistId: pid });
+            } catch (error) {
+              if (!(error instanceof YouTubeError) || ["budget","quota"].includes(error.kind)) throw error;
+              failedPlaylists.add(pid);
+            }
+          }
+          if (failedPlaylists.has(pid)) incomplete = true;
+        }
+      } else if (provider === "playlist") {
         for (const { id, language } of playlists) {
           if (!pools.some(pool => pool === language)) continue;
           if (!failedPlaylists.has(id)) {

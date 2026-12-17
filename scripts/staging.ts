@@ -85,8 +85,8 @@ async function run() {
       console.log("Imported", data.courses.length, "drafts, excluding learner and video rows.");
       return;
     }
-    const scripts:Record<string,string> = { source:"scripts/source-videos.ts", review:"src/db/course-review.ts", report:"scripts/catalog-report.ts", candidates:"scripts/recheck-catalog.ts", academic:"scripts/academic-videos.ts" };
-    if (!Object.hasOwn(scripts,action)) throw Error("Expected backup, import, source, candidates, academic, checkpoints, report or review.");
+    const scripts:Record<string,string> = { source:"scripts/source-videos.ts", review:"src/db/course-review.ts", report:"scripts/catalog-report.ts", candidates:"scripts/recheck-catalog.ts", academic:"scripts/academic-videos.ts", seed:"src/db/seed.ts" };
+    if (!Object.hasOwn(scripts,action)) throw Error("Expected backup, import, source, candidates, academic, checkpoints, seed, report or review.");
     const child = spawn(process.execPath, ["--import","tsx",scripts[action],...args], { stdio:"inherit" });
     process.exitCode = await new Promise<number>((resolve) => child.on("exit", code => resolve(code ?? 1)));
   } finally { await local.close(); }

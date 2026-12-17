@@ -1,6 +1,7 @@
 import { and, asc, eq, isNull, sql } from "drizzle-orm";
 import { courses, db, enrollments, moduleProgress, modules, user } from "@/db";
 import type { selectedTracks } from "@/db/schema/domains";
+import { courseBranchTracks, isBranchTrack } from "@/lib/tracks";
 import type { WorkspaceResult } from "./workspace";
 
 export const MAX_ACTIVE_COURSES = 3;
@@ -93,10 +94,11 @@ export type TrackResult =
   | { status: "invalid_track" };
 
 export async function setSelectedTrack(userId: string, workspace: WorkspaceResult, track: unknown): Promise<TrackResult> {
-  if (track !== "industry" && track !== "thesis") return { status: "invalid_track" };
+  if (!isBranchTrack(track)) return { status: "invalid_track" };
   if (workspace.status !== "ok" || workspace.data.enrollment.completedAt) return { status: "not_enrolled" };
-  const { course, enrollment, canSelectTrack } = workspace.data;
+  const { course, enrollment, canSelectTrack, missions: courseMissions } = workspace.data;
   if (!course.hasDualTrack) return { status: "no_dual_track" };
+  if (!courseBranchTracks(courseMissions).includes(track)) return { status: "invalid_track" };
   if (!canSelectTrack) return { status: "foundation_incomplete" };
 
   const [updated] = await db.update(enrollments).set({ selectedTrack: track })

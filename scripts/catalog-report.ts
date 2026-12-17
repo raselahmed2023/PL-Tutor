@@ -10,6 +10,7 @@ import { videoDetails, usage, quotaDate } from "../src/server/youtube-api";
 const safe = (s:string) => s.replaceAll("|","/").replace(/[<>\r\n]/g," ").trim();
 function discoveryLabel(value: unknown) {
   if (!value || typeof value !== "object" || !("provider" in value)) return;
+  if (value.provider === "roadmap") return "Developer roadmap";
   if (value.provider === "playlist" && "playlistId" in value && typeof value.playlistId === "string" &&
       /^[\w-]{10,80}$/.test(value.playlistId)) return "[Playlist](https://www.youtube.com/playlist?list=" + value.playlistId + ")";
   if (value.provider === "web") return "Web search";

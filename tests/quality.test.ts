@@ -1,7 +1,9 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import {reviewBank} from "../src/db/review-bank";
+import {reviewBank,checkpointTitle} from "../src/db/review-bank";
+import {expansionCourses} from "../src/db/catalog-expansion";
 import cards from "../src/db/review-cards.json";
+import {courseBranchTracks} from "../src/lib/tracks";
 import {validQuiz,validRubric} from "../src/server/course-quality";
 import {buildSnapshot,gradeSnapshot,publicQuestions} from "../src/server/quiz-service";
 import {computeUnlockAt} from "../src/server/drip-engine";
@@ -64,4 +66,55 @@ test("YouTube selection skips non-embeddable and previously used lectures",async
   const checks=await auditYouTubeVideos(ids);
   assert.equal(checks.get(ids[0])?.available,false);
   assert.equal(checks.get(ids[2])?.available,true);
+});
+
+test("Expansion courses satisfy curriculum interleaving, checkpoints, dual-track, and LeetCode slug invariants",()=>{
+  assert.deepEqual(expansionCourses.map(c=>c.code),["PL-PDM-201","PL-BI-201","PL-LC-201"]);
+  const slugRe=/^[a-z0-9]+(?:-[a-z0-9]+)*$/;
+  for (const course of expansionCourses) {
+    const missionTracks=new Map(course.missions.map(m=>[m.title,m.trackKey]));
+    let finalCapstones=0;
+    let mocks=0;
+    for (const mod of course.modules) {
+      assert.ok(missionTracks.has(mod.mission), `Unknown mission ${mod.mission}`);
+      const cp=checkpointTitle(mod.title);
+      assert.ok(cp, `Missing checkpoint for ${mod.title}`);
+      const bank=reviewBank(course.code, cp);
+      assert.ok(validQuiz(bank) && bank.every(q=>q.draft===true), `Invalid 20-MCQ checkpoint bank for ${mod.title}`);
+      const quizzes=mod.items.filter(i=>i.itemType==="quiz");
+      assert.equal(quizzes.length, 1, `Expected 1 quiz in ${mod.title}`);
+      assert.equal(quizzes[0].title, cp);
+      mod.items.forEach((item, idx)=>{
+        if (item.itemType==="class" || item.itemType==="conceptual_session") {
+          const bullets=item.topicBullets ?? [];
+          assert.ok(bullets.length>=6 && bullets.length<=10, `Topic bullet count off in ${item.title}`);
+          assert.equal(new Set(bullets).size, bullets.length, `Duplicate bullets in ${item.title}`);
+          const next=mod.items[idx+1];
+          assert.equal(next?.itemType, "assignment", `Missing mandatory assignment right after ${item.title}`);
+          if (course.code==="PL-LC-201" && item.itemType==="class") {
+            const pluginData=item.pluginData as {leetcode_slugs?: unknown} | undefined;
+            const slugs=Array.isArray(pluginData?.leetcode_slugs) ? pluginData.leetcode_slugs : [];
+            assert.ok(slugs.length>=3 && slugs.length<=5, `Expected 3-5 LeetCode slugs on ${item.title}`);
+            for (const slug of slugs) {
+              assert.equal(typeof slug, "string");
+              assert.match(slug as string, slugRe);
+            }
+          }
+        }
+        if (item.assignment) {
+          assert.ok(validRubric(item.assignment.rubric), `Rubric must sum to 100 in ${item.title}`);
+          assert.ok(!/^Complete ".*evidence of verification\.$/.test(item.assignment.prompt), `Placeholder prompt in ${item.title}`);
+        }
+        if (item.itemType==="capstone") finalCapstones++;
+        if (item.itemType==="mock_interview") mocks++;
+      });
+    }
+    assert.equal(finalCapstones, 1, `${course.code} must have 1 shared capstone`);
+    assert.ok(mocks>=1, `${course.code} must include Professor Tou mock interview`);
+  }
+  const pdm=expansionCourses.find(c=>c.code==="PL-PDM-201")!;
+  assert.equal(pdm.hasDualTrack, true);
+  assert.deepEqual(courseBranchTracks(pdm.missions), ["product_management","product_design"]);
+  const lc=expansionCourses.find(c=>c.code==="PL-LC-201")!;
+  assert.deepEqual(lc.enabledPlugins, ["leetcode","dsa_visualizer"]);
 });

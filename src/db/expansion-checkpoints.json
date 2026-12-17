@@ -1,0 +1,699 @@
+{
+  "Discovery, User Research & Information Architecture": {
+    "cards": [
+      ["Jobs to Be Done", "Framing user motivation around the progress a person hires a product to make in a given circumstance"],
+      ["Contextual Inquiry", "Observing and interviewing users inside their actual work environment as tasks unfold"],
+      ["Opportunity Solution Tree", "Visualizing desired outcomes, customer opportunities, candidate solutions, and assumption tests"],
+      ["Open Card Sorting", "Asking participants to group content labels and invent their own category names"],
+      ["Tree Testing", "Evaluating findability in a text-only hierarchy without visual layout cues"],
+      ["Leading Question Bias", "Interview phrasing that nudges a participant toward confirming the interviewer's hypothesis"],
+      ["Empathy Map", "Synthesizing what users say, think, do, and feel to reveal friction and unmet needs"],
+      ["Edge-State Flow", "Designing explicit empty, loading, error, and permission-denied screen paths"],
+      ["Closed Card Sorting", "Testing how well users place items into an already proposed navigation taxonomy"],
+      ["Task Flow Diagram", "Tracing step-by-step screens and decisions required to complete one core user goal"]
+    ],
+    "cases": [
+      "During discovery interviews you want to understand past behavior instead of hypothetical future promises.",
+      "You want users to organize 40 product concepts into their own natural categories before naming the nav.",
+      "A wireframe omits what happens when an API search returns zero records or times out.",
+      "Stakeholders jump straight to building a feature before agreeing on which user problem it solves.",
+      "A team tests whether users can locate billing settings in a hierarchy before styling the UI.",
+      "An interviewer asks 'Wouldn't you love a faster export button?' during a customer interview.",
+      "Research notes show contradictions between what users claim in meetings and how they behave on screen.",
+      "You already defined five top-level menu labels and want to validate whether users file items accurately.",
+      "A designer documents every screen decision needed for a user to submit an expense claim.",
+      "A PM needs to connect a business retention goal to specific customer pain points and experiments."
+    ],
+    "prior": [
+      "You must establish customer friction before deciding on interface layout.",
+      "Taxonomy labels should mirror user vocabulary rather than internal database table names.",
+      "A complete flow covers error recovery alongside the ideal happy path.",
+      "Discovery artifacts connect qualitative observations to concrete product decisions.",
+      "Evaluating navigation structure early avoids expensive visual redesign later."
+    ],
+    "topics": ["Discovery Framing", "Information Architecture"],
+    "problem": [
+      "A B2B team notices users abandon onboarding at step 3 but keeps debating button colors. What discovery step resolves the root cause fastest?",
+      "Run contextual user interviews plus task-flow drop-off analysis focused on step 3",
+      "Launch an A/B test changing primary CTA colors across step 3",
+      "Conduct a closed card sort on the footer links",
+      "Observing and interviewing users at the exact friction step uncovers missing mental models or data gaps before guessing UI tweaks."
+    ]
+  },
+  "Usability Testing & Product Metrics": {
+    "cards": [
+      ["Moderated Usability Test", "Facilitated session observing a user complete realistic tasks aloud with follow-up probing"],
+      ["Heuristic Evaluation", "Expert inspection of an interface against established usability principles such as visibility of status"],
+      ["Activation Metric", "Percentage of signups who reach the core value moment within a target timeframe"],
+      ["Retention Cohort", "Tracking what share of users from a shared signup window return over subsequent weeks"],
+      ["Severity Rating", "Prioritizing usability defects by frequency, user impact, and persistence across tasks"],
+      ["Think-Aloud Protocol", "Having participants narrate expectations and confusion in real time while using a prototype"],
+      ["DAU/MAU Stickiness", "Ratio of daily active users to monthly active users indicating habitual product engagement"],
+      ["Task Completion Rate", "Share of test participants who successfully finish a benchmark scenario without intervention"],
+      ["Vanity Metric", "Raw cumulative count such as total signups that rises even when retention collapses"],
+      ["Event Instrumentation", "Defining unambiguous client and server telemetry events with consistent properties"]
+    ],
+    "cases": [
+      "A facilitator asks a participant to book a trip without hints while narrating every expectation.",
+      "Three UX reviewers audit a checkout flow against Nielsen's error prevention and consistency rules.",
+      "Leadership celebrates 100k cumulative downloads while Day-7 active retention sits near 2%.",
+      "Analytics engineers standardize user_id and plan_tier properties across web and mobile events.",
+      "Only 22% of new workspaces ever invite a teammate or publish their first document.",
+      "Product managers compare Week-4 retention of January signups against February signups.",
+      "A team needs to decide which of 14 usability bugs found in testing must block launch.",
+      "You want to measure whether a SaaS workflow drives daily habit versus occasional monthly lookups.",
+      "In a 5-user prototype test, four users fail to find the save action on the edit screen.",
+      "A moderated test asks participants to complete a realistic billing update end-to-end."
+    ],
+    "prior": [
+      "Task flows from IA define the exact scenarios tested during usability sessions.",
+      "Edge states uncovered in wireframing often drive the highest-severity usability failures.",
+      "Interview synthesis provides context for why funnel telemetry drops off.",
+      "Consistent naming in IA simplifies event taxonomy instrumentation.",
+      "Testing with five representative users surfaces most major task blockers."
+    ],
+    "topics": ["Usability Evaluation", "Funnel & Cohort Telemetry"],
+    "problem": [
+      "Signups doubled after an ad campaign, yet weekly active teams stayed flat. Which diagnostic metric isolates the breakdown?",
+      "Activation rate to the core value milestone segmented by signup cohort",
+      "Total lifetime pageviews across marketing landing pages",
+      "App store average star rating over the past 12 months",
+      "Measuring activation by cohort reveals whether new users fail to reach core value immediately after signup."
+    ]
+  },
+  "Product Strategy, PRDs & Prioritization": {
+    "cards": [
+      ["PRD Non-Goals", "Explicitly listing out-of-scope use cases to prevent scope creep during engineering execution"],
+      ["RICE Scoring", "Ranking initiatives using Reach, Impact, Confidence, divided by Effort"],
+      ["Kano Model", "Classifying features into Basic Must-Haves, Linear Performance, and Delighters"],
+      ["Now-Next-Later Roadmap", "Communicating strategy by confidence horizon rather than brittle fixed calendar dates"],
+      ["Acceptance Criteria", "Testable behavioral conditions defining when a user story is complete"],
+      ["Cost of Delay", "Quantifying revenue or risk lost per week while an initiative remains unshipped"],
+      ["Opportunity Sizing", "Estimating upside by multiplying addressable user volume by plausible conversion lift"],
+      ["Trade-Off Log", "Documenting rejected alternatives and reasoning so future teams avoid re-litigating decisions"],
+      ["Must-Have Attribute", "Kano baseline feature whose absence triggers dissatisfaction even if its presence barely delights"],
+      ["Confidence Multiplier", "RICE adjustment discounting speculative impact estimates that lack research evidence"]
+    ],
+    "cases": [
+      "Sales pressures engineering to add custom SSO exports into a Q2 onboarding revamp PRD.",
+      "Two initiatives promise identical revenue lift, yet one takes two engineer-weeks and the other takes twelve.",
+      "Leadership demands exact launch dates six months ahead for an unvalidated AI workflow.",
+      "A feature score is inflated because a PM assumed 100% impact with zero customer data.",
+      "Engineers interpret a user story differently because boundary validation rules were omitted.",
+      "Compliance deadlines penalize a company $25k per week after May 1 if audit logs miss launch.",
+      "Basic mobile login fails; adding animated confetti elsewhere will not raise satisfaction.",
+      "Six months after launch, a new PM asks why the team chose webhooks over polling.",
+      "Before committing a sprint, you estimate how many paying accounts could plausibly adopt a new report.",
+      "You need a lightweight scoring formula comparing reach, impact, confidence, and effort."
+    ],
+    "prior": [
+      "User discovery interviews supply the evidence driving RICE confidence scores.",
+      "Activation funnel bottlenecks anchor opportunity sizing for roadmap items.",
+      "Clear edge-state flows translate directly into engineering acceptance criteria.",
+      "Usability findings help classify broken baseline workflows versus delighters.",
+      "Problem framing prevents PRDs from turning into unvalidated feature wishlists."
+    ],
+    "topics": ["PRD Scoping", "RICE & Prioritization"],
+    "problem": [
+      "Initiative A reaches 4,000 users/quarter (Impact 2, Confidence 50%, Effort 4 person-months). Initiative B reaches 2,000 users (Impact 3, Confidence 100%, Effort 2 person-months). Which scores higher on RICE?",
+      "Initiative B (3,000) outranks Initiative A (1,000)",
+      "Initiative A (2,000) outranks Initiative B (1,500)",
+      "Both tie at 1,500 under standard RICE scoring",
+      "RICE(A) = (4000*2*0.5)/4 = 1000 while RICE(B) = (2000*3*1.0)/2 = 3000, showing higher confidence and lower effort win."
+    ]
+  },
+  "Experimentation, GTM Launch & PM Alignment": {
+    "cards": [
+      ["North Star Metric", "Single metric capturing the core value delivered to customers that drives sustainable growth"],
+      ["Guardrail Metric", "Safety metric such as latency or refund rate monitored to ensure an experiment causes no harm"],
+      ["Sample Ratio Mismatch", "Unequal variant traffic split signaling broken randomization or telemetry loss"],
+      ["Peeking Problem", "Stopping an A/B test early on temporary p-value dips, inflating false positives"],
+      ["Phased Rollout", "Exposing a new release incrementally (5%, 25%, 100%) to contain blast radius"],
+      ["Positioning Statement", "Defining target segment, problem, category, differentiation, and proof for GTM messaging"],
+      ["Pre-Mortem Review", "Imagining launch failure ahead of release to uncover operational and GTM risks early"],
+      ["Novelty Effect", "Temporary engagement spike caused by curiosity about a new UI that decays over time"],
+      ["Statistical Power", "Probability of detecting a true effect of a chosen minimum size without false negatives"],
+      ["Cross-Functional Sync", "Aligning engineering, design, marketing, and support around launch readiness and ownership"]
+    ],
+    "cases": [
+      "An onboarding A/B test boosts Day-1 clicks by 18%, but support tickets and churn double.",
+      "A 50/50 split experiment logs 52,000 control users and 45,000 treatment users.",
+      "A stakeholder asks to ship the treatment on Day 2 because p < 0.05 appeared briefly.",
+      "An engagement lift disappears completely by Week 3 as returning users grow accustomed to the layout.",
+      "Before releasing billing changes to all enterprise accounts, the team enables it for 5% of traffic.",
+      "Marketing and sales disagree on who the ideal customer profile and value proposition target.",
+      "A PM gathers engineering, legal, and support two weeks pre-launch to ask 'Why might this fail?'.",
+      "An underpowered experiment concludes 'no difference' despite missing a 10% real lift.",
+      "Teams align around a unifying value metric such as weekly collaborative sessions completed.",
+      "Support lacks troubleshooting macros on launch day because GTM enablement was skipped."
+    ],
+    "prior": [
+      "RICE opportunity sizing estimates the minimum detectable effect needed in A/B tests.",
+      "PRD non-goals clarify which launch segments are deferred past V1 GTM.",
+      "Activation and retention cohorts supply the baseline variance for power calculations.",
+      "Trade-off logs keep cross-functional stakeholders aligned during launch compromises.",
+      "Usability testing mitigates major UX errors before exposing an A/B test to live traffic."
+    ],
+    "topics": ["Experiment Integrity", "GTM & Launch Readiness"],
+    "problem": [
+      "An A/B test shows +9% checkout conversion (p = 0.01) but variant traffic is 44% vs 56% control despite a 50/50 config. What should the PM do?",
+      "Halt rollout decisions and debug the Sample Ratio Mismatch before trusting results",
+      "Ship immediately to 100% because p = 0.01 proves statistical significance",
+      "Re-run the test without changing code and combine both datasets",
+      "A Sample Ratio Mismatch invalidates randomization; shipping before fixing assignment or logging bias risks a false conclusion."
+    ]
+  },
+  "Visual Hierarchy, Figma Auto-Layout & Components": {
+    "cards": [
+      ["Visual Hierarchy", "Guiding attention order using scale, weight, contrast, spacing, and alignment"],
+      ["8pt Spatial Grid", "Using multiples of 8px (and 4px half-steps) for consistent padding, margins, and sizing"],
+      ["Figma Auto-Layout", "Dynamic container rules driving padding, gaps, alignment, and hug/fill resizing"],
+      ["Fill Container", "Auto-layout sizing mode making a child stretch across available parent width or height"],
+      ["Hug Contents", "Auto-layout sizing mode shrinking a frame tightly around its children plus padding"],
+      ["Component Variants", "Grouping related states like default, hover, and disabled under one component set"],
+      ["Boolean Property", "Toggling an optional sub-element such as a leading icon directly on a component instance"],
+      ["Typography Scale", "Modular progression of font sizes and line heights establishing clear heading levels"],
+      ["Constraints", "Pinning layer edges or centering behavior relative to a parent frame when resized"],
+      ["Slot Pattern", "Exposing a swappable placeholder sub-component inside a card or modal shell"]
+    ],
+    "cases": [
+      "A button component breaks when translated into German because its frame width was fixed.",
+      "A designer maintains 18 separate button components instead of one unified set with size and state axes.",
+      "Body text and H2 headings share almost the same weight and size, leaving the page hard to scan.",
+      "Inside a card header, the title needs to stretch while the action badge stays compact.",
+      "An optional trailing icon on an input field should toggle on or off without detaching instances.",
+      "Spacing across cards alternates randomly between 11px, 15px, and 19px.",
+      "A modal body needs to accept arbitrary nested forms or tables without detaching the modal component.",
+      "A top navigation bar shrinks incorrectly on tablet widths because child icons were pinned left-only.",
+      "Labels inside a pill badge should resize automatically around any text string.",
+      "A form layout feels cramped until vertical gaps follow a structured rhythmic spacing scale."
+    ],
+    "prior": [
+      "Information architecture sets the content priority that visual hierarchy communicates.",
+      "Low-fidelity wireframes define the containers later built with Auto-Layout.",
+      "Edge states from discovery determine which component error/empty variants are required.",
+      "User flows highlight repeated patterns worthy of reusable Figma components.",
+      "Usability testing flags unclear hierarchy when users miss primary actions."
+    ],
+    "topics": ["Auto-Layout Constraints", "Component API Design"],
+    "problem": [
+      "A responsive card has a 1-to-3 line title on the left and a fixed status pill on the right inside a horizontal Auto-Layout row. Which sizing keeps the title wrapping cleanly without pushing the pill off-card?",
+      "Title set to Fill container and status pill set to Hug contents",
+      "Both title and status pill set to Fixed width",
+      "Title set to Hug contents and outer card set to Fixed height",
+      "Setting the text layer to Fill container lets it wrap inside remaining space while Hug keeps the badge compact."
+    ]
+  },
+  "Design Systems, Prototyping, WCAG & Handoff": {
+    "cards": [
+      ["Primitive Token", "Raw palette or scale value such as blue-600 or space-4 independent of UI context"],
+      ["Semantic Token", "Purpose-named alias such as color-bg-danger referencing a primitive for consistent meaning"],
+      ["Figma Variables", "Typed design tokens supporting multiple modes like light and dark themes natively"],
+      ["WCAG Contrast Ratio", "Minimum 4.5:1 luminance contrast for normal text and 3:1 for large text or UI controls"],
+      ["Keyboard Focus Ring", "Visible focus indicator allowing non-mouse users to track interactive element position"],
+      ["Smart Animate", "Prototyping transition interpolating matching layer properties smoothly between frames"],
+      ["Component Governance", "Process for proposing, versioning, deprecating, and documenting shared system updates"],
+      ["Redline Annotations", "Explicit spacing, behavior, ARIA, and responsive notes attached for developer handoff"],
+      ["Component Token", "Scoped override token such as button-primary-bg mapping semantic choices to one element"],
+      ["ARIA Role Spec", "Accessible role, state, and label expectations documented alongside visual states"]
+    ],
+    "cases": [
+      "Changing a brand color requires editing 400 hard-coded hex fills because semantic aliases were skipped.",
+      "Light-gray placeholder text on a white input fails legibility for low-vision users.",
+      "A dark mode switch must swap surface and text colors across 30 screens automatically.",
+      "Keyboard-only users cannot tell which menu link is active when pressing Tab.",
+      "A prototype drawer jumps abruptly instead of sliding smoothly because layer names differed.",
+      "Product teams duplicate custom datepickers because there is no contribution workflow for the library.",
+      "Developers guess focus order, screen-reader labels, and breakpoint behavior from static PNGs.",
+      "A team needs both light theme and high-contrast theme bindings without duplicating components.",
+      "You want error text color to share one semantic meaning across alerts, inputs, and banners.",
+      "A 14px body copy color measures 3.1:1 against its card surface."
+    ],
+    "prior": [
+      "Figma Auto-Layout and variants form the building blocks governed by the design system.",
+      "Typography and 8pt grid choices encode directly into primitive and semantic token scales.",
+      "Usability testing catches prototype interaction flaws before developer handoff.",
+      "Edge-state wireframes ensure handoff specs cover loading, empty, and error ARIA states.",
+      "Component slot patterns keep shared system libraries flexible without detaching."
+    ],
+    "topics": ["Token Architecture", "Accessibility & Handoff"],
+    "problem": [
+      "A design system team wants dark mode and brand re-theming without touching component layers. Which token layering enables this cleanly?",
+      "Bind component layers to semantic tokens mapped to primitive palette variables per mode",
+      "Apply primitive hex values directly on component variants and duplicate frames for dark mode",
+      "Hard-code RGB styles inside every screen without variable aliasing",
+      "Semantic tokens decouple UI intent (e.g. bg-surface) from raw primitives, letting mode switches swap values safely."
+    ]
+  },
+  "Product Launch Capstone & Career Readiness": {
+    "cards": [
+      ["Launch Readiness Review", "Cross-functional go/no-go check verifying product QA, telemetry, docs, and rollback plans"],
+      ["Post-Launch Telemetry", "Monitoring adoption, errors, and retention immediately after release to guide iteration"],
+      ["Case Study Narrative", "Structuring portfolio work around problem, constraints, trade-offs, outcome, and learnings"],
+      ["Design-Eng Critique", "Constructive review evaluating feasibility, edge cases, accessibility, and user impact"],
+      ["Post-Mortem Learning", "Blameless review extracting systemic improvements after missed goals or incidents"],
+      ["Portfolio Metrics Impact", "Quantifying product decisions using before/after conversion, task time, or error drops"],
+      ["Rollback Criteria", "Pre-agreed thresholds triggering immediate feature flag disablement after release"],
+      ["Stakeholder Alignment Brief", "Concise summary aligning leadership on scope, risks, owners, and decision milestones"],
+      ["Iteration Backlog", "Prioritized post-V1 improvements surfaced from live user feedback and telemetry"],
+      ["Cross-Track Synthesis", "Connecting business strategy, user research, system UX, and delivery constraints coherently"]
+    ],
+    "cases": [
+      "A portfolio case study shows only final polished mockups without explaining user research or trade-offs.",
+      "Two hours after launch, checkout latency spikes; the team has no pre-agreed revert threshold.",
+      "Designers and PMs walk into an interview unable to quantify what changed after their feature shipped.",
+      "Before toggling a feature flag to 100%, engineering, design, and support review open blockers.",
+      "A launch finishes on time, yet nobody checks Week-1 funnel metrics to plan V1.1 fixes.",
+      "During critique, reviewers focus on personal taste rather than user tasks and constraints.",
+      "An executive asks for a one-page update summarizing risks, owners, and next milestones.",
+      "A post-launch incident happened because monitoring alerts were missing; the team runs a blameless review.",
+      "A candidate connects discovery insights, PRD scope, and Figma system constraints in one story.",
+      "Customer support flags three confusing error messages during the first 48 hours of release."
+    ],
+    "prior": [
+      "Discovery, metrics, PRD prioritization, and design systems converge in launch readiness.",
+      "Guardrail metrics defined during experimentation become live rollback criteria.",
+      "Usability testing evidence strengthens portfolio impact claims.",
+      "Handoff specs and edge states reduce late-stage launch defects.",
+      "Trade-off logs provide the exact material needed for strong interview case studies."
+    ],
+    "topics": ["Launch Governance", "Portfolio & Case Defense"],
+    "problem": [
+      "In a final product interview, what elevates a PM/Design capstone presentation above showing polished screens?",
+      "Framing the user problem, quantified trade-offs, validation evidence, and post-launch metric outcomes",
+      "Listing every Figma plugin and font family used during visual polish",
+      "Presenting every rejected brainstorm sketch without summarizing the final decision",
+      "Hiring panels look for structured reasoning linking discovery evidence, constraints, trade-offs, and measurable impact."
+    ]
+  },
+  "Data Warehousing & Star Schema Modeling": {
+    "cards": [
+      ["Star Schema", "Dimensional model joining a central fact table directly to denormalized dimension tables"],
+      ["Fact Table Grain", "Exact real-world event or level of detail represented by a single row in a fact table"],
+      ["Slowly Changing Dimension Type 2", "Preserving historical attribute changes by inserting versioned rows with effective dates"],
+      ["Conformed Dimension", "Shared dimension such as dim_date or dim_customer used consistently across multiple facts"],
+      ["Window Function", "SQL calculation operating across related rows via OVER(PARTITION BY ... ORDER BY ...) without collapsing rows"],
+      ["Common Table Expression", "Named temporary subquery defined with WITH to keep complex analytical SQL modular"],
+      ["Surrogate Key", "Warehouse-generated integer or hash key decoupling dimensional joins from source system IDs"],
+      ["Snowflake Schema", "Dimensional variant where dimension tables are normalized into sub-dimension hierarchies"],
+      ["OLTP vs OLAP", "Contrasting high-concurrency transactional row stores with analytical columnar aggregation systems"],
+      ["Rolling Window Aggregation", "Computing 7-day or 30-day moving metrics across ordered date frames in SQL"]
+    ],
+    "cases": [
+      "An order-line fact table accidentally mixes order-header shipping fees with line-item amounts, inflating totals.",
+      "A customer moved cities in June; finance wants January sales attributed to their January city.",
+      "You need to rank top 3 products per region without collapsing individual product rows.",
+      "Both sales and support dashboards need to slice metrics by identical fiscal quarters and regions.",
+      "A source CRM recycles customer IDs after account deletion, risking collisions in historical warehouse joins.",
+      "A 120-line SQL report with four nested subqueries needs clearer step-by-step readability.",
+      "Analytical queries scan billions of historical rows and slow down the production checkout database.",
+      "You compute a 28-day rolling active user count for each calendar date in SQL.",
+      "Power BI performs slowly because normalized 5-hop dimension tables require many extra joins.",
+      "An executive dashboard compares revenue by product category directly joined to sales transactions."
+    ],
+    "prior": [
+      "Clean relational concepts (keys, joins, normalization) underpin dimensional warehouse modeling.",
+      "Clear business questions determine the grain required for each fact table.",
+      "Date dimensions standardize calendar, fiscal, and holiday slicing.",
+      "Window functions build cohort and rolling retention metrics directly in SQL.",
+      "Separating OLAP workloads protects production OLTP reliability."
+    ],
+    "topics": ["Dimensional Modeling", "Analytical BI SQL"],
+    "problem": [
+      "A SaaS company must report historical revenue by the customer tier active on the exact invoice date, even after upgrades. Which modeling choice handles this cleanly?",
+      "SCD Type 2 on dim_customer with effective_from/effective_to dates joined to invoice fact rows",
+      "SCD Type 1 overwriting customer tier in place on dim_customer",
+      "Storing customer tier only inside a mutable OLTP view without snapshots",
+      "SCD Type 2 keeps historical versioned rows so past invoices preserve the tier valid at transaction time."
+    ]
+  },
+  "ETL/ELT Pipelines & Metric Architecture": {
+    "cards": [
+      ["ELT Architecture", "Loading raw extracted data into the cloud warehouse first, then transforming it with SQL"],
+      ["Incremental Watermark", "Processing only new or updated records since the last successful pipeline checkpoint"],
+      ["Idempotent Load", "Pipeline run designed so re-running the same date partition produces identical results without duplicates"],
+      ["Metric Driver Tree", "Decomposing a top-level KPI into multiplicative or additive operational levers"],
+      ["Semantic Layer", "Centralized repository defining canonical metrics, joins, and filters shared across BI tools"],
+      ["Data Contract", "Formal schema, type, and freshness agreement between upstream producers and analytics consumers"],
+      ["Schema Drift", "Unexpected upstream column additions, renames, or type changes breaking downstream jobs"],
+      ["Freshness Test", "Automated check alerting when a source table exceeds its maximum allowed update lag"],
+      ["Staging Layer", "Raw-to-clean SQL layer normalizing column names, types, and deduplicating before marts"],
+      ["Metric Governance", "Ownership and review process preventing conflicting 'Revenue' formulas across departments"]
+    ],
+    "cases": [
+      "Re-running yesterday's failed ingestion job doubled all order rows in the warehouse table.",
+      "Marketing and Finance present two different Monthly Recurring Revenue totals in the same board meeting.",
+      "A backend engineer renames a JSON field, silently turning an executive dashboard KPI to zero.",
+      "Rebuilding a 500M-row table from scratch every hour wastes compute when only today's rows changed.",
+      "Executives ask why net revenue fell; you break it into traffic, conversion, AOV, and churn drivers.",
+      "A warehouse table hasn't refreshed in 14 hours, yet stakeholders view stale numbers without warning.",
+      "Raw CRM exports use messy string dates and inconsistent currency codes across regions.",
+      "An orchestration workflow extracts API events into object storage and transforms them inside Snowflake/Postgres.",
+      "Both Power BI and Looker need identical Net Retention logic without duplicating SQL formulas.",
+      "A team needs automated null and uniqueness assertions running after every transformation build."
+    ],
+    "prior": [
+      "Star schema fact and dimension tables live in the mart layer built by ELT transforms.",
+      "Fact grain rules dictate deduplication keys needed for idempotent loads.",
+      "SQL window functions and CTEs power clean staging-to-mart transformations.",
+      "Conformed dimensions make centralized semantic layers consistent across domains.",
+      "Reliable metrics depend on upstream freshness and schema quality gates."
+    ],
+    "topics": ["Pipeline Reliability", "KPI & Semantic Governance"],
+    "problem": [
+      "Sales and Finance dashboards show different Gross Margin numbers because each BI workbook defines cost differently. What fixes this permanently?",
+      "Define Gross Margin once in a governed semantic layer / warehouse mart consumed by all BI tools",
+      "Ask analysts to email the latest spreadsheet formula before every meeting",
+      "Add a manual footnote on the Finance slide explaining the discrepancy",
+      "Centralizing metric definitions in a shared semantic layer eliminates conflicting formulas across dashboards."
+    ]
+  },
+  "Power BI: Power Query, Relationships & DAX": {
+    "cards": [
+      ["Query Folding", "Power Query pushing transformations down to the SQL source engine rather than local memory"],
+      ["Filter Context", "Set of active row/column/slicer filters evaluated before a DAX measure calculates"],
+      ["Row Context", "Row-by-row evaluation active inside calculated columns and iterator functions like SUMX"],
+      ["CALCULATE Function", "DAX function modifying filter context via explicit filter arguments or context transition"],
+      ["Unidirectional Filter", "Recommended star-schema relationship flowing from dimension (1) to fact (*)"],
+      ["Marked Date Table", "Dedicated contiguous calendar dimension required for DAX time-intelligence functions"],
+      ["Iterator Function", "DAX function such as SUMX evaluating an expression row-by-row before aggregating"],
+      ["Context Transition", "CALCULATE converting an existing row context into an equivalent filter context"],
+      ["DAX VAR Reuse", "Storing intermediate values inside variables so expressions evaluate once per cell cleanly"],
+      ["Bidirectional Trap", "Ambiguous or slow filter propagation caused by overusing two-way relationships"]
+    ],
+    "cases": [
+      "A Power BI refresh takes 40 minutes because a custom Power Query step broke SQL pushdown.",
+      "An analyst needs Total Sales for 'Enterprise' regardless of what segment a report slicer selects.",
+      "You need to multiply Quantity by Unit Price on each line item and sum the result without adding a stored column.",
+      "SAMEPERIODLASTYEAR returns blank because the date column has gaps on weekends.",
+      "Turning on two-way cross-filtering across four tables introduces circular ambiguity errors.",
+      "A measure calls [Total Revenue] three times inside an IF statement, slowing down matrix visuals.",
+      "A Power BI model has two fact tables (Orders and Budgets) sharing dim_date and dim_region.",
+      "You need to understand why [Total Sales] behaves differently inside a measure vs a calculated column.",
+      "Combining 12 monthly CSV files in Power Query into one clean table before loading.",
+      "Using VAR and DIVIDE prevents zero-division errors and simplifies margin percentage DAX."
+    ],
+    "prior": [
+      "Star schema design directly determines clean 1-to-many Power BI relationships.",
+      "Conformed date and customer dimensions enable multi-fact Power BI models.",
+      "Power Query shaping implements staging cleanup before DAX analytical measures.",
+      "Metric definitions from the KPI tree translate cleanly into explicit DAX measures.",
+      "Clean warehouse grains prevent accidental many-to-many Power BI workarounds."
+    ],
+    "topics": ["Power Query & Star Schema", "DAX Context & Performance"],
+    "problem": [
+      "You want a DAX measure for YoY Revenue Growth % that works cleanly across quarters, months, and regions. What model setup is mandatory for DATESYTD / SAMEPERIODLASTYEAR?",
+      "A marked contiguous Date dimension table with a 1-to-many relationship to the fact table",
+      "A bidirectional many-to-many relationship directly on raw timestamp strings",
+      "A calculated column storing hard-coded prior-year values inside the fact table",
+      "DAX time intelligence relies on an unbroken marked Date dimension joined 1-to-many to the fact table."
+    ]
+  },
+  "Tableau, Looker & Executive BI Storytelling": {
+    "cards": [
+      ["FIXED LOD Expression", "Tableau level-of-detail calc computing aggregations at an exact specified grain independent of view"],
+      ["LookML Explore", "Looker semantic model layer defining reusable joins, dimensions, and governed measures"],
+      ["Pre-Attentive Attribute", "Visual cue like color, length, or position processed instantly before conscious reading"],
+      ["Chart Junk Removal", "Eliminating redundant borders, 3D effects, and heavy gridlines to boost data-ink ratio"],
+      ["Dashboard Action Filter", "Interactive click or hover linking summary KPI cards to granular drill-down views"],
+      ["Executive Headline", "Leading a dashboard or slide with the takeaway insight rather than a generic chart label"],
+      ["Variance Narrative", "Explaining what moved a KPI versus budget/prior period, why it moved, and next action"],
+      ["Extract vs Live Connection", "Balancing in-memory query speed against real-time freshness for high-volume dashboards"],
+      ["Bullet Chart", "Compact visual comparing actual performance against a target marker and qualitative bands"],
+      ["Drill-Through Governance", "Structuring executive overview -> diagnostic slice -> row-level detail without clutter"]
+    ],
+    "cases": [
+      "You want each customer's first purchase cohort date computed regardless of which dimensions sit on a Tableau sheet.",
+      "A dashboard uses 3D pie charts, rainbow gradients, and 18 KPI cards with no clear takeaway.",
+      "Clicking a region bar in an executive summary filters the trendline and customer table below.",
+      "A live Tableau connection times out when 200 executives open the Monday morning deck simultaneously.",
+      "A Looker team needs reusable metric definitions governed in Git version control.",
+      "CFO asks why Q3 gross margin missed plan by 240 bps despite higher unit volume.",
+      "A dashboard title reads 'Sales Chart' instead of stating 'EMEA Churn Drove 70% of Q3 ARR Miss'.",
+      "You need to show revenue actual vs quarterly quota across 10 sales territories in minimal space.",
+      "Analysts export raw CSVs because the executive view lacks a clean operational drill-down.",
+      "Two colors in a chart carry no meaning while failing red-green colorblind contrast."
+    ],
+    "prior": [
+      "KPI metric trees define which headlines belong on Page 1 of the executive suite.",
+      "Semantic layer models in LookML or star schemas power fast Tableau extracts.",
+      "SQL cohort logic parallels Tableau FIXED LOD customer-acquisition expressions.",
+      "Data quality and freshness checks establish executive trust in Monday reporting.",
+      "DAX and Tableau calculated fields share the same need for explicit aggregation grain."
+    ],
+    "topics": ["LOD & Semantic Modeling", "Executive Storytelling"],
+    "problem": [
+      "In Tableau, you must group customers by their very first order year even when the worksheet is aggregated at the Product Category level. Which expression computes this reliably?",
+      "{ FIXED [Customer ID] : MIN(YEAR([Order Date])) }",
+      "MIN(YEAR([Order Date])) directly on the category shelf",
+      "{ INCLUDE [Category] : SUM([Sales]) }",
+      "FIXED computes the minimum order year per Customer ID independently of the worksheet's Category grain."
+    ]
+  },
+  "Arrays, Hashing, Two Pointers & Sliding Window": {
+    "cards": [
+      ["Hash Map Complement Lookup", "Storing seen values in O(1) expected time to check target - x in a single pass"],
+      ["Frequency Counter", "Counting character or element occurrences to compare anagrams or find top-k items"],
+      ["Prefix Sum Array", "Precomputing cumulative sums so any subarray range sum answers in O(1) time"],
+      ["Opposite-Ends Two Pointers", "Moving left and right indices inward on sorted or symmetric sequences in O(n) time"],
+      ["Variable Sliding Window", "Expanding right and shrinking left while maintaining a constraint over contiguous elements"],
+      ["Bucket Sort Top-K", "Grouping elements by frequency index 1..n to extract top-k frequent items in O(n) time"],
+      ["Deduplication After Sorting", "Skipping adjacent identical values in 3Sum to avoid duplicate triplets in O(1) extra space"],
+      ["Monotonic Window Property", "Using non-negative values or window counts so shrinking left strictly restores validity"],
+      ["Character Index Window", "Jumping the left pointer past the last seen position of a repeating character"],
+      ["Product Except Self", "Combining prefix and suffix running products in two passes without division"]
+    ],
+    "cases": [
+      "Find two indices adding up to target in an unsorted array in O(n) time.",
+      "Group a list of strings that are permutations of each other.",
+      "Find the length of the longest substring with no repeating characters.",
+      "Check if an alphanumeric string reads the same forward and backward using O(1) extra space.",
+      "Find all unique triplets summing to zero in an integer array.",
+      "Return the k most frequent integers in better than O(n log n) time.",
+      "Determine whether two strings contain identical character multiplicities.",
+      "Find the maximum single buy-sell stock profit in one chronological scan.",
+      "Check if an array contains any duplicate value in linear time.",
+      "Find two elements summing to target in an already sorted 1-indexed array with O(1) space."
+    ],
+    "prior": [
+      "Hash tables provide O(1) amortized lookup at the expense of O(n) space.",
+      "Sorting takes O(n log n) time and unlocks two-pointer scans.",
+      "Contiguous subarray questions signal sliding window or prefix sum patterns.",
+      "Loop invariants guarantee when the left pointer can safely advance.",
+      "Handling empty inputs, single elements, and duplicates prevents subtle bugs."
+    ],
+    "topics": ["Hashing & Frequency Maps", "Pointers & Sliding Windows"],
+    "problem": [
+      "In 'Longest Substring Without Repeating Characters', the window currently covers [L..R] and s[R+1] already appeared at index idx >= L. Where should L move for O(n) time?",
+      "Set L = idx + 1 directly and update the last-seen index of s[R+1]",
+      "Reset L = 0 and restart scanning from R + 1",
+      "Increment L by 1 without checking where the duplicate occurred",
+      "Jumping L directly to idx + 1 maintains a valid duplicate-free window in one O(n) pass."
+    ]
+  },
+  "Stack, Binary Search & Linked Lists": {
+    "cards": [
+      ["Monotonic Decreasing Stack", "Keeping stack elements ordered so the next warmer/greater element resolves popped indices in O(1) amortized time"],
+      ["Bracket Matching Stack", "Pushing expected closing symbols or openers to validate nested scopes in LIFO order"],
+      ["Min Stack Design", "Storing paired running minimums alongside values so getMin executes in O(1) time"],
+      ["Binary Search on Answer", "Binary searching a monotonic feasibility range such as minimum eating speed k"],
+      ["Rotated Array Pivot Check", "Identifying which half [left..mid] or [mid..right] is sorted before narrowing bounds"],
+      ["Floyd Cycle Detection", "Using slow (1-step) and fast (2-step) pointers to detect cycles in O(1) space"],
+      ["Dummy Head Node", "Prepending a sentinel node to simplify head deletions, merges, and boundary checks"],
+      ["In-Place List Reversal", "Flipping next pointers via prev/curr/next references in O(n) time and O(1) space"],
+      ["Doubly Linked List + Hash Map", "Combining O(1) node removal/move-to-front with O(1) key lookup for LRU Cache"],
+      ["Overflow-Safe Midpoint", "Computing left + Math.floor((right - left) / 2) to stay within safe bounds"]
+    ],
+    "cases": [
+      "For each day's temperature, find how many days you must wait for a warmer temperature.",
+      "Find the minimum integer banana-eating speed k so all piles finish within h hours.",
+      "Design a data structure supporting O(1) get and O(1) put with least-recently-used eviction.",
+      "Remove the nth node from the end of a singly linked list in one pass.",
+      "Find the minimum element in a rotated sorted array with distinct elements in O(log n) time.",
+      "Evaluate an arithmetic expression written in Reverse Polish Notation.",
+      "Determine whether a linked list contains a cycle using O(1) auxiliary memory.",
+      "Find the largest rectangular area in a histogram using a monotonic stack.",
+      "Search a target inside a row-sorted and column-sorted 2D matrix in O(log(m*n)) time.",
+      "Merge two sorted linked lists cleanly without special-casing an empty initial head."
+    ],
+    "prior": [
+      "Two pointers extend naturally into fast-and-slow linked-list traversal.",
+      "Hash maps combine with doubly linked lists to power O(1) cache operations.",
+      "Sorted order or monotonic predicate feasibility enables O(log n) binary search.",
+      "Amortized O(n) holds when each element enters and leaves a stack at most once.",
+      "Careful pointer saving prevents broken chains during in-place list edits."
+    ],
+    "topics": ["Monotonic Stack & Binary Search", "Linked Lists & LRU Cache"],
+    "problem": [
+      "To achieve O(1) average time for both get(key) and put(key, value) in an LRU Cache, which combination of data structures works together?",
+      "A Hash Map from key to node reference paired with a Doubly Linked List ordered by recency",
+      "A Min-Heap keyed by timestamp paired with a singly linked list",
+      "A Binary Search Tree ordered by key paired with an array stack",
+      "The Hash Map gives O(1) lookup while the Doubly Linked List enables O(1) unlink and move-to-front."
+    ]
+  },
+  "Trees, Tries & Heaps / Priority Queues": {
+    "cards": [
+      ["Postorder Bottom-Up DFS", "Computing left and right subtree results before combining at the current node (e.g. depth, diameter)"],
+      ["Level-Order BFS", "Using a FIFO queue to process tree nodes layer by layer for level snapshots"],
+      ["BST Range Invariant", "Validating every node against strict (min, max) bounds rather than only immediate children"],
+      ["BST Lowest Common Ancestor", "Splitting when p and q lie on opposite sides of current node, or descending together in O(h) time"],
+      ["Trie Prefix Node", "Tree node mapping characters to child pointers plus an end-of-word flag for O(L) prefix search"],
+      ["K-Sized Min-Heap", "Maintaining the k largest stream elements by evicting the root whenever heap size exceeds k"],
+      ["Two-Heap Running Median", "Balancing a max-heap for the lower half and a min-heap for the upper half in O(log n) per insert"],
+      ["Wildcard Trie DFS", "Branching over all existing child keys when encountering '.' in search-words queries"],
+      ["Tree Symmetry / Inversion", "Swapping left and right child subtrees recursively or iteratively via queue/stack"],
+      ["Heapify Complexity", "Building a binary heap bottom-up in O(n) time instead of O(n log n) individual pushes"]
+    ],
+    "cases": [
+      "Verify that an entire binary tree satisfies global Binary Search Tree ordering rules.",
+      "Design an autocomplete/dictionary supporting insert, exact search, and startsWith in word length time.",
+      "Track the running median of an unbounded integer stream in O(log n) per insertion.",
+      "Return the values of a binary tree grouped level by level from top to bottom.",
+      "Find the kth largest element in an unsorted array without fully sorting it.",
+      "Support word lookups containing '.' wildcard characters over a stored dictionary.",
+      "Find the lowest common ancestor of two nodes inside a Binary Search Tree.",
+      "Compute the maximum depth of a binary tree recursively or with BFS.",
+      "Return the k most frequent words ordered by frequency descending and lexicographically on ties.",
+      "Invert a binary tree by mirroring every node's left and right children."
+    ],
+    "prior": [
+      "Queue-based BFS from linear structures translates directly to tree level traversal.",
+      "Call stack mechanics explain recursive tree traversals cleanly.",
+      "Hash maps inside Trie nodes handle sparse or arbitrary alphabets flexibly.",
+      "O(log k) heap operations beat O(n log n) re-sorting on streaming data.",
+      "Always pass tight range bounds down recursive BST validation calls."
+    ],
+    "topics": ["Tree & BST Invariants", "Tries & Dual-Heap Patterns"],
+    "problem": [
+      "Why does checking only node.left.val < node.val < node.right.val fail to validate a Binary Search Tree?",
+      "A deep right grandchild in the left subtree can exceed the root's value unless (min, max) bounds are propagated",
+      "Because null children cause division by zero during height checks",
+      "Because BSTs prohibit duplicate height leaves at different depths",
+      "Global BST correctness requires every node in the left subtree to stay strictly below all ancestor upper bounds."
+    ]
+  },
+  "Backtracking & Graph Algorithms": {
+    "cards": [
+      ["Choose-Explore-Unchoose", "Backtracking template appending a decision, recursing deeper, and popping state on return"],
+      ["Duplicate Pruning Sort", "Sorting input and skipping i > start && nums[i] === nums[i-1] to avoid duplicate combinations"],
+      ["Grid Flood-Fill DFS/BFS", "Exploring 4-directional neighbors and marking visited cells to count connected islands"],
+      ["Multi-Source BFS", "Seeding the initial queue with all starting sources simultaneously to compute minimum spread time"],
+      ["Kahn Topological Sort", "Tracking in-degrees with a zero-in-degree queue to order DAG dependencies and detect cycles"],
+      ["Three-Color Cycle Detection", "Marking graph nodes unvisited, visiting-in-stack, or completed to catch directed cycles"],
+      ["Union-Find (DSU)", "Tracking disjoint components with path compression and union by rank in near-O(1) amortized time"],
+      ["Dijkstra Shortest Path", "Expanding the minimum-distance frontier via a min-heap for graphs with non-negative weights"],
+      ["Constraint Diagonal Tracking", "Using column, (r-c), and (r+c) sets for O(1) conflict checks in N-Queens"],
+      ["Graph Cloning Map", "Using oldNode -> clonedNode map during DFS/BFS so cyclic edges reuse cloned instances"]
+    ],
+    "cases": [
+      "Generate all distinct permutations or subsets of an input array.",
+      "Determine whether all courses with prerequisite pairs can be finished.",
+      "Find the minimum minutes until every fresh orange adjacent to rotten oranges rots.",
+      "Compute shortest signal propagation delay across weighted directed network edges.",
+      "Place n queens on an n x n board with no two attacking by row, column, or diagonal.",
+      "Count separate land islands inside a 2D binary matrix.",
+      "Check if a given word exists along non-reused adjacent cells in a character grid.",
+      "Deep-copy a connected undirected graph that contains cycles.",
+      "Find all unique combinations of candidates summing to a target with reuse allowed.",
+      "Detect whether a directed dependency graph contains any circular prerequisite loop."
+    ],
+    "prior": [
+      "Tree DFS generalizes directly to graph DFS once a visited set prevents infinite cycles.",
+      "Heaps from the previous module power Dijkstra's priority-queue shortest path.",
+      "BFS queues naturally compute shortest unweighted distances on grids and graphs.",
+      "Cloning requires memoizing visited references just like avoiding repeated subtrees.",
+      "Restoring mutable state cleanly is critical whenever backtracking shares one grid or path buffer."
+    ],
+    "topics": ["Backtracking State & Pruning", "Graph Traversals & Shortest Paths"],
+    "problem": [
+      "In 'Rotting Oranges', why do we push ALL initially rotten oranges into the BFS queue at t = 0 instead of running separate BFS passes one by one?",
+      "Multi-source BFS simulates simultaneous spread in one O(m*n) pass giving exact minimum elapsed minutes",
+      "Because single-source BFS cannot visit diagonal cells in a 2D matrix",
+      "Because Dijkstra requires negative edge weights on grid problems",
+      "Seeding all sources together computes each cell's shortest distance to the nearest rotten orange simultaneously."
+    ]
+  },
+  "Dynamic Programming (1D & 2D)": {
+    "cards": [
+      ["Optimal Substructure", "Problem property allowing optimal solutions to be built from optimal subproblem results"],
+      ["Overlapping Subproblems", "Repeated evaluation of identical states making memoization or tabulation faster than recursion"],
+      ["Top-Down Memoization", "Recursive DFS caching state results in a map or array before returning"],
+      ["Bottom-Up Tabulation", "Iterative loop filling DP states in topological order with optional space compression"],
+      ["House Robber Recurrence", "Choosing max(skip = dp[i-1], take = nums[i] + dp[i-2]) for non-adjacent selection"],
+      ["Unbounded Coin Change", "Iterating target amounts against coin denominations to find minimum coins"],
+      ["Longest Common Subsequence", "2D DP grid matching s1[i] == s2[j] -> 1 + dp[i-1][j-1], else max(up, left)"],
+      ["Levenshtein Edit Distance", "2D DP taking 1 + min(insert, delete, replace) when characters differ"],
+      ["0/1 Knapsack Space Compression", "Iterating capacity backwards from target down to weight to reuse a 1D DP row safely"],
+      ["Patience / Binary Search LIS", "Maintaining smallest possible tail per subsequence length for O(n log n) LIS"]
+    ],
+    "cases": [
+      "Count distinct ways to climb n stairs taking 1 or 2 steps at a time.",
+      "Find the fewest coins needed to sum to an amount when each coin has unlimited supply.",
+      "Determine whether a string can be segmented into space-separated dictionary words.",
+      "Compute the minimum insert, delete, and replace operations to turn word1 into word2.",
+      "Determine if an array can be partitioned into two subsets with equal total sum.",
+      "Count distinct robot paths from top-left to bottom-right moving only right or down.",
+      "Maximize loot from houses along a street without robbing two adjacent houses.",
+      "Count ways to assign + and - signs to numbers so their expression equals target.",
+      "Find the length of the longest strictly increasing subsequence in an array.",
+      "Find the longest subsequence common to two text strings."
+    ],
+    "prior": [
+      "Backtracking recursion trees expose overlapping subproblems solved by DP memoization.",
+      "Directed acyclic dependency graphs explain bottom-up tabulation ordering.",
+      "Binary search optimizes LIS tail maintenance from O(n^2) down to O(n log n).",
+      "Clear state definitions (indices + remaining capacity) prevent off-by-one transition errors.",
+      "Always verify base cases such as empty string or zero amount before iterating."
+    ],
+    "topics": ["1D State Transitions", "2D Grid & Knapsack DP"],
+    "problem": [
+      "When space-optimizing 0/1 Knapsack (Partition Equal Subset Sum) to a 1D boolean array dp[sum], why must the inner loop iterate sum DOWN from target to num?",
+      "To prevent reusing the same element multiple times within a single iteration",
+      "Because JavaScript arrays sort numbers faster in descending index order",
+      "Because forward loops skip negative array indices in 0/1 knapsack",
+      "Iterating backwards ensures dp[s - num] still reflects the previous item's state rather than already including num."
+    ]
+  },
+  "Greedy, Intervals, Bit Manipulation & Mock Synthesis": {
+    "cards": [
+      ["Kadane Maximum Subarray", "Resetting running sum to 0 (or current element) whenever prefix contribution turns negative"],
+      ["Greedy Reach Envelope", "Tracking furthest reachable index i + nums[i] in one pass for Jump Game"],
+      ["Interval Sort by Start", "Sorting intervals by start time to merge overlapping [a, b] and [c, d] ranges linearly"],
+      ["Earliest End Greedy", "Sorting intervals by end time to minimize removals for non-overlapping schedules"],
+      ["XOR Cancellation Identity", "Using a ^ a = 0 and a ^ 0 = a to isolate a single unpaired number in O(1) space"],
+      ["Brian Kernighan Bit Trick", "Clearing the lowest set bit via n = n & (n - 1) to count set 1-bits efficiently"],
+      ["DP Bit Counting Relation", "Computing bits[i] = bits[i >> 1] + (i & 1) in O(n) time"],
+      ["Bitwise Mask Reversal", "Shifting result left and reading least significant bit n & 1 across 32 iterations"],
+      ["Complexity Budget Trade-Off", "Justifying time vs space bounds aloud before coding under 45-minute interview pressure"],
+      ["Invariant Edge Checklist", "Testing empty arrays, negative sums, single elements, and full overlaps before finalizing"]
+    ],
+    "cases": [
+      "Find the contiguous subarray with the largest sum in O(n) time.",
+      "Merge all overlapping meeting intervals after sorting.",
+      "Find the minimum number of intervals to remove so the rest are non-overlapping.",
+      "Locate the single number appearing once while all others appear twice using O(1) space.",
+      "Return an array where ans[i] equals the count of 1 bits in binary i for 0..n.",
+      "Insert a new interval into a sorted non-overlapping interval list and merge overlaps.",
+      "Determine whether you can reach the last index given max jump lengths at each position.",
+      "Find the missing integer in [0..n] using XOR or Gauss sum in O(1) extra space.",
+      "Reverse the bits of a 32-bit unsigned integer.",
+      "In a 45-minute interview, walk through brute force, invariant optimization, and dry-run tests."
+    ],
+    "prior": [
+      "Greedy interval choices contrast with DP when local optimal steps hold globally.",
+      "Kadane's algorithm simplifies a 1D DP subarray state to two scalar variables.",
+      "Sorting + scanning mirrors two-pointer and sweep-line thinking.",
+      "Bitwise parity checks replace O(n) hash maps when O(1) memory is required.",
+      "Clear communication of constraints and edge cases closes the coding interview loop."
+    ],
+    "topics": ["Greedy & Interval Sweeps", "Bit Manipulation & Mock Delivery"],
+    "problem": [
+      "In 'Non-overlapping Intervals', why does sorting intervals by END time (rather than start time or duration) guarantee the minimum number of removals?",
+      "Keeping the interval that finishes earliest leaves maximum room for all subsequent intervals",
+      "Because earliest-end sorting guarantees intervals have equal widths",
+      "Because start-time sorting only works for negative coordinates",
+      "Maximizing remaining timeline capacity after each kept interval is provably optimal by exchange argument."
+    ]
+  }
+}

@@ -1,11 +1,12 @@
 import assert from "node:assert/strict";
-import { mkdtempSync, rmSync } from "node:fs";
+import { mkdtempSync, mkdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import test from "node:test";
 import { fetchPlaylistItems, quotaDate, searchVideos, videoDetails, YouTubeError } from "../src/server/youtube-api";
 import { auditYouTubeVideos, buildSearchQuery, describeVideo, selectClassVideos, sourceClassVideos } from "../src/server/youtube-sourcer";
 import { createDiscovery, extractVideoId, normalizeLocalResults } from "../scripts/discovery";
+import { COURSE_ROADMAP_FOLDERS, createRoadmapSource, extractPlaylistId, extractRoadmapNode, resolveRoadmapsRoot } from "../scripts/roadmap-source";
 import { canSource, createWaterfall, playlistCache, sourceOptions } from "../scripts/video-waterfall";
 import { reviewPass, reviewQueries } from "../scripts/review-topics";
 import { validTeachingLanguage } from "../src/server/course-quality";
@@ -111,8 +112,8 @@ const verifiedRow = (id: string, title: string, duration = "PT96M", language = "
   contentDetails: { duration }, status: { privacyStatus: "public", embeddable: true },
 });
 
-test("17 curated pools use distinct IDs and language tracks have Bangla and English options", () => {
-  assert.equal(Object.keys(playlists).length, 17);
+test("20 curated pools use distinct IDs and language tracks have Bangla and English options", () => {
+  assert.equal(Object.keys(playlists).length, 20);
   for (const [slug, entries] of Object.entries(playlists)) {
     assert.ok(entries.length);
     assert.equal(new Set(entries.map(e => e.id)).size, entries.length);
@@ -285,12 +286,20 @@ test("staging protects existing videos, editorial changes and manually removed s
   ]) assert.equal(canSource(state, false), false);
 });
 
-test("a malformed videos.list success cannot be saved as a completed check", async t => {
+test("a malformed videos.list success cannot be saved as a completed check, while upcoming streams are skipped safely", async t => {
   const flow = createWaterfall(sourceOptions(["--providers=playlist"]), new Map([[fixturePlaylist.id, ids]]),
     { stats: { webConfigured: false, failures: 0 }, web: async () => [], local: async () => [] });
-  t.mock.method(globalThis, "fetch", async () => Response.json({ items: [{ id: ids[0] }] }));
+  const mock = t.mock.method(globalThis, "fetch", async () => Response.json({ items: [{ id: ids[0] }] }));
   await assert.rejects(flow.source(request, [fixturePlaylist]), /unavailable/);
   assert.equal(flow.stats.checked, 0);
+  mock.mock.mockImplementation(async () => Response.json({
+    items: [
+      { id: ids[0], snippet: { title: "Upcoming stream", liveBroadcastContent: "upcoming" }, contentDetails: {}, status: { privacyStatus: "public", embeddable: true } },
+      verifiedRow(ids[1], "SQL joins grouping indexes"),
+    ],
+  }));
+  const result = await flow.source(request, [fixturePlaylist]);
+  assert.deepEqual(result.videos.map(v => v.videoId), [ids[1]]);
 });
 
 const arabic = {
@@ -399,4 +408,182 @@ test("second pass accepts strong two-bullet evidence but rejects clickbait, nois
   assert.equal(select(name).length, 1);
   for (const invalid of ["Excel pivot tables", name + " #shorts", name + " guaranteed giveaway", "Data mining " + name])
     assert.equal(select(invalid).length, 0);
+});
+
+test("roadmap extraction keeps only IDs, headings and slugs, caches locally, and verifies via videos.list", async t => {
+  const dir = mkdtempSync(join(tmpdir(), "pl-roadmap-"));
+  const repo = join(dir, "repo");
+  const cacheDir = join(dir, "staging");
+  t.after(() => rmSync(dir, { recursive: true, force: true }));
+  const contentDir = join(repo, "src", "data", "roadmaps", "ai-engineer", "content");
+  mkdirSync(contentDir, { recursive: true });
+  const proseMarker = "UNIQUE_PROSE_PARAGRAPH_NEVER_CACHE";
+  writeFileSync(
+    join(contentDir, "kv-cache@abc123.md"),
+    `# KV Cache & PagedAttention\n\n${proseMarker}\n\n` +
+      `- [Watch](https://www.youtube.com/watch?v=${ids[0]}&list=${fixturePlaylist.id})\n` +
+      `- [Short](https://www.youtube.com/shorts/${ids[1]})\n` +
+      `- [Share](https://youtu.be/${ids[2]})\n` +
+      `- [Playlist](https://www.youtube.com/playlist?list=PLfixtureList98765)\n`,
+  );
+  const extracted = extractRoadmapNode("kv-cache@abc123.md", readFileSync(join(contentDir, "kv-cache@abc123.md"), "utf8"));
+  assert.deepEqual(extracted, {
+    slug: "kv-cache",
+    heading: "KV Cache & PagedAttention",
+    videoIds: [ids[0], ids[2]],
+    playlistIds: [fixturePlaylist.id, "PLfixtureList98765"],
+  });
+  assert.equal(extractPlaylistId("https://www.youtube.com/watch?v=" + ids[0] + "&list=RDmix12345678"), null);
+  assert.equal(resolveRoadmapsRoot(repo), join(repo, "src", "data", "roadmaps"));
+
+  const first = createRoadmapSource(cacheDir, repo);
+  assert.equal(first.configured, true);
+  assert.equal(first.stats.cacheHit, false);
+  const cacheText = readFileSync(join(cacheDir, "roadmap-cache.json"), "utf8");
+  assert.equal(cacheText.includes(proseMarker), false);
+  const second = createRoadmapSource(cacheDir, repo);
+  assert.equal(second.stats.cacheHit, true);
+
+  const opts = sourceOptions(["--retry-review", "--providers=roadmap,playlist,web", `--roadmap-dir=${repo}`]);
+  assert.equal(opts.retryReview, true);
+  assert.deepEqual(opts.enabled, ["roadmap", "playlist", "web"]);
+  assert.equal(opts.roadmapDir, repo);
+
+  let webCalled = 0;
+  t.mock.method(globalThis, "fetch", async (url: URL) => {
+    assert.equal(url.pathname, "/youtube/v3/videos");
+    const batch = url.searchParams.get("id")!.split(",");
+    return Response.json({
+      items: batch.map(id => id === ids[0]
+        ? { ...verifiedRow(id, "KV Cache & PagedAttention", "PT96M"), status: { privacyStatus: "private", embeddable: true } }
+        : verifiedRow(id, "KV Cache & PagedAttention Deep Dive", "PT96M")),
+    });
+  });
+  const flow = createWaterfall(opts, new Map(), {
+    stats: { webConfigured: true, failures: 0 },
+    web: async () => { webCalled++; return []; },
+    local: async () => [],
+  }, second);
+  const result = await flow.source({
+    courseCode: "PL-AISD-402",
+    title: "Class 09: KV Cache & PagedAttention",
+    topicBullets: ["KV Cache", "PagedAttention", "Memory bandwidth"],
+    targetDurationMinutes: 120,
+  }, []);
+  assert.equal(flow.meter.search, 0);
+  assert.equal(webCalled, 0);
+  assert.deepEqual(result.videos.map(v => v.videoId), [ids[2]]);
+  assert.equal(result.videos[0].discovery.provider, "roadmap");
+});
+
+test("split query fixes avoid negative terms, bilingual queries include unquoted fallback, and language series align sequentially", () => {
+  const fsaiQueries = reviewQueries({
+    courseCode: "PL-FSAI-201",
+    courseTitle: "Next-Level Full-Stack & AI Engineering",
+    title: "Class 01: TypeScript Architecture & Async Patterns",
+    topicBullets: ["Generics", "Discriminated unions", "Async error handling", "Zod schemas"],
+  });
+  assert.ok(fsaiQueries.every(q => !q.includes("-Stack") && q.includes("TypeScript")));
+  assert.equal(fsaiQueries.length, 3);
+  const tsLesson = {
+    courseCode: "PL-FSAI-201",
+    title: "Class 01: TypeScript Architecture & Async Patterns",
+    topicBullets: ["Generics", "Async error handling"],
+    targetDurationMinutes: 120,
+  };
+  const csharp = describeVideo(verifiedRow(ids[0], "Writing async/await from scratch in C# and .NET", "PT96M", "en"));
+  assert.equal(selectClassVideos(tsLesson, [csharp], 1, reviewPass(tsLesson, new Map())).videos.length, 0);
+
+  const bnQueries = reviewQueries(arabic, "bn");
+  assert.equal(bnQueries[0], '"আরবি বর্ণমালা" OR "Arabic alphabet Bangla"');
+  assert.equal(bnQueries[1], "আরবি বর্ণমালা বাংলা");
+
+  const chinese = {
+    courseCode: "PL-CHN-101",
+    title: "Day 01: পিনয়িন ইনিশিয়াল ও ফাইনাল পরিচিতি",
+    targetDurationMinutes: 45,
+    topicBullets: [
+      "পিনয়িন ইনিশিয়াল ও ফাইনাল পরিচিতি — সক্রিয় মান্দারিন উচ্চারণ",
+      "৪ টোন ও নিউট্রাল টোন ড্রিল",
+    ],
+  };
+  const episodes = new Map(ids.map((id, i) => [id, { playlistId: fixturePlaylist.id, position: i + 1 }]));
+  const hskPass = reviewPass(chinese, episodes, "bn");
+  const hskRows = [
+    describeVideo(verifiedRow(ids[0], "Learn Chinese in Bangla | HSK 1 Standard Course Lesson 1", "PT20M", "bn")),
+    describeVideo(verifiedRow(ids[1], "Learn Chinese in Bangla | HSK 1 Standard Course Lesson 2", "PT22M", "bn")),
+  ];
+  assert.deepEqual(selectClassVideos(chinese, hskRows, hskRows.length, hskPass).videos.map(v => v.videoId), ids.slice(0, 2));
+  const hsk2Early = describeVideo(verifiedRow(ids[2], "Learn Chinese in Bangla | HSK 2 Standard Course Lesson 1", "PT45M", "bn"));
+  assert.equal(selectClassVideos(chinese, [hsk2Early], 1, hskPass).videos.length, 0);
+  const lateEpisode = describeVideo(verifiedRow(ids[2], "Learn Chinese in Bangla | HSK 1 Standard Course Lesson 13", "PT45M", "bn"));
+  assert.equal(selectClassVideos(chinese, [lateEpisode], 1, hskPass).videos.length, 0);
+  const promo = describeVideo(verifiedRow(ids[3], "চীনা দোভাষী কোর্সে ভর্তি চলছে | Pinyin & Tone", "PT45M", "bn"));
+  assert.equal(selectClassVideos(chinese, [promo], 1, hskPass).videos.length, 0);
+  const sports = describeVideo(verifiedRow(ids[3], "Lesson 2: Sports news", "PT45M", "bn"));
+  assert.equal(selectClassVideos(chinese, [sports], 1, hskPass).videos.length, 0);
+});
+
+test("Expansion courses register roadmap folders, exclude prose, and build clean review queries", () => {
+  assert.ok(COURSE_ROADMAP_FOLDERS["PL-PDM-201"].includes("product-manager"));
+  assert.ok(COURSE_ROADMAP_FOLDERS["PL-PDM-201"].includes("product-design"));
+  assert.ok(COURSE_ROADMAP_FOLDERS["PL-PDM-201"].includes("ux-design"));
+  assert.ok(COURSE_ROADMAP_FOLDERS["PL-PDM-201"].includes("design-system"));
+  assert.ok(COURSE_ROADMAP_FOLDERS["PL-BI-201"].includes("bi-analyst"));
+  assert.ok(COURSE_ROADMAP_FOLDERS["PL-BI-201"].includes("power-bi"));
+  assert.ok(COURSE_ROADMAP_FOLDERS["PL-BI-201"].includes("sql"));
+  assert.ok(COURSE_ROADMAP_FOLDERS["PL-LC-201"].includes("leetcode"));
+  assert.ok(COURSE_ROADMAP_FOLDERS["PL-LC-201"].includes("datastructures-and-algorithms"));
+
+  const root = mkdtempSync(join(tmpdir(), "pl-expansion-roadmap-"));
+  const repo = join(root, "repo");
+  const cacheDir = join(root, "cache");
+  try {
+    mkdirSync(join(repo, "roadmaps", "leetcode", "content"), { recursive: true });
+    mkdirSync(join(repo, "roadmaps", "bi-analyst", "content"), { recursive: true });
+    mkdirSync(join(repo, "roadmaps", "product-manager", "content"), { recursive: true });
+    const secretProse = "PROPRIETARY_ROADMAP_BODY_DO_NOT_COPY";
+    writeFileSync(
+      join(repo, "roadmaps", "leetcode", "content", "sliding-window@01.md"),
+      `# Sliding Window Patterns\n\n${secretProse}\n\n- [Watch](https://www.youtube.com/watch?v=${ids[0]})\n`,
+    );
+    writeFileSync(
+      join(repo, "roadmaps", "bi-analyst", "content", "star-schema@01.md"),
+      `# Star Schema Data Warehouse\n\n${secretProse}\n\n- [Watch](https://youtu.be/${ids[1]})\n`,
+    );
+    writeFileSync(
+      join(repo, "roadmaps", "product-manager", "content", "rice-prioritization@01.md"),
+      `# RICE Prioritization & Roadmapping\n\n${secretProse}\n\n- [Playlist](https://www.youtube.com/playlist?list=${fixturePlaylist.id})\n`,
+    );
+    const source = createRoadmapSource(cacheDir, repo);
+    assert.equal(source.configured, true);
+    const cacheText = readFileSync(join(cacheDir, "roadmap-cache.json"), "utf8");
+    assert.equal(cacheText.includes(secretProse), false);
+    assert.ok(source.match({
+      courseCode: "PL-LC-201",
+      title: "Class 03: Sliding Window Patterns",
+      topicBullets: ["Fixed sliding window", "Variable window"],
+    }).videoIds.includes(ids[0]));
+    assert.ok(source.match({
+      courseCode: "PL-BI-201",
+      title: "Class 01: Star Schema Data Warehouse",
+      topicBullets: ["Fact tables", "Dimension tables"],
+    }).videoIds.includes(ids[1]));
+    assert.ok(source.match({
+      courseCode: "PL-PDM-201",
+      title: "Class 05: Roadmapping & RICE Prioritization",
+      topicBullets: ["RICE scoring", "Product roadmaps"],
+    }).playlistIds.includes(fixturePlaylist.id));
+  } finally {
+    rmSync(root, { recursive: true, force: true });
+  }
+
+  for (const [code, title, bullet] of [
+    ["PL-PDM-201", "Class 05: Roadmapping & Prioritization", "RICE prioritization"],
+    ["PL-BI-201", "Class 03: Power BI DAX & Semantic Models", "CALCULATE and filter context"],
+    ["PL-LC-201", "Class 08: Trees & Binary Search Trees", "Lowest common ancestor"],
+  ]) {
+    const queries = reviewQueries({ courseCode: code, title, topicBullets: [bullet] });
+    assert.ok(queries.length >= 1 && queries.every((q) => q.length > 5 && !q.includes("undefined")));
+  }
 });

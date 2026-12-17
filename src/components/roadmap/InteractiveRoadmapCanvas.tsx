@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import { durationLabel, StageInspector } from "./StageInspector";
+import { courseBranchTracks, trackLabel } from "@/lib/tracks";
 import type { PublicRoadmap, RoadmapMission, RoadmapStage } from "./types";
 import styles from "./roadmap.module.css";
 
@@ -81,11 +82,11 @@ export function InteractiveRoadmapCanvas({ roadmap }: { roadmap: PublicRoadmap }
           <section className={styles.specializations} aria-label="Specialization tracks">
             <h3>Choose a specialization</h3>
             <div className={styles.fork}>
-              {(["industry", "thesis"] as const).map((track) => {
+              {courseBranchTracks(roadmap.missions).map((track) => {
                 const branch = core.filter((group) => trackOf(group) === track);
                 return (
                   <div className={styles.branch} key={track}>
-                    <h4>{track === "industry" ? "Industry track" : "Thesis track"}</h4>
+                    <h4>{trackLabel(track)}</h4>
                     {branch.length ? <StageNodes groups={branch} {...nodeProps} /> : <p className={styles.empty}>Outline coming soon.</p>}
                   </div>
                 );

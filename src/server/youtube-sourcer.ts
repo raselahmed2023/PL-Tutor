@@ -29,9 +29,11 @@ export interface ReviewEvidence {
   matchedBullets: number[];
   focus: boolean;
   episode?: { playlistId: string; position: number };
+  sequential?: boolean;
 }
 export interface ReviewPass {
   audio?: "bn" | "en";
+  minBullets?: number;
   match(detail: VideoMetadata): ReviewEvidence | null;
 }
 type Candidate = VideoMetadata & { matchedBullets: number[]; estimated: true; evidence: Record<string,number>;
@@ -148,12 +150,17 @@ export function scoreVideo(detail: VideoMetadata, request: ClassSourcingRequest,
   const required = subject ? (fallback ? "en" : "bn") : languageCode(request.requiredLanguage);
   const lang = languageCode(detail.language);
   if (required && lang !== required || !lang && detail.defaultAudioLanguage) return null;
-  if (review && (!detail.languageConfirmed || detail.regionRestriction || detail.durationSeconds <= 180 ||
-      /#shorts?\b|\b(?:youtube shorts|tiktok|clickbait|prank|reaction video|gone viral|giveaway|guaranteed|no clickbait|earn money|get rich|you won't believe|watch till the end|secret trick|overnight|in one day)\b|মাত্র \d+ দিনে|রাতারাতি|😱/i.test(detail.title))) return null;
+  if (review && (!detail.languageConfirmed || detail.regionRestriction || detail.durationSeconds < 150 ||
+      /#shorts?\b|\b(?:youtube shorts|tiktok|clickbait|prank|reaction video|gone viral|giveaway|guaranteed|no clickbait|earn money|get rich|you won't believe|watch till the end|secret trick|overnight|in one day|admission open|enroll now|course fee)\b|মাত্র \d+ দিনে|রাতারাতি|ভর্তি চলছে|ভর্তি হতে|কোর্স ফি|😱/i.test(detail.title))) return null;
   if (/interview questions|technical mcqs|job interview|mock test/i.test(detail.title) &&
       !/interview|mock test/i.test(request.title)) return null;
   if (/\bexcel\b/i.test(request.title) && (!/\bexcel\b/i.test(detail.title) ||
       (/\bdata mining\b/i.test(detail.title) && !/\bdata mining\b/i.test(request.title)))) return null;
+  const lessonScope = [request.title, ...request.topicBullets ?? []].join(" ");
+  if (/\b(?:typescript|javascript|python|next\.?js|react|node\.?js|express|fastapi)\b/i.test(request.title)) {
+    const otherStacks = /\b(?:C#|\.NET|ASP\.NET|PHP|Laravel|Java(?!Script)|Rust|Golang|MySQL|Spring Boot)\b/i;
+    if (otherStacks.test(detail.title) && !otherStacks.test(lessonScope)) return null;
+  }
   if (request.courseCode === "PL-CSF-101") {
     const context = [request.moduleTitle, request.title].join(" ");
     const unrelated = /\b(?:python|numpy|pandas|javascript|java|golang|rust)\b|\bC#/i;
@@ -176,7 +183,7 @@ export function scoreVideo(detail: VideoMetadata, request: ClassSourcingRequest,
     const hits = tokens.filter(token => haystack.has(token));
     return tokens.length && hits.length >= Math.min(4, Math.ceil(tokens.length * 0.55)) ? [index] : [];
   });
-  const coverage = matchedBullets.length / bullets.length;
+  const coverage = aligned?.sequential ? Math.min(0.05, matchedBullets.length / bullets.length) : matchedBullets.length / bullets.length;
   if (!coverage) return null;
   const titleWords = new Set(words(detail.title));
   const relevant = words([request.title, ...bullets].join(" "));
@@ -185,7 +192,7 @@ export function scoreVideo(detail: VideoMetadata, request: ClassSourcingRequest,
   const age = detail.publishedAt ? Math.max(0, (Date.now() - Date.parse(detail.publishedAt)) / 31557600000) : 10;
   const goal = (request.targetDurationMinutes ?? 120) * 60;
   const evidence = {
-    coverage: 35 * coverage,
+    coverage: aligned?.sequential ? 5 * coverage : 35 * coverage,
     educational: (detail.captions ? 4 : 0) + (/\d{1,2}:\d{2}/.test(detail.description) ? 6 : 0) +
       (/lecture|tutorial|lesson|course|class|example|education|ব্যবহার|শিক্ষা|ক্লাস|पाठ/i.test(detail.title) ? 10 : 0),
     credibility: trusted ? 15 : /university|academy|school|education/i.test(detail.channelTitle ?? "") ? 8 : 0,
@@ -199,7 +206,7 @@ function covered(list: Candidate[]) { return new Set(list.flatMap(v => v.matched
 function rank(list: Candidate[]) {
   return covered(list).size * 100 + list.reduce((s,v) => s + v.score, 0) / list.length;
 }
-function assemble(pool: Candidate[], min: number, max: number, minCount: number, needed: number, sequential = false) {
+function assemble(pool: Candidate[], min: number, max: number, minCount: number, needed: number, sequential = false, allowRepeatBullet = false) {
   const single = pool.find(v => v.focus !== false && v.durationSeconds >= min && v.durationSeconds <= max && v.matchedBullets.length >= needed);
   if (single) return [single];
   if (sequential) {
@@ -220,7 +227,7 @@ function assemble(pool: Candidate[], min: number, max: number, minCount: number,
     }
     if (runs.length) return runs.sort((a,b) => rank(b) - rank(a))[0];
   }
-  // Bounded search. Each additional chapter must cover at least one new syllabus bullet.
+  // Bounded search. Each additional chapter must cover at least one new syllabus bullet unless single-topic pairing is permitted.
   let beam: Candidate[][] = [[]];
   const complete: Candidate[][] = [];
   for (let n = 1; n <= 6; n++) {
@@ -229,7 +236,9 @@ function assemble(pool: Candidate[], min: number, max: number, minCount: number,
       const before = covered(sequence);
       const seconds = sequence.reduce((s,v) => s + v.durationSeconds, 0);
       for (const v of pool.slice(0,32)) {
-        if (seconds + v.durationSeconds > max || !v.matchedBullets.some(i => !before.has(i))) continue;
+        if (sequence.includes(v) || seconds + v.durationSeconds > max) continue;
+        const addsCoverage = v.matchedBullets.some(i => !before.has(i));
+        if (!addsCoverage && !(allowRepeatBullet && before.size >= needed && v.focus !== false)) continue;
         const option = [...sequence,v];
         if (n >= minCount && seconds + v.durationSeconds >= min && covered(option).size >= needed &&
             option.some(item => item.focus !== false)) complete.push(option);
@@ -281,8 +290,8 @@ export function selectClassVideos(request: ClassSourcingRequest, details: VideoA
     const common = new Set(["ai","ml","data","system","tool","first","code","new","problem","project","build"]);
     return focal.some(w => !common.has(w) && title.has(w));
   });
-  const needed = review ? Math.min(total, total <= 6 ? 2 : 3) : Math.ceil(total * 0.5);
-  const select = (list: Candidate[]) => assemble(list,min,max,standard ? 3 : 2,needed,!!review?.audio);
+  const needed = review?.minBullets ?? (review ? Math.min(total, total <= 6 ? 2 : 3) : Math.ceil(total * 0.5));
+  const select = (list: Candidate[]) => assemble(list,min,max,standard ? 3 : 2,needed,!!review?.audio,review?.minBullets === 1);
   const qualified = pools.map(code => select(eligible.filter(v => v.language === languages[code]))).filter(list => list.length);
   const videos = qualified.sort((a,b) => rank(b) - rank(a))[0] ?? select(eligible);
   const backups = eligible.filter(v => !videos.includes(v) && v.durationSeconds <= max && v.coverage >= 0.25);

@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useMemo, useState } from "react";
+import { trackLabel } from "@/lib/tracks";
 import type {
   AdminCourseStudentBreakdown,
   AdminStudentAnalytics,
@@ -46,13 +47,6 @@ function statusBadgeClass(status: AdminStudentStatus) {
     case "running": return styles.badgeRunning;
     default: return styles.badgeGreen;
   }
-}
-
-function trackLabel(track: string | null) {
-  if (!track) return "—";
-  if (track === "industry") return "Industry";
-  if (track === "thesis") return "Academic / Thesis";
-  return track;
 }
 
 export function StudentAnalyticsTab({ data, onRefresh }: StudentAnalyticsTabProps) {

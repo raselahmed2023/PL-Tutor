@@ -107,14 +107,14 @@ async function verifySeeds(database: URL, client: Client) {
   await runScript(database, "seed", ["--drafts"]);
   const { rows } = await client.query(`SELECT count(*)::int AS courses, count(*) FILTER (WHERE NOT is_published)::int AS drafts,
     (SELECT count(*)::int FROM certificates) AS certificates FROM courses`);
-  assert.deepEqual(rows, [{ courses: 17, drafts: 16, certificates: 1 }]);
+  assert.deepEqual(rows, [{ courses: 20, drafts: 19, certificates: 1 }]);
   const quizzes = await client.query(`SELECT count(*)::int AS banks, count(*) FILTER (WHERE
     jsonb_array_length(q.question_bank)=20 AND q.pass_threshold=90 AND i.target_duration_minutes=20
     AND NOT EXISTS (SELECT FROM jsonb_array_elements(q.question_bank) question
       WHERE question->>'draft' IS DISTINCT FROM 'true'))::int AS valid_drafts
     FROM quizzes q JOIN module_items i ON i.id=q.module_item_id JOIN modules m ON m.id=i.module_id
     JOIN courses c ON c.id=m.course_id WHERE NOT c.is_published`);
-  assert.deepEqual(quizzes.rows, [{ banks: 146, valid_drafts: 146 }]);
+  assert.deepEqual(quizzes.rows, [{ banks: 163, valid_drafts: 163 }]);
   const absent = await client.query(`select m.title from modules m left join module_items i
     on i.module_id=m.id and i.item_type='quiz' group by m.id having count(i.id) <> 1`);
   assert.deepEqual(absent.rows, []);
@@ -140,7 +140,7 @@ async function verifySeeds(database: URL, client: Client) {
   const before = await fingerprint();
   await runScript(database, "seed", ["--drafts"]);
   assert.deepEqual(await fingerprint(), before);
-  console.log("Fresh demo, 16 draft courses, 146 unapproved checkpoints and repeat seed preservation passed.");
+  console.log("Fresh demo, 19 draft courses, 163 unapproved checkpoints and repeat seed preservation passed.");
 }
 
 async function main() {

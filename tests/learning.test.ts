@@ -11,6 +11,7 @@ import { normalizeTrackingNumber } from "../src/server/verification";
 import { qualifiesForHandsOnBadge } from "../src/server/badge-service";
 import { workspaceVideo } from "../src/server/workspace-video";
 import { gemAmounts } from "../src/server/gems-service";
+import { courseBranchTracks, isBranchTrack, trackLabel } from "../src/lib/tracks";
 import QRCode from "qrcode";
 import { renderCertificatePdf } from "../src/server/cert-pdf-template";
 
@@ -170,4 +171,17 @@ test("A long Bengali learner name and mixed-script title render a single-page PD
   assert.equal(pdf.match(/\/Type \/Page\b/g)?.length, 1);
   assert.match(pdf, /Bengali/);
   assert.match(pdf, /\/Subtype \/Image/);
+});
+
+test("Dual-track helpers support both technical/thesis and product tracks cleanly", () => {
+  assert.deepEqual(courseBranchTracks([{ trackKey: "shared" }, { trackKey: "industry" }, { trackKey: "thesis" }]), ["industry", "thesis"]);
+  assert.deepEqual(
+    courseBranchTracks([{ trackKey: "shared" }, { trackKey: "product_management" }, { trackKey: "product_design" }]),
+    ["product_management", "product_design"],
+  );
+  assert.equal(isBranchTrack("product_management"), true);
+  assert.equal(isBranchTrack("product_design"), true);
+  assert.equal(isBranchTrack("shared"), false);
+  assert.equal(trackLabel("product_management"), "Product Management (Strategy & GTM)");
+  assert.equal(trackLabel("product_design"), "Product Design (UI & Design Systems)");
 });

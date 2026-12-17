@@ -2,6 +2,7 @@ import { createHash } from "node:crypto";
 import { and, asc, eq, inArray, ne, sql } from "drizzle-orm";
 import { assignments, classVideos, courses, db, missions, moduleItems, modules, quizzes } from "@/db";
 import { validQuiz, validRubric } from "@/lib/assessment-quality";
+import { courseBranchTracks, isBranchTrack } from "@/lib/tracks";
 import { auditYouTubeVideos } from "./youtube-sourcer";
 import { distinctSegment, hasRegionLimits, hasVerifiedVideo, matchesTeachingAudio } from "./video-verification";
 
@@ -89,15 +90,16 @@ export function inspectCurriculum({ course, missions, modules, lessons }: Curric
   if (!course.title.trim() || !course.summary.trim() || !course.language.trim() || !course.slug.trim()
       || course.totalHours < 1) issues.push("Supply a course title, summary, language, slug and positive hours.");
   if (!modules.length) issues.push("Add modules to the course roadmap.");
-  if (course.hasDualTrack && !["shared", "industry", "thesis"].every(key => missions.some(m => m.trackKey === key))) {
-    issues.push("Dual-track roadmaps need shared, industry and thesis missions.");
+  const branches = courseBranchTracks(missions);
+  if (course.hasDualTrack && !["shared", ...branches].every(key => missions.some(m => m.trackKey === key))) {
+    issues.push(`Dual-track roadmaps need shared, ${branches[0]} and ${branches[1]} missions.`);
   }
   for (const mission of missions) {
     if (!mission.title.trim() || !modules.some(m => m.missionId === mission.id)) {
       issues.push(mission.title + " — name this mission and add modules.");
     }
     if (mission.isBonusReward !== (mission.trackKey === "bonus") ||
-        (!course.hasDualTrack && ["industry", "thesis"].includes(mission.trackKey))) {
+        (!course.hasDualTrack && isBranchTrack(mission.trackKey))) {
       issues.push(mission.title + " — check the mission track and bonus settings.");
     }
   }
@@ -122,12 +124,12 @@ export function inspectCurriculum({ course, missions, modules, lessons }: Curric
     }
   }
   if (course.hasDualTrack) {
-    const firstBranch = modules.find(mod => ["industry", "thesis"].includes(trackByModule.get(mod.id) ?? ""));
+    const firstBranch = modules.find(mod => isBranchTrack(trackByModule.get(mod.id)));
     const hasFoundation = firstBranch && modules.some(mod => mod.orderIndex < firstBranch.orderIndex &&
       trackByModule.get(mod.id) === "shared" && lessons.some(row => row.moduleId === mod.id && row.type === "class"));
-    if (!hasFoundation) issues.push("Place a shared foundation class before the Industry and Thesis branches.");
+    if (!hasFoundation) issues.push("Place a shared foundation class before the specialization branches.");
   }
-  for (const key of course.hasDualTrack ? ["industry", "thesis"] : ["shared"]) {
+  for (const key of course.hasDualTrack ? branches : ["shared"]) {
     const path = lessons.filter(row => ["shared", key].includes(trackByModule.get(row.moduleId) ?? ""));
     if (!path.some(r => r.type === "class") || !path.some(r => r.type === "quiz")) {
       issues.push(key + " path — include core classes and a checkpoint.");

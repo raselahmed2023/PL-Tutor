@@ -6,6 +6,7 @@ import engineering from "./fde-checkpoints.json";
 import defensive from "./defensive-checkpoints.json";
 import electives from "./elective-checkpoints.json";
 import studio from "./studio-checkpoint.json";
+import expansion from "./expansion-checkpoints.json";
 import type { EditorialQuestion } from "../lib/assessment-quality";
 
 const decks: Record<string, string[][]> = cards;
@@ -14,7 +15,7 @@ const workedProblems: Record<string, string[]> = problems;
 type Skill = EditorialQuestion["skill"];
 type DraftQuestion = EditorialQuestion & { draft: true };
 type Supplement = { cards: string[][]; cases: string[]; prior: string[]; problem: string[]; topics?: string[] };
-const supplements: Record<string, Supplement> = { ...engineering, ...defensive, ...electives, ...studio };
+const supplements: Record<string, Supplement> = { ...engineering, ...defensive, ...electives, ...studio, ...expansion };
 export function checkpointTitle(moduleTitle: string) {
   return Object.hasOwn(supplements,moduleTitle) ? moduleTitle + " checkpoint" : undefined;
 }

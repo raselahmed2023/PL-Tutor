@@ -92,7 +92,7 @@ function CourseEditor({ report, save }: { report: CourseReview; save: Save }) {
         <Choice label="Difficulty" name="difficulty" options={difficulties} value={String(metadata?.difficulty ?? "beginner")} />
         <Choice label="Playback speed cap" name="speed" options={["2", "2.5"]} value={String(course.maxPlaybackSpeed)} />
       </div>
-      <label className={styles.checkRow}><input type="checkbox" name="dualTrack" defaultChecked={course.hasDualTrack} />Enable Industry and Thesis tracks</label>
+      <label className={styles.checkRow}><input type="checkbox" name="dualTrack" defaultChecked={course.hasDualTrack} />Enable Dual-Track Specializations</label>
       <div className={styles.pluginGrid}>{ALLOWED_PLUGINS.map(p => <label className={styles.checkRow} key={p}>
         <input type="checkbox" name="plugins" defaultChecked={course.enabledPlugins.includes(p)} value={p} />{PLUGIN_LABELS[p]}
       </label>)}</div>

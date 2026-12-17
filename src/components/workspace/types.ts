@@ -5,4 +5,4 @@ export type {
 } from "@/server/workspace";
 export type { SelectedTrack } from "@/server/enrollment-service";
 export type { HomeworkGateLock as WorkspaceHomeworkLock } from "@/server/drip-engine";
-export type TrackKey = "shared" | "industry" | "thesis" | "bonus";
+export type { MissionTrackKey as TrackKey } from "@/lib/admin";

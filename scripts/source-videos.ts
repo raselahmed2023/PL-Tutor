@@ -7,6 +7,7 @@ import { curriculumRevision, validPlaylist, validTeachingLanguage } from "../src
 import { classRequest } from "../src/server/video-job";
 import { YouTubeError } from "../src/server/youtube-api";
 import { createDiscovery } from "./discovery";
+import { createRoadmapSource } from "./roadmap-source";
 import { canSource, createWaterfall, playlistCache, sourceOptions, type Playlist } from "./video-waterfall";
 import curated from "./course-playlists.json";
 
@@ -67,11 +68,18 @@ async function main() {
   if (!process.env.YOUTUBE_API_KEY?.trim()) throw new YouTubeError("configuration");
   if (!options.allowSearch) process.env.YOUTUBE_SEARCH_BUDGET = "0";
   const discovery = createDiscovery(directory);
+  const roadmap = createRoadmapSource(directory, options.roadmapDir);
+  if (options.enabled.includes("roadmap") && !roadmap.configured) {
+    console.log("Roadmap discovery skipped. Pass --roadmap-dir or set ROADMAP_REPO_DIR.");
+  }
   if (options.enabled.includes("web") && !discovery.stats.webConfigured) {
     console.log("Web discovery skipped. No SERPER_API_KEY or TAVILY_API_KEY configured.");
-    if (options.enabled.length === 1 && !options.allowSearch) throw Error("No enabled provider");
   }
-  const { source, stats, meter } = createWaterfall(options, playlistCache(directory), discovery);
+  const hasAnyProvider = options.allowSearch ||
+    options.enabled.some(p => p === "playlist" || p === "local" || (p === "web" && discovery.stats.webConfigured) ||
+      (p === "roadmap" && roadmap.configured));
+  if (!hasAnyProvider) throw Error("No enabled provider");
+  const { source, stats, meter } = createWaterfall(options, playlistCache(directory), discovery, roadmap);
   const lessons = await db.select(fields).from(moduleItems).innerJoin(modules, eq(modules.id, moduleItems.moduleId))
     .innerJoin(courses, eq(courses.id, modules.courseId))
     .where(and(eq(courses.isPublished, false), inArray(moduleItems.itemType, ["class","conceptual_session"])))
@@ -99,8 +107,8 @@ async function main() {
       }
       const request = classRequest(course, mod, item);
       const playlists = pools[course.slug] ?? [];
-      const fingerprint = curriculumRevision({ version: options.retryReview ? 2 : 1, request, playlists, providers: options.enabled,
-        search: options.allowSearch, web: discovery.stats.webConfigured, held: s?.held });
+      const fingerprint = curriculumRevision({ version: options.retryReview ? 3 : 1, request, playlists, providers: options.enabled,
+        search: options.allowSearch, web: discovery.stats.webConfigured, roadmap: roadmap.configured, held: s?.held });
       if (!options.retry && (options.retryReview ? s?.reviewPass : s?.waterfall) === fingerprint) { totals.resumedPast++; continue; }
       if (totals.attempted >= options.limit) break;
       const result = await source({ ...request, excludeVideoIds: [...used] }, playlists);
@@ -123,7 +131,7 @@ async function main() {
     if (totals.retryable || totals.changed) process.exitCode = 2;
   } finally {
     console.log(JSON.stringify({ dryRun: options.dryRun, ...totals, ...stats, failedPlaylists: [...stats.failedPlaylists],
-      discovery: discovery.stats, "playlistItems.list": meter.playlistItems, "videos.list": meter.videos, "search.list": meter.search }));
+      roadmap: roadmap.stats, discovery: discovery.stats, "playlistItems.list": meter.playlistItems, "videos.list": meter.videos, "search.list": meter.search }));
   }
 }
 main().catch(error => {

@@ -16,5 +16,12 @@ export const PLUGIN_LABELS: Record<AllowedPlugin, string> = {
   fde_roleplay: "FDE Roleplay",
 };
 
-export const MISSION_TRACKS = ["shared", "industry", "thesis", "bonus"] as const;
+export const MISSION_TRACKS = [
+  "shared",
+  "industry",
+  "thesis",
+  "product_management",
+  "product_design",
+  "bonus",
+] as const;
 export type MissionTrackKey = (typeof MISSION_TRACKS)[number];

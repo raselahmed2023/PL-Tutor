@@ -151,7 +151,8 @@ export interface RawVideo {
   id: string;
   snippet?: {
     title: string; description?: string; channelId?: string; channelTitle?: string; publishedAt?: string;
-    defaultAudioLanguage?: string; defaultLanguage?: string; thumbnails?: Record<string,{url:string}>;
+    defaultAudioLanguage?: string; defaultLanguage?: string; liveBroadcastContent?: string;
+    thumbnails?: Record<string,{url:string}>;
   };
   contentDetails?: { duration?: string; caption?: string; regionRestriction?: { allowed?: string[]; blocked?: string[] } };
   status?: { embeddable?: boolean; privacyStatus?: string; uploadStatus?: string };

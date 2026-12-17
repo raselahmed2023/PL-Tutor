@@ -29,7 +29,9 @@ const ITEM_TYPE_VALUES = [
   "mock_interview",
 ] as const;
 
-const TRACK_VALUES = ["shared", "industry", "thesis", "bonus"] as const;
+import { MISSION_TRACKS } from "@/lib/admin";
+
+const TRACK_VALUES = MISSION_TRACKS;
 
 const learningInsightsSchema = z.object({
   whyLearn: z.string().min(1),

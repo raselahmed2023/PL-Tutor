@@ -26,6 +26,7 @@ import {
 import { workspaceVideo } from "./workspace-video";
 import type { Playback } from "@/lib/playback";
 import { findActiveEnrollment, type SelectedTrack } from "./enrollment-service";
+import { isBranchTrack } from "@/lib/tracks";
 
 export interface LearningInsights {
   whyLearn: string;
@@ -419,7 +420,7 @@ export async function getWorkspace(userId: string, slug: string): Promise<Worksp
 
   const track = activeTrack(course, enrollment.selectedTrack);
   const branchStart = course.hasDualTrack ? courseModules.find(mod =>
-    mod.missionId && ["industry", "thesis"].includes(missionById.get(mod.missionId)?.trackKey ?? "")
+    mod.missionId && isBranchTrack(missionById.get(mod.missionId)?.trackKey)
   )?.orderIndex ?? Infinity : Infinity;
   const includedModules = courseModules.filter((module) =>
     isModuleInTrack(module.missionId ? missionById.get(module.missionId) : undefined, track, module.orderIndex, branchStart));
@@ -640,7 +641,7 @@ export async function getItemSchedule(userId: string, itemId: string): Promise<I
   const approvedIds = new Set(submissionRows.filter(s => s.status === "approved").map(entry => entry.assignmentId));
   const track = row.hasDualTrack ? row.selectedTrack : null;
   const branchStart = row.hasDualTrack
-    ? itemRows.find(item => item.track === "industry" || item.track === "thesis")?.moduleOrder ?? Infinity
+    ? itemRows.find(item => isBranchTrack(item.track))?.moduleOrder ?? Infinity
     : Infinity;
   const coreModules: (PacingModule & {orderIndex:number})[] = [];
   const bonusModules: typeof coreModules = [];

@@ -18,8 +18,20 @@ export const roles = textDomain("learner", "admin");
 export const categories = textDomain("Science", "Business", "Art");
 export const requestModes = textDomain("drive_link", "outline", "auto_research");
 export const requestStatuses = textDomain("pending", "generating", "approved", "rejected");
-export const missionTracks = textDomain("shared", "industry", "thesis", "bonus");
-export const selectedTracks = textDomain("industry", "thesis");
+export const missionTracks = textDomain(
+  "shared",
+  "industry",
+  "thesis",
+  "product_management",
+  "product_design",
+  "bonus",
+);
+export const selectedTracks = textDomain(
+  "industry",
+  "thesis",
+  "product_management",
+  "product_design",
+);
 export const itemTypes = textDomain(
   "class", "instruction", "conceptual_session", "assignment", "quiz", "project", "capstone", "mock_interview",
 );
