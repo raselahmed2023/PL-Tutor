@@ -65,19 +65,31 @@ npm run db:stage -- checkpoints
 npm run db:stage -- complete-checkpoints
 npm run db:stage -- candidates $backup
 npm run db:stage -- academic
-npm run db:stage -- source PL-DEMO-101 --limit=1
+npm run db:stage -- source --course=pl-demo-101 --limit=1 --dry-run
 npm run db:stage -- source
 npm run db:stage -- report $backup
 ```
 
 The checkpoint commands recognize the original repeated template, save a private backup, add missing draft quizzes and split the known CSF midterm only on an unoccupied unpublished clone. The second step also adds the two missing library and gallery projects and moves the final N8N lesson before its quiz. It refuses unfamiliar checkpoint gaps. The first command also accepts a private previous draft export of objects with `id` and `bank`, updating only unapproved exact matches. The candidate step checks known IDs with the API. The academic step rechecks the small lesson-specific proposal list. Review a complete unapproved automatic playlist with `npm run db:stage -- hold ID1 ID2 ID3` to withdraw its full selection after a relevance failure. It must match the current set of IDs and saves a private backup first.
 
-For the **existing** local clone used in this audit, continue from the checkpoint. Do not reimport.
+### Local video discovery
+
+For the existing clone, resume from the last committed lesson. Do not reimport. The source command can process all eligible drafts in one run.
 
 ```powershell
-npm run db:stage -- source
+npm run db:stage -- source --providers=playlist,web,local
 npm run db:stage -- review PL-AIE-401
 npm run db:stage -- report catalog-backup-20261215.json
 ```
 
-A quota, budget or transport stop returns a nonzero status with a saved reason. Retry after recovery. Use `npm run db:stage -- source PL-AIE-401 --retry --limit=2` for previously failed or pending lessons. Review results in Course Studio on a separately configured draft instance. The wrapper has no automatic promotion to production. The reporting command rewrites the local Markdown reports from the clone and the specified source snapshot.
+The CLI checks the following providers in order until it can assemble a qualifying lesson. Use `--providers=playlist,web` or any other nonempty subset to restrict discovery.
+
+1. The playlist pool in `scripts/course-playlists.json` provides IDs and language hints. The CLI caches completed 50-item pages together by playlist in `playlist-cache.json` under the private staging directory. To pick up changes to a playlist, move its cache file aside before a retry.
+2. Web discovery uses Serper first, then Tavily when available. Configure either optional key in `.env.local`. Without a key this step is skipped. Web providers receive public search terms including the lesson title and may bill for calls.
+3. The local CLI uses `youtube-sr` and can fall back to an installed `yt-dlp` on PATH for metadata only. It serializes requests, waits 600–900 ms per attempt, backs off on temporary errors and stops local discovery after a rate limit or access denial. Check provider terms and use only authorized sources. No external executable is needed by Next.js.
+
+Successful web hits and local IDs are cached by provider and query in `search-cache`. The CLI rechecks discovered IDs through official `videos.list` in groups of up to 50 and reuses those results within the run. Each run prints actual HTTP attempt counts, including retries. Playlist and verification calls use the shared `YOUTUBE_DETAILS_BUDGET`. Official `search.list` stays disabled unless `--allow-yt-search` is supplied. Even then the CLI permits at most nine requests per invocation and respects the configured daily search budget.
+
+Use `--course=cs-foundation-c-cpp-dsa --limit=15 --dry-run` to preview at most 15 eligible lessons. Dry runs still use provider quota and update discovery caches and usage counters. Existing course codes are also supported as positional arguments. The wrapper saves a private `pre-source-*.json` backup before the first draft write, commits each lesson separately, and skips existing videos, editorial selections, protected references and unchanged completed attempts. Held IDs stay excluded. A provider outage leaves incomplete lessons retryable. If verification fails, the current lesson is left untouched and the command exits with an error.
+
+Repeat the same command after an interruption. Use `npm run db:stage -- source --course=complete-ai-engineering-course --retry --limit=2` to reconsider unresolved lessons even when their inputs are unchanged. A complete scan can still leave lessons without a qualifying playlist. Confirm the topic coverage, teaching language and quality in Course Studio before approval. The wrapper never promotes drafts. The reporting command rewrites the local Markdown reports from the clone and the specified snapshot.

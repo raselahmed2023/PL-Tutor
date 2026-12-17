@@ -10,8 +10,8 @@
 |---|---|
 |Catalog|A read-only snapshot found 17 published courses, 86 missions, 147 modules, 1,286 items, 631 video sessions, 124 quizzes and 513 assignments and projects. No fresh drafts were present. The catalog-only backup is private and outside Git.|
 |Media inventory|All 631 original sessions have a placement. Across 1,081 placements there were just 17 primary IDs. With backup IDs the union is 33. All 33 passed the public and embeddable API check. The latest report flags 208 placements with unconfirmed audio, 107 sessions with duration or count problems and 1,079 placements with weak topic evidence. These are review signals. They cannot establish teaching quality.|
-|Sourcing|The initial search hit the daily limit. After the reset, real multilingual requests ran until 100 search calls were consumed. The December 17 retry stopped at the stored budget. The worker stores search and metadata caches, endpoint counters, failure reasons, selected metadata and progress. The [inventory](video_sourcing_report.md) shows source evidence, time ranges and every unresolved lesson.|
-|Draft results|19 of 631 sessions have proposed playlists with 26 unique primary videos and 16 backup suggestions. Of 612 unfilled sessions, 33 require review or targeted retry and 579 remain pending. Six automatic playlists were withdrawn after relevance review. A different verified lecture was selected for the scikit-learn class. Nothing was approved for release.|
+|Sourcing|The initial search used all 100 daily requests. The new staging workflow uses curated playlists, optional web search and local discovery. The 15-session pilot checked 1,093 IDs in 29 official video requests with zero YouTube search calls. The [inventory](video_sourcing_report.md) shows source evidence, time ranges and unresolved lessons.|
+|Draft results|25 of 631 sessions have proposed playlists with 47 unique primary videos and 22 backup suggestions. Of 606 unfilled sessions, 40 require review or targeted retry and 566 remain pending. The next scan can process 596 sessions. Nine pilot reviews and one editorial reference are protected from a normal resume. Nothing was approved for release.|
 |Quizzes|123 banks repeated a prompt and 24 modules lacked a checkpoint. The local clone has 148 modules after separating a midterm from a final. There are 147 unapproved banks and one preserved legacy SQL bank. The fresh local seed supplies 146 draft and two demo banks, each with 20 questions. See [quiz evidence](quiz_quality_report.md).|
 |Projects|The two missing module projects now have a concrete brief, artifact requirements and 100-point criteria. The local draft copies contain 515 assignments and projects, with 515 structurally valid rubrics. The last n8n lesson now precedes its quiz. Subject review is outstanding.|
 |Learner workflow|Re-enrollment isolates historical activity. Concurrent slot enforcement, saved playback, restored lessons, approvals, rewards, analytics, early access, certificate issuance, badge output and public verification were exercised with a local fixture.|
@@ -23,7 +23,7 @@
 
 1. **Legacy learner access.** The server rejects repeated or draft questions and the certificate rules check required module gates. Shipping those checks against the old catalog can strand a learner. Rehearse on a restored copy, check the existing enrollment and arrange an approved course-by-course transition before exposing the new build.
 2. **Course readiness.** No draft satisfies every publication requirement. The [course report](course_quality_report.md) lists individual issues. Verify the language of instruction separately from the target language, watch the chosen chapters, judge clarity and topic coverage, and confirm the quiz keys and distractors with subject reviewers. No approved material should be overwritten by an automatic job.
-3. **Media and API coverage.** Search is quota-bound. The [migration guide](database_migration_guide.md) includes the command to resume. No future job has been scheduled on the user's machine. Availability can change and regional player behavior still requires real-device testing.
+3. **Media and API coverage.** The [migration guide](database_migration_guide.md) explains how to resume with YouTube search disabled. Official metadata calls still consume quota. Provider availability and strict matching determine how many lessons receive proposals. Regional player behavior still requires real-device testing.
 4. **External integration.** The inspected local environment lacks `INNGEST_EVENT_KEY` and `INNGEST_SIGNING_KEY`. Configure them in the target secret store before testing hosted jobs. Core settings, OAuth pairs, mail settings and the YouTube key were present locally. Presence alone does not establish validity. Provider-specific AI, microphone and voice trials, real OAuth registration, hosted email and Inngest delivery, live feeds, production load, device QR scans and accessibility review remain separate checks. No external AI call or real email was sent during this work.
 5. **Database and hosting.** Use a full verified restore point before adopting the legacy schema. The private curriculum export is insufficient for disaster recovery. Verify the real hosting plan and monitor background step timeouts, client playback errors and pool saturation.
 
@@ -38,7 +38,7 @@
 
 Changes are listed against the merged PR #3 baseline at 85fc00d, including the preserved work in 048955b and 10c15ee. The inventory is based on the final repository diff. It excludes local build output, secret environment files, databases and private backups.
 
-### Added files (81)
+### Added files (85)
 
 - `docs/course_quality_report.md`
 - `docs/database_migration_guide.md`
@@ -61,14 +61,18 @@ Changes are listed against the merged PR #3 baseline at 85fc00d, including the p
 - `scripts/check-portal.ts`
 - `scripts/check-viewports.ts`
 - `scripts/complete-checkpoints.ts`
+- `scripts/course-playlists.json`
+- `scripts/discovery.ts`
 - `scripts/fixture-server.ts`
 - `scripts/learner-journey.ts`
 - `scripts/local-postgres.ts`
 - `scripts/recheck-catalog.ts`
+- `scripts/source-videos.ts`
 - `scripts/stage-checkpoints.ts`
 - `scripts/staging.ts`
 - `scripts/verify-migrations.ts`
 - `scripts/verify-publication.ts`
+- `scripts/video-waterfall.ts`
 - `src/app/(portal)/notifications/page.tsx`
 - `src/app/(public)/roadmap/page.tsx`
 - `src/app/api/admin/courses/[id]/route.ts`

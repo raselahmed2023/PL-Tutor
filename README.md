@@ -28,6 +28,8 @@ Visit [localhost](http://localhost:3000). Sign in at `/login`. Use the profile m
 
 **Upgrading an existing database requires a backup and the [migration guide](docs/database_migration_guide.md).** A catalog export contains no learner history. Never use a schema push to adopt the legacy database. Sourcing, draft preparation and publication are separate actions.
 
+On an existing [isolated staging clone](docs/database_migration_guide.md#local-video-discovery), run `npm run db:stage -- source --providers=playlist,web,local` to resume video sourcing. The CLI uses official YouTube metadata to verify every proposal and disables `search.list` by default. Add `--course=cs-foundation-c-cpp-dsa --limit=15 --dry-run` to preview a batch without changing lessons.
+
 ## Checks and production preview
 
 ```powershell

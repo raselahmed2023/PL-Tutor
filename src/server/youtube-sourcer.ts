@@ -1,4 +1,5 @@
 import { searchVideos, videoDetails, type RawVideo } from "./youtube-api";
+import { hasVerifiedVideo } from "./video-verification";
 
 const languages = { en: "English", hi: "Hindi", bn: "Bangla" } as const;
 type Pool = keyof typeof languages;
@@ -43,7 +44,8 @@ function languageCode(value?: string): Pool | undefined {
 export function describeVideo(item: RawVideo): VideoAuditResult {
   const { id: videoId, snippet, status, contentDetails } = item;
   const durationSeconds = parseIsoDuration(contentDetails?.duration ?? "");
-  if (!snippet?.title || !durationSeconds || !status?.privacyStatus || typeof status.embeddable !== "boolean") {
+  if (typeof snippet?.title !== "string" || !snippet.title.trim() || !Number.isSafeInteger(durationSeconds) ||
+      durationSeconds <= 0 || !status?.privacyStatus || typeof status.embeddable !== "boolean") {
     return { videoId, available: false, reason: "api_unavailable" };
   }
   const audio = languageCode(snippet.defaultAudioLanguage);
@@ -131,15 +133,26 @@ export function buildSearchQuery(request: ClassSourcingRequest, pool: Pool) {
 export function scoreVideo(detail: VideoMetadata, request: ClassSourcingRequest): Candidate | null {
   if (!detail.available || detail.durationSeconds < 120) return null;
   const subject = target(request);
-  const required = languageCode(request.requiredLanguage) ?? (subject ? "bn" : undefined);
+  const required = subject ? "bn" : languageCode(request.requiredLanguage);
   const lang = languageCode(detail.language);
   if (required && lang !== required || !lang && detail.defaultAudioLanguage) return null;
   if (subject && !subject.pattern.test(detail.title + " " + detail.channelTitle)) return null;
   if (/interview questions|technical mcqs|job interview|mock test/i.test(detail.title) &&
       !/interview|mock test/i.test(request.title)) return null;
-  if (/\bexcel\b/i.test(request.title) && !/\bexcel\b/i.test(detail.title)) return null;
-  if (request.courseCode === "PL-CSF-101" && /\b(python|numpy|pandas|javascript)\b/i.test(detail.title) &&
-      !/\b(python|numpy|pandas|javascript)\b/i.test(request.title)) return null;
+  if (/\bexcel\b/i.test(request.title) && (!/\bexcel\b/i.test(detail.title) ||
+      (/\bdata mining\b/i.test(detail.title) && !/\bdata mining\b/i.test(request.title)))) return null;
+  if (request.courseCode === "PL-CSF-101") {
+    const context = [request.moduleTitle, request.title].join(" ");
+    const unrelated = /\b(?:python|numpy|pandas|javascript|java|golang|rust)\b|\bC#/i;
+    if (unrelated.test(detail.title) && !unrelated.test(request.title)) return null;
+    if (/\bC programming\b/i.test(context) && /\bC\+\+|\bSTL\b/i.test(detail.title)) return null;
+    if (/\bC\+\+/i.test(context) && /\bC programming\b/i.test(detail.title) && !/\bC\+\+/i.test(detail.title)) return null;
+    // Generic array, string and C++ mentions in a channel description often match unrelated topics.
+    const syllabus = [request.title, ...request.topicBullets ?? []].join(" ");
+    for (const topic of [/\b(?:2D|matrix|matrices)\b/i, /\bbinary[ _-]search\b/i, /\bpassword\b/i]) {
+      if (topic.test(detail.title) && !topic.test(syllabus)) return null;
+    }
+  }
   const haystack = new Set(words(detail.title + " " + detail.description.slice(0,3000)));
   const bullets = request.topicBullets?.length ? request.topicBullets : [request.title];
   const matchedBullets = bullets.flatMap((bullet, index) => {
@@ -193,15 +206,33 @@ function assemble(pool: Candidate[], min: number, max: number, minCount: number,
   return (complete.sort((a,b) => rank(b) - rank(a))[0] ?? []).sort((a,b) => a.matchedBullets[0] - b.matchedBullets[0]);
 }
 
+export function searchPools(request: ClassSourcingRequest): Pool[] {
+  const required = target(request) ? "bn" : languageCode(request.requiredLanguage);
+  return required ? [required] : ["en","hi","bn"];
+}
+
 export async function sourceClassVideos(request: ClassSourcingRequest) {
-  const required = languageCode(request.requiredLanguage) ?? (target(request) ? "bn" : undefined);
-  const pools: Pool[] = required ? [required] : ["en","hi","bn"];
   const ids = new Set<string>();
-  for (const pool of pools) for (const id of await searchVideos(buildSearchQuery(request,pool),pool)) ids.add(id);
+  for (const pool of searchPools(request)) for (const id of await searchVideos(buildSearchQuery(request,pool),pool)) ids.add(id);
   for (const id of request.excludeVideoIds ?? []) ids.delete(id);
   const details = (await videoDetails([...ids])).map(describeVideo);
-  const candidates = details.flatMap(d => d.detail ? scoreVideo(d.detail,request) ?? [] : [])
-    .sort((a,b) => b.score - a.score || b.coverage - a.coverage);
+  return selectClassVideos(request, details, ids.size);
+}
+
+/** Both discovery paths use the same verification, topic, language and assembly gates. */
+export function selectClassVideos(request: ClassSourcingRequest, details: VideoAuditResult[], searched = details.length) {
+  const pools = searchPools(request);
+  const excluded = new Set(request.excludeVideoIds);
+  const moduleWords = words(request.moduleTitle ?? "");
+  const moduleFit = (v: Candidate) => {
+    const title = new Set(words(v.title));
+    return moduleWords.filter(word => title.has(word)).length;
+  };
+  const candidates = details.flatMap(({ available, videoId, detail }) =>
+    available && detail && !excluded.has(videoId) &&
+    hasVerifiedVideo({ ...detail }, videoId, detail.title, detail.durationSeconds)
+      ? scoreVideo(detail,request) ?? [] : [])
+    .sort((a,b) => b.score - a.score || b.coverage - a.coverage || moduleFit(b) - moduleFit(a));
   const total = request.topicBullets?.length || 1;
   const minutes = request.targetDurationMinutes || 120;
   const standard = !request.conceptual && minutes >= 90 && minutes <= 120;
@@ -226,6 +257,6 @@ export async function sourceClassVideos(request: ClassSourcingRequest) {
   return {
     mode: videos.length === 1 ? "single" : videos.length ? "sequence" : "needs_review",
     videos, fallbackSuggestions, candidates: candidates.slice(0,5), totalDurationSeconds: videos.reduce((s,v) => s + v.durationSeconds,0),
-    coverage: { matched: covered(videos).size,total }, searched:ids.size,
+    coverage: { matched: covered(videos).size,total }, searched,
   };
 }

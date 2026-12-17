@@ -12,6 +12,18 @@ function list(value:unknown) {
   return Array.isArray(value) ? value.filter((v): v is string => typeof v === "string") : [];
 }
 
+export function classRequest(course: typeof courses.$inferSelect, mod: typeof modules.$inferSelect,
+  item: typeof moduleItems.$inferSelect): ClassSourcingRequest {
+  const extra = asRecord(item.pluginData);
+  const level = extra.difficulty ?? asRecord(course.roadmapMetadata).difficulty;
+  return {
+    title:item.title, courseTitle:course.title, courseCode:course.code, moduleTitle:mod.title,
+    topicBullets:item.topicBullets, objectives:mod.learningObjectives, prerequisites:list(extra.prerequisites),
+    difficulty: typeof level === "string" ? level : undefined, targetDurationMinutes:item.targetDurationMinutes,
+    conceptual:item.itemType === "conceptual_session",
+  };
+}
+
 export async function sourceCourse(courseId: string, mode: SourceMode, limit = 1, itemId?: string, attempted?: Set<string>) {
   const [course] = await db.select().from(courses).where(eq(courses.id, courseId));
   if (!course) throw Error("COURSE_NOT_FOUND");
@@ -54,14 +66,7 @@ export async function sourceCourse(courseId: string, mode: SourceMode, limit = 1
       .where(and(eq(moduleItems.id,queued.id),eq(modules.courseId,courseId)));
     if (!snapshot || snapshot.item.sourcing?.status === "approved") throw Error("STALE");
     const {item,mod} = snapshot;
-    const extra = asRecord(item.pluginData);
-    const level = extra.difficulty ?? asRecord(course.roadmapMetadata).difficulty;
-    const request: ClassSourcingRequest = {
-      title:item.title, courseTitle:course.title, courseCode:course.code, moduleTitle:mod.title,
-      topicBullets:item.topicBullets, objectives:mod.learningObjectives, prerequisites:list(extra.prerequisites),
-      difficulty: typeof level === "string" ? level : undefined, targetDurationMinutes:item.targetDurationMinutes,
-      conceptual:item.itemType === "conceptual_session", excludeVideoIds:[...used],
-    };
+    const request = { ...classRequest(course,mod,item), excludeVideoIds:[...used] };
     let result: Awaited<ReturnType<typeof sourceClassVideos>> | undefined;
     try { result = await sourceClassVideos(request); }
     catch (err) {

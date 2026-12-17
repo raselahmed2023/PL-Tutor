@@ -58,7 +58,8 @@ async function run() {
           const group = rows.filter(r=>r.module_item_id===id);
           const sourcing = { ...group[0].sourcing, status:"needs_review",
             reason:"Playlist withdrawn after topic review. Find a closer lesson match.",
-            held:group.map(r => r.metadata), backups:[], candidates:[] };
+            held:[...(Array.isArray(group[0].sourcing.held) ? group[0].sourcing.held : []),
+              ...group.map(r => r.metadata)], waterfall:null, backups:[], candidates:[] };
           await local.client.query("UPDATE module_items SET sourcing=$1 WHERE id=$2",[JSON.stringify(sourcing),id]);
           await local.client.query("DELETE FROM class_videos WHERE id=any($1)",[group.map(r=>r.id)]);
           console.log("Held for review:", group[0].lesson);
@@ -84,7 +85,7 @@ async function run() {
       console.log("Imported", data.courses.length, "drafts, excluding learner and video rows.");
       return;
     }
-    const scripts:Record<string,string> = { source:"src/db/resync-youtube-links.ts", review:"src/db/course-review.ts", report:"scripts/catalog-report.ts", candidates:"scripts/recheck-catalog.ts", academic:"scripts/academic-videos.ts" };
+    const scripts:Record<string,string> = { source:"scripts/source-videos.ts", review:"src/db/course-review.ts", report:"scripts/catalog-report.ts", candidates:"scripts/recheck-catalog.ts", academic:"scripts/academic-videos.ts" };
     if (!Object.hasOwn(scripts,action)) throw Error("Expected backup, import, source, candidates, academic, checkpoints, report or review.");
     const child = spawn(process.execPath, ["--import","tsx",scripts[action],...args], { stdio:"inherit" });
     process.exitCode = await new Promise<number>((resolve) => child.on("exit", code => resolve(code ?? 1)));

@@ -12,7 +12,8 @@ Local Windows runs on December 15–17, 2026, with Node 24.19.0, npm 11.17.0, th
 |`npm run db:baseline`|The configured legacy schema passed the inspection of columns, indexes, sequence and journal state. No adoption was performed there.|
 |`npm run typecheck`|Next route generation and TypeScript completed without errors.|
 |`npm run lint`|ESLint completed without suppressions added for this task.|
-|`npm test`|35 passed, 0 failed, 0 skipped.|
+|`npm test`|45 passed, 0 failed, 0 skipped.|
+|`npm run db:stage -- source --course=cs-foundation-c-cpp-dsa --limit=15`|The staging pilot verified 1,093 unique IDs in 29 official video requests, made zero search requests and proposed 21 videos across six sessions. Nine sessions require review.|
 |`npm run test:migrations`|Passed baseline adoption, repeat migration, backfill, learner history, keys, fresh seed, optional drafts and repeated seed preservation on a temporary cluster.|
 |`npm run build`|Next.js production build passed, including 34 static generation steps. The PDF route trace included the Bengali font.|
 |`npm run test:journey`|Passed against the locally built app, using signed fixture sessions and PostgreSQL.|
@@ -40,6 +41,6 @@ The 1920-to-320 resize exposed an intermittent 39-pixel header overflow under re
 
 ## External checks and limits
 
-The configured database was read for inventory and inspection. The YouTube search and video checks were real and used the staging budget. See the [inventory](video_sourcing_report.md) for quota, selection and unresolved sessions. No existing live course was unpublished, edited or replaced.
+The configured database was read for inventory and inspection. The original YouTube searches used the staging budget. The new staging pilot used cached discovery after live dry runs populated 11 playlists and 30 local queries. Serper and Tavily had no configured keys and were tested with HTTP fixtures. The optional yt-dlp binary was absent. The pilot preserved all 26 earlier video rows and changed only sourcing metadata on the 15 targeted lessons, alongside the 21 new video rows. A subsequent one-lesson dry run skipped the seven filled lessons and nine completed reviews in the course and resumed at dynamic programming. See the [inventory](video_sourcing_report.md) for quota, selection and unresolved sessions. No existing live course was unpublished, edited or replaced.
 
 No production deployment, real OAuth consent, external AI chat, voice session, microphone capture, welcome delivery, hosted Inngest job, live RSS reliability test or device QR scan was performed. Browser checks measure overflow, selected states and interactions. They do not establish pixel-perfect layout, accessibility conformance, media availability in all regions, subject correctness or production capacity. The anti-copy and focus controls are browser deterrents.

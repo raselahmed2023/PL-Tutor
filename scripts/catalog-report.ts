@@ -8,6 +8,14 @@ import { describeVideo, scoreVideo } from "../src/server/youtube-sourcer";
 import { videoDetails, usage, quotaDate } from "../src/server/youtube-api";
 
 const safe = (s:string) => s.replaceAll("|","/").replace(/[<>\r\n]/g," ").trim();
+function discoveryLabel(value: unknown) {
+  if (!value || typeof value !== "object" || !("provider" in value)) return;
+  if (value.provider === "playlist" && "playlistId" in value && typeof value.playlistId === "string" &&
+      /^[\w-]{10,80}$/.test(value.playlistId)) return "[Playlist](https://www.youtube.com/playlist?list=" + value.playlistId + ")";
+  if (value.provider === "web") return "Web search";
+  if (value.provider === "local") return "Local discovery";
+  if (value.provider === "search") return "Opt-in YouTube search";
+}
 async function main() {
   const file = process.argv[2];
   if (!file || basename(file)!==file || new URL(process.env.DATABASE_URL!).hostname !== "127.0.0.1") throw Error("Staging only.");
@@ -23,7 +31,7 @@ async function main() {
   const reports:string[] = [], details:string[] = [], quality:string[] = [], issues:string[] = [];
   const evidence:string[] = [], placementsById = new Map<string,Set<string>>();
   const stats = await usage();
-  let total = 0, selected = 0, searched = 0, manual = 0, alternatives = 0, reviewOnly = 0;
+  let total = 0, selected = 0, waterfall = 0, matched = 0, manual = 0, alternatives = 0, reviewOnly = 0;
   const draftIds = new Set<string>();
   for (const course of await db.select().from(courses).orderBy(asc(courses.code))) {
     const review = await courseQuality(course.id);
@@ -42,15 +50,18 @@ async function main() {
     details.push("","### "+course.code+" · "+safe(course.title),"","|Module and session|Prior IDs|Review flags|Draft|","|---|---|---|---|");
     for (const item of classes) {
       total++;
-      if (typeof item.sourcing?.searched === "number") searched++;
+      if (item.sourcing?.waterfall) {
+        waterfall++;
+        if (item.videos.length) matched++;
+      }
       if (item.sourcing?.status === "needs_review" && !item.videos.length) reviewOnly++;
       if (item.videos.length) selected++;
       for (const v of item.videos) {
         draftIds.add(v.id);
         const source = v.metadata?.reference;
-        const reference = typeof source === "string" && /^https:\/\/(cs50\.harvard\.edu|karpathy\.ai)\//.test(source)
-          ? "[Syllabus]("+source+")" : course.code==="PL-DEMO-101" ? "Catalog" : "YouTube search";
-        if (reference.startsWith("[")) manual++;
+        const reference = discoveryLabel(v.metadata?.discovery) ?? (typeof source === "string" && /^https:\/\/(cs50\.harvard\.edu|karpathy\.ai)\//.test(source)
+          ? "[Syllabus]("+source+")" : course.code==="PL-DEMO-101" ? "Catalog" : "YouTube search");
+        if (reference.startsWith("[Syllabus]")) manual++;
         const start = Number(v.metadata?.startSeconds ?? 0), end = Number(v.metadata?.endSeconds ?? v.duration);
         const why = typeof v.metadata?.rationale === "string" ? safe(v.metadata.rationale) :
           "Confirm relevance and educator quality.";
@@ -92,11 +103,13 @@ async function main() {
     "# YouTube sourcing and inventory", "",
     "The read-only catalog snapshot from 15 December 2026 contains 17 live legacy courses, 624 classes and seven conceptual sessions. There were 1,081 placements of 17 distinct primary IDs. Backup and primary IDs together yielded "+ids.length+" unique IDs, of which "+api.filter(v=>v.available).length+" were public and embeddable in videos.list. Playback in each region still requires testing.",
     "",
-    "The first demo search returned HTTP 429 with rateLimitExceeded and defaultSearchListPerDayPerProject. The job stopped and resumed after the Pacific reset. The staging counter on "+quotaDate()+" records "+stats.search+" search calls and "+stats.details+" detail calls. This excludes other clients and diagnostics. See the [Google quota reference](https://developers.google.com/youtube/v3/determine_quota_cost).",
+    "The first demo search returned HTTP 429 with rateLimitExceeded and defaultSearchListPerDayPerProject. The job stopped and resumed after the Pacific reset. The staging counter on "+quotaDate()+" records "+stats.search+" search calls and "+stats.details+" combined playlist and video detail calls. This excludes other clients and diagnostics. See the [Google quota reference](https://developers.google.com/youtube/v3/determine_quota_cost).",
     "",
     "Staging has "+selected+" of "+total+" sessions with a proposed playlist ("+draftIds.size+" distinct primary IDs, "+alternatives+" backup suggestions). "+(total-selected)+" have no selection, including "+reviewOnly+" needing manual review or targeted retry. All selections require editorial approval. Live placements remain unchanged.",
     "",
-    "Two demo lectures came from the catalog. We checked 77 public embeds from academic syllabi and staged "+manual+" specific proposals. One proposal lacked confirmed audio. The automated search completed "+searched+" sessions. Six playlists failed a subsequent relevance check and were withdrawn from staging. A separately reviewed scikit-learn lecture from the cached results was proposed for one of them. The remaining sessions resume from the saved queue.",
+    "Two demo lectures came from the catalog. We checked 77 public embeds from academic syllabi and staged "+manual+" specific proposals. One proposal lacked confirmed audio. Six earlier playlists failed a subsequent relevance check and were withdrawn from staging. A separately reviewed scikit-learn lecture from the cached results was proposed for one of them.",
+    "",
+    "The staging waterfall has completed "+waterfall+" sessions and proposed selections for "+matched+". Discovery labels identify where each ID first appeared. Only official videos.list metadata is used for verification. Sessions without a qualifying selection stay open for review.",
     "",
     "## Proposals in isolated drafts","",
     "|Code|Lesson|Source|Video|Audio|Seconds from–to|Review notes|","|---|---|---|---|---|---|---|",...evidence,

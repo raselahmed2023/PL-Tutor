@@ -10,7 +10,7 @@ The December 15 catalog held 147 modules, 124 quizzes and 513 assignments and pr
 |PL-ARA-101|6|12|90|12|12|12|97|97|102|
 |PL-ART-102|3|4|4|4|3|4|5|5|8|
 |PL-CHN-101|6|12|90|12|12|12|97|97|102|
-|PL-CSF-101|5|6|18|6|5|6|13|13|25|
+|PL-CSF-101|5|6|18|6|5|6|13|13|46|
 |PL-CYB-201|14|14|52|14|5|14|23|23|67|
 |PL-DA-101|3|5|9|5|4|5|6|6|14|
 |PL-DEMO-101|1|2|2|2|0|1|3|3|6|
@@ -440,9 +440,20 @@ All courses require editorial review. The publication check recomputes the revis
 
 - Introduction to C Programming / Week 01: C Programming Basic Syntax, Variables, Data Types, Operators, Conditional Statement and Loop — review teaching language, topic coverage and playlist quality.
 - Introduction to C Programming / Week 01: C Programming Basic Syntax, Variables, Data Types, Operators, Conditional Statement and Loop — confirm teaching language and approve SlqjA04_dpk
-- Introduction to C Programming / Week 02: Recap (Conditional Statements, Loop) and Array — missing video.
-- Introduction to C Programming / Week 03: Array and String operations — missing video.
-- Introduction to C Programming / Week 04: Nested loop recap, Function & Pointer — missing video.
+- Introduction to C Programming / Week 02: Recap (Conditional Statements, Loop) and Array — review teaching language, topic coverage and playlist quality.
+- Introduction to C Programming / Week 02: Recap (Conditional Statements, Loop) and Array — confirm teaching language and approve Q1W3vC24Hvs
+- Introduction to C Programming / Week 02: Recap (Conditional Statements, Loop) and Array — confirm teaching language and approve -MPP3-3DwEQ
+- Introduction to C Programming / Week 02: Recap (Conditional Statements, Loop) and Array — confirm teaching language and approve QaqzqD3qJ5U
+- Introduction to C Programming / Week 03: Array and String operations — review teaching language, topic coverage and playlist quality.
+- Introduction to C Programming / Week 03: Array and String operations — confirm teaching language and approve nqRtYZOTTf0
+- Introduction to C Programming / Week 03: Array and String operations — confirm teaching language and approve 9kaX17TZ6PU
+- Introduction to C Programming / Week 03: Array and String operations — confirm teaching language and approve p6k7C1g-x9s
+- Introduction to C Programming / Week 03: Array and String operations — confirm teaching language and approve LvSycgEeafE
+- Introduction to C Programming / Week 04: Nested loop recap, Function & Pointer — review teaching language, topic coverage and playlist quality.
+- Introduction to C Programming / Week 04: Nested loop recap, Function & Pointer — confirm teaching language and approve 6R0jNW6j2NA
+- Introduction to C Programming / Week 04: Nested loop recap, Function & Pointer — confirm teaching language and approve RhLSYjDXB4Q
+- Introduction to C Programming / Week 04: Nested loop recap, Function & Pointer — confirm teaching language and approve iaWMpHLQmDU
+- Introduction to C Programming / Week 04: Nested loop recap, Function & Pointer — confirm teaching language and approve sxTFSDAZM8s
 - Introduction to C Programming / Week 05: 2D array and Recursion — missing video.
 - Introduction to C Programming / Milestone 01 Quiz: Introduction to C Programming — review the draft questions and confirm their educational accuracy.
 - Introduction to C++ for DSA / Week 01: Introduction to C++, Dynamic Memory Allocation — missing video.
@@ -453,12 +464,22 @@ All courses require editorial review. The publication check recomputes the revis
 - Introduction to Data Structures / Week 03: STL List, Linked List Problem Solving & Midterm — missing video.
 - Introduction to Data Structures / Data Structures Midterm Quiz — review the draft questions and confirm their educational accuracy.
 - Stacks, Queues and Trees / Week 04: Stack & Queue — missing video.
-- Stacks, Queues and Trees / Week 05: Binary Tree — missing video.
+- Stacks, Queues and Trees / Week 05: Binary Tree — review teaching language, topic coverage and playlist quality.
+- Stacks, Queues and Trees / Week 05: Binary Tree — confirm teaching language and approve H5JubkIy_p8
+- Stacks, Queues and Trees / Week 05: Binary Tree — confirm teaching language and approve 9RHO6jU--GU
+- Stacks, Queues and Trees / Week 05: Binary Tree — confirm teaching language and approve eKJrXBCRuNQ
 - Stacks, Queues and Trees / Week 06: BST, Heap & STL — missing video.
 - Stacks, Queues and Trees / Milestone 03 Quiz: Introduction to Data Structures — review the draft questions and confirm their educational accuracy.
 - Introduction to Algorithms / Week 01: Graph Representation & Traversal — missing video.
-- Introduction to Algorithms / Week 02: Cycle Detection & Dijkstra — missing video.
-- Introduction to Algorithms / Week 03: Bellman-Ford, Floyd-Warshall Algorithm & DSU — missing video.
+- Introduction to Algorithms / Week 02: Cycle Detection & Dijkstra — review teaching language, topic coverage and playlist quality.
+- Introduction to Algorithms / Week 02: Cycle Detection & Dijkstra — confirm teaching language and approve WkTm8qu1lqU
+- Introduction to Algorithms / Week 02: Cycle Detection & Dijkstra — confirm teaching language and approve HuT-we8UH5Y
+- Introduction to Algorithms / Week 02: Cycle Detection & Dijkstra — confirm teaching language and approve NSHizBK9JD8
+- Introduction to Algorithms / Week 02: Cycle Detection & Dijkstra — confirm teaching language and approve Gd92jSu_cZk
+- Introduction to Algorithms / Week 03: Bellman-Ford, Floyd-Warshall Algorithm & DSU — review teaching language, topic coverage and playlist quality.
+- Introduction to Algorithms / Week 03: Bellman-Ford, Floyd-Warshall Algorithm & DSU — confirm teaching language and approve oNI0rf2P9gE
+- Introduction to Algorithms / Week 03: Bellman-Ford, Floyd-Warshall Algorithm & DSU — confirm teaching language and approve wU6udHRIkcc
+- Introduction to Algorithms / Week 03: Bellman-Ford, Floyd-Warshall Algorithm & DSU — confirm teaching language and approve 5cF5Bgv59Sc
 - Introduction to Algorithms / Week 04: Dynamic Programming, 0-1 Knapsack — missing video.
 - Introduction to Algorithms / Milestone 04 Quiz: Introduction to Algorithms — review the draft questions and confirm their educational accuracy.
 - Bonus Week — Advanced Algorithms / Bonus Week: Knapsack Variation, Merge Sort, LCS, MST — missing video.

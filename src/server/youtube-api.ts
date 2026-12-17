@@ -3,6 +3,12 @@ import { and, eq, gt, inArray, sql } from "drizzle-orm";
 import { db, youtubeCache, youtubeUsage } from "@/db";
 
 type Endpoint = "search" | "videos";
+export interface RequestMeter {
+  search: number;
+  videos: number;
+  playlistItems: number;
+  searchLimit: number;
+}
 const inflight = new Map<string, Promise<unknown[]>>();
 export class YouTubeError extends Error {
   constructor(readonly kind: "quota" | "budget" | "configuration" | "unavailable") {
@@ -45,20 +51,24 @@ async function reserve(endpoint: Endpoint) {
   return id;
 }
 
-async function request(endpoint: Endpoint, params: Record<string, string>): Promise<unknown[]> {
+async function requestPage(endpoint: Endpoint | "playlistItems", params: Record<string, string>, meter?: RequestMeter):
+  Promise<{ items: unknown[]; nextPageToken?: string }> {
   const key = process.env.YOUTUBE_API_KEY?.trim();
   if (!key) throw new YouTubeError("configuration");
   const url = new URL("https://www.googleapis.com/youtube/v3/" + endpoint);
   url.search = new URLSearchParams(params).toString();
   for (let attempt = 0; attempt < 3; attempt++) {
-    const id = await reserve(endpoint);
+    if (meter && endpoint === "search" && meter.search >= meter.searchLimit) throw new YouTubeError("budget");
+    // Playlists and details share the non-search daily allowance. Count every HTTP attempt, including retries.
+    const id = await reserve(endpoint === "playlistItems" ? "videos" : endpoint);
+    if (meter) meter[endpoint]++;
     try {
       const res = await fetch(url, {
         headers: { "X-Goog-Api-Key": key }, cache: "no-store", signal: AbortSignal.timeout(8000),
       });
       const body = await res.json();
-      if (res.ok && Array.isArray(body?.items)) return body.items;
-      if (res.ok && endpoint === "search" && body?.pageInfo?.totalResults === 0) return [];
+      if (res.ok && !body?.error && Array.isArray(body?.items)) return body;
+      if (res.ok && !body?.error && endpoint === "search" && body?.pageInfo?.totalResults === 0) return { items: [] };
       const reason = body?.error?.errors?.[0]?.reason ?? "";
       const daily = body?.error?.details?.some((entry: {metadata?: {quota_limit?: string}}) =>
         /perday/i.test(entry.metadata?.quota_limit ?? ""));
@@ -77,7 +87,39 @@ async function request(endpoint: Endpoint, params: Record<string, string>): Prom
   throw new YouTubeError("unavailable");
 }
 
-async function cached(endpoint: Endpoint, params: Record<string,string>, fresh = false) {
+export interface PlaylistCache {
+  get(playlistId: string): string[] | undefined;
+  set(playlistId: string, ids: string[]): void;
+}
+
+/** Only complete playlists are cached. IDs from this endpoint are never evidence of availability. */
+export async function fetchPlaylistItems(playlistId: string, cache?: PlaylistCache, meter?: RequestMeter) {
+  if (!/^[\w-]{10,80}$/.test(playlistId)) throw new YouTubeError("configuration");
+  const hit = cache?.get(playlistId);
+  if (hit) return hit;
+  const tokens = new Set<string>();
+  const ids = new Set<string>();
+  let pageToken = "";
+  do {
+    if (tokens.has(pageToken)) throw new YouTubeError("unavailable");
+    tokens.add(pageToken);
+    const page = await requestPage("playlistItems", {
+      playlistId, part: "contentDetails", maxResults: "50", fields: "nextPageToken,items(contentDetails/videoId)",
+      ...(pageToken ? { pageToken } : {}),
+    }, meter);
+    for (const item of page.items as { contentDetails?: { videoId?: string } }[]) {
+      const id = item?.contentDetails?.videoId;
+      if (typeof id === "string" && /^[\w-]{11}$/.test(id)) ids.add(id);
+    }
+    if (page.nextPageToken != null && typeof page.nextPageToken !== "string") throw new YouTubeError("unavailable");
+    pageToken = page.nextPageToken ?? "";
+  } while (pageToken);
+  const result = [...ids];
+  cache?.set(playlistId, result);
+  return result;
+}
+
+async function cached(endpoint: Endpoint, params: Record<string,string>, fresh = false, meter?: RequestMeter) {
   const id = endpoint + ":" + createHash("sha256").update(JSON.stringify(params)).digest("hex");
   const prior = inflight.get(id + fresh);
   if (prior) return prior;
@@ -86,7 +128,7 @@ async function cached(endpoint: Endpoint, params: Record<string,string>, fresh =
       const [hit] = await db.select().from(youtubeCache).where(and(eq(youtubeCache.id,id), gt(youtubeCache.expiresAt, new Date())));
       if (Array.isArray(hit?.payload)) return hit.payload;
     }
-    const result = await request(endpoint, params);
+    const { items: result } = await requestPage(endpoint, params, meter);
     if (process.env.DATABASE_URL) {
       const values = { payload: result, expiresAt: new Date(Date.now() + (endpoint === "search" ? 7 : 1) * 86400000) };
       await db.insert(youtubeCache).values({ id, ...values }).onConflictDoUpdate({ target: youtubeCache.id, set: values });
@@ -97,11 +139,11 @@ async function cached(endpoint: Endpoint, params: Record<string,string>, fresh =
   try { return await job; } finally { inflight.delete(id + fresh); }
 }
 
-export async function searchVideos(q: string, relevanceLanguage: string) {
+export async function searchVideos(q: string, relevanceLanguage: string, meter?: RequestMeter) {
   const items = await cached("search", {
     part: "snippet", type: "video", videoEmbeddable: "true", videoSyndicated: "true", maxResults: "40",
     relevanceLanguage, q, fields: "items(id/videoId),pageInfo(totalResults)",
-  }) as { id?: { videoId?: string } }[];
+  }, false, meter) as { id?: { videoId?: string } }[];
   return items.flatMap(i => i.id?.videoId && /^[\w-]{11}$/.test(i.id.videoId) ? [i.id.videoId] : []);
 }
 
@@ -115,12 +157,12 @@ export interface RawVideo {
   status?: { embeddable?: boolean; privacyStatus?: string; uploadStatus?: string };
 }
 
-export async function videoDetails(ids: string[], fresh = false) {
+export async function videoDetails(ids: string[], fresh = false, meter?: RequestMeter) {
   const unique = [...new Set(ids.filter(id => /^[\w-]{11}$/.test(id)))].sort();
   const items: RawVideo[] = [];
   for (let i = 0; i < unique.length; i += 50) {
     const batch = unique.slice(i, i + 50);
-    const result = await cached("videos", { part: "snippet,contentDetails,status", id: batch.join(",") }, fresh) as RawVideo[];
+    const result = await cached("videos", { part: "snippet,contentDetails,status", id: batch.join(",") }, fresh, meter) as RawVideo[];
     if (result.some(row => !row?.id || !batch.includes(row.id))) throw new YouTubeError("unavailable");
     items.push(...result);
   }
