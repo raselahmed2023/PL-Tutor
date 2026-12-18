@@ -236,12 +236,12 @@ test("topic, audio, embed, processing and duration gates reject plausible but un
   const row = verifiedRow(ids[0], "Excel pivot tables data validation");
   const select = (item: Parameters<typeof describeVideo>[0]) => selectClassVideos(excel, [describeVideo(item)]).videos.length;
   assert.equal(select(row), 1);
-  assert.equal(select(verifiedRow(ids[0], row.snippet.title, "PT10M")), 1);
+  assert.equal(select(verifiedRow(ids[0], row.snippet.title, "PT8M")), 1);
   assert.equal(select(verifiedRow(ids[0], row.snippet.title, "PT4H")), 1);
   for (const item of [
     verifiedRow(ids[0], "Data mining pivot tables data validation"),
     verifiedRow(ids[0], "Data mining in Excel pivot tables data validation"),
-    verifiedRow(ids[0], row.snippet.title, "PT2M"),
+    verifiedRow(ids[0], row.snippet.title, "PT5M"),
     verifiedRow(ids[0], row.snippet.title, "PT5H1M"),
     verifiedRow(ids[0], row.snippet.title, "PT96M", ""),
     verifiedRow(ids[0], row.snippet.title, "PT96M", "es"),
@@ -639,15 +639,13 @@ test("Promote staging option parser, natural keys, and idempotent video diff beh
   assert.equal(videosEqual(existing, [{ ...matching[0], youtubeVideoId: ids[2] }]), false);
 });
 
-test("Topic-first policy selects 1 crisp 12m lecture covering all bullets without padding", () => {
-  const crisp = describeVideo(verifiedRow(ids[0], "SQL joins grouping indexes explained cleanly", "PT12M", "en"));
-  const fillerA = describeVideo(verifiedRow(ids[1], "SQL joins", "PT50M", "en"));
-  const fillerB = describeVideo(verifiedRow(ids[2], "SQL grouping", "PT50M", "en"));
-  const result = selectClassVideos(request, [fillerA, fillerB, crisp], 3);
+test("Topic-first policy applies sweet-spot boost for 15-75m tutorials while keeping 6-14m tutorials valid", () => {
+  const shortClean = describeVideo(verifiedRow(ids[1], "SQL joins grouping indexes explained", "PT8M", "en"));
+  const sweetSpot = describeVideo(verifiedRow(ids[0], "SQL joins grouping indexes explained cleanly", "PT28M", "en"));
+  const result = selectClassVideos(request, [shortClean, sweetSpot], 2);
   assert.equal(result.mode, "single");
   assert.deepEqual(result.videos.map(v => v.videoId), [ids[0]]);
-  assert.equal(result.totalDurationSeconds, 720);
-  assert.equal(result.coverage.matched, 3);
+  assert.equal(result.totalDurationSeconds, 1680);
 });
 
 test("Roadmap reading extractor, URL sanitizer, and enrich-readings attach 1-2 verified links across all 20 courses", () => {

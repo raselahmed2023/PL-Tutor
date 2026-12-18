@@ -1,0 +1,160 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" role="img" aria-labelledby="hero-title hero-desc">
+  <title id="hero-title">PL Academy — Your Evening Classroom</title>
+  <desc id="hero-desc">Animated PL Academy brand banner featuring the Erlenmeyer flask, glowing lightbulb, PL monogram, tagline, and core platform pillars.</desc>
+  <defs>
+    <pattern id="bp-grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#10B981" stroke-opacity="0.08" stroke-width="1" />
+    </pattern>
+    <radialGradient id="emerald-halo" cx="22%" cy="50%" r="42%">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.22" />
+      <stop offset="60%" stop-color="#14532D" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#09090B" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="bulb-glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.55" />
+      <stop offset="55%" stop-color="#10B981" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#09090B" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="pulse-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.2" />
+      <stop offset="45%" stop-color="#34D399" stop-opacity="1" />
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0.85" />
+    </linearGradient>
+    <clipPath id="card-clip">
+      <rect x="2" y="2" width="1196" height="356" rx="22" />
+    </clipPath>
+    <clipPath id="flask-liquid-clip">
+      <path d="M101 114h58v38l42 74q9 17-10 17H69q-19 0-10-17l42-74z" />
+    </clipPath>
+    <style>
+      .wave-main { animation: waveMove 4.2s ease-in-out infinite alternate; }
+      .wave-back { animation: waveBack 3.2s ease-in-out infinite alternate; }
+      .bubbles-rise { animation: riseFade 2.8s ease-out infinite; }
+      .bulb-rays { animation: raysPulse 2.6s ease-in-out infinite; transform-origin: 130px 44px; }
+      .pulse-line { stroke-dasharray: 18 10; animation: pulseSlide 2.2s linear infinite; }
+      .beacon-dot { animation: dotGlow 2.4s ease-in-out infinite; }
+      @keyframes waveMove {
+        from { transform: translateX(0px); }
+        to { transform: translateX(-24px); }
+      }
+      @keyframes waveBack {
+        from { transform: translateX(-18px); }
+        to { transform: translateX(6px); }
+      }
+      @keyframes riseFade {
+        0% { transform: translateY(6px); opacity: 0; }
+        35% { opacity: 0.95; }
+        100% { transform: translateY(-18px); opacity: 0; }
+      }
+      @keyframes raysPulse {
+        0%, 100% { opacity: 0.55; transform: scale(0.97); }
+        50% { opacity: 1; transform: scale(1.06); }
+      }
+      @keyframes pulseSlide {
+        to { stroke-dashoffset: -56; }
+      }
+      @keyframes dotGlow {
+        0%, 100% { opacity: 0.65; }
+        50% { opacity: 1; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .wave-main, .wave-back, .bubbles-rise, .bulb-rays, .pulse-line, .beacon-dot {
+          animation: none !important;
+        }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#card-clip)">
+    <rect width="1200" height="360" rx="22" fill="#09090B" />
+    <rect width="1200" height="360" fill="url(#bp-grid)" />
+    <rect width="1200" height="360" fill="url(#emerald-halo)" />
+
+    <!-- Subtle top-right corner accent arcs -->
+    <circle cx="1135" cy="45" r="140" fill="none" stroke="#10B981" stroke-opacity="0.08" stroke-width="1" />
+    <circle cx="1135" cy="45" r="205" fill="none" stroke="#10B981" stroke-opacity="0.05" stroke-width="1" />
+
+    <!-- Standalone Brand Mark: Glowing Lightbulb + Erlenmeyer Flask + Horizontal PL Monogram -->
+    <g transform="translate(68, 36)">
+      <!-- Backdrop badge subtle ring -->
+      <circle cx="130" cy="148" r="126" fill="#101814" fill-opacity="0.65" stroke="#1F3227" stroke-width="1.2" />
+
+      <!-- Glowing Lightbulb above the flask neck -->
+      <circle cx="130" cy="44" r="36" fill="url(#bulb-glow)" />
+      <g class="bulb-rays" stroke="#FCD34D" stroke-width="2" stroke-linecap="round">
+        <line x1="130" y1="10" x2="130" y2="18" />
+        <line x1="103" y1="22" x2="109" y2="27" />
+        <line x1="157" y1="22" x2="151" y2="27" />
+        <line x1="94" y1="44" x2="101" y2="44" />
+        <line x1="166" y1="44" x2="159" y2="44" />
+      </g>
+      <path d="M117 44a13 13 0 1 1 26 0c0 5-3 9-5.5 12.2-.9 1.2-1.5 2.5-1.7 3.8h-11.6c-.2-1.3-.8-2.6-1.7-3.8C120 53 117 49 117 44Z" fill="#1A2E23" stroke="#FCD34D" stroke-width="2.2" stroke-linejoin="round" />
+      <path d="M124.5 64.5h11M126 69h8" stroke="#F59E0B" stroke-width="2" stroke-linecap="round" />
+      <path d="M125 46l5-6 5 6" fill="none" stroke="#FDE68A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+
+      <!-- Clipped Flask Liquid + Rising Bubbles + Horizontal PL Monogram -->
+      <g clip-path="url(#flask-liquid-clip)">
+        <rect x="48" y="106" width="164" height="145" fill="#101E17" />
+        <path class="wave-main" d="M20 202q27-11 54 0t54 0t54 0t54 0t54 0v54H20z" fill="#10B981" />
+        <path class="wave-back" d="M15 210q25-11 50 0t50 0t50 0t50 0t50 0v50H15z" fill="#34D399" fill-opacity="0.72" />
+        <g class="bubbles-rise" fill="#A7F3D0">
+          <circle cx="91" cy="224" r="2.7" />
+          <circle cx="109" cy="233" r="1.7" />
+          <circle cx="148" cy="212" r="2.1" />
+          <circle cx="163" cy="226" r="1.6" />
+          <circle cx="133" cy="229" r="3.1" />
+        </g>
+        <text x="115" y="191" text-anchor="middle" fill="#ECFDF5" font-family="Georgia, 'Times New Roman', serif" font-size="38" font-weight="700">P</text>
+        <text x="145" y="191" text-anchor="middle" fill="#ECFDF5" font-family="Georgia, 'Times New Roman', serif" font-size="38" font-weight="700">L</text>
+      </g>
+
+      <!-- Flask Outline -->
+      <path d="M101 114h58v38l42 74q9 17-10 17H69q-19 0-10-17l42-74zM94 113h72" fill="none" stroke="#6EE7B7" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round" />
+    </g>
+
+    <!-- Right Editorial Title, Tagline, Pulse Divider & Feature Pills -->
+    <g transform="translate(362, 62)">
+      <!-- Eyebrow Chip -->
+      <rect x="0" y="0" width="292" height="28" rx="14" fill="#112219" stroke="#234834" stroke-width="1" />
+      <circle class="beacon-dot" cx="16" cy="14" r="4" fill="#10B981" />
+      <text x="29" y="18.5" fill="#6EE7B7" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="1.4">OPEN-SOURCE EVENING CLASSROOM</text>
+
+      <!-- Hero Title -->
+      <text x="0" y="102" fill="#F4F4F5" font-family="Georgia, 'Times New Roman', serif" font-size="68" font-weight="700" letter-spacing="-1.2">PL Academy</text>
+
+      <!-- Tagline -->
+      <text x="2" y="142" fill="#D4D4D8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="400">Your Evening Classroom — Structured Mastery in the Open.</text>
+
+      <!-- Animated Emerald Pulse Divider -->
+      <line x1="2" y1="168" x2="770" y2="168" stroke="#1E2923" stroke-width="2" stroke-linecap="round" />
+      <line class="pulse-line" x1="2" y1="168" x2="770" y2="168" stroke="url(#pulse-grad)" stroke-width="2.5" stroke-linecap="round" />
+      <circle class="beacon-dot" cx="770" cy="168" r="4.5" fill="#F59E0B" />
+
+      <!-- 4 Compact Feature Pills -->
+      <g transform="translate(0, 194)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600">
+        <!-- Pill 1 -->
+        <rect x="0" y="0" width="182" height="38" rx="9" fill="#111513" stroke="#263B30" stroke-width="1" />
+        <circle cx="17" cy="19" r="4" fill="#10B981" />
+        <text x="29" y="24" fill="#E4E4E7">20 Curated Courses</text>
+
+        <!-- Pill 2 -->
+        <rect x="196" y="0" width="194" height="38" rx="9" fill="#111513" stroke="#263B30" stroke-width="1" />
+        <circle cx="213" cy="19" r="4" fill="#F59E0B" />
+        <text x="225" y="24" fill="#E4E4E7">9:00 PM Daily Pacing</text>
+
+        <!-- Pill 3 -->
+        <rect x="404" y="0" width="124" height="38" rx="9" fill="#111513" stroke="#263B30" stroke-width="1" />
+        <circle cx="421" cy="19" r="4" fill="#34D399" />
+        <text x="433" y="24" fill="#E4E4E7">AI Mentor</text>
+
+        <!-- Pill 4 -->
+        <rect x="542" y="0" width="218" height="38" rx="9" fill="#111513" stroke="#263B30" stroke-width="1" />
+        <circle cx="559" cy="19" r="4" fill="#A7F3D0" />
+        <text x="571" y="24" fill="#E4E4E7">Verifiable Credentials</text>
+      </g>
+    </g>
+  </g>
+
+  <!-- Card Outer Frame -->
+  <rect x="1.5" y="1.5" width="1197" height="357" rx="22" fill="none" stroke="#22342A" stroke-width="1.5" />
+</svg>

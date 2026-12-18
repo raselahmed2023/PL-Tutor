@@ -572,3 +572,131 @@
     grid-template-columns: 1fr;
   }
 }
+
+/* ---------- Light Theme ("Light On") Overrides ---------- */
+:global(html[data-theme="light"]) .page {
+  color: #111827;
+}
+:global(html[data-theme="light"]) .eyebrow {
+  color: #059669;
+}
+:global(html[data-theme="light"]) .title,
+:global(html[data-theme="light"]) .panelTitle,
+:global(html[data-theme="light"]) .rowTitle,
+:global(html[data-theme="light"]) .vaultItemTitle,
+:global(html[data-theme="light"]) .statValue,
+:global(html[data-theme="light"]) .metricRow strong {
+  color: #111827;
+}
+:global(html[data-theme="light"]) .subtitle,
+:global(html[data-theme="light"]) .panelSub,
+:global(html[data-theme="light"]) .rowSub,
+:global(html[data-theme="light"]) .muted,
+:global(html[data-theme="light"]) .statLabel,
+:global(html[data-theme="light"]) .statHint,
+:global(html[data-theme="light"]) .metricRow,
+:global(html[data-theme="light"]) .legendItem,
+:global(html[data-theme="light"]) .heatmapInfo,
+:global(html[data-theme="light"]) .vaultMeta,
+:global(html[data-theme="light"]) .objectives {
+  color: #4b5563;
+}
+:global(html[data-theme="light"]) .statStreak .statValue {
+  color: #059669;
+}
+:global(html[data-theme="light"]) .statGems .statValue,
+:global(html[data-theme="light"]) .vaultBalance {
+  color: #b45309;
+}
+:global(html[data-theme="light"]) .statCard,
+:global(html[data-theme="light"]) .panel,
+:global(html[data-theme="light"]) .rowCard,
+:global(html[data-theme="light"]) .vault,
+:global(html[data-theme="light"]) .vaultItem,
+:global(html[data-theme="light"]) .emptyState {
+  background: #ffffff;
+  border-color: #e5e7eb;
+  box-shadow: 0 2px 10px rgb(15 23 42 / 4%);
+}
+:global(html[data-theme="light"]) .backLink,
+:global(html[data-theme="light"]) .tab,
+:global(html[data-theme="light"]) .button,
+:global(html[data-theme="light"]) .linkChip,
+:global(html[data-theme="light"]) .videoPill,
+:global(html[data-theme="light"]) .heatmapEvent {
+  background: #ffffff;
+  border-color: #d1d5db;
+  color: #1f2937;
+}
+:global(html[data-theme="light"]) .backLink:hover,
+:global(html[data-theme="light"]) .tab:hover,
+:global(html[data-theme="light"]) .button:hover:not(:disabled),
+:global(html[data-theme="light"]) .linkChip:hover {
+  border-color: #059669;
+  color: #047857;
+}
+:global(html[data-theme="light"]) .tabActive,
+:global(html[data-theme="light"]) .buttonEmerald {
+  background: #059669;
+  border-color: #059669;
+  color: #ffffff;
+}
+:global(html[data-theme="light"]) .buttonAmber {
+  background: #d97706;
+  border-color: #d97706;
+  color: #ffffff;
+}
+:global(html[data-theme="light"]) .buttonGhost {
+  background: #f3f4f6;
+  border-color: #d1d5db;
+  color: #374151;
+}
+:global(html[data-theme="light"]) .cell {
+  background: #e5e7eb;
+  border-color: #d1d5db;
+}
+:global(html[data-theme="light"]) .cellOnTime {
+  background: #6ee7b7;
+  border-color: #34d399;
+}
+:global(html[data-theme="light"]) .cellOnTimeStrong {
+  background: #059669;
+  border-color: #047857;
+}
+:global(html[data-theme="light"]) .cellLate {
+  background: #fde68a;
+  border-color: #fbbf24;
+}
+:global(html[data-theme="light"]) .cellLateStrong {
+  background: #d97706;
+  border-color: #b45309;
+}
+:global(html[data-theme="light"]) .cellMixed {
+  background: linear-gradient(135deg, #059669 50%, #d97706 50%);
+  border-color: #9ca3af;
+}
+:global(html[data-theme="light"]) .badgeGreen {
+  background: #ecfdf5;
+  color: #047857;
+}
+:global(html[data-theme="light"]) .badgeAmber {
+  background: #fffbeb;
+  color: #b45309;
+}
+:global(html[data-theme="light"]) .badgeMuted {
+  background: #f3f4f6;
+  color: #4b5563;
+}
+:global(html[data-theme="light"]) .progressTrack {
+  background: #e5e7eb;
+}
+:global(html[data-theme="light"]) .noticeSuccess {
+  background: #ecfdf5;
+  border-color: #a7f3d0;
+  color: #047857;
+}
+:global(html[data-theme="light"]) .noticeError {
+  background: #fffbeb;
+  border-color: #fde68a;
+  color: #92400e;
+}

@@ -20,13 +20,19 @@ export const metadata: Metadata = {
   },
 };
 
+const THEME_BOOT_SCRIPT =
+  "(function(){try{var t=localStorage.getItem('pl-theme');var r=t==='light'||t==='dark'?t:'dark';document.documentElement.dataset.theme=r;document.documentElement.style.colorScheme=r;}catch(e){}})();";
+
 export default function RootLayout({
   children,
 }: Readonly<{
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
+    <html lang="en" data-theme="dark" suppressHydrationWarning>
+      <head>
+        <script dangerouslySetInnerHTML={{ __html: THEME_BOOT_SCRIPT }} />
+      </head>
       <body>
         <GlobalIntegrityGuard />
         {children}

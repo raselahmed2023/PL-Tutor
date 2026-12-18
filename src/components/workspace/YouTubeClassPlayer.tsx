@@ -361,6 +361,7 @@ export function YouTubeClassPlayer({ item, enrollmentId, maxPlaybackSpeed, onTim
       <h3>Video {index + 1} of {count} · {selected.title}</h3>
       <div
         ref={containerRef}
+        data-keep-dark="true"
         className={`mt-2 overflow-hidden rounded-xl border border-white/10 bg-[#09090B] ${isFullscreen ? "flex h-full w-full flex-col justify-center" : ""}`}
       >
         <div className={`relative aspect-video min-h-[200px] w-full min-w-0 max-w-full overflow-hidden bg-black ${isFullscreen ? "flex-1" : ""}`}>

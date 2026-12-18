@@ -7,6 +7,7 @@ import { useByokConfig } from "@/hooks/useByokConfig";
 import { authClient } from "@/lib/auth-client";
 import { AcademyEmblem } from "./AcademyEmblem";
 import { ProfileDropdown } from "./ProfileDropdown";
+import { ThemeToggle } from "./ThemeToggle";
 import { loginLink } from "@/lib/return-to";
 
 const destinations = [
@@ -157,6 +158,7 @@ function Navigation() {
         </nav>
 
         <div className="nav-actions" ref={menu}>
+          <ThemeToggle />
           {session ? (
             <>
               <span className="gems-pill" data-allow-copy="true" aria-label="Gems balance">

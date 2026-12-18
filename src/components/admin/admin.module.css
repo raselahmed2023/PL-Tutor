@@ -992,3 +992,146 @@
   font-weight: 600;
   font-variant-numeric: tabular-nums;
 }
+
+/* ---------- Light Theme ("Light On") Overrides ---------- */
+:global(html[data-theme="light"]) .page {
+  color: #111827;
+}
+:global(html[data-theme="light"]) .eyebrow {
+  color: #b45309;
+}
+:global(html[data-theme="light"]) .title,
+:global(html[data-theme="light"]) .panelTitle,
+:global(html[data-theme="light"]) .cardTitle,
+:global(html[data-theme="light"]) .courseCell strong,
+:global(html[data-theme="light"]) .drawerTitle,
+:global(html[data-theme="light"]) .metaRow strong,
+:global(html[data-theme="light"]) .kpiValue,
+:global(html[data-theme="light"]) .miniStatValue,
+:global(html[data-theme="light"]) .progressValue {
+  color: #111827;
+}
+:global(html[data-theme="light"]) .subtitle {
+  color: #047857;
+}
+:global(html[data-theme="light"]) .panelSub,
+:global(html[data-theme="light"]) .rowSub,
+:global(html[data-theme="light"]) .muted,
+:global(html[data-theme="light"]) .metaRow,
+:global(html[data-theme="light"]) .label,
+:global(html[data-theme="light"]) .kpiLabel,
+:global(html[data-theme="light"]) .kpiHint,
+:global(html[data-theme="light"]) .miniStatLabel,
+:global(html[data-theme="light"]) .table th {
+  color: #4b5563;
+}
+:global(html[data-theme="light"]) .tabBar,
+:global(html[data-theme="light"]) .table th,
+:global(html[data-theme="light"]) .table td,
+:global(html[data-theme="light"]) .courseAccordionBody {
+  border-color: #e5e7eb;
+}
+:global(html[data-theme="light"]) .tab {
+  color: #4b5563;
+}
+:global(html[data-theme="light"]) .tab:hover {
+  color: #111827;
+  background: #f3f4f6;
+}
+:global(html[data-theme="light"]) .tabActive {
+  background: #ecfdf5;
+  border-color: #059669;
+  color: #047857;
+}
+:global(html[data-theme="light"]) .tabCount,
+:global(html[data-theme="light"]) .filterCount {
+  background: #e5e7eb;
+  color: #374151;
+}
+:global(html[data-theme="light"]) .tabActive .tabCount,
+:global(html[data-theme="light"]) .filterChipActive .filterCount {
+  background: #a7f3d0;
+  color: #064e3b;
+}
+:global(html[data-theme="light"]) .panel,
+:global(html[data-theme="light"]) .card,
+:global(html[data-theme="light"]) .kpiCard,
+:global(html[data-theme="light"]) .courseAccordion,
+:global(html[data-theme="light"]) .emptyState,
+:global(html[data-theme="light"]) .drawer,
+:global(html[data-theme="light"]) .miniStat,
+:global(html[data-theme="light"]) .studio .card {
+  background: #ffffff;
+  border-color: #e5e7eb;
+  color: #111827;
+  box-shadow: 0 2px 10px rgb(15 23 42 / 4%);
+}
+:global(html[data-theme="light"]) .backLink,
+:global(html[data-theme="light"]) .filterChip,
+:global(html[data-theme="light"]) .suggestionChip,
+:global(html[data-theme="light"]) .buttonGhost,
+:global(html[data-theme="light"]) .tag {
+  background: #f8fafc;
+  border-color: #d1d5db;
+  color: #1f2937;
+}
+:global(html[data-theme="light"]) .filterChipActive {
+  background: #ecfdf5;
+  border-color: #059669;
+  color: #047857;
+}
+:global(html[data-theme="light"]) .textarea,
+:global(html[data-theme="light"]) .pre,
+:global(html[data-theme="light"]) .missionRow,
+:global(html[data-theme="light"]) .checkRow,
+:global(html[data-theme="light"]) .swapRow .input,
+:global(html[data-theme="light"]) .studio :is(input, select, textarea) {
+  background: #f9fafb;
+  border-color: #d1d5db;
+  color: #111827;
+}
+:global(html[data-theme="light"]) .badgeGreen {
+  background: #ecfdf5;
+  color: #047857;
+}
+:global(html[data-theme="light"]) .badgeAmber {
+  background: #fffbeb;
+  color: #b45309;
+}
+:global(html[data-theme="light"]) .badgeRed {
+  background: #fef2f2;
+  color: #b91c1c;
+}
+:global(html[data-theme="light"]) .badgeMuted {
+  background: #f3f4f6;
+  color: #4b5563;
+}
+:global(html[data-theme="light"]) .streakPill {
+  background: #fffbeb;
+  border-color: #fde68a;
+  color: #92400e;
+}
+:global(html[data-theme="light"]) .monoCode,
+:global(html[data-theme="light"]) .link,
+:global(html[data-theme="light"]) .kpiActive .kpiValue,
+:global(html[data-theme="light"]) .cellActive,
+:global(html[data-theme="light"]) .cellCompleted {
+  color: #047857;
+}
+:global(html[data-theme="light"]) .progressTrack {
+  background: #e5e7eb;
+}
+:global(html[data-theme="light"]) .table tbody tr:hover,
+:global(html[data-theme="light"]) .courseAccordionSummary:hover {
+  background: #f8fafc;
+}
+:global(html[data-theme="light"]) .noticeSuccess {
+  background: #ecfdf5;
+  border-color: #a7f3d0;
+  color: #047857;
+}
+:global(html[data-theme="light"]) .noticeError {
+  background: #fffbeb;
+  border-color: #fde68a;
+  color: #92400e;
+}

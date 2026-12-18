@@ -295,16 +295,16 @@ test("Admin notice recipient selection matches all, inactive, and specific stude
   assert.deepEqual(selectNoticeRecipients(roster, "specific_student", "u4"), []);
 });
 
-test("Topic-first educational duration policy accepts 3m-5h videos and rejects outliers", () => {
-  assert.equal(isWithinEducationalDuration(179), false);
-  assert.equal(isWithinEducationalDuration(180), true);
+test("Topic-first educational duration policy accepts 6m-5h videos and rejects shallow clips", () => {
+  assert.equal(isWithinEducationalDuration(359), false);
+  assert.equal(isWithinEducationalDuration(360), true);
   assert.equal(isWithinEducationalDuration(600), true);
   assert.equal(isWithinEducationalDuration(14400), true);
   assert.equal(isWithinEducationalDuration(18000), true);
   assert.equal(isWithinEducationalDuration(18001), false);
   assert.equal(validPlaylist(120, 600, 1), true);
   assert.equal(validPlaylist(120, 14400, 1), true);
-  assert.equal(validPlaylist(120, 120, 1), false);
+  assert.equal(validPlaylist(120, 300, 1), false);
   assert.equal(sanitizeReadingResources([
     { title: "Official Docs", url: "https://react.dev/learn", source: "React Docs", summary: "Guide", type: "docs" },
   ]).length, 1);

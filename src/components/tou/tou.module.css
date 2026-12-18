@@ -4,11 +4,11 @@
   bottom: 2.6rem;
   z-index: 35;
   font-size: .87rem;
-  color: #f4f4f5;
+  color: var(--text);
 }
-.anchor button { padding: .5rem .7rem; border: 1px solid #37463f; border-radius: .6rem; }
-.anchor button:hover:enabled { border-color: #10b981; }
-.anchor .launch, .panel button[type=submit] { background: #14532d; color: #ecfdf5; }
+.anchor button { padding: .5rem .7rem; border: 1px solid var(--border); border-radius: .6rem; background: var(--surface); color: var(--text); }
+.anchor button:hover:enabled { border-color: var(--accent); }
+.anchor .launch, .panel button[type=submit] { background: var(--accent-strong); color: #ecfdf5; border-color: var(--accent); }
 .panel {
   position: absolute;
   right: 0;
@@ -20,19 +20,20 @@
   gap: .7rem;
   overflow-y: auto;
   padding: 1rem;
-  border: 1px solid #36483f;
+  border: 1px solid var(--border);
   border-radius: 1rem;
-  background: #111113;
-  box-shadow: 0 1rem 4rem #0009;
+  background: var(--surface);
+  color: var(--text);
+  box-shadow: var(--shadow-card);
 }
 .panel header, .panel footer { display: flex; align-items: center; justify-content: space-between; gap: .45rem; flex-wrap: wrap; }
 .panel strong { font-size: 1.1rem; }
-.lesson { color: #a7f3d0; }
-.hint { color: #a1a1aa; font-size: .76rem; }
+.lesson { color: var(--accent-ink); }
+.hint { color: var(--text-muted); font-size: .76rem; }
 .options { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: .5rem; }
-.options label { color: #d4d4d8; }
-.panel :is(select, textarea) { margin-top: .25rem; width: 100%; background: #09090b; border: 1px solid #37373a; padding: .55rem; border-radius: .5rem; }
+.options label { color: var(--text-muted); }
+.panel :is(select, textarea) { margin-top: .25rem; width: 100%; background: var(--input-bg); color: var(--text); border: 1px solid var(--border); padding: .55rem; border-radius: .5rem; }
 .history { overflow-y: auto; min-height: 3rem; max-height: 32dvh; }
 .history p { white-space: pre-wrap; overflow-wrap: anywhere; margin-bottom: .75rem; }
-.history b { display: block; color: #6ee7b7; font-size: .77rem; }
-.error { color: #fbbf24; }
+.history b { display: block; color: var(--accent); font-size: .77rem; }
+.error { color: var(--amber); }

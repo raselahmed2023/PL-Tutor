@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 210" width="1200" height="210" role="img" aria-labelledby="rhythm-title rhythm-desc">
+  <title id="rhythm-title">PL Academy 4-Step Learning Rhythm</title>
+  <desc id="rhythm-desc">Pipeline from choosing up to 3 active courses, nightly 9:00 PM daily unlocks, homework and 90% quiz gates, to earning a verifiable credential.</desc>
+  <defs>
+    <pattern id="rhythm-grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#10B981" stroke-opacity="0.06" stroke-width="1" />
+    </pattern>
+    <radialGradient id="top-sheen" cx="50%" cy="0%" r="70%">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#09090B" stop-opacity="0" />
+    </radialGradient>
+    <clipPath id="rhythm-clip">
+      <rect x="2" y="2" width="1196" height="206" rx="20" />
+    </clipPath>
+    <style>
+      .flow-connector {
+        stroke-dasharray: 8 6;
+        animation: connectorFlow 1.6s linear infinite;
+      }
+      .beacon-ring {
+        animation: ringPulse 2.6s ease-out infinite;
+      }
+      .beacon-delay-1 { animation-delay: 0.4s; }
+      .beacon-delay-2 { animation-delay: 0.8s; }
+      .beacon-delay-3 { animation-delay: 1.2s; }
+      @keyframes connectorFlow {
+        to { stroke-dashoffset: -28; }
+      }
+      @keyframes ringPulse {
+        0% { r: 4; opacity: 0.9; }
+        75% { r: 9.5; opacity: 0; }
+        100% { r: 9.5; opacity: 0; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .flow-connector, .beacon-ring { animation: none !important; }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#rhythm-clip)">
+    <rect width="1200" height="210" rx="20" fill="#09090B" />
+    <rect width="1200" height="210" fill="url(#rhythm-grid)" />
+    <rect width="1200" height="210" fill="url(#top-sheen)" />
+
+    <!-- Eyebrow Header -->
+    <text x="46" y="40" fill="#6EE7B7" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1.6">THE PL ACADEMY LEARNING RHYTHM</text>
+    <text x="1154" y="40" text-anchor="end" fill="#FCD34D" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="1">STRICT ≤ 3 ACTIVE COURSES · 9:00 PM DRIP</text>
+
+    <!-- Base Slate Connectors -->
+    <line x1="286" y1="118" x2="334" y2="118" stroke="#243129" stroke-width="2" />
+    <line x1="576" y1="118" x2="624" y2="118" stroke="#243129" stroke-width="2" />
+    <line x1="866" y1="118" x2="914" y2="118" stroke="#243129" stroke-width="2" />
+
+    <!-- Animated Flowing Emerald Dashed Connectors -->
+    <line class="flow-connector" x1="286" y1="118" x2="334" y2="118" stroke="#10B981" stroke-width="2.5" stroke-linecap="round" />
+    <line class="flow-connector" x1="576" y1="118" x2="624" y2="118" stroke="#10B981" stroke-width="2.5" stroke-linecap="round" />
+    <line class="flow-connector" x1="866" y1="118" x2="914" y2="118" stroke="#10B981" stroke-width="2.5" stroke-linecap="round" />
+
+    <!-- Connector Arrows -->
+    <path d="M326 112l8 6-8 6" fill="none" stroke="#34D399" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M616 112l8 6-8 6" fill="none" stroke="#34D399" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M906 112l8 6-8 6" fill="none" stroke="#34D399" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+
+    <!-- Node 01 -->
+    <g transform="translate(44, 62)">
+      <rect width="242" height="114" rx="14" fill="#111513" stroke="#253A2E" stroke-width="1.4" />
+      <rect x="0" y="0" width="242" height="3" rx="1.5" fill="#10B981" fill-opacity="0.7" />
+      <circle class="beacon-ring" cx="218" cy="24" r="4" fill="none" stroke="#10B981" stroke-width="1.6" />
+      <circle cx="218" cy="24" r="4" fill="#10B981" />
+      <text x="18" y="29" fill="#6EE7B7" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">STEP 01</text>
+      <text x="18" y="58" fill="#F4F4F5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="700">01 · Pick ≤ 3 Courses</text>
+      <text x="18" y="81" fill="#A1A1AA" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">Explore open roadmaps first</text>
+      <text x="18" y="99" fill="#A1A1AA" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">with strict active-focus slots.</text>
+    </g>
+
+    <!-- Node 02 -->
+    <g transform="translate(334, 62)">
+      <rect width="242" height="114" rx="14" fill="#111513" stroke="#253A2E" stroke-width="1.4" />
+      <rect x="0" y="0" width="242" height="3" rx="1.5" fill="#10B981" fill-opacity="0.7" />
+      <circle class="beacon-ring beacon-delay-1" cx="218" cy="24" r="4" fill="none" stroke="#34D399" stroke-width="1.6" />
+      <circle cx="218" cy="24" r="4" fill="#34D399" />
+      <text x="18" y="29" fill="#6EE7B7" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">STEP 02</text>
+      <text x="18" y="58" fill="#F4F4F5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="700">02 · 9:00 PM Daily Class</text>
+      <text x="18" y="81" fill="#A1A1AA" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">Distraction-free videos and</text>
+      <text x="18" y="99" fill="#A1A1AA" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">1–2 curated reading guides.</text>
+    </g>
+
+    <!-- Node 03 -->
+    <g transform="translate(624, 62)">
+      <rect width="242" height="114" rx="14" fill="#111513" stroke="#3A311E" stroke-width="1.4" />
+      <rect x="0" y="0" width="242" height="3" rx="1.5" fill="#F59E0B" fill-opacity="0.85" />
+      <circle class="beacon-ring beacon-delay-2" cx="218" cy="24" r="4" fill="none" stroke="#F59E0B" stroke-width="1.6" />
+      <circle cx="218" cy="24" r="4" fill="#F59E0B" />
+      <text x="18" y="29" fill="#FCD34D" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">STEP 03</text>
+      <text x="18" y="58" fill="#F4F4F5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="700">03 · Homework &amp; 90% Quiz</text>
+      <text x="18" y="81" fill="#A1A1AA" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">Interleaved assignments and</text>
+      <text x="18" y="99" fill="#A1A1AA" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">20+ MCQ timed module gate.</text>
+    </g>
+
+    <!-- Node 04 -->
+    <g transform="translate(914, 62)">
+      <rect width="242" height="114" rx="14" fill="#111513" stroke="#254132" stroke-width="1.4" />
+      <rect x="0" y="0" width="242" height="3" rx="1.5" fill="#34D399" fill-opacity="0.9" />
+      <circle class="beacon-ring beacon-delay-3" cx="218" cy="24" r="4" fill="none" stroke="#6EE7B7" stroke-width="1.6" />
+      <circle cx="218" cy="24" r="4" fill="#6EE7B7" />
+      <text x="18" y="29" fill="#A7F3D0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">STEP 04</text>
+      <text x="18" y="58" fill="#F4F4F5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="700">04 · Verified Credential</text>
+      <text x="18" y="81" fill="#A1A1AA" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">Public QR Tracking Number,</text>
+      <text x="18" y="99" fill="#A1A1AA" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">SHA-256 &amp; Open Badges 3.0.</text>
+    </g>
+  </g>
+
+  <rect x="1.5" y="1.5" width="1197" height="207" rx="20" fill="none" stroke="#22342A" stroke-width="1.5" />
+</svg>

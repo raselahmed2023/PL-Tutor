@@ -29,7 +29,7 @@ export function distinctSegment(
     start < end && otherStart < otherEnd && (end <= otherStart || start >= otherEnd);
 }
 
-export const MIN_CLASS_VIDEO_SECONDS = 180;
+export const MIN_CLASS_VIDEO_SECONDS = 360;
 export const MAX_CLASS_VIDEO_SECONDS = 18000;
 export const MAX_CLASS_VIDEO_COUNT = 2;
 

@@ -393,3 +393,123 @@
   font-weight: 600;
   color: #10b981;
 }
+
+/* ---------- Light Theme ("Light On") Overrides ---------- */
+:global(html[data-theme="light"]) .stage,
+:global(html[data-theme="light"]) .missionGroup {
+  color: #111827;
+  background: #ffffff;
+  border-color: #e5e7eb;
+  box-shadow: 0 2px 10px rgb(15 23 42 / 4%);
+}
+:global(html[data-theme="light"]) .rail {
+  color: #111827;
+}
+:global(html[data-theme="light"]) .stageHeader,
+:global(html[data-theme="light"]) .section,
+:global(html[data-theme="light"]) .actions,
+:global(html[data-theme="light"]) .missionTitle,
+:global(html[data-theme="light"]) .module {
+  border-color: #e5e7eb;
+}
+:global(html[data-theme="light"]) .section h3,
+:global(html[data-theme="light"]) .missionTitle {
+  color: #047857;
+}
+:global(html[data-theme="light"]) .section p,
+:global(html[data-theme="light"]) .section li {
+  color: #374151;
+}
+:global(html[data-theme="light"]) .kicker {
+  color: #b45309;
+}
+:global(html[data-theme="light"]) .moduleHeaderTitleRow {
+  color: #111827;
+}
+:global(html[data-theme="light"]) .itemButton {
+  background: #f8fafc;
+  border-color: #e2e8f0;
+  color: #374151;
+}
+:global(html[data-theme="light"]) .itemButton[aria-current="true"] {
+  background: #ecfdf5;
+  border-color: #059669;
+  color: #064e3b;
+}
+:global(html[data-theme="light"]) .itemButton:disabled {
+  color: #9ca3af;
+}
+:global(html[data-theme="light"]) .lockNotice,
+:global(html[data-theme="light"]) .lockBadge {
+  background: #fffbeb;
+  border-color: #fcd34d;
+  color: #92400e;
+}
+:global(html[data-theme="light"]) .submissionBox textarea,
+:global(html[data-theme="light"]) .source,
+:global(html[data-theme="light"]) .submissionBox input {
+  background: #f9fafb;
+  border-color: #d1d5db;
+  color: #111827;
+}
+:global(html[data-theme="light"]) .button {
+  background: #f3f4f6;
+  border-color: #d1d5db;
+  color: #111827;
+}
+:global(html[data-theme="light"]) .button:hover:not(:disabled) {
+  border-color: #059669;
+  color: #047857;
+}
+:global(html[data-theme="light"]) .nextButton {
+  background: #059669;
+  border-color: #059669;
+  color: #ffffff;
+}
+:global(html[data-theme="light"]) .nextButton:hover:not(:disabled) {
+  background: #047857;
+  color: #ffffff;
+}
+:global(html[data-theme="light"]) .drawer {
+  background: #fafafa;
+  color: #111827;
+  border-left: 1px solid #e5e7eb;
+}
+:global(html[data-theme="light"]) .readingsCount {
+  background: #ecfdf5;
+  border-color: #a7f3d0;
+  color: #047857;
+}
+:global(html[data-theme="light"]) .readingCard {
+  background: #f8fafc;
+  border-color: #e2e8f0;
+}
+:global(html[data-theme="light"]) .readingCard:hover {
+  background: #ecfdf5;
+  border-color: #059669;
+}
+:global(html[data-theme="light"]) .readingTitle {
+  color: #111827;
+}
+:global(html[data-theme="light"]) .readingSource,
+:global(html[data-theme="light"]) .readingSummary {
+  color: #4b5563;
+}
+:global(html[data-theme="light"]) .readingAction {
+  color: #059669;
+}
+:global(html[data-theme="light"]) .readingType {
+  background: #ecfdf5;
+  color: #047857;
+  border-color: #a7f3d0;
+}
+:global(html[data-theme="light"]) .readingType[data-reading-type="docs"] {
+  background: #e0f2fe;
+  color: #0369a1;
+  border-color: #bae6fd;
+}
+:global(html[data-theme="light"]) .readingType[data-reading-type="guide"] {
+  background: #fef3c7;
+  color: #92400e;
+  border-color: #fde68a;
+}

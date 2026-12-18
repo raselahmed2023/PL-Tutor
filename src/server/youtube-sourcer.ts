@@ -190,7 +190,9 @@ export function scoreVideo(detail: VideoMetadata, request: ClassSourcingRequest,
   if (!aligned && !relevant.some(token => titleWords.has(token))) return null;
   const trusted = /MIT OpenCourseWare|Stanford|Harvard|CS50|UC Berkeley|Carnegie Mellon|Princeton|NPTEL|Khan Academy|10 Minute School|Gate Smashers|freeCodeCamp|Anisul Islam|Learn with Sumit|Programming Hero|CodeWithHarry|Apna College|3Blue1Brown|StatQuest/i.test(detail.channelTitle ?? "");
   const age = detail.publishedAt ? Math.max(0, (Date.now() - Date.parse(detail.publishedAt)) / 31557600000) : 10;
-  const clarityDuration = detail.durationSeconds >= 480 && detail.durationSeconds <= 10800 ? 10 : 7;
+  const clarityDuration = detail.durationSeconds >= 900 && detail.durationSeconds <= 4500 ? 12
+    : detail.durationSeconds <= 10800 ? 9
+    : 7;
   const evidence = {
     coverage: aligned?.sequential ? 5 * coverage : 45 * coverage,
     educational: (detail.captions ? 4 : 0) + (/\d{1,2}:\d{2}/.test(detail.description) ? 6 : 0) +

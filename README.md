@@ -1,53 +1,188 @@
-# PL Academy (PL-Tutor)
+<div align="center">
 
-An open-source Next.js App Router learning platform powered by PostgreSQL, Drizzle ORM, Better Auth, Vercel AI SDK, and Inngest. Visitors explore visual interactive course roadmaps; signed-in learners study inline at `/courses/[slug]` with a distraction-free YouTube classroom, curated Further Reading guides, extensible opt-in practice plugins, 9:00 PM drip progression, 90% anti-cheat module quizzes, Professor Tou AI mentoring/live voice evaluations, and cryptographically verifiable certificates (`/verify/[trackingNo]`).
+<a href="#why-pl-academy">
+  <img src="./docs/assets/readme-hero.svg" alt="PL Academy — Your Evening Classroom" width="100%" />
+</a>
 
-## Key Features & Platform Design
+<br /><br />
 
-- **Modular `content/courses/` Architecture:** All 20 courses live as clean, contributor-friendly JSON bundles (`course.json`, `videos.json`, `readings.json`, `quizzes.json`) validated against `content/schemas/course.schema.json` via `npm run validate:content`.
-- **Full-Width Animated Roadmaps (`/roadmap/[slug]`):** Minimalist `roadmap.sh`-inspired vertical curriculum spine with GPU-accelerated connectors, header enrollment controls, and a direct `"Suggest a better video or improve this roadmap on GitHub →"` link.
-- **Distraction-Free Workspace (`/courses/[slug]`):** Custom React YouTube control bar with Obsidian pause/end resume overlays masking YouTube's related-video shelves, **Recommended Blogs & Reading** (1–2 beginner-friendly links per class), interactive notes, and extensible lazy-loaded workspace plugins (`src/components/plugins/registry.ts`).
-- **Strict 3-Active-Course Focus Cap:** Learners may hold up to 3 active enrollments at once and free slots by completing courses (student self-drop disabled).
-- **Isolated Editorial Routes & Admin Control Room:** Single `/blog` view with isolated **Student** and **Admin** tabs (`?tab=student` / `?tab=admin`), automated `/news` feed, and `/admin` Course Studio + Students & Notices dashboard.
+[![CI](https://github.com/raselahmed2023/PL-Tutor/actions/workflows/ci.yml/badge.svg)](https://github.com/raselahmed2023/PL-Tutor/actions/workflows/ci.yml)
+[![License: MIT + CC BY-SA 4.0](https://img.shields.io/badge/License-MIT%20%2B%20CC%20BY--SA%204.0-10B981?style=flat-square)](LICENSE)
+[![Courses: 20 Structured](https://img.shields.io/badge/Courses-20%20Structured-059669?style=flat-square)](#course-catalog)
+[![Next.js](https://img.shields.io/badge/Next.js-16.5-000000?style=flat-square&logo=nextdotjs)](package.json)
+[![TypeScript](https://img.shields.io/badge/TypeScript-5.9-3178C6?style=flat-square&logo=typescript&logoColor=white)](package.json)
+[![PostgreSQL](https://img.shields.io/badge/PostgreSQL-Drizzle%20ORM-4169E1?style=flat-square&logo=postgresql&logoColor=white)](package.json)
+[![Drizzle ORM](https://img.shields.io/badge/Drizzle%20ORM-0.45-C5F74F?style=flat-square)](package.json)
+[![PRs Welcome](https://img.shields.io/badge/PRs-Welcome-10B981?style=flat-square)](CONTRIBUTING.md)
 
-## 5-Minute Zero-Paid-Key Preview
+<p>
+  <a href="#why-pl-academy">Why PL Academy</a> ·
+  <a href="#features">Features</a> ·
+  <a href="#course-catalog">Course Catalog</a> ·
+  <a href="#architecture">Architecture</a> ·
+  <a href="#quick-start">Quick Start</a> ·
+  <a href="#contribute">Contribute</a> ·
+  <a href="#license">License</a>
+</p>
 
-Use **Node.js 24+** and **npm 11+**. You do **not** need external AI, YouTube, or email API keys to preview locally using the bundled embedded PostgreSQL fixture:
+</div>
+
+---
+
+## Why PL Academy
+
+Self-study fails when platforms reward endless browsing instead of steady finishing. **PL Academy (`PL-Tutor`)** is an open-source evening classroom engineered for calm, deliberate skill mastery: visitors explore clean [`roadmap.sh`-inspired](docs/curriculum_engine.md) roadmaps freely, learners commit to **at most 3 active courses** at once, and each class unlocks on a timezone-synced **9:00 PM daily cadence** with curated lectures, 1–2 beginner-friendly further reading links, interleaved practice, 90%-gated timed quizzes, **Professor Tou** AI mentoring, and cryptographically verifiable certificates.
+
+<div align="center">
+  <img src="./docs/assets/learning-rhythm.svg" alt="PL Academy 4-Step Learning Rhythm" width="100%" />
+</div>
+
+---
+
+## Features
+
+| Area | What PL Academy Ships |
+| --- | --- |
+| **Animated Minimalist Roadmaps** | Full-width centered `roadmap.sh`-style vertical curriculum spine at `/roadmap/[slug]` with GPU-accelerated SVG connectors, Dual-Track branching, header `EnrollButton`, and a direct GitHub contribution bar. |
+| **3-Course Focus Cap & 9:00 PM Drip** | Learners hold at most **3 active enrollments** (`Bonus Electives` excluded; soft-cancel disabled) so finishing a course opens the next slot. Classes unlock nightly at `9:00 PM` local time, with a **20-Gem Vault** to recover missed days or unlock sessions early. |
+| **Distraction-Free Classroom** | Inline workspace at `/courses/[slug]` using `controls=0&rel=0&modestbranding=1` YouTube embeds, a custom React player bar, Obsidian pause/end resume overlays masking `"More videos"` shelves, **Balanced Depth** lectures (`6m–5h` with `15–75m` sweet-spot boost), and **1–2** beginner-friendly reading guides per class. |
+| **Anti-Cheat Inline Assessments** | Interleaved homework assignments, **90%-gated** module quizzes (`20+` MCQs, `20`-min timer, server-stripped `correctIndex`), and `GlobalIntegrityGuard` focus-blur/copy deterrence with a smart `data-allow-copy="true"` allowlist for notes, readings, code sandboxes, and submission boxes. |
+| **Professor Tou (Live AI & Voice)** | On-demand floating mentor (`text` + **Gemini Multimodal Live** voice mock interviews) built on Vercel AI SDK across Gemini, OpenAI, and Anthropic with strictly client-side **BYOK** request headers. |
+| **Verifiable Credentials (`/verify`)** | On-the-fly borderless cotton-paper (`#FAF9F6`) PDF certificates (`@react-pdf/renderer`), Islamic girih watermark, corner QR code, SHA-256 verification hash, **Open Badges 3.0** assertions, and public lookup at `/verify/[trackingNo]`. |
+| **Light On / Light Off Theme Switch** | Tactile black-and-white desk-lamp toggle in `PublicNavbar` persisting `pl-theme` (`dark` obsidian default or `light` paper mode) via zero-flash pre-hydration script in `src/app/layout.tsx`. |
+| **Analytics, News Wire & Unified Blog** | `/analytics` attendance heatmap + Gem ledger, `/news` daily RSS briefing (`Business`, `Art`, `Tech`, `Science`), and a single `/blog` feed with isolated **Student** and **Admin** tabs (`?tab=student` / `?tab=admin`). |
+| **Admin Control Room (`/admin`)** | Integrated **Course Studio** (curriculum builder, plugin toggles, multilingual video swapper) paired with **Students & Notices** monitoring (per-course progress, Active/Inactive status, and targeted `POST /api/admin/notices` announcements). |
+| **Extensible Plugin Registry** | Typed `CoursePluginDefinition` registry in [`src/components/plugins/registry.ts`](src/components/plugins/registry.ts) lazy-loading opt-in per-course tools (`leetcode`, `dsa_visualizer`, `monaco`, `excalidraw`, `fde_roleplay`) via `next/dynamic`. |
+
+---
+
+## Course Catalog
+
+All **20 courses** (`665` guided classes, `1,330` curated reading links, `>= 20` MCQs per module quiz) live as version-controlled JSON bundles under [`content/courses/`](content/courses).
+
+<details>
+<summary><strong>Browse All 20 Structured Courses (Engineering &amp; AI · Data, Product &amp; Business · Languages &amp; Visual Arts)</strong></summary>
+
+### Engineering, AI & Security (11 Courses)
+
+| Code | Course Title | Classes | Hours | Language | Bundle |
+| --- | --- | :---: | :---: | --- | --- |
+| `PL-DEMO-101` | Relational Data for a Lending Library | 2 | 5h | English | [`content/courses/pl-demo-101`](content/courses/pl-demo-101) |
+| `PL-CSF-101` | CS Foundation Track: C, C++, Data Structures & Algorithms | 18 | 72h | English | [`content/courses/cs-foundation-c-cpp-dsa`](content/courses/cs-foundation-c-cpp-dsa) |
+| `PL-DSA-101` | Data Structures & Algorithms Mastery | 8 | 36h | English | [`content/courses/data-structures-algorithms-mastery`](content/courses/data-structures-algorithms-mastery) |
+| `PL-LC-201` | LeetCode Coding Interview Mastery | 13 | 64h | English | [`content/courses/leetcode-interview-mastery`](content/courses/leetcode-interview-mastery) |
+| `PL-FDE-201` | Forward Deployed & AI-Native Engineering | 33 | 88h | English | [`content/courses/forward-deployed-engineering`](content/courses/forward-deployed-engineering) |
+| `PL-FSAI-201` | Next-Level Full-Stack & AI Engineering | 12 | 60h | English | [`content/courses/next-level-full-stack-ai-engineering`](content/courses/next-level-full-stack-ai-engineering) |
+| `PL-N8N-201` | AI Agent & Automation Engineering Bootcamp with n8n | 24 | 48h | English | [`content/courses/ai-agent-automation-n8n`](content/courses/ai-agent-automation-n8n) |
+| `PL-AIML-301` | AI & Machine Learning Engineering | 9 | 56h | English | [`content/courses/ai-machine-learning-engineering`](content/courses/ai-machine-learning-engineering) |
+| `PL-AISD-402` | AI System Design Mastery | 42 | 84h | English | [`content/courses/ai-system-design`](content/courses/ai-system-design) |
+| `PL-AIE-401` | Complete AI Engineering Course | 76 | 152h | English | [`content/courses/complete-ai-engineering-course`](content/courses/complete-ai-engineering-course) |
+| `PL-CYB-201` | Cyber Security and Ethical Hacking | 52 | 104h | English | [`content/courses/cyber-security-ethical-hacking`](content/courses/cyber-security-ethical-hacking) |
+
+### Data, Product & Business (4 Courses)
+
+| Code | Course Title | Classes | Hours | Language | Bundle |
+| --- | --- | :---: | :---: | --- | --- |
+| `PL-DA-101` | Full Stack Data Analytics Bootcamp | 9 | 48h | English | [`content/courses/full-stack-data-analytics-bootcamp`](content/courses/full-stack-data-analytics-bootcamp) |
+| `PL-BI-201` | Business Intelligence (BI) Analyst | 8 | 36h | English | [`content/courses/bi-analyst-bootcamp`](content/courses/bi-analyst-bootcamp) |
+| `PL-FIN-101` | Financial Modelling | 12 | 24h | English | [`content/courses/financial-modelling`](content/courses/financial-modelling) |
+| `PL-PDM-201` | Product Design & Management Mastery | 13 | 48h | English | [`content/courses/product-design-management-mastery`](content/courses/product-design-management-mastery) |
+
+### Languages & Visual Arts (5 Courses)
+
+| Code | Course Title | Classes | Hours | Language | Bundle |
+| --- | --- | :---: | :---: | --- | --- |
+| `PL-ENG-101` | 60-Day Natural Spoken English & All-Round Fluency Bootcamp | 60 | 45h | English | [`content/courses/60-day-natural-english-fluency`](content/courses/60-day-natural-english-fluency) |
+| `PL-ARA-101` | ৩ মাসে আরবি ভাষা শিক্ষা — বাংলা থেকে সাবলীল কথোপকথন (Primary to Mid-Level B1+) | 90 | 68h | Bangla | [`content/courses/3-month-arabic-fluency-bangla`](content/courses/3-month-arabic-fluency-bangla) |
+| `PL-CHN-101` | ৩ মাসে চাইনিজ (মান্দারিন) ভাষা শিক্ষা — বাংলা মাধ্যম (Primary to HSK 3–4 / B1+) | 90 | 68h | Bangla | [`content/courses/3-month-mandarin-chinese-bangla`](content/courses/3-month-mandarin-chinese-bangla) |
+| `PL-TUR-101` | ৩ মাসে তুর্কি (Turkish) ভাষা শিক্ষা — বাংলা মাধ্যম (Primary to Mid-Level B1+) | 90 | 68h | Bangla | [`content/courses/3-month-turkish-fluency-bangla`](content/courses/3-month-turkish-fluency-bangla) |
+| `PL-ART-102` | Visual Composition & Architectural Design | 4 | 32h | English | [`content/courses/visual-composition-architectural-design`](content/courses/visual-composition-architectural-design) |
+
+</details>
+
+---
+
+## Architecture
+
+```mermaid
+flowchart LR
+  subgraph Content["Open-Source Curriculum (CC BY-SA 4.0)"]
+    C["content/courses/<slug>/\n(course, videos, readings, quizzes JSON)"]
+    S["content/schemas/course.schema.json"]
+    V["npm run validate:content"]
+    C --> V
+    S --> V
+  end
+
+  subgraph Data["Persistence & Pacing"]
+    Seed["src/db/seed.ts (Idempotent Loader)"]
+    PG[("PostgreSQL + Drizzle ORM")]
+    V --> Seed --> PG
+  end
+
+  subgraph App["Next.js App Router (MIT)"]
+    Public["Public Showcase\n/, /roadmap/[slug], /news, /blog, /verify"]
+    Work["Workspace (/courses/[slug])\nDistraction-Free Player + Quizzes + Reading"]
+    Plug["Lazy Plugin Registry\n(leetcode, dsa_visualizer, monaco, excalidraw, fde_roleplay)"]
+    Admin["Portal & Admin\n/dashboard, /analytics, /admin"]
+    PG <--> Public
+    PG <--> Work
+    Work --> Plug
+    PG <--> Admin
+  end
+
+  subgraph Async["AI & Background Services"]
+    Tou["Professor Tou Router\nVercel AI SDK (BYOK / Server) + Gemini Live"]
+    Inngest["Inngest Jobs + Resend\nCourse Requests, Welcome Mail, 03:00 UTC Dead-Link Cron"]
+  end
+
+  Work <--> Tou
+  Admin <--> Inngest
+  PG <--> Inngest
+```
+
+Further design docs live under [`docs/`](docs/): [`pl_academy_prd.md`](docs/pl_academy_prd.md) · [`system_design_document.md`](docs/system_design_document.md) · [`database_design.md`](docs/database_design.md) · [`api_documentation.md`](docs/api_documentation.md) · [`curriculum_engine.md`](docs/curriculum_engine.md).
+
+---
+
+## Quick Start
+
+Preview PL Academy locally in **under 5 minutes** using **Node.js 24+** and **npm 11+** — **zero paid API keys required** thanks to the bundled `embedded-postgres` fixture:
 
 ```powershell
+git clone https://github.com/raselahmed2023/PL-Tutor.git
+cd PL-Tutor
 npm install
 npm run test:fixture
 ```
 
-Open [the demo workspace](http://127.0.0.1:3174/courses/pl-demo-101), [the roadmap](http://127.0.0.1:3174/roadmap/pl-demo-101), or [sample certificate PLA-2026-DEMO-00101](http://127.0.0.1:3174/verify/PLA-2026-DEMO-00101).
+Open in your browser:
+- Demo Workspace: `http://127.0.0.1:3174/courses/pl-demo-101`
+- Animated Roadmap: `http://127.0.0.1:3174/roadmap/pl-demo-101`
+- Verified Certificate: `http://127.0.0.1:3174/verify/PLA-2026-DEMO-00101`
 
-## Persistent Development & Seeding
-
-1. Configure a local PostgreSQL database following [environment setup](docs/environment_setup.md).
-2. Migrate and seed directly from `content/courses/*`:
+For persistent local PostgreSQL development (see [environment setup](docs/environment_setup.md)):
 
 ```powershell
+Copy-Item .env.example .env.local   # Set DATABASE_URL, BETTER_AUTH_SECRET, etc.
 npm run db:migrate
-npm run db:seed              # Seeds published PL-DEMO-101 + demo certificate PLA-2026-DEMO-00101
-npm run db:seed -- --drafts  # Also seeds all 19 draft courses (skipping any existing courses)
+npm run db:seed                     # Seeds PL-DEMO-101 + demo certificate PLA-2026-DEMO-00101
+npm run db:seed -- --drafts         # Optionally seeds all 19 draft courses as well
 npm run dev
 ```
 
-Visit [localhost](http://localhost:3000), sign in at `/login`, open `/dashboard` via the profile menu, or access `/admin` as an admin user.
+<details>
+<summary><strong>Environment Variables (<code>.env.example</code>) &amp; Verification Gate Commands</strong></summary>
 
-## Video Sourcing & Content Export Staging Workflow
+| Variable Group | Keys in [`.env.example`](.env.example) | Purpose |
+| --- | --- | --- |
+| **Core & DB** | `NEXT_PUBLIC_APP_URL`, `BETTER_AUTH_URL`, `BETTER_AUTH_SECRET`, `ADMIN_EMAIL`, `DATABASE_URL`, `PG_POOL_MAX` | App origin, Better Auth signing secret, primary PostgreSQL connection, and Admin bootstrap email. |
+| **OAuth Providers** | `GOOGLE_CLIENT_ID`, `GOOGLE_CLIENT_SECRET`, `GITHUB_CLIENT_ID`, `GITHUB_CLIENT_SECRET`, `FACEBOOK_CLIENT_ID`, `FACEBOOK_CLIENT_SECRET` | Social login buttons on `/login`. |
+| **YouTube Sourcing** | `YOUTUBE_API_KEY`, `YOUTUBE_SEARCH_BUDGET`, `YOUTUBE_DETAILS_BUDGET`, `SERPER_API_KEY`, `TAVILY_API_KEY` | Staging video metadata verification & optional web discovery (`search.list` quota guards included). |
+| **Jobs & Email** | `RESEND_API_KEY`, `EMAIL_FROM`, `APP_URL`, `INNGEST_EVENT_KEY`, `INNGEST_SIGNING_KEY`, `INNGEST_ENABLE_JOBS` | Welcome emails and background course/dead-link workflows. |
+| **AI & Live Voice** | `GOOGLE_GENERATIVE_AI_API_KEY`, `ANTHROPIC_API_KEY`, `OPENAI_API_KEY`, `GEMINI_MODEL`, `GEMINI_LIVE_MODEL`, `GEMINI_LIVE_API_VERSION`, `ANTHROPIC_MODEL`, `OPENAI_MODEL` | Optional server-side Professor Tou keys (learners can also pass client-only BYOK headers). |
 
-Work safely against an isolated local staging cluster before promoting into `DATABASE_URL` or committing back to `content/courses/`:
-
-```powershell
-npm run db:stage -- source --retry-review --retry  # Re-score cached candidates (search.list: 0)
-npm run db:stage -- enrich-readings               # Attach 1–2 curated reading links per class
-npm run db:stage -- export-content                # Export staged videos & readings into content/courses/
-npm run db:stage -- promote --dry-run --publish   # Preview staging -> DATABASE_URL changes
-npm run db:stage -- promote --apply --publish     # Promote verified videos, readings & courses safely
-```
-
-## Verification Checks
+**Verification Gate (matches [`.github/workflows/ci.yml`](.github/workflows/ci.yml)):**
 
 ```powershell
 npm run validate:content
@@ -58,16 +193,33 @@ npm run test:migrations
 npm run build
 ```
 
-For browser end-to-end checks (with Chrome or `npx playwright install chromium`):
+</details>
 
-```powershell
-npm run test:journey
-$env:PLAYWRIGHT_CHANNEL = "chrome"
-npm run test:viewports
-npm run test:portal
-```
+---
 
-## Contributing & Licensing
+## Contribute
 
-- Read [CONTRIBUTING.md](CONTRIBUTING.md) for guides on adding courses, suggesting better YouTube lectures under our Topic-Discussion-First policy, and registering opt-in workspace plugins.
-- **Dual License:** Platform code (`src/`, `scripts/`, `tests/`) is licensed under the **MIT License**; curriculum content (`content/`) is licensed under **CC BY-SA 4.0**. See [LICENSE](LICENSE).
+PL Academy embraces a `roadmap.sh`-style open curriculum workflow — you don't have to touch backend code to make a meaningful improvement:
+
+| Pathway | How to Contribute | Links |
+| --- | --- | --- |
+| **Suggest a Better Video or Reading** | Upgrade any class in `content/courses/<slug>/videos.json` or `readings.json` under our **Balanced Depth** (`6m–5h`, `15–75m` sweet spot) & **Topic-Discussion-First** policy (`1–2` beginner-friendly reading links max). | [`suggest-video.md`](.github/ISSUE_TEMPLATE/suggest-video.md) · [`broken-link.md`](.github/ISSUE_TEMPLATE/broken-link.md) |
+| **Add or Refine a Course** | Add a folder under `content/courses/<new-slug>/` matching [`content/schemas/course.schema.json`](content/schemas/course.schema.json) (`>= 20` MCQs per module quiz, interleaved `class -> assignment` pairs) and run `npm run validate:content`. | [`new-course.md`](.github/ISSUE_TEMPLATE/new-course.md) · [`CONTRIBUTING.md`](CONTRIBUTING.md) |
+| **Build an Opt-In Workspace Plugin** | Implement `CoursePluginProps`, wrap inputs in `data-allow-copy="true"`, and lazy-register in `COURSE_PLUGIN_REGISTRY` without touching `LearningWorkspace.tsx`. | [`src/components/plugins/registry.ts`](src/components/plugins/registry.ts) · [`CONTRIBUTING.md`](CONTRIBUTING.md) |
+| **Report Bugs or Vulnerabilities** | File UI/backend issues with reproduction steps, or privately report security findings via GitHub Security Advisories. | [`bug-report.md`](.github/ISSUE_TEMPLATE/bug-report.md) · [`SECURITY.md`](SECURITY.md) |
+
+All contributors follow our [`CODE_OF_CONDUCT.md`](CODE_OF_CONDUCT.md) and submit PRs against [`PULL_REQUEST_TEMPLATE.md`](.github/PULL_REQUEST_TEMPLATE.md).
+
+---
+
+## License
+
+`PL-Tutor` is dual-licensed (see [`LICENSE`](LICENSE)):
+- **Platform Source Code** (`src/`, `scripts/`, `tests/`, configuration): **MIT License**
+- **Curriculum Content** (`content/courses/**`, `content/schemas/**`): **Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)**
+
+---
+
+<div align="center">
+  <strong>If PL Academy helps your evening study routine or open-source teaching work, please consider starring the repository!</strong>
+</div>
