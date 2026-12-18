@@ -513,3 +513,72 @@
   color: #92400e;
   border-color: #fde68a;
 }
+
+/* ---------- Distraction-Free YouTube Classroom Frame ---------- */
+.playerFrame {
+  position: relative;
+  width: 100%;
+  min-width: 0;
+  max-width: 100%;
+  min-height: 200px;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  background: #000000;
+}
+.playerFrameFullscreen {
+  flex: 1 1 auto;
+  min-height: 0;
+  aspect-ratio: auto;
+  height: 100%;
+}
+.ytMount {
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+.ytMount :global(iframe) {
+  width: 100%;
+  height: 100%;
+  display: block;
+  border: 0;
+  pointer-events: none !important;
+}
+.ytShield {
+  position: absolute;
+  inset: 0;
+  z-index: 10;
+  width: 100%;
+  height: 100%;
+  padding: 0;
+  margin: 0;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+  appearance: none;
+}
+.ytShield:focus-visible {
+  outline: 2px solid #10b981;
+  outline-offset: -2px;
+}
+.resumeOverlay {
+  position: absolute;
+  inset: 0;
+  z-index: 20;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  padding: 1.5rem;
+  text-align: center;
+  background: rgba(9, 9, 11, 0.98);
+}
+:global(html[data-theme="light"]) [data-keep-dark="true"] .button {
+  color: #e6e8e0;
+  background: #161a18;
+  border-color: #3b443f;
+}
+:global(html[data-theme="light"]) [data-keep-dark="true"] .button:hover:not(:disabled) {
+  border-color: #10b981;
+  color: #a7e0bd;
+}

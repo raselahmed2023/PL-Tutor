@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useRef, useState, type MouseEvent } from "react";
 import { clipBounds, clockLabel, videoKey, type PlaybackEvent } from "@/lib/playback";
 import type { WorkspaceItem } from "./types";
 import styles from "./workspace.module.css";
@@ -25,7 +25,7 @@ type Player = {
 };
 type YouTubeApi = { Player: new (element: HTMLElement, options: Record<string, unknown>) => Player };
 type YouTubeWindow = Window & { YT?: YouTubeApi; onYouTubeIframeAPIReady?: () => void };
-type PlayerUiState = "loading" | "ready" | "playing" | "paused" | "ended" | "buffering";
+type PlayerUiState = "loading" | "unstarted" | "cued" | "playing" | "paused" | "ended" | "buffering";
 
 let api: Promise<YouTubeApi> | undefined;
 function loadApi() {
@@ -85,6 +85,7 @@ export function YouTubeClassPlayer({ item, enrollmentId, maxPlaybackSpeed, onTim
   const [savingError, setSavingError] = useState(false);
   const [position, setPosition] = useState(0);
   const [playing, setPlaying] = useState(false);
+  const [playerReady, setPlayerReady] = useState(false);
   const [playerState, setPlayerState] = useState<PlayerUiState>("loading");
   const [rates, setRates] = useState<number[]>([]);
   const [speed, setSpeed] = useState(1);
@@ -99,6 +100,8 @@ export function YouTubeClassPlayer({ item, enrollmentId, maxPlaybackSpeed, onTim
   const queue = useRef(Promise.resolve());
   const resume = useRef<Record<string, number>>({});
   const flush = useRef<(() => void) | null>(null);
+  const pauseSync = useRef<(() => void) | null>(null);
+  const clickTimer = useRef<number | null>(null);
   const chapter = item.videos[index] ?? item.videos[0];
   const sources = chapter ? [chapter, ...chapter.backups] : [];
   const selected = sources.find(v => v.youtubeVideoId === choice)
@@ -117,7 +120,13 @@ export function YouTubeClassPlayer({ item, enrollmentId, maxPlaybackSpeed, onTim
       setIsFullscreen(Boolean(containerRef.current && document.fullscreenElement === containerRef.current));
     }
     document.addEventListener("fullscreenchange", onFullscreenChange);
-    return () => document.removeEventListener("fullscreenchange", onFullscreenChange);
+    return () => {
+      document.removeEventListener("fullscreenchange", onFullscreenChange);
+      if (clickTimer.current !== null) {
+        window.clearTimeout(clickTimer.current);
+        clickTimer.current = null;
+      }
+    };
   }, []);
 
   useEffect(() => {
@@ -150,20 +159,30 @@ export function YouTubeClassPlayer({ item, enrollmentId, maxPlaybackSpeed, onTim
       }).catch(() => { if (!disposed) setSavingError(true); });
     };
     flush.current = () => { if (active.current) tick("tick"); };
+    pauseSync.current = () => {
+      if (active.current) {
+        active.current = false;
+        tick("pause");
+      }
+    };
     const onPageHide = () => { if (active.current) tick("pause"); };
     window.addEventListener("pagehide", onPageHide);
     const interval = window.setInterval(() => {
       if (active.current) tick(Date.now() - lastSent >= 15000 ? "tick" : undefined);
     }, 500);
+    const selectedEnd = selected?.endSeconds;
+    const videoTitle = selected?.title;
     async function initialize() {
       if (!/^[\w-]{11}$/.test(youtubeVideoId)) throw new Error(playerError(2));
       const YT = await loadApi();
       if (disposed || !host) return;
       const target = document.createElement("div");
+      target.className = styles.ytMount;
       host.replaceChildren(target);
       setError("");
       setReport("");
       setStatus("Loading video…");
+      setPlayerReady(false);
       setPlayerState("loading");
       setRates([]);
       setPlaying(false);
@@ -175,15 +194,17 @@ export function YouTubeClassPlayer({ item, enrollmentId, maxPlaybackSpeed, onTim
         if (!disposed && !ready) setError("YouTube did not initialize. Check your network or retry.");
       }, 15000);
       instance = new YT.Player(target, {
-        width: "100%", height: "100%", videoId: youtubeVideoId,
+        width: "100%",
+        height: "100%",
+        host: "https://www.youtube-nocookie.com",
+        videoId: youtubeVideoId,
         playerVars: {
           controls: 0,
           rel: 0,
-          modestbranding: 1,
           iv_load_policy: 3,
           disablekb: 1,
-          playsinline: 1,
           fs: 0,
+          playsinline: 1,
           origin: window.location.origin,
           start: from,
           ...(selectedEnd ? { end: selectedEnd } : {}),
@@ -194,16 +215,25 @@ export function YouTubeClassPlayer({ item, enrollmentId, maxPlaybackSpeed, onTim
             ready = true;
             window.clearTimeout(timeout);
             player.current = instance;
-            instance.getIframe().title = videoTitle;
-            setRates(instance.getAvailablePlaybackRates().filter(rate => rate <= maxPlaybackSpeed));
+            const iframe = instance.getIframe();
+            iframe.title = videoTitle;
+            iframe.style.pointerEvents = "none";
+            const availableRates = instance.getAvailablePlaybackRates().filter(rate => rate <= maxPlaybackSpeed);
+            setRates(availableRates.length ? availableRates : [1]);
             setSpeed(instance.getPlaybackRate());
             setMuted(instance.isMuted());
             setVolume(instance.getVolume());
-            setPlayerState("ready");
+            setPlayerReady(true);
+            setPlayerState(instance.getPlayerState() === 5 ? "cued" : "unstarted");
             setStatus("");
-            if (autoplay.current) { autoplay.current = false; instance.playVideo(); }
+            if (autoplay.current) {
+              autoplay.current = false;
+              setPlayerState("buffering");
+              instance.playVideo();
+            }
           },
           onAutoplayBlocked: () => {
+            setPlaying(false);
             setPlayerState("paused");
             setStatus("Press play to continue the class.");
           },
@@ -221,12 +251,15 @@ export function YouTubeClassPlayer({ item, enrollmentId, maxPlaybackSpeed, onTim
               if (data === 2) setPlayerState("paused");
               else if (data === 0) setPlayerState("ended");
               else if (data === 3) setPlayerState("buffering");
-              else setPlayerState("ready");
+              else if (data === 5) setPlayerState("cued");
+              else setPlayerState("unstarted");
 
               if (active.current) {
                 active.current = false;
                 setPlaying(false);
                 tick(data === 0 ? "ended" : "pause");
+              } else if (data !== 3) {
+                setPlaying(false);
               }
             }
             if (data === 0 && index + 1 < count) {
@@ -247,15 +280,14 @@ export function YouTubeClassPlayer({ item, enrollmentId, maxPlaybackSpeed, onTim
           onError: ({ data }: { data: number }) => {
             if (disposed) return;
             active.current = false;
+            setPlayerReady(false);
             setPlaying(false);
-            setPlayerState("ready");
+            setPlayerState("unstarted");
             setError(playerError(data));
           },
         },
       });
     }
-    const selectedEnd = selected?.endSeconds;
-    const videoTitle = selected?.title;
     initialize().catch(reason => {
       if (!disposed) setError(reason instanceof Error ? reason.message : playerError(5));
     });
@@ -265,6 +297,7 @@ export function YouTubeClassPlayer({ item, enrollmentId, maxPlaybackSpeed, onTim
       active.current = false;
       player.current = null;
       flush.current = null;
+      pauseSync.current = null;
       window.removeEventListener("pagehide", onPageHide);
       window.clearInterval(interval);
       window.clearTimeout(timeout);
@@ -280,12 +313,52 @@ export function YouTubeClassPlayer({ item, enrollmentId, maxPlaybackSpeed, onTim
   }
 
   function handlePlayOrResume() {
-    if (!player.current) return;
+    if (!player.current || !playerReady) return;
     if (playerState === "ended") {
       player.current.seekTo(start, true);
       setPosition(start);
     }
     player.current.playVideo();
+  }
+
+  function togglePlay() {
+    if (!player.current || !playerReady) return;
+    if (playing || playerState === "playing") {
+      // Activate the opaque Obsidian Resume Overlay synchronously BEFORE calling pauseVideo()
+      // so YouTube's native "More videos" shelf never flashes during the event delay.
+      setPlayerState("paused");
+      setPlaying(false);
+      pauseSync.current?.();
+      player.current.pauseVideo();
+      return;
+    }
+    handlePlayOrResume();
+  }
+
+  function clearShieldClickTimer() {
+    if (clickTimer.current !== null) {
+      window.clearTimeout(clickTimer.current);
+      clickTimer.current = null;
+    }
+  }
+
+  function handleShieldClick(event: MouseEvent<HTMLButtonElement>) {
+    clearShieldClickTimer();
+    if (event.detail === 0) {
+      togglePlay();
+      return;
+    }
+    if (event.detail >= 2) return;
+    clickTimer.current = window.setTimeout(() => {
+      clickTimer.current = null;
+      togglePlay();
+    }, 180);
+  }
+
+  function handleShieldDoubleClick(event: MouseEvent<HTMLElement>) {
+    if ((event.target as HTMLElement).closest("button:not([data-yt-shield='true'])")) return;
+    clearShieldClickTimer();
+    void handleToggleFullscreen();
   }
 
   function handleSeek(nextRelativeSeconds: number) {
@@ -354,7 +427,24 @@ export function YouTubeClassPlayer({ item, enrollmentId, maxPlaybackSpeed, onTim
   if (!chapter || !selected) return <p className={styles.lockNotice}>This lesson has no playable videos yet. The course team needs to review it.</p>;
 
   const relativePosition = Math.min(clipDuration, Math.max(0, Math.floor(position - start)));
-  const showResumeOverlay = !error && (playerState === "paused" || playerState === "ended");
+  const showResumeOverlay =
+    !error &&
+    (playerState === "unstarted" ||
+      playerState === "cued" ||
+      playerState === "paused" ||
+      playerState === "ended");
+  const overlayBadgeText =
+    playerState === "ended"
+      ? "Session Complete"
+      : playerState === "paused"
+        ? "Class Paused"
+        : "Ready to Watch";
+  const overlayButtonText =
+    playerState === "ended"
+      ? "Replay Video"
+      : playerState === "paused"
+        ? "Resume Class"
+        : "Play Class";
 
   return (
     <div className={styles.section}>
@@ -362,19 +452,35 @@ export function YouTubeClassPlayer({ item, enrollmentId, maxPlaybackSpeed, onTim
       <div
         ref={containerRef}
         data-keep-dark="true"
-        className={`mt-2 overflow-hidden rounded-xl border border-white/10 bg-[#09090B] ${isFullscreen ? "flex h-full w-full flex-col justify-center" : ""}`}
+        className={`mt-2 overflow-hidden rounded-xl border border-white/10 bg-[#09090B] ${isFullscreen ? "flex h-full w-full flex-col justify-between" : ""}`}
       >
-        <div className={`relative aspect-video min-h-[200px] w-full min-w-0 max-w-full overflow-hidden bg-black ${isFullscreen ? "flex-1" : ""}`}>
-          <div ref={mount} className="h-full w-full" />
+        <div className={`${styles.playerFrame} ${isFullscreen ? styles.playerFrameFullscreen : ""}`}>
+          <div ref={mount} className={styles.ytMount} />
+
+          <button
+            type="button"
+            data-yt-shield="true"
+            aria-label={playing ? "Pause video (double-click for fullscreen)" : "Play video (double-click for fullscreen)"}
+            className={styles.ytShield}
+            onClick={handleShieldClick}
+            onDoubleClick={handleShieldDoubleClick}
+          />
 
           {showResumeOverlay && (
             <div
-              className="absolute inset-0 z-20 flex flex-col items-center justify-center gap-3 bg-[#09090B]/95 px-6 text-center backdrop-blur-md"
+              className={styles.resumeOverlay}
               role="region"
-              aria-label={playerState === "ended" ? "Video ended overlay" : "Video paused overlay"}
+              aria-label={
+                playerState === "ended"
+                  ? "Video ended overlay"
+                  : playerState === "paused"
+                    ? "Video paused overlay"
+                    : "Video ready overlay"
+              }
+              onDoubleClick={handleShieldDoubleClick}
             >
               <span className="rounded-full border border-emerald-500/40 bg-emerald-950/60 px-3 py-1 font-mono text-[0.68rem] uppercase tracking-[0.14em] text-emerald-300">
-                {playerState === "ended" ? "Session Complete" : "Class Paused"}
+                {overlayBadgeText}
               </span>
               <p className="max-w-lg text-sm font-medium text-zinc-100 sm:text-base">{selected.title}</p>
               <p className="font-mono text-xs text-zinc-400">
@@ -382,13 +488,14 @@ export function YouTubeClassPlayer({ item, enrollmentId, maxPlaybackSpeed, onTim
               </p>
               <button
                 type="button"
+                disabled={!playerReady}
                 onClick={handlePlayOrResume}
-                className="mt-1 inline-flex items-center gap-2 rounded-full border border-emerald-400/70 bg-emerald-500 px-5 py-2.5 text-sm font-semibold text-emerald-950 shadow-[0_0_24px_rgba(16,185,129,0.35)] transition hover:bg-emerald-400"
+                className="mt-1 inline-flex items-center gap-2 rounded-full border border-emerald-400/70 bg-emerald-500 px-5 py-2.5 text-sm font-semibold text-emerald-950 shadow-[0_0_24px_rgba(16,185,129,0.35)] transition hover:bg-emerald-400 disabled:cursor-not-allowed disabled:opacity-50"
               >
                 <svg viewBox="0 0 12 12" width="13" height="13" fill="currentColor" aria-hidden="true">
                   <path d="M3 2v8l7-4-7-4Z" />
                 </svg>
-                {playerState === "ended" ? "Replay Video" : "Resume Class"}
+                {overlayButtonText}
               </button>
             </div>
           )}
@@ -402,7 +509,7 @@ export function YouTubeClassPlayer({ item, enrollmentId, maxPlaybackSpeed, onTim
               max={clipDuration}
               step={1}
               value={relativePosition}
-              disabled={!rates.length}
+              disabled={!playerReady}
               aria-label="Seek video position"
               onChange={(event) => handleSeek(Number(event.target.value))}
               className="h-1.5 min-w-0 flex-1 cursor-pointer accent-emerald-400 disabled:cursor-not-allowed disabled:opacity-50"
@@ -417,8 +524,8 @@ export function YouTubeClassPlayer({ item, enrollmentId, maxPlaybackSpeed, onTim
               <button
                 type="button"
                 className={styles.button}
-                disabled={!rates.length}
-                onClick={() => (playing ? player.current?.pauseVideo() : handlePlayOrResume())}
+                disabled={!playerReady}
+                onClick={togglePlay}
               >
                 {playing ? "Pause" : playerState === "ended" ? "Replay" : "Play"}
               </button>
@@ -428,6 +535,7 @@ export function YouTubeClassPlayer({ item, enrollmentId, maxPlaybackSpeed, onTim
                   aria-label="Playback speed"
                   className={styles.button}
                   value={speed}
+                  disabled={!playerReady}
                   onChange={(event) => player.current?.setPlaybackRate(Number(event.target.value))}
                 >
                   {rates.map(rate => <option key={rate} value={rate}>{rate}×</option>)}
@@ -437,7 +545,7 @@ export function YouTubeClassPlayer({ item, enrollmentId, maxPlaybackSpeed, onTim
               <button
                 type="button"
                 className={styles.button}
-                disabled={!rates.length}
+                disabled={!playerReady}
                 aria-label={muted ? "Unmute audio" : "Mute audio"}
                 onClick={handleToggleMute}
               >
@@ -450,7 +558,7 @@ export function YouTubeClassPlayer({ item, enrollmentId, maxPlaybackSpeed, onTim
                 max={100}
                 step={5}
                 value={muted ? 0 : volume}
-                disabled={!rates.length}
+                disabled={!playerReady}
                 aria-label="Volume"
                 onChange={(event) => handleVolumeChange(Number(event.target.value))}
                 className="h-1.5 w-20 cursor-pointer accent-emerald-400 disabled:cursor-not-allowed disabled:opacity-50"
