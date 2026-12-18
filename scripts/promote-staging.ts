@@ -122,6 +122,7 @@ async function assertTargetSchemaReady(target: Client) {
   for (const required of [
     "enrollments.active_item_id",
     "module_items.sourcing",
+    "module_items.reading_resources",
     "class_videos.metadata",
   ]) {
     if (!have.has(required)) {
@@ -255,6 +256,7 @@ async function copyExpansionCourses(
       learning_insights: unknown;
       instruction_markdown: string | null;
       plugin_data: unknown;
+      reading_resources: unknown;
       sourcing: unknown;
     }>(
       `SELECT i.*
@@ -274,8 +276,8 @@ async function copyExpansionCourses(
       await target.query(
         `INSERT INTO module_items (
           id, module_id, order_index, item_type, title, target_duration_minutes,
-          topic_bullets, learning_insights, instruction_markdown, plugin_data, sourcing
-        ) VALUES ($1,$2,$3,$4,$5,$6,$7::jsonb,$8::jsonb,$9,$10::jsonb,$11::jsonb)`,
+          topic_bullets, learning_insights, instruction_markdown, plugin_data, reading_resources, sourcing
+        ) VALUES ($1,$2,$3,$4,$5,$6,$7::jsonb,$8::jsonb,$9,$10::jsonb,$11::jsonb,$12::jsonb)`,
         [
           targetItemId,
           targetModuleId,
@@ -287,6 +289,7 @@ async function copyExpansionCourses(
           item.learning_insights === null ? null : JSON.stringify(item.learning_insights),
           item.instruction_markdown,
           item.plugin_data === null ? null : JSON.stringify(item.plugin_data),
+          JSON.stringify(item.reading_resources ?? []),
           item.sourcing === null ? null : JSON.stringify(item.sourcing),
         ],
       );
@@ -408,7 +411,7 @@ export async function runPromote(
          JOIN modules m ON m.id = i.module_id
          JOIN courses c ON c.id = m.course_id
          WHERE v.youtube_status = 'active'
-           AND COALESCE(i.sourcing->>'status', '') NOT IN ('needs_review', 'review')
+           AND COALESCE(i.sourcing->>'status', '') NOT IN ('needs_review', 'review', 'pending')
            ${options.codes.length ? "AND c.code = ANY($1)" : ""}
          ORDER BY c.code, m.order_index, i.order_index, v.order_index`,
         options.codes.length ? [options.codes] : [],
@@ -442,6 +445,7 @@ export async function runPromote(
         module_order: number;
         item_order: number;
         item_type: string;
+        reading_resources: unknown;
         sourcing: unknown;
       }>(
         `SELECT i.id,
@@ -449,6 +453,7 @@ export async function runPromote(
                 m.order_index AS module_order,
                 i.order_index AS item_order,
                 i.item_type,
+                i.reading_resources,
                 i.sourcing
          FROM module_items i
          JOIN modules m ON m.id = i.module_id
@@ -532,8 +537,8 @@ export async function runPromote(
         }
 
         const removed = await target.query(
-          `DELETE FROM class_videos WHERE module_item_id = $1 AND order_index > $2`,
-          [targetItem.id, incomingVideos.length],
+          `DELETE FROM class_videos WHERE module_item_id = $1 AND NOT (order_index = ANY($2::int[]))`,
+          [targetItem.id, incomingVideos.map((video) => video.orderIndex)],
         );
         videosRemoved += removed.rowCount ?? 0;
 
@@ -543,6 +548,47 @@ export async function runPromote(
             incomingVideos[0].sourcing === null ? null : JSON.stringify(incomingVideos[0].sourcing),
             targetItem.id,
           ],
+        );
+      }
+
+      const stagedReadings = await staging.query<{
+        course_code: string;
+        module_order: number;
+        item_order: number;
+        item_type: string;
+        reading_resources: unknown;
+      }>(
+        `SELECT c.code AS course_code,
+                m.order_index AS module_order,
+                i.order_index AS item_order,
+                i.item_type,
+                i.reading_resources
+         FROM module_items i
+         JOIN modules m ON m.id = i.module_id
+         JOIN courses c ON c.id = m.course_id
+         WHERE i.item_type IN ('class', 'conceptual_session')
+           AND jsonb_array_length(COALESCE(i.reading_resources, '[]'::jsonb)) > 0
+           ${options.codes.length ? "AND c.code = ANY($1)" : ""}
+         ORDER BY c.code, m.order_index, i.order_index`,
+        options.codes.length ? [options.codes] : [],
+      );
+
+      let readingsMatched = 0;
+      let readingsUnchanged = 0;
+      let readingsUpdated = 0;
+      for (const row of stagedReadings.rows) {
+        const key = buildSessionNaturalKey(row.course_code, row.module_order, row.item_order);
+        const targetItem = targetItemByKey.get(key);
+        if (!targetItem || targetItem.item_type !== row.item_type) continue;
+        readingsMatched++;
+        if (normalizedJson(targetItem.reading_resources) === normalizedJson(row.reading_resources)) {
+          readingsUnchanged++;
+          continue;
+        }
+        readingsUpdated++;
+        await target.query(
+          `UPDATE module_items SET reading_resources = $1::jsonb WHERE id = $2`,
+          [JSON.stringify(row.reading_resources ?? []), targetItem.id],
         );
       }
 
@@ -564,6 +610,9 @@ export async function runPromote(
         sessionsUpdated,
         videosUpserted,
         videosRemoved,
+        readingsMatched,
+        readingsUnchanged,
+        readingsUpdated,
         sessionsUnmatchedCount: sessionsUnmatched.length,
         sessionsUnmatched: sessionsUnmatched.slice(0, 10),
       };

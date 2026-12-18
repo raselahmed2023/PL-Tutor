@@ -1,0 +1,4169 @@
+{
+  "courseCode": "PL-CHN-101",
+  "quizzes": [
+    {
+      "itemKey": "m01-i15-quiz-01",
+      "moduleOrder": 1,
+      "itemOrder": 15,
+      "title": "Quiz 01: পিনয়িন, ৪ টোন ও স্ট্রোক অর্ডার (৯০% গেট)",
+      "passThreshold": 90,
+      "questions": [
+        {
+          "id": "3b55ef93aa1005cd-1",
+          "prompt": "“এক” বোঝাতে কোনটি প্রযোজ্য?",
+          "options": [
+            "二",
+            "口",
+            "大",
+            "一"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “一”। এর অর্থ বা কাজ “এক”।",
+          "skill": "foundation",
+          "topic": "一",
+          "objective": "আগের পাঠ থেকে “一” শনাক্ত করতে পারা।",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "3b55ef93aa1005cd-2",
+          "prompt": "“দুই” বোঝাতে কোনটি প্রযোজ্য?",
+          "options": [
+            "二",
+            "人",
+            "大",
+            "一"
+          ],
+          "correctIndex": 0,
+          "explanation": "সঠিক নির্বাচন “二”। এর অর্থ বা কাজ “দুই”।",
+          "skill": "foundation",
+          "topic": "二",
+          "objective": "আগের পাঠ থেকে “二” শনাক্ত করতে পারা।",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "3b55ef93aa1005cd-3",
+          "prompt": "“মানুষ” বোঝাতে কোনটি প্রযোজ্য?",
+          "options": [
+            "口",
+            "人",
+            "一",
+            "二"
+          ],
+          "correctIndex": 1,
+          "explanation": "সঠিক নির্বাচন “人”। এর অর্থ বা কাজ “মানুষ”।",
+          "skill": "foundation",
+          "topic": "人",
+          "objective": "আগের পাঠ থেকে “人” শনাক্ত করতে পারা।",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "3b55ef93aa1005cd-4",
+          "prompt": "“মুখ” বোঝাতে কোনটি প্রযোজ্য?",
+          "options": [
+            "大",
+            "二",
+            "口",
+            "人"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “口”। এর অর্থ বা কাজ “মুখ”।",
+          "skill": "foundation",
+          "topic": "口",
+          "objective": "আগের পাঠ থেকে “口” শনাক্ত করতে পারা।",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "3b55ef93aa1005cd-5",
+          "prompt": "কোন রূপটি “প্রথম স্বর” প্রকাশ করে?",
+          "options": [
+            "má",
+            "mà",
+            "ma",
+            "mā"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “mā”। এর অর্থ বা কাজ “প্রথম স্বর”।",
+          "skill": "concept",
+          "topic": "mā",
+          "objective": "প্রসঙ্গে “mā” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "3b55ef93aa1005cd-6",
+          "prompt": "কোন রূপটি “দ্বিতীয় স্বর” প্রকাশ করে?",
+          "options": [
+            "má",
+            "mǎ",
+            "ma",
+            "mā"
+          ],
+          "correctIndex": 0,
+          "explanation": "সঠিক নির্বাচন “má”। এর অর্থ বা কাজ “দ্বিতীয় স্বর”।",
+          "skill": "concept",
+          "topic": "má",
+          "objective": "প্রসঙ্গে “má” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "3b55ef93aa1005cd-7",
+          "prompt": "কোন রূপটি “তৃতীয় স্বর” প্রকাশ করে?",
+          "options": [
+            "mà",
+            "mǎ",
+            "mā",
+            "má"
+          ],
+          "correctIndex": 1,
+          "explanation": "সঠিক নির্বাচন “mǎ”। এর অর্থ বা কাজ “তৃতীয় স্বর”।",
+          "skill": "concept",
+          "topic": "mǎ",
+          "objective": "প্রসঙ্গে “mǎ” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "3b55ef93aa1005cd-8",
+          "prompt": "কোন রূপটি “চতুর্থ স্বর” প্রকাশ করে?",
+          "options": [
+            "ma",
+            "má",
+            "mà",
+            "mǎ"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “mà”। এর অর্থ বা কাজ “চতুর্থ স্বর”।",
+          "skill": "concept",
+          "topic": "mà",
+          "objective": "প্রসঙ্গে “mà” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "3b55ef93aa1005cd-9",
+          "prompt": "কোন রূপটি “নিরপেক্ষ স্বর” প্রকাশ করে?",
+          "options": [
+            "mā",
+            "mǎ",
+            "mà",
+            "ma"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “ma”। এর অর্থ বা কাজ “নিরপেক্ষ স্বর”।",
+          "skill": "concept",
+          "topic": "ma",
+          "objective": "প্রসঙ্গে “ma” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "3b55ef93aa1005cd-10",
+          "prompt": "উঁচু সমতল স্বরে ‘মা’ পড়ুন। কোনটি বেছে নেবেন?",
+          "options": [
+            "mā",
+            "má",
+            "mà",
+            "ma"
+          ],
+          "correctIndex": 0,
+          "explanation": "সঠিক নির্বাচন “mā”। এর অর্থ বা কাজ “প্রথম স্বর”।",
+          "skill": "application",
+          "topic": "mā",
+          "objective": "পরিস্থিতি অনুযায়ী “mā” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "3b55ef93aa1005cd-11",
+          "prompt": "নিচ থেকে ওপরে উঠবে স্বর। কোনটি বেছে নেবেন?",
+          "options": [
+            "mǎ",
+            "má",
+            "ma",
+            "mā"
+          ],
+          "correctIndex": 1,
+          "explanation": "সঠিক নির্বাচন “má”। এর অর্থ বা কাজ “দ্বিতীয় স্বর”।",
+          "skill": "application",
+          "topic": "má",
+          "objective": "পরিস্থিতি অনুযায়ী “má” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "3b55ef93aa1005cd-12",
+          "prompt": "তৃতীয় টোনে ‘ঘোড়া’ বলুন। কোনটি বেছে নেবেন?",
+          "options": [
+            "mà",
+            "mā",
+            "mǎ",
+            "má"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “mǎ”। এর অর্থ বা কাজ “তৃতীয় স্বর”।",
+          "skill": "application",
+          "topic": "mǎ",
+          "objective": "পরিস্থিতি অনুযায়ী “mǎ” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "3b55ef93aa1005cd-13",
+          "prompt": "দ্রুত নিচে নেমে আসবে স্বর। কোনটি বেছে নেবেন?",
+          "options": [
+            "ma",
+            "má",
+            "mǎ",
+            "mà"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “mà”। এর অর্থ বা কাজ “চতুর্থ স্বর”।",
+          "skill": "application",
+          "topic": "mà",
+          "objective": "পরিস্থিতি অনুযায়ী “mà” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "3b55ef93aa1005cd-14",
+          "prompt": "প্রশ্নসূচক কণা 吗-এর হালকা টোন লিখুন। কোনটি বেছে নেবেন?",
+          "options": [
+            "ma",
+            "mā",
+            "mǎ",
+            "mà"
+          ],
+          "correctIndex": 0,
+          "explanation": "সঠিক নির্বাচন “ma”। এর অর্থ বা কাজ “নিরপেক্ষ স্বর”।",
+          "skill": "application",
+          "topic": "ma",
+          "objective": "পরিস্থিতি অনুযায়ী “ma” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "3b55ef93aa1005cd-15",
+          "prompt": "দুই থেকে এক বাদ দিন। কোনটি বেছে নেবেন?",
+          "options": [
+            "二",
+            "一",
+            "口",
+            "大"
+          ],
+          "correctIndex": 1,
+          "explanation": "সঠিক নির্বাচন “一”। এর অর্থ বা কাজ “এক”।",
+          "skill": "scenario",
+          "topic": "一",
+          "objective": "পরিস্থিতি অনুযায়ী “一” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "3b55ef93aa1005cd-16",
+          "prompt": "এক আর এক যোগ করুন। কোনটি বেছে নেবেন?",
+          "options": [
+            "人",
+            "大",
+            "二",
+            "一"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “二”। এর অর্থ বা কাজ “দুই”।",
+          "skill": "scenario",
+          "topic": "二",
+          "objective": "পরিস্থিতি অনুযায়ী “二” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "3b55ef93aa1005cd-17",
+          "prompt": "ব্যক্তি বোঝাতে কোন চিহ্ন লিখবেন?",
+          "options": [
+            "口",
+            "一",
+            "二",
+            "人"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “人”। এর অর্থ বা কাজ “মানুষ”।",
+          "skill": "scenario",
+          "topic": "人",
+          "objective": "পরিস্থিতি অনুযায়ী “人” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "3b55ef93aa1005cd-18",
+          "prompt": "মুখের চিহ্নটি খুঁজুন। কোনটি বেছে নেবেন?",
+          "options": [
+            "口",
+            "大",
+            "二",
+            "人"
+          ],
+          "correctIndex": 0,
+          "explanation": "সঠিক নির্বাচন “口”। এর অর্থ বা কাজ “মুখ”।",
+          "skill": "scenario",
+          "topic": "口",
+          "objective": "পরিস্থিতি অনুযায়ী “口” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "3b55ef93aa1005cd-19",
+          "prompt": "‘মা’ এবং ‘ঘোড়া’ বোঝাতে পিনইনে কোন ক্রমটি ঠিক?",
+          "options": [
+            "mǎ, mā",
+            "má, mà",
+            "mā, mǎ"
+          ],
+          "correctIndex": 2,
+          "explanation": "妈-তে প্রথম স্বর এবং 马-তে তৃতীয় স্বর হয়। তাই প্রথমে সমতল এবং পরে নিচে নেমে ওঠা স্বর লাগে।",
+          "skill": "advanced",
+          "topic": "স্বরের পার্থক্য",
+          "objective": "নতুন প্রসঙ্গে “স্বরের পার্থক্য” প্রয়োগ করে সিদ্ধান্তের কারণ ব্যাখ্যা করা।",
+          "draft": true,
+          "difficulty": "advanced"
+        },
+        {
+          "id": "3b55ef93aa1005cd-20",
+          "prompt": "‘你好吗？’ বাক্যের শেষ কণার কাজ কী?",
+          "options": [
+            "হ্যাঁ বা না দিয়ে উত্তরযোগ্য প্রশ্ন তৈরি",
+            "বহুবচন নির্দেশ",
+            "অতীত নির্দেশ"
+          ],
+          "correctIndex": 0,
+          "explanation": "吗 বাক্যের শেষে বসে বক্তব্যকে প্রশ্নে পরিণত করে।",
+          "skill": "advanced",
+          "topic": "প্রশ্নবোধক কণা",
+          "objective": "নতুন প্রসঙ্গে “প্রশ্নবোধক কণা” প্রয়োগ করে সিদ্ধান্তের কারণ ব্যাখ্যা করা।",
+          "draft": true,
+          "difficulty": "advanced"
+        }
+      ]
+    },
+    {
+      "itemKey": "m02-i17-quiz-02",
+      "moduleOrder": 2,
+      "itemOrder": 17,
+      "title": "Quiz 02: কোর হানজি, সংখ্যা, সময় ও টিকে থাকার মান্দারিন (৯০% গেট)",
+      "passThreshold": 90,
+      "questions": [
+        {
+          "id": "e259363bd5ff850b-1",
+          "prompt": "“প্রথম স্বর” বোঝাতে কোনটি প্রযোজ্য?",
+          "options": [
+            "má",
+            "mà",
+            "mā",
+            "ma"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “mā”। এর অর্থ বা কাজ “প্রথম স্বর”।",
+          "skill": "foundation",
+          "topic": "mā",
+          "objective": "আগের পাঠ থেকে “mā” শনাক্ত করতে পারা।",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "e259363bd5ff850b-2",
+          "prompt": "“দ্বিতীয় স্বর” বোঝাতে কোনটি প্রযোজ্য?",
+          "options": [
+            "mǎ",
+            "ma",
+            "mā",
+            "má"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “má”। এর অর্থ বা কাজ “দ্বিতীয় স্বর”।",
+          "skill": "foundation",
+          "topic": "má",
+          "objective": "আগের পাঠ থেকে “má” শনাক্ত করতে পারা।",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "e259363bd5ff850b-3",
+          "prompt": "“তৃতীয় স্বর” বোঝাতে কোনটি প্রযোজ্য?",
+          "options": [
+            "mǎ",
+            "mà",
+            "mā",
+            "má"
+          ],
+          "correctIndex": 0,
+          "explanation": "সঠিক নির্বাচন “mǎ”। এর অর্থ বা কাজ “তৃতীয় স্বর”।",
+          "skill": "foundation",
+          "topic": "mǎ",
+          "objective": "আগের পাঠ থেকে “mǎ” শনাক্ত করতে পারা।",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "e259363bd5ff850b-4",
+          "prompt": "“চতুর্থ স্বর” বোঝাতে কোনটি প্রযোজ্য?",
+          "options": [
+            "ma",
+            "mà",
+            "má",
+            "mǎ"
+          ],
+          "correctIndex": 1,
+          "explanation": "সঠিক নির্বাচন “mà”। এর অর্থ বা কাজ “চতুর্থ স্বর”।",
+          "skill": "foundation",
+          "topic": "mà",
+          "objective": "আগের পাঠ থেকে “mà” শনাক্ত করতে পারা।",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "e259363bd5ff850b-5",
+          "prompt": "কোন রূপটি “তিন” প্রকাশ করে?",
+          "options": [
+            "十",
+            "几点",
+            "三",
+            "多少钱"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “三”। এর অর্থ বা কাজ “তিন”।",
+          "skill": "concept",
+          "topic": "三",
+          "objective": "প্রসঙ্গে “三” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "e259363bd5ff850b-6",
+          "prompt": "কোন রূপটি “দশ” প্রকাশ করে?",
+          "options": [
+            "今天",
+            "多少钱",
+            "三",
+            "十"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “十”। এর অর্থ বা কাজ “দশ”।",
+          "skill": "concept",
+          "topic": "十",
+          "objective": "প্রসঙ্গে “十” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "e259363bd5ff850b-7",
+          "prompt": "কোন রূপটি “আজ” প্রকাশ করে?",
+          "options": [
+            "今天",
+            "几点",
+            "三",
+            "十"
+          ],
+          "correctIndex": 0,
+          "explanation": "সঠিক নির্বাচন “今天”। এর অর্থ বা কাজ “আজ”।",
+          "skill": "concept",
+          "topic": "今天",
+          "objective": "প্রসঙ্গে “今天” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "e259363bd5ff850b-8",
+          "prompt": "কোন রূপটি “কয়টা বাজে” প্রকাশ করে?",
+          "options": [
+            "多少钱",
+            "几点",
+            "十",
+            "今天"
+          ],
+          "correctIndex": 1,
+          "explanation": "সঠিক নির্বাচন “几点”। এর অর্থ বা কাজ “কয়টা বাজে”।",
+          "skill": "concept",
+          "topic": "几点",
+          "objective": "প্রসঙ্গে “几点” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "e259363bd5ff850b-9",
+          "prompt": "কোন রূপটি “কত দাম” প্রকাশ করে?",
+          "options": [
+            "三",
+            "今天",
+            "多少钱",
+            "几点"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “多少钱”। এর অর্থ বা কাজ “কত দাম”।",
+          "skill": "concept",
+          "topic": "多少钱",
+          "objective": "প্রসঙ্গে “多少钱” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "e259363bd5ff850b-10",
+          "prompt": "দুইয়ের সঙ্গে এক যোগ করুন। কোনটি বেছে নেবেন?",
+          "options": [
+            "十",
+            "几点",
+            "多少钱",
+            "三"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “三”। এর অর্থ বা কাজ “তিন”।",
+          "skill": "application",
+          "topic": "三",
+          "objective": "পরিস্থিতি অনুযায়ী “三” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "e259363bd5ff850b-11",
+          "prompt": "পাঁচের দ্বিগুণ লিখুন। কোনটি বেছে নেবেন?",
+          "options": [
+            "十",
+            "今天",
+            "多少钱",
+            "三"
+          ],
+          "correctIndex": 0,
+          "explanation": "সঠিক নির্বাচন “十”। এর অর্থ বা কাজ “দশ”।",
+          "skill": "application",
+          "topic": "十",
+          "objective": "পরিস্থিতি অনুযায়ী “十” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "e259363bd5ff850b-12",
+          "prompt": "গতকাল আর আগামীকালের মাঝের দিন। কোনটি বেছে নেবেন?",
+          "options": [
+            "几点",
+            "今天",
+            "三",
+            "十"
+          ],
+          "correctIndex": 1,
+          "explanation": "সঠিক নির্বাচন “今天”। এর অর্থ বা কাজ “আজ”।",
+          "skill": "application",
+          "topic": "今天",
+          "objective": "পরিস্থিতি অনুযায়ী “今天” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "e259363bd5ff850b-13",
+          "prompt": "ঘড়ির সময় জানতে বলুন। 现在___？ কোনটি বেছে নেবেন?",
+          "options": [
+            "多少钱",
+            "十",
+            "几点",
+            "今天"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “几点”। এর অর্থ বা কাজ “কয়টা বাজে”।",
+          "skill": "application",
+          "topic": "几点",
+          "objective": "পরিস্থিতি অনুযায়ী “几点” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "e259363bd5ff850b-14",
+          "prompt": "বিক্রেতাকে দাম জিজ্ঞেস করুন। 这个___？ কোনটি বেছে নেবেন?",
+          "options": [
+            "三",
+            "今天",
+            "几点",
+            "多少钱"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “多少钱”। এর অর্থ বা কাজ “কত দাম”।",
+          "skill": "application",
+          "topic": "多少钱",
+          "objective": "পরিস্থিতি অনুযায়ী “多少钱” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "e259363bd5ff850b-15",
+          "prompt": "উঁচু সমতল স্বরে ‘মা’ পড়ুন। কোনটি বেছে নেবেন?",
+          "options": [
+            "mā",
+            "má",
+            "mà",
+            "ma"
+          ],
+          "correctIndex": 0,
+          "explanation": "সঠিক নির্বাচন “mā”। এর অর্থ বা কাজ “প্রথম স্বর”।",
+          "skill": "scenario",
+          "topic": "mā",
+          "objective": "পরিস্থিতি অনুযায়ী “mā” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "e259363bd5ff850b-16",
+          "prompt": "নিচ থেকে ওপরে উঠবে স্বর। কোনটি বেছে নেবেন?",
+          "options": [
+            "mǎ",
+            "má",
+            "ma",
+            "mā"
+          ],
+          "correctIndex": 1,
+          "explanation": "সঠিক নির্বাচন “má”। এর অর্থ বা কাজ “দ্বিতীয় স্বর”।",
+          "skill": "scenario",
+          "topic": "má",
+          "objective": "পরিস্থিতি অনুযায়ী “má” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "e259363bd5ff850b-17",
+          "prompt": "তৃতীয় টোনে ‘ঘোড়া’ বলুন। কোনটি বেছে নেবেন?",
+          "options": [
+            "mà",
+            "mā",
+            "mǎ",
+            "má"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “mǎ”। এর অর্থ বা কাজ “তৃতীয় স্বর”।",
+          "skill": "scenario",
+          "topic": "mǎ",
+          "objective": "পরিস্থিতি অনুযায়ী “mǎ” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "e259363bd5ff850b-18",
+          "prompt": "দ্রুত নিচে নেমে আসবে স্বর। কোনটি বেছে নেবেন?",
+          "options": [
+            "ma",
+            "má",
+            "mǎ",
+            "mà"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “mà”। এর অর্থ বা কাজ “চতুর্থ স্বর”।",
+          "skill": "scenario",
+          "topic": "mà",
+          "objective": "পরিস্থিতি অনুযায়ী “mà” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "e259363bd5ff850b-19",
+          "prompt": "“一本书十元，买三本” অনুযায়ী একই দামের বইগুলোর মোট দাম কত?",
+          "options": [
+            "১৩ ইউয়ান",
+            "৩০ ইউয়ান",
+            "৩ ইউয়ান"
+          ],
+          "correctIndex": 1,
+          "explanation": "প্রতি বইয়ের দাম 十元 অর্থাৎ দশ ইউয়ান। 三本 মানে তিনটি বই।",
+          "skill": "advanced",
+          "topic": "কেনাকাটা",
+          "objective": "নতুন প্রসঙ্গে “কেনাকাটা” প্রয়োগ করে সিদ্ধান্তের কারণ ব্যাখ্যা করা।",
+          "draft": true,
+          "difficulty": "advanced"
+        },
+        {
+          "id": "e259363bd5ff850b-20",
+          "prompt": "‘下午三点’ কখন?",
+          "options": [
+            "ভোর তিনটা",
+            "রাত দশটা",
+            "বিকেল তিনটা"
+          ],
+          "correctIndex": 2,
+          "explanation": "下午 দুপুরের পরের সময় আর 三点 তিনটা।",
+          "skill": "advanced",
+          "topic": "ঘড়ির সময়",
+          "objective": "নতুন প্রসঙ্গে “ঘড়ির সময়” প্রয়োগ করে সিদ্ধান্তের কারণ ব্যাখ্যা করা।",
+          "draft": true,
+          "difficulty": "advanced"
+        }
+      ]
+    },
+    {
+      "itemKey": "m03-i15-quiz-03",
+      "moduleOrder": 3,
+      "itemOrder": 15,
+      "title": "Quiz 03: মেজার ওয়ার্ড, প্রশ্ন ও পরিবার (৯০% গেট)",
+      "passThreshold": 90,
+      "questions": [
+        {
+          "id": "595504bf787e6d4c-1",
+          "prompt": "“তিন” বোঝাতে কোনটি প্রযোজ্য?",
+          "options": [
+            "十",
+            "三",
+            "几点",
+            "多少钱"
+          ],
+          "correctIndex": 1,
+          "explanation": "সঠিক নির্বাচন “三”। এর অর্থ বা কাজ “তিন”।",
+          "skill": "foundation",
+          "topic": "三",
+          "objective": "আগের পাঠ থেকে “三” শনাক্ত করতে পারা।",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "595504bf787e6d4c-2",
+          "prompt": "“দশ” বোঝাতে কোনটি প্রযোজ্য?",
+          "options": [
+            "今天",
+            "多少钱",
+            "十",
+            "三"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “十”। এর অর্থ বা কাজ “দশ”।",
+          "skill": "foundation",
+          "topic": "十",
+          "objective": "আগের পাঠ থেকে “十” শনাক্ত করতে পারা।",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "595504bf787e6d4c-3",
+          "prompt": "“আজ” বোঝাতে কোনটি প্রযোজ্য?",
+          "options": [
+            "几点",
+            "三",
+            "十",
+            "今天"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “今天”। এর অর্থ বা কাজ “আজ”।",
+          "skill": "foundation",
+          "topic": "今天",
+          "objective": "আগের পাঠ থেকে “今天” শনাক্ত করতে পারা।",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "595504bf787e6d4c-4",
+          "prompt": "“কয়টা বাজে” বোঝাতে কোনটি প্রযোজ্য?",
+          "options": [
+            "几点",
+            "多少钱",
+            "十",
+            "今天"
+          ],
+          "correctIndex": 0,
+          "explanation": "সঠিক নির্বাচন “几点”। এর অর্থ বা কাজ “কয়টা বাজে”।",
+          "skill": "foundation",
+          "topic": "几点",
+          "objective": "আগের পাঠ থেকে “几点” শনাক্ত করতে পারা।",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "595504bf787e6d4c-5",
+          "prompt": "কোন রূপটি “বইয়ের গণনাশব্দ” প্রকাশ করে?",
+          "options": [
+            "张",
+            "本",
+            "妹妹",
+            "谁"
+          ],
+          "correctIndex": 1,
+          "explanation": "সঠিক নির্বাচন “本”। এর অর্থ বা কাজ “বইয়ের গণনাশব্দ”।",
+          "skill": "concept",
+          "topic": "本",
+          "objective": "প্রসঙ্গে “本” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "595504bf787e6d4c-6",
+          "prompt": "কোন রূপটি “সমতল বস্তুর গণনাশব্দ” প্রকাশ করে?",
+          "options": [
+            "杯",
+            "谁",
+            "张",
+            "本"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “张”। এর অর্থ বা কাজ “সমতল বস্তুর গণনাশব্দ”।",
+          "skill": "concept",
+          "topic": "张",
+          "objective": "প্রসঙ্গে “张” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "595504bf787e6d4c-7",
+          "prompt": "কোন রূপটি “কাপের গণনাশব্দ” প্রকাশ করে?",
+          "options": [
+            "妹妹",
+            "本",
+            "张",
+            "杯"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “杯”। এর অর্থ বা কাজ “কাপের গণনাশব্দ”।",
+          "skill": "concept",
+          "topic": "杯",
+          "objective": "প্রসঙ্গে “杯” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "595504bf787e6d4c-8",
+          "prompt": "কোন রূপটি “ছোট বোন” প্রকাশ করে?",
+          "options": [
+            "妹妹",
+            "谁",
+            "张",
+            "杯"
+          ],
+          "correctIndex": 0,
+          "explanation": "সঠিক নির্বাচন “妹妹”। এর অর্থ বা কাজ “ছোট বোন”।",
+          "skill": "concept",
+          "topic": "妹妹",
+          "objective": "প্রসঙ্গে “妹妹” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "595504bf787e6d4c-9",
+          "prompt": "কোন রূপটি “কে” প্রকাশ করে?",
+          "options": [
+            "本",
+            "谁",
+            "杯",
+            "妹妹"
+          ],
+          "correctIndex": 1,
+          "explanation": "সঠিক নির্বাচন “谁”। এর অর্থ বা কাজ “কে”।",
+          "skill": "concept",
+          "topic": "谁",
+          "objective": "প্রসঙ্গে “谁” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "595504bf787e6d4c-10",
+          "prompt": "একটি বই। 一___书। কোনটি বেছে নেবেন?",
+          "options": [
+            "张",
+            "妹妹",
+            "本",
+            "谁"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “本”। এর অর্থ বা কাজ “বইয়ের গণনাশব্দ”।",
+          "skill": "application",
+          "topic": "本",
+          "objective": "পরিস্থিতি অনুযায়ী “本” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "595504bf787e6d4c-11",
+          "prompt": "দুইটি টিকিট। 两___票। কোনটি বেছে নেবেন?",
+          "options": [
+            "杯",
+            "谁",
+            "本",
+            "张"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “张”। এর অর্থ বা কাজ “সমতল বস্তুর গণনাশব্দ”।",
+          "skill": "application",
+          "topic": "张",
+          "objective": "পরিস্থিতি অনুযায়ী “张” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "595504bf787e6d4c-12",
+          "prompt": "তিন কাপ চা। 三___茶। কোনটি বেছে নেবেন?",
+          "options": [
+            "杯",
+            "妹妹",
+            "本",
+            "张"
+          ],
+          "correctIndex": 0,
+          "explanation": "সঠিক নির্বাচন “杯”। এর অর্থ বা কাজ “কাপের গণনাশব্দ”।",
+          "skill": "application",
+          "topic": "杯",
+          "objective": "পরিস্থিতি অনুযায়ী “杯” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "595504bf787e6d4c-13",
+          "prompt": "নিজের চেয়ে কম বয়সী বোনের পরিচয় দিন। কোনটি বেছে নেবেন?",
+          "options": [
+            "谁",
+            "妹妹",
+            "张",
+            "杯"
+          ],
+          "correctIndex": 1,
+          "explanation": "সঠিক নির্বাচন “妹妹”। এর অর্থ বা কাজ “ছোট বোন”।",
+          "skill": "application",
+          "topic": "妹妹",
+          "objective": "পরিস্থিতি অনুযায়ী “妹妹” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "595504bf787e6d4c-14",
+          "prompt": "দরজায় কে আছে জিজ্ঞেস করুন। ___在门口？ কোনটি বেছে নেবেন?",
+          "options": [
+            "本",
+            "杯",
+            "谁",
+            "妹妹"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “谁”। এর অর্থ বা কাজ “কে”।",
+          "skill": "application",
+          "topic": "谁",
+          "objective": "পরিস্থিতি অনুযায়ী “谁” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "595504bf787e6d4c-15",
+          "prompt": "দুইয়ের সঙ্গে এক যোগ করুন। কোনটি বেছে নেবেন?",
+          "options": [
+            "十",
+            "几点",
+            "多少钱",
+            "三"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “三”। এর অর্থ বা কাজ “তিন”।",
+          "skill": "scenario",
+          "topic": "三",
+          "objective": "পরিস্থিতি অনুযায়ী “三” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "595504bf787e6d4c-16",
+          "prompt": "পাঁচের দ্বিগুণ লিখুন। কোনটি বেছে নেবেন?",
+          "options": [
+            "十",
+            "今天",
+            "多少钱",
+            "三"
+          ],
+          "correctIndex": 0,
+          "explanation": "সঠিক নির্বাচন “十”। এর অর্থ বা কাজ “দশ”।",
+          "skill": "scenario",
+          "topic": "十",
+          "objective": "পরিস্থিতি অনুযায়ী “十” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "595504bf787e6d4c-17",
+          "prompt": "গতকাল আর আগামীকালের মাঝের দিন। কোনটি বেছে নেবেন?",
+          "options": [
+            "几点",
+            "今天",
+            "三",
+            "十"
+          ],
+          "correctIndex": 1,
+          "explanation": "সঠিক নির্বাচন “今天”। এর অর্থ বা কাজ “আজ”।",
+          "skill": "scenario",
+          "topic": "今天",
+          "objective": "পরিস্থিতি অনুযায়ী “今天” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "595504bf787e6d4c-18",
+          "prompt": "ঘড়ির সময় জানতে বলুন। 现在___？ কোনটি বেছে নেবেন?",
+          "options": [
+            "多少钱",
+            "十",
+            "几点",
+            "今天"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “几点”। এর অর্থ বা কাজ “কয়টা বাজে”।",
+          "skill": "scenario",
+          "topic": "几点",
+          "objective": "পরিস্থিতি অনুযায়ী “几点” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "595504bf787e6d4c-19",
+          "prompt": "‘দুটি বই ও এক কাপ চা’ বোঝাতে শূন্যস্থান পূরণ করুন। 两___书，一___茶。",
+          "options": [
+            "张、本",
+            "杯、张",
+            "本、杯"
+          ],
+          "correctIndex": 2,
+          "explanation": "বইয়ের পরিমাপক 本 এবং পেয়ালাভর্তি চায়ের জন্য 杯 ব্যবহৃত হয়।",
+          "skill": "advanced",
+          "topic": "পরিমাপক শব্দ",
+          "objective": "নতুন প্রসঙ্গে “পরিমাপক শব্দ” প্রয়োগ করে সিদ্ধান্তের কারণ ব্যাখ্যা করা।",
+          "draft": true,
+          "difficulty": "advanced"
+        },
+        {
+          "id": "595504bf787e6d4c-20",
+          "prompt": "‘我有两本书和三张票’ বাক্যে মোট কত বস্তু আছে?",
+          "options": [
+            "পাঁচ",
+            "দুই",
+            "তিন"
+          ],
+          "correctIndex": 0,
+          "explanation": "দুটি বই এবং তিনটি টিকিট মোট পাঁচটি।",
+          "skill": "advanced",
+          "topic": "বস্তুর সংখ্যা",
+          "objective": "নতুন প্রসঙ্গে “বস্তুর সংখ্যা” প্রয়োগ করে সিদ্ধান্তের কারণ ব্যাখ্যা করা।",
+          "draft": true,
+          "difficulty": "advanced"
+        }
+      ]
+    },
+    {
+      "itemKey": "m04-i17-quiz-04",
+      "moduleOrder": 4,
+      "itemOrder": 17,
+      "title": "Quiz 04: দিকনির্দেশনা, যাতায়াত, কেনাকাটা ও মোবাইল পেমেন্ট (৯০% গেট)",
+      "passThreshold": 90,
+      "questions": [
+        {
+          "id": "29fb848a32151891-1",
+          "prompt": "“বইয়ের গণনাশব্দ” বোঝাতে কোনটি প্রযোজ্য?",
+          "options": [
+            "张",
+            "本",
+            "妹妹",
+            "谁"
+          ],
+          "correctIndex": 1,
+          "explanation": "সঠিক নির্বাচন “本”। এর অর্থ বা কাজ “বইয়ের গণনাশব্দ”।",
+          "skill": "foundation",
+          "topic": "本",
+          "objective": "আগের পাঠ থেকে “本” শনাক্ত করতে পারা।",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "29fb848a32151891-2",
+          "prompt": "“সমতল বস্তুর গণনাশব্দ” বোঝাতে কোনটি প্রযোজ্য?",
+          "options": [
+            "杯",
+            "谁",
+            "张",
+            "本"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “张”। এর অর্থ বা কাজ “সমতল বস্তুর গণনাশব্দ”।",
+          "skill": "foundation",
+          "topic": "张",
+          "objective": "আগের পাঠ থেকে “张” শনাক্ত করতে পারা।",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "29fb848a32151891-3",
+          "prompt": "“কাপের গণনাশব্দ” বোঝাতে কোনটি প্রযোজ্য?",
+          "options": [
+            "妹妹",
+            "本",
+            "张",
+            "杯"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “杯”। এর অর্থ বা কাজ “কাপের গণনাশব্দ”।",
+          "skill": "foundation",
+          "topic": "杯",
+          "objective": "আগের পাঠ থেকে “杯” শনাক্ত করতে পারা।",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "29fb848a32151891-4",
+          "prompt": "“ছোট বোন” বোঝাতে কোনটি প্রযোজ্য?",
+          "options": [
+            "妹妹",
+            "谁",
+            "张",
+            "杯"
+          ],
+          "correctIndex": 0,
+          "explanation": "সঠিক নির্বাচন “妹妹”। এর অর্থ বা কাজ “ছোট বোন”।",
+          "skill": "foundation",
+          "topic": "妹妹",
+          "objective": "আগের পাঠ থেকে “妹妹” শনাক্ত করতে পারা।",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "29fb848a32151891-5",
+          "prompt": "কোন রূপটি “বাম দিক” প্রকাশ করে?",
+          "options": [
+            "右边",
+            "左边",
+            "扫码",
+            "车站"
+          ],
+          "correctIndex": 1,
+          "explanation": "সঠিক নির্বাচন “左边”। এর অর্থ বা কাজ “বাম দিক”।",
+          "skill": "concept",
+          "topic": "左边",
+          "objective": "প্রসঙ্গে “左边” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "29fb848a32151891-6",
+          "prompt": "কোন রূপটি “ডান দিক” প্রকাশ করে?",
+          "options": [
+            "地铁",
+            "车站",
+            "右边",
+            "左边"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “右边”। এর অর্থ বা কাজ “ডান দিক”।",
+          "skill": "concept",
+          "topic": "右边",
+          "objective": "প্রসঙ্গে “右边” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "29fb848a32151891-7",
+          "prompt": "কোন রূপটি “পাতালরেল” প্রকাশ করে?",
+          "options": [
+            "扫码",
+            "左边",
+            "右边",
+            "地铁"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “地铁”। এর অর্থ বা কাজ “পাতালরেল”।",
+          "skill": "concept",
+          "topic": "地铁",
+          "objective": "প্রসঙ্গে “地铁” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "29fb848a32151891-8",
+          "prompt": "কোন রূপটি “কোড স্ক্যান করা” প্রকাশ করে?",
+          "options": [
+            "扫码",
+            "车站",
+            "右边",
+            "地铁"
+          ],
+          "correctIndex": 0,
+          "explanation": "সঠিক নির্বাচন “扫码”। এর অর্থ বা কাজ “কোড স্ক্যান করা”।",
+          "skill": "concept",
+          "topic": "扫码",
+          "objective": "প্রসঙ্গে “扫码” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "29fb848a32151891-9",
+          "prompt": "কোন রূপটি “স্টেশন” প্রকাশ করে?",
+          "options": [
+            "左边",
+            "车站",
+            "地铁",
+            "扫码"
+          ],
+          "correctIndex": 1,
+          "explanation": "সঠিক নির্বাচন “车站”। এর অর্থ বা কাজ “স্টেশন”।",
+          "skill": "concept",
+          "topic": "车站",
+          "objective": "প্রসঙ্গে “车站” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "29fb848a32151891-10",
+          "prompt": "ডান দিকের বিপরীত দিক দেখান। কোনটি বেছে নেবেন?",
+          "options": [
+            "右边",
+            "扫码",
+            "左边",
+            "车站"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “左边”। এর অর্থ বা কাজ “বাম দিক”।",
+          "skill": "application",
+          "topic": "左边",
+          "objective": "পরিস্থিতি অনুযায়ী “左边” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "29fb848a32151891-11",
+          "prompt": "বাম দিকের বিপরীত দিক দেখান। কোনটি বেছে নেবেন?",
+          "options": [
+            "地铁",
+            "车站",
+            "左边",
+            "右边"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “右边”। এর অর্থ বা কাজ “ডান দিক”।",
+          "skill": "application",
+          "topic": "右边",
+          "objective": "পরিস্থিতি অনুযায়ী “右边” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "29fb848a32151891-12",
+          "prompt": "ভূগর্ভস্থ নগর রেল বেছে নিন। কোনটি বেছে নেবেন?",
+          "options": [
+            "地铁",
+            "扫码",
+            "左边",
+            "右边"
+          ],
+          "correctIndex": 0,
+          "explanation": "সঠিক নির্বাচন “地铁”। এর অর্থ বা কাজ “পাতালরেল”।",
+          "skill": "application",
+          "topic": "地铁",
+          "objective": "পরিস্থিতি অনুযায়ী “地铁” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "29fb848a32151891-13",
+          "prompt": "ফোনে QR কোড পড়ে মূল্য দিন। কোনটি বেছে নেবেন?",
+          "options": [
+            "车站",
+            "扫码",
+            "右边",
+            "地铁"
+          ],
+          "correctIndex": 1,
+          "explanation": "সঠিক নির্বাচন “扫码”। এর অর্থ বা কাজ “কোড স্ক্যান করা”।",
+          "skill": "application",
+          "topic": "扫码",
+          "objective": "পরিস্থিতি অনুযায়ী “扫码” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "29fb848a32151891-14",
+          "prompt": "যে স্থানে বাস ধরবেন সেটি বলুন। কোনটি বেছে নেবেন?",
+          "options": [
+            "左边",
+            "地铁",
+            "车站",
+            "扫码"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “车站”। এর অর্থ বা কাজ “স্টেশন”।",
+          "skill": "application",
+          "topic": "车站",
+          "objective": "পরিস্থিতি অনুযায়ী “车站” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "29fb848a32151891-15",
+          "prompt": "একটি বই। 一___书। কোনটি বেছে নেবেন?",
+          "options": [
+            "张",
+            "妹妹",
+            "谁",
+            "本"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “本”। এর অর্থ বা কাজ “বইয়ের গণনাশব্দ”।",
+          "skill": "scenario",
+          "topic": "本",
+          "objective": "পরিস্থিতি অনুযায়ী “本” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "29fb848a32151891-16",
+          "prompt": "দুইটি টিকিট। 两___票। কোনটি বেছে নেবেন?",
+          "options": [
+            "张",
+            "杯",
+            "谁",
+            "本"
+          ],
+          "correctIndex": 0,
+          "explanation": "সঠিক নির্বাচন “张”। এর অর্থ বা কাজ “সমতল বস্তুর গণনাশব্দ”।",
+          "skill": "scenario",
+          "topic": "张",
+          "objective": "পরিস্থিতি অনুযায়ী “张” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "29fb848a32151891-17",
+          "prompt": "তিন কাপ চা। 三___茶। কোনটি বেছে নেবেন?",
+          "options": [
+            "妹妹",
+            "杯",
+            "本",
+            "张"
+          ],
+          "correctIndex": 1,
+          "explanation": "সঠিক নির্বাচন “杯”। এর অর্থ বা কাজ “কাপের গণনাশব্দ”।",
+          "skill": "scenario",
+          "topic": "杯",
+          "objective": "পরিস্থিতি অনুযায়ী “杯” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "29fb848a32151891-18",
+          "prompt": "নিজের চেয়ে কম বয়সী বোনের পরিচয় দিন। কোনটি বেছে নেবেন?",
+          "options": [
+            "谁",
+            "张",
+            "妹妹",
+            "杯"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “妹妹”। এর অর্থ বা কাজ “ছোট বোন”।",
+          "skill": "scenario",
+          "topic": "妹妹",
+          "objective": "পরিস্থিতি অনুযায়ী “妹妹” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "29fb848a32151891-19",
+          "prompt": "একই সারিতে “学校在银行左边，银行在医院左边” হলে সবচেয়ে ডানে কী আছে?",
+          "options": [
+            "স্কুল",
+            "ব্যাংক",
+            "হাসপাতাল"
+          ],
+          "correctIndex": 2,
+          "explanation": "স্কুল ব্যাংকের বামে এবং ব্যাংক হাসপাতালের বামে। তাই ডান প্রান্তে হাসপাতাল।",
+          "skill": "advanced",
+          "topic": "দিকনির্দেশ",
+          "objective": "নতুন প্রসঙ্গে “দিকনির্দেশ” প্রয়োগ করে সিদ্ধান্তের কারণ ব্যাখ্যা করা।",
+          "draft": true,
+          "difficulty": "advanced"
+        },
+        {
+          "id": "29fb848a32151891-20",
+          "prompt": "‘银行在车站右边’ হলে ব্যাংকের বাম দিকে কী আছে?",
+          "options": [
+            "স্টেশন",
+            "স্কুল",
+            "ডাকঘর"
+          ],
+          "correctIndex": 0,
+          "explanation": "ব্যাংক স্টেশনের ডানে, তাই স্টেশন ব্যাংকের বামে।",
+          "skill": "advanced",
+          "topic": "আপেক্ষিক অবস্থান",
+          "objective": "নতুন প্রসঙ্গে “আপেক্ষিক অবস্থান” প্রয়োগ করে সিদ্ধান্তের কারণ ব্যাখ্যা করা।",
+          "draft": true,
+          "difficulty": "advanced"
+        }
+      ]
+    },
+    {
+      "itemKey": "m05-i15-quiz-05",
+      "moduleOrder": 5,
+      "itemOrder": 15,
+      "title": "Quiz 05: অ্যাসপেক্ট 了, 过 ও সময়কাল (৯০% গেট)",
+      "passThreshold": 90,
+      "questions": [
+        {
+          "id": "ccbe5138a69f4662-1",
+          "prompt": "“বাম দিক” বোঝাতে কোনটি প্রযোজ্য?",
+          "options": [
+            "左边",
+            "右边",
+            "扫码",
+            "车站"
+          ],
+          "correctIndex": 0,
+          "explanation": "সঠিক নির্বাচন “左边”। এর অর্থ বা কাজ “বাম দিক”।",
+          "skill": "foundation",
+          "topic": "左边",
+          "objective": "আগের পাঠ থেকে “左边” শনাক্ত করতে পারা।",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "ccbe5138a69f4662-2",
+          "prompt": "“ডান দিক” বোঝাতে কোনটি প্রযোজ্য?",
+          "options": [
+            "地铁",
+            "右边",
+            "车站",
+            "左边"
+          ],
+          "correctIndex": 1,
+          "explanation": "সঠিক নির্বাচন “右边”। এর অর্থ বা কাজ “ডান দিক”।",
+          "skill": "foundation",
+          "topic": "右边",
+          "objective": "আগের পাঠ থেকে “右边” শনাক্ত করতে পারা।",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "ccbe5138a69f4662-3",
+          "prompt": "“পাতালরেল” বোঝাতে কোনটি প্রযোজ্য?",
+          "options": [
+            "扫码",
+            "左边",
+            "地铁",
+            "右边"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “地铁”। এর অর্থ বা কাজ “পাতালরেল”।",
+          "skill": "foundation",
+          "topic": "地铁",
+          "objective": "আগের পাঠ থেকে “地铁” শনাক্ত করতে পারা।",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "ccbe5138a69f4662-4",
+          "prompt": "“কোড স্ক্যান করা” বোঝাতে কোনটি প্রযোজ্য?",
+          "options": [
+            "车站",
+            "右边",
+            "地铁",
+            "扫码"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “扫码”। এর অর্থ বা কাজ “কোড স্ক্যান করা”।",
+          "skill": "foundation",
+          "topic": "扫码",
+          "objective": "আগের পাঠ থেকে “扫码” শনাক্ত করতে পারা।",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "ccbe5138a69f4662-5",
+          "prompt": "কোন রূপটি “আমি আগে গিয়েছি (অভিজ্ঞতা)” প্রকাশ করে?",
+          "options": [
+            "我去过",
+            "我吃了饭",
+            "正在",
+            "已经"
+          ],
+          "correctIndex": 0,
+          "explanation": "সঠিক নির্বাচন “我去过”। এর অর্থ বা কাজ “আমি আগে গিয়েছি (অভিজ্ঞতা)”।",
+          "skill": "concept",
+          "topic": "我去过",
+          "objective": "প্রসঙ্গে “我去过” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "ccbe5138a69f4662-6",
+          "prompt": "কোন রূপটি “আমি খাবার খেয়েছি” প্রকাশ করে?",
+          "options": [
+            "两年",
+            "我吃了饭",
+            "已经",
+            "我去过"
+          ],
+          "correctIndex": 1,
+          "explanation": "সঠিক নির্বাচন “我吃了饭”। এর অর্থ বা কাজ “আমি খাবার খেয়েছি”।",
+          "skill": "concept",
+          "topic": "我吃了饭",
+          "objective": "প্রসঙ্গে “我吃了饭” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "ccbe5138a69f4662-7",
+          "prompt": "কোন রূপটি “দুই বছর” প্রকাশ করে?",
+          "options": [
+            "正在",
+            "我去过",
+            "两年",
+            "我吃了饭"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “两年”। এর অর্থ বা কাজ “দুই বছর”।",
+          "skill": "concept",
+          "topic": "两年",
+          "objective": "প্রসঙ্গে “两年” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "ccbe5138a69f4662-8",
+          "prompt": "কোন রূপটি “এখন চলছে” প্রকাশ করে?",
+          "options": [
+            "已经",
+            "我吃了饭",
+            "两年",
+            "正在"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “正在”। এর অর্থ বা কাজ “এখন চলছে”।",
+          "skill": "concept",
+          "topic": "正在",
+          "objective": "প্রসঙ্গে “正在” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "ccbe5138a69f4662-9",
+          "prompt": "কোন রূপটি “ইতিমধ্যে” প্রকাশ করে?",
+          "options": [
+            "已经",
+            "我去过",
+            "两年",
+            "正在"
+          ],
+          "correctIndex": 0,
+          "explanation": "সঠিক নির্বাচন “已经”। এর অর্থ বা কাজ “ইতিমধ্যে”।",
+          "skill": "concept",
+          "topic": "已经",
+          "objective": "প্রসঙ্গে “已经” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "ccbe5138a69f4662-10",
+          "prompt": "আগে বেইজিং যাওয়ার অভিজ্ঞতা বলুন। ___北京。 কোনটি বেছে নেবেন?",
+          "options": [
+            "我吃了饭",
+            "我去过",
+            "正在",
+            "已经"
+          ],
+          "correctIndex": 1,
+          "explanation": "সঠিক নির্বাচন “我去过”। এর অর্থ বা কাজ “আমি আগে গিয়েছি (অভিজ্ঞতা)”।",
+          "skill": "application",
+          "topic": "我去过",
+          "objective": "পরিস্থিতি অনুযায়ী “我去过” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "ccbe5138a69f4662-11",
+          "prompt": "খাওয়া শেষ হয়েছে জানান। কোনটি বেছে নেবেন?",
+          "options": [
+            "两年",
+            "已经",
+            "我吃了饭",
+            "我去过"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “我吃了饭”। এর অর্থ বা কাজ “আমি খাবার খেয়েছি”।",
+          "skill": "application",
+          "topic": "我吃了饭",
+          "objective": "পরিস্থিতি অনুযায়ী “我吃了饭” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "ccbe5138a69f4662-12",
+          "prompt": "২৪ মাসের সমান সময় বলুন। কোনটি বেছে নেবেন?",
+          "options": [
+            "正在",
+            "我去过",
+            "我吃了饭",
+            "两年"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “两年”। এর অর্থ বা কাজ “দুই বছর”।",
+          "skill": "application",
+          "topic": "两年",
+          "objective": "পরিস্থিতি অনুযায়ী “两年” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "ccbe5138a69f4662-13",
+          "prompt": "কাজটি এই মুহূর্তে হচ্ছে। 他___看书。 কোনটি বেছে নেবেন?",
+          "options": [
+            "正在",
+            "已经",
+            "我吃了饭",
+            "两年"
+          ],
+          "correctIndex": 0,
+          "explanation": "সঠিক নির্বাচন “正在”। এর অর্থ বা কাজ “এখন চলছে”।",
+          "skill": "application",
+          "topic": "正在",
+          "objective": "পরিস্থিতি অনুযায়ী “正在” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "ccbe5138a69f4662-14",
+          "prompt": "কাজটি এর মধ্যেই শেষ। 他___到了。 কোনটি বেছে নেবেন?",
+          "options": [
+            "我去过",
+            "已经",
+            "两年",
+            "正在"
+          ],
+          "correctIndex": 1,
+          "explanation": "সঠিক নির্বাচন “已经”। এর অর্থ বা কাজ “ইতিমধ্যে”।",
+          "skill": "application",
+          "topic": "已经",
+          "objective": "পরিস্থিতি অনুযায়ী “已经” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "ccbe5138a69f4662-15",
+          "prompt": "ডান দিকের বিপরীত দিক দেখান। কোনটি বেছে নেবেন?",
+          "options": [
+            "右边",
+            "扫码",
+            "左边",
+            "车站"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “左边”। এর অর্থ বা কাজ “বাম দিক”।",
+          "skill": "scenario",
+          "topic": "左边",
+          "objective": "পরিস্থিতি অনুযায়ী “左边” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "ccbe5138a69f4662-16",
+          "prompt": "বাম দিকের বিপরীত দিক দেখান। কোনটি বেছে নেবেন?",
+          "options": [
+            "地铁",
+            "车站",
+            "左边",
+            "右边"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “右边”। এর অর্থ বা কাজ “ডান দিক”।",
+          "skill": "scenario",
+          "topic": "右边",
+          "objective": "পরিস্থিতি অনুযায়ী “右边” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "ccbe5138a69f4662-17",
+          "prompt": "ভূগর্ভস্থ নগর রেল বেছে নিন। কোনটি বেছে নেবেন?",
+          "options": [
+            "地铁",
+            "扫码",
+            "左边",
+            "右边"
+          ],
+          "correctIndex": 0,
+          "explanation": "সঠিক নির্বাচন “地铁”। এর অর্থ বা কাজ “পাতালরেল”।",
+          "skill": "scenario",
+          "topic": "地铁",
+          "objective": "পরিস্থিতি অনুযায়ী “地铁” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "ccbe5138a69f4662-18",
+          "prompt": "ফোনে QR কোড পড়ে মূল্য দিন। কোনটি বেছে নেবেন?",
+          "options": [
+            "车站",
+            "扫码",
+            "右边",
+            "地铁"
+          ],
+          "correctIndex": 1,
+          "explanation": "সঠিক নির্বাচন “扫码”। এর অর্থ বা কাজ “কোড স্ক্যান করা”।",
+          "skill": "scenario",
+          "topic": "扫码",
+          "objective": "পরিস্থিতি অনুযায়ী “扫码” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "ccbe5138a69f4662-19",
+          "prompt": "“他已经吃了饭，现在正在看书” অনুযায়ী সে এখন কী করছে?",
+          "options": [
+            "বই পড়ছে",
+            "খাবার খাচ্ছে",
+            "রান্না করছে"
+          ],
+          "correctIndex": 0,
+          "explanation": "খাওয়ার কাজ শেষ হয়েছে। 正在 এখন চলমান পড়ার কাজটি নির্দেশ করে।",
+          "skill": "advanced",
+          "topic": "চলমান কাজ",
+          "objective": "নতুন প্রসঙ্গে “চলমান কাজ” প্রয়োগ করে সিদ্ধান্তের কারণ ব্যাখ্যা করা।",
+          "draft": true,
+          "difficulty": "advanced"
+        },
+        {
+          "id": "ccbe5138a69f4662-20",
+          "prompt": "‘我没去过上海’ থেকে কী বোঝা যায়?",
+          "options": [
+            "এখন সাংহাই যাচ্ছি",
+            "কখনো সাংহাই যাইনি",
+            "সাংহাই যেতে চাই"
+          ],
+          "correctIndex": 1,
+          "explanation": "没 এবং 过 মিলে পূর্ব অভিজ্ঞতার অনুপস্থিতি বোঝায়।",
+          "skill": "advanced",
+          "topic": "অভিজ্ঞতা",
+          "objective": "নতুন প্রসঙ্গে “অভিজ্ঞতা” প্রয়োগ করে সিদ্ধান্তের কারণ ব্যাখ্যা করা।",
+          "draft": true,
+          "difficulty": "advanced"
+        }
+      ]
+    },
+    {
+      "itemKey": "m06-i17-quiz-06",
+      "moduleOrder": 6,
+      "itemOrder": 17,
+      "title": "Quiz 06: 的 মডিফায়ার, বর্ণনা ও ডাক্তার দেখানো (৯০% গেট)",
+      "passThreshold": 90,
+      "questions": [
+        {
+          "id": "c7a656d70a5cd36d-1",
+          "prompt": "“আমি আগে গিয়েছি (অভিজ্ঞতা)” বোঝাতে কোনটি প্রযোজ্য?",
+          "options": [
+            "我吃了饭",
+            "正在",
+            "已经",
+            "我去过"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “我去过”। এর অর্থ বা কাজ “আমি আগে গিয়েছি (অভিজ্ঞতা)”।",
+          "skill": "foundation",
+          "topic": "我去过",
+          "objective": "আগের পাঠ থেকে “我去过” শনাক্ত করতে পারা।",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "c7a656d70a5cd36d-2",
+          "prompt": "“আমি খাবার খেয়েছি” বোঝাতে কোনটি প্রযোজ্য?",
+          "options": [
+            "我吃了饭",
+            "两年",
+            "已经",
+            "我去过"
+          ],
+          "correctIndex": 0,
+          "explanation": "সঠিক নির্বাচন “我吃了饭”। এর অর্থ বা কাজ “আমি খাবার খেয়েছি”।",
+          "skill": "foundation",
+          "topic": "我吃了饭",
+          "objective": "আগের পাঠ থেকে “我吃了饭” শনাক্ত করতে পারা।",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "c7a656d70a5cd36d-3",
+          "prompt": "“দুই বছর” বোঝাতে কোনটি প্রযোজ্য?",
+          "options": [
+            "正在",
+            "两年",
+            "我去过",
+            "我吃了饭"
+          ],
+          "correctIndex": 1,
+          "explanation": "সঠিক নির্বাচন “两年”। এর অর্থ বা কাজ “দুই বছর”।",
+          "skill": "foundation",
+          "topic": "两年",
+          "objective": "আগের পাঠ থেকে “两年” শনাক্ত করতে পারা।",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "c7a656d70a5cd36d-4",
+          "prompt": "“এখন চলছে” বোঝাতে কোনটি প্রযোজ্য?",
+          "options": [
+            "已经",
+            "我吃了饭",
+            "正在",
+            "两年"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “正在”। এর অর্থ বা কাজ “এখন চলছে”।",
+          "skill": "foundation",
+          "topic": "正在",
+          "objective": "আগের পাঠ থেকে “正在” শনাক্ত করতে পারা।",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "c7a656d70a5cd36d-5",
+          "prompt": "কোন রূপটি “আমার বই” প্রকাশ করে?",
+          "options": [
+            "红色的车",
+            "头疼",
+            "医院",
+            "我的书"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “我的书”। এর অর্থ বা কাজ “আমার বই”।",
+          "skill": "concept",
+          "topic": "我的书",
+          "objective": "প্রসঙ্গে “我的书” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "c7a656d70a5cd36d-6",
+          "prompt": "কোন রূপটি “লাল গাড়ি” প্রকাশ করে?",
+          "options": [
+            "红色的车",
+            "医生",
+            "医院",
+            "我的书"
+          ],
+          "correctIndex": 0,
+          "explanation": "সঠিক নির্বাচন “红色的车”। এর অর্থ বা কাজ “লাল গাড়ি”।",
+          "skill": "concept",
+          "topic": "红色的车",
+          "objective": "প্রসঙ্গে “红色的车” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "c7a656d70a5cd36d-7",
+          "prompt": "কোন রূপটি “চিকিৎসক” প্রকাশ করে?",
+          "options": [
+            "头疼",
+            "医生",
+            "我的书",
+            "红色的车"
+          ],
+          "correctIndex": 1,
+          "explanation": "সঠিক নির্বাচন “医生”। এর অর্থ বা কাজ “চিকিৎসক”।",
+          "skill": "concept",
+          "topic": "医生",
+          "objective": "প্রসঙ্গে “医生” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "c7a656d70a5cd36d-8",
+          "prompt": "কোন রূপটি “মাথাব্যথা” প্রকাশ করে?",
+          "options": [
+            "医院",
+            "红色的车",
+            "头疼",
+            "医生"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “头疼”। এর অর্থ বা কাজ “মাথাব্যথা”।",
+          "skill": "concept",
+          "topic": "头疼",
+          "objective": "প্রসঙ্গে “头疼” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "c7a656d70a5cd36d-9",
+          "prompt": "কোন রূপটি “হাসপাতাল” প্রকাশ করে?",
+          "options": [
+            "我的书",
+            "医生",
+            "头疼",
+            "医院"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “医院”। এর অর্থ বা কাজ “হাসপাতাল”।",
+          "skill": "concept",
+          "topic": "医院",
+          "objective": "প্রসঙ্গে “医院” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "c7a656d70a5cd36d-10",
+          "prompt": "বইটি আমার নিজের। কোনটি বেছে নেবেন?",
+          "options": [
+            "我的书",
+            "红色的车",
+            "头疼",
+            "医院"
+          ],
+          "correctIndex": 0,
+          "explanation": "সঠিক নির্বাচন “我的书”। এর অর্থ বা কাজ “আমার বই”।",
+          "skill": "application",
+          "topic": "我的书",
+          "objective": "পরিস্থিতি অনুযায়ী “我的书” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "c7a656d70a5cd36d-11",
+          "prompt": "গাড়িটির রং লাল। কোনটি বেছে নেবেন?",
+          "options": [
+            "医生",
+            "红色的车",
+            "医院",
+            "我的书"
+          ],
+          "correctIndex": 1,
+          "explanation": "সঠিক নির্বাচন “红色的车”। এর অর্থ বা কাজ “লাল গাড়ি”।",
+          "skill": "application",
+          "topic": "红色的车",
+          "objective": "পরিস্থিতি অনুযায়ী “红色的车” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "c7a656d70a5cd36d-12",
+          "prompt": "যিনি রোগী দেখেন তাঁকে ডাকুন। কোনটি বেছে নেবেন?",
+          "options": [
+            "头疼",
+            "我的书",
+            "医生",
+            "红色的车"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “医生”। এর অর্থ বা কাজ “চিকিৎসক”।",
+          "skill": "application",
+          "topic": "医生",
+          "objective": "পরিস্থিতি অনুযায়ী “医生” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "c7a656d70a5cd36d-13",
+          "prompt": "মাথায় ব্যথার কথা জানান। কোনটি বেছে নেবেন?",
+          "options": [
+            "医院",
+            "红色的车",
+            "医生",
+            "头疼"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “头疼”। এর অর্থ বা কাজ “মাথাব্যথা”।",
+          "skill": "application",
+          "topic": "头疼",
+          "objective": "পরিস্থিতি অনুযায়ী “头疼” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "c7a656d70a5cd36d-14",
+          "prompt": "চিকিৎসার জন্য যে প্রতিষ্ঠানে যাবেন সেটি বলুন। কোনটি বেছে নেবেন?",
+          "options": [
+            "医院",
+            "我的书",
+            "医生",
+            "头疼"
+          ],
+          "correctIndex": 0,
+          "explanation": "সঠিক নির্বাচন “医院”। এর অর্থ বা কাজ “হাসপাতাল”।",
+          "skill": "application",
+          "topic": "医院",
+          "objective": "পরিস্থিতি অনুযায়ী “医院” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "c7a656d70a5cd36d-15",
+          "prompt": "আগে বেইজিং যাওয়ার অভিজ্ঞতা বলুন। ___北京。 কোনটি বেছে নেবেন?",
+          "options": [
+            "我吃了饭",
+            "我去过",
+            "正在",
+            "已经"
+          ],
+          "correctIndex": 1,
+          "explanation": "সঠিক নির্বাচন “我去过”। এর অর্থ বা কাজ “আমি আগে গিয়েছি (অভিজ্ঞতা)”।",
+          "skill": "scenario",
+          "topic": "我去过",
+          "objective": "পরিস্থিতি অনুযায়ী “我去过” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "c7a656d70a5cd36d-16",
+          "prompt": "খাওয়া শেষ হয়েছে জানান। কোনটি বেছে নেবেন?",
+          "options": [
+            "两年",
+            "已经",
+            "我吃了饭",
+            "我去过"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “我吃了饭”। এর অর্থ বা কাজ “আমি খাবার খেয়েছি”।",
+          "skill": "scenario",
+          "topic": "我吃了饭",
+          "objective": "পরিস্থিতি অনুযায়ী “我吃了饭” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "c7a656d70a5cd36d-17",
+          "prompt": "২৪ মাসের সমান সময় বলুন। কোনটি বেছে নেবেন?",
+          "options": [
+            "正在",
+            "我去过",
+            "我吃了饭",
+            "两年"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “两年”। এর অর্থ বা কাজ “দুই বছর”।",
+          "skill": "scenario",
+          "topic": "两年",
+          "objective": "পরিস্থিতি অনুযায়ী “两年” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "c7a656d70a5cd36d-18",
+          "prompt": "কাজটি এই মুহূর্তে হচ্ছে। 他___看书。 কোনটি বেছে নেবেন?",
+          "options": [
+            "正在",
+            "已经",
+            "我吃了饭",
+            "两年"
+          ],
+          "correctIndex": 0,
+          "explanation": "সঠিক নির্বাচন “正在”। এর অর্থ বা কাজ “এখন চলছে”।",
+          "skill": "scenario",
+          "topic": "正在",
+          "objective": "পরিস্থিতি অনুযায়ী “正在” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "c7a656d70a5cd36d-19",
+          "prompt": "“我妹妹头疼，妈妈带她去医院” বাক্যে কার মাথাব্যথা?",
+          "options": [
+            "বক্তার মায়ের",
+            "বক্তার ছোট বোনের",
+            "বক্তার নিজের"
+          ],
+          "correctIndex": 1,
+          "explanation": "প্রথম অংশের কর্তা 我妹妹। মা তাকে হাসপাতালে নিয়ে যাচ্ছেন।",
+          "skill": "advanced",
+          "topic": "স্বাস্থ্যবিষয়ক পাঠ",
+          "objective": "নতুন প্রসঙ্গে “স্বাস্থ্যবিষয়ক পাঠ” প্রয়োগ করে সিদ্ধান্তের কারণ ব্যাখ্যা করা।",
+          "draft": true,
+          "difficulty": "advanced"
+        },
+        {
+          "id": "c7a656d70a5cd36d-20",
+          "prompt": "‘她的医生’ বলতে কাকে বোঝায়?",
+          "options": [
+            "তিনি চিকিৎসক",
+            "আমার চিকিৎসক",
+            "তার চিকিৎসক"
+          ],
+          "correctIndex": 2,
+          "explanation": "的 এখানে চিকিৎসকের সঙ্গে সর্বনামটির সম্পর্ক নির্দেশ করে।",
+          "skill": "advanced",
+          "topic": "সম্বন্ধসূচক 的",
+          "objective": "নতুন প্রসঙ্গে “সম্বন্ধসূচক 的” প্রয়োগ করে সিদ্ধান্তের কারণ ব্যাখ্যা করা।",
+          "draft": true,
+          "difficulty": "advanced"
+        }
+      ]
+    },
+    {
+      "itemKey": "m07-i15-quiz-07",
+      "moduleOrder": 7,
+      "itemOrder": 15,
+      "title": "Quiz 07: কমপ্লিমেন্ট ও মোডাল ক্রিয়া (৯০% গেট)",
+      "passThreshold": 90,
+      "questions": [
+        {
+          "id": "2a33edea58961d2c-1",
+          "prompt": "“আমার বই” বোঝাতে কোনটি প্রযোজ্য?",
+          "options": [
+            "红色的车",
+            "头疼",
+            "我的书",
+            "医院"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “我的书”। এর অর্থ বা কাজ “আমার বই”।",
+          "skill": "foundation",
+          "topic": "我的书",
+          "objective": "আগের পাঠ থেকে “我的书” শনাক্ত করতে পারা।",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "2a33edea58961d2c-2",
+          "prompt": "“লাল গাড়ি” বোঝাতে কোনটি প্রযোজ্য?",
+          "options": [
+            "医生",
+            "医院",
+            "我的书",
+            "红色的车"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “红色的车”। এর অর্থ বা কাজ “লাল গাড়ি”।",
+          "skill": "foundation",
+          "topic": "红色的车",
+          "objective": "আগের পাঠ থেকে “红色的车” শনাক্ত করতে পারা।",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "2a33edea58961d2c-3",
+          "prompt": "“চিকিৎসক” বোঝাতে কোনটি প্রযোজ্য?",
+          "options": [
+            "医生",
+            "头疼",
+            "我的书",
+            "红色的车"
+          ],
+          "correctIndex": 0,
+          "explanation": "সঠিক নির্বাচন “医生”। এর অর্থ বা কাজ “চিকিৎসক”।",
+          "skill": "foundation",
+          "topic": "医生",
+          "objective": "আগের পাঠ থেকে “医生” শনাক্ত করতে পারা।",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "2a33edea58961d2c-4",
+          "prompt": "“মাথাব্যথা” বোঝাতে কোনটি প্রযোজ্য?",
+          "options": [
+            "医院",
+            "头疼",
+            "红色的车",
+            "医生"
+          ],
+          "correctIndex": 1,
+          "explanation": "সঠিক নির্বাচন “头疼”। এর অর্থ বা কাজ “মাথাব্যথা”।",
+          "skill": "foundation",
+          "topic": "头疼",
+          "objective": "আগের পাঠ থেকে “头疼” শনাক্ত করতে পারা।",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "2a33edea58961d2c-5",
+          "prompt": "কোন রূপটি “শুনে বোঝা” প্রকাশ করে?",
+          "options": [
+            "看完",
+            "可以",
+            "听懂",
+            "应该"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “听懂”। এর অর্থ বা কাজ “শুনে বোঝা”।",
+          "skill": "concept",
+          "topic": "听懂",
+          "objective": "প্রসঙ্গে “听懂” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "2a33edea58961d2c-6",
+          "prompt": "কোন রূপটি “দেখা শেষ করা” প্রকাশ করে?",
+          "options": [
+            "找到",
+            "应该",
+            "听懂",
+            "看完"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “看完”। এর অর্থ বা কাজ “দেখা শেষ করা”।",
+          "skill": "concept",
+          "topic": "看完",
+          "objective": "প্রসঙ্গে “看完” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "2a33edea58961d2c-7",
+          "prompt": "কোন রূপটি “খুঁজে পাওয়া” প্রকাশ করে?",
+          "options": [
+            "找到",
+            "可以",
+            "听懂",
+            "看完"
+          ],
+          "correctIndex": 0,
+          "explanation": "সঠিক নির্বাচন “找到”। এর অর্থ বা কাজ “খুঁজে পাওয়া”।",
+          "skill": "concept",
+          "topic": "找到",
+          "objective": "প্রসঙ্গে “找到” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "2a33edea58961d2c-8",
+          "prompt": "কোন রূপটি “অনুমতি আছে” প্রকাশ করে?",
+          "options": [
+            "应该",
+            "可以",
+            "看完",
+            "找到"
+          ],
+          "correctIndex": 1,
+          "explanation": "সঠিক নির্বাচন “可以”। এর অর্থ বা কাজ “অনুমতি আছে”।",
+          "skill": "concept",
+          "topic": "可以",
+          "objective": "প্রসঙ্গে “可以” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "2a33edea58961d2c-9",
+          "prompt": "কোন রূপটি “উচিত” প্রকাশ করে?",
+          "options": [
+            "听懂",
+            "找到",
+            "应该",
+            "可以"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “应该”। এর অর্থ বা কাজ “উচিত”।",
+          "skill": "concept",
+          "topic": "应该",
+          "objective": "প্রসঙ্গে “应该” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "2a33edea58961d2c-10",
+          "prompt": "শব্দ শোনার পাশাপাশি অর্থও বুঝেছেন। কোনটি বেছে নেবেন?",
+          "options": [
+            "看完",
+            "可以",
+            "应该",
+            "听懂"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “听懂”। এর অর্থ বা কাজ “শুনে বোঝা”।",
+          "skill": "application",
+          "topic": "听懂",
+          "objective": "পরিস্থিতি অনুযায়ী “听懂” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "2a33edea58961d2c-11",
+          "prompt": "সিনেমাটি পুরো দেখে ফেলেছেন। কোনটি বেছে নেবেন?",
+          "options": [
+            "看完",
+            "找到",
+            "应该",
+            "听懂"
+          ],
+          "correctIndex": 0,
+          "explanation": "সঠিক নির্বাচন “看完”। এর অর্থ বা কাজ “দেখা শেষ করা”।",
+          "skill": "application",
+          "topic": "看完",
+          "objective": "পরিস্থিতি অনুযায়ী “看完” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "2a33edea58961d2c-12",
+          "prompt": "হারানো চাবিটি খুঁজে পেয়েছেন। কোনটি বেছে নেবেন?",
+          "options": [
+            "可以",
+            "找到",
+            "听懂",
+            "看完"
+          ],
+          "correctIndex": 1,
+          "explanation": "সঠিক নির্বাচন “找到”। এর অর্থ বা কাজ “খুঁজে পাওয়া”।",
+          "skill": "application",
+          "topic": "找到",
+          "objective": "পরিস্থিতি অনুযায়ী “找到” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "2a33edea58961d2c-13",
+          "prompt": "ভিতরে ঢোকার অনুমতি চান। 我___进去吗？ কোনটি বেছে নেবেন?",
+          "options": [
+            "应该",
+            "看完",
+            "可以",
+            "找到"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “可以”। এর অর্থ বা কাজ “অনুমতি আছে”।",
+          "skill": "application",
+          "topic": "可以",
+          "objective": "পরিস্থিতি অনুযায়ী “可以” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "2a33edea58961d2c-14",
+          "prompt": "কর্তব্য বোঝান। 你___休息。 কোনটি বেছে নেবেন?",
+          "options": [
+            "听懂",
+            "找到",
+            "可以",
+            "应该"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “应该”। এর অর্থ বা কাজ “উচিত”।",
+          "skill": "application",
+          "topic": "应该",
+          "objective": "পরিস্থিতি অনুযায়ী “应该” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "2a33edea58961d2c-15",
+          "prompt": "বইটি আমার নিজের। কোনটি বেছে নেবেন?",
+          "options": [
+            "我的书",
+            "红色的车",
+            "头疼",
+            "医院"
+          ],
+          "correctIndex": 0,
+          "explanation": "সঠিক নির্বাচন “我的书”। এর অর্থ বা কাজ “আমার বই”।",
+          "skill": "scenario",
+          "topic": "我的书",
+          "objective": "পরিস্থিতি অনুযায়ী “我的书” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "2a33edea58961d2c-16",
+          "prompt": "গাড়িটির রং লাল। কোনটি বেছে নেবেন?",
+          "options": [
+            "医生",
+            "红色的车",
+            "医院",
+            "我的书"
+          ],
+          "correctIndex": 1,
+          "explanation": "সঠিক নির্বাচন “红色的车”। এর অর্থ বা কাজ “লাল গাড়ি”।",
+          "skill": "scenario",
+          "topic": "红色的车",
+          "objective": "পরিস্থিতি অনুযায়ী “红色的车” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "2a33edea58961d2c-17",
+          "prompt": "যিনি রোগী দেখেন তাঁকে ডাকুন। কোনটি বেছে নেবেন?",
+          "options": [
+            "头疼",
+            "我的书",
+            "医生",
+            "红色的车"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “医生”। এর অর্থ বা কাজ “চিকিৎসক”।",
+          "skill": "scenario",
+          "topic": "医生",
+          "objective": "পরিস্থিতি অনুযায়ী “医生” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "2a33edea58961d2c-18",
+          "prompt": "মাথায় ব্যথার কথা জানান। কোনটি বেছে নেবেন?",
+          "options": [
+            "医院",
+            "红色的车",
+            "医生",
+            "头疼"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “头疼”। এর অর্থ বা কাজ “মাথাব্যথা”।",
+          "skill": "scenario",
+          "topic": "头疼",
+          "objective": "পরিস্থিতি অনুযায়ী “头疼” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "2a33edea58961d2c-19",
+          "prompt": "“我看完了书，但是没找到答案” থেকে কোন সিদ্ধান্তটি ঠিক?",
+          "options": [
+            "বই পড়া শেষ, উত্তর মেলেনি",
+            "পড়া অসম্পূর্ণ, উত্তর মিলেছে",
+            "বই পাওয়া যায়নি"
+          ],
+          "correctIndex": 0,
+          "explanation": "看完 কাজ শেষ হওয়া বোঝায়। 没找到 উত্তর খুঁজে না পাওয়া নির্দেশ করে।",
+          "skill": "advanced",
+          "topic": "ফলসূচক ক্রিয়া",
+          "objective": "নতুন প্রসঙ্গে “ফলসূচক ক্রিয়া” প্রয়োগ করে সিদ্ধান্তের কারণ ব্যাখ্যা করা।",
+          "draft": true,
+          "difficulty": "advanced"
+        },
+        {
+          "id": "2a33edea58961d2c-20",
+          "prompt": "‘我没听懂’ কথাটির সবচেয়ে কাছের অর্থ কোনটি?",
+          "options": [
+            "শোনা নিষেধ",
+            "শুনে বুঝিনি",
+            "শুনতে চাই না"
+          ],
+          "correctIndex": 1,
+          "explanation": "懂 ফলবাচক অংশ। এখানে বোঝার ফল অর্জিত হয়নি।",
+          "skill": "advanced",
+          "topic": "বোঝার ফল",
+          "objective": "নতুন প্রসঙ্গে “বোঝার ফল” প্রয়োগ করে সিদ্ধান্তের কারণ ব্যাখ্যা করা।",
+          "draft": true,
+          "difficulty": "advanced"
+        }
+      ]
+    },
+    {
+      "itemKey": "m08-i17-quiz-08",
+      "moduleOrder": 8,
+      "itemOrder": 17,
+      "title": "Quiz 08: তুলনা, সংযোগ শব্দ ও মতামত (৯০% গেট)",
+      "passThreshold": 90,
+      "questions": [
+        {
+          "id": "124551db15f32d78-1",
+          "prompt": "“শুনে বোঝা” বোঝাতে কোনটি প্রযোজ্য?",
+          "options": [
+            "看完",
+            "可以",
+            "听懂",
+            "应该"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “听懂”। এর অর্থ বা কাজ “শুনে বোঝা”।",
+          "skill": "foundation",
+          "topic": "听懂",
+          "objective": "আগের পাঠ থেকে “听懂” শনাক্ত করতে পারা।",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "124551db15f32d78-2",
+          "prompt": "“দেখা শেষ করা” বোঝাতে কোনটি প্রযোজ্য?",
+          "options": [
+            "找到",
+            "应该",
+            "听懂",
+            "看完"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “看完”। এর অর্থ বা কাজ “দেখা শেষ করা”।",
+          "skill": "foundation",
+          "topic": "看完",
+          "objective": "আগের পাঠ থেকে “看完” শনাক্ত করতে পারা।",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "124551db15f32d78-3",
+          "prompt": "“খুঁজে পাওয়া” বোঝাতে কোনটি প্রযোজ্য?",
+          "options": [
+            "找到",
+            "可以",
+            "听懂",
+            "看完"
+          ],
+          "correctIndex": 0,
+          "explanation": "সঠিক নির্বাচন “找到”। এর অর্থ বা কাজ “খুঁজে পাওয়া”।",
+          "skill": "foundation",
+          "topic": "找到",
+          "objective": "আগের পাঠ থেকে “找到” শনাক্ত করতে পারা।",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "124551db15f32d78-4",
+          "prompt": "“অনুমতি আছে” বোঝাতে কোনটি প্রযোজ্য?",
+          "options": [
+            "应该",
+            "可以",
+            "看完",
+            "找到"
+          ],
+          "correctIndex": 1,
+          "explanation": "সঠিক নির্বাচন “可以”। এর অর্থ বা কাজ “অনুমতি আছে”।",
+          "skill": "foundation",
+          "topic": "可以",
+          "objective": "আগের পাঠ থেকে “可以” শনাক্ত করতে পারা।",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "124551db15f32d78-5",
+          "prompt": "কোন রূপটি “তুলনার চিহ্ন” প্রকাশ করে?",
+          "options": [
+            "但是",
+            "所以",
+            "比",
+            "我觉得"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “比”। এর অর্থ বা কাজ “তুলনার চিহ্ন”।",
+          "skill": "concept",
+          "topic": "比",
+          "objective": "প্রসঙ্গে “比” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "124551db15f32d78-6",
+          "prompt": "কোন রূপটি “কিন্তু” প্রকাশ করে?",
+          "options": [
+            "因为",
+            "我觉得",
+            "比",
+            "但是"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “但是”। এর অর্থ বা কাজ “কিন্তু”।",
+          "skill": "concept",
+          "topic": "但是",
+          "objective": "প্রসঙ্গে “但是” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "124551db15f32d78-7",
+          "prompt": "কোন রূপটি “কারণ” প্রকাশ করে?",
+          "options": [
+            "因为",
+            "所以",
+            "比",
+            "但是"
+          ],
+          "correctIndex": 0,
+          "explanation": "সঠিক নির্বাচন “因为”। এর অর্থ বা কাজ “কারণ”।",
+          "skill": "concept",
+          "topic": "因为",
+          "objective": "প্রসঙ্গে “因为” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "124551db15f32d78-8",
+          "prompt": "কোন রূপটি “তাই” প্রকাশ করে?",
+          "options": [
+            "我觉得",
+            "所以",
+            "但是",
+            "因为"
+          ],
+          "correctIndex": 1,
+          "explanation": "সঠিক নির্বাচন “所以”। এর অর্থ বা কাজ “তাই”।",
+          "skill": "concept",
+          "topic": "所以",
+          "objective": "প্রসঙ্গে “所以” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "124551db15f32d78-9",
+          "prompt": "কোন রূপটি “আমার মনে হয়” প্রকাশ করে?",
+          "options": [
+            "比",
+            "因为",
+            "我觉得",
+            "所以"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “我觉得”। এর অর্থ বা কাজ “আমার মনে হয়”।",
+          "skill": "concept",
+          "topic": "我觉得",
+          "objective": "প্রসঙ্গে “我觉得” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "124551db15f32d78-10",
+          "prompt": "দুই জনের উচ্চতা তুলনা করুন। 他___我高。 কোনটি বেছে নেবেন?",
+          "options": [
+            "但是",
+            "所以",
+            "我觉得",
+            "比"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “比”। এর অর্থ বা কাজ “তুলনার চিহ্ন”।",
+          "skill": "application",
+          "topic": "比",
+          "objective": "পরিস্থিতি অনুযায়ী “比” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "124551db15f32d78-11",
+          "prompt": "বিপরীত বক্তব্য জুড়ুন। কোনটি বেছে নেবেন?",
+          "options": [
+            "但是",
+            "因为",
+            "我觉得",
+            "比"
+          ],
+          "correctIndex": 0,
+          "explanation": "সঠিক নির্বাচন “但是”। এর অর্থ বা কাজ “কিন্তু”।",
+          "skill": "application",
+          "topic": "但是",
+          "objective": "পরিস্থিতি অনুযায়ী “但是” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "124551db15f32d78-12",
+          "prompt": "কারণের অংশ শুরু করুন। কোনটি বেছে নেবেন?",
+          "options": [
+            "所以",
+            "因为",
+            "比",
+            "但是"
+          ],
+          "correctIndex": 1,
+          "explanation": "সঠিক নির্বাচন “因为”। এর অর্থ বা কাজ “কারণ”।",
+          "skill": "application",
+          "topic": "因为",
+          "objective": "পরিস্থিতি অনুযায়ী “因为” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "124551db15f32d78-13",
+          "prompt": "ফলাফলের অংশ শুরু করুন। কোনটি বেছে নেবেন?",
+          "options": [
+            "我觉得",
+            "但是",
+            "所以",
+            "因为"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “所以”। এর অর্থ বা কাজ “তাই”।",
+          "skill": "application",
+          "topic": "所以",
+          "objective": "পরিস্থিতি অনুযায়ী “所以” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "124551db15f32d78-14",
+          "prompt": "ব্যক্তিগত মত জানিয়ে শুরু করুন। কোনটি বেছে নেবেন?",
+          "options": [
+            "比",
+            "因为",
+            "所以",
+            "我觉得"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “我觉得”। এর অর্থ বা কাজ “আমার মনে হয়”।",
+          "skill": "application",
+          "topic": "我觉得",
+          "objective": "পরিস্থিতি অনুযায়ী “我觉得” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "124551db15f32d78-15",
+          "prompt": "শব্দ শোনার পাশাপাশি অর্থও বুঝেছেন। কোনটি বেছে নেবেন?",
+          "options": [
+            "听懂",
+            "看完",
+            "可以",
+            "应该"
+          ],
+          "correctIndex": 0,
+          "explanation": "সঠিক নির্বাচন “听懂”। এর অর্থ বা কাজ “শুনে বোঝা”।",
+          "skill": "scenario",
+          "topic": "听懂",
+          "objective": "পরিস্থিতি অনুযায়ী “听懂” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "124551db15f32d78-16",
+          "prompt": "সিনেমাটি পুরো দেখে ফেলেছেন। কোনটি বেছে নেবেন?",
+          "options": [
+            "找到",
+            "看完",
+            "应该",
+            "听懂"
+          ],
+          "correctIndex": 1,
+          "explanation": "সঠিক নির্বাচন “看完”। এর অর্থ বা কাজ “দেখা শেষ করা”।",
+          "skill": "scenario",
+          "topic": "看完",
+          "objective": "পরিস্থিতি অনুযায়ী “看完” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "124551db15f32d78-17",
+          "prompt": "হারানো চাবিটি খুঁজে পেয়েছেন। কোনটি বেছে নেবেন?",
+          "options": [
+            "可以",
+            "听懂",
+            "找到",
+            "看完"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “找到”। এর অর্থ বা কাজ “খুঁজে পাওয়া”।",
+          "skill": "scenario",
+          "topic": "找到",
+          "objective": "পরিস্থিতি অনুযায়ী “找到” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "124551db15f32d78-18",
+          "prompt": "ভিতরে ঢোকার অনুমতি চান। 我___进去吗？ কোনটি বেছে নেবেন?",
+          "options": [
+            "应该",
+            "看完",
+            "找到",
+            "可以"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “可以”। এর অর্থ বা কাজ “অনুমতি আছে”।",
+          "skill": "scenario",
+          "topic": "可以",
+          "objective": "পরিস্থিতি অনুযায়ী “可以” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "124551db15f32d78-19",
+          "prompt": "“因为下雨，所以比赛取消了” বাক্যে কোনটি কারণ এবং কোনটি ফল?",
+          "options": [
+            "বৃষ্টির কারণে খেলা বাতিল",
+            "খেলা বাতিলের কারণে বৃষ্টি",
+            "বৃষ্টি হলেও খেলা চলছে"
+          ],
+          "correctIndex": 0,
+          "explanation": "因为-এর পরে কারণ ও 所以-এর পরে তার ফল দেওয়া হয়েছে।",
+          "skill": "advanced",
+          "topic": "কারণ ও ফল",
+          "objective": "নতুন প্রসঙ্গে “কারণ ও ফল” প্রয়োগ করে সিদ্ধান্তের কারণ ব্যাখ্যা করা।",
+          "draft": true,
+          "difficulty": "advanced"
+        },
+        {
+          "id": "124551db15f32d78-20",
+          "prompt": "‘小王比小李高，小李比小陈高’ সবচেয়ে লম্বা কে?",
+          "options": [
+            "小李",
+            "小王",
+            "小陈"
+          ],
+          "correctIndex": 1,
+          "explanation": "প্রথম জন দ্বিতীয় জনের চেয়ে আর দ্বিতীয় জন তৃতীয় জনের চেয়ে লম্বা।",
+          "skill": "advanced",
+          "topic": "তুলনা",
+          "objective": "নতুন প্রসঙ্গে “তুলনা” প্রয়োগ করে সিদ্ধান্তের কারণ ব্যাখ্যা করা।",
+          "draft": true,
+          "difficulty": "advanced"
+        }
+      ]
+    },
+    {
+      "itemKey": "m09-i15-quiz-09",
+      "moduleOrder": 9,
+      "itemOrder": 15,
+      "title": "Quiz 09: 把, 被 ও ধারাবাহিক সংযোগ শব্দ (৯০% গেট)",
+      "passThreshold": 90,
+      "questions": [
+        {
+          "id": "342fb6998b1ed720-1",
+          "prompt": "“তুলনার চিহ্ন” বোঝাতে কোনটি প্রযোজ্য?",
+          "options": [
+            "比",
+            "但是",
+            "所以",
+            "我觉得"
+          ],
+          "correctIndex": 0,
+          "explanation": "সঠিক নির্বাচন “比”। এর অর্থ বা কাজ “তুলনার চিহ্ন”।",
+          "skill": "foundation",
+          "topic": "比",
+          "objective": "আগের পাঠ থেকে “比” শনাক্ত করতে পারা।",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "342fb6998b1ed720-2",
+          "prompt": "“কিন্তু” বোঝাতে কোনটি প্রযোজ্য?",
+          "options": [
+            "因为",
+            "但是",
+            "我觉得",
+            "比"
+          ],
+          "correctIndex": 1,
+          "explanation": "সঠিক নির্বাচন “但是”। এর অর্থ বা কাজ “কিন্তু”।",
+          "skill": "foundation",
+          "topic": "但是",
+          "objective": "আগের পাঠ থেকে “但是” শনাক্ত করতে পারা।",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "342fb6998b1ed720-3",
+          "prompt": "“কারণ” বোঝাতে কোনটি প্রযোজ্য?",
+          "options": [
+            "所以",
+            "比",
+            "因为",
+            "但是"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “因为”। এর অর্থ বা কাজ “কারণ”।",
+          "skill": "foundation",
+          "topic": "因为",
+          "objective": "আগের পাঠ থেকে “因为” শনাক্ত করতে পারা।",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "342fb6998b1ed720-4",
+          "prompt": "“তাই” বোঝাতে কোনটি প্রযোজ্য?",
+          "options": [
+            "我觉得",
+            "但是",
+            "因为",
+            "所以"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “所以”। এর অর্থ বা কাজ “তাই”।",
+          "skill": "foundation",
+          "topic": "所以",
+          "objective": "আগের পাঠ থেকে “所以” শনাক্ত করতে পারা।",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "342fb6998b1ed720-5",
+          "prompt": "কোন রূপটি “কর্মবাচ্যের চিহ্ন” প্রকাশ করে?",
+          "options": [
+            "被",
+            "把",
+            "然后",
+            "最后"
+          ],
+          "correctIndex": 0,
+          "explanation": "সঠিক নির্বাচন “被”। এর অর্থ বা কাজ “কর্মবাচ্যের চিহ্ন”।",
+          "skill": "concept",
+          "topic": "被",
+          "objective": "প্রসঙ্গে “被” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "342fb6998b1ed720-6",
+          "prompt": "কোন রূপটি “ক্রিয়ার আগে কর্ম আনার চিহ্ন” প্রকাশ করে?",
+          "options": [
+            "首先",
+            "把",
+            "最后",
+            "被"
+          ],
+          "correctIndex": 1,
+          "explanation": "সঠিক নির্বাচন “把”। এর অর্থ বা কাজ “ক্রিয়ার আগে কর্ম আনার চিহ্ন”।",
+          "skill": "concept",
+          "topic": "把",
+          "objective": "প্রসঙ্গে “把” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "342fb6998b1ed720-7",
+          "prompt": "কোন রূপটি “প্রথমে” প্রকাশ করে?",
+          "options": [
+            "然后",
+            "被",
+            "首先",
+            "把"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “首先”। এর অর্থ বা কাজ “প্রথমে”।",
+          "skill": "concept",
+          "topic": "首先",
+          "objective": "প্রসঙ্গে “首先” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "342fb6998b1ed720-8",
+          "prompt": "কোন রূপটি “তারপর” প্রকাশ করে?",
+          "options": [
+            "最后",
+            "把",
+            "首先",
+            "然后"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “然后”। এর অর্থ বা কাজ “তারপর”।",
+          "skill": "concept",
+          "topic": "然后",
+          "objective": "প্রসঙ্গে “然后” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "342fb6998b1ed720-9",
+          "prompt": "কোন রূপটি “সবশেষে” প্রকাশ করে?",
+          "options": [
+            "最后",
+            "被",
+            "首先",
+            "然后"
+          ],
+          "correctIndex": 0,
+          "explanation": "সঠিক নির্বাচন “最后”। এর অর্থ বা কাজ “সবশেষে”।",
+          "skill": "concept",
+          "topic": "最后",
+          "objective": "প্রসঙ্গে “最后” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "342fb6998b1ed720-10",
+          "prompt": "কর্মবাচ্য লিখুন। 门___他打开了。 কোনটি বেছে নেবেন?",
+          "options": [
+            "把",
+            "被",
+            "然后",
+            "最后"
+          ],
+          "correctIndex": 1,
+          "explanation": "সঠিক নির্বাচন “被”। এর অর্থ বা কাজ “কর্মবাচ্যের চিহ্ন”।",
+          "skill": "application",
+          "topic": "被",
+          "objective": "পরিস্থিতি অনুযায়ী “被” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "342fb6998b1ed720-11",
+          "prompt": "কাজের বস্তু আগে আনুন। 他___门打开了。 কোনটি বেছে নেবেন?",
+          "options": [
+            "首先",
+            "最后",
+            "把",
+            "被"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “把”। এর অর্থ বা কাজ “ক্রিয়ার আগে কর্ম আনার চিহ্ন”।",
+          "skill": "application",
+          "topic": "把",
+          "objective": "পরিস্থিতি অনুযায়ী “把” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "342fb6998b1ed720-12",
+          "prompt": "ধাপগুলোর মধ্যে প্রথমটি শুরু করুন। কোনটি বেছে নেবেন?",
+          "options": [
+            "然后",
+            "被",
+            "把",
+            "首先"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “首先”। এর অর্থ বা কাজ “প্রথমে”।",
+          "skill": "application",
+          "topic": "首先",
+          "objective": "পরিস্থিতি অনুযায়ী “首先” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "342fb6998b1ed720-13",
+          "prompt": "প্রথম ধাপের পরের ধাপটি বলুন। কোনটি বেছে নেবেন?",
+          "options": [
+            "然后",
+            "最后",
+            "把",
+            "首先"
+          ],
+          "correctIndex": 0,
+          "explanation": "সঠিক নির্বাচন “然后”। এর অর্থ বা কাজ “তারপর”।",
+          "skill": "application",
+          "topic": "然后",
+          "objective": "পরিস্থিতি অনুযায়ী “然后” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "342fb6998b1ed720-14",
+          "prompt": "সব কাজের শেষ ধাপটি জানান। কোনটি বেছে নেবেন?",
+          "options": [
+            "被",
+            "最后",
+            "首先",
+            "然后"
+          ],
+          "correctIndex": 1,
+          "explanation": "সঠিক নির্বাচন “最后”। এর অর্থ বা কাজ “সবশেষে”।",
+          "skill": "application",
+          "topic": "最后",
+          "objective": "পরিস্থিতি অনুযায়ী “最后” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "342fb6998b1ed720-15",
+          "prompt": "দুই জনের উচ্চতা তুলনা করুন। 他___我高。 কোনটি বেছে নেবেন?",
+          "options": [
+            "但是",
+            "所以",
+            "比",
+            "我觉得"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “比”। এর অর্থ বা কাজ “তুলনার চিহ্ন”।",
+          "skill": "scenario",
+          "topic": "比",
+          "objective": "পরিস্থিতি অনুযায়ী “比” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "342fb6998b1ed720-16",
+          "prompt": "বিপরীত বক্তব্য জুড়ুন। কোনটি বেছে নেবেন?",
+          "options": [
+            "因为",
+            "我觉得",
+            "比",
+            "但是"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “但是”। এর অর্থ বা কাজ “কিন্তু”।",
+          "skill": "scenario",
+          "topic": "但是",
+          "objective": "পরিস্থিতি অনুযায়ী “但是” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "342fb6998b1ed720-17",
+          "prompt": "কারণের অংশ শুরু করুন। কোনটি বেছে নেবেন?",
+          "options": [
+            "因为",
+            "所以",
+            "比",
+            "但是"
+          ],
+          "correctIndex": 0,
+          "explanation": "সঠিক নির্বাচন “因为”। এর অর্থ বা কাজ “কারণ”।",
+          "skill": "scenario",
+          "topic": "因为",
+          "objective": "পরিস্থিতি অনুযায়ী “因为” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "342fb6998b1ed720-18",
+          "prompt": "ফলাফলের অংশ শুরু করুন। কোনটি বেছে নেবেন?",
+          "options": [
+            "我觉得",
+            "所以",
+            "但是",
+            "因为"
+          ],
+          "correctIndex": 1,
+          "explanation": "সঠিক নির্বাচন “所以”। এর অর্থ বা কাজ “তাই”।",
+          "skill": "scenario",
+          "topic": "所以",
+          "objective": "পরিস্থিতি অনুযায়ী “所以” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "342fb6998b1ed720-19",
+          "prompt": "“小王把门关上了” বাক্যের অর্থ অপরিবর্তিত রেখে দরজাকে সামনে আনলে কোনটি ঠিক?",
+          "options": [
+            "小王被门关上了",
+            "门被小王关上了",
+            "门被小王打开了"
+          ],
+          "correctIndex": 1,
+          "explanation": "প্রভাবিত বস্তু 门 প্রথমে বসে। 被-এর পরে কর্তা 小王 এবং বন্ধ করার ক্রিয়া থাকে।",
+          "skill": "advanced",
+          "topic": "কর্মবাচ্য",
+          "objective": "নতুন প্রসঙ্গে “কর্মবাচ্য” প্রয়োগ করে সিদ্ধান্তের কারণ ব্যাখ্যা করা।",
+          "draft": true,
+          "difficulty": "advanced"
+        },
+        {
+          "id": "342fb6998b1ed720-20",
+          "prompt": "‘他把书放在桌上了’ বই এখন কোথায়?",
+          "options": [
+            "ব্যাগে",
+            "মেঝেতে",
+            "টেবিলের ওপর"
+          ],
+          "correctIndex": 2,
+          "explanation": "放在-এর পর 桌上 গন্তব্য জানায়।",
+          "skill": "advanced",
+          "topic": "কাজের ফল",
+          "objective": "নতুন প্রসঙ্গে “কাজের ফল” প্রয়োগ করে সিদ্ধান্তের কারণ ব্যাখ্যা করা।",
+          "draft": true,
+          "difficulty": "advanced"
+        }
+      ]
+    },
+    {
+      "itemKey": "m10-i17-quiz-10",
+      "moduleOrder": 10,
+      "itemOrder": 17,
+      "title": "Quiz 10: কর্মক্ষেত্র/বিশ্ববিদ্যালয়ের পিচ ও আনুষ্ঠানিক বার্তা (৯০% গেট)",
+      "passThreshold": 90,
+      "questions": [
+        {
+          "id": "71e0c297e13f586e-1",
+          "prompt": "“কর্মবাচ্যের চিহ্ন” বোঝাতে কোনটি প্রযোজ্য?",
+          "options": [
+            "把",
+            "被",
+            "然后",
+            "最后"
+          ],
+          "correctIndex": 1,
+          "explanation": "সঠিক নির্বাচন “被”। এর অর্থ বা কাজ “কর্মবাচ্যের চিহ্ন”।",
+          "skill": "foundation",
+          "topic": "被",
+          "objective": "আগের পাঠ থেকে “被” শনাক্ত করতে পারা।",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "71e0c297e13f586e-2",
+          "prompt": "“ক্রিয়ার আগে কর্ম আনার চিহ্ন” বোঝাতে কোনটি প্রযোজ্য?",
+          "options": [
+            "首先",
+            "最后",
+            "把",
+            "被"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “把”। এর অর্থ বা কাজ “ক্রিয়ার আগে কর্ম আনার চিহ্ন”।",
+          "skill": "foundation",
+          "topic": "把",
+          "objective": "আগের পাঠ থেকে “把” শনাক্ত করতে পারা।",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "71e0c297e13f586e-3",
+          "prompt": "“প্রথমে” বোঝাতে কোনটি প্রযোজ্য?",
+          "options": [
+            "然后",
+            "被",
+            "把",
+            "首先"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “首先”। এর অর্থ বা কাজ “প্রথমে”।",
+          "skill": "foundation",
+          "topic": "首先",
+          "objective": "আগের পাঠ থেকে “首先” শনাক্ত করতে পারা।",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "71e0c297e13f586e-4",
+          "prompt": "“তারপর” বোঝাতে কোনটি প্রযোজ্য?",
+          "options": [
+            "然后",
+            "最后",
+            "把",
+            "首先"
+          ],
+          "correctIndex": 0,
+          "explanation": "সঠিক নির্বাচন “然后”। এর অর্থ বা কাজ “তারপর”।",
+          "skill": "foundation",
+          "topic": "然后",
+          "objective": "আগের পাঠ থেকে “然后” শনাক্ত করতে পারা।",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "71e0c297e13f586e-5",
+          "prompt": "কোন রূপটি “সম্মানসূচক সম্ভাষণ” প্রকাশ করে?",
+          "options": [
+            "会议",
+            "您好",
+            "项目",
+            "邮件"
+          ],
+          "correctIndex": 1,
+          "explanation": "সঠিক নির্বাচন “您好”। এর অর্থ বা কাজ “সম্মানসূচক সম্ভাষণ”।",
+          "skill": "concept",
+          "topic": "您好",
+          "objective": "প্রসঙ্গে “您好” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "71e0c297e13f586e-6",
+          "prompt": "কোন রূপটি “সভা” প্রকাশ করে?",
+          "options": [
+            "大学",
+            "邮件",
+            "会议",
+            "您好"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “会议”। এর অর্থ বা কাজ “সভা”।",
+          "skill": "concept",
+          "topic": "会议",
+          "objective": "প্রসঙ্গে “会议” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "71e0c297e13f586e-7",
+          "prompt": "কোন রূপটি “বিশ্ববিদ্যালয়” প্রকাশ করে?",
+          "options": [
+            "项目",
+            "您好",
+            "会议",
+            "大学"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “大学”। এর অর্থ বা কাজ “বিশ্ববিদ্যালয়”।",
+          "skill": "concept",
+          "topic": "大学",
+          "objective": "প্রসঙ্গে “大学” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "71e0c297e13f586e-8",
+          "prompt": "কোন রূপটি “প্রকল্প” প্রকাশ করে?",
+          "options": [
+            "项目",
+            "邮件",
+            "会议",
+            "大学"
+          ],
+          "correctIndex": 0,
+          "explanation": "সঠিক নির্বাচন “项目”। এর অর্থ বা কাজ “প্রকল্প”।",
+          "skill": "concept",
+          "topic": "项目",
+          "objective": "প্রসঙ্গে “项目” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "71e0c297e13f586e-9",
+          "prompt": "কোন রূপটি “ইমেইল” প্রকাশ করে?",
+          "options": [
+            "您好",
+            "邮件",
+            "大学",
+            "项目"
+          ],
+          "correctIndex": 1,
+          "explanation": "সঠিক নির্বাচন “邮件”। এর অর্থ বা কাজ “ইমেইল”।",
+          "skill": "concept",
+          "topic": "邮件",
+          "objective": "প্রসঙ্গে “邮件” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "71e0c297e13f586e-10",
+          "prompt": "অধ্যাপককে আনুষ্ঠানিকভাবে সম্ভাষণ করুন। কোনটি বেছে নেবেন?",
+          "options": [
+            "会议",
+            "项目",
+            "您好",
+            "邮件"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “您好”। এর অর্থ বা কাজ “সম্মানসূচক সম্ভাষণ”।",
+          "skill": "application",
+          "topic": "您好",
+          "objective": "পরিস্থিতি অনুযায়ী “您好” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "71e0c297e13f586e-11",
+          "prompt": "সহকর্মীদের সভার সময় জানান। কোনটি বেছে নেবেন?",
+          "options": [
+            "大学",
+            "邮件",
+            "您好",
+            "会议"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “会议”। এর অর্থ বা কাজ “সভা”।",
+          "skill": "application",
+          "topic": "会议",
+          "objective": "পরিস্থিতি অনুযায়ী “会议” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "71e0c297e13f586e-12",
+          "prompt": "উচ্চশিক্ষার প্রতিষ্ঠানের নাম বলুন। কোনটি বেছে নেবেন?",
+          "options": [
+            "大学",
+            "项目",
+            "您好",
+            "会议"
+          ],
+          "correctIndex": 0,
+          "explanation": "সঠিক নির্বাচন “大学”। এর অর্থ বা কাজ “বিশ্ববিদ্যালয়”।",
+          "skill": "application",
+          "topic": "大学",
+          "objective": "পরিস্থিতি অনুযায়ী “大学” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "71e0c297e13f586e-13",
+          "prompt": "পেশাগত প্রকল্পের দায়িত্ব নিন। কোনটি বেছে নেবেন?",
+          "options": [
+            "邮件",
+            "项目",
+            "会议",
+            "大学"
+          ],
+          "correctIndex": 1,
+          "explanation": "সঠিক নির্বাচন “项目”। এর অর্থ বা কাজ “প্রকল্প”।",
+          "skill": "application",
+          "topic": "项目",
+          "objective": "পরিস্থিতি অনুযায়ী “项目” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "71e0c297e13f586e-14",
+          "prompt": "ইলেকট্রনিক চিঠি পাঠান। কোনটি বেছে নেবেন?",
+          "options": [
+            "您好",
+            "大学",
+            "邮件",
+            "项目"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “邮件”। এর অর্থ বা কাজ “ইমেইল”।",
+          "skill": "application",
+          "topic": "邮件",
+          "objective": "পরিস্থিতি অনুযায়ী “邮件” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "71e0c297e13f586e-15",
+          "prompt": "কর্মবাচ্য লিখুন। 门___他打开了。 কোনটি বেছে নেবেন?",
+          "options": [
+            "把",
+            "然后",
+            "最后",
+            "被"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “被”। এর অর্থ বা কাজ “কর্মবাচ্যের চিহ্ন”।",
+          "skill": "scenario",
+          "topic": "被",
+          "objective": "পরিস্থিতি অনুযায়ী “被” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "71e0c297e13f586e-16",
+          "prompt": "কাজের বস্তু আগে আনুন। 他___门打开了。 কোনটি বেছে নেবেন?",
+          "options": [
+            "把",
+            "首先",
+            "最后",
+            "被"
+          ],
+          "correctIndex": 0,
+          "explanation": "সঠিক নির্বাচন “把”। এর অর্থ বা কাজ “ক্রিয়ার আগে কর্ম আনার চিহ্ন”।",
+          "skill": "scenario",
+          "topic": "把",
+          "objective": "পরিস্থিতি অনুযায়ী “把” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "71e0c297e13f586e-17",
+          "prompt": "ধাপগুলোর মধ্যে প্রথমটি শুরু করুন। কোনটি বেছে নেবেন?",
+          "options": [
+            "然后",
+            "首先",
+            "被",
+            "把"
+          ],
+          "correctIndex": 1,
+          "explanation": "সঠিক নির্বাচন “首先”। এর অর্থ বা কাজ “প্রথমে”।",
+          "skill": "scenario",
+          "topic": "首先",
+          "objective": "পরিস্থিতি অনুযায়ী “首先” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "71e0c297e13f586e-18",
+          "prompt": "প্রথম ধাপের পরের ধাপটি বলুন। কোনটি বেছে নেবেন?",
+          "options": [
+            "最后",
+            "把",
+            "然后",
+            "首先"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “然后”। এর অর্থ বা কাজ “তারপর”।",
+          "skill": "scenario",
+          "topic": "然后",
+          "objective": "পরিস্থিতি অনুযায়ী “然后” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "71e0c297e13f586e-19",
+          "prompt": "“您好，请在会议前发项目报告” কোন নির্দেশটি দিয়েছে?",
+          "options": [
+            "সভার পরে ইমেল মুছতে",
+            "প্রকল্পের সভা বাতিল করতে",
+            "সভার আগে প্রকল্পের প্রতিবেদন পাঠাতে"
+          ],
+          "correctIndex": 2,
+          "explanation": "会议前 সভার আগের সময় বোঝায়। 发项目报告 পাঠানোর কাজ ও বস্তু জানায়।",
+          "skill": "advanced",
+          "topic": "আনুষ্ঠানিক ইমেল",
+          "objective": "নতুন প্রসঙ্গে “আনুষ্ঠানিক ইমেল” প্রয়োগ করে সিদ্ধান্তের কারণ ব্যাখ্যা করা।",
+          "draft": true,
+          "difficulty": "advanced"
+        },
+        {
+          "id": "71e0c297e13f586e-20",
+          "prompt": "‘请在周五前发邮件’ কোন কাজটি করতে বলা হয়েছে?",
+          "options": [
+            "ইমেইল পাঠানো",
+            "সভা বাতিল",
+            "ফোন করা"
+          ],
+          "correctIndex": 0,
+          "explanation": "发邮件 অর্থ ইমেইল পাঠানো। 周五前 সময়সীমা জানায়।",
+          "skill": "advanced",
+          "topic": "ইমেলের নির্দেশ",
+          "objective": "নতুন প্রসঙ্গে “ইমেলের নির্দেশ” প্রয়োগ করে সিদ্ধান্তের কারণ ব্যাখ্যা করা।",
+          "draft": true,
+          "difficulty": "advanced"
+        }
+      ]
+    },
+    {
+      "itemKey": "m11-i15-quiz-11",
+      "moduleOrder": 11,
+      "itemOrder": 15,
+      "title": "Quiz 11: ভ্লগ, সংবাদ, চেংইউ ও কথ্য ফিলার (৯০% গেট)",
+      "passThreshold": 90,
+      "questions": [
+        {
+          "id": "0a101ce005fc27f2-1",
+          "prompt": "“সম্মানসূচক সম্ভাষণ” বোঝাতে কোনটি প্রযোজ্য?",
+          "options": [
+            "会议",
+            "项目",
+            "您好",
+            "邮件"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “您好”। এর অর্থ বা কাজ “সম্মানসূচক সম্ভাষণ”।",
+          "skill": "foundation",
+          "topic": "您好",
+          "objective": "আগের পাঠ থেকে “您好” শনাক্ত করতে পারা।",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "0a101ce005fc27f2-2",
+          "prompt": "“সভা” বোঝাতে কোনটি প্রযোজ্য?",
+          "options": [
+            "大学",
+            "邮件",
+            "您好",
+            "会议"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “会议”। এর অর্থ বা কাজ “সভা”।",
+          "skill": "foundation",
+          "topic": "会议",
+          "objective": "আগের পাঠ থেকে “会议” শনাক্ত করতে পারা।",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "0a101ce005fc27f2-3",
+          "prompt": "“বিশ্ববিদ্যালয়” বোঝাতে কোনটি প্রযোজ্য?",
+          "options": [
+            "大学",
+            "项目",
+            "您好",
+            "会议"
+          ],
+          "correctIndex": 0,
+          "explanation": "সঠিক নির্বাচন “大学”। এর অর্থ বা কাজ “বিশ্ববিদ্যালয়”।",
+          "skill": "foundation",
+          "topic": "大学",
+          "objective": "আগের পাঠ থেকে “大学” শনাক্ত করতে পারা।",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "0a101ce005fc27f2-4",
+          "prompt": "“প্রকল্প” বোঝাতে কোনটি প্রযোজ্য?",
+          "options": [
+            "邮件",
+            "项目",
+            "会议",
+            "大学"
+          ],
+          "correctIndex": 1,
+          "explanation": "সঠিক নির্বাচন “项目”। এর অর্থ বা কাজ “প্রকল্প”।",
+          "skill": "foundation",
+          "topic": "项目",
+          "objective": "আগের পাঠ থেকে “项目” শনাক্ত করতে পারা।",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "0a101ce005fc27f2-5",
+          "prompt": "কোন রূপটি “সংবাদ” প্রকাশ করে?",
+          "options": [
+            "据报道",
+            "比如",
+            "新闻",
+            "记者"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “新闻”। এর অর্থ বা কাজ “সংবাদ”।",
+          "skill": "concept",
+          "topic": "新闻",
+          "objective": "প্রসঙ্গে “新闻” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "0a101ce005fc27f2-6",
+          "prompt": "কোন রূপটি “প্রতিবেদন অনুযায়ী” প্রকাশ করে?",
+          "options": [
+            "其实",
+            "记者",
+            "新闻",
+            "据报道"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “据报道”। এর অর্থ বা কাজ “প্রতিবেদন অনুযায়ী”।",
+          "skill": "concept",
+          "topic": "据报道",
+          "objective": "প্রসঙ্গে “据报道” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "0a101ce005fc27f2-7",
+          "prompt": "কোন রূপটি “আসলে” প্রকাশ করে?",
+          "options": [
+            "其实",
+            "比如",
+            "新闻",
+            "据报道"
+          ],
+          "correctIndex": 0,
+          "explanation": "সঠিক নির্বাচন “其实”। এর অর্থ বা কাজ “আসলে”।",
+          "skill": "concept",
+          "topic": "其实",
+          "objective": "প্রসঙ্গে “其实” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "0a101ce005fc27f2-8",
+          "prompt": "কোন রূপটি “যেমন” প্রকাশ করে?",
+          "options": [
+            "记者",
+            "比如",
+            "据报道",
+            "其实"
+          ],
+          "correctIndex": 1,
+          "explanation": "সঠিক নির্বাচন “比如”। এর অর্থ বা কাজ “যেমন”।",
+          "skill": "concept",
+          "topic": "比如",
+          "objective": "প্রসঙ্গে “比如” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "0a101ce005fc27f2-9",
+          "prompt": "কোন রূপটি “সাংবাদিক” প্রকাশ করে?",
+          "options": [
+            "新闻",
+            "其实",
+            "记者",
+            "比如"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “记者”। এর অর্থ বা কাজ “সাংবাদিক”।",
+          "skill": "concept",
+          "topic": "记者",
+          "objective": "প্রসঙ্গে “记者” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "0a101ce005fc27f2-10",
+          "prompt": "সন্ধ্যার সংবাদ অনুষ্ঠান বাছুন। কোনটি বেছে নেবেন?",
+          "options": [
+            "据报道",
+            "比如",
+            "记者",
+            "新闻"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “新闻”। এর অর্থ বা কাজ “সংবাদ”।",
+          "skill": "application",
+          "topic": "新闻",
+          "objective": "পরিস্থিতি অনুযায়ী “新闻” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "0a101ce005fc27f2-11",
+          "prompt": "প্রকাশিত প্রতিবেদনের বরাত দিন। কোনটি বেছে নেবেন?",
+          "options": [
+            "据报道",
+            "其实",
+            "记者",
+            "新闻"
+          ],
+          "correctIndex": 0,
+          "explanation": "সঠিক নির্বাচন “据报道”। এর অর্থ বা কাজ “প্রতিবেদন অনুযায়ী”।",
+          "skill": "application",
+          "topic": "据报道",
+          "objective": "পরিস্থিতি অনুযায়ী “据报道” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "0a101ce005fc27f2-12",
+          "prompt": "ভুল ধারণা সংশোধনে ‘আসলে’ বলুন। কোনটি বেছে নেবেন?",
+          "options": [
+            "比如",
+            "其实",
+            "新闻",
+            "据报道"
+          ],
+          "correctIndex": 1,
+          "explanation": "সঠিক নির্বাচন “其实”। এর অর্থ বা কাজ “আসলে”।",
+          "skill": "application",
+          "topic": "其实",
+          "objective": "পরিস্থিতি অনুযায়ী “其实” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "0a101ce005fc27f2-13",
+          "prompt": "নমুনা দেওয়ার আগে সংযোগ শব্দ বসান। কোনটি বেছে নেবেন?",
+          "options": [
+            "记者",
+            "据报道",
+            "比如",
+            "其实"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “比如”। এর অর্থ বা কাজ “যেমন”।",
+          "skill": "application",
+          "topic": "比如",
+          "objective": "পরিস্থিতি অনুযায়ী “比如” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "0a101ce005fc27f2-14",
+          "prompt": "যিনি মাঠ থেকে সংবাদ সংগ্রহ করেন তাঁর পরিচয় দিন। কোনটি বেছে নেবেন?",
+          "options": [
+            "新闻",
+            "其实",
+            "比如",
+            "记者"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “记者”। এর অর্থ বা কাজ “সাংবাদিক”।",
+          "skill": "application",
+          "topic": "记者",
+          "objective": "পরিস্থিতি অনুযায়ী “记者” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "0a101ce005fc27f2-15",
+          "prompt": "অধ্যাপককে আনুষ্ঠানিকভাবে সম্ভাষণ করুন। কোনটি বেছে নেবেন?",
+          "options": [
+            "您好",
+            "会议",
+            "项目",
+            "邮件"
+          ],
+          "correctIndex": 0,
+          "explanation": "সঠিক নির্বাচন “您好”। এর অর্থ বা কাজ “সম্মানসূচক সম্ভাষণ”।",
+          "skill": "scenario",
+          "topic": "您好",
+          "objective": "পরিস্থিতি অনুযায়ী “您好” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "0a101ce005fc27f2-16",
+          "prompt": "সহকর্মীদের সভার সময় জানান। কোনটি বেছে নেবেন?",
+          "options": [
+            "大学",
+            "会议",
+            "邮件",
+            "您好"
+          ],
+          "correctIndex": 1,
+          "explanation": "সঠিক নির্বাচন “会议”। এর অর্থ বা কাজ “সভা”।",
+          "skill": "scenario",
+          "topic": "会议",
+          "objective": "পরিস্থিতি অনুযায়ী “会议” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "0a101ce005fc27f2-17",
+          "prompt": "উচ্চশিক্ষার প্রতিষ্ঠানের নাম বলুন। কোনটি বেছে নেবেন?",
+          "options": [
+            "项目",
+            "您好",
+            "大学",
+            "会议"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “大学”। এর অর্থ বা কাজ “বিশ্ববিদ্যালয়”।",
+          "skill": "scenario",
+          "topic": "大学",
+          "objective": "পরিস্থিতি অনুযায়ী “大学” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "0a101ce005fc27f2-18",
+          "prompt": "পেশাগত প্রকল্পের দায়িত্ব নিন। কোনটি বেছে নেবেন?",
+          "options": [
+            "邮件",
+            "会议",
+            "大学",
+            "项目"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “项目”। এর অর্থ বা কাজ “প্রকল্প”।",
+          "skill": "scenario",
+          "topic": "项目",
+          "objective": "পরিস্থিতি অনুযায়ী “项目” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "0a101ce005fc27f2-19",
+          "prompt": "“据报道，火车晚点了。其实，火车准时到了。” বক্তার সংশোধনটি কী?",
+          "options": [
+            "ট্রেন বাতিল হয়েছে",
+            "ট্রেন যথাসময়ে পৌঁছেছে",
+            "ট্রেন আরও দেরিতে আসবে"
+          ],
+          "correctIndex": 1,
+          "explanation": "其实 দিয়ে প্রতিবেদনটির সংশোধন শুরু হয়েছে। 准时到了 সময়মতো পৌঁছানো বোঝায়।",
+          "skill": "advanced",
+          "topic": "প্রতিবেদন",
+          "objective": "নতুন প্রসঙ্গে “প্রতিবেদন” প্রয়োগ করে সিদ্ধান্তের কারণ ব্যাখ্যা করা।",
+          "draft": true,
+          "difficulty": "advanced"
+        },
+        {
+          "id": "0a101ce005fc27f2-20",
+          "prompt": "‘据报道，比赛延期了’ ঘটনা কী?",
+          "options": [
+            "খেলা শেষ হয়েছে",
+            "খেলা শুরু হয়েছে",
+            "খেলা পিছিয়েছে"
+          ],
+          "correctIndex": 2,
+          "explanation": "延期 মানে পিছিয়ে দেওয়া। বাক্যের শুরুতে খবরটির উৎস জানানো হয়েছে।",
+          "skill": "advanced",
+          "topic": "সংবাদ বোঝা",
+          "objective": "নতুন প্রসঙ্গে “সংবাদ বোঝা” প্রয়োগ করে সিদ্ধান্তের কারণ ব্যাখ্যা করা।",
+          "draft": true,
+          "difficulty": "advanced"
+        }
+      ]
+    },
+    {
+      "itemKey": "m12-i17-quiz-12",
+      "moduleOrder": 12,
+      "itemOrder": 17,
+      "title": "Quiz 12: অক্ষর সমন্বয়, তাৎক্ষণিক প্রশ্নোত্তর ও ক্যাপস্টোন (৯০% গেট)",
+      "passThreshold": 90,
+      "questions": [
+        {
+          "id": "4db4a75cc7a852ef-1",
+          "prompt": "“সংবাদ” বোঝাতে কোনটি প্রযোজ্য?",
+          "options": [
+            "据报道",
+            "新闻",
+            "比如",
+            "记者"
+          ],
+          "correctIndex": 1,
+          "explanation": "সঠিক নির্বাচন “新闻”। এর অর্থ বা কাজ “সংবাদ”।",
+          "skill": "foundation",
+          "topic": "新闻",
+          "objective": "আগের পাঠ থেকে “新闻” শনাক্ত করতে পারা।",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "4db4a75cc7a852ef-2",
+          "prompt": "“প্রতিবেদন অনুযায়ী” বোঝাতে কোনটি প্রযোজ্য?",
+          "options": [
+            "其实",
+            "记者",
+            "据报道",
+            "新闻"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “据报道”। এর অর্থ বা কাজ “প্রতিবেদন অনুযায়ী”।",
+          "skill": "foundation",
+          "topic": "据报道",
+          "objective": "আগের পাঠ থেকে “据报道” শনাক্ত করতে পারা।",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "4db4a75cc7a852ef-3",
+          "prompt": "“আসলে” বোঝাতে কোনটি প্রযোজ্য?",
+          "options": [
+            "比如",
+            "新闻",
+            "据报道",
+            "其实"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “其实”। এর অর্থ বা কাজ “আসলে”।",
+          "skill": "foundation",
+          "topic": "其实",
+          "objective": "আগের পাঠ থেকে “其实” শনাক্ত করতে পারা।",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "4db4a75cc7a852ef-4",
+          "prompt": "“যেমন” বোঝাতে কোনটি প্রযোজ্য?",
+          "options": [
+            "比如",
+            "记者",
+            "据报道",
+            "其实"
+          ],
+          "correctIndex": 0,
+          "explanation": "সঠিক নির্বাচন “比如”। এর অর্থ বা কাজ “যেমন”।",
+          "skill": "foundation",
+          "topic": "比如",
+          "objective": "আগের পাঠ থেকে “比如” শনাক্ত করতে পারা।",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "4db4a75cc7a852ef-5",
+          "prompt": "কোন রূপটি “কেন” প্রকাশ করে?",
+          "options": [
+            "什么时候",
+            "为什么",
+            "我不明白",
+            "我的意思是"
+          ],
+          "correctIndex": 1,
+          "explanation": "সঠিক নির্বাচন “为什么”। এর অর্থ বা কাজ “কেন”।",
+          "skill": "concept",
+          "topic": "为什么",
+          "objective": "প্রসঙ্গে “为什么” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "4db4a75cc7a852ef-6",
+          "prompt": "কোন রূপটি “কখন” প্রকাশ করে?",
+          "options": [
+            "请再说一遍",
+            "我的意思是",
+            "什么时候",
+            "为什么"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “什么时候”। এর অর্থ বা কাজ “কখন”।",
+          "skill": "concept",
+          "topic": "什么时候",
+          "objective": "প্রসঙ্গে “什么时候” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "4db4a75cc7a852ef-7",
+          "prompt": "কোন রূপটি “আবার বলুন” প্রকাশ করে?",
+          "options": [
+            "我不明白",
+            "为什么",
+            "什么时候",
+            "请再说一遍"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “请再说一遍”। এর অর্থ বা কাজ “আবার বলুন”।",
+          "skill": "concept",
+          "topic": "请再说一遍",
+          "objective": "প্রসঙ্গে “请再说一遍” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "4db4a75cc7a852ef-8",
+          "prompt": "কোন রূপটি “আমি বুঝতে পারছি না” প্রকাশ করে?",
+          "options": [
+            "我不明白",
+            "我的意思是",
+            "什么时候",
+            "请再说一遍"
+          ],
+          "correctIndex": 0,
+          "explanation": "সঠিক নির্বাচন “我不明白”। এর অর্থ বা কাজ “আমি বুঝতে পারছি না”।",
+          "skill": "concept",
+          "topic": "我不明白",
+          "objective": "প্রসঙ্গে “我不明白” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "4db4a75cc7a852ef-9",
+          "prompt": "কোন রূপটি “আমার বক্তব্য হলো” প্রকাশ করে?",
+          "options": [
+            "为什么",
+            "我的意思是",
+            "请再说一遍",
+            "我不明白"
+          ],
+          "correctIndex": 1,
+          "explanation": "সঠিক নির্বাচন “我的意思是”। এর অর্থ বা কাজ “আমার বক্তব্য হলো”।",
+          "skill": "concept",
+          "topic": "我的意思是",
+          "objective": "প্রসঙ্গে “我的意思是” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "4db4a75cc7a852ef-10",
+          "prompt": "সিদ্ধান্তের কারণ জিজ্ঞেস করুন। কোনটি বেছে নেবেন?",
+          "options": [
+            "什么时候",
+            "我不明白",
+            "为什么",
+            "我的意思是"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “为什么”। এর অর্থ বা কাজ “কেন”।",
+          "skill": "application",
+          "topic": "为什么",
+          "objective": "পরিস্থিতি অনুযায়ী “为什么” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "4db4a75cc7a852ef-11",
+          "prompt": "ট্রেন কখন ছাড়বে জানতে চান। কোনটি বেছে নেবেন?",
+          "options": [
+            "请再说一遍",
+            "我的意思是",
+            "为什么",
+            "什么时候"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “什么时候”। এর অর্থ বা কাজ “কখন”।",
+          "skill": "application",
+          "topic": "什么时候",
+          "objective": "পরিস্থিতি অনুযায়ী “什么时候” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "4db4a75cc7a852ef-12",
+          "prompt": "বক্তাকে কথাটি পুনরাবৃত্তি করতে বলুন। কোনটি বেছে নেবেন?",
+          "options": [
+            "请再说一遍",
+            "我不明白",
+            "为什么",
+            "什么时候"
+          ],
+          "correctIndex": 0,
+          "explanation": "সঠিক নির্বাচন “请再说一遍”। এর অর্থ বা কাজ “আবার বলুন”।",
+          "skill": "application",
+          "topic": "请再说一遍",
+          "objective": "পরিস্থিতি অনুযায়ী “请再说一遍” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "4db4a75cc7a852ef-13",
+          "prompt": "আপনি বুঝতে পারছেন না জানান। কোনটি বেছে নেবেন?",
+          "options": [
+            "我的意思是",
+            "我不明白",
+            "什么时候",
+            "请再说一遍"
+          ],
+          "correctIndex": 1,
+          "explanation": "সঠিক নির্বাচন “我不明白”। এর অর্থ বা কাজ “আমি বুঝতে পারছি না”।",
+          "skill": "application",
+          "topic": "我不明白",
+          "objective": "পরিস্থিতি অনুযায়ী “我不明白” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "4db4a75cc7a852ef-14",
+          "prompt": "নিজের বক্তব্য নতুন করে পরিষ্কার করুন। কোনটি বেছে নেবেন?",
+          "options": [
+            "为什么",
+            "请再说一遍",
+            "我的意思是",
+            "我不明白"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “我的意思是”। এর অর্থ বা কাজ “আমার বক্তব্য হলো”।",
+          "skill": "application",
+          "topic": "我的意思是",
+          "objective": "পরিস্থিতি অনুযায়ী “我的意思是” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "4db4a75cc7a852ef-15",
+          "prompt": "সন্ধ্যার সংবাদ অনুষ্ঠান বাছুন। কোনটি বেছে নেবেন?",
+          "options": [
+            "据报道",
+            "比如",
+            "记者",
+            "新闻"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “新闻”। এর অর্থ বা কাজ “সংবাদ”।",
+          "skill": "scenario",
+          "topic": "新闻",
+          "objective": "পরিস্থিতি অনুযায়ী “新闻” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "4db4a75cc7a852ef-16",
+          "prompt": "প্রকাশিত প্রতিবেদনের বরাত দিন। কোনটি বেছে নেবেন?",
+          "options": [
+            "据报道",
+            "其实",
+            "记者",
+            "新闻"
+          ],
+          "correctIndex": 0,
+          "explanation": "সঠিক নির্বাচন “据报道”। এর অর্থ বা কাজ “প্রতিবেদন অনুযায়ী”।",
+          "skill": "scenario",
+          "topic": "据报道",
+          "objective": "পরিস্থিতি অনুযায়ী “据报道” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "4db4a75cc7a852ef-17",
+          "prompt": "ভুল ধারণা সংশোধনে ‘আসলে’ বলুন। কোনটি বেছে নেবেন?",
+          "options": [
+            "比如",
+            "其实",
+            "新闻",
+            "据报道"
+          ],
+          "correctIndex": 1,
+          "explanation": "সঠিক নির্বাচন “其实”। এর অর্থ বা কাজ “আসলে”।",
+          "skill": "scenario",
+          "topic": "其实",
+          "objective": "পরিস্থিতি অনুযায়ী “其实” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "4db4a75cc7a852ef-18",
+          "prompt": "নমুনা দেওয়ার আগে সংযোগ শব্দ বসান। কোনটি বেছে নেবেন?",
+          "options": [
+            "记者",
+            "据报道",
+            "比如",
+            "其实"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “比如”। এর অর্থ বা কাজ “যেমন”।",
+          "skill": "scenario",
+          "topic": "比如",
+          "objective": "পরিস্থিতি অনুযায়ী “比如” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "4db4a75cc7a852ef-19",
+          "prompt": "“我们星期五开会” উত্তরটি পাওয়ার জন্য কোন প্রশ্নটি সবচেয়ে উপযুক্ত?",
+          "options": [
+            "你们为什么开会？",
+            "你们在哪儿开会？",
+            "你们什么时候开会？"
+          ],
+          "correctIndex": 2,
+          "explanation": "星期五 সময় জানায়। তাই প্রশ্নে সময় জানতে চাওয়া দরকার, কারণ বা স্থান নয়।",
+          "skill": "advanced",
+          "topic": "প্রশ্নের ধরন",
+          "objective": "নতুন প্রসঙ্গে “প্রশ্নের ধরন” প্রয়োগ করে সিদ্ধান্তের কারণ ব্যাখ্যা করা।",
+          "draft": true,
+          "difficulty": "advanced"
+        },
+        {
+          "id": "4db4a75cc7a852ef-20",
+          "prompt": "‘你为什么迟到？’ প্রশ্নের উত্তর কোনটি?",
+          "options": [
+            "因为堵车。",
+            "明天早上。",
+            "三个人。"
+          ],
+          "correctIndex": 0,
+          "explanation": "因为堵车 দেরি হওয়ার কারণ হিসেবে যানজট জানায়।",
+          "skill": "advanced",
+          "topic": "কারণ বিষয়ক প্রশ্ন",
+          "objective": "নতুন প্রসঙ্গে “কারণ বিষয়ক প্রশ্ন” প্রয়োগ করে সিদ্ধান্তের কারণ ব্যাখ্যা করা।",
+          "draft": true,
+          "difficulty": "advanced"
+        }
+      ]
+    }
+  ]
+}

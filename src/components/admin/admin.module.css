@@ -744,7 +744,7 @@
 .drawerOverlay {
   position: fixed;
   inset: 0;
-  z-index: 90;
+  z-index: 150;
   display: flex;
   justify-content: flex-end;
   background: rgba(9, 9, 11, 0.72);
@@ -920,4 +920,75 @@
   .drawerStats {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
+}
+
+.noticeControlsBar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.accordionStack {
+  display: grid;
+  gap: 12px;
+}
+
+.courseAccordion {
+  border: 1px solid #27272a;
+  border-radius: 14px;
+  background: #0f0f12;
+  overflow: hidden;
+}
+
+.courseAccordionSummary {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px 14px;
+  padding: 14px 16px;
+  cursor: pointer;
+  list-style: none;
+}
+
+.courseAccordionSummary::-webkit-details-marker {
+  display: none;
+}
+
+.courseAccordionSummary:hover {
+  background: rgba(255, 255, 255, 0.02);
+}
+
+.accordionBadges {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+}
+
+.courseAccordionBody {
+  padding: 0 16px 16px;
+  border-top: 1px solid #232327;
+}
+
+.monoCode {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.74rem;
+  color: #6ee7b7;
+  white-space: nowrap;
+}
+
+.streakPill {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 8px;
+  border-radius: 999px;
+  border: 1px solid rgba(245, 158, 11, 0.3);
+  background: rgba(245, 158, 11, 0.1);
+  color: #fcd34d;
+  font-size: 0.72rem;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
 }

@@ -151,6 +151,13 @@ export function StageInspector({
           )}
         </header>
 
+        {activeItem?.assignment_prompt && (
+          <section>
+            <h4>{activeItem.item_type === "capstone" ? "Capstone brief" : activeItem.item_type === "project" ? "Milestone project brief" : "Homework prompt"}</h4>
+            <p className={styles.promptCard}>{activeItem.assignment_prompt}</p>
+          </section>
+        )}
+
         {activeBullets.length > 0 && (
           <section>
             <h4>Topic coverage</h4>
@@ -260,12 +267,8 @@ export function StageInspector({
             >
               Continue in Workspace <span aria-hidden="true">↗</span>
             </Link>
-          ) : slotsFull ? (
-            <Link href="/dashboard" className={styles.workspaceCta}>
-              Manage 3 Active Courses <span aria-hidden="true">↗</span>
-            </Link>
           ) : (
-            <EnrollButton slug={courseSlug} enrolled={false} className="w-full" />
+            <EnrollButton slug={courseSlug} enrolled={false} slotsFull={slotsFull} className="w-full" />
           )}
         </footer>
       </aside>

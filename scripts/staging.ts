@@ -28,6 +28,9 @@ async function snapshot() {
 async function run() {
   const targetDatabaseUrl = process.env.DATABASE_URL ?? "";
   if (action === "backup") return snapshot();
+  if (action === "promote" && !targetDatabaseUrl.trim()) {
+    throw Error("DATABASE_URL is required in .env to promote staging data.");
+  }
   const local = await localDatabase(dir, 55438, true);
   try {
     if (action === "complete-checkpoints") {
@@ -86,8 +89,8 @@ async function run() {
       console.log("Imported", data.courses.length, "drafts, excluding learner and video rows.");
       return;
     }
-    const scripts:Record<string,string> = { source:"scripts/source-videos.ts", review:"src/db/course-review.ts", report:"scripts/catalog-report.ts", candidates:"scripts/recheck-catalog.ts", academic:"scripts/academic-videos.ts", seed:"src/db/seed.ts", promote:"scripts/promote-staging.ts" };
-    if (!Object.hasOwn(scripts,action)) throw Error("Expected backup, import, source, candidates, academic, checkpoints, seed, promote, report or review.");
+    const scripts:Record<string,string> = { source:"scripts/source-videos.ts", "enrich-readings":"scripts/enrich-readings.ts", "export-content":"scripts/export-content.ts", review:"src/db/course-review.ts", report:"scripts/catalog-report.ts", candidates:"scripts/recheck-catalog.ts", academic:"scripts/academic-videos.ts", seed:"src/db/seed.ts", promote:"scripts/promote-staging.ts" };
+    if (!Object.hasOwn(scripts,action)) throw Error("Expected backup, import, source, enrich-readings, export-content, candidates, academic, checkpoints, seed, promote, report or review.");
     const env = action === "promote"
       ? { ...process.env, STAGING_DATABASE_URL: process.env.DATABASE_URL ?? "", TARGET_DATABASE_URL: targetDatabaseUrl }
       : process.env;
@@ -96,7 +99,10 @@ async function run() {
   } finally { await local.close(); }
 }
 run().catch(error => {
+  const detail = error instanceof Error && error.message && !error.message.includes("://")
+    ? error.message
+    : "";
   console.error("Staging action failed", error.code || error.constructor.name,
-    error.message?.startsWith("Postgres init") ? "Check local PostgreSQL prerequisites" : "");
+    error.message?.startsWith("Postgres init") ? "Check local PostgreSQL prerequisites" : detail);
   process.exitCode = 1;
 });

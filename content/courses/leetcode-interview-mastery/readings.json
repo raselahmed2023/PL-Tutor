@@ -1,0 +1,291 @@
+{
+  "courseCode": "PL-LC-201",
+  "items": [
+    {
+      "itemKey": "m01-i01-class-01-arrays-hashing-frequency-maps",
+      "moduleOrder": 1,
+      "itemOrder": 1,
+      "title": "Class 01: Arrays, Hashing & Frequency Maps",
+      "resources": [
+        {
+          "title": "VisuAlgo: Interactive Data Structure & Algorithm Visualizations",
+          "url": "https://visualgo.net/en",
+          "source": "VisuAlgo",
+          "summary": "Visual step-by-step trace tool for sorting, BSTs, heaps, shortest paths, and recursion trees.",
+          "type": "guide"
+        },
+        {
+          "title": "Learn C++ & Modern STL Foundations",
+          "url": "https://www.learncpp.com/",
+          "source": "LearnCpp",
+          "summary": "Structured C++ handbook covering RAII, references, classes, object lifetimes, and STL containers.",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m01-i03-class-02-two-pointers-sliding-window-patterns",
+      "moduleOrder": 1,
+      "itemOrder": 3,
+      "title": "Class 02: Two Pointers & Sliding Window Patterns",
+      "resources": [
+        {
+          "title": "VisuAlgo: Interactive Data Structure & Algorithm Visualizations",
+          "url": "https://visualgo.net/en",
+          "source": "VisuAlgo",
+          "summary": "Visual step-by-step trace tool for sorting, BSTs, heaps, shortest paths, and recursion trees.",
+          "type": "guide"
+        },
+        {
+          "title": "C Standard Library & Core Language Reference",
+          "url": "https://en.cppreference.com/w/c",
+          "source": "cppreference",
+          "summary": "Complete technical reference for C memory management, pointers, structs, and standard library functions.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m02-i01-class-03-stack-monotonic-stack-patterns",
+      "moduleOrder": 2,
+      "itemOrder": 1,
+      "title": "Class 03: Stack & Monotonic Stack Patterns",
+      "resources": [
+        {
+          "title": "VisuAlgo: Interactive Data Structure & Algorithm Visualizations",
+          "url": "https://visualgo.net/en",
+          "source": "VisuAlgo",
+          "summary": "Visual step-by-step trace tool for sorting, BSTs, heaps, shortest paths, and recursion trees.",
+          "type": "guide"
+        },
+        {
+          "title": "CP-Algorithms: Graph, Tree & Dynamic Programming Guides",
+          "url": "https://cp-algorithms.com/",
+          "source": "CP-Algorithms",
+          "summary": "Mathematically rigorous algorithm articles with proofs and clean C++/Python implementations.",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m02-i03-class-04-binary-search-on-sorted-arrays-answer-spaces",
+      "moduleOrder": 2,
+      "itemOrder": 3,
+      "title": "Class 04: Binary Search on Sorted Arrays & Answer Spaces",
+      "resources": [
+        {
+          "title": "CP-Algorithms: Graph, Tree & Dynamic Programming Guides",
+          "url": "https://cp-algorithms.com/",
+          "source": "CP-Algorithms",
+          "summary": "Mathematically rigorous algorithm articles with proofs and clean C++/Python implementations.",
+          "type": "guide"
+        },
+        {
+          "title": "VisuAlgo: Interactive Data Structure & Algorithm Visualizations",
+          "url": "https://visualgo.net/en",
+          "source": "VisuAlgo",
+          "summary": "Visual step-by-step trace tool for sorting, BSTs, heaps, shortest paths, and recursion trees.",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m02-i05-class-05-linked-lists-fast-slow-pointers-lru-cache",
+      "moduleOrder": 2,
+      "itemOrder": 5,
+      "title": "Class 05: Linked Lists, Fast-Slow Pointers & LRU Cache",
+      "resources": [
+        {
+          "title": "VisuAlgo: Interactive Data Structure & Algorithm Visualizations",
+          "url": "https://visualgo.net/en",
+          "source": "VisuAlgo",
+          "summary": "Visual step-by-step trace tool for sorting, BSTs, heaps, shortest paths, and recursion trees.",
+          "type": "guide"
+        },
+        {
+          "title": "Learn C++ & Modern STL Foundations",
+          "url": "https://www.learncpp.com/",
+          "source": "LearnCpp",
+          "summary": "Structured C++ handbook covering RAII, references, classes, object lifetimes, and STL containers.",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m03-i01-class-06-binary-trees-bsts-recursive-traversals",
+      "moduleOrder": 3,
+      "itemOrder": 1,
+      "title": "Class 06: Binary Trees, BSTs & Recursive Traversals",
+      "resources": [
+        {
+          "title": "CP-Algorithms: Graph, Tree & Dynamic Programming Guides",
+          "url": "https://cp-algorithms.com/",
+          "source": "CP-Algorithms",
+          "summary": "Mathematically rigorous algorithm articles with proofs and clean C++/Python implementations.",
+          "type": "guide"
+        },
+        {
+          "title": "VisuAlgo: Interactive Data Structure & Algorithm Visualizations",
+          "url": "https://visualgo.net/en",
+          "source": "VisuAlgo",
+          "summary": "Visual step-by-step trace tool for sorting, BSTs, heaps, shortest paths, and recursion trees.",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m03-i03-class-07-tries-prefix-trees-heap-priority-queue-patterns",
+      "moduleOrder": 3,
+      "itemOrder": 3,
+      "title": "Class 07: Tries (Prefix Trees) & Heap / Priority Queue Patterns",
+      "resources": [
+        {
+          "title": "CP-Algorithms: Graph, Tree & Dynamic Programming Guides",
+          "url": "https://cp-algorithms.com/",
+          "source": "CP-Algorithms",
+          "summary": "Mathematically rigorous algorithm articles with proofs and clean C++/Python implementations.",
+          "type": "guide"
+        },
+        {
+          "title": "VisuAlgo: Interactive Data Structure & Algorithm Visualizations",
+          "url": "https://visualgo.net/en",
+          "source": "VisuAlgo",
+          "summary": "Visual step-by-step trace tool for sorting, BSTs, heaps, shortest paths, and recursion trees.",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m04-i01-class-08-backtracking-subsets-constraint-search",
+      "moduleOrder": 4,
+      "itemOrder": 1,
+      "title": "Class 08: Backtracking, Subsets & Constraint Search",
+      "resources": [
+        {
+          "title": "VisuAlgo: Interactive Data Structure & Algorithm Visualizations",
+          "url": "https://visualgo.net/en",
+          "source": "VisuAlgo",
+          "summary": "Visual step-by-step trace tool for sorting, BSTs, heaps, shortest paths, and recursion trees.",
+          "type": "guide"
+        },
+        {
+          "title": "CP-Algorithms: Graph, Tree & Dynamic Programming Guides",
+          "url": "https://cp-algorithms.com/",
+          "source": "CP-Algorithms",
+          "summary": "Mathematically rigorous algorithm articles with proofs and clean C++/Python implementations.",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m04-i03-class-09-graphs-bfs-dfs-topological-sort-union-find",
+      "moduleOrder": 4,
+      "itemOrder": 3,
+      "title": "Class 09: Graphs — BFS, DFS, Topological Sort & Union-Find",
+      "resources": [
+        {
+          "title": "CP-Algorithms: Graph, Tree & Dynamic Programming Guides",
+          "url": "https://cp-algorithms.com/",
+          "source": "CP-Algorithms",
+          "summary": "Mathematically rigorous algorithm articles with proofs and clean C++/Python implementations.",
+          "type": "guide"
+        },
+        {
+          "title": "VisuAlgo: Interactive Data Structure & Algorithm Visualizations",
+          "url": "https://visualgo.net/en",
+          "source": "VisuAlgo",
+          "summary": "Visual step-by-step trace tool for sorting, BSTs, heaps, shortest paths, and recursion trees.",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m05-i01-class-10-1d-dynamic-programming-state-transitions",
+      "moduleOrder": 5,
+      "itemOrder": 1,
+      "title": "Class 10: 1D Dynamic Programming & State Transitions",
+      "resources": [
+        {
+          "title": "CP-Algorithms: Graph, Tree & Dynamic Programming Guides",
+          "url": "https://cp-algorithms.com/",
+          "source": "CP-Algorithms",
+          "summary": "Mathematically rigorous algorithm articles with proofs and clean C++/Python implementations.",
+          "type": "guide"
+        },
+        {
+          "title": "Learn C++ & Modern STL Foundations",
+          "url": "https://www.learncpp.com/",
+          "source": "LearnCpp",
+          "summary": "Structured C++ handbook covering RAII, references, classes, object lifetimes, and STL containers.",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m05-i03-class-11-2d-dynamic-programming-grid-string-recurrences",
+      "moduleOrder": 5,
+      "itemOrder": 3,
+      "title": "Class 11: 2D Dynamic Programming & Grid/String Recurrences",
+      "resources": [
+        {
+          "title": "CP-Algorithms: Graph, Tree & Dynamic Programming Guides",
+          "url": "https://cp-algorithms.com/",
+          "source": "CP-Algorithms",
+          "summary": "Mathematically rigorous algorithm articles with proofs and clean C++/Python implementations.",
+          "type": "guide"
+        },
+        {
+          "title": "C Standard Library & Core Language Reference",
+          "url": "https://en.cppreference.com/w/c",
+          "source": "cppreference",
+          "summary": "Complete technical reference for C memory management, pointers, structs, and standard library functions.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m06-i01-class-12-greedy-algorithms-interval-scheduling",
+      "moduleOrder": 6,
+      "itemOrder": 1,
+      "title": "Class 12: Greedy Algorithms & Interval Scheduling",
+      "resources": [
+        {
+          "title": "CP-Algorithms: Graph, Tree & Dynamic Programming Guides",
+          "url": "https://cp-algorithms.com/",
+          "source": "CP-Algorithms",
+          "summary": "Mathematically rigorous algorithm articles with proofs and clean C++/Python implementations.",
+          "type": "guide"
+        },
+        {
+          "title": "VisuAlgo: Interactive Data Structure & Algorithm Visualizations",
+          "url": "https://visualgo.net/en",
+          "source": "VisuAlgo",
+          "summary": "Visual step-by-step trace tool for sorting, BSTs, heaps, shortest paths, and recursion trees.",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m06-i03-class-13-bit-manipulation-timed-interview-synthesis",
+      "moduleOrder": 6,
+      "itemOrder": 3,
+      "title": "Class 13: Bit Manipulation & Timed Interview Synthesis",
+      "resources": [
+        {
+          "title": "CP-Algorithms: Graph, Tree & Dynamic Programming Guides",
+          "url": "https://cp-algorithms.com/",
+          "source": "CP-Algorithms",
+          "summary": "Mathematically rigorous algorithm articles with proofs and clean C++/Python implementations.",
+          "type": "guide"
+        },
+        {
+          "title": "Learn C++ & Modern STL Foundations",
+          "url": "https://www.learncpp.com/",
+          "source": "LearnCpp",
+          "summary": "Structured C++ handbook covering RAII, references, classes, object lifetimes, and STL containers.",
+          "type": "guide"
+        }
+      ]
+    }
+  ]
+}

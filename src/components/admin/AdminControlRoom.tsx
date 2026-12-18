@@ -7,17 +7,19 @@ import { BlogModerationTab } from "./BlogModerationTab";
 import { DeadLinksTab } from "./DeadLinksTab";
 import { RequestsStudioTab } from "./RequestsStudioTab";
 import { StudentAnalyticsTab } from "./StudentAnalyticsTab";
+import { StudentsNoticesTab } from "./StudentsNoticesTab";
 import type {
   AdminBlogPost,
   AdminCourse,
   AdminCourseRequest,
   AdminDeadLink,
+  AdminSentNotice,
   AdminStudentAnalytics,
   AdminSubmission,
 } from "./types";
 import styles from "./admin.module.css";
 
-type AdminTabKey = "requests" | "assignments" | "dead_links" | "blogs" | "students";
+type AdminTabKey = "requests" | "assignments" | "dead_links" | "blogs" | "students" | "students_notices";
 
 export function AdminControlRoom() {
   const [activeTab, setActiveTab] = useState<AdminTabKey>("requests");
@@ -28,6 +30,7 @@ export function AdminControlRoom() {
   const [adminPosts, setAdminPosts] = useState<AdminBlogPost[]>([]);
   const [studentPosts, setStudentPosts] = useState<AdminBlogPost[]>([]);
   const [studentAnalytics, setStudentAnalytics] = useState<AdminStudentAnalytics | null>(null);
+  const [adminNotices, setAdminNotices] = useState<AdminSentNotice[]>([]);
   const [loading, setLoading] = useState(true);
   const [notice, setNotice] = useState<{ text: string; ok: boolean } | null>(null);
 
@@ -105,6 +108,17 @@ export function AdminControlRoom() {
     }
   }, []);
 
+  const loadAdminNotices = useCallback(async () => {
+    try {
+      const response = await fetch("/api/admin/notices", { cache: "no-store" });
+      if (!response.ok) return;
+      const data = await response.json().catch(() => null) as { notices?: AdminSentNotice[] } | null;
+      if (data?.notices) setAdminNotices(data.notices);
+    } catch {
+      // Leave the previous snapshot in place.
+    }
+  }, []);
+
   useEffect(() => {
     let cancelled = false;
     void (async () => {
@@ -115,11 +129,12 @@ export function AdminControlRoom() {
         loadDeadLinks(),
         loadBlogs(),
         loadStudentAnalytics(),
+        loadAdminNotices(),
       ]);
       if (!cancelled) setLoading(false);
     })();
     return () => { cancelled = true; };
-  }, [loadRequests, loadCourses, loadSubmissions, loadDeadLinks, loadBlogs, loadStudentAnalytics]);
+  }, [loadRequests, loadCourses, loadSubmissions, loadDeadLinks, loadBlogs, loadStudentAnalytics, loadAdminNotices]);
 
   const tabs: Array<{ key: AdminTabKey; label: string; count: number }> = [
     {
@@ -147,6 +162,11 @@ export function AdminControlRoom() {
       label: "Student Analytics",
       count: studentAnalytics?.metrics.active ?? 0,
     },
+    {
+      key: "students_notices",
+      label: "Students & Notices",
+      count: studentAnalytics?.metrics.totalLearners ?? 0,
+    },
   ];
 
   return (
@@ -156,8 +176,8 @@ export function AdminControlRoom() {
           <p className={styles.eyebrow}>Admin control room</p>
           <h1 className={styles.title}>Operations Console</h1>
           <p className={styles.subtitle}>
-            Five operational queues for curriculum requests, assignment approvals, video-link health, blog moderation,
-            and student retention analytics.
+            Operational queues for curriculum requests, assignment approvals, video-link health, blog moderation,
+            student retention analytics, and targeted learner notices.
           </p>
         </div>
         <Link href="/dashboard" className={styles.backLink}>← Back to learner dashboard</Link>
@@ -227,6 +247,15 @@ export function AdminControlRoom() {
           <StudentAnalyticsTab
             data={studentAnalytics}
             onRefresh={loadStudentAnalytics}
+          />
+        )}
+        {!loading && activeTab === "students_notices" && (
+          <StudentsNoticesTab
+            data={studentAnalytics}
+            notices={adminNotices}
+            onRefreshStudents={loadStudentAnalytics}
+            onRefreshNotices={loadAdminNotices}
+            onNotify={notify}
           />
         )}
       </div>

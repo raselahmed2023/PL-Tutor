@@ -1,0 +1,269 @@
+{
+  "courseCode": "PL-FIN-101",
+  "items": [
+    {
+      "itemKey": "m01-i01-class-01-financial-modelling-excel-for-finance",
+      "moduleOrder": 1,
+      "itemOrder": 1,
+      "title": "Class 01: Financial Modelling & Excel for Finance",
+      "resources": [
+        {
+          "title": "Storytelling with Data: Effective Charts & Executive Reports",
+          "url": "https://www.storytellingwithdata.com/blog",
+          "source": "Storytelling with Data",
+          "summary": "Practical editorial essays on removing visual clutter, choosing right chart encodings, and framing KPIs.",
+          "type": "blog"
+        },
+        {
+          "title": "Discounted Cash Flow (DCF) Valuation Formula & Walkthrough",
+          "url": "https://www.investopedia.com/terms/d/dcf.asp",
+          "source": "Investopedia",
+          "summary": "Step-by-step guide to projecting unlevered free cash flow, discount factors, and terminal valuation.",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m01-i02-class-02-dse-financial-statement-mapping-accounting-foundations",
+      "moduleOrder": 1,
+      "itemOrder": 2,
+      "title": "Class 02: DSE Financial Statement Mapping & Accounting Foundations",
+      "resources": [
+        {
+          "title": "Financial Statements: Income Statement, Balance Sheet & Cash Flow",
+          "url": "https://www.investopedia.com/terms/f/financial-statements.asp",
+          "source": "Investopedia",
+          "summary": "Clear structural breakdown of the three core financial statements and how operating items reconcile.",
+          "type": "guide"
+        },
+        {
+          "title": "Storytelling with Data: Effective Charts & Executive Reports",
+          "url": "https://www.storytellingwithdata.com/blog",
+          "source": "Storytelling with Data",
+          "summary": "Practical editorial essays on removing visual clutter, choosing right chart encodings, and framing KPIs.",
+          "type": "blog"
+        }
+      ]
+    },
+    {
+      "itemKey": "m01-i03-class-03-building-an-integrated-3-statement-model",
+      "moduleOrder": 1,
+      "itemOrder": 3,
+      "title": "Class 03: Building an Integrated 3-Statement Model",
+      "resources": [
+        {
+          "title": "Financial Statements: Income Statement, Balance Sheet & Cash Flow",
+          "url": "https://www.investopedia.com/terms/f/financial-statements.asp",
+          "source": "Investopedia",
+          "summary": "Clear structural breakdown of the three core financial statements and how operating items reconcile.",
+          "type": "guide"
+        },
+        {
+          "title": "CFI Financial Modeling & FP&A Best Practices",
+          "url": "https://corporatefinanceinstitute.com/resources/financial-modeling/",
+          "source": "Corporate Finance Institute",
+          "summary": "Practical corporate finance articles on driver-based forecasting, three-statement linking, and model auditing.",
+          "type": "blog"
+        }
+      ]
+    },
+    {
+      "itemKey": "m01-i04-class-04-scenario-analysis-sensitivity-model-integrity-audits",
+      "moduleOrder": 1,
+      "itemOrder": 4,
+      "title": "Class 04: Scenario Analysis, Sensitivity & Model Integrity Audits",
+      "resources": [
+        {
+          "title": "Aswath Damodaran Valuation Resources & Corporate Finance Notes",
+          "url": "https://pages.stern.nyu.edu/~adamodar/",
+          "source": "NYU Stern (Damodaran)",
+          "summary": "University valuation reference covering WACC, country risk, industry multiples, and cash flow modeling.",
+          "type": "guide"
+        },
+        {
+          "title": "CFI Financial Modeling & FP&A Best Practices",
+          "url": "https://corporatefinanceinstitute.com/resources/financial-modeling/",
+          "source": "Corporate Finance Institute",
+          "summary": "Practical corporate finance articles on driver-based forecasting, three-statement linking, and model auditing.",
+          "type": "blog"
+        }
+      ]
+    },
+    {
+      "itemKey": "m02-i01-class-05-dcf-foundations-free-cash-flow-forecasting",
+      "moduleOrder": 2,
+      "itemOrder": 1,
+      "title": "Class 05: DCF Foundations & Free Cash Flow Forecasting",
+      "resources": [
+        {
+          "title": "Discounted Cash Flow (DCF) Valuation Formula & Walkthrough",
+          "url": "https://www.investopedia.com/terms/d/dcf.asp",
+          "source": "Investopedia",
+          "summary": "Step-by-step guide to projecting unlevered free cash flow, discount factors, and terminal valuation.",
+          "type": "guide"
+        },
+        {
+          "title": "CFI Financial Modeling & FP&A Best Practices",
+          "url": "https://corporatefinanceinstitute.com/resources/financial-modeling/",
+          "source": "Corporate Finance Institute",
+          "summary": "Practical corporate finance articles on driver-based forecasting, three-statement linking, and model auditing.",
+          "type": "blog"
+        }
+      ]
+    },
+    {
+      "itemKey": "m02-i02-class-06-bangladesh-bd-wacc-cost-of-capital-modelling",
+      "moduleOrder": 2,
+      "itemOrder": 2,
+      "title": "Class 06: Bangladesh (BD) WACC & Cost of Capital Modelling",
+      "resources": [
+        {
+          "title": "Aswath Damodaran Valuation Resources & Corporate Finance Notes",
+          "url": "https://pages.stern.nyu.edu/~adamodar/",
+          "source": "NYU Stern (Damodaran)",
+          "summary": "University valuation reference covering WACC, country risk, industry multiples, and cash flow modeling.",
+          "type": "guide"
+        },
+        {
+          "title": "Discounted Cash Flow (DCF) Valuation Formula & Walkthrough",
+          "url": "https://www.investopedia.com/terms/d/dcf.asp",
+          "source": "Investopedia",
+          "summary": "Step-by-step guide to projecting unlevered free cash flow, discount factors, and terminal valuation.",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m02-i03-class-07-dse-comparable-companies-market-multiples",
+      "moduleOrder": 2,
+      "itemOrder": 3,
+      "title": "Class 07: DSE Comparable Companies & Market Multiples",
+      "resources": [
+        {
+          "title": "Aswath Damodaran Valuation Resources & Corporate Finance Notes",
+          "url": "https://pages.stern.nyu.edu/~adamodar/",
+          "source": "NYU Stern (Damodaran)",
+          "summary": "University valuation reference covering WACC, country risk, industry multiples, and cash flow modeling.",
+          "type": "guide"
+        },
+        {
+          "title": "Financial Statements: Income Statement, Balance Sheet & Cash Flow",
+          "url": "https://www.investopedia.com/terms/f/financial-statements.asp",
+          "source": "Investopedia",
+          "summary": "Clear structural breakdown of the three core financial statements and how operating items reconcile.",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m02-i04-class-08-football-field-valuation-investment-memo-deck",
+      "moduleOrder": 2,
+      "itemOrder": 4,
+      "title": "Class 08: Football Field Valuation & Investment Memo Deck",
+      "resources": [
+        {
+          "title": "Aswath Damodaran Valuation Resources & Corporate Finance Notes",
+          "url": "https://pages.stern.nyu.edu/~adamodar/",
+          "source": "NYU Stern (Damodaran)",
+          "summary": "University valuation reference covering WACC, country risk, industry multiples, and cash flow modeling.",
+          "type": "guide"
+        },
+        {
+          "title": "Discounted Cash Flow (DCF) Valuation Formula & Walkthrough",
+          "url": "https://www.investopedia.com/terms/d/dcf.asp",
+          "source": "Investopedia",
+          "summary": "Step-by-step guide to projecting unlevered free cash flow, discount factors, and terminal valuation.",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m03-i01-class-09-fp-a-planning-budgeting-variance-analysis",
+      "moduleOrder": 3,
+      "itemOrder": 1,
+      "title": "Class 09: FP&A Planning, Budgeting & Variance Analysis",
+      "resources": [
+        {
+          "title": "CFI Financial Modeling & FP&A Best Practices",
+          "url": "https://corporatefinanceinstitute.com/resources/financial-modeling/",
+          "source": "Corporate Finance Institute",
+          "summary": "Practical corporate finance articles on driver-based forecasting, three-statement linking, and model auditing.",
+          "type": "blog"
+        },
+        {
+          "title": "Storytelling with Data: Effective Charts & Executive Reports",
+          "url": "https://www.storytellingwithdata.com/blog",
+          "source": "Storytelling with Data",
+          "summary": "Practical editorial essays on removing visual clutter, choosing right chart encodings, and framing KPIs.",
+          "type": "blog"
+        }
+      ]
+    },
+    {
+      "itemKey": "m03-i02-class-10-capex-feasibility-project-financial-evaluation",
+      "moduleOrder": 3,
+      "itemOrder": 2,
+      "title": "Class 10: Capex Feasibility & Project Financial Evaluation",
+      "resources": [
+        {
+          "title": "Discounted Cash Flow (DCF) Valuation Formula & Walkthrough",
+          "url": "https://www.investopedia.com/terms/d/dcf.asp",
+          "source": "Investopedia",
+          "summary": "Step-by-step guide to projecting unlevered free cash flow, discount factors, and terminal valuation.",
+          "type": "guide"
+        },
+        {
+          "title": "Aswath Damodaran Valuation Resources & Corporate Finance Notes",
+          "url": "https://pages.stern.nyu.edu/~adamodar/",
+          "source": "NYU Stern (Damodaran)",
+          "summary": "University valuation reference covering WACC, country risk, industry multiples, and cash flow modeling.",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m03-i03-class-11-annual-budget-consolidation-management-reporting",
+      "moduleOrder": 3,
+      "itemOrder": 3,
+      "title": "Class 11: Annual Budget Consolidation & Management Reporting",
+      "resources": [
+        {
+          "title": "CFI Financial Modeling & FP&A Best Practices",
+          "url": "https://corporatefinanceinstitute.com/resources/financial-modeling/",
+          "source": "Corporate Finance Institute",
+          "summary": "Practical corporate finance articles on driver-based forecasting, three-statement linking, and model auditing.",
+          "type": "blog"
+        },
+        {
+          "title": "Storytelling with Data: Effective Charts & Executive Reports",
+          "url": "https://www.storytellingwithdata.com/blog",
+          "source": "Storytelling with Data",
+          "summary": "Practical editorial essays on removing visual clutter, choosing right chart encodings, and framing KPIs.",
+          "type": "blog"
+        }
+      ]
+    },
+    {
+      "itemKey": "m03-i04-class-12-fp-a-annual-cycle-capstone",
+      "moduleOrder": 3,
+      "itemOrder": 4,
+      "title": "Class 12: FP&A Annual Cycle & Capstone",
+      "resources": [
+        {
+          "title": "CFI Financial Modeling & FP&A Best Practices",
+          "url": "https://corporatefinanceinstitute.com/resources/financial-modeling/",
+          "source": "Corporate Finance Institute",
+          "summary": "Practical corporate finance articles on driver-based forecasting, three-statement linking, and model auditing.",
+          "type": "blog"
+        },
+        {
+          "title": "Storytelling with Data: Effective Charts & Executive Reports",
+          "url": "https://www.storytellingwithdata.com/blog",
+          "source": "Storytelling with Data",
+          "summary": "Practical editorial essays on removing visual clutter, choosing right chart encodings, and framing KPIs.",
+          "type": "blog"
+        }
+      ]
+    }
+  ]
+}

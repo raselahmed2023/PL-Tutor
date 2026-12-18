@@ -1,0 +1,49 @@
+{
+  "courseCode": "PL-DEMO-101",
+  "items": [
+    {
+      "itemKey": "m01-i01-relate-books-readers-and-loans",
+      "moduleOrder": 1,
+      "itemOrder": 1,
+      "title": "Relate books, readers and loans",
+      "resources": [
+        {
+          "title": "PostgreSQL Tutorial: Tables, Keys & Core SQL Syntax",
+          "url": "https://www.postgresql.org/docs/current/tutorial-sql.html",
+          "source": "PostgreSQL Docs",
+          "summary": "Official step-by-step SQL introduction covering tables, primary/foreign keys, views, and joins.",
+          "type": "docs"
+        },
+        {
+          "title": "PostgreSQL Official Tutorial & SQL Query Guide",
+          "url": "https://www.postgresql.org/docs/current/queries.html",
+          "source": "PostgreSQL Docs",
+          "summary": "Official PostgreSQL reference on joins, grouping, filtering, subqueries, and relational design.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m02-i01-maintain-a-changing-library-catalog",
+      "moduleOrder": 2,
+      "itemOrder": 1,
+      "title": "Maintain a changing library catalog",
+      "resources": [
+        {
+          "title": "PostgreSQL Tutorial: Tables, Keys & Core SQL Syntax",
+          "url": "https://www.postgresql.org/docs/current/tutorial-sql.html",
+          "source": "PostgreSQL Docs",
+          "summary": "Official step-by-step SQL introduction covering tables, primary/foreign keys, views, and joins.",
+          "type": "docs"
+        },
+        {
+          "title": "PostgreSQL Official Tutorial & SQL Query Guide",
+          "url": "https://www.postgresql.org/docs/current/queries.html",
+          "source": "PostgreSQL Docs",
+          "summary": "Official PostgreSQL reference on joins, grouping, filtering, subqueries, and relational design.",
+          "type": "docs"
+        }
+      ]
+    }
+  ]
+}

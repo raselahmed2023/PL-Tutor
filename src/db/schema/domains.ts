@@ -42,3 +42,4 @@ export const reviewStatuses = textDomain("pending", "approved", "revision_reques
 export const gemReasons = textDomain("daily_video", "quiz_pass", "streak_bonus", "early_unlock_redeem");
 export const blogCategories = textDomain("admin_update", "student_blog");
 export const badgeTypes = textDomain("hands_on_experience");
+export const noticeTargets = textDomain("course_all", "course_inactive", "specific_student");

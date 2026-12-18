@@ -1,0 +1,2434 @@
+{
+  "courseCode": "PL-FSAI-201",
+  "quizzes": [
+    {
+      "itemKey": "m01-i04-typescript-backend-checkpoint",
+      "moduleOrder": 1,
+      "itemOrder": 4,
+      "title": "TypeScript Backend Checkpoint",
+      "passThreshold": 90,
+      "questions": [
+        {
+          "id": "35988d26b4d1c7f6-1",
+          "prompt": "Which option best matches “array type with specified positions”?",
+          "options": [
+            "never",
+            "tuple",
+            "enum",
+            "optional property"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “tuple” is “array type with specified positions”.",
+          "skill": "foundation",
+          "topic": "tuple",
+          "objective": "Recognize the prerequisite concept tuple.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "35988d26b4d1c7f6-2",
+          "prompt": "Which option best matches “type of a function that cannot return normally or finish”?",
+          "options": [
+            "unknown",
+            "optional property",
+            "never",
+            "tuple"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “never” is “type of a function that cannot return normally or finish”.",
+          "skill": "foundation",
+          "topic": "never",
+          "objective": "Recognize the prerequisite concept never.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "35988d26b4d1c7f6-3",
+          "prompt": "Which option best matches “value requiring checks before use”?",
+          "options": [
+            "enum",
+            "tuple",
+            "never",
+            "unknown"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “unknown” is “value requiring checks before use”.",
+          "skill": "foundation",
+          "topic": "unknown",
+          "objective": "Recognize the prerequisite concept unknown.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "35988d26b4d1c7f6-4",
+          "prompt": "Which option best matches “named set of constants”?",
+          "options": [
+            "enum",
+            "optional property",
+            "never",
+            "unknown"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “enum” is “named set of constants”.",
+          "skill": "foundation",
+          "topic": "enum",
+          "objective": "Recognize the prerequisite concept enum.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "35988d26b4d1c7f6-5",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “declare an object shape”",
+          "options": [
+            "union",
+            "interface",
+            "narrowing",
+            "readonly"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “interface” is “declare an object shape”.",
+          "skill": "concept",
+          "topic": "interface",
+          "objective": "Distinguish interface from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "35988d26b4d1c7f6-6",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “allow one of several types”",
+          "options": [
+            "generic",
+            "readonly",
+            "union",
+            "interface"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “union” is “allow one of several types”.",
+          "skill": "concept",
+          "topic": "union",
+          "objective": "Distinguish union from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "35988d26b4d1c7f6-7",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “type parameter for reusable code”",
+          "options": [
+            "narrowing",
+            "interface",
+            "union",
+            "generic"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “generic” is “type parameter for reusable code”.",
+          "skill": "concept",
+          "topic": "generic",
+          "objective": "Distinguish generic from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "35988d26b4d1c7f6-8",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “refine a type through a runtime check”",
+          "options": [
+            "narrowing",
+            "readonly",
+            "union",
+            "generic"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “narrowing” is “refine a type through a runtime check”.",
+          "skill": "concept",
+          "topic": "narrowing",
+          "objective": "Distinguish narrowing from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "35988d26b4d1c7f6-9",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “prevent reassignment of a property through a type”",
+          "options": [
+            "interface",
+            "readonly",
+            "generic",
+            "narrowing"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “readonly” is “prevent reassignment of a property through a type”.",
+          "skill": "concept",
+          "topic": "readonly",
+          "objective": "Distinguish readonly from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "35988d26b4d1c7f6-10",
+          "prompt": "Declare a named TypeScript object contract that supports declaration merging. Which option fits?",
+          "options": [
+            "union",
+            "narrowing",
+            "interface",
+            "readonly"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “interface” is “declare an object shape”.",
+          "skill": "application",
+          "topic": "interface",
+          "objective": "Identify when to apply interface in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "35988d26b4d1c7f6-11",
+          "prompt": "Accept either a string or a number with a single type expression. Which option fits?",
+          "options": [
+            "generic",
+            "readonly",
+            "interface",
+            "union"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “union” is “allow one of several types”.",
+          "skill": "application",
+          "topic": "union",
+          "objective": "Identify when to apply union in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "35988d26b4d1c7f6-12",
+          "prompt": "Keep a function’s return type linked to the caller’s supplied type parameter. Which option fits?",
+          "options": [
+            "generic",
+            "narrowing",
+            "interface",
+            "union"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “generic” is “type parameter for reusable code”.",
+          "skill": "application",
+          "topic": "generic",
+          "objective": "Identify when to apply generic in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "35988d26b4d1c7f6-13",
+          "prompt": "Use a typeof check to establish which member a value belongs to. Which option fits?",
+          "options": [
+            "readonly",
+            "narrowing",
+            "union",
+            "generic"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “narrowing” is “refine a type through a runtime check”.",
+          "skill": "application",
+          "topic": "narrowing",
+          "objective": "Identify when to apply narrowing in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "35988d26b4d1c7f6-14",
+          "prompt": "Prevent assignment to a field through a typed reference. Which option fits?",
+          "options": [
+            "interface",
+            "generic",
+            "readonly",
+            "narrowing"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “readonly” is “prevent reassignment of a property through a type”.",
+          "skill": "application",
+          "topic": "readonly",
+          "objective": "Identify when to apply readonly in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "35988d26b4d1c7f6-15",
+          "prompt": "Type a pair with a string first and number second. Which option fits?",
+          "options": [
+            "never",
+            "enum",
+            "optional property",
+            "tuple"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “tuple” is “array type with specified positions”.",
+          "skill": "scenario",
+          "topic": "tuple",
+          "objective": "Identify when to apply tuple in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "35988d26b4d1c7f6-16",
+          "prompt": "Annotate a function guaranteed to throw instead of returning. Which option fits?",
+          "options": [
+            "never",
+            "unknown",
+            "optional property",
+            "tuple"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “never” is “type of a function that cannot return normally or finish”.",
+          "skill": "scenario",
+          "topic": "never",
+          "objective": "Identify when to apply never in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "35988d26b4d1c7f6-17",
+          "prompt": "Accept an untrusted value that needs a type check before use. Which option fits?",
+          "options": [
+            "enum",
+            "unknown",
+            "tuple",
+            "never"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “unknown” is “value requiring checks before use”.",
+          "skill": "scenario",
+          "topic": "unknown",
+          "objective": "Identify when to apply unknown in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "35988d26b4d1c7f6-18",
+          "prompt": "Define a named set of related constants. Which option fits?",
+          "options": [
+            "optional property",
+            "never",
+            "enum",
+            "unknown"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “enum” is “named set of constants”.",
+          "skill": "scenario",
+          "topic": "enum",
+          "objective": "Identify when to apply enum in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "35988d26b4d1c7f6-19",
+          "prompt": "A TypeScript value x has type string or number. Inside a branch guarded by typeof x === \"string\", which expression is valid and returns the string length?",
+          "options": [
+            "x.toFixed(2)",
+            "x * 2",
+            "x.length"
+          ],
+          "correctIndex": 2,
+          "explanation": "The branch narrows x to a string, whose length property is numeric.",
+          "skill": "advanced",
+          "topic": "Type narrowing",
+          "objective": "Apply Type narrowing in a new situation and justify the result.",
+          "draft": true,
+          "difficulty": "advanced"
+        },
+        {
+          "id": "35988d26b4d1c7f6-20",
+          "prompt": "In function first<T>(xs: T[]): T, what is T for an argument explicitly typed number[]?",
+          "options": [
+            "number",
+            "number[]",
+            "string"
+          ],
+          "correctIndex": 0,
+          "explanation": "T describes one element, while T[] describes the array.",
+          "skill": "advanced",
+          "topic": "Type parameters",
+          "objective": "Apply Type parameters in a new situation and justify the result.",
+          "draft": true,
+          "difficulty": "advanced"
+        }
+      ]
+    },
+    {
+      "itemKey": "m02-i03-api-design-checkpoint",
+      "moduleOrder": 2,
+      "itemOrder": 3,
+      "title": "API Design Checkpoint",
+      "passThreshold": 90,
+      "questions": [
+        {
+          "id": "515ee259df8fedab-1",
+          "prompt": "Which option best matches “declare an object shape”?",
+          "options": [
+            "union",
+            "interface",
+            "narrowing",
+            "readonly"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “interface” is “declare an object shape”.",
+          "skill": "foundation",
+          "topic": "interface",
+          "objective": "Recognize the prerequisite concept interface.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "515ee259df8fedab-2",
+          "prompt": "Which option best matches “allow one of several types”?",
+          "options": [
+            "generic",
+            "readonly",
+            "union",
+            "interface"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “union” is “allow one of several types”.",
+          "skill": "foundation",
+          "topic": "union",
+          "objective": "Recognize the prerequisite concept union.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "515ee259df8fedab-3",
+          "prompt": "Which option best matches “type parameter for reusable code”?",
+          "options": [
+            "narrowing",
+            "interface",
+            "union",
+            "generic"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “generic” is “type parameter for reusable code”.",
+          "skill": "foundation",
+          "topic": "generic",
+          "objective": "Recognize the prerequisite concept generic.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "515ee259df8fedab-4",
+          "prompt": "Which option best matches “refine a type through a runtime check”?",
+          "options": [
+            "narrowing",
+            "readonly",
+            "union",
+            "generic"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “narrowing” is “refine a type through a runtime check”.",
+          "skill": "foundation",
+          "topic": "narrowing",
+          "objective": "Recognize the prerequisite concept narrowing.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "515ee259df8fedab-5",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “process a request before the final handler”",
+          "options": [
+            "route parameter",
+            "middleware",
+            "404",
+            "500"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “middleware” is “process a request before the final handler”.",
+          "skill": "concept",
+          "topic": "middleware",
+          "objective": "Distinguish middleware from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "515ee259df8fedab-6",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “named variable in a URL path”",
+          "options": [
+            "400",
+            "500",
+            "route parameter",
+            "middleware"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “route parameter” is “named variable in a URL path”.",
+          "skill": "concept",
+          "topic": "route parameter",
+          "objective": "Distinguish route parameter from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "515ee259df8fedab-7",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “bad request”",
+          "options": [
+            "404",
+            "middleware",
+            "route parameter",
+            "400"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “400” is “bad request”.",
+          "skill": "concept",
+          "topic": "400",
+          "objective": "Distinguish 400 from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "515ee259df8fedab-8",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “resource not found”",
+          "options": [
+            "404",
+            "500",
+            "route parameter",
+            "400"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “404” is “resource not found”.",
+          "skill": "concept",
+          "topic": "404",
+          "objective": "Distinguish 404 from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "515ee259df8fedab-9",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “internal server error”",
+          "options": [
+            "middleware",
+            "500",
+            "400",
+            "404"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “500” is “internal server error”.",
+          "skill": "concept",
+          "topic": "500",
+          "objective": "Distinguish 500 from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "515ee259df8fedab-10",
+          "prompt": "Run a shared request check before individual endpoint logic. Which option fits?",
+          "options": [
+            "route parameter",
+            "404",
+            "middleware",
+            "500"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “middleware” is “process a request before the final handler”.",
+          "skill": "application",
+          "topic": "middleware",
+          "objective": "Identify when to apply middleware in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "515ee259df8fedab-11",
+          "prompt": "Extract 42 from the path pattern /orders/{id}. Which option fits?",
+          "options": [
+            "400",
+            "500",
+            "middleware",
+            "route parameter"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “route parameter” is “named variable in a URL path”.",
+          "skill": "application",
+          "topic": "route parameter",
+          "objective": "Identify when to apply route parameter in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "515ee259df8fedab-12",
+          "prompt": "The server rejects malformed JSON as a bad request. Which option fits?",
+          "options": [
+            "400",
+            "404",
+            "middleware",
+            "route parameter"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “400” is “bad request”.",
+          "skill": "application",
+          "topic": "400",
+          "objective": "Identify when to apply 400 in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "515ee259df8fedab-13",
+          "prompt": "A valid lookup references a resource that does not exist. Which option fits?",
+          "options": [
+            "500",
+            "404",
+            "route parameter",
+            "400"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “404” is “resource not found”.",
+          "skill": "application",
+          "topic": "404",
+          "objective": "Identify when to apply 404 in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "515ee259df8fedab-14",
+          "prompt": "An unexpected internal exception prevents the service from responding. Which option fits?",
+          "options": [
+            "middleware",
+            "400",
+            "500",
+            "404"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “500” is “internal server error”.",
+          "skill": "application",
+          "topic": "500",
+          "objective": "Identify when to apply 500 in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "515ee259df8fedab-15",
+          "prompt": "Declare a named TypeScript object contract that supports declaration merging. Which option fits?",
+          "options": [
+            "union",
+            "narrowing",
+            "readonly",
+            "interface"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “interface” is “declare an object shape”.",
+          "skill": "scenario",
+          "topic": "interface",
+          "objective": "Identify when to apply interface in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "515ee259df8fedab-16",
+          "prompt": "Accept either a string or a number with a single type expression. Which option fits?",
+          "options": [
+            "union",
+            "generic",
+            "readonly",
+            "interface"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “union” is “allow one of several types”.",
+          "skill": "scenario",
+          "topic": "union",
+          "objective": "Identify when to apply union in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "515ee259df8fedab-17",
+          "prompt": "Keep a function’s return type linked to the caller’s supplied type parameter. Which option fits?",
+          "options": [
+            "narrowing",
+            "generic",
+            "interface",
+            "union"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “generic” is “type parameter for reusable code”.",
+          "skill": "scenario",
+          "topic": "generic",
+          "objective": "Identify when to apply generic in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "515ee259df8fedab-18",
+          "prompt": "Use a typeof check to establish which member a value belongs to. Which option fits?",
+          "options": [
+            "readonly",
+            "union",
+            "narrowing",
+            "generic"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “narrowing” is “refine a type through a runtime check”.",
+          "skill": "scenario",
+          "topic": "narrowing",
+          "objective": "Identify when to apply narrowing in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "515ee259df8fedab-19",
+          "prompt": "A route /courses/:slug receives a request for /courses/sql-basics?page=2. Which value belongs to the path parameter?",
+          "options": [
+            "sql-basics",
+            "2",
+            "courses"
+          ],
+          "correctIndex": 0,
+          "explanation": "The variable segment follows /courses/ and ends before the query portion begins.",
+          "skill": "advanced",
+          "topic": "Routing",
+          "objective": "Apply Routing in a new situation and justify the result.",
+          "draft": true,
+          "difficulty": "advanced"
+        },
+        {
+          "id": "515ee259df8fedab-20",
+          "prompt": "A POST creates a new resource synchronously. Which HTTP response most specifically communicates creation?",
+          "options": [
+            "202",
+            "201",
+            "204"
+          ],
+          "correctIndex": 1,
+          "explanation": "201 records successful creation. 202 means accepted for processing and 204 reports success without content.",
+          "skill": "advanced",
+          "topic": "HTTP creation responses",
+          "objective": "Apply HTTP creation responses in a new situation and justify the result.",
+          "draft": true,
+          "difficulty": "advanced"
+        }
+      ]
+    },
+    {
+      "itemKey": "m03-i04-data-layer-checkpoint",
+      "moduleOrder": 3,
+      "itemOrder": 4,
+      "title": "Data Layer Checkpoint",
+      "passThreshold": 90,
+      "questions": [
+        {
+          "id": "08daa7a6a7e8d51f-1",
+          "prompt": "Which option best matches “process a request before the final handler”?",
+          "options": [
+            "middleware",
+            "route parameter",
+            "404",
+            "500"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “middleware” is “process a request before the final handler”.",
+          "skill": "foundation",
+          "topic": "middleware",
+          "objective": "Recognize the prerequisite concept middleware.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "08daa7a6a7e8d51f-2",
+          "prompt": "Which option best matches “named variable in a URL path”?",
+          "options": [
+            "400",
+            "route parameter",
+            "500",
+            "middleware"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “route parameter” is “named variable in a URL path”.",
+          "skill": "foundation",
+          "topic": "route parameter",
+          "objective": "Recognize the prerequisite concept route parameter.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "08daa7a6a7e8d51f-3",
+          "prompt": "Which option best matches “bad request”?",
+          "options": [
+            "404",
+            "middleware",
+            "400",
+            "route parameter"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “400” is “bad request”.",
+          "skill": "foundation",
+          "topic": "400",
+          "objective": "Recognize the prerequisite concept 400.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "08daa7a6a7e8d51f-4",
+          "prompt": "Which option best matches “resource not found”?",
+          "options": [
+            "500",
+            "route parameter",
+            "400",
+            "404"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “404” is “resource not found”.",
+          "skill": "foundation",
+          "topic": "404",
+          "objective": "Recognize the prerequisite concept 404.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "08daa7a6a7e8d51f-5",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “versioned schema change”",
+          "options": [
+            "migration",
+            "unique constraint",
+            "ROLLBACK",
+            "COMMIT"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “migration” is “versioned schema change”.",
+          "skill": "concept",
+          "topic": "migration",
+          "objective": "Distinguish migration from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "08daa7a6a7e8d51f-6",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “prevent duplicate key values”",
+          "options": [
+            "NOT NULL",
+            "unique constraint",
+            "COMMIT",
+            "migration"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “unique constraint” is “prevent duplicate key values”.",
+          "skill": "concept",
+          "topic": "unique constraint",
+          "objective": "Distinguish unique constraint from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "08daa7a6a7e8d51f-7",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “require a value”",
+          "options": [
+            "ROLLBACK",
+            "migration",
+            "NOT NULL",
+            "unique constraint"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “NOT NULL” is “require a value”.",
+          "skill": "concept",
+          "topic": "NOT NULL",
+          "objective": "Distinguish NOT NULL from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "08daa7a6a7e8d51f-8",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “discard uncommitted changes”",
+          "options": [
+            "COMMIT",
+            "unique constraint",
+            "NOT NULL",
+            "ROLLBACK"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “ROLLBACK” is “discard uncommitted changes”.",
+          "skill": "concept",
+          "topic": "ROLLBACK",
+          "objective": "Distinguish ROLLBACK from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "08daa7a6a7e8d51f-9",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “make a transaction permanent”",
+          "options": [
+            "COMMIT",
+            "migration",
+            "NOT NULL",
+            "ROLLBACK"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “COMMIT” is “make a transaction permanent”.",
+          "skill": "concept",
+          "topic": "COMMIT",
+          "objective": "Distinguish COMMIT from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "08daa7a6a7e8d51f-10",
+          "prompt": "Apply a versioned change to a table definition. Which option fits?",
+          "options": [
+            "unique constraint",
+            "migration",
+            "ROLLBACK",
+            "COMMIT"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “migration” is “versioned schema change”.",
+          "skill": "application",
+          "topic": "migration",
+          "objective": "Identify when to apply migration in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "08daa7a6a7e8d51f-11",
+          "prompt": "Prevent two rows from sharing the same non-null email. Which option fits?",
+          "options": [
+            "NOT NULL",
+            "COMMIT",
+            "unique constraint",
+            "migration"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “unique constraint” is “prevent duplicate key values”.",
+          "skill": "application",
+          "topic": "unique constraint",
+          "objective": "Identify when to apply unique constraint in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "08daa7a6a7e8d51f-12",
+          "prompt": "Require that every row supply a value for a column. Which option fits?",
+          "options": [
+            "ROLLBACK",
+            "migration",
+            "unique constraint",
+            "NOT NULL"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “NOT NULL” is “require a value”.",
+          "skill": "application",
+          "topic": "NOT NULL",
+          "objective": "Identify when to apply NOT NULL in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "08daa7a6a7e8d51f-13",
+          "prompt": "Discard the pending changes in a transaction. Which option fits?",
+          "options": [
+            "ROLLBACK",
+            "COMMIT",
+            "unique constraint",
+            "NOT NULL"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “ROLLBACK” is “discard uncommitted changes”.",
+          "skill": "application",
+          "topic": "ROLLBACK",
+          "objective": "Identify when to apply ROLLBACK in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "08daa7a6a7e8d51f-14",
+          "prompt": "Make a successful transaction’s changes permanent. Which option fits?",
+          "options": [
+            "migration",
+            "COMMIT",
+            "NOT NULL",
+            "ROLLBACK"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “COMMIT” is “make a transaction permanent”.",
+          "skill": "application",
+          "topic": "COMMIT",
+          "objective": "Identify when to apply COMMIT in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "08daa7a6a7e8d51f-15",
+          "prompt": "Run a shared request check before individual endpoint logic. Which option fits?",
+          "options": [
+            "route parameter",
+            "404",
+            "middleware",
+            "500"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “middleware” is “process a request before the final handler”.",
+          "skill": "scenario",
+          "topic": "middleware",
+          "objective": "Identify when to apply middleware in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "08daa7a6a7e8d51f-16",
+          "prompt": "Extract 42 from the path pattern /orders/{id}. Which option fits?",
+          "options": [
+            "400",
+            "500",
+            "middleware",
+            "route parameter"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “route parameter” is “named variable in a URL path”.",
+          "skill": "scenario",
+          "topic": "route parameter",
+          "objective": "Identify when to apply route parameter in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "08daa7a6a7e8d51f-17",
+          "prompt": "The server rejects malformed JSON as a bad request. Which option fits?",
+          "options": [
+            "400",
+            "404",
+            "middleware",
+            "route parameter"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “400” is “bad request”.",
+          "skill": "scenario",
+          "topic": "400",
+          "objective": "Identify when to apply 400 in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "08daa7a6a7e8d51f-18",
+          "prompt": "A valid lookup references a resource that does not exist. Which option fits?",
+          "options": [
+            "500",
+            "404",
+            "route parameter",
+            "400"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “404” is “resource not found”.",
+          "skill": "scenario",
+          "topic": "404",
+          "objective": "Identify when to apply 404 in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "08daa7a6a7e8d51f-19",
+          "prompt": "A table starts with five rows. A transaction inserts three, rolls back and then a separate committed transaction inserts one. How many rows remain?",
+          "options": [
+            "9",
+            "5",
+            "6"
+          ],
+          "correctIndex": 2,
+          "explanation": "The first three additions are undone. The single committed addition remains.",
+          "skill": "advanced",
+          "topic": "Transactions",
+          "objective": "Apply Transactions in a new situation and justify the result.",
+          "draft": true,
+          "difficulty": "advanced"
+        },
+        {
+          "id": "08daa7a6a7e8d51f-20",
+          "prompt": "A required email field must reject both missing values and duplicates. Which combination enforces both?",
+          "options": [
+            "NOT NULL and UNIQUE",
+            "UNIQUE alone",
+            "NOT NULL alone"
+          ],
+          "correctIndex": 0,
+          "explanation": "Nullability and uniqueness are separate checks.",
+          "skill": "advanced",
+          "topic": "Unique and required values",
+          "objective": "Apply Unique and required values in a new situation and justify the result.",
+          "draft": true,
+          "difficulty": "advanced"
+        }
+      ]
+    },
+    {
+      "itemKey": "m04-i03-auth-tenancy-checkpoint",
+      "moduleOrder": 4,
+      "itemOrder": 3,
+      "title": "Auth & Tenancy Checkpoint",
+      "passThreshold": 90,
+      "questions": [
+        {
+          "id": "40a7f016679e554b-1",
+          "prompt": "Which option best matches “versioned schema change”?",
+          "options": [
+            "migration",
+            "unique constraint",
+            "ROLLBACK",
+            "COMMIT"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “migration” is “versioned schema change”.",
+          "skill": "foundation",
+          "topic": "migration",
+          "objective": "Recognize the prerequisite concept migration.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "40a7f016679e554b-2",
+          "prompt": "Which option best matches “prevent duplicate key values”?",
+          "options": [
+            "NOT NULL",
+            "unique constraint",
+            "COMMIT",
+            "migration"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “unique constraint” is “prevent duplicate key values”.",
+          "skill": "foundation",
+          "topic": "unique constraint",
+          "objective": "Recognize the prerequisite concept unique constraint.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "40a7f016679e554b-3",
+          "prompt": "Which option best matches “require a value”?",
+          "options": [
+            "ROLLBACK",
+            "migration",
+            "NOT NULL",
+            "unique constraint"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “NOT NULL” is “require a value”.",
+          "skill": "foundation",
+          "topic": "NOT NULL",
+          "objective": "Recognize the prerequisite concept NOT NULL.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "40a7f016679e554b-4",
+          "prompt": "Which option best matches “discard uncommitted changes”?",
+          "options": [
+            "COMMIT",
+            "unique constraint",
+            "NOT NULL",
+            "ROLLBACK"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “ROLLBACK” is “discard uncommitted changes”.",
+          "skill": "foundation",
+          "topic": "ROLLBACK",
+          "objective": "Recognize the prerequisite concept ROLLBACK.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "40a7f016679e554b-5",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “server-recognized login state”",
+          "options": [
+            "session",
+            "role",
+            "sign out",
+            "expiry"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “session” is “server-recognized login state”.",
+          "skill": "concept",
+          "topic": "session",
+          "objective": "Distinguish session from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "40a7f016679e554b-6",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “group permissions by responsibility”",
+          "options": [
+            "tenant",
+            "role",
+            "expiry",
+            "session"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “role” is “group permissions by responsibility”.",
+          "skill": "concept",
+          "topic": "role",
+          "objective": "Distinguish role from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "40a7f016679e554b-7",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “organization sharing a service”",
+          "options": [
+            "sign out",
+            "session",
+            "tenant",
+            "role"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “tenant” is “organization sharing a service”.",
+          "skill": "concept",
+          "topic": "tenant",
+          "objective": "Distinguish tenant from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "40a7f016679e554b-8",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “end a login session”",
+          "options": [
+            "expiry",
+            "role",
+            "tenant",
+            "sign out"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “sign out” is “end a login session”.",
+          "skill": "concept",
+          "topic": "sign out",
+          "objective": "Distinguish sign out from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "40a7f016679e554b-9",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “time after which a credential becomes invalid”",
+          "options": [
+            "expiry",
+            "session",
+            "tenant",
+            "sign out"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “expiry” is “time after which a credential becomes invalid”.",
+          "skill": "concept",
+          "topic": "expiry",
+          "objective": "Distinguish expiry from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "40a7f016679e554b-10",
+          "prompt": "A server links consecutive authenticated requests to a single sign-in. Which option fits?",
+          "options": [
+            "role",
+            "session",
+            "sign out",
+            "expiry"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “session” is “server-recognized login state”.",
+          "skill": "application",
+          "topic": "session",
+          "objective": "Identify when to apply session in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "40a7f016679e554b-11",
+          "prompt": "Group a set of permissions under an editor designation. Which option fits?",
+          "options": [
+            "tenant",
+            "expiry",
+            "role",
+            "session"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “role” is “group permissions by responsibility”.",
+          "skill": "application",
+          "topic": "role",
+          "objective": "Identify when to apply role in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "40a7f016679e554b-12",
+          "prompt": "Each organization shares one hosted application while owning separate records. Which option fits?",
+          "options": [
+            "sign out",
+            "session",
+            "role",
+            "tenant"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “tenant” is “organization sharing a service”.",
+          "skill": "application",
+          "topic": "tenant",
+          "objective": "Identify when to apply tenant in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "40a7f016679e554b-13",
+          "prompt": "A learner intentionally ends their current login. Which option fits?",
+          "options": [
+            "sign out",
+            "expiry",
+            "role",
+            "tenant"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “sign out” is “end a login session”.",
+          "skill": "application",
+          "topic": "sign out",
+          "objective": "Identify when to apply sign out in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "40a7f016679e554b-14",
+          "prompt": "A login stops working when its time limit is reached. Which option fits?",
+          "options": [
+            "session",
+            "expiry",
+            "tenant",
+            "sign out"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “expiry” is “time after which a credential becomes invalid”.",
+          "skill": "application",
+          "topic": "expiry",
+          "objective": "Identify when to apply expiry in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "40a7f016679e554b-15",
+          "prompt": "Apply a versioned change to a table definition. Which option fits?",
+          "options": [
+            "unique constraint",
+            "ROLLBACK",
+            "migration",
+            "COMMIT"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “migration” is “versioned schema change”.",
+          "skill": "scenario",
+          "topic": "migration",
+          "objective": "Identify when to apply migration in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "40a7f016679e554b-16",
+          "prompt": "Prevent two rows from sharing the same non-null email. Which option fits?",
+          "options": [
+            "NOT NULL",
+            "COMMIT",
+            "migration",
+            "unique constraint"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “unique constraint” is “prevent duplicate key values”.",
+          "skill": "scenario",
+          "topic": "unique constraint",
+          "objective": "Identify when to apply unique constraint in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "40a7f016679e554b-17",
+          "prompt": "Require that every row supply a value for a column. Which option fits?",
+          "options": [
+            "NOT NULL",
+            "ROLLBACK",
+            "migration",
+            "unique constraint"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “NOT NULL” is “require a value”.",
+          "skill": "scenario",
+          "topic": "NOT NULL",
+          "objective": "Identify when to apply NOT NULL in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "40a7f016679e554b-18",
+          "prompt": "Discard the pending changes in a transaction. Which option fits?",
+          "options": [
+            "COMMIT",
+            "ROLLBACK",
+            "unique constraint",
+            "NOT NULL"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “ROLLBACK” is “discard uncommitted changes”.",
+          "skill": "scenario",
+          "topic": "ROLLBACK",
+          "objective": "Identify when to apply ROLLBACK in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "40a7f016679e554b-19",
+          "prompt": "A session expires exactly 30 minutes after sign-in at 14:10. There is no automatic renewal. At 14:41, which result follows?",
+          "options": [
+            "The session has 29 minutes remaining",
+            "Sign-in is required again",
+            "The session is valid until midnight"
+          ],
+          "correctIndex": 1,
+          "explanation": "The fixed lifetime ended at 14:40. The requested time is one minute later.",
+          "skill": "advanced",
+          "topic": "Session lifetime",
+          "objective": "Apply Session lifetime in a new situation and justify the result.",
+          "draft": true,
+          "difficulty": "advanced"
+        },
+        {
+          "id": "40a7f016679e554b-20",
+          "prompt": "Which ownership check should apply to a private note in a shared service?",
+          "options": [
+            "Match only the note title",
+            "Match only the owner’s display name",
+            "Match both organization and owner"
+          ],
+          "correctIndex": 2,
+          "explanation": "Both organization membership and record ownership matter. Names are unreliable identifiers.",
+          "skill": "advanced",
+          "topic": "Data ownership",
+          "objective": "Apply Data ownership in a new situation and justify the result.",
+          "draft": true,
+          "difficulty": "advanced"
+        }
+      ]
+    },
+    {
+      "itemKey": "m05-i05-ai-rag-checkpoint",
+      "moduleOrder": 5,
+      "itemOrder": 5,
+      "title": "AI RAG Checkpoint",
+      "passThreshold": 90,
+      "questions": [
+        {
+          "id": "e1933858135b09f0-1",
+          "prompt": "Which option best matches “server-recognized login state”?",
+          "options": [
+            "role",
+            "session",
+            "sign out",
+            "expiry"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “session” is “server-recognized login state”.",
+          "skill": "foundation",
+          "topic": "session",
+          "objective": "Recognize the prerequisite concept session.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "e1933858135b09f0-2",
+          "prompt": "Which option best matches “group permissions by responsibility”?",
+          "options": [
+            "tenant",
+            "expiry",
+            "role",
+            "session"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “role” is “group permissions by responsibility”.",
+          "skill": "foundation",
+          "topic": "role",
+          "objective": "Recognize the prerequisite concept role.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "e1933858135b09f0-3",
+          "prompt": "Which option best matches “organization sharing a service”?",
+          "options": [
+            "sign out",
+            "session",
+            "role",
+            "tenant"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “tenant” is “organization sharing a service”.",
+          "skill": "foundation",
+          "topic": "tenant",
+          "objective": "Recognize the prerequisite concept tenant.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "e1933858135b09f0-4",
+          "prompt": "Which option best matches “end a login session”?",
+          "options": [
+            "sign out",
+            "expiry",
+            "role",
+            "tenant"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “sign out” is “end a login session”.",
+          "skill": "foundation",
+          "topic": "sign out",
+          "objective": "Recognize the prerequisite concept sign out.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "e1933858135b09f0-5",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “render React on the server without shipping its component code to the client”",
+          "options": [
+            "client component",
+            "server component",
+            "hydration",
+            "route handler"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “server component” is “render React on the server without shipping its component code to the client”.",
+          "skill": "concept",
+          "topic": "server component",
+          "objective": "Distinguish server component from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "e1933858135b09f0-6",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “interactive component that can use state”",
+          "options": [
+            "Suspense",
+            "route handler",
+            "client component",
+            "server component"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “client component” is “interactive component that can use state”.",
+          "skill": "concept",
+          "topic": "client component",
+          "objective": "Distinguish client component from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "e1933858135b09f0-7",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “show fallback UI while children load”",
+          "options": [
+            "hydration",
+            "server component",
+            "client component",
+            "Suspense"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “Suspense” is “show fallback UI while children load”.",
+          "skill": "concept",
+          "topic": "Suspense",
+          "objective": "Distinguish Suspense from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "e1933858135b09f0-8",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “attach React behavior to rendered HTML”",
+          "options": [
+            "hydration",
+            "route handler",
+            "client component",
+            "Suspense"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “hydration” is “attach React behavior to rendered HTML”.",
+          "skill": "concept",
+          "topic": "hydration",
+          "objective": "Distinguish hydration from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "e1933858135b09f0-9",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “implement an HTTP endpoint in the app directory”",
+          "options": [
+            "server component",
+            "route handler",
+            "Suspense",
+            "hydration"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “route handler” is “implement an HTTP endpoint in the app directory”.",
+          "skill": "concept",
+          "topic": "route handler",
+          "objective": "Distinguish route handler from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "e1933858135b09f0-10",
+          "prompt": "Read private data during rendering without shipping the rendering component’s code to the browser. Which option fits?",
+          "options": [
+            "client component",
+            "hydration",
+            "server component",
+            "route handler"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “server component” is “render React on the server without shipping its component code to the client”.",
+          "skill": "application",
+          "topic": "server component",
+          "objective": "Identify when to apply server component in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "e1933858135b09f0-11",
+          "prompt": "A button uses local state and an onClick handler. Which option fits?",
+          "options": [
+            "Suspense",
+            "route handler",
+            "server component",
+            "client component"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “client component” is “interactive component that can use state”.",
+          "skill": "application",
+          "topic": "client component",
+          "objective": "Identify when to apply client component in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "e1933858135b09f0-12",
+          "prompt": "Show a placeholder while a nested component waits for data. Which option fits?",
+          "options": [
+            "Suspense",
+            "hydration",
+            "server component",
+            "client component"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “Suspense” is “show fallback UI while children load”.",
+          "skill": "application",
+          "topic": "Suspense",
+          "objective": "Identify when to apply Suspense in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "e1933858135b09f0-13",
+          "prompt": "The browser attaches React behavior to server-rendered interactive markup. Which option fits?",
+          "options": [
+            "route handler",
+            "hydration",
+            "client component",
+            "Suspense"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “hydration” is “attach React behavior to rendered HTML”.",
+          "skill": "application",
+          "topic": "hydration",
+          "objective": "Identify when to apply hydration in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "e1933858135b09f0-14",
+          "prompt": "An app directory module must respond to GET with JSON. Which option fits?",
+          "options": [
+            "server component",
+            "Suspense",
+            "route handler",
+            "hydration"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “route handler” is “implement an HTTP endpoint in the app directory”.",
+          "skill": "application",
+          "topic": "route handler",
+          "objective": "Identify when to apply route handler in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "e1933858135b09f0-15",
+          "prompt": "A server links consecutive authenticated requests to a single sign-in. Which option fits?",
+          "options": [
+            "role",
+            "sign out",
+            "expiry",
+            "session"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “session” is “server-recognized login state”.",
+          "skill": "scenario",
+          "topic": "session",
+          "objective": "Identify when to apply session in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "e1933858135b09f0-16",
+          "prompt": "Group a set of permissions under an editor designation. Which option fits?",
+          "options": [
+            "role",
+            "tenant",
+            "expiry",
+            "session"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “role” is “group permissions by responsibility”.",
+          "skill": "scenario",
+          "topic": "role",
+          "objective": "Identify when to apply role in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "e1933858135b09f0-17",
+          "prompt": "Each organization shares one hosted application while owning separate records. Which option fits?",
+          "options": [
+            "sign out",
+            "tenant",
+            "session",
+            "role"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “tenant” is “organization sharing a service”.",
+          "skill": "scenario",
+          "topic": "tenant",
+          "objective": "Identify when to apply tenant in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "e1933858135b09f0-18",
+          "prompt": "A learner intentionally ends their current login. Which option fits?",
+          "options": [
+            "expiry",
+            "role",
+            "sign out",
+            "tenant"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “sign out” is “end a login session”.",
+          "skill": "scenario",
+          "topic": "sign out",
+          "objective": "Identify when to apply sign out in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "e1933858135b09f0-19",
+          "prompt": "A course page loads private records on the server. Only a star button needs a browser click handler. Which split keeps that data server-side and limits browser code?",
+          "options": [
+            "Render the page on the server and send only the button's allowed state to an interactive component",
+            "Send the entire private record to a browser script",
+            "Require the browser to connect directly to the database"
+          ],
+          "correctIndex": 0,
+          "explanation": "The browser needs the permitted button state and action, while private query results stay on the server.",
+          "skill": "advanced",
+          "topic": "Interactive UI",
+          "objective": "Apply Interactive UI in a new situation and justify the result.",
+          "draft": true,
+          "difficulty": "advanced"
+        },
+        {
+          "id": "e1933858135b09f0-20",
+          "prompt": "Which value is safe to send from a private server query to a public course card?",
+          "options": [
+            "Database connection string",
+            "Published title",
+            "Provider token"
+          ],
+          "correctIndex": 1,
+          "explanation": "Only intentionally public display fields should cross into the browser.",
+          "skill": "advanced",
+          "topic": "Public data selection",
+          "objective": "Apply Public data selection in a new situation and justify the result.",
+          "draft": true,
+          "difficulty": "advanced"
+        }
+      ]
+    },
+    {
+      "itemKey": "m06-i02-deployment-ci-cd-capstone-checkpoint",
+      "moduleOrder": 6,
+      "itemOrder": 2,
+      "title": "Deployment, CI/CD & Capstone checkpoint",
+      "passThreshold": 90,
+      "questions": [
+        {
+          "id": "e62ecfe67efb7b24-1",
+          "prompt": "Which option best matches “a numerical measurement recorded over time, often aggregated across requests”?",
+          "options": [
+            "Structured log",
+            "Tenant isolation",
+            "Metric",
+            "Runtime configuration"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “Metric” is “a numerical measurement recorded over time, often aggregated across requests”.",
+          "skill": "foundation",
+          "topic": "Metric",
+          "objective": "Recognize the prerequisite concept Metric.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "e62ecfe67efb7b24-2",
+          "prompt": "Which option best matches “an event record with named fields that support filtering and analysis”?",
+          "options": [
+            "Trace",
+            "Runtime configuration",
+            "Metric",
+            "Structured log"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “Structured log” is “an event record with named fields that support filtering and analysis”.",
+          "skill": "foundation",
+          "topic": "Structured log",
+          "objective": "Recognize the prerequisite concept Structured log.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "e62ecfe67efb7b24-3",
+          "prompt": "Which option best matches “a linked set of timed operations showing the path of a request through services”?",
+          "options": [
+            "Trace",
+            "Tenant isolation",
+            "Metric",
+            "Structured log"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “Trace” is “a linked set of timed operations showing the path of a request through services”.",
+          "skill": "foundation",
+          "topic": "Trace",
+          "objective": "Recognize the prerequisite concept Trace.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "e62ecfe67efb7b24-4",
+          "prompt": "Which option best matches “keep each customer organization's data accessible only within its authorized scope”?",
+          "options": [
+            "Runtime configuration",
+            "Tenant isolation",
+            "Structured log",
+            "Trace"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “Tenant isolation” is “keep each customer organization's data accessible only within its authorized scope”.",
+          "skill": "foundation",
+          "topic": "Tenant isolation",
+          "objective": "Recognize the prerequisite concept Tenant isolation.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "e62ecfe67efb7b24-5",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “package application files and runtime dependencies into a versioned artifact”",
+          "options": [
+            "Reverse proxy",
+            "Readiness check",
+            "Container image",
+            "Rollback"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “Container image” is “package application files and runtime dependencies into a versioned artifact”.",
+          "skill": "concept",
+          "topic": "Container image",
+          "objective": "Distinguish Container image from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "e62ecfe67efb7b24-6",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “accept client requests at a public endpoint and forward them to the appropriate internal service”",
+          "options": [
+            "Continuous integration pipeline",
+            "Rollback",
+            "Container image",
+            "Reverse proxy"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “Reverse proxy” is “accept client requests at a public endpoint and forward them to the appropriate internal service”.",
+          "skill": "concept",
+          "topic": "Reverse proxy",
+          "objective": "Distinguish Reverse proxy from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "e62ecfe67efb7b24-7",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “automatically build and test proposed changes before integration”",
+          "options": [
+            "Continuous integration pipeline",
+            "Readiness check",
+            "Container image",
+            "Reverse proxy"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “Continuous integration pipeline” is “automatically build and test proposed changes before integration”.",
+          "skill": "concept",
+          "topic": "Continuous integration pipeline",
+          "objective": "Distinguish Continuous integration pipeline from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "e62ecfe67efb7b24-8",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “tell a traffic router whether an instance can currently accept requests”",
+          "options": [
+            "Rollback",
+            "Readiness check",
+            "Reverse proxy",
+            "Continuous integration pipeline"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “Readiness check” is “tell a traffic router whether an instance can currently accept requests”.",
+          "skill": "concept",
+          "topic": "Readiness check",
+          "objective": "Distinguish Readiness check from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "e62ecfe67efb7b24-9",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “restore a previously working release when the latest deployment causes failures”",
+          "options": [
+            "Container image",
+            "Continuous integration pipeline",
+            "Rollback",
+            "Readiness check"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “Rollback” is “restore a previously working release when the latest deployment causes failures”.",
+          "skill": "concept",
+          "topic": "Rollback",
+          "objective": "Distinguish Rollback from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "e62ecfe67efb7b24-10",
+          "prompt": "A team wants to promote the exact same packaged app and runtime from staging to production by digest. What should it promote?",
+          "options": [
+            "Reverse proxy",
+            "Readiness check",
+            "Rollback",
+            "Container image"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “Container image” is “package application files and runtime dependencies into a versioned artifact”.",
+          "skill": "application",
+          "topic": "Container image",
+          "objective": "Identify when to apply Container image in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "e62ecfe67efb7b24-11",
+          "prompt": "A single NGINX endpoint sends requests under /api to an application service and other paths to a web frontend. What role is NGINX performing?",
+          "options": [
+            "Reverse proxy",
+            "Continuous integration pipeline",
+            "Rollback",
+            "Container image"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “Reverse proxy” is “accept client requests at a public endpoint and forward them to the appropriate internal service”.",
+          "skill": "application",
+          "topic": "Reverse proxy",
+          "objective": "Identify when to apply Reverse proxy in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "e62ecfe67efb7b24-12",
+          "prompt": "Every pull request should compile the service and run its tests before reviewers can merge it. Which automation handles this?",
+          "options": [
+            "Readiness check",
+            "Continuous integration pipeline",
+            "Container image",
+            "Reverse proxy"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “Continuous integration pipeline” is “automatically build and test proposed changes before integration”.",
+          "skill": "application",
+          "topic": "Continuous integration pipeline",
+          "objective": "Identify when to apply Continuous integration pipeline in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "e62ecfe67efb7b24-13",
+          "prompt": "A new instance is running but still loading its model. Which signal should keep it out of the load balancer's rotation until initialization finishes?",
+          "options": [
+            "Rollback",
+            "Reverse proxy",
+            "Readiness check",
+            "Continuous integration pipeline"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “Readiness check” is “tell a traffic router whether an instance can currently accept requests”.",
+          "skill": "application",
+          "topic": "Readiness check",
+          "objective": "Identify when to apply Readiness check in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "e62ecfe67efb7b24-14",
+          "prompt": "Errors spike immediately after a release. The database remains compatible with yesterday's working version. Which action restores that version?",
+          "options": [
+            "Container image",
+            "Continuous integration pipeline",
+            "Readiness check",
+            "Rollback"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “Rollback” is “restore a previously working release when the latest deployment causes failures”.",
+          "skill": "application",
+          "topic": "Rollback",
+          "objective": "Identify when to apply Rollback in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "e62ecfe67efb7b24-15",
+          "prompt": "An operations chart plots the number of failed requests each minute for the last day. What type of telemetry supplies this series?",
+          "options": [
+            "Metric",
+            "Structured log",
+            "Tenant isolation",
+            "Runtime configuration"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “Metric” is “a numerical measurement recorded over time, often aggregated across requests”.",
+          "skill": "scenario",
+          "topic": "Metric",
+          "objective": "Identify when to apply Metric in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "e62ecfe67efb7b24-16",
+          "prompt": "An engineer filters individual events by request ID, status and deployment version, all stored as separate named fields. What is one such record?",
+          "options": [
+            "Trace",
+            "Structured log",
+            "Runtime configuration",
+            "Metric"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “Structured log” is “an event record with named fields that support filtering and analysis”.",
+          "skill": "scenario",
+          "topic": "Structured log",
+          "objective": "Identify when to apply Structured log in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "e62ecfe67efb7b24-17",
+          "prompt": "A request spans a gateway, a retrieval service and a database. You want to see how much of its total time each operation consumed. Which signal fits?",
+          "options": [
+            "Tenant isolation",
+            "Metric",
+            "Trace",
+            "Structured log"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “Trace” is “a linked set of timed operations showing the path of a request through services”.",
+          "skill": "scenario",
+          "topic": "Trace",
+          "objective": "Identify when to apply Trace in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "e62ecfe67efb7b24-18",
+          "prompt": "An integration test signs in as one customer and confirms that a different customer's project is unavailable. What property is under test?",
+          "options": [
+            "Runtime configuration",
+            "Structured log",
+            "Trace",
+            "Tenant isolation"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “Tenant isolation” is “keep each customer organization's data accessible only within its authorized scope”.",
+          "skill": "scenario",
+          "topic": "Tenant isolation",
+          "objective": "Identify when to apply Tenant isolation in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "e62ecfe67efb7b24-19",
+          "prompt": "A new release serves 500 requests with 20 errors. The previous version serves 9,500 requests with 19 errors. The release policy stops a rollout when its own error rate exceeds 1%. What should happen?",
+          "options": [
+            "Continue because errors across both versions total 0.39%.",
+            "Continue because the previous version has a 0.2% error rate.",
+            "Stop the rollout because the new version has a 4% error rate."
+          ],
+          "correctIndex": 2,
+          "explanation": "The policy applies to the new version alone. Its 20 errors in 500 requests exceed the limit even though the combined rate looks healthy.",
+          "skill": "advanced",
+          "topic": "Release-specific error rates",
+          "objective": "Apply Release-specific error rates in a new situation and justify the result.",
+          "draft": true,
+          "difficulty": "advanced"
+        },
+        {
+          "id": "e62ecfe67efb7b24-20",
+          "prompt": "A deployment needs at least four ready instances at all times. Six are ready initially. New instances take a minute to become ready. How many existing instances can be stopped before the first replacement becomes ready?",
+          "options": [
+            "2",
+            "3",
+            "4"
+          ],
+          "correctIndex": 0,
+          "explanation": "Stopping two leaves the required four. Starting a replacement provides no serving capacity until that replacement is ready.",
+          "skill": "advanced",
+          "topic": "Rolling deployment capacity",
+          "objective": "Apply Rolling deployment capacity in a new situation and justify the result.",
+          "draft": true,
+          "difficulty": "advanced"
+        }
+      ]
+    },
+    {
+      "itemKey": "m07-i04-system-design-testing-elective-checkpoint",
+      "moduleOrder": 7,
+      "itemOrder": 4,
+      "title": "System Design & Testing Elective checkpoint",
+      "passThreshold": 90,
+      "questions": [
+        {
+          "id": "953e9236b07b6384-1",
+          "prompt": "Which option best matches “the number of operations a system completes per unit of time”?",
+          "options": [
+            "Concurrency",
+            "Throughput",
+            "Unit test",
+            "Flaky test"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “Throughput” is “the number of operations a system completes per unit of time”.",
+          "skill": "foundation",
+          "topic": "Throughput",
+          "objective": "Recognize the prerequisite concept Throughput.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "953e9236b07b6384-2",
+          "prompt": "Which option best matches “the number of operations in progress at the same instant”?",
+          "options": [
+            "Test fixture",
+            "Flaky test",
+            "Concurrency",
+            "Throughput"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “Concurrency” is “the number of operations in progress at the same instant”.",
+          "skill": "foundation",
+          "topic": "Concurrency",
+          "objective": "Recognize the prerequisite concept Concurrency.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "953e9236b07b6384-3",
+          "prompt": "Which option best matches “a known starting state or dataset prepared for a test”?",
+          "options": [
+            "Unit test",
+            "Throughput",
+            "Concurrency",
+            "Test fixture"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “Test fixture” is “a known starting state or dataset prepared for a test”.",
+          "skill": "foundation",
+          "topic": "Test fixture",
+          "objective": "Recognize the prerequisite concept Test fixture.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "953e9236b07b6384-4",
+          "prompt": "Which option best matches “check a small piece of logic independently of external services”?",
+          "options": [
+            "Unit test",
+            "Flaky test",
+            "Concurrency",
+            "Test fixture"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “Unit test” is “check a small piece of logic independently of external services”.",
+          "skill": "foundation",
+          "topic": "Unit test",
+          "objective": "Recognize the prerequisite concept Unit test.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "953e9236b07b6384-5",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “hold pending tasks until a worker is available to process them”",
+          "options": [
+            "Response cache",
+            "Work queue",
+            "Contract test",
+            "Integration test"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “Work queue” is “hold pending tasks until a worker is available to process them”.",
+          "skill": "concept",
+          "topic": "Work queue",
+          "objective": "Distinguish Work queue from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "953e9236b07b6384-6",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “reuse a previously computed result while its key and freshness conditions still match”",
+          "options": [
+            "Bulkhead isolation",
+            "Integration test",
+            "Response cache",
+            "Work queue"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “Response cache” is “reuse a previously computed result while its key and freshness conditions still match”.",
+          "skill": "concept",
+          "topic": "Response cache",
+          "objective": "Distinguish Response cache from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "953e9236b07b6384-7",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “reserve separate resource pools so one overloaded workload cannot exhaust every service slot”",
+          "options": [
+            "Contract test",
+            "Work queue",
+            "Response cache",
+            "Bulkhead isolation"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “Bulkhead isolation” is “reserve separate resource pools so one overloaded workload cannot exhaust every service slot”.",
+          "skill": "concept",
+          "topic": "Bulkhead isolation",
+          "objective": "Distinguish Bulkhead isolation from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "953e9236b07b6384-8",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “verify that a service provider still satisfies the interface expected by a consumer”",
+          "options": [
+            "Contract test",
+            "Integration test",
+            "Response cache",
+            "Bulkhead isolation"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “Contract test” is “verify that a service provider still satisfies the interface expected by a consumer”.",
+          "skill": "concept",
+          "topic": "Contract test",
+          "objective": "Distinguish Contract test from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "953e9236b07b6384-9",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “exercise real interactions between components such as application code and a database”",
+          "options": [
+            "Work queue",
+            "Integration test",
+            "Bulkhead isolation",
+            "Contract test"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “Integration test” is “exercise real interactions between components such as application code and a database”.",
+          "skill": "concept",
+          "topic": "Integration test",
+          "objective": "Distinguish Integration test from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "953e9236b07b6384-10",
+          "prompt": "Report generation takes a minute. The API must acknowledge accepted requests immediately, and workers will pick them up as capacity becomes available. Where should pending jobs wait?",
+          "options": [
+            "Response cache",
+            "Contract test",
+            "Work queue",
+            "Integration test"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “Work queue” is “hold pending tasks until a worker is available to process them”.",
+          "skill": "application",
+          "topic": "Work queue",
+          "objective": "Identify when to apply Work queue in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "953e9236b07b6384-11",
+          "prompt": "A public product description changes once an hour but is requested thousands of times per minute. Which layer can return the same computed response until it expires?",
+          "options": [
+            "Bulkhead isolation",
+            "Integration test",
+            "Work queue",
+            "Response cache"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “Response cache” is “reuse a previously computed result while its key and freshness conditions still match”.",
+          "skill": "application",
+          "topic": "Response cache",
+          "objective": "Identify when to apply Response cache in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "953e9236b07b6384-12",
+          "prompt": "A surge in slow model requests consumes every worker and starves regular checkout requests. Which pattern reserves independent capacity for the two workloads?",
+          "options": [
+            "Bulkhead isolation",
+            "Contract test",
+            "Work queue",
+            "Response cache"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “Bulkhead isolation” is “reserve separate resource pools so one overloaded workload cannot exhaust every service slot”.",
+          "skill": "application",
+          "topic": "Bulkhead isolation",
+          "objective": "Identify when to apply Bulkhead isolation in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "953e9236b07b6384-13",
+          "prompt": "A service renamed an output field and broke its mobile client. Which check compares provider responses with the fields that client requires?",
+          "options": [
+            "Integration test",
+            "Contract test",
+            "Response cache",
+            "Bulkhead isolation"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “Contract test” is “verify that a service provider still satisfies the interface expected by a consumer”.",
+          "skill": "application",
+          "topic": "Contract test",
+          "objective": "Identify when to apply Contract test in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "953e9236b07b6384-14",
+          "prompt": "A query passes with a stub but fails against PostgreSQL. Which test should run the repository method against an isolated real database?",
+          "options": [
+            "Work queue",
+            "Bulkhead isolation",
+            "Integration test",
+            "Contract test"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “Integration test” is “exercise real interactions between components such as application code and a database”.",
+          "skill": "application",
+          "topic": "Integration test",
+          "objective": "Identify when to apply Integration test in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "953e9236b07b6384-15",
+          "prompt": "A benchmark reports 600 completed requests per second over a ten-minute run. What does this number measure?",
+          "options": [
+            "Concurrency",
+            "Unit test",
+            "Flaky test",
+            "Throughput"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “Throughput” is “the number of operations a system completes per unit of time”.",
+          "skill": "scenario",
+          "topic": "Throughput",
+          "objective": "Identify when to apply Throughput in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "953e9236b07b6384-16",
+          "prompt": "A debugger shows 24 unfinished tasks at a particular instant, including those waiting for network responses. What quantity is 24?",
+          "options": [
+            "Concurrency",
+            "Test fixture",
+            "Flaky test",
+            "Throughput"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “Concurrency” is “the number of operations in progress at the same instant”.",
+          "skill": "scenario",
+          "topic": "Concurrency",
+          "objective": "Identify when to apply Concurrency in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "953e9236b07b6384-17",
+          "prompt": "Each checkout test starts with the same two customers and three products in a temporary database. What is this prepared dataset called?",
+          "options": [
+            "Unit test",
+            "Test fixture",
+            "Throughput",
+            "Concurrency"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “Test fixture” is “a known starting state or dataset prepared for a test”.",
+          "skill": "scenario",
+          "topic": "Test fixture",
+          "objective": "Identify when to apply Test fixture in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "953e9236b07b6384-18",
+          "prompt": "A developer calls a pure discount function with boundary values and compares its output with expected numbers. Which level of test is this?",
+          "options": [
+            "Flaky test",
+            "Concurrency",
+            "Unit test",
+            "Test fixture"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “Unit test” is “check a small piece of logic independently of external services”.",
+          "skill": "scenario",
+          "topic": "Unit test",
+          "objective": "Identify when to apply Unit test in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "953e9236b07b6384-19",
+          "prompt": "A JavaScript service uses if (limit) return limit and otherwise returns 10. The requirements allow zero and specify 10 only for missing values. Which test exposes the defect?",
+          "options": [
+            "Pass undefined and expect 10.",
+            "Pass 5 and expect 5.",
+            "Pass 0 and expect 0."
+          ],
+          "correctIndex": 2,
+          "explanation": "JavaScript treats zero as falsy, so the function incorrectly returns 10 for a valid zero. Both other inputs already produce their required results.",
+          "skill": "advanced",
+          "topic": "Testing a valid zero",
+          "objective": "Apply Testing a valid zero in a new situation and justify the result.",
+          "draft": true,
+          "difficulty": "advanced"
+        },
+        {
+          "id": "953e9236b07b6384-20",
+          "prompt": "A service receives 120 jobs per minute. Each worker completes 15 jobs per minute. What is the smallest whole number of workers that keeps average utilization at or below 80%?",
+          "options": [
+            "10 workers",
+            "8 workers",
+            "9 workers"
+          ],
+          "correctIndex": 0,
+          "explanation": "At 80% utilization a worker contributes 12 jobs per minute. Dividing 120 by 12 gives ten workers. Eight would run at full capacity.",
+          "skill": "advanced",
+          "topic": "Sizing worker pools",
+          "objective": "Apply Sizing worker pools in a new situation and justify the result.",
+          "draft": true,
+          "difficulty": "advanced"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,407 @@
+{
+  "schemaVersion": 1,
+  "code": "PL-ART-102",
+  "slug": "visual-composition-architectural-design",
+  "category": "Art",
+  "title": "Visual Composition & Architectural Design",
+  "summary": "Swiss grid systems, Islamic geometric tessellations, typography, and a studio capstone identity system.",
+  "language": "English",
+  "totalHours": 32,
+  "isPublished": false,
+  "hasDualTrack": false,
+  "maxPlaybackSpeed": 2,
+  "dripHourLocal": 21,
+  "enabledPlugins": [
+    "excalidraw"
+  ],
+  "roadmapMetadata": {
+    "video_sourcing_policy": "quality-first-hi-en-bn"
+  },
+  "missions": [
+    {
+      "title": "Mission 01: Grid Systems & Typographic Order",
+      "trackKey": "shared",
+      "isBonusReward": false
+    },
+    {
+      "title": "Mission 02: Geometry, Tessellation & Spatial Composition",
+      "trackKey": "shared",
+      "isBonusReward": false
+    },
+    {
+      "title": "Mission 03: Capstone Studio",
+      "trackKey": "shared",
+      "isBonusReward": false
+    }
+  ],
+  "modules": [
+    {
+      "orderIndex": 1,
+      "title": "Swiss Grids & Visual Hierarchy",
+      "mission": "Mission 01: Grid Systems & Typographic Order",
+      "isCareerPrep": false,
+      "learningObjectives": [
+        "Compose with modular grids",
+        "Build clear typographic hierarchy"
+      ],
+      "items": [
+        {
+          "key": "m01-i01-class-01-swiss-grid-systems-modular-layouts",
+          "orderIndex": 1,
+          "itemType": "class",
+          "title": "Class 01: Swiss Grid Systems & Modular Layouts",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Column grids",
+            "Baseline grids",
+            "Margins and gutters",
+            "Typographic hierarchy",
+            "Alignment discipline",
+            "Negative space"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 01: Swiss Grid Systems & Modular Layouts establishes why Column grids and Baseline grids matter in real professional work.",
+            "practicalConnection": "A disciplined grid makes complex layouts feel calm, legible, and intentional.",
+            "applications": [
+              "Column grids in production or applied projects",
+              "Baseline grids in production or applied projects",
+              "Margins and gutters in production or applied projects"
+            ],
+            "outcome": "You can apply Column grids in a real project and defend your trade-offs."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m01-i02-rebuild-a-poster-on-a-12-column-grid",
+          "orderIndex": 2,
+          "itemType": "assignment",
+          "title": "Rebuild a Poster on a 12-Column Grid",
+          "targetDurationMinutes": 30,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Recreate an existing poster using a 12-column grid, then annotate every alignment decision.",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "Recreate an existing poster using a 12-column grid, then annotate every alignment decision.",
+            "rubric": [
+              {
+                "criterion": "Grid adherence",
+                "points": 34
+              },
+              {
+                "criterion": "Hierarchy clarity",
+                "points": 33
+              },
+              {
+                "criterion": "Annotation quality",
+                "points": 33
+              }
+            ]
+          }
+        },
+        {
+          "key": "m01-i03-grid-systems-checkpoint",
+          "orderIndex": 3,
+          "itemType": "quiz",
+          "title": "Grid Systems Checkpoint",
+          "targetDurationMinutes": 20,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        }
+      ]
+    },
+    {
+      "orderIndex": 2,
+      "title": "Islamic Geometric Tessellations",
+      "mission": "Mission 02: Geometry, Tessellation & Spatial Composition",
+      "isCareerPrep": false,
+      "learningObjectives": [
+        "Construct girih patterns",
+        "Design reusable tessellation systems"
+      ],
+      "items": [
+        {
+          "key": "m02-i01-class-02-islamic-geometric-patterns-girih-construction",
+          "orderIndex": 1,
+          "itemType": "class",
+          "title": "Class 02: Islamic Geometric Patterns & Girih Construction",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Compass and straightedge construction",
+            "Eight-point stars",
+            "Girih modular tiles",
+            "Tessellation rhythm",
+            "Scale and repetition",
+            "Watermark restraint"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 02: Islamic Geometric Patterns & Girih Construction establishes why Compass and straightedge construction and Eight-point stars matter in real professional work.",
+            "practicalConnection": "Geometric tessellations teach modular design systems that scale from print to architecture.",
+            "applications": [
+              "Compass and straightedge construction in production or applied projects",
+              "Eight-point stars in production or applied projects",
+              "Girih modular tiles in production or applied projects"
+            ],
+            "outcome": "You can apply Compass and straightedge construction in a real project and defend your trade-offs."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m02-i02-conceptual-deep-dive-from-compass-construction-to-digital-tessel",
+          "orderIndex": 2,
+          "itemType": "conceptual_session",
+          "title": "Conceptual Deep Dive: From Compass Construction to Digital Tessellation",
+          "targetDurationMinutes": 60,
+          "topicBullets": [
+            "Symmetry groups",
+            "Tile adjacencies",
+            "Vector construction",
+            "Pattern density control",
+            "Cultural context"
+          ],
+          "learningInsights": {
+            "whyLearn": "Conceptual Deep Dive: From Compass Construction to Digital Tessellation establishes why Symmetry groups and Tile adjacencies matter in real professional work.",
+            "practicalConnection": "Respecting geometric construction rules keeps digital patterns authentic and repeatable.",
+            "applications": [
+              "Symmetry groups in production or applied projects",
+              "Tile adjacencies in production or applied projects",
+              "Vector construction in production or applied projects"
+            ],
+            "outcome": "You can apply Symmetry groups in a real project and defend your trade-offs."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m02-i03-design-a-repeatable-girih-pattern",
+          "orderIndex": 3,
+          "itemType": "assignment",
+          "title": "Design a Repeatable Girih Pattern",
+          "targetDurationMinutes": 30,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Create a seamless girih-inspired pattern tile in vector software with construction lines and a color study.",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "Create a seamless girih-inspired pattern tile in vector software with construction lines and a color study.",
+            "rubric": [
+              {
+                "criterion": "Geometric accuracy",
+                "points": 34
+              },
+              {
+                "criterion": "Seamless repetition",
+                "points": 33
+              },
+              {
+                "criterion": "Color and contrast study",
+                "points": 33
+              }
+            ]
+          }
+        },
+        {
+          "key": "m02-i04-geometric-patterns-checkpoint",
+          "orderIndex": 4,
+          "itemType": "quiz",
+          "title": "Geometric Patterns Checkpoint",
+          "targetDurationMinutes": 20,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        }
+      ]
+    },
+    {
+      "orderIndex": 3,
+      "title": "Color, Typography & Architectural Drawing",
+      "mission": "Mission 02: Geometry, Tessellation & Spatial Composition",
+      "isCareerPrep": false,
+      "learningObjectives": [
+        "Build color systems and editorial typography",
+        "Communicate architectural space"
+      ],
+      "items": [
+        {
+          "key": "m03-i01-class-03-color-systems-typography-spatial-drawing",
+          "orderIndex": 1,
+          "itemType": "class",
+          "title": "Class 03: Color Systems, Typography & Spatial Drawing",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Color harmony",
+            "Contrast and accessibility",
+            "Editorial typography",
+            "Orthographic drawing",
+            "Perspective basics",
+            "Material and light cues"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 03: Color Systems, Typography & Spatial Drawing establishes why Color harmony and Contrast and accessibility matter in real professional work.",
+            "practicalConnection": "Architectural presentations combine spatial clarity with restrained color and typography.",
+            "applications": [
+              "Color harmony in production or applied projects",
+              "Contrast and accessibility in production or applied projects",
+              "Editorial typography in production or applied projects"
+            ],
+            "outcome": "You can apply Color harmony in a real project and defend your trade-offs."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m03-i02-compose-an-architectural-presentation-board",
+          "orderIndex": 2,
+          "itemType": "assignment",
+          "title": "Compose an Architectural Presentation Board",
+          "targetDurationMinutes": 30,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Create a presentation board that combines an orthographic drawing, a perspective sketch, and a typographic grid.",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "Create a presentation board that combines an orthographic drawing, a perspective sketch, and a typographic grid.",
+            "rubric": [
+              {
+                "criterion": "Spatial legibility",
+                "points": 34
+              },
+              {
+                "criterion": "Grid and typography",
+                "points": 33
+              },
+              {
+                "criterion": "Color and material coherence",
+                "points": 33
+              }
+            ]
+          }
+        },
+        {
+          "key": "m03-i03-architectural-composition-checkpoint",
+          "orderIndex": 3,
+          "itemType": "quiz",
+          "title": "Architectural Composition Checkpoint",
+          "targetDurationMinutes": 20,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m03-i04-prototype-a-wayfinding-system-for-a-gallery",
+          "orderIndex": 4,
+          "itemType": "project",
+          "title": "Prototype a wayfinding system for a gallery",
+          "targetDurationMinutes": 90,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Use one modular grid to design a gallery entrance sign and a reading-room direction sign. Adapt your geometric motif to both sizes without obscuring the route. Submit an annotated grid, two scaled sign layouts, a grayscale contrast check and the result of one reader test. Identify one change you made after the test and show the before and after versions.",
+          "pluginData": null,
+          "assignment": {
+            "type": "module_project",
+            "prompt": "Use one modular grid to design a gallery entrance sign and a reading-room direction sign. Adapt your geometric motif to both sizes without obscuring the route. Submit an annotated grid, two scaled sign layouts, a grayscale contrast check and the result of one reader test. Identify one change you made after the test and show the before and after versions.",
+            "rubric": [
+              {
+                "criterion": "Consistent grid, spacing and scaled dimensions",
+                "points": 25
+              },
+              {
+                "criterion": "Readable type hierarchy and clear directions",
+                "points": 25
+              },
+              {
+                "criterion": "Geometric continuity across both signs",
+                "points": 25
+              },
+              {
+                "criterion": "Contrast evidence, reader feedback and justified revision",
+                "points": 25
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "orderIndex": 4,
+      "title": "Capstone Studio",
+      "mission": "Mission 03: Capstone Studio",
+      "isCareerPrep": true,
+      "learningObjectives": [
+        "Synthesize a cohesive identity and pattern system",
+        "Present a portfolio critique"
+      ],
+      "items": [
+        {
+          "key": "m04-i01-capstone-studio-checkpoint",
+          "orderIndex": 1,
+          "itemType": "quiz",
+          "title": "Capstone Studio checkpoint",
+          "targetDurationMinutes": 20,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m04-i02-final-capstone-architectural-identity-pattern-system",
+          "orderIndex": 2,
+          "itemType": "capstone",
+          "title": "Final Capstone: Architectural Identity & Pattern System",
+          "targetDurationMinutes": 120,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Create a complete visual identity and architectural presentation system combining a Swiss grid, an original geometric tessellation, typography, and three application boards.",
+          "pluginData": null,
+          "assignment": {
+            "type": "final_capstone",
+            "prompt": "Create a complete visual identity and architectural presentation system combining a Swiss grid, an original geometric tessellation, typography, and three application boards.",
+            "rubric": [
+              {
+                "criterion": "Concept and cohesion",
+                "points": 34
+              },
+              {
+                "criterion": "Geometric and grid craft",
+                "points": 33
+              },
+              {
+                "criterion": "Presentation and critique readiness",
+                "points": 33
+              }
+            ]
+          }
+        },
+        {
+          "key": "m04-i03-portfolio-critique-with-professor-tou",
+          "orderIndex": 3,
+          "itemType": "mock_interview",
+          "title": "Portfolio Critique with Professor Tou",
+          "targetDurationMinutes": 30,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Present your capstone process and defend composition, geometry, typography, and accessibility choices in a live critique.",
+          "pluginData": null,
+          "assignment": null
+        }
+      ]
+    }
+  ]
+}

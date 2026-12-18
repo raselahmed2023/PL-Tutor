@@ -6,13 +6,11 @@ import { useCallback, useEffect, useRef, useState, useTransition, type RefObject
 import { interleaveCurriculumItems } from "@/lib/curriculum";
 import { courseBranchTracks, trackLabel } from "@/lib/tracks";
 import { ProfessorTou } from "@/components/tou/ProfessorTou";
-import dynamic from "next/dynamic";
+import { resolveWorkspacePlugins } from "@/components/plugins/registry";
 import { InlineStageRenderer } from "./InlineStageRenderer";
 import { RightSyllabusRail } from "./RightSyllabusRail";
 import type { WorkspaceData } from "./types";
 import styles from "./workspace.module.css";
-
-const LeetCodePractice = dynamic(() => import("@/components/plugins/LeetCodePractice"));
 
 function Notes({id, timestamp}: {id:string; timestamp: RefObject<string>}) {
   const [notes,setNotes] = useState<{id:string;content:string;video_timestamp:string}[]>([]);
@@ -206,8 +204,16 @@ export function LearningWorkspace({data}: {data:WorkspaceData}) {
           {!quizActive && next && !next.unlocked && !next.lockReason && <UnlockCountdown at={next.unlockAt}/>}
           {!item.quiz && <><Notes key={item.id} id={item.id} timestamp={timestamp}/>
             <ProfessorTou key={"tou-" + item.id} course={data.course.title} item={item}/>
-            {item.itemType === "class" && data.course.enabledPlugins.includes("leetcode") &&
-              <LeetCodePractice key={"practice-" + item.id} item={item}/>}
+            {resolveWorkspacePlugins(data.course.enabledPlugins, item).map((plugin) => {
+              const PluginComponent = plugin.component;
+              return (
+                <PluginComponent
+                  key={`${plugin.id}-${item.id}`}
+                  item={item}
+                  course={data.course}
+                />
+              );
+            })}
           </>}
           <p className="mt-5 text-xs text-zinc-500">Course material is protected by copyright. Please respect the educators’ work.</p>
         </> : <p>No lessons are open yet.</p>}

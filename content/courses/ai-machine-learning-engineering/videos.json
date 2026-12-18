@@ -1,0 +1,86 @@
+{
+  "courseCode": "PL-AIML-301",
+  "items": [
+    {
+      "itemKey": "m01-i01-class-01-linear-algebra-probability-optimization-for-ml",
+      "moduleOrder": 1,
+      "itemOrder": 1,
+      "title": "Class 01: Linear Algebra, Probability & Optimization for ML",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m01-i02-class-02-python-ml-pipelines-with-numpy-pandas-scikit-learn",
+      "moduleOrder": 1,
+      "itemOrder": 2,
+      "title": "Class 02: Python ML Pipelines with NumPy, Pandas & scikit-learn",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m02-i01-class-03-regression-classification-model-evaluation",
+      "moduleOrder": 2,
+      "itemOrder": 1,
+      "title": "Class 03: Regression, Classification & Model Evaluation",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m02-i02-conceptual-deep-dive-bias-variance-leakage-debugging-models",
+      "moduleOrder": 2,
+      "itemOrder": 2,
+      "title": "Conceptual Deep Dive: Bias-Variance, Leakage & Debugging Models",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m03-i01-class-04-feature-stores-training-pipelines-model-registry",
+      "moduleOrder": 3,
+      "itemOrder": 1,
+      "title": "Class 04: Feature Stores, Training Pipelines & Model Registry",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m03-i02-class-05-deploying-models-with-fastapi-docker-monitoring",
+      "moduleOrder": 3,
+      "itemOrder": 2,
+      "title": "Class 05: Deploying Models with FastAPI, Docker & Monitoring",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m04-i01-class-06-research-problem-formulation-literature-review",
+      "moduleOrder": 4,
+      "itemOrder": 1,
+      "title": "Class 06: Research Problem Formulation & Literature Review",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m04-i02-class-07-experimental-design-ablation-studies-reproducibility",
+      "moduleOrder": 4,
+      "itemOrder": 2,
+      "title": "Class 07: Experimental Design, Ablation Studies & Reproducibility",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m05-i01-bonus-class-retrieval-evaluation-guardrails-for-llm-apps",
+      "moduleOrder": 5,
+      "itemOrder": 1,
+      "title": "Bonus Class: Retrieval, Evaluation & Guardrails for LLM Apps",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    }
+  ]
+}

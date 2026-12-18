@@ -1,0 +1,669 @@
+{
+  "schemaVersion": 1,
+  "code": "PL-AIML-301",
+  "slug": "ai-machine-learning-engineering",
+  "category": "Science",
+  "title": "AI & Machine Learning Engineering",
+  "summary": "A dual-track program: production ML engineering for industry or research methodology and thesis defense.",
+  "language": "English",
+  "totalHours": 56,
+  "isPublished": false,
+  "hasDualTrack": true,
+  "maxPlaybackSpeed": 2,
+  "dripHourLocal": 21,
+  "enabledPlugins": [],
+  "roadmapMetadata": {
+    "video_sourcing_policy": "quality-first-hi-en-bn"
+  },
+  "missions": [
+    {
+      "title": "Foundation Mission: ML Core",
+      "trackKey": "shared",
+      "isBonusReward": false
+    },
+    {
+      "title": "Track A: Industry AI Engineering",
+      "trackKey": "industry",
+      "isBonusReward": false
+    },
+    {
+      "title": "Track B: Academic Research & Thesis",
+      "trackKey": "thesis",
+      "isBonusReward": false
+    },
+    {
+      "title": "Bonus Electives: Generative AI Systems",
+      "trackKey": "bonus",
+      "isBonusReward": true
+    }
+  ],
+  "modules": [
+    {
+      "orderIndex": 1,
+      "title": "Python, Math & ML Foundations",
+      "mission": "Foundation Mission: ML Core",
+      "isCareerPrep": false,
+      "learningObjectives": [
+        "Connect linear algebra and probability to ML objectives",
+        "Build reproducible Python ML baselines"
+      ],
+      "items": [
+        {
+          "key": "m01-i01-class-01-linear-algebra-probability-optimization-for-ml",
+          "orderIndex": 1,
+          "itemType": "class",
+          "title": "Class 01: Linear Algebra, Probability & Optimization for ML",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Vectors and matrices",
+            "Gradients and optimization",
+            "Probability distributions",
+            "Conditional probability",
+            "Loss functions",
+            "Regularization"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 01: Linear Algebra, Probability & Optimization for ML establishes why Vectors and matrices and Gradients and optimization matter in real professional work.",
+            "practicalConnection": "Every model failure can be traced back to assumptions about features, loss, or optimization.",
+            "applications": [
+              "Vectors and matrices in production or applied projects",
+              "Gradients and optimization in production or applied projects",
+              "Probability distributions in production or applied projects"
+            ],
+            "outcome": "You can apply Vectors and matrices in a real project and defend your trade-offs."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m01-i02-class-02-python-ml-pipelines-with-numpy-pandas-scikit-learn",
+          "orderIndex": 2,
+          "itemType": "class",
+          "title": "Class 02: Python ML Pipelines with NumPy, Pandas & scikit-learn",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Train-validation-test split",
+            "Feature pipelines",
+            "Metric selection",
+            "Cross-validation",
+            "Baseline models",
+            "Reproducibility"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 02: Python ML Pipelines with NumPy, Pandas & scikit-learn establishes why Train-validation-test split and Feature pipelines matter in real professional work.",
+            "practicalConnection": "A clean baseline pipeline makes later modeling experiments measurable instead of anecdotal.",
+            "applications": [
+              "Train-validation-test split in production or applied projects",
+              "Feature pipelines in production or applied projects",
+              "Metric selection in production or applied projects"
+            ],
+            "outcome": "You can apply Train-validation-test split in a real project and defend your trade-offs."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m01-i03-build-a-reproducible-ml-baseline",
+          "orderIndex": 3,
+          "itemType": "assignment",
+          "title": "Build a Reproducible ML Baseline",
+          "targetDurationMinutes": 30,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Create a scikit-learn pipeline on a tabular dataset with a documented split strategy, baseline model, and validation metrics.",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "Create a scikit-learn pipeline on a tabular dataset with a documented split strategy, baseline model, and validation metrics.",
+            "rubric": [
+              {
+                "criterion": "Data leakage prevention",
+                "points": 34
+              },
+              {
+                "criterion": "Reproducible pipeline",
+                "points": 33
+              },
+              {
+                "criterion": "Metric justification",
+                "points": 33
+              }
+            ]
+          }
+        },
+        {
+          "key": "m01-i04-ml-foundations-checkpoint",
+          "orderIndex": 4,
+          "itemType": "quiz",
+          "title": "ML Foundations Checkpoint",
+          "targetDurationMinutes": 20,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        }
+      ]
+    },
+    {
+      "orderIndex": 2,
+      "title": "Classical Machine Learning",
+      "mission": "Foundation Mission: ML Core",
+      "isCareerPrep": false,
+      "learningObjectives": [
+        "Select models by problem structure",
+        "Diagnose underfitting and overfitting"
+      ],
+      "items": [
+        {
+          "key": "m02-i01-class-03-regression-classification-model-evaluation",
+          "orderIndex": 1,
+          "itemType": "class",
+          "title": "Class 03: Regression, Classification & Model Evaluation",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Linear and logistic regression",
+            "Tree ensembles",
+            "Precision and recall",
+            "ROC and PR curves",
+            "Calibration",
+            "Error analysis"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 03: Regression, Classification & Model Evaluation establishes why Linear and logistic regression and Tree ensembles matter in real professional work.",
+            "practicalConnection": "Teams choose metrics and thresholds based on business costs, not leaderboard defaults.",
+            "applications": [
+              "Linear and logistic regression in production or applied projects",
+              "Tree ensembles in production or applied projects",
+              "Precision and recall in production or applied projects"
+            ],
+            "outcome": "You can apply Linear and logistic regression in a real project and defend your trade-offs."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m02-i02-conceptual-deep-dive-bias-variance-leakage-debugging-models",
+          "orderIndex": 2,
+          "itemType": "conceptual_session",
+          "title": "Conceptual Deep Dive: Bias-Variance, Leakage & Debugging Models",
+          "targetDurationMinutes": 60,
+          "topicBullets": [
+            "Bias-variance trade-offs",
+            "Target leakage",
+            "Distribution shift",
+            "Feature importance pitfalls",
+            "Ablation sanity checks"
+          ],
+          "learningInsights": {
+            "whyLearn": "Conceptual Deep Dive: Bias-Variance, Leakage & Debugging Models establishes why Bias-variance trade-offs and Target leakage matter in real professional work.",
+            "practicalConnection": "Debugging a model starts with checking data leakage and evaluation integrity before tuning.",
+            "applications": [
+              "Bias-variance trade-offs in production or applied projects",
+              "Target leakage in production or applied projects",
+              "Distribution shift in production or applied projects"
+            ],
+            "outcome": "You can apply Bias-variance trade-offs in a real project and defend your trade-offs."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m02-i03-train-and-evaluate-a-tabular-ml-model",
+          "orderIndex": 3,
+          "itemType": "assignment",
+          "title": "Train and Evaluate a Tabular ML Model",
+          "targetDurationMinutes": 30,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Compare two classical models with cross-validation, produce an error analysis, and explain the selected metric.",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "Compare two classical models with cross-validation, produce an error analysis, and explain the selected metric.",
+            "rubric": [
+              {
+                "criterion": "Fair model comparison",
+                "points": 34
+              },
+              {
+                "criterion": "Error analysis depth",
+                "points": 33
+              },
+              {
+                "criterion": "Clear recommendation",
+                "points": 33
+              }
+            ]
+          }
+        },
+        {
+          "key": "m02-i04-foundation-ml-benchmark-project",
+          "orderIndex": 4,
+          "itemType": "project",
+          "title": "Foundation ML Benchmark Project",
+          "targetDurationMinutes": 90,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Deliver a compact benchmark report with a reusable pipeline, baseline comparison, and failure examples.",
+          "pluginData": null,
+          "assignment": {
+            "type": "module_project",
+            "prompt": "Deliver a compact benchmark report with a reusable pipeline, baseline comparison, and failure examples.",
+            "rubric": [
+              {
+                "criterion": "Pipeline quality",
+                "points": 34
+              },
+              {
+                "criterion": "Benchmark rigor",
+                "points": 33
+              },
+              {
+                "criterion": "Documented failure modes",
+                "points": 33
+              }
+            ]
+          }
+        },
+        {
+          "key": "m02-i05-classical-ml-checkpoint",
+          "orderIndex": 5,
+          "itemType": "quiz",
+          "title": "Classical ML Checkpoint",
+          "targetDurationMinutes": 20,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        }
+      ]
+    },
+    {
+      "orderIndex": 3,
+      "title": "Production ML Engineering & MLOps",
+      "mission": "Track A: Industry AI Engineering",
+      "isCareerPrep": false,
+      "learningObjectives": [
+        "Package models for reliable deployment",
+        "Monitor production model behavior"
+      ],
+      "items": [
+        {
+          "key": "m03-i01-class-04-feature-stores-training-pipelines-model-registry",
+          "orderIndex": 1,
+          "itemType": "class",
+          "title": "Class 04: Feature Stores, Training Pipelines & Model Registry",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Feature pipelines",
+            "Experiment tracking",
+            "Model registry",
+            "Data versioning",
+            "Retraining triggers",
+            "Reproducible artifacts"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 04: Feature Stores, Training Pipelines & Model Registry establishes why Feature pipelines and Experiment tracking matter in real professional work.",
+            "practicalConnection": "Production ML needs versioned data, models, and evaluation evidence for every release.",
+            "applications": [
+              "Feature pipelines in production or applied projects",
+              "Experiment tracking in production or applied projects",
+              "Model registry in production or applied projects"
+            ],
+            "outcome": "You can apply Feature pipelines in a real project and defend your trade-offs."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m03-i02-class-05-deploying-models-with-fastapi-docker-monitoring",
+          "orderIndex": 2,
+          "itemType": "class",
+          "title": "Class 05: Deploying Models with FastAPI, Docker & Monitoring",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Model serving APIs",
+            "Container packaging",
+            "Latency budgets",
+            "Drift monitoring",
+            "Rollback strategy",
+            "Logging and alerts"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 05: Deploying Models with FastAPI, Docker & Monitoring establishes why Model serving APIs and Container packaging matter in real professional work.",
+            "practicalConnection": "A deployed model is a service with latency, reliability, and monitoring contracts.",
+            "applications": [
+              "Model serving APIs in production or applied projects",
+              "Container packaging in production or applied projects",
+              "Latency budgets in production or applied projects"
+            ],
+            "outcome": "You can apply Model serving APIs in a real project and defend your trade-offs."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m03-i03-containerize-and-deploy-a-model-api",
+          "orderIndex": 3,
+          "itemType": "assignment",
+          "title": "Containerize and Deploy a Model API",
+          "targetDurationMinutes": 30,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Package a trained model behind a FastAPI endpoint with Docker, health checks, and basic request logging.",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "Package a trained model behind a FastAPI endpoint with Docker, health checks, and basic request logging.",
+            "rubric": [
+              {
+                "criterion": "Service contract",
+                "points": 34
+              },
+              {
+                "criterion": "Container reproducibility",
+                "points": 33
+              },
+              {
+                "criterion": "Health and observability",
+                "points": 33
+              }
+            ]
+          }
+        },
+        {
+          "key": "m03-i04-mlops-checkpoint",
+          "orderIndex": 4,
+          "itemType": "quiz",
+          "title": "MLOps Checkpoint",
+          "targetDurationMinutes": 20,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m03-i05-industry-capstone-production-ml-service",
+          "orderIndex": 5,
+          "itemType": "capstone",
+          "title": "Industry Capstone: Production ML Service",
+          "targetDurationMinutes": 120,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Ship a deployed ML service with training pipeline, model registry artifact, API, Docker image, and monitoring plan. Submit repository and live demo links.",
+          "pluginData": null,
+          "assignment": {
+            "type": "final_capstone",
+            "prompt": "Ship a deployed ML service with training pipeline, model registry artifact, API, Docker image, and monitoring plan. Submit repository and live demo links.",
+            "rubric": [
+              {
+                "criterion": "End-to-end reproducibility",
+                "points": 34
+              },
+              {
+                "criterion": "Deployment and observability",
+                "points": 33
+              },
+              {
+                "criterion": "Documented trade-offs and risks",
+                "points": 33
+              }
+            ]
+          }
+        },
+        {
+          "key": "m03-i06-mock-ml-system-design-interview",
+          "orderIndex": 6,
+          "itemType": "mock_interview",
+          "title": "Mock ML System Design Interview",
+          "targetDurationMinutes": 30,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Walk through a production ML system design with Professor Tou: data ingestion, feature freshness, serving latency, monitoring, and rollback.",
+          "pluginData": null,
+          "assignment": null
+        }
+      ]
+    },
+    {
+      "orderIndex": 4,
+      "title": "Research Methods & Thesis Manuscript",
+      "mission": "Track B: Academic Research & Thesis",
+      "isCareerPrep": false,
+      "learningObjectives": [
+        "Formulate a rigorous research question",
+        "Write and defend a reproducible thesis manuscript"
+      ],
+      "items": [
+        {
+          "key": "m04-i01-class-06-research-problem-formulation-literature-review",
+          "orderIndex": 1,
+          "itemType": "class",
+          "title": "Class 06: Research Problem Formulation & Literature Review",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "FINER criteria",
+            "Systematic literature search",
+            "Research gap mapping",
+            "Citation management",
+            "Baseline selection",
+            "Reproducibility planning"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 06: Research Problem Formulation & Literature Review establishes why FINER criteria and Systematic literature search matter in real professional work.",
+            "practicalConnection": "A precise research question and honest gap analysis prevent unfocused experiments.",
+            "applications": [
+              "FINER criteria in production or applied projects",
+              "Systematic literature search in production or applied projects",
+              "Research gap mapping in production or applied projects"
+            ],
+            "outcome": "You can apply FINER criteria in a real project and defend your trade-offs."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m04-i02-class-07-experimental-design-ablation-studies-reproducibility",
+          "orderIndex": 2,
+          "itemType": "class",
+          "title": "Class 07: Experimental Design, Ablation Studies & Reproducibility",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Controlled variables",
+            "Ablation design",
+            "Statistical significance",
+            "Error bars",
+            "Artifact release",
+            "Reproducible reporting"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 07: Experimental Design, Ablation Studies & Reproducibility establishes why Controlled variables and Ablation design matter in real professional work.",
+            "practicalConnection": "Reviewers trust claims backed by controlled baselines, ablations, and reproducible artifacts.",
+            "applications": [
+              "Controlled variables in production or applied projects",
+              "Ablation design in production or applied projects",
+              "Statistical significance in production or applied projects"
+            ],
+            "outcome": "You can apply Controlled variables in a real project and defend your trade-offs."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m04-i03-write-a-finer-research-proposal",
+          "orderIndex": 3,
+          "itemType": "assignment",
+          "title": "Write a FINER Research Proposal",
+          "targetDurationMinutes": 30,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Submit a concise proposal with a FINER question, related work, dataset, baselines, metrics, and a reproducibility plan.",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "Submit a concise proposal with a FINER question, related work, dataset, baselines, metrics, and a reproducibility plan.",
+            "rubric": [
+              {
+                "criterion": "Question quality",
+                "points": 34
+              },
+              {
+                "criterion": "Literature grounding",
+                "points": 33
+              },
+              {
+                "criterion": "Feasible experimental plan",
+                "points": 33
+              }
+            ]
+          }
+        },
+        {
+          "key": "m04-i04-research-methods-checkpoint",
+          "orderIndex": 4,
+          "itemType": "quiz",
+          "title": "Research Methods Checkpoint",
+          "targetDurationMinutes": 20,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m04-i05-thesis-manuscript-novel-ml-contribution",
+          "orderIndex": 5,
+          "itemType": "capstone",
+          "title": "Thesis Manuscript: Novel ML Contribution",
+          "targetDurationMinutes": 120,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Submit a thesis manuscript with abstract, literature review, methodology, experiments, ablations, limitations, and reproducible artifact links.",
+          "pluginData": null,
+          "assignment": {
+            "type": "final_capstone",
+            "prompt": "Submit a thesis manuscript with abstract, literature review, methodology, experiments, ablations, limitations, and reproducible artifact links.",
+            "rubric": [
+              {
+                "criterion": "Methodological rigor",
+                "points": 34
+              },
+              {
+                "criterion": "Experimental evidence and ablations",
+                "points": 33
+              },
+              {
+                "criterion": "Clarity and reproducibility",
+                "points": 33
+              }
+            ]
+          }
+        },
+        {
+          "key": "m04-i06-mock-thesis-defense-viva",
+          "orderIndex": 6,
+          "itemType": "mock_interview",
+          "title": "Mock Thesis Defense (Viva)",
+          "targetDurationMinutes": 30,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Defend your thesis choices with Professor Tou: research gap, methodology, baselines, threats to validity, and future work.",
+          "pluginData": null,
+          "assignment": null
+        }
+      ]
+    },
+    {
+      "orderIndex": 5,
+      "title": "Generative AI & Vectorless RAG Elective",
+      "mission": "Bonus Electives: Generative AI Systems",
+      "isCareerPrep": false,
+      "learningObjectives": [
+        "Evaluate LLM application quality",
+        "Design guardrails and fallback behavior"
+      ],
+      "items": [
+        {
+          "key": "m05-i01-bonus-class-retrieval-evaluation-guardrails-for-llm-apps",
+          "orderIndex": 1,
+          "itemType": "class",
+          "title": "Bonus Class: Retrieval, Evaluation & Guardrails for LLM Apps",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Retrieval trade-offs",
+            "Prompt and context evaluation",
+            "Hallucination checks",
+            "Guardrail design",
+            "Latency and cost budgets",
+            "Human review loops"
+          ],
+          "learningInsights": {
+            "whyLearn": "Bonus Class: Retrieval, Evaluation & Guardrails for LLM Apps establishes why Retrieval trade-offs and Prompt and context evaluation matter in real professional work.",
+            "practicalConnection": "LLM products need measurable evaluation and guardrails before users trust them.",
+            "applications": [
+              "Retrieval trade-offs in production or applied projects",
+              "Prompt and context evaluation in production or applied projects",
+              "Hallucination checks in production or applied projects"
+            ],
+            "outcome": "You can apply Retrieval trade-offs in a real project and defend your trade-offs."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m05-i02-ship-a-small-rag-evaluation-harness",
+          "orderIndex": 2,
+          "itemType": "assignment",
+          "title": "Ship a Small RAG Evaluation Harness",
+          "targetDurationMinutes": 30,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Build a compact evaluation harness for a small retrieval-augmented app, including test questions, scoring, and failure analysis.",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "Build a compact evaluation harness for a small retrieval-augmented app, including test questions, scoring, and failure analysis.",
+            "rubric": [
+              {
+                "criterion": "Evaluation coverage",
+                "points": 34
+              },
+              {
+                "criterion": "Failure analysis",
+                "points": 33
+              },
+              {
+                "criterion": "Practical guardrails",
+                "points": 33
+              }
+            ]
+          }
+        },
+        {
+          "key": "m05-i03-generative-ai-vectorless-rag-elective-checkpoint",
+          "orderIndex": 3,
+          "itemType": "quiz",
+          "title": "Generative AI & Vectorless RAG Elective checkpoint",
+          "targetDurationMinutes": 20,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        }
+      ]
+    }
+  ]
+}

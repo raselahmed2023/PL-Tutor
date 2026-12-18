@@ -1,0 +1,1393 @@
+{
+  "courseCode": "PL-DSA-101",
+  "quizzes": [
+    {
+      "itemKey": "m01-i04-arrays-windows-checkpoint",
+      "moduleOrder": 1,
+      "itemOrder": 4,
+      "title": "Arrays & Windows Checkpoint",
+      "passThreshold": 90,
+      "questions": [
+        {
+          "id": "723ce85289d5971d-1",
+          "prompt": "Which option best matches “position of an array element”?",
+          "options": [
+            "length",
+            "prefix",
+            "index",
+            "in-place reversal"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “index” is “position of an array element”.",
+          "skill": "foundation",
+          "topic": "index",
+          "objective": "Recognize the prerequisite concept index.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "723ce85289d5971d-2",
+          "prompt": "Which option best matches “number of elements”?",
+          "options": [
+            "suffix",
+            "in-place reversal",
+            "index",
+            "length"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “length” is “number of elements”.",
+          "skill": "foundation",
+          "topic": "length",
+          "objective": "Recognize the prerequisite concept length.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "723ce85289d5971d-3",
+          "prompt": "Which option best matches “contiguous segment ending at the last position”?",
+          "options": [
+            "suffix",
+            "prefix",
+            "index",
+            "length"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “suffix” is “contiguous segment ending at the last position”.",
+          "skill": "foundation",
+          "topic": "suffix",
+          "objective": "Recognize the prerequisite concept suffix.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "723ce85289d5971d-4",
+          "prompt": "Which option best matches “contiguous segment starting at the first position”?",
+          "options": [
+            "in-place reversal",
+            "prefix",
+            "length",
+            "suffix"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “prefix” is “contiguous segment starting at the first position”.",
+          "skill": "foundation",
+          "topic": "prefix",
+          "objective": "Recognize the prerequisite concept prefix.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "723ce85289d5971d-5",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “cumulative total through an index”",
+          "options": [
+            "fixed window",
+            "substring",
+            "prefix sum",
+            "subsequence"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “prefix sum” is “cumulative total through an index”.",
+          "skill": "concept",
+          "topic": "prefix sum",
+          "objective": "Distinguish prefix sum from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "723ce85289d5971d-6",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “move a constant-length segment”",
+          "options": [
+            "two pointers",
+            "subsequence",
+            "prefix sum",
+            "fixed window"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “fixed window” is “move a constant-length segment”.",
+          "skill": "concept",
+          "topic": "fixed window",
+          "objective": "Distinguish fixed window from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "723ce85289d5971d-7",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “coordinate two positions in a sequence”",
+          "options": [
+            "two pointers",
+            "substring",
+            "prefix sum",
+            "fixed window"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “two pointers” is “coordinate two positions in a sequence”.",
+          "skill": "concept",
+          "topic": "two pointers",
+          "objective": "Distinguish two pointers from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "723ce85289d5971d-8",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “contiguous part of a string”",
+          "options": [
+            "subsequence",
+            "substring",
+            "fixed window",
+            "two pointers"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “substring” is “contiguous part of a string”.",
+          "skill": "concept",
+          "topic": "substring",
+          "objective": "Distinguish substring from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "723ce85289d5971d-9",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “preserve relative order while allowing gaps”",
+          "options": [
+            "prefix sum",
+            "two pointers",
+            "subsequence",
+            "substring"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “subsequence” is “preserve relative order while allowing gaps”.",
+          "skill": "concept",
+          "topic": "subsequence",
+          "objective": "Distinguish subsequence from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "723ce85289d5971d-10",
+          "prompt": "Repeated range totals use differences between cumulative totals. Which option fits?",
+          "options": [
+            "fixed window",
+            "substring",
+            "subsequence",
+            "prefix sum"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “prefix sum” is “cumulative total through an index”.",
+          "skill": "application",
+          "topic": "prefix sum",
+          "objective": "Identify when to apply prefix sum in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "723ce85289d5971d-11",
+          "prompt": "Compute each total over exactly five consecutive days. Which option fits?",
+          "options": [
+            "fixed window",
+            "two pointers",
+            "subsequence",
+            "prefix sum"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “fixed window” is “move a constant-length segment”.",
+          "skill": "application",
+          "topic": "fixed window",
+          "objective": "Identify when to apply fixed window in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "723ce85289d5971d-12",
+          "prompt": "Search a sorted array by moving inward from opposite ends. Which option fits?",
+          "options": [
+            "substring",
+            "two pointers",
+            "prefix sum",
+            "fixed window"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “two pointers” is “coordinate two positions in a sequence”.",
+          "skill": "application",
+          "topic": "two pointers",
+          "objective": "Identify when to apply two pointers in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "723ce85289d5971d-13",
+          "prompt": "Choose letters occupying one uninterrupted portion of a string. Which option fits?",
+          "options": [
+            "subsequence",
+            "fixed window",
+            "substring",
+            "two pointers"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “substring” is “contiguous part of a string”.",
+          "skill": "application",
+          "topic": "substring",
+          "objective": "Identify when to apply substring in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "723ce85289d5971d-14",
+          "prompt": "Choose letters in original order while allowing skipped positions. Which option fits?",
+          "options": [
+            "prefix sum",
+            "two pointers",
+            "substring",
+            "subsequence"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “subsequence” is “preserve relative order while allowing gaps”.",
+          "skill": "application",
+          "topic": "subsequence",
+          "objective": "Identify when to apply subsequence in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "723ce85289d5971d-15",
+          "prompt": "Identify an element by its numeric position. Which option fits?",
+          "options": [
+            "index",
+            "length",
+            "prefix",
+            "in-place reversal"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “index” is “position of an array element”.",
+          "skill": "scenario",
+          "topic": "index",
+          "objective": "Identify when to apply index in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "723ce85289d5971d-16",
+          "prompt": "Count the number of elements present. Which option fits?",
+          "options": [
+            "suffix",
+            "length",
+            "in-place reversal",
+            "index"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “length” is “number of elements”.",
+          "skill": "scenario",
+          "topic": "length",
+          "objective": "Identify when to apply length in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "723ce85289d5971d-17",
+          "prompt": "Take a string segment ending at the last character. Which option fits?",
+          "options": [
+            "prefix",
+            "index",
+            "suffix",
+            "length"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “suffix” is “contiguous segment ending at the last position”.",
+          "skill": "scenario",
+          "topic": "suffix",
+          "objective": "Identify when to apply suffix in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "723ce85289d5971d-18",
+          "prompt": "Take a string segment starting at the first character. Which option fits?",
+          "options": [
+            "in-place reversal",
+            "length",
+            "suffix",
+            "prefix"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “prefix” is “contiguous segment starting at the first position”.",
+          "skill": "scenario",
+          "topic": "prefix",
+          "objective": "Identify when to apply prefix in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "723ce85289d5971d-19",
+          "prompt": "A zero-based array has prefix totals P = [0, 3, 8, 10, 14], where P[k] sums its first k values. What is the sum of array positions 1 through 3 inclusive?",
+          "options": [
+            "11",
+            "7",
+            "14"
+          ],
+          "correctIndex": 0,
+          "explanation": "Subtract P[1] from P[4] to exclude the first element and retain positions 1 through 3.",
+          "skill": "advanced",
+          "topic": "Prefix sums",
+          "objective": "Apply Prefix sums in a new situation and justify the result.",
+          "draft": true,
+          "difficulty": "advanced"
+        },
+        {
+          "id": "723ce85289d5971d-20",
+          "prompt": "For [2, 3, 5, 7], what is the maximum sum of two adjacent elements?",
+          "options": [
+            "10",
+            "12",
+            "17"
+          ],
+          "correctIndex": 1,
+          "explanation": "The adjacent sums are 5, 8 and 12.",
+          "skill": "advanced",
+          "topic": "Window sums",
+          "objective": "Apply Window sums in a new situation and justify the result.",
+          "draft": true,
+          "difficulty": "advanced"
+        }
+      ]
+    },
+    {
+      "itemKey": "m02-i04-linear-structures-checkpoint",
+      "moduleOrder": 2,
+      "itemOrder": 4,
+      "title": "Linear Structures Checkpoint",
+      "passThreshold": 90,
+      "questions": [
+        {
+          "id": "b4fcf2e3b841d36d-1",
+          "prompt": "Which option best matches “cumulative total through an index”?",
+          "options": [
+            "prefix sum",
+            "fixed window",
+            "substring",
+            "subsequence"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “prefix sum” is “cumulative total through an index”.",
+          "skill": "foundation",
+          "topic": "prefix sum",
+          "objective": "Recognize the prerequisite concept prefix sum.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "b4fcf2e3b841d36d-2",
+          "prompt": "Which option best matches “move a constant-length segment”?",
+          "options": [
+            "two pointers",
+            "fixed window",
+            "subsequence",
+            "prefix sum"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “fixed window” is “move a constant-length segment”.",
+          "skill": "foundation",
+          "topic": "fixed window",
+          "objective": "Recognize the prerequisite concept fixed window.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "b4fcf2e3b841d36d-3",
+          "prompt": "Which option best matches “coordinate two positions in a sequence”?",
+          "options": [
+            "substring",
+            "prefix sum",
+            "two pointers",
+            "fixed window"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “two pointers” is “coordinate two positions in a sequence”.",
+          "skill": "foundation",
+          "topic": "two pointers",
+          "objective": "Recognize the prerequisite concept two pointers.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "b4fcf2e3b841d36d-4",
+          "prompt": "Which option best matches “contiguous part of a string”?",
+          "options": [
+            "subsequence",
+            "fixed window",
+            "two pointers",
+            "substring"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “substring” is “contiguous part of a string”.",
+          "skill": "foundation",
+          "topic": "substring",
+          "objective": "Recognize the prerequisite concept substring.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "b4fcf2e3b841d36d-5",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “add to the top of a stack”",
+          "options": [
+            "push",
+            "pop",
+            "dequeue",
+            "sentinel"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “push” is “add to the top of a stack”.",
+          "skill": "concept",
+          "topic": "push",
+          "objective": "Distinguish push from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "b4fcf2e3b841d36d-6",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “remove the top stack element”",
+          "options": [
+            "enqueue",
+            "pop",
+            "sentinel",
+            "push"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “pop” is “remove the top stack element”.",
+          "skill": "concept",
+          "topic": "pop",
+          "objective": "Distinguish pop from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "b4fcf2e3b841d36d-7",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “add to the rear of a queue”",
+          "options": [
+            "dequeue",
+            "push",
+            "enqueue",
+            "pop"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “enqueue” is “add to the rear of a queue”.",
+          "skill": "concept",
+          "topic": "enqueue",
+          "objective": "Distinguish enqueue from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "b4fcf2e3b841d36d-8",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “remove from the front of a queue”",
+          "options": [
+            "sentinel",
+            "pop",
+            "enqueue",
+            "dequeue"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “dequeue” is “remove from the front of a queue”.",
+          "skill": "concept",
+          "topic": "dequeue",
+          "objective": "Distinguish dequeue from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "b4fcf2e3b841d36d-9",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “dummy node simplifying boundary cases”",
+          "options": [
+            "sentinel",
+            "push",
+            "enqueue",
+            "dequeue"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “sentinel” is “dummy node simplifying boundary cases”.",
+          "skill": "concept",
+          "topic": "sentinel",
+          "objective": "Distinguish sentinel from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "b4fcf2e3b841d36d-10",
+          "prompt": "Place a new element on top of a stack. Which option fits?",
+          "options": [
+            "pop",
+            "push",
+            "dequeue",
+            "sentinel"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “push” is “add to the top of a stack”.",
+          "skill": "application",
+          "topic": "push",
+          "objective": "Identify when to apply push in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "b4fcf2e3b841d36d-11",
+          "prompt": "Remove the newest item from a stack. Which option fits?",
+          "options": [
+            "enqueue",
+            "sentinel",
+            "pop",
+            "push"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “pop” is “remove the top stack element”.",
+          "skill": "application",
+          "topic": "pop",
+          "objective": "Identify when to apply pop in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "b4fcf2e3b841d36d-12",
+          "prompt": "Add a new arrival to the rear of a queue. Which option fits?",
+          "options": [
+            "dequeue",
+            "push",
+            "pop",
+            "enqueue"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “enqueue” is “add to the rear of a queue”.",
+          "skill": "application",
+          "topic": "enqueue",
+          "objective": "Identify when to apply enqueue in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "b4fcf2e3b841d36d-13",
+          "prompt": "Remove the oldest remaining arrival. Which option fits?",
+          "options": [
+            "dequeue",
+            "sentinel",
+            "pop",
+            "enqueue"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “dequeue” is “remove from the front of a queue”.",
+          "skill": "application",
+          "topic": "dequeue",
+          "objective": "Identify when to apply dequeue in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "b4fcf2e3b841d36d-14",
+          "prompt": "A permanent dummy node simplifies operations at the head of a list. Which option fits?",
+          "options": [
+            "push",
+            "sentinel",
+            "enqueue",
+            "dequeue"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “sentinel” is “dummy node simplifying boundary cases”.",
+          "skill": "application",
+          "topic": "sentinel",
+          "objective": "Identify when to apply sentinel in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "b4fcf2e3b841d36d-15",
+          "prompt": "Repeated range totals use differences between cumulative totals. Which option fits?",
+          "options": [
+            "fixed window",
+            "substring",
+            "prefix sum",
+            "subsequence"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “prefix sum” is “cumulative total through an index”.",
+          "skill": "scenario",
+          "topic": "prefix sum",
+          "objective": "Identify when to apply prefix sum in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "b4fcf2e3b841d36d-16",
+          "prompt": "Compute each total over exactly five consecutive days. Which option fits?",
+          "options": [
+            "two pointers",
+            "subsequence",
+            "prefix sum",
+            "fixed window"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “fixed window” is “move a constant-length segment”.",
+          "skill": "scenario",
+          "topic": "fixed window",
+          "objective": "Identify when to apply fixed window in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "b4fcf2e3b841d36d-17",
+          "prompt": "Search a sorted array by moving inward from opposite ends. Which option fits?",
+          "options": [
+            "two pointers",
+            "substring",
+            "prefix sum",
+            "fixed window"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “two pointers” is “coordinate two positions in a sequence”.",
+          "skill": "scenario",
+          "topic": "two pointers",
+          "objective": "Identify when to apply two pointers in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "b4fcf2e3b841d36d-18",
+          "prompt": "Choose letters occupying one uninterrupted portion of a string. Which option fits?",
+          "options": [
+            "subsequence",
+            "substring",
+            "fixed window",
+            "two pointers"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “substring” is “contiguous part of a string”.",
+          "skill": "scenario",
+          "topic": "substring",
+          "objective": "Identify when to apply substring in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "b4fcf2e3b841d36d-19",
+          "prompt": "An empty queue receives 4 and 9 in order, loses its front and receives 2. What is its next front value?",
+          "options": [
+            "9",
+            "2",
+            "4"
+          ],
+          "correctIndex": 0,
+          "explanation": "Removing 4 moves 9 to the front. The later 2 joins at the back.",
+          "skill": "advanced",
+          "topic": "Queue trace",
+          "objective": "Apply Queue trace in a new situation and justify the result.",
+          "draft": true,
+          "difficulty": "advanced"
+        },
+        {
+          "id": "b4fcf2e3b841d36d-20",
+          "prompt": "A stack receives 2 and 7, loses its top, then receives 4. Which value is now on top?",
+          "options": [
+            "7",
+            "4",
+            "2"
+          ],
+          "correctIndex": 1,
+          "explanation": "The 7 was removed before 4 was added.",
+          "skill": "advanced",
+          "topic": "Stack trace",
+          "objective": "Apply Stack trace in a new situation and justify the result.",
+          "draft": true,
+          "difficulty": "advanced"
+        }
+      ]
+    },
+    {
+      "itemKey": "m03-i05-trees-graphs-checkpoint",
+      "moduleOrder": 3,
+      "itemOrder": 5,
+      "title": "Trees & Graphs Checkpoint",
+      "passThreshold": 90,
+      "questions": [
+        {
+          "id": "1d4a4b0acce72697-1",
+          "prompt": "Which option best matches “add to the top of a stack”?",
+          "options": [
+            "pop",
+            "push",
+            "dequeue",
+            "sentinel"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “push” is “add to the top of a stack”.",
+          "skill": "foundation",
+          "topic": "push",
+          "objective": "Recognize the prerequisite concept push.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "1d4a4b0acce72697-2",
+          "prompt": "Which option best matches “remove the top stack element”?",
+          "options": [
+            "enqueue",
+            "sentinel",
+            "pop",
+            "push"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “pop” is “remove the top stack element”.",
+          "skill": "foundation",
+          "topic": "pop",
+          "objective": "Recognize the prerequisite concept pop.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "1d4a4b0acce72697-3",
+          "prompt": "Which option best matches “add to the rear of a queue”?",
+          "options": [
+            "dequeue",
+            "push",
+            "pop",
+            "enqueue"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “enqueue” is “add to the rear of a queue”.",
+          "skill": "foundation",
+          "topic": "enqueue",
+          "objective": "Recognize the prerequisite concept enqueue.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "1d4a4b0acce72697-4",
+          "prompt": "Which option best matches “remove from the front of a queue”?",
+          "options": [
+            "dequeue",
+            "sentinel",
+            "pop",
+            "enqueue"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “dequeue” is “remove from the front of a queue”.",
+          "skill": "foundation",
+          "topic": "dequeue",
+          "objective": "Recognize the prerequisite concept dequeue.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "1d4a4b0acce72697-5",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “tree node with no parent”",
+          "options": [
+            "leaf",
+            "root",
+            "degree",
+            "Dijkstra"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “root” is “tree node with no parent”.",
+          "skill": "concept",
+          "topic": "root",
+          "objective": "Distinguish root from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "1d4a4b0acce72697-6",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “tree node with no children”",
+          "options": [
+            "cycle",
+            "Dijkstra",
+            "leaf",
+            "root"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “leaf” is “tree node with no children”.",
+          "skill": "concept",
+          "topic": "leaf",
+          "objective": "Distinguish leaf from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "1d4a4b0acce72697-7",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “closed path returning to its start”",
+          "options": [
+            "degree",
+            "root",
+            "leaf",
+            "cycle"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “cycle” is “closed path returning to its start”.",
+          "skill": "concept",
+          "topic": "cycle",
+          "objective": "Distinguish cycle from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "1d4a4b0acce72697-8",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “incident edge count in a simple undirected graph”",
+          "options": [
+            "degree",
+            "Dijkstra",
+            "leaf",
+            "cycle"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “degree” is “incident edge count in a simple undirected graph”.",
+          "skill": "concept",
+          "topic": "degree",
+          "objective": "Distinguish degree from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "1d4a4b0acce72697-9",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “shortest paths with nonnegative weights”",
+          "options": [
+            "root",
+            "Dijkstra",
+            "cycle",
+            "degree"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “Dijkstra” is “shortest paths with nonnegative weights”.",
+          "skill": "concept",
+          "topic": "Dijkstra",
+          "objective": "Distinguish Dijkstra from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "1d4a4b0acce72697-10",
+          "prompt": "A hierarchy begins with one node that has no parent. Which option fits?",
+          "options": [
+            "leaf",
+            "degree",
+            "root",
+            "Dijkstra"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “root” is “tree node with no parent”.",
+          "skill": "application",
+          "topic": "root",
+          "objective": "Identify when to apply root in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "1d4a4b0acce72697-11",
+          "prompt": "A nonempty tree node has no children. Which option fits?",
+          "options": [
+            "cycle",
+            "Dijkstra",
+            "root",
+            "leaf"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “leaf” is “tree node with no children”.",
+          "skill": "application",
+          "topic": "leaf",
+          "objective": "Identify when to apply leaf in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "1d4a4b0acce72697-12",
+          "prompt": "A path follows distinct edges back to its start. Which option fits?",
+          "options": [
+            "cycle",
+            "degree",
+            "root",
+            "leaf"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “cycle” is “closed path returning to its start”.",
+          "skill": "application",
+          "topic": "cycle",
+          "objective": "Identify when to apply cycle in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "1d4a4b0acce72697-13",
+          "prompt": "Count the edges incident on a vertex of an undirected graph. Which option fits?",
+          "options": [
+            "Dijkstra",
+            "degree",
+            "leaf",
+            "cycle"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “degree” is “incident edge count in a simple undirected graph”.",
+          "skill": "application",
+          "topic": "degree",
+          "objective": "Identify when to apply degree in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "1d4a4b0acce72697-14",
+          "prompt": "Find minimum-cost routes from one source with nonnegative edge weights. Which option fits?",
+          "options": [
+            "root",
+            "cycle",
+            "Dijkstra",
+            "degree"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “Dijkstra” is “shortest paths with nonnegative weights”.",
+          "skill": "application",
+          "topic": "Dijkstra",
+          "objective": "Identify when to apply Dijkstra in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "1d4a4b0acce72697-15",
+          "prompt": "Place a new element on top of a stack. Which option fits?",
+          "options": [
+            "pop",
+            "dequeue",
+            "sentinel",
+            "push"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “push” is “add to the top of a stack”.",
+          "skill": "scenario",
+          "topic": "push",
+          "objective": "Identify when to apply push in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "1d4a4b0acce72697-16",
+          "prompt": "Remove the newest item from a stack. Which option fits?",
+          "options": [
+            "pop",
+            "enqueue",
+            "sentinel",
+            "push"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “pop” is “remove the top stack element”.",
+          "skill": "scenario",
+          "topic": "pop",
+          "objective": "Identify when to apply pop in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "1d4a4b0acce72697-17",
+          "prompt": "Add a new arrival to the rear of a queue. Which option fits?",
+          "options": [
+            "dequeue",
+            "enqueue",
+            "push",
+            "pop"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “enqueue” is “add to the rear of a queue”.",
+          "skill": "scenario",
+          "topic": "enqueue",
+          "objective": "Identify when to apply enqueue in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "1d4a4b0acce72697-18",
+          "prompt": "Remove the oldest remaining arrival. Which option fits?",
+          "options": [
+            "sentinel",
+            "pop",
+            "dequeue",
+            "enqueue"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “dequeue” is “remove from the front of a queue”.",
+          "skill": "scenario",
+          "topic": "dequeue",
+          "objective": "Identify when to apply dequeue in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "1d4a4b0acce72697-19",
+          "prompt": "Routes have costs A–B = 4, A–C = 1 and C–B = 2. With no other edges, what is the minimum cost from A to B?",
+          "options": [
+            "4",
+            "7",
+            "3"
+          ],
+          "correctIndex": 2,
+          "explanation": "Going through C costs 1 + 2 = 3, which is cheaper than the direct edge.",
+          "skill": "advanced",
+          "topic": "Weighted paths",
+          "objective": "Apply Weighted paths in a new situation and justify the result.",
+          "draft": true,
+          "difficulty": "advanced"
+        },
+        {
+          "id": "1d4a4b0acce72697-20",
+          "prompt": "In a tree with 12 vertices, how many edges are there?",
+          "options": [
+            "11",
+            "12",
+            "13"
+          ],
+          "correctIndex": 0,
+          "explanation": "Every vertex except the root has one parent edge.",
+          "skill": "advanced",
+          "topic": "Tree edges",
+          "objective": "Apply Tree edges in a new situation and justify the result.",
+          "draft": true,
+          "difficulty": "advanced"
+        }
+      ]
+    },
+    {
+      "itemKey": "m04-i04-dp-interview-checkpoint",
+      "moduleOrder": 4,
+      "itemOrder": 4,
+      "title": "DP & Interview Checkpoint",
+      "passThreshold": 90,
+      "questions": [
+        {
+          "id": "d191d788f1cd06d2-1",
+          "prompt": "Which option best matches “tree node with no parent”?",
+          "options": [
+            "leaf",
+            "root",
+            "degree",
+            "Dijkstra"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “root” is “tree node with no parent”.",
+          "skill": "foundation",
+          "topic": "root",
+          "objective": "Recognize the prerequisite concept root.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "d191d788f1cd06d2-2",
+          "prompt": "Which option best matches “tree node with no children”?",
+          "options": [
+            "cycle",
+            "Dijkstra",
+            "leaf",
+            "root"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “leaf” is “tree node with no children”.",
+          "skill": "foundation",
+          "topic": "leaf",
+          "objective": "Recognize the prerequisite concept leaf.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "d191d788f1cd06d2-3",
+          "prompt": "Which option best matches “closed path returning to its start”?",
+          "options": [
+            "degree",
+            "root",
+            "leaf",
+            "cycle"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “cycle” is “closed path returning to its start”.",
+          "skill": "foundation",
+          "topic": "cycle",
+          "objective": "Recognize the prerequisite concept cycle.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "d191d788f1cd06d2-4",
+          "prompt": "Which option best matches “incident edge count in a simple undirected graph”?",
+          "options": [
+            "degree",
+            "Dijkstra",
+            "leaf",
+            "cycle"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “degree” is “incident edge count in a simple undirected graph”.",
+          "skill": "foundation",
+          "topic": "degree",
+          "objective": "Recognize the prerequisite concept degree.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "d191d788f1cd06d2-5",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “cache recursive subproblem results”",
+          "options": [
+            "tabulation",
+            "memoization",
+            "recurrence",
+            "space complexity"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “memoization” is “cache recursive subproblem results”.",
+          "skill": "concept",
+          "topic": "memoization",
+          "objective": "Distinguish memoization from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "d191d788f1cd06d2-6",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “fill a table bottom up”",
+          "options": [
+            "base case",
+            "space complexity",
+            "tabulation",
+            "memoization"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “tabulation” is “fill a table bottom up”.",
+          "skill": "concept",
+          "topic": "tabulation",
+          "objective": "Distinguish tabulation from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "d191d788f1cd06d2-7",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “directly known subproblem answer”",
+          "options": [
+            "recurrence",
+            "memoization",
+            "tabulation",
+            "base case"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “base case” is “directly known subproblem answer”.",
+          "skill": "concept",
+          "topic": "base case",
+          "objective": "Distinguish base case from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "d191d788f1cd06d2-8",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “express a solution through smaller instances”",
+          "options": [
+            "recurrence",
+            "space complexity",
+            "tabulation",
+            "base case"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “recurrence” is “express a solution through smaller instances”.",
+          "skill": "concept",
+          "topic": "recurrence",
+          "objective": "Distinguish recurrence from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "d191d788f1cd06d2-9",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “how memory use grows with input size”",
+          "options": [
+            "memoization",
+            "space complexity",
+            "base case",
+            "recurrence"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “space complexity” is “how memory use grows with input size”.",
+          "skill": "concept",
+          "topic": "space complexity",
+          "objective": "Distinguish space complexity from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "d191d788f1cd06d2-10",
+          "prompt": "A recursive solver remembers answers and reuses them on later calls. Which option fits?",
+          "options": [
+            "tabulation",
+            "recurrence",
+            "memoization",
+            "space complexity"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “memoization” is “cache recursive subproblem results”.",
+          "skill": "application",
+          "topic": "memoization",
+          "objective": "Identify when to apply memoization in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "d191d788f1cd06d2-11",
+          "prompt": "A loop fills smaller subproblems before larger ones. Which option fits?",
+          "options": [
+            "base case",
+            "space complexity",
+            "memoization",
+            "tabulation"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “tabulation” is “fill a table bottom up”.",
+          "skill": "application",
+          "topic": "tabulation",
+          "objective": "Identify when to apply tabulation in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "d191d788f1cd06d2-12",
+          "prompt": "A direct answer stops recursive expansion. Which option fits?",
+          "options": [
+            "base case",
+            "recurrence",
+            "memoization",
+            "tabulation"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “base case” is “directly known subproblem answer”.",
+          "skill": "application",
+          "topic": "base case",
+          "objective": "Identify when to apply base case in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "d191d788f1cd06d2-13",
+          "prompt": "An equation expresses each solution in terms of smaller solutions. Which option fits?",
+          "options": [
+            "space complexity",
+            "recurrence",
+            "tabulation",
+            "base case"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “recurrence” is “express a solution through smaller instances”.",
+          "skill": "application",
+          "topic": "recurrence",
+          "objective": "Identify when to apply recurrence in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "d191d788f1cd06d2-14",
+          "prompt": "An interviewer asks how the auxiliary memory grows with input size. Which option fits?",
+          "options": [
+            "memoization",
+            "base case",
+            "space complexity",
+            "recurrence"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “space complexity” is “how memory use grows with input size”.",
+          "skill": "application",
+          "topic": "space complexity",
+          "objective": "Identify when to apply space complexity in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "d191d788f1cd06d2-15",
+          "prompt": "A hierarchy begins with one node that has no parent. Which option fits?",
+          "options": [
+            "leaf",
+            "degree",
+            "Dijkstra",
+            "root"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “root” is “tree node with no parent”.",
+          "skill": "scenario",
+          "topic": "root",
+          "objective": "Identify when to apply root in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "d191d788f1cd06d2-16",
+          "prompt": "A nonempty tree node has no children. Which option fits?",
+          "options": [
+            "leaf",
+            "cycle",
+            "Dijkstra",
+            "root"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “leaf” is “tree node with no children”.",
+          "skill": "scenario",
+          "topic": "leaf",
+          "objective": "Identify when to apply leaf in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "d191d788f1cd06d2-17",
+          "prompt": "A path follows distinct edges back to its start. Which option fits?",
+          "options": [
+            "degree",
+            "cycle",
+            "root",
+            "leaf"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “cycle” is “closed path returning to its start”.",
+          "skill": "scenario",
+          "topic": "cycle",
+          "objective": "Identify when to apply cycle in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "d191d788f1cd06d2-18",
+          "prompt": "Count the edges incident on a vertex of an undirected graph. Which option fits?",
+          "options": [
+            "Dijkstra",
+            "leaf",
+            "degree",
+            "cycle"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “degree” is “incident edge count in a simple undirected graph”.",
+          "skill": "scenario",
+          "topic": "degree",
+          "objective": "Identify when to apply degree in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "d191d788f1cd06d2-19",
+          "prompt": "A stairway allows steps of size one or two. Paths are ordered. With one way to stand at step 0 and one way to reach step 1, how many ways reach step 4?",
+          "options": [
+            "4",
+            "8",
+            "5"
+          ],
+          "correctIndex": 2,
+          "explanation": "A path arrives from one or two steps below. The counts through step four are 1, 1, 2, 3 and 5.",
+          "skill": "advanced",
+          "topic": "Dynamic programming",
+          "objective": "Apply Dynamic programming in a new situation and justify the result.",
+          "draft": true,
+          "difficulty": "advanced"
+        },
+        {
+          "id": "d191d788f1cd06d2-20",
+          "prompt": "If f(0) = 1 and f(n) = 2f(n−1), what is f(4)?",
+          "options": [
+            "16",
+            "8",
+            "32"
+          ],
+          "correctIndex": 0,
+          "explanation": "Starting from one, four doublings produce sixteen.",
+          "skill": "advanced",
+          "topic": "Recurrence",
+          "objective": "Apply Recurrence in a new situation and justify the result.",
+          "draft": true,
+          "difficulty": "advanced"
+        }
+      ]
+    }
+  ]
+}

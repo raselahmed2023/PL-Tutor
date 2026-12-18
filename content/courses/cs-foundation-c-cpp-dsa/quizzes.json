@@ -1,0 +1,2087 @@
+{
+  "courseCode": "PL-CSF-101",
+  "quizzes": [
+    {
+      "itemKey": "m01-i09-milestone-01-quiz-introduction-to-c-programming",
+      "moduleOrder": 1,
+      "itemOrder": 9,
+      "title": "Milestone 01 Quiz: Introduction to C Programming",
+      "passThreshold": 90,
+      "questions": [
+        {
+          "id": "89227d1ca24c234c-1",
+          "prompt": "Which option best matches “integer type”?",
+          "options": [
+            "char",
+            "int",
+            "void",
+            "return"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “int” is “integer type”.",
+          "skill": "foundation",
+          "topic": "int",
+          "objective": "Recognize the prerequisite concept int.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "89227d1ca24c234c-2",
+          "prompt": "Which option best matches “character type”?",
+          "options": [
+            "double",
+            "return",
+            "char",
+            "int"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “char” is “character type”.",
+          "skill": "foundation",
+          "topic": "char",
+          "objective": "Recognize the prerequisite concept char.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "89227d1ca24c234c-3",
+          "prompt": "Which option best matches “the default type of an unsuffixed floating-point literal in C”?",
+          "options": [
+            "void",
+            "int",
+            "char",
+            "double"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “double” is “the default type of an unsuffixed floating-point literal in C”.",
+          "skill": "foundation",
+          "topic": "double",
+          "objective": "Recognize the prerequisite concept double.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "89227d1ca24c234c-4",
+          "prompt": "Which option best matches “no return value in a function declaration”?",
+          "options": [
+            "void",
+            "return",
+            "char",
+            "double"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “void” is “no return value in a function declaration”.",
+          "skill": "foundation",
+          "topic": "void",
+          "objective": "Recognize the prerequisite concept void.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "89227d1ca24c234c-5",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “write formatted output in C”",
+          "options": [
+            "scanf",
+            "printf",
+            "malloc",
+            "free"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “printf” is “write formatted output in C”.",
+          "skill": "concept",
+          "topic": "printf",
+          "objective": "Distinguish printf from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "89227d1ca24c234c-6",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “read formatted input in C”",
+          "options": [
+            "sizeof",
+            "free",
+            "scanf",
+            "printf"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “scanf” is “read formatted input in C”.",
+          "skill": "concept",
+          "topic": "scanf",
+          "objective": "Distinguish scanf from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "89227d1ca24c234c-7",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “obtain size in bytes”",
+          "options": [
+            "malloc",
+            "printf",
+            "scanf",
+            "sizeof"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “sizeof” is “obtain size in bytes”.",
+          "skill": "concept",
+          "topic": "sizeof",
+          "objective": "Distinguish sizeof from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "89227d1ca24c234c-8",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “allocate uninitialized heap storage”",
+          "options": [
+            "malloc",
+            "free",
+            "scanf",
+            "sizeof"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “malloc” is “allocate uninitialized heap storage”.",
+          "skill": "concept",
+          "topic": "malloc",
+          "objective": "Distinguish malloc from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "89227d1ca24c234c-9",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “release dynamically allocated storage”",
+          "options": [
+            "printf",
+            "free",
+            "sizeof",
+            "malloc"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “free” is “release dynamically allocated storage”.",
+          "skill": "concept",
+          "topic": "free",
+          "objective": "Distinguish free from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "89227d1ca24c234c-10",
+          "prompt": "Display a formatted integer on the console in C. Which option fits?",
+          "options": [
+            "scanf",
+            "malloc",
+            "printf",
+            "free"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “printf” is “write formatted output in C”.",
+          "skill": "application",
+          "topic": "printf",
+          "objective": "Identify when to apply printf in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "89227d1ca24c234c-11",
+          "prompt": "Read a decimal integer from standard input using a format string. Which option fits?",
+          "options": [
+            "sizeof",
+            "free",
+            "printf",
+            "scanf"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “scanf” is “read formatted input in C”.",
+          "skill": "application",
+          "topic": "scanf",
+          "objective": "Identify when to apply scanf in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "89227d1ca24c234c-12",
+          "prompt": "Determine the byte count of an entire local array. Which option fits?",
+          "options": [
+            "sizeof",
+            "malloc",
+            "printf",
+            "scanf"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “sizeof” is “obtain size in bytes”.",
+          "skill": "application",
+          "topic": "sizeof",
+          "objective": "Identify when to apply sizeof in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "89227d1ca24c234c-13",
+          "prompt": "Reserve uninitialized dynamic storage for a runtime-sized buffer. Which option fits?",
+          "options": [
+            "free",
+            "malloc",
+            "scanf",
+            "sizeof"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “malloc” is “allocate uninitialized heap storage”.",
+          "skill": "application",
+          "topic": "malloc",
+          "objective": "Identify when to apply malloc in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "89227d1ca24c234c-14",
+          "prompt": "Release a previously allocated block once it is no longer needed. Which option fits?",
+          "options": [
+            "printf",
+            "sizeof",
+            "free",
+            "malloc"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “free” is “release dynamically allocated storage”.",
+          "skill": "application",
+          "topic": "free",
+          "objective": "Identify when to apply free in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "89227d1ca24c234c-15",
+          "prompt": "Choose the usual signed integer type in C. Which option fits?",
+          "options": [
+            "char",
+            "void",
+            "return",
+            "int"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “int” is “integer type”.",
+          "skill": "scenario",
+          "topic": "int",
+          "objective": "Identify when to apply int in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "89227d1ca24c234c-16",
+          "prompt": "Store one narrow character. Which option fits?",
+          "options": [
+            "char",
+            "double",
+            "return",
+            "int"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “char” is “character type”.",
+          "skill": "scenario",
+          "topic": "char",
+          "objective": "Identify when to apply char in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "89227d1ca24c234c-17",
+          "prompt": "Which listed C type can retain a fractional reading such as 2.75 without truncating it to an integer?",
+          "options": [
+            "void",
+            "double",
+            "int",
+            "char"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “double” is “the default type of an unsuffixed floating-point literal in C”.",
+          "skill": "scenario",
+          "topic": "double",
+          "objective": "Identify when to apply double in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "89227d1ca24c234c-18",
+          "prompt": "Declare a function with no result value. Which option fits?",
+          "options": [
+            "return",
+            "char",
+            "void",
+            "double"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “void” is “no return value in a function declaration”.",
+          "skill": "scenario",
+          "topic": "void",
+          "objective": "Identify when to apply void in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "89227d1ca24c234c-19",
+          "prompt": "In C, an array in its defining scope is declared as int a[6]. What does sizeof(a) / sizeof(a[0]) evaluate to?",
+          "options": [
+            "5",
+            "24",
+            "6"
+          ],
+          "correctIndex": 2,
+          "explanation": "The whole array occupies exactly six element sizes. Dividing cancels the size of one int.",
+          "skill": "advanced",
+          "topic": "Array storage",
+          "objective": "Apply Array storage in a new situation and justify the result.",
+          "draft": true,
+          "difficulty": "advanced"
+        },
+        {
+          "id": "89227d1ca24c234c-20",
+          "prompt": "What does printf(\"%d\", 7 / 2) display in C?",
+          "options": [
+            "3",
+            "3.5",
+            "4"
+          ],
+          "correctIndex": 0,
+          "explanation": "Integer division discards the fractional part.",
+          "skill": "advanced",
+          "topic": "Integer division",
+          "objective": "Apply Integer division in a new situation and justify the result.",
+          "draft": true,
+          "difficulty": "advanced"
+        }
+      ]
+    },
+    {
+      "itemKey": "m02-i04-milestone-02-quiz-introduction-to-cpp-for-dsa",
+      "moduleOrder": 2,
+      "itemOrder": 4,
+      "title": "Milestone 02 Quiz: Introduction to C++ for DSA",
+      "passThreshold": 90,
+      "questions": [
+        {
+          "id": "7f9e8dc2f0db17ee-1",
+          "prompt": "Which option best matches “write formatted output in C”?",
+          "options": [
+            "scanf",
+            "malloc",
+            "free",
+            "printf"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “printf” is “write formatted output in C”.",
+          "skill": "foundation",
+          "topic": "printf",
+          "objective": "Recognize the prerequisite concept printf.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "7f9e8dc2f0db17ee-2",
+          "prompt": "Which option best matches “read formatted input in C”?",
+          "options": [
+            "scanf",
+            "sizeof",
+            "free",
+            "printf"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “scanf” is “read formatted input in C”.",
+          "skill": "foundation",
+          "topic": "scanf",
+          "objective": "Recognize the prerequisite concept scanf.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "7f9e8dc2f0db17ee-3",
+          "prompt": "Which option best matches “obtain size in bytes”?",
+          "options": [
+            "malloc",
+            "sizeof",
+            "printf",
+            "scanf"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “sizeof” is “obtain size in bytes”.",
+          "skill": "foundation",
+          "topic": "sizeof",
+          "objective": "Recognize the prerequisite concept sizeof.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "7f9e8dc2f0db17ee-4",
+          "prompt": "Which option best matches “allocate uninitialized heap storage”?",
+          "options": [
+            "free",
+            "scanf",
+            "malloc",
+            "sizeof"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “malloc” is “allocate uninitialized heap storage”.",
+          "skill": "foundation",
+          "topic": "malloc",
+          "objective": "Recognize the prerequisite concept malloc.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "7f9e8dc2f0db17ee-5",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “resizable contiguous sequence”",
+          "options": [
+            "std::map",
+            "std::sort",
+            "std::pair",
+            "std::vector"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “std::vector” is “resizable contiguous sequence”.",
+          "skill": "concept",
+          "topic": "std::vector",
+          "objective": "Distinguish std::vector from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "7f9e8dc2f0db17ee-6",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “ordered key-value container”",
+          "options": [
+            "std::map",
+            "std::set",
+            "std::pair",
+            "std::vector"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “std::map” is “ordered key-value container”.",
+          "skill": "concept",
+          "topic": "std::map",
+          "objective": "Distinguish std::map from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "7f9e8dc2f0db17ee-7",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “ordered unique keys”",
+          "options": [
+            "std::sort",
+            "std::set",
+            "std::vector",
+            "std::map"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “std::set” is “ordered unique keys”.",
+          "skill": "concept",
+          "topic": "std::set",
+          "objective": "Distinguish std::set from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "7f9e8dc2f0db17ee-8",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “reorder a range by comparison”",
+          "options": [
+            "std::pair",
+            "std::map",
+            "std::sort",
+            "std::set"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “std::sort” is “reorder a range by comparison”.",
+          "skill": "concept",
+          "topic": "std::sort",
+          "objective": "Distinguish std::sort from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "7f9e8dc2f0db17ee-9",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “group two typed values”",
+          "options": [
+            "std::vector",
+            "std::set",
+            "std::sort",
+            "std::pair"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “std::pair” is “group two typed values”.",
+          "skill": "concept",
+          "topic": "std::pair",
+          "objective": "Distinguish std::pair from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "7f9e8dc2f0db17ee-10",
+          "prompt": "Collect a growing sequence and access elements by position. Which option fits?",
+          "options": [
+            "std::vector",
+            "std::map",
+            "std::sort",
+            "std::pair"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “std::vector” is “resizable contiguous sequence”.",
+          "skill": "application",
+          "topic": "std::vector",
+          "objective": "Identify when to apply std::vector in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "7f9e8dc2f0db17ee-11",
+          "prompt": "Store unique student IDs paired with scores ordered by ID. Which option fits?",
+          "options": [
+            "std::set",
+            "std::map",
+            "std::pair",
+            "std::vector"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “std::map” is “ordered key-value container”.",
+          "skill": "application",
+          "topic": "std::map",
+          "objective": "Identify when to apply std::map in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "7f9e8dc2f0db17ee-12",
+          "prompt": "Keep only distinct sorted enrollment IDs without attached values. Which option fits?",
+          "options": [
+            "std::sort",
+            "std::vector",
+            "std::set",
+            "std::map"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “std::set” is “ordered unique keys”.",
+          "skill": "application",
+          "topic": "std::set",
+          "objective": "Identify when to apply std::set in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "7f9e8dc2f0db17ee-13",
+          "prompt": "Rearrange an existing random-access range in ascending order. Which option fits?",
+          "options": [
+            "std::pair",
+            "std::map",
+            "std::set",
+            "std::sort"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “std::sort” is “reorder a range by comparison”.",
+          "skill": "application",
+          "topic": "std::sort",
+          "objective": "Identify when to apply std::sort in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "7f9e8dc2f0db17ee-14",
+          "prompt": "Return exactly two related values of different types as one object. Which option fits?",
+          "options": [
+            "std::pair",
+            "std::vector",
+            "std::set",
+            "std::sort"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “std::pair” is “group two typed values”.",
+          "skill": "application",
+          "topic": "std::pair",
+          "objective": "Identify when to apply std::pair in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "7f9e8dc2f0db17ee-15",
+          "prompt": "Display a formatted integer on the console in C. Which option fits?",
+          "options": [
+            "scanf",
+            "printf",
+            "malloc",
+            "free"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “printf” is “write formatted output in C”.",
+          "skill": "scenario",
+          "topic": "printf",
+          "objective": "Identify when to apply printf in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "7f9e8dc2f0db17ee-16",
+          "prompt": "Read a decimal integer from standard input using a format string. Which option fits?",
+          "options": [
+            "sizeof",
+            "free",
+            "scanf",
+            "printf"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “scanf” is “read formatted input in C”.",
+          "skill": "scenario",
+          "topic": "scanf",
+          "objective": "Identify when to apply scanf in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "7f9e8dc2f0db17ee-17",
+          "prompt": "Determine the byte count of an entire local array. Which option fits?",
+          "options": [
+            "malloc",
+            "printf",
+            "scanf",
+            "sizeof"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “sizeof” is “obtain size in bytes”.",
+          "skill": "scenario",
+          "topic": "sizeof",
+          "objective": "Identify when to apply sizeof in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "7f9e8dc2f0db17ee-18",
+          "prompt": "Reserve uninitialized dynamic storage for a runtime-sized buffer. Which option fits?",
+          "options": [
+            "malloc",
+            "free",
+            "scanf",
+            "sizeof"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “malloc” is “allocate uninitialized heap storage”.",
+          "skill": "scenario",
+          "topic": "malloc",
+          "objective": "Identify when to apply malloc in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "7f9e8dc2f0db17ee-19",
+          "prompt": "A vector starts as {4, 1, 2}. After std::sort(v.begin(), v.end()) followed by v.push_back(0), what is v[1]?",
+          "options": [
+            "1",
+            "2",
+            "0"
+          ],
+          "correctIndex": 1,
+          "explanation": "Sorting gives [1, 2, 4]. Appending zero leaves the second element where it was.",
+          "skill": "advanced",
+          "topic": "Sorted vectors",
+          "objective": "Apply Sorted vectors in a new situation and justify the result.",
+          "draft": true,
+          "difficulty": "advanced"
+        },
+        {
+          "id": "7f9e8dc2f0db17ee-20",
+          "prompt": "A set receives 4, 2, 4 and 1. What is its size?",
+          "options": [
+            "4",
+            "2",
+            "3"
+          ],
+          "correctIndex": 2,
+          "explanation": "The repeated 4 adds no new element.",
+          "skill": "advanced",
+          "topic": "Set cardinality",
+          "objective": "Apply Set cardinality in a new situation and justify the result.",
+          "draft": true,
+          "difficulty": "advanced"
+        }
+      ]
+    },
+    {
+      "itemKey": "m03-i06-data-structures-midterm-quiz",
+      "moduleOrder": 3,
+      "itemOrder": 6,
+      "title": "Data Structures Midterm Quiz",
+      "passThreshold": 90,
+      "questions": [
+        {
+          "id": "50a5e3e383bf0702-1",
+          "prompt": "Which option best matches “resizable contiguous sequence”?",
+          "options": [
+            "std::vector",
+            "std::map",
+            "std::sort",
+            "std::pair"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “std::vector” is “resizable contiguous sequence”.",
+          "skill": "foundation",
+          "topic": "std::vector",
+          "objective": "Recognize the prerequisite concept std::vector.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "50a5e3e383bf0702-2",
+          "prompt": "Which option best matches “ordered key-value container”?",
+          "options": [
+            "std::set",
+            "std::map",
+            "std::pair",
+            "std::vector"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “std::map” is “ordered key-value container”.",
+          "skill": "foundation",
+          "topic": "std::map",
+          "objective": "Recognize the prerequisite concept std::map.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "50a5e3e383bf0702-3",
+          "prompt": "Which option best matches “ordered unique keys”?",
+          "options": [
+            "std::sort",
+            "std::vector",
+            "std::set",
+            "std::map"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “std::set” is “ordered unique keys”.",
+          "skill": "foundation",
+          "topic": "std::set",
+          "objective": "Recognize the prerequisite concept std::set.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "50a5e3e383bf0702-4",
+          "prompt": "Which option best matches “reorder a range by comparison”?",
+          "options": [
+            "std::pair",
+            "std::map",
+            "std::set",
+            "std::sort"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “std::sort” is “reorder a range by comparison”.",
+          "skill": "foundation",
+          "topic": "std::sort",
+          "objective": "Recognize the prerequisite concept std::sort.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "50a5e3e383bf0702-5",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “contiguous indexed collection”",
+          "options": [
+            "array",
+            "linked list",
+            "queue",
+            "hash table"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “array” is “contiguous indexed collection”.",
+          "skill": "concept",
+          "topic": "array",
+          "objective": "Distinguish array from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "50a5e3e383bf0702-6",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “sequence connected by links”",
+          "options": [
+            "stack",
+            "linked list",
+            "hash table",
+            "array"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “linked list” is “sequence connected by links”.",
+          "skill": "concept",
+          "topic": "linked list",
+          "objective": "Distinguish linked list from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "50a5e3e383bf0702-7",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “last in first out”",
+          "options": [
+            "queue",
+            "array",
+            "stack",
+            "linked list"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “stack” is “last in first out”.",
+          "skill": "concept",
+          "topic": "stack",
+          "objective": "Distinguish stack from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "50a5e3e383bf0702-8",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “first in first out”",
+          "options": [
+            "hash table",
+            "linked list",
+            "stack",
+            "queue"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “queue” is “first in first out”.",
+          "skill": "concept",
+          "topic": "queue",
+          "objective": "Distinguish queue from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "50a5e3e383bf0702-9",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “map keys to buckets”",
+          "options": [
+            "hash table",
+            "array",
+            "stack",
+            "queue"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “hash table” is “map keys to buckets”.",
+          "skill": "concept",
+          "topic": "hash table",
+          "objective": "Distinguish hash table from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "50a5e3e383bf0702-10",
+          "prompt": "A fixed block of consecutive elements is addressed by position. Which option fits?",
+          "options": [
+            "linked list",
+            "array",
+            "queue",
+            "hash table"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “array” is “contiguous indexed collection”.",
+          "skill": "application",
+          "topic": "array",
+          "objective": "Identify when to apply array in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "50a5e3e383bf0702-11",
+          "prompt": "Each record points to the next record in the sequence. Which option fits?",
+          "options": [
+            "stack",
+            "hash table",
+            "linked list",
+            "array"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “linked list” is “sequence connected by links”.",
+          "skill": "application",
+          "topic": "linked list",
+          "objective": "Identify when to apply linked list in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "50a5e3e383bf0702-12",
+          "prompt": "An undo feature removes the most recent edit first. Which option fits?",
+          "options": [
+            "queue",
+            "array",
+            "linked list",
+            "stack"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “stack” is “last in first out”.",
+          "skill": "application",
+          "topic": "stack",
+          "objective": "Identify when to apply stack in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "50a5e3e383bf0702-13",
+          "prompt": "Tickets are handled strictly in arrival order. Which option fits?",
+          "options": [
+            "queue",
+            "hash table",
+            "linked list",
+            "stack"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “queue” is “first in first out”.",
+          "skill": "application",
+          "topic": "queue",
+          "objective": "Identify when to apply queue in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "50a5e3e383bf0702-14",
+          "prompt": "A lookup table turns keys into bucket positions. Which option fits?",
+          "options": [
+            "array",
+            "hash table",
+            "stack",
+            "queue"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “hash table” is “map keys to buckets”.",
+          "skill": "application",
+          "topic": "hash table",
+          "objective": "Identify when to apply hash table in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "50a5e3e383bf0702-15",
+          "prompt": "Collect a growing sequence and access elements by position. Which option fits?",
+          "options": [
+            "std::map",
+            "std::sort",
+            "std::vector",
+            "std::pair"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “std::vector” is “resizable contiguous sequence”.",
+          "skill": "scenario",
+          "topic": "std::vector",
+          "objective": "Identify when to apply std::vector in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "50a5e3e383bf0702-16",
+          "prompt": "Store unique student IDs paired with scores ordered by ID. Which option fits?",
+          "options": [
+            "std::set",
+            "std::pair",
+            "std::vector",
+            "std::map"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “std::map” is “ordered key-value container”.",
+          "skill": "scenario",
+          "topic": "std::map",
+          "objective": "Identify when to apply std::map in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "50a5e3e383bf0702-17",
+          "prompt": "Keep only distinct sorted enrollment IDs without attached values. Which option fits?",
+          "options": [
+            "std::set",
+            "std::sort",
+            "std::vector",
+            "std::map"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “std::set” is “ordered unique keys”.",
+          "skill": "scenario",
+          "topic": "std::set",
+          "objective": "Identify when to apply std::set in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "50a5e3e383bf0702-18",
+          "prompt": "Rearrange an existing random-access range in ascending order. Which option fits?",
+          "options": [
+            "std::pair",
+            "std::sort",
+            "std::map",
+            "std::set"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “std::sort” is “reorder a range by comparison”.",
+          "skill": "scenario",
+          "topic": "std::sort",
+          "objective": "Identify when to apply std::sort in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "50a5e3e383bf0702-19",
+          "prompt": "A dictionary starts empty. Execute d[\"a\"]=4, d[\"b\"]=5, d[\"a\"]=9. What is the sum of its final values?",
+          "options": [
+            "18",
+            "9",
+            "14"
+          ],
+          "correctIndex": 2,
+          "explanation": "The last assignment replaces the prior value of a. The remaining values are 9 and 5.",
+          "skill": "advanced",
+          "topic": "Key updates",
+          "objective": "Apply Key updates in a new situation and justify the result.",
+          "draft": true,
+          "difficulty": "advanced"
+        },
+        {
+          "id": "50a5e3e383bf0702-20",
+          "prompt": "Enqueue A and B, dequeue once, then enqueue C. What is removed next?",
+          "options": [
+            "B",
+            "A",
+            "C"
+          ],
+          "correctIndex": 0,
+          "explanation": "The first removal consumes A. B arrived before C.",
+          "skill": "advanced",
+          "topic": "Queue ordering",
+          "objective": "Apply Queue ordering in a new situation and justify the result.",
+          "draft": true,
+          "difficulty": "advanced"
+        }
+      ]
+    },
+    {
+      "itemKey": "m04-i06-milestone-03-quiz-introduction-to-data-structures",
+      "moduleOrder": 4,
+      "itemOrder": 6,
+      "title": "Milestone 03 Quiz: Introduction to Data Structures",
+      "passThreshold": 90,
+      "questions": [
+        {
+          "id": "9efc66aa88fcb2b3-1",
+          "prompt": "Which option best matches “contiguous indexed collection”?",
+          "options": [
+            "linked list",
+            "queue",
+            "array",
+            "hash table"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “array” is “contiguous indexed collection”.",
+          "skill": "foundation",
+          "topic": "array",
+          "objective": "Recognize the prerequisite concept array.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "9efc66aa88fcb2b3-2",
+          "prompt": "Which option best matches “sequence connected by links”?",
+          "options": [
+            "stack",
+            "hash table",
+            "array",
+            "linked list"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “linked list” is “sequence connected by links”.",
+          "skill": "foundation",
+          "topic": "linked list",
+          "objective": "Recognize the prerequisite concept linked list.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "9efc66aa88fcb2b3-3",
+          "prompt": "Which option best matches “last in first out”?",
+          "options": [
+            "stack",
+            "queue",
+            "array",
+            "linked list"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “stack” is “last in first out”.",
+          "skill": "foundation",
+          "topic": "stack",
+          "objective": "Recognize the prerequisite concept stack.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "9efc66aa88fcb2b3-4",
+          "prompt": "Which option best matches “first in first out”?",
+          "options": [
+            "hash table",
+            "queue",
+            "linked list",
+            "stack"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “queue” is “first in first out”.",
+          "skill": "foundation",
+          "topic": "queue",
+          "objective": "Recognize the prerequisite concept queue.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "9efc66aa88fcb2b3-5",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “insert or remove at both ends”",
+          "options": [
+            "priority queue",
+            "binary tree",
+            "deque",
+            "adjacency list"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “deque” is “insert or remove at both ends”.",
+          "skill": "concept",
+          "topic": "deque",
+          "objective": "Distinguish deque from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "9efc66aa88fcb2b3-6",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “serve the highest priority entry first”",
+          "options": [
+            "trie",
+            "adjacency list",
+            "deque",
+            "priority queue"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “priority queue” is “serve the highest priority entry first”.",
+          "skill": "concept",
+          "topic": "priority queue",
+          "objective": "Distinguish priority queue from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "9efc66aa88fcb2b3-7",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “store shared string prefixes”",
+          "options": [
+            "trie",
+            "binary tree",
+            "deque",
+            "priority queue"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “trie” is “store shared string prefixes”.",
+          "skill": "concept",
+          "topic": "trie",
+          "objective": "Distinguish trie from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "9efc66aa88fcb2b3-8",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “at most two children per node”",
+          "options": [
+            "adjacency list",
+            "binary tree",
+            "priority queue",
+            "trie"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “binary tree” is “at most two children per node”.",
+          "skill": "concept",
+          "topic": "binary tree",
+          "objective": "Distinguish binary tree from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "9efc66aa88fcb2b3-9",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “store neighbors for each vertex”",
+          "options": [
+            "deque",
+            "trie",
+            "adjacency list",
+            "binary tree"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “adjacency list” is “store neighbors for each vertex”.",
+          "skill": "concept",
+          "topic": "adjacency list",
+          "objective": "Distinguish adjacency list from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "9efc66aa88fcb2b3-10",
+          "prompt": "A container must support insertion and removal at either end. Which option fits?",
+          "options": [
+            "priority queue",
+            "binary tree",
+            "adjacency list",
+            "deque"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “deque” is “insert or remove at both ends”.",
+          "skill": "application",
+          "topic": "deque",
+          "objective": "Identify when to apply deque in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "9efc66aa88fcb2b3-11",
+          "prompt": "An emergency scheduler always serves the highest-ranked job first. Which option fits?",
+          "options": [
+            "priority queue",
+            "trie",
+            "adjacency list",
+            "deque"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “priority queue” is “serve the highest priority entry first”.",
+          "skill": "application",
+          "topic": "priority queue",
+          "objective": "Identify when to apply priority queue in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "9efc66aa88fcb2b3-12",
+          "prompt": "An autocomplete index shares the beginnings of words. Which option fits?",
+          "options": [
+            "binary tree",
+            "trie",
+            "deque",
+            "priority queue"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “trie” is “store shared string prefixes”.",
+          "skill": "application",
+          "topic": "trie",
+          "objective": "Identify when to apply trie in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "9efc66aa88fcb2b3-13",
+          "prompt": "Each record in a hierarchy can have at most two children. Which option fits?",
+          "options": [
+            "adjacency list",
+            "priority queue",
+            "binary tree",
+            "trie"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “binary tree” is “at most two children per node”.",
+          "skill": "application",
+          "topic": "binary tree",
+          "objective": "Identify when to apply binary tree in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "9efc66aa88fcb2b3-14",
+          "prompt": "A sparse graph stores each vertex’s immediate neighbors. Which option fits?",
+          "options": [
+            "deque",
+            "trie",
+            "binary tree",
+            "adjacency list"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “adjacency list” is “store neighbors for each vertex”.",
+          "skill": "application",
+          "topic": "adjacency list",
+          "objective": "Identify when to apply adjacency list in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "9efc66aa88fcb2b3-15",
+          "prompt": "A fixed block of consecutive elements is addressed by position. Which option fits?",
+          "options": [
+            "array",
+            "linked list",
+            "queue",
+            "hash table"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “array” is “contiguous indexed collection”.",
+          "skill": "scenario",
+          "topic": "array",
+          "objective": "Identify when to apply array in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "9efc66aa88fcb2b3-16",
+          "prompt": "Each record points to the next record in the sequence. Which option fits?",
+          "options": [
+            "stack",
+            "linked list",
+            "hash table",
+            "array"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “linked list” is “sequence connected by links”.",
+          "skill": "scenario",
+          "topic": "linked list",
+          "objective": "Identify when to apply linked list in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "9efc66aa88fcb2b3-17",
+          "prompt": "An undo feature removes the most recent edit first. Which option fits?",
+          "options": [
+            "queue",
+            "array",
+            "stack",
+            "linked list"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “stack” is “last in first out”.",
+          "skill": "scenario",
+          "topic": "stack",
+          "objective": "Identify when to apply stack in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "9efc66aa88fcb2b3-18",
+          "prompt": "Tickets are handled strictly in arrival order. Which option fits?",
+          "options": [
+            "hash table",
+            "linked list",
+            "stack",
+            "queue"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “queue” is “first in first out”.",
+          "skill": "scenario",
+          "topic": "queue",
+          "objective": "Identify when to apply queue in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "9efc66aa88fcb2b3-19",
+          "prompt": "A deque starts as [2, 3]. Add 1 at the front, remove the back, then add 4 at the back. What is its state from front to back?",
+          "options": [
+            "[2, 3, 4]",
+            "[4, 1, 2]",
+            "[1, 2, 4]"
+          ],
+          "correctIndex": 2,
+          "explanation": "The first insertion creates [1, 2, 3]. Removing 3 leaves [1, 2] before 4 is appended.",
+          "skill": "advanced",
+          "topic": "Double-ended queues",
+          "objective": "Apply Double-ended queues in a new situation and justify the result.",
+          "draft": true,
+          "difficulty": "advanced"
+        },
+        {
+          "id": "9efc66aa88fcb2b3-20",
+          "prompt": "A simple undirected graph has seven edges. How many neighbor entries does its conventional two-way representation contain?",
+          "options": [
+            "14",
+            "7",
+            "49"
+          ],
+          "correctIndex": 0,
+          "explanation": "Each edge appears at its two endpoints.",
+          "skill": "advanced",
+          "topic": "Graph representation",
+          "objective": "Apply Graph representation in a new situation and justify the result.",
+          "draft": true,
+          "difficulty": "advanced"
+        }
+      ]
+    },
+    {
+      "itemKey": "m05-i07-milestone-04-quiz-introduction-to-algorithms",
+      "moduleOrder": 5,
+      "itemOrder": 7,
+      "title": "Milestone 04 Quiz: Introduction to Algorithms",
+      "passThreshold": 90,
+      "questions": [
+        {
+          "id": "746ed8e9fc7df563-1",
+          "prompt": "Which option best matches “insert or remove at both ends”?",
+          "options": [
+            "deque",
+            "priority queue",
+            "binary tree",
+            "adjacency list"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “deque” is “insert or remove at both ends”.",
+          "skill": "foundation",
+          "topic": "deque",
+          "objective": "Recognize the prerequisite concept deque.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "746ed8e9fc7df563-2",
+          "prompt": "Which option best matches “serve the highest priority entry first”?",
+          "options": [
+            "trie",
+            "priority queue",
+            "adjacency list",
+            "deque"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “priority queue” is “serve the highest priority entry first”.",
+          "skill": "foundation",
+          "topic": "priority queue",
+          "objective": "Recognize the prerequisite concept priority queue.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "746ed8e9fc7df563-3",
+          "prompt": "Which option best matches “store shared string prefixes”?",
+          "options": [
+            "binary tree",
+            "deque",
+            "trie",
+            "priority queue"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “trie” is “store shared string prefixes”.",
+          "skill": "foundation",
+          "topic": "trie",
+          "objective": "Recognize the prerequisite concept trie.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "746ed8e9fc7df563-4",
+          "prompt": "Which option best matches “at most two children per node”?",
+          "options": [
+            "adjacency list",
+            "priority queue",
+            "trie",
+            "binary tree"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “binary tree” is “at most two children per node”.",
+          "skill": "foundation",
+          "topic": "binary tree",
+          "objective": "Recognize the prerequisite concept binary tree.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "746ed8e9fc7df563-5",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “halve a sorted search interval”",
+          "options": [
+            "binary search",
+            "merge sort",
+            "DFS",
+            "linear search"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “binary search” is “halve a sorted search interval”.",
+          "skill": "concept",
+          "topic": "binary search",
+          "objective": "Distinguish binary search from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "746ed8e9fc7df563-6",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “combine sorted halves”",
+          "options": [
+            "BFS",
+            "merge sort",
+            "linear search",
+            "binary search"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “merge sort” is “combine sorted halves”.",
+          "skill": "concept",
+          "topic": "merge sort",
+          "objective": "Distinguish merge sort from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "746ed8e9fc7df563-7",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “explore vertices by distance in an unweighted graph”",
+          "options": [
+            "DFS",
+            "binary search",
+            "BFS",
+            "merge sort"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “BFS” is “explore vertices by distance in an unweighted graph”.",
+          "skill": "concept",
+          "topic": "BFS",
+          "objective": "Distinguish BFS from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "746ed8e9fc7df563-8",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “follow one branch before backtracking”",
+          "options": [
+            "linear search",
+            "merge sort",
+            "BFS",
+            "DFS"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “DFS” is “follow one branch before backtracking”.",
+          "skill": "concept",
+          "topic": "DFS",
+          "objective": "Distinguish DFS from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "746ed8e9fc7df563-9",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “scan candidates one by one”",
+          "options": [
+            "linear search",
+            "binary search",
+            "BFS",
+            "DFS"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “linear search” is “scan candidates one by one”.",
+          "skill": "concept",
+          "topic": "linear search",
+          "objective": "Distinguish linear search from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "746ed8e9fc7df563-10",
+          "prompt": "A sorted sequence is repeatedly halved around a middle value. Which option fits?",
+          "options": [
+            "merge sort",
+            "binary search",
+            "DFS",
+            "linear search"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “binary search” is “halve a sorted search interval”.",
+          "skill": "application",
+          "topic": "binary search",
+          "objective": "Identify when to apply binary search in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "746ed8e9fc7df563-11",
+          "prompt": "Two sorted halves are combined as part of recursive sorting. Which option fits?",
+          "options": [
+            "BFS",
+            "linear search",
+            "merge sort",
+            "binary search"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “merge sort” is “combine sorted halves”.",
+          "skill": "application",
+          "topic": "merge sort",
+          "objective": "Identify when to apply merge sort in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "746ed8e9fc7df563-12",
+          "prompt": "Find a shortest path by edge count in an unweighted graph using successive layers. Which option fits?",
+          "options": [
+            "DFS",
+            "binary search",
+            "merge sort",
+            "BFS"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “BFS” is “explore vertices by distance in an unweighted graph”.",
+          "skill": "application",
+          "topic": "BFS",
+          "objective": "Identify when to apply BFS in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "746ed8e9fc7df563-13",
+          "prompt": "Follow one branch as far as possible before backtracking. Which option fits?",
+          "options": [
+            "DFS",
+            "linear search",
+            "merge sort",
+            "BFS"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “DFS” is “follow one branch before backtracking”.",
+          "skill": "application",
+          "topic": "DFS",
+          "objective": "Identify when to apply DFS in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "746ed8e9fc7df563-14",
+          "prompt": "Inspect elements of an unsorted list in order until the key appears. Which option fits?",
+          "options": [
+            "binary search",
+            "linear search",
+            "BFS",
+            "DFS"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “linear search” is “scan candidates one by one”.",
+          "skill": "application",
+          "topic": "linear search",
+          "objective": "Identify when to apply linear search in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "746ed8e9fc7df563-15",
+          "prompt": "A container must support insertion and removal at either end. Which option fits?",
+          "options": [
+            "priority queue",
+            "binary tree",
+            "deque",
+            "adjacency list"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “deque” is “insert or remove at both ends”.",
+          "skill": "scenario",
+          "topic": "deque",
+          "objective": "Identify when to apply deque in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "746ed8e9fc7df563-16",
+          "prompt": "An emergency scheduler always serves the highest-ranked job first. Which option fits?",
+          "options": [
+            "trie",
+            "adjacency list",
+            "deque",
+            "priority queue"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “priority queue” is “serve the highest priority entry first”.",
+          "skill": "scenario",
+          "topic": "priority queue",
+          "objective": "Identify when to apply priority queue in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "746ed8e9fc7df563-17",
+          "prompt": "An autocomplete index shares the beginnings of words. Which option fits?",
+          "options": [
+            "trie",
+            "binary tree",
+            "deque",
+            "priority queue"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “trie” is “store shared string prefixes”.",
+          "skill": "scenario",
+          "topic": "trie",
+          "objective": "Identify when to apply trie in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "746ed8e9fc7df563-18",
+          "prompt": "Each record in a hierarchy can have at most two children. Which option fits?",
+          "options": [
+            "adjacency list",
+            "binary tree",
+            "priority queue",
+            "trie"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “binary tree” is “at most two children per node”.",
+          "skill": "scenario",
+          "topic": "binary tree",
+          "objective": "Identify when to apply binary tree in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "746ed8e9fc7df563-19",
+          "prompt": "In an unweighted graph, S connects to A and B, A connects to C, and C connects to D. There are no other edges. What is the shortest distance from S to D?",
+          "options": [
+            "2 edges",
+            "4 edges",
+            "3 edges"
+          ],
+          "correctIndex": 2,
+          "explanation": "The shortest route is S to A to C to D, traversing three edges.",
+          "skill": "advanced",
+          "topic": "Traversal",
+          "objective": "Apply Traversal in a new situation and justify the result.",
+          "draft": true,
+          "difficulty": "advanced"
+        },
+        {
+          "id": "746ed8e9fc7df563-20",
+          "prompt": "In a sorted array [2, 4, 6, 8, 10], how many midpoint comparisons find 6?",
+          "options": [
+            "1",
+            "2",
+            "3"
+          ],
+          "correctIndex": 0,
+          "explanation": "The first midpoint already contains 6.",
+          "skill": "advanced",
+          "topic": "Binary search",
+          "objective": "Apply Binary search in a new situation and justify the result.",
+          "draft": true,
+          "difficulty": "advanced"
+        }
+      ]
+    },
+    {
+      "itemKey": "m06-i02-bonus-week-advanced-algorithms-checkpoint",
+      "moduleOrder": 6,
+      "itemOrder": 2,
+      "title": "Bonus Week — Advanced Algorithms checkpoint",
+      "passThreshold": 90,
+      "questions": [
+        {
+          "id": "530256ad3d07f3cb-1",
+          "prompt": "Which option best matches “reuse solutions to overlapping subproblems in a larger computation”?",
+          "options": [
+            "Disjoint-set union",
+            "Inversion",
+            "Connected component",
+            "Dynamic programming"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “Dynamic programming” is “reuse solutions to overlapping subproblems in a larger computation”.",
+          "skill": "foundation",
+          "topic": "Dynamic programming",
+          "objective": "Recognize the prerequisite concept Dynamic programming.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "530256ad3d07f3cb-2",
+          "prompt": "Which option best matches “maintain non-overlapping groups with operations to merge groups and find representatives”?",
+          "options": [
+            "Disjoint-set union",
+            "Stable ordering",
+            "Connected component",
+            "Dynamic programming"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “Disjoint-set union” is “maintain non-overlapping groups with operations to merge groups and find representatives”.",
+          "skill": "foundation",
+          "topic": "Disjoint-set union",
+          "objective": "Recognize the prerequisite concept Disjoint-set union.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "530256ad3d07f3cb-3",
+          "prompt": "Which option best matches “preserve the original relative order of records with equal sort keys”?",
+          "options": [
+            "Inversion",
+            "Stable ordering",
+            "Dynamic programming",
+            "Disjoint-set union"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “Stable ordering” is “preserve the original relative order of records with equal sort keys”.",
+          "skill": "foundation",
+          "topic": "Stable ordering",
+          "objective": "Recognize the prerequisite concept Stable ordering.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "530256ad3d07f3cb-4",
+          "prompt": "Which option best matches “a pair of positions whose earlier value is larger than the later value”?",
+          "options": [
+            "Connected component",
+            "Disjoint-set union",
+            "Inversion",
+            "Stable ordering"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “Inversion” is “a pair of positions whose earlier value is larger than the later value”.",
+          "skill": "foundation",
+          "topic": "Inversion",
+          "objective": "Recognize the prerequisite concept Inversion.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "530256ad3d07f3cb-5",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “maximize value within a capacity when each item type can be used any number of times”",
+          "options": [
+            "Merge sort",
+            "Kruskal's algorithm",
+            "Prim's algorithm",
+            "Unbounded knapsack"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “Unbounded knapsack” is “maximize value within a capacity when each item type can be used any number of times”.",
+          "skill": "concept",
+          "topic": "Unbounded knapsack",
+          "objective": "Distinguish Unbounded knapsack from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "530256ad3d07f3cb-6",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “order a sequence by recursively sorting its halves and combining the ordered runs”",
+          "options": [
+            "Merge sort",
+            "Longest common subsequence",
+            "Prim's algorithm",
+            "Unbounded knapsack"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “Merge sort” is “order a sequence by recursively sorting its halves and combining the ordered runs”.",
+          "skill": "concept",
+          "topic": "Merge sort",
+          "objective": "Distinguish Merge sort from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "530256ad3d07f3cb-7",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “find the most symbols two sequences share in order while allowing gaps”",
+          "options": [
+            "Kruskal's algorithm",
+            "Longest common subsequence",
+            "Unbounded knapsack",
+            "Merge sort"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “Longest common subsequence” is “find the most symbols two sequences share in order while allowing gaps”.",
+          "skill": "concept",
+          "topic": "Longest common subsequence",
+          "objective": "Distinguish Longest common subsequence from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "530256ad3d07f3cb-8",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “build a spanning tree by scanning all edges by increasing weight and skipping cycles”",
+          "options": [
+            "Prim's algorithm",
+            "Merge sort",
+            "Kruskal's algorithm",
+            "Longest common subsequence"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “Kruskal's algorithm” is “build a spanning tree by scanning all edges by increasing weight and skipping cycles”.",
+          "skill": "concept",
+          "topic": "Kruskal's algorithm",
+          "objective": "Distinguish Kruskal's algorithm from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "530256ad3d07f3cb-9",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “grow a single tree by selecting a cheapest edge from the tree to an unvisited vertex”",
+          "options": [
+            "Unbounded knapsack",
+            "Longest common subsequence",
+            "Kruskal's algorithm",
+            "Prim's algorithm"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “Prim's algorithm” is “grow a single tree by selecting a cheapest edge from the tree to an unvisited vertex”.",
+          "skill": "concept",
+          "topic": "Prim's algorithm",
+          "objective": "Distinguish Prim's algorithm from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "530256ad3d07f3cb-10",
+          "prompt": "A workshop has a fixed stock of wood and unlimited orders for each product. Each product consumes some wood and brings a profit. Which model finds the most profitable mix?",
+          "options": [
+            "Unbounded knapsack",
+            "Merge sort",
+            "Kruskal's algorithm",
+            "Prim's algorithm"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “Unbounded knapsack” is “maximize value within a capacity when each item type can be used any number of times”.",
+          "skill": "application",
+          "topic": "Unbounded knapsack",
+          "objective": "Identify when to apply Unbounded knapsack in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "530256ad3d07f3cb-11",
+          "prompt": "A sorting routine splits a list in two until each run has one element, then repeatedly compares the front elements of two runs. Which algorithm is this?",
+          "options": [
+            "Longest common subsequence",
+            "Merge sort",
+            "Prim's algorithm",
+            "Unbounded knapsack"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “Merge sort” is “order a sequence by recursively sorting its halves and combining the ordered runs”.",
+          "skill": "application",
+          "topic": "Merge sort",
+          "objective": "Identify when to apply Merge sort in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "530256ad3d07f3cb-12",
+          "prompt": "A comparison tool must retain the longest series of unchanged lines in their original order even when new lines appear between them. What should it compute?",
+          "options": [
+            "Kruskal's algorithm",
+            "Unbounded knapsack",
+            "Longest common subsequence",
+            "Merge sort"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “Longest common subsequence” is “find the most symbols two sequences share in order while allowing gaps”.",
+          "skill": "application",
+          "topic": "Longest common subsequence",
+          "objective": "Identify when to apply Longest common subsequence in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "530256ad3d07f3cb-13",
+          "prompt": "A network planner starts with isolated towns, sorts every possible road by cost and adds a road only when it joins separate groups. Which algorithm is running?",
+          "options": [
+            "Prim's algorithm",
+            "Merge sort",
+            "Longest common subsequence",
+            "Kruskal's algorithm"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “Kruskal's algorithm” is “build a spanning tree by scanning all edges by increasing weight and skipping cycles”.",
+          "skill": "application",
+          "topic": "Kruskal's algorithm",
+          "objective": "Identify when to apply Kruskal's algorithm in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "530256ad3d07f3cb-14",
+          "prompt": "A cable crew starts at one exchange and repeatedly extends the paid-for network by its cheapest link to an unconnected house. Which algorithm follows this rule?",
+          "options": [
+            "Prim's algorithm",
+            "Unbounded knapsack",
+            "Longest common subsequence",
+            "Kruskal's algorithm"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “Prim's algorithm” is “grow a single tree by selecting a cheapest edge from the tree to an unvisited vertex”.",
+          "skill": "application",
+          "topic": "Prim's algorithm",
+          "objective": "Identify when to apply Prim's algorithm in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "530256ad3d07f3cb-15",
+          "prompt": "A sequence comparison stores the answer for each pair of prefix lengths so later steps can look it up. What technique makes that reuse possible?",
+          "options": [
+            "Disjoint-set union",
+            "Dynamic programming",
+            "Inversion",
+            "Connected component"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “Dynamic programming” is “reuse solutions to overlapping subproblems in a larger computation”.",
+          "skill": "scenario",
+          "topic": "Dynamic programming",
+          "objective": "Identify when to apply Dynamic programming in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "530256ad3d07f3cb-16",
+          "prompt": "A graph routine must repeatedly ask whether two nodes belong to the same group and then combine groups. Which data structure supports both operations?",
+          "options": [
+            "Stable ordering",
+            "Connected component",
+            "Disjoint-set union",
+            "Dynamic programming"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “Disjoint-set union” is “maintain non-overlapping groups with operations to merge groups and find representatives”.",
+          "skill": "scenario",
+          "topic": "Disjoint-set union",
+          "objective": "Identify when to apply Disjoint-set union in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "530256ad3d07f3cb-17",
+          "prompt": "A list already follows registration order. After sorting by score, tied entrants must keep that original order. Which property is required?",
+          "options": [
+            "Inversion",
+            "Dynamic programming",
+            "Disjoint-set union",
+            "Stable ordering"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “Stable ordering” is “preserve the original relative order of records with equal sort keys”.",
+          "skill": "scenario",
+          "topic": "Stable ordering",
+          "objective": "Identify when to apply Stable ordering in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "530256ad3d07f3cb-18",
+          "prompt": "In the list [2, 5, 3], what is the standard name for the out-of-order pair formed by 5 and 3?",
+          "options": [
+            "Inversion",
+            "Connected component",
+            "Disjoint-set union",
+            "Stable ordering"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “Inversion” is “a pair of positions whose earlier value is larger than the later value”.",
+          "skill": "scenario",
+          "topic": "Inversion",
+          "objective": "Identify when to apply Inversion in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "530256ad3d07f3cb-19",
+          "prompt": "An undirected graph has edges AB of cost 1, BC of cost 2, AC of cost 3, CD of cost 4 and AD of cost 8. What is the minimum cost of connecting all four vertices?",
+          "options": [
+            "6",
+            "11",
+            "7"
+          ],
+          "correctIndex": 2,
+          "explanation": "AB and BC connect the first three vertices for 3. Adding AC would leave D isolated. CD is the cheapest way to reach D and brings the total to 7.",
+          "skill": "advanced",
+          "topic": "Minimum spanning tree cost",
+          "objective": "Apply Minimum spanning tree cost in a new situation and justify the result.",
+          "draft": true,
+          "difficulty": "advanced"
+        },
+        {
+          "id": "530256ad3d07f3cb-20",
+          "prompt": "A bag holds 7 kg. Each 2 kg item earns 3 points and each 3 kg item earns 5. With unlimited copies and no partial items, what is the largest score?",
+          "options": [
+            "11 points",
+            "10 points",
+            "12 points"
+          ],
+          "correctIndex": 0,
+          "explanation": "Two light items and one heavy item use 7 kg and earn 11. With zero or two heavy items the best totals are 9 and 10 respectively.",
+          "skill": "advanced",
+          "topic": "Capacity optimization",
+          "objective": "Apply Capacity optimization in a new situation and justify the result.",
+          "draft": true,
+          "difficulty": "advanced"
+        }
+      ]
+    }
+  ]
+}

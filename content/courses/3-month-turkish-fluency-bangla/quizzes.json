@@ -1,0 +1,4169 @@
+{
+  "courseCode": "PL-TUR-101",
+  "quizzes": [
+    {
+      "itemKey": "m01-i15-quiz-01",
+      "moduleOrder": 1,
+      "itemOrder": 15,
+      "title": "Quiz 01: তুর্কি বর্ণমালা, ধ্বনি ও স্বরসঙ্গতি (৯০% গেট)",
+      "passThreshold": 90,
+      "questions": [
+        {
+          "id": "a5496fef7f47b6c9-1",
+          "prompt": "“হ্যালো” বোঝাতে কোনটি প্রযোজ্য?",
+          "options": [
+            "ev",
+            "merhaba",
+            "kitap",
+            "gün"
+          ],
+          "correctIndex": 1,
+          "explanation": "সঠিক নির্বাচন “merhaba”। এর অর্থ বা কাজ “হ্যালো”।",
+          "skill": "foundation",
+          "topic": "merhaba",
+          "objective": "আগের পাঠ থেকে “merhaba” শনাক্ত করতে পারা।",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "a5496fef7f47b6c9-2",
+          "prompt": "“বাড়ি” বোঝাতে কোনটি প্রযোজ্য?",
+          "options": [
+            "su",
+            "gün",
+            "ev",
+            "merhaba"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “ev”। এর অর্থ বা কাজ “বাড়ি”।",
+          "skill": "foundation",
+          "topic": "ev",
+          "objective": "আগের পাঠ থেকে “ev” শনাক্ত করতে পারা।",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "a5496fef7f47b6c9-3",
+          "prompt": "“পানি” বোঝাতে কোনটি প্রযোজ্য?",
+          "options": [
+            "kitap",
+            "merhaba",
+            "ev",
+            "su"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “su”। এর অর্থ বা কাজ “পানি”।",
+          "skill": "foundation",
+          "topic": "su",
+          "objective": "আগের পাঠ থেকে “su” শনাক্ত করতে পারা।",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "a5496fef7f47b6c9-4",
+          "prompt": "“বই” বোঝাতে কোনটি প্রযোজ্য?",
+          "options": [
+            "kitap",
+            "gün",
+            "ev",
+            "su"
+          ],
+          "correctIndex": 0,
+          "explanation": "সঠিক নির্বাচন “kitap”। এর অর্থ বা কাজ “বই”।",
+          "skill": "foundation",
+          "topic": "kitap",
+          "objective": "আগের পাঠ থেকে “kitap” শনাক্ত করতে পারা।",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "a5496fef7f47b6c9-5",
+          "prompt": "কোন রূপটি “চ ধ্বনি” প্রকাশ করে?",
+          "options": [
+            "ş",
+            "ç",
+            "kitaplar",
+            "günler"
+          ],
+          "correctIndex": 1,
+          "explanation": "সঠিক নির্বাচন “ç”। এর অর্থ বা কাজ “চ ধ্বনি”।",
+          "skill": "concept",
+          "topic": "ç",
+          "objective": "প্রসঙ্গে “ç” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "a5496fef7f47b6c9-6",
+          "prompt": "কোন রূপটি “শ ধ্বনি” প্রকাশ করে?",
+          "options": [
+            "evler",
+            "günler",
+            "ş",
+            "ç"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “ş”। এর অর্থ বা কাজ “শ ধ্বনি”।",
+          "skill": "concept",
+          "topic": "ş",
+          "objective": "প্রসঙ্গে “ş” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "a5496fef7f47b6c9-7",
+          "prompt": "কোন রূপটি “বাড়িগুলো” প্রকাশ করে?",
+          "options": [
+            "kitaplar",
+            "ç",
+            "ş",
+            "evler"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “evler”। এর অর্থ বা কাজ “বাড়িগুলো”।",
+          "skill": "concept",
+          "topic": "evler",
+          "objective": "প্রসঙ্গে “evler” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "a5496fef7f47b6c9-8",
+          "prompt": "কোন রূপটি “বইগুলো” প্রকাশ করে?",
+          "options": [
+            "kitaplar",
+            "günler",
+            "ş",
+            "evler"
+          ],
+          "correctIndex": 0,
+          "explanation": "সঠিক নির্বাচন “kitaplar”। এর অর্থ বা কাজ “বইগুলো”।",
+          "skill": "concept",
+          "topic": "kitaplar",
+          "objective": "প্রসঙ্গে “kitaplar” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "a5496fef7f47b6c9-9",
+          "prompt": "কোন রূপটি “দিনগুলো” প্রকাশ করে?",
+          "options": [
+            "ç",
+            "günler",
+            "evler",
+            "kitaplar"
+          ],
+          "correctIndex": 1,
+          "explanation": "সঠিক নির্বাচন “günler”। এর অর্থ বা কাজ “দিনগুলো”।",
+          "skill": "concept",
+          "topic": "günler",
+          "objective": "প্রসঙ্গে “günler” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "a5496fef7f47b6c9-10",
+          "prompt": "‘চা’ অর্থে ___ay শব্দটি পূরণ করুন। কোনটি বেছে নেবেন?",
+          "options": [
+            "ş",
+            "kitaplar",
+            "ç",
+            "günler"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “ç”। এর অর্থ বা কাজ “চ ধ্বনি”।",
+          "skill": "application",
+          "topic": "ç",
+          "objective": "পরিস্থিতি অনুযায়ী “ç” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "a5496fef7f47b6c9-11",
+          "prompt": "‘চিনি’ অর্থে ___eker শব্দটি পূরণ করুন। কোনটি বেছে নেবেন?",
+          "options": [
+            "evler",
+            "günler",
+            "ç",
+            "ş"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “ş”। এর অর্থ বা কাজ “শ ধ্বনি”।",
+          "skill": "application",
+          "topic": "ş",
+          "objective": "পরিস্থিতি অনুযায়ী “ş” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "a5496fef7f47b6c9-12",
+          "prompt": "ev শব্দের বহুবচন লিখুন। কোনটি বেছে নেবেন?",
+          "options": [
+            "evler",
+            "kitaplar",
+            "ç",
+            "ş"
+          ],
+          "correctIndex": 0,
+          "explanation": "সঠিক নির্বাচন “evler”। এর অর্থ বা কাজ “বাড়িগুলো”।",
+          "skill": "application",
+          "topic": "evler",
+          "objective": "পরিস্থিতি অনুযায়ী “evler” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "a5496fef7f47b6c9-13",
+          "prompt": "kitap শব্দের বহুবচন লিখুন। কোনটি বেছে নেবেন?",
+          "options": [
+            "günler",
+            "kitaplar",
+            "ş",
+            "evler"
+          ],
+          "correctIndex": 1,
+          "explanation": "সঠিক নির্বাচন “kitaplar”। এর অর্থ বা কাজ “বইগুলো”।",
+          "skill": "application",
+          "topic": "kitaplar",
+          "objective": "পরিস্থিতি অনুযায়ী “kitaplar” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "a5496fef7f47b6c9-14",
+          "prompt": "gün শব্দের বহুবচন লিখুন। কোনটি বেছে নেবেন?",
+          "options": [
+            "ç",
+            "evler",
+            "günler",
+            "kitaplar"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “günler”। এর অর্থ বা কাজ “দিনগুলো”।",
+          "skill": "application",
+          "topic": "günler",
+          "objective": "পরিস্থিতি অনুযায়ী “günler” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "a5496fef7f47b6c9-15",
+          "prompt": "দেখা হলে সম্ভাষণ করুন। কোনটি বেছে নেবেন?",
+          "options": [
+            "ev",
+            "kitap",
+            "gün",
+            "merhaba"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “merhaba”। এর অর্থ বা কাজ “হ্যালো”।",
+          "skill": "scenario",
+          "topic": "merhaba",
+          "objective": "পরিস্থিতি অনুযায়ী “merhaba” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "a5496fef7f47b6c9-16",
+          "prompt": "বাড়ির তুর্কি শব্দটি বলুন। কোনটি বেছে নেবেন?",
+          "options": [
+            "ev",
+            "su",
+            "gün",
+            "merhaba"
+          ],
+          "correctIndex": 0,
+          "explanation": "সঠিক নির্বাচন “ev”। এর অর্থ বা কাজ “বাড়ি”।",
+          "skill": "scenario",
+          "topic": "ev",
+          "objective": "পরিস্থিতি অনুযায়ী “ev” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "a5496fef7f47b6c9-17",
+          "prompt": "তৃষ্ণা পেলে জল চান। কোনটি বেছে নেবেন?",
+          "options": [
+            "kitap",
+            "su",
+            "merhaba",
+            "ev"
+          ],
+          "correctIndex": 1,
+          "explanation": "সঠিক নির্বাচন “su”। এর অর্থ বা কাজ “পানি”।",
+          "skill": "scenario",
+          "topic": "su",
+          "objective": "পরিস্থিতি অনুযায়ী “su” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "a5496fef7f47b6c9-18",
+          "prompt": "পড়ার জন্য বই চান। কোনটি বেছে নেবেন?",
+          "options": [
+            "gün",
+            "ev",
+            "kitap",
+            "su"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “kitap”। এর অর্থ বা কাজ “বই”।",
+          "skill": "scenario",
+          "topic": "kitap",
+          "objective": "পরিস্থিতি অনুযায়ী “kitap” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "a5496fef7f47b6c9-19",
+          "prompt": "স্বরসঙ্গতি মেনে ‘বাড়িগুলো এবং বইগুলো’ ক্রমানুসারে কোনটি?",
+          "options": [
+            "evler ve kitaplar",
+            "evlar ve kitapler",
+            "evler ve kitapler"
+          ],
+          "correctIndex": 0,
+          "explanation": "ev-এর শেষ স্বর e বলে -ler বসে। kitap-এর শেষ স্বর a বলে -lar বসে।",
+          "skill": "advanced",
+          "topic": "বহুবচন",
+          "objective": "নতুন প্রসঙ্গে “বহুবচন” প্রয়োগ করে সিদ্ধান্তের কারণ ব্যাখ্যা করা।",
+          "draft": true,
+          "difficulty": "advanced"
+        },
+        {
+          "id": "a5496fef7f47b6c9-20",
+          "prompt": "স্বরসঙ্গতি মেনে okul-এর বহুবচন কোনটি?",
+          "options": [
+            "okuller",
+            "okullar",
+            "okular"
+          ],
+          "correctIndex": 1,
+          "explanation": "শেষ স্বর u হওয়ায় -lar বসে।",
+          "skill": "advanced",
+          "topic": "স্বরসঙ্গতি",
+          "objective": "নতুন প্রসঙ্গে “স্বরসঙ্গতি” প্রয়োগ করে সিদ্ধান্তের কারণ ব্যাখ্যা করা।",
+          "draft": true,
+          "difficulty": "advanced"
+        }
+      ]
+    },
+    {
+      "itemKey": "m02-i17-quiz-02",
+      "moduleOrder": 2,
+      "itemOrder": 17,
+      "title": "Quiz 02: নামবাচক বাক্য, কারক ও টিকে থাকার কথাবার্তা (৯০% গেট)",
+      "passThreshold": 90,
+      "questions": [
+        {
+          "id": "3b215525a5210f7e-1",
+          "prompt": "“চ ধ্বনি” বোঝাতে কোনটি প্রযোজ্য?",
+          "options": [
+            "ş",
+            "kitaplar",
+            "günler",
+            "ç"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “ç”। এর অর্থ বা কাজ “চ ধ্বনি”।",
+          "skill": "foundation",
+          "topic": "ç",
+          "objective": "আগের পাঠ থেকে “ç” শনাক্ত করতে পারা।",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "3b215525a5210f7e-2",
+          "prompt": "“শ ধ্বনি” বোঝাতে কোনটি প্রযোজ্য?",
+          "options": [
+            "ş",
+            "evler",
+            "günler",
+            "ç"
+          ],
+          "correctIndex": 0,
+          "explanation": "সঠিক নির্বাচন “ş”। এর অর্থ বা কাজ “শ ধ্বনি”।",
+          "skill": "foundation",
+          "topic": "ş",
+          "objective": "আগের পাঠ থেকে “ş” শনাক্ত করতে পারা।",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "3b215525a5210f7e-3",
+          "prompt": "“বাড়িগুলো” বোঝাতে কোনটি প্রযোজ্য?",
+          "options": [
+            "kitaplar",
+            "evler",
+            "ç",
+            "ş"
+          ],
+          "correctIndex": 1,
+          "explanation": "সঠিক নির্বাচন “evler”। এর অর্থ বা কাজ “বাড়িগুলো”।",
+          "skill": "foundation",
+          "topic": "evler",
+          "objective": "আগের পাঠ থেকে “evler” শনাক্ত করতে পারা।",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "3b215525a5210f7e-4",
+          "prompt": "“বইগুলো” বোঝাতে কোনটি প্রযোজ্য?",
+          "options": [
+            "günler",
+            "ş",
+            "kitaplar",
+            "evler"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “kitaplar”। এর অর্থ বা কাজ “বইগুলো”।",
+          "skill": "foundation",
+          "topic": "kitaplar",
+          "objective": "আগের পাঠ থেকে “kitaplar” শনাক্ত করতে পারা।",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "3b215525a5210f7e-5",
+          "prompt": "কোন রূপটি “বাড়িতে” প্রকাশ করে?",
+          "options": [
+            "eve",
+            "öğrenciyim",
+            "nerede",
+            "evde"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “evde”। এর অর্থ বা কাজ “বাড়িতে”।",
+          "skill": "concept",
+          "topic": "evde",
+          "objective": "প্রসঙ্গে “evde” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "3b215525a5210f7e-6",
+          "prompt": "কোন রূপটি “বাড়ির দিকে” প্রকাশ করে?",
+          "options": [
+            "eve",
+            "evden",
+            "nerede",
+            "evde"
+          ],
+          "correctIndex": 0,
+          "explanation": "সঠিক নির্বাচন “eve”। এর অর্থ বা কাজ “বাড়ির দিকে”।",
+          "skill": "concept",
+          "topic": "eve",
+          "objective": "প্রসঙ্গে “eve” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "3b215525a5210f7e-7",
+          "prompt": "কোন রূপটি “বাড়ি থেকে” প্রকাশ করে?",
+          "options": [
+            "öğrenciyim",
+            "evden",
+            "evde",
+            "eve"
+          ],
+          "correctIndex": 1,
+          "explanation": "সঠিক নির্বাচন “evden”। এর অর্থ বা কাজ “বাড়ি থেকে”।",
+          "skill": "concept",
+          "topic": "evden",
+          "objective": "প্রসঙ্গে “evden” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "3b215525a5210f7e-8",
+          "prompt": "কোন রূপটি “আমি শিক্ষার্থী” প্রকাশ করে?",
+          "options": [
+            "nerede",
+            "eve",
+            "öğrenciyim",
+            "evden"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “öğrenciyim”। এর অর্থ বা কাজ “আমি শিক্ষার্থী”।",
+          "skill": "concept",
+          "topic": "öğrenciyim",
+          "objective": "প্রসঙ্গে “öğrenciyim” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "3b215525a5210f7e-9",
+          "prompt": "কোন রূপটি “কোথায়” প্রকাশ করে?",
+          "options": [
+            "evde",
+            "evden",
+            "öğrenciyim",
+            "nerede"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “nerede”। এর অর্থ বা কাজ “কোথায়”।",
+          "skill": "concept",
+          "topic": "nerede",
+          "objective": "প্রসঙ্গে “nerede” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "3b215525a5210f7e-10",
+          "prompt": "আমি বাড়িতে আছি। Ben ___yim। কোনটি বেছে নেবেন?",
+          "options": [
+            "evde",
+            "eve",
+            "öğrenciyim",
+            "nerede"
+          ],
+          "correctIndex": 0,
+          "explanation": "সঠিক নির্বাচন “evde”। এর অর্থ বা কাজ “বাড়িতে”।",
+          "skill": "application",
+          "topic": "evde",
+          "objective": "পরিস্থিতি অনুযায়ী “evde” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "3b215525a5210f7e-11",
+          "prompt": "বাড়ির দিকে যাচ্ছি। ___ gidiyorum। কোনটি বেছে নেবেন?",
+          "options": [
+            "evden",
+            "eve",
+            "nerede",
+            "evde"
+          ],
+          "correctIndex": 1,
+          "explanation": "সঠিক নির্বাচন “eve”। এর অর্থ বা কাজ “বাড়ির দিকে”।",
+          "skill": "application",
+          "topic": "eve",
+          "objective": "পরিস্থিতি অনুযায়ী “eve” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "3b215525a5210f7e-12",
+          "prompt": "বাড়ি থেকে বের হচ্ছি। ___ çıkıyorum। কোনটি বেছে নেবেন?",
+          "options": [
+            "öğrenciyim",
+            "evde",
+            "evden",
+            "eve"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “evden”। এর অর্থ বা কাজ “বাড়ি থেকে”।",
+          "skill": "application",
+          "topic": "evden",
+          "objective": "পরিস্থিতি অনুযায়ী “evden” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "3b215525a5210f7e-13",
+          "prompt": "নিজেকে ছাত্র হিসেবে পরিচয় দিন। Ben ___। কোনটি বেছে নেবেন?",
+          "options": [
+            "nerede",
+            "eve",
+            "evden",
+            "öğrenciyim"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “öğrenciyim”। এর অর্থ বা কাজ “আমি শিক্ষার্থী”।",
+          "skill": "application",
+          "topic": "öğrenciyim",
+          "objective": "পরিস্থিতি অনুযায়ী “öğrenciyim” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "3b215525a5210f7e-14",
+          "prompt": "বইটি কোথায় জিজ্ঞেস করুন। Kitap ___?",
+          "options": [
+            "nerede",
+            "evde",
+            "evden",
+            "öğrenciyim"
+          ],
+          "correctIndex": 0,
+          "explanation": "সঠিক নির্বাচন “nerede”। এর অর্থ বা কাজ “কোথায়”।",
+          "skill": "application",
+          "topic": "nerede",
+          "objective": "পরিস্থিতি অনুযায়ী “nerede” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "3b215525a5210f7e-15",
+          "prompt": "‘চা’ অর্থে ___ay শব্দটি পূরণ করুন। কোনটি বেছে নেবেন?",
+          "options": [
+            "ş",
+            "ç",
+            "kitaplar",
+            "günler"
+          ],
+          "correctIndex": 1,
+          "explanation": "সঠিক নির্বাচন “ç”। এর অর্থ বা কাজ “চ ধ্বনি”।",
+          "skill": "scenario",
+          "topic": "ç",
+          "objective": "পরিস্থিতি অনুযায়ী “ç” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "3b215525a5210f7e-16",
+          "prompt": "‘চিনি’ অর্থে ___eker শব্দটি পূরণ করুন। কোনটি বেছে নেবেন?",
+          "options": [
+            "evler",
+            "günler",
+            "ş",
+            "ç"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “ş”। এর অর্থ বা কাজ “শ ধ্বনি”।",
+          "skill": "scenario",
+          "topic": "ş",
+          "objective": "পরিস্থিতি অনুযায়ী “ş” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "3b215525a5210f7e-17",
+          "prompt": "ev শব্দের বহুবচন লিখুন। কোনটি বেছে নেবেন?",
+          "options": [
+            "kitaplar",
+            "ç",
+            "ş",
+            "evler"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “evler”। এর অর্থ বা কাজ “বাড়িগুলো”।",
+          "skill": "scenario",
+          "topic": "evler",
+          "objective": "পরিস্থিতি অনুযায়ী “evler” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "3b215525a5210f7e-18",
+          "prompt": "kitap শব্দের বহুবচন লিখুন। কোনটি বেছে নেবেন?",
+          "options": [
+            "kitaplar",
+            "günler",
+            "ş",
+            "evler"
+          ],
+          "correctIndex": 0,
+          "explanation": "সঠিক নির্বাচন “kitaplar”। এর অর্থ বা কাজ “বইগুলো”।",
+          "skill": "scenario",
+          "topic": "kitaplar",
+          "objective": "পরিস্থিতি অনুযায়ী “kitaplar” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "3b215525a5210f7e-19",
+          "prompt": "“Evden çıkıyorum ve okula gidiyorum” বাক্যে যাত্রা কোথা থেকে কোথায়?",
+          "options": [
+            "স্কুল থেকে বাড়িতে",
+            "স্কুল থেকে অফিসে",
+            "বাড়ি থেকে স্কুলে"
+          ],
+          "correctIndex": 2,
+          "explanation": "Evden উৎস এবং okula গন্তব্য বোঝায়।",
+          "skill": "advanced",
+          "topic": "দিক ও স্থান",
+          "objective": "নতুন প্রসঙ্গে “দিক ও স্থান” প্রয়োগ করে সিদ্ধান্তের কারণ ব্যাখ্যা করা।",
+          "draft": true,
+          "difficulty": "advanced"
+        },
+        {
+          "id": "3b215525a5210f7e-20",
+          "prompt": "‘Okuldan geliyorum’ বাক্যে কোন অর্থ প্রকাশিত হয়েছে?",
+          "options": [
+            "স্কুল থেকে আসছি",
+            "স্কুলে আছি",
+            "স্কুলে যাচ্ছি"
+          ],
+          "correctIndex": 0,
+          "explanation": "-dan উৎসস্থান বোঝায়।",
+          "skill": "advanced",
+          "topic": "অপাদান",
+          "objective": "নতুন প্রসঙ্গে “অপাদান” প্রয়োগ করে সিদ্ধান্তের কারণ ব্যাখ্যা করা।",
+          "draft": true,
+          "difficulty": "advanced"
+        }
+      ]
+    },
+    {
+      "itemKey": "m03-i15-quiz-03-iyor",
+      "moduleOrder": 3,
+      "itemOrder": 15,
+      "title": "Quiz 03: বর্তমান অসমাপ্ত কাল -iyor ও দৈনন্দিন রুটিন (৯০% গেট)",
+      "passThreshold": 90,
+      "questions": [
+        {
+          "id": "49523ce308ab69f3-1",
+          "prompt": "“বাড়িতে” বোঝাতে কোনটি প্রযোজ্য?",
+          "options": [
+            "eve",
+            "evde",
+            "öğrenciyim",
+            "nerede"
+          ],
+          "correctIndex": 1,
+          "explanation": "সঠিক নির্বাচন “evde”। এর অর্থ বা কাজ “বাড়িতে”।",
+          "skill": "foundation",
+          "topic": "evde",
+          "objective": "আগের পাঠ থেকে “evde” শনাক্ত করতে পারা।",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "49523ce308ab69f3-2",
+          "prompt": "“বাড়ির দিকে” বোঝাতে কোনটি প্রযোজ্য?",
+          "options": [
+            "evden",
+            "nerede",
+            "eve",
+            "evde"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “eve”। এর অর্থ বা কাজ “বাড়ির দিকে”।",
+          "skill": "foundation",
+          "topic": "eve",
+          "objective": "আগের পাঠ থেকে “eve” শনাক্ত করতে পারা।",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "49523ce308ab69f3-3",
+          "prompt": "“বাড়ি থেকে” বোঝাতে কোনটি প্রযোজ্য?",
+          "options": [
+            "öğrenciyim",
+            "evde",
+            "eve",
+            "evden"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “evden”। এর অর্থ বা কাজ “বাড়ি থেকে”।",
+          "skill": "foundation",
+          "topic": "evden",
+          "objective": "আগের পাঠ থেকে “evden” শনাক্ত করতে পারা।",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "49523ce308ab69f3-4",
+          "prompt": "“আমি শিক্ষার্থী” বোঝাতে কোনটি প্রযোজ্য?",
+          "options": [
+            "öğrenciyim",
+            "nerede",
+            "eve",
+            "evden"
+          ],
+          "correctIndex": 0,
+          "explanation": "সঠিক নির্বাচন “öğrenciyim”। এর অর্থ বা কাজ “আমি শিক্ষার্থী”।",
+          "skill": "foundation",
+          "topic": "öğrenciyim",
+          "objective": "আগের পাঠ থেকে “öğrenciyim” শনাক্ত করতে পারা।",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "49523ce308ab69f3-5",
+          "prompt": "কোন রূপটি “আমি আসছি” প্রকাশ করে?",
+          "options": [
+            "gidiyorum",
+            "geliyorum",
+            "yazıyorum",
+            "çalışıyorum"
+          ],
+          "correctIndex": 1,
+          "explanation": "সঠিক নির্বাচন “geliyorum”। এর অর্থ বা কাজ “আমি আসছি”।",
+          "skill": "concept",
+          "topic": "geliyorum",
+          "objective": "প্রসঙ্গে “geliyorum” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "49523ce308ab69f3-6",
+          "prompt": "কোন রূপটি “আমি যাচ্ছি” প্রকাশ করে?",
+          "options": [
+            "okuyorum",
+            "çalışıyorum",
+            "gidiyorum",
+            "geliyorum"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “gidiyorum”। এর অর্থ বা কাজ “আমি যাচ্ছি”।",
+          "skill": "concept",
+          "topic": "gidiyorum",
+          "objective": "প্রসঙ্গে “gidiyorum” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "49523ce308ab69f3-7",
+          "prompt": "কোন রূপটি “আমি পড়ছি” প্রকাশ করে?",
+          "options": [
+            "yazıyorum",
+            "geliyorum",
+            "gidiyorum",
+            "okuyorum"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “okuyorum”। এর অর্থ বা কাজ “আমি পড়ছি”।",
+          "skill": "concept",
+          "topic": "okuyorum",
+          "objective": "প্রসঙ্গে “okuyorum” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "49523ce308ab69f3-8",
+          "prompt": "কোন রূপটি “আমি লিখছি” প্রকাশ করে?",
+          "options": [
+            "yazıyorum",
+            "çalışıyorum",
+            "gidiyorum",
+            "okuyorum"
+          ],
+          "correctIndex": 0,
+          "explanation": "সঠিক নির্বাচন “yazıyorum”। এর অর্থ বা কাজ “আমি লিখছি”।",
+          "skill": "concept",
+          "topic": "yazıyorum",
+          "objective": "প্রসঙ্গে “yazıyorum” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "49523ce308ab69f3-9",
+          "prompt": "কোন রূপটি “আমি কাজ করছি” প্রকাশ করে?",
+          "options": [
+            "geliyorum",
+            "çalışıyorum",
+            "okuyorum",
+            "yazıyorum"
+          ],
+          "correctIndex": 1,
+          "explanation": "সঠিক নির্বাচন “çalışıyorum”। এর অর্থ বা কাজ “আমি কাজ করছি”।",
+          "skill": "concept",
+          "topic": "çalışıyorum",
+          "objective": "প্রসঙ্গে “çalışıyorum” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "49523ce308ab69f3-10",
+          "prompt": "‘আমি আসছি’ বলে অপেক্ষা করতে বলুন। কোনটি বেছে নেবেন?",
+          "options": [
+            "gidiyorum",
+            "yazıyorum",
+            "geliyorum",
+            "çalışıyorum"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “geliyorum”। এর অর্থ বা কাজ “আমি আসছি”।",
+          "skill": "application",
+          "topic": "geliyorum",
+          "objective": "পরিস্থিতি অনুযায়ী “geliyorum” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "49523ce308ab69f3-11",
+          "prompt": "নিজের অন্যত্র যাওয়া বোঝান। কোনটি বেছে নেবেন?",
+          "options": [
+            "okuyorum",
+            "çalışıyorum",
+            "geliyorum",
+            "gidiyorum"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “gidiyorum”। এর অর্থ বা কাজ “আমি যাচ্ছি”।",
+          "skill": "application",
+          "topic": "gidiyorum",
+          "objective": "পরিস্থিতি অনুযায়ী “gidiyorum” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "49523ce308ab69f3-12",
+          "prompt": "এখন বই পড়ছেন। Kitap ___। কোনটি বেছে নেবেন?",
+          "options": [
+            "okuyorum",
+            "yazıyorum",
+            "geliyorum",
+            "gidiyorum"
+          ],
+          "correctIndex": 0,
+          "explanation": "সঠিক নির্বাচন “okuyorum”। এর অর্থ বা কাজ “আমি পড়ছি”।",
+          "skill": "application",
+          "topic": "okuyorum",
+          "objective": "পরিস্থিতি অনুযায়ী “okuyorum” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "49523ce308ab69f3-13",
+          "prompt": "এখন চিঠি লিখছেন। Mektup ___। কোনটি বেছে নেবেন?",
+          "options": [
+            "çalışıyorum",
+            "yazıyorum",
+            "gidiyorum",
+            "okuyorum"
+          ],
+          "correctIndex": 1,
+          "explanation": "সঠিক নির্বাচন “yazıyorum”। এর অর্থ বা কাজ “আমি লিখছি”।",
+          "skill": "application",
+          "topic": "yazıyorum",
+          "objective": "পরিস্থিতি অনুযায়ী “yazıyorum” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "49523ce308ab69f3-14",
+          "prompt": "অফিসে এখন কাজ করছেন। Ofiste ___। কোনটি বেছে নেবেন?",
+          "options": [
+            "geliyorum",
+            "okuyorum",
+            "çalışıyorum",
+            "yazıyorum"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “çalışıyorum”। এর অর্থ বা কাজ “আমি কাজ করছি”।",
+          "skill": "application",
+          "topic": "çalışıyorum",
+          "objective": "পরিস্থিতি অনুযায়ী “çalışıyorum” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "49523ce308ab69f3-15",
+          "prompt": "আমি বাড়িতে আছি। Ben ___yim। কোনটি বেছে নেবেন?",
+          "options": [
+            "eve",
+            "öğrenciyim",
+            "nerede",
+            "evde"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “evde”। এর অর্থ বা কাজ “বাড়িতে”।",
+          "skill": "scenario",
+          "topic": "evde",
+          "objective": "পরিস্থিতি অনুযায়ী “evde” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "49523ce308ab69f3-16",
+          "prompt": "বাড়ির দিকে যাচ্ছি। ___ gidiyorum। কোনটি বেছে নেবেন?",
+          "options": [
+            "eve",
+            "evden",
+            "nerede",
+            "evde"
+          ],
+          "correctIndex": 0,
+          "explanation": "সঠিক নির্বাচন “eve”। এর অর্থ বা কাজ “বাড়ির দিকে”।",
+          "skill": "scenario",
+          "topic": "eve",
+          "objective": "পরিস্থিতি অনুযায়ী “eve” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "49523ce308ab69f3-17",
+          "prompt": "বাড়ি থেকে বের হচ্ছি। ___ çıkıyorum। কোনটি বেছে নেবেন?",
+          "options": [
+            "öğrenciyim",
+            "evden",
+            "evde",
+            "eve"
+          ],
+          "correctIndex": 1,
+          "explanation": "সঠিক নির্বাচন “evden”। এর অর্থ বা কাজ “বাড়ি থেকে”।",
+          "skill": "scenario",
+          "topic": "evden",
+          "objective": "পরিস্থিতি অনুযায়ী “evden” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "49523ce308ab69f3-18",
+          "prompt": "নিজেকে ছাত্র হিসেবে পরিচয় দিন। Ben ___। কোনটি বেছে নেবেন?",
+          "options": [
+            "nerede",
+            "eve",
+            "öğrenciyim",
+            "evden"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “öğrenciyim”। এর অর্থ বা কাজ “আমি শিক্ষার্থী”।",
+          "skill": "scenario",
+          "topic": "öğrenciyim",
+          "objective": "পরিস্থিতি অনুযায়ী “öğrenciyim” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "49523ce308ab69f3-19",
+          "prompt": "“Ben kitap okuyorum, sen mektup yazıyorsun” অনুযায়ী কে চিঠি লিখছে?",
+          "options": [
+            "বক্তা নিজে",
+            "যার সঙ্গে কথা হচ্ছে",
+            "বক্তার শিক্ষক"
+          ],
+          "correctIndex": 1,
+          "explanation": "দ্বিতীয় অংশের কর্তা sen অর্থাৎ তুমি। yazıyorsun সেই কর্তার সঙ্গে মেলে।",
+          "skill": "advanced",
+          "topic": "চলমান কাজ",
+          "objective": "নতুন প্রসঙ্গে “চলমান কাজ” প্রয়োগ করে সিদ্ধান্তের কারণ ব্যাখ্যা করা।",
+          "draft": true,
+          "difficulty": "advanced"
+        },
+        {
+          "id": "49523ce308ab69f3-20",
+          "prompt": "‘আমরা আসছি’ কোনটি?",
+          "options": [
+            "Geliyorum.",
+            "Geliyorlar.",
+            "Geliyoruz."
+          ],
+          "correctIndex": 2,
+          "explanation": "-uz প্রথম পুরুষ বহুবচন নির্দেশ করে।",
+          "skill": "advanced",
+          "topic": "পুরুষ ও বচন",
+          "objective": "নতুন প্রসঙ্গে “পুরুষ ও বচন” প্রয়োগ করে সিদ্ধান্তের কারণ ব্যাখ্যা করা।",
+          "draft": true,
+          "difficulty": "advanced"
+        }
+      ]
+    },
+    {
+      "itemKey": "m04-i17-quiz-04",
+      "moduleOrder": 4,
+      "itemOrder": 17,
+      "title": "Quiz 04: অধিকারসূচক প্রত্যয়, পরিবার, বাসা ও দিকনির্দেশনা (৯০% গেট)",
+      "passThreshold": 90,
+      "questions": [
+        {
+          "id": "629e514719fe26fe-1",
+          "prompt": "“আমি আসছি” বোঝাতে কোনটি প্রযোজ্য?",
+          "options": [
+            "gidiyorum",
+            "yazıyorum",
+            "geliyorum",
+            "çalışıyorum"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “geliyorum”। এর অর্থ বা কাজ “আমি আসছি”।",
+          "skill": "foundation",
+          "topic": "geliyorum",
+          "objective": "আগের পাঠ থেকে “geliyorum” শনাক্ত করতে পারা।",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "629e514719fe26fe-2",
+          "prompt": "“আমি যাচ্ছি” বোঝাতে কোনটি প্রযোজ্য?",
+          "options": [
+            "okuyorum",
+            "çalışıyorum",
+            "geliyorum",
+            "gidiyorum"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “gidiyorum”। এর অর্থ বা কাজ “আমি যাচ্ছি”।",
+          "skill": "foundation",
+          "topic": "gidiyorum",
+          "objective": "আগের পাঠ থেকে “gidiyorum” শনাক্ত করতে পারা।",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "629e514719fe26fe-3",
+          "prompt": "“আমি পড়ছি” বোঝাতে কোনটি প্রযোজ্য?",
+          "options": [
+            "okuyorum",
+            "yazıyorum",
+            "geliyorum",
+            "gidiyorum"
+          ],
+          "correctIndex": 0,
+          "explanation": "সঠিক নির্বাচন “okuyorum”। এর অর্থ বা কাজ “আমি পড়ছি”।",
+          "skill": "foundation",
+          "topic": "okuyorum",
+          "objective": "আগের পাঠ থেকে “okuyorum” শনাক্ত করতে পারা।",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "629e514719fe26fe-4",
+          "prompt": "“আমি লিখছি” বোঝাতে কোনটি প্রযোজ্য?",
+          "options": [
+            "çalışıyorum",
+            "yazıyorum",
+            "gidiyorum",
+            "okuyorum"
+          ],
+          "correctIndex": 1,
+          "explanation": "সঠিক নির্বাচন “yazıyorum”। এর অর্থ বা কাজ “আমি লিখছি”।",
+          "skill": "foundation",
+          "topic": "yazıyorum",
+          "objective": "আগের পাঠ থেকে “yazıyorum” শনাক্ত করতে পারা।",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "629e514719fe26fe-5",
+          "prompt": "কোন রূপটি “আমার মা” প্রকাশ করে?",
+          "options": [
+            "babam",
+            "sağ",
+            "annem",
+            "sol"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “annem”। এর অর্থ বা কাজ “আমার মা”।",
+          "skill": "concept",
+          "topic": "annem",
+          "objective": "প্রসঙ্গে “annem” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "629e514719fe26fe-6",
+          "prompt": "কোন রূপটি “আমার বাবা” প্রকাশ করে?",
+          "options": [
+            "evimiz",
+            "sol",
+            "annem",
+            "babam"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “babam”। এর অর্থ বা কাজ “আমার বাবা”।",
+          "skill": "concept",
+          "topic": "babam",
+          "objective": "প্রসঙ্গে “babam” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "629e514719fe26fe-7",
+          "prompt": "কোন রূপটি “আমাদের বাড়ি” প্রকাশ করে?",
+          "options": [
+            "evimiz",
+            "sağ",
+            "annem",
+            "babam"
+          ],
+          "correctIndex": 0,
+          "explanation": "সঠিক নির্বাচন “evimiz”। এর অর্থ বা কাজ “আমাদের বাড়ি”।",
+          "skill": "concept",
+          "topic": "evimiz",
+          "objective": "প্রসঙ্গে “evimiz” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "629e514719fe26fe-8",
+          "prompt": "কোন রূপটি “ডান” প্রকাশ করে?",
+          "options": [
+            "sol",
+            "sağ",
+            "babam",
+            "evimiz"
+          ],
+          "correctIndex": 1,
+          "explanation": "সঠিক নির্বাচন “sağ”। এর অর্থ বা কাজ “ডান”।",
+          "skill": "concept",
+          "topic": "sağ",
+          "objective": "প্রসঙ্গে “sağ” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "629e514719fe26fe-9",
+          "prompt": "কোন রূপটি “বাম” প্রকাশ করে?",
+          "options": [
+            "annem",
+            "evimiz",
+            "sol",
+            "sağ"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “sol”। এর অর্থ বা কাজ “বাম”।",
+          "skill": "concept",
+          "topic": "sol",
+          "objective": "প্রসঙ্গে “sol” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "629e514719fe26fe-10",
+          "prompt": "নিজের মায়ের পরিচয় দিন। কোনটি বেছে নেবেন?",
+          "options": [
+            "babam",
+            "sağ",
+            "sol",
+            "annem"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “annem”। এর অর্থ বা কাজ “আমার মা”।",
+          "skill": "application",
+          "topic": "annem",
+          "objective": "পরিস্থিতি অনুযায়ী “annem” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "629e514719fe26fe-11",
+          "prompt": "নিজের বাবার পরিচয় দিন। কোনটি বেছে নেবেন?",
+          "options": [
+            "babam",
+            "evimiz",
+            "sol",
+            "annem"
+          ],
+          "correctIndex": 0,
+          "explanation": "সঠিক নির্বাচন “babam”। এর অর্থ বা কাজ “আমার বাবা”।",
+          "skill": "application",
+          "topic": "babam",
+          "objective": "পরিস্থিতি অনুযায়ী “babam” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "629e514719fe26fe-12",
+          "prompt": "পুরো পরিবারের মালিকানার বাড়ি বলুন। কোনটি বেছে নেবেন?",
+          "options": [
+            "sağ",
+            "evimiz",
+            "annem",
+            "babam"
+          ],
+          "correctIndex": 1,
+          "explanation": "সঠিক নির্বাচন “evimiz”। এর অর্থ বা কাজ “আমাদের বাড়ি”।",
+          "skill": "application",
+          "topic": "evimiz",
+          "objective": "পরিস্থিতি অনুযায়ী “evimiz” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "629e514719fe26fe-13",
+          "prompt": "বাম দিকের বিপরীত নির্দেশ দিন। কোনটি বেছে নেবেন?",
+          "options": [
+            "sol",
+            "babam",
+            "sağ",
+            "evimiz"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “sağ”। এর অর্থ বা কাজ “ডান”।",
+          "skill": "application",
+          "topic": "sağ",
+          "objective": "পরিস্থিতি অনুযায়ী “sağ” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "629e514719fe26fe-14",
+          "prompt": "ডান দিকের বিপরীত নির্দেশ দিন। কোনটি বেছে নেবেন?",
+          "options": [
+            "annem",
+            "evimiz",
+            "sağ",
+            "sol"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “sol”। এর অর্থ বা কাজ “বাম”।",
+          "skill": "application",
+          "topic": "sol",
+          "objective": "পরিস্থিতি অনুযায়ী “sol” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "629e514719fe26fe-15",
+          "prompt": "‘আমি আসছি’ বলে অপেক্ষা করতে বলুন। কোনটি বেছে নেবেন?",
+          "options": [
+            "geliyorum",
+            "gidiyorum",
+            "yazıyorum",
+            "çalışıyorum"
+          ],
+          "correctIndex": 0,
+          "explanation": "সঠিক নির্বাচন “geliyorum”। এর অর্থ বা কাজ “আমি আসছি”।",
+          "skill": "scenario",
+          "topic": "geliyorum",
+          "objective": "পরিস্থিতি অনুযায়ী “geliyorum” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "629e514719fe26fe-16",
+          "prompt": "নিজের অন্যত্র যাওয়া বোঝান। কোনটি বেছে নেবেন?",
+          "options": [
+            "okuyorum",
+            "gidiyorum",
+            "çalışıyorum",
+            "geliyorum"
+          ],
+          "correctIndex": 1,
+          "explanation": "সঠিক নির্বাচন “gidiyorum”। এর অর্থ বা কাজ “আমি যাচ্ছি”।",
+          "skill": "scenario",
+          "topic": "gidiyorum",
+          "objective": "পরিস্থিতি অনুযায়ী “gidiyorum” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "629e514719fe26fe-17",
+          "prompt": "এখন বই পড়ছেন। Kitap ___। কোনটি বেছে নেবেন?",
+          "options": [
+            "yazıyorum",
+            "geliyorum",
+            "okuyorum",
+            "gidiyorum"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “okuyorum”। এর অর্থ বা কাজ “আমি পড়ছি”।",
+          "skill": "scenario",
+          "topic": "okuyorum",
+          "objective": "পরিস্থিতি অনুযায়ী “okuyorum” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "629e514719fe26fe-18",
+          "prompt": "এখন চিঠি লিখছেন। Mektup ___। কোনটি বেছে নেবেন?",
+          "options": [
+            "çalışıyorum",
+            "gidiyorum",
+            "okuyorum",
+            "yazıyorum"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “yazıyorum”। এর অর্থ বা কাজ “আমি লিখছি”।",
+          "skill": "scenario",
+          "topic": "yazıyorum",
+          "objective": "পরিস্থিতি অনুযায়ী “yazıyorum” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "629e514719fe26fe-19",
+          "prompt": "“Annem evimizde, babam okulda” বাক্যটির অর্থ কোনটি?",
+          "options": [
+            "বাবা আমাদের বাড়িতে, মা স্কুলে",
+            "মা ও বাবা দুজনেই স্কুলে",
+            "মা আমাদের বাড়িতে, বাবা স্কুলে"
+          ],
+          "correctIndex": 2,
+          "explanation": "Annem আমার মা এবং babam আমার বাবা বোঝায়। evimizde মানে আমাদের বাড়িতে।",
+          "skill": "advanced",
+          "topic": "মালিকানা",
+          "objective": "নতুন প্রসঙ্গে “মালিকানা” প্রয়োগ করে সিদ্ধান্তের কারণ ব্যাখ্যা করা।",
+          "draft": true,
+          "difficulty": "advanced"
+        },
+        {
+          "id": "629e514719fe26fe-20",
+          "prompt": "‘আমাদের বই’ কোনটি?",
+          "options": [
+            "kitabımız",
+            "kitabım",
+            "kitabın"
+          ],
+          "correctIndex": 0,
+          "explanation": "প্রথম পুরুষ বহুবচনে -ımız যুক্ত হয় এবং p ধ্বনি b হয়।",
+          "skill": "advanced",
+          "topic": "অধিকারসূচক প্রত্যয়",
+          "objective": "নতুন প্রসঙ্গে “অধিকারসূচক প্রত্যয়” প্রয়োগ করে সিদ্ধান্তের কারণ ব্যাখ্যা করা।",
+          "draft": true,
+          "difficulty": "advanced"
+        }
+      ]
+    },
+    {
+      "itemKey": "m05-i15-quiz-05-di",
+      "moduleOrder": 5,
+      "itemOrder": 15,
+      "title": "Quiz 05: নির্দিষ্ট অতীত কাল -di ও ঘটনা বর্ণনা (৯০% গেট)",
+      "passThreshold": 90,
+      "questions": [
+        {
+          "id": "73ee91e353046bdc-1",
+          "prompt": "“আমার মা” বোঝাতে কোনটি প্রযোজ্য?",
+          "options": [
+            "babam",
+            "sağ",
+            "sol",
+            "annem"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “annem”। এর অর্থ বা কাজ “আমার মা”।",
+          "skill": "foundation",
+          "topic": "annem",
+          "objective": "আগের পাঠ থেকে “annem” শনাক্ত করতে পারা।",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "73ee91e353046bdc-2",
+          "prompt": "“আমার বাবা” বোঝাতে কোনটি প্রযোজ্য?",
+          "options": [
+            "babam",
+            "evimiz",
+            "sol",
+            "annem"
+          ],
+          "correctIndex": 0,
+          "explanation": "সঠিক নির্বাচন “babam”। এর অর্থ বা কাজ “আমার বাবা”।",
+          "skill": "foundation",
+          "topic": "babam",
+          "objective": "আগের পাঠ থেকে “babam” শনাক্ত করতে পারা।",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "73ee91e353046bdc-3",
+          "prompt": "“আমাদের বাড়ি” বোঝাতে কোনটি প্রযোজ্য?",
+          "options": [
+            "sağ",
+            "evimiz",
+            "annem",
+            "babam"
+          ],
+          "correctIndex": 1,
+          "explanation": "সঠিক নির্বাচন “evimiz”। এর অর্থ বা কাজ “আমাদের বাড়ি”।",
+          "skill": "foundation",
+          "topic": "evimiz",
+          "objective": "আগের পাঠ থেকে “evimiz” শনাক্ত করতে পারা।",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "73ee91e353046bdc-4",
+          "prompt": "“ডান” বোঝাতে কোনটি প্রযোজ্য?",
+          "options": [
+            "sol",
+            "babam",
+            "sağ",
+            "evimiz"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “sağ”। এর অর্থ বা কাজ “ডান”।",
+          "skill": "foundation",
+          "topic": "sağ",
+          "objective": "আগের পাঠ থেকে “sağ” শনাক্ত করতে পারা।",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "73ee91e353046bdc-5",
+          "prompt": "কোন রূপটি “আমি এলাম” প্রকাশ করে?",
+          "options": [
+            "gittim",
+            "gördüm",
+            "dün",
+            "geldim"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “geldim”। এর অর্থ বা কাজ “আমি এলাম”।",
+          "skill": "concept",
+          "topic": "geldim",
+          "objective": "প্রসঙ্গে “geldim” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "73ee91e353046bdc-6",
+          "prompt": "কোন রূপটি “আমি গেলাম” প্রকাশ করে?",
+          "options": [
+            "gittim",
+            "yazdım",
+            "dün",
+            "geldim"
+          ],
+          "correctIndex": 0,
+          "explanation": "সঠিক নির্বাচন “gittim”। এর অর্থ বা কাজ “আমি গেলাম”।",
+          "skill": "concept",
+          "topic": "gittim",
+          "objective": "প্রসঙ্গে “gittim” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "73ee91e353046bdc-7",
+          "prompt": "কোন রূপটি “আমি লিখলাম” প্রকাশ করে?",
+          "options": [
+            "gördüm",
+            "yazdım",
+            "geldim",
+            "gittim"
+          ],
+          "correctIndex": 1,
+          "explanation": "সঠিক নির্বাচন “yazdım”। এর অর্থ বা কাজ “আমি লিখলাম”।",
+          "skill": "concept",
+          "topic": "yazdım",
+          "objective": "প্রসঙ্গে “yazdım” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "73ee91e353046bdc-8",
+          "prompt": "কোন রূপটি “আমি দেখলাম” প্রকাশ করে?",
+          "options": [
+            "dün",
+            "gittim",
+            "gördüm",
+            "yazdım"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “gördüm”। এর অর্থ বা কাজ “আমি দেখলাম”।",
+          "skill": "concept",
+          "topic": "gördüm",
+          "objective": "প্রসঙ্গে “gördüm” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "73ee91e353046bdc-9",
+          "prompt": "কোন রূপটি “গতকাল” প্রকাশ করে?",
+          "options": [
+            "geldim",
+            "yazdım",
+            "gördüm",
+            "dün"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “dün”। এর অর্থ বা কাজ “গতকাল”।",
+          "skill": "concept",
+          "topic": "dün",
+          "objective": "প্রসঙ্গে “dün” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "73ee91e353046bdc-10",
+          "prompt": "গতকাল এখানে এসেছিলাম। কোনটি বেছে নেবেন?",
+          "options": [
+            "geldim",
+            "gittim",
+            "gördüm",
+            "dün"
+          ],
+          "correctIndex": 0,
+          "explanation": "সঠিক নির্বাচন “geldim”। এর অর্থ বা কাজ “আমি এলাম”।",
+          "skill": "application",
+          "topic": "geldim",
+          "objective": "পরিস্থিতি অনুযায়ী “geldim” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "73ee91e353046bdc-11",
+          "prompt": "গতকাল অন্যত্র গিয়েছিলাম। কোনটি বেছে নেবেন?",
+          "options": [
+            "yazdım",
+            "gittim",
+            "dün",
+            "geldim"
+          ],
+          "correctIndex": 1,
+          "explanation": "সঠিক নির্বাচন “gittim”। এর অর্থ বা কাজ “আমি গেলাম”।",
+          "skill": "application",
+          "topic": "gittim",
+          "objective": "পরিস্থিতি অনুযায়ী “gittim” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "73ee91e353046bdc-12",
+          "prompt": "নিজে একটি চিঠি লিখেছিলাম। কোনটি বেছে নেবেন?",
+          "options": [
+            "gördüm",
+            "geldim",
+            "yazdım",
+            "gittim"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “yazdım”। এর অর্থ বা কাজ “আমি লিখলাম”।",
+          "skill": "application",
+          "topic": "yazdım",
+          "objective": "পরিস্থিতি অনুযায়ী “yazdım” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "73ee91e353046bdc-13",
+          "prompt": "নিজের চোখে ঘটনাটি দেখেছিলাম। কোনটি বেছে নেবেন?",
+          "options": [
+            "dün",
+            "gittim",
+            "yazdım",
+            "gördüm"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “gördüm”। এর অর্থ বা কাজ “আমি দেখলাম”।",
+          "skill": "application",
+          "topic": "gördüm",
+          "objective": "পরিস্থিতি অনুযায়ী “gördüm” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "73ee91e353046bdc-14",
+          "prompt": "আজকের আগের দিন বোঝান। কোনটি বেছে নেবেন?",
+          "options": [
+            "dün",
+            "geldim",
+            "yazdım",
+            "gördüm"
+          ],
+          "correctIndex": 0,
+          "explanation": "সঠিক নির্বাচন “dün”। এর অর্থ বা কাজ “গতকাল”।",
+          "skill": "application",
+          "topic": "dün",
+          "objective": "পরিস্থিতি অনুযায়ী “dün” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "73ee91e353046bdc-15",
+          "prompt": "নিজের মায়ের পরিচয় দিন। কোনটি বেছে নেবেন?",
+          "options": [
+            "babam",
+            "annem",
+            "sağ",
+            "sol"
+          ],
+          "correctIndex": 1,
+          "explanation": "সঠিক নির্বাচন “annem”। এর অর্থ বা কাজ “আমার মা”।",
+          "skill": "scenario",
+          "topic": "annem",
+          "objective": "পরিস্থিতি অনুযায়ী “annem” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "73ee91e353046bdc-16",
+          "prompt": "নিজের বাবার পরিচয় দিন। কোনটি বেছে নেবেন?",
+          "options": [
+            "evimiz",
+            "sol",
+            "babam",
+            "annem"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “babam”। এর অর্থ বা কাজ “আমার বাবা”।",
+          "skill": "scenario",
+          "topic": "babam",
+          "objective": "পরিস্থিতি অনুযায়ী “babam” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "73ee91e353046bdc-17",
+          "prompt": "পুরো পরিবারের মালিকানার বাড়ি বলুন। কোনটি বেছে নেবেন?",
+          "options": [
+            "sağ",
+            "annem",
+            "babam",
+            "evimiz"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “evimiz”। এর অর্থ বা কাজ “আমাদের বাড়ি”।",
+          "skill": "scenario",
+          "topic": "evimiz",
+          "objective": "পরিস্থিতি অনুযায়ী “evimiz” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "73ee91e353046bdc-18",
+          "prompt": "বাম দিকের বিপরীত নির্দেশ দিন। কোনটি বেছে নেবেন?",
+          "options": [
+            "sağ",
+            "sol",
+            "babam",
+            "evimiz"
+          ],
+          "correctIndex": 0,
+          "explanation": "সঠিক নির্বাচন “sağ”। এর অর্থ বা কাজ “ডান”।",
+          "skill": "scenario",
+          "topic": "sağ",
+          "objective": "পরিস্থিতি অনুযায়ী “sağ” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "73ee91e353046bdc-19",
+          "prompt": "“Dün eve geldim ve bir mektup yazdım” বক্তা গতকাল কী করেছিলেন?",
+          "options": [
+            "বাড়ি থেকে স্কুলে গিয়েছিলেন",
+            "বাড়ি এসে চিঠি লিখেছিলেন",
+            "আগামীকাল চিঠি লিখবেন"
+          ],
+          "correctIndex": 1,
+          "explanation": "Dün গতকাল নির্দেশ করে। geldim ও yazdım একই বক্তার অতীত কাজ।",
+          "skill": "advanced",
+          "topic": "অতীত ঘটনা",
+          "objective": "নতুন প্রসঙ্গে “অতীত ঘটনা” প্রয়োগ করে সিদ্ধান্তের কারণ ব্যাখ্যা করা।",
+          "draft": true,
+          "difficulty": "advanced"
+        },
+        {
+          "id": "73ee91e353046bdc-20",
+          "prompt": "‘আমরা গেলাম’ কোনটি?",
+          "options": [
+            "Gittim.",
+            "Gittin.",
+            "Gittik."
+          ],
+          "correctIndex": 2,
+          "explanation": "-k প্রথম পুরুষ বহুবচন বোঝায়।",
+          "skill": "advanced",
+          "topic": "অতীত বচন",
+          "objective": "নতুন প্রসঙ্গে “অতীত বচন” প্রয়োগ করে সিদ্ধান্তের কারণ ব্যাখ্যা করা।",
+          "draft": true,
+          "difficulty": "advanced"
+        }
+      ]
+    },
+    {
+      "itemKey": "m06-i17-quiz-06-mis",
+      "moduleOrder": 6,
+      "itemOrder": 17,
+      "title": "Quiz 06: অপ্রত্যক্ষ অতীত -miş, বাগধারা ও সাংস্কৃতিক প্রকাশ (৯০% গেট)",
+      "passThreshold": 90,
+      "questions": [
+        {
+          "id": "2d9d8a57d48e4c8d-1",
+          "prompt": "“আমি এলাম” বোঝাতে কোনটি প্রযোজ্য?",
+          "options": [
+            "gittim",
+            "geldim",
+            "gördüm",
+            "dün"
+          ],
+          "correctIndex": 1,
+          "explanation": "সঠিক নির্বাচন “geldim”। এর অর্থ বা কাজ “আমি এলাম”।",
+          "skill": "foundation",
+          "topic": "geldim",
+          "objective": "আগের পাঠ থেকে “geldim” শনাক্ত করতে পারা।",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "2d9d8a57d48e4c8d-2",
+          "prompt": "“আমি গেলাম” বোঝাতে কোনটি প্রযোজ্য?",
+          "options": [
+            "yazdım",
+            "dün",
+            "gittim",
+            "geldim"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “gittim”। এর অর্থ বা কাজ “আমি গেলাম”।",
+          "skill": "foundation",
+          "topic": "gittim",
+          "objective": "আগের পাঠ থেকে “gittim” শনাক্ত করতে পারা।",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "2d9d8a57d48e4c8d-3",
+          "prompt": "“আমি লিখলাম” বোঝাতে কোনটি প্রযোজ্য?",
+          "options": [
+            "gördüm",
+            "geldim",
+            "gittim",
+            "yazdım"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “yazdım”। এর অর্থ বা কাজ “আমি লিখলাম”।",
+          "skill": "foundation",
+          "topic": "yazdım",
+          "objective": "আগের পাঠ থেকে “yazdım” শনাক্ত করতে পারা।",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "2d9d8a57d48e4c8d-4",
+          "prompt": "“আমি দেখলাম” বোঝাতে কোনটি প্রযোজ্য?",
+          "options": [
+            "gördüm",
+            "dün",
+            "gittim",
+            "yazdım"
+          ],
+          "correctIndex": 0,
+          "explanation": "সঠিক নির্বাচন “gördüm”। এর অর্থ বা কাজ “আমি দেখলাম”।",
+          "skill": "foundation",
+          "topic": "gördüm",
+          "objective": "আগের পাঠ থেকে “gördüm” শনাক্ত করতে পারা।",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "2d9d8a57d48e4c8d-5",
+          "prompt": "কোন রূপটি “সে নাকি এসেছে” প্রকাশ করে?",
+          "options": [
+            "gitmiş",
+            "gelmiş",
+            "okumuş",
+            "duymuş"
+          ],
+          "correctIndex": 1,
+          "explanation": "সঠিক নির্বাচন “gelmiş”। এর অর্থ বা কাজ “সে নাকি এসেছে”।",
+          "skill": "concept",
+          "topic": "gelmiş",
+          "objective": "প্রসঙ্গে “gelmiş” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "2d9d8a57d48e4c8d-6",
+          "prompt": "কোন রূপটি “সে নাকি গেছে” প্রকাশ করে?",
+          "options": [
+            "uyumuş",
+            "duymuş",
+            "gitmiş",
+            "gelmiş"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “gitmiş”। এর অর্থ বা কাজ “সে নাকি গেছে”।",
+          "skill": "concept",
+          "topic": "gitmiş",
+          "objective": "প্রসঙ্গে “gitmiş” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "2d9d8a57d48e4c8d-7",
+          "prompt": "কোন রূপটি “সে নাকি ঘুমিয়েছে” প্রকাশ করে?",
+          "options": [
+            "okumuş",
+            "gelmiş",
+            "gitmiş",
+            "uyumuş"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “uyumuş”। এর অর্থ বা কাজ “সে নাকি ঘুমিয়েছে”।",
+          "skill": "concept",
+          "topic": "uyumuş",
+          "objective": "প্রসঙ্গে “uyumuş” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "2d9d8a57d48e4c8d-8",
+          "prompt": "কোন রূপটি “সে নাকি পড়েছে” প্রকাশ করে?",
+          "options": [
+            "okumuş",
+            "duymuş",
+            "gitmiş",
+            "uyumuş"
+          ],
+          "correctIndex": 0,
+          "explanation": "সঠিক নির্বাচন “okumuş”। এর অর্থ বা কাজ “সে নাকি পড়েছে”।",
+          "skill": "concept",
+          "topic": "okumuş",
+          "objective": "প্রসঙ্গে “okumuş” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "2d9d8a57d48e4c8d-9",
+          "prompt": "কোন রূপটি “সে নাকি শুনেছে” প্রকাশ করে?",
+          "options": [
+            "gelmiş",
+            "duymuş",
+            "uyumuş",
+            "okumuş"
+          ],
+          "correctIndex": 1,
+          "explanation": "সঠিক নির্বাচন “duymuş”। এর অর্থ বা কাজ “সে নাকি শুনেছে”।",
+          "skill": "concept",
+          "topic": "duymuş",
+          "objective": "প্রসঙ্গে “duymuş” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "2d9d8a57d48e4c8d-10",
+          "prompt": "খবরে শুনেছেন যে সে এখানে এসেছে। কোনটি বেছে নেবেন?",
+          "options": [
+            "gitmiş",
+            "okumuş",
+            "gelmiş",
+            "duymuş"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “gelmiş”। এর অর্থ বা কাজ “সে নাকি এসেছে”।",
+          "skill": "application",
+          "topic": "gelmiş",
+          "objective": "পরিস্থিতি অনুযায়ী “gelmiş” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "2d9d8a57d48e4c8d-11",
+          "prompt": "শুনেছেন যে সে অন্যত্র গেছে। কোনটি বেছে নেবেন?",
+          "options": [
+            "uyumuş",
+            "duymuş",
+            "gelmiş",
+            "gitmiş"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “gitmiş”। এর অর্থ বা কাজ “সে নাকি গেছে”।",
+          "skill": "application",
+          "topic": "gitmiş",
+          "objective": "পরিস্থিতি অনুযায়ী “gitmiş” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "2d9d8a57d48e4c8d-12",
+          "prompt": "শুনেছেন যে সে ঘুমিয়েছে। কোনটি বেছে নেবেন?",
+          "options": [
+            "uyumuş",
+            "okumuş",
+            "gelmiş",
+            "gitmiş"
+          ],
+          "correctIndex": 0,
+          "explanation": "সঠিক নির্বাচন “uyumuş”। এর অর্থ বা কাজ “সে নাকি ঘুমিয়েছে”।",
+          "skill": "application",
+          "topic": "uyumuş",
+          "objective": "পরিস্থিতি অনুযায়ী “uyumuş” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "2d9d8a57d48e4c8d-13",
+          "prompt": "জানতে পেরেছেন যে সে বইটি পড়েছে। কোনটি বেছে নেবেন?",
+          "options": [
+            "duymuş",
+            "okumuş",
+            "gitmiş",
+            "uyumuş"
+          ],
+          "correctIndex": 1,
+          "explanation": "সঠিক নির্বাচন “okumuş”। এর অর্থ বা কাজ “সে নাকি পড়েছে”।",
+          "skill": "application",
+          "topic": "okumuş",
+          "objective": "পরিস্থিতি অনুযায়ী “okumuş” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "2d9d8a57d48e4c8d-14",
+          "prompt": "জানতে পেরেছেন যে সে খবরটি শুনেছে। কোনটি বেছে নেবেন?",
+          "options": [
+            "gelmiş",
+            "uyumuş",
+            "duymuş",
+            "okumuş"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “duymuş”। এর অর্থ বা কাজ “সে নাকি শুনেছে”।",
+          "skill": "application",
+          "topic": "duymuş",
+          "objective": "পরিস্থিতি অনুযায়ী “duymuş” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "2d9d8a57d48e4c8d-15",
+          "prompt": "গতকাল এখানে এসেছিলাম। কোনটি বেছে নেবেন?",
+          "options": [
+            "gittim",
+            "gördüm",
+            "dün",
+            "geldim"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “geldim”। এর অর্থ বা কাজ “আমি এলাম”।",
+          "skill": "scenario",
+          "topic": "geldim",
+          "objective": "পরিস্থিতি অনুযায়ী “geldim” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "2d9d8a57d48e4c8d-16",
+          "prompt": "গতকাল অন্যত্র গিয়েছিলাম। কোনটি বেছে নেবেন?",
+          "options": [
+            "gittim",
+            "yazdım",
+            "dün",
+            "geldim"
+          ],
+          "correctIndex": 0,
+          "explanation": "সঠিক নির্বাচন “gittim”। এর অর্থ বা কাজ “আমি গেলাম”।",
+          "skill": "scenario",
+          "topic": "gittim",
+          "objective": "পরিস্থিতি অনুযায়ী “gittim” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "2d9d8a57d48e4c8d-17",
+          "prompt": "নিজে একটি চিঠি লিখেছিলাম। কোনটি বেছে নেবেন?",
+          "options": [
+            "gördüm",
+            "yazdım",
+            "geldim",
+            "gittim"
+          ],
+          "correctIndex": 1,
+          "explanation": "সঠিক নির্বাচন “yazdım”। এর অর্থ বা কাজ “আমি লিখলাম”।",
+          "skill": "scenario",
+          "topic": "yazdım",
+          "objective": "পরিস্থিতি অনুযায়ী “yazdım” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "2d9d8a57d48e4c8d-18",
+          "prompt": "নিজের চোখে ঘটনাটি দেখেছিলাম। কোনটি বেছে নেবেন?",
+          "options": [
+            "dün",
+            "gittim",
+            "gördüm",
+            "yazdım"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “gördüm”। এর অর্থ বা কাজ “আমি দেখলাম”।",
+          "skill": "scenario",
+          "topic": "gördüm",
+          "objective": "পরিস্থিতি অনুযায়ী “gördüm” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "2d9d8a57d48e4c8d-19",
+          "prompt": "“Ayşe uyumuş” এমন একজন বললেন যিনি অন্যের কাছ থেকে খবরটি পেয়েছেন। কোন অনুবাদে খবরের উৎসের ইঙ্গিত আছে?",
+          "options": [
+            "শুনেছি আয়শা ঘুমিয়েছে",
+            "আমি আয়শাকে ঘুমাতে দেখলাম",
+            "আয়শা ঘুমাবে"
+          ],
+          "correctIndex": 0,
+          "explanation": "এই প্রসঙ্গে -muş অন্যের কাছ থেকে জানা অতীত ঘটনার ইঙ্গিত দেয়।",
+          "skill": "advanced",
+          "topic": "পরোক্ষ অতীত",
+          "objective": "নতুন প্রসঙ্গে “পরোক্ষ অতীত” প্রয়োগ করে সিদ্ধান্তের কারণ ব্যাখ্যা করা।",
+          "draft": true,
+          "difficulty": "advanced"
+        },
+        {
+          "id": "2d9d8a57d48e4c8d-20",
+          "prompt": "‘Ali gitmiş’ বাক্যে কোনটি সবচেয়ে মানানসই?",
+          "options": [
+            "ভবিষ্যৎ পরিকল্পনা",
+            "শোনা বা অনুমান করা ঘটনা",
+            "সরাসরি আদেশ"
+          ],
+          "correctIndex": 1,
+          "explanation": "-miş পরোক্ষভাবে জানা ঘটনার ইঙ্গিত দিতে পারে।",
+          "skill": "advanced",
+          "topic": "পরোক্ষ তথ্য",
+          "objective": "নতুন প্রসঙ্গে “পরোক্ষ তথ্য” প্রয়োগ করে সিদ্ধান্তের কারণ ব্যাখ্যা করা।",
+          "draft": true,
+          "difficulty": "advanced"
+        }
+      ]
+    },
+    {
+      "itemKey": "m07-i15-quiz-07-ecek",
+      "moduleOrder": 7,
+      "itemOrder": 15,
+      "title": "Quiz 07: ভবিষ্যৎ -ecek ও ভ্রমণ পরিকল্পনা (৯০% গেট)",
+      "passThreshold": 90,
+      "questions": [
+        {
+          "id": "53a694eb1901558f-1",
+          "prompt": "“সে নাকি এসেছে” বোঝাতে কোনটি প্রযোজ্য?",
+          "options": [
+            "gitmiş",
+            "okumuş",
+            "duymuş",
+            "gelmiş"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “gelmiş”। এর অর্থ বা কাজ “সে নাকি এসেছে”।",
+          "skill": "foundation",
+          "topic": "gelmiş",
+          "objective": "আগের পাঠ থেকে “gelmiş” শনাক্ত করতে পারা।",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "53a694eb1901558f-2",
+          "prompt": "“সে নাকি গেছে” বোঝাতে কোনটি প্রযোজ্য?",
+          "options": [
+            "gitmiş",
+            "uyumuş",
+            "duymuş",
+            "gelmiş"
+          ],
+          "correctIndex": 0,
+          "explanation": "সঠিক নির্বাচন “gitmiş”। এর অর্থ বা কাজ “সে নাকি গেছে”।",
+          "skill": "foundation",
+          "topic": "gitmiş",
+          "objective": "আগের পাঠ থেকে “gitmiş” শনাক্ত করতে পারা।",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "53a694eb1901558f-3",
+          "prompt": "“সে নাকি ঘুমিয়েছে” বোঝাতে কোনটি প্রযোজ্য?",
+          "options": [
+            "okumuş",
+            "uyumuş",
+            "gelmiş",
+            "gitmiş"
+          ],
+          "correctIndex": 1,
+          "explanation": "সঠিক নির্বাচন “uyumuş”। এর অর্থ বা কাজ “সে নাকি ঘুমিয়েছে”।",
+          "skill": "foundation",
+          "topic": "uyumuş",
+          "objective": "আগের পাঠ থেকে “uyumuş” শনাক্ত করতে পারা।",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "53a694eb1901558f-4",
+          "prompt": "“সে নাকি পড়েছে” বোঝাতে কোনটি প্রযোজ্য?",
+          "options": [
+            "duymuş",
+            "gitmiş",
+            "okumuş",
+            "uyumuş"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “okumuş”। এর অর্থ বা কাজ “সে নাকি পড়েছে”।",
+          "skill": "foundation",
+          "topic": "okumuş",
+          "objective": "আগের পাঠ থেকে “okumuş” শনাক্ত করতে পারা।",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "53a694eb1901558f-5",
+          "prompt": "কোন রূপটি “আমি আসব” প্রকাশ করে?",
+          "options": [
+            "gideceğim",
+            "bilet",
+            "uçak",
+            "geleceğim"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “geleceğim”। এর অর্থ বা কাজ “আমি আসব”।",
+          "skill": "concept",
+          "topic": "geleceğim",
+          "objective": "প্রসঙ্গে “geleceğim” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "53a694eb1901558f-6",
+          "prompt": "কোন রূপটি “আমি যাব” প্রকাশ করে?",
+          "options": [
+            "gideceğim",
+            "yarın",
+            "uçak",
+            "geleceğim"
+          ],
+          "correctIndex": 0,
+          "explanation": "সঠিক নির্বাচন “gideceğim”। এর অর্থ বা কাজ “আমি যাব”।",
+          "skill": "concept",
+          "topic": "gideceğim",
+          "objective": "প্রসঙ্গে “gideceğim” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "53a694eb1901558f-7",
+          "prompt": "কোন রূপটি “আগামীকাল” প্রকাশ করে?",
+          "options": [
+            "bilet",
+            "yarın",
+            "geleceğim",
+            "gideceğim"
+          ],
+          "correctIndex": 1,
+          "explanation": "সঠিক নির্বাচন “yarın”। এর অর্থ বা কাজ “আগামীকাল”।",
+          "skill": "concept",
+          "topic": "yarın",
+          "objective": "প্রসঙ্গে “yarın” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "53a694eb1901558f-8",
+          "prompt": "কোন রূপটি “টিকিট” প্রকাশ করে?",
+          "options": [
+            "uçak",
+            "gideceğim",
+            "bilet",
+            "yarın"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “bilet”। এর অর্থ বা কাজ “টিকিট”।",
+          "skill": "concept",
+          "topic": "bilet",
+          "objective": "প্রসঙ্গে “bilet” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "53a694eb1901558f-9",
+          "prompt": "কোন রূপটি “বিমান” প্রকাশ করে?",
+          "options": [
+            "geleceğim",
+            "yarın",
+            "bilet",
+            "uçak"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “uçak”। এর অর্থ বা কাজ “বিমান”।",
+          "skill": "concept",
+          "topic": "uçak",
+          "objective": "প্রসঙ্গে “uçak” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "53a694eb1901558f-10",
+          "prompt": "পরদিন এখানে আসার প্রতিশ্রুতি দিন। কোনটি বেছে নেবেন?",
+          "options": [
+            "geleceğim",
+            "gideceğim",
+            "bilet",
+            "uçak"
+          ],
+          "correctIndex": 0,
+          "explanation": "সঠিক নির্বাচন “geleceğim”। এর অর্থ বা কাজ “আমি আসব”।",
+          "skill": "application",
+          "topic": "geleceğim",
+          "objective": "পরিস্থিতি অনুযায়ী “geleceğim” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "53a694eb1901558f-11",
+          "prompt": "পরদিন অন্য শহরে যাবেন বলুন। কোনটি বেছে নেবেন?",
+          "options": [
+            "yarın",
+            "gideceğim",
+            "uçak",
+            "geleceğim"
+          ],
+          "correctIndex": 1,
+          "explanation": "সঠিক নির্বাচন “gideceğim”। এর অর্থ বা কাজ “আমি যাব”।",
+          "skill": "application",
+          "topic": "gideceğim",
+          "objective": "পরিস্থিতি অনুযায়ী “gideceğim” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "53a694eb1901558f-12",
+          "prompt": "আজকের পরের দিনের কথা বলুন। কোনটি বেছে নেবেন?",
+          "options": [
+            "bilet",
+            "geleceğim",
+            "yarın",
+            "gideceğim"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “yarın”। এর অর্থ বা কাজ “আগামীকাল”।",
+          "skill": "application",
+          "topic": "yarın",
+          "objective": "পরিস্থিতি অনুযায়ী “yarın” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "53a694eb1901558f-13",
+          "prompt": "ট্রেনে উঠতে যে কাগজটি কিনবেন তা চান। কোনটি বেছে নেবেন?",
+          "options": [
+            "uçak",
+            "gideceğim",
+            "yarın",
+            "bilet"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “bilet”। এর অর্থ বা কাজ “টিকিট”।",
+          "skill": "application",
+          "topic": "bilet",
+          "objective": "পরিস্থিতি অনুযায়ী “bilet” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "53a694eb1901558f-14",
+          "prompt": "আকাশপথের যান বেছে নিন। কোনটি বেছে নেবেন?",
+          "options": [
+            "uçak",
+            "geleceğim",
+            "yarın",
+            "bilet"
+          ],
+          "correctIndex": 0,
+          "explanation": "সঠিক নির্বাচন “uçak”। এর অর্থ বা কাজ “বিমান”।",
+          "skill": "application",
+          "topic": "uçak",
+          "objective": "পরিস্থিতি অনুযায়ী “uçak” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "53a694eb1901558f-15",
+          "prompt": "খবরে শুনেছেন যে সে এখানে এসেছে। কোনটি বেছে নেবেন?",
+          "options": [
+            "gitmiş",
+            "gelmiş",
+            "okumuş",
+            "duymuş"
+          ],
+          "correctIndex": 1,
+          "explanation": "সঠিক নির্বাচন “gelmiş”। এর অর্থ বা কাজ “সে নাকি এসেছে”।",
+          "skill": "scenario",
+          "topic": "gelmiş",
+          "objective": "পরিস্থিতি অনুযায়ী “gelmiş” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "53a694eb1901558f-16",
+          "prompt": "শুনেছেন যে সে অন্যত্র গেছে। কোনটি বেছে নেবেন?",
+          "options": [
+            "uyumuş",
+            "duymuş",
+            "gitmiş",
+            "gelmiş"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “gitmiş”। এর অর্থ বা কাজ “সে নাকি গেছে”।",
+          "skill": "scenario",
+          "topic": "gitmiş",
+          "objective": "পরিস্থিতি অনুযায়ী “gitmiş” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "53a694eb1901558f-17",
+          "prompt": "শুনেছেন যে সে ঘুমিয়েছে। কোনটি বেছে নেবেন?",
+          "options": [
+            "okumuş",
+            "gelmiş",
+            "gitmiş",
+            "uyumuş"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “uyumuş”। এর অর্থ বা কাজ “সে নাকি ঘুমিয়েছে”।",
+          "skill": "scenario",
+          "topic": "uyumuş",
+          "objective": "পরিস্থিতি অনুযায়ী “uyumuş” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "53a694eb1901558f-18",
+          "prompt": "জানতে পেরেছেন যে সে বইটি পড়েছে। কোনটি বেছে নেবেন?",
+          "options": [
+            "okumuş",
+            "duymuş",
+            "gitmiş",
+            "uyumuş"
+          ],
+          "correctIndex": 0,
+          "explanation": "সঠিক নির্বাচন “okumuş”। এর অর্থ বা কাজ “সে নাকি পড়েছে”।",
+          "skill": "scenario",
+          "topic": "okumuş",
+          "objective": "পরিস্থিতি অনুযায়ী “okumuş” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "53a694eb1901558f-19",
+          "prompt": "“Yarın uçakla İzmir'e gideceğim” অনুযায়ী কখন এবং কীভাবে যাত্রা হবে?",
+          "options": [
+            "গতকাল ট্রেনে",
+            "আজ বাসে",
+            "আগামীকাল বিমানে"
+          ],
+          "correctIndex": 2,
+          "explanation": "Yarın আগামীকাল বোঝায়। uçakla ভ্রমণের মাধ্যম এবং gideceğim ভবিষ্যৎ কাজ জানায়।",
+          "skill": "advanced",
+          "topic": "ভবিষ্যৎ পরিকল্পনা",
+          "objective": "নতুন প্রসঙ্গে “ভবিষ্যৎ পরিকল্পনা” প্রয়োগ করে সিদ্ধান্তের কারণ ব্যাখ্যা করা।",
+          "draft": true,
+          "difficulty": "advanced"
+        },
+        {
+          "id": "53a694eb1901558f-20",
+          "prompt": "‘Yarın Ankara’ya gideceğiz’ কার পরিকল্পনা?",
+          "options": [
+            "আমাদের",
+            "আমার",
+            "তাঁদের"
+          ],
+          "correctIndex": 0,
+          "explanation": "-iz যুক্ত ভবিষ্যৎ রূপটি আমরা বোঝায়।",
+          "skill": "advanced",
+          "topic": "ভবিষ্যৎ বচন",
+          "objective": "নতুন প্রসঙ্গে “ভবিষ্যৎ বচন” প্রয়োগ করে সিদ্ধান্তের কারণ ব্যাখ্যা করা।",
+          "draft": true,
+          "difficulty": "advanced"
+        }
+      ]
+    },
+    {
+      "itemKey": "m08-i17-quiz-08-ir",
+      "moduleOrder": 8,
+      "itemOrder": 17,
+      "title": "Quiz 08: সাধারণ বর্তমান -ir, ভদ্র অনুরোধ ও পরামর্শ (৯০% গেট)",
+      "passThreshold": 90,
+      "questions": [
+        {
+          "id": "0e6ce0c5e33335d1-1",
+          "prompt": "“আমি আসব” বোঝাতে কোনটি প্রযোজ্য?",
+          "options": [
+            "gideceğim",
+            "bilet",
+            "geleceğim",
+            "uçak"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “geleceğim”। এর অর্থ বা কাজ “আমি আসব”।",
+          "skill": "foundation",
+          "topic": "geleceğim",
+          "objective": "আগের পাঠ থেকে “geleceğim” শনাক্ত করতে পারা।",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "0e6ce0c5e33335d1-2",
+          "prompt": "“আমি যাব” বোঝাতে কোনটি প্রযোজ্য?",
+          "options": [
+            "yarın",
+            "uçak",
+            "geleceğim",
+            "gideceğim"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “gideceğim”। এর অর্থ বা কাজ “আমি যাব”।",
+          "skill": "foundation",
+          "topic": "gideceğim",
+          "objective": "আগের পাঠ থেকে “gideceğim” শনাক্ত করতে পারা।",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "0e6ce0c5e33335d1-3",
+          "prompt": "“আগামীকাল” বোঝাতে কোনটি প্রযোজ্য?",
+          "options": [
+            "yarın",
+            "bilet",
+            "geleceğim",
+            "gideceğim"
+          ],
+          "correctIndex": 0,
+          "explanation": "সঠিক নির্বাচন “yarın”। এর অর্থ বা কাজ “আগামীকাল”।",
+          "skill": "foundation",
+          "topic": "yarın",
+          "objective": "আগের পাঠ থেকে “yarın” শনাক্ত করতে পারা।",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "0e6ce0c5e33335d1-4",
+          "prompt": "“টিকিট” বোঝাতে কোনটি প্রযোজ্য?",
+          "options": [
+            "uçak",
+            "bilet",
+            "gideceğim",
+            "yarın"
+          ],
+          "correctIndex": 1,
+          "explanation": "সঠিক নির্বাচন “bilet”। এর অর্থ বা কাজ “টিকিট”।",
+          "skill": "foundation",
+          "topic": "bilet",
+          "objective": "আগের পাঠ থেকে “bilet” শনাক্ত করতে পারা।",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "0e6ce0c5e33335d1-5",
+          "prompt": "কোন রূপটি “আপনি কি আসবেন” প্রকাশ করে?",
+          "options": [
+            "lütfen",
+            "genellikle",
+            "gelir misiniz",
+            "bazen"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “gelir misiniz”। এর অর্থ বা কাজ “আপনি কি আসবেন”।",
+          "skill": "concept",
+          "topic": "gelir misiniz",
+          "objective": "প্রসঙ্গে “gelir misiniz” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "0e6ce0c5e33335d1-6",
+          "prompt": "কোন রূপটি “অনুগ্রহ করে” প্রকাশ করে?",
+          "options": [
+            "her zaman",
+            "bazen",
+            "gelir misiniz",
+            "lütfen"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “lütfen”। এর অর্থ বা কাজ “অনুগ্রহ করে”।",
+          "skill": "concept",
+          "topic": "lütfen",
+          "objective": "প্রসঙ্গে “lütfen” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "0e6ce0c5e33335d1-7",
+          "prompt": "কোন রূপটি “সবসময়” প্রকাশ করে?",
+          "options": [
+            "her zaman",
+            "genellikle",
+            "gelir misiniz",
+            "lütfen"
+          ],
+          "correctIndex": 0,
+          "explanation": "সঠিক নির্বাচন “her zaman”। এর অর্থ বা কাজ “সবসময়”।",
+          "skill": "concept",
+          "topic": "her zaman",
+          "objective": "প্রসঙ্গে “her zaman” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "0e6ce0c5e33335d1-8",
+          "prompt": "কোন রূপটি “সাধারণত” প্রকাশ করে?",
+          "options": [
+            "bazen",
+            "genellikle",
+            "lütfen",
+            "her zaman"
+          ],
+          "correctIndex": 1,
+          "explanation": "সঠিক নির্বাচন “genellikle”। এর অর্থ বা কাজ “সাধারণত”।",
+          "skill": "concept",
+          "topic": "genellikle",
+          "objective": "প্রসঙ্গে “genellikle” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "0e6ce0c5e33335d1-9",
+          "prompt": "কোন রূপটি “মাঝেমধ্যে” প্রকাশ করে?",
+          "options": [
+            "gelir misiniz",
+            "her zaman",
+            "bazen",
+            "genellikle"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “bazen”। এর অর্থ বা কাজ “মাঝেমধ্যে”।",
+          "skill": "concept",
+          "topic": "bazen",
+          "objective": "প্রসঙ্গে “bazen” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "0e6ce0c5e33335d1-10",
+          "prompt": "কাউকে ভদ্রভাবে আসতে অনুরোধ করুন। কোনটি বেছে নেবেন?",
+          "options": [
+            "lütfen",
+            "genellikle",
+            "bazen",
+            "gelir misiniz"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “gelir misiniz”। এর অর্থ বা কাজ “আপনি কি আসবেন”।",
+          "skill": "application",
+          "topic": "gelir misiniz",
+          "objective": "পরিস্থিতি অনুযায়ী “gelir misiniz” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "0e6ce0c5e33335d1-11",
+          "prompt": "অনুরোধের শেষে ‘দয়া করে’ যোগ করুন। কোনটি বেছে নেবেন?",
+          "options": [
+            "lütfen",
+            "her zaman",
+            "bazen",
+            "gelir misiniz"
+          ],
+          "correctIndex": 0,
+          "explanation": "সঠিক নির্বাচন “lütfen”। এর অর্থ বা কাজ “অনুগ্রহ করে”।",
+          "skill": "application",
+          "topic": "lütfen",
+          "objective": "পরিস্থিতি অনুযায়ী “lütfen” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "0e6ce0c5e33335d1-12",
+          "prompt": "একবারও ব্যতিক্রম ঘটে না বোঝান। কোনটি বেছে নেবেন?",
+          "options": [
+            "genellikle",
+            "her zaman",
+            "gelir misiniz",
+            "lütfen"
+          ],
+          "correctIndex": 1,
+          "explanation": "সঠিক নির্বাচন “her zaman”। এর অর্থ বা কাজ “সবসময়”।",
+          "skill": "application",
+          "topic": "her zaman",
+          "objective": "পরিস্থিতি অনুযায়ী “her zaman” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "0e6ce0c5e33335d1-13",
+          "prompt": "বেশির ভাগ সময় হয় বোঝান। কোনটি বেছে নেবেন?",
+          "options": [
+            "bazen",
+            "lütfen",
+            "genellikle",
+            "her zaman"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “genellikle”। এর অর্থ বা কাজ “সাধারণত”।",
+          "skill": "application",
+          "topic": "genellikle",
+          "objective": "পরিস্থিতি অনুযায়ী “genellikle” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "0e6ce0c5e33335d1-14",
+          "prompt": "কেবল মাঝেমধ্যে হয় বোঝান। কোনটি বেছে নেবেন?",
+          "options": [
+            "gelir misiniz",
+            "her zaman",
+            "genellikle",
+            "bazen"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “bazen”। এর অর্থ বা কাজ “মাঝেমধ্যে”।",
+          "skill": "application",
+          "topic": "bazen",
+          "objective": "পরিস্থিতি অনুযায়ী “bazen” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "0e6ce0c5e33335d1-15",
+          "prompt": "পরদিন এখানে আসার প্রতিশ্রুতি দিন। কোনটি বেছে নেবেন?",
+          "options": [
+            "geleceğim",
+            "gideceğim",
+            "bilet",
+            "uçak"
+          ],
+          "correctIndex": 0,
+          "explanation": "সঠিক নির্বাচন “geleceğim”। এর অর্থ বা কাজ “আমি আসব”।",
+          "skill": "scenario",
+          "topic": "geleceğim",
+          "objective": "পরিস্থিতি অনুযায়ী “geleceğim” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "0e6ce0c5e33335d1-16",
+          "prompt": "পরদিন অন্য শহরে যাবেন বলুন। কোনটি বেছে নেবেন?",
+          "options": [
+            "yarın",
+            "gideceğim",
+            "uçak",
+            "geleceğim"
+          ],
+          "correctIndex": 1,
+          "explanation": "সঠিক নির্বাচন “gideceğim”। এর অর্থ বা কাজ “আমি যাব”।",
+          "skill": "scenario",
+          "topic": "gideceğim",
+          "objective": "পরিস্থিতি অনুযায়ী “gideceğim” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "0e6ce0c5e33335d1-17",
+          "prompt": "আজকের পরের দিনের কথা বলুন। কোনটি বেছে নেবেন?",
+          "options": [
+            "bilet",
+            "geleceğim",
+            "yarın",
+            "gideceğim"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “yarın”। এর অর্থ বা কাজ “আগামীকাল”।",
+          "skill": "scenario",
+          "topic": "yarın",
+          "objective": "পরিস্থিতি অনুযায়ী “yarın” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "0e6ce0c5e33335d1-18",
+          "prompt": "ট্রেনে উঠতে যে কাগজটি কিনবেন তা চান। কোনটি বেছে নেবেন?",
+          "options": [
+            "uçak",
+            "gideceğim",
+            "yarın",
+            "bilet"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “bilet”। এর অর্থ বা কাজ “টিকিট”।",
+          "skill": "scenario",
+          "topic": "bilet",
+          "objective": "পরিস্থিতি অনুযায়ী “bilet” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "0e6ce0c5e33335d1-19",
+          "prompt": "“Genellikle yürürüm ama bazen otobüse binerim” বক্তা বেশি কী করেন?",
+          "options": [
+            "বাসে ওঠেন",
+            "সব সময় গাড়ি চালান",
+            "হাঁটেন"
+          ],
+          "correctIndex": 2,
+          "explanation": "Genellikle সাধারণত এবং bazen কখনো কখনো বোঝায়। তাই হাঁটাই বেশি ঘটে।",
+          "skill": "advanced",
+          "topic": "অভ্যাসের মাত্রা",
+          "objective": "নতুন প্রসঙ্গে “অভ্যাসের মাত্রা” প্রয়োগ করে সিদ্ধান্তের কারণ ব্যাখ্যা করা।",
+          "draft": true,
+          "difficulty": "advanced"
+        },
+        {
+          "id": "0e6ce0c5e33335d1-20",
+          "prompt": "‘Bir çay alabilir miyim?’ বক্তা কী চান?",
+          "options": [
+            "এক কাপ চা",
+            "এক গ্লাস জল",
+            "একটি বই"
+          ],
+          "correctIndex": 0,
+          "explanation": "Bir çay অর্থ এক কাপ চা। ক্রিয়াটি ভদ্রভাবে অনুরোধ জানায়।",
+          "skill": "advanced",
+          "topic": "ভদ্র অনুরোধ",
+          "objective": "নতুন প্রসঙ্গে “ভদ্র অনুরোধ” প্রয়োগ করে সিদ্ধান্তের কারণ ব্যাখ্যা করা।",
+          "draft": true,
+          "difficulty": "advanced"
+        }
+      ]
+    },
+    {
+      "itemKey": "m09-i15-quiz-09-mek-me",
+      "moduleOrder": 9,
+      "itemOrder": 15,
+      "title": "Quiz 09: ক্রিয়াবাচক বিশেষ্য -mek/-me ও কৃদন্ত (৯০% গেট)",
+      "passThreshold": 90,
+      "questions": [
+        {
+          "id": "9247d54010f36bab-1",
+          "prompt": "“আপনি কি আসবেন” বোঝাতে কোনটি প্রযোজ্য?",
+          "options": [
+            "lütfen",
+            "genellikle",
+            "gelir misiniz",
+            "bazen"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “gelir misiniz”। এর অর্থ বা কাজ “আপনি কি আসবেন”।",
+          "skill": "foundation",
+          "topic": "gelir misiniz",
+          "objective": "আগের পাঠ থেকে “gelir misiniz” শনাক্ত করতে পারা।",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "9247d54010f36bab-2",
+          "prompt": "“অনুগ্রহ করে” বোঝাতে কোনটি প্রযোজ্য?",
+          "options": [
+            "her zaman",
+            "bazen",
+            "gelir misiniz",
+            "lütfen"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “lütfen”। এর অর্থ বা কাজ “অনুগ্রহ করে”।",
+          "skill": "foundation",
+          "topic": "lütfen",
+          "objective": "আগের পাঠ থেকে “lütfen” শনাক্ত করতে পারা।",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "9247d54010f36bab-3",
+          "prompt": "“সবসময়” বোঝাতে কোনটি প্রযোজ্য?",
+          "options": [
+            "her zaman",
+            "genellikle",
+            "gelir misiniz",
+            "lütfen"
+          ],
+          "correctIndex": 0,
+          "explanation": "সঠিক নির্বাচন “her zaman”। এর অর্থ বা কাজ “সবসময়”।",
+          "skill": "foundation",
+          "topic": "her zaman",
+          "objective": "আগের পাঠ থেকে “her zaman” শনাক্ত করতে পারা।",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "9247d54010f36bab-4",
+          "prompt": "“সাধারণত” বোঝাতে কোনটি প্রযোজ্য?",
+          "options": [
+            "bazen",
+            "genellikle",
+            "lütfen",
+            "her zaman"
+          ],
+          "correctIndex": 1,
+          "explanation": "সঠিক নির্বাচন “genellikle”। এর অর্থ বা কাজ “সাধারণত”।",
+          "skill": "foundation",
+          "topic": "genellikle",
+          "objective": "আগের পাঠ থেকে “genellikle” শনাক্ত করতে পারা।",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "9247d54010f36bab-5",
+          "prompt": "কোন রূপটি “পড়া” প্রকাশ করে?",
+          "options": [
+            "yazmak",
+            "çalışan insan",
+            "okumak",
+            "gördüğüm ev"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “okumak”। এর অর্থ বা কাজ “পড়া”।",
+          "skill": "concept",
+          "topic": "okumak",
+          "objective": "প্রসঙ্গে “okumak” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "9247d54010f36bab-6",
+          "prompt": "কোন রূপটি “লেখা” প্রকাশ করে?",
+          "options": [
+            "gelen kişi",
+            "gördüğüm ev",
+            "okumak",
+            "yazmak"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “yazmak”। এর অর্থ বা কাজ “লেখা”।",
+          "skill": "concept",
+          "topic": "yazmak",
+          "objective": "প্রসঙ্গে “yazmak” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "9247d54010f36bab-7",
+          "prompt": "কোন রূপটি “যিনি আসছেন” প্রকাশ করে?",
+          "options": [
+            "gelen kişi",
+            "çalışan insan",
+            "okumak",
+            "yazmak"
+          ],
+          "correctIndex": 0,
+          "explanation": "সঠিক নির্বাচন “gelen kişi”। এর অর্থ বা কাজ “যিনি আসছেন”।",
+          "skill": "concept",
+          "topic": "gelen kişi",
+          "objective": "প্রসঙ্গে “gelen kişi” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "9247d54010f36bab-8",
+          "prompt": "কোন রূপটি “কর্মরত মানুষ” প্রকাশ করে?",
+          "options": [
+            "gördüğüm ev",
+            "çalışan insan",
+            "yazmak",
+            "gelen kişi"
+          ],
+          "correctIndex": 1,
+          "explanation": "সঠিক নির্বাচন “çalışan insan”। এর অর্থ বা কাজ “কর্মরত মানুষ”।",
+          "skill": "concept",
+          "topic": "çalışan insan",
+          "objective": "প্রসঙ্গে “çalışan insan” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "9247d54010f36bab-9",
+          "prompt": "কোন রূপটি “আমার দেখা বাড়ি” প্রকাশ করে?",
+          "options": [
+            "okumak",
+            "gelen kişi",
+            "gördüğüm ev",
+            "çalışan insan"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “gördüğüm ev”। এর অর্থ বা কাজ “আমার দেখা বাড়ি”।",
+          "skill": "concept",
+          "topic": "gördüğüm ev",
+          "objective": "প্রসঙ্গে “gördüğüm ev” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "9247d54010f36bab-10",
+          "prompt": "পড়ার কাজটিকে ক্রিয়াবাচক বিশেষ্য করুন। কোনটি বেছে নেবেন?",
+          "options": [
+            "yazmak",
+            "çalışan insan",
+            "gördüğüm ev",
+            "okumak"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “okumak”। এর অর্থ বা কাজ “পড়া”।",
+          "skill": "application",
+          "topic": "okumak",
+          "objective": "পরিস্থিতি অনুযায়ী “okumak” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "9247d54010f36bab-11",
+          "prompt": "লেখার কাজটিকে ক্রিয়াবাচক বিশেষ্য করুন। কোনটি বেছে নেবেন?",
+          "options": [
+            "yazmak",
+            "gelen kişi",
+            "gördüğüm ev",
+            "okumak"
+          ],
+          "correctIndex": 0,
+          "explanation": "সঠিক নির্বাচন “yazmak”। এর অর্থ বা কাজ “লেখা”।",
+          "skill": "application",
+          "topic": "yazmak",
+          "objective": "পরিস্থিতি অনুযায়ী “yazmak” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "9247d54010f36bab-12",
+          "prompt": "যে ব্যক্তি আসছেন তাঁকে চিহ্নিত করুন। কোনটি বেছে নেবেন?",
+          "options": [
+            "çalışan insan",
+            "gelen kişi",
+            "okumak",
+            "yazmak"
+          ],
+          "correctIndex": 1,
+          "explanation": "সঠিক নির্বাচন “gelen kişi”। এর অর্থ বা কাজ “যিনি আসছেন”।",
+          "skill": "application",
+          "topic": "gelen kişi",
+          "objective": "পরিস্থিতি অনুযায়ী “gelen kişi” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "9247d54010f36bab-13",
+          "prompt": "যিনি কাজ করছেন তাঁর কথা বলুন। কোনটি বেছে নেবেন?",
+          "options": [
+            "gördüğüm ev",
+            "yazmak",
+            "çalışan insan",
+            "gelen kişi"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “çalışan insan”। এর অর্থ বা কাজ “কর্মরত মানুষ”।",
+          "skill": "application",
+          "topic": "çalışan insan",
+          "objective": "পরিস্থিতি অনুযায়ী “çalışan insan” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "9247d54010f36bab-14",
+          "prompt": "আগে নিজের দেখা বাড়িটি বোঝান। কোনটি বেছে নেবেন?",
+          "options": [
+            "okumak",
+            "gelen kişi",
+            "çalışan insan",
+            "gördüğüm ev"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “gördüğüm ev”। এর অর্থ বা কাজ “আমার দেখা বাড়ি”।",
+          "skill": "application",
+          "topic": "gördüğüm ev",
+          "objective": "পরিস্থিতি অনুযায়ী “gördüğüm ev” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "9247d54010f36bab-15",
+          "prompt": "কাউকে ভদ্রভাবে আসতে অনুরোধ করুন। কোনটি বেছে নেবেন?",
+          "options": [
+            "gelir misiniz",
+            "lütfen",
+            "genellikle",
+            "bazen"
+          ],
+          "correctIndex": 0,
+          "explanation": "সঠিক নির্বাচন “gelir misiniz”। এর অর্থ বা কাজ “আপনি কি আসবেন”।",
+          "skill": "scenario",
+          "topic": "gelir misiniz",
+          "objective": "পরিস্থিতি অনুযায়ী “gelir misiniz” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "9247d54010f36bab-16",
+          "prompt": "অনুরোধের শেষে ‘দয়া করে’ যোগ করুন। কোনটি বেছে নেবেন?",
+          "options": [
+            "her zaman",
+            "lütfen",
+            "bazen",
+            "gelir misiniz"
+          ],
+          "correctIndex": 1,
+          "explanation": "সঠিক নির্বাচন “lütfen”। এর অর্থ বা কাজ “অনুগ্রহ করে”।",
+          "skill": "scenario",
+          "topic": "lütfen",
+          "objective": "পরিস্থিতি অনুযায়ী “lütfen” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "9247d54010f36bab-17",
+          "prompt": "একবারও ব্যতিক্রম ঘটে না বোঝান। কোনটি বেছে নেবেন?",
+          "options": [
+            "genellikle",
+            "gelir misiniz",
+            "her zaman",
+            "lütfen"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “her zaman”। এর অর্থ বা কাজ “সবসময়”।",
+          "skill": "scenario",
+          "topic": "her zaman",
+          "objective": "পরিস্থিতি অনুযায়ী “her zaman” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "9247d54010f36bab-18",
+          "prompt": "বেশির ভাগ সময় হয় বোঝান। কোনটি বেছে নেবেন?",
+          "options": [
+            "bazen",
+            "lütfen",
+            "her zaman",
+            "genellikle"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “genellikle”। এর অর্থ বা কাজ “সাধারণত”।",
+          "skill": "scenario",
+          "topic": "genellikle",
+          "objective": "পরিস্থিতি অনুযায়ী “genellikle” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "9247d54010f36bab-19",
+          "prompt": "“Gelen kişi öğretmenim” বাক্যে শিক্ষককে কীভাবে চেনানো হয়েছে?",
+          "options": [
+            "যিনি বই লিখছেন",
+            "যিনি কাজ করছেন",
+            "যিনি আসছেন"
+          ],
+          "correctIndex": 2,
+          "explanation": "Gelen আগমন বোঝায় এবং kişi-কে বিশেষিত করে।",
+          "skill": "advanced",
+          "topic": "বিশেষণীয় রূপ",
+          "objective": "নতুন প্রসঙ্গে “বিশেষণীয় রূপ” প্রয়োগ করে সিদ্ধান্তের কারণ ব্যাখ্যা করা।",
+          "draft": true,
+          "difficulty": "advanced"
+        },
+        {
+          "id": "9247d54010f36bab-20",
+          "prompt": "‘Kitap okuyan çocuk’ কী বোঝায়?",
+          "options": [
+            "বই পড়ছে যে শিশু",
+            "শিশুর বই",
+            "বই লিখছেন যে শিক্ষক"
+          ],
+          "correctIndex": 0,
+          "explanation": "okuyan বিশেষণরূপে শিশুটি কী করছে জানায়।",
+          "skill": "advanced",
+          "topic": "বিশেষণীয় ক্রিয়া",
+          "objective": "নতুন প্রসঙ্গে “বিশেষণীয় ক্রিয়া” প্রয়োগ করে সিদ্ধান্তের কারণ ব্যাখ্যা করা।",
+          "draft": true,
+          "difficulty": "advanced"
+        }
+      ]
+    },
+    {
+      "itemKey": "m10-i17-quiz-10-se-sa",
+      "moduleOrder": 10,
+      "itemOrder": 17,
+      "title": "Quiz 10: শর্তবাচক -se/-sa, কারণ-ফল ও কর্মক্ষেত্রের তুর্কি (৯০% গেট)",
+      "passThreshold": 90,
+      "questions": [
+        {
+          "id": "cb75a255b5ef3f34-1",
+          "prompt": "“পড়া” বোঝাতে কোনটি প্রযোজ্য?",
+          "options": [
+            "yazmak",
+            "çalışan insan",
+            "gördüğüm ev",
+            "okumak"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “okumak”। এর অর্থ বা কাজ “পড়া”।",
+          "skill": "foundation",
+          "topic": "okumak",
+          "objective": "আগের পাঠ থেকে “okumak” শনাক্ত করতে পারা।",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "cb75a255b5ef3f34-2",
+          "prompt": "“লেখা” বোঝাতে কোনটি প্রযোজ্য?",
+          "options": [
+            "yazmak",
+            "gelen kişi",
+            "gördüğüm ev",
+            "okumak"
+          ],
+          "correctIndex": 0,
+          "explanation": "সঠিক নির্বাচন “yazmak”। এর অর্থ বা কাজ “লেখা”।",
+          "skill": "foundation",
+          "topic": "yazmak",
+          "objective": "আগের পাঠ থেকে “yazmak” শনাক্ত করতে পারা।",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "cb75a255b5ef3f34-3",
+          "prompt": "“যিনি আসছেন” বোঝাতে কোনটি প্রযোজ্য?",
+          "options": [
+            "çalışan insan",
+            "gelen kişi",
+            "okumak",
+            "yazmak"
+          ],
+          "correctIndex": 1,
+          "explanation": "সঠিক নির্বাচন “gelen kişi”। এর অর্থ বা কাজ “যিনি আসছেন”।",
+          "skill": "foundation",
+          "topic": "gelen kişi",
+          "objective": "আগের পাঠ থেকে “gelen kişi” শনাক্ত করতে পারা।",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "cb75a255b5ef3f34-4",
+          "prompt": "“কর্মরত মানুষ” বোঝাতে কোনটি প্রযোজ্য?",
+          "options": [
+            "gördüğüm ev",
+            "yazmak",
+            "çalışan insan",
+            "gelen kişi"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “çalışan insan”। এর অর্থ বা কাজ “কর্মরত মানুষ”।",
+          "skill": "foundation",
+          "topic": "çalışan insan",
+          "objective": "আগের পাঠ থেকে “çalışan insan” শনাক্ত করতে পারা।",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "cb75a255b5ef3f34-5",
+          "prompt": "কোন রূপটি “যদি” প্রকাশ করে?",
+          "options": [
+            "çünkü",
+            "toplantı",
+            "iş yeri",
+            "eğer"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “eğer”। এর অর্থ বা কাজ “যদি”।",
+          "skill": "concept",
+          "topic": "eğer",
+          "objective": "প্রসঙ্গে “eğer” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "cb75a255b5ef3f34-6",
+          "prompt": "কোন রূপটি “কারণ” প্রকাশ করে?",
+          "options": [
+            "çünkü",
+            "bu yüzden",
+            "iş yeri",
+            "eğer"
+          ],
+          "correctIndex": 0,
+          "explanation": "সঠিক নির্বাচন “çünkü”। এর অর্থ বা কাজ “কারণ”।",
+          "skill": "concept",
+          "topic": "çünkü",
+          "objective": "প্রসঙ্গে “çünkü” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "cb75a255b5ef3f34-7",
+          "prompt": "কোন রূপটি “এই কারণে” প্রকাশ করে?",
+          "options": [
+            "toplantı",
+            "bu yüzden",
+            "eğer",
+            "çünkü"
+          ],
+          "correctIndex": 1,
+          "explanation": "সঠিক নির্বাচন “bu yüzden”। এর অর্থ বা কাজ “এই কারণে”।",
+          "skill": "concept",
+          "topic": "bu yüzden",
+          "objective": "প্রসঙ্গে “bu yüzden” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "cb75a255b5ef3f34-8",
+          "prompt": "কোন রূপটি “সভা” প্রকাশ করে?",
+          "options": [
+            "iş yeri",
+            "çünkü",
+            "toplantı",
+            "bu yüzden"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “toplantı”। এর অর্থ বা কাজ “সভা”।",
+          "skill": "concept",
+          "topic": "toplantı",
+          "objective": "প্রসঙ্গে “toplantı” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "cb75a255b5ef3f34-9",
+          "prompt": "কোন রূপটি “কর্মস্থল” প্রকাশ করে?",
+          "options": [
+            "eğer",
+            "bu yüzden",
+            "toplantı",
+            "iş yeri"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “iş yeri”। এর অর্থ বা কাজ “কর্মস্থল”।",
+          "skill": "concept",
+          "topic": "iş yeri",
+          "objective": "প্রসঙ্গে “iş yeri” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "cb75a255b5ef3f34-10",
+          "prompt": "শর্তের শুরুতে ‘যদি’ বলুন। কোনটি বেছে নেবেন?",
+          "options": [
+            "eğer",
+            "çünkü",
+            "toplantı",
+            "iş yeri"
+          ],
+          "correctIndex": 0,
+          "explanation": "সঠিক নির্বাচন “eğer”। এর অর্থ বা কাজ “যদি”।",
+          "skill": "application",
+          "topic": "eğer",
+          "objective": "পরিস্থিতি অনুযায়ী “eğer” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "cb75a255b5ef3f34-11",
+          "prompt": "ফল বলার পরে কারণ যোগ করুন। কোনটি বেছে নেবেন?",
+          "options": [
+            "bu yüzden",
+            "çünkü",
+            "iş yeri",
+            "eğer"
+          ],
+          "correctIndex": 1,
+          "explanation": "সঠিক নির্বাচন “çünkü”। এর অর্থ বা কাজ “কারণ”।",
+          "skill": "application",
+          "topic": "çünkü",
+          "objective": "পরিস্থিতি অনুযায়ী “çünkü” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "cb75a255b5ef3f34-12",
+          "prompt": "কারণ বলার পরে ফল যোগ করুন। কোনটি বেছে নেবেন?",
+          "options": [
+            "toplantı",
+            "eğer",
+            "bu yüzden",
+            "çünkü"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “bu yüzden”। এর অর্থ বা কাজ “এই কারণে”।",
+          "skill": "application",
+          "topic": "bu yüzden",
+          "objective": "পরিস্থিতি অনুযায়ী “bu yüzden” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "cb75a255b5ef3f34-13",
+          "prompt": "কর্মীদের আনুষ্ঠানিক সভার কথা বলুন। কোনটি বেছে নেবেন?",
+          "options": [
+            "iş yeri",
+            "çünkü",
+            "bu yüzden",
+            "toplantı"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “toplantı”। এর অর্থ বা কাজ “সভা”।",
+          "skill": "application",
+          "topic": "toplantı",
+          "objective": "পরিস্থিতি অনুযায়ী “toplantı” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "cb75a255b5ef3f34-14",
+          "prompt": "কাজের জায়গার নাম বলুন। কোনটি বেছে নেবেন?",
+          "options": [
+            "iş yeri",
+            "eğer",
+            "bu yüzden",
+            "toplantı"
+          ],
+          "correctIndex": 0,
+          "explanation": "সঠিক নির্বাচন “iş yeri”। এর অর্থ বা কাজ “কর্মস্থল”।",
+          "skill": "application",
+          "topic": "iş yeri",
+          "objective": "পরিস্থিতি অনুযায়ী “iş yeri” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "cb75a255b5ef3f34-15",
+          "prompt": "পড়ার কাজটিকে ক্রিয়াবাচক বিশেষ্য করুন। কোনটি বেছে নেবেন?",
+          "options": [
+            "yazmak",
+            "okumak",
+            "çalışan insan",
+            "gördüğüm ev"
+          ],
+          "correctIndex": 1,
+          "explanation": "সঠিক নির্বাচন “okumak”। এর অর্থ বা কাজ “পড়া”।",
+          "skill": "scenario",
+          "topic": "okumak",
+          "objective": "পরিস্থিতি অনুযায়ী “okumak” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "cb75a255b5ef3f34-16",
+          "prompt": "লেখার কাজটিকে ক্রিয়াবাচক বিশেষ্য করুন। কোনটি বেছে নেবেন?",
+          "options": [
+            "gelen kişi",
+            "gördüğüm ev",
+            "yazmak",
+            "okumak"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “yazmak”। এর অর্থ বা কাজ “লেখা”।",
+          "skill": "scenario",
+          "topic": "yazmak",
+          "objective": "পরিস্থিতি অনুযায়ী “yazmak” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "cb75a255b5ef3f34-17",
+          "prompt": "যে ব্যক্তি আসছেন তাঁকে চিহ্নিত করুন। কোনটি বেছে নেবেন?",
+          "options": [
+            "çalışan insan",
+            "okumak",
+            "yazmak",
+            "gelen kişi"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “gelen kişi”। এর অর্থ বা কাজ “যিনি আসছেন”।",
+          "skill": "scenario",
+          "topic": "gelen kişi",
+          "objective": "পরিস্থিতি অনুযায়ী “gelen kişi” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "cb75a255b5ef3f34-18",
+          "prompt": "যিনি কাজ করছেন তাঁর কথা বলুন। কোনটি বেছে নেবেন?",
+          "options": [
+            "çalışan insan",
+            "gördüğüm ev",
+            "yazmak",
+            "gelen kişi"
+          ],
+          "correctIndex": 0,
+          "explanation": "সঠিক নির্বাচন “çalışan insan”। এর অর্থ বা কাজ “কর্মরত মানুষ”।",
+          "skill": "scenario",
+          "topic": "çalışan insan",
+          "objective": "পরিস্থিতি অনুযায়ী “çalışan insan” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "cb75a255b5ef3f34-19",
+          "prompt": "“Yağmur yağıyor, bu yüzden evdeyim” কোন সম্পর্কটি বোঝায়?",
+          "options": [
+            "বাড়িতে আছি বলে বৃষ্টি হচ্ছে",
+            "বৃষ্টি না হলে বাড়িতে থাকি",
+            "বৃষ্টির কারণে বাড়িতে আছি"
+          ],
+          "correctIndex": 2,
+          "explanation": "Bu yüzden আগের ঘটনার ফলের সঙ্গে পরের অংশকে যুক্ত করেছে।",
+          "skill": "advanced",
+          "topic": "কারণ ও ফল",
+          "objective": "নতুন প্রসঙ্গে “কারণ ও ফল” প্রয়োগ করে সিদ্ধান্তের কারণ ব্যাখ্যা করা।",
+          "draft": true,
+          "difficulty": "advanced"
+        },
+        {
+          "id": "cb75a255b5ef3f34-20",
+          "prompt": "‘Vaktim olursa gelirim’ কোন শর্তে আসবেন?",
+          "options": [
+            "সময় থাকলে",
+            "বৃষ্টি হলে",
+            "টাকা থাকলে"
+          ],
+          "correctIndex": 0,
+          "explanation": "Vaktim অর্থ আমার সময়। olursa শর্ত বোঝায়।",
+          "skill": "advanced",
+          "topic": "শর্ত",
+          "objective": "নতুন প্রসঙ্গে “শর্ত” প্রয়োগ করে সিদ্ধান্তের কারণ ব্যাখ্যা করা।",
+          "draft": true,
+          "difficulty": "advanced"
+        }
+      ]
+    },
+    {
+      "itemKey": "m11-i15-quiz-11",
+      "moduleOrder": 11,
+      "itemOrder": 15,
+      "title": "Quiz 11: সংবাদ, পডকাস্ট, ভাষার ধারা ও বিতর্ক (৯০% গেট)",
+      "passThreshold": 90,
+      "questions": [
+        {
+          "id": "16d75821bfe05254-1",
+          "prompt": "“যদি” বোঝাতে কোনটি প্রযোজ্য?",
+          "options": [
+            "çünkü",
+            "toplantı",
+            "eğer",
+            "iş yeri"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “eğer”। এর অর্থ বা কাজ “যদি”।",
+          "skill": "foundation",
+          "topic": "eğer",
+          "objective": "আগের পাঠ থেকে “eğer” শনাক্ত করতে পারা।",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "16d75821bfe05254-2",
+          "prompt": "“কারণ” বোঝাতে কোনটি প্রযোজ্য?",
+          "options": [
+            "bu yüzden",
+            "iş yeri",
+            "eğer",
+            "çünkü"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “çünkü”। এর অর্থ বা কাজ “কারণ”।",
+          "skill": "foundation",
+          "topic": "çünkü",
+          "objective": "আগের পাঠ থেকে “çünkü” শনাক্ত করতে পারা।",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "16d75821bfe05254-3",
+          "prompt": "“এই কারণে” বোঝাতে কোনটি প্রযোজ্য?",
+          "options": [
+            "bu yüzden",
+            "toplantı",
+            "eğer",
+            "çünkü"
+          ],
+          "correctIndex": 0,
+          "explanation": "সঠিক নির্বাচন “bu yüzden”। এর অর্থ বা কাজ “এই কারণে”।",
+          "skill": "foundation",
+          "topic": "bu yüzden",
+          "objective": "আগের পাঠ থেকে “bu yüzden” শনাক্ত করতে পারা।",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "16d75821bfe05254-4",
+          "prompt": "“সভা” বোঝাতে কোনটি প্রযোজ্য?",
+          "options": [
+            "iş yeri",
+            "toplantı",
+            "çünkü",
+            "bu yüzden"
+          ],
+          "correctIndex": 1,
+          "explanation": "সঠিক নির্বাচন “toplantı”। এর অর্থ বা কাজ “সভা”।",
+          "skill": "foundation",
+          "topic": "toplantı",
+          "objective": "আগের পাঠ থেকে “toplantı” শনাক্ত করতে পারা।",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "16d75821bfe05254-5",
+          "prompt": "কোন রূপটি “সংবাদ” প্রকাশ করে?",
+          "options": [
+            "muhabir",
+            "ancak",
+            "haber",
+            "katılıyorum"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “haber”। এর অর্থ বা কাজ “সংবাদ”।",
+          "skill": "concept",
+          "topic": "haber",
+          "objective": "প্রসঙ্গে “haber” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "16d75821bfe05254-6",
+          "prompt": "কোন রূপটি “সাংবাদিক প্রতিবেদক” প্রকাশ করে?",
+          "options": [
+            "bence",
+            "katılıyorum",
+            "haber",
+            "muhabir"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “muhabir”। এর অর্থ বা কাজ “সাংবাদিক প্রতিবেদক”।",
+          "skill": "concept",
+          "topic": "muhabir",
+          "objective": "প্রসঙ্গে “muhabir” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "16d75821bfe05254-7",
+          "prompt": "কোন রূপটি “আমার মতে” প্রকাশ করে?",
+          "options": [
+            "bence",
+            "ancak",
+            "haber",
+            "muhabir"
+          ],
+          "correctIndex": 0,
+          "explanation": "সঠিক নির্বাচন “bence”। এর অর্থ বা কাজ “আমার মতে”।",
+          "skill": "concept",
+          "topic": "bence",
+          "objective": "প্রসঙ্গে “bence” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "16d75821bfe05254-8",
+          "prompt": "কোন রূপটি “তবে” প্রকাশ করে?",
+          "options": [
+            "katılıyorum",
+            "ancak",
+            "muhabir",
+            "bence"
+          ],
+          "correctIndex": 1,
+          "explanation": "সঠিক নির্বাচন “ancak”। এর অর্থ বা কাজ “তবে”।",
+          "skill": "concept",
+          "topic": "ancak",
+          "objective": "প্রসঙ্গে “ancak” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "16d75821bfe05254-9",
+          "prompt": "কোন রূপটি “আমি একমত” প্রকাশ করে?",
+          "options": [
+            "haber",
+            "bence",
+            "katılıyorum",
+            "ancak"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “katılıyorum”। এর অর্থ বা কাজ “আমি একমত”।",
+          "skill": "concept",
+          "topic": "katılıyorum",
+          "objective": "প্রসঙ্গে “katılıyorum” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "16d75821bfe05254-10",
+          "prompt": "বুলেটিনে একটি সংবাদের কথা বলুন। কোনটি বেছে নেবেন?",
+          "options": [
+            "muhabir",
+            "ancak",
+            "katılıyorum",
+            "haber"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “haber”। এর অর্থ বা কাজ “সংবাদ”।",
+          "skill": "application",
+          "topic": "haber",
+          "objective": "পরিস্থিতি অনুযায়ী “haber” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "16d75821bfe05254-11",
+          "prompt": "মাঠ থেকে প্রতিবেদক তথ্য পাঠাচ্ছেন। কোনটি বেছে নেবেন?",
+          "options": [
+            "muhabir",
+            "bence",
+            "katılıyorum",
+            "haber"
+          ],
+          "correctIndex": 0,
+          "explanation": "সঠিক নির্বাচন “muhabir”। এর অর্থ বা কাজ “সাংবাদিক প্রতিবেদক”।",
+          "skill": "application",
+          "topic": "muhabir",
+          "objective": "পরিস্থিতি অনুযায়ী “muhabir” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "16d75821bfe05254-12",
+          "prompt": "নিজের মত দিয়ে বাক্য শুরু করুন। কোনটি বেছে নেবেন?",
+          "options": [
+            "ancak",
+            "bence",
+            "haber",
+            "muhabir"
+          ],
+          "correctIndex": 1,
+          "explanation": "সঠিক নির্বাচন “bence”। এর অর্থ বা কাজ “আমার মতে”।",
+          "skill": "application",
+          "topic": "bence",
+          "objective": "পরিস্থিতি অনুযায়ী “bence” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "16d75821bfe05254-13",
+          "prompt": "আগের কথায় আপত্তি যোগ করুন। কোনটি বেছে নেবেন?",
+          "options": [
+            "katılıyorum",
+            "muhabir",
+            "ancak",
+            "bence"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “ancak”। এর অর্থ বা কাজ “তবে”।",
+          "skill": "application",
+          "topic": "ancak",
+          "objective": "পরিস্থিতি অনুযায়ী “ancak” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "16d75821bfe05254-14",
+          "prompt": "আলোচকের সঙ্গে সহমত জানান। কোনটি বেছে নেবেন?",
+          "options": [
+            "haber",
+            "bence",
+            "ancak",
+            "katılıyorum"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “katılıyorum”। এর অর্থ বা কাজ “আমি একমত”।",
+          "skill": "application",
+          "topic": "katılıyorum",
+          "objective": "পরিস্থিতি অনুযায়ী “katılıyorum” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "16d75821bfe05254-15",
+          "prompt": "শর্তের শুরুতে ‘যদি’ বলুন। কোনটি বেছে নেবেন?",
+          "options": [
+            "eğer",
+            "çünkü",
+            "toplantı",
+            "iş yeri"
+          ],
+          "correctIndex": 0,
+          "explanation": "সঠিক নির্বাচন “eğer”। এর অর্থ বা কাজ “যদি”।",
+          "skill": "scenario",
+          "topic": "eğer",
+          "objective": "পরিস্থিতি অনুযায়ী “eğer” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "16d75821bfe05254-16",
+          "prompt": "ফল বলার পরে কারণ যোগ করুন। কোনটি বেছে নেবেন?",
+          "options": [
+            "bu yüzden",
+            "çünkü",
+            "iş yeri",
+            "eğer"
+          ],
+          "correctIndex": 1,
+          "explanation": "সঠিক নির্বাচন “çünkü”। এর অর্থ বা কাজ “কারণ”।",
+          "skill": "scenario",
+          "topic": "çünkü",
+          "objective": "পরিস্থিতি অনুযায়ী “çünkü” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "16d75821bfe05254-17",
+          "prompt": "কারণ বলার পরে ফল যোগ করুন। কোনটি বেছে নেবেন?",
+          "options": [
+            "toplantı",
+            "eğer",
+            "bu yüzden",
+            "çünkü"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “bu yüzden”। এর অর্থ বা কাজ “এই কারণে”।",
+          "skill": "scenario",
+          "topic": "bu yüzden",
+          "objective": "পরিস্থিতি অনুযায়ী “bu yüzden” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "16d75821bfe05254-18",
+          "prompt": "কর্মীদের আনুষ্ঠানিক সভার কথা বলুন। কোনটি বেছে নেবেন?",
+          "options": [
+            "iş yeri",
+            "çünkü",
+            "bu yüzden",
+            "toplantı"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “toplantı”। এর অর্থ বা কাজ “সভা”।",
+          "skill": "scenario",
+          "topic": "toplantı",
+          "objective": "পরিস্থিতি অনুযায়ী “toplantı” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "16d75821bfe05254-19",
+          "prompt": "“Bence fikir iyi, ancak zaman uygun değil” অনুযায়ী আপত্তি কোথায়?",
+          "options": [
+            "ধারণাটি নিয়ে",
+            "সময় নিয়ে",
+            "কোনো আপত্তি নেই"
+          ],
+          "correctIndex": 1,
+          "explanation": "বক্তা ধারণাটি ভালো বলেছেন। Ancak-এর পরে সময় নিয়ে আপত্তি প্রকাশ করেছেন।",
+          "skill": "advanced",
+          "topic": "মতামত ও আপত্তি",
+          "objective": "নতুন প্রসঙ্গে “মতামত ও আপত্তি” প্রয়োগ করে সিদ্ধান্তের কারণ ব্যাখ্যা করা।",
+          "draft": true,
+          "difficulty": "advanced"
+        },
+        {
+          "id": "16d75821bfe05254-20",
+          "prompt": "‘Sana katılmıyorum’ কী বোঝায়?",
+          "options": [
+            "তোমাকে শুনতে পাইনি",
+            "আমি খবর পড়ছি",
+            "তোমার সঙ্গে একমত নই"
+          ],
+          "correctIndex": 2,
+          "explanation": "-mı- নেতিবাচকতা প্রকাশ করে।",
+          "skill": "advanced",
+          "topic": "অসম্মতি",
+          "objective": "নতুন প্রসঙ্গে “অসম্মতি” প্রয়োগ করে সিদ্ধান্তের কারণ ব্যাখ্যা করা।",
+          "draft": true,
+          "difficulty": "advanced"
+        }
+      ]
+    },
+    {
+      "itemKey": "m12-i17-quiz-12",
+      "moduleOrder": 12,
+      "itemOrder": 17,
+      "title": "Quiz 12: স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল বিশ্লেষণ ও ক্যাপস্টোন (৯০% গেট)",
+      "passThreshold": 90,
+      "questions": [
+        {
+          "id": "b7f165a698e96144-1",
+          "prompt": "“সংবাদ” বোঝাতে কোনটি প্রযোজ্য?",
+          "options": [
+            "muhabir",
+            "ancak",
+            "katılıyorum",
+            "haber"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “haber”। এর অর্থ বা কাজ “সংবাদ”।",
+          "skill": "foundation",
+          "topic": "haber",
+          "objective": "আগের পাঠ থেকে “haber” শনাক্ত করতে পারা।",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "b7f165a698e96144-2",
+          "prompt": "“সাংবাদিক প্রতিবেদক” বোঝাতে কোনটি প্রযোজ্য?",
+          "options": [
+            "muhabir",
+            "bence",
+            "katılıyorum",
+            "haber"
+          ],
+          "correctIndex": 0,
+          "explanation": "সঠিক নির্বাচন “muhabir”। এর অর্থ বা কাজ “সাংবাদিক প্রতিবেদক”।",
+          "skill": "foundation",
+          "topic": "muhabir",
+          "objective": "আগের পাঠ থেকে “muhabir” শনাক্ত করতে পারা।",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "b7f165a698e96144-3",
+          "prompt": "“আমার মতে” বোঝাতে কোনটি প্রযোজ্য?",
+          "options": [
+            "ancak",
+            "bence",
+            "haber",
+            "muhabir"
+          ],
+          "correctIndex": 1,
+          "explanation": "সঠিক নির্বাচন “bence”। এর অর্থ বা কাজ “আমার মতে”।",
+          "skill": "foundation",
+          "topic": "bence",
+          "objective": "আগের পাঠ থেকে “bence” শনাক্ত করতে পারা।",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "b7f165a698e96144-4",
+          "prompt": "“তবে” বোঝাতে কোনটি প্রযোজ্য?",
+          "options": [
+            "katılıyorum",
+            "muhabir",
+            "ancak",
+            "bence"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “ancak”। এর অর্থ বা কাজ “তবে”।",
+          "skill": "foundation",
+          "topic": "ancak",
+          "objective": "আগের পাঠ থেকে “ancak” শনাক্ত করতে পারা।",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "b7f165a698e96144-5",
+          "prompt": "কোন রূপটি “কেন” প্রকাশ করে?",
+          "options": [
+            "ne zaman",
+            "anlamadım",
+            "tekrar eder misiniz",
+            "neden"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “neden”। এর অর্থ বা কাজ “কেন”।",
+          "skill": "concept",
+          "topic": "neden",
+          "objective": "প্রসঙ্গে “neden” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "b7f165a698e96144-6",
+          "prompt": "কোন রূপটি “কখন” প্রকাশ করে?",
+          "options": [
+            "ne zaman",
+            "nasıl",
+            "tekrar eder misiniz",
+            "neden"
+          ],
+          "correctIndex": 0,
+          "explanation": "সঠিক নির্বাচন “ne zaman”। এর অর্থ বা কাজ “কখন”।",
+          "skill": "concept",
+          "topic": "ne zaman",
+          "objective": "প্রসঙ্গে “ne zaman” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "b7f165a698e96144-7",
+          "prompt": "কোন রূপটি “কীভাবে” প্রকাশ করে?",
+          "options": [
+            "anlamadım",
+            "nasıl",
+            "neden",
+            "ne zaman"
+          ],
+          "correctIndex": 1,
+          "explanation": "সঠিক নির্বাচন “nasıl”। এর অর্থ বা কাজ “কীভাবে”।",
+          "skill": "concept",
+          "topic": "nasıl",
+          "objective": "প্রসঙ্গে “nasıl” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "b7f165a698e96144-8",
+          "prompt": "কোন রূপটি “আমি বুঝিনি” প্রকাশ করে?",
+          "options": [
+            "tekrar eder misiniz",
+            "ne zaman",
+            "anlamadım",
+            "nasıl"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “anlamadım”। এর অর্থ বা কাজ “আমি বুঝিনি”।",
+          "skill": "concept",
+          "topic": "anlamadım",
+          "objective": "প্রসঙ্গে “anlamadım” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "b7f165a698e96144-9",
+          "prompt": "কোন রূপটি “আবার বলবেন কি” প্রকাশ করে?",
+          "options": [
+            "neden",
+            "nasıl",
+            "anlamadım",
+            "tekrar eder misiniz"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “tekrar eder misiniz”। এর অর্থ বা কাজ “আবার বলবেন কি”।",
+          "skill": "concept",
+          "topic": "tekrar eder misiniz",
+          "objective": "প্রসঙ্গে “tekrar eder misiniz” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "b7f165a698e96144-10",
+          "prompt": "কাজের কারণ জানতে চান। কোনটি বেছে নেবেন?",
+          "options": [
+            "neden",
+            "ne zaman",
+            "anlamadım",
+            "tekrar eder misiniz"
+          ],
+          "correctIndex": 0,
+          "explanation": "সঠিক নির্বাচন “neden”। এর অর্থ বা কাজ “কেন”।",
+          "skill": "application",
+          "topic": "neden",
+          "objective": "পরিস্থিতি অনুযায়ী “neden” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "b7f165a698e96144-11",
+          "prompt": "কাজটি কখন হবে জানতে চান। কোনটি বেছে নেবেন?",
+          "options": [
+            "nasıl",
+            "ne zaman",
+            "tekrar eder misiniz",
+            "neden"
+          ],
+          "correctIndex": 1,
+          "explanation": "সঠিক নির্বাচন “ne zaman”। এর অর্থ বা কাজ “কখন”।",
+          "skill": "application",
+          "topic": "ne zaman",
+          "objective": "পরিস্থিতি অনুযায়ী “ne zaman” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "b7f165a698e96144-12",
+          "prompt": "কাজটি করার পদ্ধতি জানতে চান। কোনটি বেছে নেবেন?",
+          "options": [
+            "anlamadım",
+            "neden",
+            "nasıl",
+            "ne zaman"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “nasıl”। এর অর্থ বা কাজ “কীভাবে”।",
+          "skill": "application",
+          "topic": "nasıl",
+          "objective": "পরিস্থিতি অনুযায়ী “nasıl” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "b7f165a698e96144-13",
+          "prompt": "আপনি বোঝেননি বলুন। কোনটি বেছে নেবেন?",
+          "options": [
+            "tekrar eder misiniz",
+            "ne zaman",
+            "nasıl",
+            "anlamadım"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “anlamadım”। এর অর্থ বা কাজ “আমি বুঝিনি”।",
+          "skill": "application",
+          "topic": "anlamadım",
+          "objective": "পরিস্থিতি অনুযায়ী “anlamadım” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "b7f165a698e96144-14",
+          "prompt": "বক্তাকে আবার বলতে ভদ্র অনুরোধ করুন। কোনটি বেছে নেবেন?",
+          "options": [
+            "tekrar eder misiniz",
+            "neden",
+            "nasıl",
+            "anlamadım"
+          ],
+          "correctIndex": 0,
+          "explanation": "সঠিক নির্বাচন “tekrar eder misiniz”। এর অর্থ বা কাজ “আবার বলবেন কি”।",
+          "skill": "application",
+          "topic": "tekrar eder misiniz",
+          "objective": "পরিস্থিতি অনুযায়ী “tekrar eder misiniz” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "b7f165a698e96144-15",
+          "prompt": "বুলেটিনে একটি সংবাদের কথা বলুন। কোনটি বেছে নেবেন?",
+          "options": [
+            "muhabir",
+            "haber",
+            "ancak",
+            "katılıyorum"
+          ],
+          "correctIndex": 1,
+          "explanation": "সঠিক নির্বাচন “haber”। এর অর্থ বা কাজ “সংবাদ”।",
+          "skill": "scenario",
+          "topic": "haber",
+          "objective": "পরিস্থিতি অনুযায়ী “haber” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "b7f165a698e96144-16",
+          "prompt": "মাঠ থেকে প্রতিবেদক তথ্য পাঠাচ্ছেন। কোনটি বেছে নেবেন?",
+          "options": [
+            "bence",
+            "katılıyorum",
+            "muhabir",
+            "haber"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “muhabir”। এর অর্থ বা কাজ “সাংবাদিক প্রতিবেদক”।",
+          "skill": "scenario",
+          "topic": "muhabir",
+          "objective": "পরিস্থিতি অনুযায়ী “muhabir” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "b7f165a698e96144-17",
+          "prompt": "নিজের মত দিয়ে বাক্য শুরু করুন। কোনটি বেছে নেবেন?",
+          "options": [
+            "ancak",
+            "haber",
+            "muhabir",
+            "bence"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “bence”। এর অর্থ বা কাজ “আমার মতে”।",
+          "skill": "scenario",
+          "topic": "bence",
+          "objective": "পরিস্থিতি অনুযায়ী “bence” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "b7f165a698e96144-18",
+          "prompt": "আগের কথায় আপত্তি যোগ করুন। কোনটি বেছে নেবেন?",
+          "options": [
+            "ancak",
+            "katılıyorum",
+            "muhabir",
+            "bence"
+          ],
+          "correctIndex": 0,
+          "explanation": "সঠিক নির্বাচন “ancak”। এর অর্থ বা কাজ “তবে”।",
+          "skill": "scenario",
+          "topic": "ancak",
+          "objective": "পরিস্থিতি অনুযায়ী “ancak” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "b7f165a698e96144-19",
+          "prompt": "তুর্কিতে কোনো কথা না বুঝে ভদ্রভাবে আবার বলতে বলবেন কীভাবে?",
+          "options": [
+            "Anlamadım, tekrar eder misiniz?",
+            "Anladım, teşekkür ederim.",
+            "Neden gelmediniz?"
+          ],
+          "correctIndex": 0,
+          "explanation": "না বোঝার কথা জানিয়ে ভদ্রভাবে পুনরাবৃত্তির অনুরোধ করা হয়েছে। অন্য বিকল্পে বোঝা বা না আসার কারণ নিয়ে কথা বলা হয়েছে।",
+          "skill": "advanced",
+          "topic": "অর্থ পরিষ্কার করা",
+          "objective": "নতুন প্রসঙ্গে “অর্থ পরিষ্কার করা” প্রয়োগ করে সিদ্ধান্তের কারণ ব্যাখ্যা করা।",
+          "draft": true,
+          "difficulty": "advanced"
+        },
+        {
+          "id": "b7f165a698e96144-20",
+          "prompt": "‘Ne zaman geleceksiniz?’ প্রশ্নে কোন উত্তরটি প্রাসঙ্গিক?",
+          "options": [
+            "Çünkü yorgunum.",
+            "Yarın sabah.",
+            "Otobüsle."
+          ],
+          "correctIndex": 1,
+          "explanation": "প্রশ্নে সময় জানতে চাওয়া হয়েছে। Yarın sabah অর্থ আগামীকাল সকালে।",
+          "skill": "advanced",
+          "topic": "সময়ের প্রশ্ন",
+          "objective": "নতুন প্রসঙ্গে “সময়ের প্রশ্ন” প্রয়োগ করে সিদ্ধান্তের কারণ ব্যাখ্যা করা।",
+          "draft": true,
+          "difficulty": "advanced"
+        }
+      ]
+    }
+  ]
+}

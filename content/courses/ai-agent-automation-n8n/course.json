@@ -1,0 +1,1242 @@
+{
+  "schemaVersion": 1,
+  "code": "PL-N8N-201",
+  "slug": "ai-agent-automation-n8n",
+  "category": "Science",
+  "title": "AI Agent & Automation Engineering Bootcamp with n8n",
+  "summary": "Build production AI agents and n8n automation systems: LLMs, APIs, tool calling, RAG, MCP, multi-agent orchestration, voice agents, deployment, security, evals, and an AI customer support capstone.",
+  "language": "English",
+  "totalHours": 48,
+  "isPublished": false,
+  "hasDualTrack": false,
+  "maxPlaybackSpeed": 2,
+  "dripHourLocal": 21,
+  "enabledPlugins": [
+    "monaco",
+    "excalidraw"
+  ],
+  "roadmapMetadata": {
+    "video_sourcing_policy": "quality-first-hi-en-bn"
+  },
+  "missions": [
+    {
+      "title": "Mission 01: AI & Automation Foundations",
+      "trackKey": "shared",
+      "isBonusReward": false
+    },
+    {
+      "title": "Mission 02: Agents, RAG & Orchestration",
+      "trackKey": "shared",
+      "isBonusReward": false
+    },
+    {
+      "title": "Mission 03: Business Automation, Production & Career",
+      "trackKey": "shared",
+      "isBonusReward": false
+    }
+  ],
+  "modules": [
+    {
+      "orderIndex": 1,
+      "title": "AI Foundations & Automation Mindset",
+      "mission": "Mission 01: AI & Automation Foundations",
+      "isCareerPrep": false,
+      "learningObjectives": [
+        "Understand LLM capabilities, failure modes and structured prompting.",
+        "Build and debug deterministic n8n workflows before adding autonomy."
+      ],
+      "items": [
+        {
+          "key": "m01-i01-class-01-llms-capabilities-failure-modes",
+          "orderIndex": 1,
+          "itemType": "class",
+          "title": "Class 01: LLMs, Capabilities & Failure Modes",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "How large language models predict tokens and follow instructions",
+            "Context windows, temperature, top-p & sampling controls",
+            "Reasoning vs. retrieval vs. tool use capabilities",
+            "Hallucination, stale knowledge & overconfidence failure modes",
+            "Prompt injection, data leakage & safe input boundaries",
+            "Token cost, latency & model selection trade-offs",
+            "Multimodal inputs, structured outputs & streaming responses",
+            "When to use LLMs vs. deterministic automation rules"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 01: LLMs, Capabilities & Failure Modes establishes why How large language models predict tokens and follow instructions and Context windows, temperature, top-p & sampling controls matter in real professional work.",
+            "practicalConnection": "Teams deploy LLM features without understanding context limits or failure modes and ship brittle, expensive agents.",
+            "applications": [
+              "How large language models predict tokens and follow instructions in production or applied projects",
+              "Context windows, temperature, top-p & sampling controls in production or applied projects",
+              "Reasoning vs. retrieval vs. tool use capabilities in production or applied projects"
+            ],
+            "outcome": "Choose the right model and prompting strategy while anticipating hallucinations, latency and cost."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m01-i02-class-02-prompt-engineering-structured-outputs",
+          "orderIndex": 2,
+          "itemType": "class",
+          "title": "Class 02: Prompt Engineering & Structured Outputs",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "System, developer & user message hierarchy",
+            "Instruction decomposition & task framing",
+            "Few-shot examples & output contracts",
+            "JSON Schema & function-calling structured outputs",
+            "Chain-of-thought vs. concise reasoning patterns",
+            "Prompt templates, variables & versioning",
+            "Evaluation rubrics & prompt regression testing",
+            "Guardrails for tone, safety & refusal behavior"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 02: Prompt Engineering & Structured Outputs establishes why System, developer & user message hierarchy and Instruction decomposition & task framing matter in real professional work.",
+            "practicalConnection": "Reliable automation depends on validated structured outputs instead of brittle free-text parsing.",
+            "applications": [
+              "System, developer & user message hierarchy in production or applied projects",
+              "Instruction decomposition & task framing in production or applied projects",
+              "Few-shot examples & output contracts in production or applied projects"
+            ],
+            "outcome": "Design versioned prompts that return schema-validated JSON for downstream automation."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m01-i03-assignment-01-prompt-structured-output-lab",
+          "orderIndex": 3,
+          "itemType": "assignment",
+          "title": "Assignment 01: Prompt & Structured Output Lab",
+          "targetDurationMinutes": 30,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Design a versioned prompt that turns messy customer requests into validated JSON matching a strict schema. Include edge-case tests, failure handling and an evaluation note. Submit your prompt files, sample inputs/outputs and reflection.",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "Design a versioned prompt that turns messy customer requests into validated JSON matching a strict schema. Include edge-case tests, failure handling and an evaluation note. Submit your prompt files, sample inputs/outputs and reflection.",
+            "rubric": [
+              {
+                "criterion": "Instruction clarity and schema compliance",
+                "points": 34
+              },
+              {
+                "criterion": "Edge-case and failure handling",
+                "points": 33
+              },
+              {
+                "criterion": "Evaluation evidence and iteration notes",
+                "points": 33
+              }
+            ]
+          }
+        },
+        {
+          "key": "m01-i04-class-03-workflows-vs-ai-agents",
+          "orderIndex": 4,
+          "itemType": "class",
+          "title": "Class 03: Workflows vs. AI Agents",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Deterministic workflows vs. autonomous agent loops",
+            "When fixed n8n flows beat LLM autonomy",
+            "Planner-executor & router patterns",
+            "Tool boundaries, permissions & human-in-the-loop checkpoints",
+            "State, memory & loop termination conditions",
+            "Cost, latency & reliability trade-offs of agentic designs",
+            "Failure recovery, retries & escalation routing",
+            "Choosing the simplest architecture that solves the task"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 03: Workflows vs. AI Agents establishes why Deterministic workflows vs. autonomous agent loops and When fixed n8n flows beat LLM autonomy matter in real professional work.",
+            "practicalConnection": "The most reliable automation often combines deterministic n8n branches with narrowly scoped LLM steps.",
+            "applications": [
+              "Deterministic workflows vs. autonomous agent loops in production or applied projects",
+              "When fixed n8n flows beat LLM autonomy in production or applied projects",
+              "Planner-executor & router patterns in production or applied projects"
+            ],
+            "outcome": "Select and diagram the right mix of workflow logic and agent autonomy."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m01-i05-class-04-n8n-core-mechanics-debugging",
+          "orderIndex": 5,
+          "itemType": "class",
+          "title": "Class 04: n8n Core Mechanics & Debugging",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Nodes, triggers, connections & execution flow",
+            "Expressions, data mapping & pinned test data",
+            "Credentials, environments & workflow settings",
+            "Sub-workflows, error workflows & reusable components",
+            "Execution history, manual runs & step-by-step debugging",
+            "Webhook vs. schedule vs. manual triggers",
+            "Data structure inspection with item pairing",
+            "Workflow naming, versioning & directory organization"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 04: n8n Core Mechanics & Debugging establishes why Nodes, triggers, connections & execution flow and Expressions, data mapping & pinned test data matter in real professional work.",
+            "practicalConnection": "n8n workflows fail at data-shape boundaries; skilled builders inspect items and debug with pinned data.",
+            "applications": [
+              "Nodes, triggers, connections & execution flow in production or applied projects",
+              "Expressions, data mapping & pinned test data in production or applied projects",
+              "Credentials, environments & workflow settings in production or applied projects"
+            ],
+            "outcome": "Build, run and debug multi-node n8n workflows with clean data mapping."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m01-i06-module-01-quiz-ai-foundations-automation-mindset",
+          "orderIndex": 6,
+          "itemType": "quiz",
+          "title": "Module 01 Quiz: AI Foundations & Automation Mindset",
+          "targetDurationMinutes": 20,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        }
+      ]
+    },
+    {
+      "orderIndex": 2,
+      "title": "Data Contracts, APIs & Reliable Orchestration",
+      "mission": "Mission 01: AI & Automation Foundations",
+      "isCareerPrep": false,
+      "learningObjectives": [
+        "Design data contracts and reliable API/webhook integrations.",
+        "Control batching, scheduling, state and failure recovery in n8n."
+      ],
+      "items": [
+        {
+          "key": "m02-i01-class-05-json-data-transformation-routing",
+          "orderIndex": 1,
+          "itemType": "class",
+          "title": "Class 05: JSON, Data Transformation & Routing",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "JSON objects, arrays, nesting & schema validation",
+            "n8n item structure, arrays & binary data",
+            "Set, Code & Item Lists transformations",
+            "Mapping fields, renaming keys & type coercion",
+            "Filtering, splitting, merging & deduplication",
+            "IF, Switch & router nodes for branching",
+            "Aggregate & summarize patterns for downstream steps",
+            "Data contract checks before external calls"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 05: JSON, Data Transformation & Routing establishes why JSON objects, arrays, nesting & schema validation and n8n item structure, arrays & binary data matter in real professional work.",
+            "practicalConnection": "Most workflow bugs come from mismatched JSON shapes between services.",
+            "applications": [
+              "JSON objects, arrays, nesting & schema validation in production or applied projects",
+              "n8n item structure, arrays & binary data in production or applied projects",
+              "Set, Code & Item Lists transformations in production or applied projects"
+            ],
+            "outcome": "Transform, validate and route structured data cleanly across n8n nodes."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m02-i02-class-06-http-rest-apis-webhooks",
+          "orderIndex": 2,
+          "itemType": "class",
+          "title": "Class 06: HTTP, REST APIs & Webhooks",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "HTTP methods, status codes & headers",
+            "REST resources, pagination & rate limits",
+            "Authentication: API keys, OAuth2 & bearer tokens",
+            "n8n HTTP Request node configuration",
+            "Incoming webhooks, payload validation & responses",
+            "Idempotency keys & duplicate request protection",
+            "Retries, timeouts & error response handling",
+            "API documentation reading & Postman-style testing"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 06: HTTP, REST APIs & Webhooks establishes why HTTP methods, status codes & headers and REST resources, pagination & rate limits matter in real professional work.",
+            "practicalConnection": "Automation systems integrate CRMs, sheets, email and AI APIs through clean HTTP contracts.",
+            "applications": [
+              "HTTP methods, status codes & headers in production or applied projects",
+              "REST resources, pagination & rate limits in production or applied projects",
+              "Authentication: API keys, OAuth2 & bearer tokens in production or applied projects"
+            ],
+            "outcome": "Call and expose authenticated REST APIs and webhooks safely from n8n."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m02-i03-assignment-02-api-webhook-data-pipeline-lab",
+          "orderIndex": 3,
+          "itemType": "assignment",
+          "title": "Assignment 02: API & Webhook Data Pipeline Lab",
+          "targetDurationMinutes": 30,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Build a workflow that receives a webhook payload, validates and transforms the data, calls an external REST API with authentication and pagination, and returns a clean structured response. Submit workflow JSON, sample payloads and error-path notes.",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "Build a workflow that receives a webhook payload, validates and transforms the data, calls an external REST API with authentication and pagination, and returns a clean structured response. Submit workflow JSON, sample payloads and error-path notes.",
+            "rubric": [
+              {
+                "criterion": "Payload validation and transformation",
+                "points": 34
+              },
+              {
+                "criterion": "Authenticated API and pagination handling",
+                "points": 33
+              },
+              {
+                "criterion": "Idempotency and error-path coverage",
+                "points": 33
+              }
+            ]
+          }
+        },
+        {
+          "key": "m02-i04-class-07-batching-scheduling-state-control",
+          "orderIndex": 4,
+          "itemType": "class",
+          "title": "Class 07: Batching, Scheduling & State Control",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Cron & interval scheduling in n8n",
+            "Batch sizes, rate limits & queue-friendly loops",
+            "Split In Batches & Loop Over Items patterns",
+            "Wait nodes, polling & async job completion",
+            "Workflow static data & external state stores",
+            "Cursor, checkpoint & resume strategies",
+            "Duplicate prevention across scheduled runs",
+            "Backfills, replays & operational runbooks"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 07: Batching, Scheduling & State Control establishes why Cron & interval scheduling in n8n and Batch sizes, rate limits & queue-friendly loops matter in real professional work.",
+            "practicalConnection": "Production jobs must survive rate limits, restarts and large datasets without duplicating work.",
+            "applications": [
+              "Cron & interval scheduling in n8n in production or applied projects",
+              "Batch sizes, rate limits & queue-friendly loops in production or applied projects",
+              "Split In Batches & Loop Over Items patterns in production or applied projects"
+            ],
+            "outcome": "Design scheduled and batched workflows with explicit state and safe replay behavior."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m02-i05-class-08-error-handling-retries-human-gates",
+          "orderIndex": 5,
+          "itemType": "class",
+          "title": "Class 08: Error Handling, Retries & Human Gates",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Error Trigger workflows & failure notifications",
+            "Retries with backoff & max-attempt policies",
+            "Continue-on-fail vs. stop-on-error design",
+            "Validation gates before side effects",
+            "Human approval steps with email/Slack/forms",
+            "Dead-letter queues & failed-run triage",
+            "Rollback, compensation & manual repair paths",
+            "Structured error logs with context"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 08: Error Handling, Retries & Human Gates establishes why Error Trigger workflows & failure notifications and Retries with backoff & max-attempt policies matter in real professional work.",
+            "practicalConnection": "Reliable automation assumes failures will happen and routes exceptions to humans or safe retry paths.",
+            "applications": [
+              "Error Trigger workflows & failure notifications in production or applied projects",
+              "Retries with backoff & max-attempt policies in production or applied projects",
+              "Continue-on-fail vs. stop-on-error design in production or applied projects"
+            ],
+            "outcome": "Harden n8n workflows with retries, alerting and approval gates."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m02-i06-module-02-quiz-data-contracts-apis-reliable-orchestration",
+          "orderIndex": 6,
+          "itemType": "quiz",
+          "title": "Module 02 Quiz: Data Contracts, APIs & Reliable Orchestration",
+          "targetDurationMinutes": 20,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m02-i07-project-01-research-task-automation-system",
+          "orderIndex": 7,
+          "itemType": "project",
+          "title": "Project 01: Research & Task Automation System",
+          "targetDurationMinutes": 90,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Build an n8n automation that accepts a research or task request, gathers data from at least two sources, validates structured outputs and delivers a formatted result with run status and error notifications. Submit workflow JSON, architecture diagram and demo evidence.",
+          "pluginData": null,
+          "assignment": {
+            "type": "module_project",
+            "prompt": "Build an n8n automation that accepts a research or task request, gathers data from at least two sources, validates structured outputs and delivers a formatted result with run status and error notifications. Submit workflow JSON, architecture diagram and demo evidence.",
+            "rubric": [
+              {
+                "criterion": "Workflow architecture and data contracts",
+                "points": 25
+              },
+              {
+                "criterion": "Reliable API and error handling",
+                "points": 25
+              },
+              {
+                "criterion": "Usable output and documentation",
+                "points": 25
+              },
+              {
+                "criterion": "Demo evidence and assumptions",
+                "points": 25
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "orderIndex": 3,
+      "title": "Single-Agent Engineering & Tool Use",
+      "mission": "Mission 02: Agents, RAG & Orchestration",
+      "isCareerPrep": false,
+      "learningObjectives": [
+        "Engineer single-agent loops with validated tool calls.",
+        "Manage memory, integrations and agent testing in production."
+      ],
+      "items": [
+        {
+          "key": "m03-i01-class-09-agent-architecture-execution-loops",
+          "orderIndex": 1,
+          "itemType": "class",
+          "title": "Class 09: Agent Architecture & Execution Loops",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Agent loop: observe, plan, act & reflect",
+            "ReAct & plan-and-execute patterns",
+            "System prompt, goals & constraint design",
+            "Tool selection & short-term state",
+            "Loop limits, timeouts & cost ceilings",
+            "Deterministic guardrails around LLM decisions",
+            "Agent vs. workflow handoffs",
+            "Tracing steps for debugging agent behavior"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 09: Agent Architecture & Execution Loops establishes why Agent loop: observe, plan, act & reflect and ReAct & plan-and-execute patterns matter in real professional work.",
+            "practicalConnection": "Agents are loops with tools; unbounded loops or vague goals waste tokens and cause unpredictable behavior.",
+            "applications": [
+              "Agent loop: observe, plan, act & reflect in production or applied projects",
+              "ReAct & plan-and-execute patterns in production or applied projects",
+              "System prompt, goals & constraint design in production or applied projects"
+            ],
+            "outcome": "Design a bounded, observable single-agent execution loop."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m03-i02-class-10-tool-calling-schemas-validation",
+          "orderIndex": 2,
+          "itemType": "class",
+          "title": "Class 10: Tool Calling, Schemas & Validation",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Tool/function calling lifecycle & JSON schemas",
+            "Defining strict input/output contracts per tool",
+            "Argument validation & repair strategies",
+            "Read-only vs. write tools & permission boundaries",
+            "Idempotent tool execution & confirmation steps",
+            "Parallel vs. sequential tool calls",
+            "Tool error messages that help the model recover",
+            "Testing tools with mocked and live responses"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 10: Tool Calling, Schemas & Validation establishes why Tool/function calling lifecycle & JSON schemas and Defining strict input/output contracts per tool matter in real professional work.",
+            "practicalConnection": "Tool schemas are the agent's API; weak validation leads to wrong actions and corrupt data.",
+            "applications": [
+              "Tool/function calling lifecycle & JSON schemas in production or applied projects",
+              "Defining strict input/output contracts per tool in production or applied projects",
+              "Argument validation & repair strategies in production or applied projects"
+            ],
+            "outcome": "Build validated tools an agent can call reliably inside n8n and code nodes."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m03-i03-assignment-03-tool-calling-agent-lab",
+          "orderIndex": 3,
+          "itemType": "assignment",
+          "title": "Assignment 03: Tool-Calling Agent Lab",
+          "targetDurationMinutes": 30,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Create a single agent with at least three validated tools (one read-only, one write/side-effect, one external API) including schemas, error handling and an audit log. Submit workflow/code, tool schema docs and a recorded or written test log.",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "Create a single agent with at least three validated tools (one read-only, one write/side-effect, one external API) including schemas, error handling and an audit log. Submit workflow/code, tool schema docs and a recorded or written test log.",
+            "rubric": [
+              {
+                "criterion": "Tool schema quality and validation",
+                "points": 25
+              },
+              {
+                "criterion": "Safe side-effect handling and permissions",
+                "points": 25
+              },
+              {
+                "criterion": "Error recovery and test coverage",
+                "points": 25
+              },
+              {
+                "criterion": "Traceability and documentation",
+                "points": 25
+              }
+            ]
+          }
+        },
+        {
+          "key": "m03-i04-class-11-memory-context-window-management",
+          "orderIndex": 4,
+          "itemType": "class",
+          "title": "Class 11: Memory & Context Window Management",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Short-term conversation vs. long-term memory",
+            "Context window budgeting & truncation strategies",
+            "Summarization & rolling memory windows",
+            "Vector memory vs. structured profile memory",
+            "Session IDs, user scoping & privacy boundaries",
+            "Retrieval of relevant history without noise",
+            "Memory write rules & deduplication",
+            "Resetting, correcting & expiring memory"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 11: Memory & Context Window Management establishes why Short-term conversation vs. long-term memory and Context window budgeting & truncation strategies matter in real professional work.",
+            "practicalConnection": "Memory improves personalization only when it is scoped, retrievable and bounded.",
+            "applications": [
+              "Short-term conversation vs. long-term memory in production or applied projects",
+              "Context window budgeting & truncation strategies in production or applied projects",
+              "Summarization & rolling memory windows in production or applied projects"
+            ],
+            "outcome": "Implement scoped memory that fits context limits and improves agent continuity."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m03-i05-class-12-production-integrations-agent-testing",
+          "orderIndex": 5,
+          "itemType": "class",
+          "title": "Class 12: Production Integrations & Agent Testing",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Integrating email, Slack, CRM, sheets & databases",
+            "n8n AI Agent node vs. custom orchestration",
+            "Structured output parsing & fallback handling",
+            "Prompt/tool regression test suites",
+            "Mock tools, fixtures & deterministic test runs",
+            "Tracing multi-step agent executions",
+            "Rate limits, timeouts & graceful degradation",
+            "Release checklists for agent changes"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 12: Production Integrations & Agent Testing establishes why Integrating email, Slack, CRM, sheets & databases and n8n AI Agent node vs. custom orchestration matter in real professional work.",
+            "practicalConnection": "Agents only reach production when integrations, tests and failure paths are predictable.",
+            "applications": [
+              "Integrating email, Slack, CRM, sheets & databases in production or applied projects",
+              "n8n AI Agent node vs. custom orchestration in production or applied projects",
+              "Structured output parsing & fallback handling in production or applied projects"
+            ],
+            "outcome": "Connect agents to real business systems and test them before release."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m03-i06-module-03-quiz-single-agent-engineering-tool-use",
+          "orderIndex": 6,
+          "itemType": "quiz",
+          "title": "Module 03 Quiz: Single-Agent Engineering & Tool Use",
+          "targetDurationMinutes": 20,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m03-i07-project-02-personal-assistant-with-multiple-tools-memory",
+          "orderIndex": 7,
+          "itemType": "project",
+          "title": "Project 02: Personal Assistant with Multiple Tools & Memory",
+          "targetDurationMinutes": 90,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Build a personal assistant agent with at least three tools, scoped memory, structured responses and safe confirmation for write actions. Submit workflow JSON, tool schemas, architecture notes and a demo transcript.",
+          "pluginData": null,
+          "assignment": {
+            "type": "module_project",
+            "prompt": "Build a personal assistant agent with at least three tools, scoped memory, structured responses and safe confirmation for write actions. Submit workflow JSON, tool schemas, architecture notes and a demo transcript.",
+            "rubric": [
+              {
+                "criterion": "Agent loop and tool orchestration",
+                "points": 25
+              },
+              {
+                "criterion": "Memory design and context management",
+                "points": 25
+              },
+              {
+                "criterion": "Safety and confirmation for side effects",
+                "points": 25
+              },
+              {
+                "criterion": "Testing and demo quality",
+                "points": 25
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "orderIndex": 4,
+      "title": "RAG, MCP & Multi-Agent Systems",
+      "mission": "Mission 02: Agents, RAG & Orchestration",
+      "isCareerPrep": false,
+      "learningObjectives": [
+        "Build grounded RAG pipelines with retrieval evaluation.",
+        "Connect tools through MCP and coordinate multi-agent systems."
+      ],
+      "items": [
+        {
+          "key": "m04-i01-class-13-document-ingestion-chunking-vector-search",
+          "orderIndex": 1,
+          "itemType": "class",
+          "title": "Class 13: Document Ingestion, Chunking & Vector Search",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Document sources: PDFs, docs, web pages & databases",
+            "Extraction, cleaning & metadata enrichment",
+            "Chunking strategies: fixed, semantic & recursive",
+            "Embeddings & vector similarity search",
+            "Vector stores: pgvector, Qdrant, Pinecone & in-memory",
+            "Hybrid search: keyword + vector + reranking",
+            "Metadata filters & access controls",
+            "Index refresh & document versioning"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 13: Document Ingestion, Chunking & Vector Search establishes why Document sources: PDFs, docs, web pages & databases and Extraction, cleaning & metadata enrichment matter in real professional work.",
+            "practicalConnection": "RAG quality starts with clean ingestion, sensible chunks and searchable metadata.",
+            "applications": [
+              "Document sources: PDFs, docs, web pages & databases in production or applied projects",
+              "Extraction, cleaning & metadata enrichment in production or applied projects",
+              "Chunking strategies: fixed, semantic & recursive in production or applied projects"
+            ],
+            "outcome": "Ingest documents into a searchable vector index with clean metadata."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m04-i02-class-14-ground-truth-rag-pipelines-retrieval-eval",
+          "orderIndex": 2,
+          "itemType": "class",
+          "title": "Class 14: Ground-Truth RAG Pipelines & Retrieval Eval",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Grounded answering with citations & source spans",
+            "Retrieval recall, precision & context relevance",
+            "Golden question-answer datasets",
+            "Faithfulness vs. answer relevance metrics",
+            "Retrieval failure analysis & chunk tuning",
+            "Reranking & query rewriting strategies",
+            "Hallucination detection & refusal thresholds",
+            "Automated RAG evaluation pipelines"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 14: Ground-Truth RAG Pipelines & Retrieval Eval establishes why Grounded answering with citations & source spans and Retrieval recall, precision & context relevance matter in real professional work.",
+            "practicalConnection": "RAG systems need measurable retrieval quality before users trust answers in production.",
+            "applications": [
+              "Grounded answering with citations & source spans in production or applied projects",
+              "Retrieval recall, precision & context relevance in production or applied projects",
+              "Golden question-answer datasets in production or applied projects"
+            ],
+            "outcome": "Build and evaluate a grounded RAG pipeline with retrieval and faithfulness metrics."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m04-i03-assignment-04-grounded-rag-retrieval-evaluation-lab",
+          "orderIndex": 3,
+          "itemType": "assignment",
+          "title": "Assignment 04: Grounded RAG & Retrieval Evaluation Lab",
+          "targetDurationMinutes": 30,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Build a RAG workflow over a small document set with citations, metadata filters and an evaluation set of at least 10 questions. Report retrieval and faithfulness findings plus one improvement iteration. Submit workflow, dataset and evaluation summary.",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "Build a RAG workflow over a small document set with citations, metadata filters and an evaluation set of at least 10 questions. Report retrieval and faithfulness findings plus one improvement iteration. Submit workflow, dataset and evaluation summary.",
+            "rubric": [
+              {
+                "criterion": "Ingestion, chunking and retrieval quality",
+                "points": 25
+              },
+              {
+                "criterion": "Citation grounding and refusal behavior",
+                "points": 25
+              },
+              {
+                "criterion": "Evaluation dataset and metrics",
+                "points": 25
+              },
+              {
+                "criterion": "Documented iteration from findings",
+                "points": 25
+              }
+            ]
+          }
+        },
+        {
+          "key": "m04-i04-class-15-model-context-protocol-mcp",
+          "orderIndex": 4,
+          "itemType": "class",
+          "title": "Class 15: Model Context Protocol (MCP)",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "MCP architecture: hosts, clients & servers",
+            "Tools, resources & prompt primitives",
+            "Transport options: stdio & HTTP/SSE",
+            "Designing least-privilege MCP servers",
+            "Connecting n8n agents to MCP tools",
+            "Schema design & tool discoverability",
+            "Authentication, sandboxing & rate limits",
+            "Testing MCP servers & debugging protocol calls"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 15: Model Context Protocol (MCP) establishes why MCP architecture: hosts, clients & servers and Tools, resources & prompt primitives matter in real professional work.",
+            "practicalConnection": "MCP standardizes how agents discover and call external tools across applications.",
+            "applications": [
+              "MCP architecture: hosts, clients & servers in production or applied projects",
+              "Tools, resources & prompt primitives in production or applied projects",
+              "Transport options: stdio & HTTP/SSE in production or applied projects"
+            ],
+            "outcome": "Expose or consume tools through a secure MCP server."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m04-i05-class-16-multi-agent-systems-orchestration",
+          "orderIndex": 5,
+          "itemType": "class",
+          "title": "Class 16: Multi-Agent Systems & Orchestration",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Supervisor, router & peer-to-peer agent topologies",
+            "Task decomposition & handoff contracts",
+            "Shared state vs. isolated agent context",
+            "Specialist agents with bounded tools",
+            "Conflict resolution, voting & escalation",
+            "Cost and latency control across agents",
+            "Observability for multi-agent traces",
+            "When a single agent or workflow is simpler"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 16: Multi-Agent Systems & Orchestration establishes why Supervisor, router & peer-to-peer agent topologies and Task decomposition & handoff contracts matter in real professional work.",
+            "practicalConnection": "Multi-agent systems solve complex tasks only when roles, handoffs and failure paths are explicit.",
+            "applications": [
+              "Supervisor, router & peer-to-peer agent topologies in production or applied projects",
+              "Task decomposition & handoff contracts in production or applied projects",
+              "Shared state vs. isolated agent context in production or applied projects"
+            ],
+            "outcome": "Design and orchestrate a multi-agent workflow with clear roles and guardrails."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m04-i06-module-04-quiz-rag-mcp-multi-agent-systems",
+          "orderIndex": 6,
+          "itemType": "quiz",
+          "title": "Module 04 Quiz: RAG, MCP & Multi-Agent Systems",
+          "targetDurationMinutes": 20,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m04-i07-project-03-rag-mcp-multi-agent-knowledge-orchestration-system",
+          "orderIndex": 7,
+          "itemType": "project",
+          "title": "Project 03: RAG & MCP Multi-Agent Knowledge Orchestration System",
+          "targetDurationMinutes": 90,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Build a multi-agent system that retrieves from a vector store, uses at least one MCP tool, cites sources and routes work across specialist agents with an evaluated golden dataset. Submit workflow/code, architecture diagram, MCP setup and evaluation report.",
+          "pluginData": null,
+          "assignment": {
+            "type": "module_project",
+            "prompt": "Build a multi-agent system that retrieves from a vector store, uses at least one MCP tool, cites sources and routes work across specialist agents with an evaluated golden dataset. Submit workflow/code, architecture diagram, MCP setup and evaluation report.",
+            "rubric": [
+              {
+                "criterion": "Multi-agent architecture and handoffs",
+                "points": 25
+              },
+              {
+                "criterion": "RAG grounding, citations and evaluation",
+                "points": 25
+              },
+              {
+                "criterion": "MCP tool integration and permissions",
+                "points": 25
+              },
+              {
+                "criterion": "Observability and failure handling",
+                "points": 25
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "orderIndex": 5,
+      "title": "Business Automation & AI Applications",
+      "mission": "Mission 03: Business Automation, Production & Career",
+      "isCareerPrep": false,
+      "learningObjectives": [
+        "Automate support, triage, sales and research operations.",
+        "Design voice agents and quantify business automation ROI."
+      ],
+      "items": [
+        {
+          "key": "m05-i01-class-17-support-triage-sales-workflows",
+          "orderIndex": 1,
+          "itemType": "class",
+          "title": "Class 17: Support, Triage & Sales Workflows",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Ticket intake, classification & priority routing",
+            "Knowledge-grounded support replies & escalation",
+            "Sentiment, intent & urgency detection",
+            "Lead qualification, enrichment & CRM sync",
+            "Drafting outreach, follow-ups & summaries",
+            "SLA timers, ownership & notification routing",
+            "Human approval for refunds or sensitive actions",
+            "Measuring deflection, response time & conversion"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 17: Support, Triage & Sales Workflows establishes why Ticket intake, classification & priority routing and Knowledge-grounded support replies & escalation matter in real professional work.",
+            "practicalConnection": "Support and sales teams use AI triage to cut response time while keeping high-risk decisions human.",
+            "applications": [
+              "Ticket intake, classification & priority routing in production or applied projects",
+              "Knowledge-grounded support replies & escalation in production or applied projects",
+              "Sentiment, intent & urgency detection in production or applied projects"
+            ],
+            "outcome": "Automate support triage and sales follow-up workflows with safe human handoffs."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m05-i02-class-18-web-research-extraction-enrichment",
+          "orderIndex": 2,
+          "itemType": "class",
+          "title": "Class 18: Web Research, Extraction & Enrichment",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Search APIs, sitemaps & RSS ingestion",
+            "Safe crawling, robots & rate-limit respect",
+            "HTML parsing, readability extraction & cleanup",
+            "LLM extraction into strict schemas",
+            "Entity resolution & deduplication",
+            "Enrichment from CRM, news & public sources",
+            "Source citation, confidence scoring & review",
+            "Scheduled monitoring & change detection"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 18: Web Research, Extraction & Enrichment establishes why Search APIs, sitemaps & RSS ingestion and Safe crawling, robots & rate-limit respect matter in real professional work.",
+            "practicalConnection": "Research automation turns unstructured web content into structured, verifiable business records.",
+            "applications": [
+              "Search APIs, sitemaps & RSS ingestion in production or applied projects",
+              "Safe crawling, robots & rate-limit respect in production or applied projects",
+              "HTML parsing, readability extraction & cleanup in production or applied projects"
+            ],
+            "outcome": "Build a research and extraction pipeline with grounded citations and enrichment."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m05-i03-assignment-05-business-workflow-automation-lab",
+          "orderIndex": 3,
+          "itemType": "assignment",
+          "title": "Assignment 05: Business Workflow Automation Lab",
+          "targetDurationMinutes": 30,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Automate a realistic support, triage or lead-enrichment workflow end-to-end with input validation, LLM classification/extraction, CRM or sheet updates, escalation rules and a metrics summary. Submit workflow JSON, sample records and a short before/after process map.",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "Automate a realistic support, triage or lead-enrichment workflow end-to-end with input validation, LLM classification/extraction, CRM or sheet updates, escalation rules and a metrics summary. Submit workflow JSON, sample records and a short before/after process map.",
+            "rubric": [
+              {
+                "criterion": "End-to-end process design",
+                "points": 25
+              },
+              {
+                "criterion": "Classification/extraction accuracy and validation",
+                "points": 25
+              },
+              {
+                "criterion": "Escalation and human-in-the-loop safety",
+                "points": 25
+              },
+              {
+                "criterion": "Metrics and operational documentation",
+                "points": 25
+              }
+            ]
+          }
+        },
+        {
+          "key": "m05-i04-class-19-voice-real-time-communication-agents",
+          "orderIndex": 4,
+          "itemType": "class",
+          "title": "Class 19: Voice & Real-Time Communication Agents",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Speech-to-text, text-to-speech & streaming audio",
+            "Voice agent turn-taking, barge-in & latency budgets",
+            "Real-time vs. batch voice workflows",
+            "Tool calls during live conversations",
+            "Call transcripts, summaries & CRM logging",
+            "Consent, recording policy & PII handling",
+            "Fallback to human agents & escalation",
+            "Testing voice flows with scripted scenarios"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 19: Voice & Real-Time Communication Agents establishes why Speech-to-text, text-to-speech & streaming audio and Voice agent turn-taking, barge-in & latency budgets matter in real professional work.",
+            "practicalConnection": "Voice agents must respond in real time while staying grounded and compliant on every call.",
+            "applications": [
+              "Speech-to-text, text-to-speech & streaming audio in production or applied projects",
+              "Voice agent turn-taking, barge-in & latency budgets in production or applied projects",
+              "Real-time vs. batch voice workflows in production or applied projects"
+            ],
+            "outcome": "Design a real-time voice agent flow with latency, safety and escalation controls."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m05-i05-class-20-end-to-end-business-automation-roi",
+          "orderIndex": 5,
+          "itemType": "class",
+          "title": "Class 20: End-to-End Business Automation & ROI",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Process mapping & opportunity selection",
+            "Baseline time, cost & error-rate measurement",
+            "Automation architecture across teams and tools",
+            "ROI modeling: hours saved, cost per run & payback",
+            "Change management, SOPs & operator training",
+            "Pilot design, success metrics & rollout plan",
+            "Vendor, model & infrastructure cost trade-offs",
+            "Risk register, compliance & business continuity"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 20: End-to-End Business Automation & ROI establishes why Process mapping & opportunity selection and Baseline time, cost & error-rate measurement matter in real professional work.",
+            "practicalConnection": "Business automation succeeds when ROI, ownership and operating procedures are explicit.",
+            "applications": [
+              "Process mapping & opportunity selection in production or applied projects",
+              "Baseline time, cost & error-rate measurement in production or applied projects",
+              "Automation architecture across teams and tools in production or applied projects"
+            ],
+            "outcome": "Quantify automation ROI and plan a safe production rollout."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m05-i06-module-05-quiz-business-automation-ai-applications",
+          "orderIndex": 6,
+          "itemType": "quiz",
+          "title": "Module 05 Quiz: Business Automation & AI Applications",
+          "targetDurationMinutes": 20,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m05-i07-project-04-ai-powered-business-operations-automation-system",
+          "orderIndex": 7,
+          "itemType": "project",
+          "title": "Project 04: AI-Powered Business Operations Automation System",
+          "targetDurationMinutes": 90,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Deliver an end-to-end business operations automation combining intake, AI classification/extraction, tool integrations, human approval, reporting and an ROI model. Submit architecture, workflow files, sample runs and an operations handover.",
+          "pluginData": null,
+          "assignment": {
+            "type": "module_project",
+            "prompt": "Deliver an end-to-end business operations automation combining intake, AI classification/extraction, tool integrations, human approval, reporting and an ROI model. Submit architecture, workflow files, sample runs and an operations handover.",
+            "rubric": [
+              {
+                "criterion": "Process architecture and integration quality",
+                "points": 25
+              },
+              {
+                "criterion": "LLM reliability and human gates",
+                "points": 25
+              },
+              {
+                "criterion": "Reporting, monitoring and ROI analysis",
+                "points": 25
+              },
+              {
+                "criterion": "Handover documentation and demo",
+                "points": 25
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "orderIndex": 6,
+      "title": "Deployment, Security, Evals & Career Finale",
+      "mission": "Mission 03: Business Automation, Production & Career",
+      "isCareerPrep": true,
+      "learningObjectives": [
+        "Deploy n8n and AI services securely with observability and evals.",
+        "Defend the capstone, assemble a portfolio and prepare for AI roles or research."
+      ],
+      "items": [
+        {
+          "key": "m06-i01-class-21-self-hosting-docker-production-config",
+          "orderIndex": 1,
+          "itemType": "class",
+          "title": "Class 21: Self-Hosting, Docker & Production Config",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Docker Compose for n8n & vector stores",
+            "VPS/Nginx/Caddy/SSL/volumes",
+            "Secrets & API key rotation",
+            "JSON backups & health checks",
+            "Environment variables & production profiles",
+            "Reverse proxy routing & HTTPS certificates",
+            "Persistent storage & volume backup strategy",
+            "Zero-downtime updates & rollback planning"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 21: Self-Hosting, Docker & Production Config establishes why Docker Compose for n8n & vector stores and VPS/Nginx/Caddy/SSL/volumes matter in real professional work.",
+            "practicalConnection": "Self-hosted n8n production deployments need reproducible containers, TLS, secrets hygiene and tested backups.",
+            "applications": [
+              "Docker Compose for n8n & vector stores in production or applied projects",
+              "VPS/Nginx/Caddy/SSL/volumes in production or applied projects",
+              "Secrets & API key rotation in production or applied projects"
+            ],
+            "outcome": "Deploy a hardened, backed-up n8n stack with Docker Compose and a reverse proxy."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m06-i02-class-22-security-guardrails-prompt-defense",
+          "orderIndex": 2,
+          "itemType": "class",
+          "title": "Class 22: Security, Guardrails & Prompt Defense",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Direct/indirect prompt injection",
+            "Tool sandboxing & least-privilege scopes",
+            "PII detection/redaction",
+            "I/O guardrails",
+            "Jailbreak & data exfiltration defenses",
+            "Allowlisted tools & human approval gates",
+            "Secrets isolation & credential scoping",
+            "Audit logging, incident response & red-team tests"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 22: Security, Guardrails & Prompt Defense establishes why Direct/indirect prompt injection and Tool sandboxing & least-privilege scopes matter in real professional work.",
+            "practicalConnection": "AI automation touches real customer data and internal tools, so guardrails and least privilege are essential.",
+            "applications": [
+              "Direct/indirect prompt injection in production or applied projects",
+              "Tool sandboxing & least-privilege scopes in production or applied projects",
+              "PII detection/redaction in production or applied projects"
+            ],
+            "outcome": "Threat-model an agent workflow and implement layered input, tool and output defenses."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m06-i03-class-23-observability-evals-cost-optimization",
+          "orderIndex": 3,
+          "itemType": "class",
+          "title": "Class 23: Observability, Evals & Cost Optimization",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Structured logging & latency tracing",
+            "Golden eval datasets",
+            "Automated hallucination & LLM-as-a-Judge pipelines",
+            "Model tiering/routing",
+            "Prompt caching & token budgets",
+            "Cost-per-run & margin monitoring",
+            "Regression gates before deployment",
+            "Alerting, SLO dashboards & incident review"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 23: Observability, Evals & Cost Optimization establishes why Structured logging & latency tracing and Golden eval datasets matter in real professional work.",
+            "practicalConnection": "Without evals, tracing and cost controls, AI agents silently drift, degrade or burn budget.",
+            "applications": [
+              "Structured logging & latency tracing in production or applied projects",
+              "Golden eval datasets in production or applied projects",
+              "Automated hallucination & LLM-as-a-Judge pipelines in production or applied projects"
+            ],
+            "outcome": "Instrument an AI workflow with traces, automated evals and cost-aware model routing."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m06-i04-class-24-capstone-demo-portfolio-career-research-prep",
+          "orderIndex": 4,
+          "itemType": "class",
+          "title": "Class 24: Capstone Demo, Portfolio & Career/Research Prep",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Capstone architecture defense & trade-off walkthrough",
+            "GitHub repository polish & workflow case studies",
+            "Resume, LinkedIn & ATS keyword optimization",
+            "Behavioral, system design & AI engineering interview prep",
+            "Optional research track: literature review & evaluation design",
+            "Optional study abroad track: portfolio, SOP & applications",
+            "Mock interview practice with Professor Tou Live Voice",
+            "30-day post-course roadmap & ongoing learning habits"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 24: Capstone Demo, Portfolio & Career/Research Prep establishes why Capstone architecture defense & trade-off walkthrough and GitHub repository polish & workflow case studies matter in real professional work.",
+            "practicalConnection": "Candidates who present clear architecture stories, measurable evals and polished case studies stand out in AI automation roles and research applications.",
+            "applications": [
+              "Capstone architecture defense & trade-off walkthrough in production or applied projects",
+              "GitHub repository polish & workflow case studies in production or applied projects",
+              "Resume, LinkedIn & ATS keyword optimization in production or applied projects"
+            ],
+            "outcome": "Present the capstone, publish portfolio case studies and prepare for AI engineering interviews or research/study-abroad applications."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m06-i05-module-06-quiz-deployment-security-evals-career-finale",
+          "orderIndex": 5,
+          "itemType": "quiz",
+          "title": "Module 06 Quiz: Deployment, Security, Evals & Career Finale",
+          "targetDurationMinutes": 20,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m06-i06-project-05-ai-customer-support-agent",
+          "orderIndex": 6,
+          "itemType": "capstone",
+          "title": "Project 05: AI Customer Support Agent",
+          "targetDurationMinutes": 120,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Build and deploy a production-ready AI customer support agent with knowledge-grounded RAG, tool integrations, ticket triage/escalation, guardrails, human handoff, observability, automated evals, cost controls and documentation. Submit repository/workflow files, live demo, architecture diagram and evaluation/cost report.",
+          "pluginData": null,
+          "assignment": {
+            "type": "final_capstone",
+            "prompt": "Build and deploy a production-ready AI customer support agent with knowledge-grounded RAG, tool integrations, ticket triage/escalation, guardrails, human handoff, observability, automated evals, cost controls and documentation. Submit repository/workflow files, live demo, architecture diagram and evaluation/cost report.",
+            "rubric": [
+              {
+                "criterion": "Production architecture and deployment",
+                "points": 20
+              },
+              {
+                "criterion": "RAG accuracy, citations and eval results",
+                "points": 20
+              },
+              {
+                "criterion": "Security, guardrails and escalation UX",
+                "points": 20
+              },
+              {
+                "criterion": "Observability, cost optimization and documentation",
+                "points": 20
+              },
+              {
+                "criterion": "Demo and architecture defense",
+                "points": 20
+              }
+            ]
+          }
+        },
+        {
+          "key": "m06-i07-mock-interview-professor-tou-live-voice",
+          "orderIndex": 7,
+          "itemType": "mock_interview",
+          "title": "MOCK INTERVIEW: Professor Tou Live Voice",
+          "targetDurationMinutes": 30,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Defend your AI Customer Support Agent capstone in a live mock interview with Professor Tou Live Voice: walk through architecture, data contracts, RAG evaluation, security guardrails, cost controls, incident handling and business ROI.",
+          "pluginData": null,
+          "assignment": null
+        }
+      ]
+    }
+  ]
+}

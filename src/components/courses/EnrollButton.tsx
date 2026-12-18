@@ -8,14 +8,19 @@ import { authClient } from "@/lib/auth-client";
 export interface EnrollButtonProps {
   slug: string;
   enrolled?: boolean;
+  slotsFull?: boolean;
   enrolledLabel?: string;
   compact?: boolean;
   className?: string;
 }
 
+const MAX_ACTIVE_COURSES_MESSAGE =
+  "You already have 3 active courses. Complete or finish one course before enrolling in another.";
+
 export function EnrollButton({
   slug,
   enrolled = false,
+  slotsFull = false,
   enrolledLabel = "Continue",
   compact = false,
   className = "",
@@ -51,6 +56,20 @@ export function EnrollButton({
         signInToEnroll();
         return;
       }
+      if (slotsFull) {
+        const checkResponse = await fetch(`/api/courses/${encodeURIComponent(slug)}/enroll`, {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+        });
+        const checkPayload = await checkResponse.json().catch(() => null);
+        if (!checkResponse.ok) {
+          setError(checkPayload?.error?.message ?? MAX_ACTIVE_COURSES_MESSAGE);
+          return;
+        }
+        router.push(`/courses/${encodeURIComponent(slug)}`);
+        router.refresh();
+        return;
+      }
       const response = await fetch(`/api/courses/${encodeURIComponent(slug)}/enroll`, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
@@ -67,14 +86,14 @@ export function EnrollButton({
       router.push(`/courses/${encodeURIComponent(slug)}`);
       router.refresh();
     } catch {
-      setError("Enrollment could not be completed. Please try again.");
+      setError(slotsFull ? MAX_ACTIVE_COURSES_MESSAGE : "Enrollment could not be completed. Please try again.");
     } finally {
       setBusy(false);
     }
   }
 
   return (
-    <span className="inline-flex flex-col items-start gap-1">
+    <span className={`inline-flex max-w-full flex-col gap-1.5 ${className.includes("w-full") ? "w-full items-stretch" : "items-start"}`}>
       <button
         type="button"
         onClick={() => void enroll()}
@@ -83,7 +102,14 @@ export function EnrollButton({
       >
         {busy ? "Enrolling…" : "Enroll Now"}
       </button>
-      {error && <span role="alert" className="text-[0.7rem] text-amber-300">{error}</span>}
+      {error && (
+        <span
+          role="alert"
+          className="max-w-xs rounded-lg border border-amber-500/40 bg-amber-950/40 px-2.5 py-1.5 text-[0.72rem] leading-snug text-amber-200"
+        >
+          {error}
+        </span>
+      )}
     </span>
   );
 }

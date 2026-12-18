@@ -3,6 +3,7 @@ import { sql } from "drizzle-orm";
 import { boolean, check, index, integer, jsonb, pgTable, real, text, timestamp, uniqueIndex } from "drizzle-orm/pg-core";
 import { user } from "./auth";
 import { categories, itemTypes, missionTracks, requestModes, requestStatuses, videoStatuses } from "./domains";
+import type { ReadingResource } from "../../lib/reading-resources";
 
 interface LearningInsights {
   whyLearn: string;
@@ -86,6 +87,7 @@ export const moduleItems = pgTable("module_items", {
   learningInsights: jsonb("learning_insights").$type<LearningInsights>(),
   instructionMarkdown: text("instruction_markdown"),
   pluginData: jsonb("plugin_data"),
+  readingResources: jsonb("reading_resources").$type<ReadingResource[]>().notNull().default([]),
   sourcing: jsonb("sourcing").$type<Record<string, unknown>>(),
 }, (t) => [
   uniqueIndex("module_items_key").on(t.moduleId, t.orderIndex),

@@ -1,7 +1,14 @@
-import { requirePageAccess } from "@/server/auth-guards";
 import type { ReactNode } from "react";
+import { PublicNavbar } from "@/components/layout/PublicNavbar";
+import { requirePageAccess } from "@/server/auth-guards";
+import "../(public)/public.css";
 
 export default async function Layout({ children }: { children: ReactNode }) {
   await requirePageAccess(true);
-  return children;
+  return (
+    <div className="public-site min-h-screen">
+      <PublicNavbar />
+      {children}
+    </div>
+  );
 }

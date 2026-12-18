@@ -1,0 +1,2087 @@
+{
+  "courseCode": "PL-LC-201",
+  "quizzes": [
+    {
+      "itemKey": "m01-i05-arrays-hashing-two-pointers-sliding-window-checkpoint",
+      "moduleOrder": 1,
+      "itemOrder": 5,
+      "title": "Arrays, Hashing, Two Pointers & Sliding Window checkpoint",
+      "passThreshold": 90,
+      "questions": [
+        {
+          "id": "79d388b3fecb99ec-1",
+          "prompt": "Which option best matches “Grouping elements by frequency index 1..n to extract top-k frequent items in O(n) time”?",
+          "options": [
+            "Deduplication After Sorting",
+            "Bucket Sort Top-K",
+            "Character Index Window",
+            "Product Except Self"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “Bucket Sort Top-K” is “Grouping elements by frequency index 1..n to extract top-k frequent items in O(n) time”.",
+          "skill": "foundation",
+          "topic": "Bucket Sort Top-K",
+          "objective": "Recognize the prerequisite concept Bucket Sort Top-K.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "79d388b3fecb99ec-2",
+          "prompt": "Which option best matches “Skipping adjacent identical values in 3Sum to avoid duplicate triplets in O(1) extra space”?",
+          "options": [
+            "Monotonic Window Property",
+            "Product Except Self",
+            "Deduplication After Sorting",
+            "Bucket Sort Top-K"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “Deduplication After Sorting” is “Skipping adjacent identical values in 3Sum to avoid duplicate triplets in O(1) extra space”.",
+          "skill": "foundation",
+          "topic": "Deduplication After Sorting",
+          "objective": "Recognize the prerequisite concept Deduplication After Sorting.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "79d388b3fecb99ec-3",
+          "prompt": "Which option best matches “Using non-negative values or window counts so shrinking left strictly restores validity”?",
+          "options": [
+            "Character Index Window",
+            "Bucket Sort Top-K",
+            "Deduplication After Sorting",
+            "Monotonic Window Property"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “Monotonic Window Property” is “Using non-negative values or window counts so shrinking left strictly restores validity”.",
+          "skill": "foundation",
+          "topic": "Monotonic Window Property",
+          "objective": "Recognize the prerequisite concept Monotonic Window Property.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "79d388b3fecb99ec-4",
+          "prompt": "Which option best matches “Jumping the left pointer past the last seen position of a repeating character”?",
+          "options": [
+            "Character Index Window",
+            "Product Except Self",
+            "Deduplication After Sorting",
+            "Monotonic Window Property"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “Character Index Window” is “Jumping the left pointer past the last seen position of a repeating character”.",
+          "skill": "foundation",
+          "topic": "Character Index Window",
+          "objective": "Recognize the prerequisite concept Character Index Window.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "79d388b3fecb99ec-5",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “Storing seen values in O(1) expected time to check target - x in a single pass”",
+          "options": [
+            "Frequency Counter",
+            "Hash Map Complement Lookup",
+            "Opposite-Ends Two Pointers",
+            "Variable Sliding Window"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “Hash Map Complement Lookup” is “Storing seen values in O(1) expected time to check target - x in a single pass”.",
+          "skill": "concept",
+          "topic": "Hash Map Complement Lookup",
+          "objective": "Distinguish Hash Map Complement Lookup from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "79d388b3fecb99ec-6",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “Counting character or element occurrences to compare anagrams or find top-k items”",
+          "options": [
+            "Prefix Sum Array",
+            "Variable Sliding Window",
+            "Frequency Counter",
+            "Hash Map Complement Lookup"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “Frequency Counter” is “Counting character or element occurrences to compare anagrams or find top-k items”.",
+          "skill": "concept",
+          "topic": "Frequency Counter",
+          "objective": "Distinguish Frequency Counter from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "79d388b3fecb99ec-7",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “Precomputing cumulative sums so any subarray range sum answers in O(1) time”",
+          "options": [
+            "Opposite-Ends Two Pointers",
+            "Hash Map Complement Lookup",
+            "Frequency Counter",
+            "Prefix Sum Array"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “Prefix Sum Array” is “Precomputing cumulative sums so any subarray range sum answers in O(1) time”.",
+          "skill": "concept",
+          "topic": "Prefix Sum Array",
+          "objective": "Distinguish Prefix Sum Array from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "79d388b3fecb99ec-8",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “Moving left and right indices inward on sorted or symmetric sequences in O(n) time”",
+          "options": [
+            "Opposite-Ends Two Pointers",
+            "Variable Sliding Window",
+            "Frequency Counter",
+            "Prefix Sum Array"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “Opposite-Ends Two Pointers” is “Moving left and right indices inward on sorted or symmetric sequences in O(n) time”.",
+          "skill": "concept",
+          "topic": "Opposite-Ends Two Pointers",
+          "objective": "Distinguish Opposite-Ends Two Pointers from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "79d388b3fecb99ec-9",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “Expanding right and shrinking left while maintaining a constraint over contiguous elements”",
+          "options": [
+            "Hash Map Complement Lookup",
+            "Variable Sliding Window",
+            "Prefix Sum Array",
+            "Opposite-Ends Two Pointers"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “Variable Sliding Window” is “Expanding right and shrinking left while maintaining a constraint over contiguous elements”.",
+          "skill": "concept",
+          "topic": "Variable Sliding Window",
+          "objective": "Distinguish Variable Sliding Window from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "79d388b3fecb99ec-10",
+          "prompt": "Find two indices adding up to target in an unsorted array in O(n) time. Which option fits?",
+          "options": [
+            "Frequency Counter",
+            "Opposite-Ends Two Pointers",
+            "Hash Map Complement Lookup",
+            "Variable Sliding Window"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “Hash Map Complement Lookup” is “Storing seen values in O(1) expected time to check target - x in a single pass”.",
+          "skill": "application",
+          "topic": "Hash Map Complement Lookup",
+          "objective": "Identify when to apply Hash Map Complement Lookup in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "79d388b3fecb99ec-11",
+          "prompt": "Group a list of strings that are permutations of each other. Which option fits?",
+          "options": [
+            "Prefix Sum Array",
+            "Variable Sliding Window",
+            "Hash Map Complement Lookup",
+            "Frequency Counter"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “Frequency Counter” is “Counting character or element occurrences to compare anagrams or find top-k items”.",
+          "skill": "application",
+          "topic": "Frequency Counter",
+          "objective": "Identify when to apply Frequency Counter in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "79d388b3fecb99ec-12",
+          "prompt": "Find the length of the longest substring with no repeating characters. Which option fits?",
+          "options": [
+            "Prefix Sum Array",
+            "Opposite-Ends Two Pointers",
+            "Hash Map Complement Lookup",
+            "Frequency Counter"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “Prefix Sum Array” is “Precomputing cumulative sums so any subarray range sum answers in O(1) time”.",
+          "skill": "application",
+          "topic": "Prefix Sum Array",
+          "objective": "Identify when to apply Prefix Sum Array in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "79d388b3fecb99ec-13",
+          "prompt": "Check if an alphanumeric string reads the same forward and backward using O(1) extra space. Which option fits?",
+          "options": [
+            "Variable Sliding Window",
+            "Opposite-Ends Two Pointers",
+            "Frequency Counter",
+            "Prefix Sum Array"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “Opposite-Ends Two Pointers” is “Moving left and right indices inward on sorted or symmetric sequences in O(n) time”.",
+          "skill": "application",
+          "topic": "Opposite-Ends Two Pointers",
+          "objective": "Identify when to apply Opposite-Ends Two Pointers in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "79d388b3fecb99ec-14",
+          "prompt": "Find all unique triplets summing to zero in an integer array. Which option fits?",
+          "options": [
+            "Hash Map Complement Lookup",
+            "Prefix Sum Array",
+            "Variable Sliding Window",
+            "Opposite-Ends Two Pointers"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “Variable Sliding Window” is “Expanding right and shrinking left while maintaining a constraint over contiguous elements”.",
+          "skill": "application",
+          "topic": "Variable Sliding Window",
+          "objective": "Identify when to apply Variable Sliding Window in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "79d388b3fecb99ec-15",
+          "prompt": "Hash tables provide O(1) amortized lookup at the expense of O(n) space. Which option fits?",
+          "options": [
+            "Deduplication After Sorting",
+            "Character Index Window",
+            "Product Except Self",
+            "Bucket Sort Top-K"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “Bucket Sort Top-K” is “Grouping elements by frequency index 1..n to extract top-k frequent items in O(n) time”.",
+          "skill": "scenario",
+          "topic": "Bucket Sort Top-K",
+          "objective": "Identify when to apply Bucket Sort Top-K in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "79d388b3fecb99ec-16",
+          "prompt": "Sorting takes O(n log n) time and unlocks two-pointer scans. Which option fits?",
+          "options": [
+            "Deduplication After Sorting",
+            "Monotonic Window Property",
+            "Product Except Self",
+            "Bucket Sort Top-K"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “Deduplication After Sorting” is “Skipping adjacent identical values in 3Sum to avoid duplicate triplets in O(1) extra space”.",
+          "skill": "scenario",
+          "topic": "Deduplication After Sorting",
+          "objective": "Identify when to apply Deduplication After Sorting in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "79d388b3fecb99ec-17",
+          "prompt": "Contiguous subarray questions signal sliding window or prefix sum patterns. Which option fits?",
+          "options": [
+            "Character Index Window",
+            "Monotonic Window Property",
+            "Bucket Sort Top-K",
+            "Deduplication After Sorting"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “Monotonic Window Property” is “Using non-negative values or window counts so shrinking left strictly restores validity”.",
+          "skill": "scenario",
+          "topic": "Monotonic Window Property",
+          "objective": "Identify when to apply Monotonic Window Property in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "79d388b3fecb99ec-18",
+          "prompt": "Loop invariants guarantee when the left pointer can safely advance. Which option fits?",
+          "options": [
+            "Product Except Self",
+            "Deduplication After Sorting",
+            "Character Index Window",
+            "Monotonic Window Property"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “Character Index Window” is “Jumping the left pointer past the last seen position of a repeating character”.",
+          "skill": "scenario",
+          "topic": "Character Index Window",
+          "objective": "Identify when to apply Character Index Window in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "79d388b3fecb99ec-19",
+          "prompt": "In 'Longest Substring Without Repeating Characters', the window currently covers [L..R] and s[R+1] already appeared at index idx >= L. Where should L move for O(n) time?",
+          "options": [
+            "Reset L = 0 and restart scanning from R + 1",
+            "Set L = idx + 1 directly and update the last-seen index of s[R+1]",
+            "Increment L by 1 without checking where the duplicate occurred"
+          ],
+          "correctIndex": 1,
+          "explanation": "Jumping L directly to idx + 1 maintains a valid duplicate-free window in one O(n) pass.",
+          "skill": "advanced",
+          "topic": "Hashing & Frequency Maps",
+          "objective": "Apply Hashing & Frequency Maps in a new situation and justify the result.",
+          "draft": true,
+          "difficulty": "advanced"
+        },
+        {
+          "id": "79d388b3fecb99ec-20",
+          "prompt": "Return the k most frequent integers in better than O(n log n) time.",
+          "options": [
+            "Find the maximum single buy-sell stock profit in one chronological scan.",
+            "Check if an array contains any duplicate value in linear time.",
+            "Determine whether two strings contain identical character multiplicities."
+          ],
+          "correctIndex": 2,
+          "explanation": "Find two elements summing to target in an already sorted 1-indexed array with O(1) space.",
+          "skill": "advanced",
+          "topic": "Pointers & Sliding Windows",
+          "objective": "Apply Pointers & Sliding Windows in a new situation and justify the result.",
+          "draft": true,
+          "difficulty": "advanced"
+        }
+      ]
+    },
+    {
+      "itemKey": "m02-i08-stack-binary-search-linked-lists-checkpoint",
+      "moduleOrder": 2,
+      "itemOrder": 8,
+      "title": "Stack, Binary Search & Linked Lists checkpoint",
+      "passThreshold": 90,
+      "questions": [
+        {
+          "id": "511047d4ca1c5c68-1",
+          "prompt": "Which option best matches “Using slow (1-step) and fast (2-step) pointers to detect cycles in O(1) space”?",
+          "options": [
+            "Dummy Head Node",
+            "Floyd Cycle Detection",
+            "Doubly Linked List + Hash Map",
+            "Overflow-Safe Midpoint"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “Floyd Cycle Detection” is “Using slow (1-step) and fast (2-step) pointers to detect cycles in O(1) space”.",
+          "skill": "foundation",
+          "topic": "Floyd Cycle Detection",
+          "objective": "Recognize the prerequisite concept Floyd Cycle Detection.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "511047d4ca1c5c68-2",
+          "prompt": "Which option best matches “Prepending a sentinel node to simplify head deletions, merges, and boundary checks”?",
+          "options": [
+            "In-Place List Reversal",
+            "Overflow-Safe Midpoint",
+            "Dummy Head Node",
+            "Floyd Cycle Detection"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “Dummy Head Node” is “Prepending a sentinel node to simplify head deletions, merges, and boundary checks”.",
+          "skill": "foundation",
+          "topic": "Dummy Head Node",
+          "objective": "Recognize the prerequisite concept Dummy Head Node.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "511047d4ca1c5c68-3",
+          "prompt": "Which option best matches “Flipping next pointers via prev/curr/next references in O(n) time and O(1) space”?",
+          "options": [
+            "Doubly Linked List + Hash Map",
+            "Floyd Cycle Detection",
+            "Dummy Head Node",
+            "In-Place List Reversal"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “In-Place List Reversal” is “Flipping next pointers via prev/curr/next references in O(n) time and O(1) space”.",
+          "skill": "foundation",
+          "topic": "In-Place List Reversal",
+          "objective": "Recognize the prerequisite concept In-Place List Reversal.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "511047d4ca1c5c68-4",
+          "prompt": "Which option best matches “Combining O(1) node removal/move-to-front with O(1) key lookup for LRU Cache”?",
+          "options": [
+            "Doubly Linked List + Hash Map",
+            "Overflow-Safe Midpoint",
+            "Dummy Head Node",
+            "In-Place List Reversal"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “Doubly Linked List + Hash Map” is “Combining O(1) node removal/move-to-front with O(1) key lookup for LRU Cache”.",
+          "skill": "foundation",
+          "topic": "Doubly Linked List + Hash Map",
+          "objective": "Recognize the prerequisite concept Doubly Linked List + Hash Map.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "511047d4ca1c5c68-5",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “Keeping stack elements ordered so the next warmer/greater element resolves popped indices in O(1) amortized time”",
+          "options": [
+            "Bracket Matching Stack",
+            "Monotonic Decreasing Stack",
+            "Binary Search on Answer",
+            "Rotated Array Pivot Check"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “Monotonic Decreasing Stack” is “Keeping stack elements ordered so the next warmer/greater element resolves popped indices in O(1) amortized time”.",
+          "skill": "concept",
+          "topic": "Monotonic Decreasing Stack",
+          "objective": "Distinguish Monotonic Decreasing Stack from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "511047d4ca1c5c68-6",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “Pushing expected closing symbols or openers to validate nested scopes in LIFO order”",
+          "options": [
+            "Min Stack Design",
+            "Rotated Array Pivot Check",
+            "Bracket Matching Stack",
+            "Monotonic Decreasing Stack"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “Bracket Matching Stack” is “Pushing expected closing symbols or openers to validate nested scopes in LIFO order”.",
+          "skill": "concept",
+          "topic": "Bracket Matching Stack",
+          "objective": "Distinguish Bracket Matching Stack from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "511047d4ca1c5c68-7",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “Storing paired running minimums alongside values so getMin executes in O(1) time”",
+          "options": [
+            "Binary Search on Answer",
+            "Monotonic Decreasing Stack",
+            "Bracket Matching Stack",
+            "Min Stack Design"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “Min Stack Design” is “Storing paired running minimums alongside values so getMin executes in O(1) time”.",
+          "skill": "concept",
+          "topic": "Min Stack Design",
+          "objective": "Distinguish Min Stack Design from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "511047d4ca1c5c68-8",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “Binary searching a monotonic feasibility range such as minimum eating speed k”",
+          "options": [
+            "Binary Search on Answer",
+            "Rotated Array Pivot Check",
+            "Bracket Matching Stack",
+            "Min Stack Design"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “Binary Search on Answer” is “Binary searching a monotonic feasibility range such as minimum eating speed k”.",
+          "skill": "concept",
+          "topic": "Binary Search on Answer",
+          "objective": "Distinguish Binary Search on Answer from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "511047d4ca1c5c68-9",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “Identifying which half [left..mid] or [mid..right] is sorted before narrowing bounds”",
+          "options": [
+            "Monotonic Decreasing Stack",
+            "Rotated Array Pivot Check",
+            "Min Stack Design",
+            "Binary Search on Answer"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “Rotated Array Pivot Check” is “Identifying which half [left..mid] or [mid..right] is sorted before narrowing bounds”.",
+          "skill": "concept",
+          "topic": "Rotated Array Pivot Check",
+          "objective": "Distinguish Rotated Array Pivot Check from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "511047d4ca1c5c68-10",
+          "prompt": "For each day's temperature, find how many days you must wait for a warmer temperature. Which option fits?",
+          "options": [
+            "Bracket Matching Stack",
+            "Binary Search on Answer",
+            "Monotonic Decreasing Stack",
+            "Rotated Array Pivot Check"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “Monotonic Decreasing Stack” is “Keeping stack elements ordered so the next warmer/greater element resolves popped indices in O(1) amortized time”.",
+          "skill": "application",
+          "topic": "Monotonic Decreasing Stack",
+          "objective": "Identify when to apply Monotonic Decreasing Stack in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "511047d4ca1c5c68-11",
+          "prompt": "Find the minimum integer banana-eating speed k so all piles finish within h hours. Which option fits?",
+          "options": [
+            "Min Stack Design",
+            "Rotated Array Pivot Check",
+            "Monotonic Decreasing Stack",
+            "Bracket Matching Stack"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “Bracket Matching Stack” is “Pushing expected closing symbols or openers to validate nested scopes in LIFO order”.",
+          "skill": "application",
+          "topic": "Bracket Matching Stack",
+          "objective": "Identify when to apply Bracket Matching Stack in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "511047d4ca1c5c68-12",
+          "prompt": "Design a data structure supporting O(1) get and O(1) put with least-recently-used eviction. Which option fits?",
+          "options": [
+            "Min Stack Design",
+            "Binary Search on Answer",
+            "Monotonic Decreasing Stack",
+            "Bracket Matching Stack"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “Min Stack Design” is “Storing paired running minimums alongside values so getMin executes in O(1) time”.",
+          "skill": "application",
+          "topic": "Min Stack Design",
+          "objective": "Identify when to apply Min Stack Design in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "511047d4ca1c5c68-13",
+          "prompt": "Remove the nth node from the end of a singly linked list in one pass. Which option fits?",
+          "options": [
+            "Rotated Array Pivot Check",
+            "Binary Search on Answer",
+            "Bracket Matching Stack",
+            "Min Stack Design"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “Binary Search on Answer” is “Binary searching a monotonic feasibility range such as minimum eating speed k”.",
+          "skill": "application",
+          "topic": "Binary Search on Answer",
+          "objective": "Identify when to apply Binary Search on Answer in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "511047d4ca1c5c68-14",
+          "prompt": "Find the minimum element in a rotated sorted array with distinct elements in O(log n) time. Which option fits?",
+          "options": [
+            "Monotonic Decreasing Stack",
+            "Min Stack Design",
+            "Rotated Array Pivot Check",
+            "Binary Search on Answer"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “Rotated Array Pivot Check” is “Identifying which half [left..mid] or [mid..right] is sorted before narrowing bounds”.",
+          "skill": "application",
+          "topic": "Rotated Array Pivot Check",
+          "objective": "Identify when to apply Rotated Array Pivot Check in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "511047d4ca1c5c68-15",
+          "prompt": "Two pointers extend naturally into fast-and-slow linked-list traversal. Which option fits?",
+          "options": [
+            "Dummy Head Node",
+            "Doubly Linked List + Hash Map",
+            "Overflow-Safe Midpoint",
+            "Floyd Cycle Detection"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “Floyd Cycle Detection” is “Using slow (1-step) and fast (2-step) pointers to detect cycles in O(1) space”.",
+          "skill": "scenario",
+          "topic": "Floyd Cycle Detection",
+          "objective": "Identify when to apply Floyd Cycle Detection in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "511047d4ca1c5c68-16",
+          "prompt": "Hash maps combine with doubly linked lists to power O(1) cache operations. Which option fits?",
+          "options": [
+            "Dummy Head Node",
+            "In-Place List Reversal",
+            "Overflow-Safe Midpoint",
+            "Floyd Cycle Detection"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “Dummy Head Node” is “Prepending a sentinel node to simplify head deletions, merges, and boundary checks”.",
+          "skill": "scenario",
+          "topic": "Dummy Head Node",
+          "objective": "Identify when to apply Dummy Head Node in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "511047d4ca1c5c68-17",
+          "prompt": "Sorted order or monotonic predicate feasibility enables O(log n) binary search. Which option fits?",
+          "options": [
+            "Doubly Linked List + Hash Map",
+            "In-Place List Reversal",
+            "Floyd Cycle Detection",
+            "Dummy Head Node"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “In-Place List Reversal” is “Flipping next pointers via prev/curr/next references in O(n) time and O(1) space”.",
+          "skill": "scenario",
+          "topic": "In-Place List Reversal",
+          "objective": "Identify when to apply In-Place List Reversal in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "511047d4ca1c5c68-18",
+          "prompt": "Amortized O(n) holds when each element enters and leaves a stack at most once. Which option fits?",
+          "options": [
+            "Overflow-Safe Midpoint",
+            "Dummy Head Node",
+            "Doubly Linked List + Hash Map",
+            "In-Place List Reversal"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “Doubly Linked List + Hash Map” is “Combining O(1) node removal/move-to-front with O(1) key lookup for LRU Cache”.",
+          "skill": "scenario",
+          "topic": "Doubly Linked List + Hash Map",
+          "objective": "Identify when to apply Doubly Linked List + Hash Map in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "511047d4ca1c5c68-19",
+          "prompt": "To achieve O(1) average time for both get(key) and put(key, value) in an LRU Cache, which combination of data structures works together?",
+          "options": [
+            "A Hash Map from key to node reference paired with a Doubly Linked List ordered by recency",
+            "A Min-Heap keyed by timestamp paired with a singly linked list",
+            "A Binary Search Tree ordered by key paired with an array stack"
+          ],
+          "correctIndex": 0,
+          "explanation": "The Hash Map gives O(1) lookup while the Doubly Linked List enables O(1) unlink and move-to-front.",
+          "skill": "advanced",
+          "topic": "Monotonic Stack & Binary Search",
+          "objective": "Apply Monotonic Stack & Binary Search in a new situation and justify the result.",
+          "draft": true,
+          "difficulty": "advanced"
+        },
+        {
+          "id": "511047d4ca1c5c68-20",
+          "prompt": "Evaluate an arithmetic expression written in Reverse Polish Notation.",
+          "options": [
+            "Find the largest rectangular area in a histogram using a monotonic stack.",
+            "Determine whether a linked list contains a cycle using O(1) auxiliary memory.",
+            "Search a target inside a row-sorted and column-sorted 2D matrix in O(log(m*n)) time."
+          ],
+          "correctIndex": 1,
+          "explanation": "Merge two sorted linked lists cleanly without special-casing an empty initial head.",
+          "skill": "advanced",
+          "topic": "Linked Lists & LRU Cache",
+          "objective": "Apply Linked Lists & LRU Cache in a new situation and justify the result.",
+          "draft": true,
+          "difficulty": "advanced"
+        }
+      ]
+    },
+    {
+      "itemKey": "m03-i05-trees-tries-heaps-priority-queues-checkpoint",
+      "moduleOrder": 3,
+      "itemOrder": 5,
+      "title": "Trees, Tries & Heaps / Priority Queues checkpoint",
+      "passThreshold": 90,
+      "questions": [
+        {
+          "id": "97aff2b6bf94cdab-1",
+          "prompt": "Which option best matches “Maintaining the k largest stream elements by evicting the root whenever heap size exceeds k”?",
+          "options": [
+            "Two-Heap Running Median",
+            "Tree Symmetry / Inversion",
+            "Heapify Complexity",
+            "K-Sized Min-Heap"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “K-Sized Min-Heap” is “Maintaining the k largest stream elements by evicting the root whenever heap size exceeds k”.",
+          "skill": "foundation",
+          "topic": "K-Sized Min-Heap",
+          "objective": "Recognize the prerequisite concept K-Sized Min-Heap.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "97aff2b6bf94cdab-2",
+          "prompt": "Which option best matches “Balancing a max-heap for the lower half and a min-heap for the upper half in O(log n) per insert”?",
+          "options": [
+            "Two-Heap Running Median",
+            "Wildcard Trie DFS",
+            "Heapify Complexity",
+            "K-Sized Min-Heap"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “Two-Heap Running Median” is “Balancing a max-heap for the lower half and a min-heap for the upper half in O(log n) per insert”.",
+          "skill": "foundation",
+          "topic": "Two-Heap Running Median",
+          "objective": "Recognize the prerequisite concept Two-Heap Running Median.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "97aff2b6bf94cdab-3",
+          "prompt": "Which option best matches “Branching over all existing child keys when encountering '.' in search-words queries”?",
+          "options": [
+            "Tree Symmetry / Inversion",
+            "Wildcard Trie DFS",
+            "K-Sized Min-Heap",
+            "Two-Heap Running Median"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “Wildcard Trie DFS” is “Branching over all existing child keys when encountering '.' in search-words queries”.",
+          "skill": "foundation",
+          "topic": "Wildcard Trie DFS",
+          "objective": "Recognize the prerequisite concept Wildcard Trie DFS.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "97aff2b6bf94cdab-4",
+          "prompt": "Which option best matches “Swapping left and right child subtrees recursively or iteratively via queue/stack”?",
+          "options": [
+            "Heapify Complexity",
+            "Two-Heap Running Median",
+            "Tree Symmetry / Inversion",
+            "Wildcard Trie DFS"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “Tree Symmetry / Inversion” is “Swapping left and right child subtrees recursively or iteratively via queue/stack”.",
+          "skill": "foundation",
+          "topic": "Tree Symmetry / Inversion",
+          "objective": "Recognize the prerequisite concept Tree Symmetry / Inversion.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "97aff2b6bf94cdab-5",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “Computing left and right subtree results before combining at the current node (e.g. depth, diameter)”",
+          "options": [
+            "Level-Order BFS",
+            "BST Lowest Common Ancestor",
+            "Trie Prefix Node",
+            "Postorder Bottom-Up DFS"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “Postorder Bottom-Up DFS” is “Computing left and right subtree results before combining at the current node (e.g. depth, diameter)”.",
+          "skill": "concept",
+          "topic": "Postorder Bottom-Up DFS",
+          "objective": "Distinguish Postorder Bottom-Up DFS from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "97aff2b6bf94cdab-6",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “Using a FIFO queue to process tree nodes layer by layer for level snapshots”",
+          "options": [
+            "Level-Order BFS",
+            "BST Range Invariant",
+            "Trie Prefix Node",
+            "Postorder Bottom-Up DFS"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “Level-Order BFS” is “Using a FIFO queue to process tree nodes layer by layer for level snapshots”.",
+          "skill": "concept",
+          "topic": "Level-Order BFS",
+          "objective": "Distinguish Level-Order BFS from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "97aff2b6bf94cdab-7",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “Validating every node against strict (min, max) bounds rather than only immediate children”",
+          "options": [
+            "BST Lowest Common Ancestor",
+            "BST Range Invariant",
+            "Postorder Bottom-Up DFS",
+            "Level-Order BFS"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “BST Range Invariant” is “Validating every node against strict (min, max) bounds rather than only immediate children”.",
+          "skill": "concept",
+          "topic": "BST Range Invariant",
+          "objective": "Distinguish BST Range Invariant from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "97aff2b6bf94cdab-8",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “Splitting when p and q lie on opposite sides of current node, or descending together in O(h) time”",
+          "options": [
+            "Trie Prefix Node",
+            "Level-Order BFS",
+            "BST Lowest Common Ancestor",
+            "BST Range Invariant"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “BST Lowest Common Ancestor” is “Splitting when p and q lie on opposite sides of current node, or descending together in O(h) time”.",
+          "skill": "concept",
+          "topic": "BST Lowest Common Ancestor",
+          "objective": "Distinguish BST Lowest Common Ancestor from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "97aff2b6bf94cdab-9",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “Tree node mapping characters to child pointers plus an end-of-word flag for O(L) prefix search”",
+          "options": [
+            "Postorder Bottom-Up DFS",
+            "BST Range Invariant",
+            "BST Lowest Common Ancestor",
+            "Trie Prefix Node"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “Trie Prefix Node” is “Tree node mapping characters to child pointers plus an end-of-word flag for O(L) prefix search”.",
+          "skill": "concept",
+          "topic": "Trie Prefix Node",
+          "objective": "Distinguish Trie Prefix Node from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "97aff2b6bf94cdab-10",
+          "prompt": "Verify that an entire binary tree satisfies global Binary Search Tree ordering rules. Which option fits?",
+          "options": [
+            "Postorder Bottom-Up DFS",
+            "Level-Order BFS",
+            "BST Lowest Common Ancestor",
+            "Trie Prefix Node"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “Postorder Bottom-Up DFS” is “Computing left and right subtree results before combining at the current node (e.g. depth, diameter)”.",
+          "skill": "application",
+          "topic": "Postorder Bottom-Up DFS",
+          "objective": "Identify when to apply Postorder Bottom-Up DFS in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "97aff2b6bf94cdab-11",
+          "prompt": "Design an autocomplete/dictionary supporting insert, exact search, and startsWith in word length time. Which option fits?",
+          "options": [
+            "BST Range Invariant",
+            "Level-Order BFS",
+            "Trie Prefix Node",
+            "Postorder Bottom-Up DFS"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “Level-Order BFS” is “Using a FIFO queue to process tree nodes layer by layer for level snapshots”.",
+          "skill": "application",
+          "topic": "Level-Order BFS",
+          "objective": "Identify when to apply Level-Order BFS in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "97aff2b6bf94cdab-12",
+          "prompt": "Track the running median of an unbounded integer stream in O(log n) per insertion. Which option fits?",
+          "options": [
+            "BST Lowest Common Ancestor",
+            "Postorder Bottom-Up DFS",
+            "BST Range Invariant",
+            "Level-Order BFS"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “BST Range Invariant” is “Validating every node against strict (min, max) bounds rather than only immediate children”.",
+          "skill": "application",
+          "topic": "BST Range Invariant",
+          "objective": "Identify when to apply BST Range Invariant in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "97aff2b6bf94cdab-13",
+          "prompt": "Return the values of a binary tree grouped level by level from top to bottom. Which option fits?",
+          "options": [
+            "Trie Prefix Node",
+            "Level-Order BFS",
+            "BST Range Invariant",
+            "BST Lowest Common Ancestor"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “BST Lowest Common Ancestor” is “Splitting when p and q lie on opposite sides of current node, or descending together in O(h) time”.",
+          "skill": "application",
+          "topic": "BST Lowest Common Ancestor",
+          "objective": "Identify when to apply BST Lowest Common Ancestor in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "97aff2b6bf94cdab-14",
+          "prompt": "Find the kth largest element in an unsorted array without fully sorting it. Which option fits?",
+          "options": [
+            "Trie Prefix Node",
+            "Postorder Bottom-Up DFS",
+            "BST Range Invariant",
+            "BST Lowest Common Ancestor"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “Trie Prefix Node” is “Tree node mapping characters to child pointers plus an end-of-word flag for O(L) prefix search”.",
+          "skill": "application",
+          "topic": "Trie Prefix Node",
+          "objective": "Identify when to apply Trie Prefix Node in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "97aff2b6bf94cdab-15",
+          "prompt": "Queue-based BFS from linear structures translates directly to tree level traversal. Which option fits?",
+          "options": [
+            "Two-Heap Running Median",
+            "K-Sized Min-Heap",
+            "Tree Symmetry / Inversion",
+            "Heapify Complexity"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “K-Sized Min-Heap” is “Maintaining the k largest stream elements by evicting the root whenever heap size exceeds k”.",
+          "skill": "scenario",
+          "topic": "K-Sized Min-Heap",
+          "objective": "Identify when to apply K-Sized Min-Heap in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "97aff2b6bf94cdab-16",
+          "prompt": "Call stack mechanics explain recursive tree traversals cleanly. Which option fits?",
+          "options": [
+            "Wildcard Trie DFS",
+            "Heapify Complexity",
+            "Two-Heap Running Median",
+            "K-Sized Min-Heap"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “Two-Heap Running Median” is “Balancing a max-heap for the lower half and a min-heap for the upper half in O(log n) per insert”.",
+          "skill": "scenario",
+          "topic": "Two-Heap Running Median",
+          "objective": "Identify when to apply Two-Heap Running Median in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "97aff2b6bf94cdab-17",
+          "prompt": "Hash maps inside Trie nodes handle sparse or arbitrary alphabets flexibly. Which option fits?",
+          "options": [
+            "Tree Symmetry / Inversion",
+            "K-Sized Min-Heap",
+            "Two-Heap Running Median",
+            "Wildcard Trie DFS"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “Wildcard Trie DFS” is “Branching over all existing child keys when encountering '.' in search-words queries”.",
+          "skill": "scenario",
+          "topic": "Wildcard Trie DFS",
+          "objective": "Identify when to apply Wildcard Trie DFS in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "97aff2b6bf94cdab-18",
+          "prompt": "O(log k) heap operations beat O(n log n) re-sorting on streaming data. Which option fits?",
+          "options": [
+            "Tree Symmetry / Inversion",
+            "Heapify Complexity",
+            "Two-Heap Running Median",
+            "Wildcard Trie DFS"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “Tree Symmetry / Inversion” is “Swapping left and right child subtrees recursively or iteratively via queue/stack”.",
+          "skill": "scenario",
+          "topic": "Tree Symmetry / Inversion",
+          "objective": "Identify when to apply Tree Symmetry / Inversion in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "97aff2b6bf94cdab-19",
+          "prompt": "Why does checking only node.left.val < node.val < node.right.val fail to validate a Binary Search Tree?",
+          "options": [
+            "Because null children cause division by zero during height checks",
+            "A deep right grandchild in the left subtree can exceed the root's value unless (min, max) bounds are propagated",
+            "Because BSTs prohibit duplicate height leaves at different depths"
+          ],
+          "correctIndex": 1,
+          "explanation": "Global BST correctness requires every node in the left subtree to stay strictly below all ancestor upper bounds.",
+          "skill": "advanced",
+          "topic": "Tree & BST Invariants",
+          "objective": "Apply Tree & BST Invariants in a new situation and justify the result.",
+          "draft": true,
+          "difficulty": "advanced"
+        },
+        {
+          "id": "97aff2b6bf94cdab-20",
+          "prompt": "Support word lookups containing '.' wildcard characters over a stored dictionary.",
+          "options": [
+            "Compute the maximum depth of a binary tree recursively or with BFS.",
+            "Return the k most frequent words ordered by frequency descending and lexicographically on ties.",
+            "Find the lowest common ancestor of two nodes inside a Binary Search Tree."
+          ],
+          "correctIndex": 2,
+          "explanation": "Invert a binary tree by mirroring every node's left and right children.",
+          "skill": "advanced",
+          "topic": "Tries & Dual-Heap Patterns",
+          "objective": "Apply Tries & Dual-Heap Patterns in a new situation and justify the result.",
+          "draft": true,
+          "difficulty": "advanced"
+        }
+      ]
+    },
+    {
+      "itemKey": "m04-i06-backtracking-graph-algorithms-checkpoint",
+      "moduleOrder": 4,
+      "itemOrder": 6,
+      "title": "Backtracking & Graph Algorithms checkpoint",
+      "passThreshold": 90,
+      "questions": [
+        {
+          "id": "a6db94ff06a1cb4c-1",
+          "prompt": "Which option best matches “Marking graph nodes unvisited, visiting-in-stack, or completed to catch directed cycles”?",
+          "options": [
+            "Union-Find (DSU)",
+            "Constraint Diagonal Tracking",
+            "Three-Color Cycle Detection",
+            "Graph Cloning Map"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “Three-Color Cycle Detection” is “Marking graph nodes unvisited, visiting-in-stack, or completed to catch directed cycles”.",
+          "skill": "foundation",
+          "topic": "Three-Color Cycle Detection",
+          "objective": "Recognize the prerequisite concept Three-Color Cycle Detection.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "a6db94ff06a1cb4c-2",
+          "prompt": "Which option best matches “Tracking disjoint components with path compression and union by rank in near-O(1) amortized time”?",
+          "options": [
+            "Dijkstra Shortest Path",
+            "Graph Cloning Map",
+            "Three-Color Cycle Detection",
+            "Union-Find (DSU)"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “Union-Find (DSU)” is “Tracking disjoint components with path compression and union by rank in near-O(1) amortized time”.",
+          "skill": "foundation",
+          "topic": "Union-Find (DSU)",
+          "objective": "Recognize the prerequisite concept Union-Find (DSU).",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "a6db94ff06a1cb4c-3",
+          "prompt": "Which option best matches “Expanding the minimum-distance frontier via a min-heap for graphs with non-negative weights”?",
+          "options": [
+            "Dijkstra Shortest Path",
+            "Constraint Diagonal Tracking",
+            "Three-Color Cycle Detection",
+            "Union-Find (DSU)"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “Dijkstra Shortest Path” is “Expanding the minimum-distance frontier via a min-heap for graphs with non-negative weights”.",
+          "skill": "foundation",
+          "topic": "Dijkstra Shortest Path",
+          "objective": "Recognize the prerequisite concept Dijkstra Shortest Path.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "a6db94ff06a1cb4c-4",
+          "prompt": "Which option best matches “Using column, (r-c), and (r+c) sets for O(1) conflict checks in N-Queens”?",
+          "options": [
+            "Graph Cloning Map",
+            "Constraint Diagonal Tracking",
+            "Union-Find (DSU)",
+            "Dijkstra Shortest Path"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “Constraint Diagonal Tracking” is “Using column, (r-c), and (r+c) sets for O(1) conflict checks in N-Queens”.",
+          "skill": "foundation",
+          "topic": "Constraint Diagonal Tracking",
+          "objective": "Recognize the prerequisite concept Constraint Diagonal Tracking.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "a6db94ff06a1cb4c-5",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “Backtracking template appending a decision, recursing deeper, and popping state on return”",
+          "options": [
+            "Duplicate Pruning Sort",
+            "Multi-Source BFS",
+            "Choose-Explore-Unchoose",
+            "Kahn Topological Sort"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “Choose-Explore-Unchoose” is “Backtracking template appending a decision, recursing deeper, and popping state on return”.",
+          "skill": "concept",
+          "topic": "Choose-Explore-Unchoose",
+          "objective": "Distinguish Choose-Explore-Unchoose from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "a6db94ff06a1cb4c-6",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “Sorting input and skipping i > start && nums[i] === nums[i-1] to avoid duplicate combinations”",
+          "options": [
+            "Grid Flood-Fill DFS/BFS",
+            "Kahn Topological Sort",
+            "Choose-Explore-Unchoose",
+            "Duplicate Pruning Sort"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “Duplicate Pruning Sort” is “Sorting input and skipping i > start && nums[i] === nums[i-1] to avoid duplicate combinations”.",
+          "skill": "concept",
+          "topic": "Duplicate Pruning Sort",
+          "objective": "Distinguish Duplicate Pruning Sort from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "a6db94ff06a1cb4c-7",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “Exploring 4-directional neighbors and marking visited cells to count connected islands”",
+          "options": [
+            "Grid Flood-Fill DFS/BFS",
+            "Multi-Source BFS",
+            "Choose-Explore-Unchoose",
+            "Duplicate Pruning Sort"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “Grid Flood-Fill DFS/BFS” is “Exploring 4-directional neighbors and marking visited cells to count connected islands”.",
+          "skill": "concept",
+          "topic": "Grid Flood-Fill DFS/BFS",
+          "objective": "Distinguish Grid Flood-Fill DFS/BFS from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "a6db94ff06a1cb4c-8",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “Seeding the initial queue with all starting sources simultaneously to compute minimum spread time”",
+          "options": [
+            "Kahn Topological Sort",
+            "Multi-Source BFS",
+            "Duplicate Pruning Sort",
+            "Grid Flood-Fill DFS/BFS"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “Multi-Source BFS” is “Seeding the initial queue with all starting sources simultaneously to compute minimum spread time”.",
+          "skill": "concept",
+          "topic": "Multi-Source BFS",
+          "objective": "Distinguish Multi-Source BFS from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "a6db94ff06a1cb4c-9",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “Tracking in-degrees with a zero-in-degree queue to order DAG dependencies and detect cycles”",
+          "options": [
+            "Choose-Explore-Unchoose",
+            "Grid Flood-Fill DFS/BFS",
+            "Kahn Topological Sort",
+            "Multi-Source BFS"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “Kahn Topological Sort” is “Tracking in-degrees with a zero-in-degree queue to order DAG dependencies and detect cycles”.",
+          "skill": "concept",
+          "topic": "Kahn Topological Sort",
+          "objective": "Distinguish Kahn Topological Sort from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "a6db94ff06a1cb4c-10",
+          "prompt": "Generate all distinct permutations or subsets of an input array. Which option fits?",
+          "options": [
+            "Duplicate Pruning Sort",
+            "Multi-Source BFS",
+            "Kahn Topological Sort",
+            "Choose-Explore-Unchoose"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “Choose-Explore-Unchoose” is “Backtracking template appending a decision, recursing deeper, and popping state on return”.",
+          "skill": "application",
+          "topic": "Choose-Explore-Unchoose",
+          "objective": "Identify when to apply Choose-Explore-Unchoose in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "a6db94ff06a1cb4c-11",
+          "prompt": "Determine whether all courses with prerequisite pairs can be finished. Which option fits?",
+          "options": [
+            "Duplicate Pruning Sort",
+            "Grid Flood-Fill DFS/BFS",
+            "Kahn Topological Sort",
+            "Choose-Explore-Unchoose"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “Duplicate Pruning Sort” is “Sorting input and skipping i > start && nums[i] === nums[i-1] to avoid duplicate combinations”.",
+          "skill": "application",
+          "topic": "Duplicate Pruning Sort",
+          "objective": "Identify when to apply Duplicate Pruning Sort in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "a6db94ff06a1cb4c-12",
+          "prompt": "Find the minimum minutes until every fresh orange adjacent to rotten oranges rots. Which option fits?",
+          "options": [
+            "Multi-Source BFS",
+            "Grid Flood-Fill DFS/BFS",
+            "Choose-Explore-Unchoose",
+            "Duplicate Pruning Sort"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “Grid Flood-Fill DFS/BFS” is “Exploring 4-directional neighbors and marking visited cells to count connected islands”.",
+          "skill": "application",
+          "topic": "Grid Flood-Fill DFS/BFS",
+          "objective": "Identify when to apply Grid Flood-Fill DFS/BFS in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "a6db94ff06a1cb4c-13",
+          "prompt": "Compute shortest signal propagation delay across weighted directed network edges. Which option fits?",
+          "options": [
+            "Kahn Topological Sort",
+            "Duplicate Pruning Sort",
+            "Multi-Source BFS",
+            "Grid Flood-Fill DFS/BFS"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “Multi-Source BFS” is “Seeding the initial queue with all starting sources simultaneously to compute minimum spread time”.",
+          "skill": "application",
+          "topic": "Multi-Source BFS",
+          "objective": "Identify when to apply Multi-Source BFS in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "a6db94ff06a1cb4c-14",
+          "prompt": "Place n queens on an n x n board with no two attacking by row, column, or diagonal. Which option fits?",
+          "options": [
+            "Choose-Explore-Unchoose",
+            "Grid Flood-Fill DFS/BFS",
+            "Multi-Source BFS",
+            "Kahn Topological Sort"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “Kahn Topological Sort” is “Tracking in-degrees with a zero-in-degree queue to order DAG dependencies and detect cycles”.",
+          "skill": "application",
+          "topic": "Kahn Topological Sort",
+          "objective": "Identify when to apply Kahn Topological Sort in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "a6db94ff06a1cb4c-15",
+          "prompt": "Tree DFS generalizes directly to graph DFS once a visited set prevents infinite cycles. Which option fits?",
+          "options": [
+            "Three-Color Cycle Detection",
+            "Union-Find (DSU)",
+            "Constraint Diagonal Tracking",
+            "Graph Cloning Map"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “Three-Color Cycle Detection” is “Marking graph nodes unvisited, visiting-in-stack, or completed to catch directed cycles”.",
+          "skill": "scenario",
+          "topic": "Three-Color Cycle Detection",
+          "objective": "Identify when to apply Three-Color Cycle Detection in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "a6db94ff06a1cb4c-16",
+          "prompt": "Heaps from the previous module power Dijkstra's priority-queue shortest path. Which option fits?",
+          "options": [
+            "Dijkstra Shortest Path",
+            "Union-Find (DSU)",
+            "Graph Cloning Map",
+            "Three-Color Cycle Detection"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “Union-Find (DSU)” is “Tracking disjoint components with path compression and union by rank in near-O(1) amortized time”.",
+          "skill": "scenario",
+          "topic": "Union-Find (DSU)",
+          "objective": "Identify when to apply Union-Find (DSU) in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "a6db94ff06a1cb4c-17",
+          "prompt": "BFS queues naturally compute shortest unweighted distances on grids and graphs. Which option fits?",
+          "options": [
+            "Constraint Diagonal Tracking",
+            "Three-Color Cycle Detection",
+            "Dijkstra Shortest Path",
+            "Union-Find (DSU)"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “Dijkstra Shortest Path” is “Expanding the minimum-distance frontier via a min-heap for graphs with non-negative weights”.",
+          "skill": "scenario",
+          "topic": "Dijkstra Shortest Path",
+          "objective": "Identify when to apply Dijkstra Shortest Path in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "a6db94ff06a1cb4c-18",
+          "prompt": "Cloning requires memoizing visited references just like avoiding repeated subtrees. Which option fits?",
+          "options": [
+            "Graph Cloning Map",
+            "Union-Find (DSU)",
+            "Dijkstra Shortest Path",
+            "Constraint Diagonal Tracking"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “Constraint Diagonal Tracking” is “Using column, (r-c), and (r+c) sets for O(1) conflict checks in N-Queens”.",
+          "skill": "scenario",
+          "topic": "Constraint Diagonal Tracking",
+          "objective": "Identify when to apply Constraint Diagonal Tracking in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "a6db94ff06a1cb4c-19",
+          "prompt": "In 'Rotting Oranges', why do we push ALL initially rotten oranges into the BFS queue at t = 0 instead of running separate BFS passes one by one?",
+          "options": [
+            "Because single-source BFS cannot visit diagonal cells in a 2D matrix",
+            "Multi-source BFS simulates simultaneous spread in one O(m*n) pass giving exact minimum elapsed minutes",
+            "Because Dijkstra requires negative edge weights on grid problems"
+          ],
+          "correctIndex": 1,
+          "explanation": "Seeding all sources together computes each cell's shortest distance to the nearest rotten orange simultaneously.",
+          "skill": "advanced",
+          "topic": "Backtracking State & Pruning",
+          "objective": "Apply Backtracking State & Pruning in a new situation and justify the result.",
+          "draft": true,
+          "difficulty": "advanced"
+        },
+        {
+          "id": "a6db94ff06a1cb4c-20",
+          "prompt": "Count separate land islands inside a 2D binary matrix.",
+          "options": [
+            "Deep-copy a connected undirected graph that contains cycles.",
+            "Find all unique combinations of candidates summing to a target with reuse allowed.",
+            "Check if a given word exists along non-reused adjacent cells in a character grid."
+          ],
+          "correctIndex": 2,
+          "explanation": "Detect whether a directed dependency graph contains any circular prerequisite loop.",
+          "skill": "advanced",
+          "topic": "Graph Traversals & Shortest Paths",
+          "objective": "Apply Graph Traversals & Shortest Paths in a new situation and justify the result.",
+          "draft": true,
+          "difficulty": "advanced"
+        }
+      ]
+    },
+    {
+      "itemKey": "m05-i05-dynamic-programming-1d-2d-checkpoint",
+      "moduleOrder": 5,
+      "itemOrder": 5,
+      "title": "Dynamic Programming (1D & 2D) checkpoint",
+      "passThreshold": 90,
+      "questions": [
+        {
+          "id": "47d6f287a1304b43-1",
+          "prompt": "Which option best matches “Iterating target amounts against coin denominations to find minimum coins”?",
+          "options": [
+            "Longest Common Subsequence",
+            "0/1 Knapsack Space Compression",
+            "Patience / Binary Search LIS",
+            "Unbounded Coin Change"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “Unbounded Coin Change” is “Iterating target amounts against coin denominations to find minimum coins”.",
+          "skill": "foundation",
+          "topic": "Unbounded Coin Change",
+          "objective": "Recognize the prerequisite concept Unbounded Coin Change.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "47d6f287a1304b43-2",
+          "prompt": "Which option best matches “2D DP grid matching s1[i] == s2[j] -> 1 + dp[i-1][j-1], else max(up, left)”?",
+          "options": [
+            "Longest Common Subsequence",
+            "Levenshtein Edit Distance",
+            "Patience / Binary Search LIS",
+            "Unbounded Coin Change"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “Longest Common Subsequence” is “2D DP grid matching s1[i] == s2[j] -> 1 + dp[i-1][j-1], else max(up, left)”.",
+          "skill": "foundation",
+          "topic": "Longest Common Subsequence",
+          "objective": "Recognize the prerequisite concept Longest Common Subsequence.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "47d6f287a1304b43-3",
+          "prompt": "Which option best matches “2D DP taking 1 + min(insert, delete, replace) when characters differ”?",
+          "options": [
+            "0/1 Knapsack Space Compression",
+            "Levenshtein Edit Distance",
+            "Unbounded Coin Change",
+            "Longest Common Subsequence"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “Levenshtein Edit Distance” is “2D DP taking 1 + min(insert, delete, replace) when characters differ”.",
+          "skill": "foundation",
+          "topic": "Levenshtein Edit Distance",
+          "objective": "Recognize the prerequisite concept Levenshtein Edit Distance.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "47d6f287a1304b43-4",
+          "prompt": "Which option best matches “Iterating capacity backwards from target down to weight to reuse a 1D DP row safely”?",
+          "options": [
+            "Patience / Binary Search LIS",
+            "Longest Common Subsequence",
+            "0/1 Knapsack Space Compression",
+            "Levenshtein Edit Distance"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “0/1 Knapsack Space Compression” is “Iterating capacity backwards from target down to weight to reuse a 1D DP row safely”.",
+          "skill": "foundation",
+          "topic": "0/1 Knapsack Space Compression",
+          "objective": "Recognize the prerequisite concept 0/1 Knapsack Space Compression.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "47d6f287a1304b43-5",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “Problem property allowing optimal solutions to be built from optimal subproblem results”",
+          "options": [
+            "Overlapping Subproblems",
+            "Bottom-Up Tabulation",
+            "House Robber Recurrence",
+            "Optimal Substructure"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “Optimal Substructure” is “Problem property allowing optimal solutions to be built from optimal subproblem results”.",
+          "skill": "concept",
+          "topic": "Optimal Substructure",
+          "objective": "Distinguish Optimal Substructure from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "47d6f287a1304b43-6",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “Repeated evaluation of identical states making memoization or tabulation faster than recursion”",
+          "options": [
+            "Overlapping Subproblems",
+            "Top-Down Memoization",
+            "House Robber Recurrence",
+            "Optimal Substructure"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “Overlapping Subproblems” is “Repeated evaluation of identical states making memoization or tabulation faster than recursion”.",
+          "skill": "concept",
+          "topic": "Overlapping Subproblems",
+          "objective": "Distinguish Overlapping Subproblems from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "47d6f287a1304b43-7",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “Recursive DFS caching state results in a map or array before returning”",
+          "options": [
+            "Bottom-Up Tabulation",
+            "Top-Down Memoization",
+            "Optimal Substructure",
+            "Overlapping Subproblems"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “Top-Down Memoization” is “Recursive DFS caching state results in a map or array before returning”.",
+          "skill": "concept",
+          "topic": "Top-Down Memoization",
+          "objective": "Distinguish Top-Down Memoization from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "47d6f287a1304b43-8",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “Iterative loop filling DP states in topological order with optional space compression”",
+          "options": [
+            "House Robber Recurrence",
+            "Overlapping Subproblems",
+            "Bottom-Up Tabulation",
+            "Top-Down Memoization"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “Bottom-Up Tabulation” is “Iterative loop filling DP states in topological order with optional space compression”.",
+          "skill": "concept",
+          "topic": "Bottom-Up Tabulation",
+          "objective": "Distinguish Bottom-Up Tabulation from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "47d6f287a1304b43-9",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “Choosing max(skip = dp[i-1], take = nums[i] + dp[i-2]) for non-adjacent selection”",
+          "options": [
+            "Optimal Substructure",
+            "Top-Down Memoization",
+            "Bottom-Up Tabulation",
+            "House Robber Recurrence"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “House Robber Recurrence” is “Choosing max(skip = dp[i-1], take = nums[i] + dp[i-2]) for non-adjacent selection”.",
+          "skill": "concept",
+          "topic": "House Robber Recurrence",
+          "objective": "Distinguish House Robber Recurrence from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "47d6f287a1304b43-10",
+          "prompt": "Count distinct ways to climb n stairs taking 1 or 2 steps at a time. Which option fits?",
+          "options": [
+            "Optimal Substructure",
+            "Overlapping Subproblems",
+            "Bottom-Up Tabulation",
+            "House Robber Recurrence"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “Optimal Substructure” is “Problem property allowing optimal solutions to be built from optimal subproblem results”.",
+          "skill": "application",
+          "topic": "Optimal Substructure",
+          "objective": "Identify when to apply Optimal Substructure in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "47d6f287a1304b43-11",
+          "prompt": "Find the fewest coins needed to sum to an amount when each coin has unlimited supply. Which option fits?",
+          "options": [
+            "Top-Down Memoization",
+            "Overlapping Subproblems",
+            "House Robber Recurrence",
+            "Optimal Substructure"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “Overlapping Subproblems” is “Repeated evaluation of identical states making memoization or tabulation faster than recursion”.",
+          "skill": "application",
+          "topic": "Overlapping Subproblems",
+          "objective": "Identify when to apply Overlapping Subproblems in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "47d6f287a1304b43-12",
+          "prompt": "Determine whether a string can be segmented into space-separated dictionary words. Which option fits?",
+          "options": [
+            "Bottom-Up Tabulation",
+            "Optimal Substructure",
+            "Top-Down Memoization",
+            "Overlapping Subproblems"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “Top-Down Memoization” is “Recursive DFS caching state results in a map or array before returning”.",
+          "skill": "application",
+          "topic": "Top-Down Memoization",
+          "objective": "Identify when to apply Top-Down Memoization in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "47d6f287a1304b43-13",
+          "prompt": "Compute the minimum insert, delete, and replace operations to turn word1 into word2. Which option fits?",
+          "options": [
+            "House Robber Recurrence",
+            "Overlapping Subproblems",
+            "Top-Down Memoization",
+            "Bottom-Up Tabulation"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “Bottom-Up Tabulation” is “Iterative loop filling DP states in topological order with optional space compression”.",
+          "skill": "application",
+          "topic": "Bottom-Up Tabulation",
+          "objective": "Identify when to apply Bottom-Up Tabulation in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "47d6f287a1304b43-14",
+          "prompt": "Determine if an array can be partitioned into two subsets with equal total sum. Which option fits?",
+          "options": [
+            "House Robber Recurrence",
+            "Optimal Substructure",
+            "Top-Down Memoization",
+            "Bottom-Up Tabulation"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “House Robber Recurrence” is “Choosing max(skip = dp[i-1], take = nums[i] + dp[i-2]) for non-adjacent selection”.",
+          "skill": "application",
+          "topic": "House Robber Recurrence",
+          "objective": "Identify when to apply House Robber Recurrence in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "47d6f287a1304b43-15",
+          "prompt": "Backtracking recursion trees expose overlapping subproblems solved by DP memoization. Which option fits?",
+          "options": [
+            "Longest Common Subsequence",
+            "Unbounded Coin Change",
+            "0/1 Knapsack Space Compression",
+            "Patience / Binary Search LIS"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “Unbounded Coin Change” is “Iterating target amounts against coin denominations to find minimum coins”.",
+          "skill": "scenario",
+          "topic": "Unbounded Coin Change",
+          "objective": "Identify when to apply Unbounded Coin Change in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "47d6f287a1304b43-16",
+          "prompt": "Directed acyclic dependency graphs explain bottom-up tabulation ordering. Which option fits?",
+          "options": [
+            "Levenshtein Edit Distance",
+            "Patience / Binary Search LIS",
+            "Longest Common Subsequence",
+            "Unbounded Coin Change"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “Longest Common Subsequence” is “2D DP grid matching s1[i] == s2[j] -> 1 + dp[i-1][j-1], else max(up, left)”.",
+          "skill": "scenario",
+          "topic": "Longest Common Subsequence",
+          "objective": "Identify when to apply Longest Common Subsequence in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "47d6f287a1304b43-17",
+          "prompt": "Binary search optimizes LIS tail maintenance from O(n^2) down to O(n log n). Which option fits?",
+          "options": [
+            "0/1 Knapsack Space Compression",
+            "Unbounded Coin Change",
+            "Longest Common Subsequence",
+            "Levenshtein Edit Distance"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “Levenshtein Edit Distance” is “2D DP taking 1 + min(insert, delete, replace) when characters differ”.",
+          "skill": "scenario",
+          "topic": "Levenshtein Edit Distance",
+          "objective": "Identify when to apply Levenshtein Edit Distance in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "47d6f287a1304b43-18",
+          "prompt": "Clear state definitions (indices + remaining capacity) prevent off-by-one transition errors. Which option fits?",
+          "options": [
+            "0/1 Knapsack Space Compression",
+            "Patience / Binary Search LIS",
+            "Longest Common Subsequence",
+            "Levenshtein Edit Distance"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “0/1 Knapsack Space Compression” is “Iterating capacity backwards from target down to weight to reuse a 1D DP row safely”.",
+          "skill": "scenario",
+          "topic": "0/1 Knapsack Space Compression",
+          "objective": "Identify when to apply 0/1 Knapsack Space Compression in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "47d6f287a1304b43-19",
+          "prompt": "When space-optimizing 0/1 Knapsack (Partition Equal Subset Sum) to a 1D boolean array dp[sum], why must the inner loop iterate sum DOWN from target to num?",
+          "options": [
+            "Because JavaScript arrays sort numbers faster in descending index order",
+            "Because forward loops skip negative array indices in 0/1 knapsack",
+            "To prevent reusing the same element multiple times within a single iteration"
+          ],
+          "correctIndex": 2,
+          "explanation": "Iterating backwards ensures dp[s - num] still reflects the previous item's state rather than already including num.",
+          "skill": "advanced",
+          "topic": "1D State Transitions",
+          "objective": "Apply 1D State Transitions in a new situation and justify the result.",
+          "draft": true,
+          "difficulty": "advanced"
+        },
+        {
+          "id": "47d6f287a1304b43-20",
+          "prompt": "Count distinct robot paths from top-left to bottom-right moving only right or down.",
+          "options": [
+            "Maximize loot from houses along a street without robbing two adjacent houses.",
+            "Count ways to assign + and - signs to numbers so their expression equals target.",
+            "Find the length of the longest strictly increasing subsequence in an array."
+          ],
+          "correctIndex": 0,
+          "explanation": "Find the longest subsequence common to two text strings.",
+          "skill": "advanced",
+          "topic": "2D Grid & Knapsack DP",
+          "objective": "Apply 2D Grid & Knapsack DP in a new situation and justify the result.",
+          "draft": true,
+          "difficulty": "advanced"
+        }
+      ]
+    },
+    {
+      "itemKey": "m06-i06-greedy-intervals-bit-manipulation-mock-synthesis-checkpoint",
+      "moduleOrder": 6,
+      "itemOrder": 6,
+      "title": "Greedy, Intervals, Bit Manipulation & Mock Synthesis checkpoint",
+      "passThreshold": 90,
+      "questions": [
+        {
+          "id": "473491f981a1ad74-1",
+          "prompt": "Which option best matches “Clearing the lowest set bit via n = n & (n - 1) to count set 1-bits efficiently”?",
+          "options": [
+            "DP Bit Counting Relation",
+            "Complexity Budget Trade-Off",
+            "Invariant Edge Checklist",
+            "Brian Kernighan Bit Trick"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “Brian Kernighan Bit Trick” is “Clearing the lowest set bit via n = n & (n - 1) to count set 1-bits efficiently”.",
+          "skill": "foundation",
+          "topic": "Brian Kernighan Bit Trick",
+          "objective": "Recognize the prerequisite concept Brian Kernighan Bit Trick.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "473491f981a1ad74-2",
+          "prompt": "Which option best matches “Computing bits[i] = bits[i >> 1] + (i & 1) in O(n) time”?",
+          "options": [
+            "DP Bit Counting Relation",
+            "Bitwise Mask Reversal",
+            "Invariant Edge Checklist",
+            "Brian Kernighan Bit Trick"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “DP Bit Counting Relation” is “Computing bits[i] = bits[i >> 1] + (i & 1) in O(n) time”.",
+          "skill": "foundation",
+          "topic": "DP Bit Counting Relation",
+          "objective": "Recognize the prerequisite concept DP Bit Counting Relation.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "473491f981a1ad74-3",
+          "prompt": "Which option best matches “Shifting result left and reading least significant bit n & 1 across 32 iterations”?",
+          "options": [
+            "Complexity Budget Trade-Off",
+            "Bitwise Mask Reversal",
+            "Brian Kernighan Bit Trick",
+            "DP Bit Counting Relation"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “Bitwise Mask Reversal” is “Shifting result left and reading least significant bit n & 1 across 32 iterations”.",
+          "skill": "foundation",
+          "topic": "Bitwise Mask Reversal",
+          "objective": "Recognize the prerequisite concept Bitwise Mask Reversal.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "473491f981a1ad74-4",
+          "prompt": "Which option best matches “Justifying time vs space bounds aloud before coding under 45-minute interview pressure”?",
+          "options": [
+            "Invariant Edge Checklist",
+            "DP Bit Counting Relation",
+            "Complexity Budget Trade-Off",
+            "Bitwise Mask Reversal"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “Complexity Budget Trade-Off” is “Justifying time vs space bounds aloud before coding under 45-minute interview pressure”.",
+          "skill": "foundation",
+          "topic": "Complexity Budget Trade-Off",
+          "objective": "Recognize the prerequisite concept Complexity Budget Trade-Off.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "473491f981a1ad74-5",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “Resetting running sum to 0 (or current element) whenever prefix contribution turns negative”",
+          "options": [
+            "Greedy Reach Envelope",
+            "Earliest End Greedy",
+            "XOR Cancellation Identity",
+            "Kadane Maximum Subarray"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “Kadane Maximum Subarray” is “Resetting running sum to 0 (or current element) whenever prefix contribution turns negative”.",
+          "skill": "concept",
+          "topic": "Kadane Maximum Subarray",
+          "objective": "Distinguish Kadane Maximum Subarray from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "473491f981a1ad74-6",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “Tracking furthest reachable index i + nums[i] in one pass for Jump Game”",
+          "options": [
+            "Greedy Reach Envelope",
+            "Interval Sort by Start",
+            "XOR Cancellation Identity",
+            "Kadane Maximum Subarray"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “Greedy Reach Envelope” is “Tracking furthest reachable index i + nums[i] in one pass for Jump Game”.",
+          "skill": "concept",
+          "topic": "Greedy Reach Envelope",
+          "objective": "Distinguish Greedy Reach Envelope from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "473491f981a1ad74-7",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “Sorting intervals by start time to merge overlapping [a, b] and [c, d] ranges linearly”",
+          "options": [
+            "Earliest End Greedy",
+            "Interval Sort by Start",
+            "Kadane Maximum Subarray",
+            "Greedy Reach Envelope"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “Interval Sort by Start” is “Sorting intervals by start time to merge overlapping [a, b] and [c, d] ranges linearly”.",
+          "skill": "concept",
+          "topic": "Interval Sort by Start",
+          "objective": "Distinguish Interval Sort by Start from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "473491f981a1ad74-8",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “Sorting intervals by end time to minimize removals for non-overlapping schedules”",
+          "options": [
+            "XOR Cancellation Identity",
+            "Greedy Reach Envelope",
+            "Earliest End Greedy",
+            "Interval Sort by Start"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “Earliest End Greedy” is “Sorting intervals by end time to minimize removals for non-overlapping schedules”.",
+          "skill": "concept",
+          "topic": "Earliest End Greedy",
+          "objective": "Distinguish Earliest End Greedy from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "473491f981a1ad74-9",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “Using a ^ a = 0 and a ^ 0 = a to isolate a single unpaired number in O(1) space”",
+          "options": [
+            "Kadane Maximum Subarray",
+            "Interval Sort by Start",
+            "Earliest End Greedy",
+            "XOR Cancellation Identity"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “XOR Cancellation Identity” is “Using a ^ a = 0 and a ^ 0 = a to isolate a single unpaired number in O(1) space”.",
+          "skill": "concept",
+          "topic": "XOR Cancellation Identity",
+          "objective": "Distinguish XOR Cancellation Identity from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "473491f981a1ad74-10",
+          "prompt": "Find the contiguous subarray with the largest sum in O(n) time. Which option fits?",
+          "options": [
+            "Kadane Maximum Subarray",
+            "Greedy Reach Envelope",
+            "Earliest End Greedy",
+            "XOR Cancellation Identity"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “Kadane Maximum Subarray” is “Resetting running sum to 0 (or current element) whenever prefix contribution turns negative”.",
+          "skill": "application",
+          "topic": "Kadane Maximum Subarray",
+          "objective": "Identify when to apply Kadane Maximum Subarray in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "473491f981a1ad74-11",
+          "prompt": "Merge all overlapping meeting intervals after sorting. Which option fits?",
+          "options": [
+            "Interval Sort by Start",
+            "Greedy Reach Envelope",
+            "XOR Cancellation Identity",
+            "Kadane Maximum Subarray"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “Greedy Reach Envelope” is “Tracking furthest reachable index i + nums[i] in one pass for Jump Game”.",
+          "skill": "application",
+          "topic": "Greedy Reach Envelope",
+          "objective": "Identify when to apply Greedy Reach Envelope in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "473491f981a1ad74-12",
+          "prompt": "Find the minimum number of intervals to remove so the rest are non-overlapping. Which option fits?",
+          "options": [
+            "Earliest End Greedy",
+            "Kadane Maximum Subarray",
+            "Interval Sort by Start",
+            "Greedy Reach Envelope"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “Interval Sort by Start” is “Sorting intervals by start time to merge overlapping [a, b] and [c, d] ranges linearly”.",
+          "skill": "application",
+          "topic": "Interval Sort by Start",
+          "objective": "Identify when to apply Interval Sort by Start in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "473491f981a1ad74-13",
+          "prompt": "Locate the single number appearing once while all others appear twice using O(1) space. Which option fits?",
+          "options": [
+            "XOR Cancellation Identity",
+            "Greedy Reach Envelope",
+            "Interval Sort by Start",
+            "Earliest End Greedy"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “Earliest End Greedy” is “Sorting intervals by end time to minimize removals for non-overlapping schedules”.",
+          "skill": "application",
+          "topic": "Earliest End Greedy",
+          "objective": "Identify when to apply Earliest End Greedy in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "473491f981a1ad74-14",
+          "prompt": "Return an array where ans[i] equals the count of 1 bits in binary i for 0..n. Which option fits?",
+          "options": [
+            "XOR Cancellation Identity",
+            "Kadane Maximum Subarray",
+            "Interval Sort by Start",
+            "Earliest End Greedy"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “XOR Cancellation Identity” is “Using a ^ a = 0 and a ^ 0 = a to isolate a single unpaired number in O(1) space”.",
+          "skill": "application",
+          "topic": "XOR Cancellation Identity",
+          "objective": "Identify when to apply XOR Cancellation Identity in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "473491f981a1ad74-15",
+          "prompt": "Greedy interval choices contrast with DP when local optimal steps hold globally. Which option fits?",
+          "options": [
+            "DP Bit Counting Relation",
+            "Brian Kernighan Bit Trick",
+            "Complexity Budget Trade-Off",
+            "Invariant Edge Checklist"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “Brian Kernighan Bit Trick” is “Clearing the lowest set bit via n = n & (n - 1) to count set 1-bits efficiently”.",
+          "skill": "scenario",
+          "topic": "Brian Kernighan Bit Trick",
+          "objective": "Identify when to apply Brian Kernighan Bit Trick in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "473491f981a1ad74-16",
+          "prompt": "Kadane's algorithm simplifies a 1D DP subarray state to two scalar variables. Which option fits?",
+          "options": [
+            "Bitwise Mask Reversal",
+            "Invariant Edge Checklist",
+            "DP Bit Counting Relation",
+            "Brian Kernighan Bit Trick"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “DP Bit Counting Relation” is “Computing bits[i] = bits[i >> 1] + (i & 1) in O(n) time”.",
+          "skill": "scenario",
+          "topic": "DP Bit Counting Relation",
+          "objective": "Identify when to apply DP Bit Counting Relation in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "473491f981a1ad74-17",
+          "prompt": "Sorting + scanning mirrors two-pointer and sweep-line thinking. Which option fits?",
+          "options": [
+            "Complexity Budget Trade-Off",
+            "Brian Kernighan Bit Trick",
+            "DP Bit Counting Relation",
+            "Bitwise Mask Reversal"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “Bitwise Mask Reversal” is “Shifting result left and reading least significant bit n & 1 across 32 iterations”.",
+          "skill": "scenario",
+          "topic": "Bitwise Mask Reversal",
+          "objective": "Identify when to apply Bitwise Mask Reversal in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "473491f981a1ad74-18",
+          "prompt": "Bitwise parity checks replace O(n) hash maps when O(1) memory is required. Which option fits?",
+          "options": [
+            "Complexity Budget Trade-Off",
+            "Invariant Edge Checklist",
+            "DP Bit Counting Relation",
+            "Bitwise Mask Reversal"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “Complexity Budget Trade-Off” is “Justifying time vs space bounds aloud before coding under 45-minute interview pressure”.",
+          "skill": "scenario",
+          "topic": "Complexity Budget Trade-Off",
+          "objective": "Identify when to apply Complexity Budget Trade-Off in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "473491f981a1ad74-19",
+          "prompt": "In 'Non-overlapping Intervals', why does sorting intervals by END time (rather than start time or duration) guarantee the minimum number of removals?",
+          "options": [
+            "Because earliest-end sorting guarantees intervals have equal widths",
+            "Because start-time sorting only works for negative coordinates",
+            "Keeping the interval that finishes earliest leaves maximum room for all subsequent intervals"
+          ],
+          "correctIndex": 2,
+          "explanation": "Maximizing remaining timeline capacity after each kept interval is provably optimal by exchange argument.",
+          "skill": "advanced",
+          "topic": "Greedy & Interval Sweeps",
+          "objective": "Apply Greedy & Interval Sweeps in a new situation and justify the result.",
+          "draft": true,
+          "difficulty": "advanced"
+        },
+        {
+          "id": "473491f981a1ad74-20",
+          "prompt": "Insert a new interval into a sorted non-overlapping interval list and merge overlaps.",
+          "options": [
+            "Determine whether you can reach the last index given max jump lengths at each position.",
+            "Find the missing integer in [0..n] using XOR or Gauss sum in O(1) extra space.",
+            "Reverse the bits of a 32-bit unsigned integer."
+          ],
+          "correctIndex": 0,
+          "explanation": "In a 45-minute interview, walk through brute force, invariant optimization, and dry-run tests.",
+          "skill": "advanced",
+          "topic": "Bit Manipulation & Mock Delivery",
+          "objective": "Apply Bit Manipulation & Mock Delivery in a new situation and justify the result.",
+          "draft": true,
+          "difficulty": "advanced"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,929 @@
+{
+  "courseCode": "PL-AISD-402",
+  "items": [
+    {
+      "itemKey": "m01-i01-class-01-ai-vs-regular-system-design-tokens-bpe-qkv-recap",
+      "moduleOrder": 1,
+      "itemOrder": 1,
+      "title": "Class 01: AI vs. Regular System Design, Tokens, BPE & QKV Recap",
+      "resources": [
+        {
+          "title": "The Illustrated Transformer",
+          "url": "https://jalammar.github.io/illustrated-transformer/",
+          "source": "Jay Alammar",
+          "summary": "Visual step-by-step blog walkthrough of multi-head self-attention, positional encoding, and transformers.",
+          "type": "blog"
+        },
+        {
+          "title": "vLLM Documentation: High-Throughput LLM Serving",
+          "url": "https://docs.vllm.ai/en/latest/",
+          "source": "vLLM Docs",
+          "summary": "Official reference on PagedAttention, continuous batching, quantization formats, and GPU inference optimization.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m01-i02-class-02-inference-engines-vllm-sglang-tensorrt-llm-tgi-llama-cp",
+      "moduleOrder": 1,
+      "itemOrder": 2,
+      "title": "Class 02: Inference Engines — vLLM, SGLang, TensorRT-LLM, TGI, llama.cpp, GGUF & Ollama",
+      "resources": [
+        {
+          "title": "vLLM Documentation: High-Throughput LLM Serving",
+          "url": "https://docs.vllm.ai/en/latest/",
+          "source": "vLLM Docs",
+          "summary": "Official reference on PagedAttention, continuous batching, quantization formats, and GPU inference optimization.",
+          "type": "docs"
+        },
+        {
+          "title": "The Illustrated Transformer",
+          "url": "https://jalammar.github.io/illustrated-transformer/",
+          "source": "Jay Alammar",
+          "summary": "Visual step-by-step blog walkthrough of multi-head self-attention, positional encoding, and transformers.",
+          "type": "blog"
+        }
+      ]
+    },
+    {
+      "itemKey": "m01-i03-class-03-ai-hardware-inference-metrics-gpu-hbm-tpu-lpu-sram-ttft",
+      "moduleOrder": 1,
+      "itemOrder": 3,
+      "title": "Class 03: AI Hardware & Inference Metrics — GPU HBM, TPU, LPU SRAM, TTFT, TPS, TPOT & Token Billing",
+      "resources": [
+        {
+          "title": "The Illustrated Transformer",
+          "url": "https://jalammar.github.io/illustrated-transformer/",
+          "source": "Jay Alammar",
+          "summary": "Visual step-by-step blog walkthrough of multi-head self-attention, positional encoding, and transformers.",
+          "type": "blog"
+        },
+        {
+          "title": "vLLM Documentation: High-Throughput LLM Serving",
+          "url": "https://docs.vllm.ai/en/latest/",
+          "source": "vLLM Docs",
+          "summary": "Official reference on PagedAttention, continuous batching, quantization formats, and GPU inference optimization.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m02-i01-class-04-compute-bound-prefill-vs-memory-bound-decode-chunked-pr",
+      "moduleOrder": 2,
+      "itemOrder": 1,
+      "title": "Class 04: Compute-Bound Prefill vs. Memory-Bound Decode & Chunked Prefill",
+      "resources": [
+        {
+          "title": "The Illustrated Transformer",
+          "url": "https://jalammar.github.io/illustrated-transformer/",
+          "source": "Jay Alammar",
+          "summary": "Visual step-by-step blog walkthrough of multi-head self-attention, positional encoding, and transformers.",
+          "type": "blog"
+        },
+        {
+          "title": "vLLM Documentation: High-Throughput LLM Serving",
+          "url": "https://docs.vllm.ai/en/latest/",
+          "source": "vLLM Docs",
+          "summary": "Official reference on PagedAttention, continuous batching, quantization formats, and GPU inference optimization.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m02-i02-class-05-prefill-decode-disaggregation-nvlink-infiniband-rdma-pa",
+      "moduleOrder": 2,
+      "itemOrder": 2,
+      "title": "Class 05: Prefill-Decode Disaggregation, NVLink/InfiniBand/RDMA & Parallelism",
+      "resources": [
+        {
+          "title": "Patterns of Distributed Systems & Software Architecture",
+          "url": "https://martinfowler.com/articles/patterns-of-distributed-systems/",
+          "source": "Martin Fowler",
+          "summary": "Authoritative engineering series explaining replication logs, heartbeats, partitioning, caching, and fault tolerance.",
+          "type": "blog"
+        },
+        {
+          "title": "vLLM Documentation: High-Throughput LLM Serving",
+          "url": "https://docs.vllm.ai/en/latest/",
+          "source": "vLLM Docs",
+          "summary": "Official reference on PagedAttention, continuous batching, quantization formats, and GPU inference optimization.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m02-i03-class-06-auto-scaling-warm-pools-capacity-planning",
+      "moduleOrder": 2,
+      "itemOrder": 3,
+      "title": "Class 06: Auto-Scaling, Warm Pools & Capacity Planning",
+      "resources": [
+        {
+          "title": "Patterns of Distributed Systems & Software Architecture",
+          "url": "https://martinfowler.com/articles/patterns-of-distributed-systems/",
+          "source": "Martin Fowler",
+          "summary": "Authoritative engineering series explaining replication logs, heartbeats, partitioning, caching, and fault tolerance.",
+          "type": "blog"
+        },
+        {
+          "title": "The Illustrated Transformer",
+          "url": "https://jalammar.github.io/illustrated-transformer/",
+          "source": "Jay Alammar",
+          "summary": "Visual step-by-step blog walkthrough of multi-head self-attention, positional encoding, and transformers.",
+          "type": "blog"
+        }
+      ]
+    },
+    {
+      "itemKey": "m03-i01-class-07-back-of-the-envelope-token-gpu-cost-estimation",
+      "moduleOrder": 3,
+      "itemOrder": 1,
+      "title": "Class 07: Back-of-the-Envelope Token, GPU & Cost Estimation",
+      "resources": [
+        {
+          "title": "The Illustrated Transformer",
+          "url": "https://jalammar.github.io/illustrated-transformer/",
+          "source": "Jay Alammar",
+          "summary": "Visual step-by-step blog walkthrough of multi-head self-attention, positional encoding, and transformers.",
+          "type": "blog"
+        },
+        {
+          "title": "pgvector: Open-Source Vector Similarity Search for PostgreSQL",
+          "url": "https://github.com/pgvector/pgvector",
+          "source": "pgvector",
+          "summary": "Technical reference covering HNSW vs IVFFlat indexing, distance operators, and hybrid SQL vector retrieval.",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m03-i02-class-08-llm-load-balancing-least-outstanding-tokens-prefix-awar",
+      "moduleOrder": 3,
+      "itemOrder": 2,
+      "title": "Class 08: LLM Load Balancing — Least Outstanding Tokens, Prefix-Aware Routing & Sticky Sessions",
+      "resources": [
+        {
+          "title": "The Illustrated Transformer",
+          "url": "https://jalammar.github.io/illustrated-transformer/",
+          "source": "Jay Alammar",
+          "summary": "Visual step-by-step blog walkthrough of multi-head self-attention, positional encoding, and transformers.",
+          "type": "blog"
+        },
+        {
+          "title": "Patterns of Distributed Systems & Software Architecture",
+          "url": "https://martinfowler.com/articles/patterns-of-distributed-systems/",
+          "source": "Martin Fowler",
+          "summary": "Authoritative engineering series explaining replication logs, heartbeats, partitioning, caching, and fault tolerance.",
+          "type": "blog"
+        }
+      ]
+    },
+    {
+      "itemKey": "m04-i01-class-09-kv-cache-pagedattention-kv-cache-compression",
+      "moduleOrder": 4,
+      "itemOrder": 1,
+      "title": "Class 09: KV Cache, PagedAttention & KV Cache Compression",
+      "resources": [
+        {
+          "title": "vLLM Documentation: High-Throughput LLM Serving",
+          "url": "https://docs.vllm.ai/en/latest/",
+          "source": "vLLM Docs",
+          "summary": "Official reference on PagedAttention, continuous batching, quantization formats, and GPU inference optimization.",
+          "type": "docs"
+        },
+        {
+          "title": "The Illustrated Transformer",
+          "url": "https://jalammar.github.io/illustrated-transformer/",
+          "source": "Jay Alammar",
+          "summary": "Visual step-by-step blog walkthrough of multi-head self-attention, positional encoding, and transformers.",
+          "type": "blog"
+        }
+      ]
+    },
+    {
+      "itemKey": "m04-i02-class-10-prompt-cache-semantic-cache-embedding-cache",
+      "moduleOrder": 4,
+      "itemOrder": 2,
+      "title": "Class 10: Prompt Cache, Semantic Cache & Embedding Cache",
+      "resources": [
+        {
+          "title": "The Illustrated Transformer",
+          "url": "https://jalammar.github.io/illustrated-transformer/",
+          "source": "Jay Alammar",
+          "summary": "Visual step-by-step blog walkthrough of multi-head self-attention, positional encoding, and transformers.",
+          "type": "blog"
+        },
+        {
+          "title": "Anthropic Guide: Building Effective AI Agents & Workflows",
+          "url": "https://www.anthropic.com/engineering/building-effective-agents",
+          "source": "Anthropic Engineering",
+          "summary": "Production engineering patterns comparing deterministic workflows, routing, tool use, and autonomous agents.",
+          "type": "blog"
+        }
+      ]
+    },
+    {
+      "itemKey": "m04-i03-class-11-llm-routing-rule-classifier-embedding-llm-as-router-cas",
+      "moduleOrder": 4,
+      "itemOrder": 3,
+      "title": "Class 11: LLM Routing — Rule, Classifier, Embedding, LLM-as-Router & Cascade",
+      "resources": [
+        {
+          "title": "The Illustrated Transformer",
+          "url": "https://jalammar.github.io/illustrated-transformer/",
+          "source": "Jay Alammar",
+          "summary": "Visual step-by-step blog walkthrough of multi-head self-attention, positional encoding, and transformers.",
+          "type": "blog"
+        },
+        {
+          "title": "Anthropic Guide: Building Effective AI Agents & Workflows",
+          "url": "https://www.anthropic.com/engineering/building-effective-agents",
+          "source": "Anthropic Engineering",
+          "summary": "Production engineering patterns comparing deterministic workflows, routing, tool use, and autonomous agents.",
+          "type": "blog"
+        }
+      ]
+    },
+    {
+      "itemKey": "m05-i01-class-12-vector-databases-cosine-dot-product-ann-hnsw-ivf-pq-dis",
+      "moduleOrder": 5,
+      "itemOrder": 1,
+      "title": "Class 12: Vector Databases, Cosine/Dot Product, ANN, HNSW, IVF+PQ, DiskANN & ScaNN",
+      "resources": [
+        {
+          "title": "pgvector: Open-Source Vector Similarity Search for PostgreSQL",
+          "url": "https://github.com/pgvector/pgvector",
+          "source": "pgvector",
+          "summary": "Technical reference covering HNSW vs IVFFlat indexing, distance operators, and hybrid SQL vector retrieval.",
+          "type": "guide"
+        },
+        {
+          "title": "vLLM Documentation: High-Throughput LLM Serving",
+          "url": "https://docs.vllm.ai/en/latest/",
+          "source": "vLLM Docs",
+          "summary": "Official reference on PagedAttention, continuous batching, quantization formats, and GPU inference optimization.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m05-i02-class-13-embedding-pipelines-model-selection-matryoshka-embeddin",
+      "moduleOrder": 5,
+      "itemOrder": 2,
+      "title": "Class 13: Embedding Pipelines, Model Selection & Matryoshka Embeddings",
+      "resources": [
+        {
+          "title": "pgvector: Open-Source Vector Similarity Search for PostgreSQL",
+          "url": "https://github.com/pgvector/pgvector",
+          "source": "pgvector",
+          "summary": "Technical reference covering HNSW vs IVFFlat indexing, distance operators, and hybrid SQL vector retrieval.",
+          "type": "guide"
+        },
+        {
+          "title": "GitHub Actions Documentation & CI/CD Workflows",
+          "url": "https://docs.github.com/en/actions",
+          "source": "GitHub Docs",
+          "summary": "Official manual for automated testing, build pipelines, secrets management, and continuous deployment.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m06-i01-class-14-document-parsing-ocr-tables-chunking-contextual-retriev",
+      "moduleOrder": 6,
+      "itemOrder": 1,
+      "title": "Class 14: Document Parsing, OCR, Tables, Chunking & Contextual Retrieval",
+      "resources": [
+        {
+          "title": "pgvector: Open-Source Vector Similarity Search for PostgreSQL",
+          "url": "https://github.com/pgvector/pgvector",
+          "source": "pgvector",
+          "summary": "Technical reference covering HNSW vs IVFFlat indexing, distance operators, and hybrid SQL vector retrieval.",
+          "type": "guide"
+        },
+        {
+          "title": "Anthropic Guide: Building Effective AI Agents & Workflows",
+          "url": "https://www.anthropic.com/engineering/building-effective-agents",
+          "source": "Anthropic Engineering",
+          "summary": "Production engineering patterns comparing deterministic workflows, routing, tool use, and autonomous agents.",
+          "type": "blog"
+        }
+      ]
+    },
+    {
+      "itemKey": "m06-i02-class-15-hybrid-search-bm25-vector-rrf-hyde-query-rewriting-rera",
+      "moduleOrder": 6,
+      "itemOrder": 2,
+      "title": "Class 15: Hybrid Search (BM25 + Vector/RRF), HyDE, Query Rewriting, Rerankers & ColBERT",
+      "resources": [
+        {
+          "title": "pgvector: Open-Source Vector Similarity Search for PostgreSQL",
+          "url": "https://github.com/pgvector/pgvector",
+          "source": "pgvector",
+          "summary": "Technical reference covering HNSW vs IVFFlat indexing, distance operators, and hybrid SQL vector retrieval.",
+          "type": "guide"
+        },
+        {
+          "title": "Anthropic Guide: Building Effective AI Agents & Workflows",
+          "url": "https://www.anthropic.com/engineering/building-effective-agents",
+          "source": "Anthropic Engineering",
+          "summary": "Production engineering patterns comparing deterministic workflows, routing, tool use, and autonomous agents.",
+          "type": "blog"
+        }
+      ]
+    },
+    {
+      "itemKey": "m06-i03-class-16-agentic-rag-graphrag-vectorless-rag-retrieval-routing",
+      "moduleOrder": 6,
+      "itemOrder": 3,
+      "title": "Class 16: Agentic RAG, GraphRAG, Vectorless RAG & Retrieval Routing",
+      "resources": [
+        {
+          "title": "Anthropic Guide: Building Effective AI Agents & Workflows",
+          "url": "https://www.anthropic.com/engineering/building-effective-agents",
+          "source": "Anthropic Engineering",
+          "summary": "Production engineering patterns comparing deterministic workflows, routing, tool use, and autonomous agents.",
+          "type": "blog"
+        },
+        {
+          "title": "pgvector: Open-Source Vector Similarity Search for PostgreSQL",
+          "url": "https://github.com/pgvector/pgvector",
+          "source": "pgvector",
+          "summary": "Technical reference covering HNSW vs IVFFlat indexing, distance operators, and hybrid SQL vector retrieval.",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m06-i04-class-17-context-window-management-context-rot-lost-in-the-middl",
+      "moduleOrder": 6,
+      "itemOrder": 4,
+      "title": "Class 17: Context Window Management — Context Rot, Lost in the Middle, RoPE Decay & Compaction",
+      "resources": [
+        {
+          "title": "Anthropic Guide: Building Effective AI Agents & Workflows",
+          "url": "https://www.anthropic.com/engineering/building-effective-agents",
+          "source": "Anthropic Engineering",
+          "summary": "Production engineering patterns comparing deterministic workflows, routing, tool use, and autonomous agents.",
+          "type": "blog"
+        },
+        {
+          "title": "The Illustrated Transformer",
+          "url": "https://jalammar.github.io/illustrated-transformer/",
+          "source": "Jay Alammar",
+          "summary": "Visual step-by-step blog walkthrough of multi-head self-attention, positional encoding, and transformers.",
+          "type": "blog"
+        }
+      ]
+    },
+    {
+      "itemKey": "m07-i01-class-18-streaming-sse-done-vs-websockets-long-lb-timeouts",
+      "moduleOrder": 7,
+      "itemOrder": 1,
+      "title": "Class 18: Streaming — SSE [DONE] vs WebSockets & Long LB Timeouts",
+      "resources": [
+        {
+          "title": "Patterns of Distributed Systems & Software Architecture",
+          "url": "https://martinfowler.com/articles/patterns-of-distributed-systems/",
+          "source": "Martin Fowler",
+          "summary": "Authoritative engineering series explaining replication logs, heartbeats, partitioning, caching, and fault tolerance.",
+          "type": "blog"
+        },
+        {
+          "title": "PostgreSQL Indexes, EXPLAIN & Transaction Isolation",
+          "url": "https://www.postgresql.org/docs/current/indexes.html",
+          "source": "PostgreSQL Docs",
+          "summary": "Deep official documentation on B-tree/GIN index selection, query planning, and safe database concurrency.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m07-i02-class-19-async-job-queues-kafka-vs-sqs-rabbitmq",
+      "moduleOrder": 7,
+      "itemOrder": 2,
+      "title": "Class 19: Async Job Queues — Kafka vs SQS/RabbitMQ",
+      "resources": [
+        {
+          "title": "Patterns of Distributed Systems & Software Architecture",
+          "url": "https://martinfowler.com/articles/patterns-of-distributed-systems/",
+          "source": "Martin Fowler",
+          "summary": "Authoritative engineering series explaining replication logs, heartbeats, partitioning, caching, and fault tolerance.",
+          "type": "blog"
+        },
+        {
+          "title": "PostgreSQL Indexes, EXPLAIN & Transaction Isolation",
+          "url": "https://www.postgresql.org/docs/current/indexes.html",
+          "source": "PostgreSQL Docs",
+          "summary": "Deep official documentation on B-tree/GIN index selection, query planning, and safe database concurrency.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m07-i03-class-20-multi-dimensional-rate-limiting-ai-gateway-architecture",
+      "moduleOrder": 7,
+      "itemOrder": 3,
+      "title": "Class 20: Multi-Dimensional Rate Limiting & AI Gateway Architecture",
+      "resources": [
+        {
+          "title": "Patterns of Distributed Systems & Software Architecture",
+          "url": "https://martinfowler.com/articles/patterns-of-distributed-systems/",
+          "source": "Martin Fowler",
+          "summary": "Authoritative engineering series explaining replication logs, heartbeats, partitioning, caching, and fault tolerance.",
+          "type": "blog"
+        },
+        {
+          "title": "The Illustrated Transformer",
+          "url": "https://jalammar.github.io/illustrated-transformer/",
+          "source": "Jay Alammar",
+          "summary": "Visual step-by-step blog walkthrough of multi-head self-attention, positional encoding, and transformers.",
+          "type": "blog"
+        }
+      ]
+    },
+    {
+      "itemKey": "m08-i01-class-21-agent-foundations-ai-orchestration-vs-agents-loop-graph",
+      "moduleOrder": 8,
+      "itemOrder": 1,
+      "title": "Class 21: Agent Foundations, AI Orchestration vs Agents, Loop & Graph Engineering",
+      "resources": [
+        {
+          "title": "Anthropic Guide: Building Effective AI Agents & Workflows",
+          "url": "https://www.anthropic.com/engineering/building-effective-agents",
+          "source": "Anthropic Engineering",
+          "summary": "Production engineering patterns comparing deterministic workflows, routing, tool use, and autonomous agents.",
+          "type": "blog"
+        },
+        {
+          "title": "Model Context Protocol (MCP) Architecture Introduction",
+          "url": "https://modelcontextprotocol.io/introduction",
+          "source": "MCP Specification",
+          "summary": "Official protocol specification for connecting AI applications securely to external tools and data sources.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m08-i02-class-22-react-plan-and-execute-reflection-deep-research-compute",
+      "moduleOrder": 8,
+      "itemOrder": 2,
+      "title": "Class 22: ReAct, Plan-and-Execute, Reflection, Deep Research & Computer-Use Agents",
+      "resources": [
+        {
+          "title": "Anthropic Guide: Building Effective AI Agents & Workflows",
+          "url": "https://www.anthropic.com/engineering/building-effective-agents",
+          "source": "Anthropic Engineering",
+          "summary": "Production engineering patterns comparing deterministic workflows, routing, tool use, and autonomous agents.",
+          "type": "blog"
+        },
+        {
+          "title": "Model Context Protocol (MCP) Architecture Introduction",
+          "url": "https://modelcontextprotocol.io/introduction",
+          "source": "MCP Specification",
+          "summary": "Official protocol specification for connecting AI applications securely to external tools and data sources.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m08-i03-class-23-tool-calling-mcp-agent-skills-structured-output",
+      "moduleOrder": 8,
+      "itemOrder": 3,
+      "title": "Class 23: Tool Calling, MCP, Agent Skills & Structured Output",
+      "resources": [
+        {
+          "title": "Anthropic Guide: Building Effective AI Agents & Workflows",
+          "url": "https://www.anthropic.com/engineering/building-effective-agents",
+          "source": "Anthropic Engineering",
+          "summary": "Production engineering patterns comparing deterministic workflows, routing, tool use, and autonomous agents.",
+          "type": "blog"
+        },
+        {
+          "title": "Model Context Protocol (MCP) Architecture Introduction",
+          "url": "https://modelcontextprotocol.io/introduction",
+          "source": "MCP Specification",
+          "summary": "Official protocol specification for connecting AI applications securely to external tools and data sources.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m08-i04-class-24-4-layer-agent-memory-stack-write-read-update-forget",
+      "moduleOrder": 8,
+      "itemOrder": 4,
+      "title": "Class 24: 4-Layer Agent Memory Stack — Write, Read, Update & Forget",
+      "resources": [
+        {
+          "title": "Anthropic Guide: Building Effective AI Agents & Workflows",
+          "url": "https://www.anthropic.com/engineering/building-effective-agents",
+          "source": "Anthropic Engineering",
+          "summary": "Production engineering patterns comparing deterministic workflows, routing, tool use, and autonomous agents.",
+          "type": "blog"
+        },
+        {
+          "title": "pgvector: Open-Source Vector Similarity Search for PostgreSQL",
+          "url": "https://github.com/pgvector/pgvector",
+          "source": "pgvector",
+          "summary": "Technical reference covering HNSW vs IVFFlat indexing, distance operators, and hybrid SQL vector retrieval.",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m09-i01-class-25-multi-agent-principles-roles-orchestration-patterns",
+      "moduleOrder": 9,
+      "itemOrder": 1,
+      "title": "Class 25: Multi-Agent Principles, Roles & Orchestration Patterns",
+      "resources": [
+        {
+          "title": "Anthropic Guide: Building Effective AI Agents & Workflows",
+          "url": "https://www.anthropic.com/engineering/building-effective-agents",
+          "source": "Anthropic Engineering",
+          "summary": "Production engineering patterns comparing deterministic workflows, routing, tool use, and autonomous agents.",
+          "type": "blog"
+        },
+        {
+          "title": "vLLM Documentation: High-Throughput LLM Serving",
+          "url": "https://docs.vllm.ai/en/latest/",
+          "source": "vLLM Docs",
+          "summary": "Official reference on PagedAttention, continuous batching, quantization formats, and GPU inference optimization.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m09-i02-class-26-ai-subagents-a2a-agent2agent-protocol",
+      "moduleOrder": 9,
+      "itemOrder": 2,
+      "title": "Class 26: AI SubAgents & A2A Agent2Agent Protocol",
+      "resources": [
+        {
+          "title": "Patterns of Distributed Systems & Software Architecture",
+          "url": "https://martinfowler.com/articles/patterns-of-distributed-systems/",
+          "source": "Martin Fowler",
+          "summary": "Authoritative engineering series explaining replication logs, heartbeats, partitioning, caching, and fault tolerance.",
+          "type": "blog"
+        },
+        {
+          "title": "PostgreSQL Indexes, EXPLAIN & Transaction Isolation",
+          "url": "https://www.postgresql.org/docs/current/indexes.html",
+          "source": "PostgreSQL Docs",
+          "summary": "Deep official documentation on B-tree/GIN index selection, query planning, and safe database concurrency.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m10-i01-class-27-multimodal-systems-token-costs",
+      "moduleOrder": 10,
+      "itemOrder": 1,
+      "title": "Class 27: Multimodal Systems & Token Costs",
+      "resources": [
+        {
+          "title": "The Illustrated Transformer",
+          "url": "https://jalammar.github.io/illustrated-transformer/",
+          "source": "Jay Alammar",
+          "summary": "Visual step-by-step blog walkthrough of multi-head self-attention, positional encoding, and transformers.",
+          "type": "blog"
+        },
+        {
+          "title": "pgvector: Open-Source Vector Similarity Search for PostgreSQL",
+          "url": "https://github.com/pgvector/pgvector",
+          "source": "pgvector",
+          "summary": "Technical reference covering HNSW vs IVFFlat indexing, distance operators, and hybrid SQL vector retrieval.",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m10-i02-class-28-edge-ai-on-device-inference",
+      "moduleOrder": 10,
+      "itemOrder": 2,
+      "title": "Class 28: Edge AI & On-Device Inference",
+      "resources": [
+        {
+          "title": "vLLM Documentation: High-Throughput LLM Serving",
+          "url": "https://docs.vllm.ai/en/latest/",
+          "source": "vLLM Docs",
+          "summary": "Official reference on PagedAttention, continuous batching, quantization formats, and GPU inference optimization.",
+          "type": "docs"
+        },
+        {
+          "title": "Patterns of Distributed Systems & Software Architecture",
+          "url": "https://martinfowler.com/articles/patterns-of-distributed-systems/",
+          "source": "Martin Fowler",
+          "summary": "Authoritative engineering series explaining replication logs, heartbeats, partitioning, caching, and fault tolerance.",
+          "type": "blog"
+        }
+      ]
+    },
+    {
+      "itemKey": "m10-i03-class-29-real-time-voice-ai-architecture-latency-turn-taking",
+      "moduleOrder": 10,
+      "itemOrder": 3,
+      "title": "Class 29: Real-Time Voice AI Architecture, Latency & Turn-Taking",
+      "resources": [
+        {
+          "title": "Patterns of Distributed Systems & Software Architecture",
+          "url": "https://martinfowler.com/articles/patterns-of-distributed-systems/",
+          "source": "Martin Fowler",
+          "summary": "Authoritative engineering series explaining replication logs, heartbeats, partitioning, caching, and fault tolerance.",
+          "type": "blog"
+        },
+        {
+          "title": "vLLM Documentation: High-Throughput LLM Serving",
+          "url": "https://docs.vllm.ai/en/latest/",
+          "source": "vLLM Docs",
+          "summary": "Official reference on PagedAttention, continuous batching, quantization formats, and GPU inference optimization.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m10-i04-class-30-voice-telephony-spoken-prompts-ssml-voice-scaling",
+      "moduleOrder": 10,
+      "itemOrder": 4,
+      "title": "Class 30: Voice Telephony, Spoken Prompts, SSML & Voice Scaling",
+      "resources": [
+        {
+          "title": "Anthropic Guide: Building Effective AI Agents & Workflows",
+          "url": "https://www.anthropic.com/engineering/building-effective-agents",
+          "source": "Anthropic Engineering",
+          "summary": "Production engineering patterns comparing deterministic workflows, routing, tool use, and autonomous agents.",
+          "type": "blog"
+        },
+        {
+          "title": "Patterns of Distributed Systems & Software Architecture",
+          "url": "https://martinfowler.com/articles/patterns-of-distributed-systems/",
+          "source": "Martin Fowler",
+          "summary": "Authoritative engineering series explaining replication logs, heartbeats, partitioning, caching, and fault tolerance.",
+          "type": "blog"
+        }
+      ]
+    },
+    {
+      "itemKey": "m11-i01-class-31-guardrails-prompt-injection-dual-llm-pattern",
+      "moduleOrder": 11,
+      "itemOrder": 1,
+      "title": "Class 31: Guardrails, Prompt Injection & Dual-LLM Pattern",
+      "resources": [
+        {
+          "title": "Anthropic Guide: Building Effective AI Agents & Workflows",
+          "url": "https://www.anthropic.com/engineering/building-effective-agents",
+          "source": "Anthropic Engineering",
+          "summary": "Production engineering patterns comparing deterministic workflows, routing, tool use, and autonomous agents.",
+          "type": "blog"
+        },
+        {
+          "title": "The Illustrated Transformer",
+          "url": "https://jalammar.github.io/illustrated-transformer/",
+          "source": "Jay Alammar",
+          "summary": "Visual step-by-step blog walkthrough of multi-head self-attention, positional encoding, and transformers.",
+          "type": "blog"
+        }
+      ]
+    },
+    {
+      "itemKey": "m11-i02-class-32-data-poisoning-ai-red-teaming-llm-watermarking",
+      "moduleOrder": 11,
+      "itemOrder": 2,
+      "title": "Class 32: Data Poisoning, AI Red Teaming & LLM Watermarking",
+      "resources": [
+        {
+          "title": "Anthropic Guide: Building Effective AI Agents & Workflows",
+          "url": "https://www.anthropic.com/engineering/building-effective-agents",
+          "source": "Anthropic Engineering",
+          "summary": "Production engineering patterns comparing deterministic workflows, routing, tool use, and autonomous agents.",
+          "type": "blog"
+        },
+        {
+          "title": "The Illustrated Transformer",
+          "url": "https://jalammar.github.io/illustrated-transformer/",
+          "source": "Jay Alammar",
+          "summary": "Visual step-by-step blog walkthrough of multi-head self-attention, positional encoding, and transformers.",
+          "type": "blog"
+        }
+      ]
+    },
+    {
+      "itemKey": "m12-i01-class-33-privacy-compliance-gdpr-hipaa-eu-ai-act-dpdp-pii-redact",
+      "moduleOrder": 12,
+      "itemOrder": 1,
+      "title": "Class 33: Privacy & Compliance — GDPR, HIPAA, EU AI Act, DPDP, PII Redaction & Data Residency",
+      "resources": [
+        {
+          "title": "PostgreSQL Indexes, EXPLAIN & Transaction Isolation",
+          "url": "https://www.postgresql.org/docs/current/indexes.html",
+          "source": "PostgreSQL Docs",
+          "summary": "Deep official documentation on B-tree/GIN index selection, query planning, and safe database concurrency.",
+          "type": "docs"
+        },
+        {
+          "title": "Docker Get Started: Containers, Images & Compose",
+          "url": "https://docs.docker.com/get-started/",
+          "source": "Docker Docs",
+          "summary": "Official guide to reproducible container builds, multi-service Compose stacks, and runtime isolation.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m12-i02-class-34-audit-logs-multi-tenant-isolation",
+      "moduleOrder": 12,
+      "itemOrder": 2,
+      "title": "Class 34: Audit Logs & Multi-Tenant Isolation",
+      "resources": [
+        {
+          "title": "Anthropic Guide: Building Effective AI Agents & Workflows",
+          "url": "https://www.anthropic.com/engineering/building-effective-agents",
+          "source": "Anthropic Engineering",
+          "summary": "Production engineering patterns comparing deterministic workflows, routing, tool use, and autonomous agents.",
+          "type": "blog"
+        },
+        {
+          "title": "Patterns of Distributed Systems & Software Architecture",
+          "url": "https://martinfowler.com/articles/patterns-of-distributed-systems/",
+          "source": "Martin Fowler",
+          "summary": "Authoritative engineering series explaining replication logs, heartbeats, partitioning, caching, and fault tolerance.",
+          "type": "blog"
+        }
+      ]
+    },
+    {
+      "itemKey": "m13-i01-class-35-ai-observability-opentelemetry-traces-spans-platforms",
+      "moduleOrder": 13,
+      "itemOrder": 1,
+      "title": "Class 35: AI Observability — OpenTelemetry Traces, Spans & Platforms",
+      "resources": [
+        {
+          "title": "Anthropic Guide: Building Effective AI Agents & Workflows",
+          "url": "https://www.anthropic.com/engineering/building-effective-agents",
+          "source": "Anthropic Engineering",
+          "summary": "Production engineering patterns comparing deterministic workflows, routing, tool use, and autonomous agents.",
+          "type": "blog"
+        },
+        {
+          "title": "Patterns of Distributed Systems & Software Architecture",
+          "url": "https://martinfowler.com/articles/patterns-of-distributed-systems/",
+          "source": "Martin Fowler",
+          "summary": "Authoritative engineering series explaining replication logs, heartbeats, partitioning, caching, and fault tolerance.",
+          "type": "blog"
+        }
+      ]
+    },
+    {
+      "itemKey": "m13-i02-class-36-evals-llm-as-a-judge-bias-mitigation-rag-triad-agent-ev",
+      "moduleOrder": 13,
+      "itemOrder": 2,
+      "title": "Class 36: Evals — LLM-as-a-Judge, Bias Mitigation, RAG Triad & Agent Evaluation",
+      "resources": [
+        {
+          "title": "Anthropic Guide: Building Effective AI Agents & Workflows",
+          "url": "https://www.anthropic.com/engineering/building-effective-agents",
+          "source": "Anthropic Engineering",
+          "summary": "Production engineering patterns comparing deterministic workflows, routing, tool use, and autonomous agents.",
+          "type": "blog"
+        },
+        {
+          "title": "The Illustrated Transformer",
+          "url": "https://jalammar.github.io/illustrated-transformer/",
+          "source": "Jay Alammar",
+          "summary": "Visual step-by-step blog walkthrough of multi-head self-attention, positional encoding, and transformers.",
+          "type": "blog"
+        }
+      ]
+    },
+    {
+      "itemKey": "m13-i03-class-37-prompt-management-dspy-fault-tolerance",
+      "moduleOrder": 13,
+      "itemOrder": 3,
+      "title": "Class 37: Prompt Management, DSPy & Fault Tolerance",
+      "resources": [
+        {
+          "title": "Anthropic Guide: Building Effective AI Agents & Workflows",
+          "url": "https://www.anthropic.com/engineering/building-effective-agents",
+          "source": "Anthropic Engineering",
+          "summary": "Production engineering patterns comparing deterministic workflows, routing, tool use, and autonomous agents.",
+          "type": "blog"
+        },
+        {
+          "title": "GitHub Actions Documentation & CI/CD Workflows",
+          "url": "https://docs.github.com/en/actions",
+          "source": "GitHub Docs",
+          "summary": "Official manual for automated testing, build pipelines, secrets management, and continuous deployment.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m14-i01-class-38-cost-optimization-levers-rag-vs-fine-tuning-lora-qlora",
+      "moduleOrder": 14,
+      "itemOrder": 1,
+      "title": "Class 38: Cost Optimization Levers, RAG vs. Fine-Tuning, LoRA/QLoRA & Registry",
+      "resources": [
+        {
+          "title": "Anthropic Guide: Building Effective AI Agents & Workflows",
+          "url": "https://www.anthropic.com/engineering/building-effective-agents",
+          "source": "Anthropic Engineering",
+          "summary": "Production engineering patterns comparing deterministic workflows, routing, tool use, and autonomous agents.",
+          "type": "blog"
+        },
+        {
+          "title": "Hugging Face LLM Course & PEFT Fine-Tuning Docs",
+          "url": "https://huggingface.co/learn/nlp-course",
+          "source": "Hugging Face",
+          "summary": "Comprehensive open course covering tokenization, pretrained transformers, datasets, and parameter-efficient fine-tuning.",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m14-i02-class-39-inference-optimization-quantization-batching-speculativ",
+      "moduleOrder": 14,
+      "itemOrder": 2,
+      "title": "Class 39: Inference Optimization — Quantization, Batching, Speculative Decoding & LRMs",
+      "resources": [
+        {
+          "title": "vLLM Documentation: High-Throughput LLM Serving",
+          "url": "https://docs.vllm.ai/en/latest/",
+          "source": "vLLM Docs",
+          "summary": "Official reference on PagedAttention, continuous batching, quantization formats, and GPU inference optimization.",
+          "type": "docs"
+        },
+        {
+          "title": "GitHub Actions Documentation & CI/CD Workflows",
+          "url": "https://docs.github.com/en/actions",
+          "source": "GitHub Docs",
+          "summary": "Official manual for automated testing, build pipelines, secrets management, and continuous deployment.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m14-i03-class-40-architecture-level-optimization-flash-attention-moe-dis",
+      "moduleOrder": 14,
+      "itemOrder": 3,
+      "title": "Class 40: Architecture-Level Optimization — Flash Attention, MoE, Distillation & GQA",
+      "resources": [
+        {
+          "title": "vLLM Documentation: High-Throughput LLM Serving",
+          "url": "https://docs.vllm.ai/en/latest/",
+          "source": "vLLM Docs",
+          "summary": "Official reference on PagedAttention, continuous batching, quantization formats, and GPU inference optimization.",
+          "type": "docs"
+        },
+        {
+          "title": "Patterns of Distributed Systems & Software Architecture",
+          "url": "https://martinfowler.com/articles/patterns-of-distributed-systems/",
+          "source": "Martin Fowler",
+          "summary": "Authoritative engineering series explaining replication logs, heartbeats, partitioning, caching, and fault tolerance.",
+          "type": "blog"
+        }
+      ]
+    },
+    {
+      "itemKey": "m15-i01-class-41-the-8-step-ai-system-design-interview-framework",
+      "moduleOrder": 15,
+      "itemOrder": 1,
+      "title": "Class 41: The 8-Step AI System Design Interview Framework",
+      "resources": [
+        {
+          "title": "Anthropic Guide: Building Effective AI Agents & Workflows",
+          "url": "https://www.anthropic.com/engineering/building-effective-agents",
+          "source": "Anthropic Engineering",
+          "summary": "Production engineering patterns comparing deterministic workflows, routing, tool use, and autonomous agents.",
+          "type": "blog"
+        },
+        {
+          "title": "Patterns of Distributed Systems & Software Architecture",
+          "url": "https://martinfowler.com/articles/patterns-of-distributed-systems/",
+          "source": "Martin Fowler",
+          "summary": "Authoritative engineering series explaining replication logs, heartbeats, partitioning, caching, and fault tolerance.",
+          "type": "blog"
+        }
+      ]
+    },
+    {
+      "itemKey": "m15-i02-class-42-real-world-case-studies-claude-code-cursor-10k-call-voi",
+      "moduleOrder": 15,
+      "itemOrder": 2,
+      "title": "Class 42: Real-World Case Studies — Claude Code, Cursor & 10k-Call Voice Agent + Top 12 Scenarios",
+      "resources": [
+        {
+          "title": "Patterns of Distributed Systems & Software Architecture",
+          "url": "https://martinfowler.com/articles/patterns-of-distributed-systems/",
+          "source": "Martin Fowler",
+          "summary": "Authoritative engineering series explaining replication logs, heartbeats, partitioning, caching, and fault tolerance.",
+          "type": "blog"
+        },
+        {
+          "title": "PostgreSQL Indexes, EXPLAIN & Transaction Isolation",
+          "url": "https://www.postgresql.org/docs/current/indexes.html",
+          "source": "PostgreSQL Docs",
+          "summary": "Deep official documentation on B-tree/GIN index selection, query planning, and safe database concurrency.",
+          "type": "docs"
+        }
+      ]
+    }
+  ]
+}

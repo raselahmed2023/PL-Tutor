@@ -1,0 +1,684 @@
+{
+  "schemaVersion": 1,
+  "code": "PL-BI-201",
+  "slug": "bi-analyst-bootcamp",
+  "category": "Business",
+  "title": "Business Intelligence (BI) Analyst",
+  "summary": "End-to-end BI engineering and analytics: dimensional star schemas, analytical SQL, ELT pipelines, KPI metric trees, Power BI & DAX, Tableau/Looker dashboards, and executive storytelling.",
+  "language": "English",
+  "totalHours": 36,
+  "isPublished": false,
+  "hasDualTrack": false,
+  "maxPlaybackSpeed": 2,
+  "dripHourLocal": 21,
+  "enabledPlugins": [],
+  "roadmapMetadata": {
+    "difficulty": "intermediate",
+    "video_sourcing_policy": "quality-first-hi-en-bn"
+  },
+  "missions": [
+    {
+      "title": "Mission 01: Data Warehousing, SQL & Metric Pipelines",
+      "trackKey": "shared",
+      "isBonusReward": false
+    },
+    {
+      "title": "Mission 02: BI Platforms, Dashboards & Executive Reporting",
+      "trackKey": "shared",
+      "isBonusReward": false
+    }
+  ],
+  "modules": [
+    {
+      "orderIndex": 1,
+      "title": "Data Warehousing & Star Schema Modeling",
+      "mission": "Mission 01: Data Warehousing, SQL & Metric Pipelines",
+      "isCareerPrep": false,
+      "learningObjectives": [
+        "Model grain-accurate fact tables, conformed dimensions, and SCD Type 2 history",
+        "Write analytical SQL queries using CTEs, window functions, and cohort retention"
+      ],
+      "items": [
+        {
+          "key": "m01-i01-class-01-dimensional-modeling-star-schema-fact-dimension-tables",
+          "orderIndex": 1,
+          "itemType": "class",
+          "title": "Class 01: Dimensional Modeling, Star Schema & Fact/Dimension Tables",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "OLTP transactional vs OLAP analytical systems",
+            "Fact table grain definition and additive measures",
+            "Star schema vs snowflake schema trade-offs",
+            "Surrogate keys and conformed dimensions (dim_date)",
+            "Slowly Changing Dimensions: SCD Type 1 vs Type 2",
+            "Bridge tables and avoiding fan-out join inflation"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 01: Dimensional Modeling, Star Schema & Fact/Dimension Tables establishes why OLTP transactional vs OLAP analytical systems and Fact table grain definition and additive measures matter in real professional work.",
+            "practicalConnection": "Choosing the right fact grain and SCD strategy prevents double-counted revenue and broken historical reporting.",
+            "applications": [
+              "OLTP transactional vs OLAP analytical systems in production or applied projects",
+              "Fact table grain definition and additive measures in production or applied projects",
+              "Star schema vs snowflake schema trade-offs in production or applied projects"
+            ],
+            "outcome": "You can apply OLTP transactional vs OLAP analytical systems in a real project and defend your trade-offs."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m01-i02-homework-01-star-schema-scd-type-2-warehouse-design",
+          "orderIndex": 2,
+          "itemType": "assignment",
+          "title": "Homework 01: Star Schema & SCD Type 2 Warehouse Design",
+          "targetDurationMinutes": 30,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Design a star schema ERD for an e-commerce/SaaS business defining fact grain, conformed dimensions, surrogate keys, and SCD Type 2 customer tier history.",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "Design a star schema ERD for an e-commerce/SaaS business defining fact grain, conformed dimensions, surrogate keys, and SCD Type 2 customer tier history.",
+            "rubric": [
+              {
+                "criterion": "Grain precision",
+                "points": 34
+              },
+              {
+                "criterion": "Star schema cleanliness",
+                "points": 33
+              },
+              {
+                "criterion": "Correct SCD Type 2 handling",
+                "points": 33
+              }
+            ]
+          }
+        },
+        {
+          "key": "m01-i03-class-02-sql-for-business-intelligence-analytical-queries",
+          "orderIndex": 3,
+          "itemType": "class",
+          "title": "Class 02: SQL for Business Intelligence & Analytical Queries",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Modular analytical SQL with Common Table Expressions",
+            "Window functions: OVER, PARTITION BY, ORDER BY",
+            "Ranking, lead/lag, and period-over-period comparisons",
+            "Rolling 7-day and 28-day moving aggregations",
+            "SQL customer retention cohort queries",
+            "Indexing, partitioning, and execution plan tuning"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 02: SQL for Business Intelligence & Analytical Queries establishes why Modular analytical SQL with Common Table Expressions and Window functions: OVER, PARTITION BY, ORDER BY matter in real professional work.",
+            "practicalConnection": "Window functions and CTEs let BI analysts compute cohorts, rankings, and rolling trends cleanly inside the warehouse.",
+            "applications": [
+              "Modular analytical SQL with Common Table Expressions in production or applied projects",
+              "Window functions: OVER, PARTITION BY, ORDER BY in production or applied projects",
+              "Ranking, lead/lag, and period-over-period comparisons in production or applied projects"
+            ],
+            "outcome": "You can apply Modular analytical SQL with Common Table Expressions in a real project and defend your trade-offs."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m01-i04-homework-02-analytical-bi-sql-cohort-window-pack",
+          "orderIndex": 4,
+          "itemType": "assignment",
+          "title": "Homework 02: Analytical BI SQL Cohort & Window Pack",
+          "targetDurationMinutes": 30,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Write documented SQL queries computing monthly retention cohorts, rolling 28-day revenue, top-3 products per region, and MoM growth.",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "Write documented SQL queries computing monthly retention cohorts, rolling 28-day revenue, top-3 products per region, and MoM growth.",
+            "rubric": [
+              {
+                "criterion": "SQL correctness",
+                "points": 34
+              },
+              {
+                "criterion": "Window and CTE clarity",
+                "points": 33
+              },
+              {
+                "criterion": "Grain safety (zero fan-out)",
+                "points": 33
+              }
+            ]
+          }
+        },
+        {
+          "key": "m01-i05-data-warehousing-star-schema-modeling-checkpoint",
+          "orderIndex": 5,
+          "itemType": "quiz",
+          "title": "Data Warehousing & Star Schema Modeling checkpoint",
+          "targetDurationMinutes": 20,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        }
+      ]
+    },
+    {
+      "orderIndex": 2,
+      "title": "ETL/ELT Pipelines & Metric Architecture",
+      "mission": "Mission 01: Data Warehousing, SQL & Metric Pipelines",
+      "isCareerPrep": false,
+      "learningObjectives": [
+        "Design idempotent ELT staging-to-mart layers with data quality checks",
+        "Build KPI metric driver trees and governed semantic definitions"
+      ],
+      "items": [
+        {
+          "key": "m02-i01-class-03-etl-vs-elt-pipelines-incremental-loads-data-quality",
+          "orderIndex": 1,
+          "itemType": "class",
+          "title": "Class 03: ETL vs. ELT Pipelines, Incremental Loads & Data Quality",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "ETL vs cloud-warehouse ELT architecture",
+            "Staging, intermediate, and mart transformation layers",
+            "Incremental loading with high-watermark checkpoints",
+            "Idempotent partition loads and deduplication",
+            "Data contracts and detecting upstream schema drift",
+            "Automated freshness, null, and uniqueness tests"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 03: ETL vs. ELT Pipelines, Incremental Loads & Data Quality establishes why ETL vs cloud-warehouse ELT architecture and Staging, intermediate, and mart transformation layers matter in real professional work.",
+            "practicalConnection": "Idempotent ELT builds and automated freshness tests ensure leadership dashboards never break silently after retries or schema changes.",
+            "applications": [
+              "ETL vs cloud-warehouse ELT architecture in production or applied projects",
+              "Staging, intermediate, and mart transformation layers in production or applied projects",
+              "Incremental loading with high-watermark checkpoints in production or applied projects"
+            ],
+            "outcome": "You can apply ETL vs cloud-warehouse ELT architecture in a real project and defend your trade-offs."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m02-i02-homework-03-idempotent-elt-staging-model-quality-tests",
+          "orderIndex": 2,
+          "itemType": "assignment",
+          "title": "Homework 03: Idempotent ELT Staging Model & Quality Tests",
+          "targetDurationMinutes": 30,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Author an incremental SQL staging-to-mart pipeline spec with deduplication keys, idempotent merge logic, and four automated data quality assertions.",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "Author an incremental SQL staging-to-mart pipeline spec with deduplication keys, idempotent merge logic, and four automated data quality assertions.",
+            "rubric": [
+              {
+                "criterion": "Idempotency and incremental logic",
+                "points": 34
+              },
+              {
+                "criterion": "Schema and quality tests",
+                "points": 33
+              },
+              {
+                "criterion": "Layer separation",
+                "points": 33
+              }
+            ]
+          }
+        },
+        {
+          "key": "m02-i03-class-04-kpi-frameworks-metric-trees-semantic-layers",
+          "orderIndex": 3,
+          "itemType": "class",
+          "title": "Class 04: KPI Frameworks, Metric Trees & Semantic Layers",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Decomposing revenue and retention into KPI driver trees",
+            "North Star vs diagnostic operational KPIs",
+            "Writing unambiguous numerator/denominator metric specs",
+            "Centralized semantic layers across BI tools",
+            "Preventing metric drift across Finance and Growth",
+            "Segmenting KPIs by acquisition channel and cohort"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 04: KPI Frameworks, Metric Trees & Semantic Layers establishes why Decomposing revenue and retention into KPI driver trees and North Star vs diagnostic operational KPIs matter in real professional work.",
+            "practicalConnection": "Governed metric trees and semantic layers stop departments from bringing conflicting KPI numbers into executive reviews.",
+            "applications": [
+              "Decomposing revenue and retention into KPI driver trees in production or applied projects",
+              "North Star vs diagnostic operational KPIs in production or applied projects",
+              "Writing unambiguous numerator/denominator metric specs in production or applied projects"
+            ],
+            "outcome": "You can apply Decomposing revenue and retention into KPI driver trees in a real project and defend your trade-offs."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m02-i04-homework-04-enterprise-kpi-driver-tree-semantic-spec",
+          "orderIndex": 4,
+          "itemType": "assignment",
+          "title": "Homework 04: Enterprise KPI Driver Tree & Semantic Spec",
+          "targetDurationMinutes": 30,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Build a KPI driver tree for a subscription or retail business and write canonical semantic-layer definitions for five core executive metrics.",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "Build a KPI driver tree for a subscription or retail business and write canonical semantic-layer definitions for five core executive metrics.",
+            "rubric": [
+              {
+                "criterion": "Driver tree math",
+                "points": 34
+              },
+              {
+                "criterion": "Metric ambiguity removal",
+                "points": 33
+              },
+              {
+                "criterion": "Semantic governance",
+                "points": 33
+              }
+            ]
+          }
+        },
+        {
+          "key": "m02-i05-project-01-star-schema-warehouse-sql-kpi-layer",
+          "orderIndex": 5,
+          "itemType": "project",
+          "title": "Project 01: Star Schema Warehouse & SQL KPI Layer",
+          "targetDurationMinutes": 90,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Deliver a complete SQL warehouse repository containing star-schema DDL, incremental mart transforms, quality tests, and documented KPI views.",
+          "pluginData": null,
+          "assignment": {
+            "type": "module_project",
+            "prompt": "Deliver a complete SQL warehouse repository containing star-schema DDL, incremental mart transforms, quality tests, and documented KPI views.",
+            "rubric": [
+              {
+                "criterion": "Model and grain integrity",
+                "points": 34
+              },
+              {
+                "criterion": "SQL and test quality",
+                "points": 33
+              },
+              {
+                "criterion": "KPI semantic alignment",
+                "points": 33
+              }
+            ]
+          }
+        },
+        {
+          "key": "m02-i06-etl-elt-pipelines-metric-architecture-checkpoint",
+          "orderIndex": 6,
+          "itemType": "quiz",
+          "title": "ETL/ELT Pipelines & Metric Architecture checkpoint",
+          "targetDurationMinutes": 20,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        }
+      ]
+    },
+    {
+      "orderIndex": 3,
+      "title": "Power BI: Power Query, Relationships & DAX",
+      "mission": "Mission 02: BI Platforms, Dashboards & Executive Reporting",
+      "isCareerPrep": false,
+      "learningObjectives": [
+        "Shape data in Power Query while preserving SQL query folding",
+        "Write context-safe DAX measures with CALCULATE and time intelligence"
+      ],
+      "items": [
+        {
+          "key": "m03-i01-class-05-power-query-m-transformations-bi-data-modeling",
+          "orderIndex": 1,
+          "itemType": "class",
+          "title": "Class 05: Power Query M Transformations & BI Data Modeling",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Power Query M shaping, merging, and appending",
+            "Preserving SQL query folding for fast refreshes",
+            "Star-schema 1-to-many relationships in Power BI",
+            "Unidirectional vs bidirectional cross-filtering traps",
+            "Building and marking a contiguous Date table",
+            "Cardinality, hidden keys, and model compression"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 05: Power Query M Transformations & BI Data Modeling establishes why Power Query M shaping, merging, and appending and Preserving SQL query folding for fast refreshes matter in real professional work.",
+            "practicalConnection": "Clean star relationships and query folding cut Power BI refresh times dramatically and prevent ambiguous DAX filter results.",
+            "applications": [
+              "Power Query M shaping, merging, and appending in production or applied projects",
+              "Preserving SQL query folding for fast refreshes in production or applied projects",
+              "Star-schema 1-to-many relationships in Power BI in production or applied projects"
+            ],
+            "outcome": "You can apply Power Query M shaping, merging, and appending in a real project and defend your trade-offs."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m03-i02-homework-05-power-query-shaping-star-model-checklist",
+          "orderIndex": 2,
+          "itemType": "assignment",
+          "title": "Homework 05: Power Query Shaping & Star Model Checklist",
+          "targetDurationMinutes": 30,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Document a Power Query transformation pipeline preserving query folding alongside a verified 1-to-many Power BI star model with a marked Date dimension.",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "Document a Power Query transformation pipeline preserving query folding alongside a verified 1-to-many Power BI star model with a marked Date dimension.",
+            "rubric": [
+              {
+                "criterion": "Query folding awareness",
+                "points": 34
+              },
+              {
+                "criterion": "Star relationship hygiene",
+                "points": 33
+              },
+              {
+                "criterion": "Date table setup",
+                "points": 33
+              }
+            ]
+          }
+        },
+        {
+          "key": "m03-i03-class-06-dax-measures-calculate-time-intelligence",
+          "orderIndex": 3,
+          "itemType": "class",
+          "title": "Class 06: DAX Measures, CALCULATE & Time Intelligence",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Row context vs filter context fundamentals",
+            "CALCULATE filter overrides and context transition",
+            "Iterator functions: SUMX, AVERAGEX, RANKX",
+            "Time intelligence: YTD, QTD, SAMEPERIODLASTYEAR",
+            "Using VAR variables and DIVIDE for clean DAX",
+            "Diagnosing slow visuals with DAX Studio / Performance Analyzer"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 06: DAX Measures, CALCULATE & Time Intelligence establishes why Row context vs filter context fundamentals and CALCULATE filter overrides and context transition matter in real professional work.",
+            "practicalConnection": "Mastering filter context and CALCULATE separates reliable BI analysts from fragile calculated-column workarounds.",
+            "applications": [
+              "Row context vs filter context fundamentals in production or applied projects",
+              "CALCULATE filter overrides and context transition in production or applied projects",
+              "Iterator functions: SUMX, AVERAGEX, RANKX in production or applied projects"
+            ],
+            "outcome": "You can apply Row context vs filter context fundamentals in a real project and defend your trade-offs."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m03-i04-homework-06-dax-time-intelligence-margin-measure-pack",
+          "orderIndex": 4,
+          "itemType": "assignment",
+          "title": "Homework 06: DAX Time-Intelligence & Margin Measure Pack",
+          "targetDurationMinutes": 30,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Write and document eight production DAX measures covering Revenue, Gross Margin %, YoY Growth %, YTD Revenue, and dynamic top-N share using VAR and CALCULATE.",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "Write and document eight production DAX measures covering Revenue, Gross Margin %, YoY Growth %, YTD Revenue, and dynamic top-N share using VAR and CALCULATE.",
+            "rubric": [
+              {
+                "criterion": "Filter context accuracy",
+                "points": 34
+              },
+              {
+                "criterion": "Time intelligence logic",
+                "points": 33
+              },
+              {
+                "criterion": "Clean VAR/DIVIDE style",
+                "points": 33
+              }
+            ]
+          }
+        },
+        {
+          "key": "m03-i05-power-bi-power-query-relationships-dax-checkpoint",
+          "orderIndex": 5,
+          "itemType": "quiz",
+          "title": "Power BI: Power Query, Relationships & DAX checkpoint",
+          "targetDurationMinutes": 20,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        }
+      ]
+    },
+    {
+      "orderIndex": 4,
+      "title": "Tableau, Looker & Executive BI Storytelling",
+      "mission": "Mission 02: BI Platforms, Dashboards & Executive Reporting",
+      "isCareerPrep": true,
+      "learningObjectives": [
+        "Build interactive Tableau LOD dashboards and Looker semantic models",
+        "Communicate KPI variance narratives clearly to executive stakeholders"
+      ],
+      "items": [
+        {
+          "key": "m04-i01-class-07-tableau-looker-interactive-dashboards",
+          "orderIndex": 1,
+          "itemType": "class",
+          "title": "Class 07: Tableau & Looker Interactive Dashboards",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Tableau FIXED, INCLUDE, and EXCLUDE LOD expressions",
+            "Interactive parameters, sets, and action filters",
+            "Looker LookML views, explores, and governed measures",
+            "Pre-attentive visual encoding and bullet charts",
+            "Removing chart junk and choosing right chart types",
+            "Extract vs live connection performance trade-offs"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 07: Tableau & Looker Interactive Dashboards establishes why Tableau FIXED, INCLUDE, and EXCLUDE LOD expressions and Interactive parameters, sets, and action filters matter in real professional work.",
+            "practicalConnection": "Combining LOD expressions with clean visual hierarchy turns static charts into responsive diagnostic BI apps.",
+            "applications": [
+              "Tableau FIXED, INCLUDE, and EXCLUDE LOD expressions in production or applied projects",
+              "Interactive parameters, sets, and action filters in production or applied projects",
+              "Looker LookML views, explores, and governed measures in production or applied projects"
+            ],
+            "outcome": "You can apply Tableau FIXED, INCLUDE, and EXCLUDE LOD expressions in a real project and defend your trade-offs."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m04-i02-homework-07-tableau-lod-interactive-drill-down-spec",
+          "orderIndex": 2,
+          "itemType": "assignment",
+          "title": "Homework 07: Tableau LOD & Interactive Drill-Down Spec",
+          "targetDurationMinutes": 30,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Build or specify a two-tier interactive dashboard using a FIXED LOD cohort calculation, parameter switches, and action-filtered regional drill-down.",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "Build or specify a two-tier interactive dashboard using a FIXED LOD cohort calculation, parameter switches, and action-filtered regional drill-down.",
+            "rubric": [
+              {
+                "criterion": "LOD expression accuracy",
+                "points": 34
+              },
+              {
+                "criterion": "Visual encoding discipline",
+                "points": 33
+              },
+              {
+                "criterion": "Interactive drill-down UX",
+                "points": 33
+              }
+            ]
+          }
+        },
+        {
+          "key": "m04-i03-class-08-executive-reporting-narrative-decks-bi-case-defense",
+          "orderIndex": 3,
+          "itemType": "class",
+          "title": "Class 08: Executive Reporting, Narrative Decks & BI Case Defense",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Action-oriented insight headlines vs generic titles",
+            "Writing concise KPI variance narratives (what, why, action)",
+            "Structuring executive overview -> diagnostic -> row detail",
+            "Scheduled anomaly alerting and executive digest design",
+            "Handling conflicting stakeholder metric questions",
+            "Defending BI architecture trade-offs in interviews"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 08: Executive Reporting, Narrative Decks & BI Case Defense establishes why Action-oriented insight headlines vs generic titles and Writing concise KPI variance narratives (what, why, action) matter in real professional work.",
+            "practicalConnection": "Decision-makers act on dashboards that open with an unambiguous headline and traceable variance drivers.",
+            "applications": [
+              "Action-oriented insight headlines vs generic titles in production or applied projects",
+              "Writing concise KPI variance narratives (what, why, action) in production or applied projects",
+              "Structuring executive overview -> diagnostic -> row detail in production or applied projects"
+            ],
+            "outcome": "You can apply Action-oriented insight headlines vs generic titles in a real project and defend your trade-offs."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m04-i04-homework-08-executive-weekly-business-review-memo",
+          "orderIndex": 4,
+          "itemType": "assignment",
+          "title": "Homework 08: Executive Weekly Business Review Memo",
+          "targetDurationMinutes": 30,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Author a one-page Weekly Business Review executive brief explaining a simulated 8% margin dip using KPI driver decomposition and clear recommended actions.",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "Author a one-page Weekly Business Review executive brief explaining a simulated 8% margin dip using KPI driver decomposition and clear recommended actions.",
+            "rubric": [
+              {
+                "criterion": "Executive brevity",
+                "points": 34
+              },
+              {
+                "criterion": "Root-cause variance logic",
+                "points": 33
+              },
+              {
+                "criterion": "Actionable recommendations",
+                "points": 33
+              }
+            ]
+          }
+        },
+        {
+          "key": "m04-i05-project-02-multi-page-power-bi-tableau-executive-suite",
+          "orderIndex": 5,
+          "itemType": "project",
+          "title": "Project 02: Multi-Page Power BI & Tableau Executive Suite",
+          "targetDurationMinutes": 90,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Build and document an executive-to-operational BI dashboard suite featuring KPI scorecards, YoY variance diagnostics, cohort views, and semantic metric definitions.",
+          "pluginData": null,
+          "assignment": {
+            "type": "module_project",
+            "prompt": "Build and document an executive-to-operational BI dashboard suite featuring KPI scorecards, YoY variance diagnostics, cohort views, and semantic metric definitions.",
+            "rubric": [
+              {
+                "criterion": "Metric and DAX/LOD accuracy",
+                "points": 34
+              },
+              {
+                "criterion": "Visual clarity and hierarchy",
+                "points": 33
+              },
+              {
+                "criterion": "Executive drill-through design",
+                "points": 33
+              }
+            ]
+          }
+        },
+        {
+          "key": "m04-i06-tableau-looker-executive-bi-storytelling-checkpoint",
+          "orderIndex": 6,
+          "itemType": "quiz",
+          "title": "Tableau, Looker & Executive BI Storytelling checkpoint",
+          "targetDurationMinutes": 20,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m04-i07-final-capstone-end-to-end-enterprise-bi-analytics-platform",
+          "orderIndex": 7,
+          "itemType": "capstone",
+          "title": "Final Capstone: End-to-End Enterprise BI Analytics Platform",
+          "targetDurationMinutes": 120,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Deliver a complete enterprise BI solution spanning dimensional star-schema SQL, idempotent ELT transformations, quality tests, a semantic KPI layer, interactive BI dashboards, and an executive variance presentation.",
+          "pluginData": null,
+          "assignment": {
+            "type": "final_capstone",
+            "prompt": "Deliver a complete enterprise BI solution spanning dimensional star-schema SQL, idempotent ELT transformations, quality tests, a semantic KPI layer, interactive BI dashboards, and an executive variance presentation.",
+            "rubric": [
+              {
+                "criterion": "Warehouse and SQL rigor",
+                "points": 34
+              },
+              {
+                "criterion": "DAX/LOD and dashboard craft",
+                "points": 33
+              },
+              {
+                "criterion": "Executive storytelling and governance",
+                "points": 33
+              }
+            ]
+          }
+        },
+        {
+          "key": "m04-i08-mock-bi-analyst-interview-with-professor-tou",
+          "orderIndex": 8,
+          "itemType": "mock_interview",
+          "title": "Mock BI Analyst Interview with Professor Tou",
+          "targetDurationMinutes": 30,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Complete a live BI Analyst interview with Professor Tou: model a star schema live, debug a DAX/SQL grain bug, and present an executive KPI variance story.",
+          "pluginData": null,
+          "assignment": null
+        }
+      ]
+    }
+  ]
+}

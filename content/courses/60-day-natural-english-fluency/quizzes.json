@@ -1,0 +1,2781 @@
+{
+  "courseCode": "PL-ENG-101",
+  "quizzes": [
+    {
+      "itemKey": "m01-i15-module-01-quiz-thinking-in-english-pronunciation-daily-fluency-h",
+      "moduleOrder": 1,
+      "itemOrder": 15,
+      "title": "Module 01 Quiz: Thinking in English, Pronunciation & Daily Fluency Habits (90% Gate)",
+      "passThreshold": 90,
+      "questions": [
+        {
+          "id": "017aad9b4f49a282-1",
+          "prompt": "Which option best matches “unit of speech organized around a vowel sound”?",
+          "options": [
+            "minimal pair",
+            "syllable",
+            "self-recording",
+            "rhythm"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “syllable” is “unit of speech organized around a vowel sound”.",
+          "skill": "foundation",
+          "topic": "syllable",
+          "objective": "Recognize the prerequisite concept syllable.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "017aad9b4f49a282-2",
+          "prompt": "Which option best matches “words differing in one sound”?",
+          "options": [
+            "linking",
+            "rhythm",
+            "minimal pair",
+            "syllable"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “minimal pair” is “words differing in one sound”.",
+          "skill": "foundation",
+          "topic": "minimal pair",
+          "objective": "Recognize the prerequisite concept minimal pair.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "017aad9b4f49a282-3",
+          "prompt": "Which option best matches “connect sounds across word boundaries”?",
+          "options": [
+            "self-recording",
+            "syllable",
+            "minimal pair",
+            "linking"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “linking” is “connect sounds across word boundaries”.",
+          "skill": "foundation",
+          "topic": "linking",
+          "objective": "Recognize the prerequisite concept linking.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "017aad9b4f49a282-4",
+          "prompt": "Which option best matches “capture your own speech for playback”?",
+          "options": [
+            "self-recording",
+            "rhythm",
+            "minimal pair",
+            "linking"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “self-recording” is “capture your own speech for playback”.",
+          "skill": "foundation",
+          "topic": "self-recording",
+          "objective": "Recognize the prerequisite concept self-recording.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "017aad9b4f49a282-5",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “emphasis on a syllable”",
+          "options": [
+            "intonation",
+            "stress",
+            "contraction",
+            "pause"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “stress” is “emphasis on a syllable”.",
+          "skill": "concept",
+          "topic": "stress",
+          "objective": "Distinguish stress from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "017aad9b4f49a282-6",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “pitch movement across an utterance”",
+          "options": [
+            "shadowing",
+            "pause",
+            "intonation",
+            "stress"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “intonation” is “pitch movement across an utterance”.",
+          "skill": "concept",
+          "topic": "intonation",
+          "objective": "Distinguish intonation from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "017aad9b4f49a282-7",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “repeat closely behind a speaker”",
+          "options": [
+            "contraction",
+            "stress",
+            "intonation",
+            "shadowing"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “shadowing” is “repeat closely behind a speaker”.",
+          "skill": "concept",
+          "topic": "shadowing",
+          "objective": "Distinguish shadowing from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "017aad9b4f49a282-8",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “short form such as I’m”",
+          "options": [
+            "contraction",
+            "pause",
+            "intonation",
+            "shadowing"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “contraction” is “short form such as I’m”.",
+          "skill": "concept",
+          "topic": "contraction",
+          "objective": "Distinguish contraction from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "017aad9b4f49a282-9",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “brief silence between phrases”",
+          "options": [
+            "stress",
+            "pause",
+            "shadowing",
+            "contraction"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “pause” is “brief silence between phrases”.",
+          "skill": "concept",
+          "topic": "pause",
+          "objective": "Distinguish pause from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "017aad9b4f49a282-10",
+          "prompt": "A speaker emphasizes the first syllable of REcord as a noun. Which option fits?",
+          "options": [
+            "intonation",
+            "contraction",
+            "stress",
+            "pause"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “stress” is “emphasis on a syllable”.",
+          "skill": "application",
+          "topic": "stress",
+          "objective": "Identify when to apply stress in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "017aad9b4f49a282-11",
+          "prompt": "A speaker’s pitch rises at the end of a yes-or-no question. Which option fits?",
+          "options": [
+            "shadowing",
+            "pause",
+            "stress",
+            "intonation"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “intonation” is “pitch movement across an utterance”.",
+          "skill": "application",
+          "topic": "intonation",
+          "objective": "Identify when to apply intonation in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "017aad9b4f49a282-12",
+          "prompt": "A learner repeats recorded speech almost simultaneously with the speaker. Which option fits?",
+          "options": [
+            "shadowing",
+            "contraction",
+            "stress",
+            "intonation"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “shadowing” is “repeat closely behind a speaker”.",
+          "skill": "application",
+          "topic": "shadowing",
+          "objective": "Identify when to apply shadowing in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "017aad9b4f49a282-13",
+          "prompt": "In informal speech, “I am” becomes “I’m”. Which option fits?",
+          "options": [
+            "pause",
+            "contraction",
+            "intonation",
+            "shadowing"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “contraction” is “short form such as I’m”.",
+          "skill": "application",
+          "topic": "contraction",
+          "objective": "Identify when to apply contraction in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "017aad9b4f49a282-14",
+          "prompt": "A speaker leaves a short silence between two ideas. Which option fits?",
+          "options": [
+            "stress",
+            "shadowing",
+            "pause",
+            "contraction"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “pause” is “brief silence between phrases”.",
+          "skill": "application",
+          "topic": "pause",
+          "objective": "Identify when to apply pause in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "017aad9b4f49a282-15",
+          "prompt": "Count the spoken beats in ‘banana’. Which option fits?",
+          "options": [
+            "minimal pair",
+            "self-recording",
+            "rhythm",
+            "syllable"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “syllable” is “unit of speech organized around a vowel sound”.",
+          "skill": "scenario",
+          "topic": "syllable",
+          "objective": "Identify when to apply syllable in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "017aad9b4f49a282-16",
+          "prompt": "Compare the sounds in ‘ship’ and ‘sheep’. Which option fits?",
+          "options": [
+            "minimal pair",
+            "linking",
+            "rhythm",
+            "syllable"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “minimal pair” is “words differing in one sound”.",
+          "skill": "scenario",
+          "topic": "minimal pair",
+          "objective": "Identify when to apply minimal pair in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "017aad9b4f49a282-17",
+          "prompt": "Join the final sound of one word to the next vowel. Which option fits?",
+          "options": [
+            "self-recording",
+            "linking",
+            "syllable",
+            "minimal pair"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “linking” is “connect sounds across word boundaries”.",
+          "skill": "scenario",
+          "topic": "linking",
+          "objective": "Identify when to apply linking in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "017aad9b4f49a282-18",
+          "prompt": "Record your speech to listen back for errors. Which option fits?",
+          "options": [
+            "rhythm",
+            "minimal pair",
+            "self-recording",
+            "linking"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “self-recording” is “capture your own speech for playback”.",
+          "skill": "scenario",
+          "topic": "self-recording",
+          "objective": "Identify when to apply self-recording in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "017aad9b4f49a282-19",
+          "prompt": "A listener thought Ben sent the file. You say “MAYA sent the file,” stressing only the name. What are you correcting?",
+          "options": [
+            "Which file was sent",
+            "Who sent the file",
+            "When the file arrived"
+          ],
+          "correctIndex": 1,
+          "explanation": "Stressing the subject contrasts the actual sender with the person the listener expected.",
+          "skill": "advanced",
+          "topic": "Emphasis",
+          "objective": "Apply Emphasis in a new situation and justify the result.",
+          "draft": true,
+          "difficulty": "advanced"
+        },
+        {
+          "id": "017aad9b4f49a282-20",
+          "prompt": "Which sentence correctly shortens “They are ready”?",
+          "options": [
+            "Their ready.",
+            "There ready.",
+            "They’re ready."
+          ],
+          "correctIndex": 2,
+          "explanation": "The apostrophe marks omitted letters in “they are”.",
+          "skill": "advanced",
+          "topic": "Contractions",
+          "objective": "Apply Contractions in a new situation and justify the result.",
+          "draft": true,
+          "difficulty": "advanced"
+        }
+      ]
+    },
+    {
+      "itemKey": "m02-i17-module-02-quiz-spontaneous-everyday-conversations-social-ease-90",
+      "moduleOrder": 2,
+      "itemOrder": 17,
+      "title": "Module 02 Quiz: Spontaneous Everyday Conversations & Social Ease (90% Gate)",
+      "passThreshold": 90,
+      "questions": [
+        {
+          "id": "9a352be34d6b969d-1",
+          "prompt": "Which option best matches “emphasis on a syllable”?",
+          "options": [
+            "intonation",
+            "contraction",
+            "stress",
+            "pause"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “stress” is “emphasis on a syllable”.",
+          "skill": "foundation",
+          "topic": "stress",
+          "objective": "Recognize the prerequisite concept stress.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "9a352be34d6b969d-2",
+          "prompt": "Which option best matches “pitch movement across an utterance”?",
+          "options": [
+            "shadowing",
+            "pause",
+            "stress",
+            "intonation"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “intonation” is “pitch movement across an utterance”.",
+          "skill": "foundation",
+          "topic": "intonation",
+          "objective": "Recognize the prerequisite concept intonation.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "9a352be34d6b969d-3",
+          "prompt": "Which option best matches “repeat closely behind a speaker”?",
+          "options": [
+            "shadowing",
+            "contraction",
+            "stress",
+            "intonation"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “shadowing” is “repeat closely behind a speaker”.",
+          "skill": "foundation",
+          "topic": "shadowing",
+          "objective": "Recognize the prerequisite concept shadowing.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "9a352be34d6b969d-4",
+          "prompt": "Which option best matches “short form such as I’m”?",
+          "options": [
+            "pause",
+            "contraction",
+            "intonation",
+            "shadowing"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “contraction” is “short form such as I’m”.",
+          "skill": "foundation",
+          "topic": "contraction",
+          "objective": "Recognize the prerequisite concept contraction.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "9a352be34d6b969d-5",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “casual greeting”",
+          "options": [
+            "Could you repeat that?",
+            "Sorry to interrupt.",
+            "How’s it going?",
+            "See you later."
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “How’s it going?” is “casual greeting”.",
+          "skill": "concept",
+          "topic": "How’s it going?",
+          "objective": "Distinguish How’s it going? from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "9a352be34d6b969d-6",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “request for repetition”",
+          "options": [
+            "That sounds great!",
+            "See you later.",
+            "How’s it going?",
+            "Could you repeat that?"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “Could you repeat that?” is “request for repetition”.",
+          "skill": "concept",
+          "topic": "Could you repeat that?",
+          "objective": "Distinguish Could you repeat that? from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "9a352be34d6b969d-7",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “enthusiastic acceptance”",
+          "options": [
+            "That sounds great!",
+            "Sorry to interrupt.",
+            "How’s it going?",
+            "Could you repeat that?"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “That sounds great!” is “enthusiastic acceptance”.",
+          "skill": "concept",
+          "topic": "That sounds great!",
+          "objective": "Distinguish That sounds great! from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "9a352be34d6b969d-8",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “polite interruption”",
+          "options": [
+            "See you later.",
+            "Sorry to interrupt.",
+            "Could you repeat that?",
+            "That sounds great!"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “Sorry to interrupt.” is “polite interruption”.",
+          "skill": "concept",
+          "topic": "Sorry to interrupt.",
+          "objective": "Distinguish Sorry to interrupt. from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "9a352be34d6b969d-9",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “casual farewell”",
+          "options": [
+            "How’s it going?",
+            "That sounds great!",
+            "See you later.",
+            "Sorry to interrupt."
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “See you later.” is “casual farewell”.",
+          "skill": "concept",
+          "topic": "See you later.",
+          "objective": "Distinguish See you later. from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "9a352be34d6b969d-10",
+          "prompt": "Greet a friend casually and ask how their day is going. Which option fits?",
+          "options": [
+            "Could you repeat that?",
+            "Sorry to interrupt.",
+            "See you later.",
+            "How’s it going?"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “How’s it going?” is “casual greeting”.",
+          "skill": "application",
+          "topic": "How’s it going?",
+          "objective": "Identify when to apply How’s it going? in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "9a352be34d6b969d-11",
+          "prompt": "Ask someone to say the same sentence again. Which option fits?",
+          "options": [
+            "Could you repeat that?",
+            "That sounds great!",
+            "See you later.",
+            "How’s it going?"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “Could you repeat that?” is “request for repetition”.",
+          "skill": "application",
+          "topic": "Could you repeat that?",
+          "objective": "Identify when to apply Could you repeat that? in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "9a352be34d6b969d-12",
+          "prompt": "Respond enthusiastically to a picnic invitation. Which option fits?",
+          "options": [
+            "Sorry to interrupt.",
+            "That sounds great!",
+            "How’s it going?",
+            "Could you repeat that?"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “That sounds great!” is “enthusiastic acceptance”.",
+          "skill": "application",
+          "topic": "That sounds great!",
+          "objective": "Identify when to apply That sounds great! in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "9a352be34d6b969d-13",
+          "prompt": "Politely acknowledge that you are cutting into a conversation. Which option fits?",
+          "options": [
+            "See you later.",
+            "Could you repeat that?",
+            "Sorry to interrupt.",
+            "That sounds great!"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “Sorry to interrupt.” is “polite interruption”.",
+          "skill": "application",
+          "topic": "Sorry to interrupt.",
+          "objective": "Identify when to apply Sorry to interrupt. in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "9a352be34d6b969d-14",
+          "prompt": "Say goodbye when you expect to meet again. Which option fits?",
+          "options": [
+            "How’s it going?",
+            "That sounds great!",
+            "Sorry to interrupt.",
+            "See you later."
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “See you later.” is “casual farewell”.",
+          "skill": "application",
+          "topic": "See you later.",
+          "objective": "Identify when to apply See you later. in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "9a352be34d6b969d-15",
+          "prompt": "A speaker emphasizes the first syllable of REcord as a noun. Which option fits?",
+          "options": [
+            "stress",
+            "intonation",
+            "contraction",
+            "pause"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “stress” is “emphasis on a syllable”.",
+          "skill": "scenario",
+          "topic": "stress",
+          "objective": "Identify when to apply stress in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "9a352be34d6b969d-16",
+          "prompt": "A speaker’s pitch rises at the end of a yes-or-no question. Which option fits?",
+          "options": [
+            "shadowing",
+            "intonation",
+            "pause",
+            "stress"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “intonation” is “pitch movement across an utterance”.",
+          "skill": "scenario",
+          "topic": "intonation",
+          "objective": "Identify when to apply intonation in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "9a352be34d6b969d-17",
+          "prompt": "A learner repeats recorded speech almost simultaneously with the speaker. Which option fits?",
+          "options": [
+            "contraction",
+            "stress",
+            "shadowing",
+            "intonation"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “shadowing” is “repeat closely behind a speaker”.",
+          "skill": "scenario",
+          "topic": "shadowing",
+          "objective": "Identify when to apply shadowing in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "9a352be34d6b969d-18",
+          "prompt": "In informal speech, “I am” becomes “I’m”. Which option fits?",
+          "options": [
+            "pause",
+            "intonation",
+            "shadowing",
+            "contraction"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “contraction” is “short form such as I’m”.",
+          "skill": "scenario",
+          "topic": "contraction",
+          "objective": "Identify when to apply contraction in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "9a352be34d6b969d-19",
+          "prompt": "A receptionist says, “The appointment is at fifteen past two.” You need to confirm the time without changing it. Which response fits?",
+          "options": [
+            "“Could we move it to 2:30?”",
+            "“Just to confirm, is that 2:15?”",
+            "“I’ll arrive at 1:45.”"
+          ],
+          "correctIndex": 1,
+          "explanation": "Fifteen minutes past two is 2:15. Repeating it as a question checks the current booking.",
+          "skill": "advanced",
+          "topic": "Polite requests",
+          "objective": "Apply Polite requests in a new situation and justify the result.",
+          "draft": true,
+          "difficulty": "advanced"
+        },
+        {
+          "id": "9a352be34d6b969d-20",
+          "prompt": "A colleague asks “Would you mind opening the window?” Which reply clearly agrees to open it?",
+          "options": [
+            "I prefer it closed.",
+            "Where did you park?",
+            "Of course, I’ll open it now."
+          ],
+          "correctIndex": 2,
+          "explanation": "The reply explicitly accepts the requested action.",
+          "skill": "advanced",
+          "topic": "Agreeing to a request",
+          "objective": "Apply Agreeing to a request in a new situation and justify the result.",
+          "draft": true,
+          "difficulty": "advanced"
+        }
+      ]
+    },
+    {
+      "itemKey": "m03-i15-module-03-quiz-engaging-storytelling-narrative-fluency-90-gate",
+      "moduleOrder": 3,
+      "itemOrder": 15,
+      "title": "Module 03 Quiz: Engaging Storytelling & Narrative Fluency (90% Gate)",
+      "passThreshold": 90,
+      "questions": [
+        {
+          "id": "6218dbfab97dcc3c-1",
+          "prompt": "Which option best matches “casual greeting”?",
+          "options": [
+            "Could you repeat that?",
+            "Sorry to interrupt.",
+            "How’s it going?",
+            "See you later."
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “How’s it going?” is “casual greeting”.",
+          "skill": "foundation",
+          "topic": "How’s it going?",
+          "objective": "Recognize the prerequisite concept How’s it going?.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "6218dbfab97dcc3c-2",
+          "prompt": "Which option best matches “request for repetition”?",
+          "options": [
+            "That sounds great!",
+            "See you later.",
+            "How’s it going?",
+            "Could you repeat that?"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “Could you repeat that?” is “request for repetition”.",
+          "skill": "foundation",
+          "topic": "Could you repeat that?",
+          "objective": "Recognize the prerequisite concept Could you repeat that?.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "6218dbfab97dcc3c-3",
+          "prompt": "Which option best matches “enthusiastic acceptance”?",
+          "options": [
+            "That sounds great!",
+            "Sorry to interrupt.",
+            "How’s it going?",
+            "Could you repeat that?"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “That sounds great!” is “enthusiastic acceptance”.",
+          "skill": "foundation",
+          "topic": "That sounds great!",
+          "objective": "Recognize the prerequisite concept That sounds great!.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "6218dbfab97dcc3c-4",
+          "prompt": "Which option best matches “polite interruption”?",
+          "options": [
+            "See you later.",
+            "Sorry to interrupt.",
+            "Could you repeat that?",
+            "That sounds great!"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “Sorry to interrupt.” is “polite interruption”.",
+          "skill": "foundation",
+          "topic": "Sorry to interrupt.",
+          "objective": "Recognize the prerequisite concept Sorry to interrupt..",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "6218dbfab97dcc3c-5",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “traditional story opening”",
+          "options": [
+            "Meanwhile",
+            "Eventually",
+            "Once upon a time",
+            "Years earlier"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “Once upon a time” is “traditional story opening”.",
+          "skill": "concept",
+          "topic": "Once upon a time",
+          "objective": "Distinguish Once upon a time from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "6218dbfab97dcc3c-6",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “simultaneous event”",
+          "options": [
+            "Suddenly",
+            "Years earlier",
+            "Once upon a time",
+            "Meanwhile"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “Meanwhile” is “simultaneous event”.",
+          "skill": "concept",
+          "topic": "Meanwhile",
+          "objective": "Distinguish Meanwhile from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "6218dbfab97dcc3c-7",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “unexpected change”",
+          "options": [
+            "Suddenly",
+            "Eventually",
+            "Once upon a time",
+            "Meanwhile"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “Suddenly” is “unexpected change”.",
+          "skill": "concept",
+          "topic": "Suddenly",
+          "objective": "Distinguish Suddenly from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "6218dbfab97dcc3c-8",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “outcome after some time”",
+          "options": [
+            "Years earlier",
+            "Eventually",
+            "Meanwhile",
+            "Suddenly"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “Eventually” is “outcome after some time”.",
+          "skill": "concept",
+          "topic": "Eventually",
+          "objective": "Distinguish Eventually from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "6218dbfab97dcc3c-9",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “flashback cue”",
+          "options": [
+            "Once upon a time",
+            "Suddenly",
+            "Years earlier",
+            "Eventually"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “Years earlier” is “flashback cue”.",
+          "skill": "concept",
+          "topic": "Years earlier",
+          "objective": "Distinguish Years earlier from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "6218dbfab97dcc3c-10",
+          "prompt": "Open a traditional fairy tale. Which option fits?",
+          "options": [
+            "Meanwhile",
+            "Eventually",
+            "Years earlier",
+            "Once upon a time"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “Once upon a time” is “traditional story opening”.",
+          "skill": "application",
+          "topic": "Once upon a time",
+          "objective": "Identify when to apply Once upon a time in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "6218dbfab97dcc3c-11",
+          "prompt": "Move to a second scene taking place at the same time. Which option fits?",
+          "options": [
+            "Meanwhile",
+            "Suddenly",
+            "Years earlier",
+            "Once upon a time"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “Meanwhile” is “simultaneous event”.",
+          "skill": "application",
+          "topic": "Meanwhile",
+          "objective": "Identify when to apply Meanwhile in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "6218dbfab97dcc3c-12",
+          "prompt": "Introduce an unexpected crash in a quiet room. Which option fits?",
+          "options": [
+            "Eventually",
+            "Suddenly",
+            "Once upon a time",
+            "Meanwhile"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “Suddenly” is “unexpected change”.",
+          "skill": "application",
+          "topic": "Suddenly",
+          "objective": "Identify when to apply Suddenly in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "6218dbfab97dcc3c-13",
+          "prompt": "Describe success after months of failed attempts. Which option fits?",
+          "options": [
+            "Years earlier",
+            "Meanwhile",
+            "Eventually",
+            "Suddenly"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “Eventually” is “outcome after some time”.",
+          "skill": "application",
+          "topic": "Eventually",
+          "objective": "Identify when to apply Eventually in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "6218dbfab97dcc3c-14",
+          "prompt": "Move the story back to a distant event in the past. Which option fits?",
+          "options": [
+            "Once upon a time",
+            "Suddenly",
+            "Eventually",
+            "Years earlier"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “Years earlier” is “flashback cue”.",
+          "skill": "application",
+          "topic": "Years earlier",
+          "objective": "Identify when to apply Years earlier in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "6218dbfab97dcc3c-15",
+          "prompt": "Greet a friend casually and ask how their day is going. Which option fits?",
+          "options": [
+            "How’s it going?",
+            "Could you repeat that?",
+            "Sorry to interrupt.",
+            "See you later."
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “How’s it going?” is “casual greeting”.",
+          "skill": "scenario",
+          "topic": "How’s it going?",
+          "objective": "Identify when to apply How’s it going? in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "6218dbfab97dcc3c-16",
+          "prompt": "Ask someone to say the same sentence again. Which option fits?",
+          "options": [
+            "That sounds great!",
+            "Could you repeat that?",
+            "See you later.",
+            "How’s it going?"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “Could you repeat that?” is “request for repetition”.",
+          "skill": "scenario",
+          "topic": "Could you repeat that?",
+          "objective": "Identify when to apply Could you repeat that? in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "6218dbfab97dcc3c-17",
+          "prompt": "Respond enthusiastically to a picnic invitation. Which option fits?",
+          "options": [
+            "Sorry to interrupt.",
+            "How’s it going?",
+            "That sounds great!",
+            "Could you repeat that?"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “That sounds great!” is “enthusiastic acceptance”.",
+          "skill": "scenario",
+          "topic": "That sounds great!",
+          "objective": "Identify when to apply That sounds great! in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "6218dbfab97dcc3c-18",
+          "prompt": "Politely acknowledge that you are cutting into a conversation. Which option fits?",
+          "options": [
+            "See you later.",
+            "Could you repeat that?",
+            "That sounds great!",
+            "Sorry to interrupt."
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “Sorry to interrupt.” is “polite interruption”.",
+          "skill": "scenario",
+          "topic": "Sorry to interrupt.",
+          "objective": "Identify when to apply Sorry to interrupt. in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "6218dbfab97dcc3c-19",
+          "prompt": "“When I reached the station, the train had already left. I called a taxi.” Which event happened second?",
+          "options": [
+            "The train leaving",
+            "Calling a taxi",
+            "Reaching the station"
+          ],
+          "correctIndex": 2,
+          "explanation": "Past perfect places departure before arrival. The call follows arrival in the narrative.",
+          "skill": "advanced",
+          "topic": "Narrative time",
+          "objective": "Apply Narrative time in a new situation and justify the result.",
+          "draft": true,
+          "difficulty": "advanced"
+        },
+        {
+          "id": "6218dbfab97dcc3c-20",
+          "prompt": "Choose the line in which departure happened before arrival.",
+          "options": [
+            "She had left when I arrived.",
+            "She left after I arrived.",
+            "She was leaving as I arrived."
+          ],
+          "correctIndex": 0,
+          "explanation": "The past perfect places the departure before the later past event.",
+          "skill": "advanced",
+          "topic": "Past perfect",
+          "objective": "Apply Past perfect in a new situation and justify the result.",
+          "draft": true,
+          "difficulty": "advanced"
+        }
+      ]
+    },
+    {
+      "itemKey": "m04-i17-module-04-quiz-opinions-debates-persuasion-global-accents-90-gat",
+      "moduleOrder": 4,
+      "itemOrder": 17,
+      "title": "Module 04 Quiz: Opinions, Debates, Persuasion & Global Accents (90% Gate)",
+      "passThreshold": 90,
+      "questions": [
+        {
+          "id": "58ceffeda2cfe75a-1",
+          "prompt": "Which option best matches “traditional story opening”?",
+          "options": [
+            "Once upon a time",
+            "Meanwhile",
+            "Eventually",
+            "Years earlier"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “Once upon a time” is “traditional story opening”.",
+          "skill": "foundation",
+          "topic": "Once upon a time",
+          "objective": "Recognize the prerequisite concept Once upon a time.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "58ceffeda2cfe75a-2",
+          "prompt": "Which option best matches “simultaneous event”?",
+          "options": [
+            "Suddenly",
+            "Meanwhile",
+            "Years earlier",
+            "Once upon a time"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “Meanwhile” is “simultaneous event”.",
+          "skill": "foundation",
+          "topic": "Meanwhile",
+          "objective": "Recognize the prerequisite concept Meanwhile.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "58ceffeda2cfe75a-3",
+          "prompt": "Which option best matches “unexpected change”?",
+          "options": [
+            "Eventually",
+            "Once upon a time",
+            "Suddenly",
+            "Meanwhile"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “Suddenly” is “unexpected change”.",
+          "skill": "foundation",
+          "topic": "Suddenly",
+          "objective": "Recognize the prerequisite concept Suddenly.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "58ceffeda2cfe75a-4",
+          "prompt": "Which option best matches “outcome after some time”?",
+          "options": [
+            "Years earlier",
+            "Meanwhile",
+            "Suddenly",
+            "Eventually"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “Eventually” is “outcome after some time”.",
+          "skill": "foundation",
+          "topic": "Eventually",
+          "objective": "Recognize the prerequisite concept Eventually.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "58ceffeda2cfe75a-5",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “state a personal opinion”",
+          "options": [
+            "In my view",
+            "I see your point",
+            "For instance",
+            "Therefore"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “In my view” is “state a personal opinion”.",
+          "skill": "concept",
+          "topic": "In my view",
+          "objective": "Distinguish In my view from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "58ceffeda2cfe75a-6",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “acknowledge another view”",
+          "options": [
+            "Nevertheless",
+            "I see your point",
+            "Therefore",
+            "In my view"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “I see your point” is “acknowledge another view”.",
+          "skill": "concept",
+          "topic": "I see your point",
+          "objective": "Distinguish I see your point from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "58ceffeda2cfe75a-7",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “introduce a contrasting point”",
+          "options": [
+            "For instance",
+            "In my view",
+            "Nevertheless",
+            "I see your point"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “Nevertheless” is “introduce a contrasting point”.",
+          "skill": "concept",
+          "topic": "Nevertheless",
+          "objective": "Distinguish Nevertheless from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "58ceffeda2cfe75a-8",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “introduce an example”",
+          "options": [
+            "Therefore",
+            "I see your point",
+            "Nevertheless",
+            "For instance"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “For instance” is “introduce an example”.",
+          "skill": "concept",
+          "topic": "For instance",
+          "objective": "Distinguish For instance from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "58ceffeda2cfe75a-9",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “signal a logical conclusion”",
+          "options": [
+            "Therefore",
+            "In my view",
+            "Nevertheless",
+            "For instance"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “Therefore” is “signal a logical conclusion”.",
+          "skill": "concept",
+          "topic": "Therefore",
+          "objective": "Distinguish Therefore from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "58ceffeda2cfe75a-10",
+          "prompt": "Mark a claim as your personal judgment. Which option fits?",
+          "options": [
+            "I see your point",
+            "In my view",
+            "For instance",
+            "Therefore"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “In my view” is “state a personal opinion”.",
+          "skill": "application",
+          "topic": "In my view",
+          "objective": "Identify when to apply In my view in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "58ceffeda2cfe75a-11",
+          "prompt": "Show that you understand the other person’s argument. Which option fits?",
+          "options": [
+            "Nevertheless",
+            "Therefore",
+            "I see your point",
+            "In my view"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “I see your point” is “acknowledge another view”.",
+          "skill": "application",
+          "topic": "I see your point",
+          "objective": "Identify when to apply I see your point in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "58ceffeda2cfe75a-12",
+          "prompt": "Introduce a qualification despite the previous claim. Which option fits?",
+          "options": [
+            "For instance",
+            "In my view",
+            "I see your point",
+            "Nevertheless"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “Nevertheless” is “introduce a contrasting point”.",
+          "skill": "application",
+          "topic": "Nevertheless",
+          "objective": "Identify when to apply Nevertheless in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "58ceffeda2cfe75a-13",
+          "prompt": "Move from a general statement to one specific example. Which option fits?",
+          "options": [
+            "For instance",
+            "Therefore",
+            "I see your point",
+            "Nevertheless"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “For instance” is “introduce an example”.",
+          "skill": "application",
+          "topic": "For instance",
+          "objective": "Identify when to apply For instance in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "58ceffeda2cfe75a-14",
+          "prompt": "Introduce a conclusion that follows logically. Which option fits?",
+          "options": [
+            "In my view",
+            "Therefore",
+            "Nevertheless",
+            "For instance"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “Therefore” is “signal a logical conclusion”.",
+          "skill": "application",
+          "topic": "Therefore",
+          "objective": "Identify when to apply Therefore in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "58ceffeda2cfe75a-15",
+          "prompt": "Open a traditional fairy tale. Which option fits?",
+          "options": [
+            "Meanwhile",
+            "Eventually",
+            "Once upon a time",
+            "Years earlier"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “Once upon a time” is “traditional story opening”.",
+          "skill": "scenario",
+          "topic": "Once upon a time",
+          "objective": "Identify when to apply Once upon a time in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "58ceffeda2cfe75a-16",
+          "prompt": "Move to a second scene taking place at the same time. Which option fits?",
+          "options": [
+            "Suddenly",
+            "Years earlier",
+            "Once upon a time",
+            "Meanwhile"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “Meanwhile” is “simultaneous event”.",
+          "skill": "scenario",
+          "topic": "Meanwhile",
+          "objective": "Identify when to apply Meanwhile in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "58ceffeda2cfe75a-17",
+          "prompt": "Introduce an unexpected crash in a quiet room. Which option fits?",
+          "options": [
+            "Suddenly",
+            "Eventually",
+            "Once upon a time",
+            "Meanwhile"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “Suddenly” is “unexpected change”.",
+          "skill": "scenario",
+          "topic": "Suddenly",
+          "objective": "Identify when to apply Suddenly in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "58ceffeda2cfe75a-18",
+          "prompt": "Describe success after months of failed attempts. Which option fits?",
+          "options": [
+            "Years earlier",
+            "Eventually",
+            "Meanwhile",
+            "Suddenly"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “Eventually” is “outcome after some time”.",
+          "skill": "scenario",
+          "topic": "Eventually",
+          "objective": "Identify when to apply Eventually in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "58ceffeda2cfe75a-19",
+          "prompt": "“Only two participants answered. ___, we should be cautious about generalizing.” Which connector presents the second sentence as an inference?",
+          "options": [
+            "By comparison",
+            "For that reason",
+            "For example"
+          ],
+          "correctIndex": 1,
+          "explanation": "The small number of responses motivates the caution. The second sentence draws a conclusion.",
+          "skill": "advanced",
+          "topic": "Arguments",
+          "objective": "Apply Arguments in a new situation and justify the result.",
+          "draft": true,
+          "difficulty": "advanced"
+        },
+        {
+          "id": "58ceffeda2cfe75a-20",
+          "prompt": "“The bus was late. ___, we missed the train.” Which connector signals a consequence?",
+          "options": [
+            "For example",
+            "In contrast",
+            "As a result"
+          ],
+          "correctIndex": 2,
+          "explanation": "Missing the train is presented as the outcome of the delay.",
+          "skill": "advanced",
+          "topic": "Consequences",
+          "objective": "Apply Consequences in a new situation and justify the result.",
+          "draft": true,
+          "difficulty": "advanced"
+        }
+      ]
+    },
+    {
+      "itemKey": "m05-i15-module-05-quiz-phone-calls-video-meetings-high-stakes-clarity-90",
+      "moduleOrder": 5,
+      "itemOrder": 15,
+      "title": "Module 05 Quiz: Phone Calls, Video Meetings & High-Stakes Clarity (90% Gate)",
+      "passThreshold": 90,
+      "questions": [
+        {
+          "id": "debe77896d7ec7e9-1",
+          "prompt": "Which option best matches “state a personal opinion”?",
+          "options": [
+            "I see your point",
+            "For instance",
+            "In my view",
+            "Therefore"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “In my view” is “state a personal opinion”.",
+          "skill": "foundation",
+          "topic": "In my view",
+          "objective": "Recognize the prerequisite concept In my view.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "debe77896d7ec7e9-2",
+          "prompt": "Which option best matches “acknowledge another view”?",
+          "options": [
+            "Nevertheless",
+            "Therefore",
+            "In my view",
+            "I see your point"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “I see your point” is “acknowledge another view”.",
+          "skill": "foundation",
+          "topic": "I see your point",
+          "objective": "Recognize the prerequisite concept I see your point.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "debe77896d7ec7e9-3",
+          "prompt": "Which option best matches “introduce a contrasting point”?",
+          "options": [
+            "Nevertheless",
+            "For instance",
+            "In my view",
+            "I see your point"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “Nevertheless” is “introduce a contrasting point”.",
+          "skill": "foundation",
+          "topic": "Nevertheless",
+          "objective": "Recognize the prerequisite concept Nevertheless.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "debe77896d7ec7e9-4",
+          "prompt": "Which option best matches “introduce an example”?",
+          "options": [
+            "Therefore",
+            "For instance",
+            "I see your point",
+            "Nevertheless"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “For instance” is “introduce an example”.",
+          "skill": "foundation",
+          "topic": "For instance",
+          "objective": "Recognize the prerequisite concept For instance.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "debe77896d7ec7e9-5",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “microphone is disabled”",
+          "options": [
+            "The line is breaking up.",
+            "Let’s recap.",
+            "You’re on mute.",
+            "May I put you on hold?"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “You’re on mute.” is “microphone is disabled”.",
+          "skill": "concept",
+          "topic": "You’re on mute.",
+          "objective": "Distinguish You’re on mute. from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "debe77896d7ec7e9-6",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “audio is intermittent”",
+          "options": [
+            "I’ll share my screen.",
+            "May I put you on hold?",
+            "You’re on mute.",
+            "The line is breaking up."
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “The line is breaking up.” is “audio is intermittent”.",
+          "skill": "concept",
+          "topic": "The line is breaking up.",
+          "objective": "Distinguish The line is breaking up. from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "debe77896d7ec7e9-7",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “offer a visual demonstration”",
+          "options": [
+            "I’ll share my screen.",
+            "Let’s recap.",
+            "You’re on mute.",
+            "The line is breaking up."
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “I’ll share my screen.” is “offer a visual demonstration”.",
+          "skill": "concept",
+          "topic": "I’ll share my screen.",
+          "objective": "Distinguish I’ll share my screen. from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "debe77896d7ec7e9-8",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “suggest summarizing”",
+          "options": [
+            "May I put you on hold?",
+            "Let’s recap.",
+            "The line is breaking up.",
+            "I’ll share my screen."
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “Let’s recap.” is “suggest summarizing”.",
+          "skill": "concept",
+          "topic": "Let’s recap.",
+          "objective": "Distinguish Let’s recap. from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "debe77896d7ec7e9-9",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “ask a caller to wait”",
+          "options": [
+            "You’re on mute.",
+            "I’ll share my screen.",
+            "May I put you on hold?",
+            "Let’s recap."
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “May I put you on hold?” is “ask a caller to wait”.",
+          "skill": "concept",
+          "topic": "May I put you on hold?",
+          "objective": "Distinguish May I put you on hold? from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "debe77896d7ec7e9-10",
+          "prompt": "A colleague is speaking with the microphone icon crossed out. Which option fits?",
+          "options": [
+            "The line is breaking up.",
+            "Let’s recap.",
+            "May I put you on hold?",
+            "You’re on mute."
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “You’re on mute.” is “microphone is disabled”.",
+          "skill": "application",
+          "topic": "You’re on mute.",
+          "objective": "Identify when to apply You’re on mute. in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "debe77896d7ec7e9-11",
+          "prompt": "You can hear only fragments of your caller’s words. Which option fits?",
+          "options": [
+            "The line is breaking up.",
+            "I’ll share my screen.",
+            "May I put you on hold?",
+            "You’re on mute."
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “The line is breaking up.” is “audio is intermittent”.",
+          "skill": "application",
+          "topic": "The line is breaking up.",
+          "objective": "Identify when to apply The line is breaking up. in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "debe77896d7ec7e9-12",
+          "prompt": "Offer to show the team your display. Which option fits?",
+          "options": [
+            "Let’s recap.",
+            "I’ll share my screen.",
+            "You’re on mute.",
+            "The line is breaking up."
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “I’ll share my screen.” is “offer a visual demonstration”.",
+          "skill": "application",
+          "topic": "I’ll share my screen.",
+          "objective": "Identify when to apply I’ll share my screen. in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "debe77896d7ec7e9-13",
+          "prompt": "Invite the group to review the decisions just made. Which option fits?",
+          "options": [
+            "May I put you on hold?",
+            "The line is breaking up.",
+            "Let’s recap.",
+            "I’ll share my screen."
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “Let’s recap.” is “suggest summarizing”.",
+          "skill": "application",
+          "topic": "Let’s recap.",
+          "objective": "Identify when to apply Let’s recap. in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "debe77896d7ec7e9-14",
+          "prompt": "Ask permission to pause a call while you check a record. Which option fits?",
+          "options": [
+            "You’re on mute.",
+            "I’ll share my screen.",
+            "Let’s recap.",
+            "May I put you on hold?"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “May I put you on hold?” is “ask a caller to wait”.",
+          "skill": "application",
+          "topic": "May I put you on hold?",
+          "objective": "Identify when to apply May I put you on hold? in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "debe77896d7ec7e9-15",
+          "prompt": "Mark a claim as your personal judgment. Which option fits?",
+          "options": [
+            "In my view",
+            "I see your point",
+            "For instance",
+            "Therefore"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “In my view” is “state a personal opinion”.",
+          "skill": "scenario",
+          "topic": "In my view",
+          "objective": "Identify when to apply In my view in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "debe77896d7ec7e9-16",
+          "prompt": "Show that you understand the other person’s argument. Which option fits?",
+          "options": [
+            "Nevertheless",
+            "I see your point",
+            "Therefore",
+            "In my view"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “I see your point” is “acknowledge another view”.",
+          "skill": "scenario",
+          "topic": "I see your point",
+          "objective": "Identify when to apply I see your point in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "debe77896d7ec7e9-17",
+          "prompt": "Introduce a qualification despite the previous claim. Which option fits?",
+          "options": [
+            "For instance",
+            "In my view",
+            "Nevertheless",
+            "I see your point"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “Nevertheless” is “introduce a contrasting point”.",
+          "skill": "scenario",
+          "topic": "Nevertheless",
+          "objective": "Identify when to apply Nevertheless in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "debe77896d7ec7e9-18",
+          "prompt": "Move from a general statement to one specific example. Which option fits?",
+          "options": [
+            "Therefore",
+            "I see your point",
+            "Nevertheless",
+            "For instance"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “For instance” is “introduce an example”.",
+          "skill": "scenario",
+          "topic": "For instance",
+          "objective": "Identify when to apply For instance in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "debe77896d7ec7e9-19",
+          "prompt": "A caller says the reference is B15, but you cannot distinguish B from D. Which reply most clearly checks the uncertain part?",
+          "options": [
+            "“Was the first letter B as in Bravo or D as in Delta?”",
+            "“I heard the number fifteen.”",
+            "“I'll guess the first letter.”"
+          ],
+          "correctIndex": 0,
+          "explanation": "The two example words distinguish the letters and leave the clear digits unchanged.",
+          "skill": "advanced",
+          "topic": "Phone clarity",
+          "objective": "Apply Phone clarity in a new situation and justify the result.",
+          "draft": true,
+          "difficulty": "advanced"
+        },
+        {
+          "id": "debe77896d7ec7e9-20",
+          "prompt": "Which request makes a meeting deadline least ambiguous?",
+          "options": [
+            "Send it soon.",
+            "Send it by 3 pm UTC on 4 May.",
+            "Send it after lunch."
+          ],
+          "correctIndex": 1,
+          "explanation": "The first request specifies the date, time and time zone.",
+          "skill": "advanced",
+          "topic": "Meeting deadlines",
+          "objective": "Apply Meeting deadlines in a new situation and justify the result.",
+          "draft": true,
+          "difficulty": "advanced"
+        }
+      ]
+    },
+    {
+      "itemKey": "m06-i17-module-06-quiz-idiomatic-fluency-cultural-nuance-persuasive-writ",
+      "moduleOrder": 6,
+      "itemOrder": 17,
+      "title": "Module 06 Quiz: Idiomatic Fluency, Cultural Nuance & Persuasive Writing (90% Gate)",
+      "passThreshold": 90,
+      "questions": [
+        {
+          "id": "4ea3fe5569ac148f-1",
+          "prompt": "Which option best matches “microphone is disabled”?",
+          "options": [
+            "The line is breaking up.",
+            "Let’s recap.",
+            "You’re on mute.",
+            "May I put you on hold?"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “You’re on mute.” is “microphone is disabled”.",
+          "skill": "foundation",
+          "topic": "You’re on mute.",
+          "objective": "Recognize the prerequisite concept You’re on mute..",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "4ea3fe5569ac148f-2",
+          "prompt": "Which option best matches “audio is intermittent”?",
+          "options": [
+            "I’ll share my screen.",
+            "May I put you on hold?",
+            "You’re on mute.",
+            "The line is breaking up."
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “The line is breaking up.” is “audio is intermittent”.",
+          "skill": "foundation",
+          "topic": "The line is breaking up.",
+          "objective": "Recognize the prerequisite concept The line is breaking up..",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "4ea3fe5569ac148f-3",
+          "prompt": "Which option best matches “offer a visual demonstration”?",
+          "options": [
+            "I’ll share my screen.",
+            "Let’s recap.",
+            "You’re on mute.",
+            "The line is breaking up."
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “I’ll share my screen.” is “offer a visual demonstration”.",
+          "skill": "foundation",
+          "topic": "I’ll share my screen.",
+          "objective": "Recognize the prerequisite concept I’ll share my screen..",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "4ea3fe5569ac148f-4",
+          "prompt": "Which option best matches “suggest summarizing”?",
+          "options": [
+            "May I put you on hold?",
+            "Let’s recap.",
+            "The line is breaking up.",
+            "I’ll share my screen."
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “Let’s recap.” is “suggest summarizing”.",
+          "skill": "foundation",
+          "topic": "Let’s recap.",
+          "objective": "Recognize the prerequisite concept Let’s recap..",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "4ea3fe5569ac148f-5",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “ease initial social tension”",
+          "options": [
+            "under the weather",
+            "call it a day",
+            "break the ice",
+            "a piece of cake"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “break the ice” is “ease initial social tension”.",
+          "skill": "concept",
+          "topic": "break the ice",
+          "objective": "Distinguish break the ice from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "4ea3fe5569ac148f-6",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “feeling unwell”",
+          "options": [
+            "on the same page",
+            "a piece of cake",
+            "break the ice",
+            "under the weather"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “under the weather” is “feeling unwell”.",
+          "skill": "concept",
+          "topic": "under the weather",
+          "objective": "Distinguish under the weather from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "4ea3fe5569ac148f-7",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “in agreement”",
+          "options": [
+            "on the same page",
+            "call it a day",
+            "break the ice",
+            "under the weather"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “on the same page” is “in agreement”.",
+          "skill": "concept",
+          "topic": "on the same page",
+          "objective": "Distinguish on the same page from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "4ea3fe5569ac148f-8",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “stop working for now”",
+          "options": [
+            "a piece of cake",
+            "call it a day",
+            "under the weather",
+            "on the same page"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “call it a day” is “stop working for now”.",
+          "skill": "concept",
+          "topic": "call it a day",
+          "objective": "Distinguish call it a day from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "4ea3fe5569ac148f-9",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “very easy”",
+          "options": [
+            "break the ice",
+            "on the same page",
+            "a piece of cake",
+            "call it a day"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “a piece of cake” is “very easy”.",
+          "skill": "concept",
+          "topic": "a piece of cake",
+          "objective": "Distinguish a piece of cake from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "4ea3fe5569ac148f-10",
+          "prompt": "Start a friendly game so new colleagues feel at ease. Which option fits?",
+          "options": [
+            "under the weather",
+            "call it a day",
+            "a piece of cake",
+            "break the ice"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “break the ice” is “ease initial social tension”.",
+          "skill": "application",
+          "topic": "break the ice",
+          "objective": "Identify when to apply break the ice in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "4ea3fe5569ac148f-11",
+          "prompt": "Explain informally that you feel slightly ill. Which option fits?",
+          "options": [
+            "under the weather",
+            "on the same page",
+            "a piece of cake",
+            "break the ice"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “under the weather” is “feeling unwell”.",
+          "skill": "application",
+          "topic": "under the weather",
+          "objective": "Identify when to apply under the weather in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "4ea3fe5569ac148f-12",
+          "prompt": "Say the team shares the same understanding. Which option fits?",
+          "options": [
+            "call it a day",
+            "on the same page",
+            "break the ice",
+            "under the weather"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “on the same page” is “in agreement”.",
+          "skill": "application",
+          "topic": "on the same page",
+          "objective": "Identify when to apply on the same page in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "4ea3fe5569ac148f-13",
+          "prompt": "Suggest stopping work for today. Which option fits?",
+          "options": [
+            "a piece of cake",
+            "under the weather",
+            "call it a day",
+            "on the same page"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “call it a day” is “stop working for now”.",
+          "skill": "application",
+          "topic": "call it a day",
+          "objective": "Identify when to apply call it a day in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "4ea3fe5569ac148f-14",
+          "prompt": "Describe a task as extremely easy. Which option fits?",
+          "options": [
+            "break the ice",
+            "on the same page",
+            "call it a day",
+            "a piece of cake"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “a piece of cake” is “very easy”.",
+          "skill": "application",
+          "topic": "a piece of cake",
+          "objective": "Identify when to apply a piece of cake in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "4ea3fe5569ac148f-15",
+          "prompt": "A colleague is speaking with the microphone icon crossed out. Which option fits?",
+          "options": [
+            "You’re on mute.",
+            "The line is breaking up.",
+            "Let’s recap.",
+            "May I put you on hold?"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “You’re on mute.” is “microphone is disabled”.",
+          "skill": "scenario",
+          "topic": "You’re on mute.",
+          "objective": "Identify when to apply You’re on mute. in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "4ea3fe5569ac148f-16",
+          "prompt": "You can hear only fragments of your caller’s words. Which option fits?",
+          "options": [
+            "I’ll share my screen.",
+            "The line is breaking up.",
+            "May I put you on hold?",
+            "You’re on mute."
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “The line is breaking up.” is “audio is intermittent”.",
+          "skill": "scenario",
+          "topic": "The line is breaking up.",
+          "objective": "Identify when to apply The line is breaking up. in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "4ea3fe5569ac148f-17",
+          "prompt": "Offer to show the team your display. Which option fits?",
+          "options": [
+            "Let’s recap.",
+            "You’re on mute.",
+            "I’ll share my screen.",
+            "The line is breaking up."
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “I’ll share my screen.” is “offer a visual demonstration”.",
+          "skill": "scenario",
+          "topic": "I’ll share my screen.",
+          "objective": "Identify when to apply I’ll share my screen. in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "4ea3fe5569ac148f-18",
+          "prompt": "Invite the group to review the decisions just made. Which option fits?",
+          "options": [
+            "May I put you on hold?",
+            "The line is breaking up.",
+            "I’ll share my screen.",
+            "Let’s recap."
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “Let’s recap.” is “suggest summarizing”.",
+          "skill": "scenario",
+          "topic": "Let’s recap.",
+          "objective": "Identify when to apply Let’s recap. in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "4ea3fe5569ac148f-19",
+          "prompt": "A manager says “We’re cutting it close” after seeing that a task will finish one minute before its deadline. What is the concern?",
+          "options": [
+            "There is almost no spare time",
+            "The task has been canceled",
+            "The task will finish days early"
+          ],
+          "correctIndex": 0,
+          "explanation": "Finishing just before the deadline leaves very little room for a delay.",
+          "skill": "advanced",
+          "topic": "Idioms in context",
+          "objective": "Apply Idioms in context in a new situation and justify the result.",
+          "draft": true,
+          "difficulty": "advanced"
+        },
+        {
+          "id": "4ea3fe5569ac148f-20",
+          "prompt": "A teammate says “Let’s sleep on it.” What do they propose?",
+          "options": [
+            "Cancel the project immediately",
+            "Decide after taking time to think",
+            "Finish before leaving"
+          ],
+          "correctIndex": 1,
+          "explanation": "The idiom recommends delaying the decision for reflection.",
+          "skill": "advanced",
+          "topic": "Idiomatic meaning",
+          "objective": "Apply Idiomatic meaning in a new situation and justify the result.",
+          "draft": true,
+          "difficulty": "advanced"
+        }
+      ]
+    },
+    {
+      "itemKey": "m07-i15-module-07-quiz-presentations-interviews-spontaneous-q-a-90-gate",
+      "moduleOrder": 7,
+      "itemOrder": 15,
+      "title": "Module 07 Quiz: Presentations, Interviews & Spontaneous Q&A (90% Gate)",
+      "passThreshold": 90,
+      "questions": [
+        {
+          "id": "7eefa35861009299-1",
+          "prompt": "Which option best matches “ease initial social tension”?",
+          "options": [
+            "under the weather",
+            "call it a day",
+            "break the ice",
+            "a piece of cake"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “break the ice” is “ease initial social tension”.",
+          "skill": "foundation",
+          "topic": "break the ice",
+          "objective": "Recognize the prerequisite concept break the ice.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "7eefa35861009299-2",
+          "prompt": "Which option best matches “feeling unwell”?",
+          "options": [
+            "on the same page",
+            "a piece of cake",
+            "break the ice",
+            "under the weather"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “under the weather” is “feeling unwell”.",
+          "skill": "foundation",
+          "topic": "under the weather",
+          "objective": "Recognize the prerequisite concept under the weather.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "7eefa35861009299-3",
+          "prompt": "Which option best matches “in agreement”?",
+          "options": [
+            "on the same page",
+            "call it a day",
+            "break the ice",
+            "under the weather"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “on the same page” is “in agreement”.",
+          "skill": "foundation",
+          "topic": "on the same page",
+          "objective": "Recognize the prerequisite concept on the same page.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "7eefa35861009299-4",
+          "prompt": "Which option best matches “stop working for now”?",
+          "options": [
+            "a piece of cake",
+            "call it a day",
+            "under the weather",
+            "on the same page"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “call it a day” is “stop working for now”.",
+          "skill": "foundation",
+          "topic": "call it a day",
+          "objective": "Recognize the prerequisite concept call it a day.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "7eefa35861009299-5",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “opening that attracts attention”",
+          "options": [
+            "agenda",
+            "Q&A",
+            "hook",
+            "call to action"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “hook” is “opening that attracts attention”.",
+          "skill": "concept",
+          "topic": "hook",
+          "objective": "Distinguish hook from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "7eefa35861009299-6",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “list of topics to cover”",
+          "options": [
+            "signposting",
+            "call to action",
+            "hook",
+            "agenda"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “agenda” is “list of topics to cover”.",
+          "skill": "concept",
+          "topic": "agenda",
+          "objective": "Distinguish agenda from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "7eefa35861009299-7",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “phrases guiding listeners between sections”",
+          "options": [
+            "signposting",
+            "Q&A",
+            "hook",
+            "agenda"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “signposting” is “phrases guiding listeners between sections”.",
+          "skill": "concept",
+          "topic": "signposting",
+          "objective": "Distinguish signposting from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "7eefa35861009299-8",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “audience questions and speaker responses”",
+          "options": [
+            "call to action",
+            "Q&A",
+            "agenda",
+            "signposting"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “Q&A” is “audience questions and speaker responses”.",
+          "skill": "concept",
+          "topic": "Q&A",
+          "objective": "Distinguish Q&A from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "7eefa35861009299-9",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “request for a concrete next step”",
+          "options": [
+            "hook",
+            "signposting",
+            "call to action",
+            "Q&A"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “call to action” is “request for a concrete next step”.",
+          "skill": "concept",
+          "topic": "call to action",
+          "objective": "Distinguish call to action from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "7eefa35861009299-10",
+          "prompt": "Begin a presentation with a surprising fact to capture attention. Which option fits?",
+          "options": [
+            "agenda",
+            "Q&A",
+            "call to action",
+            "hook"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “hook” is “opening that attracts attention”.",
+          "skill": "application",
+          "topic": "hook",
+          "objective": "Identify when to apply hook in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "7eefa35861009299-11",
+          "prompt": "Show the topics planned for the meeting. Which option fits?",
+          "options": [
+            "agenda",
+            "signposting",
+            "call to action",
+            "hook"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “agenda” is “list of topics to cover”.",
+          "skill": "application",
+          "topic": "agenda",
+          "objective": "Identify when to apply agenda in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "7eefa35861009299-12",
+          "prompt": "Guide listeners with “Now let’s move to the second point.” Which option fits?",
+          "options": [
+            "Q&A",
+            "signposting",
+            "hook",
+            "agenda"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “signposting” is “phrases guiding listeners between sections”.",
+          "skill": "application",
+          "topic": "signposting",
+          "objective": "Identify when to apply signposting in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "7eefa35861009299-13",
+          "prompt": "Reserve time to answer audience questions. Which option fits?",
+          "options": [
+            "call to action",
+            "agenda",
+            "Q&A",
+            "signposting"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “Q&A” is “audience questions and speaker responses”.",
+          "skill": "application",
+          "topic": "Q&A",
+          "objective": "Identify when to apply Q&A in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "7eefa35861009299-14",
+          "prompt": "End by asking listeners to register for a workshop. Which option fits?",
+          "options": [
+            "hook",
+            "signposting",
+            "Q&A",
+            "call to action"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “call to action” is “request for a concrete next step”.",
+          "skill": "application",
+          "topic": "call to action",
+          "objective": "Identify when to apply call to action in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "7eefa35861009299-15",
+          "prompt": "Start a friendly game so new colleagues feel at ease. Which option fits?",
+          "options": [
+            "break the ice",
+            "under the weather",
+            "call it a day",
+            "a piece of cake"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “break the ice” is “ease initial social tension”.",
+          "skill": "scenario",
+          "topic": "break the ice",
+          "objective": "Identify when to apply break the ice in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "7eefa35861009299-16",
+          "prompt": "Explain informally that you feel slightly ill. Which option fits?",
+          "options": [
+            "on the same page",
+            "under the weather",
+            "a piece of cake",
+            "break the ice"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “under the weather” is “feeling unwell”.",
+          "skill": "scenario",
+          "topic": "under the weather",
+          "objective": "Identify when to apply under the weather in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "7eefa35861009299-17",
+          "prompt": "Say the team shares the same understanding. Which option fits?",
+          "options": [
+            "call it a day",
+            "break the ice",
+            "on the same page",
+            "under the weather"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “on the same page” is “in agreement”.",
+          "skill": "scenario",
+          "topic": "on the same page",
+          "objective": "Identify when to apply on the same page in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "7eefa35861009299-18",
+          "prompt": "Suggest stopping work for today. Which option fits?",
+          "options": [
+            "a piece of cake",
+            "under the weather",
+            "on the same page",
+            "call it a day"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “call it a day” is “stop working for now”.",
+          "skill": "scenario",
+          "topic": "call it a day",
+          "objective": "Identify when to apply call it a day in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "7eefa35861009299-19",
+          "prompt": "After explaining the results, you need to signal the transition to the limitations. Which sentence does that directly?",
+          "options": [
+            "“Now that we have the results, let’s look at their limits.”",
+            "“Thank you for attending.”",
+            "“The next slide repeats the results.”"
+          ],
+          "correctIndex": 0,
+          "explanation": "The transition closes one topic and previews the next one explicitly.",
+          "skill": "advanced",
+          "topic": "Presentation structure",
+          "objective": "Apply Presentation structure in a new situation and justify the result.",
+          "draft": true,
+          "difficulty": "advanced"
+        },
+        {
+          "id": "7eefa35861009299-20",
+          "prompt": "Which interview answer gives measurable evidence of impact?",
+          "options": [
+            "I cared about performance.",
+            "I cut response time from 8 s to 3 s.",
+            "I plan to improve speed."
+          ],
+          "correctIndex": 1,
+          "explanation": "The before-and-after measurement shows an actual change.",
+          "skill": "advanced",
+          "topic": "Evidence of impact",
+          "objective": "Apply Evidence of impact in a new situation and justify the result.",
+          "draft": true,
+          "difficulty": "advanced"
+        }
+      ]
+    },
+    {
+      "itemKey": "m08-i17-module-08-final-mastery-quiz-90-gate",
+      "moduleOrder": 8,
+      "itemOrder": 17,
+      "title": "Module 08 Final Mastery Quiz (90% Gate)",
+      "passThreshold": 90,
+      "questions": [
+        {
+          "id": "caaf85fdad7e23c7-1",
+          "prompt": "Which option best matches “opening that attracts attention”?",
+          "options": [
+            "agenda",
+            "Q&A",
+            "hook",
+            "call to action"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “hook” is “opening that attracts attention”.",
+          "skill": "foundation",
+          "topic": "hook",
+          "objective": "Recognize the prerequisite concept hook.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "caaf85fdad7e23c7-2",
+          "prompt": "Which option best matches “list of topics to cover”?",
+          "options": [
+            "signposting",
+            "call to action",
+            "hook",
+            "agenda"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “agenda” is “list of topics to cover”.",
+          "skill": "foundation",
+          "topic": "agenda",
+          "objective": "Recognize the prerequisite concept agenda.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "caaf85fdad7e23c7-3",
+          "prompt": "Which option best matches “phrases guiding listeners between sections”?",
+          "options": [
+            "signposting",
+            "Q&A",
+            "hook",
+            "agenda"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “signposting” is “phrases guiding listeners between sections”.",
+          "skill": "foundation",
+          "topic": "signposting",
+          "objective": "Recognize the prerequisite concept signposting.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "caaf85fdad7e23c7-4",
+          "prompt": "Which option best matches “audience questions and speaker responses”?",
+          "options": [
+            "call to action",
+            "Q&A",
+            "agenda",
+            "signposting"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “Q&A” is “audience questions and speaker responses”.",
+          "skill": "foundation",
+          "topic": "Q&A",
+          "objective": "Recognize the prerequisite concept Q&A.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "caaf85fdad7e23c7-5",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “make a point clearer”",
+          "options": [
+            "paraphrase",
+            "elaborate",
+            "clarify",
+            "contrast"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “clarify” is “make a point clearer”.",
+          "skill": "concept",
+          "topic": "clarify",
+          "objective": "Distinguish clarify from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "caaf85fdad7e23c7-6",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “express the same idea in different words”",
+          "options": [
+            "summarize",
+            "contrast",
+            "clarify",
+            "paraphrase"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “paraphrase” is “express the same idea in different words”.",
+          "skill": "concept",
+          "topic": "paraphrase",
+          "objective": "Distinguish paraphrase from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "caaf85fdad7e23c7-7",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “condense the main points”",
+          "options": [
+            "summarize",
+            "elaborate",
+            "clarify",
+            "paraphrase"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “summarize” is “condense the main points”.",
+          "skill": "concept",
+          "topic": "summarize",
+          "objective": "Distinguish summarize from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "caaf85fdad7e23c7-8",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “add detail”",
+          "options": [
+            "contrast",
+            "elaborate",
+            "paraphrase",
+            "summarize"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “elaborate” is “add detail”.",
+          "skill": "concept",
+          "topic": "elaborate",
+          "objective": "Distinguish elaborate from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "caaf85fdad7e23c7-9",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “highlight differences”",
+          "options": [
+            "clarify",
+            "summarize",
+            "contrast",
+            "elaborate"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “contrast” is “highlight differences”.",
+          "skill": "concept",
+          "topic": "contrast",
+          "objective": "Distinguish contrast from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "caaf85fdad7e23c7-10",
+          "prompt": "Make the meaning of an ambiguous deadline explicit. Which option fits?",
+          "options": [
+            "paraphrase",
+            "elaborate",
+            "contrast",
+            "clarify"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “clarify” is “make a point clearer”.",
+          "skill": "application",
+          "topic": "clarify",
+          "objective": "Identify when to apply clarify in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "caaf85fdad7e23c7-11",
+          "prompt": "Restate a full idea in fresh language while keeping its meaning. Which option fits?",
+          "options": [
+            "paraphrase",
+            "summarize",
+            "contrast",
+            "clarify"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “paraphrase” is “express the same idea in different words”.",
+          "skill": "application",
+          "topic": "paraphrase",
+          "objective": "Identify when to apply paraphrase in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "caaf85fdad7e23c7-12",
+          "prompt": "Compress a long discussion into its main points. Which option fits?",
+          "options": [
+            "elaborate",
+            "summarize",
+            "clarify",
+            "paraphrase"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “summarize” is “condense the main points”.",
+          "skill": "application",
+          "topic": "summarize",
+          "objective": "Identify when to apply summarize in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "caaf85fdad7e23c7-13",
+          "prompt": "Add supporting detail to a short explanation. Which option fits?",
+          "options": [
+            "contrast",
+            "paraphrase",
+            "elaborate",
+            "summarize"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “elaborate” is “add detail”.",
+          "skill": "application",
+          "topic": "elaborate",
+          "objective": "Identify when to apply elaborate in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "caaf85fdad7e23c7-14",
+          "prompt": "Show how two proposals differ. Which option fits?",
+          "options": [
+            "clarify",
+            "summarize",
+            "elaborate",
+            "contrast"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “contrast” is “highlight differences”.",
+          "skill": "application",
+          "topic": "contrast",
+          "objective": "Identify when to apply contrast in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "caaf85fdad7e23c7-15",
+          "prompt": "Begin a presentation with a surprising fact to capture attention. Which option fits?",
+          "options": [
+            "hook",
+            "agenda",
+            "Q&A",
+            "call to action"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “hook” is “opening that attracts attention”.",
+          "skill": "scenario",
+          "topic": "hook",
+          "objective": "Identify when to apply hook in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "caaf85fdad7e23c7-16",
+          "prompt": "Show the topics planned for the meeting. Which option fits?",
+          "options": [
+            "signposting",
+            "agenda",
+            "call to action",
+            "hook"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “agenda” is “list of topics to cover”.",
+          "skill": "scenario",
+          "topic": "agenda",
+          "objective": "Identify when to apply agenda in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "caaf85fdad7e23c7-17",
+          "prompt": "Guide listeners with “Now let’s move to the second point.” Which option fits?",
+          "options": [
+            "Q&A",
+            "hook",
+            "signposting",
+            "agenda"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “signposting” is “phrases guiding listeners between sections”.",
+          "skill": "scenario",
+          "topic": "signposting",
+          "objective": "Identify when to apply signposting in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "caaf85fdad7e23c7-18",
+          "prompt": "Reserve time to answer audience questions. Which option fits?",
+          "options": [
+            "call to action",
+            "agenda",
+            "signposting",
+            "Q&A"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “Q&A” is “audience questions and speaker responses”.",
+          "skill": "scenario",
+          "topic": "Q&A",
+          "objective": "Identify when to apply Q&A in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "caaf85fdad7e23c7-19",
+          "prompt": "“Some participants found the guide useful, but two could not open it.” Which summary keeps both the benefit and the limitation?",
+          "options": [
+            "“Everyone benefited from the guide.”",
+            "“Some benefited, while two had access problems.”",
+            "“Nobody could access the guide.”"
+          ],
+          "correctIndex": 1,
+          "explanation": "The qualified statement preserves both the positive report and the two failures without extending either to all users.",
+          "skill": "advanced",
+          "topic": "Faithful summaries",
+          "objective": "Apply Faithful summaries in a new situation and justify the result.",
+          "draft": true,
+          "difficulty": "advanced"
+        },
+        {
+          "id": "caaf85fdad7e23c7-20",
+          "prompt": "“The trial ended early because demand fell.” Which wording preserves the causal claim?",
+          "options": [
+            "The trial reduced demand.",
+            "Demand increased after the trial.",
+            "Lower demand caused an early end to the trial."
+          ],
+          "correctIndex": 2,
+          "explanation": "Only the first option keeps the same cause and effect.",
+          "skill": "advanced",
+          "topic": "Paraphrasing cause",
+          "objective": "Apply Paraphrasing cause in a new situation and justify the result.",
+          "draft": true,
+          "difficulty": "advanced"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1978 @@
+{
+  "schemaVersion": 1,
+  "code": "PL-FDE-201",
+  "slug": "forward-deployed-engineering",
+  "category": "Science",
+  "title": "Forward Deployed & AI-Native Engineering",
+  "summary": "An 11-milestone FDE bootcamp from AI-native development foundations to full-stack engineering, applied AI, client discovery, architecture and end-to-end solution delivery.",
+  "language": "English",
+  "totalHours": 88,
+  "isPublished": false,
+  "hasDualTrack": false,
+  "maxPlaybackSpeed": 2,
+  "dripHourLocal": 21,
+  "enabledPlugins": [
+    "monaco",
+    "excalidraw",
+    "fde_roleplay"
+  ],
+  "roadmapMetadata": {
+    "video_sourcing_policy": "quality-first-hi-en-bn"
+  },
+  "missions": [
+    {
+      "title": "Milestone 0 · Foundation — Getting Ready to Build",
+      "trackKey": "shared",
+      "isBonusReward": false
+    },
+    {
+      "title": "Milestone 1 · Foundation — Software Engineering Fundamentals",
+      "trackKey": "shared",
+      "isBonusReward": false
+    },
+    {
+      "title": "Milestone 2 · Foundation — Programming Logic & Problem Solving",
+      "trackKey": "shared",
+      "isBonusReward": false
+    },
+    {
+      "title": "Milestone 3 · Foundation — Interactive Software Engineering",
+      "trackKey": "shared",
+      "isBonusReward": false
+    },
+    {
+      "title": "Milestone 4 · Foundation — AI-Native Engineering: Build Almost Anything",
+      "trackKey": "shared",
+      "isBonusReward": false
+    },
+    {
+      "title": "Milestone 5 · Core Track — Full-Cycle Feature Development",
+      "trackKey": "shared",
+      "isBonusReward": false
+    },
+    {
+      "title": "Milestone 6 · Core Track — Backend Engineering with Python & FastAPI",
+      "trackKey": "shared",
+      "isBonusReward": false
+    },
+    {
+      "title": "Milestone 7 · Core Track — Database Engineering & Security",
+      "trackKey": "shared",
+      "isBonusReward": false
+    },
+    {
+      "title": "Milestone 8 · Core Track — Applied AI Engineering & Integrations",
+      "trackKey": "shared",
+      "isBonusReward": false
+    },
+    {
+      "title": "Milestone 9 · Core Track — Business Discovery & Solution Architecture",
+      "trackKey": "shared",
+      "isBonusReward": false
+    },
+    {
+      "title": "Milestone 10 · Core Track — End-to-End Engineering & Solution Delivery",
+      "trackKey": "shared",
+      "isBonusReward": false
+    }
+  ],
+  "modules": [
+    {
+      "orderIndex": 1,
+      "title": "Getting Ready to Build",
+      "mission": "Milestone 0 · Foundation — Getting Ready to Build",
+      "isCareerPrep": false,
+      "learningObjectives": [
+        "Adopt an engineering and FDE/GTM mindset for AI-native software delivery.",
+        "Configure an AI-assisted development environment with Git/GitHub and publish a first live deployment."
+      ],
+      "items": [
+        {
+          "key": "m01-i01-class-01-engineering-mindset-the-new-era-of-software-development",
+          "orderIndex": 1,
+          "itemType": "class",
+          "title": "Class 01: Engineering Mindset & The New Era of Software Development",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Engineering mindset: ownership, curiosity & systems thinking",
+            "The new era of AI-native software development",
+            "From tutorial learning to shipping real products",
+            "How AI changes planning, coding, review & deployment workflows",
+            "Problem framing before tool selection",
+            "Deliberate practice & debugging habits",
+            "Portfolio thinking from week one",
+            "Ethical & professional responsibility as an engineer"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 01: Engineering Mindset & The New Era of Software Development establishes why Engineering mindset: ownership, curiosity & systems thinking and The new era of AI-native software development matter in real professional work.",
+            "practicalConnection": "AI-native engineers are valued for framing ambiguous problems and shipping verified outcomes instead of memorizing syntax.",
+            "applications": [
+              "Engineering mindset: ownership, curiosity & systems thinking in production or applied projects",
+              "The new era of AI-native software development in production or applied projects",
+              "From tutorial learning to shipping real products in production or applied projects"
+            ],
+            "outcome": "Adopt an ownership mindset and map how AI changes the modern software lifecycle."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m01-i02-class-02-fde-gtm-engineering-mindset-ai-native-development-envir",
+          "orderIndex": 2,
+          "itemType": "class",
+          "title": "Class 02: FDE, GTM Engineering Mindset & AI-Native Development Environment",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Forward Deployed Engineer (FDE) role & client-facing responsibilities",
+            "GTM engineering mindset: revenue, workflows & customer outcomes",
+            "Translating business pain into technical delivery",
+            "AI-native development environment setup",
+            "VS Code, browser DevTools & workspace organization",
+            "AI coding assistant setup & safe context sharing",
+            "Project folder structure & environment variables",
+            "Documentation habits for client-ready work"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 02: FDE, GTM Engineering Mindset & AI-Native Development Environment establishes why Forward Deployed Engineer (FDE) role & client-facing responsibilities and GTM engineering mindset: revenue, workflows & customer outcomes matter in real professional work.",
+            "practicalConnection": "FDEs and GTM engineers sit closest to customers, turning ambiguous business workflows into shipped software.",
+            "applications": [
+              "Forward Deployed Engineer (FDE) role & client-facing responsibilities in production or applied projects",
+              "GTM engineering mindset: revenue, workflows & customer outcomes in production or applied projects",
+              "Translating business pain into technical delivery in production or applied projects"
+            ],
+            "outcome": "Configure an AI-native workspace and explain the FDE/GTM delivery mindset."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m01-i03-class-03-ai-coding-agent-fundamentals-developer-tools-git-github",
+          "orderIndex": 3,
+          "itemType": "class",
+          "title": "Class 03: AI Coding Agent Fundamentals, Developer Tools, Git/GitHub & First Deployment",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "AI coding agent fundamentals: chat, edit & terminal modes",
+            "Developer tools & terminal essentials",
+            "Git & GitHub version control fundamentals",
+            "Branching, commits, remotes & pull requests",
+            "Web & client-server fundamentals",
+            "Build week & first live deployment workflow",
+            "Environment setup, build checks & troubleshooting",
+            "Publishing a first public URL with documentation"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 03: AI Coding Agent Fundamentals, Developer Tools, Git/GitHub & First Deployment establishes why AI coding agent fundamentals: chat, edit & terminal modes and Developer tools & terminal essentials matter in real professional work.",
+            "practicalConnection": "Every feature moves through an AI-assisted editor, terminal, Git history and deployment pipeline.",
+            "applications": [
+              "AI coding agent fundamentals: chat, edit & terminal modes in production or applied projects",
+              "Developer tools & terminal essentials in production or applied projects",
+              "Git & GitHub version control fundamentals in production or applied projects"
+            ],
+            "outcome": "Use an AI coding agent, Git/GitHub and deployment tooling to publish a first live page."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m01-i04-assignment-01-ai-native-dev-setup-git-github-branching-first-liv",
+          "orderIndex": 4,
+          "itemType": "assignment",
+          "title": "Assignment 01: AI-Native Dev Setup, Git/GitHub Branching & First Live Deployment",
+          "targetDurationMinutes": 30,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Configure an AI-native development environment, initialize a Git repository with a feature branch and pull request workflow, and deploy a small landing page to a live URL. Document tools, branch history, screenshots and deployment URL.",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "Configure an AI-native development environment, initialize a Git repository with a feature branch and pull request workflow, and deploy a small landing page to a live URL. Document tools, branch history, screenshots and deployment URL.",
+            "rubric": [
+              {
+                "criterion": "AI-native environment setup and documentation",
+                "points": 25
+              },
+              {
+                "criterion": "Git branching, commit history and pull request hygiene",
+                "points": 25
+              },
+              {
+                "criterion": "Live deployment accessibility and build health",
+                "points": 25
+              },
+              {
+                "criterion": "Clear README and evidence of verification",
+                "points": 25
+              }
+            ]
+          }
+        },
+        {
+          "key": "m01-i05-getting-ready-to-build-checkpoint",
+          "orderIndex": 5,
+          "itemType": "quiz",
+          "title": "Getting Ready to Build checkpoint",
+          "targetDurationMinutes": 20,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        }
+      ]
+    },
+    {
+      "orderIndex": 2,
+      "title": "Software Engineering Fundamentals",
+      "mission": "Milestone 1 · Foundation — Software Engineering Fundamentals",
+      "isCareerPrep": false,
+      "learningObjectives": [
+        "Build semantic, accessible interfaces with responsive layouts and Tailwind CSS.",
+        "Use Git/GitHub workflows and AI as a debugging companion while shipping a design system."
+      ],
+      "items": [
+        {
+          "key": "m02-i01-class-04-core-software-fundamentals-software-interface-structure",
+          "orderIndex": 1,
+          "itemType": "class",
+          "title": "Class 04: Core Software Fundamentals & Software Interface Structure",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "How the web works: HTML, CSS & JavaScript roles",
+            "Semantic HTML & document structure",
+            "Core software fundamentals: inputs, state & outputs",
+            "Software interface structure & styling basics",
+            "Accessibility foundations & semantic landmarks",
+            "DevTools inspection & browser debugging",
+            "Separating structure, style & behavior",
+            "Reading documentation & building from specs"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 04: Core Software Fundamentals & Software Interface Structure establishes why How the web works: HTML, CSS & JavaScript roles and Semantic HTML & document structure matter in real professional work.",
+            "practicalConnection": "Clear structure and accessibility make every later UI framework easier to learn and debug.",
+            "applications": [
+              "How the web works: HTML, CSS & JavaScript roles in production or applied projects",
+              "Semantic HTML & document structure in production or applied projects",
+              "Core software fundamentals: inputs, state & outputs in production or applied projects"
+            ],
+            "outcome": "Structure a semantic, accessible web interface and inspect it in browser DevTools."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m02-i02-class-05-interface-design-responsive-layouts-flexbox-grid-tailwi",
+          "orderIndex": 2,
+          "itemType": "class",
+          "title": "Class 05: Interface Design, Responsive Layouts, Flexbox/Grid & Tailwind CSS",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Interface design principles & visual hierarchy",
+            "Interface design & responsive layouts",
+            "CSS box model, spacing & typography",
+            "Flexbox layout patterns",
+            "CSS Grid & advanced layouts",
+            "Utility-first styling with Tailwind CSS",
+            "Design tokens, color systems & component consistency",
+            "Testing layouts across breakpoints"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 05: Interface Design, Responsive Layouts, Flexbox/Grid & Tailwind CSS establishes why Interface design principles & visual hierarchy and Interface design & responsive layouts matter in real professional work.",
+            "practicalConnection": "Responsive layout systems and utility-first styling are daily tools for product-facing engineers.",
+            "applications": [
+              "Interface design principles & visual hierarchy in production or applied projects",
+              "Interface design & responsive layouts in production or applied projects",
+              "CSS box model, spacing & typography in production or applied projects"
+            ],
+            "outcome": "Build responsive Flexbox/Grid layouts and reusable Tailwind component styles."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m02-i03-class-06-git-github-workflow-ai-learning-companion-practical-pro",
+          "orderIndex": 3,
+          "itemType": "class",
+          "title": "Class 06: Git/GitHub Workflow, AI Learning Companion & Practical Project Prep",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Git & GitHub workflow: feature branches, reviews & pull requests",
+            "Commit hygiene & meaningful change history",
+            "AI as a learning & debugging companion",
+            "Prompting AI to explain errors instead of copying blindly",
+            "Code review checklists for HTML/CSS projects",
+            "Practical project planning & acceptance criteria",
+            "Static site deployment & custom domain basics",
+            "Project documentation & README structure"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 06: Git/GitHub Workflow, AI Learning Companion & Practical Project Prep establishes why Git & GitHub workflow: feature branches, reviews & pull requests and Commit hygiene & meaningful change history matter in real professional work.",
+            "practicalConnection": "Teams ship faster when every change has a clear branch, review trail and learning loop.",
+            "applications": [
+              "Git & GitHub workflow: feature branches, reviews & pull requests in production or applied projects",
+              "Commit hygiene & meaningful change history in production or applied projects",
+              "AI as a learning & debugging companion in production or applied projects"
+            ],
+            "outcome": "Use GitHub flow and AI explanations to debug and deliver a documented landing project."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m02-i04-assignment-02-multi-breakpoint-flexbox-grid-tailwind-component-k",
+          "orderIndex": 4,
+          "itemType": "assignment",
+          "title": "Assignment 02: Multi-Breakpoint Flexbox/Grid & Tailwind Component Kit",
+          "targetDurationMinutes": 30,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Build a responsive Tailwind component kit with navigation, hero, feature grid, pricing cards and footer across mobile, tablet and desktop breakpoints. Submit repository, deployed URL and a short responsive audit.",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "Build a responsive Tailwind component kit with navigation, hero, feature grid, pricing cards and footer across mobile, tablet and desktop breakpoints. Submit repository, deployed URL and a short responsive audit.",
+            "rubric": [
+              {
+                "criterion": "Responsive behavior across breakpoints",
+                "points": 25
+              },
+              {
+                "criterion": "Flexbox/Grid and Tailwind craftsmanship",
+                "points": 25
+              },
+              {
+                "criterion": "Accessibility and semantic structure",
+                "points": 25
+              },
+              {
+                "criterion": "Documentation and visual evidence",
+                "points": 25
+              }
+            ]
+          }
+        },
+        {
+          "key": "m02-i05-software-engineering-fundamentals-checkpoint",
+          "orderIndex": 5,
+          "itemType": "quiz",
+          "title": "Software Engineering Fundamentals checkpoint",
+          "targetDurationMinutes": 20,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m02-i06-project-01-production-landing-design-system",
+          "orderIndex": 6,
+          "itemType": "project",
+          "title": "Project 01: Production Landing & Design System",
+          "targetDurationMinutes": 90,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Deliver a production-ready landing page and reusable design-system tokens/components deployed live. Include accessibility checks, performance basics, README and design rationale.",
+          "pluginData": null,
+          "assignment": {
+            "type": "module_project",
+            "prompt": "Deliver a production-ready landing page and reusable design-system tokens/components deployed live. Include accessibility checks, performance basics, README and design rationale.",
+            "rubric": [
+              {
+                "criterion": "Visual design system and consistency",
+                "points": 25
+              },
+              {
+                "criterion": "Responsive and accessible implementation",
+                "points": 25
+              },
+              {
+                "criterion": "Production deployment and performance",
+                "points": 25
+              },
+              {
+                "criterion": "Documentation and design rationale",
+                "points": 25
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "orderIndex": 3,
+      "title": "Programming Logic & Problem Solving",
+      "mission": "Milestone 2 · Foundation — Programming Logic & Problem Solving",
+      "isCareerPrep": false,
+      "learningObjectives": [
+        "Apply JavaScript fundamentals, data structures, closures and async programming.",
+        "Integrate REST APIs with DOM interactions and debug independently."
+      ],
+      "items": [
+        {
+          "key": "m03-i01-class-07-javascript-fundamentals-data-types-variables-operators",
+          "orderIndex": 1,
+          "itemType": "class",
+          "title": "Class 07: JavaScript Fundamentals, Data Types, Variables, Operators, Conditionals & Loops",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "JavaScript execution model & browser runtime",
+            "Data types, variables & operators",
+            "Type coercion, equality & truthiness",
+            "Conditionals: if/else, switch & ternaries",
+            "Loops: for, while, for...of & for...in",
+            "Functions, parameters & return values",
+            "DevTools console & breakpoint debugging",
+            "Small logic exercises & edge-case tests"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 07: JavaScript Fundamentals, Data Types, Variables, Operators, Conditionals & Loops establishes why JavaScript execution model & browser runtime and Data types, variables & operators matter in real professional work.",
+            "practicalConnection": "Every JavaScript feature is built from control flow, data types and predictable debugging habits.",
+            "applications": [
+              "JavaScript execution model & browser runtime in production or applied projects",
+              "Data types, variables & operators in production or applied projects",
+              "Type coercion, equality & truthiness in production or applied projects"
+            ],
+            "outcome": "Write and debug JavaScript logic using conditionals, loops, functions and DevTools."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m03-i02-class-08-arrays-objects-functions-string-manipulation-scope-clos",
+          "orderIndex": 2,
+          "itemType": "class",
+          "title": "Class 08: Arrays, Objects, Functions, String Manipulation, Scope & Closures",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Arrays, iteration methods & immutability patterns",
+            "Objects, nested data & destructuring",
+            "Functions, callbacks & higher-order functions",
+            "String manipulation & template literals",
+            "Scope, hoisting & lexical environments",
+            "Closures & encapsulated state",
+            "JSON parsing & data transformation",
+            "Error handling with try/catch & validation"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 08: Arrays, Objects, Functions, String Manipulation, Scope & Closures establishes why Arrays, iteration methods & immutability patterns and Objects, nested data & destructuring matter in real professional work.",
+            "practicalConnection": "Real app data lives in arrays, objects and transformed strings; closures power reusable stateful logic.",
+            "applications": [
+              "Arrays, iteration methods & immutability patterns in production or applied projects",
+              "Objects, nested data & destructuring in production or applied projects",
+              "Functions, callbacks & higher-order functions in production or applied projects"
+            ],
+            "outcome": "Transform structured data with array/object/string methods and closures."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m03-i03-class-09-modern-js-asynchronous-programming-dom-manipulation-api",
+          "orderIndex": 3,
+          "itemType": "class",
+          "title": "Class 09: Modern JS, Asynchronous Programming, DOM Manipulation, API Integration & AI-Assisted Apps",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Modern JavaScript: modules, spread/rest & optional chaining",
+            "Asynchronous programming: callbacks, promises & async/await",
+            "Fetch API, HTTP status handling & error states",
+            "DOM manipulation, events & rendering",
+            "AI-assisted visual application building",
+            "DOM manipulation & API integration",
+            "Independent debugging & logical thinking",
+            "Problem solving & assignment delivery workflow"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 09: Modern JS, Asynchronous Programming, DOM Manipulation, API Integration & AI-Assisted Apps establishes why Modern JavaScript: modules, spread/rest & optional chaining and Asynchronous programming: callbacks, promises & async/await matter in real professional work.",
+            "practicalConnection": "Interactive applications require predictable async state, DOM rendering and API error handling.",
+            "applications": [
+              "Modern JavaScript: modules, spread/rest & optional chaining in production or applied projects",
+              "Asynchronous programming: callbacks, promises & async/await in production or applied projects",
+              "Fetch API, HTTP status handling & error states in production or applied projects"
+            ],
+            "outcome": "Build an async JavaScript application that fetches REST data and renders interactive DOM state."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m03-i04-assignment-03-async-js-state-engine-dom-controller-live-rest-api",
+          "orderIndex": 4,
+          "itemType": "assignment",
+          "title": "Assignment 03: Async JS State Engine, DOM Controller & Live REST API Fetcher",
+          "targetDurationMinutes": 30,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Build a vanilla JavaScript app with a small async state engine, DOM controller, loading/error states and live REST API fetching with filtering. Submit repo, deployed URL and edge-case test notes.",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "Build a vanilla JavaScript app with a small async state engine, DOM controller, loading/error states and live REST API fetching with filtering. Submit repo, deployed URL and edge-case test notes.",
+            "rubric": [
+              {
+                "criterion": "Async state and race-condition handling",
+                "points": 25
+              },
+              {
+                "criterion": "DOM rendering and event correctness",
+                "points": 25
+              },
+              {
+                "criterion": "REST API integration and error states",
+                "points": 25
+              },
+              {
+                "criterion": "Clean modular structure and tests",
+                "points": 25
+              }
+            ]
+          }
+        },
+        {
+          "key": "m03-i05-milestone-2-90-quiz-gate",
+          "orderIndex": 5,
+          "itemType": "quiz",
+          "title": "Milestone 2 90% Quiz Gate",
+          "targetDurationMinutes": 20,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        }
+      ]
+    },
+    {
+      "orderIndex": 4,
+      "title": "Interactive Software Engineering",
+      "mission": "Milestone 3 · Foundation — Interactive Software Engineering",
+      "isCareerPrep": false,
+      "learningObjectives": [
+        "Use TypeScript safely with generics, runtime validation and AI-assisted type debugging.",
+        "Build and deploy interactive React applications with forms, state and REST data flow."
+      ],
+      "items": [
+        {
+          "key": "m04-i01-class-10-typescript-fundamentals-type-safety-error-resolution-ty",
+          "orderIndex": 1,
+          "itemType": "class",
+          "title": "Class 10: TypeScript Fundamentals, Type Safety, Error Resolution & TypeScript with AI",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "TypeScript setup, tsconfig & compilation",
+            "Primitive, array, object, union & tuple types",
+            "Interfaces, type aliases & generics",
+            "Type narrowing & strict null checks",
+            "Type safety & type error resolution",
+            "TypeScript with AI: explaining and fixing type errors",
+            "Zod validation at runtime boundaries",
+            "Reusable generic utilities"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 10: TypeScript Fundamentals, Type Safety, Error Resolution & TypeScript with AI establishes why TypeScript setup, tsconfig & compilation and Primitive, array, object, union & tuple types matter in real professional work.",
+            "practicalConnection": "TypeScript catches integration bugs before runtime and makes AI-assisted refactoring far safer.",
+            "applications": [
+              "TypeScript setup, tsconfig & compilation in production or applied projects",
+              "Primitive, array, object, union & tuple types in production or applied projects",
+              "Interfaces, type aliases & generics in production or applied projects"
+            ],
+            "outcome": "Write strict TypeScript utilities and resolve type errors systematically with AI support."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m04-i02-class-11-component-based-development-with-react-event-handling-i",
+          "orderIndex": 2,
+          "itemType": "class",
+          "title": "Class 11: Component-Based Development with React, Event Handling & Interactive Forms",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Component-based development with React",
+            "JSX, props & component composition",
+            "Event handling & controlled forms",
+            "Validation, error states & user feedback",
+            "State management: useState, useReducer & lifting state",
+            "Context & shared application state",
+            "Data fetching, loading & error states",
+            "AI-assisted component development workflow"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 11: Component-Based Development with React, Event Handling & Interactive Forms establishes why Component-based development with React and JSX, props & component composition matter in real professional work.",
+            "practicalConnection": "React components map directly to product interfaces, forms and interactive workflows.",
+            "applications": [
+              "Component-based development with React in production or applied projects",
+              "JSX, props & component composition in production or applied projects",
+              "Event handling & controlled forms in production or applied projects"
+            ],
+            "outcome": "Build reusable React components with controlled forms and predictable state."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m04-i03-class-12-rest-api-integration-data-flow-ai-assisted-components-p",
+          "orderIndex": 3,
+          "itemType": "class",
+          "title": "Class 12: REST API Integration, Data Flow, AI-Assisted Components, Project & Deployment",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "REST API integration & typed data flow",
+            "Data fetching patterns, caching & retries",
+            "API error handling, loading UX & empty states",
+            "Interactive software project architecture",
+            "AI-assisted component development & refactoring",
+            "Frontend testing & manual acceptance checks",
+            "Application deployment to Vercel/Netlify",
+            "Environment variables, builds & production checks"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 12: REST API Integration, Data Flow, AI-Assisted Components, Project & Deployment establishes why REST API integration & typed data flow and Data fetching patterns, caching & retries matter in real professional work.",
+            "practicalConnection": "Typed data flow from APIs into React components is the backbone of every SaaS frontend.",
+            "applications": [
+              "REST API integration & typed data flow in production or applied projects",
+              "Data fetching patterns, caching & retries in production or applied projects",
+              "API error handling, loading UX & empty states in production or applied projects"
+            ],
+            "outcome": "Integrate REST APIs into a type-safe React app and deploy it with production checks."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m04-i04-assignment-04-strict-typescript-generic-utilities-zod-validation",
+          "orderIndex": 4,
+          "itemType": "assignment",
+          "title": "Assignment 04: Strict TypeScript Generic Utilities, Zod Validation & Interactive React Forms",
+          "targetDurationMinutes": 30,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Create strict TypeScript generic utilities, Zod schemas for runtime boundaries and a multi-step React form with validation, error states and submission feedback. Include type tests and component tests.",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "Create strict TypeScript generic utilities, Zod schemas for runtime boundaries and a multi-step React form with validation, error states and submission feedback. Include type tests and component tests.",
+            "rubric": [
+              {
+                "criterion": "Strict TypeScript and generic utility design",
+                "points": 25
+              },
+              {
+                "criterion": "Zod schema validation and error mapping",
+                "points": 25
+              },
+              {
+                "criterion": "Interactive form UX and accessibility",
+                "points": 25
+              },
+              {
+                "criterion": "Tests and typecheck evidence",
+                "points": 25
+              }
+            ]
+          }
+        },
+        {
+          "key": "m04-i05-interactive-software-engineering-checkpoint",
+          "orderIndex": 5,
+          "itemType": "quiz",
+          "title": "Interactive Software Engineering checkpoint",
+          "targetDurationMinutes": 20,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m04-i06-project-02-deployed-type-safe-react-app",
+          "orderIndex": 6,
+          "itemType": "project",
+          "title": "Project 02: Deployed Type-Safe React App",
+          "targetDurationMinutes": 90,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Build and deploy a type-safe React application with multiple routes/views, REST API integration, interactive forms, error/loading states and responsive UI. Submit repository, deployed URL and architecture notes.",
+          "pluginData": null,
+          "assignment": {
+            "type": "module_project",
+            "prompt": "Build and deploy a type-safe React application with multiple routes/views, REST API integration, interactive forms, error/loading states and responsive UI. Submit repository, deployed URL and architecture notes.",
+            "rubric": [
+              {
+                "criterion": "Type-safe React architecture",
+                "points": 25
+              },
+              {
+                "criterion": "API integration and state handling",
+                "points": 25
+              },
+              {
+                "criterion": "UI quality and responsiveness",
+                "points": 25
+              },
+              {
+                "criterion": "Deployment and documentation",
+                "points": 25
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "orderIndex": 5,
+      "title": "AI-Native Engineering: Build Almost Anything",
+      "mission": "Milestone 4 · Foundation — AI-Native Engineering: Build Almost Anything",
+      "isCareerPrep": false,
+      "learningObjectives": [
+        "Run agentic development with repository context, specifications and task-sized prompts.",
+        "Evaluate AI plans, review changes, recover from mistakes and manage handovers."
+      ],
+      "items": [
+        {
+          "key": "m05-i01-class-13-agentic-development-environment-context-management",
+          "orderIndex": 1,
+          "itemType": "class",
+          "title": "Class 13: Agentic Development Environment & Context Management",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Agentic development environment & editor workflows",
+            "Context management & repository instructions",
+            "Writing AGENTS.md / project context packs",
+            "Repository maps, conventions & guardrails",
+            "Scoped file access & safe agent permissions",
+            "Plan mode vs controlled execution mode",
+            "Context window budgeting & iterative summaries",
+            "Auditing agent changes with git diff"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 13: Agentic Development Environment & Context Management establishes why Agentic development environment & editor workflows and Context management & repository instructions matter in real professional work.",
+            "practicalConnection": "AI agents produce reliable work only when repository context, conventions and permission boundaries are explicit.",
+            "applications": [
+              "Agentic development environment & editor workflows in production or applied projects",
+              "Context management & repository instructions in production or applied projects",
+              "Writing AGENTS.md / project context packs in production or applied projects"
+            ],
+            "outcome": "Create a strong repository context pack and operate an agentic development loop safely."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m05-i02-class-14-specification-driven-development-requirements-task-size",
+          "orderIndex": 2,
+          "itemType": "class",
+          "title": "Class 14: Specification-Driven Development, Requirements & Task-Sized Prompting",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Specification-driven development workflow",
+            "Requirements & technical planning",
+            "Turning business requirements into testable specs",
+            "Task-sized prompting & feature decomposition",
+            "Acceptance criteria & verification steps",
+            "Prompt templates for planning, coding & review",
+            "AI plan evaluation & risk reviews",
+            "Controlled execution with checkpoints"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 14: Specification-Driven Development, Requirements & Task-Sized Prompting establishes why Specification-driven development workflow and Requirements & technical planning matter in real professional work.",
+            "practicalConnection": "Spec-driven prompting prevents agents from inventing scope and keeps each task reviewable.",
+            "applications": [
+              "Specification-driven development workflow in production or applied projects",
+              "Requirements & technical planning in production or applied projects",
+              "Turning business requirements into testable specs in production or applied projects"
+            ],
+            "outcome": "Write a testable specification and break it into task-sized prompts with acceptance criteria."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m05-i03-class-15-ai-plan-evaluation-feature-development-code-review-reco",
+          "orderIndex": 3,
+          "itemType": "class",
+          "title": "Class 15: AI Plan Evaluation, Feature Development, Code Review, Recovery & Handover",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "AI plan evaluation & risk review",
+            "AI-assisted feature development loops",
+            "Code review & recovery when agent changes go wrong",
+            "Git diff inspection, rollback & bisecting",
+            "Engineering judgment & decision-making",
+            "Trade-offs: speed, maintainability & cost",
+            "Change requests & scope control",
+            "Project handover documentation & client communication"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 15: AI Plan Evaluation, Feature Development, Code Review, Recovery & Handover establishes why AI plan evaluation & risk review and AI-assisted feature development loops matter in real professional work.",
+            "practicalConnection": "Senior engineers use AI for speed without giving up review discipline, rollback plans or architectural judgment.",
+            "applications": [
+              "AI plan evaluation & risk review in production or applied projects",
+              "AI-assisted feature development loops in production or applied projects",
+              "Code review & recovery when agent changes go wrong in production or applied projects"
+            ],
+            "outcome": "Review AI-generated changes, recover safely from regressions and hand over a project cleanly."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m05-i04-assignment-05-spec-driven-agentic-build-agents-md-context-pack-t",
+          "orderIndex": 4,
+          "itemType": "assignment",
+          "title": "Assignment 05: Spec-Driven Agentic Build: `AGENTS.md` Context Pack, Task-Sized Prompts & Code Review Recovery Audit",
+          "targetDurationMinutes": 30,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Create an AGENTS.md context pack, a feature specification, a sequence of task-sized prompts and an audit log of AI-assisted changes including one deliberately recovered regression. Submit artifacts, git history and reflection.",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "Create an AGENTS.md context pack, a feature specification, a sequence of task-sized prompts and an audit log of AI-assisted changes including one deliberately recovered regression. Submit artifacts, git history and reflection.",
+            "rubric": [
+              {
+                "criterion": "Repository context and guardrail quality",
+                "points": 25
+              },
+              {
+                "criterion": "Specification and task decomposition",
+                "points": 25
+              },
+              {
+                "criterion": "Controlled execution and verification evidence",
+                "points": 25
+              },
+              {
+                "criterion": "Code review recovery and engineering judgment",
+                "points": 25
+              }
+            ]
+          }
+        },
+        {
+          "key": "m05-i05-foundation-90-quiz-gate",
+          "orderIndex": 5,
+          "itemType": "quiz",
+          "title": "Foundation 90% Quiz Gate",
+          "targetDurationMinutes": 20,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        }
+      ]
+    },
+    {
+      "orderIndex": 6,
+      "title": "Full-Cycle Feature Development",
+      "mission": "Milestone 5 · Core Track — Full-Cycle Feature Development",
+      "isCareerPrep": false,
+      "learningObjectives": [
+        "Build full-stack Next.js applications with routing, server/client rendering and data fetching.",
+        "Integrate shadcn/ui and BetterAuth OAuth with protected routes and profile management."
+      ],
+      "items": [
+        {
+          "key": "m06-i01-class-16-next-js-architecture-routing-rendering-data-fetching",
+          "orderIndex": 1,
+          "itemType": "class",
+          "title": "Class 16: Next.js Architecture, Routing, Rendering & Data Fetching",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Next.js architecture & App Router routing",
+            "Layouts, pages, loading & error boundaries",
+            "Rendering & data fetching: SSR, SSG, CSR & streaming",
+            "Client-side & server-side rendering decisions",
+            "Server components vs client components",
+            "Route handlers, server actions & caching",
+            "Dynamic routes, metadata & SEO",
+            "Performance and bundle fundamentals"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 16: Next.js Architecture, Routing, Rendering & Data Fetching establishes why Next.js architecture & App Router routing and Layouts, pages, loading & error boundaries matter in real professional work.",
+            "practicalConnection": "Next.js App Router is the default production framework for modern full-stack SaaS products.",
+            "applications": [
+              "Next.js architecture & App Router routing in production or applied projects",
+              "Layouts, pages, loading & error boundaries in production or applied projects",
+              "Rendering & data fetching: SSR, SSG, CSR & streaming in production or applied projects"
+            ],
+            "outcome": "Design Next.js routes and choose the right rendering and data-fetching strategy per page."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m06-i02-class-17-ui-integration-shadcn-ui-authentication-betterauth-oaut",
+          "orderIndex": 2,
+          "itemType": "class",
+          "title": "Class 17: UI Integration, shadcn/ui, Authentication & BetterAuth OAuth",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "UI integration with Tailwind & shared components",
+            "Component integration with shadcn/ui",
+            "Authentication & security fundamentals",
+            "BetterAuth/OAuth & session management",
+            "Session cookies, middleware & protected layouts",
+            "Profile management & account settings",
+            "Route protection & role-based access",
+            "OAuth environment configuration & troubleshooting"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 17: UI Integration, shadcn/ui, Authentication & BetterAuth OAuth establishes why UI integration with Tailwind & shared components and Component integration with shadcn/ui matter in real professional work.",
+            "practicalConnection": "Product features only ship when UI, identity, sessions and route protection work together.",
+            "applications": [
+              "UI integration with Tailwind & shared components in production or applied projects",
+              "Component integration with shadcn/ui in production or applied projects",
+              "Authentication & security fundamentals in production or applied projects"
+            ],
+            "outcome": "Integrate shadcn/ui and BetterAuth OAuth with session-aware protected routes."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m06-i03-class-18-specification-to-deployment-workflow-full-cycle-develop",
+          "orderIndex": 3,
+          "itemType": "class",
+          "title": "Class 18: Specification-to-Deployment Workflow & Full-Cycle Development Project",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Specification-to-deployment workflow for SaaS features",
+            "End-to-end feature slicing with AI agents",
+            "Database, API & UI integration planning",
+            "Testing, code review & acceptance evidence",
+            "Deployment, environment variables & domains",
+            "Monitoring errors & collecting feedback",
+            "Full-cycle development project delivery",
+            "Demo narrative & technical walkthrough"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 18: Specification-to-Deployment Workflow & Full-Cycle Development Project establishes why Specification-to-deployment workflow for SaaS features and End-to-end feature slicing with AI agents matter in real professional work.",
+            "practicalConnection": "FDEs own features from written specification through deployment, verification and demo.",
+            "applications": [
+              "Specification-to-deployment workflow for SaaS features in production or applied projects",
+              "End-to-end feature slicing with AI agents in production or applied projects",
+              "Database, API & UI integration planning in production or applied projects"
+            ],
+            "outcome": "Deliver a complete authenticated feature cycle from specification to live deployment."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m06-i04-assignment-06-next-js-app-router-shadcn-ui-betterauth-oauth-prot",
+          "orderIndex": 4,
+          "itemType": "assignment",
+          "title": "Assignment 06: Next.js App Router, `shadcn/ui` & BetterAuth OAuth Protected Routes",
+          "targetDurationMinutes": 30,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Build a Next.js App Router module using shadcn/ui components and BetterAuth OAuth with session-aware protected routes and a profile page. Include route protection tests, screenshots and deployment notes.",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "Build a Next.js App Router module using shadcn/ui components and BetterAuth OAuth with session-aware protected routes and a profile page. Include route protection tests, screenshots and deployment notes.",
+            "rubric": [
+              {
+                "criterion": "App Router route and rendering architecture",
+                "points": 25
+              },
+              {
+                "criterion": "shadcn/ui integration and UI quality",
+                "points": 25
+              },
+              {
+                "criterion": "BetterAuth OAuth, sessions and route protection",
+                "points": 25
+              },
+              {
+                "criterion": "Tests, documentation and deployment evidence",
+                "points": 25
+              }
+            ]
+          }
+        },
+        {
+          "key": "m06-i05-full-cycle-feature-development-checkpoint",
+          "orderIndex": 5,
+          "itemType": "quiz",
+          "title": "Full-Cycle Feature Development checkpoint",
+          "targetDurationMinutes": 20,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m06-i06-project-03-full-cycle-authenticated-saas-web-app",
+          "orderIndex": 6,
+          "itemType": "project",
+          "title": "Project 03: Full-Cycle Authenticated SaaS Web App",
+          "targetDurationMinutes": 90,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Deliver an authenticated SaaS web application with Next.js App Router, shadcn/ui, BetterAuth OAuth, protected dashboards, CRUD data flow and live deployment. Submit repository, demo URL and architecture notes.",
+          "pluginData": null,
+          "assignment": {
+            "type": "module_project",
+            "prompt": "Deliver an authenticated SaaS web application with Next.js App Router, shadcn/ui, BetterAuth OAuth, protected dashboards, CRUD data flow and live deployment. Submit repository, demo URL and architecture notes.",
+            "rubric": [
+              {
+                "criterion": "Authentication, authorization and session handling",
+                "points": 25
+              },
+              {
+                "criterion": "Full-stack Next.js feature architecture",
+                "points": 25
+              },
+              {
+                "criterion": "UI/UX quality and error states",
+                "points": 25
+              },
+              {
+                "criterion": "Deployment, testing and documentation",
+                "points": 25
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "orderIndex": 7,
+      "title": "Backend Engineering with Python & FastAPI",
+      "mission": "Milestone 6 · Core Track — Backend Engineering with Python & FastAPI",
+      "isCareerPrep": false,
+      "learningObjectives": [
+        "Write maintainable Python with data structures, modules, exceptions and virtual environments.",
+        "Build validated FastAPI REST APIs with Pydantic and automated tests."
+      ],
+      "items": [
+        {
+          "key": "m07-i01-class-19-python-programming-data-structures-control-flow-functio",
+          "orderIndex": 1,
+          "itemType": "class",
+          "title": "Class 19: Python Programming, Data Structures, Control Flow & Functions",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Python programming fundamentals & execution model",
+            "Python data structures: lists, tuples, dicts & sets",
+            "Control flow, loops & comprehensions",
+            "Functions, arguments, return values & docstrings",
+            "Modules, imports & package organization",
+            "String processing & file I/O",
+            "Exception handling fundamentals",
+            "Readable, idiomatic Python style"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 19: Python Programming, Data Structures, Control Flow & Functions establishes why Python programming fundamentals & execution model and Python data structures: lists, tuples, dicts & sets matter in real professional work.",
+            "practicalConnection": "Python is the fastest path from business logic to production backend services and AI workflows.",
+            "applications": [
+              "Python programming fundamentals & execution model in production or applied projects",
+              "Python data structures: lists, tuples, dicts & sets in production or applied projects",
+              "Control flow, loops & comprehensions in production or applied projects"
+            ],
+            "outcome": "Write modular Python programs using core data structures, control flow and functions."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m07-i02-class-20-functions-modules-exception-handling-data-processing-vi",
+          "orderIndex": 2,
+          "itemType": "class",
+          "title": "Class 20: Functions, Modules, Exception Handling, Data Processing & Virtual Environments",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Functions & reusable modules",
+            "Exception handling & defensive error processing",
+            "Data processing with csv, json & datetime",
+            "Packages & virtual environments",
+            "Dependency pinning and requirements files",
+            "Type hints, linting & formatting",
+            "Unit testing with pytest",
+            "Logging and debugging backend code"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 20: Functions, Modules, Exception Handling, Data Processing & Virtual Environments establishes why Functions & reusable modules and Exception handling & defensive error processing matter in real professional work.",
+            "practicalConnection": "Reproducible environments and defensive error handling keep backend services reliable across machines.",
+            "applications": [
+              "Functions & reusable modules in production or applied projects",
+              "Exception handling & defensive error processing in production or applied projects",
+              "Data processing with csv, json & datetime in production or applied projects"
+            ],
+            "outcome": "Organize Python packages, process data safely and test modules with pytest."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m07-i03-class-21-fastapi-rest-api-design-pydantic-validation-crud-testin",
+          "orderIndex": 3,
+          "itemType": "class",
+          "title": "Class 21: FastAPI, REST API Design, Pydantic Validation & CRUD Testing",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "FastAPI & REST APIs fundamentals",
+            "API endpoint design & HTTP methods/status codes",
+            "Path, query & body parameter handling",
+            "Pydantic & data validation",
+            "Backend configuration & environment variables",
+            "CRUD operations & error responses",
+            "API testing with pytest & TestClient",
+            "OpenAPI docs & deployment readiness"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 21: FastAPI, REST API Design, Pydantic Validation & CRUD Testing establishes why FastAPI & REST APIs fundamentals and API endpoint design & HTTP methods/status codes matter in real professional work.",
+            "practicalConnection": "FastAPI plus Pydantic gives typed, documented APIs that frontend and AI agents can integrate with reliably.",
+            "applications": [
+              "FastAPI & REST APIs fundamentals in production or applied projects",
+              "API endpoint design & HTTP methods/status codes in production or applied projects",
+              "Path, query & body parameter handling in production or applied projects"
+            ],
+            "outcome": "Build a validated FastAPI CRUD service with tests and OpenAPI documentation."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m07-i04-assignment-07-validated-fastapi-crud-microservice-pydantic-v2-sc",
+          "orderIndex": 4,
+          "itemType": "assignment",
+          "title": "Assignment 07: Validated FastAPI CRUD Microservice, Pydantic v2 Schemas & Pytest Suite",
+          "targetDurationMinutes": 30,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Build a FastAPI CRUD microservice with Pydantic v2 request/response schemas, dependency configuration, structured errors and pytest coverage for success and failure paths. Submit repo, OpenAPI docs and test report.",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "Build a FastAPI CRUD microservice with Pydantic v2 request/response schemas, dependency configuration, structured errors and pytest coverage for success and failure paths. Submit repo, OpenAPI docs and test report.",
+            "rubric": [
+              {
+                "criterion": "Endpoint design and HTTP semantics",
+                "points": 25
+              },
+              {
+                "criterion": "Pydantic v2 validation and error contracts",
+                "points": 25
+              },
+              {
+                "criterion": "CRUD correctness and persistence",
+                "points": 25
+              },
+              {
+                "criterion": "Pytest coverage and documentation",
+                "points": 25
+              }
+            ]
+          }
+        },
+        {
+          "key": "m07-i05-backend-engineering-with-python-fastapi-checkpoint",
+          "orderIndex": 5,
+          "itemType": "quiz",
+          "title": "Backend Engineering with Python & FastAPI checkpoint",
+          "targetDurationMinutes": 20,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        }
+      ]
+    },
+    {
+      "orderIndex": 8,
+      "title": "Database Engineering & Security",
+      "mission": "Milestone 7 · Core Track — Database Engineering & Security",
+      "isCareerPrep": false,
+      "learningObjectives": [
+        "Design normalized relational schemas and write advanced SQL analytics.",
+        "Integrate PostgreSQL/Supabase with JWT RBAC and deploy through CI/CD pipelines."
+      ],
+      "items": [
+        {
+          "key": "m08-i01-class-22-sql-relational-database-design-normalization-advanced-q",
+          "orderIndex": 1,
+          "itemType": "class",
+          "title": "Class 22: SQL, Relational Database Design, Normalization & Advanced Queries",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "SQL & relational database design",
+            "Primary keys, foreign keys & constraints",
+            "Database relationships & normalization to 3NF",
+            "Advanced SQL queries: joins & aggregations",
+            "Subqueries, CTEs & window functions",
+            "Indexes & query performance",
+            "Migrations & schema evolution",
+            "Data integrity and transaction fundamentals"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 22: SQL, Relational Database Design, Normalization & Advanced Queries establishes why SQL & relational database design and Primary keys, foreign keys & constraints matter in real professional work.",
+            "practicalConnection": "Correct relational modeling prevents duplicated data and slow analytics queries as products grow.",
+            "applications": [
+              "SQL & relational database design in production or applied projects",
+              "Primary keys, foreign keys & constraints in production or applied projects",
+              "Database relationships & normalization to 3NF in production or applied projects"
+            ],
+            "outcome": "Design a normalized relational schema and query it with joins, CTEs and aggregations."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m08-i02-class-23-postgresql-supabase-api-security-jwt-auth-rbac-transact",
+          "orderIndex": 2,
+          "itemType": "class",
+          "title": "Class 23: PostgreSQL, Supabase, API Security, JWT, Auth/RBAC & Transactions",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "PostgreSQL integration from applications",
+            "Cloud database integration with Supabase",
+            "API security & JWT authentication",
+            "Authentication, authorization & access control",
+            "Role-based access control (RBAC) patterns",
+            "Secure database operations & parameterized queries",
+            "Transactions & rollback fundamentals",
+            "Secrets management and audit logging"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 23: PostgreSQL, Supabase, API Security, JWT, Auth/RBAC & Transactions establishes why PostgreSQL integration from applications and Cloud database integration with Supabase matter in real professional work.",
+            "practicalConnection": "Production data layers combine PostgreSQL/Supabase, JWT verification and least-privilege access control.",
+            "applications": [
+              "PostgreSQL integration from applications in production or applied projects",
+              "Cloud database integration with Supabase in production or applied projects",
+              "API security & JWT authentication in production or applied projects"
+            ],
+            "outcome": "Integrate PostgreSQL/Supabase with JWT authentication, RBAC checks and safe transactions."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m08-i03-class-24-ci-cd-pipeline-fundamentals-backend-deployment",
+          "orderIndex": 3,
+          "itemType": "class",
+          "title": "Class 24: CI/CD Pipeline Fundamentals & Backend Deployment",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "CI/CD pipeline fundamentals",
+            "GitHub Actions workflows, secrets & environments",
+            "Automated tests, linting & type checks",
+            "Build artifacts & deployment gates",
+            "Backend deployment & environment configuration",
+            "Database migration steps in deployments",
+            "Health checks, rollbacks & observability",
+            "Release documentation and monitoring"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 24: CI/CD Pipeline Fundamentals & Backend Deployment establishes why CI/CD pipeline fundamentals and GitHub Actions workflows, secrets & environments matter in real professional work.",
+            "practicalConnection": "Automated pipelines catch regressions before deployment and make releases repeatable.",
+            "applications": [
+              "CI/CD pipeline fundamentals in production or applied projects",
+              "GitHub Actions workflows, secrets & environments in production or applied projects",
+              "Automated tests, linting & type checks in production or applied projects"
+            ],
+            "outcome": "Create a GitHub Actions CI/CD pipeline that tests and deploys a backend service safely."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m08-i04-assignment-08-normalized-3nf-postgresql-supabase-schema-complex",
+          "orderIndex": 4,
+          "itemType": "assignment",
+          "title": "Assignment 08: Normalized 3NF PostgreSQL/Supabase Schema & Complex SQL Analytics",
+          "targetDurationMinutes": 30,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Design and implement a 3NF PostgreSQL/Supabase schema with relationships, constraints, indexes and seed data. Deliver complex analytics queries using joins, CTEs and aggregations plus query plans.",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "Design and implement a 3NF PostgreSQL/Supabase schema with relationships, constraints, indexes and seed data. Deliver complex analytics queries using joins, CTEs and aggregations plus query plans.",
+            "rubric": [
+              {
+                "criterion": "3NF schema and relationship correctness",
+                "points": 25
+              },
+              {
+                "criterion": "Constraints, indexes and data integrity",
+                "points": 25
+              },
+              {
+                "criterion": "Analytics query correctness and performance",
+                "points": 25
+              },
+              {
+                "criterion": "Migration and documentation quality",
+                "points": 25
+              }
+            ]
+          }
+        },
+        {
+          "key": "m08-i05-assignment-09-jwt-rbac-security-github-actions-ci-cd-pipeline",
+          "orderIndex": 5,
+          "itemType": "assignment",
+          "title": "Assignment 09: JWT RBAC Security & GitHub Actions CI/CD Pipeline",
+          "targetDurationMinutes": 30,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Secure an API with JWT authentication, RBAC middleware, parameterized database operations and ownership checks, then create a GitHub Actions pipeline running tests/lint/build with deployment gating.",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "Secure an API with JWT authentication, RBAC middleware, parameterized database operations and ownership checks, then create a GitHub Actions pipeline running tests/lint/build with deployment gating.",
+            "rubric": [
+              {
+                "criterion": "JWT verification and session security",
+                "points": 25
+              },
+              {
+                "criterion": "RBAC and ownership authorization checks",
+                "points": 25
+              },
+              {
+                "criterion": "Secure database access and secret handling",
+                "points": 25
+              },
+              {
+                "criterion": "CI/CD pipeline quality and reproducibility",
+                "points": 25
+              }
+            ]
+          }
+        },
+        {
+          "key": "m08-i06-backend-90-quiz-gate",
+          "orderIndex": 6,
+          "itemType": "quiz",
+          "title": "Backend 90% Quiz Gate",
+          "targetDurationMinutes": 20,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        }
+      ]
+    },
+    {
+      "orderIndex": 9,
+      "title": "Applied AI Engineering & Integrations",
+      "mission": "Milestone 8 · Core Track — Applied AI Engineering & Integrations",
+      "isCareerPrep": false,
+      "learningObjectives": [
+        "Build structured LLM features with evaluation, guardrails and cost-aware model selection.",
+        "Implement RAG with pgvector, tool calling and n8n webhook automation."
+      ],
+      "items": [
+        {
+          "key": "m09-i01-class-25-llms-ai-apis-model-selection-context-engineering-struct",
+          "orderIndex": 1,
+          "itemType": "class",
+          "title": "Class 25: LLMs, AI APIs, Model Selection, Context Engineering & Structured Outputs",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "LLMs & AI APIs fundamentals",
+            "AI model selection & cost-performance trade-offs",
+            "Context engineering & prompt architecture",
+            "Structured AI outputs with schemas",
+            "Token budgets, latency & reliability",
+            "Streaming UX & fallback handling",
+            "Prompt versioning & regression tests",
+            "Safety boundaries & refusal behavior"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 25: LLMs, AI APIs, Model Selection, Context Engineering & Structured Outputs establishes why LLMs & AI APIs fundamentals and AI model selection & cost-performance trade-offs matter in real professional work.",
+            "practicalConnection": "AI features are engineered around structured outputs, evaluation and cost/latency constraints—not ad-hoc prompts.",
+            "applications": [
+              "LLMs & AI APIs fundamentals in production or applied projects",
+              "AI model selection & cost-performance trade-offs in production or applied projects",
+              "Context engineering & prompt architecture in production or applied projects"
+            ],
+            "outcome": "Integrate an LLM API with structured outputs, fallback handling and cost-aware model selection."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m09-i02-class-26-ai-feature-engineering-rag-embeddings-semantic-search-f",
+          "orderIndex": 2,
+          "itemType": "class",
+          "title": "Class 26: AI Feature Engineering, RAG/Embeddings, Semantic Search & Function Calling",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "AI feature engineering for user workflows",
+            "RAG, embeddings & semantic search",
+            "Chunking, metadata & ingestion pipelines",
+            "Vector storage with pgvector",
+            "Retrieval evaluation & grounded citations",
+            "AI tool & function calling schemas",
+            "Multi-step workflow orchestration",
+            "Hallucination checks and source attribution"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 26: AI Feature Engineering, RAG/Embeddings, Semantic Search & Function Calling establishes why AI feature engineering for user workflows and RAG, embeddings & semantic search matter in real professional work.",
+            "practicalConnection": "Grounding models in real data with retrieval and tools is what makes AI features trustworthy in production.",
+            "applications": [
+              "AI feature engineering for user workflows in production or applied projects",
+              "RAG, embeddings & semantic search in production or applied projects",
+              "Chunking, metadata & ingestion pipelines in production or applied projects"
+            ],
+            "outcome": "Build a grounded RAG pipeline and expose safe tool calling for multi-step AI features."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m09-i03-class-27-ai-evaluation-guardrails-third-party-apis-webhooks-n8n",
+          "orderIndex": 3,
+          "itemType": "class",
+          "title": "Class 27: AI Evaluation, Guardrails, Third-Party APIs, Webhooks & n8n Automation",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "AI evaluation, golden datasets & LLM-as-a-Judge",
+            "AI guardrails, prompt-injection defense & PII handling",
+            "Third-party APIs & authentication patterns",
+            "Webhook integrations & event-driven workflows",
+            "Workflow automation with n8n",
+            "Idempotency, retries & queueing",
+            "Monitoring AI cost, latency & failures",
+            "AI-powered full-stack project integration"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 27: AI Evaluation, Guardrails, Third-Party APIs, Webhooks & n8n Automation establishes why AI evaluation, golden datasets & LLM-as-a-Judge and AI guardrails, prompt-injection defense & PII handling matter in real professional work.",
+            "practicalConnection": "Reliable AI products combine evals, guardrails, external APIs and automation workflows into one system.",
+            "applications": [
+              "AI evaluation, golden datasets & LLM-as-a-Judge in production or applied projects",
+              "AI guardrails, prompt-injection defense & PII handling in production or applied projects",
+              "Third-party APIs & authentication patterns in production or applied projects"
+            ],
+            "outcome": "Wrap AI features with evaluation, guardrails and n8n/API integrations ready for production."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m09-i04-assignment-10-structured-llm-extraction-semantic-rag-pgvector-re",
+          "orderIndex": 4,
+          "itemType": "assignment",
+          "title": "Assignment 10: Structured LLM Extraction, Semantic RAG `pgvector` & Retrieval Eval Suite",
+          "targetDurationMinutes": 30,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Build a structured extraction endpoint plus a pgvector-backed semantic RAG pipeline with citations, refusal behavior and a golden retrieval evaluation suite. Report retrieval and faithfulness metrics.",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "Build a structured extraction endpoint plus a pgvector-backed semantic RAG pipeline with citations, refusal behavior and a golden retrieval evaluation suite. Report retrieval and faithfulness metrics.",
+            "rubric": [
+              {
+                "criterion": "Structured output schema and validation",
+                "points": 25
+              },
+              {
+                "criterion": "Embedding, chunking and pgvector retrieval quality",
+                "points": 25
+              },
+              {
+                "criterion": "Grounded citations and refusal handling",
+                "points": 25
+              },
+              {
+                "criterion": "Evaluation dataset, metrics and iteration notes",
+                "points": 25
+              }
+            ]
+          }
+        },
+        {
+          "key": "m09-i05-assignment-11-multi-tool-function-calling-n8n-webhook-automation",
+          "orderIndex": 5,
+          "itemType": "assignment",
+          "title": "Assignment 11: Multi-Tool Function Calling & n8n Webhook Automation",
+          "targetDurationMinutes": 30,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Implement a multi-tool function-calling flow with strict schemas and validation, wire it to an n8n workflow through authenticated webhooks, and document retries/idempotency and failure paths.",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "Implement a multi-tool function-calling flow with strict schemas and validation, wire it to an n8n workflow through authenticated webhooks, and document retries/idempotency and failure paths.",
+            "rubric": [
+              {
+                "criterion": "Tool schema design and argument validation",
+                "points": 25
+              },
+              {
+                "criterion": "Multi-tool orchestration and permissions",
+                "points": 25
+              },
+              {
+                "criterion": "n8n webhook integration and authentication",
+                "points": 25
+              },
+              {
+                "criterion": "Idempotency, retries and failure testing",
+                "points": 25
+              }
+            ]
+          }
+        },
+        {
+          "key": "m09-i06-applied-ai-engineering-integrations-checkpoint",
+          "orderIndex": 6,
+          "itemType": "quiz",
+          "title": "Applied AI Engineering & Integrations checkpoint",
+          "targetDurationMinutes": 20,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m09-i07-project-04-ai-powered-full-stack-product",
+          "orderIndex": 7,
+          "itemType": "project",
+          "title": "Project 04: AI-Powered Full-Stack Product",
+          "targetDurationMinutes": 90,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Deliver an AI-powered full-stack product combining Next.js, a backend API, database, structured LLM features, RAG or tool calling, evaluations, guardrails and deployed URL. Submit repo, demo and architecture/eval notes.",
+          "pluginData": null,
+          "assignment": {
+            "type": "module_project",
+            "prompt": "Deliver an AI-powered full-stack product combining Next.js, a backend API, database, structured LLM features, RAG or tool calling, evaluations, guardrails and deployed URL. Submit repo, demo and architecture/eval notes.",
+            "rubric": [
+              {
+                "criterion": "End-to-end AI product architecture",
+                "points": 25
+              },
+              {
+                "criterion": "Structured AI features and grounding",
+                "points": 25
+              },
+              {
+                "criterion": "Evaluation, guardrails and cost handling",
+                "points": 25
+              },
+              {
+                "criterion": "Deployment, UX and documentation",
+                "points": 25
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "orderIndex": 10,
+      "title": "Business Discovery & Solution Architecture",
+      "mission": "Milestone 9 · Core Track — Business Discovery & Solution Architecture",
+      "isCareerPrep": false,
+      "learningObjectives": [
+        "Understand customer businesses, stakeholders and root-cause process bottlenecks.",
+        "Run discovery, write requirements and scope an MVP architecture proposal."
+      ],
+      "items": [
+        {
+          "key": "m10-i01-class-28-business-customer-understanding-business-models-process",
+          "orderIndex": 1,
+          "itemType": "class",
+          "title": "Class 28: Business & Customer Understanding, Business Models & Process Mapping",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Business & customer understanding",
+            "Business models, revenue drivers & cost structures",
+            "Stakeholder analysis & power/interest mapping",
+            "Business process mapping & bottleneck discovery",
+            "Root-cause analysis with 5 Whys & fishbone",
+            "KPIs, metrics & success definition",
+            "Customer interviews & pain-point capture",
+            "Documenting business context for engineers"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 28: Business & Customer Understanding, Business Models & Process Mapping establishes why Business & customer understanding and Business models, revenue drivers & cost structures matter in real professional work.",
+            "practicalConnection": "FDEs who understand the business can propose the right technical solution instead of building the wrong app.",
+            "applications": [
+              "Business & customer understanding in production or applied projects",
+              "Business models, revenue drivers & cost structures in production or applied projects",
+              "Stakeholder analysis & power/interest mapping in production or applied projects"
+            ],
+            "outcome": "Map a customer workflow, stakeholders, business model and root causes before designing software."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m10-i02-class-29-discovery-calls-requirements-engineering-scoping-soluti",
+          "orderIndex": 2,
+          "itemType": "class",
+          "title": "Class 29: Discovery Calls, Requirements Engineering, Scoping & Solution Architecture",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Running effective discovery calls",
+            "Requirements engineering: functional & non-functional",
+            "User stories, acceptance criteria & constraints",
+            "Solution scoping & architecture options",
+            "Trade-off analysis & technical feasibility",
+            "Security, compliance & data-handling requirements",
+            "Architecture diagrams with Excalidraw",
+            "Effort estimation & communication plan"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 29: Discovery Calls, Requirements Engineering, Scoping & Solution Architecture establishes why Running effective discovery calls and Requirements engineering: functional & non-functional matter in real professional work.",
+            "practicalConnection": "Discovery calls and crisp requirements prevent expensive rework during implementation.",
+            "applications": [
+              "Running effective discovery calls in production or applied projects",
+              "Requirements engineering: functional & non-functional in production or applied projects",
+              "User stories, acceptance criteria & constraints in production or applied projects"
+            ],
+            "outcome": "Run a discovery call and translate notes into prioritised requirements and an architecture sketch."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m10-i03-class-30-mvp-planning-sdlc-proposals-prototyping-demos-client-co",
+          "orderIndex": 3,
+          "itemType": "class",
+          "title": "Class 30: MVP Planning, SDLC, Proposals, Prototyping, Demos & Client Communication",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "MVP planning, feasibility & feature prioritization",
+            "Modern SDLC & solution proposal writing",
+            "Prototyping & fast feedback loops",
+            "Demo storytelling & stakeholder walkthroughs",
+            "Client communication & expectation management",
+            "Scope changes, risks & change-request handling",
+            "Documenting decisions & handover expectations",
+            "Presentation & architecture defense skills"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 30: MVP Planning, SDLC, Proposals, Prototyping, Demos & Client Communication establishes why MVP planning, feasibility & feature prioritization and Modern SDLC & solution proposal writing matter in real professional work.",
+            "practicalConnection": "Clear proposals, scoped MVPs and strong client communication keep delivery aligned with business value.",
+            "applications": [
+              "MVP planning, feasibility & feature prioritization in production or applied projects",
+              "Modern SDLC & solution proposal writing in production or applied projects",
+              "Prototyping & fast feedback loops in production or applied projects"
+            ],
+            "outcome": "Write a scoped solution proposal and run a strong prototype demo with stakeholders."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m10-i04-assignment-12-customer-discovery-synthesis-bottleneck-process-ma",
+          "orderIndex": 4,
+          "itemType": "assignment",
+          "title": "Assignment 12: Customer Discovery Synthesis, Bottleneck Process Map & Scoped MVP Architecture Proposal",
+          "targetDurationMinutes": 30,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Prepare a complete discovery package for a realistic client: interview synthesis, stakeholder map, bottleneck/process map, root-cause analysis, prioritized requirements, MVP scope and an architecture proposal with trade-offs.",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "Prepare a complete discovery package for a realistic client: interview synthesis, stakeholder map, bottleneck/process map, root-cause analysis, prioritized requirements, MVP scope and an architecture proposal with trade-offs.",
+            "rubric": [
+              {
+                "criterion": "Customer synthesis and stakeholder mapping",
+                "points": 25
+              },
+              {
+                "criterion": "Process map, bottleneck and root-cause analysis",
+                "points": 25
+              },
+              {
+                "criterion": "Requirements and MVP prioritization",
+                "points": 25
+              },
+              {
+                "criterion": "Architecture proposal and feasibility trade-offs",
+                "points": 25
+              }
+            ]
+          }
+        },
+        {
+          "key": "m10-i05-business-discovery-solution-architecture-checkpoint",
+          "orderIndex": 5,
+          "itemType": "quiz",
+          "title": "Business Discovery & Solution Architecture checkpoint",
+          "targetDurationMinutes": 20,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        }
+      ]
+    },
+    {
+      "orderIndex": 11,
+      "title": "End-to-End Engineering & Solution Delivery",
+      "mission": "Milestone 10 · Core Track — End-to-End Engineering & Solution Delivery",
+      "isCareerPrep": false,
+      "learningObjectives": [
+        "Plan, build, test and secure a real-world client solution with AI-assisted engineering.",
+        "Handle change requests, monitor production readiness and deliver a polished handover."
+      ],
+      "items": [
+        {
+          "key": "m11-i01-class-31-real-world-project-brief-technical-architecture-ai-agen",
+          "orderIndex": 1,
+          "itemType": "class",
+          "title": "Class 31: Real-World Project Brief, Technical Architecture & AI Agent Setup",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Real-world project brief analysis & constraints",
+            "Technical architecture & engineering decision-making",
+            "Data model, API contracts & system boundaries",
+            "Project planning, milestones & risk register",
+            "AI agent setup & AGENTS.md context pack",
+            "Task breakdown & agent delegation plan",
+            "Environment, secrets & deployment planning",
+            "Definition of done & acceptance testing plan"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 31: Real-World Project Brief, Technical Architecture & AI Agent Setup establishes why Real-world project brief analysis & constraints and Technical architecture & engineering decision-making matter in real professional work.",
+            "practicalConnection": "Strong upfront architecture and agent context setup reduce implementation risk on client engagements.",
+            "applications": [
+              "Real-world project brief analysis & constraints in production or applied projects",
+              "Technical architecture & engineering decision-making in production or applied projects",
+              "Data model, API contracts & system boundaries in production or applied projects"
+            ],
+            "outcome": "Turn a client brief into an architecture decision record, project plan and AI task breakdown."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m11-i02-class-32-end-to-end-product-development-ai-features-integrations",
+          "orderIndex": 2,
+          "itemType": "class",
+          "title": "Class 32: End-to-End Product Development, AI Features, Integrations & Change Requests",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "End-to-end product development execution",
+            "AI features & third-party integrations",
+            "Feedback loops & client demos",
+            "Feedback & change-request triage",
+            "n8n and webhook automation integration",
+            "Branching, commits & PR review discipline",
+            "Managing scope, timelines & blockers",
+            "Iterative delivery with verification evidence"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 32: End-to-End Product Development, AI Features, Integrations & Change Requests establishes why End-to-end product development execution and AI features & third-party integrations matter in real professional work.",
+            "practicalConnection": "FDEs ship iteratively while triaging client feedback and keeping every integration verified.",
+            "applications": [
+              "End-to-end product development execution in production or applied projects",
+              "AI features & third-party integrations in production or applied projects",
+              "Feedback loops & client demos in production or applied projects"
+            ],
+            "outcome": "Execute an end-to-end build with AI features, integrations and disciplined change-request handling."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m11-i03-class-33-testing-code-review-qa-production-readiness-monitoring",
+          "orderIndex": 3,
+          "itemType": "class",
+          "title": "Class 33: Testing, Code Review, QA, Production Readiness, Monitoring & Client Handover",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Software testing: unit, integration & end-to-end",
+            "Code review & static analysis checks",
+            "Quality assurance & engineering ownership",
+            "Production readiness, security & monitoring fundamentals",
+            "Logging, alerting & error tracking",
+            "Performance and backup review",
+            "Deployment, documentation & client handover",
+            "Final demo, architecture defense & next steps"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 33: Testing, Code Review, QA, Production Readiness, Monitoring & Client Handover establishes why Software testing: unit, integration & end-to-end and Code review & static analysis checks matter in real professional work.",
+            "practicalConnection": "Production readiness, monitoring and clean documentation turn a build into a maintainable client solution.",
+            "applications": [
+              "Software testing: unit, integration & end-to-end in production or applied projects",
+              "Code review & static analysis checks in production or applied projects",
+              "Quality assurance & engineering ownership in production or applied projects"
+            ],
+            "outcome": "Harden, document and hand over a production system with monitoring and clear runbooks."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m11-i04-assignment-13-automated-integration-testing-security-hardening-m",
+          "orderIndex": 4,
+          "itemType": "assignment",
+          "title": "Assignment 13: Automated Integration Testing, Security Hardening & Monitoring Audit",
+          "targetDurationMinutes": 30,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Add integration/e2e tests, security headers/input hardening, dependency checks, structured logging and monitoring/alerting to a project. Submit test reports, security checklist and monitoring evidence.",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "Add integration/e2e tests, security headers/input hardening, dependency checks, structured logging and monitoring/alerting to a project. Submit test reports, security checklist and monitoring evidence.",
+            "rubric": [
+              {
+                "criterion": "Integration and end-to-end test coverage",
+                "points": 25
+              },
+              {
+                "criterion": "Security hardening and dependency audit",
+                "points": 25
+              },
+              {
+                "criterion": "Logging, monitoring and alerting setup",
+                "points": 25
+              },
+              {
+                "criterion": "Verification reports and documentation",
+                "points": 25
+              }
+            ]
+          }
+        },
+        {
+          "key": "m11-i05-assignment-14-client-change-request-iteration-handover-runbook",
+          "orderIndex": 5,
+          "itemType": "assignment",
+          "title": "Assignment 14: Client Change-Request Iteration & Handover Runbook",
+          "targetDurationMinutes": 30,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Handle a realistic client change request through triage, impact assessment, implementation, regression testing and updated documentation. Deliver a handover runbook covering deployment, incidents and support.",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "Handle a realistic client change request through triage, impact assessment, implementation, regression testing and updated documentation. Deliver a handover runbook covering deployment, incidents and support.",
+            "rubric": [
+              {
+                "criterion": "Change-request triage and impact analysis",
+                "points": 25
+              },
+              {
+                "criterion": "Scoped implementation and regression testing",
+                "points": 25
+              },
+              {
+                "criterion": "Client communication and demo evidence",
+                "points": 25
+              },
+              {
+                "criterion": "Handover runbook completeness",
+                "points": 25
+              }
+            ]
+          }
+        },
+        {
+          "key": "m11-i06-core-90-quiz-gate",
+          "orderIndex": 6,
+          "itemType": "quiz",
+          "title": "Core 90% Quiz Gate",
+          "targetDurationMinutes": 20,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m11-i07-final-capstone-end-to-end-client-solution-delivery",
+          "orderIndex": 7,
+          "itemType": "capstone",
+          "title": "Final Capstone: End-to-End Client Solution Delivery",
+          "targetDurationMinutes": 120,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Deliver a complete client solution from discovery to production: requirements and architecture docs, full-stack app with AI features and integrations, tests, security hardening, monitoring, deployment, change-request iteration and a polished handover package. Submit repository, live demo, architecture diagrams and evaluation evidence.",
+          "pluginData": null,
+          "assignment": {
+            "type": "final_capstone",
+            "prompt": "Deliver a complete client solution from discovery to production: requirements and architecture docs, full-stack app with AI features and integrations, tests, security hardening, monitoring, deployment, change-request iteration and a polished handover package. Submit repository, live demo, architecture diagrams and evaluation evidence.",
+            "rubric": [
+              {
+                "criterion": "Discovery, requirements and solution architecture",
+                "points": 20
+              },
+              {
+                "criterion": "End-to-end full-stack and AI implementation",
+                "points": 20
+              },
+              {
+                "criterion": "Testing, security and production readiness",
+                "points": 20
+              },
+              {
+                "criterion": "Deployment, documentation and handover quality",
+                "points": 20
+              },
+              {
+                "criterion": "Client demo and architecture defense",
+                "points": 20
+              }
+            ]
+          }
+        },
+        {
+          "key": "m11-i08-professor-tou-client-discovery-technical-architecture-mock-defen",
+          "orderIndex": 8,
+          "itemType": "mock_interview",
+          "title": "Professor Tou Client Discovery & Technical Architecture Mock Defense",
+          "targetDurationMinutes": 30,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Defend your capstone in a live mock defense with Professor Tou: simulate client discovery questions, explain architecture trade-offs, data/security choices, AI evaluation, deployment readiness and change-request handling.",
+          "pluginData": null,
+          "assignment": null
+        }
+      ]
+    }
+  ]
+}

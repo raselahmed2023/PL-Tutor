@@ -1,0 +1,2434 @@
+{
+  "courseCode": "PL-PDM-201",
+  "quizzes": [
+    {
+      "itemKey": "m01-i05-discovery-user-research-information-architecture-checkpoint",
+      "moduleOrder": 1,
+      "itemOrder": 5,
+      "title": "Discovery, User Research & Information Architecture checkpoint",
+      "passThreshold": 90,
+      "questions": [
+        {
+          "id": "e08a00d93232fd54-1",
+          "prompt": "Which option best matches “Interview phrasing that nudges a participant toward confirming the interviewer's hypothesis”?",
+          "options": [
+            "Leading Question Bias",
+            "Empathy Map",
+            "Closed Card Sorting",
+            "Task Flow Diagram"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “Leading Question Bias” is “Interview phrasing that nudges a participant toward confirming the interviewer's hypothesis”.",
+          "skill": "foundation",
+          "topic": "Leading Question Bias",
+          "objective": "Recognize the prerequisite concept Leading Question Bias.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "e08a00d93232fd54-2",
+          "prompt": "Which option best matches “Synthesizing what users say, think, do, and feel to reveal friction and unmet needs”?",
+          "options": [
+            "Edge-State Flow",
+            "Empathy Map",
+            "Task Flow Diagram",
+            "Leading Question Bias"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “Empathy Map” is “Synthesizing what users say, think, do, and feel to reveal friction and unmet needs”.",
+          "skill": "foundation",
+          "topic": "Empathy Map",
+          "objective": "Recognize the prerequisite concept Empathy Map.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "e08a00d93232fd54-3",
+          "prompt": "Which option best matches “Designing explicit empty, loading, error, and permission-denied screen paths”?",
+          "options": [
+            "Closed Card Sorting",
+            "Leading Question Bias",
+            "Edge-State Flow",
+            "Empathy Map"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “Edge-State Flow” is “Designing explicit empty, loading, error, and permission-denied screen paths”.",
+          "skill": "foundation",
+          "topic": "Edge-State Flow",
+          "objective": "Recognize the prerequisite concept Edge-State Flow.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "e08a00d93232fd54-4",
+          "prompt": "Which option best matches “Testing how well users place items into an already proposed navigation taxonomy”?",
+          "options": [
+            "Task Flow Diagram",
+            "Empathy Map",
+            "Edge-State Flow",
+            "Closed Card Sorting"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “Closed Card Sorting” is “Testing how well users place items into an already proposed navigation taxonomy”.",
+          "skill": "foundation",
+          "topic": "Closed Card Sorting",
+          "objective": "Recognize the prerequisite concept Closed Card Sorting.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "e08a00d93232fd54-5",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “Framing user motivation around the progress a person hires a product to make in a given circumstance”",
+          "options": [
+            "Jobs to Be Done",
+            "Contextual Inquiry",
+            "Open Card Sorting",
+            "Tree Testing"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “Jobs to Be Done” is “Framing user motivation around the progress a person hires a product to make in a given circumstance”.",
+          "skill": "concept",
+          "topic": "Jobs to Be Done",
+          "objective": "Distinguish Jobs to Be Done from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "e08a00d93232fd54-6",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “Observing and interviewing users inside their actual work environment as tasks unfold”",
+          "options": [
+            "Opportunity Solution Tree",
+            "Contextual Inquiry",
+            "Tree Testing",
+            "Jobs to Be Done"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “Contextual Inquiry” is “Observing and interviewing users inside their actual work environment as tasks unfold”.",
+          "skill": "concept",
+          "topic": "Contextual Inquiry",
+          "objective": "Distinguish Contextual Inquiry from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "e08a00d93232fd54-7",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “Visualizing desired outcomes, customer opportunities, candidate solutions, and assumption tests”",
+          "options": [
+            "Open Card Sorting",
+            "Jobs to Be Done",
+            "Opportunity Solution Tree",
+            "Contextual Inquiry"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “Opportunity Solution Tree” is “Visualizing desired outcomes, customer opportunities, candidate solutions, and assumption tests”.",
+          "skill": "concept",
+          "topic": "Opportunity Solution Tree",
+          "objective": "Distinguish Opportunity Solution Tree from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "e08a00d93232fd54-8",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “Asking participants to group content labels and invent their own category names”",
+          "options": [
+            "Tree Testing",
+            "Contextual Inquiry",
+            "Opportunity Solution Tree",
+            "Open Card Sorting"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “Open Card Sorting” is “Asking participants to group content labels and invent their own category names”.",
+          "skill": "concept",
+          "topic": "Open Card Sorting",
+          "objective": "Distinguish Open Card Sorting from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "e08a00d93232fd54-9",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “Evaluating findability in a text-only hierarchy without visual layout cues”",
+          "options": [
+            "Tree Testing",
+            "Jobs to Be Done",
+            "Opportunity Solution Tree",
+            "Open Card Sorting"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “Tree Testing” is “Evaluating findability in a text-only hierarchy without visual layout cues”.",
+          "skill": "concept",
+          "topic": "Tree Testing",
+          "objective": "Distinguish Tree Testing from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "e08a00d93232fd54-10",
+          "prompt": "During discovery interviews you want to understand past behavior instead of hypothetical future promises. Which option fits?",
+          "options": [
+            "Contextual Inquiry",
+            "Jobs to Be Done",
+            "Open Card Sorting",
+            "Tree Testing"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “Jobs to Be Done” is “Framing user motivation around the progress a person hires a product to make in a given circumstance”.",
+          "skill": "application",
+          "topic": "Jobs to Be Done",
+          "objective": "Identify when to apply Jobs to Be Done in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "e08a00d93232fd54-11",
+          "prompt": "You want users to organize 40 product concepts into their own natural categories before naming the nav. Which option fits?",
+          "options": [
+            "Opportunity Solution Tree",
+            "Tree Testing",
+            "Contextual Inquiry",
+            "Jobs to Be Done"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “Contextual Inquiry” is “Observing and interviewing users inside their actual work environment as tasks unfold”.",
+          "skill": "application",
+          "topic": "Contextual Inquiry",
+          "objective": "Identify when to apply Contextual Inquiry in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "e08a00d93232fd54-12",
+          "prompt": "A wireframe omits what happens when an API search returns zero records or times out. Which option fits?",
+          "options": [
+            "Open Card Sorting",
+            "Jobs to Be Done",
+            "Contextual Inquiry",
+            "Opportunity Solution Tree"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “Opportunity Solution Tree” is “Visualizing desired outcomes, customer opportunities, candidate solutions, and assumption tests”.",
+          "skill": "application",
+          "topic": "Opportunity Solution Tree",
+          "objective": "Identify when to apply Opportunity Solution Tree in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "e08a00d93232fd54-13",
+          "prompt": "Stakeholders jump straight to building a feature before agreeing on which user problem it solves. Which option fits?",
+          "options": [
+            "Open Card Sorting",
+            "Tree Testing",
+            "Contextual Inquiry",
+            "Opportunity Solution Tree"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “Open Card Sorting” is “Asking participants to group content labels and invent their own category names”.",
+          "skill": "application",
+          "topic": "Open Card Sorting",
+          "objective": "Identify when to apply Open Card Sorting in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "e08a00d93232fd54-14",
+          "prompt": "A team tests whether users can locate billing settings in a hierarchy before styling the UI. Which option fits?",
+          "options": [
+            "Jobs to Be Done",
+            "Tree Testing",
+            "Opportunity Solution Tree",
+            "Open Card Sorting"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “Tree Testing” is “Evaluating findability in a text-only hierarchy without visual layout cues”.",
+          "skill": "application",
+          "topic": "Tree Testing",
+          "objective": "Identify when to apply Tree Testing in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "e08a00d93232fd54-15",
+          "prompt": "You must establish customer friction before deciding on interface layout. Which option fits?",
+          "options": [
+            "Empathy Map",
+            "Closed Card Sorting",
+            "Leading Question Bias",
+            "Task Flow Diagram"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “Leading Question Bias” is “Interview phrasing that nudges a participant toward confirming the interviewer's hypothesis”.",
+          "skill": "scenario",
+          "topic": "Leading Question Bias",
+          "objective": "Identify when to apply Leading Question Bias in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "e08a00d93232fd54-16",
+          "prompt": "Taxonomy labels should mirror user vocabulary rather than internal database table names. Which option fits?",
+          "options": [
+            "Edge-State Flow",
+            "Task Flow Diagram",
+            "Leading Question Bias",
+            "Empathy Map"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “Empathy Map” is “Synthesizing what users say, think, do, and feel to reveal friction and unmet needs”.",
+          "skill": "scenario",
+          "topic": "Empathy Map",
+          "objective": "Identify when to apply Empathy Map in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "e08a00d93232fd54-17",
+          "prompt": "A complete flow covers error recovery alongside the ideal happy path. Which option fits?",
+          "options": [
+            "Edge-State Flow",
+            "Closed Card Sorting",
+            "Leading Question Bias",
+            "Empathy Map"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “Edge-State Flow” is “Designing explicit empty, loading, error, and permission-denied screen paths”.",
+          "skill": "scenario",
+          "topic": "Edge-State Flow",
+          "objective": "Identify when to apply Edge-State Flow in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "e08a00d93232fd54-18",
+          "prompt": "Discovery artifacts connect qualitative observations to concrete product decisions. Which option fits?",
+          "options": [
+            "Task Flow Diagram",
+            "Closed Card Sorting",
+            "Empathy Map",
+            "Edge-State Flow"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “Closed Card Sorting” is “Testing how well users place items into an already proposed navigation taxonomy”.",
+          "skill": "scenario",
+          "topic": "Closed Card Sorting",
+          "objective": "Identify when to apply Closed Card Sorting in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "e08a00d93232fd54-19",
+          "prompt": "A B2B team notices users abandon onboarding at step 3 but keeps debating button colors. What discovery step resolves the root cause fastest?",
+          "options": [
+            "Launch an A/B test changing primary CTA colors across step 3",
+            "Conduct a closed card sort on the footer links",
+            "Run contextual user interviews plus task-flow drop-off analysis focused on step 3"
+          ],
+          "correctIndex": 2,
+          "explanation": "Observing and interviewing users at the exact friction step uncovers missing mental models or data gaps before guessing UI tweaks.",
+          "skill": "advanced",
+          "topic": "Discovery Framing",
+          "objective": "Apply Discovery Framing in a new situation and justify the result.",
+          "draft": true,
+          "difficulty": "advanced"
+        },
+        {
+          "id": "e08a00d93232fd54-20",
+          "prompt": "An interviewer asks 'Wouldn't you love a faster export button?' during a customer interview.",
+          "options": [
+            "Research notes show contradictions between what users claim in meetings and how they behave on screen.",
+            "You already defined five top-level menu labels and want to validate whether users file items accurately.",
+            "A designer documents every screen decision needed for a user to submit an expense claim."
+          ],
+          "correctIndex": 0,
+          "explanation": "A PM needs to connect a business retention goal to specific customer pain points and experiments.",
+          "skill": "advanced",
+          "topic": "Information Architecture",
+          "objective": "Apply Information Architecture in a new situation and justify the result.",
+          "draft": true,
+          "difficulty": "advanced"
+        }
+      ]
+    },
+    {
+      "itemKey": "m02-i06-usability-testing-product-metrics-checkpoint",
+      "moduleOrder": 2,
+      "itemOrder": 6,
+      "title": "Usability Testing & Product Metrics checkpoint",
+      "passThreshold": 90,
+      "questions": [
+        {
+          "id": "91bc8ca9bc977c8d-1",
+          "prompt": "Which option best matches “Having participants narrate expectations and confusion in real time while using a prototype”?",
+          "options": [
+            "DAU/MAU Stickiness",
+            "Think-Aloud Protocol",
+            "Vanity Metric",
+            "Event Instrumentation"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “Think-Aloud Protocol” is “Having participants narrate expectations and confusion in real time while using a prototype”.",
+          "skill": "foundation",
+          "topic": "Think-Aloud Protocol",
+          "objective": "Recognize the prerequisite concept Think-Aloud Protocol.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "91bc8ca9bc977c8d-2",
+          "prompt": "Which option best matches “Ratio of daily active users to monthly active users indicating habitual product engagement”?",
+          "options": [
+            "Task Completion Rate",
+            "Event Instrumentation",
+            "DAU/MAU Stickiness",
+            "Think-Aloud Protocol"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “DAU/MAU Stickiness” is “Ratio of daily active users to monthly active users indicating habitual product engagement”.",
+          "skill": "foundation",
+          "topic": "DAU/MAU Stickiness",
+          "objective": "Recognize the prerequisite concept DAU/MAU Stickiness.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "91bc8ca9bc977c8d-3",
+          "prompt": "Which option best matches “Share of test participants who successfully finish a benchmark scenario without intervention”?",
+          "options": [
+            "Vanity Metric",
+            "Think-Aloud Protocol",
+            "DAU/MAU Stickiness",
+            "Task Completion Rate"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “Task Completion Rate” is “Share of test participants who successfully finish a benchmark scenario without intervention”.",
+          "skill": "foundation",
+          "topic": "Task Completion Rate",
+          "objective": "Recognize the prerequisite concept Task Completion Rate.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "91bc8ca9bc977c8d-4",
+          "prompt": "Which option best matches “Raw cumulative count such as total signups that rises even when retention collapses”?",
+          "options": [
+            "Vanity Metric",
+            "Event Instrumentation",
+            "DAU/MAU Stickiness",
+            "Task Completion Rate"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “Vanity Metric” is “Raw cumulative count such as total signups that rises even when retention collapses”.",
+          "skill": "foundation",
+          "topic": "Vanity Metric",
+          "objective": "Recognize the prerequisite concept Vanity Metric.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "91bc8ca9bc977c8d-5",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “Facilitated session observing a user complete realistic tasks aloud with follow-up probing”",
+          "options": [
+            "Heuristic Evaluation",
+            "Moderated Usability Test",
+            "Retention Cohort",
+            "Severity Rating"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “Moderated Usability Test” is “Facilitated session observing a user complete realistic tasks aloud with follow-up probing”.",
+          "skill": "concept",
+          "topic": "Moderated Usability Test",
+          "objective": "Distinguish Moderated Usability Test from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "91bc8ca9bc977c8d-6",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “Expert inspection of an interface against established usability principles such as visibility of status”",
+          "options": [
+            "Activation Metric",
+            "Severity Rating",
+            "Heuristic Evaluation",
+            "Moderated Usability Test"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “Heuristic Evaluation” is “Expert inspection of an interface against established usability principles such as visibility of status”.",
+          "skill": "concept",
+          "topic": "Heuristic Evaluation",
+          "objective": "Distinguish Heuristic Evaluation from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "91bc8ca9bc977c8d-7",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “Percentage of signups who reach the core value moment within a target timeframe”",
+          "options": [
+            "Retention Cohort",
+            "Moderated Usability Test",
+            "Heuristic Evaluation",
+            "Activation Metric"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “Activation Metric” is “Percentage of signups who reach the core value moment within a target timeframe”.",
+          "skill": "concept",
+          "topic": "Activation Metric",
+          "objective": "Distinguish Activation Metric from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "91bc8ca9bc977c8d-8",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “Tracking what share of users from a shared signup window return over subsequent weeks”",
+          "options": [
+            "Retention Cohort",
+            "Severity Rating",
+            "Heuristic Evaluation",
+            "Activation Metric"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “Retention Cohort” is “Tracking what share of users from a shared signup window return over subsequent weeks”.",
+          "skill": "concept",
+          "topic": "Retention Cohort",
+          "objective": "Distinguish Retention Cohort from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "91bc8ca9bc977c8d-9",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “Prioritizing usability defects by frequency, user impact, and persistence across tasks”",
+          "options": [
+            "Moderated Usability Test",
+            "Severity Rating",
+            "Activation Metric",
+            "Retention Cohort"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “Severity Rating” is “Prioritizing usability defects by frequency, user impact, and persistence across tasks”.",
+          "skill": "concept",
+          "topic": "Severity Rating",
+          "objective": "Distinguish Severity Rating from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "91bc8ca9bc977c8d-10",
+          "prompt": "A facilitator asks a participant to book a trip without hints while narrating every expectation. Which option fits?",
+          "options": [
+            "Heuristic Evaluation",
+            "Retention Cohort",
+            "Moderated Usability Test",
+            "Severity Rating"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “Moderated Usability Test” is “Facilitated session observing a user complete realistic tasks aloud with follow-up probing”.",
+          "skill": "application",
+          "topic": "Moderated Usability Test",
+          "objective": "Identify when to apply Moderated Usability Test in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "91bc8ca9bc977c8d-11",
+          "prompt": "Three UX reviewers audit a checkout flow against Nielsen's error prevention and consistency rules. Which option fits?",
+          "options": [
+            "Activation Metric",
+            "Severity Rating",
+            "Moderated Usability Test",
+            "Heuristic Evaluation"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “Heuristic Evaluation” is “Expert inspection of an interface against established usability principles such as visibility of status”.",
+          "skill": "application",
+          "topic": "Heuristic Evaluation",
+          "objective": "Identify when to apply Heuristic Evaluation in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "91bc8ca9bc977c8d-12",
+          "prompt": "Leadership celebrates 100k cumulative downloads while Day-7 active retention sits near 2%. Which option fits?",
+          "options": [
+            "Activation Metric",
+            "Retention Cohort",
+            "Moderated Usability Test",
+            "Heuristic Evaluation"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “Activation Metric” is “Percentage of signups who reach the core value moment within a target timeframe”.",
+          "skill": "application",
+          "topic": "Activation Metric",
+          "objective": "Identify when to apply Activation Metric in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "91bc8ca9bc977c8d-13",
+          "prompt": "Analytics engineers standardize user_id and plan_tier properties across web and mobile events. Which option fits?",
+          "options": [
+            "Severity Rating",
+            "Retention Cohort",
+            "Heuristic Evaluation",
+            "Activation Metric"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “Retention Cohort” is “Tracking what share of users from a shared signup window return over subsequent weeks”.",
+          "skill": "application",
+          "topic": "Retention Cohort",
+          "objective": "Identify when to apply Retention Cohort in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "91bc8ca9bc977c8d-14",
+          "prompt": "Only 22% of new workspaces ever invite a teammate or publish their first document. Which option fits?",
+          "options": [
+            "Moderated Usability Test",
+            "Activation Metric",
+            "Severity Rating",
+            "Retention Cohort"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “Severity Rating” is “Prioritizing usability defects by frequency, user impact, and persistence across tasks”.",
+          "skill": "application",
+          "topic": "Severity Rating",
+          "objective": "Identify when to apply Severity Rating in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "91bc8ca9bc977c8d-15",
+          "prompt": "Task flows from IA define the exact scenarios tested during usability sessions. Which option fits?",
+          "options": [
+            "DAU/MAU Stickiness",
+            "Vanity Metric",
+            "Event Instrumentation",
+            "Think-Aloud Protocol"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “Think-Aloud Protocol” is “Having participants narrate expectations and confusion in real time while using a prototype”.",
+          "skill": "scenario",
+          "topic": "Think-Aloud Protocol",
+          "objective": "Identify when to apply Think-Aloud Protocol in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "91bc8ca9bc977c8d-16",
+          "prompt": "Edge states uncovered in wireframing often drive the highest-severity usability failures. Which option fits?",
+          "options": [
+            "DAU/MAU Stickiness",
+            "Task Completion Rate",
+            "Event Instrumentation",
+            "Think-Aloud Protocol"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “DAU/MAU Stickiness” is “Ratio of daily active users to monthly active users indicating habitual product engagement”.",
+          "skill": "scenario",
+          "topic": "DAU/MAU Stickiness",
+          "objective": "Identify when to apply DAU/MAU Stickiness in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "91bc8ca9bc977c8d-17",
+          "prompt": "Interview synthesis provides context for why funnel telemetry drops off. Which option fits?",
+          "options": [
+            "Vanity Metric",
+            "Task Completion Rate",
+            "Think-Aloud Protocol",
+            "DAU/MAU Stickiness"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “Task Completion Rate” is “Share of test participants who successfully finish a benchmark scenario without intervention”.",
+          "skill": "scenario",
+          "topic": "Task Completion Rate",
+          "objective": "Identify when to apply Task Completion Rate in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "91bc8ca9bc977c8d-18",
+          "prompt": "Consistent naming in IA simplifies event taxonomy instrumentation. Which option fits?",
+          "options": [
+            "Event Instrumentation",
+            "DAU/MAU Stickiness",
+            "Vanity Metric",
+            "Task Completion Rate"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “Vanity Metric” is “Raw cumulative count such as total signups that rises even when retention collapses”.",
+          "skill": "scenario",
+          "topic": "Vanity Metric",
+          "objective": "Identify when to apply Vanity Metric in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "91bc8ca9bc977c8d-19",
+          "prompt": "Signups doubled after an ad campaign, yet weekly active teams stayed flat. Which diagnostic metric isolates the breakdown?",
+          "options": [
+            "Total lifetime pageviews across marketing landing pages",
+            "Activation rate to the core value milestone segmented by signup cohort",
+            "App store average star rating over the past 12 months"
+          ],
+          "correctIndex": 1,
+          "explanation": "Measuring activation by cohort reveals whether new users fail to reach core value immediately after signup.",
+          "skill": "advanced",
+          "topic": "Usability Evaluation",
+          "objective": "Apply Usability Evaluation in a new situation and justify the result.",
+          "draft": true,
+          "difficulty": "advanced"
+        },
+        {
+          "id": "91bc8ca9bc977c8d-20",
+          "prompt": "Product managers compare Week-4 retention of January signups against February signups.",
+          "options": [
+            "You want to measure whether a SaaS workflow drives daily habit versus occasional monthly lookups.",
+            "In a 5-user prototype test, four users fail to find the save action on the edit screen.",
+            "A team needs to decide which of 14 usability bugs found in testing must block launch."
+          ],
+          "correctIndex": 2,
+          "explanation": "A moderated test asks participants to complete a realistic billing update end-to-end.",
+          "skill": "advanced",
+          "topic": "Funnel & Cohort Telemetry",
+          "objective": "Apply Funnel & Cohort Telemetry in a new situation and justify the result.",
+          "draft": true,
+          "difficulty": "advanced"
+        }
+      ]
+    },
+    {
+      "itemKey": "m03-i05-product-strategy-prds-prioritization-checkpoint",
+      "moduleOrder": 3,
+      "itemOrder": 5,
+      "title": "Product Strategy, PRDs & Prioritization checkpoint",
+      "passThreshold": 90,
+      "questions": [
+        {
+          "id": "413622fd9ed81474-1",
+          "prompt": "Which option best matches “Quantifying revenue or risk lost per week while an initiative remains unshipped”?",
+          "options": [
+            "Opportunity Sizing",
+            "Cost of Delay",
+            "Must-Have Attribute",
+            "Confidence Multiplier"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “Cost of Delay” is “Quantifying revenue or risk lost per week while an initiative remains unshipped”.",
+          "skill": "foundation",
+          "topic": "Cost of Delay",
+          "objective": "Recognize the prerequisite concept Cost of Delay.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "413622fd9ed81474-2",
+          "prompt": "Which option best matches “Estimating upside by multiplying addressable user volume by plausible conversion lift”?",
+          "options": [
+            "Trade-Off Log",
+            "Confidence Multiplier",
+            "Opportunity Sizing",
+            "Cost of Delay"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “Opportunity Sizing” is “Estimating upside by multiplying addressable user volume by plausible conversion lift”.",
+          "skill": "foundation",
+          "topic": "Opportunity Sizing",
+          "objective": "Recognize the prerequisite concept Opportunity Sizing.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "413622fd9ed81474-3",
+          "prompt": "Which option best matches “Documenting rejected alternatives and reasoning so future teams avoid re-litigating decisions”?",
+          "options": [
+            "Must-Have Attribute",
+            "Cost of Delay",
+            "Opportunity Sizing",
+            "Trade-Off Log"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “Trade-Off Log” is “Documenting rejected alternatives and reasoning so future teams avoid re-litigating decisions”.",
+          "skill": "foundation",
+          "topic": "Trade-Off Log",
+          "objective": "Recognize the prerequisite concept Trade-Off Log.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "413622fd9ed81474-4",
+          "prompt": "Which option best matches “Kano baseline feature whose absence triggers dissatisfaction even if its presence barely delights”?",
+          "options": [
+            "Must-Have Attribute",
+            "Confidence Multiplier",
+            "Opportunity Sizing",
+            "Trade-Off Log"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “Must-Have Attribute” is “Kano baseline feature whose absence triggers dissatisfaction even if its presence barely delights”.",
+          "skill": "foundation",
+          "topic": "Must-Have Attribute",
+          "objective": "Recognize the prerequisite concept Must-Have Attribute.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "413622fd9ed81474-5",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “Explicitly listing out-of-scope use cases to prevent scope creep during engineering execution”",
+          "options": [
+            "RICE Scoring",
+            "PRD Non-Goals",
+            "Now-Next-Later Roadmap",
+            "Acceptance Criteria"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “PRD Non-Goals” is “Explicitly listing out-of-scope use cases to prevent scope creep during engineering execution”.",
+          "skill": "concept",
+          "topic": "PRD Non-Goals",
+          "objective": "Distinguish PRD Non-Goals from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "413622fd9ed81474-6",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “Ranking initiatives using Reach, Impact, Confidence, divided by Effort”",
+          "options": [
+            "Kano Model",
+            "Acceptance Criteria",
+            "RICE Scoring",
+            "PRD Non-Goals"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “RICE Scoring” is “Ranking initiatives using Reach, Impact, Confidence, divided by Effort”.",
+          "skill": "concept",
+          "topic": "RICE Scoring",
+          "objective": "Distinguish RICE Scoring from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "413622fd9ed81474-7",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “Classifying features into Basic Must-Haves, Linear Performance, and Delighters”",
+          "options": [
+            "Now-Next-Later Roadmap",
+            "PRD Non-Goals",
+            "RICE Scoring",
+            "Kano Model"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “Kano Model” is “Classifying features into Basic Must-Haves, Linear Performance, and Delighters”.",
+          "skill": "concept",
+          "topic": "Kano Model",
+          "objective": "Distinguish Kano Model from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "413622fd9ed81474-8",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “Communicating strategy by confidence horizon rather than brittle fixed calendar dates”",
+          "options": [
+            "Now-Next-Later Roadmap",
+            "Acceptance Criteria",
+            "RICE Scoring",
+            "Kano Model"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “Now-Next-Later Roadmap” is “Communicating strategy by confidence horizon rather than brittle fixed calendar dates”.",
+          "skill": "concept",
+          "topic": "Now-Next-Later Roadmap",
+          "objective": "Distinguish Now-Next-Later Roadmap from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "413622fd9ed81474-9",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “Testable behavioral conditions defining when a user story is complete”",
+          "options": [
+            "PRD Non-Goals",
+            "Acceptance Criteria",
+            "Kano Model",
+            "Now-Next-Later Roadmap"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “Acceptance Criteria” is “Testable behavioral conditions defining when a user story is complete”.",
+          "skill": "concept",
+          "topic": "Acceptance Criteria",
+          "objective": "Distinguish Acceptance Criteria from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "413622fd9ed81474-10",
+          "prompt": "Sales pressures engineering to add custom SSO exports into a Q2 onboarding revamp PRD. Which option fits?",
+          "options": [
+            "RICE Scoring",
+            "Now-Next-Later Roadmap",
+            "PRD Non-Goals",
+            "Acceptance Criteria"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “PRD Non-Goals” is “Explicitly listing out-of-scope use cases to prevent scope creep during engineering execution”.",
+          "skill": "application",
+          "topic": "PRD Non-Goals",
+          "objective": "Identify when to apply PRD Non-Goals in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "413622fd9ed81474-11",
+          "prompt": "Two initiatives promise identical revenue lift, yet one takes two engineer-weeks and the other takes twelve. Which option fits?",
+          "options": [
+            "Kano Model",
+            "Acceptance Criteria",
+            "PRD Non-Goals",
+            "RICE Scoring"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “RICE Scoring” is “Ranking initiatives using Reach, Impact, Confidence, divided by Effort”.",
+          "skill": "application",
+          "topic": "RICE Scoring",
+          "objective": "Identify when to apply RICE Scoring in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "413622fd9ed81474-12",
+          "prompt": "Leadership demands exact launch dates six months ahead for an unvalidated AI workflow. Which option fits?",
+          "options": [
+            "Kano Model",
+            "Now-Next-Later Roadmap",
+            "PRD Non-Goals",
+            "RICE Scoring"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “Kano Model” is “Classifying features into Basic Must-Haves, Linear Performance, and Delighters”.",
+          "skill": "application",
+          "topic": "Kano Model",
+          "objective": "Identify when to apply Kano Model in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "413622fd9ed81474-13",
+          "prompt": "A feature score is inflated because a PM assumed 100% impact with zero customer data. Which option fits?",
+          "options": [
+            "Acceptance Criteria",
+            "Now-Next-Later Roadmap",
+            "RICE Scoring",
+            "Kano Model"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “Now-Next-Later Roadmap” is “Communicating strategy by confidence horizon rather than brittle fixed calendar dates”.",
+          "skill": "application",
+          "topic": "Now-Next-Later Roadmap",
+          "objective": "Identify when to apply Now-Next-Later Roadmap in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "413622fd9ed81474-14",
+          "prompt": "Engineers interpret a user story differently because boundary validation rules were omitted. Which option fits?",
+          "options": [
+            "PRD Non-Goals",
+            "Kano Model",
+            "Acceptance Criteria",
+            "Now-Next-Later Roadmap"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “Acceptance Criteria” is “Testable behavioral conditions defining when a user story is complete”.",
+          "skill": "application",
+          "topic": "Acceptance Criteria",
+          "objective": "Identify when to apply Acceptance Criteria in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "413622fd9ed81474-15",
+          "prompt": "User discovery interviews supply the evidence driving RICE confidence scores. Which option fits?",
+          "options": [
+            "Opportunity Sizing",
+            "Must-Have Attribute",
+            "Confidence Multiplier",
+            "Cost of Delay"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “Cost of Delay” is “Quantifying revenue or risk lost per week while an initiative remains unshipped”.",
+          "skill": "scenario",
+          "topic": "Cost of Delay",
+          "objective": "Identify when to apply Cost of Delay in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "413622fd9ed81474-16",
+          "prompt": "Activation funnel bottlenecks anchor opportunity sizing for roadmap items. Which option fits?",
+          "options": [
+            "Opportunity Sizing",
+            "Trade-Off Log",
+            "Confidence Multiplier",
+            "Cost of Delay"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “Opportunity Sizing” is “Estimating upside by multiplying addressable user volume by plausible conversion lift”.",
+          "skill": "scenario",
+          "topic": "Opportunity Sizing",
+          "objective": "Identify when to apply Opportunity Sizing in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "413622fd9ed81474-17",
+          "prompt": "Clear edge-state flows translate directly into engineering acceptance criteria. Which option fits?",
+          "options": [
+            "Must-Have Attribute",
+            "Trade-Off Log",
+            "Cost of Delay",
+            "Opportunity Sizing"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “Trade-Off Log” is “Documenting rejected alternatives and reasoning so future teams avoid re-litigating decisions”.",
+          "skill": "scenario",
+          "topic": "Trade-Off Log",
+          "objective": "Identify when to apply Trade-Off Log in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "413622fd9ed81474-18",
+          "prompt": "Usability findings help classify broken baseline workflows versus delighters. Which option fits?",
+          "options": [
+            "Confidence Multiplier",
+            "Opportunity Sizing",
+            "Must-Have Attribute",
+            "Trade-Off Log"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “Must-Have Attribute” is “Kano baseline feature whose absence triggers dissatisfaction even if its presence barely delights”.",
+          "skill": "scenario",
+          "topic": "Must-Have Attribute",
+          "objective": "Identify when to apply Must-Have Attribute in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "413622fd9ed81474-19",
+          "prompt": "Initiative A reaches 4,000 users/quarter (Impact 2, Confidence 50%, Effort 4 person-months). Initiative B reaches 2,000 users (Impact 3, Confidence 100%, Effort 2 person-months). Which scores higher on RICE?",
+          "options": [
+            "Initiative A (2,000) outranks Initiative B (1,500)",
+            "Both tie at 1,500 under standard RICE scoring",
+            "Initiative B (3,000) outranks Initiative A (1,000)"
+          ],
+          "correctIndex": 2,
+          "explanation": "RICE(A) = (4000*2*0.5)/4 = 1000 while RICE(B) = (2000*3*1.0)/2 = 3000, showing higher confidence and lower effort win.",
+          "skill": "advanced",
+          "topic": "PRD Scoping",
+          "objective": "Apply PRD Scoping in a new situation and justify the result.",
+          "draft": true,
+          "difficulty": "advanced"
+        },
+        {
+          "id": "413622fd9ed81474-20",
+          "prompt": "Compliance deadlines penalize a company $25k per week after May 1 if audit logs miss launch.",
+          "options": [
+            "Basic mobile login fails; adding animated confetti elsewhere will not raise satisfaction.",
+            "Six months after launch, a new PM asks why the team chose webhooks over polling.",
+            "Before committing a sprint, you estimate how many paying accounts could plausibly adopt a new report."
+          ],
+          "correctIndex": 0,
+          "explanation": "You need a lightweight scoring formula comparing reach, impact, confidence, and effort.",
+          "skill": "advanced",
+          "topic": "RICE & Prioritization",
+          "objective": "Apply RICE & Prioritization in a new situation and justify the result.",
+          "draft": true,
+          "difficulty": "advanced"
+        }
+      ]
+    },
+    {
+      "itemKey": "m04-i06-experimentation-gtm-launch-pm-alignment-checkpoint",
+      "moduleOrder": 4,
+      "itemOrder": 6,
+      "title": "Experimentation, GTM Launch & PM Alignment checkpoint",
+      "passThreshold": 90,
+      "questions": [
+        {
+          "id": "a50cd1c9106345ca-1",
+          "prompt": "Which option best matches “Defining target segment, problem, category, differentiation, and proof for GTM messaging”?",
+          "options": [
+            "Pre-Mortem Review",
+            "Positioning Statement",
+            "Statistical Power",
+            "Cross-Functional Sync"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “Positioning Statement” is “Defining target segment, problem, category, differentiation, and proof for GTM messaging”.",
+          "skill": "foundation",
+          "topic": "Positioning Statement",
+          "objective": "Recognize the prerequisite concept Positioning Statement.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "a50cd1c9106345ca-2",
+          "prompt": "Which option best matches “Imagining launch failure ahead of release to uncover operational and GTM risks early”?",
+          "options": [
+            "Novelty Effect",
+            "Cross-Functional Sync",
+            "Pre-Mortem Review",
+            "Positioning Statement"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “Pre-Mortem Review” is “Imagining launch failure ahead of release to uncover operational and GTM risks early”.",
+          "skill": "foundation",
+          "topic": "Pre-Mortem Review",
+          "objective": "Recognize the prerequisite concept Pre-Mortem Review.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "a50cd1c9106345ca-3",
+          "prompt": "Which option best matches “Temporary engagement spike caused by curiosity about a new UI that decays over time”?",
+          "options": [
+            "Statistical Power",
+            "Positioning Statement",
+            "Pre-Mortem Review",
+            "Novelty Effect"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “Novelty Effect” is “Temporary engagement spike caused by curiosity about a new UI that decays over time”.",
+          "skill": "foundation",
+          "topic": "Novelty Effect",
+          "objective": "Recognize the prerequisite concept Novelty Effect.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "a50cd1c9106345ca-4",
+          "prompt": "Which option best matches “Probability of detecting a true effect of a chosen minimum size without false negatives”?",
+          "options": [
+            "Statistical Power",
+            "Cross-Functional Sync",
+            "Pre-Mortem Review",
+            "Novelty Effect"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “Statistical Power” is “Probability of detecting a true effect of a chosen minimum size without false negatives”.",
+          "skill": "foundation",
+          "topic": "Statistical Power",
+          "objective": "Recognize the prerequisite concept Statistical Power.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "a50cd1c9106345ca-5",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “Single metric capturing the core value delivered to customers that drives sustainable growth”",
+          "options": [
+            "Guardrail Metric",
+            "North Star Metric",
+            "Peeking Problem",
+            "Phased Rollout"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “North Star Metric” is “Single metric capturing the core value delivered to customers that drives sustainable growth”.",
+          "skill": "concept",
+          "topic": "North Star Metric",
+          "objective": "Distinguish North Star Metric from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "a50cd1c9106345ca-6",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “Safety metric such as latency or refund rate monitored to ensure an experiment causes no harm”",
+          "options": [
+            "Sample Ratio Mismatch",
+            "Phased Rollout",
+            "Guardrail Metric",
+            "North Star Metric"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “Guardrail Metric” is “Safety metric such as latency or refund rate monitored to ensure an experiment causes no harm”.",
+          "skill": "concept",
+          "topic": "Guardrail Metric",
+          "objective": "Distinguish Guardrail Metric from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "a50cd1c9106345ca-7",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “Unequal variant traffic split signaling broken randomization or telemetry loss”",
+          "options": [
+            "Peeking Problem",
+            "North Star Metric",
+            "Guardrail Metric",
+            "Sample Ratio Mismatch"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “Sample Ratio Mismatch” is “Unequal variant traffic split signaling broken randomization or telemetry loss”.",
+          "skill": "concept",
+          "topic": "Sample Ratio Mismatch",
+          "objective": "Distinguish Sample Ratio Mismatch from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "a50cd1c9106345ca-8",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “Stopping an A/B test early on temporary p-value dips, inflating false positives”",
+          "options": [
+            "Peeking Problem",
+            "Phased Rollout",
+            "Guardrail Metric",
+            "Sample Ratio Mismatch"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “Peeking Problem” is “Stopping an A/B test early on temporary p-value dips, inflating false positives”.",
+          "skill": "concept",
+          "topic": "Peeking Problem",
+          "objective": "Distinguish Peeking Problem from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "a50cd1c9106345ca-9",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “Exposing a new release incrementally (5%, 25%, 100%) to contain blast radius”",
+          "options": [
+            "North Star Metric",
+            "Phased Rollout",
+            "Sample Ratio Mismatch",
+            "Peeking Problem"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “Phased Rollout” is “Exposing a new release incrementally (5%, 25%, 100%) to contain blast radius”.",
+          "skill": "concept",
+          "topic": "Phased Rollout",
+          "objective": "Distinguish Phased Rollout from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "a50cd1c9106345ca-10",
+          "prompt": "An onboarding A/B test boosts Day-1 clicks by 18%, but support tickets and churn double. Which option fits?",
+          "options": [
+            "Guardrail Metric",
+            "Peeking Problem",
+            "North Star Metric",
+            "Phased Rollout"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “North Star Metric” is “Single metric capturing the core value delivered to customers that drives sustainable growth”.",
+          "skill": "application",
+          "topic": "North Star Metric",
+          "objective": "Identify when to apply North Star Metric in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "a50cd1c9106345ca-11",
+          "prompt": "A 50/50 split experiment logs 52,000 control users and 45,000 treatment users. Which option fits?",
+          "options": [
+            "Sample Ratio Mismatch",
+            "Phased Rollout",
+            "North Star Metric",
+            "Guardrail Metric"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “Guardrail Metric” is “Safety metric such as latency or refund rate monitored to ensure an experiment causes no harm”.",
+          "skill": "application",
+          "topic": "Guardrail Metric",
+          "objective": "Identify when to apply Guardrail Metric in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "a50cd1c9106345ca-12",
+          "prompt": "A stakeholder asks to ship the treatment on Day 2 because p < 0.05 appeared briefly. Which option fits?",
+          "options": [
+            "Sample Ratio Mismatch",
+            "Peeking Problem",
+            "North Star Metric",
+            "Guardrail Metric"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “Sample Ratio Mismatch” is “Unequal variant traffic split signaling broken randomization or telemetry loss”.",
+          "skill": "application",
+          "topic": "Sample Ratio Mismatch",
+          "objective": "Identify when to apply Sample Ratio Mismatch in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "a50cd1c9106345ca-13",
+          "prompt": "An engagement lift disappears completely by Week 3 as returning users grow accustomed to the layout. Which option fits?",
+          "options": [
+            "Phased Rollout",
+            "Peeking Problem",
+            "Guardrail Metric",
+            "Sample Ratio Mismatch"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “Peeking Problem” is “Stopping an A/B test early on temporary p-value dips, inflating false positives”.",
+          "skill": "application",
+          "topic": "Peeking Problem",
+          "objective": "Identify when to apply Peeking Problem in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "a50cd1c9106345ca-14",
+          "prompt": "Before releasing billing changes to all enterprise accounts, the team enables it for 5% of traffic. Which option fits?",
+          "options": [
+            "North Star Metric",
+            "Sample Ratio Mismatch",
+            "Phased Rollout",
+            "Peeking Problem"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “Phased Rollout” is “Exposing a new release incrementally (5%, 25%, 100%) to contain blast radius”.",
+          "skill": "application",
+          "topic": "Phased Rollout",
+          "objective": "Identify when to apply Phased Rollout in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "a50cd1c9106345ca-15",
+          "prompt": "RICE opportunity sizing estimates the minimum detectable effect needed in A/B tests. Which option fits?",
+          "options": [
+            "Pre-Mortem Review",
+            "Statistical Power",
+            "Cross-Functional Sync",
+            "Positioning Statement"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “Positioning Statement” is “Defining target segment, problem, category, differentiation, and proof for GTM messaging”.",
+          "skill": "scenario",
+          "topic": "Positioning Statement",
+          "objective": "Identify when to apply Positioning Statement in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "a50cd1c9106345ca-16",
+          "prompt": "PRD non-goals clarify which launch segments are deferred past V1 GTM. Which option fits?",
+          "options": [
+            "Pre-Mortem Review",
+            "Novelty Effect",
+            "Cross-Functional Sync",
+            "Positioning Statement"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “Pre-Mortem Review” is “Imagining launch failure ahead of release to uncover operational and GTM risks early”.",
+          "skill": "scenario",
+          "topic": "Pre-Mortem Review",
+          "objective": "Identify when to apply Pre-Mortem Review in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "a50cd1c9106345ca-17",
+          "prompt": "Activation and retention cohorts supply the baseline variance for power calculations. Which option fits?",
+          "options": [
+            "Statistical Power",
+            "Novelty Effect",
+            "Positioning Statement",
+            "Pre-Mortem Review"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “Novelty Effect” is “Temporary engagement spike caused by curiosity about a new UI that decays over time”.",
+          "skill": "scenario",
+          "topic": "Novelty Effect",
+          "objective": "Identify when to apply Novelty Effect in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "a50cd1c9106345ca-18",
+          "prompt": "Trade-off logs keep cross-functional stakeholders aligned during launch compromises. Which option fits?",
+          "options": [
+            "Cross-Functional Sync",
+            "Pre-Mortem Review",
+            "Statistical Power",
+            "Novelty Effect"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “Statistical Power” is “Probability of detecting a true effect of a chosen minimum size without false negatives”.",
+          "skill": "scenario",
+          "topic": "Statistical Power",
+          "objective": "Identify when to apply Statistical Power in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "a50cd1c9106345ca-19",
+          "prompt": "An A/B test shows +9% checkout conversion (p = 0.01) but variant traffic is 44% vs 56% control despite a 50/50 config. What should the PM do?",
+          "options": [
+            "Halt rollout decisions and debug the Sample Ratio Mismatch before trusting results",
+            "Ship immediately to 100% because p = 0.01 proves statistical significance",
+            "Re-run the test without changing code and combine both datasets"
+          ],
+          "correctIndex": 0,
+          "explanation": "A Sample Ratio Mismatch invalidates randomization; shipping before fixing assignment or logging bias risks a false conclusion.",
+          "skill": "advanced",
+          "topic": "Experiment Integrity",
+          "objective": "Apply Experiment Integrity in a new situation and justify the result.",
+          "draft": true,
+          "difficulty": "advanced"
+        },
+        {
+          "id": "a50cd1c9106345ca-20",
+          "prompt": "Marketing and sales disagree on who the ideal customer profile and value proposition target.",
+          "options": [
+            "An underpowered experiment concludes 'no difference' despite missing a 10% real lift.",
+            "A PM gathers engineering, legal, and support two weeks pre-launch to ask 'Why might this fail?'.",
+            "Teams align around a unifying value metric such as weekly collaborative sessions completed."
+          ],
+          "correctIndex": 1,
+          "explanation": "Support lacks troubleshooting macros on launch day because GTM enablement was skipped.",
+          "skill": "advanced",
+          "topic": "GTM & Launch Readiness",
+          "objective": "Apply GTM & Launch Readiness in a new situation and justify the result.",
+          "draft": true,
+          "difficulty": "advanced"
+        }
+      ]
+    },
+    {
+      "itemKey": "m05-i05-visual-hierarchy-figma-auto-layout-components-checkpoint",
+      "moduleOrder": 5,
+      "itemOrder": 5,
+      "title": "Visual Hierarchy, Figma Auto-Layout & Components checkpoint",
+      "passThreshold": 90,
+      "questions": [
+        {
+          "id": "f8d9d24fc1e72da8-1",
+          "prompt": "Which option best matches “Grouping related states like default, hover, and disabled under one component set”?",
+          "options": [
+            "Component Variants",
+            "Boolean Property",
+            "Constraints",
+            "Slot Pattern"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “Component Variants” is “Grouping related states like default, hover, and disabled under one component set”.",
+          "skill": "foundation",
+          "topic": "Component Variants",
+          "objective": "Recognize the prerequisite concept Component Variants.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "f8d9d24fc1e72da8-2",
+          "prompt": "Which option best matches “Toggling an optional sub-element such as a leading icon directly on a component instance”?",
+          "options": [
+            "Typography Scale",
+            "Boolean Property",
+            "Slot Pattern",
+            "Component Variants"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “Boolean Property” is “Toggling an optional sub-element such as a leading icon directly on a component instance”.",
+          "skill": "foundation",
+          "topic": "Boolean Property",
+          "objective": "Recognize the prerequisite concept Boolean Property.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "f8d9d24fc1e72da8-3",
+          "prompt": "Which option best matches “Modular progression of font sizes and line heights establishing clear heading levels”?",
+          "options": [
+            "Constraints",
+            "Component Variants",
+            "Typography Scale",
+            "Boolean Property"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “Typography Scale” is “Modular progression of font sizes and line heights establishing clear heading levels”.",
+          "skill": "foundation",
+          "topic": "Typography Scale",
+          "objective": "Recognize the prerequisite concept Typography Scale.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "f8d9d24fc1e72da8-4",
+          "prompt": "Which option best matches “Pinning layer edges or centering behavior relative to a parent frame when resized”?",
+          "options": [
+            "Slot Pattern",
+            "Boolean Property",
+            "Typography Scale",
+            "Constraints"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “Constraints” is “Pinning layer edges or centering behavior relative to a parent frame when resized”.",
+          "skill": "foundation",
+          "topic": "Constraints",
+          "objective": "Recognize the prerequisite concept Constraints.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "f8d9d24fc1e72da8-5",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “Guiding attention order using scale, weight, contrast, spacing, and alignment”",
+          "options": [
+            "Visual Hierarchy",
+            "8pt Spatial Grid",
+            "Fill Container",
+            "Hug Contents"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “Visual Hierarchy” is “Guiding attention order using scale, weight, contrast, spacing, and alignment”.",
+          "skill": "concept",
+          "topic": "Visual Hierarchy",
+          "objective": "Distinguish Visual Hierarchy from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "f8d9d24fc1e72da8-6",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “Using multiples of 8px (and 4px half-steps) for consistent padding, margins, and sizing”",
+          "options": [
+            "Figma Auto-Layout",
+            "8pt Spatial Grid",
+            "Hug Contents",
+            "Visual Hierarchy"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “8pt Spatial Grid” is “Using multiples of 8px (and 4px half-steps) for consistent padding, margins, and sizing”.",
+          "skill": "concept",
+          "topic": "8pt Spatial Grid",
+          "objective": "Distinguish 8pt Spatial Grid from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "f8d9d24fc1e72da8-7",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “Dynamic container rules driving padding, gaps, alignment, and hug/fill resizing”",
+          "options": [
+            "Fill Container",
+            "Visual Hierarchy",
+            "Figma Auto-Layout",
+            "8pt Spatial Grid"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “Figma Auto-Layout” is “Dynamic container rules driving padding, gaps, alignment, and hug/fill resizing”.",
+          "skill": "concept",
+          "topic": "Figma Auto-Layout",
+          "objective": "Distinguish Figma Auto-Layout from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "f8d9d24fc1e72da8-8",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “Auto-layout sizing mode making a child stretch across available parent width or height”",
+          "options": [
+            "Hug Contents",
+            "8pt Spatial Grid",
+            "Figma Auto-Layout",
+            "Fill Container"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “Fill Container” is “Auto-layout sizing mode making a child stretch across available parent width or height”.",
+          "skill": "concept",
+          "topic": "Fill Container",
+          "objective": "Distinguish Fill Container from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "f8d9d24fc1e72da8-9",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “Auto-layout sizing mode shrinking a frame tightly around its children plus padding”",
+          "options": [
+            "Hug Contents",
+            "Visual Hierarchy",
+            "Figma Auto-Layout",
+            "Fill Container"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “Hug Contents” is “Auto-layout sizing mode shrinking a frame tightly around its children plus padding”.",
+          "skill": "concept",
+          "topic": "Hug Contents",
+          "objective": "Distinguish Hug Contents from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "f8d9d24fc1e72da8-10",
+          "prompt": "A button component breaks when translated into German because its frame width was fixed. Which option fits?",
+          "options": [
+            "8pt Spatial Grid",
+            "Visual Hierarchy",
+            "Fill Container",
+            "Hug Contents"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “Visual Hierarchy” is “Guiding attention order using scale, weight, contrast, spacing, and alignment”.",
+          "skill": "application",
+          "topic": "Visual Hierarchy",
+          "objective": "Identify when to apply Visual Hierarchy in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "f8d9d24fc1e72da8-11",
+          "prompt": "A designer maintains 18 separate button components instead of one unified set with size and state axes. Which option fits?",
+          "options": [
+            "Figma Auto-Layout",
+            "Hug Contents",
+            "8pt Spatial Grid",
+            "Visual Hierarchy"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “8pt Spatial Grid” is “Using multiples of 8px (and 4px half-steps) for consistent padding, margins, and sizing”.",
+          "skill": "application",
+          "topic": "8pt Spatial Grid",
+          "objective": "Identify when to apply 8pt Spatial Grid in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "f8d9d24fc1e72da8-12",
+          "prompt": "Body text and H2 headings share almost the same weight and size, leaving the page hard to scan. Which option fits?",
+          "options": [
+            "Fill Container",
+            "Visual Hierarchy",
+            "8pt Spatial Grid",
+            "Figma Auto-Layout"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “Figma Auto-Layout” is “Dynamic container rules driving padding, gaps, alignment, and hug/fill resizing”.",
+          "skill": "application",
+          "topic": "Figma Auto-Layout",
+          "objective": "Identify when to apply Figma Auto-Layout in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "f8d9d24fc1e72da8-13",
+          "prompt": "Inside a card header, the title needs to stretch while the action badge stays compact. Which option fits?",
+          "options": [
+            "Fill Container",
+            "Hug Contents",
+            "8pt Spatial Grid",
+            "Figma Auto-Layout"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “Fill Container” is “Auto-layout sizing mode making a child stretch across available parent width or height”.",
+          "skill": "application",
+          "topic": "Fill Container",
+          "objective": "Identify when to apply Fill Container in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "f8d9d24fc1e72da8-14",
+          "prompt": "An optional trailing icon on an input field should toggle on or off without detaching instances. Which option fits?",
+          "options": [
+            "Visual Hierarchy",
+            "Hug Contents",
+            "Figma Auto-Layout",
+            "Fill Container"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “Hug Contents” is “Auto-layout sizing mode shrinking a frame tightly around its children plus padding”.",
+          "skill": "application",
+          "topic": "Hug Contents",
+          "objective": "Identify when to apply Hug Contents in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "f8d9d24fc1e72da8-15",
+          "prompt": "Information architecture sets the content priority that visual hierarchy communicates. Which option fits?",
+          "options": [
+            "Boolean Property",
+            "Constraints",
+            "Component Variants",
+            "Slot Pattern"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “Component Variants” is “Grouping related states like default, hover, and disabled under one component set”.",
+          "skill": "scenario",
+          "topic": "Component Variants",
+          "objective": "Identify when to apply Component Variants in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "f8d9d24fc1e72da8-16",
+          "prompt": "Low-fidelity wireframes define the containers later built with Auto-Layout. Which option fits?",
+          "options": [
+            "Typography Scale",
+            "Slot Pattern",
+            "Component Variants",
+            "Boolean Property"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “Boolean Property” is “Toggling an optional sub-element such as a leading icon directly on a component instance”.",
+          "skill": "scenario",
+          "topic": "Boolean Property",
+          "objective": "Identify when to apply Boolean Property in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "f8d9d24fc1e72da8-17",
+          "prompt": "Edge states from discovery determine which component error/empty variants are required. Which option fits?",
+          "options": [
+            "Typography Scale",
+            "Constraints",
+            "Component Variants",
+            "Boolean Property"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “Typography Scale” is “Modular progression of font sizes and line heights establishing clear heading levels”.",
+          "skill": "scenario",
+          "topic": "Typography Scale",
+          "objective": "Identify when to apply Typography Scale in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "f8d9d24fc1e72da8-18",
+          "prompt": "User flows highlight repeated patterns worthy of reusable Figma components. Which option fits?",
+          "options": [
+            "Slot Pattern",
+            "Constraints",
+            "Boolean Property",
+            "Typography Scale"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “Constraints” is “Pinning layer edges or centering behavior relative to a parent frame when resized”.",
+          "skill": "scenario",
+          "topic": "Constraints",
+          "objective": "Identify when to apply Constraints in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "f8d9d24fc1e72da8-19",
+          "prompt": "A responsive card has a 1-to-3 line title on the left and a fixed status pill on the right inside a horizontal Auto-Layout row. Which sizing keeps the title wrapping cleanly without pushing the pill off-card?",
+          "options": [
+            "Both title and status pill set to Fixed width",
+            "Title set to Hug contents and outer card set to Fixed height",
+            "Title set to Fill container and status pill set to Hug contents"
+          ],
+          "correctIndex": 2,
+          "explanation": "Setting the text layer to Fill container lets it wrap inside remaining space while Hug keeps the badge compact.",
+          "skill": "advanced",
+          "topic": "Auto-Layout Constraints",
+          "objective": "Apply Auto-Layout Constraints in a new situation and justify the result.",
+          "draft": true,
+          "difficulty": "advanced"
+        },
+        {
+          "id": "f8d9d24fc1e72da8-20",
+          "prompt": "Spacing across cards alternates randomly between 11px, 15px, and 19px.",
+          "options": [
+            "A modal body needs to accept arbitrary nested forms or tables without detaching the modal component.",
+            "A top navigation bar shrinks incorrectly on tablet widths because child icons were pinned left-only.",
+            "Labels inside a pill badge should resize automatically around any text string."
+          ],
+          "correctIndex": 0,
+          "explanation": "A form layout feels cramped until vertical gaps follow a structured rhythmic spacing scale.",
+          "skill": "advanced",
+          "topic": "Component API Design",
+          "objective": "Apply Component API Design in a new situation and justify the result.",
+          "draft": true,
+          "difficulty": "advanced"
+        }
+      ]
+    },
+    {
+      "itemKey": "m06-i06-design-systems-prototyping-wcag-handoff-checkpoint",
+      "moduleOrder": 6,
+      "itemOrder": 6,
+      "title": "Design Systems, Prototyping, WCAG & Handoff checkpoint",
+      "passThreshold": 90,
+      "questions": [
+        {
+          "id": "07ed6b2434dad753-1",
+          "prompt": "Which option best matches “Prototyping transition interpolating matching layer properties smoothly between frames”?",
+          "options": [
+            "Component Governance",
+            "Component Token",
+            "ARIA Role Spec",
+            "Smart Animate"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “Smart Animate” is “Prototyping transition interpolating matching layer properties smoothly between frames”.",
+          "skill": "foundation",
+          "topic": "Smart Animate",
+          "objective": "Recognize the prerequisite concept Smart Animate.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "07ed6b2434dad753-2",
+          "prompt": "Which option best matches “Process for proposing, versioning, deprecating, and documenting shared system updates”?",
+          "options": [
+            "Component Governance",
+            "Redline Annotations",
+            "ARIA Role Spec",
+            "Smart Animate"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “Component Governance” is “Process for proposing, versioning, deprecating, and documenting shared system updates”.",
+          "skill": "foundation",
+          "topic": "Component Governance",
+          "objective": "Recognize the prerequisite concept Component Governance.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "07ed6b2434dad753-3",
+          "prompt": "Which option best matches “Explicit spacing, behavior, ARIA, and responsive notes attached for developer handoff”?",
+          "options": [
+            "Component Token",
+            "Redline Annotations",
+            "Smart Animate",
+            "Component Governance"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “Redline Annotations” is “Explicit spacing, behavior, ARIA, and responsive notes attached for developer handoff”.",
+          "skill": "foundation",
+          "topic": "Redline Annotations",
+          "objective": "Recognize the prerequisite concept Redline Annotations.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "07ed6b2434dad753-4",
+          "prompt": "Which option best matches “Scoped override token such as button-primary-bg mapping semantic choices to one element”?",
+          "options": [
+            "ARIA Role Spec",
+            "Component Governance",
+            "Component Token",
+            "Redline Annotations"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “Component Token” is “Scoped override token such as button-primary-bg mapping semantic choices to one element”.",
+          "skill": "foundation",
+          "topic": "Component Token",
+          "objective": "Recognize the prerequisite concept Component Token.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "07ed6b2434dad753-5",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “Raw palette or scale value such as blue-600 or space-4 independent of UI context”",
+          "options": [
+            "Semantic Token",
+            "WCAG Contrast Ratio",
+            "Keyboard Focus Ring",
+            "Primitive Token"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “Primitive Token” is “Raw palette or scale value such as blue-600 or space-4 independent of UI context”.",
+          "skill": "concept",
+          "topic": "Primitive Token",
+          "objective": "Distinguish Primitive Token from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "07ed6b2434dad753-6",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “Purpose-named alias such as color-bg-danger referencing a primitive for consistent meaning”",
+          "options": [
+            "Semantic Token",
+            "Figma Variables",
+            "Keyboard Focus Ring",
+            "Primitive Token"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “Semantic Token” is “Purpose-named alias such as color-bg-danger referencing a primitive for consistent meaning”.",
+          "skill": "concept",
+          "topic": "Semantic Token",
+          "objective": "Distinguish Semantic Token from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "07ed6b2434dad753-7",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “Typed design tokens supporting multiple modes like light and dark themes natively”",
+          "options": [
+            "WCAG Contrast Ratio",
+            "Figma Variables",
+            "Primitive Token",
+            "Semantic Token"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “Figma Variables” is “Typed design tokens supporting multiple modes like light and dark themes natively”.",
+          "skill": "concept",
+          "topic": "Figma Variables",
+          "objective": "Distinguish Figma Variables from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "07ed6b2434dad753-8",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “Minimum 4.5:1 luminance contrast for normal text and 3:1 for large text or UI controls”",
+          "options": [
+            "Keyboard Focus Ring",
+            "Semantic Token",
+            "WCAG Contrast Ratio",
+            "Figma Variables"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “WCAG Contrast Ratio” is “Minimum 4.5:1 luminance contrast for normal text and 3:1 for large text or UI controls”.",
+          "skill": "concept",
+          "topic": "WCAG Contrast Ratio",
+          "objective": "Distinguish WCAG Contrast Ratio from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "07ed6b2434dad753-9",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “Visible focus indicator allowing non-mouse users to track interactive element position”",
+          "options": [
+            "Primitive Token",
+            "Figma Variables",
+            "WCAG Contrast Ratio",
+            "Keyboard Focus Ring"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “Keyboard Focus Ring” is “Visible focus indicator allowing non-mouse users to track interactive element position”.",
+          "skill": "concept",
+          "topic": "Keyboard Focus Ring",
+          "objective": "Distinguish Keyboard Focus Ring from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "07ed6b2434dad753-10",
+          "prompt": "Changing a brand color requires editing 400 hard-coded hex fills because semantic aliases were skipped. Which option fits?",
+          "options": [
+            "Primitive Token",
+            "Semantic Token",
+            "WCAG Contrast Ratio",
+            "Keyboard Focus Ring"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “Primitive Token” is “Raw palette or scale value such as blue-600 or space-4 independent of UI context”.",
+          "skill": "application",
+          "topic": "Primitive Token",
+          "objective": "Identify when to apply Primitive Token in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "07ed6b2434dad753-11",
+          "prompt": "Light-gray placeholder text on a white input fails legibility for low-vision users. Which option fits?",
+          "options": [
+            "Figma Variables",
+            "Semantic Token",
+            "Keyboard Focus Ring",
+            "Primitive Token"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “Semantic Token” is “Purpose-named alias such as color-bg-danger referencing a primitive for consistent meaning”.",
+          "skill": "application",
+          "topic": "Semantic Token",
+          "objective": "Identify when to apply Semantic Token in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "07ed6b2434dad753-12",
+          "prompt": "A dark mode switch must swap surface and text colors across 30 screens automatically. Which option fits?",
+          "options": [
+            "WCAG Contrast Ratio",
+            "Primitive Token",
+            "Figma Variables",
+            "Semantic Token"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “Figma Variables” is “Typed design tokens supporting multiple modes like light and dark themes natively”.",
+          "skill": "application",
+          "topic": "Figma Variables",
+          "objective": "Identify when to apply Figma Variables in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "07ed6b2434dad753-13",
+          "prompt": "Keyboard-only users cannot tell which menu link is active when pressing Tab. Which option fits?",
+          "options": [
+            "Keyboard Focus Ring",
+            "Semantic Token",
+            "Figma Variables",
+            "WCAG Contrast Ratio"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “WCAG Contrast Ratio” is “Minimum 4.5:1 luminance contrast for normal text and 3:1 for large text or UI controls”.",
+          "skill": "application",
+          "topic": "WCAG Contrast Ratio",
+          "objective": "Identify when to apply WCAG Contrast Ratio in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "07ed6b2434dad753-14",
+          "prompt": "A prototype drawer jumps abruptly instead of sliding smoothly because layer names differed. Which option fits?",
+          "options": [
+            "Keyboard Focus Ring",
+            "Primitive Token",
+            "Figma Variables",
+            "WCAG Contrast Ratio"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “Keyboard Focus Ring” is “Visible focus indicator allowing non-mouse users to track interactive element position”.",
+          "skill": "application",
+          "topic": "Keyboard Focus Ring",
+          "objective": "Identify when to apply Keyboard Focus Ring in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "07ed6b2434dad753-15",
+          "prompt": "Figma Auto-Layout and variants form the building blocks governed by the design system. Which option fits?",
+          "options": [
+            "Component Governance",
+            "Smart Animate",
+            "Component Token",
+            "ARIA Role Spec"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “Smart Animate” is “Prototyping transition interpolating matching layer properties smoothly between frames”.",
+          "skill": "scenario",
+          "topic": "Smart Animate",
+          "objective": "Identify when to apply Smart Animate in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "07ed6b2434dad753-16",
+          "prompt": "Typography and 8pt grid choices encode directly into primitive and semantic token scales. Which option fits?",
+          "options": [
+            "Redline Annotations",
+            "ARIA Role Spec",
+            "Component Governance",
+            "Smart Animate"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “Component Governance” is “Process for proposing, versioning, deprecating, and documenting shared system updates”.",
+          "skill": "scenario",
+          "topic": "Component Governance",
+          "objective": "Identify when to apply Component Governance in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "07ed6b2434dad753-17",
+          "prompt": "Usability testing catches prototype interaction flaws before developer handoff. Which option fits?",
+          "options": [
+            "Component Token",
+            "Smart Animate",
+            "Component Governance",
+            "Redline Annotations"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “Redline Annotations” is “Explicit spacing, behavior, ARIA, and responsive notes attached for developer handoff”.",
+          "skill": "scenario",
+          "topic": "Redline Annotations",
+          "objective": "Identify when to apply Redline Annotations in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "07ed6b2434dad753-18",
+          "prompt": "Edge-state wireframes ensure handoff specs cover loading, empty, and error ARIA states. Which option fits?",
+          "options": [
+            "Component Token",
+            "ARIA Role Spec",
+            "Component Governance",
+            "Redline Annotations"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “Component Token” is “Scoped override token such as button-primary-bg mapping semantic choices to one element”.",
+          "skill": "scenario",
+          "topic": "Component Token",
+          "objective": "Identify when to apply Component Token in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "07ed6b2434dad753-19",
+          "prompt": "A design system team wants dark mode and brand re-theming without touching component layers. Which token layering enables this cleanly?",
+          "options": [
+            "Apply primitive hex values directly on component variants and duplicate frames for dark mode",
+            "Bind component layers to semantic tokens mapped to primitive palette variables per mode",
+            "Hard-code RGB styles inside every screen without variable aliasing"
+          ],
+          "correctIndex": 1,
+          "explanation": "Semantic tokens decouple UI intent (e.g. bg-surface) from raw primitives, letting mode switches swap values safely.",
+          "skill": "advanced",
+          "topic": "Token Architecture",
+          "objective": "Apply Token Architecture in a new situation and justify the result.",
+          "draft": true,
+          "difficulty": "advanced"
+        },
+        {
+          "id": "07ed6b2434dad753-20",
+          "prompt": "Product teams duplicate custom datepickers because there is no contribution workflow for the library.",
+          "options": [
+            "A team needs both light theme and high-contrast theme bindings without duplicating components.",
+            "You want error text color to share one semantic meaning across alerts, inputs, and banners.",
+            "Developers guess focus order, screen-reader labels, and breakpoint behavior from static PNGs."
+          ],
+          "correctIndex": 2,
+          "explanation": "A 14px body copy color measures 3.1:1 against its card surface.",
+          "skill": "advanced",
+          "topic": "Accessibility & Handoff",
+          "objective": "Apply Accessibility & Handoff in a new situation and justify the result.",
+          "draft": true,
+          "difficulty": "advanced"
+        }
+      ]
+    },
+    {
+      "itemKey": "m07-i03-product-launch-capstone-career-readiness-checkpoint",
+      "moduleOrder": 7,
+      "itemOrder": 3,
+      "title": "Product Launch Capstone & Career Readiness checkpoint",
+      "passThreshold": 90,
+      "questions": [
+        {
+          "id": "dc38b97c7144a8cd-1",
+          "prompt": "Which option best matches “Quantifying product decisions using before/after conversion, task time, or error drops”?",
+          "options": [
+            "Portfolio Metrics Impact",
+            "Rollback Criteria",
+            "Iteration Backlog",
+            "Cross-Track Synthesis"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “Portfolio Metrics Impact” is “Quantifying product decisions using before/after conversion, task time, or error drops”.",
+          "skill": "foundation",
+          "topic": "Portfolio Metrics Impact",
+          "objective": "Recognize the prerequisite concept Portfolio Metrics Impact.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "dc38b97c7144a8cd-2",
+          "prompt": "Which option best matches “Pre-agreed thresholds triggering immediate feature flag disablement after release”?",
+          "options": [
+            "Stakeholder Alignment Brief",
+            "Rollback Criteria",
+            "Cross-Track Synthesis",
+            "Portfolio Metrics Impact"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “Rollback Criteria” is “Pre-agreed thresholds triggering immediate feature flag disablement after release”.",
+          "skill": "foundation",
+          "topic": "Rollback Criteria",
+          "objective": "Recognize the prerequisite concept Rollback Criteria.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "dc38b97c7144a8cd-3",
+          "prompt": "Which option best matches “Concise summary aligning leadership on scope, risks, owners, and decision milestones”?",
+          "options": [
+            "Iteration Backlog",
+            "Portfolio Metrics Impact",
+            "Stakeholder Alignment Brief",
+            "Rollback Criteria"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “Stakeholder Alignment Brief” is “Concise summary aligning leadership on scope, risks, owners, and decision milestones”.",
+          "skill": "foundation",
+          "topic": "Stakeholder Alignment Brief",
+          "objective": "Recognize the prerequisite concept Stakeholder Alignment Brief.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "dc38b97c7144a8cd-4",
+          "prompt": "Which option best matches “Prioritized post-V1 improvements surfaced from live user feedback and telemetry”?",
+          "options": [
+            "Cross-Track Synthesis",
+            "Rollback Criteria",
+            "Stakeholder Alignment Brief",
+            "Iteration Backlog"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “Iteration Backlog” is “Prioritized post-V1 improvements surfaced from live user feedback and telemetry”.",
+          "skill": "foundation",
+          "topic": "Iteration Backlog",
+          "objective": "Recognize the prerequisite concept Iteration Backlog.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "dc38b97c7144a8cd-5",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “Cross-functional go/no-go check verifying product QA, telemetry, docs, and rollback plans”",
+          "options": [
+            "Launch Readiness Review",
+            "Post-Launch Telemetry",
+            "Design-Eng Critique",
+            "Post-Mortem Learning"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “Launch Readiness Review” is “Cross-functional go/no-go check verifying product QA, telemetry, docs, and rollback plans”.",
+          "skill": "concept",
+          "topic": "Launch Readiness Review",
+          "objective": "Distinguish Launch Readiness Review from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "dc38b97c7144a8cd-6",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “Monitoring adoption, errors, and retention immediately after release to guide iteration”",
+          "options": [
+            "Case Study Narrative",
+            "Post-Launch Telemetry",
+            "Post-Mortem Learning",
+            "Launch Readiness Review"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “Post-Launch Telemetry” is “Monitoring adoption, errors, and retention immediately after release to guide iteration”.",
+          "skill": "concept",
+          "topic": "Post-Launch Telemetry",
+          "objective": "Distinguish Post-Launch Telemetry from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "dc38b97c7144a8cd-7",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “Structuring portfolio work around problem, constraints, trade-offs, outcome, and learnings”",
+          "options": [
+            "Design-Eng Critique",
+            "Launch Readiness Review",
+            "Case Study Narrative",
+            "Post-Launch Telemetry"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “Case Study Narrative” is “Structuring portfolio work around problem, constraints, trade-offs, outcome, and learnings”.",
+          "skill": "concept",
+          "topic": "Case Study Narrative",
+          "objective": "Distinguish Case Study Narrative from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "dc38b97c7144a8cd-8",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “Constructive review evaluating feasibility, edge cases, accessibility, and user impact”",
+          "options": [
+            "Post-Mortem Learning",
+            "Post-Launch Telemetry",
+            "Case Study Narrative",
+            "Design-Eng Critique"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “Design-Eng Critique” is “Constructive review evaluating feasibility, edge cases, accessibility, and user impact”.",
+          "skill": "concept",
+          "topic": "Design-Eng Critique",
+          "objective": "Distinguish Design-Eng Critique from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "dc38b97c7144a8cd-9",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “Blameless review extracting systemic improvements after missed goals or incidents”",
+          "options": [
+            "Post-Mortem Learning",
+            "Launch Readiness Review",
+            "Case Study Narrative",
+            "Design-Eng Critique"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “Post-Mortem Learning” is “Blameless review extracting systemic improvements after missed goals or incidents”.",
+          "skill": "concept",
+          "topic": "Post-Mortem Learning",
+          "objective": "Distinguish Post-Mortem Learning from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "dc38b97c7144a8cd-10",
+          "prompt": "A portfolio case study shows only final polished mockups without explaining user research or trade-offs. Which option fits?",
+          "options": [
+            "Post-Launch Telemetry",
+            "Launch Readiness Review",
+            "Design-Eng Critique",
+            "Post-Mortem Learning"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “Launch Readiness Review” is “Cross-functional go/no-go check verifying product QA, telemetry, docs, and rollback plans”.",
+          "skill": "application",
+          "topic": "Launch Readiness Review",
+          "objective": "Identify when to apply Launch Readiness Review in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "dc38b97c7144a8cd-11",
+          "prompt": "Two hours after launch, checkout latency spikes; the team has no pre-agreed revert threshold. Which option fits?",
+          "options": [
+            "Case Study Narrative",
+            "Post-Mortem Learning",
+            "Post-Launch Telemetry",
+            "Launch Readiness Review"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “Post-Launch Telemetry” is “Monitoring adoption, errors, and retention immediately after release to guide iteration”.",
+          "skill": "application",
+          "topic": "Post-Launch Telemetry",
+          "objective": "Identify when to apply Post-Launch Telemetry in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "dc38b97c7144a8cd-12",
+          "prompt": "Designers and PMs walk into an interview unable to quantify what changed after their feature shipped. Which option fits?",
+          "options": [
+            "Design-Eng Critique",
+            "Launch Readiness Review",
+            "Post-Launch Telemetry",
+            "Case Study Narrative"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “Case Study Narrative” is “Structuring portfolio work around problem, constraints, trade-offs, outcome, and learnings”.",
+          "skill": "application",
+          "topic": "Case Study Narrative",
+          "objective": "Identify when to apply Case Study Narrative in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "dc38b97c7144a8cd-13",
+          "prompt": "Before toggling a feature flag to 100%, engineering, design, and support review open blockers. Which option fits?",
+          "options": [
+            "Design-Eng Critique",
+            "Post-Mortem Learning",
+            "Post-Launch Telemetry",
+            "Case Study Narrative"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “Design-Eng Critique” is “Constructive review evaluating feasibility, edge cases, accessibility, and user impact”.",
+          "skill": "application",
+          "topic": "Design-Eng Critique",
+          "objective": "Identify when to apply Design-Eng Critique in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "dc38b97c7144a8cd-14",
+          "prompt": "A launch finishes on time, yet nobody checks Week-1 funnel metrics to plan V1.1 fixes. Which option fits?",
+          "options": [
+            "Launch Readiness Review",
+            "Post-Mortem Learning",
+            "Case Study Narrative",
+            "Design-Eng Critique"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “Post-Mortem Learning” is “Blameless review extracting systemic improvements after missed goals or incidents”.",
+          "skill": "application",
+          "topic": "Post-Mortem Learning",
+          "objective": "Identify when to apply Post-Mortem Learning in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "dc38b97c7144a8cd-15",
+          "prompt": "Discovery, metrics, PRD prioritization, and design systems converge in launch readiness. Which option fits?",
+          "options": [
+            "Rollback Criteria",
+            "Iteration Backlog",
+            "Portfolio Metrics Impact",
+            "Cross-Track Synthesis"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “Portfolio Metrics Impact” is “Quantifying product decisions using before/after conversion, task time, or error drops”.",
+          "skill": "scenario",
+          "topic": "Portfolio Metrics Impact",
+          "objective": "Identify when to apply Portfolio Metrics Impact in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "dc38b97c7144a8cd-16",
+          "prompt": "Guardrail metrics defined during experimentation become live rollback criteria. Which option fits?",
+          "options": [
+            "Stakeholder Alignment Brief",
+            "Cross-Track Synthesis",
+            "Portfolio Metrics Impact",
+            "Rollback Criteria"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “Rollback Criteria” is “Pre-agreed thresholds triggering immediate feature flag disablement after release”.",
+          "skill": "scenario",
+          "topic": "Rollback Criteria",
+          "objective": "Identify when to apply Rollback Criteria in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "dc38b97c7144a8cd-17",
+          "prompt": "Usability testing evidence strengthens portfolio impact claims. Which option fits?",
+          "options": [
+            "Stakeholder Alignment Brief",
+            "Iteration Backlog",
+            "Portfolio Metrics Impact",
+            "Rollback Criteria"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “Stakeholder Alignment Brief” is “Concise summary aligning leadership on scope, risks, owners, and decision milestones”.",
+          "skill": "scenario",
+          "topic": "Stakeholder Alignment Brief",
+          "objective": "Identify when to apply Stakeholder Alignment Brief in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "dc38b97c7144a8cd-18",
+          "prompt": "Handoff specs and edge states reduce late-stage launch defects. Which option fits?",
+          "options": [
+            "Cross-Track Synthesis",
+            "Iteration Backlog",
+            "Rollback Criteria",
+            "Stakeholder Alignment Brief"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “Iteration Backlog” is “Prioritized post-V1 improvements surfaced from live user feedback and telemetry”.",
+          "skill": "scenario",
+          "topic": "Iteration Backlog",
+          "objective": "Identify when to apply Iteration Backlog in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "dc38b97c7144a8cd-19",
+          "prompt": "In a final product interview, what elevates a PM/Design capstone presentation above showing polished screens?",
+          "options": [
+            "Listing every Figma plugin and font family used during visual polish",
+            "Framing the user problem, quantified trade-offs, validation evidence, and post-launch metric outcomes",
+            "Presenting every rejected brainstorm sketch without summarizing the final decision"
+          ],
+          "correctIndex": 1,
+          "explanation": "Hiring panels look for structured reasoning linking discovery evidence, constraints, trade-offs, and measurable impact.",
+          "skill": "advanced",
+          "topic": "Launch Governance",
+          "objective": "Apply Launch Governance in a new situation and justify the result.",
+          "draft": true,
+          "difficulty": "advanced"
+        },
+        {
+          "id": "dc38b97c7144a8cd-20",
+          "prompt": "During critique, reviewers focus on personal taste rather than user tasks and constraints.",
+          "options": [
+            "A post-launch incident happened because monitoring alerts were missing; the team runs a blameless review.",
+            "A candidate connects discovery insights, PRD scope, and Figma system constraints in one story.",
+            "An executive asks for a one-page update summarizing risks, owners, and next milestones."
+          ],
+          "correctIndex": 2,
+          "explanation": "Customer support flags three confusing error messages during the first 48 hours of release.",
+          "skill": "advanced",
+          "topic": "Portfolio & Case Defense",
+          "objective": "Apply Portfolio & Case Defense in a new situation and justify the result.",
+          "draft": true,
+          "difficulty": "advanced"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2714 @@
+{
+  "schemaVersion": 1,
+  "code": "PL-CYB-201",
+  "slug": "cyber-security-ethical-hacking",
+  "category": "Science",
+  "title": "Cyber Security and Ethical Hacking",
+  "summary": "A 14-milestone, 52-class security flagship covering lab foundations, Linux/networking, OWASP web security, penetration testing, SOC/IR, cloud/DevSecOps, agentic AI security, GRC and a final defense engagement.",
+  "language": "English",
+  "totalHours": 104,
+  "isPublished": false,
+  "hasDualTrack": false,
+  "maxPlaybackSpeed": 2,
+  "dripHourLocal": 21,
+  "enabledPlugins": [
+    "monaco",
+    "excalidraw"
+  ],
+  "roadmapMetadata": {
+    "video_sourcing_policy": "quality-first-hi-en-bn"
+  },
+  "missions": [
+    {
+      "title": "Milestone 01 — Cyber Basics, Law and Lab Setup",
+      "trackKey": "shared",
+      "isBonusReward": false
+    },
+    {
+      "title": "Milestone 02 — Linux and Networking",
+      "trackKey": "shared",
+      "isBonusReward": false
+    },
+    {
+      "title": "Milestone 03 — OS, Databases, Cloud and VPS",
+      "trackKey": "shared",
+      "isBonusReward": false
+    },
+    {
+      "title": "Milestone 04 — Python, Bash and SQL",
+      "trackKey": "shared",
+      "isBonusReward": false
+    },
+    {
+      "title": "Milestone 05 — Network Security and Vulnerability Assessment",
+      "trackKey": "shared",
+      "isBonusReward": false
+    },
+    {
+      "title": "Milestone 06 — Web Application Security (OWASP Top 10)",
+      "trackKey": "shared",
+      "isBonusReward": false
+    },
+    {
+      "title": "Milestone 07 — Recon and Bug Bounty",
+      "trackKey": "shared",
+      "isBonusReward": false
+    },
+    {
+      "title": "Milestone 08 — Penetration Testing and VAPT Reporting",
+      "trackKey": "shared",
+      "isBonusReward": false
+    },
+    {
+      "title": "Milestone 09 — SOC, SIEM and EDR",
+      "trackKey": "shared",
+      "isBonusReward": false
+    },
+    {
+      "title": "Milestone 10 — Incident Response and Purple Team",
+      "trackKey": "shared",
+      "isBonusReward": false
+    },
+    {
+      "title": "Milestone 11 — Cloud Security and DevSecOps",
+      "trackKey": "shared",
+      "isBonusReward": false
+    },
+    {
+      "title": "Milestone 12 — AI and Agentic AI Security",
+      "trackKey": "shared",
+      "isBonusReward": false
+    },
+    {
+      "title": "Milestone 13 — GRC, Frameworks and Career Prep",
+      "trackKey": "shared",
+      "isBonusReward": false
+    },
+    {
+      "title": "Milestone 14 — Capstone and Demo Day",
+      "trackKey": "shared",
+      "isBonusReward": false
+    }
+  ],
+  "modules": [
+    {
+      "orderIndex": 1,
+      "title": "Cyber Basics, Law and Lab Setup",
+      "mission": "Milestone 01 — Cyber Basics, Law and Lab Setup",
+      "isCareerPrep": false,
+      "learningObjectives": [
+        "Understand threat actors, security roles, cyber law and ethical rules of engagement.",
+        "Build an isolated virtual security lab and produce a threat-modeling brief."
+      ],
+      "items": [
+        {
+          "key": "m01-i01-class-01-threats-roles-and-law",
+          "orderIndex": 1,
+          "itemType": "class",
+          "title": "Class 01: Threats, Roles and Law",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Threat actors, attack surfaces & the CIA triad",
+            "Security roles: SOC, pentest, GRC, cloud & AppSec",
+            "Attack lifecycle and kill-chain fundamentals",
+            "Cyber law, privacy obligations & ethical boundaries",
+            "Rules of engagement & authorization scope",
+            "Responsible disclosure & evidence handling",
+            "Security lab safety and isolation principles"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 01: Threats, Roles and Law establishes why Threat actors, attack surfaces & the CIA triad and Security roles: SOC, pentest, GRC, cloud & AppSec matter in real professional work.",
+            "practicalConnection": "Every authorized security assessment starts with clear legal scope, ethics and understanding of adversaries.",
+            "applications": [
+              "Threat actors, attack surfaces & the CIA triad in production or applied projects",
+              "Security roles: SOC, pentest, GRC, cloud & AppSec in production or applied projects",
+              "Attack lifecycle and kill-chain fundamentals in production or applied projects"
+            ],
+            "outcome": "Explain core threat concepts, security roles, cyber law and authorized engagement boundaries."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m01-i02-class-02-lab-setup-and-ai-basics",
+          "orderIndex": 2,
+          "itemType": "class",
+          "title": "Class 02: Lab Setup and AI Basics",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Hypervisors, virtual machines & snapshots",
+            "Kali Linux, Ubuntu Server and Windows VM setup",
+            "Isolated host-only/NAT lab networks",
+            "Safe AI assistant use for security learning",
+            "Documentation, note-taking & lab inventory",
+            "Threat modeling basics for lab targets",
+            "Ethical guardrails for offensive tooling"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 02: Lab Setup and AI Basics establishes why Hypervisors, virtual machines & snapshots and Kali Linux, Ubuntu Server and Windows VM setup matter in real professional work.",
+            "practicalConnection": "A reproducible isolated lab lets you practice offensive and defensive techniques safely without touching real systems.",
+            "applications": [
+              "Hypervisors, virtual machines & snapshots in production or applied projects",
+              "Kali Linux, Ubuntu Server and Windows VM setup in production or applied projects",
+              "Isolated host-only/NAT lab networks in production or applied projects"
+            ],
+            "outcome": "Provision a virtualized security lab and write a scoped rules-of-engagement and threat-modeling brief."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m01-i03-assignment-01-virtualized-security-lab-setup-rules-of-engagement",
+          "orderIndex": 3,
+          "itemType": "assignment",
+          "title": "Assignment 01: Virtualized Security Lab Setup, Rules of Engagement & Threat Modeling Brief",
+          "targetDurationMinutes": 30,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Build an isolated virtual lab with at least two attacker/target VMs and snapshots, then write a rules-of-engagement document and threat-modeling brief for a sample organization. Submit topology diagram, configuration notes and screenshots.",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "Build an isolated virtual lab with at least two attacker/target VMs and snapshots, then write a rules-of-engagement document and threat-modeling brief for a sample organization. Submit topology diagram, configuration notes and screenshots.",
+            "rubric": [
+              {
+                "criterion": "Isolated lab topology and snapshots",
+                "points": 25
+              },
+              {
+                "criterion": "Rules of engagement and authorization scope",
+                "points": 25
+              },
+              {
+                "criterion": "Threat model assets, actors and attack paths",
+                "points": 25
+              },
+              {
+                "criterion": "Clear documentation and safety controls",
+                "points": 25
+              }
+            ]
+          }
+        },
+        {
+          "key": "m01-i04-cyber-basics-law-and-lab-setup-checkpoint",
+          "orderIndex": 4,
+          "itemType": "quiz",
+          "title": "Cyber Basics, Law and Lab Setup checkpoint",
+          "targetDurationMinutes": 20,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        }
+      ]
+    },
+    {
+      "orderIndex": 2,
+      "title": "Linux and Networking",
+      "mission": "Milestone 02 — Linux and Networking",
+      "isCareerPrep": false,
+      "learningObjectives": [
+        "Operate Linux and Windows CLIs for security administration and forensics.",
+        "Analyze IP, DNS, TCP/UDP and TLS traffic with Wireshark."
+      ],
+      "items": [
+        {
+          "key": "m02-i01-class-03-linux-basics",
+          "orderIndex": 1,
+          "itemType": "class",
+          "title": "Class 03: Linux Basics",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Linux filesystem hierarchy & navigation",
+            "Users, groups & file permissions (chmod/chown)",
+            "Processes, services & systemd basics",
+            "Package management & software inventories",
+            "SSH configuration and key-based login",
+            "Log locations and basic system hardening",
+            "Command-line productivity and safe administration"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 03: Linux Basics establishes why Linux filesystem hierarchy & navigation and Users, groups & file permissions (chmod/chown) matter in real professional work.",
+            "practicalConnection": "Linux powers most servers, cloud workloads and security tools; command-line fluency is non-negotiable.",
+            "applications": [
+              "Linux filesystem hierarchy & navigation in production or applied projects",
+              "Users, groups & file permissions (chmod/chown) in production or applied projects",
+              "Processes, services & systemd basics in production or applied projects"
+            ],
+            "outcome": "Navigate, secure and administer a Linux system using core CLI tools and permissions."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m02-i02-class-04-text-tools-and-windows-cli",
+          "orderIndex": 2,
+          "itemType": "class",
+          "title": "Class 04: Text Tools and Windows CLI",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "grep, cut, sort, uniq & tr pipelines",
+            "awk and sed for log extraction",
+            "Regular expressions for security patterns",
+            "Windows CMD and PowerShell fundamentals",
+            "Windows services, users and event logs",
+            "PowerShell scripting for inventory checks",
+            "Windows CLI hardening and audit basics"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 04: Text Tools and Windows CLI establishes why grep, cut, sort, uniq & tr pipelines and awk and sed for log extraction matter in real professional work.",
+            "practicalConnection": "Analysts parse gigabytes of logs with text pipelines and audit Windows hosts via native CLI tooling.",
+            "applications": [
+              "grep, cut, sort, uniq & tr pipelines in production or applied projects",
+              "awk and sed for log extraction in production or applied projects",
+              "Regular expressions for security patterns in production or applied projects"
+            ],
+            "outcome": "Process security logs with Bash text tools and audit Windows configuration from PowerShell/CMD."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m02-i03-assignment-02-linux-permissions-bash-text-processing-forensics-w",
+          "orderIndex": 3,
+          "itemType": "assignment",
+          "title": "Assignment 02: Linux Permissions, Bash Text-Processing Forensics & Windows CLI Hardening Lab",
+          "targetDurationMinutes": 30,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Harden a Linux host's permissions and users, extract indicators from sample logs using grep/awk/sed pipelines, and audit a Windows host with PowerShell/CMD. Submit command history, findings and hardening checklist.",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "Harden a Linux host's permissions and users, extract indicators from sample logs using grep/awk/sed pipelines, and audit a Windows host with PowerShell/CMD. Submit command history, findings and hardening checklist.",
+            "rubric": [
+              {
+                "criterion": "Linux users, permissions and least privilege",
+                "points": 25
+              },
+              {
+                "criterion": "Bash text-processing evidence extraction",
+                "points": 25
+              },
+              {
+                "criterion": "Windows CLI audit and hardening steps",
+                "points": 25
+              },
+              {
+                "criterion": "Clear findings and reproducible commands",
+                "points": 25
+              }
+            ]
+          }
+        },
+        {
+          "key": "m02-i04-class-05-networking-models-ip-and-dns",
+          "orderIndex": 4,
+          "itemType": "class",
+          "title": "Class 05: Networking Models, IP and DNS",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "OSI and TCP/IP networking models",
+            "IPv4/IPv6 addressing, subnetting & CIDR",
+            "Ports, protocols and common services",
+            "Routing, gateways and NAT basics",
+            "DNS resolution, record types & zones",
+            "ARP, MAC addresses and local network discovery",
+            "Network troubleshooting with ping, traceroute & ss"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 05: Networking Models, IP and DNS establishes why OSI and TCP/IP networking models and IPv4/IPv6 addressing, subnetting & CIDR matter in real professional work.",
+            "practicalConnection": "Accurate subnetting and DNS understanding are required to map networks and spot misconfigurations.",
+            "applications": [
+              "OSI and TCP/IP networking models in production or applied projects",
+              "IPv4/IPv6 addressing, subnetting & CIDR in production or applied projects",
+              "Ports, protocols and common services in production or applied projects"
+            ],
+            "outcome": "Calculate subnets, trace DNS resolution and explain packet flow across a network."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m02-i05-class-06-http-tls-and-packets",
+          "orderIndex": 5,
+          "itemType": "class",
+          "title": "Class 06: HTTP, TLS and Packets",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "HTTP methods, status codes & headers",
+            "Cookies, sessions and same-origin policy",
+            "TLS handshake, certificates and cipher suites",
+            "TCP handshake, flags & connection lifecycle",
+            "UDP and common transport-layer protocols",
+            "Wireshark capture filters and display filters",
+            "PCAP analysis for credentials, DNS and TLS metadata"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 06: HTTP, TLS and Packets establishes why HTTP methods, status codes & headers and Cookies, sessions and same-origin policy matter in real professional work.",
+            "practicalConnection": "Packet-level evidence confirms what really happened on the wire during an incident or assessment.",
+            "applications": [
+              "HTTP methods, status codes & headers in production or applied projects",
+              "Cookies, sessions and same-origin policy in production or applied projects",
+              "TLS handshake, certificates and cipher suites in production or applied projects"
+            ],
+            "outcome": "Capture and analyze traffic in Wireshark while auditing HTTP, DNS and TLS behavior."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m02-i06-assignment-03-wireshark-packet-capture-subnetting-dns-enumeratio",
+          "orderIndex": 6,
+          "itemType": "assignment",
+          "title": "Assignment 03: Wireshark Packet Capture, Subnetting, DNS Enumeration & TLS Handshake Audit",
+          "targetDurationMinutes": 30,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Capture and analyze live lab traffic in Wireshark, solve subnetting exercises, enumerate DNS records for a test domain and audit a TLS handshake/certificate chain. Submit PCAP, filters, answers and findings.",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "Capture and analyze live lab traffic in Wireshark, solve subnetting exercises, enumerate DNS records for a test domain and audit a TLS handshake/certificate chain. Submit PCAP, filters, answers and findings.",
+            "rubric": [
+              {
+                "criterion": "Subnetting and IP addressing accuracy",
+                "points": 25
+              },
+              {
+                "criterion": "Wireshark filtering and packet interpretation",
+                "points": 25
+              },
+              {
+                "criterion": "DNS enumeration and TLS certificate analysis",
+                "points": 25
+              },
+              {
+                "criterion": "Evidence-backed reporting",
+                "points": 25
+              }
+            ]
+          }
+        },
+        {
+          "key": "m02-i07-linux-and-networking-checkpoint",
+          "orderIndex": 7,
+          "itemType": "quiz",
+          "title": "Linux and Networking checkpoint",
+          "targetDurationMinutes": 20,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        }
+      ]
+    },
+    {
+      "orderIndex": 3,
+      "title": "OS, Databases, Cloud and VPS",
+      "mission": "Milestone 03 — OS, Databases, Cloud and VPS",
+      "isCareerPrep": false,
+      "learningObjectives": [
+        "Harden operating systems, database privileges and cloud/VPS infrastructure.",
+        "Provision a secure VPS with SSH keys, firewall rules and backups."
+      ],
+      "items": [
+        {
+          "key": "m03-i01-class-07-operating-systems-and-databases",
+          "orderIndex": 1,
+          "itemType": "class",
+          "title": "Class 07: Operating Systems and Databases",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Operating system architecture & hardening basics",
+            "Authentication, accounts, sudo and privilege boundaries",
+            "Database management systems & relational concepts",
+            "Database users, roles and least-privilege grants",
+            "Backup, restore and encryption fundamentals",
+            "Common OS and database misconfigurations",
+            "Audit logging for host and database activity"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 07: Operating Systems and Databases establishes why Operating system architecture & hardening basics and Authentication, accounts, sudo and privilege boundaries matter in real professional work.",
+            "practicalConnection": "Misconfigured OS accounts and over-privileged database users are common entry points in breaches.",
+            "applications": [
+              "Operating system architecture & hardening basics in production or applied projects",
+              "Authentication, accounts, sudo and privilege boundaries in production or applied projects",
+              "Database management systems & relational concepts in production or applied projects"
+            ],
+            "outcome": "Audit OS and database privileges and apply baseline hardening controls."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m03-i02-class-08-cloud-and-vps",
+          "orderIndex": 2,
+          "itemType": "class",
+          "title": "Class 08: Cloud and VPS",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Cloud service models: IaaS, PaaS, SaaS & shared responsibility",
+            "VPS provisioning and initial host hardening",
+            "SSH key management and disabling password login",
+            "Firewall configuration with UFW/iptables",
+            "Reverse proxy, TLS certificates and secure headers",
+            "Backups, snapshots and restore testing",
+            "Monitoring, patching and least-privilege access"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 08: Cloud and VPS establishes why Cloud service models: IaaS, PaaS, SaaS & shared responsibility and VPS provisioning and initial host hardening matter in real professional work.",
+            "practicalConnection": "Self-hosted VPS and cloud workloads must be hardened at provisioning time before exposure to the internet.",
+            "applications": [
+              "Cloud service models: IaaS, PaaS, SaaS & shared responsibility in production or applied projects",
+              "VPS provisioning and initial host hardening in production or applied projects",
+              "SSH key management and disabling password login in production or applied projects"
+            ],
+            "outcome": "Provision and harden a Linux VPS with SSH keys, firewall rules, TLS and database privilege review."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m03-i03-assignment-04-hardened-linux-vps-provisioning-ssh-key-firewall-r",
+          "orderIndex": 3,
+          "itemType": "assignment",
+          "title": "Assignment 04: Hardened Linux VPS Provisioning, SSH Key/Firewall Rules & Database Privilege Audit",
+          "targetDurationMinutes": 30,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Provision a Linux VPS (or lab VM), configure key-only SSH, firewall/UFW rules, TLS reverse proxy and backups, then audit database users/grants. Submit configuration files, verification commands and remediation notes.",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "Provision a Linux VPS (or lab VM), configure key-only SSH, firewall/UFW rules, TLS reverse proxy and backups, then audit database users/grants. Submit configuration files, verification commands and remediation notes.",
+            "rubric": [
+              {
+                "criterion": "SSH key and account hardening",
+                "points": 25
+              },
+              {
+                "criterion": "Firewall and exposed-service minimization",
+                "points": 25
+              },
+              {
+                "criterion": "Database privilege audit and remediation",
+                "points": 25
+              },
+              {
+                "criterion": "Backup/TLS configuration evidence",
+                "points": 25
+              }
+            ]
+          }
+        },
+        {
+          "key": "m03-i04-os-databases-cloud-and-vps-checkpoint",
+          "orderIndex": 4,
+          "itemType": "quiz",
+          "title": "OS, Databases, Cloud and VPS checkpoint",
+          "targetDurationMinutes": 20,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        }
+      ]
+    },
+    {
+      "orderIndex": 4,
+      "title": "Python, Bash and SQL",
+      "mission": "Milestone 04 — Python, Bash and SQL",
+      "isCareerPrep": false,
+      "learningObjectives": [
+        "Write Python and Bash tools for network scanning and log analysis.",
+        "Investigate security incidents with targeted SQL queries."
+      ],
+      "items": [
+        {
+          "key": "m04-i01-class-09-python-basics",
+          "orderIndex": 1,
+          "itemType": "class",
+          "title": "Class 09: Python Basics",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Python syntax, variables and data types",
+            "Control flow, loops and functions",
+            "Lists, dictionaries, tuples and sets",
+            "Modules, packages and virtual environments",
+            "File I/O and exception handling",
+            "Working with JSON, CSV and APIs",
+            "Writing readable, reusable security scripts"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 09: Python Basics establishes why Python syntax, variables and data types and Control flow, loops and functions matter in real professional work.",
+            "practicalConnection": "Python is the default language for automation, exploit tooling and security data processing.",
+            "applications": [
+              "Python syntax, variables and data types in production or applied projects",
+              "Control flow, loops and functions in production or applied projects",
+              "Lists, dictionaries, tuples and sets in production or applied projects"
+            ],
+            "outcome": "Write reusable Python scripts for file processing, API calls and security automation."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m04-i02-class-10-python-for-networks",
+          "orderIndex": 2,
+          "itemType": "class",
+          "title": "Class 10: Python for Networks",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Sockets, TCP/UDP clients and servers",
+            "Port scanning logic and concurrency with threads",
+            "Banner grabbing and service fingerprinting",
+            "HTTP requests, sessions and headers",
+            "Parsing responses and handling timeouts",
+            "Rate limiting, logging and safe scanning",
+            "Structuring a reusable scanner CLI"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 10: Python for Networks establishes why Sockets, TCP/UDP clients and servers and Port scanning logic and concurrency with threads matter in real professional work.",
+            "practicalConnection": "Custom Python tooling lets analysts automate repeatable network discovery and validation checks.",
+            "applications": [
+              "Sockets, TCP/UDP clients and servers in production or applied projects",
+              "Port scanning logic and concurrency with threads in production or applied projects",
+              "Banner grabbing and service fingerprinting in production or applied projects"
+            ],
+            "outcome": "Build a threaded Python network scanner with banner capture, logging and safe timeouts."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m04-i03-assignment-05-multi-threaded-python-network-port-banner-scanner",
+          "orderIndex": 3,
+          "itemType": "assignment",
+          "title": "Assignment 05: Multi-Threaded Python Network Port & Banner Scanner",
+          "targetDurationMinutes": 30,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Build a Python CLI scanner using sockets and threading that scans a scoped lab subnet, grabs service banners, handles timeouts and writes structured JSON results. Include usage docs and rate-limit safeguards.",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "Build a Python CLI scanner using sockets and threading that scans a scoped lab subnet, grabs service banners, handles timeouts and writes structured JSON results. Include usage docs and rate-limit safeguards.",
+            "rubric": [
+              {
+                "criterion": "Socket and threading correctness",
+                "points": 25
+              },
+              {
+                "criterion": "Banner grabbing and timeout handling",
+                "points": 25
+              },
+              {
+                "criterion": "Structured output and logging",
+                "points": 25
+              },
+              {
+                "criterion": "Safe scoped usage and documentation",
+                "points": 25
+              }
+            ]
+          }
+        },
+        {
+          "key": "m04-i04-class-11-bash-and-logs",
+          "orderIndex": 4,
+          "itemType": "class",
+          "title": "Class 11: Bash and Logs",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Bash variables, loops and conditionals",
+            "Pipelines for log filtering and aggregation",
+            "awk/sed/grep for authentication logs",
+            "Timestamp parsing and failed-login detection",
+            "Cron jobs and scheduled security checks",
+            "Script error handling and safe quoting",
+            "Reporting suspicious patterns from text logs"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 11: Bash and Logs establishes why Bash variables, loops and conditionals and Pipelines for log filtering and aggregation matter in real professional work.",
+            "practicalConnection": "Most Linux incidents leave evidence in auth and system logs that Bash pipelines can triage quickly.",
+            "applications": [
+              "Bash variables, loops and conditionals in production or applied projects",
+              "Pipelines for log filtering and aggregation in production or applied projects",
+              "awk/sed/grep for authentication logs in production or applied projects"
+            ],
+            "outcome": "Automate auth-log anomaly parsing and summary reporting with Bash."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m04-i05-class-12-sql-for-analysts",
+          "orderIndex": 5,
+          "itemType": "class",
+          "title": "Class 12: SQL for Analysts",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "SELECT, WHERE, ORDER BY and LIMIT",
+            "Joins across users, events and assets",
+            "GROUP BY, HAVING and aggregations",
+            "Subqueries and CTEs for investigations",
+            "Date/time filtering for incident windows",
+            "Identifying anomalies and suspicious sequences",
+            "Read-only investigation safety practices"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 12: SQL for Analysts establishes why SELECT, WHERE, ORDER BY and LIMIT and Joins across users, events and assets matter in real professional work.",
+            "practicalConnection": "Security analysts query SIEM and application databases to reconstruct timeline and scope of incidents.",
+            "applications": [
+              "SELECT, WHERE, ORDER BY and LIMIT in production or applied projects",
+              "Joins across users, events and assets in production or applied projects",
+              "GROUP BY, HAVING and aggregations in production or applied projects"
+            ],
+            "outcome": "Write read-only SQL investigation queries to trace suspicious activity across related tables."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m04-i06-assignment-06-automated-bash-auth-log-anomaly-parser-sql-inciden",
+          "orderIndex": 6,
+          "itemType": "assignment",
+          "title": "Assignment 06: Automated Bash Auth-Log Anomaly Parser & SQL Incident Investigation Queries",
+          "targetDurationMinutes": 30,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Create a Bash parser that summarizes failed logins, source IP frequency and suspicious time windows from sample auth logs, then write SQL queries that investigate a simulated incident across tables. Submit scripts, query outputs and findings.",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "Create a Bash parser that summarizes failed logins, source IP frequency and suspicious time windows from sample auth logs, then write SQL queries that investigate a simulated incident across tables. Submit scripts, query outputs and findings.",
+            "rubric": [
+              {
+                "criterion": "Bash parsing accuracy and edge-case handling",
+                "points": 25
+              },
+              {
+                "criterion": "SQL joins, aggregations and timeline reconstruction",
+                "points": 25
+              },
+              {
+                "criterion": "Incident findings supported by evidence",
+                "points": 25
+              },
+              {
+                "criterion": "Readable reproducible scripts and queries",
+                "points": 25
+              }
+            ]
+          }
+        },
+        {
+          "key": "m04-i07-foundation-quiz-90-gate",
+          "orderIndex": 7,
+          "itemType": "quiz",
+          "title": "Foundation Quiz (90% Gate)",
+          "targetDurationMinutes": 20,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        }
+      ]
+    },
+    {
+      "orderIndex": 5,
+      "title": "Network Security and Vulnerability Assessment",
+      "mission": "Milestone 05 — Network Security and Vulnerability Assessment",
+      "isCareerPrep": false,
+      "learningObjectives": [
+        "Harden networks and validate controls through authorized scanning.",
+        "Score and prioritize findings using CVSS v3.1 and risk matrices."
+      ],
+      "items": [
+        {
+          "key": "m05-i01-class-13-network-defences",
+          "orderIndex": 1,
+          "itemType": "class",
+          "title": "Class 13: Network Defences",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Network segmentation and zones",
+            "Firewalls, ACLs and egress filtering",
+            "IDS/IPS placement and signature tuning",
+            "VPNs, remote access and MFA",
+            "Zero-trust network principles",
+            "Network monitoring and flow analysis",
+            "Defense-in-depth architecture"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 13: Network Defences establishes why Network segmentation and zones and Firewalls, ACLs and egress filtering matter in real professional work.",
+            "practicalConnection": "Segmentation and layered controls limit lateral movement when an endpoint is compromised.",
+            "applications": [
+              "Network segmentation and zones in production or applied projects",
+              "Firewalls, ACLs and egress filtering in production or applied projects",
+              "IDS/IPS placement and signature tuning in production or applied projects"
+            ],
+            "outcome": "Design and evaluate network defense layers and segmentation controls."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m05-i02-class-14-hardening-and-attacks",
+          "orderIndex": 2,
+          "itemType": "class",
+          "title": "Class 14: Hardening and Attacks",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Host and network hardening baselines",
+            "Firewall rule review and default-deny",
+            "Common network attacks: MITM, spoofing & DoS",
+            "Port/service enumeration and exposure risks",
+            "Credential sniffing and insecure protocols",
+            "Detection opportunities for network attacks",
+            "Hardening verification checklists"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 14: Hardening and Attacks establishes why Host and network hardening baselines and Firewall rule review and default-deny matter in real professional work.",
+            "practicalConnection": "Most network intrusions exploit weak defaults, flat networks and unpatched exposed services.",
+            "applications": [
+              "Host and network hardening baselines in production or applied projects",
+              "Firewall rule review and default-deny in production or applied projects",
+              "Common network attacks: MITM, spoofing & DoS in production or applied projects"
+            ],
+            "outcome": "Identify common network attacks and verify hardening controls against baseline checklists."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m05-i03-class-15-scanning",
+          "orderIndex": 3,
+          "itemType": "class",
+          "title": "Class 15: Scanning",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Nmap host discovery and port scanning",
+            "Service/version detection and OS fingerprinting",
+            "NSE scripts for safe enumeration",
+            "OpenVAS/Greenbone vulnerability scanning",
+            "Authenticated vs unauthenticated scans",
+            "False positives and scan verification",
+            "Documenting scope, timing and evidence"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 15: Scanning establishes why Nmap host discovery and port scanning and Service/version detection and OS fingerprinting matter in real professional work.",
+            "practicalConnection": "Authorized scanning turns unknown exposure into a verified, prioritised inventory of weaknesses.",
+            "applications": [
+              "Nmap host discovery and port scanning in production or applied projects",
+              "Service/version detection and OS fingerprinting in production or applied projects",
+              "NSE scripts for safe enumeration in production or applied projects"
+            ],
+            "outcome": "Run scoped Nmap/OpenVAS scans and verify findings with clear evidence."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m05-i04-class-16-scoring-and-findings",
+          "orderIndex": 4,
+          "itemType": "class",
+          "title": "Class 16: Scoring and Findings",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "CVSS v3.1 base, temporal & environmental metrics",
+            "CWE mapping and vulnerability classification",
+            "Risk matrices and business impact",
+            "Severity prioritization and exploitability",
+            "Evidence capture and reproduction steps",
+            "Remediation recommendations",
+            "Writing clear vulnerability findings"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 16: Scoring and Findings establishes why CVSS v3.1 base, temporal & environmental metrics and CWE mapping and vulnerability classification matter in real professional work.",
+            "practicalConnection": "Consistent scoring and clear evidence help clients understand which risks to fix first.",
+            "applications": [
+              "CVSS v3.1 base, temporal & environmental metrics in production or applied projects",
+              "CWE mapping and vulnerability classification in production or applied projects",
+              "Risk matrices and business impact in production or applied projects"
+            ],
+            "outcome": "Score findings with CVSS v3.1 and produce a prioritized risk register."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m05-i05-assignment-07-network-hardening-firewall-audit-nmap-openvas-scan",
+          "orderIndex": 5,
+          "itemType": "assignment",
+          "title": "Assignment 07: Network Hardening, Firewall Audit, Nmap/OpenVAS Scan & CVSS v3.1 Risk Matrix",
+          "targetDurationMinutes": 30,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Harden a lab network host, audit firewall rules, run scoped Nmap and OpenVAS scans, verify findings, score them with CVSS v3.1 and build a risk matrix. Submit scan reports, evidence and remediation plan.",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "Harden a lab network host, audit firewall rules, run scoped Nmap and OpenVAS scans, verify findings, score them with CVSS v3.1 and build a risk matrix. Submit scan reports, evidence and remediation plan.",
+            "rubric": [
+              {
+                "criterion": "Firewall baseline and hardening correctness",
+                "points": 25
+              },
+              {
+                "criterion": "Nmap/OpenVAS scan scope and verification",
+                "points": 25
+              },
+              {
+                "criterion": "CVSS v3.1 scoring accuracy",
+                "points": 25
+              },
+              {
+                "criterion": "Prioritized risk matrix and remediation quality",
+                "points": 25
+              }
+            ]
+          }
+        },
+        {
+          "key": "m05-i06-network-security-and-vulnerability-assessment-checkpoint",
+          "orderIndex": 6,
+          "itemType": "quiz",
+          "title": "Network Security and Vulnerability Assessment checkpoint",
+          "targetDurationMinutes": 20,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        }
+      ]
+    },
+    {
+      "orderIndex": 6,
+      "title": "Web Application Security (OWASP Top 10)",
+      "mission": "Milestone 06 — Web Application Security (OWASP Top 10)",
+      "isCareerPrep": false,
+      "learningObjectives": [
+        "Exploit and remediate OWASP Top 10 web vulnerabilities in a lab.",
+        "Test APIs, authentication, access control and client-side security."
+      ],
+      "items": [
+        {
+          "key": "m06-i01-class-17-http-internals",
+          "orderIndex": 1,
+          "itemType": "class",
+          "title": "Class 17: HTTP Internals",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "HTTP request/response structure and methods",
+            "Headers, cookies, sessions and caching",
+            "Same-origin policy, CORS and proxies",
+            "URL encoding, parsing and parameter handling",
+            "Authentication vs authorization flows",
+            "Web server and framework attack surface",
+            "Proxy interception fundamentals"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 17: HTTP Internals establishes why HTTP request/response structure and methods and Headers, cookies, sessions and caching matter in real professional work.",
+            "practicalConnection": "Web vulnerabilities emerge from how servers and browsers interpret HTTP, headers and user input.",
+            "applications": [
+              "HTTP request/response structure and methods in production or applied projects",
+              "Headers, cookies, sessions and caching in production or applied projects",
+              "Same-origin policy, CORS and proxies in production or applied projects"
+            ],
+            "outcome": "Explain HTTP internals and map web application attack surfaces."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m06-i02-class-18-burp-suite-and-owasp",
+          "orderIndex": 2,
+          "itemType": "class",
+          "title": "Class 18: Burp Suite and OWASP",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Burp Suite proxy, scope and interception",
+            "Repeater, Intruder and decoder workflows",
+            "OWASP Top 10 overview and testing methodology",
+            "Mapping application functionality and roles",
+            "Safe evidence capture during testing",
+            "Common web misconfigurations",
+            "Reporting web findings"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 18: Burp Suite and OWASP establishes why Burp Suite proxy, scope and interception and Repeater, Intruder and decoder workflows matter in real professional work.",
+            "practicalConnection": "Burp Suite is the standard interception workbench for testing and verifying web security issues.",
+            "applications": [
+              "Burp Suite proxy, scope and interception in production or applied projects",
+              "Repeater, Intruder and decoder workflows in production or applied projects",
+              "OWASP Top 10 overview and testing methodology in production or applied projects"
+            ],
+            "outcome": "Configure Burp Suite and follow a structured OWASP Top 10 testing workflow."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m06-i03-class-19-sql-injection",
+          "orderIndex": 3,
+          "itemType": "class",
+          "title": "Class 19: SQL Injection",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "SQL injection root cause and data flow",
+            "Error-based, UNION-based and blind SQLi",
+            "Authentication bypass and data extraction",
+            "sqlmap usage against scoped lab targets",
+            "Impact assessment and evidence capture",
+            "Parameterized queries and prepared statements",
+            "Detecting and patching SQLi"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 19: SQL Injection establishes why SQL injection root cause and data flow and Error-based, UNION-based and blind SQLi matter in real professional work.",
+            "practicalConnection": "SQL injection can expose credentials and entire databases when user input reaches queries unsafely.",
+            "applications": [
+              "SQL injection root cause and data flow in production or applied projects",
+              "Error-based, UNION-based and blind SQLi in production or applied projects",
+              "Authentication bypass and data extraction in production or applied projects"
+            ],
+            "outcome": "Detect, exploit, document and patch SQL injection in a controlled lab."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m06-i04-class-20-command-injection-and-fixes",
+          "orderIndex": 4,
+          "itemType": "class",
+          "title": "Class 20: Command Injection and Fixes",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "OS command injection vectors",
+            "Blind and time-based command injection",
+            "Shell metacharacters and input handling",
+            "Command injection in web and API endpoints",
+            "Input validation, allowlists and safe APIs",
+            "Secure subprocess execution",
+            "Patch verification and regression tests"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 20: Command Injection and Fixes establishes why OS command injection vectors and Blind and time-based command injection matter in real professional work.",
+            "practicalConnection": "Command injection turns a simple input field into remote code execution on the server.",
+            "applications": [
+              "OS command injection vectors in production or applied projects",
+              "Blind and time-based command injection in production or applied projects",
+              "Shell metacharacters and input handling in production or applied projects"
+            ],
+            "outcome": "Exploit command injection in a lab and implement secure execution fixes."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m06-i05-assignment-08-burp-suite-http-interception-sqli-command-injectio",
+          "orderIndex": 5,
+          "itemType": "assignment",
+          "title": "Assignment 08: Burp Suite HTTP Interception, SQLi & Command Injection Exploitation + Parameterized Patch Lab",
+          "targetDurationMinutes": 30,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Using Burp Suite against authorized lab apps, capture requests, exploit SQL injection and OS command injection, document impact and evidence, then implement parameterized queries/secure execution patches and verify with regression tests.",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "Using Burp Suite against authorized lab apps, capture requests, exploit SQL injection and OS command injection, document impact and evidence, then implement parameterized queries/secure execution patches and verify with regression tests.",
+            "rubric": [
+              {
+                "criterion": "Burp interception and request analysis",
+                "points": 25
+              },
+              {
+                "criterion": "SQLi and command injection exploitation accuracy",
+                "points": 25
+              },
+              {
+                "criterion": "Impact assessment and reproducible evidence",
+                "points": 25
+              },
+              {
+                "criterion": "Parameterized/secure patches and verification",
+                "points": 25
+              }
+            ]
+          }
+        },
+        {
+          "key": "m06-i06-class-21-xss-csrf-csp",
+          "orderIndex": 6,
+          "itemType": "class",
+          "title": "Class 21: XSS, CSRF, CSP",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Reflected, stored and DOM-based XSS",
+            "Output encoding and input sanitization",
+            "CSRF mechanics, tokens and SameSite cookies",
+            "Content Security Policy (CSP) header design",
+            "Cookie flags and session protections",
+            "XSS exploitation in authorized labs",
+            "Defense-in-depth for browser-side attacks"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 21: XSS, CSRF, CSP establishes why Reflected, stored and DOM-based XSS and Output encoding and input sanitization matter in real professional work.",
+            "practicalConnection": "XSS and CSRF let attackers act as victims inside the browser, making output encoding and CSP critical.",
+            "applications": [
+              "Reflected, stored and DOM-based XSS in production or applied projects",
+              "Output encoding and input sanitization in production or applied projects",
+              "CSRF mechanics, tokens and SameSite cookies in production or applied projects"
+            ],
+            "outcome": "Demonstrate XSS/CSRF risks in a lab and harden responses with encoding, cookies and CSP."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m06-i07-class-22-javascript-analysis",
+          "orderIndex": 7,
+          "itemType": "class",
+          "title": "Class 22: JavaScript Analysis",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Reading minified and bundled JavaScript",
+            "Browser DevTools sources and network inspection",
+            "Source maps and hardcoded secret discovery",
+            "DOM sinks and client-side validation weaknesses",
+            "Authentication flow and token storage review",
+            "Prototype pollution and unsafe eval patterns",
+            "Client-side secure coding recommendations"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 22: JavaScript Analysis establishes why Reading minified and bundled JavaScript and Browser DevTools sources and network inspection matter in real professional work.",
+            "practicalConnection": "Client-side JavaScript often leaks API keys, endpoints and logic that expose server-side weaknesses.",
+            "applications": [
+              "Reading minified and bundled JavaScript in production or applied projects",
+              "Browser DevTools sources and network inspection in production or applied projects",
+              "Source maps and hardcoded secret discovery in production or applied projects"
+            ],
+            "outcome": "Analyze client-side JavaScript for secrets, DOM sinks and insecure auth/storage patterns."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m06-i08-assignment-09-xss-csrf-csp-header-hardening-client-side-js-secre",
+          "orderIndex": 8,
+          "itemType": "assignment",
+          "title": "Assignment 09: XSS, CSRF, CSP Header Hardening & Client-Side JS Secret Extraction Lab",
+          "targetDurationMinutes": 30,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Against an authorized lab app, demonstrate XSS and CSRF, inspect bundled JavaScript for secrets/DOM sinks, then add output encoding, CSRF tokens/cookie flags and a restrictive CSP with verification evidence.",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "Against an authorized lab app, demonstrate XSS and CSRF, inspect bundled JavaScript for secrets/DOM sinks, then add output encoding, CSRF tokens/cookie flags and a restrictive CSP with verification evidence.",
+            "rubric": [
+              {
+                "criterion": "XSS and CSRF reproduction accuracy",
+                "points": 25
+              },
+              {
+                "criterion": "JavaScript secret and sink analysis",
+                "points": 25
+              },
+              {
+                "criterion": "Encoding, cookie and CSP hardening",
+                "points": 25
+              },
+              {
+                "criterion": "Verification evidence and clear recommendations",
+                "points": 25
+              }
+            ]
+          }
+        },
+        {
+          "key": "m06-i09-class-23-broken-access-control-auth-and-idor",
+          "orderIndex": 9,
+          "itemType": "class",
+          "title": "Class 23: Broken Access Control, Auth and IDOR",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Access control models and common failures",
+            "Insecure Direct Object References (IDOR)",
+            "Horizontal and vertical privilege bypass",
+            "Authentication flaws and session fixation",
+            "JWT claim and signature mistakes",
+            "Server-side authorization enforcement",
+            "Access control test matrices"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 23: Broken Access Control, Auth and IDOR establishes why Access control models and common failures and Insecure Direct Object References (IDOR) matter in real professional work.",
+            "practicalConnection": "Broken access control is a top web risk because client-side checks alone never protect another user's data.",
+            "applications": [
+              "Access control models and common failures in production or applied projects",
+              "Insecure Direct Object References (IDOR) in production or applied projects",
+              "Horizontal and vertical privilege bypass in production or applied projects"
+            ],
+            "outcome": "Find authorization bypasses like IDOR and design server-side RBAC enforcement."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m06-i10-class-24-ssrf-file-upload-and-deserialization",
+          "orderIndex": 10,
+          "itemType": "class",
+          "title": "Class 24: SSRF, File Upload and Deserialization",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Server-Side Request Forgery (SSRF) mechanics",
+            "Cloud metadata endpoints and internal services",
+            "SSRF defense: allowlists, egress and redirects",
+            "File upload bypass and content validation",
+            "Stored payloads and uploaded-file execution",
+            "Insecure deserialization risks",
+            "Secure parsers, sandboxing and upload storage"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 24: SSRF, File Upload and Deserialization establishes why Server-Side Request Forgery (SSRF) mechanics and Cloud metadata endpoints and internal services matter in real professional work.",
+            "practicalConnection": "SSRF and unsafe upload/deserialization bugs often bypass perimeter controls and hit internal services.",
+            "applications": [
+              "Server-Side Request Forgery (SSRF) mechanics in production or applied projects",
+              "Cloud metadata endpoints and internal services in production or applied projects",
+              "SSRF defense: allowlists, egress and redirects in production or applied projects"
+            ],
+            "outcome": "Test and mitigate SSRF, insecure uploads and deserialization in lab applications."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m06-i11-class-25-api-security-jwt-and-rate-limit-attacks",
+          "orderIndex": 11,
+          "itemType": "class",
+          "title": "Class 25: API Security, JWT and Rate-Limit Attacks",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "REST and GraphQL API attack surfaces",
+            "API authentication: keys, OAuth and JWT",
+            "JWT alg confusion, weak secrets and claim abuse",
+            "Mass assignment and object exposure",
+            "Rate-limit and brute-force bypass techniques",
+            "IDOR and enumeration in APIs",
+            "API gateway, schema validation and monitoring"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 25: API Security, JWT and Rate-Limit Attacks establishes why REST and GraphQL API attack surfaces and API authentication: keys, OAuth and JWT matter in real professional work.",
+            "practicalConnection": "APIs are the primary data access layer of modern apps, and weak JWT or rate-limit logic exposes them directly.",
+            "applications": [
+              "REST and GraphQL API attack surfaces in production or applied projects",
+              "API authentication: keys, OAuth and JWT in production or applied projects",
+              "JWT alg confusion, weak secrets and claim abuse in production or applied projects"
+            ],
+            "outcome": "Audit and exploit common API/JWT/rate-limit weaknesses and recommend hardening controls."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m06-i12-class-26-owasp-patch-verification-and-secure-code-review",
+          "orderIndex": 12,
+          "itemType": "class",
+          "title": "Class 26: OWASP Patch Verification and Secure Code Review",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Patch verification and regression testing",
+            "Secure code review workflow",
+            "Static analysis (SAST) and dependency scanning",
+            "Input validation and output encoding review",
+            "Authentication/authorization code review",
+            "Secrets scanning and secure configuration",
+            "Writing remediation acceptance criteria"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 26: OWASP Patch Verification and Secure Code Review establishes why Patch verification and regression testing and Secure code review workflow matter in real professional work.",
+            "practicalConnection": "Finding a vulnerability is incomplete until the patch is reviewed, tested and verified not to regress.",
+            "applications": [
+              "Patch verification and regression testing in production or applied projects",
+              "Secure code review workflow in production or applied projects",
+              "Static analysis (SAST) and dependency scanning in production or applied projects"
+            ],
+            "outcome": "Perform secure code review, validate patches and document remediation evidence."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m06-i13-assignment-10-idor-ssrf-jwt-forgery-api-rate-limit-exploitation",
+          "orderIndex": 13,
+          "itemType": "assignment",
+          "title": "Assignment 10: IDOR, SSRF, JWT Forgery & API Rate-Limit Exploitation Lab",
+          "targetDurationMinutes": 30,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Against an authorized lab API, test for IDOR, SSRF, weak JWT verification and rate-limit bypasses, document requests/responses and impact, then implement server-side authorization, allowlists and JWT/rate-limit fixes.",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "Against an authorized lab API, test for IDOR, SSRF, weak JWT verification and rate-limit bypasses, document requests/responses and impact, then implement server-side authorization, allowlists and JWT/rate-limit fixes.",
+            "rubric": [
+              {
+                "criterion": "IDOR/SSRF/JWT exploitation accuracy",
+                "points": 25
+              },
+              {
+                "criterion": "Rate-limit and API enumeration testing",
+                "points": 25
+              },
+              {
+                "criterion": "Server-side authorization and validation fixes",
+                "points": 25
+              },
+              {
+                "criterion": "Evidence, impact and remediation quality",
+                "points": 25
+              }
+            ]
+          }
+        },
+        {
+          "key": "m06-i14-project-01-web-application-security-audit-report",
+          "orderIndex": 14,
+          "itemType": "project",
+          "title": "Project 01: Web Application Security Audit Report",
+          "targetDurationMinutes": 90,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Conduct a complete authorized web application security assessment: scope, methodology, Burp evidence, OWASP Top 10 findings with CVSS severity, exploitation proofs on lab targets and prioritized remediation guidance. Submit professional audit report and supporting artifacts.",
+          "pluginData": null,
+          "assignment": {
+            "type": "module_project",
+            "prompt": "Conduct a complete authorized web application security assessment: scope, methodology, Burp evidence, OWASP Top 10 findings with CVSS severity, exploitation proofs on lab targets and prioritized remediation guidance. Submit professional audit report and supporting artifacts.",
+            "rubric": [
+              {
+                "criterion": "Scope, methodology and coverage",
+                "points": 25
+              },
+              {
+                "criterion": "Finding quality and reproducible evidence",
+                "points": 25
+              },
+              {
+                "criterion": "Accurate CVSS severity and impact",
+                "points": 25
+              },
+              {
+                "criterion": "Actionable remediation guidance and report clarity",
+                "points": 25
+              }
+            ]
+          }
+        },
+        {
+          "key": "m06-i15-web-security-quiz-90-gate",
+          "orderIndex": 15,
+          "itemType": "quiz",
+          "title": "Web Security Quiz (90% Gate)",
+          "targetDurationMinutes": 20,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        }
+      ]
+    },
+    {
+      "orderIndex": 7,
+      "title": "Recon and Bug Bounty",
+      "mission": "Milestone 07 — Recon and Bug Bounty",
+      "isCareerPrep": false,
+      "learningObjectives": [
+        "Build a passive and active attack-surface reconnaissance workflow within program scope.",
+        "Write reproducible bug bounty triage reports with clear impact."
+      ],
+      "items": [
+        {
+          "key": "m07-i01-class-27-bug-bounty-and-recon",
+          "orderIndex": 1,
+          "itemType": "class",
+          "title": "Class 27: Bug Bounty and Recon",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Bug bounty programs, scope and safe-harbor rules",
+            "Passive recon: OSINT, DNS, certificates and search engines",
+            "Active recon: subdomain enumeration and asset discovery",
+            "Technology fingerprinting and screenshotting",
+            "Attack surface inventory and prioritization",
+            "Responsible testing limits and rate control",
+            "Reporting duplicate/known issues responsibly"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 27: Bug Bounty and Recon establishes why Bug bounty programs, scope and safe-harbor rules and Passive recon: OSINT, DNS, certificates and search engines matter in real professional work.",
+            "practicalConnection": "Bug bounty hunters win by systematically mapping assets and finding testable attack surface within scope.",
+            "applications": [
+              "Bug bounty programs, scope and safe-harbor rules in production or applied projects",
+              "Passive recon: OSINT, DNS, certificates and search engines in production or applied projects",
+              "Active recon: subdomain enumeration and asset discovery in production or applied projects"
+            ],
+            "outcome": "Run a scoped reconnaissance pipeline and build a prioritized attack-surface inventory."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m07-i02-class-28-reports-and-checkpoint",
+          "orderIndex": 2,
+          "itemType": "class",
+          "title": "Class 28: Reports and Checkpoint",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Bug bounty report structure",
+            "Clear reproduction steps and minimal proof",
+            "Impact narration and CVSS scoring",
+            "Evidence redaction and responsible handling",
+            "Triage communication and duplicate handling",
+            "Checkpoint review of offensive skills",
+            "Common reasons reports get rejected"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 28: Reports and Checkpoint establishes why Bug bounty report structure and Clear reproduction steps and minimal proof matter in real professional work.",
+            "practicalConnection": "Well-written reproducible reports get triaged quickly and demonstrate professional communication.",
+            "applications": [
+              "Bug bounty report structure in production or applied projects",
+              "Clear reproduction steps and minimal proof in production or applied projects",
+              "Impact narration and CVSS scoring in production or applied projects"
+            ],
+            "outcome": "Write a reproducible bug bounty report with clear impact and evidence."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m07-i03-assignment-11-passive-active-attack-surface-recon-pipeline-repro",
+          "orderIndex": 3,
+          "itemType": "assignment",
+          "title": "Assignment 11: Passive/Active Attack Surface Recon Pipeline & Reproducible Bug Bounty Triage Report",
+          "targetDurationMinutes": 30,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Build and document a scoped recon pipeline (passive + active) for an authorized target or lab domain, produce an asset inventory with screenshots/fingerprints and a reproducible bug bounty-style triage report for one finding.",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "Build and document a scoped recon pipeline (passive + active) for an authorized target or lab domain, produce an asset inventory with screenshots/fingerprints and a reproducible bug bounty-style triage report for one finding.",
+            "rubric": [
+              {
+                "criterion": "Scoped passive/active recon coverage",
+                "points": 25
+              },
+              {
+                "criterion": "Asset inventory and evidence quality",
+                "points": 25
+              },
+              {
+                "criterion": "Reproducible finding with clear impact",
+                "points": 25
+              },
+              {
+                "criterion": "Professional report structure and ethics",
+                "points": 25
+              }
+            ]
+          }
+        },
+        {
+          "key": "m07-i04-recon-and-bug-bounty-checkpoint",
+          "orderIndex": 4,
+          "itemType": "quiz",
+          "title": "Recon and Bug Bounty checkpoint",
+          "targetDurationMinutes": 20,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        }
+      ]
+    },
+    {
+      "orderIndex": 8,
+      "title": "Penetration Testing and VAPT Reporting",
+      "mission": "Milestone 08 — Penetration Testing and VAPT Reporting",
+      "isCareerPrep": false,
+      "learningObjectives": [
+        "Execute a structured penetration test with evidence and privileges escalation checks.",
+        "Produce an executive and technical VAPT report with prioritized remediation."
+      ],
+      "items": [
+        {
+          "key": "m08-i01-class-29-method-and-exploits",
+          "orderIndex": 1,
+          "itemType": "class",
+          "title": "Class 29: Method and Exploits",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Penetration testing methodologies (PTES/OSSTMM)",
+            "Scoping, pre-engagement and timelines",
+            "Kill-chain mapping and exploit selection",
+            "Validating vulnerabilities before exploitation",
+            "Safe exploitation and cleanup",
+            "Evidence capture and chain of custody",
+            "Post-exploitation awareness"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 29: Method and Exploits establishes why Penetration testing methodologies (PTES/OSSTMM) and Scoping, pre-engagement and timelines matter in real professional work.",
+            "practicalConnection": "A disciplined methodology keeps exploitation reproducible, safe and aligned with client scope.",
+            "applications": [
+              "Penetration testing methodologies (PTES/OSSTMM) in production or applied projects",
+              "Scoping, pre-engagement and timelines in production or applied projects",
+              "Kill-chain mapping and exploit selection in production or applied projects"
+            ],
+            "outcome": "Plan and execute a scoped exploitation phase with documented methodology."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m08-i02-class-30-metasploit-and-evidence",
+          "orderIndex": 2,
+          "itemType": "class",
+          "title": "Class 30: Metasploit and Evidence",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Metasploit framework, workspaces and modules",
+            "Payload selection, listeners and sessions",
+            "Auxiliary scanners and exploitation workflow",
+            "Capturing loot, screenshots and command output",
+            "Evidence hashing and timestamps",
+            "Limitations and false-positive risks",
+            "Cleanup and post-engagement hygiene"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 30: Metasploit and Evidence establishes why Metasploit framework, workspaces and modules and Payload selection, listeners and sessions matter in real professional work.",
+            "practicalConnection": "Metasploit accelerates controlled validation of vulnerabilities while maintaining professional evidence trails.",
+            "applications": [
+              "Metasploit framework, workspaces and modules in production or applied projects",
+              "Payload selection, listeners and sessions in production or applied projects",
+              "Auxiliary scanners and exploitation workflow in production or applied projects"
+            ],
+            "outcome": "Use Metasploit on authorized lab targets and capture verifiable evidence."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m08-i03-class-31-password-cracking",
+          "orderIndex": 3,
+          "itemType": "class",
+          "title": "Class 31: Password Cracking",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Password storage, hashing and salting",
+            "Wordlists, rule-based mutation and masks",
+            "Hashcat modes and GPU/CPU basics",
+            "John the Ripper usage",
+            "Offline cracking vs online lockout risks",
+            "Credential hygiene and password policy lessons",
+            "Reporting credential exposure impact"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 31: Password Cracking establishes why Password storage, hashing and salting and Wordlists, rule-based mutation and masks matter in real professional work.",
+            "practicalConnection": "Weak password hashing and credential reuse turn a single breach into broad account compromise.",
+            "applications": [
+              "Password storage, hashing and salting in production or applied projects",
+              "Wordlists, rule-based mutation and masks in production or applied projects",
+              "Hashcat modes and GPU/CPU basics in production or applied projects"
+            ],
+            "outcome": "Crack lab hashes offline with Hashcat/John and explain password hardening controls."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m08-i04-assignment-12-controlled-service-exploitation-with-metasploit-ev",
+          "orderIndex": 4,
+          "itemType": "assignment",
+          "title": "Assignment 12: Controlled Service Exploitation with Metasploit, Evidence Capture & Offline Hashcat/John Cracking Lab",
+          "targetDurationMinutes": 30,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Against authorized lab services, validate and exploit a vulnerability using Metasploit, capture professional evidence and crack provided lab hashes offline with Hashcat or John. Submit evidence log, commands and impact/remediation notes.",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "Against authorized lab services, validate and exploit a vulnerability using Metasploit, capture professional evidence and crack provided lab hashes offline with Hashcat or John. Submit evidence log, commands and impact/remediation notes.",
+            "rubric": [
+              {
+                "criterion": "Safe scoped exploitation and validation",
+                "points": 25
+              },
+              {
+                "criterion": "Metasploit sessions and evidence integrity",
+                "points": 25
+              },
+              {
+                "criterion": "Offline hash cracking workflow",
+                "points": 25
+              },
+              {
+                "criterion": "Impact analysis and password hardening recommendations",
+                "points": 25
+              }
+            ]
+          }
+        },
+        {
+          "key": "m08-i05-class-32-privilege-escalation",
+          "orderIndex": 5,
+          "itemType": "class",
+          "title": "Class 32: Privilege Escalation",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Linux enumeration and privilege escalation paths",
+            "SUID/SGID, sudo misconfigs, capabilities and cron",
+            "Kernel and service escalation awareness",
+            "Windows token, service and registry escalation",
+            "Credential discovery and lateral movement limits",
+            "Privilege escalation remediation",
+            "Cleanup and audit evidence"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 32: Privilege Escalation establishes why Linux enumeration and privilege escalation paths and SUID/SGID, sudo misconfigs, capabilities and cron matter in real professional work.",
+            "practicalConnection": "Privilege escalation converts limited access into administrative control, making it central to VAPT impact.",
+            "applications": [
+              "Linux enumeration and privilege escalation paths in production or applied projects",
+              "SUID/SGID, sudo misconfigs, capabilities and cron in production or applied projects",
+              "Kernel and service escalation awareness in production or applied projects"
+            ],
+            "outcome": "Enumerate and document local privilege escalation paths with remediation guidance."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m08-i06-class-33-the-engagement",
+          "orderIndex": 6,
+          "itemType": "class",
+          "title": "Class 33: The Engagement",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Pre-engagement scoping and rules of engagement",
+            "Communication plans and status updates",
+            "Time management across objectives",
+            "Evidence organization and testing logs",
+            "Handling blockers and scope questions",
+            "Client-safe operational security",
+            "Transition from testing to reporting"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 33: The Engagement establishes why Pre-engagement scoping and rules of engagement and Communication plans and status updates matter in real professional work.",
+            "practicalConnection": "Professional engagement management keeps testing legal, transparent and on schedule.",
+            "applications": [
+              "Pre-engagement scoping and rules of engagement in production or applied projects",
+              "Communication plans and status updates in production or applied projects",
+              "Time management across objectives in production or applied projects"
+            ],
+            "outcome": "Run a structured penetration testing engagement from kickoff to evidence handoff."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m08-i07-class-34-the-report",
+          "orderIndex": 7,
+          "itemType": "class",
+          "title": "Class 34: The Report",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Executive summary and business risk",
+            "Technical findings and reproduction steps",
+            "Severity, CVSS and risk scoring",
+            "Prioritized remediation roadmap",
+            "Appendices and evidence references",
+            "Quality review and consistency",
+            "Client debrief and re-test planning"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 34: The Report establishes why Executive summary and business risk and Technical findings and reproduction steps matter in real professional work.",
+            "practicalConnection": "The report is the primary deliverable clients use to prioritize remediation and reduce risk.",
+            "applications": [
+              "Executive summary and business risk in production or applied projects",
+              "Technical findings and reproduction steps in production or applied projects",
+              "Severity, CVSS and risk scoring in production or applied projects"
+            ],
+            "outcome": "Write an executive and technical VAPT report with clear risk and remediation."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m08-i08-assignment-13-linux-windows-local-privilege-escalation-post-expl",
+          "orderIndex": 8,
+          "itemType": "assignment",
+          "title": "Assignment 13: Linux & Windows Local Privilege Escalation & Post-Exploitation Audit",
+          "targetDurationMinutes": 30,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Perform local enumeration and controlled privilege escalation on authorized Linux and Windows lab VMs, document misconfigurations and evidence, then write remediation guidance and a post-exploitation timeline.",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "Perform local enumeration and controlled privilege escalation on authorized Linux and Windows lab VMs, document misconfigurations and evidence, then write remediation guidance and a post-exploitation timeline.",
+            "rubric": [
+              {
+                "criterion": "Linux enumeration and escalation accuracy",
+                "points": 25
+              },
+              {
+                "criterion": "Windows privilege escalation analysis",
+                "points": 25
+              },
+              {
+                "criterion": "Evidence and impact documentation",
+                "points": 25
+              },
+              {
+                "criterion": "Remediation and hardening quality",
+                "points": 25
+              }
+            ]
+          }
+        },
+        {
+          "key": "m08-i09-project-02-executive-technical-vapt-report",
+          "orderIndex": 9,
+          "itemType": "project",
+          "title": "Project 02: Executive & Technical VAPT Report",
+          "targetDurationMinutes": 90,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Deliver a complete VAPT report for an authorized lab environment: scope, methodology, exploitation evidence, privilege escalation findings, CVSS scoring, executive summary and prioritized technical remediation. Include retest criteria.",
+          "pluginData": null,
+          "assignment": {
+            "type": "module_project",
+            "prompt": "Deliver a complete VAPT report for an authorized lab environment: scope, methodology, exploitation evidence, privilege escalation findings, CVSS scoring, executive summary and prioritized technical remediation. Include retest criteria.",
+            "rubric": [
+              {
+                "criterion": "Scope, methodology and evidence integrity",
+                "points": 25
+              },
+              {
+                "criterion": "Exploitation and escalation findings",
+                "points": 25
+              },
+              {
+                "criterion": "Executive summary and risk communication",
+                "points": 25
+              },
+              {
+                "criterion": "Technical remediation and retest plan",
+                "points": 25
+              }
+            ]
+          }
+        },
+        {
+          "key": "m08-i10-offensive-quiz-90-gate",
+          "orderIndex": 10,
+          "itemType": "quiz",
+          "title": "Offensive Quiz (90% Gate)",
+          "targetDurationMinutes": 20,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        }
+      ]
+    },
+    {
+      "orderIndex": 9,
+      "title": "SOC, SIEM and EDR",
+      "mission": "Milestone 09 — SOC, SIEM and EDR",
+      "isCareerPrep": false,
+      "learningObjectives": [
+        "Operate SIEM log pipelines and endpoint detection telemetry.",
+        "Write detection rules and triage alerts using structured playbooks."
+      ],
+      "items": [
+        {
+          "key": "m09-i01-class-35-siem-and-endpoints",
+          "orderIndex": 1,
+          "itemType": "class",
+          "title": "Class 35: SIEM and Endpoints",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "SOC roles, tiers and escalation paths",
+            "SIEM architecture, ingestion and normalization",
+            "Common log sources: auth, endpoint, network, cloud",
+            "EDR telemetry and endpoint response basics",
+            "Correlation rules and alerting thresholds",
+            "Log retention, parsing and enrichment",
+            "Detection coverage mapping"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 35: SIEM and Endpoints establishes why SOC roles, tiers and escalation paths and SIEM architecture, ingestion and normalization matter in real professional work.",
+            "practicalConnection": "SOC teams rely on centralized logs and endpoint telemetry to spot attacks across the environment.",
+            "applications": [
+              "SOC roles, tiers and escalation paths in production or applied projects",
+              "SIEM architecture, ingestion and normalization in production or applied projects",
+              "Common log sources: auth, endpoint, network, cloud in production or applied projects"
+            ],
+            "outcome": "Map log sources into a SIEM and explain EDR telemetry for detection."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m09-i02-class-36-detection-and-triage",
+          "orderIndex": 2,
+          "itemType": "class",
+          "title": "Class 36: Detection and Triage",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Detection engineering and hypothesis-driven rules",
+            "MITRE ATT&CK mapping",
+            "Sigma rule structure and YARA basics",
+            "Alert triage workflow and false positives",
+            "Severity, enrichment and escalation",
+            "Incident playbooks and documentation",
+            "Detection validation and improvement"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 36: Detection and Triage establishes why Detection engineering and hypothesis-driven rules and MITRE ATT&CK mapping matter in real professional work.",
+            "practicalConnection": "Good detection engineering turns raw telemetry into low-noise, actionable alerts.",
+            "applications": [
+              "Detection engineering and hypothesis-driven rules in production or applied projects",
+              "MITRE ATT&CK mapping in production or applied projects",
+              "Sigma rule structure and YARA basics in production or applied projects"
+            ],
+            "outcome": "Write Sigma/YARA detection logic and triage alerts with a repeatable workflow."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m09-i03-assignment-14-siem-log-ingestion-sigma-yara-detection-rule-writi",
+          "orderIndex": 3,
+          "itemType": "assignment",
+          "title": "Assignment 14: SIEM Log Ingestion, Sigma/YARA Detection Rule Writing & EDR Alert Triage Lab",
+          "targetDurationMinutes": 30,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Ingest sample endpoint/auth/network logs into a SIEM or analysis workspace, write Sigma/YARA detection rules, trigger alerts in a lab and triage them with severity, evidence and escalation notes.",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "Ingest sample endpoint/auth/network logs into a SIEM or analysis workspace, write Sigma/YARA detection rules, trigger alerts in a lab and triage them with severity, evidence and escalation notes.",
+            "rubric": [
+              {
+                "criterion": "Log ingestion, parsing and normalization",
+                "points": 25
+              },
+              {
+                "criterion": "Sigma/YARA rule quality and coverage",
+                "points": 25
+              },
+              {
+                "criterion": "Alert triage accuracy and investigation",
+                "points": 25
+              },
+              {
+                "criterion": "Playbook documentation and false-positive control",
+                "points": 25
+              }
+            ]
+          }
+        },
+        {
+          "key": "m09-i04-soc-siem-and-edr-checkpoint",
+          "orderIndex": 4,
+          "itemType": "quiz",
+          "title": "SOC, SIEM and EDR checkpoint",
+          "targetDurationMinutes": 20,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        }
+      ]
+    },
+    {
+      "orderIndex": 10,
+      "title": "Incident Response and Purple Team",
+      "mission": "Milestone 10 — Incident Response and Purple Team",
+      "isCareerPrep": false,
+      "learningObjectives": [
+        "Contain, investigate and document a live security incident with forensics.",
+        "Run purple team exercises that validate detection and response."
+      ],
+      "items": [
+        {
+          "key": "m10-i01-class-37-ir-forensics-crypto",
+          "orderIndex": 1,
+          "itemType": "class",
+          "title": "Class 37: IR, Forensics, Crypto",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Incident response lifecycle: prepare, detect, contain, eradicate, recover",
+            "Memory and disk forensics acquisition",
+            "Chain of custody, hashing and evidence integrity",
+            "Timeline analysis and artifact triage",
+            "Cryptography basics: symmetric, asymmetric and PKI",
+            "Encryption, hashing and secure communications",
+            "Incident communications and legal escalation"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 37: IR, Forensics, Crypto establishes why Incident response lifecycle: prepare, detect, contain, eradicate, recover and Memory and disk forensics acquisition matter in real professional work.",
+            "practicalConnection": "Forensics and structured incident response preserve evidence and minimize breach damage.",
+            "applications": [
+              "Incident response lifecycle: prepare, detect, contain, eradicate, recover in production or applied projects",
+              "Memory and disk forensics acquisition in production or applied projects",
+              "Chain of custody, hashing and evidence integrity in production or applied projects"
+            ],
+            "outcome": "Contain an incident, acquire forensic evidence and reconstruct an attack timeline."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m10-i02-class-38-purple-team",
+          "orderIndex": 2,
+          "itemType": "class",
+          "title": "Class 38: Purple Team",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Purple teaming and adversary emulation",
+            "ATT&CK technique mapping to detections",
+            "Red/blue collaboration loops",
+            "Atomic tests and detection validation",
+            "Reporting gaps and tuning controls",
+            "Measuring detection improvement",
+            "Continuous purple team program"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 38: Purple Team establishes why Purple teaming and adversary emulation and ATT&CK technique mapping to detections matter in real professional work.",
+            "practicalConnection": "Purple teaming directly tests whether defenses catch real attacker behavior and improves both sides.",
+            "applications": [
+              "Purple teaming and adversary emulation in production or applied projects",
+              "ATT&CK technique mapping to detections in production or applied projects",
+              "Red/blue collaboration loops in production or applied projects"
+            ],
+            "outcome": "Design and run a purple team exercise that validates and improves detections."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m10-i03-assignment-15-live-incident-containment-memory-disk-forensics-pu",
+          "orderIndex": 3,
+          "itemType": "assignment",
+          "title": "Assignment 15: Live Incident Containment, Memory/Disk Forensics & Purple Team Attack-Defense Exercise",
+          "targetDurationMinutes": 30,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Simulate a live incident in the lab: contain the threat, acquire memory/disk evidence, build a timeline and then run a purple team attack-defense exercise validating at least two detections. Submit IR log, forensic artifacts and detection results.",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "Simulate a live incident in the lab: contain the threat, acquire memory/disk evidence, build a timeline and then run a purple team attack-defense exercise validating at least two detections. Submit IR log, forensic artifacts and detection results.",
+            "rubric": [
+              {
+                "criterion": "Containment and incident timeline accuracy",
+                "points": 25
+              },
+              {
+                "criterion": "Forensic acquisition and evidence integrity",
+                "points": 25
+              },
+              {
+                "criterion": "Detection validation and purple team loop",
+                "points": 25
+              },
+              {
+                "criterion": "Clear incident reporting and lessons learned",
+                "points": 25
+              }
+            ]
+          }
+        },
+        {
+          "key": "m10-i04-incident-response-and-purple-team-checkpoint",
+          "orderIndex": 4,
+          "itemType": "quiz",
+          "title": "Incident Response and Purple Team checkpoint",
+          "targetDurationMinutes": 20,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m10-i05-project-03-purple-team-incident-response-playbook-forensics-repo",
+          "orderIndex": 5,
+          "itemType": "project",
+          "title": "Project 03: Purple Team Incident Response Playbook & Forensics Report",
+          "targetDurationMinutes": 90,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Deliver a complete incident response playbook and forensic report from a simulated breach, including alert triage, containment, evidence analysis, timeline, gaps found in purple team testing and prioritized detection improvements.",
+          "pluginData": null,
+          "assignment": {
+            "type": "module_project",
+            "prompt": "Deliver a complete incident response playbook and forensic report from a simulated breach, including alert triage, containment, evidence analysis, timeline, gaps found in purple team testing and prioritized detection improvements.",
+            "rubric": [
+              {
+                "criterion": "IR playbook completeness and usability",
+                "points": 25
+              },
+              {
+                "criterion": "Forensic analysis and timeline quality",
+                "points": 25
+              },
+              {
+                "criterion": "Purple team validation evidence",
+                "points": 25
+              },
+              {
+                "criterion": "Detection improvement and executive summary",
+                "points": 25
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "orderIndex": 11,
+      "title": "Cloud Security and DevSecOps",
+      "mission": "Milestone 11 — Cloud Security and DevSecOps",
+      "isCareerPrep": false,
+      "learningObjectives": [
+        "Audit cloud IAM, storage and architecture for least privilege and exposure.",
+        "Integrate SAST/DAST and secret scanning into CI/CD pipelines."
+      ],
+      "items": [
+        {
+          "key": "m11-i01-class-39-iam",
+          "orderIndex": 1,
+          "itemType": "class",
+          "title": "Class 39: IAM",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Cloud identity and access management fundamentals",
+            "Users, roles, policies and least privilege",
+            "Federation, SSO and MFA",
+            "Permission boundaries and privilege escalation paths",
+            "Access reviews and credential hygiene",
+            "Secrets management and rotation",
+            "Auditing IAM changes and logs"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 39: IAM establishes why Cloud identity and access management fundamentals and Users, roles, policies and least privilege matter in real professional work.",
+            "practicalConnection": "Misconfigured cloud IAM is a leading cause of cloud breaches and data exposure.",
+            "applications": [
+              "Cloud identity and access management fundamentals in production or applied projects",
+              "Users, roles, policies and least privilege in production or applied projects",
+              "Federation, SSO and MFA in production or applied projects"
+            ],
+            "outcome": "Audit cloud IAM policies for least privilege and remediate risky permissions."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m11-i02-class-40-cloud-misconfigurations",
+          "orderIndex": 2,
+          "itemType": "class",
+          "title": "Class 40: Cloud Misconfigurations",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Public storage buckets and object ACLs",
+            "Security groups, network ACLs and exposed ports",
+            "Logging, monitoring and audit trail gaps",
+            "Instance metadata and SSRF exposure",
+            "Encryption at rest and key management",
+            "Infrastructure-as-code scanning and CSPM",
+            "Misconfiguration remediation workflow"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 40: Cloud Misconfigurations establishes why Public storage buckets and object ACLs and Security groups, network ACLs and exposed ports matter in real professional work.",
+            "practicalConnection": "Small cloud configuration mistakes can expose data globally within minutes.",
+            "applications": [
+              "Public storage buckets and object ACLs in production or applied projects",
+              "Security groups, network ACLs and exposed ports in production or applied projects",
+              "Logging, monitoring and audit trail gaps in production or applied projects"
+            ],
+            "outcome": "Identify and fix common cloud storage, network and logging misconfigurations."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m11-i03-class-41-design-and-review",
+          "orderIndex": 3,
+          "itemType": "class",
+          "title": "Class 41: Design and Review",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Cloud landing zones and account structure",
+            "VPC/network segmentation and defense in depth",
+            "Threat modeling cloud architectures",
+            "Secure design review checklists",
+            "Resilience, backup and disaster recovery",
+            "Compliance mapping for cloud workloads",
+            "Architecture review documentation"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 41: Design and Review establishes why Cloud landing zones and account structure and VPC/network segmentation and defense in depth matter in real professional work.",
+            "practicalConnection": "Secure cloud architecture prevents entire classes of exposure before resources are deployed.",
+            "applications": [
+              "Cloud landing zones and account structure in production or applied projects",
+              "VPC/network segmentation and defense in depth in production or applied projects",
+              "Threat modeling cloud architectures in production or applied projects"
+            ],
+            "outcome": "Review cloud architecture and document segmentation, IAM and resilience controls."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m11-i04-class-42-security-in-ci",
+          "orderIndex": 4,
+          "itemType": "class",
+          "title": "Class 42: Security in CI",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "DevSecOps principles and shift-left security",
+            "SAST, DAST and software composition analysis",
+            "Secret scanning and dependency review",
+            "Pipeline hardening and branch protection",
+            "Artifact signing and SBOM basics",
+            "Supply-chain security controls",
+            "Quality gates that block insecure releases"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 42: Security in CI establishes why DevSecOps principles and shift-left security and SAST, DAST and software composition analysis matter in real professional work.",
+            "practicalConnection": "CI/CD pipelines are the control point for catching secrets, vulnerable dependencies and insecure code.",
+            "applications": [
+              "DevSecOps principles and shift-left security in production or applied projects",
+              "SAST, DAST and software composition analysis in production or applied projects",
+              "Secret scanning and dependency review in production or applied projects"
+            ],
+            "outcome": "Build a CI/CD security pipeline with SAST/DAST, secret scanning and release gates."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m11-i05-assignment-16-cloud-iam-least-privilege-audit-storage-misconfigu",
+          "orderIndex": 5,
+          "itemType": "assignment",
+          "title": "Assignment 16: Cloud IAM Least-Privilege Audit, Storage Misconfiguration Fix & CI/CD SAST/DAST Pipeline",
+          "targetDurationMinutes": 30,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Audit a lab cloud IAM configuration, identify and fix public storage/network misconfigurations, then create a CI/CD pipeline running SAST, dependency and secret scans with gating. Submit before/after evidence and policy diffs.",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "Audit a lab cloud IAM configuration, identify and fix public storage/network misconfigurations, then create a CI/CD pipeline running SAST, dependency and secret scans with gating. Submit before/after evidence and policy diffs.",
+            "rubric": [
+              {
+                "criterion": "IAM least-privilege analysis and fixes",
+                "points": 25
+              },
+              {
+                "criterion": "Storage/network misconfiguration remediation",
+                "points": 25
+              },
+              {
+                "criterion": "SAST/DAST and secret scanning pipeline",
+                "points": 25
+              },
+              {
+                "criterion": "Verification evidence and documentation",
+                "points": 25
+              }
+            ]
+          }
+        },
+        {
+          "key": "m11-i06-defensive-cloud-quiz-90-gate",
+          "orderIndex": 6,
+          "itemType": "quiz",
+          "title": "Defensive & Cloud Quiz (90% Gate)",
+          "targetDurationMinutes": 20,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        }
+      ]
+    },
+    {
+      "orderIndex": 12,
+      "title": "AI and Agentic AI Security",
+      "mission": "Milestone 12 — AI and Agentic AI Security",
+      "isCareerPrep": false,
+      "learningObjectives": [
+        "Threat-model LLM applications, prompt injection and agent tool risks.",
+        "Audit AI-written code and build layered defenses for AI systems."
+      ],
+      "items": [
+        {
+          "key": "m12-i01-class-43-how-llm-apps-break",
+          "orderIndex": 1,
+          "itemType": "class",
+          "title": "Class 43: How LLM Apps Break",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "OWASP LLM Top 10 overview",
+            "Sensitive data leakage and insecure output handling",
+            "Supply-chain and model risks",
+            "Excessive agency and over-permissioned tools",
+            "Model denial-of-service and cost abuse",
+            "Trust boundaries in LLM applications",
+            "Threat modeling AI features"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 43: How LLM Apps Break establishes why OWASP LLM Top 10 overview and Sensitive data leakage and insecure output handling matter in real professional work.",
+            "practicalConnection": "LLM applications introduce new trust boundaries where model output can trigger real actions.",
+            "applications": [
+              "OWASP LLM Top 10 overview in production or applied projects",
+              "Sensitive data leakage and insecure output handling in production or applied projects",
+              "Supply-chain and model risks in production or applied projects"
+            ],
+            "outcome": "Identify common LLM application failure modes and map their trust boundaries."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m12-i02-class-44-prompt-injection-and-defence",
+          "orderIndex": 2,
+          "itemType": "class",
+          "title": "Class 44: Prompt Injection and Defence",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Direct prompt injection and jailbreaks",
+            "Indirect prompt injection through documents and web content",
+            "Data exfiltration via tools and markdown",
+            "Input filtering and instruction hierarchy",
+            "Output validation and allowlists",
+            "Least-privilege tool scopes and human approval",
+            "Red-team testing prompt defenses"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 44: Prompt Injection and Defence establishes why Direct prompt injection and jailbreaks and Indirect prompt injection through documents and web content matter in real professional work.",
+            "practicalConnection": "Prompt injection can bypass application rules and make agents leak data or misuse tools.",
+            "applications": [
+              "Direct prompt injection and jailbreaks in production or applied projects",
+              "Indirect prompt injection through documents and web content in production or applied projects",
+              "Data exfiltration via tools and markdown in production or applied projects"
+            ],
+            "outcome": "Red-team an LLM application for prompt injection and implement layered defenses."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m12-i03-class-45-agents-and-mcp",
+          "orderIndex": 3,
+          "itemType": "class",
+          "title": "Class 45: Agents and MCP",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Agent architectures and tool execution loops",
+            "Model Context Protocol (MCP) servers/clients",
+            "Tool permission boundaries and allowlists",
+            "Confused deputy and privilege escalation in agents",
+            "Sandboxing and least-privilege credentials",
+            "Human-in-the-loop approval gates",
+            "Audit logging and agent trace review"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 45: Agents and MCP establishes why Agent architectures and tool execution loops and Model Context Protocol (MCP) servers/clients matter in real professional work.",
+            "practicalConnection": "Agentic systems with MCP tools can take real actions, so tool permissions and sandboxing are critical.",
+            "applications": [
+              "Agent architectures and tool execution loops in production or applied projects",
+              "Model Context Protocol (MCP) servers/clients in production or applied projects",
+              "Tool permission boundaries and allowlists in production or applied projects"
+            ],
+            "outcome": "Audit and sandbox agent/MCP tool permissions with approval and audit controls."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m12-i04-class-46-artex-and-ai-written-code",
+          "orderIndex": 4,
+          "itemType": "class",
+          "title": "Class 46: ARTEX and AI-Written Code",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Security risks in AI-written code",
+            "ARTEX framework for AI code assurance",
+            "Hallucinated packages and dependency confusion",
+            "Insecure defaults and secrets in generated code",
+            "AI code review checklists",
+            "Dependency verification and provenance",
+            "Secure prompting and verification loops"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 46: ARTEX and AI-Written Code establishes why Security risks in AI-written code and ARTEX framework for AI code assurance matter in real professional work.",
+            "practicalConnection": "AI-generated code accelerates delivery but can embed insecure patterns and fake dependencies.",
+            "applications": [
+              "Security risks in AI-written code in production or applied projects",
+              "ARTEX framework for AI code assurance in production or applied projects",
+              "Hallucinated packages and dependency confusion in production or applied projects"
+            ],
+            "outcome": "Audit AI-written code using ARTEX-style verification and secure review practices."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m12-i05-assignment-17-llm-prompt-injection-red-teaming-mcp-tool-permissi",
+          "orderIndex": 5,
+          "itemType": "assignment",
+          "title": "Assignment 17: LLM Prompt-Injection Red-Teaming, MCP Tool Permission Sandboxing & AI-Code Security Audit",
+          "targetDurationMinutes": 30,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Red-team a lab LLM app with direct/indirect prompt injection and tool abuse attempts, sandbox MCP tool permissions with least-privilege approvals and audit an AI-generated code sample for vulnerability/dependency risks. Submit attack log, mitigations and findings.",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "Red-team a lab LLM app with direct/indirect prompt injection and tool abuse attempts, sandbox MCP tool permissions with least-privilege approvals and audit an AI-generated code sample for vulnerability/dependency risks. Submit attack log, mitigations and findings.",
+            "rubric": [
+              {
+                "criterion": "Prompt injection attack and defense coverage",
+                "points": 25
+              },
+              {
+                "criterion": "MCP tool permission and sandbox design",
+                "points": 25
+              },
+              {
+                "criterion": "AI-code security and dependency audit",
+                "points": 25
+              },
+              {
+                "criterion": "Evidence, impact assessment and remediation",
+                "points": 25
+              }
+            ]
+          }
+        },
+        {
+          "key": "m12-i06-ai-and-agentic-ai-security-checkpoint",
+          "orderIndex": 6,
+          "itemType": "quiz",
+          "title": "AI and Agentic AI Security checkpoint",
+          "targetDurationMinutes": 20,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m12-i07-project-04-agentic-ai-threat-model-defense-suite",
+          "orderIndex": 7,
+          "itemType": "project",
+          "title": "Project 04: Agentic AI Threat Model & Defense Suite",
+          "targetDurationMinutes": 90,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Deliver a threat model and defense suite for an agentic AI application: assets/trust boundaries, attack tree, prompt-injection test suite, tool permission model, guardrails, observability and an executive risk summary. Include lab validation results.",
+          "pluginData": null,
+          "assignment": {
+            "type": "module_project",
+            "prompt": "Deliver a threat model and defense suite for an agentic AI application: assets/trust boundaries, attack tree, prompt-injection test suite, tool permission model, guardrails, observability and an executive risk summary. Include lab validation results.",
+            "rubric": [
+              {
+                "criterion": "Threat model and trust boundaries",
+                "points": 25
+              },
+              {
+                "criterion": "Adversarial test suite and findings",
+                "points": 25
+              },
+              {
+                "criterion": "Tool sandbox, guardrails and audit controls",
+                "points": 25
+              },
+              {
+                "criterion": "Risk communication and defense verification",
+                "points": 25
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "orderIndex": 13,
+      "title": "GRC, Frameworks and Career Prep",
+      "mission": "Milestone 13 — GRC, Frameworks and Career Prep",
+      "isCareerPrep": false,
+      "learningObjectives": [
+        "Map security controls to GRC frameworks and legal obligations.",
+        "Build a professional security portfolio and interview-ready career plan."
+      ],
+      "items": [
+        {
+          "key": "m13-i01-class-47-frameworks",
+          "orderIndex": 1,
+          "itemType": "class",
+          "title": "Class 47: Frameworks",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "ISO/IEC 27001 controls and management system",
+            "NIST Cybersecurity Framework (CSF) functions",
+            "SOC 2 trust criteria",
+            "GDPR, PCI DSS and regulatory obligations",
+            "Risk assessment and treatment methodology",
+            "Control evidence and audit readiness",
+            "Security policy and gap assessment"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 47: Frameworks establishes why ISO/IEC 27001 controls and management system and NIST Cybersecurity Framework (CSF) functions matter in real professional work.",
+            "practicalConnection": "GRC frameworks translate technical security controls into auditable business risk management.",
+            "applications": [
+              "ISO/IEC 27001 controls and management system in production or applied projects",
+              "NIST Cybersecurity Framework (CSF) functions in production or applied projects",
+              "SOC 2 trust criteria in production or applied projects"
+            ],
+            "outcome": "Map security controls to ISO 27001/NIST CSF and conduct a gap assessment."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m13-i02-class-48-law-and-communication",
+          "orderIndex": 2,
+          "itemType": "class",
+          "title": "Class 48: Law and Communication",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Cyber law, privacy and breach notification duties",
+            "Legal boundaries and authorization verification",
+            "Ethics in offensive security and disclosure",
+            "Incident communication and stakeholder updates",
+            "Executive reporting and risk translation",
+            "Evidence retention and confidentiality",
+            "Clear, calm technical writing"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 48: Law and Communication establishes why Cyber law, privacy and breach notification duties and Legal boundaries and authorization verification matter in real professional work.",
+            "practicalConnection": "Security professionals must communicate risk and legal obligations accurately to both technical and executive audiences.",
+            "applications": [
+              "Cyber law, privacy and breach notification duties in production or applied projects",
+              "Legal boundaries and authorization verification in production or applied projects",
+              "Ethics in offensive security and disclosure in production or applied projects"
+            ],
+            "outcome": "Communicate a breach/compliance situation clearly while respecting legal and ethical boundaries."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m13-i03-class-49-portfolio-and-cv",
+          "orderIndex": 3,
+          "itemType": "class",
+          "title": "Class 49: Portfolio and CV",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Security portfolio structure and lab write-ups",
+            "GitHub projects, scripts and documentation",
+            "Home lab and CTF evidence",
+            "Resume and ATS keyword optimization",
+            "LinkedIn and professional networking",
+            "Certification roadmap and study habits",
+            "Ethical showcase of offensive skills"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 49: Portfolio and CV establishes why Security portfolio structure and lab write-ups and GitHub projects, scripts and documentation matter in real professional work.",
+            "practicalConnection": "Hiring managers look for documented, ethical evidence of practical security skills.",
+            "applications": [
+              "Security portfolio structure and lab write-ups in production or applied projects",
+              "GitHub projects, scripts and documentation in production or applied projects",
+              "Home lab and CTF evidence in production or applied projects"
+            ],
+            "outcome": "Build a security portfolio, polished CV and ethical online presence."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m13-i04-class-50-interview-and-path",
+          "orderIndex": 4,
+          "itemType": "class",
+          "title": "Class 50: Interview and Path",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Security interview formats and scenarios",
+            "Technical question practice and thinking aloud",
+            "SOC, pentest, cloud, AppSec and GRC career paths",
+            "STAR stories from labs and projects",
+            "Salary negotiation and role evaluation",
+            "Certifications and continuous learning plan",
+            "Next-step specialization roadmap"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 50: Interview and Path establishes why Security interview formats and scenarios and Technical question practice and thinking aloud matter in real professional work.",
+            "practicalConnection": "Clear communication of investigation process and trade-offs matters as much as tool knowledge in interviews.",
+            "applications": [
+              "Security interview formats and scenarios in production or applied projects",
+              "Technical question practice and thinking aloud in production or applied projects",
+              "SOC, pentest, cloud, AppSec and GRC career paths in production or applied projects"
+            ],
+            "outcome": "Prepare interview answers, career goals and a 90-day security learning plan."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m13-i05-assignment-18-iso-27001-nist-csf-gap-assessment-matrix-breach-co",
+          "orderIndex": 5,
+          "itemType": "assignment",
+          "title": "Assignment 18: ISO 27001 / NIST CSF Gap Assessment Matrix, Breach Compliance Brief & Security Portfolio Package",
+          "targetDurationMinutes": 30,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Create an ISO 27001/NIST CSF gap assessment matrix for a sample organization, write a breach compliance/communications brief and assemble a security portfolio package with CV highlights and project links.",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "Create an ISO 27001/NIST CSF gap assessment matrix for a sample organization, write a breach compliance/communications brief and assemble a security portfolio package with CV highlights and project links.",
+            "rubric": [
+              {
+                "criterion": "Framework mapping and gap analysis accuracy",
+                "points": 25
+              },
+              {
+                "criterion": "Compliance/breach brief legal and communication quality",
+                "points": 25
+              },
+              {
+                "criterion": "Portfolio and CV evidence strength",
+                "points": 25
+              },
+              {
+                "criterion": "Professional presentation and ethics",
+                "points": 25
+              }
+            ]
+          }
+        },
+        {
+          "key": "m13-i06-final-mastery-quiz-90-gate",
+          "orderIndex": 6,
+          "itemType": "quiz",
+          "title": "Final Mastery Quiz (90% Gate)",
+          "targetDurationMinutes": 20,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        }
+      ]
+    },
+    {
+      "orderIndex": 14,
+      "title": "Capstone and Demo Day",
+      "mission": "Milestone 14 — Capstone and Demo Day",
+      "isCareerPrep": false,
+      "learningObjectives": [
+        "Deliver an integrated VAPT, SOC detection and AI security defense engagement.",
+        "Present findings, demonstrate defenses and defend decisions in a live interview."
+      ],
+      "items": [
+        {
+          "key": "m14-i01-class-51-demonstrations",
+          "orderIndex": 1,
+          "itemType": "class",
+          "title": "Class 51: Demonstrations",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Structuring a security capstone demonstration",
+            "Live walkthrough and evidence storytelling",
+            "Executive summary within time limits",
+            "Handling technical Q&A and deep dives",
+            "Showcasing detection and defense results",
+            "Recording and sharing demo securely",
+            "Receiving and incorporating feedback"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 51: Demonstrations establishes why Structuring a security capstone demonstration and Live walkthrough and evidence storytelling matter in real professional work.",
+            "practicalConnection": "A strong demonstration makes complex security work understandable and credible to stakeholders and hiring teams.",
+            "applications": [
+              "Structuring a security capstone demonstration in production or applied projects",
+              "Live walkthrough and evidence storytelling in production or applied projects",
+              "Executive summary within time limits in production or applied projects"
+            ],
+            "outcome": "Present a capstone security engagement with clear evidence and confident Q&A."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m14-i02-class-52-review-and-next-steps",
+          "orderIndex": 2,
+          "itemType": "class",
+          "title": "Class 52: Review and Next Steps",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Capstone review and remediation planning",
+            "Continuous learning, labs and CTFs",
+            "Community involvement and responsible disclosure",
+            "Specialization roadmap: red, blue, cloud, AppSec, AI",
+            "Certification and study scheduling",
+            "Final professional checklist",
+            "Mock interview preparation and feedback loop"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 52: Review and Next Steps establishes why Capstone review and remediation planning and Continuous learning, labs and CTFs matter in real professional work.",
+            "practicalConnection": "Security is a continuous practice; a clear next-step plan turns bootcamp skills into career momentum.",
+            "applications": [
+              "Capstone review and remediation planning in production or applied projects",
+              "Continuous learning, labs and CTFs in production or applied projects",
+              "Community involvement and responsible disclosure in production or applied projects"
+            ],
+            "outcome": "Finalize remediation notes, a specialization roadmap and interview preparation."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m14-i03-capstone-and-demo-day-checkpoint",
+          "orderIndex": 3,
+          "itemType": "quiz",
+          "title": "Capstone and Demo Day checkpoint",
+          "targetDurationMinutes": 20,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m14-i04-final-capstone-end-to-end-vapt-soc-detection-ai-security-defense",
+          "orderIndex": 4,
+          "itemType": "capstone",
+          "title": "Final Capstone: End-to-End VAPT, SOC Detection & AI Security Defense Engagement",
+          "targetDurationMinutes": 120,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Deliver an end-to-end security engagement for a lab organization: authorized VAPT scope and findings, privilege escalation and evidence, SIEM/Sigma detection rules with triage, incident response/forensics timeline, cloud/IAM hardening and an agentic AI threat model with defense validation. Submit report, evidence, rules and demo.",
+          "pluginData": null,
+          "assignment": {
+            "type": "final_capstone",
+            "prompt": "Deliver an end-to-end security engagement for a lab organization: authorized VAPT scope and findings, privilege escalation and evidence, SIEM/Sigma detection rules with triage, incident response/forensics timeline, cloud/IAM hardening and an agentic AI threat model with defense validation. Submit report, evidence, rules and demo.",
+            "rubric": [
+              {
+                "criterion": "VAPT methodology, evidence and CVSS scoring",
+                "points": 20
+              },
+              {
+                "criterion": "Detection rules, SIEM triage and IR forensics",
+                "points": 20
+              },
+              {
+                "criterion": "Cloud hardening and misconfiguration remediation",
+                "points": 20
+              },
+              {
+                "criterion": "AI/agentic security threat model and defenses",
+                "points": 20
+              },
+              {
+                "criterion": "Executive communication, demo and ethics",
+                "points": 20
+              }
+            ]
+          }
+        },
+        {
+          "key": "m14-i05-professor-tou-live-voice-cyber-security-interview",
+          "orderIndex": 5,
+          "itemType": "mock_interview",
+          "title": "Professor Tou Live Voice Cyber Security Interview",
+          "targetDurationMinutes": 30,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Complete a live voice cyber security interview with Professor Tou: explain your capstone architecture and findings, walk through attack and defense decisions, answer scenario-based SOC/incident questions and defend your remediation trade-offs.",
+          "pluginData": null,
+          "assignment": null
+        }
+      ]
+    }
+  ]
+}

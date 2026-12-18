@@ -1,0 +1,41 @@
+{
+  "courseCode": "PL-ART-102",
+  "items": [
+    {
+      "itemKey": "m01-i01-class-01-swiss-grid-systems-modular-layouts",
+      "moduleOrder": 1,
+      "itemOrder": 1,
+      "title": "Class 01: Swiss Grid Systems & Modular Layouts",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m02-i01-class-02-islamic-geometric-patterns-girih-construction",
+      "moduleOrder": 2,
+      "itemOrder": 1,
+      "title": "Class 02: Islamic Geometric Patterns & Girih Construction",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m02-i02-conceptual-deep-dive-from-compass-construction-to-digital-tessel",
+      "moduleOrder": 2,
+      "itemOrder": 2,
+      "title": "Conceptual Deep Dive: From Compass Construction to Digital Tessellation",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m03-i01-class-03-color-systems-typography-spatial-drawing",
+      "moduleOrder": 3,
+      "itemOrder": 1,
+      "title": "Class 03: Color Systems, Typography & Spatial Drawing",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    }
+  ]
+}

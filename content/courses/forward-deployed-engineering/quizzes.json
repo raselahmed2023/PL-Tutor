@@ -1,0 +1,3822 @@
+{
+  "courseCode": "PL-FDE-201",
+  "quizzes": [
+    {
+      "itemKey": "m01-i05-getting-ready-to-build-checkpoint",
+      "moduleOrder": 1,
+      "itemOrder": 5,
+      "title": "Getting Ready to Build checkpoint",
+      "passThreshold": 90,
+      "questions": [
+        {
+          "id": "1f6bc2b530ababf2-1",
+          "prompt": "Which option best matches “the application that renders a web page and runs its client scripts”?",
+          "options": [
+            "Web server",
+            "Commit",
+            "Environment variable",
+            "Browser"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “Browser” is “the application that renders a web page and runs its client scripts”.",
+          "skill": "foundation",
+          "topic": "Browser",
+          "objective": "Recognize the prerequisite concept Browser.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "1f6bc2b530ababf2-2",
+          "prompt": "Which option best matches “the service that receives HTTP requests and sends responses”?",
+          "options": [
+            "Web server",
+            "Repository",
+            "Environment variable",
+            "Browser"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “Web server” is “the service that receives HTTP requests and sends responses”.",
+          "skill": "foundation",
+          "topic": "Web server",
+          "objective": "Recognize the prerequisite concept Web server.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "1f6bc2b530ababf2-3",
+          "prompt": "Which option best matches “a project store with versioned files and their history”?",
+          "options": [
+            "Commit",
+            "Repository",
+            "Browser",
+            "Web server"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “Repository” is “a project store with versioned files and their history”.",
+          "skill": "foundation",
+          "topic": "Repository",
+          "objective": "Recognize the prerequisite concept Repository.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "1f6bc2b530ababf2-4",
+          "prompt": "Which option best matches “a recorded snapshot of changes with a message and identifier”?",
+          "options": [
+            "Environment variable",
+            "Web server",
+            "Commit",
+            "Repository"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “Commit” is “a recorded snapshot of changes with a message and identifier”.",
+          "skill": "foundation",
+          "topic": "Commit",
+          "objective": "Recognize the prerequisite concept Commit.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "1f6bc2b530ababf2-5",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “a description of whose work is difficult, what happens and why it matters”",
+          "options": [
+            "Success metric",
+            "Pull request",
+            "Deployment",
+            "Problem statement"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “Problem statement” is “a description of whose work is difficult, what happens and why it matters”.",
+          "skill": "concept",
+          "topic": "Problem statement",
+          "objective": "Distinguish Problem statement from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "1f6bc2b530ababf2-6",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “a measurable outcome used to judge whether a change helped”",
+          "options": [
+            "Success metric",
+            "Feature branch",
+            "Deployment",
+            "Problem statement"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “Success metric” is “a measurable outcome used to judge whether a change helped”.",
+          "skill": "concept",
+          "topic": "Success metric",
+          "objective": "Distinguish Success metric from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "1f6bc2b530ababf2-7",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “an isolated line of development for one change”",
+          "options": [
+            "Pull request",
+            "Feature branch",
+            "Problem statement",
+            "Success metric"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “Feature branch” is “an isolated line of development for one change”.",
+          "skill": "concept",
+          "topic": "Feature branch",
+          "objective": "Distinguish Feature branch from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "1f6bc2b530ababf2-8",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “a proposal to review and merge changes into another branch”",
+          "options": [
+            "Deployment",
+            "Success metric",
+            "Pull request",
+            "Feature branch"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “Pull request” is “a proposal to review and merge changes into another branch”.",
+          "skill": "concept",
+          "topic": "Pull request",
+          "objective": "Distinguish Pull request from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "1f6bc2b530ababf2-9",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “the process of making a built application available in its target environment”",
+          "options": [
+            "Problem statement",
+            "Feature branch",
+            "Pull request",
+            "Deployment"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “Deployment” is “the process of making a built application available in its target environment”.",
+          "skill": "concept",
+          "topic": "Deployment",
+          "objective": "Distinguish Deployment from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "1f6bc2b530ababf2-10",
+          "prompt": "A customer asks for a chatbot. You first record that agents spend 20 minutes finding each refund policy. What have you begun drafting?",
+          "options": [
+            "Problem statement",
+            "Success metric",
+            "Pull request",
+            "Deployment"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “Problem statement” is “a description of whose work is difficult, what happens and why it matters”.",
+          "skill": "application",
+          "topic": "Problem statement",
+          "objective": "Identify when to apply Problem statement in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "1f6bc2b530ababf2-11",
+          "prompt": "The support team wants median reply time below five minutes. What does the median reply time represent?",
+          "options": [
+            "Feature branch",
+            "Success metric",
+            "Deployment",
+            "Problem statement"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “Success metric” is “a measurable outcome used to judge whether a change helped”.",
+          "skill": "application",
+          "topic": "Success metric",
+          "objective": "Identify when to apply Success metric in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "1f6bc2b530ababf2-12",
+          "prompt": "Two engineers need to experiment with different navigation designs without changing main. What should each create?",
+          "options": [
+            "Pull request",
+            "Problem statement",
+            "Feature branch",
+            "Success metric"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “Feature branch” is “an isolated line of development for one change”.",
+          "skill": "application",
+          "topic": "Feature branch",
+          "objective": "Identify when to apply Feature branch in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "1f6bc2b530ababf2-13",
+          "prompt": "A colleague needs to compare your changes against main and comment before they go live. What should you open?",
+          "options": [
+            "Deployment",
+            "Success metric",
+            "Feature branch",
+            "Pull request"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “Pull request” is “a proposal to review and merge changes into another branch”.",
+          "skill": "application",
+          "topic": "Pull request",
+          "objective": "Identify when to apply Pull request in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "1f6bc2b530ababf2-14",
+          "prompt": "All checks passed. Which step makes the approved build available to customers?",
+          "options": [
+            "Deployment",
+            "Problem statement",
+            "Feature branch",
+            "Pull request"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “Deployment” is “the process of making a built application available in its target environment”.",
+          "skill": "application",
+          "topic": "Deployment",
+          "objective": "Identify when to apply Deployment in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "1f6bc2b530ababf2-15",
+          "prompt": "Which application lets you inspect the rendered page and its network requests using built-in developer tools?",
+          "options": [
+            "Web server",
+            "Browser",
+            "Commit",
+            "Environment variable"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “Browser” is “the application that renders a web page and runs its client scripts”.",
+          "skill": "scenario",
+          "topic": "Browser",
+          "objective": "Identify when to apply Browser in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "1f6bc2b530ababf2-16",
+          "prompt": "An HTTP request reaches the service hosting a static page. Which component returns the HTML response?",
+          "options": [
+            "Repository",
+            "Environment variable",
+            "Web server",
+            "Browser"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “Web server” is “the service that receives HTTP requests and sends responses”.",
+          "skill": "scenario",
+          "topic": "Web server",
+          "objective": "Identify when to apply Web server in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "1f6bc2b530ababf2-17",
+          "prompt": "You need the source files and a history of how they changed over six months. What project resource should you open?",
+          "options": [
+            "Commit",
+            "Browser",
+            "Web server",
+            "Repository"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “Repository” is “a project store with versioned files and their history”.",
+          "skill": "scenario",
+          "topic": "Repository",
+          "objective": "Identify when to apply Repository in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "1f6bc2b530ababf2-18",
+          "prompt": "You want to save a reviewed set of local changes as a named point in Git history. Which record do you create?",
+          "options": [
+            "Commit",
+            "Environment variable",
+            "Web server",
+            "Repository"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “Commit” is “a recorded snapshot of changes with a message and identifier”.",
+          "skill": "scenario",
+          "topic": "Commit",
+          "objective": "Identify when to apply Commit in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "1f6bc2b530ababf2-19",
+          "prompt": "Before release, 100 cases took 12 minutes each on average. After release, the same number took 9 minutes each. How many staff-hours were saved?",
+          "options": [
+            "3 hours",
+            "5 hours",
+            "30 hours"
+          ],
+          "correctIndex": 1,
+          "explanation": "Each case saves three minutes. Three hundred minutes across the 100 cases equals five hours.",
+          "skill": "advanced",
+          "topic": "Measuring time saved",
+          "objective": "Apply Measuring time saved in a new situation and justify the result.",
+          "draft": true,
+          "difficulty": "advanced"
+        },
+        {
+          "id": "1f6bc2b530ababf2-20",
+          "prompt": "A ticket includes a private access token and a short error message. What should an engineer share with a coding assistant to investigate a formatting bug?",
+          "options": [
+            "The full ticket including the token",
+            "A copy of the entire customer database",
+            "A minimal example with synthetic values and a sanitized error"
+          ],
+          "correctIndex": 2,
+          "explanation": "A small reproducible example isolates the formatting issue while keeping credentials and customer data private.",
+          "skill": "advanced",
+          "topic": "Responsible use of a coding assistant",
+          "objective": "Apply Responsible use of a coding assistant in a new situation and justify the result.",
+          "draft": true,
+          "difficulty": "advanced"
+        }
+      ]
+    },
+    {
+      "itemKey": "m02-i05-software-engineering-fundamentals-checkpoint",
+      "moduleOrder": 2,
+      "itemOrder": 5,
+      "title": "Software Engineering Fundamentals checkpoint",
+      "passThreshold": 90,
+      "questions": [
+        {
+          "id": "0d263de958e505df-1",
+          "prompt": "Which option best matches “the markup that describes the structure of a web document”?",
+          "options": [
+            "CSS",
+            "HTML",
+            "Alternative text",
+            "Viewport"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “HTML” is “the markup that describes the structure of a web document”.",
+          "skill": "foundation",
+          "topic": "HTML",
+          "objective": "Recognize the prerequisite concept HTML.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "0d263de958e505df-2",
+          "prompt": "Which option best matches “the rules that control presentation and layout”?",
+          "options": [
+            "JavaScript",
+            "Viewport",
+            "CSS",
+            "HTML"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “CSS” is “the rules that control presentation and layout”.",
+          "skill": "foundation",
+          "topic": "CSS",
+          "objective": "Recognize the prerequisite concept CSS.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "0d263de958e505df-3",
+          "prompt": "Which option best matches “the programming language used for browser interaction logic”?",
+          "options": [
+            "Alternative text",
+            "HTML",
+            "CSS",
+            "JavaScript"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “JavaScript” is “the programming language used for browser interaction logic”.",
+          "skill": "foundation",
+          "topic": "JavaScript",
+          "objective": "Recognize the prerequisite concept JavaScript.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "0d263de958e505df-4",
+          "prompt": "Which option best matches “the text equivalent of a meaningful image”?",
+          "options": [
+            "Alternative text",
+            "Viewport",
+            "CSS",
+            "JavaScript"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “Alternative text” is “the text equivalent of a meaningful image”.",
+          "skill": "foundation",
+          "topic": "Alternative text",
+          "objective": "Recognize the prerequisite concept Alternative text.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "0d263de958e505df-5",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “using elements whose meaning describes the purpose of their content”",
+          "options": [
+            "Flexbox",
+            "Semantic HTML",
+            "Design token",
+            "Acceptance criterion"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “Semantic HTML” is “using elements whose meaning describes the purpose of their content”.",
+          "skill": "concept",
+          "topic": "Semantic HTML",
+          "objective": "Distinguish Semantic HTML from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "0d263de958e505df-6",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “a layout model designed around a main axis and a cross axis”",
+          "options": [
+            "CSS Grid",
+            "Acceptance criterion",
+            "Flexbox",
+            "Semantic HTML"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “Flexbox” is “a layout model designed around a main axis and a cross axis”.",
+          "skill": "concept",
+          "topic": "Flexbox",
+          "objective": "Distinguish Flexbox from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "0d263de958e505df-7",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “a layout model with explicit rows and columns”",
+          "options": [
+            "Design token",
+            "Semantic HTML",
+            "Flexbox",
+            "CSS Grid"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “CSS Grid” is “a layout model with explicit rows and columns”.",
+          "skill": "concept",
+          "topic": "CSS Grid",
+          "objective": "Distinguish CSS Grid from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "0d263de958e505df-8",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “a named design value shared across components”",
+          "options": [
+            "Design token",
+            "Acceptance criterion",
+            "Flexbox",
+            "CSS Grid"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “Design token” is “a named design value shared across components”.",
+          "skill": "concept",
+          "topic": "Design token",
+          "objective": "Distinguish Design token from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "0d263de958e505df-9",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “an observable condition that a feature must meet to be accepted”",
+          "options": [
+            "Semantic HTML",
+            "Acceptance criterion",
+            "CSS Grid",
+            "Design token"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “Acceptance criterion” is “an observable condition that a feature must meet to be accepted”.",
+          "skill": "concept",
+          "topic": "Acceptance criterion",
+          "objective": "Distinguish Acceptance criterion from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "0d263de958e505df-10",
+          "prompt": "A page uses generic containers throughout. You replace its main links container with a nav element and its primary content with main. What principle guides that change?",
+          "options": [
+            "Flexbox",
+            "Design token",
+            "Semantic HTML",
+            "Acceptance criterion"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “Semantic HTML” is “using elements whose meaning describes the purpose of their content”.",
+          "skill": "application",
+          "topic": "Semantic HTML",
+          "objective": "Identify when to apply Semantic HTML in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "0d263de958e505df-11",
+          "prompt": "A toolbar should line up along one horizontal axis and distribute spare space between controls. Which layout model directly fits this one-dimensional task?",
+          "options": [
+            "CSS Grid",
+            "Acceptance criterion",
+            "Semantic HTML",
+            "Flexbox"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “Flexbox” is “a layout model designed around a main axis and a cross axis”.",
+          "skill": "application",
+          "topic": "Flexbox",
+          "objective": "Identify when to apply Flexbox in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "0d263de958e505df-12",
+          "prompt": "A gallery must align items down columns as well as across rows. Which layout model provides explicit tracks in both directions?",
+          "options": [
+            "CSS Grid",
+            "Design token",
+            "Semantic HTML",
+            "Flexbox"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “CSS Grid” is “a layout model with explicit rows and columns”.",
+          "skill": "application",
+          "topic": "CSS Grid",
+          "objective": "Identify when to apply CSS Grid in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "0d263de958e505df-13",
+          "prompt": "The brand accent changes once and all button themes update because they reference the same named color. What is the shared value called?",
+          "options": [
+            "Acceptance criterion",
+            "Design token",
+            "Flexbox",
+            "CSS Grid"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “Design token” is “a named design value shared across components”.",
+          "skill": "application",
+          "topic": "Design token",
+          "objective": "Identify when to apply Design token in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "0d263de958e505df-14",
+          "prompt": "The design brief says, “At 320 px, submit must remain visible without horizontal scrolling.” What role does that statement play during review?",
+          "options": [
+            "Semantic HTML",
+            "CSS Grid",
+            "Acceptance criterion",
+            "Design token"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “Acceptance criterion” is “an observable condition that a feature must meet to be accepted”.",
+          "skill": "application",
+          "topic": "Acceptance criterion",
+          "objective": "Identify when to apply Acceptance criterion in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "0d263de958e505df-15",
+          "prompt": "Which document language would you edit to insert a heading before a list?",
+          "options": [
+            "CSS",
+            "Alternative text",
+            "Viewport",
+            "HTML"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “HTML” is “the markup that describes the structure of a web document”.",
+          "skill": "scenario",
+          "topic": "HTML",
+          "objective": "Identify when to apply HTML in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "0d263de958e505df-16",
+          "prompt": "To change line height without changing document content, which language should you edit?",
+          "options": [
+            "CSS",
+            "JavaScript",
+            "Viewport",
+            "HTML"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “CSS” is “the rules that control presentation and layout”.",
+          "skill": "scenario",
+          "topic": "CSS",
+          "objective": "Identify when to apply CSS in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "0d263de958e505df-17",
+          "prompt": "A button should update a counter after each click without reloading the page. Which browser language can handle the event?",
+          "options": [
+            "Alternative text",
+            "JavaScript",
+            "HTML",
+            "CSS"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “JavaScript” is “the programming language used for browser interaction logic”.",
+          "skill": "scenario",
+          "topic": "JavaScript",
+          "objective": "Identify when to apply JavaScript in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "0d263de958e505df-18",
+          "prompt": "An image contains a meaningful chart. Which image attribute's content should describe its essential message to someone who cannot see it?",
+          "options": [
+            "Viewport",
+            "CSS",
+            "Alternative text",
+            "JavaScript"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “Alternative text” is “the text equivalent of a meaningful image”.",
+          "skill": "scenario",
+          "topic": "Alternative text",
+          "objective": "Identify when to apply Alternative text in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "0d263de958e505df-19",
+          "prompt": "A design turns an ordinary div into a clickable menu toggle. It must work with a keyboard and announce whether its panel is open. Which replacement best meets both requirements?",
+          "options": [
+            "A styled div with only a pointer click handler",
+            "A native button with an accurate aria-expanded state",
+            "A decorative image with the current state shown only by color"
+          ],
+          "correctIndex": 1,
+          "explanation": "A native button supports keyboard activation. Updating aria-expanded exposes the current panel state to assistive technology.",
+          "skill": "advanced",
+          "topic": "Accessible interaction",
+          "objective": "Apply Accessible interaction in a new situation and justify the result.",
+          "draft": true,
+          "difficulty": "advanced"
+        },
+        {
+          "id": "0d263de958e505df-20",
+          "prompt": "A box uses content-box sizing, width 200 px, left and right padding of 12 px each and a 2 px border on both sides. What is its border-box width?",
+          "options": [
+            "224 px",
+            "200 px",
+            "228 px"
+          ],
+          "correctIndex": 2,
+          "explanation": "Content width, two paddings and two borders total 200 + 24 + 4 = 228 px.",
+          "skill": "advanced",
+          "topic": "CSS box sizing",
+          "objective": "Apply CSS box sizing in a new situation and justify the result.",
+          "draft": true,
+          "difficulty": "advanced"
+        }
+      ]
+    },
+    {
+      "itemKey": "m03-i05-milestone-2-90-quiz-gate",
+      "moduleOrder": 3,
+      "itemOrder": 5,
+      "title": "Milestone 2 90% Quiz Gate",
+      "passThreshold": 90,
+      "questions": [
+        {
+          "id": "98be5b26f3a3133c-1",
+          "prompt": "Which option best matches “true or false value”?",
+          "options": [
+            "boolean",
+            "string",
+            "undefined",
+            "null"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “boolean” is “true or false value”.",
+          "skill": "foundation",
+          "topic": "boolean",
+          "objective": "Recognize the prerequisite concept boolean.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "98be5b26f3a3133c-2",
+          "prompt": "Which option best matches “sequence of characters”?",
+          "options": [
+            "number",
+            "string",
+            "null",
+            "boolean"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “string” is “sequence of characters”.",
+          "skill": "foundation",
+          "topic": "string",
+          "objective": "Recognize the prerequisite concept string.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "98be5b26f3a3133c-3",
+          "prompt": "Which option best matches “JavaScript type of 4.5”?",
+          "options": [
+            "undefined",
+            "boolean",
+            "number",
+            "string"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “number” is “JavaScript type of 4.5”.",
+          "skill": "foundation",
+          "topic": "number",
+          "objective": "Recognize the prerequisite concept number.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "98be5b26f3a3133c-4",
+          "prompt": "Which option best matches “initial value of an uninitialized let variable”?",
+          "options": [
+            "null",
+            "string",
+            "number",
+            "undefined"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “undefined” is “initial value of an uninitialized let variable”.",
+          "skill": "foundation",
+          "topic": "undefined",
+          "objective": "Recognize the prerequisite concept undefined.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "98be5b26f3a3133c-5",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “compare JavaScript values without type coercion”",
+          "options": [
+            "strict equality",
+            "ternary",
+            "continue",
+            "const"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “strict equality” is “compare JavaScript values without type coercion”.",
+          "skill": "concept",
+          "topic": "strict equality",
+          "objective": "Distinguish strict equality from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "98be5b26f3a3133c-6",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “choose an expression using a condition”",
+          "options": [
+            "break",
+            "ternary",
+            "const",
+            "strict equality"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “ternary” is “choose an expression using a condition”.",
+          "skill": "concept",
+          "topic": "ternary",
+          "objective": "Distinguish ternary from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "98be5b26f3a3133c-7",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “exit a loop early”",
+          "options": [
+            "continue",
+            "strict equality",
+            "break",
+            "ternary"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “break” is “exit a loop early”.",
+          "skill": "concept",
+          "topic": "break",
+          "objective": "Distinguish break from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "98be5b26f3a3133c-8",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “skip to the next iteration”",
+          "options": [
+            "const",
+            "ternary",
+            "break",
+            "continue"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “continue” is “skip to the next iteration”.",
+          "skill": "concept",
+          "topic": "continue",
+          "objective": "Distinguish continue from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "98be5b26f3a3133c-9",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “declare a binding that cannot be reassigned”",
+          "options": [
+            "const",
+            "strict equality",
+            "break",
+            "continue"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “const” is “declare a binding that cannot be reassigned”.",
+          "skill": "concept",
+          "topic": "const",
+          "objective": "Distinguish const from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "98be5b26f3a3133c-10",
+          "prompt": "Compare 3 with \"3\" in JavaScript without converting either operand. Which option fits?",
+          "options": [
+            "ternary",
+            "strict equality",
+            "continue",
+            "const"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “strict equality” is “compare JavaScript values without type coercion”.",
+          "skill": "application",
+          "topic": "strict equality",
+          "objective": "Identify when to apply strict equality in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "98be5b26f3a3133c-11",
+          "prompt": "Choose one of two expressions with condition ? a : b. Which option fits?",
+          "options": [
+            "break",
+            "const",
+            "ternary",
+            "strict equality"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “ternary” is “choose an expression using a condition”.",
+          "skill": "application",
+          "topic": "ternary",
+          "objective": "Identify when to apply ternary in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "98be5b26f3a3133c-12",
+          "prompt": "Exit the nearest loop immediately. Which option fits?",
+          "options": [
+            "continue",
+            "strict equality",
+            "ternary",
+            "break"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “break” is “exit a loop early”.",
+          "skill": "application",
+          "topic": "break",
+          "objective": "Identify when to apply break in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "98be5b26f3a3133c-13",
+          "prompt": "Skip only the rest of the current loop iteration. Which option fits?",
+          "options": [
+            "continue",
+            "const",
+            "ternary",
+            "break"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “continue” is “skip to the next iteration”.",
+          "skill": "application",
+          "topic": "continue",
+          "objective": "Identify when to apply continue in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "98be5b26f3a3133c-14",
+          "prompt": "Declare a binding that cannot be reassigned. Which option fits?",
+          "options": [
+            "strict equality",
+            "const",
+            "break",
+            "continue"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “const” is “declare a binding that cannot be reassigned”.",
+          "skill": "application",
+          "topic": "const",
+          "objective": "Identify when to apply const in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "98be5b26f3a3133c-15",
+          "prompt": "Choose the type of a true or false result. Which option fits?",
+          "options": [
+            "string",
+            "undefined",
+            "boolean",
+            "null"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “boolean” is “true or false value”.",
+          "skill": "scenario",
+          "topic": "boolean",
+          "objective": "Identify when to apply boolean in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "98be5b26f3a3133c-16",
+          "prompt": "Represent a postal code with a leading zero as text. Which option fits?",
+          "options": [
+            "number",
+            "null",
+            "boolean",
+            "string"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “string” is “sequence of characters”.",
+          "skill": "scenario",
+          "topic": "string",
+          "objective": "Identify when to apply string in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "98be5b26f3a3133c-17",
+          "prompt": "Identify the JavaScript type of 3.14. Which option fits?",
+          "options": [
+            "number",
+            "undefined",
+            "boolean",
+            "string"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “number” is “JavaScript type of 4.5”.",
+          "skill": "scenario",
+          "topic": "number",
+          "objective": "Identify when to apply number in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "98be5b26f3a3133c-18",
+          "prompt": "Read a declared but uninitialized JavaScript variable. Which option fits?",
+          "options": [
+            "null",
+            "undefined",
+            "string",
+            "number"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “undefined” is “initial value of an uninitialized let variable”.",
+          "skill": "scenario",
+          "topic": "undefined",
+          "objective": "Identify when to apply undefined in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "98be5b26f3a3133c-19",
+          "prompt": "In JavaScript, let s = 0. For each x in [1, 2, 3, 4], skip x when x === 2, stop when x === 4, and otherwise add x to s. What is s afterward?",
+          "options": [
+            "6",
+            "8",
+            "4"
+          ],
+          "correctIndex": 2,
+          "explanation": "Only 1 and 3 are added. The second value is skipped and the loop stops before adding four.",
+          "skill": "advanced",
+          "topic": "Control flow",
+          "objective": "Apply Control flow in a new situation and justify the result.",
+          "draft": true,
+          "difficulty": "advanced"
+        },
+        {
+          "id": "98be5b26f3a3133c-20",
+          "prompt": "What is the value of [1,2,3].filter(x => x > 1).length?",
+          "options": [
+            "2",
+            "3",
+            "1"
+          ],
+          "correctIndex": 0,
+          "explanation": "The filtered array retains only 2 and 3.",
+          "skill": "advanced",
+          "topic": "Array filtering",
+          "objective": "Apply Array filtering in a new situation and justify the result.",
+          "draft": true,
+          "difficulty": "advanced"
+        }
+      ]
+    },
+    {
+      "itemKey": "m04-i05-interactive-software-engineering-checkpoint",
+      "moduleOrder": 4,
+      "itemOrder": 5,
+      "title": "Interactive Software Engineering checkpoint",
+      "passThreshold": 90,
+      "questions": [
+        {
+          "id": "1c606beaebad07bf-1",
+          "prompt": "Which option best matches “a type that permits any one of several declared alternatives”?",
+          "options": [
+            "Union type",
+            "Tuple",
+            "Prop",
+            "Event handler"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “Union type” is “a type that permits any one of several declared alternatives”.",
+          "skill": "foundation",
+          "topic": "Union type",
+          "objective": "Recognize the prerequisite concept Union type.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "1c606beaebad07bf-2",
+          "prompt": "Which option best matches “an array type whose positions have specified meanings and types”?",
+          "options": [
+            "Generic type parameter",
+            "Tuple",
+            "Event handler",
+            "Union type"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “Tuple” is “an array type whose positions have specified meanings and types”.",
+          "skill": "foundation",
+          "topic": "Tuple",
+          "objective": "Recognize the prerequisite concept Tuple.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "1c606beaebad07bf-3",
+          "prompt": "Which option best matches “a placeholder that connects related types across a reusable signature”?",
+          "options": [
+            "Prop",
+            "Union type",
+            "Generic type parameter",
+            "Tuple"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “Generic type parameter” is “a placeholder that connects related types across a reusable signature”.",
+          "skill": "foundation",
+          "topic": "Generic type parameter",
+          "objective": "Recognize the prerequisite concept Generic type parameter.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "1c606beaebad07bf-4",
+          "prompt": "Which option best matches “a value passed into a React component by its parent”?",
+          "options": [
+            "Event handler",
+            "Tuple",
+            "Generic type parameter",
+            "Prop"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “Prop” is “a value passed into a React component by its parent”.",
+          "skill": "foundation",
+          "topic": "Prop",
+          "objective": "Recognize the prerequisite concept Prop.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "1c606beaebad07bf-5",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “using a checked condition to refine a value’s possible types”",
+          "options": [
+            "Type narrowing",
+            "Runtime validation",
+            "Lifting state",
+            "Empty state"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “Type narrowing” is “using a checked condition to refine a value’s possible types”.",
+          "skill": "concept",
+          "topic": "Type narrowing",
+          "objective": "Distinguish Type narrowing from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "1c606beaebad07bf-6",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “checking an incoming value against a contract during execution”",
+          "options": [
+            "Controlled input",
+            "Runtime validation",
+            "Empty state",
+            "Type narrowing"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “Runtime validation” is “checking an incoming value against a contract during execution”.",
+          "skill": "concept",
+          "topic": "Runtime validation",
+          "objective": "Distinguish Runtime validation from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "1c606beaebad07bf-7",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “a form control whose displayed value comes from application state”",
+          "options": [
+            "Lifting state",
+            "Type narrowing",
+            "Controlled input",
+            "Runtime validation"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “Controlled input” is “a form control whose displayed value comes from application state”.",
+          "skill": "concept",
+          "topic": "Controlled input",
+          "objective": "Distinguish Controlled input from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "1c606beaebad07bf-8",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “moving shared state to the nearest common parent of its consumers”",
+          "options": [
+            "Empty state",
+            "Runtime validation",
+            "Controlled input",
+            "Lifting state"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “Lifting state” is “moving shared state to the nearest common parent of its consumers”.",
+          "skill": "concept",
+          "topic": "Lifting state",
+          "objective": "Distinguish Lifting state from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "1c606beaebad07bf-9",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “feedback shown when a successful request yields no records”",
+          "options": [
+            "Empty state",
+            "Type narrowing",
+            "Controlled input",
+            "Lifting state"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “Empty state” is “feedback shown when a successful request yields no records”.",
+          "skill": "concept",
+          "topic": "Empty state",
+          "objective": "Distinguish Empty state from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "1c606beaebad07bf-10",
+          "prompt": "A value can be a string or null. After checking it is non-null, the compiler permits string methods. Which mechanism made that possible?",
+          "options": [
+            "Runtime validation",
+            "Type narrowing",
+            "Lifting state",
+            "Empty state"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “Type narrowing” is “using a checked condition to refine a value’s possible types”.",
+          "skill": "application",
+          "topic": "Type narrowing",
+          "objective": "Identify when to apply Type narrowing in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "1c606beaebad07bf-11",
+          "prompt": "A third-party response claims to contain an array, but actually contains an object. What should detect the mismatch before rendering?",
+          "options": [
+            "Controlled input",
+            "Empty state",
+            "Runtime validation",
+            "Type narrowing"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “Runtime validation” is “checking an incoming value against a contract during execution”.",
+          "skill": "application",
+          "topic": "Runtime validation",
+          "objective": "Identify when to apply Runtime validation in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "1c606beaebad07bf-12",
+          "prompt": "A text field reads its value from React state, and its change event updates that state. Which form pattern does this illustrate?",
+          "options": [
+            "Lifting state",
+            "Type narrowing",
+            "Runtime validation",
+            "Controlled input"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “Controlled input” is “a form control whose displayed value comes from application state”.",
+          "skill": "application",
+          "topic": "Controlled input",
+          "objective": "Identify when to apply Controlled input in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "1c606beaebad07bf-13",
+          "prompt": "A filter and a sibling results list must always agree on the selected category. What change lets their common parent own the selection?",
+          "options": [
+            "Lifting state",
+            "Empty state",
+            "Runtime validation",
+            "Controlled input"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “Lifting state” is “moving shared state to the nearest common parent of its consumers”.",
+          "skill": "application",
+          "topic": "Lifting state",
+          "objective": "Identify when to apply Lifting state in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "1c606beaebad07bf-14",
+          "prompt": "The server replies successfully with an empty array. Which view should replace the loading spinner?",
+          "options": [
+            "Type narrowing",
+            "Empty state",
+            "Controlled input",
+            "Lifting state"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “Empty state” is “feedback shown when a successful request yields no records”.",
+          "skill": "application",
+          "topic": "Empty state",
+          "objective": "Identify when to apply Empty state in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "1c606beaebad07bf-15",
+          "prompt": "A status field may hold exactly the strings “idle”, “loading” or “done”. Which type construction expresses these literal alternatives?",
+          "options": [
+            "Tuple",
+            "Prop",
+            "Union type",
+            "Event handler"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “Union type” is “a type that permits any one of several declared alternatives”.",
+          "skill": "scenario",
+          "topic": "Union type",
+          "objective": "Identify when to apply Union type in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "1c606beaebad07bf-16",
+          "prompt": "An ordered pair must contain a string at index zero and a number at index one. Which fixed-position type fits?",
+          "options": [
+            "Generic type parameter",
+            "Event handler",
+            "Union type",
+            "Tuple"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “Tuple” is “an array type whose positions have specified meanings and types”.",
+          "skill": "scenario",
+          "topic": "Tuple",
+          "objective": "Identify when to apply Tuple in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "1c606beaebad07bf-17",
+          "prompt": "A reusable identity function should return exactly the input type for each invocation. What links its argument and result types?",
+          "options": [
+            "Generic type parameter",
+            "Prop",
+            "Union type",
+            "Tuple"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “Generic type parameter” is “a placeholder that connects related types across a reusable signature”.",
+          "skill": "scenario",
+          "topic": "Generic type parameter",
+          "objective": "Identify when to apply Generic type parameter in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "1c606beaebad07bf-18",
+          "prompt": "The parent renders a child and supplies its caption through the caption attribute. What is that value to the child?",
+          "options": [
+            "Event handler",
+            "Prop",
+            "Tuple",
+            "Generic type parameter"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “Prop” is “a value passed into a React component by its parent”.",
+          "skill": "scenario",
+          "topic": "Prop",
+          "objective": "Identify when to apply Prop in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "1c606beaebad07bf-19",
+          "prompt": "Two requests search for “ca” and then “cat”. The second finishes first. How can the UI prevent the late first response from replacing the newer results?",
+          "options": [
+            "Apply every response in arrival order",
+            "Apply results only when their request identifier matches the latest search",
+            "Clear the list whenever any request finishes"
+          ],
+          "correctIndex": 1,
+          "explanation": "A monotonically assigned request identifier lets the component reject outdated responses, regardless of network timing.",
+          "skill": "advanced",
+          "topic": "Stale response handling",
+          "objective": "Apply Stale response handling in a new situation and justify the result.",
+          "draft": true,
+          "difficulty": "advanced"
+        },
+        {
+          "id": "1c606beaebad07bf-20",
+          "prompt": "What does [0, 2, 3, 4].filter(x => x > 1).map(x => x * 2) produce in JavaScript?",
+          "options": [
+            "[0, 4, 6, 8]",
+            "[2, 3, 4]",
+            "[4, 6, 8]"
+          ],
+          "correctIndex": 2,
+          "explanation": "The filter retains 2, 3 and 4. The map then doubles each retained number.",
+          "skill": "advanced",
+          "topic": "Array transformations",
+          "objective": "Apply Array transformations in a new situation and justify the result.",
+          "draft": true,
+          "difficulty": "advanced"
+        }
+      ]
+    },
+    {
+      "itemKey": "m05-i05-foundation-90-quiz-gate",
+      "moduleOrder": 5,
+      "itemOrder": 5,
+      "title": "Foundation 90% Quiz Gate",
+      "passThreshold": 90,
+      "questions": [
+        {
+          "id": "58eb39e0119bfbcd-1",
+          "prompt": "Which option best matches “compare JavaScript values without type coercion”?",
+          "options": [
+            "strict equality",
+            "ternary",
+            "continue",
+            "const"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “strict equality” is “compare JavaScript values without type coercion”.",
+          "skill": "foundation",
+          "topic": "strict equality",
+          "objective": "Recognize the prerequisite concept strict equality.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "58eb39e0119bfbcd-2",
+          "prompt": "Which option best matches “choose an expression using a condition”?",
+          "options": [
+            "break",
+            "ternary",
+            "const",
+            "strict equality"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “ternary” is “choose an expression using a condition”.",
+          "skill": "foundation",
+          "topic": "ternary",
+          "objective": "Recognize the prerequisite concept ternary.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "58eb39e0119bfbcd-3",
+          "prompt": "Which option best matches “exit a loop early”?",
+          "options": [
+            "continue",
+            "strict equality",
+            "break",
+            "ternary"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “break” is “exit a loop early”.",
+          "skill": "foundation",
+          "topic": "break",
+          "objective": "Recognize the prerequisite concept break.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "58eb39e0119bfbcd-4",
+          "prompt": "Which option best matches “skip to the next iteration”?",
+          "options": [
+            "const",
+            "ternary",
+            "break",
+            "continue"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “continue” is “skip to the next iteration”.",
+          "skill": "foundation",
+          "topic": "continue",
+          "objective": "Recognize the prerequisite concept continue.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "58eb39e0119bfbcd-5",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “early working version to test an idea”",
+          "options": [
+            "prototype",
+            "acceptance test",
+            "refactor",
+            "version control"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “prototype” is “early working version to test an idea”.",
+          "skill": "concept",
+          "topic": "prototype",
+          "objective": "Distinguish prototype from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "58eb39e0119bfbcd-6",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “verify a user requirement”",
+          "options": [
+            "code review",
+            "acceptance test",
+            "version control",
+            "prototype"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “acceptance test” is “verify a user requirement”.",
+          "skill": "concept",
+          "topic": "acceptance test",
+          "objective": "Distinguish acceptance test from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "58eb39e0119bfbcd-7",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “inspect a proposed change”",
+          "options": [
+            "refactor",
+            "prototype",
+            "code review",
+            "acceptance test"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “code review” is “inspect a proposed change”.",
+          "skill": "concept",
+          "topic": "code review",
+          "objective": "Distinguish code review from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "58eb39e0119bfbcd-8",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “improve structure while preserving behavior”",
+          "options": [
+            "version control",
+            "acceptance test",
+            "code review",
+            "refactor"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “refactor” is “improve structure while preserving behavior”.",
+          "skill": "concept",
+          "topic": "refactor",
+          "objective": "Distinguish refactor from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "58eb39e0119bfbcd-9",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “track changes over time”",
+          "options": [
+            "version control",
+            "prototype",
+            "code review",
+            "refactor"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “version control” is “track changes over time”.",
+          "skill": "concept",
+          "topic": "version control",
+          "objective": "Distinguish version control from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "58eb39e0119bfbcd-10",
+          "prompt": "Show a rough interactive model to users before building the full service. Which option fits?",
+          "options": [
+            "acceptance test",
+            "prototype",
+            "refactor",
+            "version control"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “prototype” is “early working version to test an idea”.",
+          "skill": "application",
+          "topic": "prototype",
+          "objective": "Identify when to apply prototype in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "58eb39e0119bfbcd-11",
+          "prompt": "Verify a feature against a requirement agreed with the client. Which option fits?",
+          "options": [
+            "code review",
+            "version control",
+            "acceptance test",
+            "prototype"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “acceptance test” is “verify a user requirement”.",
+          "skill": "application",
+          "topic": "acceptance test",
+          "objective": "Identify when to apply acceptance test in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "58eb39e0119bfbcd-12",
+          "prompt": "Ask a teammate to inspect a proposed code change. Which option fits?",
+          "options": [
+            "refactor",
+            "prototype",
+            "acceptance test",
+            "code review"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “code review” is “inspect a proposed change”.",
+          "skill": "application",
+          "topic": "code review",
+          "objective": "Identify when to apply code review in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "58eb39e0119bfbcd-13",
+          "prompt": "Improve code structure while preserving observable behavior. Which option fits?",
+          "options": [
+            "refactor",
+            "version control",
+            "acceptance test",
+            "code review"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “refactor” is “improve structure while preserving behavior”.",
+          "skill": "application",
+          "topic": "refactor",
+          "objective": "Identify when to apply refactor in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "58eb39e0119bfbcd-14",
+          "prompt": "Track revisions and restore an earlier source state. Which option fits?",
+          "options": [
+            "prototype",
+            "version control",
+            "code review",
+            "refactor"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “version control” is “track changes over time”.",
+          "skill": "application",
+          "topic": "version control",
+          "objective": "Identify when to apply version control in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "58eb39e0119bfbcd-15",
+          "prompt": "Compare 3 with \"3\" in JavaScript without converting either operand. Which option fits?",
+          "options": [
+            "ternary",
+            "continue",
+            "strict equality",
+            "const"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “strict equality” is “compare JavaScript values without type coercion”.",
+          "skill": "scenario",
+          "topic": "strict equality",
+          "objective": "Identify when to apply strict equality in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "58eb39e0119bfbcd-16",
+          "prompt": "Choose one of two expressions with condition ? a : b. Which option fits?",
+          "options": [
+            "break",
+            "const",
+            "strict equality",
+            "ternary"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “ternary” is “choose an expression using a condition”.",
+          "skill": "scenario",
+          "topic": "ternary",
+          "objective": "Identify when to apply ternary in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "58eb39e0119bfbcd-17",
+          "prompt": "Exit the nearest loop immediately. Which option fits?",
+          "options": [
+            "break",
+            "continue",
+            "strict equality",
+            "ternary"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “break” is “exit a loop early”.",
+          "skill": "scenario",
+          "topic": "break",
+          "objective": "Identify when to apply break in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "58eb39e0119bfbcd-18",
+          "prompt": "Skip only the rest of the current loop iteration. Which option fits?",
+          "options": [
+            "const",
+            "continue",
+            "ternary",
+            "break"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “continue” is “skip to the next iteration”.",
+          "skill": "scenario",
+          "topic": "continue",
+          "objective": "Identify when to apply continue in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "58eb39e0119bfbcd-19",
+          "prompt": "A function must return true for totals greater than or equal to 10. After a rewrite it returns total > 10. Which single input exposes the behavioral change?",
+          "options": [
+            "9",
+            "10",
+            "11"
+          ],
+          "correctIndex": 1,
+          "explanation": "At the threshold the old rule includes the value and the new rule excludes it. Both agree on either side.",
+          "skill": "advanced",
+          "topic": "Behavioral equivalence",
+          "objective": "Apply Behavioral equivalence in a new situation and justify the result.",
+          "draft": true,
+          "difficulty": "advanced"
+        },
+        {
+          "id": "58eb39e0119bfbcd-20",
+          "prompt": "A requirement says orders of $50 or more ship free. Which pair most directly tests the inclusive boundary?",
+          "options": [
+            "$30 and $40",
+            "$60 and $70",
+            "$49.99 and $50.00"
+          ],
+          "correctIndex": 2,
+          "explanation": "The first pair straddles the exact transition.",
+          "skill": "advanced",
+          "topic": "Boundary testing",
+          "objective": "Apply Boundary testing in a new situation and justify the result.",
+          "draft": true,
+          "difficulty": "advanced"
+        }
+      ]
+    },
+    {
+      "itemKey": "m06-i05-full-cycle-feature-development-checkpoint",
+      "moduleOrder": 6,
+      "itemOrder": 5,
+      "title": "Full-Cycle Feature Development checkpoint",
+      "passThreshold": 90,
+      "questions": [
+        {
+          "id": "cc3a733e27dc9baf-1",
+          "prompt": "Which option best matches “establishing the identity of a user”?",
+          "options": [
+            "Authentication",
+            "Authorization",
+            "Callback URL",
+            "Dynamic route segment"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “Authentication” is “establishing the identity of a user”.",
+          "skill": "foundation",
+          "topic": "Authentication",
+          "objective": "Recognize the prerequisite concept Authentication.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "cc3a733e27dc9baf-2",
+          "prompt": "Which option best matches “deciding whether an identified user may perform an action”?",
+          "options": [
+            "Session",
+            "Authorization",
+            "Dynamic route segment",
+            "Authentication"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “Authorization” is “deciding whether an identified user may perform an action”.",
+          "skill": "foundation",
+          "topic": "Authorization",
+          "objective": "Recognize the prerequisite concept Authorization.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "cc3a733e27dc9baf-3",
+          "prompt": "Which option best matches “a bounded period of authenticated interaction maintained across requests”?",
+          "options": [
+            "Callback URL",
+            "Authentication",
+            "Session",
+            "Authorization"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “Session” is “a bounded period of authenticated interaction maintained across requests”.",
+          "skill": "foundation",
+          "topic": "Session",
+          "objective": "Recognize the prerequisite concept Session.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "cc3a733e27dc9baf-4",
+          "prompt": "Which option best matches “the destination where an identity provider returns the browser after sign-in”?",
+          "options": [
+            "Dynamic route segment",
+            "Authorization",
+            "Session",
+            "Callback URL"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “Callback URL” is “the destination where an identity provider returns the browser after sign-in”.",
+          "skill": "foundation",
+          "topic": "Callback URL",
+          "objective": "Recognize the prerequisite concept Callback URL.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "cc3a733e27dc9baf-5",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “a React component that renders on the server and can directly read private server resources”",
+          "options": [
+            "Server Component",
+            "Client Component",
+            "Shared layout",
+            "Error boundary"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “Server Component” is “a React component that renders on the server and can directly read private server resources”.",
+          "skill": "concept",
+          "topic": "Server Component",
+          "objective": "Distinguish Server Component from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "cc3a733e27dc9baf-6",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “a React component that can use browser event handlers and local interactive state”",
+          "options": [
+            "Route Handler",
+            "Client Component",
+            "Error boundary",
+            "Server Component"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “Client Component” is “a React component that can use browser event handlers and local interactive state”.",
+          "skill": "concept",
+          "topic": "Client Component",
+          "objective": "Distinguish Client Component from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "cc3a733e27dc9baf-7",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “an App Router endpoint that responds to HTTP methods”",
+          "options": [
+            "Shared layout",
+            "Server Component",
+            "Route Handler",
+            "Client Component"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “Route Handler” is “an App Router endpoint that responds to HTTP methods”.",
+          "skill": "concept",
+          "topic": "Route Handler",
+          "objective": "Distinguish Route Handler from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "cc3a733e27dc9baf-8",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “a persistent page wrapper reused across nested routes”",
+          "options": [
+            "Error boundary",
+            "Client Component",
+            "Route Handler",
+            "Shared layout"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “Shared layout” is “a persistent page wrapper reused across nested routes”.",
+          "skill": "concept",
+          "topic": "Shared layout",
+          "objective": "Distinguish Shared layout from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "cc3a733e27dc9baf-9",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “a component that presents fallback UI after a descendant fails to render”",
+          "options": [
+            "Error boundary",
+            "Server Component",
+            "Route Handler",
+            "Shared layout"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “Error boundary” is “a component that presents fallback UI after a descendant fails to render”.",
+          "skill": "concept",
+          "topic": "Error boundary",
+          "objective": "Distinguish Error boundary from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "cc3a733e27dc9baf-10",
+          "prompt": "A page needs to load a public list from a database and has no browser interaction. Which component type can perform that private query without shipping its implementation to the browser?",
+          "options": [
+            "Client Component",
+            "Server Component",
+            "Shared layout",
+            "Error boundary"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “Server Component” is “a React component that renders on the server and can directly read private server resources”.",
+          "skill": "application",
+          "topic": "Server Component",
+          "objective": "Identify when to apply Server Component in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "cc3a733e27dc9baf-11",
+          "prompt": "A bookmark toggle needs an onClick handler and immediate local visual feedback. Which component type should own that interaction?",
+          "options": [
+            "Route Handler",
+            "Error boundary",
+            "Client Component",
+            "Server Component"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “Client Component” is “a React component that can use browser event handlers and local interactive state”.",
+          "skill": "application",
+          "topic": "Client Component",
+          "objective": "Identify when to apply Client Component in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "cc3a733e27dc9baf-12",
+          "prompt": "A mobile client needs a JSON response from GET /api/catalog. Which App Router file construct should implement the endpoint?",
+          "options": [
+            "Shared layout",
+            "Server Component",
+            "Client Component",
+            "Route Handler"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “Route Handler” is “an App Router endpoint that responds to HTTP methods”.",
+          "skill": "application",
+          "topic": "Route Handler",
+          "objective": "Identify when to apply Route Handler in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "cc3a733e27dc9baf-13",
+          "prompt": "A sidebar should remain mounted while moving between sibling dashboard pages. Which App Router construct should wrap those pages?",
+          "options": [
+            "Shared layout",
+            "Error boundary",
+            "Client Component",
+            "Route Handler"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “Shared layout” is “a persistent page wrapper reused across nested routes”.",
+          "skill": "application",
+          "topic": "Shared layout",
+          "objective": "Identify when to apply Shared layout in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "cc3a733e27dc9baf-14",
+          "prompt": "A child chart throws during rendering. Which mechanism can present a retry view while keeping the surrounding navigation visible?",
+          "options": [
+            "Server Component",
+            "Error boundary",
+            "Route Handler",
+            "Shared layout"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “Error boundary” is “a component that presents fallback UI after a descendant fails to render”.",
+          "skill": "application",
+          "topic": "Error boundary",
+          "objective": "Identify when to apply Error boundary in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "cc3a733e27dc9baf-15",
+          "prompt": "A sign-in provider verifies which account is present. What process does that perform?",
+          "options": [
+            "Authorization",
+            "Callback URL",
+            "Authentication",
+            "Dynamic route segment"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “Authentication” is “establishing the identity of a user”.",
+          "skill": "scenario",
+          "topic": "Authentication",
+          "objective": "Identify when to apply Authentication in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "cc3a733e27dc9baf-16",
+          "prompt": "An identified learner requests a staff-only moderation action. Which decision determines whether it is allowed?",
+          "options": [
+            "Session",
+            "Dynamic route segment",
+            "Authentication",
+            "Authorization"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “Authorization” is “deciding whether an identified user may perform an action”.",
+          "skill": "scenario",
+          "topic": "Authorization",
+          "objective": "Identify when to apply Authorization in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "cc3a733e27dc9baf-17",
+          "prompt": "A valid cookie lets several page requests continue as the same signed-in learner until expiry. What does it maintain?",
+          "options": [
+            "Session",
+            "Callback URL",
+            "Authentication",
+            "Authorization"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “Session” is “a bounded period of authenticated interaction maintained across requests”.",
+          "skill": "scenario",
+          "topic": "Session",
+          "objective": "Identify when to apply Session in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "cc3a733e27dc9baf-18",
+          "prompt": "After a provider verifies an account, the application must receive the browser back at an agreed destination. What is that destination called?",
+          "options": [
+            "Dynamic route segment",
+            "Callback URL",
+            "Authorization",
+            "Session"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “Callback URL” is “the destination where an identity provider returns the browser after sign-in”.",
+          "skill": "scenario",
+          "topic": "Callback URL",
+          "objective": "Identify when to apply Callback URL in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "cc3a733e27dc9baf-19",
+          "prompt": "A feature must let a learner edit only their own profile. Which acceptance test most directly checks that the write is correctly restricted?",
+          "options": [
+            "Verify that the owner can save and that a different learner cannot change that same record",
+            "Verify only that a signed-in learner sees a Save button",
+            "Verify that the profile renders in a narrow browser window"
+          ],
+          "correctIndex": 0,
+          "explanation": "The two identities exercise both the permitted and denied path for the same record. Checking the UI alone cannot confirm server enforcement.",
+          "skill": "advanced",
+          "topic": "Record ownership",
+          "objective": "Apply Record ownership in a new situation and justify the result.",
+          "draft": true,
+          "difficulty": "advanced"
+        },
+        {
+          "id": "cc3a733e27dc9baf-20",
+          "prompt": "A public catalog page includes a private learner balance. What change avoids exposing one learner’s balance to another through shared page output?",
+          "options": [
+            "Cache the combined output once under a single shared key",
+            "Cache the public catalog separately and load the balance under the current authenticated identity",
+            "Send every learner's balance and hide unrelated rows with CSS"
+          ],
+          "correctIndex": 1,
+          "explanation": "Only the public data is identical for every visitor. The personal value must be scoped to the current learner.",
+          "skill": "advanced",
+          "topic": "Private rendering and caching",
+          "objective": "Apply Private rendering and caching in a new situation and justify the result.",
+          "draft": true,
+          "difficulty": "advanced"
+        }
+      ]
+    },
+    {
+      "itemKey": "m07-i05-backend-engineering-with-python-fastapi-checkpoint",
+      "moduleOrder": 7,
+      "itemOrder": 5,
+      "title": "Backend Engineering with Python & FastAPI checkpoint",
+      "passThreshold": 90,
+      "questions": [
+        {
+          "id": "5eef7d0853be6ef4-1",
+          "prompt": "Which option best matches “an ordered mutable sequence that permits duplicates”?",
+          "options": [
+            "Tuple",
+            "Set",
+            "List",
+            "Exception"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “List” is “an ordered mutable sequence that permits duplicates”.",
+          "skill": "foundation",
+          "topic": "List",
+          "objective": "Recognize the prerequisite concept List.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "5eef7d0853be6ef4-2",
+          "prompt": "Which option best matches “an immutable sequence of positions”?",
+          "options": [
+            "Dictionary",
+            "Exception",
+            "List",
+            "Tuple"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “Tuple” is “an immutable sequence of positions”.",
+          "skill": "foundation",
+          "topic": "Tuple",
+          "objective": "Recognize the prerequisite concept Tuple.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "5eef7d0853be6ef4-3",
+          "prompt": "Which option best matches “a collection that maps unique keys to values”?",
+          "options": [
+            "Dictionary",
+            "Set",
+            "List",
+            "Tuple"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “Dictionary” is “a collection that maps unique keys to values”.",
+          "skill": "foundation",
+          "topic": "Dictionary",
+          "objective": "Recognize the prerequisite concept Dictionary.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "5eef7d0853be6ef4-4",
+          "prompt": "Which option best matches “a collection of distinct elements with no positional indexing”?",
+          "options": [
+            "Exception",
+            "Set",
+            "Tuple",
+            "Dictionary"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “Set” is “a collection of distinct elements with no positional indexing”.",
+          "skill": "foundation",
+          "topic": "Set",
+          "objective": "Recognize the prerequisite concept Set.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "5eef7d0853be6ef4-5",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “a project-specific Python environment with isolated dependencies”",
+          "options": [
+            "Pydantic model",
+            "Query parameter",
+            "Virtual environment",
+            "TestClient"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “Virtual environment” is “a project-specific Python environment with isolated dependencies”.",
+          "skill": "concept",
+          "topic": "Virtual environment",
+          "objective": "Distinguish Virtual environment from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "5eef7d0853be6ef4-6",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “a Python declaration of structured fields and their validation rules”",
+          "options": [
+            "Path parameter",
+            "TestClient",
+            "Virtual environment",
+            "Pydantic model"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “Pydantic model” is “a Python declaration of structured fields and their validation rules”.",
+          "skill": "concept",
+          "topic": "Pydantic model",
+          "objective": "Distinguish Pydantic model from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "5eef7d0853be6ef4-7",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “a value extracted from a variable segment of the URL path”",
+          "options": [
+            "Path parameter",
+            "Query parameter",
+            "Virtual environment",
+            "Pydantic model"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “Path parameter” is “a value extracted from a variable segment of the URL path”.",
+          "skill": "concept",
+          "topic": "Path parameter",
+          "objective": "Distinguish Path parameter from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "5eef7d0853be6ef4-8",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “a named value in the URL search portion after the question mark”",
+          "options": [
+            "TestClient",
+            "Query parameter",
+            "Pydantic model",
+            "Path parameter"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “Query parameter” is “a named value in the URL search portion after the question mark”.",
+          "skill": "concept",
+          "topic": "Query parameter",
+          "objective": "Distinguish Query parameter from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "5eef7d0853be6ef4-9",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “a client for exercising a FastAPI application in tests without a separate listening server”",
+          "options": [
+            "Virtual environment",
+            "Path parameter",
+            "TestClient",
+            "Query parameter"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “TestClient” is “a client for exercising a FastAPI application in tests without a separate listening server”.",
+          "skill": "concept",
+          "topic": "TestClient",
+          "objective": "Distinguish TestClient from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "5eef7d0853be6ef4-10",
+          "prompt": "Two projects need incompatible versions of the same Python library. What should each use to keep its installed packages separate?",
+          "options": [
+            "Pydantic model",
+            "Query parameter",
+            "TestClient",
+            "Virtual environment"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “Virtual environment” is “a project-specific Python environment with isolated dependencies”.",
+          "skill": "application",
+          "topic": "Virtual environment",
+          "objective": "Identify when to apply Virtual environment in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "5eef7d0853be6ef4-11",
+          "prompt": "An incoming product object must have a name and a positive integer quantity. Which FastAPI-compatible class can declare those fields and constraints together?",
+          "options": [
+            "Pydantic model",
+            "Path parameter",
+            "TestClient",
+            "Virtual environment"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “Pydantic model” is “a Python declaration of structured fields and their validation rules”.",
+          "skill": "application",
+          "topic": "Pydantic model",
+          "objective": "Identify when to apply Pydantic model in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "5eef7d0853be6ef4-12",
+          "prompt": "In GET /orders/19, the route pattern is /orders/{order_id}. How is 19 supplied to the function?",
+          "options": [
+            "Query parameter",
+            "Path parameter",
+            "Virtual environment",
+            "Pydantic model"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “Path parameter” is “a value extracted from a variable segment of the URL path”.",
+          "skill": "application",
+          "topic": "Path parameter",
+          "objective": "Identify when to apply Path parameter in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "5eef7d0853be6ef4-13",
+          "prompt": "A client requests /orders?limit=25. How is the limit value supplied?",
+          "options": [
+            "TestClient",
+            "Pydantic model",
+            "Query parameter",
+            "Path parameter"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “Query parameter” is “a named value in the URL search portion after the question mark”.",
+          "skill": "application",
+          "topic": "Query parameter",
+          "objective": "Identify when to apply Query parameter in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "5eef7d0853be6ef4-14",
+          "prompt": "A pytest suite needs to exercise actual request validation and responses directly against an imported FastAPI app. Which helper fits?",
+          "options": [
+            "Virtual environment",
+            "Path parameter",
+            "Query parameter",
+            "TestClient"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “TestClient” is “a client for exercising a FastAPI application in tests without a separate listening server”.",
+          "skill": "application",
+          "topic": "TestClient",
+          "objective": "Identify when to apply TestClient in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "5eef7d0853be6ef4-15",
+          "prompt": "A processing job appends readings in arrival order and must retain repeated values. Which built-in Python collection fits?",
+          "options": [
+            "List",
+            "Tuple",
+            "Set",
+            "Exception"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “List” is “an ordered mutable sequence that permits duplicates”.",
+          "skill": "scenario",
+          "topic": "List",
+          "objective": "Identify when to apply List in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "5eef7d0853be6ef4-16",
+          "prompt": "You want a two-position coordinate whose stored values cannot be reassigned in place. Which sequence fits?",
+          "options": [
+            "Dictionary",
+            "Tuple",
+            "Exception",
+            "List"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “Tuple” is “an immutable sequence of positions”.",
+          "skill": "scenario",
+          "topic": "Tuple",
+          "objective": "Identify when to apply Tuple in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "5eef7d0853be6ef4-17",
+          "prompt": "A lookup must return a product name directly from its unique product ID. Which mapping should you use?",
+          "options": [
+            "Set",
+            "List",
+            "Dictionary",
+            "Tuple"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “Dictionary” is “a collection that maps unique keys to values”.",
+          "skill": "scenario",
+          "topic": "Dictionary",
+          "objective": "Identify when to apply Dictionary in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "5eef7d0853be6ef4-18",
+          "prompt": "You need to deduplicate repeated tag strings without preserving their order. Which collection does that directly?",
+          "options": [
+            "Exception",
+            "Tuple",
+            "Dictionary",
+            "Set"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “Set” is “a collection of distinct elements with no positional indexing”.",
+          "skill": "scenario",
+          "topic": "Set",
+          "objective": "Identify when to apply Set in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "5eef7d0853be6ef4-19",
+          "prompt": "An endpoint requires a positive integer quantity. A regression made zero acceptable. Which pair of quantities most directly distinguishes the required boundary from the faulty one?",
+          "options": [
+            "1 and 2 must both pass",
+            "0 must fail and 1 must pass",
+            "−2 and −1 must both fail"
+          ],
+          "correctIndex": 1,
+          "explanation": "A check at zero detects the regression. A check at one confirms that the smallest permitted integer still succeeds.",
+          "skill": "advanced",
+          "topic": "Boundary testing",
+          "objective": "Apply Boundary testing in a new situation and justify the result.",
+          "draft": true,
+          "difficulty": "advanced"
+        },
+        {
+          "id": "5eef7d0853be6ef4-20",
+          "prompt": "In Python, what is the value of sum(x * x for x in [1, 2, 3, 4] if x % 2 == 0)?",
+          "options": [
+            "10",
+            "30",
+            "20"
+          ],
+          "correctIndex": 2,
+          "explanation": "Only 2 and 4 meet the condition. Their squares are 4 and 16, which sum to 20.",
+          "skill": "advanced",
+          "topic": "Python comprehensions",
+          "objective": "Apply Python comprehensions in a new situation and justify the result.",
+          "draft": true,
+          "difficulty": "advanced"
+        }
+      ]
+    },
+    {
+      "itemKey": "m08-i06-backend-90-quiz-gate",
+      "moduleOrder": 8,
+      "itemOrder": 6,
+      "title": "Backend 90% Quiz Gate",
+      "passThreshold": 90,
+      "questions": [
+        {
+          "id": "f650f21071cb3510-1",
+          "prompt": "Which option best matches “early working version to test an idea”?",
+          "options": [
+            "acceptance test",
+            "refactor",
+            "prototype",
+            "version control"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “prototype” is “early working version to test an idea”.",
+          "skill": "foundation",
+          "topic": "prototype",
+          "objective": "Recognize the prerequisite concept prototype.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "f650f21071cb3510-2",
+          "prompt": "Which option best matches “verify a user requirement”?",
+          "options": [
+            "code review",
+            "version control",
+            "prototype",
+            "acceptance test"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “acceptance test” is “verify a user requirement”.",
+          "skill": "foundation",
+          "topic": "acceptance test",
+          "objective": "Recognize the prerequisite concept acceptance test.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "f650f21071cb3510-3",
+          "prompt": "Which option best matches “inspect a proposed change”?",
+          "options": [
+            "code review",
+            "refactor",
+            "prototype",
+            "acceptance test"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “code review” is “inspect a proposed change”.",
+          "skill": "foundation",
+          "topic": "code review",
+          "objective": "Recognize the prerequisite concept code review.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "f650f21071cb3510-4",
+          "prompt": "Which option best matches “improve structure while preserving behavior”?",
+          "options": [
+            "version control",
+            "refactor",
+            "acceptance test",
+            "code review"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “refactor” is “improve structure while preserving behavior”.",
+          "skill": "foundation",
+          "topic": "refactor",
+          "objective": "Recognize the prerequisite concept refactor.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "f650f21071cb3510-5",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “uniquely identify a table row”",
+          "options": [
+            "foreign key",
+            "index",
+            "primary key",
+            "view"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “primary key” is “uniquely identify a table row”.",
+          "skill": "concept",
+          "topic": "primary key",
+          "objective": "Distinguish primary key from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "f650f21071cb3510-6",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “reference a key in another table”",
+          "options": [
+            "transaction",
+            "view",
+            "primary key",
+            "foreign key"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “foreign key” is “reference a key in another table”.",
+          "skill": "concept",
+          "topic": "foreign key",
+          "objective": "Distinguish foreign key from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "f650f21071cb3510-7",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “commit related changes as one unit”",
+          "options": [
+            "transaction",
+            "index",
+            "primary key",
+            "foreign key"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “transaction” is “commit related changes as one unit”.",
+          "skill": "concept",
+          "topic": "transaction",
+          "objective": "Distinguish transaction from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "f650f21071cb3510-8",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “additional lookup structure”",
+          "options": [
+            "view",
+            "index",
+            "foreign key",
+            "transaction"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “index” is “additional lookup structure”.",
+          "skill": "concept",
+          "topic": "index",
+          "objective": "Distinguish index from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "f650f21071cb3510-9",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “named query exposed like a table”",
+          "options": [
+            "primary key",
+            "transaction",
+            "view",
+            "index"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “view” is “named query exposed like a table”.",
+          "skill": "concept",
+          "topic": "view",
+          "objective": "Distinguish view from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "f650f21071cb3510-10",
+          "prompt": "One unique non-null identifier distinguishes each record. Which option fits?",
+          "options": [
+            "foreign key",
+            "index",
+            "view",
+            "primary key"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “primary key” is “uniquely identify a table row”.",
+          "skill": "application",
+          "topic": "primary key",
+          "objective": "Identify when to apply primary key in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "f650f21071cb3510-11",
+          "prompt": "Order records must reference an existing customer key. Which option fits?",
+          "options": [
+            "foreign key",
+            "transaction",
+            "view",
+            "primary key"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “foreign key” is “reference a key in another table”.",
+          "skill": "application",
+          "topic": "foreign key",
+          "objective": "Identify when to apply foreign key in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "f650f21071cb3510-12",
+          "prompt": "A transfer must debit and credit accounts as one unit. Which option fits?",
+          "options": [
+            "index",
+            "transaction",
+            "primary key",
+            "foreign key"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “transaction” is “commit related changes as one unit”.",
+          "skill": "application",
+          "topic": "transaction",
+          "objective": "Identify when to apply transaction in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "f650f21071cb3510-13",
+          "prompt": "A database adds a separate lookup structure to speed up searches. Which option fits?",
+          "options": [
+            "view",
+            "foreign key",
+            "index",
+            "transaction"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “index” is “additional lookup structure”.",
+          "skill": "application",
+          "topic": "index",
+          "objective": "Identify when to apply index in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "f650f21071cb3510-14",
+          "prompt": "Analysts query a named SQL expression like a table. Which option fits?",
+          "options": [
+            "primary key",
+            "transaction",
+            "index",
+            "view"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “view” is “named query exposed like a table”.",
+          "skill": "application",
+          "topic": "view",
+          "objective": "Identify when to apply view in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "f650f21071cb3510-15",
+          "prompt": "Show a rough interactive model to users before building the full service. Which option fits?",
+          "options": [
+            "prototype",
+            "acceptance test",
+            "refactor",
+            "version control"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “prototype” is “early working version to test an idea”.",
+          "skill": "scenario",
+          "topic": "prototype",
+          "objective": "Identify when to apply prototype in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "f650f21071cb3510-16",
+          "prompt": "Verify a feature against a requirement agreed with the client. Which option fits?",
+          "options": [
+            "code review",
+            "acceptance test",
+            "version control",
+            "prototype"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “acceptance test” is “verify a user requirement”.",
+          "skill": "scenario",
+          "topic": "acceptance test",
+          "objective": "Identify when to apply acceptance test in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "f650f21071cb3510-17",
+          "prompt": "Ask a teammate to inspect a proposed code change. Which option fits?",
+          "options": [
+            "refactor",
+            "prototype",
+            "code review",
+            "acceptance test"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “code review” is “inspect a proposed change”.",
+          "skill": "scenario",
+          "topic": "code review",
+          "objective": "Identify when to apply code review in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "f650f21071cb3510-18",
+          "prompt": "Improve code structure while preserving observable behavior. Which option fits?",
+          "options": [
+            "version control",
+            "acceptance test",
+            "code review",
+            "refactor"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “refactor” is “improve structure while preserving behavior”.",
+          "skill": "scenario",
+          "topic": "refactor",
+          "objective": "Identify when to apply refactor in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "f650f21071cb3510-19",
+          "prompt": "Parent IDs start as {1, 2}. Under an immediate foreign key without cascading deletion, which sequence successfully removes parent 2 and its only child?",
+          "options": [
+            "Delete the child, then parent 2",
+            "Delete parent 2, then the child",
+            "Insert another child of 2, then delete parent 2"
+          ],
+          "correctIndex": 0,
+          "explanation": "The child must stop referring to the parent before the parent deletion is checked.",
+          "skill": "advanced",
+          "topic": "Referential integrity",
+          "objective": "Apply Referential integrity in a new situation and justify the result.",
+          "draft": true,
+          "difficulty": "advanced"
+        },
+        {
+          "id": "f650f21071cb3510-20",
+          "prompt": "A transaction debits A by 5, then fails to credit B and is fully rolled back. What is the net change to A?",
+          "options": [
+            "−5",
+            "0",
+            "5"
+          ],
+          "correctIndex": 1,
+          "explanation": "Rolling back reverses the debit along with the rest of the transaction.",
+          "skill": "advanced",
+          "topic": "Transaction rollback",
+          "objective": "Apply Transaction rollback in a new situation and justify the result.",
+          "draft": true,
+          "difficulty": "advanced"
+        }
+      ]
+    },
+    {
+      "itemKey": "m09-i06-applied-ai-engineering-integrations-checkpoint",
+      "moduleOrder": 9,
+      "itemOrder": 6,
+      "title": "Applied AI Engineering & Integrations checkpoint",
+      "passThreshold": 90,
+      "questions": [
+        {
+          "id": "2250d72af46fa3d4-1",
+          "prompt": "Which option best matches “the maximum number of model input and output units available for a request”?",
+          "options": [
+            "Webhook",
+            "Latency",
+            "Token budget",
+            "Backoff"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “Token budget” is “the maximum number of model input and output units available for a request”.",
+          "skill": "foundation",
+          "topic": "Token budget",
+          "objective": "Recognize the prerequisite concept Token budget.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "2250d72af46fa3d4-2",
+          "prompt": "Which option best matches “an HTTP notification sent by a service when an event occurs”?",
+          "options": [
+            "Queue",
+            "Backoff",
+            "Token budget",
+            "Webhook"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “Webhook” is “an HTTP notification sent by a service when an event occurs”.",
+          "skill": "foundation",
+          "topic": "Webhook",
+          "objective": "Recognize the prerequisite concept Webhook.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "2250d72af46fa3d4-3",
+          "prompt": "Which option best matches “a buffer of pending work that can be processed asynchronously”?",
+          "options": [
+            "Queue",
+            "Latency",
+            "Token budget",
+            "Webhook"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “Queue” is “a buffer of pending work that can be processed asynchronously”.",
+          "skill": "foundation",
+          "topic": "Queue",
+          "objective": "Recognize the prerequisite concept Queue.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "2250d72af46fa3d4-4",
+          "prompt": "Which option best matches “elapsed time between a request and its response”?",
+          "options": [
+            "Backoff",
+            "Latency",
+            "Webhook",
+            "Queue"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “Latency” is “elapsed time between a request and its response”.",
+          "skill": "foundation",
+          "topic": "Latency",
+          "objective": "Recognize the prerequisite concept Latency.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "2250d72af46fa3d4-5",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “a machine-checkable contract for the fields and types of a response”",
+          "options": [
+            "Embedding",
+            "Evaluation set",
+            "Output schema",
+            "Idempotency key"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “Output schema” is “a machine-checkable contract for the fields and types of a response”.",
+          "skill": "concept",
+          "topic": "Output schema",
+          "objective": "Distinguish Output schema from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "2250d72af46fa3d4-6",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “a numerical representation used to compare semantic similarity”",
+          "options": [
+            "Retrieval grounding",
+            "Idempotency key",
+            "Output schema",
+            "Embedding"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “Embedding” is “a numerical representation used to compare semantic similarity”.",
+          "skill": "concept",
+          "topic": "Embedding",
+          "objective": "Distinguish Embedding from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "2250d72af46fa3d4-7",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “using retrieved evidence to support the claims in a response”",
+          "options": [
+            "Retrieval grounding",
+            "Evaluation set",
+            "Output schema",
+            "Embedding"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “Retrieval grounding” is “using retrieved evidence to support the claims in a response”.",
+          "skill": "concept",
+          "topic": "Retrieval grounding",
+          "objective": "Distinguish Retrieval grounding from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "2250d72af46fa3d4-8",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “a fixed collection of representative cases and expected outcomes for measuring quality”",
+          "options": [
+            "Idempotency key",
+            "Evaluation set",
+            "Embedding",
+            "Retrieval grounding"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “Evaluation set” is “a fixed collection of representative cases and expected outcomes for measuring quality”.",
+          "skill": "concept",
+          "topic": "Evaluation set",
+          "objective": "Distinguish Evaluation set from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "2250d72af46fa3d4-9",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “a stable identifier used to recognize repeated delivery of one logical operation”",
+          "options": [
+            "Output schema",
+            "Retrieval grounding",
+            "Idempotency key",
+            "Evaluation set"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “Idempotency key” is “a stable identifier used to recognize repeated delivery of one logical operation”.",
+          "skill": "concept",
+          "topic": "Idempotency key",
+          "objective": "Distinguish Idempotency key from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "2250d72af46fa3d4-10",
+          "prompt": "An automation expects a string summary and an integer priority. What contract should it check before passing a generated object to the next step?",
+          "options": [
+            "Embedding",
+            "Evaluation set",
+            "Idempotency key",
+            "Output schema"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “Output schema” is “a machine-checkable contract for the fields and types of a response”.",
+          "skill": "application",
+          "topic": "Output schema",
+          "objective": "Identify when to apply Output schema in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "2250d72af46fa3d4-11",
+          "prompt": "Two tickets use different words for the same issue. What representation can a vector index compare to find semantically similar tickets?",
+          "options": [
+            "Embedding",
+            "Retrieval grounding",
+            "Idempotency key",
+            "Output schema"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “Embedding” is “a numerical representation used to compare semantic similarity”.",
+          "skill": "application",
+          "topic": "Embedding",
+          "objective": "Identify when to apply Embedding in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "2250d72af46fa3d4-12",
+          "prompt": "A reply about company policy must cite the exact authorized passage supporting each conclusion. What practice links the generated claims to that evidence?",
+          "options": [
+            "Evaluation set",
+            "Retrieval grounding",
+            "Output schema",
+            "Embedding"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “Retrieval grounding” is “using retrieved evidence to support the claims in a response”.",
+          "skill": "application",
+          "topic": "Retrieval grounding",
+          "objective": "Identify when to apply Retrieval grounding in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "2250d72af46fa3d4-13",
+          "prompt": "Before changing models, a team replays the same 80 reviewed examples and compares results with accepted answers. What are those cases collectively?",
+          "options": [
+            "Idempotency key",
+            "Embedding",
+            "Evaluation set",
+            "Retrieval grounding"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “Evaluation set” is “a fixed collection of representative cases and expected outcomes for measuring quality”.",
+          "skill": "application",
+          "topic": "Evaluation set",
+          "objective": "Identify when to apply Evaluation set in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "2250d72af46fa3d4-14",
+          "prompt": "A supplier sends the same purchase notification more than once. Which stable request value should identify the repeated operation so the order is recorded once?",
+          "options": [
+            "Output schema",
+            "Retrieval grounding",
+            "Evaluation set",
+            "Idempotency key"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “Idempotency key” is “a stable identifier used to recognize repeated delivery of one logical operation”.",
+          "skill": "application",
+          "topic": "Idempotency key",
+          "objective": "Identify when to apply Idempotency key in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "2250d72af46fa3d4-15",
+          "prompt": "A long instruction leaves too little room for documents and the answer. Which shared request limit needs to be allocated among them?",
+          "options": [
+            "Token budget",
+            "Webhook",
+            "Latency",
+            "Backoff"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “Token budget” is “the maximum number of model input and output units available for a request”.",
+          "skill": "scenario",
+          "topic": "Token budget",
+          "objective": "Identify when to apply Token budget in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "2250d72af46fa3d4-16",
+          "prompt": "An invoicing service calls your endpoint immediately after an invoice is approved. What integration mechanism delivered the event?",
+          "options": [
+            "Queue",
+            "Webhook",
+            "Backoff",
+            "Token budget"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “Webhook” is “an HTTP notification sent by a service when an event occurs”.",
+          "skill": "scenario",
+          "topic": "Webhook",
+          "objective": "Identify when to apply Webhook in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "2250d72af46fa3d4-17",
+          "prompt": "A workflow receives orders faster than workers can process them. Where can it hold accepted jobs until a worker is available?",
+          "options": [
+            "Latency",
+            "Token budget",
+            "Queue",
+            "Webhook"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “Queue” is “a buffer of pending work that can be processed asynchronously”.",
+          "skill": "scenario",
+          "topic": "Queue",
+          "objective": "Identify when to apply Queue in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "2250d72af46fa3d4-18",
+          "prompt": "The user submits a question at 12:00:00 and sees the entire response two seconds later. What does that two-second interval measure?",
+          "options": [
+            "Backoff",
+            "Webhook",
+            "Queue",
+            "Latency"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “Latency” is “elapsed time between a request and its response”.",
+          "skill": "scenario",
+          "topic": "Latency",
+          "objective": "Identify when to apply Latency in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "2250d72af46fa3d4-19",
+          "prompt": "Model A passes 90 of 100 review cases at a cost of 2 units each. Model B passes 96 at 3 units each. A release requires at least 95 passes. Which is the least costly eligible option?",
+          "options": [
+            "Model A at a total cost of 200 units",
+            "Model B at a total cost of 300 units",
+            "Neither model qualifies"
+          ],
+          "correctIndex": 1,
+          "explanation": "A falls below the required pass count. B clears it and costs three units for each of the hundred cases.",
+          "skill": "advanced",
+          "topic": "Cost-constrained model selection",
+          "objective": "Apply Cost-constrained model selection in a new situation and justify the result.",
+          "draft": true,
+          "difficulty": "advanced"
+        },
+        {
+          "id": "2250d72af46fa3d4-20",
+          "prompt": "A request allows 4,096 tokens total. It reserves 600 for the answer and already uses 496 for instructions and the question. How many complete 400-token passages can it add?",
+          "options": [
+            "8",
+            "9",
+            "7"
+          ],
+          "correctIndex": 2,
+          "explanation": "There are 3,000 tokens left for passages. Seven fit in 2,800 tokens and an eighth would require 3,200.",
+          "skill": "advanced",
+          "topic": "Token allocation",
+          "objective": "Apply Token allocation in a new situation and justify the result.",
+          "draft": true,
+          "difficulty": "advanced"
+        }
+      ]
+    },
+    {
+      "itemKey": "m10-i05-business-discovery-solution-architecture-checkpoint",
+      "moduleOrder": 10,
+      "itemOrder": 5,
+      "title": "Business Discovery & Solution Architecture checkpoint",
+      "passThreshold": 90,
+      "questions": [
+        {
+          "id": "cb0076bb2c53d464-1",
+          "prompt": "Which option best matches “a person or group affected by or able to influence the proposed change”?",
+          "options": [
+            "Baseline",
+            "Prototype",
+            "Change request",
+            "Stakeholder"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “Stakeholder” is “a person or group affected by or able to influence the proposed change”.",
+          "skill": "foundation",
+          "topic": "Stakeholder",
+          "objective": "Recognize the prerequisite concept Stakeholder.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "cb0076bb2c53d464-2",
+          "prompt": "Which option best matches “a measured starting point used for later comparison”?",
+          "options": [
+            "Baseline",
+            "Acceptance criterion",
+            "Change request",
+            "Stakeholder"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “Baseline” is “a measured starting point used for later comparison”.",
+          "skill": "foundation",
+          "topic": "Baseline",
+          "objective": "Recognize the prerequisite concept Baseline.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "cb0076bb2c53d464-3",
+          "prompt": "Which option best matches “a verifiable condition for deciding whether a feature meets the agreed need”?",
+          "options": [
+            "Prototype",
+            "Acceptance criterion",
+            "Stakeholder",
+            "Baseline"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “Acceptance criterion” is “a verifiable condition for deciding whether a feature meets the agreed need”.",
+          "skill": "foundation",
+          "topic": "Acceptance criterion",
+          "objective": "Recognize the prerequisite concept Acceptance criterion.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "cb0076bb2c53d464-4",
+          "prompt": "Which option best matches “an early representation built to explore or test an idea”?",
+          "options": [
+            "Change request",
+            "Baseline",
+            "Prototype",
+            "Acceptance criterion"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “Prototype” is “an early representation built to explore or test an idea”.",
+          "skill": "foundation",
+          "topic": "Prototype",
+          "objective": "Recognize the prerequisite concept Prototype.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "cb0076bb2c53d464-5",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “a representation of workflow steps, owners, handoffs and decisions”",
+          "options": [
+            "Bottleneck",
+            "Non-functional requirement",
+            "Minimum viable product",
+            "Process map"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “Process map” is “a representation of workflow steps, owners, handoffs and decisions”.",
+          "skill": "concept",
+          "topic": "Process map",
+          "objective": "Distinguish Process map from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "cb0076bb2c53d464-6",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “the stage that limits the sustained output of a process”",
+          "options": [
+            "Bottleneck",
+            "Functional requirement",
+            "Minimum viable product",
+            "Process map"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “Bottleneck” is “the stage that limits the sustained output of a process”.",
+          "skill": "concept",
+          "topic": "Bottleneck",
+          "objective": "Distinguish Bottleneck from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "cb0076bb2c53d464-7",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “a behavior that the solution must perform”",
+          "options": [
+            "Non-functional requirement",
+            "Functional requirement",
+            "Process map",
+            "Bottleneck"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “Functional requirement” is “a behavior that the solution must perform”.",
+          "skill": "concept",
+          "topic": "Functional requirement",
+          "objective": "Distinguish Functional requirement from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "cb0076bb2c53d464-8",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “a quality or constraint such as a specified response-time target”",
+          "options": [
+            "Minimum viable product",
+            "Bottleneck",
+            "Non-functional requirement",
+            "Functional requirement"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “Non-functional requirement” is “a quality or constraint such as a specified response-time target”.",
+          "skill": "concept",
+          "topic": "Non-functional requirement",
+          "objective": "Distinguish Non-functional requirement from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "cb0076bb2c53d464-9",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “the smallest usable release that can test a core customer assumption”",
+          "options": [
+            "Process map",
+            "Functional requirement",
+            "Non-functional requirement",
+            "Minimum viable product"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “Minimum viable product” is “the smallest usable release that can test a core customer assumption”.",
+          "skill": "concept",
+          "topic": "Minimum viable product",
+          "objective": "Distinguish Minimum viable product from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "cb0076bb2c53d464-10",
+          "prompt": "Orders move among sales, finance and dispatch. You draw the decisions and handoffs to show where work waits. What have you created?",
+          "options": [
+            "Process map",
+            "Bottleneck",
+            "Non-functional requirement",
+            "Minimum viable product"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “Process map” is “a representation of workflow steps, owners, handoffs and decisions”.",
+          "skill": "application",
+          "topic": "Process map",
+          "objective": "Identify when to apply Process map in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "cb0076bb2c53d464-11",
+          "prompt": "In a steady pipeline, the review desk handles fewer cases per hour than either surrounding stage. Which role does it play in limiting throughput?",
+          "options": [
+            "Functional requirement",
+            "Bottleneck",
+            "Minimum viable product",
+            "Process map"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “Bottleneck” is “the stage that limits the sustained output of a process”.",
+          "skill": "application",
+          "topic": "Bottleneck",
+          "objective": "Identify when to apply Bottleneck in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "cb0076bb2c53d464-12",
+          "prompt": "A client specifies that staff must be able to export an approved invoice as a PDF. How should this requirement be classified?",
+          "options": [
+            "Non-functional requirement",
+            "Process map",
+            "Functional requirement",
+            "Bottleneck"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “Functional requirement” is “a behavior that the solution must perform”.",
+          "skill": "application",
+          "topic": "Functional requirement",
+          "objective": "Identify when to apply Functional requirement in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "cb0076bb2c53d464-13",
+          "prompt": "The invoice export must finish within two seconds for 95% of requests at the agreed load. How should this target be classified?",
+          "options": [
+            "Minimum viable product",
+            "Bottleneck",
+            "Functional requirement",
+            "Non-functional requirement"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “Non-functional requirement” is “a quality or constraint such as a specified response-time target”.",
+          "skill": "application",
+          "topic": "Non-functional requirement",
+          "objective": "Identify when to apply Non-functional requirement in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "cb0076bb2c53d464-14",
+          "prompt": "The team needs to learn whether shops will use automatic reorder alerts. It releases working alerts for one product category and defers unrelated analytics. What kind of release is this?",
+          "options": [
+            "Minimum viable product",
+            "Process map",
+            "Functional requirement",
+            "Non-functional requirement"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “Minimum viable product” is “the smallest usable release that can test a core customer assumption”.",
+          "skill": "application",
+          "topic": "Minimum viable product",
+          "objective": "Identify when to apply Minimum viable product in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "cb0076bb2c53d464-15",
+          "prompt": "An operations manager controls budget approval and a support agent will use the feature daily. What general term covers both people?",
+          "options": [
+            "Baseline",
+            "Stakeholder",
+            "Prototype",
+            "Change request"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “Stakeholder” is “a person or group affected by or able to influence the proposed change”.",
+          "skill": "scenario",
+          "topic": "Stakeholder",
+          "objective": "Identify when to apply Stakeholder in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "cb0076bb2c53d464-16",
+          "prompt": "A team records current weekly resolution time before changing the workflow. What comparison point does that measurement provide?",
+          "options": [
+            "Acceptance criterion",
+            "Change request",
+            "Baseline",
+            "Stakeholder"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “Baseline” is “a measured starting point used for later comparison”.",
+          "skill": "scenario",
+          "topic": "Baseline",
+          "objective": "Identify when to apply Baseline in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "cb0076bb2c53d464-17",
+          "prompt": "A reviewer checks that an exported report includes every selected column in the specified order. Which agreed condition is being tested?",
+          "options": [
+            "Prototype",
+            "Stakeholder",
+            "Baseline",
+            "Acceptance criterion"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “Acceptance criterion” is “a verifiable condition for deciding whether a feature meets the agreed need”.",
+          "skill": "scenario",
+          "topic": "Acceptance criterion",
+          "objective": "Identify when to apply Acceptance criterion in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "cb0076bb2c53d464-18",
+          "prompt": "A designer shows a clickable mock-up to test navigation before any production service exists. What has the designer built?",
+          "options": [
+            "Prototype",
+            "Change request",
+            "Baseline",
+            "Acceptance criterion"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “Prototype” is “an early representation built to explore or test an idea”.",
+          "skill": "scenario",
+          "topic": "Prototype",
+          "objective": "Identify when to apply Prototype in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "cb0076bb2c53d464-19",
+          "prompt": "A pilot must reduce average handling time by at least 25% from 16 minutes. The measured result is 13 minutes. What should the team report?",
+          "options": [
+            "The target was met exactly",
+            "The target was exceeded by one minute",
+            "The target was missed by one minute"
+          ],
+          "correctIndex": 2,
+          "explanation": "A quarter of 16 is four. The target is at most 12 minutes, so a result of 13 is one minute too slow.",
+          "skill": "advanced",
+          "topic": "Measurable success criteria",
+          "objective": "Apply Measurable success criteria in a new situation and justify the result.",
+          "draft": true,
+          "difficulty": "advanced"
+        },
+        {
+          "id": "cb0076bb2c53d464-20",
+          "prompt": "Intake, review and dispatch can handle 24, 12 and 18 orders per hour respectively. Review capacity is increased to 30. What is the new maximum steady throughput?",
+          "options": [
+            "18 orders per hour",
+            "24 orders per hour",
+            "30 orders per hour"
+          ],
+          "correctIndex": 0,
+          "explanation": "All orders pass through each stage. After the increase, dispatch has the smallest capacity at 18 per hour.",
+          "skill": "advanced",
+          "topic": "Process capacity",
+          "objective": "Apply Process capacity in a new situation and justify the result.",
+          "draft": true,
+          "difficulty": "advanced"
+        }
+      ]
+    },
+    {
+      "itemKey": "m11-i06-core-90-quiz-gate",
+      "moduleOrder": 11,
+      "itemOrder": 6,
+      "title": "Core 90% Quiz Gate",
+      "passThreshold": 90,
+      "questions": [
+        {
+          "id": "fe35d4f7f2600ce4-1",
+          "prompt": "Which option best matches “uniquely identify a table row”?",
+          "options": [
+            "foreign key",
+            "index",
+            "primary key",
+            "view"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “primary key” is “uniquely identify a table row”.",
+          "skill": "foundation",
+          "topic": "primary key",
+          "objective": "Recognize the prerequisite concept primary key.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "fe35d4f7f2600ce4-2",
+          "prompt": "Which option best matches “reference a key in another table”?",
+          "options": [
+            "transaction",
+            "view",
+            "primary key",
+            "foreign key"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “foreign key” is “reference a key in another table”.",
+          "skill": "foundation",
+          "topic": "foreign key",
+          "objective": "Recognize the prerequisite concept foreign key.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "fe35d4f7f2600ce4-3",
+          "prompt": "Which option best matches “commit related changes as one unit”?",
+          "options": [
+            "transaction",
+            "index",
+            "primary key",
+            "foreign key"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “transaction” is “commit related changes as one unit”.",
+          "skill": "foundation",
+          "topic": "transaction",
+          "objective": "Recognize the prerequisite concept transaction.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "fe35d4f7f2600ce4-4",
+          "prompt": "Which option best matches “additional lookup structure”?",
+          "options": [
+            "view",
+            "index",
+            "foreign key",
+            "transaction"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “index” is “additional lookup structure”.",
+          "skill": "foundation",
+          "topic": "index",
+          "objective": "Recognize the prerequisite concept index.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "fe35d4f7f2600ce4-5",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “understand stakeholder needs”",
+          "options": [
+            "milestone",
+            "runbook",
+            "discovery",
+            "retrospective"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “discovery” is “understand stakeholder needs”.",
+          "skill": "concept",
+          "topic": "discovery",
+          "objective": "Distinguish discovery from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "fe35d4f7f2600ce4-6",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “significant project checkpoint”",
+          "options": [
+            "deployment",
+            "retrospective",
+            "discovery",
+            "milestone"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “milestone” is “significant project checkpoint”.",
+          "skill": "concept",
+          "topic": "milestone",
+          "objective": "Distinguish milestone from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "fe35d4f7f2600ce4-7",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “release into an environment”",
+          "options": [
+            "deployment",
+            "runbook",
+            "discovery",
+            "milestone"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “deployment” is “release into an environment”.",
+          "skill": "concept",
+          "topic": "deployment",
+          "objective": "Distinguish deployment from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "fe35d4f7f2600ce4-8",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “document operational procedures”",
+          "options": [
+            "retrospective",
+            "runbook",
+            "milestone",
+            "deployment"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “runbook” is “document operational procedures”.",
+          "skill": "concept",
+          "topic": "runbook",
+          "objective": "Distinguish runbook from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "fe35d4f7f2600ce4-9",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “reflect on the team process after delivery”",
+          "options": [
+            "discovery",
+            "deployment",
+            "retrospective",
+            "runbook"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “retrospective” is “reflect on the team process after delivery”.",
+          "skill": "concept",
+          "topic": "retrospective",
+          "objective": "Distinguish retrospective from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "fe35d4f7f2600ce4-10",
+          "prompt": "The team interviews operators before defining a solution. Which option fits?",
+          "options": [
+            "milestone",
+            "runbook",
+            "retrospective",
+            "discovery"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “discovery” is “understand stakeholder needs”.",
+          "skill": "application",
+          "topic": "discovery",
+          "objective": "Identify when to apply discovery in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "fe35d4f7f2600ce4-11",
+          "prompt": "A project plan marks the first accepted delivery as a checkpoint. Which option fits?",
+          "options": [
+            "milestone",
+            "deployment",
+            "retrospective",
+            "discovery"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “milestone” is “significant project checkpoint”.",
+          "skill": "application",
+          "topic": "milestone",
+          "objective": "Identify when to apply milestone in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "fe35d4f7f2600ce4-12",
+          "prompt": "A tested release is installed in its target environment. Which option fits?",
+          "options": [
+            "runbook",
+            "deployment",
+            "discovery",
+            "milestone"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “deployment” is “release into an environment”.",
+          "skill": "application",
+          "topic": "deployment",
+          "objective": "Identify when to apply deployment in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "fe35d4f7f2600ce4-13",
+          "prompt": "An operator needs written recovery instructions during an outage. Which option fits?",
+          "options": [
+            "retrospective",
+            "milestone",
+            "runbook",
+            "deployment"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “runbook” is “document operational procedures”.",
+          "skill": "application",
+          "topic": "runbook",
+          "objective": "Identify when to apply runbook in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "fe35d4f7f2600ce4-14",
+          "prompt": "After delivery, the team discusses improvements to its process. Which option fits?",
+          "options": [
+            "discovery",
+            "deployment",
+            "runbook",
+            "retrospective"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “retrospective” is “reflect on the team process after delivery”.",
+          "skill": "application",
+          "topic": "retrospective",
+          "objective": "Identify when to apply retrospective in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "fe35d4f7f2600ce4-15",
+          "prompt": "One unique non-null identifier distinguishes each record. Which option fits?",
+          "options": [
+            "primary key",
+            "foreign key",
+            "index",
+            "view"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “primary key” is “uniquely identify a table row”.",
+          "skill": "scenario",
+          "topic": "primary key",
+          "objective": "Identify when to apply primary key in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "fe35d4f7f2600ce4-16",
+          "prompt": "Order records must reference an existing customer key. Which option fits?",
+          "options": [
+            "transaction",
+            "foreign key",
+            "view",
+            "primary key"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “foreign key” is “reference a key in another table”.",
+          "skill": "scenario",
+          "topic": "foreign key",
+          "objective": "Identify when to apply foreign key in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "fe35d4f7f2600ce4-17",
+          "prompt": "A transfer must debit and credit accounts as one unit. Which option fits?",
+          "options": [
+            "index",
+            "primary key",
+            "transaction",
+            "foreign key"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “transaction” is “commit related changes as one unit”.",
+          "skill": "scenario",
+          "topic": "transaction",
+          "objective": "Identify when to apply transaction in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "fe35d4f7f2600ce4-18",
+          "prompt": "A database adds a separate lookup structure to speed up searches. Which option fits?",
+          "options": [
+            "view",
+            "foreign key",
+            "transaction",
+            "index"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “index” is “additional lookup structure”.",
+          "skill": "scenario",
+          "topic": "index",
+          "objective": "Identify when to apply index in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "fe35d4f7f2600ce4-19",
+          "prompt": "A feature needs an approved specification, then two days of implementation, then one day of testing. Approval arrives at the end of day 3. What is the earliest finish, assuming full workdays?",
+          "options": [
+            "End of day 5",
+            "End of day 4",
+            "End of day 6"
+          ],
+          "correctIndex": 2,
+          "explanation": "Days four and five are needed for implementation. Testing can finish on day six.",
+          "skill": "advanced",
+          "topic": "Release dependencies",
+          "objective": "Apply Release dependencies in a new situation and justify the result.",
+          "draft": true,
+          "difficulty": "advanced"
+        },
+        {
+          "id": "fe35d4f7f2600ce4-20",
+          "prompt": "A release requires both review and testing. Review takes two days and testing takes three in parallel. Installation takes one further day. What is the earliest completion?",
+          "options": [
+            "Day 4",
+            "Day 6",
+            "Day 3"
+          ],
+          "correctIndex": 0,
+          "explanation": "Installation starts only after both branches finish.",
+          "skill": "advanced",
+          "topic": "Parallel release planning",
+          "objective": "Apply Parallel release planning in a new situation and justify the result.",
+          "draft": true,
+          "difficulty": "advanced"
+        }
+      ]
+    }
+  ]
+}

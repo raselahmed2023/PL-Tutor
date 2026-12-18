@@ -1,0 +1,606 @@
+{
+  "schemaVersion": 1,
+  "code": "PL-DA-101",
+  "slug": "full-stack-data-analytics-bootcamp",
+  "category": "Business",
+  "title": "Full Stack Data Analytics Bootcamp",
+  "summary": "From Excel and BI dashboards to SQL, Python EDA, and a multi-tool analytics capstone.",
+  "language": "English",
+  "totalHours": 48,
+  "isPublished": false,
+  "hasDualTrack": false,
+  "maxPlaybackSpeed": 2,
+  "dripHourLocal": 21,
+  "enabledPlugins": [],
+  "roadmapMetadata": {
+    "video_sourcing_policy": "quality-first-hi-en-bn"
+  },
+  "missions": [
+    {
+      "title": "Mission 01: Spreadsheet & BI Foundations",
+      "trackKey": "shared",
+      "isBonusReward": false
+    },
+    {
+      "title": "Mission 02: SQL & Data Modeling",
+      "trackKey": "shared",
+      "isBonusReward": false
+    },
+    {
+      "title": "Mission 03: Python Analytics & Capstone",
+      "trackKey": "shared",
+      "isBonusReward": false
+    }
+  ],
+  "modules": [
+    {
+      "orderIndex": 1,
+      "title": "Excel & Statistical Analysis",
+      "mission": "Mission 01: Spreadsheet & BI Foundations",
+      "isCareerPrep": false,
+      "learningObjectives": [
+        "Build formula-driven models",
+        "Summarize datasets with pivot tables"
+      ],
+      "items": [
+        {
+          "key": "m01-i01-class-01-excel-formulas-pivot-tables-statistical-summaries",
+          "orderIndex": 1,
+          "itemType": "class",
+          "title": "Class 01: Excel Formulas, Pivot Tables & Statistical Summaries",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Lookup functions",
+            "Absolute vs relative references",
+            "Pivot tables",
+            "Slicers",
+            "Descriptive statistics",
+            "Conditional aggregation",
+            "Data validation"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 01: Excel Formulas, Pivot Tables & Statistical Summaries establishes why Lookup functions and Absolute vs relative references matter in real professional work.",
+            "practicalConnection": "Analysts turn messy operational spreadsheets into decision-ready summaries every week.",
+            "applications": [
+              "Lookup functions in production or applied projects",
+              "Absolute vs relative references in production or applied projects",
+              "Pivot tables in production or applied projects"
+            ],
+            "outcome": "You can apply Lookup functions in a real project and defend your trade-offs."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m01-i02-class-02-excel-data-cleaning-scenario-modeling",
+          "orderIndex": 2,
+          "itemType": "class",
+          "title": "Class 02: Excel Data Cleaning & Scenario Modeling",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Power Query basics",
+            "Duplicate handling",
+            "Date and text parsing",
+            "Scenario tables",
+            "Goal seek",
+            "Forecast sheets"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 02: Excel Data Cleaning & Scenario Modeling establishes why Power Query basics and Duplicate handling matter in real professional work.",
+            "practicalConnection": "Clean source tables prevent silent errors before dashboards or models consume them.",
+            "applications": [
+              "Power Query basics in production or applied projects",
+              "Duplicate handling in production or applied projects",
+              "Date and text parsing in production or applied projects"
+            ],
+            "outcome": "You can apply Power Query basics in a real project and defend your trade-offs."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m01-i03-build-a-sales-summary-workbook",
+          "orderIndex": 3,
+          "itemType": "assignment",
+          "title": "Build a Sales Summary Workbook",
+          "targetDurationMinutes": 30,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Create a cleaned sales workbook with formulas, a pivot summary, and a scenario tab. Submit a GitHub or Drive link with a short explanation of assumptions.",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "Create a cleaned sales workbook with formulas, a pivot summary, and a scenario tab. Submit a GitHub or Drive link with a short explanation of assumptions.",
+            "rubric": [
+              {
+                "criterion": "Clean source tables",
+                "points": 34
+              },
+              {
+                "criterion": "Formula and pivot accuracy",
+                "points": 33
+              },
+              {
+                "criterion": "Clear documentation of assumptions",
+                "points": 33
+              }
+            ]
+          }
+        },
+        {
+          "key": "m01-i04-excel-analytics-checkpoint",
+          "orderIndex": 4,
+          "itemType": "quiz",
+          "title": "Excel Analytics Checkpoint",
+          "targetDurationMinutes": 20,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        }
+      ]
+    },
+    {
+      "orderIndex": 2,
+      "title": "Power BI & Tableau Dashboards",
+      "mission": "Mission 01: Spreadsheet & BI Foundations",
+      "isCareerPrep": false,
+      "learningObjectives": [
+        "Model semantic layers",
+        "Design executive-ready dashboards"
+      ],
+      "items": [
+        {
+          "key": "m02-i01-class-03-power-bi-data-models-dax-measures",
+          "orderIndex": 1,
+          "itemType": "class",
+          "title": "Class 03: Power BI Data Models & DAX Measures",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Star schema modeling",
+            "Relationships and cardinality",
+            "DAX base measures",
+            "Time intelligence",
+            "Row-level security",
+            "Performance analyzer"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 03: Power BI Data Models & DAX Measures establishes why Star schema modeling and Relationships and cardinality matter in real professional work.",
+            "practicalConnection": "A clean semantic model lets one dashboard answer questions without fragile report-level formulas.",
+            "applications": [
+              "Star schema modeling in production or applied projects",
+              "Relationships and cardinality in production or applied projects",
+              "DAX base measures in production or applied projects"
+            ],
+            "outcome": "You can apply Star schema modeling in a real project and defend your trade-offs."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m02-i02-conceptual-deep-dive-designing-executive-dashboards",
+          "orderIndex": 2,
+          "itemType": "conceptual_session",
+          "title": "Conceptual Deep Dive: Designing Executive Dashboards",
+          "targetDurationMinutes": 60,
+          "topicBullets": [
+            "Audience questions",
+            "Visual hierarchy",
+            "KPI selection",
+            "Color discipline",
+            "Drill-through paths"
+          ],
+          "learningInsights": {
+            "whyLearn": "Conceptual Deep Dive: Designing Executive Dashboards establishes why Audience questions and Visual hierarchy matter in real professional work.",
+            "practicalConnection": "Stakeholders trust dashboards that lead with the decision instead of every available chart.",
+            "applications": [
+              "Audience questions in production or applied projects",
+              "Visual hierarchy in production or applied projects",
+              "KPI selection in production or applied projects"
+            ],
+            "outcome": "You can apply Audience questions in a real project and defend your trade-offs."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m02-i03-build-an-interactive-retail-dashboard",
+          "orderIndex": 3,
+          "itemType": "assignment",
+          "title": "Build an Interactive Retail Dashboard",
+          "targetDurationMinutes": 30,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Publish a Power BI or Tableau dashboard with at least three KPIs, one slicer, and a drill-down view. Submit screenshots plus the file or share link.",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "Publish a Power BI or Tableau dashboard with at least three KPIs, one slicer, and a drill-down view. Submit screenshots plus the file or share link.",
+            "rubric": [
+              {
+                "criterion": "KPI relevance",
+                "points": 34
+              },
+              {
+                "criterion": "Interactive filtering",
+                "points": 33
+              },
+              {
+                "criterion": "Visual clarity and layout",
+                "points": 33
+              }
+            ]
+          }
+        },
+        {
+          "key": "m02-i04-bi-dashboard-checkpoint",
+          "orderIndex": 4,
+          "itemType": "quiz",
+          "title": "BI Dashboard Checkpoint",
+          "targetDurationMinutes": 20,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        }
+      ]
+    },
+    {
+      "orderIndex": 3,
+      "title": "SQL & PostgreSQL Foundations",
+      "mission": "Mission 02: SQL & Data Modeling",
+      "isCareerPrep": false,
+      "learningObjectives": [
+        "Write reliable analytical SQL",
+        "Model normalized PostgreSQL schemas"
+      ],
+      "items": [
+        {
+          "key": "m03-i01-class-04-sql-joins-aggregations-ctes",
+          "orderIndex": 1,
+          "itemType": "class",
+          "title": "Class 04: SQL Joins, Aggregations & CTEs",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "INNER vs LEFT joins",
+            "GROUP BY and HAVING",
+            "Subqueries",
+            "Common table expressions",
+            "Set operations",
+            "NULL semantics"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 04: SQL Joins, Aggregations & CTEs establishes why INNER vs LEFT joins and GROUP BY and HAVING matter in real professional work.",
+            "practicalConnection": "Most analytics questions start with joining event, customer, and product tables without double-counting.",
+            "applications": [
+              "INNER vs LEFT joins in production or applied projects",
+              "GROUP BY and HAVING in production or applied projects",
+              "Subqueries in production or applied projects"
+            ],
+            "outcome": "You can apply INNER vs LEFT joins in a real project and defend your trade-offs."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m03-i02-class-05-postgresql-window-functions-query-performance",
+          "orderIndex": 2,
+          "itemType": "class",
+          "title": "Class 05: PostgreSQL Window Functions & Query Performance",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Window partitions",
+            "Running totals",
+            "Ranking functions",
+            "Index selectivity",
+            "EXPLAIN plans",
+            "Query optimization"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 05: PostgreSQL Window Functions & Query Performance establishes why Window partitions and Running totals matter in real professional work.",
+            "practicalConnection": "Window functions and index awareness separate slow dashboard queries from production-grade SQL.",
+            "applications": [
+              "Window partitions in production or applied projects",
+              "Running totals in production or applied projects",
+              "Ranking functions in production or applied projects"
+            ],
+            "outcome": "You can apply Window partitions in a real project and defend your trade-offs."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m03-i03-write-a-cohort-retention-query-pack",
+          "orderIndex": 3,
+          "itemType": "assignment",
+          "title": "Write a Cohort Retention Query Pack",
+          "targetDurationMinutes": 30,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Submit SQL queries that compute monthly active users, cohort retention, and a top-product ranking with window functions.",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "Submit SQL queries that compute monthly active users, cohort retention, and a top-product ranking with window functions.",
+            "rubric": [
+              {
+                "criterion": "Correct joins and grain handling",
+                "points": 34
+              },
+              {
+                "criterion": "Window function usage",
+                "points": 33
+              },
+              {
+                "criterion": "Readable, reproducible SQL",
+                "points": 33
+              }
+            ]
+          }
+        },
+        {
+          "key": "m03-i04-postgresql-analytics-warehouse-project",
+          "orderIndex": 4,
+          "itemType": "project",
+          "title": "PostgreSQL Analytics Warehouse Project",
+          "targetDurationMinutes": 90,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Design a small star-schema PostgreSQL warehouse with staging, fact, and dimension tables, then load sample CSV data and document the schema.",
+          "pluginData": null,
+          "assignment": {
+            "type": "module_project",
+            "prompt": "Design a small star-schema PostgreSQL warehouse with staging, fact, and dimension tables, then load sample CSV data and document the schema.",
+            "rubric": [
+              {
+                "criterion": "Schema normalization and grain",
+                "points": 34
+              },
+              {
+                "criterion": "Loading reproducibility",
+                "points": 33
+              },
+              {
+                "criterion": "Query documentation",
+                "points": 33
+              }
+            ]
+          }
+        },
+        {
+          "key": "m03-i05-sql-postgresql-checkpoint",
+          "orderIndex": 5,
+          "itemType": "quiz",
+          "title": "SQL & PostgreSQL Checkpoint",
+          "targetDurationMinutes": 20,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        }
+      ]
+    },
+    {
+      "orderIndex": 4,
+      "title": "Python EDA & Visualization",
+      "mission": "Mission 03: Python Analytics & Capstone",
+      "isCareerPrep": false,
+      "learningObjectives": [
+        "Perform exploratory data analysis in Pandas",
+        "Communicate findings with clear visuals"
+      ],
+      "items": [
+        {
+          "key": "m04-i01-class-06-python-pandas-eda-workflow",
+          "orderIndex": 1,
+          "itemType": "class",
+          "title": "Class 06: Python Pandas EDA Workflow",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "DataFrame inspection",
+            "Missing-value analysis",
+            "Type conversion",
+            "GroupBy summaries",
+            "Matplotlib and Seaborn",
+            "Notebook storytelling"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 06: Python Pandas EDA Workflow establishes why DataFrame inspection and Missing-value analysis matter in real professional work.",
+            "practicalConnection": "Python EDA validates assumptions before SQL or BI results are trusted by stakeholders.",
+            "applications": [
+              "DataFrame inspection in production or applied projects",
+              "Missing-value analysis in production or applied projects",
+              "Type conversion in production or applied projects"
+            ],
+            "outcome": "You can apply DataFrame inspection in a real project and defend your trade-offs."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m04-i02-conceptual-deep-dive-from-raw-csv-to-validated-insight",
+          "orderIndex": 2,
+          "itemType": "conceptual_session",
+          "title": "Conceptual Deep Dive: From Raw CSV to Validated Insight",
+          "targetDurationMinutes": 60,
+          "topicBullets": [
+            "Profiling data quality",
+            "Hypothesis framing",
+            "Outlier investigation",
+            "Reproducible notebooks",
+            "Insight-to-action mapping"
+          ],
+          "learningInsights": {
+            "whyLearn": "Conceptual Deep Dive: From Raw CSV to Validated Insight establishes why Profiling data quality and Hypothesis framing matter in real professional work.",
+            "practicalConnection": "Analysts must distinguish a surprising chart from a validated business insight.",
+            "applications": [
+              "Profiling data quality in production or applied projects",
+              "Hypothesis framing in production or applied projects",
+              "Outlier investigation in production or applied projects"
+            ],
+            "outcome": "You can apply Profiling data quality in a real project and defend your trade-offs."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m04-i03-complete-an-end-to-end-eda-notebook",
+          "orderIndex": 3,
+          "itemType": "assignment",
+          "title": "Complete an End-to-End EDA Notebook",
+          "targetDurationMinutes": 30,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Analyze a public dataset in a notebook with cleaning steps, visual exploration, and a final written insight summary.",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "Analyze a public dataset in a notebook with cleaning steps, visual exploration, and a final written insight summary.",
+            "rubric": [
+              {
+                "criterion": "Data cleaning trail",
+                "points": 34
+              },
+              {
+                "criterion": "Visual selection",
+                "points": 33
+              },
+              {
+                "criterion": "Written insight quality",
+                "points": 33
+              }
+            ]
+          }
+        },
+        {
+          "key": "m04-i04-python-eda-checkpoint",
+          "orderIndex": 4,
+          "itemType": "quiz",
+          "title": "Python EDA Checkpoint",
+          "targetDurationMinutes": 20,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        }
+      ]
+    },
+    {
+      "orderIndex": 5,
+      "title": "Career Prep & Final Capstone",
+      "mission": "Mission 03: Python Analytics & Capstone",
+      "isCareerPrep": true,
+      "learningObjectives": [
+        "Assemble a portfolio-ready analytics capstone",
+        "Present findings in a mock interview"
+      ],
+      "items": [
+        {
+          "key": "m05-i01-portfolio-github-ats-resume-checklist",
+          "orderIndex": 1,
+          "itemType": "instruction",
+          "title": "Portfolio, GitHub & ATS Resume Checklist",
+          "targetDurationMinutes": 10,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Polish your GitHub profile, pin two analytics projects, and tailor a one-page ATS-friendly resume with measurable outcomes.",
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m05-i02-class-07-communicating-insights-to-stakeholders",
+          "orderIndex": 2,
+          "itemType": "class",
+          "title": "Class 07: Communicating Insights to Stakeholders",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Executive summaries",
+            "Dashboard narratives",
+            "Stakeholder trade-offs",
+            "Data storytelling",
+            "Recommendation writing",
+            "Presentation delivery"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 07: Communicating Insights to Stakeholders establishes why Executive summaries and Dashboard narratives matter in real professional work.",
+            "practicalConnection": "Analysts who communicate decisions clearly get their work adopted faster.",
+            "applications": [
+              "Executive summaries in production or applied projects",
+              "Dashboard narratives in production or applied projects",
+              "Stakeholder trade-offs in production or applied projects"
+            ],
+            "outcome": "You can apply Executive summaries in a real project and defend your trade-offs."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m05-i03-career-prep-final-capstone-checkpoint",
+          "orderIndex": 3,
+          "itemType": "quiz",
+          "title": "Career Prep & Final Capstone checkpoint",
+          "targetDurationMinutes": 20,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m05-i04-final-capstone-end-to-end-multi-tool-analytics-project",
+          "orderIndex": 4,
+          "itemType": "capstone",
+          "title": "Final Capstone: End-to-End Multi-Tool Analytics Project",
+          "targetDurationMinutes": 120,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Solve a business analytics question end-to-end using Excel or a spreadsheet model, SQL in PostgreSQL, Python EDA, and a BI dashboard. Submit repository and demo links.",
+          "pluginData": null,
+          "assignment": {
+            "type": "final_capstone",
+            "prompt": "Solve a business analytics question end-to-end using Excel or a spreadsheet model, SQL in PostgreSQL, Python EDA, and a BI dashboard. Submit repository and demo links.",
+            "rubric": [
+              {
+                "criterion": "Question definition and data quality",
+                "points": 34
+              },
+              {
+                "criterion": "SQL and Python correctness",
+                "points": 33
+              },
+              {
+                "criterion": "Dashboard storytelling and recommendations",
+                "points": 33
+              }
+            ]
+          }
+        },
+        {
+          "key": "m05-i05-mock-analytics-case-interview",
+          "orderIndex": 5,
+          "itemType": "mock_interview",
+          "title": "Mock Analytics Case Interview",
+          "targetDurationMinutes": 30,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Practice framing an ambiguous business analytics case with Professor Tou: define metrics, inspect data, explain trade-offs, and recommend actions.",
+          "pluginData": null,
+          "assignment": null
+        }
+      ]
+    }
+  ]
+}

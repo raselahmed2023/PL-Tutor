@@ -1,0 +1,766 @@
+{
+  "schemaVersion": 1,
+  "code": "PL-FSAI-201",
+  "slug": "next-level-full-stack-ai-engineering",
+  "category": "Science",
+  "title": "Next-Level Full-Stack & AI Engineering",
+  "summary": "Production TypeScript backends, databases, multi-tenancy, AI/RAG apps, deployment, and reward modules.",
+  "language": "English",
+  "totalHours": 60,
+  "isPublished": false,
+  "hasDualTrack": false,
+  "maxPlaybackSpeed": 2.5,
+  "dripHourLocal": 21,
+  "enabledPlugins": [
+    "monaco"
+  ],
+  "roadmapMetadata": {
+    "video_sourcing_policy": "quality-first-hi-en-bn"
+  },
+  "missions": [
+    {
+      "title": "Mission 01: TypeScript & Backend Engineering",
+      "trackKey": "shared",
+      "isBonusReward": false
+    },
+    {
+      "title": "Mission 02: Databases, Auth & Multi-Tenancy",
+      "trackKey": "shared",
+      "isBonusReward": false
+    },
+    {
+      "title": "Mission 03: Frontend, AI & RAG",
+      "trackKey": "shared",
+      "isBonusReward": false
+    },
+    {
+      "title": "Mission 04: Deployment & Capstone",
+      "trackKey": "shared",
+      "isBonusReward": false
+    },
+    {
+      "title": "Reward Modules: System Design, Testing & AWS",
+      "trackKey": "bonus",
+      "isBonusReward": true
+    }
+  ],
+  "modules": [
+    {
+      "orderIndex": 1,
+      "title": "TypeScript Architecture & Node APIs",
+      "mission": "Mission 01: TypeScript & Backend Engineering",
+      "isCareerPrep": false,
+      "learningObjectives": [
+        "Design typed service boundaries",
+        "Build resilient async Node services"
+      ],
+      "items": [
+        {
+          "key": "m01-i01-class-01-typescript-architecture-async-patterns",
+          "orderIndex": 1,
+          "itemType": "class",
+          "title": "Class 01: TypeScript Architecture & Async Patterns",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Strict TypeScript modeling",
+            "Module boundaries",
+            "Async concurrency",
+            "Error handling",
+            "Configuration validation",
+            "Structured logging"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 01: TypeScript Architecture & Async Patterns establishes why Strict TypeScript modeling and Module boundaries matter in real professional work.",
+            "practicalConnection": "Typed contracts and predictable async handling prevent production regressions.",
+            "applications": [
+              "Strict TypeScript modeling in production or applied projects",
+              "Module boundaries in production or applied projects",
+              "Async concurrency in production or applied projects"
+            ],
+            "outcome": "You can apply Strict TypeScript modeling in a real project and defend your trade-offs."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m01-i02-conceptual-deep-dive-designing-typed-service-boundaries",
+          "orderIndex": 2,
+          "itemType": "conceptual_session",
+          "title": "Conceptual Deep Dive: Designing Typed Service Boundaries",
+          "targetDurationMinutes": 60,
+          "topicBullets": [
+            "Domain boundaries",
+            "Input validation",
+            "Error shapes",
+            "Dependency direction",
+            "Test seams"
+          ],
+          "learningInsights": {
+            "whyLearn": "Conceptual Deep Dive: Designing Typed Service Boundaries establishes why Domain boundaries and Input validation matter in real professional work.",
+            "practicalConnection": "Clear service boundaries let features evolve without breaking every caller.",
+            "applications": [
+              "Domain boundaries in production or applied projects",
+              "Input validation in production or applied projects",
+              "Error shapes in production or applied projects"
+            ],
+            "outcome": "You can apply Domain boundaries in a real project and defend your trade-offs."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m01-i03-mission-end-assignment-build-a-typed-rest-api",
+          "orderIndex": 3,
+          "itemType": "assignment",
+          "title": "Mission-End Assignment: Build a Typed REST API",
+          "targetDurationMinutes": 30,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Deliver a small typed REST API with validation, consistent errors, and tests for success and failure paths.",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "Deliver a small typed REST API with validation, consistent errors, and tests for success and failure paths.",
+            "rubric": [
+              {
+                "criterion": "Type safety",
+                "points": 34
+              },
+              {
+                "criterion": "Validation and errors",
+                "points": 33
+              },
+              {
+                "criterion": "Test coverage",
+                "points": 33
+              }
+            ]
+          }
+        },
+        {
+          "key": "m01-i04-typescript-backend-checkpoint",
+          "orderIndex": 4,
+          "itemType": "quiz",
+          "title": "TypeScript Backend Checkpoint",
+          "targetDurationMinutes": 20,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        }
+      ]
+    },
+    {
+      "orderIndex": 2,
+      "title": "Express APIs, Validation & Error Contracts",
+      "mission": "Mission 01: TypeScript & Backend Engineering",
+      "isCareerPrep": false,
+      "learningObjectives": [
+        "Design predictable HTTP contracts",
+        "Handle validation and failure modes"
+      ],
+      "items": [
+        {
+          "key": "m02-i01-class-02-express-apis-validation-error-contracts",
+          "orderIndex": 1,
+          "itemType": "class",
+          "title": "Class 02: Express APIs, Validation & Error Contracts",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Routing structure",
+            "Middleware ordering",
+            "Schema validation",
+            "Error envelopes",
+            "Rate limiting",
+            "Pagination design"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 02: Express APIs, Validation & Error Contracts establishes why Routing structure and Middleware ordering matter in real professional work.",
+            "practicalConnection": "Consistent API contracts reduce client complexity and make failures debuggable.",
+            "applications": [
+              "Routing structure in production or applied projects",
+              "Middleware ordering in production or applied projects",
+              "Schema validation in production or applied projects"
+            ],
+            "outcome": "You can apply Routing structure in a real project and defend your trade-offs."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m02-i02-mission-end-assignment-harden-a-public-api",
+          "orderIndex": 2,
+          "itemType": "assignment",
+          "title": "Mission-End Assignment: Harden a Public API",
+          "targetDurationMinutes": 30,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Add validation, rate limiting, structured errors, and pagination to an existing Express API endpoint set.",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "Add validation, rate limiting, structured errors, and pagination to an existing Express API endpoint set.",
+            "rubric": [
+              {
+                "criterion": "Contract consistency",
+                "points": 34
+              },
+              {
+                "criterion": "Abuse protection",
+                "points": 33
+              },
+              {
+                "criterion": "Failure-path tests",
+                "points": 33
+              }
+            ]
+          }
+        },
+        {
+          "key": "m02-i03-api-design-checkpoint",
+          "orderIndex": 3,
+          "itemType": "quiz",
+          "title": "API Design Checkpoint",
+          "targetDurationMinutes": 20,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        }
+      ]
+    },
+    {
+      "orderIndex": 3,
+      "title": "PostgreSQL & Drizzle Data Layer",
+      "mission": "Mission 02: Databases, Auth & Multi-Tenancy",
+      "isCareerPrep": false,
+      "learningObjectives": [
+        "Model relational schemas",
+        "Tune queries and transactions"
+      ],
+      "items": [
+        {
+          "key": "m03-i01-class-03-relational-modeling-drizzle-migrations",
+          "orderIndex": 1,
+          "itemType": "class",
+          "title": "Class 03: Relational Modeling & Drizzle Migrations",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Normalization",
+            "Foreign keys and constraints",
+            "Drizzle schema",
+            "Migrations",
+            "Seed strategy",
+            "Transactions"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 03: Relational Modeling & Drizzle Migrations establishes why Normalization and Foreign keys and constraints matter in real professional work.",
+            "practicalConnection": "Correct constraints and migrations protect data integrity as schemas evolve.",
+            "applications": [
+              "Normalization in production or applied projects",
+              "Foreign keys and constraints in production or applied projects",
+              "Drizzle schema in production or applied projects"
+            ],
+            "outcome": "You can apply Normalization in a real project and defend your trade-offs."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m03-i02-class-04-transactions-indexes-query-tuning",
+          "orderIndex": 2,
+          "itemType": "class",
+          "title": "Class 04: Transactions, Indexes & Query Tuning",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Isolation levels",
+            "Locking basics",
+            "Composite indexes",
+            "EXPLAIN plans",
+            "N+1 detection",
+            "Connection pooling"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 04: Transactions, Indexes & Query Tuning establishes why Isolation levels and Locking basics matter in real professional work.",
+            "practicalConnection": "Query and transaction design determine whether a SaaS stays fast under load.",
+            "applications": [
+              "Isolation levels in production or applied projects",
+              "Locking basics in production or applied projects",
+              "Composite indexes in production or applied projects"
+            ],
+            "outcome": "You can apply Isolation levels in a real project and defend your trade-offs."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m03-i03-multi-tenant-saas-data-layer",
+          "orderIndex": 3,
+          "itemType": "project",
+          "title": "Multi-Tenant SaaS Data Layer",
+          "targetDurationMinutes": 90,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Design a tenant-isolated PostgreSQL schema with migrations, query helpers, and transactional workflows.",
+          "pluginData": null,
+          "assignment": {
+            "type": "module_project",
+            "prompt": "Design a tenant-isolated PostgreSQL schema with migrations, query helpers, and transactional workflows.",
+            "rubric": [
+              {
+                "criterion": "Tenant isolation",
+                "points": 34
+              },
+              {
+                "criterion": "Schema correctness",
+                "points": 33
+              },
+              {
+                "criterion": "Query performance notes",
+                "points": 33
+              }
+            ]
+          }
+        },
+        {
+          "key": "m03-i04-data-layer-checkpoint",
+          "orderIndex": 4,
+          "itemType": "quiz",
+          "title": "Data Layer Checkpoint",
+          "targetDurationMinutes": 20,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        }
+      ]
+    },
+    {
+      "orderIndex": 4,
+      "title": "Auth, Sessions & Multi-Tenancy",
+      "mission": "Mission 02: Databases, Auth & Multi-Tenancy",
+      "isCareerPrep": false,
+      "learningObjectives": [
+        "Implement OAuth sessions safely",
+        "Enforce tenant isolation"
+      ],
+      "items": [
+        {
+          "key": "m04-i01-class-05-sessions-oauth-tenant-isolation",
+          "orderIndex": 1,
+          "itemType": "class",
+          "title": "Class 05: Sessions, OAuth & Tenant Isolation",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "OAuth flows",
+            "Session cookies",
+            "Role checks",
+            "Tenant scoping",
+            "CSRF and origin checks",
+            "Audit logging"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 05: Sessions, OAuth & Tenant Isolation establishes why OAuth flows and Session cookies matter in real professional work.",
+            "practicalConnection": "Auth bugs become authorization bugs unless tenant and role checks live at the boundary.",
+            "applications": [
+              "OAuth flows in production or applied projects",
+              "Session cookies in production or applied projects",
+              "Role checks in production or applied projects"
+            ],
+            "outcome": "You can apply OAuth flows in a real project and defend your trade-offs."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m04-i02-mission-end-assignment-add-multi-tenant-auth",
+          "orderIndex": 2,
+          "itemType": "assignment",
+          "title": "Mission-End Assignment: Add Multi-Tenant Auth",
+          "targetDurationMinutes": 30,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Implement OAuth login, role-gated routes, and tenant-scoped queries with tests proving isolation.",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "Implement OAuth login, role-gated routes, and tenant-scoped queries with tests proving isolation.",
+            "rubric": [
+              {
+                "criterion": "Auth flow correctness",
+                "points": 34
+              },
+              {
+                "criterion": "Authorization checks",
+                "points": 33
+              },
+              {
+                "criterion": "Isolation tests",
+                "points": 33
+              }
+            ]
+          }
+        },
+        {
+          "key": "m04-i03-auth-tenancy-checkpoint",
+          "orderIndex": 3,
+          "itemType": "quiz",
+          "title": "Auth & Tenancy Checkpoint",
+          "targetDurationMinutes": 20,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        }
+      ]
+    },
+    {
+      "orderIndex": 5,
+      "title": "Next.js, Streaming UI & AI Integration",
+      "mission": "Mission 03: Frontend, AI & RAG",
+      "isCareerPrep": false,
+      "learningObjectives": [
+        "Build streaming AI interfaces",
+        "Design RAG and tool-calling pipelines"
+      ],
+      "items": [
+        {
+          "key": "m05-i01-class-06-next-js-app-router-streaming-ui",
+          "orderIndex": 1,
+          "itemType": "class",
+          "title": "Class 06: Next.js App Router & Streaming UI",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Server components",
+            "Route handlers",
+            "Streaming responses",
+            "Optimistic UI",
+            "Cache invalidation",
+            "Accessibility"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 06: Next.js App Router & Streaming UI establishes why Server components and Route handlers matter in real professional work.",
+            "practicalConnection": "Streaming interfaces make AI features feel responsive while preserving clear server boundaries.",
+            "applications": [
+              "Server components in production or applied projects",
+              "Route handlers in production or applied projects",
+              "Streaming responses in production or applied projects"
+            ],
+            "outcome": "You can apply Server components in a real project and defend your trade-offs."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m05-i02-conceptual-deep-dive-designing-rag-pipelines-tool-calling",
+          "orderIndex": 2,
+          "itemType": "conceptual_session",
+          "title": "Conceptual Deep Dive: Designing RAG Pipelines & Tool Calling",
+          "targetDurationMinutes": 60,
+          "topicBullets": [
+            "Chunking strategies",
+            "Retrieval evaluation",
+            "Tool schemas",
+            "Failover routing",
+            "Prompt injection defenses"
+          ],
+          "learningInsights": {
+            "whyLearn": "Conceptual Deep Dive: Designing RAG Pipelines & Tool Calling establishes why Chunking strategies and Retrieval evaluation matter in real professional work.",
+            "practicalConnection": "Reliable AI apps combine grounded retrieval, bounded tools, and explicit evaluation.",
+            "applications": [
+              "Chunking strategies in production or applied projects",
+              "Retrieval evaluation in production or applied projects",
+              "Tool schemas in production or applied projects"
+            ],
+            "outcome": "You can apply Chunking strategies in a real project and defend your trade-offs."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m05-i03-class-07-ai-sdk-integration-with-byok-failover",
+          "orderIndex": 3,
+          "itemType": "class",
+          "title": "Class 07: AI SDK Integration with BYOK Failover",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Provider routing",
+            "Client-only BYOK headers",
+            "Structured output validation",
+            "Token budgets",
+            "Streaming fallbacks",
+            "Auditability"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 07: AI SDK Integration with BYOK Failover establishes why Provider routing and Client-only BYOK headers matter in real professional work.",
+            "practicalConnection": "Multi-provider failover keeps AI features available without storing user keys server-side.",
+            "applications": [
+              "Provider routing in production or applied projects",
+              "Client-only BYOK headers in production or applied projects",
+              "Structured output validation in production or applied projects"
+            ],
+            "outcome": "You can apply Provider routing in a real project and defend your trade-offs."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m05-i04-mission-end-assignment-ship-an-ai-rag-feature",
+          "orderIndex": 4,
+          "itemType": "assignment",
+          "title": "Mission-End Assignment: Ship an AI RAG Feature",
+          "targetDurationMinutes": 30,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Build a grounded RAG endpoint with source citations, validation, and client-side BYOK support.",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "Build a grounded RAG endpoint with source citations, validation, and client-side BYOK support.",
+            "rubric": [
+              {
+                "criterion": "Retrieval grounding",
+                "points": 34
+              },
+              {
+                "criterion": "Validation and safety",
+                "points": 33
+              },
+              {
+                "criterion": "Client-only key handling",
+                "points": 33
+              }
+            ]
+          }
+        },
+        {
+          "key": "m05-i05-ai-rag-checkpoint",
+          "orderIndex": 5,
+          "itemType": "quiz",
+          "title": "AI RAG Checkpoint",
+          "targetDurationMinutes": 20,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        }
+      ]
+    },
+    {
+      "orderIndex": 6,
+      "title": "Deployment, CI/CD & Capstone",
+      "mission": "Mission 04: Deployment & Capstone",
+      "isCareerPrep": true,
+      "learningObjectives": [
+        "Deploy a multi-tenant AI SaaS",
+        "Operate with observability and rollback"
+      ],
+      "items": [
+        {
+          "key": "m06-i01-class-08-docker-nginx-ci-cd-observability",
+          "orderIndex": 1,
+          "itemType": "class",
+          "title": "Class 08: Docker, NGINX, CI/CD & Observability",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Container builds",
+            "Reverse proxy routing",
+            "CI pipelines",
+            "Health checks",
+            "Metrics and logs",
+            "Rollback plans"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 08: Docker, NGINX, CI/CD & Observability establishes why Container builds and Reverse proxy routing matter in real professional work.",
+            "practicalConnection": "Deployment automation and observability turn a demo into an operable product.",
+            "applications": [
+              "Container builds in production or applied projects",
+              "Reverse proxy routing in production or applied projects",
+              "CI pipelines in production or applied projects"
+            ],
+            "outcome": "You can apply Container builds in a real project and defend your trade-offs."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m06-i02-deployment-ci-cd-capstone-checkpoint",
+          "orderIndex": 2,
+          "itemType": "quiz",
+          "title": "Deployment, CI/CD & Capstone checkpoint",
+          "targetDurationMinutes": 20,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m06-i03-deployed-multi-tenant-ai-saas-capstone",
+          "orderIndex": 3,
+          "itemType": "capstone",
+          "title": "Deployed Multi-Tenant AI SaaS Capstone",
+          "targetDurationMinutes": 120,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Deploy a multi-tenant AI SaaS with auth, database, RAG feature, CI/CD, and observability. Submit repository, live demo, and architecture notes.",
+          "pluginData": null,
+          "assignment": {
+            "type": "final_capstone",
+            "prompt": "Deploy a multi-tenant AI SaaS with auth, database, RAG feature, CI/CD, and observability. Submit repository, live demo, and architecture notes.",
+            "rubric": [
+              {
+                "criterion": "End-to-end functionality",
+                "points": 34
+              },
+              {
+                "criterion": "Security and tenant isolation",
+                "points": 33
+              },
+              {
+                "criterion": "Deployment and operational readiness",
+                "points": 33
+              }
+            ]
+          }
+        },
+        {
+          "key": "m06-i04-mock-full-stack-ai-interview",
+          "orderIndex": 4,
+          "itemType": "mock_interview",
+          "title": "Mock Full-Stack + AI Interview",
+          "targetDurationMinutes": 30,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Defend architecture, data modeling, auth boundaries, AI failover, and deployment choices with Professor Tou.",
+          "pluginData": null,
+          "assignment": null
+        }
+      ]
+    },
+    {
+      "orderIndex": 7,
+      "title": "System Design & Testing Elective",
+      "mission": "Reward Modules: System Design, Testing & AWS",
+      "isCareerPrep": false,
+      "learningObjectives": [
+        "Design scalable AI products",
+        "Build meaningful test suites"
+      ],
+      "items": [
+        {
+          "key": "m07-i01-bonus-class-system-design-for-ai-products",
+          "orderIndex": 1,
+          "itemType": "class",
+          "title": "Bonus Class: System Design for AI Products",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Capacity estimation",
+            "Queues and workers",
+            "Caching layers",
+            "Multi-region trade-offs",
+            "Cost controls",
+            "Failure isolation"
+          ],
+          "learningInsights": {
+            "whyLearn": "Bonus Class: System Design for AI Products establishes why Capacity estimation and Queues and workers matter in real professional work.",
+            "practicalConnection": "System design interviews reward explicit trade-offs and failure-mode thinking.",
+            "applications": [
+              "Capacity estimation in production or applied projects",
+              "Queues and workers in production or applied projects",
+              "Caching layers in production or applied projects"
+            ],
+            "outcome": "You can apply Capacity estimation in a real project and defend your trade-offs."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m07-i02-bonus-class-testing-strategy-quality-gates",
+          "orderIndex": 2,
+          "itemType": "class",
+          "title": "Bonus Class: Testing Strategy & Quality Gates",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Unit vs integration tests",
+            "Contract tests",
+            "Fixtures and factories",
+            "Flaky test control",
+            "CI quality gates",
+            "Coverage limits"
+          ],
+          "learningInsights": {
+            "whyLearn": "Bonus Class: Testing Strategy & Quality Gates establishes why Unit vs integration tests and Contract tests matter in real professional work.",
+            "practicalConnection": "A focused test pyramid catches regressions without slowing product delivery.",
+            "applications": [
+              "Unit vs integration tests in production or applied projects",
+              "Contract tests in production or applied projects",
+              "Fixtures and factories in production or applied projects"
+            ],
+            "outcome": "You can apply Unit vs integration tests in a real project and defend your trade-offs."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m07-i03-bonus-assignment-add-quality-gates",
+          "orderIndex": 3,
+          "itemType": "assignment",
+          "title": "Bonus Assignment: Add Quality Gates",
+          "targetDurationMinutes": 30,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Add unit, integration, and contract tests to a service with CI checks that block regressions.",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "Add unit, integration, and contract tests to a service with CI checks that block regressions.",
+            "rubric": [
+              {
+                "criterion": "Test pyramid balance",
+                "points": 34
+              },
+              {
+                "criterion": "Fixture reliability",
+                "points": 33
+              },
+              {
+                "criterion": "CI enforcement",
+                "points": 33
+              }
+            ]
+          }
+        },
+        {
+          "key": "m07-i04-system-design-testing-elective-checkpoint",
+          "orderIndex": 4,
+          "itemType": "quiz",
+          "title": "System Design & Testing Elective checkpoint",
+          "targetDurationMinutes": 20,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        }
+      ]
+    }
+  ]
+}

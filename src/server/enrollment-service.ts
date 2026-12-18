@@ -71,21 +71,6 @@ export async function enrollInCourse(userId: string, slug: string): Promise<Enro
   });
 }
 
-export type CancelResult = { status: "ok" } | { status: "not_enrolled" };
-
-export async function cancelEnrollment(userId: string, slug: string): Promise<CancelResult> {
-  const [course] = await db.select({ id: courses.id }).from(courses).where(eq(courses.slug, slug)).limit(1);
-  if (!course) return { status: "not_enrolled" };
-  const [cancelled] = await db.update(enrollments).set({ softCancelledAt: new Date() })
-    .where(and(
-      eq(enrollments.userId, userId),
-      eq(enrollments.courseId, course.id),
-      isNull(enrollments.completedAt),
-      isNull(enrollments.softCancelledAt),
-    )).returning({ id: enrollments.id });
-  return cancelled ? { status: "ok" } : { status: "not_enrolled" };
-}
-
 export type TrackResult =
   | { status: "ok" }
   | { status: "not_enrolled" }

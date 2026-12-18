@@ -1,0 +1,113 @@
+{
+  "courseCode": "PL-FSAI-201",
+  "items": [
+    {
+      "itemKey": "m01-i01-class-01-typescript-architecture-async-patterns",
+      "moduleOrder": 1,
+      "itemOrder": 1,
+      "title": "Class 01: TypeScript Architecture & Async Patterns",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m01-i02-conceptual-deep-dive-designing-typed-service-boundaries",
+      "moduleOrder": 1,
+      "itemOrder": 2,
+      "title": "Conceptual Deep Dive: Designing Typed Service Boundaries",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m02-i01-class-02-express-apis-validation-error-contracts",
+      "moduleOrder": 2,
+      "itemOrder": 1,
+      "title": "Class 02: Express APIs, Validation & Error Contracts",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m03-i01-class-03-relational-modeling-drizzle-migrations",
+      "moduleOrder": 3,
+      "itemOrder": 1,
+      "title": "Class 03: Relational Modeling & Drizzle Migrations",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m03-i02-class-04-transactions-indexes-query-tuning",
+      "moduleOrder": 3,
+      "itemOrder": 2,
+      "title": "Class 04: Transactions, Indexes & Query Tuning",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m04-i01-class-05-sessions-oauth-tenant-isolation",
+      "moduleOrder": 4,
+      "itemOrder": 1,
+      "title": "Class 05: Sessions, OAuth & Tenant Isolation",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m05-i01-class-06-next-js-app-router-streaming-ui",
+      "moduleOrder": 5,
+      "itemOrder": 1,
+      "title": "Class 06: Next.js App Router & Streaming UI",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m05-i02-conceptual-deep-dive-designing-rag-pipelines-tool-calling",
+      "moduleOrder": 5,
+      "itemOrder": 2,
+      "title": "Conceptual Deep Dive: Designing RAG Pipelines & Tool Calling",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m05-i03-class-07-ai-sdk-integration-with-byok-failover",
+      "moduleOrder": 5,
+      "itemOrder": 3,
+      "title": "Class 07: AI SDK Integration with BYOK Failover",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m06-i01-class-08-docker-nginx-ci-cd-observability",
+      "moduleOrder": 6,
+      "itemOrder": 1,
+      "title": "Class 08: Docker, NGINX, CI/CD & Observability",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m07-i01-bonus-class-system-design-for-ai-products",
+      "moduleOrder": 7,
+      "itemOrder": 1,
+      "title": "Bonus Class: System Design for AI Products",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m07-i02-bonus-class-testing-strategy-quality-gates",
+      "moduleOrder": 7,
+      "itemOrder": 2,
+      "title": "Bonus Class: Testing Strategy & Quality Gates",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    }
+  ]
+}

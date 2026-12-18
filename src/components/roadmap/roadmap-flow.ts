@@ -2,7 +2,96 @@ import { interleaveCurriculumItems } from "@/lib/curriculum";
 import { courseBranchTracks, isBranchTrack, trackLabel, type BranchTrack } from "@/lib/tracks";
 import type { PublicRoadmap, RoadmapMission, RoadmapStage } from "./types";
 
-export type RoadmapItem = RoadmapStage["items"][number];
+export type RoadmapItem = Omit<RoadmapStage["items"][number], "assignment_prompt" | "assignment_type"> & {
+  assignment_prompt?: string | null;
+  assignment_type?: string | null;
+};
+
+const STOP_TAIL_WORDS = new Set([
+  "a", "an", "and", "the", "to", "of", "in", "on", "for", "from", "with", "without", "about",
+  "or", "via", "using", "into", "describing", "covering", "including", "plus", "then",
+]);
+
+function capitalizeFirst(value: string) {
+  if (!value) return value;
+  return value[0].toUpperCase() + value.slice(1);
+}
+
+/** Condense a verbose curriculum title into a crisp 2-5 word gist for the roadmap canvas. */
+export function condenseGist(rawTitle: string, maxWords = 4): string {
+  const withoutParens = rawTitle.replace(/\([^)]*\)/g, " ").replace(/\s+/g, " ").trim();
+  const afterColon = withoutParens.includes(":")
+    ? withoutParens.slice(withoutParens.indexOf(":") + 1).trim()
+    : withoutParens;
+  const primaryClause = afterColon.split(/\s*[—–]\s*|[.;]/)[0]?.trim() || afterColon;
+  const stripped = primaryClause
+    .replace(
+      /^(?:complete\s+(?:today'?s\s+)?|submit\s+(?:a|an|your|the)\s+|record\s+(?:a|an|your|the)?\s*(?:\d+[-–]?(?:second|minute|sec|min)\s+)?|write\s+(?:a|an|your|the)\s+|create\s+(?:a|an|your|the)\s+|build\s+(?:a|an|your|the)\s+|design\s+(?:a|an|your|the)\s+|prepare\s+(?:a|an|your|the)\s+|draft\s+(?:a|an|your|the)\s+|implement\s+(?:a|an|your|the)\s+|deliver\s+(?:a|an|your|the)\s+|practice\s+(?:a|an|your|the)?\s*)/i,
+      "",
+    )
+    .replace(/^(?:your|the|a|an)\s+/i, "")
+    .trim();
+
+  const words = (stripped || primaryClause).split(/\s+/).filter(Boolean);
+  const sliced = words.slice(0, Math.max(2, maxWords));
+  while (sliced.length > 2 && STOP_TAIL_WORDS.has(sliced[sliced.length - 1].toLowerCase().replace(/[,:]+$/, ""))) {
+    sliced.pop();
+  }
+  const clean = sliced.join(" ").replace(/[,:&\-–—]+$/g, "").trim();
+  return capitalizeFirst(clean || withoutParens.split(/\s+/).slice(0, maxWords).join(" "));
+}
+
+export function formatMissionGist(title: string): { prefix?: string; gist: string } {
+  const match = title.match(/^(Mission\s+\d+|Milestone\s+\d+|Track\s+[AB]|Finale)\b(?:\s*\([^)]*\))?(?:\s*[:·—–-]\s*(.+))?$/i);
+  if (match) {
+    const prefix = match[1].replace(/\s+/g, " ");
+    const rest = match[2] ? condenseGist(match[2], 4) : prefix;
+    return { prefix, gist: rest };
+  }
+  return { gist: condenseGist(title, 5) };
+}
+
+export function formatModuleGist(title: string, orderIndex: number): { badge: string; gist: string } {
+  const fallbackBadge = `M${String(orderIndex).padStart(2, "0")}`;
+  const match = title.match(/^(?:Module|Milestone)\s+(\d+)\b(?:\s*\([^)]*\))?(?:\s*[:·—–-]\s*(.+))?$/i);
+  if (match) {
+    const badge = `M${match[1].padStart(2, "0")}`;
+    const gist = match[2] ? condenseGist(match[2], 4) : title;
+    return { badge, gist };
+  }
+  return { badge: fallbackBadge, gist: condenseGist(title, 4) };
+}
+
+export function formatItemGist(item: Pick<RoadmapItem, "title" | "item_type">): string {
+  const raw = item.title.trim();
+  const dayMatch = raw.match(/^Day\s+(\d+)\s*:\s*(.+)$/i);
+  if (dayMatch) return `D${dayMatch[1].padStart(2, "0")} · ${condenseGist(dayMatch[2], 3)}`;
+
+  const classMatch = raw.match(/^Class\s+(\d+)\s*:\s*(.+)$/i);
+  if (classMatch) return `C${classMatch[1].padStart(2, "0")} · ${condenseGist(classMatch[2], 3)}`;
+
+  const hwMatch = raw.match(/^Homework\s+(\d+)\s*:\s*(.+)$/i);
+  if (hwMatch) return `HW ${hwMatch[1].padStart(2, "0")} · ${condenseGist(hwMatch[2], 3)}`;
+
+  const projectMatch = raw.match(/^(?:Milestone\s+Portfolio|Project)\s+(\d+)\s*:\s*(.+)$/i);
+  if (projectMatch) return `Project ${projectMatch[1].padStart(2, "0")} · ${condenseGist(projectMatch[2], 3)}`;
+
+  if (item.item_type === "quiz") {
+    const modQuiz = raw.match(/^Module\s+(\d+)\s+(?:Final\s+Mastery\s+)?Quiz/i);
+    if (modQuiz) return `M${modQuiz[1].padStart(2, "0")} Quiz · 90%`;
+    return `Quiz · ${condenseGist(raw.replace(/\s*checkpoint$/i, ""), 3)}`;
+  }
+
+  if (item.item_type === "capstone") {
+    return `Capstone · ${condenseGist(raw.replace(/^Final\s+Capstone\s*:\s*/i, ""), 3)}`;
+  }
+
+  if (item.item_type === "mock_interview") {
+    return `Mock · ${condenseGist(raw.replace(/^Mock\s+(?:Interview|Assessment|Defense)\s*:\s*/i, ""), 3)}`;
+  }
+
+  return condenseGist(raw, 4);
+}
 
 export interface StageGroup {
   mission: RoadmapMission | null;

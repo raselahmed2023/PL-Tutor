@@ -88,11 +88,10 @@ async function run() {
     const enrollment = await learner.request.post("/api/courses/pl-demo-101/enroll", { data: {} });
     assert.equal(enrollment.status(), 201);
     await checkWidths(learner, "/dashboard");
-    await learner.getByRole("button", { name: "Soft Cancel", exact: true }).click();
-    const cancel = learner.getByRole("dialog", { name: /^Soft cancel/ });
-    await cancel.getByText(/Day 1, Module 1/).waitFor();
-    await learner.keyboard.press("Escape");
-    await cancel.waitFor({ state: "detached" });
+    assert.equal(await learner.getByRole("button", { name: "Soft Cancel" }).count(), 0);
+    assert.equal(await learner.getByRole("button", { name: "Logout" }).count(), 0);
+    const cancelRes = await learner.request.post("/api/courses/pl-demo-101/cancel", { data: {} });
+    assert.equal(cancelRes.status(), 403);
     await learner.getByLabel("Course title").fill("Logic and reasoning");
     await learner.getByLabel("Outline", { exact: true }).fill("Truth tables, inference rules and proof.");
     await learner.getByRole("button", { name: "Submit request" }).click();
@@ -171,6 +170,7 @@ async function run() {
     await learner.getByRole("button", { name: "Save settings" }).click();
     assert.equal(await learner.evaluate(() => !!sessionStorage.getItem("pl:byok") && !localStorage.getItem("pl:byok")), true);
     await learner.goto("/dashboard");
+    await learner.getByRole("button", { name: "Open profile menu" }).click();
     await learner.getByRole("button", { name: "Logout" }).click();
     await learner.waitForURL(url + "/");
     assert.equal(await learner.evaluate(() => sessionStorage.getItem("pl:byok")), null);

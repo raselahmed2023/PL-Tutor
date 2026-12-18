@@ -1,0 +1,663 @@
+{
+  "courseCode": "PL-DEMO-101",
+  "quizzes": [
+    {
+      "itemKey": "m01-i02-relational-query-checkpoint",
+      "moduleOrder": 1,
+      "itemOrder": 2,
+      "title": "Relational query checkpoint",
+      "passThreshold": 90,
+      "questions": [
+        {
+          "id": "read-1",
+          "topic": "Keys",
+          "prompt": "Two editions share a title and year. Which column must uniquely identify an edition?",
+          "options": [
+            "Publication year",
+            "Its primary key",
+            "Title",
+            "First author's name"
+          ],
+          "correctIndex": 1,
+          "explanation": "A primary key prohibits duplicate and null identifiers even when descriptive fields coincide.",
+          "objective": "Trace relationships and produce accurate library circulation counts.",
+          "difficulty": "beginner",
+          "skill": "foundation"
+        },
+        {
+          "id": "read-2",
+          "topic": "Relations",
+          "prompt": "An author writes many books and a book may have many authors. Which design represents authorship?",
+          "options": [
+            "One row per book–author pair in a linking table",
+            "A unique author constraint on books",
+            "An author column storing one name",
+            "One book ID per author"
+          ],
+          "correctIndex": 0,
+          "explanation": "Each pair records one relationship. Either ID can occur in multiple pairs.",
+          "objective": "Trace relationships and produce accurate library circulation counts.",
+          "difficulty": "beginner",
+          "skill": "foundation"
+        },
+        {
+          "id": "read-3",
+          "topic": "Filtering",
+          "prompt": "Which clause keeps reader groups with at least three loans after aggregation?",
+          "options": [
+            "WHERE COUNT(*) >= 3",
+            "ORDER BY COUNT(*)",
+            "LIMIT 3",
+            "HAVING COUNT(*) >= 3"
+          ],
+          "correctIndex": 3,
+          "explanation": "The aggregate exists only once the groups have been formed.",
+          "objective": "Trace relationships and produce accurate library circulation counts.",
+          "difficulty": "beginner",
+          "skill": "foundation"
+        },
+        {
+          "id": "read-4",
+          "topic": "Set operations",
+          "prompt": "Which operator returns the distinct reader IDs present in both branches' result sets?",
+          "options": [
+            "EXCEPT",
+            "UNION ALL",
+            "INTERSECT",
+            "UNION"
+          ],
+          "correctIndex": 2,
+          "explanation": "Intersection retains only elements common to both inputs.",
+          "objective": "Trace relationships and produce accurate library circulation counts.",
+          "difficulty": "beginner",
+          "skill": "foundation"
+        },
+        {
+          "id": "read-5",
+          "topic": "Join cardinality",
+          "prompt": "One book matches two loans. Why can its title appear twice in the join?",
+          "options": [
+            "A key was necessarily duplicated",
+            "A join returns each matching pair",
+            "An inner join multiplies every loan by two",
+            "SQL sorts by title first"
+          ],
+          "correctIndex": 1,
+          "explanation": "Each of the two distinct loan rows forms a valid pair with the same book.",
+          "objective": "Trace relationships and produce accurate library circulation counts.",
+          "difficulty": "intermediate",
+          "skill": "concept"
+        },
+        {
+          "id": "read-6",
+          "topic": "Foreign keys",
+          "prompt": "Which loan is rejected by an enforced, non-null reference to copies(id)?",
+          "options": [
+            "A loan for an absent copy ID",
+            "A second loan for a returned copy",
+            "A loan on a weekend",
+            "Two loans with the same checkout date"
+          ],
+          "correctIndex": 0,
+          "explanation": "Referential integrity requires the referenced copy to exist, independently of the date.",
+          "objective": "Trace relationships and produce accurate library circulation counts.",
+          "difficulty": "intermediate",
+          "skill": "concept"
+        },
+        {
+          "id": "read-7",
+          "topic": "Null handling",
+          "prompt": "A loan's returned_at is NULL. How does WHERE returned_at = NULL treat it?",
+          "options": [
+            "It keeps only this row",
+            "It changes the date to today",
+            "It raises a syntax error",
+            "It excludes the row"
+          ],
+          "correctIndex": 3,
+          "explanation": "Equality with NULL produces an unknown truth value. WHERE only keeps true conditions.",
+          "objective": "Trace relationships and produce accurate library circulation counts.",
+          "difficulty": "intermediate",
+          "skill": "concept"
+        },
+        {
+          "id": "read-8",
+          "topic": "Multiplicity",
+          "prompt": "Why is UNION ALL appropriate for consolidating identically shaped daily event logs?",
+          "options": [
+            "It sorts events chronologically",
+            "It removes all duplicates",
+            "It preserves repeated observations",
+            "It combines columns from matched rows"
+          ],
+          "correctIndex": 2,
+          "explanation": "Two separate events can have the same projected values. Removing repeats would undercount them.",
+          "objective": "Trace relationships and produce accurate library circulation counts.",
+          "difficulty": "intermediate",
+          "skill": "concept"
+        },
+        {
+          "id": "read-9",
+          "topic": "Scalar subqueries",
+          "prompt": "A PostgreSQL scalar subquery finds no matching edition. What value does it return?",
+          "options": [
+            "An empty string",
+            "NULL",
+            "0",
+            "The previous result"
+          ],
+          "correctIndex": 1,
+          "explanation": "A scalar subquery produces one value, with NULL representing an empty result.",
+          "objective": "Trace relationships and produce accurate library circulation counts.",
+          "difficulty": "intermediate",
+          "skill": "concept"
+        },
+        {
+          "id": "read-10",
+          "topic": "Distinct counts",
+          "prompt": "For loan copy IDs [4, 4, 7, 9, 7], what does COUNT(DISTINCT copy_id) return?",
+          "options": [
+            "3",
+            "2",
+            "4",
+            "5"
+          ],
+          "correctIndex": 0,
+          "explanation": "The distinct IDs are 4, 7 and 9.",
+          "objective": "Trace relationships and produce accurate library circulation counts.",
+          "difficulty": "intermediate",
+          "skill": "application"
+        },
+        {
+          "id": "read-11",
+          "topic": "Ordering",
+          "prompt": "Which suffix returns the latest dated loan first and breaks ties by highest ID?",
+          "options": [
+            "ORDER BY loan_date LIMIT 1",
+            "ORDER BY id LIMIT 1",
+            "GROUP BY loan_date, id LIMIT 1",
+            "ORDER BY loan_date DESC, id DESC LIMIT 1"
+          ],
+          "correctIndex": 3,
+          "explanation": "Descending dates select the latest day and descending IDs resolve equal-date ties.",
+          "objective": "Trace relationships and produce accurate library circulation counts.",
+          "difficulty": "intermediate",
+          "skill": "application"
+        },
+        {
+          "id": "read-12",
+          "topic": "Aggregation",
+          "prompt": "The loans table contains reader IDs [2, 2, 3, 4, 4, 4]. Which IDs have more than one loan?",
+          "options": [
+            "2 and 3",
+            "3 and 4",
+            "2 and 4",
+            "4 only"
+          ],
+          "correctIndex": 2,
+          "explanation": "Reader 2 has two rows and reader 4 has three. Reader 3 has only one.",
+          "objective": "Trace relationships and produce accurate library circulation counts.",
+          "difficulty": "intermediate",
+          "skill": "application"
+        },
+        {
+          "id": "read-13",
+          "topic": "Set difference",
+          "prompt": "Readers A = {1, 2, 3} and B = {2, 4}. What is A EXCEPT B?",
+          "options": [
+            "{2}",
+            "{1, 3}",
+            "{4}",
+            "{1, 2, 3, 4}"
+          ],
+          "correctIndex": 1,
+          "explanation": "EXCEPT removes the IDs in the second input from the first.",
+          "objective": "Trace relationships and produce accurate library circulation counts.",
+          "difficulty": "intermediate",
+          "skill": "application"
+        },
+        {
+          "id": "read-14",
+          "topic": "Outer joins",
+          "prompt": "Three books have 0, 1 and 2 loans respectively. How many rows result from books LEFT JOIN loans on matching book IDs?",
+          "options": [
+            "4",
+            "2",
+            "3",
+            "6"
+          ],
+          "correctIndex": 0,
+          "explanation": "The unloaned book contributes one placeholder row and the other books contribute one and two matches.",
+          "objective": "Trace relationships and produce accurate library circulation counts.",
+          "difficulty": "intermediate",
+          "skill": "application"
+        },
+        {
+          "id": "read-15",
+          "topic": "Copies",
+          "prompt": "Two physical copies of the same edition must have separate histories. What should each loan store?",
+          "options": [
+            "Only the title",
+            "Only the edition ID",
+            "The author's ID",
+            "The physical copy ID"
+          ],
+          "correctIndex": 3,
+          "explanation": "An edition identifies the publication. The loan must distinguish individual physical copies of it.",
+          "objective": "Trace relationships and produce accurate library circulation counts.",
+          "difficulty": "advanced",
+          "skill": "scenario"
+        },
+        {
+          "id": "read-16",
+          "topic": "Anti-join",
+          "prompt": "A nullable loans.reader_id makes NOT IN return no unregistered borrowers. Which query reliably finds readers with no matching loans?",
+          "options": [
+            "Sort loans by reader ID",
+            "Select DISTINCT from readers",
+            "A correlated NOT EXISTS test",
+            "Join every reader to every loan"
+          ],
+          "correctIndex": 2,
+          "explanation": "NOT EXISTS checks for a matching row per reader. A null on an unrelated loan cannot invalidate all comparisons.",
+          "objective": "Trace relationships and produce accurate library circulation counts.",
+          "difficulty": "advanced",
+          "skill": "scenario"
+        },
+        {
+          "id": "read-17",
+          "topic": "Grouping grain",
+          "prompt": "A report merges two different readers called Sam. Which change preserves one total per person?",
+          "options": [
+            "Uppercase the names",
+            "Group by reader ID",
+            "Group by checkout month",
+            "Sort by name"
+          ],
+          "correctIndex": 1,
+          "explanation": "The group key must identify a person uniquely, which a display name cannot guarantee.",
+          "objective": "Trace relationships and produce accurate library circulation counts.",
+          "difficulty": "advanced",
+          "skill": "scenario"
+        },
+        {
+          "id": "read-18",
+          "topic": "Preserving zeroes",
+          "prompt": "A query should include every book and only this year's loans. Which placement of the year predicate preserves books with no qualifying loan?",
+          "options": [
+            "In the LEFT JOIN condition",
+            "In WHERE on the loan date",
+            "In ORDER BY",
+            "After LIMIT"
+          ],
+          "correctIndex": 0,
+          "explanation": "The join condition limits matches before the unmatched left rows are retained.",
+          "objective": "Trace relationships and produce accurate library circulation counts.",
+          "difficulty": "advanced",
+          "skill": "scenario"
+        },
+        {
+          "id": "read-19",
+          "topic": "Fan-out",
+          "prompt": "A book has 2 authors and 3 loans. Joining both child tables independently inflates the loan count to 6. What fixes the count per book?",
+          "options": [
+            "Add the author ID to the loan count",
+            "Sort by author then count",
+            "Count non-null book IDs in the expanded join",
+            "Pre-aggregate loans by book before joining authors and keep one total per book"
+          ],
+          "correctIndex": 3,
+          "explanation": "Independent child matches form a 2 × 3 product. Computing the loan total at the book grain prevents that multiplication.",
+          "objective": "Trace relationships and produce accurate library circulation counts.",
+          "difficulty": "advanced",
+          "skill": "advanced"
+        },
+        {
+          "id": "read-20",
+          "topic": "Average circulation",
+          "prompt": "A branch has four books with 0, 1, 1 and 6 loans. A report averages only borrowed books. What should the corrected all-book mean be?",
+          "options": [
+            "8/3",
+            "1",
+            "2",
+            "4"
+          ],
+          "correctIndex": 2,
+          "explanation": "Include the unborrowed book as zero. Eight loans divided by all four books gives two.",
+          "objective": "Trace relationships and produce accurate library circulation counts.",
+          "difficulty": "advanced",
+          "skill": "advanced"
+        }
+      ]
+    },
+    {
+      "itemKey": "m02-i03-catalog-maintenance-checkpoint",
+      "moduleOrder": 2,
+      "itemOrder": 3,
+      "title": "Catalog maintenance checkpoint",
+      "passThreshold": 90,
+      "questions": [
+        {
+          "id": "write-1",
+          "topic": "Insertion",
+          "prompt": "Which statement adds a new copy with ID 7 to copies(id)?",
+          "options": [
+            "UPDATE copies SET id = 7",
+            "INSERT INTO copies (id) VALUES (7)",
+            "ALTER TABLE copies ADD id 7",
+            "SELECT 7 FROM copies"
+          ],
+          "correctIndex": 1,
+          "explanation": "INSERT adds a row. Naming the column also makes the value mapping explicit.",
+          "objective": "Maintain a changing library catalog while preserving auditable loan histories.",
+          "difficulty": "beginner",
+          "skill": "foundation"
+        },
+        {
+          "id": "write-2",
+          "topic": "Constraints",
+          "prompt": "Which constraint prevents a loan from omitting its required checkout date?",
+          "options": [
+            "NOT NULL",
+            "DEFAULT NULL",
+            "UNIQUE",
+            "An ordinary index"
+          ],
+          "correctIndex": 0,
+          "explanation": "NOT NULL rejects a missing value even if the insert explicitly supplies NULL.",
+          "objective": "Maintain a changing library catalog while preserving auditable loan histories.",
+          "difficulty": "beginner",
+          "skill": "foundation"
+        },
+        {
+          "id": "write-3",
+          "topic": "Targeted changes",
+          "prompt": "What restricts which existing rows an UPDATE changes?",
+          "options": [
+            "Its SET column list",
+            "Its RETURNING list",
+            "Its table alias",
+            "Its WHERE predicate"
+          ],
+          "correctIndex": 3,
+          "explanation": "The predicate chooses rows, while SET chooses the values to write.",
+          "objective": "Maintain a changing library catalog while preserving auditable loan histories.",
+          "difficulty": "beginner",
+          "skill": "foundation"
+        },
+        {
+          "id": "write-4",
+          "topic": "Transactions",
+          "prompt": "Which command discards an uncommitted PostgreSQL transaction in full?",
+          "options": [
+            "COMMIT",
+            "SAVEPOINT",
+            "ROLLBACK",
+            "CHECKPOINT"
+          ],
+          "correctIndex": 2,
+          "explanation": "ROLLBACK undoes the transaction's uncommitted changes.",
+          "objective": "Maintain a changing library catalog while preserving auditable loan histories.",
+          "difficulty": "beginner",
+          "skill": "foundation"
+        },
+        {
+          "id": "write-5",
+          "topic": "Retirement",
+          "prompt": "Why store retired_at on an obsolete copy?",
+          "options": [
+            "Make all loans anonymous",
+            "Keep history while excluding it from active stock",
+            "Physically remove its loan rows",
+            "Free its primary key immediately"
+          ],
+          "correctIndex": 1,
+          "explanation": "A retirement marker leaves the identity and references intact for historical queries.",
+          "objective": "Maintain a changing library catalog while preserving auditable loan histories.",
+          "difficulty": "intermediate",
+          "skill": "concept"
+        },
+        {
+          "id": "write-6",
+          "topic": "Defaults",
+          "prompt": "A column defaults to CURRENT_DATE and permits NULL. Which insert requests the default value?",
+          "options": [
+            "Use DEFAULT for that column",
+            "Insert NULL explicitly",
+            "Insert an empty string",
+            "Insert the text 'NULL'"
+          ],
+          "correctIndex": 0,
+          "explanation": "DEFAULT asks the database to evaluate its configured expression. Explicit NULL supplies a value instead.",
+          "objective": "Maintain a changing library catalog while preserving auditable loan histories.",
+          "difficulty": "intermediate",
+          "skill": "concept"
+        },
+        {
+          "id": "write-7",
+          "topic": "Atomicity",
+          "prompt": "A checkout inserts a loan and updates availability. Why group both statements in one transaction?",
+          "options": [
+            "The client no longer needs an ID",
+            "The database skips foreign keys",
+            "Every concurrent operation is automatically rejected",
+            "Both changes can succeed or fail together"
+          ],
+          "correctIndex": 3,
+          "explanation": "A single commit makes the two dependent changes visible as a unit.",
+          "objective": "Maintain a changing library catalog while preserving auditable loan histories.",
+          "difficulty": "intermediate",
+          "skill": "concept"
+        },
+        {
+          "id": "write-8",
+          "topic": "Audit triggers",
+          "prompt": "Which value should a row-level UPDATE trigger record to retain the prior shelf number?",
+          "options": [
+            "NEW.shelf",
+            "CURRENT_DATE",
+            "OLD.shelf",
+            "The transaction ID alone"
+          ],
+          "correctIndex": 2,
+          "explanation": "OLD contains the version before the row was changed.",
+          "objective": "Maintain a changing library catalog while preserving auditable loan histories.",
+          "difficulty": "intermediate",
+          "skill": "concept"
+        },
+        {
+          "id": "write-9",
+          "topic": "Import",
+          "prompt": "Why should an import specify its target columns in file order?",
+          "options": [
+            "To remove duplicates automatically",
+            "To map every incoming field to the intended column",
+            "To alphabetize incoming rows",
+            "To avoid all type checks"
+          ],
+          "correctIndex": 1,
+          "explanation": "Changing table column order or omitting a generated column can otherwise shift data into the wrong fields.",
+          "objective": "Maintain a changing library catalog while preserving auditable loan histories.",
+          "difficulty": "intermediate",
+          "skill": "concept"
+        },
+        {
+          "id": "write-10",
+          "topic": "Filtering",
+          "prompt": "Rows 1, 2 and 3 have returned_at equal to NULL, a date and NULL. How many match WHERE returned_at IS NULL?",
+          "options": [
+            "2",
+            "0",
+            "1",
+            "3"
+          ],
+          "correctIndex": 0,
+          "explanation": "The first and third records have no return date.",
+          "objective": "Maintain a changing library catalog while preserving auditable loan histories.",
+          "difficulty": "intermediate",
+          "skill": "application"
+        },
+        {
+          "id": "write-11",
+          "topic": "Expressions",
+          "prompt": "A copy's repair_count is 4. What is stored after SET repair_count = repair_count + 2?",
+          "options": [
+            "2",
+            "4",
+            "8",
+            "6"
+          ],
+          "correctIndex": 3,
+          "explanation": "The assignment evaluates the original value plus two for this row.",
+          "objective": "Maintain a changing library catalog while preserving auditable loan histories.",
+          "difficulty": "intermediate",
+          "skill": "application"
+        },
+        {
+          "id": "write-12",
+          "topic": "Constraint timing",
+          "prompt": "With immediate foreign keys and empty tables, which import order succeeds?",
+          "options": [
+            "Loans before copies",
+            "Only the loans",
+            "Copies before their referencing loans",
+            "Loans with made-up copy IDs"
+          ],
+          "correctIndex": 2,
+          "explanation": "Parent records must exist when each dependent insert is checked.",
+          "objective": "Maintain a changing library catalog while preserving auditable loan histories.",
+          "difficulty": "intermediate",
+          "skill": "application"
+        },
+        {
+          "id": "write-13",
+          "topic": "CSV parsing",
+          "prompt": "A comma-delimited CSV title is Birds, East. Which representation keeps it in one standard CSV field?",
+          "options": [
+            "Birds, East",
+            "\"Birds, East\"",
+            "Birds; East",
+            "East Birds"
+          ],
+          "correctIndex": 1,
+          "explanation": "Double quotes protect the embedded comma without changing the title.",
+          "objective": "Maintain a changing library catalog while preserving auditable loan histories.",
+          "difficulty": "intermediate",
+          "skill": "application"
+        },
+        {
+          "id": "write-14",
+          "topic": "Change verification",
+          "prompt": "A PostgreSQL update should show exactly which IDs it changed. What can be appended?",
+          "options": [
+            "RETURNING id",
+            "LIMIT id",
+            "GROUP BY id",
+            "ORDER BY id"
+          ],
+          "correctIndex": 0,
+          "explanation": "RETURNING projects values from the rows affected by the statement.",
+          "objective": "Maintain a changing library catalog while preserving auditable loan histories.",
+          "difficulty": "intermediate",
+          "skill": "application"
+        },
+        {
+          "id": "write-15",
+          "topic": "Idempotence",
+          "prompt": "A scanner may send the same return twice. Which guard preserves the first timestamp for loan 5?",
+          "options": [
+            "WHERE id = 5",
+            "WHERE returned_at IS NULL",
+            "WHERE id <> 5",
+            "WHERE id = 5 AND returned_at IS NULL"
+          ],
+          "correctIndex": 3,
+          "explanation": "The guard targets the loan and updates only a still-open record.",
+          "objective": "Maintain a changing library catalog while preserving auditable loan histories.",
+          "difficulty": "advanced",
+          "skill": "scenario"
+        },
+        {
+          "id": "write-16",
+          "topic": "Import correction",
+          "prompt": "Twenty malformed dates stopped a large import. How can staff inspect the raw entries before writing valid loans?",
+          "options": [
+            "Drop the date column permanently",
+            "Replace unknown dates with today",
+            "Load text fields into staging and validate them",
+            "Turn every date into zero"
+          ],
+          "correctIndex": 2,
+          "explanation": "Staging allows conversion errors to be identified and corrected before curated records are affected.",
+          "objective": "Maintain a changing library catalog while preserving auditable loan histories.",
+          "difficulty": "advanced",
+          "skill": "scenario"
+        },
+        {
+          "id": "write-17",
+          "topic": "Duplicate prevention",
+          "prompt": "Two workers import the same external loan number simultaneously. Which rule prevents two rows for that number?",
+          "options": [
+            "Two separate pre-insert counts",
+            "A UNIQUE constraint on the non-null external number",
+            "An application log",
+            "A non-unique index"
+          ],
+          "correctIndex": 1,
+          "explanation": "Database uniqueness is enforced across concurrent writers, unlike separate reads followed by inserts.",
+          "objective": "Maintain a changing library catalog while preserving auditable loan histories.",
+          "difficulty": "advanced",
+          "skill": "scenario"
+        },
+        {
+          "id": "write-18",
+          "topic": "Deletion policy",
+          "prompt": "The catalog must reject removal of a copy that still has loans. Which foreign-key behavior fits?",
+          "options": [
+            "ON DELETE RESTRICT",
+            "ON DELETE CASCADE",
+            "ON DELETE SET NULL",
+            "ON DELETE SET DEFAULT"
+          ],
+          "correctIndex": 0,
+          "explanation": "RESTRICT blocks the parent deletion while child rows still refer to it.",
+          "objective": "Maintain a changing library catalog while preserving auditable loan histories.",
+          "difficulty": "advanced",
+          "skill": "scenario"
+        },
+        {
+          "id": "write-19",
+          "topic": "Partial uniqueness",
+          "prompt": "A copy may have many past loans but at most one open loan. Which PostgreSQL index expresses this rule?",
+          "options": [
+            "UNIQUE on copy_id for all loans",
+            "An index only on returned_at",
+            "UNIQUE on each borrower's name",
+            "UNIQUE on copy_id WHERE returned_at IS NULL"
+          ],
+          "correctIndex": 3,
+          "explanation": "Partial uniqueness checks only open loans, leaving historical rows unrestricted.",
+          "objective": "Maintain a changing library catalog while preserving auditable loan histories.",
+          "difficulty": "advanced",
+          "skill": "advanced"
+        },
+        {
+          "id": "write-20",
+          "topic": "Recovery",
+          "prompt": "An import adds 5 records, sets savepoint s, then adds 3 more. It rolls back to s and commits. How many new rows persist?",
+          "options": [
+            "0",
+            "3",
+            "5",
+            "8"
+          ],
+          "correctIndex": 2,
+          "explanation": "Rollback to the savepoint removes the last three inserts. Commit preserves the earlier five.",
+          "objective": "Maintain a changing library catalog while preserving auditable loan histories.",
+          "difficulty": "advanced",
+          "skill": "advanced"
+        }
+      ]
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 import { searchVideos, videoDetails, type RawVideo } from "./youtube-api";
-import { hasVerifiedVideo } from "./video-verification";
+import { hasVerifiedVideo, isWithinEducationalDuration, MAX_CLASS_VIDEO_COUNT } from "./video-verification";
 
 const languages = { en: "English", hi: "Hindi", bn: "Bangla" } as const;
 type Pool = keyof typeof languages;
@@ -37,7 +37,7 @@ export interface ReviewPass {
   match(detail: VideoMetadata): ReviewEvidence | null;
 }
 type Candidate = VideoMetadata & { matchedBullets: number[]; estimated: true; evidence: Record<string,number>;
-  focus?: boolean; episode?: ReviewEvidence["episode"] };
+  focus?: boolean; episode?: ReviewEvidence["episode"]; sequential?: boolean };
 export type FallbackSuggestion = VideoMetadata & { youtubeVideoId: string };
 export interface VideoAuditResult {
   videoId: string; available: boolean; detail?: VideoMetadata;
@@ -138,13 +138,13 @@ export function buildSearchQuery(request: ClassSourcingRequest, pool: Pool) {
   include(request.moduleTitle, 1);
   include(request.objectives?.[0], 1);
   include(request.prerequisites?.[0], 1);
-  const format = (request.targetDurationMinutes ?? 120) <= 50 ? "lesson" : "lecture";
+  const format = "lecture";
   const context = [subject, ...terms].join(" ").trim().slice(0,170);
   return [context, request.difficulty?.slice(0,25), format, languages[pool]].filter(Boolean).join(" ");
 }
 
 export function scoreVideo(detail: VideoMetadata, request: ClassSourcingRequest, review?: ReviewPass): Candidate | null {
-  if (!detail.available || detail.durationSeconds < 120) return null;
+  if (!detail.available || !isWithinEducationalDuration(detail.durationSeconds)) return null;
   const subject = target(request);
   const fallback = review?.audio === "en" && /^PL-(ARA|CHN|TUR)-101$/.test(request.courseCode ?? "");
   const required = subject ? (fallback ? "en" : "bn") : languageCode(request.requiredLanguage);
@@ -190,13 +190,13 @@ export function scoreVideo(detail: VideoMetadata, request: ClassSourcingRequest,
   if (!aligned && !relevant.some(token => titleWords.has(token))) return null;
   const trusted = /MIT OpenCourseWare|Stanford|Harvard|CS50|UC Berkeley|Carnegie Mellon|Princeton|NPTEL|Khan Academy|10 Minute School|Gate Smashers|freeCodeCamp|Anisul Islam|Learn with Sumit|Programming Hero|CodeWithHarry|Apna College|3Blue1Brown|StatQuest/i.test(detail.channelTitle ?? "");
   const age = detail.publishedAt ? Math.max(0, (Date.now() - Date.parse(detail.publishedAt)) / 31557600000) : 10;
-  const goal = (request.targetDurationMinutes ?? 120) * 60;
+  const clarityDuration = detail.durationSeconds >= 480 && detail.durationSeconds <= 10800 ? 10 : 7;
   const evidence = {
-    coverage: aligned?.sequential ? 5 * coverage : 35 * coverage,
+    coverage: aligned?.sequential ? 5 * coverage : 45 * coverage,
     educational: (detail.captions ? 4 : 0) + (/\d{1,2}:\d{2}/.test(detail.description) ? 6 : 0) +
       (/lecture|tutorial|lesson|course|class|example|education|ব্যবহার|শিক্ষা|ক্লাস|पाठ/i.test(detail.title) ? 10 : 0),
     credibility: trusted ? 15 : /university|academy|school|education/i.test(detail.channelTitle ?? "") ? 8 : 0,
-    duration: 10 * Math.max(0, 1 - Math.abs(detail.durationSeconds - goal) / goal),
+    duration: clarityDuration,
     freshness: 10 * Math.max(0, 1 - age / 12), language: detail.languageConfirmed ? 10 : lang ? 5 : 0,
   };
   return { ...detail, ...aligned, coverage, score: Math.round(Object.values(evidence).reduce((a,b) => a + b,0)), matchedBullets, estimated:true, evidence };
@@ -204,50 +204,57 @@ export function scoreVideo(detail: VideoMetadata, request: ClassSourcingRequest,
 
 function covered(list: Candidate[]) { return new Set(list.flatMap(v => v.matchedBullets)); }
 function rank(list: Candidate[]) {
-  return covered(list).size * 100 + list.reduce((s,v) => s + v.score, 0) / list.length;
+  return covered(list).size * 100 + list.reduce((s,v) => s + v.score, 0) / list.length - (list.length - 1) * 5;
 }
-function assemble(pool: Candidate[], min: number, max: number, minCount: number, needed: number, sequential = false, allowRepeatBullet = false) {
-  const single = pool.find(v => v.focus !== false && v.durationSeconds >= min && v.durationSeconds <= max && v.matchedBullets.length >= needed);
-  if (single) return [single];
+/** Topic-discussion-first selection: pick 1-2 crisp, high-signal videos covering the topic bullets. */
+function assemble(pool: Candidate[], total: number, needed: number, sequential = false, allowRepeatBullet = false) {
   if (sequential) {
     // Only contiguous, individually aligned episodes from one verified series may repeat a topic.
     const runs: Candidate[][] = [];
     const series = pool.filter(v => v.episode).sort((a,b) => a.episode!.position - b.episode!.position);
     for (const first of series) {
-      const sequence = [first];
-      let seconds = first.durationSeconds;
-      for (let n = 1; n < 6; n++) {
-        const next = series.find(v => v.episode!.playlistId === first.episode!.playlistId &&
-          v.episode!.position === first.episode!.position + n);
-        if (!next || (seconds += next.durationSeconds) > max) break;
-        sequence.push(next);
-        if (sequence.length >= minCount && seconds >= min && sequence.some(v => v.focus) && covered(sequence).size >= needed)
-          runs.push([...sequence]);
+      if (!first.sequential && first.focus !== false && covered([first]).size >= needed) runs.push([first]);
+      const next = series.find(v => v.episode!.playlistId === first.episode!.playlistId &&
+        v.episode!.position === first.episode!.position + 1);
+      if (next && (first.focus || next.focus) && covered([first, next]).size >= needed) {
+        runs.push([first, next]);
+      } else if (first.sequential && series.length === 1 && first.focus !== false && covered([first]).size >= needed) {
+        runs.push([first]);
       }
     }
-    if (runs.length) return runs.sort((a,b) => rank(b) - rank(a))[0];
+    if (runs.length) {
+      return runs.sort((a,b) =>
+        covered(b).size - covered(a).size
+        || b.length - a.length
+        || (a[0].episode!.position - b[0].episode!.position)
+        || (rank(b) - rank(a))
+      )[0];
+    }
+    if (series.length > 1 && series.some(v => v.sequential)) return [];
   }
-  // Bounded search. Each additional chapter must cover at least one new syllabus bullet unless single-topic pairing is permitted.
-  let beam: Candidate[][] = [[]];
-  const complete: Candidate[][] = [];
-  for (let n = 1; n <= 6; n++) {
-    const next: Candidate[][] = [];
-    for (const sequence of beam) {
-      const before = covered(sequence);
-      const seconds = sequence.reduce((s,v) => s + v.durationSeconds, 0);
-      for (const v of pool.slice(0,32)) {
-        if (sequence.includes(v) || seconds + v.durationSeconds > max) continue;
-        const addsCoverage = v.matchedBullets.some(i => !before.has(i));
-        if (!addsCoverage && !(allowRepeatBullet && before.size >= needed && v.focus !== false)) continue;
-        const option = [...sequence,v];
-        if (n >= minCount && seconds + v.durationSeconds >= min && covered(option).size >= needed &&
-            option.some(item => item.focus !== false)) complete.push(option);
-        else next.push(option);
+  const completeSingle = pool.find(v => v.focus !== false && v.matchedBullets.length >= total);
+  if (completeSingle) return [completeSingle];
+  const options: Candidate[][] = [];
+  for (const v of pool.slice(0, 32)) {
+    if (v.focus !== false && v.matchedBullets.length >= needed) options.push([v]);
+  }
+  if (MAX_CLASS_VIDEO_COUNT >= 2) {
+    const shortlist = pool.slice(0, 32);
+    for (let i = 0; i < shortlist.length; i++) {
+      const a = shortlist[i];
+      const before = covered([a]);
+      for (let j = i + 1; j < shortlist.length; j++) {
+        const b = shortlist[j];
+        if (a.focus === false && b.focus === false) continue;
+        const addsCoverage = b.matchedBullets.some(idx => !before.has(idx));
+        if (!addsCoverage && !(allowRepeatBullet && before.size >= needed)) continue;
+        const pair = [a, b];
+        if (covered(pair).size >= needed) options.push(pair);
       }
     }
-    beam = next.sort((a,b) => rank(b) - rank(a)).slice(0,48);
   }
-  return (complete.sort((a,b) => rank(b) - rank(a))[0] ?? []).sort((a,b) => a.matchedBullets[0] - b.matchedBullets[0]);
+  return (options.sort((a,b) => rank(b) - rank(a))[0] ?? [])
+    .sort((a,b) => (a.matchedBullets[0] ?? 0) - (b.matchedBullets[0] ?? 0));
 }
 
 export function searchPools(request: ClassSourcingRequest): Pool[] {
@@ -276,25 +283,21 @@ export function selectClassVideos(request: ClassSourcingRequest, details: VideoA
     available && detail && !excluded.has(videoId) &&
     hasVerifiedVideo({ ...detail }, videoId, detail.title, detail.durationSeconds)
       ? scoreVideo(detail,request,review) ?? [] : [])
-    .sort((a,b) => b.score - a.score || b.coverage - a.coverage || moduleFit(b) - moduleFit(a));
+    .sort((a,b) => b.score - a.score || b.coverage - a.coverage || moduleFit(b) - moduleFit(a) || (a.matchedBullets[0] ?? 999) - (b.matchedBullets[0] ?? 999));
   const total = request.topicBullets?.length || 1;
-  const minutes = request.targetDurationMinutes || 120;
-  const standard = !request.conceptual && minutes >= 90 && minutes <= 120;
-  const min = standard ? 5400 : minutes * 48;
-  const max = standard ? 7200 : minutes * 69;
   const eligible = candidates.filter(v => {
-    if (!v.languageConfirmed || v.regionRestriction) return false;
-    if (review) return v.durationSeconds <= max;
+    if (!v.languageConfirmed || v.regionRestriction || !isWithinEducationalDuration(v.durationSeconds)) return false;
+    if (review) return true;
     const focal = words([request.title, ...v.matchedBullets.map(i=>request.topicBullets?.[i])].join(" "));
     const title = new Set(words(v.title));
     const common = new Set(["ai","ml","data","system","tool","first","code","new","problem","project","build"]);
     return focal.some(w => !common.has(w) && title.has(w));
   });
   const needed = review?.minBullets ?? (review ? Math.min(total, total <= 6 ? 2 : 3) : Math.ceil(total * 0.5));
-  const select = (list: Candidate[]) => assemble(list,min,max,standard ? 3 : 2,needed,!!review?.audio,review?.minBullets === 1);
+  const select = (list: Candidate[]) => assemble(list,total,needed,!!review?.audio,review?.minBullets === 1);
   const qualified = pools.map(code => select(eligible.filter(v => v.language === languages[code]))).filter(list => list.length);
   const videos = qualified.sort((a,b) => rank(b) - rank(a))[0] ?? select(eligible);
-  const backups = eligible.filter(v => !videos.includes(v) && v.durationSeconds <= max && v.coverage >= 0.25);
+  const backups = eligible.filter(v => !videos.includes(v) && v.coverage >= 0.25);
   const fallbackSuggestions: FallbackSuggestion[] = [];
   for (const v of [...new Map([...backups].reverse().map(v => [v.language,v])).values()].sort((a,b) => b.score - a.score).concat(backups)) {
     if (!fallbackSuggestions.some(f => f.videoId === v.videoId)) fallbackSuggestions.push({ ...v, youtubeVideoId:v.videoId });

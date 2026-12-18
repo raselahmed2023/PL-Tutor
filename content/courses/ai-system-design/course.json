@@ -1,0 +1,2373 @@
+{
+  "schemaVersion": 1,
+  "code": "PL-AISD-402",
+  "slug": "ai-system-design",
+  "category": "Science",
+  "title": "AI System Design Mastery",
+  "summary": "A five-mission, 15-module AI system design mastery course covering inference infrastructure and scaling, caching/routing, vector search and production RAG, gateways and agents, multimodal/voice systems, safety/compliance, observability/evals, cost optimization and interview case studies.",
+  "language": "English",
+  "totalHours": 84,
+  "isPublished": false,
+  "hasDualTrack": false,
+  "maxPlaybackSpeed": 2,
+  "dripHourLocal": 21,
+  "enabledPlugins": [
+    "excalidraw",
+    "monaco"
+  ],
+  "roadmapMetadata": {
+    "video_sourcing_policy": "quality-first-hi-en-bn"
+  },
+  "missions": [
+    {
+      "title": "Mission 01 — AI Infrastructure Foundations, Inference Engines & Hardware",
+      "trackKey": "shared",
+      "isBonusReward": false
+    },
+    {
+      "title": "Mission 02 — Multi-Layer Caching, LLM Routing, Vector Search & Production RAG",
+      "trackKey": "shared",
+      "isBonusReward": false
+    },
+    {
+      "title": "Mission 03 — Serving Infrastructure, AI Gateway, AI Agents & Multi-Agent Protocols",
+      "trackKey": "shared",
+      "isBonusReward": false
+    },
+    {
+      "title": "Mission 04 — Multimodal AI, Real-Time Voice Agents, Edge AI, Safety & Compliance",
+      "trackKey": "shared",
+      "isBonusReward": false
+    },
+    {
+      "title": "Mission 05 — Observability, Evals, Cost/Inference Optimization & Interview Mastery",
+      "trackKey": "shared",
+      "isBonusReward": false
+    }
+  ],
+  "modules": [
+    {
+      "orderIndex": 1,
+      "title": "Module 01: AI System Design Foundations & LLM Inference Mechanics",
+      "mission": "Mission 01 — AI Infrastructure Foundations, Inference Engines & Hardware",
+      "isCareerPrep": false,
+      "learningObjectives": [
+        "Compare AI system design with regular distributed system design and review LLM token/inference mechanics.",
+        "Select inference engines and hardware accelerators using latency, throughput and billing metrics."
+      ],
+      "items": [
+        {
+          "key": "m01-i01-class-01-ai-vs-regular-system-design-tokens-bpe-qkv-recap",
+          "orderIndex": 1,
+          "itemType": "class",
+          "title": "Class 01: AI vs. Regular System Design, Tokens, BPE & QKV Recap",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "AI system design vs regular system design",
+            "Tokens, BPE tokenization & token budgets",
+            "Autoregressive generation loop",
+            "QKV attention recap and KV cache implications",
+            "Model context window and sequence length constraints",
+            "Request lifecycle from prompt to streamed tokens",
+            "Key system design bottlenecks in LLM applications"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 01: AI vs. Regular System Design, Tokens, BPE & QKV Recap establishes why AI system design vs regular system design and Tokens, BPE tokenization & token budgets matter in real professional work.",
+            "practicalConnection": "AI system design shares distributed-systems fundamentals but adds model-specific state, token economics and GPU constraints.",
+            "applications": [
+              "AI system design vs regular system design in production or applied projects",
+              "Tokens, BPE tokenization & token budgets in production or applied projects",
+              "Autoregressive generation loop in production or applied projects"
+            ],
+            "outcome": "Frame AI system design problems around tokens, model inference and distributed infrastructure."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m01-i02-class-02-inference-engines-vllm-sglang-tensorrt-llm-tgi-llama-cp",
+          "orderIndex": 2,
+          "itemType": "class",
+          "title": "Class 02: Inference Engines — vLLM, SGLang, TensorRT-LLM, TGI, llama.cpp, GGUF & Ollama",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Inference engines: vLLM, SGLang, TensorRT-LLM & TGI",
+            "llama.cpp, GGUF and Ollama local runtimes",
+            "Continuous batching and paged attention in serving engines",
+            "Structured generation support and prefix caching",
+            "Hosted vs self-hosted inference trade-offs",
+            "Engine benchmarks: throughput, latency and hardware fit",
+            "Serving stack selection criteria"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 02: Inference Engines — vLLM, SGLang, TensorRT-LLM, TGI, llama.cpp, GGUF & Ollama establishes why Inference engines: vLLM, SGLang, TensorRT-LLM & TGI and llama.cpp, GGUF and Ollama local runtimes matter in real professional work.",
+            "practicalConnection": "The serving engine determines throughput, latency, memory efficiency and feature support for every LLM request.",
+            "applications": [
+              "Inference engines: vLLM, SGLang, TensorRT-LLM & TGI in production or applied projects",
+              "llama.cpp, GGUF and Ollama local runtimes in production or applied projects",
+              "Continuous batching and paged attention in serving engines in production or applied projects"
+            ],
+            "outcome": "Compare vLLM, SGLang, TensorRT-LLM, TGI, llama.cpp/GGUF and Ollama for a target workload."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m01-i03-class-03-ai-hardware-inference-metrics-gpu-hbm-tpu-lpu-sram-ttft",
+          "orderIndex": 3,
+          "itemType": "class",
+          "title": "Class 03: AI Hardware & Inference Metrics — GPU HBM, TPU, LPU SRAM, TTFT, TPS, TPOT & Token Billing",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "GPU architecture and HBM memory bandwidth",
+            "TPU vs LPU SRAM vs NPU accelerators",
+            "TTFT (time to first token) and TPS/TPOT metrics",
+            "Throughput, concurrency and goodput trade-offs",
+            "Input, output and reasoning token billing",
+            "VRAM sizing for weights and KV cache",
+            "Hardware cost-performance trade-offs"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 03: AI Hardware & Inference Metrics — GPU HBM, TPU, LPU SRAM, TTFT, TPS, TPOT & Token Billing establishes why GPU architecture and HBM memory bandwidth and TPU vs LPU SRAM vs NPU accelerators matter in real professional work.",
+            "practicalConnection": "Hardware memory type and inference metric definitions drive every capacity and cost decision.",
+            "applications": [
+              "GPU architecture and HBM memory bandwidth in production or applied projects",
+              "TPU vs LPU SRAM vs NPU accelerators in production or applied projects",
+              "TTFT (time to first token) and TPS/TPOT metrics in production or applied projects"
+            ],
+            "outcome": "Estimate TTFT/throughput/VRAM and map workloads to GPU, TPU, LPU or NPU hardware."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m01-i04-assignment-01-ai-system-design-foundations-token-math-inference",
+          "orderIndex": 4,
+          "itemType": "assignment",
+          "title": "Assignment 01: AI System Design Foundations, Token Math & Inference Engine Selection",
+          "targetDurationMinutes": 30,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Model a realistic LLM feature: calculate token volumes, TTFT/TPOT targets, VRAM needs and input/output/reasoning billing, then compare at least three inference engines and hardware choices with a justified recommendation.",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "Model a realistic LLM feature: calculate token volumes, TTFT/TPOT targets, VRAM needs and input/output/reasoning billing, then compare at least three inference engines and hardware choices with a justified recommendation.",
+            "rubric": [
+              {
+                "criterion": "Token, latency and billing math accuracy",
+                "points": 25
+              },
+              {
+                "criterion": "VRAM and throughput estimation",
+                "points": 25
+              },
+              {
+                "criterion": "Inference engine and hardware comparison",
+                "points": 25
+              },
+              {
+                "criterion": "Clear architecture recommendation and trade-offs",
+                "points": 25
+              }
+            ]
+          }
+        },
+        {
+          "key": "m01-i05-module-01-quiz-ai-system-design-foundations-llm-inference-mechan",
+          "orderIndex": 5,
+          "itemType": "quiz",
+          "title": "Module 01 Quiz: AI System Design Foundations & LLM Inference Mechanics (90% Gate)",
+          "targetDurationMinutes": 20,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        }
+      ]
+    },
+    {
+      "orderIndex": 2,
+      "title": "Module 02: Prefill & Decode Phases, Scaling & Auto-Scaling",
+      "mission": "Mission 01 — AI Infrastructure Foundations, Inference Engines & Hardware",
+      "isCareerPrep": false,
+      "learningObjectives": [
+        "Analyze prefill/decode phases, disaggregation and parallelism strategies.",
+        "Design auto-scaling and warm-pool strategies for unpredictable LLM demand."
+      ],
+      "items": [
+        {
+          "key": "m02-i01-class-04-compute-bound-prefill-vs-memory-bound-decode-chunked-pr",
+          "orderIndex": 1,
+          "itemType": "class",
+          "title": "Class 04: Compute-Bound Prefill vs. Memory-Bound Decode & Chunked Prefill",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Compute-bound prefill phase",
+            "Memory-bound decode phase",
+            "Chunked prefill and scheduling effects",
+            "KV cache growth during decode",
+            "Time-to-first-token vs inter-token latency",
+            "Batching interaction with prefill/decode",
+            "Profiling prefill/decode bottlenecks"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 04: Compute-Bound Prefill vs. Memory-Bound Decode & Chunked Prefill establishes why Compute-bound prefill phase and Memory-bound decode phase matter in real professional work.",
+            "practicalConnection": "Prefill and decode have opposite hardware bottlenecks, so scheduling them together requires careful design.",
+            "applications": [
+              "Compute-bound prefill phase in production or applied projects",
+              "Memory-bound decode phase in production or applied projects",
+              "Chunked prefill and scheduling effects in production or applied projects"
+            ],
+            "outcome": "Explain and profile prefill vs decode bottlenecks and apply chunked prefill."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m02-i02-class-05-prefill-decode-disaggregation-nvlink-infiniband-rdma-pa",
+          "orderIndex": 2,
+          "itemType": "class",
+          "title": "Class 05: Prefill-Decode Disaggregation, NVLink/InfiniBand/RDMA & Parallelism",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Prefill-Decode disaggregation architecture",
+            "NVLink, InfiniBand and RDMA transport",
+            "Vertical vs horizontal scaling",
+            "Tensor parallelism vs pipeline parallelism",
+            "Data parallelism and expert parallelism basics",
+            "KV cache transfer overhead across nodes",
+            "Fault tolerance in distributed inference"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 05: Prefill-Decode Disaggregation, NVLink/InfiniBand/RDMA & Parallelism establishes why Prefill-Decode disaggregation architecture and NVLink, InfiniBand and RDMA transport matter in real professional work.",
+            "practicalConnection": "Disaggregation and interconnect choice determine how efficiently large models scale across GPUs and nodes.",
+            "applications": [
+              "Prefill-Decode disaggregation architecture in production or applied projects",
+              "NVLink, InfiniBand and RDMA transport in production or applied projects",
+              "Vertical vs horizontal scaling in production or applied projects"
+            ],
+            "outcome": "Design a disaggregated/parallel inference topology with appropriate interconnects."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m02-i03-class-06-auto-scaling-warm-pools-capacity-planning",
+          "orderIndex": 3,
+          "itemType": "class",
+          "title": "Class 06: Auto-Scaling, Warm Pools & Capacity Planning",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Auto-scaling for LLM serving",
+            "Warm pools and cold-start mitigation",
+            "Scaling signals: queue depth, TTFT, GPU utilization",
+            "Scale-up/scale-down hysteresis and cooldowns",
+            "Burst capacity and provider fallback",
+            "Cost-aware auto-scaling policies",
+            "Load forecast and capacity buffers"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 06: Auto-Scaling, Warm Pools & Capacity Planning establishes why Auto-scaling for LLM serving and Warm pools and cold-start mitigation matter in real professional work.",
+            "practicalConnection": "GPU cold starts break latency SLOs; warm pools and queue-aware auto-scaling keep capacity ready.",
+            "applications": [
+              "Auto-scaling for LLM serving in production or applied projects",
+              "Warm pools and cold-start mitigation in production or applied projects",
+              "Scaling signals: queue depth, TTFT, GPU utilization in production or applied projects"
+            ],
+            "outcome": "Design an auto-scaling policy with warm pools, metrics and cost safeguards."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m02-i04-assignment-02-prefill-decode-bottleneck-analysis-auto-scaling-pl",
+          "orderIndex": 4,
+          "itemType": "assignment",
+          "title": "Assignment 02: Prefill/Decode Bottleneck Analysis & Auto-Scaling Plan",
+          "targetDurationMinutes": 30,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Given a workload profile, analyze prefill vs decode bottlenecks, evaluate chunked prefill and disaggregation, choose parallelism, and design an auto-scaling plan with warm pools and scaling metrics. Submit calculations, diagrams and runbook.",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "Given a workload profile, analyze prefill vs decode bottlenecks, evaluate chunked prefill and disaggregation, choose parallelism, and design an auto-scaling plan with warm pools and scaling metrics. Submit calculations, diagrams and runbook.",
+            "rubric": [
+              {
+                "criterion": "Prefill/decode bottleneck diagnosis",
+                "points": 25
+              },
+              {
+                "criterion": "Disaggregation and parallelism design",
+                "points": 25
+              },
+              {
+                "criterion": "Warm pool and auto-scaling policy",
+                "points": 25
+              },
+              {
+                "criterion": "Capacity/cost trade-off analysis",
+                "points": 25
+              }
+            ]
+          }
+        },
+        {
+          "key": "m02-i05-module-02-quiz-prefill-decode-phases-scaling-auto-scaling-90-gat",
+          "orderIndex": 5,
+          "itemType": "quiz",
+          "title": "Module 02 Quiz: Prefill & Decode Phases, Scaling & Auto-Scaling (90% Gate)",
+          "targetDurationMinutes": 20,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        }
+      ]
+    },
+    {
+      "orderIndex": 3,
+      "title": "Module 03: Back-of-the-Envelope Estimation & LLM Load Balancing",
+      "mission": "Mission 01 — AI Infrastructure Foundations, Inference Engines & Hardware",
+      "isCareerPrep": false,
+      "learningObjectives": [
+        "Perform back-of-the-envelope token, GPU, memory and cost estimation.",
+        "Design LLM-aware load balancing with outstanding-token and prefix-aware routing."
+      ],
+      "items": [
+        {
+          "key": "m03-i01-class-07-back-of-the-envelope-token-gpu-cost-estimation",
+          "orderIndex": 1,
+          "itemType": "class",
+          "title": "Class 07: Back-of-the-Envelope Token, GPU & Cost Estimation",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Token/request estimation per user journey",
+            "GPU count and VRAM estimation math",
+            "Latency and throughput capacity calculations",
+            "Input/output/reasoning cost estimation",
+            "Storage and vector DB sizing",
+            "Peak vs average load estimation",
+            "Sensitivity analysis and assumptions"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 07: Back-of-the-Envelope Token, GPU & Cost Estimation establishes why Token/request estimation per user journey and GPU count and VRAM estimation math matter in real professional work.",
+            "practicalConnection": "Interviewers and architects judge estimates by clear assumptions and defensible order-of-magnitude math.",
+            "applications": [
+              "Token/request estimation per user journey in production or applied projects",
+              "GPU count and VRAM estimation math in production or applied projects",
+              "Latency and throughput capacity calculations in production or applied projects"
+            ],
+            "outcome": "Estimate tokens, GPUs, VRAM, latency and cost for a production LLM system."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m03-i02-class-08-llm-load-balancing-least-outstanding-tokens-prefix-awar",
+          "orderIndex": 2,
+          "itemType": "class",
+          "title": "Class 08: LLM Load Balancing — Least Outstanding Tokens, Prefix-Aware Routing & Sticky Sessions",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Why round-robin load balancing fails for LLMs",
+            "Least Outstanding Tokens scheduling",
+            "Prefix-aware routing and cache locality",
+            "Sticky sessions and session-affinity trade-offs",
+            "Queue-aware and capacity-aware routing",
+            "Health checks and slow-worker ejection",
+            "Routing observability and fairness"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 08: LLM Load Balancing — Least Outstanding Tokens, Prefix-Aware Routing & Sticky Sessions establishes why Why round-robin load balancing fails for LLMs and Least Outstanding Tokens scheduling matter in real professional work.",
+            "practicalConnection": "Token-level LLM scheduling and prefix locality dramatically improve cache hit rate and tail latency.",
+            "applications": [
+              "Why round-robin load balancing fails for LLMs in production or applied projects",
+              "Least Outstanding Tokens scheduling in production or applied projects",
+              "Prefix-aware routing and cache locality in production or applied projects"
+            ],
+            "outcome": "Design a load balancer using outstanding-token, prefix-aware and sticky-session strategies."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m03-i03-assignment-03-back-of-the-envelope-gpu-token-cost-estimation-pac",
+          "orderIndex": 3,
+          "itemType": "assignment",
+          "title": "Assignment 03: Back-of-the-Envelope GPU, Token & Cost Estimation Pack",
+          "targetDurationMinutes": 30,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Produce a complete estimation pack for a multi-tenant AI product: request/token volumes, GPU/VRAM sizing, latency/throughput capacity, monthly cost and load-balancing strategy with sensitivity ranges.",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "Produce a complete estimation pack for a multi-tenant AI product: request/token volumes, GPU/VRAM sizing, latency/throughput capacity, monthly cost and load-balancing strategy with sensitivity ranges.",
+            "rubric": [
+              {
+                "criterion": "Assumption clarity and token estimation",
+                "points": 25
+              },
+              {
+                "criterion": "GPU/VRAM and throughput math",
+                "points": 25
+              },
+              {
+                "criterion": "Cost modeling and sensitivity analysis",
+                "points": 25
+              },
+              {
+                "criterion": "Load balancing strategy justification",
+                "points": 25
+              }
+            ]
+          }
+        },
+        {
+          "key": "m03-i04-module-03-quiz-back-of-the-envelope-estimation-llm-load-balancin",
+          "orderIndex": 4,
+          "itemType": "quiz",
+          "title": "Module 03 Quiz: Back-of-the-Envelope Estimation & LLM Load Balancing (90% Gate)",
+          "targetDurationMinutes": 20,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m03-i05-project-01-high-throughput-self-hosted-llm-inference-cluster-des",
+          "orderIndex": 5,
+          "itemType": "project",
+          "title": "Project 01: High-Throughput Self-Hosted LLM Inference Cluster Design",
+          "targetDurationMinutes": 90,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Design a high-throughput self-hosted LLM inference cluster covering hardware selection, serving engines, prefill/decode strategy, parallelism, caching, load balancing, auto-scaling and cost model. Deliver architecture diagrams, calculations, failure analysis and rollout plan.",
+          "pluginData": null,
+          "assignment": {
+            "type": "module_project",
+            "prompt": "Design a high-throughput self-hosted LLM inference cluster covering hardware selection, serving engines, prefill/decode strategy, parallelism, caching, load balancing, auto-scaling and cost model. Deliver architecture diagrams, calculations, failure analysis and rollout plan.",
+            "rubric": [
+              {
+                "criterion": "Hardware and serving engine selection",
+                "points": 25
+              },
+              {
+                "criterion": "Prefill/decode, parallelism and caching architecture",
+                "points": 25
+              },
+              {
+                "criterion": "Load balancing and auto-scaling design",
+                "points": 25
+              },
+              {
+                "criterion": "Cost model, reliability and rollout plan",
+                "points": 25
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "orderIndex": 4,
+      "title": "Module 04: Caching in AI & Model Routing",
+      "mission": "Mission 02 — Multi-Layer Caching, LLM Routing, Vector Search & Production RAG",
+      "isCareerPrep": false,
+      "learningObjectives": [
+        "Design multi-layer KV, prompt, semantic and embedding caching.",
+        "Route requests across models using rule, classifier, embedding and cascade strategies."
+      ],
+      "items": [
+        {
+          "key": "m04-i01-class-09-kv-cache-pagedattention-kv-cache-compression",
+          "orderIndex": 1,
+          "itemType": "class",
+          "title": "Class 09: KV Cache, PagedAttention & KV Cache Compression",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "KV Cache lifecycle and memory cost",
+            "PagedAttention memory management",
+            "KV Cache Compression: quantization",
+            "Token eviction from KV cache",
+            "GQA/MQA and MLA compression",
+            "KV cache hit rate and prefix sharing",
+            "Memory/latency/quality trade-offs"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 09: KV Cache, PagedAttention & KV Cache Compression establishes why KV Cache lifecycle and memory cost and PagedAttention memory management matter in real professional work.",
+            "practicalConnection": "KV cache is the largest memory consumer in LLM serving; compression and reuse determine scale and cost.",
+            "applications": [
+              "KV Cache lifecycle and memory cost in production or applied projects",
+              "PagedAttention memory management in production or applied projects",
+              "KV Cache Compression: quantization in production or applied projects"
+            ],
+            "outcome": "Design KV cache sizing, paged attention and compression strategies for a serving cluster."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m04-i02-class-10-prompt-cache-semantic-cache-embedding-cache",
+          "orderIndex": 2,
+          "itemType": "class",
+          "title": "Class 10: Prompt Cache, Semantic Cache & Embedding Cache",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Prompt cache vs KV cache reuse",
+            "Semantic cache with similarity thresholds",
+            "Semantic cache tenant isolation",
+            "Cache invalidation and freshness",
+            "Embedding cache for retrieval pipelines",
+            "False-positive similarity risks",
+            "Cache hit-rate and cost observability"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 10: Prompt Cache, Semantic Cache & Embedding Cache establishes why Prompt cache vs KV cache reuse and Semantic cache with similarity thresholds matter in real professional work.",
+            "practicalConnection": "Well-designed caching layers cut latency and spend without leaking data across tenants or serving stale answers.",
+            "applications": [
+              "Prompt cache vs KV cache reuse in production or applied projects",
+              "Semantic cache with similarity thresholds in production or applied projects",
+              "Semantic cache tenant isolation in production or applied projects"
+            ],
+            "outcome": "Design prompt, semantic and embedding caches with safe thresholds and tenant isolation."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m04-i03-class-11-llm-routing-rule-classifier-embedding-llm-as-router-cas",
+          "orderIndex": 3,
+          "itemType": "class",
+          "title": "Class 11: LLM Routing — Rule, Classifier, Embedding, LLM-as-Router & Cascade",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Rule-based model routing",
+            "Classifier-based routing",
+            "Embedding-based routing",
+            "LLM-as-Router patterns",
+            "Cascade routing from small to large models",
+            "Quality, latency and cost routing objectives",
+            "Routing evaluation and fallback"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 11: LLM Routing — Rule, Classifier, Embedding, LLM-as-Router & Cascade establishes why Rule-based model routing and Classifier-based routing matter in real professional work.",
+            "practicalConnection": "Model routing matches each request to the cheapest model that meets quality and latency needs.",
+            "applications": [
+              "Rule-based model routing in production or applied projects",
+              "Classifier-based routing in production or applied projects",
+              "Embedding-based routing in production or applied projects"
+            ],
+            "outcome": "Choose and evaluate rule, classifier, embedding, LLM-as-router and cascade routing strategies."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m04-i04-assignment-04-multi-layer-caching-llm-routing-design",
+          "orderIndex": 4,
+          "itemType": "assignment",
+          "title": "Assignment 04: Multi-Layer Caching & LLM Routing Design",
+          "targetDurationMinutes": 30,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Design a caching and routing architecture for a production AI assistant: KV/prompt/semantic/embedding caches, tenant isolation, thresholds, routing policies, fallbacks and cost/quality evaluation plan.",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "Design a caching and routing architecture for a production AI assistant: KV/prompt/semantic/embedding caches, tenant isolation, thresholds, routing policies, fallbacks and cost/quality evaluation plan.",
+            "rubric": [
+              {
+                "criterion": "Cache layer design and invalidation",
+                "points": 25
+              },
+              {
+                "criterion": "Semantic cache threshold and isolation safety",
+                "points": 25
+              },
+              {
+                "criterion": "Routing policy quality/cost trade-offs",
+                "points": 25
+              },
+              {
+                "criterion": "Metrics, fallbacks and evaluation plan",
+                "points": 25
+              }
+            ]
+          }
+        },
+        {
+          "key": "m04-i05-module-04-quiz-caching-in-ai-model-routing-90-gate",
+          "orderIndex": 5,
+          "itemType": "quiz",
+          "title": "Module 04 Quiz: Caching in AI & Model Routing (90% Gate)",
+          "targetDurationMinutes": 20,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        }
+      ]
+    },
+    {
+      "orderIndex": 5,
+      "title": "Module 05: Vector Databases & Embeddings Pipelines",
+      "mission": "Mission 02 — Multi-Layer Caching, LLM Routing, Vector Search & Production RAG",
+      "isCareerPrep": false,
+      "learningObjectives": [
+        "Select ANN indexes and vector databases for scale, recall and cost.",
+        "Build embedding pipelines with model selection and Matryoshka compression."
+      ],
+      "items": [
+        {
+          "key": "m05-i01-class-12-vector-databases-cosine-dot-product-ann-hnsw-ivf-pq-dis",
+          "orderIndex": 1,
+          "itemType": "class",
+          "title": "Class 12: Vector Databases, Cosine/Dot Product, ANN, HNSW, IVF+PQ, DiskANN & ScaNN",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Cosine similarity vs dot product",
+            "ANN indexes: HNSW",
+            "IVF+PQ indexing and quantization",
+            "DiskANN and ScaNN trade-offs",
+            "Incremental/batch indexing pipelines",
+            "Metadata filtering and hybrid vector filters",
+            "Recall vs latency vs memory benchmarking"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 12: Vector Databases, Cosine/Dot Product, ANN, HNSW, IVF+PQ, DiskANN & ScaNN establishes why Cosine similarity vs dot product and ANN indexes: HNSW matter in real professional work.",
+            "practicalConnection": "ANN index choice and memory layout determine vector search latency and recall at production scale.",
+            "applications": [
+              "Cosine similarity vs dot product in production or applied projects",
+              "ANN indexes: HNSW in production or applied projects",
+              "IVF+PQ indexing and quantization in production or applied projects"
+            ],
+            "outcome": "Benchmark and select HNSW, IVF+PQ, DiskANN or ScaNN for a retrieval workload."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m05-i02-class-13-embedding-pipelines-model-selection-matryoshka-embeddin",
+          "orderIndex": 2,
+          "itemType": "class",
+          "title": "Class 13: Embedding Pipelines, Model Selection & Matryoshka Embeddings",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Embedding model selection: Voyage 4, OpenAI, Cohere embed-v4, Gemini Embedding 2, BGE-M3",
+            "Multilingual and domain embedding evaluation",
+            "Matryoshka embeddings and dimension truncation",
+            "Batch embedding jobs and cost controls",
+            "Embedding versioning and reindexing",
+            "Normalization, chunking and metadata alignment",
+            "Embedding drift and quality monitoring"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 13: Embedding Pipelines, Model Selection & Matryoshka Embeddings establishes why Embedding model selection: Voyage 4, OpenAI, Cohere embed-v4, Gemini Embedding 2, BGE-M3 and Multilingual and domain embedding evaluation matter in real professional work.",
+            "practicalConnection": "Embedding model and dimension choices affect retrieval quality, storage and reindexing cost.",
+            "applications": [
+              "Embedding model selection: Voyage 4, OpenAI, Cohere embed-v4, Gemini Embedding 2, BGE-M3 in production or applied projects",
+              "Multilingual and domain embedding evaluation in production or applied projects",
+              "Matryoshka embeddings and dimension truncation in production or applied projects"
+            ],
+            "outcome": "Build an embedding pipeline and evaluate Voyage 4, OpenAI, Cohere, Gemini and BGE-M3 options."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m05-i03-assignment-05-vector-database-benchmark-ann-index-embedding-pipe",
+          "orderIndex": 3,
+          "itemType": "assignment",
+          "title": "Assignment 05: Vector Database Benchmark, ANN Index & Embedding Pipeline",
+          "targetDurationMinutes": 30,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Build an embedding pipeline, benchmark at least two ANN indexes and two embedding models (including Matryoshka truncation), and report recall, latency, memory and cost trade-offs. Submit code, benchmark tables and index recommendation.",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "Build an embedding pipeline, benchmark at least two ANN indexes and two embedding models (including Matryoshka truncation), and report recall, latency, memory and cost trade-offs. Submit code, benchmark tables and index recommendation.",
+            "rubric": [
+              {
+                "criterion": "Embedding pipeline reproducibility",
+                "points": 25
+              },
+              {
+                "criterion": "ANN index benchmark methodology",
+                "points": 25
+              },
+              {
+                "criterion": "Recall/latency/memory trade-off analysis",
+                "points": 25
+              },
+              {
+                "criterion": "Model selection and reindexing plan",
+                "points": 25
+              }
+            ]
+          }
+        },
+        {
+          "key": "m05-i04-module-05-quiz-vector-databases-embeddings-pipelines-90-gate",
+          "orderIndex": 4,
+          "itemType": "quiz",
+          "title": "Module 05 Quiz: Vector Databases & Embeddings Pipelines (90% Gate)",
+          "targetDurationMinutes": 20,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        }
+      ]
+    },
+    {
+      "orderIndex": 6,
+      "title": "Module 06: Production & Next-Gen RAG Systems",
+      "mission": "Mission 02 — Multi-Layer Caching, LLM Routing, Vector Search & Production RAG",
+      "isCareerPrep": false,
+      "learningObjectives": [
+        "Design parsing, chunking, hybrid search and reranking for production RAG.",
+        "Apply agentic, graph, vectorless RAG and context-window management techniques."
+      ],
+      "items": [
+        {
+          "key": "m06-i01-class-14-document-parsing-ocr-tables-chunking-contextual-retriev",
+          "orderIndex": 1,
+          "itemType": "class",
+          "title": "Class 14: Document Parsing, OCR, Tables, Chunking & Contextual Retrieval",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Document parsing, OCR and layout extraction",
+            "Table extraction and structured metadata",
+            "Chunking strategies and overlap",
+            "Contextual retrieval and chunk enrichment",
+            "Parent-child chunks and metadata filters",
+            "Ingestion queues and document versioning",
+            "Parsing quality evaluation"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 14: Document Parsing, OCR, Tables, Chunking & Contextual Retrieval establishes why Document parsing, OCR and layout extraction and Table extraction and structured metadata matter in real professional work.",
+            "practicalConnection": "RAG accuracy is capped by document parsing, chunk quality and metadata enrichment.",
+            "applications": [
+              "Document parsing, OCR and layout extraction in production or applied projects",
+              "Table extraction and structured metadata in production or applied projects",
+              "Chunking strategies and overlap in production or applied projects"
+            ],
+            "outcome": "Design a parsing and chunking pipeline with contextual retrieval and table handling."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m06-i02-class-15-hybrid-search-bm25-vector-rrf-hyde-query-rewriting-rera",
+          "orderIndex": 2,
+          "itemType": "class",
+          "title": "Class 15: Hybrid Search (BM25 + Vector/RRF), HyDE, Query Rewriting, Rerankers & ColBERT",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "BM25 + vector hybrid search",
+            "Reciprocal Rank Fusion (RRF)",
+            "HyDE and query rewriting",
+            "Multi-query retrieval",
+            "Cross-encoder rerankers",
+            "ColBERT late interaction",
+            "Retrieval evaluation and fusion tuning"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 15: Hybrid Search (BM25 + Vector/RRF), HyDE, Query Rewriting, Rerankers & ColBERT establishes why BM25 + vector hybrid search and Reciprocal Rank Fusion (RRF) matter in real professional work.",
+            "practicalConnection": "Hybrid retrieval, query transformation and reranking consistently outperform naive vector search.",
+            "applications": [
+              "BM25 + vector hybrid search in production or applied projects",
+              "Reciprocal Rank Fusion (RRF) in production or applied projects",
+              "HyDE and query rewriting in production or applied projects"
+            ],
+            "outcome": "Design hybrid BM25+vector retrieval with RRF, HyDE, rewriting and rerankers."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m06-i03-class-16-agentic-rag-graphrag-vectorless-rag-retrieval-routing",
+          "orderIndex": 3,
+          "itemType": "class",
+          "title": "Class 16: Agentic RAG, GraphRAG, Vectorless RAG & Retrieval Routing",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Agentic RAG and iterative retrieval",
+            "GraphRAG and knowledge graphs",
+            "Vectorless RAG and structured search",
+            "Text-to-SQL and database grounding",
+            "Retrieval routing across indexes/tools",
+            "RAG evaluation and citations",
+            "Failure analysis and fallback retrieval"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 16: Agentic RAG, GraphRAG, Vectorless RAG & Retrieval Routing establishes why Agentic RAG and iterative retrieval and GraphRAG and knowledge graphs matter in real professional work.",
+            "practicalConnection": "Advanced RAG architectures choose between vector, graph, structured and agentic retrieval per query.",
+            "applications": [
+              "Agentic RAG and iterative retrieval in production or applied projects",
+              "GraphRAG and knowledge graphs in production or applied projects",
+              "Vectorless RAG and structured search in production or applied projects"
+            ],
+            "outcome": "Design agentic, GraphRAG and vectorless RAG paths with routing and evaluation."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m06-i04-class-17-context-window-management-context-rot-lost-in-the-middl",
+          "orderIndex": 4,
+          "itemType": "class",
+          "title": "Class 17: Context Window Management — Context Rot, Lost in the Middle, RoPE Decay & Compaction",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Context Rot and attention degradation",
+            "Lost in the Middle positioning effects",
+            "RoPE Decay in long contexts",
+            "Truncation and summarization",
+            "Sliding window context",
+            "Context Compaction",
+            "Hierarchical memory for long sessions",
+            "Context budget monitoring and evaluation"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 17: Context Window Management — Context Rot, Lost in the Middle, RoPE Decay & Compaction establishes why Context Rot and attention degradation and Lost in the Middle positioning effects matter in real professional work.",
+            "practicalConnection": "Managing the context window with compaction and positioning prevents degradation and surprise token costs.",
+            "applications": [
+              "Context Rot and attention degradation in production or applied projects",
+              "Lost in the Middle positioning effects in production or applied projects",
+              "RoPE Decay in long contexts in production or applied projects"
+            ],
+            "outcome": "Design context-window management with compaction, summary memory and positioning strategies."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m06-i05-assignment-06-parsing-chunking-hybrid-search-with-bm25-rrf-hyde",
+          "orderIndex": 5,
+          "itemType": "assignment",
+          "title": "Assignment 06: Parsing, Chunking & Hybrid Search with BM25, RRF, HyDE & Rerankers",
+          "targetDurationMinutes": 30,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Build a RAG ingestion and hybrid retrieval pipeline with parsing/OCR handling, chunking, BM25+vector RRF, HyDE/query rewriting and rerankers; evaluate on a labeled retrieval set. Submit code, metrics and failure analysis.",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "Build a RAG ingestion and hybrid retrieval pipeline with parsing/OCR handling, chunking, BM25+vector RRF, HyDE/query rewriting and rerankers; evaluate on a labeled retrieval set. Submit code, metrics and failure analysis.",
+            "rubric": [
+              {
+                "criterion": "Parsing and chunking quality",
+                "points": 25
+              },
+              {
+                "criterion": "Hybrid search, RRF and query transformation",
+                "points": 25
+              },
+              {
+                "criterion": "Reranking and ColBERT evaluation",
+                "points": 25
+              },
+              {
+                "criterion": "Retrieval metrics and failure analysis",
+                "points": 25
+              }
+            ]
+          }
+        },
+        {
+          "key": "m06-i06-assignment-07-context-window-graphrag-agentic-vectorless-rag-des",
+          "orderIndex": 6,
+          "itemType": "assignment",
+          "title": "Assignment 07: Context Window, GraphRAG & Agentic/Vectorless RAG Design",
+          "targetDurationMinutes": 30,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Design an advanced RAG architecture including context compaction, hierarchical memory, GraphRAG or vectorless/Text-to-SQL routing and an agentic retrieval loop. Include context budget calculations, eval plan and failure safeguards.",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "Design an advanced RAG architecture including context compaction, hierarchical memory, GraphRAG or vectorless/Text-to-SQL routing and an agentic retrieval loop. Include context budget calculations, eval plan and failure safeguards.",
+            "rubric": [
+              {
+                "criterion": "Context window and memory management design",
+                "points": 25
+              },
+              {
+                "criterion": "GraphRAG/vectorless routing architecture",
+                "points": 25
+              },
+              {
+                "criterion": "Agentic retrieval loop and safeguards",
+                "points": 25
+              },
+              {
+                "criterion": "Evaluation and capacity/cost plan",
+                "points": 25
+              }
+            ]
+          }
+        },
+        {
+          "key": "m06-i07-module-06-quiz-production-next-gen-rag-systems-90-gate",
+          "orderIndex": 7,
+          "itemType": "quiz",
+          "title": "Module 06 Quiz: Production & Next-Gen RAG Systems (90% Gate)",
+          "targetDurationMinutes": 20,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m06-i08-project-02-enterprise-multi-source-knowledge-engine-with-hybrid",
+          "orderIndex": 8,
+          "itemType": "project",
+          "title": "Project 02: Enterprise Multi-Source Knowledge Engine with Hybrid, Graph & Vectorless RAG",
+          "targetDurationMinutes": 90,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Deliver an enterprise knowledge engine design combining multi-source ingestion, hybrid search, reranking, GraphRAG/vectorless routing, context compaction and evaluation. Submit architecture diagrams, retrieval eval results, capacity/cost model and implementation plan.",
+          "pluginData": null,
+          "assignment": {
+            "type": "module_project",
+            "prompt": "Deliver an enterprise knowledge engine design combining multi-source ingestion, hybrid search, reranking, GraphRAG/vectorless routing, context compaction and evaluation. Submit architecture diagrams, retrieval eval results, capacity/cost model and implementation plan.",
+            "rubric": [
+              {
+                "criterion": "Multi-source ingestion and hybrid retrieval",
+                "points": 25
+              },
+              {
+                "criterion": "Graph/vectorless RAG routing and evaluation",
+                "points": 25
+              },
+              {
+                "criterion": "Context management and grounding quality",
+                "points": 25
+              },
+              {
+                "criterion": "Architecture, scaling and cost documentation",
+                "points": 25
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "orderIndex": 7,
+      "title": "Module 07: Streaming, Async Queues, Rate Limiting & The AI Gateway",
+      "mission": "Mission 03 — Serving Infrastructure, AI Gateway, AI Agents & Multi-Agent Protocols",
+      "isCareerPrep": false,
+      "learningObjectives": [
+        "Design realtime streaming, async queues and multi-dimensional rate limits.",
+        "Architect AI gateway layers for auth, routing, observability and governance."
+      ],
+      "items": [
+        {
+          "key": "m07-i01-class-18-streaming-sse-done-vs-websockets-long-lb-timeouts",
+          "orderIndex": 1,
+          "itemType": "class",
+          "title": "Class 18: Streaming — SSE [DONE] vs WebSockets & Long LB Timeouts",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "SSE streaming and [DONE] event semantics",
+            "WebSockets vs SSE for AI applications",
+            "Long load balancer timeouts and idle connections",
+            "Proxy buffering and response flushing",
+            "Reconnect, resume and partial-response handling",
+            "Backpressure and client disconnect handling",
+            "Streaming observability and error envelopes"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 18: Streaming — SSE [DONE] vs WebSockets & Long LB Timeouts establishes why SSE streaming and [DONE] event semantics and WebSockets vs SSE for AI applications matter in real professional work.",
+            "practicalConnection": "Token streaming requires transport, proxy and timeout configuration that differs from regular request/response APIs.",
+            "applications": [
+              "SSE streaming and [DONE] event semantics in production or applied projects",
+              "WebSockets vs SSE for AI applications in production or applied projects",
+              "Long load balancer timeouts and idle connections in production or applied projects"
+            ],
+            "outcome": "Design SSE vs WebSocket streaming with safe timeouts, resume and backpressure handling."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m07-i02-class-19-async-job-queues-kafka-vs-sqs-rabbitmq",
+          "orderIndex": 2,
+          "itemType": "class",
+          "title": "Class 19: Async Job Queues — Kafka vs SQS/RabbitMQ",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Async job_id request/response pattern",
+            "Queue selection: Kafka vs SQS vs RabbitMQ",
+            "Worker pools and concurrency limits",
+            "Idempotency keys and retry semantics",
+            "Dead-letter queues and poison messages",
+            "Job status APIs and webhook callbacks",
+            "Long-running document/embedding jobs"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 19: Async Job Queues — Kafka vs SQS/RabbitMQ establishes why Async job_id request/response pattern and Queue selection: Kafka vs SQS vs RabbitMQ matter in real professional work.",
+            "practicalConnection": "Long AI tasks should run asynchronously with job IDs, durable queues and observable worker pools.",
+            "applications": [
+              "Async job_id request/response pattern in production or applied projects",
+              "Queue selection: Kafka vs SQS vs RabbitMQ in production or applied projects",
+              "Worker pools and concurrency limits in production or applied projects"
+            ],
+            "outcome": "Design an async job queue architecture using job IDs, idempotency and dead-letter handling."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m07-i03-class-20-multi-dimensional-rate-limiting-ai-gateway-architecture",
+          "orderIndex": 3,
+          "itemType": "class",
+          "title": "Class 20: Multi-Dimensional Rate Limiting & AI Gateway Architecture",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Rate limiting dimensions: TPM, RPM, concurrent & cost-based",
+            "Token-aware rate limiting and quotas",
+            "AI Gateway architecture: Portkey, LiteLLM, Kong, Envoy, Bedrock",
+            "Gateway auth, routing, caching & guardrails",
+            "Provider failover and budget controls",
+            "Gateway observability and audit logs",
+            "Multi-tenant quota isolation"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 20: Multi-Dimensional Rate Limiting & AI Gateway Architecture establishes why Rate limiting dimensions: TPM, RPM, concurrent & cost-based and Token-aware rate limiting and quotas matter in real professional work.",
+            "practicalConnection": "AI gateways centralize model routing, quotas, safety and observability across providers and tenants.",
+            "applications": [
+              "Rate limiting dimensions: TPM, RPM, concurrent & cost-based in production or applied projects",
+              "Token-aware rate limiting and quotas in production or applied projects",
+              "AI Gateway architecture: Portkey, LiteLLM, Kong, Envoy, Bedrock in production or applied projects"
+            ],
+            "outcome": "Design an AI gateway with TPM/RPM/concurrency/cost limits, routing and provider failover."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m07-i04-assignment-08-streaming-async-queue-multi-dimensional-rate-limit",
+          "orderIndex": 4,
+          "itemType": "assignment",
+          "title": "Assignment 08: Streaming, Async Queue & Multi-Dimensional Rate-Limit Architecture",
+          "targetDurationMinutes": 30,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Design the request plane for an AI product: SSE/WebSocket streaming, async job-ID queue choice, multi-dimensional rate limits (TPM/RPM/concurrency/cost) and an AI Gateway architecture with routing, failover and observability. Submit diagrams, schemas and failure-mode analysis.",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "Design the request plane for an AI product: SSE/WebSocket streaming, async job-ID queue choice, multi-dimensional rate limits (TPM/RPM/concurrency/cost) and an AI Gateway architecture with routing, failover and observability. Submit diagrams, schemas and failure-mode analysis.",
+            "rubric": [
+              {
+                "criterion": "Streaming transport and timeout design",
+                "points": 25
+              },
+              {
+                "criterion": "Queue selection and job lifecycle correctness",
+                "points": 25
+              },
+              {
+                "criterion": "Multi-dimensional rate-limit and quota design",
+                "points": 25
+              },
+              {
+                "criterion": "AI gateway architecture and observability",
+                "points": 25
+              }
+            ]
+          }
+        },
+        {
+          "key": "m07-i05-module-07-quiz-streaming-async-queues-rate-limiting-the-ai-gatew",
+          "orderIndex": 5,
+          "itemType": "quiz",
+          "title": "Module 07 Quiz: Streaming, Async Queues, Rate Limiting & The AI Gateway (90% Gate)",
+          "targetDurationMinutes": 20,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        }
+      ]
+    },
+    {
+      "orderIndex": 8,
+      "title": "Module 08: AI Agents, Tool Calling, MCP, Skills & Memory",
+      "mission": "Mission 03 — Serving Infrastructure, AI Gateway, AI Agents & Multi-Agent Protocols",
+      "isCareerPrep": false,
+      "learningObjectives": [
+        "Design agent loops, graphs, tool calling, MCP integrations and skills.",
+        "Build structured outputs and a four-layer agent memory stack."
+      ],
+      "items": [
+        {
+          "key": "m08-i01-class-21-agent-foundations-ai-orchestration-vs-agents-loop-graph",
+          "orderIndex": 1,
+          "itemType": "class",
+          "title": "Class 21: Agent Foundations, AI Orchestration vs Agents, Loop & Graph Engineering",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Five core parts of an AI agent",
+            "AI orchestration vs AI agents",
+            "Loop Engineering and stop conditions",
+            "Graph Engineering with LangGraph & LangChain",
+            "State, checkpoints and recovery",
+            "Agent harness, budgets and guardrails",
+            "Observability and failure isolation"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 21: Agent Foundations, AI Orchestration vs Agents, Loop & Graph Engineering establishes why Five core parts of an AI agent and AI orchestration vs AI agents matter in real professional work.",
+            "practicalConnection": "Reliable agents come from explicit loop/graph engineering and orchestration rather than open-ended prompting.",
+            "applications": [
+              "Five core parts of an AI agent in production or applied projects",
+              "AI orchestration vs AI agents in production or applied projects",
+              "Loop Engineering and stop conditions in production or applied projects"
+            ],
+            "outcome": "Design an agent harness with loop/graph engineering, state and stop conditions."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m08-i02-class-22-react-plan-and-execute-reflection-deep-research-compute",
+          "orderIndex": 2,
+          "itemType": "class",
+          "title": "Class 22: ReAct, Plan-and-Execute, Reflection, Deep Research & Computer-Use Agents",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "ReAct reasoning-and-acting loop",
+            "Plan-and-Execute agents",
+            "Reflection and self-critique patterns",
+            "Deep Research agents and citation chains",
+            "Computer-Use & Browser Agents",
+            "Sandboxing, permissions and side-effect limits",
+            "Evaluating reasoning and tool trajectories"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 22: ReAct, Plan-and-Execute, Reflection, Deep Research & Computer-Use Agents establishes why ReAct reasoning-and-acting loop and Plan-and-Execute agents matter in real professional work.",
+            "practicalConnection": "Different agent patterns fit different task structures; computer-use and deep research require strict sandboxing.",
+            "applications": [
+              "ReAct reasoning-and-acting loop in production or applied projects",
+              "Plan-and-Execute agents in production or applied projects",
+              "Reflection and self-critique patterns in production or applied projects"
+            ],
+            "outcome": "Select and design ReAct, plan-and-execute, reflection, deep research or computer-use agent patterns."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m08-i03-class-23-tool-calling-mcp-agent-skills-structured-output",
+          "orderIndex": 3,
+          "itemType": "class",
+          "title": "Class 23: Tool Calling, MCP, Agent Skills & Structured Output",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Tool Calling schemas and validation",
+            "Model Context Protocol (MCP) servers/tools",
+            "Agent Skills and SKILL.md Progressive Disclosure",
+            "OKF (Open Knowledge Format) interoperability",
+            "Structured Output and schema enforcement",
+            "Tool permissions and side-effect approval",
+            "Tool observability and error recovery"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 23: Tool Calling, MCP, Agent Skills & Structured Output establishes why Tool Calling schemas and validation and Model Context Protocol (MCP) servers/tools matter in real professional work.",
+            "practicalConnection": "Standardized tools, MCP and skills let agents reuse capabilities safely across products.",
+            "applications": [
+              "Tool Calling schemas and validation in production or applied projects",
+              "Model Context Protocol (MCP) servers/tools in production or applied projects",
+              "Agent Skills and SKILL.md Progressive Disclosure in production or applied projects"
+            ],
+            "outcome": "Design tool schemas, MCP integration, agent skills and structured output validation."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m08-i04-class-24-4-layer-agent-memory-stack-write-read-update-forget",
+          "orderIndex": 4,
+          "itemType": "class",
+          "title": "Class 24: 4-Layer Agent Memory Stack — Write, Read, Update & Forget",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "4-layer Agent Memory Stack",
+            "Memory Write policies and validation",
+            "Memory Read and retrieval relevance",
+            "Memory Update and conflict resolution",
+            "Memory Forget, expiry and privacy",
+            "Scoped memory and tenant boundaries",
+            "Memory evaluation and quality control"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 24: 4-Layer Agent Memory Stack — Write, Read, Update & Forget establishes why 4-layer Agent Memory Stack and Memory Write policies and validation matter in real professional work.",
+            "practicalConnection": "Agent memory must explicitly define write/read/update/forget policies to avoid stale or leaking context.",
+            "applications": [
+              "4-layer Agent Memory Stack in production or applied projects",
+              "Memory Write policies and validation in production or applied projects",
+              "Memory Read and retrieval relevance in production or applied projects"
+            ],
+            "outcome": "Design a scoped agent memory stack with write, read, update and forget governance."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m08-i05-assignment-09-tool-calling-agent-with-mcp-skills-memory-stack",
+          "orderIndex": 5,
+          "itemType": "assignment",
+          "title": "Assignment 09: Tool-Calling Agent with MCP, Skills & Memory Stack",
+          "targetDurationMinutes": 30,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Design a production tool-calling agent with MCP integration, skill packaging (SKILL.md progressive disclosure), structured output validation and a 4-layer memory stack with write/read/update/forget policies. Include guardrails, traces and evaluation plan.",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "Design a production tool-calling agent with MCP integration, skill packaging (SKILL.md progressive disclosure), structured output validation and a 4-layer memory stack with write/read/update/forget policies. Include guardrails, traces and evaluation plan.",
+            "rubric": [
+              {
+                "criterion": "Tool/MCP schema and permission design",
+                "points": 25
+              },
+              {
+                "criterion": "Agent loop, skills and structured output",
+                "points": 25
+              },
+              {
+                "criterion": "Memory stack lifecycle and scoping",
+                "points": 25
+              },
+              {
+                "criterion": "Reliability, observability and eval plan",
+                "points": 25
+              }
+            ]
+          }
+        },
+        {
+          "key": "m08-i06-module-08-quiz-ai-agents-tool-calling-mcp-skills-memory-90-gate",
+          "orderIndex": 6,
+          "itemType": "quiz",
+          "title": "Module 08 Quiz: AI Agents, Tool Calling, MCP, Skills & Memory (90% Gate)",
+          "targetDurationMinutes": 20,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        }
+      ]
+    },
+    {
+      "orderIndex": 9,
+      "title": "Module 09: Multi-Agent Systems, SubAgents & A2A Protocol",
+      "mission": "Mission 03 — Serving Infrastructure, AI Gateway, AI Agents & Multi-Agent Protocols",
+      "isCareerPrep": false,
+      "learningObjectives": [
+        "Design multi-agent roles, communication and orchestration patterns.",
+        "Integrate sub-agents, A2A agent cards/JSON-RPC and MCP together."
+      ],
+      "items": [
+        {
+          "key": "m09-i01-class-25-multi-agent-principles-roles-orchestration-patterns",
+          "orderIndex": 1,
+          "itemType": "class",
+          "title": "Class 25: Multi-Agent Principles, Roles & Orchestration Patterns",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Specialization, communication & coordination",
+            "Roles: orchestrator, worker, router, planner, critic, tool specialist",
+            "Sequential, parallel, router, hierarchical & graph patterns",
+            "Shared state vs isolated context",
+            "Task handoff contracts and failure propagation",
+            "Cost/latency control in multi-agent systems",
+            "Evaluating multi-agent trajectories"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 25: Multi-Agent Principles, Roles & Orchestration Patterns establishes why Specialization, communication & coordination and Roles: orchestrator, worker, router, planner, critic, tool specialist matter in real professional work.",
+            "practicalConnection": "Multi-agent decomposition helps only when roles, coordination patterns and handoffs are explicit.",
+            "applications": [
+              "Specialization, communication & coordination in production or applied projects",
+              "Roles: orchestrator, worker, router, planner, critic, tool specialist in production or applied projects",
+              "Sequential, parallel, router, hierarchical & graph patterns in production or applied projects"
+            ],
+            "outcome": "Design multi-agent roles and orchestration patterns with clear handoff contracts."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m09-i02-class-26-ai-subagents-a2a-agent2agent-protocol",
+          "orderIndex": 2,
+          "itemType": "class",
+          "title": "Class 26: AI SubAgents & A2A Agent2Agent Protocol",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "AI SubAgents and delegation boundaries",
+            "A2A Agent2Agent Protocol architecture",
+            "Agent Cards and capability discovery",
+            "JSON-RPC message transport in A2A",
+            "MCP + A2A combined architecture",
+            "Authentication, authorization and trust boundaries",
+            "A2A failure handling and observability"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 26: AI SubAgents & A2A Agent2Agent Protocol establishes why AI SubAgents and delegation boundaries and A2A Agent2Agent Protocol architecture matter in real professional work.",
+            "practicalConnection": "Sub-agents and A2A standardize cross-agent delegation and discovery across tools and organizations.",
+            "applications": [
+              "AI SubAgents and delegation boundaries in production or applied projects",
+              "A2A Agent2Agent Protocol architecture in production or applied projects",
+              "Agent Cards and capability discovery in production or applied projects"
+            ],
+            "outcome": "Design sub-agent delegation and an A2A protocol integration with MCP and trust controls."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m09-i03-assignment-10-multi-agent-orchestration-a2a-protocol-design",
+          "orderIndex": 3,
+          "itemType": "assignment",
+          "title": "Assignment 10: Multi-Agent Orchestration & A2A Protocol Design",
+          "targetDurationMinutes": 30,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Design a multi-agent enterprise workflow with role definitions, orchestration pattern, sub-agent delegation, A2A Agent Cards/JSON-RPC flows and combined MCP+A2A trust boundaries. Include sequence diagrams, failure handling and evaluation plan.",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "Design a multi-agent enterprise workflow with role definitions, orchestration pattern, sub-agent delegation, A2A Agent Cards/JSON-RPC flows and combined MCP+A2A trust boundaries. Include sequence diagrams, failure handling and evaluation plan.",
+            "rubric": [
+              {
+                "criterion": "Role and orchestration pattern choice",
+                "points": 25
+              },
+              {
+                "criterion": "A2A Agent Card/JSON-RPC design",
+                "points": 25
+              },
+              {
+                "criterion": "MCP+A2A security and trust boundaries",
+                "points": 25
+              },
+              {
+                "criterion": "Failure handling, observability and eval plan",
+                "points": 25
+              }
+            ]
+          }
+        },
+        {
+          "key": "m09-i04-module-09-quiz-multi-agent-systems-subagents-a2a-protocol-90-gat",
+          "orderIndex": 4,
+          "itemType": "quiz",
+          "title": "Module 09 Quiz: Multi-Agent Systems, SubAgents & A2A Protocol (90% Gate)",
+          "targetDurationMinutes": 20,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m09-i05-project-03-multi-agent-enterprise-operations-platform-with-ai-ga",
+          "orderIndex": 5,
+          "itemType": "project",
+          "title": "Project 03: Multi-Agent Enterprise Operations Platform with AI Gateway, MCP & A2A",
+          "targetDurationMinutes": 90,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Design a multi-agent enterprise operations platform combining AI gateway, MCP tools, A2A agent discovery, orchestration graph, human approvals, observability and governance. Deliver architecture diagrams, protocols, failure analysis, capacity/cost model and implementation roadmap.",
+          "pluginData": null,
+          "assignment": {
+            "type": "module_project",
+            "prompt": "Design a multi-agent enterprise operations platform combining AI gateway, MCP tools, A2A agent discovery, orchestration graph, human approvals, observability and governance. Deliver architecture diagrams, protocols, failure analysis, capacity/cost model and implementation roadmap.",
+            "rubric": [
+              {
+                "criterion": "AI gateway and MCP/A2A protocol architecture",
+                "points": 25
+              },
+              {
+                "criterion": "Multi-agent orchestration and handoffs",
+                "points": 25
+              },
+              {
+                "criterion": "Security, approvals and observability",
+                "points": 25
+              },
+              {
+                "criterion": "Scaling, cost and implementation roadmap",
+                "points": 25
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "orderIndex": 10,
+      "title": "Module 10: Multimodal Systems, Real-Time Voice AI & Edge Inference",
+      "mission": "Mission 04 — Multimodal AI, Real-Time Voice Agents, Edge AI, Safety & Compliance",
+      "isCareerPrep": false,
+      "learningObjectives": [
+        "Design multimodal storage, token-cost and edge inference architectures.",
+        "Architect realtime voice AI including latency budgets, barge-in and telephony."
+      ],
+      "items": [
+        {
+          "key": "m10-i01-class-27-multimodal-systems-token-costs",
+          "orderIndex": 1,
+          "itemType": "class",
+          "title": "Class 27: Multimodal Systems & Token Costs",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Blob storage and signed access for media",
+            "Image/audio/video preprocessing pipelines",
+            "Multimodal token costs and billing",
+            "Vision-language model input sizing",
+            "Multimodal embedding & retrieval",
+            "Media caching and CDN integration",
+            "Privacy and retention for multimodal blobs"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 27: Multimodal Systems & Token Costs establishes why Blob storage and signed access for media and Image/audio/video preprocessing pipelines matter in real professional work.",
+            "practicalConnection": "Multimodal systems have unique blob-storage, preprocessing and token-cost characteristics.",
+            "applications": [
+              "Blob storage and signed access for media in production or applied projects",
+              "Image/audio/video preprocessing pipelines in production or applied projects",
+              "Multimodal token costs and billing in production or applied projects"
+            ],
+            "outcome": "Design multimodal ingestion, storage, caching and token-cost budgeting."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m10-i02-class-28-edge-ai-on-device-inference",
+          "orderIndex": 2,
+          "itemType": "class",
+          "title": "Class 28: Edge AI & On-Device Inference",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Edge AI & on-device inference architecture",
+            "SLMs and on-device model sizing",
+            "Quantization and distillation for edge",
+            "NPUs and mobile accelerators",
+            "Hybrid routing between device and cloud",
+            "Federated learning and privacy",
+            "OTA model updates and telemetry"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 28: Edge AI & On-Device Inference establishes why Edge AI & on-device inference architecture and SLMs and on-device model sizing matter in real professional work.",
+            "practicalConnection": "Edge inference reduces latency and privacy risk while requiring aggressive model compression and hybrid fallback.",
+            "applications": [
+              "Edge AI & on-device inference architecture in production or applied projects",
+              "SLMs and on-device model sizing in production or applied projects",
+              "Quantization and distillation for edge in production or applied projects"
+            ],
+            "outcome": "Design an edge inference architecture with SLM compression, NPU deployment and hybrid cloud routing."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m10-i03-class-29-real-time-voice-ai-architecture-latency-turn-taking",
+          "orderIndex": 3,
+          "itemType": "class",
+          "title": "Class 29: Real-Time Voice AI Architecture, Latency & Turn-Taking",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Cascaded vs Speech-to-Speech voice agents",
+            "Sub-800ms latency budget",
+            "TTFA and sentence chunking",
+            "Streaming TTS and speculative replies",
+            "Fillers and slow tool hiding",
+            "Turn detection, VAD and VAP",
+            "Instant barge-in and context truncation",
+            "Voice pipeline observability"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 29: Real-Time Voice AI Architecture, Latency & Turn-Taking establishes why Cascaded vs Speech-to-Speech voice agents and Sub-800ms latency budget matter in real professional work.",
+            "practicalConnection": "Voice agents must hit sub-800ms turn latency while handling interruptions and streaming output naturally.",
+            "applications": [
+              "Cascaded vs Speech-to-Speech voice agents in production or applied projects",
+              "Sub-800ms latency budget in production or applied projects",
+              "TTFA and sentence chunking in production or applied projects"
+            ],
+            "outcome": "Design a sub-800ms realtime voice pipeline with turn detection, barge-in and streaming TTS."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m10-i04-class-30-voice-telephony-spoken-prompts-ssml-voice-scaling",
+          "orderIndex": 4,
+          "itemType": "class",
+          "title": "Class 30: Voice Telephony, Spoken Prompts, SSML & Voice Scaling",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "WebRTC, Opus, SIP, RTP, DTMF and AMD",
+            "Warm transfer and human escalation",
+            "Spoken prompts and voice prompt design",
+            "SSML and pronunciation control",
+            "Simulated callers and voice evaluation",
+            "Voice scaling, concurrency and cost per minute",
+            "Call compliance, recording and retention"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 30: Voice Telephony, Spoken Prompts, SSML & Voice Scaling establishes why WebRTC, Opus, SIP, RTP, DTMF and AMD and Warm transfer and human escalation matter in real professional work.",
+            "practicalConnection": "Telephony integration, clear spoken prompts and cost/scaling models turn voice demos into reliable phone agents.",
+            "applications": [
+              "WebRTC, Opus, SIP, RTP, DTMF and AMD in production or applied projects",
+              "Warm transfer and human escalation in production or applied projects",
+              "Spoken prompts and voice prompt design in production or applied projects"
+            ],
+            "outcome": "Design telephony integration, spoken prompting/SSML and voice scaling/cost controls."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m10-i05-assignment-11-multimodal-edge-real-time-voice-ai-system-design",
+          "orderIndex": 5,
+          "itemType": "assignment",
+          "title": "Assignment 11: Multimodal, Edge & Real-Time Voice AI System Design",
+          "targetDurationMinutes": 30,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Design a multimodal and realtime voice platform with blob storage, token-cost model, edge fallback strategy, sub-800ms voice pipeline, barge-in, telephony/warm transfer and scaling/cost plan. Submit architecture diagrams and capacity calculations.",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "Design a multimodal and realtime voice platform with blob storage, token-cost model, edge fallback strategy, sub-800ms voice pipeline, barge-in, telephony/warm transfer and scaling/cost plan. Submit architecture diagrams and capacity calculations.",
+            "rubric": [
+              {
+                "criterion": "Multimodal storage and token-cost budgeting",
+                "points": 25
+              },
+              {
+                "criterion": "Edge inference and hybrid routing design",
+                "points": 25
+              },
+              {
+                "criterion": "Realtime voice latency/turn-taking/barge-in",
+                "points": 25
+              },
+              {
+                "criterion": "Telephony, scaling and cost analysis",
+                "points": 25
+              }
+            ]
+          }
+        },
+        {
+          "key": "m10-i06-module-10-quiz-multimodal-systems-real-time-voice-ai-edge-infere",
+          "orderIndex": 6,
+          "itemType": "quiz",
+          "title": "Module 10 Quiz: Multimodal Systems, Real-Time Voice AI & Edge Inference (90% Gate)",
+          "targetDurationMinutes": 20,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        }
+      ]
+    },
+    {
+      "orderIndex": 11,
+      "title": "Module 11: Guardrails, Prompt Injection Defense, Red Teaming & Watermarking",
+      "mission": "Mission 04 — Multimodal AI, Real-Time Voice Agents, Edge AI, Safety & Compliance",
+      "isCareerPrep": false,
+      "learningObjectives": [
+        "Design layered input/output guardrails and dual-LLM prompt-injection defenses.",
+        "Run AI red-team toolchains and apply watermarking/provenance defenses."
+      ],
+      "items": [
+        {
+          "key": "m11-i01-class-31-guardrails-prompt-injection-dual-llm-pattern",
+          "orderIndex": 1,
+          "itemType": "class",
+          "title": "Class 31: Guardrails, Prompt Injection & Dual-LLM Pattern",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Input and Output Guardrails",
+            "Direct & Indirect Prompt Injection",
+            "Code Gates and schema validation",
+            "Dual LLM Pattern: privileged vs quarantined model",
+            "Tool sandboxing and least privilege",
+            "Instruction hierarchy and data isolation",
+            "Guardrail observability and tuning"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 31: Guardrails, Prompt Injection & Dual-LLM Pattern establishes why Input and Output Guardrails and Direct & Indirect Prompt Injection matter in real professional work.",
+            "practicalConnection": "Layered guardrails and dual-LLM isolation contain untrusted content before it can trigger privileged actions.",
+            "applications": [
+              "Input and Output Guardrails in production or applied projects",
+              "Direct & Indirect Prompt Injection in production or applied projects",
+              "Code Gates and schema validation in production or applied projects"
+            ],
+            "outcome": "Design layered guardrails and a dual-LLM architecture for prompt-injection defense."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m11-i02-class-32-data-poisoning-ai-red-teaming-llm-watermarking",
+          "orderIndex": 2,
+          "itemType": "class",
+          "title": "Class 32: Data Poisoning, AI Red Teaming & LLM Watermarking",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Data poisoning threats and training-data hygiene",
+            "AI Red Teaming with Garak, PyRIT, Promptfoo & DeepTeam",
+            "Adversarial test suites and regression gates",
+            "LLM Watermarking and provenance",
+            "Indirect injection and exfiltration tests",
+            "Incident response and safety reporting",
+            "Defense-in-depth evaluation"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 32: Data Poisoning, AI Red Teaming & LLM Watermarking establishes why Data poisoning threats and training-data hygiene and AI Red Teaming with Garak, PyRIT, Promptfoo & DeepTeam matter in real professional work.",
+            "practicalConnection": "Red-team tooling and watermarking quantify exposure and protect model provenance and trust.",
+            "applications": [
+              "Data poisoning threats and training-data hygiene in production or applied projects",
+              "AI Red Teaming with Garak, PyRIT, Promptfoo & DeepTeam in production or applied projects",
+              "Adversarial test suites and regression gates in production or applied projects"
+            ],
+            "outcome": "Build an AI red-team suite using Garak, PyRIT, Promptfoo or DeepTeam and define watermarking defenses."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m11-i03-assignment-12-guardrails-dual-llm-prompt-defense-ai-red-team-lab",
+          "orderIndex": 3,
+          "itemType": "assignment",
+          "title": "Assignment 12: Guardrails, Dual-LLM Prompt Defense & AI Red Team Lab",
+          "targetDurationMinutes": 30,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Design and test layered guardrails with a dual-LLM privileged/quarantined architecture, run prompt-injection/jailbreak/poisoning tests with an AI red-team toolchain and document watermarking/provenance controls. Submit test results, defense design and residual risk report.",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "Design and test layered guardrails with a dual-LLM privileged/quarantined architecture, run prompt-injection/jailbreak/poisoning tests with an AI red-team toolchain and document watermarking/provenance controls. Submit test results, defense design and residual risk report.",
+            "rubric": [
+              {
+                "criterion": "Guardrail and dual-LLM architecture design",
+                "points": 25
+              },
+              {
+                "criterion": "Prompt-injection/jailbreak/poisoning tests",
+                "points": 25
+              },
+              {
+                "criterion": "Red-team tool coverage and evidence",
+                "points": 25
+              },
+              {
+                "criterion": "Watermarking, risk assessment and mitigations",
+                "points": 25
+              }
+            ]
+          }
+        },
+        {
+          "key": "m11-i04-module-11-quiz-guardrails-prompt-injection-defense-red-teaming-w",
+          "orderIndex": 4,
+          "itemType": "quiz",
+          "title": "Module 11 Quiz: Guardrails, Prompt Injection Defense, Red Teaming & Watermarking (90% Gate)",
+          "targetDurationMinutes": 20,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        }
+      ]
+    },
+    {
+      "orderIndex": 12,
+      "title": "Module 12: Data Privacy, Compliance & Multi-Tenancy",
+      "mission": "Mission 04 — Multimodal AI, Real-Time Voice Agents, Edge AI, Safety & Compliance",
+      "isCareerPrep": false,
+      "learningObjectives": [
+        "Map AI privacy/compliance obligations across GDPR, HIPAA, EU AI Act and DPDP.",
+        "Design multi-tenant isolation, audit logging and PII protection."
+      ],
+      "items": [
+        {
+          "key": "m12-i01-class-33-privacy-compliance-gdpr-hipaa-eu-ai-act-dpdp-pii-redact",
+          "orderIndex": 1,
+          "itemType": "class",
+          "title": "Class 33: Privacy & Compliance — GDPR, HIPAA, EU AI Act, DPDP, PII Redaction & Data Residency",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "GDPR, HIPAA, EU AI Act and DPDP obligations",
+            "PII detection and redaction with Presidio",
+            "Data residency and regional processing",
+            "No-train clauses and BAA contracts",
+            "Data minimization and retention policies",
+            "Consent, deletion and subject access requests",
+            "Vendor/model data-handling assessment"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 33: Privacy & Compliance — GDPR, HIPAA, EU AI Act, DPDP, PII Redaction & Data Residency establishes why GDPR, HIPAA, EU AI Act and DPDP obligations and PII detection and redaction with Presidio matter in real professional work.",
+            "practicalConnection": "AI systems handling personal or health data must align model/vendor choices with legal and residency obligations.",
+            "applications": [
+              "GDPR, HIPAA, EU AI Act and DPDP obligations in production or applied projects",
+              "PII detection and redaction with Presidio in production or applied projects",
+              "Data residency and regional processing in production or applied projects"
+            ],
+            "outcome": "Map GDPR/HIPAA/EU AI Act/DPDP requirements and design PII redaction and data residency controls."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m12-i02-class-34-audit-logs-multi-tenant-isolation",
+          "orderIndex": 2,
+          "itemType": "class",
+          "title": "Class 34: Audit Logs & Multi-Tenant Isolation",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Audit logging for prompts, tools and data access",
+            "Multi-tenant isolation architecture",
+            "Tenant-scoped caching and vector indexes",
+            "RBAC and per-tenant policy enforcement",
+            "Encryption at rest/in transit and key management",
+            "Data lifecycle, export and deletion",
+            "Compliance evidence and incident audit trails"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 34: Audit Logs & Multi-Tenant Isolation establishes why Audit logging for prompts, tools and data access and Multi-tenant isolation architecture matter in real professional work.",
+            "practicalConnection": "Multi-tenant AI platforms need strict tenant boundaries, auditability and cryptographic isolation.",
+            "applications": [
+              "Audit logging for prompts, tools and data access in production or applied projects",
+              "Multi-tenant isolation architecture in production or applied projects",
+              "Tenant-scoped caching and vector indexes in production or applied projects"
+            ],
+            "outcome": "Design multi-tenant isolation, audit logging and RBAC for a regulated AI platform."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m12-i03-assignment-13-gdpr-hipaa-multi-tenant-privacy-compliance-archite",
+          "orderIndex": 3,
+          "itemType": "assignment",
+          "title": "Assignment 13: GDPR/HIPAA Multi-Tenant Privacy & Compliance Architecture",
+          "targetDurationMinutes": 30,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Design a multi-tenant AI architecture with PII redaction pipeline, data-residency routing, no-train/BAA controls, tenant isolation, RBAC, audit logs and deletion workflow. Submit architecture, data-flow diagram, compliance matrix and threat model.",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "Design a multi-tenant AI architecture with PII redaction pipeline, data-residency routing, no-train/BAA controls, tenant isolation, RBAC, audit logs and deletion workflow. Submit architecture, data-flow diagram, compliance matrix and threat model.",
+            "rubric": [
+              {
+                "criterion": "Privacy/compliance mapping and controls",
+                "points": 25
+              },
+              {
+                "criterion": "PII redaction and residency architecture",
+                "points": 25
+              },
+              {
+                "criterion": "Multi-tenant isolation and RBAC",
+                "points": 25
+              },
+              {
+                "criterion": "Audit, deletion and compliance evidence",
+                "points": 25
+              }
+            ]
+          }
+        },
+        {
+          "key": "m12-i04-module-12-quiz-data-privacy-compliance-multi-tenancy-90-gate",
+          "orderIndex": 4,
+          "itemType": "quiz",
+          "title": "Module 12 Quiz: Data Privacy, Compliance & Multi-Tenancy (90% Gate)",
+          "targetDurationMinutes": 20,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m12-i05-project-04-hipaa-gdpr-compliant-multi-tenant-voice-chat-platform",
+          "orderIndex": 5,
+          "itemType": "project",
+          "title": "Project 04: HIPAA/GDPR-Compliant Multi-Tenant Voice & Chat Platform with Dual-LLM Guardrails",
+          "targetDurationMinutes": 90,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Design a regulated multi-tenant voice/chat platform combining tenant isolation, PII redaction, data residency, audit logs, dual-LLM guardrails, prompt-injection defense and voice latency/cost targets. Submit architecture diagrams, compliance matrix, threat model and operational runbook.",
+          "pluginData": null,
+          "assignment": {
+            "type": "module_project",
+            "prompt": "Design a regulated multi-tenant voice/chat platform combining tenant isolation, PII redaction, data residency, audit logs, dual-LLM guardrails, prompt-injection defense and voice latency/cost targets. Submit architecture diagrams, compliance matrix, threat model and operational runbook.",
+            "rubric": [
+              {
+                "criterion": "Multi-tenant privacy and compliance architecture",
+                "points": 25
+              },
+              {
+                "criterion": "Dual-LLM guardrails and injection defense",
+                "points": 25
+              },
+              {
+                "criterion": "Voice/chat latency and scaling design",
+                "points": 25
+              },
+              {
+                "criterion": "Audit, incident response and compliance evidence",
+                "points": 25
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "orderIndex": 13,
+      "title": "Module 13: AI Observability, Evaluation Pipelines & Prompt Management",
+      "mission": "Mission 05 — Observability, Evals, Cost/Inference Optimization & Interview Mastery",
+      "isCareerPrep": false,
+      "learningObjectives": [
+        "Instrument AI systems with OpenTelemetry traces and observability platforms.",
+        "Build rigorous LLM/RAG/agent evaluation and resilient prompt/fault management."
+      ],
+      "items": [
+        {
+          "key": "m13-i01-class-35-ai-observability-opentelemetry-traces-spans-platforms",
+          "orderIndex": 1,
+          "itemType": "class",
+          "title": "Class 35: AI Observability — OpenTelemetry Traces, Spans & Platforms",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "OpenTelemetry Traces & Spans for AI",
+            "Langfuse, Helicone, Arize Phoenix & LangSmith",
+            "Span hierarchy across retrieval, prompts and tools",
+            "Latency, token and cost metrics",
+            "Sensitive data redaction in traces",
+            "Alerting, dashboards and SLOs",
+            "Distributed tracing across services and queues"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 35: AI Observability — OpenTelemetry Traces, Spans & Platforms establishes why OpenTelemetry Traces & Spans for AI and Langfuse, Helicone, Arize Phoenix & LangSmith matter in real professional work.",
+            "practicalConnection": "Full-fidelity traces across LLM calls, retrieval and tools make production failures diagnosable.",
+            "applications": [
+              "OpenTelemetry Traces & Spans for AI in production or applied projects",
+              "Langfuse, Helicone, Arize Phoenix & LangSmith in production or applied projects",
+              "Span hierarchy across retrieval, prompts and tools in production or applied projects"
+            ],
+            "outcome": "Instrument an AI system with OpenTelemetry spans and an observability platform dashboard."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m13-i02-class-36-evals-llm-as-a-judge-bias-mitigation-rag-triad-agent-ev",
+          "orderIndex": 2,
+          "itemType": "class",
+          "title": "Class 36: Evals — LLM-as-a-Judge, Bias Mitigation, RAG Triad & Agent Evaluation",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "LLM-as-a-Judge and bias mitigation",
+            "Golden datasets and rubric design",
+            "RAG Triad evaluation metrics",
+            "AI Agent Evaluation: outcome & trajectory",
+            "Tool use and planning evaluation",
+            "Human review and inter-rater agreement",
+            "Regression gates and eval drift"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 36: Evals — LLM-as-a-Judge, Bias Mitigation, RAG Triad & Agent Evaluation establishes why LLM-as-a-Judge and bias mitigation and Golden datasets and rubric design matter in real professional work.",
+            "practicalConnection": "Systematic evals with bias-aware judges, RAG metrics and trajectory scoring prevent silent quality regressions.",
+            "applications": [
+              "LLM-as-a-Judge and bias mitigation in production or applied projects",
+              "Golden datasets and rubric design in production or applied projects",
+              "RAG Triad evaluation metrics in production or applied projects"
+            ],
+            "outcome": "Build LLM, RAG Triad and agent trajectory evaluation pipelines with bias checks and gates."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m13-i03-class-37-prompt-management-dspy-fault-tolerance",
+          "orderIndex": 3,
+          "itemType": "class",
+          "title": "Class 37: Prompt Management, DSPy & Fault Tolerance",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Git Prompt Management and versioning",
+            "DSPy programmatic prompting",
+            "Timeouts and backoff retries",
+            "Provider/model fallbacks",
+            "Graceful degradation strategies",
+            "Output Validation and repair loops",
+            "Incident playbooks for AI failures"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 37: Prompt Management, DSPy & Fault Tolerance establishes why Git Prompt Management and versioning and DSPy programmatic prompting matter in real professional work.",
+            "practicalConnection": "Versioned prompts, programmatic optimization and layered fault tolerance keep AI systems reliable under failure.",
+            "applications": [
+              "Git Prompt Management and versioning in production or applied projects",
+              "DSPy programmatic prompting in production or applied projects",
+              "Timeouts and backoff retries in production or applied projects"
+            ],
+            "outcome": "Design prompt versioning, DSPy/PromptOps and fault-tolerance controls for an AI platform."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m13-i04-assignment-14-opentelemetry-observability-eval-pipeline-prompt-m",
+          "orderIndex": 4,
+          "itemType": "assignment",
+          "title": "Assignment 14: OpenTelemetry Observability, Eval Pipeline & Prompt Management Design",
+          "targetDurationMinutes": 30,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Design an end-to-end observability, evaluation and prompt-management architecture: OpenTelemetry span schema, observability platform choice, LLM-as-a-judge with bias controls, RAG Triad/agent evals, Git/DSPy prompt workflow and fault-tolerance policy. Submit diagrams, metric definitions and rollout plan.",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "Design an end-to-end observability, evaluation and prompt-management architecture: OpenTelemetry span schema, observability platform choice, LLM-as-a-judge with bias controls, RAG Triad/agent evals, Git/DSPy prompt workflow and fault-tolerance policy. Submit diagrams, metric definitions and rollout plan.",
+            "rubric": [
+              {
+                "criterion": "Trace/span and observability schema",
+                "points": 25
+              },
+              {
+                "criterion": "LLM/RAG/agent evaluation design",
+                "points": 25
+              },
+              {
+                "criterion": "Prompt management and DSPy workflow",
+                "points": 25
+              },
+              {
+                "criterion": "Fault tolerance, SLOs and incident plan",
+                "points": 25
+              }
+            ]
+          }
+        },
+        {
+          "key": "m13-i05-module-13-quiz-ai-observability-evaluation-pipelines-prompt-mana",
+          "orderIndex": 5,
+          "itemType": "quiz",
+          "title": "Module 13 Quiz: AI Observability, Evaluation Pipelines & Prompt Management (90% Gate)",
+          "targetDurationMinutes": 20,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        }
+      ]
+    },
+    {
+      "orderIndex": 14,
+      "title": "Module 14: Cost Optimization, Fine-Tuning Infrastructure & Inference Optimization",
+      "mission": "Mission 05 — Observability, Evals, Cost/Inference Optimization & Interview Mastery",
+      "isCareerPrep": false,
+      "learningObjectives": [
+        "Apply cost-optimization levers and choose between RAG, fine-tuning and optimization methods.",
+        "Model training, quantization, speculative decoding and architecture-level inference gains."
+      ],
+      "items": [
+        {
+          "key": "m14-i01-class-38-cost-optimization-levers-rag-vs-fine-tuning-lora-qlora",
+          "orderIndex": 1,
+          "itemType": "class",
+          "title": "Class 38: Cost Optimization Levers, RAG vs. Fine-Tuning, LoRA/QLoRA & Registry",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "The 7 Levers of Cost Optimization",
+            "RAG vs Fine-Tuning decision framework",
+            "LoRA and QLoRA training economics",
+            "Training clusters and GPU scheduling",
+            "Model Collapse risks in training loops",
+            "Model Registry and experiment lineage",
+            "Training evaluation and rollback"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 38: Cost Optimization Levers, RAG vs. Fine-Tuning, LoRA/QLoRA & Registry establishes why The 7 Levers of Cost Optimization and RAG vs Fine-Tuning decision framework matter in real professional work.",
+            "practicalConnection": "Cost optimization begins with model/training strategy choices across caching, routing, RAG and fine-tuning.",
+            "applications": [
+              "The 7 Levers of Cost Optimization in production or applied projects",
+              "RAG vs Fine-Tuning decision framework in production or applied projects",
+              "LoRA and QLoRA training economics in production or applied projects"
+            ],
+            "outcome": "Evaluate RAG vs fine-tuning and plan LoRA/QLoRA training infrastructure with registry controls."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m14-i02-class-39-inference-optimization-quantization-batching-speculativ",
+          "orderIndex": 2,
+          "itemType": "class",
+          "title": "Class 39: Inference Optimization — Quantization, Batching, Speculative Decoding & LRMs",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Quantization strategies for serving",
+            "Continuous Batching",
+            "Speculative Decoding: N-Gram, Medusa, EAGLE & MTP",
+            "Acceptance rates and speedup trade-offs",
+            "Test-Time Compute / LRMs",
+            "Reasoning token cost management",
+            "Inference benchmark methodology"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 39: Inference Optimization — Quantization, Batching, Speculative Decoding & LRMs establishes why Quantization strategies for serving and Continuous Batching matter in real professional work.",
+            "practicalConnection": "Inference optimization combines quantization, batching and speculative decoding while balancing reasoning-token cost.",
+            "applications": [
+              "Quantization strategies for serving in production or applied projects",
+              "Continuous Batching in production or applied projects",
+              "Speculative Decoding: N-Gram, Medusa, EAGLE & MTP in production or applied projects"
+            ],
+            "outcome": "Design an inference optimization plan across quantization, batching and speculative decoding."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m14-i03-class-40-architecture-level-optimization-flash-attention-moe-dis",
+          "orderIndex": 3,
+          "itemType": "class",
+          "title": "Class 40: Architecture-Level Optimization — Flash Attention, MoE, Distillation & GQA",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Flash Attention memory/latency gains",
+            "Mixture of Experts (MoE) economics",
+            "Distillation for smaller serving models",
+            "Grouped Query Attention (GQA)",
+            "Model routing vs model compression",
+            "Unit economics and cost per successful task",
+            "Cost dashboards and budget alerts"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 40: Architecture-Level Optimization — Flash Attention, MoE, Distillation & GQA establishes why Flash Attention memory/latency gains and Mixture of Experts (MoE) economics matter in real professional work.",
+            "practicalConnection": "Architecture choices like Flash Attention, MoE, distillation and GQA shift the cost-performance frontier.",
+            "applications": [
+              "Flash Attention memory/latency gains in production or applied projects",
+              "Mixture of Experts (MoE) economics in production or applied projects",
+              "Distillation for smaller serving models in production or applied projects"
+            ],
+            "outcome": "Apply Flash Attention, MoE, distillation and GQA trade-offs to reduce unit AI cost."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m14-i04-assignment-15-cost-optimization-fine-tuning-inference-optimizati",
+          "orderIndex": 4,
+          "itemType": "assignment",
+          "title": "Assignment 15: Cost Optimization & Fine-Tuning/Inference Optimization Analysis",
+          "targetDurationMinutes": 30,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Analyze a production AI workload and propose cost reductions across the 7 levers: caching/routing, RAG vs fine-tuning, LoRA/QLoRA training, quantization, batching, speculative decoding, distillation/MoE/GQA. Include cost model, quality risks and staged rollout.",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "Analyze a production AI workload and propose cost reductions across the 7 levers: caching/routing, RAG vs fine-tuning, LoRA/QLoRA training, quantization, batching, speculative decoding, distillation/MoE/GQA. Include cost model, quality risks and staged rollout.",
+            "rubric": [
+              {
+                "criterion": "Cost baseline and lever quantification",
+                "points": 25
+              },
+              {
+                "criterion": "Fine-tuning/inference optimization choices",
+                "points": 25
+              },
+              {
+                "criterion": "Quality/latency trade-off analysis",
+                "points": 25
+              },
+              {
+                "criterion": "Staged rollout and savings forecast",
+                "points": 25
+              }
+            ]
+          }
+        },
+        {
+          "key": "m14-i05-module-14-quiz-cost-optimization-fine-tuning-infrastructure-infe",
+          "orderIndex": 5,
+          "itemType": "quiz",
+          "title": "Module 14 Quiz: Cost Optimization, Fine-Tuning Infrastructure & Inference Optimization (90% Gate)",
+          "targetDurationMinutes": 20,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m14-i06-project-05-end-to-end-observability-eval-gate-cost-optimized-inf",
+          "orderIndex": 6,
+          "itemType": "project",
+          "title": "Project 05: End-to-End Observability, Eval Gate & Cost-Optimized Inference Pipeline",
+          "targetDurationMinutes": 90,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Design and prototype an AI platform pipeline combining OpenTelemetry observability, automated eval/regression gates, prompt versioning, router/caching and cost-optimized inference (quantization/batching/speculative or architecture choices). Deliver architecture, metrics dashboard plan, cost model and implementation evidence.",
+          "pluginData": null,
+          "assignment": {
+            "type": "module_project",
+            "prompt": "Design and prototype an AI platform pipeline combining OpenTelemetry observability, automated eval/regression gates, prompt versioning, router/caching and cost-optimized inference (quantization/batching/speculative or architecture choices). Deliver architecture, metrics dashboard plan, cost model and implementation evidence.",
+            "rubric": [
+              {
+                "criterion": "Observability and eval-gate integration",
+                "points": 25
+              },
+              {
+                "criterion": "Prompt/model lifecycle and rollback",
+                "points": 25
+              },
+              {
+                "criterion": "Inference cost/latency optimization",
+                "points": 25
+              },
+              {
+                "criterion": "Metrics, cost model and operational runbook",
+                "points": 25
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "orderIndex": 15,
+      "title": "Module 15: The 8-Step AI System Design Interview Framework & Real-World Case Studies",
+      "mission": "Mission 05 — Observability, Evals, Cost/Inference Optimization & Interview Mastery",
+      "isCareerPrep": false,
+      "learningObjectives": [
+        "Apply the 8-step AI system design framework to interview and architecture questions.",
+        "Analyze real-world AI systems and defend a full production platform design."
+      ],
+      "items": [
+        {
+          "key": "m15-i01-class-41-the-8-step-ai-system-design-interview-framework",
+          "orderIndex": 1,
+          "itemType": "class",
+          "title": "Class 41: The 8-Step AI System Design Interview Framework",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Step 1: Requirements and constraints",
+            "Step 2: AI objective and success metrics",
+            "Step 3: Data preparation and retrieval",
+            "Step 4: High-level architecture",
+            "Step 5: Model selection and prompting",
+            "Step 6: Evaluation strategy",
+            "Step 7: Deployment and serving",
+            "Step 8: Monitoring, cost and iterations"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 41: The 8-Step AI System Design Interview Framework establishes why Step 1: Requirements and constraints and Step 2: AI objective and success metrics matter in real professional work.",
+            "practicalConnection": "A repeatable 8-step framework keeps whiteboard interviews and architecture reviews structured under pressure.",
+            "applications": [
+              "Step 1: Requirements and constraints in production or applied projects",
+              "Step 2: AI objective and success metrics in production or applied projects",
+              "Step 3: Data preparation and retrieval in production or applied projects"
+            ],
+            "outcome": "Drive an AI system design problem through all eight framework steps with clear trade-offs."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m15-i02-class-42-real-world-case-studies-claude-code-cursor-10k-call-voi",
+          "orderIndex": 2,
+          "itemType": "class",
+          "title": "Class 42: Real-World Case Studies — Claude Code, Cursor & 10k-Call Voice Agent + Top 12 Scenarios",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Case study: Claude Code architecture",
+            "Case study: Cursor architecture",
+            "Case study: 10k-call real-time voice agent",
+            "Top 12 AI system design interview scenarios",
+            "Whiteboard communication and assumption setting",
+            "Bottleneck diagnosis and trade-off defense",
+            "Closing questions and next-step architecture review"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 42: Real-World Case Studies — Claude Code, Cursor & 10k-Call Voice Agent + Top 12 Scenarios establishes why Case study: Claude Code architecture and Case study: Cursor architecture matter in real professional work.",
+            "practicalConnection": "Studying production systems and rehearsing common scenarios builds pattern recognition for AI system design interviews.",
+            "applications": [
+              "Case study: Claude Code architecture in production or applied projects",
+              "Case study: Cursor architecture in production or applied projects",
+              "Case study: 10k-call real-time voice agent in production or applied projects"
+            ],
+            "outcome": "Analyze real-world AI architectures and defend system designs across top interview scenarios."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m15-i03-assignment-16-8-step-ai-system-design-mock-interview-blueprint-c",
+          "orderIndex": 3,
+          "itemType": "assignment",
+          "title": "Assignment 16: 8-Step AI System Design Mock Interview Blueprint & Case Study",
+          "targetDurationMinutes": 30,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Pick an AI system design scenario and produce a complete 8-step blueprint: requirements, AI objective, data pipeline, architecture diagram, model/prompting choices, eval plan, deployment/serving topology, monitoring/cost model and failure analysis. Include a 10-minute whiteboard script.",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "Pick an AI system design scenario and produce a complete 8-step blueprint: requirements, AI objective, data pipeline, architecture diagram, model/prompting choices, eval plan, deployment/serving topology, monitoring/cost model and failure analysis. Include a 10-minute whiteboard script.",
+            "rubric": [
+              {
+                "criterion": "Framework completeness across all 8 steps",
+                "points": 25
+              },
+              {
+                "criterion": "Architecture and serving trade-off depth",
+                "points": 25
+              },
+              {
+                "criterion": "Eval, monitoring and cost rigor",
+                "points": 25
+              },
+              {
+                "criterion": "Whiteboard narrative and defense readiness",
+                "points": 25
+              }
+            ]
+          }
+        },
+        {
+          "key": "m15-i04-module-15-final-mastery-quiz-90-gate",
+          "orderIndex": 4,
+          "itemType": "quiz",
+          "title": "Module 15 Final Mastery Quiz (90% Gate)",
+          "targetDurationMinutes": 20,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m15-i05-project-06-full-scale-production-ai-platform-architecture-refere",
+          "orderIndex": 5,
+          "itemType": "capstone",
+          "title": "Project 06: Full-Scale Production AI Platform Architecture & Reference Implementation",
+          "targetDurationMinutes": 120,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Deliver a complete production AI platform architecture and reference implementation blueprint combining inference cluster design, multi-layer caching/routing, hybrid RAG, multi-agent MCP/A2A, multimodal/voice support, guardrails/compliance, observability/evals and cost optimization. Include architecture diagrams, capacity/cost model, threat model, SLOs, reference code and defense materials.",
+          "pluginData": null,
+          "assignment": {
+            "type": "final_capstone",
+            "prompt": "Deliver a complete production AI platform architecture and reference implementation blueprint combining inference cluster design, multi-layer caching/routing, hybrid RAG, multi-agent MCP/A2A, multimodal/voice support, guardrails/compliance, observability/evals and cost optimization. Include architecture diagrams, capacity/cost model, threat model, SLOs, reference code and defense materials.",
+            "rubric": [
+              {
+                "criterion": "End-to-end architecture across serving, RAG, agents and voice",
+                "points": 20
+              },
+              {
+                "criterion": "Security, privacy and guardrail design",
+                "points": 20
+              },
+              {
+                "criterion": "Observability, evals and SLO strategy",
+                "points": 20
+              },
+              {
+                "criterion": "Capacity, cost and scaling calculations",
+                "points": 20
+              },
+              {
+                "criterion": "Reference implementation, demo and architecture defense",
+                "points": 20
+              }
+            ]
+          }
+        },
+        {
+          "key": "m15-i06-professor-tou-live-ai-system-design-whiteboard-architecture-mock",
+          "orderIndex": 6,
+          "itemType": "mock_interview",
+          "title": "Professor Tou Live AI System Design Whiteboard & Architecture Mock Interview",
+          "targetDurationMinutes": 30,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Complete a live whiteboard and architecture mock interview with Professor Tou: clarify requirements, set assumptions, design inference/caching/RAG/agent/voice components, estimate capacity and cost, define evals/observability and defend trade-offs under follow-up questions.",
+          "pluginData": null,
+          "assignment": null
+        }
+      ]
+    }
+  ]
+}

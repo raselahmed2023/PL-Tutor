@@ -1,0 +1,269 @@
+{
+  "courseCode": "PL-FSAI-201",
+  "items": [
+    {
+      "itemKey": "m01-i01-class-01-typescript-architecture-async-patterns",
+      "moduleOrder": 1,
+      "itemOrder": 1,
+      "title": "Class 01: TypeScript Architecture & Async Patterns",
+      "resources": [
+        {
+          "title": "The TypeScript Handbook: Everyday Types & Generics",
+          "url": "https://www.typescriptlang.org/docs/handbook/intro.html",
+          "source": "TypeScript Handbook",
+          "summary": "Official TypeScript handbook explaining type inference, narrowing, generics, and type-safe APIs.",
+          "type": "docs"
+        },
+        {
+          "title": "JavaScript Reference & Asynchronous Programming",
+          "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript",
+          "source": "MDN Web Docs",
+          "summary": "Authoritative reference for modern JavaScript semantics, closures, promises, and execution context.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m01-i02-conceptual-deep-dive-designing-typed-service-boundaries",
+      "moduleOrder": 1,
+      "itemOrder": 2,
+      "title": "Conceptual Deep Dive: Designing Typed Service Boundaries",
+      "resources": [
+        {
+          "title": "The TypeScript Handbook: Everyday Types & Generics",
+          "url": "https://www.typescriptlang.org/docs/handbook/intro.html",
+          "source": "TypeScript Handbook",
+          "summary": "Official TypeScript handbook explaining type inference, narrowing, generics, and type-safe APIs.",
+          "type": "docs"
+        },
+        {
+          "title": "Node.js Learn: Event Loop & Asynchronous Backend Architecture",
+          "url": "https://nodejs.org/en/learn/asynchronous-work/event-loop-timers-and-nexttick",
+          "source": "Node.js Docs",
+          "summary": "Canonical guide to how libuv, timers, promises, and non-blocking I/O work inside Node.js.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m02-i01-class-02-express-apis-validation-error-contracts",
+      "moduleOrder": 2,
+      "itemOrder": 1,
+      "title": "Class 02: Express APIs, Validation & Error Contracts",
+      "resources": [
+        {
+          "title": "Node.js Learn: Event Loop & Asynchronous Backend Architecture",
+          "url": "https://nodejs.org/en/learn/asynchronous-work/event-loop-timers-and-nexttick",
+          "source": "Node.js Docs",
+          "summary": "Canonical guide to how libuv, timers, promises, and non-blocking I/O work inside Node.js.",
+          "type": "docs"
+        },
+        {
+          "title": "Next.js App Router Architecture & Server Components",
+          "url": "https://nextjs.org/docs/app",
+          "source": "Next.js Docs",
+          "summary": "Official Next.js App Router guide covering Server Components, streaming, caching, and Route Handlers.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m03-i01-class-03-relational-modeling-drizzle-migrations",
+      "moduleOrder": 3,
+      "itemOrder": 1,
+      "title": "Class 03: Relational Modeling & Drizzle Migrations",
+      "resources": [
+        {
+          "title": "PostgreSQL Official Tutorial & SQL Query Guide",
+          "url": "https://www.postgresql.org/docs/current/queries.html",
+          "source": "PostgreSQL Docs",
+          "summary": "Official PostgreSQL reference on joins, grouping, filtering, subqueries, and relational design.",
+          "type": "docs"
+        },
+        {
+          "title": "Drizzle ORM: Type-Safe PostgreSQL Queries & Migrations",
+          "url": "https://orm.drizzle.team/docs/overview",
+          "source": "Drizzle Docs",
+          "summary": "Official guide for SQL-first schema modeling, prepared statements, and Drizzle Kit migrations.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m03-i02-class-04-transactions-indexes-query-tuning",
+      "moduleOrder": 3,
+      "itemOrder": 2,
+      "title": "Class 04: Transactions, Indexes & Query Tuning",
+      "resources": [
+        {
+          "title": "PostgreSQL Official Tutorial & SQL Query Guide",
+          "url": "https://www.postgresql.org/docs/current/queries.html",
+          "source": "PostgreSQL Docs",
+          "summary": "Official PostgreSQL reference on joins, grouping, filtering, subqueries, and relational design.",
+          "type": "docs"
+        },
+        {
+          "title": "PostgreSQL Indexes, EXPLAIN & Transaction Isolation",
+          "url": "https://www.postgresql.org/docs/current/indexes.html",
+          "source": "PostgreSQL Docs",
+          "summary": "Deep official documentation on B-tree/GIN index selection, query planning, and safe database concurrency.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m04-i01-class-05-sessions-oauth-tenant-isolation",
+      "moduleOrder": 4,
+      "itemOrder": 1,
+      "title": "Class 05: Sessions, OAuth & Tenant Isolation",
+      "resources": [
+        {
+          "title": "OWASP Top 10 & Application Security Cheat Sheet Series",
+          "url": "https://owasp.org/www-project-top-ten/",
+          "source": "OWASP",
+          "summary": "Industry-standard taxonomy and defensive engineering patterns for broken access control, injection, and auth flaws.",
+          "type": "guide"
+        },
+        {
+          "title": "Node.js Learn: Event Loop & Asynchronous Backend Architecture",
+          "url": "https://nodejs.org/en/learn/asynchronous-work/event-loop-timers-and-nexttick",
+          "source": "Node.js Docs",
+          "summary": "Canonical guide to how libuv, timers, promises, and non-blocking I/O work inside Node.js.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m05-i01-class-06-next-js-app-router-streaming-ui",
+      "moduleOrder": 5,
+      "itemOrder": 1,
+      "title": "Class 06: Next.js App Router & Streaming UI",
+      "resources": [
+        {
+          "title": "Next.js App Router Architecture & Server Components",
+          "url": "https://nextjs.org/docs/app",
+          "source": "Next.js Docs",
+          "summary": "Official Next.js App Router guide covering Server Components, streaming, caching, and Route Handlers.",
+          "type": "docs"
+        },
+        {
+          "title": "React Learn: Thinking in React & State Architecture",
+          "url": "https://react.dev/learn",
+          "source": "React Docs",
+          "summary": "Interactive React documentation on component composition, state synchronization, and effect lifecycle.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m05-i02-conceptual-deep-dive-designing-rag-pipelines-tool-calling",
+      "moduleOrder": 5,
+      "itemOrder": 2,
+      "title": "Conceptual Deep Dive: Designing RAG Pipelines & Tool Calling",
+      "resources": [
+        {
+          "title": "Anthropic Guide: Building Effective AI Agents & Workflows",
+          "url": "https://www.anthropic.com/engineering/building-effective-agents",
+          "source": "Anthropic Engineering",
+          "summary": "Production engineering patterns comparing deterministic workflows, routing, tool use, and autonomous agents.",
+          "type": "blog"
+        },
+        {
+          "title": "pgvector: Open-Source Vector Similarity Search for PostgreSQL",
+          "url": "https://github.com/pgvector/pgvector",
+          "source": "pgvector",
+          "summary": "Technical reference covering HNSW vs IVFFlat indexing, distance operators, and hybrid SQL vector retrieval.",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m05-i03-class-07-ai-sdk-integration-with-byok-failover",
+      "moduleOrder": 5,
+      "itemOrder": 3,
+      "title": "Class 07: AI SDK Integration with BYOK Failover",
+      "resources": [
+        {
+          "title": "Vercel AI SDK: Streaming Text, Tools & Structured Objects",
+          "url": "https://ai-sdk.dev/docs/introduction",
+          "source": "Vercel AI SDK",
+          "summary": "Official TypeScript SDK guide for streaming LLM responses, typed tool invocation, and multi-provider adapters.",
+          "type": "docs"
+        },
+        {
+          "title": "React Learn: Thinking in React & State Architecture",
+          "url": "https://react.dev/learn",
+          "source": "React Docs",
+          "summary": "Interactive React documentation on component composition, state synchronization, and effect lifecycle.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m06-i01-class-08-docker-nginx-ci-cd-observability",
+      "moduleOrder": 6,
+      "itemOrder": 1,
+      "title": "Class 08: Docker, NGINX, CI/CD & Observability",
+      "resources": [
+        {
+          "title": "Docker Get Started: Containers, Images & Compose",
+          "url": "https://docs.docker.com/get-started/",
+          "source": "Docker Docs",
+          "summary": "Official guide to reproducible container builds, multi-service Compose stacks, and runtime isolation.",
+          "type": "docs"
+        },
+        {
+          "title": "GitHub Actions Documentation & CI/CD Workflows",
+          "url": "https://docs.github.com/en/actions",
+          "source": "GitHub Docs",
+          "summary": "Official manual for automated testing, build pipelines, secrets management, and continuous deployment.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m07-i01-bonus-class-system-design-for-ai-products",
+      "moduleOrder": 7,
+      "itemOrder": 1,
+      "title": "Bonus Class: System Design for AI Products",
+      "resources": [
+        {
+          "title": "Patterns of Distributed Systems & Software Architecture",
+          "url": "https://martinfowler.com/articles/patterns-of-distributed-systems/",
+          "source": "Martin Fowler",
+          "summary": "Authoritative engineering series explaining replication logs, heartbeats, partitioning, caching, and fault tolerance.",
+          "type": "blog"
+        },
+        {
+          "title": "Next.js App Router Architecture & Server Components",
+          "url": "https://nextjs.org/docs/app",
+          "source": "Next.js Docs",
+          "summary": "Official Next.js App Router guide covering Server Components, streaming, caching, and Route Handlers.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m07-i02-bonus-class-testing-strategy-quality-gates",
+      "moduleOrder": 7,
+      "itemOrder": 2,
+      "title": "Bonus Class: Testing Strategy & Quality Gates",
+      "resources": [
+        {
+          "title": "GitHub Actions Documentation & CI/CD Workflows",
+          "url": "https://docs.github.com/en/actions",
+          "source": "GitHub Docs",
+          "summary": "Official manual for automated testing, build pipelines, secrets management, and continuous deployment.",
+          "type": "docs"
+        },
+        {
+          "title": "Anthropic Guide: Building Effective AI Agents & Workflows",
+          "url": "https://www.anthropic.com/engineering/building-effective-agents",
+          "source": "Anthropic Engineering",
+          "summary": "Production engineering patterns comparing deterministic workflows, routing, tool use, and autonomous agents.",
+          "type": "blog"
+        }
+      ]
+    }
+  ]
+}

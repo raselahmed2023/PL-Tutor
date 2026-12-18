@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { EnrollButton } from "@/components/courses/EnrollButton";
 import { InteractiveRoadmapCanvas } from "@/components/roadmap/InteractiveRoadmapCanvas";
 import { RoadmapShowcase } from "@/components/roadmap/RoadmapShowcase";
 import styles from "@/components/roadmap/roadmap.module.css";
@@ -55,6 +56,14 @@ export default async function RoadmapPage({ params }: PageProps<"/roadmap/[slug]
             {course.total_hours} {course.total_hours === 1 ? "hour" : "hours"}
           </li>
         </ul>
+        <div className="mt-5 flex flex-wrap items-center gap-3">
+          <EnrollButton
+            slug={course.slug}
+            enrolled={enrolled}
+            slotsFull={slotsFull}
+            enrolledLabel="Continue in Workspace ↗"
+          />
+        </div>
       </header>
       {SHOWCASE_CODES.includes(course.code) ? (
         <RoadmapShowcase roadmap={roadmap} enrolled={enrolled} slotsFull={slotsFull} />

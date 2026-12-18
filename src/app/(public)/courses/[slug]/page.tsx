@@ -36,7 +36,7 @@ export default async function CourseDetailPage({ params }: PageProps<"/courses/[
           <li>{course.total_hours} {course.total_hours === 1 ? "hour" : "hours"}</li>
         </ul>
         <div className="mt-5 flex flex-wrap items-center gap-3">
-          {full ? <Link href="/dashboard">Manage your three active courses</Link> : <EnrollButton slug={course.slug} />}
+          <EnrollButton slug={course.slug} slotsFull={Boolean(full)} />
           <Link href={`/roadmap/${encodeURIComponent(course.slug)}`} className="text-sm text-zinc-400 underline underline-offset-4 hover:text-zinc-200">
             Open roadmap view
           </Link>

@@ -4,7 +4,7 @@ import { assignments, classVideos, courses, db, missions, moduleItems, modules, 
 import { validQuiz, validRubric } from "@/lib/assessment-quality";
 import { courseBranchTracks, isBranchTrack } from "@/lib/tracks";
 import { auditYouTubeVideos } from "./youtube-sourcer";
-import { distinctSegment, hasRegionLimits, hasVerifiedVideo, matchesTeachingAudio } from "./video-verification";
+import { distinctSegment, hasRegionLimits, hasVerifiedVideo, matchesTeachingAudio, MAX_CLASS_VIDEO_SECONDS, MIN_CLASS_VIDEO_SECONDS } from "./video-verification";
 
 export { validQuiz, validRubric };
 
@@ -12,12 +12,12 @@ export function curriculumRevision(content: unknown) {
   return createHash("sha256").update(JSON.stringify(content)).digest("hex");
 }
 
-export function validPlaylist(minutes: number, seconds: number, count: number, conceptual = false) {
+export function validPlaylist(minutes: number, seconds: number, count: number, _conceptual = false) {
+  void _conceptual;
   if (!Number.isFinite(minutes) || minutes < 1 || count < 1 || count > 6) return false;
-  if (!conceptual && minutes >= 90 && minutes <= 120) {
-    return (count === 1 || count >= 3) && seconds >= 5400 && seconds <= 7200;
-  }
-  return seconds >= minutes * 60 * 0.8 && seconds <= minutes * 60 * 1.15;
+  return Number.isFinite(seconds)
+    && seconds >= MIN_CLASS_VIDEO_SECONDS
+    && seconds <= MAX_CLASS_VIDEO_SECONDS * count;
 }
 
 export const assignmentKinds = {

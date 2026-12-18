@@ -1,0 +1,1179 @@
+{
+  "schemaVersion": 1,
+  "code": "PL-CSF-101",
+  "slug": "cs-foundation-c-cpp-dsa",
+  "category": "Science",
+  "title": "CS Foundation Track: C, C++, Data Structures & Algorithms",
+  "summary": "A 17-week core CS foundation in C, C++, data structures and algorithms with 10 assignments, visualizers, LeetCode practice, two module projects, and a graph/DP capstone.",
+  "language": "English",
+  "totalHours": 72,
+  "isPublished": false,
+  "hasDualTrack": false,
+  "maxPlaybackSpeed": 2,
+  "dripHourLocal": 21,
+  "enabledPlugins": [
+    "dsa_visualizer",
+    "leetcode",
+    "monaco"
+  ],
+  "roadmapMetadata": {
+    "video_sourcing_policy": "quality-first-hi-en-bn"
+  },
+  "missions": [
+    {
+      "title": "Milestone 01 — Introduction to C Programming (5 Weeks, 3 Assignments)",
+      "trackKey": "shared",
+      "isBonusReward": false
+    },
+    {
+      "title": "Milestone 02 — Introduction to C++ for DSA (2 Weeks, 1 Assignment)",
+      "trackKey": "shared",
+      "isBonusReward": false
+    },
+    {
+      "title": "Milestone 03 — Introduction to Data Structures (6 Weeks, 4 Assignments)",
+      "trackKey": "shared",
+      "isBonusReward": false
+    },
+    {
+      "title": "Milestone 04 — Introduction to Algorithms (4 Weeks, 2 Assignments)",
+      "trackKey": "shared",
+      "isBonusReward": false
+    },
+    {
+      "title": "Bonus Week — Advanced Algorithms",
+      "trackKey": "bonus",
+      "isBonusReward": true
+    }
+  ],
+  "modules": [
+    {
+      "orderIndex": 1,
+      "title": "Introduction to C Programming",
+      "mission": "Milestone 01 — Introduction to C Programming (5 Weeks, 3 Assignments)",
+      "isCareerPrep": false,
+      "learningObjectives": [
+        "Write clean C programs using control flow, arrays, strings, functions, pointers and recursion.",
+        "Implement pointer-safe array, matrix and CLI-based record solutions."
+      ],
+      "items": [
+        {
+          "key": "m01-i01-week-01-c-programming-basic-syntax-variables-data-types-operator",
+          "orderIndex": 1,
+          "itemType": "class",
+          "title": "Week 01: C Programming Basic Syntax, Variables, Data Types, Operators, Conditional Statement and Loop",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "C program structure, compilation & execution",
+            "Variables, constants & primitive data types",
+            "Operators, precedence & type conversions",
+            "printf and scanf input-output formatting",
+            "if, else-if & switch conditional statements",
+            "for, while & do-while loops",
+            "Nested loops & iteration patterns",
+            "Debugging common C syntax and logic errors"
+          ],
+          "learningInsights": {
+            "whyLearn": "Week 01: C Programming Basic Syntax, Variables, Data Types, Operators, Conditional Statement and Loop establishes why C program structure, compilation & execution and Variables, constants & primitive data types matter in real professional work.",
+            "practicalConnection": "C control flow and data types underpin every later pointer, array and data structure exercise.",
+            "applications": [
+              "C program structure, compilation & execution in production or applied projects",
+              "Variables, constants & primitive data types in production or applied projects",
+              "Operators, precedence & type conversions in production or applied projects"
+            ],
+            "outcome": "Write, compile and debug C programs using variables, conditionals and loops."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m01-i02-assignment-01-control-flow-loops-number-pattern-problem-set-in-c",
+          "orderIndex": 2,
+          "itemType": "assignment",
+          "title": "Assignment 01: Control Flow, Loops & Number Pattern Problem Set in C",
+          "targetDurationMinutes": 30,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Solve a graded set of C control-flow problems: decision trees, loop-based number patterns, prime/factor checks and iterative sums. Submit your C source files, sample outputs and complexity notes.",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "Solve a graded set of C control-flow problems: decision trees, loop-based number patterns, prime/factor checks and iterative sums. Submit your C source files, sample outputs and complexity notes.",
+            "rubric": [
+              {
+                "criterion": "Correct conditional and loop logic",
+                "points": 25
+              },
+              {
+                "criterion": "Number pattern accuracy",
+                "points": 25
+              },
+              {
+                "criterion": "Edge-case handling and input validation",
+                "points": 25
+              },
+              {
+                "criterion": "Clean code and output formatting",
+                "points": 25
+              }
+            ]
+          }
+        },
+        {
+          "key": "m01-i03-week-02-recap-conditional-statements-loop-and-array",
+          "orderIndex": 3,
+          "itemType": "class",
+          "title": "Week 02: Recap (Conditional Statements, Loop) and Array",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Conditional & loop recap through pattern problems",
+            "Array declaration, initialization & indexing",
+            "Array traversal & element-wise operations",
+            "Finding min/max, sum & average in arrays",
+            "Linear search & basic searching",
+            "Reversing, shifting & rotating arrays",
+            "Frequency counting with arrays",
+            "Bounds checking & off-by-one debugging"
+          ],
+          "learningInsights": {
+            "whyLearn": "Week 02: Recap (Conditional Statements, Loop) and Array establishes why Conditional & loop recap through pattern problems and Array declaration, initialization & indexing matter in real professional work.",
+            "practicalConnection": "Arrays let programs store and process collections instead of repeating variables by hand.",
+            "applications": [
+              "Conditional & loop recap through pattern problems in production or applied projects",
+              "Array declaration, initialization & indexing in production or applied projects",
+              "Array traversal & element-wise operations in production or applied projects"
+            ],
+            "outcome": "Traverse and manipulate one-dimensional arrays without out-of-bounds bugs."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m01-i04-week-03-array-and-string-operations",
+          "orderIndex": 4,
+          "itemType": "class",
+          "title": "Week 03: Array and String operations",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "1D array algorithms & prefix sums",
+            "Character arrays & null-terminated strings",
+            "String input, length & comparison functions",
+            "Copying, concatenation & reversing strings",
+            "Palindrome, anagram & frequency problems",
+            "Two-pointer string & array techniques",
+            "Substring search & counting patterns",
+            "Memory layout of arrays and C strings"
+          ],
+          "learningInsights": {
+            "whyLearn": "Week 03: Array and String operations establishes why 1D array algorithms & prefix sums and Character arrays & null-terminated strings matter in real professional work.",
+            "practicalConnection": "String processing and array scanning are the foundation of parsing, search and interview problems.",
+            "applications": [
+              "1D array algorithms & prefix sums in production or applied projects",
+              "Character arrays & null-terminated strings in production or applied projects",
+              "String input, length & comparison functions in production or applied projects"
+            ],
+            "outcome": "Implement robust C string and 1D array operations with pointer-safe loops."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m01-i05-assignment-02-1d-array-string-manipulation-lab",
+          "orderIndex": 5,
+          "itemType": "assignment",
+          "title": "Assignment 02: 1D Array & String Manipulation Lab",
+          "targetDurationMinutes": 30,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Build a C lab covering array rotation, frequency counting, string reversal, palindrome detection and substring search. Include sample inputs and edge-case tests for empty and embedded-space strings.",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "Build a C lab covering array rotation, frequency counting, string reversal, palindrome detection and substring search. Include sample inputs and edge-case tests for empty and embedded-space strings.",
+            "rubric": [
+              {
+                "criterion": "Array manipulation correctness",
+                "points": 25
+              },
+              {
+                "criterion": "String function safety and null termination",
+                "points": 25
+              },
+              {
+                "criterion": "Two-pointer/algorithmic efficiency",
+                "points": 25
+              },
+              {
+                "criterion": "Test coverage and readable code",
+                "points": 25
+              }
+            ]
+          }
+        },
+        {
+          "key": "m01-i06-week-04-nested-loop-recap-function-pointer",
+          "orderIndex": 6,
+          "itemType": "class",
+          "title": "Week 04: Nested loop recap, Function & Pointer",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Nested loop patterns & matrix-style logic",
+            "Function declaration, definition & prototypes",
+            "Parameters, return values & call by value",
+            "Call by reference with pointers",
+            "Pointer arithmetic & array-pointer relationship",
+            "Passing arrays & strings to functions",
+            "Recursion basics via function calls",
+            "Modular code organization & debugging"
+          ],
+          "learningInsights": {
+            "whyLearn": "Week 04: Nested loop recap, Function & Pointer establishes why Nested loop patterns & matrix-style logic and Function declaration, definition & prototypes matter in real professional work.",
+            "practicalConnection": "Functions and pointers turn large programs into reusable, memory-aware modules.",
+            "applications": [
+              "Nested loop patterns & matrix-style logic in production or applied projects",
+              "Function declaration, definition & prototypes in production or applied projects",
+              "Parameters, return values & call by value in production or applied projects"
+            ],
+            "outcome": "Decompose programs into functions and use pointers to modify caller data safely."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m01-i07-week-05-2d-array-and-recursion",
+          "orderIndex": 7,
+          "itemType": "class",
+          "title": "Week 05: 2D array and Recursion",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "2D array declaration, traversal & row/column operations",
+            "Matrix addition, multiplication & transpose",
+            "Matrix search & boundary traversal",
+            "Recursion base cases & call stack",
+            "Factorial, Fibonacci & power recursion",
+            "Recursive array & string problems",
+            "Recursion vs iteration trade-offs",
+            "Memoization intuition & stack overflow risks"
+          ],
+          "learningInsights": {
+            "whyLearn": "Week 05: 2D array and Recursion establishes why 2D array declaration, traversal & row/column operations and Matrix addition, multiplication & transpose matter in real professional work.",
+            "practicalConnection": "2D arrays and recursion unlock matrices, backtracking and tree/graph thinking.",
+            "applications": [
+              "2D array declaration, traversal & row/column operations in production or applied projects",
+              "Matrix addition, multiplication & transpose in production or applied projects",
+              "Matrix search & boundary traversal in production or applied projects"
+            ],
+            "outcome": "Implement matrix operations and recursive solutions with safe base cases."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m01-i08-assignment-03-functions-pointers-2d-matrix-recursion-problem-set",
+          "orderIndex": 8,
+          "itemType": "assignment",
+          "title": "Assignment 03: Functions, Pointers, 2D Matrix & Recursion Problem Set",
+          "targetDurationMinutes": 30,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Complete a C problem set covering pointer-based swaps, function decomposition, matrix multiplication/transpose and recursive solutions for factorial, Fibonacci and array problems. Submit source code, test outputs and short recursion call-stack notes.",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "Complete a C problem set covering pointer-based swaps, function decomposition, matrix multiplication/transpose and recursive solutions for factorial, Fibonacci and array problems. Submit source code, test outputs and short recursion call-stack notes.",
+            "rubric": [
+              {
+                "criterion": "Pointer and function correctness",
+                "points": 25
+              },
+              {
+                "criterion": "Matrix operation accuracy",
+                "points": 25
+              },
+              {
+                "criterion": "Recursion base case and stack safety",
+                "points": 25
+              },
+              {
+                "criterion": "Modular structure and test evidence",
+                "points": 25
+              }
+            ]
+          }
+        },
+        {
+          "key": "m01-i09-milestone-01-quiz-introduction-to-c-programming",
+          "orderIndex": 9,
+          "itemType": "quiz",
+          "title": "Milestone 01 Quiz: Introduction to C Programming",
+          "targetDurationMinutes": 20,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m01-i10-project-01-cli-student-record-matrix-engine-in-c",
+          "orderIndex": 10,
+          "itemType": "project",
+          "title": "Project 01: CLI Student Record & Matrix Engine in C",
+          "targetDurationMinutes": 90,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Build a command-line C application that stores and searches student records using arrays/structs, computes grade summaries and performs 2D matrix operations. Add input validation, menu-driven flow and a README. Submit source files, README and sample run transcript.",
+          "pluginData": null,
+          "assignment": {
+            "type": "module_project",
+            "prompt": "Build a command-line C application that stores and searches student records using arrays/structs, computes grade summaries and performs 2D matrix operations. Add input validation, menu-driven flow and a README. Submit source files, README and sample run transcript.",
+            "rubric": [
+              {
+                "criterion": "Correct C data modeling and memory handling",
+                "points": 25
+              },
+              {
+                "criterion": "Student record and matrix feature completeness",
+                "points": 25
+              },
+              {
+                "criterion": "Input validation and edge-case behavior",
+                "points": 25
+              },
+              {
+                "criterion": "Clean build, README and demo evidence",
+                "points": 25
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "orderIndex": 2,
+      "title": "Introduction to C++ for DSA",
+      "mission": "Milestone 02 — Introduction to C++ for DSA (2 Weeks, 1 Assignment)",
+      "isCareerPrep": false,
+      "learningObjectives": [
+        "Use C++ memory management, classes and standard strings for data structure work.",
+        "Compare and sort custom objects with overloaded operators and comparators."
+      ],
+      "items": [
+        {
+          "key": "m02-i01-week-01-introduction-to-cpp-dynamic-memory-allocation",
+          "orderIndex": 1,
+          "itemType": "class",
+          "title": "Week 01: Introduction to C++, Dynamic Memory Allocation",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "C++ toolchain, iostream & namespaces",
+            "References vs pointers & const correctness",
+            "new/delete, heap vs stack memory",
+            "Dynamic arrays & resizing strategies",
+            "Memory leaks, dangling pointers & smart pointers",
+            "Structs, enums & type aliases",
+            "Compilation, headers & multi-file structure",
+            "C++ I/O, strings & basic STL familiarity"
+          ],
+          "learningInsights": {
+            "whyLearn": "Week 01: Introduction to C++, Dynamic Memory Allocation establishes why C++ toolchain, iostream & namespaces and References vs pointers & const correctness matter in real professional work.",
+            "practicalConnection": "Contest and interview DSA in C++ relies on safe dynamic allocation and predictable memory ownership.",
+            "applications": [
+              "C++ toolchain, iostream & namespaces in production or applied projects",
+              "References vs pointers & const correctness in production or applied projects",
+              "new/delete, heap vs stack memory in production or applied projects"
+            ],
+            "outcome": "Allocate, resize and release dynamic memory without leaks or dangling pointers."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m02-i02-week-02-string-class-objects",
+          "orderIndex": 2,
+          "itemType": "class",
+          "title": "Week 02: String, Class & Objects",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "std::string operations & manipulation",
+            "Classes, objects & constructors",
+            "Encapsulation, access modifiers & getters/setters",
+            "Operator overloading & friend functions",
+            "Copy constructors & assignment semantics",
+            "Inheritance & polymorphism basics",
+            "Templates & generic comparators",
+            "Sorting objects with custom comparators"
+          ],
+          "learningInsights": {
+            "whyLearn": "Week 02: String, Class & Objects establishes why std::string operations & manipulation and Classes, objects & constructors matter in real professional work.",
+            "practicalConnection": "STL strings, classes and comparators are the building blocks of reusable DSA libraries.",
+            "applications": [
+              "std::string operations & manipulation in production or applied projects",
+              "Classes, objects & constructors in production or applied projects",
+              "Encapsulation, access modifiers & getters/setters in production or applied projects"
+            ],
+            "outcome": "Design C++ classes and custom comparators for sortable, reusable data structures."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m02-i03-assignment-04-dynamic-memory-allocation-oop-student-sorter-custo",
+          "orderIndex": 3,
+          "itemType": "assignment",
+          "title": "Assignment 04: Dynamic Memory Allocation, OOP Student Sorter & Custom Comparator Lab in C++",
+          "targetDurationMinutes": 30,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Implement a C++ Student class with encapsulated fields, dynamic array storage and multiple sorting strategies using operator overloading and custom comparators. Verify with copy/move and edge-case tests.",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "Implement a C++ Student class with encapsulated fields, dynamic array storage and multiple sorting strategies using operator overloading and custom comparators. Verify with copy/move and edge-case tests.",
+            "rubric": [
+              {
+                "criterion": "Dynamic memory ownership and leak safety",
+                "points": 25
+              },
+              {
+                "criterion": "OOP encapsulation and constructor correctness",
+                "points": 25
+              },
+              {
+                "criterion": "Sorting and comparator correctness",
+                "points": 25
+              },
+              {
+                "criterion": "Edge-case tests and clean compilation",
+                "points": 25
+              }
+            ]
+          }
+        },
+        {
+          "key": "m02-i04-milestone-02-quiz-introduction-to-cpp-for-dsa",
+          "orderIndex": 4,
+          "itemType": "quiz",
+          "title": "Milestone 02 Quiz: Introduction to C++ for DSA",
+          "targetDurationMinutes": 20,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        }
+      ]
+    },
+    {
+      "orderIndex": 3,
+      "title": "Introduction to Data Structures",
+      "mission": "Milestone 03 — Introduction to Data Structures (6 Weeks, 4 Assignments)",
+      "isCareerPrep": false,
+      "learningObjectives": [
+        "Implement linear and hierarchical data structures from scratch and with STL.",
+        "Analyze operations with Big-O and choose the right container."
+      ],
+      "items": [
+        {
+          "key": "m03-i01-week-01-complexity-vector-binary-search",
+          "orderIndex": 1,
+          "itemType": "class",
+          "title": "Week 01: Complexity, Vector & Binary Search",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Time & space complexity, Big-O analysis",
+            "Asymptotic best/average/worst case",
+            "std::vector operations, capacity & amortized cost",
+            "Dynamic array vs vector trade-offs",
+            "Binary search on sorted arrays",
+            "Lower bound, upper bound & search variants",
+            "Binary search on answer patterns",
+            "Prefix sums & range query basics"
+          ],
+          "learningInsights": {
+            "whyLearn": "Week 01: Complexity, Vector & Binary Search establishes why Time & space complexity, Big-O analysis and Asymptotic best/average/worst case matter in real professional work.",
+            "practicalConnection": "Complexity thinking and binary search turn brute-force loops into efficient solutions.",
+            "applications": [
+              "Time & space complexity, Big-O analysis in production or applied projects",
+              "Asymptotic best/average/worst case in production or applied projects",
+              "std::vector operations, capacity & amortized cost in production or applied projects"
+            ],
+            "outcome": "Analyze operations in Big-O and apply vector, prefix-sum and binary-search patterns."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m03-i02-assignment-05-prefix-sum-vector-binary-search-problem-set",
+          "orderIndex": 2,
+          "itemType": "assignment",
+          "title": "Assignment 05: Prefix Sum, Vector & Binary Search Problem Set",
+          "targetDurationMinutes": 30,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Solve a set of problems on static/dynamic vectors, prefix sums, binary search bounds and binary search on answer. Submit code, complexity table and edge-case tests.",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "Solve a set of problems on static/dynamic vectors, prefix sums, binary search bounds and binary search on answer. Submit code, complexity table and edge-case tests.",
+            "rubric": [
+              {
+                "criterion": "Big-O reasoning accuracy",
+                "points": 25
+              },
+              {
+                "criterion": "Binary search boundary correctness",
+                "points": 25
+              },
+              {
+                "criterion": "Prefix sum and vector usage",
+                "points": 25
+              },
+              {
+                "criterion": "Test coverage for edge cases",
+                "points": 25
+              }
+            ]
+          }
+        },
+        {
+          "key": "m03-i03-week-02-singly-linked-list",
+          "orderIndex": 3,
+          "itemType": "class",
+          "title": "Week 02: Singly Linked List",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Node structure & pointer linking",
+            "Insertion at head, tail & position",
+            "Deletion & node memory management",
+            "Traversal, search & length calculation",
+            "Reverse a linked list iteratively",
+            "Find middle, cycle detection & fast/slow pointers",
+            "Merge two sorted linked lists",
+            "Time/space trade-offs vs arrays"
+          ],
+          "learningInsights": {
+            "whyLearn": "Week 02: Singly Linked List establishes why Node structure & pointer linking and Insertion at head, tail & position matter in real professional work.",
+            "practicalConnection": "Linked lists teach pointer manipulation and form the basis of queues, stacks and graph adjacency.",
+            "applications": [
+              "Node structure & pointer linking in production or applied projects",
+              "Insertion at head, tail & position in production or applied projects",
+              "Deletion & node memory management in production or applied projects"
+            ],
+            "outcome": "Build and manipulate singly linked lists safely with correct pointer updates."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m03-i04-week-03-stl-list-linked-list-problem-solving-midterm",
+          "orderIndex": 4,
+          "itemType": "class",
+          "title": "Week 03: STL List, Linked List Problem Solving & Midterm",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "std::list members, iterators & splice",
+            "Doubly linked list operations",
+            "LRU cache & browser history patterns",
+            "Remove duplicates & kth-node problems",
+            "Reordering & partitioning linked lists",
+            "Midterm review: arrays, vectors, linked lists",
+            "Midterm problem-solving strategies",
+            "Complexity & edge-case checking"
+          ],
+          "learningInsights": {
+            "whyLearn": "Week 03: STL List, Linked List Problem Solving & Midterm establishes why std::list members, iterators & splice and Doubly linked list operations matter in real professional work.",
+            "practicalConnection": "STL list and interview linked-list patterns mirror browser history, LRU caches and streaming buffers.",
+            "applications": [
+              "std::list members, iterators & splice in production or applied projects",
+              "Doubly linked list operations in production or applied projects",
+              "LRU cache & browser history patterns in production or applied projects"
+            ],
+            "outcome": "Solve linked-list interview problems and consolidate arrays/vectors/lists for the midterm."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m03-i05-assignment-06-singly-stl-linked-list-operations-browser-history",
+          "orderIndex": 5,
+          "itemType": "assignment",
+          "title": "Assignment 06: Singly/STL Linked List Operations & Browser History Simulator",
+          "targetDurationMinutes": 30,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Implement singly and STL linked list operations plus a browser history simulator supporting back/forward navigation and duplicate/cycle checks. Submit source, tests and a short complexity analysis.",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "Implement singly and STL linked list operations plus a browser history simulator supporting back/forward navigation and duplicate/cycle checks. Submit source, tests and a short complexity analysis.",
+            "rubric": [
+              {
+                "criterion": "Pointer and iterator correctness",
+                "points": 25
+              },
+              {
+                "criterion": "Browser history feature completeness",
+                "points": 25
+              },
+              {
+                "criterion": "Cycle and edge-case handling",
+                "points": 25
+              },
+              {
+                "criterion": "Complexity analysis and tests",
+                "points": 25
+              }
+            ]
+          }
+        },
+        {
+          "key": "m03-i06-data-structures-midterm-quiz",
+          "orderIndex": 6,
+          "itemType": "quiz",
+          "title": "Data Structures Midterm Quiz",
+          "targetDurationMinutes": 20,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        }
+      ]
+    },
+    {
+      "orderIndex": 4,
+      "title": "Stacks, Queues and Trees",
+      "mission": "Milestone 03 — Introduction to Data Structures (6 Weeks, 4 Assignments)",
+      "isCareerPrep": false,
+      "learningObjectives": [
+        "Implement and test stacks, queues, heaps and binary trees.",
+        "Compare traversal strategies and choose an appropriate container."
+      ],
+      "items": [
+        {
+          "key": "m04-i01-week-04-stack-queue",
+          "orderIndex": 1,
+          "itemType": "class",
+          "title": "Week 04: Stack & Queue",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Stack LIFO model & array/linked implementations",
+            "Balanced parentheses & bracket matching",
+            "Infix, postfix & expression evaluation",
+            "Monotonic stack & next greater element",
+            "Queue FIFO model & circular queue",
+            "Deque & sliding window maximum",
+            "STL stack/queue/deque usage",
+            "BFS queue foundation patterns"
+          ],
+          "learningInsights": {
+            "whyLearn": "Week 04: Stack & Queue establishes why Stack LIFO model & array/linked implementations and Balanced parentheses & bracket matching matter in real professional work.",
+            "practicalConnection": "Stacks and queues power parsing, undo history, scheduling and graph traversal.",
+            "applications": [
+              "Stack LIFO model & array/linked implementations in production or applied projects",
+              "Balanced parentheses & bracket matching in production or applied projects",
+              "Infix, postfix & expression evaluation in production or applied projects"
+            ],
+            "outcome": "Implement stacks, queues and deques and solve bracket and expression problems."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m04-i02-assignment-07-custom-stack-queue-engine-balanced-brackets-expres",
+          "orderIndex": 2,
+          "itemType": "assignment",
+          "title": "Assignment 07: Custom Stack/Queue Engine, Balanced Brackets & Expression Evaluator",
+          "targetDurationMinutes": 30,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Build custom stack and queue implementations plus balanced-bracket validation and a postfix expression evaluator. Include tests for empty, overflow and malformed expression cases.",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "Build custom stack and queue implementations plus balanced-bracket validation and a postfix expression evaluator. Include tests for empty, overflow and malformed expression cases.",
+            "rubric": [
+              {
+                "criterion": "Custom stack/queue implementation correctness",
+                "points": 25
+              },
+              {
+                "criterion": "Bracket and expression parsing accuracy",
+                "points": 25
+              },
+              {
+                "criterion": "Overflow/malformed edge-case handling",
+                "points": 25
+              },
+              {
+                "criterion": "Test evidence and code clarity",
+                "points": 25
+              }
+            ]
+          }
+        },
+        {
+          "key": "m04-i03-week-05-binary-tree",
+          "orderIndex": 3,
+          "itemType": "class",
+          "title": "Week 05: Binary Tree",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Tree terminology, height & node structure",
+            "Preorder, inorder & postorder traversals",
+            "Level-order BFS traversal",
+            "Iterative vs recursive traversal",
+            "Height, diameter & balanced tree checks",
+            "Root-to-leaf paths & tree views",
+            "Lowest common ancestor & ancestor checks",
+            "Binary tree construction from traversals"
+          ],
+          "learningInsights": {
+            "whyLearn": "Week 05: Binary Tree establishes why Tree terminology, height & node structure and Preorder, inorder & postorder traversals matter in real professional work.",
+            "practicalConnection": "Binary trees introduce recursive structure used in parsers, file systems and search indexes.",
+            "applications": [
+              "Tree terminology, height & node structure in production or applied projects",
+              "Preorder, inorder & postorder traversals in production or applied projects",
+              "Level-order BFS traversal in production or applied projects"
+            ],
+            "outcome": "Traverse binary trees recursively and iteratively and solve common tree interview patterns."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m04-i04-week-06-bst-heap-stl",
+          "orderIndex": 4,
+          "itemType": "class",
+          "title": "Week 06: BST, Heap & STL",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "BST search, insert & delete operations",
+            "BST validation & kth smallest element",
+            "Balanced BST concepts & rotations overview",
+            "Min-heap & max-heap representation",
+            "Heapify, push/pop & heap sort",
+            "std::priority_queue & custom comparators",
+            "std::map, set, unordered_map & unordered_set",
+            "Choosing STL container by complexity"
+          ],
+          "learningInsights": {
+            "whyLearn": "Week 06: BST, Heap & STL establishes why BST search, insert & delete operations and BST validation & kth smallest element matter in real professional work.",
+            "practicalConnection": "BSTs, heaps and STL associative containers decide lookup, priority and scheduling performance.",
+            "applications": [
+              "BST search, insert & delete operations in production or applied projects",
+              "BST validation & kth smallest element in production or applied projects",
+              "Balanced BST concepts & rotations overview in production or applied projects"
+            ],
+            "outcome": "Implement BST and heap operations and select the right STL container by complexity."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m04-i05-assignment-08-binary-tree-traversals-bst-operations-priority-que",
+          "orderIndex": 5,
+          "itemType": "assignment",
+          "title": "Assignment 08: Binary Tree Traversals, BST Operations & Priority Queue/Heap Problem Set",
+          "targetDurationMinutes": 30,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Solve tree traversal, height/diameter, BST insert/delete/validate and heap/priority-queue problems. Include iterative and recursive variants and a container-selection cheat sheet.",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "Solve tree traversal, height/diameter, BST insert/delete/validate and heap/priority-queue problems. Include iterative and recursive variants and a container-selection cheat sheet.",
+            "rubric": [
+              {
+                "criterion": "Tree traversal correctness",
+                "points": 25
+              },
+              {
+                "criterion": "BST invariant and operation correctness",
+                "points": 25
+              },
+              {
+                "criterion": "Heap/priority queue implementation",
+                "points": 25
+              },
+              {
+                "criterion": "Complexity and STL selection reasoning",
+                "points": 25
+              }
+            ]
+          }
+        },
+        {
+          "key": "m04-i06-milestone-03-quiz-introduction-to-data-structures",
+          "orderIndex": 6,
+          "itemType": "quiz",
+          "title": "Milestone 03 Quiz: Introduction to Data Structures",
+          "targetDurationMinutes": 20,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m04-i07-project-02-custom-stl-inspired-data-structures-library",
+          "orderIndex": 7,
+          "itemType": "project",
+          "title": "Project 02: Custom STL-Inspired Data Structures Library",
+          "targetDurationMinutes": 90,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Build a reusable C++ library implementing a dynamic array, linked list, stack, queue, BST, heap and hash map with clean APIs, custom comparators, tests and complexity documentation. Submit source, README and test suite.",
+          "pluginData": null,
+          "assignment": {
+            "type": "module_project",
+            "prompt": "Build a reusable C++ library implementing a dynamic array, linked list, stack, queue, BST, heap and hash map with clean APIs, custom comparators, tests and complexity documentation. Submit source, README and test suite.",
+            "rubric": [
+              {
+                "criterion": "API design and modularity",
+                "points": 25
+              },
+              {
+                "criterion": "Correctness across core data structures",
+                "points": 25
+              },
+              {
+                "criterion": "Memory safety and edge-case handling",
+                "points": 25
+              },
+              {
+                "criterion": "Test coverage and complexity documentation",
+                "points": 25
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "orderIndex": 5,
+      "title": "Introduction to Algorithms",
+      "mission": "Milestone 04 — Introduction to Algorithms (4 Weeks, 2 Assignments)",
+      "isCareerPrep": true,
+      "learningObjectives": [
+        "Model graphs and apply BFS, DFS and shortest-path algorithms.",
+        "Formulate dynamic programming states and solve optimization problems."
+      ],
+      "items": [
+        {
+          "key": "m05-i01-week-01-graph-representation-traversal",
+          "orderIndex": 1,
+          "itemType": "class",
+          "title": "Week 01: Graph Representation & Traversal",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Graph terminology, directed/undirected & weights",
+            "Adjacency matrix vs adjacency list",
+            "BFS traversal & shortest path in unweighted graphs",
+            "DFS traversal & recursion/stack",
+            "Connected components & island counting",
+            "Grid traversal & 4-direction neighbors",
+            "Topological sort & DAG basics",
+            "Graph input modeling & complexity"
+          ],
+          "learningInsights": {
+            "whyLearn": "Week 01: Graph Representation & Traversal establishes why Graph terminology, directed/undirected & weights and Adjacency matrix vs adjacency list matter in real professional work.",
+            "practicalConnection": "Graph traversal is the backbone of navigation, social networks, dependency scheduling and grid search.",
+            "applications": [
+              "Graph terminology, directed/undirected & weights in production or applied projects",
+              "Adjacency matrix vs adjacency list in production or applied projects",
+              "BFS traversal & shortest path in unweighted graphs in production or applied projects"
+            ],
+            "outcome": "Represent graphs and implement BFS/DFS across adjacency lists and grids."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m05-i02-assignment-09-grid-graph-traversal-lab-bfs-dfs-connected-compone",
+          "orderIndex": 2,
+          "itemType": "assignment",
+          "title": "Assignment 09: Grid & Graph Traversal Lab — BFS/DFS & Connected Components",
+          "targetDurationMinutes": 30,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Implement BFS and DFS over adjacency lists and 2D grids, count connected components/islands, compute unweighted shortest paths and output a topological order for a DAG. Submit source, visual traces and complexity notes.",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "Implement BFS and DFS over adjacency lists and 2D grids, count connected components/islands, compute unweighted shortest paths and output a topological order for a DAG. Submit source, visual traces and complexity notes.",
+            "rubric": [
+              {
+                "criterion": "BFS/DFS correctness on graphs and grids",
+                "points": 25
+              },
+              {
+                "criterion": "Connected components and shortest-path output",
+                "points": 25
+              },
+              {
+                "criterion": "Topological sort and cycle-aware handling",
+                "points": 25
+              },
+              {
+                "criterion": "Complexity analysis and trace evidence",
+                "points": 25
+              }
+            ]
+          }
+        },
+        {
+          "key": "m05-i03-week-02-cycle-detection-dijkstra",
+          "orderIndex": 3,
+          "itemType": "class",
+          "title": "Week 02: Cycle Detection & Dijkstra",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Cycle detection in undirected graphs",
+            "Cycle detection in directed graphs",
+            "Bipartite checking & coloring",
+            "Dijkstra algorithm with priority queue",
+            "Shortest path reconstruction & parent pointers",
+            "Weighted graph edge cases & non-negative weights",
+            "0-1 BFS and multi-source BFS",
+            "Complexity analysis of shortest-path variants"
+          ],
+          "learningInsights": {
+            "whyLearn": "Week 02: Cycle Detection & Dijkstra establishes why Cycle detection in undirected graphs and Cycle detection in directed graphs matter in real professional work.",
+            "practicalConnection": "Cycle detection prevents infinite loops and invalid plans; Dijkstra solves weighted shortest paths at scale.",
+            "applications": [
+              "Cycle detection in undirected graphs in production or applied projects",
+              "Cycle detection in directed graphs in production or applied projects",
+              "Bipartite checking & coloring in production or applied projects"
+            ],
+            "outcome": "Detect graph cycles and compute weighted shortest paths using Dijkstra with a priority queue."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m05-i04-week-03-bellman-ford-floyd-warshall-algorithm-dsu",
+          "orderIndex": 4,
+          "itemType": "class",
+          "title": "Week 03: Bellman-Ford, Floyd-Warshall Algorithm & DSU",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Bellman-Ford relaxation & negative cycles",
+            "Floyd-Warshall all-pairs shortest paths",
+            "Path reconstruction in Floyd-Warshall",
+            "Disjoint Set Union find & union by rank",
+            "Path compression & amortized complexity",
+            "Kruskal MST using DSU",
+            "Detecting cycles with DSU",
+            "Choosing shortest path algorithm by constraints"
+          ],
+          "learningInsights": {
+            "whyLearn": "Week 03: Bellman-Ford, Floyd-Warshall Algorithm & DSU establishes why Bellman-Ford relaxation & negative cycles and Floyd-Warshall all-pairs shortest paths matter in real professional work.",
+            "practicalConnection": "Bellman-Ford, Floyd-Warshall and DSU cover negative edges, all-pairs paths and connectivity audits.",
+            "applications": [
+              "Bellman-Ford relaxation & negative cycles in production or applied projects",
+              "Floyd-Warshall all-pairs shortest paths in production or applied projects",
+              "Path reconstruction in Floyd-Warshall in production or applied projects"
+            ],
+            "outcome": "Apply Bellman-Ford, Floyd-Warshall and DSU to weighted graph and cycle problems."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m05-i05-assignment-10-weighted-shortest-path-dijkstra-bellman-ford-floyd",
+          "orderIndex": 5,
+          "itemType": "assignment",
+          "title": "Assignment 10: Weighted Shortest Path — Dijkstra, Bellman-Ford, Floyd-Warshall & DSU Cycle Auditor",
+          "targetDurationMinutes": 30,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Build a weighted graph solver supporting Dijkstra, Bellman-Ford with negative-cycle detection, Floyd-Warshall all-pairs distances and DSU cycle auditing. Compare outputs across algorithms on shared test graphs.",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "Build a weighted graph solver supporting Dijkstra, Bellman-Ford with negative-cycle detection, Floyd-Warshall all-pairs distances and DSU cycle auditing. Compare outputs across algorithms on shared test graphs.",
+            "rubric": [
+              {
+                "criterion": "Dijkstra and Bellman-Ford correctness",
+                "points": 25
+              },
+              {
+                "criterion": "Floyd-Warshall and path reconstruction",
+                "points": 25
+              },
+              {
+                "criterion": "DSU operations and cycle auditing",
+                "points": 25
+              },
+              {
+                "criterion": "Cross-algorithm test comparison and complexity notes",
+                "points": 25
+              }
+            ]
+          }
+        },
+        {
+          "key": "m05-i06-week-04-dynamic-programming-0-1-knapsack",
+          "orderIndex": 6,
+          "itemType": "class",
+          "title": "Week 04: Dynamic Programming, 0-1 Knapsack",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "DP intuition: overlapping subproblems & optimal substructure",
+            "Memoization vs tabulation",
+            "1D DP: climbing stairs, house robber & coin change",
+            "0-1 Knapsack state & transition",
+            "Space optimization in knapsack",
+            "Subset sum & partition problems",
+            "Sequence DP: LIS introduction",
+            "DP debugging: state definition & base cases"
+          ],
+          "learningInsights": {
+            "whyLearn": "Week 04: Dynamic Programming, 0-1 Knapsack establishes why DP intuition: overlapping subproblems & optimal substructure and Memoization vs tabulation matter in real professional work.",
+            "practicalConnection": "Dynamic programming turns exponential search into polynomial optimization for resource allocation problems.",
+            "applications": [
+              "DP intuition: overlapping subproblems & optimal substructure in production or applied projects",
+              "Memoization vs tabulation in production or applied projects",
+              "1D DP: climbing stairs, house robber & coin change in production or applied projects"
+            ],
+            "outcome": "Formulate DP states and solve 0-1 knapsack and foundational optimization problems."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m05-i07-milestone-04-quiz-introduction-to-algorithms",
+          "orderIndex": 7,
+          "itemType": "quiz",
+          "title": "Milestone 04 Quiz: Introduction to Algorithms",
+          "targetDurationMinutes": 20,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m05-i08-final-capstone-graph-navigation-dp-resource-optimization-engine",
+          "orderIndex": 8,
+          "itemType": "capstone",
+          "title": "Final Capstone: Graph Navigation & DP Resource Optimization Engine",
+          "targetDurationMinutes": 120,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Build an integrated graph navigation and DP resource optimization engine combining graph traversal, Dijkstra/Bellman-Ford shortest paths, DSU connectivity checks and knapsack/subset DP optimization. Include visual traces, complexity analysis, tests and a README. Submit source code and demo evidence.",
+          "pluginData": null,
+          "assignment": {
+            "type": "final_capstone",
+            "prompt": "Build an integrated graph navigation and DP resource optimization engine combining graph traversal, Dijkstra/Bellman-Ford shortest paths, DSU connectivity checks and knapsack/subset DP optimization. Include visual traces, complexity analysis, tests and a README. Submit source code and demo evidence.",
+            "rubric": [
+              {
+                "criterion": "Graph modeling and traversal correctness",
+                "points": 20
+              },
+              {
+                "criterion": "Shortest-path and DSU correctness",
+                "points": 20
+              },
+              {
+                "criterion": "DP state formulation and optimization accuracy",
+                "points": 20
+              },
+              {
+                "criterion": "Testing, visualization and documentation quality",
+                "points": 20
+              },
+              {
+                "criterion": "End-to-end integration and demo",
+                "points": 20
+              }
+            ]
+          }
+        },
+        {
+          "key": "m05-i09-professor-tou-live-technical-coding-interview",
+          "orderIndex": 9,
+          "itemType": "mock_interview",
+          "title": "Professor Tou Live Technical Coding Interview",
+          "targetDurationMinutes": 30,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Complete a live technical coding interview with Professor Tou: explain complexity trade-offs, solve an unseen graph or DP problem, trace your code, test edge cases and defend your capstone architecture.",
+          "pluginData": null,
+          "assignment": null
+        }
+      ]
+    },
+    {
+      "orderIndex": 6,
+      "title": "Bonus Week — Advanced Algorithms",
+      "mission": "Bonus Week — Advanced Algorithms",
+      "isCareerPrep": false,
+      "learningObjectives": [
+        "Extend core DSA patterns to advanced knapsack, sorting, LCS and MST problems."
+      ],
+      "items": [
+        {
+          "key": "m06-i01-bonus-week-knapsack-variation-merge-sort-lcs-mst",
+          "orderIndex": 1,
+          "itemType": "class",
+          "title": "Bonus Week: Knapsack Variation, Merge Sort, LCS, MST",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Unbounded & bounded knapsack variations",
+            "Merge sort divide & conquer",
+            "Merge sort complexity & inversion counting",
+            "Longest Common Subsequence (LCS) DP",
+            "LCS space optimization & reconstruction",
+            "Minimum Spanning Tree concepts",
+            "Kruskal & Prim MST implementations",
+            "Selecting advanced patterns in interviews"
+          ],
+          "learningInsights": {
+            "whyLearn": "Bonus Week: Knapsack Variation, Merge Sort, LCS, MST establishes why Unbounded & bounded knapsack variations and Merge sort divide & conquer matter in real professional work.",
+            "practicalConnection": "Bonus advanced patterns appear frequently in coding interviews, competitive programming and real optimization systems.",
+            "applications": [
+              "Unbounded & bounded knapsack variations in production or applied projects",
+              "Merge sort divide & conquer in production or applied projects",
+              "Merge sort complexity & inversion counting in production or applied projects"
+            ],
+            "outcome": "Recognize and implement knapsack variants, merge sort, LCS and MST algorithms."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m06-i02-bonus-week-advanced-algorithms-checkpoint",
+          "orderIndex": 2,
+          "itemType": "quiz",
+          "title": "Bonus Week — Advanced Algorithms checkpoint",
+          "targetDurationMinutes": 20,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        }
+      ]
+    }
+  ]
+}

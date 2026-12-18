@@ -42,7 +42,9 @@ export function RightSyllabusRail({ modules, activeItemId, onSelectItem, searchi
           {group.modules.map((module) => (
             <details key={module.id} className={styles.module} data-module-id={module.id} open={searching || module.items.some(item => item.id === activeItemId)}>
               <summary className={styles.moduleHeader}>
-                <span>{module.title} {module.quizPassed && "✓"}</span>
+                <span className={styles.moduleHeaderTitleRow}>
+                  <span className={styles.moduleTitleText}>{module.title} {module.quizPassed && "✓"}</span>
+                </span>
                 {module.lockReason && (
                   <span className={styles.lockBadge}>{module.lockReason}</span>
                 )}
@@ -65,9 +67,11 @@ export function RightSyllabusRail({ modules, activeItemId, onSelectItem, searchi
                           if (!locked) onSelectItem?.(item.id);
                         }}
                       >
-                        <span>{item.title}</span>
-                        <span className={styles.kicker}>{itemTypeLabel(item)}</span>
-                        {badge && <span className={styles.lockBadge}>{badge}</span>}
+                        <span className={styles.itemTitleText}>{item.title}</span>
+                        <span className={styles.itemMetaRow}>
+                          <span className={styles.kicker}>{itemTypeLabel(item)}</span>
+                          {badge && <span className={styles.lockBadge}>{badge}</span>}
+                        </span>
                       </button>
                     </li>
                   );

@@ -17,7 +17,11 @@ export async function POST(_request: Request, { params }: { params: Promise<{ sl
       case "course_not_found":
         return apiError(404, "COURSE_NOT_FOUND", "This course is not available.");
       case "limit_reached":
-        return apiError(409, "ENROLLMENT_LIMIT_REACHED", "You have reached the maximum of 3 active courses. Finish or soft-cancel one to make room.");
+        return apiError(
+          409,
+          "ENROLLMENT_LIMIT_REACHED",
+          "You already have 3 active courses. Complete or finish one course before enrolling in another.",
+        );
     }
   } catch {
     return apiError(503, "ENROLLMENT_UNAVAILABLE", "Enrollment is temporarily unavailable. Please try again.");

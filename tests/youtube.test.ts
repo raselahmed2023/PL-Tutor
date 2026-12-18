@@ -6,11 +6,14 @@ import test from "node:test";
 import { fetchPlaylistItems, quotaDate, searchVideos, videoDetails, YouTubeError } from "../src/server/youtube-api";
 import { auditYouTubeVideos, buildSearchQuery, describeVideo, selectClassVideos, sourceClassVideos } from "../src/server/youtube-sourcer";
 import { createDiscovery, extractVideoId, normalizeLocalResults } from "../scripts/discovery";
-import { COURSE_ROADMAP_FOLDERS, createRoadmapSource, extractPlaylistId, extractRoadmapNode, resolveRoadmapsRoot } from "../scripts/roadmap-source";
+import { COURSE_ROADMAP_FOLDERS, createRoadmapReadingIndex, createRoadmapSource, extractPlaylistId, extractRoadmapNode, extractRoadmapReadingNode, resolveRoadmapsRoot } from "../scripts/roadmap-source";
 import { canSource, createWaterfall, playlistCache, sourceOptions } from "../scripts/video-waterfall";
 import { reviewPass, reviewQueries } from "../scripts/review-topics";
 import { validTeachingLanguage } from "../src/server/course-quality";
 import { buildSessionNaturalKey, parsePromoteOptions, PROMOTE_EXPANSION_CODES, videosEqual } from "../scripts/promote-staging";
+import { parseExportContentOptions } from "../scripts/export-content";
+import { buildReadingResourcesForLesson, parseEnrichOptions } from "../scripts/enrich-readings";
+import { sanitizeReadingResources } from "../src/lib/reading-resources";
 import playlists from "../scripts/course-playlists.json";
 
 // The node test runner isolates files. No credentials, database or network are used.
@@ -84,9 +87,9 @@ test("search accounts for class context and queries all three eligible pools bef
     assert.equal(url.searchParams.has("key"),false);
   }
   assert.equal(result.mode,"sequence");
-  assert.deepEqual(result.videos.map(v=>v.videoId),ids.slice(0,3));
-  assert.equal(result.totalDurationSeconds,6300);
-  assert.equal(result.coverage.matched,3);
+  assert.deepEqual(result.videos.map(v=>v.videoId),ids.slice(0,2));
+  assert.equal(result.totalDurationSeconds,4200);
+  assert.equal(result.coverage.matched,2);
   pools.length = 0;
   const language = await sourceClassVideos({...request,courseCode:"PL-TUR-101",courseTitle:"Turkish"});
   assert.deepEqual(pools,["bn"]);
@@ -195,15 +198,15 @@ test("waterfall combines tiers only after official verification and short-circui
   const cache = new Map([[fixturePlaylist.id, [ids[0]]]]);
   const flow = createWaterfall(sourceOptions([]), cache, discovery);
   const result = await flow.source(request, [fixturePlaylist]);
-  assert.deepEqual(result.videos.map(v => v.discovery.provider), ["playlist","web","local"]);
+  assert.deepEqual(result.videos.map(v => v.discovery.provider), ["playlist","web"]);
   assert.equal(result.videos[0].discovery.playlistId, fixturePlaylist.id);
-  assert.equal(calls.length, 6);
-  assert.equal(mock.mock.callCount(), 3);
+  assert.equal(calls.length, 3);
+  assert.equal(mock.mock.callCount(), 2);
   assert.equal(flow.meter.search, 0);
   cache.set(fixturePlaylist.id, ids.slice(0, 3));
-  assert.equal((await flow.source(request, [fixturePlaylist])).videos.length, 3);
+  assert.equal((await flow.source(request, [fixturePlaylist])).videos.length, 2);
   assert.equal(mock.mock.callCount(), 3);
-  assert.equal(calls.length, 6);
+  assert.equal(calls.length, 3);
 });
 
 test("staging verifies in 50-ID batches and refuses partial evidence or API errors", async t => {
@@ -233,10 +236,13 @@ test("topic, audio, embed, processing and duration gates reject plausible but un
   const row = verifiedRow(ids[0], "Excel pivot tables data validation");
   const select = (item: Parameters<typeof describeVideo>[0]) => selectClassVideos(excel, [describeVideo(item)]).videos.length;
   assert.equal(select(row), 1);
+  assert.equal(select(verifiedRow(ids[0], row.snippet.title, "PT10M")), 1);
+  assert.equal(select(verifiedRow(ids[0], row.snippet.title, "PT4H")), 1);
   for (const item of [
     verifiedRow(ids[0], "Data mining pivot tables data validation"),
     verifiedRow(ids[0], "Data mining in Excel pivot tables data validation"),
-    verifiedRow(ids[0], row.snippet.title, "PT4H"),
+    verifiedRow(ids[0], row.snippet.title, "PT2M"),
+    verifiedRow(ids[0], row.snippet.title, "PT5H1M"),
     verifiedRow(ids[0], row.snippet.title, "PT96M", ""),
     verifiedRow(ids[0], row.snippet.title, "PT96M", "es"),
     { ...row, status: { ...row.status, embeddable: false } },
@@ -394,9 +400,13 @@ test("sequential language fallback requires verified topical evidence and preser
   });
   const pass = reviewPass(arabic, episodes, "bn");
   const select = (items: typeof rows) => selectClassVideos(arabic, items, items.length, pass).videos;
-  assert.deepEqual(select([...rows].reverse()).map(v => v.videoId), ids.slice(0,3));
-  assert.equal(select([rows[0],describeVideo(verifiedRow(ids[1],"Lesson 2: Sports news","PT14M","bn")),rows[2]]).length, 0);
-  assert.equal(select([rows[0],describeVideo(verifiedRow(ids[1],"Arabic alphabet #shorts","PT14M","bn")),rows[2]]).length, 0);
+  assert.deepEqual(select([...rows].reverse()).map(v => v.videoId), ids.slice(1,3));
+  const sportsFiltered = select([rows[0],describeVideo(verifiedRow(ids[1],"Lesson 2: Sports news","PT14M","bn")),rows[2]]);
+  assert.equal(sportsFiltered.every(v => v.videoId !== ids[1]), true);
+  assert.ok(sportsFiltered.length >= 1 && sportsFiltered.length <= 2);
+  const shortsFiltered = select([rows[0],describeVideo(verifiedRow(ids[1],"Arabic alphabet #shorts","PT14M","bn")),rows[2]]);
+  assert.equal(shortsFiltered.every(v => v.videoId !== ids[1]), true);
+  assert.ok(shortsFiltered.length >= 1 && shortsFiltered.length <= 2);
 });
 
 test("second pass accepts strong two-bullet evidence but rejects clickbait, noise and weak alignment", () => {
@@ -627,4 +637,78 @@ test("Promote staging option parser, natural keys, and idempotent video diff beh
   }];
   assert.equal(videosEqual(existing, matching), true);
   assert.equal(videosEqual(existing, [{ ...matching[0], youtubeVideoId: ids[2] }]), false);
+});
+
+test("Topic-first policy selects 1 crisp 12m lecture covering all bullets without padding", () => {
+  const crisp = describeVideo(verifiedRow(ids[0], "SQL joins grouping indexes explained cleanly", "PT12M", "en"));
+  const fillerA = describeVideo(verifiedRow(ids[1], "SQL joins", "PT50M", "en"));
+  const fillerB = describeVideo(verifiedRow(ids[2], "SQL grouping", "PT50M", "en"));
+  const result = selectClassVideos(request, [fillerA, fillerB, crisp], 3);
+  assert.equal(result.mode, "single");
+  assert.deepEqual(result.videos.map(v => v.videoId), [ids[0]]);
+  assert.equal(result.totalDurationSeconds, 720);
+  assert.equal(result.coverage.matched, 3);
+});
+
+test("Roadmap reading extractor, URL sanitizer, and enrich-readings attach 1-2 verified links across all 20 courses", () => {
+  const secretProse = "PROPRIETARY_ROADMAP_PROSE_MUST_NOT_APPEAR";
+  const md = `# PostgreSQL Indexes\n\n${secretProse}\n\n- [PostgreSQL Indexes Guide](https://www.postgresql.org/docs/current/indexes.html)\n- [Watch Video](https://www.youtube.com/watch?v=${ids[0]})\n- [Screenshot](https://example.com/diagram.png)\n- [Use The Index Luke](https://use-the-index-luke.com/)\n`;
+  const extracted = extractRoadmapReadingNode("indexes@01.md", md);
+  assert.ok(extracted);
+  assert.equal(extracted.slug, "indexes");
+  assert.equal(extracted.links.length, 2);
+  assert.equal(extracted.links.every(l => !l.url.includes("youtube.com") && !l.url.endsWith(".png")), true);
+  assert.equal(JSON.stringify(extracted).includes(secretProse), false);
+
+  const sanitized = sanitizeReadingResources([
+    { title: "Good", url: "https://postgresql.org/docs/", source: "PostgreSQL Docs", summary: "SQL docs", type: "docs" },
+    { title: "Duplicate slash", url: "https://postgresql.org/docs", source: "PostgreSQL Docs", summary: "Dup", type: "docs" },
+    { title: "YT rejected", url: "https://www.youtube.com/watch?v=" + ids[0], source: "YouTube", summary: "Bad", type: "blog" },
+    { title: "JS rejected", url: "javascript:alert(1)", source: "Bad", summary: "Bad", type: "blog" },
+  ]);
+  assert.equal(sanitized.length, 1);
+
+  assert.deepEqual(parseEnrichOptions(["--dry-run", "--courses=PL-BI-201,PL-LC-201"]), {
+    dryRun: true,
+    courses: ["PL-BI-201", "PL-LC-201"],
+    roadmapDir: "",
+  });
+
+  const root = mkdtempSync(join(tmpdir(), "pl-readings-"));
+  const repo = join(root, "repo");
+  const cacheDir = join(root, "cache");
+  try {
+    mkdirSync(join(repo, "roadmaps", "ai-engineer", "content"), { recursive: true });
+    writeFileSync(
+      join(repo, "roadmaps", "ai-engineer", "content", "transformers@01.md"),
+      `# Transformers & Attention\n\n${secretProse}\n\n- [Attention Guide](https://jalammar.github.io/illustrated-transformer/)\n`,
+    );
+    const index = createRoadmapReadingIndex(cacheDir, repo);
+    assert.equal(index.configured, true);
+    const cacheText = readFileSync(join(cacheDir, "roadmap-reading-cache.json"), "utf8");
+    assert.equal(cacheText.includes(secretProse), false);
+
+    const allTwentyCourses = [
+      "PL-FDE-201", "PL-CYB-201", "PL-AIE-401", "PL-AISD-402", "PL-ENG-101",
+      "PL-TUR-101", "PL-CHN-101", "PL-ARA-101", "PL-CSF-101", "PL-N8N-201",
+      "PL-FIN-101", "PL-DA-101", "PL-AIML-301", "PL-FSAI-201", "PL-DSA-101",
+      "PL-ART-102", "PL-DEMO-101", "PL-PDM-201", "PL-BI-201", "PL-LC-201",
+    ];
+    for (const code of allTwentyCourses) {
+      const resources = buildReadingResourcesForLesson({
+        courseCode: code,
+        title: `Class 01: Core ${code} Foundations`,
+        moduleTitle: "Foundations",
+        topicBullets: ["Transformers", "SQL joins", "DAX filter context", "Girih symmetry"],
+      }, index);
+      assert.ok(resources.length >= 1 && resources.length <= 2, `${code} got ${resources.length}`);
+      assert.ok(resources.every(r => !r.url.includes("youtube.com") && r.summary.length > 5));
+    }
+    assert.deepEqual(parseExportContentOptions(["--dry-run", "--courses=PL-DEMO-101"]), {
+      dryRun: true,
+      codes: ["PL-DEMO-101"],
+    });
+  } finally {
+    rmSync(root, { recursive: true, force: true });
+  }
 });

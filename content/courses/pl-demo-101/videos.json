@@ -1,0 +1,41 @@
+{
+  "courseCode": "PL-DEMO-101",
+  "items": [
+    {
+      "itemKey": "m01-i01-relate-books-readers-and-loans",
+      "moduleOrder": 1,
+      "itemOrder": 1,
+      "title": "Relate books, readers and loans",
+      "sourcing": null,
+      "videos": [
+        {
+          "orderIndex": 1,
+          "title": "CS50 SQL — Relating",
+          "youtubeVideoId": "_2t18Hy9Z0Y",
+          "durationSeconds": 6100,
+          "youtubeStatus": "active",
+          "metadata": null
+        }
+      ],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m02-i01-maintain-a-changing-library-catalog",
+      "moduleOrder": 2,
+      "itemOrder": 1,
+      "title": "Maintain a changing library catalog",
+      "sourcing": null,
+      "videos": [
+        {
+          "orderIndex": 1,
+          "title": "CS50 SQL — Writing",
+          "youtubeVideoId": "BD08USRd2M8",
+          "durationSeconds": 6190,
+          "youtubeStatus": "active",
+          "metadata": null
+        }
+      ],
+      "fallbackSuggestions": []
+    }
+  ]
+}

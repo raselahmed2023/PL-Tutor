@@ -1,0 +1,1393 @@
+{
+  "courseCode": "PL-BI-201",
+  "quizzes": [
+    {
+      "itemKey": "m01-i05-data-warehousing-star-schema-modeling-checkpoint",
+      "moduleOrder": 1,
+      "itemOrder": 5,
+      "title": "Data Warehousing & Star Schema Modeling checkpoint",
+      "passThreshold": 90,
+      "questions": [
+        {
+          "id": "6a4043e012ebe144-1",
+          "prompt": "Which option best matches “Named temporary subquery defined with WITH to keep complex analytical SQL modular”?",
+          "options": [
+            "Surrogate Key",
+            "OLTP vs OLAP",
+            "Common Table Expression",
+            "Rolling Window Aggregation"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “Common Table Expression” is “Named temporary subquery defined with WITH to keep complex analytical SQL modular”.",
+          "skill": "foundation",
+          "topic": "Common Table Expression",
+          "objective": "Recognize the prerequisite concept Common Table Expression.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "6a4043e012ebe144-2",
+          "prompt": "Which option best matches “Warehouse-generated integer or hash key decoupling dimensional joins from source system IDs”?",
+          "options": [
+            "Snowflake Schema",
+            "Rolling Window Aggregation",
+            "Common Table Expression",
+            "Surrogate Key"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “Surrogate Key” is “Warehouse-generated integer or hash key decoupling dimensional joins from source system IDs”.",
+          "skill": "foundation",
+          "topic": "Surrogate Key",
+          "objective": "Recognize the prerequisite concept Surrogate Key.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "6a4043e012ebe144-3",
+          "prompt": "Which option best matches “Dimensional variant where dimension tables are normalized into sub-dimension hierarchies”?",
+          "options": [
+            "Snowflake Schema",
+            "OLTP vs OLAP",
+            "Common Table Expression",
+            "Surrogate Key"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “Snowflake Schema” is “Dimensional variant where dimension tables are normalized into sub-dimension hierarchies”.",
+          "skill": "foundation",
+          "topic": "Snowflake Schema",
+          "objective": "Recognize the prerequisite concept Snowflake Schema.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "6a4043e012ebe144-4",
+          "prompt": "Which option best matches “Contrasting high-concurrency transactional row stores with analytical columnar aggregation systems”?",
+          "options": [
+            "Rolling Window Aggregation",
+            "OLTP vs OLAP",
+            "Surrogate Key",
+            "Snowflake Schema"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “OLTP vs OLAP” is “Contrasting high-concurrency transactional row stores with analytical columnar aggregation systems”.",
+          "skill": "foundation",
+          "topic": "OLTP vs OLAP",
+          "objective": "Recognize the prerequisite concept OLTP vs OLAP.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "6a4043e012ebe144-5",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “Dimensional model joining a central fact table directly to denormalized dimension tables”",
+          "options": [
+            "Fact Table Grain",
+            "Conformed Dimension",
+            "Star Schema",
+            "Window Function"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “Star Schema” is “Dimensional model joining a central fact table directly to denormalized dimension tables”.",
+          "skill": "concept",
+          "topic": "Star Schema",
+          "objective": "Distinguish Star Schema from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "6a4043e012ebe144-6",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “Exact real-world event or level of detail represented by a single row in a fact table”",
+          "options": [
+            "Slowly Changing Dimension Type 2",
+            "Window Function",
+            "Star Schema",
+            "Fact Table Grain"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “Fact Table Grain” is “Exact real-world event or level of detail represented by a single row in a fact table”.",
+          "skill": "concept",
+          "topic": "Fact Table Grain",
+          "objective": "Distinguish Fact Table Grain from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "6a4043e012ebe144-7",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “Preserving historical attribute changes by inserting versioned rows with effective dates”",
+          "options": [
+            "Slowly Changing Dimension Type 2",
+            "Conformed Dimension",
+            "Star Schema",
+            "Fact Table Grain"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “Slowly Changing Dimension Type 2” is “Preserving historical attribute changes by inserting versioned rows with effective dates”.",
+          "skill": "concept",
+          "topic": "Slowly Changing Dimension Type 2",
+          "objective": "Distinguish Slowly Changing Dimension Type 2 from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "6a4043e012ebe144-8",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “Shared dimension such as dim_date or dim_customer used consistently across multiple facts”",
+          "options": [
+            "Window Function",
+            "Conformed Dimension",
+            "Fact Table Grain",
+            "Slowly Changing Dimension Type 2"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “Conformed Dimension” is “Shared dimension such as dim_date or dim_customer used consistently across multiple facts”.",
+          "skill": "concept",
+          "topic": "Conformed Dimension",
+          "objective": "Distinguish Conformed Dimension from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "6a4043e012ebe144-9",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “SQL calculation operating across related rows via OVER(PARTITION BY ... ORDER BY ...) without collapsing rows”",
+          "options": [
+            "Star Schema",
+            "Slowly Changing Dimension Type 2",
+            "Window Function",
+            "Conformed Dimension"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “Window Function” is “SQL calculation operating across related rows via OVER(PARTITION BY ... ORDER BY ...) without collapsing rows”.",
+          "skill": "concept",
+          "topic": "Window Function",
+          "objective": "Distinguish Window Function from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "6a4043e012ebe144-10",
+          "prompt": "An order-line fact table accidentally mixes order-header shipping fees with line-item amounts, inflating totals. Which option fits?",
+          "options": [
+            "Fact Table Grain",
+            "Conformed Dimension",
+            "Window Function",
+            "Star Schema"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “Star Schema” is “Dimensional model joining a central fact table directly to denormalized dimension tables”.",
+          "skill": "application",
+          "topic": "Star Schema",
+          "objective": "Identify when to apply Star Schema in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "6a4043e012ebe144-11",
+          "prompt": "A customer moved cities in June; finance wants January sales attributed to their January city. Which option fits?",
+          "options": [
+            "Fact Table Grain",
+            "Slowly Changing Dimension Type 2",
+            "Window Function",
+            "Star Schema"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “Fact Table Grain” is “Exact real-world event or level of detail represented by a single row in a fact table”.",
+          "skill": "application",
+          "topic": "Fact Table Grain",
+          "objective": "Identify when to apply Fact Table Grain in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "6a4043e012ebe144-12",
+          "prompt": "You need to rank top 3 products per region without collapsing individual product rows. Which option fits?",
+          "options": [
+            "Conformed Dimension",
+            "Slowly Changing Dimension Type 2",
+            "Star Schema",
+            "Fact Table Grain"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “Slowly Changing Dimension Type 2” is “Preserving historical attribute changes by inserting versioned rows with effective dates”.",
+          "skill": "application",
+          "topic": "Slowly Changing Dimension Type 2",
+          "objective": "Identify when to apply Slowly Changing Dimension Type 2 in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "6a4043e012ebe144-13",
+          "prompt": "Both sales and support dashboards need to slice metrics by identical fiscal quarters and regions. Which option fits?",
+          "options": [
+            "Window Function",
+            "Fact Table Grain",
+            "Conformed Dimension",
+            "Slowly Changing Dimension Type 2"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “Conformed Dimension” is “Shared dimension such as dim_date or dim_customer used consistently across multiple facts”.",
+          "skill": "application",
+          "topic": "Conformed Dimension",
+          "objective": "Identify when to apply Conformed Dimension in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "6a4043e012ebe144-14",
+          "prompt": "A source CRM recycles customer IDs after account deletion, risking collisions in historical warehouse joins. Which option fits?",
+          "options": [
+            "Star Schema",
+            "Slowly Changing Dimension Type 2",
+            "Conformed Dimension",
+            "Window Function"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “Window Function” is “SQL calculation operating across related rows via OVER(PARTITION BY ... ORDER BY ...) without collapsing rows”.",
+          "skill": "application",
+          "topic": "Window Function",
+          "objective": "Identify when to apply Window Function in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "6a4043e012ebe144-15",
+          "prompt": "Clean relational concepts (keys, joins, normalization) underpin dimensional warehouse modeling. Which option fits?",
+          "options": [
+            "Common Table Expression",
+            "Surrogate Key",
+            "OLTP vs OLAP",
+            "Rolling Window Aggregation"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “Common Table Expression” is “Named temporary subquery defined with WITH to keep complex analytical SQL modular”.",
+          "skill": "scenario",
+          "topic": "Common Table Expression",
+          "objective": "Identify when to apply Common Table Expression in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "6a4043e012ebe144-16",
+          "prompt": "Clear business questions determine the grain required for each fact table. Which option fits?",
+          "options": [
+            "Snowflake Schema",
+            "Surrogate Key",
+            "Rolling Window Aggregation",
+            "Common Table Expression"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “Surrogate Key” is “Warehouse-generated integer or hash key decoupling dimensional joins from source system IDs”.",
+          "skill": "scenario",
+          "topic": "Surrogate Key",
+          "objective": "Identify when to apply Surrogate Key in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "6a4043e012ebe144-17",
+          "prompt": "Date dimensions standardize calendar, fiscal, and holiday slicing. Which option fits?",
+          "options": [
+            "OLTP vs OLAP",
+            "Common Table Expression",
+            "Snowflake Schema",
+            "Surrogate Key"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “Snowflake Schema” is “Dimensional variant where dimension tables are normalized into sub-dimension hierarchies”.",
+          "skill": "scenario",
+          "topic": "Snowflake Schema",
+          "objective": "Identify when to apply Snowflake Schema in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "6a4043e012ebe144-18",
+          "prompt": "Window functions build cohort and rolling retention metrics directly in SQL. Which option fits?",
+          "options": [
+            "Rolling Window Aggregation",
+            "Surrogate Key",
+            "Snowflake Schema",
+            "OLTP vs OLAP"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “OLTP vs OLAP” is “Contrasting high-concurrency transactional row stores with analytical columnar aggregation systems”.",
+          "skill": "scenario",
+          "topic": "OLTP vs OLAP",
+          "objective": "Identify when to apply OLTP vs OLAP in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "6a4043e012ebe144-19",
+          "prompt": "A SaaS company must report historical revenue by the customer tier active on the exact invoice date, even after upgrades. Which modeling choice handles this cleanly?",
+          "options": [
+            "SCD Type 1 overwriting customer tier in place on dim_customer",
+            "SCD Type 2 on dim_customer with effective_from/effective_to dates joined to invoice fact rows",
+            "Storing customer tier only inside a mutable OLTP view without snapshots"
+          ],
+          "correctIndex": 1,
+          "explanation": "SCD Type 2 keeps historical versioned rows so past invoices preserve the tier valid at transaction time.",
+          "skill": "advanced",
+          "topic": "Dimensional Modeling",
+          "objective": "Apply Dimensional Modeling in a new situation and justify the result.",
+          "draft": true,
+          "difficulty": "advanced"
+        },
+        {
+          "id": "6a4043e012ebe144-20",
+          "prompt": "A 120-line SQL report with four nested subqueries needs clearer step-by-step readability.",
+          "options": [
+            "You compute a 28-day rolling active user count for each calendar date in SQL.",
+            "Power BI performs slowly because normalized 5-hop dimension tables require many extra joins.",
+            "Analytical queries scan billions of historical rows and slow down the production checkout database."
+          ],
+          "correctIndex": 2,
+          "explanation": "An executive dashboard compares revenue by product category directly joined to sales transactions.",
+          "skill": "advanced",
+          "topic": "Analytical BI SQL",
+          "objective": "Apply Analytical BI SQL in a new situation and justify the result.",
+          "draft": true,
+          "difficulty": "advanced"
+        }
+      ]
+    },
+    {
+      "itemKey": "m02-i06-etl-elt-pipelines-metric-architecture-checkpoint",
+      "moduleOrder": 2,
+      "itemOrder": 6,
+      "title": "ETL/ELT Pipelines & Metric Architecture checkpoint",
+      "passThreshold": 90,
+      "questions": [
+        {
+          "id": "6f7aa6a5376ad592-1",
+          "prompt": "Which option best matches “Formal schema, type, and freshness agreement between upstream producers and analytics consumers”?",
+          "options": [
+            "Schema Drift",
+            "Staging Layer",
+            "Metric Governance",
+            "Data Contract"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “Data Contract” is “Formal schema, type, and freshness agreement between upstream producers and analytics consumers”.",
+          "skill": "foundation",
+          "topic": "Data Contract",
+          "objective": "Recognize the prerequisite concept Data Contract.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "6f7aa6a5376ad592-2",
+          "prompt": "Which option best matches “Unexpected upstream column additions, renames, or type changes breaking downstream jobs”?",
+          "options": [
+            "Schema Drift",
+            "Freshness Test",
+            "Metric Governance",
+            "Data Contract"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “Schema Drift” is “Unexpected upstream column additions, renames, or type changes breaking downstream jobs”.",
+          "skill": "foundation",
+          "topic": "Schema Drift",
+          "objective": "Recognize the prerequisite concept Schema Drift.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "6f7aa6a5376ad592-3",
+          "prompt": "Which option best matches “Automated check alerting when a source table exceeds its maximum allowed update lag”?",
+          "options": [
+            "Staging Layer",
+            "Freshness Test",
+            "Data Contract",
+            "Schema Drift"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “Freshness Test” is “Automated check alerting when a source table exceeds its maximum allowed update lag”.",
+          "skill": "foundation",
+          "topic": "Freshness Test",
+          "objective": "Recognize the prerequisite concept Freshness Test.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "6f7aa6a5376ad592-4",
+          "prompt": "Which option best matches “Raw-to-clean SQL layer normalizing column names, types, and deduplicating before marts”?",
+          "options": [
+            "Metric Governance",
+            "Schema Drift",
+            "Staging Layer",
+            "Freshness Test"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “Staging Layer” is “Raw-to-clean SQL layer normalizing column names, types, and deduplicating before marts”.",
+          "skill": "foundation",
+          "topic": "Staging Layer",
+          "objective": "Recognize the prerequisite concept Staging Layer.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "6f7aa6a5376ad592-5",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “Loading raw extracted data into the cloud warehouse first, then transforming it with SQL”",
+          "options": [
+            "Incremental Watermark",
+            "Metric Driver Tree",
+            "Semantic Layer",
+            "ELT Architecture"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “ELT Architecture” is “Loading raw extracted data into the cloud warehouse first, then transforming it with SQL”.",
+          "skill": "concept",
+          "topic": "ELT Architecture",
+          "objective": "Distinguish ELT Architecture from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "6f7aa6a5376ad592-6",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “Processing only new or updated records since the last successful pipeline checkpoint”",
+          "options": [
+            "Incremental Watermark",
+            "Idempotent Load",
+            "Semantic Layer",
+            "ELT Architecture"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “Incremental Watermark” is “Processing only new or updated records since the last successful pipeline checkpoint”.",
+          "skill": "concept",
+          "topic": "Incremental Watermark",
+          "objective": "Distinguish Incremental Watermark from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "6f7aa6a5376ad592-7",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “Pipeline run designed so re-running the same date partition produces identical results without duplicates”",
+          "options": [
+            "Metric Driver Tree",
+            "Idempotent Load",
+            "ELT Architecture",
+            "Incremental Watermark"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “Idempotent Load” is “Pipeline run designed so re-running the same date partition produces identical results without duplicates”.",
+          "skill": "concept",
+          "topic": "Idempotent Load",
+          "objective": "Distinguish Idempotent Load from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "6f7aa6a5376ad592-8",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “Decomposing a top-level KPI into multiplicative or additive operational levers”",
+          "options": [
+            "Semantic Layer",
+            "Incremental Watermark",
+            "Metric Driver Tree",
+            "Idempotent Load"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “Metric Driver Tree” is “Decomposing a top-level KPI into multiplicative or additive operational levers”.",
+          "skill": "concept",
+          "topic": "Metric Driver Tree",
+          "objective": "Distinguish Metric Driver Tree from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "6f7aa6a5376ad592-9",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “Centralized repository defining canonical metrics, joins, and filters shared across BI tools”",
+          "options": [
+            "ELT Architecture",
+            "Idempotent Load",
+            "Metric Driver Tree",
+            "Semantic Layer"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “Semantic Layer” is “Centralized repository defining canonical metrics, joins, and filters shared across BI tools”.",
+          "skill": "concept",
+          "topic": "Semantic Layer",
+          "objective": "Distinguish Semantic Layer from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "6f7aa6a5376ad592-10",
+          "prompt": "Re-running yesterday's failed ingestion job doubled all order rows in the warehouse table. Which option fits?",
+          "options": [
+            "ELT Architecture",
+            "Incremental Watermark",
+            "Metric Driver Tree",
+            "Semantic Layer"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “ELT Architecture” is “Loading raw extracted data into the cloud warehouse first, then transforming it with SQL”.",
+          "skill": "application",
+          "topic": "ELT Architecture",
+          "objective": "Identify when to apply ELT Architecture in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "6f7aa6a5376ad592-11",
+          "prompt": "Marketing and Finance present two different Monthly Recurring Revenue totals in the same board meeting. Which option fits?",
+          "options": [
+            "Idempotent Load",
+            "Incremental Watermark",
+            "Semantic Layer",
+            "ELT Architecture"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “Incremental Watermark” is “Processing only new or updated records since the last successful pipeline checkpoint”.",
+          "skill": "application",
+          "topic": "Incremental Watermark",
+          "objective": "Identify when to apply Incremental Watermark in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "6f7aa6a5376ad592-12",
+          "prompt": "A backend engineer renames a JSON field, silently turning an executive dashboard KPI to zero. Which option fits?",
+          "options": [
+            "Metric Driver Tree",
+            "ELT Architecture",
+            "Idempotent Load",
+            "Incremental Watermark"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “Idempotent Load” is “Pipeline run designed so re-running the same date partition produces identical results without duplicates”.",
+          "skill": "application",
+          "topic": "Idempotent Load",
+          "objective": "Identify when to apply Idempotent Load in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "6f7aa6a5376ad592-13",
+          "prompt": "Rebuilding a 500M-row table from scratch every hour wastes compute when only today's rows changed. Which option fits?",
+          "options": [
+            "Semantic Layer",
+            "Incremental Watermark",
+            "Idempotent Load",
+            "Metric Driver Tree"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “Metric Driver Tree” is “Decomposing a top-level KPI into multiplicative or additive operational levers”.",
+          "skill": "application",
+          "topic": "Metric Driver Tree",
+          "objective": "Identify when to apply Metric Driver Tree in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "6f7aa6a5376ad592-14",
+          "prompt": "Executives ask why net revenue fell; you break it into traffic, conversion, AOV, and churn drivers. Which option fits?",
+          "options": [
+            "Semantic Layer",
+            "ELT Architecture",
+            "Idempotent Load",
+            "Metric Driver Tree"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “Semantic Layer” is “Centralized repository defining canonical metrics, joins, and filters shared across BI tools”.",
+          "skill": "application",
+          "topic": "Semantic Layer",
+          "objective": "Identify when to apply Semantic Layer in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "6f7aa6a5376ad592-15",
+          "prompt": "Star schema fact and dimension tables live in the mart layer built by ELT transforms. Which option fits?",
+          "options": [
+            "Schema Drift",
+            "Data Contract",
+            "Staging Layer",
+            "Metric Governance"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “Data Contract” is “Formal schema, type, and freshness agreement between upstream producers and analytics consumers”.",
+          "skill": "scenario",
+          "topic": "Data Contract",
+          "objective": "Identify when to apply Data Contract in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "6f7aa6a5376ad592-16",
+          "prompt": "Fact grain rules dictate deduplication keys needed for idempotent loads. Which option fits?",
+          "options": [
+            "Freshness Test",
+            "Metric Governance",
+            "Schema Drift",
+            "Data Contract"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “Schema Drift” is “Unexpected upstream column additions, renames, or type changes breaking downstream jobs”.",
+          "skill": "scenario",
+          "topic": "Schema Drift",
+          "objective": "Identify when to apply Schema Drift in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "6f7aa6a5376ad592-17",
+          "prompt": "SQL window functions and CTEs power clean staging-to-mart transformations. Which option fits?",
+          "options": [
+            "Staging Layer",
+            "Data Contract",
+            "Schema Drift",
+            "Freshness Test"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “Freshness Test” is “Automated check alerting when a source table exceeds its maximum allowed update lag”.",
+          "skill": "scenario",
+          "topic": "Freshness Test",
+          "objective": "Identify when to apply Freshness Test in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "6f7aa6a5376ad592-18",
+          "prompt": "Conformed dimensions make centralized semantic layers consistent across domains. Which option fits?",
+          "options": [
+            "Staging Layer",
+            "Metric Governance",
+            "Schema Drift",
+            "Freshness Test"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “Staging Layer” is “Raw-to-clean SQL layer normalizing column names, types, and deduplicating before marts”.",
+          "skill": "scenario",
+          "topic": "Staging Layer",
+          "objective": "Identify when to apply Staging Layer in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "6f7aa6a5376ad592-19",
+          "prompt": "Sales and Finance dashboards show different Gross Margin numbers because each BI workbook defines cost differently. What fixes this permanently?",
+          "options": [
+            "Define Gross Margin once in a governed semantic layer / warehouse mart consumed by all BI tools",
+            "Ask analysts to email the latest spreadsheet formula before every meeting",
+            "Add a manual footnote on the Finance slide explaining the discrepancy"
+          ],
+          "correctIndex": 0,
+          "explanation": "Centralizing metric definitions in a shared semantic layer eliminates conflicting formulas across dashboards.",
+          "skill": "advanced",
+          "topic": "Pipeline Reliability",
+          "objective": "Apply Pipeline Reliability in a new situation and justify the result.",
+          "draft": true,
+          "difficulty": "advanced"
+        },
+        {
+          "id": "6f7aa6a5376ad592-20",
+          "prompt": "A warehouse table hasn't refreshed in 14 hours, yet stakeholders view stale numbers without warning.",
+          "options": [
+            "An orchestration workflow extracts API events into object storage and transforms them inside Snowflake/Postgres.",
+            "Raw CRM exports use messy string dates and inconsistent currency codes across regions.",
+            "Both Power BI and Looker need identical Net Retention logic without duplicating SQL formulas."
+          ],
+          "correctIndex": 1,
+          "explanation": "A team needs automated null and uniqueness assertions running after every transformation build.",
+          "skill": "advanced",
+          "topic": "KPI & Semantic Governance",
+          "objective": "Apply KPI & Semantic Governance in a new situation and justify the result.",
+          "draft": true,
+          "difficulty": "advanced"
+        }
+      ]
+    },
+    {
+      "itemKey": "m03-i05-power-bi-power-query-relationships-dax-checkpoint",
+      "moduleOrder": 3,
+      "itemOrder": 5,
+      "title": "Power BI: Power Query, Relationships & DAX checkpoint",
+      "passThreshold": 90,
+      "questions": [
+        {
+          "id": "801f8e6467afe91c-1",
+          "prompt": "Which option best matches “Dedicated contiguous calendar dimension required for DAX time-intelligence functions”?",
+          "options": [
+            "Marked Date Table",
+            "Iterator Function",
+            "DAX VAR Reuse",
+            "Bidirectional Trap"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “Marked Date Table” is “Dedicated contiguous calendar dimension required for DAX time-intelligence functions”.",
+          "skill": "foundation",
+          "topic": "Marked Date Table",
+          "objective": "Recognize the prerequisite concept Marked Date Table.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "801f8e6467afe91c-2",
+          "prompt": "Which option best matches “DAX function such as SUMX evaluating an expression row-by-row before aggregating”?",
+          "options": [
+            "Context Transition",
+            "Iterator Function",
+            "Bidirectional Trap",
+            "Marked Date Table"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “Iterator Function” is “DAX function such as SUMX evaluating an expression row-by-row before aggregating”.",
+          "skill": "foundation",
+          "topic": "Iterator Function",
+          "objective": "Recognize the prerequisite concept Iterator Function.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "801f8e6467afe91c-3",
+          "prompt": "Which option best matches “CALCULATE converting an existing row context into an equivalent filter context”?",
+          "options": [
+            "DAX VAR Reuse",
+            "Marked Date Table",
+            "Context Transition",
+            "Iterator Function"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “Context Transition” is “CALCULATE converting an existing row context into an equivalent filter context”.",
+          "skill": "foundation",
+          "topic": "Context Transition",
+          "objective": "Recognize the prerequisite concept Context Transition.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "801f8e6467afe91c-4",
+          "prompt": "Which option best matches “Storing intermediate values inside variables so expressions evaluate once per cell cleanly”?",
+          "options": [
+            "Bidirectional Trap",
+            "Iterator Function",
+            "Context Transition",
+            "DAX VAR Reuse"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “DAX VAR Reuse” is “Storing intermediate values inside variables so expressions evaluate once per cell cleanly”.",
+          "skill": "foundation",
+          "topic": "DAX VAR Reuse",
+          "objective": "Recognize the prerequisite concept DAX VAR Reuse.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "801f8e6467afe91c-5",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “Power Query pushing transformations down to the SQL source engine rather than local memory”",
+          "options": [
+            "Query Folding",
+            "Filter Context",
+            "CALCULATE Function",
+            "Unidirectional Filter"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “Query Folding” is “Power Query pushing transformations down to the SQL source engine rather than local memory”.",
+          "skill": "concept",
+          "topic": "Query Folding",
+          "objective": "Distinguish Query Folding from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "801f8e6467afe91c-6",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “Set of active row/column/slicer filters evaluated before a DAX measure calculates”",
+          "options": [
+            "Row Context",
+            "Filter Context",
+            "Unidirectional Filter",
+            "Query Folding"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “Filter Context” is “Set of active row/column/slicer filters evaluated before a DAX measure calculates”.",
+          "skill": "concept",
+          "topic": "Filter Context",
+          "objective": "Distinguish Filter Context from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "801f8e6467afe91c-7",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “Row-by-row evaluation active inside calculated columns and iterator functions like SUMX”",
+          "options": [
+            "CALCULATE Function",
+            "Query Folding",
+            "Row Context",
+            "Filter Context"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “Row Context” is “Row-by-row evaluation active inside calculated columns and iterator functions like SUMX”.",
+          "skill": "concept",
+          "topic": "Row Context",
+          "objective": "Distinguish Row Context from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "801f8e6467afe91c-8",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “DAX function modifying filter context via explicit filter arguments or context transition”",
+          "options": [
+            "Unidirectional Filter",
+            "Filter Context",
+            "Row Context",
+            "CALCULATE Function"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “CALCULATE Function” is “DAX function modifying filter context via explicit filter arguments or context transition”.",
+          "skill": "concept",
+          "topic": "CALCULATE Function",
+          "objective": "Distinguish CALCULATE Function from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "801f8e6467afe91c-9",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “Recommended star-schema relationship flowing from dimension (1) to fact (*)”",
+          "options": [
+            "Unidirectional Filter",
+            "Query Folding",
+            "Row Context",
+            "CALCULATE Function"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “Unidirectional Filter” is “Recommended star-schema relationship flowing from dimension (1) to fact (*)”.",
+          "skill": "concept",
+          "topic": "Unidirectional Filter",
+          "objective": "Distinguish Unidirectional Filter from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "801f8e6467afe91c-10",
+          "prompt": "A Power BI refresh takes 40 minutes because a custom Power Query step broke SQL pushdown. Which option fits?",
+          "options": [
+            "Filter Context",
+            "Query Folding",
+            "CALCULATE Function",
+            "Unidirectional Filter"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “Query Folding” is “Power Query pushing transformations down to the SQL source engine rather than local memory”.",
+          "skill": "application",
+          "topic": "Query Folding",
+          "objective": "Identify when to apply Query Folding in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "801f8e6467afe91c-11",
+          "prompt": "An analyst needs Total Sales for 'Enterprise' regardless of what segment a report slicer selects. Which option fits?",
+          "options": [
+            "Row Context",
+            "Unidirectional Filter",
+            "Filter Context",
+            "Query Folding"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “Filter Context” is “Set of active row/column/slicer filters evaluated before a DAX measure calculates”.",
+          "skill": "application",
+          "topic": "Filter Context",
+          "objective": "Identify when to apply Filter Context in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "801f8e6467afe91c-12",
+          "prompt": "You need to multiply Quantity by Unit Price on each line item and sum the result without adding a stored column. Which option fits?",
+          "options": [
+            "CALCULATE Function",
+            "Query Folding",
+            "Filter Context",
+            "Row Context"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “Row Context” is “Row-by-row evaluation active inside calculated columns and iterator functions like SUMX”.",
+          "skill": "application",
+          "topic": "Row Context",
+          "objective": "Identify when to apply Row Context in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "801f8e6467afe91c-13",
+          "prompt": "SAMEPERIODLASTYEAR returns blank because the date column has gaps on weekends. Which option fits?",
+          "options": [
+            "CALCULATE Function",
+            "Unidirectional Filter",
+            "Filter Context",
+            "Row Context"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “CALCULATE Function” is “DAX function modifying filter context via explicit filter arguments or context transition”.",
+          "skill": "application",
+          "topic": "CALCULATE Function",
+          "objective": "Identify when to apply CALCULATE Function in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "801f8e6467afe91c-14",
+          "prompt": "Turning on two-way cross-filtering across four tables introduces circular ambiguity errors. Which option fits?",
+          "options": [
+            "Query Folding",
+            "Unidirectional Filter",
+            "Row Context",
+            "CALCULATE Function"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “Unidirectional Filter” is “Recommended star-schema relationship flowing from dimension (1) to fact (*)”.",
+          "skill": "application",
+          "topic": "Unidirectional Filter",
+          "objective": "Identify when to apply Unidirectional Filter in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "801f8e6467afe91c-15",
+          "prompt": "Star schema design directly determines clean 1-to-many Power BI relationships. Which option fits?",
+          "options": [
+            "Iterator Function",
+            "DAX VAR Reuse",
+            "Marked Date Table",
+            "Bidirectional Trap"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “Marked Date Table” is “Dedicated contiguous calendar dimension required for DAX time-intelligence functions”.",
+          "skill": "scenario",
+          "topic": "Marked Date Table",
+          "objective": "Identify when to apply Marked Date Table in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "801f8e6467afe91c-16",
+          "prompt": "Conformed date and customer dimensions enable multi-fact Power BI models. Which option fits?",
+          "options": [
+            "Context Transition",
+            "Bidirectional Trap",
+            "Marked Date Table",
+            "Iterator Function"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “Iterator Function” is “DAX function such as SUMX evaluating an expression row-by-row before aggregating”.",
+          "skill": "scenario",
+          "topic": "Iterator Function",
+          "objective": "Identify when to apply Iterator Function in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "801f8e6467afe91c-17",
+          "prompt": "Power Query shaping implements staging cleanup before DAX analytical measures. Which option fits?",
+          "options": [
+            "Context Transition",
+            "DAX VAR Reuse",
+            "Marked Date Table",
+            "Iterator Function"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “Context Transition” is “CALCULATE converting an existing row context into an equivalent filter context”.",
+          "skill": "scenario",
+          "topic": "Context Transition",
+          "objective": "Identify when to apply Context Transition in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "801f8e6467afe91c-18",
+          "prompt": "Metric definitions from the KPI tree translate cleanly into explicit DAX measures. Which option fits?",
+          "options": [
+            "Bidirectional Trap",
+            "DAX VAR Reuse",
+            "Iterator Function",
+            "Context Transition"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “DAX VAR Reuse” is “Storing intermediate values inside variables so expressions evaluate once per cell cleanly”.",
+          "skill": "scenario",
+          "topic": "DAX VAR Reuse",
+          "objective": "Identify when to apply DAX VAR Reuse in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "801f8e6467afe91c-19",
+          "prompt": "You want a DAX measure for YoY Revenue Growth % that works cleanly across quarters, months, and regions. What model setup is mandatory for DATESYTD / SAMEPERIODLASTYEAR?",
+          "options": [
+            "A bidirectional many-to-many relationship directly on raw timestamp strings",
+            "A calculated column storing hard-coded prior-year values inside the fact table",
+            "A marked contiguous Date dimension table with a 1-to-many relationship to the fact table"
+          ],
+          "correctIndex": 2,
+          "explanation": "DAX time intelligence relies on an unbroken marked Date dimension joined 1-to-many to the fact table.",
+          "skill": "advanced",
+          "topic": "Power Query & Star Schema",
+          "objective": "Apply Power Query & Star Schema in a new situation and justify the result.",
+          "draft": true,
+          "difficulty": "advanced"
+        },
+        {
+          "id": "801f8e6467afe91c-20",
+          "prompt": "A measure calls [Total Revenue] three times inside an IF statement, slowing down matrix visuals.",
+          "options": [
+            "A Power BI model has two fact tables (Orders and Budgets) sharing dim_date and dim_region.",
+            "You need to understand why [Total Sales] behaves differently inside a measure vs a calculated column.",
+            "Combining 12 monthly CSV files in Power Query into one clean table before loading."
+          ],
+          "correctIndex": 0,
+          "explanation": "Using VAR and DIVIDE prevents zero-division errors and simplifies margin percentage DAX.",
+          "skill": "advanced",
+          "topic": "DAX Context & Performance",
+          "objective": "Apply DAX Context & Performance in a new situation and justify the result.",
+          "draft": true,
+          "difficulty": "advanced"
+        }
+      ]
+    },
+    {
+      "itemKey": "m04-i06-tableau-looker-executive-bi-storytelling-checkpoint",
+      "moduleOrder": 4,
+      "itemOrder": 6,
+      "title": "Tableau, Looker & Executive BI Storytelling checkpoint",
+      "passThreshold": 90,
+      "questions": [
+        {
+          "id": "92bb31287380d13f-1",
+          "prompt": "Which option best matches “Leading a dashboard or slide with the takeaway insight rather than a generic chart label”?",
+          "options": [
+            "Variance Narrative",
+            "Bullet Chart",
+            "Executive Headline",
+            "Drill-Through Governance"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “Executive Headline” is “Leading a dashboard or slide with the takeaway insight rather than a generic chart label”.",
+          "skill": "foundation",
+          "topic": "Executive Headline",
+          "objective": "Recognize the prerequisite concept Executive Headline.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "92bb31287380d13f-2",
+          "prompt": "Which option best matches “Explaining what moved a KPI versus budget/prior period, why it moved, and next action”?",
+          "options": [
+            "Extract vs Live Connection",
+            "Drill-Through Governance",
+            "Executive Headline",
+            "Variance Narrative"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “Variance Narrative” is “Explaining what moved a KPI versus budget/prior period, why it moved, and next action”.",
+          "skill": "foundation",
+          "topic": "Variance Narrative",
+          "objective": "Recognize the prerequisite concept Variance Narrative.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "92bb31287380d13f-3",
+          "prompt": "Which option best matches “Balancing in-memory query speed against real-time freshness for high-volume dashboards”?",
+          "options": [
+            "Extract vs Live Connection",
+            "Bullet Chart",
+            "Executive Headline",
+            "Variance Narrative"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “Extract vs Live Connection” is “Balancing in-memory query speed against real-time freshness for high-volume dashboards”.",
+          "skill": "foundation",
+          "topic": "Extract vs Live Connection",
+          "objective": "Recognize the prerequisite concept Extract vs Live Connection.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "92bb31287380d13f-4",
+          "prompt": "Which option best matches “Compact visual comparing actual performance against a target marker and qualitative bands”?",
+          "options": [
+            "Drill-Through Governance",
+            "Bullet Chart",
+            "Variance Narrative",
+            "Extract vs Live Connection"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “Bullet Chart” is “Compact visual comparing actual performance against a target marker and qualitative bands”.",
+          "skill": "foundation",
+          "topic": "Bullet Chart",
+          "objective": "Recognize the prerequisite concept Bullet Chart.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "92bb31287380d13f-5",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “Tableau level-of-detail calc computing aggregations at an exact specified grain independent of view”",
+          "options": [
+            "LookML Explore",
+            "Chart Junk Removal",
+            "FIXED LOD Expression",
+            "Dashboard Action Filter"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “FIXED LOD Expression” is “Tableau level-of-detail calc computing aggregations at an exact specified grain independent of view”.",
+          "skill": "concept",
+          "topic": "FIXED LOD Expression",
+          "objective": "Distinguish FIXED LOD Expression from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "92bb31287380d13f-6",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “Looker semantic model layer defining reusable joins, dimensions, and governed measures”",
+          "options": [
+            "Pre-Attentive Attribute",
+            "Dashboard Action Filter",
+            "FIXED LOD Expression",
+            "LookML Explore"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “LookML Explore” is “Looker semantic model layer defining reusable joins, dimensions, and governed measures”.",
+          "skill": "concept",
+          "topic": "LookML Explore",
+          "objective": "Distinguish LookML Explore from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "92bb31287380d13f-7",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “Visual cue like color, length, or position processed instantly before conscious reading”",
+          "options": [
+            "Pre-Attentive Attribute",
+            "Chart Junk Removal",
+            "FIXED LOD Expression",
+            "LookML Explore"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “Pre-Attentive Attribute” is “Visual cue like color, length, or position processed instantly before conscious reading”.",
+          "skill": "concept",
+          "topic": "Pre-Attentive Attribute",
+          "objective": "Distinguish Pre-Attentive Attribute from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "92bb31287380d13f-8",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “Eliminating redundant borders, 3D effects, and heavy gridlines to boost data-ink ratio”",
+          "options": [
+            "Dashboard Action Filter",
+            "Chart Junk Removal",
+            "LookML Explore",
+            "Pre-Attentive Attribute"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “Chart Junk Removal” is “Eliminating redundant borders, 3D effects, and heavy gridlines to boost data-ink ratio”.",
+          "skill": "concept",
+          "topic": "Chart Junk Removal",
+          "objective": "Distinguish Chart Junk Removal from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "92bb31287380d13f-9",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “Interactive click or hover linking summary KPI cards to granular drill-down views”",
+          "options": [
+            "FIXED LOD Expression",
+            "Pre-Attentive Attribute",
+            "Dashboard Action Filter",
+            "Chart Junk Removal"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “Dashboard Action Filter” is “Interactive click or hover linking summary KPI cards to granular drill-down views”.",
+          "skill": "concept",
+          "topic": "Dashboard Action Filter",
+          "objective": "Distinguish Dashboard Action Filter from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "92bb31287380d13f-10",
+          "prompt": "You want each customer's first purchase cohort date computed regardless of which dimensions sit on a Tableau sheet. Which option fits?",
+          "options": [
+            "LookML Explore",
+            "Chart Junk Removal",
+            "Dashboard Action Filter",
+            "FIXED LOD Expression"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “FIXED LOD Expression” is “Tableau level-of-detail calc computing aggregations at an exact specified grain independent of view”.",
+          "skill": "application",
+          "topic": "FIXED LOD Expression",
+          "objective": "Identify when to apply FIXED LOD Expression in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "92bb31287380d13f-11",
+          "prompt": "A dashboard uses 3D pie charts, rainbow gradients, and 18 KPI cards with no clear takeaway. Which option fits?",
+          "options": [
+            "LookML Explore",
+            "Pre-Attentive Attribute",
+            "Dashboard Action Filter",
+            "FIXED LOD Expression"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “LookML Explore” is “Looker semantic model layer defining reusable joins, dimensions, and governed measures”.",
+          "skill": "application",
+          "topic": "LookML Explore",
+          "objective": "Identify when to apply LookML Explore in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "92bb31287380d13f-12",
+          "prompt": "Clicking a region bar in an executive summary filters the trendline and customer table below. Which option fits?",
+          "options": [
+            "Chart Junk Removal",
+            "Pre-Attentive Attribute",
+            "FIXED LOD Expression",
+            "LookML Explore"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “Pre-Attentive Attribute” is “Visual cue like color, length, or position processed instantly before conscious reading”.",
+          "skill": "application",
+          "topic": "Pre-Attentive Attribute",
+          "objective": "Identify when to apply Pre-Attentive Attribute in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "92bb31287380d13f-13",
+          "prompt": "A live Tableau connection times out when 200 executives open the Monday morning deck simultaneously. Which option fits?",
+          "options": [
+            "Dashboard Action Filter",
+            "LookML Explore",
+            "Chart Junk Removal",
+            "Pre-Attentive Attribute"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “Chart Junk Removal” is “Eliminating redundant borders, 3D effects, and heavy gridlines to boost data-ink ratio”.",
+          "skill": "application",
+          "topic": "Chart Junk Removal",
+          "objective": "Identify when to apply Chart Junk Removal in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "92bb31287380d13f-14",
+          "prompt": "A Looker team needs reusable metric definitions governed in Git version control. Which option fits?",
+          "options": [
+            "FIXED LOD Expression",
+            "Pre-Attentive Attribute",
+            "Chart Junk Removal",
+            "Dashboard Action Filter"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “Dashboard Action Filter” is “Interactive click or hover linking summary KPI cards to granular drill-down views”.",
+          "skill": "application",
+          "topic": "Dashboard Action Filter",
+          "objective": "Identify when to apply Dashboard Action Filter in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "92bb31287380d13f-15",
+          "prompt": "KPI metric trees define which headlines belong on Page 1 of the executive suite. Which option fits?",
+          "options": [
+            "Executive Headline",
+            "Variance Narrative",
+            "Bullet Chart",
+            "Drill-Through Governance"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “Executive Headline” is “Leading a dashboard or slide with the takeaway insight rather than a generic chart label”.",
+          "skill": "scenario",
+          "topic": "Executive Headline",
+          "objective": "Identify when to apply Executive Headline in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "92bb31287380d13f-16",
+          "prompt": "Semantic layer models in LookML or star schemas power fast Tableau extracts. Which option fits?",
+          "options": [
+            "Extract vs Live Connection",
+            "Variance Narrative",
+            "Drill-Through Governance",
+            "Executive Headline"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “Variance Narrative” is “Explaining what moved a KPI versus budget/prior period, why it moved, and next action”.",
+          "skill": "scenario",
+          "topic": "Variance Narrative",
+          "objective": "Identify when to apply Variance Narrative in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "92bb31287380d13f-17",
+          "prompt": "SQL cohort logic parallels Tableau FIXED LOD customer-acquisition expressions. Which option fits?",
+          "options": [
+            "Bullet Chart",
+            "Executive Headline",
+            "Extract vs Live Connection",
+            "Variance Narrative"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “Extract vs Live Connection” is “Balancing in-memory query speed against real-time freshness for high-volume dashboards”.",
+          "skill": "scenario",
+          "topic": "Extract vs Live Connection",
+          "objective": "Identify when to apply Extract vs Live Connection in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "92bb31287380d13f-18",
+          "prompt": "Data quality and freshness checks establish executive trust in Monday reporting. Which option fits?",
+          "options": [
+            "Drill-Through Governance",
+            "Variance Narrative",
+            "Extract vs Live Connection",
+            "Bullet Chart"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “Bullet Chart” is “Compact visual comparing actual performance against a target marker and qualitative bands”.",
+          "skill": "scenario",
+          "topic": "Bullet Chart",
+          "objective": "Identify when to apply Bullet Chart in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "92bb31287380d13f-19",
+          "prompt": "In Tableau, you must group customers by their very first order year even when the worksheet is aggregated at the Product Category level. Which expression computes this reliably?",
+          "options": [
+            "MIN(YEAR([Order Date])) directly on the category shelf",
+            "{ INCLUDE [Category] : SUM([Sales]) }",
+            "{ FIXED [Customer ID] : MIN(YEAR([Order Date])) }"
+          ],
+          "correctIndex": 2,
+          "explanation": "FIXED computes the minimum order year per Customer ID independently of the worksheet's Category grain.",
+          "skill": "advanced",
+          "topic": "LOD & Semantic Modeling",
+          "objective": "Apply LOD & Semantic Modeling in a new situation and justify the result.",
+          "draft": true,
+          "difficulty": "advanced"
+        },
+        {
+          "id": "92bb31287380d13f-20",
+          "prompt": "CFO asks why Q3 gross margin missed plan by 240 bps despite higher unit volume.",
+          "options": [
+            "A dashboard title reads 'Sales Chart' instead of stating 'EMEA Churn Drove 70% of Q3 ARR Miss'.",
+            "You need to show revenue actual vs quarterly quota across 10 sales territories in minimal space.",
+            "Analysts export raw CSVs because the executive view lacks a clean operational drill-down."
+          ],
+          "correctIndex": 0,
+          "explanation": "Two colors in a chart carry no meaning while failing red-green colorblind contrast.",
+          "skill": "advanced",
+          "topic": "Executive Storytelling",
+          "objective": "Apply Executive Storytelling in a new situation and justify the result.",
+          "draft": true,
+          "difficulty": "advanced"
+        }
+      ]
+    }
+  ]
+}

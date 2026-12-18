@@ -1,5 +1,5 @@
 import { and, asc, eq } from "drizzle-orm";
-import { courses, db, missions, moduleItems, modules } from "@/db";
+import { assignments, courses, db, missions, moduleItems, modules } from "@/db";
 
 const catalogFields = {
   id: courses.id,
@@ -50,7 +50,7 @@ export async function getPublishedRoadmap(slug: string) {
       learning_objectives: modules.learningObjectives,
     }).from(modules).where(eq(modules.courseId, course.id)).orderBy(asc(modules.orderIndex));
 
-    // The public preview contains item titles and planned effort. Answer keys and lesson content stay private.
+    // The public preview contains item titles, planned effort, and assignment briefs. Answer keys and lesson content stay private.
     const items = await tx.select({
       module_id: moduleItems.moduleId,
       id: moduleItems.id,
@@ -59,7 +59,10 @@ export async function getPublishedRoadmap(slug: string) {
       order_index: moduleItems.orderIndex,
       target_duration_minutes: moduleItems.targetDurationMinutes,
       topic_bullets: moduleItems.topicBullets,
+      assignment_prompt: assignments.prompt,
+      assignment_type: assignments.type,
     }).from(moduleItems).innerJoin(modules, eq(modules.id, moduleItems.moduleId))
+      .leftJoin(assignments, eq(assignments.moduleItemId, moduleItems.id))
       .where(eq(modules.courseId, course.id)).orderBy(asc(modules.orderIndex), asc(moduleItems.orderIndex));
 
     const itemsByModule = new Map<string, typeof items>();

@@ -1,27 +1,27 @@
 # AGENTS.md — PL Academy Engineering & Product Guardrails
 
 ## 1. Source of Truth & Architecture
-Before creating or modifying any code, always read the locked specification documents inside `/docs/`:
+Before creating or modifying any code, always review the specification documents inside `/docs/` alongside the modular curriculum repository structure:
 - `/docs/pl_academy_prd.md` — Product requirements, roles, user journeys, and visual rules.
 - `/docs/system_design_document.md` — System architecture, 9:00 PM drip math, integrity guard, and caching.
-- `/docs/database_design.md` — 21-table PostgreSQL + Drizzle ORM schema (CUID2/NanoID `text` primary keys).
+- `/docs/database_design.md` — PostgreSQL + Drizzle ORM schema (`nanoid` `text` primary keys).
 - `/docs/api_documentation.md` — Next.js App Router REST API contracts and standard error shapes.
-- `/docs/project_structure.md` — Clean separation of Frontend (`src/app/(public|auth|portal|admin)`, `src/components`, `src/hooks`) and Backend (`src/db`, `src/server`, `src/app/api`, `src/inngest`).
-- `/docs/curriculum_engine.md` — 6-layer course architecture, ~2-hour YouTube class assembly, Dual-Track branching, and Bonus Electives.
+- `/docs/project_structure.md` — Separation of Frontend (`src/app/(public|auth|portal|admin)`, `src/components`, `src/hooks`) and Backend (`src/db`, `src/server`, `src/app/api`, `src/inngest`).
+- `/docs/curriculum_engine.md` — 6-layer course architecture, Dual-Track branching, and Bonus Electives.
+- `content/courses/<slug>/` & `content/schemas/course.schema.json` — Open-source per-course JSON bundles (`course.json`, `videos.json`, `readings.json`, `quizzes.json`) loaded idempotently by `src/db/seed.ts` and validated via `npm run validate:content`.
 
 ### Core Tech Stack
 - **Framework:** Next.js (App Router, TypeScript), Tailwind CSS, shadcn/ui
 - **Auth:** Better Auth (Google, GitHub, Facebook OAuth + Signed JWT Cookie Cache)
-- **Database:** PostgreSQL (Neon / Supabase) + Drizzle ORM
+- **Database:** PostgreSQL (Neon / Supabase / embedded local PG) + Drizzle ORM
 - **AI & Voice:** Vercel AI SDK (Gemini, OpenAI, Anthropic with client-only BYOK headers) + Gemini Multimodal Live API
 - **Background Jobs & Email:** Inngest (async course generation & daily `03:00 UTC` dead-link cron) + Resend (Welcome Emails)
 
-### Global Quality-First YouTube Sourcing Policy
-- Treat **Hindi, English, and Bangla** as equal eligible high-quality pools; never force any single language as a rigid primary tier.
-- Search YouTube Data API v3 (`videoEmbeddable=true`) across Hindi, English, and Bangla candidate queries for each class/conceptual session's `topic_bullets`.
-- Score candidates by **syllabus topic-bullet coverage, educator/university rigor (MIT OCW, Stanford, Harvard, CMU, Princeton, and vetted Hindi/Bangla/English educators), clarity, and recency**—never by view count alone.
-- Pick the **best-fit language per class** (1 deep `90–120 min` lecture or `3–6` sequenced sub-videos totaling `~1.5–2.0 hours`). If the winning language covers the topic bullets well, do not append redundant videos from another language; combine languages only when a specific sub-topic lacks quality coverage in the winning language.
-- Populate `fallback_suggestions` with 3 highest-scoring runner-up academic backups spanning Hindi, English, and Bangla.
+### Global Quality-First & Topic-Discussion-First YouTube Sourcing Policy
+- Treat **Hindi, English, and Bangla** as equal eligible high-quality pools; never force any single language as a rigid primary tier for general courses (Bangla-medium language courses `PL-ARA-101`, `PL-CHN-101`, and `PL-TUR-101` prioritize Bangla explanations).
+- Search/verify public, embeddable (`embeddable=true`), region-unrestricted YouTube videos covering each class or conceptual session's `topic_bullets`.
+- Prioritize **topical concept coverage & teaching clarity** over rigid `45m`/`2h` duration buckets: accept educational videos between **3 minutes (`180`s) and 5 hours (`18000`s)**, selecting **1–2 crisp, high-signal videos** per class without filler padding.
+- Populate `fallback_suggestions` with up to 3 runner-up academic backups spanning Hindi, English, and Bangla.
 
 ---
 
@@ -29,45 +29,48 @@ Before creating or modifying any code, always read the locked specification docu
 
 1. **Theme & Dual Aesthetic:**
    - **All Public, Auth, Portal, Workspace & Admin Routes:** Distraction-free dark theme (`#09090B` Obsidian Charcoal background, `#111113` surface cards, `#14532D` / `#10B981` Deep Forest Green accents, `#F59E0B` Amber highlights).
-   - **Certificates & Public Verification (`/verify` & `/verify/[trackingNo]`):** Ultra-minimalist off-white cotton paper (`#FAF9F6`) inspired by MIT Professional Education & Stanford Online, with borderless landscape layout, Islamic geometric girih watermark, small bottom-right QR code, Tracking Number, and dual signatures (**Professor YT**, **Professor Tou**).
+   - **Certificates & Public Verification (`/verify` & `/verify/[trackingNo]`):** Ultra-minimalist off-white cotton paper (`#FAF9F6`) inspired by MIT Professional Education & Stanford Online, with borderless landscape layout, Islamic geometric girih watermark, small bottom-right QR code, Tracking Number (`PLA-2026-DEMO-00101` etc.), and dual signatures (**Professor YT**, **Professor Tou**).
 
 2. **Authentication (`/login` Only — No Separate Register Page):**
    - Provide a single minimalist Sign In page at `/login` featuring only the **PL Academy** emblem/title and OAuth buttons for **Google (Gmail)**, **GitHub**, and **Facebook**.
    - First-time OAuth logins automatically create the learner record, generate a unique `student_code` (e.g., `PLA-2026-0412`), sync browser IANA timezone, and dispatch a Welcome Email.
 
-3. **Hidden Student Portal (`/dashboard`):**
-   - **Never** expose `Student Portal` or `Dashboard` prominently on the public homepage or public front navigation.
-   - Keep `/dashboard` protected behind authentication and accessible only via the authenticated user's profile menu or direct URL (`/dashboard`).
+3. **Hidden Student Portal (`/dashboard`) & Unified Navbar:**
+   - **Never** expose `Student Portal` or `Dashboard` prominently on the public homepage or public front navigation (`Open course catalog` on `/` shows 6 featured courses without category filter pills; full filtering lives on `/courses`).
+   - Keep `/dashboard` protected behind authentication and accessible via `ProfileDropdown` or direct URL, without duplicate Logout/Gems header clutter. `/admin` shares the same unified top navbar and includes a **Students & Notices** monitoring + announcement tab (`POST /api/admin/notices`).
 
-4. **Strictly Separated News & Blog Feeds (Zero Mixing + No Pinned Admin Notice):**
-   - Do **NOT** render any pinned `Admin Notice` banner anywhere.
-   - Keep the three feeds completely isolated on separate routes—never mix posts from one feed into another:
-     - **Daily News (`/news`):** Automated daily briefing filtered by `All`, `Business`, `Art`, `Tech`, and `Science`.
-     - **Admin Blog (`/blog/admin`):** Official platform articles written by Admin only.
-     - **Student Blog (`/blog/student`):** Articles written by learners + compact `+ Write Post` tab/form for logged-in learners.
-   - **Detailed Blog Pages (`/blog/[slug]`):** Every Admin and Student blog card must link to a full detail page (`/blog/[slug]`) showing the complete article, tags, copyable share link, and authenticated comments thread (with Admin permanent delete capability).
+4. **Strictly Separated News & Blog Feeds (`/news` + Unified `/blog` with 2 Isolated Tabs):**
+   - Do **NOT** render any pinned `Admin Notice` banner on public feeds.
+   - **Daily News (`/news`):** Automated daily briefing filtered by `All`, `Business`, `Art`, `Tech`, and `Science`.
+   - **Blog (`/blog`):** Single unified route with two completely separate tabs — **Student** (`/blog?tab=student`, featuring learner essays + compact `+ Write Post` composer for logged-in users) and **Admin** (`/blog?tab=admin`, official platform articles written by Admin only); `/blog/student` and `/blog/admin` redirect cleanly to `/blog?tab=...`.
+   - **Detailed Blog Pages (`/blog/[slug]`):** Full article view with tags, copyable share link, and authenticated comments thread (Admin permanent delete capability).
 
-5. **Unified Inline Workspace (`/courses/[slug]` — No Separate `/arena` Page):**
-   - Videos (`~2-hour` sequenced YouTube classes), Text Instructions, Conceptual Deep-Dive Sessions, Inline Anti-Cheat Module Quizzes (`90%` pass gate), Inline Interleaved Assignments, Module/Mission Projects, Final Capstone, and Mock Interviews/Defenses all render inline in the main stage with `Previous` / `Next` navigation.
-   - Right Collapsible Syllabus Rail displays `Running Module` progress, `Search Lesson`, optional Dual-Track selector (`Industry` vs. `Thesis`), 3-level `Mission → Module → Items` tree, and collapsible `Bonus Electives`.
+5. **Full-Width Animated Minimalist Roadmap (`/roadmap/[slug]`):**
+   - Render a centered full-width `roadmap.sh`-style vertical spine & alternating branch pills (`max-width: 1160px`) with GPU-accelerated SVG connector animations (`prefers-reduced-motion` respected), header `EnrollButton`, and a subtle footer link (`Suggest a better video or improve this roadmap on GitHub →`) pointing to `content/courses/<slug>`. No right-side `StageInspector` drawer.
 
-6. **Whole-Web Integrity Guard with Smart Copy/Paste Allowlist:**
-   - Mount `GlobalIntegrityGuard` in `src/app/layout.tsx` to block copy, paste, cut, and right-click across protected course videos, Learning Insights, instructions, and quizzes, plus `PrintScreen` deterrence, focus-blur, and a subtle floating user-email watermark.
-   - Explicitly allow copy/paste inside any container with `data-allow-copy="true"` (**Assignment/Project/Capstone submission boxes**, **Daily News & Blog pages/links**, **Keep Notes**, **Drive/Docs course-request input**, **Tracking Number search**, and **BYOK settings**).
+6. **Unified Inline Workspace (`/courses/[slug]` — No Separate `/arena` Page):**
+   - **Distraction-Free YouTube Player:** Uses `controls=0&rel=0&modestbranding=1&iv_load_policy=3`, a custom React control bar, and an Obsidian Resume Overlay when `paused`/`ended` to mask native `"More videos"` recommendations.
+   - **Recommended Blogs & Reading:** Displays **1–2 curated Further Reading links** (`blog`, `docs`, or `guide`) directly below the video player (`data-allow-copy="true"`).
+   - **Extensible Plugin Registry (`src/components/plugins/registry.ts`):** Opt-in per-course tools (`leetcode`, `dsa_visualizer`, `monaco`, `excalidraw`, `fde_roleplay`) load lazily via `next/dynamic` using `CoursePluginDefinition`.
+   - **Right Collapsible Syllabus Rail:** Displays `Running Module` progress, `Search Lesson`, optional Dual-Track selector, stacked non-squished module lock badges, 3-level `Mission → Module → Items` tree, and collapsible `Bonus Electives`.
 
-7. **3-Course Focus Cap & Soft Cancel:**
-   - Enforce a maximum of **3 active enrolled courses** per learner (`Bonus Electives` inside an enrolled course do not count toward the 3-course cap).
-   - Allow soft-cancelling an active course at any time with an explicit confirmation warning that re-enrolling resets progression to **Day 1, Module 1**.
+7. **Whole-Web Integrity Guard with Smart Copy/Paste Allowlist:**
+   - Mount `GlobalIntegrityGuard` in `src/app/layout.tsx` to deter copy, paste, cut, right-click, and screen capture across protected course videos, Learning Insights, instructions, and quizzes, with focus-blur and a subtle user-email watermark.
+   - Explicitly allow copy/paste inside containers with `data-allow-copy="true"` (**Assignment/Project/Capstone submission boxes**, **Recommended Blogs & Reading**, **Daily News & Blog pages**, **Keep Notes**, **Workspace plugins**, **Drive/Docs course-request input**, **Tracking Number search**, and **BYOK settings**).
 
-8. **Courses Added Last (Demo Seed Only During Development):**
-   - During Phases 1–4, seed and use only **1 lightweight demo course (`PL-DEMO-101`)** so all platform workflows can be tested end-to-end quickly. Full production courses are added in Phase 5 via the Admin Control Room.
+8. **Strict 3-Active-Course Focus Cap (No Student Soft-Cancel):**
+   - Enforce a maximum of **3 active enrolled courses** per learner (`Bonus Electives` excluded).
+   - Student-initiated soft-cancel is disabled (`403 SOFT_CANCEL_DISABLED`). Learners must complete/finish one active course to free a slot before enrolling in a fourth course.
 
 ---
 
 ## 3. Verification Gate Before Completing Any Task
 Before finishing any pull request or task:
-1. Run `npm run typecheck` and ensure zero TypeScript errors.
-2. Run `npm run build` and ensure the production build succeeds cleanly.
+1. Run `npm run validate:content` and ensure all `content/courses/*` bundles pass cleanly.
+2. Run `npm run typecheck` and ensure zero TypeScript errors.
+3. Run `npm run lint` and ensure zero lint errors or warnings.
+4. Run `npm test` and ensure all tests pass.
+5. Run `npm run build` and ensure the production build succeeds cleanly.
 
 <!-- BEGIN:nextjs-agent-rules -->
 

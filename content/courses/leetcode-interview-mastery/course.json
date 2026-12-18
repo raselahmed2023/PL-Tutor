@@ -1,0 +1,1158 @@
+{
+  "schemaVersion": 1,
+  "code": "PL-LC-201",
+  "slug": "leetcode-interview-mastery",
+  "category": "Science",
+  "title": "LeetCode Coding Interview Mastery",
+  "summary": "Pattern-first technical coding interview mastery across Arrays, Hashing, Two Pointers, Sliding Window, Stack, Binary Search, Linked Lists, Trees, Tries, Heaps, Backtracking, Graphs, 1D/2D DP, Greedy, Intervals, and Bit Manipulation.",
+  "language": "English",
+  "totalHours": 64,
+  "isPublished": false,
+  "hasDualTrack": false,
+  "maxPlaybackSpeed": 2,
+  "dripHourLocal": 21,
+  "enabledPlugins": [
+    "leetcode",
+    "dsa_visualizer"
+  ],
+  "roadmapMetadata": {
+    "difficulty": "intermediate",
+    "video_sourcing_policy": "quality-first-hi-en-bn"
+  },
+  "missions": [
+    {
+      "title": "Mission 01: Core Linear & Search Patterns",
+      "trackKey": "shared",
+      "isBonusReward": false
+    },
+    {
+      "title": "Mission 02: Hierarchical, Backtracking & Graph Patterns",
+      "trackKey": "shared",
+      "isBonusReward": false
+    },
+    {
+      "title": "Mission 03: Dynamic Programming, Greedy & Mock Synthesis",
+      "trackKey": "shared",
+      "isBonusReward": false
+    }
+  ],
+  "modules": [
+    {
+      "orderIndex": 1,
+      "title": "Arrays, Hashing, Two Pointers & Sliding Window",
+      "mission": "Mission 01: Core Linear & Search Patterns",
+      "isCareerPrep": false,
+      "learningObjectives": [
+        "Eliminate quadratic loops using hash complements, frequency buckets, and prefix sums",
+        "Prove O(n) window invariants with opposite-ends two pointers and sliding windows"
+      ],
+      "items": [
+        {
+          "key": "m01-i01-class-01-arrays-hashing-frequency-maps",
+          "orderIndex": 1,
+          "itemType": "class",
+          "title": "Class 01: Arrays, Hashing & Frequency Maps",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "O(1) hash complement lookups (Two Sum pattern)",
+            "Frequency counters and canonical anagram keys",
+            "Bucket sort for O(n) Top-K frequent elements",
+            "Prefix sums and product-except-self without division",
+            "Handling duplicates and hash collision trade-offs",
+            "Time vs auxiliary space trade-off justification"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 01: Arrays, Hashing & Frequency Maps establishes why O(1) hash complement lookups (Two Sum pattern) and Frequency counters and canonical anagram keys matter in real professional work.",
+            "practicalConnection": "Recognizing when a hash map or prefix array replaces a nested loop unlocks linear solutions on nearly every array interview.",
+            "applications": [
+              "O(1) hash complement lookups (Two Sum pattern) in production or applied projects",
+              "Frequency counters and canonical anagram keys in production or applied projects",
+              "Bucket sort for O(n) Top-K frequent elements in production or applied projects"
+            ],
+            "outcome": "You can apply O(1) hash complement lookups (Two Sum pattern) in a real project and defend your trade-offs."
+          },
+          "instructionMarkdown": null,
+          "pluginData": {
+            "leetcode_slugs": [
+              "two-sum",
+              "contains-duplicate",
+              "valid-anagram",
+              "group-anagrams",
+              "top-k-frequent-elements"
+            ]
+          },
+          "assignment": null
+        },
+        {
+          "key": "m01-i02-homework-01-arrays-hashing-problem-set",
+          "orderIndex": 2,
+          "itemType": "assignment",
+          "title": "Homework 01: Arrays & Hashing Problem Set",
+          "targetDurationMinutes": 30,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Solve at least three of the class LeetCode array/hashing problems, verify accepted submissions via the LeetCode plugin, and write time/space complexity notes with edge cases.",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "Solve at least three of the class LeetCode array/hashing problems, verify accepted submissions via the LeetCode plugin, and write time/space complexity notes with edge cases.",
+            "rubric": [
+              {
+                "criterion": "Correct pattern choice",
+                "points": 34
+              },
+              {
+                "criterion": "Verified solutions and invariants",
+                "points": 33
+              },
+              {
+                "criterion": "Accurate complexity bounds",
+                "points": 33
+              }
+            ]
+          }
+        },
+        {
+          "key": "m01-i03-class-02-two-pointers-sliding-window-patterns",
+          "orderIndex": 3,
+          "itemType": "class",
+          "title": "Class 02: Two Pointers & Sliding Window Patterns",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Opposite-ends two pointers on sorted arrays and strings",
+            "Sorting + deduplication skip rules in 3Sum",
+            "Variable sliding window expand/shrink invariants",
+            "Last-seen character index jumps in substrings",
+            "Running minimum buy price for stock profit",
+            "Tracing pointer motion visually to catch off-by-one bugs"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 02: Two Pointers & Sliding Window Patterns establishes why Opposite-ends two pointers on sorted arrays and strings and Sorting + deduplication skip rules in 3Sum matter in real professional work.",
+            "practicalConnection": "Two pointers and sliding windows turn O(n^2) pair and substring searches into crisp O(n) passes.",
+            "applications": [
+              "Opposite-ends two pointers on sorted arrays and strings in production or applied projects",
+              "Sorting + deduplication skip rules in 3Sum in production or applied projects",
+              "Variable sliding window expand/shrink invariants in production or applied projects"
+            ],
+            "outcome": "You can apply Opposite-ends two pointers on sorted arrays and strings in a real project and defend your trade-offs."
+          },
+          "instructionMarkdown": null,
+          "pluginData": {
+            "leetcode_slugs": [
+              "valid-palindrome",
+              "two-sum-ii-input-array-is-sorted",
+              "3sum",
+              "best-time-to-buy-and-sell-stock",
+              "longest-substring-without-repeating-characters"
+            ]
+          },
+          "assignment": null
+        },
+        {
+          "key": "m01-i04-homework-02-two-pointers-sliding-window-problem-set",
+          "orderIndex": 4,
+          "itemType": "assignment",
+          "title": "Homework 02: Two Pointers & Sliding Window Problem Set",
+          "targetDurationMinutes": 30,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Solve at least three two-pointer and sliding-window problems, trace window invariants in the DSA Visualizer, and document duplicate-skip rules.",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "Solve at least three two-pointer and sliding-window problems, trace window invariants in the DSA Visualizer, and document duplicate-skip rules.",
+            "rubric": [
+              {
+                "criterion": "Loop invariant clarity",
+                "points": 34
+              },
+              {
+                "criterion": "Edge-case and duplicate handling",
+                "points": 33
+              },
+              {
+                "criterion": "Linear runtime verification",
+                "points": 33
+              }
+            ]
+          }
+        },
+        {
+          "key": "m01-i05-arrays-hashing-two-pointers-sliding-window-checkpoint",
+          "orderIndex": 5,
+          "itemType": "quiz",
+          "title": "Arrays, Hashing, Two Pointers & Sliding Window checkpoint",
+          "targetDurationMinutes": 20,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        }
+      ]
+    },
+    {
+      "orderIndex": 2,
+      "title": "Stack, Binary Search & Linked Lists",
+      "mission": "Mission 01: Core Linear & Search Patterns",
+      "isCareerPrep": false,
+      "learningObjectives": [
+        "Solve next-greater and histogram challenges with monotonic stacks",
+        "Apply binary search on rotated arrays and answer spaces plus O(1)-space linked list edits"
+      ],
+      "items": [
+        {
+          "key": "m02-i01-class-03-stack-monotonic-stack-patterns",
+          "orderIndex": 1,
+          "itemType": "class",
+          "title": "Class 03: Stack & Monotonic Stack Patterns",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "LIFO bracket matching and RPN stack evaluation",
+            "O(1) Min Stack state pairing",
+            "Monotonic decreasing stack for next warmer day",
+            "Largest rectangle in histogram boundary widths",
+            "Amortized O(n) push/pop complexity proofs",
+            "Handling empty stacks and remaining unpopped items"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 03: Stack & Monotonic Stack Patterns establishes why LIFO bracket matching and RPN stack evaluation and O(1) Min Stack state pairing matter in real professional work.",
+            "practicalConnection": "Monotonic stacks track pending elements waiting for a larger or smaller boundary in one linear pass.",
+            "applications": [
+              "LIFO bracket matching and RPN stack evaluation in production or applied projects",
+              "O(1) Min Stack state pairing in production or applied projects",
+              "Monotonic decreasing stack for next warmer day in production or applied projects"
+            ],
+            "outcome": "You can apply LIFO bracket matching and RPN stack evaluation in a real project and defend your trade-offs."
+          },
+          "instructionMarkdown": null,
+          "pluginData": {
+            "leetcode_slugs": [
+              "valid-parentheses",
+              "min-stack",
+              "evaluate-reverse-polish-notation",
+              "daily-temperatures",
+              "largest-rectangle-in-histogram"
+            ]
+          },
+          "assignment": null
+        },
+        {
+          "key": "m02-i02-homework-03-stack-monotonic-stack-drill",
+          "orderIndex": 2,
+          "itemType": "assignment",
+          "title": "Homework 03: Stack & Monotonic Stack Drill",
+          "targetDurationMinutes": 30,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Solve three stack problems including one monotonic stack question, verify submissions, and explain why amortized time remains O(n).",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "Solve three stack problems including one monotonic stack question, verify submissions, and explain why amortized time remains O(n).",
+            "rubric": [
+              {
+                "criterion": "Stack invariant proof",
+                "points": 34
+              },
+              {
+                "criterion": "Amortized complexity explanation",
+                "points": 33
+              },
+              {
+                "criterion": "Boundary handling",
+                "points": 33
+              }
+            ]
+          }
+        },
+        {
+          "key": "m02-i03-class-04-binary-search-on-sorted-arrays-answer-spaces",
+          "orderIndex": 3,
+          "itemType": "class",
+          "title": "Class 04: Binary Search on Sorted Arrays & Answer Spaces",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Classic binary search and overflow-safe midpoints",
+            "Treating a sorted 2D matrix as a 1D index space",
+            "Binary search on monotonic feasibility answers (Koko)",
+            "Finding pivot and target in rotated sorted arrays",
+            "Inclusive [left, right] vs half-open bounds",
+            "Avoiding infinite loops on 2-element search intervals"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 04: Binary Search on Sorted Arrays & Answer Spaces establishes why Classic binary search and overflow-safe midpoints and Treating a sorted 2D matrix as a 1D index space matter in real professional work.",
+            "practicalConnection": "Binary search applies far beyond sorted arrays whenever a feasibility check flips cleanly from false to true.",
+            "applications": [
+              "Classic binary search and overflow-safe midpoints in production or applied projects",
+              "Treating a sorted 2D matrix as a 1D index space in production or applied projects",
+              "Binary search on monotonic feasibility answers (Koko) in production or applied projects"
+            ],
+            "outcome": "You can apply Classic binary search and overflow-safe midpoints in a real project and defend your trade-offs."
+          },
+          "instructionMarkdown": null,
+          "pluginData": {
+            "leetcode_slugs": [
+              "binary-search",
+              "search-a-2d-matrix",
+              "koko-eating-bananas",
+              "find-minimum-in-rotated-sorted-array",
+              "search-in-rotated-sorted-array"
+            ]
+          },
+          "assignment": null
+        },
+        {
+          "key": "m02-i04-homework-04-binary-search-answer-space-set",
+          "orderIndex": 4,
+          "itemType": "assignment",
+          "title": "Homework 04: Binary Search & Answer-Space Set",
+          "targetDurationMinutes": 30,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Solve three binary search problems spanning 2D search, answer-space search, and rotated arrays, and document loop termination conditions.",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "Solve three binary search problems spanning 2D search, answer-space search, and rotated arrays, and document loop termination conditions.",
+            "rubric": [
+              {
+                "criterion": "Monotonic predicate framing",
+                "points": 34
+              },
+              {
+                "criterion": "Termination bound correctness",
+                "points": 33
+              },
+              {
+                "criterion": "O(log n) verification",
+                "points": 33
+              }
+            ]
+          }
+        },
+        {
+          "key": "m02-i05-class-05-linked-lists-fast-slow-pointers-lru-cache",
+          "orderIndex": 5,
+          "itemType": "class",
+          "title": "Class 05: Linked Lists, Fast-Slow Pointers & LRU Cache",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Sentinel dummy heads for clean edge handling",
+            "Iterative and recursive in-place list reversal",
+            "Floyd fast-and-slow pointer cycle detection",
+            "Two-pointer n-gap removal from list end",
+            "Merging sorted linked lists cleanly",
+            "LRU Cache via Hash Map + Doubly Linked List"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 05: Linked Lists, Fast-Slow Pointers & LRU Cache establishes why Sentinel dummy heads for clean edge handling and Iterative and recursive in-place list reversal matter in real professional work.",
+            "practicalConnection": "Pointer discipline and sentinel nodes eliminate null-pointer edge failures during live coding interviews.",
+            "applications": [
+              "Sentinel dummy heads for clean edge handling in production or applied projects",
+              "Iterative and recursive in-place list reversal in production or applied projects",
+              "Floyd fast-and-slow pointer cycle detection in production or applied projects"
+            ],
+            "outcome": "You can apply Sentinel dummy heads for clean edge handling in a real project and defend your trade-offs."
+          },
+          "instructionMarkdown": null,
+          "pluginData": {
+            "leetcode_slugs": [
+              "reverse-linked-list",
+              "merge-two-sorted-lists",
+              "linked-list-cycle",
+              "remove-nth-node-from-end-of-list",
+              "lru-cache"
+            ]
+          },
+          "assignment": null
+        },
+        {
+          "key": "m02-i06-homework-05-linked-list-lru-cache-implementation",
+          "orderIndex": 6,
+          "itemType": "assignment",
+          "title": "Homework 05: Linked List & LRU Cache Implementation",
+          "targetDurationMinutes": 30,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Solve three linked-list/cache problems including LRU Cache, trace pointer re-linking step-by-step, and verify O(1) cache ops.",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "Solve three linked-list/cache problems including LRU Cache, trace pointer re-linking step-by-step, and verify O(1) cache ops.",
+            "rubric": [
+              {
+                "criterion": "Pointer safety",
+                "points": 34
+              },
+              {
+                "criterion": "LRU O(1) design",
+                "points": 33
+              },
+              {
+                "criterion": "Edge-case tests (1-node, head removal)",
+                "points": 33
+              }
+            ]
+          }
+        },
+        {
+          "key": "m02-i07-project-01-linear-patterns-cache-design-workbench",
+          "orderIndex": 7,
+          "itemType": "project",
+          "title": "Project 01: Linear Patterns & Cache Design Workbench",
+          "targetDurationMinutes": 90,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Implement and test a clean library covering sliding window, monotonic stack, binary search on answer, and an O(1) LRU Cache with edge-case unit tests.",
+          "pluginData": null,
+          "assignment": {
+            "type": "module_project",
+            "prompt": "Implement and test a clean library covering sliding window, monotonic stack, binary search on answer, and an O(1) LRU Cache with edge-case unit tests.",
+            "rubric": [
+              {
+                "criterion": "Algorithm correctness",
+                "points": 34
+              },
+              {
+                "criterion": "Test coverage",
+                "points": 33
+              },
+              {
+                "criterion": "Complexity documentation",
+                "points": 33
+              }
+            ]
+          }
+        },
+        {
+          "key": "m02-i08-stack-binary-search-linked-lists-checkpoint",
+          "orderIndex": 8,
+          "itemType": "quiz",
+          "title": "Stack, Binary Search & Linked Lists checkpoint",
+          "targetDurationMinutes": 20,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        }
+      ]
+    },
+    {
+      "orderIndex": 3,
+      "title": "Trees, Tries & Heaps / Priority Queues",
+      "mission": "Mission 02: Hierarchical, Backtracking & Graph Patterns",
+      "isCareerPrep": false,
+      "learningObjectives": [
+        "Solve recursive tree/BST problems using bottom-up return values and (min, max) bounds",
+        "Build prefix Tries and dual-heap streaming algorithms"
+      ],
+      "items": [
+        {
+          "key": "m03-i01-class-06-binary-trees-bsts-recursive-traversals",
+          "orderIndex": 1,
+          "itemType": "class",
+          "title": "Class 06: Binary Trees, BSTs & Recursive Traversals",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Preorder, inorder, and postorder DFS patterns",
+            "Level-order BFS snapshots with FIFO queues",
+            "Mirroring and recursive subtree height calculation",
+            "Validating BST invariants with global (min, max) bounds",
+            "Lowest Common Ancestor splitting in BSTs",
+            "Iterative DFS stack vs call-stack space complexity"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 06: Binary Trees, BSTs & Recursive Traversals establishes why Preorder, inorder, and postorder DFS patterns and Level-order BFS snapshots with FIFO queues matter in real professional work.",
+            "practicalConnection": "Choosing between top-down bounds and bottom-up subtree aggregation simplifies almost every tree question.",
+            "applications": [
+              "Preorder, inorder, and postorder DFS patterns in production or applied projects",
+              "Level-order BFS snapshots with FIFO queues in production or applied projects",
+              "Mirroring and recursive subtree height calculation in production or applied projects"
+            ],
+            "outcome": "You can apply Preorder, inorder, and postorder DFS patterns in a real project and defend your trade-offs."
+          },
+          "instructionMarkdown": null,
+          "pluginData": {
+            "leetcode_slugs": [
+              "invert-binary-tree",
+              "maximum-depth-of-binary-tree",
+              "binary-tree-level-order-traversal",
+              "validate-binary-search-tree",
+              "lowest-common-ancestor-of-a-binary-search-tree"
+            ]
+          },
+          "assignment": null
+        },
+        {
+          "key": "m03-i02-homework-06-tree-bst-traversal-set",
+          "orderIndex": 2,
+          "itemType": "assignment",
+          "title": "Homework 06: Tree & BST Traversal Set",
+          "targetDurationMinutes": 30,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Solve three tree/BST problems covering BFS level order, BST validation, and LCA, explaining why local parent-child checks fail BST validation.",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "Solve three tree/BST problems covering BFS level order, BST validation, and LCA, explaining why local parent-child checks fail BST validation.",
+            "rubric": [
+              {
+                "criterion": "Traversal design",
+                "points": 34
+              },
+              {
+                "criterion": "Global BST bound proof",
+                "points": 33
+              },
+              {
+                "criterion": "Clean recursion base cases",
+                "points": 33
+              }
+            ]
+          }
+        },
+        {
+          "key": "m03-i03-class-07-tries-prefix-trees-heap-priority-queue-patterns",
+          "orderIndex": 3,
+          "itemType": "class",
+          "title": "Class 07: Tries (Prefix Trees) & Heap / Priority Queue Patterns",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Trie node design for O(L) prefix and word lookup",
+            "Wildcard '.' DFS branching over Trie children",
+            "K-sized min-heap for Kth largest element",
+            "Top-K frequency tie-breaking with priority queues",
+            "Two-heap (max-heap + min-heap) streaming median",
+            "O(n) heapify vs O(n log k) selection trade-offs"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 07: Tries (Prefix Trees) & Heap / Priority Queue Patterns establishes why Trie node design for O(L) prefix and word lookup and Wildcard '.' DFS branching over Trie children matter in real professional work.",
+            "practicalConnection": "Tries accelerate prefix dictionaries while heaps maintain top-k and median streams without full re-sorting.",
+            "applications": [
+              "Trie node design for O(L) prefix and word lookup in production or applied projects",
+              "Wildcard '.' DFS branching over Trie children in production or applied projects",
+              "K-sized min-heap for Kth largest element in production or applied projects"
+            ],
+            "outcome": "You can apply Trie node design for O(L) prefix and word lookup in a real project and defend your trade-offs."
+          },
+          "instructionMarkdown": null,
+          "pluginData": {
+            "leetcode_slugs": [
+              "implement-trie-prefix-tree",
+              "design-add-and-search-words-data-structure",
+              "kth-largest-element-in-an-array",
+              "top-k-frequent-words",
+              "find-median-from-data-stream"
+            ]
+          },
+          "assignment": null
+        },
+        {
+          "key": "m03-i04-homework-07-trie-priority-queue-practice-set",
+          "orderIndex": 4,
+          "itemType": "assignment",
+          "title": "Homework 07: Trie & Priority Queue Practice Set",
+          "targetDurationMinutes": 30,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Solve three Trie or Heap problems (including Trie implementation or streaming median) and analyze memory/time complexity.",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "Solve three Trie or Heap problems (including Trie implementation or streaming median) and analyze memory/time complexity.",
+            "rubric": [
+              {
+                "criterion": "Trie or dual-heap invariant",
+                "points": 34
+              },
+              {
+                "criterion": "Complexity accuracy",
+                "points": 33
+              },
+              {
+                "criterion": "Edge-case testing",
+                "points": 33
+              }
+            ]
+          }
+        },
+        {
+          "key": "m03-i05-trees-tries-heaps-priority-queues-checkpoint",
+          "orderIndex": 5,
+          "itemType": "quiz",
+          "title": "Trees, Tries & Heaps / Priority Queues checkpoint",
+          "targetDurationMinutes": 20,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        }
+      ]
+    },
+    {
+      "orderIndex": 4,
+      "title": "Backtracking & Graph Algorithms",
+      "mission": "Mission 02: Hierarchical, Backtracking & Graph Patterns",
+      "isCareerPrep": false,
+      "learningObjectives": [
+        "Structure backtracking decision trees with duplicate and constraint pruning",
+        "Model grids, dependencies, and weighted networks using BFS, DFS, Topo Sort, and Dijkstra"
+      ],
+      "items": [
+        {
+          "key": "m04-i01-class-08-backtracking-subsets-constraint-search",
+          "orderIndex": 1,
+          "itemType": "class",
+          "title": "Class 08: Backtracking, Subsets & Constraint Search",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Choose-explore-unchoose recursion tree template",
+            "Subsets vs combinations vs permutations branching",
+            "Sorting and skipping duplicates cleanly",
+            "2D grid DFS backtracking with in-place visited markers",
+            "Constraint sets (cols, r-c, r+c) in N-Queens",
+            "Estimating exponential branching time complexity"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 08: Backtracking, Subsets & Constraint Search establishes why Choose-explore-unchoose recursion tree template and Subsets vs combinations vs permutations branching matter in real professional work.",
+            "practicalConnection": "A disciplined choose-explore-unchoose template turns combinatorial search problems into clean, bug-free recursion.",
+            "applications": [
+              "Choose-explore-unchoose recursion tree template in production or applied projects",
+              "Subsets vs combinations vs permutations branching in production or applied projects",
+              "Sorting and skipping duplicates cleanly in production or applied projects"
+            ],
+            "outcome": "You can apply Choose-explore-unchoose recursion tree template in a real project and defend your trade-offs."
+          },
+          "instructionMarkdown": null,
+          "pluginData": {
+            "leetcode_slugs": [
+              "subsets",
+              "combination-sum",
+              "permutations",
+              "word-search",
+              "n-queens"
+            ]
+          },
+          "assignment": null
+        },
+        {
+          "key": "m04-i02-homework-08-backtracking-pruning-problem-set",
+          "orderIndex": 2,
+          "itemType": "assignment",
+          "title": "Homework 08: Backtracking & Pruning Problem Set",
+          "targetDurationMinutes": 30,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Solve three backtracking problems spanning subsets/combinations, grid word search, or N-Queens, and draw the recursion tree for a small input.",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "Solve three backtracking problems spanning subsets/combinations, grid word search, or N-Queens, and draw the recursion tree for a small input.",
+            "rubric": [
+              {
+                "criterion": "State restore discipline",
+                "points": 34
+              },
+              {
+                "criterion": "Pruning correctness",
+                "points": 33
+              },
+              {
+                "criterion": "Branching complexity bound",
+                "points": 33
+              }
+            ]
+          }
+        },
+        {
+          "key": "m04-i03-class-09-graphs-bfs-dfs-topological-sort-union-find",
+          "orderIndex": 3,
+          "itemType": "class",
+          "title": "Class 09: Graphs — BFS, DFS, Topological Sort & Union-Find",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Adjacency list representation and visited cycle guards",
+            "Connected components and flood fill on 2D grids",
+            "Cloning cyclic graphs with old->new node maps",
+            "Multi-source BFS for minimum spread minutes",
+            "Kahn in-degree topological sort and DAG cycle detection",
+            "Dijkstra min-heap shortest path on weighted graphs"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 09: Graphs — BFS, DFS, Topological Sort & Union-Find establishes why Adjacency list representation and visited cycle guards and Connected components and flood fill on 2D grids matter in real professional work.",
+            "practicalConnection": "Recognizing grid flood-fill, multi-source BFS, DAG prerequisites, and weighted shortest paths covers 90% of graph interviews.",
+            "applications": [
+              "Adjacency list representation and visited cycle guards in production or applied projects",
+              "Connected components and flood fill on 2D grids in production or applied projects",
+              "Cloning cyclic graphs with old->new node maps in production or applied projects"
+            ],
+            "outcome": "You can apply Adjacency list representation and visited cycle guards in a real project and defend your trade-offs."
+          },
+          "instructionMarkdown": null,
+          "pluginData": {
+            "leetcode_slugs": [
+              "number-of-islands",
+              "clone-graph",
+              "course-schedule",
+              "rotting-oranges",
+              "network-delay-time"
+            ]
+          },
+          "assignment": null
+        },
+        {
+          "key": "m04-i04-homework-09-graph-traversals-shortest-path-set",
+          "orderIndex": 4,
+          "itemType": "assignment",
+          "title": "Homework 09: Graph Traversals & Shortest Path Set",
+          "targetDurationMinutes": 30,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Solve three graph problems spanning islands/cloning, course-schedule cycle detection, and multi-source BFS or Dijkstra.",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "Solve three graph problems spanning islands/cloning, course-schedule cycle detection, and multi-source BFS or Dijkstra.",
+            "rubric": [
+              {
+                "criterion": "Graph modeling accuracy",
+                "points": 34
+              },
+              {
+                "criterion": "Cycle/visited safety",
+                "points": 33
+              },
+              {
+                "criterion": "Complexity analysis",
+                "points": 33
+              }
+            ]
+          }
+        },
+        {
+          "key": "m04-i05-project-02-graph-search-pattern-visualizer",
+          "orderIndex": 5,
+          "itemType": "project",
+          "title": "Project 02: Graph & Search Pattern Visualizer",
+          "targetDurationMinutes": 90,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Build and test reusable BFS, multi-source BFS, topological sort, and Dijkstra utilities and trace one graph traversal in the DSA Visualizer.",
+          "pluginData": null,
+          "assignment": {
+            "type": "module_project",
+            "prompt": "Build and test reusable BFS, multi-source BFS, topological sort, and Dijkstra utilities and trace one graph traversal in the DSA Visualizer.",
+            "rubric": [
+              {
+                "criterion": "Traversal and shortest-path accuracy",
+                "points": 34
+              },
+              {
+                "criterion": "Visualization and trace",
+                "points": 33
+              },
+              {
+                "criterion": "Clean graph API",
+                "points": 33
+              }
+            ]
+          }
+        },
+        {
+          "key": "m04-i06-backtracking-graph-algorithms-checkpoint",
+          "orderIndex": 6,
+          "itemType": "quiz",
+          "title": "Backtracking & Graph Algorithms checkpoint",
+          "targetDurationMinutes": 20,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        }
+      ]
+    },
+    {
+      "orderIndex": 5,
+      "title": "Dynamic Programming (1D & 2D)",
+      "mission": "Mission 03: Dynamic Programming, Greedy & Mock Synthesis",
+      "isCareerPrep": false,
+      "learningObjectives": [
+        "Derive state definitions, recurrences, and base cases for 1D DP problems",
+        "Construct 2D string/grid DP tables and safely space-optimize 0/1 knapsack loops"
+      ],
+      "items": [
+        {
+          "key": "m05-i01-class-10-1d-dynamic-programming-state-transitions",
+          "orderIndex": 1,
+          "itemType": "class",
+          "title": "Class 10: 1D Dynamic Programming & State Transitions",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Recognizing optimal substructure and overlapping states",
+            "Top-down memoization vs bottom-up tabulation",
+            "Linear decision recurrences (Climbing Stairs, House Robber)",
+            "Unbounded coin change minimum-subproblem recurrence",
+            "Longest Increasing Subsequence O(n^2) vs O(n log n)",
+            "Word Break prefix segmentation state transitions"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 10: 1D Dynamic Programming & State Transitions establishes why Recognizing optimal substructure and overlapping states and Top-down memoization vs bottom-up tabulation matter in real professional work.",
+            "practicalConnection": "Naming the exact meaning of dp[i] and its base cases makes writing DP transitions mechanical instead of guesswork.",
+            "applications": [
+              "Recognizing optimal substructure and overlapping states in production or applied projects",
+              "Top-down memoization vs bottom-up tabulation in production or applied projects",
+              "Linear decision recurrences (Climbing Stairs, House Robber) in production or applied projects"
+            ],
+            "outcome": "You can apply Recognizing optimal substructure and overlapping states in a real project and defend your trade-offs."
+          },
+          "instructionMarkdown": null,
+          "pluginData": {
+            "leetcode_slugs": [
+              "climbing-stairs",
+              "house-robber",
+              "coin-change",
+              "longest-increasing-subsequence",
+              "word-break"
+            ]
+          },
+          "assignment": null
+        },
+        {
+          "key": "m05-i02-homework-10-1d-dynamic-programming-drill",
+          "orderIndex": 2,
+          "itemType": "assignment",
+          "title": "Homework 10: 1D Dynamic Programming Drill",
+          "targetDurationMinutes": 30,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Solve three 1D DP problems, document the state definition dp[i], recurrence, base cases, and transition from memoization to tabulation.",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "Solve three 1D DP problems, document the state definition dp[i], recurrence, base cases, and transition from memoization to tabulation.",
+            "rubric": [
+              {
+                "criterion": "State definition precision",
+                "points": 34
+              },
+              {
+                "criterion": "Base case and transition proof",
+                "points": 33
+              },
+              {
+                "criterion": "Space/time bounds",
+                "points": 33
+              }
+            ]
+          }
+        },
+        {
+          "key": "m05-i03-class-11-2d-dynamic-programming-grid-string-recurrences",
+          "orderIndex": 3,
+          "itemType": "class",
+          "title": "Class 11: 2D Dynamic Programming & Grid/String Recurrences",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "2D grid path counting and rolling 1D row optimization",
+            "Longest Common Subsequence (LCS) match/skip table",
+            "Edit Distance insert/delete/replace transitions",
+            "0/1 Knapsack subset-sum backwards inner loop",
+            "Target Sum +/- state shift and memoization",
+            "Reconstructing decisions vs counting combinations"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 11: 2D Dynamic Programming & Grid/String Recurrences establishes why 2D grid path counting and rolling 1D row optimization and Longest Common Subsequence (LCS) match/skip table matter in real professional work.",
+            "practicalConnection": "Two-dimensional DP unifies string matching, grid traversal, and subset-sum partition interview questions.",
+            "applications": [
+              "2D grid path counting and rolling 1D row optimization in production or applied projects",
+              "Longest Common Subsequence (LCS) match/skip table in production or applied projects",
+              "Edit Distance insert/delete/replace transitions in production or applied projects"
+            ],
+            "outcome": "You can apply 2D grid path counting and rolling 1D row optimization in a real project and defend your trade-offs."
+          },
+          "instructionMarkdown": null,
+          "pluginData": {
+            "leetcode_slugs": [
+              "unique-paths",
+              "longest-common-subsequence",
+              "edit-distance",
+              "target-sum",
+              "partition-equal-subset-sum"
+            ]
+          },
+          "assignment": null
+        },
+        {
+          "key": "m05-i04-homework-11-2d-dp-knapsack-transition-set",
+          "orderIndex": 4,
+          "itemType": "assignment",
+          "title": "Homework 11: 2D DP & Knapsack Transition Set",
+          "targetDurationMinutes": 30,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Solve three 2D DP problems including LCS/Edit Distance or Partition Subset Sum, explaining backwards iteration for 1D knapsack optimization.",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "Solve three 2D DP problems including LCS/Edit Distance or Partition Subset Sum, explaining backwards iteration for 1D knapsack optimization.",
+            "rubric": [
+              {
+                "criterion": "2D state table correctness",
+                "points": 34
+              },
+              {
+                "criterion": "Knapsack loop direction rationale",
+                "points": 33
+              },
+              {
+                "criterion": "Verified test cases",
+                "points": 33
+              }
+            ]
+          }
+        },
+        {
+          "key": "m05-i05-dynamic-programming-1d-2d-checkpoint",
+          "orderIndex": 5,
+          "itemType": "quiz",
+          "title": "Dynamic Programming (1D & 2D) checkpoint",
+          "targetDurationMinutes": 20,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        }
+      ]
+    },
+    {
+      "orderIndex": 6,
+      "title": "Greedy, Intervals, Bit Manipulation & Mock Synthesis",
+      "mission": "Mission 03: Dynamic Programming, Greedy & Mock Synthesis",
+      "isCareerPrep": true,
+      "learningObjectives": [
+        "Choose greedy interval/subarray strategies and prove exchange arguments",
+        "Apply bitwise XOR/mask identities and deliver structured timed coding interviews"
+      ],
+      "items": [
+        {
+          "key": "m06-i01-class-12-greedy-algorithms-interval-scheduling",
+          "orderIndex": 1,
+          "itemType": "class",
+          "title": "Class 12: Greedy Algorithms & Interval Scheduling",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Kadane's algorithm for maximum subarray sum",
+            "Greedy reach envelope for Jump Game",
+            "Sorting intervals by start time to merge/insert",
+            "Sorting intervals by end time for minimum removals",
+            "Proving greedy exchange arguments vs needing DP",
+            "Handling touching vs strictly overlapping interval edges"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 12: Greedy Algorithms & Interval Scheduling establishes why Kadane's algorithm for maximum subarray sum and Greedy reach envelope for Jump Game matter in real professional work.",
+            "practicalConnection": "Knowing when a local greedy invariant holds—especially on interval timelines—delivers O(n log n) solutions cleanly.",
+            "applications": [
+              "Kadane's algorithm for maximum subarray sum in production or applied projects",
+              "Greedy reach envelope for Jump Game in production or applied projects",
+              "Sorting intervals by start time to merge/insert in production or applied projects"
+            ],
+            "outcome": "You can apply Kadane's algorithm for maximum subarray sum in a real project and defend your trade-offs."
+          },
+          "instructionMarkdown": null,
+          "pluginData": {
+            "leetcode_slugs": [
+              "maximum-subarray",
+              "jump-game",
+              "merge-intervals",
+              "insert-interval",
+              "non-overlapping-intervals"
+            ]
+          },
+          "assignment": null
+        },
+        {
+          "key": "m06-i02-homework-12-greedy-interval-sweep-set",
+          "orderIndex": 2,
+          "itemType": "assignment",
+          "title": "Homework 12: Greedy & Interval Sweep Set",
+          "targetDurationMinutes": 30,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Solve three greedy/interval problems, verify accepted submissions, and contrast why end-time sorting works for non-overlapping removals.",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "Solve three greedy/interval problems, verify accepted submissions, and contrast why end-time sorting works for non-overlapping removals.",
+            "rubric": [
+              {
+                "criterion": "Sort key selection",
+                "points": 34
+              },
+              {
+                "criterion": "Boundary comparison accuracy",
+                "points": 33
+              },
+              {
+                "criterion": "Greedy vs DP contrast",
+                "points": 33
+              }
+            ]
+          }
+        },
+        {
+          "key": "m06-i03-class-13-bit-manipulation-timed-interview-synthesis",
+          "orderIndex": 3,
+          "itemType": "class",
+          "title": "Class 13: Bit Manipulation & Timed Interview Synthesis",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "XOR cancellation (a ^ a = 0) for unpaired/missing numbers",
+            "Brian Kernighan bit clearing n & (n - 1)",
+            "DP bit counting relation bits[i >> 1] + (i & 1)",
+            "Masking and shifting 32-bit unsigned integers",
+            "45-minute interview pacing: clarify -> brute -> optimize -> test",
+            "Communicating invariants and dry-running tricky edges aloud"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 13: Bit Manipulation & Timed Interview Synthesis establishes why XOR cancellation (a ^ a = 0) for unpaired/missing numbers and Brian Kernighan bit clearing n & (n - 1) matter in real professional work.",
+            "practicalConnection": "Bitwise identities solve O(1)-space parity problems while structured interview pacing keeps you calm under 45-minute pressure.",
+            "applications": [
+              "XOR cancellation (a ^ a = 0) for unpaired/missing numbers in production or applied projects",
+              "Brian Kernighan bit clearing n & (n - 1) in production or applied projects",
+              "DP bit counting relation bits[i >> 1] + (i & 1) in production or applied projects"
+            ],
+            "outcome": "You can apply XOR cancellation (a ^ a = 0) for unpaired/missing numbers in a real project and defend your trade-offs."
+          },
+          "instructionMarkdown": null,
+          "pluginData": {
+            "leetcode_slugs": [
+              "single-number",
+              "number-of-1-bits",
+              "counting-bits",
+              "reverse-bits",
+              "missing-number"
+            ]
+          },
+          "assignment": null
+        },
+        {
+          "key": "m06-i04-homework-13-bitwise-tricks-timed-mock-reflection",
+          "orderIndex": 4,
+          "itemType": "assignment",
+          "title": "Homework 13: Bitwise Tricks & Timed Mock Reflection",
+          "targetDurationMinutes": 30,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Solve three bit-manipulation problems in a timed 45-minute block, verify submissions, and write a concise post-mortem on communication and edge cases.",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "Solve three bit-manipulation problems in a timed 45-minute block, verify submissions, and write a concise post-mortem on communication and edge cases.",
+            "rubric": [
+              {
+                "criterion": "Bitwise identity correctness",
+                "points": 34
+              },
+              {
+                "criterion": "Timed pacing discipline",
+                "points": 33
+              },
+              {
+                "criterion": "Edge-case dry-run notes",
+                "points": 33
+              }
+            ]
+          }
+        },
+        {
+          "key": "m06-i05-project-03-50-problem-pattern-mastery-matrix",
+          "orderIndex": 5,
+          "itemType": "project",
+          "title": "Project 03: 50-Problem Pattern Mastery Matrix",
+          "targetDurationMinutes": 90,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Compile a categorized 50-problem pattern workbook mapping problem signals to templates, Big-O bounds, and classic pitfalls across all 13 interview modules.",
+          "pluginData": null,
+          "assignment": {
+            "type": "module_project",
+            "prompt": "Compile a categorized 50-problem pattern workbook mapping problem signals to templates, Big-O bounds, and classic pitfalls across all 13 interview modules.",
+            "rubric": [
+              {
+                "criterion": "Pattern signal taxonomy",
+                "points": 34
+              },
+              {
+                "criterion": "Complexity accuracy",
+                "points": 33
+              },
+              {
+                "criterion": "Pitfall and invariant clarity",
+                "points": 33
+              }
+            ]
+          }
+        },
+        {
+          "key": "m06-i06-greedy-intervals-bit-manipulation-mock-synthesis-checkpoint",
+          "orderIndex": 6,
+          "itemType": "quiz",
+          "title": "Greedy, Intervals, Bit Manipulation & Mock Synthesis checkpoint",
+          "targetDurationMinutes": 20,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m06-i07-final-capstone-production-grade-interview-pattern-portfolio",
+          "orderIndex": 7,
+          "itemType": "capstone",
+          "title": "Final Capstone: Production-Grade Interview Pattern Portfolio",
+          "targetDurationMinutes": 120,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Submit your complete interview engineering portfolio featuring verified solutions across all 13 LeetCode pattern modules, documented invariants, unit-tested reference templates, and mock debrief reflections.",
+          "pluginData": null,
+          "assignment": {
+            "type": "final_capstone",
+            "prompt": "Submit your complete interview engineering portfolio featuring verified solutions across all 13 LeetCode pattern modules, documented invariants, unit-tested reference templates, and mock debrief reflections.",
+            "rubric": [
+              {
+                "criterion": "Full pattern breadth",
+                "points": 34
+              },
+              {
+                "criterion": "Correctness and complexity rigor",
+                "points": 33
+              },
+              {
+                "criterion": "Interview communication readiness",
+                "points": 33
+              }
+            ]
+          }
+        },
+        {
+          "key": "m06-i08-timed-live-coding-mock-interview-with-professor-tou",
+          "orderIndex": 8,
+          "itemType": "mock_interview",
+          "title": "Timed Live Coding Mock Interview with Professor Tou",
+          "targetDurationMinutes": 30,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Complete a simulated 45-minute coding interview with Professor Tou: clarify constraints, state brute-force bounds, optimize to target pattern, code cleanly, and dry-run edge cases.",
+          "pluginData": null,
+          "assignment": null
+        }
+      ]
+    }
+  ]
+}

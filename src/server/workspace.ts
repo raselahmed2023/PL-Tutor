@@ -25,6 +25,7 @@ import {
 } from "./drip-engine";
 import { workspaceVideo } from "./workspace-video";
 import type { Playback } from "@/lib/playback";
+import { sanitizeReadingResources, type ReadingResource } from "@/lib/reading-resources";
 import { findActiveEnrollment, type SelectedTrack } from "./enrollment-service";
 import { isBranchTrack } from "@/lib/tracks";
 
@@ -89,6 +90,7 @@ export interface WorkspaceItem {
   learningInsights: LearningInsights | null;
   instructionMarkdown: string | null;
   pluginData: unknown;
+  readingResources: ReadingResource[];
   videos: WorkspaceVideo[];
   quiz: WorkspaceQuizInfo | null;
   assignment: WorkspaceAssignmentInfo | null;
@@ -316,6 +318,7 @@ export async function getWorkspace(userId: string, slug: string): Promise<Worksp
     learningInsights: moduleItems.learningInsights,
     instructionMarkdown: moduleItems.instructionMarkdown,
     pluginData: moduleItems.pluginData,
+    readingResources: moduleItems.readingResources,
   }).from(moduleItems)
     .innerJoin(modules, eq(modules.id, moduleItems.moduleId))
     .where(eq(modules.courseId, course.id))
@@ -513,6 +516,7 @@ export async function getWorkspace(userId: string, slug: string): Promise<Worksp
         learningInsights: itemIsUnlocked ? item.learningInsights ?? null : null,
         instructionMarkdown: itemIsUnlocked ? item.instructionMarkdown ?? null : null,
         pluginData: itemIsUnlocked ? item.pluginData ?? null : null,
+        readingResources: itemIsUnlocked ? sanitizeReadingResources(item.readingResources) : [],
         videos: itemIsUnlocked ? videosByItem.get(item.id) ?? [] : [],
         quiz,
         assignment: itemIsUnlocked ? assignment : null,

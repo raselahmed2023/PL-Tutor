@@ -12,11 +12,14 @@ import {
   missions,
   moduleItems,
   modules,
+  notifications,
   quizAttempts,
   quizzes,
   user,
   videoReports,
 } from "@/db";
+import { visibleStreak } from "./drip-engine";
+import { selectNoticeRecipients, type NoticeTargetScope } from "@/lib/notice-targets";
 import { courseQuality } from "./course-quality";
 import { youtubeId } from "@/lib/studio";
 import { verifyVideo } from "./youtube-sourcer";
@@ -649,6 +652,7 @@ export interface AdminStudentCourseRow {
   status: AdminStudentStatus;
   lastActiveAt: string | null;
   progressPercent: number;
+  currentStreak: number;
   selectedTrack: string | null;
   user_id: string;
   course_id: string;
@@ -709,6 +713,9 @@ interface EnrollmentAnalysis {
     name: string;
     email: string;
     studentCode: string;
+    currentStreak: number;
+    lastStreakDate: string | null;
+    timezone: string;
   };
   timestamps: number[];
   lastTs: number | null;
@@ -758,11 +765,14 @@ export async function getAdminStudentAnalytics(options: {
     name: user.name,
     email: user.email,
     studentCode: user.studentCode,
+    currentStreak: user.currentStreak,
+    lastStreakDate: user.lastStreakDate,
+    timezone: user.timezone,
   }).from(enrollments)
     .innerJoin(user, eq(user.id, enrollments.userId))
     .where(eq(user.role, "learner"));
 
-  const [progressRows, quizRows] = await Promise.all([
+  const [progressRows, quizRows, submissionRows] = await Promise.all([
     db.select({
       enrollmentId: itemProgress.enrollmentId,
       isCompleted: itemProgress.isCompleted,
@@ -780,6 +790,12 @@ export async function getAdminStudentAnalytics(options: {
       .innerJoin(moduleItems, eq(moduleItems.id, quizzes.moduleItemId))
       .innerJoin(modules, eq(modules.id, moduleItems.moduleId))
       .innerJoin(user, eq(user.id, quizAttempts.userId))
+      .where(eq(user.role, "learner")),
+    db.select({
+      enrollmentId: assignmentSubmissions.enrollmentId,
+      createdAt: assignmentSubmissions.createdAt,
+    }).from(assignmentSubmissions)
+      .innerJoin(user, eq(user.id, assignmentSubmissions.userId))
       .where(eq(user.role, "learner")),
   ]);
 
@@ -804,6 +820,13 @@ export async function getAdminStudentAnalytics(options: {
     if (row.isCompleted) {
       completedByEnrollment.set(row.enrollmentId, (completedByEnrollment.get(row.enrollmentId) ?? 0) + 1);
     }
+  }
+  for (const submission of submissionRows) {
+    if (!submission.enrollmentId) continue;
+    const timestamp = submission.createdAt.getTime();
+    const existing = eventsByEnrollment.get(submission.enrollmentId);
+    if (existing) existing.push(timestamp);
+    else eventsByEnrollment.set(submission.enrollmentId, [timestamp]);
   }
 
   const enrollmentsByUserCourse = new Map<string, typeof enrollmentRows>();
@@ -955,6 +978,7 @@ export async function getAdminStudentAnalytics(options: {
         status,
         lastActiveAt: latestActivity !== null ? new Date(latestActivity).toISOString() : null,
         progressPercent,
+        currentStreak: visibleStreak(primary.row.currentStreak, primary.row.lastStreakDate, primary.row.timezone),
         selectedTrack: primary.row.selectedTrack,
         user_id: userId,
         course_id: course.id,
@@ -1025,4 +1049,114 @@ export async function getAdminStudentAnalytics(options: {
     totalEnrollments: metrics.totalEnrollments,
     courses: filteredCourses,
   };
+}
+
+export { selectNoticeRecipients, type NoticeTargetScope } from "@/lib/notice-targets";
+
+export interface AdminSentNoticeSummary {
+  id: string;
+  course_id: string | null;
+  course_title: string | null;
+  course_code: string | null;
+  title: string;
+  message: string;
+  target_scope: NoticeTargetScope;
+  recipient_count: number;
+  created_at: string;
+}
+
+export type SendAdminNoticeResult =
+  | { status: "ok"; sent_count: number; course_id: string; course_title: string; target: NoticeTargetScope }
+  | { status: "course_not_found" }
+  | { status: "no_recipients"; message: string };
+
+export async function sendAdminNotice(
+  adminId: string,
+  input: {
+    course_id: string;
+    target: NoticeTargetScope;
+    student_id?: string;
+    title: string;
+    message: string;
+  },
+): Promise<SendAdminNoticeResult> {
+  const [course] = await db.select({
+    id: courses.id,
+    title: courses.title,
+  }).from(courses).where(eq(courses.id, input.course_id)).limit(1);
+  if (!course) return { status: "course_not_found" };
+
+  const analytics = await getAdminStudentAnalytics({ course: course.id });
+  const breakdown = analytics.courses.find((entry) => entry.courseId === course.id);
+  const recipientIds = [...new Set(selectNoticeRecipients(breakdown?.students ?? [], input.target, input.student_id))];
+
+  if (!recipientIds.length) {
+    const emptyMsg = input.target === "specific_student"
+      ? "The selected student does not have an active or completed enrollment in this course."
+      : input.target === "course_inactive"
+        ? "There are currently no inactive students in this course."
+        : "There are no enrolled students in this course yet.";
+    return { status: "no_recipients", message: emptyMsg };
+  }
+
+  const createdAt = new Date();
+  await db.insert(notifications).values(
+    recipientIds.map((userId) => ({
+      userId,
+      courseId: course.id,
+      sentByAdminId: adminId,
+      title: input.title,
+      message: input.message,
+      targetScope: input.target,
+      createdAt,
+    })),
+  );
+
+  return {
+    status: "ok",
+    sent_count: recipientIds.length,
+    course_id: course.id,
+    course_title: course.title,
+    target: input.target,
+  };
+}
+
+export async function listAdminNotices(limit = 40): Promise<AdminSentNoticeSummary[]> {
+  const rows = await db.select({
+    id: notifications.id,
+    courseId: notifications.courseId,
+    courseTitle: courses.title,
+    courseCode: courses.code,
+    title: notifications.title,
+    message: notifications.message,
+    targetScope: notifications.targetScope,
+    createdAt: notifications.createdAt,
+  }).from(notifications)
+    .leftJoin(courses, eq(courses.id, notifications.courseId))
+    .orderBy(desc(notifications.createdAt))
+    .limit(limit * 10);
+
+  const grouped = new Map<string, AdminSentNoticeSummary>();
+  for (const row of rows) {
+    const createdIso = row.createdAt.toISOString();
+    const key = `${row.courseId ?? "all"}::${row.targetScope}::${row.title}::${row.message}::${createdIso.slice(0, 19)}`;
+    const existing = grouped.get(key);
+    if (existing) {
+      existing.recipient_count += 1;
+    } else {
+      grouped.set(key, {
+        id: row.id,
+        course_id: row.courseId,
+        course_title: row.courseTitle,
+        course_code: row.courseCode,
+        title: row.title,
+        message: row.message,
+        target_scope: row.targetScope,
+        recipient_count: 1,
+        created_at: createdIso,
+      });
+    }
+    if (grouped.size >= limit) break;
+  }
+  return [...grouped.values()];
 }

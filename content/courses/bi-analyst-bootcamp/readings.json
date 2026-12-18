@@ -1,0 +1,181 @@
+{
+  "courseCode": "PL-BI-201",
+  "items": [
+    {
+      "itemKey": "m01-i01-class-01-dimensional-modeling-star-schema-fact-dimension-tables",
+      "moduleOrder": 1,
+      "itemOrder": 1,
+      "title": "Class 01: Dimensional Modeling, Star Schema & Fact/Dimension Tables",
+      "resources": [
+        {
+          "title": "Microsoft Learn: Understand Star Schema & Power BI Modeling",
+          "url": "https://learn.microsoft.com/en-us/power-bi/guidance/star-schema",
+          "source": "Microsoft Learn",
+          "summary": "Official Microsoft architecture guide explaining fact tables, dimensions, cardinality, and filter propagation.",
+          "type": "docs"
+        },
+        {
+          "title": "PostgreSQL Tutorial: Tables, Keys & Core SQL Syntax",
+          "url": "https://www.postgresql.org/docs/current/tutorial-sql.html",
+          "source": "PostgreSQL Docs",
+          "summary": "Official step-by-step SQL introduction covering tables, primary/foreign keys, views, and joins.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m01-i03-class-02-sql-for-business-intelligence-analytical-queries",
+      "moduleOrder": 1,
+      "itemOrder": 3,
+      "title": "Class 02: SQL for Business Intelligence & Analytical Queries",
+      "resources": [
+        {
+          "title": "PostgreSQL Window Functions & CTEs",
+          "url": "https://www.postgresql.org/docs/current/tutorial-window.html",
+          "source": "PostgreSQL Docs",
+          "summary": "Official SQL walkthrough for OVER(), PARTITION BY, ranking functions, and analytical queries.",
+          "type": "docs"
+        },
+        {
+          "title": "PostgreSQL Tutorial: Tables, Keys & Core SQL Syntax",
+          "url": "https://www.postgresql.org/docs/current/tutorial-sql.html",
+          "source": "PostgreSQL Docs",
+          "summary": "Official step-by-step SQL introduction covering tables, primary/foreign keys, views, and joins.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m02-i01-class-03-etl-vs-elt-pipelines-incremental-loads-data-quality",
+      "moduleOrder": 2,
+      "itemOrder": 1,
+      "title": "Class 03: ETL vs. ELT Pipelines, Incremental Loads & Data Quality",
+      "resources": [
+        {
+          "title": "Microsoft Learn: Power Query Data Preparation & Transformations",
+          "url": "https://learn.microsoft.com/en-us/power-query/power-query-what-is-power-query",
+          "source": "Microsoft Learn",
+          "summary": "Official guide for repeatable ETL shaping, merging tables, unpivoting columns, and query folding.",
+          "type": "docs"
+        },
+        {
+          "title": "PostgreSQL Window Functions & CTEs",
+          "url": "https://www.postgresql.org/docs/current/tutorial-window.html",
+          "source": "PostgreSQL Docs",
+          "summary": "Official SQL walkthrough for OVER(), PARTITION BY, ranking functions, and analytical queries.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m02-i03-class-04-kpi-frameworks-metric-trees-semantic-layers",
+      "moduleOrder": 2,
+      "itemOrder": 3,
+      "title": "Class 04: KPI Frameworks, Metric Trees & Semantic Layers",
+      "resources": [
+        {
+          "title": "Storytelling with Data: Effective Charts & Executive Reports",
+          "url": "https://www.storytellingwithdata.com/blog",
+          "source": "Storytelling with Data",
+          "summary": "Practical editorial essays on removing visual clutter, choosing right chart encodings, and framing KPIs.",
+          "type": "blog"
+        },
+        {
+          "title": "Microsoft Learn: Power Query Data Preparation & Transformations",
+          "url": "https://learn.microsoft.com/en-us/power-query/power-query-what-is-power-query",
+          "source": "Microsoft Learn",
+          "summary": "Official guide for repeatable ETL shaping, merging tables, unpivoting columns, and query folding.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m03-i01-class-05-power-query-m-transformations-bi-data-modeling",
+      "moduleOrder": 3,
+      "itemOrder": 1,
+      "title": "Class 05: Power Query M Transformations & BI Data Modeling",
+      "resources": [
+        {
+          "title": "PostgreSQL Official Tutorial & SQL Query Guide",
+          "url": "https://www.postgresql.org/docs/current/queries.html",
+          "source": "PostgreSQL Docs",
+          "summary": "Official PostgreSQL reference on joins, grouping, filtering, subqueries, and relational design.",
+          "type": "docs"
+        },
+        {
+          "title": "Microsoft Learn: Understand Star Schema & Power BI Modeling",
+          "url": "https://learn.microsoft.com/en-us/power-bi/guidance/star-schema",
+          "source": "Microsoft Learn",
+          "summary": "Official Microsoft architecture guide explaining fact tables, dimensions, cardinality, and filter propagation.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m03-i03-class-06-dax-measures-calculate-time-intelligence",
+      "moduleOrder": 3,
+      "itemOrder": 3,
+      "title": "Class 06: DAX Measures, CALCULATE & Time Intelligence",
+      "resources": [
+        {
+          "title": "Microsoft Learn: DAX Overview, CALCULATE & Filter Context",
+          "url": "https://learn.microsoft.com/en-us/dax/dax-overview",
+          "source": "Microsoft Learn",
+          "summary": "Official DAX specification covering evaluation context, context transition, and time-intelligence formulas.",
+          "type": "docs"
+        },
+        {
+          "title": "PostgreSQL Window Functions & CTEs",
+          "url": "https://www.postgresql.org/docs/current/tutorial-window.html",
+          "source": "PostgreSQL Docs",
+          "summary": "Official SQL walkthrough for OVER(), PARTITION BY, ranking functions, and analytical queries.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m04-i01-class-07-tableau-looker-interactive-dashboards",
+      "moduleOrder": 4,
+      "itemOrder": 1,
+      "title": "Class 07: Tableau & Looker Interactive Dashboards",
+      "resources": [
+        {
+          "title": "Storytelling with Data: Effective Charts & Executive Reports",
+          "url": "https://www.storytellingwithdata.com/blog",
+          "source": "Storytelling with Data",
+          "summary": "Practical editorial essays on removing visual clutter, choosing right chart encodings, and framing KPIs.",
+          "type": "blog"
+        },
+        {
+          "title": "PostgreSQL Tutorial: Tables, Keys & Core SQL Syntax",
+          "url": "https://www.postgresql.org/docs/current/tutorial-sql.html",
+          "source": "PostgreSQL Docs",
+          "summary": "Official step-by-step SQL introduction covering tables, primary/foreign keys, views, and joins.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m04-i03-class-08-executive-reporting-narrative-decks-bi-case-defense",
+      "moduleOrder": 4,
+      "itemOrder": 3,
+      "title": "Class 08: Executive Reporting, Narrative Decks & BI Case Defense",
+      "resources": [
+        {
+          "title": "Storytelling with Data: Effective Charts & Executive Reports",
+          "url": "https://www.storytellingwithdata.com/blog",
+          "source": "Storytelling with Data",
+          "summary": "Practical editorial essays on removing visual clutter, choosing right chart encodings, and framing KPIs.",
+          "type": "blog"
+        },
+        {
+          "title": "PostgreSQL Tutorial: Tables, Keys & Core SQL Syntax",
+          "url": "https://www.postgresql.org/docs/current/tutorial-sql.html",
+          "source": "PostgreSQL Docs",
+          "summary": "Official step-by-step SQL introduction covering tables, primary/foreign keys, views, and joins.",
+          "type": "docs"
+        }
+      ]
+    }
+  ]
+}

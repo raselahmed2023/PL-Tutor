@@ -1,10 +1,8 @@
 "use client";
 
 import Link from "next/link";
-import { useRouter } from "next/navigation";
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useState } from "react";
 import { SyllabusRequest } from "@/components/home/SyllabusRequest";
-import { authClient } from "@/lib/auth-client";
 
 export interface DashboardCourseCard {
   courseId: string;
@@ -75,12 +73,7 @@ export function DashboardClient({
   data: DashboardData;
   initialTab?: string;
 }) {
-  const router = useRouter();
   const [now, setNow] = useState<number | null>(null);
-  const [cancelTarget, setCancelTarget] = useState<DashboardCourseCard | null>(null);
-  const cancelDialog = useRef<HTMLDialogElement>(null);
-  const [cancelling, setCancelling] = useState(false);
-  const [cancelError, setCancelError] = useState<string | null>(null);
 
   useEffect(() => {
     const initial = window.setTimeout(() => setNow(Date.now()), 0);
@@ -92,13 +85,6 @@ export function DashboardClient({
   }, []);
 
   useEffect(() => {
-    const dialog = cancelDialog.current;
-    if (!cancelTarget || !dialog) return;
-    dialog.showModal();
-    return () => dialog.close();
-  }, [cancelTarget]);
-
-  useEffect(() => {
     if (initialTab === "request") {
       const scroll = window.setTimeout(() => {
         document.getElementById("course-request")?.scrollIntoView({ behavior: "smooth", block: "start" });
@@ -106,32 +92,6 @@ export function DashboardClient({
       return () => window.clearTimeout(scroll);
     }
   }, [initialTab]);
-
-  async function logout() {
-    await authClient.signOut();
-    router.push("/");
-    router.refresh();
-  }
-
-  async function confirmCancel() {
-    if (!cancelTarget || cancelling) return;
-    setCancelling(true);
-    setCancelError(null);
-    try {
-      const response = await fetch(`/api/courses/${encodeURIComponent(cancelTarget.slug)}/cancel`, { method: "POST" });
-      const payload = await response.json().catch(() => null);
-      if (!response.ok) {
-        setCancelError(payload?.error?.message ?? "The course could not be cancelled.");
-        return;
-      }
-      setCancelTarget(null);
-      router.refresh();
-    } catch {
-      setCancelError("The course could not be cancelled. Please try again.");
-    } finally {
-      setCancelling(false);
-    }
-  }
 
   return (
     <main className="mx-auto w-[min(92%,1220px)] py-10 text-zinc-100">
@@ -144,22 +104,9 @@ export function DashboardClient({
           </p>
         </div>
         <div className="flex flex-wrap items-center gap-2">
-          <span className="rounded-full border border-emerald-700/60 bg-emerald-900/25 px-3 py-1.5 text-xs font-semibold text-emerald-200">
-            ◆ {data.user.gemsBalance} Gems
-          </span>
           <span className="rounded-full border border-amber-700/50 bg-amber-900/20 px-3 py-1.5 text-xs font-semibold text-amber-200">
             Streak {data.user.currentStreak} days · Best {data.user.longestStreak}
           </span>
-          <Link href="/analytics" className="rounded-lg border border-white/15 px-3 py-1.5 text-xs font-medium text-zinc-200 hover:border-emerald-500/50">
-            Analytics &amp; Gems
-          </Link>
-          <button
-            type="button"
-            onClick={() => void logout()}
-            className="rounded-lg border border-red-900/70 bg-red-950/30 px-3 py-1.5 text-xs font-semibold text-red-200 hover:border-red-500"
-          >
-            Logout
-          </button>
         </div>
       </header>
 
@@ -207,13 +154,6 @@ export function DashboardClient({
                       >
                         Continue Class →
                       </Link>
-                      <button
-                        type="button"
-                        onClick={() => { setCancelError(null); setCancelTarget(course); }}
-                        className="rounded-lg border border-white/15 px-3 py-2 text-xs font-medium text-zinc-300 hover:border-red-500/50 hover:text-red-200"
-                      >
-                        Soft Cancel
-                      </button>
                     </div>
                   </div>
 
@@ -291,31 +231,6 @@ export function DashboardClient({
       <section className="mt-8">
         <SyllabusRequest />
       </section>
-
-      {cancelTarget && (
-        <dialog ref={cancelDialog} aria-labelledby="cancel-title"
-          onCancel={event => { event.preventDefault(); if (!cancelling) setCancelTarget(null); }}
-          className="m-auto w-[calc(100%-2rem)] max-w-md rounded-2xl border border-red-900/60 bg-[#111113] p-5 text-zinc-100 backdrop:bg-black/75 backdrop:backdrop-blur-sm">
-            <h2 id="cancel-title" className="wrap-anywhere text-lg font-semibold">Soft cancel {cancelTarget.title}?</h2>
-            <p className="mt-2 text-sm leading-relaxed text-zinc-400">
-              This frees one of your 3 active focus slots immediately. Warning: if you re-enroll later, your progression resets to Day 1, Module 1.
-            </p>
-            {cancelError && <p className="mt-3 text-sm text-red-300" role="alert">{cancelError}</p>}
-            <div className="mt-5 flex flex-wrap justify-end gap-2">
-              <button type="button" disabled={cancelling} className="rounded-lg border border-white/15 px-3 py-2 text-sm" onClick={() => setCancelTarget(null)}>
-                Keep course
-              </button>
-              <button
-                type="button"
-                disabled={cancelling}
-                onClick={() => void confirmCancel()}
-                className="rounded-lg border border-red-500/60 bg-red-500/20 px-3 py-2 text-sm font-semibold text-red-100 disabled:opacity-60"
-              >
-                {cancelling ? "Cancelling…" : "Confirm soft cancel"}
-              </button>
-            </div>
-        </dialog>
-      )}
     </main>
   );
 }

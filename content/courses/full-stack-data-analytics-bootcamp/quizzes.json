@@ -1,0 +1,1740 @@
+{
+  "courseCode": "PL-DA-101",
+  "quizzes": [
+    {
+      "itemKey": "m01-i04-excel-analytics-checkpoint",
+      "moduleOrder": 1,
+      "itemOrder": 4,
+      "title": "Excel Analytics Checkpoint",
+      "passThreshold": 90,
+      "questions": [
+        {
+          "id": "d6ee8eca9ecbc1aa-1",
+          "prompt": "Which option best matches “smallest numeric value”?",
+          "options": [
+            "COUNTA",
+            "ROUND",
+            "MIN",
+            "SQRT"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “MIN” is “smallest numeric value”.",
+          "skill": "foundation",
+          "topic": "MIN",
+          "objective": "Recognize the prerequisite concept MIN.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "d6ee8eca9ecbc1aa-2",
+          "prompt": "Which option best matches “count nonempty cells”?",
+          "options": [
+            "ABS",
+            "SQRT",
+            "MIN",
+            "COUNTA"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “COUNTA” is “count nonempty cells”.",
+          "skill": "foundation",
+          "topic": "COUNTA",
+          "objective": "Recognize the prerequisite concept COUNTA.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "d6ee8eca9ecbc1aa-3",
+          "prompt": "Which option best matches “distance from zero”?",
+          "options": [
+            "ABS",
+            "ROUND",
+            "MIN",
+            "COUNTA"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “ABS” is “distance from zero”.",
+          "skill": "foundation",
+          "topic": "ABS",
+          "objective": "Recognize the prerequisite concept ABS.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "d6ee8eca9ecbc1aa-4",
+          "prompt": "Which option best matches “round to a specified number of digits”?",
+          "options": [
+            "SQRT",
+            "ROUND",
+            "COUNTA",
+            "ABS"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “ROUND” is “round to a specified number of digits”.",
+          "skill": "foundation",
+          "topic": "ROUND",
+          "objective": "Recognize the prerequisite concept ROUND.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "d6ee8eca9ecbc1aa-5",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “middle value of ordered observations with odd count”",
+          "options": [
+            "AVERAGE",
+            "SUM",
+            "MEDIAN",
+            "MAX"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “MEDIAN” is “middle value of ordered observations with odd count”.",
+          "skill": "concept",
+          "topic": "MEDIAN",
+          "objective": "Distinguish MEDIAN from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "d6ee8eca9ecbc1aa-6",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “arithmetic mean”",
+          "options": [
+            "COUNT",
+            "MAX",
+            "MEDIAN",
+            "AVERAGE"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “AVERAGE” is “arithmetic mean”.",
+          "skill": "concept",
+          "topic": "AVERAGE",
+          "objective": "Distinguish AVERAGE from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "d6ee8eca9ecbc1aa-7",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “count numeric cells”",
+          "options": [
+            "COUNT",
+            "SUM",
+            "MEDIAN",
+            "AVERAGE"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “COUNT” is “count numeric cells”.",
+          "skill": "concept",
+          "topic": "COUNT",
+          "objective": "Distinguish COUNT from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "d6ee8eca9ecbc1aa-8",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “total numeric values”",
+          "options": [
+            "MAX",
+            "SUM",
+            "AVERAGE",
+            "COUNT"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “SUM” is “total numeric values”.",
+          "skill": "concept",
+          "topic": "SUM",
+          "objective": "Distinguish SUM from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "d6ee8eca9ecbc1aa-9",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “largest numeric value”",
+          "options": [
+            "MEDIAN",
+            "COUNT",
+            "MAX",
+            "SUM"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “MAX” is “largest numeric value”.",
+          "skill": "concept",
+          "topic": "MAX",
+          "objective": "Distinguish MAX from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "d6ee8eca9ecbc1aa-10",
+          "prompt": "One extreme salary distorts the usual arithmetic mean. Choose the middle observation. Which option fits?",
+          "options": [
+            "AVERAGE",
+            "SUM",
+            "MAX",
+            "MEDIAN"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “MEDIAN” is “middle value of ordered observations with odd count”.",
+          "skill": "application",
+          "topic": "MEDIAN",
+          "objective": "Identify when to apply MEDIAN in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "d6ee8eca9ecbc1aa-11",
+          "prompt": "Calculate total marks divided by the number of numeric marks. Which option fits?",
+          "options": [
+            "AVERAGE",
+            "COUNT",
+            "MAX",
+            "MEDIAN"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “AVERAGE” is “arithmetic mean”.",
+          "skill": "application",
+          "topic": "AVERAGE",
+          "objective": "Identify when to apply AVERAGE in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "d6ee8eca9ecbc1aa-12",
+          "prompt": "Count numeric cells while ignoring text. Which option fits?",
+          "options": [
+            "SUM",
+            "COUNT",
+            "MEDIAN",
+            "AVERAGE"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “COUNT” is “count numeric cells”.",
+          "skill": "application",
+          "topic": "COUNT",
+          "objective": "Identify when to apply COUNT in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "d6ee8eca9ecbc1aa-13",
+          "prompt": "Add every expense in a column. Which option fits?",
+          "options": [
+            "MAX",
+            "AVERAGE",
+            "SUM",
+            "COUNT"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “SUM” is “total numeric values”.",
+          "skill": "application",
+          "topic": "SUM",
+          "objective": "Identify when to apply SUM in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "d6ee8eca9ecbc1aa-14",
+          "prompt": "Select the largest value in a range. Which option fits?",
+          "options": [
+            "MEDIAN",
+            "COUNT",
+            "SUM",
+            "MAX"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “MAX” is “largest numeric value”.",
+          "skill": "application",
+          "topic": "MAX",
+          "objective": "Identify when to apply MAX in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "d6ee8eca9ecbc1aa-15",
+          "prompt": "Find the smallest score. Which option fits?",
+          "options": [
+            "MIN",
+            "COUNTA",
+            "ROUND",
+            "SQRT"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “MIN” is “smallest numeric value”.",
+          "skill": "scenario",
+          "topic": "MIN",
+          "objective": "Identify when to apply MIN in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "d6ee8eca9ecbc1aa-16",
+          "prompt": "Count cells containing either text or numbers. Which option fits?",
+          "options": [
+            "ABS",
+            "COUNTA",
+            "SQRT",
+            "MIN"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “COUNTA” is “count nonempty cells”.",
+          "skill": "scenario",
+          "topic": "COUNTA",
+          "objective": "Identify when to apply COUNTA in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "d6ee8eca9ecbc1aa-17",
+          "prompt": "Find the magnitude of a negative number. Which option fits?",
+          "options": [
+            "ROUND",
+            "MIN",
+            "ABS",
+            "COUNTA"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “ABS” is “distance from zero”.",
+          "skill": "scenario",
+          "topic": "ABS",
+          "objective": "Identify when to apply ABS in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "d6ee8eca9ecbc1aa-18",
+          "prompt": "Keep a number to two decimal places. Which option fits?",
+          "options": [
+            "SQRT",
+            "COUNTA",
+            "ABS",
+            "ROUND"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “ROUND” is “round to a specified number of digits”.",
+          "skill": "scenario",
+          "topic": "ROUND",
+          "objective": "Identify when to apply ROUND in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "d6ee8eca9ecbc1aa-19",
+          "prompt": "A spreadsheet range contains 0, 4, one truly empty cell and 8. What does AVERAGE return for that range?",
+          "options": [
+            "3",
+            "4",
+            "6"
+          ],
+          "correctIndex": 1,
+          "explanation": "A blank is skipped but zero counts. The sum of 12 is divided by three numeric entries.",
+          "skill": "advanced",
+          "topic": "Numeric aggregation",
+          "objective": "Apply Numeric aggregation in a new situation and justify the result.",
+          "draft": true,
+          "difficulty": "advanced"
+        },
+        {
+          "id": "d6ee8eca9ecbc1aa-20",
+          "prompt": "For 2, 4, 9 and 100, what is the median?",
+          "options": [
+            "4",
+            "28.75",
+            "6.5"
+          ],
+          "correctIndex": 2,
+          "explanation": "The two middle values are 4 and 9. Their average is 6.5.",
+          "skill": "advanced",
+          "topic": "Median",
+          "objective": "Apply Median in a new situation and justify the result.",
+          "draft": true,
+          "difficulty": "advanced"
+        }
+      ]
+    },
+    {
+      "itemKey": "m02-i04-bi-dashboard-checkpoint",
+      "moduleOrder": 2,
+      "itemOrder": 4,
+      "title": "BI Dashboard Checkpoint",
+      "passThreshold": 90,
+      "questions": [
+        {
+          "id": "6b17be4db171863b-1",
+          "prompt": "Which option best matches “middle value of ordered observations with odd count”?",
+          "options": [
+            "AVERAGE",
+            "SUM",
+            "MAX",
+            "MEDIAN"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “MEDIAN” is “middle value of ordered observations with odd count”.",
+          "skill": "foundation",
+          "topic": "MEDIAN",
+          "objective": "Recognize the prerequisite concept MEDIAN.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "6b17be4db171863b-2",
+          "prompt": "Which option best matches “arithmetic mean”?",
+          "options": [
+            "AVERAGE",
+            "COUNT",
+            "MAX",
+            "MEDIAN"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “AVERAGE” is “arithmetic mean”.",
+          "skill": "foundation",
+          "topic": "AVERAGE",
+          "objective": "Recognize the prerequisite concept AVERAGE.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "6b17be4db171863b-3",
+          "prompt": "Which option best matches “count numeric cells”?",
+          "options": [
+            "SUM",
+            "COUNT",
+            "MEDIAN",
+            "AVERAGE"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “COUNT” is “count numeric cells”.",
+          "skill": "foundation",
+          "topic": "COUNT",
+          "objective": "Recognize the prerequisite concept COUNT.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "6b17be4db171863b-4",
+          "prompt": "Which option best matches “total numeric values”?",
+          "options": [
+            "MAX",
+            "AVERAGE",
+            "SUM",
+            "COUNT"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “SUM” is “total numeric values”.",
+          "skill": "foundation",
+          "topic": "SUM",
+          "objective": "Recognize the prerequisite concept SUM.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "6b17be4db171863b-5",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “interactive report filter”",
+          "options": [
+            "measure",
+            "fact table",
+            "drill-down",
+            "slicer"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “slicer” is “interactive report filter”.",
+          "skill": "concept",
+          "topic": "slicer",
+          "objective": "Distinguish slicer from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "6b17be4db171863b-6",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “calculation evaluated in filter context”",
+          "options": [
+            "measure",
+            "dimension",
+            "drill-down",
+            "slicer"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “measure” is “calculation evaluated in filter context”.",
+          "skill": "concept",
+          "topic": "measure",
+          "objective": "Distinguish measure from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "6b17be4db171863b-7",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “descriptive categories for grouping”",
+          "options": [
+            "fact table",
+            "dimension",
+            "slicer",
+            "measure"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “dimension” is “descriptive categories for grouping”.",
+          "skill": "concept",
+          "topic": "dimension",
+          "objective": "Distinguish dimension from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "6b17be4db171863b-8",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “records at the measurement grain”",
+          "options": [
+            "drill-down",
+            "measure",
+            "fact table",
+            "dimension"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “fact table” is “records at the measurement grain”.",
+          "skill": "concept",
+          "topic": "fact table",
+          "objective": "Distinguish fact table from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "6b17be4db171863b-9",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “move from summary to detail”",
+          "options": [
+            "slicer",
+            "dimension",
+            "fact table",
+            "drill-down"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “drill-down” is “move from summary to detail”.",
+          "skill": "concept",
+          "topic": "drill-down",
+          "objective": "Distinguish drill-down from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "6b17be4db171863b-10",
+          "prompt": "A viewer selects a region to filter visuals interactively. Which option fits?",
+          "options": [
+            "slicer",
+            "measure",
+            "fact table",
+            "drill-down"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “slicer” is “interactive report filter”.",
+          "skill": "application",
+          "topic": "slicer",
+          "objective": "Identify when to apply slicer in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "6b17be4db171863b-11",
+          "prompt": "Revenue is recalculated for each selected month. Which option fits?",
+          "options": [
+            "dimension",
+            "measure",
+            "drill-down",
+            "slicer"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “measure” is “calculation evaluated in filter context”.",
+          "skill": "application",
+          "topic": "measure",
+          "objective": "Identify when to apply measure in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "6b17be4db171863b-12",
+          "prompt": "A table describes products by brand and category. Which option fits?",
+          "options": [
+            "fact table",
+            "slicer",
+            "dimension",
+            "measure"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “dimension” is “descriptive categories for grouping”.",
+          "skill": "application",
+          "topic": "dimension",
+          "objective": "Identify when to apply dimension in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "6b17be4db171863b-13",
+          "prompt": "One table stores an individual record for every purchase. Which option fits?",
+          "options": [
+            "drill-down",
+            "measure",
+            "dimension",
+            "fact table"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “fact table” is “records at the measurement grain”.",
+          "skill": "application",
+          "topic": "fact table",
+          "objective": "Identify when to apply fact table in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "6b17be4db171863b-14",
+          "prompt": "A viewer moves from yearly figures to the contributing months. Which option fits?",
+          "options": [
+            "drill-down",
+            "slicer",
+            "dimension",
+            "fact table"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “drill-down” is “move from summary to detail”.",
+          "skill": "application",
+          "topic": "drill-down",
+          "objective": "Identify when to apply drill-down in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "6b17be4db171863b-15",
+          "prompt": "One extreme salary distorts the usual arithmetic mean. Choose the middle observation. Which option fits?",
+          "options": [
+            "AVERAGE",
+            "MEDIAN",
+            "SUM",
+            "MAX"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “MEDIAN” is “middle value of ordered observations with odd count”.",
+          "skill": "scenario",
+          "topic": "MEDIAN",
+          "objective": "Identify when to apply MEDIAN in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "6b17be4db171863b-16",
+          "prompt": "Calculate total marks divided by the number of numeric marks. Which option fits?",
+          "options": [
+            "COUNT",
+            "MAX",
+            "AVERAGE",
+            "MEDIAN"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “AVERAGE” is “arithmetic mean”.",
+          "skill": "scenario",
+          "topic": "AVERAGE",
+          "objective": "Identify when to apply AVERAGE in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "6b17be4db171863b-17",
+          "prompt": "Count numeric cells while ignoring text. Which option fits?",
+          "options": [
+            "SUM",
+            "MEDIAN",
+            "AVERAGE",
+            "COUNT"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “COUNT” is “count numeric cells”.",
+          "skill": "scenario",
+          "topic": "COUNT",
+          "objective": "Identify when to apply COUNT in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "6b17be4db171863b-18",
+          "prompt": "Add every expense in a column. Which option fits?",
+          "options": [
+            "SUM",
+            "MAX",
+            "AVERAGE",
+            "COUNT"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “SUM” is “total numeric values”.",
+          "skill": "scenario",
+          "topic": "SUM",
+          "objective": "Identify when to apply SUM in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "6b17be4db171863b-19",
+          "prompt": "Branch A converts 1 of 2 visitors. Branch B converts 9 of 18. What is the overall conversion rate?",
+          "options": [
+            "25%",
+            "100%",
+            "50%"
+          ],
+          "correctIndex": 2,
+          "explanation": "Ten conversions among twenty visitors give one half. The denominator is the combined visitor count.",
+          "skill": "advanced",
+          "topic": "Weighted rates",
+          "objective": "Apply Weighted rates in a new situation and justify the result.",
+          "draft": true,
+          "difficulty": "advanced"
+        },
+        {
+          "id": "6b17be4db171863b-20",
+          "prompt": "A store made sales of 40 and 60 before a filter retained only the second sale. What revenue should a filter-aware total show?",
+          "options": [
+            "60",
+            "100",
+            "40"
+          ],
+          "correctIndex": 0,
+          "explanation": "Only the second transaction contributes after filtering.",
+          "skill": "advanced",
+          "topic": "Filtered measures",
+          "objective": "Apply Filtered measures in a new situation and justify the result.",
+          "draft": true,
+          "difficulty": "advanced"
+        }
+      ]
+    },
+    {
+      "itemKey": "m03-i05-sql-postgresql-checkpoint",
+      "moduleOrder": 3,
+      "itemOrder": 5,
+      "title": "SQL & PostgreSQL Checkpoint",
+      "passThreshold": 90,
+      "questions": [
+        {
+          "id": "e522c3838d44f623-1",
+          "prompt": "Which option best matches “interactive report filter”?",
+          "options": [
+            "measure",
+            "slicer",
+            "fact table",
+            "drill-down"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “slicer” is “interactive report filter”.",
+          "skill": "foundation",
+          "topic": "slicer",
+          "objective": "Recognize the prerequisite concept slicer.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "e522c3838d44f623-2",
+          "prompt": "Which option best matches “calculation evaluated in filter context”?",
+          "options": [
+            "dimension",
+            "drill-down",
+            "measure",
+            "slicer"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “measure” is “calculation evaluated in filter context”.",
+          "skill": "foundation",
+          "topic": "measure",
+          "objective": "Recognize the prerequisite concept measure.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "e522c3838d44f623-3",
+          "prompt": "Which option best matches “descriptive categories for grouping”?",
+          "options": [
+            "fact table",
+            "slicer",
+            "measure",
+            "dimension"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “dimension” is “descriptive categories for grouping”.",
+          "skill": "foundation",
+          "topic": "dimension",
+          "objective": "Recognize the prerequisite concept dimension.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "e522c3838d44f623-4",
+          "prompt": "Which option best matches “records at the measurement grain”?",
+          "options": [
+            "fact table",
+            "drill-down",
+            "measure",
+            "dimension"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “fact table” is “records at the measurement grain”.",
+          "skill": "foundation",
+          "topic": "fact table",
+          "objective": "Recognize the prerequisite concept fact table.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "e522c3838d44f623-5",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “form groups before aggregation”",
+          "options": [
+            "HAVING",
+            "GROUP BY",
+            "DISTINCT",
+            "LIMIT"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “GROUP BY” is “form groups before aggregation”.",
+          "skill": "concept",
+          "topic": "GROUP BY",
+          "objective": "Distinguish GROUP BY from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "e522c3838d44f623-6",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “filter aggregated groups”",
+          "options": [
+            "LEFT JOIN",
+            "LIMIT",
+            "HAVING",
+            "GROUP BY"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “HAVING” is “filter aggregated groups”.",
+          "skill": "concept",
+          "topic": "HAVING",
+          "objective": "Distinguish HAVING from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "e522c3838d44f623-7",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “retain unmatched left rows”",
+          "options": [
+            "DISTINCT",
+            "GROUP BY",
+            "HAVING",
+            "LEFT JOIN"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “LEFT JOIN” is “retain unmatched left rows”.",
+          "skill": "concept",
+          "topic": "LEFT JOIN",
+          "objective": "Distinguish LEFT JOIN from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "e522c3838d44f623-8",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “remove duplicate result rows”",
+          "options": [
+            "DISTINCT",
+            "LIMIT",
+            "HAVING",
+            "LEFT JOIN"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “DISTINCT” is “remove duplicate result rows”.",
+          "skill": "concept",
+          "topic": "DISTINCT",
+          "objective": "Distinguish DISTINCT from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "e522c3838d44f623-9",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “cap the number of output rows”",
+          "options": [
+            "GROUP BY",
+            "LIMIT",
+            "LEFT JOIN",
+            "DISTINCT"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “LIMIT” is “cap the number of output rows”.",
+          "skill": "concept",
+          "topic": "LIMIT",
+          "objective": "Distinguish LIMIT from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "e522c3838d44f623-10",
+          "prompt": "A report needs one aggregate result per customer. Which option fits?",
+          "options": [
+            "HAVING",
+            "DISTINCT",
+            "GROUP BY",
+            "LIMIT"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “GROUP BY” is “form groups before aggregation”.",
+          "skill": "application",
+          "topic": "GROUP BY",
+          "objective": "Identify when to apply GROUP BY in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "e522c3838d44f623-11",
+          "prompt": "Include only customer groups whose total exceeds 100. Which option fits?",
+          "options": [
+            "LEFT JOIN",
+            "LIMIT",
+            "GROUP BY",
+            "HAVING"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “HAVING” is “filter aggregated groups”.",
+          "skill": "application",
+          "topic": "HAVING",
+          "objective": "Identify when to apply HAVING in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "e522c3838d44f623-12",
+          "prompt": "Keep every customer even when there is no matching order. Which option fits?",
+          "options": [
+            "LEFT JOIN",
+            "DISTINCT",
+            "GROUP BY",
+            "HAVING"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “LEFT JOIN” is “retain unmatched left rows”.",
+          "skill": "application",
+          "topic": "LEFT JOIN",
+          "objective": "Identify when to apply LEFT JOIN in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "e522c3838d44f623-13",
+          "prompt": "Show repeated city names only once. Which option fits?",
+          "options": [
+            "LIMIT",
+            "DISTINCT",
+            "HAVING",
+            "LEFT JOIN"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “DISTINCT” is “remove duplicate result rows”.",
+          "skill": "application",
+          "topic": "DISTINCT",
+          "objective": "Identify when to apply DISTINCT in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "e522c3838d44f623-14",
+          "prompt": "Return at most ten rows from an ordered result. Which option fits?",
+          "options": [
+            "GROUP BY",
+            "LEFT JOIN",
+            "LIMIT",
+            "DISTINCT"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “LIMIT” is “cap the number of output rows”.",
+          "skill": "application",
+          "topic": "LIMIT",
+          "objective": "Identify when to apply LIMIT in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "e522c3838d44f623-15",
+          "prompt": "A viewer selects a region to filter visuals interactively. Which option fits?",
+          "options": [
+            "measure",
+            "fact table",
+            "drill-down",
+            "slicer"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “slicer” is “interactive report filter”.",
+          "skill": "scenario",
+          "topic": "slicer",
+          "objective": "Identify when to apply slicer in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "e522c3838d44f623-16",
+          "prompt": "Revenue is recalculated for each selected month. Which option fits?",
+          "options": [
+            "measure",
+            "dimension",
+            "drill-down",
+            "slicer"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “measure” is “calculation evaluated in filter context”.",
+          "skill": "scenario",
+          "topic": "measure",
+          "objective": "Identify when to apply measure in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "e522c3838d44f623-17",
+          "prompt": "A table describes products by brand and category. Which option fits?",
+          "options": [
+            "fact table",
+            "dimension",
+            "slicer",
+            "measure"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “dimension” is “descriptive categories for grouping”.",
+          "skill": "scenario",
+          "topic": "dimension",
+          "objective": "Identify when to apply dimension in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "e522c3838d44f623-18",
+          "prompt": "One table stores an individual record for every purchase. Which option fits?",
+          "options": [
+            "drill-down",
+            "measure",
+            "fact table",
+            "dimension"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “fact table” is “records at the measurement grain”.",
+          "skill": "scenario",
+          "topic": "fact table",
+          "objective": "Identify when to apply fact table in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "e522c3838d44f623-19",
+          "prompt": "Rows have region and value pairs (A,2), (A,3), (B,4). Which regions survive GROUP BY region HAVING SUM(value) >= 5?",
+          "options": [
+            "B only",
+            "A only",
+            "A and B"
+          ],
+          "correctIndex": 1,
+          "explanation": "A sums to five. B sums to four, below the required threshold.",
+          "skill": "advanced",
+          "topic": "Grouped filtering",
+          "objective": "Apply Grouped filtering in a new situation and justify the result.",
+          "draft": true,
+          "difficulty": "advanced"
+        },
+        {
+          "id": "e522c3838d44f623-20",
+          "prompt": "Two customers have three and zero orders respectively. How many rows does a left join from customers to orders produce before aggregation?",
+          "options": [
+            "3",
+            "2",
+            "4"
+          ],
+          "correctIndex": 2,
+          "explanation": "Three rows match the first customer. The second adds one unmatched row.",
+          "skill": "advanced",
+          "topic": "Outer join cardinality",
+          "objective": "Apply Outer join cardinality in a new situation and justify the result.",
+          "draft": true,
+          "difficulty": "advanced"
+        }
+      ]
+    },
+    {
+      "itemKey": "m04-i04-python-eda-checkpoint",
+      "moduleOrder": 4,
+      "itemOrder": 4,
+      "title": "Python EDA Checkpoint",
+      "passThreshold": 90,
+      "questions": [
+        {
+          "id": "f9180b89a1b24186-1",
+          "prompt": "Which option best matches “form groups before aggregation”?",
+          "options": [
+            "HAVING",
+            "GROUP BY",
+            "DISTINCT",
+            "LIMIT"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “GROUP BY” is “form groups before aggregation”.",
+          "skill": "foundation",
+          "topic": "GROUP BY",
+          "objective": "Recognize the prerequisite concept GROUP BY.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "f9180b89a1b24186-2",
+          "prompt": "Which option best matches “filter aggregated groups”?",
+          "options": [
+            "LEFT JOIN",
+            "LIMIT",
+            "HAVING",
+            "GROUP BY"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “HAVING” is “filter aggregated groups”.",
+          "skill": "foundation",
+          "topic": "HAVING",
+          "objective": "Recognize the prerequisite concept HAVING.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "f9180b89a1b24186-3",
+          "prompt": "Which option best matches “retain unmatched left rows”?",
+          "options": [
+            "DISTINCT",
+            "GROUP BY",
+            "HAVING",
+            "LEFT JOIN"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “LEFT JOIN” is “retain unmatched left rows”.",
+          "skill": "foundation",
+          "topic": "LEFT JOIN",
+          "objective": "Recognize the prerequisite concept LEFT JOIN.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "f9180b89a1b24186-4",
+          "prompt": "Which option best matches “remove duplicate result rows”?",
+          "options": [
+            "DISTINCT",
+            "LIMIT",
+            "HAVING",
+            "LEFT JOIN"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “DISTINCT” is “remove duplicate result rows”.",
+          "skill": "foundation",
+          "topic": "DISTINCT",
+          "objective": "Recognize the prerequisite concept DISTINCT.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "f9180b89a1b24186-5",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “plot frequencies across numeric bins”",
+          "options": [
+            "scatter plot",
+            "histogram",
+            "isna",
+            "describe"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “histogram” is “plot frequencies across numeric bins”.",
+          "skill": "concept",
+          "topic": "histogram",
+          "objective": "Distinguish histogram from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "f9180b89a1b24186-6",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “show relationship between two numeric variables”",
+          "options": [
+            "box plot",
+            "describe",
+            "scatter plot",
+            "histogram"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “scatter plot” is “show relationship between two numeric variables”.",
+          "skill": "concept",
+          "topic": "scatter plot",
+          "objective": "Distinguish scatter plot from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "f9180b89a1b24186-7",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “summarize quartiles and whiskers”",
+          "options": [
+            "isna",
+            "histogram",
+            "scatter plot",
+            "box plot"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “box plot” is “summarize quartiles and whiskers”.",
+          "skill": "concept",
+          "topic": "box plot",
+          "objective": "Distinguish box plot from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "f9180b89a1b24186-8",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “flag missing pandas values”",
+          "options": [
+            "isna",
+            "describe",
+            "scatter plot",
+            "box plot"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “isna” is “flag missing pandas values”.",
+          "skill": "concept",
+          "topic": "isna",
+          "objective": "Distinguish isna from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "f9180b89a1b24186-9",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “produce summary statistics in pandas”",
+          "options": [
+            "histogram",
+            "describe",
+            "box plot",
+            "isna"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “describe” is “produce summary statistics in pandas”.",
+          "skill": "concept",
+          "topic": "describe",
+          "objective": "Distinguish describe from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "f9180b89a1b24186-10",
+          "prompt": "Show the distribution of one numeric variable in equal-width bins. Which option fits?",
+          "options": [
+            "scatter plot",
+            "isna",
+            "histogram",
+            "describe"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “histogram” is “plot frequencies across numeric bins”.",
+          "skill": "application",
+          "topic": "histogram",
+          "objective": "Identify when to apply histogram in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "f9180b89a1b24186-11",
+          "prompt": "Inspect whether two quantitative variables move together. Which option fits?",
+          "options": [
+            "box plot",
+            "describe",
+            "histogram",
+            "scatter plot"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “scatter plot” is “show relationship between two numeric variables”.",
+          "skill": "application",
+          "topic": "scatter plot",
+          "objective": "Identify when to apply scatter plot in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "f9180b89a1b24186-12",
+          "prompt": "Compare quartiles and potential outliers across categories. Which option fits?",
+          "options": [
+            "box plot",
+            "isna",
+            "histogram",
+            "scatter plot"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “box plot” is “summarize quartiles and whiskers”.",
+          "skill": "application",
+          "topic": "box plot",
+          "objective": "Identify when to apply box plot in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "f9180b89a1b24186-13",
+          "prompt": "Create a Boolean mask of missing cells in pandas. Which option fits?",
+          "options": [
+            "describe",
+            "isna",
+            "scatter plot",
+            "box plot"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “isna” is “flag missing pandas values”.",
+          "skill": "application",
+          "topic": "isna",
+          "objective": "Identify when to apply isna in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "f9180b89a1b24186-14",
+          "prompt": "Request pandas summary statistics for numeric columns. Which option fits?",
+          "options": [
+            "histogram",
+            "box plot",
+            "describe",
+            "isna"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “describe” is “produce summary statistics in pandas”.",
+          "skill": "application",
+          "topic": "describe",
+          "objective": "Identify when to apply describe in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "f9180b89a1b24186-15",
+          "prompt": "A report needs one aggregate result per customer. Which option fits?",
+          "options": [
+            "HAVING",
+            "DISTINCT",
+            "LIMIT",
+            "GROUP BY"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “GROUP BY” is “form groups before aggregation”.",
+          "skill": "scenario",
+          "topic": "GROUP BY",
+          "objective": "Identify when to apply GROUP BY in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "f9180b89a1b24186-16",
+          "prompt": "Include only customer groups whose total exceeds 100. Which option fits?",
+          "options": [
+            "HAVING",
+            "LEFT JOIN",
+            "LIMIT",
+            "GROUP BY"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “HAVING” is “filter aggregated groups”.",
+          "skill": "scenario",
+          "topic": "HAVING",
+          "objective": "Identify when to apply HAVING in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "f9180b89a1b24186-17",
+          "prompt": "Keep every customer even when there is no matching order. Which option fits?",
+          "options": [
+            "DISTINCT",
+            "LEFT JOIN",
+            "GROUP BY",
+            "HAVING"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “LEFT JOIN” is “retain unmatched left rows”.",
+          "skill": "scenario",
+          "topic": "LEFT JOIN",
+          "objective": "Identify when to apply LEFT JOIN in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "f9180b89a1b24186-18",
+          "prompt": "Show repeated city names only once. Which option fits?",
+          "options": [
+            "LIMIT",
+            "HAVING",
+            "DISTINCT",
+            "LEFT JOIN"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “DISTINCT” is “remove duplicate result rows”.",
+          "skill": "scenario",
+          "topic": "DISTINCT",
+          "objective": "Identify when to apply DISTINCT in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "f9180b89a1b24186-19",
+          "prompt": "The series [1, missing, 0, missing, 2] is filtered to remove missing entries. What is the mean of the result?",
+          "options": [
+            "1",
+            "0.6",
+            "1.5"
+          ],
+          "correctIndex": 0,
+          "explanation": "The three retained values total three. Zero remains in the denominator.",
+          "skill": "advanced",
+          "topic": "Missing values",
+          "objective": "Apply Missing values in a new situation and justify the result.",
+          "draft": true,
+          "difficulty": "advanced"
+        },
+        {
+          "id": "f9180b89a1b24186-20",
+          "prompt": "A column has 12 rows with three missing values. What does its default numeric count report?",
+          "options": [
+            "12",
+            "9",
+            "3"
+          ],
+          "correctIndex": 1,
+          "explanation": "The count omits the three missing observations.",
+          "skill": "advanced",
+          "topic": "Nonmissing count",
+          "objective": "Apply Nonmissing count in a new situation and justify the result.",
+          "draft": true,
+          "difficulty": "advanced"
+        }
+      ]
+    },
+    {
+      "itemKey": "m05-i03-career-prep-final-capstone-checkpoint",
+      "moduleOrder": 5,
+      "itemOrder": 3,
+      "title": "Career Prep & Final Capstone checkpoint",
+      "passThreshold": 90,
+      "questions": [
+        {
+          "id": "cb5a7521eb6a8f36-1",
+          "prompt": "Which option best matches “the reference level against which a change is measured”?",
+          "options": [
+            "Denominator",
+            "Confounding variable",
+            "Missing-value rate",
+            "Baseline"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “Baseline” is “the reference level against which a change is measured”.",
+          "skill": "foundation",
+          "topic": "Baseline",
+          "objective": "Recognize the prerequisite concept Baseline.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "cb5a7521eb6a8f36-2",
+          "prompt": "Which option best matches “the population or quantity used as the divisor in a rate”?",
+          "options": [
+            "Denominator",
+            "Cohort",
+            "Missing-value rate",
+            "Baseline"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “Denominator” is “the population or quantity used as the divisor in a rate”.",
+          "skill": "foundation",
+          "topic": "Denominator",
+          "objective": "Recognize the prerequisite concept Denominator.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "cb5a7521eb6a8f36-3",
+          "prompt": "Which option best matches “a group defined by a shared starting event or period and followed over time”?",
+          "options": [
+            "Confounding variable",
+            "Cohort",
+            "Baseline",
+            "Denominator"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “Cohort” is “a group defined by a shared starting event or period and followed over time”.",
+          "skill": "foundation",
+          "topic": "Cohort",
+          "objective": "Recognize the prerequisite concept Cohort.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "cb5a7521eb6a8f36-4",
+          "prompt": "Which option best matches “a factor associated with both an exposure and an outcome that can distort their apparent relationship”?",
+          "options": [
+            "Missing-value rate",
+            "Denominator",
+            "Confounding variable",
+            "Cohort"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “Confounding variable” is “a factor associated with both an exposure and an outcome that can distort their apparent relationship”.",
+          "skill": "foundation",
+          "topic": "Confounding variable",
+          "objective": "Recognize the prerequisite concept Confounding variable.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "cb5a7521eb6a8f36-5",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “give a decision maker a brief account of the finding, its implications and the proposed action”",
+          "options": [
+            "Dashboard narrative",
+            "Portfolio README",
+            "Outcome-focused résumé bullet",
+            "Executive summary"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “Executive summary” is “give a decision maker a brief account of the finding, its implications and the proposed action”.",
+          "skill": "concept",
+          "topic": "Executive summary",
+          "objective": "Distinguish Executive summary from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "cb5a7521eb6a8f36-6",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “arrange charts so a reader can follow a business question from the overview to its likely drivers”",
+          "options": [
+            "Dashboard narrative",
+            "Sensitivity analysis",
+            "Outcome-focused résumé bullet",
+            "Executive summary"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “Dashboard narrative” is “arrange charts so a reader can follow a business question from the overview to its likely drivers”.",
+          "skill": "concept",
+          "topic": "Dashboard narrative",
+          "objective": "Distinguish Dashboard narrative from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "cb5a7521eb6a8f36-7",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “check whether a recommendation changes when plausible assumptions vary”",
+          "options": [
+            "Portfolio README",
+            "Sensitivity analysis",
+            "Executive summary",
+            "Dashboard narrative"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “Sensitivity analysis” is “check whether a recommendation changes when plausible assumptions vary”.",
+          "skill": "concept",
+          "topic": "Sensitivity analysis",
+          "objective": "Distinguish Sensitivity analysis from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "cb5a7521eb6a8f36-8",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “document the project question, data sources, setup and steps needed to reproduce the work”",
+          "options": [
+            "Outcome-focused résumé bullet",
+            "Dashboard narrative",
+            "Portfolio README",
+            "Sensitivity analysis"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “Portfolio README” is “document the project question, data sources, setup and steps needed to reproduce the work”.",
+          "skill": "concept",
+          "topic": "Portfolio README",
+          "objective": "Distinguish Portfolio README from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "cb5a7521eb6a8f36-9",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “describe a specific contribution and its measured effect in a concise application statement”",
+          "options": [
+            "Executive summary",
+            "Sensitivity analysis",
+            "Portfolio README",
+            "Outcome-focused résumé bullet"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “Outcome-focused résumé bullet” is “describe a specific contribution and its measured effect in a concise application statement”.",
+          "skill": "concept",
+          "topic": "Outcome-focused résumé bullet",
+          "objective": "Distinguish Outcome-focused résumé bullet from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "cb5a7521eb6a8f36-10",
+          "prompt": "A director has one minute before a budget meeting and needs the principal finding, the risk and the decision requested. Which deliverable should open the presentation?",
+          "options": [
+            "Executive summary",
+            "Dashboard narrative",
+            "Portfolio README",
+            "Outcome-focused résumé bullet"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “Executive summary” is “give a decision maker a brief account of the finding, its implications and the proposed action”.",
+          "skill": "application",
+          "topic": "Executive summary",
+          "objective": "Identify when to apply Executive summary in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "cb5a7521eb6a8f36-11",
+          "prompt": "A reviewer can see that sales fell but cannot tell where. You reorganize the charts from total revenue to regions to product categories. What have you improved?",
+          "options": [
+            "Sensitivity analysis",
+            "Dashboard narrative",
+            "Outcome-focused résumé bullet",
+            "Executive summary"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “Dashboard narrative” is “arrange charts so a reader can follow a business question from the overview to its likely drivers”.",
+          "skill": "application",
+          "topic": "Dashboard narrative",
+          "objective": "Identify when to apply Dashboard narrative in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "cb5a7521eb6a8f36-12",
+          "prompt": "A proposal depends on customer acquisition costing $12. The team asks what happens at $9, $15 and $18. Which analysis addresses that concern?",
+          "options": [
+            "Portfolio README",
+            "Executive summary",
+            "Sensitivity analysis",
+            "Dashboard narrative"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “Sensitivity analysis” is “check whether a recommendation changes when plausible assumptions vary”.",
+          "skill": "application",
+          "topic": "Sensitivity analysis",
+          "objective": "Identify when to apply Sensitivity analysis in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "cb5a7521eb6a8f36-13",
+          "prompt": "A recruiter clones the capstone repository and wants the data dictionary link, install steps and order for running SQL and Python. Where should this guide be placed?",
+          "options": [
+            "Outcome-focused résumé bullet",
+            "Dashboard narrative",
+            "Sensitivity analysis",
+            "Portfolio README"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “Portfolio README” is “document the project question, data sources, setup and steps needed to reproduce the work”.",
+          "skill": "application",
+          "topic": "Portfolio README",
+          "objective": "Identify when to apply Portfolio README in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "cb5a7521eb6a8f36-14",
+          "prompt": "You want an application to show that your automation reduced weekly reporting time from five hours to two. Which résumé element should convey this?",
+          "options": [
+            "Outcome-focused résumé bullet",
+            "Executive summary",
+            "Sensitivity analysis",
+            "Portfolio README"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “Outcome-focused résumé bullet” is “describe a specific contribution and its measured effect in a concise application statement”.",
+          "skill": "application",
+          "topic": "Outcome-focused résumé bullet",
+          "objective": "Identify when to apply Outcome-focused résumé bullet in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "cb5a7521eb6a8f36-15",
+          "prompt": "The team compares the new delivery time with the average from the four weeks preceding a process change. What role does the earlier average play?",
+          "options": [
+            "Denominator",
+            "Baseline",
+            "Confounding variable",
+            "Missing-value rate"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “Baseline” is “the reference level against which a change is measured”.",
+          "skill": "scenario",
+          "topic": "Baseline",
+          "objective": "Identify when to apply Baseline in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "cb5a7521eb6a8f36-16",
+          "prompt": "Two dashboards report the same 30 renewals but one divides by all customers and the other by customers due to renew. What differs between the calculations?",
+          "options": [
+            "Cohort",
+            "Missing-value rate",
+            "Denominator",
+            "Baseline"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “Denominator” is “the population or quantity used as the divisor in a rate”.",
+          "skill": "scenario",
+          "topic": "Denominator",
+          "objective": "Identify when to apply Denominator in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "cb5a7521eb6a8f36-17",
+          "prompt": "You follow everyone who first subscribed in March and chart their retention for six months. What is this group called?",
+          "options": [
+            "Confounding variable",
+            "Baseline",
+            "Denominator",
+            "Cohort"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “Cohort” is “a group defined by a shared starting event or period and followed over time”.",
+          "skill": "scenario",
+          "topic": "Cohort",
+          "objective": "Identify when to apply Cohort in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "cb5a7521eb6a8f36-18",
+          "prompt": "Customers who chose premium support renew more often. Larger firms both choose premium support more often and renew at higher rates for independent reasons. What role could firm size play?",
+          "options": [
+            "Confounding variable",
+            "Missing-value rate",
+            "Denominator",
+            "Cohort"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “Confounding variable” is “a factor associated with both an exposure and an outcome that can distort their apparent relationship”.",
+          "skill": "scenario",
+          "topic": "Confounding variable",
+          "objective": "Identify when to apply Confounding variable in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "cb5a7521eb6a8f36-19",
+          "prompt": "A desktop campaign converts 40 of 200 visitors. A mobile campaign converts 30 of 600 visitors. Which conversion rate should appear in the combined headline?",
+          "options": [
+            "12.5%",
+            "25%",
+            "8.75%"
+          ],
+          "correctIndex": 2,
+          "explanation": "Pool the 70 conversions and 800 visitors. The simple average of the two rates gives each device group equal weight despite their different audiences.",
+          "skill": "advanced",
+          "topic": "Aggregating conversion rates",
+          "objective": "Apply Aggregating conversion rates in a new situation and justify the result.",
+          "draft": true,
+          "difficulty": "advanced"
+        },
+        {
+          "id": "cb5a7521eb6a8f36-20",
+          "prompt": "A pilot reduces weekly report preparation from 120 minutes to 75 minutes for each of eight analysts. If the improvement persists for four weeks, how many staff hours are saved?",
+          "options": [
+            "24 hours",
+            "6 hours",
+            "40 hours"
+          ],
+          "correctIndex": 0,
+          "explanation": "Each analyst saves 45 minutes per week. Multiplying by eight people and four weeks gives 1,440 minutes, which is 24 hours.",
+          "skill": "advanced",
+          "topic": "Quantifying project impact",
+          "objective": "Apply Quantifying project impact in a new situation and justify the result.",
+          "draft": true,
+          "difficulty": "advanced"
+        }
+      ]
+    }
+  ]
+}

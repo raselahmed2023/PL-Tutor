@@ -1,0 +1,291 @@
+{
+  "courseCode": "PL-PDM-201",
+  "items": [
+    {
+      "itemKey": "m01-i01-class-01-user-research-empathy-problem-discovery",
+      "moduleOrder": 1,
+      "itemOrder": 1,
+      "title": "Class 01: User Research, Empathy & Problem Discovery",
+      "resources": [
+        {
+          "title": "Nielsen Norman Group: 10 Usability Heuristics & UX Research",
+          "url": "https://www.nngroup.com/articles/ten-usability-heuristics/",
+          "source": "Nielsen Norman Group",
+          "summary": "Evidence-based UX research guide covering usability heuristics, mental models, and user testing methods.",
+          "type": "blog"
+        },
+        {
+          "title": "SVPG Articles: Product Discovery, Empowered Teams & Strategy",
+          "url": "https://www.svpg.com/articles/",
+          "source": "Silicon Valley Product Group",
+          "summary": "Essays by Marty Cagan and SVPG partners on product discovery, outcome roadmaps, and risk validation.",
+          "type": "blog"
+        }
+      ]
+    },
+    {
+      "itemKey": "m01-i03-class-02-information-architecture-user-flows-wireframing",
+      "moduleOrder": 1,
+      "itemOrder": 3,
+      "title": "Class 02: Information Architecture, User Flows & Wireframing",
+      "resources": [
+        {
+          "title": "Nielsen Norman Group: 10 Usability Heuristics & UX Research",
+          "url": "https://www.nngroup.com/articles/ten-usability-heuristics/",
+          "source": "Nielsen Norman Group",
+          "summary": "Evidence-based UX research guide covering usability heuristics, mental models, and user testing methods.",
+          "type": "blog"
+        },
+        {
+          "title": "SVPG Articles: Product Discovery, Empowered Teams & Strategy",
+          "url": "https://www.svpg.com/articles/",
+          "source": "Silicon Valley Product Group",
+          "summary": "Essays by Marty Cagan and SVPG partners on product discovery, outcome roadmaps, and risk validation.",
+          "type": "blog"
+        }
+      ]
+    },
+    {
+      "itemKey": "m02-i01-class-03-usability-testing-qualitative-validation",
+      "moduleOrder": 2,
+      "itemOrder": 1,
+      "title": "Class 03: Usability Testing & Qualitative Validation",
+      "resources": [
+        {
+          "title": "Nielsen Norman Group: 10 Usability Heuristics & UX Research",
+          "url": "https://www.nngroup.com/articles/ten-usability-heuristics/",
+          "source": "Nielsen Norman Group",
+          "summary": "Evidence-based UX research guide covering usability heuristics, mental models, and user testing methods.",
+          "type": "blog"
+        },
+        {
+          "title": "SVPG Articles: Product Discovery, Empowered Teams & Strategy",
+          "url": "https://www.svpg.com/articles/",
+          "source": "Silicon Valley Product Group",
+          "summary": "Essays by Marty Cagan and SVPG partners on product discovery, outcome roadmaps, and risk validation.",
+          "type": "blog"
+        }
+      ]
+    },
+    {
+      "itemKey": "m02-i03-class-04-core-product-metrics-funnels-activation",
+      "moduleOrder": 2,
+      "itemOrder": 3,
+      "title": "Class 04: Core Product Metrics, Funnels & Activation",
+      "resources": [
+        {
+          "title": "SVPG Articles: Product Discovery, Empowered Teams & Strategy",
+          "url": "https://www.svpg.com/articles/",
+          "source": "Silicon Valley Product Group",
+          "summary": "Essays by Marty Cagan and SVPG partners on product discovery, outcome roadmaps, and risk validation.",
+          "type": "blog"
+        },
+        {
+          "title": "Nielsen Norman Group: 10 Usability Heuristics & UX Research",
+          "url": "https://www.nngroup.com/articles/ten-usability-heuristics/",
+          "source": "Nielsen Norman Group",
+          "summary": "Evidence-based UX research guide covering usability heuristics, mental models, and user testing methods.",
+          "type": "blog"
+        }
+      ]
+    },
+    {
+      "itemKey": "m03-i01-class-05-prds-product-specs-outcome-driven-roadmapping",
+      "moduleOrder": 3,
+      "itemOrder": 1,
+      "title": "Class 05: PRDs, Product Specs & Outcome-Driven Roadmapping",
+      "resources": [
+        {
+          "title": "SVPG Articles: Product Discovery, Empowered Teams & Strategy",
+          "url": "https://www.svpg.com/articles/",
+          "source": "Silicon Valley Product Group",
+          "summary": "Essays by Marty Cagan and SVPG partners on product discovery, outcome roadmaps, and risk validation.",
+          "type": "blog"
+        },
+        {
+          "title": "web.dev Modern Web Engineering Articles",
+          "url": "https://web.dev/articles",
+          "source": "web.dev",
+          "summary": "Google Chrome team engineering deep dives on rendering performance, accessibility, and web APIs.",
+          "type": "blog"
+        }
+      ]
+    },
+    {
+      "itemKey": "m03-i03-class-06-prioritization-frameworks-rice-kano-opportunity-sizing",
+      "moduleOrder": 3,
+      "itemOrder": 3,
+      "title": "Class 06: Prioritization Frameworks — RICE, Kano & Opportunity Sizing",
+      "resources": [
+        {
+          "title": "SVPG Articles: Product Discovery, Empowered Teams & Strategy",
+          "url": "https://www.svpg.com/articles/",
+          "source": "Silicon Valley Product Group",
+          "summary": "Essays by Marty Cagan and SVPG partners on product discovery, outcome roadmaps, and risk validation.",
+          "type": "blog"
+        },
+        {
+          "title": "web.dev Modern Web Engineering Articles",
+          "url": "https://web.dev/articles",
+          "source": "web.dev",
+          "summary": "Google Chrome team engineering deep dives on rendering performance, accessibility, and web APIs.",
+          "type": "blog"
+        }
+      ]
+    },
+    {
+      "itemKey": "m04-i01-class-07-north-star-metrics-a-b-testing-experimentation",
+      "moduleOrder": 4,
+      "itemOrder": 1,
+      "title": "Class 07: North Star Metrics & A/B Testing Experimentation",
+      "resources": [
+        {
+          "title": "SVPG Articles: Product Discovery, Empowered Teams & Strategy",
+          "url": "https://www.svpg.com/articles/",
+          "source": "Silicon Valley Product Group",
+          "summary": "Essays by Marty Cagan and SVPG partners on product discovery, outcome roadmaps, and risk validation.",
+          "type": "blog"
+        },
+        {
+          "title": "Nielsen Norman Group: 10 Usability Heuristics & UX Research",
+          "url": "https://www.nngroup.com/articles/ten-usability-heuristics/",
+          "source": "Nielsen Norman Group",
+          "summary": "Evidence-based UX research guide covering usability heuristics, mental models, and user testing methods.",
+          "type": "blog"
+        }
+      ]
+    },
+    {
+      "itemKey": "m04-i03-class-08-go-to-market-gtm-launch-stakeholder-alignment-pm-cases",
+      "moduleOrder": 4,
+      "itemOrder": 3,
+      "title": "Class 08: Go-To-Market (GTM) Launch, Stakeholder Alignment & PM Cases",
+      "resources": [
+        {
+          "title": "SVPG Articles: Product Discovery, Empowered Teams & Strategy",
+          "url": "https://www.svpg.com/articles/",
+          "source": "Silicon Valley Product Group",
+          "summary": "Essays by Marty Cagan and SVPG partners on product discovery, outcome roadmaps, and risk validation.",
+          "type": "blog"
+        },
+        {
+          "title": "web.dev Modern Web Engineering Articles",
+          "url": "https://web.dev/articles",
+          "source": "web.dev",
+          "summary": "Google Chrome team engineering deep dives on rendering performance, accessibility, and web APIs.",
+          "type": "blog"
+        }
+      ]
+    },
+    {
+      "itemKey": "m05-i01-class-09-visual-hierarchy-typography-grids-layout-systems",
+      "moduleOrder": 5,
+      "itemOrder": 1,
+      "title": "Class 09: Visual Hierarchy, Typography, Grids & Layout Systems",
+      "resources": [
+        {
+          "title": "Butterick's Practical Typography: Hierarchy, Spacing & Grids",
+          "url": "https://practicaltypography.com/",
+          "source": "Practical Typography",
+          "summary": "Classic visual design reference on type pairing, line length, vertical rhythm, and readable composition.",
+          "type": "guide"
+        },
+        {
+          "title": "Figma Help Center: Auto Layout, Components & Design Systems",
+          "url": "https://help.figma.com/hc/en-us/categories/360002051613-Design",
+          "source": "Figma Learn",
+          "summary": "Official documentation for responsive Auto Layout frames, component variants, variables, and prototyping.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m05-i03-class-10-figma-auto-layout-constraints-component-architecture",
+      "moduleOrder": 5,
+      "itemOrder": 3,
+      "title": "Class 10: Figma Auto-Layout, Constraints & Component Architecture",
+      "resources": [
+        {
+          "title": "Figma Help Center: Auto Layout, Components & Design Systems",
+          "url": "https://help.figma.com/hc/en-us/categories/360002051613-Design",
+          "source": "Figma Learn",
+          "summary": "Official documentation for responsive Auto Layout frames, component variants, variables, and prototyping.",
+          "type": "docs"
+        },
+        {
+          "title": "Butterick's Practical Typography: Hierarchy, Spacing & Grids",
+          "url": "https://practicaltypography.com/",
+          "source": "Practical Typography",
+          "summary": "Classic visual design reference on type pairing, line length, vertical rhythm, and readable composition.",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m06-i01-class-11-design-tokens-scalable-design-systems",
+      "moduleOrder": 6,
+      "itemOrder": 1,
+      "title": "Class 11: Design Tokens & Scalable Design Systems",
+      "resources": [
+        {
+          "title": "Figma Help Center: Auto Layout, Components & Design Systems",
+          "url": "https://help.figma.com/hc/en-us/categories/360002051613-Design",
+          "source": "Figma Learn",
+          "summary": "Official documentation for responsive Auto Layout frames, component variants, variables, and prototyping.",
+          "type": "docs"
+        },
+        {
+          "title": "W3C WCAG Accessibility Standards & Guidelines",
+          "url": "https://www.w3.org/WAI/standards-guidelines/wcag/",
+          "source": "W3C WAI",
+          "summary": "International accessibility reference covering contrast ratios, keyboard navigation, and semantic structure.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m06-i03-class-12-interactive-prototyping-accessibility-wcag-dev-handoff",
+      "moduleOrder": 6,
+      "itemOrder": 3,
+      "title": "Class 12: Interactive Prototyping, Accessibility (WCAG) & Dev Handoff",
+      "resources": [
+        {
+          "title": "W3C WCAG Accessibility Standards & Guidelines",
+          "url": "https://www.w3.org/WAI/standards-guidelines/wcag/",
+          "source": "W3C WAI",
+          "summary": "International accessibility reference covering contrast ratios, keyboard navigation, and semantic structure.",
+          "type": "docs"
+        },
+        {
+          "title": "web.dev Modern Web Engineering Articles",
+          "url": "https://web.dev/articles",
+          "source": "web.dev",
+          "summary": "Google Chrome team engineering deep dives on rendering performance, accessibility, and web APIs.",
+          "type": "blog"
+        }
+      ]
+    },
+    {
+      "itemKey": "m07-i01-class-13-cross-functional-product-delivery-critique-launch-revie",
+      "moduleOrder": 7,
+      "itemOrder": 1,
+      "title": "Class 13: Cross-Functional Product Delivery, Critique & Launch Reviews",
+      "resources": [
+        {
+          "title": "web.dev Modern Web Engineering Articles",
+          "url": "https://web.dev/articles",
+          "source": "web.dev",
+          "summary": "Google Chrome team engineering deep dives on rendering performance, accessibility, and web APIs.",
+          "type": "blog"
+        },
+        {
+          "title": "SVPG Articles: Product Discovery, Empowered Teams & Strategy",
+          "url": "https://www.svpg.com/articles/",
+          "source": "Silicon Valley Product Group",
+          "summary": "Essays by Marty Cagan and SVPG partners on product discovery, outcome roadmaps, and risk validation.",
+          "type": "blog"
+        }
+      ]
+    }
+  ]
+}

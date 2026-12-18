@@ -119,6 +119,7 @@ export interface AdminStudentCourseRow {
   status: AdminStudentStatus;
   lastActiveAt: string | null;
   progressPercent: number;
+  currentStreak: number;
   selectedTrack: string | null;
   user_id: string;
   course_id: string;
@@ -127,6 +128,20 @@ export interface AdminStudentCourseRow {
   isFall: boolean;
   isBackToCourse: boolean;
   isCompleted: boolean;
+}
+
+export type NoticeTargetScope = "course_all" | "course_inactive" | "specific_student";
+
+export interface AdminSentNotice {
+  id: string;
+  course_id: string | null;
+  course_title: string | null;
+  course_code: string | null;
+  title: string;
+  message: string;
+  target_scope: NoticeTargetScope;
+  recipient_count: number;
+  created_at: string;
 }
 
 export interface AdminCourseStudentBreakdown {

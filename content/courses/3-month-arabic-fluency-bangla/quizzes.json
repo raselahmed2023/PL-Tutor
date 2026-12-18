@@ -1,0 +1,4169 @@
+{
+  "courseCode": "PL-ARA-101",
+  "quizzes": [
+    {
+      "itemKey": "m01-i15-quiz-01",
+      "moduleOrder": 1,
+      "itemOrder": 15,
+      "title": "Quiz 01: আরবি অক্ষর, হরকত, তানوين, সুকুন ও শাদ্দাহ (৯০% গেট)",
+      "passThreshold": 90,
+      "questions": [
+        {
+          "id": "fba99302587062c8-1",
+          "prompt": "“আলিফ” বোঝাতে কোনটি প্রযোজ্য?",
+          "options": [
+            "ت",
+            "ج",
+            "م",
+            "ا"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “ا”। এর অর্থ বা কাজ “আলিফ”।",
+          "skill": "foundation",
+          "topic": "ا",
+          "objective": "আগের পাঠ থেকে “ا” শনাক্ত করতে পারা।",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "fba99302587062c8-2",
+          "prompt": "“তা অক্ষর” বোঝাতে কোনটি প্রযোজ্য?",
+          "options": [
+            "ت",
+            "ث",
+            "م",
+            "ا"
+          ],
+          "correctIndex": 0,
+          "explanation": "সঠিক নির্বাচন “ت”। এর অর্থ বা কাজ “তা অক্ষর”।",
+          "skill": "foundation",
+          "topic": "ت",
+          "objective": "আগের পাঠ থেকে “ت” শনাক্ত করতে পারা।",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "fba99302587062c8-3",
+          "prompt": "“ছা অক্ষর” বোঝাতে কোনটি প্রযোজ্য?",
+          "options": [
+            "ج",
+            "ث",
+            "ا",
+            "ت"
+          ],
+          "correctIndex": 1,
+          "explanation": "সঠিক নির্বাচন “ث”। এর অর্থ বা কাজ “ছা অক্ষর”।",
+          "skill": "foundation",
+          "topic": "ث",
+          "objective": "আগের পাঠ থেকে “ث” শনাক্ত করতে পারা।",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "fba99302587062c8-4",
+          "prompt": "“জিম” বোঝাতে কোনটি প্রযোজ্য?",
+          "options": [
+            "م",
+            "ت",
+            "ج",
+            "ث"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “ج”। এর অর্থ বা কাজ “জিম”।",
+          "skill": "foundation",
+          "topic": "ج",
+          "objective": "আগের পাঠ থেকে “ج” শনাক্ত করতে পারা।",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "fba99302587062c8-5",
+          "prompt": "কোন রূপটি “বা (হ্রস্ব আ)” প্রকাশ করে?",
+          "options": [
+            "بِ",
+            "بْ",
+            "بّ",
+            "بَ"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “بَ”। এর অর্থ বা কাজ “বা (হ্রস্ব আ)”।",
+          "skill": "concept",
+          "topic": "بَ",
+          "objective": "প্রসঙ্গে “بَ” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "fba99302587062c8-6",
+          "prompt": "কোন রূপটি “বি” প্রকাশ করে?",
+          "options": [
+            "بِ",
+            "بُ",
+            "بّ",
+            "بَ"
+          ],
+          "correctIndex": 0,
+          "explanation": "সঠিক নির্বাচন “بِ”। এর অর্থ বা কাজ “বি”।",
+          "skill": "concept",
+          "topic": "بِ",
+          "objective": "প্রসঙ্গে “بِ” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "fba99302587062c8-7",
+          "prompt": "কোন রূপটি “বু” প্রকাশ করে?",
+          "options": [
+            "بْ",
+            "بُ",
+            "بَ",
+            "بِ"
+          ],
+          "correctIndex": 1,
+          "explanation": "সঠিক নির্বাচন “بُ”। এর অর্থ বা কাজ “বু”।",
+          "skill": "concept",
+          "topic": "بُ",
+          "objective": "প্রসঙ্গে “بُ” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "fba99302587062c8-8",
+          "prompt": "কোন রূপটি “স্বরহীন ব” প্রকাশ করে?",
+          "options": [
+            "بّ",
+            "بِ",
+            "بْ",
+            "بُ"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “بْ”। এর অর্থ বা কাজ “স্বরহীন ব”।",
+          "skill": "concept",
+          "topic": "بْ",
+          "objective": "প্রসঙ্গে “بْ” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "fba99302587062c8-9",
+          "prompt": "কোন রূপটি “দ্বিত্ব ব” প্রকাশ করে?",
+          "options": [
+            "بَ",
+            "بُ",
+            "بْ",
+            "بّ"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “بّ”। এর অর্থ বা কাজ “দ্বিত্ব ব”।",
+          "skill": "concept",
+          "topic": "بّ",
+          "objective": "প্রসঙ্গে “بّ” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "fba99302587062c8-10",
+          "prompt": "বায়ের ওপরে ফাতহা বসাতে হবে। কোনটি বেছে নেবেন?",
+          "options": [
+            "بَ",
+            "بِ",
+            "بْ",
+            "بّ"
+          ],
+          "correctIndex": 0,
+          "explanation": "সঠিক নির্বাচন “بَ”। এর অর্থ বা কাজ “বা (হ্রস্ব আ)”।",
+          "skill": "application",
+          "topic": "بَ",
+          "objective": "পরিস্থিতি অনুযায়ী “بَ” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "fba99302587062c8-11",
+          "prompt": "বায়ের নিচে কাসরা চাই। কোনটি বেছে নেবেন?",
+          "options": [
+            "بُ",
+            "بِ",
+            "بّ",
+            "بَ"
+          ],
+          "correctIndex": 1,
+          "explanation": "সঠিক নির্বাচন “بِ”। এর অর্থ বা কাজ “বি”।",
+          "skill": "application",
+          "topic": "بِ",
+          "objective": "পরিস্থিতি অনুযায়ী “بِ” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "fba99302587062c8-12",
+          "prompt": "বায়ের ওপর দাম্মা চাই। কোনটি বেছে নেবেন?",
+          "options": [
+            "بْ",
+            "بَ",
+            "بُ",
+            "بِ"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “بُ”। এর অর্থ বা কাজ “বু”।",
+          "skill": "application",
+          "topic": "بُ",
+          "objective": "পরিস্থিতি অনুযায়ী “بُ” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "fba99302587062c8-13",
+          "prompt": "বায়ের ওপর সুকুন দরকার। কোনটি বেছে নেবেন?",
+          "options": [
+            "بّ",
+            "بِ",
+            "بُ",
+            "بْ"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “بْ”। এর অর্থ বা কাজ “স্বরহীন ব”।",
+          "skill": "application",
+          "topic": "بْ",
+          "objective": "পরিস্থিতি অনুযায়ী “بْ” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "fba99302587062c8-14",
+          "prompt": "বায়ের ওপর শাদ্দা দরকার। কোনটি বেছে নেবেন?",
+          "options": [
+            "بّ",
+            "بَ",
+            "بُ",
+            "بْ"
+          ],
+          "correctIndex": 0,
+          "explanation": "সঠিক নির্বাচন “بّ”। এর অর্থ বা কাজ “দ্বিত্ব ব”।",
+          "skill": "application",
+          "topic": "بّ",
+          "objective": "পরিস্থিতি অনুযায়ী “بّ” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "fba99302587062c8-15",
+          "prompt": "আলিফ দিয়ে লেখা শুরু করুন। কোনটি বেছে নেবেন?",
+          "options": [
+            "ت",
+            "ا",
+            "ج",
+            "م"
+          ],
+          "correctIndex": 1,
+          "explanation": "সঠিক নির্বাচন “ا”। এর অর্থ বা কাজ “আলিফ”।",
+          "skill": "scenario",
+          "topic": "ا",
+          "objective": "পরিস্থিতি অনুযায়ী “ا” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "fba99302587062c8-16",
+          "prompt": "تَمْر-এর প্রথম অক্ষর শনাক্ত করুন। কোনটি বেছে নেবেন?",
+          "options": [
+            "ث",
+            "م",
+            "ت",
+            "ا"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “ت”। এর অর্থ বা কাজ “তা অক্ষর”।",
+          "skill": "scenario",
+          "topic": "ت",
+          "objective": "পরিস্থিতি অনুযায়ী “ت” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "fba99302587062c8-17",
+          "prompt": "ثَوْب-এর প্রথম অক্ষর শনাক্ত করুন। কোনটি বেছে নেবেন?",
+          "options": [
+            "ج",
+            "ا",
+            "ت",
+            "ث"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “ث”। এর অর্থ বা কাজ “ছা অক্ষর”।",
+          "skill": "scenario",
+          "topic": "ث",
+          "objective": "পরিস্থিতি অনুযায়ী “ث” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "fba99302587062c8-18",
+          "prompt": "جَمَل-এর প্রথম অক্ষর শনাক্ত করুন। কোনটি বেছে নেবেন?",
+          "options": [
+            "ج",
+            "م",
+            "ت",
+            "ث"
+          ],
+          "correctIndex": 0,
+          "explanation": "সঠিক নির্বাচন “ج”। এর অর্থ বা কাজ “জিম”।",
+          "skill": "scenario",
+          "topic": "ج",
+          "objective": "পরিস্থিতি অনুযায়ী “ج” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "fba99302587062c8-19",
+          "prompt": "প্রথম বর্ণে ‘বি’ আর দ্বিতীয় বর্ণে ‘বা’ ধ্বনি চাই। কোন ক্রমটি ঠিক?",
+          "options": [
+            "بَبِ",
+            "بُبَ",
+            "بِبَ"
+          ],
+          "correctIndex": 2,
+          "explanation": "প্রথম বা বর্ণের নিচে কাসরা দিয়ে ‘বি’ এবং পরেরটির ওপরে ফাতহা দিয়ে ‘বা’ পড়তে হয়।",
+          "skill": "advanced",
+          "topic": "হরকত",
+          "objective": "নতুন প্রসঙ্গে “হরকত” প্রয়োগ করে সিদ্ধান্তের কারণ ব্যাখ্যা করা।",
+          "draft": true,
+          "difficulty": "advanced"
+        },
+        {
+          "id": "fba99302587062c8-20",
+          "prompt": "‘বাবু’ লিখতে প্রথমে ফাতহা, পরে দাম্মা চাই। কোন বানানটি ঠিক?",
+          "options": [
+            "بَبُ",
+            "بِبَ",
+            "بُبِ"
+          ],
+          "correctIndex": 0,
+          "explanation": "প্রথম হরকতটি ‘আ’ আর দ্বিতীয়টি ‘উ’ ধ্বনি দেয়।",
+          "skill": "advanced",
+          "topic": "হরকতের ক্রম",
+          "objective": "নতুন প্রসঙ্গে “হরকতের ক্রম” প্রয়োগ করে সিদ্ধান্তের কারণ ব্যাখ্যা করা।",
+          "draft": true,
+          "difficulty": "advanced"
+        }
+      ]
+    },
+    {
+      "itemKey": "m02-i17-quiz-02",
+      "moduleOrder": 2,
+      "itemOrder": 17,
+      "title": "Quiz 02: সূর্য/চন্দ্র অক্ষর, মাখারিজ, অভিবাদন ও পরিচয় (৯০% গেট)",
+      "passThreshold": 90,
+      "questions": [
+        {
+          "id": "61fce1464d38bb72-1",
+          "prompt": "“বা (হ্রস্ব আ)” বোঝাতে কোনটি প্রযোজ্য?",
+          "options": [
+            "بِ",
+            "بَ",
+            "بْ",
+            "بّ"
+          ],
+          "correctIndex": 1,
+          "explanation": "সঠিক নির্বাচন “بَ”। এর অর্থ বা কাজ “বা (হ্রস্ব আ)”।",
+          "skill": "foundation",
+          "topic": "بَ",
+          "objective": "আগের পাঠ থেকে “بَ” শনাক্ত করতে পারা।",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "61fce1464d38bb72-2",
+          "prompt": "“বি” বোঝাতে কোনটি প্রযোজ্য?",
+          "options": [
+            "بُ",
+            "بّ",
+            "بِ",
+            "بَ"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “بِ”। এর অর্থ বা কাজ “বি”।",
+          "skill": "foundation",
+          "topic": "بِ",
+          "objective": "আগের পাঠ থেকে “بِ” শনাক্ত করতে পারা।",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "61fce1464d38bb72-3",
+          "prompt": "“বু” বোঝাতে কোনটি প্রযোজ্য?",
+          "options": [
+            "بْ",
+            "بَ",
+            "بِ",
+            "بُ"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “بُ”। এর অর্থ বা কাজ “বু”।",
+          "skill": "foundation",
+          "topic": "بُ",
+          "objective": "আগের পাঠ থেকে “بُ” শনাক্ত করতে পারা।",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "61fce1464d38bb72-4",
+          "prompt": "“স্বরহীন ব” বোঝাতে কোনটি প্রযোজ্য?",
+          "options": [
+            "بْ",
+            "بّ",
+            "بِ",
+            "بُ"
+          ],
+          "correctIndex": 0,
+          "explanation": "সঠিক নির্বাচন “بْ”। এর অর্থ বা কাজ “স্বরহীন ব”।",
+          "skill": "foundation",
+          "topic": "بْ",
+          "objective": "আগের পাঠ থেকে “بْ” শনাক্ত করতে পারা।",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "61fce1464d38bb72-5",
+          "prompt": "কোন রূপটি “হ্যালো” প্রকাশ করে?",
+          "options": [
+            "شكرا",
+            "مرحبا",
+            "الشمس",
+            "القمر"
+          ],
+          "correctIndex": 1,
+          "explanation": "সঠিক নির্বাচন “مرحبا”। এর অর্থ বা কাজ “হ্যালো”।",
+          "skill": "concept",
+          "topic": "مرحبا",
+          "objective": "প্রসঙ্গে “مرحبا” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "61fce1464d38bb72-6",
+          "prompt": "কোন রূপটি “ধন্যবাদ” প্রকাশ করে?",
+          "options": [
+            "اسمي",
+            "القمر",
+            "شكرا",
+            "مرحبا"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “شكرا”। এর অর্থ বা কাজ “ধন্যবাদ”।",
+          "skill": "concept",
+          "topic": "شكرا",
+          "objective": "প্রসঙ্গে “شكرا” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "61fce1464d38bb72-7",
+          "prompt": "কোন রূপটি “আমার নাম” প্রকাশ করে?",
+          "options": [
+            "الشمس",
+            "مرحبا",
+            "شكرا",
+            "اسمي"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “اسمي”। এর অর্থ বা কাজ “আমার নাম”।",
+          "skill": "concept",
+          "topic": "اسمي",
+          "objective": "প্রসঙ্গে “اسمي” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "61fce1464d38bb72-8",
+          "prompt": "কোন রূপটি “সূর্য” প্রকাশ করে?",
+          "options": [
+            "الشمس",
+            "القمر",
+            "شكرا",
+            "اسمي"
+          ],
+          "correctIndex": 0,
+          "explanation": "সঠিক নির্বাচন “الشمس”। এর অর্থ বা কাজ “সূর্য”।",
+          "skill": "concept",
+          "topic": "الشمس",
+          "objective": "প্রসঙ্গে “الشمس” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "61fce1464d38bb72-9",
+          "prompt": "কোন রূপটি “চাঁদ” প্রকাশ করে?",
+          "options": [
+            "مرحبا",
+            "القمر",
+            "اسمي",
+            "الشمس"
+          ],
+          "correctIndex": 1,
+          "explanation": "সঠিক নির্বাচন “القمر”। এর অর্থ বা কাজ “চাঁদ”।",
+          "skill": "concept",
+          "topic": "القمر",
+          "objective": "প্রসঙ্গে “القمر” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "61fce1464d38bb72-10",
+          "prompt": "কাউকে প্রথম দেখায় সম্ভাষণ করুন। কোনটি বেছে নেবেন?",
+          "options": [
+            "شكرا",
+            "الشمس",
+            "مرحبا",
+            "القمر"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “مرحبا”। এর অর্থ বা কাজ “হ্যালো”।",
+          "skill": "application",
+          "topic": "مرحبا",
+          "objective": "পরিস্থিতি অনুযায়ী “مرحبا” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "61fce1464d38bb72-11",
+          "prompt": "উপহারের জন্য কৃতজ্ঞতা জানান। কোনটি বেছে নেবেন?",
+          "options": [
+            "اسمي",
+            "القمر",
+            "مرحبا",
+            "شكرا"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “شكرا”। এর অর্থ বা কাজ “ধন্যবাদ”।",
+          "skill": "application",
+          "topic": "شكرا",
+          "objective": "পরিস্থিতি অনুযায়ী “شكرا” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "61fce1464d38bb72-12",
+          "prompt": "___ سلمى। নিজের নাম বলুন। কোনটি বেছে নেবেন?",
+          "options": [
+            "اسمي",
+            "الشمس",
+            "مرحبا",
+            "شكرا"
+          ],
+          "correctIndex": 0,
+          "explanation": "সঠিক নির্বাচন “اسمي”। এর অর্থ বা কাজ “আমার নাম”।",
+          "skill": "application",
+          "topic": "اسمي",
+          "objective": "পরিস্থিতি অনুযায়ী “اسمي” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "61fce1464d38bb72-13",
+          "prompt": "দিনে আলো দেয় কোনটি?",
+          "options": [
+            "القمر",
+            "الشمس",
+            "شكرا",
+            "اسمي"
+          ],
+          "correctIndex": 1,
+          "explanation": "সঠিক নির্বাচন “الشمس”। এর অর্থ বা কাজ “সূর্য”।",
+          "skill": "application",
+          "topic": "الشمس",
+          "objective": "পরিস্থিতি অনুযায়ী “الشمس” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "61fce1464d38bb72-14",
+          "prompt": "রাতের আকাশে চাঁদ দেখান। কোনটি বেছে নেবেন?",
+          "options": [
+            "مرحبا",
+            "اسمي",
+            "القمر",
+            "الشمس"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “القمر”। এর অর্থ বা কাজ “চাঁদ”।",
+          "skill": "application",
+          "topic": "القمر",
+          "objective": "পরিস্থিতি অনুযায়ী “القمر” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "61fce1464d38bb72-15",
+          "prompt": "বায়ের ওপরে ফাতহা বসাতে হবে। কোনটি বেছে নেবেন?",
+          "options": [
+            "بِ",
+            "بْ",
+            "بّ",
+            "بَ"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “بَ”। এর অর্থ বা কাজ “বা (হ্রস্ব আ)”।",
+          "skill": "scenario",
+          "topic": "بَ",
+          "objective": "পরিস্থিতি অনুযায়ী “بَ” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "61fce1464d38bb72-16",
+          "prompt": "বায়ের নিচে কাসরা চাই। কোনটি বেছে নেবেন?",
+          "options": [
+            "بِ",
+            "بُ",
+            "بّ",
+            "بَ"
+          ],
+          "correctIndex": 0,
+          "explanation": "সঠিক নির্বাচন “بِ”। এর অর্থ বা কাজ “বি”।",
+          "skill": "scenario",
+          "topic": "بِ",
+          "objective": "পরিস্থিতি অনুযায়ী “بِ” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "61fce1464d38bb72-17",
+          "prompt": "বায়ের ওপর দাম্মা চাই। কোনটি বেছে নেবেন?",
+          "options": [
+            "بْ",
+            "بُ",
+            "بَ",
+            "بِ"
+          ],
+          "correctIndex": 1,
+          "explanation": "সঠিক নির্বাচন “بُ”। এর অর্থ বা কাজ “বু”।",
+          "skill": "scenario",
+          "topic": "بُ",
+          "objective": "পরিস্থিতি অনুযায়ী “بُ” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "61fce1464d38bb72-18",
+          "prompt": "বায়ের ওপর সুকুন দরকার। কোনটি বেছে নেবেন?",
+          "options": [
+            "بّ",
+            "بِ",
+            "بْ",
+            "بُ"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “بْ”। এর অর্থ বা কাজ “স্বরহীন ব”।",
+          "skill": "scenario",
+          "topic": "بْ",
+          "objective": "পরিস্থিতি অনুযায়ী “بْ” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "61fce1464d38bb72-19",
+          "prompt": "“مرحبًا، اسمي مريم” শুনে বক্তার নাম জানতে চাইলে কী বলবেন?",
+          "options": [
+            "মাহমুদ",
+            "মারিয়াম",
+            "আমিনা"
+          ],
+          "correctIndex": 1,
+          "explanation": "اسمي অর্থ আমার নাম। এরপর مريم নামটি এসেছে।",
+          "skill": "advanced",
+          "topic": "পরিচয়",
+          "objective": "নতুন প্রসঙ্গে “পরিচয়” প্রয়োগ করে সিদ্ধান্তের কারণ ব্যাখ্যা করা।",
+          "draft": true,
+          "difficulty": "advanced"
+        },
+        {
+          "id": "61fce1464d38bb72-20",
+          "prompt": "কোন শব্দে ال-এর লাম উচ্চারিত হয়?",
+          "options": [
+            "الشمس",
+            "النور",
+            "القمر"
+          ],
+          "correctIndex": 2,
+          "explanation": "ق চন্দ্রবর্ণ। ش ও ن সূর্যবর্ণ।",
+          "skill": "advanced",
+          "topic": "চন্দ্রবর্ণ",
+          "objective": "নতুন প্রসঙ্গে “চন্দ্রবর্ণ” প্রয়োগ করে সিদ্ধান্তের কারণ ব্যাখ্যা করা।",
+          "draft": true,
+          "difficulty": "advanced"
+        }
+      ]
+    },
+    {
+      "itemKey": "m03-i15-quiz-03",
+      "moduleOrder": 3,
+      "itemOrder": 15,
+      "title": "Quiz 03: লিঙ্গ, একবচন/দ্বিবচন/বহুবচন, সর্বনাম ও ইদাফা (৯০% গেট)",
+      "passThreshold": 90,
+      "questions": [
+        {
+          "id": "aa82142307ceaa31-1",
+          "prompt": "“হ্যালো” বোঝাতে কোনটি প্রযোজ্য?",
+          "options": [
+            "شكرا",
+            "الشمس",
+            "مرحبا",
+            "القمر"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “مرحبا”। এর অর্থ বা কাজ “হ্যালো”।",
+          "skill": "foundation",
+          "topic": "مرحبا",
+          "objective": "আগের পাঠ থেকে “مرحبا” শনাক্ত করতে পারা।",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "aa82142307ceaa31-2",
+          "prompt": "“ধন্যবাদ” বোঝাতে কোনটি প্রযোজ্য?",
+          "options": [
+            "اسمي",
+            "القمر",
+            "مرحبا",
+            "شكرا"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “شكرا”। এর অর্থ বা কাজ “ধন্যবাদ”।",
+          "skill": "foundation",
+          "topic": "شكرا",
+          "objective": "আগের পাঠ থেকে “شكرا” শনাক্ত করতে পারা।",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "aa82142307ceaa31-3",
+          "prompt": "“আমার নাম” বোঝাতে কোনটি প্রযোজ্য?",
+          "options": [
+            "اسمي",
+            "الشمس",
+            "مرحبا",
+            "شكرا"
+          ],
+          "correctIndex": 0,
+          "explanation": "সঠিক নির্বাচন “اسمي”। এর অর্থ বা কাজ “আমার নাম”।",
+          "skill": "foundation",
+          "topic": "اسمي",
+          "objective": "আগের পাঠ থেকে “اسمي” শনাক্ত করতে পারা।",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "aa82142307ceaa31-4",
+          "prompt": "“সূর্য” বোঝাতে কোনটি প্রযোজ্য?",
+          "options": [
+            "القمر",
+            "الشمس",
+            "شكرا",
+            "اسمي"
+          ],
+          "correctIndex": 1,
+          "explanation": "সঠিক নির্বাচন “الشمس”। এর অর্থ বা কাজ “সূর্য”।",
+          "skill": "foundation",
+          "topic": "الشمس",
+          "objective": "আগের পাঠ থেকে “الشمس” শনাক্ত করতে পারা।",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "aa82142307ceaa31-5",
+          "prompt": "কোন রূপটি “আমি” প্রকাশ করে?",
+          "options": [
+            "نحن",
+            "كتابان",
+            "أنا",
+            "كتابي"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “أنا”। এর অর্থ বা কাজ “আমি”।",
+          "skill": "concept",
+          "topic": "أنا",
+          "objective": "প্রসঙ্গে “أنا” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "aa82142307ceaa31-6",
+          "prompt": "কোন রূপটি “আমরা” প্রকাশ করে?",
+          "options": [
+            "هي",
+            "كتابي",
+            "أنا",
+            "نحن"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “نحن”। এর অর্থ বা কাজ “আমরা”।",
+          "skill": "concept",
+          "topic": "نحن",
+          "objective": "প্রসঙ্গে “نحن” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "aa82142307ceaa31-7",
+          "prompt": "কোন রূপটি “সে (নারী)” প্রকাশ করে?",
+          "options": [
+            "هي",
+            "كتابان",
+            "أنا",
+            "نحن"
+          ],
+          "correctIndex": 0,
+          "explanation": "সঠিক নির্বাচন “هي”। এর অর্থ বা কাজ “সে (নারী)”।",
+          "skill": "concept",
+          "topic": "هي",
+          "objective": "প্রসঙ্গে “هي” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "aa82142307ceaa31-8",
+          "prompt": "কোন রূপটি “দুটি বই” প্রকাশ করে?",
+          "options": [
+            "كتابي",
+            "كتابان",
+            "نحن",
+            "هي"
+          ],
+          "correctIndex": 1,
+          "explanation": "সঠিক নির্বাচন “كتابان”। এর অর্থ বা কাজ “দুটি বই”।",
+          "skill": "concept",
+          "topic": "كتابان",
+          "objective": "প্রসঙ্গে “كتابان” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "aa82142307ceaa31-9",
+          "prompt": "কোন রূপটি “আমার বই” প্রকাশ করে?",
+          "options": [
+            "أنا",
+            "هي",
+            "كتابي",
+            "كتابان"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “كتابي”। এর অর্থ বা কাজ “আমার বই”।",
+          "skill": "concept",
+          "topic": "كتابي",
+          "objective": "প্রসঙ্গে “كتابي” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "aa82142307ceaa31-10",
+          "prompt": "নিজের পরিচয় দিন। ___ طالب। কোনটি বেছে নেবেন?",
+          "options": [
+            "نحن",
+            "كتابان",
+            "كتابي",
+            "أنا"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “أنا”। এর অর্থ বা কাজ “আমি”।",
+          "skill": "application",
+          "topic": "أنا",
+          "objective": "পরিস্থিতি অনুযায়ী “أنا” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "aa82142307ceaa31-11",
+          "prompt": "পুরো দলের হয়ে বলুন। ___ طلاب। কোনটি বেছে নেবেন?",
+          "options": [
+            "نحن",
+            "هي",
+            "كتابي",
+            "أنا"
+          ],
+          "correctIndex": 0,
+          "explanation": "সঠিক নির্বাচন “نحن”। এর অর্থ বা কাজ “আমরা”।",
+          "skill": "application",
+          "topic": "نحن",
+          "objective": "পরিস্থিতি অনুযায়ী “نحن” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "aa82142307ceaa31-12",
+          "prompt": "সালমার কথা বলুন। ___ طالبة। কোনটি বেছে নেবেন?",
+          "options": [
+            "كتابان",
+            "هي",
+            "أنا",
+            "نحن"
+          ],
+          "correctIndex": 1,
+          "explanation": "সঠিক নির্বাচন “هي”। এর অর্থ বা কাজ “সে (নারী)”।",
+          "skill": "application",
+          "topic": "هي",
+          "objective": "পরিস্থিতি অনুযায়ী “هي” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "aa82142307ceaa31-13",
+          "prompt": "ডেস্কে ঠিক দুই খানা বই আছে। কোনটি বেছে নেবেন?",
+          "options": [
+            "كتابي",
+            "نحن",
+            "كتابان",
+            "هي"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “كتابان”। এর অর্থ বা কাজ “দুটি বই”।",
+          "skill": "application",
+          "topic": "كتابان",
+          "objective": "পরিস্থিতি অনুযায়ী “كتابان” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "aa82142307ceaa31-14",
+          "prompt": "বইটি যে আপনার নিজের তা বলুন। কোনটি বেছে নেবেন?",
+          "options": [
+            "أنا",
+            "هي",
+            "كتابان",
+            "كتابي"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “كتابي”। এর অর্থ বা কাজ “আমার বই”।",
+          "skill": "application",
+          "topic": "كتابي",
+          "objective": "পরিস্থিতি অনুযায়ী “كتابي” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "aa82142307ceaa31-15",
+          "prompt": "কাউকে প্রথম দেখায় সম্ভাষণ করুন। কোনটি বেছে নেবেন?",
+          "options": [
+            "مرحبا",
+            "شكرا",
+            "الشمس",
+            "القمر"
+          ],
+          "correctIndex": 0,
+          "explanation": "সঠিক নির্বাচন “مرحبا”। এর অর্থ বা কাজ “হ্যালো”।",
+          "skill": "scenario",
+          "topic": "مرحبا",
+          "objective": "পরিস্থিতি অনুযায়ী “مرحبا” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "aa82142307ceaa31-16",
+          "prompt": "উপহারের জন্য কৃতজ্ঞতা জানান। কোনটি বেছে নেবেন?",
+          "options": [
+            "اسمي",
+            "شكرا",
+            "القمر",
+            "مرحبا"
+          ],
+          "correctIndex": 1,
+          "explanation": "সঠিক নির্বাচন “شكرا”। এর অর্থ বা কাজ “ধন্যবাদ”।",
+          "skill": "scenario",
+          "topic": "شكرا",
+          "objective": "পরিস্থিতি অনুযায়ী “شكرا” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "aa82142307ceaa31-17",
+          "prompt": "___ سلمى। নিজের নাম বলুন। কোনটি বেছে নেবেন?",
+          "options": [
+            "الشمس",
+            "مرحبا",
+            "اسمي",
+            "شكرا"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “اسمي”। এর অর্থ বা কাজ “আমার নাম”।",
+          "skill": "scenario",
+          "topic": "اسمي",
+          "objective": "পরিস্থিতি অনুযায়ী “اسمي” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "aa82142307ceaa31-18",
+          "prompt": "দিনে আলো দেয় কোনটি?",
+          "options": [
+            "القمر",
+            "شكرا",
+            "اسمي",
+            "الشمس"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “الشمس”। এর অর্থ বা কাজ “সূর্য”।",
+          "skill": "scenario",
+          "topic": "الشمس",
+          "objective": "পরিস্থিতি অনুযায়ী “الشمس” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "aa82142307ceaa31-19",
+          "prompt": "একজন নিজের একটি বই দেখিয়ে বলছেন ‘এটি আমার বই’। কোন বাক্যটি ঠিক?",
+          "options": [
+            "هذا كتابها",
+            "هذا كتابنا",
+            "هذا كتابي"
+          ],
+          "correctIndex": 2,
+          "explanation": "كتاب শব্দের শেষে ي বক্তার নিজের মালিকানা বোঝায়। অন্য দুটি প্রত্যয় যথাক্রমে তার ও আমাদের অর্থ দেয়।",
+          "skill": "advanced",
+          "topic": "মালিকানা",
+          "objective": "নতুন প্রসঙ্গে “মালিকানা” প্রয়োগ করে সিদ্ধান্তের কারণ ব্যাখ্যা করা।",
+          "draft": true,
+          "difficulty": "advanced"
+        },
+        {
+          "id": "aa82142307ceaa31-20",
+          "prompt": "নামপদ হিসেবে ‘দুই ছাত্র’ কোনটি?",
+          "options": [
+            "طالبان",
+            "طالب",
+            "طلاب"
+          ],
+          "correctIndex": 0,
+          "explanation": "দ্বিবচনের কর্তৃরূপে ـان যুক্ত হয়।",
+          "skill": "advanced",
+          "topic": "দ্বিবচন",
+          "objective": "নতুন প্রসঙ্গে “দ্বিবচন” প্রয়োগ করে সিদ্ধান্তের কারণ ব্যাখ্যা করা।",
+          "draft": true,
+          "difficulty": "advanced"
+        }
+      ]
+    },
+    {
+      "itemKey": "m04-i17-quiz-04",
+      "moduleOrder": 4,
+      "itemOrder": 17,
+      "title": "Quiz 04: সংখ্যা, সময়, অব্যয় ও দৈনন্দিন টিকে থাকা (৯০% গেট)",
+      "passThreshold": 90,
+      "questions": [
+        {
+          "id": "51361cc2629d1220-1",
+          "prompt": "“আমি” বোঝাতে কোনটি প্রযোজ্য?",
+          "options": [
+            "نحن",
+            "أنا",
+            "كتابان",
+            "كتابي"
+          ],
+          "correctIndex": 1,
+          "explanation": "সঠিক নির্বাচন “أنا”। এর অর্থ বা কাজ “আমি”।",
+          "skill": "foundation",
+          "topic": "أنا",
+          "objective": "আগের পাঠ থেকে “أنا” শনাক্ত করতে পারা।",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "51361cc2629d1220-2",
+          "prompt": "“আমরা” বোঝাতে কোনটি প্রযোজ্য?",
+          "options": [
+            "هي",
+            "كتابي",
+            "نحن",
+            "أنا"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “نحن”। এর অর্থ বা কাজ “আমরা”।",
+          "skill": "foundation",
+          "topic": "نحن",
+          "objective": "আগের পাঠ থেকে “نحن” শনাক্ত করতে পারা।",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "51361cc2629d1220-3",
+          "prompt": "“সে (নারী)” বোঝাতে কোনটি প্রযোজ্য?",
+          "options": [
+            "كتابان",
+            "أنا",
+            "نحن",
+            "هي"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “هي”। এর অর্থ বা কাজ “সে (নারী)”।",
+          "skill": "foundation",
+          "topic": "هي",
+          "objective": "আগের পাঠ থেকে “هي” শনাক্ত করতে পারা।",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "51361cc2629d1220-4",
+          "prompt": "“দুটি বই” বোঝাতে কোনটি প্রযোজ্য?",
+          "options": [
+            "كتابان",
+            "كتابي",
+            "نحن",
+            "هي"
+          ],
+          "correctIndex": 0,
+          "explanation": "সঠিক নির্বাচন “كتابان”। এর অর্থ বা কাজ “দুটি বই”।",
+          "skill": "foundation",
+          "topic": "كتابان",
+          "objective": "আগের পাঠ থেকে “كتابان” শনাক্ত করতে পারা।",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "51361cc2629d1220-5",
+          "prompt": "কোন রূপটি “তিন” প্রকাশ করে?",
+          "options": [
+            "الآن",
+            "ثلاثة",
+            "في",
+            "قبل"
+          ],
+          "correctIndex": 1,
+          "explanation": "সঠিক নির্বাচন “ثلاثة”। এর অর্থ বা কাজ “তিন”।",
+          "skill": "concept",
+          "topic": "ثلاثة",
+          "objective": "প্রসঙ্গে “ثلاثة” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "51361cc2629d1220-6",
+          "prompt": "কোন রূপটি “এখন” প্রকাশ করে?",
+          "options": [
+            "أين",
+            "قبل",
+            "الآن",
+            "ثلاثة"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “الآن”। এর অর্থ বা কাজ “এখন”।",
+          "skill": "concept",
+          "topic": "الآن",
+          "objective": "প্রসঙ্গে “الآن” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "51361cc2629d1220-7",
+          "prompt": "কোন রূপটি “কোথায়” প্রকাশ করে?",
+          "options": [
+            "في",
+            "ثلاثة",
+            "الآن",
+            "أين"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “أين”। এর অর্থ বা কাজ “কোথায়”।",
+          "skill": "concept",
+          "topic": "أين",
+          "objective": "প্রসঙ্গে “أين” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "51361cc2629d1220-8",
+          "prompt": "কোন রূপটি “মধ্যে” প্রকাশ করে?",
+          "options": [
+            "في",
+            "قبل",
+            "الآن",
+            "أين"
+          ],
+          "correctIndex": 0,
+          "explanation": "সঠিক নির্বাচন “في”। এর অর্থ বা কাজ “মধ্যে”।",
+          "skill": "concept",
+          "topic": "في",
+          "objective": "প্রসঙ্গে “في” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "51361cc2629d1220-9",
+          "prompt": "কোন রূপটি “আগে” প্রকাশ করে?",
+          "options": [
+            "ثلاثة",
+            "قبل",
+            "أين",
+            "في"
+          ],
+          "correctIndex": 1,
+          "explanation": "সঠিক নির্বাচন “قبل”। এর অর্থ বা কাজ “আগে”।",
+          "skill": "concept",
+          "topic": "قبل",
+          "objective": "প্রসঙ্গে “قبل” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "51361cc2629d1220-10",
+          "prompt": "দুইয়ের পরের সংখ্যাটি বলুন। কোনটি বেছে নেবেন?",
+          "options": [
+            "الآن",
+            "في",
+            "ثلاثة",
+            "قبل"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “ثلاثة”। এর অর্থ বা কাজ “তিন”।",
+          "skill": "application",
+          "topic": "ثلاثة",
+          "objective": "পরিস্থিতি অনুযায়ী “ثلاثة” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "51361cc2629d1220-11",
+          "prompt": "কাজটি এই মুহূর্তেই দরকার। কোনটি বেছে নেবেন?",
+          "options": [
+            "أين",
+            "قبل",
+            "ثلاثة",
+            "الآن"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “الآن”। এর অর্থ বা কাজ “এখন”।",
+          "skill": "application",
+          "topic": "الآن",
+          "objective": "পরিস্থিতি অনুযায়ী “الآن” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "51361cc2629d1220-12",
+          "prompt": "ঠিকানা জানতে বলুন। ___ المطار؟",
+          "options": [
+            "أين",
+            "في",
+            "ثلاثة",
+            "الآن"
+          ],
+          "correctIndex": 0,
+          "explanation": "সঠিক নির্বাচন “أين”। এর অর্থ বা কাজ “কোথায়”।",
+          "skill": "application",
+          "topic": "أين",
+          "objective": "পরিস্থিতি অনুযায়ী “أين” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "51361cc2629d1220-13",
+          "prompt": "কলমটি ব্যাগের ভিতরে। القلم ___ الحقيبة। কোনটি বেছে নেবেন?",
+          "options": [
+            "قبل",
+            "في",
+            "الآن",
+            "أين"
+          ],
+          "correctIndex": 1,
+          "explanation": "সঠিক নির্বাচন “في”। এর অর্থ বা কাজ “মধ্যে”।",
+          "skill": "application",
+          "topic": "في",
+          "objective": "পরিস্থিতি অনুযায়ী “في” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "51361cc2629d1220-14",
+          "prompt": "সূর্যোদয়ের পূর্বে। ___ الشروق। কোনটি বেছে নেবেন?",
+          "options": [
+            "ثلاثة",
+            "أين",
+            "قبل",
+            "في"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “قبل”। এর অর্থ বা কাজ “আগে”।",
+          "skill": "application",
+          "topic": "قبل",
+          "objective": "পরিস্থিতি অনুযায়ী “قبل” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "51361cc2629d1220-15",
+          "prompt": "নিজের পরিচয় দিন। ___ طالب। কোনটি বেছে নেবেন?",
+          "options": [
+            "نحن",
+            "كتابان",
+            "كتابي",
+            "أنا"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “أنا”। এর অর্থ বা কাজ “আমি”।",
+          "skill": "scenario",
+          "topic": "أنا",
+          "objective": "পরিস্থিতি অনুযায়ী “أنا” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "51361cc2629d1220-16",
+          "prompt": "পুরো দলের হয়ে বলুন। ___ طلاب। কোনটি বেছে নেবেন?",
+          "options": [
+            "نحن",
+            "هي",
+            "كتابي",
+            "أنا"
+          ],
+          "correctIndex": 0,
+          "explanation": "সঠিক নির্বাচন “نحن”। এর অর্থ বা কাজ “আমরা”।",
+          "skill": "scenario",
+          "topic": "نحن",
+          "objective": "পরিস্থিতি অনুযায়ী “نحن” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "51361cc2629d1220-17",
+          "prompt": "সালমার কথা বলুন। ___ طالبة। কোনটি বেছে নেবেন?",
+          "options": [
+            "كتابان",
+            "هي",
+            "أنا",
+            "نحن"
+          ],
+          "correctIndex": 1,
+          "explanation": "সঠিক নির্বাচন “هي”। এর অর্থ বা কাজ “সে (নারী)”।",
+          "skill": "scenario",
+          "topic": "هي",
+          "objective": "পরিস্থিতি অনুযায়ী “هي” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "51361cc2629d1220-18",
+          "prompt": "ডেস্কে ঠিক দুই খানা বই আছে। কোনটি বেছে নেবেন?",
+          "options": [
+            "كتابي",
+            "نحن",
+            "كتابان",
+            "هي"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “كتابان”। এর অর্থ বা কাজ “দুটি বই”।",
+          "skill": "scenario",
+          "topic": "كتابان",
+          "objective": "পরিস্থিতি অনুযায়ী “كتابان” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "51361cc2629d1220-19",
+          "prompt": "“الدرس قبل الغداء، والغداء قبل الاجتماع” অনুযায়ী সবার শেষে কোনটি ঘটে?",
+          "options": [
+            "সভা",
+            "ক্লাস",
+            "দুপুরের খাবার"
+          ],
+          "correctIndex": 0,
+          "explanation": "ক্লাসের পরে খাবার এবং খাবারের পরে সভা। তাই সভাই শেষ ঘটনা।",
+          "skill": "advanced",
+          "topic": "সময়ের ক্রম",
+          "objective": "নতুন প্রসঙ্গে “সময়ের ক্রম” প্রয়োগ করে সিদ্ধান্তের কারণ ব্যাখ্যা করা।",
+          "draft": true,
+          "difficulty": "advanced"
+        },
+        {
+          "id": "51361cc2629d1220-20",
+          "prompt": "‘الساعة الثالثة’ কখন?",
+          "options": [
+            "দুইটা",
+            "তিনটা",
+            "চারটা"
+          ],
+          "correctIndex": 1,
+          "explanation": "ঘণ্টা বোঝাতে স্ত্রীলিঙ্গ ক্রমবাচক সংখ্যা الثالثة ব্যবহৃত হয়েছে।",
+          "skill": "advanced",
+          "topic": "সময়",
+          "objective": "নতুন প্রসঙ্গে “সময়” প্রয়োগ করে সিদ্ধান্তের কারণ ব্যাখ্যা করা।",
+          "draft": true,
+          "difficulty": "advanced"
+        }
+      ]
+    },
+    {
+      "itemKey": "m05-i15-quiz-05",
+      "moduleOrder": 5,
+      "itemOrder": 15,
+      "title": "Quiz 05: মূল-ছাঁদ পদ্ধতি ও অতীত কাল (৯০% গেট)",
+      "passThreshold": 90,
+      "questions": [
+        {
+          "id": "0b1825858eb74431-1",
+          "prompt": "“তিন” বোঝাতে কোনটি প্রযোজ্য?",
+          "options": [
+            "الآن",
+            "في",
+            "قبل",
+            "ثلاثة"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “ثلاثة”। এর অর্থ বা কাজ “তিন”।",
+          "skill": "foundation",
+          "topic": "ثلاثة",
+          "objective": "আগের পাঠ থেকে “ثلاثة” শনাক্ত করতে পারা।",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "0b1825858eb74431-2",
+          "prompt": "“এখন” বোঝাতে কোনটি প্রযোজ্য?",
+          "options": [
+            "الآن",
+            "أين",
+            "قبل",
+            "ثلاثة"
+          ],
+          "correctIndex": 0,
+          "explanation": "সঠিক নির্বাচন “الآن”। এর অর্থ বা কাজ “এখন”।",
+          "skill": "foundation",
+          "topic": "الآن",
+          "objective": "আগের পাঠ থেকে “الآن” শনাক্ত করতে পারা।",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "0b1825858eb74431-3",
+          "prompt": "“কোথায়” বোঝাতে কোনটি প্রযোজ্য?",
+          "options": [
+            "في",
+            "أين",
+            "ثلاثة",
+            "الآن"
+          ],
+          "correctIndex": 1,
+          "explanation": "সঠিক নির্বাচন “أين”। এর অর্থ বা কাজ “কোথায়”।",
+          "skill": "foundation",
+          "topic": "أين",
+          "objective": "আগের পাঠ থেকে “أين” শনাক্ত করতে পারা।",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "0b1825858eb74431-4",
+          "prompt": "“মধ্যে” বোঝাতে কোনটি প্রযোজ্য?",
+          "options": [
+            "قبل",
+            "الآن",
+            "في",
+            "أين"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “في”। এর অর্থ বা কাজ “মধ্যে”।",
+          "skill": "foundation",
+          "topic": "في",
+          "objective": "আগের পাঠ থেকে “في” শনাক্ত করতে পারা।",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "0b1825858eb74431-5",
+          "prompt": "কোন রূপটি “সে লিখল” প্রকাশ করে?",
+          "options": [
+            "قَرَأَ",
+            "فَتَحَ",
+            "جَلَسَ",
+            "كَتَبَ"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “كَتَبَ”। এর অর্থ বা কাজ “সে লিখল”।",
+          "skill": "concept",
+          "topic": "كَتَبَ",
+          "objective": "প্রসঙ্গে “كَتَبَ” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "0b1825858eb74431-6",
+          "prompt": "কোন রূপটি “সে পড়ল” প্রকাশ করে?",
+          "options": [
+            "قَرَأَ",
+            "ذَهَبَ",
+            "جَلَسَ",
+            "كَتَبَ"
+          ],
+          "correctIndex": 0,
+          "explanation": "সঠিক নির্বাচন “قَرَأَ”। এর অর্থ বা কাজ “সে পড়ল”।",
+          "skill": "concept",
+          "topic": "قَرَأَ",
+          "objective": "প্রসঙ্গে “قَرَأَ” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "0b1825858eb74431-7",
+          "prompt": "কোন রূপটি “সে গেল” প্রকাশ করে?",
+          "options": [
+            "فَتَحَ",
+            "ذَهَبَ",
+            "كَتَبَ",
+            "قَرَأَ"
+          ],
+          "correctIndex": 1,
+          "explanation": "সঠিক নির্বাচন “ذَهَبَ”। এর অর্থ বা কাজ “সে গেল”।",
+          "skill": "concept",
+          "topic": "ذَهَبَ",
+          "objective": "প্রসঙ্গে “ذَهَبَ” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "0b1825858eb74431-8",
+          "prompt": "কোন রূপটি “সে খুলল” প্রকাশ করে?",
+          "options": [
+            "جَلَسَ",
+            "قَرَأَ",
+            "فَتَحَ",
+            "ذَهَبَ"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “فَتَحَ”। এর অর্থ বা কাজ “সে খুলল”।",
+          "skill": "concept",
+          "topic": "فَتَحَ",
+          "objective": "প্রসঙ্গে “فَتَحَ” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "0b1825858eb74431-9",
+          "prompt": "কোন রূপটি “সে বসল” প্রকাশ করে?",
+          "options": [
+            "كَتَبَ",
+            "ذَهَبَ",
+            "فَتَحَ",
+            "جَلَسَ"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “جَلَسَ”। এর অর্থ বা কাজ “সে বসল”।",
+          "skill": "concept",
+          "topic": "جَلَسَ",
+          "objective": "প্রসঙ্গে “جَلَسَ” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "0b1825858eb74431-10",
+          "prompt": "কলম দিয়ে চিঠি রচনা করল। কোনটি বেছে নেবেন?",
+          "options": [
+            "كَتَبَ",
+            "قَرَأَ",
+            "فَتَحَ",
+            "جَلَسَ"
+          ],
+          "correctIndex": 0,
+          "explanation": "সঠিক নির্বাচন “كَتَبَ”। এর অর্থ বা কাজ “সে লিখল”।",
+          "skill": "application",
+          "topic": "كَتَبَ",
+          "objective": "পরিস্থিতি অনুযায়ী “كَتَبَ” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "0b1825858eb74431-11",
+          "prompt": "বইয়ের লেখা পাঠ করল। কোনটি বেছে নেবেন?",
+          "options": [
+            "ذَهَبَ",
+            "قَرَأَ",
+            "جَلَسَ",
+            "كَتَبَ"
+          ],
+          "correctIndex": 1,
+          "explanation": "সঠিক নির্বাচন “قَرَأَ”। এর অর্থ বা কাজ “সে পড়ল”।",
+          "skill": "application",
+          "topic": "قَرَأَ",
+          "objective": "পরিস্থিতি অনুযায়ী “قَرَأَ” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "0b1825858eb74431-12",
+          "prompt": "বাড়ি ছেড়ে স্কুলে গেল। কোনটি বেছে নেবেন?",
+          "options": [
+            "فَتَحَ",
+            "كَتَبَ",
+            "ذَهَبَ",
+            "قَرَأَ"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “ذَهَبَ”। এর অর্থ বা কাজ “সে গেল”।",
+          "skill": "application",
+          "topic": "ذَهَبَ",
+          "objective": "পরিস্থিতি অনুযায়ী “ذَهَبَ” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "0b1825858eb74431-13",
+          "prompt": "বন্ধ দরজাটি খুলল। কোনটি বেছে নেবেন?",
+          "options": [
+            "جَلَسَ",
+            "قَرَأَ",
+            "ذَهَبَ",
+            "فَتَحَ"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “فَتَحَ”। এর অর্থ বা কাজ “সে খুলল”।",
+          "skill": "application",
+          "topic": "فَتَحَ",
+          "objective": "পরিস্থিতি অনুযায়ী “فَتَحَ” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "0b1825858eb74431-14",
+          "prompt": "দাঁড়ানো থেকে চেয়ারে বসল। কোনটি বেছে নেবেন?",
+          "options": [
+            "جَلَسَ",
+            "كَتَبَ",
+            "ذَهَبَ",
+            "فَتَحَ"
+          ],
+          "correctIndex": 0,
+          "explanation": "সঠিক নির্বাচন “جَلَسَ”। এর অর্থ বা কাজ “সে বসল”।",
+          "skill": "application",
+          "topic": "جَلَسَ",
+          "objective": "পরিস্থিতি অনুযায়ী “جَلَسَ” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "0b1825858eb74431-15",
+          "prompt": "দুইয়ের পরের সংখ্যাটি বলুন। কোনটি বেছে নেবেন?",
+          "options": [
+            "الآن",
+            "ثلاثة",
+            "في",
+            "قبل"
+          ],
+          "correctIndex": 1,
+          "explanation": "সঠিক নির্বাচন “ثلاثة”। এর অর্থ বা কাজ “তিন”।",
+          "skill": "scenario",
+          "topic": "ثلاثة",
+          "objective": "পরিস্থিতি অনুযায়ী “ثلاثة” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "0b1825858eb74431-16",
+          "prompt": "কাজটি এই মুহূর্তেই দরকার। কোনটি বেছে নেবেন?",
+          "options": [
+            "أين",
+            "قبل",
+            "الآن",
+            "ثلاثة"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “الآن”। এর অর্থ বা কাজ “এখন”।",
+          "skill": "scenario",
+          "topic": "الآن",
+          "objective": "পরিস্থিতি অনুযায়ী “الآن” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "0b1825858eb74431-17",
+          "prompt": "ঠিকানা জানতে বলুন। ___ المطار؟",
+          "options": [
+            "في",
+            "ثلاثة",
+            "الآن",
+            "أين"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “أين”। এর অর্থ বা কাজ “কোথায়”।",
+          "skill": "scenario",
+          "topic": "أين",
+          "objective": "পরিস্থিতি অনুযায়ী “أين” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "0b1825858eb74431-18",
+          "prompt": "কলমটি ব্যাগের ভিতরে। القلم ___ الحقيبة। কোনটি বেছে নেবেন?",
+          "options": [
+            "في",
+            "قبل",
+            "الآن",
+            "أين"
+          ],
+          "correctIndex": 0,
+          "explanation": "সঠিক নির্বাচন “في”। এর অর্থ বা কাজ “মধ্যে”।",
+          "skill": "scenario",
+          "topic": "في",
+          "objective": "পরিস্থিতি অনুযায়ী “في” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "0b1825858eb74431-19",
+          "prompt": "“فَتَحَ عَلِيٌّ الْكِتَابَ ثُمَّ قَرَأَ” অনুযায়ী আলী পড়ার আগে কী করেছিল?",
+          "options": [
+            "বই লিখেছিল",
+            "বই বন্ধ করেছিল",
+            "বই খুলেছিল"
+          ],
+          "correctIndex": 2,
+          "explanation": "فَتَحَ অতীতে খোলা বোঝায় এবং ثُمَّ পরের ঘটনাটি নির্দেশ করে।",
+          "skill": "advanced",
+          "topic": "অতীত ঘটনা",
+          "objective": "নতুন প্রসঙ্গে “অতীত ঘটনা” প্রয়োগ করে সিদ্ধান্তের কারণ ব্যাখ্যা করা।",
+          "draft": true,
+          "difficulty": "advanced"
+        },
+        {
+          "id": "0b1825858eb74431-20",
+          "prompt": "‘আমি লিখলাম’ কোনটি?",
+          "options": [
+            "كَتَبْتُ",
+            "كَتَبَ",
+            "كَتَبْنَا"
+          ],
+          "correctIndex": 0,
+          "explanation": "অতীতে ـتُ প্রথম পুরুষ একবচন বোঝায়।",
+          "skill": "advanced",
+          "topic": "অতীত ক্রিয়া",
+          "objective": "নতুন প্রসঙ্গে “অতীত ক্রিয়া” প্রয়োগ করে সিদ্ধান্তের কারণ ব্যাখ্যা করা।",
+          "draft": true,
+          "difficulty": "advanced"
+        }
+      ]
+    },
+    {
+      "itemKey": "m06-i17-quiz-06",
+      "moduleOrder": 6,
+      "itemOrder": 17,
+      "title": "Quiz 06: বর্তমান কাল, নেতিবাচকতা ও দৈনন্দিন রুটিন (৯০% গেট)",
+      "passThreshold": 90,
+      "questions": [
+        {
+          "id": "b1bf78b190d6b2a9-1",
+          "prompt": "“সে লিখল” বোঝাতে কোনটি প্রযোজ্য?",
+          "options": [
+            "قَرَأَ",
+            "كَتَبَ",
+            "فَتَحَ",
+            "جَلَسَ"
+          ],
+          "correctIndex": 1,
+          "explanation": "সঠিক নির্বাচন “كَتَبَ”। এর অর্থ বা কাজ “সে লিখল”।",
+          "skill": "foundation",
+          "topic": "كَتَبَ",
+          "objective": "আগের পাঠ থেকে “كَتَبَ” শনাক্ত করতে পারা।",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "b1bf78b190d6b2a9-2",
+          "prompt": "“সে পড়ল” বোঝাতে কোনটি প্রযোজ্য?",
+          "options": [
+            "ذَهَبَ",
+            "جَلَسَ",
+            "قَرَأَ",
+            "كَتَبَ"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “قَرَأَ”। এর অর্থ বা কাজ “সে পড়ল”।",
+          "skill": "foundation",
+          "topic": "قَرَأَ",
+          "objective": "আগের পাঠ থেকে “قَرَأَ” শনাক্ত করতে পারা।",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "b1bf78b190d6b2a9-3",
+          "prompt": "“সে গেল” বোঝাতে কোনটি প্রযোজ্য?",
+          "options": [
+            "فَتَحَ",
+            "كَتَبَ",
+            "قَرَأَ",
+            "ذَهَبَ"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “ذَهَبَ”। এর অর্থ বা কাজ “সে গেল”।",
+          "skill": "foundation",
+          "topic": "ذَهَبَ",
+          "objective": "আগের পাঠ থেকে “ذَهَبَ” শনাক্ত করতে পারা।",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "b1bf78b190d6b2a9-4",
+          "prompt": "“সে খুলল” বোঝাতে কোনটি প্রযোজ্য?",
+          "options": [
+            "فَتَحَ",
+            "جَلَسَ",
+            "قَرَأَ",
+            "ذَهَبَ"
+          ],
+          "correctIndex": 0,
+          "explanation": "সঠিক নির্বাচন “فَتَحَ”। এর অর্থ বা কাজ “সে খুলল”।",
+          "skill": "foundation",
+          "topic": "فَتَحَ",
+          "objective": "আগের পাঠ থেকে “فَتَحَ” শনাক্ত করতে পারা।",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "b1bf78b190d6b2a9-5",
+          "prompt": "কোন রূপটি “আমি লিখি” প্রকাশ করে?",
+          "options": [
+            "نقرأ",
+            "أكتب",
+            "أعمل",
+            "كل يوم"
+          ],
+          "correctIndex": 1,
+          "explanation": "সঠিক নির্বাচন “أكتب”। এর অর্থ বা কাজ “আমি লিখি”।",
+          "skill": "concept",
+          "topic": "أكتب",
+          "objective": "প্রসঙ্গে “أكتب” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "b1bf78b190d6b2a9-6",
+          "prompt": "কোন রূপটি “আমরা পড়ি” প্রকাশ করে?",
+          "options": [
+            "لا أعرف",
+            "كل يوم",
+            "نقرأ",
+            "أكتب"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “نقرأ”। এর অর্থ বা কাজ “আমরা পড়ি”।",
+          "skill": "concept",
+          "topic": "نقرأ",
+          "objective": "প্রসঙ্গে “نقرأ” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "b1bf78b190d6b2a9-7",
+          "prompt": "কোন রূপটি “আমি জানি না” প্রকাশ করে?",
+          "options": [
+            "أعمل",
+            "أكتب",
+            "نقرأ",
+            "لا أعرف"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “لا أعرف”। এর অর্থ বা কাজ “আমি জানি না”।",
+          "skill": "concept",
+          "topic": "لا أعرف",
+          "objective": "প্রসঙ্গে “لا أعرف” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "b1bf78b190d6b2a9-8",
+          "prompt": "কোন রূপটি “আমি কাজ করি” প্রকাশ করে?",
+          "options": [
+            "أعمل",
+            "كل يوم",
+            "نقرأ",
+            "لا أعرف"
+          ],
+          "correctIndex": 0,
+          "explanation": "সঠিক নির্বাচন “أعمل”। এর অর্থ বা কাজ “আমি কাজ করি”।",
+          "skill": "concept",
+          "topic": "أعمل",
+          "objective": "প্রসঙ্গে “أعمل” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "b1bf78b190d6b2a9-9",
+          "prompt": "কোন রূপটি “প্রতিদিন” প্রকাশ করে?",
+          "options": [
+            "أكتب",
+            "كل يوم",
+            "لا أعرف",
+            "أعمل"
+          ],
+          "correctIndex": 1,
+          "explanation": "সঠিক নির্বাচন “كل يوم”। এর অর্থ বা কাজ “প্রতিদিন”।",
+          "skill": "concept",
+          "topic": "كل يوم",
+          "objective": "প্রসঙ্গে “كل يوم” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "b1bf78b190d6b2a9-10",
+          "prompt": "কলম হাতে বলুন। ___ رسالة। কোনটি বেছে নেবেন?",
+          "options": [
+            "نقرأ",
+            "أعمل",
+            "أكتب",
+            "كل يوم"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “أكتب”। এর অর্থ বা কাজ “আমি লিখি”।",
+          "skill": "application",
+          "topic": "أكتب",
+          "objective": "পরিস্থিতি অনুযায়ী “أكتب” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "b1bf78b190d6b2a9-11",
+          "prompt": "দলবদ্ধ পাঠ। ___ الكتاب معًا। কোনটি বেছে নেবেন?",
+          "options": [
+            "لا أعرف",
+            "كل يوم",
+            "أكتب",
+            "نقرأ"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “نقرأ”। এর অর্থ বা কাজ “আমরা পড়ি”।",
+          "skill": "application",
+          "topic": "نقرأ",
+          "objective": "পরিস্থিতি অনুযায়ী “نقرأ” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "b1bf78b190d6b2a9-12",
+          "prompt": "উত্তর জানা নেই। কোনটি বেছে নেবেন?",
+          "options": [
+            "لا أعرف",
+            "أعمل",
+            "أكتب",
+            "نقرأ"
+          ],
+          "correctIndex": 0,
+          "explanation": "সঠিক নির্বাচন “لا أعرف”। এর অর্থ বা কাজ “আমি জানি না”।",
+          "skill": "application",
+          "topic": "لا أعرف",
+          "objective": "পরিস্থিতি অনুযায়ী “لا أعرف” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "b1bf78b190d6b2a9-13",
+          "prompt": "অফিসে পেশাগত কাজের কথা বলুন। ___ في المكتب। কোনটি বেছে নেবেন?",
+          "options": [
+            "كل يوم",
+            "أعمل",
+            "نقرأ",
+            "لا أعرف"
+          ],
+          "correctIndex": 1,
+          "explanation": "সঠিক নির্বাচন “أعمل”। এর অর্থ বা কাজ “আমি কাজ করি”।",
+          "skill": "application",
+          "topic": "أعمل",
+          "objective": "পরিস্থিতি অনুযায়ী “أعمل” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "b1bf78b190d6b2a9-14",
+          "prompt": "সপ্তাহে সাত দিন একই রুটিন। কোনটি বেছে নেবেন?",
+          "options": [
+            "أكتب",
+            "لا أعرف",
+            "كل يوم",
+            "أعمل"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “كل يوم”। এর অর্থ বা কাজ “প্রতিদিন”।",
+          "skill": "application",
+          "topic": "كل يوم",
+          "objective": "পরিস্থিতি অনুযায়ী “كل يوم” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "b1bf78b190d6b2a9-15",
+          "prompt": "কলম দিয়ে চিঠি রচনা করল। কোনটি বেছে নেবেন?",
+          "options": [
+            "قَرَأَ",
+            "فَتَحَ",
+            "جَلَسَ",
+            "كَتَبَ"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “كَتَبَ”। এর অর্থ বা কাজ “সে লিখল”।",
+          "skill": "scenario",
+          "topic": "كَتَبَ",
+          "objective": "পরিস্থিতি অনুযায়ী “كَتَبَ” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "b1bf78b190d6b2a9-16",
+          "prompt": "বইয়ের লেখা পাঠ করল। কোনটি বেছে নেবেন?",
+          "options": [
+            "قَرَأَ",
+            "ذَهَبَ",
+            "جَلَسَ",
+            "كَتَبَ"
+          ],
+          "correctIndex": 0,
+          "explanation": "সঠিক নির্বাচন “قَرَأَ”। এর অর্থ বা কাজ “সে পড়ল”।",
+          "skill": "scenario",
+          "topic": "قَرَأَ",
+          "objective": "পরিস্থিতি অনুযায়ী “قَرَأَ” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "b1bf78b190d6b2a9-17",
+          "prompt": "বাড়ি ছেড়ে স্কুলে গেল। কোনটি বেছে নেবেন?",
+          "options": [
+            "فَتَحَ",
+            "ذَهَبَ",
+            "كَتَبَ",
+            "قَرَأَ"
+          ],
+          "correctIndex": 1,
+          "explanation": "সঠিক নির্বাচন “ذَهَبَ”। এর অর্থ বা কাজ “সে গেল”।",
+          "skill": "scenario",
+          "topic": "ذَهَبَ",
+          "objective": "পরিস্থিতি অনুযায়ী “ذَهَبَ” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "b1bf78b190d6b2a9-18",
+          "prompt": "বন্ধ দরজাটি খুলল। কোনটি বেছে নেবেন?",
+          "options": [
+            "جَلَسَ",
+            "قَرَأَ",
+            "فَتَحَ",
+            "ذَهَبَ"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “فَتَحَ”। এর অর্থ বা কাজ “সে খুলল”।",
+          "skill": "scenario",
+          "topic": "فَتَحَ",
+          "objective": "পরিস্থিতি অনুযায়ী “فَتَحَ” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "b1bf78b190d6b2a9-19",
+          "prompt": "“أنا أكتب كل يوم، ونحن ___ معًا” বাক্যে ‘একসঙ্গে পড়ি’ বোঝাতে কী বসবে?",
+          "options": [
+            "نقرأ",
+            "أقرأ",
+            "يقرأ"
+          ],
+          "correctIndex": 0,
+          "explanation": "দ্বিতীয় অংশে কর্তা نحن। তাই প্রথম পুরুষ বহুবচনের ن দিয়ে ক্রিয়া শুরু হয়।",
+          "skill": "advanced",
+          "topic": "বর্তমান কাল",
+          "objective": "নতুন প্রসঙ্গে “বর্তমান কাল” প্রয়োগ করে সিদ্ধান্তের কারণ ব্যাখ্যা করা।",
+          "draft": true,
+          "difficulty": "advanced"
+        },
+        {
+          "id": "b1bf78b190d6b2a9-20",
+          "prompt": "‘نحن ___ في المكتب’ বাক্যে ‘কাজ করি’ বসান।",
+          "options": [
+            "أعمل",
+            "نعمل",
+            "يعمل"
+          ],
+          "correctIndex": 1,
+          "explanation": "نحن-এর সঙ্গে বর্তমান ক্রিয়ায় نـ লাগে।",
+          "skill": "advanced",
+          "topic": "কর্তা অনুযায়ী ক্রিয়া",
+          "objective": "নতুন প্রসঙ্গে “কর্তা অনুযায়ী ক্রিয়া” প্রয়োগ করে সিদ্ধান্তের কারণ ব্যাখ্যা করা।",
+          "draft": true,
+          "difficulty": "advanced"
+        }
+      ]
+    },
+    {
+      "itemKey": "m07-i15-quiz-07",
+      "moduleOrder": 7,
+      "itemOrder": 15,
+      "title": "Quiz 07: ভবিষ্যৎ, অনুজ্ঞা ও ভ্রমণ বুকিং (৯০% গেট)",
+      "passThreshold": 90,
+      "questions": [
+        {
+          "id": "4161cbfb054b540d-1",
+          "prompt": "“আমি লিখি” বোঝাতে কোনটি প্রযোজ্য?",
+          "options": [
+            "نقرأ",
+            "أكتب",
+            "أعمل",
+            "كل يوم"
+          ],
+          "correctIndex": 1,
+          "explanation": "সঠিক নির্বাচন “أكتب”। এর অর্থ বা কাজ “আমি লিখি”।",
+          "skill": "foundation",
+          "topic": "أكتب",
+          "objective": "আগের পাঠ থেকে “أكتب” শনাক্ত করতে পারা।",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "4161cbfb054b540d-2",
+          "prompt": "“আমরা পড়ি” বোঝাতে কোনটি প্রযোজ্য?",
+          "options": [
+            "لا أعرف",
+            "كل يوم",
+            "نقرأ",
+            "أكتب"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “نقرأ”। এর অর্থ বা কাজ “আমরা পড়ি”।",
+          "skill": "foundation",
+          "topic": "نقرأ",
+          "objective": "আগের পাঠ থেকে “نقرأ” শনাক্ত করতে পারা।",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "4161cbfb054b540d-3",
+          "prompt": "“আমি জানি না” বোঝাতে কোনটি প্রযোজ্য?",
+          "options": [
+            "أعمل",
+            "أكتب",
+            "نقرأ",
+            "لا أعرف"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “لا أعرف”। এর অর্থ বা কাজ “আমি জানি না”।",
+          "skill": "foundation",
+          "topic": "لا أعرف",
+          "objective": "আগের পাঠ থেকে “لا أعرف” শনাক্ত করতে পারা।",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "4161cbfb054b540d-4",
+          "prompt": "“আমি কাজ করি” বোঝাতে কোনটি প্রযোজ্য?",
+          "options": [
+            "أعمل",
+            "كل يوم",
+            "نقرأ",
+            "لا أعرف"
+          ],
+          "correctIndex": 0,
+          "explanation": "সঠিক নির্বাচন “أعمل”। এর অর্থ বা কাজ “আমি কাজ করি”।",
+          "skill": "foundation",
+          "topic": "أعمل",
+          "objective": "আগের পাঠ থেকে “أعمل” শনাক্ত করতে পারা।",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "4161cbfb054b540d-5",
+          "prompt": "কোন রূপটি “আমি ভ্রমণ করব” প্রকাশ করে?",
+          "options": [
+            "تذكرة",
+            "سأسافر",
+            "احجز",
+            "غدا"
+          ],
+          "correctIndex": 1,
+          "explanation": "সঠিক নির্বাচন “سأسافر”। এর অর্থ বা কাজ “আমি ভ্রমণ করব”।",
+          "skill": "concept",
+          "topic": "سأسافر",
+          "objective": "প্রসঙ্গে “سأسافر” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "4161cbfb054b540d-6",
+          "prompt": "কোন রূপটি “টিকিট” প্রকাশ করে?",
+          "options": [
+            "مطار",
+            "غدا",
+            "تذكرة",
+            "سأسافر"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “تذكرة”। এর অর্থ বা কাজ “টিকিট”।",
+          "skill": "concept",
+          "topic": "تذكرة",
+          "objective": "প্রসঙ্গে “تذكرة” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "4161cbfb054b540d-7",
+          "prompt": "কোন রূপটি “বিমানবন্দর” প্রকাশ করে?",
+          "options": [
+            "احجز",
+            "سأسافر",
+            "تذكرة",
+            "مطار"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “مطار”। এর অর্থ বা কাজ “বিমানবন্দর”।",
+          "skill": "concept",
+          "topic": "مطار",
+          "objective": "প্রসঙ্গে “مطار” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "4161cbfb054b540d-8",
+          "prompt": "কোন রূপটি “বুক করো” প্রকাশ করে?",
+          "options": [
+            "احجز",
+            "غدا",
+            "تذكرة",
+            "مطار"
+          ],
+          "correctIndex": 0,
+          "explanation": "সঠিক নির্বাচন “احجز”। এর অর্থ বা কাজ “বুক করো”।",
+          "skill": "concept",
+          "topic": "احجز",
+          "objective": "প্রসঙ্গে “احجز” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "4161cbfb054b540d-9",
+          "prompt": "কোন রূপটি “আগামীকাল” প্রকাশ করে?",
+          "options": [
+            "سأسافر",
+            "غدا",
+            "مطار",
+            "احجز"
+          ],
+          "correctIndex": 1,
+          "explanation": "সঠিক নির্বাচন “غدا”। এর অর্থ বা কাজ “আগামীকাল”।",
+          "skill": "concept",
+          "topic": "غدا",
+          "objective": "প্রসঙ্গে “غدا” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "4161cbfb054b540d-10",
+          "prompt": "ভবিষ্যৎ পরিকল্পনা বলুন। ___ إلى مصر। কোনটি বেছে নেবেন?",
+          "options": [
+            "تذكرة",
+            "احجز",
+            "سأسافر",
+            "غدا"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “سأسافر”। এর অর্থ বা কাজ “আমি ভ্রমণ করব”।",
+          "skill": "application",
+          "topic": "سأسافر",
+          "objective": "পরিস্থিতি অনুযায়ী “سأسافر” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "4161cbfb054b540d-11",
+          "prompt": "ট্রেনে ওঠার জন্য কিনতে চান। أريد ___। কোনটি বেছে নেবেন?",
+          "options": [
+            "مطار",
+            "غدا",
+            "سأسافر",
+            "تذكرة"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “تذكرة”। এর অর্থ বা কাজ “টিকিট”।",
+          "skill": "application",
+          "topic": "تذكرة",
+          "objective": "পরিস্থিতি অনুযায়ী “تذكرة” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "4161cbfb054b540d-12",
+          "prompt": "বিমান ওঠানামার স্থান বলুন। কোনটি বেছে নেবেন?",
+          "options": [
+            "مطار",
+            "احجز",
+            "سأسافر",
+            "تذكرة"
+          ],
+          "correctIndex": 0,
+          "explanation": "সঠিক নির্বাচন “مطار”। এর অর্থ বা কাজ “বিমানবন্দর”।",
+          "skill": "application",
+          "topic": "مطار",
+          "objective": "পরিস্থিতি অনুযায়ী “مطار” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "4161cbfb054b540d-13",
+          "prompt": "সঙ্গীকে বুক করতে বলুন। ___ غرفة। কোনটি বেছে নেবেন?",
+          "options": [
+            "غدا",
+            "احجز",
+            "تذكرة",
+            "مطار"
+          ],
+          "correctIndex": 1,
+          "explanation": "সঠিক নির্বাচন “احجز”। এর অর্থ বা কাজ “বুক করো”।",
+          "skill": "application",
+          "topic": "احجز",
+          "objective": "পরিস্থিতি অনুযায়ী “احجز” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "4161cbfb054b540d-14",
+          "prompt": "আজকের পরের দিন বলুন। কোনটি বেছে নেবেন?",
+          "options": [
+            "سأسافر",
+            "مطار",
+            "غدا",
+            "احجز"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “غدا”। এর অর্থ বা কাজ “আগামীকাল”।",
+          "skill": "application",
+          "topic": "غدا",
+          "objective": "পরিস্থিতি অনুযায়ী “غدا” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "4161cbfb054b540d-15",
+          "prompt": "কলম হাতে বলুন। ___ رسالة। কোনটি বেছে নেবেন?",
+          "options": [
+            "نقرأ",
+            "أعمل",
+            "كل يوم",
+            "أكتب"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “أكتب”। এর অর্থ বা কাজ “আমি লিখি”।",
+          "skill": "scenario",
+          "topic": "أكتب",
+          "objective": "পরিস্থিতি অনুযায়ী “أكتب” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "4161cbfb054b540d-16",
+          "prompt": "দলবদ্ধ পাঠ। ___ الكتاب معًا। কোনটি বেছে নেবেন?",
+          "options": [
+            "نقرأ",
+            "لا أعرف",
+            "كل يوم",
+            "أكتب"
+          ],
+          "correctIndex": 0,
+          "explanation": "সঠিক নির্বাচন “نقرأ”। এর অর্থ বা কাজ “আমরা পড়ি”।",
+          "skill": "scenario",
+          "topic": "نقرأ",
+          "objective": "পরিস্থিতি অনুযায়ী “نقرأ” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "4161cbfb054b540d-17",
+          "prompt": "উত্তর জানা নেই। কোনটি বেছে নেবেন?",
+          "options": [
+            "أعمل",
+            "لا أعرف",
+            "أكتب",
+            "نقرأ"
+          ],
+          "correctIndex": 1,
+          "explanation": "সঠিক নির্বাচন “لا أعرف”। এর অর্থ বা কাজ “আমি জানি না”।",
+          "skill": "scenario",
+          "topic": "لا أعرف",
+          "objective": "পরিস্থিতি অনুযায়ী “لا أعرف” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "4161cbfb054b540d-18",
+          "prompt": "অফিসে পেশাগত কাজের কথা বলুন। ___ في المكتب। কোনটি বেছে নেবেন?",
+          "options": [
+            "كل يوم",
+            "نقرأ",
+            "أعمل",
+            "لا أعرف"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “أعمل”। এর অর্থ বা কাজ “আমি কাজ করি”।",
+          "skill": "scenario",
+          "topic": "أعمل",
+          "objective": "পরিস্থিতি অনুযায়ী “أعمل” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "4161cbfb054b540d-19",
+          "prompt": "“سأسافر غدًا، لكنني سأحجز التذكرة اليوم” অনুযায়ী আজ কী হবে?",
+          "options": [
+            "ভ্রমণ শেষ হবে",
+            "বিমানবন্দর বন্ধ হবে",
+            "টিকিট বুক করা হবে"
+          ],
+          "correctIndex": 2,
+          "explanation": "اليوم বুকিংয়ের সময় নির্দেশ করে। ভ্রমণের জন্য غدًا বলা হয়েছে।",
+          "skill": "advanced",
+          "topic": "ভ্রমণ পরিকল্পনা",
+          "objective": "নতুন প্রসঙ্গে “ভ্রমণ পরিকল্পনা” প্রয়োগ করে সিদ্ধান্তের কারণ ব্যাখ্যা করা।",
+          "draft": true,
+          "difficulty": "advanced"
+        },
+        {
+          "id": "4161cbfb054b540d-20",
+          "prompt": "‘سنذهب غدًا’ বাক্যে ভ্রমণকারী কারা?",
+          "options": [
+            "আমরা",
+            "আমি",
+            "তারা"
+          ],
+          "correctIndex": 0,
+          "explanation": "سـ ভবিষ্যৎ আর نـ প্রথম পুরুষ বহুবচন চিহ্নিত করে।",
+          "skill": "advanced",
+          "topic": "ভবিষ্যৎ কাল",
+          "objective": "নতুন প্রসঙ্গে “ভবিষ্যৎ কাল” প্রয়োগ করে সিদ্ধান্তের কারণ ব্যাখ্যা করা।",
+          "draft": true,
+          "difficulty": "advanced"
+        }
+      ]
+    },
+    {
+      "itemKey": "m08-i17-quiz-08-msa",
+      "moduleOrder": 8,
+      "itemOrder": 17,
+      "title": "Quiz 08: MSA বনাম কথ্য উপভাষা সেতু (৯০% গেট)",
+      "passThreshold": 90,
+      "questions": [
+        {
+          "id": "398051a445b6d2e9-1",
+          "prompt": "“আমি ভ্রমণ করব” বোঝাতে কোনটি প্রযোজ্য?",
+          "options": [
+            "تذكرة",
+            "سأسافر",
+            "احجز",
+            "غدا"
+          ],
+          "correctIndex": 1,
+          "explanation": "সঠিক নির্বাচন “سأسافر”। এর অর্থ বা কাজ “আমি ভ্রমণ করব”।",
+          "skill": "foundation",
+          "topic": "سأسافر",
+          "objective": "আগের পাঠ থেকে “سأسافر” শনাক্ত করতে পারা।",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "398051a445b6d2e9-2",
+          "prompt": "“টিকিট” বোঝাতে কোনটি প্রযোজ্য?",
+          "options": [
+            "مطار",
+            "غدا",
+            "تذكرة",
+            "سأسافر"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “تذكرة”। এর অর্থ বা কাজ “টিকিট”।",
+          "skill": "foundation",
+          "topic": "تذكرة",
+          "objective": "আগের পাঠ থেকে “تذكرة” শনাক্ত করতে পারা।",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "398051a445b6d2e9-3",
+          "prompt": "“বিমানবন্দর” বোঝাতে কোনটি প্রযোজ্য?",
+          "options": [
+            "احجز",
+            "سأسافر",
+            "تذكرة",
+            "مطار"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “مطار”। এর অর্থ বা কাজ “বিমানবন্দর”।",
+          "skill": "foundation",
+          "topic": "مطار",
+          "objective": "আগের পাঠ থেকে “مطار” শনাক্ত করতে পারা।",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "398051a445b6d2e9-4",
+          "prompt": "“বুক করো” বোঝাতে কোনটি প্রযোজ্য?",
+          "options": [
+            "احجز",
+            "غدا",
+            "تذكرة",
+            "مطار"
+          ],
+          "correctIndex": 0,
+          "explanation": "সঠিক নির্বাচন “احجز”। এর অর্থ বা কাজ “বুক করো”।",
+          "skill": "foundation",
+          "topic": "احجز",
+          "objective": "আগের পাঠ থেকে “احجز” শনাক্ত করতে পারা।",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "398051a445b6d2e9-5",
+          "prompt": "কোন রূপটি “কী (প্রমিত)” প্রকাশ করে?",
+          "options": [
+            "إزيك",
+            "ماذا",
+            "دلوقتي",
+            "كيف حالك"
+          ],
+          "correctIndex": 1,
+          "explanation": "সঠিক নির্বাচন “ماذا”। এর অর্থ বা কাজ “কী (প্রমিত)”।",
+          "skill": "concept",
+          "topic": "ماذا",
+          "objective": "প্রসঙ্গে “ماذا” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "398051a445b6d2e9-6",
+          "prompt": "কোন রূপটি “কেমন আছ (মিশরীয়)” প্রকাশ করে?",
+          "options": [
+            "شو",
+            "كيف حالك",
+            "إزيك",
+            "ماذا"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “إزيك”। এর অর্থ বা কাজ “কেমন আছ (মিশরীয়)”।",
+          "skill": "concept",
+          "topic": "إزيك",
+          "objective": "প্রসঙ্গে “إزيك” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "398051a445b6d2e9-7",
+          "prompt": "কোন রূপটি “কী (লেভান্টাইন)” প্রকাশ করে?",
+          "options": [
+            "دلوقتي",
+            "ماذا",
+            "إزيك",
+            "شو"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “شو”। এর অর্থ বা কাজ “কী (লেভান্টাইন)”।",
+          "skill": "concept",
+          "topic": "شو",
+          "objective": "প্রসঙ্গে “شو” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "398051a445b6d2e9-8",
+          "prompt": "কোন রূপটি “এখন (মিশরীয়)” প্রকাশ করে?",
+          "options": [
+            "دلوقتي",
+            "كيف حالك",
+            "إزيك",
+            "شو"
+          ],
+          "correctIndex": 0,
+          "explanation": "সঠিক নির্বাচন “دلوقتي”। এর অর্থ বা কাজ “এখন (মিশরীয়)”।",
+          "skill": "concept",
+          "topic": "دلوقتي",
+          "objective": "প্রসঙ্গে “دلوقتي” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "398051a445b6d2e9-9",
+          "prompt": "কোন রূপটি “কেমন আছ (প্রমিত)” প্রকাশ করে?",
+          "options": [
+            "ماذا",
+            "كيف حالك",
+            "شو",
+            "دلوقتي"
+          ],
+          "correctIndex": 1,
+          "explanation": "সঠিক নির্বাচন “كيف حالك”। এর অর্থ বা কাজ “কেমন আছ (প্রমিত)”।",
+          "skill": "concept",
+          "topic": "كيف حالك",
+          "objective": "প্রসঙ্গে “كيف حالك” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "398051a445b6d2e9-10",
+          "prompt": "প্রমিত আরবিতে ‘কী চাও’ প্রশ্নটি শুরু করুন। ___ تريد؟",
+          "options": [
+            "إزيك",
+            "دلوقتي",
+            "ماذا",
+            "كيف حالك"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “ماذا”। এর অর্থ বা কাজ “কী (প্রমিত)”।",
+          "skill": "application",
+          "topic": "ماذا",
+          "objective": "পরিস্থিতি অনুযায়ী “ماذا” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "398051a445b6d2e9-11",
+          "prompt": "কায়রোর বন্ধুকে স্থানীয় ভাষায় কুশল জিজ্ঞেস করুন। কোনটি বেছে নেবেন?",
+          "options": [
+            "شو",
+            "كيف حالك",
+            "ماذا",
+            "إزيك"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “إزيك”। এর অর্থ বা কাজ “কেমন আছ (মিশরীয়)”।",
+          "skill": "application",
+          "topic": "إزيك",
+          "objective": "পরিস্থিতি অনুযায়ী “إزيك” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "398051a445b6d2e9-12",
+          "prompt": "লেভান্টাইন কথ্য ভাষায় ‘কী’ বলুন। কোনটি বেছে নেবেন?",
+          "options": [
+            "شو",
+            "دلوقتي",
+            "ماذا",
+            "إزيك"
+          ],
+          "correctIndex": 0,
+          "explanation": "সঠিক নির্বাচন “شو”। এর অর্থ বা কাজ “কী (লেভান্টাইন)”।",
+          "skill": "application",
+          "topic": "شو",
+          "objective": "পরিস্থিতি অনুযায়ী “شو” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "398051a445b6d2e9-13",
+          "prompt": "কায়রোর কথ্য ভাষায় এই মুহূর্ত বোঝান। কোনটি বেছে নেবেন?",
+          "options": [
+            "كيف حالك",
+            "دلوقتي",
+            "إزيك",
+            "شو"
+          ],
+          "correctIndex": 1,
+          "explanation": "সঠিক নির্বাচন “دلوقتي”। এর অর্থ বা কাজ “এখন (মিশরীয়)”।",
+          "skill": "application",
+          "topic": "دلوقتي",
+          "objective": "পরিস্থিতি অনুযায়ী “دلوقتي” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "398051a445b6d2e9-14",
+          "prompt": "আনুষ্ঠানিক আলাপে প্রমিত আরবিতে কুশল জিজ্ঞেস করুন। কোনটি বেছে নেবেন?",
+          "options": [
+            "ماذا",
+            "شو",
+            "كيف حالك",
+            "دلوقتي"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “كيف حالك”। এর অর্থ বা কাজ “কেমন আছ (প্রমিত)”।",
+          "skill": "application",
+          "topic": "كيف حالك",
+          "objective": "পরিস্থিতি অনুযায়ী “كيف حالك” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "398051a445b6d2e9-15",
+          "prompt": "ভবিষ্যৎ পরিকল্পনা বলুন। ___ إلى مصر। কোনটি বেছে নেবেন?",
+          "options": [
+            "تذكرة",
+            "احجز",
+            "غدا",
+            "سأسافر"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “سأسافر”। এর অর্থ বা কাজ “আমি ভ্রমণ করব”।",
+          "skill": "scenario",
+          "topic": "سأسافر",
+          "objective": "পরিস্থিতি অনুযায়ী “سأسافر” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "398051a445b6d2e9-16",
+          "prompt": "ট্রেনে ওঠার জন্য কিনতে চান। أريد ___। কোনটি বেছে নেবেন?",
+          "options": [
+            "تذكرة",
+            "مطار",
+            "غدا",
+            "سأسافر"
+          ],
+          "correctIndex": 0,
+          "explanation": "সঠিক নির্বাচন “تذكرة”। এর অর্থ বা কাজ “টিকিট”।",
+          "skill": "scenario",
+          "topic": "تذكرة",
+          "objective": "পরিস্থিতি অনুযায়ী “تذكرة” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "398051a445b6d2e9-17",
+          "prompt": "বিমান ওঠানামার স্থান বলুন। কোনটি বেছে নেবেন?",
+          "options": [
+            "احجز",
+            "مطار",
+            "سأسافر",
+            "تذكرة"
+          ],
+          "correctIndex": 1,
+          "explanation": "সঠিক নির্বাচন “مطار”। এর অর্থ বা কাজ “বিমানবন্দর”।",
+          "skill": "scenario",
+          "topic": "مطار",
+          "objective": "পরিস্থিতি অনুযায়ী “مطار” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "398051a445b6d2e9-18",
+          "prompt": "সঙ্গীকে বুক করতে বলুন। ___ غرفة। কোনটি বেছে নেবেন?",
+          "options": [
+            "غدا",
+            "تذكرة",
+            "احجز",
+            "مطار"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “احجز”। এর অর্থ বা কাজ “বুক করো”।",
+          "skill": "scenario",
+          "topic": "احجز",
+          "objective": "পরিস্থিতি অনুযায়ী “احجز” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "398051a445b6d2e9-19",
+          "prompt": "মিশরীয় কথ্য বাক্য “أنا هنا دلوقتي” প্রমিত আরবিতে একই অর্থে কী হবে?",
+          "options": [
+            "أنا هنا الآن",
+            "أنا هنا غدًا",
+            "أنا هنا أمس"
+          ],
+          "correctIndex": 0,
+          "explanation": "কথ্য دلوقتي ও প্রমিত الآن বর্তমান মুহূর্ত বোঝায়। অন্য দুটি ভবিষ্যৎ ও অতীত বোঝায়।",
+          "skill": "advanced",
+          "topic": "ভাষার রীতি",
+          "objective": "নতুন প্রসঙ্গে “ভাষার রীতি” প্রয়োগ করে সিদ্ধান্তের কারণ ব্যাখ্যা করা।",
+          "draft": true,
+          "difficulty": "advanced"
+        },
+        {
+          "id": "398051a445b6d2e9-20",
+          "prompt": "‘شو بدك؟’ এর প্রমিত রূপ কোনটি?",
+          "options": [
+            "أين تسكن؟",
+            "ماذا تريد؟",
+            "متى تذهب؟"
+          ],
+          "correctIndex": 1,
+          "explanation": "প্রশ্নটি ব্যক্তির চাহিদা নিয়ে, সময় বা ঠিকানা নিয়ে নয়।",
+          "skill": "advanced",
+          "topic": "কথ্য ও প্রমিত রূপ",
+          "objective": "নতুন প্রসঙ্গে “কথ্য ও প্রমিত রূপ” প্রয়োগ করে সিদ্ধান্তের কারণ ব্যাখ্যা করা।",
+          "draft": true,
+          "difficulty": "advanced"
+        }
+      ]
+    },
+    {
+      "itemKey": "m09-i15-quiz-09-ii-x",
+      "moduleOrder": 9,
+      "itemOrder": 15,
+      "title": "Quiz 09: উদ্ভূত ক্রিয়ার রূপ II–X ও পড়া (৯০% গেট)",
+      "passThreshold": 90,
+      "questions": [
+        {
+          "id": "f6fcba99d552239e-1",
+          "prompt": "“কী (প্রমিত)” বোঝাতে কোনটি প্রযোজ্য?",
+          "options": [
+            "إزيك",
+            "دلوقتي",
+            "ماذا",
+            "كيف حالك"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “ماذا”। এর অর্থ বা কাজ “কী (প্রমিত)”।",
+          "skill": "foundation",
+          "topic": "ماذا",
+          "objective": "আগের পাঠ থেকে “ماذا” শনাক্ত করতে পারা।",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "f6fcba99d552239e-2",
+          "prompt": "“কেমন আছ (মিশরীয়)” বোঝাতে কোনটি প্রযোজ্য?",
+          "options": [
+            "شو",
+            "كيف حالك",
+            "ماذا",
+            "إزيك"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “إزيك”। এর অর্থ বা কাজ “কেমন আছ (মিশরীয়)”।",
+          "skill": "foundation",
+          "topic": "إزيك",
+          "objective": "আগের পাঠ থেকে “إزيك” শনাক্ত করতে পারা।",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "f6fcba99d552239e-3",
+          "prompt": "“কী (লেভান্টাইন)” বোঝাতে কোনটি প্রযোজ্য?",
+          "options": [
+            "شو",
+            "دلوقتي",
+            "ماذا",
+            "إزيك"
+          ],
+          "correctIndex": 0,
+          "explanation": "সঠিক নির্বাচন “شو”। এর অর্থ বা কাজ “কী (লেভান্টাইন)”।",
+          "skill": "foundation",
+          "topic": "شو",
+          "objective": "আগের পাঠ থেকে “شو” শনাক্ত করতে পারা।",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "f6fcba99d552239e-4",
+          "prompt": "“এখন (মিশরীয়)” বোঝাতে কোনটি প্রযোজ্য?",
+          "options": [
+            "كيف حالك",
+            "دلوقتي",
+            "إزيك",
+            "شو"
+          ],
+          "correctIndex": 1,
+          "explanation": "সঠিক নির্বাচন “دلوقتي”। এর অর্থ বা কাজ “এখন (মিশরীয়)”।",
+          "skill": "foundation",
+          "topic": "دلوقتي",
+          "objective": "আগের পাঠ থেকে “دلوقتي” শনাক্ত করতে পারা।",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "f6fcba99d552239e-5",
+          "prompt": "কোন রূপটি “সে শেখাল” প্রকাশ করে?",
+          "options": [
+            "تَعَلَّمَ",
+            "شَارَكَ",
+            "عَلَّمَ",
+            "أَرْسَلَ"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “عَلَّمَ”। এর অর্থ বা কাজ “সে শেখাল”।",
+          "skill": "concept",
+          "topic": "عَلَّمَ",
+          "objective": "প্রসঙ্গে “عَلَّمَ” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "f6fcba99d552239e-6",
+          "prompt": "কোন রূপটি “সে শিখল” প্রকাশ করে?",
+          "options": [
+            "اِسْتَخْدَمَ",
+            "أَرْسَلَ",
+            "عَلَّمَ",
+            "تَعَلَّمَ"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “تَعَلَّمَ”। এর অর্থ বা কাজ “সে শিখল”।",
+          "skill": "concept",
+          "topic": "تَعَلَّمَ",
+          "objective": "প্রসঙ্গে “تَعَلَّمَ” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "f6fcba99d552239e-7",
+          "prompt": "কোন রূপটি “সে ব্যবহার করল” প্রকাশ করে?",
+          "options": [
+            "اِسْتَخْدَمَ",
+            "شَارَكَ",
+            "عَلَّمَ",
+            "تَعَلَّمَ"
+          ],
+          "correctIndex": 0,
+          "explanation": "সঠিক নির্বাচন “اِسْتَخْدَمَ”। এর অর্থ বা কাজ “সে ব্যবহার করল”।",
+          "skill": "concept",
+          "topic": "اِسْتَخْدَمَ",
+          "objective": "প্রসঙ্গে “اِسْتَخْدَمَ” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "f6fcba99d552239e-8",
+          "prompt": "কোন রূপটি “সে অংশ নিল” প্রকাশ করে?",
+          "options": [
+            "أَرْسَلَ",
+            "شَارَكَ",
+            "تَعَلَّمَ",
+            "اِسْتَخْدَمَ"
+          ],
+          "correctIndex": 1,
+          "explanation": "সঠিক নির্বাচন “شَارَكَ”। এর অর্থ বা কাজ “সে অংশ নিল”।",
+          "skill": "concept",
+          "topic": "شَارَكَ",
+          "objective": "প্রসঙ্গে “شَارَكَ” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "f6fcba99d552239e-9",
+          "prompt": "কোন রূপটি “সে পাঠাল” প্রকাশ করে?",
+          "options": [
+            "عَلَّمَ",
+            "اِسْتَخْدَمَ",
+            "أَرْسَلَ",
+            "شَارَكَ"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “أَرْسَلَ”। এর অর্থ বা কাজ “সে পাঠাল”।",
+          "skill": "concept",
+          "topic": "أَرْسَلَ",
+          "objective": "প্রসঙ্গে “أَرْسَلَ” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "f6fcba99d552239e-10",
+          "prompt": "শিক্ষক ছাত্রকে পাঠ দিলেন। কোনটি বেছে নেবেন?",
+          "options": [
+            "تَعَلَّمَ",
+            "شَارَكَ",
+            "أَرْسَلَ",
+            "عَلَّمَ"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “عَلَّمَ”। এর অর্থ বা কাজ “সে শেখাল”।",
+          "skill": "application",
+          "topic": "عَلَّمَ",
+          "objective": "পরিস্থিতি অনুযায়ী “عَلَّمَ” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "f6fcba99d552239e-11",
+          "prompt": "ছাত্র নতুন বিদ্যা আয়ত্ত করল। কোনটি বেছে নেবেন?",
+          "options": [
+            "تَعَلَّمَ",
+            "اِسْتَخْدَمَ",
+            "أَرْسَلَ",
+            "عَلَّمَ"
+          ],
+          "correctIndex": 0,
+          "explanation": "সঠিক নির্বাচন “تَعَلَّمَ”। এর অর্থ বা কাজ “সে শিখল”।",
+          "skill": "application",
+          "topic": "تَعَلَّمَ",
+          "objective": "পরিস্থিতি অনুযায়ী “تَعَلَّمَ” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "f6fcba99d552239e-12",
+          "prompt": "লেখক একটি অভিধান কাজে লাগালেন। কোনটি বেছে নেবেন?",
+          "options": [
+            "شَارَكَ",
+            "اِسْتَخْدَمَ",
+            "عَلَّمَ",
+            "تَعَلَّمَ"
+          ],
+          "correctIndex": 1,
+          "explanation": "সঠিক নির্বাচন “اِسْتَخْدَمَ”। এর অর্থ বা কাজ “সে ব্যবহার করল”।",
+          "skill": "application",
+          "topic": "اِسْتَخْدَمَ",
+          "objective": "পরিস্থিতি অনুযায়ী “اِسْتَخْدَمَ” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "f6fcba99d552239e-13",
+          "prompt": "রানা প্রতিযোগিতায় অংশগ্রহণ করল। কোনটি বেছে নেবেন?",
+          "options": [
+            "أَرْسَلَ",
+            "تَعَلَّمَ",
+            "شَارَكَ",
+            "اِسْتَخْدَمَ"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “شَارَكَ”। এর অর্থ বা কাজ “সে অংশ নিল”।",
+          "skill": "application",
+          "topic": "شَارَكَ",
+          "objective": "পরিস্থিতি অনুযায়ী “شَارَكَ” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "f6fcba99d552239e-14",
+          "prompt": "প্রেরক বার্তাটি পাঠাল। কোনটি বেছে নেবেন?",
+          "options": [
+            "عَلَّمَ",
+            "اِسْتَخْدَمَ",
+            "شَارَكَ",
+            "أَرْسَلَ"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “أَرْسَلَ”। এর অর্থ বা কাজ “সে পাঠাল”।",
+          "skill": "application",
+          "topic": "أَرْسَلَ",
+          "objective": "পরিস্থিতি অনুযায়ী “أَرْسَلَ” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "f6fcba99d552239e-15",
+          "prompt": "প্রমিত আরবিতে ‘কী চাও’ প্রশ্নটি শুরু করুন। ___ تريد؟",
+          "options": [
+            "ماذا",
+            "إزيك",
+            "دلوقتي",
+            "كيف حالك"
+          ],
+          "correctIndex": 0,
+          "explanation": "সঠিক নির্বাচন “ماذا”। এর অর্থ বা কাজ “কী (প্রমিত)”।",
+          "skill": "scenario",
+          "topic": "ماذا",
+          "objective": "পরিস্থিতি অনুযায়ী “ماذا” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "f6fcba99d552239e-16",
+          "prompt": "কায়রোর বন্ধুকে স্থানীয় ভাষায় কুশল জিজ্ঞেস করুন। কোনটি বেছে নেবেন?",
+          "options": [
+            "شو",
+            "إزيك",
+            "كيف حالك",
+            "ماذا"
+          ],
+          "correctIndex": 1,
+          "explanation": "সঠিক নির্বাচন “إزيك”। এর অর্থ বা কাজ “কেমন আছ (মিশরীয়)”।",
+          "skill": "scenario",
+          "topic": "إزيك",
+          "objective": "পরিস্থিতি অনুযায়ী “إزيك” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "f6fcba99d552239e-17",
+          "prompt": "লেভান্টাইন কথ্য ভাষায় ‘কী’ বলুন। কোনটি বেছে নেবেন?",
+          "options": [
+            "دلوقتي",
+            "ماذا",
+            "شو",
+            "إزيك"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “شو”। এর অর্থ বা কাজ “কী (লেভান্টাইন)”।",
+          "skill": "scenario",
+          "topic": "شو",
+          "objective": "পরিস্থিতি অনুযায়ী “شو” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "f6fcba99d552239e-18",
+          "prompt": "কায়রোর কথ্য ভাষায় এই মুহূর্ত বোঝান। কোনটি বেছে নেবেন?",
+          "options": [
+            "كيف حالك",
+            "إزيك",
+            "شو",
+            "دلوقتي"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “دلوقتي”। এর অর্থ বা কাজ “এখন (মিশরীয়)”।",
+          "skill": "scenario",
+          "topic": "دلوقتي",
+          "objective": "পরিস্থিতি অনুযায়ী “دلوقتي” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "f6fcba99d552239e-19",
+          "prompt": "“أَرْسَلَتْ سَارَةُ رِسَالَةً إِلَى عَلِيٍّ” বাক্যটি সঠিকভাবে অনুবাদ করুন।",
+          "options": [
+            "সারা আলীকে বার্তা পাঠিয়েছে",
+            "আলী সারাকে বার্তা পাঠিয়েছে",
+            "সারা আলীকে পড়িয়েছে"
+          ],
+          "correctIndex": 0,
+          "explanation": "سارة প্রেরক। إلى-র পরে প্রাপকের নাম علي এসেছে।",
+          "skill": "advanced",
+          "topic": "ক্রিয়ার অর্থ",
+          "objective": "নতুন প্রসঙ্গে “ক্রিয়ার অর্থ” প্রয়োগ করে সিদ্ধান্তের কারণ ব্যাখ্যা করা।",
+          "draft": true,
+          "difficulty": "advanced"
+        },
+        {
+          "id": "f6fcba99d552239e-20",
+          "prompt": "‘সে শেখাল’ থেকে ‘সে শিখল’ করতে কোন রূপ প্রয়োজন?",
+          "options": [
+            "أَفْعَلَ",
+            "تَفَعَّلَ",
+            "فَاعَلَ"
+          ],
+          "correctIndex": 1,
+          "explanation": "تَعَلَّمَ পঞ্চম ক্রিয়ারূপের উদাহরণ।",
+          "skill": "advanced",
+          "topic": "ক্রিয়ার রূপ",
+          "objective": "নতুন প্রসঙ্গে “ক্রিয়ার রূপ” প্রয়োগ করে সিদ্ধান্তের কারণ ব্যাখ্যা করা।",
+          "draft": true,
+          "difficulty": "advanced"
+        }
+      ]
+    },
+    {
+      "itemKey": "m10-i17-quiz-10",
+      "moduleOrder": 10,
+      "itemOrder": 17,
+      "title": "Quiz 10: মতামত, বিতর্ক ও পেশাদার আরবি (৯০% গেট)",
+      "passThreshold": 90,
+      "questions": [
+        {
+          "id": "f3af650ed32f0b23-1",
+          "prompt": "“সে শেখাল” বোঝাতে কোনটি প্রযোজ্য?",
+          "options": [
+            "تَعَلَّمَ",
+            "شَارَكَ",
+            "أَرْسَلَ",
+            "عَلَّمَ"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “عَلَّمَ”। এর অর্থ বা কাজ “সে শেখাল”।",
+          "skill": "foundation",
+          "topic": "عَلَّمَ",
+          "objective": "আগের পাঠ থেকে “عَلَّمَ” শনাক্ত করতে পারা।",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "f3af650ed32f0b23-2",
+          "prompt": "“সে শিখল” বোঝাতে কোনটি প্রযোজ্য?",
+          "options": [
+            "تَعَلَّمَ",
+            "اِسْتَخْدَمَ",
+            "أَرْسَلَ",
+            "عَلَّمَ"
+          ],
+          "correctIndex": 0,
+          "explanation": "সঠিক নির্বাচন “تَعَلَّمَ”। এর অর্থ বা কাজ “সে শিখল”।",
+          "skill": "foundation",
+          "topic": "تَعَلَّمَ",
+          "objective": "আগের পাঠ থেকে “تَعَلَّمَ” শনাক্ত করতে পারা।",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "f3af650ed32f0b23-3",
+          "prompt": "“সে ব্যবহার করল” বোঝাতে কোনটি প্রযোজ্য?",
+          "options": [
+            "شَارَكَ",
+            "اِسْتَخْدَمَ",
+            "عَلَّمَ",
+            "تَعَلَّمَ"
+          ],
+          "correctIndex": 1,
+          "explanation": "সঠিক নির্বাচন “اِسْتَخْدَمَ”। এর অর্থ বা কাজ “সে ব্যবহার করল”।",
+          "skill": "foundation",
+          "topic": "اِسْتَخْدَمَ",
+          "objective": "আগের পাঠ থেকে “اِسْتَخْدَمَ” শনাক্ত করতে পারা।",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "f3af650ed32f0b23-4",
+          "prompt": "“সে অংশ নিল” বোঝাতে কোনটি প্রযোজ্য?",
+          "options": [
+            "أَرْسَلَ",
+            "تَعَلَّمَ",
+            "شَارَكَ",
+            "اِسْتَخْدَمَ"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “شَارَكَ”। এর অর্থ বা কাজ “সে অংশ নিল”।",
+          "skill": "foundation",
+          "topic": "شَارَكَ",
+          "objective": "আগের পাঠ থেকে “شَارَكَ” শনাক্ত করতে পারা।",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "f3af650ed32f0b23-5",
+          "prompt": "কোন রূপটি “আমার মতে” প্রকাশ করে?",
+          "options": [
+            "أوافق",
+            "لأن",
+            "اجتماع",
+            "في رأيي"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “في رأيي”। এর অর্থ বা কাজ “আমার মতে”।",
+          "skill": "concept",
+          "topic": "في رأيي",
+          "objective": "প্রসঙ্গে “في رأيي” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "f3af650ed32f0b23-6",
+          "prompt": "কোন রূপটি “আমি একমত” প্রকাশ করে?",
+          "options": [
+            "أوافق",
+            "لكن",
+            "اجتماع",
+            "في رأيي"
+          ],
+          "correctIndex": 0,
+          "explanation": "সঠিক নির্বাচন “أوافق”। এর অর্থ বা কাজ “আমি একমত”।",
+          "skill": "concept",
+          "topic": "أوافق",
+          "objective": "প্রসঙ্গে “أوافق” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "f3af650ed32f0b23-7",
+          "prompt": "কোন রূপটি “কিন্তু” প্রকাশ করে?",
+          "options": [
+            "لأن",
+            "لكن",
+            "في رأيي",
+            "أوافق"
+          ],
+          "correctIndex": 1,
+          "explanation": "সঠিক নির্বাচন “لكن”। এর অর্থ বা কাজ “কিন্তু”।",
+          "skill": "concept",
+          "topic": "لكن",
+          "objective": "প্রসঙ্গে “لكن” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "f3af650ed32f0b23-8",
+          "prompt": "কোন রূপটি “কারণ” প্রকাশ করে?",
+          "options": [
+            "اجتماع",
+            "أوافق",
+            "لأن",
+            "لكن"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “لأن”। এর অর্থ বা কাজ “কারণ”।",
+          "skill": "concept",
+          "topic": "لأن",
+          "objective": "প্রসঙ্গে “لأن” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "f3af650ed32f0b23-9",
+          "prompt": "কোন রূপটি “সভা” প্রকাশ করে?",
+          "options": [
+            "في رأيي",
+            "لكن",
+            "لأن",
+            "اجتماع"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “اجتماع”। এর অর্থ বা কাজ “সভা”।",
+          "skill": "concept",
+          "topic": "اجتماع",
+          "objective": "প্রসঙ্গে “اجتماع” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "f3af650ed32f0b23-10",
+          "prompt": "নিজের মত দিয়ে বক্তব্য শুরু করুন। কোনটি বেছে নেবেন?",
+          "options": [
+            "في رأيي",
+            "أوافق",
+            "لأن",
+            "اجتماع"
+          ],
+          "correctIndex": 0,
+          "explanation": "সঠিক নির্বাচন “في رأيي”। এর অর্থ বা কাজ “আমার মতে”।",
+          "skill": "application",
+          "topic": "في رأيي",
+          "objective": "পরিস্থিতি অনুযায়ী “في رأيي” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "f3af650ed32f0b23-11",
+          "prompt": "প্রস্তাবে সম্মতি জানান। কোনটি বেছে নেবেন?",
+          "options": [
+            "لكن",
+            "أوافق",
+            "اجتماع",
+            "في رأيي"
+          ],
+          "correctIndex": 1,
+          "explanation": "সঠিক নির্বাচন “أوافق”। এর অর্থ বা কাজ “আমি একমত”।",
+          "skill": "application",
+          "topic": "أوافق",
+          "objective": "পরিস্থিতি অনুযায়ী “أوافق” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "f3af650ed32f0b23-12",
+          "prompt": "খরচের আপত্তি তুলুন। جيد ___ غالٍ। কোনটি বেছে নেবেন?",
+          "options": [
+            "لأن",
+            "في رأيي",
+            "لكن",
+            "أوافق"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “لكن”। এর অর্থ বা কাজ “কিন্তু”।",
+          "skill": "application",
+          "topic": "لكن",
+          "objective": "পরিস্থিতি অনুযায়ী “لكن” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "f3af650ed32f0b23-13",
+          "prompt": "কারণ দিন। تأخرت ___ الطريق مزدحم। কোনটি বেছে নেবেন?",
+          "options": [
+            "اجتماع",
+            "أوافق",
+            "لكن",
+            "لأن"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “لأن”। এর অর্থ বা কাজ “কারণ”।",
+          "skill": "application",
+          "topic": "لأن",
+          "objective": "পরিস্থিতি অনুযায়ী “لأن” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "f3af650ed32f0b23-14",
+          "prompt": "সহকর্মীদের একটি সভায় ডাকুন। কোনটি বেছে নেবেন?",
+          "options": [
+            "اجتماع",
+            "في رأيي",
+            "لكن",
+            "لأن"
+          ],
+          "correctIndex": 0,
+          "explanation": "সঠিক নির্বাচন “اجتماع”। এর অর্থ বা কাজ “সভা”।",
+          "skill": "application",
+          "topic": "اجتماع",
+          "objective": "পরিস্থিতি অনুযায়ী “اجتماع” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "f3af650ed32f0b23-15",
+          "prompt": "শিক্ষক ছাত্রকে পাঠ দিলেন। কোনটি বেছে নেবেন?",
+          "options": [
+            "تَعَلَّمَ",
+            "عَلَّمَ",
+            "شَارَكَ",
+            "أَرْسَلَ"
+          ],
+          "correctIndex": 1,
+          "explanation": "সঠিক নির্বাচন “عَلَّمَ”। এর অর্থ বা কাজ “সে শেখাল”।",
+          "skill": "scenario",
+          "topic": "عَلَّمَ",
+          "objective": "পরিস্থিতি অনুযায়ী “عَلَّمَ” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "f3af650ed32f0b23-16",
+          "prompt": "ছাত্র নতুন বিদ্যা আয়ত্ত করল। কোনটি বেছে নেবেন?",
+          "options": [
+            "اِسْتَخْدَمَ",
+            "أَرْسَلَ",
+            "تَعَلَّمَ",
+            "عَلَّمَ"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “تَعَلَّمَ”। এর অর্থ বা কাজ “সে শিখল”।",
+          "skill": "scenario",
+          "topic": "تَعَلَّمَ",
+          "objective": "পরিস্থিতি অনুযায়ী “تَعَلَّمَ” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "f3af650ed32f0b23-17",
+          "prompt": "লেখক একটি অভিধান কাজে লাগালেন। কোনটি বেছে নেবেন?",
+          "options": [
+            "شَارَكَ",
+            "عَلَّمَ",
+            "تَعَلَّمَ",
+            "اِسْتَخْدَمَ"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “اِسْتَخْدَمَ”। এর অর্থ বা কাজ “সে ব্যবহার করল”।",
+          "skill": "scenario",
+          "topic": "اِسْتَخْدَمَ",
+          "objective": "পরিস্থিতি অনুযায়ী “اِسْتَخْدَمَ” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "f3af650ed32f0b23-18",
+          "prompt": "রানা প্রতিযোগিতায় অংশগ্রহণ করল। কোনটি বেছে নেবেন?",
+          "options": [
+            "شَارَكَ",
+            "أَرْسَلَ",
+            "تَعَلَّمَ",
+            "اِسْتَخْدَمَ"
+          ],
+          "correctIndex": 0,
+          "explanation": "সঠিক নির্বাচন “شَارَكَ”। এর অর্থ বা কাজ “সে অংশ নিল”।",
+          "skill": "scenario",
+          "topic": "شَارَكَ",
+          "objective": "পরিস্থিতি অনুযায়ী “شَارَكَ” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "f3af650ed32f0b23-19",
+          "prompt": "“أوافق على الفكرة، لكن الوقت غير مناسب” বক্তার অবস্থান কী?",
+          "options": [
+            "ধারণায় সম্মত, সময় নিয়ে আপত্তি আছে",
+            "ধারণা ও সময় দুটোতেই সম্মত",
+            "ধারণায় অসম্মত, সময় উপযুক্ত"
+          ],
+          "correctIndex": 0,
+          "explanation": "لكن-এর পরে সময় অনুপযুক্ত বলা হয়েছে। প্রথম অংশে ধারণাটি মেনে নেওয়া হয়েছে।",
+          "skill": "advanced",
+          "topic": "মতামত",
+          "objective": "নতুন প্রসঙ্গে “মতামত” প্রয়োগ করে সিদ্ধান্তের কারণ ব্যাখ্যা করা।",
+          "draft": true,
+          "difficulty": "advanced"
+        },
+        {
+          "id": "f3af650ed32f0b23-20",
+          "prompt": "‘لم أحضر لأنني مريض’ অনুপস্থিতির কারণ কী?",
+          "options": [
+            "যানজট",
+            "অসুস্থতা",
+            "বৃষ্টি"
+          ],
+          "correctIndex": 1,
+          "explanation": "لأنني-এর পরের مريض শব্দটি কারণ জানায়।",
+          "skill": "advanced",
+          "topic": "কারণ নির্দেশ",
+          "objective": "নতুন প্রসঙ্গে “কারণ নির্দেশ” প্রয়োগ করে সিদ্ধান্তের কারণ ব্যাখ্যা করা।",
+          "draft": true,
+          "difficulty": "advanced"
+        }
+      ]
+    },
+    {
+      "itemKey": "m11-i15-quiz-11",
+      "moduleOrder": 11,
+      "itemOrder": 15,
+      "title": "Quiz 11: সংবাদ, পডকাস্ট, বাগধারা ও সাংস্কৃতিক সূক্ষ্মতা (৯০% গেট)",
+      "passThreshold": 90,
+      "questions": [
+        {
+          "id": "842d2fbf77193858-1",
+          "prompt": "“আমার মতে” বোঝাতে কোনটি প্রযোজ্য?",
+          "options": [
+            "في رأيي",
+            "أوافق",
+            "لأن",
+            "اجتماع"
+          ],
+          "correctIndex": 0,
+          "explanation": "সঠিক নির্বাচন “في رأيي”। এর অর্থ বা কাজ “আমার মতে”।",
+          "skill": "foundation",
+          "topic": "في رأيي",
+          "objective": "আগের পাঠ থেকে “في رأيي” শনাক্ত করতে পারা।",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "842d2fbf77193858-2",
+          "prompt": "“আমি একমত” বোঝাতে কোনটি প্রযোজ্য?",
+          "options": [
+            "لكن",
+            "أوافق",
+            "اجتماع",
+            "في رأيي"
+          ],
+          "correctIndex": 1,
+          "explanation": "সঠিক নির্বাচন “أوافق”। এর অর্থ বা কাজ “আমি একমত”।",
+          "skill": "foundation",
+          "topic": "أوافق",
+          "objective": "আগের পাঠ থেকে “أوافق” শনাক্ত করতে পারা।",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "842d2fbf77193858-3",
+          "prompt": "“কিন্তু” বোঝাতে কোনটি প্রযোজ্য?",
+          "options": [
+            "لأن",
+            "في رأيي",
+            "لكن",
+            "أوافق"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “لكن”। এর অর্থ বা কাজ “কিন্তু”।",
+          "skill": "foundation",
+          "topic": "لكن",
+          "objective": "আগের পাঠ থেকে “لكن” শনাক্ত করতে পারা।",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "842d2fbf77193858-4",
+          "prompt": "“কারণ” বোঝাতে কোনটি প্রযোজ্য?",
+          "options": [
+            "اجتماع",
+            "أوافق",
+            "لكن",
+            "لأن"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “لأن”। এর অর্থ বা কাজ “কারণ”।",
+          "skill": "foundation",
+          "topic": "لأن",
+          "objective": "আগের পাঠ থেকে “لأن” শনাক্ত করতে পারা।",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "842d2fbf77193858-5",
+          "prompt": "কোন রূপটি “সংবাদ” প্রকাশ করে?",
+          "options": [
+            "أخبار",
+            "تقرير",
+            "عاجل",
+            "حسب المصدر"
+          ],
+          "correctIndex": 0,
+          "explanation": "সঠিক নির্বাচন “أخبار”। এর অর্থ বা কাজ “সংবাদ”।",
+          "skill": "concept",
+          "topic": "أخبار",
+          "objective": "প্রসঙ্গে “أخبار” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "842d2fbf77193858-6",
+          "prompt": "কোন রূপটি “প্রতিবেদন” প্রকাশ করে?",
+          "options": [
+            "مقابلة",
+            "تقرير",
+            "حسب المصدر",
+            "أخبار"
+          ],
+          "correctIndex": 1,
+          "explanation": "সঠিক নির্বাচন “تقرير”। এর অর্থ বা কাজ “প্রতিবেদন”।",
+          "skill": "concept",
+          "topic": "تقرير",
+          "objective": "প্রসঙ্গে “تقرير” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "842d2fbf77193858-7",
+          "prompt": "কোন রূপটি “সাক্ষাৎকার” প্রকাশ করে?",
+          "options": [
+            "عاجل",
+            "أخبار",
+            "مقابلة",
+            "تقرير"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “مقابلة”। এর অর্থ বা কাজ “সাক্ষাৎকার”।",
+          "skill": "concept",
+          "topic": "مقابلة",
+          "objective": "প্রসঙ্গে “مقابلة” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "842d2fbf77193858-8",
+          "prompt": "কোন রূপটি “জরুরি” প্রকাশ করে?",
+          "options": [
+            "حسب المصدر",
+            "تقرير",
+            "مقابلة",
+            "عاجل"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “عاجل”। এর অর্থ বা কাজ “জরুরি”।",
+          "skill": "concept",
+          "topic": "عاجل",
+          "objective": "প্রসঙ্গে “عاجل” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "842d2fbf77193858-9",
+          "prompt": "কোন রূপটি “সূত্র অনুযায়ী” প্রকাশ করে?",
+          "options": [
+            "حسب المصدر",
+            "أخبار",
+            "مقابلة",
+            "عاجل"
+          ],
+          "correctIndex": 0,
+          "explanation": "সঠিক নির্বাচন “حسب المصدر”। এর অর্থ বা কাজ “সূত্র অনুযায়ী”।",
+          "skill": "concept",
+          "topic": "حسب المصدر",
+          "objective": "প্রসঙ্গে “حسب المصدر” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "842d2fbf77193858-10",
+          "prompt": "সংবাদ বুলেটিন। نشرة ___। কোনটি বেছে নেবেন?",
+          "options": [
+            "تقرير",
+            "أخبار",
+            "عاجل",
+            "حسب المصدر"
+          ],
+          "correctIndex": 1,
+          "explanation": "সঠিক নির্বাচন “أخبار”। এর অর্থ বা কাজ “সংবাদ”।",
+          "skill": "application",
+          "topic": "أخبار",
+          "objective": "পরিস্থিতি অনুযায়ী “أخبار” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "842d2fbf77193858-11",
+          "prompt": "বিস্তারিত লিখিত প্রতিবেদন চাই। কোনটি বেছে নেবেন?",
+          "options": [
+            "مقابلة",
+            "حسب المصدر",
+            "تقرير",
+            "أخبار"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “تقرير”। এর অর্থ বা কাজ “প্রতিবেদন”।",
+          "skill": "application",
+          "topic": "تقرير",
+          "objective": "পরিস্থিতি অনুযায়ী “تقرير” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "842d2fbf77193858-12",
+          "prompt": "সাংবাদিক অতিথিকে প্রশ্ন করছেন। কোনটি বেছে নেবেন?",
+          "options": [
+            "عاجل",
+            "أخبار",
+            "تقرير",
+            "مقابلة"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “مقابلة”। এর অর্থ বা কাজ “সাক্ষাৎকার”।",
+          "skill": "application",
+          "topic": "مقابلة",
+          "objective": "পরিস্থিতি অনুযায়ী “مقابلة” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "842d2fbf77193858-13",
+          "prompt": "সদ্য আসা জরুরি খবর চিহ্নিত করুন। কোনটি বেছে নেবেন?",
+          "options": [
+            "عاجل",
+            "حسب المصدر",
+            "تقرير",
+            "مقابلة"
+          ],
+          "correctIndex": 0,
+          "explanation": "সঠিক নির্বাচন “عاجل”। এর অর্থ বা কাজ “জরুরি”।",
+          "skill": "application",
+          "topic": "عاجل",
+          "objective": "পরিস্থিতি অনুযায়ী “عاجل” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "842d2fbf77193858-14",
+          "prompt": "তথ্যসূত্রের বরাত দিয়ে শুরু করুন। কোনটি বেছে নেবেন?",
+          "options": [
+            "أخبار",
+            "حسب المصدر",
+            "مقابلة",
+            "عاجل"
+          ],
+          "correctIndex": 1,
+          "explanation": "সঠিক নির্বাচন “حسب المصدر”। এর অর্থ বা কাজ “সূত্র অনুযায়ী”।",
+          "skill": "application",
+          "topic": "حسب المصدر",
+          "objective": "পরিস্থিতি অনুযায়ী “حسب المصدر” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "842d2fbf77193858-15",
+          "prompt": "নিজের মত দিয়ে বক্তব্য শুরু করুন। কোনটি বেছে নেবেন?",
+          "options": [
+            "أوافق",
+            "لأن",
+            "في رأيي",
+            "اجتماع"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “في رأيي”। এর অর্থ বা কাজ “আমার মতে”।",
+          "skill": "scenario",
+          "topic": "في رأيي",
+          "objective": "পরিস্থিতি অনুযায়ী “في رأيي” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "842d2fbf77193858-16",
+          "prompt": "প্রস্তাবে সম্মতি জানান। কোনটি বেছে নেবেন?",
+          "options": [
+            "لكن",
+            "اجتماع",
+            "في رأيي",
+            "أوافق"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “أوافق”। এর অর্থ বা কাজ “আমি একমত”।",
+          "skill": "scenario",
+          "topic": "أوافق",
+          "objective": "পরিস্থিতি অনুযায়ী “أوافق” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "842d2fbf77193858-17",
+          "prompt": "খরচের আপত্তি তুলুন। جيد ___ غالٍ। কোনটি বেছে নেবেন?",
+          "options": [
+            "لكن",
+            "لأن",
+            "في رأيي",
+            "أوافق"
+          ],
+          "correctIndex": 0,
+          "explanation": "সঠিক নির্বাচন “لكن”। এর অর্থ বা কাজ “কিন্তু”।",
+          "skill": "scenario",
+          "topic": "لكن",
+          "objective": "পরিস্থিতি অনুযায়ী “لكن” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "842d2fbf77193858-18",
+          "prompt": "কারণ দিন। تأخرت ___ الطريق مزدحم। কোনটি বেছে নেবেন?",
+          "options": [
+            "اجتماع",
+            "لأن",
+            "أوافق",
+            "لكن"
+          ],
+          "correctIndex": 1,
+          "explanation": "সঠিক নির্বাচন “لأن”। এর অর্থ বা কাজ “কারণ”।",
+          "skill": "scenario",
+          "topic": "لأن",
+          "objective": "পরিস্থিতি অনুযায়ী “لأن” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "842d2fbf77193858-19",
+          "prompt": "“حسب المصدر، سيبدأ الاجتماع غدًا” এর সবচেয়ে নির্ভুল সারাংশ কোনটি?",
+          "options": [
+            "সূত্র অনুযায়ী সভা কাল শুরু হবে",
+            "সভা আজ শেষ হয়েছে",
+            "প্রতিবেদক নিজে সভা বাতিল করেছেন"
+          ],
+          "correctIndex": 0,
+          "explanation": "সূত্রের উল্লেখ ও আগামীকালের সময় দুটিই অনুবাদে রাখতে হবে।",
+          "skill": "advanced",
+          "topic": "সংবাদ পাঠ",
+          "objective": "নতুন প্রসঙ্গে “সংবাদ পাঠ” প্রয়োগ করে সিদ্ধান্তের কারণ ব্যাখ্যা করা।",
+          "draft": true,
+          "difficulty": "advanced"
+        },
+        {
+          "id": "842d2fbf77193858-20",
+          "prompt": "‘قال المراسل إن القطار تأخر’ কে তথ্যটি জানালেন?",
+          "options": [
+            "চালক",
+            "সংবাদদাতা",
+            "যাত্রী"
+          ],
+          "correctIndex": 1,
+          "explanation": "قال-এর কর্তা المراسل অর্থ সংবাদদাতা।",
+          "skill": "advanced",
+          "topic": "তথ্যের উৎস",
+          "objective": "নতুন প্রসঙ্গে “তথ্যের উৎস” প্রয়োগ করে সিদ্ধান্তের কারণ ব্যাখ্যা করা।",
+          "draft": true,
+          "difficulty": "advanced"
+        }
+      ]
+    },
+    {
+      "itemKey": "m12-i17-quiz-12",
+      "moduleOrder": 12,
+      "itemOrder": 17,
+      "title": "Quiz 12: স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল দূরীকরণ ও ক্যাপস্টোন (৯০% গেট)",
+      "passThreshold": 90,
+      "questions": [
+        {
+          "id": "75e34950d2fd401c-1",
+          "prompt": "“সংবাদ” বোঝাতে কোনটি প্রযোজ্য?",
+          "options": [
+            "تقرير",
+            "أخبار",
+            "عاجل",
+            "حسب المصدر"
+          ],
+          "correctIndex": 1,
+          "explanation": "সঠিক নির্বাচন “أخبار”। এর অর্থ বা কাজ “সংবাদ”।",
+          "skill": "foundation",
+          "topic": "أخبار",
+          "objective": "আগের পাঠ থেকে “أخبار” শনাক্ত করতে পারা।",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "75e34950d2fd401c-2",
+          "prompt": "“প্রতিবেদন” বোঝাতে কোনটি প্রযোজ্য?",
+          "options": [
+            "مقابلة",
+            "حسب المصدر",
+            "تقرير",
+            "أخبار"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “تقرير”। এর অর্থ বা কাজ “প্রতিবেদন”।",
+          "skill": "foundation",
+          "topic": "تقرير",
+          "objective": "আগের পাঠ থেকে “تقرير” শনাক্ত করতে পারা।",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "75e34950d2fd401c-3",
+          "prompt": "“সাক্ষাৎকার” বোঝাতে কোনটি প্রযোজ্য?",
+          "options": [
+            "عاجل",
+            "أخبار",
+            "تقرير",
+            "مقابلة"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “مقابلة”। এর অর্থ বা কাজ “সাক্ষাৎকার”।",
+          "skill": "foundation",
+          "topic": "مقابلة",
+          "objective": "আগের পাঠ থেকে “مقابلة” শনাক্ত করতে পারা।",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "75e34950d2fd401c-4",
+          "prompt": "“জরুরি” বোঝাতে কোনটি প্রযোজ্য?",
+          "options": [
+            "عاجل",
+            "حسب المصدر",
+            "تقرير",
+            "مقابلة"
+          ],
+          "correctIndex": 0,
+          "explanation": "সঠিক নির্বাচন “عاجل”। এর অর্থ বা কাজ “জরুরি”।",
+          "skill": "foundation",
+          "topic": "عاجل",
+          "objective": "আগের পাঠ থেকে “عاجل” শনাক্ত করতে পারা।",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "75e34950d2fd401c-5",
+          "prompt": "কোন রূপটি “কেন” প্রকাশ করে?",
+          "options": [
+            "متى",
+            "لماذا",
+            "لم أفهم",
+            "مثلا"
+          ],
+          "correctIndex": 1,
+          "explanation": "সঠিক নির্বাচন “لماذا”। এর অর্থ বা কাজ “কেন”।",
+          "skill": "concept",
+          "topic": "لماذا",
+          "objective": "প্রসঙ্গে “لماذا” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "75e34950d2fd401c-6",
+          "prompt": "কোন রূপটি “কখন” প্রকাশ করে?",
+          "options": [
+            "هل يمكنك التكرار",
+            "مثلا",
+            "متى",
+            "لماذا"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “متى”। এর অর্থ বা কাজ “কখন”।",
+          "skill": "concept",
+          "topic": "متى",
+          "objective": "প্রসঙ্গে “متى” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "75e34950d2fd401c-7",
+          "prompt": "কোন রূপটি “আবার বলতে পারবেন কি” প্রকাশ করে?",
+          "options": [
+            "لم أفهم",
+            "لماذا",
+            "متى",
+            "هل يمكنك التكرار"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “هل يمكنك التكرار”। এর অর্থ বা কাজ “আবার বলতে পারবেন কি”।",
+          "skill": "concept",
+          "topic": "هل يمكنك التكرار",
+          "objective": "প্রসঙ্গে “هل يمكنك التكرار” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "75e34950d2fd401c-8",
+          "prompt": "কোন রূপটি “আমি বুঝিনি” প্রকাশ করে?",
+          "options": [
+            "لم أفهم",
+            "مثلا",
+            "متى",
+            "هل يمكنك التكرار"
+          ],
+          "correctIndex": 0,
+          "explanation": "সঠিক নির্বাচন “لم أفهم”। এর অর্থ বা কাজ “আমি বুঝিনি”।",
+          "skill": "concept",
+          "topic": "لم أفهم",
+          "objective": "প্রসঙ্গে “لم أفهم” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "75e34950d2fd401c-9",
+          "prompt": "কোন রূপটি “উদাহরণস্বরূপ” প্রকাশ করে?",
+          "options": [
+            "لماذا",
+            "مثلا",
+            "هل يمكنك التكرار",
+            "لم أفهم"
+          ],
+          "correctIndex": 1,
+          "explanation": "সঠিক নির্বাচন “مثلا”। এর অর্থ বা কাজ “উদাহরণস্বরূপ”।",
+          "skill": "concept",
+          "topic": "مثلا",
+          "objective": "প্রসঙ্গে “مثلا” এর অর্থ বোঝা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "75e34950d2fd401c-10",
+          "prompt": "দেরির কারণ জানতে চান। কোনটি বেছে নেবেন?",
+          "options": [
+            "متى",
+            "لم أفهم",
+            "لماذا",
+            "مثلا"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “لماذا”। এর অর্থ বা কাজ “কেন”।",
+          "skill": "application",
+          "topic": "لماذا",
+          "objective": "পরিস্থিতি অনুযায়ী “لماذا” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "75e34950d2fd401c-11",
+          "prompt": "সভাটি কোন সময় শুরু হবে জানতে চান। কোনটি বেছে নেবেন?",
+          "options": [
+            "هل يمكنك التكرار",
+            "مثلا",
+            "لماذا",
+            "متى"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “متى”। এর অর্থ বা কাজ “কখন”।",
+          "skill": "application",
+          "topic": "متى",
+          "objective": "পরিস্থিতি অনুযায়ী “متى” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "75e34950d2fd401c-12",
+          "prompt": "কথাটি আবার বলার অনুরোধ করুন। কোনটি বেছে নেবেন?",
+          "options": [
+            "هل يمكنك التكرار",
+            "لم أفهم",
+            "لماذا",
+            "متى"
+          ],
+          "correctIndex": 0,
+          "explanation": "সঠিক নির্বাচন “هل يمكنك التكرار”। এর অর্থ বা কাজ “আবার বলতে পারবেন কি”।",
+          "skill": "application",
+          "topic": "هل يمكنك التكرار",
+          "objective": "পরিস্থিতি অনুযায়ী “هل يمكنك التكرار” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "75e34950d2fd401c-13",
+          "prompt": "আপনি বোঝেননি জানিয়ে দিন। কোনটি বেছে নেবেন?",
+          "options": [
+            "مثلا",
+            "لم أفهم",
+            "متى",
+            "هل يمكنك التكرار"
+          ],
+          "correctIndex": 1,
+          "explanation": "সঠিক নির্বাচন “لم أفهم”। এর অর্থ বা কাজ “আমি বুঝিনি”।",
+          "skill": "application",
+          "topic": "لم أفهم",
+          "objective": "পরিস্থিতি অনুযায়ী “لم أفهم” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "75e34950d2fd401c-14",
+          "prompt": "ব্যাখ্যার পর একটি নমুনা দিন। কোনটি বেছে নেবেন?",
+          "options": [
+            "لماذا",
+            "هل يمكنك التكرار",
+            "مثلا",
+            "لم أفهم"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “مثلا”। এর অর্থ বা কাজ “উদাহরণস্বরূপ”।",
+          "skill": "application",
+          "topic": "مثلا",
+          "objective": "পরিস্থিতি অনুযায়ী “مثلا” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "75e34950d2fd401c-15",
+          "prompt": "সংবাদ বুলেটিন। نشرة ___। কোনটি বেছে নেবেন?",
+          "options": [
+            "تقرير",
+            "عاجل",
+            "حسب المصدر",
+            "أخبار"
+          ],
+          "correctIndex": 3,
+          "explanation": "সঠিক নির্বাচন “أخبار”। এর অর্থ বা কাজ “সংবাদ”।",
+          "skill": "scenario",
+          "topic": "أخبار",
+          "objective": "পরিস্থিতি অনুযায়ী “أخبار” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "75e34950d2fd401c-16",
+          "prompt": "বিস্তারিত লিখিত প্রতিবেদন চাই। কোনটি বেছে নেবেন?",
+          "options": [
+            "تقرير",
+            "مقابلة",
+            "حسب المصدر",
+            "أخبار"
+          ],
+          "correctIndex": 0,
+          "explanation": "সঠিক নির্বাচন “تقرير”। এর অর্থ বা কাজ “প্রতিবেদন”।",
+          "skill": "scenario",
+          "topic": "تقرير",
+          "objective": "পরিস্থিতি অনুযায়ী “تقرير” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "75e34950d2fd401c-17",
+          "prompt": "সাংবাদিক অতিথিকে প্রশ্ন করছেন। কোনটি বেছে নেবেন?",
+          "options": [
+            "عاجل",
+            "مقابلة",
+            "أخبار",
+            "تقرير"
+          ],
+          "correctIndex": 1,
+          "explanation": "সঠিক নির্বাচন “مقابلة”। এর অর্থ বা কাজ “সাক্ষাৎকার”।",
+          "skill": "scenario",
+          "topic": "مقابلة",
+          "objective": "পরিস্থিতি অনুযায়ী “مقابلة” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "75e34950d2fd401c-18",
+          "prompt": "সদ্য আসা জরুরি খবর চিহ্নিত করুন। কোনটি বেছে নেবেন?",
+          "options": [
+            "حسب المصدر",
+            "تقرير",
+            "عاجل",
+            "مقابلة"
+          ],
+          "correctIndex": 2,
+          "explanation": "সঠিক নির্বাচন “عاجل”। এর অর্থ বা কাজ “জরুরি”।",
+          "skill": "scenario",
+          "topic": "عاجل",
+          "objective": "পরিস্থিতি অনুযায়ী “عاجل” প্রয়োগ করা।",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "75e34950d2fd401c-19",
+          "prompt": "দিকনির্দেশ বুঝতে পারেননি। ভদ্রভাবে আবার বলতে বলার জন্য কোনটি বেছে নেবেন?",
+          "options": [
+            "لم أفهم، هل يمكنك التكرار؟",
+            "فهمت كل شيء، شكرًا",
+            "متى يبدأ الاجتماع؟"
+          ],
+          "correctIndex": 0,
+          "explanation": "প্রথমে না বোঝার কথা বলা হয়েছে। এরপর পুনরাবৃত্তি সম্ভব কি না জানতে চাওয়া হয়েছে।",
+          "skill": "advanced",
+          "topic": "ব্যাখ্যা চাওয়া",
+          "objective": "নতুন প্রসঙ্গে “ব্যাখ্যা চাওয়া” প্রয়োগ করে সিদ্ধান্তের কারণ ব্যাখ্যা করা।",
+          "draft": true,
+          "difficulty": "advanced"
+        },
+        {
+          "id": "75e34950d2fd401c-20",
+          "prompt": "‘متى يبدأ الدرس؟’ প্রশ্নের যথাযথ উত্তর কোনটি?",
+          "options": [
+            "لأنني تعبت",
+            "في التاسعة",
+            "في المدرسة"
+          ],
+          "correctIndex": 1,
+          "explanation": "প্রশ্নে সময় জানতে চাওয়া হয়েছে। في التاسعة অর্থ নয়টায়।",
+          "skill": "advanced",
+          "topic": "সময় বিষয়ক প্রশ্ন",
+          "objective": "নতুন প্রসঙ্গে “সময় বিষয়ক প্রশ্ন” প্রয়োগ করে সিদ্ধান্তের কারণ ব্যাখ্যা করা।",
+          "draft": true,
+          "difficulty": "advanced"
+        }
+      ]
+    }
+  ]
+}

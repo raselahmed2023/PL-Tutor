@@ -1,0 +1,1046 @@
+{
+  "courseCode": "PL-FIN-101",
+  "quizzes": [
+    {
+      "itemKey": "m01-i06-module-1-quiz-foundations",
+      "moduleOrder": 1,
+      "itemOrder": 6,
+      "title": "Module 1 Quiz: Foundations",
+      "passThreshold": 90,
+      "questions": [
+        {
+          "id": "e06cb7586a5d1a6c-1",
+          "prompt": "Which option best matches “sales before expenses”?",
+          "options": [
+            "revenue",
+            "asset",
+            "equity",
+            "depreciation"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “revenue” is “sales before expenses”.",
+          "skill": "foundation",
+          "topic": "revenue",
+          "objective": "Recognize the prerequisite concept revenue.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "e06cb7586a5d1a6c-2",
+          "prompt": "Which option best matches “resource controlled by a business”?",
+          "options": [
+            "liability",
+            "asset",
+            "depreciation",
+            "revenue"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “asset” is “resource controlled by a business”.",
+          "skill": "foundation",
+          "topic": "asset",
+          "objective": "Recognize the prerequisite concept asset.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "e06cb7586a5d1a6c-3",
+          "prompt": "Which option best matches “present obligation of a business”?",
+          "options": [
+            "equity",
+            "revenue",
+            "liability",
+            "asset"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “liability” is “present obligation of a business”.",
+          "skill": "foundation",
+          "topic": "liability",
+          "objective": "Recognize the prerequisite concept liability.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "e06cb7586a5d1a6c-4",
+          "prompt": "Which option best matches “assets minus liabilities”?",
+          "options": [
+            "depreciation",
+            "asset",
+            "liability",
+            "equity"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “equity” is “assets minus liabilities”.",
+          "skill": "foundation",
+          "topic": "equity",
+          "objective": "Recognize the prerequisite concept equity.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "e06cb7586a5d1a6c-5",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “financial position at one date”",
+          "options": [
+            "balance sheet",
+            "income statement",
+            "gross profit",
+            "working capital"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “balance sheet” is “financial position at one date”.",
+          "skill": "concept",
+          "topic": "balance sheet",
+          "objective": "Distinguish balance sheet from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "e06cb7586a5d1a6c-6",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “revenues and expenses over a period”",
+          "options": [
+            "cash flow statement",
+            "income statement",
+            "working capital",
+            "balance sheet"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “income statement” is “revenues and expenses over a period”.",
+          "skill": "concept",
+          "topic": "income statement",
+          "objective": "Distinguish income statement from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "e06cb7586a5d1a6c-7",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “cash movements during a period”",
+          "options": [
+            "gross profit",
+            "balance sheet",
+            "cash flow statement",
+            "income statement"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “cash flow statement” is “cash movements during a period”.",
+          "skill": "concept",
+          "topic": "cash flow statement",
+          "objective": "Distinguish cash flow statement from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "e06cb7586a5d1a6c-8",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “revenue less cost of goods sold”",
+          "options": [
+            "working capital",
+            "income statement",
+            "cash flow statement",
+            "gross profit"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “gross profit” is “revenue less cost of goods sold”.",
+          "skill": "concept",
+          "topic": "gross profit",
+          "objective": "Distinguish gross profit from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "e06cb7586a5d1a6c-9",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “current assets less current liabilities”",
+          "options": [
+            "working capital",
+            "balance sheet",
+            "cash flow statement",
+            "gross profit"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “working capital” is “current assets less current liabilities”.",
+          "skill": "concept",
+          "topic": "working capital",
+          "objective": "Distinguish working capital from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "e06cb7586a5d1a6c-10",
+          "prompt": "Find assets and debts as of a particular date. Which option fits?",
+          "options": [
+            "income statement",
+            "balance sheet",
+            "gross profit",
+            "working capital"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “balance sheet” is “financial position at one date”.",
+          "skill": "application",
+          "topic": "balance sheet",
+          "objective": "Identify when to apply balance sheet in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "e06cb7586a5d1a6c-11",
+          "prompt": "Compare revenue and expenses over a reporting period. Which option fits?",
+          "options": [
+            "cash flow statement",
+            "working capital",
+            "income statement",
+            "balance sheet"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “income statement” is “revenues and expenses over a period”.",
+          "skill": "application",
+          "topic": "income statement",
+          "objective": "Identify when to apply income statement in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "e06cb7586a5d1a6c-12",
+          "prompt": "Trace actual cash receipts and payments. Which option fits?",
+          "options": [
+            "gross profit",
+            "balance sheet",
+            "income statement",
+            "cash flow statement"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “cash flow statement” is “cash movements during a period”.",
+          "skill": "application",
+          "topic": "cash flow statement",
+          "objective": "Identify when to apply cash flow statement in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "e06cb7586a5d1a6c-13",
+          "prompt": "Subtract cost of goods sold from revenue. Which option fits?",
+          "options": [
+            "gross profit",
+            "working capital",
+            "income statement",
+            "cash flow statement"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “gross profit” is “revenue less cost of goods sold”.",
+          "skill": "application",
+          "topic": "gross profit",
+          "objective": "Identify when to apply gross profit in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "e06cb7586a5d1a6c-14",
+          "prompt": "Subtract current liabilities from current assets. Which option fits?",
+          "options": [
+            "balance sheet",
+            "working capital",
+            "cash flow statement",
+            "gross profit"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “working capital” is “current assets less current liabilities”.",
+          "skill": "application",
+          "topic": "working capital",
+          "objective": "Identify when to apply working capital in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "e06cb7586a5d1a6c-15",
+          "prompt": "Record proceeds from ordinary sales before costs. Which option fits?",
+          "options": [
+            "asset",
+            "equity",
+            "revenue",
+            "depreciation"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “revenue” is “sales before expenses”.",
+          "skill": "scenario",
+          "topic": "revenue",
+          "objective": "Identify when to apply revenue in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "e06cb7586a5d1a6c-16",
+          "prompt": "Classify equipment owned by a business. Which option fits?",
+          "options": [
+            "liability",
+            "depreciation",
+            "revenue",
+            "asset"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “asset” is “resource controlled by a business”.",
+          "skill": "scenario",
+          "topic": "asset",
+          "objective": "Identify when to apply asset in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "e06cb7586a5d1a6c-17",
+          "prompt": "Classify an unpaid bank loan. Which option fits?",
+          "options": [
+            "liability",
+            "equity",
+            "revenue",
+            "asset"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “liability” is “present obligation of a business”.",
+          "skill": "scenario",
+          "topic": "liability",
+          "objective": "Identify when to apply liability in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "e06cb7586a5d1a6c-18",
+          "prompt": "Compute the owners’ residual interest after debts. Which option fits?",
+          "options": [
+            "depreciation",
+            "equity",
+            "asset",
+            "liability"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “equity” is “assets minus liabilities”.",
+          "skill": "scenario",
+          "topic": "equity",
+          "objective": "Identify when to apply equity in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "e06cb7586a5d1a6c-19",
+          "prompt": "A shop records revenue of 240 and cost of goods sold of 150. Operating expenses are 20. What is gross profit?",
+          "options": [
+            "70",
+            "110",
+            "90"
+          ],
+          "correctIndex": 2,
+          "explanation": "Subtract cost of goods sold from revenue. Operating expenses enter a later profit measure.",
+          "skill": "advanced",
+          "topic": "Gross margin",
+          "objective": "Apply Gross margin in a new situation and justify the result.",
+          "draft": true,
+          "difficulty": "advanced"
+        },
+        {
+          "id": "e06cb7586a5d1a6c-20",
+          "prompt": "A business has 120 in current assets, 45 in current liabilities and 90 in long-term debt. What is net working capital?",
+          "options": [
+            "75",
+            "−15",
+            "165"
+          ],
+          "correctIndex": 0,
+          "explanation": "Only the current amounts enter this measure. Subtract 45 from 120.",
+          "skill": "advanced",
+          "topic": "Net working capital",
+          "objective": "Apply Net working capital in a new situation and justify the result.",
+          "draft": true,
+          "difficulty": "advanced"
+        }
+      ]
+    },
+    {
+      "itemKey": "m02-i06-module-2-quiz-valuation",
+      "moduleOrder": 2,
+      "itemOrder": 6,
+      "title": "Module 2 Quiz: Valuation",
+      "passThreshold": 90,
+      "questions": [
+        {
+          "id": "39544a83998b4d7c-1",
+          "prompt": "Which option best matches “financial position at one date”?",
+          "options": [
+            "income statement",
+            "balance sheet",
+            "gross profit",
+            "working capital"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “balance sheet” is “financial position at one date”.",
+          "skill": "foundation",
+          "topic": "balance sheet",
+          "objective": "Recognize the prerequisite concept balance sheet.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "39544a83998b4d7c-2",
+          "prompt": "Which option best matches “revenues and expenses over a period”?",
+          "options": [
+            "cash flow statement",
+            "working capital",
+            "income statement",
+            "balance sheet"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “income statement” is “revenues and expenses over a period”.",
+          "skill": "foundation",
+          "topic": "income statement",
+          "objective": "Recognize the prerequisite concept income statement.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "39544a83998b4d7c-3",
+          "prompt": "Which option best matches “cash movements during a period”?",
+          "options": [
+            "gross profit",
+            "balance sheet",
+            "income statement",
+            "cash flow statement"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “cash flow statement” is “cash movements during a period”.",
+          "skill": "foundation",
+          "topic": "cash flow statement",
+          "objective": "Recognize the prerequisite concept cash flow statement.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "39544a83998b4d7c-4",
+          "prompt": "Which option best matches “revenue less cost of goods sold”?",
+          "options": [
+            "gross profit",
+            "working capital",
+            "income statement",
+            "cash flow statement"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “gross profit” is “revenue less cost of goods sold”.",
+          "skill": "foundation",
+          "topic": "gross profit",
+          "objective": "Recognize the prerequisite concept gross profit.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "39544a83998b4d7c-5",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “convert future cash flow to present value”",
+          "options": [
+            "terminal value",
+            "discounting",
+            "comparable companies",
+            "enterprise value"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “discounting” is “convert future cash flow to present value”.",
+          "skill": "concept",
+          "topic": "discounting",
+          "objective": "Distinguish discounting from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "39544a83998b4d7c-6",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “value beyond the explicit forecast horizon”",
+          "options": [
+            "DCF",
+            "enterprise value",
+            "terminal value",
+            "discounting"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “terminal value” is “value beyond the explicit forecast horizon”.",
+          "skill": "concept",
+          "topic": "terminal value",
+          "objective": "Distinguish terminal value from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "39544a83998b4d7c-7",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “valuation using discounted future cash flows”",
+          "options": [
+            "comparable companies",
+            "discounting",
+            "terminal value",
+            "DCF"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “DCF” is “valuation using discounted future cash flows”.",
+          "skill": "concept",
+          "topic": "DCF",
+          "objective": "Distinguish DCF from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "39544a83998b4d7c-8",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “benchmark against similar listed firms”",
+          "options": [
+            "comparable companies",
+            "enterprise value",
+            "terminal value",
+            "DCF"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “comparable companies” is “benchmark against similar listed firms”.",
+          "skill": "concept",
+          "topic": "comparable companies",
+          "objective": "Distinguish comparable companies from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "39544a83998b4d7c-9",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “operating business value across capital providers”",
+          "options": [
+            "discounting",
+            "enterprise value",
+            "DCF",
+            "comparable companies"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “enterprise value” is “operating business value across capital providers”.",
+          "skill": "concept",
+          "topic": "enterprise value",
+          "objective": "Distinguish enterprise value from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "39544a83998b4d7c-10",
+          "prompt": "Convert a sum due in three years to its value today. Which option fits?",
+          "options": [
+            "terminal value",
+            "comparable companies",
+            "discounting",
+            "enterprise value"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “discounting” is “convert future cash flow to present value”.",
+          "skill": "application",
+          "topic": "discounting",
+          "objective": "Identify when to apply discounting in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "39544a83998b4d7c-11",
+          "prompt": "Estimate value beyond the explicit projection horizon. Which option fits?",
+          "options": [
+            "DCF",
+            "enterprise value",
+            "discounting",
+            "terminal value"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “terminal value” is “value beyond the explicit forecast horizon”.",
+          "skill": "application",
+          "topic": "terminal value",
+          "objective": "Identify when to apply terminal value in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "39544a83998b4d7c-12",
+          "prompt": "Value a business from projected cash flows brought back to the present. Which option fits?",
+          "options": [
+            "DCF",
+            "comparable companies",
+            "discounting",
+            "terminal value"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “DCF” is “valuation using discounted future cash flows”.",
+          "skill": "application",
+          "topic": "DCF",
+          "objective": "Identify when to apply DCF in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "39544a83998b4d7c-13",
+          "prompt": "Estimate a valuation multiple from similar listed firms. Which option fits?",
+          "options": [
+            "enterprise value",
+            "comparable companies",
+            "terminal value",
+            "DCF"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “comparable companies” is “benchmark against similar listed firms”.",
+          "skill": "application",
+          "topic": "comparable companies",
+          "objective": "Identify when to apply comparable companies in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "39544a83998b4d7c-14",
+          "prompt": "A simplified valuation adds net debt to equity value. Which option fits?",
+          "options": [
+            "discounting",
+            "DCF",
+            "enterprise value",
+            "comparable companies"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “enterprise value” is “operating business value across capital providers”.",
+          "skill": "application",
+          "topic": "enterprise value",
+          "objective": "Identify when to apply enterprise value in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "39544a83998b4d7c-15",
+          "prompt": "Find assets and debts as of a particular date. Which option fits?",
+          "options": [
+            "income statement",
+            "gross profit",
+            "working capital",
+            "balance sheet"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “balance sheet” is “financial position at one date”.",
+          "skill": "scenario",
+          "topic": "balance sheet",
+          "objective": "Identify when to apply balance sheet in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "39544a83998b4d7c-16",
+          "prompt": "Compare revenue and expenses over a reporting period. Which option fits?",
+          "options": [
+            "income statement",
+            "cash flow statement",
+            "working capital",
+            "balance sheet"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “income statement” is “revenues and expenses over a period”.",
+          "skill": "scenario",
+          "topic": "income statement",
+          "objective": "Identify when to apply income statement in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "39544a83998b4d7c-17",
+          "prompt": "Trace actual cash receipts and payments. Which option fits?",
+          "options": [
+            "gross profit",
+            "cash flow statement",
+            "balance sheet",
+            "income statement"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “cash flow statement” is “cash movements during a period”.",
+          "skill": "scenario",
+          "topic": "cash flow statement",
+          "objective": "Identify when to apply cash flow statement in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "39544a83998b4d7c-18",
+          "prompt": "Subtract cost of goods sold from revenue. Which option fits?",
+          "options": [
+            "working capital",
+            "income statement",
+            "gross profit",
+            "cash flow statement"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “gross profit” is “revenue less cost of goods sold”.",
+          "skill": "scenario",
+          "topic": "gross profit",
+          "objective": "Identify when to apply gross profit in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "39544a83998b4d7c-19",
+          "prompt": "An investment pays 110 after one year and 121 after two years. At a 10% annual discount rate, what is the sum of their present values?",
+          "options": [
+            "200",
+            "210",
+            "231"
+          ],
+          "correctIndex": 0,
+          "explanation": "The first inflow discounts to 100. The second also discounts to 100 after two periods.",
+          "skill": "advanced",
+          "topic": "Discounted cash flow",
+          "objective": "Apply Discounted cash flow in a new situation and justify the result.",
+          "draft": true,
+          "difficulty": "advanced"
+        },
+        {
+          "id": "39544a83998b4d7c-20",
+          "prompt": "At 10% annual compounding, what is the present value of 121 due in two years?",
+          "options": [
+            "110",
+            "100",
+            "98"
+          ],
+          "correctIndex": 1,
+          "explanation": "Divide 121 by 1.10 squared.",
+          "skill": "advanced",
+          "topic": "Present value",
+          "objective": "Apply Present value in a new situation and justify the result.",
+          "draft": true,
+          "difficulty": "advanced"
+        }
+      ]
+    },
+    {
+      "itemKey": "m03-i06-module-3-quiz-fp-a",
+      "moduleOrder": 3,
+      "itemOrder": 6,
+      "title": "Module 3 Quiz: FP&A",
+      "passThreshold": 90,
+      "questions": [
+        {
+          "id": "472a9b25d32e4106-1",
+          "prompt": "Which option best matches “convert future cash flow to present value”?",
+          "options": [
+            "terminal value",
+            "comparable companies",
+            "enterprise value",
+            "discounting"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “discounting” is “convert future cash flow to present value”.",
+          "skill": "foundation",
+          "topic": "discounting",
+          "objective": "Recognize the prerequisite concept discounting.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "472a9b25d32e4106-2",
+          "prompt": "Which option best matches “value beyond the explicit forecast horizon”?",
+          "options": [
+            "terminal value",
+            "DCF",
+            "enterprise value",
+            "discounting"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “terminal value” is “value beyond the explicit forecast horizon”.",
+          "skill": "foundation",
+          "topic": "terminal value",
+          "objective": "Recognize the prerequisite concept terminal value.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "472a9b25d32e4106-3",
+          "prompt": "Which option best matches “valuation using discounted future cash flows”?",
+          "options": [
+            "comparable companies",
+            "DCF",
+            "discounting",
+            "terminal value"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “DCF” is “valuation using discounted future cash flows”.",
+          "skill": "foundation",
+          "topic": "DCF",
+          "objective": "Recognize the prerequisite concept DCF.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "472a9b25d32e4106-4",
+          "prompt": "Which option best matches “benchmark against similar listed firms”?",
+          "options": [
+            "enterprise value",
+            "terminal value",
+            "comparable companies",
+            "DCF"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “comparable companies” is “benchmark against similar listed firms”.",
+          "skill": "foundation",
+          "topic": "comparable companies",
+          "objective": "Recognize the prerequisite concept comparable companies.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "472a9b25d32e4106-5",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “approved financial plan”",
+          "options": [
+            "forecast",
+            "scenario analysis",
+            "sensitivity analysis",
+            "budget"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “budget” is “approved financial plan”.",
+          "skill": "concept",
+          "topic": "budget",
+          "objective": "Distinguish budget from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "472a9b25d32e4106-6",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “updated expectation of future results”",
+          "options": [
+            "forecast",
+            "variance analysis",
+            "sensitivity analysis",
+            "budget"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “forecast” is “updated expectation of future results”.",
+          "skill": "concept",
+          "topic": "forecast",
+          "objective": "Distinguish forecast from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "472a9b25d32e4106-7",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “compare actual results with a plan”",
+          "options": [
+            "scenario analysis",
+            "variance analysis",
+            "budget",
+            "forecast"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “variance analysis” is “compare actual results with a plan”.",
+          "skill": "concept",
+          "topic": "variance analysis",
+          "objective": "Distinguish variance analysis from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "472a9b25d32e4106-8",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “change multiple assumptions together”",
+          "options": [
+            "sensitivity analysis",
+            "forecast",
+            "scenario analysis",
+            "variance analysis"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “scenario analysis” is “change multiple assumptions together”.",
+          "skill": "concept",
+          "topic": "scenario analysis",
+          "objective": "Distinguish scenario analysis from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "472a9b25d32e4106-9",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “measure response to a chosen input change”",
+          "options": [
+            "budget",
+            "variance analysis",
+            "scenario analysis",
+            "sensitivity analysis"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “sensitivity analysis” is “measure response to a chosen input change”.",
+          "skill": "concept",
+          "topic": "sensitivity analysis",
+          "objective": "Distinguish sensitivity analysis from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "472a9b25d32e4106-10",
+          "prompt": "Management approves a spending plan before the year starts. Which option fits?",
+          "options": [
+            "budget",
+            "forecast",
+            "scenario analysis",
+            "sensitivity analysis"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “budget” is “approved financial plan”.",
+          "skill": "application",
+          "topic": "budget",
+          "objective": "Identify when to apply budget in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "472a9b25d32e4106-11",
+          "prompt": "After new orders arrive, the team updates its estimate for year-end sales. Which option fits?",
+          "options": [
+            "variance analysis",
+            "forecast",
+            "sensitivity analysis",
+            "budget"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “forecast” is “updated expectation of future results”.",
+          "skill": "application",
+          "topic": "forecast",
+          "objective": "Identify when to apply forecast in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "472a9b25d32e4106-12",
+          "prompt": "An analyst investigates why actual costs exceeded the plan. Which option fits?",
+          "options": [
+            "scenario analysis",
+            "budget",
+            "variance analysis",
+            "forecast"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “variance analysis” is “compare actual results with a plan”.",
+          "skill": "application",
+          "topic": "variance analysis",
+          "objective": "Identify when to apply variance analysis in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "472a9b25d32e4106-13",
+          "prompt": "Demand and pricing change together under a downside case. Which option fits?",
+          "options": [
+            "sensitivity analysis",
+            "forecast",
+            "variance analysis",
+            "scenario analysis"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “scenario analysis” is “change multiple assumptions together”.",
+          "skill": "application",
+          "topic": "scenario analysis",
+          "objective": "Identify when to apply scenario analysis in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "472a9b25d32e4106-14",
+          "prompt": "The analyst changes only unit price while holding all other inputs fixed. Which option fits?",
+          "options": [
+            "sensitivity analysis",
+            "budget",
+            "variance analysis",
+            "scenario analysis"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “sensitivity analysis” is “measure response to a chosen input change”.",
+          "skill": "application",
+          "topic": "sensitivity analysis",
+          "objective": "Identify when to apply sensitivity analysis in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "472a9b25d32e4106-15",
+          "prompt": "Convert a sum due in three years to its value today. Which option fits?",
+          "options": [
+            "terminal value",
+            "discounting",
+            "comparable companies",
+            "enterprise value"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “discounting” is “convert future cash flow to present value”.",
+          "skill": "scenario",
+          "topic": "discounting",
+          "objective": "Identify when to apply discounting in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "472a9b25d32e4106-16",
+          "prompt": "Estimate value beyond the explicit projection horizon. Which option fits?",
+          "options": [
+            "DCF",
+            "enterprise value",
+            "terminal value",
+            "discounting"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “terminal value” is “value beyond the explicit forecast horizon”.",
+          "skill": "scenario",
+          "topic": "terminal value",
+          "objective": "Identify when to apply terminal value in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "472a9b25d32e4106-17",
+          "prompt": "Value a business from projected cash flows brought back to the present. Which option fits?",
+          "options": [
+            "comparable companies",
+            "discounting",
+            "terminal value",
+            "DCF"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “DCF” is “valuation using discounted future cash flows”.",
+          "skill": "scenario",
+          "topic": "DCF",
+          "objective": "Identify when to apply DCF in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "472a9b25d32e4106-18",
+          "prompt": "Estimate a valuation multiple from similar listed firms. Which option fits?",
+          "options": [
+            "comparable companies",
+            "enterprise value",
+            "terminal value",
+            "DCF"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “comparable companies” is “benchmark against similar listed firms”.",
+          "skill": "scenario",
+          "topic": "comparable companies",
+          "objective": "Identify when to apply comparable companies in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "472a9b25d32e4106-19",
+          "prompt": "Revenue equals price times units sold. At a constant price of 15, volume rises from 80 to 90 units. By how much does revenue grow?",
+          "options": [
+            "10",
+            "1,350",
+            "150"
+          ],
+          "correctIndex": 2,
+          "explanation": "The extra ten units earn 15 each. The final total is different from the increase.",
+          "skill": "advanced",
+          "topic": "Sensitivity",
+          "objective": "Apply Sensitivity in a new situation and justify the result.",
+          "draft": true,
+          "difficulty": "advanced"
+        },
+        {
+          "id": "472a9b25d32e4106-20",
+          "prompt": "Planned costs were 200 and actual costs were 230. How far above plan were costs as a percentage of plan?",
+          "options": [
+            "15%",
+            "30%",
+            "13%"
+          ],
+          "correctIndex": 0,
+          "explanation": "The excess of 30 is divided by the planned 200.",
+          "skill": "advanced",
+          "topic": "Budget variance",
+          "objective": "Apply Budget variance in a new situation and justify the result.",
+          "draft": true,
+          "difficulty": "advanced"
+        }
+      ]
+    }
+  ]
+}

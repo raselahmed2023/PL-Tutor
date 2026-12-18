@@ -1,0 +1,221 @@
+{
+  "courseCode": "PL-N8N-201",
+  "items": [
+    {
+      "itemKey": "m01-i01-class-01-llms-capabilities-failure-modes",
+      "moduleOrder": 1,
+      "itemOrder": 1,
+      "title": "Class 01: LLMs, Capabilities & Failure Modes",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m01-i02-class-02-prompt-engineering-structured-outputs",
+      "moduleOrder": 1,
+      "itemOrder": 2,
+      "title": "Class 02: Prompt Engineering & Structured Outputs",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m01-i04-class-03-workflows-vs-ai-agents",
+      "moduleOrder": 1,
+      "itemOrder": 4,
+      "title": "Class 03: Workflows vs. AI Agents",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m01-i05-class-04-n8n-core-mechanics-debugging",
+      "moduleOrder": 1,
+      "itemOrder": 5,
+      "title": "Class 04: n8n Core Mechanics & Debugging",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m02-i01-class-05-json-data-transformation-routing",
+      "moduleOrder": 2,
+      "itemOrder": 1,
+      "title": "Class 05: JSON, Data Transformation & Routing",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m02-i02-class-06-http-rest-apis-webhooks",
+      "moduleOrder": 2,
+      "itemOrder": 2,
+      "title": "Class 06: HTTP, REST APIs & Webhooks",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m02-i04-class-07-batching-scheduling-state-control",
+      "moduleOrder": 2,
+      "itemOrder": 4,
+      "title": "Class 07: Batching, Scheduling & State Control",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m02-i05-class-08-error-handling-retries-human-gates",
+      "moduleOrder": 2,
+      "itemOrder": 5,
+      "title": "Class 08: Error Handling, Retries & Human Gates",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m03-i01-class-09-agent-architecture-execution-loops",
+      "moduleOrder": 3,
+      "itemOrder": 1,
+      "title": "Class 09: Agent Architecture & Execution Loops",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m03-i02-class-10-tool-calling-schemas-validation",
+      "moduleOrder": 3,
+      "itemOrder": 2,
+      "title": "Class 10: Tool Calling, Schemas & Validation",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m03-i04-class-11-memory-context-window-management",
+      "moduleOrder": 3,
+      "itemOrder": 4,
+      "title": "Class 11: Memory & Context Window Management",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m03-i05-class-12-production-integrations-agent-testing",
+      "moduleOrder": 3,
+      "itemOrder": 5,
+      "title": "Class 12: Production Integrations & Agent Testing",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m04-i01-class-13-document-ingestion-chunking-vector-search",
+      "moduleOrder": 4,
+      "itemOrder": 1,
+      "title": "Class 13: Document Ingestion, Chunking & Vector Search",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m04-i02-class-14-ground-truth-rag-pipelines-retrieval-eval",
+      "moduleOrder": 4,
+      "itemOrder": 2,
+      "title": "Class 14: Ground-Truth RAG Pipelines & Retrieval Eval",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m04-i04-class-15-model-context-protocol-mcp",
+      "moduleOrder": 4,
+      "itemOrder": 4,
+      "title": "Class 15: Model Context Protocol (MCP)",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m04-i05-class-16-multi-agent-systems-orchestration",
+      "moduleOrder": 4,
+      "itemOrder": 5,
+      "title": "Class 16: Multi-Agent Systems & Orchestration",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m05-i01-class-17-support-triage-sales-workflows",
+      "moduleOrder": 5,
+      "itemOrder": 1,
+      "title": "Class 17: Support, Triage & Sales Workflows",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m05-i02-class-18-web-research-extraction-enrichment",
+      "moduleOrder": 5,
+      "itemOrder": 2,
+      "title": "Class 18: Web Research, Extraction & Enrichment",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m05-i04-class-19-voice-real-time-communication-agents",
+      "moduleOrder": 5,
+      "itemOrder": 4,
+      "title": "Class 19: Voice & Real-Time Communication Agents",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m05-i05-class-20-end-to-end-business-automation-roi",
+      "moduleOrder": 5,
+      "itemOrder": 5,
+      "title": "Class 20: End-to-End Business Automation & ROI",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m06-i01-class-21-self-hosting-docker-production-config",
+      "moduleOrder": 6,
+      "itemOrder": 1,
+      "title": "Class 21: Self-Hosting, Docker & Production Config",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m06-i02-class-22-security-guardrails-prompt-defense",
+      "moduleOrder": 6,
+      "itemOrder": 2,
+      "title": "Class 22: Security, Guardrails & Prompt Defense",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m06-i03-class-23-observability-evals-cost-optimization",
+      "moduleOrder": 6,
+      "itemOrder": 3,
+      "title": "Class 23: Observability, Evals & Cost Optimization",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m06-i04-class-24-capstone-demo-portfolio-career-research-prep",
+      "moduleOrder": 6,
+      "itemOrder": 4,
+      "title": "Class 24: Capstone Demo, Portfolio & Career/Research Prep",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    }
+  ]
+}

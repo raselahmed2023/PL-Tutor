@@ -1,0 +1,1740 @@
+{
+  "courseCode": "PL-AIML-301",
+  "quizzes": [
+    {
+      "itemKey": "m01-i04-ml-foundations-checkpoint",
+      "moduleOrder": 1,
+      "itemOrder": 4,
+      "title": "ML Foundations Checkpoint",
+      "passThreshold": 90,
+      "questions": [
+        {
+          "id": "8c24d70f8462a809-1",
+          "prompt": "Which option best matches “a single number”?",
+          "options": [
+            "scalar",
+            "vector",
+            "norm",
+            "derivative"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “scalar” is “a single number”.",
+          "skill": "foundation",
+          "topic": "scalar",
+          "objective": "Recognize the prerequisite concept scalar.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "8c24d70f8462a809-2",
+          "prompt": "Which option best matches “ordered list of coordinates”?",
+          "options": [
+            "identity matrix",
+            "vector",
+            "derivative",
+            "scalar"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “vector” is “ordered list of coordinates”.",
+          "skill": "foundation",
+          "topic": "vector",
+          "objective": "Recognize the prerequisite concept vector.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "8c24d70f8462a809-3",
+          "prompt": "Which option best matches “square matrix with ones only on the diagonal and zeros elsewhere”?",
+          "options": [
+            "norm",
+            "scalar",
+            "identity matrix",
+            "vector"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “identity matrix” is “square matrix with ones only on the diagonal and zeros elsewhere”.",
+          "skill": "foundation",
+          "topic": "identity matrix",
+          "objective": "Recognize the prerequisite concept identity matrix.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "8c24d70f8462a809-4",
+          "prompt": "Which option best matches “measure of vector magnitude”?",
+          "options": [
+            "derivative",
+            "vector",
+            "identity matrix",
+            "norm"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “norm” is “measure of vector magnitude”.",
+          "skill": "foundation",
+          "topic": "norm",
+          "objective": "Recognize the prerequisite concept norm.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "8c24d70f8462a809-5",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “sum of corresponding element products”",
+          "options": [
+            "dot product",
+            "mean",
+            "matrix transpose",
+            "gradient"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “dot product” is “sum of corresponding element products”.",
+          "skill": "concept",
+          "topic": "dot product",
+          "objective": "Distinguish dot product from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "8c24d70f8462a809-6",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “sum divided by count”",
+          "options": [
+            "variance",
+            "mean",
+            "gradient",
+            "dot product"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “mean” is “sum divided by count”.",
+          "skill": "concept",
+          "topic": "mean",
+          "objective": "Distinguish mean from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "8c24d70f8462a809-7",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “average squared deviation from the mean in a population”",
+          "options": [
+            "matrix transpose",
+            "dot product",
+            "variance",
+            "mean"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “variance” is “average squared deviation from the mean in a population”.",
+          "skill": "concept",
+          "topic": "variance",
+          "objective": "Distinguish variance from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "8c24d70f8462a809-8",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “exchange rows and columns”",
+          "options": [
+            "gradient",
+            "mean",
+            "variance",
+            "matrix transpose"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “matrix transpose” is “exchange rows and columns”.",
+          "skill": "concept",
+          "topic": "matrix transpose",
+          "objective": "Distinguish matrix transpose from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "8c24d70f8462a809-9",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “vector of partial derivatives”",
+          "options": [
+            "gradient",
+            "dot product",
+            "variance",
+            "matrix transpose"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “gradient” is “vector of partial derivatives”.",
+          "skill": "concept",
+          "topic": "gradient",
+          "objective": "Distinguish gradient from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "8c24d70f8462a809-10",
+          "prompt": "Multiply corresponding entries of two equal-length vectors and sum them. Which option fits?",
+          "options": [
+            "mean",
+            "dot product",
+            "matrix transpose",
+            "gradient"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “dot product” is “sum of corresponding element products”.",
+          "skill": "application",
+          "topic": "dot product",
+          "objective": "Identify when to apply dot product in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "8c24d70f8462a809-11",
+          "prompt": "Find the balance point of four equally weighted observations. Which option fits?",
+          "options": [
+            "variance",
+            "gradient",
+            "mean",
+            "dot product"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “mean” is “sum divided by count”.",
+          "skill": "application",
+          "topic": "mean",
+          "objective": "Identify when to apply mean in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "8c24d70f8462a809-12",
+          "prompt": "Measure spread by averaging squared distances from the mean. Which option fits?",
+          "options": [
+            "matrix transpose",
+            "dot product",
+            "mean",
+            "variance"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “variance” is “average squared deviation from the mean in a population”.",
+          "skill": "application",
+          "topic": "variance",
+          "objective": "Identify when to apply variance in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "8c24d70f8462a809-13",
+          "prompt": "Swap rows and columns without changing individual values. Which option fits?",
+          "options": [
+            "matrix transpose",
+            "gradient",
+            "mean",
+            "variance"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “matrix transpose” is “exchange rows and columns”.",
+          "skill": "application",
+          "topic": "matrix transpose",
+          "objective": "Identify when to apply matrix transpose in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "8c24d70f8462a809-14",
+          "prompt": "Find the direction of steepest local increase for a differentiable surface. Which option fits?",
+          "options": [
+            "dot product",
+            "gradient",
+            "variance",
+            "matrix transpose"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “gradient” is “vector of partial derivatives”.",
+          "skill": "application",
+          "topic": "gradient",
+          "objective": "Identify when to apply gradient in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "8c24d70f8462a809-15",
+          "prompt": "A measurement is represented by a single number. Which option fits?",
+          "options": [
+            "vector",
+            "norm",
+            "scalar",
+            "derivative"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “scalar” is “a single number”.",
+          "skill": "scenario",
+          "topic": "scalar",
+          "objective": "Identify when to apply scalar in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "8c24d70f8462a809-16",
+          "prompt": "A point is represented by an ordered list of coordinates. Which option fits?",
+          "options": [
+            "identity matrix",
+            "derivative",
+            "scalar",
+            "vector"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “vector” is “ordered list of coordinates”.",
+          "skill": "scenario",
+          "topic": "vector",
+          "objective": "Identify when to apply vector in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "8c24d70f8462a809-17",
+          "prompt": "Left multiplication leaves every compatible matrix unchanged. Which option fits?",
+          "options": [
+            "identity matrix",
+            "norm",
+            "scalar",
+            "vector"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “identity matrix” is “square matrix with ones only on the diagonal and zeros elsewhere”.",
+          "skill": "scenario",
+          "topic": "identity matrix",
+          "objective": "Identify when to apply identity matrix in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "8c24d70f8462a809-18",
+          "prompt": "Measure the length of a vector. Which option fits?",
+          "options": [
+            "derivative",
+            "norm",
+            "vector",
+            "identity matrix"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “norm” is “measure of vector magnitude”.",
+          "skill": "scenario",
+          "topic": "norm",
+          "objective": "Identify when to apply norm in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "8c24d70f8462a809-19",
+          "prompt": "Values [2, 4, 6] are each increased by 10. What happens to their population variance?",
+          "options": [
+            "It increases by 10",
+            "It doubles",
+            "It stays the same"
+          ],
+          "correctIndex": 2,
+          "explanation": "The mean also rises by 10, so each difference from the mean is unchanged.",
+          "skill": "advanced",
+          "topic": "Population variance",
+          "objective": "Apply Population variance in a new situation and justify the result.",
+          "draft": true,
+          "difficulty": "advanced"
+        },
+        {
+          "id": "8c24d70f8462a809-20",
+          "prompt": "What is [2, −1] dotted with [3, 4]?",
+          "options": [
+            "2",
+            "10",
+            "−2"
+          ],
+          "correctIndex": 0,
+          "explanation": "The two products are 6 and −4.",
+          "skill": "advanced",
+          "topic": "Dot product",
+          "objective": "Apply Dot product in a new situation and justify the result.",
+          "draft": true,
+          "difficulty": "advanced"
+        }
+      ]
+    },
+    {
+      "itemKey": "m02-i05-classical-ml-checkpoint",
+      "moduleOrder": 2,
+      "itemOrder": 5,
+      "title": "Classical ML Checkpoint",
+      "passThreshold": 90,
+      "questions": [
+        {
+          "id": "41aaf64f0f409095-1",
+          "prompt": "Which option best matches “sum of corresponding element products”?",
+          "options": [
+            "mean",
+            "dot product",
+            "matrix transpose",
+            "gradient"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “dot product” is “sum of corresponding element products”.",
+          "skill": "foundation",
+          "topic": "dot product",
+          "objective": "Recognize the prerequisite concept dot product.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "41aaf64f0f409095-2",
+          "prompt": "Which option best matches “sum divided by count”?",
+          "options": [
+            "variance",
+            "gradient",
+            "mean",
+            "dot product"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “mean” is “sum divided by count”.",
+          "skill": "foundation",
+          "topic": "mean",
+          "objective": "Recognize the prerequisite concept mean.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "41aaf64f0f409095-3",
+          "prompt": "Which option best matches “average squared deviation from the mean in a population”?",
+          "options": [
+            "matrix transpose",
+            "dot product",
+            "mean",
+            "variance"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “variance” is “average squared deviation from the mean in a population”.",
+          "skill": "foundation",
+          "topic": "variance",
+          "objective": "Recognize the prerequisite concept variance.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "41aaf64f0f409095-4",
+          "prompt": "Which option best matches “exchange rows and columns”?",
+          "options": [
+            "matrix transpose",
+            "gradient",
+            "mean",
+            "variance"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “matrix transpose” is “exchange rows and columns”.",
+          "skill": "foundation",
+          "topic": "matrix transpose",
+          "objective": "Recognize the prerequisite concept matrix transpose.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "41aaf64f0f409095-5",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “branch on feature tests”",
+          "options": [
+            "random forest",
+            "decision tree",
+            "k-means",
+            "logistic regression"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “decision tree” is “branch on feature tests”.",
+          "skill": "concept",
+          "topic": "decision tree",
+          "objective": "Distinguish decision tree from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "41aaf64f0f409095-6",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “aggregate randomized decision trees”",
+          "options": [
+            "k-nearest neighbors",
+            "logistic regression",
+            "random forest",
+            "decision tree"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “random forest” is “aggregate randomized decision trees”.",
+          "skill": "concept",
+          "topic": "random forest",
+          "objective": "Distinguish random forest from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "41aaf64f0f409095-7",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “predict from nearby examples”",
+          "options": [
+            "k-means",
+            "decision tree",
+            "random forest",
+            "k-nearest neighbors"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “k-nearest neighbors” is “predict from nearby examples”.",
+          "skill": "concept",
+          "topic": "k-nearest neighbors",
+          "objective": "Distinguish k-nearest neighbors from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "41aaf64f0f409095-8",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “assign points to nearest centroids”",
+          "options": [
+            "k-means",
+            "logistic regression",
+            "random forest",
+            "k-nearest neighbors"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “k-means” is “assign points to nearest centroids”.",
+          "skill": "concept",
+          "topic": "k-means",
+          "objective": "Distinguish k-means from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "41aaf64f0f409095-9",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “model binary probability via a sigmoid”",
+          "options": [
+            "decision tree",
+            "logistic regression",
+            "k-nearest neighbors",
+            "k-means"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “logistic regression” is “model binary probability via a sigmoid”.",
+          "skill": "concept",
+          "topic": "logistic regression",
+          "objective": "Distinguish logistic regression from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "41aaf64f0f409095-10",
+          "prompt": "One model branches on age and then income. Which option fits?",
+          "options": [
+            "random forest",
+            "k-means",
+            "decision tree",
+            "logistic regression"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “decision tree” is “branch on feature tests”.",
+          "skill": "application",
+          "topic": "decision tree",
+          "objective": "Identify when to apply decision tree in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "41aaf64f0f409095-11",
+          "prompt": "Many randomized trees vote on a class. Which option fits?",
+          "options": [
+            "k-nearest neighbors",
+            "logistic regression",
+            "decision tree",
+            "random forest"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “random forest” is “aggregate randomized decision trees”.",
+          "skill": "application",
+          "topic": "random forest",
+          "objective": "Identify when to apply random forest in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "41aaf64f0f409095-12",
+          "prompt": "Three nearby labeled observations vote on a new point. Which option fits?",
+          "options": [
+            "k-nearest neighbors",
+            "k-means",
+            "decision tree",
+            "random forest"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “k-nearest neighbors” is “predict from nearby examples”.",
+          "skill": "application",
+          "topic": "k-nearest neighbors",
+          "objective": "Identify when to apply k-nearest neighbors in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "41aaf64f0f409095-13",
+          "prompt": "Unlabeled points are grouped around repeatedly updated centroids. Which option fits?",
+          "options": [
+            "logistic regression",
+            "k-means",
+            "random forest",
+            "k-nearest neighbors"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “k-means” is “assign points to nearest centroids”.",
+          "skill": "application",
+          "topic": "k-means",
+          "objective": "Identify when to apply k-means in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "41aaf64f0f409095-14",
+          "prompt": "A linear score passes through a sigmoid to estimate a binary probability. Which option fits?",
+          "options": [
+            "decision tree",
+            "k-nearest neighbors",
+            "logistic regression",
+            "k-means"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “logistic regression” is “model binary probability via a sigmoid”.",
+          "skill": "application",
+          "topic": "logistic regression",
+          "objective": "Identify when to apply logistic regression in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "41aaf64f0f409095-15",
+          "prompt": "Multiply corresponding entries of two equal-length vectors and sum them. Which option fits?",
+          "options": [
+            "mean",
+            "matrix transpose",
+            "gradient",
+            "dot product"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “dot product” is “sum of corresponding element products”.",
+          "skill": "scenario",
+          "topic": "dot product",
+          "objective": "Identify when to apply dot product in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "41aaf64f0f409095-16",
+          "prompt": "Find the balance point of four equally weighted observations. Which option fits?",
+          "options": [
+            "mean",
+            "variance",
+            "gradient",
+            "dot product"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “mean” is “sum divided by count”.",
+          "skill": "scenario",
+          "topic": "mean",
+          "objective": "Identify when to apply mean in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "41aaf64f0f409095-17",
+          "prompt": "Measure spread by averaging squared distances from the mean. Which option fits?",
+          "options": [
+            "matrix transpose",
+            "variance",
+            "dot product",
+            "mean"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “variance” is “average squared deviation from the mean in a population”.",
+          "skill": "scenario",
+          "topic": "variance",
+          "objective": "Identify when to apply variance in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "41aaf64f0f409095-18",
+          "prompt": "Swap rows and columns without changing individual values. Which option fits?",
+          "options": [
+            "gradient",
+            "mean",
+            "matrix transpose",
+            "variance"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “matrix transpose” is “exchange rows and columns”.",
+          "skill": "scenario",
+          "topic": "matrix transpose",
+          "objective": "Identify when to apply matrix transpose in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "41aaf64f0f409095-19",
+          "prompt": "A one-dimensional cluster contains 2, 5 and 8. What is its updated center under the standard squared-distance objective?",
+          "options": [
+            "3",
+            "15",
+            "5"
+          ],
+          "correctIndex": 2,
+          "explanation": "The centroid is the arithmetic mean of these values, or 15 divided by three.",
+          "skill": "advanced",
+          "topic": "Clustering",
+          "objective": "Apply Clustering in a new situation and justify the result.",
+          "draft": true,
+          "difficulty": "advanced"
+        },
+        {
+          "id": "41aaf64f0f409095-20",
+          "prompt": "Five equally weighted neighbors have labels A, B, B, A, B. Which class wins a majority vote?",
+          "options": [
+            "B",
+            "A",
+            "Neither"
+          ],
+          "correctIndex": 0,
+          "explanation": "B appears three times and A twice.",
+          "skill": "advanced",
+          "topic": "Nearest-neighbor voting",
+          "objective": "Apply Nearest-neighbor voting in a new situation and justify the result.",
+          "draft": true,
+          "difficulty": "advanced"
+        }
+      ]
+    },
+    {
+      "itemKey": "m03-i04-mlops-checkpoint",
+      "moduleOrder": 3,
+      "itemOrder": 4,
+      "title": "MLOps Checkpoint",
+      "passThreshold": 90,
+      "questions": [
+        {
+          "id": "8c618ca068cfe335-1",
+          "prompt": "Which option best matches “branch on feature tests”?",
+          "options": [
+            "decision tree",
+            "random forest",
+            "k-means",
+            "logistic regression"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “decision tree” is “branch on feature tests”.",
+          "skill": "foundation",
+          "topic": "decision tree",
+          "objective": "Recognize the prerequisite concept decision tree.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "8c618ca068cfe335-2",
+          "prompt": "Which option best matches “aggregate randomized decision trees”?",
+          "options": [
+            "k-nearest neighbors",
+            "random forest",
+            "logistic regression",
+            "decision tree"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “random forest” is “aggregate randomized decision trees”.",
+          "skill": "foundation",
+          "topic": "random forest",
+          "objective": "Recognize the prerequisite concept random forest.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "8c618ca068cfe335-3",
+          "prompt": "Which option best matches “predict from nearby examples”?",
+          "options": [
+            "k-means",
+            "decision tree",
+            "k-nearest neighbors",
+            "random forest"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “k-nearest neighbors” is “predict from nearby examples”.",
+          "skill": "foundation",
+          "topic": "k-nearest neighbors",
+          "objective": "Recognize the prerequisite concept k-nearest neighbors.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "8c618ca068cfe335-4",
+          "prompt": "Which option best matches “assign points to nearest centroids”?",
+          "options": [
+            "logistic regression",
+            "random forest",
+            "k-nearest neighbors",
+            "k-means"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “k-means” is “assign points to nearest centroids”.",
+          "skill": "foundation",
+          "topic": "k-means",
+          "objective": "Recognize the prerequisite concept k-means.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "8c618ca068cfe335-5",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “store versioned trained artifacts”",
+          "options": [
+            "model registry",
+            "data drift",
+            "shadow deployment",
+            "training-serving skew"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “model registry” is “store versioned trained artifacts”.",
+          "skill": "concept",
+          "topic": "model registry",
+          "objective": "Distinguish model registry from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "8c618ca068cfe335-6",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “change in input distribution”",
+          "options": [
+            "feature store",
+            "data drift",
+            "training-serving skew",
+            "model registry"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “data drift” is “change in input distribution”.",
+          "skill": "concept",
+          "topic": "data drift",
+          "objective": "Distinguish data drift from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "8c618ca068cfe335-7",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “share computed inputs across training and serving”",
+          "options": [
+            "shadow deployment",
+            "model registry",
+            "feature store",
+            "data drift"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “feature store” is “share computed inputs across training and serving”.",
+          "skill": "concept",
+          "topic": "feature store",
+          "objective": "Distinguish feature store from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "8c618ca068cfe335-8",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “run a candidate without serving its answers”",
+          "options": [
+            "training-serving skew",
+            "data drift",
+            "feature store",
+            "shadow deployment"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “shadow deployment” is “run a candidate without serving its answers”.",
+          "skill": "concept",
+          "topic": "shadow deployment",
+          "objective": "Distinguish shadow deployment from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "8c618ca068cfe335-9",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “different transformations offline and online”",
+          "options": [
+            "training-serving skew",
+            "model registry",
+            "feature store",
+            "shadow deployment"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “training-serving skew” is “different transformations offline and online”.",
+          "skill": "concept",
+          "topic": "training-serving skew",
+          "objective": "Distinguish training-serving skew from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "8c618ca068cfe335-10",
+          "prompt": "A team needs an approved version history of trained artifacts. Which option fits?",
+          "options": [
+            "data drift",
+            "model registry",
+            "shadow deployment",
+            "training-serving skew"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “model registry” is “store versioned trained artifacts”.",
+          "skill": "application",
+          "topic": "model registry",
+          "objective": "Identify when to apply model registry in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "8c618ca068cfe335-11",
+          "prompt": "The incoming age distribution shifts over a year. Which option fits?",
+          "options": [
+            "feature store",
+            "training-serving skew",
+            "data drift",
+            "model registry"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “data drift” is “change in input distribution”.",
+          "skill": "application",
+          "topic": "data drift",
+          "objective": "Identify when to apply data drift in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "8c618ca068cfe335-12",
+          "prompt": "Teams share named, reusable signals for training and prediction. Which option fits?",
+          "options": [
+            "shadow deployment",
+            "model registry",
+            "data drift",
+            "feature store"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “feature store” is “share computed inputs across training and serving”.",
+          "skill": "application",
+          "topic": "feature store",
+          "objective": "Identify when to apply feature store in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "8c618ca068cfe335-13",
+          "prompt": "A candidate receives copied traffic but never answers customers. Which option fits?",
+          "options": [
+            "shadow deployment",
+            "training-serving skew",
+            "data drift",
+            "feature store"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “shadow deployment” is “run a candidate without serving its answers”.",
+          "skill": "application",
+          "topic": "shadow deployment",
+          "objective": "Identify when to apply shadow deployment in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "8c618ca068cfe335-14",
+          "prompt": "Training uses kilometers while serving uses miles. Which option fits?",
+          "options": [
+            "model registry",
+            "training-serving skew",
+            "feature store",
+            "shadow deployment"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “training-serving skew” is “different transformations offline and online”.",
+          "skill": "application",
+          "topic": "training-serving skew",
+          "objective": "Identify when to apply training-serving skew in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "8c618ca068cfe335-15",
+          "prompt": "One model branches on age and then income. Which option fits?",
+          "options": [
+            "random forest",
+            "k-means",
+            "decision tree",
+            "logistic regression"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “decision tree” is “branch on feature tests”.",
+          "skill": "scenario",
+          "topic": "decision tree",
+          "objective": "Identify when to apply decision tree in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "8c618ca068cfe335-16",
+          "prompt": "Many randomized trees vote on a class. Which option fits?",
+          "options": [
+            "k-nearest neighbors",
+            "logistic regression",
+            "decision tree",
+            "random forest"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “random forest” is “aggregate randomized decision trees”.",
+          "skill": "scenario",
+          "topic": "random forest",
+          "objective": "Identify when to apply random forest in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "8c618ca068cfe335-17",
+          "prompt": "Three nearby labeled observations vote on a new point. Which option fits?",
+          "options": [
+            "k-nearest neighbors",
+            "k-means",
+            "decision tree",
+            "random forest"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “k-nearest neighbors” is “predict from nearby examples”.",
+          "skill": "scenario",
+          "topic": "k-nearest neighbors",
+          "objective": "Identify when to apply k-nearest neighbors in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "8c618ca068cfe335-18",
+          "prompt": "Unlabeled points are grouped around repeatedly updated centroids. Which option fits?",
+          "options": [
+            "logistic regression",
+            "k-means",
+            "random forest",
+            "k-nearest neighbors"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “k-means” is “assign points to nearest centroids”.",
+          "skill": "scenario",
+          "topic": "k-means",
+          "objective": "Identify when to apply k-means in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "8c618ca068cfe335-19",
+          "prompt": "Training normalizes age in years. A new service passes age in months to the unchanged transform. Which repair restores the original feature meaning?",
+          "options": [
+            "Multiply years by 12 during training only",
+            "Change the displayed prediction label",
+            "Convert months to years before normalization"
+          ],
+          "correctIndex": 2,
+          "explanation": "The input must have the same units at both stages. A display change cannot repair a numerical mismatch.",
+          "skill": "advanced",
+          "topic": "Pipeline parity",
+          "objective": "Apply Pipeline parity in a new situation and justify the result.",
+          "draft": true,
+          "difficulty": "advanced"
+        },
+        {
+          "id": "8c618ca068cfe335-20",
+          "prompt": "A candidate mirrors 500 requests and live users receive the old model’s replies. How many candidate replies reach those users?",
+          "options": [
+            "0",
+            "250",
+            "500"
+          ],
+          "correctIndex": 0,
+          "explanation": "Mirroring evaluates the candidate without serving its answers.",
+          "skill": "advanced",
+          "topic": "Shadow evaluation",
+          "objective": "Apply Shadow evaluation in a new situation and justify the result.",
+          "draft": true,
+          "difficulty": "advanced"
+        }
+      ]
+    },
+    {
+      "itemKey": "m04-i04-research-methods-checkpoint",
+      "moduleOrder": 4,
+      "itemOrder": 4,
+      "title": "Research Methods Checkpoint",
+      "passThreshold": 90,
+      "questions": [
+        {
+          "id": "58624cae63b5b4a6-1",
+          "prompt": "Which option best matches “store versioned trained artifacts”?",
+          "options": [
+            "model registry",
+            "data drift",
+            "shadow deployment",
+            "training-serving skew"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “model registry” is “store versioned trained artifacts”.",
+          "skill": "foundation",
+          "topic": "model registry",
+          "objective": "Recognize the prerequisite concept model registry.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "58624cae63b5b4a6-2",
+          "prompt": "Which option best matches “change in input distribution”?",
+          "options": [
+            "feature store",
+            "data drift",
+            "training-serving skew",
+            "model registry"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “data drift” is “change in input distribution”.",
+          "skill": "foundation",
+          "topic": "data drift",
+          "objective": "Recognize the prerequisite concept data drift.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "58624cae63b5b4a6-3",
+          "prompt": "Which option best matches “share computed inputs across training and serving”?",
+          "options": [
+            "shadow deployment",
+            "model registry",
+            "feature store",
+            "data drift"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “feature store” is “share computed inputs across training and serving”.",
+          "skill": "foundation",
+          "topic": "feature store",
+          "objective": "Recognize the prerequisite concept feature store.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "58624cae63b5b4a6-4",
+          "prompt": "Which option best matches “run a candidate without serving its answers”?",
+          "options": [
+            "training-serving skew",
+            "data drift",
+            "feature store",
+            "shadow deployment"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “shadow deployment” is “run a candidate without serving its answers”.",
+          "skill": "foundation",
+          "topic": "shadow deployment",
+          "objective": "Recognize the prerequisite concept shadow deployment.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "58624cae63b5b4a6-5",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “default claim tested against evidence”",
+          "options": [
+            "null hypothesis",
+            "confounder",
+            "citation",
+            "abstract"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “null hypothesis” is “default claim tested against evidence”.",
+          "skill": "concept",
+          "topic": "null hypothesis",
+          "objective": "Distinguish null hypothesis from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "58624cae63b5b4a6-6",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “common cause of exposure and outcome”",
+          "options": [
+            "replication",
+            "confounder",
+            "abstract",
+            "null hypothesis"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “confounder” is “common cause of exposure and outcome”.",
+          "skill": "concept",
+          "topic": "confounder",
+          "objective": "Distinguish confounder from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "58624cae63b5b4a6-7",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “repeat a study with new observations”",
+          "options": [
+            "citation",
+            "null hypothesis",
+            "replication",
+            "confounder"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “replication” is “repeat a study with new observations”.",
+          "skill": "concept",
+          "topic": "replication",
+          "objective": "Distinguish replication from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "58624cae63b5b4a6-8",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “attribute a claim to its source”",
+          "options": [
+            "abstract",
+            "confounder",
+            "replication",
+            "citation"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “citation” is “attribute a claim to its source”.",
+          "skill": "concept",
+          "topic": "citation",
+          "objective": "Distinguish citation from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "58624cae63b5b4a6-9",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “brief summary of the study”",
+          "options": [
+            "abstract",
+            "null hypothesis",
+            "replication",
+            "citation"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “abstract” is “brief summary of the study”.",
+          "skill": "concept",
+          "topic": "abstract",
+          "objective": "Distinguish abstract from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "58624cae63b5b4a6-10",
+          "prompt": "The starting assumption is that two methods perform equally. Which option fits?",
+          "options": [
+            "confounder",
+            "null hypothesis",
+            "citation",
+            "abstract"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “null hypothesis” is “default claim tested against evidence”.",
+          "skill": "application",
+          "topic": "null hypothesis",
+          "objective": "Identify when to apply null hypothesis in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "58624cae63b5b4a6-11",
+          "prompt": "Age affects both group membership and the measured outcome. Which option fits?",
+          "options": [
+            "replication",
+            "abstract",
+            "confounder",
+            "null hypothesis"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “confounder” is “common cause of exposure and outcome”.",
+          "skill": "application",
+          "topic": "confounder",
+          "objective": "Identify when to apply confounder in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "58624cae63b5b4a6-12",
+          "prompt": "A second lab repeats a study with fresh observations. Which option fits?",
+          "options": [
+            "citation",
+            "null hypothesis",
+            "confounder",
+            "replication"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “replication” is “repeat a study with new observations”.",
+          "skill": "application",
+          "topic": "replication",
+          "objective": "Identify when to apply replication in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "58624cae63b5b4a6-13",
+          "prompt": "A paper identifies the source of a borrowed claim. Which option fits?",
+          "options": [
+            "citation",
+            "abstract",
+            "confounder",
+            "replication"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “citation” is “attribute a claim to its source”.",
+          "skill": "application",
+          "topic": "citation",
+          "objective": "Identify when to apply citation in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "58624cae63b5b4a6-14",
+          "prompt": "A short opening section summarizes the question, method and results. Which option fits?",
+          "options": [
+            "null hypothesis",
+            "abstract",
+            "replication",
+            "citation"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “abstract” is “brief summary of the study”.",
+          "skill": "application",
+          "topic": "abstract",
+          "objective": "Identify when to apply abstract in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "58624cae63b5b4a6-15",
+          "prompt": "A team needs an approved version history of trained artifacts. Which option fits?",
+          "options": [
+            "data drift",
+            "shadow deployment",
+            "model registry",
+            "training-serving skew"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “model registry” is “store versioned trained artifacts”.",
+          "skill": "scenario",
+          "topic": "model registry",
+          "objective": "Identify when to apply model registry in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "58624cae63b5b4a6-16",
+          "prompt": "The incoming age distribution shifts over a year. Which option fits?",
+          "options": [
+            "feature store",
+            "training-serving skew",
+            "model registry",
+            "data drift"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “data drift” is “change in input distribution”.",
+          "skill": "scenario",
+          "topic": "data drift",
+          "objective": "Identify when to apply data drift in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "58624cae63b5b4a6-17",
+          "prompt": "Teams share named, reusable signals for training and prediction. Which option fits?",
+          "options": [
+            "feature store",
+            "shadow deployment",
+            "model registry",
+            "data drift"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “feature store” is “share computed inputs across training and serving”.",
+          "skill": "scenario",
+          "topic": "feature store",
+          "objective": "Identify when to apply feature store in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "58624cae63b5b4a6-18",
+          "prompt": "A candidate receives copied traffic but never answers customers. Which option fits?",
+          "options": [
+            "training-serving skew",
+            "shadow deployment",
+            "data drift",
+            "feature store"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “shadow deployment” is “run a candidate without serving its answers”.",
+          "skill": "scenario",
+          "topic": "shadow deployment",
+          "objective": "Identify when to apply shadow deployment in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "58624cae63b5b4a6-19",
+          "prompt": "A study compares two classes using different tutors and different textbooks. Which follow-up best isolates the textbook effect?",
+          "options": [
+            "Keep each tutor paired with only one book",
+            "Randomly assign books within each tutor's class",
+            "Double both class sizes without changing the pairings"
+          ],
+          "correctIndex": 1,
+          "explanation": "Exposing each tutor's learners to both book conditions separates the textbook comparison from tutor identity.",
+          "skill": "advanced",
+          "topic": "Research design",
+          "objective": "Apply Research design in a new situation and justify the result.",
+          "draft": true,
+          "difficulty": "advanced"
+        },
+        {
+          "id": "58624cae63b5b4a6-20",
+          "prompt": "At a prespecified significance level of .01, what decision follows from p = .03?",
+          "options": [
+            "Reject the null",
+            "Prove the null",
+            "Fail to reject the null"
+          ],
+          "correctIndex": 2,
+          "explanation": "The p-value exceeds .01, which leaves insufficient evidence to reject.",
+          "skill": "advanced",
+          "topic": "Significance decisions",
+          "objective": "Apply Significance decisions in a new situation and justify the result.",
+          "draft": true,
+          "difficulty": "advanced"
+        }
+      ]
+    },
+    {
+      "itemKey": "m05-i03-generative-ai-vectorless-rag-elective-checkpoint",
+      "moduleOrder": 5,
+      "itemOrder": 3,
+      "title": "Generative AI & Vectorless RAG Elective checkpoint",
+      "passThreshold": 90,
+      "questions": [
+        {
+          "id": "ce7cf0ff78b206f1-1",
+          "prompt": "Which option best matches “the fraction of all known relevant passages returned by a search”?",
+          "options": [
+            "Retrieval precision",
+            "Reference answer",
+            "Retrieval recall",
+            "Regression suite"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “Retrieval recall” is “the fraction of all known relevant passages returned by a search”.",
+          "skill": "foundation",
+          "topic": "Retrieval recall",
+          "objective": "Recognize the prerequisite concept Retrieval recall.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "ce7cf0ff78b206f1-2",
+          "prompt": "Which option best matches “the fraction of returned passages judged relevant”?",
+          "options": [
+            "Latency budget",
+            "Regression suite",
+            "Retrieval recall",
+            "Retrieval precision"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “Retrieval precision” is “the fraction of returned passages judged relevant”.",
+          "skill": "foundation",
+          "topic": "Retrieval precision",
+          "objective": "Recognize the prerequisite concept Retrieval precision.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "ce7cf0ff78b206f1-3",
+          "prompt": "Which option best matches “the time allowance for completing a request or one processing stage”?",
+          "options": [
+            "Latency budget",
+            "Reference answer",
+            "Retrieval recall",
+            "Retrieval precision"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “Latency budget” is “the time allowance for completing a request or one processing stage”.",
+          "skill": "foundation",
+          "topic": "Latency budget",
+          "objective": "Recognize the prerequisite concept Latency budget.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "ce7cf0ff78b206f1-4",
+          "prompt": "Which option best matches “a reviewed response used as a comparison point when scoring outputs”?",
+          "options": [
+            "Regression suite",
+            "Reference answer",
+            "Retrieval precision",
+            "Latency budget"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “Reference answer” is “a reviewed response used as a comparison point when scoring outputs”.",
+          "skill": "foundation",
+          "topic": "Reference answer",
+          "objective": "Recognize the prerequisite concept Reference answer.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "ce7cf0ff78b206f1-5",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “rank passages according to the query terms they contain and how informative those terms are”",
+          "options": [
+            "Reranking",
+            "Abstention",
+            "Lexical retrieval",
+            "Human escalation"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “Lexical retrieval” is “rank passages according to the query terms they contain and how informative those terms are”.",
+          "skill": "concept",
+          "topic": "Lexical retrieval",
+          "objective": "Distinguish Lexical retrieval from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "ce7cf0ff78b206f1-6",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “apply a second relevance scorer to reorder a small set of candidate passages”",
+          "options": [
+            "Groundedness check",
+            "Human escalation",
+            "Lexical retrieval",
+            "Reranking"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “Reranking” is “apply a second relevance scorer to reorder a small set of candidate passages”.",
+          "skill": "concept",
+          "topic": "Reranking",
+          "objective": "Distinguish Reranking from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "ce7cf0ff78b206f1-7",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “test whether the supplied evidence supports the claims in a generated answer”",
+          "options": [
+            "Groundedness check",
+            "Abstention",
+            "Lexical retrieval",
+            "Reranking"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “Groundedness check” is “test whether the supplied evidence supports the claims in a generated answer”.",
+          "skill": "concept",
+          "topic": "Groundedness check",
+          "objective": "Distinguish Groundedness check from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "ce7cf0ff78b206f1-8",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “withhold an answer when the available evidence is insufficient”",
+          "options": [
+            "Human escalation",
+            "Abstention",
+            "Reranking",
+            "Groundedness check"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “Abstention” is “withhold an answer when the available evidence is insufficient”.",
+          "skill": "concept",
+          "topic": "Abstention",
+          "objective": "Distinguish Abstention from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "ce7cf0ff78b206f1-9",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “send an unresolved case to an authorized reviewer for a decision”",
+          "options": [
+            "Lexical retrieval",
+            "Groundedness check",
+            "Human escalation",
+            "Abstention"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “Human escalation” is “send an unresolved case to an authorized reviewer for a decision”.",
+          "skill": "concept",
+          "topic": "Human escalation",
+          "objective": "Distinguish Human escalation from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "ce7cf0ff78b206f1-10",
+          "prompt": "A parts catalog uses exact alphanumeric identifiers, and the team cannot maintain an embedding index. Which approach can rank documents by matches to those identifiers?",
+          "options": [
+            "Reranking",
+            "Abstention",
+            "Human escalation",
+            "Lexical retrieval"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “Lexical retrieval” is “rank passages according to the query terms they contain and how informative those terms are”.",
+          "skill": "application",
+          "topic": "Lexical retrieval",
+          "objective": "Identify when to apply Lexical retrieval in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "ce7cf0ff78b206f1-11",
+          "prompt": "The correct paragraph is usually among the first 30 results but rarely among the three sent to the model. Which step can improve their order without expanding the prompt?",
+          "options": [
+            "Reranking",
+            "Groundedness check",
+            "Human escalation",
+            "Lexical retrieval"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “Reranking” is “apply a second relevance scorer to reorder a small set of candidate passages”.",
+          "skill": "application",
+          "topic": "Reranking",
+          "objective": "Identify when to apply Reranking in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "ce7cf0ff78b206f1-12",
+          "prompt": "An answer states that refunds take five days. Reviewers must determine whether any cited paragraph supports that number. Which evaluation should they run?",
+          "options": [
+            "Abstention",
+            "Groundedness check",
+            "Lexical retrieval",
+            "Reranking"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “Groundedness check” is “test whether the supplied evidence supports the claims in a generated answer”.",
+          "skill": "application",
+          "topic": "Groundedness check",
+          "objective": "Identify when to apply Groundedness check in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "ce7cf0ff78b206f1-13",
+          "prompt": "No passage establishes the requested deadline. The product rule says to acknowledge that the documents do not establish a date and stop. Which response strategy fits?",
+          "options": [
+            "Human escalation",
+            "Reranking",
+            "Abstention",
+            "Groundedness check"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “Abstention” is “withhold an answer when the available evidence is insufficient”.",
+          "skill": "application",
+          "topic": "Abstention",
+          "objective": "Identify when to apply Abstention in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "ce7cf0ff78b206f1-14",
+          "prompt": "Two current policy documents contradict each other. The workflow must open a case for a specialist with both passages attached. Which action is required?",
+          "options": [
+            "Lexical retrieval",
+            "Groundedness check",
+            "Abstention",
+            "Human escalation"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “Human escalation” is “send an unresolved case to an authorized reviewer for a decision”.",
+          "skill": "application",
+          "topic": "Human escalation",
+          "objective": "Identify when to apply Human escalation in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "ce7cf0ff78b206f1-15",
+          "prompt": "A reviewer identifies eight relevant sections in a handbook. The search returns six of them. Which measure is 6 divided by 8?",
+          "options": [
+            "Retrieval recall",
+            "Retrieval precision",
+            "Reference answer",
+            "Regression suite"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “Retrieval recall” is “the fraction of all known relevant passages returned by a search”.",
+          "skill": "scenario",
+          "topic": "Retrieval recall",
+          "objective": "Identify when to apply Retrieval recall in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "ce7cf0ff78b206f1-16",
+          "prompt": "A search returns ten paragraphs, and a reviewer judges seven useful. Which measure is 70%?",
+          "options": [
+            "Latency budget",
+            "Retrieval precision",
+            "Regression suite",
+            "Retrieval recall"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “Retrieval precision” is “the fraction of returned passages judged relevant”.",
+          "skill": "scenario",
+          "topic": "Retrieval precision",
+          "objective": "Identify when to apply Retrieval precision in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "ce7cf0ff78b206f1-17",
+          "prompt": "A service promises a two-second response. The team assigns 400 milliseconds to search and the rest to generation and delivery. What does the 400-millisecond figure represent?",
+          "options": [
+            "Reference answer",
+            "Retrieval recall",
+            "Latency budget",
+            "Retrieval precision"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “Latency budget” is “the time allowance for completing a request or one processing stage”.",
+          "skill": "scenario",
+          "topic": "Latency budget",
+          "objective": "Identify when to apply Latency budget in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "ce7cf0ff78b206f1-18",
+          "prompt": "An editor writes the expected response for each question before testing a new prompt. What is each reviewed response called?",
+          "options": [
+            "Regression suite",
+            "Retrieval precision",
+            "Latency budget",
+            "Reference answer"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “Reference answer” is “a reviewed response used as a comparison point when scoring outputs”.",
+          "skill": "scenario",
+          "topic": "Reference answer",
+          "objective": "Identify when to apply Reference answer in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "ce7cf0ff78b206f1-19",
+          "prompt": "Of 100 evaluation questions, 80 receive the correct source passage. The model answers 75% of those correctly and gets every remaining question wrong. What is end-to-end accuracy?",
+          "options": [
+            "75%",
+            "80%",
+            "60%"
+          ],
+          "correctIndex": 2,
+          "explanation": "The model succeeds on 0.75 × 80 = 60 questions. The end-to-end score includes all 100 questions, including those that lacked the correct source.",
+          "skill": "advanced",
+          "topic": "End-to-end answer accuracy",
+          "objective": "Apply End-to-end answer accuracy in a new situation and justify the result.",
+          "draft": true,
+          "difficulty": "advanced"
+        },
+        {
+          "id": "ce7cf0ff78b206f1-20",
+          "prompt": "An evaluation uses 200 questions. Search costs $0.002 per question. Generation costs $0.018 per answered question, and the system answers 150. What is the total cost?",
+          "options": [
+            "$3.10",
+            "$3.00",
+            "$4.00"
+          ],
+          "correctIndex": 0,
+          "explanation": "All 200 searches cost $0.40. The 150 generated responses cost $2.70, giving a total of $3.10.",
+          "skill": "advanced",
+          "topic": "Evaluation cost",
+          "objective": "Apply Evaluation cost in a new situation and justify the result.",
+          "draft": true,
+          "difficulty": "advanced"
+        }
+      ]
+    }
+  ]
+}

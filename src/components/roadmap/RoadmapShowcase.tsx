@@ -659,11 +659,11 @@ export function RoadmapShowcase({
       <section
         className={styles.showcaseSection}
         aria-labelledby="what-you-get-title"
-        aria-label="WHAT YOU GET — Built to get you job-ready"
+        aria-label="WHAT YOU GET — Built for structured mastery"
       >
         <header className={styles.showcaseHeader}>
           <p className={styles.eyebrow}>WHAT YOU GET</p>
-          <h2 id="what-you-get-title">Built to get you job-ready</h2>
+          <h2 id="what-you-get-title">Built for structured mastery</h2>
         </header>
         <div className={styles.benefitGrid}>
           <article className={styles.benefitCard}>
@@ -674,7 +674,7 @@ export function RoadmapShowcase({
               </strong>
             </div>
             <p className={styles.benefitText}>
-              ~2 hours structured classes unlocking at 9:00 PM with recordings/resources always available.
+              Focused daily classes unlocking at 9:00 PM with curated videos, reading guides, and practice.
             </p>
           </article>
           <article className={styles.benefitCard}>
@@ -745,6 +745,17 @@ export function RoadmapShowcase({
         eyebrow={resolvedConfig.roadmapEyebrow ?? "CURRICULUM ROADMAP"}
         heading={resolvedConfig.roadmapHeading}
       />
+
+      <footer className={styles.contributeBar}>
+        <a
+          href={`https://github.com/raselahmed2023/PL-Tutor/tree/main/content/courses/${encodeURIComponent(roadmap.course.slug)}`}
+          target="_blank"
+          rel="noopener noreferrer"
+          className={styles.contributeLink}
+        >
+          Suggest a better video or improve this roadmap on GitHub →
+        </a>
+      </footer>
     </div>
   );
 }

@@ -1,0 +1,167 @@
+{
+  "courseCode": "PL-CSF-101",
+  "items": [
+    {
+      "itemKey": "m01-i01-week-01-c-programming-basic-syntax-variables-data-types-operator",
+      "moduleOrder": 1,
+      "itemOrder": 1,
+      "title": "Week 01: C Programming Basic Syntax, Variables, Data Types, Operators, Conditional Statement and Loop",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m01-i03-week-02-recap-conditional-statements-loop-and-array",
+      "moduleOrder": 1,
+      "itemOrder": 3,
+      "title": "Week 02: Recap (Conditional Statements, Loop) and Array",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m01-i04-week-03-array-and-string-operations",
+      "moduleOrder": 1,
+      "itemOrder": 4,
+      "title": "Week 03: Array and String operations",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m01-i06-week-04-nested-loop-recap-function-pointer",
+      "moduleOrder": 1,
+      "itemOrder": 6,
+      "title": "Week 04: Nested loop recap, Function & Pointer",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m01-i07-week-05-2d-array-and-recursion",
+      "moduleOrder": 1,
+      "itemOrder": 7,
+      "title": "Week 05: 2D array and Recursion",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m02-i01-week-01-introduction-to-cpp-dynamic-memory-allocation",
+      "moduleOrder": 2,
+      "itemOrder": 1,
+      "title": "Week 01: Introduction to C++, Dynamic Memory Allocation",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m02-i02-week-02-string-class-objects",
+      "moduleOrder": 2,
+      "itemOrder": 2,
+      "title": "Week 02: String, Class & Objects",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m03-i01-week-01-complexity-vector-binary-search",
+      "moduleOrder": 3,
+      "itemOrder": 1,
+      "title": "Week 01: Complexity, Vector & Binary Search",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m03-i03-week-02-singly-linked-list",
+      "moduleOrder": 3,
+      "itemOrder": 3,
+      "title": "Week 02: Singly Linked List",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m03-i04-week-03-stl-list-linked-list-problem-solving-midterm",
+      "moduleOrder": 3,
+      "itemOrder": 4,
+      "title": "Week 03: STL List, Linked List Problem Solving & Midterm",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m04-i01-week-04-stack-queue",
+      "moduleOrder": 4,
+      "itemOrder": 1,
+      "title": "Week 04: Stack & Queue",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m04-i03-week-05-binary-tree",
+      "moduleOrder": 4,
+      "itemOrder": 3,
+      "title": "Week 05: Binary Tree",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m04-i04-week-06-bst-heap-stl",
+      "moduleOrder": 4,
+      "itemOrder": 4,
+      "title": "Week 06: BST, Heap & STL",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m05-i01-week-01-graph-representation-traversal",
+      "moduleOrder": 5,
+      "itemOrder": 1,
+      "title": "Week 01: Graph Representation & Traversal",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m05-i03-week-02-cycle-detection-dijkstra",
+      "moduleOrder": 5,
+      "itemOrder": 3,
+      "title": "Week 02: Cycle Detection & Dijkstra",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m05-i04-week-03-bellman-ford-floyd-warshall-algorithm-dsu",
+      "moduleOrder": 5,
+      "itemOrder": 4,
+      "title": "Week 03: Bellman-Ford, Floyd-Warshall Algorithm & DSU",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m05-i06-week-04-dynamic-programming-0-1-knapsack",
+      "moduleOrder": 5,
+      "itemOrder": 6,
+      "title": "Week 04: Dynamic Programming, 0-1 Knapsack",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m06-i01-bonus-week-knapsack-variation-merge-sort-lcs-mst",
+      "moduleOrder": 6,
+      "itemOrder": 1,
+      "title": "Bonus Week: Knapsack Variation, Merge Sort, LCS, MST",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    }
+  ]
+}

@@ -1,0 +1,383 @@
+{
+  "courseCode": "PL-AISD-402",
+  "items": [
+    {
+      "itemKey": "m01-i01-class-01-ai-vs-regular-system-design-tokens-bpe-qkv-recap",
+      "moduleOrder": 1,
+      "itemOrder": 1,
+      "title": "Class 01: AI vs. Regular System Design, Tokens, BPE & QKV Recap",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m01-i02-class-02-inference-engines-vllm-sglang-tensorrt-llm-tgi-llama-cp",
+      "moduleOrder": 1,
+      "itemOrder": 2,
+      "title": "Class 02: Inference Engines — vLLM, SGLang, TensorRT-LLM, TGI, llama.cpp, GGUF & Ollama",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m01-i03-class-03-ai-hardware-inference-metrics-gpu-hbm-tpu-lpu-sram-ttft",
+      "moduleOrder": 1,
+      "itemOrder": 3,
+      "title": "Class 03: AI Hardware & Inference Metrics — GPU HBM, TPU, LPU SRAM, TTFT, TPS, TPOT & Token Billing",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m02-i01-class-04-compute-bound-prefill-vs-memory-bound-decode-chunked-pr",
+      "moduleOrder": 2,
+      "itemOrder": 1,
+      "title": "Class 04: Compute-Bound Prefill vs. Memory-Bound Decode & Chunked Prefill",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m02-i02-class-05-prefill-decode-disaggregation-nvlink-infiniband-rdma-pa",
+      "moduleOrder": 2,
+      "itemOrder": 2,
+      "title": "Class 05: Prefill-Decode Disaggregation, NVLink/InfiniBand/RDMA & Parallelism",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m02-i03-class-06-auto-scaling-warm-pools-capacity-planning",
+      "moduleOrder": 2,
+      "itemOrder": 3,
+      "title": "Class 06: Auto-Scaling, Warm Pools & Capacity Planning",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m03-i01-class-07-back-of-the-envelope-token-gpu-cost-estimation",
+      "moduleOrder": 3,
+      "itemOrder": 1,
+      "title": "Class 07: Back-of-the-Envelope Token, GPU & Cost Estimation",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m03-i02-class-08-llm-load-balancing-least-outstanding-tokens-prefix-awar",
+      "moduleOrder": 3,
+      "itemOrder": 2,
+      "title": "Class 08: LLM Load Balancing — Least Outstanding Tokens, Prefix-Aware Routing & Sticky Sessions",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m04-i01-class-09-kv-cache-pagedattention-kv-cache-compression",
+      "moduleOrder": 4,
+      "itemOrder": 1,
+      "title": "Class 09: KV Cache, PagedAttention & KV Cache Compression",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m04-i02-class-10-prompt-cache-semantic-cache-embedding-cache",
+      "moduleOrder": 4,
+      "itemOrder": 2,
+      "title": "Class 10: Prompt Cache, Semantic Cache & Embedding Cache",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m04-i03-class-11-llm-routing-rule-classifier-embedding-llm-as-router-cas",
+      "moduleOrder": 4,
+      "itemOrder": 3,
+      "title": "Class 11: LLM Routing — Rule, Classifier, Embedding, LLM-as-Router & Cascade",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m05-i01-class-12-vector-databases-cosine-dot-product-ann-hnsw-ivf-pq-dis",
+      "moduleOrder": 5,
+      "itemOrder": 1,
+      "title": "Class 12: Vector Databases, Cosine/Dot Product, ANN, HNSW, IVF+PQ, DiskANN & ScaNN",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m05-i02-class-13-embedding-pipelines-model-selection-matryoshka-embeddin",
+      "moduleOrder": 5,
+      "itemOrder": 2,
+      "title": "Class 13: Embedding Pipelines, Model Selection & Matryoshka Embeddings",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m06-i01-class-14-document-parsing-ocr-tables-chunking-contextual-retriev",
+      "moduleOrder": 6,
+      "itemOrder": 1,
+      "title": "Class 14: Document Parsing, OCR, Tables, Chunking & Contextual Retrieval",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m06-i02-class-15-hybrid-search-bm25-vector-rrf-hyde-query-rewriting-rera",
+      "moduleOrder": 6,
+      "itemOrder": 2,
+      "title": "Class 15: Hybrid Search (BM25 + Vector/RRF), HyDE, Query Rewriting, Rerankers & ColBERT",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m06-i03-class-16-agentic-rag-graphrag-vectorless-rag-retrieval-routing",
+      "moduleOrder": 6,
+      "itemOrder": 3,
+      "title": "Class 16: Agentic RAG, GraphRAG, Vectorless RAG & Retrieval Routing",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m06-i04-class-17-context-window-management-context-rot-lost-in-the-middl",
+      "moduleOrder": 6,
+      "itemOrder": 4,
+      "title": "Class 17: Context Window Management — Context Rot, Lost in the Middle, RoPE Decay & Compaction",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m07-i01-class-18-streaming-sse-done-vs-websockets-long-lb-timeouts",
+      "moduleOrder": 7,
+      "itemOrder": 1,
+      "title": "Class 18: Streaming — SSE [DONE] vs WebSockets & Long LB Timeouts",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m07-i02-class-19-async-job-queues-kafka-vs-sqs-rabbitmq",
+      "moduleOrder": 7,
+      "itemOrder": 2,
+      "title": "Class 19: Async Job Queues — Kafka vs SQS/RabbitMQ",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m07-i03-class-20-multi-dimensional-rate-limiting-ai-gateway-architecture",
+      "moduleOrder": 7,
+      "itemOrder": 3,
+      "title": "Class 20: Multi-Dimensional Rate Limiting & AI Gateway Architecture",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m08-i01-class-21-agent-foundations-ai-orchestration-vs-agents-loop-graph",
+      "moduleOrder": 8,
+      "itemOrder": 1,
+      "title": "Class 21: Agent Foundations, AI Orchestration vs Agents, Loop & Graph Engineering",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m08-i02-class-22-react-plan-and-execute-reflection-deep-research-compute",
+      "moduleOrder": 8,
+      "itemOrder": 2,
+      "title": "Class 22: ReAct, Plan-and-Execute, Reflection, Deep Research & Computer-Use Agents",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m08-i03-class-23-tool-calling-mcp-agent-skills-structured-output",
+      "moduleOrder": 8,
+      "itemOrder": 3,
+      "title": "Class 23: Tool Calling, MCP, Agent Skills & Structured Output",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m08-i04-class-24-4-layer-agent-memory-stack-write-read-update-forget",
+      "moduleOrder": 8,
+      "itemOrder": 4,
+      "title": "Class 24: 4-Layer Agent Memory Stack — Write, Read, Update & Forget",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m09-i01-class-25-multi-agent-principles-roles-orchestration-patterns",
+      "moduleOrder": 9,
+      "itemOrder": 1,
+      "title": "Class 25: Multi-Agent Principles, Roles & Orchestration Patterns",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m09-i02-class-26-ai-subagents-a2a-agent2agent-protocol",
+      "moduleOrder": 9,
+      "itemOrder": 2,
+      "title": "Class 26: AI SubAgents & A2A Agent2Agent Protocol",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m10-i01-class-27-multimodal-systems-token-costs",
+      "moduleOrder": 10,
+      "itemOrder": 1,
+      "title": "Class 27: Multimodal Systems & Token Costs",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m10-i02-class-28-edge-ai-on-device-inference",
+      "moduleOrder": 10,
+      "itemOrder": 2,
+      "title": "Class 28: Edge AI & On-Device Inference",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m10-i03-class-29-real-time-voice-ai-architecture-latency-turn-taking",
+      "moduleOrder": 10,
+      "itemOrder": 3,
+      "title": "Class 29: Real-Time Voice AI Architecture, Latency & Turn-Taking",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m10-i04-class-30-voice-telephony-spoken-prompts-ssml-voice-scaling",
+      "moduleOrder": 10,
+      "itemOrder": 4,
+      "title": "Class 30: Voice Telephony, Spoken Prompts, SSML & Voice Scaling",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m11-i01-class-31-guardrails-prompt-injection-dual-llm-pattern",
+      "moduleOrder": 11,
+      "itemOrder": 1,
+      "title": "Class 31: Guardrails, Prompt Injection & Dual-LLM Pattern",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m11-i02-class-32-data-poisoning-ai-red-teaming-llm-watermarking",
+      "moduleOrder": 11,
+      "itemOrder": 2,
+      "title": "Class 32: Data Poisoning, AI Red Teaming & LLM Watermarking",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m12-i01-class-33-privacy-compliance-gdpr-hipaa-eu-ai-act-dpdp-pii-redact",
+      "moduleOrder": 12,
+      "itemOrder": 1,
+      "title": "Class 33: Privacy & Compliance — GDPR, HIPAA, EU AI Act, DPDP, PII Redaction & Data Residency",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m12-i02-class-34-audit-logs-multi-tenant-isolation",
+      "moduleOrder": 12,
+      "itemOrder": 2,
+      "title": "Class 34: Audit Logs & Multi-Tenant Isolation",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m13-i01-class-35-ai-observability-opentelemetry-traces-spans-platforms",
+      "moduleOrder": 13,
+      "itemOrder": 1,
+      "title": "Class 35: AI Observability — OpenTelemetry Traces, Spans & Platforms",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m13-i02-class-36-evals-llm-as-a-judge-bias-mitigation-rag-triad-agent-ev",
+      "moduleOrder": 13,
+      "itemOrder": 2,
+      "title": "Class 36: Evals — LLM-as-a-Judge, Bias Mitigation, RAG Triad & Agent Evaluation",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m13-i03-class-37-prompt-management-dspy-fault-tolerance",
+      "moduleOrder": 13,
+      "itemOrder": 3,
+      "title": "Class 37: Prompt Management, DSPy & Fault Tolerance",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m14-i01-class-38-cost-optimization-levers-rag-vs-fine-tuning-lora-qlora",
+      "moduleOrder": 14,
+      "itemOrder": 1,
+      "title": "Class 38: Cost Optimization Levers, RAG vs. Fine-Tuning, LoRA/QLoRA & Registry",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m14-i02-class-39-inference-optimization-quantization-batching-speculativ",
+      "moduleOrder": 14,
+      "itemOrder": 2,
+      "title": "Class 39: Inference Optimization — Quantization, Batching, Speculative Decoding & LRMs",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m14-i03-class-40-architecture-level-optimization-flash-attention-moe-dis",
+      "moduleOrder": 14,
+      "itemOrder": 3,
+      "title": "Class 40: Architecture-Level Optimization — Flash Attention, MoE, Distillation & GQA",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m15-i01-class-41-the-8-step-ai-system-design-interview-framework",
+      "moduleOrder": 15,
+      "itemOrder": 1,
+      "title": "Class 41: The 8-Step AI System Design Interview Framework",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m15-i02-class-42-real-world-case-studies-claude-code-cursor-10k-call-voi",
+      "moduleOrder": 15,
+      "itemOrder": 2,
+      "title": "Class 42: Real-World Case Studies — Claude Code, Cursor & 10k-Call Voice Agent + Top 12 Scenarios",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    }
+  ]
+}

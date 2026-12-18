@@ -1,0 +1,77 @@
+{
+  "courseCode": "PL-DSA-101",
+  "items": [
+    {
+      "itemKey": "m01-i01-class-01-arrays-two-pointers-sliding-windows",
+      "moduleOrder": 1,
+      "itemOrder": 1,
+      "title": "Class 01: Arrays, Two Pointers & Sliding Windows",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m01-i02-conceptual-deep-dive-visualizing-complexity-trade-offs",
+      "moduleOrder": 1,
+      "itemOrder": 2,
+      "title": "Conceptual Deep Dive: Visualizing Complexity Trade-offs",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m02-i01-class-02-stacks-queues-monotonic-patterns",
+      "moduleOrder": 2,
+      "itemOrder": 1,
+      "title": "Class 02: Stacks, Queues & Monotonic Patterns",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m02-i02-class-03-linked-lists-in-place-reversal",
+      "moduleOrder": 2,
+      "itemOrder": 2,
+      "title": "Class 03: Linked Lists & In-Place Reversal",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m03-i01-class-04-binary-trees-bsts-traversals",
+      "moduleOrder": 3,
+      "itemOrder": 1,
+      "title": "Class 04: Binary Trees, BSTs & Traversals",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m03-i02-class-05-graph-bfs-dfs-topological-sort",
+      "moduleOrder": 3,
+      "itemOrder": 2,
+      "title": "Class 05: Graph BFS, DFS & Topological Sort",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m04-i01-class-06-dynamic-programming-patterns",
+      "moduleOrder": 4,
+      "itemOrder": 1,
+      "title": "Class 06: Dynamic Programming Patterns",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m04-i02-class-07-greedy-backtracking-interview-synthesis",
+      "moduleOrder": 4,
+      "itemOrder": 2,
+      "title": "Class 07: Greedy, Backtracking & Interview Synthesis",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    }
+  ]
+}

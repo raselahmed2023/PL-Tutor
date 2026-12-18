@@ -1,0 +1,77 @@
+{
+  "courseCode": "PL-BI-201",
+  "items": [
+    {
+      "itemKey": "m01-i01-class-01-dimensional-modeling-star-schema-fact-dimension-tables",
+      "moduleOrder": 1,
+      "itemOrder": 1,
+      "title": "Class 01: Dimensional Modeling, Star Schema & Fact/Dimension Tables",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m01-i03-class-02-sql-for-business-intelligence-analytical-queries",
+      "moduleOrder": 1,
+      "itemOrder": 3,
+      "title": "Class 02: SQL for Business Intelligence & Analytical Queries",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m02-i01-class-03-etl-vs-elt-pipelines-incremental-loads-data-quality",
+      "moduleOrder": 2,
+      "itemOrder": 1,
+      "title": "Class 03: ETL vs. ELT Pipelines, Incremental Loads & Data Quality",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m02-i03-class-04-kpi-frameworks-metric-trees-semantic-layers",
+      "moduleOrder": 2,
+      "itemOrder": 3,
+      "title": "Class 04: KPI Frameworks, Metric Trees & Semantic Layers",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m03-i01-class-05-power-query-m-transformations-bi-data-modeling",
+      "moduleOrder": 3,
+      "itemOrder": 1,
+      "title": "Class 05: Power Query M Transformations & BI Data Modeling",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m03-i03-class-06-dax-measures-calculate-time-intelligence",
+      "moduleOrder": 3,
+      "itemOrder": 3,
+      "title": "Class 06: DAX Measures, CALCULATE & Time Intelligence",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m04-i01-class-07-tableau-looker-interactive-dashboards",
+      "moduleOrder": 4,
+      "itemOrder": 1,
+      "title": "Class 07: Tableau & Looker Interactive Dashboards",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m04-i03-class-08-executive-reporting-narrative-decks-bi-case-defense",
+      "moduleOrder": 4,
+      "itemOrder": 3,
+      "title": "Class 08: Executive Reporting, Narrative Decks & BI Case Defense",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    }
+  ]
+}

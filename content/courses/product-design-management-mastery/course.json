@@ -1,0 +1,1098 @@
+{
+  "schemaVersion": 1,
+  "code": "PL-PDM-201",
+  "slug": "product-design-management-mastery",
+  "category": "Business",
+  "title": "Product Design & Management Mastery",
+  "summary": "Dual-track product mastery from user discovery, IA, usability testing, and product metrics into Product Management (PRDs, RICE, A/B testing, GTM) or Product Design (Figma auto-layout, design tokens, WCAG, handoff).",
+  "language": "English",
+  "totalHours": 48,
+  "isPublished": false,
+  "hasDualTrack": true,
+  "maxPlaybackSpeed": 2,
+  "dripHourLocal": 21,
+  "enabledPlugins": [
+    "excalidraw"
+  ],
+  "roadmapMetadata": {
+    "difficulty": "intermediate",
+    "tracks": [
+      "product_management",
+      "product_design"
+    ],
+    "video_sourcing_policy": "quality-first-hi-en-bn"
+  },
+  "missions": [
+    {
+      "title": "Mission 01: Shared Product Foundation",
+      "trackKey": "shared",
+      "isBonusReward": false
+    },
+    {
+      "title": "Track A: Product Management (Strategy & GTM)",
+      "trackKey": "product_management",
+      "isBonusReward": false
+    },
+    {
+      "title": "Track B: Product Design (UI & Design Systems)",
+      "trackKey": "product_design",
+      "isBonusReward": false
+    },
+    {
+      "title": "Finale: Product Launch Capstone & Career Prep",
+      "trackKey": "shared",
+      "isBonusReward": false
+    }
+  ],
+  "modules": [
+    {
+      "orderIndex": 1,
+      "title": "Discovery, User Research & Information Architecture",
+      "mission": "Mission 01: Shared Product Foundation",
+      "isCareerPrep": false,
+      "learningObjectives": [
+        "Conduct unbiased discovery interviews and frame Jobs to Be Done",
+        "Structure sitemaps, task flows, and edge-state wireframes"
+      ],
+      "items": [
+        {
+          "key": "m01-i01-class-01-user-research-empathy-problem-discovery",
+          "orderIndex": 1,
+          "itemType": "class",
+          "title": "Class 01: User Research, Empathy & Problem Discovery",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "User interview planning and avoiding leading questions",
+            "Jobs to Be Done (JTBD) framing",
+            "Empathy mapping from behavioral observations",
+            "Contextual inquiry and workflow shadowing",
+            "Opportunity solution trees and problem framing",
+            "Synthesizing qualitative research themes"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 01: User Research, Empathy & Problem Discovery establishes why User interview planning and avoiding leading questions and Jobs to Be Done (JTBD) framing matter in real professional work.",
+            "practicalConnection": "Teams waste months building polished solutions to unvalidated problems when discovery starts with feature ideas instead of user friction.",
+            "applications": [
+              "User interview planning and avoiding leading questions in production or applied projects",
+              "Jobs to Be Done (JTBD) framing in production or applied projects",
+              "Empathy mapping from behavioral observations in production or applied projects"
+            ],
+            "outcome": "You can apply User interview planning and avoiding leading questions in a real project and defend your trade-offs."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m01-i02-homework-01-discovery-interview-opportunity-synthesis",
+          "orderIndex": 2,
+          "itemType": "assignment",
+          "title": "Homework 01: Discovery Interview & Opportunity Synthesis",
+          "targetDurationMinutes": 30,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Run three structured problem-discovery interviews for a realistic workflow problem, synthesize a JTBD statement, an empathy map, and an opportunity solution tree.",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "Run three structured problem-discovery interviews for a realistic workflow problem, synthesize a JTBD statement, an empathy map, and an opportunity solution tree.",
+            "rubric": [
+              {
+                "criterion": "Unbiased interview evidence",
+                "points": 34
+              },
+              {
+                "criterion": "JTBD and problem framing",
+                "points": 33
+              },
+              {
+                "criterion": "Actionable opportunity tree",
+                "points": 33
+              }
+            ]
+          }
+        },
+        {
+          "key": "m01-i03-class-02-information-architecture-user-flows-wireframing",
+          "orderIndex": 3,
+          "itemType": "class",
+          "title": "Class 02: Information Architecture, User Flows & Wireframing",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Open and closed card sorting",
+            "Sitemaps and navigation taxonomy",
+            "Tree testing for findability validation",
+            "Task flows and happy-path branching",
+            "Low-fidelity wireframing for layout clarity",
+            "Edge-state design: empty, loading, error, and denied states"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 02: Information Architecture, User Flows & Wireframing establishes why Open and closed card sorting and Sitemaps and navigation taxonomy matter in real professional work.",
+            "practicalConnection": "Clear information architecture ensures users locate critical workflows without guessing internal team terminology.",
+            "applications": [
+              "Open and closed card sorting in production or applied projects",
+              "Sitemaps and navigation taxonomy in production or applied projects",
+              "Tree testing for findability validation in production or applied projects"
+            ],
+            "outcome": "You can apply Open and closed card sorting in a real project and defend your trade-offs."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m01-i04-homework-02-sitemap-user-flow-edge-state-wireframes",
+          "orderIndex": 4,
+          "itemType": "assignment",
+          "title": "Homework 02: Sitemap, User Flow & Edge-State Wireframes",
+          "targetDurationMinutes": 30,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Create a validated navigation sitemap, end-to-end task flow, and low-fidelity wireframes covering empty, loading, and error states for your product concept.",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "Create a validated navigation sitemap, end-to-end task flow, and low-fidelity wireframes covering empty, loading, and error states for your product concept.",
+            "rubric": [
+              {
+                "criterion": "IA and taxonomy clarity",
+                "points": 34
+              },
+              {
+                "criterion": "Complete flow logic",
+                "points": 33
+              },
+              {
+                "criterion": "Edge-state wireframe coverage",
+                "points": 33
+              }
+            ]
+          }
+        },
+        {
+          "key": "m01-i05-discovery-user-research-information-architecture-checkpoint",
+          "orderIndex": 5,
+          "itemType": "quiz",
+          "title": "Discovery, User Research & Information Architecture checkpoint",
+          "targetDurationMinutes": 20,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        }
+      ]
+    },
+    {
+      "orderIndex": 2,
+      "title": "Usability Testing & Product Metrics",
+      "mission": "Mission 01: Shared Product Foundation",
+      "isCareerPrep": false,
+      "learningObjectives": [
+        "Plan moderated usability tests and score issue severity",
+        "Instrument funnels, activation milestones, and retention cohorts"
+      ],
+      "items": [
+        {
+          "key": "m02-i01-class-03-usability-testing-qualitative-validation",
+          "orderIndex": 1,
+          "itemType": "class",
+          "title": "Class 03: Usability Testing & Qualitative Validation",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Moderated usability test facilitation",
+            "Think-aloud protocol and non-leading prompts",
+            "Writing realistic scenario task scripts",
+            "Nielsen heuristic evaluation audits",
+            "Task completion rate and time-on-task",
+            "Severity scoring and prioritized fix plans"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 03: Usability Testing & Qualitative Validation establishes why Moderated usability test facilitation and Think-aloud protocol and non-leading prompts matter in real professional work.",
+            "practicalConnection": "Observing five target users struggle through real tasks exposes navigation and copy blind spots faster than internal debate.",
+            "applications": [
+              "Moderated usability test facilitation in production or applied projects",
+              "Think-aloud protocol and non-leading prompts in production or applied projects",
+              "Writing realistic scenario task scripts in production or applied projects"
+            ],
+            "outcome": "You can apply Moderated usability test facilitation in a real project and defend your trade-offs."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m02-i02-homework-03-usability-test-script-heuristic-audit",
+          "orderIndex": 2,
+          "itemType": "assignment",
+          "title": "Homework 03: Usability Test Script & Heuristic Audit",
+          "targetDurationMinutes": 30,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Write a five-task usability test protocol, conduct a heuristic evaluation on an interactive flow, and rank findings with severity scores and fixes.",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "Write a five-task usability test protocol, conduct a heuristic evaluation on an interactive flow, and rank findings with severity scores and fixes.",
+            "rubric": [
+              {
+                "criterion": "Unbiased task script",
+                "points": 34
+              },
+              {
+                "criterion": "Heuristic rigor",
+                "points": 33
+              },
+              {
+                "criterion": "Prioritized remediation plan",
+                "points": 33
+              }
+            ]
+          }
+        },
+        {
+          "key": "m02-i03-class-04-core-product-metrics-funnels-activation",
+          "orderIndex": 3,
+          "itemType": "class",
+          "title": "Class 04: Core Product Metrics, Funnels & Activation",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "AARRR pirate metrics funnel structure",
+            "Defining core activation events and time-to-value",
+            "Week-by-week retention cohort tables",
+            "DAU/MAU stickiness and engagement loops",
+            "Spotting vanity metrics vs actionable signals",
+            "Product analytics event instrumentation schemas"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 04: Core Product Metrics, Funnels & Activation establishes why AARRR pirate metrics funnel structure and Defining core activation events and time-to-value matter in real professional work.",
+            "practicalConnection": "Shared metric definitions align design improvements and PM roadmap bets around measurable activation and retention gains.",
+            "applications": [
+              "AARRR pirate metrics funnel structure in production or applied projects",
+              "Defining core activation events and time-to-value in production or applied projects",
+              "Week-by-week retention cohort tables in production or applied projects"
+            ],
+            "outcome": "You can apply AARRR pirate metrics funnel structure in a real project and defend your trade-offs."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m02-i04-homework-04-product-funnel-event-instrumentation-spec",
+          "orderIndex": 4,
+          "itemType": "assignment",
+          "title": "Homework 04: Product Funnel & Event Instrumentation Spec",
+          "targetDurationMinutes": 30,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Define an AARRR funnel, activation event criteria, retention cohort metric, and typed event tracking spec for your core user journey.",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "Define an AARRR funnel, activation event criteria, retention cohort metric, and typed event tracking spec for your core user journey.",
+            "rubric": [
+              {
+                "criterion": "Metric precision",
+                "points": 34
+              },
+              {
+                "criterion": "Vanity metric avoidance",
+                "points": 33
+              },
+              {
+                "criterion": "Clean event schema",
+                "points": 33
+              }
+            ]
+          }
+        },
+        {
+          "key": "m02-i05-project-01-discovery-wireframes-usability-audit-dossier",
+          "orderIndex": 5,
+          "itemType": "project",
+          "title": "Project 01: Discovery, Wireframes & Usability Audit Dossier",
+          "targetDurationMinutes": 90,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Compile your research synthesis, information architecture, edge-state wireframes, usability test findings, and activation metric baseline into a single product discovery dossier.",
+          "pluginData": null,
+          "assignment": {
+            "type": "module_project",
+            "prompt": "Compile your research synthesis, information architecture, edge-state wireframes, usability test findings, and activation metric baseline into a single product discovery dossier.",
+            "rubric": [
+              {
+                "criterion": "Research-to-IA traceability",
+                "points": 34
+              },
+              {
+                "criterion": "Usability validation depth",
+                "points": 33
+              },
+              {
+                "criterion": "Metric clarity and coherence",
+                "points": 33
+              }
+            ]
+          }
+        },
+        {
+          "key": "m02-i06-usability-testing-product-metrics-checkpoint",
+          "orderIndex": 6,
+          "itemType": "quiz",
+          "title": "Usability Testing & Product Metrics checkpoint",
+          "targetDurationMinutes": 20,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        }
+      ]
+    },
+    {
+      "orderIndex": 3,
+      "title": "Product Strategy, PRDs & Prioritization",
+      "mission": "Track A: Product Management (Strategy & GTM)",
+      "isCareerPrep": false,
+      "learningObjectives": [
+        "Author clear PRDs with explicit non-goals and acceptance criteria",
+        "Apply RICE, Kano, and opportunity sizing to roadmap decisions"
+      ],
+      "items": [
+        {
+          "key": "m03-i01-class-05-prds-product-specs-outcome-driven-roadmapping",
+          "orderIndex": 1,
+          "itemType": "class",
+          "title": "Class 05: PRDs, Product Specs & Outcome-Driven Roadmapping",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "PRD structure: problem, evidence, goals, and metrics",
+            "Scoping explicit non-goals to stop feature creep",
+            "Writing testable acceptance criteria and edge rules",
+            "Now-Next-Later outcome roadmapping",
+            "Cross-team dependency mapping and sequencing",
+            "Decision trade-off logs for engineering alignment"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 05: PRDs, Product Specs & Outcome-Driven Roadmapping establishes why PRD structure: problem, evidence, goals, and metrics and Scoping explicit non-goals to stop feature creep matter in real professional work.",
+            "practicalConnection": "Crisp PRDs align engineering and design on what success looks like and what is intentionally deferred.",
+            "applications": [
+              "PRD structure: problem, evidence, goals, and metrics in production or applied projects",
+              "Scoping explicit non-goals to stop feature creep in production or applied projects",
+              "Writing testable acceptance criteria and edge rules in production or applied projects"
+            ],
+            "outcome": "You can apply PRD structure: problem, evidence, goals, and metrics in a real project and defend your trade-offs."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m03-i02-homework-05-one-page-prd-now-next-later-roadmap",
+          "orderIndex": 2,
+          "itemType": "assignment",
+          "title": "Homework 05: One-Page PRD & Now-Next-Later Roadmap",
+          "targetDurationMinutes": 30,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Draft a complete PRD with quantified goals, explicit non-goals, testable acceptance criteria, and a Now-Next-Later outcome roadmap.",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "Draft a complete PRD with quantified goals, explicit non-goals, testable acceptance criteria, and a Now-Next-Later outcome roadmap.",
+            "rubric": [
+              {
+                "criterion": "Problem and goal clarity",
+                "points": 34
+              },
+              {
+                "criterion": "Disciplined non-goals",
+                "points": 33
+              },
+              {
+                "criterion": "Testable acceptance criteria",
+                "points": 33
+              }
+            ]
+          }
+        },
+        {
+          "key": "m03-i03-class-06-prioritization-frameworks-rice-kano-opportunity-sizing",
+          "orderIndex": 3,
+          "itemType": "class",
+          "title": "Class 06: Prioritization Frameworks — RICE, Kano & Opportunity Sizing",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "RICE scoring: reach, impact, confidence, and effort",
+            "Calibrating confidence multipliers with evidence",
+            "Kano model: must-haves, performance, and delighters",
+            "Opportunity sizing and revenue/retention upside",
+            "Cost of delay and deadline sensitivity",
+            "Handling stakeholder requests with transparent trade-offs"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 06: Prioritization Frameworks — RICE, Kano & Opportunity Sizing establishes why RICE scoring: reach, impact, confidence, and effort and Calibrating confidence multipliers with evidence matter in real professional work.",
+            "practicalConnection": "Quantified prioritization replaces loudest-voice roadmap decisions with repeatable reach, impact, and confidence math.",
+            "applications": [
+              "RICE scoring: reach, impact, confidence, and effort in production or applied projects",
+              "Calibrating confidence multipliers with evidence in production or applied projects",
+              "Kano model: must-haves, performance, and delighters in production or applied projects"
+            ],
+            "outcome": "You can apply RICE scoring: reach, impact, confidence, and effort in a real project and defend your trade-offs."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m03-i04-homework-06-rice-backlog-scoring-opportunity-sizing-sheet",
+          "orderIndex": 4,
+          "itemType": "assignment",
+          "title": "Homework 06: RICE Backlog Scoring & Opportunity Sizing Sheet",
+          "targetDurationMinutes": 30,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Evaluate six candidate initiatives using RICE, classify each under the Kano model, estimate opportunity size, and justify your top two picks.",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "Evaluate six candidate initiatives using RICE, classify each under the Kano model, estimate opportunity size, and justify your top two picks.",
+            "rubric": [
+              {
+                "criterion": "RICE math accuracy",
+                "points": 34
+              },
+              {
+                "criterion": "Kano classification",
+                "points": 33
+              },
+              {
+                "criterion": "Stakeholder trade-off rationale",
+                "points": 33
+              }
+            ]
+          }
+        },
+        {
+          "key": "m03-i05-product-strategy-prds-prioritization-checkpoint",
+          "orderIndex": 5,
+          "itemType": "quiz",
+          "title": "Product Strategy, PRDs & Prioritization checkpoint",
+          "targetDurationMinutes": 20,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        }
+      ]
+    },
+    {
+      "orderIndex": 4,
+      "title": "Experimentation, GTM Launch & PM Alignment",
+      "mission": "Track A: Product Management (Strategy & GTM)",
+      "isCareerPrep": false,
+      "learningObjectives": [
+        "Design sound A/B tests with North Star and guardrail metrics",
+        "Execute cross-functional GTM launches and PM case interviews"
+      ],
+      "items": [
+        {
+          "key": "m04-i01-class-07-north-star-metrics-a-b-testing-experimentation",
+          "orderIndex": 1,
+          "itemType": "class",
+          "title": "Class 07: North Star Metrics & A/B Testing Experimentation",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "North Star metrics and input driver trees",
+            "Selecting safety guardrail metrics before launch",
+            "Hypothesis framing and minimum detectable effect",
+            "Sample size, statistical power, and peeking pitfalls",
+            "Detecting Sample Ratio Mismatch and telemetry bugs",
+            "Interpreting novelty effects and rollout criteria"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 07: North Star Metrics & A/B Testing Experimentation establishes why North Star metrics and input driver trees and Selecting safety guardrail metrics before launch matter in real professional work.",
+            "practicalConnection": "Disciplined experimentation prevents shipping false positives driven by peeking, novelty spikes, or broken assignment splits.",
+            "applications": [
+              "North Star metrics and input driver trees in production or applied projects",
+              "Selecting safety guardrail metrics before launch in production or applied projects",
+              "Hypothesis framing and minimum detectable effect in production or applied projects"
+            ],
+            "outcome": "You can apply North Star metrics and input driver trees in a real project and defend your trade-offs."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m04-i02-homework-07-experiment-design-guardrail-spec",
+          "orderIndex": 2,
+          "itemType": "assignment",
+          "title": "Homework 07: Experiment Design & Guardrail Spec",
+          "targetDurationMinutes": 30,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Write an A/B test specification with North Star metric, two guardrail metrics, power assumptions, SRM checks, and ship/revert thresholds.",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "Write an A/B test specification with North Star metric, two guardrail metrics, power assumptions, SRM checks, and ship/revert thresholds.",
+            "rubric": [
+              {
+                "criterion": "Hypothesis rigor",
+                "points": 34
+              },
+              {
+                "criterion": "Guardrail selection",
+                "points": 33
+              },
+              {
+                "criterion": "Rollout and SRM discipline",
+                "points": 33
+              }
+            ]
+          }
+        },
+        {
+          "key": "m04-i03-class-08-go-to-market-gtm-launch-stakeholder-alignment-pm-cases",
+          "orderIndex": 3,
+          "itemType": "class",
+          "title": "Class 08: Go-To-Market (GTM) Launch, Stakeholder Alignment & PM Cases",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "GTM positioning, ICP, and value messaging",
+            "Phased rollout plans (5%, 25%, 100%) and rollback",
+            "Cross-functional readiness: sales, support, docs, legal",
+            "Launch pre-mortem risk workshops",
+            "Executive communication and stakeholder alignment",
+            "Structured PM product-sense and metric-debugging cases"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 08: Go-To-Market (GTM) Launch, Stakeholder Alignment & PM Cases establishes why GTM positioning, ICP, and value messaging and Phased rollout plans (5%, 25%, 100%) and rollback matter in real professional work.",
+            "practicalConnection": "A feature only creates business impact when positioning, sales/support enablement, and phased rollout risk controls land together.",
+            "applications": [
+              "GTM positioning, ICP, and value messaging in production or applied projects",
+              "Phased rollout plans (5%, 25%, 100%) and rollback in production or applied projects",
+              "Cross-functional readiness: sales, support, docs, legal in production or applied projects"
+            ],
+            "outcome": "You can apply GTM positioning, ICP, and value messaging in a real project and defend your trade-offs."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m04-i04-homework-08-gtm-launch-brief-pre-mortem-risk-matrix",
+          "orderIndex": 4,
+          "itemType": "assignment",
+          "title": "Homework 08: GTM Launch Brief & Pre-Mortem Risk Matrix",
+          "targetDurationMinutes": 30,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Prepare a GTM launch brief covering target ICP messaging, phased rollout schedule, support enablement checklist, and a five-item pre-mortem risk plan.",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "Prepare a GTM launch brief covering target ICP messaging, phased rollout schedule, support enablement checklist, and a five-item pre-mortem risk plan.",
+            "rubric": [
+              {
+                "criterion": "Positioning clarity",
+                "points": 34
+              },
+              {
+                "criterion": "Operational GTM readiness",
+                "points": 33
+              },
+              {
+                "criterion": "Pre-mortem risk mitigation",
+                "points": 33
+              }
+            ]
+          }
+        },
+        {
+          "key": "m04-i05-project-02-full-prd-rice-roadmap-gtm-launch-plan",
+          "orderIndex": 5,
+          "itemType": "project",
+          "title": "Project 02: Full PRD, RICE Roadmap & GTM Launch Plan",
+          "targetDurationMinutes": 90,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Deliver an executive-ready PM launch package combining PRD, RICE backlog scoring, A/B experimentation plan, and cross-functional GTM playbook.",
+          "pluginData": null,
+          "assignment": {
+            "type": "module_project",
+            "prompt": "Deliver an executive-ready PM launch package combining PRD, RICE backlog scoring, A/B experimentation plan, and cross-functional GTM playbook.",
+            "rubric": [
+              {
+                "criterion": "Strategic coherence",
+                "points": 34
+              },
+              {
+                "criterion": "Analytical rigor",
+                "points": 33
+              },
+              {
+                "criterion": "Launch execution readiness",
+                "points": 33
+              }
+            ]
+          }
+        },
+        {
+          "key": "m04-i06-experimentation-gtm-launch-pm-alignment-checkpoint",
+          "orderIndex": 6,
+          "itemType": "quiz",
+          "title": "Experimentation, GTM Launch & PM Alignment checkpoint",
+          "targetDurationMinutes": 20,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m04-i07-pm-case-roleplay-with-professor-tou",
+          "orderIndex": 7,
+          "itemType": "mock_interview",
+          "title": "PM Case Roleplay with Professor Tou",
+          "targetDurationMinutes": 30,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Complete an interactive PM case roleplay with Professor Tou: diagnose a sudden activation drop, defend a RICE prioritization call, and outline a phased GTM launch.",
+          "pluginData": null,
+          "assignment": null
+        }
+      ]
+    },
+    {
+      "orderIndex": 5,
+      "title": "Visual Hierarchy, Figma Auto-Layout & Components",
+      "mission": "Track B: Product Design (UI & Design Systems)",
+      "isCareerPrep": false,
+      "learningObjectives": [
+        "Apply visual hierarchy, typography scales, and 8pt spatial grids",
+        "Engineer responsive Figma Auto-Layout frames and component variants"
+      ],
+      "items": [
+        {
+          "key": "m05-i01-class-09-visual-hierarchy-typography-grids-layout-systems",
+          "orderIndex": 1,
+          "itemType": "class",
+          "title": "Class 09: Visual Hierarchy, Typography, Grids & Layout Systems",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Visual weight: scale, contrast, spacing, and alignment",
+            "Modular typography scales and line-height rhythm",
+            "8pt spatial grid and consistent spacing cadence",
+            "Responsive breakpoints across mobile, tablet, desktop",
+            "Surface elevation, borders, and focal scannability",
+            "Color balance and restraint for UI clarity"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 09: Visual Hierarchy, Typography, Grids & Layout Systems establishes why Visual weight: scale, contrast, spacing, and alignment and Modular typography scales and line-height rhythm matter in real professional work.",
+            "practicalConnection": "Deliberate hierarchy and spatial rhythm make dense product screens scannable at a glance without visual noise.",
+            "applications": [
+              "Visual weight: scale, contrast, spacing, and alignment in production or applied projects",
+              "Modular typography scales and line-height rhythm in production or applied projects",
+              "8pt spatial grid and consistent spacing cadence in production or applied projects"
+            ],
+            "outcome": "You can apply Visual weight: scale, contrast, spacing, and alignment in a real project and defend your trade-offs."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m05-i02-homework-09-responsive-screen-redesign-on-8pt-grid",
+          "orderIndex": 2,
+          "itemType": "assignment",
+          "title": "Homework 09: Responsive Screen Redesign on 8pt Grid",
+          "targetDurationMinutes": 30,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Redesign a cluttered dashboard screen using an 8pt spatial grid, a modular type scale, and clear focal hierarchy across desktop and mobile widths.",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "Redesign a cluttered dashboard screen using an 8pt spatial grid, a modular type scale, and clear focal hierarchy across desktop and mobile widths.",
+            "rubric": [
+              {
+                "criterion": "Typography and hierarchy",
+                "points": 34
+              },
+              {
+                "criterion": "8pt grid consistency",
+                "points": 33
+              },
+              {
+                "criterion": "Responsive layout adaptation",
+                "points": 33
+              }
+            ]
+          }
+        },
+        {
+          "key": "m05-i03-class-10-figma-auto-layout-constraints-component-architecture",
+          "orderIndex": 3,
+          "itemType": "class",
+          "title": "Class 10: Figma Auto-Layout, Constraints & Component Architecture",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Figma Auto-Layout padding, gap, and wrap rules",
+            "Hug contents vs fill container vs fixed sizing",
+            "Responsive frame constraints and nested layouts",
+            "Building component sets with state and size variants",
+            "Boolean, text, and instance-swap component properties",
+            "Slot component architecture for flexible containers"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 10: Figma Auto-Layout, Constraints & Component Architecture establishes why Figma Auto-Layout padding, gap, and wrap rules and Hug contents vs fill container vs fixed sizing matter in real professional work.",
+            "practicalConnection": "Well-architected Auto-Layout components adapt cleanly to long translations and dynamic data without breaking.",
+            "applications": [
+              "Figma Auto-Layout padding, gap, and wrap rules in production or applied projects",
+              "Hug contents vs fill container vs fixed sizing in production or applied projects",
+              "Responsive frame constraints and nested layouts in production or applied projects"
+            ],
+            "outcome": "You can apply Figma Auto-Layout padding, gap, and wrap rules in a real project and defend your trade-offs."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m05-i04-homework-10-responsive-auto-layout-component-library",
+          "orderIndex": 4,
+          "itemType": "assignment",
+          "title": "Homework 10: Responsive Auto-Layout Component Library",
+          "targetDurationMinutes": 30,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Build a mini Figma component kit containing responsive cards, buttons, inputs, and a modal using Auto-Layout, variants, and boolean/slot properties.",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "Build a mini Figma component kit containing responsive cards, buttons, inputs, and a modal using Auto-Layout, variants, and boolean/slot properties.",
+            "rubric": [
+              {
+                "criterion": "Auto-Layout resilience",
+                "points": 34
+              },
+              {
+                "criterion": "Variant and property structure",
+                "points": 33
+              },
+              {
+                "criterion": "Responsive constraint accuracy",
+                "points": 33
+              }
+            ]
+          }
+        },
+        {
+          "key": "m05-i05-visual-hierarchy-figma-auto-layout-components-checkpoint",
+          "orderIndex": 5,
+          "itemType": "quiz",
+          "title": "Visual Hierarchy, Figma Auto-Layout & Components checkpoint",
+          "targetDurationMinutes": 20,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        }
+      ]
+    },
+    {
+      "orderIndex": 6,
+      "title": "Design Systems, Prototyping, WCAG & Handoff",
+      "mission": "Track B: Product Design (UI & Design Systems)",
+      "isCareerPrep": false,
+      "learningObjectives": [
+        "Structure primitive, semantic, and component design tokens",
+        "Validate WCAG 2.2 accessibility, interactive prototypes, and developer handoff specs"
+      ],
+      "items": [
+        {
+          "key": "m06-i01-class-11-design-tokens-scalable-design-systems",
+          "orderIndex": 1,
+          "itemType": "class",
+          "title": "Class 11: Design Tokens & Scalable Design Systems",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Primitive vs semantic vs component token tiers",
+            "Figma Variables for light, dark, and brand modes",
+            "Color, spacing, radius, and elevation token scales",
+            "Component API naming and documentation standards",
+            "Design system governance, versioning, and reviews",
+            "Preventing instance detachment across product squads"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 11: Design Tokens & Scalable Design Systems establishes why Primitive vs semantic vs component token tiers and Figma Variables for light, dark, and brand modes matter in real professional work.",
+            "practicalConnection": "Semantic design tokens enable dark mode, theming, and safe global UI updates across design and frontend codebases.",
+            "applications": [
+              "Primitive vs semantic vs component token tiers in production or applied projects",
+              "Figma Variables for light, dark, and brand modes in production or applied projects",
+              "Color, spacing, radius, and elevation token scales in production or applied projects"
+            ],
+            "outcome": "You can apply Primitive vs semantic vs component token tiers in a real project and defend your trade-offs."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m06-i02-homework-11-multi-mode-design-token-variable-system",
+          "orderIndex": 2,
+          "itemType": "assignment",
+          "title": "Homework 11: Multi-Mode Design Token & Variable System",
+          "targetDurationMinutes": 30,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Create a three-tier token architecture (primitive, semantic, component) in Figma Variables supporting light and dark modes with component usage docs.",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "Create a three-tier token architecture (primitive, semantic, component) in Figma Variables supporting light and dark modes with component usage docs.",
+            "rubric": [
+              {
+                "criterion": "Token layering discipline",
+                "points": 34
+              },
+              {
+                "criterion": "Multi-mode variable bindings",
+                "points": 33
+              },
+              {
+                "criterion": "Documentation clarity",
+                "points": 33
+              }
+            ]
+          }
+        },
+        {
+          "key": "m06-i03-class-12-interactive-prototyping-accessibility-wcag-dev-handoff",
+          "orderIndex": 3,
+          "itemType": "class",
+          "title": "Class 12: Interactive Prototyping, Accessibility (WCAG) & Dev Handoff",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Interactive flow linking and Smart Animate states",
+            "WCAG 2.2 AA contrast ratios (4.5:1 text, 3:1 UI)",
+            "Keyboard tab order and visible focus indicators",
+            "ARIA roles, labels, and screen-reader annotations",
+            "Redline specs for spacing, breakpoints, and edge states",
+            "Developer handoff walkthroughs and QA sign-off"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 12: Interactive Prototyping, Accessibility (WCAG) & Dev Handoff establishes why Interactive flow linking and Smart Animate states and WCAG 2.2 AA contrast ratios (4.5:1 text, 3:1 UI) matter in real professional work.",
+            "practicalConnection": "Accessible contrast, focus states, and explicit redlines eliminate guesswork and rework during engineering implementation.",
+            "applications": [
+              "Interactive flow linking and Smart Animate states in production or applied projects",
+              "WCAG 2.2 AA contrast ratios (4.5:1 text, 3:1 UI) in production or applied projects",
+              "Keyboard tab order and visible focus indicators in production or applied projects"
+            ],
+            "outcome": "You can apply Interactive flow linking and Smart Animate states in a real project and defend your trade-offs."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m06-i04-homework-12-accessible-prototype-redline-handoff-spec",
+          "orderIndex": 4,
+          "itemType": "assignment",
+          "title": "Homework 12: Accessible Prototype & Redline Handoff Spec",
+          "targetDurationMinutes": 30,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Deliver a clickable Figma prototype for a core multi-step flow annotated with WCAG contrast checks, keyboard focus order, ARIA labels, and edge-state redlines.",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "Deliver a clickable Figma prototype for a core multi-step flow annotated with WCAG contrast checks, keyboard focus order, ARIA labels, and edge-state redlines.",
+            "rubric": [
+              {
+                "criterion": "Prototype completeness",
+                "points": 34
+              },
+              {
+                "criterion": "WCAG contrast and keyboard compliance",
+                "points": 33
+              },
+              {
+                "criterion": "Developer handoff precision",
+                "points": 33
+              }
+            ]
+          }
+        },
+        {
+          "key": "m06-i05-project-03-tokenized-figma-design-system-accessible-prototype",
+          "orderIndex": 5,
+          "itemType": "project",
+          "title": "Project 03: Tokenized Figma Design System & Accessible Prototype",
+          "targetDurationMinutes": 90,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Assemble your tokenized UI kit, semantic variables, interactive multi-state prototype, and annotated engineering handoff specs into a cohesive design system deliverable.",
+          "pluginData": null,
+          "assignment": {
+            "type": "module_project",
+            "prompt": "Assemble your tokenized UI kit, semantic variables, interactive multi-state prototype, and annotated engineering handoff specs into a cohesive design system deliverable.",
+            "rubric": [
+              {
+                "criterion": "System scalability and tokens",
+                "points": 34
+              },
+              {
+                "criterion": "Accessibility and craft",
+                "points": 33
+              },
+              {
+                "criterion": "Engineering handoff readiness",
+                "points": 33
+              }
+            ]
+          }
+        },
+        {
+          "key": "m06-i06-design-systems-prototyping-wcag-handoff-checkpoint",
+          "orderIndex": 6,
+          "itemType": "quiz",
+          "title": "Design Systems, Prototyping, WCAG & Handoff checkpoint",
+          "targetDurationMinutes": 20,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        }
+      ]
+    },
+    {
+      "orderIndex": 7,
+      "title": "Product Launch Capstone & Career Readiness",
+      "mission": "Finale: Product Launch Capstone & Career Prep",
+      "isCareerPrep": true,
+      "learningObjectives": [
+        "Coordinate launch readiness, rollback criteria, and post-launch telemetry",
+        "Present an end-to-end product case study and defend trade-offs in interviews"
+      ],
+      "items": [
+        {
+          "key": "m07-i01-class-13-cross-functional-product-delivery-critique-launch-revie",
+          "orderIndex": 1,
+          "itemType": "class",
+          "title": "Class 13: Cross-Functional Product Delivery, Critique & Launch Reviews",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Launch readiness checklists across PM, Design, Eng",
+            "Pre-agreed feature flag rollback thresholds",
+            "Post-launch telemetry triage and iteration backlogs",
+            "Running constructive design and product critiques",
+            "Writing quantified portfolio case studies",
+            "Defending cross-functional constraints in interviews"
+          ],
+          "learningInsights": {
+            "whyLearn": "Class 13: Cross-Functional Product Delivery, Critique & Launch Reviews establishes why Launch readiness checklists across PM, Design, Eng and Pre-agreed feature flag rollback thresholds matter in real professional work.",
+            "practicalConnection": "Top product practitioners connect discovery evidence, system constraints, and post-launch outcomes into clear decision stories.",
+            "applications": [
+              "Launch readiness checklists across PM, Design, Eng in production or applied projects",
+              "Pre-agreed feature flag rollback thresholds in production or applied projects",
+              "Post-launch telemetry triage and iteration backlogs in production or applied projects"
+            ],
+            "outcome": "You can apply Launch readiness checklists across PM, Design, Eng in a real project and defend your trade-offs."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m07-i02-homework-13-quantified-case-study-launch-readiness-checklist",
+          "orderIndex": 2,
+          "itemType": "assignment",
+          "title": "Homework 13: Quantified Case Study & Launch Readiness Checklist",
+          "targetDurationMinutes": 30,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Draft a structured portfolio case study outlining problem framing, constraints, rejected alternatives, validation data, and a launch readiness/rollback checklist.",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "Draft a structured portfolio case study outlining problem framing, constraints, rejected alternatives, validation data, and a launch readiness/rollback checklist.",
+            "rubric": [
+              {
+                "criterion": "Narrative and trade-off depth",
+                "points": 34
+              },
+              {
+                "criterion": "Quantified impact framing",
+                "points": 33
+              },
+              {
+                "criterion": "Launch readiness completeness",
+                "points": 33
+              }
+            ]
+          }
+        },
+        {
+          "key": "m07-i03-product-launch-capstone-career-readiness-checkpoint",
+          "orderIndex": 3,
+          "itemType": "quiz",
+          "title": "Product Launch Capstone & Career Readiness checkpoint",
+          "targetDurationMinutes": 20,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m07-i04-final-capstone-end-to-end-product-launch-package",
+          "orderIndex": 4,
+          "itemType": "capstone",
+          "title": "Final Capstone: End-to-End Product Launch Package",
+          "targetDurationMinutes": 120,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Submit an end-to-end product launch capstone linking shared discovery research, usability validation, and your specialization deliverable (PRD/GTM launch plan or tokenized Figma design system & accessible prototype) with live links.",
+          "pluginData": null,
+          "assignment": {
+            "type": "final_capstone",
+            "prompt": "Submit an end-to-end product launch capstone linking shared discovery research, usability validation, and your specialization deliverable (PRD/GTM launch plan or tokenized Figma design system & accessible prototype) with live links.",
+            "rubric": [
+              {
+                "criterion": "Research and problem grounding",
+                "points": 34
+              },
+              {
+                "criterion": "Specialization craft and rigor",
+                "points": 33
+              },
+              {
+                "criterion": "Launch readiness and quantified impact",
+                "points": 33
+              }
+            ]
+          }
+        },
+        {
+          "key": "m07-i05-mock-product-interview-with-professor-tou",
+          "orderIndex": 5,
+          "itemType": "mock_interview",
+          "title": "Mock Product Interview with Professor Tou",
+          "targetDurationMinutes": 30,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Present your end-to-end product capstone to Professor Tou and defend user discovery evidence, prioritization or system design trade-offs, accessibility, and launch metrics.",
+          "pluginData": null,
+          "assignment": null
+        }
+      ]
+    }
+  ]
+}

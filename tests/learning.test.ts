@@ -6,13 +6,16 @@ import { buildSnapshot, gradeSnapshot, publicQuestions, quizExpiry, validCheckpo
 import { hasEnrollmentSlot } from "../src/server/enrollment-service";
 import { foundationComplete, scheduleModules } from "../src/server/workspace";
 import { interleaveCurriculumItems } from "../src/lib/curriculum";
-import { hasVerifiedVideo } from "../src/server/video-verification";
+import { hasVerifiedVideo, isWithinEducationalDuration } from "../src/server/video-verification";
+import { validPlaylist } from "../src/server/course-quality";
+import { sanitizeReadingResources } from "../src/lib/reading-resources";
 import { normalizeTrackingNumber } from "../src/server/verification";
 import { qualifiesForHandsOnBadge } from "../src/server/badge-service";
 import { workspaceVideo } from "../src/server/workspace-video";
 import { gemAmounts } from "../src/server/gems-service";
 import { courseBranchTracks, isBranchTrack, trackLabel } from "../src/lib/tracks";
-import { activityMeta, deriveNodeGateInfo, partitionRoadmapGroups } from "../src/components/roadmap/roadmap-flow";
+import { activityMeta, condenseGist, deriveNodeGateInfo, formatItemGist, formatMissionGist, formatModuleGist, partitionRoadmapGroups } from "../src/components/roadmap/roadmap-flow";
+import { selectNoticeRecipients } from "../src/lib/notice-targets";
 import QRCode from "qrcode";
 import { renderCertificatePdf } from "../src/server/cert-pdf-template";
 
@@ -244,4 +247,65 @@ test("Roadmap flow partitions dual-track foundation, branches, shared finale, an
   assert.ok(trackGate.prerequisites.some((r) => r.includes("Product Management")));
   assert.ok(trackGate.prerequisites.some((r) => r.includes("Discovery")));
   assert.equal(activityMeta("quiz").chipNote, "90% · 20m");
+});
+
+test("Roadmap gist helpers condense verbose titles into crisp single-line pills", () => {
+  assert.equal(
+    formatItemGist({
+      title: "Homework 59: Submit a full rehearsal recording and a prioritized improvement checklist.",
+      item_type: "assignment",
+    }),
+    "HW 59 · Full rehearsal recording",
+  );
+  assert.equal(
+    formatItemGist({
+      title: "Day 01: Thinking in English — Stop Translating Word-by-Word",
+      item_type: "class",
+    }),
+    "D01 · Thinking in English",
+  );
+  assert.equal(
+    formatItemGist({
+      title: "Module 02 Quiz: Spontaneous Everyday Conversations & Social Ease (90% Gate)",
+      item_type: "quiz",
+    }),
+    "M02 Quiz · 90%",
+  );
+  assert.deepEqual(
+    formatModuleGist("Module 02 (Days 8–15): Spontaneous Everyday Conversations & Social Ease", 2),
+    { badge: "M02", gist: "Spontaneous Everyday Conversations" },
+  );
+  assert.deepEqual(
+    formatMissionGist("Mission 01 (Days 1–15): Sound Natural, Stop Translating & Master Core Rhythm"),
+    { prefix: "Mission 01", gist: "Sound Natural, Stop Translating" },
+  );
+  assert.equal(condenseGist("Record a 60-second inner-monologue narration describing your morning", 3), "Inner-monologue narration");
+});
+
+test("Admin notice recipient selection matches all, inactive, and specific student targets", () => {
+  const roster = [
+    { user_id: "u1", isActive: true, isRunning: true, isCompleted: false },
+    { user_id: "u2", isActive: false, isRunning: true, isCompleted: false },
+    { user_id: "u3", isActive: false, isRunning: false, isCompleted: true },
+    { user_id: "u4", isActive: false, isRunning: false, isCompleted: false },
+  ];
+  assert.deepEqual(selectNoticeRecipients(roster, "course_all"), ["u1", "u2", "u3"]);
+  assert.deepEqual(selectNoticeRecipients(roster, "course_inactive"), ["u2"]);
+  assert.deepEqual(selectNoticeRecipients(roster, "specific_student", "u2"), ["u2"]);
+  assert.deepEqual(selectNoticeRecipients(roster, "specific_student", "u4"), []);
+});
+
+test("Topic-first educational duration policy accepts 3m-5h videos and rejects outliers", () => {
+  assert.equal(isWithinEducationalDuration(179), false);
+  assert.equal(isWithinEducationalDuration(180), true);
+  assert.equal(isWithinEducationalDuration(600), true);
+  assert.equal(isWithinEducationalDuration(14400), true);
+  assert.equal(isWithinEducationalDuration(18000), true);
+  assert.equal(isWithinEducationalDuration(18001), false);
+  assert.equal(validPlaylist(120, 600, 1), true);
+  assert.equal(validPlaylist(120, 14400, 1), true);
+  assert.equal(validPlaylist(120, 120, 1), false);
+  assert.equal(sanitizeReadingResources([
+    { title: "Official Docs", url: "https://react.dev/learn", source: "React Docs", summary: "Guide", type: "docs" },
+  ]).length, 1);
 });

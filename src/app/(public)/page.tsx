@@ -11,8 +11,7 @@ const rhythm = [
   { icon: "award", title: "Share your work", text: "Complete a capstone and earn a verifiable certificate." },
 ] as const;
 
-export default async function HomePage({ searchParams }: PageProps<"/">) {
-  const { category } = await searchParams;
+export default async function HomePage() {
   return (
     <main className={styles.home}>
       <section className={styles.hero} aria-labelledby="home-title">
@@ -34,11 +33,11 @@ export default async function HomePage({ searchParams }: PageProps<"/">) {
             {rhythm.map(step => <li key={step.title}><StudyIcon name={step.icon} /><h3>{step.title}</h3><p>{step.text}</p></li>)}
           </ol>
         </section>
-        <OpenCatalog category={category} />
+        <OpenCatalog />
         <section className={styles.section} aria-labelledby="course-help-title">
           <div className={styles.sectionHeading}>
             <h2 id="course-help-title">
-              <span lang="bn">কোর্সগুলো কীভাবে স্টুডেন্টকে সাহায্য করবে</span> — How PL Academy Courses Help You Succeed
+              How PL Academy Courses Help You Succeed
             </h2>
           </div>
           <div className={styles.helpGrid}>

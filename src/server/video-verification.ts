@@ -29,6 +29,16 @@ export function distinctSegment(
     start < end && otherStart < otherEnd && (end <= otherStart || start >= otherEnd);
 }
 
+export const MIN_CLASS_VIDEO_SECONDS = 180;
+export const MAX_CLASS_VIDEO_SECONDS = 18000;
+export const MAX_CLASS_VIDEO_COUNT = 2;
+
+export function isWithinEducationalDuration(durationSeconds: number) {
+  return Number.isSafeInteger(durationSeconds)
+    && durationSeconds >= MIN_CLASS_VIDEO_SECONDS
+    && durationSeconds <= MAX_CLASS_VIDEO_SECONDS;
+}
+
 /** A stored verification is only valid for the exact video that was checked. */
 export function hasVerifiedVideo(
   metadata: Record<string, unknown> | null | undefined,

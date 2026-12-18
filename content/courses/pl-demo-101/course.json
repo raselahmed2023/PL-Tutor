@@ -1,0 +1,222 @@
+{
+  "schemaVersion": 1,
+  "code": "PL-DEMO-101",
+  "slug": "pl-demo-101",
+  "category": "Science",
+  "title": "Relational Data for a Lending Library",
+  "summary": "Join a library catalog to its loan history and build a reproducible circulation report.",
+  "language": "English",
+  "totalHours": 5,
+  "isPublished": true,
+  "hasDualTrack": false,
+  "maxPlaybackSpeed": 2,
+  "dripHourLocal": 21,
+  "enabledPlugins": [],
+  "roadmapMetadata": {},
+  "missions": [
+    {
+      "title": "Build a library circulation report",
+      "trackKey": "shared",
+      "isBonusReward": false
+    }
+  ],
+  "modules": [
+    {
+      "orderIndex": 1,
+      "title": "Read relational data",
+      "mission": "Build a library circulation report",
+      "isCareerPrep": false,
+      "learningObjectives": [
+        "Trace keys across tables",
+        "Aggregate loan histories"
+      ],
+      "items": [
+        {
+          "key": "m01-i01-relate-books-readers-and-loans",
+          "orderIndex": 1,
+          "itemType": "class",
+          "title": "Relate books, readers and loans",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "Entity relationships",
+            "Primary keys",
+            "Foreign keys",
+            "Nested queries",
+            "Outer joins",
+            "Set operations",
+            "Grouped counts"
+          ],
+          "learningInsights": {
+            "whyLearn": "Joining on a title can silently double-count books that share a name.",
+            "practicalConnection": "A lending library needs to distinguish a title from each circulating copy.",
+            "applications": [
+              "Circulation reports",
+              "Inventory reconciliation",
+              "Readership analysis"
+            ],
+            "outcome": "Join catalog and loan records without losing unborrowed books."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m01-i02-relational-query-checkpoint",
+          "orderIndex": 2,
+          "itemType": "quiz",
+          "title": "Relational query checkpoint",
+          "targetDurationMinutes": 20,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        }
+      ]
+    },
+    {
+      "orderIndex": 2,
+      "title": "Maintain the catalog",
+      "mission": "Build a library circulation report",
+      "isCareerPrep": false,
+      "learningObjectives": [
+        "Update related records safely",
+        "Reproduce a circulation report"
+      ],
+      "items": [
+        {
+          "key": "m02-i01-maintain-a-changing-library-catalog",
+          "orderIndex": 1,
+          "itemType": "class",
+          "title": "Maintain a changing library catalog",
+          "targetDurationMinutes": 120,
+          "topicBullets": [
+            "INSERT statements",
+            "CSV import",
+            "Foreign-key constraints",
+            "Targeted updates",
+            "Deletes",
+            "Soft deletion",
+            "Triggers"
+          ],
+          "learningInsights": {
+            "whyLearn": "Deleting a catalog record can orphan a loan and erase the evidence behind a report.",
+            "practicalConnection": "A library retires damaged copies while retaining their circulation histories.",
+            "applications": [
+              "Catalog imports",
+              "Audit logs",
+              "Record retirement"
+            ],
+            "outcome": "Load new records and update a catalog while preserving its history."
+          },
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m02-i02-track-a-returned-book",
+          "orderIndex": 2,
+          "itemType": "assignment",
+          "title": "Track a returned book",
+          "targetDurationMinutes": 25,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "Create sample books and loans tables, record a return, and submit the SQL and before/after query results.",
+            "rubric": [
+              {
+                "criterion": "Valid sample records",
+                "points": 30
+              },
+              {
+                "criterion": "Targeted update",
+                "points": 40
+              },
+              {
+                "criterion": "Verifiable results",
+                "points": 30
+              }
+            ]
+          }
+        },
+        {
+          "key": "m02-i03-catalog-maintenance-checkpoint",
+          "orderIndex": 3,
+          "itemType": "quiz",
+          "title": "Catalog maintenance checkpoint",
+          "targetDurationMinutes": 20,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": null
+        },
+        {
+          "key": "m02-i04-reconcile-a-catalog-import",
+          "orderIndex": 4,
+          "itemType": "project",
+          "title": "Reconcile a catalog import",
+          "targetDurationMinutes": 45,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": {
+            "type": "module_project",
+            "prompt": "Build an import that accepts valid copies, flags duplicate IDs and quarantines malformed loan dates. Include a five-row sample with one duplicate and one invalid date. Submit the SQL, accepted and rejected row counts, and a short explanation of how a rerun avoids duplicating records.",
+            "rubric": [
+              {
+                "criterion": "Valid typed staging and sample input",
+                "points": 25
+              },
+              {
+                "criterion": "Correct duplicate and date checks",
+                "points": 35
+              },
+              {
+                "criterion": "Idempotent rerun",
+                "points": 25
+              },
+              {
+                "criterion": "Reconciled counts and explanation",
+                "points": 15
+              }
+            ]
+          }
+        },
+        {
+          "key": "m02-i05-publish-a-library-circulation-report",
+          "orderIndex": 5,
+          "itemType": "capstone",
+          "title": "Publish a library circulation report",
+          "targetDurationMinutes": 60,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": null,
+          "pluginData": null,
+          "assignment": {
+            "type": "final_capstone",
+            "prompt": "Submit a repository or written SQL script that recreates a catalog, loads loan records, and reports totals for every book, including books never borrowed.",
+            "rubric": [
+              {
+                "criterion": "Reproducible setup",
+                "points": 30
+              },
+              {
+                "criterion": "Correct circulation totals",
+                "points": 50
+              },
+              {
+                "criterion": "Documented edge cases",
+                "points": 20
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1393 @@
+{
+  "courseCode": "PL-ART-102",
+  "quizzes": [
+    {
+      "itemKey": "m01-i03-grid-systems-checkpoint",
+      "moduleOrder": 1,
+      "itemOrder": 3,
+      "title": "Grid Systems Checkpoint",
+      "passThreshold": 90,
+      "questions": [
+        {
+          "id": "01bd6cb10b5e747e-1",
+          "prompt": "Which option best matches “vertical subdivision of a layout”?",
+          "options": [
+            "row",
+            "column",
+            "whitespace",
+            "contrast"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “column” is “vertical subdivision of a layout”.",
+          "skill": "foundation",
+          "topic": "column",
+          "objective": "Recognize the prerequisite concept column.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "01bd6cb10b5e747e-2",
+          "prompt": "Which option best matches “horizontal subdivision of a layout”?",
+          "options": [
+            "module",
+            "contrast",
+            "row",
+            "column"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “row” is “horizontal subdivision of a layout”.",
+          "skill": "foundation",
+          "topic": "row",
+          "objective": "Recognize the prerequisite concept row.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "01bd6cb10b5e747e-3",
+          "prompt": "Which option best matches “one cell in a modular grid”?",
+          "options": [
+            "whitespace",
+            "column",
+            "row",
+            "module"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “module” is “one cell in a modular grid”.",
+          "skill": "foundation",
+          "topic": "module",
+          "objective": "Recognize the prerequisite concept module.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "01bd6cb10b5e747e-4",
+          "prompt": "Which option best matches “deliberately unoccupied area”?",
+          "options": [
+            "whitespace",
+            "contrast",
+            "row",
+            "module"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “whitespace” is “deliberately unoccupied area”.",
+          "skill": "foundation",
+          "topic": "whitespace",
+          "objective": "Recognize the prerequisite concept whitespace.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "01bd6cb10b5e747e-5",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “space between columns”",
+          "options": [
+            "margin",
+            "gutter",
+            "hierarchy",
+            "alignment"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “gutter” is “space between columns”.",
+          "skill": "concept",
+          "topic": "gutter",
+          "objective": "Distinguish gutter from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "01bd6cb10b5e747e-6",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “space around the page content”",
+          "options": [
+            "baseline grid",
+            "alignment",
+            "margin",
+            "gutter"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “margin” is “space around the page content”.",
+          "skill": "concept",
+          "topic": "margin",
+          "objective": "Distinguish margin from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "01bd6cb10b5e747e-7",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “align lines of text vertically”",
+          "options": [
+            "hierarchy",
+            "gutter",
+            "margin",
+            "baseline grid"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “baseline grid” is “align lines of text vertically”.",
+          "skill": "concept",
+          "topic": "baseline grid",
+          "objective": "Distinguish baseline grid from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "01bd6cb10b5e747e-8",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “signal reading priority”",
+          "options": [
+            "hierarchy",
+            "alignment",
+            "margin",
+            "baseline grid"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “hierarchy” is “signal reading priority”.",
+          "skill": "concept",
+          "topic": "hierarchy",
+          "objective": "Distinguish hierarchy from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "01bd6cb10b5e747e-9",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “position elements on shared axes”",
+          "options": [
+            "gutter",
+            "alignment",
+            "baseline grid",
+            "hierarchy"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “alignment” is “position elements on shared axes”.",
+          "skill": "concept",
+          "topic": "alignment",
+          "objective": "Distinguish alignment from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "01bd6cb10b5e747e-10",
+          "prompt": "Two newspaper columns touch and readers lose their place between them. Which option fits?",
+          "options": [
+            "margin",
+            "hierarchy",
+            "gutter",
+            "alignment"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “gutter” is “space between columns”.",
+          "skill": "application",
+          "topic": "gutter",
+          "objective": "Identify when to apply gutter in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "01bd6cb10b5e747e-11",
+          "prompt": "A designer needs more space between content and the trimmed sheet edge. Which option fits?",
+          "options": [
+            "baseline grid",
+            "alignment",
+            "gutter",
+            "margin"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “margin” is “space around the page content”.",
+          "skill": "application",
+          "topic": "margin",
+          "objective": "Identify when to apply margin in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "01bd6cb10b5e747e-12",
+          "prompt": "Body copy on facing pages should share the same horizontal line rhythm. Which option fits?",
+          "options": [
+            "baseline grid",
+            "hierarchy",
+            "gutter",
+            "margin"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “baseline grid” is “align lines of text vertically”.",
+          "skill": "application",
+          "topic": "baseline grid",
+          "objective": "Identify when to apply baseline grid in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "01bd6cb10b5e747e-13",
+          "prompt": "Headlines and captions compete for attention. Which principle sets reading order?",
+          "options": [
+            "alignment",
+            "hierarchy",
+            "margin",
+            "baseline grid"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “hierarchy” is “signal reading priority”.",
+          "skill": "application",
+          "topic": "hierarchy",
+          "objective": "Identify when to apply hierarchy in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "01bd6cb10b5e747e-14",
+          "prompt": "Several labels should start along one common vertical guide. Which option fits?",
+          "options": [
+            "gutter",
+            "baseline grid",
+            "alignment",
+            "hierarchy"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “alignment” is “position elements on shared axes”.",
+          "skill": "application",
+          "topic": "alignment",
+          "objective": "Identify when to apply alignment in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "01bd6cb10b5e747e-15",
+          "prompt": "Identify the vertical division of a grid. Which option fits?",
+          "options": [
+            "row",
+            "whitespace",
+            "contrast",
+            "column"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “column” is “vertical subdivision of a layout”.",
+          "skill": "scenario",
+          "topic": "column",
+          "objective": "Identify when to apply column in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "01bd6cb10b5e747e-16",
+          "prompt": "Identify a horizontal strip of a grid. Which option fits?",
+          "options": [
+            "row",
+            "module",
+            "contrast",
+            "column"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “row” is “horizontal subdivision of a layout”.",
+          "skill": "scenario",
+          "topic": "row",
+          "objective": "Identify when to apply row in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "01bd6cb10b5e747e-17",
+          "prompt": "Find the unit at the intersection of a horizontal and vertical division. Which option fits?",
+          "options": [
+            "whitespace",
+            "module",
+            "column",
+            "row"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “module” is “one cell in a modular grid”.",
+          "skill": "scenario",
+          "topic": "module",
+          "objective": "Identify when to apply module in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "01bd6cb10b5e747e-18",
+          "prompt": "Give text breathing room by leaving unprinted space. Which option fits?",
+          "options": [
+            "contrast",
+            "row",
+            "whitespace",
+            "module"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “whitespace” is “deliberately unoccupied area”.",
+          "skill": "scenario",
+          "topic": "whitespace",
+          "objective": "Identify when to apply whitespace in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "01bd6cb10b5e747e-19",
+          "prompt": "A 1,200 px canvas holds a centered 960 px grid. If its internal gaps are already included in that width, how wide is each outer margin?",
+          "options": [
+            "240 px",
+            "120 px",
+            "60 px"
+          ],
+          "correctIndex": 1,
+          "explanation": "The unused 240 px is divided equally between the left and right edges.",
+          "skill": "advanced",
+          "topic": "Page margins",
+          "objective": "Apply Page margins in a new situation and justify the result.",
+          "draft": true,
+          "difficulty": "advanced"
+        },
+        {
+          "id": "01bd6cb10b5e747e-20",
+          "prompt": "A 900 px area holds four equal columns and three 20 px gaps. How wide is each column?",
+          "options": [
+            "220 px",
+            "225 px",
+            "210 px"
+          ],
+          "correctIndex": 2,
+          "explanation": "The three gaps use 60 px, leaving 840 px for columns.",
+          "skill": "advanced",
+          "topic": "Column width",
+          "objective": "Apply Column width in a new situation and justify the result.",
+          "draft": true,
+          "difficulty": "advanced"
+        }
+      ]
+    },
+    {
+      "itemKey": "m02-i04-geometric-patterns-checkpoint",
+      "moduleOrder": 2,
+      "itemOrder": 4,
+      "title": "Geometric Patterns Checkpoint",
+      "passThreshold": 90,
+      "questions": [
+        {
+          "id": "04d64e42f13a98a7-1",
+          "prompt": "Which option best matches “space between columns”?",
+          "options": [
+            "gutter",
+            "margin",
+            "hierarchy",
+            "alignment"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “gutter” is “space between columns”.",
+          "skill": "foundation",
+          "topic": "gutter",
+          "objective": "Recognize the prerequisite concept gutter.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "04d64e42f13a98a7-2",
+          "prompt": "Which option best matches “space around the page content”?",
+          "options": [
+            "baseline grid",
+            "margin",
+            "alignment",
+            "gutter"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “margin” is “space around the page content”.",
+          "skill": "foundation",
+          "topic": "margin",
+          "objective": "Recognize the prerequisite concept margin.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "04d64e42f13a98a7-3",
+          "prompt": "Which option best matches “align lines of text vertically”?",
+          "options": [
+            "hierarchy",
+            "gutter",
+            "baseline grid",
+            "margin"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “baseline grid” is “align lines of text vertically”.",
+          "skill": "foundation",
+          "topic": "baseline grid",
+          "objective": "Recognize the prerequisite concept baseline grid.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "04d64e42f13a98a7-4",
+          "prompt": "Which option best matches “signal reading priority”?",
+          "options": [
+            "alignment",
+            "margin",
+            "baseline grid",
+            "hierarchy"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “hierarchy” is “signal reading priority”.",
+          "skill": "foundation",
+          "topic": "hierarchy",
+          "objective": "Recognize the prerequisite concept hierarchy.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "04d64e42f13a98a7-5",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “cover a plane without gaps or overlaps”",
+          "options": [
+            "tessellation",
+            "translation",
+            "reflection",
+            "regular hexagon"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “tessellation” is “cover a plane without gaps or overlaps”.",
+          "skill": "concept",
+          "topic": "tessellation",
+          "objective": "Distinguish tessellation from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "04d64e42f13a98a7-6",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “slide a shape without turning”",
+          "options": [
+            "rotation",
+            "translation",
+            "regular hexagon",
+            "tessellation"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “translation” is “slide a shape without turning”.",
+          "skill": "concept",
+          "topic": "translation",
+          "objective": "Distinguish translation from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "04d64e42f13a98a7-7",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “turn about a fixed point”",
+          "options": [
+            "reflection",
+            "tessellation",
+            "rotation",
+            "translation"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “rotation” is “turn about a fixed point”.",
+          "skill": "concept",
+          "topic": "rotation",
+          "objective": "Distinguish rotation from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "04d64e42f13a98a7-8",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “mirror across a line”",
+          "options": [
+            "regular hexagon",
+            "translation",
+            "rotation",
+            "reflection"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “reflection” is “mirror across a line”.",
+          "skill": "concept",
+          "topic": "reflection",
+          "objective": "Distinguish reflection from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "04d64e42f13a98a7-9",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “six equal sides and six equal angles”",
+          "options": [
+            "regular hexagon",
+            "tessellation",
+            "rotation",
+            "reflection"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “regular hexagon” is “six equal sides and six equal angles”.",
+          "skill": "concept",
+          "topic": "regular hexagon",
+          "objective": "Distinguish regular hexagon from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "04d64e42f13a98a7-10",
+          "prompt": "A floor pattern repeats without gaps or overlaps. Which option fits?",
+          "options": [
+            "translation",
+            "tessellation",
+            "reflection",
+            "regular hexagon"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “tessellation” is “cover a plane without gaps or overlaps”.",
+          "skill": "application",
+          "topic": "tessellation",
+          "objective": "Identify when to apply tessellation in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "04d64e42f13a98a7-11",
+          "prompt": "Every point moves 20 mm right without turning. Which option fits?",
+          "options": [
+            "rotation",
+            "regular hexagon",
+            "translation",
+            "tessellation"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “translation” is “slide a shape without turning”.",
+          "skill": "application",
+          "topic": "translation",
+          "objective": "Identify when to apply translation in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "04d64e42f13a98a7-12",
+          "prompt": "A motif turns 90° around its center. Which option fits?",
+          "options": [
+            "reflection",
+            "tessellation",
+            "translation",
+            "rotation"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “rotation” is “turn about a fixed point”.",
+          "skill": "application",
+          "topic": "rotation",
+          "objective": "Identify when to apply rotation in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "04d64e42f13a98a7-13",
+          "prompt": "A motif is flipped across a vertical axis. Which option fits?",
+          "options": [
+            "reflection",
+            "regular hexagon",
+            "translation",
+            "rotation"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “reflection” is “mirror across a line”.",
+          "skill": "application",
+          "topic": "reflection",
+          "objective": "Identify when to apply reflection in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "04d64e42f13a98a7-14",
+          "prompt": "Three identical regular six-sided tiles meet at each vertex. Which option fits?",
+          "options": [
+            "tessellation",
+            "regular hexagon",
+            "rotation",
+            "reflection"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “regular hexagon” is “six equal sides and six equal angles”.",
+          "skill": "application",
+          "topic": "regular hexagon",
+          "objective": "Identify when to apply regular hexagon in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "04d64e42f13a98a7-15",
+          "prompt": "Two newspaper columns touch and readers lose their place between them. Which option fits?",
+          "options": [
+            "margin",
+            "hierarchy",
+            "gutter",
+            "alignment"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “gutter” is “space between columns”.",
+          "skill": "scenario",
+          "topic": "gutter",
+          "objective": "Identify when to apply gutter in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "04d64e42f13a98a7-16",
+          "prompt": "A designer needs more space between content and the trimmed sheet edge. Which option fits?",
+          "options": [
+            "baseline grid",
+            "alignment",
+            "gutter",
+            "margin"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “margin” is “space around the page content”.",
+          "skill": "scenario",
+          "topic": "margin",
+          "objective": "Identify when to apply margin in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "04d64e42f13a98a7-17",
+          "prompt": "Body copy on facing pages should share the same horizontal line rhythm. Which option fits?",
+          "options": [
+            "baseline grid",
+            "hierarchy",
+            "gutter",
+            "margin"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “baseline grid” is “align lines of text vertically”.",
+          "skill": "scenario",
+          "topic": "baseline grid",
+          "objective": "Identify when to apply baseline grid in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "04d64e42f13a98a7-18",
+          "prompt": "Headlines and captions compete for attention. Which principle sets reading order?",
+          "options": [
+            "alignment",
+            "hierarchy",
+            "margin",
+            "baseline grid"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “hierarchy” is “signal reading priority”.",
+          "skill": "scenario",
+          "topic": "hierarchy",
+          "objective": "Identify when to apply hierarchy in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "04d64e42f13a98a7-19",
+          "prompt": "A motif repeats exactly six times at equal angles around a center. What is the smallest step between neighboring copies?",
+          "options": [
+            "30°",
+            "60°",
+            "120°"
+          ],
+          "correctIndex": 1,
+          "explanation": "Six identical angular steps fill 360 degrees. Each step is 360 divided by six.",
+          "skill": "advanced",
+          "topic": "Rotational symmetry",
+          "objective": "Apply Rotational symmetry in a new situation and justify the result.",
+          "draft": true,
+          "difficulty": "advanced"
+        },
+        {
+          "id": "04d64e42f13a98a7-20",
+          "prompt": "How many 60° corners fit exactly around one interior vertex?",
+          "options": [
+            "3",
+            "5",
+            "6"
+          ],
+          "correctIndex": 2,
+          "explanation": "A complete turn is 360°, or six 60° angles.",
+          "skill": "advanced",
+          "topic": "Angles at a vertex",
+          "objective": "Apply Angles at a vertex in a new situation and justify the result.",
+          "draft": true,
+          "difficulty": "advanced"
+        }
+      ]
+    },
+    {
+      "itemKey": "m03-i03-architectural-composition-checkpoint",
+      "moduleOrder": 3,
+      "itemOrder": 3,
+      "title": "Architectural Composition Checkpoint",
+      "passThreshold": 90,
+      "questions": [
+        {
+          "id": "6715d0bb3a2ea49f-1",
+          "prompt": "Which option best matches “cover a plane without gaps or overlaps”?",
+          "options": [
+            "translation",
+            "reflection",
+            "regular hexagon",
+            "tessellation"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “tessellation” is “cover a plane without gaps or overlaps”.",
+          "skill": "foundation",
+          "topic": "tessellation",
+          "objective": "Recognize the prerequisite concept tessellation.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "6715d0bb3a2ea49f-2",
+          "prompt": "Which option best matches “slide a shape without turning”?",
+          "options": [
+            "translation",
+            "rotation",
+            "regular hexagon",
+            "tessellation"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “translation” is “slide a shape without turning”.",
+          "skill": "foundation",
+          "topic": "translation",
+          "objective": "Recognize the prerequisite concept translation.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "6715d0bb3a2ea49f-3",
+          "prompt": "Which option best matches “turn about a fixed point”?",
+          "options": [
+            "reflection",
+            "rotation",
+            "tessellation",
+            "translation"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “rotation” is “turn about a fixed point”.",
+          "skill": "foundation",
+          "topic": "rotation",
+          "objective": "Recognize the prerequisite concept rotation.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "6715d0bb3a2ea49f-4",
+          "prompt": "Which option best matches “mirror across a line”?",
+          "options": [
+            "regular hexagon",
+            "translation",
+            "reflection",
+            "rotation"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “reflection” is “mirror across a line”.",
+          "skill": "foundation",
+          "topic": "reflection",
+          "objective": "Recognize the prerequisite concept reflection.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "6715d0bb3a2ea49f-5",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “color family”",
+          "options": [
+            "saturation",
+            "leading",
+            "vanishing point",
+            "hue"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “hue” is “color family”.",
+          "skill": "concept",
+          "topic": "hue",
+          "objective": "Distinguish hue from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "6715d0bb3a2ea49f-6",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “color intensity”",
+          "options": [
+            "saturation",
+            "kerning",
+            "vanishing point",
+            "hue"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “saturation” is “color intensity”.",
+          "skill": "concept",
+          "topic": "saturation",
+          "objective": "Distinguish saturation from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "6715d0bb3a2ea49f-7",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “adjust spacing between a pair of letters”",
+          "options": [
+            "leading",
+            "kerning",
+            "hue",
+            "saturation"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “kerning” is “adjust spacing between a pair of letters”.",
+          "skill": "concept",
+          "topic": "kerning",
+          "objective": "Distinguish kerning from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "6715d0bb3a2ea49f-8",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “distance between text baselines”",
+          "options": [
+            "vanishing point",
+            "saturation",
+            "leading",
+            "kerning"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “leading” is “distance between text baselines”.",
+          "skill": "concept",
+          "topic": "leading",
+          "objective": "Distinguish leading from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "6715d0bb3a2ea49f-9",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “apparent convergence of parallel lines in perspective”",
+          "options": [
+            "hue",
+            "kerning",
+            "leading",
+            "vanishing point"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “vanishing point” is “apparent convergence of parallel lines in perspective”.",
+          "skill": "concept",
+          "topic": "vanishing point",
+          "objective": "Distinguish vanishing point from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "6715d0bb3a2ea49f-10",
+          "prompt": "A blue wall becomes green at similar brightness and intensity. Which option fits?",
+          "options": [
+            "hue",
+            "saturation",
+            "leading",
+            "vanishing point"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “hue” is “color family”.",
+          "skill": "application",
+          "topic": "hue",
+          "objective": "Identify when to apply hue in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "6715d0bb3a2ea49f-11",
+          "prompt": "A vivid green is gradually muted toward gray. Which option fits?",
+          "options": [
+            "kerning",
+            "saturation",
+            "vanishing point",
+            "hue"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “saturation” is “color intensity”.",
+          "skill": "application",
+          "topic": "saturation",
+          "objective": "Identify when to apply saturation in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "6715d0bb3a2ea49f-12",
+          "prompt": "Only the gap between the letters A and V needs adjustment. Which option fits?",
+          "options": [
+            "leading",
+            "hue",
+            "kerning",
+            "saturation"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “kerning” is “adjust spacing between a pair of letters”.",
+          "skill": "application",
+          "topic": "kerning",
+          "objective": "Identify when to apply kerning in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "6715d0bb3a2ea49f-13",
+          "prompt": "Successive lines of a paragraph appear crowded together. Which option fits?",
+          "options": [
+            "vanishing point",
+            "saturation",
+            "kerning",
+            "leading"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “leading” is “distance between text baselines”.",
+          "skill": "application",
+          "topic": "leading",
+          "objective": "Identify when to apply leading in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "6715d0bb3a2ea49f-14",
+          "prompt": "Parallel road edges appear to meet on the horizon. Which option fits?",
+          "options": [
+            "vanishing point",
+            "hue",
+            "kerning",
+            "leading"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “vanishing point” is “apparent convergence of parallel lines in perspective”.",
+          "skill": "application",
+          "topic": "vanishing point",
+          "objective": "Identify when to apply vanishing point in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "6715d0bb3a2ea49f-15",
+          "prompt": "A floor pattern repeats without gaps or overlaps. Which option fits?",
+          "options": [
+            "translation",
+            "tessellation",
+            "reflection",
+            "regular hexagon"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “tessellation” is “cover a plane without gaps or overlaps”.",
+          "skill": "scenario",
+          "topic": "tessellation",
+          "objective": "Identify when to apply tessellation in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "6715d0bb3a2ea49f-16",
+          "prompt": "Every point moves 20 mm right without turning. Which option fits?",
+          "options": [
+            "rotation",
+            "regular hexagon",
+            "translation",
+            "tessellation"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “translation” is “slide a shape without turning”.",
+          "skill": "scenario",
+          "topic": "translation",
+          "objective": "Identify when to apply translation in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "6715d0bb3a2ea49f-17",
+          "prompt": "A motif turns 90° around its center. Which option fits?",
+          "options": [
+            "reflection",
+            "tessellation",
+            "translation",
+            "rotation"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “rotation” is “turn about a fixed point”.",
+          "skill": "scenario",
+          "topic": "rotation",
+          "objective": "Identify when to apply rotation in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "6715d0bb3a2ea49f-18",
+          "prompt": "A motif is flipped across a vertical axis. Which option fits?",
+          "options": [
+            "reflection",
+            "regular hexagon",
+            "translation",
+            "rotation"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “reflection” is “mirror across a line”.",
+          "skill": "scenario",
+          "topic": "reflection",
+          "objective": "Identify when to apply reflection in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "6715d0bb3a2ea49f-19",
+          "prompt": "A heading has an awkward gap only between A and V. All other pairs and line spacing are correct. Which edit makes the smallest targeted change?",
+          "options": [
+            "Increase spacing between all lines",
+            "Adjust the spacing of that single pair",
+            "Widen every letter space in the heading"
+          ],
+          "correctIndex": 1,
+          "explanation": "A pair-specific spacing adjustment leaves unaffected pairs and baselines unchanged.",
+          "skill": "advanced",
+          "topic": "Type spacing",
+          "objective": "Apply Type spacing in a new situation and justify the result.",
+          "draft": true,
+          "difficulty": "advanced"
+        },
+        {
+          "id": "6715d0bb3a2ea49f-20",
+          "prompt": "With four baselines spaced 18 pt apart, how far is the first from the last?",
+          "options": [
+            "72 pt",
+            "36 pt",
+            "54 pt"
+          ],
+          "correctIndex": 2,
+          "explanation": "Four baselines create three intervals.",
+          "skill": "advanced",
+          "topic": "Baseline spacing",
+          "objective": "Apply Baseline spacing in a new situation and justify the result.",
+          "draft": true,
+          "difficulty": "advanced"
+        }
+      ]
+    },
+    {
+      "itemKey": "m04-i01-capstone-studio-checkpoint",
+      "moduleOrder": 4,
+      "itemOrder": 1,
+      "title": "Capstone Studio checkpoint",
+      "passThreshold": 90,
+      "questions": [
+        {
+          "id": "617a797b005b9be0-1",
+          "prompt": "Which option best matches “Unoccupied area that separates elements or establishes a visual shape”?",
+          "options": [
+            "Alignment",
+            "Negative space",
+            "Proximity",
+            "Repetition"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “Negative space” is “Unoccupied area that separates elements or establishes a visual shape”.",
+          "skill": "foundation",
+          "topic": "Negative space",
+          "objective": "Recognize the prerequisite concept Negative space.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "617a797b005b9be0-2",
+          "prompt": "Which option best matches “A shared edge or axis that visually connects separate elements”?",
+          "options": [
+            "Contrast",
+            "Repetition",
+            "Alignment",
+            "Negative space"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “Alignment” is “A shared edge or axis that visually connects separate elements”.",
+          "skill": "foundation",
+          "topic": "Alignment",
+          "objective": "Recognize the prerequisite concept Alignment.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "617a797b005b9be0-3",
+          "prompt": "Which option best matches “A visible difference in properties such as luminance or weight”?",
+          "options": [
+            "Proximity",
+            "Negative space",
+            "Alignment",
+            "Contrast"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “Contrast” is “A visible difference in properties such as luminance or weight”.",
+          "skill": "foundation",
+          "topic": "Contrast",
+          "objective": "Recognize the prerequisite concept Contrast.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "617a797b005b9be0-4",
+          "prompt": "Which option best matches “Grouping elements by placing related material near one another”?",
+          "options": [
+            "Proximity",
+            "Repetition",
+            "Alignment",
+            "Contrast"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “Proximity” is “Grouping elements by placing related material near one another”.",
+          "skill": "foundation",
+          "topic": "Proximity",
+          "objective": "Recognize the prerequisite concept Proximity.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "617a797b005b9be0-5",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “Reusable rules that keep different applications recognizably related”",
+          "options": [
+            "Modular grid",
+            "Identity system",
+            "Typographic scale",
+            "Design rationale"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “Identity system” is “Reusable rules that keep different applications recognizably related”.",
+          "skill": "concept",
+          "topic": "Identity system",
+          "objective": "Distinguish Identity system from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "617a797b005b9be0-6",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “Rows and columns that give content predictable positions across a series of boards”",
+          "options": [
+            "Tessellation",
+            "Design rationale",
+            "Modular grid",
+            "Identity system"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “Modular grid” is “Rows and columns that give content predictable positions across a series of boards”.",
+          "skill": "concept",
+          "topic": "Modular grid",
+          "objective": "Distinguish Modular grid from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "617a797b005b9be0-7",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “An arrangement of tiles that covers a plane without gaps or overlaps”",
+          "options": [
+            "Typographic scale",
+            "Identity system",
+            "Modular grid",
+            "Tessellation"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “Tessellation” is “An arrangement of tiles that covers a plane without gaps or overlaps”.",
+          "skill": "concept",
+          "topic": "Tessellation",
+          "objective": "Distinguish Tessellation from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "617a797b005b9be0-8",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “A set of recurring sizes that defines consistent levels in a text hierarchy”",
+          "options": [
+            "Typographic scale",
+            "Design rationale",
+            "Modular grid",
+            "Tessellation"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “Typographic scale” is “A set of recurring sizes that defines consistent levels in a text hierarchy”.",
+          "skill": "concept",
+          "topic": "Typographic scale",
+          "objective": "Distinguish Typographic scale from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "617a797b005b9be0-9",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “An explanation connecting a design decision to audience needs and observable evidence”",
+          "options": [
+            "Identity system",
+            "Design rationale",
+            "Tessellation",
+            "Typographic scale"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “Design rationale” is “An explanation connecting a design decision to audience needs and observable evidence”.",
+          "skill": "concept",
+          "topic": "Design rationale",
+          "objective": "Distinguish Design rationale from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "617a797b005b9be0-10",
+          "prompt": "The same institution needs signage, stationery and a web masthead. What should define shared colors, mark variants and usage rules?",
+          "options": [
+            "Modular grid",
+            "Typographic scale",
+            "Identity system",
+            "Design rationale"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “Identity system” is “Reusable rules that keep different applications recognizably related”.",
+          "skill": "application",
+          "topic": "Identity system",
+          "objective": "Identify when to apply Identity system in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "617a797b005b9be0-11",
+          "prompt": "Three boards have unequal amounts of text and imagery. What lets the designer place them within a consistent two-dimensional structure?",
+          "options": [
+            "Tessellation",
+            "Design rationale",
+            "Identity system",
+            "Modular grid"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “Modular grid” is “Rows and columns that give content predictable positions across a series of boards”.",
+          "skill": "application",
+          "topic": "Modular grid",
+          "objective": "Identify when to apply Modular grid in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "617a797b005b9be0-12",
+          "prompt": "A facade pattern must extend in both directions. Which concept should the designer check by repeating a tile and inspecting every seam?",
+          "options": [
+            "Tessellation",
+            "Typographic scale",
+            "Identity system",
+            "Modular grid"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “Tessellation” is “An arrangement of tiles that covers a plane without gaps or overlaps”.",
+          "skill": "application",
+          "topic": "Tessellation",
+          "objective": "Identify when to apply Tessellation in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "617a797b005b9be0-13",
+          "prompt": "Headings vary between 26, 27 and 29 points across the boards. Which tool can make equivalent heading levels consistent?",
+          "options": [
+            "Design rationale",
+            "Typographic scale",
+            "Modular grid",
+            "Tessellation"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “Typographic scale” is “A set of recurring sizes that defines consistent levels in a text hierarchy”.",
+          "skill": "application",
+          "topic": "Typographic scale",
+          "objective": "Identify when to apply Typographic scale in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "617a797b005b9be0-14",
+          "prompt": "A reviewer asks why a mark has a larger clear zone after testing at small sizes. Which part of the presentation addresses the question?",
+          "options": [
+            "Identity system",
+            "Tessellation",
+            "Design rationale",
+            "Typographic scale"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “Design rationale” is “An explanation connecting a design decision to audience needs and observable evidence”.",
+          "skill": "application",
+          "topic": "Design rationale",
+          "objective": "Identify when to apply Design rationale in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "617a797b005b9be0-15",
+          "prompt": "A poster needs a quiet area around a dense architectural drawing. What can the designer deliberately increase?",
+          "options": [
+            "Alignment",
+            "Proximity",
+            "Repetition",
+            "Negative space"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “Negative space” is “Unoccupied area that separates elements or establishes a visual shape”.",
+          "skill": "scenario",
+          "topic": "Negative space",
+          "objective": "Identify when to apply Negative space in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "617a797b005b9be0-16",
+          "prompt": "A caption floats a few pixels to the right of its photograph. Which principle suggests moving both left edges onto one guide?",
+          "options": [
+            "Alignment",
+            "Contrast",
+            "Repetition",
+            "Negative space"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “Alignment” is “A shared edge or axis that visually connects separate elements”.",
+          "skill": "scenario",
+          "topic": "Alignment",
+          "objective": "Identify when to apply Alignment in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "617a797b005b9be0-17",
+          "prompt": "Pale lettering disappears against an off-white panel. Which property should be checked first?",
+          "options": [
+            "Proximity",
+            "Contrast",
+            "Negative space",
+            "Alignment"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “Contrast” is “A visible difference in properties such as luminance or weight”.",
+          "skill": "scenario",
+          "topic": "Contrast",
+          "objective": "Identify when to apply Contrast in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "617a797b005b9be0-18",
+          "prompt": "Visitors associate a dimension label with the wrong model. Which principle suggests moving it closer to its intended model?",
+          "options": [
+            "Repetition",
+            "Alignment",
+            "Proximity",
+            "Contrast"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “Proximity” is “Grouping elements by placing related material near one another”.",
+          "skill": "scenario",
+          "topic": "Proximity",
+          "objective": "Identify when to apply Proximity in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "617a797b005b9be0-19",
+          "prompt": "A repeating facade motif occupies three grid units horizontally and two vertically. A panel spans 18 by 10 units. Without scaling, rotation or cropping, how many complete motifs fit?",
+          "options": [
+            "28",
+            "30",
+            "60"
+          ],
+          "correctIndex": 1,
+          "explanation": "Six motifs fit across and five fit down. Their product is thirty.",
+          "skill": "advanced",
+          "topic": "Pattern repeats",
+          "objective": "Apply Pattern repeats in a new situation and justify the result.",
+          "draft": true,
+          "difficulty": "advanced"
+        },
+        {
+          "id": "617a797b005b9be0-20",
+          "prompt": "A board is 630 mm wide. Its two outside margins are 30 mm each and five gutters are 12 mm each. How wide is one of the six equal columns?",
+          "options": [
+            "95 mm",
+            "83 mm",
+            "85 mm"
+          ],
+          "correctIndex": 2,
+          "explanation": "The margins and gutters occupy 120 mm in total. The six columns divide the remaining 510 mm equally.",
+          "skill": "advanced",
+          "topic": "Board geometry",
+          "objective": "Apply Board geometry in a new situation and justify the result.",
+          "draft": true,
+          "difficulty": "advanced"
+        }
+      ]
+    }
+  ]
+}

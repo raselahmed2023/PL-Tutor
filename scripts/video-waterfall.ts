@@ -93,7 +93,7 @@ export function discoveryQuery(request: ClassSourcingRequest, pool: keyof typeof
   const subject = request.courseCode === "PL-CSF-101"
     ? (request.moduleTitle ?? course).replace(/^Introduction to /i, "")
     : course;
-  const context = [subject, title.slice(0, 100), (request.targetDurationMinutes ?? 120) <= 50 ? "lesson" : "lecture"];
+  const context = [subject, title.slice(0, 100), "lecture"];
   return [...new Set(context.filter(Boolean)), languages[pool]].join(" ").replace(/\s+/g," ").trim();
 }
 

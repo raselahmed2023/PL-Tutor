@@ -82,6 +82,34 @@ export function InlineStageRenderer({
           onTimestamp={onTimestamp} onComplete={onComplete}/>
       )}
 
+      {(item.itemType === "class" || item.itemType === "conceptual_session") && item.readingResources.length > 0 && (
+        <section className={styles.section} data-allow-copy="true" aria-label="Recommended Blogs and Reading">
+          <div className={styles.readingsHeader}>
+            <h3>Recommended Blogs &amp; Reading</h3>
+            <span className={styles.readingsCount}>{item.readingResources.length} curated guides</span>
+          </div>
+          <div className={styles.readingsGrid}>
+            {item.readingResources.map((resource) => (
+              <a
+                key={resource.url}
+                href={resource.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                className={styles.readingCard}
+              >
+                <div className={styles.readingMeta}>
+                  <span className={styles.readingType} data-reading-type={resource.type}>{resource.type}</span>
+                  <span className={styles.readingSource}>{resource.source}</span>
+                </div>
+                <strong className={styles.readingTitle}>{resource.title}</strong>
+                <p className={styles.readingSummary}>{resource.summary}</p>
+                <span className={styles.readingAction}>Open article &amp; read ↗</span>
+              </a>
+            ))}
+          </div>
+        </section>
+      )}
+
       {item.topicBullets.length > 0 && (
         <div className={styles.section}>
           <h3>Today&apos;s Plan</h3>

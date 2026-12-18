@@ -1,0 +1,122 @@
+{
+  "courseCode": "PL-PDM-201",
+  "items": [
+    {
+      "itemKey": "m01-i01-class-01-user-research-empathy-problem-discovery",
+      "moduleOrder": 1,
+      "itemOrder": 1,
+      "title": "Class 01: User Research, Empathy & Problem Discovery",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m01-i03-class-02-information-architecture-user-flows-wireframing",
+      "moduleOrder": 1,
+      "itemOrder": 3,
+      "title": "Class 02: Information Architecture, User Flows & Wireframing",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m02-i01-class-03-usability-testing-qualitative-validation",
+      "moduleOrder": 2,
+      "itemOrder": 1,
+      "title": "Class 03: Usability Testing & Qualitative Validation",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m02-i03-class-04-core-product-metrics-funnels-activation",
+      "moduleOrder": 2,
+      "itemOrder": 3,
+      "title": "Class 04: Core Product Metrics, Funnels & Activation",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m03-i01-class-05-prds-product-specs-outcome-driven-roadmapping",
+      "moduleOrder": 3,
+      "itemOrder": 1,
+      "title": "Class 05: PRDs, Product Specs & Outcome-Driven Roadmapping",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m03-i03-class-06-prioritization-frameworks-rice-kano-opportunity-sizing",
+      "moduleOrder": 3,
+      "itemOrder": 3,
+      "title": "Class 06: Prioritization Frameworks — RICE, Kano & Opportunity Sizing",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m04-i01-class-07-north-star-metrics-a-b-testing-experimentation",
+      "moduleOrder": 4,
+      "itemOrder": 1,
+      "title": "Class 07: North Star Metrics & A/B Testing Experimentation",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m04-i03-class-08-go-to-market-gtm-launch-stakeholder-alignment-pm-cases",
+      "moduleOrder": 4,
+      "itemOrder": 3,
+      "title": "Class 08: Go-To-Market (GTM) Launch, Stakeholder Alignment & PM Cases",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m05-i01-class-09-visual-hierarchy-typography-grids-layout-systems",
+      "moduleOrder": 5,
+      "itemOrder": 1,
+      "title": "Class 09: Visual Hierarchy, Typography, Grids & Layout Systems",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m05-i03-class-10-figma-auto-layout-constraints-component-architecture",
+      "moduleOrder": 5,
+      "itemOrder": 3,
+      "title": "Class 10: Figma Auto-Layout, Constraints & Component Architecture",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m06-i01-class-11-design-tokens-scalable-design-systems",
+      "moduleOrder": 6,
+      "itemOrder": 1,
+      "title": "Class 11: Design Tokens & Scalable Design Systems",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m06-i03-class-12-interactive-prototyping-accessibility-wcag-dev-handoff",
+      "moduleOrder": 6,
+      "itemOrder": 3,
+      "title": "Class 12: Interactive Prototyping, Accessibility (WCAG) & Dev Handoff",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m07-i01-class-13-cross-functional-product-delivery-critique-launch-revie",
+      "moduleOrder": 7,
+      "itemOrder": 1,
+      "title": "Class 13: Cross-Functional Product Delivery, Critique & Launch Reviews",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    }
+  ]
+}

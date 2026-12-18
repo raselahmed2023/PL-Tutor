@@ -164,11 +164,33 @@
 
 .moduleHeader {
   display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: .5rem;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
   margin-bottom: .5rem;
+  list-style: none;
+}
+
+.moduleHeader::-webkit-details-marker {
+  display: none;
+}
+
+.moduleHeaderTitleRow {
+  display: flex;
+  align-items: flex-start;
+  gap: .45rem;
+  width: 100%;
+  min-width: 0;
+  font-size: .88rem;
+  font-weight: 650;
+  line-height: 1.38;
+  color: #f4f4f4;
+}
+
+.moduleTitleText {
+  flex: 1;
+  min-width: 0;
+  overflow-wrap: break-word;
 }
 
 .moduleHeader h3 {
@@ -189,19 +211,33 @@
 .itemButton {
   width: 100%;
   display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: .45rem;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
   text-align: left;
   color: #c6d1ca;
   background: #0b0e0d;
   border: 1px solid #2a302d;
   border-radius: 8px;
-  padding: .5rem .6rem;
+  padding: .55rem .65rem;
   font-size: .78rem;
   line-height: 1.4;
   cursor: pointer;
+}
+
+.itemTitleText {
+  width: 100%;
+  min-width: 0;
+  overflow-wrap: break-word;
+}
+
+.itemMetaRow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  width: 100%;
+  min-width: 0;
 }
 
 .itemButton[aria-current="true"] {
@@ -217,11 +253,13 @@
 
 .lockBadge {
   flex: none;
+  max-width: 100%;
+  white-space: normal;
   color: #fbbf24;
   background: #1a1408;
   border: 1px solid #47381b;
   border-radius: 999px;
-  padding: .14rem .45rem;
+  padding: .16rem .55rem;
   font: 600 .64rem/1.35 ui-monospace, monospace;
   letter-spacing: .02em;
 }
@@ -234,9 +272,8 @@
 .missionTitle, .moduleHeader, .drawer summary, .stage summary {
   cursor: pointer;
 }
-.moduleHeader::before { content: "+"; color: #10b981; }
-.module[open] > .moduleHeader::before { content: "−"; }
-.moduleHeader > span:first-child { flex: 1; }
+.moduleHeaderTitleRow::before { content: "+"; color: #10b981; flex: none; }
+.module[open] > .moduleHeader > .moduleHeaderTitleRow::before { content: "−"; }
 .source, .submissionBox input {
   display: block;
   width: 100%;
@@ -261,3 +298,98 @@
   overflow: auto;
 }
 .drawer::backdrop { background: #000a; }
+
+/* ---------- Recommended Blogs & Reading Section ---------- */
+.readingsHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: .5rem;
+  margin-bottom: .75rem;
+}
+.readingsHeader h3 {
+  margin: 0;
+}
+.readingsCount {
+  font: 600 .68rem/1.3 ui-monospace, monospace;
+  text-transform: uppercase;
+  letter-spacing: .06em;
+  color: #6ee7b7;
+  padding: .16rem .5rem;
+  border-radius: 999px;
+  background: rgb(16 185 129 / 12%);
+  border: 1px solid rgb(16 185 129 / 35%);
+}
+.readingsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(15.5rem, 1fr));
+  gap: .75rem;
+}
+.readingCard {
+  display: flex;
+  flex-direction: column;
+  gap: .42rem;
+  padding: .85rem .95rem;
+  border-radius: 10px;
+  border: 1px solid #26312b;
+  background: #0b0e0d;
+  color: inherit;
+  text-decoration: none;
+  transition: border-color .18s ease, background-color .18s ease, transform .18s ease;
+}
+.readingCard:hover {
+  transform: translate3d(0, -1px, 0);
+  border-color: #10b981;
+  background: #101714;
+}
+.readingMeta {
+  display: flex;
+  align-items: center;
+  gap: .45rem;
+  flex-wrap: wrap;
+}
+.readingType {
+  font: 700 .62rem/1.3 ui-monospace, monospace;
+  text-transform: uppercase;
+  letter-spacing: .06em;
+  padding: .12rem .42rem;
+  border-radius: 4px;
+  background: rgb(16 185 129 / 16%);
+  color: #6ee7b7;
+  border: 1px solid rgb(16 185 129 / 38%);
+}
+.readingType[data-reading-type="docs"] {
+  background: rgb(56 189 248 / 14%);
+  color: #7dd3fc;
+  border-color: rgb(56 189 248 / 38%);
+}
+.readingType[data-reading-type="guide"] {
+  background: rgb(245 158 11 / 14%);
+  color: #fcd34d;
+  border-color: rgb(245 158 11 / 38%);
+}
+.readingSource {
+  font-size: .74rem;
+  font-weight: 600;
+  color: #a1a1aa;
+}
+.readingTitle {
+  font-size: .9rem;
+  line-height: 1.35;
+  color: #f4f4f5;
+  font-weight: 650;
+}
+.readingSummary {
+  margin: 0;
+  font-size: .8rem;
+  line-height: 1.48;
+  color: #a1a1aa;
+}
+.readingAction {
+  margin-top: auto;
+  padding-top: .25rem;
+  font-size: .76rem;
+  font-weight: 600;
+  color: #10b981;
+}

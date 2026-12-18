@@ -1,0 +1,1677 @@
+{
+  "courseCode": "PL-AIE-401",
+  "items": [
+    {
+      "itemKey": "m01-i01-class-01-must-know-llm-rag-mcp-agent-fine-tuning-quantization",
+      "moduleOrder": 1,
+      "itemOrder": 1,
+      "title": "Class 01: Must Know — LLM, RAG, MCP, Agent, Fine-Tuning, Quantization",
+      "resources": [
+        {
+          "title": "Model Context Protocol (MCP) Architecture Introduction",
+          "url": "https://modelcontextprotocol.io/introduction",
+          "source": "MCP Specification",
+          "summary": "Official protocol specification for connecting AI applications securely to external tools and data sources.",
+          "type": "docs"
+        },
+        {
+          "title": "Anthropic Guide: Building Effective AI Agents & Workflows",
+          "url": "https://www.anthropic.com/engineering/building-effective-agents",
+          "source": "Anthropic Engineering",
+          "summary": "Production engineering patterns comparing deterministic workflows, routing, tool use, and autonomous agents.",
+          "type": "blog"
+        }
+      ]
+    },
+    {
+      "itemKey": "m02-i01-class-02-ml-landscape-supervised-unsupervised-learning-workflow",
+      "moduleOrder": 2,
+      "itemOrder": 1,
+      "title": "Class 02: ML Landscape — Supervised, Unsupervised & Learning Workflow",
+      "resources": [
+        {
+          "title": "n8n Official Documentation: Workflows, Webhooks & Error Handling",
+          "url": "https://docs.n8n.io/workflows/",
+          "source": "n8n Docs",
+          "summary": "Official guide for building deterministic automation graphs, webhook triggers, retries, and AI agent nodes.",
+          "type": "docs"
+        },
+        {
+          "title": "scikit-learn User Guide: Supervised, Unsupervised & Model Evaluation",
+          "url": "https://scikit-learn.org/stable/user_guide.html",
+          "source": "scikit-learn Docs",
+          "summary": "Official ML guide for feature pipelines, cross-validation, tree ensembles, and bias-variance diagnostics.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m02-i02-class-03-regression-regularization",
+      "moduleOrder": 2,
+      "itemOrder": 2,
+      "title": "Class 03: Regression & Regularization",
+      "resources": [
+        {
+          "title": "scikit-learn User Guide: Supervised, Unsupervised & Model Evaluation",
+          "url": "https://scikit-learn.org/stable/user_guide.html",
+          "source": "scikit-learn Docs",
+          "summary": "Official ML guide for feature pipelines, cross-validation, tree ensembles, and bias-variance diagnostics.",
+          "type": "docs"
+        },
+        {
+          "title": "FastAPI Tutorial & Async Request Handling",
+          "url": "https://fastapi.tiangolo.com/tutorial/",
+          "source": "FastAPI Docs",
+          "summary": "Step-by-step official documentation for Pydantic validation, dependency injection, and async endpoints.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m02-i03-class-04-tree-models-classical-ml",
+      "moduleOrder": 2,
+      "itemOrder": 3,
+      "title": "Class 04: Tree Models & Classical ML",
+      "resources": [
+        {
+          "title": "pgvector: Open-Source Vector Similarity Search for PostgreSQL",
+          "url": "https://github.com/pgvector/pgvector",
+          "source": "pgvector",
+          "summary": "Technical reference covering HNSW vs IVFFlat indexing, distance operators, and hybrid SQL vector retrieval.",
+          "type": "guide"
+        },
+        {
+          "title": "Hugging Face LLM Course & PEFT Fine-Tuning Docs",
+          "url": "https://huggingface.co/learn/nlp-course",
+          "source": "Hugging Face",
+          "summary": "Comprehensive open course covering tokenization, pretrained transformers, datasets, and parameter-efficient fine-tuning.",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m02-i04-class-05-unsupervised-learning-dimensionality-reduction",
+      "moduleOrder": 2,
+      "itemOrder": 4,
+      "title": "Class 05: Unsupervised Learning & Dimensionality Reduction",
+      "resources": [
+        {
+          "title": "Anthropic Guide: Building Effective AI Agents & Workflows",
+          "url": "https://www.anthropic.com/engineering/building-effective-agents",
+          "source": "Anthropic Engineering",
+          "summary": "Production engineering patterns comparing deterministic workflows, routing, tool use, and autonomous agents.",
+          "type": "blog"
+        },
+        {
+          "title": "OpenAI Guide: Prompt Engineering & Evals Best Practices",
+          "url": "https://platform.openai.com/docs/guides/prompt-engineering",
+          "source": "OpenAI Docs",
+          "summary": "Official engineering reference for reliable instructions, structured extraction, and systematic LLM evaluation.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m02-i05-class-06-self-supervised-contrastive-representation-learning",
+      "moduleOrder": 2,
+      "itemOrder": 5,
+      "title": "Class 06: Self-Supervised, Contrastive & Representation Learning",
+      "resources": [
+        {
+          "title": "Anthropic Guide: Building Effective AI Agents & Workflows",
+          "url": "https://www.anthropic.com/engineering/building-effective-agents",
+          "source": "Anthropic Engineering",
+          "summary": "Production engineering patterns comparing deterministic workflows, routing, tool use, and autonomous agents.",
+          "type": "blog"
+        },
+        {
+          "title": "The Illustrated Transformer",
+          "url": "https://jalammar.github.io/illustrated-transformer/",
+          "source": "Jay Alammar",
+          "summary": "Visual step-by-step blog walkthrough of multi-head self-attention, positional encoding, and transformers.",
+          "type": "blog"
+        }
+      ]
+    },
+    {
+      "itemKey": "m02-i06-class-07-ranking-arima-causal-inference",
+      "moduleOrder": 2,
+      "itemOrder": 6,
+      "title": "Class 07: Ranking, ARIMA & Causal Inference",
+      "resources": [
+        {
+          "title": "vLLM Documentation: High-Throughput LLM Serving",
+          "url": "https://docs.vllm.ai/en/latest/",
+          "source": "vLLM Docs",
+          "summary": "Official reference on PagedAttention, continuous batching, quantization formats, and GPU inference optimization.",
+          "type": "docs"
+        },
+        {
+          "title": "FastAPI Tutorial & Async Request Handling",
+          "url": "https://fastapi.tiangolo.com/tutorial/",
+          "source": "FastAPI Docs",
+          "summary": "Step-by-step official documentation for Pydantic validation, dependency injection, and async endpoints.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m02-i07-class-08-reinforcement-learning-explainable-ai",
+      "moduleOrder": 2,
+      "itemOrder": 7,
+      "title": "Class 08: Reinforcement Learning & Explainable AI",
+      "resources": [
+        {
+          "title": "Hugging Face LLM Course & PEFT Fine-Tuning Docs",
+          "url": "https://huggingface.co/learn/nlp-course",
+          "source": "Hugging Face",
+          "summary": "Comprehensive open course covering tokenization, pretrained transformers, datasets, and parameter-efficient fine-tuning.",
+          "type": "guide"
+        },
+        {
+          "title": "FastAPI Tutorial & Async Request Handling",
+          "url": "https://fastapi.tiangolo.com/tutorial/",
+          "source": "FastAPI Docs",
+          "summary": "Step-by-step official documentation for Pydantic validation, dependency injection, and async endpoints.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m03-i01-class-09-neural-network-foundations-mlp",
+      "moduleOrder": 3,
+      "itemOrder": 1,
+      "title": "Class 09: Neural Network Foundations & MLP",
+      "resources": [
+        {
+          "title": "PyTorch Tutorials: Tensors, Autograd & Neural Networks",
+          "url": "https://pytorch.org/tutorials/beginner/basics/intro.html",
+          "source": "PyTorch Docs",
+          "summary": "Official hands-on guide to tensor computation graphs, loss optimization, and modular neural architectures.",
+          "type": "docs"
+        },
+        {
+          "title": "FastAPI Tutorial & Async Request Handling",
+          "url": "https://fastapi.tiangolo.com/tutorial/",
+          "source": "FastAPI Docs",
+          "summary": "Step-by-step official documentation for Pydantic validation, dependency injection, and async endpoints.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m03-i02-class-10-backpropagation-math-optimization",
+      "moduleOrder": 3,
+      "itemOrder": 2,
+      "title": "Class 10: Backpropagation Math & Optimization",
+      "resources": [
+        {
+          "title": "PyTorch Tutorials: Tensors, Autograd & Neural Networks",
+          "url": "https://pytorch.org/tutorials/beginner/basics/intro.html",
+          "source": "PyTorch Docs",
+          "summary": "Official hands-on guide to tensor computation graphs, loss optimization, and modular neural architectures.",
+          "type": "docs"
+        },
+        {
+          "title": "FastAPI Tutorial & Async Request Handling",
+          "url": "https://fastapi.tiangolo.com/tutorial/",
+          "source": "FastAPI Docs",
+          "summary": "Step-by-step official documentation for Pydantic validation, dependency injection, and async endpoints.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m03-i03-class-11-normalization-regularization-training-stability",
+      "moduleOrder": 3,
+      "itemOrder": 3,
+      "title": "Class 11: Normalization, Regularization & Training Stability",
+      "resources": [
+        {
+          "title": "PyTorch Tutorials: Tensors, Autograd & Neural Networks",
+          "url": "https://pytorch.org/tutorials/beginner/basics/intro.html",
+          "source": "PyTorch Docs",
+          "summary": "Official hands-on guide to tensor computation graphs, loss optimization, and modular neural architectures.",
+          "type": "docs"
+        },
+        {
+          "title": "FastAPI Tutorial & Async Request Handling",
+          "url": "https://fastapi.tiangolo.com/tutorial/",
+          "source": "FastAPI Docs",
+          "summary": "Step-by-step official documentation for Pydantic validation, dependency injection, and async endpoints.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m03-i04-class-12-cnns-detection-segmentation",
+      "moduleOrder": 3,
+      "itemOrder": 4,
+      "title": "Class 12: CNNs, Detection & Segmentation",
+      "resources": [
+        {
+          "title": "PyTorch Tutorials: Tensors, Autograd & Neural Networks",
+          "url": "https://pytorch.org/tutorials/beginner/basics/intro.html",
+          "source": "PyTorch Docs",
+          "summary": "Official hands-on guide to tensor computation graphs, loss optimization, and modular neural architectures.",
+          "type": "docs"
+        },
+        {
+          "title": "FastAPI Tutorial & Async Request Handling",
+          "url": "https://fastapi.tiangolo.com/tutorial/",
+          "source": "FastAPI Docs",
+          "summary": "Step-by-step official documentation for Pydantic validation, dependency injection, and async endpoints.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m03-i05-class-13-lstm-gru-sequence-modeling",
+      "moduleOrder": 3,
+      "itemOrder": 5,
+      "title": "Class 13: LSTM, GRU & Sequence Modeling",
+      "resources": [
+        {
+          "title": "The Illustrated Transformer",
+          "url": "https://jalammar.github.io/illustrated-transformer/",
+          "source": "Jay Alammar",
+          "summary": "Visual step-by-step blog walkthrough of multi-head self-attention, positional encoding, and transformers.",
+          "type": "blog"
+        },
+        {
+          "title": "PyTorch Tutorials: Tensors, Autograd & Neural Networks",
+          "url": "https://pytorch.org/tutorials/beginner/basics/intro.html",
+          "source": "PyTorch Docs",
+          "summary": "Official hands-on guide to tensor computation graphs, loss optimization, and modular neural architectures.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m03-i06-class-14-gnns-pytorch-tensorflow",
+      "moduleOrder": 3,
+      "itemOrder": 6,
+      "title": "Class 14: GNNs, PyTorch & TensorFlow",
+      "resources": [
+        {
+          "title": "PyTorch Tutorials: Tensors, Autograd & Neural Networks",
+          "url": "https://pytorch.org/tutorials/beginner/basics/intro.html",
+          "source": "PyTorch Docs",
+          "summary": "Official hands-on guide to tensor computation graphs, loss optimization, and modular neural architectures.",
+          "type": "docs"
+        },
+        {
+          "title": "n8n Official Documentation: Workflows, Webhooks & Error Handling",
+          "url": "https://docs.n8n.io/workflows/",
+          "source": "n8n Docs",
+          "summary": "Official guide for building deterministic automation graphs, webhook triggers, retries, and AI agent nodes.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m04-i01-class-15-bpe-embeddings-tokenization",
+      "moduleOrder": 4,
+      "itemOrder": 1,
+      "title": "Class 15: BPE, Embeddings & Tokenization",
+      "resources": [
+        {
+          "title": "The Illustrated Transformer",
+          "url": "https://jalammar.github.io/illustrated-transformer/",
+          "source": "Jay Alammar",
+          "summary": "Visual step-by-step blog walkthrough of multi-head self-attention, positional encoding, and transformers.",
+          "type": "blog"
+        },
+        {
+          "title": "Hugging Face LLM Course & PEFT Fine-Tuning Docs",
+          "url": "https://huggingface.co/learn/nlp-course",
+          "source": "Hugging Face",
+          "summary": "Comprehensive open course covering tokenization, pretrained transformers, datasets, and parameter-efficient fine-tuning.",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m04-i02-class-16-q-k-v-math-d-k-causal-masking",
+      "moduleOrder": 4,
+      "itemOrder": 2,
+      "title": "Class 16: Q/K/V Math, √d_k & Causal Masking",
+      "resources": [
+        {
+          "title": "The Illustrated Transformer",
+          "url": "https://jalammar.github.io/illustrated-transformer/",
+          "source": "Jay Alammar",
+          "summary": "Visual step-by-step blog walkthrough of multi-head self-attention, positional encoding, and transformers.",
+          "type": "blog"
+        },
+        {
+          "title": "Hugging Face LLM Course & PEFT Fine-Tuning Docs",
+          "url": "https://huggingface.co/learn/nlp-course",
+          "source": "Hugging Face",
+          "summary": "Comprehensive open course covering tokenization, pretrained transformers, datasets, and parameter-efficient fine-tuning.",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m04-i03-class-17-multi-head-cross-attention",
+      "moduleOrder": 4,
+      "itemOrder": 3,
+      "title": "Class 17: Multi-Head & Cross-Attention",
+      "resources": [
+        {
+          "title": "The Illustrated Transformer",
+          "url": "https://jalammar.github.io/illustrated-transformer/",
+          "source": "Jay Alammar",
+          "summary": "Visual step-by-step blog walkthrough of multi-head self-attention, positional encoding, and transformers.",
+          "type": "blog"
+        },
+        {
+          "title": "Hugging Face LLM Course & PEFT Fine-Tuning Docs",
+          "url": "https://huggingface.co/learn/nlp-course",
+          "source": "Hugging Face",
+          "summary": "Comprehensive open course covering tokenization, pretrained transformers, datasets, and parameter-efficient fine-tuning.",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m04-i04-class-18-rope-alibi-yarn-ffn",
+      "moduleOrder": 4,
+      "itemOrder": 4,
+      "title": "Class 18: RoPE, ALiBi, YaRN & FFN",
+      "resources": [
+        {
+          "title": "The Illustrated Transformer",
+          "url": "https://jalammar.github.io/illustrated-transformer/",
+          "source": "Jay Alammar",
+          "summary": "Visual step-by-step blog walkthrough of multi-head self-attention, positional encoding, and transformers.",
+          "type": "blog"
+        },
+        {
+          "title": "pgvector: Open-Source Vector Similarity Search for PostgreSQL",
+          "url": "https://github.com/pgvector/pgvector",
+          "source": "pgvector",
+          "summary": "Technical reference covering HNSW vs IVFFlat indexing, distance operators, and hybrid SQL vector retrieval.",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m05-i01-class-19-temperature-top-k-top-p-beam-search-logprobs",
+      "moduleOrder": 5,
+      "itemOrder": 1,
+      "title": "Class 19: Temperature, Top-k/Top-p, Beam Search & Logprobs",
+      "resources": [
+        {
+          "title": "The Illustrated Transformer",
+          "url": "https://jalammar.github.io/illustrated-transformer/",
+          "source": "Jay Alammar",
+          "summary": "Visual step-by-step blog walkthrough of multi-head self-attention, positional encoding, and transformers.",
+          "type": "blog"
+        },
+        {
+          "title": "Anthropic Guide: Building Effective AI Agents & Workflows",
+          "url": "https://www.anthropic.com/engineering/building-effective-agents",
+          "source": "Anthropic Engineering",
+          "summary": "Production engineering patterns comparing deterministic workflows, routing, tool use, and autonomous agents.",
+          "type": "blog"
+        }
+      ]
+    },
+    {
+      "itemKey": "m05-i02-class-20-constrained-decoding-streaming-hallucinations",
+      "moduleOrder": 5,
+      "itemOrder": 2,
+      "title": "Class 20: Constrained Decoding, Streaming & Hallucinations",
+      "resources": [
+        {
+          "title": "FastAPI Tutorial & Async Request Handling",
+          "url": "https://fastapi.tiangolo.com/tutorial/",
+          "source": "FastAPI Docs",
+          "summary": "Step-by-step official documentation for Pydantic validation, dependency injection, and async endpoints.",
+          "type": "docs"
+        },
+        {
+          "title": "Vercel AI SDK: Streaming Text, Tools & Structured Objects",
+          "url": "https://ai-sdk.dev/docs/introduction",
+          "source": "Vercel AI SDK",
+          "summary": "Official TypeScript SDK guide for streaming LLM responses, typed tool invocation, and multi-provider adapters.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m06-i01-class-21-flash-attention-sliding-window-attention-sinks-mamba",
+      "moduleOrder": 6,
+      "itemOrder": 1,
+      "title": "Class 21: Flash Attention, Sliding Window, Attention Sinks & Mamba",
+      "resources": [
+        {
+          "title": "The Illustrated Transformer",
+          "url": "https://jalammar.github.io/illustrated-transformer/",
+          "source": "Jay Alammar",
+          "summary": "Visual step-by-step blog walkthrough of multi-head self-attention, positional encoding, and transformers.",
+          "type": "blog"
+        },
+        {
+          "title": "FastAPI Tutorial & Async Request Handling",
+          "url": "https://fastapi.tiangolo.com/tutorial/",
+          "source": "FastAPI Docs",
+          "summary": "Step-by-step official documentation for Pydantic validation, dependency injection, and async endpoints.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m06-i02-class-22-moe-gqa-mla-swiglu-deepseek-v4",
+      "moduleOrder": 6,
+      "itemOrder": 2,
+      "title": "Class 22: MoE, GQA, MLA, SwiGLU & DeepSeek-V4",
+      "resources": [
+        {
+          "title": "The Illustrated Transformer",
+          "url": "https://jalammar.github.io/illustrated-transformer/",
+          "source": "Jay Alammar",
+          "summary": "Visual step-by-step blog walkthrough of multi-head self-attention, positional encoding, and transformers.",
+          "type": "blog"
+        },
+        {
+          "title": "vLLM Documentation: High-Throughput LLM Serving",
+          "url": "https://docs.vllm.ai/en/latest/",
+          "source": "vLLM Docs",
+          "summary": "Official reference on PagedAttention, continuous batching, quantization formats, and GPU inference optimization.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m06-i03-class-23-modern-llm-architecture-synthesis",
+      "moduleOrder": 6,
+      "itemOrder": 3,
+      "title": "Class 23: Modern LLM Architecture Synthesis",
+      "resources": [
+        {
+          "title": "The Illustrated Transformer",
+          "url": "https://jalammar.github.io/illustrated-transformer/",
+          "source": "Jay Alammar",
+          "summary": "Visual step-by-step blog walkthrough of multi-head self-attention, positional encoding, and transformers.",
+          "type": "blog"
+        },
+        {
+          "title": "Anthropic Guide: Building Effective AI Agents & Workflows",
+          "url": "https://www.anthropic.com/engineering/building-effective-agents",
+          "source": "Anthropic Engineering",
+          "summary": "Production engineering patterns comparing deterministic workflows, routing, tool use, and autonomous agents.",
+          "type": "blog"
+        }
+      ]
+    },
+    {
+      "itemKey": "m07-i01-class-24-slms-large-reasoning-models",
+      "moduleOrder": 7,
+      "itemOrder": 1,
+      "title": "Class 24: SLMs & Large Reasoning Models",
+      "resources": [
+        {
+          "title": "Docker Get Started: Containers, Images & Compose",
+          "url": "https://docs.docker.com/get-started/",
+          "source": "Docker Docs",
+          "summary": "Official guide to reproducible container builds, multi-service Compose stacks, and runtime isolation.",
+          "type": "docs"
+        },
+        {
+          "title": "The Illustrated Transformer",
+          "url": "https://jalammar.github.io/illustrated-transformer/",
+          "source": "Jay Alammar",
+          "summary": "Visual step-by-step blog walkthrough of multi-head self-attention, positional encoding, and transformers.",
+          "type": "blog"
+        }
+      ]
+    },
+    {
+      "itemKey": "m07-i02-class-25-recursive-lms-diffusion-lms-jev-system-one-models",
+      "moduleOrder": 7,
+      "itemOrder": 2,
+      "title": "Class 25: Recursive LMs, Diffusion LMs & Jev System One Models",
+      "resources": [
+        {
+          "title": "vLLM Documentation: High-Throughput LLM Serving",
+          "url": "https://docs.vllm.ai/en/latest/",
+          "source": "vLLM Docs",
+          "summary": "Official reference on PagedAttention, continuous batching, quantization formats, and GPU inference optimization.",
+          "type": "docs"
+        },
+        {
+          "title": "FastAPI Tutorial & Async Request Handling",
+          "url": "https://fastapi.tiangolo.com/tutorial/",
+          "source": "FastAPI Docs",
+          "summary": "Step-by-step official documentation for Pydantic validation, dependency injection, and async endpoints.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m08-i01-class-26-pretraining-chinchilla-model-collapse-synthetic-data",
+      "moduleOrder": 8,
+      "itemOrder": 1,
+      "title": "Class 26: Pretraining, Chinchilla, Model Collapse & Synthetic Data",
+      "resources": [
+        {
+          "title": "PyTorch Tutorials: Tensors, Autograd & Neural Networks",
+          "url": "https://pytorch.org/tutorials/beginner/basics/intro.html",
+          "source": "PyTorch Docs",
+          "summary": "Official hands-on guide to tensor computation graphs, loss optimization, and modular neural architectures.",
+          "type": "docs"
+        },
+        {
+          "title": "Hugging Face LLM Course & PEFT Fine-Tuning Docs",
+          "url": "https://huggingface.co/learn/nlp-course",
+          "source": "Hugging Face",
+          "summary": "Comprehensive open course covering tokenization, pretrained transformers, datasets, and parameter-efficient fine-tuning.",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m08-i02-class-27-instruction-tuning-lora-qlora-prefix-tuning",
+      "moduleOrder": 8,
+      "itemOrder": 2,
+      "title": "Class 27: Instruction Tuning, LoRA, QLoRA & Prefix Tuning",
+      "resources": [
+        {
+          "title": "Hugging Face LLM Course & PEFT Fine-Tuning Docs",
+          "url": "https://huggingface.co/learn/nlp-course",
+          "source": "Hugging Face",
+          "summary": "Comprehensive open course covering tokenization, pretrained transformers, datasets, and parameter-efficient fine-tuning.",
+          "type": "guide"
+        },
+        {
+          "title": "Anthropic Guide: Building Effective AI Agents & Workflows",
+          "url": "https://www.anthropic.com/engineering/building-effective-agents",
+          "source": "Anthropic Engineering",
+          "summary": "Production engineering patterns comparing deterministic workflows, routing, tool use, and autonomous agents.",
+          "type": "blog"
+        }
+      ]
+    },
+    {
+      "itemKey": "m08-i03-class-28-distillation-slerp-ties-dare-merging",
+      "moduleOrder": 8,
+      "itemOrder": 3,
+      "title": "Class 28: Distillation, SLERP, TIES & DARE Merging",
+      "resources": [
+        {
+          "title": "Anthropic Guide: Building Effective AI Agents & Workflows",
+          "url": "https://www.anthropic.com/engineering/building-effective-agents",
+          "source": "Anthropic Engineering",
+          "summary": "Production engineering patterns comparing deterministic workflows, routing, tool use, and autonomous agents.",
+          "type": "blog"
+        },
+        {
+          "title": "OpenAI Guide: Prompt Engineering & Evals Best Practices",
+          "url": "https://platform.openai.com/docs/guides/prompt-engineering",
+          "source": "OpenAI Docs",
+          "summary": "Official engineering reference for reliable instructions, structured extraction, and systematic LLM evaluation.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m08-i04-class-29-rlhf-reward-models-ppo-reward-hacking",
+      "moduleOrder": 8,
+      "itemOrder": 4,
+      "title": "Class 29: RLHF, Reward Models, PPO & Reward Hacking",
+      "resources": [
+        {
+          "title": "Anthropic Guide: Building Effective AI Agents & Workflows",
+          "url": "https://www.anthropic.com/engineering/building-effective-agents",
+          "source": "Anthropic Engineering",
+          "summary": "Production engineering patterns comparing deterministic workflows, routing, tool use, and autonomous agents.",
+          "type": "blog"
+        },
+        {
+          "title": "OpenAI Guide: Prompt Engineering & Evals Best Practices",
+          "url": "https://platform.openai.com/docs/guides/prompt-engineering",
+          "source": "OpenAI Docs",
+          "summary": "Official engineering reference for reliable instructions, structured extraction, and systematic LLM evaluation.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m08-i05-class-30-dpo-grpo-rlaif-rlvr-ai-alignment",
+      "moduleOrder": 8,
+      "itemOrder": 5,
+      "title": "Class 30: DPO, GRPO, RLAIF, RLVR & AI Alignment",
+      "resources": [
+        {
+          "title": "Anthropic Guide: Building Effective AI Agents & Workflows",
+          "url": "https://www.anthropic.com/engineering/building-effective-agents",
+          "source": "Anthropic Engineering",
+          "summary": "Production engineering patterns comparing deterministic workflows, routing, tool use, and autonomous agents.",
+          "type": "blog"
+        },
+        {
+          "title": "OpenAI Guide: Prompt Engineering & Evals Best Practices",
+          "url": "https://platform.openai.com/docs/guides/prompt-engineering",
+          "source": "OpenAI Docs",
+          "summary": "Official engineering reference for reliable instructions, structured extraction, and systematic LLM evaluation.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m09-i01-class-31-in-context-learning-cot-self-consistency-tot",
+      "moduleOrder": 9,
+      "itemOrder": 1,
+      "title": "Class 31: In-Context Learning, CoT, Self-Consistency & ToT",
+      "resources": [
+        {
+          "title": "OpenAI Guide: Prompt Engineering & Evals Best Practices",
+          "url": "https://platform.openai.com/docs/guides/prompt-engineering",
+          "source": "OpenAI Docs",
+          "summary": "Official engineering reference for reliable instructions, structured extraction, and systematic LLM evaluation.",
+          "type": "docs"
+        },
+        {
+          "title": "Anthropic Guide: Building Effective AI Agents & Workflows",
+          "url": "https://www.anthropic.com/engineering/building-effective-agents",
+          "source": "Anthropic Engineering",
+          "summary": "Production engineering patterns comparing deterministic workflows, routing, tool use, and autonomous agents.",
+          "type": "blog"
+        }
+      ]
+    },
+    {
+      "itemKey": "m09-i02-class-32-context-engineering-compaction-caching-system-prompts",
+      "moduleOrder": 9,
+      "itemOrder": 2,
+      "title": "Class 32: Context Engineering, Compaction, Caching & System Prompts",
+      "resources": [
+        {
+          "title": "OpenAI Guide: Prompt Engineering & Evals Best Practices",
+          "url": "https://platform.openai.com/docs/guides/prompt-engineering",
+          "source": "OpenAI Docs",
+          "summary": "Official engineering reference for reliable instructions, structured extraction, and systematic LLM evaluation.",
+          "type": "docs"
+        },
+        {
+          "title": "Anthropic Guide: Building Effective AI Agents & Workflows",
+          "url": "https://www.anthropic.com/engineering/building-effective-agents",
+          "source": "Anthropic Engineering",
+          "summary": "Production engineering patterns comparing deterministic workflows, routing, tool use, and autonomous agents.",
+          "type": "blog"
+        }
+      ]
+    },
+    {
+      "itemKey": "m10-i01-class-33-embeddings-matryoshka-similarity",
+      "moduleOrder": 10,
+      "itemOrder": 1,
+      "title": "Class 33: Embeddings, Matryoshka & Similarity",
+      "resources": [
+        {
+          "title": "pgvector: Open-Source Vector Similarity Search for PostgreSQL",
+          "url": "https://github.com/pgvector/pgvector",
+          "source": "pgvector",
+          "summary": "Technical reference covering HNSW vs IVFFlat indexing, distance operators, and hybrid SQL vector retrieval.",
+          "type": "guide"
+        },
+        {
+          "title": "Anthropic Guide: Building Effective AI Agents & Workflows",
+          "url": "https://www.anthropic.com/engineering/building-effective-agents",
+          "source": "Anthropic Engineering",
+          "summary": "Production engineering patterns comparing deterministic workflows, routing, tool use, and autonomous agents.",
+          "type": "blog"
+        }
+      ]
+    },
+    {
+      "itemKey": "m10-i02-class-34-vector-databases-ann-hnsw-pq",
+      "moduleOrder": 10,
+      "itemOrder": 2,
+      "title": "Class 34: Vector Databases, ANN, HNSW & PQ",
+      "resources": [
+        {
+          "title": "pgvector: Open-Source Vector Similarity Search for PostgreSQL",
+          "url": "https://github.com/pgvector/pgvector",
+          "source": "pgvector",
+          "summary": "Technical reference covering HNSW vs IVFFlat indexing, distance operators, and hybrid SQL vector retrieval.",
+          "type": "guide"
+        },
+        {
+          "title": "Anthropic Guide: Building Effective AI Agents & Workflows",
+          "url": "https://www.anthropic.com/engineering/building-effective-agents",
+          "source": "Anthropic Engineering",
+          "summary": "Production engineering patterns comparing deterministic workflows, routing, tool use, and autonomous agents.",
+          "type": "blog"
+        }
+      ]
+    },
+    {
+      "itemKey": "m10-i03-class-35-inverted-index-bm25-hybrid-search-rerankers-colbert",
+      "moduleOrder": 10,
+      "itemOrder": 3,
+      "title": "Class 35: Inverted Index, BM25, Hybrid Search, Rerankers & ColBERT",
+      "resources": [
+        {
+          "title": "pgvector: Open-Source Vector Similarity Search for PostgreSQL",
+          "url": "https://github.com/pgvector/pgvector",
+          "source": "pgvector",
+          "summary": "Technical reference covering HNSW vs IVFFlat indexing, distance operators, and hybrid SQL vector retrieval.",
+          "type": "guide"
+        },
+        {
+          "title": "Anthropic Guide: Building Effective AI Agents & Workflows",
+          "url": "https://www.anthropic.com/engineering/building-effective-agents",
+          "source": "Anthropic Engineering",
+          "summary": "Production engineering patterns comparing deterministic workflows, routing, tool use, and autonomous agents.",
+          "type": "blog"
+        }
+      ]
+    },
+    {
+      "itemKey": "m10-i04-class-36-chunking-contextual-retrieval-hyde-multi-query-caching",
+      "moduleOrder": 10,
+      "itemOrder": 4,
+      "title": "Class 36: Chunking, Contextual Retrieval, HyDE, Multi-Query & Caching",
+      "resources": [
+        {
+          "title": "pgvector: Open-Source Vector Similarity Search for PostgreSQL",
+          "url": "https://github.com/pgvector/pgvector",
+          "source": "pgvector",
+          "summary": "Technical reference covering HNSW vs IVFFlat indexing, distance operators, and hybrid SQL vector retrieval.",
+          "type": "guide"
+        },
+        {
+          "title": "Anthropic Guide: Building Effective AI Agents & Workflows",
+          "url": "https://www.anthropic.com/engineering/building-effective-agents",
+          "source": "Anthropic Engineering",
+          "summary": "Production engineering patterns comparing deterministic workflows, routing, tool use, and autonomous agents.",
+          "type": "blog"
+        }
+      ]
+    },
+    {
+      "itemKey": "m10-i05-class-37-agentic-rag-graphrag-vectorless-rag-text-to-sql",
+      "moduleOrder": 10,
+      "itemOrder": 5,
+      "title": "Class 37: Agentic RAG, GraphRAG, Vectorless RAG & Text-to-SQL",
+      "resources": [
+        {
+          "title": "Anthropic Guide: Building Effective AI Agents & Workflows",
+          "url": "https://www.anthropic.com/engineering/building-effective-agents",
+          "source": "Anthropic Engineering",
+          "summary": "Production engineering patterns comparing deterministic workflows, routing, tool use, and autonomous agents.",
+          "type": "blog"
+        },
+        {
+          "title": "pgvector: Open-Source Vector Similarity Search for PostgreSQL",
+          "url": "https://github.com/pgvector/pgvector",
+          "source": "pgvector",
+          "summary": "Technical reference covering HNSW vs IVFFlat indexing, distance operators, and hybrid SQL vector retrieval.",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m11-i01-class-38-function-calling-agent-loop-react-plan-and-execute",
+      "moduleOrder": 11,
+      "itemOrder": 1,
+      "title": "Class 38: Function Calling, Agent Loop, ReAct & Plan-and-Execute",
+      "resources": [
+        {
+          "title": "Anthropic Guide: Building Effective AI Agents & Workflows",
+          "url": "https://www.anthropic.com/engineering/building-effective-agents",
+          "source": "Anthropic Engineering",
+          "summary": "Production engineering patterns comparing deterministic workflows, routing, tool use, and autonomous agents.",
+          "type": "blog"
+        },
+        {
+          "title": "Vercel AI SDK: Streaming Text, Tools & Structured Objects",
+          "url": "https://ai-sdk.dev/docs/introduction",
+          "source": "Vercel AI SDK",
+          "summary": "Official TypeScript SDK guide for streaming LLM responses, typed tool invocation, and multi-provider adapters.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m11-i02-class-39-agent-memory-stack-chatgpt-memory",
+      "moduleOrder": 11,
+      "itemOrder": 2,
+      "title": "Class 39: Agent Memory Stack & ChatGPT Memory",
+      "resources": [
+        {
+          "title": "Vercel AI SDK: Streaming Text, Tools & Structured Objects",
+          "url": "https://ai-sdk.dev/docs/introduction",
+          "source": "Vercel AI SDK",
+          "summary": "Official TypeScript SDK guide for streaming LLM responses, typed tool invocation, and multi-provider adapters.",
+          "type": "docs"
+        },
+        {
+          "title": "Anthropic Guide: Building Effective AI Agents & Workflows",
+          "url": "https://www.anthropic.com/engineering/building-effective-agents",
+          "source": "Anthropic Engineering",
+          "summary": "Production engineering patterns comparing deterministic workflows, routing, tool use, and autonomous agents.",
+          "type": "blog"
+        }
+      ]
+    },
+    {
+      "itemKey": "m11-i03-class-40-mcp-agent-skills-okf-multi-agent-a2a",
+      "moduleOrder": 11,
+      "itemOrder": 3,
+      "title": "Class 40: MCP, Agent Skills, OKF, Multi-Agent & A2A",
+      "resources": [
+        {
+          "title": "Model Context Protocol (MCP) Architecture Introduction",
+          "url": "https://modelcontextprotocol.io/introduction",
+          "source": "MCP Specification",
+          "summary": "Official protocol specification for connecting AI applications securely to external tools and data sources.",
+          "type": "docs"
+        },
+        {
+          "title": "Vercel AI SDK: Streaming Text, Tools & Structured Objects",
+          "url": "https://ai-sdk.dev/docs/introduction",
+          "source": "Vercel AI SDK",
+          "summary": "Official TypeScript SDK guide for streaming LLM responses, typed tool invocation, and multi-provider adapters.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m11-i04-class-41-sakana-fugu-computer-use-browser-hitl-deep-research-age",
+      "moduleOrder": 11,
+      "itemOrder": 4,
+      "title": "Class 41: Sakana Fugu, Computer-Use, Browser, HITL & Deep Research Agents",
+      "resources": [
+        {
+          "title": "Vercel AI SDK: Streaming Text, Tools & Structured Objects",
+          "url": "https://ai-sdk.dev/docs/introduction",
+          "source": "Vercel AI SDK",
+          "summary": "Official TypeScript SDK guide for streaming LLM responses, typed tool invocation, and multi-provider adapters.",
+          "type": "docs"
+        },
+        {
+          "title": "n8n Official Documentation: Workflows, Webhooks & Error Handling",
+          "url": "https://docs.n8n.io/workflows/",
+          "source": "n8n Docs",
+          "summary": "Official guide for building deterministic automation graphs, webhook triggers, retries, and AI agent nodes.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m12-i01-class-42-harness-loop-graph-engineering-definition-of-done",
+      "moduleOrder": 12,
+      "itemOrder": 1,
+      "title": "Class 42: Harness, Loop & Graph Engineering + Definition of Done",
+      "resources": [
+        {
+          "title": "Anthropic Guide: Building Effective AI Agents & Workflows",
+          "url": "https://www.anthropic.com/engineering/building-effective-agents",
+          "source": "Anthropic Engineering",
+          "summary": "Production engineering patterns comparing deterministic workflows, routing, tool use, and autonomous agents.",
+          "type": "blog"
+        },
+        {
+          "title": "OpenAI Guide: Prompt Engineering & Evals Best Practices",
+          "url": "https://platform.openai.com/docs/guides/prompt-engineering",
+          "source": "OpenAI Docs",
+          "summary": "Official engineering reference for reliable instructions, structured extraction, and systematic LLM evaluation.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m12-i02-class-43-langchain-langgraph-claude-code-cursor",
+      "moduleOrder": 12,
+      "itemOrder": 2,
+      "title": "Class 43: LangChain, LangGraph, Claude Code & Cursor",
+      "resources": [
+        {
+          "title": "Model Context Protocol (MCP) Architecture Introduction",
+          "url": "https://modelcontextprotocol.io/introduction",
+          "source": "MCP Specification",
+          "summary": "Official protocol specification for connecting AI applications securely to external tools and data sources.",
+          "type": "docs"
+        },
+        {
+          "title": "Vercel AI SDK: Streaming Text, Tools & Structured Objects",
+          "url": "https://ai-sdk.dev/docs/introduction",
+          "source": "Vercel AI SDK",
+          "summary": "Official TypeScript SDK guide for streaming LLM responses, typed tool invocation, and multi-provider adapters.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m13-i01-class-44-prefill-vs-decode-kv-cache-gpu-vram-pagedattention",
+      "moduleOrder": 13,
+      "itemOrder": 1,
+      "title": "Class 44: Prefill vs Decode, KV Cache, GPU VRAM & PagedAttention",
+      "resources": [
+        {
+          "title": "vLLM Documentation: High-Throughput LLM Serving",
+          "url": "https://docs.vllm.ai/en/latest/",
+          "source": "vLLM Docs",
+          "summary": "Official reference on PagedAttention, continuous batching, quantization formats, and GPU inference optimization.",
+          "type": "docs"
+        },
+        {
+          "title": "The Illustrated Transformer",
+          "url": "https://jalammar.github.io/illustrated-transformer/",
+          "source": "Jay Alammar",
+          "summary": "Visual step-by-step blog walkthrough of multi-head self-attention, positional encoding, and transformers.",
+          "type": "blog"
+        }
+      ]
+    },
+    {
+      "itemKey": "m13-i02-class-45-continuous-batching-scheduling-throughput",
+      "moduleOrder": 13,
+      "itemOrder": 2,
+      "title": "Class 45: Continuous Batching, Scheduling & Throughput",
+      "resources": [
+        {
+          "title": "vLLM Documentation: High-Throughput LLM Serving",
+          "url": "https://docs.vllm.ai/en/latest/",
+          "source": "vLLM Docs",
+          "summary": "Official reference on PagedAttention, continuous batching, quantization formats, and GPU inference optimization.",
+          "type": "docs"
+        },
+        {
+          "title": "The Illustrated Transformer",
+          "url": "https://jalammar.github.io/illustrated-transformer/",
+          "source": "Jay Alammar",
+          "summary": "Visual step-by-step blog walkthrough of multi-head self-attention, positional encoding, and transformers.",
+          "type": "blog"
+        }
+      ]
+    },
+    {
+      "itemKey": "m13-i03-class-46-speculative-decoding-n-gram-medusa-eagle",
+      "moduleOrder": 13,
+      "itemOrder": 3,
+      "title": "Class 46: Speculative Decoding, N-gram, Medusa & EAGLE",
+      "resources": [
+        {
+          "title": "vLLM Documentation: High-Throughput LLM Serving",
+          "url": "https://docs.vllm.ai/en/latest/",
+          "source": "vLLM Docs",
+          "summary": "Official reference on PagedAttention, continuous batching, quantization formats, and GPU inference optimization.",
+          "type": "docs"
+        },
+        {
+          "title": "The Illustrated Transformer",
+          "url": "https://jalammar.github.io/illustrated-transformer/",
+          "source": "Jay Alammar",
+          "summary": "Visual step-by-step blog walkthrough of multi-head self-attention, positional encoding, and transformers.",
+          "type": "blog"
+        }
+      ]
+    },
+    {
+      "itemKey": "m13-i04-class-47-quantization-pruning-gguf-llama-cpp-ollama-vllm-sglang",
+      "moduleOrder": 13,
+      "itemOrder": 4,
+      "title": "Class 47: Quantization, Pruning, GGUF, llama.cpp, Ollama, vLLM, SGLang & TensorRT-LLM",
+      "resources": [
+        {
+          "title": "vLLM Documentation: High-Throughput LLM Serving",
+          "url": "https://docs.vllm.ai/en/latest/",
+          "source": "vLLM Docs",
+          "summary": "Official reference on PagedAttention, continuous batching, quantization formats, and GPU inference optimization.",
+          "type": "docs"
+        },
+        {
+          "title": "The Illustrated Transformer",
+          "url": "https://jalammar.github.io/illustrated-transformer/",
+          "source": "Jay Alammar",
+          "summary": "Visual step-by-step blog walkthrough of multi-head self-attention, positional encoding, and transformers.",
+          "type": "blog"
+        }
+      ]
+    },
+    {
+      "itemKey": "m14-i01-class-48-llm-eval-perplexity-llm-as-a-judge",
+      "moduleOrder": 14,
+      "itemOrder": 1,
+      "title": "Class 48: LLM Eval, Perplexity & LLM-as-a-Judge",
+      "resources": [
+        {
+          "title": "Anthropic Guide: Building Effective AI Agents & Workflows",
+          "url": "https://www.anthropic.com/engineering/building-effective-agents",
+          "source": "Anthropic Engineering",
+          "summary": "Production engineering patterns comparing deterministic workflows, routing, tool use, and autonomous agents.",
+          "type": "blog"
+        },
+        {
+          "title": "OpenAI Guide: Prompt Engineering & Evals Best Practices",
+          "url": "https://platform.openai.com/docs/guides/prompt-engineering",
+          "source": "OpenAI Docs",
+          "summary": "Official engineering reference for reliable instructions, structured extraction, and systematic LLM evaluation.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m14-i02-class-49-rag-eval-agent-eval-observability",
+      "moduleOrder": 14,
+      "itemOrder": 2,
+      "title": "Class 49: RAG Eval, Agent Eval & Observability",
+      "resources": [
+        {
+          "title": "Anthropic Guide: Building Effective AI Agents & Workflows",
+          "url": "https://www.anthropic.com/engineering/building-effective-agents",
+          "source": "Anthropic Engineering",
+          "summary": "Production engineering patterns comparing deterministic workflows, routing, tool use, and autonomous agents.",
+          "type": "blog"
+        },
+        {
+          "title": "Vercel AI SDK: Streaming Text, Tools & Structured Objects",
+          "url": "https://ai-sdk.dev/docs/introduction",
+          "source": "Vercel AI SDK",
+          "summary": "Official TypeScript SDK guide for streaming LLM responses, typed tool invocation, and multi-provider adapters.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m15-i01-class-50-guardrails-prompt-injection",
+      "moduleOrder": 15,
+      "itemOrder": 1,
+      "title": "Class 50: Guardrails & Prompt Injection",
+      "resources": [
+        {
+          "title": "Anthropic Guide: Building Effective AI Agents & Workflows",
+          "url": "https://www.anthropic.com/engineering/building-effective-agents",
+          "source": "Anthropic Engineering",
+          "summary": "Production engineering patterns comparing deterministic workflows, routing, tool use, and autonomous agents.",
+          "type": "blog"
+        },
+        {
+          "title": "OpenAI Guide: Prompt Engineering & Evals Best Practices",
+          "url": "https://platform.openai.com/docs/guides/prompt-engineering",
+          "source": "OpenAI Docs",
+          "summary": "Official engineering reference for reliable instructions, structured extraction, and systematic LLM evaluation.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m15-i02-class-51-jailbreaking-watermarking-data-poisoning",
+      "moduleOrder": 15,
+      "itemOrder": 2,
+      "title": "Class 51: Jailbreaking, Watermarking & Data Poisoning",
+      "resources": [
+        {
+          "title": "Anthropic Guide: Building Effective AI Agents & Workflows",
+          "url": "https://www.anthropic.com/engineering/building-effective-agents",
+          "source": "Anthropic Engineering",
+          "summary": "Production engineering patterns comparing deterministic workflows, routing, tool use, and autonomous agents.",
+          "type": "blog"
+        },
+        {
+          "title": "OpenAI Guide: Prompt Engineering & Evals Best Practices",
+          "url": "https://platform.openai.com/docs/guides/prompt-engineering",
+          "source": "OpenAI Docs",
+          "summary": "Official engineering reference for reliable instructions, structured extraction, and systematic LLM evaluation.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m16-i01-class-52-multimodal-ai-vit-image-embeddings-clip-vlm-vla",
+      "moduleOrder": 16,
+      "itemOrder": 1,
+      "title": "Class 52: Multimodal AI, ViT, Image Embeddings, CLIP, VLM & VLA",
+      "resources": [
+        {
+          "title": "The Illustrated Transformer",
+          "url": "https://jalammar.github.io/illustrated-transformer/",
+          "source": "Jay Alammar",
+          "summary": "Visual step-by-step blog walkthrough of multi-head self-attention, positional encoding, and transformers.",
+          "type": "blog"
+        },
+        {
+          "title": "Anthropic Guide: Building Effective AI Agents & Workflows",
+          "url": "https://www.anthropic.com/engineering/building-effective-agents",
+          "source": "Anthropic Engineering",
+          "summary": "Production engineering patterns comparing deterministic workflows, routing, tool use, and autonomous agents.",
+          "type": "blog"
+        }
+      ]
+    },
+    {
+      "itemKey": "m16-i02-class-53-diffusion-flow-matching-gans-vaes-super-resolution",
+      "moduleOrder": 16,
+      "itemOrder": 2,
+      "title": "Class 53: Diffusion, Flow Matching, GANs, VAEs & Super-Resolution",
+      "resources": [
+        {
+          "title": "Anthropic Guide: Building Effective AI Agents & Workflows",
+          "url": "https://www.anthropic.com/engineering/building-effective-agents",
+          "source": "Anthropic Engineering",
+          "summary": "Production engineering patterns comparing deterministic workflows, routing, tool use, and autonomous agents.",
+          "type": "blog"
+        },
+        {
+          "title": "OpenAI Guide: Prompt Engineering & Evals Best Practices",
+          "url": "https://platform.openai.com/docs/guides/prompt-engineering",
+          "source": "OpenAI Docs",
+          "summary": "Official engineering reference for reliable instructions, structured extraction, and systematic LLM evaluation.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m16-i03-class-54-text-to-video-nerf-deepfake-detection",
+      "moduleOrder": 16,
+      "itemOrder": 3,
+      "title": "Class 54: Text-to-Video, NeRF & Deepfake Detection",
+      "resources": [
+        {
+          "title": "Anthropic Guide: Building Effective AI Agents & Workflows",
+          "url": "https://www.anthropic.com/engineering/building-effective-agents",
+          "source": "Anthropic Engineering",
+          "summary": "Production engineering patterns comparing deterministic workflows, routing, tool use, and autonomous agents.",
+          "type": "blog"
+        },
+        {
+          "title": "OpenAI Guide: Prompt Engineering & Evals Best Practices",
+          "url": "https://platform.openai.com/docs/guides/prompt-engineering",
+          "source": "OpenAI Docs",
+          "summary": "Official engineering reference for reliable instructions, structured extraction, and systematic LLM evaluation.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m17-i01-class-55-gpu-cuda-tpu-lpu-npu-distributed-training",
+      "moduleOrder": 17,
+      "itemOrder": 1,
+      "title": "Class 55: GPU, CUDA, TPU, LPU, NPU & Distributed Training",
+      "resources": [
+        {
+          "title": "PyTorch Tutorials: Tensors, Autograd & Neural Networks",
+          "url": "https://pytorch.org/tutorials/beginner/basics/intro.html",
+          "source": "PyTorch Docs",
+          "summary": "Official hands-on guide to tensor computation graphs, loss optimization, and modular neural architectures.",
+          "type": "docs"
+        },
+        {
+          "title": "Patterns of Distributed Systems & Software Architecture",
+          "url": "https://martinfowler.com/articles/patterns-of-distributed-systems/",
+          "source": "Martin Fowler",
+          "summary": "Authoritative engineering series explaining replication logs, heartbeats, partitioning, caching, and fault tolerance.",
+          "type": "blog"
+        }
+      ]
+    },
+    {
+      "itemKey": "m17-i02-class-56-cloud-vs-on-device-federated-learning-model-ops",
+      "moduleOrder": 17,
+      "itemOrder": 2,
+      "title": "Class 56: Cloud vs On-Device, Federated Learning & Model Ops",
+      "resources": [
+        {
+          "title": "vLLM Documentation: High-Throughput LLM Serving",
+          "url": "https://docs.vllm.ai/en/latest/",
+          "source": "vLLM Docs",
+          "summary": "Official reference on PagedAttention, continuous batching, quantization formats, and GPU inference optimization.",
+          "type": "docs"
+        },
+        {
+          "title": "Docker Get Started: Containers, Images & Compose",
+          "url": "https://docs.docker.com/get-started/",
+          "source": "Docker Docs",
+          "summary": "Official guide to reproducible container builds, multi-service Compose stacks, and runtime isolation.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m17-i03-class-57-shadow-deployment-llmops-vs-mlops-tflite-llm-routing-ga",
+      "moduleOrder": 17,
+      "itemOrder": 3,
+      "title": "Class 57: Shadow Deployment, LLMOps vs MLOps, TFLite, LLM Routing & Gateway",
+      "resources": [
+        {
+          "title": "Docker Get Started: Containers, Images & Compose",
+          "url": "https://docs.docker.com/get-started/",
+          "source": "Docker Docs",
+          "summary": "Official guide to reproducible container builds, multi-service Compose stacks, and runtime isolation.",
+          "type": "docs"
+        },
+        {
+          "title": "The Illustrated Transformer",
+          "url": "https://jalammar.github.io/illustrated-transformer/",
+          "source": "Jay Alammar",
+          "summary": "Visual step-by-step blog walkthrough of multi-head self-attention, positional encoding, and transformers.",
+          "type": "blog"
+        }
+      ]
+    },
+    {
+      "itemKey": "m17-i04-class-58-ai-system-design-sse-websockets-webrtc",
+      "moduleOrder": 17,
+      "itemOrder": 4,
+      "title": "Class 58: AI System Design, SSE/WebSockets & WebRTC",
+      "resources": [
+        {
+          "title": "The Illustrated Transformer",
+          "url": "https://jalammar.github.io/illustrated-transformer/",
+          "source": "Jay Alammar",
+          "summary": "Visual step-by-step blog walkthrough of multi-head self-attention, positional encoding, and transformers.",
+          "type": "blog"
+        },
+        {
+          "title": "FastAPI Tutorial & Async Request Handling",
+          "url": "https://fastapi.tiangolo.com/tutorial/",
+          "source": "FastAPI Docs",
+          "summary": "Step-by-step official documentation for Pydantic validation, dependency injection, and async endpoints.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m18-i01-class-59-cascaded-vs-s2s-half-vs-full-duplex-endpointing-vad",
+      "moduleOrder": 18,
+      "itemOrder": 1,
+      "title": "Class 59: Cascaded vs S2S, Half vs Full-Duplex, Endpointing & VAD",
+      "resources": [
+        {
+          "title": "The Illustrated Transformer",
+          "url": "https://jalammar.github.io/illustrated-transformer/",
+          "source": "Jay Alammar",
+          "summary": "Visual step-by-step blog walkthrough of multi-head self-attention, positional encoding, and transformers.",
+          "type": "blog"
+        },
+        {
+          "title": "Vercel AI SDK: Streaming Text, Tools & Structured Objects",
+          "url": "https://ai-sdk.dev/docs/introduction",
+          "source": "Vercel AI SDK",
+          "summary": "Official TypeScript SDK guide for streaming LLM responses, typed tool invocation, and multi-provider adapters.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m18-i02-class-60-dynamic-endpointing-long-pauses-noise-vs-interruption",
+      "moduleOrder": 18,
+      "itemOrder": 2,
+      "title": "Class 60: Dynamic Endpointing, Long Pauses & Noise vs Interruption",
+      "resources": [
+        {
+          "title": "Vercel AI SDK: Streaming Text, Tools & Structured Objects",
+          "url": "https://ai-sdk.dev/docs/introduction",
+          "source": "Vercel AI SDK",
+          "summary": "Official TypeScript SDK guide for streaming LLM responses, typed tool invocation, and multi-provider adapters.",
+          "type": "docs"
+        },
+        {
+          "title": "Model Context Protocol (MCP) Architecture Introduction",
+          "url": "https://modelcontextprotocol.io/introduction",
+          "source": "MCP Specification",
+          "summary": "Official protocol specification for connecting AI applications securely to external tools and data sources.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m18-i03-class-61-barge-in-buffer-clearing-backchannels-overlap",
+      "moduleOrder": 18,
+      "itemOrder": 3,
+      "title": "Class 61: Barge-In, Buffer Clearing, Backchannels & Overlap",
+      "resources": [
+        {
+          "title": "Anthropic Guide: Building Effective AI Agents & Workflows",
+          "url": "https://www.anthropic.com/engineering/building-effective-agents",
+          "source": "Anthropic Engineering",
+          "summary": "Production engineering patterns comparing deterministic workflows, routing, tool use, and autonomous agents.",
+          "type": "blog"
+        },
+        {
+          "title": "Vercel AI SDK: Streaming Text, Tools & Structured Objects",
+          "url": "https://ai-sdk.dev/docs/introduction",
+          "source": "Vercel AI SDK",
+          "summary": "Official TypeScript SDK guide for streaming LLM responses, typed tool invocation, and multi-provider adapters.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m18-i04-class-62-context-truncation-vap-turn-prediction",
+      "moduleOrder": 18,
+      "itemOrder": 4,
+      "title": "Class 62: Context Truncation, VAP & Turn Prediction",
+      "resources": [
+        {
+          "title": "Anthropic Guide: Building Effective AI Agents & Workflows",
+          "url": "https://www.anthropic.com/engineering/building-effective-agents",
+          "source": "Anthropic Engineering",
+          "summary": "Production engineering patterns comparing deterministic workflows, routing, tool use, and autonomous agents.",
+          "type": "blog"
+        },
+        {
+          "title": "OpenAI Guide: Prompt Engineering & Evals Best Practices",
+          "url": "https://platform.openai.com/docs/guides/prompt-engineering",
+          "source": "OpenAI Docs",
+          "summary": "Official engineering reference for reliable instructions, structured extraction, and systematic LLM evaluation.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m18-i05-class-63-full-duplex-grpo-benchmarks-voice-failure-modes",
+      "moduleOrder": 18,
+      "itemOrder": 5,
+      "title": "Class 63: Full-Duplex GRPO Benchmarks & Voice Failure Modes",
+      "resources": [
+        {
+          "title": "Anthropic Guide: Building Effective AI Agents & Workflows",
+          "url": "https://www.anthropic.com/engineering/building-effective-agents",
+          "source": "Anthropic Engineering",
+          "summary": "Production engineering patterns comparing deterministic workflows, routing, tool use, and autonomous agents.",
+          "type": "blog"
+        },
+        {
+          "title": "OpenAI Guide: Prompt Engineering & Evals Best Practices",
+          "url": "https://platform.openai.com/docs/guides/prompt-engineering",
+          "source": "OpenAI Docs",
+          "summary": "Official engineering reference for reliable instructions, structured extraction, and systematic LLM evaluation.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m19-i01-class-64-latency-budgets-ttfa-streaming-tts-quick-replies",
+      "moduleOrder": 19,
+      "itemOrder": 1,
+      "title": "Class 64: Latency Budgets, TTFA, Streaming TTS & Quick Replies",
+      "resources": [
+        {
+          "title": "Vercel AI SDK: Streaming Text, Tools & Structured Objects",
+          "url": "https://ai-sdk.dev/docs/introduction",
+          "source": "Vercel AI SDK",
+          "summary": "Official TypeScript SDK guide for streaming LLM responses, typed tool invocation, and multi-provider adapters.",
+          "type": "docs"
+        },
+        {
+          "title": "FastAPI Tutorial & Async Request Handling",
+          "url": "https://fastapi.tiangolo.com/tutorial/",
+          "source": "FastAPI Docs",
+          "summary": "Step-by-step official documentation for Pydantic validation, dependency injection, and async endpoints.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m19-i02-class-65-frames-sample-rates-webrtc-websocket-opus-jitter",
+      "moduleOrder": 19,
+      "itemOrder": 2,
+      "title": "Class 65: Frames, Sample Rates, WebRTC, WebSocket, Opus & Jitter",
+      "resources": [
+        {
+          "title": "Vercel AI SDK: Streaming Text, Tools & Structured Objects",
+          "url": "https://ai-sdk.dev/docs/introduction",
+          "source": "Vercel AI SDK",
+          "summary": "Official TypeScript SDK guide for streaming LLM responses, typed tool invocation, and multi-provider adapters.",
+          "type": "docs"
+        },
+        {
+          "title": "vLLM Documentation: High-Throughput LLM Serving",
+          "url": "https://docs.vllm.ai/en/latest/",
+          "source": "vLLM Docs",
+          "summary": "Official reference on PagedAttention, continuous batching, quantization formats, and GPU inference optimization.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m19-i03-class-66-phone-calls-sip-rtp-phone-asr-dtmf-amd-outbound-agents",
+      "moduleOrder": 19,
+      "itemOrder": 3,
+      "title": "Class 66: Phone Calls, SIP/RTP, Phone ASR, DTMF, AMD & Outbound Agents",
+      "resources": [
+        {
+          "title": "Vercel AI SDK: Streaming Text, Tools & Structured Objects",
+          "url": "https://ai-sdk.dev/docs/introduction",
+          "source": "Vercel AI SDK",
+          "summary": "Official TypeScript SDK guide for streaming LLM responses, typed tool invocation, and multi-provider adapters.",
+          "type": "docs"
+        },
+        {
+          "title": "Model Context Protocol (MCP) Architecture Introduction",
+          "url": "https://modelcontextprotocol.io/introduction",
+          "source": "MCP Specification",
+          "summary": "Official protocol specification for connecting AI applications securely to external tools and data sources.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m19-i04-class-67-reliability-warm-call-transfer",
+      "moduleOrder": 19,
+      "itemOrder": 4,
+      "title": "Class 67: Reliability & Warm Call Transfer",
+      "resources": [
+        {
+          "title": "Vercel AI SDK: Streaming Text, Tools & Structured Objects",
+          "url": "https://ai-sdk.dev/docs/introduction",
+          "source": "Vercel AI SDK",
+          "summary": "Official TypeScript SDK guide for streaming LLM responses, typed tool invocation, and multi-provider adapters.",
+          "type": "docs"
+        },
+        {
+          "title": "vLLM Documentation: High-Throughput LLM Serving",
+          "url": "https://docs.vllm.ai/en/latest/",
+          "source": "vLLM Docs",
+          "summary": "Official reference on PagedAttention, continuous batching, quantization formats, and GPU inference optimization.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m20-i01-class-68-voice-system-prompts-function-calling-call-state-ending",
+      "moduleOrder": 20,
+      "itemOrder": 1,
+      "title": "Class 68: Voice System Prompts, Function Calling, Call State & Ending",
+      "resources": [
+        {
+          "title": "Anthropic Guide: Building Effective AI Agents & Workflows",
+          "url": "https://www.anthropic.com/engineering/building-effective-agents",
+          "source": "Anthropic Engineering",
+          "summary": "Production engineering patterns comparing deterministic workflows, routing, tool use, and autonomous agents.",
+          "type": "blog"
+        },
+        {
+          "title": "OpenAI Guide: Prompt Engineering & Evals Best Practices",
+          "url": "https://platform.openai.com/docs/guides/prompt-engineering",
+          "source": "OpenAI Docs",
+          "summary": "Official engineering reference for reliable instructions, structured extraction, and systematic LLM evaluation.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m20-i02-class-69-ssml-pronunciation-emotion-style-tts-voice-fine-tuning",
+      "moduleOrder": 20,
+      "itemOrder": 2,
+      "title": "Class 69: SSML, Pronunciation, Emotion/Style TTS, Voice Fine-Tuning & DPO",
+      "resources": [
+        {
+          "title": "Anthropic Guide: Building Effective AI Agents & Workflows",
+          "url": "https://www.anthropic.com/engineering/building-effective-agents",
+          "source": "Anthropic Engineering",
+          "summary": "Production engineering patterns comparing deterministic workflows, routing, tool use, and autonomous agents.",
+          "type": "blog"
+        },
+        {
+          "title": "Hugging Face LLM Course & PEFT Fine-Tuning Docs",
+          "url": "https://huggingface.co/learn/nlp-course",
+          "source": "Hugging Face",
+          "summary": "Comprehensive open course covering tokenization, pretrained transformers, datasets, and parameter-efficient fine-tuning.",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m20-i03-class-70-streaming-asr-keyword-boosting-contextual-biasing-confo",
+      "moduleOrder": 20,
+      "itemOrder": 3,
+      "title": "Class 70: Streaming ASR, Keyword Boosting, Contextual Biasing, Conformer & TDT",
+      "resources": [
+        {
+          "title": "Vercel AI SDK: Streaming Text, Tools & Structured Objects",
+          "url": "https://ai-sdk.dev/docs/introduction",
+          "source": "Vercel AI SDK",
+          "summary": "Official TypeScript SDK guide for streaming LLM responses, typed tool invocation, and multi-provider adapters.",
+          "type": "docs"
+        },
+        {
+          "title": "FastAPI Tutorial & Async Request Handling",
+          "url": "https://fastapi.tiangolo.com/tutorial/",
+          "source": "FastAPI Docs",
+          "summary": "Step-by-step official documentation for Pydantic validation, dependency injection, and async endpoints.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m20-i04-class-71-audio-adapters-speech-reasoning-gap-codecs-s2s-data-lan",
+      "moduleOrder": 20,
+      "itemOrder": 4,
+      "title": "Class 71: Audio Adapters, Speech Reasoning Gap, Codecs, S2S Data & Language Switching",
+      "resources": [
+        {
+          "title": "Vercel AI SDK: Streaming Text, Tools & Structured Objects",
+          "url": "https://ai-sdk.dev/docs/introduction",
+          "source": "Vercel AI SDK",
+          "summary": "Official TypeScript SDK guide for streaming LLM responses, typed tool invocation, and multi-provider adapters.",
+          "type": "docs"
+        },
+        {
+          "title": "FastAPI Tutorial & Async Request Handling",
+          "url": "https://fastapi.tiangolo.com/tutorial/",
+          "source": "FastAPI Docs",
+          "summary": "Step-by-step official documentation for Pydantic validation, dependency injection, and async endpoints.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m20-i05-class-72-simulated-callers-voice-metrics-call-debugging-live-gua",
+      "moduleOrder": 20,
+      "itemOrder": 5,
+      "title": "Class 72: Simulated Callers, Voice Metrics, Call Debugging & Live Guardrails",
+      "resources": [
+        {
+          "title": "Anthropic Guide: Building Effective AI Agents & Workflows",
+          "url": "https://www.anthropic.com/engineering/building-effective-agents",
+          "source": "Anthropic Engineering",
+          "summary": "Production engineering patterns comparing deterministic workflows, routing, tool use, and autonomous agents.",
+          "type": "blog"
+        },
+        {
+          "title": "OpenAI Guide: Prompt Engineering & Evals Best Practices",
+          "url": "https://platform.openai.com/docs/guides/prompt-engineering",
+          "source": "OpenAI Docs",
+          "summary": "Official engineering reference for reliable instructions, structured extraction, and systematic LLM evaluation.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m20-i06-class-73-scaling-voice-agents-concurrency-cost-min-load-escalati",
+      "moduleOrder": 20,
+      "itemOrder": 6,
+      "title": "Class 73: Scaling Voice Agents — Concurrency, Cost/Min, Load & Escalation",
+      "resources": [
+        {
+          "title": "Vercel AI SDK: Streaming Text, Tools & Structured Objects",
+          "url": "https://ai-sdk.dev/docs/introduction",
+          "source": "Vercel AI SDK",
+          "summary": "Official TypeScript SDK guide for streaming LLM responses, typed tool invocation, and multi-provider adapters.",
+          "type": "docs"
+        },
+        {
+          "title": "Model Context Protocol (MCP) Architecture Introduction",
+          "url": "https://modelcontextprotocol.io/introduction",
+          "source": "MCP Specification",
+          "summary": "Official protocol specification for connecting AI applications securely to external tools and data sources.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m20-i07-class-74-voice-production-synthesis-architecture-review",
+      "moduleOrder": 20,
+      "itemOrder": 7,
+      "title": "Class 74: Voice Production Synthesis & Architecture Review",
+      "resources": [
+        {
+          "title": "Anthropic Guide: Building Effective AI Agents & Workflows",
+          "url": "https://www.anthropic.com/engineering/building-effective-agents",
+          "source": "Anthropic Engineering",
+          "summary": "Production engineering patterns comparing deterministic workflows, routing, tool use, and autonomous agents.",
+          "type": "blog"
+        },
+        {
+          "title": "OpenAI Guide: Prompt Engineering & Evals Best Practices",
+          "url": "https://platform.openai.com/docs/guides/prompt-engineering",
+          "source": "OpenAI Docs",
+          "summary": "Official engineering reference for reliable instructions, structured extraction, and systematic LLM evaluation.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m21-i01-class-75-jepa-world-models-recursive-self-improvement-mechanisti",
+      "moduleOrder": 21,
+      "itemOrder": 1,
+      "title": "Class 75: JEPA, World Models, Recursive Self-Improvement, Mechanistic Interpretability & Sparse Autoencoders",
+      "resources": [
+        {
+          "title": "The Illustrated Transformer",
+          "url": "https://jalammar.github.io/illustrated-transformer/",
+          "source": "Jay Alammar",
+          "summary": "Visual step-by-step blog walkthrough of multi-head self-attention, positional encoding, and transformers.",
+          "type": "blog"
+        },
+        {
+          "title": "pgvector: Open-Source Vector Similarity Search for PostgreSQL",
+          "url": "https://github.com/pgvector/pgvector",
+          "source": "pgvector",
+          "summary": "Technical reference covering HNSW vs IVFFlat indexing, distance operators, and hybrid SQL vector retrieval.",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m22-i01-class-76-ai-engineering-interview-questions-architecture-trade-o",
+      "moduleOrder": 22,
+      "itemOrder": 1,
+      "title": "Class 76: AI Engineering Interview Questions & Architecture Trade-offs",
+      "resources": [
+        {
+          "title": "vLLM Documentation: High-Throughput LLM Serving",
+          "url": "https://docs.vllm.ai/en/latest/",
+          "source": "vLLM Docs",
+          "summary": "Official reference on PagedAttention, continuous batching, quantization formats, and GPU inference optimization.",
+          "type": "docs"
+        },
+        {
+          "title": "Model Context Protocol (MCP) Architecture Introduction",
+          "url": "https://modelcontextprotocol.io/introduction",
+          "source": "MCP Specification",
+          "summary": "Official protocol specification for connecting AI applications securely to external tools and data sources.",
+          "type": "docs"
+        }
+      ]
+    }
+  ]
+}

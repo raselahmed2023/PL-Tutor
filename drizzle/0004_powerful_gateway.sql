@@ -1,0 +1,1 @@
+ALTER TABLE "module_items" ADD COLUMN "reading_resources" jsonb DEFAULT '[]'::jsonb NOT NULL;

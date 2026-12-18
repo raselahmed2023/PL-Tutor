@@ -1,0 +1,473 @@
+{
+  "courseCode": "PL-CYB-201",
+  "items": [
+    {
+      "itemKey": "m01-i01-class-01-threats-roles-and-law",
+      "moduleOrder": 1,
+      "itemOrder": 1,
+      "title": "Class 01: Threats, Roles and Law",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m01-i02-class-02-lab-setup-and-ai-basics",
+      "moduleOrder": 1,
+      "itemOrder": 2,
+      "title": "Class 02: Lab Setup and AI Basics",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m02-i01-class-03-linux-basics",
+      "moduleOrder": 2,
+      "itemOrder": 1,
+      "title": "Class 03: Linux Basics",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m02-i02-class-04-text-tools-and-windows-cli",
+      "moduleOrder": 2,
+      "itemOrder": 2,
+      "title": "Class 04: Text Tools and Windows CLI",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m02-i04-class-05-networking-models-ip-and-dns",
+      "moduleOrder": 2,
+      "itemOrder": 4,
+      "title": "Class 05: Networking Models, IP and DNS",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m02-i05-class-06-http-tls-and-packets",
+      "moduleOrder": 2,
+      "itemOrder": 5,
+      "title": "Class 06: HTTP, TLS and Packets",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m03-i01-class-07-operating-systems-and-databases",
+      "moduleOrder": 3,
+      "itemOrder": 1,
+      "title": "Class 07: Operating Systems and Databases",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m03-i02-class-08-cloud-and-vps",
+      "moduleOrder": 3,
+      "itemOrder": 2,
+      "title": "Class 08: Cloud and VPS",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m04-i01-class-09-python-basics",
+      "moduleOrder": 4,
+      "itemOrder": 1,
+      "title": "Class 09: Python Basics",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m04-i02-class-10-python-for-networks",
+      "moduleOrder": 4,
+      "itemOrder": 2,
+      "title": "Class 10: Python for Networks",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m04-i04-class-11-bash-and-logs",
+      "moduleOrder": 4,
+      "itemOrder": 4,
+      "title": "Class 11: Bash and Logs",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m04-i05-class-12-sql-for-analysts",
+      "moduleOrder": 4,
+      "itemOrder": 5,
+      "title": "Class 12: SQL for Analysts",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m05-i01-class-13-network-defences",
+      "moduleOrder": 5,
+      "itemOrder": 1,
+      "title": "Class 13: Network Defences",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m05-i02-class-14-hardening-and-attacks",
+      "moduleOrder": 5,
+      "itemOrder": 2,
+      "title": "Class 14: Hardening and Attacks",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m05-i03-class-15-scanning",
+      "moduleOrder": 5,
+      "itemOrder": 3,
+      "title": "Class 15: Scanning",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m05-i04-class-16-scoring-and-findings",
+      "moduleOrder": 5,
+      "itemOrder": 4,
+      "title": "Class 16: Scoring and Findings",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m06-i01-class-17-http-internals",
+      "moduleOrder": 6,
+      "itemOrder": 1,
+      "title": "Class 17: HTTP Internals",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m06-i02-class-18-burp-suite-and-owasp",
+      "moduleOrder": 6,
+      "itemOrder": 2,
+      "title": "Class 18: Burp Suite and OWASP",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m06-i03-class-19-sql-injection",
+      "moduleOrder": 6,
+      "itemOrder": 3,
+      "title": "Class 19: SQL Injection",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m06-i04-class-20-command-injection-and-fixes",
+      "moduleOrder": 6,
+      "itemOrder": 4,
+      "title": "Class 20: Command Injection and Fixes",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m06-i06-class-21-xss-csrf-csp",
+      "moduleOrder": 6,
+      "itemOrder": 6,
+      "title": "Class 21: XSS, CSRF, CSP",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m06-i07-class-22-javascript-analysis",
+      "moduleOrder": 6,
+      "itemOrder": 7,
+      "title": "Class 22: JavaScript Analysis",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m06-i09-class-23-broken-access-control-auth-and-idor",
+      "moduleOrder": 6,
+      "itemOrder": 9,
+      "title": "Class 23: Broken Access Control, Auth and IDOR",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m06-i10-class-24-ssrf-file-upload-and-deserialization",
+      "moduleOrder": 6,
+      "itemOrder": 10,
+      "title": "Class 24: SSRF, File Upload and Deserialization",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m06-i11-class-25-api-security-jwt-and-rate-limit-attacks",
+      "moduleOrder": 6,
+      "itemOrder": 11,
+      "title": "Class 25: API Security, JWT and Rate-Limit Attacks",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m06-i12-class-26-owasp-patch-verification-and-secure-code-review",
+      "moduleOrder": 6,
+      "itemOrder": 12,
+      "title": "Class 26: OWASP Patch Verification and Secure Code Review",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m07-i01-class-27-bug-bounty-and-recon",
+      "moduleOrder": 7,
+      "itemOrder": 1,
+      "title": "Class 27: Bug Bounty and Recon",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m07-i02-class-28-reports-and-checkpoint",
+      "moduleOrder": 7,
+      "itemOrder": 2,
+      "title": "Class 28: Reports and Checkpoint",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m08-i01-class-29-method-and-exploits",
+      "moduleOrder": 8,
+      "itemOrder": 1,
+      "title": "Class 29: Method and Exploits",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m08-i02-class-30-metasploit-and-evidence",
+      "moduleOrder": 8,
+      "itemOrder": 2,
+      "title": "Class 30: Metasploit and Evidence",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m08-i03-class-31-password-cracking",
+      "moduleOrder": 8,
+      "itemOrder": 3,
+      "title": "Class 31: Password Cracking",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m08-i05-class-32-privilege-escalation",
+      "moduleOrder": 8,
+      "itemOrder": 5,
+      "title": "Class 32: Privilege Escalation",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m08-i06-class-33-the-engagement",
+      "moduleOrder": 8,
+      "itemOrder": 6,
+      "title": "Class 33: The Engagement",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m08-i07-class-34-the-report",
+      "moduleOrder": 8,
+      "itemOrder": 7,
+      "title": "Class 34: The Report",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m09-i01-class-35-siem-and-endpoints",
+      "moduleOrder": 9,
+      "itemOrder": 1,
+      "title": "Class 35: SIEM and Endpoints",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m09-i02-class-36-detection-and-triage",
+      "moduleOrder": 9,
+      "itemOrder": 2,
+      "title": "Class 36: Detection and Triage",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m10-i01-class-37-ir-forensics-crypto",
+      "moduleOrder": 10,
+      "itemOrder": 1,
+      "title": "Class 37: IR, Forensics, Crypto",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m10-i02-class-38-purple-team",
+      "moduleOrder": 10,
+      "itemOrder": 2,
+      "title": "Class 38: Purple Team",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m11-i01-class-39-iam",
+      "moduleOrder": 11,
+      "itemOrder": 1,
+      "title": "Class 39: IAM",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m11-i02-class-40-cloud-misconfigurations",
+      "moduleOrder": 11,
+      "itemOrder": 2,
+      "title": "Class 40: Cloud Misconfigurations",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m11-i03-class-41-design-and-review",
+      "moduleOrder": 11,
+      "itemOrder": 3,
+      "title": "Class 41: Design and Review",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m11-i04-class-42-security-in-ci",
+      "moduleOrder": 11,
+      "itemOrder": 4,
+      "title": "Class 42: Security in CI",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m12-i01-class-43-how-llm-apps-break",
+      "moduleOrder": 12,
+      "itemOrder": 1,
+      "title": "Class 43: How LLM Apps Break",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m12-i02-class-44-prompt-injection-and-defence",
+      "moduleOrder": 12,
+      "itemOrder": 2,
+      "title": "Class 44: Prompt Injection and Defence",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m12-i03-class-45-agents-and-mcp",
+      "moduleOrder": 12,
+      "itemOrder": 3,
+      "title": "Class 45: Agents and MCP",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m12-i04-class-46-artex-and-ai-written-code",
+      "moduleOrder": 12,
+      "itemOrder": 4,
+      "title": "Class 46: ARTEX and AI-Written Code",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m13-i01-class-47-frameworks",
+      "moduleOrder": 13,
+      "itemOrder": 1,
+      "title": "Class 47: Frameworks",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m13-i02-class-48-law-and-communication",
+      "moduleOrder": 13,
+      "itemOrder": 2,
+      "title": "Class 48: Law and Communication",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m13-i03-class-49-portfolio-and-cv",
+      "moduleOrder": 13,
+      "itemOrder": 3,
+      "title": "Class 49: Portfolio and CV",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m13-i04-class-50-interview-and-path",
+      "moduleOrder": 13,
+      "itemOrder": 4,
+      "title": "Class 50: Interview and Path",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m14-i01-class-51-demonstrations",
+      "moduleOrder": 14,
+      "itemOrder": 1,
+      "title": "Class 51: Demonstrations",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    },
+    {
+      "itemKey": "m14-i02-class-52-review-and-next-steps",
+      "moduleOrder": 14,
+      "itemOrder": 2,
+      "title": "Class 52: Review and Next Steps",
+      "sourcing": null,
+      "videos": [],
+      "fallbackSuggestions": []
+    }
+  ]
+}

@@ -75,13 +75,10 @@ async function run() {
     const prior = await begin(firstQuiz.quiz);
     await call("/api/quizzes/attempts/"+prior.attempt_id+"/terminate","POST",{},204);
     await begin(firstQuiz.quiz,429);
-    await call(slug+"/cancel","POST",{});
-    const current = await call(slug+"/enroll","POST",{},201);
-    assert.notEqual(initial.enrollment_id,current.enrollment_id);
-    assert.equal((await sql("SELECT id FROM item_progress WHERE enrollment_id=$1",[current.enrollment_id])).length,0);
-    await progress(one.id,{selected:true,enrollment_id:initial.enrollment_id},404);
-    console.log("PASS three-slot race, duplicate enrollment, cancellation, new enrollment and historical isolation");
-    await watch(one);
+    await call(slug+"/cancel","POST",{},403);
+    await sql("UPDATE quiz_attempts SET cooldown_until=now()-interval '1 minute' WHERE enrollment_id=$1",[initial.enrollment_id]);
+    const current = initial;
+    console.log("PASS three-slot race, duplicate enrollment, disabled self-cancel, and enrollment continuity");
     assert.equal((await progress(one.id,{is_completed:true})).awarded_gems,10);
     assert.equal((await progress(one.id,{is_completed:true})).awarded_gems,0);
     await call("/api/items/"+one.id+"/notes","POST",{content:"Foreign keys reference a parent record.",video_timestamp:"00:01"},201);

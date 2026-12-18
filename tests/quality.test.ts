@@ -4,6 +4,7 @@ import {reviewBank,checkpointTitle} from "../src/db/review-bank";
 import {expansionCourses} from "../src/db/catalog-expansion";
 import cards from "../src/db/review-cards.json";
 import {courseBranchTracks} from "../src/lib/tracks";
+import {validateAllCourseBundles} from "../src/lib/course-content";
 import {validQuiz,validRubric} from "../src/server/course-quality";
 import {buildSnapshot,gradeSnapshot,publicQuestions} from "../src/server/quiz-service";
 import {computeUnlockAt} from "../src/server/drip-engine";
@@ -117,4 +118,19 @@ test("Expansion courses satisfy curriculum interleaving, checkpoints, dual-track
   assert.deepEqual(courseBranchTracks(pdm.missions), ["product_management","product_design"]);
   const lc=expansionCourses.find(c=>c.code==="PL-LC-201")!;
   assert.deepEqual(lc.enabledPlugins, ["leetcode","dsa_visualizer"]);
+});
+
+test("Modular content/courses bundles validate across all 20 courses and preserve demo data", () => {
+  const { bundles, issues } = validateAllCourseBundles();
+  assert.deepEqual(issues, []);
+  assert.equal(bundles.length, 20);
+  const demo = bundles.find((b) => b.course.code === "PL-DEMO-101");
+  assert.ok(demo);
+  assert.equal(demo.course.isPublished, true);
+  assert.equal(demo.videos.items.reduce((sum, i) => sum + i.videos.length, 0), 2);
+  assert.equal(demo.quizzes.quizzes.length, 2);
+  const totalDraftQuizzes = bundles
+    .filter((b) => b.course.code !== "PL-DEMO-101")
+    .reduce((sum, b) => sum + b.quizzes.quizzes.length, 0);
+  assert.equal(totalDraftQuizzes, 163);
 });

@@ -5,12 +5,10 @@ import { listActiveEnrollments } from "@/server/enrollment-service";
 import { listPublishedCourses, type PublishedCourse } from "@/server/public-courses";
 import styles from "./home.module.css";
 
-const disciplines = ["All", "Science", "Business", "Art"] as const;
 const HOMEPAGE_COURSE_LIMIT = 6;
 
-function selectFeaturedPreview(courses: PublishedCourse[], selected: (typeof disciplines)[number]) {
+function selectFeaturedPreview(courses: PublishedCourse[]) {
   if (courses.length <= HOMEPAGE_COURSE_LIMIT) return courses;
-  if (selected !== "All") return courses.slice(0, HOMEPAGE_COURSE_LIMIT);
 
   // Pick a balanced preview across Science, Business, and Art before filling remaining slots.
   const buckets = new Map<string, PublishedCourse[]>([
@@ -44,13 +42,12 @@ function selectFeaturedPreview(courses: PublishedCourse[], selected: (typeof dis
   return featured;
 }
 
-export async function OpenCatalog({ category }: { category?: string | string[] }) {
-  const selected = disciplines.find((value) => value === category) ?? "All";
-  const allCourses = await listPublishedCourses(selected === "All" ? undefined : selected).catch((error: unknown) => {
+export async function OpenCatalog() {
+  const allCourses = await listPublishedCourses().catch((error: unknown) => {
     console.error("Public course catalog could not be loaded.", error instanceof Error ? error.name : "database error");
     return null;
   });
-  const previewCourses = allCourses ? selectFeaturedPreview(allCourses, selected) : null;
+  const previewCourses = allCourses ? selectFeaturedPreview(allCourses) : null;
   const session = await getSession().catch(() => null);
   const enrolledCourseIds = session
     ? (await listActiveEnrollments(session.user.id).catch(() => [])).map((enrollment) => enrollment.courseId)
@@ -60,22 +57,11 @@ export async function OpenCatalog({ category }: { category?: string | string[] }
     <section id="catalog" className={styles.section} aria-labelledby="catalog-heading">
       <div className={styles.sectionHeading}>
         <h2 id="catalog-heading">Open course catalog</h2>
-        <nav aria-label="Filter courses by discipline" className={styles.filters}>
-          {disciplines.map((value) => (
-            <Link
-              key={value}
-              href={value === "All" ? "/#catalog" : `/?category=${value}#catalog`}
-              aria-current={value === selected ? "true" : undefined}
-            >
-              {value}
-            </Link>
-          ))}
-        </nav>
       </div>
       {previewCourses === null ? (
         <p className={styles.empty} role="status">The catalog is temporarily unavailable. Please try again shortly.</p>
       ) : previewCourses.length === 0 ? (
-        <p className={styles.empty}>No published courses {selected === "All" ? "yet" : `in ${selected} yet`}.</p>
+        <p className={styles.empty}>No published courses yet.</p>
       ) : (
         <CourseCatalogGrid courses={previewCourses} enrolledCourseIds={enrolledCourseIds} />
       )}

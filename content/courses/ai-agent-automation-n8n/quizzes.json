@@ -1,0 +1,2087 @@
+{
+  "courseCode": "PL-N8N-201",
+  "quizzes": [
+    {
+      "itemKey": "m01-i06-module-01-quiz-ai-foundations-automation-mindset",
+      "moduleOrder": 1,
+      "itemOrder": 6,
+      "title": "Module 01 Quiz: AI Foundations & Automation Mindset",
+      "passThreshold": 90,
+      "questions": [
+        {
+          "id": "61c63c3fabda9e0e-1",
+          "prompt": "Which option best matches “data supplied to an operation”?",
+          "options": [
+            "output",
+            "input",
+            "loop",
+            "log"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “input” is “data supplied to an operation”.",
+          "skill": "foundation",
+          "topic": "input",
+          "objective": "Recognize the prerequisite concept input.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "61c63c3fabda9e0e-2",
+          "prompt": "Which option best matches “result produced by an operation”?",
+          "options": [
+            "condition",
+            "log",
+            "output",
+            "input"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “output” is “result produced by an operation”.",
+          "skill": "foundation",
+          "topic": "output",
+          "objective": "Recognize the prerequisite concept output.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "61c63c3fabda9e0e-3",
+          "prompt": "Which option best matches “logical test controlling a branch”?",
+          "options": [
+            "loop",
+            "input",
+            "output",
+            "condition"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “condition” is “logical test controlling a branch”.",
+          "skill": "foundation",
+          "topic": "condition",
+          "objective": "Recognize the prerequisite concept condition.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "61c63c3fabda9e0e-4",
+          "prompt": "Which option best matches “repeat an operation over items”?",
+          "options": [
+            "loop",
+            "log",
+            "output",
+            "condition"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “loop” is “repeat an operation over items”.",
+          "skill": "foundation",
+          "topic": "loop",
+          "objective": "Recognize the prerequisite concept loop.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "61c63c3fabda9e0e-5",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “event that starts a workflow”",
+          "options": [
+            "action",
+            "trigger",
+            "webhook",
+            "execution"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “trigger” is “event that starts a workflow”.",
+          "skill": "concept",
+          "topic": "trigger",
+          "objective": "Distinguish trigger from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "61c63c3fabda9e0e-6",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “operation performed by a workflow”",
+          "options": [
+            "schedule",
+            "execution",
+            "action",
+            "trigger"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “action” is “operation performed by a workflow”.",
+          "skill": "concept",
+          "topic": "action",
+          "objective": "Distinguish action from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "61c63c3fabda9e0e-7",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “run according to a clock”",
+          "options": [
+            "webhook",
+            "trigger",
+            "action",
+            "schedule"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “schedule” is “run according to a clock”.",
+          "skill": "concept",
+          "topic": "schedule",
+          "objective": "Distinguish schedule from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "61c63c3fabda9e0e-8",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “HTTP notification from another system”",
+          "options": [
+            "webhook",
+            "execution",
+            "action",
+            "schedule"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “webhook” is “HTTP notification from another system”.",
+          "skill": "concept",
+          "topic": "webhook",
+          "objective": "Distinguish webhook from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "61c63c3fabda9e0e-9",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “one run of a workflow”",
+          "options": [
+            "trigger",
+            "execution",
+            "schedule",
+            "webhook"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “execution” is “one run of a workflow”.",
+          "skill": "concept",
+          "topic": "execution",
+          "objective": "Distinguish execution from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "61c63c3fabda9e0e-10",
+          "prompt": "A new form submission starts a workflow. Which option fits?",
+          "options": [
+            "action",
+            "webhook",
+            "trigger",
+            "execution"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “trigger” is “event that starts a workflow”.",
+          "skill": "application",
+          "topic": "trigger",
+          "objective": "Identify when to apply trigger in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "61c63c3fabda9e0e-11",
+          "prompt": "A step writes an approved row to a spreadsheet. Which option fits?",
+          "options": [
+            "schedule",
+            "execution",
+            "trigger",
+            "action"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “action” is “operation performed by a workflow”.",
+          "skill": "application",
+          "topic": "action",
+          "objective": "Identify when to apply action in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "61c63c3fabda9e0e-12",
+          "prompt": "A workflow should begin at 9 am every weekday. Which option fits?",
+          "options": [
+            "schedule",
+            "webhook",
+            "trigger",
+            "action"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “schedule” is “run according to a clock”.",
+          "skill": "application",
+          "topic": "schedule",
+          "objective": "Identify when to apply schedule in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "61c63c3fabda9e0e-13",
+          "prompt": "A remote system sends an HTTP event to start a workflow. Which option fits?",
+          "options": [
+            "execution",
+            "webhook",
+            "action",
+            "schedule"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “webhook” is “HTTP notification from another system”.",
+          "skill": "application",
+          "topic": "webhook",
+          "objective": "Identify when to apply webhook in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "61c63c3fabda9e0e-14",
+          "prompt": "The history view contains one record for each complete run. Which option fits?",
+          "options": [
+            "trigger",
+            "schedule",
+            "execution",
+            "webhook"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “execution” is “one run of a workflow”.",
+          "skill": "application",
+          "topic": "execution",
+          "objective": "Identify when to apply execution in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "61c63c3fabda9e0e-15",
+          "prompt": "Data enters the first step. Which option fits?",
+          "options": [
+            "output",
+            "loop",
+            "log",
+            "input"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “input” is “data supplied to an operation”.",
+          "skill": "scenario",
+          "topic": "input",
+          "objective": "Identify when to apply input in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "61c63c3fabda9e0e-16",
+          "prompt": "A completed task returns a result. Which option fits?",
+          "options": [
+            "output",
+            "condition",
+            "log",
+            "input"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “output” is “result produced by an operation”.",
+          "skill": "scenario",
+          "topic": "output",
+          "objective": "Identify when to apply output in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "61c63c3fabda9e0e-17",
+          "prompt": "A test decides which path should run. Which option fits?",
+          "options": [
+            "loop",
+            "condition",
+            "input",
+            "output"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “condition” is “logical test controlling a branch”.",
+          "skill": "scenario",
+          "topic": "condition",
+          "objective": "Identify when to apply condition in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "61c63c3fabda9e0e-18",
+          "prompt": "A workflow repeats a step for each item. Which option fits?",
+          "options": [
+            "log",
+            "output",
+            "loop",
+            "condition"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “loop” is “repeat an operation over items”.",
+          "skill": "scenario",
+          "topic": "loop",
+          "objective": "Identify when to apply loop in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "61c63c3fabda9e0e-19",
+          "prompt": "A workflow runs every six hours starting at 00:00 UTC. With no retries, how many times does it start before 24:00 UTC on that same day?",
+          "options": [
+            "3",
+            "4",
+            "5"
+          ],
+          "correctIndex": 1,
+          "explanation": "It starts at 00:00, 06:00, 12:00 and 18:00. The following midnight belongs to the next day.",
+          "skill": "advanced",
+          "topic": "Scheduled workflows",
+          "objective": "Apply Scheduled workflows in a new situation and justify the result.",
+          "draft": true,
+          "difficulty": "advanced"
+        },
+        {
+          "id": "61c63c3fabda9e0e-20",
+          "prompt": "A daily workflow runs once per day and has three actions per run. How many actions execute over a week with no retries?",
+          "options": [
+            "7",
+            "28",
+            "21"
+          ],
+          "correctIndex": 2,
+          "explanation": "The seven runs each perform three actions.",
+          "skill": "advanced",
+          "topic": "Action counts",
+          "objective": "Apply Action counts in a new situation and justify the result.",
+          "draft": true,
+          "difficulty": "advanced"
+        }
+      ]
+    },
+    {
+      "itemKey": "m02-i06-module-02-quiz-data-contracts-apis-reliable-orchestration",
+      "moduleOrder": 2,
+      "itemOrder": 6,
+      "title": "Module 02 Quiz: Data Contracts, APIs & Reliable Orchestration",
+      "passThreshold": 90,
+      "questions": [
+        {
+          "id": "ca4452326c5d5fa6-1",
+          "prompt": "Which option best matches “event that starts a workflow”?",
+          "options": [
+            "action",
+            "webhook",
+            "trigger",
+            "execution"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “trigger” is “event that starts a workflow”.",
+          "skill": "foundation",
+          "topic": "trigger",
+          "objective": "Recognize the prerequisite concept trigger.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "ca4452326c5d5fa6-2",
+          "prompt": "Which option best matches “operation performed by a workflow”?",
+          "options": [
+            "schedule",
+            "execution",
+            "trigger",
+            "action"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “action” is “operation performed by a workflow”.",
+          "skill": "foundation",
+          "topic": "action",
+          "objective": "Recognize the prerequisite concept action.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "ca4452326c5d5fa6-3",
+          "prompt": "Which option best matches “run according to a clock”?",
+          "options": [
+            "schedule",
+            "webhook",
+            "trigger",
+            "action"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “schedule” is “run according to a clock”.",
+          "skill": "foundation",
+          "topic": "schedule",
+          "objective": "Recognize the prerequisite concept schedule.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "ca4452326c5d5fa6-4",
+          "prompt": "Which option best matches “HTTP notification from another system”?",
+          "options": [
+            "execution",
+            "webhook",
+            "action",
+            "schedule"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “webhook” is “HTTP notification from another system”.",
+          "skill": "foundation",
+          "topic": "webhook",
+          "objective": "Recognize the prerequisite concept webhook.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "ca4452326c5d5fa6-5",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “define the shape of a payload”",
+          "options": [
+            "retry",
+            "timeout",
+            "schema",
+            "pagination"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “schema” is “define the shape of a payload”.",
+          "skill": "concept",
+          "topic": "schema",
+          "objective": "Distinguish schema from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "ca4452326c5d5fa6-6",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “repeat a failed request”",
+          "options": [
+            "backoff",
+            "pagination",
+            "schema",
+            "retry"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “retry” is “repeat a failed request”.",
+          "skill": "concept",
+          "topic": "retry",
+          "objective": "Distinguish retry from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "ca4452326c5d5fa6-7",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “increase waiting time between attempts”",
+          "options": [
+            "backoff",
+            "timeout",
+            "schema",
+            "retry"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “backoff” is “increase waiting time between attempts”.",
+          "skill": "concept",
+          "topic": "backoff",
+          "objective": "Distinguish backoff from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "ca4452326c5d5fa6-8",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “maximum time to wait for a response”",
+          "options": [
+            "pagination",
+            "timeout",
+            "retry",
+            "backoff"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “timeout” is “maximum time to wait for a response”.",
+          "skill": "concept",
+          "topic": "timeout",
+          "objective": "Distinguish timeout from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "ca4452326c5d5fa6-9",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “retrieve results in successive pages”",
+          "options": [
+            "schema",
+            "backoff",
+            "pagination",
+            "timeout"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “pagination” is “retrieve results in successive pages”.",
+          "skill": "concept",
+          "topic": "pagination",
+          "objective": "Distinguish pagination from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "ca4452326c5d5fa6-10",
+          "prompt": "A contract lists required names and their data types. Which option fits?",
+          "options": [
+            "retry",
+            "timeout",
+            "pagination",
+            "schema"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “schema” is “define the shape of a payload”.",
+          "skill": "application",
+          "topic": "schema",
+          "objective": "Identify when to apply schema in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "ca4452326c5d5fa6-11",
+          "prompt": "Repeat a failed transient operation. Which option fits?",
+          "options": [
+            "retry",
+            "backoff",
+            "pagination",
+            "schema"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “retry” is “repeat a failed request”.",
+          "skill": "application",
+          "topic": "retry",
+          "objective": "Identify when to apply retry in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "ca4452326c5d5fa6-12",
+          "prompt": "Double the waiting interval after each failure. Which option fits?",
+          "options": [
+            "timeout",
+            "backoff",
+            "schema",
+            "retry"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “backoff” is “increase waiting time between attempts”.",
+          "skill": "application",
+          "topic": "backoff",
+          "objective": "Identify when to apply backoff in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "ca4452326c5d5fa6-13",
+          "prompt": "Stop waiting for a response after five seconds. Which option fits?",
+          "options": [
+            "pagination",
+            "retry",
+            "timeout",
+            "backoff"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “timeout” is “maximum time to wait for a response”.",
+          "skill": "application",
+          "topic": "timeout",
+          "objective": "Identify when to apply timeout in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "ca4452326c5d5fa6-14",
+          "prompt": "Read a long result set one page at a time. Which option fits?",
+          "options": [
+            "schema",
+            "backoff",
+            "timeout",
+            "pagination"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “pagination” is “retrieve results in successive pages”.",
+          "skill": "application",
+          "topic": "pagination",
+          "objective": "Identify when to apply pagination in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "ca4452326c5d5fa6-15",
+          "prompt": "A new form submission starts a workflow. Which option fits?",
+          "options": [
+            "trigger",
+            "action",
+            "webhook",
+            "execution"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “trigger” is “event that starts a workflow”.",
+          "skill": "scenario",
+          "topic": "trigger",
+          "objective": "Identify when to apply trigger in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "ca4452326c5d5fa6-16",
+          "prompt": "A step writes an approved row to a spreadsheet. Which option fits?",
+          "options": [
+            "schedule",
+            "action",
+            "execution",
+            "trigger"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “action” is “operation performed by a workflow”.",
+          "skill": "scenario",
+          "topic": "action",
+          "objective": "Identify when to apply action in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "ca4452326c5d5fa6-17",
+          "prompt": "A workflow should begin at 9 am every weekday. Which option fits?",
+          "options": [
+            "webhook",
+            "trigger",
+            "schedule",
+            "action"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “schedule” is “run according to a clock”.",
+          "skill": "scenario",
+          "topic": "schedule",
+          "objective": "Identify when to apply schedule in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "ca4452326c5d5fa6-18",
+          "prompt": "A remote system sends an HTTP event to start a workflow. Which option fits?",
+          "options": [
+            "execution",
+            "action",
+            "schedule",
+            "webhook"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “webhook” is “HTTP notification from another system”.",
+          "skill": "scenario",
+          "topic": "webhook",
+          "objective": "Identify when to apply webhook in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "ca4452326c5d5fa6-19",
+          "prompt": "A workflow waits 2 seconds before the first retry, then doubles each wait. How much waiting occurs before the third retry, excluding task execution?",
+          "options": [
+            "8 seconds",
+            "14 seconds",
+            "6 seconds"
+          ],
+          "correctIndex": 1,
+          "explanation": "The waits are two, four and eight seconds. Their sum is fourteen.",
+          "skill": "advanced",
+          "topic": "Retry delays",
+          "objective": "Apply Retry delays in a new situation and justify the result.",
+          "draft": true,
+          "difficulty": "advanced"
+        },
+        {
+          "id": "ca4452326c5d5fa6-20",
+          "prompt": "There are 251 records and up to 50 records per page. How many pages are needed?",
+          "options": [
+            "5",
+            "7",
+            "6"
+          ],
+          "correctIndex": 2,
+          "explanation": "Five pages hold 250 records. One remains.",
+          "skill": "advanced",
+          "topic": "Pagination",
+          "objective": "Apply Pagination in a new situation and justify the result.",
+          "draft": true,
+          "difficulty": "advanced"
+        }
+      ]
+    },
+    {
+      "itemKey": "m03-i06-module-03-quiz-single-agent-engineering-tool-use",
+      "moduleOrder": 3,
+      "itemOrder": 6,
+      "title": "Module 03 Quiz: Single-Agent Engineering & Tool Use",
+      "passThreshold": 90,
+      "questions": [
+        {
+          "id": "8f49f50c869facba-1",
+          "prompt": "Which option best matches “define the shape of a payload”?",
+          "options": [
+            "retry",
+            "timeout",
+            "pagination",
+            "schema"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “schema” is “define the shape of a payload”.",
+          "skill": "foundation",
+          "topic": "schema",
+          "objective": "Recognize the prerequisite concept schema.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "8f49f50c869facba-2",
+          "prompt": "Which option best matches “repeat a failed request”?",
+          "options": [
+            "retry",
+            "backoff",
+            "pagination",
+            "schema"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “retry” is “repeat a failed request”.",
+          "skill": "foundation",
+          "topic": "retry",
+          "objective": "Recognize the prerequisite concept retry.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "8f49f50c869facba-3",
+          "prompt": "Which option best matches “increase waiting time between attempts”?",
+          "options": [
+            "timeout",
+            "backoff",
+            "schema",
+            "retry"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “backoff” is “increase waiting time between attempts”.",
+          "skill": "foundation",
+          "topic": "backoff",
+          "objective": "Recognize the prerequisite concept backoff.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "8f49f50c869facba-4",
+          "prompt": "Which option best matches “maximum time to wait for a response”?",
+          "options": [
+            "pagination",
+            "retry",
+            "timeout",
+            "backoff"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “timeout” is “maximum time to wait for a response”.",
+          "skill": "foundation",
+          "topic": "timeout",
+          "objective": "Recognize the prerequisite concept timeout.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "8f49f50c869facba-5",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “choose actions toward a goal”",
+          "options": [
+            "tool",
+            "stop condition",
+            "approval step",
+            "agent"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “agent” is “choose actions toward a goal”.",
+          "skill": "concept",
+          "topic": "agent",
+          "objective": "Distinguish agent from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "8f49f50c869facba-6",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “callable external capability”",
+          "options": [
+            "tool",
+            "memory",
+            "approval step",
+            "agent"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “tool” is “callable external capability”.",
+          "skill": "concept",
+          "topic": "tool",
+          "objective": "Distinguish tool from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "8f49f50c869facba-7",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “preserve relevant earlier context”",
+          "options": [
+            "stop condition",
+            "memory",
+            "agent",
+            "tool"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “memory” is “preserve relevant earlier context”.",
+          "skill": "concept",
+          "topic": "memory",
+          "objective": "Distinguish memory from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "8f49f50c869facba-8",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “rule to end an agent loop”",
+          "options": [
+            "approval step",
+            "tool",
+            "stop condition",
+            "memory"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “stop condition” is “rule to end an agent loop”.",
+          "skill": "concept",
+          "topic": "stop condition",
+          "objective": "Distinguish stop condition from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "8f49f50c869facba-9",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “wait for human permission”",
+          "options": [
+            "agent",
+            "memory",
+            "stop condition",
+            "approval step"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “approval step” is “wait for human permission”.",
+          "skill": "concept",
+          "topic": "approval step",
+          "objective": "Distinguish approval step from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "8f49f50c869facba-10",
+          "prompt": "A system chooses its next operation dynamically from the task and prior results. Which option fits?",
+          "options": [
+            "agent",
+            "tool",
+            "stop condition",
+            "approval step"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “agent” is “choose actions toward a goal”.",
+          "skill": "application",
+          "topic": "agent",
+          "objective": "Identify when to apply agent in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "8f49f50c869facba-11",
+          "prompt": "The workflow exposes a callable calendar lookup to the model. Which option fits?",
+          "options": [
+            "memory",
+            "tool",
+            "approval step",
+            "agent"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “tool” is “callable external capability”.",
+          "skill": "application",
+          "topic": "tool",
+          "objective": "Identify when to apply tool in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "8f49f50c869facba-12",
+          "prompt": "An assistant remembers a preference from an earlier turn. Which option fits?",
+          "options": [
+            "stop condition",
+            "agent",
+            "memory",
+            "tool"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “memory” is “preserve relevant earlier context”.",
+          "skill": "application",
+          "topic": "memory",
+          "objective": "Identify when to apply memory in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "8f49f50c869facba-13",
+          "prompt": "A loop must end when its target is reached or a limit is hit. Which option fits?",
+          "options": [
+            "approval step",
+            "tool",
+            "memory",
+            "stop condition"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “stop condition” is “rule to end an agent loop”.",
+          "skill": "application",
+          "topic": "stop condition",
+          "objective": "Identify when to apply stop condition in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "8f49f50c869facba-14",
+          "prompt": "A person must confirm a refund before it proceeds. Which option fits?",
+          "options": [
+            "approval step",
+            "agent",
+            "memory",
+            "stop condition"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “approval step” is “wait for human permission”.",
+          "skill": "application",
+          "topic": "approval step",
+          "objective": "Identify when to apply approval step in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "8f49f50c869facba-15",
+          "prompt": "A contract lists required names and their data types. Which option fits?",
+          "options": [
+            "retry",
+            "schema",
+            "timeout",
+            "pagination"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “schema” is “define the shape of a payload”.",
+          "skill": "scenario",
+          "topic": "schema",
+          "objective": "Identify when to apply schema in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "8f49f50c869facba-16",
+          "prompt": "Repeat a failed transient operation. Which option fits?",
+          "options": [
+            "backoff",
+            "pagination",
+            "retry",
+            "schema"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “retry” is “repeat a failed request”.",
+          "skill": "scenario",
+          "topic": "retry",
+          "objective": "Identify when to apply retry in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "8f49f50c869facba-17",
+          "prompt": "Double the waiting interval after each failure. Which option fits?",
+          "options": [
+            "timeout",
+            "schema",
+            "retry",
+            "backoff"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “backoff” is “increase waiting time between attempts”.",
+          "skill": "scenario",
+          "topic": "backoff",
+          "objective": "Identify when to apply backoff in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "8f49f50c869facba-18",
+          "prompt": "Stop waiting for a response after five seconds. Which option fits?",
+          "options": [
+            "timeout",
+            "pagination",
+            "retry",
+            "backoff"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “timeout” is “maximum time to wait for a response”.",
+          "skill": "scenario",
+          "topic": "timeout",
+          "objective": "Identify when to apply timeout in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "8f49f50c869facba-19",
+          "prompt": "An agent can draft replies, but sending requires a person's approval. The reviewer requests changes. Which next action respects the rule?",
+          "options": [
+            "Send the first draft now",
+            "Treat silence as approval",
+            "Revise the draft and request approval again"
+          ],
+          "correctIndex": 2,
+          "explanation": "The reviewer has not approved a send. A revised draft can be reviewed without any external action.",
+          "skill": "advanced",
+          "topic": "Approval rules",
+          "objective": "Apply Approval rules in a new situation and justify the result.",
+          "draft": true,
+          "difficulty": "advanced"
+        },
+        {
+          "id": "8f49f50c869facba-20",
+          "prompt": "A loop stops at success or after five attempts. It succeeds on attempt three. How many attempts occur?",
+          "options": [
+            "3",
+            "5",
+            "2"
+          ],
+          "correctIndex": 0,
+          "explanation": "The first satisfied stopping rule ends the loop.",
+          "skill": "advanced",
+          "topic": "Loop limits",
+          "objective": "Apply Loop limits in a new situation and justify the result.",
+          "draft": true,
+          "difficulty": "advanced"
+        }
+      ]
+    },
+    {
+      "itemKey": "m04-i06-module-04-quiz-rag-mcp-multi-agent-systems",
+      "moduleOrder": 4,
+      "itemOrder": 6,
+      "title": "Module 04 Quiz: RAG, MCP & Multi-Agent Systems",
+      "passThreshold": 90,
+      "questions": [
+        {
+          "id": "346587e7a69278dd-1",
+          "prompt": "Which option best matches “choose actions toward a goal”?",
+          "options": [
+            "agent",
+            "tool",
+            "stop condition",
+            "approval step"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “agent” is “choose actions toward a goal”.",
+          "skill": "foundation",
+          "topic": "agent",
+          "objective": "Recognize the prerequisite concept agent.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "346587e7a69278dd-2",
+          "prompt": "Which option best matches “callable external capability”?",
+          "options": [
+            "memory",
+            "tool",
+            "approval step",
+            "agent"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “tool” is “callable external capability”.",
+          "skill": "foundation",
+          "topic": "tool",
+          "objective": "Recognize the prerequisite concept tool.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "346587e7a69278dd-3",
+          "prompt": "Which option best matches “preserve relevant earlier context”?",
+          "options": [
+            "stop condition",
+            "agent",
+            "memory",
+            "tool"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “memory” is “preserve relevant earlier context”.",
+          "skill": "foundation",
+          "topic": "memory",
+          "objective": "Recognize the prerequisite concept memory.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "346587e7a69278dd-4",
+          "prompt": "Which option best matches “rule to end an agent loop”?",
+          "options": [
+            "approval step",
+            "tool",
+            "memory",
+            "stop condition"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “stop condition” is “rule to end an agent loop”.",
+          "skill": "foundation",
+          "topic": "stop condition",
+          "objective": "Recognize the prerequisite concept stop condition.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "346587e7a69278dd-5",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “find relevant evidence”",
+          "options": [
+            "retrieval",
+            "generation",
+            "orchestrator",
+            "vector store"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “retrieval” is “find relevant evidence”.",
+          "skill": "concept",
+          "topic": "retrieval",
+          "objective": "Distinguish retrieval from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "346587e7a69278dd-6",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “compose a response”",
+          "options": [
+            "embedding model",
+            "generation",
+            "vector store",
+            "retrieval"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “generation” is “compose a response”.",
+          "skill": "concept",
+          "topic": "generation",
+          "objective": "Distinguish generation from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "346587e7a69278dd-7",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “encode text as vectors”",
+          "options": [
+            "orchestrator",
+            "retrieval",
+            "embedding model",
+            "generation"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “embedding model” is “encode text as vectors”.",
+          "skill": "concept",
+          "topic": "embedding model",
+          "objective": "Distinguish embedding model from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "346587e7a69278dd-8",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “coordinate multiple workers”",
+          "options": [
+            "vector store",
+            "generation",
+            "embedding model",
+            "orchestrator"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “orchestrator” is “coordinate multiple workers”.",
+          "skill": "concept",
+          "topic": "orchestrator",
+          "objective": "Distinguish orchestrator from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "346587e7a69278dd-9",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “index embeddings for similarity lookup”",
+          "options": [
+            "vector store",
+            "retrieval",
+            "embedding model",
+            "orchestrator"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “vector store” is “index embeddings for similarity lookup”.",
+          "skill": "concept",
+          "topic": "vector store",
+          "objective": "Distinguish vector store from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "346587e7a69278dd-10",
+          "prompt": "Fetch relevant manual sections for a question. Which option fits?",
+          "options": [
+            "generation",
+            "retrieval",
+            "orchestrator",
+            "vector store"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “retrieval” is “find relevant evidence”.",
+          "skill": "application",
+          "topic": "retrieval",
+          "objective": "Identify when to apply retrieval in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "346587e7a69278dd-11",
+          "prompt": "Compose a new answer from the supplied passages. Which option fits?",
+          "options": [
+            "embedding model",
+            "vector store",
+            "generation",
+            "retrieval"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “generation” is “compose a response”.",
+          "skill": "application",
+          "topic": "generation",
+          "objective": "Identify when to apply generation in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "346587e7a69278dd-12",
+          "prompt": "Convert query text and document text into vectors using the same transformation. Which option fits?",
+          "options": [
+            "orchestrator",
+            "retrieval",
+            "generation",
+            "embedding model"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “embedding model” is “encode text as vectors”.",
+          "skill": "application",
+          "topic": "embedding model",
+          "objective": "Identify when to apply embedding model in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "346587e7a69278dd-13",
+          "prompt": "A coordinator assigns work to specialist services. Which option fits?",
+          "options": [
+            "orchestrator",
+            "vector store",
+            "generation",
+            "embedding model"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “orchestrator” is “coordinate multiple workers”.",
+          "skill": "application",
+          "topic": "orchestrator",
+          "objective": "Identify when to apply orchestrator in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "346587e7a69278dd-14",
+          "prompt": "Persist vectors and search them by similarity. Which option fits?",
+          "options": [
+            "retrieval",
+            "vector store",
+            "embedding model",
+            "orchestrator"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “vector store” is “index embeddings for similarity lookup”.",
+          "skill": "application",
+          "topic": "vector store",
+          "objective": "Identify when to apply vector store in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "346587e7a69278dd-15",
+          "prompt": "A system chooses its next operation dynamically from the task and prior results. Which option fits?",
+          "options": [
+            "tool",
+            "stop condition",
+            "agent",
+            "approval step"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “agent” is “choose actions toward a goal”.",
+          "skill": "scenario",
+          "topic": "agent",
+          "objective": "Identify when to apply agent in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "346587e7a69278dd-16",
+          "prompt": "The workflow exposes a callable calendar lookup to the model. Which option fits?",
+          "options": [
+            "memory",
+            "approval step",
+            "agent",
+            "tool"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “tool” is “callable external capability”.",
+          "skill": "scenario",
+          "topic": "tool",
+          "objective": "Identify when to apply tool in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "346587e7a69278dd-17",
+          "prompt": "An assistant remembers a preference from an earlier turn. Which option fits?",
+          "options": [
+            "memory",
+            "stop condition",
+            "agent",
+            "tool"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “memory” is “preserve relevant earlier context”.",
+          "skill": "scenario",
+          "topic": "memory",
+          "objective": "Identify when to apply memory in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "346587e7a69278dd-18",
+          "prompt": "A loop must end when its target is reached or a limit is hit. Which option fits?",
+          "options": [
+            "approval step",
+            "stop condition",
+            "tool",
+            "memory"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “stop condition” is “rule to end an agent loop”.",
+          "skill": "scenario",
+          "topic": "stop condition",
+          "objective": "Identify when to apply stop condition in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "346587e7a69278dd-19",
+          "prompt": "A benchmark lists six relevant passages. The five retrieved results contain three relevant passages. What fraction of all relevant passages was retrieved?",
+          "options": [
+            "Three fifths",
+            "One half",
+            "One third"
+          ],
+          "correctIndex": 1,
+          "explanation": "Three of the six relevant passages were found. The returned list length is the denominator for a different metric.",
+          "skill": "advanced",
+          "topic": "Retrieval quality",
+          "objective": "Apply Retrieval quality in a new situation and justify the result.",
+          "draft": true,
+          "difficulty": "advanced"
+        },
+        {
+          "id": "346587e7a69278dd-20",
+          "prompt": "A context limit has 1,000 tokens left for complete 220-token passages. How many can be supplied?",
+          "options": [
+            "5",
+            "6",
+            "4"
+          ],
+          "correctIndex": 2,
+          "explanation": "Four passages consume 880 tokens. Five would need 1,100.",
+          "skill": "advanced",
+          "topic": "Context capacity",
+          "objective": "Apply Context capacity in a new situation and justify the result.",
+          "draft": true,
+          "difficulty": "advanced"
+        }
+      ]
+    },
+    {
+      "itemKey": "m05-i06-module-05-quiz-business-automation-ai-applications",
+      "moduleOrder": 5,
+      "itemOrder": 6,
+      "title": "Module 05 Quiz: Business Automation & AI Applications",
+      "passThreshold": 90,
+      "questions": [
+        {
+          "id": "960295d6dacb742e-1",
+          "prompt": "Which option best matches “find relevant evidence”?",
+          "options": [
+            "generation",
+            "orchestrator",
+            "retrieval",
+            "vector store"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “retrieval” is “find relevant evidence”.",
+          "skill": "foundation",
+          "topic": "retrieval",
+          "objective": "Recognize the prerequisite concept retrieval.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "960295d6dacb742e-2",
+          "prompt": "Which option best matches “compose a response”?",
+          "options": [
+            "embedding model",
+            "vector store",
+            "retrieval",
+            "generation"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “generation” is “compose a response”.",
+          "skill": "foundation",
+          "topic": "generation",
+          "objective": "Recognize the prerequisite concept generation.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "960295d6dacb742e-3",
+          "prompt": "Which option best matches “encode text as vectors”?",
+          "options": [
+            "embedding model",
+            "orchestrator",
+            "retrieval",
+            "generation"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “embedding model” is “encode text as vectors”.",
+          "skill": "foundation",
+          "topic": "embedding model",
+          "objective": "Recognize the prerequisite concept embedding model.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "960295d6dacb742e-4",
+          "prompt": "Which option best matches “coordinate multiple workers”?",
+          "options": [
+            "vector store",
+            "orchestrator",
+            "generation",
+            "embedding model"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “orchestrator” is “coordinate multiple workers”.",
+          "skill": "foundation",
+          "topic": "orchestrator",
+          "objective": "Recognize the prerequisite concept orchestrator.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "960295d6dacb742e-5",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “assess a potential customer against criteria”",
+          "options": [
+            "ticket triage",
+            "CRM sync",
+            "lead qualification",
+            "escalation"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “lead qualification” is “assess a potential customer against criteria”.",
+          "skill": "concept",
+          "topic": "lead qualification",
+          "objective": "Distinguish lead qualification from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "960295d6dacb742e-6",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “prioritize incoming support cases”",
+          "options": [
+            "invoice extraction",
+            "escalation",
+            "lead qualification",
+            "ticket triage"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “ticket triage” is “prioritize incoming support cases”.",
+          "skill": "concept",
+          "topic": "ticket triage",
+          "objective": "Distinguish ticket triage from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "960295d6dacb742e-7",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “read billing fields from a document”",
+          "options": [
+            "invoice extraction",
+            "CRM sync",
+            "lead qualification",
+            "ticket triage"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “invoice extraction” is “read billing fields from a document”.",
+          "skill": "concept",
+          "topic": "invoice extraction",
+          "objective": "Distinguish invoice extraction from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "960295d6dacb742e-8",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “keep customer records consistent”",
+          "options": [
+            "escalation",
+            "CRM sync",
+            "ticket triage",
+            "invoice extraction"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “CRM sync” is “keep customer records consistent”.",
+          "skill": "concept",
+          "topic": "CRM sync",
+          "objective": "Distinguish CRM sync from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "960295d6dacb742e-9",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “send an exception to a specialist”",
+          "options": [
+            "lead qualification",
+            "invoice extraction",
+            "escalation",
+            "CRM sync"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “escalation” is “send an exception to a specialist”.",
+          "skill": "concept",
+          "topic": "escalation",
+          "objective": "Distinguish escalation from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "960295d6dacb742e-10",
+          "prompt": "Decide whether a prospective buyer meets the sales team’s criteria. Which option fits?",
+          "options": [
+            "ticket triage",
+            "CRM sync",
+            "escalation",
+            "lead qualification"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “lead qualification” is “assess a potential customer against criteria”.",
+          "skill": "application",
+          "topic": "lead qualification",
+          "objective": "Identify when to apply lead qualification in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "960295d6dacb742e-11",
+          "prompt": "Route an incoming support request to the appropriate queue. Which option fits?",
+          "options": [
+            "ticket triage",
+            "invoice extraction",
+            "escalation",
+            "lead qualification"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “ticket triage” is “prioritize incoming support cases”.",
+          "skill": "application",
+          "topic": "ticket triage",
+          "objective": "Identify when to apply ticket triage in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "960295d6dacb742e-12",
+          "prompt": "Read invoice number and total from a supplier document. Which option fits?",
+          "options": [
+            "CRM sync",
+            "invoice extraction",
+            "lead qualification",
+            "ticket triage"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “invoice extraction” is “read billing fields from a document”.",
+          "skill": "application",
+          "topic": "invoice extraction",
+          "objective": "Identify when to apply invoice extraction in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "960295d6dacb742e-13",
+          "prompt": "Keep contact records consistent between the sales tool and another service. Which option fits?",
+          "options": [
+            "escalation",
+            "ticket triage",
+            "CRM sync",
+            "invoice extraction"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “CRM sync” is “keep customer records consistent”.",
+          "skill": "application",
+          "topic": "CRM sync",
+          "objective": "Identify when to apply CRM sync in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "960295d6dacb742e-14",
+          "prompt": "Transfer an unresolved critical case to a senior specialist. Which option fits?",
+          "options": [
+            "lead qualification",
+            "invoice extraction",
+            "CRM sync",
+            "escalation"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “escalation” is “send an exception to a specialist”.",
+          "skill": "application",
+          "topic": "escalation",
+          "objective": "Identify when to apply escalation in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "960295d6dacb742e-15",
+          "prompt": "Fetch relevant manual sections for a question. Which option fits?",
+          "options": [
+            "retrieval",
+            "generation",
+            "orchestrator",
+            "vector store"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “retrieval” is “find relevant evidence”.",
+          "skill": "scenario",
+          "topic": "retrieval",
+          "objective": "Identify when to apply retrieval in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "960295d6dacb742e-16",
+          "prompt": "Compose a new answer from the supplied passages. Which option fits?",
+          "options": [
+            "embedding model",
+            "generation",
+            "vector store",
+            "retrieval"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “generation” is “compose a response”.",
+          "skill": "scenario",
+          "topic": "generation",
+          "objective": "Identify when to apply generation in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "960295d6dacb742e-17",
+          "prompt": "Convert query text and document text into vectors using the same transformation. Which option fits?",
+          "options": [
+            "orchestrator",
+            "retrieval",
+            "embedding model",
+            "generation"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “embedding model” is “encode text as vectors”.",
+          "skill": "scenario",
+          "topic": "embedding model",
+          "objective": "Identify when to apply embedding model in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "960295d6dacb742e-18",
+          "prompt": "A coordinator assigns work to specialist services. Which option fits?",
+          "options": [
+            "vector store",
+            "generation",
+            "embedding model",
+            "orchestrator"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “orchestrator” is “coordinate multiple workers”.",
+          "skill": "scenario",
+          "topic": "orchestrator",
+          "objective": "Identify when to apply orchestrator in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "960295d6dacb742e-19",
+          "prompt": "A workflow sends high-priority tickets to people and the remaining tickets to a knowledge base. Of 80 tickets, 12 are high priority and four others lack a category and also need a person. How many reach the knowledge base?",
+          "options": [
+            "64",
+            "68",
+            "76"
+          ],
+          "correctIndex": 0,
+          "explanation": "Sixteen distinct tickets need a person, leaving sixty-four for automatic handling.",
+          "skill": "advanced",
+          "topic": "Triage",
+          "objective": "Apply Triage in a new situation and justify the result.",
+          "draft": true,
+          "difficulty": "advanced"
+        },
+        {
+          "id": "960295d6dacb742e-20",
+          "prompt": "A workflow receives the same invoice twice. What most directly prevents paying it twice?",
+          "options": [
+            "Process both arrivals immediately",
+            "Check a stable supplier and invoice identifier before payment",
+            "Sort by file size"
+          ],
+          "correctIndex": 1,
+          "explanation": "A stable business identifier recognizes a repeated invoice despite separate arrivals.",
+          "skill": "advanced",
+          "topic": "Invoice deduplication",
+          "objective": "Apply Invoice deduplication in a new situation and justify the result.",
+          "draft": true,
+          "difficulty": "advanced"
+        }
+      ]
+    },
+    {
+      "itemKey": "m06-i05-module-06-quiz-deployment-security-evals-career-finale",
+      "moduleOrder": 6,
+      "itemOrder": 5,
+      "title": "Module 06 Quiz: Deployment, Security, Evals & Career Finale",
+      "passThreshold": 90,
+      "questions": [
+        {
+          "id": "eaad9a43c8067808-1",
+          "prompt": "Which option best matches “assess a potential customer against criteria”?",
+          "options": [
+            "ticket triage",
+            "CRM sync",
+            "lead qualification",
+            "escalation"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “lead qualification” is “assess a potential customer against criteria”.",
+          "skill": "foundation",
+          "topic": "lead qualification",
+          "objective": "Recognize the prerequisite concept lead qualification.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "eaad9a43c8067808-2",
+          "prompt": "Which option best matches “prioritize incoming support cases”?",
+          "options": [
+            "invoice extraction",
+            "escalation",
+            "lead qualification",
+            "ticket triage"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “ticket triage” is “prioritize incoming support cases”.",
+          "skill": "foundation",
+          "topic": "ticket triage",
+          "objective": "Recognize the prerequisite concept ticket triage.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "eaad9a43c8067808-3",
+          "prompt": "Which option best matches “read billing fields from a document”?",
+          "options": [
+            "invoice extraction",
+            "CRM sync",
+            "lead qualification",
+            "ticket triage"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “invoice extraction” is “read billing fields from a document”.",
+          "skill": "foundation",
+          "topic": "invoice extraction",
+          "objective": "Recognize the prerequisite concept invoice extraction.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "eaad9a43c8067808-4",
+          "prompt": "Which option best matches “keep customer records consistent”?",
+          "options": [
+            "escalation",
+            "CRM sync",
+            "ticket triage",
+            "invoice extraction"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “CRM sync” is “keep customer records consistent”.",
+          "skill": "foundation",
+          "topic": "CRM sync",
+          "objective": "Recognize the prerequisite concept CRM sync.",
+          "draft": true,
+          "difficulty": "beginner"
+        },
+        {
+          "id": "eaad9a43c8067808-5",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “preproduction testing environment”",
+          "options": [
+            "monitoring",
+            "portfolio",
+            "staging",
+            "incident response"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “staging” is “preproduction testing environment”.",
+          "skill": "concept",
+          "topic": "staging",
+          "objective": "Distinguish staging from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "eaad9a43c8067808-6",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “track runtime behavior”",
+          "options": [
+            "evaluation set",
+            "incident response",
+            "staging",
+            "monitoring"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “monitoring” is “track runtime behavior”.",
+          "skill": "concept",
+          "topic": "monitoring",
+          "objective": "Distinguish monitoring from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "eaad9a43c8067808-7",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “examples used to measure quality”",
+          "options": [
+            "evaluation set",
+            "portfolio",
+            "staging",
+            "monitoring"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “evaluation set” is “examples used to measure quality”.",
+          "skill": "concept",
+          "topic": "evaluation set",
+          "objective": "Distinguish evaluation set from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "eaad9a43c8067808-8",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “selected examples of completed work”",
+          "options": [
+            "incident response",
+            "portfolio",
+            "monitoring",
+            "evaluation set"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “portfolio” is “selected examples of completed work”.",
+          "skill": "concept",
+          "topic": "portfolio",
+          "objective": "Distinguish portfolio from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "eaad9a43c8067808-9",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “coordinate recovery from a service disruption”",
+          "options": [
+            "staging",
+            "evaluation set",
+            "incident response",
+            "portfolio"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “incident response” is “coordinate recovery from a service disruption”.",
+          "skill": "concept",
+          "topic": "incident response",
+          "objective": "Distinguish incident response from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "eaad9a43c8067808-10",
+          "prompt": "Rehearse a release in an environment separated from live records. Which option fits?",
+          "options": [
+            "monitoring",
+            "portfolio",
+            "incident response",
+            "staging"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “staging” is “preproduction testing environment”.",
+          "skill": "application",
+          "topic": "staging",
+          "objective": "Identify when to apply staging in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "eaad9a43c8067808-11",
+          "prompt": "Track error rates and delays continuously after release. Which option fits?",
+          "options": [
+            "monitoring",
+            "evaluation set",
+            "incident response",
+            "staging"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “monitoring” is “track runtime behavior”.",
+          "skill": "application",
+          "topic": "monitoring",
+          "objective": "Identify when to apply monitoring in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "eaad9a43c8067808-12",
+          "prompt": "Compare releases against the same representative test examples. Which option fits?",
+          "options": [
+            "portfolio",
+            "evaluation set",
+            "staging",
+            "monitoring"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “evaluation set” is “examples used to measure quality”.",
+          "skill": "application",
+          "topic": "evaluation set",
+          "objective": "Identify when to apply evaluation set in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "eaad9a43c8067808-13",
+          "prompt": "Show prospective employers completed projects and their outcomes. Which option fits?",
+          "options": [
+            "incident response",
+            "monitoring",
+            "portfolio",
+            "evaluation set"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “portfolio” is “selected examples of completed work”.",
+          "skill": "application",
+          "topic": "portfolio",
+          "objective": "Identify when to apply portfolio in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "eaad9a43c8067808-14",
+          "prompt": "Assign roles and restore service during a live disruption. Which option fits?",
+          "options": [
+            "staging",
+            "evaluation set",
+            "portfolio",
+            "incident response"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “incident response” is “coordinate recovery from a service disruption”.",
+          "skill": "application",
+          "topic": "incident response",
+          "objective": "Identify when to apply incident response in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "eaad9a43c8067808-15",
+          "prompt": "Decide whether a prospective buyer meets the sales team’s criteria. Which option fits?",
+          "options": [
+            "lead qualification",
+            "ticket triage",
+            "CRM sync",
+            "escalation"
+          ],
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “lead qualification” is “assess a potential customer against criteria”.",
+          "skill": "scenario",
+          "topic": "lead qualification",
+          "objective": "Identify when to apply lead qualification in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "eaad9a43c8067808-16",
+          "prompt": "Route an incoming support request to the appropriate queue. Which option fits?",
+          "options": [
+            "invoice extraction",
+            "ticket triage",
+            "escalation",
+            "lead qualification"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “ticket triage” is “prioritize incoming support cases”.",
+          "skill": "scenario",
+          "topic": "ticket triage",
+          "objective": "Identify when to apply ticket triage in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "eaad9a43c8067808-17",
+          "prompt": "Read invoice number and total from a supplier document. Which option fits?",
+          "options": [
+            "CRM sync",
+            "lead qualification",
+            "invoice extraction",
+            "ticket triage"
+          ],
+          "correctIndex": 2,
+          "explanation": "The relevant distinction for “invoice extraction” is “read billing fields from a document”.",
+          "skill": "scenario",
+          "topic": "invoice extraction",
+          "objective": "Identify when to apply invoice extraction in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "eaad9a43c8067808-18",
+          "prompt": "Keep contact records consistent between the sales tool and another service. Which option fits?",
+          "options": [
+            "escalation",
+            "ticket triage",
+            "invoice extraction",
+            "CRM sync"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “CRM sync” is “keep customer records consistent”.",
+          "skill": "scenario",
+          "topic": "CRM sync",
+          "objective": "Identify when to apply CRM sync in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "eaad9a43c8067808-19",
+          "prompt": "A team permits release only when at least 98% of 250 checks pass. What is the maximum number of failures allowed?",
+          "options": [
+            "5",
+            "2",
+            "10"
+          ],
+          "correctIndex": 0,
+          "explanation": "At least 245 checks must pass, leaving room for five failures.",
+          "skill": "advanced",
+          "topic": "Release evaluation",
+          "objective": "Apply Release evaluation in a new situation and justify the result.",
+          "draft": true,
+          "difficulty": "advanced"
+        },
+        {
+          "id": "eaad9a43c8067808-20",
+          "prompt": "A release fails 12 of 400 checks while the previous release failed eight. How many percentage points did the failure rate increase?",
+          "options": [
+            "4",
+            "1",
+            "50"
+          ],
+          "correctIndex": 1,
+          "explanation": "The rates are 3% and 2%. Their difference is one percentage point.",
+          "skill": "advanced",
+          "topic": "Failure-rate change",
+          "objective": "Apply Failure-rate change in a new situation and justify the result.",
+          "draft": true,
+          "difficulty": "advanced"
+        }
+      ]
+    }
+  ]
+}
