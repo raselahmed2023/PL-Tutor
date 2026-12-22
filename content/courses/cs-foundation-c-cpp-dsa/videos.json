@@ -6,8 +6,46 @@
       "moduleOrder": 1,
       "itemOrder": 1,
       "title": "Week 01: C Programming Basic Syntax, Variables, Data Types, Operators, Conditional Statement and Loop",
-      "sourcing": null,
-      "videos": [],
+      "sourcing": {
+        "reason": "Check coverage, teaching quality and timestamps.",
+        "status": "selected",
+        "rationale": "C syntax, types, conditionals, loops and functions, up to the style review.",
+        "reference": "https://cs50.harvard.edu/x/weeks/1/"
+      },
+      "videos": [
+        {
+          "orderIndex": 1,
+          "youtubeVideoId": "SlqjA04_dpk",
+          "title": "CS50x - Lecture 1 - C",
+          "durationSeconds": 9018,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "CS50x - Lecture 1 - C",
+            "videoId": "SlqjA04_dpk",
+            "captions": true,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCcabW7890RKJzL968QWEykA",
+            "rationale": "C syntax, types, conditionals, loops and functions, up to the style review.",
+            "reference": "https://cs50.harvard.edu/x/weeks/1/",
+            "thumbnail": "https://i.ytimg.com/vi/SlqjA04_dpk/hqdefault.jpg",
+            "embeddable": true,
+            "endSeconds": 6981,
+            "verifiedAt": "2026-12-16T04:16:01.569Z",
+            "description": "",
+            "publishedAt": "2026-01-01T03:00:07Z",
+            "channelTitle": "CS50",
+            "startSeconds": 43,
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 9018,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        }
+      ],
       "fallbackSuggestions": []
     },
     {
@@ -15,8 +53,204 @@
       "moduleOrder": 1,
       "itemOrder": 3,
       "title": "Week 02: Recap (Conditional Statements, Loop) and Array",
-      "sourcing": null,
-      "videos": [],
+      "sourcing": {
+        "reason": "Metadata estimate. Confirm teaching quality and coverage.",
+        "status": "selected",
+        "backups": [],
+        "coverage": {
+          "total": 8,
+          "matched": 3
+        },
+        "searched": 309,
+        "checkedAt": "2026-12-22T05:12:36.439Z",
+        "waterfall": "a42312e55ba0f59612cdf7a0dc17de93fa42391703a08f7be28bcf4a9cfe481b",
+        "candidates": [
+          {
+            "focus": true,
+            "score": 73,
+            "title": "C programming Bangla Tutorial 5.191 : Array | Sum and Average of an Array",
+            "videoId": "dxak3umHC7g",
+            "captions": false,
+            "coverage": 0.25,
+            "evidence": {
+              "tier": 0,
+              "spine": 14,
+              "coverage": 11.25,
+              "duration": 12,
+              "language": 10,
+              "freshness": 1.1047865279679059,
+              "credibility": 15,
+              "educational": 10
+            },
+            "language": "Bangla",
+            "available": true,
+            "channelId": "UCEXwc6mNh7Lakj6lX-7a2Mg",
+            "discovery": {
+              "spine": "module",
+              "provider": "playlist",
+              "playlistId": "PLgH5QX0i9K3pCMBZcul1fta6UivHDbXvz"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/dxak3umHC7g/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:12:35.173Z",
+            "description": "",
+            "publishedAt": "2016-04-19T10:40:50Z",
+            "channelTitle": "Anisul Islam",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              3,
+              6
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 906,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "bn"
+          },
+          {
+            "focus": true,
+            "score": 70,
+            "title": "C programming Bangla Tutorial 5.190 : Array | Declaration, Initialization , sum of Array",
+            "videoId": "4h_7bbieZlw",
+            "captions": false,
+            "coverage": 0.25,
+            "evidence": {
+              "tier": 0,
+              "spine": 14,
+              "coverage": 11.25,
+              "duration": 9,
+              "language": 10,
+              "freshness": 1.1047589065708419,
+              "credibility": 15,
+              "educational": 10
+            },
+            "language": "Bangla",
+            "available": true,
+            "channelId": "UCEXwc6mNh7Lakj6lX-7a2Mg",
+            "discovery": {
+              "spine": "module",
+              "provider": "playlist",
+              "playlistId": "PLgH5QX0i9K3pCMBZcul1fta6UivHDbXvz"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/4h_7bbieZlw/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:12:35.167Z",
+            "description": "",
+            "publishedAt": "2016-04-19T10:23:24Z",
+            "channelTitle": "Anisul Islam",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              1,
+              3
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 785,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "bn"
+          }
+        ]
+      },
+      "videos": [
+        {
+          "orderIndex": 1,
+          "youtubeVideoId": "4h_7bbieZlw",
+          "title": "C programming Bangla Tutorial 5.190 : Array | Declaration, Initialization , sum of Array",
+          "durationSeconds": 785,
+          "youtubeStatus": "active",
+          "metadata": {
+            "focus": true,
+            "score": 70,
+            "title": "C programming Bangla Tutorial 5.190 : Array | Declaration, Initialization , sum of Array",
+            "videoId": "4h_7bbieZlw",
+            "captions": false,
+            "coverage": 0.25,
+            "evidence": {
+              "tier": 0,
+              "spine": 14,
+              "coverage": 11.25,
+              "duration": 9,
+              "language": 10,
+              "freshness": 1.1047589065708419,
+              "credibility": 15,
+              "educational": 10
+            },
+            "language": "Bangla",
+            "available": true,
+            "channelId": "UCEXwc6mNh7Lakj6lX-7a2Mg",
+            "discovery": {
+              "spine": "module",
+              "provider": "playlist",
+              "playlistId": "PLgH5QX0i9K3pCMBZcul1fta6UivHDbXvz"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/4h_7bbieZlw/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:12:35.167Z",
+            "description": "",
+            "publishedAt": "2016-04-19T10:23:24Z",
+            "channelTitle": "Anisul Islam",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              1,
+              3
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 785,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "bn"
+          }
+        },
+        {
+          "orderIndex": 2,
+          "youtubeVideoId": "dxak3umHC7g",
+          "title": "C programming Bangla Tutorial 5.191 : Array | Sum and Average of an Array",
+          "durationSeconds": 906,
+          "youtubeStatus": "active",
+          "metadata": {
+            "focus": true,
+            "score": 73,
+            "title": "C programming Bangla Tutorial 5.191 : Array | Sum and Average of an Array",
+            "videoId": "dxak3umHC7g",
+            "captions": false,
+            "coverage": 0.25,
+            "evidence": {
+              "tier": 0,
+              "spine": 14,
+              "coverage": 11.25,
+              "duration": 12,
+              "language": 10,
+              "freshness": 1.1047865279679059,
+              "credibility": 15,
+              "educational": 10
+            },
+            "language": "Bangla",
+            "available": true,
+            "channelId": "UCEXwc6mNh7Lakj6lX-7a2Mg",
+            "discovery": {
+              "spine": "module",
+              "provider": "playlist",
+              "playlistId": "PLgH5QX0i9K3pCMBZcul1fta6UivHDbXvz"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/dxak3umHC7g/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:12:35.173Z",
+            "description": "",
+            "publishedAt": "2016-04-19T10:40:50Z",
+            "channelTitle": "Anisul Islam",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              3,
+              6
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 906,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "bn"
+          }
+        }
+      ],
       "fallbackSuggestions": []
     },
     {
@@ -24,17 +258,602 @@
       "moduleOrder": 1,
       "itemOrder": 4,
       "title": "Week 03: Array and String operations",
-      "sourcing": null,
-      "videos": [],
-      "fallbackSuggestions": []
+      "sourcing": {
+        "held": [
+          {
+            "score": 47,
+            "title": "Lec-32: How to Create NumPy Arrays with Execution | Easiest Explanation | Python🐍 for Beginners",
+            "videoId": "kLVfjsfZSQE",
+            "captions": false,
+            "coverage": 0.25,
+            "evidence": {
+              "coverage": 8.75,
+              "duration": 0.8138888888888884,
+              "language": 10,
+              "freshness": 6.858623755608791,
+              "credibility": 15,
+              "educational": 6
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCJihyK0A38SZ6SdJirEdIOw",
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/kLVfjsfZSQE/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-16T09:19:58.943Z",
+            "description": "",
+            "publishedAt": "2023-03-10T12:34:05Z",
+            "channelTitle": "Gate Smashers",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              0,
+              7
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 586,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-GB"
+          },
+          {
+            "score": 49,
+            "title": "C Interview Questions & Technical MCQs  |30. Examples on Pointer and String | By Swarup Sarkar",
+            "videoId": "4syux4fzDhk",
+            "captions": false,
+            "coverage": 0.5,
+            "evidence": {
+              "coverage": 17.5,
+              "duration": 5.283333333333333,
+              "language": 10,
+              "freshness": 6.394767770019478,
+              "credibility": 0,
+              "educational": 10
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCbjozK_PYCTLEluFlrJ8UZg",
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/4syux4fzDhk/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-16T09:19:58.942Z",
+            "description": "",
+            "publishedAt": "2022-08-19T05:10:27Z",
+            "channelTitle": "Durga Software Solutions",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              1,
+              2,
+              5,
+              7
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 3804,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          },
+          {
+            "score": 34,
+            "title": "Introduction to Arrays in C++ | C++ Tutorials for Beginners #lec42",
+            "videoId": "PwfM8Q3jNLU",
+            "captions": false,
+            "coverage": 0.125,
+            "evidence": {
+              "coverage": 4.375,
+              "duration": 1.9666666666666666,
+              "language": 10,
+              "freshness": 7.502155266454568,
+              "credibility": 0,
+              "educational": 10
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCM-yUTYGmrNvKOCcAl21g3w",
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/PwfM8Q3jNLU/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-16T09:19:58.942Z",
+            "description": "",
+            "publishedAt": "2023-12-17T14:00:17Z",
+            "channelTitle": "Jenny's Lectures CS IT",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              7
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 1416,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        ],
+        "reason": "Metadata estimate. Confirm teaching quality and coverage.",
+        "status": "selected",
+        "backups": [
+          {
+            "focus": true,
+            "score": 82,
+            "title": "C programming Bangla Tutorial 5.232 : String | palindrome without library function",
+            "videoId": "p6k7C1g-x9s",
+            "captions": false,
+            "coverage": 0.25,
+            "evidence": {
+              "tier": 0,
+              "spine": 14,
+              "coverage": 11.25,
+              "duration": 12,
+              "language": 10,
+              "freshness": 9.909127238657776,
+              "credibility": 15,
+              "educational": 10
+            },
+            "language": "Bangla",
+            "available": true,
+            "channelId": "UCEXwc6mNh7Lakj6lX-7a2Mg",
+            "discovery": {
+              "spine": "module",
+              "provider": "playlist",
+              "playlistId": "PLgH5QX0i9K3pCMBZcul1fta6UivHDbXvz"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/p6k7C1g-x9s/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:12:35.174Z",
+            "description": "",
+            "publishedAt": "2026-11-12T09:18:05Z",
+            "channelTitle": "Anisul Islam",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              2,
+              5
+            ],
+            "youtubeVideoId": "p6k7C1g-x9s",
+            "defaultLanguage": "en-GB",
+            "durationSeconds": 947,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "bn"
+          }
+        ],
+        "coverage": {
+          "total": 8,
+          "matched": 4
+        },
+        "searched": 307,
+        "checkedAt": "2026-12-22T05:12:36.530Z",
+        "waterfall": "a7884ec5815b0664ed45952be597933186016e54cb062c895da5dc07b1ae601a",
+        "candidates": [
+          {
+            "focus": true,
+            "score": 93,
+            "title": "C programming Bangla Tutorial 5.231 : String | Reverse a string without library function",
+            "videoId": "9kaX17TZ6PU",
+            "captions": false,
+            "coverage": 0.5,
+            "evidence": {
+              "tier": 0,
+              "spine": 14,
+              "coverage": 22.5,
+              "duration": 12,
+              "language": 10,
+              "freshness": 9.907463878167754,
+              "credibility": 15,
+              "educational": 10
+            },
+            "language": "Bangla",
+            "available": true,
+            "channelId": "UCEXwc6mNh7Lakj6lX-7a2Mg",
+            "discovery": {
+              "spine": "module",
+              "provider": "playlist",
+              "playlistId": "PLgH5QX0i9K3pCMBZcul1fta6UivHDbXvz"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/9kaX17TZ6PU/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:12:35.168Z",
+            "description": "",
+            "publishedAt": "2026-11-11T15:48:15Z",
+            "channelTitle": "Anisul Islam",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              1,
+              2,
+              5,
+              7
+            ],
+            "defaultLanguage": "en-GB",
+            "durationSeconds": 1374,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "bn"
+          },
+          {
+            "focus": true,
+            "score": 82,
+            "title": "C programming Bangla Tutorial 5.232 : String | palindrome without library function",
+            "videoId": "p6k7C1g-x9s",
+            "captions": false,
+            "coverage": 0.25,
+            "evidence": {
+              "tier": 0,
+              "spine": 14,
+              "coverage": 11.25,
+              "duration": 12,
+              "language": 10,
+              "freshness": 9.909127238657776,
+              "credibility": 15,
+              "educational": 10
+            },
+            "language": "Bangla",
+            "available": true,
+            "channelId": "UCEXwc6mNh7Lakj6lX-7a2Mg",
+            "discovery": {
+              "spine": "module",
+              "provider": "playlist",
+              "playlistId": "PLgH5QX0i9K3pCMBZcul1fta6UivHDbXvz"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/p6k7C1g-x9s/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:12:35.174Z",
+            "description": "",
+            "publishedAt": "2026-11-12T09:18:05Z",
+            "channelTitle": "Anisul Islam",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              2,
+              5
+            ],
+            "defaultLanguage": "en-GB",
+            "durationSeconds": 947,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "bn"
+          },
+          {
+            "focus": true,
+            "score": 77,
+            "title": "C programming Bangla Tutorial 5.238 : String | Character frequency count",
+            "videoId": "QaqzqD3qJ5U",
+            "captions": false,
+            "coverage": 0.125,
+            "evidence": {
+              "tier": 0,
+              "spine": 14,
+              "coverage": 5.625,
+              "duration": 12,
+              "language": 10,
+              "freshness": 9.911598064359563,
+              "credibility": 15,
+              "educational": 10
+            },
+            "language": "Bangla",
+            "available": true,
+            "channelId": "UCEXwc6mNh7Lakj6lX-7a2Mg",
+            "discovery": {
+              "spine": "module",
+              "provider": "playlist",
+              "playlistId": "PLgH5QX0i9K3pCMBZcul1fta6UivHDbXvz"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/QaqzqD3qJ5U/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:12:35.170Z",
+            "description": "",
+            "publishedAt": "2026-11-13T11:17:33Z",
+            "channelTitle": "Anisul Islam",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              1
+            ],
+            "defaultLanguage": "en-GB",
+            "durationSeconds": 1205,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "bn"
+          }
+        ]
+      },
+      "videos": [
+        {
+          "orderIndex": 1,
+          "youtubeVideoId": "9kaX17TZ6PU",
+          "title": "C programming Bangla Tutorial 5.231 : String | Reverse a string without library function",
+          "durationSeconds": 1374,
+          "youtubeStatus": "active",
+          "metadata": {
+            "focus": true,
+            "score": 93,
+            "title": "C programming Bangla Tutorial 5.231 : String | Reverse a string without library function",
+            "videoId": "9kaX17TZ6PU",
+            "captions": false,
+            "coverage": 0.5,
+            "evidence": {
+              "tier": 0,
+              "spine": 14,
+              "coverage": 22.5,
+              "duration": 12,
+              "language": 10,
+              "freshness": 9.907463878167754,
+              "credibility": 15,
+              "educational": 10
+            },
+            "language": "Bangla",
+            "available": true,
+            "channelId": "UCEXwc6mNh7Lakj6lX-7a2Mg",
+            "discovery": {
+              "spine": "module",
+              "provider": "playlist",
+              "playlistId": "PLgH5QX0i9K3pCMBZcul1fta6UivHDbXvz"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/9kaX17TZ6PU/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:12:35.168Z",
+            "description": "",
+            "publishedAt": "2026-11-11T15:48:15Z",
+            "channelTitle": "Anisul Islam",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              1,
+              2,
+              5,
+              7
+            ],
+            "defaultLanguage": "en-GB",
+            "durationSeconds": 1374,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "bn"
+          }
+        }
+      ],
+      "fallbackSuggestions": [
+        {
+          "youtubeVideoId": "p6k7C1g-x9s",
+          "title": "C programming Bangla Tutorial 5.232 : String | palindrome without library function",
+          "durationSeconds": 947,
+          "language": "Bangla"
+        }
+      ]
     },
     {
       "itemKey": "m01-i06-week-04-nested-loop-recap-function-pointer",
       "moduleOrder": 1,
       "itemOrder": 6,
       "title": "Week 04: Nested loop recap, Function & Pointer",
-      "sourcing": null,
-      "videos": [],
+      "sourcing": {
+        "reason": "Metadata estimate. Confirm teaching quality and coverage.",
+        "status": "selected",
+        "backups": [],
+        "coverage": {
+          "total": 8,
+          "matched": 4
+        },
+        "searched": 306,
+        "checkedAt": "2026-12-22T05:12:36.650Z",
+        "waterfall": "75ae35e2f75a8f0ef8abbd38df232a8368a4fcc76f65e0dd993e48ba486c36ac",
+        "candidates": [
+          {
+            "focus": true,
+            "score": 83,
+            "title": "C programming Bangla Tutorial 5.229 : pass by value vs pass by reference",
+            "videoId": "IsB2NsJ2OXw",
+            "captions": false,
+            "coverage": 0.25,
+            "evidence": {
+              "tier": 0,
+              "spine": 14,
+              "coverage": 11.25,
+              "duration": 9,
+              "language": 10,
+              "freshness": 7.6945288235903035,
+              "credibility": 15,
+              "educational": 16
+            },
+            "language": "Bangla",
+            "available": true,
+            "channelId": "UCEXwc6mNh7Lakj6lX-7a2Mg",
+            "discovery": {
+              "spine": "module",
+              "provider": "playlist",
+              "playlistId": "PLgH5QX0i9K3pCMBZcul1fta6UivHDbXvz"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/IsB2NsJ2OXw/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:12:35.169Z",
+            "description": "",
+            "publishedAt": "2024-03-16T17:29:52Z",
+            "channelTitle": "Anisul Islam",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              2,
+              3
+            ],
+            "defaultLanguage": "en-GB",
+            "durationSeconds": 516,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "bn"
+          },
+          {
+            "focus": true,
+            "score": 77,
+            "title": "C programming Bangla Tutorial 5.232 : String | palindrome without library function",
+            "videoId": "p6k7C1g-x9s",
+            "captions": false,
+            "coverage": 0.125,
+            "evidence": {
+              "tier": 0,
+              "spine": 14,
+              "coverage": 5.625,
+              "duration": 12,
+              "language": 10,
+              "freshness": 9.909127235568189,
+              "credibility": 15,
+              "educational": 10
+            },
+            "language": "Bangla",
+            "available": true,
+            "channelId": "UCEXwc6mNh7Lakj6lX-7a2Mg",
+            "discovery": {
+              "spine": "module",
+              "provider": "playlist",
+              "playlistId": "PLgH5QX0i9K3pCMBZcul1fta6UivHDbXvz"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/p6k7C1g-x9s/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:12:35.174Z",
+            "description": "",
+            "publishedAt": "2026-11-12T09:18:05Z",
+            "channelTitle": "Anisul Islam",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              5
+            ],
+            "defaultLanguage": "en-GB",
+            "durationSeconds": 947,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "bn"
+          },
+          {
+            "focus": true,
+            "score": 73,
+            "title": "C programming Bangla Tutorial 5.242 : Function | Declaration, definition and call",
+            "videoId": "f9rcjQVoaSU",
+            "captions": false,
+            "coverage": 0.25,
+            "evidence": {
+              "tier": 0,
+              "spine": 14,
+              "coverage": 11.25,
+              "duration": 12,
+              "language": 10,
+              "freshness": 1.1048158333755842,
+              "credibility": 15,
+              "educational": 10
+            },
+            "language": "Bangla",
+            "available": true,
+            "channelId": "UCEXwc6mNh7Lakj6lX-7a2Mg",
+            "discovery": {
+              "spine": "module",
+              "provider": "playlist",
+              "playlistId": "PLgH5QX0i9K3pCMBZcul1fta6UivHDbXvz"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/f9rcjQVoaSU/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:12:35.173Z",
+            "description": "",
+            "publishedAt": "2016-04-19T10:59:20Z",
+            "channelTitle": "Anisul Islam",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              1,
+              6
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 950,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "bn"
+          }
+        ]
+      },
+      "videos": [
+        {
+          "orderIndex": 1,
+          "youtubeVideoId": "f9rcjQVoaSU",
+          "title": "C programming Bangla Tutorial 5.242 : Function | Declaration, definition and call",
+          "durationSeconds": 950,
+          "youtubeStatus": "active",
+          "metadata": {
+            "focus": true,
+            "score": 73,
+            "title": "C programming Bangla Tutorial 5.242 : Function | Declaration, definition and call",
+            "videoId": "f9rcjQVoaSU",
+            "captions": false,
+            "coverage": 0.25,
+            "evidence": {
+              "tier": 0,
+              "spine": 14,
+              "coverage": 11.25,
+              "duration": 12,
+              "language": 10,
+              "freshness": 1.1048158333755842,
+              "credibility": 15,
+              "educational": 10
+            },
+            "language": "Bangla",
+            "available": true,
+            "channelId": "UCEXwc6mNh7Lakj6lX-7a2Mg",
+            "discovery": {
+              "spine": "module",
+              "provider": "playlist",
+              "playlistId": "PLgH5QX0i9K3pCMBZcul1fta6UivHDbXvz"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/f9rcjQVoaSU/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:12:35.173Z",
+            "description": "",
+            "publishedAt": "2016-04-19T10:59:20Z",
+            "channelTitle": "Anisul Islam",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              1,
+              6
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 950,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "bn"
+          }
+        },
+        {
+          "orderIndex": 2,
+          "youtubeVideoId": "IsB2NsJ2OXw",
+          "title": "C programming Bangla Tutorial 5.229 : pass by value vs pass by reference",
+          "durationSeconds": 516,
+          "youtubeStatus": "active",
+          "metadata": {
+            "focus": true,
+            "score": 83,
+            "title": "C programming Bangla Tutorial 5.229 : pass by value vs pass by reference",
+            "videoId": "IsB2NsJ2OXw",
+            "captions": false,
+            "coverage": 0.25,
+            "evidence": {
+              "tier": 0,
+              "spine": 14,
+              "coverage": 11.25,
+              "duration": 9,
+              "language": 10,
+              "freshness": 7.6945288235903035,
+              "credibility": 15,
+              "educational": 16
+            },
+            "language": "Bangla",
+            "available": true,
+            "channelId": "UCEXwc6mNh7Lakj6lX-7a2Mg",
+            "discovery": {
+              "spine": "module",
+              "provider": "playlist",
+              "playlistId": "PLgH5QX0i9K3pCMBZcul1fta6UivHDbXvz"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/IsB2NsJ2OXw/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:12:35.169Z",
+            "description": "",
+            "publishedAt": "2024-03-16T17:29:52Z",
+            "channelTitle": "Anisul Islam",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              2,
+              3
+            ],
+            "defaultLanguage": "en-GB",
+            "durationSeconds": 516,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "bn"
+          }
+        }
+      ],
       "fallbackSuggestions": []
     },
     {
@@ -42,17 +861,589 @@
       "moduleOrder": 1,
       "itemOrder": 7,
       "title": "Week 05: 2D array and Recursion",
-      "sourcing": null,
-      "videos": [],
-      "fallbackSuggestions": []
+      "sourcing": {
+        "reason": "Metadata estimate. Confirm teaching quality and coverage.",
+        "status": "selected",
+        "backups": [
+          {
+            "focus": true,
+            "score": 63,
+            "title": "C programming Bangla Tutorial 5.215 : 2D Array | Matrix Multiplication (part-1)",
+            "videoId": "38_xouYxIY8",
+            "captions": false,
+            "coverage": 0.25,
+            "evidence": {
+              "tier": 0,
+              "spine": 2,
+              "coverage": 11.25,
+              "duration": 12,
+              "language": 10,
+              "freshness": 2.3351420963571368,
+              "credibility": 15,
+              "educational": 10
+            },
+            "language": "Bangla",
+            "available": true,
+            "channelId": "UCEXwc6mNh7Lakj6lX-7a2Mg",
+            "discovery": {
+              "spine": "module",
+              "provider": "playlist",
+              "playlistId": "PLgH5QX0i9K3pCMBZcul1fta6UivHDbXvz"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/38_xouYxIY8/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:12:35.167Z",
+            "description": "",
+            "publishedAt": "2017-10-10T17:02:13Z",
+            "channelTitle": "Anisul Islam",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              0,
+              1
+            ],
+            "youtubeVideoId": "38_xouYxIY8",
+            "defaultLanguage": "en",
+            "durationSeconds": 947,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "bn"
+          },
+          {
+            "focus": true,
+            "score": 60,
+            "title": "C programming Bangla Tutorial 5.208 : 2D Array | Matrix Addition & Subtraction",
+            "videoId": "dgXbdk97lHo",
+            "captions": false,
+            "coverage": 0.25,
+            "evidence": {
+              "tier": 0,
+              "spine": 2,
+              "coverage": 11.25,
+              "duration": 9,
+              "language": 10,
+              "freshness": 2.321071687670587,
+              "credibility": 15,
+              "educational": 10
+            },
+            "language": "Bangla",
+            "available": true,
+            "channelId": "UCEXwc6mNh7Lakj6lX-7a2Mg",
+            "discovery": {
+              "spine": "module",
+              "provider": "playlist",
+              "playlistId": "PLgH5QX0i9K3pCMBZcul1fta6UivHDbXvz"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/dgXbdk97lHo/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:12:35.173Z",
+            "description": "",
+            "publishedAt": "2017-10-04T13:01:39Z",
+            "channelTitle": "Anisul Islam",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              0,
+              1
+            ],
+            "youtubeVideoId": "dgXbdk97lHo",
+            "defaultLanguage": "en",
+            "durationSeconds": 867,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "bn"
+          },
+          {
+            "focus": true,
+            "score": 60,
+            "title": "C programming Bangla Tutorial 5.216 : 2D Array | Matrix Multiplication (part-2)",
+            "videoId": "eCCq0vRU5L0",
+            "captions": false,
+            "coverage": 0.25,
+            "evidence": {
+              "tier": 0,
+              "spine": 2,
+              "coverage": 11.25,
+              "duration": 9,
+              "language": 10,
+              "freshness": 2.335144657784496,
+              "credibility": 15,
+              "educational": 10
+            },
+            "language": "Bangla",
+            "available": true,
+            "channelId": "UCEXwc6mNh7Lakj6lX-7a2Mg",
+            "discovery": {
+              "spine": "module",
+              "provider": "playlist",
+              "playlistId": "PLgH5QX0i9K3pCMBZcul1fta6UivHDbXvz"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/eCCq0vRU5L0/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:12:35.173Z",
+            "description": "",
+            "publishedAt": "2017-10-10T17:03:50Z",
+            "channelTitle": "Anisul Islam",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              0,
+              1
+            ],
+            "youtubeVideoId": "eCCq0vRU5L0",
+            "defaultLanguage": "en",
+            "durationSeconds": 738,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "bn"
+          }
+        ],
+        "coverage": {
+          "total": 8,
+          "matched": 3
+        },
+        "searched": 304,
+        "checkedAt": "2026-12-22T05:12:36.752Z",
+        "waterfall": "d94d9b8034a356159e71e669f601784f9767c82e24762cbea329b720d17ef618",
+        "candidates": [
+          {
+            "focus": true,
+            "score": 70,
+            "title": "C programming Bangla Tutorial 5.209 : 2D Array | Matrix Addition and Subtraction with Validation",
+            "videoId": "Mnl355LWDR4",
+            "captions": false,
+            "coverage": 0.25,
+            "evidence": {
+              "tier": 0,
+              "spine": 2,
+              "coverage": 11.25,
+              "duration": 12,
+              "language": 10,
+              "freshness": 9.826993346240947,
+              "credibility": 15,
+              "educational": 10
+            },
+            "language": "Bangla",
+            "available": true,
+            "channelId": "UCEXwc6mNh7Lakj6lX-7a2Mg",
+            "discovery": {
+              "spine": "module",
+              "provider": "playlist",
+              "playlistId": "PLgH5QX0i9K3pCMBZcul1fta6UivHDbXvz"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/Mnl355LWDR4/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:12:35.169Z",
+            "description": "",
+            "publishedAt": "2026-10-07T09:19:07Z",
+            "channelTitle": "Anisul Islam",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              0,
+              1
+            ],
+            "defaultLanguage": "en-GB",
+            "durationSeconds": 976,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "bn"
+          },
+          {
+            "focus": true,
+            "score": 70,
+            "title": "C programming Bangla Tutorial 5.210 : 2D Array | Scalar Multiplication and Matrices Comparison",
+            "videoId": "QpCBv7Ao7lo",
+            "captions": false,
+            "coverage": 0.125,
+            "evidence": {
+              "tier": 0,
+              "spine": 2,
+              "coverage": 5.625,
+              "duration": 12,
+              "language": 10,
+              "freshness": 9.8362319289965,
+              "credibility": 15,
+              "educational": 16
+            },
+            "language": "Bangla",
+            "available": true,
+            "channelId": "UCEXwc6mNh7Lakj6lX-7a2Mg",
+            "discovery": {
+              "spine": "module",
+              "provider": "playlist",
+              "playlistId": "PLgH5QX0i9K3pCMBZcul1fta6UivHDbXvz"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/QpCBv7Ao7lo/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:12:35.170Z",
+            "description": "",
+            "publishedAt": "2026-10-11T10:30:04Z",
+            "channelTitle": "Anisul Islam",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              0
+            ],
+            "defaultLanguage": "en-GB",
+            "durationSeconds": 1058,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "bn"
+          },
+          {
+            "focus": true,
+            "score": 70,
+            "title": "C programming Bangla Tutorial 5.211 : 2D Array | Matrix Properties",
+            "videoId": "nVe2UJagQZE",
+            "captions": false,
+            "coverage": 0.125,
+            "evidence": {
+              "tier": 0,
+              "spine": 2,
+              "coverage": 5.625,
+              "duration": 12,
+              "language": 10,
+              "freshness": 9.838941366105153,
+              "credibility": 15,
+              "educational": 16
+            },
+            "language": "Bangla",
+            "available": true,
+            "channelId": "UCEXwc6mNh7Lakj6lX-7a2Mg",
+            "discovery": {
+              "spine": "module",
+              "provider": "playlist",
+              "playlistId": "PLgH5QX0i9K3pCMBZcul1fta6UivHDbXvz"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/nVe2UJagQZE/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:12:35.174Z",
+            "description": "",
+            "publishedAt": "2026-10-12T15:00:08Z",
+            "channelTitle": "Anisul Islam",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              0
+            ],
+            "defaultLanguage": "en-GB",
+            "durationSeconds": 4155,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "bn"
+          },
+          {
+            "focus": true,
+            "score": 70,
+            "title": "C programming Bangla Tutorial 5.212 : 2D Array | Rows, columns and diagonal operations",
+            "videoId": "wpEwna-gUeo",
+            "captions": false,
+            "coverage": 0.125,
+            "evidence": {
+              "tier": 0,
+              "spine": 2,
+              "coverage": 5.625,
+              "duration": 12,
+              "language": 10,
+              "freshness": 9.843409386460525,
+              "credibility": 15,
+              "educational": 16
+            },
+            "language": "Bangla",
+            "available": true,
+            "channelId": "UCEXwc6mNh7Lakj6lX-7a2Mg",
+            "discovery": {
+              "spine": "module",
+              "provider": "playlist",
+              "playlistId": "PLgH5QX0i9K3pCMBZcul1fta6UivHDbXvz"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/wpEwna-gUeo/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:12:35.175Z",
+            "description": "",
+            "publishedAt": "2026-10-14T14:00:08Z",
+            "channelTitle": "Anisul Islam",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              0
+            ],
+            "defaultLanguage": "en-GB",
+            "durationSeconds": 2659,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "bn"
+          },
+          {
+            "focus": true,
+            "score": 70,
+            "title": "C programming Bangla Tutorial 5.217 : 2D Array | Determinant and Inverse Matrix",
+            "videoId": "6j-_Jra1f0I",
+            "captions": false,
+            "coverage": 0.125,
+            "evidence": {
+              "tier": 0,
+              "spine": 2,
+              "coverage": 5.625,
+              "duration": 12,
+              "language": 10,
+              "freshness": 9.845633203570614,
+              "credibility": 15,
+              "educational": 16
+            },
+            "language": "Bangla",
+            "available": true,
+            "channelId": "UCEXwc6mNh7Lakj6lX-7a2Mg",
+            "discovery": {
+              "spine": "module",
+              "provider": "playlist",
+              "playlistId": "PLgH5QX0i9K3pCMBZcul1fta6UivHDbXvz"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/6j-_Jra1f0I/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:12:35.167Z",
+            "description": "",
+            "publishedAt": "2026-10-15T13:23:42Z",
+            "channelTitle": "Anisul Islam",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              0
+            ],
+            "defaultLanguage": "en-GB",
+            "durationSeconds": 3526,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "bn"
+          }
+        ]
+      },
+      "videos": [
+        {
+          "orderIndex": 1,
+          "youtubeVideoId": "Mnl355LWDR4",
+          "title": "C programming Bangla Tutorial 5.209 : 2D Array | Matrix Addition and Subtraction with Validation",
+          "durationSeconds": 976,
+          "youtubeStatus": "active",
+          "metadata": {
+            "focus": true,
+            "score": 70,
+            "title": "C programming Bangla Tutorial 5.209 : 2D Array | Matrix Addition and Subtraction with Validation",
+            "videoId": "Mnl355LWDR4",
+            "captions": false,
+            "coverage": 0.25,
+            "evidence": {
+              "tier": 0,
+              "spine": 2,
+              "coverage": 11.25,
+              "duration": 12,
+              "language": 10,
+              "freshness": 9.826993346240947,
+              "credibility": 15,
+              "educational": 10
+            },
+            "language": "Bangla",
+            "available": true,
+            "channelId": "UCEXwc6mNh7Lakj6lX-7a2Mg",
+            "discovery": {
+              "spine": "module",
+              "provider": "playlist",
+              "playlistId": "PLgH5QX0i9K3pCMBZcul1fta6UivHDbXvz"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/Mnl355LWDR4/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:12:35.169Z",
+            "description": "",
+            "publishedAt": "2026-10-07T09:19:07Z",
+            "channelTitle": "Anisul Islam",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              0,
+              1
+            ],
+            "defaultLanguage": "en-GB",
+            "durationSeconds": 976,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "bn"
+          }
+        },
+        {
+          "orderIndex": 2,
+          "youtubeVideoId": "vtUfji35gY0",
+          "title": "C programming Bangla Tutorial 5.239 : String | 2d char array | find longest string",
+          "durationSeconds": 532,
+          "youtubeStatus": "active",
+          "metadata": {
+            "focus": true,
+            "score": 67,
+            "title": "C programming Bangla Tutorial 5.239 : String | 2d char array | find longest string",
+            "videoId": "vtUfji35gY0",
+            "captions": false,
+            "coverage": 0.25,
+            "evidence": {
+              "tier": 0,
+              "spine": 2,
+              "coverage": 11.25,
+              "duration": 9,
+              "language": 10,
+              "freshness": 9.91195901196014,
+              "credibility": 15,
+              "educational": 10
+            },
+            "language": "Bangla",
+            "available": true,
+            "channelId": "UCEXwc6mNh7Lakj6lX-7a2Mg",
+            "discovery": {
+              "spine": "module",
+              "provider": "playlist",
+              "playlistId": "PLgH5QX0i9K3pCMBZcul1fta6UivHDbXvz"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/vtUfji35gY0/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:12:35.175Z",
+            "description": "",
+            "publishedAt": "2026-11-13T15:05:22Z",
+            "channelTitle": "Anisul Islam",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              0,
+              5
+            ],
+            "defaultLanguage": "en-GB",
+            "durationSeconds": 532,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "bn"
+          }
+        }
+      ],
+      "fallbackSuggestions": [
+        {
+          "youtubeVideoId": "38_xouYxIY8",
+          "title": "C programming Bangla Tutorial 5.215 : 2D Array | Matrix Multiplication (part-1)",
+          "durationSeconds": 947,
+          "language": "Bangla"
+        },
+        {
+          "youtubeVideoId": "dgXbdk97lHo",
+          "title": "C programming Bangla Tutorial 5.208 : 2D Array | Matrix Addition & Subtraction",
+          "durationSeconds": 867,
+          "language": "Bangla"
+        },
+        {
+          "youtubeVideoId": "eCCq0vRU5L0",
+          "title": "C programming Bangla Tutorial 5.216 : 2D Array | Matrix Multiplication (part-2)",
+          "durationSeconds": 738,
+          "language": "Bangla"
+        }
+      ]
     },
     {
       "itemKey": "m02-i01-week-01-introduction-to-cpp-dynamic-memory-allocation",
       "moduleOrder": 2,
       "itemOrder": 1,
       "title": "Week 01: Introduction to C++, Dynamic Memory Allocation",
-      "sourcing": null,
-      "videos": [],
+      "sourcing": {
+        "reason": "Metadata estimate. Confirm teaching quality and coverage.",
+        "status": "selected",
+        "backups": [],
+        "coverage": {
+          "total": 8,
+          "matched": 2
+        },
+        "searched": 124,
+        "checkedAt": "2026-12-22T05:12:37.800Z",
+        "waterfall": "ad6eef436e6b0151cb69c3191655c5bfb0a751bdf08dcc581f0400cef02b3d00",
+        "candidates": [
+          {
+            "focus": true,
+            "score": 72,
+            "title": "C++ STL vector in Bangla | Dynamic Array সহজভাবে",
+            "videoId": "VFf9tuvroXs",
+            "captions": false,
+            "coverage": 0.25,
+            "evidence": {
+              "tier": 0,
+              "spine": 14,
+              "coverage": 11.25,
+              "duration": 12,
+              "language": 10,
+              "freshness": 9.889135401245131,
+              "credibility": 15,
+              "educational": 0
+            },
+            "language": "Bangla",
+            "available": true,
+            "channelId": "UCEXwc6mNh7Lakj6lX-7a2Mg",
+            "discovery": {
+              "spine": "module",
+              "provider": "playlist",
+              "playlistId": "PLgH5QX0i9K3q0ZKeXtF--CZ0PdH1sSbYL"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/VFf9tuvroXs/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:12:35.171Z",
+            "description": "",
+            "publishedAt": "2026-11-03T15:00:13Z",
+            "channelTitle": "Anisul Islam",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              3,
+              7
+            ],
+            "defaultLanguage": "en-GB",
+            "durationSeconds": 3240,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "bn"
+          }
+        ]
+      },
+      "videos": [
+        {
+          "orderIndex": 1,
+          "youtubeVideoId": "VFf9tuvroXs",
+          "title": "C++ STL vector in Bangla | Dynamic Array সহজভাবে",
+          "durationSeconds": 3240,
+          "youtubeStatus": "active",
+          "metadata": {
+            "focus": true,
+            "score": 72,
+            "title": "C++ STL vector in Bangla | Dynamic Array সহজভাবে",
+            "videoId": "VFf9tuvroXs",
+            "captions": false,
+            "coverage": 0.25,
+            "evidence": {
+              "tier": 0,
+              "spine": 14,
+              "coverage": 11.25,
+              "duration": 12,
+              "language": 10,
+              "freshness": 9.889135401245131,
+              "credibility": 15,
+              "educational": 0
+            },
+            "language": "Bangla",
+            "available": true,
+            "channelId": "UCEXwc6mNh7Lakj6lX-7a2Mg",
+            "discovery": {
+              "spine": "module",
+              "provider": "playlist",
+              "playlistId": "PLgH5QX0i9K3q0ZKeXtF--CZ0PdH1sSbYL"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/VFf9tuvroXs/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:12:35.171Z",
+            "description": "",
+            "publishedAt": "2026-11-03T15:00:13Z",
+            "channelTitle": "Anisul Islam",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              3,
+              7
+            ],
+            "defaultLanguage": "en-GB",
+            "durationSeconds": 3240,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "bn"
+          }
+        }
+      ],
       "fallbackSuggestions": []
     },
     {
@@ -60,8 +1451,111 @@
       "moduleOrder": 2,
       "itemOrder": 2,
       "title": "Week 02: String, Class & Objects",
-      "sourcing": null,
-      "videos": [],
+      "sourcing": {
+        "reason": "Metadata estimate. Confirm teaching quality and coverage.",
+        "status": "selected",
+        "backups": [],
+        "coverage": {
+          "total": 8,
+          "matched": 1
+        },
+        "searched": 123,
+        "checkedAt": "2026-12-22T05:12:37.822Z",
+        "waterfall": "fa98ee5cae9669f311ddeaa3b5d7b95e958290dd2d83b7f0517278c573ee91a6",
+        "candidates": [
+          {
+            "focus": true,
+            "score": 60,
+            "title": "C++ Bangla Tutorials 66 : class and object practical example",
+            "videoId": "VFhTInXZDus",
+            "captions": false,
+            "coverage": 0.125,
+            "evidence": {
+              "tier": 0,
+              "spine": 2,
+              "coverage": 5.625,
+              "duration": 9,
+              "language": 10,
+              "freshness": 2.8684491265442658,
+              "credibility": 15,
+              "educational": 16
+            },
+            "language": "Bangla",
+            "available": true,
+            "channelId": "UCEXwc6mNh7Lakj6lX-7a2Mg",
+            "discovery": {
+              "spine": "module",
+              "provider": "playlist",
+              "playlistId": "PLgH5QX0i9K3q0ZKeXtF--CZ0PdH1sSbYL"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/VFhTInXZDus/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:12:35.171Z",
+            "description": "",
+            "publishedAt": "2018-06-01T11:00:02Z",
+            "channelTitle": "Anisul Islam",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              1
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 401,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "bn"
+          }
+        ]
+      },
+      "videos": [
+        {
+          "orderIndex": 1,
+          "youtubeVideoId": "VFhTInXZDus",
+          "title": "C++ Bangla Tutorials 66 : class and object practical example",
+          "durationSeconds": 401,
+          "youtubeStatus": "active",
+          "metadata": {
+            "focus": true,
+            "score": 60,
+            "title": "C++ Bangla Tutorials 66 : class and object practical example",
+            "videoId": "VFhTInXZDus",
+            "captions": false,
+            "coverage": 0.125,
+            "evidence": {
+              "tier": 0,
+              "spine": 2,
+              "coverage": 5.625,
+              "duration": 9,
+              "language": 10,
+              "freshness": 2.8684491265442658,
+              "credibility": 15,
+              "educational": 16
+            },
+            "language": "Bangla",
+            "available": true,
+            "channelId": "UCEXwc6mNh7Lakj6lX-7a2Mg",
+            "discovery": {
+              "spine": "module",
+              "provider": "playlist",
+              "playlistId": "PLgH5QX0i9K3q0ZKeXtF--CZ0PdH1sSbYL"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/VFhTInXZDus/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:12:35.171Z",
+            "description": "",
+            "publishedAt": "2018-06-01T11:00:02Z",
+            "channelTitle": "Anisul Islam",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              1
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 401,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "bn"
+          }
+        }
+      ],
       "fallbackSuggestions": []
     },
     {
@@ -69,17 +1563,900 @@
       "moduleOrder": 3,
       "itemOrder": 1,
       "title": "Week 01: Complexity, Vector & Binary Search",
-      "sourcing": null,
-      "videos": [],
-      "fallbackSuggestions": []
+      "sourcing": {
+        "reason": "Metadata estimate. Confirm teaching quality and coverage.",
+        "status": "selected",
+        "backups": [
+          {
+            "focus": true,
+            "score": 86,
+            "title": "Binary Search Algorithm - Iterative and Recursive Method | [Theory + Code] with Example",
+            "videoId": "TbbSJrY5GqQ",
+            "captions": false,
+            "coverage": 0.25,
+            "evidence": {
+              "tier": 0,
+              "spine": 14,
+              "coverage": 11.25,
+              "duration": 12,
+              "language": 10,
+              "freshness": 8.13701259355908,
+              "credibility": 15,
+              "educational": 16
+            },
+            "language": "Hindi",
+            "available": true,
+            "channelId": "UCBwmMxybNva6P_5VmxjzwqA",
+            "discovery": {
+              "spine": "module",
+              "provider": "playlist",
+              "playlistId": "PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/TbbSJrY5GqQ/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:12:35.170Z",
+            "description": "",
+            "publishedAt": "2024-09-26T16:04:26Z",
+            "channelTitle": "Apna College",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              4,
+              6
+            ],
+            "youtubeVideoId": "TbbSJrY5GqQ",
+            "defaultLanguage": "en",
+            "durationSeconds": 2656,
+            "declaredLanguage": {
+              "agreed": 3,
+              "tagged": 3,
+              "playlistId": "PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt"
+            },
+            "languageConfirmed": true
+          },
+          {
+            "focus": true,
+            "score": 86,
+            "title": "Single Element in Sorted Array | Binary Search | DSA Series Lecture 20",
+            "videoId": "qsbCBduIs40",
+            "captions": false,
+            "coverage": 0.25,
+            "evidence": {
+              "tier": 0,
+              "spine": 14,
+              "coverage": 11.25,
+              "duration": 12,
+              "language": 10,
+              "freshness": 8.150647713625244,
+              "credibility": 15,
+              "educational": 16
+            },
+            "language": "Hindi",
+            "available": true,
+            "channelId": "UCBwmMxybNva6P_5VmxjzwqA",
+            "discovery": {
+              "spine": "module",
+              "provider": "playlist",
+              "playlistId": "PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/qsbCBduIs40/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:12:35.174Z",
+            "description": "",
+            "publishedAt": "2024-10-02T15:30:16Z",
+            "channelTitle": "Apna College",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              4,
+              6
+            ],
+            "youtubeVideoId": "qsbCBduIs40",
+            "defaultLanguage": "en",
+            "durationSeconds": 1653,
+            "declaredLanguage": {
+              "agreed": 3,
+              "tagged": 3,
+              "playlistId": "PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt"
+            },
+            "languageConfirmed": true
+          },
+          {
+            "focus": true,
+            "score": 86,
+            "title": "Painter's Partition Problem | DSA Placement Series - Binary Search | Lecture 22",
+            "videoId": "srsFN5OHBgw",
+            "captions": false,
+            "coverage": 0.25,
+            "evidence": {
+              "tier": 0,
+              "spine": 14,
+              "coverage": 11.25,
+              "duration": 12,
+              "language": 10,
+              "freshness": 8.15744599673824,
+              "credibility": 15,
+              "educational": 16
+            },
+            "language": "Hindi",
+            "available": true,
+            "channelId": "UCBwmMxybNva6P_5VmxjzwqA",
+            "discovery": {
+              "spine": "module",
+              "provider": "playlist",
+              "playlistId": "PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/srsFN5OHBgw/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:12:35.174Z",
+            "description": "",
+            "publishedAt": "2024-10-05T15:01:01Z",
+            "channelTitle": "Apna College",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              4,
+              6
+            ],
+            "youtubeVideoId": "srsFN5OHBgw",
+            "defaultLanguage": "en",
+            "durationSeconds": 1664,
+            "declaredLanguage": {
+              "agreed": 3,
+              "tagged": 3,
+              "playlistId": "PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt"
+            },
+            "languageConfirmed": true
+          }
+        ],
+        "coverage": {
+          "total": 8,
+          "matched": 3
+        },
+        "searched": 144,
+        "checkedAt": "2026-12-22T05:12:39.678Z",
+        "waterfall": "3eb0106f742c0d9dbc2b11475276606f76c8ec72b0d3b42c419ce1b457bdf729",
+        "candidates": [
+          {
+            "focus": true,
+            "score": 86,
+            "title": "Binary Search Algorithm - Iterative and Recursive Method | [Theory + Code] with Example",
+            "videoId": "TbbSJrY5GqQ",
+            "captions": false,
+            "coverage": 0.25,
+            "evidence": {
+              "tier": 0,
+              "spine": 14,
+              "coverage": 11.25,
+              "duration": 12,
+              "language": 10,
+              "freshness": 8.13701259355908,
+              "credibility": 15,
+              "educational": 16
+            },
+            "language": "Hindi",
+            "available": true,
+            "channelId": "UCBwmMxybNva6P_5VmxjzwqA",
+            "discovery": {
+              "spine": "module",
+              "provider": "playlist",
+              "playlistId": "PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/TbbSJrY5GqQ/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:12:35.170Z",
+            "description": "",
+            "publishedAt": "2024-09-26T16:04:26Z",
+            "channelTitle": "Apna College",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              4,
+              6
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 2656,
+            "declaredLanguage": {
+              "agreed": 3,
+              "tagged": 3,
+              "playlistId": "PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt"
+            },
+            "languageConfirmed": true
+          },
+          {
+            "focus": true,
+            "score": 86,
+            "title": "Single Element in Sorted Array | Binary Search | DSA Series Lecture 20",
+            "videoId": "qsbCBduIs40",
+            "captions": false,
+            "coverage": 0.25,
+            "evidence": {
+              "tier": 0,
+              "spine": 14,
+              "coverage": 11.25,
+              "duration": 12,
+              "language": 10,
+              "freshness": 8.150647713625244,
+              "credibility": 15,
+              "educational": 16
+            },
+            "language": "Hindi",
+            "available": true,
+            "channelId": "UCBwmMxybNva6P_5VmxjzwqA",
+            "discovery": {
+              "spine": "module",
+              "provider": "playlist",
+              "playlistId": "PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/qsbCBduIs40/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:12:35.174Z",
+            "description": "",
+            "publishedAt": "2024-10-02T15:30:16Z",
+            "channelTitle": "Apna College",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              4,
+              6
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 1653,
+            "declaredLanguage": {
+              "agreed": 3,
+              "tagged": 3,
+              "playlistId": "PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt"
+            },
+            "languageConfirmed": true
+          },
+          {
+            "focus": true,
+            "score": 86,
+            "title": "Painter's Partition Problem | DSA Placement Series - Binary Search | Lecture 22",
+            "videoId": "srsFN5OHBgw",
+            "captions": false,
+            "coverage": 0.25,
+            "evidence": {
+              "tier": 0,
+              "spine": 14,
+              "coverage": 11.25,
+              "duration": 12,
+              "language": 10,
+              "freshness": 8.15744599673824,
+              "credibility": 15,
+              "educational": 16
+            },
+            "language": "Hindi",
+            "available": true,
+            "channelId": "UCBwmMxybNva6P_5VmxjzwqA",
+            "discovery": {
+              "spine": "module",
+              "provider": "playlist",
+              "playlistId": "PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/srsFN5OHBgw/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:12:35.174Z",
+            "description": "",
+            "publishedAt": "2024-10-05T15:01:01Z",
+            "channelTitle": "Apna College",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              4,
+              6
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 1664,
+            "declaredLanguage": {
+              "agreed": 3,
+              "tagged": 3,
+              "playlistId": "PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt"
+            },
+            "languageConfirmed": true
+          },
+          {
+            "focus": true,
+            "score": 86,
+            "title": "Aggressive Cows Problem | DSA Placement Series - Binary Search | Lecture 23",
+            "videoId": "7wOzDqsfXy0",
+            "captions": false,
+            "coverage": 0.25,
+            "evidence": {
+              "tier": 0,
+              "spine": 14,
+              "coverage": 11.25,
+              "duration": 12,
+              "language": 10,
+              "freshness": 8.16208415574484,
+              "credibility": 15,
+              "educational": 16
+            },
+            "language": "Hindi",
+            "available": true,
+            "channelId": "UCBwmMxybNva6P_5VmxjzwqA",
+            "discovery": {
+              "spine": "module",
+              "provider": "playlist",
+              "playlistId": "PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/7wOzDqsfXy0/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:12:35.167Z",
+            "description": "",
+            "publishedAt": "2024-10-07T15:48:24Z",
+            "channelTitle": "Apna College",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              4,
+              6
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 1812,
+            "declaredLanguage": {
+              "agreed": 3,
+              "tagged": 3,
+              "playlistId": "PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt"
+            },
+            "languageConfirmed": true
+          },
+          {
+            "focus": true,
+            "score": 82,
+            "title": "Recursion Part 2 : Fibonacci numbers problem, Binary search problem, Find if array sorted problem",
+            "videoId": "4iT-GhvSKzc",
+            "captions": false,
+            "coverage": 0.375,
+            "evidence": {
+              "tier": 0,
+              "spine": 14,
+              "coverage": 16.875,
+              "duration": 12,
+              "language": 10,
+              "freshness": 8.269296232391985,
+              "credibility": 15,
+              "educational": 6
+            },
+            "language": "Hindi",
+            "available": true,
+            "channelId": "UCBwmMxybNva6P_5VmxjzwqA",
+            "discovery": {
+              "spine": "module",
+              "provider": "playlist",
+              "playlistId": "PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/4iT-GhvSKzc/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:12:35.167Z",
+            "description": "",
+            "publishedAt": "2024-11-23T15:35:31Z",
+            "channelTitle": "Apna College",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              0,
+              4,
+              6
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 2490,
+            "declaredLanguage": {
+              "agreed": 3,
+              "tagged": 3,
+              "playlistId": "PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt"
+            },
+            "languageConfirmed": true
+          }
+        ]
+      },
+      "videos": [
+        {
+          "orderIndex": 1,
+          "youtubeVideoId": "4iT-GhvSKzc",
+          "title": "Recursion Part 2 : Fibonacci numbers problem, Binary search problem, Find if array sorted problem",
+          "durationSeconds": 2490,
+          "youtubeStatus": "active",
+          "metadata": {
+            "focus": true,
+            "score": 82,
+            "title": "Recursion Part 2 : Fibonacci numbers problem, Binary search problem, Find if array sorted problem",
+            "videoId": "4iT-GhvSKzc",
+            "captions": false,
+            "coverage": 0.375,
+            "evidence": {
+              "tier": 0,
+              "spine": 14,
+              "coverage": 16.875,
+              "duration": 12,
+              "language": 10,
+              "freshness": 8.269296232391985,
+              "credibility": 15,
+              "educational": 6
+            },
+            "language": "Hindi",
+            "available": true,
+            "channelId": "UCBwmMxybNva6P_5VmxjzwqA",
+            "discovery": {
+              "spine": "module",
+              "provider": "playlist",
+              "playlistId": "PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/4iT-GhvSKzc/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:12:35.167Z",
+            "description": "",
+            "publishedAt": "2024-11-23T15:35:31Z",
+            "channelTitle": "Apna College",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              0,
+              4,
+              6
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 2490,
+            "declaredLanguage": {
+              "agreed": 3,
+              "tagged": 3,
+              "playlistId": "PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt"
+            },
+            "languageConfirmed": true
+          }
+        }
+      ],
+      "fallbackSuggestions": [
+        {
+          "youtubeVideoId": "TbbSJrY5GqQ",
+          "title": "Binary Search Algorithm - Iterative and Recursive Method | [Theory + Code] with Example",
+          "durationSeconds": 2656,
+          "language": "Hindi"
+        },
+        {
+          "youtubeVideoId": "qsbCBduIs40",
+          "title": "Single Element in Sorted Array | Binary Search | DSA Series Lecture 20",
+          "durationSeconds": 1653,
+          "language": "Hindi"
+        },
+        {
+          "youtubeVideoId": "srsFN5OHBgw",
+          "title": "Painter's Partition Problem | DSA Placement Series - Binary Search | Lecture 22",
+          "durationSeconds": 1664,
+          "language": "Hindi"
+        }
+      ]
     },
     {
       "itemKey": "m03-i03-week-02-singly-linked-list",
       "moduleOrder": 3,
       "itemOrder": 3,
       "title": "Week 02: Singly Linked List",
-      "sourcing": null,
-      "videos": [],
+      "sourcing": {
+        "reason": "Chosen in topic review. Confirm teaching quality and coverage.",
+        "status": "selected",
+        "backups": [
+          {
+            "focus": true,
+            "score": 44,
+            "title": "Flatten a Doubly Linked List | Leetcode 430 | DSA Series by @shradhaKD",
+            "videoId": "I8b0rff5F9M",
+            "captions": false,
+            "coverage": 0.25,
+            "evidence": {
+              "tier": 0,
+              "spine": 2,
+              "coverage": 11.25,
+              "duration": 12,
+              "language": 10,
+              "freshness": 8.40112276736296,
+              "credibility": 0,
+              "educational": 0
+            },
+            "language": "Hindi",
+            "available": true,
+            "channelId": "UC1XBh-m27kkgwLAwu_SRJBg",
+            "discovery": {
+              "spine": "module",
+              "provider": "playlist",
+              "playlistId": "PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/I8b0rff5F9M/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T09:06:17.483Z",
+            "description": "",
+            "publishedAt": "2025-01-20T14:11:44Z",
+            "channelTitle": "Shradha Khapra",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              4,
+              6
+            ],
+            "youtubeVideoId": "I8b0rff5F9M",
+            "defaultLanguage": "en",
+            "durationSeconds": 1487,
+            "declaredLanguage": {
+              "agreed": 3,
+              "tagged": 3,
+              "playlistId": "PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt"
+            },
+            "languageConfirmed": true
+          },
+          {
+            "focus": true,
+            "score": 44,
+            "title": "Reverse Nodes in K-Group | Linked List",
+            "videoId": "-swgIiMIlJo",
+            "captions": false,
+            "coverage": 0.25,
+            "evidence": {
+              "tier": 0,
+              "spine": 2,
+              "coverage": 11.25,
+              "duration": 12,
+              "language": 10,
+              "freshness": 8.403433251446033,
+              "credibility": 0,
+              "educational": 0
+            },
+            "language": "Hindi",
+            "available": true,
+            "channelId": "UC1XBh-m27kkgwLAwu_SRJBg",
+            "discovery": {
+              "spine": "module",
+              "provider": "playlist",
+              "playlistId": "PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/-swgIiMIlJo/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T09:06:17.480Z",
+            "description": "",
+            "publishedAt": "2025-01-21T14:30:00Z",
+            "channelTitle": "Shradha Khapra",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              4,
+              6
+            ],
+            "youtubeVideoId": "-swgIiMIlJo",
+            "defaultLanguage": "en",
+            "durationSeconds": 1239,
+            "declaredLanguage": {
+              "agreed": 3,
+              "tagged": 3,
+              "playlistId": "PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt"
+            },
+            "languageConfirmed": true
+          },
+          {
+            "focus": true,
+            "score": 44,
+            "title": "Swap Nodes in Pairs | Linked List",
+            "videoId": "wwbTMNVlFHQ",
+            "captions": false,
+            "coverage": 0.25,
+            "evidence": {
+              "tier": 0,
+              "spine": 2,
+              "coverage": 11.25,
+              "duration": 12,
+              "language": 10,
+              "freshness": 8.405905767311202,
+              "credibility": 0,
+              "educational": 0
+            },
+            "language": "Hindi",
+            "available": true,
+            "channelId": "UC1XBh-m27kkgwLAwu_SRJBg",
+            "discovery": {
+              "spine": "module",
+              "provider": "playlist",
+              "playlistId": "PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/wwbTMNVlFHQ/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T09:06:17.489Z",
+            "description": "",
+            "publishedAt": "2025-01-22T16:30:32Z",
+            "channelTitle": "Shradha Khapra",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              4,
+              6
+            ],
+            "youtubeVideoId": "wwbTMNVlFHQ",
+            "defaultLanguage": "en",
+            "durationSeconds": 1206,
+            "declaredLanguage": {
+              "agreed": 3,
+              "tagged": 3,
+              "playlistId": "PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt"
+            },
+            "languageConfirmed": true
+          }
+        ],
+        "coverage": {
+          "total": 8,
+          "matched": 2
+        },
+        "searched": 118,
+        "checkedAt": "2026-12-22T10:01:10.800Z",
+        "rationale": "Traversal, length and search, then insertion and deletion.",
+        "waterfall": "88cd66b9431f37d811498f55eb763b1a1f4b7ac028fd481d6b2556797c67ad5c",
+        "candidates": [
+          {
+            "focus": true,
+            "score": 44,
+            "title": "Flatten a Doubly Linked List | Leetcode 430 | DSA Series by @shradhaKD",
+            "videoId": "I8b0rff5F9M",
+            "captions": false,
+            "coverage": 0.25,
+            "evidence": {
+              "tier": 0,
+              "spine": 2,
+              "coverage": 11.25,
+              "duration": 12,
+              "language": 10,
+              "freshness": 8.40112276736296,
+              "credibility": 0,
+              "educational": 0
+            },
+            "language": "Hindi",
+            "available": true,
+            "channelId": "UC1XBh-m27kkgwLAwu_SRJBg",
+            "discovery": {
+              "spine": "module",
+              "provider": "playlist",
+              "playlistId": "PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/I8b0rff5F9M/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T09:06:17.483Z",
+            "description": "",
+            "publishedAt": "2025-01-20T14:11:44Z",
+            "channelTitle": "Shradha Khapra",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              4,
+              6
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 1487,
+            "declaredLanguage": {
+              "agreed": 3,
+              "tagged": 3,
+              "playlistId": "PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt"
+            },
+            "languageConfirmed": true
+          },
+          {
+            "focus": true,
+            "score": 44,
+            "title": "Reverse Nodes in K-Group | Linked List",
+            "videoId": "-swgIiMIlJo",
+            "captions": false,
+            "coverage": 0.25,
+            "evidence": {
+              "tier": 0,
+              "spine": 2,
+              "coverage": 11.25,
+              "duration": 12,
+              "language": 10,
+              "freshness": 8.403433251446033,
+              "credibility": 0,
+              "educational": 0
+            },
+            "language": "Hindi",
+            "available": true,
+            "channelId": "UC1XBh-m27kkgwLAwu_SRJBg",
+            "discovery": {
+              "spine": "module",
+              "provider": "playlist",
+              "playlistId": "PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/-swgIiMIlJo/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T09:06:17.480Z",
+            "description": "",
+            "publishedAt": "2025-01-21T14:30:00Z",
+            "channelTitle": "Shradha Khapra",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              4,
+              6
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 1239,
+            "declaredLanguage": {
+              "agreed": 3,
+              "tagged": 3,
+              "playlistId": "PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt"
+            },
+            "languageConfirmed": true
+          },
+          {
+            "focus": true,
+            "score": 44,
+            "title": "Swap Nodes in Pairs | Linked List",
+            "videoId": "wwbTMNVlFHQ",
+            "captions": false,
+            "coverage": 0.25,
+            "evidence": {
+              "tier": 0,
+              "spine": 2,
+              "coverage": 11.25,
+              "duration": 12,
+              "language": 10,
+              "freshness": 8.405905767311202,
+              "credibility": 0,
+              "educational": 0
+            },
+            "language": "Hindi",
+            "available": true,
+            "channelId": "UC1XBh-m27kkgwLAwu_SRJBg",
+            "discovery": {
+              "spine": "module",
+              "provider": "playlist",
+              "playlistId": "PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/wwbTMNVlFHQ/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T09:06:17.489Z",
+            "description": "",
+            "publishedAt": "2025-01-22T16:30:32Z",
+            "channelTitle": "Shradha Khapra",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              4,
+              6
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 1206,
+            "declaredLanguage": {
+              "agreed": 3,
+              "tagged": 3,
+              "playlistId": "PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt"
+            },
+            "languageConfirmed": true
+          },
+          {
+            "focus": true,
+            "score": 41,
+            "title": "Reverse a Linked List | DSA Series by @shradhaKD",
+            "videoId": "R-CKBYnOv1U",
+            "captions": false,
+            "coverage": 0.25,
+            "evidence": {
+              "tier": 0,
+              "spine": 2,
+              "coverage": 11.25,
+              "duration": 9,
+              "language": 10,
+              "freshness": 8.348727544025316,
+              "credibility": 0,
+              "educational": 0
+            },
+            "language": "Hindi",
+            "available": true,
+            "channelId": "UC1XBh-m27kkgwLAwu_SRJBg",
+            "discovery": {
+              "spine": "module",
+              "provider": "playlist",
+              "playlistId": "PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/R-CKBYnOv1U/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T09:06:17.484Z",
+            "description": "",
+            "publishedAt": "2024-12-28T15:02:23Z",
+            "channelTitle": "Shradha Khapra",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              4,
+              6
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 629,
+            "declaredLanguage": {
+              "agreed": 3,
+              "tagged": 3,
+              "playlistId": "PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt"
+            },
+            "languageConfirmed": true
+          }
+        ]
+      },
+      "videos": [
+        {
+          "orderIndex": 1,
+          "youtubeVideoId": "Nq7ok-OyEpg",
+          "title": "L1. Introduction to LinkedList | Traversal | Length | Search an Element",
+          "durationSeconds": 2717,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 35,
+            "title": "L1. Introduction to LinkedList | Traversal | Length | Search an Element",
+            "videoId": "Nq7ok-OyEpg",
+            "captions": false,
+            "coverage": 0.125,
+            "evidence": {
+              "coverage": 5.625,
+              "duration": 12,
+              "language": 10,
+              "freshness": 7.439299862262445,
+              "credibility": 0,
+              "educational": 0
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCJskGeByzRRSvmOyZOz61ig",
+            "estimated": true,
+            "rationale": "Traversal, length and search, then insertion and deletion.",
+            "thumbnail": "https://i.ytimg.com/vi/Nq7ok-OyEpg/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T10:01:10.728Z",
+            "description": "",
+            "publishedAt": "2023-11-26T01:30:10Z",
+            "channelTitle": "take U forward",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              3
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 2717,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 2,
+          "youtubeVideoId": "VaECK03Dz-g",
+          "title": "L2. Deletion and Insertion in LL | 8 Problems",
+          "durationSeconds": 3390,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 35,
+            "title": "L2. Deletion and Insertion in LL | 8 Problems",
+            "videoId": "VaECK03Dz-g",
+            "captions": false,
+            "coverage": 0.125,
+            "evidence": {
+              "coverage": 5.625,
+              "duration": 12,
+              "language": 10,
+              "freshness": 7.439767340777921,
+              "credibility": 0,
+              "educational": 0
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCJskGeByzRRSvmOyZOz61ig",
+            "estimated": true,
+            "rationale": "Traversal, length and search, then insertion and deletion.",
+            "thumbnail": "https://i.ytimg.com/vi/VaECK03Dz-g/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T10:01:10.728Z",
+            "description": "",
+            "publishedAt": "2023-11-26T06:25:13Z",
+            "channelTitle": "take U forward",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              1
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 3390,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        }
+      ],
       "fallbackSuggestions": []
     },
     {
@@ -87,17 +2464,831 @@
       "moduleOrder": 3,
       "itemOrder": 4,
       "title": "Week 03: STL List, Linked List Problem Solving & Midterm",
-      "sourcing": null,
-      "videos": [],
-      "fallbackSuggestions": []
+      "sourcing": {
+        "reason": "Metadata estimate. Confirm teaching quality and coverage.",
+        "status": "selected",
+        "backups": [
+          {
+            "focus": true,
+            "score": 62,
+            "title": "Flatten Binary Tree to Linked List | DSA Series : L.95",
+            "videoId": "dU2Z5HWSGM0",
+            "captions": false,
+            "coverage": 0.375,
+            "evidence": {
+              "tier": 0,
+              "spine": 14,
+              "coverage": 16.875,
+              "duration": 12,
+              "language": 10,
+              "freshness": 8.66389069157139,
+              "credibility": 0,
+              "educational": 0
+            },
+            "language": "Hindi",
+            "available": true,
+            "channelId": "UC1XBh-m27kkgwLAwu_SRJBg",
+            "discovery": {
+              "spine": "module",
+              "provider": "playlist",
+              "playlistId": "PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/dU2Z5HWSGM0/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:12:35.172Z",
+            "description": "",
+            "publishedAt": "2025-05-15T14:24:36Z",
+            "channelTitle": "Shradha Khapra",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              1,
+              4,
+              5
+            ],
+            "youtubeVideoId": "dU2Z5HWSGM0",
+            "defaultLanguage": "en",
+            "durationSeconds": 943,
+            "declaredLanguage": {
+              "agreed": 3,
+              "tagged": 3,
+              "playlistId": "PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt"
+            },
+            "languageConfirmed": true
+          },
+          {
+            "focus": true,
+            "score": 61,
+            "title": "Circular Linked List in Data Structures",
+            "videoId": "e6lZY5Yha8U",
+            "captions": false,
+            "coverage": 0.375,
+            "evidence": {
+              "tier": 0,
+              "spine": 14,
+              "coverage": 16.875,
+              "duration": 12,
+              "language": 10,
+              "freshness": 8.37879531578764,
+              "credibility": 0,
+              "educational": 0
+            },
+            "language": "Hindi",
+            "available": true,
+            "channelId": "UC1XBh-m27kkgwLAwu_SRJBg",
+            "discovery": {
+              "spine": "module",
+              "provider": "playlist",
+              "playlistId": "PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/e6lZY5Yha8U/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:12:35.173Z",
+            "description": "",
+            "publishedAt": "2025-01-10T15:26:05Z",
+            "channelTitle": "Shradha Khapra",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              1,
+              4,
+              5
+            ],
+            "youtubeVideoId": "e6lZY5Yha8U",
+            "defaultLanguage": "en",
+            "durationSeconds": 2036,
+            "declaredLanguage": {
+              "agreed": 3,
+              "tagged": 3,
+              "playlistId": "PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt"
+            },
+            "languageConfirmed": true
+          },
+          {
+            "focus": true,
+            "score": 61,
+            "title": "Flatten a Doubly Linked List | Leetcode 430 | DSA Series by @shradhaKD",
+            "videoId": "I8b0rff5F9M",
+            "captions": false,
+            "coverage": 0.375,
+            "evidence": {
+              "tier": 0,
+              "spine": 14,
+              "coverage": 16.875,
+              "duration": 12,
+              "language": 10,
+              "freshness": 8.40149293854729,
+              "credibility": 0,
+              "educational": 0
+            },
+            "language": "Hindi",
+            "available": true,
+            "channelId": "UC1XBh-m27kkgwLAwu_SRJBg",
+            "discovery": {
+              "spine": "module",
+              "provider": "playlist",
+              "playlistId": "PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/I8b0rff5F9M/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:12:35.169Z",
+            "description": "",
+            "publishedAt": "2025-01-20T14:11:44Z",
+            "channelTitle": "Shradha Khapra",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              1,
+              4,
+              5
+            ],
+            "youtubeVideoId": "I8b0rff5F9M",
+            "defaultLanguage": "en",
+            "durationSeconds": 1487,
+            "declaredLanguage": {
+              "agreed": 3,
+              "tagged": 3,
+              "playlistId": "PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt"
+            },
+            "languageConfirmed": true
+          }
+        ],
+        "coverage": {
+          "total": 8,
+          "matched": 4
+        },
+        "searched": 142,
+        "checkedAt": "2026-12-22T05:12:39.745Z",
+        "waterfall": "61f83c9e021b666e0bd047ba1e82f8f797e36f26e91bdfa36570f21eea490c1b",
+        "candidates": [
+          {
+            "focus": true,
+            "score": 73,
+            "title": "L76. Implement LRU Cache | Linked List",
+            "videoId": "GsY6y0iPaHw",
+            "captions": false,
+            "coverage": 0.5,
+            "evidence": {
+              "tier": 0,
+              "spine": 14,
+              "coverage": 22.5,
+              "duration": 12,
+              "language": 10,
+              "freshness": 8.483738446206303,
+              "credibility": 0,
+              "educational": 6
+            },
+            "language": "Hindi",
+            "available": true,
+            "channelId": "UC1XBh-m27kkgwLAwu_SRJBg",
+            "discovery": {
+              "spine": "module",
+              "provider": "playlist",
+              "playlistId": "PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/GsY6y0iPaHw/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:12:35.169Z",
+            "description": "",
+            "publishedAt": "2025-02-25T15:21:09Z",
+            "channelTitle": "Shradha Khapra",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              1,
+              2,
+              4,
+              5
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 2134,
+            "declaredLanguage": {
+              "agreed": 3,
+              "tagged": 3,
+              "playlistId": "PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt"
+            },
+            "languageConfirmed": true
+          },
+          {
+            "focus": true,
+            "score": 62,
+            "title": "Flatten Binary Tree to Linked List | DSA Series : L.95",
+            "videoId": "dU2Z5HWSGM0",
+            "captions": false,
+            "coverage": 0.375,
+            "evidence": {
+              "tier": 0,
+              "spine": 14,
+              "coverage": 16.875,
+              "duration": 12,
+              "language": 10,
+              "freshness": 8.66389069157139,
+              "credibility": 0,
+              "educational": 0
+            },
+            "language": "Hindi",
+            "available": true,
+            "channelId": "UC1XBh-m27kkgwLAwu_SRJBg",
+            "discovery": {
+              "spine": "module",
+              "provider": "playlist",
+              "playlistId": "PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/dU2Z5HWSGM0/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:12:35.172Z",
+            "description": "",
+            "publishedAt": "2025-05-15T14:24:36Z",
+            "channelTitle": "Shradha Khapra",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              1,
+              4,
+              5
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 943,
+            "declaredLanguage": {
+              "agreed": 3,
+              "tagged": 3,
+              "playlistId": "PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt"
+            },
+            "languageConfirmed": true
+          },
+          {
+            "focus": true,
+            "score": 61,
+            "title": "Circular Linked List in Data Structures",
+            "videoId": "e6lZY5Yha8U",
+            "captions": false,
+            "coverage": 0.375,
+            "evidence": {
+              "tier": 0,
+              "spine": 14,
+              "coverage": 16.875,
+              "duration": 12,
+              "language": 10,
+              "freshness": 8.37879531578764,
+              "credibility": 0,
+              "educational": 0
+            },
+            "language": "Hindi",
+            "available": true,
+            "channelId": "UC1XBh-m27kkgwLAwu_SRJBg",
+            "discovery": {
+              "spine": "module",
+              "provider": "playlist",
+              "playlistId": "PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/e6lZY5Yha8U/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:12:35.173Z",
+            "description": "",
+            "publishedAt": "2025-01-10T15:26:05Z",
+            "channelTitle": "Shradha Khapra",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              1,
+              4,
+              5
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 2036,
+            "declaredLanguage": {
+              "agreed": 3,
+              "tagged": 3,
+              "playlistId": "PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt"
+            },
+            "languageConfirmed": true
+          },
+          {
+            "focus": true,
+            "score": 61,
+            "title": "Flatten a Doubly Linked List | Leetcode 430 | DSA Series by @shradhaKD",
+            "videoId": "I8b0rff5F9M",
+            "captions": false,
+            "coverage": 0.375,
+            "evidence": {
+              "tier": 0,
+              "spine": 14,
+              "coverage": 16.875,
+              "duration": 12,
+              "language": 10,
+              "freshness": 8.40149293854729,
+              "credibility": 0,
+              "educational": 0
+            },
+            "language": "Hindi",
+            "available": true,
+            "channelId": "UC1XBh-m27kkgwLAwu_SRJBg",
+            "discovery": {
+              "spine": "module",
+              "provider": "playlist",
+              "playlistId": "PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/I8b0rff5F9M/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:12:35.169Z",
+            "description": "",
+            "publishedAt": "2025-01-20T14:11:44Z",
+            "channelTitle": "Shradha Khapra",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              1,
+              4,
+              5
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 1487,
+            "declaredLanguage": {
+              "agreed": 3,
+              "tagged": 3,
+              "playlistId": "PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt"
+            },
+            "languageConfirmed": true
+          },
+          {
+            "focus": true,
+            "score": 61,
+            "title": "Reverse Nodes in K-Group | Linked List",
+            "videoId": "-swgIiMIlJo",
+            "captions": false,
+            "coverage": 0.375,
+            "evidence": {
+              "tier": 0,
+              "spine": 14,
+              "coverage": 16.875,
+              "duration": 12,
+              "language": 10,
+              "freshness": 8.403803422656772,
+              "credibility": 0,
+              "educational": 0
+            },
+            "language": "Hindi",
+            "available": true,
+            "channelId": "UC1XBh-m27kkgwLAwu_SRJBg",
+            "discovery": {
+              "spine": "module",
+              "provider": "playlist",
+              "playlistId": "PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/-swgIiMIlJo/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:12:35.166Z",
+            "description": "",
+            "publishedAt": "2025-01-21T14:30:00Z",
+            "channelTitle": "Shradha Khapra",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              1,
+              4,
+              5
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 1239,
+            "declaredLanguage": {
+              "agreed": 3,
+              "tagged": 3,
+              "playlistId": "PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt"
+            },
+            "languageConfirmed": true
+          }
+        ]
+      },
+      "videos": [
+        {
+          "orderIndex": 1,
+          "youtubeVideoId": "GsY6y0iPaHw",
+          "title": "L76. Implement LRU Cache | Linked List",
+          "durationSeconds": 2134,
+          "youtubeStatus": "active",
+          "metadata": {
+            "focus": true,
+            "score": 73,
+            "title": "L76. Implement LRU Cache | Linked List",
+            "videoId": "GsY6y0iPaHw",
+            "captions": false,
+            "coverage": 0.5,
+            "evidence": {
+              "tier": 0,
+              "spine": 14,
+              "coverage": 22.5,
+              "duration": 12,
+              "language": 10,
+              "freshness": 8.483738446206303,
+              "credibility": 0,
+              "educational": 6
+            },
+            "language": "Hindi",
+            "available": true,
+            "channelId": "UC1XBh-m27kkgwLAwu_SRJBg",
+            "discovery": {
+              "spine": "module",
+              "provider": "playlist",
+              "playlistId": "PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/GsY6y0iPaHw/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:12:35.169Z",
+            "description": "",
+            "publishedAt": "2025-02-25T15:21:09Z",
+            "channelTitle": "Shradha Khapra",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              1,
+              2,
+              4,
+              5
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 2134,
+            "declaredLanguage": {
+              "agreed": 3,
+              "tagged": 3,
+              "playlistId": "PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt"
+            },
+            "languageConfirmed": true
+          }
+        }
+      ],
+      "fallbackSuggestions": [
+        {
+          "youtubeVideoId": "dU2Z5HWSGM0",
+          "title": "Flatten Binary Tree to Linked List | DSA Series : L.95",
+          "durationSeconds": 943,
+          "language": "Hindi"
+        },
+        {
+          "youtubeVideoId": "e6lZY5Yha8U",
+          "title": "Circular Linked List in Data Structures",
+          "durationSeconds": 2036,
+          "language": "Hindi"
+        },
+        {
+          "youtubeVideoId": "I8b0rff5F9M",
+          "title": "Flatten a Doubly Linked List | Leetcode 430 | DSA Series by @shradhaKD",
+          "durationSeconds": 1487,
+          "language": "Hindi"
+        }
+      ]
     },
     {
       "itemKey": "m04-i01-week-04-stack-queue",
       "moduleOrder": 4,
       "itemOrder": 1,
       "title": "Week 04: Stack & Queue",
-      "sourcing": null,
-      "videos": [],
+      "sourcing": {
+        "reason": "Metadata estimate. Confirm teaching quality and coverage.",
+        "status": "selected",
+        "backups": [],
+        "coverage": {
+          "total": 8,
+          "matched": 3
+        },
+        "searched": 141,
+        "checkedAt": "2026-12-22T05:12:40.355Z",
+        "waterfall": "5ff31cda313b35f758f6d35f04565e23332e4686505bb910f7222c2609544de6",
+        "candidates": [
+          {
+            "focus": true,
+            "score": 56,
+            "title": "L73. Next Greater Element - II | Stack & Queue",
+            "videoId": "If--3pm9K3U",
+            "captions": false,
+            "coverage": 0.25,
+            "evidence": {
+              "tier": 0,
+              "spine": 14,
+              "coverage": 11.25,
+              "duration": 12,
+              "language": 10,
+              "freshness": 8.456411415528008,
+              "credibility": 0,
+              "educational": 0
+            },
+            "language": "Hindi",
+            "available": true,
+            "channelId": "UC1XBh-m27kkgwLAwu_SRJBg",
+            "discovery": {
+              "spine": "module",
+              "provider": "playlist",
+              "playlistId": "PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/If--3pm9K3U/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:12:35.169Z",
+            "description": "",
+            "publishedAt": "2025-02-13T15:53:39Z",
+            "channelTitle": "Shradha Khapra",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              3,
+              6
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 1204,
+            "declaredLanguage": {
+              "agreed": 3,
+              "tagged": 3,
+              "playlistId": "PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt"
+            },
+            "languageConfirmed": true
+          },
+          {
+            "focus": true,
+            "score": 50,
+            "title": "L75. The Celebrity Problem | Stack & Queue",
+            "videoId": "OZPmEA_8FM8",
+            "captions": false,
+            "coverage": 0.125,
+            "evidence": {
+              "tier": 0,
+              "spine": 14,
+              "coverage": 5.625,
+              "duration": 12,
+              "language": 10,
+              "freshness": 8.481442733895058,
+              "credibility": 0,
+              "educational": 0
+            },
+            "language": "Hindi",
+            "available": true,
+            "channelId": "UC1XBh-m27kkgwLAwu_SRJBg",
+            "discovery": {
+              "spine": "module",
+              "provider": "playlist",
+              "playlistId": "PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/OZPmEA_8FM8/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:12:35.170Z",
+            "description": "",
+            "publishedAt": "2025-02-24T15:12:13Z",
+            "channelTitle": "Shradha Khapra",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              6
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 911,
+            "declaredLanguage": {
+              "agreed": 3,
+              "tagged": 3,
+              "playlistId": "PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt"
+            },
+            "languageConfirmed": true
+          },
+          {
+            "focus": true,
+            "score": 50,
+            "title": "L79. Implement Queue using Stack & Stack using Queue",
+            "videoId": "sFvP5Ois0CE",
+            "captions": false,
+            "coverage": 0.125,
+            "evidence": {
+              "tier": 0,
+              "spine": 14,
+              "coverage": 5.625,
+              "duration": 12,
+              "language": 10,
+              "freshness": 8.513519159198841,
+              "credibility": 0,
+              "educational": 0
+            },
+            "language": "Hindi",
+            "available": true,
+            "channelId": "UC1XBh-m27kkgwLAwu_SRJBg",
+            "discovery": {
+              "spine": "module",
+              "provider": "playlist",
+              "playlistId": "PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/sFvP5Ois0CE/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:12:35.174Z",
+            "description": "",
+            "publishedAt": "2025-03-10T16:37:19Z",
+            "channelTitle": "Shradha Khapra",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              6
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 947,
+            "declaredLanguage": {
+              "agreed": 3,
+              "tagged": 3,
+              "playlistId": "PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt"
+            },
+            "languageConfirmed": true
+          },
+          {
+            "focus": true,
+            "score": 50,
+            "title": "L78. Circular Queue in Data Strucuture",
+            "videoId": "4mKKolshFD0",
+            "captions": false,
+            "coverage": 0.125,
+            "evidence": {
+              "tier": 0,
+              "spine": 14,
+              "coverage": 5.625,
+              "duration": 12,
+              "language": 10,
+              "freshness": 8.506621401870442,
+              "credibility": 0,
+              "educational": 0
+            },
+            "language": "Hindi",
+            "available": true,
+            "channelId": "UC1XBh-m27kkgwLAwu_SRJBg",
+            "discovery": {
+              "spine": "module",
+              "provider": "playlist",
+              "playlistId": "PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/4mKKolshFD0/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:12:35.167Z",
+            "description": "",
+            "publishedAt": "2025-03-07T16:03:47Z",
+            "channelTitle": "Shradha Khapra",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              4
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 1117,
+            "declaredLanguage": {
+              "agreed": 3,
+              "tagged": 3,
+              "playlistId": "PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt"
+            },
+            "languageConfirmed": true
+          },
+          {
+            "focus": true,
+            "score": 50,
+            "title": "L81. Sliding Window Maximum | Queue",
+            "videoId": "XwG5cozqfaM",
+            "captions": false,
+            "coverage": 0.125,
+            "evidence": {
+              "tier": 0,
+              "spine": 14,
+              "coverage": 5.625,
+              "duration": 12,
+              "language": 10,
+              "freshness": 8.527075560799934,
+              "credibility": 0,
+              "educational": 0
+            },
+            "language": "Hindi",
+            "available": true,
+            "channelId": "UC1XBh-m27kkgwLAwu_SRJBg",
+            "discovery": {
+              "spine": "module",
+              "provider": "playlist",
+              "playlistId": "PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/XwG5cozqfaM/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:12:35.171Z",
+            "description": "",
+            "publishedAt": "2025-03-16T15:13:28Z",
+            "channelTitle": "Shradha Khapra",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              5
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 1882,
+            "declaredLanguage": {
+              "agreed": 3,
+              "tagged": 3,
+              "playlistId": "PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt"
+            },
+            "languageConfirmed": true
+          }
+        ]
+      },
+      "videos": [
+        {
+          "orderIndex": 1,
+          "youtubeVideoId": "If--3pm9K3U",
+          "title": "L73. Next Greater Element - II | Stack & Queue",
+          "durationSeconds": 1204,
+          "youtubeStatus": "active",
+          "metadata": {
+            "focus": true,
+            "score": 56,
+            "title": "L73. Next Greater Element - II | Stack & Queue",
+            "videoId": "If--3pm9K3U",
+            "captions": false,
+            "coverage": 0.25,
+            "evidence": {
+              "tier": 0,
+              "spine": 14,
+              "coverage": 11.25,
+              "duration": 12,
+              "language": 10,
+              "freshness": 8.456411415528008,
+              "credibility": 0,
+              "educational": 0
+            },
+            "language": "Hindi",
+            "available": true,
+            "channelId": "UC1XBh-m27kkgwLAwu_SRJBg",
+            "discovery": {
+              "spine": "module",
+              "provider": "playlist",
+              "playlistId": "PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/If--3pm9K3U/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:12:35.169Z",
+            "description": "",
+            "publishedAt": "2025-02-13T15:53:39Z",
+            "channelTitle": "Shradha Khapra",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              3,
+              6
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 1204,
+            "declaredLanguage": {
+              "agreed": 3,
+              "tagged": 3,
+              "playlistId": "PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt"
+            },
+            "languageConfirmed": true
+          }
+        },
+        {
+          "orderIndex": 2,
+          "youtubeVideoId": "4mKKolshFD0",
+          "title": "L78. Circular Queue in Data Strucuture",
+          "durationSeconds": 1117,
+          "youtubeStatus": "active",
+          "metadata": {
+            "focus": true,
+            "score": 50,
+            "title": "L78. Circular Queue in Data Strucuture",
+            "videoId": "4mKKolshFD0",
+            "captions": false,
+            "coverage": 0.125,
+            "evidence": {
+              "tier": 0,
+              "spine": 14,
+              "coverage": 5.625,
+              "duration": 12,
+              "language": 10,
+              "freshness": 8.506621401870442,
+              "credibility": 0,
+              "educational": 0
+            },
+            "language": "Hindi",
+            "available": true,
+            "channelId": "UC1XBh-m27kkgwLAwu_SRJBg",
+            "discovery": {
+              "spine": "module",
+              "provider": "playlist",
+              "playlistId": "PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/4mKKolshFD0/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:12:35.167Z",
+            "description": "",
+            "publishedAt": "2025-03-07T16:03:47Z",
+            "channelTitle": "Shradha Khapra",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              4
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 1117,
+            "declaredLanguage": {
+              "agreed": 3,
+              "tagged": 3,
+              "playlistId": "PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt"
+            },
+            "languageConfirmed": true
+          }
+        }
+      ],
       "fallbackSuggestions": []
     },
     {
@@ -105,17 +3296,832 @@
       "moduleOrder": 4,
       "itemOrder": 3,
       "title": "Week 05: Binary Tree",
-      "sourcing": null,
-      "videos": [],
-      "fallbackSuggestions": []
+      "sourcing": {
+        "reason": "Metadata estimate. Confirm teaching quality and coverage.",
+        "status": "selected",
+        "backups": [
+          {
+            "focus": true,
+            "score": 71,
+            "title": "Binary Trees in Data Structures | Tree Traversal | DSA Placement Series",
+            "videoId": "eKJrXBCRuNQ",
+            "captions": false,
+            "coverage": 0.25,
+            "evidence": {
+              "tier": 0,
+              "spine": 14,
+              "coverage": 11.25,
+              "duration": 12,
+              "language": 10,
+              "freshness": 8.558883402043671,
+              "credibility": 15,
+              "educational": 0
+            },
+            "language": "Hindi",
+            "available": true,
+            "channelId": "UCBwmMxybNva6P_5VmxjzwqA",
+            "discovery": {
+              "spine": "module",
+              "provider": "playlist",
+              "playlistId": "PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/eKJrXBCRuNQ/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:12:35.173Z",
+            "description": "",
+            "publishedAt": "2025-03-30T13:49:03Z",
+            "channelTitle": "Apna College",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              0,
+              7
+            ],
+            "youtubeVideoId": "eKJrXBCRuNQ",
+            "defaultLanguage": "en",
+            "durationSeconds": 4455,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "hi"
+          },
+          {
+            "focus": true,
+            "score": 56,
+            "title": "L.86 Diameter of Binary Tree",
+            "videoId": "aPyDPImR5UM",
+            "captions": false,
+            "coverage": 0.25,
+            "evidence": {
+              "tier": 0,
+              "spine": 14,
+              "coverage": 11.25,
+              "duration": 12,
+              "language": 10,
+              "freshness": 8.586466218808358,
+              "credibility": 0,
+              "educational": 0
+            },
+            "language": "Hindi",
+            "available": true,
+            "channelId": "UC1XBh-m27kkgwLAwu_SRJBg",
+            "discovery": {
+              "spine": "module",
+              "provider": "playlist",
+              "playlistId": "PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/aPyDPImR5UM/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:12:35.172Z",
+            "description": "",
+            "publishedAt": "2025-04-11T15:58:00Z",
+            "channelTitle": "Shradha Khapra",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              4,
+              7
+            ],
+            "youtubeVideoId": "aPyDPImR5UM",
+            "defaultLanguage": "en",
+            "durationSeconds": 1169,
+            "declaredLanguage": {
+              "agreed": 3,
+              "tagged": 3,
+              "playlistId": "PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt"
+            },
+            "languageConfirmed": true
+          },
+          {
+            "focus": true,
+            "score": 56,
+            "title": "Lowest Common Ancestor in Binary Tree | DSA Series : L.89",
+            "videoId": "oX5D0uKOMck",
+            "captions": false,
+            "coverage": 0.25,
+            "evidence": {
+              "tier": 0,
+              "spine": 14,
+              "coverage": 11.25,
+              "duration": 12,
+              "language": 10,
+              "freshness": 8.613912512754457,
+              "credibility": 0,
+              "educational": 0
+            },
+            "language": "Hindi",
+            "available": true,
+            "channelId": "UC1XBh-m27kkgwLAwu_SRJBg",
+            "discovery": {
+              "spine": "module",
+              "provider": "playlist",
+              "playlistId": "PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/oX5D0uKOMck/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:12:35.174Z",
+            "description": "",
+            "publishedAt": "2025-04-23T16:40:47Z",
+            "channelTitle": "Shradha Khapra",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              6,
+              7
+            ],
+            "youtubeVideoId": "oX5D0uKOMck",
+            "defaultLanguage": "en",
+            "durationSeconds": 1100,
+            "declaredLanguage": {
+              "agreed": 3,
+              "tagged": 3,
+              "playlistId": "PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt"
+            },
+            "languageConfirmed": true
+          }
+        ],
+        "coverage": {
+          "total": 8,
+          "matched": 4
+        },
+        "searched": 139,
+        "checkedAt": "2026-12-22T05:12:40.400Z",
+        "waterfall": "7997abbf8ba45fdcff853df53cee55a50d899203c4a930e3eaa9cf2898d22b16",
+        "candidates": [
+          {
+            "focus": true,
+            "score": 76,
+            "title": "L.84 Height of a Binary Tree | Count of Nodes in a Binary Tree",
+            "videoId": "7tzHzN_Ehus",
+            "captions": false,
+            "coverage": 0.375,
+            "evidence": {
+              "tier": 0,
+              "spine": 14,
+              "coverage": 16.875,
+              "duration": 12,
+              "language": 10,
+              "freshness": 8.575213858072225,
+              "credibility": 15,
+              "educational": 0
+            },
+            "language": "Hindi",
+            "available": true,
+            "channelId": "UCBwmMxybNva6P_5VmxjzwqA",
+            "discovery": {
+              "spine": "module",
+              "provider": "playlist",
+              "playlistId": "PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/7tzHzN_Ehus/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:12:35.167Z",
+            "description": "",
+            "publishedAt": "2025-04-06T17:36:03Z",
+            "channelTitle": "Apna College",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              0,
+              4,
+              7
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 1389,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "hi"
+          },
+          {
+            "focus": true,
+            "score": 71,
+            "title": "Binary Trees in Data Structures | Tree Traversal | DSA Placement Series",
+            "videoId": "eKJrXBCRuNQ",
+            "captions": false,
+            "coverage": 0.25,
+            "evidence": {
+              "tier": 0,
+              "spine": 14,
+              "coverage": 11.25,
+              "duration": 12,
+              "language": 10,
+              "freshness": 8.558883402043671,
+              "credibility": 15,
+              "educational": 0
+            },
+            "language": "Hindi",
+            "available": true,
+            "channelId": "UCBwmMxybNva6P_5VmxjzwqA",
+            "discovery": {
+              "spine": "module",
+              "provider": "playlist",
+              "playlistId": "PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/eKJrXBCRuNQ/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:12:35.173Z",
+            "description": "",
+            "publishedAt": "2025-03-30T13:49:03Z",
+            "channelTitle": "Apna College",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              0,
+              7
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 4455,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "hi"
+          },
+          {
+            "focus": true,
+            "score": 56,
+            "title": "L.86 Diameter of Binary Tree",
+            "videoId": "aPyDPImR5UM",
+            "captions": false,
+            "coverage": 0.25,
+            "evidence": {
+              "tier": 0,
+              "spine": 14,
+              "coverage": 11.25,
+              "duration": 12,
+              "language": 10,
+              "freshness": 8.586466218808358,
+              "credibility": 0,
+              "educational": 0
+            },
+            "language": "Hindi",
+            "available": true,
+            "channelId": "UC1XBh-m27kkgwLAwu_SRJBg",
+            "discovery": {
+              "spine": "module",
+              "provider": "playlist",
+              "playlistId": "PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/aPyDPImR5UM/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:12:35.172Z",
+            "description": "",
+            "publishedAt": "2025-04-11T15:58:00Z",
+            "channelTitle": "Shradha Khapra",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              4,
+              7
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 1169,
+            "declaredLanguage": {
+              "agreed": 3,
+              "tagged": 3,
+              "playlistId": "PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt"
+            },
+            "languageConfirmed": true
+          },
+          {
+            "focus": true,
+            "score": 56,
+            "title": "Top View of a Binary Tree | DSA Series : L.87",
+            "videoId": "FGr-syrhvOA",
+            "captions": false,
+            "coverage": 0.25,
+            "evidence": {
+              "tier": 0,
+              "spine": 14,
+              "coverage": 11.25,
+              "duration": 12,
+              "language": 10,
+              "freshness": 8.595605881942861,
+              "credibility": 0,
+              "educational": 0
+            },
+            "language": "Hindi",
+            "available": true,
+            "channelId": "UC1XBh-m27kkgwLAwu_SRJBg",
+            "discovery": {
+              "spine": "module",
+              "provider": "playlist",
+              "playlistId": "PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/FGr-syrhvOA/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:12:35.169Z",
+            "description": "",
+            "publishedAt": "2025-04-15T16:06:31Z",
+            "channelTitle": "Shradha Khapra",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              5,
+              7
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 1179,
+            "declaredLanguage": {
+              "agreed": 3,
+              "tagged": 3,
+              "playlistId": "PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt"
+            },
+            "languageConfirmed": true
+          },
+          {
+            "focus": true,
+            "score": 56,
+            "title": "Lowest Common Ancestor in Binary Tree | DSA Series : L.89",
+            "videoId": "oX5D0uKOMck",
+            "captions": false,
+            "coverage": 0.25,
+            "evidence": {
+              "tier": 0,
+              "spine": 14,
+              "coverage": 11.25,
+              "duration": 12,
+              "language": 10,
+              "freshness": 8.613912512754457,
+              "credibility": 0,
+              "educational": 0
+            },
+            "language": "Hindi",
+            "available": true,
+            "channelId": "UC1XBh-m27kkgwLAwu_SRJBg",
+            "discovery": {
+              "spine": "module",
+              "provider": "playlist",
+              "playlistId": "PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/oX5D0uKOMck/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:12:35.174Z",
+            "description": "",
+            "publishedAt": "2025-04-23T16:40:47Z",
+            "channelTitle": "Shradha Khapra",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              6,
+              7
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 1100,
+            "declaredLanguage": {
+              "agreed": 3,
+              "tagged": 3,
+              "playlistId": "PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt"
+            },
+            "languageConfirmed": true
+          }
+        ]
+      },
+      "videos": [
+        {
+          "orderIndex": 1,
+          "youtubeVideoId": "7tzHzN_Ehus",
+          "title": "L.84 Height of a Binary Tree | Count of Nodes in a Binary Tree",
+          "durationSeconds": 1389,
+          "youtubeStatus": "active",
+          "metadata": {
+            "focus": true,
+            "score": 76,
+            "title": "L.84 Height of a Binary Tree | Count of Nodes in a Binary Tree",
+            "videoId": "7tzHzN_Ehus",
+            "captions": false,
+            "coverage": 0.375,
+            "evidence": {
+              "tier": 0,
+              "spine": 14,
+              "coverage": 16.875,
+              "duration": 12,
+              "language": 10,
+              "freshness": 8.575213858072225,
+              "credibility": 15,
+              "educational": 0
+            },
+            "language": "Hindi",
+            "available": true,
+            "channelId": "UCBwmMxybNva6P_5VmxjzwqA",
+            "discovery": {
+              "spine": "module",
+              "provider": "playlist",
+              "playlistId": "PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/7tzHzN_Ehus/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:12:35.167Z",
+            "description": "",
+            "publishedAt": "2025-04-06T17:36:03Z",
+            "channelTitle": "Apna College",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              0,
+              4,
+              7
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 1389,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "hi"
+          }
+        },
+        {
+          "orderIndex": 2,
+          "youtubeVideoId": "FGr-syrhvOA",
+          "title": "Top View of a Binary Tree | DSA Series : L.87",
+          "durationSeconds": 1179,
+          "youtubeStatus": "active",
+          "metadata": {
+            "focus": true,
+            "score": 56,
+            "title": "Top View of a Binary Tree | DSA Series : L.87",
+            "videoId": "FGr-syrhvOA",
+            "captions": false,
+            "coverage": 0.25,
+            "evidence": {
+              "tier": 0,
+              "spine": 14,
+              "coverage": 11.25,
+              "duration": 12,
+              "language": 10,
+              "freshness": 8.595605881942861,
+              "credibility": 0,
+              "educational": 0
+            },
+            "language": "Hindi",
+            "available": true,
+            "channelId": "UC1XBh-m27kkgwLAwu_SRJBg",
+            "discovery": {
+              "spine": "module",
+              "provider": "playlist",
+              "playlistId": "PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/FGr-syrhvOA/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:12:35.169Z",
+            "description": "",
+            "publishedAt": "2025-04-15T16:06:31Z",
+            "channelTitle": "Shradha Khapra",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              5,
+              7
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 1179,
+            "declaredLanguage": {
+              "agreed": 3,
+              "tagged": 3,
+              "playlistId": "PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt"
+            },
+            "languageConfirmed": true
+          }
+        }
+      ],
+      "fallbackSuggestions": [
+        {
+          "youtubeVideoId": "eKJrXBCRuNQ",
+          "title": "Binary Trees in Data Structures | Tree Traversal | DSA Placement Series",
+          "durationSeconds": 4455,
+          "language": "Hindi"
+        },
+        {
+          "youtubeVideoId": "aPyDPImR5UM",
+          "title": "L.86 Diameter of Binary Tree",
+          "durationSeconds": 1169,
+          "language": "Hindi"
+        },
+        {
+          "youtubeVideoId": "oX5D0uKOMck",
+          "title": "Lowest Common Ancestor in Binary Tree | DSA Series : L.89",
+          "durationSeconds": 1100,
+          "language": "Hindi"
+        }
+      ]
     },
     {
       "itemKey": "m04-i04-week-06-bst-heap-stl",
       "moduleOrder": 4,
       "itemOrder": 4,
       "title": "Week 06: BST, Heap & STL",
-      "sourcing": null,
-      "videos": [],
+      "sourcing": {
+        "reason": "Metadata estimate. Confirm teaching quality and coverage.",
+        "status": "selected",
+        "backups": [],
+        "coverage": {
+          "total": 8,
+          "matched": 4
+        },
+        "searched": 991,
+        "checkedAt": "2026-12-22T05:12:42.145Z",
+        "waterfall": "15d6000e853cc55a41538570b770713bce805aae374275f948bef0c0ee0e7064",
+        "candidates": [
+          {
+            "score": 71,
+            "title": "C++ STL Complete Tutorial | Standard Template Library - One Shot",
+            "videoId": "okhdtEk1iKk",
+            "captions": false,
+            "coverage": 0.25,
+            "evidence": {
+              "tier": 0,
+              "spine": 2,
+              "coverage": 11.25,
+              "duration": 9,
+              "language": 10,
+              "freshness": 8.180313115805173,
+              "credibility": 15,
+              "educational": 16
+            },
+            "language": "Hindi",
+            "available": true,
+            "channelId": "UCBwmMxybNva6P_5VmxjzwqA",
+            "discovery": {
+              "spine": "module",
+              "provider": "playlist",
+              "playlistId": "PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/okhdtEk1iKk/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:12:35.174Z",
+            "description": "",
+            "publishedAt": "2024-10-15T15:33:41Z",
+            "channelTitle": "Apna College",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              5,
+              6
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 5240,
+            "declaredLanguage": {
+              "agreed": 3,
+              "tagged": 3,
+              "playlistId": "PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt"
+            },
+            "languageConfirmed": true
+          },
+          {
+            "score": 65,
+            "title": "Vector In C++ STL | C++ Tutorials for Beginners #71",
+            "videoId": "wKDvMcJiEPM",
+            "captions": true,
+            "coverage": 0.125,
+            "evidence": {
+              "tier": 0,
+              "spine": 4,
+              "coverage": 5.625,
+              "duration": 12,
+              "language": 10,
+              "freshness": 4.7960027315659834,
+              "credibility": 15,
+              "educational": 14
+            },
+            "language": "Hindi",
+            "available": true,
+            "channelId": "UCeVMnSShP_Iviwkknt83cww",
+            "discovery": {
+              "provider": "playlist",
+              "playlistId": "PLu0W_9lII9agpFUAlPFe_VNSlXW5uE0YL"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/wKDvMcJiEPM/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:12:35.175Z",
+            "description": "",
+            "publishedAt": "2020-09-23T07:19:25Z",
+            "channelTitle": "CodeWithHarry",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              7
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 1505,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "hi"
+          },
+          {
+            "score": 65,
+            "title": "List In C++ STL | C++ Tutorials for Beginners #72",
+            "videoId": "OI4CXwpMBhE",
+            "captions": true,
+            "coverage": 0.125,
+            "evidence": {
+              "tier": 0,
+              "spine": 4,
+              "coverage": 5.625,
+              "duration": 12,
+              "language": 10,
+              "freshness": 4.805205189901429,
+              "credibility": 15,
+              "educational": 14
+            },
+            "language": "Hindi",
+            "available": true,
+            "channelId": "UCeVMnSShP_Iviwkknt83cww",
+            "discovery": {
+              "provider": "playlist",
+              "playlistId": "PLu0W_9lII9agpFUAlPFe_VNSlXW5uE0YL"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/OI4CXwpMBhE/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:12:35.170Z",
+            "description": "",
+            "publishedAt": "2020-09-27T08:07:34Z",
+            "channelTitle": "CodeWithHarry",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              7
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 1618,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "hi"
+          },
+          {
+            "score": 47,
+            "title": "Kth Smallest in BST | DSA Series : L.100",
+            "videoId": "Kq4BbvIhj44",
+            "captions": false,
+            "coverage": 0.125,
+            "evidence": {
+              "tier": 0,
+              "spine": 14,
+              "coverage": 5.625,
+              "duration": 9,
+              "language": 10,
+              "freshness": 8.730112371584024,
+              "credibility": 0,
+              "educational": 0
+            },
+            "language": "Hindi",
+            "available": true,
+            "channelId": "UC1XBh-m27kkgwLAwu_SRJBg",
+            "discovery": {
+              "spine": "module",
+              "provider": "playlist",
+              "playlistId": "PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/Kq4BbvIhj44/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:12:35.169Z",
+            "description": "",
+            "publishedAt": "2025-06-13T15:00:35Z",
+            "channelTitle": "Shradha Khapra",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              1
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 763,
+            "declaredLanguage": {
+              "agreed": 3,
+              "tagged": 3,
+              "playlistId": "PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt"
+            },
+            "languageConfirmed": true
+          },
+          {
+            "score": 43,
+            "title": "Heap Tree Bangla | Heapify | Max Heap | Min Heap | Insertion | Deletion| Data Structure",
+            "videoId": "Nj6iJIZfqjg",
+            "captions": false,
+            "coverage": 0.25,
+            "evidence": {
+              "tier": 0,
+              "spine": 0,
+              "coverage": 11.25,
+              "duration": 12,
+              "language": 10,
+              "freshness": 9.396085646114829,
+              "credibility": 0,
+              "educational": 0
+            },
+            "language": "Bangla",
+            "available": true,
+            "channelId": "UC2CeQ7U0YCqm9RxO-F_IVfw",
+            "discovery": {
+              "provider": "local"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/Nj6iJIZfqjg/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:12:41.972Z",
+            "description": "",
+            "publishedAt": "2026-04-01T12:30:57Z",
+            "channelTitle": "COMPUTER SCIENCE WITH BHASKAR SIR",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              3,
+              4
+            ],
+            "defaultLanguage": "en-IN",
+            "durationSeconds": 2318,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "bn"
+          }
+        ]
+      },
+      "videos": [
+        {
+          "orderIndex": 1,
+          "youtubeVideoId": "Nj6iJIZfqjg",
+          "title": "Heap Tree Bangla | Heapify | Max Heap | Min Heap | Insertion | Deletion| Data Structure",
+          "durationSeconds": 2318,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 43,
+            "title": "Heap Tree Bangla | Heapify | Max Heap | Min Heap | Insertion | Deletion| Data Structure",
+            "videoId": "Nj6iJIZfqjg",
+            "captions": false,
+            "coverage": 0.25,
+            "evidence": {
+              "tier": 0,
+              "spine": 0,
+              "coverage": 11.25,
+              "duration": 12,
+              "language": 10,
+              "freshness": 9.396085646114829,
+              "credibility": 0,
+              "educational": 0
+            },
+            "language": "Bangla",
+            "available": true,
+            "channelId": "UC2CeQ7U0YCqm9RxO-F_IVfw",
+            "discovery": {
+              "provider": "local"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/Nj6iJIZfqjg/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:12:41.972Z",
+            "description": "",
+            "publishedAt": "2026-04-01T12:30:57Z",
+            "channelTitle": "COMPUTER SCIENCE WITH BHASKAR SIR",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              3,
+              4
+            ],
+            "defaultLanguage": "en-IN",
+            "durationSeconds": 2318,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "bn"
+          }
+        },
+        {
+          "orderIndex": 2,
+          "youtubeVideoId": "okhdtEk1iKk",
+          "title": "C++ STL Complete Tutorial | Standard Template Library - One Shot",
+          "durationSeconds": 5240,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 71,
+            "title": "C++ STL Complete Tutorial | Standard Template Library - One Shot",
+            "videoId": "okhdtEk1iKk",
+            "captions": false,
+            "coverage": 0.25,
+            "evidence": {
+              "tier": 0,
+              "spine": 2,
+              "coverage": 11.25,
+              "duration": 9,
+              "language": 10,
+              "freshness": 8.180313115805173,
+              "credibility": 15,
+              "educational": 16
+            },
+            "language": "Hindi",
+            "available": true,
+            "channelId": "UCBwmMxybNva6P_5VmxjzwqA",
+            "discovery": {
+              "spine": "module",
+              "provider": "playlist",
+              "playlistId": "PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/okhdtEk1iKk/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:12:35.174Z",
+            "description": "",
+            "publishedAt": "2024-10-15T15:33:41Z",
+            "channelTitle": "Apna College",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              5,
+              6
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 5240,
+            "declaredLanguage": {
+              "agreed": 3,
+              "tagged": 3,
+              "playlistId": "PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt"
+            },
+            "languageConfirmed": true
+          }
+        }
+      ],
       "fallbackSuggestions": []
     },
     {
@@ -123,8 +4129,265 @@
       "moduleOrder": 5,
       "itemOrder": 1,
       "title": "Week 01: Graph Representation & Traversal",
-      "sourcing": null,
-      "videos": [],
+      "sourcing": {
+        "reason": "Metadata estimate. Confirm teaching quality and coverage.",
+        "status": "selected",
+        "backups": [],
+        "coverage": {
+          "total": 8,
+          "matched": 3
+        },
+        "searched": 136,
+        "checkedAt": "2026-12-22T05:12:42.855Z",
+        "waterfall": "fd5350a4818ef330c9be09c78233fe47d4a033ed63202e40da01b84f34b69cb7",
+        "candidates": [
+          {
+            "focus": true,
+            "score": 56,
+            "title": "Detect a Cycle in Undirected Graph using BFS | Data Structure & Algorithms",
+            "videoId": "MIjOkApZ39g",
+            "captions": false,
+            "coverage": 0.25,
+            "evidence": {
+              "tier": 0,
+              "spine": 14,
+              "coverage": 11.25,
+              "duration": 12,
+              "language": 10,
+              "freshness": 8.930770299362647,
+              "credibility": 0,
+              "educational": 0
+            },
+            "language": "Hindi",
+            "available": true,
+            "channelId": "UC1XBh-m27kkgwLAwu_SRJBg",
+            "discovery": {
+              "spine": "module",
+              "provider": "playlist",
+              "playlistId": "PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/MIjOkApZ39g/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:12:35.169Z",
+            "description": "",
+            "publishedAt": "2025-09-09T13:46:15Z",
+            "channelTitle": "Shradha Khapra",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              0,
+              2
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 1103,
+            "declaredLanguage": {
+              "agreed": 3,
+              "tagged": 3,
+              "playlistId": "PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt"
+            },
+            "languageConfirmed": true
+          },
+          {
+            "focus": true,
+            "score": 53,
+            "title": "DFS Traversal in Graphs | Data Structure & Algorithms",
+            "videoId": "3czYbhac160",
+            "captions": false,
+            "coverage": 0.25,
+            "evidence": {
+              "tier": 0,
+              "spine": 14,
+              "coverage": 11.25,
+              "duration": 9,
+              "language": 10,
+              "freshness": 8.901084581817587,
+              "credibility": 0,
+              "educational": 0
+            },
+            "language": "Hindi",
+            "available": true,
+            "channelId": "UC1XBh-m27kkgwLAwu_SRJBg",
+            "discovery": {
+              "spine": "module",
+              "provider": "playlist",
+              "playlistId": "PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/3czYbhac160/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:12:35.167Z",
+            "description": "",
+            "publishedAt": "2025-08-27T13:30:03Z",
+            "channelTitle": "Shradha Khapra",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              2,
+              3
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 843,
+            "declaredLanguage": {
+              "agreed": 3,
+              "tagged": 3,
+              "playlistId": "PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt"
+            },
+            "languageConfirmed": true
+          },
+          {
+            "focus": true,
+            "score": 51,
+            "title": "BFS Traversal in Graphs | Data Structure & Algorithms",
+            "videoId": "scQITTLgFJo",
+            "captions": false,
+            "coverage": 0.125,
+            "evidence": {
+              "tier": 0,
+              "spine": 14,
+              "coverage": 5.625,
+              "duration": 12,
+              "language": 10,
+              "freshness": 8.885209853305279,
+              "credibility": 0,
+              "educational": 0
+            },
+            "language": "Hindi",
+            "available": true,
+            "channelId": "UC1XBh-m27kkgwLAwu_SRJBg",
+            "discovery": {
+              "spine": "module",
+              "provider": "playlist",
+              "playlistId": "PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/scQITTLgFJo/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:12:35.174Z",
+            "description": "",
+            "publishedAt": "2025-08-20T14:30:41Z",
+            "channelTitle": "Shradha Khapra",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              2
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 1111,
+            "declaredLanguage": {
+              "agreed": 3,
+              "tagged": 3,
+              "playlistId": "PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt"
+            },
+            "languageConfirmed": true
+          }
+        ]
+      },
+      "videos": [
+        {
+          "orderIndex": 1,
+          "youtubeVideoId": "MIjOkApZ39g",
+          "title": "Detect a Cycle in Undirected Graph using BFS | Data Structure & Algorithms",
+          "durationSeconds": 1103,
+          "youtubeStatus": "active",
+          "metadata": {
+            "focus": true,
+            "score": 56,
+            "title": "Detect a Cycle in Undirected Graph using BFS | Data Structure & Algorithms",
+            "videoId": "MIjOkApZ39g",
+            "captions": false,
+            "coverage": 0.25,
+            "evidence": {
+              "tier": 0,
+              "spine": 14,
+              "coverage": 11.25,
+              "duration": 12,
+              "language": 10,
+              "freshness": 8.930770299362647,
+              "credibility": 0,
+              "educational": 0
+            },
+            "language": "Hindi",
+            "available": true,
+            "channelId": "UC1XBh-m27kkgwLAwu_SRJBg",
+            "discovery": {
+              "spine": "module",
+              "provider": "playlist",
+              "playlistId": "PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/MIjOkApZ39g/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:12:35.169Z",
+            "description": "",
+            "publishedAt": "2025-09-09T13:46:15Z",
+            "channelTitle": "Shradha Khapra",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              0,
+              2
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 1103,
+            "declaredLanguage": {
+              "agreed": 3,
+              "tagged": 3,
+              "playlistId": "PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt"
+            },
+            "languageConfirmed": true
+          }
+        },
+        {
+          "orderIndex": 2,
+          "youtubeVideoId": "3czYbhac160",
+          "title": "DFS Traversal in Graphs | Data Structure & Algorithms",
+          "durationSeconds": 843,
+          "youtubeStatus": "active",
+          "metadata": {
+            "focus": true,
+            "score": 53,
+            "title": "DFS Traversal in Graphs | Data Structure & Algorithms",
+            "videoId": "3czYbhac160",
+            "captions": false,
+            "coverage": 0.25,
+            "evidence": {
+              "tier": 0,
+              "spine": 14,
+              "coverage": 11.25,
+              "duration": 9,
+              "language": 10,
+              "freshness": 8.901084581817587,
+              "credibility": 0,
+              "educational": 0
+            },
+            "language": "Hindi",
+            "available": true,
+            "channelId": "UC1XBh-m27kkgwLAwu_SRJBg",
+            "discovery": {
+              "spine": "module",
+              "provider": "playlist",
+              "playlistId": "PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/3czYbhac160/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:12:35.167Z",
+            "description": "",
+            "publishedAt": "2025-08-27T13:30:03Z",
+            "channelTitle": "Shradha Khapra",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              2,
+              3
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 843,
+            "declaredLanguage": {
+              "agreed": 3,
+              "tagged": 3,
+              "playlistId": "PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt"
+            },
+            "languageConfirmed": true
+          }
+        }
+      ],
       "fallbackSuggestions": []
     },
     {
@@ -132,26 +4395,1147 @@
       "moduleOrder": 5,
       "itemOrder": 3,
       "title": "Week 02: Cycle Detection & Dijkstra",
-      "sourcing": null,
-      "videos": [],
-      "fallbackSuggestions": []
+      "sourcing": {
+        "reason": "Metadata estimate. Confirm teaching quality and coverage.",
+        "status": "selected",
+        "backups": [
+          {
+            "focus": true,
+            "score": 62,
+            "title": "Bellman Ford Algorithm - Single Source Shortest Path - Dynamic Programming",
+            "videoId": "3rFHlbJ7qKc",
+            "captions": false,
+            "coverage": 0.25,
+            "evidence": {
+              "tier": 0,
+              "spine": 14,
+              "coverage": 11.25,
+              "duration": 12,
+              "language": 10,
+              "freshness": 9.140789358796825,
+              "credibility": 0,
+              "educational": 6
+            },
+            "language": "Hindi",
+            "available": true,
+            "channelId": "UC1XBh-m27kkgwLAwu_SRJBg",
+            "discovery": {
+              "spine": "module",
+              "provider": "playlist",
+              "playlistId": "PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/3rFHlbJ7qKc/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:12:35.167Z",
+            "description": "",
+            "publishedAt": "2025-12-10T15:00:12Z",
+            "channelTitle": "Shradha Khapra",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              4,
+              7
+            ],
+            "youtubeVideoId": "3rFHlbJ7qKc",
+            "defaultLanguage": "en",
+            "durationSeconds": 1418,
+            "declaredLanguage": {
+              "agreed": 3,
+              "tagged": 3,
+              "playlistId": "PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt"
+            },
+            "languageConfirmed": true
+          },
+          {
+            "focus": true,
+            "score": 57,
+            "title": "Floyd Warshall Algorithm | All Pairs Shortest Path in Graph",
+            "videoId": "iZBXd-vjHUA",
+            "captions": false,
+            "coverage": 0.25,
+            "evidence": {
+              "tier": 0,
+              "spine": 14,
+              "coverage": 11.25,
+              "duration": 12,
+              "language": 10,
+              "freshness": 9.54226628772995,
+              "credibility": 0,
+              "educational": 0
+            },
+            "language": "Hindi",
+            "available": true,
+            "channelId": "UC1XBh-m27kkgwLAwu_SRJBg",
+            "discovery": {
+              "spine": "module",
+              "provider": "playlist",
+              "playlistId": "PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/iZBXd-vjHUA/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:12:35.173Z",
+            "description": "",
+            "publishedAt": "2026-06-04T14:13:10Z",
+            "channelTitle": "Shradha Khapra",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              4,
+              7
+            ],
+            "youtubeVideoId": "iZBXd-vjHUA",
+            "defaultLanguage": "en",
+            "durationSeconds": 1656,
+            "declaredLanguage": {
+              "agreed": 3,
+              "tagged": 3,
+              "playlistId": "PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt"
+            },
+            "languageConfirmed": true
+          },
+          {
+            "focus": true,
+            "score": 44,
+            "title": "Detect a Cycle in Undirected Graph using DFS | Data Structure & Algorithms",
+            "videoId": "OZClCpPQDR4",
+            "captions": false,
+            "coverage": 0.25,
+            "evidence": {
+              "tier": 0,
+              "spine": 2,
+              "coverage": 11.25,
+              "duration": 12,
+              "language": 10,
+              "freshness": 8.92875092225539,
+              "credibility": 0,
+              "educational": 0
+            },
+            "language": "Hindi",
+            "available": true,
+            "channelId": "UC1XBh-m27kkgwLAwu_SRJBg",
+            "discovery": {
+              "spine": "module",
+              "provider": "playlist",
+              "playlistId": "PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/OZClCpPQDR4/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:12:35.170Z",
+            "description": "",
+            "publishedAt": "2025-09-08T16:31:43Z",
+            "channelTitle": "Shradha Khapra",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              0,
+              1
+            ],
+            "youtubeVideoId": "OZClCpPQDR4",
+            "defaultLanguage": "en",
+            "durationSeconds": 1185,
+            "declaredLanguage": {
+              "agreed": 3,
+              "tagged": 3,
+              "playlistId": "PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt"
+            },
+            "languageConfirmed": true
+          }
+        ],
+        "coverage": {
+          "total": 8,
+          "matched": 5
+        },
+        "searched": 134,
+        "checkedAt": "2026-12-22T05:12:42.884Z",
+        "waterfall": "93e3cfd971f0b057db9d0fe7d0f6edd3a12155387a5f5764dc3ca3863955eaae",
+        "candidates": [
+          {
+            "focus": true,
+            "score": 68,
+            "title": "Dijkstra's Algorithm - Single Source Shortest Path - Greedy Method",
+            "videoId": "8gYBHjtjWBI",
+            "captions": false,
+            "coverage": 0.375,
+            "evidence": {
+              "tier": 0,
+              "spine": 14,
+              "coverage": 16.875,
+              "duration": 12,
+              "language": 10,
+              "freshness": 9.138467783883016,
+              "credibility": 0,
+              "educational": 6
+            },
+            "language": "Hindi",
+            "available": true,
+            "channelId": "UC1XBh-m27kkgwLAwu_SRJBg",
+            "discovery": {
+              "spine": "module",
+              "provider": "playlist",
+              "playlistId": "PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/8gYBHjtjWBI/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:12:35.167Z",
+            "description": "",
+            "publishedAt": "2025-12-09T14:34:56Z",
+            "channelTitle": "Shradha Khapra",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              3,
+              4,
+              7
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 2120,
+            "declaredLanguage": {
+              "agreed": 3,
+              "tagged": 3,
+              "playlistId": "PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt"
+            },
+            "languageConfirmed": true
+          },
+          {
+            "focus": true,
+            "score": 66,
+            "title": "Detect a Cycle in Directed Graph using DFS | Lecture 116",
+            "videoId": "AcppN5XFt24",
+            "captions": false,
+            "coverage": 0.25,
+            "evidence": {
+              "tier": 0,
+              "spine": 14,
+              "coverage": 11.25,
+              "duration": 12,
+              "language": 10,
+              "freshness": 8.976594310218985,
+              "credibility": 0,
+              "educational": 10
+            },
+            "language": "Hindi",
+            "available": true,
+            "channelId": "UC1XBh-m27kkgwLAwu_SRJBg",
+            "discovery": {
+              "spine": "module",
+              "provider": "playlist",
+              "playlistId": "PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/AcppN5XFt24/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:12:35.168Z",
+            "description": "",
+            "publishedAt": "2025-09-29T15:48:10Z",
+            "channelTitle": "Shradha Khapra",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              0,
+              1
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 959,
+            "declaredLanguage": {
+              "agreed": 3,
+              "tagged": 3,
+              "playlistId": "PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt"
+            },
+            "languageConfirmed": true
+          },
+          {
+            "focus": true,
+            "score": 62,
+            "title": "Bellman Ford Algorithm - Single Source Shortest Path - Dynamic Programming",
+            "videoId": "3rFHlbJ7qKc",
+            "captions": false,
+            "coverage": 0.25,
+            "evidence": {
+              "tier": 0,
+              "spine": 14,
+              "coverage": 11.25,
+              "duration": 12,
+              "language": 10,
+              "freshness": 9.140789358796825,
+              "credibility": 0,
+              "educational": 6
+            },
+            "language": "Hindi",
+            "available": true,
+            "channelId": "UC1XBh-m27kkgwLAwu_SRJBg",
+            "discovery": {
+              "spine": "module",
+              "provider": "playlist",
+              "playlistId": "PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/3rFHlbJ7qKc/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:12:35.167Z",
+            "description": "",
+            "publishedAt": "2025-12-10T15:00:12Z",
+            "channelTitle": "Shradha Khapra",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              4,
+              7
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 1418,
+            "declaredLanguage": {
+              "agreed": 3,
+              "tagged": 3,
+              "playlistId": "PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt"
+            },
+            "languageConfirmed": true
+          },
+          {
+            "focus": true,
+            "score": 57,
+            "title": "Floyd Warshall Algorithm | All Pairs Shortest Path in Graph",
+            "videoId": "iZBXd-vjHUA",
+            "captions": false,
+            "coverage": 0.25,
+            "evidence": {
+              "tier": 0,
+              "spine": 14,
+              "coverage": 11.25,
+              "duration": 12,
+              "language": 10,
+              "freshness": 9.54226628772995,
+              "credibility": 0,
+              "educational": 0
+            },
+            "language": "Hindi",
+            "available": true,
+            "channelId": "UC1XBh-m27kkgwLAwu_SRJBg",
+            "discovery": {
+              "spine": "module",
+              "provider": "playlist",
+              "playlistId": "PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/iZBXd-vjHUA/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:12:35.173Z",
+            "description": "",
+            "publishedAt": "2026-06-04T14:13:10Z",
+            "channelTitle": "Shradha Khapra",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              4,
+              7
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 1656,
+            "declaredLanguage": {
+              "agreed": 3,
+              "tagged": 3,
+              "playlistId": "PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt"
+            },
+            "languageConfirmed": true
+          },
+          {
+            "focus": true,
+            "score": 44,
+            "title": "Detect a Cycle in Undirected Graph using DFS | Data Structure & Algorithms",
+            "videoId": "OZClCpPQDR4",
+            "captions": false,
+            "coverage": 0.25,
+            "evidence": {
+              "tier": 0,
+              "spine": 2,
+              "coverage": 11.25,
+              "duration": 12,
+              "language": 10,
+              "freshness": 8.92875092225539,
+              "credibility": 0,
+              "educational": 0
+            },
+            "language": "Hindi",
+            "available": true,
+            "channelId": "UC1XBh-m27kkgwLAwu_SRJBg",
+            "discovery": {
+              "spine": "module",
+              "provider": "playlist",
+              "playlistId": "PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/OZClCpPQDR4/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:12:35.170Z",
+            "description": "",
+            "publishedAt": "2025-09-08T16:31:43Z",
+            "channelTitle": "Shradha Khapra",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              0,
+              1
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 1185,
+            "declaredLanguage": {
+              "agreed": 3,
+              "tagged": 3,
+              "playlistId": "PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt"
+            },
+            "languageConfirmed": true
+          }
+        ]
+      },
+      "videos": [
+        {
+          "orderIndex": 1,
+          "youtubeVideoId": "AcppN5XFt24",
+          "title": "Detect a Cycle in Directed Graph using DFS | Lecture 116",
+          "durationSeconds": 959,
+          "youtubeStatus": "active",
+          "metadata": {
+            "focus": true,
+            "score": 66,
+            "title": "Detect a Cycle in Directed Graph using DFS | Lecture 116",
+            "videoId": "AcppN5XFt24",
+            "captions": false,
+            "coverage": 0.25,
+            "evidence": {
+              "tier": 0,
+              "spine": 14,
+              "coverage": 11.25,
+              "duration": 12,
+              "language": 10,
+              "freshness": 8.976594310218985,
+              "credibility": 0,
+              "educational": 10
+            },
+            "language": "Hindi",
+            "available": true,
+            "channelId": "UC1XBh-m27kkgwLAwu_SRJBg",
+            "discovery": {
+              "spine": "module",
+              "provider": "playlist",
+              "playlistId": "PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/AcppN5XFt24/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:12:35.168Z",
+            "description": "",
+            "publishedAt": "2025-09-29T15:48:10Z",
+            "channelTitle": "Shradha Khapra",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              0,
+              1
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 959,
+            "declaredLanguage": {
+              "agreed": 3,
+              "tagged": 3,
+              "playlistId": "PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt"
+            },
+            "languageConfirmed": true
+          }
+        },
+        {
+          "orderIndex": 2,
+          "youtubeVideoId": "8gYBHjtjWBI",
+          "title": "Dijkstra's Algorithm - Single Source Shortest Path - Greedy Method",
+          "durationSeconds": 2120,
+          "youtubeStatus": "active",
+          "metadata": {
+            "focus": true,
+            "score": 68,
+            "title": "Dijkstra's Algorithm - Single Source Shortest Path - Greedy Method",
+            "videoId": "8gYBHjtjWBI",
+            "captions": false,
+            "coverage": 0.375,
+            "evidence": {
+              "tier": 0,
+              "spine": 14,
+              "coverage": 16.875,
+              "duration": 12,
+              "language": 10,
+              "freshness": 9.138467783883016,
+              "credibility": 0,
+              "educational": 6
+            },
+            "language": "Hindi",
+            "available": true,
+            "channelId": "UC1XBh-m27kkgwLAwu_SRJBg",
+            "discovery": {
+              "spine": "module",
+              "provider": "playlist",
+              "playlistId": "PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/8gYBHjtjWBI/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:12:35.167Z",
+            "description": "",
+            "publishedAt": "2025-12-09T14:34:56Z",
+            "channelTitle": "Shradha Khapra",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              3,
+              4,
+              7
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 2120,
+            "declaredLanguage": {
+              "agreed": 3,
+              "tagged": 3,
+              "playlistId": "PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt"
+            },
+            "languageConfirmed": true
+          }
+        }
+      ],
+      "fallbackSuggestions": [
+        {
+          "youtubeVideoId": "3rFHlbJ7qKc",
+          "title": "Bellman Ford Algorithm - Single Source Shortest Path - Dynamic Programming",
+          "durationSeconds": 1418,
+          "language": "Hindi"
+        },
+        {
+          "youtubeVideoId": "iZBXd-vjHUA",
+          "title": "Floyd Warshall Algorithm | All Pairs Shortest Path in Graph",
+          "durationSeconds": 1656,
+          "language": "Hindi"
+        },
+        {
+          "youtubeVideoId": "OZClCpPQDR4",
+          "title": "Detect a Cycle in Undirected Graph using DFS | Data Structure & Algorithms",
+          "durationSeconds": 1185,
+          "language": "Hindi"
+        }
+      ]
     },
     {
       "itemKey": "m05-i04-week-03-bellman-ford-floyd-warshall-algorithm-dsu",
       "moduleOrder": 5,
       "itemOrder": 4,
       "title": "Week 03: Bellman-Ford, Floyd-Warshall Algorithm & DSU",
-      "sourcing": null,
-      "videos": [],
-      "fallbackSuggestions": []
+      "sourcing": {
+        "reason": "Metadata estimate. Confirm teaching quality and coverage.",
+        "status": "selected",
+        "backups": [
+          {
+            "focus": true,
+            "score": 62,
+            "title": "Floyd Warshall Algorithm | All Pairs Shortest Path in Graph",
+            "videoId": "iZBXd-vjHUA",
+            "captions": false,
+            "coverage": 0.375,
+            "evidence": {
+              "tier": 0,
+              "spine": 14,
+              "coverage": 16.875,
+              "duration": 12,
+              "language": 10,
+              "freshness": 9.54226628691134,
+              "credibility": 0,
+              "educational": 0
+            },
+            "language": "Hindi",
+            "available": true,
+            "channelId": "UC1XBh-m27kkgwLAwu_SRJBg",
+            "discovery": {
+              "spine": "module",
+              "provider": "playlist",
+              "playlistId": "PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/iZBXd-vjHUA/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:12:35.173Z",
+            "description": "",
+            "publishedAt": "2026-06-04T14:13:10Z",
+            "channelTitle": "Shradha Khapra",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              1,
+              2,
+              7
+            ],
+            "youtubeVideoId": "iZBXd-vjHUA",
+            "defaultLanguage": "en",
+            "durationSeconds": 1656,
+            "declaredLanguage": {
+              "agreed": 3,
+              "tagged": 3,
+              "playlistId": "PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt"
+            },
+            "languageConfirmed": true
+          }
+        ],
+        "coverage": {
+          "total": 8,
+          "matched": 5
+        },
+        "searched": 132,
+        "checkedAt": "2026-12-22T05:12:42.918Z",
+        "waterfall": "b22d32c73093593af52947ef77cc21317cfa3270aca10c318a867682cc9b2eb3",
+        "candidates": [
+          {
+            "focus": true,
+            "score": 68,
+            "title": "Bellman Ford Algorithm - Single Source Shortest Path - Dynamic Programming",
+            "videoId": "3rFHlbJ7qKc",
+            "captions": false,
+            "coverage": 0.375,
+            "evidence": {
+              "tier": 0,
+              "spine": 14,
+              "coverage": 16.875,
+              "duration": 12,
+              "language": 10,
+              "freshness": 9.140789357978216,
+              "credibility": 0,
+              "educational": 6
+            },
+            "language": "Hindi",
+            "available": true,
+            "channelId": "UC1XBh-m27kkgwLAwu_SRJBg",
+            "discovery": {
+              "spine": "module",
+              "provider": "playlist",
+              "playlistId": "PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/3rFHlbJ7qKc/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:12:35.167Z",
+            "description": "",
+            "publishedAt": "2025-12-10T15:00:12Z",
+            "channelTitle": "Shradha Khapra",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              0,
+              1,
+              7
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 1418,
+            "declaredLanguage": {
+              "agreed": 3,
+              "tagged": 3,
+              "playlistId": "PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt"
+            },
+            "languageConfirmed": true
+          },
+          {
+            "focus": true,
+            "score": 63,
+            "title": "Disjoint Set Union | With Rank/Size & Path Compression | Union Find",
+            "videoId": "nnrjWxWMo3E",
+            "captions": false,
+            "coverage": 0.25,
+            "evidence": {
+              "tier": 0,
+              "spine": 14,
+              "coverage": 11.25,
+              "duration": 12,
+              "language": 10,
+              "freshness": 9.460165593787233,
+              "credibility": 0,
+              "educational": 6
+            },
+            "language": "Hindi",
+            "available": true,
+            "channelId": "UC1XBh-m27kkgwLAwu_SRJBg",
+            "discovery": {
+              "spine": "module",
+              "provider": "playlist",
+              "playlistId": "PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/nnrjWxWMo3E/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:12:35.174Z",
+            "description": "",
+            "publishedAt": "2026-04-29T14:35:09Z",
+            "channelTitle": "Shradha Khapra",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              3,
+              4
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 2044,
+            "declaredLanguage": {
+              "agreed": 3,
+              "tagged": 3,
+              "playlistId": "PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt"
+            },
+            "languageConfirmed": true
+          },
+          {
+            "focus": true,
+            "score": 62,
+            "title": "Floyd Warshall Algorithm | All Pairs Shortest Path in Graph",
+            "videoId": "iZBXd-vjHUA",
+            "captions": false,
+            "coverage": 0.375,
+            "evidence": {
+              "tier": 0,
+              "spine": 14,
+              "coverage": 16.875,
+              "duration": 12,
+              "language": 10,
+              "freshness": 9.54226628691134,
+              "credibility": 0,
+              "educational": 0
+            },
+            "language": "Hindi",
+            "available": true,
+            "channelId": "UC1XBh-m27kkgwLAwu_SRJBg",
+            "discovery": {
+              "spine": "module",
+              "provider": "playlist",
+              "playlistId": "PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/iZBXd-vjHUA/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:12:35.173Z",
+            "description": "",
+            "publishedAt": "2026-06-04T14:13:10Z",
+            "channelTitle": "Shradha Khapra",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              1,
+              2,
+              7
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 1656,
+            "declaredLanguage": {
+              "agreed": 3,
+              "tagged": 3,
+              "playlistId": "PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt"
+            },
+            "languageConfirmed": true
+          }
+        ]
+      },
+      "videos": [
+        {
+          "orderIndex": 1,
+          "youtubeVideoId": "3rFHlbJ7qKc",
+          "title": "Bellman Ford Algorithm - Single Source Shortest Path - Dynamic Programming",
+          "durationSeconds": 1418,
+          "youtubeStatus": "active",
+          "metadata": {
+            "focus": true,
+            "score": 68,
+            "title": "Bellman Ford Algorithm - Single Source Shortest Path - Dynamic Programming",
+            "videoId": "3rFHlbJ7qKc",
+            "captions": false,
+            "coverage": 0.375,
+            "evidence": {
+              "tier": 0,
+              "spine": 14,
+              "coverage": 16.875,
+              "duration": 12,
+              "language": 10,
+              "freshness": 9.140789357978216,
+              "credibility": 0,
+              "educational": 6
+            },
+            "language": "Hindi",
+            "available": true,
+            "channelId": "UC1XBh-m27kkgwLAwu_SRJBg",
+            "discovery": {
+              "spine": "module",
+              "provider": "playlist",
+              "playlistId": "PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/3rFHlbJ7qKc/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:12:35.167Z",
+            "description": "",
+            "publishedAt": "2025-12-10T15:00:12Z",
+            "channelTitle": "Shradha Khapra",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              0,
+              1,
+              7
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 1418,
+            "declaredLanguage": {
+              "agreed": 3,
+              "tagged": 3,
+              "playlistId": "PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt"
+            },
+            "languageConfirmed": true
+          }
+        },
+        {
+          "orderIndex": 2,
+          "youtubeVideoId": "nnrjWxWMo3E",
+          "title": "Disjoint Set Union | With Rank/Size & Path Compression | Union Find",
+          "durationSeconds": 2044,
+          "youtubeStatus": "active",
+          "metadata": {
+            "focus": true,
+            "score": 63,
+            "title": "Disjoint Set Union | With Rank/Size & Path Compression | Union Find",
+            "videoId": "nnrjWxWMo3E",
+            "captions": false,
+            "coverage": 0.25,
+            "evidence": {
+              "tier": 0,
+              "spine": 14,
+              "coverage": 11.25,
+              "duration": 12,
+              "language": 10,
+              "freshness": 9.460165593787233,
+              "credibility": 0,
+              "educational": 6
+            },
+            "language": "Hindi",
+            "available": true,
+            "channelId": "UC1XBh-m27kkgwLAwu_SRJBg",
+            "discovery": {
+              "spine": "module",
+              "provider": "playlist",
+              "playlistId": "PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/nnrjWxWMo3E/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:12:35.174Z",
+            "description": "",
+            "publishedAt": "2026-04-29T14:35:09Z",
+            "channelTitle": "Shradha Khapra",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              3,
+              4
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 2044,
+            "declaredLanguage": {
+              "agreed": 3,
+              "tagged": 3,
+              "playlistId": "PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt"
+            },
+            "languageConfirmed": true
+          }
+        }
+      ],
+      "fallbackSuggestions": [
+        {
+          "youtubeVideoId": "iZBXd-vjHUA",
+          "title": "Floyd Warshall Algorithm | All Pairs Shortest Path in Graph",
+          "durationSeconds": 1656,
+          "language": "Hindi"
+        }
+      ]
     },
     {
       "itemKey": "m05-i06-week-04-dynamic-programming-0-1-knapsack",
       "moduleOrder": 5,
       "itemOrder": 6,
       "title": "Week 04: Dynamic Programming, 0-1 Knapsack",
-      "sourcing": null,
-      "videos": [],
+      "sourcing": {
+        "reason": "Metadata estimate. Confirm teaching quality and coverage.",
+        "status": "selected",
+        "backups": [],
+        "coverage": {
+          "total": 8,
+          "matched": 1
+        },
+        "searched": 130,
+        "checkedAt": "2026-12-22T05:12:42.940Z",
+        "waterfall": "fd5cc97680784a7d3df391f54a614bf8c153151bd6a0583e1fb5f2764f5a3d93",
+        "candidates": [
+          {
+            "focus": true,
+            "score": 51,
+            "title": "DP 2. Climbing Stairs | 1D Dynamic Programming",
+            "videoId": "3GzA0mz6wp0",
+            "captions": false,
+            "coverage": 0.125,
+            "evidence": {
+              "tier": 0,
+              "spine": 14,
+              "coverage": 5.625,
+              "duration": 12,
+              "language": 10,
+              "freshness": 9.62674226562434,
+              "credibility": 0,
+              "educational": 0
+            },
+            "language": "Hindi",
+            "available": true,
+            "channelId": "UC1XBh-m27kkgwLAwu_SRJBg",
+            "discovery": {
+              "spine": "module",
+              "provider": "playlist",
+              "playlistId": "PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/3GzA0mz6wp0/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:12:35.167Z",
+            "description": "",
+            "publishedAt": "2026-07-11T14:50:21Z",
+            "channelTitle": "Shradha Khapra",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              2
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 1586,
+            "declaredLanguage": {
+              "agreed": 3,
+              "tagged": 3,
+              "playlistId": "PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt"
+            },
+            "languageConfirmed": true
+          },
+          {
+            "focus": true,
+            "score": 51,
+            "title": "DP 3. House Robber | 1D Dynamic Programming",
+            "videoId": "BRmLlJA6ncI",
+            "captions": false,
+            "coverage": 0.125,
+            "evidence": {
+              "tier": 0,
+              "spine": 14,
+              "coverage": 5.625,
+              "duration": 12,
+              "language": 10,
+              "freshness": 9.63108398256944,
+              "credibility": 0,
+              "educational": 0
+            },
+            "language": "Hindi",
+            "available": true,
+            "channelId": "UC1XBh-m27kkgwLAwu_SRJBg",
+            "discovery": {
+              "spine": "module",
+              "provider": "playlist",
+              "playlistId": "PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/BRmLlJA6ncI/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:12:35.168Z",
+            "description": "",
+            "publishedAt": "2026-07-13T12:30:38Z",
+            "channelTitle": "Shradha Khapra",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              2
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 1543,
+            "declaredLanguage": {
+              "agreed": 3,
+              "tagged": 3,
+              "playlistId": "PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt"
+            },
+            "languageConfirmed": true
+          },
+          {
+            "focus": true,
+            "score": 51,
+            "title": "DP 4. House Robber II | 1D Dynamic Programming",
+            "videoId": "hSMJj9AdNBo",
+            "captions": false,
+            "coverage": 0.125,
+            "evidence": {
+              "tier": 0,
+              "spine": 14,
+              "coverage": 5.625,
+              "duration": 12,
+              "language": 10,
+              "freshness": 9.633365340018464,
+              "credibility": 0,
+              "educational": 0
+            },
+            "language": "Hindi",
+            "available": true,
+            "channelId": "UC1XBh-m27kkgwLAwu_SRJBg",
+            "discovery": {
+              "spine": "module",
+              "provider": "playlist",
+              "playlistId": "PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/hSMJj9AdNBo/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:12:35.173Z",
+            "description": "",
+            "publishedAt": "2026-07-14T12:30:31Z",
+            "channelTitle": "Shradha Khapra",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              2
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 1350,
+            "declaredLanguage": {
+              "agreed": 3,
+              "tagged": 3,
+              "playlistId": "PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt"
+            },
+            "languageConfirmed": true
+          },
+          {
+            "focus": true,
+            "score": 51,
+            "title": "DP 5. Frog Jump | 1D Dynamic Programming",
+            "videoId": "AKqlgskrZwI",
+            "captions": false,
+            "coverage": 0.125,
+            "evidence": {
+              "tier": 0,
+              "spine": 14,
+              "coverage": 5.625,
+              "duration": 12,
+              "language": 10,
+              "freshness": 9.635646829527595,
+              "credibility": 0,
+              "educational": 0
+            },
+            "language": "Hindi",
+            "available": true,
+            "channelId": "UC1XBh-m27kkgwLAwu_SRJBg",
+            "discovery": {
+              "spine": "module",
+              "provider": "playlist",
+              "playlistId": "PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/AKqlgskrZwI/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:12:35.168Z",
+            "description": "",
+            "publishedAt": "2026-07-15T12:30:29Z",
+            "channelTitle": "Shradha Khapra",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              2
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 1769,
+            "declaredLanguage": {
+              "agreed": 3,
+              "tagged": 3,
+              "playlistId": "PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt"
+            },
+            "languageConfirmed": true
+          },
+          {
+            "focus": true,
+            "score": 51,
+            "title": "DP 6. Min Cost Climbing Stairs | 1D Dynamic Programming",
+            "videoId": "KwItlcfF9vE",
+            "captions": false,
+            "coverage": 0.125,
+            "evidence": {
+              "tier": 0,
+              "spine": 14,
+              "coverage": 5.625,
+              "duration": 12,
+              "language": 10,
+              "freshness": 9.640247913471452,
+              "credibility": 0,
+              "educational": 0
+            },
+            "language": "Hindi",
+            "available": true,
+            "channelId": "UC1XBh-m27kkgwLAwu_SRJBg",
+            "discovery": {
+              "spine": "module",
+              "provider": "playlist",
+              "playlistId": "PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/KwItlcfF9vE/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:12:35.169Z",
+            "description": "",
+            "publishedAt": "2026-07-17T12:54:28Z",
+            "channelTitle": "Shradha Khapra",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              2
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 1568,
+            "declaredLanguage": {
+              "agreed": 3,
+              "tagged": 3,
+              "playlistId": "PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt"
+            },
+            "languageConfirmed": true
+          }
+        ]
+      },
+      "videos": [
+        {
+          "orderIndex": 1,
+          "youtubeVideoId": "3GzA0mz6wp0",
+          "title": "DP 2. Climbing Stairs | 1D Dynamic Programming",
+          "durationSeconds": 1586,
+          "youtubeStatus": "active",
+          "metadata": {
+            "focus": true,
+            "score": 51,
+            "title": "DP 2. Climbing Stairs | 1D Dynamic Programming",
+            "videoId": "3GzA0mz6wp0",
+            "captions": false,
+            "coverage": 0.125,
+            "evidence": {
+              "tier": 0,
+              "spine": 14,
+              "coverage": 5.625,
+              "duration": 12,
+              "language": 10,
+              "freshness": 9.62674226562434,
+              "credibility": 0,
+              "educational": 0
+            },
+            "language": "Hindi",
+            "available": true,
+            "channelId": "UC1XBh-m27kkgwLAwu_SRJBg",
+            "discovery": {
+              "spine": "module",
+              "provider": "playlist",
+              "playlistId": "PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/3GzA0mz6wp0/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:12:35.167Z",
+            "description": "",
+            "publishedAt": "2026-07-11T14:50:21Z",
+            "channelTitle": "Shradha Khapra",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              2
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 1586,
+            "declaredLanguage": {
+              "agreed": 3,
+              "tagged": 3,
+              "playlistId": "PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt"
+            },
+            "languageConfirmed": true
+          }
+        }
+      ],
       "fallbackSuggestions": []
     },
     {
@@ -159,8 +5543,121 @@
       "moduleOrder": 6,
       "itemOrder": 1,
       "title": "Bonus Week: Knapsack Variation, Merge Sort, LCS, MST",
-      "sourcing": null,
-      "videos": [],
+      "sourcing": {
+        "reason": "Metadata estimate. Confirm teaching quality and coverage.",
+        "status": "selected",
+        "backups": [],
+        "coverage": {
+          "total": 8,
+          "matched": 2
+        },
+        "searched": 129,
+        "checkedAt": "2026-12-22T05:12:43.147Z",
+        "waterfall": "1367653bbaa8c4d0c198578bdbe319b995981e756416e538d813d7f3abd1412f",
+        "candidates": [
+          {
+            "focus": true,
+            "score": 71,
+            "title": "Merge Sort Algorithm | Recursion & Backtracking",
+            "videoId": "cQDtOBTy7_Y",
+            "captions": false,
+            "coverage": 0.25,
+            "evidence": {
+              "tier": 0,
+              "spine": 14,
+              "coverage": 11.25,
+              "duration": 12,
+              "language": 10,
+              "freshness": 8.319553474519608,
+              "credibility": 15,
+              "educational": 0
+            },
+            "language": "Hindi",
+            "available": true,
+            "channelId": "UCBwmMxybNva6P_5VmxjzwqA",
+            "discovery": {
+              "spine": "course",
+              "provider": "playlist",
+              "playlistId": "PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/cQDtOBTy7_Y/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:12:35.172Z",
+            "description": "",
+            "publishedAt": "2024-12-15T16:15:32Z",
+            "channelTitle": "Apna College",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              1,
+              2
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 1924,
+            "declaredLanguage": {
+              "agreed": 3,
+              "tagged": 3,
+              "playlistId": "PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt"
+            },
+            "languageConfirmed": true
+          }
+        ]
+      },
+      "videos": [
+        {
+          "orderIndex": 1,
+          "youtubeVideoId": "cQDtOBTy7_Y",
+          "title": "Merge Sort Algorithm | Recursion & Backtracking",
+          "durationSeconds": 1924,
+          "youtubeStatus": "active",
+          "metadata": {
+            "focus": true,
+            "score": 71,
+            "title": "Merge Sort Algorithm | Recursion & Backtracking",
+            "videoId": "cQDtOBTy7_Y",
+            "captions": false,
+            "coverage": 0.25,
+            "evidence": {
+              "tier": 0,
+              "spine": 14,
+              "coverage": 11.25,
+              "duration": 12,
+              "language": 10,
+              "freshness": 8.319553474519608,
+              "credibility": 15,
+              "educational": 0
+            },
+            "language": "Hindi",
+            "available": true,
+            "channelId": "UCBwmMxybNva6P_5VmxjzwqA",
+            "discovery": {
+              "spine": "course",
+              "provider": "playlist",
+              "playlistId": "PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/cQDtOBTy7_Y/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:12:35.172Z",
+            "description": "",
+            "publishedAt": "2024-12-15T16:15:32Z",
+            "channelTitle": "Apna College",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              1,
+              2
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 1924,
+            "declaredLanguage": {
+              "agreed": 3,
+              "tagged": 3,
+              "playlistId": "PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt"
+            },
+            "languageConfirmed": true
+          }
+        }
+      ],
       "fallbackSuggestions": []
     }
   ]

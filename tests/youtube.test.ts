@@ -13,7 +13,7 @@ import { validTeachingLanguage } from "../src/server/course-quality";
 import { BLOCKED_MATCHES } from "../src/server/blocked-matches";
 import { validateAllCourseBundles } from "../src/lib/course-content";
 import { buildSessionNaturalKey, parsePromoteOptions, PROMOTE_EXPANSION_CODES, videosEqual } from "../scripts/promote-staging";
-import { parseExportContentOptions } from "../scripts/export-content";
+import { parseExportContentOptions, withoutDescriptions } from "../scripts/export-content";
 import { buildReadingResourcesForLesson, parseEnrichOptions } from "../scripts/enrich-readings";
 import { sanitizeReadingResources } from "../src/lib/reading-resources";
 import playlists from "../scripts/course-playlists.json";
@@ -1015,4 +1015,10 @@ test("Roadmap reading extractor, URL sanitizer, and enrich-readings attach 1-2 v
   } finally {
     rmSync(root, { recursive: true, force: true });
   }
+});
+
+test("exported videos leave out YouTube descriptions", () => {
+  const staged = { score: 80, description: "Contact: teacher@example.com", candidates: [{ title: "Lesson", description: "Call us" }], evidence: null };
+  assert.deepEqual(withoutDescriptions(staged), { score: 80, description: "", candidates: [{ title: "Lesson", description: "" }], evidence: null });
+  assert.equal(staged.description, "Contact: teacher@example.com");
 });

@@ -31,6 +31,14 @@ export function parseExportContentOptions(args: string[]): ExportOptions {
   return { dryRun, codes: [...new Set(codes)] };
 }
 
+/** YouTube descriptions often hold creators' contact details and are not used by the app, so exports leave them blank. */
+export function withoutDescriptions<T>(value: T): T {
+  if (Array.isArray(value)) return value.map(withoutDescriptions) as T;
+  if (!value || typeof value !== "object") return value;
+  return Object.fromEntries(Object.entries(value).map(([key, entry]) =>
+    [key, key === "description" && typeof entry === "string" ? "" : withoutDescriptions(entry)])) as T;
+}
+
 function keyOf(moduleOrder: number, itemOrder: number) {
   return `${moduleOrder}:${itemOrder}`;
 }
@@ -189,10 +197,10 @@ async function runExport(args: string[]) {
             title: r.title,
             durationSeconds: r.duration_seconds,
             youtubeStatus: r.youtube_status,
-            metadata: r.metadata,
+            metadata: withoutDescriptions(r.metadata),
           }));
           entry.fallbackSuggestions = backups;
-          if (stagedMeta?.sourcing) entry.sourcing = stagedMeta.sourcing;
+          if (stagedMeta?.sourcing) entry.sourcing = withoutDescriptions(stagedMeta.sourcing);
           videoItemsExported++;
           changed = true;
         }

@@ -6,33 +6,266 @@
       "moduleOrder": 1,
       "itemOrder": 1,
       "title": "Relate books, readers and loans",
-      "sourcing": null,
+      "sourcing": {
+        "reason": "Verified catalog candidate. Editorial approval required.",
+        "status": "selected",
+        "checkedAt": "2026-12-15T17:34:17.730Z",
+        "candidates": [
+          {
+            "score": 86,
+            "title": "CS50 SQL - Lecture 1 - Relating",
+            "videoId": "_2t18Hy9Z0Y",
+            "captions": true,
+            "coverage": 0.7142857142857143,
+            "evidence": {
+              "coverage": 25,
+              "duration": 8.472222222222221,
+              "language": 10,
+              "freshness": 7.328097547817325,
+              "credibility": 15,
+              "educational": 20
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCcabW7890RKJzL968QWEykA",
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/_2t18Hy9Z0Y/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-15T17:34:16.858Z",
+            "description": "",
+            "publishedAt": "2023-10-01T15:17:43Z",
+            "channelTitle": "CS50",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              0,
+              1,
+              2,
+              4,
+              5
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 6100,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          },
+          {
+            "score": 76,
+            "title": "CS50 SQL - Lecture 3 - Writing",
+            "videoId": "BD08USRd2M8",
+            "captions": true,
+            "coverage": 0.42857142857142855,
+            "evidence": {
+              "coverage": 15,
+              "duration": 8.597222222222223,
+              "language": 10,
+              "freshness": 7.328097812782552,
+              "credibility": 15,
+              "educational": 20
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCcabW7890RKJzL968QWEykA",
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/BD08USRd2M8/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-15T17:34:16.858Z",
+            "description": "",
+            "publishedAt": "2023-10-01T15:17:53Z",
+            "channelTitle": "CS50",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              1,
+              2,
+              4
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 6190,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          },
+          {
+            "score": 73,
+            "title": "SQL Tutorial - Full Database Course for Beginners",
+            "videoId": "HXV3zeQKqGY",
+            "captions": true,
+            "coverage": 0.7142857142857143,
+            "evidence": {
+              "coverage": 25,
+              "duration": 0,
+              "language": 10,
+              "freshness": 2.9545644164955522,
+              "credibility": 15,
+              "educational": 20
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UC8butISFwT-Wl7EV0hUK0BQ",
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/HXV3zeQKqGY/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-15T17:34:16.858Z",
+            "description": "",
+            "publishedAt": "2018-07-02T17:13:32Z",
+            "channelTitle": "freeCodeCamp.org",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 15639,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        ]
+      },
       "videos": [
         {
           "orderIndex": 1,
-          "title": "CS50 SQL — Relating",
           "youtubeVideoId": "_2t18Hy9Z0Y",
+          "title": "CS50 SQL - Lecture 1 - Relating",
           "durationSeconds": 6100,
           "youtubeStatus": "active",
-          "metadata": null
+          "metadata": {
+            "score": 86,
+            "title": "CS50 SQL - Lecture 1 - Relating",
+            "videoId": "_2t18Hy9Z0Y",
+            "captions": true,
+            "coverage": 0.7142857142857143,
+            "evidence": {
+              "coverage": 25,
+              "duration": 8.472222222222221,
+              "language": 10,
+              "freshness": 7.328097546259327,
+              "credibility": 15,
+              "educational": 20
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCcabW7890RKJzL968QWEykA",
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/_2t18Hy9Z0Y/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-15T17:34:16.858Z",
+            "description": "",
+            "publishedAt": "2023-10-01T15:17:43Z",
+            "channelTitle": "CS50",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              0,
+              1,
+              2,
+              4,
+              5
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 6100,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
         }
       ],
-      "fallbackSuggestions": []
+      "fallbackSuggestions": [
+        {
+          "youtubeVideoId": "BD08USRd2M8",
+          "title": "CS50 SQL - Lecture 3 - Writing",
+          "durationSeconds": 6190,
+          "language": "English"
+        }
+      ]
     },
     {
       "itemKey": "m02-i01-maintain-a-changing-library-catalog",
       "moduleOrder": 2,
       "itemOrder": 1,
       "title": "Maintain a changing library catalog",
-      "sourcing": null,
+      "sourcing": {
+        "reason": "Verified catalog candidate. Editorial approval required.",
+        "status": "selected",
+        "checkedAt": "2026-12-15T17:34:17.791Z",
+        "candidates": [
+          {
+            "score": 68,
+            "title": "SQL Tutorial - Full Database Course for Beginners",
+            "videoId": "HXV3zeQKqGY",
+            "captions": true,
+            "coverage": 0.5714285714285714,
+            "evidence": {
+              "coverage": 20,
+              "duration": 0,
+              "language": 10,
+              "freshness": 2.9545644113990512,
+              "credibility": 15,
+              "educational": 20
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UC8butISFwT-Wl7EV0hUK0BQ",
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/HXV3zeQKqGY/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-15T17:34:16.858Z",
+            "description": "",
+            "publishedAt": "2018-07-02T17:13:32Z",
+            "channelTitle": "freeCodeCamp.org",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              2,
+              3,
+              4,
+              6
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 15639,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        ]
+      },
       "videos": [
         {
           "orderIndex": 1,
-          "title": "CS50 SQL — Writing",
           "youtubeVideoId": "BD08USRd2M8",
+          "title": "CS50 SQL - Lecture 3 - Writing",
           "durationSeconds": 6190,
           "youtubeStatus": "active",
-          "metadata": null
+          "metadata": {
+            "score": 71,
+            "title": "CS50 SQL - Lecture 3 - Writing",
+            "videoId": "BD08USRd2M8",
+            "captions": true,
+            "coverage": 0.2857142857142857,
+            "evidence": {
+              "coverage": 10,
+              "duration": 8.597222222222223,
+              "language": 10,
+              "freshness": 7.3280978070522895,
+              "credibility": 15,
+              "educational": 20
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCcabW7890RKJzL968QWEykA",
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/BD08USRd2M8/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-15T17:34:16.858Z",
+            "description": "",
+            "publishedAt": "2023-10-01T15:17:53Z",
+            "channelTitle": "CS50",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              2,
+              6
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 6190,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
         }
       ],
       "fallbackSuggestions": []

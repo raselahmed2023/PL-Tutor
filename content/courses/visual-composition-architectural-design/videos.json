@@ -6,8 +6,234 @@
       "moduleOrder": 1,
       "itemOrder": 1,
       "title": "Class 01: Swiss Grid Systems & Modular Layouts",
-      "sourcing": null,
-      "videos": [],
+      "sourcing": {
+        "reason": "Metadata estimate. Confirm teaching quality and coverage.",
+        "status": "selected",
+        "backups": [],
+        "coverage": {
+          "total": 6,
+          "matched": 3
+        },
+        "searched": 177,
+        "checkedAt": "2026-12-22T05:08:52.160Z",
+        "waterfall": "1f16d297dc3fae5d639d213606a8730719cff380e2e43aea8c6e0df8d9bbf56e",
+        "candidates": [
+          {
+            "score": 57,
+            "title": "PERFECT LAYOUT DESIGN Step by Step *With Examples*",
+            "videoId": "eiV7E_LVlxs",
+            "captions": false,
+            "coverage": 0.16666666666666666,
+            "evidence": {
+              "tier": 12,
+              "spine": 4,
+              "coverage": 7.5,
+              "duration": 9,
+              "language": 10,
+              "freshness": 4.9925702228887285,
+              "credibility": 0,
+              "educational": 10
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCoeJKtPJLoIBqWq4o8TDLpA",
+            "discovery": {
+              "provider": "playlist",
+              "playlistId": "PL-c9Rq56P4Km_9gvxoNfVK3Jvh9ynGwgl"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/eiV7E_LVlxs/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:08:52.027Z",
+            "description": "",
+            "publishedAt": "2020-12-18T10:59:33Z",
+            "channelTitle": "Satori Graphics",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              5
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 430,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-GB"
+          },
+          {
+            "score": 51,
+            "title": "The ONLY Graphic Design Video On Space You Need To See!",
+            "videoId": "3QJKOWTRuE4",
+            "captions": true,
+            "coverage": 0.16666666666666666,
+            "evidence": {
+              "tier": 0,
+              "spine": 4,
+              "coverage": 7.5,
+              "duration": 12,
+              "language": 10,
+              "freshness": 7.739452907725345,
+              "credibility": 0,
+              "educational": 10
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCoeJKtPJLoIBqWq4o8TDLpA",
+            "discovery": {
+              "provider": "playlist",
+              "playlistId": "PL-c9Rq56P4KkVJdnL3YVesRGP-MLkzgme"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/3QJKOWTRuE4/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:08:52.027Z",
+            "description": "",
+            "publishedAt": "2024-04-05T10:00:03Z",
+            "channelTitle": "Satori Graphics",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              5
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 919,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-GB"
+          },
+          {
+            "score": 32,
+            "title": "Learn EVERY Graphic Design Grid In 8 Minutes!",
+            "videoId": "gUzkRue28VI",
+            "captions": true,
+            "coverage": 0.3333333333333333,
+            "evidence": {
+              "tier": -18,
+              "spine": 4,
+              "coverage": 15,
+              "duration": 9,
+              "language": 10,
+              "freshness": 8.134580942625547,
+              "credibility": 0,
+              "educational": 4
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCoeJKtPJLoIBqWq4o8TDLpA",
+            "discovery": {
+              "provider": "playlist",
+              "playlistId": "PLbuKWrJ53TTo"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/gUzkRue28VI/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:08:52.027Z",
+            "description": "",
+            "publishedAt": "2024-09-25T14:25:54Z",
+            "channelTitle": "Satori Graphics",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              0,
+              1
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 501,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-GB"
+          }
+        ],
+        "reviewPass": "5b3f49e508a40785d04c21aef738c8c33b2fc79f42f43374f37f6ea8853457c6"
+      },
+      "videos": [
+        {
+          "orderIndex": 1,
+          "youtubeVideoId": "gUzkRue28VI",
+          "title": "Learn EVERY Graphic Design Grid In 8 Minutes!",
+          "durationSeconds": 501,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 32,
+            "title": "Learn EVERY Graphic Design Grid In 8 Minutes!",
+            "videoId": "gUzkRue28VI",
+            "captions": true,
+            "coverage": 0.3333333333333333,
+            "evidence": {
+              "tier": -18,
+              "spine": 4,
+              "coverage": 15,
+              "duration": 9,
+              "language": 10,
+              "freshness": 8.134580942625547,
+              "credibility": 0,
+              "educational": 4
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCoeJKtPJLoIBqWq4o8TDLpA",
+            "discovery": {
+              "provider": "playlist",
+              "playlistId": "PLbuKWrJ53TTo"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/gUzkRue28VI/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:08:52.027Z",
+            "description": "",
+            "publishedAt": "2024-09-25T14:25:54Z",
+            "channelTitle": "Satori Graphics",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              0,
+              1
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 501,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-GB"
+          }
+        },
+        {
+          "orderIndex": 2,
+          "youtubeVideoId": "eiV7E_LVlxs",
+          "title": "PERFECT LAYOUT DESIGN Step by Step *With Examples*",
+          "durationSeconds": 430,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 57,
+            "title": "PERFECT LAYOUT DESIGN Step by Step *With Examples*",
+            "videoId": "eiV7E_LVlxs",
+            "captions": false,
+            "coverage": 0.16666666666666666,
+            "evidence": {
+              "tier": 12,
+              "spine": 4,
+              "coverage": 7.5,
+              "duration": 9,
+              "language": 10,
+              "freshness": 4.9925702228887285,
+              "credibility": 0,
+              "educational": 10
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCoeJKtPJLoIBqWq4o8TDLpA",
+            "discovery": {
+              "provider": "playlist",
+              "playlistId": "PL-c9Rq56P4Km_9gvxoNfVK3Jvh9ynGwgl"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/eiV7E_LVlxs/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:08:52.027Z",
+            "description": "",
+            "publishedAt": "2020-12-18T10:59:33Z",
+            "channelTitle": "Satori Graphics",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              5
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 430,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-GB"
+          }
+        }
+      ],
       "fallbackSuggestions": []
     },
     {
@@ -15,8 +241,77 @@
       "moduleOrder": 2,
       "itemOrder": 1,
       "title": "Class 02: Islamic Geometric Patterns & Girih Construction",
-      "sourcing": null,
-      "videos": [],
+      "sourcing": {
+        "reason": "Chosen in topic review. Confirm teaching quality and coverage.",
+        "status": "selected",
+        "backups": [],
+        "searched": 212,
+        "checkedAt": "2026-12-22T12:40:16.064Z",
+        "rationale": "An 8-fold rosette by hand and on screen, then girih patterns.",
+        "waterfall": "8ee7fbd67dbb8fe4eaf2858a3375c4ba21847a8902b0a9a3648f4082f1db71f4",
+        "candidates": [],
+        "reviewPass": "fece2b6632e50497870255a522ee4051ccba3dc864e548ecd22235ce3cfc4f0b"
+      },
+      "videos": [
+        {
+          "orderIndex": 1,
+          "youtubeVideoId": "k7M1cCeZpaQ",
+          "title": "8-fold Islamic Geometric Rosette for Beginners | Step-by-Step Tutorial",
+          "durationSeconds": 780,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "8-fold Islamic Geometric Rosette for Beginners | Step-by-Step Tutorial",
+            "videoId": "k7M1cCeZpaQ",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UC2CntKC6guHp6oE6X7aGWXg",
+            "rationale": "An 8-fold rosette by hand and on screen, then girih patterns.",
+            "thumbnail": "https://i.ytimg.com/vi/k7M1cCeZpaQ/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T12:40:15.966Z",
+            "description": "",
+            "publishedAt": "2025-08-22T17:30:10Z",
+            "channelTitle": "احسن",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 780,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-US"
+          }
+        },
+        {
+          "orderIndex": 2,
+          "youtubeVideoId": "Y9v08DiYSpw",
+          "title": "Construction of Beauty: Geometric Patterns in Islamic Art",
+          "durationSeconds": 600,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Construction of Beauty: Geometric Patterns in Islamic Art",
+            "videoId": "Y9v08DiYSpw",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UC_AvOcWe_LTGGa5PqytrYRw",
+            "rationale": "An 8-fold rosette by hand and on screen, then girih patterns.",
+            "thumbnail": "https://i.ytimg.com/vi/Y9v08DiYSpw/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T12:40:15.966Z",
+            "description": "",
+            "publishedAt": "2024-05-16T19:22:01Z",
+            "channelTitle": "Noah Aydin",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 600,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        }
+      ],
       "fallbackSuggestions": []
     },
     {
@@ -24,8 +319,234 @@
       "moduleOrder": 2,
       "itemOrder": 2,
       "title": "Conceptual Deep Dive: From Compass Construction to Digital Tessellation",
-      "sourcing": null,
-      "videos": [],
+      "sourcing": {
+        "reason": "Chosen in topic review. Confirm teaching quality and coverage.",
+        "status": "selected",
+        "backups": [],
+        "searched": 221,
+        "checkedAt": "2026-12-22T12:40:16.064Z",
+        "rationale": "A university talk on computer-based design of these patterns, then drawing one in vector software.",
+        "waterfall": "bc9e54f2aadba22a3e77291205667aab7aff579a4ad500370039160ea6d8db2e",
+        "candidates": [
+          {
+            "focus": false,
+            "score": 58,
+            "title": "Symmetry, in theory | CERN-Solvay Education",
+            "videoId": "H-b20hfr8-M",
+            "captions": true,
+            "coverage": 0.2,
+            "evidence": {
+              "tier": 0,
+              "spine": 0,
+              "coverage": 9,
+              "duration": 12,
+              "language": 10,
+              "freshness": 7.301305208227706,
+              "credibility": 0,
+              "educational": 20
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCrHXK2A9JtiexqwHuWGeSMg",
+            "discovery": {
+              "provider": "web"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/H-b20hfr8-M/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T09:11:27.690Z",
+            "description": "",
+            "publishedAt": "2023-09-26T13:04:51Z",
+            "channelTitle": "CERN",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              0
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 1456,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-GB"
+          },
+          {
+            "focus": false,
+            "score": 56,
+            "title": "Introduction to Symmetry Operations and Point Groups",
+            "videoId": "BE8yQyA9RUc",
+            "captions": true,
+            "coverage": 0.2,
+            "evidence": {
+              "tier": 12,
+              "spine": 0,
+              "coverage": 9,
+              "duration": 9,
+              "language": 10,
+              "freshness": 5.626260184709864,
+              "credibility": 0,
+              "educational": 10
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCT3mRwMjLxgoAfe8IHIFCoA",
+            "discovery": {
+              "provider": "local"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/BE8yQyA9RUc/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T09:11:27.875Z",
+            "description": "",
+            "publishedAt": "2021-09-22T08:56:50Z",
+            "channelTitle": "CCDCCambridge",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              0
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 702,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-GB"
+          },
+          {
+            "focus": false,
+            "score": 55,
+            "title": "Visual Algebra, Lecture 1.4: Infinite symmetry groups",
+            "videoId": "ehHA9mrvG5Y",
+            "captions": false,
+            "coverage": 0.2,
+            "evidence": {
+              "tier": 0,
+              "spine": 0,
+              "coverage": 9,
+              "duration": 12,
+              "language": 10,
+              "freshness": 8.351240089233656,
+              "credibility": 0,
+              "educational": 16
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCH1cV4RtgI_N97M8jepiUzw",
+            "discovery": {
+              "provider": "web"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/ehHA9mrvG5Y/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T09:11:27.690Z",
+            "description": "",
+            "publishedAt": "2024-12-29T17:33:21Z",
+            "channelTitle": "Professor Macauley",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              0
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 2501,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          },
+          {
+            "focus": false,
+            "score": 47,
+            "title": "Symmetries and quantum mechanics: basics, Wigner's theorem, linear representations of groups",
+            "videoId": "i_hNpi3xacs",
+            "captions": false,
+            "coverage": 0.2,
+            "evidence": {
+              "tier": 12,
+              "spine": 0,
+              "coverage": 9,
+              "duration": 9,
+              "language": 10,
+              "freshness": 7.079581122745921,
+              "credibility": 0,
+              "educational": 0
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCpHjg_Qmzxm3xaAWRrwQPCA",
+            "discovery": {
+              "provider": "web"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/i_hNpi3xacs/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T09:11:27.690Z",
+            "description": "",
+            "publishedAt": "2023-06-21T08:43:15Z",
+            "channelTitle": "Tobias Osborne",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              0
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 4912,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        ],
+        "reviewPass": "93c84ad1328010b11f3e961d7afff18d4c3f41f14a08b61b0753551f55d1a302"
+      },
+      "videos": [
+        {
+          "orderIndex": 1,
+          "youtubeVideoId": "FBn6VgoF3fE",
+          "title": "Computer based design of Islamic geometric patterns",
+          "durationSeconds": 5177,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Computer based design of Islamic geometric patterns",
+            "videoId": "FBn6VgoF3fE",
+            "captions": true,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCBpMGpXpTvOBy7kKo27mpaQ",
+            "rationale": "A university talk on computer-based design of these patterns, then drawing one in vector software.",
+            "thumbnail": "https://i.ytimg.com/vi/FBn6VgoF3fE/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T12:40:15.966Z",
+            "description": "",
+            "publishedAt": "2015-02-03T15:43:56Z",
+            "channelTitle": "renisonvideo",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 5177,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 2,
+          "youtubeVideoId": "3m88GlLTaRQ",
+          "title": "Draw an Islamic Geometric Pattern in vector graphics software Affinity Designer - Tutorial",
+          "durationSeconds": 2825,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Draw an Islamic Geometric Pattern in vector graphics software Affinity Designer - Tutorial",
+            "videoId": "3m88GlLTaRQ",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCs88tSAJWcymmafJimCdulg",
+            "rationale": "A university talk on computer-based design of these patterns, then drawing one in vector software.",
+            "thumbnail": "https://i.ytimg.com/vi/3m88GlLTaRQ/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T12:40:15.965Z",
+            "description": "",
+            "publishedAt": "2023-04-10T07:48:21Z",
+            "channelTitle": "Younus Mogul",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 2825,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-GB"
+          }
+        }
+      ],
       "fallbackSuggestions": []
     },
     {
@@ -33,9 +554,373 @@
       "moduleOrder": 3,
       "itemOrder": 1,
       "title": "Class 03: Color Systems, Typography & Spatial Drawing",
-      "sourcing": null,
-      "videos": [],
-      "fallbackSuggestions": []
+      "sourcing": {
+        "reason": "Metadata estimate. Confirm teaching quality and coverage.",
+        "status": "selected",
+        "backups": [
+          {
+            "focus": true,
+            "score": 57,
+            "title": "Solving Perspective Problems with the Picture Plane",
+            "videoId": "0zpWR187Raw",
+            "captions": true,
+            "coverage": 0.3333333333333333,
+            "evidence": {
+              "tier": 0,
+              "spine": 4,
+              "coverage": 15,
+              "duration": 9,
+              "language": 10,
+              "freshness": 8.77555424213713,
+              "credibility": 0,
+              "educational": 10
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UClM2LuQ1q5WEc23462tQzBg",
+            "discovery": {
+              "provider": "playlist",
+              "playlistId": "PLtG4P3lq8RHFoefyASDnGxFtsjxpelkTK"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/0zpWR187Raw/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:52:57.565Z",
+            "description": "",
+            "publishedAt": "2025-07-03T13:41:50Z",
+            "channelTitle": "Proko",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              3,
+              4
+            ],
+            "youtubeVideoId": "0zpWR187Raw",
+            "defaultLanguage": "en",
+            "durationSeconds": 619,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          },
+          {
+            "focus": true,
+            "score": 56,
+            "title": "How to Make Your Drawings Look 3D",
+            "videoId": "-KZzUSWG4fo",
+            "captions": true,
+            "coverage": 0.3333333333333333,
+            "evidence": {
+              "tier": 0,
+              "spine": 4,
+              "coverage": 15,
+              "duration": 9,
+              "language": 10,
+              "freshness": 8.472051810657337,
+              "credibility": 0,
+              "educational": 10
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UClM2LuQ1q5WEc23462tQzBg",
+            "discovery": {
+              "provider": "playlist",
+              "playlistId": "PLtG4P3lq8RHFoefyASDnGxFtsjxpelkTK"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/-KZzUSWG4fo/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:52:57.565Z",
+            "description": "",
+            "publishedAt": "2025-02-20T13:05:40Z",
+            "channelTitle": "Proko",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              3,
+              4
+            ],
+            "youtubeVideoId": "-KZzUSWG4fo",
+            "defaultLanguage": "en",
+            "durationSeconds": 375,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        ],
+        "coverage": {
+          "total": 6,
+          "matched": 2
+        },
+        "searched": 175,
+        "checkedAt": "2026-12-22T05:53:13.348Z",
+        "waterfall": "8edf95e3d20a00497df422298faf857556582a5633e740d215b7b62fdc5b6ca8",
+        "candidates": [
+          {
+            "focus": true,
+            "score": 57,
+            "title": "What is Zero Point Perspective?!",
+            "videoId": "YA7rEtK1L60",
+            "captions": true,
+            "coverage": 0.3333333333333333,
+            "evidence": {
+              "tier": 0,
+              "spine": 4,
+              "coverage": 15,
+              "duration": 9,
+              "language": 10,
+              "freshness": 8.50674382354277,
+              "credibility": 0,
+              "educational": 10
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UClM2LuQ1q5WEc23462tQzBg",
+            "discovery": {
+              "provider": "playlist",
+              "playlistId": "PLtG4P3lq8RHFoefyASDnGxFtsjxpelkTK"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/YA7rEtK1L60/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:52:57.565Z",
+            "description": "",
+            "publishedAt": "2025-03-07T18:01:36Z",
+            "channelTitle": "Proko",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              3,
+              4
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 607,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          },
+          {
+            "focus": true,
+            "score": 57,
+            "title": "Solving Perspective Problems with the Picture Plane",
+            "videoId": "0zpWR187Raw",
+            "captions": true,
+            "coverage": 0.3333333333333333,
+            "evidence": {
+              "tier": 0,
+              "spine": 4,
+              "coverage": 15,
+              "duration": 9,
+              "language": 10,
+              "freshness": 8.77555424213713,
+              "credibility": 0,
+              "educational": 10
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UClM2LuQ1q5WEc23462tQzBg",
+            "discovery": {
+              "provider": "playlist",
+              "playlistId": "PLtG4P3lq8RHFoefyASDnGxFtsjxpelkTK"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/0zpWR187Raw/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:52:57.565Z",
+            "description": "",
+            "publishedAt": "2025-07-03T13:41:50Z",
+            "channelTitle": "Proko",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              3,
+              4
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 619,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          },
+          {
+            "focus": true,
+            "score": 56,
+            "title": "How to Make Your Drawings Look 3D",
+            "videoId": "-KZzUSWG4fo",
+            "captions": true,
+            "coverage": 0.3333333333333333,
+            "evidence": {
+              "tier": 0,
+              "spine": 4,
+              "coverage": 15,
+              "duration": 9,
+              "language": 10,
+              "freshness": 8.472051810657337,
+              "credibility": 0,
+              "educational": 10
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UClM2LuQ1q5WEc23462tQzBg",
+            "discovery": {
+              "provider": "playlist",
+              "playlistId": "PLtG4P3lq8RHFoefyASDnGxFtsjxpelkTK"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/-KZzUSWG4fo/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:52:57.565Z",
+            "description": "",
+            "publishedAt": "2025-02-20T13:05:40Z",
+            "channelTitle": "Proko",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              3,
+              4
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 375,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          },
+          {
+            "focus": false,
+            "score": 52,
+            "title": "Perspective for Drawing Anything - Marshall Vandruff's Course",
+            "videoId": "SUYumBh0p2Q",
+            "captions": true,
+            "coverage": 0.16666666666666666,
+            "evidence": {
+              "tier": 0,
+              "spine": 4,
+              "coverage": 7.5,
+              "duration": 9,
+              "language": 10,
+              "freshness": 7.959253071262284,
+              "credibility": 0,
+              "educational": 14
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UClM2LuQ1q5WEc23462tQzBg",
+            "discovery": {
+              "provider": "playlist",
+              "playlistId": "PLtG4P3lq8RHFoefyASDnGxFtsjxpelkTK"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/SUYumBh0p2Q/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:52:57.565Z",
+            "description": "",
+            "publishedAt": "2024-07-10T18:51:43Z",
+            "channelTitle": "Proko",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              4
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 565,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          },
+          {
+            "focus": false,
+            "score": 50,
+            "title": "Complex Perspective Starts by Drawing a Cube",
+            "videoId": "B9ECTlgMKFY",
+            "captions": true,
+            "coverage": 0.16666666666666666,
+            "evidence": {
+              "tier": 0,
+              "spine": 4,
+              "coverage": 7.5,
+              "duration": 9,
+              "language": 10,
+              "freshness": 9.510432792232827,
+              "credibility": 0,
+              "educational": 10
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UClM2LuQ1q5WEc23462tQzBg",
+            "discovery": {
+              "provider": "playlist",
+              "playlistId": "PLtG4P3lq8RHFoefyASDnGxFtsjxpelkTK"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/B9ECTlgMKFY/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:52:57.565Z",
+            "description": "",
+            "publishedAt": "2026-05-21T16:01:54Z",
+            "channelTitle": "Proko",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              4
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 741,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        ],
+        "reviewPass": "07619f66f47fe4c4379f6a2e88e8eab10feddb4391620e4a7419e9594233de1d"
+      },
+      "videos": [
+        {
+          "orderIndex": 1,
+          "youtubeVideoId": "YA7rEtK1L60",
+          "title": "What is Zero Point Perspective?!",
+          "durationSeconds": 607,
+          "youtubeStatus": "active",
+          "metadata": {
+            "focus": true,
+            "score": 57,
+            "title": "What is Zero Point Perspective?!",
+            "videoId": "YA7rEtK1L60",
+            "captions": true,
+            "coverage": 0.3333333333333333,
+            "evidence": {
+              "tier": 0,
+              "spine": 4,
+              "coverage": 15,
+              "duration": 9,
+              "language": 10,
+              "freshness": 8.50674382354277,
+              "credibility": 0,
+              "educational": 10
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UClM2LuQ1q5WEc23462tQzBg",
+            "discovery": {
+              "provider": "playlist",
+              "playlistId": "PLtG4P3lq8RHFoefyASDnGxFtsjxpelkTK"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/YA7rEtK1L60/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:52:57.565Z",
+            "description": "",
+            "publishedAt": "2025-03-07T18:01:36Z",
+            "channelTitle": "Proko",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              3,
+              4
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 607,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        }
+      ],
+      "fallbackSuggestions": [
+        {
+          "youtubeVideoId": "0zpWR187Raw",
+          "title": "Solving Perspective Problems with the Picture Plane",
+          "durationSeconds": 619,
+          "language": "English"
+        },
+        {
+          "youtubeVideoId": "-KZzUSWG4fo",
+          "title": "How to Make Your Drawings Look 3D",
+          "durationSeconds": 375,
+          "language": "English"
+        }
+      ]
     }
   ]
 }

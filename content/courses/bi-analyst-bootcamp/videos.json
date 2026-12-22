@@ -6,8 +6,112 @@
       "moduleOrder": 1,
       "itemOrder": 1,
       "title": "Class 01: Dimensional Modeling, Star Schema & Fact/Dimension Tables",
-      "sourcing": null,
-      "videos": [],
+      "sourcing": {
+        "reason": "Metadata estimate. Confirm teaching quality and coverage.",
+        "status": "selected",
+        "backups": [],
+        "coverage": {
+          "total": 6,
+          "matched": 1
+        },
+        "searched": 54,
+        "checkedAt": "2026-12-22T05:09:17.858Z",
+        "waterfall": "94ee680f8d49dab6eda0413a3524a20b1559c736aa0137f0b077f12b1d8add1f",
+        "candidates": [
+          {
+            "focus": true,
+            "score": 53,
+            "title": "Data Modeling (Star Schema 🌟) in Power BI – Creating Dimension Tables",
+            "videoId": "7ciFtfi-kQs",
+            "captions": true,
+            "coverage": 0.16666666666666666,
+            "evidence": {
+              "tier": 0,
+              "spine": 14,
+              "coverage": 7.5,
+              "duration": 12,
+              "language": 10,
+              "freshness": 5.499964170226295,
+              "credibility": 0,
+              "educational": 4
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UC5CugyvTdOloiuTc9nN09TA",
+            "discovery": {
+              "spine": "course",
+              "provider": "playlist",
+              "playlistId": "PLcwrIWK7WBcQmoBMuBRnRv1LaGUEdbYCT"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/7ciFtfi-kQs/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:09:17.594Z",
+            "description": "",
+            "publishedAt": "2021-07-28T20:22:41Z",
+            "channelTitle": "Pragmatic Works",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              2
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 1494,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        ],
+        "reviewPass": "02d4c64eb378a2e7520a4ab6caf6863af8a872065a7fa80d760ba5bb7494b9b5"
+      },
+      "videos": [
+        {
+          "orderIndex": 1,
+          "youtubeVideoId": "7ciFtfi-kQs",
+          "title": "Data Modeling (Star Schema 🌟) in Power BI – Creating Dimension Tables",
+          "durationSeconds": 1494,
+          "youtubeStatus": "active",
+          "metadata": {
+            "focus": true,
+            "score": 53,
+            "title": "Data Modeling (Star Schema 🌟) in Power BI – Creating Dimension Tables",
+            "videoId": "7ciFtfi-kQs",
+            "captions": true,
+            "coverage": 0.16666666666666666,
+            "evidence": {
+              "tier": 0,
+              "spine": 14,
+              "coverage": 7.5,
+              "duration": 12,
+              "language": 10,
+              "freshness": 5.499964170226295,
+              "credibility": 0,
+              "educational": 4
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UC5CugyvTdOloiuTc9nN09TA",
+            "discovery": {
+              "spine": "course",
+              "provider": "playlist",
+              "playlistId": "PLcwrIWK7WBcQmoBMuBRnRv1LaGUEdbYCT"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/7ciFtfi-kQs/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:09:17.594Z",
+            "description": "",
+            "publishedAt": "2021-07-28T20:22:41Z",
+            "channelTitle": "Pragmatic Works",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              2
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 1494,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        }
+      ],
       "fallbackSuggestions": []
     },
     {
@@ -15,8 +119,308 @@
       "moduleOrder": 1,
       "itemOrder": 3,
       "title": "Class 02: SQL for Business Intelligence & Analytical Queries",
-      "sourcing": null,
-      "videos": [],
+      "sourcing": {
+        "reason": "Metadata estimate. Confirm teaching quality and coverage.",
+        "status": "selected",
+        "backups": [],
+        "coverage": {
+          "total": 6,
+          "matched": 3
+        },
+        "searched": 352,
+        "checkedAt": "2026-12-22T05:09:18.972Z",
+        "waterfall": "dcba1905c794b0e1f8fbfe9f4b30740b4f2339ef5d2ccf32fd9e3fde515b3508",
+        "candidates": [
+          {
+            "score": 73,
+            "title": "CS50 SQL - Lecture 4 - Viewing",
+            "videoId": "jZwGVuA8PMI",
+            "captions": true,
+            "coverage": 0.16666666666666666,
+            "evidence": {
+              "tier": 0,
+              "spine": 4,
+              "coverage": 7.5,
+              "duration": 9,
+              "language": 10,
+              "freshness": 7.313307467218673,
+              "credibility": 15,
+              "educational": 20
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCcabW7890RKJzL968QWEykA",
+            "discovery": {
+              "provider": "playlist",
+              "playlistId": "PLhQjrBD2T382v1MBjNOhPu9SiJ1fsD4C0"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/jZwGVuA8PMI/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:09:17.595Z",
+            "description": "",
+            "publishedAt": "2023-10-01T15:17:57Z",
+            "channelTitle": "CS50",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              0
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 4946,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          },
+          {
+            "score": 60,
+            "title": "Lead & Lag Window Functions in SQL (EXAMPLES INCLUDED)",
+            "videoId": "nHEEyX_yDvo",
+            "captions": false,
+            "coverage": 0.5,
+            "evidence": {
+              "tier": 0,
+              "spine": 0,
+              "coverage": 22.5,
+              "duration": 9,
+              "language": 5,
+              "freshness": 7.003172586001471,
+              "credibility": 0,
+              "educational": 16
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCKq-lHnyradGRmFClX_ACMw",
+            "discovery": {
+              "provider": "roadmap"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/nHEEyX_yDvo/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:09:18.604Z",
+            "description": "",
+            "publishedAt": "2023-05-18T16:55:42Z",
+            "channelTitle": "Ryan & Matt Data Science",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              1,
+              2,
+              4
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 506,
+            "languageConfirmed": false
+          },
+          {
+            "score": 60,
+            "title": "SQL Tutorial for Beginners | Full SQL Course In Hindi",
+            "videoId": "On9eSN3F8w0",
+            "captions": true,
+            "coverage": 0.16666666666666666,
+            "evidence": {
+              "tier": 12,
+              "spine": 0,
+              "coverage": 7.5,
+              "duration": 9,
+              "language": 5,
+              "freshness": 6.639925803345839,
+              "credibility": 0,
+              "educational": 20
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UC3rY5HOgbBvGmq7RnDfwF7A",
+            "discovery": {
+              "provider": "web"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/On9eSN3F8w0/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:09:18.910Z",
+            "description": "",
+            "publishedAt": "2022-12-10T11:51:46Z",
+            "channelTitle": "Rishabh Mishra",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              0
+            ],
+            "defaultLanguage": "en-IN",
+            "durationSeconds": 9285,
+            "languageConfirmed": false,
+            "defaultAudioLanguage": "en-IN"
+          },
+          {
+            "score": 58,
+            "title": "Master These 10 DAX Functions to Level Up Your Power BI Skills (2025)",
+            "videoId": "K-qhbO9mLFY",
+            "captions": false,
+            "coverage": 0.16666666666666666,
+            "evidence": {
+              "tier": 0,
+              "spine": 14,
+              "coverage": 7.5,
+              "duration": 12,
+              "language": 10,
+              "freshness": 8.679448507887166,
+              "credibility": 0,
+              "educational": 6
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UC5CugyvTdOloiuTc9nN09TA",
+            "discovery": {
+              "spine": "course",
+              "provider": "playlist",
+              "playlistId": "PLcwrIWK7WBcQmoBMuBRnRv1LaGUEdbYCT"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/K-qhbO9mLFY/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:09:17.594Z",
+            "description": "",
+            "publishedAt": "2025-05-22T10:00:36Z",
+            "channelTitle": "Pragmatic Works",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              3
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 1030,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          },
+          {
+            "score": 43,
+            "title": "Advanced SQL for Data Analysis - 10 Powerful Examples in 40 minutes 🕗",
+            "videoId": "Ejxam_CBY9U",
+            "captions": false,
+            "coverage": 0.3333333333333333,
+            "evidence": {
+              "tier": -18,
+              "spine": 0,
+              "coverage": 15,
+              "duration": 12,
+              "language": 10,
+              "freshness": 8.019891854761875,
+              "credibility": 0,
+              "educational": 16
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UC8uU_wruBMHeeRma49dtZKA",
+            "discovery": {
+              "provider": "web"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/Ejxam_CBY9U/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:09:18.910Z",
+            "description": "",
+            "publishedAt": "2024-08-06T08:00:06Z",
+            "channelTitle": "Chandoo",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              0,
+              4
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 2622,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-IN"
+          }
+        ]
+      },
+      "videos": [
+        {
+          "orderIndex": 1,
+          "youtubeVideoId": "Ejxam_CBY9U",
+          "title": "Advanced SQL for Data Analysis - 10 Powerful Examples in 40 minutes 🕗",
+          "durationSeconds": 2622,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 43,
+            "title": "Advanced SQL for Data Analysis - 10 Powerful Examples in 40 minutes 🕗",
+            "videoId": "Ejxam_CBY9U",
+            "captions": false,
+            "coverage": 0.3333333333333333,
+            "evidence": {
+              "tier": -18,
+              "spine": 0,
+              "coverage": 15,
+              "duration": 12,
+              "language": 10,
+              "freshness": 8.019891854761875,
+              "credibility": 0,
+              "educational": 16
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UC8uU_wruBMHeeRma49dtZKA",
+            "discovery": {
+              "provider": "web"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/Ejxam_CBY9U/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:09:18.910Z",
+            "description": "",
+            "publishedAt": "2024-08-06T08:00:06Z",
+            "channelTitle": "Chandoo",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              0,
+              4
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 2622,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-IN"
+          }
+        },
+        {
+          "orderIndex": 2,
+          "youtubeVideoId": "_tIO2nV4Y0U",
+          "title": "SQL Roadmap for Business Analysts: Learn SQL for Data Analytics",
+          "durationSeconds": 1050,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 37,
+            "title": "SQL Roadmap for Business Analysts: Learn SQL for Data Analytics",
+            "videoId": "_tIO2nV4Y0U",
+            "captions": false,
+            "coverage": 0.16666666666666666,
+            "evidence": {
+              "tier": 0,
+              "spine": 0,
+              "coverage": 7.5,
+              "duration": 12,
+              "language": 10,
+              "freshness": 7.1905014966812,
+              "credibility": 0,
+              "educational": 0
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCIjWQj7pWlPskHvArYsuPsg",
+            "discovery": {
+              "provider": "web"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/_tIO2nV4Y0U/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:09:18.910Z",
+            "description": "",
+            "publishedAt": "2023-08-08T19:28:43Z",
+            "channelTitle": "Getplus Mindset",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              1
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 1050,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-IN"
+          }
+        }
+      ],
       "fallbackSuggestions": []
     },
     {
@@ -24,8 +428,285 @@
       "moduleOrder": 2,
       "itemOrder": 1,
       "title": "Class 03: ETL vs. ELT Pipelines, Incremental Loads & Data Quality",
-      "sourcing": null,
-      "videos": [],
+      "sourcing": {
+        "reason": "Chosen in topic review. Confirm teaching quality and coverage.",
+        "status": "selected",
+        "backups": [],
+        "searched": 312,
+        "checkedAt": "2026-12-22T12:40:16.065Z",
+        "rationale": "ETL and ELT side by side, then incremental loads. Data quality tests are not covered.",
+        "waterfall": "1abd8dc4d0cd1c50522053ee9872dc597ffe378cddf41c3fc26e7ac920c45476",
+        "candidates": [
+          {
+            "focus": true,
+            "score": 61,
+            "title": "ETL vs ELT Explained with Real Examples in Databricks | Data Engineering for Beginners",
+            "videoId": "6l4vZY-uOOs",
+            "captions": false,
+            "coverage": 0.16666666666666666,
+            "evidence": {
+              "tier": 12,
+              "spine": 0,
+              "coverage": 7.5,
+              "duration": 12,
+              "language": 10,
+              "freshness": 9.86300291221449,
+              "credibility": 0,
+              "educational": 10
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCAFDJBMow-e99spGq2lq9Jw",
+            "discovery": {
+              "provider": "local"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/6l4vZY-uOOs/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T09:11:30.116Z",
+            "description": "",
+            "publishedAt": "2026-10-23T08:05:31Z",
+            "channelTitle": "The Data Girl",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              0
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 1366,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          },
+          {
+            "focus": true,
+            "score": 56,
+            "title": "Lec - 11 : ETL vs ELT in Data Warehouse 🏭",
+            "videoId": "KyUaGxWrKkE",
+            "captions": false,
+            "coverage": 0.16666666666666666,
+            "evidence": {
+              "tier": 0,
+              "spine": 0,
+              "coverage": 7.5,
+              "duration": 9,
+              "language": 10,
+              "freshness": 8.439842484905908,
+              "credibility": 15,
+              "educational": 6
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCJihyK0A38SZ6SdJirEdIOw",
+            "discovery": {
+              "provider": "local"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/KyUaGxWrKkE/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T09:11:30.116Z",
+            "description": "",
+            "publishedAt": "2025-02-06T13:34:58Z",
+            "channelTitle": "Gate Smashers",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              0
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 376,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-GB"
+          },
+          {
+            "focus": true,
+            "score": 54,
+            "title": "ETL Pipeline | What is ETL Pipeline | ETL Vs ELT | ETL Pipeline Explained For Beginners |Intellipaat",
+            "videoId": "G91ysmOC6bg",
+            "captions": false,
+            "coverage": 0.16666666666666666,
+            "evidence": {
+              "tier": 12,
+              "spine": 0,
+              "coverage": 7.5,
+              "duration": 12,
+              "language": 10,
+              "freshness": 6.824645459044203,
+              "credibility": 0,
+              "educational": 6
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCCktnahuRFYIBtNnKT5IYyg",
+            "discovery": {
+              "provider": "web"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/G91ysmOC6bg/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T09:11:29.919Z",
+            "description": "",
+            "publishedAt": "2023-03-01T15:00:08Z",
+            "channelTitle": "Intellipaat",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              0
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 945,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-IN"
+          },
+          {
+            "focus": true,
+            "score": 50,
+            "title": "ETL vs ELT Explained in 1 Hour (Data Engineers: Watch This!)",
+            "videoId": "afGwkleL9LA",
+            "captions": false,
+            "coverage": 0.16666666666666666,
+            "evidence": {
+              "tier": 0,
+              "spine": 0,
+              "coverage": 7.5,
+              "duration": 9,
+              "language": 10,
+              "freshness": 9.236681730074531,
+              "credibility": 8,
+              "educational": 6
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCjXd5MAsvEnCbzKlXdCYYKw",
+            "discovery": {
+              "provider": "local"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/afGwkleL9LA/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T09:11:30.116Z",
+            "description": "",
+            "publishedAt": "2026-01-21T19:41:39Z",
+            "channelTitle": "Data Engineer Academy",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              0
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 4611,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          },
+          {
+            "focus": true,
+            "score": 45,
+            "title": "ETL vs ELT: Powering Data Pipelines for AI & Analytics",
+            "videoId": "KIv2Na2-u24",
+            "captions": true,
+            "coverage": 0.16666666666666666,
+            "evidence": {
+              "tier": 0,
+              "spine": 0,
+              "coverage": 7.5,
+              "duration": 9,
+              "language": 10,
+              "freshness": 8.77498468005066,
+              "credibility": 0,
+              "educational": 10
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCKWaEZ-_VweaEx1j62do_vQ",
+            "discovery": {
+              "provider": "web"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/KIv2Na2-u24/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T09:11:29.919Z",
+            "description": "",
+            "publishedAt": "2025-07-03T11:00:38Z",
+            "channelTitle": "IBM Technology",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              0
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 411,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        ],
+        "reviewPass": "f08e6edfaa753993b4742b2a663ac84736b88c6c56a0ad8a9b28a4db76f7fafb"
+      },
+      "videos": [
+        {
+          "orderIndex": 1,
+          "youtubeVideoId": "7v_i_fWpdek",
+          "title": "What is ETL and ELT? 🤯 | ETL vs ELT | Modern Data Architectures 🔥",
+          "durationSeconds": 1621,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 45,
+            "title": "What is ETL and ELT? 🤯 | ETL vs ELT | Modern Data Architectures 🔥",
+            "videoId": "7v_i_fWpdek",
+            "captions": false,
+            "coverage": 0.16666666666666666,
+            "evidence": {
+              "coverage": 7.5,
+              "duration": 12,
+              "language": 10,
+              "freshness": 9.987720626594967,
+              "credibility": 0,
+              "educational": 6
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCBFboq9x_CXch8Ddx30a1rQ",
+            "estimated": true,
+            "rationale": "ETL and ELT side by side, then incremental loads. Data quality tests are not covered.",
+            "thumbnail": "https://i.ytimg.com/vi/7v_i_fWpdek/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T12:40:15.966Z",
+            "description": "",
+            "publishedAt": "2026-12-17T03:30:07Z",
+            "channelTitle": "Data With Pankaj",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              0
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 1621,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-IN"
+          }
+        },
+        {
+          "orderIndex": 2,
+          "youtubeVideoId": "RdmAMXaKotA",
+          "title": "[Day 6] Incremental Loads in Data Engineering | Part 1",
+          "durationSeconds": 1044,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "[Day 6] Incremental Loads in Data Engineering | Part 1",
+            "videoId": "RdmAMXaKotA",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCK2b5GvVoQg88rnO1RwlCSw",
+            "rationale": "ETL and ELT side by side, then incremental loads. Data quality tests are not covered.",
+            "thumbnail": "https://i.ytimg.com/vi/RdmAMXaKotA/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T12:40:15.966Z",
+            "description": "",
+            "publishedAt": "2026-03-15T08:09:13Z",
+            "channelTitle": "VJ Tech Talks",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 1044,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        }
+      ],
       "fallbackSuggestions": []
     },
     {
@@ -33,8 +714,274 @@
       "moduleOrder": 2,
       "itemOrder": 3,
       "title": "Class 04: KPI Frameworks, Metric Trees & Semantic Layers",
-      "sourcing": null,
-      "videos": [],
+      "sourcing": {
+        "reason": "Chosen in topic review. Confirm teaching quality and coverage.",
+        "status": "selected",
+        "backups": [],
+        "searched": 311,
+        "checkedAt": "2026-12-22T12:40:16.066Z",
+        "rationale": "Metric trees, then the semantic layer.",
+        "waterfall": "b00277b5e9c3210f5f15ab1ec154a4f56cc5a16b5b620e16f41b986799f99d84",
+        "candidates": [
+          {
+            "focus": false,
+            "score": 49,
+            "title": "Power BI Semantic Models Explained: Build a Single Source of Truth Fast! Game Changer",
+            "videoId": "XWxKk5siLtA",
+            "captions": true,
+            "coverage": 0.16666666666666666,
+            "evidence": {
+              "tier": 0,
+              "spine": 4,
+              "coverage": 7.5,
+              "duration": 9,
+              "language": 10,
+              "freshness": 8.104306359323903,
+              "credibility": 0,
+              "educational": 10
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UC5CugyvTdOloiuTc9nN09TA",
+            "discovery": {
+              "provider": "playlist",
+              "playlistId": "PLcwrIWK7WBcQmoBMuBRnRv1LaGUEdbYCT"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/XWxKk5siLtA/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T09:11:29.341Z",
+            "description": "",
+            "publishedAt": "2024-09-12T12:00:41Z",
+            "channelTitle": "Pragmatic Works",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              3
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 772,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          },
+          {
+            "focus": true,
+            "score": 47,
+            "title": "Understanding the Semantic Layer in AI-Driven Data Analytics [GoodTalks]",
+            "videoId": "vQewaZWY9zo",
+            "captions": true,
+            "coverage": 0.16666666666666666,
+            "evidence": {
+              "tier": 0,
+              "spine": 0,
+              "coverage": 7.5,
+              "duration": 12,
+              "language": 10,
+              "freshness": 7.478646031014188,
+              "credibility": 0,
+              "educational": 10
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCLNkKOa8zBp_Owtm4Vs-ANg",
+            "discovery": {
+              "provider": "web"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/vQewaZWY9zo/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T09:11:30.702Z",
+            "description": "",
+            "publishedAt": "2023-12-13T06:33:55Z",
+            "channelTitle": "GoodData·AI",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              3
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 1703,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-US"
+          },
+          {
+            "focus": true,
+            "score": 46,
+            "title": "The Semantic Layer Demo Everyone Talks About But Never Shows",
+            "videoId": "ErT2fFqf3Pw",
+            "captions": true,
+            "coverage": 0.16666666666666666,
+            "evidence": {
+              "tier": 0,
+              "spine": 0,
+              "coverage": 7.5,
+              "duration": 9,
+              "language": 10,
+              "freshness": 9.553037223521434,
+              "credibility": 0,
+              "educational": 10
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCmGKFPSdi2utaninaY9LamA",
+            "discovery": {
+              "provider": "local"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/ErT2fFqf3Pw/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T09:11:30.950Z",
+            "description": "",
+            "publishedAt": "2026-06-09T11:30:04Z",
+            "channelTitle": "The Strategist Corner",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              3
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 591,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          },
+          {
+            "focus": true,
+            "score": 45,
+            "title": "DBT Semantic Layer | Workshop",
+            "videoId": "3YXqY1lbTFI",
+            "captions": false,
+            "coverage": 0.16666666666666666,
+            "evidence": {
+              "tier": 0,
+              "spine": 0,
+              "coverage": 7.5,
+              "duration": 12,
+              "language": 10,
+              "freshness": 9.401340141519,
+              "credibility": 0,
+              "educational": 6
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCnO5iETX7Q72PCvafzlsoOg",
+            "discovery": {
+              "provider": "local"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/3YXqY1lbTFI/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T09:11:30.950Z",
+            "description": "",
+            "publishedAt": "2026-04-03T23:46:09Z",
+            "channelTitle": "Surfalytics | Fast Track to Data Career",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              3
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 4084,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          },
+          {
+            "focus": true,
+            "score": 38,
+            "title": "Semantic Models and Metrics on dbt",
+            "videoId": "YRn2dEJ5qOQ",
+            "captions": false,
+            "coverage": 0.16666666666666666,
+            "evidence": {
+              "tier": 0,
+              "spine": 0,
+              "coverage": 7.5,
+              "duration": 12,
+              "language": 10,
+              "freshness": 8.304796572537201,
+              "credibility": 0,
+              "educational": 0
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCgnp-_PHxGdZ3aeYyO7Apzg",
+            "discovery": {
+              "provider": "local"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/YRn2dEJ5qOQ/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T09:11:30.950Z",
+            "description": "",
+            "publishedAt": "2024-12-09T09:00:29Z",
+            "channelTitle": "Scalefree",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              3
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 2582,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        ],
+        "reviewPass": "af3b8ee70202903d59cff15ae518157bba98b3d00319cd0bfb8c63182919d21a"
+      },
+      "videos": [
+        {
+          "orderIndex": 1,
+          "youtubeVideoId": "Dbr8jmtfZ7Q",
+          "title": "Designing & Building Metric Trees",
+          "durationSeconds": 1667,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Designing & Building Metric Trees",
+            "videoId": "Dbr8jmtfZ7Q",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCAezwIIm1SfsqdmbQI-65pA",
+            "rationale": "Metric trees, then the semantic layer.",
+            "thumbnail": "https://i.ytimg.com/vi/Dbr8jmtfZ7Q/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T12:40:15.966Z",
+            "description": "",
+            "publishedAt": "2023-05-11T18:59:31Z",
+            "channelTitle": "AI Council",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 1667,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 2,
+          "youtubeVideoId": "9eV8XHLe_fI",
+          "title": "Finally. Semantic Layer. Explained in 9 minutes.",
+          "durationSeconds": 545,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Finally. Semantic Layer. Explained in 9 minutes.",
+            "videoId": "9eV8XHLe_fI",
+            "captions": true,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCh9l1xKhyjbIKueriCjMJVA",
+            "rationale": "Metric trees, then the semantic layer.",
+            "thumbnail": "https://i.ytimg.com/vi/9eV8XHLe_fI/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T12:40:15.966Z",
+            "description": "",
+            "publishedAt": "2026-08-08T13:05:33Z",
+            "channelTitle": "Dawn Choo",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 545,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-US"
+          }
+        }
+      ],
       "fallbackSuggestions": []
     },
     {
@@ -42,8 +989,311 @@
       "moduleOrder": 3,
       "itemOrder": 1,
       "title": "Class 05: Power Query M Transformations & BI Data Modeling",
-      "sourcing": null,
-      "videos": [],
+      "sourcing": {
+        "reason": "Chosen in topic review. Confirm teaching quality and coverage.",
+        "status": "selected",
+        "backups": [],
+        "searched": 28,
+        "checkedAt": "2026-12-22T10:01:10.799Z",
+        "rationale": "Power Query cleaning with some M, then star schema, relationships, filter direction, date table and model size.",
+        "waterfall": "e892f9cb9ce6e906d5bb9e743cd9fdd2cd4ad06d4360819dc3d782aac43f33da",
+        "candidates": [
+          {
+            "focus": true,
+            "score": 51,
+            "title": "RELATEDTABLE vs RELATED in DAX | Power BI ( IMPORTANT INTERVIEW question 🔥🔥)",
+            "videoId": "QhWOJHpMYek",
+            "captions": true,
+            "coverage": 0.16666666666666666,
+            "evidence": {
+              "tier": 0,
+              "spine": 14,
+              "coverage": 7.5,
+              "duration": 9,
+              "language": 10,
+              "freshness": 6.780972583624864,
+              "credibility": 0,
+              "educational": 4
+            },
+            "language": "Hindi",
+            "available": true,
+            "channelId": "UCJg_Xyh8abxHjoRUjGq3FUw",
+            "discovery": {
+              "spine": "module",
+              "provider": "playlist",
+              "playlistId": "PLFbjn94wCCeUJIvCpU6lQ1RUTFhvB_CiQ"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/QhWOJHpMYek/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T09:05:44.351Z",
+            "description": "",
+            "publishedAt": "2023-02-10T11:30:14Z",
+            "channelTitle": "House of Concepts",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              2
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 643,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "hi"
+          },
+          {
+            "focus": true,
+            "score": 50,
+            "title": "FILTER function in DAX | Power BI | Interview Question | Table Function | Virtual table",
+            "videoId": "QhbmSfqV-Zs",
+            "captions": false,
+            "coverage": 0.16666666666666666,
+            "evidence": {
+              "tier": 0,
+              "spine": 14,
+              "coverage": 7.5,
+              "duration": 12,
+              "language": 10,
+              "freshness": 6.6760216105100945,
+              "credibility": 0,
+              "educational": 0
+            },
+            "language": "Hindi",
+            "available": true,
+            "channelId": "UCJg_Xyh8abxHjoRUjGq3FUw",
+            "discovery": {
+              "spine": "module",
+              "provider": "playlist",
+              "playlistId": "PLFbjn94wCCeUJIvCpU6lQ1RUTFhvB_CiQ"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/QhbmSfqV-Zs/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T09:05:44.351Z",
+            "description": "",
+            "publishedAt": "2022-12-26T11:30:13Z",
+            "channelTitle": "House of Concepts",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              2
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 923,
+            "declaredLanguage": {
+              "agreed": 8,
+              "tagged": 8,
+              "playlistId": "PLFbjn94wCCeUJIvCpU6lQ1RUTFhvB_CiQ"
+            },
+            "languageConfirmed": true
+          },
+          {
+            "focus": true,
+            "score": 50,
+            "title": "ALLEXCEPT Function in DAX | Interview Scenario | Power BI | Calculate Modifier | Table function",
+            "videoId": "L-V60NUvysQ",
+            "captions": false,
+            "coverage": 0.16666666666666666,
+            "evidence": {
+              "tier": 0,
+              "spine": 14,
+              "coverage": 7.5,
+              "duration": 12,
+              "language": 10,
+              "freshness": 6.6988369016760885,
+              "credibility": 0,
+              "educational": 0
+            },
+            "language": "Hindi",
+            "available": true,
+            "channelId": "UCJg_Xyh8abxHjoRUjGq3FUw",
+            "discovery": {
+              "spine": "module",
+              "provider": "playlist",
+              "playlistId": "PLFbjn94wCCeUJIvCpU6lQ1RUTFhvB_CiQ"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/L-V60NUvysQ/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T09:05:44.351Z",
+            "description": "",
+            "publishedAt": "2023-01-05T11:30:08Z",
+            "channelTitle": "House of Concepts",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              2
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 1175,
+            "declaredLanguage": {
+              "agreed": 8,
+              "tagged": 8,
+              "playlistId": "PLFbjn94wCCeUJIvCpU6lQ1RUTFhvB_CiQ"
+            },
+            "languageConfirmed": true
+          },
+          {
+            "focus": true,
+            "score": 47,
+            "title": "DISTINCT Function in DAX | Table Function | Power BI | Interview Scenario | Hands-On",
+            "videoId": "76a2zpkVXRg",
+            "captions": false,
+            "coverage": 0.16666666666666666,
+            "evidence": {
+              "tier": 0,
+              "spine": 14,
+              "coverage": 7.5,
+              "duration": 9,
+              "language": 10,
+              "freshness": 6.680584457494656,
+              "credibility": 0,
+              "educational": 0
+            },
+            "language": "Hindi",
+            "available": true,
+            "channelId": "UCJg_Xyh8abxHjoRUjGq3FUw",
+            "discovery": {
+              "spine": "module",
+              "provider": "playlist",
+              "playlistId": "PLFbjn94wCCeUJIvCpU6lQ1RUTFhvB_CiQ"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/76a2zpkVXRg/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T09:05:44.351Z",
+            "description": "",
+            "publishedAt": "2022-12-28T11:30:04Z",
+            "channelTitle": "House of Concepts",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              2
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 719,
+            "declaredLanguage": {
+              "agreed": 8,
+              "tagged": 8,
+              "playlistId": "PLFbjn94wCCeUJIvCpU6lQ1RUTFhvB_CiQ"
+            },
+            "languageConfirmed": true
+          },
+          {
+            "focus": true,
+            "score": 47,
+            "title": "VALUES function in DAX | DISTINCT vs VALUES | Power BI | Interview Scenario | Table Function",
+            "videoId": "tociHxd2X3w",
+            "captions": false,
+            "coverage": 0.16666666666666666,
+            "evidence": {
+              "tier": 0,
+              "spine": 14,
+              "coverage": 7.5,
+              "duration": 9,
+              "language": 10,
+              "freshness": 6.694274239565113,
+              "credibility": 0,
+              "educational": 0
+            },
+            "language": "Hindi",
+            "available": true,
+            "channelId": "UCJg_Xyh8abxHjoRUjGq3FUw",
+            "discovery": {
+              "spine": "module",
+              "provider": "playlist",
+              "playlistId": "PLFbjn94wCCeUJIvCpU6lQ1RUTFhvB_CiQ"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/tociHxd2X3w/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T09:05:44.352Z",
+            "description": "",
+            "publishedAt": "2023-01-03T11:30:24Z",
+            "channelTitle": "House of Concepts",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              2
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 789,
+            "declaredLanguage": {
+              "agreed": 8,
+              "tagged": 8,
+              "playlistId": "PLFbjn94wCCeUJIvCpU6lQ1RUTFhvB_CiQ"
+            },
+            "languageConfirmed": true
+          }
+        ]
+      },
+      "videos": [
+        {
+          "orderIndex": 1,
+          "youtubeVideoId": "MMdcczmULrU",
+          "title": "Power Query - Beginner to PRO Masterclass in 30 minutes",
+          "durationSeconds": 2117,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Power Query - Beginner to PRO Masterclass in 30 minutes",
+            "videoId": "MMdcczmULrU",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UC8uU_wruBMHeeRma49dtZKA",
+            "rationale": "Power Query cleaning with some M, then star schema, relationships, filter direction, date table and model size.",
+            "thumbnail": "https://i.ytimg.com/vi/MMdcczmULrU/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T10:01:10.728Z",
+            "description": "",
+            "publishedAt": "2024-08-13T08:00:17Z",
+            "channelTitle": "Chandoo",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 2117,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-IN"
+          }
+        },
+        {
+          "orderIndex": 2,
+          "youtubeVideoId": "-U-QF_HcHdw",
+          "title": "Power BI Data Modeling Made Easy: Star Schema, Relationships & Date Table ⭐ Full Course Ep 3",
+          "durationSeconds": 2779,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 67,
+            "title": "Power BI Data Modeling Made Easy: Star Schema, Relationships & Date Table ⭐ Full Course Ep 3",
+            "videoId": "-U-QF_HcHdw",
+            "captions": true,
+            "coverage": 0.3333333333333333,
+            "evidence": {
+              "coverage": 15,
+              "duration": 12,
+              "language": 10,
+              "freshness": 9.931124335632832,
+              "credibility": 0,
+              "educational": 20
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCeh_Q8KB8-MmkGRo7WASccQ",
+            "estimated": true,
+            "rationale": "Power Query cleaning with some M, then star schema, relationships, filter direction, date table and model size.",
+            "thumbnail": "https://i.ytimg.com/vi/-U-QF_HcHdw/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T10:01:10.727Z",
+            "description": "",
+            "publishedAt": "2026-11-22T05:30:10Z",
+            "channelTitle": "AItecheasy",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              2,
+              5
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 2779,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        }
+      ],
       "fallbackSuggestions": []
     },
     {
@@ -51,8 +1301,220 @@
       "moduleOrder": 3,
       "itemOrder": 3,
       "title": "Class 06: DAX Measures, CALCULATE & Time Intelligence",
-      "sourcing": null,
-      "videos": [],
+      "sourcing": {
+        "reason": "Metadata estimate. Confirm teaching quality and coverage.",
+        "status": "selected",
+        "backups": [],
+        "coverage": {
+          "total": 6,
+          "matched": 3
+        },
+        "searched": 29,
+        "checkedAt": "2026-12-22T05:09:31.305Z",
+        "waterfall": "5f0264abf33acc9eb804c935db8c83d3c501fac3f2b81a8bb8669c90928263a5",
+        "candidates": [
+          {
+            "focus": true,
+            "score": 58,
+            "title": "Calculate Function in Power BI | Filter Context | Filter Override | Interview Preparation | DAX",
+            "videoId": "Luz-V3iquLQ",
+            "captions": false,
+            "coverage": 0.3333333333333333,
+            "evidence": {
+              "tier": 0,
+              "spine": 14,
+              "coverage": 15,
+              "duration": 12,
+              "language": 10,
+              "freshness": 6.649017291661385,
+              "credibility": 0,
+              "educational": 0
+            },
+            "language": "Hindi",
+            "available": true,
+            "channelId": "UCJg_Xyh8abxHjoRUjGq3FUw",
+            "discovery": {
+              "spine": "module",
+              "provider": "playlist",
+              "playlistId": "PLFbjn94wCCeUJIvCpU6lQ1RUTFhvB_CiQ"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/Luz-V3iquLQ/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:09:17.594Z",
+            "description": "",
+            "publishedAt": "2022-12-14T11:30:05Z",
+            "channelTitle": "House of Concepts",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              0,
+              1
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 1140,
+            "declaredLanguage": {
+              "agreed": 8,
+              "tagged": 8,
+              "playlistId": "PLFbjn94wCCeUJIvCpU6lQ1RUTFhvB_CiQ"
+            },
+            "languageConfirmed": true
+          },
+          {
+            "focus": true,
+            "score": 58,
+            "title": "SUM vs SUMX in DAX | Interview Question | Power BI | Aggregators vs Iterators | Row Context",
+            "videoId": "TU9YHfQbs6o",
+            "captions": false,
+            "coverage": 0.3333333333333333,
+            "evidence": {
+              "tier": 0,
+              "spine": 14,
+              "coverage": 15,
+              "duration": 12,
+              "language": 10,
+              "freshness": 6.669551198971616,
+              "credibility": 0,
+              "educational": 0
+            },
+            "language": "Hindi",
+            "available": true,
+            "channelId": "UCJg_Xyh8abxHjoRUjGq3FUw",
+            "discovery": {
+              "spine": "module",
+              "provider": "playlist",
+              "playlistId": "PLFbjn94wCCeUJIvCpU6lQ1RUTFhvB_CiQ"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/TU9YHfQbs6o/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:09:17.594Z",
+            "description": "",
+            "publishedAt": "2022-12-23T11:30:06Z",
+            "channelTitle": "House of Concepts",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              0,
+              2
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 930,
+            "declaredLanguage": {
+              "agreed": 8,
+              "tagged": 8,
+              "playlistId": "PLFbjn94wCCeUJIvCpU6lQ1RUTFhvB_CiQ"
+            },
+            "languageConfirmed": true
+          }
+        ]
+      },
+      "videos": [
+        {
+          "orderIndex": 1,
+          "youtubeVideoId": "Luz-V3iquLQ",
+          "title": "Calculate Function in Power BI | Filter Context | Filter Override | Interview Preparation | DAX",
+          "durationSeconds": 1140,
+          "youtubeStatus": "active",
+          "metadata": {
+            "focus": true,
+            "score": 58,
+            "title": "Calculate Function in Power BI | Filter Context | Filter Override | Interview Preparation | DAX",
+            "videoId": "Luz-V3iquLQ",
+            "captions": false,
+            "coverage": 0.3333333333333333,
+            "evidence": {
+              "tier": 0,
+              "spine": 14,
+              "coverage": 15,
+              "duration": 12,
+              "language": 10,
+              "freshness": 6.649017291661385,
+              "credibility": 0,
+              "educational": 0
+            },
+            "language": "Hindi",
+            "available": true,
+            "channelId": "UCJg_Xyh8abxHjoRUjGq3FUw",
+            "discovery": {
+              "spine": "module",
+              "provider": "playlist",
+              "playlistId": "PLFbjn94wCCeUJIvCpU6lQ1RUTFhvB_CiQ"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/Luz-V3iquLQ/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:09:17.594Z",
+            "description": "",
+            "publishedAt": "2022-12-14T11:30:05Z",
+            "channelTitle": "House of Concepts",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              0,
+              1
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 1140,
+            "declaredLanguage": {
+              "agreed": 8,
+              "tagged": 8,
+              "playlistId": "PLFbjn94wCCeUJIvCpU6lQ1RUTFhvB_CiQ"
+            },
+            "languageConfirmed": true
+          }
+        },
+        {
+          "orderIndex": 2,
+          "youtubeVideoId": "TU9YHfQbs6o",
+          "title": "SUM vs SUMX in DAX | Interview Question | Power BI | Aggregators vs Iterators | Row Context",
+          "durationSeconds": 930,
+          "youtubeStatus": "active",
+          "metadata": {
+            "focus": true,
+            "score": 58,
+            "title": "SUM vs SUMX in DAX | Interview Question | Power BI | Aggregators vs Iterators | Row Context",
+            "videoId": "TU9YHfQbs6o",
+            "captions": false,
+            "coverage": 0.3333333333333333,
+            "evidence": {
+              "tier": 0,
+              "spine": 14,
+              "coverage": 15,
+              "duration": 12,
+              "language": 10,
+              "freshness": 6.669551198971616,
+              "credibility": 0,
+              "educational": 0
+            },
+            "language": "Hindi",
+            "available": true,
+            "channelId": "UCJg_Xyh8abxHjoRUjGq3FUw",
+            "discovery": {
+              "spine": "module",
+              "provider": "playlist",
+              "playlistId": "PLFbjn94wCCeUJIvCpU6lQ1RUTFhvB_CiQ"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/TU9YHfQbs6o/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:09:17.594Z",
+            "description": "",
+            "publishedAt": "2022-12-23T11:30:06Z",
+            "channelTitle": "House of Concepts",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              0,
+              2
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 930,
+            "declaredLanguage": {
+              "agreed": 8,
+              "tagged": 8,
+              "playlistId": "PLFbjn94wCCeUJIvCpU6lQ1RUTFhvB_CiQ"
+            },
+            "languageConfirmed": true
+          }
+        }
+      ],
       "fallbackSuggestions": []
     },
     {
@@ -60,8 +1522,272 @@
       "moduleOrder": 4,
       "itemOrder": 1,
       "title": "Class 07: Tableau & Looker Interactive Dashboards",
-      "sourcing": null,
-      "videos": [],
+      "sourcing": {
+        "reason": "Metadata estimate. Confirm teaching quality and coverage.",
+        "status": "selected",
+        "backups": [],
+        "coverage": {
+          "total": 6,
+          "matched": 2
+        },
+        "searched": 260,
+        "checkedAt": "2026-12-22T05:53:31.715Z",
+        "waterfall": "5233157cd08df06f1951a01752d9ce05167d523ef81ef89287d94ffe80226679",
+        "candidates": [
+          {
+            "focus": true,
+            "score": 57,
+            "title": "Looker Parameters Explained | Dynamic Measures, Filters & Calculations with Real Examples",
+            "videoId": "6bMTMyO-7xw",
+            "captions": false,
+            "coverage": 0.3333333333333333,
+            "evidence": {
+              "tier": 0,
+              "spine": 4,
+              "coverage": 15,
+              "duration": 9,
+              "language": 10,
+              "freshness": 9.3312808507565,
+              "credibility": 0,
+              "educational": 10
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCQDD6cHJrOUk76HhPWr4ytw",
+            "discovery": {
+              "provider": "playlist",
+              "playlistId": "PLWeUqPFaZScL9oBmC2EaQDVge2UR0f2E_"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/6bMTMyO-7xw/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:53:14.619Z",
+            "description": "",
+            "publishedAt": "2026-03-04T03:30:06Z",
+            "channelTitle": "Tech Tutorials",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              1,
+              2
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 397,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-IN"
+          },
+          {
+            "focus": false,
+            "score": 53,
+            "title": "Looker Model Files and Relationships Explained | LookML Joins, Explores & Data Modeling Tutorial",
+            "videoId": "MUwX6Ek6DX8",
+            "captions": false,
+            "coverage": 0.16666666666666666,
+            "evidence": {
+              "tier": 0,
+              "spine": 4,
+              "coverage": 7.5,
+              "duration": 12,
+              "language": 10,
+              "freshness": 9.475113239784816,
+              "credibility": 0,
+              "educational": 10
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCQDD6cHJrOUk76HhPWr4ytw",
+            "discovery": {
+              "provider": "playlist",
+              "playlistId": "PLWeUqPFaZScL9oBmC2EaQDVge2UR0f2E_"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/MUwX6Ek6DX8/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:53:14.620Z",
+            "description": "",
+            "publishedAt": "2026-05-06T04:30:12Z",
+            "channelTitle": "Tech Tutorials",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              2
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 2046,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-IN"
+          },
+          {
+            "focus": false,
+            "score": 50,
+            "title": "Looker Derived Tables Explained | Native vs SQL Derived Tables | LookML Tutorial",
+            "videoId": "aTxnaf36QpY",
+            "captions": false,
+            "coverage": 0.16666666666666666,
+            "evidence": {
+              "tier": 0,
+              "spine": 4,
+              "coverage": 7.5,
+              "duration": 9,
+              "language": 10,
+              "freshness": 9.751197342135228,
+              "credibility": 0,
+              "educational": 10
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCQDD6cHJrOUk76HhPWr4ytw",
+            "discovery": {
+              "provider": "playlist",
+              "playlistId": "PLWeUqPFaZScL9oBmC2EaQDVge2UR0f2E_"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/aTxnaf36QpY/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:53:14.620Z",
+            "description": "",
+            "publishedAt": "2026-09-04T04:41:14Z",
+            "channelTitle": "Tech Tutorials",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              2
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 372,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-IN"
+          },
+          {
+            "focus": false,
+            "score": 50,
+            "title": "Looker's Semantic Model Walkthrough | Develop Menu Explained | Complete LookML Tutorial",
+            "videoId": "FeJYLEqt3Zw",
+            "captions": false,
+            "coverage": 0.16666666666666666,
+            "evidence": {
+              "tier": 0,
+              "spine": 4,
+              "coverage": 7.5,
+              "duration": 9,
+              "language": 10,
+              "freshness": 9.726013181531549,
+              "credibility": 0,
+              "educational": 10
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCQDD6cHJrOUk76HhPWr4ytw",
+            "discovery": {
+              "provider": "playlist",
+              "playlistId": "PLWeUqPFaZScL9oBmC2EaQDVge2UR0f2E_"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/FeJYLEqt3Zw/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:53:14.619Z",
+            "description": "",
+            "publishedAt": "2026-08-24T03:46:12Z",
+            "channelTitle": "Tech Tutorials",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              2
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 399,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-IN"
+          },
+          {
+            "focus": false,
+            "score": 50,
+            "title": "Dynamic Derived Tables with Template Filters in Looker 🔥 | Step-by-Step LookML Tutorial",
+            "videoId": "dXBQkUE8MAY",
+            "captions": false,
+            "coverage": 0.16666666666666666,
+            "evidence": {
+              "tier": 0,
+              "spine": 4,
+              "coverage": 7.5,
+              "duration": 9,
+              "language": 10,
+              "freshness": 9.379193239531311,
+              "credibility": 0,
+              "educational": 10
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCQDD6cHJrOUk76HhPWr4ytw",
+            "discovery": {
+              "provider": "playlist",
+              "playlistId": "PLWeUqPFaZScL9oBmC2EaQDVge2UR0f2E_"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/dXBQkUE8MAY/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:53:14.620Z",
+            "description": "",
+            "publishedAt": "2026-03-25T03:30:06Z",
+            "channelTitle": "Tech Tutorials",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              2
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 652,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-IN"
+          }
+        ],
+        "reviewPass": "70400f47adf7f00eca50fac5af1b6a3a7449dbf0593d5f00ba469db51bec651f"
+      },
+      "videos": [
+        {
+          "orderIndex": 1,
+          "youtubeVideoId": "6bMTMyO-7xw",
+          "title": "Looker Parameters Explained | Dynamic Measures, Filters & Calculations with Real Examples",
+          "durationSeconds": 397,
+          "youtubeStatus": "active",
+          "metadata": {
+            "focus": true,
+            "score": 57,
+            "title": "Looker Parameters Explained | Dynamic Measures, Filters & Calculations with Real Examples",
+            "videoId": "6bMTMyO-7xw",
+            "captions": false,
+            "coverage": 0.3333333333333333,
+            "evidence": {
+              "tier": 0,
+              "spine": 4,
+              "coverage": 15,
+              "duration": 9,
+              "language": 10,
+              "freshness": 9.3312808507565,
+              "credibility": 0,
+              "educational": 10
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCQDD6cHJrOUk76HhPWr4ytw",
+            "discovery": {
+              "provider": "playlist",
+              "playlistId": "PLWeUqPFaZScL9oBmC2EaQDVge2UR0f2E_"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/6bMTMyO-7xw/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:53:14.619Z",
+            "description": "",
+            "publishedAt": "2026-03-04T03:30:06Z",
+            "channelTitle": "Tech Tutorials",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              1,
+              2
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 397,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-IN"
+          }
+        }
+      ],
       "fallbackSuggestions": []
     },
     {
@@ -69,8 +1795,290 @@
       "moduleOrder": 4,
       "itemOrder": 3,
       "title": "Class 08: Executive Reporting, Narrative Decks & BI Case Defense",
-      "sourcing": null,
-      "videos": [],
+      "sourcing": {
+        "reason": "Chosen in topic review. Confirm teaching quality and coverage.",
+        "status": "selected",
+        "backups": [],
+        "searched": 305,
+        "checkedAt": "2026-12-22T12:40:16.067Z",
+        "rationale": "Turning slides into a story, then a storytelling framework. Defending a case in an interview is not covered.",
+        "waterfall": "3a1709af9f6823bc5bd9aeaadaa43ce73062ecfd63e320da16ff9c61b0c56fb1",
+        "candidates": [
+          {
+            "focus": false,
+            "score": 47,
+            "title": "SCENARIO based POWER BI INTERVIEW question !! Complete Solution",
+            "videoId": "rBwOrhET7vE",
+            "captions": false,
+            "coverage": 0.16666666666666666,
+            "evidence": {
+              "tier": 0,
+              "spine": 4,
+              "coverage": 7.5,
+              "duration": 12,
+              "language": 10,
+              "freshness": 7.024898337827761,
+              "credibility": 0,
+              "educational": 6
+            },
+            "language": "Hindi",
+            "available": true,
+            "channelId": "UCJg_Xyh8abxHjoRUjGq3FUw",
+            "discovery": {
+              "provider": "playlist",
+              "playlistId": "PLFbjn94wCCeUJIvCpU6lQ1RUTFhvB_CiQ"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/rBwOrhET7vE/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T09:11:29.342Z",
+            "description": "",
+            "publishedAt": "2023-05-28T09:30:10Z",
+            "channelTitle": "House of Concepts",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              5
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 927,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "hi"
+          },
+          {
+            "focus": false,
+            "score": 41,
+            "title": "RELATEDTABLE vs RELATED in DAX | Power BI ( IMPORTANT INTERVIEW question 🔥🔥)",
+            "videoId": "QhWOJHpMYek",
+            "captions": true,
+            "coverage": 0.16666666666666666,
+            "evidence": {
+              "tier": 0,
+              "spine": 4,
+              "coverage": 7.5,
+              "duration": 9,
+              "language": 10,
+              "freshness": 6.780963543488731,
+              "credibility": 0,
+              "educational": 4
+            },
+            "language": "Hindi",
+            "available": true,
+            "channelId": "UCJg_Xyh8abxHjoRUjGq3FUw",
+            "discovery": {
+              "provider": "playlist",
+              "playlistId": "PLFbjn94wCCeUJIvCpU6lQ1RUTFhvB_CiQ"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/QhWOJHpMYek/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T09:11:29.341Z",
+            "description": "",
+            "publishedAt": "2023-02-10T11:30:14Z",
+            "channelTitle": "House of Concepts",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              5
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 643,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "hi"
+          },
+          {
+            "focus": false,
+            "score": 40,
+            "title": "KEEPFILTERS in DAX | Power BI | CALCULATE Modifier | Hands-On | Interview Preparation",
+            "videoId": "hBFou2-1MFE",
+            "captions": false,
+            "coverage": 0.16666666666666666,
+            "evidence": {
+              "tier": 0,
+              "spine": 4,
+              "coverage": 7.5,
+              "duration": 12,
+              "language": 10,
+              "freshness": 6.653197305561893,
+              "credibility": 0,
+              "educational": 0
+            },
+            "language": "Hindi",
+            "available": true,
+            "channelId": "UCJg_Xyh8abxHjoRUjGq3FUw",
+            "discovery": {
+              "provider": "playlist",
+              "playlistId": "PLFbjn94wCCeUJIvCpU6lQ1RUTFhvB_CiQ"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/hBFou2-1MFE/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T09:11:29.342Z",
+            "description": "",
+            "publishedAt": "2022-12-16T11:30:19Z",
+            "channelTitle": "House of Concepts",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              5
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 904,
+            "declaredLanguage": {
+              "agreed": 8,
+              "tagged": 8,
+              "playlistId": "PLFbjn94wCCeUJIvCpU6lQ1RUTFhvB_CiQ"
+            },
+            "languageConfirmed": true
+          },
+          {
+            "focus": false,
+            "score": 40,
+            "title": "FILTER function in DAX | Power BI | Interview Question | Table Function | Virtual table",
+            "videoId": "QhbmSfqV-Zs",
+            "captions": false,
+            "coverage": 0.16666666666666666,
+            "evidence": {
+              "tier": 0,
+              "spine": 4,
+              "coverage": 7.5,
+              "duration": 12,
+              "language": 10,
+              "freshness": 6.676012570321149,
+              "credibility": 0,
+              "educational": 0
+            },
+            "language": "Hindi",
+            "available": true,
+            "channelId": "UCJg_Xyh8abxHjoRUjGq3FUw",
+            "discovery": {
+              "provider": "playlist",
+              "playlistId": "PLFbjn94wCCeUJIvCpU6lQ1RUTFhvB_CiQ"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/QhbmSfqV-Zs/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T09:11:29.341Z",
+            "description": "",
+            "publishedAt": "2022-12-26T11:30:13Z",
+            "channelTitle": "House of Concepts",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              5
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 923,
+            "declaredLanguage": {
+              "agreed": 8,
+              "tagged": 8,
+              "playlistId": "PLFbjn94wCCeUJIvCpU6lQ1RUTFhvB_CiQ"
+            },
+            "languageConfirmed": true
+          },
+          {
+            "focus": false,
+            "score": 40,
+            "title": "ALLEXCEPT Function in DAX | Interview Scenario | Power BI | Calculate Modifier | Table function",
+            "videoId": "L-V60NUvysQ",
+            "captions": false,
+            "coverage": 0.16666666666666666,
+            "evidence": {
+              "tier": 0,
+              "spine": 4,
+              "coverage": 7.5,
+              "duration": 12,
+              "language": 10,
+              "freshness": 6.69882786151355,
+              "credibility": 0,
+              "educational": 0
+            },
+            "language": "Hindi",
+            "available": true,
+            "channelId": "UCJg_Xyh8abxHjoRUjGq3FUw",
+            "discovery": {
+              "provider": "playlist",
+              "playlistId": "PLFbjn94wCCeUJIvCpU6lQ1RUTFhvB_CiQ"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/L-V60NUvysQ/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T09:11:29.341Z",
+            "description": "",
+            "publishedAt": "2023-01-05T11:30:08Z",
+            "channelTitle": "House of Concepts",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              5
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 1175,
+            "declaredLanguage": {
+              "agreed": 8,
+              "tagged": 8,
+              "playlistId": "PLFbjn94wCCeUJIvCpU6lQ1RUTFhvB_CiQ"
+            },
+            "languageConfirmed": true
+          }
+        ],
+        "reviewPass": "3a1529ed2ec3b7db7ad04f06fce1b28ac3cc0aed1718ebb42a2e3ad27098ec8a"
+      },
+      "videos": [
+        {
+          "orderIndex": 1,
+          "youtubeVideoId": "PoGv0dViLAo",
+          "title": "transform: a storytelling with data mini-workshop",
+          "durationSeconds": 3134,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "transform: a storytelling with data mini-workshop",
+            "videoId": "PoGv0dViLAo",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCjhGlILWNloXJdR2NTCBMlA",
+            "rationale": "Turning slides into a story, then a storytelling framework. Defending a case in an interview is not covered.",
+            "thumbnail": "https://i.ytimg.com/vi/PoGv0dViLAo/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T12:40:15.966Z",
+            "description": "",
+            "publishedAt": "2025-06-26T16:23:19Z",
+            "channelTitle": "storytelling with data",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 3134,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-US"
+          }
+        },
+        {
+          "orderIndex": 2,
+          "youtubeVideoId": "ry4wu8ZRvUM",
+          "title": "The ONLY Data Storytelling Framework You Need (Real Demo)",
+          "durationSeconds": 666,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "The ONLY Data Storytelling Framework You Need (Real Demo)",
+            "videoId": "ry4wu8ZRvUM",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UC1BfD4tqpp-M7Y6zaAypupA",
+            "rationale": "Turning slides into a story, then a storytelling framework. Defending a case in an interview is not covered.",
+            "thumbnail": "https://i.ytimg.com/vi/ry4wu8ZRvUM/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T12:40:15.967Z",
+            "description": "",
+            "publishedAt": "2026-09-17T13:00:08Z",
+            "channelTitle": "Christine Jiang",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 666,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        }
+      ],
       "fallbackSuggestions": []
     }
   ]

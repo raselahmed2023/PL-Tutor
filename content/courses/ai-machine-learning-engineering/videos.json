@@ -6,17 +6,563 @@
       "moduleOrder": 1,
       "itemOrder": 1,
       "title": "Class 01: Linear Algebra, Probability & Optimization for ML",
-      "sourcing": null,
-      "videos": [],
-      "fallbackSuggestions": []
+      "sourcing": {
+        "reason": "Metadata estimate. Confirm teaching quality and coverage.",
+        "status": "selected",
+        "backups": [
+          {
+            "score": 71,
+            "title": "Momentum-based gradient descent from scratch: optimization | Foundations for ML  [Lecture 24]",
+            "videoId": "61EjKK-_XXU",
+            "captions": false,
+            "coverage": 0.3333333333333333,
+            "evidence": {
+              "tier": 12,
+              "spine": 4,
+              "coverage": 15,
+              "duration": 12,
+              "language": 10,
+              "freshness": 8.382476397471079,
+              "credibility": 0,
+              "educational": 10
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCdEov4L0bpJ_h6W3sJxkfUA",
+            "discovery": {
+              "provider": "playlist",
+              "playlistId": "PLPTV0NXA_ZSjyVzO7GZqCqV_47-uC2N38"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/61EjKK-_XXU/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:03:21.253Z",
+            "description": "",
+            "publishedAt": "2025-01-12T06:00:06Z",
+            "channelTitle": "Vizuara",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              1,
+              4
+            ],
+            "youtubeVideoId": "61EjKK-_XXU",
+            "defaultLanguage": "en",
+            "durationSeconds": 2718,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-IN"
+          },
+          {
+            "score": 71,
+            "title": "Stochastic Gradient Descent from scratch | Intro to Optimization | Foundations for ML  [Lecture 23]",
+            "videoId": "poE7rz7o0FI",
+            "captions": false,
+            "coverage": 0.3333333333333333,
+            "evidence": {
+              "tier": 12,
+              "spine": 4,
+              "coverage": 15,
+              "duration": 12,
+              "language": 10,
+              "freshness": 8.3782460377215,
+              "credibility": 0,
+              "educational": 10
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCdEov4L0bpJ_h6W3sJxkfUA",
+            "discovery": {
+              "provider": "playlist",
+              "playlistId": "PLPTV0NXA_ZSjyVzO7GZqCqV_47-uC2N38"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/poE7rz7o0FI/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:03:21.254Z",
+            "description": "",
+            "publishedAt": "2025-01-10T09:30:06Z",
+            "channelTitle": "Vizuara",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              1,
+              4
+            ],
+            "youtubeVideoId": "poE7rz7o0FI",
+            "defaultLanguage": "en",
+            "durationSeconds": 2659,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-IN"
+          },
+          {
+            "score": 71,
+            "title": "Introduction to Optimization for Machine Learning [Lecture 22]",
+            "videoId": "XZyaJLb3DOs",
+            "captions": false,
+            "coverage": 0.3333333333333333,
+            "evidence": {
+              "tier": 12,
+              "spine": 4,
+              "coverage": 15,
+              "duration": 12,
+              "language": 10,
+              "freshness": 8.37368295307628,
+              "credibility": 0,
+              "educational": 10
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCdEov4L0bpJ_h6W3sJxkfUA",
+            "discovery": {
+              "provider": "playlist",
+              "playlistId": "PLPTV0NXA_ZSjyVzO7GZqCqV_47-uC2N38"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/XZyaJLb3DOs/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:03:21.253Z",
+            "description": "",
+            "publishedAt": "2025-01-08T09:30:06Z",
+            "channelTitle": "Vizuara",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              1,
+              4
+            ],
+            "youtubeVideoId": "XZyaJLb3DOs",
+            "defaultLanguage": "en",
+            "durationSeconds": 3364,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-IN"
+          }
+        ],
+        "coverage": {
+          "total": 6,
+          "matched": 3
+        },
+        "searched": 319,
+        "checkedAt": "2026-12-22T05:03:21.432Z",
+        "waterfall": "39f99b49fe4fee68b0f1045cc6d4f5441dfcb199d9ad4e2dea0a373acde3db97",
+        "candidates": [
+          {
+            "score": 71,
+            "title": "RMSprop Gradient Descent from scratch | Optimization in ML | Foundations for ML  [Lecture 25]",
+            "videoId": "UZYl92ZSPjE",
+            "captions": false,
+            "coverage": 0.3333333333333333,
+            "evidence": {
+              "tier": 12,
+              "spine": 4,
+              "coverage": 15,
+              "duration": 12,
+              "language": 10,
+              "freshness": 8.387372207038347,
+              "credibility": 0,
+              "educational": 10
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCdEov4L0bpJ_h6W3sJxkfUA",
+            "discovery": {
+              "provider": "playlist",
+              "playlistId": "PLPTV0NXA_ZSjyVzO7GZqCqV_47-uC2N38"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/UZYl92ZSPjE/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:03:21.253Z",
+            "description": "",
+            "publishedAt": "2025-01-14T09:30:06Z",
+            "channelTitle": "Vizuara",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              1,
+              4
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 2507,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-IN"
+          },
+          {
+            "score": 71,
+            "title": "Momentum-based gradient descent from scratch: optimization | Foundations for ML  [Lecture 24]",
+            "videoId": "61EjKK-_XXU",
+            "captions": false,
+            "coverage": 0.3333333333333333,
+            "evidence": {
+              "tier": 12,
+              "spine": 4,
+              "coverage": 15,
+              "duration": 12,
+              "language": 10,
+              "freshness": 8.382476397471079,
+              "credibility": 0,
+              "educational": 10
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCdEov4L0bpJ_h6W3sJxkfUA",
+            "discovery": {
+              "provider": "playlist",
+              "playlistId": "PLPTV0NXA_ZSjyVzO7GZqCqV_47-uC2N38"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/61EjKK-_XXU/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:03:21.253Z",
+            "description": "",
+            "publishedAt": "2025-01-12T06:00:06Z",
+            "channelTitle": "Vizuara",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              1,
+              4
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 2718,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-IN"
+          },
+          {
+            "score": 71,
+            "title": "Stochastic Gradient Descent from scratch | Intro to Optimization | Foundations for ML  [Lecture 23]",
+            "videoId": "poE7rz7o0FI",
+            "captions": false,
+            "coverage": 0.3333333333333333,
+            "evidence": {
+              "tier": 12,
+              "spine": 4,
+              "coverage": 15,
+              "duration": 12,
+              "language": 10,
+              "freshness": 8.3782460377215,
+              "credibility": 0,
+              "educational": 10
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCdEov4L0bpJ_h6W3sJxkfUA",
+            "discovery": {
+              "provider": "playlist",
+              "playlistId": "PLPTV0NXA_ZSjyVzO7GZqCqV_47-uC2N38"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/poE7rz7o0FI/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:03:21.254Z",
+            "description": "",
+            "publishedAt": "2025-01-10T09:30:06Z",
+            "channelTitle": "Vizuara",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              1,
+              4
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 2659,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-IN"
+          },
+          {
+            "score": 71,
+            "title": "Introduction to Optimization for Machine Learning [Lecture 22]",
+            "videoId": "XZyaJLb3DOs",
+            "captions": false,
+            "coverage": 0.3333333333333333,
+            "evidence": {
+              "tier": 12,
+              "spine": 4,
+              "coverage": 15,
+              "duration": 12,
+              "language": 10,
+              "freshness": 8.37368295307628,
+              "credibility": 0,
+              "educational": 10
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCdEov4L0bpJ_h6W3sJxkfUA",
+            "discovery": {
+              "provider": "playlist",
+              "playlistId": "PLPTV0NXA_ZSjyVzO7GZqCqV_47-uC2N38"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/XZyaJLb3DOs/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:03:21.253Z",
+            "description": "",
+            "publishedAt": "2025-01-08T09:30:06Z",
+            "channelTitle": "Vizuara",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              1,
+              4
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 3364,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-IN"
+          },
+          {
+            "score": 66,
+            "title": "Lecture 8: Norms of Vectors and Matrices",
+            "videoId": "NcPUI7aPFhA",
+            "captions": true,
+            "coverage": 0.16666666666666666,
+            "evidence": {
+              "tier": 0,
+              "spine": 4,
+              "coverage": 7.5,
+              "duration": 12,
+              "language": 10,
+              "freshness": 3.6652272522308413,
+              "credibility": 15,
+              "educational": 14
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCEBb1b_L6zDS3xTUrIALZOw",
+            "discovery": {
+              "provider": "playlist",
+              "playlistId": "PLUl4u3cNGP63oMNUHXqIUcrkS2PivhN3k"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/NcPUI7aPFhA/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:01:20.433Z",
+            "description": "",
+            "publishedAt": "2019-05-16T16:18:52Z",
+            "channelTitle": "MIT OpenCourseWare",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              0
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 2961,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-US"
+          }
+        ]
+      },
+      "videos": [
+        {
+          "orderIndex": 1,
+          "youtubeVideoId": "NcPUI7aPFhA",
+          "title": "Lecture 8: Norms of Vectors and Matrices",
+          "durationSeconds": 2961,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 66,
+            "title": "Lecture 8: Norms of Vectors and Matrices",
+            "videoId": "NcPUI7aPFhA",
+            "captions": true,
+            "coverage": 0.16666666666666666,
+            "evidence": {
+              "tier": 0,
+              "spine": 4,
+              "coverage": 7.5,
+              "duration": 12,
+              "language": 10,
+              "freshness": 3.6652272522308413,
+              "credibility": 15,
+              "educational": 14
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCEBb1b_L6zDS3xTUrIALZOw",
+            "discovery": {
+              "provider": "playlist",
+              "playlistId": "PLUl4u3cNGP63oMNUHXqIUcrkS2PivhN3k"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/NcPUI7aPFhA/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:01:20.433Z",
+            "description": "",
+            "publishedAt": "2019-05-16T16:18:52Z",
+            "channelTitle": "MIT OpenCourseWare",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              0
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 2961,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-US"
+          }
+        },
+        {
+          "orderIndex": 2,
+          "youtubeVideoId": "UZYl92ZSPjE",
+          "title": "RMSprop Gradient Descent from scratch | Optimization in ML | Foundations for ML  [Lecture 25]",
+          "durationSeconds": 2507,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 71,
+            "title": "RMSprop Gradient Descent from scratch | Optimization in ML | Foundations for ML  [Lecture 25]",
+            "videoId": "UZYl92ZSPjE",
+            "captions": false,
+            "coverage": 0.3333333333333333,
+            "evidence": {
+              "tier": 12,
+              "spine": 4,
+              "coverage": 15,
+              "duration": 12,
+              "language": 10,
+              "freshness": 8.387372207038347,
+              "credibility": 0,
+              "educational": 10
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCdEov4L0bpJ_h6W3sJxkfUA",
+            "discovery": {
+              "provider": "playlist",
+              "playlistId": "PLPTV0NXA_ZSjyVzO7GZqCqV_47-uC2N38"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/UZYl92ZSPjE/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:03:21.253Z",
+            "description": "",
+            "publishedAt": "2025-01-14T09:30:06Z",
+            "channelTitle": "Vizuara",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              1,
+              4
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 2507,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-IN"
+          }
+        }
+      ],
+      "fallbackSuggestions": [
+        {
+          "youtubeVideoId": "61EjKK-_XXU",
+          "title": "Momentum-based gradient descent from scratch: optimization | Foundations for ML  [Lecture 24]",
+          "durationSeconds": 2718,
+          "language": "English"
+        },
+        {
+          "youtubeVideoId": "poE7rz7o0FI",
+          "title": "Stochastic Gradient Descent from scratch | Intro to Optimization | Foundations for ML  [Lecture 23]",
+          "durationSeconds": 2659,
+          "language": "English"
+        },
+        {
+          "youtubeVideoId": "XZyaJLb3DOs",
+          "title": "Introduction to Optimization for Machine Learning [Lecture 22]",
+          "durationSeconds": 3364,
+          "language": "English"
+        }
+      ]
     },
     {
       "itemKey": "m01-i02-class-02-python-ml-pipelines-with-numpy-pandas-scikit-learn",
       "moduleOrder": 1,
       "itemOrder": 2,
       "title": "Class 02: Python ML Pipelines with NumPy, Pandas & scikit-learn",
-      "sourcing": null,
-      "videos": [],
+      "sourcing": {
+        "held": [
+          {
+            "score": 81,
+            "title": "Time Series Forecasting in Python – Tutorial for Beginners",
+            "videoId": "fxx_E0ojKrc",
+            "captions": false,
+            "coverage": 0.6666666666666666,
+            "evidence": {
+              "coverage": 23.333333333333332,
+              "duration": 7.751388888888888,
+              "language": 10,
+              "freshness": 8.868822116014314,
+              "credibility": 15,
+              "educational": 16
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UC8butISFwT-Wl7EV0hUK0BQ",
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/fxx_E0ojKrc/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-16T09:19:55.020Z",
+            "description": "",
+            "publishedAt": "2025-08-07T14:14:44Z",
+            "channelTitle": "freeCodeCamp.org",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 5581,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        ],
+        "reason": "Check coverage, teaching quality and timestamps.",
+        "status": "selected",
+        "backups": [],
+        "coverage": {
+          "total": 6,
+          "matched": 4
+        },
+        "searched": 37,
+        "checkedAt": "2026-12-16T09:19:55.042Z",
+        "rationale": "The chapter list covers dataset splits, preprocessing, encoding, metrics, cross-validation, hyperparameter tuning and pipelines. Check the depth of NumPy and Pandas instruction.",
+        "reference": "https://www.youtube.com/watch?v=SIEaLBXr0rk",
+        "candidates": []
+      },
+      "videos": [
+        {
+          "orderIndex": 1,
+          "youtubeVideoId": "SIEaLBXr0rk",
+          "title": "Scikit-Learn Full Crash Course - Python Machine Learning",
+          "durationSeconds": 5636,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 54,
+            "title": "Scikit-Learn Full Crash Course - Python Machine Learning",
+            "videoId": "SIEaLBXr0rk",
+            "captions": false,
+            "coverage": 0.3333333333333333,
+            "evidence": {
+              "coverage": 11.666666666666666,
+              "duration": 7.8277777777777775,
+              "language": 10,
+              "freshness": 8.860421429254231,
+              "credibility": 0,
+              "educational": 16
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UC8wZnXYK_CGKlBcZp-GxYPA",
+            "estimated": true,
+            "rationale": "The chapter list covers dataset splits, preprocessing, encoding, metrics, cross-validation, hyperparameter tuning and pipelines. Check the depth of NumPy and Pandas instruction.",
+            "reference": "https://www.youtube.com/watch?v=SIEaLBXr0rk",
+            "thumbnail": "https://i.ytimg.com/vi/SIEaLBXr0rk/hqdefault.jpg",
+            "embeddable": true,
+            "endSeconds": 5636,
+            "verifiedAt": "2026-12-16T09:27:38.512Z",
+            "description": "",
+            "publishedAt": "2025-08-03T22:00:21Z",
+            "channelTitle": "NeuralNine",
+            "startSeconds": 0,
+            "privacyStatus": "public",
+            "matchedBullets": [
+              1,
+              3
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 5636,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        }
+      ],
       "fallbackSuggestions": []
     },
     {
@@ -24,8 +570,214 @@
       "moduleOrder": 2,
       "itemOrder": 1,
       "title": "Class 03: Regression, Classification & Model Evaluation",
-      "sourcing": null,
-      "videos": [],
+      "sourcing": {
+        "held": [
+          {
+            "score": 43,
+            "title": "All Machine Learning algorithms explained in 17 min",
+            "videoId": "E0Hmnixke2g",
+            "captions": false,
+            "coverage": 0.5,
+            "evidence": {
+              "coverage": 17.5,
+              "duration": 1.3749999999999996,
+              "language": 10,
+              "freshness": 8.129099398375246,
+              "credibility": 0,
+              "educational": 6
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCktMIWomeuj4pwvBb-OBwMw",
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/E0Hmnixke2g/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-16T09:20:11.383Z",
+            "description": "",
+            "publishedAt": "2024-09-17T08:57:32Z",
+            "channelTitle": "Infinite Codes",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              0,
+              1,
+              5
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 990,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          },
+          {
+            "score": 37,
+            "title": "Top 30 Machine Learning Interview Questions 2025 | ML Interview Questions And Answers | Intellipaat",
+            "videoId": "9jaURNOC6vY",
+            "captions": false,
+            "coverage": 0.16666666666666666,
+            "evidence": {
+              "coverage": 5.833333333333333,
+              "duration": 7.158333333333333,
+              "language": 10,
+              "freshness": 8.287266659800915,
+              "credibility": 0,
+              "educational": 6
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCCktnahuRFYIBtNnKT5IYyg",
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/9jaURNOC6vY/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-16T09:20:11.383Z",
+            "description": "",
+            "publishedAt": "2024-11-25T16:45:07Z",
+            "channelTitle": "Intellipaat",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              2
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 5154,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-IN"
+          },
+          {
+            "score": 31,
+            "title": "Tutorial 41-Performance Metrics(ROC,AUC Curve) For Classification Problem In Machine Learning Part 2",
+            "videoId": "A_ZKMsZ3f3o",
+            "captions": false,
+            "coverage": 0.16666666666666666,
+            "evidence": {
+              "coverage": 5.833333333333333,
+              "duration": 0.8180555555555558,
+              "language": 10,
+              "freshness": 4.351239205215226,
+              "credibility": 0,
+              "educational": 10
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCNU_lfiiWBdtULKOw6X0Dig",
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/A_ZKMsZ3f3o/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-16T09:20:11.383Z",
+            "description": "",
+            "publishedAt": "2020-03-06T12:53:31Z",
+            "channelTitle": "Krish Naik",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              3
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 589,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        ],
+        "reason": "Metadata estimate. Confirm teaching quality and coverage.",
+        "status": "selected",
+        "backups": [],
+        "coverage": {
+          "total": 6,
+          "matched": 1
+        },
+        "searched": 15,
+        "checkedAt": "2026-12-22T05:03:21.640Z",
+        "waterfall": "3b4475b76e99160a8ba2192454e63c6cb335b8288db6a8c646f0a75e01ab9131",
+        "candidates": [
+          {
+            "focus": true,
+            "score": 54,
+            "title": "Hindi Machine Learning Tutorial 9 - Logistic Regression (Multiclass Classification)",
+            "videoId": "PAHui7lchMs",
+            "captions": false,
+            "coverage": 0.16666666666666666,
+            "evidence": {
+              "tier": 0,
+              "spine": 14,
+              "coverage": 7.5,
+              "duration": 9,
+              "language": 10,
+              "freshness": 3.9476738400575453,
+              "credibility": 0,
+              "educational": 10
+            },
+            "language": "Hindi",
+            "available": true,
+            "channelId": "UCTmFBhuhMibVoSfYom1uXEg",
+            "discovery": {
+              "spine": "module",
+              "provider": "playlist",
+              "playlistId": "PLPbgcxheSpE0aBsefANDYe2X_-tyJbBMr"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/PAHui7lchMs/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:01:20.433Z",
+            "description": "",
+            "publishedAt": "2019-09-17T11:25:36Z",
+            "channelTitle": "codebasics Hindi",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              0
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 647,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "hi"
+          }
+        ]
+      },
+      "videos": [
+        {
+          "orderIndex": 1,
+          "youtubeVideoId": "PAHui7lchMs",
+          "title": "Hindi Machine Learning Tutorial 9 - Logistic Regression (Multiclass Classification)",
+          "durationSeconds": 647,
+          "youtubeStatus": "active",
+          "metadata": {
+            "focus": true,
+            "score": 54,
+            "title": "Hindi Machine Learning Tutorial 9 - Logistic Regression (Multiclass Classification)",
+            "videoId": "PAHui7lchMs",
+            "captions": false,
+            "coverage": 0.16666666666666666,
+            "evidence": {
+              "tier": 0,
+              "spine": 14,
+              "coverage": 7.5,
+              "duration": 9,
+              "language": 10,
+              "freshness": 3.9476738400575453,
+              "credibility": 0,
+              "educational": 10
+            },
+            "language": "Hindi",
+            "available": true,
+            "channelId": "UCTmFBhuhMibVoSfYom1uXEg",
+            "discovery": {
+              "spine": "module",
+              "provider": "playlist",
+              "playlistId": "PLPbgcxheSpE0aBsefANDYe2X_-tyJbBMr"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/PAHui7lchMs/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:01:20.433Z",
+            "description": "",
+            "publishedAt": "2019-09-17T11:25:36Z",
+            "channelTitle": "codebasics Hindi",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              0
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 647,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "hi"
+          }
+        }
+      ],
       "fallbackSuggestions": []
     },
     {
@@ -33,8 +785,111 @@
       "moduleOrder": 2,
       "itemOrder": 2,
       "title": "Conceptual Deep Dive: Bias-Variance, Leakage & Debugging Models",
-      "sourcing": null,
-      "videos": [],
+      "sourcing": {
+        "reason": "Metadata estimate. Confirm teaching quality and coverage.",
+        "status": "selected",
+        "backups": [],
+        "coverage": {
+          "total": 5,
+          "matched": 1
+        },
+        "searched": 14,
+        "checkedAt": "2026-12-22T05:03:21.652Z",
+        "waterfall": "4d82c7dba0e908b75bd70926588641e9cc07f029d372d3b92c993ae678ea165e",
+        "candidates": [
+          {
+            "focus": true,
+            "score": 58,
+            "title": "Hindi Machine Learning Tutorial 17 - Bias vs Variance In Machine Learning",
+            "videoId": "y9x5vyW66Uo",
+            "captions": false,
+            "coverage": 0.2,
+            "evidence": {
+              "tier": 0,
+              "spine": 14,
+              "coverage": 9,
+              "duration": 9,
+              "language": 10,
+              "freshness": 5.7171123689961645,
+              "credibility": 0,
+              "educational": 10
+            },
+            "language": "Hindi",
+            "available": true,
+            "channelId": "UCTmFBhuhMibVoSfYom1uXEg",
+            "discovery": {
+              "spine": "module",
+              "provider": "playlist",
+              "playlistId": "PLPbgcxheSpE0aBsefANDYe2X_-tyJbBMr"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/y9x5vyW66Uo/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:01:20.435Z",
+            "description": "",
+            "publishedAt": "2021-11-01T00:30:16Z",
+            "channelTitle": "codebasics Hindi",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              0
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 858,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "hi"
+          }
+        ]
+      },
+      "videos": [
+        {
+          "orderIndex": 1,
+          "youtubeVideoId": "y9x5vyW66Uo",
+          "title": "Hindi Machine Learning Tutorial 17 - Bias vs Variance In Machine Learning",
+          "durationSeconds": 858,
+          "youtubeStatus": "active",
+          "metadata": {
+            "focus": true,
+            "score": 58,
+            "title": "Hindi Machine Learning Tutorial 17 - Bias vs Variance In Machine Learning",
+            "videoId": "y9x5vyW66Uo",
+            "captions": false,
+            "coverage": 0.2,
+            "evidence": {
+              "tier": 0,
+              "spine": 14,
+              "coverage": 9,
+              "duration": 9,
+              "language": 10,
+              "freshness": 5.7171123689961645,
+              "credibility": 0,
+              "educational": 10
+            },
+            "language": "Hindi",
+            "available": true,
+            "channelId": "UCTmFBhuhMibVoSfYom1uXEg",
+            "discovery": {
+              "spine": "module",
+              "provider": "playlist",
+              "playlistId": "PLPbgcxheSpE0aBsefANDYe2X_-tyJbBMr"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/y9x5vyW66Uo/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:01:20.435Z",
+            "description": "",
+            "publishedAt": "2021-11-01T00:30:16Z",
+            "channelTitle": "codebasics Hindi",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              0
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 858,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "hi"
+          }
+        }
+      ],
       "fallbackSuggestions": []
     },
     {
@@ -42,17 +897,731 @@
       "moduleOrder": 3,
       "itemOrder": 1,
       "title": "Class 04: Feature Stores, Training Pipelines & Model Registry",
-      "sourcing": null,
-      "videos": [],
-      "fallbackSuggestions": []
+      "sourcing": {
+        "reason": "Metadata estimate. Confirm teaching quality and coverage.",
+        "status": "selected",
+        "backups": [
+          {
+            "focus": true,
+            "score": 65,
+            "title": "Feature Stores: What They Are & When You Really Need One | Uplatz",
+            "videoId": "fxIKuePE3fE",
+            "captions": false,
+            "coverage": 0.5,
+            "evidence": {
+              "tier": 0,
+              "spine": 14,
+              "coverage": 22.5,
+              "duration": 9,
+              "language": 10,
+              "freshness": 9.100692522086597,
+              "credibility": 0,
+              "educational": 0
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCmV-T7lTMIf1pIWqo2yKMQw",
+            "discovery": {
+              "spine": "module",
+              "provider": "playlist",
+              "playlistId": "PLTndtixj8kK19tCmaoJMWBMrTkZxTebg6"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/fxIKuePE3fE/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:03:21.254Z",
+            "description": "",
+            "publishedAt": "2025-11-23T01:03:39Z",
+            "channelTitle": "Uplatz",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              0,
+              1,
+              2
+            ],
+            "youtubeVideoId": "fxIKuePE3fE",
+            "defaultLanguage": "en-GB",
+            "durationSeconds": 413,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          },
+          {
+            "focus": true,
+            "score": 57,
+            "title": "Experiment Tracking with MLflow, Weights & Biases & Neptune: Organizing the ML Workflow | Uplatz",
+            "videoId": "KkiqTLQbAys",
+            "captions": false,
+            "coverage": 0.3333333333333333,
+            "evidence": {
+              "tier": 0,
+              "spine": 14,
+              "coverage": 15,
+              "duration": 9,
+              "language": 10,
+              "freshness": 9.100685022546074,
+              "credibility": 0,
+              "educational": 0
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCmV-T7lTMIf1pIWqo2yKMQw",
+            "discovery": {
+              "spine": "module",
+              "provider": "playlist",
+              "playlistId": "PLTndtixj8kK19tCmaoJMWBMrTkZxTebg6"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/KkiqTLQbAys/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:03:21.253Z",
+            "description": "",
+            "publishedAt": "2025-11-23T00:58:55Z",
+            "channelTitle": "Uplatz",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              0,
+              1
+            ],
+            "youtubeVideoId": "KkiqTLQbAys",
+            "defaultLanguage": "en-GB",
+            "durationSeconds": 405,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          },
+          {
+            "focus": true,
+            "score": 57,
+            "title": "Reproducible ML Experiments: Best Practices for Reliable AI | Uplatz",
+            "videoId": "TN9Vkv-iXOM",
+            "captions": false,
+            "coverage": 0.3333333333333333,
+            "evidence": {
+              "tier": 0,
+              "spine": 14,
+              "coverage": 15,
+              "duration": 9,
+              "language": 10,
+              "freshness": 9.100668359866827,
+              "credibility": 0,
+              "educational": 0
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCmV-T7lTMIf1pIWqo2yKMQw",
+            "discovery": {
+              "spine": "module",
+              "provider": "playlist",
+              "playlistId": "PLTndtixj8kK19tCmaoJMWBMrTkZxTebg6"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/TN9Vkv-iXOM/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:03:21.253Z",
+            "description": "",
+            "publishedAt": "2025-11-23T00:48:24Z",
+            "channelTitle": "Uplatz",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              1,
+              3
+            ],
+            "youtubeVideoId": "TN9Vkv-iXOM",
+            "defaultLanguage": "en-GB",
+            "durationSeconds": 394,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        ],
+        "coverage": {
+          "total": 6,
+          "matched": 4
+        },
+        "searched": 55,
+        "checkedAt": "2026-12-22T05:03:21.819Z",
+        "waterfall": "9ea813d0bf217df89d774e85a14a23919ba0304834aeb4dc382e47e5fd6ab551",
+        "candidates": [
+          {
+            "focus": true,
+            "score": 65,
+            "title": "Data Versioning & Lineage Tracking: DVC & LakeFS for Reliable ML | Uplatz",
+            "videoId": "2amxzJomLQI",
+            "captions": false,
+            "coverage": 0.5,
+            "evidence": {
+              "tier": 0,
+              "spine": 14,
+              "coverage": 22.5,
+              "duration": 9,
+              "language": 10,
+              "freshness": 9.100700074414194,
+              "credibility": 0,
+              "educational": 0
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCmV-T7lTMIf1pIWqo2yKMQw",
+            "discovery": {
+              "spine": "module",
+              "provider": "playlist",
+              "playlistId": "PLTndtixj8kK19tCmaoJMWBMrTkZxTebg6"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/2amxzJomLQI/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:03:21.253Z",
+            "description": "",
+            "publishedAt": "2025-11-23T01:08:25Z",
+            "channelTitle": "Uplatz",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              0,
+              1,
+              3
+            ],
+            "defaultLanguage": "en-GB",
+            "durationSeconds": 426,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          },
+          {
+            "focus": true,
+            "score": 65,
+            "title": "MLflow vs Weights & Biases | Which MLOps Tracking Platform Should You Choose? | Uplatz",
+            "videoId": "85VFcR9094c",
+            "captions": false,
+            "coverage": 0.5,
+            "evidence": {
+              "tier": 0,
+              "spine": 14,
+              "coverage": 22.5,
+              "duration": 9,
+              "language": 10,
+              "freshness": 9.76887105390883,
+              "credibility": 0,
+              "educational": 0
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCmV-T7lTMIf1pIWqo2yKMQw",
+            "discovery": {
+              "spine": "module",
+              "provider": "playlist",
+              "playlistId": "PLTndtixj8kK19tCmaoJMWBMrTkZxTebg6"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/85VFcR9094c/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:03:21.253Z",
+            "description": "",
+            "publishedAt": "2026-09-11T21:45:52Z",
+            "channelTitle": "Uplatz",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              1,
+              2,
+              3
+            ],
+            "defaultLanguage": "en-GB",
+            "durationSeconds": 494,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          },
+          {
+            "focus": true,
+            "score": 65,
+            "title": "Feature Stores: What They Are & When You Really Need One | Uplatz",
+            "videoId": "fxIKuePE3fE",
+            "captions": false,
+            "coverage": 0.5,
+            "evidence": {
+              "tier": 0,
+              "spine": 14,
+              "coverage": 22.5,
+              "duration": 9,
+              "language": 10,
+              "freshness": 9.100692522086597,
+              "credibility": 0,
+              "educational": 0
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCmV-T7lTMIf1pIWqo2yKMQw",
+            "discovery": {
+              "spine": "module",
+              "provider": "playlist",
+              "playlistId": "PLTndtixj8kK19tCmaoJMWBMrTkZxTebg6"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/fxIKuePE3fE/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:03:21.254Z",
+            "description": "",
+            "publishedAt": "2025-11-23T01:03:39Z",
+            "channelTitle": "Uplatz",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              0,
+              1,
+              2
+            ],
+            "defaultLanguage": "en-GB",
+            "durationSeconds": 413,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          },
+          {
+            "focus": true,
+            "score": 57,
+            "title": "Experiment Tracking with MLflow, Weights & Biases & Neptune: Organizing the ML Workflow | Uplatz",
+            "videoId": "KkiqTLQbAys",
+            "captions": false,
+            "coverage": 0.3333333333333333,
+            "evidence": {
+              "tier": 0,
+              "spine": 14,
+              "coverage": 15,
+              "duration": 9,
+              "language": 10,
+              "freshness": 9.100685022546074,
+              "credibility": 0,
+              "educational": 0
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCmV-T7lTMIf1pIWqo2yKMQw",
+            "discovery": {
+              "spine": "module",
+              "provider": "playlist",
+              "playlistId": "PLTndtixj8kK19tCmaoJMWBMrTkZxTebg6"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/KkiqTLQbAys/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:03:21.253Z",
+            "description": "",
+            "publishedAt": "2025-11-23T00:58:55Z",
+            "channelTitle": "Uplatz",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              0,
+              1
+            ],
+            "defaultLanguage": "en-GB",
+            "durationSeconds": 405,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          },
+          {
+            "focus": true,
+            "score": 57,
+            "title": "Reproducible ML Experiments: Best Practices for Reliable AI | Uplatz",
+            "videoId": "TN9Vkv-iXOM",
+            "captions": false,
+            "coverage": 0.3333333333333333,
+            "evidence": {
+              "tier": 0,
+              "spine": 14,
+              "coverage": 15,
+              "duration": 9,
+              "language": 10,
+              "freshness": 9.100668359866827,
+              "credibility": 0,
+              "educational": 0
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCmV-T7lTMIf1pIWqo2yKMQw",
+            "discovery": {
+              "spine": "module",
+              "provider": "playlist",
+              "playlistId": "PLTndtixj8kK19tCmaoJMWBMrTkZxTebg6"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/TN9Vkv-iXOM/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:03:21.253Z",
+            "description": "",
+            "publishedAt": "2025-11-23T00:48:24Z",
+            "channelTitle": "Uplatz",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              1,
+              3
+            ],
+            "defaultLanguage": "en-GB",
+            "durationSeconds": 394,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        ],
+        "reviewPass": "6bbecd10588b7a813f5f9f16d089fec4052e6dc611c0cb8726b8b66fd0552291"
+      },
+      "videos": [
+        {
+          "orderIndex": 1,
+          "youtubeVideoId": "2amxzJomLQI",
+          "title": "Data Versioning & Lineage Tracking: DVC & LakeFS for Reliable ML | Uplatz",
+          "durationSeconds": 426,
+          "youtubeStatus": "active",
+          "metadata": {
+            "focus": true,
+            "score": 65,
+            "title": "Data Versioning & Lineage Tracking: DVC & LakeFS for Reliable ML | Uplatz",
+            "videoId": "2amxzJomLQI",
+            "captions": false,
+            "coverage": 0.5,
+            "evidence": {
+              "tier": 0,
+              "spine": 14,
+              "coverage": 22.5,
+              "duration": 9,
+              "language": 10,
+              "freshness": 9.100700074414194,
+              "credibility": 0,
+              "educational": 0
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCmV-T7lTMIf1pIWqo2yKMQw",
+            "discovery": {
+              "spine": "module",
+              "provider": "playlist",
+              "playlistId": "PLTndtixj8kK19tCmaoJMWBMrTkZxTebg6"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/2amxzJomLQI/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:03:21.253Z",
+            "description": "",
+            "publishedAt": "2025-11-23T01:08:25Z",
+            "channelTitle": "Uplatz",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              0,
+              1,
+              3
+            ],
+            "defaultLanguage": "en-GB",
+            "durationSeconds": 426,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 2,
+          "youtubeVideoId": "85VFcR9094c",
+          "title": "MLflow vs Weights & Biases | Which MLOps Tracking Platform Should You Choose? | Uplatz",
+          "durationSeconds": 494,
+          "youtubeStatus": "active",
+          "metadata": {
+            "focus": true,
+            "score": 65,
+            "title": "MLflow vs Weights & Biases | Which MLOps Tracking Platform Should You Choose? | Uplatz",
+            "videoId": "85VFcR9094c",
+            "captions": false,
+            "coverage": 0.5,
+            "evidence": {
+              "tier": 0,
+              "spine": 14,
+              "coverage": 22.5,
+              "duration": 9,
+              "language": 10,
+              "freshness": 9.76887105390883,
+              "credibility": 0,
+              "educational": 0
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCmV-T7lTMIf1pIWqo2yKMQw",
+            "discovery": {
+              "spine": "module",
+              "provider": "playlist",
+              "playlistId": "PLTndtixj8kK19tCmaoJMWBMrTkZxTebg6"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/85VFcR9094c/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:03:21.253Z",
+            "description": "",
+            "publishedAt": "2026-09-11T21:45:52Z",
+            "channelTitle": "Uplatz",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              1,
+              2,
+              3
+            ],
+            "defaultLanguage": "en-GB",
+            "durationSeconds": 494,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        }
+      ],
+      "fallbackSuggestions": [
+        {
+          "youtubeVideoId": "fxIKuePE3fE",
+          "title": "Feature Stores: What They Are & When You Really Need One | Uplatz",
+          "durationSeconds": 413,
+          "language": "English"
+        },
+        {
+          "youtubeVideoId": "KkiqTLQbAys",
+          "title": "Experiment Tracking with MLflow, Weights & Biases & Neptune: Organizing the ML Workflow | Uplatz",
+          "durationSeconds": 405,
+          "language": "English"
+        },
+        {
+          "youtubeVideoId": "TN9Vkv-iXOM",
+          "title": "Reproducible ML Experiments: Best Practices for Reliable AI | Uplatz",
+          "durationSeconds": 394,
+          "language": "English"
+        }
+      ]
     },
     {
       "itemKey": "m03-i02-class-05-deploying-models-with-fastapi-docker-monitoring",
       "moduleOrder": 3,
       "itemOrder": 2,
       "title": "Class 05: Deploying Models with FastAPI, Docker & Monitoring",
-      "sourcing": null,
-      "videos": [],
+      "sourcing": {
+        "reason": "Metadata estimate. Confirm teaching quality and coverage.",
+        "status": "selected",
+        "backups": [],
+        "coverage": {
+          "total": 6,
+          "matched": 3
+        },
+        "searched": 53,
+        "checkedAt": "2026-12-22T05:03:21.852Z",
+        "waterfall": "d5eb8eac4a082f4263a6328747b7fa191c2f296ea7ddf57dcc24ba43e105651a",
+        "candidates": [
+          {
+            "focus": true,
+            "score": 57,
+            "title": "Logging & Debugging ML Systems: Fixing Failures Before They Break AI | Uplatz",
+            "videoId": "L7_Yoer002E",
+            "captions": false,
+            "coverage": 0.3333333333333333,
+            "evidence": {
+              "tier": 0,
+              "spine": 14,
+              "coverage": 15,
+              "duration": 9,
+              "language": 10,
+              "freshness": 9.100485175203438,
+              "credibility": 0,
+              "educational": 0
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCmV-T7lTMIf1pIWqo2yKMQw",
+            "discovery": {
+              "spine": "module",
+              "provider": "playlist",
+              "playlistId": "PLTndtixj8kK19tCmaoJMWBMrTkZxTebg6"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/L7_Yoer002E/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:03:21.253Z",
+            "description": "",
+            "publishedAt": "2025-11-22T22:52:47Z",
+            "channelTitle": "Uplatz",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              3,
+              5
+            ],
+            "defaultLanguage": "en-GB",
+            "durationSeconds": 373,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          },
+          {
+            "focus": true,
+            "score": 50,
+            "title": "Building ML APIs with FastAPI & Flask: Serve Models as Real Applications | Uplatz",
+            "videoId": "zr2wjXsbfb8",
+            "captions": false,
+            "coverage": 0.16666666666666666,
+            "evidence": {
+              "tier": 0,
+              "spine": 14,
+              "coverage": 7.5,
+              "duration": 9,
+              "language": 10,
+              "freshness": 9.100529248105053,
+              "credibility": 0,
+              "educational": 0
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCmV-T7lTMIf1pIWqo2yKMQw",
+            "discovery": {
+              "spine": "module",
+              "provider": "playlist",
+              "playlistId": "PLTndtixj8kK19tCmaoJMWBMrTkZxTebg6"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/zr2wjXsbfb8/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:03:21.254Z",
+            "description": "",
+            "publishedAt": "2025-11-22T23:20:36Z",
+            "channelTitle": "Uplatz",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              0
+            ],
+            "defaultLanguage": "en-GB",
+            "durationSeconds": 462,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          },
+          {
+            "focus": true,
+            "score": 38,
+            "title": "Mastering MLOps | Building, Deploying & Monitoring Production Machine Learning Systems | Uplatz",
+            "videoId": "Hn1YgUaQjT4",
+            "captions": false,
+            "coverage": 0.16666666666666666,
+            "evidence": {
+              "tier": 0,
+              "spine": 2,
+              "coverage": 7.5,
+              "duration": 9,
+              "language": 10,
+              "freshness": 9.692525708862526,
+              "credibility": 0,
+              "educational": 0
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCmV-T7lTMIf1pIWqo2yKMQw",
+            "discovery": {
+              "spine": "module",
+              "provider": "playlist",
+              "playlistId": "PLTndtixj8kK19tCmaoJMWBMrTkZxTebg6"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/Hn1YgUaQjT4/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:03:21.253Z",
+            "description": "",
+            "publishedAt": "2026-08-09T10:40:21Z",
+            "channelTitle": "Uplatz",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              3
+            ],
+            "defaultLanguage": "en-GB",
+            "durationSeconds": 560,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        ],
+        "reviewPass": "da34d3cffc4158c5454e21258c50c032ce0e88711cf7fb105a408caced743184"
+      },
+      "videos": [
+        {
+          "orderIndex": 1,
+          "youtubeVideoId": "zr2wjXsbfb8",
+          "title": "Building ML APIs with FastAPI & Flask: Serve Models as Real Applications | Uplatz",
+          "durationSeconds": 462,
+          "youtubeStatus": "active",
+          "metadata": {
+            "focus": true,
+            "score": 50,
+            "title": "Building ML APIs with FastAPI & Flask: Serve Models as Real Applications | Uplatz",
+            "videoId": "zr2wjXsbfb8",
+            "captions": false,
+            "coverage": 0.16666666666666666,
+            "evidence": {
+              "tier": 0,
+              "spine": 14,
+              "coverage": 7.5,
+              "duration": 9,
+              "language": 10,
+              "freshness": 9.100529248105053,
+              "credibility": 0,
+              "educational": 0
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCmV-T7lTMIf1pIWqo2yKMQw",
+            "discovery": {
+              "spine": "module",
+              "provider": "playlist",
+              "playlistId": "PLTndtixj8kK19tCmaoJMWBMrTkZxTebg6"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/zr2wjXsbfb8/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:03:21.254Z",
+            "description": "",
+            "publishedAt": "2025-11-22T23:20:36Z",
+            "channelTitle": "Uplatz",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              0
+            ],
+            "defaultLanguage": "en-GB",
+            "durationSeconds": 462,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 2,
+          "youtubeVideoId": "L7_Yoer002E",
+          "title": "Logging & Debugging ML Systems: Fixing Failures Before They Break AI | Uplatz",
+          "durationSeconds": 373,
+          "youtubeStatus": "active",
+          "metadata": {
+            "focus": true,
+            "score": 57,
+            "title": "Logging & Debugging ML Systems: Fixing Failures Before They Break AI | Uplatz",
+            "videoId": "L7_Yoer002E",
+            "captions": false,
+            "coverage": 0.3333333333333333,
+            "evidence": {
+              "tier": 0,
+              "spine": 14,
+              "coverage": 15,
+              "duration": 9,
+              "language": 10,
+              "freshness": 9.100485175203438,
+              "credibility": 0,
+              "educational": 0
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCmV-T7lTMIf1pIWqo2yKMQw",
+            "discovery": {
+              "spine": "module",
+              "provider": "playlist",
+              "playlistId": "PLTndtixj8kK19tCmaoJMWBMrTkZxTebg6"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/L7_Yoer002E/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:03:21.253Z",
+            "description": "",
+            "publishedAt": "2025-11-22T22:52:47Z",
+            "channelTitle": "Uplatz",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              3,
+              5
+            ],
+            "defaultLanguage": "en-GB",
+            "durationSeconds": 373,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        }
+      ],
       "fallbackSuggestions": []
     },
     {
@@ -60,17 +1629,520 @@
       "moduleOrder": 4,
       "itemOrder": 1,
       "title": "Class 06: Research Problem Formulation & Literature Review",
-      "sourcing": null,
-      "videos": [],
-      "fallbackSuggestions": []
+      "sourcing": {
+        "reason": "Metadata estimate. Confirm teaching quality and coverage.",
+        "status": "selected",
+        "backups": [
+          {
+            "score": 55,
+            "title": "How to do Literature Review using AI Tool | Step-by-step Demo",
+            "videoId": "Vu9pqLD-yHs",
+            "captions": false,
+            "coverage": 0.3333333333333333,
+            "evidence": {
+              "tier": 12,
+              "spine": 0,
+              "coverage": 15,
+              "duration": 9,
+              "language": 10,
+              "freshness": 9.336821527645744,
+              "credibility": 0,
+              "educational": 0
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCc5-Xb17fw1I0EOoIuzN2xw",
+            "discovery": {
+              "provider": "web"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/Vu9pqLD-yHs/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:03:22.991Z",
+            "description": "",
+            "publishedAt": "2026-03-06T12:57:03Z",
+            "channelTitle": "WiseUp Communications",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              1,
+              2
+            ],
+            "youtubeVideoId": "Vu9pqLD-yHs",
+            "defaultLanguage": "en",
+            "durationSeconds": 762,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-IN"
+          },
+          {
+            "score": 48,
+            "title": "লেকচার ৫.১ঃ রিসার্চ/লিটারেচার গ্যাপ বের করার উপায় । How to Find Out Research/Literature Gaps? । BRBD",
+            "videoId": "Mcz64BZEuv0",
+            "captions": false,
+            "coverage": 0.3333333333333333,
+            "evidence": {
+              "tier": 0,
+              "spine": 0,
+              "coverage": 15,
+              "duration": 12,
+              "language": 10,
+              "freshness": 4.732897644254738,
+              "credibility": 0,
+              "educational": 6
+            },
+            "language": "Bangla",
+            "available": true,
+            "channelId": "UC8_Vuoyt5ZPUHaNLG4-QLIg",
+            "discovery": {
+              "provider": "local"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/Mcz64BZEuv0/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:03:28.099Z",
+            "description": "",
+            "publishedAt": "2020-08-26T15:21:17Z",
+            "channelTitle": "গবেষক হতে চাই :: Be Researcher BD (BRBD)",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              1,
+              2
+            ],
+            "youtubeVideoId": "Mcz64BZEuv0",
+            "defaultLanguage": "bn",
+            "durationSeconds": 1536,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "bn"
+          }
+        ],
+        "coverage": {
+          "total": 6,
+          "matched": 3
+        },
+        "searched": 360,
+        "checkedAt": "2026-12-22T05:03:28.175Z",
+        "waterfall": "37939af98c903a76562b7ae5225159be186bb017312801c9b3eede791315f91f",
+        "candidates": [
+          {
+            "score": 56,
+            "title": "Full Guide to Writing Your Literature Review FAST (Step-By-Step + AI)",
+            "videoId": "08TmrSpSi7Q",
+            "captions": false,
+            "coverage": 0.16666666666666666,
+            "evidence": {
+              "tier": 12,
+              "spine": 0,
+              "coverage": 7.5,
+              "duration": 12,
+              "language": 10,
+              "freshness": 8.313688695459518,
+              "credibility": 0,
+              "educational": 6
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UChP5v-RPeEQP27rzIHnHu7w",
+            "discovery": {
+              "provider": "web"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/08TmrSpSi7Q/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:03:22.991Z",
+            "description": "",
+            "publishedAt": "2024-12-13T02:24:43Z",
+            "channelTitle": "Prof. David Stuckler",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              1
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 1920,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-US"
+          },
+          {
+            "score": 55,
+            "title": "How to do Literature Review using AI Tool | Step-by-step Demo",
+            "videoId": "Vu9pqLD-yHs",
+            "captions": false,
+            "coverage": 0.3333333333333333,
+            "evidence": {
+              "tier": 12,
+              "spine": 0,
+              "coverage": 15,
+              "duration": 9,
+              "language": 10,
+              "freshness": 9.336821527645744,
+              "credibility": 0,
+              "educational": 0
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCc5-Xb17fw1I0EOoIuzN2xw",
+            "discovery": {
+              "provider": "web"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/Vu9pqLD-yHs/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:03:22.991Z",
+            "description": "",
+            "publishedAt": "2026-03-06T12:57:03Z",
+            "channelTitle": "WiseUp Communications",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              1,
+              2
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 762,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-IN"
+          },
+          {
+            "score": 52,
+            "title": "Literature Review কিভাবে লিখবেন? | Google Scholar + Excel Matrix + Research Gap | Thesis Tutorial",
+            "videoId": "9VPmnGoEL6k",
+            "captions": false,
+            "coverage": 0.3333333333333333,
+            "evidence": {
+              "tier": 0,
+              "spine": 0,
+              "coverage": 15,
+              "duration": 12,
+              "language": 5,
+              "freshness": 9.737617849002035,
+              "credibility": 0,
+              "educational": 10
+            },
+            "language": "Bangla",
+            "available": true,
+            "channelId": "UCFQWKpr76SmA9YsrxL_6kxw",
+            "discovery": {
+              "provider": "local"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/9VPmnGoEL6k/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:03:28.099Z",
+            "description": "",
+            "publishedAt": "2026-08-29T05:00:27Z",
+            "channelTitle": "Compilation Error by Ikram",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              1,
+              2
+            ],
+            "defaultLanguage": "bn",
+            "durationSeconds": 1293,
+            "languageConfirmed": false
+          },
+          {
+            "score": 51,
+            "title": "✅AI Tools for Research & Publications | Literature Review, Research Writing & PhD | Dr. Farukh",
+            "videoId": "htea9V8en4I",
+            "captions": false,
+            "coverage": 0.5,
+            "evidence": {
+              "tier": 0,
+              "spine": 0,
+              "coverage": 22.5,
+              "duration": 9,
+              "language": 10,
+              "freshness": 9.983879922269121,
+              "credibility": 0,
+              "educational": 0
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UClnEzcXnMEzUYJGnoISsJMg",
+            "discovery": {
+              "provider": "local"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/htea9V8en4I/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:03:28.099Z",
+            "description": "",
+            "publishedAt": "2026-12-15T03:29:15Z",
+            "channelTitle": "Prof. Rahul Pandya - IIT Dharwad",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              1,
+              2,
+              3
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 5668,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          },
+          {
+            "score": 50,
+            "title": "How to write a literature review step by step with Jenni AI || Hindi",
+            "videoId": "mAWprWPDHeA",
+            "captions": false,
+            "coverage": 0.16666666666666666,
+            "evidence": {
+              "tier": 12,
+              "spine": 0,
+              "coverage": 7.5,
+              "duration": 12,
+              "language": 10,
+              "freshness": 8.488140755502108,
+              "credibility": 0,
+              "educational": 0
+            },
+            "language": "Hindi",
+            "available": true,
+            "channelId": "UCiM15CoRMXuhI5q9q9_b15A",
+            "discovery": {
+              "provider": "web"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/mAWprWPDHeA/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:03:22.991Z",
+            "description": "",
+            "publishedAt": "2025-02-27T13:30:29Z",
+            "channelTitle": "eSupport for Research",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              1
+            ],
+            "defaultLanguage": "en-IN",
+            "durationSeconds": 1097,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "hi"
+          }
+        ],
+        "reviewPass": "c551635d432e26df7813971d1093e22a94a6da7e86e522232f1d12bed89c7ff0"
+      },
+      "videos": [
+        {
+          "orderIndex": 1,
+          "youtubeVideoId": "08TmrSpSi7Q",
+          "title": "Full Guide to Writing Your Literature Review FAST (Step-By-Step + AI)",
+          "durationSeconds": 1920,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 56,
+            "title": "Full Guide to Writing Your Literature Review FAST (Step-By-Step + AI)",
+            "videoId": "08TmrSpSi7Q",
+            "captions": false,
+            "coverage": 0.16666666666666666,
+            "evidence": {
+              "tier": 12,
+              "spine": 0,
+              "coverage": 7.5,
+              "duration": 12,
+              "language": 10,
+              "freshness": 8.313688695459518,
+              "credibility": 0,
+              "educational": 6
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UChP5v-RPeEQP27rzIHnHu7w",
+            "discovery": {
+              "provider": "web"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/08TmrSpSi7Q/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:03:22.991Z",
+            "description": "",
+            "publishedAt": "2024-12-13T02:24:43Z",
+            "channelTitle": "Prof. David Stuckler",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              1
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 1920,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-US"
+          }
+        },
+        {
+          "orderIndex": 2,
+          "youtubeVideoId": "htea9V8en4I",
+          "title": "✅AI Tools for Research & Publications | Literature Review, Research Writing & PhD | Dr. Farukh",
+          "durationSeconds": 5668,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 51,
+            "title": "✅AI Tools for Research & Publications | Literature Review, Research Writing & PhD | Dr. Farukh",
+            "videoId": "htea9V8en4I",
+            "captions": false,
+            "coverage": 0.5,
+            "evidence": {
+              "tier": 0,
+              "spine": 0,
+              "coverage": 22.5,
+              "duration": 9,
+              "language": 10,
+              "freshness": 9.983879922269121,
+              "credibility": 0,
+              "educational": 0
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UClnEzcXnMEzUYJGnoISsJMg",
+            "discovery": {
+              "provider": "local"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/htea9V8en4I/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:03:28.099Z",
+            "description": "",
+            "publishedAt": "2026-12-15T03:29:15Z",
+            "channelTitle": "Prof. Rahul Pandya - IIT Dharwad",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              1,
+              2,
+              3
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 5668,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        }
+      ],
+      "fallbackSuggestions": [
+        {
+          "youtubeVideoId": "Vu9pqLD-yHs",
+          "title": "How to do Literature Review using AI Tool | Step-by-step Demo",
+          "durationSeconds": 762,
+          "language": "English"
+        },
+        {
+          "youtubeVideoId": "Mcz64BZEuv0",
+          "title": "লেকচার ৫.১ঃ রিসার্চ/লিটারেচার গ্যাপ বের করার উপায় । How to Find Out Research/Literature Gaps? । BRBD",
+          "durationSeconds": 1536,
+          "language": "Bangla"
+        }
+      ]
     },
     {
       "itemKey": "m04-i02-class-07-experimental-design-ablation-studies-reproducibility",
       "moduleOrder": 4,
       "itemOrder": 2,
       "title": "Class 07: Experimental Design, Ablation Studies & Reproducibility",
-      "sourcing": null,
-      "videos": [],
+      "sourcing": {
+        "reason": "Chosen in topic review. Confirm teaching quality and coverage.",
+        "status": "selected",
+        "backups": [],
+        "searched": 359,
+        "checkedAt": "2026-12-22T12:40:16.061Z",
+        "rationale": "Ablation studies, then designing ML experiments with statistical tests. Reproducibility is not covered.",
+        "waterfall": "f9917b8f3b9736e4828456717895e53907fe74e99092780ab0376b70f33346eb",
+        "candidates": [
+          {
+            "focus": true,
+            "score": 39,
+            "title": "Parallel Ablation Studies for Machine Learning with Maggy on Apache Spark",
+            "videoId": "JsJo_2wvQFk",
+            "captions": true,
+            "coverage": 0.16666666666666666,
+            "evidence": {
+              "tier": 0,
+              "spine": 0,
+              "coverage": 7.5,
+              "duration": 12,
+              "language": 10,
+              "freshness": 5.057052229468231,
+              "credibility": 0,
+              "educational": 4
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UC3q8O3Bh2Le8Rj1-Q-_UUbA",
+            "discovery": {
+              "provider": "web"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/JsJo_2wvQFk/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T09:10:46.884Z",
+            "description": "",
+            "publishedAt": "2021-01-15T21:19:25Z",
+            "channelTitle": "Databricks",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              1
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 1502,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-US"
+          }
+        ],
+        "reviewPass": "5913fd82404039d84ad2a5dfa241119bcdb5b6b3563399f9f7f404857187cd3d"
+      },
+      "videos": [
+        {
+          "orderIndex": 1,
+          "youtubeVideoId": "4Ko-wt0aITg",
+          "title": "Training and Validation Methodology - Ablation Studies",
+          "durationSeconds": 1036,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Training and Validation Methodology - Ablation Studies",
+            "videoId": "4Ko-wt0aITg",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UC7vU2kP8oNwvr0GuAqoxYGA",
+            "rationale": "Ablation studies, then designing ML experiments with statistical tests. Reproducibility is not covered.",
+            "thumbnail": "https://i.ytimg.com/vi/4Ko-wt0aITg/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T12:40:15.966Z",
+            "description": "",
+            "publishedAt": "2020-12-29T17:43:08Z",
+            "channelTitle": "Data and Knowledge Modeling and Analysis",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 1036,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-CA"
+          }
+        },
+        {
+          "orderIndex": 2,
+          "youtubeVideoId": "l1rmrPcGtt8",
+          "title": "How to Design Machine Learning Experiments (Step-by-Step)",
+          "durationSeconds": 6588,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "How to Design Machine Learning Experiments (Step-by-Step)",
+            "videoId": "l1rmrPcGtt8",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UC1OAkicJ-2GGGLHf-QXh-Kg",
+            "rationale": "Ablation studies, then designing ML experiments with statistical tests. Reproducibility is not covered.",
+            "thumbnail": "https://i.ytimg.com/vi/l1rmrPcGtt8/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T12:40:15.966Z",
+            "description": "",
+            "publishedAt": "2022-04-06T06:59:42Z",
+            "channelTitle": "MLDawn",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 6588,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        }
+      ],
       "fallbackSuggestions": []
     },
     {
@@ -78,9 +2150,327 @@
       "moduleOrder": 5,
       "itemOrder": 1,
       "title": "Bonus Class: Retrieval, Evaluation & Guardrails for LLM Apps",
-      "sourcing": null,
-      "videos": [],
-      "fallbackSuggestions": []
+      "sourcing": {
+        "reason": "Metadata estimate. Confirm teaching quality and coverage.",
+        "status": "selected",
+        "backups": [
+          {
+            "score": 47,
+            "title": "AI Performance Benchmarking and MLOps Evaluation Frameworks | Uplatz",
+            "videoId": "8xSGeLpVgHo",
+            "captions": false,
+            "coverage": 0.3333333333333333,
+            "evidence": {
+              "tier": 0,
+              "spine": 4,
+              "coverage": 15,
+              "duration": 9,
+              "language": 10,
+              "freshness": 9.278509581685553,
+              "credibility": 0,
+              "educational": 0
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCmV-T7lTMIf1pIWqo2yKMQw",
+            "discovery": {
+              "provider": "playlist",
+              "playlistId": "PLTndtixj8kK19tCmaoJMWBMrTkZxTebg6"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/8xSGeLpVgHo/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:03:21.253Z",
+            "description": "",
+            "publishedAt": "2026-02-08T23:33:32Z",
+            "channelTitle": "Uplatz",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              0,
+              4
+            ],
+            "youtubeVideoId": "8xSGeLpVgHo",
+            "defaultLanguage": "en-GB",
+            "durationSeconds": 469,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        ],
+        "coverage": {
+          "total": 6,
+          "matched": 4
+        },
+        "searched": 311,
+        "checkedAt": "2026-12-22T05:03:39.275Z",
+        "waterfall": "c391a94349112de8ad38b12d3de42a24ef388f1ee55558d2b4276522f1e761c2",
+        "candidates": [
+          {
+            "score": 59,
+            "title": "Serverless AI Inference: Scalable, Cost-Efficient Model Serving Explained | Uplatz",
+            "videoId": "80HkdJ6WwJo",
+            "captions": false,
+            "coverage": 0.3333333333333333,
+            "evidence": {
+              "tier": 12,
+              "spine": 4,
+              "coverage": 15,
+              "duration": 9,
+              "language": 10,
+              "freshness": 9.291404784954073,
+              "credibility": 0,
+              "educational": 0
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCmV-T7lTMIf1pIWqo2yKMQw",
+            "discovery": {
+              "provider": "playlist",
+              "playlistId": "PLTndtixj8kK19tCmaoJMWBMrTkZxTebg6"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/80HkdJ6WwJo/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:03:21.253Z",
+            "description": "",
+            "publishedAt": "2026-02-14T15:12:22Z",
+            "channelTitle": "Uplatz",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              0,
+              4
+            ],
+            "defaultLanguage": "en-GB",
+            "durationSeconds": 456,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          },
+          {
+            "score": 55,
+            "title": "LangSmith vs Langfuse vs Arize Phoenix | LLM Observability, Tracing & Evals | Uplatz",
+            "videoId": "wFrCLSIDI0s",
+            "captions": false,
+            "coverage": 0.5,
+            "evidence": {
+              "tier": 0,
+              "spine": 4,
+              "coverage": 22.5,
+              "duration": 9,
+              "language": 10,
+              "freshness": 9.978072892794973,
+              "credibility": 0,
+              "educational": 0
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCmV-T7lTMIf1pIWqo2yKMQw",
+            "discovery": {
+              "provider": "playlist",
+              "playlistId": "PLTndtixj8kK0f2OlLty_knKSl7BCQcQxU"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/wFrCLSIDI0s/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:03:21.254Z",
+            "description": "",
+            "publishedAt": "2026-12-12T14:24:19Z",
+            "channelTitle": "Uplatz",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              1,
+              4,
+              5
+            ],
+            "defaultLanguage": "en-GB",
+            "durationSeconds": 572,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          },
+          {
+            "score": 47,
+            "title": "AI Performance Benchmarking and MLOps Evaluation Frameworks | Uplatz",
+            "videoId": "8xSGeLpVgHo",
+            "captions": false,
+            "coverage": 0.3333333333333333,
+            "evidence": {
+              "tier": 0,
+              "spine": 4,
+              "coverage": 15,
+              "duration": 9,
+              "language": 10,
+              "freshness": 9.278509581685553,
+              "credibility": 0,
+              "educational": 0
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCmV-T7lTMIf1pIWqo2yKMQw",
+            "discovery": {
+              "provider": "playlist",
+              "playlistId": "PLTndtixj8kK19tCmaoJMWBMrTkZxTebg6"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/8xSGeLpVgHo/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:03:21.253Z",
+            "description": "",
+            "publishedAt": "2026-02-08T23:33:32Z",
+            "channelTitle": "Uplatz",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              0,
+              4
+            ],
+            "defaultLanguage": "en-GB",
+            "durationSeconds": 469,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          },
+          {
+            "score": 40,
+            "title": "LoRA vs Full Fine-Tuning | Which LLM Training Method Should You Choose? | Uplatz",
+            "videoId": "AeOb4FGv27o",
+            "captions": false,
+            "coverage": 0.16666666666666666,
+            "evidence": {
+              "tier": 0,
+              "spine": 4,
+              "coverage": 7.5,
+              "duration": 9,
+              "language": 10,
+              "freshness": 9.766303832014053,
+              "credibility": 0,
+              "educational": 0
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCmV-T7lTMIf1pIWqo2yKMQw",
+            "discovery": {
+              "provider": "playlist",
+              "playlistId": "PLTndtixj8kK19tCmaoJMWBMrTkZxTebg6"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/AeOb4FGv27o/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:03:21.253Z",
+            "description": "",
+            "publishedAt": "2026-09-10T18:45:51Z",
+            "channelTitle": "Uplatz",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              4
+            ],
+            "defaultLanguage": "en-GB",
+            "durationSeconds": 466,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        ]
+      },
+      "videos": [
+        {
+          "orderIndex": 1,
+          "youtubeVideoId": "80HkdJ6WwJo",
+          "title": "Serverless AI Inference: Scalable, Cost-Efficient Model Serving Explained | Uplatz",
+          "durationSeconds": 456,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 59,
+            "title": "Serverless AI Inference: Scalable, Cost-Efficient Model Serving Explained | Uplatz",
+            "videoId": "80HkdJ6WwJo",
+            "captions": false,
+            "coverage": 0.3333333333333333,
+            "evidence": {
+              "tier": 12,
+              "spine": 4,
+              "coverage": 15,
+              "duration": 9,
+              "language": 10,
+              "freshness": 9.291404784954073,
+              "credibility": 0,
+              "educational": 0
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCmV-T7lTMIf1pIWqo2yKMQw",
+            "discovery": {
+              "provider": "playlist",
+              "playlistId": "PLTndtixj8kK19tCmaoJMWBMrTkZxTebg6"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/80HkdJ6WwJo/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:03:21.253Z",
+            "description": "",
+            "publishedAt": "2026-02-14T15:12:22Z",
+            "channelTitle": "Uplatz",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              0,
+              4
+            ],
+            "defaultLanguage": "en-GB",
+            "durationSeconds": 456,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 2,
+          "youtubeVideoId": "wFrCLSIDI0s",
+          "title": "LangSmith vs Langfuse vs Arize Phoenix | LLM Observability, Tracing & Evals | Uplatz",
+          "durationSeconds": 572,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 55,
+            "title": "LangSmith vs Langfuse vs Arize Phoenix | LLM Observability, Tracing & Evals | Uplatz",
+            "videoId": "wFrCLSIDI0s",
+            "captions": false,
+            "coverage": 0.5,
+            "evidence": {
+              "tier": 0,
+              "spine": 4,
+              "coverage": 22.5,
+              "duration": 9,
+              "language": 10,
+              "freshness": 9.978072892794973,
+              "credibility": 0,
+              "educational": 0
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCmV-T7lTMIf1pIWqo2yKMQw",
+            "discovery": {
+              "provider": "playlist",
+              "playlistId": "PLTndtixj8kK0f2OlLty_knKSl7BCQcQxU"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/wFrCLSIDI0s/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:03:21.254Z",
+            "description": "",
+            "publishedAt": "2026-12-12T14:24:19Z",
+            "channelTitle": "Uplatz",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              1,
+              4,
+              5
+            ],
+            "defaultLanguage": "en-GB",
+            "durationSeconds": 572,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        }
+      ],
+      "fallbackSuggestions": [
+        {
+          "youtubeVideoId": "8xSGeLpVgHo",
+          "title": "AI Performance Benchmarking and MLOps Evaluation Frameworks | Uplatz",
+          "durationSeconds": 469,
+          "language": "English"
+        }
+      ]
     }
   ]
 }

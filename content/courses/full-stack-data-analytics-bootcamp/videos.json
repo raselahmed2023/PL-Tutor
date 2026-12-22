@@ -6,8 +6,222 @@
       "moduleOrder": 1,
       "itemOrder": 1,
       "title": "Class 01: Excel Formulas, Pivot Tables & Statistical Summaries",
-      "sourcing": null,
-      "videos": [],
+      "sourcing": {
+        "held": [
+          {
+            "score": 57,
+            "title": "10 Most Asked Excel Interview Questions 2025 | Excel Interview Questions & Answers | Intellipaat",
+            "videoId": "L3uYTZ-4jqA",
+            "captions": false,
+            "coverage": 0.8571428571428571,
+            "evidence": {
+              "coverage": 30,
+              "duration": 2.2361111111111107,
+              "language": 10,
+              "freshness": 8.307611414577366,
+              "credibility": 0,
+              "educational": 6
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCCktnahuRFYIBtNnKT5IYyg",
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/L3uYTZ-4jqA/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-16T09:19:38.419Z",
+            "description": "",
+            "publishedAt": "2024-12-04T14:45:12Z",
+            "channelTitle": "Intellipaat",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              0,
+              1,
+              2,
+              4,
+              5,
+              6
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 1610,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-IN"
+          },
+          {
+            "score": 51,
+            "title": "Data Analytics using Excel | Day 15 | 360DigiTMG",
+            "videoId": "QvF-Z0uuam4",
+            "captions": false,
+            "coverage": 0.8571428571428571,
+            "evidence": {
+              "coverage": 30,
+              "duration": 4.593055555555555,
+              "language": 10,
+              "freshness": 6.673955126736507,
+              "credibility": 0,
+              "educational": 0
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCNGIDQ466bNY87eEeKeQuzA",
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/QvF-Z0uuam4/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-16T09:19:38.419Z",
+            "description": "",
+            "publishedAt": "2022-12-19T13:59:46Z",
+            "channelTitle": "360DigiTMG",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              0,
+              1,
+              2,
+              3,
+              5,
+              6
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 3307,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          },
+          {
+            "score": 56,
+            "title": "Lec - 19 : Apriori Algorithm in Data Mining | Real Life Example",
+            "videoId": "o_hnNBM0jtk",
+            "captions": false,
+            "coverage": 0.14285714285714285,
+            "evidence": {
+              "coverage": 5,
+              "duration": 1.0819444444444448,
+              "language": 10,
+              "freshness": 8.533346551517436,
+              "credibility": 15,
+              "educational": 16
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCJihyK0A38SZ6SdJirEdIOw",
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/o_hnNBM0jtk/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-16T09:19:38.419Z",
+            "description": "",
+            "publishedAt": "2025-03-13T13:18:23Z",
+            "channelTitle": "Gate Smashers",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              6
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 779,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-GB"
+          }
+        ],
+        "reason": "Metadata estimate. Confirm teaching quality and coverage.",
+        "status": "selected",
+        "backups": [],
+        "coverage": {
+          "total": 7,
+          "matched": 1
+        },
+        "searched": 22,
+        "checkedAt": "2026-12-22T05:17:23.326Z",
+        "waterfall": "91e812aeef8afdf461d812577dfe7db5884d9c8a177802a214b520113385c755",
+        "candidates": [
+          {
+            "focus": true,
+            "score": 54,
+            "title": "Consolidate & Clean Multiple Excel Sheets in One Pivot Table",
+            "videoId": "FI4HkCzMaIk",
+            "captions": true,
+            "coverage": 0.14285714285714285,
+            "evidence": {
+              "tier": 0,
+              "spine": 14,
+              "coverage": 6.428571428571428,
+              "duration": 9,
+              "language": 10,
+              "freshness": 4.670669920267489,
+              "credibility": 0,
+              "educational": 10
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCJtUOos_MwJa_Ewii-R3cJA",
+            "discovery": {
+              "spine": "module",
+              "provider": "playlist",
+              "playlistId": "PLmHVyfmcRKyyKV86N7i0q9TfYNN8bBjX-"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/FI4HkCzMaIk/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:09:17.594Z",
+            "description": "",
+            "publishedAt": "2020-07-30T09:00:03Z",
+            "channelTitle": "Leila Gharani",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              2
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 546,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        ]
+      },
+      "videos": [
+        {
+          "orderIndex": 1,
+          "youtubeVideoId": "FI4HkCzMaIk",
+          "title": "Consolidate & Clean Multiple Excel Sheets in One Pivot Table",
+          "durationSeconds": 546,
+          "youtubeStatus": "active",
+          "metadata": {
+            "focus": true,
+            "score": 54,
+            "title": "Consolidate & Clean Multiple Excel Sheets in One Pivot Table",
+            "videoId": "FI4HkCzMaIk",
+            "captions": true,
+            "coverage": 0.14285714285714285,
+            "evidence": {
+              "tier": 0,
+              "spine": 14,
+              "coverage": 6.428571428571428,
+              "duration": 9,
+              "language": 10,
+              "freshness": 4.670669920267489,
+              "credibility": 0,
+              "educational": 10
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCJtUOos_MwJa_Ewii-R3cJA",
+            "discovery": {
+              "spine": "module",
+              "provider": "playlist",
+              "playlistId": "PLmHVyfmcRKyyKV86N7i0q9TfYNN8bBjX-"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/FI4HkCzMaIk/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:09:17.594Z",
+            "description": "",
+            "publishedAt": "2020-07-30T09:00:03Z",
+            "channelTitle": "Leila Gharani",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              2
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 546,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        }
+      ],
       "fallbackSuggestions": []
     },
     {
@@ -15,8 +229,252 @@
       "moduleOrder": 1,
       "itemOrder": 2,
       "title": "Class 02: Excel Data Cleaning & Scenario Modeling",
-      "sourcing": null,
-      "videos": [],
+      "sourcing": {
+        "held": [
+          {
+            "score": 65,
+            "title": "Power BI Dashboard | Power Bi Project - Sales Dashboard | Power Bi Tutorial for Beginners",
+            "videoId": "fZn83JRt4Nk",
+            "captions": true,
+            "coverage": 0.6666666666666666,
+            "evidence": {
+              "coverage": 23.333333333333332,
+              "duration": 4.423611111111111,
+              "language": 10,
+              "freshness": 7.036033714831504,
+              "credibility": 0,
+              "educational": 20
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UC3rY5HOgbBvGmq7RnDfwF7A",
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/fZn83JRt4Nk/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-16T09:20:00.925Z",
+            "description": "",
+            "publishedAt": "2023-05-27T06:46:46Z",
+            "channelTitle": "Rishabh Mishra",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              0,
+              3,
+              4,
+              5
+            ],
+            "defaultLanguage": "en-IN",
+            "durationSeconds": 3185,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-IN"
+          },
+          {
+            "score": 52,
+            "title": "How to Use Claude for Excel (Step-by-Step Tutorial)",
+            "videoId": "9OsKjq_rVXc",
+            "captions": true,
+            "coverage": 0.3333333333333333,
+            "evidence": {
+              "coverage": 11.666666666666666,
+              "duration": 0.7819444444444446,
+              "language": 10,
+              "freshness": 9.484149778843554,
+              "credibility": 0,
+              "educational": 20
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCfJT_eYDTmDE-ovKaxVE1ig",
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/9OsKjq_rVXc/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-16T09:20:00.925Z",
+            "description": "",
+            "publishedAt": "2026-05-04T07:00:07Z",
+            "channelTitle": "Kevin Stratvert",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              1,
+              3
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 563,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          },
+          {
+            "score": 24,
+            "title": "Excel Pivot Tables EXPLAINED in Just 10 Minutes in Bangla",
+            "videoId": "sWKVgWBD7CI",
+            "captions": false,
+            "coverage": 0.16666666666666666,
+            "evidence": {
+              "coverage": 5.833333333333333,
+              "duration": 0.822222222222222,
+              "language": 10,
+              "freshness": 6.870182382637886,
+              "credibility": 0,
+              "educational": 0
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UC71iark28AqGIoKqD74yf_w",
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/sWKVgWBD7CI/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-16T09:20:00.925Z",
+            "description": "",
+            "publishedAt": "2023-03-15T14:09:22Z",
+            "channelTitle": "Rayhan Tanjim",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              3
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 592,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          },
+          {
+            "score": 39,
+            "title": "📊 How to Build Excel Interactive Dashboards",
+            "videoId": "MTlQvyNQ3PM",
+            "captions": true,
+            "coverage": 0.3333333333333333,
+            "evidence": {
+              "coverage": 11.666666666666666,
+              "duration": 1.6125,
+              "language": 10,
+              "freshness": 5.4823245185523195,
+              "credibility": 0,
+              "educational": 10
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCfJT_eYDTmDE-ovKaxVE1ig",
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/MTlQvyNQ3PM/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-16T09:20:00.925Z",
+            "description": "",
+            "publishedAt": "2021-07-15T07:00:06Z",
+            "channelTitle": "Kevin Stratvert",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              3,
+              5
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 1161,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        ],
+        "reason": "Metadata estimate. Confirm teaching quality and coverage.",
+        "status": "selected",
+        "backups": [],
+        "coverage": {
+          "total": 6,
+          "matched": 2
+        },
+        "searched": 21,
+        "checkedAt": "2026-12-22T05:17:23.357Z",
+        "waterfall": "9947557e5aa2be8c9455f81af871b761ce403865ef6014582006042bbf618500",
+        "candidates": [
+          {
+            "focus": true,
+            "score": 64,
+            "title": "Power Query for Beginners: Automate Your Excel Work in 25 Mins",
+            "videoId": "x7mzOYEn0XA",
+            "captions": true,
+            "coverage": 0.3333333333333333,
+            "evidence": {
+              "tier": -6,
+              "spine": 14,
+              "coverage": 15,
+              "duration": 12,
+              "language": 10,
+              "freshness": 8.82307927015468,
+              "credibility": 0,
+              "educational": 10
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCJtUOos_MwJa_Ewii-R3cJA",
+            "discovery": {
+              "spine": "module",
+              "provider": "playlist",
+              "playlistId": "PLmHVyfmcRKyyKV86N7i0q9TfYNN8bBjX-"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/x7mzOYEn0XA/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:09:17.595Z",
+            "description": "",
+            "publishedAt": "2025-07-24T09:01:31Z",
+            "channelTitle": "Leila Gharani",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              0,
+              3
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 1621,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        ]
+      },
+      "videos": [
+        {
+          "orderIndex": 1,
+          "youtubeVideoId": "x7mzOYEn0XA",
+          "title": "Power Query for Beginners: Automate Your Excel Work in 25 Mins",
+          "durationSeconds": 1621,
+          "youtubeStatus": "active",
+          "metadata": {
+            "focus": true,
+            "score": 64,
+            "title": "Power Query for Beginners: Automate Your Excel Work in 25 Mins",
+            "videoId": "x7mzOYEn0XA",
+            "captions": true,
+            "coverage": 0.3333333333333333,
+            "evidence": {
+              "tier": -6,
+              "spine": 14,
+              "coverage": 15,
+              "duration": 12,
+              "language": 10,
+              "freshness": 8.82307927015468,
+              "credibility": 0,
+              "educational": 10
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCJtUOos_MwJa_Ewii-R3cJA",
+            "discovery": {
+              "spine": "module",
+              "provider": "playlist",
+              "playlistId": "PLmHVyfmcRKyyKV86N7i0q9TfYNN8bBjX-"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/x7mzOYEn0XA/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:09:17.595Z",
+            "description": "",
+            "publishedAt": "2025-07-24T09:01:31Z",
+            "channelTitle": "Leila Gharani",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              0,
+              3
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 1621,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        }
+      ],
       "fallbackSuggestions": []
     },
     {
@@ -24,17 +482,522 @@
       "moduleOrder": 2,
       "itemOrder": 1,
       "title": "Class 03: Power BI Data Models & DAX Measures",
-      "sourcing": null,
-      "videos": [],
-      "fallbackSuggestions": []
+      "sourcing": {
+        "reason": "Metadata estimate. Confirm teaching quality and coverage.",
+        "status": "selected",
+        "backups": [
+          {
+            "score": 75,
+            "title": "Beginner to PRO Data Analysis with Power BI - Full Length Course (with sample files!)",
+            "videoId": "uwe8C7K8fXY",
+            "captions": false,
+            "coverage": 0.3333333333333333,
+            "evidence": {
+              "tier": 12,
+              "spine": 4,
+              "coverage": 15,
+              "duration": 12,
+              "language": 10,
+              "freshness": 5.959646566490058,
+              "credibility": 0,
+              "educational": 16
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UC8uU_wruBMHeeRma49dtZKA",
+            "discovery": {
+              "provider": "playlist",
+              "playlistId": "PLmejDGrsgFyCqFbX3io5q8haeF7BUzWDP"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/uwe8C7K8fXY/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:17:22.227Z",
+            "description": "",
+            "publishedAt": "2022-02-15T08:00:15Z",
+            "channelTitle": "Chandoo",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              0,
+              2
+            ],
+            "youtubeVideoId": "uwe8C7K8fXY",
+            "defaultLanguage": "en",
+            "durationSeconds": 2570,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-IN"
+          },
+          {
+            "score": 57,
+            "title": "How to work with Dates in Power BI - 5 Essential Concepts",
+            "videoId": "-Htsyc-LLCc",
+            "captions": false,
+            "coverage": 0.3333333333333333,
+            "evidence": {
+              "tier": 0,
+              "spine": 4,
+              "coverage": 15,
+              "duration": 12,
+              "language": 10,
+              "freshness": 9.78427206599995,
+              "credibility": 0,
+              "educational": 6
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UC8uU_wruBMHeeRma49dtZKA",
+            "discovery": {
+              "provider": "playlist",
+              "playlistId": "PLmejDGrsgFyCqFbX3io5q8haeF7BUzWDP"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/-Htsyc-LLCc/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:17:22.226Z",
+            "description": "",
+            "publishedAt": "2026-09-18T16:00:17Z",
+            "channelTitle": "Chandoo",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              2,
+              3
+            ],
+            "youtubeVideoId": "-Htsyc-LLCc",
+            "defaultLanguage": "en",
+            "durationSeconds": 3170,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-IN"
+          }
+        ],
+        "coverage": {
+          "total": 6,
+          "matched": 4
+        },
+        "searched": 397,
+        "checkedAt": "2026-12-22T05:17:24.031Z",
+        "waterfall": "ef09f361c4c2618ab051a4421d93b233866d6db9b032d3739d55bf4d56bde941",
+        "candidates": [
+          {
+            "score": 75,
+            "title": "Beginner to PRO Data Analysis with Power BI - Full Length Course (with sample files!)",
+            "videoId": "uwe8C7K8fXY",
+            "captions": false,
+            "coverage": 0.3333333333333333,
+            "evidence": {
+              "tier": 12,
+              "spine": 4,
+              "coverage": 15,
+              "duration": 12,
+              "language": 10,
+              "freshness": 5.959646566490058,
+              "credibility": 0,
+              "educational": 16
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UC8uU_wruBMHeeRma49dtZKA",
+            "discovery": {
+              "provider": "playlist",
+              "playlistId": "PLmejDGrsgFyCqFbX3io5q8haeF7BUzWDP"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/uwe8C7K8fXY/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:17:22.227Z",
+            "description": "",
+            "publishedAt": "2022-02-15T08:00:15Z",
+            "channelTitle": "Chandoo",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              0,
+              2
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 2570,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-IN"
+          },
+          {
+            "score": 69,
+            "title": "FREE Adv. Masterclass on Power BI - Create a Sales Analytics Dashboard (with files 📁)",
+            "videoId": "ooJO7NW4uJU",
+            "captions": false,
+            "coverage": 0.5,
+            "evidence": {
+              "tier": 0,
+              "spine": 4,
+              "coverage": 22.5,
+              "duration": 9,
+              "language": 10,
+              "freshness": 7.971967423272577,
+              "credibility": 0,
+              "educational": 16
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UC8uU_wruBMHeeRma49dtZKA",
+            "discovery": {
+              "provider": "playlist",
+              "playlistId": "PLmejDGrsgFyCqFbX3io5q8haeF7BUzWDP"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/ooJO7NW4uJU/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:17:22.227Z",
+            "description": "",
+            "publishedAt": "2024-07-16T08:00:35Z",
+            "channelTitle": "Chandoo",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              0,
+              2,
+              3
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 6887,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-IN"
+          },
+          {
+            "score": 58,
+            "title": "How to use DAX in Power BI | Microsoft Power BI for Beginners",
+            "videoId": "vcijg0gUXSg",
+            "captions": false,
+            "coverage": 0.16666666666666666,
+            "evidence": {
+              "tier": 12,
+              "spine": 4,
+              "coverage": 7.5,
+              "duration": 12,
+              "language": 10,
+              "freshness": 6.327212467546117,
+              "credibility": 0,
+              "educational": 6
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UC7cs8q-gJRlGwj4A8OmCmXg",
+            "discovery": {
+              "provider": "playlist",
+              "playlistId": "PLUaB-1hjhk8FE_XZ87vPPSfHqb6OcM0cF"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/vcijg0gUXSg/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:09:17.595Z",
+            "description": "",
+            "publishedAt": "2022-07-26T10:30:12Z",
+            "channelTitle": "Alex The Analyst",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              2
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 944,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          },
+          {
+            "score": 57,
+            "title": "How to work with Dates in Power BI - 5 Essential Concepts",
+            "videoId": "-Htsyc-LLCc",
+            "captions": false,
+            "coverage": 0.3333333333333333,
+            "evidence": {
+              "tier": 0,
+              "spine": 4,
+              "coverage": 15,
+              "duration": 12,
+              "language": 10,
+              "freshness": 9.78427206599995,
+              "credibility": 0,
+              "educational": 6
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UC8uU_wruBMHeeRma49dtZKA",
+            "discovery": {
+              "provider": "playlist",
+              "playlistId": "PLmejDGrsgFyCqFbX3io5q8haeF7BUzWDP"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/-Htsyc-LLCc/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:17:22.226Z",
+            "description": "",
+            "publishedAt": "2026-09-18T16:00:17Z",
+            "channelTitle": "Chandoo",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              2,
+              3
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 3170,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-IN"
+          },
+          {
+            "score": 55,
+            "title": "Power BI Real-time Dashboard - Masterclass (with FREE sample file 📁)",
+            "videoId": "qjzjYurmb5s",
+            "captions": false,
+            "coverage": 0.16666666666666666,
+            "evidence": {
+              "tier": 0,
+              "spine": 4,
+              "coverage": 7.5,
+              "duration": 9,
+              "language": 10,
+              "freshness": 8.236201923546151,
+              "credibility": 0,
+              "educational": 16
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UC8uU_wruBMHeeRma49dtZKA",
+            "discovery": {
+              "provider": "playlist",
+              "playlistId": "PLmejDGrsgFyCqFbX3io5q8haeF7BUzWDP"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/qjzjYurmb5s/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:17:22.227Z",
+            "description": "",
+            "publishedAt": "2024-11-09T03:32:43Z",
+            "channelTitle": "Chandoo",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              2
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 6734,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-US"
+          }
+        ]
+      },
+      "videos": [
+        {
+          "orderIndex": 1,
+          "youtubeVideoId": "ooJO7NW4uJU",
+          "title": "FREE Adv. Masterclass on Power BI - Create a Sales Analytics Dashboard (with files 📁)",
+          "durationSeconds": 6887,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 69,
+            "title": "FREE Adv. Masterclass on Power BI - Create a Sales Analytics Dashboard (with files 📁)",
+            "videoId": "ooJO7NW4uJU",
+            "captions": false,
+            "coverage": 0.5,
+            "evidence": {
+              "tier": 0,
+              "spine": 4,
+              "coverage": 22.5,
+              "duration": 9,
+              "language": 10,
+              "freshness": 7.971967423272577,
+              "credibility": 0,
+              "educational": 16
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UC8uU_wruBMHeeRma49dtZKA",
+            "discovery": {
+              "provider": "playlist",
+              "playlistId": "PLmejDGrsgFyCqFbX3io5q8haeF7BUzWDP"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/ooJO7NW4uJU/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:17:22.227Z",
+            "description": "",
+            "publishedAt": "2024-07-16T08:00:35Z",
+            "channelTitle": "Chandoo",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              0,
+              2,
+              3
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 6887,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-IN"
+          }
+        },
+        {
+          "orderIndex": 2,
+          "youtubeVideoId": "sW5LoDA1ssM",
+          "title": "How to Create and Manage Relationships in Power BI | Microsoft Power BI for Beginners",
+          "durationSeconds": 516,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 55,
+            "title": "How to Create and Manage Relationships in Power BI | Microsoft Power BI for Beginners",
+            "videoId": "sW5LoDA1ssM",
+            "captions": false,
+            "coverage": 0.16666666666666666,
+            "evidence": {
+              "tier": 12,
+              "spine": 4,
+              "coverage": 7.5,
+              "duration": 9,
+              "language": 10,
+              "freshness": 6.295271139123382,
+              "credibility": 0,
+              "educational": 6
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UC7cs8q-gJRlGwj4A8OmCmXg",
+            "discovery": {
+              "provider": "playlist",
+              "playlistId": "PLUaB-1hjhk8FE_XZ87vPPSfHqb6OcM0cF"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/sW5LoDA1ssM/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:09:17.595Z",
+            "description": "",
+            "publishedAt": "2022-07-12T10:30:22Z",
+            "channelTitle": "Alex The Analyst",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              1
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 516,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        }
+      ],
+      "fallbackSuggestions": [
+        {
+          "youtubeVideoId": "uwe8C7K8fXY",
+          "title": "Beginner to PRO Data Analysis with Power BI - Full Length Course (with sample files!)",
+          "durationSeconds": 2570,
+          "language": "English"
+        },
+        {
+          "youtubeVideoId": "-Htsyc-LLCc",
+          "title": "How to work with Dates in Power BI - 5 Essential Concepts",
+          "durationSeconds": 3170,
+          "language": "English"
+        }
+      ]
     },
     {
       "itemKey": "m02-i02-conceptual-deep-dive-designing-executive-dashboards",
       "moduleOrder": 2,
       "itemOrder": 2,
       "title": "Conceptual Deep Dive: Designing Executive Dashboards",
-      "sourcing": null,
-      "videos": [],
+      "sourcing": {
+        "reason": "Metadata estimate. Confirm teaching quality and coverage.",
+        "status": "selected",
+        "backups": [],
+        "coverage": {
+          "total": 5,
+          "matched": 2
+        },
+        "searched": 421,
+        "checkedAt": "2026-12-22T06:01:21.074Z",
+        "waterfall": "b3b9c0dac598a92a6f8abf1d9dd20f6693648c350a80919cb1970e641efdf919",
+        "candidates": [
+          {
+            "focus": true,
+            "score": 63,
+            "title": "Lecture 11 Part 2 | Excel Dashboard & Business Insights | KPI Analysis Reporting & Data Storytelling",
+            "videoId": "hCmIeSHSUUQ",
+            "captions": false,
+            "coverage": 0.4,
+            "evidence": {
+              "tier": 0,
+              "spine": 0,
+              "coverage": 18,
+              "duration": 9,
+              "language": 10,
+              "freshness": 9.73311856554892,
+              "credibility": 0,
+              "educational": 16
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCAxGCQpa7w3hw363mf9gHIw",
+            "discovery": {
+              "provider": "web"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/hCmIeSHSUUQ/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T06:01:21.027Z",
+            "description": "",
+            "publishedAt": "2026-08-27T06:38:36Z",
+            "channelTitle": "Tech With Shivansh",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              1,
+              2
+            ],
+            "defaultLanguage": "en-IN",
+            "durationSeconds": 6563,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-IN"
+          }
+        ],
+        "reviewPass": "9bc069a99d9f26dd1cafed90f73498ffee813263aade3e40a8581f54a478468b"
+      },
+      "videos": [
+        {
+          "orderIndex": 1,
+          "youtubeVideoId": "hCmIeSHSUUQ",
+          "title": "Lecture 11 Part 2 | Excel Dashboard & Business Insights | KPI Analysis Reporting & Data Storytelling",
+          "durationSeconds": 6563,
+          "youtubeStatus": "active",
+          "metadata": {
+            "focus": true,
+            "score": 63,
+            "title": "Lecture 11 Part 2 | Excel Dashboard & Business Insights | KPI Analysis Reporting & Data Storytelling",
+            "videoId": "hCmIeSHSUUQ",
+            "captions": false,
+            "coverage": 0.4,
+            "evidence": {
+              "tier": 0,
+              "spine": 0,
+              "coverage": 18,
+              "duration": 9,
+              "language": 10,
+              "freshness": 9.73311856554892,
+              "credibility": 0,
+              "educational": 16
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCAxGCQpa7w3hw363mf9gHIw",
+            "discovery": {
+              "provider": "web"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/hCmIeSHSUUQ/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T06:01:21.027Z",
+            "description": "",
+            "publishedAt": "2026-08-27T06:38:36Z",
+            "channelTitle": "Tech With Shivansh",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              1,
+              2
+            ],
+            "defaultLanguage": "en-IN",
+            "durationSeconds": 6563,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-IN"
+          }
+        }
+      ],
       "fallbackSuggestions": []
     },
     {
@@ -42,26 +1005,1126 @@
       "moduleOrder": 3,
       "itemOrder": 1,
       "title": "Class 04: SQL Joins, Aggregations & CTEs",
-      "sourcing": null,
-      "videos": [],
-      "fallbackSuggestions": []
+      "sourcing": {
+        "reason": "Metadata estimate. Confirm teaching quality and coverage.",
+        "status": "selected",
+        "backups": [
+          {
+            "score": 80,
+            "title": "CS50 SQL - Lecture 2 - Designing",
+            "videoId": "QzRW6bfv3Fo",
+            "captions": true,
+            "coverage": 0.3333333333333333,
+            "evidence": {
+              "tier": 0,
+              "spine": 4,
+              "coverage": 15,
+              "duration": 9,
+              "language": 10,
+              "freshness": 7.313294282914418,
+              "credibility": 15,
+              "educational": 20
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCcabW7890RKJzL968QWEykA",
+            "discovery": {
+              "provider": "playlist",
+              "playlistId": "PLhQjrBD2T382v1MBjNOhPu9SiJ1fsD4C0"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/QzRW6bfv3Fo/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:09:17.594Z",
+            "description": "",
+            "publishedAt": "2023-10-01T15:17:50Z",
+            "channelTitle": "CS50",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              1,
+              3
+            ],
+            "youtubeVideoId": "QzRW6bfv3Fo",
+            "defaultLanguage": "en",
+            "durationSeconds": 4884,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          },
+          {
+            "score": 80,
+            "title": "CS50 SQL - Lecture 4 - Viewing",
+            "videoId": "jZwGVuA8PMI",
+            "captions": true,
+            "coverage": 0.3333333333333333,
+            "evidence": {
+              "tier": 0,
+              "spine": 4,
+              "coverage": 15,
+              "duration": 9,
+              "language": 10,
+              "freshness": 7.31329446773519,
+              "credibility": 15,
+              "educational": 20
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCcabW7890RKJzL968QWEykA",
+            "discovery": {
+              "provider": "playlist",
+              "playlistId": "PLhQjrBD2T382v1MBjNOhPu9SiJ1fsD4C0"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/jZwGVuA8PMI/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:09:17.595Z",
+            "description": "",
+            "publishedAt": "2023-10-01T15:17:57Z",
+            "channelTitle": "CS50",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              1,
+              3
+            ],
+            "youtubeVideoId": "jZwGVuA8PMI",
+            "defaultLanguage": "en",
+            "durationSeconds": 4946,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          },
+          {
+            "score": 80,
+            "title": "CS50 SQL - Lecture 5 - Optimizing",
+            "videoId": "qa5-mKVSQHQ",
+            "captions": true,
+            "coverage": 0.3333333333333333,
+            "evidence": {
+              "tier": 0,
+              "spine": 4,
+              "coverage": 15,
+              "duration": 9,
+              "language": 10,
+              "freshness": 7.313294573362148,
+              "credibility": 15,
+              "educational": 20
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCcabW7890RKJzL968QWEykA",
+            "discovery": {
+              "provider": "playlist",
+              "playlistId": "PLhQjrBD2T382v1MBjNOhPu9SiJ1fsD4C0"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/qa5-mKVSQHQ/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:09:17.595Z",
+            "description": "",
+            "publishedAt": "2023-10-01T15:18:01Z",
+            "channelTitle": "CS50",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              1,
+              3
+            ],
+            "youtubeVideoId": "qa5-mKVSQHQ",
+            "defaultLanguage": "en",
+            "durationSeconds": 5333,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        ],
+        "coverage": {
+          "total": 6,
+          "matched": 3
+        },
+        "searched": 395,
+        "checkedAt": "2026-12-22T05:17:31.348Z",
+        "waterfall": "4b34d6996bcc8f5d317fda75b647ee3809f8c3c993b145a4e8bebaf6a49560b8",
+        "candidates": [
+          {
+            "score": 80,
+            "title": "CS50 SQL - Lecture 0 - Querying",
+            "videoId": "vHYeChEf2lA",
+            "captions": true,
+            "coverage": 0.3333333333333333,
+            "evidence": {
+              "tier": 0,
+              "spine": 4,
+              "coverage": 15,
+              "duration": 9,
+              "language": 10,
+              "freshness": 7.313293992440278,
+              "credibility": 15,
+              "educational": 20
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCcabW7890RKJzL968QWEykA",
+            "discovery": {
+              "provider": "playlist",
+              "playlistId": "PLhQjrBD2T382v1MBjNOhPu9SiJ1fsD4C0"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/vHYeChEf2lA/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:09:17.595Z",
+            "description": "",
+            "publishedAt": "2023-10-01T15:17:39Z",
+            "channelTitle": "CS50",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              1,
+              3
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 4754,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          },
+          {
+            "score": 80,
+            "title": "CS50 SQL - Lecture 2 - Designing",
+            "videoId": "QzRW6bfv3Fo",
+            "captions": true,
+            "coverage": 0.3333333333333333,
+            "evidence": {
+              "tier": 0,
+              "spine": 4,
+              "coverage": 15,
+              "duration": 9,
+              "language": 10,
+              "freshness": 7.313294282914418,
+              "credibility": 15,
+              "educational": 20
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCcabW7890RKJzL968QWEykA",
+            "discovery": {
+              "provider": "playlist",
+              "playlistId": "PLhQjrBD2T382v1MBjNOhPu9SiJ1fsD4C0"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/QzRW6bfv3Fo/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:09:17.594Z",
+            "description": "",
+            "publishedAt": "2023-10-01T15:17:50Z",
+            "channelTitle": "CS50",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              1,
+              3
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 4884,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          },
+          {
+            "score": 80,
+            "title": "CS50 SQL - Lecture 4 - Viewing",
+            "videoId": "jZwGVuA8PMI",
+            "captions": true,
+            "coverage": 0.3333333333333333,
+            "evidence": {
+              "tier": 0,
+              "spine": 4,
+              "coverage": 15,
+              "duration": 9,
+              "language": 10,
+              "freshness": 7.31329446773519,
+              "credibility": 15,
+              "educational": 20
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCcabW7890RKJzL968QWEykA",
+            "discovery": {
+              "provider": "playlist",
+              "playlistId": "PLhQjrBD2T382v1MBjNOhPu9SiJ1fsD4C0"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/jZwGVuA8PMI/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:09:17.595Z",
+            "description": "",
+            "publishedAt": "2023-10-01T15:17:57Z",
+            "channelTitle": "CS50",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              1,
+              3
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 4946,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          },
+          {
+            "score": 80,
+            "title": "CS50 SQL - Lecture 5 - Optimizing",
+            "videoId": "qa5-mKVSQHQ",
+            "captions": true,
+            "coverage": 0.3333333333333333,
+            "evidence": {
+              "tier": 0,
+              "spine": 4,
+              "coverage": 15,
+              "duration": 9,
+              "language": 10,
+              "freshness": 7.313294573362148,
+              "credibility": 15,
+              "educational": 20
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCcabW7890RKJzL968QWEykA",
+            "discovery": {
+              "provider": "playlist",
+              "playlistId": "PLhQjrBD2T382v1MBjNOhPu9SiJ1fsD4C0"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/qa5-mKVSQHQ/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:09:17.595Z",
+            "description": "",
+            "publishedAt": "2023-10-01T15:18:01Z",
+            "channelTitle": "CS50",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              1,
+              3
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 5333,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          },
+          {
+            "score": 80,
+            "title": "CS50 SQL - Lecture 6 - Scaling",
+            "videoId": "jXbXGkgT2Xg",
+            "captions": true,
+            "coverage": 0.3333333333333333,
+            "evidence": {
+              "tier": 0,
+              "spine": 4,
+              "coverage": 15,
+              "duration": 9,
+              "language": 10,
+              "freshness": 7.313294652555962,
+              "credibility": 15,
+              "educational": 20
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCcabW7890RKJzL968QWEykA",
+            "discovery": {
+              "provider": "playlist",
+              "playlistId": "PLhQjrBD2T382v1MBjNOhPu9SiJ1fsD4C0"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/jXbXGkgT2Xg/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:09:17.595Z",
+            "description": "",
+            "publishedAt": "2023-10-01T15:18:04Z",
+            "channelTitle": "CS50",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              1,
+              3
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 7769,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        ]
+      },
+      "videos": [
+        {
+          "orderIndex": 1,
+          "youtubeVideoId": "vHYeChEf2lA",
+          "title": "CS50 SQL - Lecture 0 - Querying",
+          "durationSeconds": 4754,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 80,
+            "title": "CS50 SQL - Lecture 0 - Querying",
+            "videoId": "vHYeChEf2lA",
+            "captions": true,
+            "coverage": 0.3333333333333333,
+            "evidence": {
+              "tier": 0,
+              "spine": 4,
+              "coverage": 15,
+              "duration": 9,
+              "language": 10,
+              "freshness": 7.313293992440278,
+              "credibility": 15,
+              "educational": 20
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCcabW7890RKJzL968QWEykA",
+            "discovery": {
+              "provider": "playlist",
+              "playlistId": "PLhQjrBD2T382v1MBjNOhPu9SiJ1fsD4C0"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/vHYeChEf2lA/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:09:17.595Z",
+            "description": "",
+            "publishedAt": "2023-10-01T15:17:39Z",
+            "channelTitle": "CS50",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              1,
+              3
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 4754,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 2,
+          "youtubeVideoId": "Vj6RqA_X-IE",
+          "title": "Subqueries in MySQL | Intermediate MySQL",
+          "durationSeconds": 661,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 38,
+            "title": "Subqueries in MySQL | Intermediate MySQL",
+            "videoId": "Vj6RqA_X-IE",
+            "captions": false,
+            "coverage": 0.16666666666666666,
+            "evidence": {
+              "tier": 0,
+              "spine": 4,
+              "coverage": 7.5,
+              "duration": 9,
+              "language": 10,
+              "freshness": 7.6370557566692865,
+              "credibility": 0,
+              "educational": 0
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UC7cs8q-gJRlGwj4A8OmCmXg",
+            "discovery": {
+              "provider": "playlist",
+              "playlistId": "PLUaB-1hjhk8FE_XZ87vPPSfHqb6OcM0cF"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/Vj6RqA_X-IE/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:17:22.226Z",
+            "description": "",
+            "publishedAt": "2024-02-20T13:00:32Z",
+            "channelTitle": "Alex The Analyst",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              2
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 661,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        }
+      ],
+      "fallbackSuggestions": [
+        {
+          "youtubeVideoId": "QzRW6bfv3Fo",
+          "title": "CS50 SQL - Lecture 2 - Designing",
+          "durationSeconds": 4884,
+          "language": "English"
+        },
+        {
+          "youtubeVideoId": "jZwGVuA8PMI",
+          "title": "CS50 SQL - Lecture 4 - Viewing",
+          "durationSeconds": 4946,
+          "language": "English"
+        },
+        {
+          "youtubeVideoId": "qa5-mKVSQHQ",
+          "title": "CS50 SQL - Lecture 5 - Optimizing",
+          "durationSeconds": 5333,
+          "language": "English"
+        }
+      ]
     },
     {
       "itemKey": "m03-i02-class-05-postgresql-window-functions-query-performance",
       "moduleOrder": 3,
       "itemOrder": 2,
       "title": "Class 05: PostgreSQL Window Functions & Query Performance",
-      "sourcing": null,
-      "videos": [],
-      "fallbackSuggestions": []
+      "sourcing": {
+        "reason": "Metadata estimate. Confirm teaching quality and coverage.",
+        "status": "selected",
+        "backups": [
+          {
+            "score": 56,
+            "title": "Window Functions Processing in PostgreSQL || Queries in PostgreSQL || PostgreSQL Full Playlist #36",
+            "videoId": "e7hT8C6-nIE",
+            "captions": false,
+            "coverage": 0.5,
+            "evidence": {
+              "tier": 0,
+              "spine": 0,
+              "coverage": 22.5,
+              "duration": 9,
+              "language": 10,
+              "freshness": 8.660629761293634,
+              "credibility": 0,
+              "educational": 6
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCRYz16fQBYSxmPZSbrOTZcA",
+            "discovery": {
+              "provider": "web"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/e7hT8C6-nIE/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:17:32.155Z",
+            "description": "",
+            "publishedAt": "2025-05-14T04:11:20Z",
+            "channelTitle": "Knowledge 360",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              0,
+              1,
+              2
+            ],
+            "youtubeVideoId": "e7hT8C6-nIE",
+            "defaultLanguage": "en",
+            "durationSeconds": 676,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        ],
+        "coverage": {
+          "total": 6,
+          "matched": 3
+        },
+        "searched": 424,
+        "checkedAt": "2026-12-22T05:17:32.307Z",
+        "waterfall": "cb3ed2c1aa66caf29df8835c7c06ba6861cea7c3ce86aeec9202e212379162a5",
+        "candidates": [
+          {
+            "score": 65,
+            "title": "SQL Window Functions Basics (Visually Explained) | PARTITION BY, ORDER BY, FRAME | #SQL Course 22",
+            "videoId": "o666k19mZwE",
+            "captions": false,
+            "coverage": 0.16666666666666666,
+            "evidence": {
+              "tier": 12,
+              "spine": 0,
+              "coverage": 7.5,
+              "duration": 12,
+              "language": 10,
+              "freshness": 7.764546039121058,
+              "credibility": 0,
+              "educational": 16
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UC8_RSKwbU1OmZWNEoLV1tQg",
+            "discovery": {
+              "provider": "web"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/o666k19mZwE/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:17:32.155Z",
+            "description": "",
+            "publishedAt": "2024-04-16T10:06:18Z",
+            "channelTitle": "Data with Baraa",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              0
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 3439,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          },
+          {
+            "score": 64,
+            "title": "The Ultimate SQL Window Functions Course | Complete End-to-End Guide",
+            "videoId": "Wvg4PjbMTO8",
+            "captions": false,
+            "coverage": 0.5,
+            "evidence": {
+              "tier": 0,
+              "spine": 0,
+              "coverage": 22.5,
+              "duration": 7,
+              "language": 10,
+              "freshness": 8.339829806132279,
+              "credibility": 0,
+              "educational": 16
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UC8_RSKwbU1OmZWNEoLV1tQg",
+            "discovery": {
+              "provider": "web"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/Wvg4PjbMTO8/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:17:32.155Z",
+            "description": "",
+            "publishedAt": "2024-12-24T13:37:48Z",
+            "channelTitle": "Data with Baraa",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              0,
+              1,
+              2
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 13883,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          },
+          {
+            "score": 59,
+            "title": "SQL Window Function with Example- RANK, DENSE RANK, ROW NUMBER, LEAD/LAG | SQL Tutorial in Hindi 14",
+            "videoId": "S1do1EeA7ng",
+            "captions": true,
+            "coverage": 0.3333333333333333,
+            "evidence": {
+              "tier": 0,
+              "spine": 0,
+              "coverage": 15,
+              "duration": 12,
+              "language": 5,
+              "freshness": 6.577713918438031,
+              "credibility": 0,
+              "educational": 20
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UC3rY5HOgbBvGmq7RnDfwF7A",
+            "discovery": {
+              "provider": "web"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/S1do1EeA7ng/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:17:32.155Z",
+            "description": "",
+            "publishedAt": "2022-11-13T05:34:50Z",
+            "channelTitle": "Rishabh Mishra",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              0,
+              2
+            ],
+            "defaultLanguage": "en-IN",
+            "durationSeconds": 1281,
+            "languageConfirmed": false,
+            "defaultAudioLanguage": "en-IN"
+          },
+          {
+            "score": 58,
+            "title": "SQL Window Functions Tutorial for Beginners & Data Analysts",
+            "videoId": "1JoSARSDJfk",
+            "captions": false,
+            "coverage": 0.16666666666666666,
+            "evidence": {
+              "tier": 12,
+              "spine": 0,
+              "coverage": 7.5,
+              "duration": 9,
+              "language": 10,
+              "freshness": 9.42792303351649,
+              "credibility": 0,
+              "educational": 10
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCpbMQO3wyA-vfYiCiIGB8Iw",
+            "discovery": {
+              "provider": "web"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/1JoSARSDJfk/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:17:32.155Z",
+            "description": "",
+            "publishedAt": "2026-04-15T11:30:01Z",
+            "channelTitle": "DataMites",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              0
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 739,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          },
+          {
+            "score": 56,
+            "title": "Window Functions Processing in PostgreSQL || Queries in PostgreSQL || PostgreSQL Full Playlist #36",
+            "videoId": "e7hT8C6-nIE",
+            "captions": false,
+            "coverage": 0.5,
+            "evidence": {
+              "tier": 0,
+              "spine": 0,
+              "coverage": 22.5,
+              "duration": 9,
+              "language": 10,
+              "freshness": 8.660629761293634,
+              "credibility": 0,
+              "educational": 6
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCRYz16fQBYSxmPZSbrOTZcA",
+            "discovery": {
+              "provider": "web"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/e7hT8C6-nIE/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:17:32.155Z",
+            "description": "",
+            "publishedAt": "2025-05-14T04:11:20Z",
+            "channelTitle": "Knowledge 360",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              0,
+              1,
+              2
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 676,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        ]
+      },
+      "videos": [
+        {
+          "orderIndex": 1,
+          "youtubeVideoId": "o666k19mZwE",
+          "title": "SQL Window Functions Basics (Visually Explained) | PARTITION BY, ORDER BY, FRAME | #SQL Course 22",
+          "durationSeconds": 3439,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 65,
+            "title": "SQL Window Functions Basics (Visually Explained) | PARTITION BY, ORDER BY, FRAME | #SQL Course 22",
+            "videoId": "o666k19mZwE",
+            "captions": false,
+            "coverage": 0.16666666666666666,
+            "evidence": {
+              "tier": 12,
+              "spine": 0,
+              "coverage": 7.5,
+              "duration": 12,
+              "language": 10,
+              "freshness": 7.764546039121058,
+              "credibility": 0,
+              "educational": 16
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UC8_RSKwbU1OmZWNEoLV1tQg",
+            "discovery": {
+              "provider": "web"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/o666k19mZwE/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:17:32.155Z",
+            "description": "",
+            "publishedAt": "2024-04-16T10:06:18Z",
+            "channelTitle": "Data with Baraa",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              0
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 3439,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 2,
+          "youtubeVideoId": "Wvg4PjbMTO8",
+          "title": "The Ultimate SQL Window Functions Course | Complete End-to-End Guide",
+          "durationSeconds": 13883,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 64,
+            "title": "The Ultimate SQL Window Functions Course | Complete End-to-End Guide",
+            "videoId": "Wvg4PjbMTO8",
+            "captions": false,
+            "coverage": 0.5,
+            "evidence": {
+              "tier": 0,
+              "spine": 0,
+              "coverage": 22.5,
+              "duration": 7,
+              "language": 10,
+              "freshness": 8.339829806132279,
+              "credibility": 0,
+              "educational": 16
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UC8_RSKwbU1OmZWNEoLV1tQg",
+            "discovery": {
+              "provider": "web"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/Wvg4PjbMTO8/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:17:32.155Z",
+            "description": "",
+            "publishedAt": "2024-12-24T13:37:48Z",
+            "channelTitle": "Data with Baraa",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              0,
+              1,
+              2
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 13883,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        }
+      ],
+      "fallbackSuggestions": [
+        {
+          "youtubeVideoId": "e7hT8C6-nIE",
+          "title": "Window Functions Processing in PostgreSQL || Queries in PostgreSQL || PostgreSQL Full Playlist #36",
+          "durationSeconds": 676,
+          "language": "English"
+        }
+      ]
     },
     {
       "itemKey": "m04-i01-class-06-python-pandas-eda-workflow",
       "moduleOrder": 4,
       "itemOrder": 1,
       "title": "Class 06: Python Pandas EDA Workflow",
-      "sourcing": null,
-      "videos": [],
+      "sourcing": {
+        "reason": "Metadata estimate. Confirm teaching quality and coverage.",
+        "status": "selected",
+        "backups": [],
+        "coverage": {
+          "total": 6,
+          "matched": 3
+        },
+        "searched": 428,
+        "checkedAt": "2026-12-22T05:17:33.742Z",
+        "waterfall": "182907f051295b1d6defdeaa9a7ff9384d57bfae09dc173337bf52a6ec5aaaf6",
+        "candidates": [
+          {
+            "score": 62,
+            "title": "Python Pandas Full Course in Hindi (2027) | Pandas Tutorial for Beginners",
+            "videoId": "E9WGC0SLPVs",
+            "captions": true,
+            "coverage": 0.3333333333333333,
+            "evidence": {
+              "tier": -18,
+              "spine": 0,
+              "coverage": 15,
+              "duration": 12,
+              "language": 10,
+              "freshness": 8.410431171492762,
+              "credibility": 15,
+              "educational": 20
+            },
+            "language": "Hindi",
+            "available": true,
+            "channelId": "UCeVMnSShP_Iviwkknt83cww",
+            "discovery": {
+              "provider": "web"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/E9WGC0SLPVs/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:17:33.560Z",
+            "description": "",
+            "publishedAt": "2025-01-24T12:18:01Z",
+            "channelTitle": "CodeWithHarry",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              0,
+              1
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 2217,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "hi"
+          },
+          {
+            "score": 59,
+            "title": "Complete Python Pandas Data Science Tutorial",
+            "videoId": "_BA5kFO7w44",
+            "captions": true,
+            "coverage": 0.16666666666666666,
+            "evidence": {
+              "tier": 0,
+              "spine": 0,
+              "coverage": 7.5,
+              "duration": 12,
+              "language": 10,
+              "freshness": 9.213219908093983,
+              "credibility": 0,
+              "educational": 20
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UC3rY5HOgbBvGmq7RnDfwF7A",
+            "discovery": {
+              "provider": "web"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/_BA5kFO7w44/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:17:33.560Z",
+            "description": "",
+            "publishedAt": "2026-01-11T08:59:44Z",
+            "channelTitle": "Rishabh Mishra",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              1
+            ],
+            "defaultLanguage": "en-IN",
+            "durationSeconds": 4433,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-IN"
+          },
+          {
+            "score": 57,
+            "title": "Data Cleaning in Pandas | Python Pandas Tutorials",
+            "videoId": "bDhvCp3_lYw",
+            "captions": false,
+            "coverage": 0.16666666666666666,
+            "evidence": {
+              "tier": 0,
+              "spine": 4,
+              "coverage": 7.5,
+              "duration": 12,
+              "language": 10,
+              "freshness": 7.014146708822386,
+              "credibility": 0,
+              "educational": 16
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UC7cs8q-gJRlGwj4A8OmCmXg",
+            "discovery": {
+              "provider": "playlist",
+              "playlistId": "PLUaB-1hjhk8FE_XZ87vPPSfHqb6OcM0cF"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/bDhvCp3_lYw/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:17:22.226Z",
+            "description": "",
+            "publishedAt": "2023-05-23T12:30:17Z",
+            "channelTitle": "Alex The Analyst",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              1
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 2317,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          },
+          {
+            "score": 57,
+            "title": "Exploratory Data Analysis in Pandas | Python Pandas Tutorials",
+            "videoId": "Liv6eeb1VfE",
+            "captions": false,
+            "coverage": 0.16666666666666666,
+            "evidence": {
+              "tier": 0,
+              "spine": 4,
+              "coverage": 7.5,
+              "duration": 12,
+              "language": 10,
+              "freshness": 7.04604068996058,
+              "credibility": 0,
+              "educational": 16
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UC7cs8q-gJRlGwj4A8OmCmXg",
+            "discovery": {
+              "provider": "playlist",
+              "playlistId": "PLUaB-1hjhk8FE_XZ87vPPSfHqb6OcM0cF"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/Liv6eeb1VfE/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:17:22.226Z",
+            "description": "",
+            "publishedAt": "2023-06-06T12:00:14Z",
+            "channelTitle": "Alex The Analyst",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              1
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 1933,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          },
+          {
+            "score": 57,
+            "title": "End to End Data Analysis Project with Power BI - Netflix Example 📺",
+            "videoId": "iGUqad1eNtQ",
+            "captions": false,
+            "coverage": 0.16666666666666666,
+            "evidence": {
+              "tier": 0,
+              "spine": 4,
+              "coverage": 7.5,
+              "duration": 12,
+              "language": 10,
+              "freshness": 7.844200533178485,
+              "credibility": 0,
+              "educational": 16
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UC8uU_wruBMHeeRma49dtZKA",
+            "discovery": {
+              "provider": "playlist",
+              "playlistId": "PLmejDGrsgFyCqFbX3io5q8haeF7BUzWDP"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/iGUqad1eNtQ/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:17:22.227Z",
+            "description": "",
+            "publishedAt": "2024-05-21T08:00:25Z",
+            "channelTitle": "Chandoo",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              1
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 2053,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-IN"
+          }
+        ],
+        "reviewPass": "9ee6c5aa364f6cd3fc49f3272e2a8daa1c0f7f1cb2d8dc3157a790c49e89e4e8"
+      },
+      "videos": [
+        {
+          "orderIndex": 1,
+          "youtubeVideoId": "E9WGC0SLPVs",
+          "title": "Python Pandas Full Course in Hindi (2027) | Pandas Tutorial for Beginners",
+          "durationSeconds": 2217,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 62,
+            "title": "Python Pandas Full Course in Hindi (2027) | Pandas Tutorial for Beginners",
+            "videoId": "E9WGC0SLPVs",
+            "captions": true,
+            "coverage": 0.3333333333333333,
+            "evidence": {
+              "tier": -18,
+              "spine": 0,
+              "coverage": 15,
+              "duration": 12,
+              "language": 10,
+              "freshness": 8.410431171492762,
+              "credibility": 15,
+              "educational": 20
+            },
+            "language": "Hindi",
+            "available": true,
+            "channelId": "UCeVMnSShP_Iviwkknt83cww",
+            "discovery": {
+              "provider": "web"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/E9WGC0SLPVs/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:17:33.560Z",
+            "description": "",
+            "publishedAt": "2025-01-24T12:18:01Z",
+            "channelTitle": "CodeWithHarry",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              0,
+              1
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 2217,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "hi"
+          }
+        },
+        {
+          "orderIndex": 2,
+          "youtubeVideoId": "6GUZXDef2U0",
+          "title": "Seaborn Tutorial : Seaborn Full Course",
+          "durationSeconds": 3574,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 50,
+            "title": "Seaborn Tutorial : Seaborn Full Course",
+            "videoId": "6GUZXDef2U0",
+            "captions": false,
+            "coverage": 0.16666666666666666,
+            "evidence": {
+              "tier": 0,
+              "spine": 0,
+              "coverage": 7.5,
+              "duration": 12,
+              "language": 10,
+              "freshness": 4.746427202163662,
+              "credibility": 0,
+              "educational": 16
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCwRXb5dUK4cvsHbx-rGzSgw",
+            "discovery": {
+              "provider": "roadmap"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/6GUZXDef2U0/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:17:33.110Z",
+            "description": "",
+            "publishedAt": "2020-09-01T13:54:35Z",
+            "channelTitle": "Derek Banas",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              4
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 3574,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        }
+      ],
       "fallbackSuggestions": []
     },
     {
@@ -69,8 +2132,271 @@
       "moduleOrder": 4,
       "itemOrder": 2,
       "title": "Conceptual Deep Dive: From Raw CSV to Validated Insight",
-      "sourcing": null,
-      "videos": [],
+      "sourcing": {
+        "reason": "Metadata estimate. Confirm teaching quality and coverage.",
+        "status": "selected",
+        "backups": [],
+        "coverage": {
+          "total": 5,
+          "matched": 2
+        },
+        "searched": 423,
+        "checkedAt": "2026-12-22T06:01:21.559Z",
+        "waterfall": "81d607cce6339331797e50cc66dad515dd91aef743c1cdd56f2b8149c6a7f327",
+        "candidates": [
+          {
+            "focus": false,
+            "score": 55,
+            "title": "Data Profiling Basic Lesson",
+            "videoId": "jWVGxB8msbA",
+            "captions": false,
+            "coverage": 0.2,
+            "evidence": {
+              "tier": 0,
+              "spine": 0,
+              "coverage": 9,
+              "duration": 12,
+              "language": 10,
+              "freshness": 7.955485668692591,
+              "credibility": 0,
+              "educational": 16
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCKrBebWSQAgUVe5ZHPK-9GA",
+            "discovery": {
+              "provider": "web"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/jWVGxB8msbA/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T06:01:21.516Z",
+            "description": "",
+            "publishedAt": "2024-07-09T03:22:03Z",
+            "channelTitle": "Data Analytics Talks",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              0
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 943,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-IN"
+          },
+          {
+            "focus": true,
+            "score": 50,
+            "title": "How to Turn Raw Data to Business Insights | Playbook Ep. 6",
+            "videoId": "Xj9CP63dd7M",
+            "captions": true,
+            "coverage": 0.2,
+            "evidence": {
+              "tier": 0,
+              "spine": 0,
+              "coverage": 9,
+              "duration": 12,
+              "language": 10,
+              "freshness": 9.12008450280862,
+              "credibility": 0,
+              "educational": 10
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UC1BfD4tqpp-M7Y6zaAypupA",
+            "discovery": {
+              "provider": "web"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/Xj9CP63dd7M/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T06:01:21.516Z",
+            "description": "",
+            "publishedAt": "2025-12-01T14:00:56Z",
+            "channelTitle": "Christine Jiang",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              4
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 1031,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          },
+          {
+            "focus": false,
+            "score": 44,
+            "title": "Overview: The 6-Step Data Quality Method Explained | Improve Data Cleaning & Analysis Workflows",
+            "videoId": "qymfk1inGVg",
+            "captions": false,
+            "coverage": 0.2,
+            "evidence": {
+              "tier": 0,
+              "spine": 0,
+              "coverage": 9,
+              "duration": 9,
+              "language": 10,
+              "freshness": 9.545168951536239,
+              "credibility": 0,
+              "educational": 6
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCGg7mdB8f5si8TrrcmtDzLw",
+            "discovery": {
+              "provider": "web"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/qymfk1inGVg/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T06:01:21.516Z",
+            "description": "",
+            "publishedAt": "2026-06-05T21:33:50Z",
+            "channelTitle": "LIDA - Leeds Institute for Data Analytics -",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              0
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 456,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-GB"
+          },
+          {
+            "focus": false,
+            "score": 42,
+            "title": "What Is Data Profiling? Why Should You Care and the Impact on Analytics and AI Projects",
+            "videoId": "22NVJsZ_uOg",
+            "captions": false,
+            "coverage": 0.2,
+            "evidence": {
+              "tier": 0,
+              "spine": 0,
+              "coverage": 9,
+              "duration": 9,
+              "language": 10,
+              "freshness": 8.422220174247514,
+              "credibility": 0,
+              "educational": 6
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCnttb-fQrbRpY3e84Y34Y0A",
+            "discovery": {
+              "provider": "web"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/22NVJsZ_uOg/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T06:01:21.516Z",
+            "description": "",
+            "publishedAt": "2025-01-29T17:02:28Z",
+            "channelTitle": "Why Change",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              0
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 534,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        ],
+        "reviewPass": "bf0963f61d704adbfdd8f43d87806ee717fcf7936390b79aa5b8aa5de34b320d"
+      },
+      "videos": [
+        {
+          "orderIndex": 1,
+          "youtubeVideoId": "jWVGxB8msbA",
+          "title": "Data Profiling Basic Lesson",
+          "durationSeconds": 943,
+          "youtubeStatus": "active",
+          "metadata": {
+            "focus": false,
+            "score": 55,
+            "title": "Data Profiling Basic Lesson",
+            "videoId": "jWVGxB8msbA",
+            "captions": false,
+            "coverage": 0.2,
+            "evidence": {
+              "tier": 0,
+              "spine": 0,
+              "coverage": 9,
+              "duration": 12,
+              "language": 10,
+              "freshness": 7.955485668692591,
+              "credibility": 0,
+              "educational": 16
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCKrBebWSQAgUVe5ZHPK-9GA",
+            "discovery": {
+              "provider": "web"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/jWVGxB8msbA/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T06:01:21.516Z",
+            "description": "",
+            "publishedAt": "2024-07-09T03:22:03Z",
+            "channelTitle": "Data Analytics Talks",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              0
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 943,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-IN"
+          }
+        },
+        {
+          "orderIndex": 2,
+          "youtubeVideoId": "Xj9CP63dd7M",
+          "title": "How to Turn Raw Data to Business Insights | Playbook Ep. 6",
+          "durationSeconds": 1031,
+          "youtubeStatus": "active",
+          "metadata": {
+            "focus": true,
+            "score": 50,
+            "title": "How to Turn Raw Data to Business Insights | Playbook Ep. 6",
+            "videoId": "Xj9CP63dd7M",
+            "captions": true,
+            "coverage": 0.2,
+            "evidence": {
+              "tier": 0,
+              "spine": 0,
+              "coverage": 9,
+              "duration": 12,
+              "language": 10,
+              "freshness": 9.12008450280862,
+              "credibility": 0,
+              "educational": 10
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UC1BfD4tqpp-M7Y6zaAypupA",
+            "discovery": {
+              "provider": "web"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/Xj9CP63dd7M/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T06:01:21.516Z",
+            "description": "",
+            "publishedAt": "2025-12-01T14:00:56Z",
+            "channelTitle": "Christine Jiang",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              4
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 1031,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        }
+      ],
       "fallbackSuggestions": []
     },
     {
@@ -78,8 +2404,312 @@
       "moduleOrder": 5,
       "itemOrder": 2,
       "title": "Class 07: Communicating Insights to Stakeholders",
-      "sourcing": null,
-      "videos": [],
+      "sourcing": {
+        "reason": "Metadata estimate. Confirm teaching quality and coverage.",
+        "status": "selected",
+        "backups": [],
+        "coverage": {
+          "total": 6,
+          "matched": 3
+        },
+        "searched": 393,
+        "checkedAt": "2026-12-22T05:17:42.758Z",
+        "waterfall": "b2a68945b49a823e313046a33836cf54145857ae9b484cdc03c93cf6fbbbb1f2",
+        "candidates": [
+          {
+            "score": 56,
+            "title": "Learn by example: effective virtual presentation",
+            "videoId": "kJhgCj5MG2M",
+            "captions": false,
+            "coverage": 0.16666666666666666,
+            "evidence": {
+              "tier": 0,
+              "spine": 4,
+              "coverage": 7.5,
+              "duration": 12,
+              "language": 10,
+              "freshness": 6.571774766749268,
+              "credibility": 0,
+              "educational": 16
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCjhGlILWNloXJdR2NTCBMlA",
+            "discovery": {
+              "provider": "playlist",
+              "playlistId": "PLwEff2aXpeWtW7VSOpRVkOmvBDOiH2Bh6"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/kJhgCj5MG2M/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:17:22.227Z",
+            "description": "",
+            "publishedAt": "2022-11-10T15:06:30Z",
+            "channelTitle": "storytelling with data",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              3
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 1129,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-US"
+          },
+          {
+            "score": 51,
+            "title": "Quick tips for better virtual presentation slides & delivery",
+            "videoId": "i_-Rd2VMjGM",
+            "captions": false,
+            "coverage": 0.3333333333333333,
+            "evidence": {
+              "tier": 0,
+              "spine": 4,
+              "coverage": 15,
+              "duration": 9,
+              "language": 10,
+              "freshness": 6.6356072772749926,
+              "credibility": 0,
+              "educational": 6
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCjhGlILWNloXJdR2NTCBMlA",
+            "discovery": {
+              "provider": "playlist",
+              "playlistId": "PLwEff2aXpeWtW7VSOpRVkOmvBDOiH2Bh6"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/i_-Rd2VMjGM/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:17:22.227Z",
+            "description": "",
+            "publishedAt": "2022-12-08T14:34:31Z",
+            "channelTitle": "storytelling with data",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              3,
+              5
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 535,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-US"
+          },
+          {
+            "score": 47,
+            "title": "Make an Incredible Finance KPI Dashboard with Power BI in 20 minutes",
+            "videoId": "i3AR0gt9SHA",
+            "captions": false,
+            "coverage": 0.16666666666666666,
+            "evidence": {
+              "tier": 0,
+              "spine": 4,
+              "coverage": 7.5,
+              "duration": 12,
+              "language": 10,
+              "freshness": 7.748375305631607,
+              "credibility": 0,
+              "educational": 6
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UC8uU_wruBMHeeRma49dtZKA",
+            "discovery": {
+              "provider": "playlist",
+              "playlistId": "PLmejDGrsgFyCqFbX3io5q8haeF7BUzWDP"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/i3AR0gt9SHA/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:17:22.227Z",
+            "description": "",
+            "publishedAt": "2024-04-09T08:00:17Z",
+            "channelTitle": "Chandoo",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              1
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 1333,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-IN"
+          },
+          {
+            "score": 47,
+            "title": "#1 tip for better presentations",
+            "videoId": "zK2t7iJ8U3o",
+            "captions": false,
+            "coverage": 0.16666666666666666,
+            "evidence": {
+              "tier": 0,
+              "spine": 4,
+              "coverage": 7.5,
+              "duration": 12,
+              "language": 10,
+              "freshness": 7.403156668467607,
+              "credibility": 0,
+              "educational": 6
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCjhGlILWNloXJdR2NTCBMlA",
+            "discovery": {
+              "provider": "playlist",
+              "playlistId": "PLwEff2aXpeWtW7VSOpRVkOmvBDOiH2Bh6"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/zK2t7iJ8U3o/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:17:22.227Z",
+            "description": "",
+            "publishedAt": "2023-11-10T00:34:51Z",
+            "channelTitle": "storytelling with data",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              3
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 1366,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-US"
+          },
+          {
+            "score": 43,
+            "title": "Use sticky notes to improve your next presentation",
+            "videoId": "8ZBtMKsp8YE",
+            "captions": false,
+            "coverage": 0.16666666666666666,
+            "evidence": {
+              "tier": 0,
+              "spine": 4,
+              "coverage": 7.5,
+              "duration": 9,
+              "language": 10,
+              "freshness": 6.619676936142165,
+              "credibility": 0,
+              "educational": 6
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCjhGlILWNloXJdR2NTCBMlA",
+            "discovery": {
+              "provider": "playlist",
+              "playlistId": "PLwEff2aXpeWtW7VSOpRVkOmvBDOiH2Bh6"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/8ZBtMKsp8YE/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:17:22.226Z",
+            "description": "",
+            "publishedAt": "2022-12-01T15:00:03Z",
+            "channelTitle": "storytelling with data",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              3
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 699,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-US"
+          }
+        ],
+        "reviewPass": "ec6b73ddf77ca355fbf90609a8eeea38abe92a2fec7da2e3f21265398eb8c57f"
+      },
+      "videos": [
+        {
+          "orderIndex": 1,
+          "youtubeVideoId": "i3AR0gt9SHA",
+          "title": "Make an Incredible Finance KPI Dashboard with Power BI in 20 minutes",
+          "durationSeconds": 1333,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 47,
+            "title": "Make an Incredible Finance KPI Dashboard with Power BI in 20 minutes",
+            "videoId": "i3AR0gt9SHA",
+            "captions": false,
+            "coverage": 0.16666666666666666,
+            "evidence": {
+              "tier": 0,
+              "spine": 4,
+              "coverage": 7.5,
+              "duration": 12,
+              "language": 10,
+              "freshness": 7.748375305631607,
+              "credibility": 0,
+              "educational": 6
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UC8uU_wruBMHeeRma49dtZKA",
+            "discovery": {
+              "provider": "playlist",
+              "playlistId": "PLmejDGrsgFyCqFbX3io5q8haeF7BUzWDP"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/i3AR0gt9SHA/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:17:22.227Z",
+            "description": "",
+            "publishedAt": "2024-04-09T08:00:17Z",
+            "channelTitle": "Chandoo",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              1
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 1333,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-IN"
+          }
+        },
+        {
+          "orderIndex": 2,
+          "youtubeVideoId": "i_-Rd2VMjGM",
+          "title": "Quick tips for better virtual presentation slides & delivery",
+          "durationSeconds": 535,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 51,
+            "title": "Quick tips for better virtual presentation slides & delivery",
+            "videoId": "i_-Rd2VMjGM",
+            "captions": false,
+            "coverage": 0.3333333333333333,
+            "evidence": {
+              "tier": 0,
+              "spine": 4,
+              "coverage": 15,
+              "duration": 9,
+              "language": 10,
+              "freshness": 6.6356072772749926,
+              "credibility": 0,
+              "educational": 6
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCjhGlILWNloXJdR2NTCBMlA",
+            "discovery": {
+              "provider": "playlist",
+              "playlistId": "PLwEff2aXpeWtW7VSOpRVkOmvBDOiH2Bh6"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/i_-Rd2VMjGM/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:17:22.227Z",
+            "description": "",
+            "publishedAt": "2022-12-08T14:34:31Z",
+            "channelTitle": "storytelling with data",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              3,
+              5
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 535,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-US"
+          }
+        }
+      ],
       "fallbackSuggestions": []
     }
   ]
