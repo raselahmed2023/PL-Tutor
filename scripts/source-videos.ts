@@ -2,13 +2,13 @@ import { writeFileSync } from "node:fs";
 import { homedir } from "node:os";
 import { join } from "node:path";
 import { and, asc, eq, inArray, sql } from "drizzle-orm";
-import { classVideos, courses, db, modules, moduleItems } from "../src/db";
+import { classVideos, courses, db, missions, modules, moduleItems } from "../src/db";
 import { curriculumRevision, validPlaylist, validTeachingLanguage } from "../src/server/course-quality";
 import { classRequest } from "../src/server/video-job";
 import { YouTubeError } from "../src/server/youtube-api";
 import { createDiscovery } from "./discovery";
 import { createRoadmapSource } from "./roadmap-source";
-import { canSource, createWaterfall, playlistCache, sourceOptions, type Playlist } from "./video-waterfall";
+import { canSource, courseStage, createWaterfall, playlistCache, sourceOptions, type ModuleContext, type Playlist } from "./video-waterfall";
 import curated from "./course-playlists.json";
 
 const directory = join(process.env.LOCALAPPDATA || homedir(), "PL-Academy", "staging");
@@ -84,7 +84,14 @@ async function main() {
     .innerJoin(courses, eq(courses.id, modules.courseId))
     .where(and(eq(courses.isPublished, false), inArray(moduleItems.itemType, ["class","conceptual_session"])))
     .orderBy(asc(courses.code), asc(modules.orderIndex), asc(moduleItems.orderIndex), asc(moduleItems.id));
-  const existing = await db.select({ item: classVideos.moduleItemId, id: classVideos.youtubeVideoId }).from(classVideos);
+  const courseMissions = Map.groupBy(await db.select().from(missions), mission => mission.courseId);
+  const requestFor = ({ course, mod, item }: Lesson) => {
+    const path = courseMissions.get(course.id) ?? [];
+    const missionTitle = path.find(mission => mission.id === mod.missionId)?.title;
+    return { ...classRequest(course, mod, item), missionTitle, stage: courseStage(path, missionTitle, mod.orderIndex) };
+  };
+  const existing = await db.select({ item: classVideos.moduleItemId, id: classVideos.youtubeVideoId,
+    playlist: sql<string | null>`${classVideos.metadata}->'discovery'->>'playlistId'` }).from(classVideos);
   const filled = new Set(existing.map(v => v.item));
   const used = new Set(existing.map(v => v.id));
   for (const { item } of lessons) {
@@ -92,6 +99,18 @@ async function main() {
       if (typeof row?.videoId === "string") used.add(row.videoId);
     }
   }
+  const byModule = Map.groupBy(lessons, lesson => lesson.mod.id);
+  const byCourse = new Map([...Map.groupBy(lessons, lesson => lesson.course.id)].map(([key, members]) => [key, { key, lessons: members.map(requestFor) }]));
+  const moduleContext = ({ course, mod }: Lesson): ModuleContext => {
+    const members = byModule.get(mod.id)!;
+    const itemIds = new Set(members.map(member => member.item.id));
+    return {
+      key: mod.id,
+      course: byCourse.get(course.id),
+      lessons: members.filter(({ item }) => canSource(item.sourcing, filled.has(item.id), options.retryReview)).map(requestFor),
+      picks: existing.flatMap(video => video.playlist && itemIds.has(video.item) ? [{ videoId: video.id, playlistId: video.playlist }] : []),
+    };
+  };
   const scope = lessons.filter(({ course }) => (!options.course || course.slug === options.course) &&
     (!options.codes.length || options.codes.includes(course.code)));
   if (!scope.length) throw Error("No matching draft lessons");
@@ -99,19 +118,19 @@ async function main() {
   let backedUp = false;
   try {
     for (const lesson of scope) {
-      const { course, mod, item } = lesson;
+      const { course, item } = lesson;
       const s = item.sourcing;
       if (!canSource(s, filled.has(item.id), options.retryReview)) {
         totals.protected++;
         continue;
       }
-      const request = classRequest(course, mod, item);
+      const request = requestFor(lesson);
       const playlists = pools[course.slug] ?? [];
-      const fingerprint = curriculumRevision({ version: options.retryReview ? 3 : 1, request, playlists, providers: options.enabled,
+      const fingerprint = curriculumRevision({ version: options.retryReview ? 6 : 4, request, playlists, providers: options.enabled,
         search: options.allowSearch, web: discovery.stats.webConfigured, roadmap: roadmap.configured, held: s?.held });
       if (!options.retry && (options.retryReview ? s?.reviewPass : s?.waterfall) === fingerprint) { totals.resumedPast++; continue; }
       if (totals.attempted >= options.limit) break;
-      const result = await source({ ...request, excludeVideoIds: [...used] }, playlists);
+      const result = await source({ ...request, excludeVideoIds: [...used] }, playlists, moduleContext(lesson));
       totals.attempted++;
       if (!options.dryRun) {
         if (!backedUp) { await snapshot(); backedUp = true; }

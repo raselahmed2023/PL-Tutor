@@ -20,7 +20,10 @@ Before creating or modifying any code, always review the specification documents
 ### Global Quality-First & Topic-Discussion-First YouTube Sourcing Policy
 - Treat **Hindi, English, and Bangla** as equal eligible high-quality pools; never force any single language as a rigid primary tier for general courses (Bangla-medium language courses `PL-ARA-101`, `PL-CHN-101`, and `PL-TUR-101` prioritize Bangla explanations).
 - Search/verify public, embeddable (`embeddable=true`), region-unrestricted YouTube videos covering each class or conceptual session's `topic_bullets`.
-- Prioritize **topical concept coverage & teaching clarity** over rigid `45m`/`2h` duration buckets: accept educational videos between **3 minutes (`180`s) and 5 hours (`18000`s)**, selecting **1–2 crisp, high-signal videos** per class without filler padding.
+- Prioritize **topical concept coverage & teaching clarity** over rigid `45m`/`2h` duration buckets: accept educational videos between **6 minutes (`360`s) and 5 hours (`18000`s)**, selecting **1–2 crisp, high-signal videos** per class without filler padding.
+- **Playlist-Spine First + Basic → Advanced:** try one cohesive playlist per module before any one-off video. Missions 1–2 favor step-by-step foundations over conference talks and crash recaps; Mission 3+ favors intermediate, advanced and university lectures over videos for absolute beginners.
+- **Teaching language:** a video needs an audio tag. The only exception is an untagged video inside a `scripts/course-playlists.json` playlist where at least 90% of tagged videos match the declared language.
+- **Rejected matches:** add a wrong lesson/video pair to `src/server/blocked-matches.ts`. The video stays available to other lessons.
 - Populate `fallback_suggestions` with up to 3 runner-up academic backups spanning Hindi, English, and Bangla.
 
 ---

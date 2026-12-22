@@ -4,12 +4,14 @@ import { tmpdir } from "node:os";
 import { join } from "node:path";
 import test from "node:test";
 import { fetchPlaylistItems, quotaDate, searchVideos, videoDetails, YouTubeError } from "../src/server/youtube-api";
-import { auditYouTubeVideos, buildSearchQuery, describeVideo, selectClassVideos, sourceClassVideos } from "../src/server/youtube-sourcer";
+import { auditYouTubeVideos, buildSearchQuery, describeVideo, difficultyFit, selectClassVideos, sourceClassVideos } from "../src/server/youtube-sourcer";
 import { createDiscovery, extractVideoId, normalizeLocalResults } from "../scripts/discovery";
-import { COURSE_ROADMAP_FOLDERS, createRoadmapReadingIndex, createRoadmapSource, extractPlaylistId, extractRoadmapNode, extractRoadmapReadingNode, resolveRoadmapsRoot } from "../scripts/roadmap-source";
-import { canSource, createWaterfall, playlistCache, sourceOptions } from "../scripts/video-waterfall";
+import { COURSE_ROADMAP_FOLDERS, createRoadmapReadingIndex, createRoadmapSource, extractPlaylistId, extractRoadmapNode, extractRoadmapReadingNode, matchRoadmapNodes, resolveRoadmapsRoot, RETIRED_PLAYLISTS } from "../scripts/roadmap-source";
+import { canSource, courseStage, createWaterfall, playlistCache, sourceOptions, withDeclaredLanguage } from "../scripts/video-waterfall";
 import { reviewPass, reviewQueries } from "../scripts/review-topics";
 import { validTeachingLanguage } from "../src/server/course-quality";
+import { BLOCKED_MATCHES } from "../src/server/blocked-matches";
+import { validateAllCourseBundles } from "../src/lib/course-content";
 import { buildSessionNaturalKey, parsePromoteOptions, PROMOTE_EXPANSION_CODES, videosEqual } from "../scripts/promote-staging";
 import { parseExportContentOptions } from "../scripts/export-content";
 import { buildReadingResourcesForLesson, parseEnrichOptions } from "../scripts/enrich-readings";
@@ -457,7 +459,7 @@ test("roadmap extraction keeps only IDs, headings and slugs, caches locally, and
 
   const opts = sourceOptions(["--retry-review", "--providers=roadmap,playlist,web", `--roadmap-dir=${repo}`]);
   assert.equal(opts.retryReview, true);
-  assert.deepEqual(opts.enabled, ["roadmap", "playlist", "web"]);
+  assert.deepEqual(opts.enabled, ["playlist", "roadmap", "web"]);
   assert.equal(opts.roadmapDir, repo);
 
   let webCalled = 0;
@@ -470,7 +472,8 @@ test("roadmap extraction keeps only IDs, headings and slugs, caches locally, and
         : verifiedRow(id, "KV Cache & PagedAttention Deep Dive", "PT96M")),
     });
   });
-  const flow = createWaterfall(opts, new Map(), {
+  // The node's playlists are tried before its one-off links. These have nothing on the topic.
+  const flow = createWaterfall(opts, new Map([[fixturePlaylist.id, []], ["PLfixtureList98765", []]]), {
     stats: { webConfigured: true, failures: 0 },
     web: async () => { webCalled++; return []; },
     local: async () => [],
@@ -646,6 +649,232 @@ test("Topic-first policy applies sweet-spot boost for 15-75m tutorials while kee
   assert.equal(result.mode, "single");
   assert.deepEqual(result.videos.map(v => v.videoId), [ids[0]]);
   assert.equal(result.totalDurationSeconds, 1680);
+});
+
+test("course stage follows mission order, parallel tracks share a level and short courses split by module", () => {
+  const mission = (title: string, orderIndex: number, trackKey = "shared") => ({ title, orderIndex, trackKey });
+  const linear = [mission("C", 3), mission("A", 1), mission("B", 2)];
+  assert.deepEqual(["A", "B", "C"].map(title => courseStage(linear, title, 9)), ["foundation", "foundation", "advanced"]);
+  const dual = [mission("Core", 1), mission("PM", 2, "product_management"), mission("Design", 3, "product_design"), mission("Finale", 4)];
+  assert.deepEqual(["Core", "PM", "Design", "Finale"].map(title => courseStage(dual, title, 1)),
+    ["foundation", "foundation", "foundation", "advanced"]);
+  const single = [mission("Bootcamp", 1)];
+  assert.deepEqual([1, 2, 3].map(order => courseStage(single, "Bootcamp", order)), ["foundation", "foundation", "advanced"]);
+  assert.equal(courseStage(linear, undefined, 1), "foundation");
+});
+
+test("difficulty tier favors step-by-step lectures early and advanced lectures later", () => {
+  const early = { title: "SQL joins", stage: "foundation" as const }, later = { title: "SQL joins", stage: "advanced" as const };
+  assert.ok(difficultyFit("SQL joins for beginners, step by step", "", early) > 0);
+  for (const title of ["Advanced SQL joins", "SQL joins keynote", "SQL joins crash course", "SQL joins in 5 minutes"])
+    assert.ok(difficultyFit(title, "", early) < 0, title);
+  assert.ok(difficultyFit("SQL joins architecture", "", later) > 0);
+  assert.ok(difficultyFit("Lecture 9: SQL joins", "Stanford Online", later) > 0);
+  assert.ok(difficultyFit("SQL joins for absolute beginners", "", later) < 0);
+  assert.equal(difficultyFit("Introduction to Algorithms", "", later), 0);
+  // A lesson that names its own level is exempt, and callers without a stage are unaffected.
+  assert.equal(difficultyFit("Advanced window functions", "", { title: "Advanced SQL", stage: "foundation" }), 0);
+  assert.equal(difficultyFit("SQL for absolute beginners", "", { title: "SQL basics", stage: "advanced" }), 0);
+  assert.equal(difficultyFit("SQL for absolute beginners", "", { title: "SQL joins" }), 0);
+
+  const rows = ["SQL joins grouping indexes for absolute beginners", "Advanced SQL joins grouping indexes architecture"]
+    .map((title, i) => describeVideo(verifiedRow(ids[i], title)));
+  const pick = (stage: "foundation" | "advanced") => selectClassVideos({ ...request, stage }, rows).videos;
+  assert.deepEqual(pick("foundation").map(v => v.videoId), [ids[0]]);
+  assert.deepEqual(pick("advanced").map(v => v.videoId), [ids[1]]);
+  assert.ok([...pick("foundation"), ...pick("advanced")].every(v => v.score >= 0 && v.score <= 100));
+  // English fallbacks for language courses must be beginner level early on, but not in later missions.
+  const grammar = { courseCode: "PL-ARA-101", title: "Arabic past tense verbs", topicBullets: ["Arabic past tense verbs"] };
+  const intermediate = describeVideo(verifiedRow(ids[3], "Intermediate Arabic past tense verbs lesson"));
+  const fallback = (stage: "foundation" | "advanced") =>
+    selectClassVideos({ ...grammar, stage }, [intermediate], 1, reviewPass({ ...grammar, stage }, new Map(), "en")).videos.length;
+  assert.deepEqual([fallback("foundation"), fallback("advanced")], [0, 1]);
+  // Tier fit never rescues a video that fails a hard gate.
+  const short = describeVideo(verifiedRow(ids[2], "SQL joins grouping indexes for beginners", "PT5M59S"));
+  assert.equal(selectClassVideos({ ...request, stage: "foundation" }, [short]).videos.length, 0);
+});
+
+test("a module spine beats one-off videos, advances in order and falls back only for uncovered lessons", async t => {
+  const id = (prefix: string, i: number) => prefix + String(i).padStart(11 - prefix.length, "0");
+  // Each episode evidences 2 of 5 bullets: enough for a series, too little for the first-pass one-off gate.
+  const lessons = ["Heaps", "Tries", "Graphs", "Hashing"].map(title => ({ title, stage: "foundation" as const,
+    topicBullets: [title, "Complexity analysis", "Memory layout", "Edge conditions", "Proof sketch"] }));
+  const spine = { ...fixturePlaylist, id: "PLspineABC12345" }, other = { ...fixturePlaylist, id: "PLotherABC12345" };
+  const titles = new Map([
+    ...["Heaps", "Tries", "Graphs"].map((topic, i) => [id("spine", i + 1), topic + " complexity analysis lecture"] as const),
+    [id("other", 1), "Heaps complexity analysis memory layout for beginners"],
+    [id("web", 1), "Hashing complexity analysis memory layout lecture"]]);
+  t.mock.method(globalThis, "fetch", async (url: URL) => {
+    assert.equal(url.pathname, "/youtube/v3/videos");
+    return Response.json({ items: url.searchParams.get("id")!.split(",").map(v => verifiedRow(v, titles.get(v)!, "PT40M")) });
+  });
+  let webCalls = 0;
+  const cache = new Map([[spine.id, [1, 2, 3].map(i => id("spine", i))], [other.id, [id("other", 1)]]]);
+  const flow = createWaterfall(sourceOptions(["--providers=playlist,web"]), cache, { stats: { webConfigured: true, failures: 0 },
+    web: async () => { webCalls++; return [id("web", 1)]; }, local: async () => [] });
+  const used: string[] = [], picks = [];
+  for (const lesson of lessons) {
+    const { videos } = await flow.source({ ...lesson, excludeVideoIds: [...used] }, [other, spine], { key: "module-1", lessons, picks: [] });
+    used.push(...videos.map(v => v.videoId));
+    picks.push(videos.map(v => [v.videoId, v.discovery.provider, v.discovery.spine]));
+  }
+  assert.deepEqual(picks, [
+    [[id("spine", 1), "playlist", "module"]], [[id("spine", 2), "playlist", "module"]], [[id("spine", 3), "playlist", "module"]],
+    [[id("web", 1), "web", undefined]],
+  ]);
+  assert.ok(webCalls > 0);
+  assert.equal(flow.meter.search, 0);
+  assert.deepEqual([flow.stats.modulesPlanned, flow.stats.modulesWithSpine, flow.stats.spineLessons], [1, 1, 3]);
+});
+
+test("a series episode needs a distinctive title match, and one-lesson modules may use a course-wide series", async t => {
+  const id = (i: number) => "series" + String(i).padStart(5, "0");
+  const filler = ["Trade-off notes", "Memory layout", "Edge conditions", "Proof sketch", "Worked cases"];
+  const lesson = (title: string) => ({ courseCode: "PL-CYB-201", title, stage: "foundation" as const, topicBullets: [title, ...filler] });
+  const lessons = ["Vulnerability Scanning", "Endpoint Hardening", "Security in CI", "Security Budgets"].map(lesson);
+  const series = { ...fixturePlaylist, id: "PLseriesABC1234" };
+  const titles = ["Vulnerability Scanning - Security+", "Endpoint Hardening - Security+", "Security Overview - Security+", "Dividend Trade offs - Security+"];
+  t.mock.method(globalThis, "fetch", async (url: URL) => Response.json({
+    items: url.searchParams.get("id")!.split(",").map(v => verifiedRow(v, titles[Number(v.slice(6)) - 1], "PT12M")) }));
+  const cache = new Map([[series.id, titles.map((_, i) => id(i + 1))]]);
+  const discovery = { stats: { webConfigured: false, failures: 0 }, web: async () => [], local: async () => [] };
+  const run = async (course?: { key: string; lessons: typeof lessons }) => {
+    const flow = createWaterfall(sourceOptions(["--providers=playlist"]), cache, discovery);
+    const picks = [];
+    for (const [i, item] of lessons.entries()) {
+      const { videos } = await flow.source(item, [series], { key: "module-" + i, lessons: [item, lesson("Unrelated topic")], picks: [], course });
+      picks.push(videos.map(v => [v.videoId, v.discovery.spine]));
+    }
+    return picks;
+  };
+  // "Security" is in every episode title, so it cannot place an episode in a lesson.
+  assert.deepEqual(await run({ key: "PL-CYB-201", lessons }), [[[id(1), "course"]], [[id(2), "course"]], [], []]);
+  assert.deepEqual(await run(), [[], [], [], []]);
+});
+
+test("a video about another language is rejected for a language-specific lesson", () => {
+  const pick = (title: string, video: string) => selectClassVideos({ title, topicBullets: ["Async patterns"] },
+    [describeVideo(verifiedRow(ids[0], video))]).videos.length;
+  assert.equal(pick("Modern JS async patterns", "Python FastAPI async patterns"), 0);
+  assert.equal(pick("Python async patterns", "JavaScript async patterns"), 0);
+  assert.equal(pick("Modern JS async patterns", "JavaScript async patterns"), 1);
+});
+
+const hindi = { id: "PLhindiABC12345", language: "hi", title: "SQL series", channel: "Teacher" };
+const tagRows = (tags: string[]) => tags.map((tag, i) => verifiedRow("tagged" + String(i).padStart(5, "0"), "Dividend policy", "PT20M", tag));
+const tags = (hi: number, other: number, code = "en") => [...Array<string>(hi).fill("hi"), ...Array<string>(other).fill(code)];
+
+test("a curated playlist lends its declared language to untagged videos only when 90% of tagged videos agree", () => {
+  const resolve = (tagList: string[], title = "SQL joins", tag = "") =>
+    withDeclaredLanguage(hindi, [...tagRows(tagList), verifiedRow(ids[0], title, "PT20M", tag)].map(describeVideo)).at(-1)!.detail!;
+  const confirmed = resolve(tags(9, 1));
+  assert.deepEqual([confirmed.language, confirmed.languageConfirmed, confirmed.defaultAudioLanguage], ["Hindi", true, ""]);
+  assert.deepEqual(confirmed.declaredLanguage, { playlistId: hindi.id, agreed: 9, tagged: 10 });
+  assert.equal(resolve(tags(1, 0)).languageConfirmed, true);
+  // 8 of 9 and 89 of 100 fall just short. A playlist without any tagged video proves nothing.
+  for (const list of [tags(8, 1), tags(89, 11), tags(0, 3), []]) assert.equal(resolve(list).languageConfirmed, false);
+  // Tags for unsupported languages count against the playlist.
+  assert.equal(resolve(tags(8, 1, "ta")).languageConfirmed, false);
+
+  // A conflicting audio tag or title always wins over the playlist.
+  for (const tag of ["en", "bn", "ta"]) {
+    const detail = resolve(tags(30, 0), "SQL joins", tag);
+    assert.equal(detail.declaredLanguage, undefined);
+    assert.notEqual(detail.language, "Hindi");
+  }
+  for (const title of ["SQL joins in English", "SQL joins Bangla tutorial", "SQL জয়েন"]) {
+    assert.equal(resolve(tags(30, 0), title).languageConfirmed, false);
+  }
+  assert.equal(resolve(tags(30, 0), "SQL joins in Hindi").languageConfirmed, true);
+  // A tag that agrees with the playlist but contradicts the title stays unconfirmed.
+  assert.equal(resolve(tags(30, 0), "SQL joins in English", "hi").languageConfirmed, false);
+});
+
+test("the declared-language fallback reaches curated playlist picks but never web, local or roadmap videos", async t => {
+  const untagged = ids[0], title = "SQL joins grouping indexes";
+  const rows = new Map([...tagRows(tags(9, 1)), verifiedRow(untagged, title, "PT35M", "")].map(row => [row.id, row]));
+  t.mock.method(globalThis, "fetch", async (url: URL) => {
+    assert.equal(url.pathname, "/youtube/v3/videos");
+    return Response.json({ items: url.searchParams.get("id")!.split(",").map(id => rows.get(id)!) });
+  });
+  const tagged = [...rows.keys()].filter(id => id !== untagged);
+  const run = async (args: string[], items: string[], options: { curated?: boolean; exclude?: string[]; planned?: boolean } = {}) => {
+    const { curated = true, exclude = [], planned = false } = options;
+    const roadmap = { configured: true, stats: { nodesIndexed: 1, cacheHit: false, roadmapRequests: 0 },
+      match: () => ({ videoIds: [untagged], playlistIds: curated ? [] : [hindi.id] }) };
+    const flow = createWaterfall(sourceOptions(args), new Map([[hindi.id, items]]),
+      { stats: { webConfigured: true, failures: 0 }, web: async () => [untagged], local: async () => [untagged] }, roadmap);
+    const lesson = { ...request, excludeVideoIds: exclude };
+    const result = await flow.source(lesson, curated ? [hindi] : [],
+      planned ? { key: "m", lessons: [request, { ...request, title: "SQL indexes" }], picks: [{ videoId: tagged[0], playlistId: hindi.id }] } : undefined);
+    assert.equal(flow.stats.declaredLanguagePicks, result.videos.length);
+    assert.equal(flow.meter.search, 0);
+    return result;
+  };
+  const all = [...tagged, untagged];
+  for (const args of [[], ["--retry-review"]]) for (const planned of [false, true]) {
+    const { videos } = await run(args, all, { planned });
+    assert.deepEqual(videos.map(v => [v.videoId, v.language, v.discovery.provider, v.discovery.spine]),
+      [[untagged, "Hindi", "playlist", planned ? "module" : undefined]]);
+  }
+  // The same video found any other way stays unconfirmed, even through the same playlist ID on roadmap.sh.
+  for (const provider of ["web", "local", "roadmap"]) {
+    const { videos, fallbackSuggestions } = await run(["--providers=" + provider], all, { curated: false });
+    assert.deepEqual([videos.length, fallbackSuggestions.length], [0, 0]);
+  }
+  // The web pick stays unconfirmed when a qualifying curated playlist does not contain it.
+  assert.equal((await run(["--providers=playlist,web"], tagged)).videos.length, 0);
+  // Already used videos still count, so 8 of 9 cannot become 8 of 8.
+  const short = [...tagged.slice(1), untagged];
+  assert.equal((await run(["--providers=playlist"], short, { exclude: [tagged[9]] })).videos.length, 0);
+});
+
+test("English fallbacks for Bangla-medium courses still require a real English audio tag", async t => {
+  const lesson = { courseCode: "PL-ARA-101", title: "Arabic past tense verbs", topicBullets: ["Arabic past tense verbs"] };
+  let audio = "";
+  t.mock.method(globalThis, "fetch", async (url: URL) => Response.json({ items: url.searchParams.get("id")!.split(",").map(id =>
+    id === ids[0] ? verifiedRow(id, "Arabic past tense verbs lesson", "PT20M", audio) : verifiedRow(id, "Dividend policy", "PT20M", "en")) }));
+  const source = () => createWaterfall(sourceOptions(["--providers=playlist", "--retry-review"]), new Map([[fixturePlaylist.id, [ids[1], ids[0]]]]),
+    { stats: { webConfigured: false, failures: 0 }, web: async () => [], local: async () => [] }).source(lesson, [fixturePlaylist]);
+  assert.equal((await source()).videos.length, 0);
+  audio = "en";
+  const [video] = (await source()).videos;
+  assert.equal(video.videoId, ids[0]);
+  assert.equal(validTeachingLanguage(lesson.courseCode, video.language, video), true);
+});
+
+test("reviewer-blocked matches are rejected for their lesson only", () => {
+  const lessons = new Map(validateAllCourseBundles().bundles.map(({ course }) =>
+    [course.code, course.modules.flatMap(mod => mod.items.map(item => item.title))]));
+  const offered = (courseCode: string, title: string, videoId: string) => {
+    const { videos, fallbackSuggestions, candidates } = selectClassVideos({ courseCode, title, topicBullets: [title] },
+      [describeVideo(verifiedRow(videoId, title))]);
+    return videos.length + fallbackSuggestions.length + candidates.length > 0;
+  };
+  const blocked = Object.entries(BLOCKED_MATCHES).flatMap(([code, titles]) =>
+    Object.entries(titles).flatMap(([title, videoIds]) => videoIds.map(id => [code, title, id] as const)));
+  for (const [code, title, id] of blocked) {
+    // A renamed lesson would silently lift its block.
+    assert.ok(lessons.get(code)?.includes(title), code + " " + title);
+    assert.match(id, /^[\w-]{11}$/);
+    assert.equal(offered(code, title, id), false, id);
+    assert.equal(offered(code, title, ids[1]), true, title);
+    assert.equal(offered(code, title + " II", id), true, id);
+  }
+  const lessonsBlocked = new Set(blocked.map(([code, title]) => code + " " + /\d+/.exec(title)![0]));
+  assert.deepEqual([...lessonsBlocked].sort(), ["PL-AIE-401 43", "PL-AISD-402 01", "PL-AISD-402 03", "PL-BI-201 02", "PL-BI-201 05",
+    "PL-BI-201 07", "PL-CYB-201 10", "PL-CYB-201 42", "PL-DA-101 03", "PL-DA-101 04", "PL-ENG-101 49", "PL-FIN-101 11"]);
+  // The good halves of partly blocked lessons stay.
+  assert.equal(offered("PL-BI-201", "Class 07: Tableau & Looker Interactive Dashboards", "6bMTMyO-7xw"), true);
+  assert.equal(offered("PL-DA-101", "Class 04: SQL Joins, Aggregations & CTEs", "_2t18Hy9Z0Y"), true);
+  assert.equal(offered("PL-AIE-401", "Class 43: LangChain, LangGraph, Claude Code & Cursor", "ORAecR4hXsQ"), true);
+});
+
+test("retired roadmap playlists are never offered, even from a cached node", () => {
+  const [retired] = RETIRED_PLAYLISTS;
+  const nodes = [{ slug: "cpu-cache", heading: "CPU Cache", videoIds: [ids[0]], playlistIds: [retired, fixturePlaylist.id] }];
+  const matched = matchRoadmapNodes({ courseCode: "PL-DSA-101", title: "CPU Cache", topicBullets: ["CPU Cache"] }, [{ folder: "computer-science", nodes }]);
+  assert.deepEqual(matched, { videoIds: [ids[0]], playlistIds: [fixturePlaylist.id] });
 });
 
 test("Roadmap reading extractor, URL sanitizer, and enrich-readings attach 1-2 verified links across all 20 courses", () => {

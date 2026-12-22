@@ -14,7 +14,7 @@ labels: curriculum, video-sourcing
 - **YouTube URL / 11-char ID:**
 - **Educator / University Channel:**
 - **Teaching Language:** English / Hindi / Bangla
-- **Duration:** (Must be between 3 minutes and 5 hours, public, and embeddable)
+- **Duration:** (Must be between 6 minutes and 5 hours, public, and embeddable)
 
 ## Why This Video Is Better
 - Which lesson `topicBullets` does it explain clearly?

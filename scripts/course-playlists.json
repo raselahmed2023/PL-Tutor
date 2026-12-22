@@ -58,22 +58,30 @@
   "60-day-natural-english-fluency": [
     {"id":"PLcetZ6gSk968DQPgqGfu6GOJ4yEoQAu4h","language":"en","title":"Live English Classes","channel":"BBC Learning English"},
     {"id":"PLcetZ6gSk969aep15p9VBAwbitfMlsSH0","language":"en","title":"Improve your English speaking","channel":"BBC Learning English"},
-    {"id":"PLcetZ6gSk969Tk3cxyIF0_RKRuM60zK9Q","language":"en","title":"Box Sets - 6 Minute English","channel":"BBC Learning English"}
+    {"id":"PLcetZ6gSk969Tk3cxyIF0_RKRuM60zK9Q","language":"en","title":"Box Sets - 6 Minute English","channel":"BBC Learning English"},
+    {"id":"PLpRs5DzS7VqpcTS7hXJU4ARPwSETGI1gy","language":"en","title":"Learn English with Benjamin: ALL of my engVid videos","channel":"Business English Benjamin · engVid"},
+    {"id":"PLZn8I1YOpwVuCozhSMW3sSbrb-EjAGszj","language":"en","title":"In-Depth learning: 10 to 20 minutes for massive insight","channel":"Accent's Way English with Hadar"},
+    {"id":"PLh0bLFae5jipDeSAGuT4yjdp_ZkoGQGEl","language":"en","title":"Business English Course - Learn Business English","channel":"Business English - Learn with Business English Pod"},
+    {"id":"PLQaYtQdiRYIV0T6RB6PtYFtTbgXech0Oq","language":"en","title":"English Fluency Teacher Podcast","channel":"English Fluency Teacher"},
+    {"id":"PLoDjs_CkjI65GIuJm9Q-GYo69x-uAh5K5","language":"en","title":"How to SPEAK ENGLISH FAST and UNDERSTAND NATIVES","channel":"linguamarina"}
   ],
   "ai-agent-automation-n8n": [
     {"id":"PLlET0GsrLUL59YbxstZE71WszP3pVnZfI","language":"en","title":"n8n Beginner course","channel":"n8n"},
     {"id":"PLlET0GsrLUL5bxmx5c1H1Ms_OtOPYZIEG","language":"en","title":"n8n Advanced course","channel":"n8n"},
     {"id":"PLaOb_WIxdlbY","language":"en","title":"Intro to Agents in n8n | Build an AI Agent for Your Team From Start to Finish","channel":"n8n"},
     {"id":"PLlET0GsrLUL5HKJk1rb7t32sAs_iAlpZe","language":"en","title":"n8n Tutorials","channel":"n8n"},
-    {"id":"PLRDkVBL9VTt4","language":"en","title":"n8n In The Loop 2026: Running n8n at Scale","channel":"n8n"},
     {"id":"PLOspHqNVtKAAAq9pHWlEiRUVcYMCcu4X0","language":"en","title":"API Essentials","channel":"IBM Technology"},
     {"id":"PLKnIA16_RmvYsvB8qkUQuJmJNuiCUJFPL","language":"hi","title":"Agentic AI using LangGraph","channel":"CampusX"},
-    {"id":"PL_XxuZqN0xVAWGDKIzcn6NWikVkljJQZc","title":"REST API Design Workshop","channel":"Stack Learner","language":"bn"}
+    {"id":"PL_XxuZqN0xVAWGDKIzcn6NWikVkljJQZc","title":"REST API Design Workshop","channel":"Stack Learner","language":"bn"},
+    {"id":"PLvQWpZ46MVvi7vznsClrYd7NA2Cb7YYMO","language":"en","title":"n8n Workflow Tutorials","channel":"Nate Herk | AI Automation"},
+    {"id":"PLZoTAELRMXVM8Pf4U67L4UuDRgV4TNX9D","language":"en","title":"Complete RAG Playlist","channel":"Krish Naik"},
+    {"id":"PLNxQDA0Hq_Nk","language":"en","title":"AI Safety And LLM Security","channel":"Krish Naik"},
+    {"id":"PLzU2zoMTQIHjMPZ-OnpC3ozZs3bp3kIUs","language":"en","title":"2025 Voice AI and Voice Agents Course","channel":"Daily"},
+    {"id":"PLmc6yUBIbca8XHCJ5T2QctJN4DaoEhs_F","language":"en","title":"RAG (Retrieval Augmented Generation)","channel":"The AI Automators"}
   ],
   "ai-machine-learning-engineering": [
     {"id":"PLoROMvodv4rNyWOpJg_Yh4NSqI4Z4vOYy","language":"en","title":"Stanford CS229: Machine Learning I Spring 2022","channel":"Stanford Online"},
     {"id":"PLoROMvodv4rNRRGdS0rBbXOUGA0wjdh1X","language":"en","title":"Stanford CS230: Deep Learning I Autumn 2025","channel":"Stanford Online"},
-    {"id":"PLoROMvodv4rOmsNzYBMe0gJY2XS8AQg16","language":"en","title":"Stanford CS231N Deep Learning for Computer Vision I 2025","channel":"Stanford Online"},
     {"id":"PLhQjrBD2T381PopUTYtMSstgk-hsTGkVm","language":"en","title":"CS50's Introduction to Artificial Intelligence with Python","channel":"CS50"},
     {"id":"PLAqhIrjkxbuWI23v9cThsA9GvCAUhRvKZ","language":"en","title":"Neural Networks: Zero to Hero","channel":"Andrej Karpathy"},
     {"id":"PLUl4u3cNGP63URZnh5iqBzDTDYPUTQT-8","language":"en","title":"MIT 6.7960 Deep Learning, Fall 2024","channel":"MIT OpenCourseWare"},
@@ -81,11 +89,12 @@
     {"id":"PLKnIA16_Rmvboy8bmDCjwNHgTaYH2puK7","language":"hi","title":"Practical Deep Learning using PyTorch | CampusX","channel":"CampusX"},
     {"id":"PLKnIA16_RmvYuZauWaPlRTC54KxSNLtNn","language":"hi","title":"100 Days of Deep Learning","channel":"CampusX"},
     {"id":"PLPbgcxheSpE0aBsefANDYe2X_-tyJbBMr","language":"hi","title":"Hindi Machine Learning Tutorial","channel":"codebasics Hindi"},
-    {"id":"PLgH5QX0i9K3oFAaeJxjDWA8kEbMutzV6V","language":"bn","title":"Artificial Intelligence Bangla Tutorial","channel":"Anisul Islam"}
+    {"id":"PLgH5QX0i9K3oFAaeJxjDWA8kEbMutzV6V","language":"bn","title":"Artificial Intelligence Bangla Tutorial","channel":"Anisul Islam"},
+    {"id":"PLTndtixj8kK19tCmaoJMWBMrTkZxTebg6","language":"en","title":"MLOps and ML in Production to Deploy, Automate, Monitor and Scale Models Course | Uplatz","channel":"Uplatz"},
+    {"id":"PLPTV0NXA_ZSjyVzO7GZqCqV_47-uC2N38","language":"en","title":"Optimization for Machine Learning","channel":"Vizuara"},
+    {"id":"PLTndtixj8kK0f2OlLty_knKSl7BCQcQxU","language":"en","title":"Observability, Monitoring, Logging & AIOps Course | Uplatz","channel":"Uplatz"}
   ],
   "ai-system-design": [
-    {"id":"PLoROMvodv4rMqXOcazWaTUHhq-yembLCV","language":"en","title":"Stanford CS336: Language Modeling from Scratch | Spring 2026","channel":"Stanford Online"},
-    {"id":"PLoROMvodv4rOCXd21gf0CF4xr35yINeOy","language":"en","title":"Stanford CME295: Transformers and Large Language Models I Autumn 2025","channel":"Stanford Online"},
     {"id":"PLfaIDFEXuae2LXbO1_PKyVJiQ23ZztA0x","language":"en","title":"RAG From Scratch","channel":"LangChain"},
     {"id":"PLfaIDFEXuae0um8Fj0V4dHG37fGFU8Q5S","language":"en","title":"LangSmith Evaluations","channel":"LangChain"},
     {"id":"PLfaIDFEXuae0bYV1_60f0aiM0qI7e1zSf","language":"en","title":"LangSmith: Production Monitoring & Automations","channel":"LangChain"},
@@ -98,13 +107,19 @@
     {"id":"PLEneLIDJFpcA","language":"hi","title":"LLM Evaluation","channel":"CampusX"},
     {"id":"PLKnIA16_Rmva0dRLWEHLznSHKbFD_RJfX","language":"hi","title":"RAG Playlist","channel":"CampusX"},
     {"id":"PLKnIA16_RmvYsvB8qkUQuJmJNuiCUJFPL","language":"hi","title":"Agentic AI using LangGraph","channel":"CampusX"},
-    {"id":"PL_XxuZqN0xVAiu5oODf-SmeXG2Y_RG2pz","language":"bn","title":"System Design & Application Architecture Workshop","channel":"Stack Learner"}
+    {"id":"PL_XxuZqN0xVAiu5oODf-SmeXG2Y_RG2pz","language":"bn","title":"System Design & Application Architecture Workshop","channel":"Stack Learner"},
+    {"id":"PLbMP1JcGBmSHxp4-lubU5WYmJ9YgAQcf3","language":"en","title":"vLLM Office Hours","channel":"Red Hat"},
+    {"id":"PLuOtX1AplgcvdjCK-tk4TPiYOGsKkil6J","language":"en","title":"5 Essential LLM Optimization Techniques - LLM Inference","channel":"Faradawn Yang"},
+    {"id":"PL31XFvSmiPKEMco1JXKtIBttlAOOxE8aO","language":"en","title":"Retrieval Augmented Generation (RAG)","channel":"Adam Lucek"},
+    {"id":"PLcfpQ4tk2k0VdE7NSMKkNqc2qUH_lhm8K","language":"en","title":"Voice @ AI Engineer","channel":"AI Engineer"},
+    {"id":"PLzU2zoMTQIHjMPZ-OnpC3ozZs3bp3kIUs","language":"en","title":"2025 Voice AI and Voice Agents Course","channel":"Daily"},
+    {"id":"PLd3mR3SJsCiE","language":"en","title":"AI Builders: Production AI Agents, Evals & Tracing","channel":"Arize AI"},
+    {"id":"PLcfpQ4tk2k0W3_JZkL2SRVKTVOj7DoWtZ","language":"en","title":"Inference @ AI Engineer","channel":"AI Engineer"},
+    {"id":"PL5q3E8eRUieWtYLmRU3z94-vGRcwKr9tM","language":"en","title":"System Design Walkthroughs","channel":"Hello Interview"},
+    {"id":"PLcwg3p1v3lmU","language":"en","title":"AI System Design Interview","channel":"First Principles Explainers"}
   ],
   "complete-ai-engineering-course": [
     {"id":"PLAqhIrjkxbuWI23v9cThsA9GvCAUhRvKZ","language":"en","title":"Neural Networks: Zero to Hero","channel":"Andrej Karpathy"},
-    {"id":"PLoROMvodv4rMqXOcazWaTUHhq-yembLCV","language":"en","title":"Stanford CS336: Language Modeling from Scratch | Spring 2026","channel":"Stanford Online"},
-    {"id":"PLoROMvodv4rOCXd21gf0CF4xr35yINeOy","language":"en","title":"Stanford CME295: Transformers and Large Language Models I Autumn 2025","channel":"Stanford Online"},
-    {"id":"PLoROMvodv4rOaMFbaqxPDoLWjDaRAdP9D","language":"en","title":"Stanford CS224N Natural Language Processing with Deep Learning I Spring 2024 I Professor Christopher Manning","channel":"Stanford Online"},
     {"id":"PLUl4u3cNGP63URZnh5iqBzDTDYPUTQT-8","language":"en","title":"MIT 6.7960 Deep Learning, Fall 2024","channel":"MIT OpenCourseWare"},
     {"id":"PLfaIDFEXuae2LXbO1_PKyVJiQ23ZztA0x","language":"en","title":"RAG From Scratch","channel":"LangChain"},
     {"id":"PLfaIDFEXuae0um8Fj0V4dHG37fGFU8Q5S","language":"en","title":"LangSmith Evaluations","channel":"LangChain"},
@@ -115,12 +130,31 @@
     {"id":"PLgH5QX0i9K3oFAaeJxjDWA8kEbMutzV6V","language":"bn","title":"Artificial Intelligence Bangla Tutorial","channel":"Anisul Islam"},
     {"id":"PLoROMvodv4rNyWOpJg_Yh4NSqI4Z4vOYy","language":"en","title":"Stanford CS229: Machine Learning I Spring 2022","channel":"Stanford Online"},
     {"id":"PLoROMvodv4rNRRGdS0rBbXOUGA0wjdh1X","language":"en","title":"Stanford CS230: Deep Learning I Autumn 2025","channel":"Stanford Online"},
-    {"id":"PLoROMvodv4rOmsNzYBMe0gJY2XS8AQg16","language":"en","title":"Stanford CS231N Deep Learning for Computer Vision I 2025","channel":"Stanford Online"},
     {"id":"PLhQjrBD2T381PopUTYtMSstgk-hsTGkVm","language":"en","title":"CS50's Introduction to Artificial Intelligence with Python","channel":"CS50"},
     {"id":"PLUl4u3cNGP63oMNUHXqIUcrkS2PivhN3k","language":"en","title":"MIT 18.065 Matrix Methods in Data Analysis, Signal Processing, and Machine Learning, Spring 2018","channel":"MIT OpenCourseWare"},
     {"id":"PLKnIA16_Rmvboy8bmDCjwNHgTaYH2puK7","language":"hi","title":"Practical Deep Learning using PyTorch | CampusX","channel":"CampusX"},
     {"id":"PLKnIA16_RmvYuZauWaPlRTC54KxSNLtNn","language":"hi","title":"100 Days of Deep Learning","channel":"CampusX"},
-    {"id":"PLPbgcxheSpE0aBsefANDYe2X_-tyJbBMr","language":"hi","title":"Hindi Machine Learning Tutorial","channel":"codebasics Hindi"}
+    {"id":"PLPbgcxheSpE0aBsefANDYe2X_-tyJbBMr","language":"hi","title":"Hindi Machine Learning Tutorial","channel":"codebasics Hindi"},
+    {"id":"PLJq-63ZRPdBu38EjXRXzyPat3sYMHbIWU","language":"en","title":"LLM","channel":"ByteMonk"},
+    {"id":"PLxkSw1JeYz8u350bLj17tKrej_b8RUQqa","language":"en","title":"AI Voice Agent Course: Build with LiveKit & Python (Real-Time Voice AI)","channel":"AgenticXLab"},
+    {"id":"PL1v8zpldgH3o3007KRgX-HfNgWPHsIogL","language":"en","title":"Computer Vision","channel":"Yannic Kilcher"},
+    {"id":"PLcfpQ4tk2k0W3_JZkL2SRVKTVOj7DoWtZ","language":"en","title":"Inference @ AI Engineer","channel":"AI Engineer"},
+    {"id":"PLcfpQ4tk2k0WzqWDdWkN2DnZOhtYI9jyI","language":"en","title":"Agent & Harness Engineering @ AI Engineer","channel":"AI Engineer"},
+    {"id":"PLWG1mVtuzdxfXkxCbPHh9reKV-fWqraEX","language":"en","title":"LLM Fine-tuning Tutorials","channel":"Trelis Research"},
+    {"id":"PLaQ6cxTpg98g","language":"en","title":"AI Platform Engineering · Phase 06 — Speech And Audio","channel":"AI Platform Engineering"},
+    {"id":"PLPTV0NXA_ZSiOpKKlHCyOq9lnp-dLvlms","language":"en","title":"Build DeepSeek from Scratch","channel":"Vizuara"},
+    {"id":"PLTKMiZHVd_2Licpov-ZK24j6oUnbhiPkm","language":"en","title":"LLMs","channel":"Sebastian Raschka"},
+    {"id":"PLPTV0NXA_ZSgMaz0Mu-SjCPZNUjz6-6tN","language":"en","title":"Transformers for Vision and Multimodal LLMs","channel":"Vizuara"},
+    {"id":"PLuOtX1AplgcvdjCK-tk4TPiYOGsKkil6J","language":"en","title":"5 Essential LLM Optimization Techniques - LLM Inference","channel":"Faradawn Yang"},
+    {"id":"PL31XFvSmiPKEMco1JXKtIBttlAOOxE8aO","language":"en","title":"Retrieval Augmented Generation (RAG)","channel":"Adam Lucek"},
+    {"id":"PLONspZ3VhvqU","language":"en","title":"AI Platform Engineering · Phase 10 — LLMs From Scratch","channel":"AI Platform Engineering"},
+    {"id":"PLSde98cFfkaA","language":"en","title":"Transformer & LLM Architecture Internals — Beginner to Advanced","channel":"AI WITH Rithesh"},
+    {"id":"PLNvQn5fLVQdhZMUiqJ3EvKO6ImFocjv-c","language":"en","title":"LLM Fine-Tuning: The Complete Interview Masterclass (Beginner → Architect)","channel":"AI WITH Rithesh"},
+    {"id":"PLWx-Xa8RhJxXuv8fu2Qz9rj2MPb4qgXir","language":"en","title":"LiveKit 101: Build Production-Ready Voice AI Agents","channel":"LiveKit"},
+    {"id":"PLGEo-LeDy_sc","language":"en","title":"AI Platform Engineering · Phase 05 — NLP Foundations To Advanced","channel":"AI Platform Engineering"},
+    {"id":"PL9omX6impEuMgDFCK_NleIB0sMzKs2boI","language":"en","title":"LLM evaluation course","channel":"Evidently AI"},
+    {"id":"PLQUcM6HECpDAfiDK59gJjpl0WC9COlXJr","language":"en","title":"llmops","channel":"Yash Patil"},
+    {"id":"PLWG1mVtuzdxcRd3_Ty5yZkTCGzyz8hHcf","language":"en","title":"LLM Inference Tutorials","channel":"Trelis Research"}
   ],
   "cs-foundation-c-cpp-dsa": [
     {"id":"PLhQjrBD2T380hlTqAU8HfvVepCcjCqTg6","language":"en","title":"CS50x Lectures","channel":"CS50"},
@@ -140,7 +174,13 @@
     {"id":"PLG49S3nxzAnl_tQe3kvnmeMid0mjF8Le8","language":"en","title":"CompTIA N10-009 Network+ Training Course","channel":"Professor Messer"},
     {"id":"PLG49S3nxzAnl4QDVqK-hOnoqcSKEIDDuv","language":"en","title":"CompTIA SY0-701 Security+ Training Course","channel":"Professor Messer"},
     {"id":"PLOspHqNVtKADin6JGozvzSvUQFTQRdum-","language":"en","title":"AI Security Explained","channel":"IBM Technology"},
-    {"id":"PLOspHqNVtKACfjqfEwR3iKz1gJILKj5Tn","language":"en","title":"Cloud Security Explained","channel":"IBM Technology"}
+    {"id":"PLOspHqNVtKACfjqfEwR3iKz1gJILKj5Tn","language":"en","title":"Cloud Security Explained","channel":"IBM Technology"},
+    {"id":"PLqyUgadpThTICdsoJhO_gsgW7MU8Ljqbo","language":"en","title":"Rana Khalil - Web Security Academy - Broken Access Control","channel":"Cajac"},
+    {"id":"PLmqenIp2RQchVCoGLVD61w0zBHQdqSC_8","language":"en","title":"JWT Attacks - Portswigger Web Security Academy","channel":"Intigriti"},
+    {"id":"PL4Q-ttyNIRAoV4nJqiDh5v1exHbIL291g","language":"en","title":"SOC Analyst and Blue Team SimplyCyber","channel":"Simply Cyber - Gerald Auger, PhD"},
+    {"id":"PLQnljOFTspQU3YDMRSMvzflh_qXoz9zfv","language":"en","title":"Web Security","channel":"Hussein Nasser"},
+    {"id":"PLLKT__MCUeixlBvUYIH1yQaxShVB2F03N","language":"en","title":"Bug Bounty","channel":"The Cyber Mentors"},
+    {"id":"PLrU93JvkXVl5u9uY60_lJ46PuT6IJNVox","language":"en","title":"Threat Detection and Monitoring in Cloud","channel":"Cloud Security Podcast"}
   ],
   "data-structures-algorithms-mastery": [
     {"id":"PLUl4u3cNGP63EdVPNLG3ToM6LaEUuStEY","language":"en","title":"MIT 6.006 Introduction to Algorithms, Spring 2020","channel":"MIT OpenCourseWare"},
@@ -150,17 +190,24 @@
     {"id":"PL2_aWCzGMAwKedT2KfDMB9YA5DgASZb3U","language":"en","title":"Sorting Algorithms","channel":"mycodeschool"},
     {"id":"PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt","language":"hi","title":"Complete C++ DSA Course | Data Structures & Algorithms Playlist","channel":"Apna College"},
     {"id":"PLu0W_9lII9ahIappRPN0MCAgtOu3lQjQi","language":"hi","title":"Data Structures and Algorithms Course in Hindi","channel":"CodeWithHarry"},
-    {"id":"PLgH5QX0i9K3ob1SBz8HhxgfwPnJG3DX6y","language":"bn","title":"Data Structure and Algorithm in Bangla | DSA","channel":"Anisul Islam"}
+    {"id":"PLgH5QX0i9K3ob1SBz8HhxgfwPnJG3DX6y","language":"bn","title":"Data Structure and Algorithm in Bangla | DSA","channel":"Anisul Islam"},
+    {"id":"PLgUwDviBIf0pOd5zvVVSzgpo6BaCpHT9c","language":"en","title":"Stack and Queue Playlist | Language Independent Series","channel":"take U forward"},
+    {"id":"PLEJXowNB4kPzByLnnFYNSCoqtFz0VKLk5","language":"en","title":"Graph","channel":"Techdose"},
+    {"id":"PLiQ766zSC5jM2OKVr8sooOuGgZkvnOCTI","language":"en","title":"Dynamic Programming, Recursion, & Backtracking","channel":"Back To Back SWE"},
+    {"id":"PLDV1Zeh2NRsDGO4--qE8yH72HFL1Km93P","language":"en","title":"Graph Theory Playlist","channel":"WilliamFiset"},
+    {"id":"PLpIkg8OmuX-IpUPXh3z8oeKSfRkKhjaTV","language":"hi","title":"Monotonic Data Structures Concepts & Qns","channel":"codestorywithMIK"},
+    {"id":"PLiQ766zSC5jNlilqsJSiVcvIMxTdMlJbl","language":"en","title":"Graphs, Greedy Algorithms, & Other","channel":"Back To Back SWE"}
   ],
   "financial-modelling": [
     {"id":"PLUkh9m2BorqndWimijiJ-VCAXjJUrzJQU","language":"en","title":"Foundations of Finance","channel":"Aswath Damodaran"},
     {"id":"PLUkh9m2BorqkgpNyRpP-NL3BS4yvFabXk","language":"en","title":"Valuation MBA Spring 2025","channel":"Aswath Damodaran"},
     {"id":"PLUkh9m2Borqn549nqiEOyFRIvqs4_P3d0","language":"en","title":"Corporate Finance Spring 2025","channel":"Aswath Damodaran"},
-    {"id":"PLJhC-o_cORfc","language":"en","title":"How to Build a DCF Model (Free Course, Apple Example)","channel":"Wall Street Prep"},
     {"id":"PLD14Rz0JtYhiUdqmjQN4totfX31Rz2RMq","language":"en","title":"Financial Modeling Quick Lessons - UPDATED","channel":"Wall Street Prep"},
     {"id":"PLCZxHKdpVXC7qaTk7D5vnTfBmKd5_S1xQ","language":"en","title":"💰 Financial Analysis in Excel","channel":"Kenji Explains"},
     {"id":"PL3uUjzLk6PulhRop_ffNeHyK0kprzO4cT","language":"en","title":"Learn Financial Modelling - Step by Step","channel":"The Valuation School"},
-    {"id":"PL3uUjzLk6Pum8iq_fpwzb8hwFaRGZQP4k","title":"Equity Research Basics in Hindi - Start from Zero","channel":"The Valuation School","language":"hi"}
+    {"id":"PLcUn4qz_kK0c","language":"en","title":"Big 4 Valuation & Financial Modelling Course | DCF, Comps, Precedent Transactions & PPA","channel":"Big4Careers"},
+    {"id":"PLcRqJFBzcNZWuJmu96M_SFbUIHAJ2aLZu","language":"en","title":"FP&A - Financial Planning & Analysis","channel":"Learn Accounting Finance"},
+    {"id":"PL_bhdvbwmUdT-TbaQAV0uEW6QNREGhDWc","language":"en","title":"Learn FP&A","channel":"Josh Aharonoff (Your CFO Guy)"}
   ],
   "forward-deployed-engineering": [
     {"id":"PL-osiE80TeTsak-c-QsVeg0YYG_0TeyXI","language":"en","title":"FastAPI Tutorials","channel":"Corey Schafer"},
@@ -173,7 +220,16 @@
     {"id":"PLCRMIe5FDPsd0gVs500xeOewfySTsmEjf","language":"en","title":"System Design Fundamentals","channel":"ByteByteGo"},
     {"id":"PLKnIA16_RmvZ41tjbKB2ZnwchfniNsMuQ","language":"hi","title":"FastAPI for Machine Learning | CampusX","channel":"CampusX"},
     {"id":"PL_XxuZqN0xVAiu5oODf-SmeXG2Y_RG2pz","language":"bn","title":"System Design & Application Architecture Workshop","channel":"Stack Learner"},
-    {"id":"PL_XxuZqN0xVAWGDKIzcn6NWikVkljJQZc","language":"bn","title":"REST API Design Workshop","channel":"Stack Learner"}
+    {"id":"PL_XxuZqN0xVAWGDKIzcn6NWikVkljJQZc","language":"bn","title":"REST API Design Workshop","channel":"Stack Learner"},
+    {"id":"PLu0W_9lII9agiCUZYRsvtGTXdxkzPyItg","language":"hi","title":"Web Development Tutorials For Beginners In Hindi: HTML, CSS, JavaScript & More","channel":"CodeWithHarry"},
+    {"id":"PL0Zuz27SZ-6PrE9srvEn8nbhOOyxnWXfp","language":"en","title":"React Tutorials","channel":"Dave Gray"},
+    {"id":"PL0Zuz27SZ-6Oi6xNtL_fwCrwpuqylMsgT","language":"en","title":"Javascript Tutorials for Beginners","channel":"Dave Gray"},
+    {"id":"PL0Zuz27SZ-6PCLz7VMP2QQdeKa83rshe5","language":"en","title":"Next.js Full Stack Project with Nextjs 15 & React 19","channel":"Dave Gray"},
+    {"id":"PLcfpQ4tk2k0XFXogv-as7Zu9SrGdiQLgt","language":"en","title":"Coding Agents & Developer Workflows @ AI Engineer","channel":"AI Engineer"},
+    {"id":"PL5S4mPUpp4Ote6F9ScnXevuOyCnvzahRV","language":"en","title":"Learn Postgres","channel":"Supabase"},
+    {"id":"PL3MmuxUbc_hJAmLLf2x1LSKRKbZwKXoHd","language":"en","title":"LLM Zoomcamp 2026","channel":"DataTalksClub ⬛"},
+    {"id":"PL14I_GXo5bqy1z24p0tmBj2O2sbh_G7HG","language":"en","title":"How to Start Managing & Gathering Requirements with User Stories","channel":"Bridging the Gap - Resources for Business Analysts"},
+    {"id":"PLy7NrYWoggjzSIlwxeBbcgfAdYoxCIrM2","language":"en","title":"CI/CD Tutorials","channel":"TechWorld with Nana"}
   ],
   "full-stack-data-analytics-bootcamp": [
     {"id":"PLUaB-1hjhk8FE_XZ87vPPSfHqb6OcM0cF","language":"en","title":"Data Analyst Bootcamp","channel":"Alex The Analyst"},
@@ -189,7 +245,9 @@
     {"id":"PLPbgcxheSpE3Aba8g3hVxl0gcocgQpLoA","language":"hi","title":"Mathematics, statistics for data science and machine learning in Hindi","channel":"codebasics Hindi"},
     {"id":"PLPbgcxheSpE2B7YFfOualUTlRhgnQR7Kn","language":"hi","title":"Tableau Project in Hindi(Sales Insights) Playlist","channel":"codebasics Hindi"},
     {"id":"PLgH5QX0i9K3qLcx9DvVDWmNJ7riPvxzCD","language":"bn","title":"MySQL Database Bangla Tutorials Updated for 2023","channel":"Anisul Islam"},
-    {"id":"PLgH5QX0i9K3rz5XqMsTk41_j15_6682BN","language":"bn","title":"Python Bangla Tutorials for Beginners","channel":"Anisul Islam"}
+    {"id":"PLgH5QX0i9K3rz5XqMsTk41_j15_6682BN","language":"bn","title":"Python Bangla Tutorials for Beginners","channel":"Anisul Islam"},
+    {"id":"PLwEff2aXpeWtW7VSOpRVkOmvBDOiH2Bh6","language":"en","title":"storytelling with cole","channel":"storytelling with data"},
+    {"id":"PLmejDGrsgFyCqFbX3io5q8haeF7BUzWDP","language":"en","title":"Power BI End to End Dashboards & Reports 📈💡","channel":"Chandoo"}
   ],
   "next-level-full-stack-ai-engineering": [
     {"id":"PLC3y8-rFHvwhIEc4I4YsRz5C7GOBnxSJY","language":"en","title":"Next.js 15 Tutorial - Beginner to Advanced","channel":"Codevolution"},
@@ -201,7 +259,13 @@
     {"id":"PLu71SKxNbfoBGh_8p_NS-ZAh6v7HhYqHW","language":"hi","title":"Chai aur Javascript Backend | Hindi","channel":"Chai aur Code"},
     {"id":"PLu71SKxNbfoBAaWGtn9GA2PTw0HO0tXzq","language":"hi","title":"Chai aur full stack NextJS","channel":"Chai aur Code"},
     {"id":"PLHiZ4m8vCp9PgOOjdyNpc6AoBmKNrp_u3","language":"bn","title":"TypeScript Bangla ( বাংলা ) Tutorial Series","channel":"Learn with Sumit - LWS - Bangladesh"},
-    {"id":"PLHiZ4m8vCp9PHnOIT7gd30PCBoYCpGoQM","language":"bn","title":"Node.js Tutorial Bangla | Express.js Tutorial Bangla Series for Beginners","channel":"Learn with Sumit - LWS - Bangladesh"}
+    {"id":"PLHiZ4m8vCp9PHnOIT7gd30PCBoYCpGoQM","language":"bn","title":"Node.js Tutorial Bangla | Express.js Tutorial Bangla Series for Beginners","channel":"Learn with Sumit - LWS - Bangladesh"},
+    {"id":"PL0Zuz27SZ-6PCLz7VMP2QQdeKa83rshe5","language":"en","title":"Next.js Full Stack Project with Nextjs 15 & React 19","channel":"Dave Gray"},
+    {"id":"PLQnljOFTspQWGrOqslniFlRcwxyY94cjj","language":"en","title":"PostgresSQL","channel":"Hussein Nasser"},
+    {"id":"PL4cUxeGkcC9jdm7QX143aMLAqyM-jTZ2x","language":"en","title":"OAuth Login (Passport.js) Tutorial","channel":"Net Ninja"},
+    {"id":"PLC3y8-rFHvwhZHH2BksCOYAxLmYrQL__H","language":"en","title":"AI SDK V5 Tutorials","channel":"Codevolution"},
+    {"id":"PLy7NrYWoggjzSIlwxeBbcgfAdYoxCIrM2","language":"en","title":"CI/CD Tutorials","channel":"TechWorld with Nana"},
+    {"id":"PLQnljOFTspQX8hkaqYiei8O2mqRIfxBm-","language":"en","title":"NginX","channel":"Hussein Nasser"}
   ],
   "pl-demo-101": [
     {"id":"PLhQjrBD2T382v1MBjNOhPu9SiJ1fsD4C0","language":"en","title":"CS50's Introduction to Databases with SQL","channel":"CS50"},
@@ -212,13 +276,14 @@
   ],
   "visual-composition-architectural-design": [
     {"id":"PLHG5uxhiqH9WAEElqs6BzuTVLyCKEboSR","language":"en","title":"Islamic Geometry Tutorials - How to draw Islamic Geometric Patterns","channel":"Samira Mian"},
-    {"id":"PLHG5uxhiqH9XRko2BSxea-y7PXmIhFD4o","language":"en","title":"Drawing Techniques  for Islamic Geometric Patterns","channel":"Samira Mian"},
     {"id":"PLuJj3iQpiK3ufaUiCuL-FjTdnHTEcRd4y","language":"en","title":"Architectural Sketching Tutorials","channel":"30X40 Design Workshop"},
     {"id":"PLuJj3iQpiK3uggCZZLVTmRrYXSS59ENKb","language":"en","title":"Architectural Drawing Tips","channel":"30X40 Design Workshop"},
     {"id":"PL-c9Rq56P4KkVJdnL3YVesRGP-MLkzgme","language":"en","title":"Learn Graphic Design Principles (ESSENTIAL TO DESIGNERS)","channel":"Satori Graphics"},
     {"id":"PL-c9Rq56P4KnUOvjDXoQZP_7pHn8G4SX-","language":"en","title":"Typography SUPER PLAYLIST by Satori Graphics","channel":"Satori Graphics"},
     {"id":"PL-c9Rq56P4Km_9gvxoNfVK3Jvh9ynGwgl","language":"en","title":"Graphic Design Theory & Techniques","channel":"Satori Graphics"},
-    {"id":"PL_XxuZqN0xVDIlzHwTJr7IqIW1A2eECwy","language":"bn","title":"Introduction to User Interface Design in Bangla","channel":"Stack Learner"}
+    {"id":"PL_XxuZqN0xVDIlzHwTJr7IqIW1A2eECwy","language":"bn","title":"Introduction to User Interface Design in Bangla","channel":"Stack Learner"},
+    {"id":"PLbuKWrJ53TTo","language":"en","title":"Mastering Layout Design: Graphic Design Course","channel":"Satori Graphics"},
+    {"id":"PLtG4P3lq8RHFoefyASDnGxFtsjxpelkTK","language":"en","title":"The Perspective Course | Proko","channel":"Proko"}
   ],
   "bi-analyst-bootcamp": [
     {"id":"PLcwrIWK7WBcQmoBMuBRnRv1LaGUEdbYCT","language":"en","title":"DAX Power BI Tutorials","channel":"Pragmatic Works"},
@@ -231,7 +296,8 @@
     {"id":"PLUaB-1hjhk8HqnmK0gQhfmIdCbxwoAoys","language":"en","title":"Power BI Tutorials for Beginners","channel":"Alex The Analyst"},
     {"id":"PLUaB-1hjhk8GwbqoVmo_5zuhOa0Tcl3xC","language":"en","title":"Tableau Tutorials For Beginners","channel":"Alex The Analyst"},
     {"id":"PLmHVyfmcRKyyKV86N7i0q9TfYNN8bBjX-","language":"en","title":"Excel Power Query (Get & Transform)","channel":"Leila Gharani"},
-    {"id":"PLgH5QX0i9K3qLcx9DvVDWmNJ7riPvxzCD","language":"bn","title":"MySQL Database Bangla Tutorials Updated for 2023","channel":"Anisul Islam"}
+    {"id":"PLgH5QX0i9K3qLcx9DvVDWmNJ7riPvxzCD","language":"bn","title":"MySQL Database Bangla Tutorials Updated for 2023","channel":"Anisul Islam"},
+    {"id":"PLWeUqPFaZScL9oBmC2EaQDVge2UR0f2E_","language":"en","title":"Looker & LookML – From Zero to Production","channel":"Tech Tutorials"}
   ],
   "leetcode-interview-mastery": [
     {"id":"PLot-Xpze53lfJlNm5S0fq3AmoyugNGqPk","language":"en","title":"NeetCode 150 - Review","channel":"NeetCode"},

@@ -84,7 +84,7 @@ npm run db:stage -- report catalog-backup-20261215.json
 
 The CLI checks the following providers in order until it can assemble a qualifying lesson. Use `--providers=playlist,web` or any other nonempty subset to restrict discovery.
 
-1. The playlist pool in `scripts/course-playlists.json` provides IDs and language hints. The CLI caches completed 50-item pages together by playlist in `playlist-cache.json` under the private staging directory. To pick up changes to a playlist, move its cache file aside before a retry.
+1. The playlist pool in `scripts/course-playlists.json` provides IDs and language hints. The CLI caches completed 50-item pages together by playlist in `playlist-cache.json` under the private staging directory. To pick up changes to a playlist, move its cache file aside before a retry. Videos without an audio tag take the playlist's declared language when at least 90% of its tagged videos match that language. A conflicting audio tag or title still rejects the video, and videos found through roadmap, web, local or search discovery never use this rule. The chosen video's metadata records the evidence in `declaredLanguage`.
 2. Web discovery uses Serper first, then Tavily when available. Configure either optional key in `.env.local`. Without a key this step is skipped. Web providers receive public search terms including the lesson title and may bill for calls.
 3. The local CLI uses `youtube-sr` and can fall back to an installed `yt-dlp` on PATH for metadata only. It serializes requests, waits 600–900 ms per attempt, backs off on temporary errors and stops local discovery after a rate limit or access denial. Check provider terms and use only authorized sources. No external executable is needed by Next.js.
 

@@ -50,7 +50,7 @@ content/courses/<course-slug>/
 ### 1. Suggesting or Upgrading a Video (`videos.json`)
 PL Academy follows a **Topic-Discussion-First + Global Quality-First** policy:
 - Treat **English, Hindi, and Bangla** educators as equal high-quality pools (`PL-ARA-101`, `PL-CHN-101`, and `PL-TUR-101` prioritize Bangla explanations).
-- Any educational video between **3 minutes (`180`s) and 5 hours (`18000`s)** is eligible when it directly covers the class topic bullets clearly.
+- Any educational video between **6 minutes (`360`s) and 5 hours (`18000`s)** is eligible when it directly covers the class topic bullets clearly.
 - Pick **1–2 crisp, high-signal videos** per class (do not pad to hit arbitrary lengths).
 - All video IDs must be **public** and **embeddable** (`11`-character YouTube IDs matching `^[A-Za-z0-9_-]{11}$`).
 - Optionally add up to 3 runner-up alternatives under `fallbackSuggestions`.

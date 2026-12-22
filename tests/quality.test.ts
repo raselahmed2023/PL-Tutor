@@ -1,7 +1,6 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 import {reviewBank,checkpointTitle} from "../src/db/review-bank";
-import {expansionCourses} from "../src/db/catalog-expansion";
 import cards from "../src/db/review-cards.json";
 import {courseBranchTracks} from "../src/lib/tracks";
 import {validateAllCourseBundles} from "../src/lib/course-content";
@@ -70,7 +69,8 @@ test("YouTube selection skips non-embeddable and previously used lectures",async
 });
 
 test("Expansion courses satisfy curriculum interleaving, checkpoints, dual-track, and LeetCode slug invariants",()=>{
-  assert.deepEqual(expansionCourses.map(c=>c.code),["PL-PDM-201","PL-BI-201","PL-LC-201"]);
+  const {bundles}=validateAllCourseBundles();
+  const expansionCourses=["PL-PDM-201","PL-BI-201","PL-LC-201"].map(code=>bundles.find(b=>b.course.code===code)!.course);
   const slugRe=/^[a-z0-9]+(?:-[a-z0-9]+)*$/;
   for (const course of expansionCourses) {
     const missionTracks=new Map(course.missions.map(m=>[m.title,m.trackKey]));

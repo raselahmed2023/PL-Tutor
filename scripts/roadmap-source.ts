@@ -76,6 +76,8 @@ interface RoadmapReadingCachePayload {
 }
 
 const CACHE_VERSION = 1;
+/** Dead playlists still linked by roadmap.sh. Filtering at match time also covers rows already in the disk cache. */
+export const RETIRED_PLAYLISTS: ReadonlySet<string> = new Set(["PLrRW1w6CGAcXbMtDFj205vALOGmiRc82-"]);
 const YOUTUBE_HOSTS = new Set(["youtube.com", "m.youtube.com", "music.youtube.com"]);
 const PLAYLIST_ID_PATTERN = /^[\w-]{10,80}$/;
 const IGNORED_READING_HOSTS = new Set([
@@ -439,7 +441,7 @@ export function matchRoadmapNodes(request: ClassSourcingRequest, folderEntries: 
       }
     }
     for (const pid of node.playlistIds) {
-      if (!seenPlaylists.has(pid) && playlistIds.length < 3) {
+      if (!RETIRED_PLAYLISTS.has(pid) && !seenPlaylists.has(pid) && playlistIds.length < 3) {
         seenPlaylists.add(pid);
         playlistIds.push(pid);
       }

@@ -31,7 +31,7 @@ function languageQueries(request: ClassSourcingRequest, audio: "bn" | "en") {
   const topic = /vowel harmony/i.test(term) ? "grammar vowel harmony" :
     /tones?/i.test(term) ? "pinyin tones" : term.replace(/^alphabet letters$/, "alphabet");
   const conciseTopic = topic.split(/\s+/).slice(0, 3).join(" ");
-  if (audio === "en") return [subject.en + " " + topic + " beginner lesson in English"];
+  if (audio === "en") return [subject.en + " " + topic + (request.stage === "advanced" ? " intermediate" : " beginner") + " lesson in English"];
   const bangla = title.split(":")[0].replace(/^(আরবি|চীনা|চাইনিজ|তুর্কি)\s+/, "").replace(/\s+পরিচিতি$/, "");
   const primary = '"' + subject.bn + " " + bangla + '" OR "' + subject.en + " " + conciseTopic + ' Bangla"';
   const fullTopic = topic.split(/\s+/).slice(0, 5).join(" ");
@@ -138,10 +138,10 @@ export interface Episode { playlistId: string; position: number }
 const weak = new Set(("english bangla bengali hindi arabic chinese mandarin turkish আরবি আরবী তুর্কি চীনা চাইনিজ মান্দারিন " +
   "ai ml data system engineering advanced beginner new first project build tool code problem part episode chapter example " +
   "tutorial complete speaking natural common everyday simple introduction training technique overview feedback review " +
-  "habit daily practice basic session fundamental concept real world model way day series week সক্রিয় ক্লাস পর্ব").split(" "));
+  "habit daily practice basic session fundamental concept real world model way day series week trade off tradeoff সক্রিয় ক্লাস পর্ব").split(" "));
 
 function terms(value: string) {
-  return topicWords(value.normalize("NFKC")
+  return topicWords(value.normalize("NFKC").replace(/\b([a-z]{3,})ies\b/gi, "$1y")
     .replace(/(?:হরফ|বর্ণমালা|অক্ষর)(?:ের|গুলোর|গুলো)?/g, " alphabet ")
     .replace(/হ[ার]র?[কা]ত|হারাকাত|হরকত|হারকাত|harakaat/gi, " harakat ")
     .replace(/তান(?:وين|উইন|ভীন|বীন)|tanwiin|tanwin/gi, " tanween ")
@@ -199,7 +199,8 @@ export function reviewPass(request: ClassSourcingRequest, episodes: Map<string, 
       const episode = audio ? episodes.get(detail.videoId) : undefined;
       const name = detail.title;
       const text = name + " " + detail.description.slice(0, 1200);
-      if (audio === "en" && (/\b(?:advanced|intermediate|B[12]|C[12]|HSK\s*[4-6])\b/i.test(name) ||
+      // Later missions teach B1+ material, so only early English fallbacks must be beginner level.
+      if (audio === "en" && request.stage !== "advanced" && (/\b(?:advanced|intermediate|B[12]|C[12]|HSK\s*[4-6])\b/i.test(name) ||
           (!episode && !/\b(?:beginner|basic|elementary|A1|HSK\s*1|from scratch|alphabet|phonics)\b/i.test(text)))) return null;
       if (request.courseCode === "PL-ENG-101" && !/\benglish\b|ইংরেজি/i.test(name + " " + detail.channelTitle)) return null;
       if (langCourse) {

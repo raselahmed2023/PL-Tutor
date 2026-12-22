@@ -1,4 +1,5 @@
 import { searchVideos, videoDetails, type RawVideo } from "./youtube-api";
+import { isBlockedMatch } from "./blocked-matches";
 import { hasVerifiedVideo, isWithinEducationalDuration, MAX_CLASS_VIDEO_COUNT } from "./video-verification";
 
 const languages = { en: "English", hi: "Hindi", bn: "Bangla" } as const;
@@ -16,12 +17,17 @@ export interface ClassSourcingRequest {
   targetDurationMinutes?: number;
   conceptual?: boolean;
   excludeVideoIds?: string[];
+  /** Position on the course's basic-to-advanced path. Unset requests are scored without a difficulty tier. */
+  stage?: "foundation" | "advanced";
+  missionTitle?: string;
 }
 export interface VideoMetadata {
   videoId: string; title: string; durationSeconds: number; description: string;
   channelId?: string; channelTitle?: string; publishedAt?: string; thumbnail?: string;
   defaultAudioLanguage?: string; defaultLanguage?: string; captions?: boolean;
   regionRestriction?: { blocked?: string[]; allowed?: string[] };
+  /** Set when the language comes from the curated playlist because YouTube has no audio tag for the video. */
+  declaredLanguage?: { playlistId: string; agreed: number; tagged: number };
   language: string; languageConfirmed: boolean; embeddable: boolean; privacyStatus: string;
   available: boolean; verifiedAt: string; coverage: number; score: number;
 }
@@ -48,10 +54,15 @@ export function parseIsoDuration(duration: string) {
   if (!parts) return 0;
   return parts.slice(1).reduce((seconds, n, i) => seconds + Number(n || 0) * [86400,3600,60,1][i], 0);
 }
-function languageCode(value?: string): Pool | undefined {
+export function languageCode(value?: string): Pool | undefined {
   if (/^(en\b|english)/i.test(value ?? "")) return "en";
   if (/^(bn\b|bangla|bengali)/i.test(value ?? "")) return "bn";
   if (/^(hi\b|hindi)/i.test(value ?? "")) return "hi";
+}
+/** Language named or written in a title. */
+export function titleLanguage(title: string): Pool | undefined {
+  return /বাংলা|[\u0980-\u09FF]|bangla|bengali/i.test(title) ? "bn" :
+    /हिन्दी|[\u0900-\u097F]|hindi/i.test(title) ? "hi" : /\benglish\b/i.test(title) ? "en" : undefined;
 }
 export function describeVideo(item: RawVideo): VideoAuditResult {
   const { id: videoId, snippet, status, contentDetails } = item;
@@ -61,8 +72,7 @@ export function describeVideo(item: RawVideo): VideoAuditResult {
     return { videoId, available: false, reason: "api_unavailable" };
   }
   const audio = languageCode(snippet.defaultAudioLanguage);
-  const hint = /বাংলা|[\u0980-\u09FF]|bangla|bengali/i.test(snippet.title) ? "bn" :
-    /हिन्दी|[\u0900-\u097F]|hindi/i.test(snippet.title) ? "hi" : /\benglish\b/i.test(snippet.title) ? "en" : undefined;
+  const hint = titleLanguage(snippet.title);
   const inferred = audio ?? (!snippet.defaultAudioLanguage ? hint ?? languageCode(snippet.defaultLanguage) : undefined);
   const restriction = contentDetails?.regionRestriction;
   const reason = status.privacyStatus !== "public" ? "private" : !status.embeddable ? "not_embeddable" :
@@ -143,8 +153,29 @@ export function buildSearchQuery(request: ClassSourcingRequest, pool: Pool) {
   return [context, request.difficulty?.slice(0,25), format, languages[pool]].filter(Boolean).join(" ");
 }
 
+const beginner = /\b(?:beginners?|basics?|fundamentals?|foundations?|intro(?:duction|ductory)?|getting started|from scratch|step[- ]by[- ]step|zero to|for dummies|no experience)\b|শুরু থেকে|নতুনদের|বেসিক|প্রাথমিক|शुरुआत|बेसिक|शुरू से/i;
+const beginnerOnly = /\b(?:(?:absolute|complete|total) beginners?|(?:for|to) beginners?|beginner'?s? (?:guide|tutorial|course)|for dummies|no experience)\b|একদম শুরু থেকে|নতুনদের জন্য/i;
+const advancedCue = /\b(?:advanced|expert|internals|at scale)\b|অ্যাডভান্সড|एडवांस/i;
+const deeper = /\b(?:advanced|intermediate|architect(?:ure|ing|ural)|internals?|deep dive|in[- ]depth|production|at scale|scalab\w+|system design|optimi[sz]\w+|case stud(?:y|ies)|masterclass|graduate|seminar)\b|অ্যাডভান্সড|एडवांस/i;
+const conferenceTalk = /\b(?:keynote|conference|summit|meetup|(?:tech|lightning|conference) talk|re:invent|kubecon|pycon|pydata|jsconf|devoxx|goto 20\d\d|ndc \w+ 20\d\d|strange loop)\b/i;
+const recap = /\b(?:crash course|crash recap|recap|quick revision|revision|one[- ]shot|cheat ?sheet|in (?:under )?\d+ (?:min(?:ute)?s?|seconds))\b/i;
+const university = /MIT OpenCourseWare|Stanford|Harvard|CS50|Berkeley|Carnegie Mellon|Princeton|NPTEL|\bIIT\b|\buniversity\b/i;
+/** Basic-to-advanced fit. A lesson that names a level itself is never penalized for matching it. */
+export function difficultyFit(title: string, channel: string, request: ClassSourcingRequest) {
+  if (!request.stage) return 0;
+  const context = [request.title, request.moduleTitle, request.missionTitle].join(" ");
+  if (request.stage === "foundation") {
+    return (beginner.test(title) ? 12 : 0)
+      - (conferenceTalk.test(title) || recap.test(title) && !recap.test(context) ||
+        advancedCue.test(title) && !advancedCue.test(context) ? 18 : 0);
+  }
+  const intro = beginnerOnly.test(title) && !beginner.test(context);
+  return (!intro && (deeper.test(title) || university.test(channel)) ? 12 : 0) - (intro ? 18 : 0);
+}
+
 export function scoreVideo(detail: VideoMetadata, request: ClassSourcingRequest, review?: ReviewPass): Candidate | null {
   if (!detail.available || !isWithinEducationalDuration(detail.durationSeconds)) return null;
+  if (isBlockedMatch(request.courseCode, request.title, detail.videoId)) return null;
   const subject = target(request);
   const fallback = review?.audio === "en" && /^PL-(ARA|CHN|TUR)-101$/.test(request.courseCode ?? "");
   const required = subject ? (fallback ? "en" : "bn") : languageCode(request.requiredLanguage);
@@ -157,9 +188,12 @@ export function scoreVideo(detail: VideoMetadata, request: ClassSourcingRequest,
   if (/\bexcel\b/i.test(request.title) && (!/\bexcel\b/i.test(detail.title) ||
       (/\bdata mining\b/i.test(detail.title) && !/\bdata mining\b/i.test(request.title)))) return null;
   const lessonScope = [request.title, ...request.topicBullets ?? []].join(" ");
-  if (/\b(?:typescript|javascript|python|next\.?js|react|node\.?js|express|fastapi)\b/i.test(request.title)) {
+  if (/\b(?:typescript|javascript|js|python|next\.?js|react|node\.?js|express|fastapi)\b/i.test(request.title)) {
     const otherStacks = /\b(?:C#|\.NET|ASP\.NET|PHP|Laravel|Java(?!Script)|Rust|Golang|MySQL|Spring Boot)\b/i;
     if (otherStacks.test(detail.title) && !otherStacks.test(lessonScope)) return null;
+    for (const stack of [/\b(?:Python|FastAPI|Django|Flask|CS50P)\b/i, /\b(?:JavaScript|JS|TypeScript|Node\.?js|Next\.?js|React)\b/i]) {
+      if (stack.test(detail.title) && !stack.test(lessonScope)) return null;
+    }
   }
   if (request.courseCode === "PL-CSF-101") {
     const context = [request.moduleTitle, request.title].join(" ");
@@ -200,13 +234,19 @@ export function scoreVideo(detail: VideoMetadata, request: ClassSourcingRequest,
     credibility: trusted ? 15 : /university|academy|school|education/i.test(detail.channelTitle ?? "") ? 8 : 0,
     duration: clarityDuration,
     freshness: 10 * Math.max(0, 1 - age / 12), language: detail.languageConfirmed ? 10 : lang ? 5 : 0,
+    ...(request.stage ? { tier: difficultyFit(detail.title, detail.channelTitle ?? "", request) } : {}),
   };
-  return { ...detail, ...aligned, coverage, score: Math.round(Object.values(evidence).reduce((a,b) => a + b,0)), matchedBullets, estimated:true, evidence };
+  return { ...detail, ...aligned, coverage, score: displayScore(evidence), matchedBullets, estimated:true, evidence };
 }
+/** Ranking uses the raw total. The stored score is shown as "/100", so it is clamped. */
+function weight(evidence: Record<string,number>) { return Math.round(Object.values(evidence).reduce((a,b) => a + b, 0)); }
+function displayScore(evidence: Record<string,number>) { return Math.max(0, Math.min(100, weight(evidence))); }
 
 function covered(list: Candidate[]) { return new Set(list.flatMap(v => v.matchedBullets)); }
 function rank(list: Candidate[]) {
-  return covered(list).size * 100 + list.reduce((s,v) => s + v.score, 0) / list.length - (list.length - 1) * 5;
+  // Tier fit counts beyond the plain score so that a mismatched level can lose to one fewer matched bullet.
+  return covered(list).size * 100 + list.reduce((s,v) => s + weight(v.evidence) + 4 * (v.evidence.tier ?? 0), 0) / list.length
+    - (list.length - 1) * 5;
 }
 /** Topic-discussion-first selection: pick 1-2 crisp, high-signal videos covering the topic bullets. */
 function assemble(pool: Candidate[], total: number, needed: number, sequential = false, allowRepeatBullet = false) {
@@ -234,7 +274,7 @@ function assemble(pool: Candidate[], total: number, needed: number, sequential =
     }
     if (series.length > 1 && series.some(v => v.sequential)) return [];
   }
-  const completeSingle = pool.find(v => v.focus !== false && v.matchedBullets.length >= total);
+  const completeSingle = pool.find(v => v.focus !== false && v.matchedBullets.length >= total && (v.evidence.tier ?? 0) >= 0);
   if (completeSingle) return [completeSingle];
   const options: Candidate[][] = [];
   for (const v of pool.slice(0, 32)) {
@@ -272,8 +312,12 @@ export async function sourceClassVideos(request: ClassSourcingRequest) {
   return selectClassVideos(request, details, ids.size);
 }
 
-/** Both discovery paths use the same verification, topic, language and assembly gates. */
-export function selectClassVideos(request: ClassSourcingRequest, details: VideoAuditResult[], searched = details.length, review?: ReviewPass) {
+/**
+ * Both discovery paths use the same verification, topic, language and assembly gates.
+ * `spine` adds a playlist-cohesion bonus per video ID. It orders candidates but never bypasses a gate.
+ */
+export function selectClassVideos(request: ClassSourcingRequest, details: VideoAuditResult[], searched = details.length,
+  review?: ReviewPass, spine?: ReadonlyMap<string, number>) {
   const pools = review?.audio ? [review.audio] : searchPools(request);
   const excluded = new Set(request.excludeVideoIds);
   const moduleWords = words(request.moduleTitle ?? "");
@@ -285,7 +329,12 @@ export function selectClassVideos(request: ClassSourcingRequest, details: VideoA
     available && detail && !excluded.has(videoId) &&
     hasVerifiedVideo({ ...detail }, videoId, detail.title, detail.durationSeconds)
       ? scoreVideo(detail,request,review) ?? [] : [])
-    .sort((a,b) => b.score - a.score || b.coverage - a.coverage || moduleFit(b) - moduleFit(a) || (a.matchedBullets[0] ?? 999) - (b.matchedBullets[0] ?? 999));
+    .map(v => {
+      if (!spine) return v;
+      const evidence = { ...v.evidence, spine: spine.get(v.videoId) ?? 0 };
+      return { ...v, evidence, score: displayScore(evidence) };
+    })
+    .sort((a,b) => weight(b.evidence) - weight(a.evidence) || b.coverage - a.coverage || moduleFit(b) - moduleFit(a) || (a.matchedBullets[0] ?? 999) - (b.matchedBullets[0] ?? 999));
   const total = request.topicBullets?.length || 1;
   const eligible = candidates.filter(v => {
     if (!v.languageConfirmed || v.regionRestriction || !isWithinEducationalDuration(v.durationSeconds)) return false;
