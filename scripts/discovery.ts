@@ -40,6 +40,15 @@ export function normalizeLocalResults(value: unknown): string[] {
   return [...ids];
 }
 
+/** youtube-sr throws on the whole page when one result has no channel link, such as a video shared by several channels. */
+function searchPageIds(html: string) {
+  try {
+    return normalizeLocalResults(Util.parseSearchResult(html, { type: "video", limit: 8 }));
+  } catch {
+    return [...new Set([...html.matchAll(/"videoRenderer":\{"videoId":"([\w-]{11})"/g)].map(match => match[1]))].slice(0, 8);
+  }
+}
+
 function findYtDlp() {
   const name = process.platform === "win32" ? "yt-dlp.exe" : "yt-dlp";
   for (const folder of (process.env.PATH ?? "").split(delimiter)) {
@@ -162,8 +171,9 @@ export function createDiscovery(directory: string) {
       if (!response.ok) throw Error(String(response.status));
       const html = await response.text();
       if (/unusual traffic|confirm you.re not a bot|<title>[^<]*captcha/i.test(html)) throw Error("captcha");
-      const ids = normalizeLocalResults(Util.parseSearchResult(html, { type: "video", limit: 8 }));
-      if (!ids.length && !html.includes('"messageRenderer"')) throw Error("Unreadable results");
+      const ids = searchPageIds(html);
+      // Some result pages hold only playlists, Shorts or a spelling suggestion. That is an empty answer, not an outage.
+      if (!ids.length && !/"(?:messageRenderer|itemSectionRenderer)"/.test(html)) throw Error("Unreadable results");
       return ids.map(id => ({ id }));
     });
     const ids = normalizeLocalResults(hits);

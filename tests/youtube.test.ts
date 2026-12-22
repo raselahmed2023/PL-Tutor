@@ -164,6 +164,25 @@ test("web and local discovery normalize only unique valid YouTube IDs", () => {
   assert.deepEqual(normalizeLocalResults({ entries: [{ id: ids[2] }, { url: watch }] }), [ids[2], ids[0]]);
 });
 
+test("local discovery reads pages with an unlinked channel, accepts pages without videos and reports unreadable ones", async t => {
+  const directory = mkdtempSync(join(tmpdir(), "pl-local-"));
+  const path = process.env.PATH;
+  t.after(() => { process.env.PATH = path; rmSync(directory, { recursive: true, force: true }); });
+  process.env.PATH = ""; // Never start a locally installed yt-dlp.
+  let page = JSON.stringify({ itemSectionRenderer: { contents: [ids[0], ids[1], ids[0]].map(videoId => ({ videoRenderer: {
+    videoId, title: { runs: [{ text: "SQL joins" }] },
+    ownerText: { runs: [{ text: "Two teachers", navigationEndpoint: { showDialogCommand: {} } }] },
+  } })), continuations: [{}] } });
+  const mock = t.mock.method(globalThis, "fetch", async () => new Response(page));
+  const discovery = createDiscovery(directory);
+  assert.deepEqual(await discovery.local("sql joins"), [ids[0], ids[1]]);
+  assert.deepEqual([mock.mock.callCount(), discovery.stats.failures, discovery.stats.blocked], [1, 0, []]);
+  page = JSON.stringify({ itemSectionRenderer: { contents: [{ lockupViewModel: {} }] } });
+  assert.deepEqual([await discovery.local("sql playlists"), discovery.stats.failures], [[], 0]);
+  page = "<html>Before you continue to YouTube</html>";
+  assert.deepEqual([await discovery.local("sql consent"), discovery.stats.failures], [[], 1]);
+});
+
 test("web caches raw hits across runs, falls through to Tavily and never repeats successful queries", async t => {
   const dir = mkdtempSync(join(tmpdir(), "pl-web-"));
   const old = [process.env.SERPER_API_KEY, process.env.TAVILY_API_KEY];
