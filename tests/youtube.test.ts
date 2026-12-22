@@ -936,10 +936,10 @@ test("reviewer-blocked matches are rejected for their lesson only", () => {
   const lessonsBlocked = Object.entries(BLOCKED_MATCHES).map(([code, titles]) =>
     [code, Object.keys(titles).map(title => title.split(":")[0].replace(/^\w+ (?=\d)/, "")).join(" ")]);
   assert.deepEqual(Object.fromEntries(lessonsBlocked), {
-    "PL-AIE-401": "05 12 13 43 61 66", "PL-AISD-402": "01 03 42", "PL-ARA-101": "23 24 26 32 40 58 62 64 83", "PL-BI-201": "02 05 07",
-    "PL-CHN-101": "30 52 65 70 83", "PL-CSF-101": "02", "PL-CYB-201": "02 10 11 32 42 48", "PL-DA-101": "03 04", "PL-ENG-101": "14 35 49 52",
+    "PL-AIE-401": "05 12 13 43 61 66", "PL-AISD-402": "01 03 42", "PL-ARA-101": "23 24 26 32 40 57 58 62 64 74 83", "PL-BI-201": "02 05 07",
+    "PL-CHN-101": "30 35 36 40 52 65 66 70 83", "PL-CSF-101": "02", "PL-CYB-201": "02 10 11 32 42 48", "PL-DA-101": "03 04", "PL-ENG-101": "14 35 49 52",
     "PL-FIN-101": "10 11", "PL-FSAI-201": "08 Bonus Class", "PL-LC-201": "07 10 12 13", "PL-N8N-201": "21", "PL-PDM-201": "04 07 13",
-    "PL-TUR-101": "15 16 19 21 31 41 42 49 53 57 83",
+    "PL-TUR-101": "15 16 17 19 21 31 41 42 49 53 57 83",
   });
   // The good halves of partly blocked lessons stay.
   assert.equal(offered("PL-BI-201", "Class 07: Tableau & Looker Interactive Dashboards", "6bMTMyO-7xw"), true);

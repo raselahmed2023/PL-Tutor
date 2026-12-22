@@ -4,14 +4,14 @@ The December 15 catalog held 147 modules, 124 quizzes and 513 assignments and pr
 
 |Course|Missions|Modules|Sessions|Quizzes|Repeated|New drafts|Assignments and projects|Valid rubrics|Draft issues|
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-|PL-AIE-401|6|22|76|22|21|22|31|31|191|
+|PL-AIE-401|6|22|76|22|21|22|31|31|194|
 |PL-AIML-301|4|5|9|5|4|5|8|8|27|
-|PL-AISD-402|5|15|42|15|15|15|22|22|116|
-|PL-ARA-101|6|12|90|12|12|12|97|97|194|
+|PL-AISD-402|5|15|42|15|15|15|22|22|117|
+|PL-ARA-101|6|12|90|12|12|12|97|97|195|
 |PL-ART-102|3|4|4|4|3|4|5|5|11|
-|PL-BI-201|2|4|8|4|0|4|11|11|19|
-|PL-CHN-101|6|12|90|12|12|12|97|97|186|
-|PL-CSF-101|5|6|18|6|5|6|13|13|51|
+|PL-BI-201|2|4|8|4|0|4|11|11|20|
+|PL-CHN-101|6|12|90|12|12|12|97|97|188|
+|PL-CSF-101|5|6|18|6|5|6|13|13|52|
 |PL-CYB-201|14|14|52|14|5|14|23|23|131|
 |PL-DA-101|3|5|9|5|4|5|6|6|29|
 |PL-DEMO-101|1|2|2|2|0|1|3|3|6|
@@ -23,7 +23,7 @@ The December 15 catalog held 147 modules, 124 quizzes and 513 assignments and pr
 |PL-LC-201|3|6|13|6|0|6|17|17|40|
 |PL-N8N-201|3|6|24|6|6|6|10|10|57|
 |PL-PDM-201|4|7|13|7|0|7|17|17|39|
-|PL-TUR-101|6|12|90|12|12|12|97|97|170|
+|PL-TUR-101|6|12|90|12|12|12|97|97|171|
 
 ## Review findings by module and lesson
 
@@ -60,15 +60,18 @@ All courses require editorial review. The publication check recomputes the revis
 - Module 02: Deep Learning and Neural Networks / Class 11: Normalization, Regularization & Training Stability — review teaching language, topic coverage and playlist quality.
 - Module 02: Deep Learning and Neural Networks / Class 11: Normalization, Regularization & Training Stability — confirm teaching language and approve P6sfmUTpUmc
 - Module 02: Deep Learning and Neural Networks / Class 12: CNNs, Detection & Segmentation — review teaching language, topic coverage and playlist quality.
-- Module 02: Deep Learning and Neural Networks / Class 12: CNNs, Detection & Segmentation — confirm teaching language and approve P1pqJ3NlTdU
+- Module 02: Deep Learning and Neural Networks / Class 12: CNNs, Detection & Segmentation — confirm teaching language and approve pqIcoskUuWs
+- Module 02: Deep Learning and Neural Networks / Class 12: CNNs, Detection & Segmentation — confirm teaching language and approve nDPWywWRIRo
 - Module 02: Deep Learning and Neural Networks / Class 13: LSTM, GRU & Sequence Modeling — review teaching language, topic coverage and playlist quality.
-- Module 02: Deep Learning and Neural Networks / Class 13: LSTM, GRU & Sequence Modeling — confirm teaching language and approve VM2c-E1YGiw
+- Module 02: Deep Learning and Neural Networks / Class 13: LSTM, GRU & Sequence Modeling — confirm teaching language and approve 4vryB1QhBNc
+- Module 02: Deep Learning and Neural Networks / Class 13: LSTM, GRU & Sequence Modeling — confirm teaching language and approve d02VkQ9MP44
 - Module 02: Deep Learning and Neural Networks / Class 14: GNNs, PyTorch & TensorFlow — review teaching language, topic coverage and playlist quality.
 - Module 02: Deep Learning and Neural Networks / Class 14: GNNs, PyTorch & TensorFlow — confirm teaching language and approve -UjytpbqX4A
 - Module 02: Deep Learning and Neural Networks / Class 14: GNNs, PyTorch & TensorFlow — confirm teaching language and approve SY9o3jvuVbg
 - Module 02: Deep Learning and Neural Networks / Module 02 Quiz: Deep Learning and Neural Networks (90% Gate) — review the draft questions and confirm their educational accuracy.
 - Module 03: Generative AI and the Transformer Architecture / Class 15: BPE, Embeddings & Tokenization — review teaching language, topic coverage and playlist quality.
 - Module 03: Generative AI and the Transformer Architecture / Class 15: BPE, Embeddings & Tokenization — confirm teaching language and approve zduSFxRajkE
+- Module 03: Generative AI and the Transformer Architecture / Class 15: BPE, Embeddings & Tokenization — confirm teaching language and approve JyaAmvsel9w
 - Module 03: Generative AI and the Transformer Architecture / Class 16: Q/K/V Math, √d_k & Causal Masking — review teaching language, topic coverage and playlist quality.
 - Module 03: Generative AI and the Transformer Architecture / Class 16: Q/K/V Math, √d_k & Causal Masking — confirm teaching language and approve kCc8FmEb1nY
 - Module 03: Generative AI and the Transformer Architecture / Class 17: Multi-Head & Cross-Attention — review teaching language, topic coverage and playlist quality.
@@ -189,7 +192,7 @@ All courses require editorial review. The publication check recomputes the revis
 - Module 17: Voice AI Agents: Architecture, Turn-Taking, and Interruptions / Class 60: Dynamic Endpointing, Long Pauses & Noise vs Interruption — confirm teaching language and approve Hjhw92rRWiQ
 - Module 17: Voice AI Agents: Architecture, Turn-Taking, and Interruptions / Class 61: Barge-In, Buffer Clearing, Backchannels & Overlap — review teaching language, topic coverage and playlist quality.
 - Module 17: Voice AI Agents: Architecture, Turn-Taking, and Interruptions / Class 61: Barge-In, Buffer Clearing, Backchannels & Overlap — confirm teaching language and approve XAF-POj9REU
-- Module 17: Voice AI Agents: Architecture, Turn-Taking, and Interruptions / Class 61: Barge-In, Buffer Clearing, Backchannels & Overlap — confirm teaching language and approve J4g5mwalOP8
+- Module 17: Voice AI Agents: Architecture, Turn-Taking, and Interruptions / Class 61: Barge-In, Buffer Clearing, Backchannels & Overlap — confirm teaching language and approve hMlLw1LeIK8
 - Module 17: Voice AI Agents: Architecture, Turn-Taking, and Interruptions / Class 62: Context Truncation, VAP & Turn Prediction — missing video.
 - Module 17: Voice AI Agents: Architecture, Turn-Taking, and Interruptions / Class 63: Full-Duplex GRPO Benchmarks & Voice Failure Modes — review teaching language, topic coverage and playlist quality.
 - Module 17: Voice AI Agents: Architecture, Turn-Taking, and Interruptions / Class 63: Full-Duplex GRPO Benchmarks & Voice Failure Modes — confirm teaching language and approve 4hRhhSTkjis
@@ -369,7 +372,8 @@ All courses require editorial review. The publication check recomputes the revis
 - Module 15: The 8-Step AI System Design Interview Framework & Real-World Case Studies / Class 41: The 8-Step AI System Design Interview Framework — review teaching language, topic coverage and playlist quality.
 - Module 15: The 8-Step AI System Design Interview Framework & Real-World Case Studies / Class 41: The 8-Step AI System Design Interview Framework — confirm teaching language and approve cr6p0n0N-VA
 - Module 15: The 8-Step AI System Design Interview Framework & Real-World Case Studies / Class 42: Real-World Case Studies — Claude Code, Cursor & 10k-Call Voice Agent + Top 12 Scenarios — review teaching language, topic coverage and playlist quality.
-- Module 15: The 8-Step AI System Design Interview Framework & Real-World Case Studies / Class 42: Real-World Case Studies — Claude Code, Cursor & 10k-Call Voice Agent + Top 12 Scenarios — confirm teaching language and approve l38XL9914fs
+- Module 15: The 8-Step AI System Design Interview Framework & Real-World Case Studies / Class 42: Real-World Case Studies — Claude Code, Cursor & 10k-Call Voice Agent + Top 12 Scenarios — confirm teaching language and approve 20pf1nnpXnM
+- Module 15: The 8-Step AI System Design Interview Framework & Real-World Case Studies / Class 42: Real-World Case Studies — Claude Code, Cursor & 10k-Call Voice Agent + Top 12 Scenarios — confirm teaching language and approve mPWZ5TL75IE
 - Module 15: The 8-Step AI System Design Interview Framework & Real-World Case Studies / Module 15 Final Mastery Quiz (90% Gate) — review the draft questions and confirm their educational accuracy.
 
 ### PL-ARA-101
@@ -503,7 +507,7 @@ All courses require editorial review. The publication check recomputes the revis
 - M08 (দিন ৫৩–৬০): MSA বনাম কথ্য উপভাষা সেতু / Day 56: উপসাগরীয় উচ্চ-ব্যবহৃত phrase — review teaching language, topic coverage and playlist quality.
 - M08 (দিন ৫৩–৬০): MSA বনাম কথ্য উপভাষা সেতু / Day 56: উপসাগরীয় উচ্চ-ব্যবহৃত phrase — confirm teaching language and approve ZVRVga4yX9U
 - M08 (দিন ৫৩–৬০): MSA বনাম কথ্য উপভাষা সেতু / Day 57: বিভিন্ন উপভাষার শ্রবণ — review teaching language, topic coverage and playlist quality.
-- M08 (দিন ৫৩–৬০): MSA বনাম কথ্য উপভাষা সেতু / Day 57: বিভিন্ন উপভাষার শ্রবণ — confirm teaching language and approve oZI0dzpYiuo
+- M08 (দিন ৫৩–৬০): MSA বনাম কথ্য উপভাষা সেতু / Day 57: বিভিন্ন উপভাষার শ্রবণ — confirm teaching language and approve 2vyWZA_0XlM
 - M08 (দিন ৫৩–৬০): MSA বনাম কথ্য উপভাষা সেতু / Day 58: কোড-সুইচিং ও ভাষার ধারা — missing video.
 - M08 (দিন ৫৩–৬০): MSA বনাম কথ্য উপভাষা সেতু / Day 59: উপভাষা বোঝাপড়ার অনুশীলন — missing video.
 - M08 (দিন ৫৩–৬০): MSA বনাম কথ্য উপভাষা সেতু / Day 60: উপভাষা সেতু রোলপ্লে — review teaching language, topic coverage and playlist quality.
@@ -538,7 +542,8 @@ All courses require editorial review. The publication check recomputes the revis
 - M10 (দিন ৬৮–৭৫): মতামত, বিতর্ক ও পেশাদার আরবি / Day 73: মিটিং ও কর্মক্ষেত্রের অনুরোধ — review teaching language, topic coverage and playlist quality.
 - M10 (দিন ৬৮–৭৫): মতামত, বিতর্ক ও পেশাদার আরবি / Day 73: মিটিং ও কর্মক্ষেত্রের অনুরোধ — confirm teaching language and approve bjHFtYuOCnk
 - M10 (দিন ৬৮–৭৫): মতামত, বিতর্ক ও পেশাদার আরবি / Day 74: সমস্যা সমাধান ও দরকষাকষি — review teaching language, topic coverage and playlist quality.
-- M10 (দিন ৬৮–৭৫): মতামত, বিতর্ক ও পেশাদার আরবি / Day 74: সমস্যা সমাধান ও দরকষাকষি — confirm teaching language and approve T2P9dFNnIYU
+- M10 (দিন ৬৮–৭৫): মতামত, বিতর্ক ও পেশাদার আরবি / Day 74: সমস্যা সমাধান ও দরকষাকষি — confirm teaching language and approve zqXY74NNeI0
+- M10 (দিন ৬৮–৭৫): মতামত, বিতর্ক ও পেশাদার আরবি / Day 74: সমস্যা সমাধান ও দরকষাকষি — confirm teaching language and approve cvCKG1BQPjg
 - M10 (দিন ৬৮–৭৫): মতামত, বিতর্ক ও পেশাদার আরবি / Day 75: মতামত ও পেশাদার রোলপ্লে — review teaching language, topic coverage and playlist quality.
 - M10 (দিন ৬৮–৭৫): মতামত, বিতর্ক ও পেশাদার আরবি / Day 75: মতামত ও পেশাদার রোলপ্লে — confirm teaching language and approve ztswLlpC9mQ
 - M10 (দিন ৬৮–৭৫): মতামত, বিতর্ক ও পেশাদার আরবি / Quiz 10: মতামত, বিতর্ক ও পেশাদার আরবি (৯০% গেট) — review the draft questions and confirm their educational accuracy.
@@ -595,7 +600,8 @@ All courses require editorial review. The publication check recomputes the revis
 - ETL/ELT Pipelines & Metric Architecture / Class 04: KPI Frameworks, Metric Trees & Semantic Layers — missing video.
 - ETL/ELT Pipelines & Metric Architecture / ETL/ELT Pipelines & Metric Architecture checkpoint — review the draft questions and confirm their educational accuracy.
 - Power BI: Power Query, Relationships & DAX / Class 05: Power Query M Transformations & BI Data Modeling — review teaching language, topic coverage and playlist quality.
-- Power BI: Power Query, Relationships & DAX / Class 05: Power Query M Transformations & BI Data Modeling — confirm teaching language and approve oXnLZyscX3o
+- Power BI: Power Query, Relationships & DAX / Class 05: Power Query M Transformations & BI Data Modeling — confirm teaching language and approve MMdcczmULrU
+- Power BI: Power Query, Relationships & DAX / Class 05: Power Query M Transformations & BI Data Modeling — confirm teaching language and approve -U-QF_HcHdw
 - Power BI: Power Query, Relationships & DAX / Class 06: DAX Measures, CALCULATE & Time Intelligence — review teaching language, topic coverage and playlist quality.
 - Power BI: Power Query, Relationships & DAX / Class 06: DAX Measures, CALCULATE & Time Intelligence — confirm teaching language and approve Luz-V3iquLQ
 - Power BI: Power Query, Relationships & DAX / Class 06: DAX Measures, CALCULATE & Time Intelligence — confirm teaching language and approve TU9YHfQbs6o
@@ -685,9 +691,10 @@ All courses require editorial review. The publication check recomputes the revis
 - M05 (দিন ৩১–৩৭): অ্যাসপেক্ট 了, 过 ও সময়কাল / Day 34: 了 বনাম 过 পার্থক্য — review teaching language, topic coverage and playlist quality.
 - M05 (দিন ৩১–৩৭): অ্যাসপেক্ট 了, 过 ও সময়কাল / Day 34: 了 বনাম 过 পার্থক্য — confirm teaching language and approve wK2tyrJEY4U
 - M05 (দিন ৩১–৩৭): অ্যাসপেক্ট 了, 过 ও সময়কাল / Day 35: সময়কাল প্রকাশ ও 多久 — review teaching language, topic coverage and playlist quality.
-- M05 (দিন ৩১–৩৭): অ্যাসপেক্ট 了, 过 ও সময়কাল / Day 35: সময়কাল প্রকাশ ও 多久 — confirm teaching language and approve kJ02U01TzmY
+- M05 (দিন ৩১–৩৭): অ্যাসপেক্ট 了, 过 ও সময়কাল / Day 35: সময়কাল প্রকাশ ও 多久 — confirm teaching language and approve dgRelCW6EYE
 - M05 (দিন ৩১–৩৭): অ্যাসপেক্ট 了, 过 ও সময়কাল / Day 36: অতীত অভিজ্ঞতা নিয়ে কথা বলা — review teaching language, topic coverage and playlist quality.
-- M05 (দিন ৩১–৩৭): অ্যাসপেক্ট 了, 过 ও সময়কাল / Day 36: অতীত অভিজ্ঞতা নিয়ে কথা বলা — confirm teaching language and approve n-BJBOUw88U
+- M05 (দিন ৩১–৩৭): অ্যাসপেক্ট 了, 过 ও সময়কাল / Day 36: অতীত অভিজ্ঞতা নিয়ে কথা বলা — confirm teaching language and approve KPZWYPN2pd8
+- M05 (দিন ৩১–৩৭): অ্যাসপেক্ট 了, 过 ও সময়কাল / Day 36: অতীত অভিজ্ঞতা নিয়ে কথা বলা — confirm teaching language and approve ynjZYTK28HI
 - M05 (দিন ৩১–৩৭): অ্যাসপেক্ট 了, 过 ও সময়কাল / Day 37: অ্যাসপেক্ট পার্টিকেল সাবলীলতা ড্রিল — review teaching language, topic coverage and playlist quality.
 - M05 (দিন ৩১–৩৭): অ্যাসপেক্ট 了, 过 ও সময়কাল / Day 37: অ্যাসপেক্ট পার্টিকেল সাবলীলতা ড্রিল — confirm teaching language and approve tY-ApsBmGxU
 - M05 (দিন ৩১–৩৭): অ্যাসপেক্ট 了, 过 ও সময়কাল / Quiz 05: অ্যাসপেক্ট 了, 过 ও সময়কাল (৯০% গেট) — review the draft questions and confirm their educational accuracy.
@@ -696,7 +703,7 @@ All courses require editorial review. The publication check recomputes the revis
 - M06 (দিন ৩৮–৪৫): 的 মডিফায়ার, বর্ণনা ও ডাক্তার দেখানো / Day 39: মানুষের চেহারা ও ব্যক্তিত্ব বর্ণনা — review teaching language, topic coverage and playlist quality.
 - M06 (দিন ৩৮–৪৫): 的 মডিফায়ার, বর্ণনা ও ডাক্তার দেখানো / Day 39: মানুষের চেহারা ও ব্যক্তিত্ব বর্ণনা — confirm teaching language and approve AWV7_-wZ3EY
 - M06 (দিন ৩৮–৪৫): 的 মডিফায়ার, বর্ণনা ও ডাক্তার দেখানো / Day 40: স্থান ও বস্তুর বর্ণনা — review teaching language, topic coverage and playlist quality.
-- M06 (দিন ৩৮–৪৫): 的 মডিফায়ার, বর্ণনা ও ডাক্তার দেখানো / Day 40: স্থান ও বস্তুর বর্ণনা — confirm teaching language and approve XAeEErUCojk
+- M06 (দিন ৩৮–৪৫): 的 মডিফায়ার, বর্ণনা ও ডাক্তার দেখানো / Day 40: স্থান ও বস্তুর বর্ণনা — confirm teaching language and approve w3oZ2rJ7Qa0
 - M06 (দিন ৩৮–৪৫): 的 মডিফায়ার, বর্ণনা ও ডাক্তার দেখানো / Day 41: ডাক্তার ও ফার্মেসি ভিজিটের বাক্য — review teaching language, topic coverage and playlist quality.
 - M06 (দিন ৩৮–৪৫): 的 মডিফায়ার, বর্ণনা ও ডাক্তার দেখানো / Day 41: ডাক্তার ও ফার্মেসি ভিজিটের বাক্য — confirm teaching language and approve Eb14AfOBpXs
 - M06 (দিন ৩৮–৪৫): 的 মডিফায়ার, বর্ণনা ও ডাক্তার দেখানো / Day 42: স্বাস্থ্য উপসর্গ ও পরামর্শ — review teaching language, topic coverage and playlist quality.
@@ -747,7 +754,7 @@ All courses require editorial review. The publication check recomputes the revis
 - M09 (দিন ৬১–৬৭): 把, 被 ও ধারাবাহিক সংযোগ শব্দ / Day 65: ধারাবাহিক সংযোগ 先/然后/再/最后 — review teaching language, topic coverage and playlist quality.
 - M09 (দিন ৬১–৬৭): 把, 被 ও ধারাবাহিক সংযোগ শব্দ / Day 65: ধারাবাহিক সংযোগ 先/然后/再/最后 — confirm teaching language and approve Y08MYLjZ2cQ
 - M09 (দিন ৬১–৬৭): 把, 被 ও ধারাবাহিক সংযোগ শব্দ / Day 66: গল্পের ধারাক্রম অনুশীলন — review teaching language, topic coverage and playlist quality.
-- M09 (দিন ৬১–৬৭): 把, 被 ও ধারাবাহিক সংযোগ শব্দ / Day 66: গল্পের ধারাক্রম অনুশীলন — confirm teaching language and approve d35hu3VikCE
+- M09 (দিন ৬১–৬৭): 把, 被 ও ধারাবাহিক সংযোগ শব্দ / Day 66: গল্পের ধারাক্রম অনুশীলন — confirm teaching language and approve V6sHY25CAqg
 - M09 (দিন ৬১–৬৭): 把, 被 ও ধারাবাহিক সংযোগ শব্দ / Day 67: 把/被 রূপান্তর ড্রিল — missing video.
 - M09 (দিন ৬১–৬৭): 把, 被 ও ধারাবাহিক সংযোগ শব্দ / Quiz 09: 把, 被 ও ধারাবাহিক সংযোগ শব্দ (৯০% গেট) — review the draft questions and confirm their educational accuracy.
 - M10 (দিন ৬৮–৭৫): কর্মক্ষেত্র/বিশ্ববিদ্যালয়ের পিচ ও আনুষ্ঠানিক বার্তা / Day 68: কর্মক্ষেত্রে মান্দারিন সেলফ-পিচ — review teaching language, topic coverage and playlist quality.
@@ -781,7 +788,8 @@ All courses require editorial review. The publication check recomputes the revis
 - M11 (দিন ৭৬–৮২): ভ্লগ, সংবাদ, চেংইউ ও কথ্য ফিলার / Day 82: শ্রবণ ও বাগধারার সারসংক্ষেপ শোকেস — confirm teaching language and approve gPPv1FhIOQI
 - M11 (দিন ৭৬–৮২): ভ্লগ, সংবাদ, চেংইউ ও কথ্য ফিলার / Quiz 11: ভ্লগ, সংবাদ, চেংইউ ও কথ্য ফিলার (৯০% গেট) — review the draft questions and confirm their educational accuracy.
 - M12 (দিন ৮৩–৯০): অক্ষর সমন্বয়, তাৎক্ষণিক প্রশ্নোত্তর ও ক্যাপস্টোন / Day 83: ৮০০+ সক্রিয় অক্ষর সমন্বয় — review teaching language, topic coverage and playlist quality.
-- M12 (দিন ৮৩–৯০): অক্ষর সমন্বয়, তাৎক্ষণিক প্রশ্নোত্তর ও ক্যাপস্টোন / Day 83: ৮০০+ সক্রিয় অক্ষর সমন্বয় — confirm teaching language and approve UGVWA9yWvPU
+- M12 (দিন ৮৩–৯০): অক্ষর সমন্বয়, তাৎক্ষণিক প্রশ্নোত্তর ও ক্যাপস্টোন / Day 83: ৮০০+ সক্রিয় অক্ষর সমন্বয় — confirm teaching language and approve Lk-B-x4Z_J0
+- M12 (দিন ৮৩–৯০): অক্ষর সমন্বয়, তাৎক্ষণিক প্রশ্নোত্তর ও ক্যাপস্টোন / Day 83: ৮০০+ সক্রিয় অক্ষর সমন্বয় — confirm teaching language and approve NryURgnLdlw
 - M12 (দিন ৮৩–৯০): অক্ষর সমন্বয়, তাৎক্ষণিক প্রশ্নোত্তর ও ক্যাপস্টোন / Day 84: শব্দ গঠন ও পড়ার সাবলীলতা — review teaching language, topic coverage and playlist quality.
 - M12 (দিন ৮৩–৯০): অক্ষর সমন্বয়, তাৎক্ষণিক প্রশ্নোত্তর ও ক্যাপস্টোন / Day 84: শব্দ গঠন ও পড়ার সাবলীলতা — confirm teaching language and approve QREKgULCDxw
 - M12 (দিন ৮৩–৯০): অক্ষর সমন্বয়, তাৎক্ষণিক প্রশ্নোত্তর ও ক্যাপস্টোন / Day 85: তাৎক্ষণিক প্রশ্নোত্তর ড্রিল — review teaching language, topic coverage and playlist quality.
@@ -818,7 +826,8 @@ All courses require editorial review. The publication check recomputes the revis
 - Introduction to Data Structures / Week 01: Complexity, Vector & Binary Search — review teaching language, topic coverage and playlist quality.
 - Introduction to Data Structures / Week 01: Complexity, Vector & Binary Search — confirm teaching language and approve 4iT-GhvSKzc
 - Introduction to Data Structures / Week 02: Singly Linked List — review teaching language, topic coverage and playlist quality.
-- Introduction to Data Structures / Week 02: Singly Linked List — confirm teaching language and approve -1E8ZMS0gSs
+- Introduction to Data Structures / Week 02: Singly Linked List — confirm teaching language and approve Nq7ok-OyEpg
+- Introduction to Data Structures / Week 02: Singly Linked List — confirm teaching language and approve VaECK03Dz-g
 - Introduction to Data Structures / Week 03: STL List, Linked List Problem Solving & Midterm — review teaching language, topic coverage and playlist quality.
 - Introduction to Data Structures / Week 03: STL List, Linked List Problem Solving & Midterm — confirm teaching language and approve GsY6y0iPaHw
 - Introduction to Data Structures / Data Structures Midterm Quiz — review the draft questions and confirm their educational accuracy.
@@ -853,7 +862,7 @@ All courses require editorial review. The publication check recomputes the revis
 - Cyber Basics, Law and Lab Setup / Class 01: Threats, Roles and Law — missing video.
 - Cyber Basics, Law and Lab Setup / Class 02: Lab Setup and AI Basics — review teaching language, topic coverage and playlist quality.
 - Cyber Basics, Law and Lab Setup / Class 02: Lab Setup and AI Basics — confirm teaching language and approve OxPVEaTlbJU
-- Cyber Basics, Law and Lab Setup / Class 02: Lab Setup and AI Basics — confirm teaching language and approve LyfG7SGRiZA
+- Cyber Basics, Law and Lab Setup / Class 02: Lab Setup and AI Basics — confirm teaching language and approve JXkgiQ-ts28
 - Cyber Basics, Law and Lab Setup / Cyber Basics, Law and Lab Setup checkpoint — review the draft questions and confirm their educational accuracy.
 - Linux and Networking / Class 03: Linux Basics — review teaching language, topic coverage and playlist quality.
 - Linux and Networking / Class 03: Linux Basics — confirm teaching language and approve p9lCbFq8IPo
@@ -1150,7 +1159,7 @@ All courses require editorial review. The publication check recomputes the revis
 - Module 07 (Days 46–52): Presentations, Interviews & Spontaneous Q&A / Day 51: Spontaneous Q&A & Thinking on Your Feet — missing video.
 - Module 07 (Days 46–52): Presentations, Interviews & Spontaneous Q&A / Day 52: Presentation + Interview Simulation — review teaching language, topic coverage and playlist quality.
 - Module 07 (Days 46–52): Presentations, Interviews & Spontaneous Q&A / Day 52: Presentation + Interview Simulation — confirm teaching language and approve 0zW5trYrgvc
-- Module 07 (Days 46–52): Presentations, Interviews & Spontaneous Q&A / Day 52: Presentation + Interview Simulation — confirm teaching language and approve XJCxXcKGBg0
+- Module 07 (Days 46–52): Presentations, Interviews & Spontaneous Q&A / Day 52: Presentation + Interview Simulation — confirm teaching language and approve srw4r3htm4U
 - Module 07 (Days 46–52): Presentations, Interviews & Spontaneous Q&A / Module 07 Quiz: Presentations, Interviews & Spontaneous Q&A (90% Gate) — review the draft questions and confirm their educational accuracy.
 - Module 08 (Days 53–60): All-Round Natural Fluency Mastery & Graduation Capstone / Day 53: Advanced Vocabulary & Precision — review teaching language, topic coverage and playlist quality.
 - Module 08 (Days 53–60): All-Round Natural Fluency Mastery & Graduation Capstone / Day 53: Advanced Vocabulary & Precision — confirm teaching language and approve tNCsgQLc8dM
@@ -1424,7 +1433,7 @@ All courses require editorial review. The publication check recomputes the revis
 - Business Automation & AI Applications / Module 05 Quiz: Business Automation & AI Applications — review the draft questions and confirm their educational accuracy.
 - Deployment, Security, Evals & Career Finale / Class 21: Self-Hosting, Docker & Production Config — review teaching language, topic coverage and playlist quality.
 - Deployment, Security, Evals & Career Finale / Class 21: Self-Hosting, Docker & Production Config — confirm teaching language and approve nLtXtjSojzE
-- Deployment, Security, Evals & Career Finale / Class 21: Self-Hosting, Docker & Production Config — confirm teaching language and approve _1kruWn5s3c
+- Deployment, Security, Evals & Career Finale / Class 21: Self-Hosting, Docker & Production Config — confirm teaching language and approve QGVm-B4ePmU
 - Deployment, Security, Evals & Career Finale / Class 22: Security, Guardrails & Prompt Defense — review teaching language, topic coverage and playlist quality.
 - Deployment, Security, Evals & Career Finale / Class 22: Security, Guardrails & Prompt Defense — confirm teaching language and approve qvrbwZ3V4-o
 - Deployment, Security, Evals & Career Finale / Class 22: Security, Guardrails & Prompt Defense — confirm teaching language and approve BtZ3nAk03m8
@@ -1445,8 +1454,8 @@ All courses require editorial review. The publication check recomputes the revis
 - Usability Testing & Product Metrics / Class 03: Usability Testing & Qualitative Validation — confirm teaching language and approve ZFl_4vsXCOQ
 - Usability Testing & Product Metrics / Class 03: Usability Testing & Qualitative Validation — confirm teaching language and approve r3j_dwMbLo0
 - Usability Testing & Product Metrics / Class 04: Core Product Metrics, Funnels & Activation — review teaching language, topic coverage and playlist quality.
-- Usability Testing & Product Metrics / Class 04: Core Product Metrics, Funnels & Activation — confirm teaching language and approve 5qCxJTUSEqM
-- Usability Testing & Product Metrics / Class 04: Core Product Metrics, Funnels & Activation — confirm teaching language and approve z7B-n43enhE
+- Usability Testing & Product Metrics / Class 04: Core Product Metrics, Funnels & Activation — confirm teaching language and approve CYaSxvkW8K0
+- Usability Testing & Product Metrics / Class 04: Core Product Metrics, Funnels & Activation — confirm teaching language and approve N-Igkw7__z0
 - Usability Testing & Product Metrics / Usability Testing & Product Metrics checkpoint — review the draft questions and confirm their educational accuracy.
 - Product Strategy, PRDs & Prioritization / Class 05: PRDs, Product Specs & Outcome-Driven Roadmapping — missing video.
 - Product Strategy, PRDs & Prioritization / Class 06: Prioritization Frameworks — RICE, Kano & Opportunity Sizing — review teaching language, topic coverage and playlist quality.
@@ -1472,7 +1481,7 @@ All courses require editorial review. The publication check recomputes the revis
 - Design Systems, Prototyping, WCAG & Handoff / Class 12: Interactive Prototyping, Accessibility (WCAG) & Dev Handoff — confirm teaching language and approve fv62IfCYqNw
 - Design Systems, Prototyping, WCAG & Handoff / Design Systems, Prototyping, WCAG & Handoff checkpoint — review the draft questions and confirm their educational accuracy.
 - Product Launch Capstone & Career Readiness / Class 13: Cross-Functional Product Delivery, Critique & Launch Reviews — review teaching language, topic coverage and playlist quality.
-- Product Launch Capstone & Career Readiness / Class 13: Cross-Functional Product Delivery, Critique & Launch Reviews — confirm teaching language and approve 45aubDooFys
+- Product Launch Capstone & Career Readiness / Class 13: Cross-Functional Product Delivery, Critique & Launch Reviews — confirm teaching language and approve 9twT2-yP3xk
 - Product Launch Capstone & Career Readiness / Class 13: Cross-Functional Product Delivery, Critique & Launch Reviews — confirm teaching language and approve 0-r5LeY2Uiw
 - Product Launch Capstone & Career Readiness / Product Launch Capstone & Career Readiness checkpoint — review the draft questions and confirm their educational accuracy.
 
@@ -1513,7 +1522,8 @@ All courses require editorial review. The publication check recomputes the revis
 - M03 (দিন ১৬–২২): বর্তমান অসমাপ্ত কাল -iyor ও দৈনন্দিন রুটিন / Day 16: -iyor বর্তমান অসমাপ্ত কাল গঠন ও স্বরসঙ্গতি — review teaching language, topic coverage and playlist quality.
 - M03 (দিন ১৬–২২): বর্তমান অসমাপ্ত কাল -iyor ও দৈনন্দিন রুটিন / Day 16: -iyor বর্তমান অসমাপ্ত কাল গঠন ও স্বরসঙ্গতি — confirm teaching language and approve X7QH13ocRLE
 - M03 (দিন ১৬–২২): বর্তমান অসমাপ্ত কাল -iyor ও দৈনন্দিন রুটিন / Day 17: -iyor-এর সাথে ব্যক্তিগত প্রত্যয় — review teaching language, topic coverage and playlist quality.
-- M03 (দিন ১৬–২২): বর্তমান অসমাপ্ত কাল -iyor ও দৈনন্দিন রুটিন / Day 17: -iyor-এর সাথে ব্যক্তিগত প্রত্যয় — confirm teaching language and approve pSqgh5BSYDQ
+- M03 (দিন ১৬–২২): বর্তমান অসমাপ্ত কাল -iyor ও দৈনন্দিন রুটিন / Day 17: -iyor-এর সাথে ব্যক্তিগত প্রত্যয় — confirm teaching language and approve r-2osByMQGg
+- M03 (দিন ১৬–২২): বর্তমান অসমাপ্ত কাল -iyor ও দৈনন্দিন রুটিন / Day 17: -iyor-এর সাথে ব্যক্তিগত প্রত্যয় — confirm teaching language and approve dLDAJha5BRg
 - M03 (দিন ১৬–২২): বর্তমান অসমাপ্ত কাল -iyor ও দৈনন্দিন রুটিন / Day 18: নেতিবাচক রূপ -mıyor/-miyor — review teaching language, topic coverage and playlist quality.
 - M03 (দিন ১৬–২২): বর্তমান অসমাপ্ত কাল -iyor ও দৈনন্দিন রুটিন / Day 18: নেতিবাচক রূপ -mıyor/-miyor — confirm teaching language and approve bq-16zTR--I
 - M03 (দিন ১৬–২২): বর্তমান অসমাপ্ত কাল -iyor ও দৈনন্দিন রুটিন / Day 19: প্রশ্নবোধক mi ও বাক্যের শব্দক্রম — review teaching language, topic coverage and playlist quality.

@@ -61,7 +61,7 @@ async function main() {
         draftIds.add(v.id);
         const source = v.metadata?.reference;
         const reference = discoveryLabel(v.metadata?.discovery) ?? (typeof source === "string" && /^https:\/\/(cs50\.harvard\.edu|karpathy\.ai)\//.test(source)
-          ? "[Syllabus]("+source+")" : course.code==="PL-DEMO-101" ? "Catalog" : "YouTube search");
+          ? "[Syllabus]("+source+")" : course.code==="PL-DEMO-101" ? "Catalog" : v.metadata?.rationale && !source ? "Topic review" : "YouTube search");
         if (reference.startsWith("[Syllabus]")) manual++;
         const start = Number(v.metadata?.startSeconds ?? 0), end = Number(v.metadata?.endSeconds ?? v.duration);
         const why = typeof v.metadata?.rationale === "string" ? safe(v.metadata.rationale) :
