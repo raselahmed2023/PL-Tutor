@@ -126,7 +126,7 @@ async function main() {
       }
       const request = requestFor(lesson);
       const playlists = pools[course.slug] ?? [];
-      const fingerprint = curriculumRevision({ version: options.retryReview ? 6 : 4, request, playlists, providers: options.enabled,
+      const fingerprint = curriculumRevision({ version: options.retryReview ? 7 : 5, request, playlists, providers: options.enabled,
         search: options.allowSearch, web: discovery.stats.webConfigured, roadmap: roadmap.configured, held: s?.held });
       if (!options.retry && (options.retryReview ? s?.reviewPass : s?.waterfall) === fingerprint) { totals.resumedPast++; continue; }
       if (totals.attempted >= options.limit) break;

@@ -138,60 +138,121 @@ export interface Episode { playlistId: string; position: number }
 const weak = new Set(("english bangla bengali hindi arabic chinese mandarin turkish আরবি আরবী তুর্কি চীনা চাইনিজ মান্দারিন " +
   "ai ml data system engineering advanced beginner new first project build tool code problem part episode chapter example " +
   "tutorial complete speaking natural common everyday simple introduction training technique overview feedback review " +
-  "habit daily practice basic session fundamental concept real world model way day series week trade off tradeoff সক্রিয় ক্লাস পর্ব").split(" "));
+  "habit daily practice basic session fundamental concept real world model way day series week trade off tradeoff সক্রিয় ক্লাস পর্ব").split(" "));
 
 function terms(value: string) {
   return topicWords(value.normalize("NFKC").replace(/\b([a-z]{3,})ies\b/gi, "$1y")
-    .replace(/(?:হরফ|বর্ণমালা|অক্ষর)(?:ের|গুলোর|গুলো)?/g, " alphabet ")
-    .replace(/হ[ার]র?[কা]ত|হারাকাত|হরকত|হারকাত|harakaat/gi, " harakat ")
-    .replace(/তান(?:وين|উইন|ভীন|বীন)|tanwiin|tanwin/gi, " tanween ")
-    .replace(/সু[ক্]+ুন|সাকিন|sukun/gi, " sukoon ").replace(/শাদ্দা[হ্]*|shadda\b/gi, " shaddah ")
-    .replace(/তাশদীদ|তাসদীদ|shiddah/gi, " shaddah ")
-    .replace(/মাখ[া]?র[াি]জ|makhraj/gi, " makharij ")
-    .replace(/\balfabe\b/gi, " alphabet ")
-    .replace(/পিনয়িন|পিনইন|পিনিয়িন|ফ্নিন/g, " pinyin ").replace(/স্বরসঙ্গতি|স্বরধ্বনি|ünlü uyumu/gi, " vowel harmony ")
-    .replace(/টোন|স্বরভঙ্গি/g, " tone ")
-    .replace(/সংখ্যা|গণনা|নাম্বর/g, " numbers counting ")
-    .replace(/পরিবার|আত্মীয়/g, " family ")
-    .replace(/অভিবাদন|পরিচয়|পরিচিতি|tanıştırma/gi, " greetings introductions ")
-    .replace(/সময়|সময়|\bsaat\b/gi, " time ")
-    .replace(/ভবিষ্যৎ|gelecek/gi, " future tense ")
-    .replace(/অতীত|মাদি|মাজি|geçmiş/gi, " past tense ")
-    .replace(/বর্তমান|মুদারে|şimdiki/gi, " present tense ")
-    .replace(/খাবার|খাওয়া|চা/g, " food tea ")
-    .replace(/বাজার|মার্কেট|কেনাকাটা|দাম/g, " market shopping price ")
-    .replace(/দিকনির্দেশ|দিক\b/g, " directions ")
-    .replace(/ব্যাকরণ|গ্রামার|dil bilgisi/gi, " grammar ")
-    .replace(/সর্বনাম|দমির/g, " pronouns ")
-    .replace(/প্রত্যয়/g, " suffix ")
-    .replace(/শব্দার্থ|শব্দাবলী|ব্যবহার|kelimeler/gi, " vocabulary words ")
-    .replace(/কথোপকথন|আলাপ|কথা বলা/g, " conversation speaking ")
-    .replace(/হানজি/g, " hanzi ").replace(/র‍্যাডিক্যাল/g, " radicals ")
     .replace(/\b(?:letter|letters|alphabets)\b/gi, "alphabet")
     .replace(/\bGNNs?\b/gi, "graph neural network").replace(/\bXAI\b/gi, "explainable AI")
     .replace(/\bRoPE\b/g, "rotary position embedding").replace(/\bFFNs?\b/g, "feed forward network")
   ).filter(t => !weak.has(t) && !/^[\p{N}]+$/u.test(t) && t.length > 1);
 }
 
-function parseNumber(text: string): number | null {
-  const normalized = text.replace(/[০-৯]/g, d => String("০১২৩৪৫৬৭৮৯".indexOf(d)));
-  const m = /(?:day|lesson|class|episode|part|unit|পর্ব|ক্লাস|অধ্যায়)\s*[:-]?\s*(\d{1,3})/i.exec(normalized);
-  return m ? Number(m[1]) : null;
+/** Words that many language lessons and videos share. They never carry a match on their own. */
+const general = new Set(topicWords("tense verb noun word vocabulary sentence phrase expression conversation dialogue roleplay question answer " +
+  "listening comprehension reading writing pronunciation grammar form pattern structure construction formation meaning drill final " +
+  "asking giving making telling talking describing expressing using taking discussing polite formal personal professional versus " +
+  "modern standard spoken native short long different special two four both order fluency spontaneous rapid without term speech " +
+  "change state courtesy definite object calendar grammatical oral name activity work study " +
+  "iii vii viii professor tou graduation"));
+/** Words that name a topic only when the lesson has no narrower one: "ablative case" is not taught by "the locative case". */
+const wide = new Set(topicWords("alphabet character vowel case suffix dialect"));
+/** Taught words that language-topics.json spells in Latin letters. The Turkish ones already stand in the lesson titles. */
+const romanized = new Set(("fi min ila ala madi mudari la lam lan sa sawfa amr fa ayn zh ch sh shi you zai ge ben bei shenme shei zenme ma ne " +
+  "shang xia li wai le guo duojiu de wan dao hao jian lai qu bu hui neng keyi bi meiyou yiyang buru yinwei suoyi danshi ba xian ranhou zuihou").split(" "));
+
+/**
+ * Lesson concepts and the Bangla, Turkish or transliterated words for them. Bangla only counts through this table, so endings
+ * and everyday words such as "এর" or "বলা" cannot link a lesson to a video. A stem has to start a word: চা (tea) is not found
+ * inside চাইনিজ (Chinese). Narrow concepts come before the wider ones they contain.
+ */
+const languageConcepts = ([
+  ["without (?:harakat |short )?(?:vowels?|harakat)|হরকত(?: ছাড়া|বিহীন)|unvowell?ed", "unvowelled"],
+  // "With pinyin" and "pinyin & hanzi" describe the subtitles.
+  ["with pinyin|pinyin ?(?:&|and|\\+|,|/) ?hanzi|hanzi ?(?:&|and|\\+|,|/) ?pinyin", ""],
+  ["(?:চীনা|চাইনিজ|চায়নিজ|chinese) (?:অক্ষর|বর্ণমালা|characters?(?: famil(?:y|ies))?)", "hanzi character"], ["লেখার (?:কৌশল|নিয়ম)|হাতের লেখা", "handwriting"],
+  // "Arabic Letter |" is the name of a series, whatever the episode teaches.
+  ["হরফ|বর্ণমালা|অক্ষর|letters?(?!\\s*\\|)|alphabets?|alfabe", "alphabet"],
+  ["root family", "root"], ["সূর্য|শামসি", "sun"], ["চন্দ্র|কামারি|ক্বামারি", "moon"],
+  ["হ[ার]র?[কা]ত|হারাকাত|হরকত|হারকাত|harakaat", "harakat"],
+  // One video on any of these marks teaches part of the lesson "tanween, sukoon and shaddah".
+  ["তান(?:وين|উইন|ভীন|বীন)|tanwiin|tanwin|tanween", "tanween diacritic"],
+  ["সু[ক্]+ুন|(?<!(?:নুন|নূন|মীম) )[সছ]াকিন|জযম|sukun|sukoon", "sukoon diacritic"],
+  ["শাদ্দা|তাশদীদ|তাসদীদ|shadda|shaddah|shiddah", "shaddah diacritic"],
+  // Lessons on the articulation points start with the throat.
+  ["মাখ[া]?র[াি]জ|makhraj|makharij", "makharij throat"], ["হলকি|গলা", "throat"], ["ইস্তে[‘’']?আলা", "emphatic"],
+  ["পিনয়িন|পিনইন|পিনিয়িন|ফ্নিন", "pinyin"], ["হানজি", "hanzi"], ["র‍্যাডিক্যাল", "radical"],
+  ["স্বরসঙ্গতি|ünlü uyumu", "vowel harmony"], ["স্বরধ্বনি|স্বরবর্ণ", "vowel"], ["ব্যঞ্জন", "consonant"],
+  ["টোন|স্বরভঙ্গি", "tone"], ["উচ্চারণ", "pronunciation"],
+  ["সংখ্যা|গ[ণন]না|শতকিয়া|নাম্ব[াে]?র", "numbers counting"], ["[১1][০0]{2,}(?!\\p{N})|শতক", "hundred"],
+  ["presenting numbers", "presenting"], ["(?:classifiers and )?counting objects|measure words?|classifiers?|মেজার ওয়ার্ড", "classifier measure"],
+  ["সপ্তাহের (?:সাত )?দিন|days of (?:the )?week|weekdays?", "weekday"],
+  // "চলার সময়" (while walking) and "অবসর সময়" (leisure) are not about telling the time.
+  ["(?<!র )সময়(?!ের গুরুত্ব)|saat(?!\\p{L})", "time"], ["তারিখ|দিন,? মাস|days? (?:&|and) months?", "date"], ["past time expressions|আজ,? কাল|adverbs of .*time", "timeword"], ["time expressions", "time timeword"],
+  ["পরিবার|আত্মীয়", "family"], ["বন্ধু", "friend"], ["অভিবাদন|সম্ভাষণ|কেমন আছ|অবস্থা জিজ্ঞ|সৌজন্য", "greeting"],
+  // "কালেমার পরিচয়" introduces a topic, not a person.
+  ["(?:নিজের|ভাষায়) পরিচয়|পরিচয় (?:দি|দে|কর|কি|কী|জি|পর্ব)|পরিচিত হ|introductions|introduc(?:e|ing) (?:your|my)self|self[- ]introduction|(?:what(?:['’]?s| is) your|my) name|tanıştırma", "selfintro"],
+  ["সাধারণ বর্তমান|geniş zaman|simple present", "aorist tense"],
+  ["ঘটমান বর্তমান|চলমান বর্তমান|বর্তমান অসমাপ্ত|ne yapıyorsun|şimdiki zaman|present (?:continuous|progressive)", "continuous tense"],
+  ["ভবিষ(?:্যৎ|ৎ)|gelecek", "future tense"],
+  ["(?:reported|indirect)(?: \\(indirect\\))? speech", "quoting"],
+  ["(?:reported|indirect) past|অপ্রত্যক্ষ অতীত|(?:belirsiz|duyulan) geçmiş", "reported hearsay"],
+  ["ক্রিয়ার কাল", "aspect tense"], ["অতীত|মা[দজয]ি|geçmiş", "past tense"],
+  ["বর্তমান|মু[দজ]ারে|মোজারে|মুদারি", "present tense"],
+  ["নেতিবাচক|না[ -]?বোধক|নিষেধমূলক|negati(?:ve|on)s?", "negation"],
+  ["আদেশ|অনুজ্ঞা|আমর(?!\\p{L})", "imperative command"],
+  ["প্রশ্নোত্তর", "question answer"], ["প্রশ্ন(?:বোধক )?শব্দ|question words?|[\"“]?wh[\"”]? questions?", "interrogative"], ["প্রশ্ন", "question"],
+  ["ক্রিয়া", "verb"], ["রূপান্তর|স[িী]গাহ", "conjugation"], ["উদ্ভূত|উদ্ভাবিত", "derived"],
+  ["demonstrative pronouns?", "demonstrative"], ["সংযুক্ত সর্বনাম|(?:দমিরে )?মুত্তাসিল", "attached pronoun"], ["সর্বনাম|দমির", "pronoun"], ["ইশারা|নির্দেশক", "demonstrative"], ["অধিকার|মুদাফ|ইদাফা", "possessive"],
+  ["(?:পুরুষবাচক|স্ত্রীবাচক) বহুবচন", "plural"], ["পুরুষবাচক|পুংলিঙ্গ|মু[যজ]াক্কার", "masculine gender"], ["স্ত্রীবাচক|স্ত্রীলিঙ্গ|মু(?:য়া|আ)ন্না[সছ]", "feminine gender"], ["লিঙ্গ", "gender"], ["plural number", "plural"], ["বচন|number in arabic grammar", "singular dual plural"], ["একবচন", "singular"], ["দ্বিবচন", "dual"], ["বহুবচন", "plural"],
+  ["প্রত্যয়|suffixes", "suffix"], ["কারক বিভক্তি|hal[iı]? ekleri|case suffixes|noun cases", "locative ablative dative accusative genitive case"], ["কারক", "case"], ["অব্যয়", "preposition"],
+  ["direction(?:al)? complements?", "directional complement"],
+  ["রেস্টুরেন্ট|রেস্তোরাঁ|ক্যাফে|restaurants?|cafes?|cafés?", "cafe food"], ["খাবার|খাওয়া", "food"], ["চা(?:য়ের)?(?![\\p{L}\\p{M}])", "tea"],
+  ["বাজার|মার্কেট|দোকান|কেনাকাটা|জিনিস কেনা|souk", "market shopping"], ["দরকষাকষি|দর-?দাম|দাম-?দর", "bargaining price"], ["দাম", "price"],
+  ["দিকনির্দেশ|দিক(?![\\p{L}\\p{M}])", "direction"], ["ট্যাক্সি", "taxi"],
+  ["ভ্রমণ", "travel"], ["হোটেল", "hotel"], ["এয়ারপোর্ট|বিমানবন্দর", "airport"],
+  ["ডাক্তার|চিকিৎসা|হাসপাতাল", "doctor"], ["কর্মক্ষেত্র|অফিস(?!া)", "workplace business"], ["রুটিন", "routine"],
+  ["মতামত", "opinion"], ["বাগধারা", "idiom"], ["প্রবাদ", "proverb"], ["সমস্যা|problems?", "trouble"],
+  ["সংবাদ|খবর|news|haber(?:ler)?(?!\\p{L})", "newscast"],
+  ["তুলনা|চেয়ে|compar(?:e|ing|isons?)(?!\\p{L})", "comparison"],
+  ["ব্যাকরণ|গ্রামার|dil bilgisi", "grammar"], ["শব্দার্থ|শব্দাবলী|kelimeler", "vocabulary word"], ["বাক্যে?র গঠন", "sentence pattern"],
+  ["আঞ্চলিক|আন্চলিক", "gulf"], ["লোকাল আরবি|local arabic|কথ্য", "colloquial"],
+  ["কথোপকথন|আলাপ|কথা বলা", "conversation"],
+] as const).map(([stems, words]) =>
+  [new RegExp("(?<![\\p{L}\\p{M}])(?:" + stems.normalize("NFKC") + ")[\\p{L}\\p{M}]*", "giu"), " " + words + " "] as const);
+
+/** A course reads the same few hundred titles and descriptions for every lesson. */
+const readings = new Map<string, string[]>();
+function languageTerms(value: string) {
+  const known = readings.get(value);
+  if (known) return known;
+  const text = languageConcepts.reduce((result, [stem, words]) => result.replace(stem, words),
+    value.normalize("NFD").replace(/[\u0300\u0301\u0304\u030C]/g, "").normalize("NFKC").replace(/\b([a-z]{3,})ies\b/gi, "$1y"));
+  const words = topicWords(text).filter(t => !weak.has(t) && !/^\p{N}+$|\p{Script=Bengali}/u.test(t) && (t.length > 1 || /\p{Script=Han}/u.test(t)));
+  readings.set(value, words);
+  return words;
+}
+interface Topic { words: string[]; taught?: boolean }
+/** Two ways to recognize a lesson: its concept ("negation") or the words it teaches ("la ma lam lan", 把, -iyor). */
+function languageTopic(value: string): Topic[] {
+  const text = value.split(" — ")[0];
+  const named = new Set(languageTerms(text.replace(/\p{Script=Bengali}+/gu, " ")));
+  const gloss = languageTerms(translation(text) || text);
+  const taught = (word: string) => named.has(word) || romanized.has(word);
+  return [{ words: gloss.filter(word => !taught(word)) }, { words: [...new Set([...gloss.filter(taught), ...named])], taught: true }]
+    .filter(({ words }) => words.length);
 }
 
 const count = (words: string[], text: Set<string>) => words.filter(word => text.has(word)).length;
-function variants(text: string, bilingual: boolean) {
-  const clean = text.split(" — ")[0];
-  return [terms(clean), ...(bilingual ? [terms(translation(clean))] : [])].filter(v => v.length);
-}
 
 export function reviewPass(request: ClassSourcingRequest, episodes: Map<string, Episode>, audio?: "bn" | "en"): ReviewPass {
   const title = lessonTitle(request.title);
   const langCourse = languageSubject(request);
-  const focus = variants(title, !!langCourse);
+  const read = langCourse ? languageTerms : terms;
+  const topic = (text: string): Topic[] => langCourse ? languageTopic(text) : [{ words: terms(text.split(" — ")[0]) }].filter(({ words }) => words.length);
+  const focus = topic(title);
   const bullets = request.topicBullets?.length ? request.topicBullets : [title];
-  const topics = bullets.map(text => variants(text, !!langCourse));
-  const dayNum = langCourse ? parseNumber(request.title) : null;
+  const topics = bullets.map(topic);
   return {
     audio,
     ...(langCourse ? { minBullets: 1 } : {}),
@@ -203,40 +264,41 @@ export function reviewPass(request: ClassSourcingRequest, episodes: Map<string, 
       if (audio === "en" && request.stage !== "advanced" && (/\b(?:advanced|intermediate|B[12]|C[12]|HSK\s*[4-6])\b/i.test(name) ||
           (!episode && !/\b(?:beginner|basic|elementary|A1|HSK\s*1|from scratch|alphabet|phonics)\b/i.test(text)))) return null;
       if (request.courseCode === "PL-ENG-101" && !/\benglish\b|ইংরেজি/i.test(name + " " + detail.channelTitle)) return null;
+      const heading = new Set(read(name));
+      const content = new Set(read(text));
       if (langCourse) {
         const subjectOk = request.courseCode === "PL-ARA-101" ? /arabic|আরবি|আরবী|কুরআন|quran/i :
           request.courseCode === "PL-CHN-101" ? /chinese|mandarin|চীনা|চাইনিজ|মান্দারিন|hsk/i :
             /turkish|türkçe|তুর্কি|তুর্কী/i;
         if (!subjectOk.test(name + " " + detail.channelTitle + " " + detail.description.slice(0, 400))) return null;
+        // "Past tense of the future tense" and the past continuous are topics of their own, which no lesson teaches.
+        if (/\b(?:tense|mood) of\b.*\b(?:tense|mood)\b|\bpast (?:continuous|progressive|perfect)\b/i.test(name)) return null;
+        if (/\blearning english\b/i.test(name + " " + detail.channelTitle)) return null;
+        // Searches also find restaurant visits and news from the country.
+        if (!episode && !/\b(?:learn|lessons?|language|mandarin|speak|grammar|verbs?|vocabulary|phrases|pronunciation|pronounce|exam|hsk|letters?|alphabet)|how to (?:say|read|write)|শিখ|শেখ|শিক্ষা|ভাষা/i
+          .test(name + " " + detail.channelTitle + " " + detail.description.slice(0, 400))) return null;
+        // The title has to name the lesson's own topic. A description or an episode number cannot, because series repeat both.
+        const teaches = ({ words, taught }: Topic) => {
+          const topical = words.filter(word => !general.has(word) && !/^\p{Script=Latin}{1,2}$/u.test(word));
+          const narrow = topical.filter(word => !wide.has(word));
+          const key = narrow.length ? narrow : topical;
+          if (!key.length) return count(words, heading) >= Math.max(2, words.length / 2);
+          const found = count(key, heading);
+          // A gloss starts with its main topic, so that word is enough. Single taught words ("var", "dir") are too common.
+          return (!taught && heading.has(key[0])) || found >= Math.min(2, taught ? key.length : Math.ceil(key.length / 2)) ||
+            (found > 0 && count(key, content) >= Math.min(4, Math.ceil(key.length * 0.55)));
+        };
+        const matchedBullets = topics.flatMap((ways, i) => ways.some(teaches) ? [i] : []);
+        return matchedBullets.length && focus.some(teaches) ? { matchedBullets, focus: true, ...(episode ? { episode } : {}) } : null;
       }
-      const heading = new Set(terms(name));
-      const content = new Set(terms(text));
       const direct = (tokens: string[]) => count(tokens, heading) >= Math.min(2, Math.ceil(tokens.length / 2));
       const supported = (tokens: string[]) => count(tokens, content) >= Math.min(4, Math.ceil(tokens.length * 0.55));
-      const lessonMatch = focus.some(tokens => direct(tokens) || (count(tokens, heading) > 0 && supported(tokens)));
-      const episodeMatch = episode && focus.some(supported) && /\b(?:lesson|part|episode|unit|chapter|class)\b|পর্ব|ক্লাস|درس/i.test(name);
-      const matchedBullets = topics.flatMap((choices, i) => choices.some(tokens =>
+      const lessonMatch = focus.some(({ words: tokens }) => direct(tokens) || (count(tokens, heading) > 0 && supported(tokens)));
+      const matchedBullets = topics.flatMap((choices, i) => choices.some(({ words: tokens }) =>
         supported(tokens) || (direct(tokens) && count(tokens, heading) >= 2)) ? [i] : []);
-      if (matchedBullets.length) {
-        const anchor = matchedBullets.some(i => topics[i].some(direct));
-        if (anchor || lessonMatch || episodeMatch) {
-          // A related module episode can supplement a lesson, never replace its actual topic.
-          const focused = !!(lessonMatch || episodeMatch || (!audio && anchor && matchedBullets.length >= 2));
-          return { matchedBullets, focus: focused, ...(episode ? { episode } : {}) };
-        }
-      }
-      // Sequential course alignment for structured Bangla language series whose episode titles use Lesson/পর্ব/ক্লাস numbering.
-      if (langCourse && episode && /\b(?:lesson|part|episode|unit|chapter|class)\b|পর্ব|ক্লাস|درس/i.test(name)) {
-        const epNum = parseNumber(name);
-        if (epNum !== null && dayNum !== null) {
-          if (Math.abs(epNum - dayNum) > 6 || (dayNum <= 6 && epNum > 6)) return null;
-          if (/hsk\s*2\b/i.test(name) && dayNum <= 20) return null;
-          if (/hsk\s*1\b/i.test(name) && dayNum > 45) return null;
-          if (/কুরআন|quran/i.test(name) && dayNum > 20) return null;
-          return { matchedBullets: [0], focus: true, episode, sequential: true };
-        }
-      }
-      return null;
+      const anchor = matchedBullets.some(i => topics[i].some(({ words }) => direct(words)));
+      if (!matchedBullets.length || (!anchor && !lessonMatch)) return null;
+      return { matchedBullets, focus: lessonMatch || matchedBullets.length >= 2 };
     },
   };
 }

@@ -413,21 +413,76 @@ test("Bangla discovery precedes any English fallback and an outage remains retry
   }
 });
 
-test("sequential language fallback requires verified topical evidence and preserves source order", () => {
-  const episodes = new Map(ids.map((id,i) => [id,{ playlistId: fixturePlaylist.id, position: i+1 }]));
-  const rows = ["Arabic alphabet", "Arabic alphabet", "Arabic isolated initial medial final letter forms"].map((topic, i) => {
-    const row = verifiedRow(ids[i], "Lesson " + (i+1), "PT14M", "bn");
-    return describeVideo({ ...row, snippet: { ...row.snippet, description: topic } });
-  });
-  const pass = reviewPass(arabic, episodes, "bn");
-  const select = (items: typeof rows) => selectClassVideos(arabic, items, items.length, pass).videos;
-  assert.deepEqual(select([...rows].reverse()).map(v => v.videoId), ids.slice(1,3));
-  const sportsFiltered = select([rows[0],describeVideo(verifiedRow(ids[1],"Lesson 2: Sports news","PT14M","bn")),rows[2]]);
-  assert.equal(sportsFiltered.every(v => v.videoId !== ids[1]), true);
-  assert.ok(sportsFiltered.length >= 1 && sportsFiltered.length <= 2);
-  const shortsFiltered = select([rows[0],describeVideo(verifiedRow(ids[1],"Arabic alphabet #shorts","PT14M","bn")),rows[2]]);
-  assert.equal(shortsFiltered.every(v => v.videoId !== ids[1]), true);
-  assert.ok(shortsFiltered.length >= 1 && shortsFiltered.length <= 2);
+const spokenBangla = (id: string, title: string, description = "", channelTitle = "Learn languages in Bangla") => {
+  const row = verifiedRow(id, title, "PT14M", "bn");
+  return describeVideo({ ...row, snippet: { ...row.snippet, description, channelTitle } });
+};
+
+test("language episodes must name the lesson's topic in their titles and keep the playlist order", () => {
+  const pass = reviewPass(arabic, new Map(ids.map((id, i) => [id, { playlistId: fixturePlaylist.id, position: i + 1 }])), "bn");
+  const select = (titles: string[], description = "") => {
+    const rows = titles.map((title, i) => spokenBangla(ids[i], title, description)).reverse();
+    return selectClassVideos(arabic, rows, rows.length, pass).videos.map(v => v.videoId);
+  };
+  assert.deepEqual(select(["Arabic numbers", "Arabic alphabet part 1", "Arabic initial, medial and final letter forms"]), ids.slice(1, 3));
+  // Only neighbouring episodes form a pair.
+  assert.deepEqual(select(["Arabic alphabet part 1", "Arabic numbers", "Arabic alphabet part 2"]), [ids[0]]);
+  assert.deepEqual(select(["Arabic alphabet part 1 #shorts", "Arabic alphabet part 2"]), [ids[1]]);
+  // Some playlists list the newest part first. The earlier part still plays first.
+  assert.deepEqual(select(["Arabic alphabet | ক্লাস-৯, পার্ট-১", "Arabic alphabet | ক্লাস-৮, পার্ট-২"]), [ids[1], ids[0]]);
+  // A series repeats its syllabus in every description and counts its episodes differently.
+  assert.deepEqual(select(["Lesson 1", "Lesson 2", "Lesson 3"], "Arabic alphabet and letter forms"), []);
+  assert.deepEqual(select(["Learn Arabic in Bangla | Day 01", "Learn Arabic in Bangla | Day 02"]), []);
+});
+
+test("a language video must name the lesson's topic, not a look-alike, a series or a neighbouring topic", () => {
+  const matches = (courseCode: string, topic: string, title: string, channel?: string) => {
+    const lesson = { courseCode, title: "Day 09: " + topic, topicBullets: [topic], targetDurationMinutes: 45 };
+    return selectClassVideos(lesson, [spokenBangla(ids[0], title, "", channel)], 1, reviewPass(lesson, new Map(), "bn")).videos.length === 1;
+  };
+  // Topics are real lesson titles, so that their entries in language-topics.json are read.
+  const cases: [code: string, topic: string, good: string[], bad: string[]][] = [
+    // চা (tea) is also the first letter of চাইনিজ (Chinese).
+    ["PL-CHN-101", "খাবার ও চা অর্ডারের মান্দারিন", ["Ordering food and tea in Chinese"], ["চাইনিজ ভাষা শিক্ষা পর্ব ৯"]],
+    // জনসংখ্যা (population) ends in সংখ্যা (number).
+    ["PL-ARA-101", "সংখ্যা ১–২০ ও গণনা", ["আরবি সংখ্যা শিখুন"], ["আরবি ভাষা শিক্ষা: সৌদি আরবের জনসংখ্যা"]],
+    ["PL-ARA-101", "নিজের পরিচয় ও নাম জিজ্ঞাসা", ["আরবিতে নিজের পরিচয়"], ["আরবি ব্যাকরণ: কালেমার পরিচয়"]],
+    ["PL-ARA-101", "সময় বলা ও সপ্তাহের দিন", ["আরবিতে সময় বলা"], ["অবসর সময় আরবি শিখুন"]],
+    // "Arabic Letter |" and "Chinese Character Family" are the names of series.
+    ["PL-ARA-101", "আরবি বর্ণমালা পরিচিতি: ২৮টি অক্ষর", ["Arabic letters for beginners"], ["Learn Arabic Letter | Family words"]],
+    ["PL-CHN-101", "মেজার ওয়ার্ড ও পরিবার কথোপকথন ড্রিল", ["Family members in Chinese", "Chinese measure words"], ["Radical 184 | Chinese Character Family"]],
+    // One of the taught words alone is too common.
+    ["PL-ARA-101", "নেতিবাচকতা لا, ما, لم, لن", ["Arabic negation", "Learn Arabic: lam and lan"], ["Learn Arabic: lam"]],
+    // Words such as "tense", "case" and "sentence" appear in every grammar series.
+    ["PL-TUR-101", "ভবিষ্যৎ কাল -ecek/-acak গঠন", ["Turkish future tense"], ["Turkish past tense", "Turkish past tense of the future tense"]],
+    ["PL-TUR-101", "নির্দিষ্ট অতীত কাল -di গঠন", ["Turkish past tense"], ["Turkish past continuous tense"]],
+    ["PL-TUR-101", "অপ্রত্যক্ষ অতীত -miş গঠন ও ব্যবহার", ["Turkish reported past tense", "Turkish suffix -miş"], ["Turkish reported (indirect) speech"]],
+    ["PL-ARA-101", "নির্দেশক ও সর্বনাম", ["Arabic demonstrative pronouns"], ["Arabic attached pronouns"]],
+    ["PL-TUR-101", "অধিকরণ কারক -de/-da ও কোথায় জিজ্ঞাসা", ["Turkish locative case"], ["Turkish ablative case"]],
+  ];
+  for (const [code, topic, good, bad] of cases) {
+    for (const title of good) assert.equal(matches(code, topic, title), true, title);
+    for (const title of bad) assert.equal(matches(code, topic, title), false, title);
+  }
+  // A visit to a cafe is not a lesson.
+  const cafe = "ক্যাফে অর্ডার: kahve, çay, hesap";
+  assert.equal(matches("PL-TUR-101", cafe, "Learn Turkish: ordering in a cafe", "City Tours"), true);
+  assert.equal(matches("PL-TUR-101", cafe, "The best Turkish cafe in Dhaka", "City Tours"), false);
+});
+
+test("the first run holds one-off language videos to the same topic rule", async t => {
+  const titles = new Map([[ids[0], "চাইনিজ ভাষা শিক্ষা পর্ব ৯"], [ids[1], "Learn Chinese: ordering food and tea"]]);
+  t.mock.method(globalThis, "fetch", async (url: URL) => Response.json({ items: url.searchParams.get("id")!.split(",").map(id => {
+    const row = verifiedRow(id, titles.get(id)!, "PT40M", "bn");
+    return { ...row, snippet: { ...row.snippet, description: "চাইনিজ খাবার ও চা অর্ডারের মান্দারিন" } };
+  }) }));
+  const topic = "খাবার ও চা অর্ডারের মান্দারিন";
+  for (const [found, expected] of [[[ids[0]], []], [[ids[0], ids[1]], [ids[1]]]]) {
+    const flow = createWaterfall(sourceOptions(["--providers=web"]), new Map(),
+      { stats: { webConfigured: true, failures: 0 }, web: async () => found, local: async () => [] });
+    const { videos } = await flow.source({ courseCode: "PL-CHN-101", title: "Day 14: " + topic, topicBullets: [topic], targetDurationMinutes: 45 }, []);
+    assert.deepEqual(videos.map(v => v.videoId), expected);
+  }
 });
 
 test("second pass accepts strong two-bullet evidence but rejects clickbait, noise and weak alignment", () => {
@@ -509,7 +564,7 @@ test("roadmap extraction keeps only IDs, headings and slugs, caches locally, and
   assert.equal(result.videos[0].discovery.provider, "roadmap");
 });
 
-test("split query fixes avoid negative terms, bilingual queries include unquoted fallback, and language series align sequentially", () => {
+test("split query fixes avoid negative terms, bilingual queries include unquoted fallback, and an episode number is no topic", () => {
   const fsaiQueries = reviewQueries({
     courseCode: "PL-FSAI-201",
     courseTitle: "Next-Level Full-Stack & AI Engineering",
@@ -542,15 +597,11 @@ test("split query fixes avoid negative terms, bilingual queries include unquoted
   };
   const episodes = new Map(ids.map((id, i) => [id, { playlistId: fixturePlaylist.id, position: i + 1 }]));
   const hskPass = reviewPass(chinese, episodes, "bn");
-  const hskRows = [
-    describeVideo(verifiedRow(ids[0], "Learn Chinese in Bangla | HSK 1 Standard Course Lesson 1", "PT20M", "bn")),
-    describeVideo(verifiedRow(ids[1], "Learn Chinese in Bangla | HSK 1 Standard Course Lesson 2", "PT22M", "bn")),
-  ];
-  assert.deepEqual(selectClassVideos(chinese, hskRows, hskRows.length, hskPass).videos.map(v => v.videoId), ids.slice(0, 2));
-  const hsk2Early = describeVideo(verifiedRow(ids[2], "Learn Chinese in Bangla | HSK 2 Standard Course Lesson 1", "PT45M", "bn"));
-  assert.equal(selectClassVideos(chinese, [hsk2Early], 1, hskPass).videos.length, 0);
-  const lateEpisode = describeVideo(verifiedRow(ids[2], "Learn Chinese in Bangla | HSK 1 Standard Course Lesson 13", "PT45M", "bn"));
-  assert.equal(selectClassVideos(chinese, [lateEpisode], 1, hskPass).videos.length, 0);
+  const hsk = (topics: string[]) => topics.map((topic, i) =>
+    describeVideo(verifiedRow(ids[i], "Learn Chinese in Bangla | HSK 1 Standard Course Lesson " + (i + 1) + topic, "PT20M", "bn")));
+  const picked = (rows: ReturnType<typeof hsk>) => selectClassVideos(chinese, rows, rows.length, hskPass).videos.map(v => v.videoId);
+  assert.deepEqual(picked(hsk(["", ""])), []);
+  assert.deepEqual(picked(hsk([": pinyin initials", ": pinyin finals"])), ids.slice(0, 2));
   const promo = describeVideo(verifiedRow(ids[3], "চীনা দোভাষী কোর্সে ভর্তি চলছে | Pinyin & Tone", "PT45M", "bn"));
   assert.equal(selectClassVideos(chinese, [promo], 1, hskPass).videos.length, 0);
   const sports = describeVideo(verifiedRow(ids[3], "Lesson 2: Sports news", "PT45M", "bn"));
@@ -866,8 +917,10 @@ test("reviewer-blocked matches are rejected for their lesson only", () => {
   const lessons = new Map(validateAllCourseBundles().bundles.map(({ course }) =>
     [course.code, course.modules.flatMap(mod => mod.items.map(item => item.title))]));
   const offered = (courseCode: string, title: string, videoId: string) => {
+    // The three language courses take Bangla videos that name the language.
+    const spoken = /^PL-(?:ARA|CHN|TUR)-/.test(courseCode) ? spokenBangla(videoId, title, "", "Arabic, Chinese and Turkish") : undefined;
     const { videos, fallbackSuggestions, candidates } = selectClassVideos({ courseCode, title, topicBullets: [title] },
-      [describeVideo(verifiedRow(videoId, title))]);
+      [spoken ?? describeVideo(verifiedRow(videoId, title))]);
     return videos.length + fallbackSuggestions.length + candidates.length > 0;
   };
   const blocked = Object.entries(BLOCKED_MATCHES).flatMap(([code, titles]) =>
@@ -880,9 +933,14 @@ test("reviewer-blocked matches are rejected for their lesson only", () => {
     assert.equal(offered(code, title, ids[1]), true, title);
     assert.equal(offered(code, title + " II", id), true, id);
   }
-  const lessonsBlocked = new Set(blocked.map(([code, title]) => code + " " + /\d+/.exec(title)![0]));
-  assert.deepEqual([...lessonsBlocked].sort(), ["PL-AIE-401 43", "PL-AISD-402 01", "PL-AISD-402 03", "PL-BI-201 02", "PL-BI-201 05",
-    "PL-BI-201 07", "PL-CYB-201 10", "PL-CYB-201 42", "PL-DA-101 03", "PL-DA-101 04", "PL-ENG-101 49", "PL-FIN-101 11"]);
+  const lessonsBlocked = Object.entries(BLOCKED_MATCHES).map(([code, titles]) =>
+    [code, Object.keys(titles).map(title => title.split(":")[0].replace(/^\w+ (?=\d)/, "")).join(" ")]);
+  assert.deepEqual(Object.fromEntries(lessonsBlocked), {
+    "PL-AIE-401": "05 12 13 43 61 66", "PL-AISD-402": "01 03 42", "PL-ARA-101": "23 24 58", "PL-BI-201": "02 05 07",
+    "PL-CHN-101": "52 70 83", "PL-CSF-101": "02", "PL-CYB-201": "02 10 11 32 42 48", "PL-DA-101": "03 04", "PL-ENG-101": "14 35 49 52",
+    "PL-FIN-101": "10 11", "PL-FSAI-201": "08 Bonus Class", "PL-LC-201": "07 10 12 13", "PL-N8N-201": "21", "PL-PDM-201": "04 07 13",
+    "PL-TUR-101": "15 19 21 41 42 49 83",
+  });
   // The good halves of partly blocked lessons stay.
   assert.equal(offered("PL-BI-201", "Class 07: Tableau & Looker Interactive Dashboards", "6bMTMyO-7xw"), true);
   assert.equal(offered("PL-DA-101", "Class 04: SQL Joins, Aggregations & CTEs", "_2t18Hy9Z0Y"), true);

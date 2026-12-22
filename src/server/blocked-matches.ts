@@ -4,30 +4,84 @@
  */
 export const BLOCKED_MATCHES: Record<string, Record<string, readonly string[]>> = {
   "PL-AIE-401": {
+    "Class 05: Unsupervised Learning & Dimensionality Reduction": ["3Adu4riBh3Y", "3ZgFZW-lO68", "0bswCmWZcXE", "BwXremQ-i6I", "1nI0hX9dvD4", "GxkR4EcrRVI"], // diffusion models (first and last), voice assistant, text features, agent and RAG failures
+    "Class 12: CNNs, Detection & Segmentation": ["R5DiLFOMZrc"], // TransGAN paper
+    "Class 13: LSTM, GRU & Sequence Modeling": ["cllFzkvrYmE"], // GLOM vision paper
     "Class 43: LangChain, LangGraph, Claude Code & Cursor": ["vwme_LkfMgE"], // SpaceX buying Cursor (news)
+    "Class 61: Barge-In, Buffer Clearing, Backchannels & Overlap": ["OfY-T8CbKCA"], // fine-tuning metrics
+    "Class 66: Phone Calls, SIP/RTP, Phone ASR, DTMF, AMD & Outbound Agents": ["LfUsGv-ESbc"], // object detection
   },
   "PL-AISD-402": {
     "Class 01: AI vs. Regular System Design, Tokens, BPE & QKV Recap": ["YXowceUKYJI"], // KV cache routing on Kubernetes
     "Class 03: AI Hardware & Inference Metrics — GPU HBM, TPU, LPU SRAM, TTFT, TPS, TPOT & Token Billing": ["YXowceUKYJI"],
+    "Class 42: Real-World Case Studies — Claude Code, Cursor & 10k-Call Voice Agent + Top 12 Scenarios": ["Qj4-GruzyDU"], // Facebook news feed design
+  },
+  "PL-ARA-101": {
+    "Day 23: সংখ্যা ১–২০ ও গণনা": ["4_kxs_CqoQU", "HWIyYJKiAqQ"], // numbers 78 to 100, 23 to 54
+    "Day 24: দশক, শতক ও দাম": ["4_kxs_CqoQU", "HWIyYJKiAqQ"], // numbers 78 to 100, 23 to 54
+    "Day 58: কোড-সুইচিং ও ভাষার ধারা": ["uNOpNc2J8h8"], // talk on the Arabic novel
   },
   "PL-BI-201": {
     "Class 02: SQL for Business Intelligence & Analytical Queries": ["aTxnaf36QpY"], // Looker derived tables
-    "Class 05: Power Query M Transformations & BI Data Modeling": ["wttf52gAkyg"], // DAX engines
+    "Class 05: Power Query M Transformations & BI Data Modeling": ["wttf52gAkyg", "dxp9Blp7XXk", "rBwOrhET7vE"], // DAX engines, twice, interview question
     "Class 07: Tableau & Looker Interactive Dashboards": ["UFwJbiXNFZ0"], // Power BI live connection
   },
+  "PL-CHN-101": {
+    "Day 52: কমপ্লিমেন্ট ও মোডাল রোলপ্লে": ["3c23nHiKPgA"], // spoken in Chinese only
+    "Day 70: আনুষ্ঠানিক বার্তা ও WeChat শিষ্টাচার": ["he4cAOKsZIE"], // guide to using the WeChat app
+    "Day 83: ৮০০+ সক্রিয় অক্ষর সমন্বয়": ["AKyu_qSOjVI"], // first writing lesson
+  },
+  "PL-CSF-101": {
+    "Week 02: Singly Linked List": ["bO5DasTsaRQ", "dU2Z5HWSGM0", "e6lZY5Yha8U"], // doubly linked list, flattening a binary tree, circular linked list
+  },
   "PL-CYB-201": {
+    "Class 02: Lab Setup and AI Basics": ["IaJ2jXmljmM"], // zero trust for AI agents
     "Class 10: Python for Networks": ["VgI9P-KneYo"], // Envoy Proxy zero days
+    "Class 11: Bash and Logs": ["p9RsKDIGKvc"], // SOC career interview
+    "Class 32: Privilege Escalation": ["xHJ0_Vm7lK8"], // AI agent permissions
     "Class 42: Security in CI": ["iR4Cy-RURbo", "STM3EUvL7wg"], // AI agent sandboxes, Security+ control types
+    "Class 48: Law and Communication": ["SH3GGysk6GQ"], // career talk for police officers
   },
   "PL-DA-101": {
     "Class 03: Power BI Data Models & DAX Measures": ["Q3YY1Ue9j-k"], // Excel pivot table slicer
     "Class 04: SQL Joins, Aggregations & CTEs": ["E7gQ-PgYkMc"], // Excel VLOOKUP
   },
   "PL-ENG-101": {
+    "Day 14: Story Snippets: Sharing Experiences in Conversation": ["wxj1RUZ6HCc"], // phone openers
+    "Day 35: High-Stakes Clarity: Requests, Deadlines & Follow-Ups": ["JIOlcqvXFkU"], // IELTS essay structure
     "Day 49: Interview Introductions & STAR Stories": ["E38hTC6ckdQ", "xjfcmiXkwlg"], // IELTS speaking, shadowing drill
+    "Day 52: Presentation + Interview Simulation": ["3zN7TjX7h18"], // understanding fast speech
   },
   "PL-FIN-101": {
-    "Class 11: Annual Budget Consolidation & Management Reporting": ["1AUBZbbk53g", "9SLcjmgrCaE"], // 3-statement model, labour cost
+    "Class 10: Capex Feasibility & Project Financial Evaluation": ["dxViuSjRh1U", "JDdLdAUY-vc", "_4824rhQgDk", "XL71PBhcs2M", "bCCrACXrVPQ", "YmLsr4NQ-is", "n9NU8No-JbQ"], // cash flow templates and statements, DCF model steps, business valuation
+    "Class 11: Annual Budget Consolidation & Management Reporting": ["1AUBZbbk53g", "9SLcjmgrCaE", "UMYDxmiVin4"], // 3-statement model, labour cost, another 3-statement model
+  },
+  "PL-FSAI-201": {
+    "Class 08: Docker, NGINX, CI/CD & Observability": ["F7WMRXLUQRM"], // course advert
+    "Bonus Class: System Design for AI Products": ["_nMpndIyaBU"], // Docker layer caching
+  },
+  "PL-LC-201": {
+    "Class 07: Tries (Prefix Trees) & Heap / Priority Queue Patterns": ["V6H1qAeB-l4", "37E9ckMDdTk", "T8rD7XbUCLI", "9TJYWh0adfk", "C2rRzz-JDk8", "F9c7LpRZWVQ"], // Dijkstra, array basics, median of sorted arrays, search trees
+    "Class 10: 1D Dynamic Programming & State Transitions": ["NPZn9jBrX8U"], // two-dimensional DP
+    "Class 12: Greedy Algorithms & Interval Scheduling": ["1jCFUv-Xlqo"], // bubble sort
+    "Class 13: Bit Manipulation & Timed Interview Synthesis": ["uZ0N_hZpyps"], // binary search
+  },
+  "PL-N8N-201": {
+    "Class 21: Self-Hosting, Docker & Production Config": ["1mKJjQStGmg"], // GitHub Actions secrets
+  },
+  "PL-PDM-201": {
+    "Class 04: Core Product Metrics, Funnels & Activation": ["jJZiTCilUgw"], // becoming a product manager
+    "Class 07: North Star Metrics & A/B Testing Experimentation": ["LrKvzDrqCYw"], // launch checklist
+    "Class 13: Cross-Functional Product Delivery, Critique & Launch Reviews": ["jc-Pl4n_d5E"], // gamification
+  },
+  "PL-TUR-101": {
+    "Day 15: বাজার ও দাম-দর নিয়ে টিকে থাকার রোলপ্লে": ["ydV61asoLOk"], // vowel harmony
+    "Day 19: প্রশ্নবোধক mi ও বাক্যের শব্দক্রম": ["dAHgiObGpbg"], // conditional of the present tense
+    "Day 21: কাজ ও ক্লাসের রুটিন নিয়ে কথোপকথন": ["4tsHppNldDI", "TC2QzN5PRZE"], // conditional of the present continuous, study tips
+    "Day 41: দৈনন্দিন তুর্কি বাগধারা ও সাংস্কৃতিক বাক্য": ["69I8WDeIba4"], // reported past of the optative
+    "Day 42: চা সংস্কৃতি, আতিথেয়তা ও ভদ্র phrase": ["wbbPEgCEois"], // conditional of the reported past
+    "Day 49: টিকিট ও রিজার্ভেশনের বাক্য": ["gitD_sAzmbs"], // conditional of the future tense
+    "Day 83: স্বতঃস্ফূর্ত প্রশ্নোত্তর ড্রিল": ["jRGT62cItkA"], // vowel harmony
   },
 };
 

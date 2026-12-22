@@ -23,6 +23,7 @@ Before creating or modifying any code, always review the specification documents
 - Prioritize **topical concept coverage & teaching clarity** over rigid `45m`/`2h` duration buckets: accept educational videos between **6 minutes (`360`s) and 5 hours (`18000`s)**, selecting **1–2 crisp, high-signal videos** per class without filler padding.
 - **Playlist-Spine First + Basic → Advanced:** try one cohesive playlist per module before any one-off video. Missions 1–2 favor step-by-step foundations over conference talks and crash recaps; Mission 3+ favors intermediate, advanced and university lectures over videos for absolute beginners.
 - **Teaching language:** a video needs an audio tag. The only exception is an untagged video inside a `scripts/course-playlists.json` playlist where at least 90% of tagged videos match the declared language.
+- **Language lessons (Arabic, Chinese, Turkish):** the video's title must name the lesson's topic. A description or an episode number is never enough. Topic words come from `scripts/language-topics.json` and `languageConcepts` in `scripts/review-topics.ts`.
 - **Rejected matches:** add a wrong lesson/video pair to `src/server/blocked-matches.ts`. The video stays available to other lessons.
 - Populate `fallback_suggestions` with up to 3 runner-up academic backups spanning Hindi, English, and Bangla.
 

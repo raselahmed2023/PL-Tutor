@@ -35,7 +35,6 @@ export interface ReviewEvidence {
   matchedBullets: number[];
   focus: boolean;
   episode?: { playlistId: string; position: number };
-  sequential?: boolean;
 }
 export interface ReviewPass {
   audio?: "bn" | "en";
@@ -43,7 +42,7 @@ export interface ReviewPass {
   match(detail: VideoMetadata): ReviewEvidence | null;
 }
 type Candidate = VideoMetadata & { matchedBullets: number[]; estimated: true; evidence: Record<string,number>;
-  focus?: boolean; episode?: ReviewEvidence["episode"]; sequential?: boolean };
+  focus?: boolean; episode?: ReviewEvidence["episode"] };
 export type FallbackSuggestion = VideoMetadata & { youtubeVideoId: string };
 export interface VideoAuditResult {
   videoId: string; available: boolean; detail?: VideoMetadata;
@@ -217,7 +216,7 @@ export function scoreVideo(detail: VideoMetadata, request: ClassSourcingRequest,
     const hits = tokens.filter(token => haystack.has(token));
     return tokens.length && hits.length >= Math.min(4, Math.ceil(tokens.length * 0.55)) ? [index] : [];
   });
-  const coverage = aligned?.sequential ? Math.min(0.05, matchedBullets.length / bullets.length) : matchedBullets.length / bullets.length;
+  const coverage = matchedBullets.length / bullets.length;
   if (!coverage) return null;
   const titleWords = new Set(words(detail.title));
   const relevant = words([request.title, ...bullets].join(" "));
@@ -228,7 +227,7 @@ export function scoreVideo(detail: VideoMetadata, request: ClassSourcingRequest,
     : detail.durationSeconds <= 10800 ? 9
     : 7;
   const evidence = {
-    coverage: aligned?.sequential ? 5 * coverage : 45 * coverage,
+    coverage: 45 * coverage,
     educational: (detail.captions ? 4 : 0) + (/\d{1,2}:\d{2}/.test(detail.description) ? 6 : 0) +
       (/lecture|tutorial|lesson|course|class|example|education|ব্যবহার|শিক্ষা|ক্লাস|पाठ/i.test(detail.title) ? 10 : 0),
     credibility: trusted ? 15 : /university|academy|school|education/i.test(detail.channelTitle ?? "") ? 8 : 0,
@@ -255,14 +254,10 @@ function assemble(pool: Candidate[], total: number, needed: number, sequential =
     const runs: Candidate[][] = [];
     const series = pool.filter(v => v.episode).sort((a,b) => a.episode!.position - b.episode!.position);
     for (const first of series) {
-      if (!first.sequential && first.focus !== false && covered([first]).size >= needed) runs.push([first]);
+      if (first.focus !== false && covered([first]).size >= needed) runs.push([first]);
       const next = series.find(v => v.episode!.playlistId === first.episode!.playlistId &&
         v.episode!.position === first.episode!.position + 1);
-      if (next && (first.focus || next.focus) && covered([first, next]).size >= needed) {
-        runs.push([first, next]);
-      } else if (first.sequential && series.length === 1 && first.focus !== false && covered([first]).size >= needed) {
-        runs.push([first]);
-      }
+      if (next && (first.focus || next.focus) && covered([first, next]).size >= needed) runs.push([first, next]);
     }
     if (runs.length) {
       return runs.sort((a,b) =>
@@ -272,7 +267,6 @@ function assemble(pool: Candidate[], total: number, needed: number, sequential =
         || (rank(b) - rank(a))
       )[0];
     }
-    if (series.length > 1 && series.some(v => v.sequential)) return [];
   }
   const completeSingle = pool.find(v => v.focus !== false && v.matchedBullets.length >= total && (v.evidence.tier ?? 0) >= 0);
   if (completeSingle) return [completeSingle];
@@ -297,6 +291,16 @@ function assemble(pool: Candidate[], total: number, needed: number, sequential =
   }
   return (options.sort((a,b) => rank(b) - rank(a))[0] ?? [])
     .sort((a,b) => (a.matchedBullets[0] ?? 0) - (b.matchedBullets[0] ?? 0));
+}
+
+/** Playlists often list the newest part first. The numbers in the titles decide which of two parts plays first. */
+function playOrder(list: Candidate[]) {
+  const [first, second] = list;
+  if (!second || !first.episode || first.episode.playlistId !== second.episode?.playlistId) return list;
+  const [a, b] = [first, second].map(({ title }) => [...title.replace(/[০-৯]/g, digit => String("০১২৩৪৫৬৭৮৯".indexOf(digit)))
+    .matchAll(/(?:lesson|class|episode|part|পর্ব|ক্লাস|পার্ট)\s*[-:#]?\s*(\d{1,3})/gi)].map(match => Number(match[1])));
+  const at = a.findIndex((n, i) => n !== b[i]);
+  return a.length === b.length && at >= 0 && a[at] > b[at] ? [second, first] : list;
 }
 
 export function searchPools(request: ClassSourcingRequest): Pool[] {
@@ -347,7 +351,7 @@ export function selectClassVideos(request: ClassSourcingRequest, details: VideoA
   const needed = review?.minBullets ?? (review ? Math.min(total, total <= 6 ? 2 : 3) : Math.ceil(total * 0.5));
   const select = (list: Candidate[]) => assemble(list,total,needed,!!review?.audio,review?.minBullets === 1);
   const qualified = pools.map(code => select(eligible.filter(v => v.language === languages[code]))).filter(list => list.length);
-  const videos = qualified.sort((a,b) => rank(b) - rank(a))[0] ?? select(eligible);
+  const videos = playOrder(qualified.sort((a,b) => rank(b) - rank(a))[0] ?? select(eligible));
   const backups = eligible.filter(v => !videos.includes(v) && v.coverage >= 0.25);
   const fallbackSuggestions: FallbackSuggestion[] = [];
   for (const v of [...new Map([...backups].reverse().map(v => [v.language,v])).values()].sort((a,b) => b.score - a.score).concat(backups)) {

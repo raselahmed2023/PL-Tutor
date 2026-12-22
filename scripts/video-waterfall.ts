@@ -294,8 +294,10 @@ export function createWaterfall(
     const pools = audio ? [audio] : searchPools(request);
     const ids = new Map<string, Origin>();
     const episodes = new Map<string, Episode>();
-    const review = options.retryReview ? reviewPass(request, episodes, audio) : undefined;
-    const queries = review ? reviewQueries(request, audio) : pools.map(pool => discoveryQuery(request, pool));
+    // Language lessons use the topic matcher in both runs, so that a one-off video has to name the lesson's topic as well.
+    const spoken = audio ?? (languageSubject(request) ? "bn" : undefined);
+    const review = options.retryReview || spoken ? reviewPass(request, episodes, spoken) : undefined;
+    const queries = options.retryReview ? reviewQueries(request, audio) : pools.map(pool => discoveryQuery(request, pool));
     const excluded = new Set(request.excludeVideoIds);
     const failures = discovery.stats.failures;
     const cohesion = new Map<string, number>();
@@ -312,7 +314,7 @@ export function createWaterfall(
           // Keep moving forward through the module's playlist instead of jumping back to earlier episodes.
           cohesion.set(id, 8 + (index + 1 > (progress.get(spineKey) ?? 0) ? 6 : -6));
         } else if (origin.playlistId) cohesion.set(id, 4);
-        if (audio && origin.playlistId) episodes.set(id, { playlistId: origin.playlistId, position: index + 1 });
+        if (spoken && origin.playlistId) episodes.set(id, { playlistId: origin.playlistId, position: index + 1 });
       }
     }
     async function verify(gate = review) {
@@ -366,7 +368,7 @@ export function createWaterfall(
     if (options.allowSearch && !selection.videos.length && !stats.searchStopped) {
       for (const pool of pools) {
         try {
-          add(await searchVideos(review ? queries[0] : discoveryQuery(request, pool), pool, meter), { provider: "search" });
+          add(await searchVideos(options.retryReview ? queries[0] : discoveryQuery(request, pool), pool, meter), { provider: "search" });
         } catch (error) {
           if (!(error instanceof YouTubeError)) throw error;
           stats.searchStopped = error.kind;
