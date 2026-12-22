@@ -11,6 +11,7 @@ import { validPlaylist } from "../src/server/course-quality";
 import { sanitizeReadingResources } from "../src/lib/reading-resources";
 import { normalizeTrackingNumber } from "../src/server/verification";
 import { qualifiesForHandsOnBadge } from "../src/server/badge-service";
+import { coveredPoints, partLabel } from "../src/lib/class-parts";
 import { workspaceVideo } from "../src/server/workspace-video";
 import { gemAmounts } from "../src/server/gems-service";
 import { courseBranchTracks, isBranchTrack, trackLabel } from "../src/lib/tracks";
@@ -158,6 +159,15 @@ test("Public verification validates tracking input and the workspace rejects unv
       {...verified, languageConfirmed:false}, {...verified, regionRestriction:{allowed:[]}}, verified, verified] });
   assert.deepEqual(result.backups, [{ youtubeVideoId:"fixtureOnly", title:"Test fixture", durationSeconds:60 }]);
   assert.equal(result.durationSeconds, 90);
+  assert.deepEqual(result.covers, []);
+});
+
+test("Class parts are numbered after the lesson and keep only valid outline points", () => {
+  assert.equal(partLabel("Class 07: Tableau & Looker", 2), "7.2");
+  assert.equal(partLabel("Day 45: ক্যাপস্টোন", 1), "45.1");
+  assert.equal(partLabel("Conceptual Deep Dive: Graphs", 3), "Part 3");
+  assert.deepEqual(coveredPoints({ covers: [3, 0, 3, -1, 1.5, "2"] }), [0, 3]);
+  assert.deepEqual(coveredPoints(null), []);
 });
 
 test("A long Bengali learner name and mixed-script title render a single-page PDF with embedded font and QR", async () => {

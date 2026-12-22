@@ -682,7 +682,7 @@ test("Promote staging option parser, natural keys, and idempotent video diff beh
   );
   assert.throws(() => parsePromoteOptions(["--apply", "--dry-run"]));
   assert.throws(() => parsePromoteOptions(["--unknown-flag"]));
-  assert.equal(buildSessionNaturalKey("PL-LC-201", 1, 2), "PL-LC-201:1:2");
+  assert.equal(buildSessionNaturalKey("PL-LC-201", "class", " Class 01: Arrays "), "PL-LC-201:class:Class 01: Arrays");
 
   const existing = [{
     order_index: 1,

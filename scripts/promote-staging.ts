@@ -66,8 +66,9 @@ export function parsePromoteOptions(args: string[]): PromoteOptions {
   };
 }
 
-export function buildSessionNaturalKey(courseCode: string, moduleOrder: number, itemOrder: number) {
-  return `${courseCode}:${moduleOrder}:${itemOrder}`;
+/** Lessons can sit at different positions in the two databases, so they are matched by course, type and title. */
+export function buildSessionNaturalKey(courseCode: string, itemType: string, itemTitle: string) {
+  return `${courseCode}:${itemType}:${itemTitle.trim()}`;
 }
 
 export function normalizedJson(value: unknown): string {
@@ -131,9 +132,12 @@ async function assertTargetSchemaReady(target: Client) {
   }
 }
 
+type Write = (sql: string, params: unknown[]) => Promise<unknown>;
+
 async function copyExpansionCourses(
   staging: Client,
   target: Client,
+  write: Write,
   codesToEnsure: readonly string[],
   publishNew: boolean,
 ) {
@@ -164,7 +168,7 @@ async function copyExpansionCourses(
     );
     if (existing.rowCount && existing.rows[0]) {
       if (publishNew && !existing.rows[0].is_published) {
-        await target.query(`UPDATE courses SET is_published = true WHERE id = $1`, [existing.rows[0].id]);
+        await write(`UPDATE courses SET is_published = true WHERE id = $1`, [existing.rows[0].id]);
         summary.publishedExisting.push(course.code);
       } else {
         summary.existingKept.push(course.code);
@@ -173,7 +177,7 @@ async function copyExpansionCourses(
     }
 
     const newCourseId = nanoid();
-    await target.query(
+    await write(
       `INSERT INTO courses (
         id, code, slug, category, title, summary, language, total_hours,
         has_dual_track, max_playback_speed, drip_hour_local, enabled_plugins,
@@ -209,7 +213,7 @@ async function copyExpansionCourses(
     for (const mission of stagedMissions.rows) {
       const targetMissionId = nanoid();
       missionIdMap.set(mission.id, targetMissionId);
-      await target.query(
+      await write(
         `INSERT INTO missions (id, course_id, order_index, title, track_key, is_bonus_reward)
          VALUES ($1,$2,$3,$4,$5,$6)`,
         [targetMissionId, newCourseId, mission.order_index, mission.title, mission.track_key, mission.is_bonus_reward],
@@ -230,7 +234,7 @@ async function copyExpansionCourses(
       const targetModuleId = nanoid();
       moduleIdMap.set(mod.id, targetModuleId);
       const targetMissionId = mod.mission_id ? (missionIdMap.get(mod.mission_id) ?? null) : null;
-      await target.query(
+      await write(
         `INSERT INTO modules (id, course_id, mission_id, order_index, title, is_career_prep, learning_objectives)
          VALUES ($1,$2,$3,$4,$5,$6,$7::jsonb)`,
         [
@@ -273,7 +277,7 @@ async function copyExpansionCourses(
       const targetModuleId = moduleIdMap.get(item.module_id);
       if (!targetModuleId) throw new Error(`Missing mapped module for item "${item.title}" in ${course.code}.`);
       itemIdMap.set(item.id, targetItemId);
-      await target.query(
+      await write(
         `INSERT INTO module_items (
           id, module_id, order_index, item_type, title, target_duration_minutes,
           topic_bullets, learning_insights, instruction_markdown, plugin_data, reading_resources, sourcing
@@ -310,7 +314,7 @@ async function copyExpansionCourses(
     for (const quiz of stagedQuizzes.rows) {
       const targetItemId = itemIdMap.get(quiz.module_item_id);
       if (!targetItemId) continue;
-      await target.query(
+      await write(
         `INSERT INTO quizzes (id, module_item_id, question_bank, pass_threshold)
          VALUES ($1,$2,$3::jsonb,$4)`,
         [nanoid(), targetItemId, JSON.stringify(quiz.question_bank ?? []), quiz.pass_threshold],
@@ -331,7 +335,7 @@ async function copyExpansionCourses(
     for (const assignment of stagedAssignments.rows) {
       const targetItemId = itemIdMap.get(assignment.module_item_id);
       if (!targetItemId) continue;
-      await target.query(
+      await write(
         `INSERT INTO assignments (id, module_item_id, course_id, type, prompt, rubric)
          VALUES ($1,$2,$3,$4,$5,$6::jsonb)`,
         [nanoid(), targetItemId, newCourseId, assignment.type, assignment.prompt, JSON.stringify(assignment.rubric ?? [])],
@@ -369,11 +373,14 @@ export async function runPromote(
       ? options.codes.filter((code) => (PROMOTE_EXPANSION_CODES as readonly string[]).includes(code))
       : [...PROMOTE_EXPANSION_CODES];
 
-    await target.query("BEGIN");
+    // A trial run skips every write, and the database refuses any that slip through. It never locks live rows.
+    const write: Write = async (sql, params) => { if (options.apply) await target.query(sql, params); };
+    await target.query(options.apply ? "BEGIN" : "BEGIN ISOLATION LEVEL REPEATABLE READ READ ONLY");
     try {
       const courseSummary = await copyExpansionCourses(
         staging,
         target,
+        write,
         newCoursesToCopy,
         options.publish,
       );
@@ -419,7 +426,7 @@ export async function runPromote(
 
       const grouped = new Map<string, StagedVideoRow[]>();
       for (const row of stagedVideos.rows) {
-        const key = buildSessionNaturalKey(row.course_code, row.module_order, row.item_order);
+        const key = buildSessionNaturalKey(row.course_code, row.item_type, row.item_title);
         const list = grouped.get(key) ?? [];
         list.push({
           courseCode: row.course_code,
@@ -445,6 +452,7 @@ export async function runPromote(
         module_order: number;
         item_order: number;
         item_type: string;
+        title: string;
         reading_resources: unknown;
         sourcing: unknown;
       }>(
@@ -453,6 +461,7 @@ export async function runPromote(
                 m.order_index AS module_order,
                 i.order_index AS item_order,
                 i.item_type,
+                i.title,
                 i.reading_resources,
                 i.sourcing
          FROM module_items i
@@ -460,12 +469,12 @@ export async function runPromote(
          JOIN courses c ON c.id = m.course_id
          WHERE i.item_type IN ('class', 'conceptual_session')`,
       );
-      const targetItemByKey = new Map(
-        targetItems.rows.map((row) => [
-          buildSessionNaturalKey(row.course_code, row.module_order, row.item_order),
-          row,
-        ]),
-      );
+      const targetItemByKey = new Map<string, (typeof targetItems.rows)[number]>();
+      for (const row of targetItems.rows) {
+        const key = buildSessionNaturalKey(row.course_code, row.item_type, row.title);
+        if (targetItemByKey.has(key)) throw new Error(`Two live lessons share the title "${row.title}" in ${row.course_code}.`);
+        targetItemByKey.set(key, row);
+      }
 
       const targetVideoRows = await target.query<{
         module_item_id: string;
@@ -493,8 +502,8 @@ export async function runPromote(
 
       for (const [key, incomingVideos] of grouped) {
         const targetItem = targetItemByKey.get(key);
-        if (!targetItem || targetItem.item_type !== incomingVideos[0].itemType) {
-          sessionsUnmatched.push(`${key} (${incomingVideos[0].itemTitle})`);
+        if (!targetItem) {
+          sessionsUnmatched.push(key);
           continue;
         }
         sessionsMatched++;
@@ -509,7 +518,7 @@ export async function runPromote(
 
         sessionsUpdated++;
         for (const video of incomingVideos) {
-          await target.query(
+          await write(
             `INSERT INTO class_videos (
               id, module_item_id, order_index, title, youtube_video_id,
               duration_seconds, youtube_status, fallback_suggestions, metadata
@@ -536,13 +545,13 @@ export async function runPromote(
           videosUpserted++;
         }
 
-        const removed = await target.query(
+        videosRemoved += existingVideos.filter((old) => !incomingVideos.some((video) => video.orderIndex === old.order_index)).length;
+        await write(
           `DELETE FROM class_videos WHERE module_item_id = $1 AND NOT (order_index = ANY($2::int[]))`,
           [targetItem.id, incomingVideos.map((video) => video.orderIndex)],
         );
-        videosRemoved += removed.rowCount ?? 0;
 
-        await target.query(
+        await write(
           `UPDATE module_items SET sourcing = $1::jsonb WHERE id = $2`,
           [
             incomingVideos[0].sourcing === null ? null : JSON.stringify(incomingVideos[0].sourcing),
@@ -556,12 +565,14 @@ export async function runPromote(
         module_order: number;
         item_order: number;
         item_type: string;
+        title: string;
         reading_resources: unknown;
       }>(
         `SELECT c.code AS course_code,
                 m.order_index AS module_order,
                 i.order_index AS item_order,
                 i.item_type,
+                i.title,
                 i.reading_resources
          FROM module_items i
          JOIN modules m ON m.id = i.module_id
@@ -577,16 +588,15 @@ export async function runPromote(
       let readingsUnchanged = 0;
       let readingsUpdated = 0;
       for (const row of stagedReadings.rows) {
-        const key = buildSessionNaturalKey(row.course_code, row.module_order, row.item_order);
-        const targetItem = targetItemByKey.get(key);
-        if (!targetItem || targetItem.item_type !== row.item_type) continue;
+        const targetItem = targetItemByKey.get(buildSessionNaturalKey(row.course_code, row.item_type, row.title));
+        if (!targetItem) continue;
         readingsMatched++;
         if (normalizedJson(targetItem.reading_resources) === normalizedJson(row.reading_resources)) {
           readingsUnchanged++;
           continue;
         }
         readingsUpdated++;
-        await target.query(
+        await write(
           `UPDATE module_items SET reading_resources = $1::jsonb WHERE id = $2`,
           [JSON.stringify(row.reading_resources ?? []), targetItem.id],
         );

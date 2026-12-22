@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { partLabel } from "@/lib/class-parts";
 import { YouTubeClassPlayer } from "./YouTubeClassPlayer";
 import { Rubric } from "./Rubric";
 import { InlineQuizStage } from "./InlineQuizStage";
@@ -114,7 +115,10 @@ export function InlineStageRenderer({
         <div className={styles.section}>
           <h3>Today&apos;s Plan</h3>
           <ul className={styles.bullets}>
-            {item.topicBullets.map((bullet, index) => <li key={index}>{bullet}</li>)}
+            {item.topicBullets.map((bullet, index) => {
+              const parts = item.videos.length > 1 ? item.videos.flatMap((video, i) => video.covers.includes(index) ? [partLabel(item.title, i + 1)] : []) : [];
+              return <li key={index}>{bullet}{parts.length > 0 && <strong> ({parts.join(", ")})</strong>}</li>;
+            })}
           </ul>
         </div>
       )}

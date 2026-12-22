@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, useState, type MouseEvent } from "react";
 import { clipBounds, clockLabel, videoKey, type PlaybackEvent } from "@/lib/playback";
+import { partLabel } from "@/lib/class-parts";
 import type { WorkspaceItem } from "./types";
 import styles from "./workspace.module.css";
 
@@ -114,6 +115,7 @@ export function YouTubeClassPlayer({ item, enrollmentId, maxPlaybackSpeed, onTim
   const savedPosition = initial?.positions[key]?.position ?? start;
   const itemId = item.id;
   const count = item.videos.length;
+  const topicsOf = (video: { covers: number[] }) => video.covers.flatMap(n => item.topicBullets[n] ?? []);
 
   useEffect(() => {
     function onFullscreenChange() {
@@ -448,7 +450,8 @@ export function YouTubeClassPlayer({ item, enrollmentId, maxPlaybackSpeed, onTim
 
   return (
     <div className={styles.section}>
-      <h3>Video {index + 1} of {count} · {selected.title}</h3>
+      <h3>{count > 1 ? `${partLabel(item.title, index + 1)} · ` : ""}{selected.title}</h3>
+      {topicsOf(chapter).length > 0 && <p className="mt-1 text-sm">Covers: {topicsOf(chapter).join("; ")}</p>}
       <div
         ref={containerRef}
         data-keep-dark="true"
@@ -592,13 +595,14 @@ export function YouTubeClassPlayer({ item, enrollmentId, maxPlaybackSpeed, onTim
         </select>
       </label>}
       {count > 1 && <div className="mt-4 grid gap-2">
-        <h3>Chapters</h3>
+        <h3>Class parts</h3>
         {item.videos.map((entry, i) => <button type="button" key={entry.id} className={styles.itemButton} aria-current={index === i ? "true" : undefined} onClick={() => changeChapter(i)}>
-          {i + 1}. {entry.title} · {clockLabel(entry.durationSeconds)}
+          <span>{partLabel(item.title, i + 1)} · {topicsOf(entry).join("; ") || entry.title}</span>
+          <span className="text-xs">{topicsOf(entry).length > 0 && `${entry.title} · `}{clockLabel(entry.durationSeconds)}</span>
         </button>)}
         <div className="flex flex-wrap gap-2">
-          <button type="button" className={styles.button} disabled={index <= 0} onClick={() => changeChapter(index - 1)}>Previous video</button>
-          <button type="button" className={styles.button} disabled={index + 1 >= count} onClick={() => changeChapter(index + 1)}>Next video</button>
+          <button type="button" className={styles.button} disabled={index <= 0} onClick={() => changeChapter(index - 1)}>Previous part</button>
+          <button type="button" className={styles.button} disabled={index + 1 >= count} onClick={() => changeChapter(index + 1)}>Next part</button>
         </div>
       </div>}
       {!item.progress?.isCompleted && <button type="button" disabled={busy} className={styles.button + " mt-4"} onClick={async () => {
