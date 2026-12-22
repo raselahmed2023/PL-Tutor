@@ -19,7 +19,13 @@ export const BLOCKED_MATCHES: Record<string, Record<string, readonly string[]>> 
   "PL-ARA-101": {
     "Day 23: সংখ্যা ১–২০ ও গণনা": ["4_kxs_CqoQU", "HWIyYJKiAqQ"], // numbers 78 to 100, 23 to 54
     "Day 24: দশক, শতক ও দাম": ["4_kxs_CqoQU", "HWIyYJKiAqQ"], // numbers 78 to 100, 23 to 54
+    "Day 26: অব্যয় في, من, إلى, على": ["lgnkVo1QH70"], // numbers from 1 to 100,000
+    "Day 32: মূল পরিবার ও শব্দের ছাঁদ": ["kuf1MRcc4QE"], // present tense practice
+    "Day 40: নেতিবাচকতা لا, ما, لم, لن": ["-x83W9H5rBM"], // food conversation
     "Day 58: কোড-সুইচিং ও ভাষার ধারা": ["uNOpNc2J8h8"], // talk on the Arabic novel
+    "Day 62: উদ্ভূত ক্রিয়ার রূপ V–VII": ["2alPwhxegcQ"], // 200-word list
+    "Day 64: সাধারণ উদ্ভূত ক্রিয়ার ছাঁদ": ["rOO53H8AxNk"], // 50-word list
+    "Day 83: স্বতঃস্ফূর্ত প্রশ্নোত্তর ড্রিল": ["U5_Ovai1pQo"], // family phrases
   },
   "PL-BI-201": {
     "Class 02: SQL for Business Intelligence & Analytical Queries": ["aTxnaf36QpY"], // Looker derived tables
@@ -27,7 +33,9 @@ export const BLOCKED_MATCHES: Record<string, Record<string, readonly string[]>> 
     "Class 07: Tableau & Looker Interactive Dashboards": ["UFwJbiXNFZ0"], // Power BI live connection
   },
   "PL-CHN-101": {
+    "Day 30: যাতায়াত ও কেনাকাটার রোলপ্লে": ["TpQMi-XQpJc"], // general course episode
     "Day 52: কমপ্লিমেন্ট ও মোডাল রোলপ্লে": ["3c23nHiKPgA"], // spoken in Chinese only
+    "Day 65: ধারাবাহিক সংযোগ 先/然后/再/最后": ["XPUytUhIvu8"], // HSK 3 word list
     "Day 70: আনুষ্ঠানিক বার্তা ও WeChat শিষ্টাচার": ["he4cAOKsZIE"], // guide to using the WeChat app
     "Day 83: ৮০০+ সক্রিয় অক্ষর সমন্বয়": ["AKyu_qSOjVI"], // first writing lesson
   },
@@ -76,11 +84,15 @@ export const BLOCKED_MATCHES: Record<string, Record<string, readonly string[]>> 
   },
   "PL-TUR-101": {
     "Day 15: বাজার ও দাম-দর নিয়ে টিকে থাকার রোলপ্লে": ["ydV61asoLOk"], // vowel harmony
+    "Day 16: -iyor বর্তমান অসমাপ্ত কাল গঠন ও স্বরসঙ্গতি": ["cz6tZVf8-GI"], // vowel harmony only
     "Day 19: প্রশ্নবোধক mi ও বাক্যের শব্দক্রম": ["dAHgiObGpbg"], // conditional of the present tense
     "Day 21: কাজ ও ক্লাসের রুটিন নিয়ে কথোপকথন": ["4tsHppNldDI", "TC2QzN5PRZE"], // conditional of the present continuous, study tips
+    "Day 31: নির্দিষ্ট অতীত কাল -di গঠন": ["m5xNCVTTpZM"], // reported past
     "Day 41: দৈনন্দিন তুর্কি বাগধারা ও সাংস্কৃতিক বাক্য": ["69I8WDeIba4"], // reported past of the optative
     "Day 42: চা সংস্কৃতি, আতিথেয়তা ও ভদ্র phrase": ["wbbPEgCEois"], // conditional of the reported past
     "Day 49: টিকিট ও রিজার্ভেশনের বাক্য": ["gitD_sAzmbs"], // conditional of the future tense
+    "Day 53: সাধারণ বর্তমান -ir/-ar/-r গঠন": ["X7QH13ocRLE"], // present continuous
+    "Day 57: পরামর্শ ও কর্তব্য -meli/-malı": ["WjW8VwLOn9s"], // aorist
     "Day 83: স্বতঃস্ফূর্ত প্রশ্নোত্তর ড্রিল": ["jRGT62cItkA"], // vowel harmony
   },
 };

@@ -4,7 +4,7 @@ import { drizzle } from "drizzle-orm/node-postgres";
 import { Client } from "pg";
 import * as schema from "../src/db/schema";
 import { assertCatalogVideoUsage } from "../src/server/course-studio";
-import { distinctSegment, hasRegionLimits, hasVerifiedVideo, matchesTeachingAudio } from "../src/server/video-verification";
+import { distinctSegment, hasRegionLimits, hasVerifiedVideo, matchesTeachingAudio, withReviewedLanguage } from "../src/server/video-verification";
 
 test("an editor can supply absent audio metadata but cannot override an explicit conflicting track", () => {
   assert.equal(matchesTeachingAudio(undefined,"Bangla"),true);
@@ -14,6 +14,16 @@ test("an editor can supply absent audio metadata but cannot override an explicit
   assert.equal(matchesTeachingAudio("en-GB","Bangla"),false);
   assert.equal(matchesTeachingAudio("es","Hindi"),false);
   assert.equal(matchesTeachingAudio(undefined,"Unknown"),false);
+});
+
+test("a proposal can name the language of an untagged video, but needs a reason and no conflicting tag", () => {
+  const video = {videoId:"zduSFxRajkE",defaultAudioLanguage:undefined as string | undefined,language:"English",languageConfirmed:false};
+  const reviewed = {language:"English",languageNote:"YouTube has no audio tag."};
+  assert.deepEqual(withReviewedLanguage(video,reviewed),{...video,...reviewed,languageConfirmed:true});
+  assert.equal(withReviewedLanguage({...video,defaultAudioLanguage:"en-US"},reviewed).languageConfirmed,true);
+  assert.equal(withReviewedLanguage({...video,defaultAudioLanguage:"hi",language:"Hindi",languageConfirmed:true},reviewed).languageConfirmed,false);
+  assert.equal(withReviewedLanguage(video,{language:"English",languageNote:" "}).languageConfirmed,false);
+  assert.equal(withReviewedLanguage(video,{}),video);
 });
 
 test("regional allow-lists and non-empty block-lists disqualify a global embed", () => {

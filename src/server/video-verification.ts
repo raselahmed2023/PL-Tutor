@@ -21,6 +21,16 @@ export function matchesTeachingAudio(defaultAudioLanguage: unknown, approved: un
   return typeof defaultAudioLanguage === "string" && expected === language(defaultAudioLanguage);
 }
 
+/** An editorial proposal can name the language of an untagged video. Without a reason, or against a conflicting tag, it stays unconfirmed. */
+export function withReviewedLanguage<T extends { defaultAudioLanguage?: string; language: string; languageConfirmed: boolean }>(
+  video: T, reviewed: { language?: string; languageNote?: string },
+): T & { languageNote?: string } {
+  if (!reviewed.language) return video;
+  const { language, languageNote } = reviewed;
+  return { ...video, language, languageNote,
+    languageConfirmed: !!languageNote?.trim() && matchesTeachingAudio(video.defaultAudioLanguage, language) };
+}
+
 export function distinctSegment(
   start: number, end: number, otherStart: number, otherEnd: number, reason: unknown,
 ) {

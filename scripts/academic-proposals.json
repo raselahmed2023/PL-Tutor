@@ -34,6 +34,8 @@
     "rationale": "Chapters on Unicode, BPE implementation, vocabulary, special tokens and SentencePiece. Stop before the closing discussion of tokenization quirks.",
     "start": 0,
     "end": 6701,
+    "language": "English",
+    "languageNote": "YouTube has no audio tag. The title and description are in English and the other lectures used from this series are tagged English.",
     "reference": "https://karpathy.ai/zero-to-hero.html"
   },
   {

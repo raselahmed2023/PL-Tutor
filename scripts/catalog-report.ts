@@ -108,7 +108,7 @@ async function main() {
     "",
     "Staging has "+selected+" of "+total+" sessions with a proposed playlist ("+draftIds.size+" distinct primary IDs, "+alternatives+" backup suggestions). "+(total-selected)+" have no selection, including "+reviewOnly+" needing manual review or targeted retry. All selections require editorial approval. Live placements remain unchanged.",
     "",
-    "Two demo lectures came from the catalog. We checked 77 public embeds from academic syllabi and staged "+manual+" specific proposals. One proposal lacked confirmed audio. Six earlier playlists failed a subsequent relevance check and were withdrawn from staging. A separately reviewed scikit-learn lecture from the cached results was proposed for one of them.",
+    "Two demo lectures came from the catalog. We checked 77 public embeds from academic syllabi and staged "+manual+" specific proposals. One of them, for AI Engineer Class 15, has no audio tag on YouTube, so a reviewer confirmed its language. Six earlier playlists failed a subsequent relevance check and were withdrawn from staging. A separately reviewed scikit-learn lecture from the cached results was proposed for one of them.",
     "",
     "The staging waterfall has completed "+waterfall+" sessions and proposed selections for "+matched+". Discovery labels identify where each ID first appeared. Only official videos.list metadata is used for verification. Sessions without a qualifying selection stay open for review.",
     "",

@@ -6,9 +6,11 @@ import { classVideos, courses, db, moduleItems, modules } from "../src/db";
 import { videoDetails } from "../src/server/youtube-api";
 import { describeVideo, scoreVideo } from "../src/server/youtube-sourcer";
 import { validPlaylist, validTeachingLanguage } from "../src/server/course-quality";
+import { withReviewedLanguage } from "../src/server/video-verification";
 import editorial from "./academic-proposals.json";
 
-type Proposal = { code:string; lesson:string; video:string; start?:number; end?:number; rationale:string };
+type Proposal = { code:string; lesson:string; video:string; start?:number; end?:number; rationale:string;
+  language?:string; languageNote?:string };
 
 // Input links are supplied by an editor from teaching institutions' course pages.
 // No page is requested by this tool. Video properties come only from YouTube.
@@ -30,7 +32,8 @@ async function main() {
   }
   const proposals:Proposal[] = choices ? JSON.parse(readFileSync(join(dir,choices),"utf8")) : editorial;
   for (const proposal of proposals) {
-    const video = verified.find(v=>v.videoId===proposal.video);
+    const found = verified.find(v=>v.videoId===proposal.video);
+    const video = found && withReviewedLanguage(found,proposal);
     const reference = Object.keys(refs).find(key=>refs[key].includes(proposal.video));
     if (!video || !reference || !proposal.rationale.trim()) {
       console.log(proposal.code,proposal.video,"No verified public embed or rationale. Skipped.");
