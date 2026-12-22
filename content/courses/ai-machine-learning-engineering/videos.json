@@ -7,7 +7,7 @@
       "itemOrder": 1,
       "title": "Class 01: Linear Algebra, Probability & Optimization for ML",
       "sourcing": {
-        "reason": "Metadata estimate. Confirm teaching quality and coverage.",
+        "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
         "status": "selected",
         "backups": [
           {
@@ -136,10 +136,11 @@
         ],
         "coverage": {
           "total": 6,
-          "matched": 3
+          "matched": 6
         },
         "searched": 319,
-        "checkedAt": "2026-12-22T05:03:21.432Z",
+        "checkedAt": "2026-12-22T15:54:48.663Z",
+        "rationale": "6 parts cover 6 of 6 outline points.",
         "waterfall": "39f99b49fe4fee68b0f1045cc6d4f5441dfcb199d9ad4e2dea0a373acde3db97",
         "candidates": [
           {
@@ -346,118 +347,270 @@
       "videos": [
         {
           "orderIndex": 1,
-          "youtubeVideoId": "NcPUI7aPFhA",
-          "title": "Lecture 8: Norms of Vectors and Matrices",
-          "durationSeconds": 2961,
+          "youtubeVideoId": "4Ehb_is-MFU",
+          "title": "L4.3 Vectors, Matrices, and Broadcasting",
+          "durationSeconds": 975,
           "youtubeStatus": "active",
           "metadata": {
-            "score": 66,
-            "title": "Lecture 8: Norms of Vectors and Matrices",
-            "videoId": "NcPUI7aPFhA",
+            "score": 39,
+            "title": "L4.3 Vectors, Matrices, and Broadcasting",
+            "covers": [
+              0
+            ],
+            "videoId": "4Ehb_is-MFU",
             "captions": true,
             "coverage": 0.16666666666666666,
             "evidence": {
-              "tier": 0,
-              "spine": 4,
               "coverage": 7.5,
               "duration": 12,
               "language": 10,
-              "freshness": 3.6652272522308413,
-              "credibility": 15,
-              "educational": 14
+              "freshness": 5.112882880299305,
+              "credibility": 0,
+              "educational": 4
             },
             "language": "English",
             "available": true,
-            "channelId": "UCEBb1b_L6zDS3xTUrIALZOw",
-            "discovery": {
-              "provider": "playlist",
-              "playlistId": "PLUl4u3cNGP63oMNUHXqIUcrkS2PivhN3k"
-            },
+            "channelId": "UC_CzsS7UTjcxJ-xXp1ftxtA",
             "estimated": true,
-            "thumbnail": "https://i.ytimg.com/vi/NcPUI7aPFhA/hqdefault.jpg",
+            "rationale": "Covers: Vectors and matrices.",
+            "thumbnail": "https://i.ytimg.com/vi/4Ehb_is-MFU/hqdefault.jpg",
             "embeddable": true,
-            "verifiedAt": "2026-12-22T05:01:20.433Z",
+            "verifiedAt": "2026-12-22T15:54:48.659Z",
             "description": "",
-            "publishedAt": "2019-05-16T16:18:52Z",
-            "channelTitle": "MIT OpenCourseWare",
+            "publishedAt": "2021-02-09T15:21:04Z",
+            "channelTitle": "Sebastian Raschka",
             "privacyStatus": "public",
             "matchedBullets": [
               0
             ],
             "defaultLanguage": "en",
-            "durationSeconds": 2961,
+            "durationSeconds": 975,
             "languageConfirmed": true,
-            "defaultAudioLanguage": "en-US"
+            "defaultAudioLanguage": "en"
           }
         },
         {
           "orderIndex": 2,
-          "youtubeVideoId": "UZYl92ZSPjE",
-          "title": "RMSprop Gradient Descent from scratch | Optimization in ML | Foundations for ML  [Lecture 25]",
-          "durationSeconds": 2507,
+          "youtubeVideoId": "qcFdpBi5i38",
+          "title": "Numerical Optimization Algorithms:  Gradient Descent",
+          "durationSeconds": 2291,
           "youtubeStatus": "active",
           "metadata": {
-            "score": 71,
-            "title": "RMSprop Gradient Descent from scratch | Optimization in ML | Foundations for ML  [Lecture 25]",
-            "videoId": "UZYl92ZSPjE",
+            "score": 41,
+            "title": "Numerical Optimization Algorithms:  Gradient Descent",
+            "covers": [
+              1
+            ],
+            "videoId": "qcFdpBi5i38",
             "captions": false,
-            "coverage": 0.3333333333333333,
+            "coverage": 0.16666666666666666,
             "evidence": {
-              "tier": 12,
-              "spine": 4,
-              "coverage": 15,
+              "coverage": 7.5,
               "duration": 12,
               "language": 10,
-              "freshness": 8.387372207038347,
+              "freshness": 5.637319677325483,
               "credibility": 0,
-              "educational": 10
+              "educational": 6
             },
             "language": "English",
             "available": true,
-            "channelId": "UCdEov4L0bpJ_h6W3sJxkfUA",
-            "discovery": {
-              "provider": "playlist",
-              "playlistId": "PLPTV0NXA_ZSjyVzO7GZqCqV_47-uC2N38"
-            },
+            "channelId": "UCPUuVY7w8brL0r__P8UBgyQ",
             "estimated": true,
-            "thumbnail": "https://i.ytimg.com/vi/UZYl92ZSPjE/hqdefault.jpg",
+            "rationale": "Covers: Gradients and optimization.",
+            "thumbnail": "https://i.ytimg.com/vi/qcFdpBi5i38/hqdefault.jpg",
             "embeddable": true,
-            "verifiedAt": "2026-12-22T05:03:21.253Z",
+            "verifiedAt": "2026-12-22T15:54:48.659Z",
             "description": "",
-            "publishedAt": "2025-01-14T09:30:06Z",
-            "channelTitle": "Vizuara",
+            "publishedAt": "2021-09-27T12:00:24Z",
+            "channelTitle": "Christopher Lum",
             "privacyStatus": "public",
             "matchedBullets": [
-              1,
+              1
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 2291,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 3,
+          "youtubeVideoId": "80kqz8pMlUc",
+          "title": "Probability Distribution Functions and Cumulative Distribution Functions",
+          "durationSeconds": 2859,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 42,
+            "title": "Probability Distribution Functions and Cumulative Distribution Functions",
+            "covers": [
+              2
+            ],
+            "videoId": "80kqz8pMlUc",
+            "captions": false,
+            "coverage": 0.16666666666666666,
+            "evidence": {
+              "coverage": 7.5,
+              "duration": 12,
+              "language": 10,
+              "freshness": 6.595661988923958,
+              "credibility": 0,
+              "educational": 6
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCPUuVY7w8brL0r__P8UBgyQ",
+            "estimated": true,
+            "rationale": "Covers: Probability distributions.",
+            "thumbnail": "https://i.ytimg.com/vi/80kqz8pMlUc/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:48.659Z",
+            "description": "",
+            "publishedAt": "2022-11-21T13:00:04Z",
+            "channelTitle": "Christopher Lum",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              2
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 2859,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 4,
+          "youtubeVideoId": "bAmIAdhCUzg",
+          "title": "Lec-10: Conditional Probability | Probability and Statistics | Most Important Topic",
+          "durationSeconds": 1441,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 52,
+            "title": "Lec-10: Conditional Probability | Probability and Statistics | Most Important Topic",
+            "covers": [
+              3
+            ],
+            "videoId": "bAmIAdhCUzg",
+            "captions": false,
+            "coverage": 0.16666666666666666,
+            "evidence": {
+              "coverage": 7.5,
+              "duration": 12,
+              "language": 10,
+              "freshness": 7.33268584899781,
+              "credibility": 15,
+              "educational": 0
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCJihyK0A38SZ6SdJirEdIOw",
+            "estimated": true,
+            "rationale": "Covers: Conditional probability.",
+            "thumbnail": "https://i.ytimg.com/vi/bAmIAdhCUzg/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:48.659Z",
+            "description": "",
+            "publishedAt": "2023-10-10T13:54:09Z",
+            "channelTitle": "Gate Smashers",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              3
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 1441,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-GB"
+          }
+        },
+        {
+          "orderIndex": 5,
+          "youtubeVideoId": "v_ueBW_5dLg",
+          "title": "What is a Loss Function? Understanding How AI Models Learn",
+          "durationSeconds": 622,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 39,
+            "title": "What is a Loss Function? Understanding How AI Models Learn",
+            "covers": [
+              4
+            ],
+            "videoId": "v_ueBW_5dLg",
+            "captions": true,
+            "coverage": 0.16666666666666666,
+            "evidence": {
+              "coverage": 7.5,
+              "duration": 9,
+              "language": 10,
+              "freshness": 8.368327289834038,
+              "credibility": 0,
+              "educational": 4
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCKWaEZ-_VweaEx1j62do_vQ",
+            "estimated": true,
+            "rationale": "Covers: Loss functions.",
+            "thumbnail": "https://i.ytimg.com/vi/v_ueBW_5dLg/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:48.659Z",
+            "description": "",
+            "publishedAt": "2025-01-06T12:01:19Z",
+            "channelTitle": "IBM Technology",
+            "privacyStatus": "public",
+            "matchedBullets": [
               4
             ],
             "defaultLanguage": "en",
-            "durationSeconds": 2507,
+            "durationSeconds": 622,
             "languageConfirmed": true,
-            "defaultAudioLanguage": "en-IN"
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 6,
+          "youtubeVideoId": "Q81RR3yKn30",
+          "title": "Regularization Part 1: Ridge (L2) Regression",
+          "durationSeconds": 1227,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 54,
+            "title": "Regularization Part 1: Ridge (L2) Regression",
+            "covers": [
+              5
+            ],
+            "videoId": "Q81RR3yKn30",
+            "captions": false,
+            "coverage": 0.16666666666666666,
+            "evidence": {
+              "coverage": 7.5,
+              "duration": 12,
+              "language": 10,
+              "freshness": 3.13037776787525,
+              "credibility": 15,
+              "educational": 6
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCtYLUTtgS3k1Fg4y5tAhLbw",
+            "estimated": true,
+            "rationale": "Covers: Regularization.",
+            "thumbnail": "https://i.ytimg.com/vi/Q81RR3yKn30/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:48.659Z",
+            "description": "",
+            "publishedAt": "2018-09-24T16:59:00Z",
+            "channelTitle": "StatQuest with Josh Starmer",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              5
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 1227,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
           }
         }
       ],
-      "fallbackSuggestions": [
-        {
-          "youtubeVideoId": "61EjKK-_XXU",
-          "title": "Momentum-based gradient descent from scratch: optimization | Foundations for ML  [Lecture 24]",
-          "durationSeconds": 2718,
-          "language": "English"
-        },
-        {
-          "youtubeVideoId": "poE7rz7o0FI",
-          "title": "Stochastic Gradient Descent from scratch | Intro to Optimization | Foundations for ML  [Lecture 23]",
-          "durationSeconds": 2659,
-          "language": "English"
-        },
-        {
-          "youtubeVideoId": "XZyaJLb3DOs",
-          "title": "Introduction to Optimization for Machine Learning [Lecture 22]",
-          "durationSeconds": 3364,
-          "language": "English"
-        }
-      ]
+      "fallbackSuggestions": []
     },
     {
       "itemKey": "m01-i02-class-02-python-ml-pipelines-with-numpy-pandas-scikit-learn",
@@ -503,16 +656,16 @@
             "defaultAudioLanguage": "en"
           }
         ],
-        "reason": "Check coverage, teaching quality and timestamps.",
+        "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
         "status": "selected",
         "backups": [],
         "coverage": {
           "total": 6,
-          "matched": 4
+          "matched": 6
         },
         "searched": 37,
-        "checkedAt": "2026-12-16T09:19:55.042Z",
-        "rationale": "The chapter list covers dataset splits, preprocessing, encoding, metrics, cross-validation, hyperparameter tuning and pipelines. Check the depth of NumPy and Pandas instruction.",
+        "checkedAt": "2026-12-22T15:54:48.665Z",
+        "rationale": "6 parts cover 6 of 6 outline points.",
         "reference": "https://www.youtube.com/watch?v=SIEaLBXr0rk",
         "candidates": []
       },
@@ -526,6 +679,10 @@
           "metadata": {
             "score": 54,
             "title": "Scikit-Learn Full Crash Course - Python Machine Learning",
+            "covers": [
+              0,
+              1
+            ],
             "videoId": "SIEaLBXr0rk",
             "captions": false,
             "coverage": 0.3333333333333333,
@@ -558,6 +715,203 @@
             ],
             "defaultLanguage": "en",
             "durationSeconds": 5636,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 2,
+          "youtubeVideoId": "gQvVlkEn1hk",
+          "title": "5.5 Scikit-learn Transformer API (L05: Machine Learning with Scikit-Learn)",
+          "durationSeconds": 2822,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "5.5 Scikit-learn Transformer API (L05: Machine Learning with Scikit-Learn)",
+            "covers": [
+              1
+            ],
+            "videoId": "gQvVlkEn1hk",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UC_CzsS7UTjcxJ-xXp1ftxtA",
+            "rationale": "Covers: Feature pipelines.",
+            "thumbnail": "https://i.ytimg.com/vi/gQvVlkEn1hk/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:48.659Z",
+            "description": "",
+            "publishedAt": "2020-10-01T01:13:01Z",
+            "channelTitle": "Sebastian Raschka",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 2822,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-US"
+          }
+        },
+        {
+          "orderIndex": 3,
+          "youtubeVideoId": "pGPiRRfNsr0",
+          "title": "Evaluation Metrics For Classification - Full Overview",
+          "durationSeconds": 1644,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Evaluation Metrics For Classification - Full Overview",
+            "covers": [
+              2
+            ],
+            "videoId": "pGPiRRfNsr0",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UC8wZnXYK_CGKlBcZp-GxYPA",
+            "rationale": "Covers: Metric selection.",
+            "thumbnail": "https://i.ytimg.com/vi/pGPiRRfNsr0/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:48.659Z",
+            "description": "",
+            "publishedAt": "2024-12-28T17:00:53Z",
+            "channelTitle": "NeuralNine",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 1644,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 4,
+          "youtubeVideoId": "tYMMgwp3D10",
+          "title": "Lec-44: K-Fold Cross Validation in Machine Learning",
+          "durationSeconds": 592,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 56,
+            "title": "Lec-44: K-Fold Cross Validation in Machine Learning",
+            "covers": [
+              3
+            ],
+            "videoId": "tYMMgwp3D10",
+            "captions": false,
+            "coverage": 0.16666666666666666,
+            "evidence": {
+              "coverage": 7.5,
+              "duration": 9,
+              "language": 10,
+              "freshness": 8.5624121536492,
+              "credibility": 15,
+              "educational": 6
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCJihyK0A38SZ6SdJirEdIOw",
+            "estimated": true,
+            "rationale": "Covers: Cross-validation.",
+            "thumbnail": "https://i.ytimg.com/vi/tYMMgwp3D10/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:48.659Z",
+            "description": "",
+            "publishedAt": "2025-04-01T13:38:22Z",
+            "channelTitle": "Gate Smashers",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              3
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 592,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-GB"
+          }
+        },
+        {
+          "orderIndex": 5,
+          "youtubeVideoId": "PWhK5gePJ_g",
+          "title": "W5_L4: Baseline model",
+          "durationSeconds": 550,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 44,
+            "title": "W5_L4: Baseline model",
+            "covers": [
+              4
+            ],
+            "videoId": "PWhK5gePJ_g",
+            "captions": true,
+            "coverage": 0.3333333333333333,
+            "evidence": {
+              "coverage": 15,
+              "duration": 9,
+              "language": 10,
+              "freshness": 6.099791712508766,
+              "credibility": 0,
+              "educational": 4
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCvKzzGO37oT83K0FwnUucxw",
+            "estimated": true,
+            "rationale": "Covers: Baseline models.",
+            "thumbnail": "https://i.ytimg.com/vi/PWhK5gePJ_g/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:48.659Z",
+            "description": "",
+            "publishedAt": "2022-04-18T04:50:33Z",
+            "channelTitle": "IIT Madras - B.S. Degree Programme",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              3,
+              4
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 550,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-GB"
+          }
+        },
+        {
+          "orderIndex": 6,
+          "youtubeVideoId": "7KJdpxhmkAQ",
+          "title": "Reproducibility in Data Science | NYU",
+          "durationSeconds": 1909,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 34,
+            "title": "Reproducibility in Data Science | NYU",
+            "covers": [
+              5
+            ],
+            "videoId": "7KJdpxhmkAQ",
+            "captions": false,
+            "coverage": 0.16666666666666666,
+            "evidence": {
+              "coverage": 7.5,
+              "duration": 12,
+              "language": 10,
+              "freshness": 4.096240005973205,
+              "credibility": 0,
+              "educational": 0
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCAezwIIm1SfsqdmbQI-65pA",
+            "estimated": true,
+            "rationale": "Covers: Reproducibility.",
+            "thumbnail": "https://i.ytimg.com/vi/7KJdpxhmkAQ/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:48.659Z",
+            "description": "",
+            "publishedAt": "2019-11-22T01:04:53Z",
+            "channelTitle": "AI Council",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              5
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 1909,
             "languageConfirmed": true,
             "defaultAudioLanguage": "en"
           }
@@ -674,15 +1028,16 @@
             "defaultAudioLanguage": "en"
           }
         ],
-        "reason": "Metadata estimate. Confirm teaching quality and coverage.",
+        "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
         "status": "selected",
         "backups": [],
         "coverage": {
           "total": 6,
-          "matched": 1
+          "matched": 5
         },
         "searched": 15,
-        "checkedAt": "2026-12-22T05:03:21.640Z",
+        "checkedAt": "2026-12-22T15:54:48.666Z",
+        "rationale": "6 parts cover 5 of 6 outline points.",
         "waterfall": "3b4475b76e99160a8ba2192454e63c6cb335b8288db6a8c646f0a75e01ab9131",
         "candidates": [
           {
@@ -731,50 +1086,256 @@
       "videos": [
         {
           "orderIndex": 1,
-          "youtubeVideoId": "PAHui7lchMs",
-          "title": "Hindi Machine Learning Tutorial 9 - Logistic Regression (Multiclass Classification)",
-          "durationSeconds": 647,
+          "youtubeVideoId": "zUQr6HAAKp4",
+          "title": "Lec-4: Linear Regression📈 with Real life examples & Calculations | Easiest Explanation",
+          "durationSeconds": 661,
           "youtubeStatus": "active",
           "metadata": {
-            "focus": true,
-            "score": 54,
-            "title": "Hindi Machine Learning Tutorial 9 - Logistic Regression (Multiclass Classification)",
-            "videoId": "PAHui7lchMs",
+            "score": 65,
+            "title": "Lec-4: Linear Regression📈 with Real life examples & Calculations | Easiest Explanation",
+            "covers": [
+              0
+            ],
+            "videoId": "zUQr6HAAKp4",
             "captions": false,
             "coverage": 0.16666666666666666,
             "evidence": {
-              "tier": 0,
-              "spine": 14,
               "coverage": 7.5,
               "duration": 9,
               "language": 10,
-              "freshness": 3.9476738400575453,
-              "credibility": 0,
-              "educational": 10
+              "freshness": 7.233793162740513,
+              "credibility": 15,
+              "educational": 16
             },
-            "language": "Hindi",
+            "language": "English",
             "available": true,
-            "channelId": "UCTmFBhuhMibVoSfYom1uXEg",
-            "discovery": {
-              "spine": "module",
-              "provider": "playlist",
-              "playlistId": "PLPbgcxheSpE0aBsefANDYe2X_-tyJbBMr"
-            },
+            "channelId": "UCJihyK0A38SZ6SdJirEdIOw",
             "estimated": true,
-            "thumbnail": "https://i.ytimg.com/vi/PAHui7lchMs/hqdefault.jpg",
+            "rationale": "Covers: Linear and logistic regression.",
+            "thumbnail": "https://i.ytimg.com/vi/zUQr6HAAKp4/hqdefault.jpg",
             "embeddable": true,
-            "verifiedAt": "2026-12-22T05:01:20.433Z",
+            "verifiedAt": "2026-12-22T15:54:48.659Z",
             "description": "",
-            "publishedAt": "2019-09-17T11:25:36Z",
-            "channelTitle": "codebasics Hindi",
+            "publishedAt": "2023-08-28T05:37:50Z",
+            "channelTitle": "Gate Smashers",
             "privacyStatus": "public",
             "matchedBullets": [
               0
             ],
             "defaultLanguage": "en",
-            "durationSeconds": 647,
+            "durationSeconds": 661,
             "languageConfirmed": true,
-            "defaultAudioLanguage": "hi"
+            "defaultAudioLanguage": "en-GB"
+          }
+        },
+        {
+          "orderIndex": 2,
+          "youtubeVideoId": "yIYKR4sgzI8",
+          "title": "StatQuest: Logistic Regression",
+          "durationSeconds": 528,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 54,
+            "title": "StatQuest: Logistic Regression",
+            "covers": [
+              0
+            ],
+            "videoId": "yIYKR4sgzI8",
+            "captions": true,
+            "coverage": 0.16666666666666666,
+            "evidence": {
+              "coverage": 7.5,
+              "duration": 9,
+              "language": 10,
+              "freshness": 2.667064096947592,
+              "credibility": 15,
+              "educational": 10
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCtYLUTtgS3k1Fg4y5tAhLbw",
+            "estimated": true,
+            "rationale": "Covers: Linear and logistic regression.",
+            "thumbnail": "https://i.ytimg.com/vi/yIYKR4sgzI8/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:48.659Z",
+            "description": "",
+            "publishedAt": "2018-03-05T15:17:39Z",
+            "channelTitle": "StatQuest with Josh Starmer",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              0
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 528,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 3,
+          "youtubeVideoId": "m-at5l3F_ig",
+          "title": "10 Tree Models and Ensembles: Decision Trees, AdaBoost, Gradient Boosting (MLVU2019)",
+          "durationSeconds": 4905,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 30,
+            "title": "10 Tree Models and Ensembles: Decision Trees, AdaBoost, Gradient Boosting (MLVU2019)",
+            "covers": [
+              1
+            ],
+            "videoId": "m-at5l3F_ig",
+            "captions": false,
+            "coverage": 0.16666666666666666,
+            "evidence": {
+              "coverage": 7.5,
+              "duration": 9,
+              "language": 10,
+              "freshness": 3.508475727294429,
+              "credibility": 0,
+              "educational": 0
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCcl2ci40sAKI-E2e-JfTGGg",
+            "estimated": true,
+            "rationale": "Covers: Tree ensembles.",
+            "thumbnail": "https://i.ytimg.com/vi/m-at5l3F_ig/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:48.659Z",
+            "description": "",
+            "publishedAt": "2019-03-09T10:16:17Z",
+            "channelTitle": "MLVU",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              1
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 4905,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 4,
+          "youtubeVideoId": "EPfrD6vtYnM",
+          "title": "Performance Evaluation - The Confusion Matrix",
+          "durationSeconds": 1532,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Performance Evaluation - The Confusion Matrix",
+            "covers": [
+              2
+            ],
+            "videoId": "EPfrD6vtYnM",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UC7vU2kP8oNwvr0GuAqoxYGA",
+            "rationale": "Covers: Precision and recall.",
+            "thumbnail": "https://i.ytimg.com/vi/EPfrD6vtYnM/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:48.659Z",
+            "description": "",
+            "publishedAt": "2021-01-20T15:43:34Z",
+            "channelTitle": "Data and Knowledge Modeling and Analysis",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 1532,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-CA"
+          }
+        },
+        {
+          "orderIndex": 5,
+          "youtubeVideoId": "4jRBRDbJemM",
+          "title": "ROC and AUC, Clearly Explained!",
+          "durationSeconds": 977,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 73,
+            "title": "ROC and AUC, Clearly Explained!",
+            "covers": [
+              3
+            ],
+            "videoId": "4jRBRDbJemM",
+            "captions": true,
+            "coverage": 0.5,
+            "evidence": {
+              "coverage": 22.5,
+              "duration": 12,
+              "language": 10,
+              "freshness": 3.7924307016904537,
+              "credibility": 15,
+              "educational": 10
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCtYLUTtgS3k1Fg4y5tAhLbw",
+            "estimated": true,
+            "rationale": "Covers: ROC and PR curves.",
+            "thumbnail": "https://i.ytimg.com/vi/4jRBRDbJemM/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:48.659Z",
+            "description": "",
+            "publishedAt": "2019-07-11T21:15:02Z",
+            "channelTitle": "StatQuest with Josh Starmer",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              0,
+              2,
+              3
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 977,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 6,
+          "youtubeVideoId": "5K3WcM9onBI",
+          "title": "ROC AUC and Expected Calibration Error Explained | ML Part 18",
+          "durationSeconds": 1015,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 49,
+            "title": "ROC AUC and Expected Calibration Error Explained | ML Part 18",
+            "covers": [
+              4
+            ],
+            "videoId": "5K3WcM9onBI",
+            "captions": true,
+            "coverage": 0.16666666666666666,
+            "evidence": {
+              "coverage": 7.5,
+              "duration": 12,
+              "language": 10,
+              "freshness": 9.979715882861814,
+              "credibility": 0,
+              "educational": 10
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UC_LWT3ZAweh3Dycl1m_VQBA",
+            "estimated": true,
+            "rationale": "Covers: Calibration.",
+            "thumbnail": "https://i.ytimg.com/vi/5K3WcM9onBI/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:48.659Z",
+            "description": "",
+            "publishedAt": "2026-12-13T18:32:27Z",
+            "channelTitle": "Dev With Data",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              4
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 1015,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
           }
         }
       ],
@@ -786,15 +1347,16 @@
       "itemOrder": 2,
       "title": "Conceptual Deep Dive: Bias-Variance, Leakage & Debugging Models",
       "sourcing": {
-        "reason": "Metadata estimate. Confirm teaching quality and coverage.",
+        "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
         "status": "selected",
         "backups": [],
         "coverage": {
           "total": 5,
-          "matched": 1
+          "matched": 5
         },
         "searched": 14,
-        "checkedAt": "2026-12-22T05:03:21.652Z",
+        "checkedAt": "2026-12-22T15:54:48.667Z",
+        "rationale": "5 parts cover 5 of 5 outline points.",
         "waterfall": "4d82c7dba0e908b75bd70926588641e9cc07f029d372d3b92c993ae678ea165e",
         "candidates": [
           {
@@ -851,6 +1413,9 @@
             "focus": true,
             "score": 58,
             "title": "Hindi Machine Learning Tutorial 17 - Bias vs Variance In Machine Learning",
+            "covers": [
+              0
+            ],
             "videoId": "y9x5vyW66Uo",
             "captions": false,
             "coverage": 0.2,
@@ -888,6 +1453,182 @@
             "languageConfirmed": true,
             "defaultAudioLanguage": "hi"
           }
+        },
+        {
+          "orderIndex": 2,
+          "youtubeVideoId": "DK6GaANwshY",
+          "title": "ML01.1 | Target Leakage & Split Hygiene: Point-in-Time Features, Grouped Folds & Fold Isolation",
+          "durationSeconds": 1868,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 51,
+            "title": "ML01.1 | Target Leakage & Split Hygiene: Point-in-Time Features, Grouped Folds & Fold Isolation",
+            "covers": [
+              1
+            ],
+            "videoId": "DK6GaANwshY",
+            "captions": true,
+            "coverage": 0.2,
+            "evidence": {
+              "coverage": 9,
+              "duration": 12,
+              "language": 10,
+              "freshness": 9.933534033376008,
+              "credibility": 0,
+              "educational": 10
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCilcx9YS4P0Z0vVm_n9HYqw",
+            "estimated": true,
+            "rationale": "Covers: Target leakage.",
+            "thumbnail": "https://i.ytimg.com/vi/DK6GaANwshY/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:48.659Z",
+            "description": "",
+            "publishedAt": "2026-11-23T12:44:41Z",
+            "channelTitle": "Dr. Sandeep Grover",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              1
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 1868,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 3,
+          "youtubeVideoId": "EExLxZkNpEE",
+          "title": "Designing Machine Learning Systems | Chapter 8: Data Distribution Shifts & Monitoring",
+          "durationSeconds": 8251,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 38,
+            "title": "Designing Machine Learning Systems | Chapter 8: Data Distribution Shifts & Monitoring",
+            "covers": [
+              2
+            ],
+            "videoId": "EExLxZkNpEE",
+            "captions": false,
+            "coverage": 0.2,
+            "evidence": {
+              "coverage": 9,
+              "duration": 9,
+              "language": 10,
+              "freshness": 9.593085747252644,
+              "credibility": 0,
+              "educational": 0
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCsr3AeLWc7NO1pNLIQrC-dA",
+            "estimated": true,
+            "rationale": "Covers: Distribution shift.",
+            "thumbnail": "https://i.ytimg.com/vi/EExLxZkNpEE/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:48.659Z",
+            "description": "",
+            "publishedAt": "2026-06-27T07:30:04Z",
+            "channelTitle": "onepagecode",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              2
+            ],
+            "defaultLanguage": "en-US",
+            "durationSeconds": 8251,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-US"
+          }
+        },
+        {
+          "orderIndex": 4,
+          "youtubeVideoId": "VUvShOEFdQo",
+          "title": "13.4.2 Feature Permutation Importance (L13: Feature Selection)",
+          "durationSeconds": 1016,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 41,
+            "title": "13.4.2 Feature Permutation Importance (L13: Feature Selection)",
+            "covers": [
+              3
+            ],
+            "videoId": "VUvShOEFdQo",
+            "captions": true,
+            "coverage": 0.2,
+            "evidence": {
+              "coverage": 9,
+              "duration": 12,
+              "language": 10,
+              "freshness": 5.850116092821802,
+              "credibility": 0,
+              "educational": 4
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UC_CzsS7UTjcxJ-xXp1ftxtA",
+            "estimated": true,
+            "rationale": "Covers: Feature importance pitfalls.",
+            "thumbnail": "https://i.ytimg.com/vi/VUvShOEFdQo/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:48.659Z",
+            "description": "",
+            "publishedAt": "2021-12-29T18:27:17Z",
+            "channelTitle": "Sebastian Raschka",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              3
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 1016,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 5,
+          "youtubeVideoId": "XTtcACk9LP4",
+          "title": "ML05.3 | Debug a Neural Network: Overfit One Batch, Loss at Init, Label and Data Sanity Checks",
+          "durationSeconds": 1465,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 47,
+            "title": "ML05.3 | Debug a Neural Network: Overfit One Batch, Loss at Init, Label and Data Sanity Checks",
+            "covers": [
+              4
+            ],
+            "videoId": "XTtcACk9LP4",
+            "captions": false,
+            "coverage": 0.2,
+            "evidence": {
+              "coverage": 9,
+              "duration": 12,
+              "language": 10,
+              "freshness": 9.940920209738172,
+              "credibility": 0,
+              "educational": 6
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCilcx9YS4P0Z0vVm_n9HYqw",
+            "estimated": true,
+            "rationale": "Covers: Ablation sanity checks.",
+            "thumbnail": "https://i.ytimg.com/vi/XTtcACk9LP4/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:48.659Z",
+            "description": "",
+            "publishedAt": "2026-11-26T18:26:29Z",
+            "channelTitle": "Dr. Sandeep Grover",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              4
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 1465,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
         }
       ],
       "fallbackSuggestions": []
@@ -898,7 +1639,7 @@
       "itemOrder": 1,
       "title": "Class 04: Feature Stores, Training Pipelines & Model Registry",
       "sourcing": {
-        "reason": "Metadata estimate. Confirm teaching quality and coverage.",
+        "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
         "status": "selected",
         "backups": [
           {
@@ -1034,10 +1775,11 @@
         ],
         "coverage": {
           "total": 6,
-          "matched": 4
+          "matched": 6
         },
         "searched": 55,
-        "checkedAt": "2026-12-22T05:03:21.819Z",
+        "checkedAt": "2026-12-22T15:54:48.668Z",
+        "rationale": "5 parts cover 6 of 6 outline points.",
         "waterfall": "9ea813d0bf217df89d774e85a14a23919ba0304834aeb4dc382e47e5fd6ab551",
         "candidates": [
           {
@@ -1259,125 +2001,193 @@
       "videos": [
         {
           "orderIndex": 1,
-          "youtubeVideoId": "2amxzJomLQI",
-          "title": "Data Versioning & Lineage Tracking: DVC & LakeFS for Reliable ML | Uplatz",
-          "durationSeconds": 426,
+          "youtubeVideoId": "-ydEYWhYlYw",
+          "title": "Introducing Amazon SageMaker Feature Store - AWS re:Invent 2020",
+          "durationSeconds": 979,
           "youtubeStatus": "active",
           "metadata": {
-            "focus": true,
-            "score": 65,
-            "title": "Data Versioning & Lineage Tracking: DVC & LakeFS for Reliable ML | Uplatz",
-            "videoId": "2amxzJomLQI",
+            "score": 0,
+            "title": "Introducing Amazon SageMaker Feature Store - AWS re:Invent 2020",
+            "covers": [
+              0
+            ],
+            "videoId": "-ydEYWhYlYw",
             "captions": false,
-            "coverage": 0.5,
-            "evidence": {
-              "tier": 0,
-              "spine": 14,
-              "coverage": 22.5,
-              "duration": 9,
-              "language": 10,
-              "freshness": 9.100700074414194,
-              "credibility": 0,
-              "educational": 0
-            },
+            "coverage": 0,
             "language": "English",
             "available": true,
-            "channelId": "UCmV-T7lTMIf1pIWqo2yKMQw",
-            "discovery": {
-              "spine": "module",
-              "provider": "playlist",
-              "playlistId": "PLTndtixj8kK19tCmaoJMWBMrTkZxTebg6"
-            },
-            "estimated": true,
-            "thumbnail": "https://i.ytimg.com/vi/2amxzJomLQI/hqdefault.jpg",
+            "channelId": "UCVonoXm3SI_Q0ZNHd5JPawA",
+            "rationale": "Covers: Feature pipelines.",
+            "thumbnail": "https://i.ytimg.com/vi/-ydEYWhYlYw/hqdefault.jpg",
             "embeddable": true,
-            "verifiedAt": "2026-12-22T05:03:21.253Z",
+            "verifiedAt": "2026-12-22T15:54:48.659Z",
             "description": "",
-            "publishedAt": "2025-11-23T01:08:25Z",
-            "channelTitle": "Uplatz",
+            "publishedAt": "2020-12-02T11:44:33Z",
+            "channelTitle": "Julien Simon",
             "privacyStatus": "public",
-            "matchedBullets": [
-              0,
-              1,
-              3
-            ],
-            "defaultLanguage": "en-GB",
-            "durationSeconds": 426,
+            "defaultLanguage": "en",
+            "durationSeconds": 979,
             "languageConfirmed": true,
             "defaultAudioLanguage": "en"
           }
         },
         {
           "orderIndex": 2,
-          "youtubeVideoId": "85VFcR9094c",
-          "title": "MLflow vs Weights & Biases | Which MLOps Tracking Platform Should You Choose? | Uplatz",
-          "durationSeconds": 494,
+          "youtubeVideoId": "Gbd1zZAs9XQ",
+          "title": "MLflow Tutorial for Beginners | Experiment Tracking & Model Registry",
+          "durationSeconds": 4200,
           "youtubeStatus": "active",
           "metadata": {
-            "focus": true,
-            "score": 65,
-            "title": "MLflow vs Weights & Biases | Which MLOps Tracking Platform Should You Choose? | Uplatz",
-            "videoId": "85VFcR9094c",
+            "score": 63,
+            "title": "MLflow Tutorial for Beginners | Experiment Tracking & Model Registry",
+            "covers": [
+              1,
+              2
+            ],
+            "videoId": "Gbd1zZAs9XQ",
             "captions": false,
-            "coverage": 0.5,
+            "coverage": 0.3333333333333333,
             "evidence": {
-              "tier": 0,
-              "spine": 14,
-              "coverage": 22.5,
-              "duration": 9,
+              "coverage": 15,
+              "duration": 12,
               "language": 10,
-              "freshness": 9.76887105390883,
+              "freshness": 9.98979456961239,
+              "credibility": 0,
+              "educational": 16
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCqwnZY3_wzU2-abHtYx4v8g",
+            "estimated": true,
+            "rationale": "Covers: Experiment tracking; Model registry.",
+            "thumbnail": "https://i.ytimg.com/vi/Gbd1zZAs9XQ/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:48.659Z",
+            "description": "",
+            "publishedAt": "2026-12-18T04:33:38Z",
+            "channelTitle": "Cloudsoft Solutions",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              1,
+              2
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 4200,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 3,
+          "youtubeVideoId": "D_Ha_bNviHk",
+          "title": "Master MLOps: Getting Started with Data Version Control (DVC)",
+          "durationSeconds": 1403,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 46,
+            "title": "Master MLOps: Getting Started with Data Version Control (DVC)",
+            "covers": [
+              3
+            ],
+            "videoId": "D_Ha_bNviHk",
+            "captions": false,
+            "coverage": 0.3333333333333333,
+            "evidence": {
+              "coverage": 15,
+              "duration": 12,
+              "language": 10,
+              "freshness": 8.877727851399769,
               "credibility": 0,
               "educational": 0
             },
             "language": "English",
             "available": true,
-            "channelId": "UCmV-T7lTMIf1pIWqo2yKMQw",
-            "discovery": {
-              "spine": "module",
-              "provider": "playlist",
-              "playlistId": "PLTndtixj8kK19tCmaoJMWBMrTkZxTebg6"
-            },
+            "channelId": "UCFKxdpoc4KdMjUaAsMi7gmg",
             "estimated": true,
-            "thumbnail": "https://i.ytimg.com/vi/85VFcR9094c/hqdefault.jpg",
+            "rationale": "Covers: Data versioning.",
+            "thumbnail": "https://i.ytimg.com/vi/D_Ha_bNviHk/hqdefault.jpg",
             "embeddable": true,
-            "verifiedAt": "2026-12-22T05:03:21.253Z",
+            "verifiedAt": "2026-12-22T15:54:48.659Z",
             "description": "",
-            "publishedAt": "2026-09-11T21:45:52Z",
-            "channelTitle": "Uplatz",
+            "publishedAt": "2025-08-17T18:30:30Z",
+            "channelTitle": "MLWorks",
             "privacyStatus": "public",
             "matchedBullets": [
               1,
-              2,
               3
             ],
-            "defaultLanguage": "en-GB",
-            "durationSeconds": 494,
+            "defaultLanguage": "en",
+            "durationSeconds": 1403,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-IN"
+          }
+        },
+        {
+          "orderIndex": 4,
+          "youtubeVideoId": "7iD3zd-Jc28",
+          "title": "Kaushik Holla - Retrain, Recalibrate, or Neither? Diagnosing Model Degradation - PyData Global 2026",
+          "durationSeconds": 1841,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Kaushik Holla - Retrain, Recalibrate, or Neither? Diagnosing Model Degradation - PyData Global 2026",
+            "covers": [
+              4
+            ],
+            "videoId": "7iD3zd-Jc28",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCOjD18EJYcsBog4IozkF_7w",
+            "rationale": "Covers: Retraining triggers.",
+            "thumbnail": "https://i.ytimg.com/vi/7iD3zd-Jc28/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:48.659Z",
+            "description": "",
+            "publishedAt": "2026-12-18T14:30:09Z",
+            "channelTitle": "PyData",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 1841,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 5,
+          "youtubeVideoId": "yJz2-LqO9qo",
+          "title": "Reproducible Machine Learning Using DVC",
+          "durationSeconds": 1463,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Reproducible Machine Learning Using DVC",
+            "covers": [
+              5
+            ],
+            "videoId": "yJz2-LqO9qo",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCOjD18EJYcsBog4IozkF_7w",
+            "rationale": "Covers: Reproducible artifacts.",
+            "thumbnail": "https://i.ytimg.com/vi/yJz2-LqO9qo/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:48.659Z",
+            "description": "",
+            "publishedAt": "2026-08-23T07:00:31Z",
+            "channelTitle": "PyData",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 1463,
             "languageConfirmed": true,
             "defaultAudioLanguage": "en"
           }
         }
       ],
-      "fallbackSuggestions": [
-        {
-          "youtubeVideoId": "fxIKuePE3fE",
-          "title": "Feature Stores: What They Are & When You Really Need One | Uplatz",
-          "durationSeconds": 413,
-          "language": "English"
-        },
-        {
-          "youtubeVideoId": "KkiqTLQbAys",
-          "title": "Experiment Tracking with MLflow, Weights & Biases & Neptune: Organizing the ML Workflow | Uplatz",
-          "durationSeconds": 405,
-          "language": "English"
-        },
-        {
-          "youtubeVideoId": "TN9Vkv-iXOM",
-          "title": "Reproducible ML Experiments: Best Practices for Reliable AI | Uplatz",
-          "durationSeconds": 394,
-          "language": "English"
-        }
-      ]
+      "fallbackSuggestions": []
     },
     {
       "itemKey": "m03-i02-class-05-deploying-models-with-fastapi-docker-monitoring",
@@ -1385,15 +2195,16 @@
       "itemOrder": 2,
       "title": "Class 05: Deploying Models with FastAPI, Docker & Monitoring",
       "sourcing": {
-        "reason": "Metadata estimate. Confirm teaching quality and coverage.",
+        "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
         "status": "selected",
         "backups": [],
         "coverage": {
           "total": 6,
-          "matched": 3
+          "matched": 6
         },
         "searched": 53,
-        "checkedAt": "2026-12-22T05:03:21.852Z",
+        "checkedAt": "2026-12-22T15:54:48.669Z",
+        "rationale": "5 parts cover 6 of 6 outline points.",
         "waterfall": "d5eb8eac4a082f4263a6328747b7fa191c2f296ea7ddf57dcc24ba43e105651a",
         "candidates": [
           {
@@ -1526,97 +2337,173 @@
       "videos": [
         {
           "orderIndex": 1,
-          "youtubeVideoId": "zr2wjXsbfb8",
-          "title": "Building ML APIs with FastAPI & Flask: Serve Models as Real Applications | Uplatz",
-          "durationSeconds": 462,
+          "youtubeVideoId": "pJ_nCklQ65w",
+          "title": "How to Deploy ML Solutions with FastAPI, Docker, & AWS",
+          "durationSeconds": 1728,
           "youtubeStatus": "active",
           "metadata": {
-            "focus": true,
-            "score": 50,
-            "title": "Building ML APIs with FastAPI & Flask: Serve Models as Real Applications | Uplatz",
-            "videoId": "zr2wjXsbfb8",
+            "score": 0,
+            "title": "How to Deploy ML Solutions with FastAPI, Docker, & AWS",
+            "covers": [
+              0,
+              1
+            ],
+            "videoId": "pJ_nCklQ65w",
             "captions": false,
-            "coverage": 0.16666666666666666,
-            "evidence": {
-              "tier": 0,
-              "spine": 14,
-              "coverage": 7.5,
-              "duration": 9,
-              "language": 10,
-              "freshness": 9.100529248105053,
-              "credibility": 0,
-              "educational": 0
-            },
+            "coverage": 0,
             "language": "English",
             "available": true,
-            "channelId": "UCmV-T7lTMIf1pIWqo2yKMQw",
-            "discovery": {
-              "spine": "module",
-              "provider": "playlist",
-              "playlistId": "PLTndtixj8kK19tCmaoJMWBMrTkZxTebg6"
-            },
-            "estimated": true,
-            "thumbnail": "https://i.ytimg.com/vi/zr2wjXsbfb8/hqdefault.jpg",
+            "channelId": "UCa9gErQ9AE5jT2DZLjXBIdA",
+            "rationale": "Covers: Model serving APIs; Container packaging.",
+            "thumbnail": "https://i.ytimg.com/vi/pJ_nCklQ65w/hqdefault.jpg",
             "embeddable": true,
-            "verifiedAt": "2026-12-22T05:03:21.254Z",
+            "verifiedAt": "2026-12-22T15:54:48.659Z",
             "description": "",
-            "publishedAt": "2025-11-22T23:20:36Z",
-            "channelTitle": "Uplatz",
+            "publishedAt": "2024-05-18T15:24:22Z",
+            "channelTitle": "Shaw Talebi",
             "privacyStatus": "public",
-            "matchedBullets": [
-              0
+            "defaultLanguage": "en",
+            "durationSeconds": 1728,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-US"
+          }
+        },
+        {
+          "orderIndex": 2,
+          "youtubeVideoId": "CrH_rJQ0Jz0",
+          "title": "Core System Performance Metrics: Latency, Throughput, p99, RPS, QPS & Bandwidth (Masterclass)",
+          "durationSeconds": 1647,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Core System Performance Metrics: Latency, Throughput, p99, RPS, QPS & Bandwidth (Masterclass)",
+            "covers": [
+              2
             ],
-            "defaultLanguage": "en-GB",
-            "durationSeconds": 462,
+            "videoId": "CrH_rJQ0Jz0",
+            "captions": true,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCd0L83mMeQ4Ioy4IjaSYhvA",
+            "rationale": "Covers: Latency budgets.",
+            "thumbnail": "https://i.ytimg.com/vi/CrH_rJQ0Jz0/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:48.659Z",
+            "description": "",
+            "publishedAt": "2026-11-29T04:00:31Z",
+            "channelTitle": "Dinesh Varyani",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 1647,
             "languageConfirmed": true,
             "defaultAudioLanguage": "en"
           }
         },
         {
-          "orderIndex": 2,
-          "youtubeVideoId": "L7_Yoer002E",
-          "title": "Logging & Debugging ML Systems: Fixing Failures Before They Break AI | Uplatz",
-          "durationSeconds": 373,
+          "orderIndex": 3,
+          "youtubeVideoId": "F4GcwkTk6JY",
+          "title": "🔥 Infra and Model Monitoring In MLOps | Promethus + Grafana + Evidently | Master MLOps",
+          "durationSeconds": 1203,
           "youtubeStatus": "active",
           "metadata": {
-            "focus": true,
-            "score": 57,
-            "title": "Logging & Debugging ML Systems: Fixing Failures Before They Break AI | Uplatz",
-            "videoId": "L7_Yoer002E",
+            "score": 39,
+            "title": "🔥 Infra and Model Monitoring In MLOps | Promethus + Grafana + Evidently | Master MLOps",
+            "covers": [
+              3
+            ],
+            "videoId": "F4GcwkTk6JY",
             "captions": false,
-            "coverage": 0.3333333333333333,
+            "coverage": 0.16666666666666666,
             "evidence": {
-              "tier": 0,
-              "spine": 14,
-              "coverage": 15,
-              "duration": 9,
+              "coverage": 7.5,
+              "duration": 12,
               "language": 10,
-              "freshness": 9.100485175203438,
+              "freshness": 9.363696418902789,
               "credibility": 0,
               "educational": 0
             },
             "language": "English",
             "available": true,
-            "channelId": "UCmV-T7lTMIf1pIWqo2yKMQw",
-            "discovery": {
-              "spine": "module",
-              "provider": "playlist",
-              "playlistId": "PLTndtixj8kK19tCmaoJMWBMrTkZxTebg6"
-            },
+            "channelId": "UCFKxdpoc4KdMjUaAsMi7gmg",
             "estimated": true,
-            "thumbnail": "https://i.ytimg.com/vi/L7_Yoer002E/hqdefault.jpg",
+            "rationale": "Covers: Drift monitoring.",
+            "thumbnail": "https://i.ytimg.com/vi/F4GcwkTk6JY/hqdefault.jpg",
             "embeddable": true,
-            "verifiedAt": "2026-12-22T05:03:21.253Z",
+            "verifiedAt": "2026-12-22T15:54:48.659Z",
             "description": "",
-            "publishedAt": "2025-11-22T22:52:47Z",
-            "channelTitle": "Uplatz",
+            "publishedAt": "2026-03-18T18:30:32Z",
+            "channelTitle": "MLWorks",
             "privacyStatus": "public",
             "matchedBullets": [
-              3,
+              3
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 1203,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-IN"
+          }
+        },
+        {
+          "orderIndex": 4,
+          "youtubeVideoId": "488iO8bWSuA",
+          "title": "ML/AI in the Real World | 04.2: Shadow, Canary & Rollback",
+          "durationSeconds": 877,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "ML/AI in the Real World | 04.2: Shadow, Canary & Rollback",
+            "covers": [
+              4
+            ],
+            "videoId": "488iO8bWSuA",
+            "captions": true,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCilcx9YS4P0Z0vVm_n9HYqw",
+            "rationale": "Covers: Rollback strategy.",
+            "thumbnail": "https://i.ytimg.com/vi/488iO8bWSuA/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:48.659Z",
+            "description": "",
+            "publishedAt": "2026-11-02T18:40:31Z",
+            "channelTitle": "Dr. Sandeep Grover",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 877,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 5,
+          "youtubeVideoId": "-ARI4Cz-awo",
+          "title": "Python Tutorial: Logging Basics - Logging to Files, Setting Levels, and Formatting",
+          "durationSeconds": 865,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Python Tutorial: Logging Basics - Logging to Files, Setting Levels, and Formatting",
+            "covers": [
               5
             ],
-            "defaultLanguage": "en-GB",
-            "durationSeconds": 373,
+            "videoId": "-ARI4Cz-awo",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCCezIgC97PvUuR4_gbFUs5g",
+            "rationale": "Covers: Logging and alerts.",
+            "thumbnail": "https://i.ytimg.com/vi/-ARI4Cz-awo/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:48.659Z",
+            "description": "",
+            "publishedAt": "2017-03-15T16:00:00Z",
+            "channelTitle": "Corey Schafer",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 865,
             "languageConfirmed": true,
             "defaultAudioLanguage": "en"
           }
@@ -1630,7 +2517,7 @@
       "itemOrder": 1,
       "title": "Class 06: Research Problem Formulation & Literature Review",
       "sourcing": {
-        "reason": "Metadata estimate. Confirm teaching quality and coverage.",
+        "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
         "status": "selected",
         "backups": [
           {
@@ -1716,10 +2603,11 @@
         ],
         "coverage": {
           "total": 6,
-          "matched": 3
+          "matched": 5
         },
         "searched": 360,
-        "checkedAt": "2026-12-22T05:03:28.175Z",
+        "checkedAt": "2026-12-22T15:54:48.671Z",
+        "rationale": "6 parts cover 5 of 6 outline points.",
         "waterfall": "37939af98c903a76562b7ae5225159be186bb017312801c9b3eede791315f91f",
         "candidates": [
           {
@@ -1921,6 +2809,51 @@
       "videos": [
         {
           "orderIndex": 1,
+          "youtubeVideoId": "9sEcrdtquBM",
+          "title": "FINER Criteria: Is Your Research Question Worth Studying? | Research Voyage 381 Ep 4",
+          "durationSeconds": 483,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 54,
+            "title": "FINER Criteria: Is Your Research Question Worth Studying? | Research Voyage 381 Ep 4",
+            "covers": [
+              0
+            ],
+            "videoId": "9sEcrdtquBM",
+            "captions": true,
+            "coverage": 0.3333333333333333,
+            "evidence": {
+              "coverage": 15,
+              "duration": 9,
+              "language": 10,
+              "freshness": 9.977492408880904,
+              "credibility": 0,
+              "educational": 10
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UC-NF7qtprFvvNeYxgkUZJlg",
+            "estimated": true,
+            "rationale": "Covers: FINER criteria.",
+            "thumbnail": "https://i.ytimg.com/vi/9sEcrdtquBM/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:48.659Z",
+            "description": "",
+            "publishedAt": "2026-12-12T19:09:06Z",
+            "channelTitle": "Dr Waqas Khalid",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              0,
+              2
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 483,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 2,
           "youtubeVideoId": "08TmrSpSi7Q",
           "title": "Full Guide to Writing Your Literature Review FAST (Step-By-Step + AI)",
           "durationSeconds": 1920,
@@ -1928,6 +2861,9 @@
           "metadata": {
             "score": 56,
             "title": "Full Guide to Writing Your Literature Review FAST (Step-By-Step + AI)",
+            "covers": [
+              1
+            ],
             "videoId": "08TmrSpSi7Q",
             "captions": false,
             "coverage": 0.16666666666666666,
@@ -1965,67 +2901,171 @@
           }
         },
         {
-          "orderIndex": 2,
-          "youtubeVideoId": "htea9V8en4I",
-          "title": "✅AI Tools for Research & Publications | Literature Review, Research Writing & PhD | Dr. Farukh",
-          "durationSeconds": 5668,
+          "orderIndex": 3,
+          "youtubeVideoId": "SwIp6_EY-_Q",
+          "title": "How to do Systematic Literature Review (SLR) using AI Tool | Prisma Step-by-step Tutorial",
+          "durationSeconds": 726,
           "youtubeStatus": "active",
           "metadata": {
-            "score": 51,
-            "title": "✅AI Tools for Research & Publications | Literature Review, Research Writing & PhD | Dr. Farukh",
-            "videoId": "htea9V8en4I",
+            "score": 46,
+            "title": "How to do Systematic Literature Review (SLR) using AI Tool | Prisma Step-by-step Tutorial",
+            "covers": [
+              1
+            ],
+            "videoId": "SwIp6_EY-_Q",
             "captions": false,
-            "coverage": 0.5,
+            "coverage": 0.16666666666666666,
             "evidence": {
-              "tier": 0,
-              "spine": 0,
-              "coverage": 22.5,
+              "coverage": 7.5,
               "duration": 9,
               "language": 10,
-              "freshness": 9.983879922269121,
+              "freshness": 9.928948476489552,
               "credibility": 0,
-              "educational": 0
+              "educational": 10
             },
             "language": "English",
             "available": true,
-            "channelId": "UClnEzcXnMEzUYJGnoISsJMg",
-            "discovery": {
-              "provider": "local"
-            },
+            "channelId": "UCc5-Xb17fw1I0EOoIuzN2xw",
             "estimated": true,
-            "thumbnail": "https://i.ytimg.com/vi/htea9V8en4I/hqdefault.jpg",
+            "rationale": "Covers: Systematic literature search.",
+            "thumbnail": "https://i.ytimg.com/vi/SwIp6_EY-_Q/hqdefault.jpg",
             "embeddable": true,
-            "verifiedAt": "2026-12-22T05:03:28.099Z",
+            "verifiedAt": "2026-12-22T15:54:48.659Z",
             "description": "",
-            "publishedAt": "2026-12-15T03:29:15Z",
-            "channelTitle": "Prof. Rahul Pandya - IIT Dharwad",
+            "publishedAt": "2026-11-21T12:30:30Z",
+            "channelTitle": "WiseUp Communications",
             "privacyStatus": "public",
             "matchedBullets": [
-              1,
-              2,
+              1
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 726,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-IN"
+          }
+        },
+        {
+          "orderIndex": 4,
+          "youtubeVideoId": "fkFgeB-th0U",
+          "title": "Thesis কীভাবে শুরু করবেন? Complete Thesis Roadmap 2026 | Topic, Research Gap, Supervisor,Publication",
+          "durationSeconds": 789,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 36,
+            "title": "Thesis কীভাবে শুরু করবেন? Complete Thesis Roadmap 2026 | Topic, Research Gap, Supervisor,Publication",
+            "covers": [
+              2
+            ],
+            "videoId": "fkFgeB-th0U",
+            "captions": false,
+            "coverage": 0.16666666666666666,
+            "evidence": {
+              "coverage": 7.5,
+              "duration": 9,
+              "language": 10,
+              "freshness": 9.728219544842869,
+              "credibility": 0,
+              "educational": 0
+            },
+            "language": "Bangla",
+            "available": true,
+            "channelId": "UCFQWKpr76SmA9YsrxL_6kxw",
+            "estimated": true,
+            "rationale": "Covers: Research gap mapping.",
+            "thumbnail": "https://i.ytimg.com/vi/fkFgeB-th0U/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:48.659Z",
+            "description": "",
+            "publishedAt": "2026-08-25T13:00:02Z",
+            "channelTitle": "Compilation Error by Ikram",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              2
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 789,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "bn"
+          }
+        },
+        {
+          "orderIndex": 5,
+          "youtubeVideoId": "40xaqYhcdas",
+          "title": "How to Use Zotero: Complete Tutorial || Zotero for Windows || Research Publications | Dr. Akash Bhoi",
+          "durationSeconds": 1245,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 46,
+            "title": "How to Use Zotero: Complete Tutorial || Zotero for Windows || Research Publications | Dr. Akash Bhoi",
+            "covers": [
+              3
+            ],
+            "videoId": "40xaqYhcdas",
+            "captions": false,
+            "coverage": 0.16666666666666666,
+            "evidence": {
+              "coverage": 7.5,
+              "duration": 12,
+              "language": 10,
+              "freshness": 6.8252899283109825,
+              "credibility": 0,
+              "educational": 10
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCiM15CoRMXuhI5q9q9_b15A",
+            "estimated": true,
+            "rationale": "Covers: Citation management.",
+            "thumbnail": "https://i.ytimg.com/vi/40xaqYhcdas/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:48.659Z",
+            "description": "",
+            "publishedAt": "2023-03-02T04:30:12Z",
+            "channelTitle": "eSupport for Research",
+            "privacyStatus": "public",
+            "matchedBullets": [
               3
             ],
             "defaultLanguage": "en",
-            "durationSeconds": 5668,
+            "durationSeconds": 1245,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 6,
+          "youtubeVideoId": "MOBs6MNepDk",
+          "title": "PyCon.DE 2018: Reproducibility, And Selection Bias In Machine Learning - Valerio Maggio",
+          "durationSeconds": 2070,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "PyCon.DE 2018: Reproducibility, And Selection Bias In Machine Learning - Valerio Maggio",
+            "covers": [
+              5
+            ],
+            "videoId": "MOBs6MNepDk",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCji5VWDkGzuRenyRQZ9OpFQ",
+            "rationale": "Covers: Reproducibility planning.",
+            "thumbnail": "https://i.ytimg.com/vi/MOBs6MNepDk/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:48.659Z",
+            "description": "",
+            "publishedAt": "2018-11-05T19:26:02Z",
+            "channelTitle": "PyCon DE",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 2070,
             "languageConfirmed": true,
             "defaultAudioLanguage": "en"
           }
         }
       ],
-      "fallbackSuggestions": [
-        {
-          "youtubeVideoId": "Vu9pqLD-yHs",
-          "title": "How to do Literature Review using AI Tool | Step-by-step Demo",
-          "durationSeconds": 762,
-          "language": "English"
-        },
-        {
-          "youtubeVideoId": "Mcz64BZEuv0",
-          "title": "লেকচার ৫.১ঃ রিসার্চ/লিটারেচার গ্যাপ বের করার উপায় । How to Find Out Research/Literature Gaps? । BRBD",
-          "durationSeconds": 1536,
-          "language": "Bangla"
-        }
-      ]
+      "fallbackSuggestions": []
     },
     {
       "itemKey": "m04-i02-class-07-experimental-design-ablation-studies-reproducibility",
@@ -2033,12 +3073,16 @@
       "itemOrder": 2,
       "title": "Class 07: Experimental Design, Ablation Studies & Reproducibility",
       "sourcing": {
-        "reason": "Chosen in topic review. Confirm teaching quality and coverage.",
+        "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
         "status": "selected",
         "backups": [],
+        "coverage": {
+          "total": 6,
+          "matched": 5
+        },
         "searched": 359,
-        "checkedAt": "2026-12-22T12:40:16.061Z",
-        "rationale": "Ablation studies, then designing ML experiments with statistical tests. Reproducibility is not covered.",
+        "checkedAt": "2026-12-22T15:54:48.672Z",
+        "rationale": "5 parts cover 5 of 6 outline points.",
         "waterfall": "f9917b8f3b9736e4828456717895e53907fe74e99092780ab0376b70f33346eb",
         "candidates": [
           {
@@ -2093,6 +3137,9 @@
           "metadata": {
             "score": 0,
             "title": "Training and Validation Methodology - Ablation Studies",
+            "covers": [
+              1
+            ],
             "videoId": "4Ko-wt0aITg",
             "captions": false,
             "coverage": 0,
@@ -2115,29 +3162,128 @@
         },
         {
           "orderIndex": 2,
-          "youtubeVideoId": "l1rmrPcGtt8",
-          "title": "How to Design Machine Learning Experiments (Step-by-Step)",
-          "durationSeconds": 6588,
+          "youtubeVideoId": "BfoeXjX2v0Q",
+          "title": "MLVU 3.5: Statistics for Machine Learning Experiments",
+          "durationSeconds": 974,
           "youtubeStatus": "active",
           "metadata": {
             "score": 0,
-            "title": "How to Design Machine Learning Experiments (Step-by-Step)",
-            "videoId": "l1rmrPcGtt8",
+            "title": "MLVU 3.5: Statistics for Machine Learning Experiments",
+            "covers": [
+              2
+            ],
+            "videoId": "BfoeXjX2v0Q",
             "captions": false,
             "coverage": 0,
             "language": "English",
             "available": true,
-            "channelId": "UC1OAkicJ-2GGGLHf-QXh-Kg",
-            "rationale": "Ablation studies, then designing ML experiments with statistical tests. Reproducibility is not covered.",
-            "thumbnail": "https://i.ytimg.com/vi/l1rmrPcGtt8/hqdefault.jpg",
+            "channelId": "UCcl2ci40sAKI-E2e-JfTGGg",
+            "rationale": "Covers: Statistical significance.",
+            "thumbnail": "https://i.ytimg.com/vi/BfoeXjX2v0Q/hqdefault.jpg",
             "embeddable": true,
-            "verifiedAt": "2026-12-22T12:40:15.966Z",
+            "verifiedAt": "2026-12-22T15:54:48.659Z",
             "description": "",
-            "publishedAt": "2022-04-06T06:59:42Z",
-            "channelTitle": "MLDawn",
+            "publishedAt": "2021-02-06T11:17:35Z",
+            "channelTitle": "MLVU",
             "privacyStatus": "public",
             "defaultLanguage": "en",
-            "durationSeconds": 6588,
+            "durationSeconds": 974,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 3,
+          "youtubeVideoId": "cTy1FmXFoA4",
+          "title": "Confidence intervals - simply explained",
+          "durationSeconds": 772,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Confidence intervals - simply explained",
+            "covers": [
+              3
+            ],
+            "videoId": "cTy1FmXFoA4",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCZQqrFW2VkirBF2a-aV1Fdw",
+            "rationale": "Covers: Error bars.",
+            "thumbnail": "https://i.ytimg.com/vi/cTy1FmXFoA4/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:48.659Z",
+            "description": "",
+            "publishedAt": "2021-06-05T16:59:40Z",
+            "channelTitle": "TileStats",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 772,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 4,
+          "youtubeVideoId": "Ob9llA_QhQY",
+          "title": "How to Release Code With Github",
+          "durationSeconds": 467,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "How to Release Code With Github",
+            "covers": [
+              4
+            ],
+            "videoId": "Ob9llA_QhQY",
+            "captions": true,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCrY1Ro4UXwMib9Qug3eJNWA",
+            "rationale": "Covers: Artifact release.",
+            "thumbnail": "https://i.ytimg.com/vi/Ob9llA_QhQY/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:48.659Z",
+            "description": "",
+            "publishedAt": "2021-10-21T12:46:27Z",
+            "channelTitle": "Kahan Data Solutions",
+            "privacyStatus": "public",
+            "defaultLanguage": "en-US",
+            "durationSeconds": 467,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 5,
+          "youtubeVideoId": "nllKcuX7rEc",
+          "title": "Publishing Jupyter Notebooks with Quarto | RStudio",
+          "durationSeconds": 2165,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Publishing Jupyter Notebooks with Quarto | RStudio",
+            "covers": [
+              5
+            ],
+            "videoId": "nllKcuX7rEc",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCAezwIIm1SfsqdmbQI-65pA",
+            "rationale": "Covers: Reproducible reporting.",
+            "thumbnail": "https://i.ytimg.com/vi/nllKcuX7rEc/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:48.659Z",
+            "description": "",
+            "publishedAt": "2023-05-11T18:57:00Z",
+            "channelTitle": "AI Council",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 2165,
             "languageConfirmed": true,
             "defaultAudioLanguage": "en"
           }
@@ -2151,7 +3297,7 @@
       "itemOrder": 1,
       "title": "Bonus Class: Retrieval, Evaluation & Guardrails for LLM Apps",
       "sourcing": {
-        "reason": "Metadata estimate. Confirm teaching quality and coverage.",
+        "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
         "status": "selected",
         "backups": [
           {
@@ -2198,10 +3344,11 @@
         ],
         "coverage": {
           "total": 6,
-          "matched": 4
+          "matched": 6
         },
         "searched": 311,
-        "checkedAt": "2026-12-22T05:03:39.275Z",
+        "checkedAt": "2026-12-22T15:54:48.673Z",
+        "rationale": "6 parts cover 6 of 6 outline points.",
         "waterfall": "c391a94349112de8ad38b12d3de42a24ef388f1ee55558d2b4276522f1e761c2",
         "candidates": [
           {
@@ -2369,108 +3516,247 @@
       "videos": [
         {
           "orderIndex": 1,
-          "youtubeVideoId": "80HkdJ6WwJo",
-          "title": "Serverless AI Inference: Scalable, Cost-Efficient Model Serving Explained | Uplatz",
-          "durationSeconds": 456,
+          "youtubeVideoId": "r0Dciuq0knU",
+          "title": "Top 3 RAG Retrieval Strategies: Sparse, Dense, & Hybrid Explained",
+          "durationSeconds": 509,
           "youtubeStatus": "active",
           "metadata": {
-            "score": 59,
-            "title": "Serverless AI Inference: Scalable, Cost-Efficient Model Serving Explained | Uplatz",
-            "videoId": "80HkdJ6WwJo",
-            "captions": false,
-            "coverage": 0.3333333333333333,
+            "score": 40,
+            "title": "Top 3 RAG Retrieval Strategies: Sparse, Dense, & Hybrid Explained",
+            "covers": [
+              0
+            ],
+            "videoId": "r0Dciuq0knU",
+            "captions": true,
+            "coverage": 0.16666666666666666,
             "evidence": {
-              "tier": 12,
-              "spine": 4,
-              "coverage": 15,
+              "coverage": 7.5,
               "duration": 9,
               "language": 10,
-              "freshness": 9.291404784954073,
+              "freshness": 9.024650594679782,
               "credibility": 0,
-              "educational": 0
+              "educational": 4
             },
             "language": "English",
             "available": true,
-            "channelId": "UCmV-T7lTMIf1pIWqo2yKMQw",
-            "discovery": {
-              "provider": "playlist",
-              "playlistId": "PLTndtixj8kK19tCmaoJMWBMrTkZxTebg6"
-            },
+            "channelId": "UCKWaEZ-_VweaEx1j62do_vQ",
             "estimated": true,
-            "thumbnail": "https://i.ytimg.com/vi/80HkdJ6WwJo/hqdefault.jpg",
+            "rationale": "Covers: Retrieval trade-offs.",
+            "thumbnail": "https://i.ytimg.com/vi/r0Dciuq0knU/hqdefault.jpg",
             "embeddable": true,
-            "verifiedAt": "2026-12-22T05:03:21.253Z",
+            "verifiedAt": "2026-12-22T15:54:48.659Z",
             "description": "",
-            "publishedAt": "2026-02-14T15:12:22Z",
-            "channelTitle": "Uplatz",
+            "publishedAt": "2025-10-21T04:01:05Z",
+            "channelTitle": "IBM Technology",
             "privacyStatus": "public",
             "matchedBullets": [
-              0,
-              4
+              0
             ],
-            "defaultLanguage": "en-GB",
-            "durationSeconds": 456,
+            "defaultLanguage": "en",
+            "durationSeconds": 509,
             "languageConfirmed": true,
             "defaultAudioLanguage": "en"
           }
         },
         {
           "orderIndex": 2,
-          "youtubeVideoId": "wFrCLSIDI0s",
-          "title": "LangSmith vs Langfuse vs Arize Phoenix | LLM Observability, Tracing & Evals | Uplatz",
-          "durationSeconds": 572,
+          "youtubeVideoId": "1Ny2ZVfkGrI",
+          "title": "AI Evals 101: How to Evaluate RAG & AI Agents the Right Way",
+          "durationSeconds": 2986,
           "youtubeStatus": "active",
           "metadata": {
-            "score": 55,
-            "title": "LangSmith vs Langfuse vs Arize Phoenix | LLM Observability, Tracing & Evals | Uplatz",
-            "videoId": "wFrCLSIDI0s",
+            "score": 0,
+            "title": "AI Evals 101: How to Evaluate RAG & AI Agents the Right Way",
+            "covers": [
+              1
+            ],
+            "videoId": "1Ny2ZVfkGrI",
             "captions": false,
-            "coverage": 0.5,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCH6gDteHtH4hg3o2343iObA",
+            "rationale": "Covers: Prompt and context evaluation.",
+            "thumbnail": "https://i.ytimg.com/vi/1Ny2ZVfkGrI/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:48.659Z",
+            "description": "",
+            "publishedAt": "2026-11-20T10:47:26Z",
+            "channelTitle": "Analytics Vidhya",
+            "privacyStatus": "public",
+            "defaultLanguage": "en-GB",
+            "durationSeconds": 2986,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-GB"
+          }
+        },
+        {
+          "orderIndex": 3,
+          "youtubeVideoId": "-_52DIIOsCE",
+          "title": "AI Agent Evaluation with RAGAS",
+          "durationSeconds": 1182,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 43,
+            "title": "AI Agent Evaluation with RAGAS",
+            "covers": [
+              2
+            ],
+            "videoId": "-_52DIIOsCE",
+            "captions": false,
+            "coverage": 0.16666666666666666,
             "evidence": {
-              "tier": 0,
-              "spine": 4,
-              "coverage": 22.5,
-              "duration": 9,
+              "coverage": 7.5,
+              "duration": 12,
               "language": 10,
-              "freshness": 9.978072892794973,
+              "freshness": 7.73692246685426,
               "credibility": 0,
-              "educational": 0
+              "educational": 6
             },
             "language": "English",
             "available": true,
-            "channelId": "UCmV-T7lTMIf1pIWqo2yKMQw",
-            "discovery": {
-              "provider": "playlist",
-              "playlistId": "PLTndtixj8kK0f2OlLty_knKSl7BCQcQxU"
-            },
+            "channelId": "UCv83tO5cePwHMt1952IVVHw",
             "estimated": true,
-            "thumbnail": "https://i.ytimg.com/vi/wFrCLSIDI0s/hqdefault.jpg",
+            "rationale": "Covers: Hallucination checks.",
+            "thumbnail": "https://i.ytimg.com/vi/-_52DIIOsCE/hqdefault.jpg",
             "embeddable": true,
-            "verifiedAt": "2026-12-22T05:03:21.254Z",
+            "verifiedAt": "2026-12-22T15:54:48.659Z",
             "description": "",
-            "publishedAt": "2026-12-12T14:24:19Z",
-            "channelTitle": "Uplatz",
+            "publishedAt": "2024-04-04T18:08:54Z",
+            "channelTitle": "James Briggs",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              1
+            ],
+            "defaultLanguage": "en-US",
+            "durationSeconds": 1182,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-US"
+          }
+        },
+        {
+          "orderIndex": 4,
+          "youtubeVideoId": "i8pR2yRAT4A",
+          "title": "LLM Guardrails and Prompt Injection: Securing and Monitoring AI in Production",
+          "durationSeconds": 844,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "LLM Guardrails and Prompt Injection: Securing and Monitoring AI in Production",
+            "covers": [
+              3
+            ],
+            "videoId": "i8pR2yRAT4A",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UC_hmGkuRz4R0LsCP4ulbU2w",
+            "rationale": "Covers: Guardrail design.",
+            "thumbnail": "https://i.ytimg.com/vi/i8pR2yRAT4A/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:48.659Z",
+            "description": "",
+            "publishedAt": "2026-10-28T09:05:49Z",
+            "channelTitle": "Easy Explain",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 844,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 5,
+          "youtubeVideoId": "QaVJRXlOcV4",
+          "title": "Prompt Caching & Cost Optimization for AI Agents | Reduce LLM Cost & Latency",
+          "durationSeconds": 1125,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 53,
+            "title": "Prompt Caching & Cost Optimization for AI Agents | Reduce LLM Cost & Latency",
+            "covers": [
+              4
+            ],
+            "videoId": "QaVJRXlOcV4",
+            "captions": false,
+            "coverage": 0.3333333333333333,
+            "evidence": {
+              "coverage": 15,
+              "duration": 12,
+              "language": 10,
+              "freshness": 9.81250064239676,
+              "credibility": 0,
+              "educational": 6
+            },
+            "language": "Hindi",
+            "available": true,
+            "channelId": "UCw0Oj5DafP6XmNT8bVFiwqw",
+            "estimated": true,
+            "rationale": "Covers: Latency and cost budgets.",
+            "thumbnail": "https://i.ytimg.com/vi/QaVJRXlOcV4/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:48.659Z",
+            "description": "",
+            "publishedAt": "2026-10-01T11:34:13Z",
+            "channelTitle": "AmanAI Lab",
             "privacyStatus": "public",
             "matchedBullets": [
               1,
-              4,
+              4
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 1125,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "hi"
+          }
+        },
+        {
+          "orderIndex": 6,
+          "youtubeVideoId": "7GOxUgVTz3s",
+          "title": "How to Build Human-in-the-Loop for AI Agents (Practical Guide)",
+          "durationSeconds": 1488,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 45,
+            "title": "How to Build Human-in-the-Loop for AI Agents (Practical Guide)",
+            "covers": [
               5
             ],
-            "defaultLanguage": "en-GB",
-            "durationSeconds": 572,
+            "videoId": "7GOxUgVTz3s",
+            "captions": false,
+            "coverage": 0.16666666666666666,
+            "evidence": {
+              "coverage": 7.5,
+              "duration": 12,
+              "language": 10,
+              "freshness": 9.23093883161267,
+              "credibility": 0,
+              "educational": 6
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCn8ujwUInbJkBhffxqAPBVQ",
+            "estimated": true,
+            "rationale": "Covers: Human review loops.",
+            "thumbnail": "https://i.ytimg.com/vi/7GOxUgVTz3s/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:48.659Z",
+            "description": "",
+            "publishedAt": "2026-01-19T14:00:19Z",
+            "channelTitle": "Dave Ebbelaar",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              5
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 1488,
             "languageConfirmed": true,
             "defaultAudioLanguage": "en"
           }
         }
       ],
-      "fallbackSuggestions": [
-        {
-          "youtubeVideoId": "8xSGeLpVgHo",
-          "title": "AI Performance Benchmarking and MLOps Evaluation Frameworks | Uplatz",
-          "durationSeconds": 469,
-          "language": "English"
-        }
-      ]
+      "fallbackSuggestions": []
     }
   ]
 }

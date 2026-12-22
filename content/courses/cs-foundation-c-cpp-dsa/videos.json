@@ -7,9 +7,14 @@
       "itemOrder": 1,
       "title": "Week 01: C Programming Basic Syntax, Variables, Data Types, Operators, Conditional Statement and Loop",
       "sourcing": {
-        "reason": "Check coverage, teaching quality and timestamps.",
+        "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
         "status": "selected",
-        "rationale": "C syntax, types, conditionals, loops and functions, up to the style review.",
+        "coverage": {
+          "total": 8,
+          "matched": 8
+        },
+        "checkedAt": "2026-12-22T15:54:44.206Z",
+        "rationale": "4 parts cover 8 of 8 outline points.",
         "reference": "https://cs50.harvard.edu/x/weeks/1/"
       },
       "videos": [
@@ -22,6 +27,14 @@
           "metadata": {
             "score": 0,
             "title": "CS50x - Lecture 1 - C",
+            "covers": [
+              0,
+              1,
+              3,
+              4,
+              5,
+              6
+            ],
             "videoId": "SlqjA04_dpk",
             "captions": true,
             "coverage": 0,
@@ -44,6 +57,118 @@
             "languageConfirmed": true,
             "defaultAudioLanguage": "en"
           }
+        },
+        {
+          "orderIndex": 2,
+          "youtubeVideoId": "vvpDbhqPrww",
+          "title": "Using Arithmetic Operators - C Programming Tutorial 07",
+          "durationSeconds": 972,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Using Arithmetic Operators - C Programming Tutorial 07",
+            "covers": [
+              2
+            ],
+            "videoId": "vvpDbhqPrww",
+            "captions": false,
+            "coverage": 0,
+            "language": "Hindi",
+            "available": true,
+            "channelId": "UClEEsT7DkdVO_fkrBw0OTrA",
+            "rationale": "Covers: Operators, precedence & type conversions.",
+            "thumbnail": "https://i.ytimg.com/vi/vvpDbhqPrww/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:44.203Z",
+            "description": "",
+            "publishedAt": "2014-06-03T11:05:26Z",
+            "channelTitle": "mycodeschool",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 972,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "hi"
+          }
+        },
+        {
+          "orderIndex": 3,
+          "youtubeVideoId": "hqf1oOE3nkc",
+          "title": "C Program English Tutorial 24 : How Type Casting Works",
+          "durationSeconds": 470,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "C Program English Tutorial 24 : How Type Casting Works",
+            "covers": [
+              2
+            ],
+            "videoId": "hqf1oOE3nkc",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCEXwc6mNh7Lakj6lX-7a2Mg",
+            "rationale": "Covers: Operators, precedence & type conversions.",
+            "thumbnail": "https://i.ytimg.com/vi/hqf1oOE3nkc/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:44.203Z",
+            "description": "",
+            "publishedAt": "2026-07-20T16:36:28Z",
+            "channelTitle": "Anisul Islam",
+            "privacyStatus": "public",
+            "defaultLanguage": "en-GB",
+            "durationSeconds": 470,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 4,
+          "youtubeVideoId": "w7D1AMHuSmU",
+          "title": "Types of Error in C Language || Linker Error, Runtime Error, Logical Error || By Rahul Chaudhary",
+          "durationSeconds": 489,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 53,
+            "title": "Types of Error in C Language || Linker Error, Runtime Error, Logical Error || By Rahul Chaudhary",
+            "covers": [
+              7
+            ],
+            "videoId": "w7D1AMHuSmU",
+            "captions": false,
+            "coverage": 0.625,
+            "evidence": {
+              "coverage": 28.125,
+              "duration": 9,
+              "language": 10,
+              "freshness": 5.485715479894964,
+              "credibility": 0,
+              "educational": 0
+            },
+            "language": "Hindi",
+            "available": true,
+            "channelId": "UCdUNVXOCR2F8nzpjYGnBn1A",
+            "estimated": true,
+            "rationale": "Covers: Debugging common C syntax and logic errors.",
+            "thumbnail": "https://i.ytimg.com/vi/w7D1AMHuSmU/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:44.203Z",
+            "description": "",
+            "publishedAt": "2021-07-23T01:15:02Z",
+            "channelTitle": "Programming GuruJi",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              0,
+              1,
+              4,
+              5,
+              6
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 489,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "hi"
+          }
         }
       ],
       "fallbackSuggestions": []
@@ -54,15 +179,16 @@
       "itemOrder": 3,
       "title": "Week 02: Recap (Conditional Statements, Loop) and Array",
       "sourcing": {
-        "reason": "Metadata estimate. Confirm teaching quality and coverage.",
+        "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
         "status": "selected",
         "backups": [],
         "coverage": {
           "total": 8,
-          "matched": 3
+          "matched": 7
         },
         "searched": 309,
-        "checkedAt": "2026-12-22T05:12:36.439Z",
+        "checkedAt": "2026-12-22T15:54:44.208Z",
+        "rationale": "6 parts cover 7 of 8 outline points.",
         "waterfall": "a42312e55ba0f59612cdf7a0dc17de93fa42391703a08f7be28bcf4a9cfe481b",
         "candidates": [
           {
@@ -154,6 +280,38 @@
       "videos": [
         {
           "orderIndex": 1,
+          "youtubeVideoId": "0V7tohdnzaw",
+          "title": "C programming Bangla Tutorial 5.187 : Pattern | Part 31 (Pascal Triangle using only loop)",
+          "durationSeconds": 1408,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "C programming Bangla Tutorial 5.187 : Pattern | Part 31 (Pascal Triangle using only loop)",
+            "covers": [
+              0
+            ],
+            "videoId": "0V7tohdnzaw",
+            "captions": false,
+            "coverage": 0,
+            "language": "Bangla",
+            "available": true,
+            "channelId": "UCEXwc6mNh7Lakj6lX-7a2Mg",
+            "rationale": "Covers: Conditional & loop recap through pattern problems.",
+            "thumbnail": "https://i.ytimg.com/vi/0V7tohdnzaw/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:44.202Z",
+            "description": "",
+            "publishedAt": "2026-10-01T12:00:06Z",
+            "channelTitle": "Anisul Islam",
+            "privacyStatus": "public",
+            "defaultLanguage": "en-GB",
+            "durationSeconds": 1408,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "bn"
+          }
+        },
+        {
+          "orderIndex": 2,
           "youtubeVideoId": "4h_7bbieZlw",
           "title": "C programming Bangla Tutorial 5.190 : Array | Declaration, Initialization , sum of Array",
           "durationSeconds": 785,
@@ -162,6 +320,10 @@
             "focus": true,
             "score": 70,
             "title": "C programming Bangla Tutorial 5.190 : Array | Declaration, Initialization , sum of Array",
+            "covers": [
+              1,
+              2
+            ],
             "videoId": "4h_7bbieZlw",
             "captions": false,
             "coverage": 0.25,
@@ -202,7 +364,7 @@
           }
         },
         {
-          "orderIndex": 2,
+          "orderIndex": 3,
           "youtubeVideoId": "dxak3umHC7g",
           "title": "C programming Bangla Tutorial 5.191 : Array | Sum and Average of an Array",
           "durationSeconds": 906,
@@ -211,6 +373,9 @@
             "focus": true,
             "score": 73,
             "title": "C programming Bangla Tutorial 5.191 : Array | Sum and Average of an Array",
+            "covers": [
+              3
+            ],
             "videoId": "dxak3umHC7g",
             "captions": false,
             "coverage": 0.25,
@@ -246,6 +411,127 @@
             ],
             "defaultLanguage": "en",
             "durationSeconds": 906,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "bn"
+          }
+        },
+        {
+          "orderIndex": 4,
+          "youtubeVideoId": "j4sdJe3q39Y",
+          "title": "Linear Search Algorithm || Data Structures and algorithm bangla tutorial",
+          "durationSeconds": 363,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 44,
+            "title": "Linear Search Algorithm || Data Structures and algorithm bangla tutorial",
+            "covers": [
+              4
+            ],
+            "videoId": "j4sdJe3q39Y",
+            "captions": false,
+            "coverage": 0.25,
+            "evidence": {
+              "coverage": 11.25,
+              "duration": 9,
+              "language": 10,
+              "freshness": 3.5331330855588936,
+              "credibility": 0,
+              "educational": 10
+            },
+            "language": "Bangla",
+            "available": true,
+            "channelId": "UCzX7KZoq96nqBVWBVll8CkA",
+            "estimated": true,
+            "rationale": "Covers: Linear search & basic searching.",
+            "thumbnail": "https://i.ytimg.com/vi/j4sdJe3q39Y/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:44.203Z",
+            "description": "",
+            "publishedAt": "2019-03-20T05:38:45Z",
+            "channelTitle": "Bedar Sir",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              2,
+              4
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 363,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "bn"
+          }
+        },
+        {
+          "orderIndex": 5,
+          "youtubeVideoId": "P6cVQQpxSFU",
+          "title": "C programming Bangla Tutorial 5.202 : Array | Reverse an array in-place",
+          "durationSeconds": 485,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "C programming Bangla Tutorial 5.202 : Array | Reverse an array in-place",
+            "covers": [
+              5
+            ],
+            "videoId": "P6cVQQpxSFU",
+            "captions": false,
+            "coverage": 0,
+            "language": "Bangla",
+            "available": true,
+            "channelId": "UCEXwc6mNh7Lakj6lX-7a2Mg",
+            "rationale": "Covers: Reversing, shifting & rotating arrays.",
+            "thumbnail": "https://i.ytimg.com/vi/P6cVQQpxSFU/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:44.202Z",
+            "description": "",
+            "publishedAt": "2026-10-14T12:33:45Z",
+            "channelTitle": "Anisul Islam",
+            "privacyStatus": "public",
+            "defaultLanguage": "en-GB",
+            "durationSeconds": 485,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "bn"
+          }
+        },
+        {
+          "orderIndex": 6,
+          "youtubeVideoId": "UIddDv-ueTQ",
+          "title": "Frequency count method using Array in C program  | DSA Bangla Series #27",
+          "durationSeconds": 1166,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 52,
+            "title": "Frequency count method using Array in C program  | DSA Bangla Series #27",
+            "covers": [
+              6
+            ],
+            "videoId": "UIddDv-ueTQ",
+            "captions": false,
+            "coverage": 0.125,
+            "evidence": {
+              "coverage": 5.625,
+              "duration": 12,
+              "language": 10,
+              "freshness": 9.867278795810412,
+              "credibility": 15,
+              "educational": 0
+            },
+            "language": "Bangla",
+            "available": true,
+            "channelId": "UCEXwc6mNh7Lakj6lX-7a2Mg",
+            "estimated": true,
+            "rationale": "Covers: Frequency counting with arrays.",
+            "thumbnail": "https://i.ytimg.com/vi/UIddDv-ueTQ/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:44.202Z",
+            "description": "",
+            "publishedAt": "2026-10-25T11:47:29Z",
+            "channelTitle": "Anisul Islam",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              6
+            ],
+            "defaultLanguage": "en-GB",
+            "durationSeconds": 1166,
             "languageConfirmed": true,
             "defaultAudioLanguage": "bn"
           }
@@ -364,7 +650,7 @@
             "defaultAudioLanguage": "en"
           }
         ],
-        "reason": "Metadata estimate. Confirm teaching quality and coverage.",
+        "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
         "status": "selected",
         "backups": [
           {
@@ -413,10 +699,11 @@
         ],
         "coverage": {
           "total": 8,
-          "matched": 4
+          "matched": 8
         },
         "searched": 307,
-        "checkedAt": "2026-12-22T05:12:36.530Z",
+        "checkedAt": "2026-12-22T15:54:44.209Z",
+        "rationale": "6 parts cover 8 of 8 outline points.",
         "waterfall": "a7884ec5815b0664ed45952be597933186016e54cb062c895da5dc07b1ae601a",
         "candidates": [
           {
@@ -551,6 +838,132 @@
       "videos": [
         {
           "orderIndex": 1,
+          "youtubeVideoId": "_KASQfRHOws",
+          "title": "Range Sum Query 2D | also covers 1D array | Interview Essential | Prefix Sum",
+          "durationSeconds": 1171,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Range Sum Query 2D | also covers 1D array | Interview Essential | Prefix Sum",
+            "covers": [
+              0
+            ],
+            "videoId": "_KASQfRHOws",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCT-S2ngqEBoYCM5UKuNeELg",
+            "rationale": "Covers: 1D array algorithms & prefix sums.",
+            "thumbnail": "https://i.ytimg.com/vi/_KASQfRHOws/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:44.203Z",
+            "description": "",
+            "publishedAt": "2025-10-06T17:00:55Z",
+            "channelTitle": "Nikhil Lohia",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 1171,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 2,
+          "youtubeVideoId": "Bf8a6IC1dE8",
+          "title": "Character arrays and pointers - part 1",
+          "durationSeconds": 881,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 48,
+            "title": "Character arrays and pointers - part 1",
+            "covers": [
+              1,
+              7
+            ],
+            "videoId": "Bf8a6IC1dE8",
+            "captions": true,
+            "coverage": 0.375,
+            "evidence": {
+              "coverage": 16.875,
+              "duration": 9,
+              "language": 10,
+              "freshness": 0,
+              "credibility": 8,
+              "educational": 4
+            },
+            "language": "Hindi",
+            "available": true,
+            "channelId": "UClEEsT7DkdVO_fkrBw0OTrA",
+            "estimated": true,
+            "rationale": "Covers: Character arrays & null-terminated strings; Memory layout of arrays and C strings.",
+            "thumbnail": "https://i.ytimg.com/vi/Bf8a6IC1dE8/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:44.202Z",
+            "description": "",
+            "publishedAt": "2013-04-24T16:39:18Z",
+            "channelTitle": "mycodeschool",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              1,
+              5,
+              7
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 881,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "hi"
+          }
+        },
+        {
+          "orderIndex": 3,
+          "youtubeVideoId": "kiYo4G1XqL4",
+          "title": "Working with Strings in C: strlen, strncpy, strncmp, strncat, sprintf",
+          "durationSeconds": 1766,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 51,
+            "title": "Working with Strings in C: strlen, strncpy, strncmp, strncat, sprintf",
+            "covers": [
+              2,
+              3
+            ],
+            "videoId": "kiYo4G1XqL4",
+            "captions": false,
+            "coverage": 0.375,
+            "evidence": {
+              "coverage": 16.875,
+              "duration": 12,
+              "language": 10,
+              "freshness": 5.901312541511395,
+              "credibility": 0,
+              "educational": 6
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCGRxnVO-kUkfRFwJwz383Vg",
+            "estimated": true,
+            "rationale": "Covers: String input, length & comparison functions; Copying, concatenation & reversing strings.",
+            "thumbnail": "https://i.ytimg.com/vi/kiYo4G1XqL4/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:44.203Z",
+            "description": "",
+            "publishedAt": "2022-01-21T04:59:57Z",
+            "channelTitle": "Logic Lambda",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              1,
+              5,
+              7
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 1766,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-US"
+          }
+        },
+        {
+          "orderIndex": 4,
           "youtubeVideoId": "9kaX17TZ6PU",
           "title": "C programming Bangla Tutorial 5.231 : String | Reverse a string without library function",
           "durationSeconds": 1374,
@@ -559,6 +972,10 @@
             "focus": true,
             "score": 93,
             "title": "C programming Bangla Tutorial 5.231 : String | Reverse a string without library function",
+            "covers": [
+              3,
+              5
+            ],
             "videoId": "9kaX17TZ6PU",
             "captions": false,
             "coverage": 0.5,
@@ -599,16 +1016,98 @@
             "languageConfirmed": true,
             "defaultAudioLanguage": "bn"
           }
-        }
-      ],
-      "fallbackSuggestions": [
+        },
         {
+          "orderIndex": 5,
           "youtubeVideoId": "p6k7C1g-x9s",
           "title": "C programming Bangla Tutorial 5.232 : String | palindrome without library function",
           "durationSeconds": 947,
-          "language": "Bangla"
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 68,
+            "title": "C programming Bangla Tutorial 5.232 : String | palindrome without library function",
+            "covers": [
+              4
+            ],
+            "videoId": "p6k7C1g-x9s",
+            "captions": false,
+            "coverage": 0.25,
+            "evidence": {
+              "coverage": 11.25,
+              "duration": 12,
+              "language": 10,
+              "freshness": 9.908109847575016,
+              "credibility": 15,
+              "educational": 10
+            },
+            "language": "Bangla",
+            "available": true,
+            "channelId": "UCEXwc6mNh7Lakj6lX-7a2Mg",
+            "estimated": true,
+            "rationale": "Covers: Palindrome, anagram & frequency problems.",
+            "thumbnail": "https://i.ytimg.com/vi/p6k7C1g-x9s/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:44.203Z",
+            "description": "",
+            "publishedAt": "2026-11-12T09:18:05Z",
+            "channelTitle": "Anisul Islam",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              2,
+              5
+            ],
+            "defaultLanguage": "en-GB",
+            "durationSeconds": 947,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "bn"
+          }
+        },
+        {
+          "orderIndex": 6,
+          "youtubeVideoId": "swciWFPq3NE",
+          "title": "Karp-Rabin String Matching Algorithm | Substring Search Pattern",
+          "durationSeconds": 1441,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 35,
+            "title": "Karp-Rabin String Matching Algorithm | Substring Search Pattern",
+            "covers": [
+              6
+            ],
+            "videoId": "swciWFPq3NE",
+            "captions": false,
+            "coverage": 0.125,
+            "evidence": {
+              "coverage": 5.625,
+              "duration": 12,
+              "language": 10,
+              "freshness": 7.376792404761452,
+              "credibility": 0,
+              "educational": 0
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCBGOUQHNNtNGcGzVq5rIXjw",
+            "estimated": true,
+            "rationale": "Covers: Substring search & counting patterns.",
+            "thumbnail": "https://i.ytimg.com/vi/swciWFPq3NE/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:44.203Z",
+            "description": "",
+            "publishedAt": "2023-10-29T21:52:01Z",
+            "channelTitle": "Kunal Kushwaha",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              6
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 1441,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
         }
-      ]
+      ],
+      "fallbackSuggestions": []
     },
     {
       "itemKey": "m01-i06-week-04-nested-loop-recap-function-pointer",
@@ -616,15 +1115,16 @@
       "itemOrder": 6,
       "title": "Week 04: Nested loop recap, Function & Pointer",
       "sourcing": {
-        "reason": "Metadata estimate. Confirm teaching quality and coverage.",
+        "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
         "status": "selected",
         "backups": [],
         "coverage": {
           "total": 8,
-          "matched": 4
+          "matched": 7
         },
         "searched": 306,
-        "checkedAt": "2026-12-22T05:12:36.650Z",
+        "checkedAt": "2026-12-22T15:54:44.210Z",
+        "rationale": "6 parts cover 7 of 8 outline points.",
         "waterfall": "75ae35e2f75a8f0ef8abbd38df232a8368a4fcc76f65e0dd993e48ba486c36ac",
         "candidates": [
           {
@@ -757,6 +1257,38 @@
       "videos": [
         {
           "orderIndex": 1,
+          "youtubeVideoId": "QqHn9NXwc44",
+          "title": "NESTED LOOP IN C PROGRAMMING LANGUAGE  (BANGLA)",
+          "durationSeconds": 890,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "NESTED LOOP IN C PROGRAMMING LANGUAGE  (BANGLA)",
+            "covers": [
+              0
+            ],
+            "videoId": "QqHn9NXwc44",
+            "captions": false,
+            "coverage": 0,
+            "language": "Bangla",
+            "available": true,
+            "channelId": "UC2CeQ7U0YCqm9RxO-F_IVfw",
+            "rationale": "Covers: Nested loop patterns & matrix-style logic.",
+            "thumbnail": "https://i.ytimg.com/vi/QqHn9NXwc44/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:44.202Z",
+            "description": "",
+            "publishedAt": "2025-01-07T01:00:16Z",
+            "channelTitle": "COMPUTER SCIENCE WITH BHASKAR SIR",
+            "privacyStatus": "public",
+            "defaultLanguage": "en-IN",
+            "durationSeconds": 890,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "bn"
+          }
+        },
+        {
+          "orderIndex": 2,
           "youtubeVideoId": "f9rcjQVoaSU",
           "title": "C programming Bangla Tutorial 5.242 : Function | Declaration, definition and call",
           "durationSeconds": 950,
@@ -765,6 +1297,9 @@
             "focus": true,
             "score": 73,
             "title": "C programming Bangla Tutorial 5.242 : Function | Declaration, definition and call",
+            "covers": [
+              1
+            ],
             "videoId": "f9rcjQVoaSU",
             "captions": false,
             "coverage": 0.25,
@@ -805,7 +1340,7 @@
           }
         },
         {
-          "orderIndex": 2,
+          "orderIndex": 3,
           "youtubeVideoId": "IsB2NsJ2OXw",
           "title": "C programming Bangla Tutorial 5.229 : pass by value vs pass by reference",
           "durationSeconds": 516,
@@ -814,6 +1349,10 @@
             "focus": true,
             "score": 83,
             "title": "C programming Bangla Tutorial 5.229 : pass by value vs pass by reference",
+            "covers": [
+              2,
+              3
+            ],
             "videoId": "IsB2NsJ2OXw",
             "captions": false,
             "coverage": 0.25,
@@ -852,6 +1391,138 @@
             "languageConfirmed": true,
             "defaultAudioLanguage": "bn"
           }
+        },
+        {
+          "orderIndex": 4,
+          "youtubeVideoId": "ASVB8KAFypk",
+          "title": "Pointers and arrays",
+          "durationSeconds": 523,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 37,
+            "title": "Pointers and arrays",
+            "covers": [
+              4
+            ],
+            "videoId": "ASVB8KAFypk",
+            "captions": true,
+            "coverage": 0.125,
+            "evidence": {
+              "coverage": 5.625,
+              "duration": 9,
+              "language": 10,
+              "freshness": 0,
+              "credibility": 8,
+              "educational": 4
+            },
+            "language": "Hindi",
+            "available": true,
+            "channelId": "UClEEsT7DkdVO_fkrBw0OTrA",
+            "estimated": true,
+            "rationale": "Covers: Pointer arithmetic & array-pointer relationship.",
+            "thumbnail": "https://i.ytimg.com/vi/ASVB8KAFypk/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:44.202Z",
+            "description": "",
+            "publishedAt": "2013-02-20T15:10:20Z",
+            "channelTitle": "mycodeschool",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              4
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 523,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "hi"
+          }
+        },
+        {
+          "orderIndex": 5,
+          "youtubeVideoId": "CpjVucvAc3g",
+          "title": "Arrays as function arguments",
+          "durationSeconds": 774,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 37,
+            "title": "Arrays as function arguments",
+            "covers": [
+              5
+            ],
+            "videoId": "CpjVucvAc3g",
+            "captions": true,
+            "coverage": 0.125,
+            "evidence": {
+              "coverage": 5.625,
+              "duration": 9,
+              "language": 10,
+              "freshness": 0,
+              "credibility": 8,
+              "educational": 4
+            },
+            "language": "Hindi",
+            "available": true,
+            "channelId": "UClEEsT7DkdVO_fkrBw0OTrA",
+            "estimated": true,
+            "rationale": "Covers: Passing arrays & strings to functions.",
+            "thumbnail": "https://i.ytimg.com/vi/CpjVucvAc3g/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:44.202Z",
+            "description": "",
+            "publishedAt": "2013-03-19T08:33:50Z",
+            "channelTitle": "mycodeschool",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              3
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 774,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "hi"
+          }
+        },
+        {
+          "orderIndex": 6,
+          "youtubeVideoId": "_OmRGjbyzno",
+          "title": "Recursion basics - using factorial",
+          "durationSeconds": 521,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 37,
+            "title": "Recursion basics - using factorial",
+            "covers": [
+              6
+            ],
+            "videoId": "_OmRGjbyzno",
+            "captions": true,
+            "coverage": 0.125,
+            "evidence": {
+              "coverage": 5.625,
+              "duration": 9,
+              "language": 10,
+              "freshness": 0,
+              "credibility": 8,
+              "educational": 4
+            },
+            "language": "Hindi",
+            "available": true,
+            "channelId": "UClEEsT7DkdVO_fkrBw0OTrA",
+            "estimated": true,
+            "rationale": "Covers: Recursion basics via function calls.",
+            "thumbnail": "https://i.ytimg.com/vi/_OmRGjbyzno/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:44.203Z",
+            "description": "",
+            "publishedAt": "2012-09-23T10:03:03Z",
+            "channelTitle": "mycodeschool",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              6
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 521,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "hi"
+          }
         }
       ],
       "fallbackSuggestions": []
@@ -862,7 +1533,7 @@
       "itemOrder": 7,
       "title": "Week 05: 2D array and Recursion",
       "sourcing": {
-        "reason": "Metadata estimate. Confirm teaching quality and coverage.",
+        "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
         "status": "selected",
         "backups": [
           {
@@ -997,10 +1668,11 @@
         ],
         "coverage": {
           "total": 8,
-          "matched": 3
+          "matched": 7
         },
         "searched": 304,
-        "checkedAt": "2026-12-22T05:12:36.752Z",
+        "checkedAt": "2026-12-22T15:54:44.211Z",
+        "rationale": "6 parts cover 7 of 8 outline points.",
         "waterfall": "d94d9b8034a356159e71e669f601784f9767c82e24762cbea329b720d17ef618",
         "candidates": [
           {
@@ -1222,6 +1894,10 @@
             "focus": true,
             "score": 70,
             "title": "C programming Bangla Tutorial 5.209 : 2D Array | Matrix Addition and Subtraction with Validation",
+            "covers": [
+              0,
+              1
+            ],
             "videoId": "Mnl355LWDR4",
             "captions": false,
             "coverage": 0.25,
@@ -1263,51 +1939,174 @@
         },
         {
           "orderIndex": 2,
-          "youtubeVideoId": "vtUfji35gY0",
-          "title": "C programming Bangla Tutorial 5.239 : String | 2d char array | find longest string",
-          "durationSeconds": 532,
+          "youtubeVideoId": "3Zv-s9UUrFM",
+          "title": "Spiral Traversal of a Matrix | Spiral Matrix",
+          "durationSeconds": 993,
           "youtubeStatus": "active",
           "metadata": {
-            "focus": true,
-            "score": 67,
-            "title": "C programming Bangla Tutorial 5.239 : String | 2d char array | find longest string",
-            "videoId": "vtUfji35gY0",
+            "score": 0,
+            "title": "Spiral Traversal of a Matrix | Spiral Matrix",
+            "covers": [
+              2
+            ],
+            "videoId": "3Zv-s9UUrFM",
             "captions": false,
-            "coverage": 0.25,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCJskGeByzRRSvmOyZOz61ig",
+            "rationale": "Covers: Matrix search & boundary traversal.",
+            "thumbnail": "https://i.ytimg.com/vi/3Zv-s9UUrFM/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:44.202Z",
+            "description": "",
+            "publishedAt": "2023-04-02T12:27:02Z",
+            "channelTitle": "take U forward",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 993,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 3,
+          "youtubeVideoId": "yVdKa8dnKiE",
+          "title": "Re 1. Introduction to Recursion | Recursion Tree | Stack Space | Strivers A2Z DSA Course",
+          "durationSeconds": 1366,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Re 1. Introduction to Recursion | Recursion Tree | Stack Space | Strivers A2Z DSA Course",
+            "covers": [
+              3
+            ],
+            "videoId": "yVdKa8dnKiE",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCJskGeByzRRSvmOyZOz61ig",
+            "rationale": "Covers: Recursion base cases & call stack.",
+            "thumbnail": "https://i.ytimg.com/vi/yVdKa8dnKiE/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:44.203Z",
+            "description": "",
+            "publishedAt": "2021-12-25T06:30:14Z",
+            "channelTitle": "take U forward",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 1366,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 4,
+          "youtubeVideoId": "LLsIA8U3z18",
+          "title": "Lecture 53: Recursion: Factorial of a Number | Sum of N numbers | Power of number | Sum of Square",
+          "durationSeconds": 3580,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 45,
+            "title": "Lecture 53: Recursion: Factorial of a Number | Sum of N numbers | Power of number | Sum of Square",
+            "covers": [
+              4
+            ],
+            "videoId": "LLsIA8U3z18",
+            "captions": false,
+            "coverage": 0.125,
             "evidence": {
-              "tier": 0,
-              "spine": 2,
-              "coverage": 11.25,
-              "duration": 9,
+              "coverage": 5.625,
+              "duration": 12,
               "language": 10,
-              "freshness": 9.91195901196014,
-              "credibility": 15,
+              "freshness": 7.463741533735138,
+              "credibility": 0,
               "educational": 10
             },
-            "language": "Bangla",
+            "language": "Hindi",
             "available": true,
-            "channelId": "UCEXwc6mNh7Lakj6lX-7a2Mg",
-            "discovery": {
-              "spine": "module",
-              "provider": "playlist",
-              "playlistId": "PLgH5QX0i9K3pCMBZcul1fta6UivHDbXvz"
-            },
+            "channelId": "UC-QLxQ7cFp-3CFnSZO6oXXw",
             "estimated": true,
-            "thumbnail": "https://i.ytimg.com/vi/vtUfji35gY0/hqdefault.jpg",
+            "rationale": "Covers: Factorial, Fibonacci & power recursion.",
+            "thumbnail": "https://i.ytimg.com/vi/LLsIA8U3z18/hqdefault.jpg",
             "embeddable": true,
-            "verifiedAt": "2026-12-22T05:12:35.175Z",
+            "verifiedAt": "2026-12-22T15:54:44.202Z",
             "description": "",
-            "publishedAt": "2026-11-13T15:05:22Z",
-            "channelTitle": "Anisul Islam",
+            "publishedAt": "2023-12-07T00:30:08Z",
+            "channelTitle": "Coder Army",
             "privacyStatus": "public",
             "matchedBullets": [
-              0,
+              4
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 3580,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "hi"
+          }
+        },
+        {
+          "orderIndex": 5,
+          "youtubeVideoId": "twuC1F6gLI8",
+          "title": "Re 4. Problems on Functional Recursion | Strivers A2Z DSA Course",
+          "durationSeconds": 1188,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Re 4. Problems on Functional Recursion | Strivers A2Z DSA Course",
+            "covers": [
               5
             ],
-            "defaultLanguage": "en-GB",
-            "durationSeconds": 532,
+            "videoId": "twuC1F6gLI8",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCJskGeByzRRSvmOyZOz61ig",
+            "rationale": "Covers: Recursive array & string problems.",
+            "thumbnail": "https://i.ytimg.com/vi/twuC1F6gLI8/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:44.203Z",
+            "description": "",
+            "publishedAt": "2021-12-25T08:30:13Z",
+            "channelTitle": "take U forward",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 1188,
             "languageConfirmed": true,
-            "defaultAudioLanguage": "bn"
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 6,
+          "youtubeVideoId": "J4ucdS7uvls",
+          "title": "Lec-35: Recursion vs Loop | How both approaches work | Data structure for interview preparation",
+          "durationSeconds": 385,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Lec-35: Recursion vs Loop | How both approaches work | Data structure for interview preparation",
+            "covers": [
+              6
+            ],
+            "videoId": "J4ucdS7uvls",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCJihyK0A38SZ6SdJirEdIOw",
+            "rationale": "Covers: Recursion vs iteration trade-offs.",
+            "thumbnail": "https://i.ytimg.com/vi/J4ucdS7uvls/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:44.202Z",
+            "description": "",
+            "publishedAt": "2024-07-11T12:30:11Z",
+            "channelTitle": "Gate Smashers",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 385,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-GB"
           }
         }
       ],
@@ -1338,15 +2137,16 @@
       "itemOrder": 1,
       "title": "Week 01: Introduction to C++, Dynamic Memory Allocation",
       "sourcing": {
-        "reason": "Metadata estimate. Confirm teaching quality and coverage.",
+        "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
         "status": "selected",
         "backups": [],
         "coverage": {
           "total": 8,
-          "matched": 2
+          "matched": 8
         },
         "searched": 124,
-        "checkedAt": "2026-12-22T05:12:37.800Z",
+        "checkedAt": "2026-12-22T15:54:44.212Z",
+        "rationale": "6 parts cover 8 of 8 outline points.",
         "waterfall": "ad6eef436e6b0151cb69c3191655c5bfb0a751bdf08dcc581f0400cef02b3d00",
         "candidates": [
           {
@@ -1396,6 +2196,71 @@
       "videos": [
         {
           "orderIndex": 1,
+          "youtubeVideoId": "SeR2aDYoJAI",
+          "title": "Lec-5: Basic Structure of a C++ Program | C++ Tutorials for Beginners |@GateSmashers",
+          "durationSeconds": 618,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Lec-5: Basic Structure of a C++ Program | C++ Tutorials for Beginners |@GateSmashers",
+            "covers": [
+              0
+            ],
+            "videoId": "SeR2aDYoJAI",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCJihyK0A38SZ6SdJirEdIOw",
+            "rationale": "Covers: C++ toolchain, iostream & namespaces.",
+            "thumbnail": "https://i.ytimg.com/vi/SeR2aDYoJAI/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:44.202Z",
+            "description": "",
+            "publishedAt": "2025-04-26T12:26:51Z",
+            "channelTitle": "Gate Smashers",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 618,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-GB"
+          }
+        },
+        {
+          "orderIndex": 2,
+          "youtubeVideoId": "nm7r1R5Op4I",
+          "title": "09 – Pointers in C++ (Memory, References, Arithmetic & Function Pointers) | [Abdul Bari] C++",
+          "durationSeconds": 4012,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "09 – Pointers in C++ (Memory, References, Arithmetic & Function Pointers) | [Abdul Bari] C++",
+            "covers": [
+              1,
+              2
+            ],
+            "videoId": "nm7r1R5Op4I",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCV40yeYzLfqWsL7ALQplWQw",
+            "rationale": "Covers: References vs pointers & const correctness; new/delete, heap vs stack memory.",
+            "thumbnail": "https://i.ytimg.com/vi/nm7r1R5Op4I/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:44.203Z",
+            "description": "",
+            "publishedAt": "2026-02-01T14:05:05Z",
+            "channelTitle": "Hacktrickz",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 4012,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-US"
+          }
+        },
+        {
+          "orderIndex": 3,
           "youtubeVideoId": "VFf9tuvroXs",
           "title": "C++ STL vector in Bangla | Dynamic Array সহজভাবে",
           "durationSeconds": 3240,
@@ -1404,6 +2269,10 @@
             "focus": true,
             "score": 72,
             "title": "C++ STL vector in Bangla | Dynamic Array সহজভাবে",
+            "covers": [
+              3,
+              7
+            ],
             "videoId": "VFf9tuvroXs",
             "captions": false,
             "coverage": 0.25,
@@ -1442,6 +2311,138 @@
             "languageConfirmed": true,
             "defaultAudioLanguage": "bn"
           }
+        },
+        {
+          "orderIndex": 4,
+          "youtubeVideoId": "254os0-YhdM",
+          "title": "Smart Pointers in C++: shared_ptr & unique_ptr",
+          "durationSeconds": 689,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 37,
+            "title": "Smart Pointers in C++: shared_ptr & unique_ptr",
+            "covers": [
+              4
+            ],
+            "videoId": "254os0-YhdM",
+            "captions": false,
+            "coverage": 0.125,
+            "evidence": {
+              "coverage": 5.625,
+              "duration": 9,
+              "language": 10,
+              "freshness": 5.987912837372509,
+              "credibility": 0,
+              "educational": 6
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCGRxnVO-kUkfRFwJwz383Vg",
+            "estimated": true,
+            "rationale": "Covers: Memory leaks, dangling pointers & smart pointers.",
+            "thumbnail": "https://i.ytimg.com/vi/254os0-YhdM/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:44.202Z",
+            "description": "",
+            "publishedAt": "2022-02-28T03:57:54Z",
+            "channelTitle": "Logic Lambda",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              4
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 689,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-US"
+          }
+        },
+        {
+          "orderIndex": 5,
+          "youtubeVideoId": "CjROf4vRwFk",
+          "title": "User-Defined Types in C - typedef, enum, struct, & union",
+          "durationSeconds": 1487,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 39,
+            "title": "User-Defined Types in C - typedef, enum, struct, & union",
+            "covers": [
+              5
+            ],
+            "videoId": "CjROf4vRwFk",
+            "captions": false,
+            "coverage": 0.125,
+            "evidence": {
+              "coverage": 5.625,
+              "duration": 12,
+              "language": 10,
+              "freshness": 5.832508064301467,
+              "credibility": 0,
+              "educational": 6
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCGRxnVO-kUkfRFwJwz383Vg",
+            "estimated": true,
+            "rationale": "Covers: Structs, enums & type aliases.",
+            "thumbnail": "https://i.ytimg.com/vi/CjROf4vRwFk/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:44.202Z",
+            "description": "",
+            "publishedAt": "2021-12-22T01:13:52Z",
+            "channelTitle": "Logic Lambda",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              5
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 1487,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-US"
+          }
+        },
+        {
+          "orderIndex": 6,
+          "youtubeVideoId": "lARP1419SsI",
+          "title": "Writing & Compiling Multi-file C Programs",
+          "durationSeconds": 677,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 36,
+            "title": "Writing & Compiling Multi-file C Programs",
+            "covers": [
+              6
+            ],
+            "videoId": "lARP1419SsI",
+            "captions": false,
+            "coverage": 0.125,
+            "evidence": {
+              "coverage": 5.625,
+              "duration": 9,
+              "language": 10,
+              "freshness": 5.813433551875513,
+              "credibility": 0,
+              "educational": 6
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCGRxnVO-kUkfRFwJwz383Vg",
+            "estimated": true,
+            "rationale": "Covers: Compilation, headers & multi-file structure.",
+            "thumbnail": "https://i.ytimg.com/vi/lARP1419SsI/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:44.203Z",
+            "description": "",
+            "publishedAt": "2021-12-13T16:34:57Z",
+            "channelTitle": "Logic Lambda",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              6
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 677,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-US"
+          }
         }
       ],
       "fallbackSuggestions": []
@@ -1452,15 +2453,16 @@
       "itemOrder": 2,
       "title": "Week 02: String, Class & Objects",
       "sourcing": {
-        "reason": "Metadata estimate. Confirm teaching quality and coverage.",
+        "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
         "status": "selected",
         "backups": [],
         "coverage": {
           "total": 8,
-          "matched": 1
+          "matched": 7
         },
         "searched": 123,
-        "checkedAt": "2026-12-22T05:12:37.822Z",
+        "checkedAt": "2026-12-22T15:54:44.213Z",
+        "rationale": "6 parts cover 7 of 8 outline points.",
         "waterfall": "fa98ee5cae9669f311ddeaa3b5d7b95e958290dd2d83b7f0517278c573ee91a6",
         "candidates": [
           {
@@ -1509,50 +2511,219 @@
       "videos": [
         {
           "orderIndex": 1,
-          "youtubeVideoId": "VFhTInXZDus",
-          "title": "C++ Bangla Tutorials 66 : class and object practical example",
-          "durationSeconds": 401,
+          "youtubeVideoId": "hF2rjXgDZlc",
+          "title": "C++ Strings Member functions | Part 3| C++ Placement Course #lecture60",
+          "durationSeconds": 1192,
           "youtubeStatus": "active",
           "metadata": {
-            "focus": true,
-            "score": 60,
-            "title": "C++ Bangla Tutorials 66 : class and object practical example",
-            "videoId": "VFhTInXZDus",
+            "score": 0,
+            "title": "C++ Strings Member functions | Part 3| C++ Placement Course #lecture60",
+            "covers": [
+              0
+            ],
+            "videoId": "hF2rjXgDZlc",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCM-yUTYGmrNvKOCcAl21g3w",
+            "rationale": "Covers: std::string operations & manipulation.",
+            "thumbnail": "https://i.ytimg.com/vi/hF2rjXgDZlc/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:44.203Z",
+            "description": "",
+            "publishedAt": "2024-05-06T14:00:34Z",
+            "channelTitle": "Jenny's Lectures CS IT",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 1192,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 2,
+          "youtubeVideoId": "x7yjiig-Bjg",
+          "title": "C++ Constructors & Destructors | Default Parameterized & Copy Constructors Explained",
+          "durationSeconds": 815,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 39,
+            "title": "C++ Constructors & Destructors | Default Parameterized & Copy Constructors Explained",
+            "covers": [
+              1,
+              4
+            ],
+            "videoId": "x7yjiig-Bjg",
             "captions": false,
             "coverage": 0.125,
             "evidence": {
-              "tier": 0,
-              "spine": 2,
               "coverage": 5.625,
               "duration": 9,
               "language": 10,
-              "freshness": 2.8684491265442658,
-              "credibility": 15,
-              "educational": 16
+              "freshness": 7.947809370458041,
+              "credibility": 0,
+              "educational": 6
             },
-            "language": "Bangla",
+            "language": "English",
             "available": true,
-            "channelId": "UCEXwc6mNh7Lakj6lX-7a2Mg",
-            "discovery": {
-              "spine": "module",
-              "provider": "playlist",
-              "playlistId": "PLgH5QX0i9K3q0ZKeXtF--CZ0PdH1sSbYL"
-            },
+            "channelId": "UCbON5oQtL1mt0cQ3Nwv0XrA",
             "estimated": true,
-            "thumbnail": "https://i.ytimg.com/vi/VFhTInXZDus/hqdefault.jpg",
+            "rationale": "Covers: Classes, objects & constructors; Copy constructors & assignment semantics.",
+            "thumbnail": "https://i.ytimg.com/vi/x7yjiig-Bjg/hqdefault.jpg",
             "embeddable": true,
-            "verifiedAt": "2026-12-22T05:12:35.171Z",
+            "verifiedAt": "2026-12-22T15:54:44.203Z",
             "description": "",
-            "publishedAt": "2018-06-01T11:00:02Z",
-            "channelTitle": "Anisul Islam",
+            "publishedAt": "2024-07-06T04:30:31Z",
+            "channelTitle": "Programming Horizons",
             "privacyStatus": "public",
             "matchedBullets": [
               1
             ],
             "defaultLanguage": "en",
-            "durationSeconds": 401,
+            "durationSeconds": 815,
             "languageConfirmed": true,
-            "defaultAudioLanguage": "bn"
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 3,
+          "youtubeVideoId": "5_GQw06deQg",
+          "title": "C++ GETTERS & SETTERS explained easy 🔒",
+          "durationSeconds": 372,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "C++ GETTERS & SETTERS explained easy 🔒",
+            "covers": [
+              2
+            ],
+            "videoId": "5_GQw06deQg",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UC4SVo0Ue36XCfOyb5Lh1viQ",
+            "rationale": "Covers: Encapsulation, access modifiers & getters/setters.",
+            "thumbnail": "https://i.ytimg.com/vi/5_GQw06deQg/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:44.202Z",
+            "description": "",
+            "publishedAt": "2024-05-20T02:01:39Z",
+            "channelTitle": "Bro Code",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 372,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 4,
+          "youtubeVideoId": "gc7Eqba1c5g",
+          "title": "C++ Tutorial 12 : Operator Overloading & File I/O",
+          "durationSeconds": 1710,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "C++ Tutorial 12 : Operator Overloading & File I/O",
+            "covers": [
+              3
+            ],
+            "videoId": "gc7Eqba1c5g",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCwRXb5dUK4cvsHbx-rGzSgw",
+            "rationale": "Covers: Operator overloading & friend functions.",
+            "thumbnail": "https://i.ytimg.com/vi/gc7Eqba1c5g/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:44.203Z",
+            "description": "",
+            "publishedAt": "2018-04-25T23:41:10Z",
+            "channelTitle": "Derek Banas",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 1710,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 5,
+          "youtubeVideoId": "maKD6_I45O0",
+          "title": "C++ Inheritance, Polymorphism, & Virtual Functions",
+          "durationSeconds": 542,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 36,
+            "title": "C++ Inheritance, Polymorphism, & Virtual Functions",
+            "covers": [
+              5
+            ],
+            "videoId": "maKD6_I45O0",
+            "captions": false,
+            "coverage": 0.125,
+            "evidence": {
+              "coverage": 5.625,
+              "duration": 9,
+              "language": 10,
+              "freshness": 5.625153655194524,
+              "credibility": 0,
+              "educational": 6
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCGRxnVO-kUkfRFwJwz383Vg",
+            "estimated": true,
+            "rationale": "Covers: Inheritance & polymorphism basics.",
+            "thumbnail": "https://i.ytimg.com/vi/maKD6_I45O0/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:44.203Z",
+            "description": "",
+            "publishedAt": "2021-09-22T04:01:43Z",
+            "channelTitle": "Logic Lambda",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              5
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 542,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-US"
+          }
+        },
+        {
+          "orderIndex": 6,
+          "youtubeVideoId": "ywNZAebgEZw",
+          "title": "C++ Tutorial 14 : Templates & Iterators",
+          "durationSeconds": 1333,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "C++ Tutorial 14 : Templates & Iterators",
+            "covers": [
+              6
+            ],
+            "videoId": "ywNZAebgEZw",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCwRXb5dUK4cvsHbx-rGzSgw",
+            "rationale": "Covers: Templates & generic comparators.",
+            "thumbnail": "https://i.ytimg.com/vi/ywNZAebgEZw/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:44.203Z",
+            "description": "",
+            "publishedAt": "2018-05-06T17:10:01Z",
+            "channelTitle": "Derek Banas",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 1333,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
           }
         }
       ],
@@ -1564,7 +2735,7 @@
       "itemOrder": 1,
       "title": "Week 01: Complexity, Vector & Binary Search",
       "sourcing": {
-        "reason": "Metadata estimate. Confirm teaching quality and coverage.",
+        "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
         "status": "selected",
         "backups": [
           {
@@ -1711,10 +2882,11 @@
         ],
         "coverage": {
           "total": 8,
-          "matched": 3
+          "matched": 8
         },
         "searched": 144,
-        "checkedAt": "2026-12-22T05:12:39.678Z",
+        "checkedAt": "2026-12-22T15:54:44.214Z",
+        "rationale": "6 parts cover 8 of 8 outline points.",
         "waterfall": "3eb0106f742c0d9dbc2b11475276606f76c8ec72b0d3b42c419ce1b457bdf729",
         "candidates": [
           {
@@ -1953,79 +3125,226 @@
       "videos": [
         {
           "orderIndex": 1,
-          "youtubeVideoId": "4iT-GhvSKzc",
-          "title": "Recursion Part 2 : Fibonacci numbers problem, Binary search problem, Find if array sorted problem",
-          "durationSeconds": 2490,
+          "youtubeVideoId": "FPu9Uld7W-E",
+          "title": "Time and Space Complexity - Strivers A2Z DSA Course",
+          "durationSeconds": 2116,
           "youtubeStatus": "active",
           "metadata": {
-            "focus": true,
-            "score": 82,
-            "title": "Recursion Part 2 : Fibonacci numbers problem, Binary search problem, Find if array sorted problem",
-            "videoId": "4iT-GhvSKzc",
+            "score": 0,
+            "title": "Time and Space Complexity - Strivers A2Z DSA Course",
+            "covers": [
+              0,
+              1
+            ],
+            "videoId": "FPu9Uld7W-E",
             "captions": false,
-            "coverage": 0.375,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCJskGeByzRRSvmOyZOz61ig",
+            "rationale": "Covers: Time & space complexity, Big-O analysis; Asymptotic best/average/worst case.",
+            "thumbnail": "https://i.ytimg.com/vi/FPu9Uld7W-E/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:44.202Z",
+            "description": "",
+            "publishedAt": "2022-12-31T18:30:17Z",
+            "channelTitle": "take U forward",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 2116,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 2,
+          "youtubeVideoId": "fk-AtA2vC9s",
+          "title": "Vectors in C++ STL |Part 1 | STL for Beginners| C++ Tutorials for Beginners #lec50",
+          "durationSeconds": 1837,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Vectors in C++ STL |Part 1 | STL for Beginners| C++ Tutorials for Beginners #lec50",
+            "covers": [
+              2
+            ],
+            "videoId": "fk-AtA2vC9s",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCM-yUTYGmrNvKOCcAl21g3w",
+            "rationale": "Covers: std::vector operations, capacity & amortized cost.",
+            "thumbnail": "https://i.ytimg.com/vi/fk-AtA2vC9s/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:44.203Z",
+            "description": "",
+            "publishedAt": "2024-02-12T14:00:27Z",
+            "channelTitle": "Jenny's Lectures CS IT",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 1837,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 3,
+          "youtubeVideoId": "sn2FfhcnYsw",
+          "title": "6.2 : Static vs Dynamic Arrays [Abdul Bari] DSA Course",
+          "durationSeconds": 810,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "6.2 : Static vs Dynamic Arrays [Abdul Bari] DSA Course",
+            "covers": [
+              3
+            ],
+            "videoId": "sn2FfhcnYsw",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCV40yeYzLfqWsL7ALQplWQw",
+            "rationale": "Covers: Dynamic array vs vector trade-offs.",
+            "thumbnail": "https://i.ytimg.com/vi/sn2FfhcnYsw/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:44.203Z",
+            "description": "",
+            "publishedAt": "2026-01-15T11:15:26Z",
+            "channelTitle": "Hacktrickz",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 810,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-US"
+          }
+        },
+        {
+          "orderIndex": 4,
+          "youtubeVideoId": "y6SG0rE6nn4",
+          "title": "Coding Interview Patterns - Binary Search | 8 different problems in a single video",
+          "durationSeconds": 1566,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 48,
+            "title": "Coding Interview Patterns - Binary Search | 8 different problems in a single video",
+            "covers": [
+              4,
+              6
+            ],
+            "videoId": "y6SG0rE6nn4",
+            "captions": false,
+            "coverage": 0.25,
             "evidence": {
-              "tier": 0,
-              "spine": 14,
-              "coverage": 16.875,
+              "coverage": 11.25,
               "duration": 12,
               "language": 10,
-              "freshness": 8.269296232391985,
-              "credibility": 15,
+              "freshness": 8.838679847485233,
+              "credibility": 0,
               "educational": 6
             },
-            "language": "Hindi",
+            "language": "English",
             "available": true,
-            "channelId": "UCBwmMxybNva6P_5VmxjzwqA",
-            "discovery": {
-              "spine": "module",
-              "provider": "playlist",
-              "playlistId": "PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt"
-            },
+            "channelId": "UCT-S2ngqEBoYCM5UKuNeELg",
             "estimated": true,
-            "thumbnail": "https://i.ytimg.com/vi/4iT-GhvSKzc/hqdefault.jpg",
+            "rationale": "Covers: Binary search on sorted arrays; Binary search on answer patterns.",
+            "thumbnail": "https://i.ytimg.com/vi/y6SG0rE6nn4/hqdefault.jpg",
             "embeddable": true,
-            "verifiedAt": "2026-12-22T05:12:35.167Z",
+            "verifiedAt": "2026-12-22T15:54:44.203Z",
             "description": "",
-            "publishedAt": "2024-11-23T15:35:31Z",
-            "channelTitle": "Apna College",
+            "publishedAt": "2025-07-31T15:45:12Z",
+            "channelTitle": "Nikhil Lohia",
             "privacyStatus": "public",
             "matchedBullets": [
-              0,
               4,
               6
             ],
             "defaultLanguage": "en",
-            "durationSeconds": 2490,
-            "declaredLanguage": {
-              "agreed": 3,
-              "tagged": 3,
-              "playlistId": "PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt"
+            "durationSeconds": 1566,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 5,
+          "youtubeVideoId": "6zhGS79oQ4k",
+          "title": "BS-2. Implement Lower Bound and Upper Bound | Search Insert Position | Floor and Ceil",
+          "durationSeconds": 1946,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 40,
+            "title": "BS-2. Implement Lower Bound and Upper Bound | Search Insert Position | Floor and Ceil",
+            "covers": [
+              5
+            ],
+            "videoId": "6zhGS79oQ4k",
+            "captions": false,
+            "coverage": 0.25,
+            "evidence": {
+              "coverage": 11.25,
+              "duration": 12,
+              "language": 10,
+              "freshness": 7.03433871148841,
+              "credibility": 0,
+              "educational": 0
             },
-            "languageConfirmed": true
+            "language": "English",
+            "available": true,
+            "channelId": "UCJskGeByzRRSvmOyZOz61ig",
+            "estimated": true,
+            "rationale": "Covers: Lower bound, upper bound & search variants.",
+            "thumbnail": "https://i.ytimg.com/vi/6zhGS79oQ4k/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:44.202Z",
+            "description": "",
+            "publishedAt": "2023-06-01T19:31:41Z",
+            "channelTitle": "take U forward",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              4,
+              5
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 1946,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 6,
+          "youtubeVideoId": "YxRmeRyVQm4",
+          "title": "Subarray Sum Equals K (LeetCode 560) | Interview Essential | Prefix Sum",
+          "durationSeconds": 1077,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Subarray Sum Equals K (LeetCode 560) | Interview Essential | Prefix Sum",
+            "covers": [
+              7
+            ],
+            "videoId": "YxRmeRyVQm4",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCT-S2ngqEBoYCM5UKuNeELg",
+            "rationale": "Covers: Prefix sums & range query basics.",
+            "thumbnail": "https://i.ytimg.com/vi/YxRmeRyVQm4/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:44.203Z",
+            "description": "",
+            "publishedAt": "2025-09-15T15:30:19Z",
+            "channelTitle": "Nikhil Lohia",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 1077,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
           }
         }
       ],
-      "fallbackSuggestions": [
-        {
-          "youtubeVideoId": "TbbSJrY5GqQ",
-          "title": "Binary Search Algorithm - Iterative and Recursive Method | [Theory + Code] with Example",
-          "durationSeconds": 2656,
-          "language": "Hindi"
-        },
-        {
-          "youtubeVideoId": "qsbCBduIs40",
-          "title": "Single Element in Sorted Array | Binary Search | DSA Series Lecture 20",
-          "durationSeconds": 1653,
-          "language": "Hindi"
-        },
-        {
-          "youtubeVideoId": "srsFN5OHBgw",
-          "title": "Painter's Partition Problem | DSA Placement Series - Binary Search | Lecture 22",
-          "durationSeconds": 1664,
-          "language": "Hindi"
-        }
-      ]
+      "fallbackSuggestions": []
     },
     {
       "itemKey": "m03-i03-week-02-singly-linked-list",
@@ -2033,7 +3352,7 @@
       "itemOrder": 3,
       "title": "Week 02: Singly Linked List",
       "sourcing": {
-        "reason": "Chosen in topic review. Confirm teaching quality and coverage.",
+        "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
         "status": "selected",
         "backups": [
           {
@@ -2180,11 +3499,11 @@
         ],
         "coverage": {
           "total": 8,
-          "matched": 2
+          "matched": 8
         },
         "searched": 118,
-        "checkedAt": "2026-12-22T10:01:10.800Z",
-        "rationale": "Traversal, length and search, then insertion and deletion.",
+        "checkedAt": "2026-12-22T15:54:44.215Z",
+        "rationale": "6 parts cover 8 of 8 outline points.",
         "waterfall": "88cd66b9431f37d811498f55eb763b1a1f4b7ac028fd481d6b2556797c67ad5c",
         "candidates": [
           {
@@ -2383,6 +3702,10 @@
           "metadata": {
             "score": 35,
             "title": "L1. Introduction to LinkedList | Traversal | Length | Search an Element",
+            "covers": [
+              0,
+              3
+            ],
             "videoId": "Nq7ok-OyEpg",
             "captions": false,
             "coverage": 0.125,
@@ -2424,6 +3747,10 @@
           "metadata": {
             "score": 35,
             "title": "L2. Deletion and Insertion in LL | 8 Problems",
+            "covers": [
+              1,
+              2
+            ],
             "videoId": "VaECK03Dz-g",
             "captions": false,
             "coverage": 0.125,
@@ -2455,6 +3782,172 @@
             "languageConfirmed": true,
             "defaultAudioLanguage": "en"
           }
+        },
+        {
+          "orderIndex": 3,
+          "youtubeVideoId": "sYcOK51hl-A",
+          "title": "Reverse a linked list - Iterative method",
+          "durationSeconds": 830,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 37,
+            "title": "Reverse a linked list - Iterative method",
+            "covers": [
+              4
+            ],
+            "videoId": "sYcOK51hl-A",
+            "captions": true,
+            "coverage": 0.125,
+            "evidence": {
+              "coverage": 5.625,
+              "duration": 9,
+              "language": 10,
+              "freshness": 0,
+              "credibility": 8,
+              "educational": 4
+            },
+            "language": "Hindi",
+            "available": true,
+            "channelId": "UClEEsT7DkdVO_fkrBw0OTrA",
+            "estimated": true,
+            "rationale": "Covers: Reverse a linked list iteratively.",
+            "thumbnail": "https://i.ytimg.com/vi/sYcOK51hl-A/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:44.203Z",
+            "description": "",
+            "publishedAt": "2013-04-29T01:16:48Z",
+            "channelTitle": "mycodeschool",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              4
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 830,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "hi"
+          }
+        },
+        {
+          "orderIndex": 4,
+          "youtubeVideoId": "EEUfMv78P_0",
+          "title": "Fast & Slow Pointers in DSA | Linked List Cycle Detection in DSA Explained | Tab 47",
+          "durationSeconds": 1582,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 55,
+            "title": "Fast & Slow Pointers in DSA | Linked List Cycle Detection in DSA Explained | Tab 47",
+            "covers": [
+              5
+            ],
+            "videoId": "EEUfMv78P_0",
+            "captions": false,
+            "coverage": 0.375,
+            "evidence": {
+              "coverage": 16.875,
+              "duration": 12,
+              "language": 10,
+              "freshness": 9.988505721416288,
+              "credibility": 0,
+              "educational": 6
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UC6Z0LUZI6YE0xzL0iushjpg",
+            "estimated": true,
+            "rationale": "Covers: Find middle, cycle detection & fast/slow pointers.",
+            "thumbnail": "https://i.ytimg.com/vi/EEUfMv78P_0/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:44.202Z",
+            "description": "",
+            "publishedAt": "2026-12-17T15:00:06Z",
+            "channelTitle": "Tab 47 by upGrad",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              0,
+              5,
+              6
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 1582,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-US"
+          }
+        },
+        {
+          "orderIndex": 5,
+          "youtubeVideoId": "0ougDTvVOFI",
+          "title": "Merge Two Sorted Linked Lists (LeetCode 21) | Full solution with Examples",
+          "durationSeconds": 421,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 45,
+            "title": "Merge Two Sorted Linked Lists (LeetCode 21) | Full solution with Examples",
+            "covers": [
+              6
+            ],
+            "videoId": "0ougDTvVOFI",
+            "captions": false,
+            "coverage": 0.125,
+            "evidence": {
+              "coverage": 5.625,
+              "duration": 9,
+              "language": 10,
+              "freshness": 4.578855140679266,
+              "credibility": 0,
+              "educational": 16
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCT-S2ngqEBoYCM5UKuNeELg",
+            "estimated": true,
+            "rationale": "Covers: Merge two sorted linked lists.",
+            "thumbnail": "https://i.ytimg.com/vi/0ougDTvVOFI/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:44.202Z",
+            "description": "",
+            "publishedAt": "2020-06-20T13:48:19Z",
+            "channelTitle": "Nikhil Lohia",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              6
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 421,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-IN"
+          }
+        },
+        {
+          "orderIndex": 6,
+          "youtubeVideoId": "lC-yYCOnN8Q",
+          "title": "Data Structures: Arrays vs Linked Lists",
+          "durationSeconds": 736,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Data Structures: Arrays vs Linked Lists",
+            "covers": [
+              7
+            ],
+            "videoId": "lC-yYCOnN8Q",
+            "captions": true,
+            "coverage": 0,
+            "language": "Hindi",
+            "available": true,
+            "channelId": "UClEEsT7DkdVO_fkrBw0OTrA",
+            "rationale": "Covers: Time/space trade-offs vs arrays.",
+            "thumbnail": "https://i.ytimg.com/vi/lC-yYCOnN8Q/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:44.203Z",
+            "description": "",
+            "publishedAt": "2013-04-02T17:13:37Z",
+            "channelTitle": "mycodeschool",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 736,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "hi"
+          }
         }
       ],
       "fallbackSuggestions": []
@@ -2465,7 +3958,7 @@
       "itemOrder": 4,
       "title": "Week 03: STL List, Linked List Problem Solving & Midterm",
       "sourcing": {
-        "reason": "Metadata estimate. Confirm teaching quality and coverage.",
+        "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
         "status": "selected",
         "backups": [
           {
@@ -2615,10 +4108,11 @@
         ],
         "coverage": {
           "total": 8,
-          "matched": 4
+          "matched": 7
         },
         "searched": 142,
-        "checkedAt": "2026-12-22T05:12:39.745Z",
+        "checkedAt": "2026-12-22T15:54:44.216Z",
+        "rationale": "6 parts cover 7 of 8 outline points.",
         "waterfall": "61f83c9e021b666e0bd047ba1e82f8f797e36f26e91bdfa36570f21eea490c1b",
         "candidates": [
           {
@@ -2862,6 +4356,83 @@
       "videos": [
         {
           "orderIndex": 1,
+          "youtubeVideoId": "RRVYpIET_RU",
+          "title": "Complete C++ STL in 1 Video | Time Complexity and Notes",
+          "durationSeconds": 4057,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Complete C++ STL in 1 Video | Time Complexity and Notes",
+            "covers": [
+              0,
+              7
+            ],
+            "videoId": "RRVYpIET_RU",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCJskGeByzRRSvmOyZOz61ig",
+            "rationale": "Covers: std::list members, iterators & splice; Complexity & edge-case checking.",
+            "thumbnail": "https://i.ytimg.com/vi/RRVYpIET_RU/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:44.202Z",
+            "description": "",
+            "publishedAt": "2022-06-04T06:01:22Z",
+            "channelTitle": "take U forward",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 4057,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 2,
+          "youtubeVideoId": "VOQNf1VxU3Q",
+          "title": "Doubly Linked List - Implementation in C/C++",
+          "durationSeconds": 921,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 40,
+            "title": "Doubly Linked List - Implementation in C/C++",
+            "covers": [
+              1
+            ],
+            "videoId": "VOQNf1VxU3Q",
+            "captions": true,
+            "coverage": 0.125,
+            "evidence": {
+              "coverage": 5.625,
+              "duration": 12,
+              "language": 10,
+              "freshness": 0,
+              "credibility": 8,
+              "educational": 4
+            },
+            "language": "Hindi",
+            "available": true,
+            "channelId": "UClEEsT7DkdVO_fkrBw0OTrA",
+            "estimated": true,
+            "rationale": "Covers: Doubly linked list operations.",
+            "thumbnail": "https://i.ytimg.com/vi/VOQNf1VxU3Q/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:44.202Z",
+            "description": "",
+            "publishedAt": "2013-11-13T00:19:33Z",
+            "channelTitle": "mycodeschool",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              1
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 921,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "hi"
+          }
+        },
+        {
+          "orderIndex": 3,
           "youtubeVideoId": "GsY6y0iPaHw",
           "title": "L76. Implement LRU Cache | Linked List",
           "durationSeconds": 2134,
@@ -2870,6 +4441,9 @@
             "focus": true,
             "score": 73,
             "title": "L76. Implement LRU Cache | Linked List",
+            "covers": [
+              2
+            ],
             "videoId": "GsY6y0iPaHw",
             "captions": false,
             "coverage": 0.5,
@@ -2914,28 +4488,105 @@
             },
             "languageConfirmed": true
           }
+        },
+        {
+          "orderIndex": 4,
+          "youtubeVideoId": "Wcy3_AmezeM",
+          "title": "11.11 : Remove Duplicates from Sorted Linked List (Theory + Code) | DSA [Abdul Bari]",
+          "durationSeconds": 526,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "11.11 : Remove Duplicates from Sorted Linked List (Theory + Code) | DSA [Abdul Bari]",
+            "covers": [
+              3
+            ],
+            "videoId": "Wcy3_AmezeM",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCV40yeYzLfqWsL7ALQplWQw",
+            "rationale": "Covers: Remove duplicates & kth-node problems.",
+            "thumbnail": "https://i.ytimg.com/vi/Wcy3_AmezeM/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:44.203Z",
+            "description": "",
+            "publishedAt": "2026-01-25T12:28:46Z",
+            "channelTitle": "Hacktrickz",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 526,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-US"
+          }
+        },
+        {
+          "orderIndex": 5,
+          "youtubeVideoId": "tC70VM0jzz0",
+          "title": "Reorder List - LeetCode 143 - Linked Lists (Python)",
+          "durationSeconds": 886,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Reorder List - LeetCode 143 - Linked Lists (Python)",
+            "covers": [
+              4
+            ],
+            "videoId": "tC70VM0jzz0",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCJublDh2UsiIKsAE1553miw",
+            "rationale": "Covers: Reordering & partitioning linked lists.",
+            "thumbnail": "https://i.ytimg.com/vi/tC70VM0jzz0/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:44.203Z",
+            "description": "",
+            "publishedAt": "2026-09-19T14:00:34Z",
+            "channelTitle": "Greg Hogg",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 886,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 6,
+          "youtubeVideoId": "N84O4EuJ45w",
+          "title": "Master Problem Solving Before Learning Any Programming Language | Strivers A2Z DSA Sheet",
+          "durationSeconds": 2602,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Master Problem Solving Before Learning Any Programming Language | Strivers A2Z DSA Sheet",
+            "covers": [
+              6
+            ],
+            "videoId": "N84O4EuJ45w",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCJskGeByzRRSvmOyZOz61ig",
+            "rationale": "Covers: Midterm problem-solving strategies.",
+            "thumbnail": "https://i.ytimg.com/vi/N84O4EuJ45w/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:44.202Z",
+            "description": "",
+            "publishedAt": "2026-11-24T12:30:02Z",
+            "channelTitle": "take U forward",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 2602,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
         }
       ],
-      "fallbackSuggestions": [
-        {
-          "youtubeVideoId": "dU2Z5HWSGM0",
-          "title": "Flatten Binary Tree to Linked List | DSA Series : L.95",
-          "durationSeconds": 943,
-          "language": "Hindi"
-        },
-        {
-          "youtubeVideoId": "e6lZY5Yha8U",
-          "title": "Circular Linked List in Data Structures",
-          "durationSeconds": 2036,
-          "language": "Hindi"
-        },
-        {
-          "youtubeVideoId": "I8b0rff5F9M",
-          "title": "Flatten a Doubly Linked List | Leetcode 430 | DSA Series by @shradhaKD",
-          "durationSeconds": 1487,
-          "language": "Hindi"
-        }
-      ]
+      "fallbackSuggestions": []
     },
     {
       "itemKey": "m04-i01-week-04-stack-queue",
@@ -2943,15 +4594,16 @@
       "itemOrder": 1,
       "title": "Week 04: Stack & Queue",
       "sourcing": {
-        "reason": "Metadata estimate. Confirm teaching quality and coverage.",
+        "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
         "status": "selected",
         "backups": [],
         "coverage": {
           "total": 8,
-          "matched": 3
+          "matched": 6
         },
         "searched": 141,
-        "checkedAt": "2026-12-22T05:12:40.355Z",
+        "checkedAt": "2026-12-22T15:54:44.217Z",
+        "rationale": "6 parts cover 6 of 8 outline points.",
         "waterfall": "5ff31cda313b35f758f6d35f04565e23332e4686505bb910f7222c2609544de6",
         "candidates": [
           {
@@ -3185,6 +4837,102 @@
       "videos": [
         {
           "orderIndex": 1,
+          "youtubeVideoId": "MuwxQ2IB8lQ",
+          "title": "Data Structures: Linked List implementation of stacks",
+          "durationSeconds": 658,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Data Structures: Linked List implementation of stacks",
+            "covers": [
+              0
+            ],
+            "videoId": "MuwxQ2IB8lQ",
+            "captions": true,
+            "coverage": 0,
+            "language": "Hindi",
+            "available": true,
+            "channelId": "UClEEsT7DkdVO_fkrBw0OTrA",
+            "rationale": "Covers: Stack LIFO model & array/linked implementations.",
+            "thumbnail": "https://i.ytimg.com/vi/MuwxQ2IB8lQ/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:44.202Z",
+            "description": "",
+            "publishedAt": "2013-10-10T08:09:40Z",
+            "channelTitle": "mycodeschool",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 658,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "hi"
+          }
+        },
+        {
+          "orderIndex": 2,
+          "youtubeVideoId": "xwjS0iZhw4I",
+          "title": "L2. Check for Balanced Parentheses | Stack and Queue",
+          "durationSeconds": 748,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "L2. Check for Balanced Parentheses | Stack and Queue",
+            "covers": [
+              1
+            ],
+            "videoId": "xwjS0iZhw4I",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCJskGeByzRRSvmOyZOz61ig",
+            "rationale": "Covers: Balanced parentheses & bracket matching.",
+            "thumbnail": "https://i.ytimg.com/vi/xwjS0iZhw4I/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:44.203Z",
+            "description": "",
+            "publishedAt": "2024-07-16T16:54:08Z",
+            "channelTitle": "take U forward",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 748,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 3,
+          "youtubeVideoId": "vq-nUF0G4fI",
+          "title": "Infix to Postfix using stack",
+          "durationSeconds": 1100,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Infix to Postfix using stack",
+            "covers": [
+              2
+            ],
+            "videoId": "vq-nUF0G4fI",
+            "captions": true,
+            "coverage": 0,
+            "language": "Hindi",
+            "available": true,
+            "channelId": "UClEEsT7DkdVO_fkrBw0OTrA",
+            "rationale": "Covers: Infix, postfix & expression evaluation.",
+            "thumbnail": "https://i.ytimg.com/vi/vq-nUF0G4fI/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:44.203Z",
+            "description": "",
+            "publishedAt": "2013-12-09T04:50:34Z",
+            "channelTitle": "mycodeschool",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 1100,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "hi"
+          }
+        },
+        {
+          "orderIndex": 4,
           "youtubeVideoId": "If--3pm9K3U",
           "title": "L73. Next Greater Element - II | Stack & Queue",
           "durationSeconds": 1204,
@@ -3193,6 +4941,9 @@
             "focus": true,
             "score": 56,
             "title": "L73. Next Greater Element - II | Stack & Queue",
+            "covers": [
+              3
+            ],
             "videoId": "If--3pm9K3U",
             "captions": false,
             "coverage": 0.25,
@@ -3237,7 +4988,7 @@
           }
         },
         {
-          "orderIndex": 2,
+          "orderIndex": 5,
           "youtubeVideoId": "4mKKolshFD0",
           "title": "L78. Circular Queue in Data Strucuture",
           "durationSeconds": 1117,
@@ -3246,6 +4997,9 @@
             "focus": true,
             "score": 50,
             "title": "L78. Circular Queue in Data Strucuture",
+            "covers": [
+              4
+            ],
             "videoId": "4mKKolshFD0",
             "captions": false,
             "coverage": 0.125,
@@ -3287,6 +5041,50 @@
             },
             "languageConfirmed": true
           }
+        },
+        {
+          "orderIndex": 6,
+          "youtubeVideoId": "WcTMo1SHV_s",
+          "title": "Sliding Window Maximum (LeetCode 239) — 48 Companies Ask This! Step-by-Step Deque Approach",
+          "durationSeconds": 1282,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 43,
+            "title": "Sliding Window Maximum (LeetCode 239) — 48 Companies Ask This! Step-by-Step Deque Approach",
+            "covers": [
+              5
+            ],
+            "videoId": "WcTMo1SHV_s",
+            "captions": false,
+            "coverage": 0.125,
+            "evidence": {
+              "coverage": 5.625,
+              "duration": 12,
+              "language": 10,
+              "freshness": 9.406760198890282,
+              "credibility": 0,
+              "educational": 6
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCT-S2ngqEBoYCM5UKuNeELg",
+            "estimated": true,
+            "rationale": "Covers: Deque & sliding window maximum.",
+            "thumbnail": "https://i.ytimg.com/vi/WcTMo1SHV_s/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:44.202Z",
+            "description": "",
+            "publishedAt": "2026-04-06T15:30:15Z",
+            "channelTitle": "Nikhil Lohia",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              5
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 1282,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
         }
       ],
       "fallbackSuggestions": []
@@ -3297,7 +5095,7 @@
       "itemOrder": 3,
       "title": "Week 05: Binary Tree",
       "sourcing": {
-        "reason": "Metadata estimate. Confirm teaching quality and coverage.",
+        "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
         "status": "selected",
         "backups": [
           {
@@ -3440,10 +5238,11 @@
         ],
         "coverage": {
           "total": 8,
-          "matched": 4
+          "matched": 8
         },
         "searched": 139,
-        "checkedAt": "2026-12-22T05:12:40.400Z",
+        "checkedAt": "2026-12-22T15:54:44.217Z",
+        "rationale": "6 parts cover 8 of 8 outline points.",
         "waterfall": "7997abbf8ba45fdcff853df53cee55a50d899203c4a930e3eaa9cf2898d22b16",
         "candidates": [
           {
@@ -3682,6 +5481,10 @@
             "focus": true,
             "score": 76,
             "title": "L.84 Height of a Binary Tree | Count of Nodes in a Binary Tree",
+            "covers": [
+              0,
+              4
+            ],
             "videoId": "7tzHzN_Ehus",
             "captions": false,
             "coverage": 0.375,
@@ -3724,6 +5527,84 @@
         },
         {
           "orderIndex": 2,
+          "youtubeVideoId": "ySp2epYvgTE",
+          "title": "L13. Preorder Inorder Postorder Traversals in One Traversal | C++ | Java | Stack | Binary Trees",
+          "durationSeconds": 657,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "L13. Preorder Inorder Postorder Traversals in One Traversal | C++ | Java | Stack | Binary Trees",
+            "covers": [
+              1,
+              3
+            ],
+            "videoId": "ySp2epYvgTE",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCJskGeByzRRSvmOyZOz61ig",
+            "rationale": "Covers: Preorder, inorder & postorder traversals; Iterative vs recursive traversal.",
+            "thumbnail": "https://i.ytimg.com/vi/ySp2epYvgTE/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:44.203Z",
+            "description": "",
+            "publishedAt": "2021-08-22T11:30:11Z",
+            "channelTitle": "take U forward",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 657,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 3,
+          "youtubeVideoId": "86g8jAQug04",
+          "title": "Binary tree: Level Order Traversal",
+          "durationSeconds": 683,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 42,
+            "title": "Binary tree: Level Order Traversal",
+            "covers": [
+              2
+            ],
+            "videoId": "86g8jAQug04",
+            "captions": true,
+            "coverage": 0.25,
+            "evidence": {
+              "coverage": 11.25,
+              "duration": 9,
+              "language": 10,
+              "freshness": 0,
+              "credibility": 8,
+              "educational": 4
+            },
+            "language": "Hindi",
+            "available": true,
+            "channelId": "UClEEsT7DkdVO_fkrBw0OTrA",
+            "estimated": true,
+            "rationale": "Covers: Level-order BFS traversal.",
+            "thumbnail": "https://i.ytimg.com/vi/86g8jAQug04/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:44.202Z",
+            "description": "",
+            "publishedAt": "2014-03-13T05:13:43Z",
+            "channelTitle": "mycodeschool",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              2,
+              7
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 683,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "hi"
+          }
+        },
+        {
+          "orderIndex": 4,
           "youtubeVideoId": "FGr-syrhvOA",
           "title": "Top View of a Binary Tree | DSA Series : L.87",
           "durationSeconds": 1179,
@@ -3732,6 +5613,9 @@
             "focus": true,
             "score": 56,
             "title": "Top View of a Binary Tree | DSA Series : L.87",
+            "covers": [
+              5
+            ],
             "videoId": "FGr-syrhvOA",
             "captions": false,
             "coverage": 0.25,
@@ -3774,6 +5658,70 @@
             },
             "languageConfirmed": true
           }
+        },
+        {
+          "orderIndex": 5,
+          "youtubeVideoId": "_-QHfMDde90",
+          "title": "L27. Lowest Common Ancestor in Binary Tree | LCA | C++ | Java",
+          "durationSeconds": 849,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "L27. Lowest Common Ancestor in Binary Tree | LCA | C++ | Java",
+            "covers": [
+              6
+            ],
+            "videoId": "_-QHfMDde90",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCJskGeByzRRSvmOyZOz61ig",
+            "rationale": "Covers: Lowest common ancestor & ancestor checks.",
+            "thumbnail": "https://i.ytimg.com/vi/_-QHfMDde90/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:44.203Z",
+            "description": "",
+            "publishedAt": "2021-08-29T20:19:34Z",
+            "channelTitle": "take U forward",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 849,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 6,
+          "youtubeVideoId": "aZNaLrVebKQ",
+          "title": "L34. Construct a Binary Tree from Preorder and Inorder Traversal | C++ | Java",
+          "durationSeconds": 1132,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "L34. Construct a Binary Tree from Preorder and Inorder Traversal | C++ | Java",
+            "covers": [
+              7
+            ],
+            "videoId": "aZNaLrVebKQ",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCJskGeByzRRSvmOyZOz61ig",
+            "rationale": "Covers: Binary tree construction from traversals.",
+            "thumbnail": "https://i.ytimg.com/vi/aZNaLrVebKQ/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:44.203Z",
+            "description": "",
+            "publishedAt": "2021-08-31T08:21:47Z",
+            "channelTitle": "take U forward",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 1132,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
         }
       ],
       "fallbackSuggestions": [
@@ -3803,15 +5751,16 @@
       "itemOrder": 4,
       "title": "Week 06: BST, Heap & STL",
       "sourcing": {
-        "reason": "Metadata estimate. Confirm teaching quality and coverage.",
+        "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
         "status": "selected",
         "backups": [],
         "coverage": {
           "total": 8,
-          "matched": 4
+          "matched": 7
         },
         "searched": 991,
-        "checkedAt": "2026-12-22T05:12:42.145Z",
+        "checkedAt": "2026-12-22T15:54:44.217Z",
+        "rationale": "6 parts cover 7 of 8 outline points.",
         "waterfall": "15d6000e853cc55a41538570b770713bce805aae374275f948bef0c0ee0e7064",
         "candidates": [
           {
@@ -4025,6 +5974,146 @@
       "videos": [
         {
           "orderIndex": 1,
+          "youtubeVideoId": "FiFiNvM29ps",
+          "title": "L43. Insert a given Node in Binary Search Tree | BST | C++ | Java",
+          "durationSeconds": 498,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "L43. Insert a given Node in Binary Search Tree | BST | C++ | Java",
+            "covers": [
+              0
+            ],
+            "videoId": "FiFiNvM29ps",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCJskGeByzRRSvmOyZOz61ig",
+            "rationale": "Covers: BST search, insert & delete operations.",
+            "thumbnail": "https://i.ytimg.com/vi/FiFiNvM29ps/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:44.202Z",
+            "description": "",
+            "publishedAt": "2021-09-01T07:56:52Z",
+            "channelTitle": "take U forward",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 498,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 2,
+          "youtubeVideoId": "kouxiP_H5WE",
+          "title": "L44. Delete a Node in Binary Search Tree | BST | C++ | Java",
+          "durationSeconds": 948,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "L44. Delete a Node in Binary Search Tree | BST | C++ | Java",
+            "covers": [
+              0
+            ],
+            "videoId": "kouxiP_H5WE",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCJskGeByzRRSvmOyZOz61ig",
+            "rationale": "Covers: BST search, insert & delete operations.",
+            "thumbnail": "https://i.ytimg.com/vi/kouxiP_H5WE/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:44.203Z",
+            "description": "",
+            "publishedAt": "2021-09-01T07:57:17Z",
+            "channelTitle": "take U forward",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 948,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 3,
+          "youtubeVideoId": "guzgnCSafg4",
+          "title": "Kth Smallest Element in a BST - Google, Amazon, Facebook Interview Question",
+          "durationSeconds": 862,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 32,
+            "title": "Kth Smallest Element in a BST - Google, Amazon, Facebook Interview Question",
+            "covers": [
+              1
+            ],
+            "videoId": "guzgnCSafg4",
+            "captions": false,
+            "coverage": 0.125,
+            "evidence": {
+              "coverage": 5.625,
+              "duration": 9,
+              "language": 10,
+              "freshness": 7.457490952602015,
+              "credibility": 0,
+              "educational": 0
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCBGOUQHNNtNGcGzVq5rIXjw",
+            "estimated": true,
+            "rationale": "Covers: BST validation & kth smallest element.",
+            "thumbnail": "https://i.ytimg.com/vi/guzgnCSafg4/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:44.203Z",
+            "description": "",
+            "publishedAt": "2023-12-04T06:45:04Z",
+            "channelTitle": "Kunal Kushwaha",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              1
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 862,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 4,
+          "youtubeVideoId": "vRwi_UcZGjU",
+          "title": "AVL Trees & Rotations (Self-Balancing Binary Search Trees)",
+          "durationSeconds": 1238,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "AVL Trees & Rotations (Self-Balancing Binary Search Trees)",
+            "covers": [
+              2
+            ],
+            "videoId": "vRwi_UcZGjU",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCmJz2DV1a3yfgrR7GqRtUUA",
+            "rationale": "Covers: Balanced BST concepts & rotations overview.",
+            "thumbnail": "https://i.ytimg.com/vi/vRwi_UcZGjU/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:44.203Z",
+            "description": "",
+            "publishedAt": "2020-04-28T19:51:44Z",
+            "channelTitle": "Back To Back SWE",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 1238,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 5,
           "youtubeVideoId": "Nj6iJIZfqjg",
           "title": "Heap Tree Bangla | Heapify | Max Heap | Min Heap | Insertion | Deletion| Data Structure",
           "durationSeconds": 2318,
@@ -4032,6 +6121,10 @@
           "metadata": {
             "score": 43,
             "title": "Heap Tree Bangla | Heapify | Max Heap | Min Heap | Insertion | Deletion| Data Structure",
+            "covers": [
+              3,
+              4
+            ],
             "videoId": "Nj6iJIZfqjg",
             "captions": false,
             "coverage": 0.25,
@@ -4070,7 +6163,7 @@
           }
         },
         {
-          "orderIndex": 2,
+          "orderIndex": 6,
           "youtubeVideoId": "okhdtEk1iKk",
           "title": "C++ STL Complete Tutorial | Standard Template Library - One Shot",
           "durationSeconds": 5240,
@@ -4078,6 +6171,10 @@
           "metadata": {
             "score": 71,
             "title": "C++ STL Complete Tutorial | Standard Template Library - One Shot",
+            "covers": [
+              5,
+              6
+            ],
             "videoId": "okhdtEk1iKk",
             "captions": false,
             "coverage": 0.25,
@@ -4130,15 +6227,16 @@
       "itemOrder": 1,
       "title": "Week 01: Graph Representation & Traversal",
       "sourcing": {
-        "reason": "Metadata estimate. Confirm teaching quality and coverage.",
+        "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
         "status": "selected",
         "backups": [],
         "coverage": {
           "total": 8,
-          "matched": 3
+          "matched": 7
         },
         "searched": 136,
-        "checkedAt": "2026-12-22T05:12:42.855Z",
+        "checkedAt": "2026-12-22T15:54:44.218Z",
+        "rationale": "6 parts cover 7 of 8 outline points.",
         "waterfall": "fd5350a4818ef330c9be09c78233fe47d4a033ed63202e40da01b84f34b69cb7",
         "candidates": [
           {
@@ -4283,59 +6381,130 @@
       "videos": [
         {
           "orderIndex": 1,
-          "youtubeVideoId": "MIjOkApZ39g",
-          "title": "Detect a Cycle in Undirected Graph using BFS | Data Structure & Algorithms",
-          "durationSeconds": 1103,
+          "youtubeVideoId": "yF-n_vjhoAw",
+          "title": "🚀 Graph Tutorial 1: Introduction to Graph | Types | Terminologies | Data Structures | Graph",
+          "durationSeconds": 774,
           "youtubeStatus": "active",
           "metadata": {
-            "focus": true,
-            "score": 56,
-            "title": "Detect a Cycle in Undirected Graph using BFS | Data Structure & Algorithms",
-            "videoId": "MIjOkApZ39g",
+            "score": 60,
+            "title": "🚀 Graph Tutorial 1: Introduction to Graph | Types | Terminologies | Data Structures | Graph",
+            "covers": [
+              0
+            ],
+            "videoId": "yF-n_vjhoAw",
             "captions": false,
-            "coverage": 0.25,
+            "coverage": 0.5,
             "evidence": {
-              "tier": 0,
-              "spine": 14,
-              "coverage": 11.25,
-              "duration": 12,
+              "coverage": 22.5,
+              "duration": 9,
               "language": 10,
-              "freshness": 8.930770299362647,
+              "freshness": 8.359366940187678,
               "credibility": 0,
-              "educational": 0
+              "educational": 10
             },
-            "language": "Hindi",
+            "language": "English",
             "available": true,
-            "channelId": "UC1XBh-m27kkgwLAwu_SRJBg",
-            "discovery": {
-              "spine": "module",
-              "provider": "playlist",
-              "playlistId": "PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt"
-            },
+            "channelId": "UCqSdTIljpRZqbyYLRQIpI3w",
             "estimated": true,
-            "thumbnail": "https://i.ytimg.com/vi/MIjOkApZ39g/hqdefault.jpg",
+            "rationale": "Covers: Graph terminology, directed/undirected & weights.",
+            "thumbnail": "https://i.ytimg.com/vi/yF-n_vjhoAw/hqdefault.jpg",
             "embeddable": true,
-            "verifiedAt": "2026-12-22T05:12:35.169Z",
+            "verifiedAt": "2026-12-22T15:54:44.203Z",
             "description": "",
-            "publishedAt": "2025-09-09T13:46:15Z",
-            "channelTitle": "Shradha Khapra",
+            "publishedAt": "2025-01-02T13:45:54Z",
+            "channelTitle": "InterviewWithBunny",
             "privacyStatus": "public",
             "matchedBullets": [
               0,
-              2
+              1,
+              2,
+              4
             ],
-            "defaultLanguage": "en",
-            "durationSeconds": 1103,
-            "declaredLanguage": {
-              "agreed": 3,
-              "tagged": 3,
-              "playlistId": "PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt"
-            },
-            "languageConfirmed": true
+            "defaultLanguage": "en-IN",
+            "durationSeconds": 774,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-IN"
           }
         },
         {
           "orderIndex": 2,
+          "youtubeVideoId": "EQsZJCsNOSc",
+          "title": "Graphs Representations - Adjacency Lists vs Adjacency Matrix",
+          "durationSeconds": 970,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 53,
+            "title": "Graphs Representations - Adjacency Lists vs Adjacency Matrix",
+            "covers": [
+              1
+            ],
+            "videoId": "EQsZJCsNOSc",
+            "captions": false,
+            "coverage": 0.25,
+            "evidence": {
+              "coverage": 11.25,
+              "duration": 12,
+              "language": 10,
+              "freshness": 6.133175045578032,
+              "credibility": 8,
+              "educational": 6
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCjqDDqUh1DgjrlNjLR5p8nw",
+            "estimated": true,
+            "rationale": "Covers: Adjacency matrix vs adjacency list.",
+            "thumbnail": "https://i.ytimg.com/vi/EQsZJCsNOSc/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:44.202Z",
+            "description": "",
+            "publishedAt": "2022-05-02T20:00:26Z",
+            "channelTitle": "AI Papers Academy",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              0,
+              1
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 970,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 3,
+          "youtubeVideoId": "-tgVpUgsQ5k",
+          "title": "G-5. Breadth-First Search (BFS) | C++ and Java | Traversal Technique in Graphs",
+          "durationSeconds": 1179,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "G-5. Breadth-First Search (BFS) | C++ and Java | Traversal Technique in Graphs",
+            "covers": [
+              2
+            ],
+            "videoId": "-tgVpUgsQ5k",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCJskGeByzRRSvmOyZOz61ig",
+            "rationale": "Covers: BFS traversal & shortest path in unweighted graphs.",
+            "thumbnail": "https://i.ytimg.com/vi/-tgVpUgsQ5k/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:44.202Z",
+            "description": "",
+            "publishedAt": "2022-08-07T16:54:50Z",
+            "channelTitle": "take U forward",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 1179,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 4,
           "youtubeVideoId": "3czYbhac160",
           "title": "DFS Traversal in Graphs | Data Structure & Algorithms",
           "durationSeconds": 843,
@@ -4344,6 +6513,9 @@
             "focus": true,
             "score": 53,
             "title": "DFS Traversal in Graphs | Data Structure & Algorithms",
+            "covers": [
+              3
+            ],
             "videoId": "3czYbhac160",
             "captions": false,
             "coverage": 0.25,
@@ -4386,6 +6558,83 @@
             },
             "languageConfirmed": true
           }
+        },
+        {
+          "orderIndex": 5,
+          "youtubeVideoId": "muncqlKJrH0",
+          "title": "G-8. Number of Islands | Number of Connected Components in Matrix | C++ | Java",
+          "durationSeconds": 1504,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "G-8. Number of Islands | Number of Connected Components in Matrix | C++ | Java",
+            "covers": [
+              4,
+              5
+            ],
+            "videoId": "muncqlKJrH0",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCJskGeByzRRSvmOyZOz61ig",
+            "rationale": "Covers: Connected components & island counting; Grid traversal & 4-direction neighbors.",
+            "thumbnail": "https://i.ytimg.com/vi/muncqlKJrH0/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:44.203Z",
+            "description": "",
+            "publishedAt": "2022-08-11T06:53:48Z",
+            "channelTitle": "take U forward",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 1504,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 6,
+          "youtubeVideoId": "ChxA6H2253I",
+          "title": "Lec-64: Topological Order/ Sort in DAG(Direct Acyclic Graph)",
+          "durationSeconds": 404,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 47,
+            "title": "Lec-64: Topological Order/ Sort in DAG(Direct Acyclic Graph)",
+            "covers": [
+              6
+            ],
+            "videoId": "ChxA6H2253I",
+            "captions": false,
+            "coverage": 0.125,
+            "evidence": {
+              "coverage": 5.625,
+              "duration": 9,
+              "language": 10,
+              "freshness": 7.633858055904125,
+              "credibility": 15,
+              "educational": 0
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCJihyK0A38SZ6SdJirEdIOw",
+            "estimated": true,
+            "rationale": "Covers: Topological sort & DAG basics.",
+            "thumbnail": "https://i.ytimg.com/vi/ChxA6H2253I/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:44.202Z",
+            "description": "",
+            "publishedAt": "2024-02-19T13:59:31Z",
+            "channelTitle": "Gate Smashers",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              6
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 404,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-GB"
+          }
         }
       ],
       "fallbackSuggestions": []
@@ -4396,7 +6645,7 @@
       "itemOrder": 3,
       "title": "Week 02: Cycle Detection & Dijkstra",
       "sourcing": {
-        "reason": "Metadata estimate. Confirm teaching quality and coverage.",
+        "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
         "status": "selected",
         "backups": [
           {
@@ -4543,10 +6792,11 @@
         ],
         "coverage": {
           "total": 8,
-          "matched": 5
+          "matched": 7
         },
         "searched": 134,
-        "checkedAt": "2026-12-22T05:12:42.884Z",
+        "checkedAt": "2026-12-22T15:54:44.219Z",
+        "rationale": "6 parts cover 7 of 8 outline points.",
         "waterfall": "93e3cfd971f0b057db9d0fe7d0f6edd3a12155387a5f5764dc3ca3863955eaae",
         "candidates": [
           {
@@ -4785,6 +7035,38 @@
       "videos": [
         {
           "orderIndex": 1,
+          "youtubeVideoId": "BPlrALf1LDU",
+          "title": "G-11. Detect a Cycle in an Undirected Graph using BFS | C++ | Java",
+          "durationSeconds": 1219,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "G-11. Detect a Cycle in an Undirected Graph using BFS | C++ | Java",
+            "covers": [
+              0
+            ],
+            "videoId": "BPlrALf1LDU",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCJskGeByzRRSvmOyZOz61ig",
+            "rationale": "Covers: Cycle detection in undirected graphs.",
+            "thumbnail": "https://i.ytimg.com/vi/BPlrALf1LDU/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:44.202Z",
+            "description": "",
+            "publishedAt": "2022-08-15T13:24:16Z",
+            "channelTitle": "take U forward",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 1219,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 2,
           "youtubeVideoId": "AcppN5XFt24",
           "title": "Detect a Cycle in Directed Graph using DFS | Lecture 116",
           "durationSeconds": 959,
@@ -4793,6 +7075,9 @@
             "focus": true,
             "score": 66,
             "title": "Detect a Cycle in Directed Graph using DFS | Lecture 116",
+            "covers": [
+              1
+            ],
             "videoId": "AcppN5XFt24",
             "captions": false,
             "coverage": 0.25,
@@ -4837,7 +7122,39 @@
           }
         },
         {
-          "orderIndex": 2,
+          "orderIndex": 3,
+          "youtubeVideoId": "-vu34sct1g8",
+          "title": "G-17. Bipartite Graph | BFS | C++ | Java",
+          "durationSeconds": 1109,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "G-17. Bipartite Graph | BFS | C++ | Java",
+            "covers": [
+              2
+            ],
+            "videoId": "-vu34sct1g8",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCJskGeByzRRSvmOyZOz61ig",
+            "rationale": "Covers: Bipartite checking & coloring.",
+            "thumbnail": "https://i.ytimg.com/vi/-vu34sct1g8/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:44.202Z",
+            "description": "",
+            "publishedAt": "2022-08-31T21:42:48Z",
+            "channelTitle": "take U forward",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 1109,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 4,
           "youtubeVideoId": "8gYBHjtjWBI",
           "title": "Dijkstra's Algorithm - Single Source Shortest Path - Greedy Method",
           "durationSeconds": 2120,
@@ -4846,6 +7163,10 @@
             "focus": true,
             "score": 68,
             "title": "Dijkstra's Algorithm - Single Source Shortest Path - Greedy Method",
+            "covers": [
+              3,
+              7
+            ],
             "videoId": "8gYBHjtjWBI",
             "captions": false,
             "coverage": 0.375,
@@ -4889,28 +7210,85 @@
             },
             "languageConfirmed": true
           }
+        },
+        {
+          "orderIndex": 5,
+          "youtubeVideoId": "rp1SMw7HSO8",
+          "title": "G-35. Print Shortest Path - Dijkstra's Algorithm",
+          "durationSeconds": 1160,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "G-35. Print Shortest Path - Dijkstra's Algorithm",
+            "covers": [
+              4
+            ],
+            "videoId": "rp1SMw7HSO8",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCJskGeByzRRSvmOyZOz61ig",
+            "rationale": "Covers: Shortest path reconstruction & parent pointers.",
+            "thumbnail": "https://i.ytimg.com/vi/rp1SMw7HSO8/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:44.203Z",
+            "description": "",
+            "publishedAt": "2022-10-02T13:20:56Z",
+            "channelTitle": "take U forward",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 1160,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 6,
+          "youtubeVideoId": "U83oTSsjNqY",
+          "title": "0-1 BFS | What | Why | How | Detailed | Graph Concepts & Qns - 49 | codestorywithMIK",
+          "durationSeconds": 2118,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 43,
+            "title": "0-1 BFS | What | Why | How | Detailed | Graph Concepts & Qns - 49 | codestorywithMIK",
+            "covers": [
+              6
+            ],
+            "videoId": "U83oTSsjNqY",
+            "captions": false,
+            "coverage": 0.125,
+            "evidence": {
+              "coverage": 5.625,
+              "duration": 12,
+              "language": 10,
+              "freshness": 9.604556424363702,
+              "credibility": 0,
+              "educational": 6
+            },
+            "language": "Hindi",
+            "available": true,
+            "channelId": "UCaw58edcO3ZqMw76Bvs0kGQ",
+            "estimated": true,
+            "rationale": "Covers: 0-1 BFS and multi-source BFS.",
+            "thumbnail": "https://i.ytimg.com/vi/U83oTSsjNqY/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:44.202Z",
+            "description": "",
+            "publishedAt": "2026-07-02T08:09:44Z",
+            "channelTitle": "codestorywithMIK",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              5
+            ],
+            "defaultLanguage": "en-IN",
+            "durationSeconds": 2118,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "hi"
+          }
         }
       ],
-      "fallbackSuggestions": [
-        {
-          "youtubeVideoId": "3rFHlbJ7qKc",
-          "title": "Bellman Ford Algorithm - Single Source Shortest Path - Dynamic Programming",
-          "durationSeconds": 1418,
-          "language": "Hindi"
-        },
-        {
-          "youtubeVideoId": "iZBXd-vjHUA",
-          "title": "Floyd Warshall Algorithm | All Pairs Shortest Path in Graph",
-          "durationSeconds": 1656,
-          "language": "Hindi"
-        },
-        {
-          "youtubeVideoId": "OZClCpPQDR4",
-          "title": "Detect a Cycle in Undirected Graph using DFS | Data Structure & Algorithms",
-          "durationSeconds": 1185,
-          "language": "Hindi"
-        }
-      ]
+      "fallbackSuggestions": []
     },
     {
       "itemKey": "m05-i04-week-03-bellman-ford-floyd-warshall-algorithm-dsu",
@@ -4918,7 +7296,7 @@
       "itemOrder": 4,
       "title": "Week 03: Bellman-Ford, Floyd-Warshall Algorithm & DSU",
       "sourcing": {
-        "reason": "Metadata estimate. Confirm teaching quality and coverage.",
+        "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
         "status": "selected",
         "backups": [
           {
@@ -4972,10 +7350,11 @@
         ],
         "coverage": {
           "total": 8,
-          "matched": 5
+          "matched": 7
         },
         "searched": 132,
-        "checkedAt": "2026-12-22T05:12:42.918Z",
+        "checkedAt": "2026-12-22T15:54:44.219Z",
+        "rationale": "5 parts cover 7 of 8 outline points.",
         "waterfall": "b22d32c73093593af52947ef77cc21317cfa3270aca10c318a867682cc9b2eb3",
         "candidates": [
           {
@@ -5131,6 +7510,9 @@
             "focus": true,
             "score": 68,
             "title": "Bellman Ford Algorithm - Single Source Shortest Path - Dynamic Programming",
+            "covers": [
+              0
+            ],
             "videoId": "3rFHlbJ7qKc",
             "captions": false,
             "coverage": 0.375,
@@ -5177,6 +7559,38 @@
         },
         {
           "orderIndex": 2,
+          "youtubeVideoId": "YbY8cVwWAvw",
+          "title": "G-42. Floyd Warshall Algorithm",
+          "durationSeconds": 1813,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "G-42. Floyd Warshall Algorithm",
+            "covers": [
+              1
+            ],
+            "videoId": "YbY8cVwWAvw",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCJskGeByzRRSvmOyZOz61ig",
+            "rationale": "Covers: Floyd-Warshall all-pairs shortest paths.",
+            "thumbnail": "https://i.ytimg.com/vi/YbY8cVwWAvw/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:44.203Z",
+            "description": "",
+            "publishedAt": "2022-10-10T22:57:00Z",
+            "channelTitle": "take U forward",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 1813,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 3,
           "youtubeVideoId": "nnrjWxWMo3E",
           "title": "Disjoint Set Union | With Rank/Size & Path Compression | Union Find",
           "durationSeconds": 2044,
@@ -5185,6 +7599,10 @@
             "focus": true,
             "score": 63,
             "title": "Disjoint Set Union | With Rank/Size & Path Compression | Union Find",
+            "covers": [
+              3,
+              4
+            ],
             "videoId": "nnrjWxWMo3E",
             "captions": false,
             "coverage": 0.25,
@@ -5227,6 +7645,71 @@
             },
             "languageConfirmed": true
           }
+        },
+        {
+          "orderIndex": 4,
+          "youtubeVideoId": "DMnDM_sxVig",
+          "title": "G-47. Kruskal's Algorithm - Minimum Spanning Tree - C++ and Java",
+          "durationSeconds": 791,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "G-47. Kruskal's Algorithm - Minimum Spanning Tree - C++ and Java",
+            "covers": [
+              5,
+              6
+            ],
+            "videoId": "DMnDM_sxVig",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCJskGeByzRRSvmOyZOz61ig",
+            "rationale": "Covers: Kruskal MST using DSU; Detecting cycles with DSU.",
+            "thumbnail": "https://i.ytimg.com/vi/DMnDM_sxVig/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:44.202Z",
+            "description": "",
+            "publishedAt": "2022-10-22T18:01:37Z",
+            "channelTitle": "take U forward",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 791,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 5,
+          "youtubeVideoId": "2raV0H9KqY8",
+          "title": "Shortest Path Algorithms (Dijkstra and Bellman-Ford)  - Simplified",
+          "durationSeconds": 1573,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Shortest Path Algorithms (Dijkstra and Bellman-Ford)  - Simplified",
+            "covers": [
+              7
+            ],
+            "videoId": "2raV0H9KqY8",
+            "captions": true,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCZCFT11CWBi3MHNlGf019nw",
+            "rationale": "Covers: Choosing shortest path algorithm by constraints.",
+            "thumbnail": "https://i.ytimg.com/vi/2raV0H9KqY8/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:44.202Z",
+            "description": "",
+            "publishedAt": "2016-12-22T15:01:37Z",
+            "channelTitle": "Abdul Bari",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 1573,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
         }
       ],
       "fallbackSuggestions": [
@@ -5244,15 +7727,16 @@
       "itemOrder": 6,
       "title": "Week 04: Dynamic Programming, 0-1 Knapsack",
       "sourcing": {
-        "reason": "Metadata estimate. Confirm teaching quality and coverage.",
+        "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
         "status": "selected",
         "backups": [],
         "coverage": {
           "total": 8,
-          "matched": 1
+          "matched": 7
         },
         "searched": 130,
-        "checkedAt": "2026-12-22T05:12:42.940Z",
+        "checkedAt": "2026-12-22T15:54:44.220Z",
+        "rationale": "6 parts cover 7 of 8 outline points.",
         "waterfall": "fd5cc97680784a7d3df391f54a614bf8c153151bd6a0583e1fb5f2764f5a3d93",
         "candidates": [
           {
@@ -5485,6 +7969,51 @@
       "videos": [
         {
           "orderIndex": 1,
+          "youtubeVideoId": "1xaxczRs66w",
+          "title": "Leetcode 509 -  Fibonacci Series | Recursion , Memoization, Tabulation Method | DP Series",
+          "durationSeconds": 855,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 34,
+            "title": "Leetcode 509 -  Fibonacci Series | Recursion , Memoization, Tabulation Method | DP Series",
+            "covers": [
+              0,
+              1
+            ],
+            "videoId": "1xaxczRs66w",
+            "captions": false,
+            "coverage": 0.125,
+            "evidence": {
+              "coverage": 5.625,
+              "duration": 9,
+              "language": 10,
+              "freshness": 9.853847878693774,
+              "credibility": 0,
+              "educational": 0
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCM-yUTYGmrNvKOCcAl21g3w",
+            "estimated": true,
+            "rationale": "Covers: DP intuition: overlapping subproblems & optimal substructure; Memoization vs tabulation.",
+            "thumbnail": "https://i.ytimg.com/vi/1xaxczRs66w/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:44.202Z",
+            "description": "",
+            "publishedAt": "2026-10-19T14:30:32Z",
+            "channelTitle": "Jenny's Lectures CS IT",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              1
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 855,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 2,
           "youtubeVideoId": "3GzA0mz6wp0",
           "title": "DP 2. Climbing Stairs | 1D Dynamic Programming",
           "durationSeconds": 1586,
@@ -5493,6 +8022,9 @@
             "focus": true,
             "score": 51,
             "title": "DP 2. Climbing Stairs | 1D Dynamic Programming",
+            "covers": [
+              2
+            ],
             "videoId": "3GzA0mz6wp0",
             "captions": false,
             "coverage": 0.125,
@@ -5534,6 +8066,146 @@
             },
             "languageConfirmed": true
           }
+        },
+        {
+          "orderIndex": 3,
+          "youtubeVideoId": "nLmhmB6NzcM",
+          "title": "4.5 0/1 Knapsack - Two Methods - Dynamic Programming",
+          "durationSeconds": 1704,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "4.5 0/1 Knapsack - Two Methods - Dynamic Programming",
+            "covers": [
+              3
+            ],
+            "videoId": "nLmhmB6NzcM",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCZCFT11CWBi3MHNlGf019nw",
+            "rationale": "Covers: 0-1 Knapsack state & transition.",
+            "thumbnail": "https://i.ytimg.com/vi/nLmhmB6NzcM/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:44.203Z",
+            "description": "",
+            "publishedAt": "2018-02-20T21:04:21Z",
+            "channelTitle": "Abdul Bari",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 1704,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 4,
+          "youtubeVideoId": "L5BxVQPPHoA",
+          "title": "0/1 Knapsack Problem | Space Optimization from 2D DP to 1D DP | Dynamic Programming",
+          "durationSeconds": 1712,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "0/1 Knapsack Problem | Space Optimization from 2D DP to 1D DP | Dynamic Programming",
+            "covers": [
+              4
+            ],
+            "videoId": "L5BxVQPPHoA",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCM-yUTYGmrNvKOCcAl21g3w",
+            "rationale": "Covers: Space optimization in knapsack.",
+            "thumbnail": "https://i.ytimg.com/vi/L5BxVQPPHoA/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:44.202Z",
+            "description": "",
+            "publishedAt": "2026-12-01T13:45:12Z",
+            "channelTitle": "Jenny's Lectures CS IT",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 1712,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 5,
+          "youtubeVideoId": "7win3dcgo3k",
+          "title": "DP 15. Partition Equal Subset Sum | DP on Subsequences",
+          "durationSeconds": 583,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 31,
+            "title": "DP 15. Partition Equal Subset Sum | DP on Subsequences",
+            "covers": [
+              5
+            ],
+            "videoId": "7win3dcgo3k",
+            "captions": false,
+            "coverage": 0.125,
+            "evidence": {
+              "coverage": 5.625,
+              "duration": 9,
+              "language": 10,
+              "freshness": 5.9290253055787945,
+              "credibility": 0,
+              "educational": 0
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCJskGeByzRRSvmOyZOz61ig",
+            "estimated": true,
+            "rationale": "Covers: Subset sum & partition problems.",
+            "thumbnail": "https://i.ytimg.com/vi/7win3dcgo3k/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:44.202Z",
+            "description": "",
+            "publishedAt": "2022-02-02T08:30:55Z",
+            "channelTitle": "take U forward",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              5
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 583,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 6,
+          "youtubeVideoId": "fV-TF4OvZpk",
+          "title": "Find The Longest Increasing Subsequence - Dynamic Programming Fundamentals",
+          "durationSeconds": 1161,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Find The Longest Increasing Subsequence - Dynamic Programming Fundamentals",
+            "covers": [
+              6
+            ],
+            "videoId": "fV-TF4OvZpk",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCmJz2DV1a3yfgrR7GqRtUUA",
+            "rationale": "Covers: Sequence DP: LIS introduction.",
+            "thumbnail": "https://i.ytimg.com/vi/fV-TF4OvZpk/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:44.203Z",
+            "description": "",
+            "publishedAt": "2019-01-07T01:35:09Z",
+            "channelTitle": "Back To Back SWE",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 1161,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
         }
       ],
       "fallbackSuggestions": []
@@ -5544,15 +8216,16 @@
       "itemOrder": 1,
       "title": "Bonus Week: Knapsack Variation, Merge Sort, LCS, MST",
       "sourcing": {
-        "reason": "Metadata estimate. Confirm teaching quality and coverage.",
+        "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
         "status": "selected",
         "backups": [],
         "coverage": {
           "total": 8,
-          "matched": 2
+          "matched": 7
         },
         "searched": 129,
-        "checkedAt": "2026-12-22T05:12:43.147Z",
+        "checkedAt": "2026-12-22T15:54:44.221Z",
+        "rationale": "6 parts cover 7 of 8 outline points.",
         "waterfall": "1367653bbaa8c4d0c198578bdbe319b995981e756416e538d813d7f3abd1412f",
         "candidates": [
           {
@@ -5606,6 +8279,38 @@
       "videos": [
         {
           "orderIndex": 1,
+          "youtubeVideoId": "OgvOZ6OrJoY",
+          "title": "DP 23. Unbounded Knapsack | 1-D Array Space Optimised Approach",
+          "durationSeconds": 1374,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "DP 23. Unbounded Knapsack | 1-D Array Space Optimised Approach",
+            "covers": [
+              0
+            ],
+            "videoId": "OgvOZ6OrJoY",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCJskGeByzRRSvmOyZOz61ig",
+            "rationale": "Covers: Unbounded & bounded knapsack variations.",
+            "thumbnail": "https://i.ytimg.com/vi/OgvOZ6OrJoY/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:44.202Z",
+            "description": "",
+            "publishedAt": "2022-02-17T15:30:04Z",
+            "channelTitle": "take U forward",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 1374,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 2,
           "youtubeVideoId": "cQDtOBTy7_Y",
           "title": "Merge Sort Algorithm | Recursion & Backtracking",
           "durationSeconds": 1924,
@@ -5614,6 +8319,9 @@
             "focus": true,
             "score": 71,
             "title": "Merge Sort Algorithm | Recursion & Backtracking",
+            "covers": [
+              1
+            ],
             "videoId": "cQDtOBTy7_Y",
             "captions": false,
             "coverage": 0.25,
@@ -5655,6 +8363,171 @@
               "playlistId": "PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt"
             },
             "languageConfirmed": true
+          }
+        },
+        {
+          "orderIndex": 3,
+          "youtubeVideoId": "AseUmwVNaoY",
+          "title": "Count Inversions in an Array | Brute and Optimal",
+          "durationSeconds": 1457,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Count Inversions in an Array | Brute and Optimal",
+            "covers": [
+              2
+            ],
+            "videoId": "AseUmwVNaoY",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCJskGeByzRRSvmOyZOz61ig",
+            "rationale": "Covers: Merge sort complexity & inversion counting.",
+            "thumbnail": "https://i.ytimg.com/vi/AseUmwVNaoY/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:44.202Z",
+            "description": "",
+            "publishedAt": "2023-05-08T08:17:59Z",
+            "channelTitle": "take U forward",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 1457,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 4,
+          "youtubeVideoId": "sSno9rV8Rhg",
+          "title": "4.9 Longest Common Subsequence (LCS)  - Recursion and Dynamic Programming",
+          "durationSeconds": 1415,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 34,
+            "title": "4.9 Longest Common Subsequence (LCS)  - Recursion and Dynamic Programming",
+            "covers": [
+              3
+            ],
+            "videoId": "sSno9rV8Rhg",
+            "captions": true,
+            "coverage": 0.125,
+            "evidence": {
+              "coverage": 5.625,
+              "duration": 12,
+              "language": 10,
+              "freshness": 2.769888467939049,
+              "credibility": 0,
+              "educational": 4
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCZCFT11CWBi3MHNlGf019nw",
+            "estimated": true,
+            "rationale": "Covers: Longest Common Subsequence (LCS) DP.",
+            "thumbnail": "https://i.ytimg.com/vi/sSno9rV8Rhg/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:44.203Z",
+            "description": "",
+            "publishedAt": "2018-04-19T16:55:23Z",
+            "channelTitle": "Abdul Bari",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              3
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 1415,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 5,
+          "youtubeVideoId": "Q7Rz-1e2r1U",
+          "title": "Print Longest Common Subsequence | DP On Strings | Dynamic Programming #20",
+          "durationSeconds": 1115,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 44,
+            "title": "Print Longest Common Subsequence | DP On Strings | Dynamic Programming #20",
+            "covers": [
+              4
+            ],
+            "videoId": "Q7Rz-1e2r1U",
+            "captions": false,
+            "coverage": 0.125,
+            "evidence": {
+              "coverage": 5.625,
+              "duration": 12,
+              "language": 10,
+              "freshness": 9.9306961392026,
+              "credibility": 0,
+              "educational": 6
+            },
+            "language": "Hindi",
+            "available": true,
+            "channelId": "UCQVE2WU-h_dszY5If6oFvFg",
+            "estimated": true,
+            "rationale": "Covers: LCS space optimization & reconstruction.",
+            "thumbnail": "https://i.ytimg.com/vi/Q7Rz-1e2r1U/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:44.202Z",
+            "description": "",
+            "publishedAt": "2026-11-22T06:53:28Z",
+            "channelTitle": "Web Dev Mastery",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              3
+            ],
+            "defaultLanguage": "en-US",
+            "durationSeconds": 1115,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "hi"
+          }
+        },
+        {
+          "orderIndex": 6,
+          "youtubeVideoId": "4ZlRH0eK-qQ",
+          "title": "3.5 Prims and Kruskals Algorithms - Greedy Method",
+          "durationSeconds": 1212,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 30,
+            "title": "3.5 Prims and Kruskals Algorithms - Greedy Method",
+            "covers": [
+              5,
+              6
+            ],
+            "videoId": "4ZlRH0eK-qQ",
+            "captions": false,
+            "coverage": 0.125,
+            "evidence": {
+              "coverage": 5.625,
+              "duration": 12,
+              "language": 10,
+              "freshness": 2.6113678580067345,
+              "credibility": 0,
+              "educational": 0
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCZCFT11CWBi3MHNlGf019nw",
+            "estimated": true,
+            "rationale": "Covers: Minimum Spanning Tree concepts; Kruskal & Prim MST implementations.",
+            "thumbnail": "https://i.ytimg.com/vi/4ZlRH0eK-qQ/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:44.202Z",
+            "description": "",
+            "publishedAt": "2018-02-09T05:24:47Z",
+            "channelTitle": "Abdul Bari",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              5
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 1212,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
           }
         }
       ],

@@ -7,15 +7,16 @@
       "itemOrder": 1,
       "title": "Class 01: Dimensional Modeling, Star Schema & Fact/Dimension Tables",
       "sourcing": {
-        "reason": "Metadata estimate. Confirm teaching quality and coverage.",
+        "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
         "status": "selected",
         "backups": [],
         "coverage": {
           "total": 6,
-          "matched": 1
+          "matched": 6
         },
         "searched": 54,
-        "checkedAt": "2026-12-22T05:09:17.858Z",
+        "checkedAt": "2026-12-22T13:13:03.529Z",
+        "rationale": "6 parts cover 6 of 6 outline points.",
         "waterfall": "94ee680f8d49dab6eda0413a3524a20b1559c736aa0137f0b077f12b1d8add1f",
         "candidates": [
           {
@@ -65,50 +66,218 @@
       "videos": [
         {
           "orderIndex": 1,
-          "youtubeVideoId": "7ciFtfi-kQs",
-          "title": "Data Modeling (Star Schema 🌟) in Power BI – Creating Dimension Tables",
-          "durationSeconds": 1494,
+          "youtubeVideoId": "PyFTYyagplg",
+          "title": "OLTP vs. OLAP Databases! OLTP and OLAP Databases Explained and Compared!",
+          "durationSeconds": 815,
           "youtubeStatus": "active",
           "metadata": {
-            "focus": true,
-            "score": 53,
-            "title": "Data Modeling (Star Schema 🌟) in Power BI – Creating Dimension Tables",
-            "videoId": "7ciFtfi-kQs",
+            "score": 0,
+            "title": "OLTP vs. OLAP Databases! OLTP and OLAP Databases Explained and Compared!",
+            "covers": [
+              0
+            ],
+            "videoId": "PyFTYyagplg",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCQq79zHGZJNzm3SPOfLNmrw",
+            "rationale": "Covers: OLTP transactional vs OLAP analytical systems.",
+            "thumbnail": "https://i.ytimg.com/vi/PyFTYyagplg/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T13:13:03.524Z",
+            "description": "",
+            "publishedAt": "2024-09-27T12:40:09Z",
+            "channelTitle": "The Data and AI Guy",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 815,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-US"
+          }
+        },
+        {
+          "orderIndex": 2,
+          "youtubeVideoId": "qlavynhib24",
+          "title": "The 3 Common Types of Fact Tables | Data Modeling 101",
+          "durationSeconds": 580,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "The 3 Common Types of Fact Tables | Data Modeling 101",
+            "covers": [
+              1
+            ],
+            "videoId": "qlavynhib24",
             "captions": true,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCrY1Ro4UXwMib9Qug3eJNWA",
+            "rationale": "Covers: Fact table grain definition and additive measures.",
+            "thumbnail": "https://i.ytimg.com/vi/qlavynhib24/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T13:13:03.524Z",
+            "description": "",
+            "publishedAt": "2026-05-06T12:30:00Z",
+            "channelTitle": "Kahan Data Solutions",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 580,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 3,
+          "youtubeVideoId": "TtxfKIe0HuQ",
+          "title": "BI Data Modeling Explained: Star Schema, Snowflake & Galaxy | #Power BI Course 16",
+          "durationSeconds": 910,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 55,
+            "title": "BI Data Modeling Explained: Star Schema, Snowflake & Galaxy | #Power BI Course 16",
+            "covers": [
+              2
+            ],
+            "videoId": "TtxfKIe0HuQ",
+            "captions": false,
             "coverage": 0.16666666666666666,
             "evidence": {
-              "tier": 0,
-              "spine": 14,
               "coverage": 7.5,
               "duration": 12,
               "language": 10,
-              "freshness": 5.499964170226295,
+              "freshness": 9.52077081463736,
               "credibility": 0,
-              "educational": 4
+              "educational": 16
             },
             "language": "English",
             "available": true,
-            "channelId": "UC5CugyvTdOloiuTc9nN09TA",
-            "discovery": {
-              "spine": "course",
-              "provider": "playlist",
-              "playlistId": "PLcwrIWK7WBcQmoBMuBRnRv1LaGUEdbYCT"
-            },
+            "channelId": "UC8_RSKwbU1OmZWNEoLV1tQg",
             "estimated": true,
-            "thumbnail": "https://i.ytimg.com/vi/7ciFtfi-kQs/hqdefault.jpg",
+            "rationale": "Covers: Star schema vs snowflake schema trade-offs.",
+            "thumbnail": "https://i.ytimg.com/vi/TtxfKIe0HuQ/hqdefault.jpg",
             "embeddable": true,
-            "verifiedAt": "2026-12-22T05:09:17.594Z",
+            "verifiedAt": "2026-12-22T13:13:03.524Z",
             "description": "",
-            "publishedAt": "2021-07-28T20:22:41Z",
-            "channelTitle": "Pragmatic Works",
+            "publishedAt": "2026-05-26T12:06:36Z",
+            "channelTitle": "Data with Baraa",
             "privacyStatus": "public",
             "matchedBullets": [
               2
             ],
             "defaultLanguage": "en",
-            "durationSeconds": 1494,
+            "durationSeconds": 910,
             "languageConfirmed": true,
             "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 4,
+          "youtubeVideoId": "51He_8RBcyk",
+          "title": "Do You Still Need Surrogate Keys in Modern Data Warehouses?",
+          "durationSeconds": 396,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Do You Still Need Surrogate Keys in Modern Data Warehouses?",
+            "covers": [
+              3
+            ],
+            "videoId": "51He_8RBcyk",
+            "captions": true,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCFp1vaKzpfvoGai0vE5VJ0w",
+            "rationale": "Covers: Surrogate keys and conformed dimensions (dim_date).",
+            "thumbnail": "https://i.ytimg.com/vi/51He_8RBcyk/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T13:13:03.524Z",
+            "description": "",
+            "publishedAt": "2026-06-04T14:30:00Z",
+            "channelTitle": "Guy in a Cube",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 396,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-US"
+          }
+        },
+        {
+          "orderIndex": 5,
+          "youtubeVideoId": "sZFCYpojP4I",
+          "title": "Slowly Changing Dimensions (SCD) Explained: Type 1, 2, & 3",
+          "durationSeconds": 607,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 36,
+            "title": "Slowly Changing Dimensions (SCD) Explained: Type 1, 2, & 3",
+            "covers": [
+              4
+            ],
+            "videoId": "sZFCYpojP4I",
+            "captions": false,
+            "coverage": 0.16666666666666666,
+            "evidence": {
+              "coverage": 7.5,
+              "duration": 9,
+              "language": 10,
+              "freshness": 9.352372024250894,
+              "credibility": 0,
+              "educational": 0
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCQq79zHGZJNzm3SPOfLNmrw",
+            "estimated": true,
+            "rationale": "Covers: Slowly Changing Dimensions: SCD Type 1 vs Type 2.",
+            "thumbnail": "https://i.ytimg.com/vi/sZFCYpojP4I/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T13:13:03.524Z",
+            "description": "",
+            "publishedAt": "2026-03-13T16:41:22Z",
+            "channelTitle": "The Data and AI Guy",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              4
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 607,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-US"
+          }
+        },
+        {
+          "orderIndex": 6,
+          "youtubeVideoId": "0JONn0K9S8Y",
+          "title": "Many-to-Many Relationships - The Whiteboard #12",
+          "durationSeconds": 804,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Many-to-Many Relationships - The Whiteboard #12",
+            "covers": [
+              5
+            ],
+            "videoId": "0JONn0K9S8Y",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCcc21gBGNJwZM_eDEByeN-Q",
+            "rationale": "Covers: Bridge tables and avoiding fan-out join inflation.",
+            "thumbnail": "https://i.ytimg.com/vi/0JONn0K9S8Y/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T13:13:03.524Z",
+            "description": "",
+            "publishedAt": "2022-12-28T11:00:10Z",
+            "channelTitle": "SQLBI",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 804,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-US"
           }
         }
       ],
@@ -120,15 +289,16 @@
       "itemOrder": 3,
       "title": "Class 02: SQL for Business Intelligence & Analytical Queries",
       "sourcing": {
-        "reason": "Metadata estimate. Confirm teaching quality and coverage.",
+        "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
         "status": "selected",
         "backups": [],
         "coverage": {
           "total": 6,
-          "matched": 3
+          "matched": 6
         },
         "searched": 352,
-        "checkedAt": "2026-12-22T05:09:18.972Z",
+        "checkedAt": "2026-12-22T13:13:03.532Z",
+        "rationale": "6 parts cover 6 of 6 outline points.",
         "waterfall": "dcba1905c794b0e1f8fbfe9f4b30740b4f2339ef5d2ccf32fd9e3fde515b3508",
         "candidates": [
           {
@@ -331,93 +501,243 @@
       "videos": [
         {
           "orderIndex": 1,
-          "youtubeVideoId": "Ejxam_CBY9U",
-          "title": "Advanced SQL for Data Analysis - 10 Powerful Examples in 40 minutes 🕗",
-          "durationSeconds": 2622,
+          "youtubeVideoId": "UC7uvOqcUTs",
+          "title": "CTEs in MySQL | Advanced MySQL Series",
+          "durationSeconds": 631,
           "youtubeStatus": "active",
           "metadata": {
-            "score": 43,
-            "title": "Advanced SQL for Data Analysis - 10 Powerful Examples in 40 minutes 🕗",
-            "videoId": "Ejxam_CBY9U",
+            "score": 0,
+            "title": "CTEs in MySQL | Advanced MySQL Series",
+            "covers": [
+              0
+            ],
+            "videoId": "UC7uvOqcUTs",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UC7cs8q-gJRlGwj4A8OmCmXg",
+            "rationale": "Covers: Modular analytical SQL with Common Table Expressions.",
+            "thumbnail": "https://i.ytimg.com/vi/UC7uvOqcUTs/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T13:13:03.524Z",
+            "description": "",
+            "publishedAt": "2024-03-12T12:00:23Z",
+            "channelTitle": "Alex The Analyst",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 631,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 2,
+          "youtubeVideoId": "cMJrvUeNneY",
+          "title": "Window Functions in SQL",
+          "durationSeconds": 657,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 50,
+            "title": "Window Functions in SQL",
+            "covers": [
+              1
+            ],
+            "videoId": "cMJrvUeNneY",
             "captions": false,
             "coverage": 0.3333333333333333,
             "evidence": {
-              "tier": -18,
-              "spine": 0,
               "coverage": 15,
+              "duration": 9,
+              "language": 10,
+              "freshness": 9.824015595556485,
+              "credibility": 0,
+              "educational": 6
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UC5CugyvTdOloiuTc9nN09TA",
+            "estimated": true,
+            "rationale": "Covers: Window functions: OVER, PARTITION BY, ORDER BY.",
+            "thumbnail": "https://i.ytimg.com/vi/cMJrvUeNneY/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T13:13:03.524Z",
+            "description": "",
+            "publishedAt": "2026-10-06T10:00:09Z",
+            "channelTitle": "Pragmatic Works",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              1,
+              2
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 657,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 3,
+          "youtubeVideoId": "Ww71knvhQ-s",
+          "title": "SQL Window Function | How to write SQL Query using RANK, DENSE RANK, LEAD/LAG | SQL Queries Tutorial",
+          "durationSeconds": 1495,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 51,
+            "title": "SQL Window Function | How to write SQL Query using RANK, DENSE RANK, LEAD/LAG | SQL Queries Tutorial",
+            "covers": [
+              2
+            ],
+            "videoId": "Ww71knvhQ-s",
+            "captions": false,
+            "coverage": 0.16666666666666666,
+            "evidence": {
+              "coverage": 7.5,
               "duration": 12,
               "language": 10,
-              "freshness": 8.019891854761875,
+              "freshness": 5.343332072939642,
               "credibility": 0,
               "educational": 16
             },
             "language": "English",
             "available": true,
-            "channelId": "UC8uU_wruBMHeeRma49dtZKA",
-            "discovery": {
-              "provider": "web"
-            },
+            "channelId": "UCnz-ZXXER4jOvuED5trXfEA",
             "estimated": true,
-            "thumbnail": "https://i.ytimg.com/vi/Ejxam_CBY9U/hqdefault.jpg",
+            "rationale": "Covers: Ranking, lead/lag, and period-over-period comparisons.",
+            "thumbnail": "https://i.ytimg.com/vi/Ww71knvhQ-s/hqdefault.jpg",
             "embeddable": true,
-            "verifiedAt": "2026-12-22T05:09:18.910Z",
+            "verifiedAt": "2026-12-22T13:13:03.524Z",
             "description": "",
-            "publishedAt": "2024-08-06T08:00:06Z",
-            "channelTitle": "Chandoo",
-            "privacyStatus": "public",
-            "matchedBullets": [
-              0,
-              4
-            ],
-            "defaultLanguage": "en",
-            "durationSeconds": 2622,
-            "languageConfirmed": true,
-            "defaultAudioLanguage": "en-IN"
-          }
-        },
-        {
-          "orderIndex": 2,
-          "youtubeVideoId": "_tIO2nV4Y0U",
-          "title": "SQL Roadmap for Business Analysts: Learn SQL for Data Analytics",
-          "durationSeconds": 1050,
-          "youtubeStatus": "active",
-          "metadata": {
-            "score": 37,
-            "title": "SQL Roadmap for Business Analysts: Learn SQL for Data Analytics",
-            "videoId": "_tIO2nV4Y0U",
-            "captions": false,
-            "coverage": 0.16666666666666666,
-            "evidence": {
-              "tier": 0,
-              "spine": 0,
-              "coverage": 7.5,
-              "duration": 12,
-              "language": 10,
-              "freshness": 7.1905014966812,
-              "credibility": 0,
-              "educational": 0
-            },
-            "language": "English",
-            "available": true,
-            "channelId": "UCIjWQj7pWlPskHvArYsuPsg",
-            "discovery": {
-              "provider": "web"
-            },
-            "estimated": true,
-            "thumbnail": "https://i.ytimg.com/vi/_tIO2nV4Y0U/hqdefault.jpg",
-            "embeddable": true,
-            "verifiedAt": "2026-12-22T05:09:18.910Z",
-            "description": "",
-            "publishedAt": "2023-08-08T19:28:43Z",
-            "channelTitle": "Getplus Mindset",
+            "publishedAt": "2021-05-21T12:47:47Z",
+            "channelTitle": "techTFQ",
             "privacyStatus": "public",
             "matchedBullets": [
               1
             ],
             "defaultLanguage": "en",
-            "durationSeconds": 1050,
+            "durationSeconds": 1495,
             "languageConfirmed": true,
-            "defaultAudioLanguage": "en-IN"
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 4,
+          "youtubeVideoId": "GzRyOsQsugk",
+          "title": "Running & Rolling Total | Moving & Rolling Average |  SQL Key Data Analysis Concepts",
+          "durationSeconds": 1147,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 43,
+            "title": "Running & Rolling Total | Moving & Rolling Average |  SQL Key Data Analysis Concepts",
+            "covers": [
+              3
+            ],
+            "videoId": "GzRyOsQsugk",
+            "captions": false,
+            "coverage": 0.16666666666666666,
+            "evidence": {
+              "coverage": 7.5,
+              "duration": 12,
+              "language": 10,
+              "freshness": 7.795508490004521,
+              "credibility": 0,
+              "educational": 6
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UC8_RSKwbU1OmZWNEoLV1tQg",
+            "estimated": true,
+            "rationale": "Covers: Rolling 7-day and 28-day moving aggregations.",
+            "thumbnail": "https://i.ytimg.com/vi/GzRyOsQsugk/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T13:13:03.524Z",
+            "description": "",
+            "publishedAt": "2024-04-30T07:43:50Z",
+            "channelTitle": "Data with Baraa",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              3
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 1147,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 5,
+          "youtubeVideoId": "UzXhhv6cBOw",
+          "title": "SQL vs Excel vs Power BI vs Python: Cohort Analysis Showdown",
+          "durationSeconds": 2288,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 45,
+            "title": "SQL vs Excel vs Power BI vs Python: Cohort Analysis Showdown",
+            "covers": [
+              4
+            ],
+            "videoId": "UzXhhv6cBOw",
+            "captions": false,
+            "coverage": 0.16666666666666666,
+            "evidence": {
+              "coverage": 7.5,
+              "duration": 12,
+              "language": 10,
+              "freshness": 9.92487904310953,
+              "credibility": 0,
+              "educational": 6
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCFqInmJykuVFKzi6uQl_ySg",
+            "estimated": true,
+            "rationale": "Covers: SQL customer retention cohort queries.",
+            "thumbnail": "https://i.ytimg.com/vi/UzXhhv6cBOw/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T13:13:03.524Z",
+            "description": "",
+            "publishedAt": "2026-11-19T15:00:19Z",
+            "channelTitle": "Maven Analytics",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              4
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 2288,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 6,
+          "youtubeVideoId": "O7AzUDogXsw",
+          "title": "SQL Execution Plans (Visually Explained) | SQL Hints | #SQL Course 40",
+          "durationSeconds": 1936,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "SQL Execution Plans (Visually Explained) | SQL Hints | #SQL Course 40",
+            "covers": [
+              5
+            ],
+            "videoId": "O7AzUDogXsw",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UC8_RSKwbU1OmZWNEoLV1tQg",
+            "rationale": "Covers: Indexing, partitioning, and execution plan tuning.",
+            "thumbnail": "https://i.ytimg.com/vi/O7AzUDogXsw/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T13:13:03.524Z",
+            "description": "",
+            "publishedAt": "2024-11-13T12:12:37Z",
+            "channelTitle": "Data with Baraa",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 1936,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
           }
         }
       ],
@@ -429,12 +749,16 @@
       "itemOrder": 1,
       "title": "Class 03: ETL vs. ELT Pipelines, Incremental Loads & Data Quality",
       "sourcing": {
-        "reason": "Chosen in topic review. Confirm teaching quality and coverage.",
+        "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
         "status": "selected",
         "backups": [],
+        "coverage": {
+          "total": 6,
+          "matched": 5
+        },
         "searched": 312,
-        "checkedAt": "2026-12-22T12:40:16.065Z",
-        "rationale": "ETL and ELT side by side, then incremental loads. Data quality tests are not covered.",
+        "checkedAt": "2026-12-22T13:13:03.533Z",
+        "rationale": "6 parts cover 5 of 6 outline points.",
         "waterfall": "1abd8dc4d0cd1c50522053ee9872dc597ffe378cddf41c3fc26e7ac920c45476",
         "candidates": [
           {
@@ -645,6 +969,9 @@
           "metadata": {
             "score": 45,
             "title": "What is ETL and ELT? 🤯 | ETL vs ELT | Modern Data Architectures 🔥",
+            "covers": [
+              0
+            ],
             "videoId": "7v_i_fWpdek",
             "captions": false,
             "coverage": 0.16666666666666666,
@@ -679,6 +1006,38 @@
         },
         {
           "orderIndex": 2,
+          "youtubeVideoId": "fTcx4jY2iu0",
+          "title": "Medallion Architecture Explained (Bronze, Silver, Gold)",
+          "durationSeconds": 758,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Medallion Architecture Explained (Bronze, Silver, Gold)",
+            "covers": [
+              1
+            ],
+            "videoId": "fTcx4jY2iu0",
+            "captions": true,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCQq79zHGZJNzm3SPOfLNmrw",
+            "rationale": "Covers: Staging, intermediate, and mart transformation layers.",
+            "thumbnail": "https://i.ytimg.com/vi/fTcx4jY2iu0/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T13:13:03.524Z",
+            "description": "",
+            "publishedAt": "2026-08-28T16:00:25Z",
+            "channelTitle": "The Data and AI Guy",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 758,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-US"
+          }
+        },
+        {
+          "orderIndex": 3,
           "youtubeVideoId": "RdmAMXaKotA",
           "title": "[Day 6] Incremental Loads in Data Engineering | Part 1",
           "durationSeconds": 1044,
@@ -686,6 +1045,9 @@
           "metadata": {
             "score": 0,
             "title": "[Day 6] Incremental Loads in Data Engineering | Part 1",
+            "covers": [
+              2
+            ],
             "videoId": "RdmAMXaKotA",
             "captions": false,
             "coverage": 0,
@@ -705,6 +1067,114 @@
             "languageConfirmed": true,
             "defaultAudioLanguage": "en"
           }
+        },
+        {
+          "orderIndex": 4,
+          "youtubeVideoId": "UTgCkvwtR8E",
+          "title": "Build an Incremental Data Pipeline in Snowflake | Watermark Framework Tutorial",
+          "durationSeconds": 1967,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 57,
+            "title": "Build an Incremental Data Pipeline in Snowflake | Watermark Framework Tutorial",
+            "covers": [
+              2
+            ],
+            "videoId": "UTgCkvwtR8E",
+            "captions": false,
+            "coverage": 0.16666666666666666,
+            "evidence": {
+              "coverage": 7.5,
+              "duration": 12,
+              "language": 10,
+              "freshness": 9.885997627301611,
+              "credibility": 8,
+              "educational": 10
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCjXd5MAsvEnCbzKlXdCYYKw",
+            "estimated": true,
+            "rationale": "Covers: Incremental loading with high-watermark checkpoints.",
+            "thumbnail": "https://i.ytimg.com/vi/UTgCkvwtR8E/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T13:13:03.524Z",
+            "description": "",
+            "publishedAt": "2026-11-02T14:00:14Z",
+            "channelTitle": "Data Engineer Academy",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              2
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 1967,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 5,
+          "youtubeVideoId": "6svVYbAcfHc",
+          "title": "What Are Data Contracts? (And How They Actually Work in Production)",
+          "durationSeconds": 705,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "What Are Data Contracts? (And How They Actually Work in Production)",
+            "covers": [
+              4
+            ],
+            "videoId": "6svVYbAcfHc",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCQq79zHGZJNzm3SPOfLNmrw",
+            "rationale": "Covers: Data contracts and detecting upstream schema drift.",
+            "thumbnail": "https://i.ytimg.com/vi/6svVYbAcfHc/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T13:13:03.524Z",
+            "description": "",
+            "publishedAt": "2025-12-15T16:36:42Z",
+            "channelTitle": "The Data and AI Guy",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 705,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-US"
+          }
+        },
+        {
+          "orderIndex": 6,
+          "youtubeVideoId": "aCZUiCzoJt4",
+          "title": "How to test and debug your dbt models",
+          "durationSeconds": 367,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "How to test and debug your dbt models",
+            "covers": [
+              5
+            ],
+            "videoId": "aCZUiCzoJt4",
+            "captions": true,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCrY1Ro4UXwMib9Qug3eJNWA",
+            "rationale": "Covers: Automated freshness, null, and uniqueness tests.",
+            "thumbnail": "https://i.ytimg.com/vi/aCZUiCzoJt4/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T13:13:03.524Z",
+            "description": "",
+            "publishedAt": "2020-09-06T16:35:58Z",
+            "channelTitle": "Kahan Data Solutions",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 367,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
         }
       ],
       "fallbackSuggestions": []
@@ -715,12 +1185,16 @@
       "itemOrder": 3,
       "title": "Class 04: KPI Frameworks, Metric Trees & Semantic Layers",
       "sourcing": {
-        "reason": "Chosen in topic review. Confirm teaching quality and coverage.",
+        "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
         "status": "selected",
         "backups": [],
+        "coverage": {
+          "total": 6,
+          "matched": 5
+        },
         "searched": 311,
-        "checkedAt": "2026-12-22T12:40:16.066Z",
-        "rationale": "Metric trees, then the semantic layer.",
+        "checkedAt": "2026-12-22T13:13:03.534Z",
+        "rationale": "5 parts cover 5 of 6 outline points.",
         "waterfall": "b00277b5e9c3210f5f15ab1ec154a4f56cc5a16b5b620e16f41b986799f99d84",
         "candidates": [
           {
@@ -932,6 +1406,9 @@
           "metadata": {
             "score": 0,
             "title": "Designing & Building Metric Trees",
+            "covers": [
+              0
+            ],
             "videoId": "Dbr8jmtfZ7Q",
             "captions": false,
             "coverage": 0,
@@ -954,6 +1431,38 @@
         },
         {
           "orderIndex": 2,
+          "youtubeVideoId": "Oke891n48E0",
+          "title": "Good KPIs, Bad KPIs and the north star metric | A Power BI Goals 🏆 pre-guide",
+          "durationSeconds": 656,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Good KPIs, Bad KPIs and the north star metric | A Power BI Goals 🏆 pre-guide",
+            "covers": [
+              1
+            ],
+            "videoId": "Oke891n48E0",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCJ7UhloHSA4wAqPzyi6TOkw",
+            "rationale": "Covers: North Star vs diagnostic operational KPIs.",
+            "thumbnail": "https://i.ytimg.com/vi/Oke891n48E0/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T13:13:03.524Z",
+            "description": "",
+            "publishedAt": "2022-04-07T12:00:11Z",
+            "channelTitle": "Curbal",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 656,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 3,
           "youtubeVideoId": "9eV8XHLe_fI",
           "title": "Finally. Semantic Layer. Explained in 9 minutes.",
           "durationSeconds": 545,
@@ -961,6 +1470,9 @@
           "metadata": {
             "score": 0,
             "title": "Finally. Semantic Layer. Explained in 9 minutes.",
+            "covers": [
+              3
+            ],
             "videoId": "9eV8XHLe_fI",
             "captions": true,
             "coverage": 0,
@@ -980,6 +1492,70 @@
             "languageConfirmed": true,
             "defaultAudioLanguage": "en-US"
           }
+        },
+        {
+          "orderIndex": 4,
+          "youtubeVideoId": "zNeR3BXSOGw",
+          "title": "How to Version Control Your Metrics to Create a Single Source of Truth for Business Metrics",
+          "durationSeconds": 1229,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "How to Version Control Your Metrics to Create a Single Source of Truth for Business Metrics",
+            "covers": [
+              4
+            ],
+            "videoId": "zNeR3BXSOGw",
+            "captions": true,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCVpBwKK-ecMEV75y1dYLE5w",
+            "rationale": "Covers: Preventing metric drift across Finance and Growth.",
+            "thumbnail": "https://i.ytimg.com/vi/zNeR3BXSOGw/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T13:13:03.524Z",
+            "description": "",
+            "publishedAt": "2020-12-10T20:41:44Z",
+            "channelTitle": "dbt Labs",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 1229,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-US"
+          }
+        },
+        {
+          "orderIndex": 5,
+          "youtubeVideoId": "I5LtnL9fxVA",
+          "title": "Build a Cohort Analysis Dashboard in Power BI | Step-by-Step",
+          "durationSeconds": 864,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Build a Cohort Analysis Dashboard in Power BI | Step-by-Step",
+            "covers": [
+              5
+            ],
+            "videoId": "I5LtnL9fxVA",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCQ_R6vwEXkFAlw0X4P-znbw",
+            "rationale": "Covers: Segmenting KPIs by acquisition channel and cohort.",
+            "thumbnail": "https://i.ytimg.com/vi/I5LtnL9fxVA/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T13:13:03.524Z",
+            "description": "",
+            "publishedAt": "2026-08-19T12:32:57Z",
+            "channelTitle": "Goodly",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 864,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-IN"
+          }
         }
       ],
       "fallbackSuggestions": []
@@ -990,12 +1566,16 @@
       "itemOrder": 1,
       "title": "Class 05: Power Query M Transformations & BI Data Modeling",
       "sourcing": {
-        "reason": "Chosen in topic review. Confirm teaching quality and coverage.",
+        "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
         "status": "selected",
         "backups": [],
+        "coverage": {
+          "total": 6,
+          "matched": 6
+        },
         "searched": 28,
-        "checkedAt": "2026-12-22T10:01:10.799Z",
-        "rationale": "Power Query cleaning with some M, then star schema, relationships, filter direction, date table and model size.",
+        "checkedAt": "2026-12-22T13:13:03.535Z",
+        "rationale": "5 parts cover 6 of 6 outline points.",
         "waterfall": "e892f9cb9ce6e906d5bb9e743cd9fdd2cd4ad06d4360819dc3d782aac43f33da",
         "candidates": [
           {
@@ -1231,6 +1811,9 @@
           "metadata": {
             "score": 0,
             "title": "Power Query - Beginner to PRO Masterclass in 30 minutes",
+            "covers": [
+              0
+            ],
             "videoId": "MMdcczmULrU",
             "captions": false,
             "coverage": 0,
@@ -1253,6 +1836,50 @@
         },
         {
           "orderIndex": 2,
+          "youtubeVideoId": "VgkYvJY3yq4",
+          "title": "Query Folding in Power BI",
+          "durationSeconds": 490,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 34,
+            "title": "Query Folding in Power BI",
+            "covers": [
+              1
+            ],
+            "videoId": "VgkYvJY3yq4",
+            "captions": false,
+            "coverage": 0.16666666666666666,
+            "evidence": {
+              "coverage": 7.5,
+              "duration": 9,
+              "language": 10,
+              "freshness": 7.1606477379194455,
+              "credibility": 0,
+              "educational": 0
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCqZh33iM_ZvRNeCPhlaO2yw",
+            "estimated": true,
+            "rationale": "Covers: Preserving SQL query folding for fast refreshes.",
+            "thumbnail": "https://i.ytimg.com/vi/VgkYvJY3yq4/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T13:13:03.524Z",
+            "description": "",
+            "publishedAt": "2023-07-27T01:30:12Z",
+            "channelTitle": "BI Tricks",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              4
+            ],
+            "defaultLanguage": "en-IN",
+            "durationSeconds": 490,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-IN"
+          }
+        },
+        {
+          "orderIndex": 3,
           "youtubeVideoId": "-U-QF_HcHdw",
           "title": "Power BI Data Modeling Made Easy: Star Schema, Relationships & Date Table ⭐ Full Course Ep 3",
           "durationSeconds": 2779,
@@ -1260,6 +1887,10 @@
           "metadata": {
             "score": 67,
             "title": "Power BI Data Modeling Made Easy: Star Schema, Relationships & Date Table ⭐ Full Course Ep 3",
+            "covers": [
+              2,
+              4
+            ],
             "videoId": "-U-QF_HcHdw",
             "captions": true,
             "coverage": 0.3333333333333333,
@@ -1292,6 +1923,82 @@
             "languageConfirmed": true,
             "defaultAudioLanguage": "en"
           }
+        },
+        {
+          "orderIndex": 4,
+          "youtubeVideoId": "6dLNXvYDfVk",
+          "title": "Bi-Directional Filters are BAD in Power BI... here’s WHY?",
+          "durationSeconds": 954,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 45,
+            "title": "Bi-Directional Filters are BAD in Power BI... here’s WHY?",
+            "covers": [
+              3
+            ],
+            "videoId": "6dLNXvYDfVk",
+            "captions": false,
+            "coverage": 0.16666666666666666,
+            "evidence": {
+              "coverage": 7.5,
+              "duration": 12,
+              "language": 10,
+              "freshness": 9.808282591858484,
+              "credibility": 0,
+              "educational": 6
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCQ_R6vwEXkFAlw0X4P-znbw",
+            "estimated": true,
+            "rationale": "Covers: Unidirectional vs bidirectional cross-filtering traps.",
+            "thumbnail": "https://i.ytimg.com/vi/6dLNXvYDfVk/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T13:13:03.524Z",
+            "description": "",
+            "publishedAt": "2026-09-29T12:30:14Z",
+            "channelTitle": "Goodly",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              2
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 954,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-IN"
+          }
+        },
+        {
+          "orderIndex": 5,
+          "youtubeVideoId": "m34IOHcNPPo",
+          "title": "How do you even use VertiPaq Analyzer with Power BI???",
+          "durationSeconds": 719,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "How do you even use VertiPaq Analyzer with Power BI???",
+            "covers": [
+              5
+            ],
+            "videoId": "m34IOHcNPPo",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCFp1vaKzpfvoGai0vE5VJ0w",
+            "rationale": "Covers: Cardinality, hidden keys, and model compression.",
+            "thumbnail": "https://i.ytimg.com/vi/m34IOHcNPPo/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T13:13:03.524Z",
+            "description": "",
+            "publishedAt": "2019-11-13T16:00:07Z",
+            "channelTitle": "Guy in a Cube",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 719,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
         }
       ],
       "fallbackSuggestions": []
@@ -1302,15 +2009,16 @@
       "itemOrder": 3,
       "title": "Class 06: DAX Measures, CALCULATE & Time Intelligence",
       "sourcing": {
-        "reason": "Metadata estimate. Confirm teaching quality and coverage.",
+        "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
         "status": "selected",
         "backups": [],
         "coverage": {
           "total": 6,
-          "matched": 3
+          "matched": 6
         },
         "searched": 29,
-        "checkedAt": "2026-12-22T05:09:31.305Z",
+        "checkedAt": "2026-12-22T13:13:03.536Z",
+        "rationale": "6 parts cover 6 of 6 outline points.",
         "waterfall": "5f0264abf33acc9eb804c935db8c83d3c501fac3f2b81a8bb8669c90928263a5",
         "candidates": [
           {
@@ -1410,6 +2118,52 @@
       "videos": [
         {
           "orderIndex": 1,
+          "youtubeVideoId": "NnSyWXLBW2U",
+          "title": "Power BI DAX Context: Filter, Row & Context Transition | Power BI Course 28",
+          "durationSeconds": 1944,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 63,
+            "title": "Power BI DAX Context: Filter, Row & Context Transition | Power BI Course 28",
+            "covers": [
+              0,
+              1
+            ],
+            "videoId": "NnSyWXLBW2U",
+            "captions": false,
+            "coverage": 0.3333333333333333,
+            "evidence": {
+              "coverage": 15,
+              "duration": 12,
+              "language": 10,
+              "freshness": 9.710139989099298,
+              "credibility": 0,
+              "educational": 16
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UC8_RSKwbU1OmZWNEoLV1tQg",
+            "estimated": true,
+            "rationale": "Covers: Row context vs filter context fundamentals; CALCULATE filter overrides and context transition.",
+            "thumbnail": "https://i.ytimg.com/vi/NnSyWXLBW2U/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T13:13:03.524Z",
+            "description": "",
+            "publishedAt": "2026-08-17T12:07:20Z",
+            "channelTitle": "Data with Baraa",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              0,
+              1
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 1944,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 2,
           "youtubeVideoId": "Luz-V3iquLQ",
           "title": "Calculate Function in Power BI | Filter Context | Filter Override | Interview Preparation | DAX",
           "durationSeconds": 1140,
@@ -1418,6 +2172,9 @@
             "focus": true,
             "score": 58,
             "title": "Calculate Function in Power BI | Filter Context | Filter Override | Interview Preparation | DAX",
+            "covers": [
+              1
+            ],
             "videoId": "Luz-V3iquLQ",
             "captions": false,
             "coverage": 0.3333333333333333,
@@ -1462,7 +2219,7 @@
           }
         },
         {
-          "orderIndex": 2,
+          "orderIndex": 3,
           "youtubeVideoId": "TU9YHfQbs6o",
           "title": "SUM vs SUMX in DAX | Interview Question | Power BI | Aggregators vs Iterators | Row Context",
           "durationSeconds": 930,
@@ -1471,6 +2228,9 @@
             "focus": true,
             "score": 58,
             "title": "SUM vs SUMX in DAX | Interview Question | Power BI | Aggregators vs Iterators | Row Context",
+            "covers": [
+              2
+            ],
             "videoId": "TU9YHfQbs6o",
             "captions": false,
             "coverage": 0.3333333333333333,
@@ -1513,6 +2273,102 @@
             },
             "languageConfirmed": true
           }
+        },
+        {
+          "orderIndex": 4,
+          "youtubeVideoId": "5WGOTsYngCI",
+          "title": "DAX Fridays! #18: YTD,QTD, MTD",
+          "durationSeconds": 1000,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "DAX Fridays! #18: YTD,QTD, MTD",
+            "covers": [
+              3
+            ],
+            "videoId": "5WGOTsYngCI",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCJ7UhloHSA4wAqPzyi6TOkw",
+            "rationale": "Covers: Time intelligence: YTD, QTD, SAMEPERIODLASTYEAR.",
+            "thumbnail": "https://i.ytimg.com/vi/5WGOTsYngCI/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T13:13:03.524Z",
+            "description": "",
+            "publishedAt": "2016-11-25T15:00:00Z",
+            "channelTitle": "Curbal",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 1000,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 5,
+          "youtubeVideoId": "NbbE39gwVVo",
+          "title": "Variables in DAX",
+          "durationSeconds": 1006,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Variables in DAX",
+            "covers": [
+              4
+            ],
+            "videoId": "NbbE39gwVVo",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCcc21gBGNJwZM_eDEByeN-Q",
+            "rationale": "Covers: Using VAR variables and DIVIDE for clean DAX.",
+            "thumbnail": "https://i.ytimg.com/vi/NbbE39gwVVo/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T13:13:03.524Z",
+            "description": "",
+            "publishedAt": "2022-08-02T10:00:24Z",
+            "channelTitle": "SQLBI",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 1006,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-US"
+          }
+        },
+        {
+          "orderIndex": 6,
+          "youtubeVideoId": "C5HBhlLUFsE",
+          "title": "Analyzing a slow report query in DAX Studio",
+          "durationSeconds": 633,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Analyzing a slow report query in DAX Studio",
+            "covers": [
+              5
+            ],
+            "videoId": "C5HBhlLUFsE",
+            "captions": true,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCcc21gBGNJwZM_eDEByeN-Q",
+            "rationale": "Covers: Diagnosing slow visuals with DAX Studio / Performance Analyzer.",
+            "thumbnail": "https://i.ytimg.com/vi/C5HBhlLUFsE/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T13:13:03.524Z",
+            "description": "",
+            "publishedAt": "2020-07-16T10:00:10Z",
+            "channelTitle": "SQLBI",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 633,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
         }
       ],
       "fallbackSuggestions": []
@@ -1523,15 +2379,16 @@
       "itemOrder": 1,
       "title": "Class 07: Tableau & Looker Interactive Dashboards",
       "sourcing": {
-        "reason": "Metadata estimate. Confirm teaching quality and coverage.",
+        "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
         "status": "selected",
         "backups": [],
         "coverage": {
           "total": 6,
-          "matched": 2
+          "matched": 6
         },
         "searched": 260,
-        "checkedAt": "2026-12-22T05:53:31.715Z",
+        "checkedAt": "2026-12-22T13:13:03.538Z",
+        "rationale": "6 parts cover 6 of 6 outline points.",
         "waterfall": "5233157cd08df06f1951a01752d9ce05167d523ef81ef89287d94ffe80226679",
         "candidates": [
           {
@@ -1741,50 +2598,243 @@
       "videos": [
         {
           "orderIndex": 1,
-          "youtubeVideoId": "6bMTMyO-7xw",
-          "title": "Looker Parameters Explained | Dynamic Measures, Filters & Calculations with Real Examples",
-          "durationSeconds": 397,
+          "youtubeVideoId": "5ntCaHCsqUc",
+          "title": "Fixed Level of Detail Calculation: Tableau Functions",
+          "durationSeconds": 1819,
           "youtubeStatus": "active",
           "metadata": {
-            "focus": true,
-            "score": 57,
-            "title": "Looker Parameters Explained | Dynamic Measures, Filters & Calculations with Real Examples",
-            "videoId": "6bMTMyO-7xw",
+            "score": 41,
+            "title": "Fixed Level of Detail Calculation: Tableau Functions",
+            "covers": [
+              0
+            ],
+            "videoId": "5ntCaHCsqUc",
             "captions": false,
-            "coverage": 0.3333333333333333,
+            "coverage": 0.16666666666666666,
             "evidence": {
-              "tier": 0,
-              "spine": 4,
-              "coverage": 15,
+              "coverage": 7.5,
+              "duration": 12,
+              "language": 10,
+              "freshness": 5.206674817476613,
+              "credibility": 0,
+              "educational": 6
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UC7HYxRWmaNlJux-X7rNLZyw",
+            "estimated": true,
+            "rationale": "Covers: Tableau FIXED, INCLUDE, and EXCLUDE LOD expressions.",
+            "thumbnail": "https://i.ytimg.com/vi/5ntCaHCsqUc/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T13:13:03.524Z",
+            "description": "",
+            "publishedAt": "2021-03-22T15:16:17Z",
+            "channelTitle": "Just Tim",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              0
+            ],
+            "defaultLanguage": "en-GB",
+            "durationSeconds": 1819,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-GB"
+          }
+        },
+        {
+          "orderIndex": 2,
+          "youtubeVideoId": "iakxf4p3TUU",
+          "title": "Tableau Sets Explained: The Ultimate Guide | #Tableau Course #55",
+          "durationSeconds": 1565,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 53,
+            "title": "Tableau Sets Explained: The Ultimate Guide | #Tableau Course #55",
+            "covers": [
+              1
+            ],
+            "videoId": "iakxf4p3TUU",
+            "captions": false,
+            "coverage": 0.16666666666666666,
+            "evidence": {
+              "coverage": 7.5,
+              "duration": 12,
+              "language": 10,
+              "freshness": 7.143906551380121,
+              "credibility": 0,
+              "educational": 16
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UC8_RSKwbU1OmZWNEoLV1tQg",
+            "estimated": true,
+            "rationale": "Covers: Interactive parameters, sets, and action filters.",
+            "thumbnail": "https://i.ytimg.com/vi/iakxf4p3TUU/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T13:13:03.524Z",
+            "description": "",
+            "publishedAt": "2023-07-19T17:23:58Z",
+            "channelTitle": "Data with Baraa",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              1
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 1565,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 3,
+          "youtubeVideoId": "-6nNfmGySCk",
+          "title": "The Surprising Truth About LookML Nobody Tells You",
+          "durationSeconds": 660,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 36,
+            "title": "The Surprising Truth About LookML Nobody Tells You",
+            "covers": [
+              2
+            ],
+            "videoId": "-6nNfmGySCk",
+            "captions": false,
+            "coverage": 0.16666666666666666,
+            "evidence": {
+              "coverage": 7.5,
               "duration": 9,
               "language": 10,
-              "freshness": 9.3312808507565,
+              "freshness": 9.159803778461184,
               "credibility": 0,
-              "educational": 10
+              "educational": 0
             },
             "language": "English",
             "available": true,
             "channelId": "UCQDD6cHJrOUk76HhPWr4ytw",
-            "discovery": {
-              "provider": "playlist",
-              "playlistId": "PLWeUqPFaZScL9oBmC2EaQDVge2UR0f2E_"
-            },
             "estimated": true,
-            "thumbnail": "https://i.ytimg.com/vi/6bMTMyO-7xw/hqdefault.jpg",
+            "rationale": "Covers: Looker LookML views, explores, and governed measures.",
+            "thumbnail": "https://i.ytimg.com/vi/-6nNfmGySCk/hqdefault.jpg",
             "embeddable": true,
-            "verifiedAt": "2026-12-22T05:53:14.619Z",
+            "verifiedAt": "2026-12-22T13:13:03.524Z",
             "description": "",
-            "publishedAt": "2026-03-04T03:30:06Z",
+            "publishedAt": "2025-12-19T07:01:32Z",
             "channelTitle": "Tech Tutorials",
             "privacyStatus": "public",
             "matchedBullets": [
-              1,
               2
             ],
             "defaultLanguage": "en",
-            "durationSeconds": 397,
+            "durationSeconds": 660,
             "languageConfirmed": true,
             "defaultAudioLanguage": "en-IN"
+          }
+        },
+        {
+          "orderIndex": 4,
+          "youtubeVideoId": "bT0VKxudqsQ",
+          "title": "Make bullet charts in Excel (three versions!)",
+          "durationSeconds": 375,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Make bullet charts in Excel (three versions!)",
+            "covers": [
+              3
+            ],
+            "videoId": "bT0VKxudqsQ",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCjhGlILWNloXJdR2NTCBMlA",
+            "rationale": "Covers: Pre-attentive visual encoding and bullet charts.",
+            "thumbnail": "https://i.ytimg.com/vi/bT0VKxudqsQ/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T13:13:03.524Z",
+            "description": "",
+            "publishedAt": "2024-03-07T14:00:21Z",
+            "channelTitle": "storytelling with data",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 375,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-US"
+          }
+        },
+        {
+          "orderIndex": 5,
+          "youtubeVideoId": "X79o46W5plI",
+          "title": "How to declutter data visualizations (5 steps)",
+          "durationSeconds": 1727,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "How to declutter data visualizations (5 steps)",
+            "covers": [
+              3,
+              4
+            ],
+            "videoId": "X79o46W5plI",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCjhGlILWNloXJdR2NTCBMlA",
+            "rationale": "Covers: Pre-attentive visual encoding and bullet charts; Removing chart junk and choosing right chart types.",
+            "thumbnail": "https://i.ytimg.com/vi/X79o46W5plI/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T13:13:03.524Z",
+            "description": "",
+            "publishedAt": "2016-03-01T18:40:34Z",
+            "channelTitle": "storytelling with data",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 1727,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 6,
+          "youtubeVideoId": "P_FwfkEC9Z0",
+          "title": "How to create and use Tableau Extracts: Tableau File Types Part 3",
+          "durationSeconds": 1583,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 40,
+            "title": "How to create and use Tableau Extracts: Tableau File Types Part 3",
+            "covers": [
+              5
+            ],
+            "videoId": "P_FwfkEC9Z0",
+            "captions": false,
+            "coverage": 0.16666666666666666,
+            "evidence": {
+              "coverage": 7.5,
+              "duration": 12,
+              "language": 10,
+              "freshness": 4.926076139662078,
+              "credibility": 0,
+              "educational": 6
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UC7HYxRWmaNlJux-X7rNLZyw",
+            "estimated": true,
+            "rationale": "Covers: Extract vs live connection performance trade-offs.",
+            "thumbnail": "https://i.ytimg.com/vi/P_FwfkEC9Z0/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T13:13:03.524Z",
+            "description": "",
+            "publishedAt": "2020-11-19T15:35:52Z",
+            "channelTitle": "Just Tim",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              5
+            ],
+            "defaultLanguage": "en-GB",
+            "durationSeconds": 1583,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-GB"
           }
         }
       ],
@@ -1796,12 +2846,16 @@
       "itemOrder": 3,
       "title": "Class 08: Executive Reporting, Narrative Decks & BI Case Defense",
       "sourcing": {
-        "reason": "Chosen in topic review. Confirm teaching quality and coverage.",
+        "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
         "status": "selected",
         "backups": [],
+        "coverage": {
+          "total": 6,
+          "matched": 5
+        },
         "searched": 305,
-        "checkedAt": "2026-12-22T12:40:16.067Z",
-        "rationale": "Turning slides into a story, then a storytelling framework. Defending a case in an interview is not covered.",
+        "checkedAt": "2026-12-22T13:13:03.539Z",
+        "rationale": "6 parts cover 5 of 6 outline points.",
         "waterfall": "3a1709af9f6823bc5bd9aeaadaa43ce73062ecfd63e320da16ff9c61b0c56fb1",
         "candidates": [
           {
@@ -2029,6 +3083,9 @@
           "metadata": {
             "score": 0,
             "title": "transform: a storytelling with data mini-workshop",
+            "covers": [
+              0
+            ],
             "videoId": "PoGv0dViLAo",
             "captions": false,
             "coverage": 0,
@@ -2058,6 +3115,9 @@
           "metadata": {
             "score": 0,
             "title": "The ONLY Data Storytelling Framework You Need (Real Demo)",
+            "covers": [
+              1
+            ],
             "videoId": "ry4wu8ZRvUM",
             "captions": false,
             "coverage": 0,
@@ -2074,6 +3134,134 @@
             "privacyStatus": "public",
             "defaultLanguage": "en",
             "durationSeconds": 666,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 3,
+          "youtubeVideoId": "Or6b95VS9zA",
+          "title": "How to Do P&L Analysis and Variance Commentary With ChatGPT",
+          "durationSeconds": 382,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "How to Do P&L Analysis and Variance Commentary With ChatGPT",
+            "covers": [
+              1
+            ],
+            "videoId": "Or6b95VS9zA",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UC-3e3hAUhDV2lwcoQGD2grg",
+            "rationale": "Covers: Writing concise KPI variance narratives (what, why, action).",
+            "thumbnail": "https://i.ytimg.com/vi/Or6b95VS9zA/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T13:13:03.524Z",
+            "description": "",
+            "publishedAt": "2026-11-11T15:00:18Z",
+            "channelTitle": "Simon Sez IT",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 382,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 4,
+          "youtubeVideoId": "RweVdJyZ6Uo",
+          "title": "How to Build a Dashboard: 7 Best Practices [Webinar]",
+          "durationSeconds": 1827,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "How to Build a Dashboard: 7 Best Practices [Webinar]",
+            "covers": [
+              2
+            ],
+            "videoId": "RweVdJyZ6Uo",
+            "captions": true,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCLNkKOa8zBp_Owtm4Vs-ANg",
+            "rationale": "Covers: Structuring executive overview -> diagnostic -> row detail.",
+            "thumbnail": "https://i.ytimg.com/vi/RweVdJyZ6Uo/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T13:13:03.524Z",
+            "description": "",
+            "publishedAt": "2023-07-17T08:45:21Z",
+            "channelTitle": "GoodData·AI",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 1827,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 5,
+          "youtubeVideoId": "z0ytg0xPtFM",
+          "title": "Power BI Comments, Subscriptions and Alerts Explained 🔥 | Power BI Service Series Module 8",
+          "durationSeconds": 747,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Power BI Comments, Subscriptions and Alerts Explained 🔥 | Power BI Service Series Module 8",
+            "covers": [
+              3
+            ],
+            "videoId": "z0ytg0xPtFM",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCBFboq9x_CXch8Ddx30a1rQ",
+            "rationale": "Covers: Scheduled anomaly alerting and executive digest design.",
+            "thumbnail": "https://i.ytimg.com/vi/z0ytg0xPtFM/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T13:13:03.524Z",
+            "description": "",
+            "publishedAt": "2026-10-11T03:30:23Z",
+            "channelTitle": "Data With Pankaj",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 747,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-IN"
+          }
+        },
+        {
+          "orderIndex": 6,
+          "youtubeVideoId": "MTVNHaIkP4c",
+          "title": "Best Practices for Working with Stakeholders",
+          "durationSeconds": 2580,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Best Practices for Working with Stakeholders",
+            "covers": [
+              4
+            ],
+            "videoId": "MTVNHaIkP4c",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCFqInmJykuVFKzi6uQl_ySg",
+            "rationale": "Covers: Handling conflicting stakeholder metric questions.",
+            "thumbnail": "https://i.ytimg.com/vi/MTVNHaIkP4c/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T13:13:03.524Z",
+            "description": "",
+            "publishedAt": "2024-10-27T14:00:17Z",
+            "channelTitle": "Maven Analytics",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 2580,
             "languageConfirmed": true,
             "defaultAudioLanguage": "en"
           }

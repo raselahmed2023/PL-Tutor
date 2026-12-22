@@ -7,7 +7,7 @@
       "itemOrder": 1,
       "title": "Class 01: Financial Modelling & Excel for Finance",
       "sourcing": {
-        "reason": "Metadata estimate. Confirm teaching quality and coverage.",
+        "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
         "status": "selected",
         "backups": [
           {
@@ -94,10 +94,11 @@
         ],
         "coverage": {
           "total": 8,
-          "matched": 4
+          "matched": 7
         },
         "searched": 237,
-        "checkedAt": "2026-12-22T05:26:00.541Z",
+        "checkedAt": "2026-12-22T15:54:53.328Z",
+        "rationale": "6 parts cover 7 of 8 outline points.",
         "waterfall": "45e8d3223d9a3b87cebe5e7b65de795cd7fabbfc593ac04960ace249a5482656",
         "candidates": [
           {
@@ -310,111 +311,235 @@
       "videos": [
         {
           "orderIndex": 1,
-          "youtubeVideoId": "-kbkAhmVrCg",
-          "title": "Financial Modelling Full Bootcamp from Scratch | Business Analysis + Excel (Part 1/4)",
-          "durationSeconds": 12934,
+          "youtubeVideoId": "cj9uL8DjCP8",
+          "title": "Financial Modeling Best Practices - How Consulting Firms Build Excel Models",
+          "durationSeconds": 696,
           "youtubeStatus": "active",
           "metadata": {
-            "score": 56,
-            "title": "Financial Modelling Full Bootcamp from Scratch | Business Analysis + Excel (Part 1/4)",
-            "videoId": "-kbkAhmVrCg",
+            "score": 0,
+            "title": "Financial Modeling Best Practices - How Consulting Firms Build Excel Models",
+            "covers": [
+              0,
+              3
+            ],
+            "videoId": "cj9uL8DjCP8",
+            "captions": true,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCsx-bX-BVBqsDwdxxzpOXMQ",
+            "rationale": "Covers: Financial modelling workflow & model architecture; Data validation, formatting & input/output conventions.",
+            "thumbnail": "https://i.ytimg.com/vi/cj9uL8DjCP8/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:53.323Z",
+            "description": "",
+            "publishedAt": "2026-08-09T19:32:10Z",
+            "channelTitle": "Firm Learning",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 696,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 2,
+          "youtubeVideoId": "qvBhBoV4zus",
+          "title": "71 VITAL Excel Shortcuts to Make You LIGHTNING FAST!",
+          "durationSeconds": 838,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "71 VITAL Excel Shortcuts to Make You LIGHTNING FAST!",
+            "covers": [
+              1
+            ],
+            "videoId": "qvBhBoV4zus",
             "captions": false,
-            "coverage": 0.25,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCBffqsVHelP0F_GDTuuuWoQ",
+            "rationale": "Covers: Excel shortcuts, navigation & formula discipline.",
+            "thumbnail": "https://i.ytimg.com/vi/qvBhBoV4zus/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:53.323Z",
+            "description": "",
+            "publishedAt": "2024-03-08T15:30:06Z",
+            "channelTitle": "Josh Aharonoff (Your CFO Guy)",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 838,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-US"
+          }
+        },
+        {
+          "orderIndex": 3,
+          "youtubeVideoId": "HNeIGwOsdcE",
+          "title": "Unlock Excel's Hidden Features: Spills, Arrays, and Named Ranges",
+          "durationSeconds": 3038,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Unlock Excel's Hidden Features: Spills, Arrays, and Named Ranges",
+            "covers": [
+              2
+            ],
+            "videoId": "HNeIGwOsdcE",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UC-3e3hAUhDV2lwcoQGD2grg",
+            "rationale": "Covers: Named ranges, structured references & dynamic arrays.",
+            "thumbnail": "https://i.ytimg.com/vi/HNeIGwOsdcE/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:53.323Z",
+            "description": "",
+            "publishedAt": "2023-08-29T14:00:08Z",
+            "channelTitle": "Simon Sez IT",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 3038,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 4,
+          "youtubeVideoId": "PiKIGIzZWdQ",
+          "title": "XLOOKUP in Excel: Why it Rocks and Comparison to VLOOKUP and Index Match",
+          "durationSeconds": 527,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 29,
+            "title": "XLOOKUP in Excel: Why it Rocks and Comparison to VLOOKUP and Index Match",
+            "covers": [
+              4
+            ],
+            "videoId": "PiKIGIzZWdQ",
+            "captions": false,
+            "coverage": 0.125,
             "evidence": {
-              "tier": 12,
-              "spine": 0,
-              "coverage": 11.25,
-              "duration": 7,
+              "coverage": 5.625,
+              "duration": 9,
               "language": 10,
-              "freshness": 9.975956015587371,
+              "freshness": 4.871739973704169,
+              "credibility": 0,
+              "educational": 0
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCUcnLrPvGAv-n97hLGqe-qA",
+            "estimated": true,
+            "rationale": "Covers: Lookup functions: XLOOKUP, INDEX/MATCH & CHOOSE.",
+            "thumbnail": "https://i.ytimg.com/vi/PiKIGIzZWdQ/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:53.323Z",
+            "description": "",
+            "publishedAt": "2020-10-26T22:43:19Z",
+            "channelTitle": "Wall Street Prep",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              4
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 527,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 5,
+          "youtubeVideoId": "6hQY3Sx-BDM",
+          "title": "8 Hidden Excel Tools to Understand Any Spreadsheet",
+          "durationSeconds": 683,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 45,
+            "title": "8 Hidden Excel Tools to Understand Any Spreadsheet",
+            "covers": [
+              5
+            ],
+            "videoId": "6hQY3Sx-BDM",
+            "captions": true,
+            "coverage": 0.125,
+            "evidence": {
+              "coverage": 5.625,
+              "duration": 9,
+              "language": 10,
+              "freshness": 9.87623519300158,
+              "credibility": 0,
+              "educational": 10
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCJtUOos_MwJa_Ewii-R3cJA",
+            "estimated": true,
+            "rationale": "Covers: Audit trails, formula checking & error handling.",
+            "thumbnail": "https://i.ytimg.com/vi/6hQY3Sx-BDM/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:53.322Z",
+            "description": "",
+            "publishedAt": "2026-10-29T10:00:29Z",
+            "channelTitle": "Leila Gharani",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              1
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 683,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 6,
+          "youtubeVideoId": "SuKXkrc-Lxs",
+          "title": "Time Value of Money and NPV in Excel Explained",
+          "durationSeconds": 829,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 35,
+            "title": "Time Value of Money and NPV in Excel Explained",
+            "covers": [
+              6
+            ],
+            "videoId": "SuKXkrc-Lxs",
+            "captions": false,
+            "coverage": 0.125,
+            "evidence": {
+              "coverage": 5.625,
+              "duration": 9,
+              "language": 10,
+              "freshness": 4.318398227157113,
               "credibility": 0,
               "educational": 6
             },
             "language": "English",
             "available": true,
-            "channelId": "UCnvmEYaefuTIX16cJSQHTKw",
-            "discovery": {
-              "provider": "web"
-            },
+            "channelId": "UCJtUOos_MwJa_Ewii-R3cJA",
             "estimated": true,
-            "thumbnail": "https://i.ytimg.com/vi/-kbkAhmVrCg/hqdefault.jpg",
+            "rationale": "Covers: Time-value-of-money functions: PV, FV, NPV, IRR & PMT.",
+            "thumbnail": "https://i.ytimg.com/vi/SuKXkrc-Lxs/hqdefault.jpg",
             "embeddable": true,
-            "verifiedAt": "2026-12-22T05:26:00.514Z",
+            "verifiedAt": "2026-12-22T15:54:53.323Z",
             "description": "",
-            "publishedAt": "2026-12-11T16:30:36Z",
-            "channelTitle": "Richa Motwani",
+            "publishedAt": "2020-02-27T10:00:34Z",
+            "channelTitle": "Leila Gharani",
             "privacyStatus": "public",
             "matchedBullets": [
-              0,
-              1
-            ],
-            "defaultLanguage": "en",
-            "durationSeconds": 12934,
-            "languageConfirmed": true,
-            "defaultAudioLanguage": "en-IN"
-          }
-        },
-        {
-          "orderIndex": 2,
-          "youtubeVideoId": "hkybRW7Z3Yk",
-          "title": "Excel for Finance and Accounting Full Course Tutorial (3+ Hours)",
-          "durationSeconds": 14314,
-          "youtubeStatus": "active",
-          "metadata": {
-            "score": 56,
-            "title": "Excel for Finance and Accounting Full Course Tutorial (3+ Hours)",
-            "videoId": "hkybRW7Z3Yk",
-            "captions": true,
-            "coverage": 0.25,
-            "evidence": {
-              "tier": 0,
-              "spine": 0,
-              "coverage": 11.25,
-              "duration": 7,
-              "language": 10,
-              "freshness": 7.724072977454982,
-              "credibility": 0,
-              "educational": 20
-            },
-            "language": "English",
-            "available": true,
-            "channelId": "UCqyBfm_H9ugGirk1ufYA2YA",
-            "discovery": {
-              "provider": "web"
-            },
-            "estimated": true,
-            "thumbnail": "https://i.ytimg.com/vi/hkybRW7Z3Yk/hqdefault.jpg",
-            "embeddable": true,
-            "verifiedAt": "2026-12-22T05:26:00.514Z",
-            "description": "",
-            "publishedAt": "2024-03-29T16:30:07Z",
-            "channelTitle": "Learn Skills Daily",
-            "privacyStatus": "public",
-            "matchedBullets": [
-              4,
               6
             ],
             "defaultLanguage": "en",
-            "durationSeconds": 14314,
+            "durationSeconds": 829,
             "languageConfirmed": true,
             "defaultAudioLanguage": "en"
           }
         }
       ],
-      "fallbackSuggestions": [
-        {
-          "youtubeVideoId": "7ajvwPniCBc",
-          "title": "Excel Skills You NEED For FP&A and Data Analysis",
-          "durationSeconds": 3690,
-          "language": "English"
-        },
-        {
-          "youtubeVideoId": "FpitD50nIJ8",
-          "title": "Financial Modeling in Excel | Session 2: Excel for Financial Analysis | Kuldeep Sir",
-          "durationSeconds": 7215,
-          "language": "Hindi"
-        }
-      ]
+      "fallbackSuggestions": []
     },
     {
       "itemKey": "m01-i02-class-02-dse-financial-statement-mapping-accounting-foundations",
@@ -422,15 +547,16 @@
       "itemOrder": 2,
       "title": "Class 02: DSE Financial Statement Mapping & Accounting Foundations",
       "sourcing": {
-        "reason": "Metadata estimate. Confirm teaching quality and coverage.",
+        "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
         "status": "selected",
         "backups": [],
         "coverage": {
           "total": 8,
-          "matched": 1
+          "matched": 7
         },
         "searched": 13,
-        "checkedAt": "2026-12-22T05:26:00.560Z",
+        "checkedAt": "2026-12-22T15:54:53.331Z",
+        "rationale": "6 parts cover 7 of 8 outline points.",
         "waterfall": "27c4b6b1ffe8c598cc4a3b7b31990eca9a2aa29708b85ee38e9c2a22827a131e",
         "candidates": [
           {
@@ -479,48 +605,256 @@
       "videos": [
         {
           "orderIndex": 1,
-          "youtubeVideoId": "QzUJr6eVmA4",
-          "title": "Build a 3-Statement Financial Model Step by Step",
-          "durationSeconds": 691,
+          "youtubeVideoId": "FDg2QuWE3V4",
+          "title": "📄 Annual Report 10 K Explained — CPA Exam FAR | Financial Accounting Course",
+          "durationSeconds": 1552,
           "youtubeStatus": "active",
           "metadata": {
-            "focus": true,
-            "score": 67,
-            "title": "Build a 3-Statement Financial Model Step by Step",
-            "videoId": "QzUJr6eVmA4",
+            "score": 59,
+            "title": "📄 Annual Report 10 K Explained — CPA Exam FAR | Financial Accounting Course",
+            "covers": [
+              0
+            ],
+            "videoId": "FDg2QuWE3V4",
+            "captions": false,
+            "coverage": 0.25,
+            "evidence": {
+              "coverage": 11.25,
+              "duration": 12,
+              "language": 10,
+              "freshness": 9.347657687081188,
+              "credibility": 0,
+              "educational": 16
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCOYjmNfEFcUPDgihxwSSReA",
+            "estimated": true,
+            "rationale": "Covers: Reading annual reports & DSE disclosures.",
+            "thumbnail": "https://i.ytimg.com/vi/FDg2QuWE3V4/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:53.323Z",
+            "description": "",
+            "publishedAt": "2026-03-11T17:47:44Z",
+            "channelTitle": "Farhat Lectures | CPA, CMA, EA & Accounting",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              0,
+              1
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 1552,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 2,
+          "youtubeVideoId": "uNhogj6iTgU",
+          "title": "Most Asked Finance Interview Question | Master 3-Statement Linkage for ER & IB Interviews",
+          "durationSeconds": 1216,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 43,
+            "title": "Most Asked Finance Interview Question | Master 3-Statement Linkage for ER & IB Interviews",
+            "covers": [
+              1
+            ],
+            "videoId": "uNhogj6iTgU",
             "captions": false,
             "coverage": 0.125,
             "evidence": {
-              "tier": 12,
-              "spine": 14,
+              "coverage": 5.625,
+              "duration": 12,
+              "language": 10,
+              "freshness": 9.367594590817003,
+              "credibility": 0,
+              "educational": 6
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCnvmEYaefuTIX16cJSQHTKw",
+            "estimated": true,
+            "rationale": "Covers: Income statement, balance sheet & cash flow linkages.",
+            "thumbnail": "https://i.ytimg.com/vi/uNhogj6iTgU/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:53.323Z",
+            "description": "",
+            "publishedAt": "2026-03-20T11:30:57Z",
+            "channelTitle": "Richa Motwani",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              1
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 1216,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-IN"
+          }
+        },
+        {
+          "orderIndex": 3,
+          "youtubeVideoId": "lnBHlAnqjIU",
+          "title": "🎙️ Revenue Recognition: Customer Contracts — CPA Exam FAR",
+          "durationSeconds": 1028,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "🎙️ Revenue Recognition: Customer Contracts — CPA Exam FAR",
+            "covers": [
+              2
+            ],
+            "videoId": "lnBHlAnqjIU",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCOYjmNfEFcUPDgihxwSSReA",
+            "rationale": "Covers: Revenue recognition & expense classification.",
+            "thumbnail": "https://i.ytimg.com/vi/lnBHlAnqjIU/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:53.323Z",
+            "description": "",
+            "publishedAt": "2025-10-13T14:20:55Z",
+            "channelTitle": "Farhat Lectures | CPA, CMA, EA & Accounting",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 1028,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 4,
+          "youtubeVideoId": "f4jE_cV6vxU",
+          "title": "How to calculate Working Capital and Cash Conversion Cycle",
+          "durationSeconds": 848,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 30,
+            "title": "How to calculate Working Capital and Cash Conversion Cycle",
+            "covers": [
+              3
+            ],
+            "videoId": "f4jE_cV6vxU",
+            "captions": false,
+            "coverage": 0.125,
+            "evidence": {
               "coverage": 5.625,
               "duration": 9,
               "language": 10,
-              "freshness": 9.946175470990612,
+              "freshness": 5.016858318070239,
+              "credibility": 0,
+              "educational": 0
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UC7rg-IpTVtKCFcjOtOMGqag",
+            "estimated": true,
+            "rationale": "Covers: Working capital, fixed assets & depreciation schedules.",
+            "thumbnail": "https://i.ytimg.com/vi/f4jE_cV6vxU/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:53.323Z",
+            "description": "",
+            "publishedAt": "2020-12-29T13:15:03Z",
+            "channelTitle": "Learn Accounting Finance",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              1
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 848,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 5,
+          "youtubeVideoId": "GIr8JYkAcfg",
+          "title": "Simplified Lease Model That Flows Through Financial Statements",
+          "durationSeconds": 765,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 51,
+            "title": "Simplified Lease Model That Flows Through Financial Statements",
+            "covers": [
+              4
+            ],
+            "videoId": "GIr8JYkAcfg",
+            "captions": false,
+            "coverage": 0.375,
+            "evidence": {
+              "coverage": 16.875,
+              "duration": 9,
+              "language": 10,
+              "freshness": 9.246114239517581,
+              "credibility": 0,
+              "educational": 6
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCnvmEYaefuTIX16cJSQHTKw",
+            "estimated": true,
+            "rationale": "Covers: Debt, leases & equity roll-forwards.",
+            "thumbnail": "https://i.ytimg.com/vi/GIr8JYkAcfg/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:53.323Z",
+            "description": "",
+            "publishedAt": "2026-01-26T05:38:23Z",
+            "channelTitle": "Richa Motwani",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              1,
+              4,
+              7
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 765,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-IN"
+          }
+        },
+        {
+          "orderIndex": 6,
+          "youtubeVideoId": "HiWBnQYIzu0",
+          "title": "Historical Financial Analysis & Normalisation for Valuation",
+          "durationSeconds": 725,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 41,
+            "title": "Historical Financial Analysis & Normalisation for Valuation",
+            "covers": [
+              6,
+              7
+            ],
+            "videoId": "HiWBnQYIzu0",
+            "captions": false,
+            "coverage": 0.125,
+            "evidence": {
+              "coverage": 5.625,
+              "duration": 9,
+              "language": 10,
+              "freshness": 9.945179071206303,
               "credibility": 0,
               "educational": 6
             },
             "language": "English",
             "available": true,
             "channelId": "UCi0YemeDZF5ddQwmglx7Anw",
-            "discovery": {
-              "spine": "module",
-              "provider": "playlist",
-              "playlistId": "PLcUn4qz_kK0c"
-            },
             "estimated": true,
-            "thumbnail": "https://i.ytimg.com/vi/QzUJr6eVmA4/hqdefault.jpg",
+            "rationale": "Covers: Historical normalization & ratio sanity checks; Common accounting adjustments for modelling.",
+            "thumbnail": "https://i.ytimg.com/vi/HiWBnQYIzu0/hqdefault.jpg",
             "embeddable": true,
-            "verifiedAt": "2026-12-22T05:25:59.912Z",
+            "verifiedAt": "2026-12-22T15:54:53.323Z",
             "description": "",
             "publishedAt": "2026-11-28T15:14:33Z",
             "channelTitle": "Big4Careers",
             "privacyStatus": "public",
             "matchedBullets": [
-              1
+              7
             ],
             "defaultLanguage": "en",
-            "durationSeconds": 691,
+            "durationSeconds": 725,
             "languageConfirmed": true,
             "defaultAudioLanguage": "en-US"
           }
@@ -534,15 +868,16 @@
       "itemOrder": 3,
       "title": "Class 03: Building an Integrated 3-Statement Model",
       "sourcing": {
-        "reason": "Metadata estimate. Confirm teaching quality and coverage.",
+        "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
         "status": "selected",
         "backups": [],
         "coverage": {
           "total": 8,
-          "matched": 3
+          "matched": 8
         },
         "searched": 12,
-        "checkedAt": "2026-12-22T05:26:00.570Z",
+        "checkedAt": "2026-12-22T15:54:53.332Z",
+        "rationale": "6 parts cover 8 of 8 outline points.",
         "waterfall": "0d07553ba9b9afdbc4d1fbfcf2661d5a9b9ade54a4d7f11ceb048dc1b254d5bf",
         "candidates": [
           {
@@ -593,52 +928,232 @@
       "videos": [
         {
           "orderIndex": 1,
-          "youtubeVideoId": "qf_ttKws5jg",
-          "title": "Financial Forecasting: Revenue, Costs, Margins & Cash Flow",
-          "durationSeconds": 679,
+          "youtubeVideoId": "yiWAE7aE6zk",
+          "title": "Revenue Forecasting Step by Step | Build Assumptions Like an Analyst",
+          "durationSeconds": 1838,
           "youtubeStatus": "active",
           "metadata": {
-            "focus": true,
-            "score": 54,
-            "title": "Financial Forecasting: Revenue, Costs, Margins & Cash Flow",
-            "videoId": "qf_ttKws5jg",
+            "score": 43,
+            "title": "Revenue Forecasting Step by Step | Build Assumptions Like an Analyst",
+            "covers": [
+              0,
+              1
+            ],
+            "videoId": "yiWAE7aE6zk",
             "captions": false,
-            "coverage": 0.375,
+            "coverage": 0.125,
             "evidence": {
-              "tier": 0,
-              "spine": 2,
-              "coverage": 16.875,
-              "duration": 9,
+              "coverage": 5.625,
+              "duration": 12,
               "language": 10,
-              "freshness": 9.946175470568104,
+              "freshness": 9.543319878280773,
               "credibility": 0,
               "educational": 6
             },
             "language": "English",
             "available": true,
-            "channelId": "UCi0YemeDZF5ddQwmglx7Anw",
-            "discovery": {
-              "spine": "module",
-              "provider": "playlist",
-              "playlistId": "PLcUn4qz_kK0c"
-            },
+            "channelId": "UCnvmEYaefuTIX16cJSQHTKw",
             "estimated": true,
-            "thumbnail": "https://i.ytimg.com/vi/qf_ttKws5jg/hqdefault.jpg",
+            "rationale": "Covers: Model driver design & forecast assumptions; Revenue build, cost structure & operating schedules.",
+            "thumbnail": "https://i.ytimg.com/vi/yiWAE7aE6zk/hqdefault.jpg",
             "embeddable": true,
-            "verifiedAt": "2026-12-22T05:25:59.913Z",
+            "verifiedAt": "2026-12-22T15:54:53.323Z",
             "description": "",
-            "publishedAt": "2026-11-28T15:14:33Z",
-            "channelTitle": "Big4Careers",
+            "publishedAt": "2026-06-05T12:00:19Z",
+            "channelTitle": "Richa Motwani",
             "privacyStatus": "public",
             "matchedBullets": [
-              0,
-              1,
-              4
+              0
             ],
             "defaultLanguage": "en",
-            "durationSeconds": 679,
+            "durationSeconds": 1838,
             "languageConfirmed": true,
-            "defaultAudioLanguage": "en-US"
+            "defaultAudioLanguage": "en-IN"
+          }
+        },
+        {
+          "orderIndex": 2,
+          "youtubeVideoId": "oTJovYpiqV4",
+          "title": "Part 5: How to Build the PP&E/Depreciation Schedule | Supporting Schedules for Financial Models",
+          "durationSeconds": 2171,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 36,
+            "title": "Part 5: How to Build the PP&E/Depreciation Schedule | Supporting Schedules for Financial Models",
+            "covers": [
+              2
+            ],
+            "videoId": "oTJovYpiqV4",
+            "captions": false,
+            "coverage": 0.125,
+            "evidence": {
+              "coverage": 5.625,
+              "duration": 12,
+              "language": 10,
+              "freshness": 8.396114054643995,
+              "credibility": 0,
+              "educational": 0
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCg6Br8dd29xMV57ji-TroFQ",
+            "estimated": true,
+            "rationale": "Covers: PP&E, depreciation & capex schedule.",
+            "thumbnail": "https://i.ytimg.com/vi/oTJovYpiqV4/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:53.323Z",
+            "description": "",
+            "publishedAt": "2025-01-18T16:19:04Z",
+            "channelTitle": "The Gen Z Analyst",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              2
+            ],
+            "defaultLanguage": "en-GB",
+            "durationSeconds": 2171,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 3,
+          "youtubeVideoId": "JjYUnu8hBs4",
+          "title": "Part 8: Finalizing the 3-Statement Model, Build the Debt Schedule & Deal with Circular References",
+          "durationSeconds": 3899,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Part 8: Finalizing the 3-Statement Model, Build the Debt Schedule & Deal with Circular References",
+            "covers": [
+              3
+            ],
+            "videoId": "JjYUnu8hBs4",
+            "captions": true,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCg6Br8dd29xMV57ji-TroFQ",
+            "rationale": "Covers: Debt schedule, interest & circularity handling.",
+            "thumbnail": "https://i.ytimg.com/vi/JjYUnu8hBs4/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:53.323Z",
+            "description": "",
+            "publishedAt": "2025-01-31T08:30:44Z",
+            "channelTitle": "The Gen Z Analyst",
+            "privacyStatus": "public",
+            "defaultLanguage": "en-GB",
+            "durationSeconds": 3899,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 4,
+          "youtubeVideoId": "Lkwad2mwJGk",
+          "title": "Part 6: The Working Capital Schedule & Completing the Cash Flow Statement | Financial Modeling",
+          "durationSeconds": 2750,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 36,
+            "title": "Part 6: The Working Capital Schedule & Completing the Cash Flow Statement | Financial Modeling",
+            "covers": [
+              4
+            ],
+            "videoId": "Lkwad2mwJGk",
+            "captions": false,
+            "coverage": 0.125,
+            "evidence": {
+              "coverage": 5.625,
+              "duration": 12,
+              "language": 10,
+              "freshness": 8.418090931819911,
+              "credibility": 0,
+              "educational": 0
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCg6Br8dd29xMV57ji-TroFQ",
+            "estimated": true,
+            "rationale": "Covers: Working capital & cash flow statement construction.",
+            "thumbnail": "https://i.ytimg.com/vi/Lkwad2mwJGk/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:53.323Z",
+            "description": "",
+            "publishedAt": "2025-01-28T07:29:49Z",
+            "channelTitle": "The Gen Z Analyst",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              4
+            ],
+            "defaultLanguage": "en-GB",
+            "durationSeconds": 2750,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 5,
+          "youtubeVideoId": "E7jelf-0owg",
+          "title": "Auditing and Balancing a 3 Statement Model | Course Module",
+          "durationSeconds": 705,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Auditing and Balancing a 3 Statement Model | Course Module",
+            "covers": [
+              5,
+              6
+            ],
+            "videoId": "E7jelf-0owg",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCGtbVv_ACgV7difdVZ92NMw",
+            "rationale": "Covers: Balance sheet balancing & check cells; Error checks, integrity flags & scenario toggles.",
+            "thumbnail": "https://i.ytimg.com/vi/E7jelf-0owg/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:53.323Z",
+            "description": "",
+            "publishedAt": "2026-03-25T19:03:05Z",
+            "channelTitle": "Corporate Finance Institute",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 705,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 6,
+          "youtubeVideoId": "edaPQsHLoN0",
+          "title": "Formatting Financial Models Like A Pro!  (Step by Step Tutorial by Ex-JPMorgan Analyst)",
+          "durationSeconds": 1179,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Formatting Financial Models Like A Pro!  (Step by Step Tutorial by Ex-JPMorgan Analyst)",
+            "covers": [
+              7
+            ],
+            "videoId": "edaPQsHLoN0",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UChlNXSK2tC9SJ2Fhhb2kOUw",
+            "rationale": "Covers: Formatting a model for review and presentation.",
+            "thumbnail": "https://i.ytimg.com/vi/edaPQsHLoN0/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:53.323Z",
+            "description": "",
+            "publishedAt": "2024-12-05T10:45:11Z",
+            "channelTitle": "WallStreetMojo",
+            "privacyStatus": "public",
+            "defaultLanguage": "en-IN",
+            "durationSeconds": 1179,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-IN"
           }
         }
       ],
@@ -650,15 +1165,16 @@
       "itemOrder": 4,
       "title": "Class 04: Scenario Analysis, Sensitivity & Model Integrity Audits",
       "sourcing": {
-        "reason": "Metadata estimate. Confirm teaching quality and coverage.",
+        "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
         "status": "selected",
         "backups": [],
         "coverage": {
           "total": 8,
-          "matched": 1
+          "matched": 7
         },
         "searched": 11,
-        "checkedAt": "2026-12-22T05:26:00.582Z",
+        "checkedAt": "2026-12-22T15:54:53.333Z",
+        "rationale": "6 parts cover 7 of 8 outline points.",
         "waterfall": "562cb7d3219c46dae95ac18636292bc4dee5eb7d6358802dcbb326b251e02847",
         "candidates": [
           {
@@ -708,50 +1224,244 @@
       "videos": [
         {
           "orderIndex": 1,
-          "youtubeVideoId": "-UY9s_kwQ2Q",
-          "title": "Valuation Reports, Sensitivity Analysis & Review Process",
-          "durationSeconds": 758,
+          "youtubeVideoId": "kHH1AN0VvoU",
+          "title": "Scenario & Sensitivity Modeling in Excel | FMVA® Course Preview",
+          "durationSeconds": 1198,
           "youtubeStatus": "active",
           "metadata": {
-            "focus": true,
-            "score": 55,
-            "title": "Valuation Reports, Sensitivity Analysis & Review Process",
-            "videoId": "-UY9s_kwQ2Q",
+            "score": 46,
+            "title": "Scenario & Sensitivity Modeling in Excel | FMVA® Course Preview",
+            "covers": [
+              0,
+              2
+            ],
+            "videoId": "kHH1AN0VvoU",
             "captions": false,
             "coverage": 0.125,
             "evidence": {
-              "tier": 0,
-              "spine": 14,
               "coverage": 5.625,
-              "duration": 9,
+              "duration": 12,
               "language": 10,
-              "freshness": 9.946175470304036,
+              "freshness": 8.756708095355794,
               "credibility": 0,
-              "educational": 6
+              "educational": 10
             },
             "language": "English",
             "available": true,
-            "channelId": "UCi0YemeDZF5ddQwmglx7Anw",
-            "discovery": {
-              "spine": "module",
-              "provider": "playlist",
-              "playlistId": "PLcUn4qz_kK0c"
-            },
+            "channelId": "UCGtbVv_ACgV7difdVZ92NMw",
             "estimated": true,
-            "thumbnail": "https://i.ytimg.com/vi/-UY9s_kwQ2Q/hqdefault.jpg",
+            "rationale": "Covers: Base, upside & downside scenario architecture; Data tables & two-way sensitivity analysis.",
+            "thumbnail": "https://i.ytimg.com/vi/kHH1AN0VvoU/hqdefault.jpg",
             "embeddable": true,
-            "verifiedAt": "2026-12-22T05:25:59.912Z",
+            "verifiedAt": "2026-12-22T15:54:53.323Z",
             "description": "",
-            "publishedAt": "2026-11-28T15:14:33Z",
-            "channelTitle": "Big4Careers",
+            "publishedAt": "2025-06-25T17:28:43Z",
+            "channelTitle": "Corporate Finance Institute",
             "privacyStatus": "public",
             "matchedBullets": [
-              2
+              0
             ],
             "defaultLanguage": "en",
-            "durationSeconds": 758,
+            "durationSeconds": 1198,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 2,
+          "youtubeVideoId": "cTlPgvuxFvQ",
+          "title": "Financial Modeling Quick Lessons: Integrating Scenarios w/ OFFSET/MATCH (Part 1) [UPDATED]",
+          "durationSeconds": 960,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Financial Modeling Quick Lessons: Integrating Scenarios w/ OFFSET/MATCH (Part 1) [UPDATED]",
+            "covers": [
+              1
+            ],
+            "videoId": "cTlPgvuxFvQ",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCUcnLrPvGAv-n97hLGqe-qA",
+            "rationale": "Covers: CHOOSE / INDEX scenario switches without hard-coding.",
+            "thumbnail": "https://i.ytimg.com/vi/cTlPgvuxFvQ/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:53.323Z",
+            "description": "",
+            "publishedAt": "2022-11-01T15:55:54Z",
+            "channelTitle": "Wall Street Prep",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 960,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 3,
+          "youtubeVideoId": "xmXLSGg2pEk",
+          "title": "Lec-08 | Break-even Analysis | Excel Modeling | Business Analytics #businessanalysis",
+          "durationSeconds": 773,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 46,
+            "title": "Lec-08 | Break-even Analysis | Excel Modeling | Business Analytics #businessanalysis",
+            "covers": [
+              3
+            ],
+            "videoId": "xmXLSGg2pEk",
+            "captions": false,
+            "coverage": 0.25,
+            "evidence": {
+              "coverage": 11.25,
+              "duration": 9,
+              "language": 10,
+              "freshness": 7.959582442554778,
+              "credibility": 8,
+              "educational": 0
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCGJpszdBLTA_97N1a9DFGGw",
+            "estimated": true,
+            "rationale": "Covers: Break-even, margin & liquidity stress tests.",
+            "thumbnail": "https://i.ytimg.com/vi/xmXLSGg2pEk/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:53.323Z",
+            "description": "",
+            "publishedAt": "2024-07-11T08:21:16Z",
+            "channelTitle": "The Ai Academy",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              6,
+              7
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 773,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 4,
+          "youtubeVideoId": "v_bXGfcXxno",
+          "title": "Excel - Circular References",
+          "durationSeconds": 640,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 25,
+            "title": "Excel - Circular References",
+            "covers": [
+              4
+            ],
+            "videoId": "v_bXGfcXxno",
+            "captions": false,
+            "coverage": 0.125,
+            "evidence": {
+              "coverage": 5.625,
+              "duration": 9,
+              "language": 10,
+              "freshness": 0,
+              "credibility": 0,
+              "educational": 0
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UC4LeewYWZ3ruS3Bc64ldXuw",
+            "estimated": true,
+            "rationale": "Covers: Circular reference settings & iterative calculation.",
+            "thumbnail": "https://i.ytimg.com/vi/v_bXGfcXxno/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:53.323Z",
+            "description": "",
+            "publishedAt": "2014-07-21T06:34:11Z",
+            "channelTitle": "Mergers & Inquisitions / Breaking Into Wall Street",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              4
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 640,
             "languageConfirmed": true,
             "defaultAudioLanguage": "en-US"
+          }
+        },
+        {
+          "orderIndex": 5,
+          "youtubeVideoId": "b4sk5gRDGnk",
+          "title": "Auditing and Reviewing a 3-Statement Model | Course Module",
+          "durationSeconds": 706,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 44,
+            "title": "Auditing and Reviewing a 3-Statement Model | Course Module",
+            "covers": [
+              5
+            ],
+            "videoId": "b4sk5gRDGnk",
+            "captions": false,
+            "coverage": 0.125,
+            "evidence": {
+              "coverage": 5.625,
+              "duration": 9,
+              "language": 10,
+              "freshness": 9.262976606454018,
+              "credibility": 0,
+              "educational": 10
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCGtbVv_ACgV7difdVZ92NMw",
+            "estimated": true,
+            "rationale": "Covers: Model audit checklist & common spreadsheet errors.",
+            "thumbnail": "https://i.ytimg.com/vi/b4sk5gRDGnk/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:53.323Z",
+            "description": "",
+            "publishedAt": "2026-02-02T15:01:06Z",
+            "channelTitle": "Corporate Finance Institute",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              4
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 706,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 6,
+          "youtubeVideoId": "HLX172MxYBs",
+          "title": "Checking a financial model",
+          "durationSeconds": 791,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Checking a financial model",
+            "covers": [
+              6
+            ],
+            "videoId": "HLX172MxYBs",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCe_OLZWDUbFPSWcjBRuik3Q",
+            "rationale": "Covers: Spreadsheet risk controls & change tracking.",
+            "thumbnail": "https://i.ytimg.com/vi/HLX172MxYBs/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:53.323Z",
+            "description": "",
+            "publishedAt": "2022-04-06T05:59:30Z",
+            "channelTitle": "Danielle Stein Fairhurst",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 791,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
           }
         }
       ],
@@ -763,7 +1473,7 @@
       "itemOrder": 1,
       "title": "Class 05: DCF Foundations & Free Cash Flow Forecasting",
       "sourcing": {
-        "reason": "Metadata estimate. Confirm teaching quality and coverage.",
+        "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
         "status": "selected",
         "backups": [
           {
@@ -812,10 +1522,11 @@
         ],
         "coverage": {
           "total": 8,
-          "matched": 3
+          "matched": 8
         },
         "searched": 10,
-        "checkedAt": "2026-12-22T05:26:00.761Z",
+        "checkedAt": "2026-12-22T15:54:53.334Z",
+        "rationale": "5 parts cover 8 of 8 outline points.",
         "waterfall": "81c84d8b61f6952b279daa8a4c23f5b734fb560d998527883e9de2d36a4ff882",
         "candidates": [
           {
@@ -908,63 +1619,209 @@
       "videos": [
         {
           "orderIndex": 1,
-          "youtubeVideoId": "AoI2ED9-HoY",
-          "title": "DCF Valuation Explained: Free Cash Flow, WACC & Terminal Value",
-          "durationSeconds": 692,
+          "youtubeVideoId": "CfkFFk-r9aA",
+          "title": "Build a Discounted Cash Flow (DCF) Model in Excel | Step-by-Step Valuation Guide",
+          "durationSeconds": 964,
           "youtubeStatus": "active",
           "metadata": {
-            "focus": true,
-            "score": 66,
-            "title": "DCF Valuation Explained: Free Cash Flow, WACC & Terminal Value",
-            "videoId": "AoI2ED9-HoY",
+            "score": 53,
+            "title": "Build a Discounted Cash Flow (DCF) Model in Excel | Step-by-Step Valuation Guide",
+            "covers": [
+              0,
+              6
+            ],
+            "videoId": "CfkFFk-r9aA",
             "captions": false,
-            "coverage": 0.375,
+            "coverage": 0.5,
             "evidence": {
-              "tier": 0,
-              "spine": 14,
-              "coverage": 16.875,
+              "coverage": 22.5,
+              "duration": 12,
+              "language": 10,
+              "freshness": 8.752566699886344,
+              "credibility": 0,
+              "educational": 0
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCGtbVv_ACgV7difdVZ92NMw",
+            "estimated": true,
+            "rationale": "Covers: Valuation principles & enterprise vs equity value; Building an unlevered DCF in Excel.",
+            "thumbnail": "https://i.ytimg.com/vi/CfkFFk-r9aA/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:53.323Z",
+            "description": "",
+            "publishedAt": "2025-06-23T21:54:52Z",
+            "channelTitle": "Corporate Finance Institute",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              0,
+              4,
+              6,
+              7
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 964,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 2,
+          "youtubeVideoId": "QKQtAGmmP-4",
+          "title": "Session 8: Free Cash Flows to Firm and Equity",
+          "durationSeconds": 6883,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Session 8: Free Cash Flows to Firm and Equity",
+            "covers": [
+              1,
+              2,
+              3
+            ],
+            "videoId": "QKQtAGmmP-4",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCLvnJL8htRR1T9cbSccaoVw",
+            "rationale": "Covers: FCFF vs FCFE and when to use each; Revenue, EBIT, NOPAT & reinvestment drivers; Tax shield, depreciation & change in working capital.",
+            "thumbnail": "https://i.ytimg.com/vi/QKQtAGmmP-4/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:53.323Z",
+            "description": "",
+            "publishedAt": "2023-02-27T22:12:57Z",
+            "channelTitle": "Aswath Damodaran",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 6883,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 3,
+          "youtubeVideoId": "Ytt_wIQJxxg",
+          "title": "Terminal Value in DCF: Best Interview Answer (IB & Equity Research) | Think Like an Analyst Series",
+          "durationSeconds": 616,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 46,
+            "title": "Terminal Value in DCF: Best Interview Answer (IB & Equity Research) | Think Like an Analyst Series",
+            "covers": [
+              4
+            ],
+            "videoId": "Ytt_wIQJxxg",
+            "captions": false,
+            "coverage": 0.25,
+            "evidence": {
+              "coverage": 11.25,
               "duration": 9,
               "language": 10,
-              "freshness": 9.94617546557723,
+              "freshness": 9.271722465850804,
               "credibility": 0,
               "educational": 6
             },
             "language": "English",
             "available": true,
-            "channelId": "UCi0YemeDZF5ddQwmglx7Anw",
-            "discovery": {
-              "spine": "module",
-              "provider": "playlist",
-              "playlistId": "PLcUn4qz_kK0c"
-            },
+            "channelId": "UCnvmEYaefuTIX16cJSQHTKw",
             "estimated": true,
-            "thumbnail": "https://i.ytimg.com/vi/AoI2ED9-HoY/hqdefault.jpg",
+            "rationale": "Covers: Terminal value: Gordon growth vs exit multiple.",
+            "thumbnail": "https://i.ytimg.com/vi/Ytt_wIQJxxg/hqdefault.jpg",
             "embeddable": true,
-            "verifiedAt": "2026-12-22T05:25:59.912Z",
+            "verifiedAt": "2026-12-22T15:54:53.323Z",
             "description": "",
-            "publishedAt": "2026-11-28T15:14:33Z",
-            "channelTitle": "Big4Careers",
+            "publishedAt": "2026-02-06T11:01:04Z",
+            "channelTitle": "Richa Motwani",
             "privacyStatus": "public",
             "matchedBullets": [
               0,
-              4,
+              4
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 616,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-IN"
+          }
+        },
+        {
+          "orderIndex": 4,
+          "youtubeVideoId": "i3SltJ4Rsn0",
+          "title": "How to Explain the Mid-Year Convention in a DCF",
+          "durationSeconds": 479,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "How to Explain the Mid-Year Convention in a DCF",
+            "covers": [
+              5
+            ],
+            "videoId": "i3SltJ4Rsn0",
+            "captions": true,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCmb4SQQczY4qcJ7Oeq9LI8A",
+            "rationale": "Covers: Discounting conventions: mid-year vs year-end.",
+            "thumbnail": "https://i.ytimg.com/vi/i3SltJ4Rsn0/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:53.323Z",
+            "description": "",
+            "publishedAt": "2021-09-28T18:38:42Z",
+            "channelTitle": "Wall Street Mastermind Case Studies",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 479,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 5,
+          "youtubeVideoId": "JpfTrtSE1j8",
+          "title": "From Aggregate Equity Value to Per Share Value: An Anthropic IPO update!",
+          "durationSeconds": 1350,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 38,
+            "title": "From Aggregate Equity Value to Per Share Value: An Anthropic IPO update!",
+            "covers": [
+              7
+            ],
+            "videoId": "JpfTrtSE1j8",
+            "captions": false,
+            "coverage": 0.125,
+            "evidence": {
+              "coverage": 5.625,
+              "duration": 12,
+              "language": 10,
+              "freshness": 9.92320060952037,
+              "credibility": 0,
+              "educational": 0
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCLvnJL8htRR1T9cbSccaoVw",
+            "estimated": true,
+            "rationale": "Covers: Valuation bridge from enterprise value to share price.",
+            "thumbnail": "https://i.ytimg.com/vi/JpfTrtSE1j8/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:53.323Z",
+            "description": "",
+            "publishedAt": "2026-11-19T00:02:48Z",
+            "channelTitle": "Aswath Damodaran",
+            "privacyStatus": "public",
+            "matchedBullets": [
               7
             ],
             "defaultLanguage": "en",
-            "durationSeconds": 692,
+            "durationSeconds": 1350,
             "languageConfirmed": true,
-            "defaultAudioLanguage": "en-US"
+            "defaultAudioLanguage": "en"
           }
         }
       ],
-      "fallbackSuggestions": [
-        {
-          "youtubeVideoId": "YmLsr4NQ-is",
-          "title": "Valuation Case Study: Build, Value & Defend a Business",
-          "durationSeconds": 819,
-          "language": "English"
-        }
-      ]
+      "fallbackSuggestions": []
     },
     {
       "itemKey": "m02-i02-class-06-bangladesh-bd-wacc-cost-of-capital-modelling",
@@ -972,7 +1829,7 @@
       "itemOrder": 2,
       "title": "Class 06: Bangladesh (BD) WACC & Cost of Capital Modelling",
       "sourcing": {
-        "reason": "Metadata estimate. Confirm teaching quality and coverage.",
+        "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
         "status": "selected",
         "backups": [
           {
@@ -1019,10 +1876,11 @@
         ],
         "coverage": {
           "total": 8,
-          "matched": 4
+          "matched": 7
         },
         "searched": 213,
-        "checkedAt": "2026-12-22T05:26:00.825Z",
+        "checkedAt": "2026-12-22T15:54:53.336Z",
+        "rationale": "5 parts cover 7 of 8 outline points.",
         "waterfall": "a0b538930423b5c68df065075bd34be69250701ddc87210209c47e35a6e2446b",
         "candidates": [
           {
@@ -1229,107 +2087,207 @@
       "videos": [
         {
           "orderIndex": 1,
-          "youtubeVideoId": "oeRtLInQTAM",
-          "title": "Session 6: Riskfree Rates and Equity Risk Premiums",
-          "durationSeconds": 4947,
+          "youtubeVideoId": "_KqO3OAEad8",
+          "title": "Session 4 (Val MBA): DCF Structure and Risk free Rates!",
+          "durationSeconds": 5062,
           "youtubeStatus": "active",
           "metadata": {
-            "score": 48,
-            "title": "Session 6: Riskfree Rates and Equity Risk Premiums",
-            "videoId": "oeRtLInQTAM",
+            "score": 0,
+            "title": "Session 4 (Val MBA): DCF Structure and Risk free Rates!",
+            "covers": [
+              0,
+              7
+            ],
+            "videoId": "_KqO3OAEad8",
             "captions": false,
-            "coverage": 0.375,
-            "evidence": {
-              "tier": 0,
-              "spine": 4,
-              "coverage": 16.875,
-              "duration": 9,
-              "language": 10,
-              "freshness": 8.454286347768313,
-              "credibility": 0,
-              "educational": 0
-            },
+            "coverage": 0,
             "language": "English",
             "available": true,
             "channelId": "UCLvnJL8htRR1T9cbSccaoVw",
-            "discovery": {
-              "provider": "playlist",
-              "playlistId": "PLUkh9m2Borqn549nqiEOyFRIvqs4_P3d0"
-            },
-            "estimated": true,
-            "thumbnail": "https://i.ytimg.com/vi/oeRtLInQTAM/hqdefault.jpg",
+            "rationale": "Covers: Risk-free rate selection for Bangladesh government securities; Discount rate selection across sectors and currencies.",
+            "thumbnail": "https://i.ytimg.com/vi/_KqO3OAEad8/hqdefault.jpg",
             "embeddable": true,
-            "verifiedAt": "2026-12-22T05:25:59.913Z",
+            "verifiedAt": "2026-12-22T15:54:53.323Z",
             "description": "",
-            "publishedAt": "2025-02-12T17:45:45Z",
+            "publishedAt": "2024-02-07T22:13:17Z",
             "channelTitle": "Aswath Damodaran",
             "privacyStatus": "public",
-            "matchedBullets": [
-              1,
-              3,
-              4
-            ],
             "defaultLanguage": "en",
-            "durationSeconds": 4947,
+            "durationSeconds": 5062,
             "languageConfirmed": true,
             "defaultAudioLanguage": "en"
           }
         },
         {
           "orderIndex": 2,
-          "youtubeVideoId": "knln8-Ni9OA",
-          "title": "Session 16: Closure on Intrinsic Value",
-          "durationSeconds": 4612,
+          "youtubeVideoId": "C7kjzrjWCzY",
+          "title": "Equity Risk Premium in DCF Model | Real Examples Like an Investment Banker",
+          "durationSeconds": 1009,
           "youtubeStatus": "active",
           "metadata": {
-            "score": 37,
-            "title": "Session 16: Closure on Intrinsic Value",
-            "videoId": "knln8-Ni9OA",
+            "score": 59,
+            "title": "Equity Risk Premium in DCF Model | Real Examples Like an Investment Banker",
+            "covers": [
+              1
+            ],
+            "videoId": "C7kjzrjWCzY",
             "captions": false,
-            "coverage": 0.125,
+            "coverage": 0.25,
             "evidence": {
-              "tier": 0,
-              "spine": 4,
-              "coverage": 5.625,
-              "duration": 9,
+              "coverage": 11.25,
+              "duration": 12,
               "language": 10,
-              "freshness": 8.56187287217131,
+              "freshness": 9.399534942058331,
               "credibility": 0,
-              "educational": 0
+              "educational": 16
             },
             "language": "English",
             "available": true,
-            "channelId": "UCLvnJL8htRR1T9cbSccaoVw",
-            "discovery": {
-              "provider": "playlist",
-              "playlistId": "PLUkh9m2BorqkgpNyRpP-NL3BS4yvFabXk"
-            },
+            "channelId": "UCnvmEYaefuTIX16cJSQHTKw",
             "estimated": true,
-            "thumbnail": "https://i.ytimg.com/vi/knln8-Ni9OA/hqdefault.jpg",
+            "rationale": "Covers: Equity risk premium & country risk premium.",
+            "thumbnail": "https://i.ytimg.com/vi/C7kjzrjWCzY/hqdefault.jpg",
             "embeddable": true,
-            "verifiedAt": "2026-12-22T05:25:59.913Z",
+            "verifiedAt": "2026-12-22T15:54:53.322Z",
             "description": "",
-            "publishedAt": "2025-03-31T21:29:12Z",
-            "channelTitle": "Aswath Damodaran",
+            "publishedAt": "2026-04-03T11:30:10Z",
+            "channelTitle": "Richa Motwani",
             "privacyStatus": "public",
             "matchedBullets": [
-              5
+              1,
+              3
             ],
             "defaultLanguage": "en",
-            "durationSeconds": 4612,
+            "durationSeconds": 1009,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-IN"
+          }
+        },
+        {
+          "orderIndex": 3,
+          "youtubeVideoId": "YrmsIMOU4Qk",
+          "title": "Beta in Valuation: The Complete Analyst’s Guide | Regression & Bottom-Up Beta",
+          "durationSeconds": 1846,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 49,
+            "title": "Beta in Valuation: The Complete Analyst’s Guide | Regression & Bottom-Up Beta",
+            "covers": [
+              2
+            ],
+            "videoId": "YrmsIMOU4Qk",
+            "captions": false,
+            "coverage": 0.25,
+            "evidence": {
+              "coverage": 11.25,
+              "duration": 12,
+              "language": 10,
+              "freshness": 9.351576235861831,
+              "credibility": 0,
+              "educational": 6
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCnvmEYaefuTIX16cJSQHTKw",
+            "estimated": true,
+            "rationale": "Covers: Beta estimation: comparables, unlevering & relevering.",
+            "thumbnail": "https://i.ytimg.com/vi/YrmsIMOU4Qk/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:53.323Z",
+            "description": "",
+            "publishedAt": "2026-03-13T11:00:56Z",
+            "channelTitle": "Richa Motwani",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              2,
+              3
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 1846,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-IN"
+          }
+        },
+        {
+          "orderIndex": 4,
+          "youtubeVideoId": "DhIRFx_O0w0",
+          "title": "Capital Asset Pricing Model Done Easy (CAPM)",
+          "durationSeconds": 1071,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Capital Asset Pricing Model Done Easy (CAPM)",
+            "covers": [
+              3
+            ],
+            "videoId": "DhIRFx_O0w0",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCoCToADdJRd3u-ACz4e_iCw",
+            "rationale": "Covers: Cost of equity using CAPM for DSE-listed companies.",
+            "thumbnail": "https://i.ytimg.com/vi/DhIRFx_O0w0/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:53.323Z",
+            "description": "",
+            "publishedAt": "2020-11-09T01:00:02Z",
+            "channelTitle": "Spencer Pao",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 1071,
             "languageConfirmed": true,
             "defaultAudioLanguage": "en"
           }
+        },
+        {
+          "orderIndex": 5,
+          "youtubeVideoId": "Qlxi6sV_teI",
+          "title": "WACC in DCF Modelling | Every Interview Question Explained",
+          "durationSeconds": 708,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 46,
+            "title": "WACC in DCF Modelling | Every Interview Question Explained",
+            "covers": [
+              4,
+              5
+            ],
+            "videoId": "Qlxi6sV_teI",
+            "captions": false,
+            "coverage": 0.25,
+            "evidence": {
+              "coverage": 11.25,
+              "duration": 9,
+              "language": 10,
+              "freshness": 9.3356519946595,
+              "credibility": 0,
+              "educational": 6
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCnvmEYaefuTIX16cJSQHTKw",
+            "estimated": true,
+            "rationale": "Covers: Cost of debt, interest rates & tax shield in Bangladesh; Capital structure weights: book vs market value.",
+            "thumbnail": "https://i.ytimg.com/vi/Qlxi6sV_teI/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:53.323Z",
+            "description": "",
+            "publishedAt": "2026-03-06T11:30:19Z",
+            "channelTitle": "Richa Motwani",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              4,
+              5
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 708,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-IN"
+          }
         }
       ],
-      "fallbackSuggestions": [
-        {
-          "youtubeVideoId": "nQ9OFaatyPA",
-          "title": "Session 8: Expected returns and Costs of Equity",
-          "durationSeconds": 4833,
-          "language": "English"
-        }
-      ]
+      "fallbackSuggestions": []
     },
     {
       "itemKey": "m02-i03-class-07-dse-comparable-companies-market-multiples",
@@ -1337,15 +2295,16 @@
       "itemOrder": 3,
       "title": "Class 07: DSE Comparable Companies & Market Multiples",
       "sourcing": {
-        "reason": "Metadata estimate. Confirm teaching quality and coverage.",
+        "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
         "status": "selected",
         "backups": [],
         "coverage": {
           "total": 8,
-          "matched": 1
+          "matched": 7
         },
         "searched": 9,
-        "checkedAt": "2026-12-22T05:26:00.837Z",
+        "checkedAt": "2026-12-22T15:54:53.336Z",
+        "rationale": "5 parts cover 7 of 8 outline points.",
         "waterfall": "10e70d0fb2d196cb35dadcd20ee1e8f90e6cd600a2c72649833146ab27b53d02",
         "candidates": [
           {
@@ -1395,48 +2354,174 @@
       "videos": [
         {
           "orderIndex": 1,
-          "youtubeVideoId": "zAwv6RrOnpA",
-          "title": "Comparable Company Analysis: Trading Multiples Valuation",
-          "durationSeconds": 723,
+          "youtubeVideoId": "UBbHXzTWBFA",
+          "title": "How to Select Comparable Companies for valuation (investment banking way)",
+          "durationSeconds": 366,
           "youtubeStatus": "active",
           "metadata": {
-            "focus": true,
-            "score": 55,
-            "title": "Comparable Company Analysis: Trading Multiples Valuation",
-            "videoId": "zAwv6RrOnpA",
+            "score": 0,
+            "title": "How to Select Comparable Companies for valuation (investment banking way)",
+            "covers": [
+              0
+            ],
+            "videoId": "UBbHXzTWBFA",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCmWSDQIMJ85lSoKcUV3L42w",
+            "rationale": "Covers: Selecting DSE peer sets by sector & business model.",
+            "thumbnail": "https://i.ytimg.com/vi/UBbHXzTWBFA/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:53.323Z",
+            "description": "",
+            "publishedAt": "2022-10-12T13:51:27Z",
+            "channelTitle": "WallStreet Guru",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 366,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 2,
+          "youtubeVideoId": "muu0lpWns-0",
+          "title": "Session 18: Deconstructing Multiples",
+          "durationSeconds": 5467,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 32,
+            "title": "Session 18: Deconstructing Multiples",
+            "covers": [
+              1,
+              5
+            ],
+            "videoId": "muu0lpWns-0",
             "captions": false,
             "coverage": 0.125,
             "evidence": {
-              "tier": 0,
-              "spine": 14,
               "coverage": 5.625,
               "duration": 9,
               "language": 10,
-              "freshness": 9.946175542711318,
+              "freshness": 6.91742360699166,
               "credibility": 0,
-              "educational": 6
+              "educational": 0
             },
             "language": "English",
             "available": true,
-            "channelId": "UCi0YemeDZF5ddQwmglx7Anw",
-            "discovery": {
-              "spine": "module",
-              "provider": "playlist",
-              "playlistId": "PLcUn4qz_kK0c"
-            },
+            "channelId": "UCLvnJL8htRR1T9cbSccaoVw",
             "estimated": true,
-            "thumbnail": "https://i.ytimg.com/vi/zAwv6RrOnpA/hqdefault.jpg",
+            "rationale": "Covers: EV/EBITDA, EV/EBIT, P/E, P/B & EV/Sales multiples; Growth, margin & risk adjustments.",
+            "thumbnail": "https://i.ytimg.com/vi/muu0lpWns-0/hqdefault.jpg",
             "embeddable": true,
-            "verifiedAt": "2026-12-22T05:25:59.913Z",
+            "verifiedAt": "2026-12-22T15:54:53.323Z",
             "description": "",
-            "publishedAt": "2026-11-28T15:14:36Z",
-            "channelTitle": "Big4Careers",
+            "publishedAt": "2023-04-11T13:40:38Z",
+            "channelTitle": "Aswath Damodaran",
             "privacyStatus": "public",
             "matchedBullets": [
               1
             ],
             "defaultLanguage": "en",
-            "durationSeconds": 723,
+            "durationSeconds": 5467,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 3,
+          "youtubeVideoId": "8UfmkYAat5A",
+          "title": "Chapter 11: Roller Coaster Investing - Cyclical & Commodity firms",
+          "durationSeconds": 945,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Chapter 11: Roller Coaster Investing - Cyclical & Commodity firms",
+            "covers": [
+              2
+            ],
+            "videoId": "8UfmkYAat5A",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCLvnJL8htRR1T9cbSccaoVw",
+            "rationale": "Covers: Normalizing earnings, EBITDA & one-off items.",
+            "thumbnail": "https://i.ytimg.com/vi/8UfmkYAat5A/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:53.322Z",
+            "description": "",
+            "publishedAt": "2024-03-22T20:00:59Z",
+            "channelTitle": "Aswath Damodaran",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 945,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 4,
+          "youtubeVideoId": "KKQJ1jLzlXM",
+          "title": "How to Use the Accounting Equation to Calculate Enterprise Value and Equity Value",
+          "durationSeconds": 606,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "How to Use the Accounting Equation to Calculate Enterprise Value and Equity Value",
+            "covers": [
+              3
+            ],
+            "videoId": "KKQJ1jLzlXM",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCg6Br8dd29xMV57ji-TroFQ",
+            "rationale": "Covers: Enterprise value bridges: debt, cash, minorities & leases.",
+            "thumbnail": "https://i.ytimg.com/vi/KKQJ1jLzlXM/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:53.323Z",
+            "description": "",
+            "publishedAt": "2025-07-18T17:39:07Z",
+            "channelTitle": "The Gen Z Analyst",
+            "privacyStatus": "public",
+            "defaultLanguage": "en-GB",
+            "durationSeconds": 606,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 5,
+          "youtubeVideoId": "vWI47OLrhIQ",
+          "title": "Comparable Company Analysis (Comps) | Financial Modeling and Valuation Analysis Full Course",
+          "durationSeconds": 3244,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Comparable Company Analysis (Comps) | Financial Modeling and Valuation Analysis Full Course",
+            "covers": [
+              4,
+              6
+            ],
+            "videoId": "vWI47OLrhIQ",
+            "captions": true,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCg6Br8dd29xMV57ji-TroFQ",
+            "rationale": "Covers: Spreadsheet comps tables & ranking logic; Applying multiples to target financials.",
+            "thumbnail": "https://i.ytimg.com/vi/vWI47OLrhIQ/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:53.323Z",
+            "description": "",
+            "publishedAt": "2025-02-14T09:32:20Z",
+            "channelTitle": "The Gen Z Analyst",
+            "privacyStatus": "public",
+            "defaultLanguage": "en-GB",
+            "durationSeconds": 3244,
             "languageConfirmed": true,
             "defaultAudioLanguage": "en-US"
           }
@@ -1450,15 +2535,16 @@
       "itemOrder": 4,
       "title": "Class 08: Football Field Valuation & Investment Memo Deck",
       "sourcing": {
-        "reason": "Metadata estimate. Confirm teaching quality and coverage.",
+        "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
         "status": "selected",
         "backups": [],
         "coverage": {
           "total": 8,
-          "matched": 2
+          "matched": 5
         },
         "searched": 8,
-        "checkedAt": "2026-12-22T05:26:00.847Z",
+        "checkedAt": "2026-12-22T15:54:53.337Z",
+        "rationale": "4 parts cover 5 of 8 outline points.",
         "waterfall": "1442bffd29265ff3e32ad0db727926993efaceba481c636e4a677ce0d973b711",
         "candidates": [
           {
@@ -1508,24 +2594,138 @@
       "videos": [
         {
           "orderIndex": 1,
-          "youtubeVideoId": "-d1ecnSkrZw",
-          "title": "Precedent Transaction Analysis: M&A Valuation Explained",
-          "durationSeconds": 673,
+          "youtubeVideoId": "0ttwqlmt4eo",
+          "title": "Precedent Transactions Analysis (Past M&As) | Financial Modeling and Valuation Analysis Course",
+          "durationSeconds": 1424,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Precedent Transactions Analysis (Past M&As) | Financial Modeling and Valuation Analysis Course",
+            "covers": [
+              0
+            ],
+            "videoId": "0ttwqlmt4eo",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCg6Br8dd29xMV57ji-TroFQ",
+            "rationale": "Covers: Triangulating DCF, comps & precedent transactions.",
+            "thumbnail": "https://i.ytimg.com/vi/0ttwqlmt4eo/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:53.322Z",
+            "description": "",
+            "publishedAt": "2025-02-15T07:59:28Z",
+            "channelTitle": "The Gen Z Analyst",
+            "privacyStatus": "public",
+            "defaultLanguage": "en-GB",
+            "durationSeconds": 1424,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-US"
+          }
+        },
+        {
+          "orderIndex": 2,
+          "youtubeVideoId": "o3KtjjJsB1w",
+          "title": "Build the Football Field Chart | Company Valuation Summary | Financial Modeling Full Course 2025",
+          "durationSeconds": 1893,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 56,
+            "title": "Build the Football Field Chart | Company Valuation Summary | Financial Modeling Full Course 2025",
+            "covers": [
+              0,
+              1
+            ],
+            "videoId": "o3KtjjJsB1w",
+            "captions": true,
+            "coverage": 0.25,
+            "evidence": {
+              "coverage": 11.25,
+              "duration": 12,
+              "language": 10,
+              "freshness": 8.520846158109826,
+              "credibility": 0,
+              "educational": 14
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCg6Br8dd29xMV57ji-TroFQ",
+            "estimated": true,
+            "rationale": "Covers: Triangulating DCF, comps & precedent transactions; Building a football field valuation chart.",
+            "thumbnail": "https://i.ytimg.com/vi/o3KtjjJsB1w/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:53.323Z",
+            "description": "",
+            "publishedAt": "2025-03-14T08:23:59Z",
+            "channelTitle": "The Gen Z Analyst",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              0,
+              1
+            ],
+            "defaultLanguage": "en-GB",
+            "durationSeconds": 1893,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 3,
+          "youtubeVideoId": "y1RtXyMpNxs",
+          "title": "How to Write an Equity Research Report That Gets Shortlisted | Complete Buy-Side Approach",
+          "durationSeconds": 2220,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "How to Write an Equity Research Report That Gets Shortlisted | Complete Buy-Side Approach",
+            "covers": [
+              3
+            ],
+            "videoId": "y1RtXyMpNxs",
+            "captions": false,
+            "coverage": 0,
+            "language": "Hindi",
+            "available": true,
+            "channelId": "UC8m09HhYCeML0GEYX5amGqg",
+            "rationale": "Covers: Investment thesis, catalysts & key risks.",
+            "thumbnail": "https://i.ytimg.com/vi/y1RtXyMpNxs/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:53.323Z",
+            "description": "",
+            "publishedAt": "2026-01-17T16:30:06Z",
+            "channelTitle": "PW Skills - Finance",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 2220,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "hi"
+          }
+        },
+        {
+          "orderIndex": 4,
+          "youtubeVideoId": "-UY9s_kwQ2Q",
+          "title": "Valuation Reports, Sensitivity Analysis & Review Process",
+          "durationSeconds": 758,
           "youtubeStatus": "active",
           "metadata": {
             "focus": true,
-            "score": 48,
-            "title": "Precedent Transaction Analysis: M&A Valuation Explained",
-            "videoId": "-d1ecnSkrZw",
+            "score": 55,
+            "title": "Valuation Reports, Sensitivity Analysis & Review Process",
+            "covers": [
+              4,
+              7
+            ],
+            "videoId": "-UY9s_kwQ2Q",
             "captions": false,
-            "coverage": 0.25,
+            "coverage": 0.125,
             "evidence": {
               "tier": 0,
-              "spine": 2,
-              "coverage": 11.25,
+              "spine": 14,
+              "coverage": 5.625,
               "duration": 9,
               "language": 10,
-              "freshness": 9.946175463279843,
+              "freshness": 9.946175470304036,
               "credibility": 0,
               "educational": 6
             },
@@ -1538,7 +2738,7 @@
               "playlistId": "PLcUn4qz_kK0c"
             },
             "estimated": true,
-            "thumbnail": "https://i.ytimg.com/vi/-d1ecnSkrZw/hqdefault.jpg",
+            "thumbnail": "https://i.ytimg.com/vi/-UY9s_kwQ2Q/hqdefault.jpg",
             "embeddable": true,
             "verifiedAt": "2026-12-22T05:25:59.912Z",
             "description": "",
@@ -1546,11 +2746,10 @@
             "channelTitle": "Big4Careers",
             "privacyStatus": "public",
             "matchedBullets": [
-              0,
               2
             ],
             "defaultLanguage": "en",
-            "durationSeconds": 673,
+            "durationSeconds": 758,
             "languageConfirmed": true,
             "defaultAudioLanguage": "en-US"
           }
@@ -1564,15 +2763,16 @@
       "itemOrder": 1,
       "title": "Class 09: FP&A Planning, Budgeting & Variance Analysis",
       "sourcing": {
-        "reason": "Metadata estimate. Confirm teaching quality and coverage.",
+        "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
         "status": "selected",
         "backups": [],
         "coverage": {
           "total": 8,
-          "matched": 1
+          "matched": 8
         },
         "searched": 24,
-        "checkedAt": "2026-12-22T05:26:01.089Z",
+        "checkedAt": "2026-12-22T15:54:53.338Z",
+        "rationale": "5 parts cover 8 of 8 outline points.",
         "waterfall": "044c22ec148a7dffb1173af0fa422f2547e6ad3c4825db244b96af73333abd1a",
         "candidates": [
           {
@@ -1621,6 +2821,55 @@
       "videos": [
         {
           "orderIndex": 1,
+          "youtubeVideoId": "-HWRjTTXshw",
+          "title": "Financial Planning & Analysis (FP&A) | Budgeting Basics | CA, MBA Finance, IB, FM, B.Com",
+          "durationSeconds": 5525,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 57,
+            "title": "Financial Planning & Analysis (FP&A) | Budgeting Basics | CA, MBA Finance, IB, FM, B.Com",
+            "covers": [
+              0,
+              1,
+              5
+            ],
+            "videoId": "-HWRjTTXshw",
+            "captions": false,
+            "coverage": 0.5,
+            "evidence": {
+              "coverage": 22.5,
+              "duration": 9,
+              "language": 10,
+              "freshness": 9.30317933617153,
+              "credibility": 0,
+              "educational": 6
+            },
+            "language": "Hindi",
+            "available": true,
+            "channelId": "UC8m09HhYCeML0GEYX5amGqg",
+            "estimated": true,
+            "rationale": "Covers: Annual operating plan & budget calendar; Driver-based revenue and cost budgeting; Rolling forecasts & reforecasting cadence.",
+            "thumbnail": "https://i.ytimg.com/vi/-HWRjTTXshw/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:53.322Z",
+            "description": "",
+            "publishedAt": "2026-02-20T05:55:08Z",
+            "channelTitle": "PW Skills - Finance",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              0,
+              1,
+              2,
+              4
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 5525,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "hi"
+          }
+        },
+        {
+          "orderIndex": 2,
           "youtubeVideoId": "gGZpPduFHcE",
           "title": "Headcount Planning, Forecasting & Budgeting in Excel (Free Template)",
           "durationSeconds": 746,
@@ -1629,6 +2878,9 @@
             "focus": true,
             "score": 54,
             "title": "Headcount Planning, Forecasting & Budgeting in Excel (Free Template)",
+            "covers": [
+              2
+            ],
             "videoId": "gGZpPduFHcE",
             "captions": false,
             "coverage": 0.125,
@@ -1666,6 +2918,128 @@
             "languageConfirmed": true,
             "defaultAudioLanguage": "en-US"
           }
+        },
+        {
+          "orderIndex": 3,
+          "youtubeVideoId": "CNx1Xu3DWVY",
+          "title": "The Complete Sales and Profit Variance Analysis Course (Price, Volume, Mix impact on Profitability)",
+          "durationSeconds": 2357,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 42,
+            "title": "The Complete Sales and Profit Variance Analysis Course (Price, Volume, Mix impact on Profitability)",
+            "covers": [
+              3
+            ],
+            "videoId": "CNx1Xu3DWVY",
+            "captions": false,
+            "coverage": 0.125,
+            "evidence": {
+              "coverage": 5.625,
+              "duration": 12,
+              "language": 10,
+              "freshness": 4.2445158393435065,
+              "credibility": 0,
+              "educational": 10
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UC7rg-IpTVtKCFcjOtOMGqag",
+            "estimated": true,
+            "rationale": "Covers: Monthly variance analysis: price, volume & mix.",
+            "thumbnail": "https://i.ytimg.com/vi/CNx1Xu3DWVY/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:53.323Z",
+            "description": "",
+            "publishedAt": "2020-01-26T00:49:33Z",
+            "channelTitle": "Learn Accounting Finance",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              3
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 2357,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 4,
+          "youtubeVideoId": "DofWQDUeEpg",
+          "title": "Variance Analysis (vs budget and prior year)",
+          "durationSeconds": 1327,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 38,
+            "title": "Variance Analysis (vs budget and prior year)",
+            "covers": [
+              4,
+              7
+            ],
+            "videoId": "DofWQDUeEpg",
+            "captions": false,
+            "coverage": 0.25,
+            "evidence": {
+              "coverage": 11.25,
+              "duration": 12,
+              "language": 10,
+              "freshness": 4.6587086962147515,
+              "credibility": 0,
+              "educational": 0
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UC7rg-IpTVtKCFcjOtOMGqag",
+            "estimated": true,
+            "rationale": "Covers: Budget vs actual & forecast vs actual bridges; Variance commentary & action-oriented reporting.",
+            "thumbnail": "https://i.ytimg.com/vi/DofWQDUeEpg/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:53.323Z",
+            "description": "",
+            "publishedAt": "2020-07-25T13:48:12Z",
+            "channelTitle": "Learn Accounting Finance",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              3,
+              4
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 1327,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 5,
+          "youtubeVideoId": "dt3KsqsOpic",
+          "title": "Build a BEAUTIFUL KPI dashboard",
+          "durationSeconds": 860,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Build a BEAUTIFUL KPI dashboard",
+            "covers": [
+              6
+            ],
+            "videoId": "dt3KsqsOpic",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCBffqsVHelP0F_GDTuuuWoQ",
+            "rationale": "Covers: KPI dashboards for management reporting.",
+            "thumbnail": "https://i.ytimg.com/vi/dt3KsqsOpic/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:53.323Z",
+            "description": "",
+            "publishedAt": "2024-04-05T15:07:20Z",
+            "channelTitle": "Josh Aharonoff (Your CFO Guy)",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 860,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-US"
+          }
         }
       ],
       "fallbackSuggestions": []
@@ -1676,15 +3050,16 @@
       "itemOrder": 2,
       "title": "Class 10: Capex Feasibility & Project Financial Evaluation",
       "sourcing": {
-        "reason": "Metadata estimate. Confirm teaching quality and coverage.",
+        "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
         "status": "selected",
         "backups": [],
         "coverage": {
           "total": 8,
-          "matched": 4
+          "matched": 6
         },
         "searched": 26,
-        "checkedAt": "2026-12-22T09:08:32.816Z",
+        "checkedAt": "2026-12-22T15:54:53.340Z",
+        "rationale": "5 parts cover 6 of 8 outline points.",
         "waterfall": "2b998b3dee6c98f6da3c5db23aee45c57eef3b43b1d7b3fb8abb43a59e04d23a",
         "candidates": [
           {
@@ -1777,99 +3152,199 @@
       "videos": [
         {
           "orderIndex": 1,
-          "youtubeVideoId": "CncUmN65lDs",
-          "title": "Session 12: Incremental, time-weighted Cash Flow Returns",
-          "durationSeconds": 4865,
+          "youtubeVideoId": "U6I4gecc6Ho",
+          "title": "📈 Capital Budgeting & NPV: Evaluating Cash Flows Explained — Finance Course",
+          "durationSeconds": 1099,
           "youtubeStatus": "active",
           "metadata": {
-            "focus": true,
-            "score": 58,
-            "title": "Session 12: Incremental, time-weighted Cash Flow Returns",
-            "videoId": "CncUmN65lDs",
+            "score": 53,
+            "title": "📈 Capital Budgeting & NPV: Evaluating Cash Flows Explained — Finance Course",
+            "covers": [
+              0,
+              2,
+              3
+            ],
+            "videoId": "U6I4gecc6Ho",
             "captions": false,
-            "coverage": 0.375,
+            "coverage": 0.125,
             "evidence": {
-              "tier": 0,
-              "spine": 14,
-              "coverage": 16.875,
-              "duration": 9,
+              "coverage": 5.625,
+              "duration": 12,
               "language": 10,
-              "freshness": 8.513182303100784,
+              "freshness": 9.415744719206572,
               "credibility": 0,
-              "educational": 0
+              "educational": 16
             },
             "language": "English",
             "available": true,
-            "channelId": "UCLvnJL8htRR1T9cbSccaoVw",
-            "discovery": {
-              "spine": "course",
-              "provider": "playlist",
-              "playlistId": "PLUkh9m2Borqn549nqiEOyFRIvqs4_P3d0"
-            },
+            "channelId": "UCOYjmNfEFcUPDgihxwSSReA",
             "estimated": true,
-            "thumbnail": "https://i.ytimg.com/vi/CncUmN65lDs/hqdefault.jpg",
+            "rationale": "Covers: Capex business case & cash flow forecasting; Incremental cash flows & sunk-cost discipline; Tax, depreciation & terminal salvage value.",
+            "thumbnail": "https://i.ytimg.com/vi/U6I4gecc6Ho/hqdefault.jpg",
             "embeddable": true,
-            "verifiedAt": "2026-12-22T09:08:31.840Z",
+            "verifiedAt": "2026-12-22T15:54:53.323Z",
             "description": "",
-            "publishedAt": "2025-03-10T17:00:35Z",
-            "channelTitle": "Aswath Damodaran",
+            "publishedAt": "2026-04-10T14:01:00Z",
+            "channelTitle": "Farhat Lectures | CPA, CMA, EA & Accounting",
             "privacyStatus": "public",
             "matchedBullets": [
-              0,
-              2,
-              5
+              3
             ],
             "defaultLanguage": "en",
-            "durationSeconds": 4865,
+            "durationSeconds": 1099,
             "languageConfirmed": true,
             "defaultAudioLanguage": "en"
           }
         },
         {
           "orderIndex": 2,
-          "youtubeVideoId": "pz2hF0_ygm4",
-          "title": "Session 15: Celsius Case Analysis, Real Options and Investment Post-mortems",
-          "durationSeconds": 4925,
+          "youtubeVideoId": "f2ClmnrD0JY",
+          "title": "Understand NPV & IRR the Right Way | NPV Rule, and Why IRR Rule fails?",
+          "durationSeconds": 1179,
           "youtubeStatus": "active",
           "metadata": {
-            "focus": true,
-            "score": 53,
-            "title": "Session 15: Celsius Case Analysis, Real Options and Investment Post-mortems",
-            "videoId": "pz2hF0_ygm4",
+            "score": 43,
+            "title": "Understand NPV & IRR the Right Way | NPV Rule, and Why IRR Rule fails?",
+            "covers": [
+              1
+            ],
+            "videoId": "f2ClmnrD0JY",
+            "captions": false,
+            "coverage": 0.125,
+            "evidence": {
+              "coverage": 5.625,
+              "duration": 12,
+              "language": 10,
+              "freshness": 9.089389578131206,
+              "credibility": 0,
+              "educational": 6
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCnvmEYaefuTIX16cJSQHTKw",
+            "estimated": true,
+            "rationale": "Covers: NPV, IRR, payback & profitability index.",
+            "thumbnail": "https://i.ytimg.com/vi/f2ClmnrD0JY/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:53.323Z",
+            "description": "",
+            "publishedAt": "2025-11-18T13:01:18Z",
+            "channelTitle": "Richa Motwani",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              5
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 1179,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-IN"
+          }
+        },
+        {
+          "orderIndex": 3,
+          "youtubeVideoId": "X5rDnUgLMPI",
+          "title": "Investment Appraisals: Payback Period & Accounting Rate of Return (ARR) | FM",
+          "durationSeconds": 3492,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Investment Appraisals: Payback Period & Accounting Rate of Return (ARR) | FM",
+            "covers": [
+              1
+            ],
+            "videoId": "X5rDnUgLMPI",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCg6Br8dd29xMV57ji-TroFQ",
+            "rationale": "Covers: NPV, IRR, payback & profitability index.",
+            "thumbnail": "https://i.ytimg.com/vi/X5rDnUgLMPI/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:53.323Z",
+            "description": "",
+            "publishedAt": "2024-11-26T02:25:49Z",
+            "channelTitle": "The Gen Z Analyst",
+            "privacyStatus": "public",
+            "defaultLanguage": "en-GB",
+            "durationSeconds": 3492,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 4,
+          "youtubeVideoId": "-I4MNPpVMx8",
+          "title": "Corporate Finance Explained | Lease vs  Buy: How Smart Companies Optimize Asset Ownership",
+          "durationSeconds": 1409,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 43,
+            "title": "Corporate Finance Explained | Lease vs  Buy: How Smart Companies Optimize Asset Ownership",
+            "covers": [
+              4
+            ],
+            "videoId": "-I4MNPpVMx8",
             "captions": false,
             "coverage": 0.25,
             "evidence": {
-              "tier": 0,
-              "spine": 14,
               "coverage": 11.25,
-              "duration": 9,
+              "duration": 12,
               "language": 10,
-              "freshness": 8.534122477971497,
+              "freshness": 9.50973774040696,
               "credibility": 0,
               "educational": 0
             },
             "language": "English",
             "available": true,
-            "channelId": "UCLvnJL8htRR1T9cbSccaoVw",
-            "discovery": {
-              "spine": "course",
-              "provider": "playlist",
-              "playlistId": "PLUkh9m2Borqn549nqiEOyFRIvqs4_P3d0"
-            },
+            "channelId": "UCGtbVv_ACgV7difdVZ92NMw",
             "estimated": true,
-            "thumbnail": "https://i.ytimg.com/vi/pz2hF0_ygm4/hqdefault.jpg",
+            "rationale": "Covers: Financing vs operating lease evaluation.",
+            "thumbnail": "https://i.ytimg.com/vi/-I4MNPpVMx8/hqdefault.jpg",
             "embeddable": true,
-            "verifiedAt": "2026-12-22T09:08:31.842Z",
+            "verifiedAt": "2026-12-22T15:54:53.322Z",
             "description": "",
-            "publishedAt": "2025-03-19T21:17:01Z",
-            "channelTitle": "Aswath Damodaran",
+            "publishedAt": "2026-05-21T18:44:53Z",
+            "channelTitle": "Corporate Finance Institute",
             "privacyStatus": "public",
             "matchedBullets": [
-              5,
-              7
+              3,
+              4
             ],
             "defaultLanguage": "en",
-            "durationSeconds": 4925,
+            "durationSeconds": 1409,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 5,
+          "youtubeVideoId": "rFgIyuJLeKU",
+          "title": "Session 16: Options in Projects and Project Post-mortems",
+          "durationSeconds": 2785,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Session 16: Options in Projects and Project Post-mortems",
+            "covers": [
+              7
+            ],
+            "videoId": "rFgIyuJLeKU",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCLvnJL8htRR1T9cbSccaoVw",
+            "rationale": "Covers: Post-investment review & capex tracking.",
+            "thumbnail": "https://i.ytimg.com/vi/rFgIyuJLeKU/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:53.323Z",
+            "description": "",
+            "publishedAt": "2024-04-02T01:05:17Z",
+            "channelTitle": "Aswath Damodaran",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 2785,
             "languageConfirmed": true,
             "defaultAudioLanguage": "en"
           }
@@ -1883,12 +3358,16 @@
       "itemOrder": 3,
       "title": "Class 11: Annual Budget Consolidation & Management Reporting",
       "sourcing": {
-        "reason": "Chosen in topic review. Confirm teaching quality and coverage.",
+        "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
         "status": "selected",
         "backups": [],
+        "coverage": {
+          "total": 8,
+          "matched": 7
+        },
         "searched": 241,
-        "checkedAt": "2026-12-22T12:40:16.109Z",
-        "rationale": "A budget model for 10 business units, then building department budgets.",
+        "checkedAt": "2026-12-22T15:54:53.341Z",
+        "rationale": "5 parts cover 7 of 8 outline points.",
         "waterfall": "5fec76881e477ccef84b33c7141d6be79c2bb7d35af06bcf07b9d938cdc35b36",
         "candidates": [
           {
@@ -2097,6 +3576,38 @@
       "videos": [
         {
           "orderIndex": 1,
+          "youtubeVideoId": "FGAH31ysHI0",
+          "title": "Departmental Budgeting Masterclass (Learn What CFOs Know)",
+          "durationSeconds": 762,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Departmental Budgeting Masterclass (Learn What CFOs Know)",
+            "covers": [
+              0
+            ],
+            "videoId": "FGAH31ysHI0",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCBffqsVHelP0F_GDTuuuWoQ",
+            "rationale": "A budget model for 10 business units, then building department budgets.",
+            "thumbnail": "https://i.ytimg.com/vi/FGAH31ysHI0/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T12:40:15.966Z",
+            "description": "",
+            "publishedAt": "2026-10-28T14:00:04Z",
+            "channelTitle": "Josh Aharonoff (Your CFO Guy)",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 762,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-US"
+          }
+        },
+        {
+          "orderIndex": 2,
           "youtubeVideoId": "BFoYRfKrFLo",
           "title": "3-Statement Budget Model in Excel: 10 BUs + Executive Dashboard",
           "durationSeconds": 1439,
@@ -2104,6 +3615,10 @@
           "metadata": {
             "score": 49,
             "title": "3-Statement Budget Model in Excel: 10 BUs + Executive Dashboard",
+            "covers": [
+              1,
+              2
+            ],
             "videoId": "BFoYRfKrFLo",
             "captions": false,
             "coverage": 0.375,
@@ -2139,32 +3654,117 @@
           }
         },
         {
-          "orderIndex": 2,
-          "youtubeVideoId": "FGAH31ysHI0",
-          "title": "Departmental Budgeting Masterclass (Learn What CFOs Know)",
-          "durationSeconds": 762,
+          "orderIndex": 3,
+          "youtubeVideoId": "ivzaQ5FgVyk",
+          "title": "Financial Planning & Analysis (FP&A) | Forecasting & Scenario Analysis | CA, MBA Finance, IB, FM",
+          "durationSeconds": 3655,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 49,
+            "title": "Financial Planning & Analysis (FP&A) | Forecasting & Scenario Analysis | CA, MBA Finance, IB, FM",
+            "covers": [
+              3
+            ],
+            "videoId": "ivzaQ5FgVyk",
+            "captions": false,
+            "coverage": 0.25,
+            "evidence": {
+              "tier": 0,
+              "spine": 0,
+              "coverage": 11.25,
+              "duration": 12,
+              "language": 10,
+              "freshness": 9.313229946272848,
+              "credibility": 0,
+              "educational": 6
+            },
+            "language": "Hindi",
+            "available": true,
+            "channelId": "UC8m09HhYCeML0GEYX5amGqg",
+            "discovery": {
+              "provider": "local"
+            },
+            "estimated": true,
+            "thumbnail": "https://i.ytimg.com/vi/ivzaQ5FgVyk/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T05:26:12.518Z",
+            "description": "",
+            "publishedAt": "2026-02-24T05:09:55Z",
+            "channelTitle": "PW Skills - Finance",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              0,
+              1
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 3655,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "hi"
+          }
+        },
+        {
+          "orderIndex": 4,
+          "youtubeVideoId": "ZKil2_b5yEg",
+          "title": "Financial Planning & Analysis) FP&A | Management Reporting & Data Visualization | CA, MBA Finance",
+          "durationSeconds": 4099,
           "youtubeStatus": "active",
           "metadata": {
             "score": 0,
-            "title": "Departmental Budgeting Masterclass (Learn What CFOs Know)",
-            "videoId": "FGAH31ysHI0",
+            "title": "Financial Planning & Analysis) FP&A | Management Reporting & Data Visualization | CA, MBA Finance",
+            "covers": [
+              4,
+              7
+            ],
+            "videoId": "ZKil2_b5yEg",
+            "captions": false,
+            "coverage": 0,
+            "language": "Hindi",
+            "available": true,
+            "channelId": "UC8m09HhYCeML0GEYX5amGqg",
+            "rationale": "Covers: Board pack & management commentary structure; Presenting numbers clearly to decision-makers.",
+            "thumbnail": "https://i.ytimg.com/vi/ZKil2_b5yEg/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:53.323Z",
+            "description": "",
+            "publishedAt": "2026-03-03T05:10:08Z",
+            "channelTitle": "PW Skills - Finance",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 4099,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "hi"
+          }
+        },
+        {
+          "orderIndex": 5,
+          "youtubeVideoId": "A5KxZhuwhv4",
+          "title": "Clean Up and Combine P&L Statements from Multiple Excel Files || Power Query Case Study",
+          "durationSeconds": 1211,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Clean Up and Combine P&L Statements from Multiple Excel Files || Power Query Case Study",
+            "covers": [
+              6
+            ],
+            "videoId": "A5KxZhuwhv4",
             "captions": false,
             "coverage": 0,
             "language": "English",
             "available": true,
-            "channelId": "UCBffqsVHelP0F_GDTuuuWoQ",
-            "rationale": "A budget model for 10 business units, then building department budgets.",
-            "thumbnail": "https://i.ytimg.com/vi/FGAH31ysHI0/hqdefault.jpg",
+            "channelId": "UCQ_R6vwEXkFAlw0X4P-znbw",
+            "rationale": "Covers: Excel consolidation techniques & template governance.",
+            "thumbnail": "https://i.ytimg.com/vi/A5KxZhuwhv4/hqdefault.jpg",
             "embeddable": true,
-            "verifiedAt": "2026-12-22T12:40:15.966Z",
+            "verifiedAt": "2026-12-22T15:54:53.322Z",
             "description": "",
-            "publishedAt": "2026-10-28T14:00:04Z",
-            "channelTitle": "Josh Aharonoff (Your CFO Guy)",
+            "publishedAt": "2023-07-22T12:30:05Z",
+            "channelTitle": "Goodly",
             "privacyStatus": "public",
             "defaultLanguage": "en",
-            "durationSeconds": 762,
+            "durationSeconds": 1211,
             "languageConfirmed": true,
-            "defaultAudioLanguage": "en-US"
+            "defaultAudioLanguage": "en-GB"
           }
         }
       ],
@@ -2176,7 +3776,7 @@
       "itemOrder": 4,
       "title": "Class 12: FP&A Annual Cycle & Capstone",
       "sourcing": {
-        "reason": "Metadata estimate. Confirm teaching quality and coverage.",
+        "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
         "status": "selected",
         "backups": [
           {
@@ -2224,10 +3824,11 @@
         ],
         "coverage": {
           "total": 8,
-          "matched": 4
+          "matched": 7
         },
         "searched": 240,
-        "checkedAt": "2026-12-22T05:26:12.599Z",
+        "checkedAt": "2026-12-22T15:54:53.342Z",
+        "rationale": "6 parts cover 7 of 8 outline points.",
         "waterfall": "1cd2f6fba66ab59ec6e88028ef5c6356df79db0089e996117103d8a61d835882",
         "candidates": [
           {
@@ -2436,105 +4037,249 @@
       "videos": [
         {
           "orderIndex": 1,
-          "youtubeVideoId": "ivzaQ5FgVyk",
-          "title": "Financial Planning & Analysis (FP&A) | Forecasting & Scenario Analysis | CA, MBA Finance, IB, FM",
-          "durationSeconds": 3655,
+          "youtubeVideoId": "2UV5XGf6na4",
+          "title": "FP&A Made Simple: Annual Budgets, Cadence, & Calls Explained | GrowthLab Financial",
+          "durationSeconds": 508,
           "youtubeStatus": "active",
           "metadata": {
-            "score": 49,
-            "title": "Financial Planning & Analysis (FP&A) | Forecasting & Scenario Analysis | CA, MBA Finance, IB, FM",
-            "videoId": "ivzaQ5FgVyk",
-            "captions": false,
-            "coverage": 0.25,
-            "evidence": {
-              "tier": 0,
-              "spine": 0,
-              "coverage": 11.25,
-              "duration": 12,
-              "language": 10,
-              "freshness": 9.313229946272848,
-              "credibility": 0,
-              "educational": 6
-            },
-            "language": "Hindi",
-            "available": true,
-            "channelId": "UC8m09HhYCeML0GEYX5amGqg",
-            "discovery": {
-              "provider": "local"
-            },
-            "estimated": true,
-            "thumbnail": "https://i.ytimg.com/vi/ivzaQ5FgVyk/hqdefault.jpg",
-            "embeddable": true,
-            "verifiedAt": "2026-12-22T05:26:12.518Z",
-            "description": "",
-            "publishedAt": "2026-02-24T05:09:55Z",
-            "channelTitle": "PW Skills - Finance",
-            "privacyStatus": "public",
-            "matchedBullets": [
+            "score": 40,
+            "title": "FP&A Made Simple: Annual Budgets, Cadence, & Calls Explained | GrowthLab Financial",
+            "covers": [
               0,
               1
             ],
+            "videoId": "2UV5XGf6na4",
+            "captions": false,
+            "coverage": 0.125,
+            "evidence": {
+              "coverage": 5.625,
+              "duration": 9,
+              "language": 10,
+              "freshness": 8.932358519527256,
+              "credibility": 0,
+              "educational": 6
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCCmQ-QPTsHeDz9VeouXPy5Q",
+            "estimated": true,
+            "rationale": "Covers: End-to-end FP&A annual cycle walkthrough; Budget-to-actual close & management review.",
+            "thumbnail": "https://i.ytimg.com/vi/2UV5XGf6na4/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:53.322Z",
+            "description": "",
+            "publishedAt": "2025-09-10T17:10:50Z",
+            "channelTitle": "GrowthLab Financial",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              1
+            ],
             "defaultLanguage": "en",
-            "durationSeconds": 3655,
+            "durationSeconds": 508,
             "languageConfirmed": true,
-            "defaultAudioLanguage": "hi"
+            "defaultAudioLanguage": "en"
           }
         },
         {
           "orderIndex": 2,
-          "youtubeVideoId": "kRkQ0chdecQ",
-          "title": "Financial Planning & Analysis (FP&A) | Introduction | CA, MBA Finance, IB, FM, B.Com",
-          "durationSeconds": 4386,
+          "youtubeVideoId": "uC8--5BPXzY",
+          "title": "Financial Modeling in Excel: 3-Statement Models, FP&A & AI",
+          "durationSeconds": 2288,
           "youtubeStatus": "active",
           "metadata": {
             "score": 49,
-            "title": "Financial Planning & Analysis (FP&A) | Introduction | CA, MBA Finance, IB, FM, B.Com",
-            "videoId": "kRkQ0chdecQ",
+            "title": "Financial Modeling in Excel: 3-Statement Models, FP&A & AI",
+            "covers": [
+              2
+            ],
+            "videoId": "uC8--5BPXzY",
             "captions": false,
             "coverage": 0.25,
             "evidence": {
-              "tier": 0,
-              "spine": 0,
               "coverage": 11.25,
               "duration": 12,
               "language": 10,
-              "freshness": 9.281259227201478,
+              "freshness": 9.998167627317455,
               "credibility": 0,
               "educational": 6
             },
-            "language": "Hindi",
+            "language": "English",
             "available": true,
-            "channelId": "UC8m09HhYCeML0GEYX5amGqg",
-            "discovery": {
-              "provider": "web"
-            },
+            "channelId": "UCGtbVv_ACgV7difdVZ92NMw",
             "estimated": true,
-            "thumbnail": "https://i.ytimg.com/vi/kRkQ0chdecQ/hqdefault.jpg",
+            "rationale": "Covers: Capstone scope, assumptions & model architecture.",
+            "thumbnail": "https://i.ytimg.com/vi/uC8--5BPXzY/hqdefault.jpg",
             "embeddable": true,
-            "verifiedAt": "2026-12-22T05:26:06.880Z",
+            "verifiedAt": "2026-12-22T15:54:53.323Z",
             "description": "",
-            "publishedAt": "2026-02-10T04:51:32Z",
-            "channelTitle": "PW Skills - Finance",
+            "publishedAt": "2026-12-21T20:38:23Z",
+            "channelTitle": "Corporate Finance Institute",
             "privacyStatus": "public",
             "matchedBullets": [
-              4,
+              1,
+              3
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 2288,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 3,
+          "youtubeVideoId": "rHnQ3HQi2D4",
+          "title": "Build a Professional Looking DCF Model In Excel | Includes a 3 Statement Model",
+          "durationSeconds": 1603,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Build a Professional Looking DCF Model In Excel | Includes a 3 Statement Model",
+            "covers": [
+              3
+            ],
+            "videoId": "rHnQ3HQi2D4",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCg6Br8dd29xMV57ji-TroFQ",
+            "rationale": "Covers: Integrating 3-statement, DCF & FP&A outputs.",
+            "thumbnail": "https://i.ytimg.com/vi/rHnQ3HQi2D4/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:53.323Z",
+            "description": "",
+            "publishedAt": "2024-04-02T00:28:15Z",
+            "channelTitle": "The Gen Z Analyst",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 1603,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 4,
+          "youtubeVideoId": "lHk6MdGAfw8",
+          "title": "Create an Excel Dashboard to Easily Track Budget and Actuals with Variances",
+          "durationSeconds": 1343,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Create an Excel Dashboard to Easily Track Budget and Actuals with Variances",
+            "covers": [
+              4
+            ],
+            "videoId": "lHk6MdGAfw8",
+            "captions": true,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCJtUOos_MwJa_Ewii-R3cJA",
+            "rationale": "Covers: Building an executive summary dashboard.",
+            "thumbnail": "https://i.ytimg.com/vi/lHk6MdGAfw8/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:53.323Z",
+            "description": "",
+            "publishedAt": "2023-11-30T10:00:45Z",
+            "channelTitle": "Leila Gharani",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 1343,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 5,
+          "youtubeVideoId": "mU6mgCWASbU",
+          "title": "The Ultimate Checklist For Amazing Financial Models",
+          "durationSeconds": 1137,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 48,
+            "title": "The Ultimate Checklist For Amazing Financial Models",
+            "covers": [
+              5
+            ],
+            "videoId": "mU6mgCWASbU",
+            "captions": false,
+            "coverage": 0.25,
+            "evidence": {
+              "coverage": 11.25,
+              "duration": 12,
+              "language": 10,
+              "freshness": 8.288377671781124,
+              "credibility": 0,
+              "educational": 6
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UC187oCa9Tfs9meqA7OVhEgw",
+            "estimated": true,
+            "rationale": "Covers: Quality assurance & model audit checklist.",
+            "thumbnail": "https://i.ytimg.com/vi/mU6mgCWASbU/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:53.323Z",
+            "description": "",
+            "publishedAt": "2024-12-02T11:01:02Z",
+            "channelTitle": "Mike Dion | AI For Finance",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              5,
+              7
+            ],
+            "defaultLanguage": "en-US",
+            "durationSeconds": 1137,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-US"
+          }
+        },
+        {
+          "orderIndex": 6,
+          "youtubeVideoId": "2bxc79nAknk",
+          "title": "When I learned FP&A everything about my career changed!",
+          "durationSeconds": 612,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 39,
+            "title": "When I learned FP&A everything about my career changed!",
+            "covers": [
+              7
+            ],
+            "videoId": "2bxc79nAknk",
+            "captions": false,
+            "coverage": 0.125,
+            "evidence": {
+              "coverage": 5.625,
+              "duration": 9,
+              "language": 10,
+              "freshness": 8.467024442553722,
+              "credibility": 0,
+              "educational": 6
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCBffqsVHelP0F_GDTuuuWoQ",
+            "estimated": true,
+            "rationale": "Covers: Career pathways in corporate finance & FP&A.",
+            "thumbnail": "https://i.ytimg.com/vi/2bxc79nAknk/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:53.322Z",
+            "description": "",
+            "publishedAt": "2025-02-18T18:14:18Z",
+            "channelTitle": "Josh Aharonoff (Your CFO Guy)",
+            "privacyStatus": "public",
+            "matchedBullets": [
               7
             ],
             "defaultLanguage": "en",
-            "durationSeconds": 4386,
+            "durationSeconds": 612,
             "languageConfirmed": true,
-            "defaultAudioLanguage": "hi"
+            "defaultAudioLanguage": "en-US"
           }
         }
       ],
-      "fallbackSuggestions": [
-        {
-          "youtubeVideoId": "jyvXDD-gCco",
-          "title": "Testing ChatGPT for Accounting: Can It Do a Real Month End Close?",
-          "durationSeconds": 600,
-          "language": "English"
-        }
-      ]
+      "fallbackSuggestions": []
     }
   ]
 }

@@ -7,15 +7,16 @@
       "itemOrder": 1,
       "title": "Class 01: Swiss Grid Systems & Modular Layouts",
       "sourcing": {
-        "reason": "Metadata estimate. Confirm teaching quality and coverage.",
+        "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
         "status": "selected",
         "backups": [],
         "coverage": {
           "total": 6,
-          "matched": 3
+          "matched": 6
         },
         "searched": 177,
-        "checkedAt": "2026-12-22T05:08:52.160Z",
+        "checkedAt": "2026-12-22T15:54:55.970Z",
+        "rationale": "5 parts cover 6 of 6 outline points.",
         "waterfall": "1f16d297dc3fae5d639d213606a8730719cff380e2e43aea8c6e0df8d9bbf56e",
         "candidates": [
           {
@@ -149,6 +150,10 @@
           "metadata": {
             "score": 32,
             "title": "Learn EVERY Graphic Design Grid In 8 Minutes!",
+            "covers": [
+              0,
+              1
+            ],
             "videoId": "gUzkRue28VI",
             "captions": true,
             "coverage": 0.3333333333333333,
@@ -189,6 +194,83 @@
         },
         {
           "orderIndex": 2,
+          "youtubeVideoId": "QcT9a8gcG74",
+          "title": "The ONLY Grid System Video You’ll Ever Need As A Designer",
+          "durationSeconds": 765,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 54,
+            "title": "The ONLY Grid System Video You’ll Ever Need As A Designer",
+            "covers": [
+              2
+            ],
+            "videoId": "QcT9a8gcG74",
+            "captions": true,
+            "coverage": 0.3333333333333333,
+            "evidence": {
+              "coverage": 15,
+              "duration": 9,
+              "language": 10,
+              "freshness": 9.892395467098257,
+              "credibility": 0,
+              "educational": 10
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCoeJKtPJLoIBqWq4o8TDLpA",
+            "estimated": true,
+            "rationale": "Covers: Margins and gutters.",
+            "thumbnail": "https://i.ytimg.com/vi/QcT9a8gcG74/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:55.967Z",
+            "description": "",
+            "publishedAt": "2026-11-05T12:00:07Z",
+            "channelTitle": "Satori Graphics",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              0,
+              2
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 765,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-GB"
+          }
+        },
+        {
+          "orderIndex": 3,
+          "youtubeVideoId": "a4Pj9MAPtuo",
+          "title": "The ONLY Typography Video Graphic Designers Need To See!",
+          "durationSeconds": 674,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "The ONLY Typography Video Graphic Designers Need To See!",
+            "covers": [
+              3
+            ],
+            "videoId": "a4Pj9MAPtuo",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCoeJKtPJLoIBqWq4o8TDLpA",
+            "rationale": "Covers: Typographic hierarchy.",
+            "thumbnail": "https://i.ytimg.com/vi/a4Pj9MAPtuo/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:55.967Z",
+            "description": "",
+            "publishedAt": "2023-12-05T10:00:02Z",
+            "channelTitle": "Satori Graphics",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 674,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-GB"
+          }
+        },
+        {
+          "orderIndex": 4,
           "youtubeVideoId": "eiV7E_LVlxs",
           "title": "PERFECT LAYOUT DESIGN Step by Step *With Examples*",
           "durationSeconds": 430,
@@ -196,6 +278,9 @@
           "metadata": {
             "score": 57,
             "title": "PERFECT LAYOUT DESIGN Step by Step *With Examples*",
+            "covers": [
+              4
+            ],
             "videoId": "eiV7E_LVlxs",
             "captions": false,
             "coverage": 0.16666666666666666,
@@ -232,6 +317,38 @@
             "languageConfirmed": true,
             "defaultAudioLanguage": "en-GB"
           }
+        },
+        {
+          "orderIndex": 5,
+          "youtubeVideoId": "FDFD2-poyGw",
+          "title": "Graphic Design Principles Master-Class! (Ep 1 White Space)",
+          "durationSeconds": 615,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Graphic Design Principles Master-Class! (Ep 1 White Space)",
+            "covers": [
+              5
+            ],
+            "videoId": "FDFD2-poyGw",
+            "captions": true,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCoeJKtPJLoIBqWq4o8TDLpA",
+            "rationale": "Covers: Negative space.",
+            "thumbnail": "https://i.ytimg.com/vi/FDFD2-poyGw/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:55.967Z",
+            "description": "",
+            "publishedAt": "2025-07-15T10:02:14Z",
+            "channelTitle": "Satori Graphics",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 615,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-GB"
+          }
         }
       ],
       "fallbackSuggestions": []
@@ -242,12 +359,16 @@
       "itemOrder": 1,
       "title": "Class 02: Islamic Geometric Patterns & Girih Construction",
       "sourcing": {
-        "reason": "Chosen in topic review. Confirm teaching quality and coverage.",
+        "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
         "status": "selected",
         "backups": [],
+        "coverage": {
+          "total": 6,
+          "matched": 6
+        },
         "searched": 212,
-        "checkedAt": "2026-12-22T12:40:16.064Z",
-        "rationale": "An 8-fold rosette by hand and on screen, then girih patterns.",
+        "checkedAt": "2026-12-22T15:54:55.971Z",
+        "rationale": "6 parts cover 6 of 6 outline points.",
         "waterfall": "8ee7fbd67dbb8fe4eaf2858a3375c4ba21847a8902b0a9a3648f4082f1db71f4",
         "candidates": [],
         "reviewPass": "fece2b6632e50497870255a522ee4051ccba3dc864e548ecd22235ce3cfc4f0b"
@@ -255,6 +376,38 @@
       "videos": [
         {
           "orderIndex": 1,
+          "youtubeVideoId": "TyQpUQBo12o",
+          "title": "A Step-by-Step Construction🌟",
+          "durationSeconds": 678,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "A Step-by-Step Construction🌟",
+            "covers": [
+              0
+            ],
+            "videoId": "TyQpUQBo12o",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UC2CntKC6guHp6oE6X7aGWXg",
+            "rationale": "Covers: Compass and straightedge construction.",
+            "thumbnail": "https://i.ytimg.com/vi/TyQpUQBo12o/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:55.967Z",
+            "description": "",
+            "publishedAt": "2025-12-20T18:30:50Z",
+            "channelTitle": "احسن",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 678,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-US"
+          }
+        },
+        {
+          "orderIndex": 2,
           "youtubeVideoId": "k7M1cCeZpaQ",
           "title": "8-fold Islamic Geometric Rosette for Beginners | Step-by-Step Tutorial",
           "durationSeconds": 780,
@@ -262,6 +415,9 @@
           "metadata": {
             "score": 0,
             "title": "8-fold Islamic Geometric Rosette for Beginners | Step-by-Step Tutorial",
+            "covers": [
+              1
+            ],
             "videoId": "k7M1cCeZpaQ",
             "captions": false,
             "coverage": 0,
@@ -283,7 +439,7 @@
           }
         },
         {
-          "orderIndex": 2,
+          "orderIndex": 3,
           "youtubeVideoId": "Y9v08DiYSpw",
           "title": "Construction of Beauty: Geometric Patterns in Islamic Art",
           "durationSeconds": 600,
@@ -291,6 +447,9 @@
           "metadata": {
             "score": 0,
             "title": "Construction of Beauty: Geometric Patterns in Islamic Art",
+            "covers": [
+              2
+            ],
             "videoId": "Y9v08DiYSpw",
             "captions": false,
             "coverage": 0,
@@ -310,6 +469,114 @@
             "languageConfirmed": true,
             "defaultAudioLanguage": "en"
           }
+        },
+        {
+          "orderIndex": 4,
+          "youtubeVideoId": "-NM8KLKjgBQ",
+          "title": "How do math and art come together in Islamic geometric patterns?",
+          "durationSeconds": 921,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 42,
+            "title": "How do math and art come together in Islamic geometric patterns?",
+            "covers": [
+              3
+            ],
+            "videoId": "-NM8KLKjgBQ",
+            "captions": true,
+            "coverage": 0.16666666666666666,
+            "evidence": {
+              "coverage": 7.5,
+              "duration": 12,
+              "language": 10,
+              "freshness": 8.257557345642043,
+              "credibility": 0,
+              "educational": 4
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCkddb0DpvVkAQN7qGK8LTbg",
+            "estimated": true,
+            "rationale": "Covers: Tessellation rhythm.",
+            "thumbnail": "https://i.ytimg.com/vi/-NM8KLKjgBQ/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:55.966Z",
+            "description": "",
+            "publishedAt": "2024-11-18T22:48:46Z",
+            "channelTitle": "Montgomery College",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              0
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 921,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-US"
+          }
+        },
+        {
+          "orderIndex": 5,
+          "youtubeVideoId": "jlDiYeg1z3A",
+          "title": "How I Make Seamless Repeat Patterns for Print Products",
+          "durationSeconds": 589,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "How I Make Seamless Repeat Patterns for Print Products",
+            "covers": [
+              4
+            ],
+            "videoId": "jlDiYeg1z3A",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCGbxOeCBuGSsKvt4g9lEv3A",
+            "rationale": "Covers: Scale and repetition.",
+            "thumbnail": "https://i.ytimg.com/vi/jlDiYeg1z3A/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:55.967Z",
+            "description": "",
+            "publishedAt": "2021-01-18T16:55:29Z",
+            "channelTitle": "Sea Lemon",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 589,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 6,
+          "youtubeVideoId": "4JtWopeAOWM",
+          "title": "How to Make a Professional Watermark for your Artwork",
+          "durationSeconds": 401,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "How to Make a Professional Watermark for your Artwork",
+            "covers": [
+              5
+            ],
+            "videoId": "4JtWopeAOWM",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCyjyKYPsWA7TpE7lOSIKWSA",
+            "rationale": "Covers: Watermark restraint.",
+            "thumbnail": "https://i.ytimg.com/vi/4JtWopeAOWM/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:55.967Z",
+            "description": "",
+            "publishedAt": "2019-01-10T08:12:31Z",
+            "channelTitle": "Kris DeBruine Studio",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 401,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
         }
       ],
       "fallbackSuggestions": []
@@ -320,12 +587,16 @@
       "itemOrder": 2,
       "title": "Conceptual Deep Dive: From Compass Construction to Digital Tessellation",
       "sourcing": {
-        "reason": "Chosen in topic review. Confirm teaching quality and coverage.",
+        "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
         "status": "selected",
         "backups": [],
+        "coverage": {
+          "total": 5,
+          "matched": 4
+        },
         "searched": 221,
-        "checkedAt": "2026-12-22T12:40:16.064Z",
-        "rationale": "A university talk on computer-based design of these patterns, then drawing one in vector software.",
+        "checkedAt": "2026-12-22T15:54:55.972Z",
+        "rationale": "5 parts cover 4 of 5 outline points.",
         "waterfall": "bc9e54f2aadba22a3e77291205667aab7aff579a4ad500370039160ea6d8db2e",
         "candidates": [
           {
@@ -490,6 +761,114 @@
       "videos": [
         {
           "orderIndex": 1,
+          "youtubeVideoId": "ehHA9mrvG5Y",
+          "title": "Visual Algebra, Lecture 1.4: Infinite symmetry groups",
+          "durationSeconds": 2501,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 55,
+            "title": "Visual Algebra, Lecture 1.4: Infinite symmetry groups",
+            "covers": [
+              0
+            ],
+            "videoId": "ehHA9mrvG5Y",
+            "captions": false,
+            "coverage": 0.2,
+            "evidence": {
+              "coverage": 9,
+              "duration": 12,
+              "language": 10,
+              "freshness": 8.350600833291082,
+              "credibility": 0,
+              "educational": 16
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCH1cV4RtgI_N97M8jepiUzw",
+            "estimated": true,
+            "rationale": "Covers: Symmetry groups.",
+            "thumbnail": "https://i.ytimg.com/vi/ehHA9mrvG5Y/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:55.967Z",
+            "description": "",
+            "publishedAt": "2024-12-29T17:33:21Z",
+            "channelTitle": "Professor Macauley",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              0
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 2501,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 2,
+          "youtubeVideoId": "ILD0Hvf5Xbo",
+          "title": "HOW to Draw Islamic Geometric Patterns ✸  8 Fold Rozette Tiling",
+          "durationSeconds": 1117,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "HOW to Draw Islamic Geometric Patterns ✸  8 Fold Rozette Tiling",
+            "covers": [
+              1
+            ],
+            "videoId": "ILD0Hvf5Xbo",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCUfc5V23Oy_XD99LHYPvp4Q",
+            "rationale": "Covers: Tile adjacencies.",
+            "thumbnail": "https://i.ytimg.com/vi/ILD0Hvf5Xbo/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:55.967Z",
+            "description": "",
+            "publishedAt": "2015-02-10T16:00:01Z",
+            "channelTitle": "Dearing Wang",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 1117,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 3,
+          "youtubeVideoId": "3m88GlLTaRQ",
+          "title": "Draw an Islamic Geometric Pattern in vector graphics software Affinity Designer - Tutorial",
+          "durationSeconds": 2825,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Draw an Islamic Geometric Pattern in vector graphics software Affinity Designer - Tutorial",
+            "covers": [
+              2
+            ],
+            "videoId": "3m88GlLTaRQ",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCs88tSAJWcymmafJimCdulg",
+            "rationale": "A university talk on computer-based design of these patterns, then drawing one in vector software.",
+            "thumbnail": "https://i.ytimg.com/vi/3m88GlLTaRQ/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T12:40:15.965Z",
+            "description": "",
+            "publishedAt": "2023-04-10T07:48:21Z",
+            "channelTitle": "Younus Mogul",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 2825,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-GB"
+          }
+        },
+        {
+          "orderIndex": 4,
           "youtubeVideoId": "FBn6VgoF3fE",
           "title": "Computer based design of Islamic geometric patterns",
           "durationSeconds": 5177,
@@ -497,6 +876,9 @@
           "metadata": {
             "score": 0,
             "title": "Computer based design of Islamic geometric patterns",
+            "covers": [
+              2
+            ],
             "videoId": "FBn6VgoF3fE",
             "captions": true,
             "coverage": 0,
@@ -518,32 +900,35 @@
           }
         },
         {
-          "orderIndex": 2,
-          "youtubeVideoId": "3m88GlLTaRQ",
-          "title": "Draw an Islamic Geometric Pattern in vector graphics software Affinity Designer - Tutorial",
-          "durationSeconds": 2825,
+          "orderIndex": 5,
+          "youtubeVideoId": "jZ_J3ubVvvo",
+          "title": "Architecture and Design: Crafts and Aesthetics of the Islamic World",
+          "durationSeconds": 375,
           "youtubeStatus": "active",
           "metadata": {
             "score": 0,
-            "title": "Draw an Islamic Geometric Pattern in vector graphics software Affinity Designer - Tutorial",
-            "videoId": "3m88GlLTaRQ",
+            "title": "Architecture and Design: Crafts and Aesthetics of the Islamic World",
+            "covers": [
+              4
+            ],
+            "videoId": "jZ_J3ubVvvo",
             "captions": false,
             "coverage": 0,
             "language": "English",
             "available": true,
-            "channelId": "UCs88tSAJWcymmafJimCdulg",
-            "rationale": "A university talk on computer-based design of these patterns, then drawing one in vector software.",
-            "thumbnail": "https://i.ytimg.com/vi/3m88GlLTaRQ/hqdefault.jpg",
+            "channelId": "UC_AvOcWe_LTGGa5PqytrYRw",
+            "rationale": "Covers: Cultural context.",
+            "thumbnail": "https://i.ytimg.com/vi/jZ_J3ubVvvo/hqdefault.jpg",
             "embeddable": true,
-            "verifiedAt": "2026-12-22T12:40:15.965Z",
+            "verifiedAt": "2026-12-22T15:54:55.967Z",
             "description": "",
-            "publishedAt": "2023-04-10T07:48:21Z",
-            "channelTitle": "Younus Mogul",
+            "publishedAt": "2025-12-14T00:51:46Z",
+            "channelTitle": "Noah Aydin",
             "privacyStatus": "public",
             "defaultLanguage": "en",
-            "durationSeconds": 2825,
+            "durationSeconds": 375,
             "languageConfirmed": true,
-            "defaultAudioLanguage": "en-GB"
+            "defaultAudioLanguage": "en"
           }
         }
       ],
@@ -555,7 +940,7 @@
       "itemOrder": 1,
       "title": "Class 03: Color Systems, Typography & Spatial Drawing",
       "sourcing": {
-        "reason": "Metadata estimate. Confirm teaching quality and coverage.",
+        "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
         "status": "selected",
         "backups": [
           {
@@ -645,10 +1030,11 @@
         ],
         "coverage": {
           "total": 6,
-          "matched": 2
+          "matched": 6
         },
         "searched": 175,
-        "checkedAt": "2026-12-22T05:53:13.348Z",
+        "checkedAt": "2026-12-22T15:54:55.973Z",
+        "rationale": "6 parts cover 6 of 6 outline points.",
         "waterfall": "8edf95e3d20a00497df422298faf857556582a5633e740d215b7b62fdc5b6ca8",
         "candidates": [
           {
@@ -860,67 +1246,234 @@
       "videos": [
         {
           "orderIndex": 1,
-          "youtubeVideoId": "YA7rEtK1L60",
-          "title": "What is Zero Point Perspective?!",
-          "durationSeconds": 607,
+          "youtubeVideoId": "SLHv_sEHc9c",
+          "title": "The NEW 2025 Color System That Makes Any Design 'Work'",
+          "durationSeconds": 551,
           "youtubeStatus": "active",
           "metadata": {
-            "focus": true,
-            "score": 57,
-            "title": "What is Zero Point Perspective?!",
-            "videoId": "YA7rEtK1L60",
+            "score": 0,
+            "title": "The NEW 2025 Color System That Makes Any Design 'Work'",
+            "covers": [
+              0
+            ],
+            "videoId": "SLHv_sEHc9c",
             "captions": true,
-            "coverage": 0.3333333333333333,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCoeJKtPJLoIBqWq4o8TDLpA",
+            "rationale": "Covers: Color harmony.",
+            "thumbnail": "https://i.ytimg.com/vi/SLHv_sEHc9c/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:55.967Z",
+            "description": "",
+            "publishedAt": "2025-04-11T10:45:56Z",
+            "channelTitle": "Satori Graphics",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 551,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-GB"
+          }
+        },
+        {
+          "orderIndex": 2,
+          "youtubeVideoId": "2wDngtKN0mQ",
+          "title": "[Part 1] How Color Contrast Actually Works⚡| WCAG Explained from Zero | UI Design",
+          "durationSeconds": 521,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 36,
+            "title": "[Part 1] How Color Contrast Actually Works⚡| WCAG Explained from Zero | UI Design",
+            "covers": [
+              1
+            ],
+            "videoId": "2wDngtKN0mQ",
+            "captions": false,
+            "coverage": 0.16666666666666666,
             "evidence": {
-              "tier": 0,
-              "spine": 4,
-              "coverage": 15,
+              "coverage": 7.5,
               "duration": 9,
               "language": 10,
-              "freshness": 8.50674382354277,
+              "freshness": 9.237640326128519,
+              "credibility": 0,
+              "educational": 0
+            },
+            "language": "Hindi",
+            "available": true,
+            "channelId": "UCB6ix-6Z_NKgYuBccT7N6uQ",
+            "estimated": true,
+            "rationale": "Covers: Contrast and accessibility.",
+            "thumbnail": "https://i.ytimg.com/vi/2wDngtKN0mQ/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:55.966Z",
+            "description": "",
+            "publishedAt": "2026-01-22T12:30:06Z",
+            "channelTitle": "Saurabh Saini",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              1
+            ],
+            "defaultLanguage": "en-IN",
+            "durationSeconds": 521,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "hi"
+          }
+        },
+        {
+          "orderIndex": 3,
+          "youtubeVideoId": "Dptb5xojbJM",
+          "title": "Typography Skills to Instantly Improve Your Graphic Designs (Beginners & Pros)",
+          "durationSeconds": 616,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 45,
+            "title": "Typography Skills to Instantly Improve Your Graphic Designs (Beginners & Pros)",
+            "covers": [
+              2
+            ],
+            "videoId": "Dptb5xojbJM",
+            "captions": true,
+            "coverage": 0.16666666666666666,
+            "evidence": {
+              "coverage": 7.5,
+              "duration": 9,
+              "language": 10,
+              "freshness": 8.30881488735413,
               "credibility": 0,
               "educational": 10
             },
             "language": "English",
             "available": true,
-            "channelId": "UClM2LuQ1q5WEc23462tQzBg",
-            "discovery": {
-              "provider": "playlist",
-              "playlistId": "PLtG4P3lq8RHFoefyASDnGxFtsjxpelkTK"
-            },
+            "channelId": "UCoeJKtPJLoIBqWq4o8TDLpA",
             "estimated": true,
-            "thumbnail": "https://i.ytimg.com/vi/YA7rEtK1L60/hqdefault.jpg",
+            "rationale": "Covers: Editorial typography.",
+            "thumbnail": "https://i.ytimg.com/vi/Dptb5xojbJM/hqdefault.jpg",
             "embeddable": true,
-            "verifiedAt": "2026-12-22T05:52:57.565Z",
+            "verifiedAt": "2026-12-22T15:54:55.967Z",
             "description": "",
-            "publishedAt": "2025-03-07T18:01:36Z",
-            "channelTitle": "Proko",
+            "publishedAt": "2024-12-11T10:00:04Z",
+            "channelTitle": "Satori Graphics",
             "privacyStatus": "public",
             "matchedBullets": [
-              3,
-              4
+              2
             ],
             "defaultLanguage": "en",
-            "durationSeconds": 607,
+            "durationSeconds": 616,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-GB"
+          }
+        },
+        {
+          "orderIndex": 4,
+          "youtubeVideoId": "e4qNGXARk5Y",
+          "title": ":Engineering Graphics: Mastering Orthographic Projections | Mechanical Engineering",
+          "durationSeconds": 895,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 36,
+            "title": ":Engineering Graphics: Mastering Orthographic Projections | Mechanical Engineering",
+            "covers": [
+              3
+            ],
+            "videoId": "e4qNGXARk5Y",
+            "captions": false,
+            "coverage": 0.16666666666666666,
+            "evidence": {
+              "coverage": 7.5,
+              "duration": 9,
+              "language": 10,
+              "freshness": 9.540431465716658,
+              "credibility": 0,
+              "educational": 0
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCLFFWO6vHSSf8-dyt7EiT3Q",
+            "estimated": true,
+            "rationale": "Covers: Orthographic drawing.",
+            "thumbnail": "https://i.ytimg.com/vi/e4qNGXARk5Y/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:55.967Z",
+            "description": "",
+            "publishedAt": "2026-06-04T05:37:20Z",
+            "channelTitle": "Kamaraj College of Engineering & Technology - Auto",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              3
+            ],
+            "defaultLanguage": "en-IN",
+            "durationSeconds": 895,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-IN"
+          }
+        },
+        {
+          "orderIndex": 5,
+          "youtubeVideoId": "B9ECTlgMKFY",
+          "title": "Complex Perspective Starts by Drawing a Cube",
+          "durationSeconds": 741,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Complex Perspective Starts by Drawing a Cube",
+            "covers": [
+              4
+            ],
+            "videoId": "B9ECTlgMKFY",
+            "captions": true,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UClM2LuQ1q5WEc23462tQzBg",
+            "rationale": "Covers: Perspective basics.",
+            "thumbnail": "https://i.ytimg.com/vi/B9ECTlgMKFY/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:55.967Z",
+            "description": "",
+            "publishedAt": "2026-05-21T16:01:54Z",
+            "channelTitle": "Proko",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 741,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 6,
+          "youtubeVideoId": "yBsLhbeCPqg",
+          "title": "Light, Value, and Color with Marco Bucci",
+          "durationSeconds": 6216,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Light, Value, and Color with Marco Bucci",
+            "covers": [
+              5
+            ],
+            "videoId": "yBsLhbeCPqg",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UClM2LuQ1q5WEc23462tQzBg",
+            "rationale": "Covers: Material and light cues.",
+            "thumbnail": "https://i.ytimg.com/vi/yBsLhbeCPqg/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:55.967Z",
+            "description": "",
+            "publishedAt": "2025-11-11T21:15:32Z",
+            "channelTitle": "Proko",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 6216,
             "languageConfirmed": true,
             "defaultAudioLanguage": "en"
           }
         }
       ],
-      "fallbackSuggestions": [
-        {
-          "youtubeVideoId": "0zpWR187Raw",
-          "title": "Solving Perspective Problems with the Picture Plane",
-          "durationSeconds": 619,
-          "language": "English"
-        },
-        {
-          "youtubeVideoId": "-KZzUSWG4fo",
-          "title": "How to Make Your Drawings Look 3D",
-          "durationSeconds": 375,
-          "language": "English"
-        }
-      ]
+      "fallbackSuggestions": []
     }
   ]
 }

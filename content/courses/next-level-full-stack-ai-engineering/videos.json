@@ -7,15 +7,16 @@
       "itemOrder": 1,
       "title": "Class 01: TypeScript Architecture & Async Patterns",
       "sourcing": {
-        "reason": "Metadata estimate. Confirm teaching quality and coverage.",
+        "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
         "status": "selected",
         "backups": [],
         "coverage": {
           "total": 6,
-          "matched": 3
+          "matched": 6
         },
         "searched": 428,
-        "checkedAt": "2026-12-22T05:26:17.795Z",
+        "checkedAt": "2026-12-22T15:55:01.123Z",
+        "rationale": "6 parts cover 6 of 6 outline points.",
         "waterfall": "20f03a537195f42140417f1e829bc1608a8ec72bc677ea7fa43264cf50b3753f",
         "candidates": [
           {
@@ -217,93 +218,232 @@
       "videos": [
         {
           "orderIndex": 1,
-          "youtubeVideoId": "BwuLxPH8IDs",
-          "title": "TypeScript Course for Beginners - Learn TypeScript from Scratch!",
-          "durationSeconds": 11800,
+          "youtubeVideoId": "35cESnxXH6o",
+          "title": "Strict TypeScript Isn't Enough Anymore",
+          "durationSeconds": 1285,
           "youtubeStatus": "active",
           "metadata": {
-            "score": 57,
-            "title": "TypeScript Course for Beginners - Learn TypeScript from Scratch!",
-            "videoId": "BwuLxPH8IDs",
+            "score": 45,
+            "title": "Strict TypeScript Isn't Enough Anymore",
+            "covers": [
+              0
+            ],
+            "videoId": "35cESnxXH6o",
             "captions": false,
             "coverage": 0.16666666666666666,
             "evidence": {
-              "tier": 12,
-              "spine": 0,
               "coverage": 7.5,
-              "duration": 7,
+              "duration": 12,
               "language": 10,
-              "freshness": 4.235546672962033,
+              "freshness": 9.377188904284019,
               "credibility": 0,
-              "educational": 16
+              "educational": 6
             },
             "language": "English",
             "available": true,
-            "channelId": "UCSJbGtTlrDami-tDGPUV9-w",
-            "discovery": {
-              "provider": "roadmap"
-            },
+            "channelId": "UCFbNIlppjAuEX4znoulh0Cw",
             "estimated": true,
-            "thumbnail": "https://i.ytimg.com/vi/BwuLxPH8IDs/hqdefault.jpg",
+            "rationale": "Covers: Strict TypeScript modeling.",
+            "thumbnail": "https://i.ytimg.com/vi/35cESnxXH6o/hqdefault.jpg",
             "embeddable": true,
-            "verifiedAt": "2026-12-22T05:26:16.440Z",
+            "verifiedAt": "2026-12-22T15:55:01.118Z",
             "description": "",
-            "publishedAt": "2020-01-21T16:00:03Z",
-            "channelTitle": "Academind",
+            "publishedAt": "2026-03-24T16:26:33Z",
+            "channelTitle": "Web Dev Simplified",
             "privacyStatus": "public",
             "matchedBullets": [
               0
             ],
             "defaultLanguage": "en",
-            "durationSeconds": 11800,
+            "durationSeconds": 1285,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-US"
+          }
+        },
+        {
+          "orderIndex": 2,
+          "youtubeVideoId": "de723Def_8U",
+          "title": "TypeScript Discriminated Unions Explained | Model Safe API States",
+          "durationSeconds": 846,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "TypeScript Discriminated Unions Explained | Model Safe API States",
+            "covers": [
+              0,
+              3
+            ],
+            "videoId": "de723Def_8U",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCCvGokEGyKbgAnqX8jRPAPA",
+            "rationale": "Covers: Strict TypeScript modeling; Error handling.",
+            "thumbnail": "https://i.ytimg.com/vi/de723Def_8U/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:55:01.119Z",
+            "description": "",
+            "publishedAt": "2026-08-14T12:30:20Z",
+            "channelTitle": "Programming Line",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 846,
             "languageConfirmed": true,
             "defaultAudioLanguage": "en"
           }
         },
         {
-          "orderIndex": 2,
-          "youtubeVideoId": "N4PP-vwxCuw",
-          "title": "Fix async/await in JavaScript and TypeScript with Charles Lowell",
-          "durationSeconds": 5132,
+          "orderIndex": 3,
+          "youtubeVideoId": "JF_IJnkIAPw",
+          "title": "How Ports and Adapters aka Hexagonal Architecture Can Benefit Your Node.js Application?",
+          "durationSeconds": 744,
           "youtubeStatus": "active",
           "metadata": {
-            "score": 52,
-            "title": "Fix async/await in JavaScript and TypeScript with Charles Lowell",
-            "videoId": "N4PP-vwxCuw",
+            "score": 0,
+            "title": "How Ports and Adapters aka Hexagonal Architecture Can Benefit Your Node.js Application?",
+            "covers": [
+              1
+            ],
+            "videoId": "JF_IJnkIAPw",
             "captions": true,
-            "coverage": 0.3333333333333333,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCj4TZsX6L2uXj132CiV9tKw",
+            "rationale": "Covers: Module boundaries.",
+            "thumbnail": "https://i.ytimg.com/vi/JF_IJnkIAPw/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:55:01.118Z",
+            "description": "",
+            "publishedAt": "2025-03-17T11:00:33Z",
+            "channelTitle": "Alex Rusin",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 744,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-US"
+          }
+        },
+        {
+          "orderIndex": 4,
+          "youtubeVideoId": "ya_fBrn9FUI",
+          "title": "Things You Must Know about JavaScript Promise APIs - Explained With Examples",
+          "durationSeconds": 1697,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Things You Must Know about JavaScript Promise APIs - Explained With Examples",
+            "covers": [
+              2
+            ],
+            "videoId": "ya_fBrn9FUI",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCaYr5yxgOyk599Mnb3TGh-g",
+            "rationale": "Covers: Async concurrency.",
+            "thumbnail": "https://i.ytimg.com/vi/ya_fBrn9FUI/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:55:01.119Z",
+            "description": "",
+            "publishedAt": "2023-09-20T12:16:50Z",
+            "channelTitle": "tapaScript by Tapas Adhikary",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 1697,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-IN"
+          }
+        },
+        {
+          "orderIndex": 5,
+          "youtubeVideoId": "Q1euMQFI35I",
+          "title": "Try Catch Error Handling With TypeScript",
+          "durationSeconds": 533,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 40,
+            "title": "Try Catch Error Handling With TypeScript",
+            "covers": [
+              3
+            ],
+            "videoId": "Q1euMQFI35I",
+            "captions": false,
+            "coverage": 0.16666666666666666,
             "evidence": {
-              "tier": 0,
-              "spine": 0,
-              "coverage": 15,
+              "coverage": 7.5,
               "duration": 9,
               "language": 10,
-              "freshness": 7.707122114693977,
+              "freshness": 7.134522504800746,
               "credibility": 0,
-              "educational": 10
+              "educational": 6
             },
             "language": "English",
             "available": true,
-            "channelId": "UCnty0z0pNRDgnuoirYXnC5A",
-            "discovery": {
-              "provider": "web"
-            },
+            "channelId": "UCf6AGqO98eGk11nfazociVQ",
             "estimated": true,
-            "thumbnail": "https://i.ytimg.com/vi/N4PP-vwxCuw/hqdefault.jpg",
+            "rationale": "Covers: Error handling.",
+            "thumbnail": "https://i.ytimg.com/vi/Q1euMQFI35I/hqdefault.jpg",
             "embeddable": true,
-            "verifiedAt": "2026-12-22T05:26:17.727Z",
+            "verifiedAt": "2026-12-22T15:55:01.118Z",
             "description": "",
-            "publishedAt": "2024-03-22T06:11:50Z",
-            "channelTitle": "CodeTV",
+            "publishedAt": "2023-07-15T17:23:10Z",
+            "channelTitle": "ByteGrad",
             "privacyStatus": "public",
             "matchedBullets": [
-              2,
               3
             ],
-            "defaultLanguage": "en",
-            "durationSeconds": 5132,
+            "defaultLanguage": "en-US",
+            "durationSeconds": 533,
             "languageConfirmed": true,
             "defaultAudioLanguage": "en-US"
+          }
+        },
+        {
+          "orderIndex": 6,
+          "youtubeVideoId": "lCYsxuLB4g4",
+          "title": "Node.js in Production 2026: Chapter 9 – Config, Pino Logging, Health Checks, Docker & Compose",
+          "durationSeconds": 1201,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 45,
+            "title": "Node.js in Production 2026: Chapter 9 – Config, Pino Logging, Health Checks, Docker & Compose",
+            "covers": [
+              4,
+              5
+            ],
+            "videoId": "lCYsxuLB4g4",
+            "captions": false,
+            "coverage": 0.16666666666666666,
+            "evidence": {
+              "coverage": 7.5,
+              "duration": 12,
+              "language": 10,
+              "freshness": 9.98566657680453,
+              "credibility": 0,
+              "educational": 6
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UC5qmrS7OII3s5cV3aJtWkxA",
+            "estimated": true,
+            "rationale": "Covers: Configuration validation; Structured logging.",
+            "thumbnail": "https://i.ytimg.com/vi/lCYsxuLB4g4/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:55:01.119Z",
+            "description": "",
+            "publishedAt": "2026-12-16T09:08:27Z",
+            "channelTitle": "Learn with Anadeemus",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              5
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 1201,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
           }
         }
       ],
@@ -315,12 +455,16 @@
       "itemOrder": 2,
       "title": "Conceptual Deep Dive: Designing Typed Service Boundaries",
       "sourcing": {
-        "reason": "Chosen in topic review. Confirm teaching quality and coverage.",
+        "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
         "status": "selected",
         "backups": [],
+        "coverage": {
+          "total": 5,
+          "matched": 5
+        },
         "searched": 435,
-        "checkedAt": "2026-12-22T12:40:16.110Z",
-        "rationale": "Shared types and validation between services, then ports and adapters.",
+        "checkedAt": "2026-12-22T15:55:01.124Z",
+        "rationale": "5 parts cover 5 of 5 outline points.",
         "waterfall": "84c63dd814029f0649814dd91992764a3a01a81084843330064d0de2c8a2731e",
         "candidates": [
           {
@@ -485,6 +629,38 @@
       "videos": [
         {
           "orderIndex": 1,
+          "youtubeVideoId": "92eWCQrcsvQ",
+          "title": "The HEXAGONAL Architecture Explained | Ports and Adapters Pattern",
+          "durationSeconds": 685,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "The HEXAGONAL Architecture Explained | Ports and Adapters Pattern",
+            "covers": [
+              0
+            ],
+            "videoId": "92eWCQrcsvQ",
+            "captions": true,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCcoA1vDhcM7oEQsxGK0JgTA",
+            "rationale": "Shared types and validation between services, then ports and adapters.",
+            "thumbnail": "https://i.ytimg.com/vi/92eWCQrcsvQ/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T12:40:15.966Z",
+            "description": "",
+            "publishedAt": "2024-02-21T11:00:06Z",
+            "channelTitle": "Marco Lenzo",
+            "privacyStatus": "public",
+            "defaultLanguage": "en-US",
+            "durationSeconds": 685,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 2,
           "youtubeVideoId": "hp8V5kyCSgU",
           "title": "TypeScript in React & Node: Why It's NOT Enough?",
           "durationSeconds": 1745,
@@ -492,6 +668,9 @@
           "metadata": {
             "score": 0,
             "title": "TypeScript in React & Node: Why It's NOT Enough?",
+            "covers": [
+              1
+            ],
             "videoId": "hp8V5kyCSgU",
             "captions": false,
             "coverage": 0,
@@ -513,30 +692,97 @@
           }
         },
         {
-          "orderIndex": 2,
-          "youtubeVideoId": "92eWCQrcsvQ",
-          "title": "The HEXAGONAL Architecture Explained | Ports and Adapters Pattern",
-          "durationSeconds": 685,
+          "orderIndex": 3,
+          "youtubeVideoId": "EUYnERcOGpA",
+          "title": "The ABSOLUTE BEST Way to Handle Errors in EXPRESS JS",
+          "durationSeconds": 948,
           "youtubeStatus": "active",
           "metadata": {
             "score": 0,
-            "title": "The HEXAGONAL Architecture Explained | Ports and Adapters Pattern",
-            "videoId": "92eWCQrcsvQ",
+            "title": "The ABSOLUTE BEST Way to Handle Errors in EXPRESS JS",
+            "covers": [
+              2
+            ],
+            "videoId": "EUYnERcOGpA",
+            "captions": true,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCj4TZsX6L2uXj132CiV9tKw",
+            "rationale": "Covers: Error shapes.",
+            "thumbnail": "https://i.ytimg.com/vi/EUYnERcOGpA/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:55:01.118Z",
+            "description": "",
+            "publishedAt": "2024-11-04T12:00:15Z",
+            "channelTitle": "Alex Rusin",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 948,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-US"
+          }
+        },
+        {
+          "orderIndex": 4,
+          "youtubeVideoId": "SitKouWX3FU",
+          "title": "Inversion of Control: The hidden SECRET to Clean Architecture",
+          "durationSeconds": 422,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Inversion of Control: The hidden SECRET to Clean Architecture",
+            "covers": [
+              3
+            ],
+            "videoId": "SitKouWX3FU",
             "captions": true,
             "coverage": 0,
             "language": "English",
             "available": true,
             "channelId": "UCcoA1vDhcM7oEQsxGK0JgTA",
-            "rationale": "Shared types and validation between services, then ports and adapters.",
-            "thumbnail": "https://i.ytimg.com/vi/92eWCQrcsvQ/hqdefault.jpg",
+            "rationale": "Covers: Dependency direction.",
+            "thumbnail": "https://i.ytimg.com/vi/SitKouWX3FU/hqdefault.jpg",
             "embeddable": true,
-            "verifiedAt": "2026-12-22T12:40:15.966Z",
+            "verifiedAt": "2026-12-22T15:55:01.118Z",
             "description": "",
-            "publishedAt": "2024-02-21T11:00:06Z",
+            "publishedAt": "2024-11-12T13:07:56Z",
             "channelTitle": "Marco Lenzo",
             "privacyStatus": "public",
             "defaultLanguage": "en-US",
-            "durationSeconds": 685,
+            "durationSeconds": 422,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 5,
+          "youtubeVideoId": "LLrnXMCCwPE",
+          "title": "Node.js Testing 2026: Chapter 7 – node:test, Mocks, API Tests, MongoDB & GitHub Actions",
+          "durationSeconds": 1043,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Node.js Testing 2026: Chapter 7 – node:test, Mocks, API Tests, MongoDB & GitHub Actions",
+            "covers": [
+              4
+            ],
+            "videoId": "LLrnXMCCwPE",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UC5qmrS7OII3s5cV3aJtWkxA",
+            "rationale": "Covers: Test seams.",
+            "thumbnail": "https://i.ytimg.com/vi/LLrnXMCCwPE/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:55:01.118Z",
+            "description": "",
+            "publishedAt": "2026-11-19T14:07:25Z",
+            "channelTitle": "Learn with Anadeemus",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 1043,
             "languageConfirmed": true,
             "defaultAudioLanguage": "en"
           }
@@ -550,12 +796,16 @@
       "itemOrder": 1,
       "title": "Class 02: Express APIs, Validation & Error Contracts",
       "sourcing": {
-        "reason": "Chosen in topic review. Confirm teaching quality and coverage.",
+        "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
         "status": "selected",
         "backups": [],
+        "coverage": {
+          "total": 6,
+          "matched": 6
+        },
         "searched": 448,
-        "checkedAt": "2026-12-22T12:40:16.110Z",
-        "rationale": "Express routing, validation and one error handler, then reusable validation. Rate limits are not covered.",
+        "checkedAt": "2026-12-22T15:55:01.125Z",
+        "rationale": "6 parts cover 6 of 6 outline points.",
         "waterfall": "00304c3f7c8fc942c7418ab8060b2d62fe84a9a56321a1e64c1017289e1e7076",
         "candidates": [],
         "reviewPass": "3cc46e0bec1d71bf61c42fe78bfdb678b7722027f2b1fae1dea61f592ae7a97b"
@@ -563,35 +813,70 @@
       "videos": [
         {
           "orderIndex": 1,
-          "youtubeVideoId": "T7k49CkKneU",
-          "title": "Express 5 API Tutorial 2026: Node.js Chapter 4 – Routing, Zod Validation & Errors",
-          "durationSeconds": 1161,
+          "youtubeVideoId": "Zh7psmf1KAA",
+          "title": "How to Setup Routes with Express Router | Node.js & Express tutorials for Beginners",
+          "durationSeconds": 1543,
           "youtubeStatus": "active",
           "metadata": {
             "score": 0,
-            "title": "Express 5 API Tutorial 2026: Node.js Chapter 4 – Routing, Zod Validation & Errors",
-            "videoId": "T7k49CkKneU",
+            "title": "How to Setup Routes with Express Router | Node.js & Express tutorials for Beginners",
+            "covers": [
+              0
+            ],
+            "videoId": "Zh7psmf1KAA",
             "captions": false,
             "coverage": 0,
             "language": "English",
             "available": true,
-            "channelId": "UC5qmrS7OII3s5cV3aJtWkxA",
-            "rationale": "Express routing, validation and one error handler, then reusable validation. Rate limits are not covered.",
-            "thumbnail": "https://i.ytimg.com/vi/T7k49CkKneU/hqdefault.jpg",
+            "channelId": "UCY38RvRIxYODO4penyxUwTg",
+            "rationale": "Covers: Routing structure.",
+            "thumbnail": "https://i.ytimg.com/vi/Zh7psmf1KAA/hqdefault.jpg",
             "embeddable": true,
-            "verifiedAt": "2026-12-22T12:40:15.966Z",
+            "verifiedAt": "2026-12-22T15:55:01.118Z",
             "description": "",
-            "publishedAt": "2026-11-18T17:05:16Z",
-            "channelTitle": "Learn with Anadeemus",
+            "publishedAt": "2021-09-21T13:00:16Z",
+            "channelTitle": "Dave Gray",
             "privacyStatus": "public",
             "defaultLanguage": "en",
-            "durationSeconds": 1161,
+            "durationSeconds": 1543,
             "languageConfirmed": true,
             "defaultAudioLanguage": "en"
           }
         },
         {
           "orderIndex": 2,
+          "youtubeVideoId": "y18ubz7gOsQ",
+          "title": "What is Middleware in Express JS? | Node.js Tutorials for Beginners",
+          "durationSeconds": 2128,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "What is Middleware in Express JS? | Node.js Tutorials for Beginners",
+            "covers": [
+              1
+            ],
+            "videoId": "y18ubz7gOsQ",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCY38RvRIxYODO4penyxUwTg",
+            "rationale": "Covers: Middleware ordering.",
+            "thumbnail": "https://i.ytimg.com/vi/y18ubz7gOsQ/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:55:01.119Z",
+            "description": "",
+            "publishedAt": "2021-09-17T13:00:27Z",
+            "channelTitle": "Dave Gray",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 2128,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 3,
           "youtubeVideoId": "YeFo6yoP6ro",
           "title": "Type-Safe Express APIs with Zod v4: One Schema, No Duplicate Types",
           "durationSeconds": 754,
@@ -599,6 +884,9 @@
           "metadata": {
             "score": 42,
             "title": "Type-Safe Express APIs with Zod v4: One Schema, No Duplicate Types",
+            "covers": [
+              2
+            ],
             "videoId": "YeFo6yoP6ro",
             "captions": false,
             "coverage": 0.16666666666666666,
@@ -630,6 +918,126 @@
             "languageConfirmed": true,
             "defaultAudioLanguage": "en-US"
           }
+        },
+        {
+          "orderIndex": 4,
+          "youtubeVideoId": "uvTT_0hqhyY",
+          "title": "Handling HTTP API Errors with Problem Details",
+          "durationSeconds": 536,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Handling HTTP API Errors with Problem Details",
+            "covers": [
+              3
+            ],
+            "videoId": "uvTT_0hqhyY",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UC3RKA4vunFAfrfxiJhPEplw",
+            "rationale": "Covers: Error envelopes.",
+            "thumbnail": "https://i.ytimg.com/vi/uvTT_0hqhyY/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:55:01.119Z",
+            "description": "",
+            "publishedAt": "2021-09-29T14:00:34Z",
+            "channelTitle": "CodeOpinion",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 536,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 5,
+          "youtubeVideoId": "_qNHROq0pGk",
+          "title": "🔥 How Rate Limiting and Throttling Saves Your API Server From CRASHING!",
+          "durationSeconds": 449,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 41,
+            "title": "🔥 How Rate Limiting and Throttling Saves Your API Server From CRASHING!",
+            "covers": [
+              4
+            ],
+            "videoId": "_qNHROq0pGk",
+            "captions": false,
+            "coverage": 0.16666666666666666,
+            "evidence": {
+              "coverage": 7.5,
+              "duration": 9,
+              "language": 10,
+              "freshness": 8.466859353346473,
+              "credibility": 0,
+              "educational": 6
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCzCsyvyrq38R6TnztEzOmgg",
+            "estimated": true,
+            "rationale": "Covers: Rate limiting.",
+            "thumbnail": "https://i.ytimg.com/vi/_qNHROq0pGk/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:55:01.118Z",
+            "description": "",
+            "publishedAt": "2025-02-18T16:30:14Z",
+            "channelTitle": "ByteMonk",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              4
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 449,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 6,
+          "youtubeVideoId": "MbslvX0AMVE",
+          "title": "How to design API that display and filter through millions of products.REST API Filters & Pagination",
+          "durationSeconds": 668,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 32,
+            "title": "How to design API that display and filter through millions of products.REST API Filters & Pagination",
+            "covers": [
+              5
+            ],
+            "videoId": "MbslvX0AMVE",
+            "captions": false,
+            "coverage": 0.16666666666666666,
+            "evidence": {
+              "coverage": 7.5,
+              "duration": 9,
+              "language": 10,
+              "freshness": 5.66520027069549,
+              "credibility": 0,
+              "educational": 0
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCMrRRZxUAXRzjai0SSoFgdw",
+            "estimated": true,
+            "rationale": "Covers: Pagination design.",
+            "thumbnail": "https://i.ytimg.com/vi/MbslvX0AMVE/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:55:01.118Z",
+            "description": "",
+            "publishedAt": "2021-10-09T17:17:30Z",
+            "channelTitle": "sudoCODE",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              5
+            ],
+            "defaultLanguage": "en-IN",
+            "durationSeconds": 668,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-IN"
+          }
         }
       ],
       "fallbackSuggestions": []
@@ -640,15 +1048,16 @@
       "itemOrder": 1,
       "title": "Class 03: Relational Modeling & Drizzle Migrations",
       "sourcing": {
-        "reason": "Metadata estimate. Confirm teaching quality and coverage.",
+        "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
         "status": "selected",
         "backups": [],
         "coverage": {
           "total": 6,
-          "matched": 3
+          "matched": 6
         },
         "searched": 393,
-        "checkedAt": "2026-12-22T05:26:34.352Z",
+        "checkedAt": "2026-12-22T15:55:01.127Z",
+        "rationale": "6 parts cover 6 of 6 outline points.",
         "waterfall": "5515f5f955a0965bc83db093adc1fe7ec6fc1fa58a1a98a089bcb8067c62e61e",
         "candidates": [
           {
@@ -735,6 +1144,96 @@
       "videos": [
         {
           "orderIndex": 1,
+          "youtubeVideoId": "rBPQ5fg_kiY",
+          "title": "Complete guide to Database Normalization in SQL",
+          "durationSeconds": 2451,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 42,
+            "title": "Complete guide to Database Normalization in SQL",
+            "covers": [
+              0
+            ],
+            "videoId": "rBPQ5fg_kiY",
+            "captions": false,
+            "coverage": 0.16666666666666666,
+            "evidence": {
+              "coverage": 7.5,
+              "duration": 12,
+              "language": 10,
+              "freshness": 6.83750522520724,
+              "credibility": 0,
+              "educational": 6
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCnz-ZXXER4jOvuED5trXfEA",
+            "estimated": true,
+            "rationale": "Covers: Normalization.",
+            "thumbnail": "https://i.ytimg.com/vi/rBPQ5fg_kiY/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:55:01.119Z",
+            "description": "",
+            "publishedAt": "2023-03-07T13:00:07Z",
+            "channelTitle": "techTFQ",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              0
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 2451,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 2,
+          "youtubeVideoId": "dPEBfcvEmJg",
+          "title": "SQL Tutorial 6 – Keys, Constraints and Normalization in PostgreSQL | Full Course 2026",
+          "durationSeconds": 1702,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 74,
+            "title": "SQL Tutorial 6 – Keys, Constraints and Normalization in PostgreSQL | Full Course 2026",
+            "covers": [
+              1
+            ],
+            "videoId": "dPEBfcvEmJg",
+            "captions": true,
+            "coverage": 0.5,
+            "evidence": {
+              "coverage": 22.5,
+              "duration": 12,
+              "language": 10,
+              "freshness": 9.97870465101909,
+              "credibility": 0,
+              "educational": 20
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCoCkPwx9wsNxdqMTxDEreVw",
+            "estimated": true,
+            "rationale": "Covers: Foreign keys and constraints.",
+            "thumbnail": "https://i.ytimg.com/vi/dPEBfcvEmJg/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:55:01.118Z",
+            "description": "",
+            "publishedAt": "2026-12-13T07:54:25Z",
+            "channelTitle": "iTV",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              0,
+              1,
+              5
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 1702,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 3,
           "youtubeVideoId": "tiSm8ZjFQP0",
           "title": "Next.js + PostgreSQL + Drizzle ORM - Nextjs Full Stack Project",
           "durationSeconds": 2952,
@@ -742,6 +1241,9 @@
           "metadata": {
             "score": 55,
             "title": "Next.js + PostgreSQL + Drizzle ORM - Nextjs Full Stack Project",
+            "covers": [
+              2
+            ],
             "videoId": "tiSm8ZjFQP0",
             "captions": false,
             "coverage": 0.3333333333333333,
@@ -781,47 +1283,141 @@
           }
         },
         {
-          "orderIndex": 2,
-          "youtubeVideoId": "omizQEkTcl4",
-          "title": "The cost rolling back transactions (postgres/mysql)",
-          "durationSeconds": 517,
+          "orderIndex": 4,
+          "youtubeVideoId": "reHHRtVdNko",
+          "title": "Drizzle ORM v1 Full Course for Beginners – Build a Bookstore Database",
+          "durationSeconds": 1996,
           "youtubeStatus": "active",
           "metadata": {
-            "score": 36,
-            "title": "The cost rolling back transactions (postgres/mysql)",
-            "videoId": "omizQEkTcl4",
+            "score": 78,
+            "title": "Drizzle ORM v1 Full Course for Beginners – Build a Bookstore Database",
+            "covers": [
+              2,
+              3
+            ],
+            "videoId": "reHHRtVdNko",
             "captions": false,
-            "coverage": 0.16666666666666666,
+            "coverage": 0.6666666666666666,
             "evidence": {
-              "tier": 0,
-              "spine": 4,
-              "coverage": 7.5,
-              "duration": 9,
+              "coverage": 30,
+              "duration": 12,
               "language": 10,
-              "freshness": 5.692168517858349,
+              "freshness": 9.933664312056894,
               "credibility": 0,
-              "educational": 0
+              "educational": 16
             },
             "language": "English",
             "available": true,
-            "channelId": "UC_ML5xP23TOWKUcc-oAE_Eg",
-            "discovery": {
-              "provider": "playlist",
-              "playlistId": "PLQnljOFTspQWGrOqslniFlRcwxyY94cjj"
-            },
+            "channelId": "UCXRLKv2eSCtTnbJwFzlHx4w",
             "estimated": true,
-            "thumbnail": "https://i.ytimg.com/vi/omizQEkTcl4/hqdefault.jpg",
+            "rationale": "Covers: Drizzle schema; Migrations.",
+            "thumbnail": "https://i.ytimg.com/vi/reHHRtVdNko/hqdefault.jpg",
             "embeddable": true,
-            "verifiedAt": "2026-12-22T05:26:16.070Z",
+            "verifiedAt": "2026-12-22T15:55:01.119Z",
             "description": "",
-            "publishedAt": "2021-10-21T02:30:07Z",
-            "channelTitle": "Hussein Nasser",
+            "publishedAt": "2026-11-23T14:07:07Z",
+            "channelTitle": "Elite Dev News",
             "privacyStatus": "public",
             "matchedBullets": [
+              1,
+              2,
+              3,
               5
             ],
             "defaultLanguage": "en",
-            "durationSeconds": 517,
+            "durationSeconds": 1996,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 5,
+          "youtubeVideoId": "bb5r5a9LCak",
+          "title": "Drizzle ORM Postgres Best Practices: Migrations, Transactions, Tests",
+          "durationSeconds": 995,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 68,
+            "title": "Drizzle ORM Postgres Best Practices: Migrations, Transactions, Tests",
+            "covers": [
+              3,
+              5
+            ],
+            "videoId": "bb5r5a9LCak",
+            "captions": false,
+            "coverage": 0.6666666666666666,
+            "evidence": {
+              "coverage": 30,
+              "duration": 12,
+              "language": 10,
+              "freshness": 9.983859088169991,
+              "credibility": 0,
+              "educational": 6
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCXRLKv2eSCtTnbJwFzlHx4w",
+            "estimated": true,
+            "rationale": "Covers: Migrations; Transactions.",
+            "thumbnail": "https://i.ytimg.com/vi/bb5r5a9LCak/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:55:01.118Z",
+            "description": "",
+            "publishedAt": "2026-12-15T14:07:39Z",
+            "channelTitle": "Elite Dev News",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              1,
+              2,
+              3,
+              5
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 995,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 6,
+          "youtubeVideoId": "n9rtLhMN3cc",
+          "title": "Seeding | Drizzle ORM Comprehensive Course | Part-8",
+          "durationSeconds": 1692,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 47,
+            "title": "Seeding | Drizzle ORM Comprehensive Course | Part-8",
+            "covers": [
+              4
+            ],
+            "videoId": "n9rtLhMN3cc",
+            "captions": false,
+            "coverage": 0.16666666666666666,
+            "evidence": {
+              "coverage": 7.5,
+              "duration": 12,
+              "language": 10,
+              "freshness": 7.602497915795245,
+              "credibility": 0,
+              "educational": 10
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCTKSxERKbrpQOTa7QjDPjZg",
+            "estimated": true,
+            "rationale": "Covers: Seed strategy.",
+            "thumbnail": "https://i.ytimg.com/vi/n9rtLhMN3cc/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:55:01.119Z",
+            "description": "",
+            "publishedAt": "2024-02-05T20:06:47Z",
+            "channelTitle": "Sakura Dev",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              2
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 1692,
             "languageConfirmed": true,
             "defaultAudioLanguage": "en"
           }
@@ -835,15 +1431,16 @@
       "itemOrder": 2,
       "title": "Class 04: Transactions, Indexes & Query Tuning",
       "sourcing": {
-        "reason": "Metadata estimate. Confirm teaching quality and coverage.",
+        "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
         "status": "selected",
         "backups": [],
         "coverage": {
           "total": 6,
-          "matched": 3
+          "matched": 6
         },
         "searched": 440,
-        "checkedAt": "2026-12-22T05:26:46.117Z",
+        "checkedAt": "2026-12-22T15:55:01.129Z",
+        "rationale": "6 parts cover 6 of 6 outline points.",
         "waterfall": "dcc5ce251696cbe72830fc635b10e5aa01d66295bff4904fca6356a5a0295e58",
         "candidates": [
           {
@@ -1046,94 +1643,244 @@
       "videos": [
         {
           "orderIndex": 1,
-          "youtubeVideoId": "KoULlXKK1H8",
-          "title": "Serializable vs Repeatable Read Isolation Level - When to use one over the other in Database Systems",
-          "durationSeconds": 498,
+          "youtubeVideoId": "yCMovU8witg",
+          "title": "SQL Tutorial 9 – PostgreSQL Transactions, ACID and Isolation Levels | Full Course 2026",
+          "durationSeconds": 1723,
           "youtubeStatus": "active",
           "metadata": {
-            "score": 42,
-            "title": "Serializable vs Repeatable Read Isolation Level - When to use one over the other in Database Systems",
-            "videoId": "KoULlXKK1H8",
-            "captions": false,
+            "score": 59,
+            "title": "SQL Tutorial 9 – PostgreSQL Transactions, ACID and Isolation Levels | Full Course 2026",
+            "covers": [
+              0
+            ],
+            "videoId": "yCMovU8witg",
+            "captions": true,
             "coverage": 0.16666666666666666,
             "evidence": {
-              "tier": 0,
-              "spine": 4,
               "coverage": 7.5,
-              "duration": 9,
+              "duration": 12,
               "language": 10,
-              "freshness": 5.1454062550700925,
+              "freshness": 9.986138359512974,
               "credibility": 0,
-              "educational": 6
+              "educational": 20
             },
             "language": "English",
             "available": true,
-            "channelId": "UC_ML5xP23TOWKUcc-oAE_Eg",
-            "discovery": {
-              "provider": "playlist",
-              "playlistId": "PLQnljOFTspQWGrOqslniFlRcwxyY94cjj"
-            },
+            "channelId": "UCoCkPwx9wsNxdqMTxDEreVw",
             "estimated": true,
-            "thumbnail": "https://i.ytimg.com/vi/KoULlXKK1H8/hqdefault.jpg",
+            "rationale": "Covers: Isolation levels.",
+            "thumbnail": "https://i.ytimg.com/vi/yCMovU8witg/hqdefault.jpg",
             "embeddable": true,
-            "verifiedAt": "2026-12-22T05:26:16.069Z",
+            "verifiedAt": "2026-12-22T15:55:01.119Z",
             "description": "",
-            "publishedAt": "2021-02-23T11:00:13Z",
-            "channelTitle": "Hussein Nasser",
+            "publishedAt": "2026-12-16T14:06:13Z",
+            "channelTitle": "iTV",
             "privacyStatus": "public",
             "matchedBullets": [
               0
             ],
             "defaultLanguage": "en",
-            "durationSeconds": 498,
+            "durationSeconds": 1723,
             "languageConfirmed": true,
             "defaultAudioLanguage": "en"
           }
         },
         {
           "orderIndex": 2,
-          "youtubeVideoId": "r6GhfQi7_zM",
-          "title": "Optimising database for Production | database Indexes masterclass| System design (Hindi)",
-          "durationSeconds": 2987,
+          "youtubeVideoId": "URwmzTeuHdk",
+          "title": "All Postgres Locks Explained | A Deep Dive",
+          "durationSeconds": 2903,
           "youtubeStatus": "active",
           "metadata": {
-            "score": 57,
-            "title": "Optimising database for Production | database Indexes masterclass| System design (Hindi)",
-            "videoId": "r6GhfQi7_zM",
+            "score": 0,
+            "title": "All Postgres Locks Explained | A Deep Dive",
+            "covers": [
+              1
+            ],
+            "videoId": "URwmzTeuHdk",
             "captions": false,
-            "coverage": 0.3333333333333333,
-            "evidence": {
-              "tier": 0,
-              "spine": 0,
-              "coverage": 15,
-              "duration": 12,
-              "language": 10,
-              "freshness": 9.909532487208576,
-              "credibility": 0,
-              "educational": 10
-            },
-            "language": "Hindi",
+            "coverage": 0,
+            "language": "English",
             "available": true,
-            "channelId": "UC-Gn7EgShAINFthjuzxi9PQ",
-            "discovery": {
-              "provider": "local"
-            },
-            "estimated": true,
-            "thumbnail": "https://i.ytimg.com/vi/r6GhfQi7_zM/hqdefault.jpg",
+            "channelId": "UC_ML5xP23TOWKUcc-oAE_Eg",
+            "rationale": "Covers: Locking basics.",
+            "thumbnail": "https://i.ytimg.com/vi/URwmzTeuHdk/hqdefault.jpg",
             "embeddable": true,
-            "verifiedAt": "2026-12-22T05:26:46.050Z",
+            "verifiedAt": "2026-12-22T15:55:01.118Z",
             "description": "",
-            "publishedAt": "2026-11-12T13:48:01Z",
-            "channelTitle": "Learn Code With Durgesh",
+            "publishedAt": "2023-03-19T13:00:17Z",
+            "channelTitle": "Hussein Nasser",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 2903,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 3,
+          "youtubeVideoId": "wmGQZhN0K1U",
+          "title": "Database Indexes Explained: B-Tree, Hash, Composite, Covering #systemdesign #roadmap #indexes",
+          "durationSeconds": 675,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 36,
+            "title": "Database Indexes Explained: B-Tree, Hash, Composite, Covering #systemdesign #roadmap #indexes",
+            "covers": [
+              2
+            ],
+            "videoId": "wmGQZhN0K1U",
+            "captions": false,
+            "coverage": 0.16666666666666666,
+            "evidence": {
+              "coverage": 7.5,
+              "duration": 9,
+              "language": 10,
+              "freshness": 9.855320320936954,
+              "credibility": 0,
+              "educational": 0
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCi1BkzqiwN5wChnvt20uBWQ",
+            "estimated": true,
+            "rationale": "Covers: Composite indexes.",
+            "thumbnail": "https://i.ytimg.com/vi/wmGQZhN0K1U/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:55:01.119Z",
+            "description": "",
+            "publishedAt": "2026-10-20T06:00:09Z",
+            "channelTitle": "SystemDR - Scalable System Design ",
             "privacyStatus": "public",
             "matchedBullets": [
+              2
+            ],
+            "defaultLanguage": "en-US",
+            "durationSeconds": 675,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-US"
+          }
+        },
+        {
+          "orderIndex": 4,
+          "youtubeVideoId": "DGisLvpawEc",
+          "title": "SQL Tutorial 7 – Indexes and EXPLAIN ANALYZE in PostgreSQL | Full Course 2026",
+          "durationSeconds": 1700,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 74,
+            "title": "SQL Tutorial 7 – Indexes and EXPLAIN ANALYZE in PostgreSQL | Full Course 2026",
+            "covers": [
+              3
+            ],
+            "videoId": "DGisLvpawEc",
+            "captions": true,
+            "coverage": 0.5,
+            "evidence": {
+              "coverage": 22.5,
+              "duration": 12,
+              "language": 10,
+              "freshness": 9.981774724947398,
+              "credibility": 0,
+              "educational": 20
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCoCkPwx9wsNxdqMTxDEreVw",
+            "estimated": true,
+            "rationale": "Covers: EXPLAIN plans.",
+            "thumbnail": "https://i.ytimg.com/vi/DGisLvpawEc/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:55:01.118Z",
+            "description": "",
+            "publishedAt": "2026-12-14T16:12:06Z",
+            "channelTitle": "iTV",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              0,
               2,
               3
             ],
             "defaultLanguage": "en",
-            "durationSeconds": 2987,
+            "durationSeconds": 1700,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 5,
+          "youtubeVideoId": "Kx8-gSnNbnw",
+          "title": "🔴 N+1 Query Problem | Fix this in your backend Project | Backend Challenge Series",
+          "durationSeconds": 2028,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "🔴 N+1 Query Problem | Fix this in your backend Project | Backend Challenge Series",
+            "covers": [
+              4
+            ],
+            "videoId": "Kx8-gSnNbnw",
+            "captions": false,
+            "coverage": 0,
+            "language": "Hindi",
+            "available": true,
+            "channelId": "UC-Gn7EgShAINFthjuzxi9PQ",
+            "rationale": "Covers: N+1 detection.",
+            "thumbnail": "https://i.ytimg.com/vi/Kx8-gSnNbnw/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:55:01.118Z",
+            "description": "",
+            "publishedAt": "2026-03-28T14:10:52Z",
+            "channelTitle": "Learn Code With Durgesh",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 2028,
             "languageConfirmed": true,
             "defaultAudioLanguage": "hi"
+          }
+        },
+        {
+          "orderIndex": 6,
+          "youtubeVideoId": "EZb0jMhP5as",
+          "title": "Connection Pooling Explained for System Design Interviews",
+          "durationSeconds": 1109,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 49,
+            "title": "Connection Pooling Explained for System Design Interviews",
+            "covers": [
+              5
+            ],
+            "videoId": "EZb0jMhP5as",
+            "captions": true,
+            "coverage": 0.16666666666666666,
+            "evidence": {
+              "coverage": 7.5,
+              "duration": 12,
+              "language": 10,
+              "freshness": 9.965850483745067,
+              "credibility": 0,
+              "educational": 10
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCtYs1EONAMEk2F_lLi8ntTA",
+            "estimated": true,
+            "rationale": "Covers: Connection pooling.",
+            "thumbnail": "https://i.ytimg.com/vi/EZb0jMhP5as/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:55:01.118Z",
+            "description": "",
+            "publishedAt": "2026-12-07T16:41:29Z",
+            "channelTitle": "System Design Lab",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              5
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 1109,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
           }
         }
       ],
@@ -1145,15 +1892,16 @@
       "itemOrder": 1,
       "title": "Class 05: Sessions, OAuth & Tenant Isolation",
       "sourcing": {
-        "reason": "Metadata estimate. Confirm teaching quality and coverage.",
+        "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
         "status": "selected",
         "backups": [],
         "coverage": {
           "total": 6,
-          "matched": 2
+          "matched": 6
         },
         "searched": 386,
-        "checkedAt": "2026-12-22T06:06:08.289Z",
+        "checkedAt": "2026-12-22T15:55:01.131Z",
+        "rationale": "6 parts cover 6 of 6 outline points.",
         "waterfall": "01033480bc93d3dafe311ba72837818ee669331a162e157ef6f5a1f1f258d790",
         "candidates": [
           {
@@ -1363,50 +2111,220 @@
       "videos": [
         {
           "orderIndex": 1,
-          "youtubeVideoId": "5dQsR9Kcnzc",
-          "title": "OAuth (Passport.js) Tutorial #16 - Cookie Session",
-          "durationSeconds": 380,
+          "youtubeVideoId": "ZllLROy2jc4",
+          "title": "OAuth and OIDC Explained... (they are SIMPLER than you THINK)",
+          "durationSeconds": 796,
           "youtubeStatus": "active",
           "metadata": {
-            "focus": true,
-            "score": 50,
-            "title": "OAuth (Passport.js) Tutorial #16 - Cookie Session",
-            "videoId": "5dQsR9Kcnzc",
+            "score": 0,
+            "title": "OAuth and OIDC Explained... (they are SIMPLER than you THINK)",
+            "covers": [
+              0
+            ],
+            "videoId": "ZllLROy2jc4",
             "captions": false,
-            "coverage": 0.3333333333333333,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCcoA1vDhcM7oEQsxGK0JgTA",
+            "rationale": "Covers: OAuth flows.",
+            "thumbnail": "https://i.ytimg.com/vi/ZllLROy2jc4/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:55:01.118Z",
+            "description": "",
+            "publishedAt": "2023-07-06T12:30:09Z",
+            "channelTitle": "Marco Lenzo",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 796,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 2,
+          "youtubeVideoId": "C6bvP83slWE",
+          "title": "Web Authentication, Sessions & JWTs Explained Simply: AuthN vs AuthZ, HttpOnly Cookies & Security",
+          "durationSeconds": 1796,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 64,
+            "title": "Web Authentication, Sessions & JWTs Explained Simply: AuthN vs AuthZ, HttpOnly Cookies & Security",
+            "covers": [
+              1
+            ],
+            "videoId": "C6bvP83slWE",
+            "captions": true,
+            "coverage": 0.5,
             "evidence": {
-              "tier": 0,
-              "spine": 4,
-              "coverage": 15,
-              "duration": 9,
+              "coverage": 22.5,
+              "duration": 12,
               "language": 10,
-              "freshness": 2.3730110898536863,
+              "freshness": 9.957800283449945,
               "credibility": 0,
               "educational": 10
             },
             "language": "English",
             "available": true,
-            "channelId": "UCW5YeuERMmlnqo4oq8vwUpg",
-            "discovery": {
-              "provider": "playlist",
-              "playlistId": "PL4cUxeGkcC9jdm7QX143aMLAqyM-jTZ2x"
-            },
+            "channelId": "UCd0L83mMeQ4Ioy4IjaSYhvA",
             "estimated": true,
-            "thumbnail": "https://i.ytimg.com/vi/5dQsR9Kcnzc/hqdefault.jpg",
+            "rationale": "Covers: Session cookies.",
+            "thumbnail": "https://i.ytimg.com/vi/C6bvP83slWE/hqdefault.jpg",
             "embeddable": true,
-            "verifiedAt": "2026-12-22T06:05:54.376Z",
+            "verifiedAt": "2026-12-22T15:55:01.118Z",
             "description": "",
-            "publishedAt": "2017-10-27T08:16:50Z",
-            "channelTitle": "Net Ninja",
+            "publishedAt": "2026-12-04T04:00:35Z",
+            "channelTitle": "Dinesh Varyani",
             "privacyStatus": "public",
             "matchedBullets": [
-              0,
-              1
+              1,
+              2,
+              4
             ],
             "defaultLanguage": "en",
-            "durationSeconds": 380,
+            "durationSeconds": 1796,
             "languageConfirmed": true,
-            "defaultAudioLanguage": "en-GB"
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 3,
+          "youtubeVideoId": "ay-atEUGIc4",
+          "title": "Next.js Role-Based User Authorization & Access Control | Next Auth Protected Routes",
+          "durationSeconds": 2181,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Next.js Role-Based User Authorization & Access Control | Next Auth Protected Routes",
+            "covers": [
+              2
+            ],
+            "videoId": "ay-atEUGIc4",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCY38RvRIxYODO4penyxUwTg",
+            "rationale": "Covers: Role checks.",
+            "thumbnail": "https://i.ytimg.com/vi/ay-atEUGIc4/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:55:01.118Z",
+            "description": "",
+            "publishedAt": "2023-07-07T13:00:02Z",
+            "channelTitle": "Dave Gray",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 2181,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 4,
+          "youtubeVideoId": "ctJy5AxgVXM",
+          "title": "Claude Code + Prisma: Multi-Tenant Postgres API That Can't Leak Data",
+          "durationSeconds": 898,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Claude Code + Prisma: Multi-Tenant Postgres API That Can't Leak Data",
+            "covers": [
+              3
+            ],
+            "videoId": "ctJy5AxgVXM",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCj4TZsX6L2uXj132CiV9tKw",
+            "rationale": "Covers: Tenant scoping.",
+            "thumbnail": "https://i.ytimg.com/vi/ctJy5AxgVXM/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:55:01.118Z",
+            "description": "",
+            "publishedAt": "2026-08-17T11:00:24Z",
+            "channelTitle": "Alex Rusin",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 898,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-US"
+          }
+        },
+        {
+          "orderIndex": 5,
+          "youtubeVideoId": "2cUQWhSrOK0",
+          "title": "💀 CSRF Attacks: How Hackers Can Hijack Your Users’ Accounts!",
+          "durationSeconds": 570,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "💀 CSRF Attacks: How Hackers Can Hijack Your Users’ Accounts!",
+            "covers": [
+              4
+            ],
+            "videoId": "2cUQWhSrOK0",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCzCsyvyrq38R6TnztEzOmgg",
+            "rationale": "Covers: CSRF and origin checks.",
+            "thumbnail": "https://i.ytimg.com/vi/2cUQWhSrOK0/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:55:01.118Z",
+            "description": "",
+            "publishedAt": "2025-02-26T11:00:05Z",
+            "channelTitle": "ByteMonk",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 570,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 6,
+          "youtubeVideoId": "tv7xSwv5Ews",
+          "title": "Chapter 14 Design Enterprise RBAC, ABAC, and Audit Logging | FDE System Design Interview",
+          "durationSeconds": 2006,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 39,
+            "title": "Chapter 14 Design Enterprise RBAC, ABAC, and Audit Logging | FDE System Design Interview",
+            "covers": [
+              5
+            ],
+            "videoId": "tv7xSwv5Ews",
+            "captions": false,
+            "coverage": 0.16666666666666666,
+            "evidence": {
+              "coverage": 7.5,
+              "duration": 12,
+              "language": 10,
+              "freshness": 9.693283151813404,
+              "credibility": 0,
+              "educational": 0
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCsr3AeLWc7NO1pNLIQrC-dA",
+            "estimated": true,
+            "rationale": "Covers: Audit logging.",
+            "thumbnail": "https://i.ytimg.com/vi/tv7xSwv5Ews/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:55:01.119Z",
+            "description": "",
+            "publishedAt": "2026-08-10T05:30:04Z",
+            "channelTitle": "onepagecode",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              5
+            ],
+            "defaultLanguage": "en-US",
+            "durationSeconds": 2006,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-US"
           }
         }
       ],
@@ -1418,15 +2336,16 @@
       "itemOrder": 1,
       "title": "Class 06: Next.js App Router & Streaming UI",
       "sourcing": {
-        "reason": "Metadata estimate. Confirm teaching quality and coverage.",
+        "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
         "status": "selected",
         "backups": [],
         "coverage": {
           "total": 6,
-          "matched": 4
+          "matched": 6
         },
         "searched": 390,
-        "checkedAt": "2026-12-22T05:26:53.972Z",
+        "checkedAt": "2026-12-22T15:55:01.132Z",
+        "rationale": "5 parts cover 6 of 6 outline points.",
         "waterfall": "9bcbcec402e7b3388169e9b8fcd09cdc1cefb6582a8db9c2b527040d39c86c44",
         "candidates": [
           {
@@ -1631,96 +2550,211 @@
       "videos": [
         {
           "orderIndex": 1,
-          "youtubeVideoId": "ipmfUw8I2qc",
-          "title": "Next.js 15 Tutorial - 81 - Optimistic Updates",
-          "durationSeconds": 378,
+          "youtubeVideoId": "K0GT0DcfXIg",
+          "title": "Next.js Caching & Rendering Masterclass 2025 (Bangla)",
+          "durationSeconds": 5748,
           "youtubeStatus": "active",
           "metadata": {
-            "score": 74,
-            "title": "Next.js 15 Tutorial - 81 - Optimistic Updates",
-            "videoId": "ipmfUw8I2qc",
+            "score": 66,
+            "title": "Next.js Caching & Rendering Masterclass 2025 (Bangla)",
+            "covers": [
+              0,
+              4
+            ],
+            "videoId": "K0GT0DcfXIg",
             "captions": false,
-            "coverage": 0.3333333333333333,
+            "coverage": 0.16666666666666666,
             "evidence": {
-              "tier": 12,
-              "spine": 4,
-              "coverage": 15,
+              "coverage": 7.5,
               "duration": 9,
               "language": 10,
-              "freshness": 8.418944302376184,
-              "credibility": 0,
+              "freshness": 8.820356450559188,
+              "credibility": 15,
               "educational": 16
             },
-            "language": "English",
+            "language": "Bangla",
             "available": true,
-            "channelId": "UC80PWRj_ZU8Zu0HSMNVwKWw",
-            "discovery": {
-              "provider": "playlist",
-              "playlistId": "PLC3y8-rFHvwhIEc4I4YsRz5C7GOBnxSJY"
-            },
+            "channelId": "UCFM3gG5IHfogarxlKcIHCAg",
             "estimated": true,
-            "thumbnail": "https://i.ytimg.com/vi/ipmfUw8I2qc/hqdefault.jpg",
+            "rationale": "Covers: Server components; Cache invalidation.",
+            "thumbnail": "https://i.ytimg.com/vi/K0GT0DcfXIg/hqdefault.jpg",
             "embeddable": true,
-            "verifiedAt": "2026-12-22T05:26:16.070Z",
+            "verifiedAt": "2026-12-22T15:55:01.118Z",
             "description": "",
-            "publishedAt": "2025-01-28T06:00:26Z",
-            "channelTitle": "Codevolution",
+            "publishedAt": "2025-07-23T15:00:38Z",
+            "channelTitle": "Learn with Sumit - LWS - Bangladesh",
             "privacyStatus": "public",
             "matchedBullets": [
-              0,
-              3
+              0
             ],
-            "defaultLanguage": "en",
-            "durationSeconds": 378,
+            "defaultLanguage": "bn",
+            "durationSeconds": 5748,
             "languageConfirmed": true,
-            "defaultAudioLanguage": "en"
+            "defaultAudioLanguage": "bn"
           }
         },
         {
           "orderIndex": 2,
-          "youtubeVideoId": "3E5OxozYuA8",
-          "title": "Build a RAG Chatbot from Scratch | React, Next.js, AI SDK, AI Elements, Neon, Drizzle, Clerk",
-          "durationSeconds": 4289,
+          "youtubeVideoId": "xirQ7AMyTM8",
+          "title": "Next.js Route Handlers | API Routes in Nextjs 13",
+          "durationSeconds": 1243,
           "youtubeStatus": "active",
           "metadata": {
-            "score": 56,
-            "title": "Build a RAG Chatbot from Scratch | React, Next.js, AI SDK, AI Elements, Neon, Drizzle, Clerk",
-            "videoId": "3E5OxozYuA8",
+            "score": 42,
+            "title": "Next.js Route Handlers | API Routes in Nextjs 13",
+            "covers": [
+              1
+            ],
+            "videoId": "xirQ7AMyTM8",
             "captions": false,
-            "coverage": 0.3333333333333333,
+            "coverage": 0.16666666666666666,
             "evidence": {
-              "tier": 0,
-              "spine": 4,
-              "coverage": 15,
+              "coverage": 7.5,
               "duration": 12,
               "language": 10,
-              "freshness": 8.975782591119097,
+              "freshness": 6.892263376307661,
               "credibility": 0,
               "educational": 6
             },
             "language": "English",
             "available": true,
-            "channelId": "UC80PWRj_ZU8Zu0HSMNVwKWw",
-            "discovery": {
-              "provider": "playlist",
-              "playlistId": "PLC3y8-rFHvwhZHH2BksCOYAxLmYrQL__H"
-            },
+            "channelId": "UCY38RvRIxYODO4penyxUwTg",
             "estimated": true,
-            "thumbnail": "https://i.ytimg.com/vi/3E5OxozYuA8/hqdefault.jpg",
+            "rationale": "Covers: Route handlers.",
+            "thumbnail": "https://i.ytimg.com/vi/xirQ7AMyTM8/hqdefault.jpg",
             "embeddable": true,
-            "verifiedAt": "2026-12-22T05:26:16.069Z",
+            "verifiedAt": "2026-12-22T15:55:01.119Z",
             "description": "",
-            "publishedAt": "2025-09-29T07:30:02Z",
-            "channelTitle": "Codevolution",
+            "publishedAt": "2023-03-31T13:00:50Z",
+            "channelTitle": "Dave Gray",
             "privacyStatus": "public",
             "matchedBullets": [
-              1,
-              2
+              1
             ],
             "defaultLanguage": "en",
-            "durationSeconds": 4289,
+            "durationSeconds": 1243,
             "languageConfirmed": true,
             "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 3,
+          "youtubeVideoId": "26fu7x8jv_U",
+          "title": "Next.js Streaming Tutorial Bangla — SSR, React Suspense & Loading Skeleton in Next.js 15",
+          "durationSeconds": 1552,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Next.js Streaming Tutorial Bangla — SSR, React Suspense & Loading Skeleton in Next.js 15",
+            "covers": [
+              2
+            ],
+            "videoId": "26fu7x8jv_U",
+            "captions": false,
+            "coverage": 0,
+            "language": "Bangla",
+            "available": true,
+            "channelId": "UCFM3gG5IHfogarxlKcIHCAg",
+            "rationale": "Covers: Streaming responses.",
+            "thumbnail": "https://i.ytimg.com/vi/26fu7x8jv_U/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:55:01.118Z",
+            "description": "",
+            "publishedAt": "2025-08-03T09:00:03Z",
+            "channelTitle": "Learn with Sumit - LWS - Bangladesh",
+            "privacyStatus": "public",
+            "defaultLanguage": "bn",
+            "durationSeconds": 1552,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "bn"
+          }
+        },
+        {
+          "orderIndex": 4,
+          "youtubeVideoId": "PPOw-sDeoNw",
+          "title": "useOptimistic for Optimistic UI in Next.js Server Actions (+ Revalidate)",
+          "durationSeconds": 568,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 40,
+            "title": "useOptimistic for Optimistic UI in Next.js Server Actions (+ Revalidate)",
+            "covers": [
+              3
+            ],
+            "videoId": "PPOw-sDeoNw",
+            "captions": false,
+            "coverage": 0.16666666666666666,
+            "evidence": {
+              "coverage": 7.5,
+              "duration": 9,
+              "language": 10,
+              "freshness": 7.157061818917365,
+              "credibility": 0,
+              "educational": 6
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCf6AGqO98eGk11nfazociVQ",
+            "estimated": true,
+            "rationale": "Covers: Optimistic UI.",
+            "thumbnail": "https://i.ytimg.com/vi/PPOw-sDeoNw/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:55:01.118Z",
+            "description": "",
+            "publishedAt": "2023-07-25T14:28:54Z",
+            "channelTitle": "ByteGrad",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              3
+            ],
+            "defaultLanguage": "en-US",
+            "durationSeconds": 568,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-US"
+          }
+        },
+        {
+          "orderIndex": 5,
+          "youtubeVideoId": "VyWRmepESoQ",
+          "title": "Web Accessibility Tutorial (A11y) - Keyboard Navigation, Aria Tags, Contrast, Semantics and more!",
+          "durationSeconds": 1417,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 54,
+            "title": "Web Accessibility Tutorial (A11y) - Keyboard Navigation, Aria Tags, Contrast, Semantics and more!",
+            "covers": [
+              5
+            ],
+            "videoId": "VyWRmepESoQ",
+            "captions": false,
+            "coverage": 0.16666666666666666,
+            "evidence": {
+              "coverage": 7.5,
+              "duration": 12,
+              "language": 10,
+              "freshness": 8.366091471573672,
+              "credibility": 0,
+              "educational": 16
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCIPZVAwDGa-A4ZJxCBvXRuQ",
+            "estimated": true,
+            "rationale": "Covers: Accessibility.",
+            "thumbnail": "https://i.ytimg.com/vi/VyWRmepESoQ/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:55:01.118Z",
+            "description": "",
+            "publishedAt": "2025-01-05T12:30:23Z",
+            "channelTitle": "RoadsideCoder",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              5
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 1417,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-IN"
           }
         }
       ],
@@ -1732,16 +2766,16 @@
       "itemOrder": 2,
       "title": "Conceptual Deep Dive: Designing RAG Pipelines & Tool Calling",
       "sourcing": {
-        "reason": "Chosen in topic review. Confirm teaching quality and coverage.",
+        "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
         "status": "selected",
         "backups": [],
         "coverage": {
           "total": 5,
-          "matched": 1
+          "matched": 5
         },
         "searched": 437,
-        "checkedAt": "2026-12-22T12:40:16.111Z",
-        "rationale": "The RAG pipeline and its evaluation, then tool calling. Prompt injection is not covered.",
+        "checkedAt": "2026-12-22T15:55:01.133Z",
+        "rationale": "5 parts cover 5 of 5 outline points.",
         "waterfall": "82a7c469cb3ff2ec66033f95fa4d909e30fa54263d73b9773fa5364af3e2aa9f",
         "candidates": [
           {
@@ -1946,84 +2980,210 @@
       "videos": [
         {
           "orderIndex": 1,
-          "youtubeVideoId": "HpkrWylQZF8",
-          "title": "RAG Architecture Explained: From Chunking to Citations",
-          "durationSeconds": 773,
+          "youtubeVideoId": "jUH6ZYw9kiQ",
+          "title": "RAG Chunking Strategies Explained: Fixed, Semantic, Header-Based & Recursive Chunking",
+          "durationSeconds": 578,
           "youtubeStatus": "active",
           "metadata": {
-            "score": 48,
-            "title": "RAG Architecture Explained: From Chunking to Citations",
-            "videoId": "HpkrWylQZF8",
-            "captions": true,
+            "score": 46,
+            "title": "RAG Chunking Strategies Explained: Fixed, Semantic, Header-Based & Recursive Chunking",
+            "covers": [
+              0
+            ],
+            "videoId": "jUH6ZYw9kiQ",
+            "captions": false,
             "coverage": 0.2,
             "evidence": {
               "coverage": 9,
               "duration": 9,
               "language": 10,
-              "freshness": 9.88782044285687,
-              "credibility": 0,
-              "educational": 10
+              "freshness": 9.791912853216552,
+              "credibility": 8,
+              "educational": 0
             },
             "language": "English",
             "available": true,
-            "channelId": "UCvkRZQlesY0C42UWxLRZlrA",
+            "channelId": "UCjXd5MAsvEnCbzKlXdCYYKw",
             "estimated": true,
-            "rationale": "The RAG pipeline and its evaluation, then tool calling. Prompt injection is not covered.",
-            "thumbnail": "https://i.ytimg.com/vi/HpkrWylQZF8/hqdefault.jpg",
+            "rationale": "Covers: Chunking strategies.",
+            "thumbnail": "https://i.ytimg.com/vi/jUH6ZYw9kiQ/hqdefault.jpg",
             "embeddable": true,
-            "verifiedAt": "2026-12-22T12:40:15.966Z",
+            "verifiedAt": "2026-12-22T15:55:01.119Z",
             "description": "",
-            "publishedAt": "2026-11-03T08:37:55Z",
-            "channelTitle": "The Channel for AI Learning",
+            "publishedAt": "2026-09-22T11:00:24Z",
+            "channelTitle": "Data Engineer Academy",
             "privacyStatus": "public",
             "matchedBullets": [
-              1
+              0
             ],
             "defaultLanguage": "en",
-            "durationSeconds": 773,
+            "durationSeconds": 578,
             "languageConfirmed": true,
-            "defaultAudioLanguage": "en-US"
+            "defaultAudioLanguage": "en"
           }
         },
         {
           "orderIndex": 2,
-          "youtubeVideoId": "1Q4e-caGJpg",
-          "title": "Production RAG and AI Agents: Tool Calling, Memory, Chunking and Evaluation (Story)",
-          "durationSeconds": 618,
+          "youtubeVideoId": "gWtQF4D_uIk",
+          "title": "How to Evaluate RAG: Recall@K, MRR, Faithfulness & RAGAS | RAG Full Course #13",
+          "durationSeconds": 872,
           "youtubeStatus": "active",
           "metadata": {
             "score": 48,
-            "title": "Production RAG and AI Agents: Tool Calling, Memory, Chunking and Evaluation (Story)",
-            "videoId": "1Q4e-caGJpg",
-            "captions": true,
+            "title": "How to Evaluate RAG: Recall@K, MRR, Faithfulness & RAGAS | RAG Full Course #13",
+            "covers": [
+              1
+            ],
+            "videoId": "gWtQF4D_uIk",
+            "captions": false,
             "coverage": 0.2,
             "evidence": {
               "coverage": 9,
               "duration": 9,
               "language": 10,
-              "freshness": 9.83571273610266,
+              "freshness": 9.955292197626985,
               "credibility": 0,
               "educational": 10
             },
             "language": "English",
             "available": true,
-            "channelId": "UCoCkPwx9wsNxdqMTxDEreVw",
+            "channelId": "UCxSsBv0zL1XNNNYnUovT5_g",
             "estimated": true,
-            "rationale": "The RAG pipeline and its evaluation, then tool calling. Prompt injection is not covered.",
-            "thumbnail": "https://i.ytimg.com/vi/1Q4e-caGJpg/hqdefault.jpg",
+            "rationale": "Covers: Retrieval evaluation.",
+            "thumbnail": "https://i.ytimg.com/vi/gWtQF4D_uIk/hqdefault.jpg",
             "embeddable": true,
-            "verifiedAt": "2026-12-22T12:40:15.965Z",
+            "verifiedAt": "2026-12-22T15:55:01.119Z",
             "description": "",
-            "publishedAt": "2026-10-11T12:30:02Z",
-            "channelTitle": "iTV",
+            "publishedAt": "2026-12-03T01:37:36Z",
+            "channelTitle": "Skills Pragati",
             "privacyStatus": "public",
             "matchedBullets": [
-              1
+              0
             ],
             "defaultLanguage": "en",
-            "durationSeconds": 618,
+            "durationSeconds": 872,
             "languageConfirmed": true,
             "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 3,
+          "youtubeVideoId": "MCWbSAw6EQg",
+          "title": "Tool Schema Design for AI Agents: From 1 in 8 to 7 in 8",
+          "durationSeconds": 809,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 44,
+            "title": "Tool Schema Design for AI Agents: From 1 in 8 to 7 in 8",
+            "covers": [
+              2
+            ],
+            "videoId": "MCWbSAw6EQg",
+            "captions": false,
+            "coverage": 0.2,
+            "evidence": {
+              "coverage": 9,
+              "duration": 9,
+              "language": 10,
+              "freshness": 9.879039250634818,
+              "credibility": 0,
+              "educational": 6
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCe7Bt4MHa9av7ugERpe2tXQ",
+            "estimated": true,
+            "rationale": "Covers: Tool schemas.",
+            "thumbnail": "https://i.ytimg.com/vi/MCWbSAw6EQg/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:55:01.118Z",
+            "description": "",
+            "publishedAt": "2026-10-30T15:30:24Z",
+            "channelTitle": "AJAY SHARMA AI",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              2
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 809,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 4,
+          "youtubeVideoId": "aoae0KWlvRA",
+          "title": "How Should LLM Failover Work?",
+          "durationSeconds": 427,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "How Should LLM Failover Work?",
+            "covers": [
+              3
+            ],
+            "videoId": "aoae0KWlvRA",
+            "captions": true,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCrn6-YYbv2_csuNtEfr26KQ",
+            "rationale": "Vercel AI SDK (Bangla), then failover between providers. Bring-your-own-key is not covered.",
+            "thumbnail": "https://i.ytimg.com/vi/aoae0KWlvRA/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T12:40:15.966Z",
+            "description": "",
+            "publishedAt": "2026-11-19T13:00:39Z",
+            "channelTitle": "First Principles Explainers",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 427,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 5,
+          "youtubeVideoId": "uAkn7J9UrEY",
+          "title": "Prompt Injection Defense: Secure LLM Apps with Guardrails | Module 4.2",
+          "durationSeconds": 542,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 44,
+            "title": "Prompt Injection Defense: Secure LLM Apps with Guardrails | Module 4.2",
+            "covers": [
+              4
+            ],
+            "videoId": "uAkn7J9UrEY",
+            "captions": false,
+            "coverage": 0.2,
+            "evidence": {
+              "coverage": 9,
+              "duration": 9,
+              "language": 10,
+              "freshness": 9.529825696160882,
+              "credibility": 0,
+              "educational": 6
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCsDxTVXv_z63NiTMXKqyw9g",
+            "estimated": true,
+            "rationale": "Covers: Prompt injection defenses.",
+            "thumbnail": "https://i.ytimg.com/vi/uAkn7J9UrEY/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:55:01.119Z",
+            "description": "",
+            "publishedAt": "2026-05-30T14:03:34Z",
+            "channelTitle": "KryptoMindz Technologies",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              4
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 542,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-US"
           }
         }
       ],
@@ -2035,12 +3195,16 @@
       "itemOrder": 3,
       "title": "Class 07: AI SDK Integration with BYOK Failover",
       "sourcing": {
-        "reason": "Chosen in topic review. Confirm teaching quality and coverage.",
+        "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
         "status": "selected",
         "backups": [],
+        "coverage": {
+          "total": 6,
+          "matched": 5
+        },
         "searched": 437,
-        "checkedAt": "2026-12-22T12:40:16.111Z",
-        "rationale": "Vercel AI SDK (Bangla), then failover between providers. Bring-your-own-key is not covered.",
+        "checkedAt": "2026-12-22T15:55:01.135Z",
+        "rationale": "6 parts cover 5 of 6 outline points.",
         "waterfall": "d92661e586925c38205c0f35f526a31aad3cdde444e257012d09923dd4ac2e3c",
         "candidates": [
           {
@@ -2251,6 +3415,9 @@
           "metadata": {
             "score": 70,
             "title": "Vercel AI SDK Crash Course: Build a Next.js AI Agent from Scratch",
+            "covers": [
+              2
+            ],
             "videoId": "obim9ba6Vmg",
             "captions": false,
             "coverage": 0.16666666666666666,
@@ -2285,29 +3452,185 @@
         },
         {
           "orderIndex": 2,
-          "youtubeVideoId": "aoae0KWlvRA",
-          "title": "How Should LLM Failover Work?",
-          "durationSeconds": 427,
+          "youtubeVideoId": "GvsivbT2RZE",
+          "title": "AI SDK V5 Tutorial - 27 - Provider and Model Management",
+          "durationSeconds": 674,
           "youtubeStatus": "active",
           "metadata": {
             "score": 0,
-            "title": "How Should LLM Failover Work?",
-            "videoId": "aoae0KWlvRA",
+            "title": "AI SDK V5 Tutorial - 27 - Provider and Model Management",
+            "covers": [
+              0
+            ],
+            "videoId": "GvsivbT2RZE",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UC80PWRj_ZU8Zu0HSMNVwKWw",
+            "rationale": "Covers: Provider routing.",
+            "thumbnail": "https://i.ytimg.com/vi/GvsivbT2RZE/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:55:01.118Z",
+            "description": "",
+            "publishedAt": "2025-09-18T06:00:15Z",
+            "channelTitle": "Codevolution",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 674,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 3,
+          "youtubeVideoId": "I1IumhBz1E8",
+          "title": "LLM API Tutorial 10 – Errors, Rate Limits, Retries: OpenAI, Claude, Gemini | Full Course 2026",
+          "durationSeconds": 1629,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "LLM API Tutorial 10 – Errors, Rate Limits, Retries: OpenAI, Claude, Gemini | Full Course 2026",
+            "covers": [
+              4
+            ],
+            "videoId": "I1IumhBz1E8",
             "captions": true,
             "coverage": 0,
             "language": "English",
             "available": true,
-            "channelId": "UCrn6-YYbv2_csuNtEfr26KQ",
-            "rationale": "Vercel AI SDK (Bangla), then failover between providers. Bring-your-own-key is not covered.",
-            "thumbnail": "https://i.ytimg.com/vi/aoae0KWlvRA/hqdefault.jpg",
+            "channelId": "UCoCkPwx9wsNxdqMTxDEreVw",
+            "rationale": "Covers: Streaming fallbacks.",
+            "thumbnail": "https://i.ytimg.com/vi/I1IumhBz1E8/hqdefault.jpg",
             "embeddable": true,
-            "verifiedAt": "2026-12-22T12:40:15.966Z",
+            "verifiedAt": "2026-12-22T15:55:01.118Z",
             "description": "",
-            "publishedAt": "2026-11-19T13:00:39Z",
-            "channelTitle": "First Principles Explainers",
+            "publishedAt": "2026-12-15T21:06:02Z",
+            "channelTitle": "iTV",
             "privacyStatus": "public",
             "defaultLanguage": "en",
-            "durationSeconds": 427,
+            "durationSeconds": 1629,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 4,
+          "youtubeVideoId": "h7fa6XtAcNs",
+          "title": "AI SDK V5 Tutorial - 9 - Generate Structured Data",
+          "durationSeconds": 956,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 54,
+            "title": "AI SDK V5 Tutorial - 9 - Generate Structured Data",
+            "covers": [
+              2
+            ],
+            "videoId": "h7fa6XtAcNs",
+            "captions": false,
+            "coverage": 0.16666666666666666,
+            "evidence": {
+              "coverage": 7.5,
+              "duration": 12,
+              "language": 10,
+              "freshness": 8.86513185059489,
+              "credibility": 0,
+              "educational": 16
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UC80PWRj_ZU8Zu0HSMNVwKWw",
+            "estimated": true,
+            "rationale": "Covers: Structured output validation.",
+            "thumbnail": "https://i.ytimg.com/vi/h7fa6XtAcNs/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:55:01.119Z",
+            "description": "",
+            "publishedAt": "2025-08-12T06:00:43Z",
+            "channelTitle": "Codevolution",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              2
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 956,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 5,
+          "youtubeVideoId": "_CAQjcEnBrM",
+          "title": "LLM API Tutorial 3 – Tokens, Context Windows, Cost: OpenAI, Claude, Gemini | Full Course 2026",
+          "durationSeconds": 1304,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 67,
+            "title": "LLM API Tutorial 3 – Tokens, Context Windows, Cost: OpenAI, Claude, Gemini | Full Course 2026",
+            "covers": [
+              3
+            ],
+            "videoId": "_CAQjcEnBrM",
+            "captions": true,
+            "coverage": 0.3333333333333333,
+            "evidence": {
+              "coverage": 15,
+              "duration": 12,
+              "language": 10,
+              "freshness": 9.921153062574467,
+              "credibility": 0,
+              "educational": 20
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCoCkPwx9wsNxdqMTxDEreVw",
+            "estimated": true,
+            "rationale": "Covers: Token budgets.",
+            "thumbnail": "https://i.ytimg.com/vi/_CAQjcEnBrM/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:55:01.118Z",
+            "description": "",
+            "publishedAt": "2026-11-18T02:30:37Z",
+            "channelTitle": "iTV",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              2,
+              3
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 1304,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 6,
+          "youtubeVideoId": "elmi7UgiBhs",
+          "title": "Logging Prompts, Costs, and Outcomes Safely | AI Engineering Lecture 77",
+          "durationSeconds": 511,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Logging Prompts, Costs, and Outcomes Safely | AI Engineering Lecture 77",
+            "covers": [
+              5
+            ],
+            "videoId": "elmi7UgiBhs",
+            "captions": true,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UC3xa_uKkTLz4UZdwEebrO7g",
+            "rationale": "Covers: Auditability.",
+            "thumbnail": "https://i.ytimg.com/vi/elmi7UgiBhs/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:55:01.119Z",
+            "description": "",
+            "publishedAt": "2026-11-28T08:15:52Z",
+            "channelTitle": "Prompt Vidya AI",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 511,
             "languageConfirmed": true,
             "defaultAudioLanguage": "en"
           }
@@ -2321,15 +3644,16 @@
       "itemOrder": 1,
       "title": "Class 08: Docker, NGINX, CI/CD & Observability",
       "sourcing": {
-        "reason": "Metadata estimate. Confirm teaching quality and coverage.",
+        "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
         "status": "selected",
         "backups": [],
         "coverage": {
           "total": 6,
-          "matched": 3
+          "matched": 6
         },
         "searched": 387,
-        "checkedAt": "2026-12-22T09:08:47.387Z",
+        "checkedAt": "2026-12-22T15:55:01.137Z",
+        "rationale": "6 parts cover 6 of 6 outline points.",
         "waterfall": "5b8deb3790567eaf4270ad44bebf12c178f824d91e93f04345cd2ec90f2d83fa",
         "candidates": [
           {
@@ -2532,93 +3856,265 @@
       "videos": [
         {
           "orderIndex": 1,
-          "youtubeVideoId": "gLJdrXPn0ns",
-          "title": "DevSecOps Tutorial for Beginners | CI Pipeline with GitHub Actions and Docker Scout",
-          "durationSeconds": 4800,
+          "youtubeVideoId": "DCJiQBag6Fs",
+          "title": "Dockerize Next.js 16 & Deploy To VPS (+ Custom Domain, SSL, CDN Cloudflare, Docker Compose)",
+          "durationSeconds": 1761,
           "youtubeStatus": "active",
           "metadata": {
-            "score": 47,
-            "title": "DevSecOps Tutorial for Beginners | CI Pipeline with GitHub Actions and Docker Scout",
-            "videoId": "gLJdrXPn0ns",
-            "captions": true,
+            "score": 52,
+            "title": "Dockerize Next.js 16 & Deploy To VPS (+ Custom Domain, SSL, CDN Cloudflare, Docker Compose)",
+            "covers": [
+              0
+            ],
+            "videoId": "DCJiQBag6Fs",
+            "captions": false,
             "coverage": 0.3333333333333333,
             "evidence": {
-              "tier": -18,
-              "spine": 4,
               "coverage": 15,
-              "duration": 9,
+              "duration": 12,
               "language": 10,
-              "freshness": 7.465765263042816,
+              "freshness": 9.079881704776874,
               "credibility": 0,
-              "educational": 20
+              "educational": 6
             },
             "language": "English",
             "available": true,
-            "channelId": "UCdngmbVKX1Tgre699-XLlUA",
-            "discovery": {
-              "provider": "playlist",
-              "playlistId": "PLy7NrYWoggjzSIlwxeBbcgfAdYoxCIrM2"
-            },
+            "channelId": "UCf6AGqO98eGk11nfazociVQ",
             "estimated": true,
-            "thumbnail": "https://i.ytimg.com/vi/gLJdrXPn0ns/hqdefault.jpg",
+            "rationale": "Covers: Container builds.",
+            "thumbnail": "https://i.ytimg.com/vi/DCJiQBag6Fs/hqdefault.jpg",
             "embeddable": true,
-            "verifiedAt": "2026-12-22T09:08:15.326Z",
+            "verifiedAt": "2026-12-22T15:55:01.118Z",
             "description": "",
-            "publishedAt": "2023-12-07T15:01:28Z",
-            "channelTitle": "TechWorld with Nana",
+            "publishedAt": "2025-11-14T09:00:31Z",
+            "channelTitle": "ByteGrad",
             "privacyStatus": "public",
             "matchedBullets": [
               0,
-              2
+              1
             ],
-            "defaultLanguage": "en",
-            "durationSeconds": 4800,
+            "defaultLanguage": "en-US",
+            "durationSeconds": 1761,
             "languageConfirmed": true,
-            "defaultAudioLanguage": "en"
+            "defaultAudioLanguage": "en-US"
           }
         },
         {
           "orderIndex": 2,
-          "youtubeVideoId": "WC2-hNNBWII",
-          "title": "NginX Crash Course (Layer 4 & Layer 7 Proxy, HTTPS, TLS 1.3, HTTP/2 & More)",
-          "durationSeconds": 5125,
+          "youtubeVideoId": "7FpSPSlJj-0",
+          "title": "NGINX Crash Course: Web Server, Reverse Proxy & Load Balancer",
+          "durationSeconds": 2618,
           "youtubeStatus": "active",
           "metadata": {
-            "score": 51,
-            "title": "NginX Crash Course (Layer 4 & Layer 7 Proxy, HTTPS, TLS 1.3, HTTP/2 & More)",
-            "videoId": "WC2-hNNBWII",
+            "score": 54,
+            "title": "NGINX Crash Course: Web Server, Reverse Proxy & Load Balancer",
+            "covers": [
+              1
+            ],
+            "videoId": "7FpSPSlJj-0",
             "captions": false,
             "coverage": 0.16666666666666666,
             "evidence": {
-              "tier": 0,
-              "spine": 4,
               "coverage": 7.5,
-              "duration": 9,
+              "duration": 12,
               "language": 10,
-              "freshness": 4.241658708625921,
+              "freshness": 8.553722977032475,
               "credibility": 0,
               "educational": 16
             },
             "language": "English",
             "available": true,
-            "channelId": "UC_ML5xP23TOWKUcc-oAE_Eg",
-            "discovery": {
-              "provider": "playlist",
-              "playlistId": "PLQnljOFTspQX8hkaqYiei8O2mqRIfxBm-"
-            },
+            "channelId": "UC8wZnXYK_CGKlBcZp-GxYPA",
             "estimated": true,
-            "thumbnail": "https://i.ytimg.com/vi/WC2-hNNBWII/hqdefault.jpg",
+            "rationale": "Covers: Reverse proxy routing.",
+            "thumbnail": "https://i.ytimg.com/vi/7FpSPSlJj-0/hqdefault.jpg",
             "embeddable": true,
-            "verifiedAt": "2026-12-22T09:08:37.448Z",
+            "verifiedAt": "2026-12-22T15:55:01.118Z",
             "description": "",
-            "publishedAt": "2020-01-24T12:00:10Z",
-            "channelTitle": "Hussein Nasser",
+            "publishedAt": "2025-03-28T18:14:23Z",
+            "channelTitle": "NeuralNine",
             "privacyStatus": "public",
             "matchedBullets": [
               1
             ],
             "defaultLanguage": "en",
-            "durationSeconds": 5125,
+            "durationSeconds": 2618,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 3,
+          "youtubeVideoId": "R8_veQiYBjI",
+          "title": "GitHub Actions Tutorial - Basic Concepts and CI/CD Pipeline with Docker",
+          "durationSeconds": 1951,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 50,
+            "title": "GitHub Actions Tutorial - Basic Concepts and CI/CD Pipeline with Docker",
+            "covers": [
+              2
+            ],
+            "videoId": "R8_veQiYBjI",
+            "captions": false,
+            "coverage": 0.16666666666666666,
+            "evidence": {
+              "coverage": 7.5,
+              "duration": 12,
+              "language": 10,
+              "freshness": 4.829942704345916,
+              "credibility": 0,
+              "educational": 16
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCdngmbVKX1Tgre699-XLlUA",
+            "estimated": true,
+            "rationale": "Covers: CI pipelines.",
+            "thumbnail": "https://i.ytimg.com/vi/R8_veQiYBjI/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:55:01.118Z",
+            "description": "",
+            "publishedAt": "2020-10-08T15:03:01Z",
+            "channelTitle": "TechWorld with Nana",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              2
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 1951,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 4,
+          "youtubeVideoId": "VO9tS0YIG_0",
+          "title": "🔥Your App Will FAIL Without Health Checks | Readiness vs Liveness Probes Explained",
+          "durationSeconds": 1130,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 39,
+            "title": "🔥Your App Will FAIL Without Health Checks | Readiness vs Liveness Probes Explained",
+            "covers": [
+              3
+            ],
+            "videoId": "VO9tS0YIG_0",
+            "captions": false,
+            "coverage": 0.16666666666666666,
+            "evidence": {
+              "coverage": 7.5,
+              "duration": 12,
+              "language": 10,
+              "freshness": 9.687241315958754,
+              "credibility": 0,
+              "educational": 0
+            },
+            "language": "Hindi",
+            "available": true,
+            "channelId": "UC-Gn7EgShAINFthjuzxi9PQ",
+            "estimated": true,
+            "rationale": "Covers: Health checks.",
+            "thumbnail": "https://i.ytimg.com/vi/VO9tS0YIG_0/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:55:01.118Z",
+            "description": "",
+            "publishedAt": "2026-08-07T13:56:45Z",
+            "channelTitle": "Learn Code With Durgesh",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              3
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 1130,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "hi"
+          }
+        },
+        {
+          "orderIndex": 5,
+          "youtubeVideoId": "_VpBU0tynoM",
+          "title": "OpenTelemetry Crash Course: Traces, Metrics & Logs",
+          "durationSeconds": 1251,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 55,
+            "title": "OpenTelemetry Crash Course: Traces, Metrics & Logs",
+            "covers": [
+              4
+            ],
+            "videoId": "_VpBU0tynoM",
+            "captions": false,
+            "coverage": 0.16666666666666666,
+            "evidence": {
+              "coverage": 7.5,
+              "duration": 12,
+              "language": 10,
+              "freshness": 9.629543460819791,
+              "credibility": 0,
+              "educational": 16
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCoOq-DtESvayx5yJE5H6-qQ",
+            "estimated": true,
+            "rationale": "Covers: Metrics and logs.",
+            "thumbnail": "https://i.ytimg.com/vi/_VpBU0tynoM/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:55:01.118Z",
+            "description": "",
+            "publishedAt": "2026-07-13T07:00:38Z",
+            "channelTitle": "Thetips4you",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              4
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 1251,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-IN"
+          }
+        },
+        {
+          "orderIndex": 6,
+          "youtubeVideoId": "dfkzU9ZkTAU",
+          "title": "Deployment Strategies: Rolling, Blue/Green & Canary with Auto Rollback (Real Lab) | SOA-C03 3.1.5",
+          "durationSeconds": 946,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 49,
+            "title": "Deployment Strategies: Rolling, Blue/Green & Canary with Auto Rollback (Real Lab) | SOA-C03 3.1.5",
+            "covers": [
+              5
+            ],
+            "videoId": "dfkzU9ZkTAU",
+            "captions": true,
+            "coverage": 0.16666666666666666,
+            "evidence": {
+              "coverage": 7.5,
+              "duration": 12,
+              "language": 10,
+              "freshness": 9.989468249143364,
+              "credibility": 0,
+              "educational": 10
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCxWUKh9lPFLNR6BBMYjSxew",
+            "estimated": true,
+            "rationale": "Covers: Rollback plans.",
+            "thumbnail": "https://i.ytimg.com/vi/dfkzU9ZkTAU/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:55:01.119Z",
+            "description": "",
+            "publishedAt": "2026-12-18T01:07:53Z",
+            "channelTitle": "DevOps Simplified",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              5
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 946,
             "languageConfirmed": true,
             "defaultAudioLanguage": "en"
           }
@@ -2632,12 +4128,16 @@
       "itemOrder": 1,
       "title": "Bonus Class: System Design for AI Products",
       "sourcing": {
-        "reason": "Chosen in topic review. Confirm teaching quality and coverage.",
+        "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
         "status": "selected",
         "backups": [],
+        "coverage": {
+          "total": 6,
+          "matched": 6
+        },
         "searched": 435,
-        "checkedAt": "2026-12-22T12:40:16.112Z",
-        "rationale": "AI system design, then queues, caching and limits for an LLM API.",
+        "checkedAt": "2026-12-22T15:55:01.139Z",
+        "rationale": "6 parts cover 6 of 6 outline points.",
         "waterfall": "5110621a772a072b6fa0407c6d76ebb1f858554f6f8ae206039f8178589c4ffb",
         "candidates": [
           {
@@ -2802,70 +4302,241 @@
       "videos": [
         {
           "orderIndex": 1,
-          "youtubeVideoId": "bJjuZyXhoEg",
-          "title": "AI System Design: Building Production AI Applications",
-          "durationSeconds": 3076,
+          "youtubeVideoId": "u-qz741AcEo",
+          "title": "Back-of-the-Envelope Capacity Estimation Explained Visually (Powers of 2, Latency, QPS, Storage)",
+          "durationSeconds": 1930,
           "youtubeStatus": "active",
           "metadata": {
-            "score": 0,
-            "title": "AI System Design: Building Production AI Applications",
-            "videoId": "bJjuZyXhoEg",
-            "captions": false,
-            "coverage": 0,
+            "score": 49,
+            "title": "Back-of-the-Envelope Capacity Estimation Explained Visually (Powers of 2, Latency, QPS, Storage)",
+            "covers": [
+              0
+            ],
+            "videoId": "u-qz741AcEo",
+            "captions": true,
+            "coverage": 0.16666666666666666,
+            "evidence": {
+              "coverage": 7.5,
+              "duration": 12,
+              "language": 10,
+              "freshness": 9.947247437014644,
+              "credibility": 0,
+              "educational": 10
+            },
             "language": "English",
             "available": true,
-            "channelId": "UCaikJq0we9DW2RZxXP2es1w",
-            "rationale": "AI system design, then queues, caching and limits for an LLM API.",
-            "thumbnail": "https://i.ytimg.com/vi/bJjuZyXhoEg/hqdefault.jpg",
+            "channelId": "UCd0L83mMeQ4Ioy4IjaSYhvA",
+            "estimated": true,
+            "rationale": "Covers: Capacity estimation.",
+            "thumbnail": "https://i.ytimg.com/vi/u-qz741AcEo/hqdefault.jpg",
             "embeddable": true,
-            "verifiedAt": "2026-12-22T12:40:15.966Z",
+            "verifiedAt": "2026-12-22T15:55:01.119Z",
             "description": "",
-            "publishedAt": "2026-11-13T20:24:21Z",
-            "channelTitle": "Abdul Zedan",
+            "publishedAt": "2026-11-29T13:00:08Z",
+            "channelTitle": "Dinesh Varyani",
             "privacyStatus": "public",
+            "matchedBullets": [
+              0
+            ],
             "defaultLanguage": "en",
-            "durationSeconds": 3076,
+            "durationSeconds": 1930,
             "languageConfirmed": true,
             "defaultAudioLanguage": "en"
           }
         },
         {
           "orderIndex": 2,
-          "youtubeVideoId": "R4d0yNWqb5o",
-          "title": "Design an LLM API Like a Senior Engineer (System Design)",
-          "durationSeconds": 603,
+          "youtubeVideoId": "1ISRd0bS714",
+          "title": "Message Queues in System Design Interviews w/ Meta Staff Engineer",
+          "durationSeconds": 1606,
           "youtubeStatus": "active",
           "metadata": {
-            "score": 42,
-            "title": "Design an LLM API Like a Senior Engineer (System Design)",
-            "videoId": "R4d0yNWqb5o",
+            "score": 0,
+            "title": "Message Queues in System Design Interviews w/ Meta Staff Engineer",
+            "covers": [
+              1
+            ],
+            "videoId": "1ISRd0bS714",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UC3kf-QFT6FZzDk9JsPg8Svg",
+            "rationale": "Covers: Queues and workers.",
+            "thumbnail": "https://i.ytimg.com/vi/1ISRd0bS714/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:55:01.118Z",
+            "description": "",
+            "publishedAt": "2026-03-01T17:00:01Z",
+            "channelTitle": "Hello Interview",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 1606,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 3,
+          "youtubeVideoId": "60J4wvwmYyE",
+          "title": "Every Type of Caching You Should Know in AI Systems | AI System Design Series Ep.11",
+          "durationSeconds": 1602,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 45,
+            "title": "Every Type of Caching You Should Know in AI Systems | AI System Design Series Ep.11",
+            "covers": [
+              2
+            ],
+            "videoId": "60J4wvwmYyE",
             "captions": false,
             "coverage": 0.16666666666666666,
             "evidence": {
               "coverage": 7.5,
-              "duration": 9,
+              "duration": 12,
               "language": 10,
-              "freshness": 9.906298400596581,
+              "freshness": 9.896854029404432,
               "credibility": 0,
               "educational": 6
             },
             "language": "English",
             "available": true,
-            "channelId": "UCKVmZLnZuAxPGZ5ak7TJHUw",
+            "channelId": "UCJ5QQPbEkB0jevapzoeKjmQ",
             "estimated": true,
-            "rationale": "AI system design, then queues, caching and limits for an LLM API.",
-            "thumbnail": "https://i.ytimg.com/vi/R4d0yNWqb5o/hqdefault.jpg",
+            "rationale": "Covers: Caching layers.",
+            "thumbnail": "https://i.ytimg.com/vi/60J4wvwmYyE/hqdefault.jpg",
             "embeddable": true,
-            "verifiedAt": "2026-12-22T12:40:15.966Z",
+            "verifiedAt": "2026-12-22T15:55:01.118Z",
             "description": "",
-            "publishedAt": "2026-11-11T11:00:19Z",
-            "channelTitle": "The Production Engineer",
+            "publishedAt": "2026-11-07T10:54:14Z",
+            "channelTitle": "Think in Models",
             "privacyStatus": "public",
             "matchedBullets": [
-              1
+              2
             ],
             "defaultLanguage": "en",
-            "durationSeconds": 603,
+            "durationSeconds": 1602,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-IN"
+          }
+        },
+        {
+          "orderIndex": 4,
+          "youtubeVideoId": "xYIY5vVz0xg",
+          "title": "DynamoDB Global Tables Explained (Multi-Region Deep Dive)",
+          "durationSeconds": 2019,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 45,
+            "title": "DynamoDB Global Tables Explained (Multi-Region Deep Dive)",
+            "covers": [
+              3
+            ],
+            "videoId": "xYIY5vVz0xg",
+            "captions": false,
+            "coverage": 0.16666666666666666,
+            "evidence": {
+              "coverage": 7.5,
+              "duration": 12,
+              "language": 10,
+              "freshness": 9.783243361926552,
+              "credibility": 0,
+              "educational": 6
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCtYs1EONAMEk2F_lLi8ntTA",
+            "estimated": true,
+            "rationale": "Covers: Multi-region trade-offs.",
+            "thumbnail": "https://i.ytimg.com/vi/xYIY5vVz0xg/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:55:01.119Z",
+            "description": "",
+            "publishedAt": "2026-09-18T15:48:38Z",
+            "channelTitle": "System Design Lab",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              3
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 2019,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 5,
+          "youtubeVideoId": "-Hi8Zgt0e9U",
+          "title": "AI Token Cost Management: Control Margins at Scale",
+          "durationSeconds": 2074,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 53,
+            "title": "AI Token Cost Management: Control Margins at Scale",
+            "covers": [
+              4
+            ],
+            "videoId": "-Hi8Zgt0e9U",
+            "captions": false,
+            "coverage": 0.3333333333333333,
+            "evidence": {
+              "coverage": 15,
+              "duration": 12,
+              "language": 10,
+              "freshness": 9.683005859681979,
+              "credibility": 0,
+              "educational": 6
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCJfQURxlI_pQdeJUGXtA_zw",
+            "estimated": true,
+            "rationale": "Covers: Cost controls.",
+            "thumbnail": "https://i.ytimg.com/vi/-Hi8Zgt0e9U/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:55:01.118Z",
+            "description": "",
+            "publishedAt": "2026-08-05T17:23:32Z",
+            "channelTitle": "Kong",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              2,
+              4
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 2074,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 6,
+          "youtubeVideoId": "2I3-lbnMXec",
+          "title": "Bulkhead Pattern Explained: Resilience in Microservices Architecture",
+          "durationSeconds": 408,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Bulkhead Pattern Explained: Resilience in Microservices Architecture",
+            "covers": [
+              5
+            ],
+            "videoId": "2I3-lbnMXec",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCzCsyvyrq38R6TnztEzOmgg",
+            "rationale": "Covers: Failure isolation.",
+            "thumbnail": "https://i.ytimg.com/vi/2I3-lbnMXec/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:55:01.118Z",
+            "description": "",
+            "publishedAt": "2024-10-17T14:15:51Z",
+            "channelTitle": "ByteMonk",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 408,
             "languageConfirmed": true,
             "defaultAudioLanguage": "en"
           }
@@ -2879,7 +4550,7 @@
       "itemOrder": 2,
       "title": "Bonus Class: Testing Strategy & Quality Gates",
       "sourcing": {
-        "reason": "Metadata estimate. Confirm teaching quality and coverage.",
+        "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
         "status": "selected",
         "backups": [
           {
@@ -2926,10 +4597,11 @@
         ],
         "coverage": {
           "total": 6,
-          "matched": 4
+          "matched": 6
         },
         "searched": 419,
-        "checkedAt": "2026-12-22T06:06:35.377Z",
+        "checkedAt": "2026-12-22T15:55:01.141Z",
+        "rationale": "6 parts cover 6 of 6 outline points.",
         "waterfall": "60a8144f769a46d17df65516453f3f67ef18e46b982d4f2a3904f70b47919a87",
         "candidates": [
           {
@@ -3135,107 +4807,258 @@
       "videos": [
         {
           "orderIndex": 1,
-          "youtubeVideoId": "DFOm0cOY5_s",
-          "title": "Software Testing Strategies for Beginners",
-          "durationSeconds": 388,
+          "youtubeVideoId": "r9HdJ8P6GQI",
+          "title": "JavaScript Testing Introduction Tutorial - Unit Tests, Integration Tests & e2e Tests",
+          "durationSeconds": 2386,
           "youtubeStatus": "active",
           "metadata": {
-            "focus": true,
-            "score": 28,
-            "title": "Software Testing Strategies for Beginners",
-            "videoId": "DFOm0cOY5_s",
-            "captions": true,
-            "coverage": 0.3333333333333333,
+            "score": 43,
+            "title": "JavaScript Testing Introduction Tutorial - Unit Tests, Integration Tests & e2e Tests",
+            "covers": [
+              0
+            ],
+            "videoId": "r9HdJ8P6GQI",
+            "captions": false,
+            "coverage": 0.16666666666666666,
             "evidence": {
-              "tier": -18,
-              "spine": 0,
-              "coverage": 15,
-              "duration": 9,
+              "coverage": 7.5,
+              "duration": 12,
               "language": 10,
-              "freshness": 8.440198680032703,
+              "freshness": 3.150723092086639,
               "credibility": 0,
-              "educational": 4
+              "educational": 10
             },
             "language": "English",
             "available": true,
-            "channelId": "UCgdHSFcXvkN6O3NXvif0-pA",
-            "discovery": {
-              "provider": "web"
-            },
+            "channelId": "UCSJbGtTlrDami-tDGPUV9-w",
             "estimated": true,
-            "thumbnail": "https://i.ytimg.com/vi/DFOm0cOY5_s/hqdefault.jpg",
+            "rationale": "Covers: Unit vs integration tests.",
+            "thumbnail": "https://i.ytimg.com/vi/r9HdJ8P6GQI/hqdefault.jpg",
             "embeddable": true,
-            "verifiedAt": "2026-12-22T06:06:35.307Z",
+            "verifiedAt": "2026-12-22T15:55:01.119Z",
             "description": "",
-            "publishedAt": "2025-02-06T14:14:52Z",
-            "channelTitle": "MATLAB",
+            "publishedAt": "2018-10-03T15:00:12Z",
+            "channelTitle": "Academind",
             "privacyStatus": "public",
             "matchedBullets": [
-              0,
-              4
+              0
             ],
             "defaultLanguage": "en",
-            "durationSeconds": 388,
+            "durationSeconds": 2386,
             "languageConfirmed": true,
             "defaultAudioLanguage": "en"
           }
         },
         {
           "orderIndex": 2,
-          "youtubeVideoId": "F6rv0ZSmmbs",
-          "title": "Test-First Development: Write the Failing Check First | Software Engineering Full Course, Lecture 8",
-          "durationSeconds": 2723,
+          "youtubeVideoId": "AU-IFWJe_mE",
+          "title": "Stop Guessing, Start Trusting: The Power of Contract Testing by Ashish Ghosh",
+          "durationSeconds": 2785,
           "youtubeStatus": "active",
           "metadata": {
-            "focus": true,
-            "score": 67,
-            "title": "Test-First Development: Write the Failing Check First | Software Engineering Full Course, Lecture 8",
-            "videoId": "F6rv0ZSmmbs",
-            "captions": true,
-            "coverage": 0.3333333333333333,
+            "score": 39,
+            "title": "Stop Guessing, Start Trusting: The Power of Contract Testing by Ashish Ghosh",
+            "covers": [
+              1
+            ],
+            "videoId": "AU-IFWJe_mE",
+            "captions": false,
+            "coverage": 0.16666666666666666,
             "evidence": {
-              "tier": 0,
-              "spine": 0,
-              "coverage": 15,
+              "coverage": 7.5,
               "duration": 12,
               "language": 10,
-              "freshness": 9.892153095477266,
+              "freshness": 9.411745186077734,
               "credibility": 0,
-              "educational": 20
+              "educational": 0
             },
             "language": "English",
             "available": true,
-            "channelId": "UCKzrgTDEZjOolJAshjgvSKw",
-            "discovery": {
-              "provider": "web"
-            },
+            "channelId": "UCCBVCTuk6uJrN3iFV_3vurg",
             "estimated": true,
-            "thumbnail": "https://i.ytimg.com/vi/F6rv0ZSmmbs/hqdefault.jpg",
+            "rationale": "Covers: Contract tests.",
+            "thumbnail": "https://i.ytimg.com/vi/AU-IFWJe_mE/hqdefault.jpg",
             "embeddable": true,
-            "verifiedAt": "2026-12-22T06:06:35.307Z",
+            "verifiedAt": "2026-12-22T15:55:01.118Z",
             "description": "",
-            "publishedAt": "2026-11-04T23:38:48Z",
-            "channelTitle": "SECourses",
+            "publishedAt": "2026-04-08T19:56:49Z",
+            "channelTitle": "Devoxx",
             "privacyStatus": "public",
             "matchedBullets": [
-              1,
+              1
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 2785,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-GB"
+          }
+        },
+        {
+          "orderIndex": 3,
+          "youtubeVideoId": "ho_NMGjHG4c",
+          "title": "Playwright Full Course with TypeScript | Locators, Fixtures, API Testing & Debugging 2026",
+          "durationSeconds": 3598,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 55,
+            "title": "Playwright Full Course with TypeScript | Locators, Fixtures, API Testing & Debugging 2026",
+            "covers": [
+              2
+            ],
+            "videoId": "ho_NMGjHG4c",
+            "captions": false,
+            "coverage": 0.16666666666666666,
+            "evidence": {
+              "coverage": 7.5,
+              "duration": 12,
+              "language": 10,
+              "freshness": 9.964904805287263,
+              "credibility": 0,
+              "educational": 16
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCCirqmENE__EHAKryHjXL2A",
+            "estimated": true,
+            "rationale": "Covers: Fixtures and factories.",
+            "thumbnail": "https://i.ytimg.com/vi/ho_NMGjHG4c/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:55:01.119Z",
+            "description": "",
+            "publishedAt": "2026-12-07T06:44:37Z",
+            "channelTitle": "OneStop4All",
+            "privacyStatus": "public",
+            "matchedBullets": [
               3
             ],
             "defaultLanguage": "en",
-            "durationSeconds": 2723,
+            "durationSeconds": 3598,
             "languageConfirmed": true,
             "defaultAudioLanguage": "en"
           }
+        },
+        {
+          "orderIndex": 4,
+          "youtubeVideoId": "2XpemZCUGmk",
+          "title": "6 Tips to Manage Flaky Tests in Playwright",
+          "durationSeconds": 523,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 44,
+            "title": "6 Tips to Manage Flaky Tests in Playwright",
+            "covers": [
+              3
+            ],
+            "videoId": "2XpemZCUGmk",
+            "captions": true,
+            "coverage": 0.16666666666666666,
+            "evidence": {
+              "coverage": 7.5,
+              "duration": 9,
+              "language": 10,
+              "freshness": 7.684907910719869,
+              "credibility": 0,
+              "educational": 10
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCcz_P5ztha3Tn-qkcTvKgxQ",
+            "estimated": true,
+            "rationale": "Covers: Flaky test control.",
+            "thumbnail": "https://i.ytimg.com/vi/2XpemZCUGmk/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:55:01.118Z",
+            "description": "",
+            "publishedAt": "2024-03-12T23:00:01Z",
+            "channelTitle": "Semaphore",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              3
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 523,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 5,
+          "youtubeVideoId": "zRgnUtNGmLQ",
+          "title": "How Real Companies Block Insecure Code? SonarQube Quality Gates Explained (2026)",
+          "durationSeconds": 827,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 36,
+            "title": "How Real Companies Block Insecure Code? SonarQube Quality Gates Explained (2026)",
+            "covers": [
+              4
+            ],
+            "videoId": "zRgnUtNGmLQ",
+            "captions": false,
+            "coverage": 0.16666666666666666,
+            "evidence": {
+              "coverage": 7.5,
+              "duration": 9,
+              "language": 10,
+              "freshness": 9.486763538735518,
+              "credibility": 0,
+              "educational": 0
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCl-HgHmS4p2OuluyW6TqkLQ",
+            "estimated": true,
+            "rationale": "Covers: CI quality gates.",
+            "thumbnail": "https://i.ytimg.com/vi/zRgnUtNGmLQ/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:55:01.119Z",
+            "description": "",
+            "publishedAt": "2026-05-11T17:04:48Z",
+            "channelTitle": "The Techzeen",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              4
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 827,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 6,
+          "youtubeVideoId": "Zs2IpqHzchw",
+          "title": "100% Code Coverage Is Useless",
+          "durationSeconds": 807,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "100% Code Coverage Is Useless",
+            "covers": [
+              5
+            ],
+            "videoId": "Zs2IpqHzchw",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCFbNIlppjAuEX4znoulh0Cw",
+            "rationale": "Covers: Coverage limits.",
+            "thumbnail": "https://i.ytimg.com/vi/Zs2IpqHzchw/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:55:01.118Z",
+            "description": "",
+            "publishedAt": "2024-07-13T16:00:27Z",
+            "channelTitle": "Web Dev Simplified",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 807,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-US"
+          }
         }
       ],
-      "fallbackSuggestions": [
-        {
-          "youtubeVideoId": "jnCfLOcuBTA",
-          "title": "Unlocking Testing Stability: Strategies and Tools for Handling Flakiness",
-          "durationSeconds": 3523,
-          "language": "English"
-        }
-      ]
+      "fallbackSuggestions": []
     }
   ]
 }

@@ -7,15 +7,16 @@
       "itemOrder": 1,
       "title": "Class 01: User Research, Empathy & Problem Discovery",
       "sourcing": {
-        "reason": "Metadata estimate. Confirm teaching quality and coverage.",
+        "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
         "status": "selected",
         "backups": [],
         "coverage": {
           "total": 6,
-          "matched": 3
+          "matched": 6
         },
         "searched": 798,
-        "checkedAt": "2026-12-22T06:07:52.811Z",
+        "checkedAt": "2026-12-22T15:54:58.682Z",
+        "rationale": "6 parts cover 6 of 6 outline points.",
         "waterfall": "747bdc81fbcfa2020cf242ed493337e0de34d0c9696f0c13e3985b95f62a10d8",
         "candidates": [
           {
@@ -143,6 +144,114 @@
       "videos": [
         {
           "orderIndex": 1,
+          "youtubeVideoId": "KZ6jj_EZUgM",
+          "title": "How to Conduct a User Interview for UX Designers (in 10 Minutes) - FREE Template Provided",
+          "durationSeconds": 592,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "How to Conduct a User Interview for UX Designers (in 10 Minutes) - FREE Template Provided",
+            "covers": [
+              0
+            ],
+            "videoId": "KZ6jj_EZUgM",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCZJkZy008cQjqkJeKpJu8tA",
+            "rationale": "Covers: User interview planning and avoiding leading questions.",
+            "thumbnail": "https://i.ytimg.com/vi/KZ6jj_EZUgM/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:58.678Z",
+            "description": "",
+            "publishedAt": "2021-02-14T11:21:36Z",
+            "channelTitle": "Mizko",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 592,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 2,
+          "youtubeVideoId": "ekerxw2HksY",
+          "title": "Jobs To Be Done | How to use JTBD in product design",
+          "durationSeconds": 610,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 39,
+            "title": "Jobs To Be Done | How to use JTBD in product design",
+            "covers": [
+              1
+            ],
+            "videoId": "ekerxw2HksY",
+            "captions": false,
+            "coverage": 0.16666666666666666,
+            "evidence": {
+              "coverage": 7.5,
+              "duration": 9,
+              "language": 10,
+              "freshness": 6.5372605521068365,
+              "credibility": 0,
+              "educational": 6
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCnvVoAUlmljcetRMyQQRyUg",
+            "estimated": true,
+            "rationale": "Covers: Jobs to Be Done (JTBD) framing.",
+            "thumbnail": "https://i.ytimg.com/vi/ekerxw2HksY/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:58.678Z",
+            "description": "",
+            "publishedAt": "2022-10-26T22:40:03Z",
+            "channelTitle": "Nick Babich",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              1
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 610,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 3,
+          "youtubeVideoId": "4fEkmEUIjv4",
+          "title": "Lec 47: AEIOU Framework & Empathy Mapping",
+          "durationSeconds": 1873,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Lec 47: AEIOU Framework & Empathy Mapping",
+            "covers": [
+              2
+            ],
+            "videoId": "4fEkmEUIjv4",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCCDzHkpuIuD1ZC0wsCXUuPQ",
+            "rationale": "Covers: Empathy mapping from behavioral observations.",
+            "thumbnail": "https://i.ytimg.com/vi/4fEkmEUIjv4/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:58.678Z",
+            "description": "",
+            "publishedAt": "2026-09-02T04:51:58Z",
+            "channelTitle": "NPTEL IIT Guwahati",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 1873,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-IN"
+          }
+        },
+        {
+          "orderIndex": 4,
           "youtubeVideoId": "LPdFElZAME8",
           "title": "Contextual Inquiry | Go into the Field to Observe and Interview Users | UX Method Mondays",
           "durationSeconds": 535,
@@ -151,6 +260,9 @@
             "focus": true,
             "score": 38,
             "title": "Contextual Inquiry | Go into the Field to Observe and Interview Users | UX Method Mondays",
+            "covers": [
+              3
+            ],
             "videoId": "LPdFElZAME8",
             "captions": false,
             "coverage": 0.3333333333333333,
@@ -189,50 +301,67 @@
           }
         },
         {
-          "orderIndex": 2,
-          "youtubeVideoId": "q0_RKbGZF8g",
-          "title": "Webinar: Qualitative Research 101 by Amazon Manager, PM, Pamela Brown",
-          "durationSeconds": 1516,
+          "orderIndex": 5,
+          "youtubeVideoId": "0kren9TD_iU",
+          "title": "Teresa Torres - Continuous Discovery Habits - Practical Advice for Product Teams [Exploring Product]",
+          "durationSeconds": 3234,
           "youtubeStatus": "active",
           "metadata": {
-            "focus": false,
-            "score": 48,
-            "title": "Webinar: Qualitative Research 101 by Amazon Manager, PM, Pamela Brown",
-            "videoId": "q0_RKbGZF8g",
+            "score": 0,
+            "title": "Teresa Torres - Continuous Discovery Habits - Practical Advice for Product Teams [Exploring Product]",
+            "covers": [
+              4
+            ],
+            "videoId": "0kren9TD_iU",
             "captions": false,
-            "coverage": 0.16666666666666666,
-            "evidence": {
-              "tier": 0,
-              "spine": 4,
-              "coverage": 7.5,
-              "duration": 12,
-              "language": 10,
-              "freshness": 6.265958629220854,
-              "credibility": 8,
-              "educational": 0
-            },
+            "coverage": 0,
             "language": "English",
             "available": true,
-            "channelId": "UC6hlQ0x6kPbAGjYkoz53cvA",
-            "discovery": {
-              "provider": "playlist",
-              "playlistId": "PLEXcbK4FvkxG_Zfq8-_CLkwqhqZQG-yVe"
-            },
-            "estimated": true,
-            "thumbnail": "https://i.ytimg.com/vi/q0_RKbGZF8g/hqdefault.jpg",
+            "channelId": "UCw3lZnAWGYEPnPYK4d2_WhQ",
+            "rationale": "Covers: Opportunity solution trees and problem framing.",
+            "thumbnail": "https://i.ytimg.com/vi/0kren9TD_iU/hqdefault.jpg",
             "embeddable": true,
-            "verifiedAt": "2026-12-22T06:07:51.680Z",
+            "verifiedAt": "2026-12-22T15:54:58.677Z",
             "description": "",
-            "publishedAt": "2022-06-29T15:00:12Z",
-            "channelTitle": "Product School",
+            "publishedAt": "2021-06-24T06:28:08Z",
+            "channelTitle": "Headway",
             "privacyStatus": "public",
-            "matchedBullets": [
+            "defaultLanguage": "en",
+            "durationSeconds": 3234,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-US"
+          }
+        },
+        {
+          "orderIndex": 6,
+          "youtubeVideoId": "mQSnndAoPQg",
+          "title": "Lec 48: Affinity Mapping",
+          "durationSeconds": 1224,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Lec 48: Affinity Mapping",
+            "covers": [
               5
             ],
+            "videoId": "mQSnndAoPQg",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCCDzHkpuIuD1ZC0wsCXUuPQ",
+            "rationale": "Covers: Synthesizing qualitative research themes.",
+            "thumbnail": "https://i.ytimg.com/vi/mQSnndAoPQg/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:58.678Z",
+            "description": "",
+            "publishedAt": "2026-09-02T04:56:09Z",
+            "channelTitle": "NPTEL IIT Guwahati",
+            "privacyStatus": "public",
             "defaultLanguage": "en",
-            "durationSeconds": 1516,
+            "durationSeconds": 1224,
             "languageConfirmed": true,
-            "defaultAudioLanguage": "en"
+            "defaultAudioLanguage": "en-IN"
           }
         }
       ],
@@ -244,12 +373,16 @@
       "itemOrder": 3,
       "title": "Class 02: Information Architecture, User Flows & Wireframing",
       "sourcing": {
-        "reason": "Chosen in topic review. Confirm teaching quality and coverage.",
+        "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
         "status": "selected",
         "backups": [],
+        "coverage": {
+          "total": 6,
+          "matched": 6
+        },
         "searched": 804,
-        "checkedAt": "2026-12-22T12:40:16.117Z",
-        "rationale": "Information architecture, then a user flow and wireframe built live.",
+        "checkedAt": "2026-12-22T15:54:58.683Z",
+        "rationale": "6 parts cover 6 of 6 outline points.",
         "waterfall": "23eaa224bf757189f2f69b9eb2c2f7160e9523c7fdb47faaf82c3928f1674e4d",
         "candidates": [
           {
@@ -297,6 +430,38 @@
       "videos": [
         {
           "orderIndex": 1,
+          "youtubeVideoId": "MHlULHjE5FM",
+          "title": "Don't Know How to Organize Your Interface? Card Sorting | UX Method Mondays | Zero to UX",
+          "durationSeconds": 470,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Don't Know How to Organize Your Interface? Card Sorting | UX Method Mondays | Zero to UX",
+            "covers": [
+              0
+            ],
+            "videoId": "MHlULHjE5FM",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCWJE3xgMkuekX376g3SiwrQ",
+            "rationale": "Covers: Open and closed card sorting.",
+            "thumbnail": "https://i.ytimg.com/vi/MHlULHjE5FM/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:58.678Z",
+            "description": "",
+            "publishedAt": "2019-03-19T15:00:03Z",
+            "channelTitle": "Kevin Liang | Zero to UX",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 470,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 2,
           "youtubeVideoId": "LZj69dLtoUg",
           "title": "ULTIMATE Beginner's Guide to Information Architecture | in English",
           "durationSeconds": 953,
@@ -304,6 +469,9 @@
           "metadata": {
             "score": 0,
             "title": "ULTIMATE Beginner's Guide to Information Architecture | in English",
+            "covers": [
+              1
+            ],
             "videoId": "LZj69dLtoUg",
             "captions": true,
             "coverage": 0,
@@ -325,7 +493,83 @@
           }
         },
         {
-          "orderIndex": 2,
+          "orderIndex": 3,
+          "youtubeVideoId": "LYYdw2UxH5A",
+          "title": "Tree testing in product design",
+          "durationSeconds": 418,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 39,
+            "title": "Tree testing in product design",
+            "covers": [
+              2
+            ],
+            "videoId": "LYYdw2UxH5A",
+            "captions": false,
+            "coverage": 0.16666666666666666,
+            "evidence": {
+              "coverage": 7.5,
+              "duration": 9,
+              "language": 10,
+              "freshness": 6.612723673457424,
+              "credibility": 0,
+              "educational": 6
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCnvVoAUlmljcetRMyQQRyUg",
+            "estimated": true,
+            "rationale": "Covers: Tree testing for findability validation.",
+            "thumbnail": "https://i.ytimg.com/vi/LYYdw2UxH5A/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:58.678Z",
+            "description": "",
+            "publishedAt": "2022-11-29T00:28:45Z",
+            "channelTitle": "Nick Babich",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              2
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 418,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 4,
+          "youtubeVideoId": "npMv06oJJrM",
+          "title": "UX Design Method - Task Flow Tutorial",
+          "durationSeconds": 580,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "UX Design Method - Task Flow Tutorial",
+            "covers": [
+              3
+            ],
+            "videoId": "npMv06oJJrM",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UC6S99cItv3AL293ngIXC5aQ",
+            "rationale": "Covers: Task flows and happy-path branching.",
+            "thumbnail": "https://i.ytimg.com/vi/npMv06oJJrM/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:58.678Z",
+            "description": "",
+            "publishedAt": "2022-02-04T11:00:11Z",
+            "channelTitle": "Wired to Create",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 580,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-US"
+          }
+        },
+        {
+          "orderIndex": 5,
           "youtubeVideoId": "9qPZ4o4n0sg",
           "title": "App Wireframe Design and User Flow UX - Whimsical Wireframe Tutorial",
           "durationSeconds": 2395,
@@ -333,6 +577,10 @@
           "metadata": {
             "score": 0,
             "title": "App Wireframe Design and User Flow UX - Whimsical Wireframe Tutorial",
+            "covers": [
+              3,
+              4
+            ],
             "videoId": "9qPZ4o4n0sg",
             "captions": false,
             "coverage": 0,
@@ -352,6 +600,38 @@
             "languageConfirmed": true,
             "defaultAudioLanguage": "en-US"
           }
+        },
+        {
+          "orderIndex": 6,
+          "youtubeVideoId": "dUYW7vEWDWg",
+          "title": "UX TUTORIAL: Designing an error message the right way",
+          "durationSeconds": 655,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "UX TUTORIAL: Designing an error message the right way",
+            "covers": [
+              5
+            ],
+            "videoId": "dUYW7vEWDWg",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCktI_HQAkbr-tJbdWnQ_osw",
+            "rationale": "Covers: Edge-state design: empty, loading, error, and denied states.",
+            "thumbnail": "https://i.ytimg.com/vi/dUYW7vEWDWg/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:58.678Z",
+            "description": "",
+            "publishedAt": "2025-03-10T13:00:53Z",
+            "channelTitle": "LogRocket",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 655,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
         }
       ],
       "fallbackSuggestions": []
@@ -362,15 +642,16 @@
       "itemOrder": 1,
       "title": "Class 03: Usability Testing & Qualitative Validation",
       "sourcing": {
-        "reason": "Metadata estimate. Confirm teaching quality and coverage.",
+        "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
         "status": "selected",
         "backups": [],
         "coverage": {
           "total": 6,
-          "matched": 2
+          "matched": 6
         },
         "searched": 816,
-        "checkedAt": "2026-12-22T06:08:08.718Z",
+        "checkedAt": "2026-12-22T15:54:58.684Z",
+        "rationale": "6 parts cover 6 of 6 outline points.",
         "waterfall": "e01acb47ce2fe8bd551123294101db2f262b8eb72cbe33cd369e6f19233cd6ee",
         "candidates": [
           {
@@ -574,94 +855,206 @@
       "videos": [
         {
           "orderIndex": 1,
-          "youtubeVideoId": "ZFl_4vsXCOQ",
-          "title": "Introduction + Walk-Thru - Heuristic Evaluation Template (1 of 2)",
-          "durationSeconds": 565,
+          "youtubeVideoId": "bYVrmCjVHFA",
+          "title": "Zero to UX | Method Mondays - USABILITY TESTING (BONUS TIP)",
+          "durationSeconds": 611,
           "youtubeStatus": "active",
           "metadata": {
-            "focus": false,
-            "score": 50,
-            "title": "Introduction + Walk-Thru - Heuristic Evaluation Template (1 of 2)",
-            "videoId": "ZFl_4vsXCOQ",
-            "captions": true,
-            "coverage": 0.16666666666666666,
-            "evidence": {
-              "tier": 12,
-              "spine": 0,
-              "coverage": 7.5,
-              "duration": 9,
-              "language": 10,
-              "freshness": 7.530800036784589,
-              "credibility": 0,
-              "educational": 4
-            },
+            "score": 0,
+            "title": "Zero to UX | Method Mondays - USABILITY TESTING (BONUS TIP)",
+            "covers": [
+              0
+            ],
+            "videoId": "bYVrmCjVHFA",
+            "captions": false,
+            "coverage": 0,
             "language": "English",
             "available": true,
-            "channelId": "UCWTrD1Rtxall8TiaY7Dda2A",
-            "discovery": {
-              "provider": "web"
-            },
-            "estimated": true,
-            "thumbnail": "https://i.ytimg.com/vi/ZFl_4vsXCOQ/hqdefault.jpg",
+            "channelId": "UCWJE3xgMkuekX376g3SiwrQ",
+            "rationale": "Covers: Moderated usability test facilitation.",
+            "thumbnail": "https://i.ytimg.com/vi/bYVrmCjVHFA/hqdefault.jpg",
             "embeddable": true,
-            "verifiedAt": "2026-12-22T06:08:01.281Z",
+            "verifiedAt": "2026-12-22T15:54:58.678Z",
             "description": "",
-            "publishedAt": "2024-01-05T00:07:39Z",
-            "channelTitle": "Jason Ogle",
+            "publishedAt": "2019-01-31T21:10:14Z",
+            "channelTitle": "Kevin Liang | Zero to UX",
             "privacyStatus": "public",
-            "matchedBullets": [
-              3
-            ],
             "defaultLanguage": "en",
-            "durationSeconds": 565,
+            "durationSeconds": 611,
             "languageConfirmed": true,
             "defaultAudioLanguage": "en"
           }
         },
         {
           "orderIndex": 2,
-          "youtubeVideoId": "r3j_dwMbLo0",
-          "title": "User Testing vs Usability Testing",
-          "durationSeconds": 378,
+          "youtubeVideoId": "nfVKAj9X2E8",
+          "title": "Lec 35: Think-Aloud Protocol",
+          "durationSeconds": 1723,
           "youtubeStatus": "active",
           "metadata": {
-            "focus": true,
-            "score": 42,
-            "title": "User Testing vs Usability Testing",
-            "videoId": "r3j_dwMbLo0",
-            "captions": true,
+            "score": 0,
+            "title": "Lec 35: Think-Aloud Protocol",
+            "covers": [
+              1
+            ],
+            "videoId": "nfVKAj9X2E8",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCCDzHkpuIuD1ZC0wsCXUuPQ",
+            "rationale": "Covers: Think-aloud protocol and non-leading prompts.",
+            "thumbnail": "https://i.ytimg.com/vi/nfVKAj9X2E8/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:58.678Z",
+            "description": "",
+            "publishedAt": "2026-08-21T06:57:28Z",
+            "channelTitle": "NPTEL IIT Guwahati",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 1723,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-IN"
+          }
+        },
+        {
+          "orderIndex": 3,
+          "youtubeVideoId": "Yya05TLpp2Y",
+          "title": "UX Researcher Conducts a Cafe Usability Test | [FOLLOW ALONG] PART 4 | FREE SCRIPT | Zero to UX",
+          "durationSeconds": 534,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "UX Researcher Conducts a Cafe Usability Test | [FOLLOW ALONG] PART 4 | FREE SCRIPT | Zero to UX",
+            "covers": [
+              2
+            ],
+            "videoId": "Yya05TLpp2Y",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCWJE3xgMkuekX376g3SiwrQ",
+            "rationale": "Covers: Writing realistic scenario task scripts.",
+            "thumbnail": "https://i.ytimg.com/vi/Yya05TLpp2Y/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:58.678Z",
+            "description": "",
+            "publishedAt": "2019-10-22T16:00:11Z",
+            "channelTitle": "Kevin Liang | Zero to UX",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 534,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 4,
+          "youtubeVideoId": "joEo6ok7Mw0",
+          "title": "Lec 33: Heuristic Evaluation - Part 1: Nielsen's Ten Heuristics",
+          "durationSeconds": 1688,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 54,
+            "title": "Lec 33: Heuristic Evaluation - Part 1: Nielsen's Ten Heuristics",
+            "covers": [
+              3
+            ],
+            "videoId": "joEo6ok7Mw0",
+            "captions": false,
             "coverage": 0.16666666666666666,
             "evidence": {
-              "tier": 0,
-              "spine": 0,
               "coverage": 7.5,
-              "duration": 9,
+              "duration": 12,
               "language": 10,
-              "freshness": 5.868780005661605,
-              "credibility": 0,
-              "educational": 10
+              "freshness": 9.718513219108338,
+              "credibility": 15,
+              "educational": 0
             },
             "language": "English",
             "available": true,
-            "channelId": "UCEJoWrOlhCmgq2erj_5HYvQ",
-            "discovery": {
-              "provider": "local"
-            },
+            "channelId": "UCCDzHkpuIuD1ZC0wsCXUuPQ",
             "estimated": true,
-            "thumbnail": "https://i.ytimg.com/vi/r3j_dwMbLo0/hqdefault.jpg",
+            "rationale": "Covers: Nielsen heuristic evaluation audits.",
+            "thumbnail": "https://i.ytimg.com/vi/joEo6ok7Mw0/hqdefault.jpg",
             "embeddable": true,
-            "verifiedAt": "2026-12-22T06:08:08.614Z",
+            "verifiedAt": "2026-12-22T15:54:58.678Z",
             "description": "",
-            "publishedAt": "2022-01-06T13:00:23Z",
-            "channelTitle": "Kerev Design",
+            "publishedAt": "2026-08-21T06:54:02Z",
+            "channelTitle": "NPTEL IIT Guwahati",
             "privacyStatus": "public",
             "matchedBullets": [
-              4
+              3
             ],
             "defaultLanguage": "en",
-            "durationSeconds": 378,
+            "durationSeconds": 1688,
             "languageConfirmed": true,
-            "defaultAudioLanguage": "en"
+            "defaultAudioLanguage": "en-IN"
+          }
+        },
+        {
+          "orderIndex": 5,
+          "youtubeVideoId": "VLjKQQg-Hcc",
+          "title": "Lec 32: Foundations of Usability Evaluation",
+          "durationSeconds": 820,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Lec 32: Foundations of Usability Evaluation",
+            "covers": [
+              4
+            ],
+            "videoId": "VLjKQQg-Hcc",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCCDzHkpuIuD1ZC0wsCXUuPQ",
+            "rationale": "Covers: Task completion rate and time-on-task.",
+            "thumbnail": "https://i.ytimg.com/vi/VLjKQQg-Hcc/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:58.678Z",
+            "description": "",
+            "publishedAt": "2026-08-21T06:48:28Z",
+            "channelTitle": "NPTEL IIT Guwahati",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 820,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-IN"
+          }
+        },
+        {
+          "orderIndex": 6,
+          "youtubeVideoId": "FYNU75VIa1I",
+          "title": "Lec 34: Heuristic Evaluation - Part 2: Process, Severity Rating & Case Study",
+          "durationSeconds": 1291,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Lec 34: Heuristic Evaluation - Part 2: Process, Severity Rating & Case Study",
+            "covers": [
+              5
+            ],
+            "videoId": "FYNU75VIa1I",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCCDzHkpuIuD1ZC0wsCXUuPQ",
+            "rationale": "Covers: Severity scoring and prioritized fix plans.",
+            "thumbnail": "https://i.ytimg.com/vi/FYNU75VIa1I/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:58.678Z",
+            "description": "",
+            "publishedAt": "2026-08-21T06:59:47Z",
+            "channelTitle": "NPTEL IIT Guwahati",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 1291,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-IN"
           }
         }
       ],
@@ -673,16 +1066,16 @@
       "itemOrder": 3,
       "title": "Class 04: Core Product Metrics, Funnels & Activation",
       "sourcing": {
-        "reason": "Chosen in topic review. Confirm teaching quality and coverage.",
+        "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
         "status": "selected",
         "backups": [],
         "coverage": {
           "total": 6,
-          "matched": 2
+          "matched": 6
         },
         "searched": 747,
-        "checkedAt": "2026-12-22T10:01:10.802Z",
-        "rationale": "The AARRR funnel with a worked example, then metrics, KPIs and event tracking.",
+        "checkedAt": "2026-12-22T15:54:58.685Z",
+        "rationale": "6 parts cover 6 of 6 outline points.",
         "waterfall": "22a5763c9c876b7ffc75040a1301971e26d9733f31da22944526e210d9941af5",
         "candidates": [
           {
@@ -857,6 +1250,9 @@
           "metadata": {
             "score": 40,
             "title": "Measure Product Success Using AARRR Framework for Product Metrics !",
+            "covers": [
+              0
+            ],
             "videoId": "CYaSxvkW8K0",
             "captions": false,
             "coverage": 0.16666666666666666,
@@ -891,6 +1287,158 @@
         },
         {
           "orderIndex": 2,
+          "youtubeVideoId": "yNKA8g-hgGQ",
+          "title": "Activation - Part 02: How to setup your funnels & analyze without analytics support. ⬇️ webinar link",
+          "durationSeconds": 426,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Activation - Part 02: How to setup your funnels & analyze without analytics support. ⬇️ webinar link",
+            "covers": [
+              1
+            ],
+            "videoId": "yNKA8g-hgGQ",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCktnIcaUldNmeOPxKuV98QA",
+            "rationale": "Covers: Defining core activation events and time-to-value.",
+            "thumbnail": "https://i.ytimg.com/vi/yNKA8g-hgGQ/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:58.678Z",
+            "description": "",
+            "publishedAt": "2022-11-08T17:11:08Z",
+            "channelTitle": "UXCam: Product Analytics",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 426,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 3,
+          "youtubeVideoId": "GOLv8xbd6t0",
+          "title": "Make a Cohort Analysis in Excel",
+          "durationSeconds": 894,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 42,
+            "title": "Make a Cohort Analysis in Excel",
+            "covers": [
+              2
+            ],
+            "videoId": "GOLv8xbd6t0",
+            "captions": false,
+            "coverage": 0.16666666666666666,
+            "evidence": {
+              "coverage": 7.5,
+              "duration": 9,
+              "language": 10,
+              "freshness": 9.308486791216696,
+              "credibility": 0,
+              "educational": 6
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCkHdBeQ4DuvBXTahMYZVlMA",
+            "estimated": true,
+            "rationale": "Covers: Week-by-week retention cohort tables.",
+            "thumbnail": "https://i.ytimg.com/vi/GOLv8xbd6t0/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:58.678Z",
+            "description": "",
+            "publishedAt": "2026-02-22T13:45:02Z",
+            "channelTitle": "Kenji Explains",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              2
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 894,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-US"
+          }
+        },
+        {
+          "orderIndex": 4,
+          "youtubeVideoId": "fh7GHBmWJWc",
+          "title": "How to Use Product Engagement Score (PES) to Increase Your Product Engagement  | Rob Brazer",
+          "durationSeconds": 876,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "How to Use Product Engagement Score (PES) to Increase Your Product Engagement  | Rob Brazer",
+            "covers": [
+              3
+            ],
+            "videoId": "fh7GHBmWJWc",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UChJxmQch29zsNI5V44zMTGw",
+            "rationale": "Covers: DAU/MAU stickiness and engagement loops.",
+            "thumbnail": "https://i.ytimg.com/vi/fh7GHBmWJWc/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:58.678Z",
+            "description": "",
+            "publishedAt": "2023-07-19T15:00:12Z",
+            "channelTitle": "ProductLed",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 876,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 5,
+          "youtubeVideoId": "zEr5OyCMHOs",
+          "title": "Vanity vs Actionable Metrics",
+          "durationSeconds": 395,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 39,
+            "title": "Vanity vs Actionable Metrics",
+            "covers": [
+              4
+            ],
+            "videoId": "zEr5OyCMHOs",
+            "captions": true,
+            "coverage": 0.16666666666666666,
+            "evidence": {
+              "coverage": 7.5,
+              "duration": 9,
+              "language": 10,
+              "freshness": 8.101074762629816,
+              "credibility": 0,
+              "educational": 4
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCrIB1cbZde5WXU8N4tMOtYw",
+            "estimated": true,
+            "rationale": "Covers: Spotting vanity metrics vs actionable signals.",
+            "thumbnail": "https://i.ytimg.com/vi/zEr5OyCMHOs/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:58.678Z",
+            "description": "",
+            "publishedAt": "2024-09-11T08:44:31Z",
+            "channelTitle": "Contineofy",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              4
+            ],
+            "defaultLanguage": "en-US",
+            "durationSeconds": 395,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-US"
+          }
+        },
+        {
+          "orderIndex": 6,
           "youtubeVideoId": "N-Igkw7__z0",
           "title": "Analytics for Product Managers Masterclass | Metrics - KPIs - Events - Mixpanel | HelloPM",
           "durationSeconds": 7800,
@@ -898,6 +1446,9 @@
           "metadata": {
             "score": 51,
             "title": "Analytics for Product Managers Masterclass | Metrics - KPIs - Events - Mixpanel | HelloPM",
+            "covers": [
+              5
+            ],
             "videoId": "N-Igkw7__z0",
             "captions": false,
             "coverage": 0.16666666666666666,
@@ -939,16 +1490,16 @@
       "itemOrder": 1,
       "title": "Class 05: PRDs, Product Specs & Outcome-Driven Roadmapping",
       "sourcing": {
-        "reason": "Chosen in topic review. Confirm teaching quality and coverage.",
+        "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
         "status": "selected",
         "backups": [],
         "coverage": {
           "total": 6,
-          "matched": 2
+          "matched": 6
         },
         "searched": 817,
-        "checkedAt": "2026-12-22T12:40:16.118Z",
-        "rationale": "PRDs with acceptance criteria, then outcome-driven roadmaps.",
+        "checkedAt": "2026-12-22T15:54:58.686Z",
+        "rationale": "5 parts cover 6 of 6 outline points.",
         "waterfall": "38786607a0762f30dbea110571afa58c5f69d508c4c56e0e202966102d3ec2ab",
         "candidates": [
           {
@@ -1079,6 +1630,38 @@
       "videos": [
         {
           "orderIndex": 1,
+          "youtubeVideoId": "JJzODsXsCt0",
+          "title": "How to Write a Product Requirements Document - Create PRD | Free Notion Template",
+          "durationSeconds": 513,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "How to Write a Product Requirements Document - Create PRD | Free Notion Template",
+            "covers": [
+              0
+            ],
+            "videoId": "JJzODsXsCt0",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UC_gl5BtaGFDtB-imTWBWTpw",
+            "rationale": "Covers: PRD structure: problem, evidence, goals, and metrics.",
+            "thumbnail": "https://i.ytimg.com/vi/JJzODsXsCt0/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:58.678Z",
+            "description": "",
+            "publishedAt": "2023-09-18T18:14:46Z",
+            "channelTitle": "HelloPM",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 513,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 2,
           "youtubeVideoId": "O-6udgTDJGs",
           "title": "Product Requirements and PRDs | Problem Statements, User Stories, Acceptance Criteria & Specificatio",
           "durationSeconds": 1144,
@@ -1086,6 +1669,10 @@
           "metadata": {
             "score": 45,
             "title": "Product Requirements and PRDs | Problem Statements, User Stories, Acceptance Criteria & Specificatio",
+            "covers": [
+              1,
+              2
+            ],
             "videoId": "O-6udgTDJGs",
             "captions": false,
             "coverage": 0.16666666666666666,
@@ -1119,42 +1706,109 @@
           }
         },
         {
-          "orderIndex": 2,
-          "youtubeVideoId": "fVGw_2Enqf4",
-          "title": "EP:5 How Real PMs Build Product Roadmaps (Outcome-Driven & Practical - Step by Step) #productroadmap",
-          "durationSeconds": 761,
+          "orderIndex": 3,
+          "youtubeVideoId": "EW_TzyaJiEU",
+          "title": "Outcome Based Roadmapping with Janna Bastow, co-founder and CEO of ProdPad",
+          "durationSeconds": 3871,
           "youtubeStatus": "active",
           "metadata": {
-            "score": 36,
-            "title": "EP:5 How Real PMs Build Product Roadmaps (Outcome-Driven & Practical - Step by Step) #productroadmap",
-            "videoId": "fVGw_2Enqf4",
+            "score": 43,
+            "title": "Outcome Based Roadmapping with Janna Bastow, co-founder and CEO of ProdPad",
+            "covers": [
+              3
+            ],
+            "videoId": "EW_TzyaJiEU",
             "captions": false,
             "coverage": 0.16666666666666666,
             "evidence": {
               "coverage": 7.5,
-              "duration": 9,
+              "duration": 12,
               "language": 10,
-              "freshness": 9.23306231784631,
+              "freshness": 7.030595596464877,
               "credibility": 0,
-              "educational": 0
+              "educational": 6
             },
             "language": "English",
             "available": true,
-            "channelId": "UCWI-psa2hAsttQtEyz0IjJg",
+            "channelId": "UCM8lDEBYcDNff3ifdb9qGMw",
             "estimated": true,
-            "rationale": "PRDs with acceptance criteria, then outcome-driven roadmaps.",
-            "thumbnail": "https://i.ytimg.com/vi/fVGw_2Enqf4/hqdefault.jpg",
+            "rationale": "Covers: Now-Next-Later outcome roadmapping.",
+            "thumbnail": "https://i.ytimg.com/vi/EW_TzyaJiEU/hqdefault.jpg",
             "embeddable": true,
-            "verifiedAt": "2026-12-22T12:40:15.966Z",
+            "verifiedAt": "2026-12-22T15:54:58.678Z",
             "description": "",
-            "publishedAt": "2026-01-20T09:06:01Z",
-            "channelTitle": "PM Lens",
+            "publishedAt": "2023-05-31T04:09:27Z",
+            "channelTitle": "Product People",
             "privacyStatus": "public",
             "matchedBullets": [
               3
             ],
+            "defaultLanguage": "en-US",
+            "durationSeconds": 3871,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-US"
+          }
+        },
+        {
+          "orderIndex": 4,
+          "youtubeVideoId": "SW22I9FWA5s",
+          "title": "Stakeholder Management for Product Managers | Alignment, Communication, Dependencies & Decision-Maki",
+          "durationSeconds": 1171,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Stakeholder Management for Product Managers | Alignment, Communication, Dependencies & Decision-Maki",
+            "covers": [
+              4
+            ],
+            "videoId": "SW22I9FWA5s",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCkpph0xla7hpJsfRtYGH5ug",
+            "rationale": "Covers: Cross-team dependency mapping and sequencing.",
+            "thumbnail": "https://i.ytimg.com/vi/SW22I9FWA5s/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:58.678Z",
+            "description": "",
+            "publishedAt": "2026-12-13T08:00:12Z",
+            "channelTitle": "Fintech by CandiMentor",
+            "privacyStatus": "public",
             "defaultLanguage": "en",
-            "durationSeconds": 761,
+            "durationSeconds": 1171,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-US"
+          }
+        },
+        {
+          "orderIndex": 5,
+          "youtubeVideoId": "6H6zfCNeqek",
+          "title": "Architecture Decision Records (ADR) as a LOG that answers \"WHY?\"",
+          "durationSeconds": 618,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Architecture Decision Records (ADR) as a LOG that answers \"WHY?\"",
+            "covers": [
+              5
+            ],
+            "videoId": "6H6zfCNeqek",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UC3RKA4vunFAfrfxiJhPEplw",
+            "rationale": "Covers: Decision trade-off logs for engineering alignment.",
+            "thumbnail": "https://i.ytimg.com/vi/6H6zfCNeqek/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:58.678Z",
+            "description": "",
+            "publishedAt": "2021-07-14T14:00:02Z",
+            "channelTitle": "CodeOpinion",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 618,
             "languageConfirmed": true,
             "defaultAudioLanguage": "en"
           }
@@ -1168,7 +1822,7 @@
       "itemOrder": 3,
       "title": "Class 06: Prioritization Frameworks — RICE, Kano & Opportunity Sizing",
       "sourcing": {
-        "reason": "Metadata estimate. Confirm teaching quality and coverage.",
+        "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
         "status": "selected",
         "backups": [
           {
@@ -1294,10 +1948,11 @@
         ],
         "coverage": {
           "total": 6,
-          "matched": 3
+          "matched": 6
         },
         "searched": 781,
-        "checkedAt": "2026-12-22T05:27:59.139Z",
+        "checkedAt": "2026-12-22T15:54:58.688Z",
+        "rationale": "5 parts cover 6 of 6 outline points.",
         "waterfall": "1eb5be80a940ebb5422b72b2f69f59b088fbd5d7ac9f8902a770b5d0c2ed658e",
         "candidates": [
           {
@@ -1501,72 +2156,191 @@
       "videos": [
         {
           "orderIndex": 1,
-          "youtubeVideoId": "UGhyVoVRJbA",
-          "title": "16 product prioritization frameworks tier-list",
-          "durationSeconds": 2828,
+          "youtubeVideoId": "NLdzE2Qw37A",
+          "title": "Rice Prioritization Framework: Explanation with Examples",
+          "durationSeconds": 1893,
           "youtubeStatus": "active",
           "metadata": {
-            "score": 60,
-            "title": "16 product prioritization frameworks tier-list",
-            "videoId": "UGhyVoVRJbA",
+            "score": 51,
+            "title": "Rice Prioritization Framework: Explanation with Examples",
+            "covers": [
+              0,
+              1
+            ],
+            "videoId": "NLdzE2Qw37A",
             "captions": false,
-            "coverage": 0.5,
+            "coverage": 0.16666666666666666,
             "evidence": {
-              "tier": 0,
-              "spine": 0,
-              "coverage": 22.5,
+              "coverage": 7.5,
               "duration": 12,
               "language": 10,
-              "freshness": 9.824749370278475,
+              "freshness": 5.947868693885678,
+              "credibility": 0,
+              "educational": 16
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCUtVjU4OguGEe26LSMAe8aQ",
+            "estimated": true,
+            "rationale": "Covers: RICE scoring: reach, impact, confidence, and effort; Calibrating confidence multipliers with evidence.",
+            "thumbnail": "https://i.ytimg.com/vi/NLdzE2Qw37A/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:58.678Z",
+            "description": "",
+            "publishedAt": "2022-02-10T14:44:12Z",
+            "channelTitle": "dezkr",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              0
+            ],
+            "defaultLanguage": "en-US",
+            "durationSeconds": 1893,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-IN"
+          }
+        },
+        {
+          "orderIndex": 2,
+          "youtubeVideoId": "lbAsERIN6uM",
+          "title": "📈 Testing User Delight Using the Kano Model with Stefanie Stanislawski, Senior PM at Personio",
+          "durationSeconds": 3579,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "📈 Testing User Delight Using the Kano Model with Stefanie Stanislawski, Senior PM at Personio",
+            "covers": [
+              2
+            ],
+            "videoId": "lbAsERIN6uM",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCM8lDEBYcDNff3ifdb9qGMw",
+            "rationale": "Covers: Kano model: must-haves, performance, and delighters.",
+            "thumbnail": "https://i.ytimg.com/vi/lbAsERIN6uM/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:58.678Z",
+            "description": "",
+            "publishedAt": "2022-04-20T05:34:25Z",
+            "channelTitle": "Product People",
+            "privacyStatus": "public",
+            "defaultLanguage": "en-US",
+            "durationSeconds": 3579,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-US"
+          }
+        },
+        {
+          "orderIndex": 3,
+          "youtubeVideoId": "W15q3jQfG5U",
+          "title": "Customer and Market Discovery | User Research, Market Analysis, Problems & Opportunity Assessment",
+          "durationSeconds": 1230,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Customer and Market Discovery | User Research, Market Analysis, Problems & Opportunity Assessment",
+            "covers": [
+              3
+            ],
+            "videoId": "W15q3jQfG5U",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCkpph0xla7hpJsfRtYGH5ug",
+            "rationale": "Covers: Opportunity sizing and revenue/retention upside.",
+            "thumbnail": "https://i.ytimg.com/vi/W15q3jQfG5U/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:58.678Z",
+            "description": "",
+            "publishedAt": "2026-12-10T13:30:06Z",
+            "channelTitle": "Fintech by CandiMentor",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 1230,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-US"
+          }
+        },
+        {
+          "orderIndex": 4,
+          "youtubeVideoId": "3Tlr9V4yi7c",
+          "title": "🍙 Cost of Delay Meets RICE: A Better Way to Build What Matters",
+          "durationSeconds": 3228,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 44,
+            "title": "🍙 Cost of Delay Meets RICE: A Better Way to Build What Matters",
+            "covers": [
+              4
+            ],
+            "videoId": "3Tlr9V4yi7c",
+            "captions": false,
+            "coverage": 0.16666666666666666,
+            "evidence": {
+              "coverage": 7.5,
+              "duration": 12,
+              "language": 10,
+              "freshness": 8.97901755607207,
               "credibility": 0,
               "educational": 6
             },
             "language": "English",
             "available": true,
-            "channelId": "UC5DcTVbjHUrbceXQaiMO-3A",
-            "discovery": {
-              "provider": "web"
-            },
+            "channelId": "UCM8lDEBYcDNff3ifdb9qGMw",
             "estimated": true,
-            "thumbnail": "https://i.ytimg.com/vi/UGhyVoVRJbA/hqdefault.jpg",
+            "rationale": "Covers: Cost of delay and deadline sensitivity.",
+            "thumbnail": "https://i.ytimg.com/vi/3Tlr9V4yi7c/hqdefault.jpg",
             "embeddable": true,
-            "verifiedAt": "2026-12-22T05:27:58.966Z",
+            "verifiedAt": "2026-12-22T15:54:58.677Z",
             "description": "",
-            "publishedAt": "2026-10-06T09:58:12Z",
-            "channelTitle": "Uxcel",
+            "publishedAt": "2025-10-01T03:59:52Z",
+            "channelTitle": "Product People",
             "privacyStatus": "public",
             "matchedBullets": [
-              0,
-              2,
               4
             ],
-            "defaultLanguage": "en",
-            "durationSeconds": 2828,
+            "defaultLanguage": "en-US",
+            "durationSeconds": 3228,
             "languageConfirmed": true,
-            "defaultAudioLanguage": "en"
+            "defaultAudioLanguage": "en-US"
+          }
+        },
+        {
+          "orderIndex": 5,
+          "youtubeVideoId": "EbAoH1ao9Mk",
+          "title": "How To Say No As A Product Manager",
+          "durationSeconds": 617,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "How To Say No As A Product Manager",
+            "covers": [
+              5
+            ],
+            "videoId": "EbAoH1ao9Mk",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCUtVjU4OguGEe26LSMAe8aQ",
+            "rationale": "Covers: Handling stakeholder requests with transparent trade-offs.",
+            "thumbnail": "https://i.ytimg.com/vi/EbAoH1ao9Mk/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:58.678Z",
+            "description": "",
+            "publishedAt": "2022-02-11T16:54:25Z",
+            "channelTitle": "dezkr",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 617,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-US"
           }
         }
       ],
-      "fallbackSuggestions": [
-        {
-          "youtubeVideoId": "RZyIWWyDM3c",
-          "title": "Prioritization Frameworks for SaaS Products  #prioritizationframework #productframeworks #saas",
-          "durationSeconds": 1048,
-          "language": "English"
-        },
-        {
-          "youtubeVideoId": "NkxJqW_IK-A",
-          "title": "RICE vs MoSCoW vs Kano: Product Prioritization Frameworks Explained",
-          "durationSeconds": 596,
-          "language": "English"
-        },
-        {
-          "youtubeVideoId": "A32yHlkVGHk",
-          "title": "The Kano Model: Project, Product, or Feature Prioritisation",
-          "durationSeconds": 482,
-          "language": "English"
-        }
-      ]
+      "fallbackSuggestions": []
     },
     {
       "itemKey": "m04-i01-class-07-north-star-metrics-a-b-testing-experimentation",
@@ -1574,15 +2348,16 @@
       "itemOrder": 1,
       "title": "Class 07: North Star Metrics & A/B Testing Experimentation",
       "sourcing": {
-        "reason": "Metadata estimate. Confirm teaching quality and coverage.",
+        "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
         "status": "selected",
         "backups": [],
         "coverage": {
           "total": 6,
-          "matched": 2
+          "matched": 6
         },
         "searched": 796,
-        "checkedAt": "2026-12-22T09:13:55.404Z",
+        "checkedAt": "2026-12-22T15:54:58.688Z",
+        "rationale": "5 parts cover 6 of 6 outline points.",
         "waterfall": "fc4423dc2fafd40bfe011f5add6e801fd22ad957822c21037de3d701f439d89b",
         "candidates": [
           {
@@ -1786,48 +2561,47 @@
       "videos": [
         {
           "orderIndex": 1,
-          "youtubeVideoId": "xy90pNAEzKc",
-          "title": "How to FIND your North Star Metric | Product Framework",
-          "durationSeconds": 442,
+          "youtubeVideoId": "ww1NyaXsRxE",
+          "title": "The Metric Hierarchy Every AI PM Should Know (NSM, Inputs, Guardrails)",
+          "durationSeconds": 548,
           "youtubeStatus": "active",
           "metadata": {
-            "focus": true,
-            "score": 40,
-            "title": "How to FIND your North Star Metric | Product Framework",
-            "videoId": "xy90pNAEzKc",
+            "score": 42,
+            "title": "The Metric Hierarchy Every AI PM Should Know (NSM, Inputs, Guardrails)",
+            "covers": [
+              0,
+              1
+            ],
+            "videoId": "ww1NyaXsRxE",
             "captions": false,
             "coverage": 0.16666666666666666,
             "evidence": {
-              "tier": 0,
-              "spine": 0,
               "coverage": 7.5,
               "duration": 9,
               "language": 10,
-              "freshness": 7.518709904375913,
+              "freshness": 9.821952406393388,
               "credibility": 0,
               "educational": 6
             },
             "language": "English",
             "available": true,
-            "channelId": "UCktnIcaUldNmeOPxKuV98QA",
-            "discovery": {
-              "provider": "web"
-            },
+            "channelId": "UCbygDe8SRwTaEiFwHdoQxgg",
             "estimated": true,
-            "thumbnail": "https://i.ytimg.com/vi/xy90pNAEzKc/hqdefault.jpg",
+            "rationale": "Covers: North Star metrics and input driver trees; Selecting safety guardrail metrics before launch.",
+            "thumbnail": "https://i.ytimg.com/vi/ww1NyaXsRxE/hqdefault.jpg",
             "embeddable": true,
-            "verifiedAt": "2026-12-22T09:13:55.215Z",
+            "verifiedAt": "2026-12-22T15:54:58.678Z",
             "description": "",
-            "publishedAt": "2023-12-30T20:02:43Z",
-            "channelTitle": "UXCam: Product Analytics",
+            "publishedAt": "2026-10-05T14:59:53Z",
+            "channelTitle": "The Swag Wala PM",
             "privacyStatus": "public",
             "matchedBullets": [
               0
             ],
             "defaultLanguage": "en",
-            "durationSeconds": 442,
+            "durationSeconds": 548,
             "languageConfirmed": true,
-            "defaultAudioLanguage": "en"
+            "defaultAudioLanguage": "en-IN"
           }
         },
         {
@@ -1840,6 +2614,10 @@
             "focus": true,
             "score": 42,
             "title": "Complete Guide To A/B Testing | Data Analytics | Community Webinar",
+            "covers": [
+              2,
+              3
+            ],
             "videoId": "c2afh8WBEMQ",
             "captions": true,
             "coverage": 0.16666666666666666,
@@ -1875,6 +2653,114 @@
             "languageConfirmed": true,
             "defaultAudioLanguage": "en"
           }
+        },
+        {
+          "orderIndex": 3,
+          "youtubeVideoId": "hfwBT3vXnRI",
+          "title": "Statistical power and sample size calculations",
+          "durationSeconds": 932,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 41,
+            "title": "Statistical power and sample size calculations",
+            "covers": [
+              3
+            ],
+            "videoId": "hfwBT3vXnRI",
+            "captions": false,
+            "coverage": 0.16666666666666666,
+            "evidence": {
+              "coverage": 7.5,
+              "duration": 12,
+              "language": 10,
+              "freshness": 5.521221995969274,
+              "credibility": 0,
+              "educational": 6
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCZQqrFW2VkirBF2a-aV1Fdw",
+            "estimated": true,
+            "rationale": "Covers: Sample size, statistical power, and peeking pitfalls.",
+            "thumbnail": "https://i.ytimg.com/vi/hfwBT3vXnRI/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:58.678Z",
+            "description": "",
+            "publishedAt": "2021-08-07T14:45:17Z",
+            "channelTitle": "TileStats",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              3
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 932,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 4,
+          "youtubeVideoId": "VvcFb4lP2vQ",
+          "title": "A/B Testing Mistakes and Solutions: How to Excel in Your Data Science Interview!",
+          "durationSeconds": 644,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "A/B Testing Mistakes and Solutions: How to Excel in Your Data Science Interview!",
+            "covers": [
+              4
+            ],
+            "videoId": "VvcFb4lP2vQ",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCAWsBMQY4KSuOuGODki-l7A",
+            "rationale": "Covers: Detecting Sample Ratio Mismatch and telemetry bugs.",
+            "thumbnail": "https://i.ytimg.com/vi/VvcFb4lP2vQ/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:58.678Z",
+            "description": "",
+            "publishedAt": "2021-07-05T16:00:13Z",
+            "channelTitle": "Emma Ding",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 644,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 5,
+          "youtubeVideoId": "FWwPDXwKhuE",
+          "title": "Pitfalls: novelty effects, selection bias, and vanity metrics (Intermediate, Mid)",
+          "durationSeconds": 383,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Pitfalls: novelty effects, selection bias, and vanity metrics (Intermediate, Mid)",
+            "covers": [
+              5
+            ],
+            "videoId": "FWwPDXwKhuE",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCccZLoYAN1DG3GG3lBpH23Q",
+            "rationale": "Covers: Interpreting novelty effects and rollout criteria.",
+            "thumbnail": "https://i.ytimg.com/vi/FWwPDXwKhuE/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:58.678Z",
+            "description": "",
+            "publishedAt": "2026-12-12T06:11:43Z",
+            "channelTitle": "Tutorials Hub Ai",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 383,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
         }
       ],
       "fallbackSuggestions": []
@@ -1885,15 +2771,16 @@
       "itemOrder": 3,
       "title": "Class 08: Go-To-Market (GTM) Launch, Stakeholder Alignment & PM Cases",
       "sourcing": {
-        "reason": "Metadata estimate. Confirm teaching quality and coverage.",
+        "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
         "status": "selected",
         "backups": [],
         "coverage": {
           "total": 6,
-          "matched": 1
+          "matched": 6
         },
         "searched": 476,
-        "checkedAt": "2026-12-22T05:28:02.014Z",
+        "checkedAt": "2026-12-22T15:54:58.690Z",
+        "rationale": "6 parts cover 6 of 6 outline points.",
         "waterfall": "4e28a8f163bd8c3fbb49983058d0d3558f24218887e1da86dcda4a296244d117",
         "candidates": [
           {
@@ -2115,48 +3002,216 @@
       "videos": [
         {
           "orderIndex": 1,
-          "youtubeVideoId": "RyajvT1vRNs",
-          "title": "Webinar: Stages of Product Development: Concept to Launch by Amazon Sr PM, Deepshikha Alha",
-          "durationSeconds": 1843,
+          "youtubeVideoId": "3qsNcqPjSFo",
+          "title": "Product Launch and Go-to-Market Strategy | Positioning, Launch Planning, Adoption & Feedback",
+          "durationSeconds": 1285,
           "youtubeStatus": "active",
           "metadata": {
-            "focus": true,
-            "score": 58,
-            "title": "Webinar: Stages of Product Development: Concept to Launch by Amazon Sr PM, Deepshikha Alha",
-            "videoId": "RyajvT1vRNs",
+            "score": 0,
+            "title": "Product Launch and Go-to-Market Strategy | Positioning, Launch Planning, Adoption & Feedback",
+            "covers": [
+              0
+            ],
+            "videoId": "3qsNcqPjSFo",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCkpph0xla7hpJsfRtYGH5ug",
+            "rationale": "Covers: GTM positioning, ICP, and value messaging.",
+            "thumbnail": "https://i.ytimg.com/vi/3qsNcqPjSFo/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:58.677Z",
+            "description": "",
+            "publishedAt": "2026-12-13T03:30:21Z",
+            "channelTitle": "Fintech by CandiMentor",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 1285,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-US"
+          }
+        },
+        {
+          "orderIndex": 2,
+          "youtubeVideoId": "SRNcV4_II-c",
+          "title": "Product Rollouts: How to do Them Successfully",
+          "durationSeconds": 554,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Product Rollouts: How to do Them Successfully",
+            "covers": [
+              1
+            ],
+            "videoId": "SRNcV4_II-c",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCktnIcaUldNmeOPxKuV98QA",
+            "rationale": "Covers: Phased rollout plans (5%, 25%, 100%) and rollback.",
+            "thumbnail": "https://i.ytimg.com/vi/SRNcV4_II-c/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:58.678Z",
+            "description": "",
+            "publishedAt": "2024-05-24T23:00:13Z",
+            "channelTitle": "UXCam: Product Analytics",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 554,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 3,
+          "youtubeVideoId": "MQxsAhIOhAc",
+          "title": "Getting Your Product Sold: Driving Adoption, Sales Enablement, and Post-Launch Success",
+          "durationSeconds": 2490,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Getting Your Product Sold: Driving Adoption, Sales Enablement, and Post-Launch Success",
+            "covers": [
+              2
+            ],
+            "videoId": "MQxsAhIOhAc",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCNJI2Tv2yxOLBI02nyJoprA",
+            "rationale": "Covers: Cross-functional readiness: sales, support, docs, legal.",
+            "thumbnail": "https://i.ytimg.com/vi/MQxsAhIOhAc/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:58.678Z",
+            "description": "",
+            "publishedAt": "2025-04-25T15:00:35Z",
+            "channelTitle": "Pragmatic Institute",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 2490,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 4,
+          "youtubeVideoId": "xmEYp_m37Cc",
+          "title": "How to Run a Premortem Before Your Next Team Project",
+          "durationSeconds": 420,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "How to Run a Premortem Before Your Next Team Project",
+            "covers": [
+              3
+            ],
+            "videoId": "xmEYp_m37Cc",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCZ4Q5gT9yqtLKLv-AZ8gEug",
+            "rationale": "Covers: Launch pre-mortem risk workshops.",
+            "thumbnail": "https://i.ytimg.com/vi/xmEYp_m37Cc/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:58.678Z",
+            "description": "",
+            "publishedAt": "2026-06-23T22:21:46Z",
+            "channelTitle": "HRDQ",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 420,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-US"
+          }
+        },
+        {
+          "orderIndex": 5,
+          "youtubeVideoId": "gnOmaFYVqFo",
+          "title": "Stakeholder Analysis and Management | Mapping, Influence, Communication & Alignment",
+          "durationSeconds": 1215,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 45,
+            "title": "Stakeholder Analysis and Management | Mapping, Influence, Communication & Alignment",
+            "covers": [
+              4
+            ],
+            "videoId": "gnOmaFYVqFo",
             "captions": false,
             "coverage": 0.16666666666666666,
             "evidence": {
-              "tier": 0,
-              "spine": 14,
               "coverage": 7.5,
               "duration": 12,
               "language": 10,
-              "freshness": 6.998396715767359,
-              "credibility": 8,
+              "freshness": 9.982849094724145,
+              "credibility": 0,
+              "educational": 6
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCkpph0xla7hpJsfRtYGH5ug",
+            "estimated": true,
+            "rationale": "Covers: Executive communication and stakeholder alignment.",
+            "thumbnail": "https://i.ytimg.com/vi/gnOmaFYVqFo/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:58.678Z",
+            "description": "",
+            "publishedAt": "2026-12-15T03:30:09Z",
+            "channelTitle": "Fintech by CandiMentor",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              4
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 1215,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-US"
+          }
+        },
+        {
+          "orderIndex": 6,
+          "youtubeVideoId": "lupEPgG2FOs",
+          "title": "How to Answer Product Sense, Design, Case Study Questions - The Ultimate PM Interview Playlist (3/9)",
+          "durationSeconds": 1337,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 38,
+            "title": "How to Answer Product Sense, Design, Case Study Questions - The Ultimate PM Interview Playlist (3/9)",
+            "covers": [
+              5
+            ],
+            "videoId": "lupEPgG2FOs",
+            "captions": false,
+            "coverage": 0.16666666666666666,
+            "evidence": {
+              "coverage": 7.5,
+              "duration": 12,
+              "language": 10,
+              "freshness": 8.468027968698507,
+              "credibility": 0,
               "educational": 0
             },
             "language": "English",
             "available": true,
-            "channelId": "UC6hlQ0x6kPbAGjYkoz53cvA",
-            "discovery": {
-              "spine": "course",
-              "provider": "playlist",
-              "playlistId": "PLEXcbK4FvkxG_Zfq8-_CLkwqhqZQG-yVe"
-            },
+            "channelId": "UC_gl5BtaGFDtB-imTWBWTpw",
             "estimated": true,
-            "thumbnail": "https://i.ytimg.com/vi/RyajvT1vRNs/hqdefault.jpg",
+            "rationale": "Covers: Structured PM product-sense and metric-debugging cases.",
+            "thumbnail": "https://i.ytimg.com/vi/lupEPgG2FOs/hqdefault.jpg",
             "embeddable": true,
-            "verifiedAt": "2026-12-22T05:27:50.214Z",
+            "verifiedAt": "2026-12-22T15:54:58.678Z",
             "description": "",
-            "publishedAt": "2023-05-16T15:00:07Z",
-            "channelTitle": "Product School",
+            "publishedAt": "2025-02-19T04:47:46Z",
+            "channelTitle": "HelloPM",
             "privacyStatus": "public",
             "matchedBullets": [
               5
             ],
             "defaultLanguage": "en",
-            "durationSeconds": 1843,
+            "durationSeconds": 1337,
             "languageConfirmed": true,
             "defaultAudioLanguage": "en"
           }
@@ -2170,15 +3225,16 @@
       "itemOrder": 1,
       "title": "Class 09: Visual Hierarchy, Typography, Grids & Layout Systems",
       "sourcing": {
-        "reason": "Metadata estimate. Confirm teaching quality and coverage.",
+        "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
         "status": "selected",
         "backups": [],
         "coverage": {
           "total": 6,
-          "matched": 2
+          "matched": 6
         },
         "searched": 37,
-        "checkedAt": "2026-12-22T05:28:02.255Z",
+        "checkedAt": "2026-12-22T15:54:58.691Z",
+        "rationale": "6 parts cover 6 of 6 outline points.",
         "waterfall": "7a635fe12f6de9f5c02064e146d52f0539c35eb2e0b7096fa35230254b9d456e",
         "candidates": [
           {
@@ -2229,49 +3285,192 @@
       "videos": [
         {
           "orderIndex": 1,
-          "youtubeVideoId": "LYCt_AOJRss",
-          "title": "Figma Tutorial: Create a RESPONSIVE Typography Scale for Mobile & Tablet - Part 2",
-          "durationSeconds": 623,
+          "youtubeVideoId": "GT-K0CrrgfU",
+          "title": "Full Course: 3 PROVEN Principles Of Layout Design",
+          "durationSeconds": 1666,
           "youtubeStatus": "active",
           "metadata": {
-            "focus": true,
-            "score": 63,
-            "title": "Figma Tutorial: Create a RESPONSIVE Typography Scale for Mobile & Tablet - Part 2",
-            "videoId": "LYCt_AOJRss",
+            "score": 0,
+            "title": "Full Course: 3 PROVEN Principles Of Layout Design",
+            "covers": [
+              0
+            ],
+            "videoId": "GT-K0CrrgfU",
+            "captions": true,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCoeJKtPJLoIBqWq4o8TDLpA",
+            "rationale": "Covers: Visual weight: scale, contrast, spacing, and alignment.",
+            "thumbnail": "https://i.ytimg.com/vi/GT-K0CrrgfU/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:58.678Z",
+            "description": "",
+            "publishedAt": "2026-07-10T12:05:49Z",
+            "channelTitle": "Satori Graphics",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 1666,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-GB"
+          }
+        },
+        {
+          "orderIndex": 2,
+          "youtubeVideoId": "6EuBIwUeF48",
+          "title": "Figma Tutorial: Create the Perfect Typography Scale for UI & Web Projects (IN 10 MINUTES) - Part 1",
+          "durationSeconds": 666,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Figma Tutorial: Create the Perfect Typography Scale for UI & Web Projects (IN 10 MINUTES) - Part 1",
+            "covers": [
+              1
+            ],
+            "videoId": "6EuBIwUeF48",
             "captions": false,
-            "coverage": 0.3333333333333333,
-            "evidence": {
-              "tier": 0,
-              "spine": 14,
-              "coverage": 15,
-              "duration": 9,
-              "language": 10,
-              "freshness": 5.213814151292661,
-              "credibility": 0,
-              "educational": 10
-            },
+            "coverage": 0,
             "language": "English",
             "available": true,
             "channelId": "UCZJkZy008cQjqkJeKpJu8tA",
-            "discovery": {
-              "spine": "module",
-              "provider": "playlist",
-              "playlistId": "PLvnhVb8yYRQ3TDOsSgN0pf0XqG6E56IYM"
-            },
-            "estimated": true,
-            "thumbnail": "https://i.ytimg.com/vi/LYCt_AOJRss/hqdefault.jpg",
+            "rationale": "Covers: Modular typography scales and line-height rhythm.",
+            "thumbnail": "https://i.ytimg.com/vi/6EuBIwUeF48/hqdefault.jpg",
             "embeddable": true,
-            "verifiedAt": "2026-12-22T05:27:50.213Z",
+            "verifiedAt": "2026-12-22T15:54:58.678Z",
             "description": "",
-            "publishedAt": "2021-03-25T10:37:16Z",
+            "publishedAt": "2020-12-27T13:29:20Z",
             "channelTitle": "Mizko",
             "privacyStatus": "public",
-            "matchedBullets": [
-              1,
+            "defaultLanguage": "en",
+            "durationSeconds": 666,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 3,
+          "youtubeVideoId": "Al1xsdol4Pk",
+          "title": "The Perfect Spacing Framework in UI Design | Figma Tutorial",
+          "durationSeconds": 512,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "The Perfect Spacing Framework in UI Design | Figma Tutorial",
+            "covers": [
+              2
+            ],
+            "videoId": "Al1xsdol4Pk",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCZJkZy008cQjqkJeKpJu8tA",
+            "rationale": "Covers: 8pt spatial grid and consistent spacing cadence.",
+            "thumbnail": "https://i.ytimg.com/vi/Al1xsdol4Pk/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:58.678Z",
+            "description": "",
+            "publishedAt": "2023-05-08T20:00:06Z",
+            "channelTitle": "Mizko",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 512,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 4,
+          "youtubeVideoId": "_w-iYiEXrl0",
+          "title": "Figma Tutorial: Setup a Responsive Grid Layout for UI & Web Design (IN 11 MINUTES)",
+          "durationSeconds": 670,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Figma Tutorial: Setup a Responsive Grid Layout for UI & Web Design (IN 11 MINUTES)",
+            "covers": [
               3
             ],
+            "videoId": "_w-iYiEXrl0",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCZJkZy008cQjqkJeKpJu8tA",
+            "rationale": "Covers: Responsive breakpoints across mobile, tablet, desktop.",
+            "thumbnail": "https://i.ytimg.com/vi/_w-iYiEXrl0/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:58.678Z",
+            "description": "",
+            "publishedAt": "2020-12-22T10:52:52Z",
+            "channelTitle": "Mizko",
+            "privacyStatus": "public",
             "defaultLanguage": "en",
-            "durationSeconds": 623,
+            "durationSeconds": 670,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 5,
+          "youtubeVideoId": "xqgGqW_fI7Y",
+          "title": "How to Use Shadows in UI Design: Creating Depth & Realism (Week 11)",
+          "durationSeconds": 373,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "How to Use Shadows in UI Design: Creating Depth & Realism (Week 11)",
+            "covers": [
+              4
+            ],
+            "videoId": "xqgGqW_fI7Y",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCIyOYO8OvzcNtrC3zospGsw",
+            "rationale": "Covers: Surface elevation, borders, and focal scannability.",
+            "thumbnail": "https://i.ytimg.com/vi/xqgGqW_fI7Y/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:58.678Z",
+            "description": "",
+            "publishedAt": "2026-10-09T07:00:38Z",
+            "channelTitle": "Institute of Emerging Careers",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 373,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 6,
+          "youtubeVideoId": "U_IhV8VPoII",
+          "title": "UI Design Tutorial: How to Create the PERFECT Color Palette FROM SCRATCH (No Generators)",
+          "durationSeconds": 618,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "UI Design Tutorial: How to Create the PERFECT Color Palette FROM SCRATCH (No Generators)",
+            "covers": [
+              5
+            ],
+            "videoId": "U_IhV8VPoII",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCZJkZy008cQjqkJeKpJu8tA",
+            "rationale": "Covers: Color balance and restraint for UI clarity.",
+            "thumbnail": "https://i.ytimg.com/vi/U_IhV8VPoII/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:58.678Z",
+            "description": "",
+            "publishedAt": "2021-03-14T11:32:00Z",
+            "channelTitle": "Mizko",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 618,
             "languageConfirmed": true,
             "defaultAudioLanguage": "en"
           }
@@ -2285,7 +3484,7 @@
       "itemOrder": 3,
       "title": "Class 10: Figma Auto-Layout, Constraints & Component Architecture",
       "sourcing": {
-        "reason": "Metadata estimate. Confirm teaching quality and coverage.",
+        "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
         "status": "selected",
         "backups": [
           {
@@ -2334,10 +3533,11 @@
         ],
         "coverage": {
           "total": 6,
-          "matched": 3
+          "matched": 6
         },
         "searched": 36,
-        "checkedAt": "2026-12-22T05:28:02.264Z",
+        "checkedAt": "2026-12-22T15:54:58.692Z",
+        "rationale": "5 parts cover 6 of 6 outline points.",
         "waterfall": "671a058fae828b240608b6529f7af47516d9a6ce9649907686a61cc38bcec818",
         "candidates": [
           {
@@ -2478,6 +3678,9 @@
             "focus": true,
             "score": 51,
             "title": "Figma Tutorial: New Figma Auto Layout & Constraints  (W/ UI DESIGN EXERCISE)",
+            "covers": [
+              0
+            ],
             "videoId": "rsE9MBOHQjE",
             "captions": false,
             "coverage": 0.3333333333333333,
@@ -2519,48 +3722,166 @@
         },
         {
           "orderIndex": 2,
-          "youtubeVideoId": "3d9h_yqMMrM",
-          "title": "Figma's NEW Component Properties Update | Figma Tutorial",
-          "durationSeconds": 489,
+          "youtubeVideoId": "fGxrLoxa30A",
+          "title": "MASTER Figma Auto Layout Constraints & Resizing | Tutorial",
+          "durationSeconds": 647,
           "youtubeStatus": "active",
           "metadata": {
-            "focus": true,
-            "score": 63,
-            "title": "Figma's NEW Component Properties Update | Figma Tutorial",
-            "videoId": "3d9h_yqMMrM",
+            "score": 56,
+            "title": "MASTER Figma Auto Layout Constraints & Resizing | Tutorial",
+            "covers": [
+              1,
+              2
+            ],
+            "videoId": "fGxrLoxa30A",
             "captions": false,
-            "coverage": 0.16666666666666666,
+            "coverage": 0.3333333333333333,
             "evidence": {
-              "tier": 0,
-              "spine": 14,
-              "coverage": 7.5,
+              "coverage": 15,
               "duration": 9,
               "language": 10,
-              "freshness": 6.459234086770436,
+              "freshness": 5.919673847953161,
               "credibility": 0,
               "educational": 16
             },
             "language": "English",
             "available": true,
-            "channelId": "UCZJkZy008cQjqkJeKpJu8tA",
-            "discovery": {
-              "spine": "module",
-              "provider": "playlist",
-              "playlistId": "PLvnhVb8yYRQ3TDOsSgN0pf0XqG6E56IYM"
-            },
+            "channelId": "UC6S99cItv3AL293ngIXC5aQ",
             "estimated": true,
-            "thumbnail": "https://i.ytimg.com/vi/3d9h_yqMMrM/hqdefault.jpg",
+            "rationale": "Covers: Hug contents vs fill container vs fixed sizing; Responsive frame constraints and nested layouts.",
+            "thumbnail": "https://i.ytimg.com/vi/fGxrLoxa30A/hqdefault.jpg",
             "embeddable": true,
-            "verifiedAt": "2026-12-22T05:27:50.213Z",
+            "verifiedAt": "2026-12-22T15:54:58.678Z",
             "description": "",
-            "publishedAt": "2022-09-22T07:26:33Z",
-            "channelTitle": "Mizko",
+            "publishedAt": "2022-01-29T06:08:58Z",
+            "channelTitle": "Wired to Create",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              0,
+              2
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 647,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-US"
+          }
+        },
+        {
+          "orderIndex": 3,
+          "youtubeVideoId": "6XST-BB2JpI",
+          "title": "Ultimate Guide to Figma Components & Variants",
+          "durationSeconds": 1226,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 44,
+            "title": "Ultimate Guide to Figma Components & Variants",
+            "covers": [
+              3
+            ],
+            "videoId": "6XST-BB2JpI",
+            "captions": false,
+            "coverage": 0.16666666666666666,
+            "evidence": {
+              "coverage": 7.5,
+              "duration": 12,
+              "language": 10,
+              "freshness": 8.215651890194438,
+              "credibility": 0,
+              "educational": 6
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCxPu6HTtD9crtYerqBhdSLQ",
+            "estimated": true,
+            "rationale": "Covers: Building component sets with state and size variants.",
+            "thumbnail": "https://i.ytimg.com/vi/6XST-BB2JpI/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:58.678Z",
+            "description": "",
+            "publishedAt": "2024-10-31T14:00:06Z",
+            "channelTitle": "Sergei Chyrkov",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              3
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 1226,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 4,
+          "youtubeVideoId": "3EgmrO37H7E",
+          "title": "The RIGHT Way to Use Figma Component Properties (card design tutorial incl figma file)",
+          "durationSeconds": 1703,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 52,
+            "title": "The RIGHT Way to Use Figma Component Properties (card design tutorial incl figma file)",
+            "covers": [
+              4
+            ],
+            "videoId": "3EgmrO37H7E",
+            "captions": false,
+            "coverage": 0.16666666666666666,
+            "evidence": {
+              "coverage": 7.5,
+              "duration": 12,
+              "language": 10,
+              "freshness": 6.511423458163275,
+              "credibility": 0,
+              "educational": 16
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UC6S99cItv3AL293ngIXC5aQ",
+            "estimated": true,
+            "rationale": "Covers: Boolean, text, and instance-swap component properties.",
+            "thumbnail": "https://i.ytimg.com/vi/3EgmrO37H7E/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:58.677Z",
+            "description": "",
+            "publishedAt": "2022-10-15T14:52:55Z",
+            "channelTitle": "Wired to Create",
             "privacyStatus": "public",
             "matchedBullets": [
               4
             ],
+            "defaultLanguage": "en-US",
+            "durationSeconds": 1703,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-US"
+          }
+        },
+        {
+          "orderIndex": 5,
+          "youtubeVideoId": "fpc0cUt1y1M",
+          "title": "Getting started with Slots | Figma",
+          "durationSeconds": 744,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Getting started with Slots | Figma",
+            "covers": [
+              5
+            ],
+            "videoId": "fpc0cUt1y1M",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCQsVmhSa4X-G3lHlUtejzLA",
+            "rationale": "Covers: Slot component architecture for flexible containers.",
+            "thumbnail": "https://i.ytimg.com/vi/fpc0cUt1y1M/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:58.678Z",
+            "description": "",
+            "publishedAt": "2026-03-05T17:30:02Z",
+            "channelTitle": "Figma",
+            "privacyStatus": "public",
             "defaultLanguage": "en",
-            "durationSeconds": 489,
+            "durationSeconds": 744,
             "languageConfirmed": true,
             "defaultAudioLanguage": "en"
           }
@@ -2581,15 +3902,16 @@
       "itemOrder": 1,
       "title": "Class 11: Design Tokens & Scalable Design Systems",
       "sourcing": {
-        "reason": "Metadata estimate. Confirm teaching quality and coverage.",
+        "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
         "status": "selected",
         "backups": [],
         "coverage": {
           "total": 6,
-          "matched": 3
+          "matched": 5
         },
         "searched": 748,
-        "checkedAt": "2026-12-22T05:28:02.595Z",
+        "checkedAt": "2026-12-22T15:54:58.693Z",
+        "rationale": "5 parts cover 5 of 6 outline points.",
         "waterfall": "8e307140e1d3fe03a3d1b924309e398a6156248c3333fcf22bd229c7b98482e5",
         "candidates": [
           {
@@ -2715,95 +4037,213 @@
       "videos": [
         {
           "orderIndex": 1,
-          "youtubeVideoId": "JyCmacSyDY4",
-          "title": "Tokens, variables, and styles - Update: Introduction to design systems",
-          "durationSeconds": 793,
+          "youtubeVideoId": "k_mpqj6xods",
+          "title": "Figma Advanced Color Variables for Design System",
+          "durationSeconds": 1824,
           "youtubeStatus": "active",
           "metadata": {
-            "score": 63,
-            "title": "Tokens, variables, and styles - Update: Introduction to design systems",
-            "videoId": "JyCmacSyDY4",
+            "score": 43,
+            "title": "Figma Advanced Color Variables for Design System",
+            "covers": [
+              0,
+              1
+            ],
+            "videoId": "k_mpqj6xods",
             "captions": false,
-            "coverage": 0.3333333333333333,
+            "coverage": 0.16666666666666666,
             "evidence": {
-              "tier": 12,
-              "spine": 4,
-              "coverage": 15,
-              "duration": 9,
+              "coverage": 7.5,
+              "duration": 12,
               "language": 10,
-              "freshness": 7.365820236144911,
+              "freshness": 7.809381821072155,
               "credibility": 0,
               "educational": 6
             },
             "language": "English",
             "available": true,
-            "channelId": "UCQsVmhSa4X-G3lHlUtejzLA",
-            "discovery": {
-              "provider": "playlist",
-              "playlistId": "PLXDU_eVOJTx6vqOWJSWH87Zb5-riiG63A"
-            },
+            "channelId": "UCjaRNaAUC2FRKFbTDx1-nWw",
             "estimated": true,
-            "thumbnail": "https://i.ytimg.com/vi/JyCmacSyDY4/hqdefault.jpg",
+            "rationale": "Covers: Primitive vs semantic vs component token tiers; Figma Variables for light, dark, and brand modes.",
+            "thumbnail": "https://i.ytimg.com/vi/k_mpqj6xods/hqdefault.jpg",
             "embeddable": true,
-            "verifiedAt": "2026-12-22T05:27:50.213Z",
+            "verifiedAt": "2026-12-22T15:54:58.678Z",
             "description": "",
-            "publishedAt": "2023-10-24T16:00:13Z",
-            "channelTitle": "Figma",
+            "publishedAt": "2024-05-06T12:21:56Z",
+            "channelTitle": "Average Design Dude",
             "privacyStatus": "public",
             "matchedBullets": [
-              0,
               1
             ],
             "defaultLanguage": "en",
-            "durationSeconds": 793,
+            "durationSeconds": 1824,
             "languageConfirmed": true,
-            "defaultAudioLanguage": "en"
+            "defaultAudioLanguage": "en-IN"
           }
         },
         {
           "orderIndex": 2,
-          "youtubeVideoId": "o9CloFonY0E",
-          "title": "Define your design system's foundations - Lesson 2 part 2 : Introduction to design systems",
-          "durationSeconds": 1174,
+          "youtubeVideoId": "Yu7MzVgx2Ko",
+          "title": "Figma Variables Map - Creating Variables in Figma Design System Tutorial [Figma Community File]",
+          "durationSeconds": 990,
           "youtubeStatus": "active",
           "metadata": {
-            "score": 69,
-            "title": "Define your design system's foundations - Lesson 2 part 2 : Introduction to design systems",
-            "videoId": "o9CloFonY0E",
+            "score": 0,
+            "title": "Figma Variables Map - Creating Variables in Figma Design System Tutorial [Figma Community File]",
+            "covers": [
+              1,
+              2
+            ],
+            "videoId": "Yu7MzVgx2Ko",
             "captions": false,
-            "coverage": 0.16666666666666666,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCw3lZnAWGYEPnPYK4d2_WhQ",
+            "rationale": "Covers: Figma Variables for light, dark, and brand modes; Color, spacing, radius, and elevation token scales.",
+            "thumbnail": "https://i.ytimg.com/vi/Yu7MzVgx2Ko/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:58.678Z",
+            "description": "",
+            "publishedAt": "2023-10-05T11:00:22Z",
+            "channelTitle": "Headway",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 990,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-US"
+          }
+        },
+        {
+          "orderIndex": 3,
+          "youtubeVideoId": "VzJ4KCz_8po",
+          "title": "What You Can Learn From the Shopify Polaris Design System in Figma - Awesome Token Naming Convention",
+          "durationSeconds": 749,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 47,
+            "title": "What You Can Learn From the Shopify Polaris Design System in Figma - Awesome Token Naming Convention",
+            "covers": [
+              3
+            ],
+            "videoId": "VzJ4KCz_8po",
+            "captions": false,
+            "coverage": 0.3333333333333333,
             "evidence": {
-              "tier": 12,
-              "spine": 4,
-              "coverage": 7.5,
-              "duration": 12,
+              "coverage": 15,
+              "duration": 9,
               "language": 10,
-              "freshness": 7.016744313599048,
+              "freshness": 7.159108088780515,
               "credibility": 0,
-              "educational": 16
+              "educational": 6
             },
             "language": "English",
             "available": true,
-            "channelId": "UCQsVmhSa4X-G3lHlUtejzLA",
-            "discovery": {
-              "provider": "playlist",
-              "playlistId": "PLXDU_eVOJTx6vqOWJSWH87Zb5-riiG63A"
-            },
+            "channelId": "UCw3lZnAWGYEPnPYK4d2_WhQ",
             "estimated": true,
-            "thumbnail": "https://i.ytimg.com/vi/o9CloFonY0E/hqdefault.jpg",
+            "rationale": "Covers: Component API naming and documentation standards.",
+            "thumbnail": "https://i.ytimg.com/vi/VzJ4KCz_8po/hqdefault.jpg",
             "embeddable": true,
-            "verifiedAt": "2026-12-22T05:27:50.214Z",
+            "verifiedAt": "2026-12-22T15:54:58.678Z",
             "description": "",
-            "publishedAt": "2023-05-24T16:00:15Z",
-            "channelTitle": "Figma",
+            "publishedAt": "2023-07-26T12:00:22Z",
+            "channelTitle": "Headway",
             "privacyStatus": "public",
             "matchedBullets": [
-              2
+              3,
+              4
             ],
             "defaultLanguage": "en",
-            "durationSeconds": 1174,
+            "durationSeconds": 749,
             "languageConfirmed": true,
-            "defaultAudioLanguage": "en"
+            "defaultAudioLanguage": "en-US"
+          }
+        },
+        {
+          "orderIndex": 4,
+          "youtubeVideoId": "Uw7kSmOmDzY",
+          "title": "Build Your Design System Governance Model - Free Template on Figma Community",
+          "durationSeconds": 573,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 33,
+            "title": "Build Your Design System Governance Model - Free Template on Figma Community",
+            "covers": [
+              4
+            ],
+            "videoId": "Uw7kSmOmDzY",
+            "captions": false,
+            "coverage": 0.16666666666666666,
+            "evidence": {
+              "coverage": 7.5,
+              "duration": 9,
+              "language": 10,
+              "freshness": 6.933235346028637,
+              "credibility": 0,
+              "educational": 0
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCw3lZnAWGYEPnPYK4d2_WhQ",
+            "estimated": true,
+            "rationale": "Covers: Design system governance, versioning, and reviews.",
+            "thumbnail": "https://i.ytimg.com/vi/Uw7kSmOmDzY/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:58.678Z",
+            "description": "",
+            "publishedAt": "2023-04-18T12:00:20Z",
+            "channelTitle": "Headway",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              4
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 573,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-US"
+          }
+        },
+        {
+          "orderIndex": 5,
+          "youtubeVideoId": "gdO7dBhHlsM",
+          "title": "Better Figma Design System Management and Documentation",
+          "durationSeconds": 3696,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 40,
+            "title": "Better Figma Design System Management and Documentation",
+            "covers": [
+              4
+            ],
+            "videoId": "gdO7dBhHlsM",
+            "captions": false,
+            "coverage": 0.16666666666666666,
+            "evidence": {
+              "coverage": 7.5,
+              "duration": 12,
+              "language": 10,
+              "freshness": 4.5228869407844705,
+              "credibility": 0,
+              "educational": 6
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCw3lZnAWGYEPnPYK4d2_WhQ",
+            "estimated": true,
+            "rationale": "Covers: Design system governance, versioning, and reviews.",
+            "thumbnail": "https://i.ytimg.com/vi/gdO7dBhHlsM/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:58.678Z",
+            "description": "",
+            "publishedAt": "2020-05-27T01:04:07Z",
+            "channelTitle": "Headway",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              4
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 3696,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-US"
           }
         }
       ],
@@ -2815,15 +4255,16 @@
       "itemOrder": 3,
       "title": "Class 12: Interactive Prototyping, Accessibility (WCAG) & Dev Handoff",
       "sourcing": {
-        "reason": "Metadata estimate. Confirm teaching quality and coverage.",
+        "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
         "status": "selected",
         "backups": [],
         "coverage": {
           "total": 6,
-          "matched": 2
+          "matched": 6
         },
         "searched": 796,
-        "checkedAt": "2026-12-22T06:08:17.504Z",
+        "checkedAt": "2026-12-22T15:54:58.694Z",
+        "rationale": "6 parts cover 6 of 6 outline points.",
         "waterfall": "b05e5dd79a1fc8be560734f42e3ab0bfdd185f8074174c78b5d4ee2173149b42",
         "candidates": [
           {
@@ -3031,6 +4472,38 @@
       "videos": [
         {
           "orderIndex": 1,
+          "youtubeVideoId": "2bA13vdv9h8",
+          "title": "Figma Tutorial: Smart Animate - Create UI & Web Animations  (in 17 Minutes)",
+          "durationSeconds": 1110,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Figma Tutorial: Smart Animate - Create UI & Web Animations  (in 17 Minutes)",
+            "covers": [
+              0
+            ],
+            "videoId": "2bA13vdv9h8",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCZJkZy008cQjqkJeKpJu8tA",
+            "rationale": "Covers: Interactive flow linking and Smart Animate states.",
+            "thumbnail": "https://i.ytimg.com/vi/2bA13vdv9h8/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:58.677Z",
+            "description": "",
+            "publishedAt": "2021-03-04T11:00:03Z",
+            "channelTitle": "Mizko",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 1110,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 2,
           "youtubeVideoId": "M80jKhvooyY",
           "title": "Part 2 WCAG, AA & AAA, Contrast Ratio in UI:UX Explained🚨| Accessibility in Design",
           "durationSeconds": 676,
@@ -3039,6 +4512,9 @@
             "focus": true,
             "score": 36,
             "title": "Part 2 WCAG, AA & AAA, Contrast Ratio in UI:UX Explained🚨| Accessibility in Design",
+            "covers": [
+              1
+            ],
             "videoId": "M80jKhvooyY",
             "captions": false,
             "coverage": 0.16666666666666666,
@@ -3076,7 +4552,7 @@
           }
         },
         {
-          "orderIndex": 2,
+          "orderIndex": 3,
           "youtubeVideoId": "fv62IfCYqNw",
           "title": "Your First NVDA Audit: Screen Reader Basics on a Real Site",
           "durationSeconds": 1892,
@@ -3085,6 +4561,10 @@
             "focus": false,
             "score": 60,
             "title": "Your First NVDA Audit: Screen Reader Basics on a Real Site",
+            "covers": [
+              2,
+              3
+            ],
             "videoId": "fv62IfCYqNw",
             "captions": false,
             "coverage": 0.16666666666666666,
@@ -3121,6 +4601,114 @@
             "languageConfirmed": true,
             "defaultAudioLanguage": "en"
           }
+        },
+        {
+          "orderIndex": 4,
+          "youtubeVideoId": "3uit5X0yMs0",
+          "title": "ARIA Value: The Control Looks Right. What Does the Screen Reader Get?",
+          "durationSeconds": 638,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 42,
+            "title": "ARIA Value: The Control Looks Right. What Does the Screen Reader Get?",
+            "covers": [
+              3
+            ],
+            "videoId": "3uit5X0yMs0",
+            "captions": false,
+            "coverage": 0.16666666666666666,
+            "evidence": {
+              "coverage": 7.5,
+              "duration": 9,
+              "language": 10,
+              "freshness": 9.406569450412368,
+              "credibility": 0,
+              "educational": 6
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UClm1HhypsqHYaP0K-ZC5BYQ",
+            "estimated": true,
+            "rationale": "Covers: ARIA roles, labels, and screen-reader annotations.",
+            "thumbnail": "https://i.ytimg.com/vi/3uit5X0yMs0/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:58.677Z",
+            "description": "",
+            "publishedAt": "2026-04-06T13:30:06Z",
+            "channelTitle": "Skills Singh",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              3
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 638,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 5,
+          "youtubeVideoId": "1KHUh7pApCA",
+          "title": "Figma Annotations for Developer Handoff | Crash Course",
+          "durationSeconds": 1607,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Figma Annotations for Developer Handoff | Crash Course",
+            "covers": [
+              4
+            ],
+            "videoId": "1KHUh7pApCA",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCBB1ZWZyf0RaKuHgpTjpcug",
+            "rationale": "Covers: Redline specs for spacing, breakpoints, and edge states.",
+            "thumbnail": "https://i.ytimg.com/vi/1KHUh7pApCA/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:58.677Z",
+            "description": "",
+            "publishedAt": "2026-10-27T12:59:10Z",
+            "channelTitle": "UI Collective",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 1607,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-US"
+          }
+        },
+        {
+          "orderIndex": 6,
+          "youtubeVideoId": "xKvGFv2AxRM",
+          "title": "How to Hand-off UI Designs to Developers (Figma vs Zeplin)",
+          "durationSeconds": 1354,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "How to Hand-off UI Designs to Developers (Figma vs Zeplin)",
+            "covers": [
+              5
+            ],
+            "videoId": "xKvGFv2AxRM",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCZJkZy008cQjqkJeKpJu8tA",
+            "rationale": "Covers: Developer handoff walkthroughs and QA sign-off.",
+            "thumbnail": "https://i.ytimg.com/vi/xKvGFv2AxRM/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:58.678Z",
+            "description": "",
+            "publishedAt": "2022-08-30T11:27:01Z",
+            "channelTitle": "Mizko",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 1354,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
         }
       ],
       "fallbackSuggestions": []
@@ -3131,12 +4719,16 @@
       "itemOrder": 1,
       "title": "Class 13: Cross-Functional Product Delivery, Critique & Launch Reviews",
       "sourcing": {
-        "reason": "Chosen in topic review. Confirm teaching quality and coverage.",
+        "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
         "status": "selected",
         "backups": [],
+        "coverage": {
+          "total": 6,
+          "matched": 6
+        },
         "searched": 473,
-        "checkedAt": "2026-12-22T10:01:10.802Z",
-        "rationale": "Planning a launch and evaluating it afterwards.",
+        "checkedAt": "2026-12-22T15:54:58.695Z",
+        "rationale": "6 parts cover 6 of 6 outline points.",
         "waterfall": "5cb9dad89e13fbf7b4ef4dc34e01a59e17c6319438919809d54eb9d8839e8806",
         "candidates": [
           {
@@ -3278,6 +4870,9 @@
           "metadata": {
             "score": 0,
             "title": "Anatomy and Evaluation of a Successful Launch",
+            "covers": [
+              0
+            ],
             "videoId": "9twT2-yP3xk",
             "captions": false,
             "coverage": 0,
@@ -3300,54 +4895,186 @@
         },
         {
           "orderIndex": 2,
-          "youtubeVideoId": "0-r5LeY2Uiw",
-          "title": "Webinar: How to Lead Cross-Functional Teams by former PayPal Sr PM, Dawn Sheirzad",
-          "durationSeconds": 1027,
+          "youtubeVideoId": "VBCYqp8l3Lc",
+          "title": "How To Build Feature Flags Like A Senior Dev In 20 Minutes",
+          "durationSeconds": 1233,
           "youtubeStatus": "active",
           "metadata": {
-            "focus": true,
-            "score": 57,
-            "title": "Webinar: How to Lead Cross-Functional Teams by former PayPal Sr PM, Dawn Sheirzad",
-            "videoId": "0-r5LeY2Uiw",
+            "score": 0,
+            "title": "How To Build Feature Flags Like A Senior Dev In 20 Minutes",
+            "covers": [
+              1
+            ],
+            "videoId": "VBCYqp8l3Lc",
             "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCFbNIlppjAuEX4znoulh0Cw",
+            "rationale": "Covers: Pre-agreed feature flag rollback thresholds.",
+            "thumbnail": "https://i.ytimg.com/vi/VBCYqp8l3Lc/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:58.678Z",
+            "description": "",
+            "publishedAt": "2024-10-29T16:00:34Z",
+            "channelTitle": "Web Dev Simplified",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 1233,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-US"
+          }
+        },
+        {
+          "orderIndex": 3,
+          "youtubeVideoId": "Y5Ad2hda--g",
+          "title": "Product Feedback Management | How to Manage Your Idea Backlog",
+          "durationSeconds": 1046,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Product Feedback Management | How to Manage Your Idea Backlog",
+            "covers": [
+              2
+            ],
+            "videoId": "Y5Ad2hda--g",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCUtVjU4OguGEe26LSMAe8aQ",
+            "rationale": "Covers: Post-launch telemetry triage and iteration backlogs.",
+            "thumbnail": "https://i.ytimg.com/vi/Y5Ad2hda--g/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:58.678Z",
+            "description": "",
+            "publishedAt": "2022-05-10T08:30:56Z",
+            "channelTitle": "dezkr",
+            "privacyStatus": "public",
+            "defaultLanguage": "en-IN",
+            "durationSeconds": 1046,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-IN"
+          }
+        },
+        {
+          "orderIndex": 4,
+          "youtubeVideoId": "zpKMz6rvV10",
+          "title": "Ace Your Next UX Design Review | Design Critique",
+          "durationSeconds": 680,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 44,
+            "title": "Ace Your Next UX Design Review | Design Critique",
+            "covers": [
+              3
+            ],
+            "videoId": "zpKMz6rvV10",
+            "captions": true,
             "coverage": 0.16666666666666666,
             "evidence": {
-              "tier": 0,
-              "spine": 14,
               "coverage": 7.5,
-              "duration": 12,
+              "duration": 9,
               "language": 10,
-              "freshness": 5.166062218583374,
-              "credibility": 8,
-              "educational": 0
+              "freshness": 7.080239105239308,
+              "credibility": 0,
+              "educational": 10
             },
             "language": "English",
             "available": true,
-            "channelId": "UC6hlQ0x6kPbAGjYkoz53cvA",
-            "discovery": {
-              "spine": "course",
-              "provider": "playlist",
-              "playlistId": "PLEXcbK4FvkxG_Zfq8-_CLkwqhqZQG-yVe"
-            },
+            "channelId": "UCUqmQP-2BaJgzt6ijppajoQ",
             "estimated": true,
-            "thumbnail": "https://i.ytimg.com/vi/0-r5LeY2Uiw/hqdefault.jpg",
+            "rationale": "Covers: Running constructive design and product critiques.",
+            "thumbnail": "https://i.ytimg.com/vi/zpKMz6rvV10/hqdefault.jpg",
             "embeddable": true,
-            "verifiedAt": "2026-12-22T09:09:20.589Z",
+            "verifiedAt": "2026-12-22T15:54:58.678Z",
             "description": "",
-            "publishedAt": "2021-03-04T16:00:01Z",
-            "channelTitle": "Product School",
+            "publishedAt": "2023-06-21T22:22:03Z",
+            "channelTitle": "Alicja Suska",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              3
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 680,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-US"
+          }
+        },
+        {
+          "orderIndex": 5,
+          "youtubeVideoId": "ZVZfWfqmRBY",
+          "title": "How to Present a UX Case Study in a Job Interview (Download Template)",
+          "durationSeconds": 638,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "How to Present a UX Case Study in a Job Interview (Download Template)",
+            "covers": [
+              4
+            ],
+            "videoId": "ZVZfWfqmRBY",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCZJkZy008cQjqkJeKpJu8tA",
+            "rationale": "Covers: Writing quantified portfolio case studies.",
+            "thumbnail": "https://i.ytimg.com/vi/ZVZfWfqmRBY/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:58.678Z",
+            "description": "",
+            "publishedAt": "2022-02-15T09:56:15Z",
+            "channelTitle": "Mizko",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 638,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 6,
+          "youtubeVideoId": "6WIUbkSKFg4",
+          "title": "How to Lead Cross-Functional Teams: Mock Interview with Cisco Program Manager",
+          "durationSeconds": 1728,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 44,
+            "title": "How to Lead Cross-Functional Teams: Mock Interview with Cisco Program Manager",
+            "covers": [
+              5
+            ],
+            "videoId": "6WIUbkSKFg4",
+            "captions": false,
+            "coverage": 0.16666666666666666,
+            "evidence": {
+              "coverage": 7.5,
+              "duration": 12,
+              "language": 10,
+              "freshness": 8.533083586441935,
+              "credibility": 0,
+              "educational": 6
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCjm_qVkCPjOVDz9BWjNqO9A",
+            "estimated": true,
+            "rationale": "Covers: Defending cross-functional constraints in interviews.",
+            "thumbnail": "https://i.ytimg.com/vi/6WIUbkSKFg4/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-22T15:54:58.678Z",
+            "description": "",
+            "publishedAt": "2025-03-19T17:07:45Z",
+            "channelTitle": "Aced (formerly Exponent)",
             "privacyStatus": "public",
             "matchedBullets": [
               5
             ],
-            "defaultLanguage": "en",
-            "durationSeconds": 1027,
-            "declaredLanguage": {
-              "agreed": 182,
-              "tagged": 182,
-              "playlistId": "PLEXcbK4FvkxG_Zfq8-_CLkwqhqZQG-yVe"
-            },
-            "languageConfirmed": true
+            "defaultLanguage": "en-US",
+            "durationSeconds": 1728,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
           }
         }
       ],
