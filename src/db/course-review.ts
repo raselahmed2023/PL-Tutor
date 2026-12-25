@@ -1,6 +1,7 @@
 import "./load-env";
 import {eq} from "drizzle-orm";
 import {db,courses,moduleItems,quizzes,classVideos} from "./index";
+import {MAX_CLASS_PARTS} from "../lib/class-parts";
 import {assertCatalogVideoUsage} from "../server/course-studio";
 import {hasRegionLimits} from "../server/video-verification";
 import {courseQuality} from "../server/course-quality";
@@ -44,7 +45,7 @@ async function main() {
   }
   const lesson = report.lessons.find(row=>row.id===itemId && ["class","conceptual_session"].includes(row.type));
   if (!lesson || lesson.sourcing?.status==="approved" || lesson.videos.length || course.isPublished || !ids.length ||
-      ids.length>6 || new Set(ids).size!==ids.length ||
+      ids.length>MAX_CLASS_PARTS || new Set(ids).size!==ids.length ||
       ids.some(id=>!/^[\w-]{11}$/.test(id))) throw Error("Supply unique video IDs for a draft lesson.");
   const checks = await auditYouTubeVideos(ids);
   const values=ids.map((id,index)=>{

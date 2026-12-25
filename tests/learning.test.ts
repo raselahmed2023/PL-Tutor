@@ -11,7 +11,7 @@ import { validPlaylist } from "../src/server/course-quality";
 import { sanitizeReadingResources } from "../src/lib/reading-resources";
 import { normalizeTrackingNumber } from "../src/server/verification";
 import { qualifiesForHandsOnBadge } from "../src/server/badge-service";
-import { coveredPoints, partLabel } from "../src/lib/class-parts";
+import { coveredPoints, MAX_CLASS_PARTS, partLabel } from "../src/lib/class-parts";
 import { workspaceVideo } from "../src/server/workspace-video";
 import { gemAmounts } from "../src/server/gems-service";
 import { courseBranchTracks, isBranchTrack, trackLabel } from "../src/lib/tracks";
@@ -315,6 +315,8 @@ test("Topic-first educational duration policy accepts 6m-5h videos and rejects s
   assert.equal(validPlaylist(120, 600, 1), true);
   assert.equal(validPlaylist(120, 14400, 1), true);
   assert.equal(validPlaylist(120, 300, 1), false);
+  assert.equal(validPlaylist(120, 7200, MAX_CLASS_PARTS), true);
+  assert.equal(validPlaylist(120, 7200, MAX_CLASS_PARTS + 1), false);
   assert.equal(sanitizeReadingResources([
     { title: "Official Docs", url: "https://react.dev/learn", source: "React Docs", summary: "Guide", type: "docs" },
   ]).length, 1);

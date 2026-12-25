@@ -1,5 +1,6 @@
 import { and, eq, sql } from "drizzle-orm";
 import { assignments, classVideos, courses, db, missions, moduleItems, modules, quizzes } from "@/db";
+import { MAX_CLASS_PARTS } from "@/lib/class-parts";
 import { youtubeId, type StudioChange } from "@/lib/studio";
 import { assignmentKinds, courseQuality, validTeachingLanguage, type CourseReview } from "./course-quality";
 import { verifyVideo } from "./youtube-sourcer";
@@ -88,7 +89,7 @@ async function applyVideo(tx: Tx, lesson: Lesson, change: Extract<StudioChange, 
   if (hasRegionLimits(detail.regionRestriction)) throw new StudioError("Choose a lecture without regional restrictions.");
   const old = change.key ? requireValue(lesson.videos.find(v => v.key === change.key)) : null;
   if (old && !change.confirmReplace) throw new StudioError("Confirm the video replacement.");
-  if (!old && lesson.videos.length >= 6) throw new StudioError("Each class can contain at most six videos.");
+  if (!old && lesson.videos.length >= MAX_CLASS_PARTS) throw new StudioError(`Each class can contain at most ${MAX_CLASS_PARTS} videos.`);
   const start = change.start ?? 0;
   const end = change.end ?? detail.durationSeconds;
   verifiedTimeRange(start, end, detail.durationSeconds);

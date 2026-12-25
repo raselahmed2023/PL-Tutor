@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { MAX_CLASS_PARTS } from "@/lib/class-parts";
 import { button, Choice, field, Input, Move, primary, type Lesson, type Save, type Source } from "./StudioFields";
 import styles from "./admin.module.css";
 
@@ -97,7 +98,7 @@ export function VideoEditor({ lesson, save, source, published }: {
       </>}
     </article>)}
     {!published && <>
-      {lesson.videos.length < 6 && <details><summary>Add manual YouTube URL</summary><ManualVideo save={save} lesson={lesson} /></details>}
+      {lesson.videos.length < MAX_CLASS_PARTS && <details><summary>Add manual YouTube URL</summary><ManualVideo save={save} lesson={lesson} /></details>}
       {lesson.videos.length > 0 && <form className={styles.form} onSubmit={event => {
         event.preventDefault();
         const data = new FormData(event.currentTarget);

@@ -2,6 +2,7 @@ import { createHash } from "node:crypto";
 import { and, asc, eq, inArray, ne, sql } from "drizzle-orm";
 import { assignments, classVideos, courses, db, missions, moduleItems, modules, quizzes } from "@/db";
 import { validQuiz, validRubric } from "@/lib/assessment-quality";
+import { MAX_CLASS_PARTS } from "@/lib/class-parts";
 import { courseBranchTracks, isBranchTrack } from "@/lib/tracks";
 import { auditYouTubeVideos } from "./youtube-sourcer";
 import { distinctSegment, hasRegionLimits, hasVerifiedVideo, matchesTeachingAudio, MAX_CLASS_VIDEO_SECONDS, MIN_CLASS_VIDEO_SECONDS } from "./video-verification";
@@ -14,7 +15,7 @@ export function curriculumRevision(content: unknown) {
 
 export function validPlaylist(minutes: number, seconds: number, count: number, _conceptual = false) {
   void _conceptual;
-  if (!Number.isFinite(minutes) || minutes < 1 || count < 1 || count > 6) return false;
+  if (!Number.isFinite(minutes) || minutes < 1 || count < 1 || count > MAX_CLASS_PARTS) return false;
   return Number.isFinite(seconds)
     && seconds >= MIN_CLASS_VIDEO_SECONDS
     && seconds <= MAX_CLASS_VIDEO_SECONDS * count;

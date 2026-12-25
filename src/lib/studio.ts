@@ -1,5 +1,6 @@
 import { z } from "zod";
 import { ALLOWED_PLUGINS, MISSION_TRACKS } from "./admin";
+import { MAX_CLASS_PARTS } from "./class-parts";
 import { difficulties, draftBankSchema, rubricSchema } from "./assessment-quality";
 
 export const lessonTypes = [
@@ -38,7 +39,7 @@ export const studioChange = z.discriminatedUnion("action", [
     start: z.number().int().nonnegative().optional(), end: z.number().int().positive().optional(),
     reuseReason: z.string().trim().max(500).optional(), confirmReplace: z.literal(true).optional() }),
   z.strictObject({ action: z.literal("removeVideo"), id, key: id, confirmRemove: z.literal(true) }),
-  z.strictObject({ action: z.literal("approveVideos"), id, languages: z.array(z.enum(["Bangla", "English", "Hindi"])).min(1).max(6),
+  z.strictObject({ action: z.literal("approveVideos"), id, languages: z.array(z.enum(["Bangla", "English", "Hindi"])).min(1).max(MAX_CLASS_PARTS),
     coverageConfirmed: z.literal(true) }),
 ]);
 
