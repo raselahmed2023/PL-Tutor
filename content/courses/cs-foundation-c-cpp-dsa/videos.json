@@ -184,11 +184,11 @@
         "backups": [],
         "coverage": {
           "total": 8,
-          "matched": 7
+          "matched": 8
         },
         "searched": 309,
-        "checkedAt": "2026-12-22T15:54:44.208Z",
-        "rationale": "6 parts cover 7 of 8 outline points.",
+        "checkedAt": "2026-12-25T17:50:09.153Z",
+        "rationale": "7 parts cover 8 of 8 outline points.",
         "waterfall": "a42312e55ba0f59612cdf7a0dc17de93fa42391703a08f7be28bcf4a9cfe481b",
         "candidates": [
           {
@@ -534,6 +534,38 @@
             "durationSeconds": 1166,
             "languageConfirmed": true,
             "defaultAudioLanguage": "bn"
+          }
+        },
+        {
+          "orderIndex": 7,
+          "youtubeVideoId": "W20yTatv1_k",
+          "title": "Array Bounds in C Programming Explained | Out of Bounds Access & Undefined Behavior",
+          "durationSeconds": 792,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Array Bounds in C Programming Explained | Out of Bounds Access & Undefined Behavior",
+            "covers": [
+              7
+            ],
+            "videoId": "W20yTatv1_k",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCvxAt_WebjZ_-pMsxpraROg",
+            "rationale": "Covers: Bounds checking & off-by-one debugging.",
+            "thumbnail": "https://i.ytimg.com/vi/W20yTatv1_k/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.015Z",
+            "description": "",
+            "publishedAt": "2026-09-28T15:30:15Z",
+            "channelTitle": "LearningLad",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 792,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
           }
         }
       ],
@@ -1120,11 +1152,11 @@
         "backups": [],
         "coverage": {
           "total": 8,
-          "matched": 7
+          "matched": 8
         },
         "searched": 306,
-        "checkedAt": "2026-12-22T15:54:44.210Z",
-        "rationale": "6 parts cover 7 of 8 outline points.",
+        "checkedAt": "2026-12-25T17:50:09.154Z",
+        "rationale": "7 parts cover 8 of 8 outline points.",
         "waterfall": "75ae35e2f75a8f0ef8abbd38df232a8368a4fcc76f65e0dd993e48ba486c36ac",
         "candidates": [
           {
@@ -1523,6 +1555,38 @@
             "languageConfirmed": true,
             "defaultAudioLanguage": "hi"
           }
+        },
+        {
+          "orderIndex": 7,
+          "youtubeVideoId": "gFCQ37jVN3g",
+          "title": "GDB Debugging: How to Debug a C/C++ program",
+          "durationSeconds": 1087,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "GDB Debugging: How to Debug a C/C++ program",
+            "covers": [
+              7
+            ],
+            "videoId": "gFCQ37jVN3g",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UC8GR0g1deJB_gxWxi_vuxhA",
+            "rationale": "Covers: Modular code organization & debugging.",
+            "thumbnail": "https://i.ytimg.com/vi/gFCQ37jVN3g/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.015Z",
+            "description": "",
+            "publishedAt": "2019-10-28T01:36:04Z",
+            "channelTitle": "pikuma",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 1087,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
         }
       ],
       "fallbackSuggestions": []
@@ -1668,11 +1732,11 @@
         ],
         "coverage": {
           "total": 8,
-          "matched": 7
+          "matched": 8
         },
         "searched": 304,
-        "checkedAt": "2026-12-22T15:54:44.211Z",
-        "rationale": "6 parts cover 7 of 8 outline points.",
+        "checkedAt": "2026-12-25T17:50:09.155Z",
+        "rationale": "7 parts cover 8 of 8 outline points.",
         "waterfall": "d94d9b8034a356159e71e669f601784f9767c82e24762cbea329b720d17ef618",
         "candidates": [
           {
@@ -2108,6 +2172,38 @@
             "languageConfirmed": true,
             "defaultAudioLanguage": "en-GB"
           }
+        },
+        {
+          "orderIndex": 7,
+          "youtubeVideoId": "P8Xa2BitN3I",
+          "title": "Algorithms: Memoization and Dynamic Programming",
+          "durationSeconds": 677,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Algorithms: Memoization and Dynamic Programming",
+            "covers": [
+              7
+            ],
+            "videoId": "P8Xa2BitN3I",
+            "captions": true,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCOf7UPMHBjAavgD0Qw5q5ww",
+            "rationale": "Covers: Memoization intuition & stack overflow risks.",
+            "thumbnail": "https://i.ytimg.com/vi/P8Xa2BitN3I/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.014Z",
+            "description": "",
+            "publishedAt": "2016-09-27T19:39:17Z",
+            "channelTitle": "HackerRank",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 677,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
         }
       ],
       "fallbackSuggestions": [
@@ -2458,11 +2554,11 @@
         "backups": [],
         "coverage": {
           "total": 8,
-          "matched": 7
+          "matched": 8
         },
         "searched": 123,
-        "checkedAt": "2026-12-22T15:54:44.213Z",
-        "rationale": "6 parts cover 7 of 8 outline points.",
+        "checkedAt": "2026-12-25T17:50:09.157Z",
+        "rationale": "7 parts cover 8 of 8 outline points.",
         "waterfall": "fa98ee5cae9669f311ddeaa3b5d7b95e958290dd2d83b7f0517278c573ee91a6",
         "candidates": [
           {
@@ -2722,6 +2818,50 @@
             "privacyStatus": "public",
             "defaultLanguage": "en",
             "durationSeconds": 1333,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 7,
+          "youtubeVideoId": "JiMcwYYZhtc",
+          "title": "Sorting using C++ STL - Part 1 || Using sort() with Comparator Functions",
+          "durationSeconds": 563,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 29,
+            "title": "Sorting using C++ STL - Part 1 || Using sort() with Comparator Functions",
+            "covers": [
+              7
+            ],
+            "videoId": "JiMcwYYZhtc",
+            "captions": false,
+            "coverage": 0.125,
+            "evidence": {
+              "coverage": 5.625,
+              "duration": 9,
+              "language": 10,
+              "freshness": 4.2115766313819805,
+              "credibility": 0,
+              "educational": 0
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCICWIYEx2mo4wYZzLwJ7wVw",
+            "estimated": true,
+            "rationale": "Covers: Sorting objects with custom comparators.",
+            "thumbnail": "https://i.ytimg.com/vi/JiMcwYYZhtc/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.014Z",
+            "description": "",
+            "publishedAt": "2020-01-14T16:15:10Z",
+            "channelTitle": "Coding Blocks",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              7
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 563,
             "languageConfirmed": true,
             "defaultAudioLanguage": "en"
           }
@@ -4108,11 +4248,11 @@
         ],
         "coverage": {
           "total": 8,
-          "matched": 7
+          "matched": 8
         },
         "searched": 142,
-        "checkedAt": "2026-12-22T15:54:44.216Z",
-        "rationale": "6 parts cover 7 of 8 outline points.",
+        "checkedAt": "2026-12-25T17:50:09.158Z",
+        "rationale": "7 parts cover 8 of 8 outline points.",
         "waterfall": "61f83c9e021b666e0bd047ba1e82f8f797e36f26e91bdfa36570f21eea490c1b",
         "candidates": [
           {
@@ -4555,6 +4695,38 @@
         },
         {
           "orderIndex": 6,
+          "youtubeVideoId": "Ign3VHqNybs",
+          "title": "2-1: Array, Vector, and List: Comparisons",
+          "durationSeconds": 1441,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "2-1: Array, Vector, and List: Comparisons",
+            "covers": [
+              5
+            ],
+            "videoId": "Ign3VHqNybs",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCvGjdt8iWN5P9I6LYeIHN8A",
+            "rationale": "Covers: Midterm review: arrays, vectors, linked lists.",
+            "thumbnail": "https://i.ytimg.com/vi/Ign3VHqNybs/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.014Z",
+            "description": "",
+            "publishedAt": "2020-08-20T13:43:32Z",
+            "channelTitle": "Shusen Wang",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 1441,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 7,
           "youtubeVideoId": "N84O4EuJ45w",
           "title": "Master Problem Solving Before Learning Any Programming Language | Strivers A2Z DSA Sheet",
           "durationSeconds": 2602,
@@ -4599,11 +4771,11 @@
         "backups": [],
         "coverage": {
           "total": 8,
-          "matched": 6
+          "matched": 8
         },
         "searched": 141,
-        "checkedAt": "2026-12-22T15:54:44.217Z",
-        "rationale": "6 parts cover 6 of 8 outline points.",
+        "checkedAt": "2026-12-25T17:50:09.160Z",
+        "rationale": "8 parts cover 8 of 8 outline points.",
         "waterfall": "5ff31cda313b35f758f6d35f04565e23332e4686505bb910f7222c2609544de6",
         "candidates": [
           {
@@ -5082,6 +5254,70 @@
             ],
             "defaultLanguage": "en",
             "durationSeconds": 1282,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 7,
+          "youtubeVideoId": "6Ea980Vg8UA",
+          "title": "Stacks and Queues Shopping List Exercise - C++ Tutorial 30",
+          "durationSeconds": 1092,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Stacks and Queues Shopping List Exercise - C++ Tutorial 30",
+            "covers": [
+              6
+            ],
+            "videoId": "6Ea980Vg8UA",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCZUyPT9DkJWmS_DzdOi7RIA",
+            "rationale": "Covers: STL stack/queue/deque usage.",
+            "thumbnail": "https://i.ytimg.com/vi/6Ea980Vg8UA/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.014Z",
+            "description": "",
+            "publishedAt": "2022-12-24T00:30:01Z",
+            "channelTitle": "Caleb Curry",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 1092,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 8,
+          "youtubeVideoId": "xlVX7dXLS64",
+          "title": "Breadth First Search (BFS): Visualized and Explained",
+          "durationSeconds": 641,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Breadth First Search (BFS): Visualized and Explained",
+            "covers": [
+              7
+            ],
+            "videoId": "xlVX7dXLS64",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCK8XIGR5kRidIw2fWqwyHRA",
+            "rationale": "Covers: BFS queue foundation patterns.",
+            "thumbnail": "https://i.ytimg.com/vi/xlVX7dXLS64/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.015Z",
+            "description": "",
+            "publishedAt": "2020-09-26T06:11:46Z",
+            "channelTitle": "Reducible",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 641,
             "languageConfirmed": true,
             "defaultAudioLanguage": "en"
           }
@@ -5756,11 +5992,11 @@
         "backups": [],
         "coverage": {
           "total": 8,
-          "matched": 7
+          "matched": 8
         },
         "searched": 991,
-        "checkedAt": "2026-12-22T15:54:44.217Z",
-        "rationale": "6 parts cover 7 of 8 outline points.",
+        "checkedAt": "2026-12-25T17:50:09.162Z",
+        "rationale": "7 parts cover 8 of 8 outline points.",
         "waterfall": "15d6000e853cc55a41538570b770713bce805aae374275f948bef0c0ee0e7064",
         "candidates": [
           {
@@ -6217,6 +6453,51 @@
             },
             "languageConfirmed": true
           }
+        },
+        {
+          "orderIndex": 7,
+          "youtubeVideoId": "nx3Mpy1X-kk",
+          "title": "C++ STL Containers Explained for Beginners | Vector, List, Map & More!",
+          "durationSeconds": 628,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 45,
+            "title": "C++ STL Containers Explained for Beginners | Vector, List, Map & More!",
+            "covers": [
+              7
+            ],
+            "videoId": "nx3Mpy1X-kk",
+            "captions": false,
+            "coverage": 0.25,
+            "evidence": {
+              "coverage": 11.25,
+              "duration": 9,
+              "language": 10,
+              "freshness": 8.562067928644764,
+              "credibility": 0,
+              "educational": 6
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCFMdEr1H3hhCIdoKwsK80Tw",
+            "estimated": true,
+            "rationale": "Covers: Choosing STL container by complexity.",
+            "thumbnail": "https://i.ytimg.com/vi/nx3Mpy1X-kk/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.015Z",
+            "description": "",
+            "publishedAt": "2025-04-04T11:56:27Z",
+            "channelTitle": "CodeLucky",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              6,
+              7
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 628,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
         }
       ],
       "fallbackSuggestions": []
@@ -6232,11 +6513,11 @@
         "backups": [],
         "coverage": {
           "total": 8,
-          "matched": 7
+          "matched": 8
         },
         "searched": 136,
-        "checkedAt": "2026-12-22T15:54:44.218Z",
-        "rationale": "6 parts cover 7 of 8 outline points.",
+        "checkedAt": "2026-12-25T17:50:09.164Z",
+        "rationale": "7 parts cover 8 of 8 outline points.",
         "waterfall": "fd5350a4818ef330c9be09c78233fe47d4a033ed63202e40da01b84f34b69cb7",
         "candidates": [
           {
@@ -6635,6 +6916,51 @@
             "languageConfirmed": true,
             "defaultAudioLanguage": "en-GB"
           }
+        },
+        {
+          "orderIndex": 7,
+          "youtubeVideoId": "jZg3iIMmSJM",
+          "title": "2. Representation of Graphs - Adjacency List, Matrix with Comparison of Space and Time Complexity!",
+          "durationSeconds": 1623,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 47,
+            "title": "2. Representation of Graphs - Adjacency List, Matrix with Comparison of Space and Time Complexity!",
+            "covers": [
+              7
+            ],
+            "videoId": "jZg3iIMmSJM",
+            "captions": false,
+            "coverage": 0.25,
+            "evidence": {
+              "coverage": 11.25,
+              "duration": 12,
+              "language": 10,
+              "freshness": 7.578634091206768,
+              "credibility": 0,
+              "educational": 6
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCqPw78XvJUKtGiq3TzAcwJQ",
+            "estimated": true,
+            "rationale": "Covers: Graph input modeling & complexity.",
+            "thumbnail": "https://i.ytimg.com/vi/jZg3iIMmSJM/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.015Z",
+            "description": "",
+            "publishedAt": "2024-01-29T11:00:13Z",
+            "channelTitle": "Keerti Purswani",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              0,
+              1
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 1623,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-US"
+          }
         }
       ],
       "fallbackSuggestions": []
@@ -6792,11 +7118,11 @@
         ],
         "coverage": {
           "total": 8,
-          "matched": 7
+          "matched": 8
         },
         "searched": 134,
-        "checkedAt": "2026-12-22T15:54:44.219Z",
-        "rationale": "6 parts cover 7 of 8 outline points.",
+        "checkedAt": "2026-12-25T17:50:09.165Z",
+        "rationale": "7 parts cover 8 of 8 outline points.",
         "waterfall": "93e3cfd971f0b057db9d0fe7d0f6edd3a12155387a5f5764dc3ca3863955eaae",
         "candidates": [
           {
@@ -7245,6 +7571,52 @@
         },
         {
           "orderIndex": 6,
+          "youtubeVideoId": "nsqh-z0Vj6g",
+          "title": "Why Dijkstra's Algorithm Fails for Negative Weight Edges (Graphs: Algorithms & Theory)",
+          "durationSeconds": 440,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 48,
+            "title": "Why Dijkstra's Algorithm Fails for Negative Weight Edges (Graphs: Algorithms & Theory)",
+            "covers": [
+              5
+            ],
+            "videoId": "nsqh-z0Vj6g",
+            "captions": false,
+            "coverage": 0.375,
+            "evidence": {
+              "coverage": 16.875,
+              "duration": 9,
+              "language": 10,
+              "freshness": 6.557168738935577,
+              "credibility": 0,
+              "educational": 6
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCQWJuFiSJPAXW6-bnRq_WtA",
+            "estimated": true,
+            "rationale": "Covers: Weighted graph edge cases & non-negative weights.",
+            "thumbnail": "https://i.ytimg.com/vi/nsqh-z0Vj6g/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.015Z",
+            "description": "",
+            "publishedAt": "2022-11-07T18:00:19Z",
+            "channelTitle": "PageWizard Games, Learning & Entertainment",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              0,
+              1,
+              5
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 440,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-CA"
+          }
+        },
+        {
+          "orderIndex": 7,
           "youtubeVideoId": "U83oTSsjNqY",
           "title": "0-1 BFS | What | Why | How | Detailed | Graph Concepts & Qns - 49 | codestorywithMIK",
           "durationSeconds": 2118,
@@ -7350,11 +7722,11 @@
         ],
         "coverage": {
           "total": 8,
-          "matched": 7
+          "matched": 8
         },
         "searched": 132,
-        "checkedAt": "2026-12-22T15:54:44.219Z",
-        "rationale": "5 parts cover 7 of 8 outline points.",
+        "checkedAt": "2026-12-25T17:50:09.167Z",
+        "rationale": "6 parts cover 8 of 8 outline points.",
         "waterfall": "b22d32c73093593af52947ef77cc21317cfa3270aca10c318a867682cc9b2eb3",
         "candidates": [
           {
@@ -7591,6 +7963,51 @@
         },
         {
           "orderIndex": 3,
+          "youtubeVideoId": "miJ88I43x4E",
+          "title": "Floyd-Warshall All-Pairs Shortest Paths:  A Dynamic Programming Approach",
+          "durationSeconds": 917,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 49,
+            "title": "Floyd-Warshall All-Pairs Shortest Paths:  A Dynamic Programming Approach",
+            "covers": [
+              2
+            ],
+            "videoId": "miJ88I43x4E",
+            "captions": true,
+            "coverage": 0.25,
+            "evidence": {
+              "coverage": 11.25,
+              "duration": 12,
+              "language": 10,
+              "freshness": 5.315903454688147,
+              "credibility": 0,
+              "educational": 10
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCUGQA2H6AXFolADHf9mBb4Q",
+            "estimated": true,
+            "rationale": "Covers: Path reconstruction in Floyd-Warshall.",
+            "thumbnail": "https://i.ytimg.com/vi/miJ88I43x4E/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.015Z",
+            "description": "",
+            "publishedAt": "2021-05-12T16:53:15Z",
+            "channelTitle": "Algorithms with Attitude",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              1,
+              2
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 917,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 4,
           "youtubeVideoId": "nnrjWxWMo3E",
           "title": "Disjoint Set Union | With Rank/Size & Path Compression | Union Find",
           "durationSeconds": 2044,
@@ -7647,7 +8064,7 @@
           }
         },
         {
-          "orderIndex": 4,
+          "orderIndex": 5,
           "youtubeVideoId": "DMnDM_sxVig",
           "title": "G-47. Kruskal's Algorithm - Minimum Spanning Tree - C++ and Java",
           "durationSeconds": 791,
@@ -7680,7 +8097,7 @@
           }
         },
         {
-          "orderIndex": 5,
+          "orderIndex": 6,
           "youtubeVideoId": "2raV0H9KqY8",
           "title": "Shortest Path Algorithms (Dijkstra and Bellman-Ford)  - Simplified",
           "durationSeconds": 1573,
@@ -7732,11 +8149,11 @@
         "backups": [],
         "coverage": {
           "total": 8,
-          "matched": 7
+          "matched": 8
         },
         "searched": 130,
-        "checkedAt": "2026-12-22T15:54:44.220Z",
-        "rationale": "6 parts cover 7 of 8 outline points.",
+        "checkedAt": "2026-12-25T17:50:09.168Z",
+        "rationale": "7 parts cover 8 of 8 outline points.",
         "waterfall": "fd5cc97680784a7d3df391f54a614bf8c153151bd6a0583e1fb5f2764f5a3d93",
         "candidates": [
           {
@@ -8206,6 +8623,38 @@
             "languageConfirmed": true,
             "defaultAudioLanguage": "en"
           }
+        },
+        {
+          "orderIndex": 7,
+          "youtubeVideoId": "aPQY__2H3tE",
+          "title": "5 Simple Steps for Solving Dynamic Programming Problems",
+          "durationSeconds": 1287,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "5 Simple Steps for Solving Dynamic Programming Problems",
+            "covers": [
+              7
+            ],
+            "videoId": "aPQY__2H3tE",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCK8XIGR5kRidIw2fWqwyHRA",
+            "rationale": "Covers: DP debugging: state definition & base cases.",
+            "thumbnail": "https://i.ytimg.com/vi/aPQY__2H3tE/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.015Z",
+            "description": "",
+            "publishedAt": "2020-08-16T17:31:59Z",
+            "channelTitle": "Reducible",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 1287,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
         }
       ],
       "fallbackSuggestions": []
@@ -8221,11 +8670,11 @@
         "backups": [],
         "coverage": {
           "total": 8,
-          "matched": 7
+          "matched": 8
         },
         "searched": 129,
-        "checkedAt": "2026-12-22T15:54:44.221Z",
-        "rationale": "6 parts cover 7 of 8 outline points.",
+        "checkedAt": "2026-12-25T17:50:09.169Z",
+        "rationale": "7 parts cover 8 of 8 outline points.",
         "waterfall": "1367653bbaa8c4d0c198578bdbe319b995981e756416e538d813d7f3abd1412f",
         "candidates": [
           {
@@ -8526,6 +8975,38 @@
             ],
             "defaultLanguage": "en",
             "durationSeconds": 1212,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 7,
+          "youtubeVideoId": "LAnEeffb5zI",
+          "title": "How to Instantly Recognize Leetcode Patterns (500 problems later)",
+          "durationSeconds": 416,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "How to Instantly Recognize Leetcode Patterns (500 problems later)",
+            "covers": [
+              7
+            ],
+            "videoId": "LAnEeffb5zI",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCRQXXUJQ2neA0CkbF_ZLhPA",
+            "rationale": "Covers: Selecting advanced patterns in interviews.",
+            "thumbnail": "https://i.ytimg.com/vi/LAnEeffb5zI/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.014Z",
+            "description": "",
+            "publishedAt": "2025-07-14T05:09:48Z",
+            "channelTitle": "Bitflip",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 416,
             "languageConfirmed": true,
             "defaultAudioLanguage": "en"
           }

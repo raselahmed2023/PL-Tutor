@@ -15,8 +15,8 @@
           "matched": 6
         },
         "searched": 962,
-        "checkedAt": "2026-12-22T15:54:33.262Z",
-        "rationale": "5 parts cover 6 of 6 outline points.",
+        "checkedAt": "2026-12-25T18:15:51.340Z",
+        "rationale": "8 parts cover 6 of 6 outline points.",
         "waterfall": "1fd886406ce877b90a2c5395e5ea448c444e8206ad5e37a366c3995b48ccc3ee",
         "candidates": [
           {
@@ -402,6 +402,102 @@
             "languageConfirmed": true,
             "defaultAudioLanguage": "en"
           }
+        },
+        {
+          "orderIndex": 6,
+          "youtubeVideoId": "LvbtUMdcgbw",
+          "title": "Longest Consecutive Sequence (LeetCode 128) | Full solution quick and easy explanation | Interviews",
+          "durationSeconds": 1131,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Longest Consecutive Sequence (LeetCode 128) | Full solution quick and easy explanation | Interviews",
+            "covers": [
+              0
+            ],
+            "videoId": "LvbtUMdcgbw",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCT-S2ngqEBoYCM5UKuNeELg",
+            "rationale": "Covers: O(1) hash complement lookups (Two Sum pattern).",
+            "thumbnail": "https://i.ytimg.com/vi/LvbtUMdcgbw/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T18:15:51.307Z",
+            "description": "",
+            "publishedAt": "2022-09-19T13:00:18Z",
+            "channelTitle": "Nikhil Lohia",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 1131,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 7,
+          "youtubeVideoId": "98hhPatz9NQ",
+          "title": "Subarray Sum Equals K - LeetCode 560 - Python #leetcode",
+          "durationSeconds": 866,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Subarray Sum Equals K - LeetCode 560 - Python #leetcode",
+            "covers": [
+              3
+            ],
+            "videoId": "98hhPatz9NQ",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UC_xk18oWJ2ineZ1NYYl91Iw",
+            "rationale": "Covers: Prefix sums and product-except-self without division.",
+            "thumbnail": "https://i.ytimg.com/vi/98hhPatz9NQ/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T18:15:51.307Z",
+            "description": "",
+            "publishedAt": "2025-05-01T14:30:05Z",
+            "channelTitle": "Deepti Talesra",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 866,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 8,
+          "youtubeVideoId": "L1u-R_s2Mok",
+          "title": "First Missing Positive | LeetCode 41 | C++, Java, Python | BITWISE operation",
+          "durationSeconds": 984,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "First Missing Positive | LeetCode 41 | C++, Java, Python | BITWISE operation",
+            "covers": [
+              5
+            ],
+            "videoId": "L1u-R_s2Mok",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCMn3_305DqmTylxJPFA8OJA",
+            "rationale": "Covers: Time vs auxiliary space trade-off justification.",
+            "thumbnail": "https://i.ytimg.com/vi/L1u-R_s2Mok/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T18:15:51.307Z",
+            "description": "",
+            "publishedAt": "2020-09-30T18:39:41Z",
+            "channelTitle": "Knowledge Center",
+            "privacyStatus": "public",
+            "defaultLanguage": "en-GB",
+            "durationSeconds": 984,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-GB"
+          }
         }
       ],
       "fallbackSuggestions": []
@@ -417,11 +513,11 @@
         "backups": [],
         "coverage": {
           "total": 6,
-          "matched": 5
+          "matched": 6
         },
         "searched": 34,
-        "checkedAt": "2026-12-22T15:54:33.263Z",
-        "rationale": "5 parts cover 5 of 6 outline points.",
+        "checkedAt": "2026-12-25T18:15:51.340Z",
+        "rationale": "8 parts cover 6 of 6 outline points.",
         "waterfall": "dbc5b2c8b195be6ec892a421af8512cfd0f82ecbc64bb64b637349a489d37e0d",
         "candidates": [
           {
@@ -658,6 +754,114 @@
             "languageConfirmed": true,
             "defaultAudioLanguage": "en"
           }
+        },
+        {
+          "orderIndex": 6,
+          "youtubeVideoId": "QzZ7nmouLTI",
+          "title": "Two Pointers in 7 minutes | LeetCode Pattern",
+          "durationSeconds": 441,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Two Pointers in 7 minutes | LeetCode Pattern",
+            "covers": [
+              5
+            ],
+            "videoId": "QzZ7nmouLTI",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCNH6kHUZ0cb2ZDg7mo2uVuA",
+            "rationale": "Covers: Tracing pointer motion visually to catch off-by-one bugs.",
+            "thumbnail": "https://i.ytimg.com/vi/QzZ7nmouLTI/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.014Z",
+            "description": "",
+            "publishedAt": "2025-01-26T15:05:23Z",
+            "channelTitle": "AlgoMasterIO",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 441,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 7,
+          "youtubeVideoId": "09KF1hjWoSU",
+          "title": "Trapping Rain Water (LeetCode 42) | Interview Essential | Full visual solution",
+          "durationSeconds": 1261,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Trapping Rain Water (LeetCode 42) | Interview Essential | Full visual solution",
+            "covers": [
+              0
+            ],
+            "videoId": "09KF1hjWoSU",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCT-S2ngqEBoYCM5UKuNeELg",
+            "rationale": "Covers: Opposite-ends two pointers on sorted arrays and strings.",
+            "thumbnail": "https://i.ytimg.com/vi/09KF1hjWoSU/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T18:15:51.307Z",
+            "description": "",
+            "publishedAt": "2026-01-26T12:30:01Z",
+            "channelTitle": "Nikhil Lohia",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 1261,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 8,
+          "youtubeVideoId": "SdeaOYoPhIs",
+          "title": "Minimum Window Substring (LeetCode 76) | Interview Essential | Sliding Window + Two Pointers",
+          "durationSeconds": 1295,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 45,
+            "title": "Minimum Window Substring (LeetCode 76) | Interview Essential | Sliding Window + Two Pointers",
+            "covers": [
+              2
+            ],
+            "videoId": "SdeaOYoPhIs",
+            "captions": false,
+            "coverage": 0.16666666666666666,
+            "evidence": {
+              "coverage": 7.5,
+              "duration": 12,
+              "language": 10,
+              "freshness": 9.282858399138929,
+              "credibility": 0,
+              "educational": 6
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCT-S2ngqEBoYCM5UKuNeELg",
+            "estimated": true,
+            "rationale": "Covers: Variable sliding window expand/shrink invariants.",
+            "thumbnail": "https://i.ytimg.com/vi/SdeaOYoPhIs/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T18:15:51.307Z",
+            "description": "",
+            "publishedAt": "2026-02-14T10:30:30Z",
+            "channelTitle": "Nikhil Lohia",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              0
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 1295,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
         }
       ],
       "fallbackSuggestions": []
@@ -673,11 +877,11 @@
         "backups": [],
         "coverage": {
           "total": 6,
-          "matched": 5
+          "matched": 6
         },
         "searched": 911,
-        "checkedAt": "2026-12-22T15:54:33.265Z",
-        "rationale": "6 parts cover 5 of 6 outline points.",
+        "checkedAt": "2026-12-25T18:15:51.341Z",
+        "rationale": "8 parts cover 6 of 6 outline points.",
         "waterfall": "1bc68ed3a54bef18979106831e392aa55484d56a609b450d765a75d107ac70a6",
         "candidates": [
           {
@@ -1142,6 +1346,70 @@
             "languageConfirmed": true,
             "defaultAudioLanguage": "en"
           }
+        },
+        {
+          "orderIndex": 7,
+          "youtubeVideoId": "7PrncD7v9YQ",
+          "title": "L6. Next Greater Element - II | Stack and Queue Playlist",
+          "durationSeconds": 941,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "L6. Next Greater Element - II | Stack and Queue Playlist",
+            "covers": [
+              5
+            ],
+            "videoId": "7PrncD7v9YQ",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCJskGeByzRRSvmOyZOz61ig",
+            "rationale": "Covers: Handling empty stacks and remaining unpopped items.",
+            "thumbnail": "https://i.ytimg.com/vi/7PrncD7v9YQ/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.014Z",
+            "description": "",
+            "publishedAt": "2024-07-16T17:02:30Z",
+            "channelTitle": "take U forward",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 941,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 8,
+          "youtubeVideoId": "5Hag64mLXac",
+          "title": "907. Sum of Subarray Minimums | Monotonic Stack | Brute - Better - Optimal",
+          "durationSeconds": 1866,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "907. Sum of Subarray Minimums | Monotonic Stack | Brute - Better - Optimal",
+            "covers": [
+              3
+            ],
+            "videoId": "5Hag64mLXac",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UC4lyxGubhu5u1s1LYCwXtZw",
+            "rationale": "Covers: Largest rectangle in histogram boundary widths.",
+            "thumbnail": "https://i.ytimg.com/vi/5Hag64mLXac/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T18:15:51.307Z",
+            "description": "",
+            "publishedAt": "2024-01-20T02:41:00Z",
+            "channelTitle": "Aryan Mittal",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 1866,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-US"
+          }
         }
       ],
       "fallbackSuggestions": []
@@ -1302,8 +1570,8 @@
           "matched": 6
         },
         "searched": 121,
-        "checkedAt": "2026-12-22T15:54:33.266Z",
-        "rationale": "5 parts cover 6 of 6 outline points.",
+        "checkedAt": "2026-12-25T18:15:51.341Z",
+        "rationale": "8 parts cover 6 of 6 outline points.",
         "waterfall": "3e5b608a1b1846c1da0fef4150950ebb5d35f65a62055aeab33f282821af281e",
         "candidates": [
           {
@@ -1740,6 +2008,102 @@
             "languageConfirmed": true,
             "defaultAudioLanguage": "en"
           }
+        },
+        {
+          "orderIndex": 6,
+          "youtubeVideoId": "cXxmbemS6XM",
+          "title": "BS-9. Find Peak Element",
+          "durationSeconds": 1973,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "BS-9. Find Peak Element",
+            "covers": [
+              5
+            ],
+            "videoId": "cXxmbemS6XM",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCJskGeByzRRSvmOyZOz61ig",
+            "rationale": "Covers: Avoiding infinite loops on 2-element search intervals.",
+            "thumbnail": "https://i.ytimg.com/vi/cXxmbemS6XM/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T18:15:51.307Z",
+            "description": "",
+            "publishedAt": "2023-06-20T05:41:33Z",
+            "channelTitle": "take U forward",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 1973,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 7,
+          "youtubeVideoId": "wLXMu_XJnLo",
+          "title": "Split Array Largest Sum | Leetcode 410 | Binary Search | Day-31",
+          "durationSeconds": 1529,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Split Array Largest Sum | Leetcode 410 | Binary Search | Day-31",
+            "covers": [
+              2
+            ],
+            "videoId": "wLXMu_XJnLo",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCSnJKXPKhxS_tcaTcIZrPYg",
+            "rationale": "Covers: Binary search on monotonic feasibility answers (Koko).",
+            "thumbnail": "https://i.ytimg.com/vi/wLXMu_XJnLo/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T18:15:51.307Z",
+            "description": "",
+            "publishedAt": "2022-03-31T10:18:12Z",
+            "channelTitle": "Ayushi Sharma",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 1529,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 8,
+          "youtubeVideoId": "QhShXjq5TWE",
+          "title": "Median of two Sorted Arrays | Leetcode 4 | C++",
+          "durationSeconds": 2158,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Median of two Sorted Arrays | Leetcode 4 | C++",
+            "covers": [
+              2
+            ],
+            "videoId": "QhShXjq5TWE",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCMn3_305DqmTylxJPFA8OJA",
+            "rationale": "Covers: Binary search on monotonic feasibility answers (Koko).",
+            "thumbnail": "https://i.ytimg.com/vi/QhShXjq5TWE/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T18:15:51.307Z",
+            "description": "",
+            "publishedAt": "2022-09-11T08:15:08Z",
+            "channelTitle": "Knowledge Center",
+            "privacyStatus": "public",
+            "defaultLanguage": "en-GB",
+            "durationSeconds": 2158,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-GB"
+          }
         }
       ],
       "fallbackSuggestions": []
@@ -1900,8 +2264,8 @@
           "matched": 6
         },
         "searched": 119,
-        "checkedAt": "2026-12-22T15:54:33.267Z",
-        "rationale": "5 parts cover 6 of 6 outline points.",
+        "checkedAt": "2026-12-25T18:15:51.342Z",
+        "rationale": "8 parts cover 6 of 6 outline points.",
         "waterfall": "e476e7d0b8695789d48b0cd7eed402c7da9e997f6c14fbe2d1765b9fc969421e",
         "candidates": [
           {
@@ -2345,6 +2709,104 @@
             "languageConfirmed": true,
             "defaultAudioLanguage": "en"
           }
+        },
+        {
+          "orderIndex": 6,
+          "youtubeVideoId": "Pno7rUOZM-o",
+          "title": "Reorder List (LeetCode 143) | Full Solution with 3 step process and animations",
+          "durationSeconds": 1002,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Reorder List (LeetCode 143) | Full Solution with 3 step process and animations",
+            "covers": [
+              1,
+              2,
+              4
+            ],
+            "videoId": "Pno7rUOZM-o",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCT-S2ngqEBoYCM5UKuNeELg",
+            "rationale": "Covers: Iterative and recursive in-place list reversal; Floyd fast-and-slow pointer cycle detection; Merging sorted linked lists cleanly.",
+            "thumbnail": "https://i.ytimg.com/vi/Pno7rUOZM-o/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T18:15:51.307Z",
+            "description": "",
+            "publishedAt": "2024-05-13T04:00:11Z",
+            "channelTitle": "Nikhil Lohia",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 1002,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 7,
+          "youtubeVideoId": "lIar1skcQYI",
+          "title": "L21. Reverse Nodes in K Group Size of LinkedList",
+          "durationSeconds": 1471,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "L21. Reverse Nodes in K Group Size of LinkedList",
+            "covers": [
+              1
+            ],
+            "videoId": "lIar1skcQYI",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCJskGeByzRRSvmOyZOz61ig",
+            "rationale": "Covers: Iterative and recursive in-place list reversal.",
+            "thumbnail": "https://i.ytimg.com/vi/lIar1skcQYI/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T18:15:51.307Z",
+            "description": "",
+            "publishedAt": "2023-11-30T07:38:36Z",
+            "channelTitle": "take U forward",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 1471,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 8,
+          "youtubeVideoId": "0PSB9y8ehbk",
+          "title": "Imlement LFU Cache | Leetcode(Hard)",
+          "durationSeconds": 1167,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Imlement LFU Cache | Leetcode(Hard)",
+            "covers": [
+              5
+            ],
+            "videoId": "0PSB9y8ehbk",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCJskGeByzRRSvmOyZOz61ig",
+            "rationale": "Covers: LRU Cache via Hash Map + Doubly Linked List.",
+            "thumbnail": "https://i.ytimg.com/vi/0PSB9y8ehbk/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T18:15:51.307Z",
+            "description": "",
+            "publishedAt": "2021-07-01T13:51:11Z",
+            "channelTitle": "take U forward",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 1167,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
         }
       ],
       "fallbackSuggestions": []
@@ -2363,8 +2825,8 @@
           "matched": 6
         },
         "searched": 316,
-        "checkedAt": "2026-12-22T15:54:33.268Z",
-        "rationale": "6 parts cover 6 of 6 outline points.",
+        "checkedAt": "2026-12-25T18:15:51.342Z",
+        "rationale": "8 parts cover 6 of 6 outline points.",
         "waterfall": "afc8eee74d18b0bbf7be73d89e871a07b9560558c0e596255643621efc07cd53",
         "candidates": [
           {
@@ -2786,6 +3248,70 @@
             "languageConfirmed": true,
             "defaultAudioLanguage": "en"
           }
+        },
+        {
+          "orderIndex": 7,
+          "youtubeVideoId": "Q9DrSCqg1rw",
+          "title": "Serialize and Deserialize a Binary Tree (LeetCode 297) | Interview Essential | Queues",
+          "durationSeconds": 1149,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Serialize and Deserialize a Binary Tree (LeetCode 297) | Interview Essential | Queues",
+            "covers": [
+              1
+            ],
+            "videoId": "Q9DrSCqg1rw",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCT-S2ngqEBoYCM5UKuNeELg",
+            "rationale": "Covers: Level-order BFS snapshots with FIFO queues.",
+            "thumbnail": "https://i.ytimg.com/vi/Q9DrSCqg1rw/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T18:15:51.307Z",
+            "description": "",
+            "publishedAt": "2026-02-23T14:00:40Z",
+            "channelTitle": "Nikhil Lohia",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 1149,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 8,
+          "youtubeVideoId": "mOdetMWwtoI",
+          "title": "LeetCode 124. Binary Tree Maximum Path Sum (Algorithm Explained)",
+          "durationSeconds": 976,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "LeetCode 124. Binary Tree Maximum Path Sum (Algorithm Explained)",
+            "covers": [
+              2
+            ],
+            "videoId": "mOdetMWwtoI",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UC1fLEeYICmo3O9cUsqIi7HA",
+            "rationale": "Covers: Mirroring and recursive subtree height calculation.",
+            "thumbnail": "https://i.ytimg.com/vi/mOdetMWwtoI/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T18:15:51.307Z",
+            "description": "",
+            "publishedAt": "2019-09-25T02:15:10Z",
+            "channelTitle": "Nick White",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 976,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-US"
+          }
         }
       ],
       "fallbackSuggestions": []
@@ -2804,8 +3330,8 @@
           "matched": 6
         },
         "searched": 936,
-        "checkedAt": "2026-12-22T15:54:33.268Z",
-        "rationale": "6 parts cover 6 of 6 outline points.",
+        "checkedAt": "2026-12-25T18:15:51.343Z",
+        "rationale": "8 parts cover 6 of 6 outline points.",
         "waterfall": "ae6a6cbb3b7dbdea0e6d946f7df692baee0379373cf565b69bc94db34ecae502",
         "candidates": [
           {
@@ -3259,6 +3785,70 @@
             "languageConfirmed": true,
             "defaultAudioLanguage": "en"
           }
+        },
+        {
+          "orderIndex": 7,
+          "youtubeVideoId": "IcjlqToRGWI",
+          "title": "Task Scheduler | LeetCode 621 Heap Explained",
+          "durationSeconds": 1267,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Task Scheduler | LeetCode 621 Heap Explained",
+            "covers": [
+              3
+            ],
+            "videoId": "IcjlqToRGWI",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UC49H999tjewVmrdLoCWCs4g",
+            "rationale": "Covers: Top-K frequency tie-breaking with priority queues.",
+            "thumbnail": "https://i.ytimg.com/vi/IcjlqToRGWI/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T18:15:51.307Z",
+            "description": "",
+            "publishedAt": "2024-04-03T09:30:06Z",
+            "channelTitle": "Destination Engineer (Formally Destination FAANG)",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 1267,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 8,
+          "youtubeVideoId": "TzejDEdOqN4",
+          "title": "Word Search II - LeetCode 212 - Tries (Python)",
+          "durationSeconds": 1256,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Word Search II - LeetCode 212 - Tries (Python)",
+            "covers": [
+              1
+            ],
+            "videoId": "TzejDEdOqN4",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCJublDh2UsiIKsAE1553miw",
+            "rationale": "Covers: Wildcard '.' DFS branching over Trie children.",
+            "thumbnail": "https://i.ytimg.com/vi/TzejDEdOqN4/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T18:15:51.307Z",
+            "description": "",
+            "publishedAt": "2026-09-24T05:00:20Z",
+            "channelTitle": "Greg Hogg",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 1256,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
         }
       ],
       "fallbackSuggestions": []
@@ -3274,11 +3864,11 @@
         "backups": [],
         "coverage": {
           "total": 6,
-          "matched": 5
+          "matched": 6
         },
         "searched": 949,
-        "checkedAt": "2026-12-22T15:54:33.270Z",
-        "rationale": "6 parts cover 5 of 6 outline points.",
+        "checkedAt": "2026-12-25T18:15:51.343Z",
+        "rationale": "8 parts cover 6 of 6 outline points.",
         "waterfall": "84cd20a345fd38193dfbb0bce9d76356951e65d1055e630db8350bb9ee97076a",
         "candidates": [
           {
@@ -3619,6 +4209,82 @@
             "languageConfirmed": true,
             "defaultAudioLanguage": "en"
           }
+        },
+        {
+          "orderIndex": 7,
+          "youtubeVideoId": "EQTvYjYks08",
+          "title": "How to calculate time complexity of Recursive algorithms ? Problems On Recursive Code Complexity",
+          "durationSeconds": 1857,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 36,
+            "title": "How to calculate time complexity of Recursive algorithms ? Problems On Recursive Code Complexity",
+            "covers": [
+              5
+            ],
+            "videoId": "EQTvYjYks08",
+            "captions": false,
+            "coverage": 0.16666666666666666,
+            "evidence": {
+              "coverage": 7.5,
+              "duration": 12,
+              "language": 10,
+              "freshness": 6.896500386383417,
+              "credibility": 0,
+              "educational": 0
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCO3ea9tfaAJFbp1Z03xL7ug",
+            "estimated": true,
+            "rationale": "Covers: Estimating exponential branching time complexity.",
+            "thumbnail": "https://i.ytimg.com/vi/EQTvYjYks08/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.014Z",
+            "description": "",
+            "publishedAt": "2023-04-05T11:30:10Z",
+            "channelTitle": "Sanket Explains",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              5
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 1857,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-US"
+          }
+        },
+        {
+          "orderIndex": 8,
+          "youtubeVideoId": "5g6fheUtjRs",
+          "title": "Sudoku Solver | Simple Explanation | Leetcode 37 | codestorywithMIK",
+          "durationSeconds": 1597,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Sudoku Solver | Simple Explanation | Leetcode 37 | codestorywithMIK",
+            "covers": [
+              4
+            ],
+            "videoId": "5g6fheUtjRs",
+            "captions": false,
+            "coverage": 0,
+            "language": "Hindi",
+            "available": true,
+            "channelId": "UCaw58edcO3ZqMw76Bvs0kGQ",
+            "rationale": "Covers: Constraint sets (cols, r-c, r+c) in N-Queens.",
+            "thumbnail": "https://i.ytimg.com/vi/5g6fheUtjRs/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T18:15:51.307Z",
+            "description": "",
+            "publishedAt": "2025-08-31T04:12:21Z",
+            "channelTitle": "codestorywithMIK",
+            "privacyStatus": "public",
+            "defaultLanguage": "en-IN",
+            "durationSeconds": 1597,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "hi"
+          }
         }
       ],
       "fallbackSuggestions": []
@@ -3637,8 +4303,8 @@
           "matched": 6
         },
         "searched": 91,
-        "checkedAt": "2026-12-22T15:54:33.271Z",
-        "rationale": "6 parts cover 6 of 6 outline points.",
+        "checkedAt": "2026-12-25T18:15:51.343Z",
+        "rationale": "8 parts cover 6 of 6 outline points.",
         "waterfall": "543351f2ba90418ac594e259cfdd70ce8fd6aa7b8b61ba382793bcd261aa0797",
         "candidates": [
           {
@@ -3907,6 +4573,70 @@
             "languageConfirmed": true,
             "defaultAudioLanguage": "en"
           }
+        },
+        {
+          "orderIndex": 7,
+          "youtubeVideoId": "0jNmHPfA_yE",
+          "title": "Union Find - Union and Find Operations",
+          "durationSeconds": 653,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Union Find - Union and Find Operations",
+            "covers": [
+              1
+            ],
+            "videoId": "0jNmHPfA_yE",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCD8yeTczadqdARzQUp29PJw",
+            "rationale": "Covers: Connected components and flood fill on 2D grids.",
+            "thumbnail": "https://i.ytimg.com/vi/0jNmHPfA_yE/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T18:15:51.307Z",
+            "description": "",
+            "publishedAt": "2017-04-08T00:38:05Z",
+            "channelTitle": "WilliamFiset",
+            "privacyStatus": "public",
+            "defaultLanguage": "en-GB",
+            "durationSeconds": 653,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-GB"
+          }
+        },
+        {
+          "orderIndex": 8,
+          "youtubeVideoId": "U3N_je7tWAs",
+          "title": "G-26. Alien Dictionary - Topological Sort",
+          "durationSeconds": 1254,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "G-26. Alien Dictionary - Topological Sort",
+            "covers": [
+              4
+            ],
+            "videoId": "U3N_je7tWAs",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCJskGeByzRRSvmOyZOz61ig",
+            "rationale": "Covers: Kahn in-degree topological sort and DAG cycle detection.",
+            "thumbnail": "https://i.ytimg.com/vi/U3N_je7tWAs/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T18:15:51.307Z",
+            "description": "",
+            "publishedAt": "2022-09-10T19:18:09Z",
+            "channelTitle": "take U forward",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 1254,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
         }
       ],
       "fallbackSuggestions": []
@@ -3925,8 +4655,8 @@
           "matched": 6
         },
         "searched": 313,
-        "checkedAt": "2026-12-22T15:54:33.272Z",
-        "rationale": "6 parts cover 6 of 6 outline points.",
+        "checkedAt": "2026-12-25T18:15:51.344Z",
+        "rationale": "8 parts cover 6 of 6 outline points.",
         "waterfall": "676068ef72055b49824ea92b84a58756b723898981a1dea839530fbf91a1a648",
         "candidates": [
           {
@@ -4196,6 +4926,70 @@
             "languageConfirmed": true,
             "defaultAudioLanguage": "en"
           }
+        },
+        {
+          "orderIndex": 7,
+          "youtubeVideoId": "Y6B-7ZctiW8",
+          "title": "Maximum Product Sub-array (LeetCode 152) | Full Solution with animations and proof | Simplified",
+          "durationSeconds": 885,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Maximum Product Sub-array (LeetCode 152) | Full Solution with animations and proof | Simplified",
+            "covers": [
+              2
+            ],
+            "videoId": "Y6B-7ZctiW8",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCT-S2ngqEBoYCM5UKuNeELg",
+            "rationale": "Covers: Linear decision recurrences (Climbing Stairs, House Robber).",
+            "thumbnail": "https://i.ytimg.com/vi/Y6B-7ZctiW8/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T18:15:51.307Z",
+            "description": "",
+            "publishedAt": "2023-05-08T13:00:31Z",
+            "channelTitle": "Nikhil Lohia",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 885,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 8,
+          "youtubeVideoId": "FEkZxCl_-ik",
+          "title": "Decode Ways (LeetCode 91) | Full Solution with visuals | Recursion to Dynamic Programming",
+          "durationSeconds": 1391,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Decode Ways (LeetCode 91) | Full Solution with visuals | Recursion to Dynamic Programming",
+            "covers": [
+              2
+            ],
+            "videoId": "FEkZxCl_-ik",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCT-S2ngqEBoYCM5UKuNeELg",
+            "rationale": "Covers: Linear decision recurrences (Climbing Stairs, House Robber).",
+            "thumbnail": "https://i.ytimg.com/vi/FEkZxCl_-ik/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T18:15:51.307Z",
+            "description": "",
+            "publishedAt": "2024-03-25T06:30:04Z",
+            "channelTitle": "Nikhil Lohia",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 1391,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
         }
       ],
       "fallbackSuggestions": []
@@ -4214,8 +5008,8 @@
           "matched": 6
         },
         "searched": 312,
-        "checkedAt": "2026-12-22T15:54:33.273Z",
-        "rationale": "6 parts cover 6 of 6 outline points.",
+        "checkedAt": "2026-12-25T18:15:51.344Z",
+        "rationale": "8 parts cover 6 of 6 outline points.",
         "waterfall": "b24e1954c56d60b7a06061429c341fc1f8ed5d3d0f21bee85a58ddc0cf4096bf",
         "candidates": [
           {
@@ -4466,6 +5260,70 @@
             "languageConfirmed": true,
             "defaultAudioLanguage": "en"
           }
+        },
+        {
+          "orderIndex": 7,
+          "youtubeVideoId": "IGIe46xw3YY",
+          "title": "DP 39. Buy and Sell Stocks With Cooldown | Recursion to Space Optimisation",
+          "durationSeconds": 921,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "DP 39. Buy and Sell Stocks With Cooldown | Recursion to Space Optimisation",
+            "covers": [
+              4
+            ],
+            "videoId": "IGIe46xw3YY",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCJskGeByzRRSvmOyZOz61ig",
+            "rationale": "Covers: Target Sum +/- state shift and memoization.",
+            "thumbnail": "https://i.ytimg.com/vi/IGIe46xw3YY/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T18:15:51.307Z",
+            "description": "",
+            "publishedAt": "2022-03-25T08:42:15Z",
+            "channelTitle": "take U forward",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 921,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 8,
+          "youtubeVideoId": "VFQddcCP46c",
+          "title": "Regular Expression Matching | LeetCode 10 DP",
+          "durationSeconds": 1676,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Regular Expression Matching | LeetCode 10 DP",
+            "covers": [
+              2
+            ],
+            "videoId": "VFQddcCP46c",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UC49H999tjewVmrdLoCWCs4g",
+            "rationale": "Covers: Edit Distance insert/delete/replace transitions.",
+            "thumbnail": "https://i.ytimg.com/vi/VFQddcCP46c/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T18:15:51.307Z",
+            "description": "",
+            "publishedAt": "2022-11-26T01:48:39Z",
+            "channelTitle": "Destination Engineer (Formally Destination FAANG)",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 1676,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
         }
       ],
       "fallbackSuggestions": []
@@ -4484,8 +5342,8 @@
           "matched": 6
         },
         "searched": 62,
-        "checkedAt": "2026-12-22T15:54:33.273Z",
-        "rationale": "6 parts cover 6 of 6 outline points.",
+        "checkedAt": "2026-12-25T18:15:51.345Z",
+        "rationale": "8 parts cover 6 of 6 outline points.",
         "waterfall": "521274a9d4bbddf8b8f71acbc15f72a9565d28e0a7c0dcb54b98c5e79d36db7f",
         "candidates": [
           {
@@ -4869,6 +5727,70 @@
             "languageConfirmed": true,
             "defaultAudioLanguage": "en"
           }
+        },
+        {
+          "orderIndex": 7,
+          "youtubeVideoId": "fOaUh1_fJPw",
+          "title": "Gas Station (LeetCode 134) | Full Solution with Diagrams and animation | Greedy Approach",
+          "durationSeconds": 1255,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Gas Station (LeetCode 134) | Full Solution with Diagrams and animation | Greedy Approach",
+            "covers": [
+              4
+            ],
+            "videoId": "fOaUh1_fJPw",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCT-S2ngqEBoYCM5UKuNeELg",
+            "rationale": "Covers: Proving greedy exchange arguments vs needing DP.",
+            "thumbnail": "https://i.ytimg.com/vi/fOaUh1_fJPw/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T18:15:51.307Z",
+            "description": "",
+            "publishedAt": "2025-04-21T16:00:55Z",
+            "channelTitle": "Nikhil Lohia",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 1255,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 8,
+          "youtubeVideoId": "Gfi226ls0uc",
+          "title": "LeetCode 135 'Candy' - The Greedy Pattern Google & Meta Love",
+          "durationSeconds": 759,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "LeetCode 135 'Candy' - The Greedy Pattern Google & Meta Love",
+            "covers": [
+              4
+            ],
+            "videoId": "Gfi226ls0uc",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCT-S2ngqEBoYCM5UKuNeELg",
+            "rationale": "Covers: Proving greedy exchange arguments vs needing DP.",
+            "thumbnail": "https://i.ytimg.com/vi/Gfi226ls0uc/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T18:15:51.307Z",
+            "description": "",
+            "publishedAt": "2026-05-26T15:00:09Z",
+            "channelTitle": "Nikhil Lohia",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 759,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
         }
       ],
       "fallbackSuggestions": []
@@ -4887,8 +5809,8 @@
           "matched": 6
         },
         "searched": 878,
-        "checkedAt": "2026-12-22T15:54:33.274Z",
-        "rationale": "5 parts cover 6 of 6 outline points.",
+        "checkedAt": "2026-12-25T18:15:51.345Z",
+        "rationale": "8 parts cover 6 of 6 outline points.",
         "waterfall": "0b86ba8a6c4c9f558fa75018e533203b5c81b5c9fa8665382a530fd861d5a8d2",
         "candidates": [
           {
@@ -5284,6 +6206,104 @@
             "privacyStatus": "public",
             "defaultLanguage": "en",
             "durationSeconds": 928,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-US"
+          }
+        },
+        {
+          "orderIndex": 6,
+          "youtubeVideoId": "UA5JnV1J2sI",
+          "title": "L7. Single Number III | Bit Manipulation",
+          "durationSeconds": 1443,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "L7. Single Number III | Bit Manipulation",
+            "covers": [
+              0,
+              1
+            ],
+            "videoId": "UA5JnV1J2sI",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCJskGeByzRRSvmOyZOz61ig",
+            "rationale": "Covers: XOR cancellation (a ^ a = 0) for unpaired/missing numbers; Brian Kernighan bit clearing n & (n - 1).",
+            "thumbnail": "https://i.ytimg.com/vi/UA5JnV1J2sI/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T18:15:51.307Z",
+            "description": "",
+            "publishedAt": "2024-03-09T09:02:04Z",
+            "channelTitle": "take U forward",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 1443,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 7,
+          "youtubeVideoId": "EIhAwfHubE8",
+          "title": "L6. Maximum XOR of Two Numbers in an Array | C++ | Java",
+          "durationSeconds": 2177,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "L6. Maximum XOR of Two Numbers in an Array | C++ | Java",
+            "covers": [
+              3
+            ],
+            "videoId": "EIhAwfHubE8",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCJskGeByzRRSvmOyZOz61ig",
+            "rationale": "Covers: Masking and shifting 32-bit unsigned integers.",
+            "thumbnail": "https://i.ytimg.com/vi/EIhAwfHubE8/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T18:15:51.307Z",
+            "description": "",
+            "publishedAt": "2021-12-08T08:34:47Z",
+            "channelTitle": "take U forward",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 2177,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 8,
+          "youtubeVideoId": "q4Ps6cdrnw4",
+          "title": "VERY HARD Mock Coding Interview with STRIVER, YouTuber, Googler @takeUforward @striver_79!!",
+          "durationSeconds": 3693,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "VERY HARD Mock Coding Interview with STRIVER, YouTuber, Googler @takeUforward @striver_79!!",
+            "covers": [
+              4,
+              5
+            ],
+            "videoId": "q4Ps6cdrnw4",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCqPw78XvJUKtGiq3TzAcwJQ",
+            "rationale": "Covers: 45-minute interview pacing: clarify -> brute -> optimize -> test; Communicating invariants and dry-running tricky edges aloud.",
+            "thumbnail": "https://i.ytimg.com/vi/q4Ps6cdrnw4/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T18:15:51.307Z",
+            "description": "",
+            "publishedAt": "2023-05-04T12:07:16Z",
+            "channelTitle": "Keerti Purswani",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 3693,
             "languageConfirmed": true,
             "defaultAudioLanguage": "en-US"
           }

@@ -126,8 +126,8 @@
           "matched": 7
         },
         "searched": 22,
-        "checkedAt": "2026-12-22T15:54:50.953Z",
-        "rationale": "6 parts cover 7 of 7 outline points.",
+        "checkedAt": "2026-12-25T18:15:51.335Z",
+        "rationale": "8 parts cover 7 of 7 outline points.",
         "waterfall": "91e812aeef8afdf461d812577dfe7db5884d9c8a177802a214b520113385c755",
         "candidates": [
           {
@@ -426,6 +426,71 @@
             "languageConfirmed": true,
             "defaultAudioLanguage": "en"
           }
+        },
+        {
+          "orderIndex": 7,
+          "youtubeVideoId": "Q5JlRmmHzsg",
+          "title": "Conducting a Multiple Regression using Microsoft Excel Data Analysis Tools",
+          "durationSeconds": 615,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Conducting a Multiple Regression using Microsoft Excel Data Analysis Tools",
+            "covers": [
+              4
+            ],
+            "videoId": "Q5JlRmmHzsg",
+            "captions": true,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCC_0vyFTKk1Nlodo4QsiQkw",
+            "rationale": "Covers: Descriptive statistics.",
+            "thumbnail": "https://i.ytimg.com/vi/Q5JlRmmHzsg/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T18:15:51.307Z",
+            "description": "",
+            "publishedAt": "2016-08-23T20:17:55Z",
+            "channelTitle": "Dr. Todd Grande",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 615,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 8,
+          "youtubeVideoId": "Wom-eVrE4RY",
+          "title": "EXCEL Full PROJECT for Data Analysis with AI | End-to-End Excel Dashboard Project in 1 Hours",
+          "durationSeconds": 4575,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "EXCEL Full PROJECT for Data Analysis with AI | End-to-End Excel Dashboard Project in 1 Hours",
+            "covers": [
+              2,
+              3
+            ],
+            "videoId": "Wom-eVrE4RY",
+            "captions": true,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCS2FguffO6HV3o6RrCOcaRg",
+            "rationale": "Covers: Pivot tables; Slicers.",
+            "thumbnail": "https://i.ytimg.com/vi/Wom-eVrE4RY/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T18:15:51.307Z",
+            "description": "",
+            "publishedAt": "2024-11-13T13:30:31Z",
+            "channelTitle": "WsCube Tech! ENGLISH",
+            "privacyStatus": "public",
+            "defaultLanguage": "en-IN",
+            "durationSeconds": 4575,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
         }
       ],
       "fallbackSuggestions": []
@@ -583,8 +648,8 @@
           "matched": 6
         },
         "searched": 21,
-        "checkedAt": "2026-12-22T15:54:50.955Z",
-        "rationale": "6 parts cover 6 of 6 outline points.",
+        "checkedAt": "2026-12-25T18:15:51.335Z",
+        "rationale": "8 parts cover 6 of 6 outline points.",
         "waterfall": "9947557e5aa2be8c9455f81af871b761ce403865ef6014582006042bbf618500",
         "candidates": [
           {
@@ -895,6 +960,70 @@
             "languageConfirmed": true,
             "defaultAudioLanguage": "en"
           }
+        },
+        {
+          "orderIndex": 7,
+          "youtubeVideoId": "Nbhd0B5ldJE",
+          "title": "Combine Files from a Folder with Power Query the RIGHT WAY!",
+          "durationSeconds": 618,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Combine Files from a Folder with Power Query the RIGHT WAY!",
+            "covers": [
+              0
+            ],
+            "videoId": "Nbhd0B5ldJE",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCiYjpuUaSfkvdZkmtDU7JRw",
+            "rationale": "Covers: Power Query basics.",
+            "thumbnail": "https://i.ytimg.com/vi/Nbhd0B5ldJE/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T18:15:51.307Z",
+            "description": "",
+            "publishedAt": "2023-05-23T11:45:02Z",
+            "channelTitle": "MyOnlineTrainingHub",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 618,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-GB"
+          }
+        },
+        {
+          "orderIndex": 8,
+          "youtubeVideoId": "IuxWEBXlyBM",
+          "title": "Monte Carlo Simulation For Any Model in Excel - A Step-by-Step Guide",
+          "durationSeconds": 1207,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Monte Carlo Simulation For Any Model in Excel - A Step-by-Step Guide",
+            "covers": [
+              3
+            ],
+            "videoId": "IuxWEBXlyBM",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCrdjXR70BwWIX--ZtQB42XQ",
+            "rationale": "Covers: Scenario tables.",
+            "thumbnail": "https://i.ytimg.com/vi/IuxWEBXlyBM/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T18:15:51.307Z",
+            "description": "",
+            "publishedAt": "2020-04-21T07:00:05Z",
+            "channelTitle": "Minty Analyst",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 1207,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
         }
       ],
       "fallbackSuggestions": []
@@ -996,8 +1125,8 @@
           "matched": 6
         },
         "searched": 397,
-        "checkedAt": "2026-12-22T15:54:50.957Z",
-        "rationale": "6 parts cover 6 of 6 outline points.",
+        "checkedAt": "2026-12-25T18:15:51.336Z",
+        "rationale": "8 parts cover 6 of 6 outline points.",
         "waterfall": "ef09f361c4c2618ab051a4421d93b233866d6db9b032d3739d55bf4d56bde941",
         "candidates": [
           {
@@ -1467,6 +1596,82 @@
             "languageConfirmed": true,
             "defaultAudioLanguage": "en"
           }
+        },
+        {
+          "orderIndex": 7,
+          "youtubeVideoId": "QmX_CSqfDWk",
+          "title": "[Power BI] Advanced DAX with CALCULATE: The Most POWERFUL Function in DAX",
+          "durationSeconds": 4002,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 40,
+            "title": "[Power BI] Advanced DAX with CALCULATE: The Most POWERFUL Function in DAX",
+            "covers": [
+              2
+            ],
+            "videoId": "QmX_CSqfDWk",
+            "captions": false,
+            "coverage": 0.16666666666666666,
+            "evidence": {
+              "coverage": 7.5,
+              "duration": 12,
+              "language": 10,
+              "freshness": 4.9507663147176375,
+              "credibility": 0,
+              "educational": 6
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCOcjS2ppQSqIsbMgWGCfLew",
+            "estimated": true,
+            "rationale": "Covers: DAX base measures.",
+            "thumbnail": "https://i.ytimg.com/vi/QmX_CSqfDWk/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T18:15:51.307Z",
+            "description": "",
+            "publishedAt": "2020-12-03T16:21:55Z",
+            "channelTitle": "Xperiun | Data Analytics",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              3
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 4002,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-US"
+          }
+        },
+        {
+          "orderIndex": 8,
+          "youtubeVideoId": "ihlaA03jZ3w",
+          "title": "Identifying & Optimizing DAX Patterns (Case-Study)",
+          "durationSeconds": 454,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Identifying & Optimizing DAX Patterns (Case-Study)",
+            "covers": [
+              5
+            ],
+            "videoId": "ihlaA03jZ3w",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCjlfQwqb-0S40XQ8seYPLSw",
+            "rationale": "Covers: Performance analyzer.",
+            "thumbnail": "https://i.ytimg.com/vi/ihlaA03jZ3w/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T18:15:51.307Z",
+            "description": "",
+            "publishedAt": "2024-01-02T14:00:23Z",
+            "channelTitle": "Havens Consulting",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 454,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
         }
       ],
       "fallbackSuggestions": []
@@ -1485,8 +1690,8 @@
           "matched": 5
         },
         "searched": 421,
-        "checkedAt": "2026-12-22T15:54:50.958Z",
-        "rationale": "5 parts cover 5 of 5 outline points.",
+        "checkedAt": "2026-12-25T18:15:51.337Z",
+        "rationale": "8 parts cover 5 of 5 outline points.",
         "waterfall": "b3b9c0dac598a92a6f8abf1d9dd20f6693648c350a80919cb1970e641efdf919",
         "candidates": [
           {
@@ -1716,6 +1921,104 @@
             "languageConfirmed": true,
             "defaultAudioLanguage": "en"
           }
+        },
+        {
+          "orderIndex": 6,
+          "youtubeVideoId": "uR2PpOZD9zo",
+          "title": "How to Build Dashboards Managers Use",
+          "durationSeconds": 848,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "How to Build Dashboards Managers Use",
+            "covers": [
+              0,
+              2
+            ],
+            "videoId": "uR2PpOZD9zo",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCaDh-eU-lds_d9kS976vBVw",
+            "rationale": "Covers: Audience questions; KPI selection.",
+            "thumbnail": "https://i.ytimg.com/vi/uR2PpOZD9zo/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T18:15:51.307Z",
+            "description": "",
+            "publishedAt": "2025-07-24T05:00:53Z",
+            "channelTitle": "Ali Ahmad",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 848,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 7,
+          "youtubeVideoId": "ErcqwoXDkrY",
+          "title": "Dashboard Design Best Practices - Dos and Don'ts!",
+          "durationSeconds": 1452,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Dashboard Design Best Practices - Dos and Don'ts!",
+            "covers": [
+              1
+            ],
+            "videoId": "ErcqwoXDkrY",
+            "captions": true,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCg87wRNOQp9LtyC4SIYUZhA",
+            "rationale": "Covers: Visual hierarchy.",
+            "thumbnail": "https://i.ytimg.com/vi/ErcqwoXDkrY/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T18:15:51.307Z",
+            "description": "",
+            "publishedAt": "2024-08-13T02:18:26Z",
+            "channelTitle": "HOGOLYTICS",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 1452,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-AU"
+          }
+        },
+        {
+          "orderIndex": 8,
+          "youtubeVideoId": "CytttqcLBAQ",
+          "title": "Data storyteller improves a DASHBOARD | EP.3 Where are your eyes drawn?",
+          "durationSeconds": 509,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Data storyteller improves a DASHBOARD | EP.3 Where are your eyes drawn?",
+            "covers": [
+              1,
+              3
+            ],
+            "videoId": "CytttqcLBAQ",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCjhGlILWNloXJdR2NTCBMlA",
+            "rationale": "Covers: Visual hierarchy; Color discipline.",
+            "thumbnail": "https://i.ytimg.com/vi/CytttqcLBAQ/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T18:15:51.307Z",
+            "description": "",
+            "publishedAt": "2022-12-16T19:08:04Z",
+            "channelTitle": "storytelling with data",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 509,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-US"
+          }
         }
       ],
       "fallbackSuggestions": []
@@ -1858,8 +2161,8 @@
           "matched": 6
         },
         "searched": 395,
-        "checkedAt": "2026-12-22T15:54:50.959Z",
-        "rationale": "6 parts cover 6 of 6 outline points.",
+        "checkedAt": "2026-12-25T18:15:51.337Z",
+        "rationale": "8 parts cover 6 of 6 outline points.",
         "waterfall": "4b34d6996bcc8f5d317fda75b647ee3809f8c3c993b145a4e8bebaf6a49560b8",
         "candidates": [
           {
@@ -2321,6 +2624,71 @@
             "languageConfirmed": true,
             "defaultAudioLanguage": "en"
           }
+        },
+        {
+          "orderIndex": 7,
+          "youtubeVideoId": "7hZYh9qXxe4",
+          "title": "Recursive SQL Queries Tutorial | Learn to write SQL Queries using Recursion",
+          "durationSeconds": 2032,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Recursive SQL Queries Tutorial | Learn to write SQL Queries using Recursion",
+            "covers": [
+              3
+            ],
+            "videoId": "7hZYh9qXxe4",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCnz-ZXXER4jOvuED5trXfEA",
+            "rationale": "Covers: Common table expressions.",
+            "thumbnail": "https://i.ytimg.com/vi/7hZYh9qXxe4/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T18:15:51.307Z",
+            "description": "",
+            "publishedAt": "2022-03-23T15:36:43Z",
+            "channelTitle": "techTFQ",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 2032,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 8,
+          "youtubeVideoId": "ZojpmvXiQXo",
+          "title": "SQL Project for Data Analytics (Level - Advanced)",
+          "durationSeconds": 2503,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "SQL Project for Data Analytics (Level - Advanced)",
+            "covers": [
+              1,
+              3
+            ],
+            "videoId": "ZojpmvXiQXo",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCk7NcgnqCmui1AV7MTXZwOw",
+            "rationale": "Covers: GROUP BY and HAVING; Common table expressions.",
+            "thumbnail": "https://i.ytimg.com/vi/ZojpmvXiQXo/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T18:15:51.307Z",
+            "description": "",
+            "publishedAt": "2025-03-31T12:29:48Z",
+            "channelTitle": "Ankit Bansal",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 2503,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
         }
       ],
       "fallbackSuggestions": []
@@ -2381,8 +2749,8 @@
           "matched": 6
         },
         "searched": 424,
-        "checkedAt": "2026-12-22T15:54:50.961Z",
-        "rationale": "5 parts cover 6 of 6 outline points.",
+        "checkedAt": "2026-12-25T18:15:51.338Z",
+        "rationale": "8 parts cover 6 of 6 outline points.",
         "waterfall": "cb3ed2c1aa66caf29df8835c7c06ba6861cea7c3ce86aeec9202e212379162a5",
         "candidates": [
           {
@@ -2792,6 +3160,104 @@
             "languageConfirmed": true,
             "defaultAudioLanguage": "en-US"
           }
+        },
+        {
+          "orderIndex": 6,
+          "youtubeVideoId": "Hnd0TRogsoM",
+          "title": "#2 SQL Interview Question | Gaps and Islands Explained Step by Step",
+          "durationSeconds": 743,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "#2 SQL Interview Question | Gaps and Islands Explained Step by Step",
+            "covers": [
+              0,
+              2
+            ],
+            "videoId": "Hnd0TRogsoM",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCfrVzHi1Y9CugwMiGAVVVxA",
+            "rationale": "Covers: Window partitions; Ranking functions.",
+            "thumbnail": "https://i.ytimg.com/vi/Hnd0TRogsoM/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T18:15:51.307Z",
+            "description": "",
+            "publishedAt": "2026-05-10T02:48:40Z",
+            "channelTitle": "PrepWithSid",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 743,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-US"
+          }
+        },
+        {
+          "orderIndex": 7,
+          "youtubeVideoId": "8s35iHLGHww",
+          "title": "How to Choose PostgreSQL Indexes: B-Tree, Hash, BRIN, GIN & GiST",
+          "durationSeconds": 785,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "How to Choose PostgreSQL Indexes: B-Tree, Hash, BRIN, GIN & GiST",
+            "covers": [
+              3
+            ],
+            "videoId": "8s35iHLGHww",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UC_HFbXR2hKkd1Z4hmui13UQ",
+            "rationale": "Covers: Index selectivity.",
+            "thumbnail": "https://i.ytimg.com/vi/8s35iHLGHww/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T18:15:51.307Z",
+            "description": "",
+            "publishedAt": "2026-05-11T07:02:08Z",
+            "channelTitle": "JaneExplainsIT",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 785,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-US"
+          }
+        },
+        {
+          "orderIndex": 8,
+          "youtubeVideoId": "YZSHpDn7GP4",
+          "title": "Lesson 3, PostgreSQL Indexes and B-Trees (and an introduction to EXPLAIN)",
+          "durationSeconds": 3228,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Lesson 3, PostgreSQL Indexes and B-Trees (and an introduction to EXPLAIN)",
+            "covers": [
+              3,
+              4
+            ],
+            "videoId": "YZSHpDn7GP4",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCPmHSkid9IOYbdN1Psh24lg",
+            "rationale": "Covers: Index selectivity; EXPLAIN plans.",
+            "thumbnail": "https://i.ytimg.com/vi/YZSHpDn7GP4/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T18:15:51.307Z",
+            "description": "",
+            "publishedAt": "2022-03-25T17:02:22Z",
+            "channelTitle": "Tiger Data (creators of TimescaleDB)",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 3228,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
         }
       ],
       "fallbackSuggestions": []
@@ -2810,8 +3276,8 @@
           "matched": 6
         },
         "searched": 428,
-        "checkedAt": "2026-12-22T15:54:50.962Z",
-        "rationale": "5 parts cover 6 of 6 outline points.",
+        "checkedAt": "2026-12-25T18:15:51.338Z",
+        "rationale": "7 parts cover 6 of 6 outline points.",
         "waterfall": "182907f051295b1d6defdeaa9a7ff9384d57bfae09dc173337bf52a6ec5aaaf6",
         "candidates": [
           {
@@ -3200,6 +3666,85 @@
             "languageConfirmed": true,
             "defaultAudioLanguage": "en"
           }
+        },
+        {
+          "orderIndex": 6,
+          "youtubeVideoId": "xi0vhXFPegw",
+          "title": "Exploratory Data Analysis with Pandas Python",
+          "durationSeconds": 2422,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Exploratory Data Analysis with Pandas Python",
+            "covers": [
+              0,
+              4
+            ],
+            "videoId": "xi0vhXFPegw",
+            "captions": true,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCxladMszXan-jfgzyeIMyvw",
+            "rationale": "Covers: DataFrame inspection; Matplotlib and Seaborn.",
+            "thumbnail": "https://i.ytimg.com/vi/xi0vhXFPegw/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T18:15:51.307Z",
+            "description": "",
+            "publishedAt": "2021-12-31T22:33:04Z",
+            "channelTitle": "Rob Mulla",
+            "privacyStatus": "public",
+            "defaultLanguage": "en-US",
+            "durationSeconds": 2422,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-US"
+          }
+        },
+        {
+          "orderIndex": 7,
+          "youtubeVideoId": "xbkLZI2V3H4",
+          "title": "Master Exploratory Data Analysis (EDA) in Python: Step-by-Step Jupyter Notebook Tutorial",
+          "durationSeconds": 1917,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 62,
+            "title": "Master Exploratory Data Analysis (EDA) in Python: Step-by-Step Jupyter Notebook Tutorial",
+            "covers": [
+              0,
+              5
+            ],
+            "videoId": "xbkLZI2V3H4",
+            "captions": false,
+            "coverage": 0.3333333333333333,
+            "evidence": {
+              "coverage": 15,
+              "duration": 12,
+              "language": 10,
+              "freshness": 8.556628769350858,
+              "credibility": 0,
+              "educational": 16
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCSDduiUPi5Pona4zx1UHOLA",
+            "estimated": true,
+            "rationale": "Covers: DataFrame inspection; Notebook storytelling.",
+            "thumbnail": "https://i.ytimg.com/vi/xbkLZI2V3H4/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T18:15:51.307Z",
+            "description": "",
+            "publishedAt": "2025-04-02T03:09:13Z",
+            "channelTitle": "Data Geek is my name",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              1,
+              4
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 1917,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
         }
       ],
       "fallbackSuggestions": []
@@ -3218,8 +3763,8 @@
           "matched": 5
         },
         "searched": 423,
-        "checkedAt": "2026-12-22T15:54:50.963Z",
-        "rationale": "5 parts cover 5 of 5 outline points.",
+        "checkedAt": "2026-12-25T18:15:51.339Z",
+        "rationale": "8 parts cover 5 of 5 outline points.",
         "waterfall": "81d607cce6339331797e50cc66dad515dd91aef743c1cdd56f2b8149c6a7f327",
         "candidates": [
           {
@@ -3599,6 +4144,102 @@
             "languageConfirmed": true,
             "defaultAudioLanguage": "en"
           }
+        },
+        {
+          "orderIndex": 6,
+          "youtubeVideoId": "-tU7fuUiq7w",
+          "title": "How to Use Pandas With Pandera to Validate Your Data in Python",
+          "durationSeconds": 692,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "How to Use Pandas With Pandera to Validate Your Data in Python",
+            "covers": [
+              0
+            ],
+            "videoId": "-tU7fuUiq7w",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCVhQ2NnY5Rskt6UjCUkJ_DA",
+            "rationale": "Covers: Profiling data quality.",
+            "thumbnail": "https://i.ytimg.com/vi/-tU7fuUiq7w/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T18:15:51.307Z",
+            "description": "",
+            "publishedAt": "2023-04-14T15:00:00Z",
+            "channelTitle": "ArjanCodes",
+            "privacyStatus": "public",
+            "defaultLanguage": "en-US",
+            "durationSeconds": 692,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-US"
+          }
+        },
+        {
+          "orderIndex": 7,
+          "youtubeVideoId": "r6Z8FyCJ1g8",
+          "title": "Raul Maldonado: A/B Testing in Python | PyData LA 2019",
+          "durationSeconds": 2369,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Raul Maldonado: A/B Testing in Python | PyData LA 2019",
+            "covers": [
+              1
+            ],
+            "videoId": "r6Z8FyCJ1g8",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCOjD18EJYcsBog4IozkF_7w",
+            "rationale": "Covers: Hypothesis framing.",
+            "thumbnail": "https://i.ytimg.com/vi/r6Z8FyCJ1g8/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T18:15:51.307Z",
+            "description": "",
+            "publishedAt": "2019-12-30T04:04:32Z",
+            "channelTitle": "PyData",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 2369,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 8,
+          "youtubeVideoId": "9wxWrERZvss",
+          "title": "RFM Analysis Tutorial In Pandas: Simple Customer Segmentation Analysis",
+          "durationSeconds": 1038,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "RFM Analysis Tutorial In Pandas: Simple Customer Segmentation Analysis",
+            "covers": [
+              4
+            ],
+            "videoId": "9wxWrERZvss",
+            "captions": true,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCvVZ19DRSLIC2-RUOeWx8ug",
+            "rationale": "Covers: Insight-to-action mapping.",
+            "thumbnail": "https://i.ytimg.com/vi/9wxWrERZvss/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T18:15:51.307Z",
+            "description": "",
+            "publishedAt": "2023-04-12T14:30:03Z",
+            "channelTitle": "Jie Jenn",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 1038,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-US"
+          }
         }
       ],
       "fallbackSuggestions": []
@@ -3614,11 +4255,11 @@
         "backups": [],
         "coverage": {
           "total": 6,
-          "matched": 5
+          "matched": 6
         },
         "searched": 393,
-        "checkedAt": "2026-12-22T15:54:50.964Z",
-        "rationale": "5 parts cover 5 of 6 outline points.",
+        "checkedAt": "2026-12-25T18:15:51.339Z",
+        "rationale": "8 parts cover 6 of 6 outline points.",
         "waterfall": "b2a68945b49a823e313046a33836cf54145857ae9b484cdc03c93cf6fbbbb1f2",
         "candidates": [
           {
@@ -3912,6 +4553,38 @@
         },
         {
           "orderIndex": 3,
+          "youtubeVideoId": "342aNzo0N7w",
+          "title": "Episode 6: Handling Conflicting stakeholder Priorities - Essential Skills for Project Managers",
+          "durationSeconds": 830,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Episode 6: Handling Conflicting stakeholder Priorities - Essential Skills for Project Managers",
+            "covers": [
+              2
+            ],
+            "videoId": "342aNzo0N7w",
+            "captions": true,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCANKprSW5q8hX_O6ghyIN7A",
+            "rationale": "Covers: Stakeholder trade-offs.",
+            "thumbnail": "https://i.ytimg.com/vi/342aNzo0N7w/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.014Z",
+            "description": "",
+            "publishedAt": "2024-04-21T03:02:34Z",
+            "channelTitle": "iZenBridge Consultancy Pvt Ltd.",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 830,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 4,
           "youtubeVideoId": "H79S8YDuYUU",
           "title": "Data Storytelling 101 | Think Like a Data Analyst",
           "durationSeconds": 775,
@@ -3955,7 +4628,7 @@
           }
         },
         {
-          "orderIndex": 4,
+          "orderIndex": 5,
           "youtubeVideoId": "uk7PpEGoCJM",
           "title": "How to Analyse UX Data & Translate Findings into Product Recommendations | Follow Along PART 5",
           "durationSeconds": 589,
@@ -3987,7 +4660,7 @@
           }
         },
         {
-          "orderIndex": 5,
+          "orderIndex": 6,
           "youtubeVideoId": "i_-Rd2VMjGM",
           "title": "Quick tips for better virtual presentation slides & delivery",
           "durationSeconds": 535,
@@ -4032,6 +4705,82 @@
             ],
             "defaultLanguage": "en",
             "durationSeconds": 535,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-US"
+          }
+        },
+        {
+          "orderIndex": 7,
+          "youtubeVideoId": "7o94ysD8bRU",
+          "title": "SWD data viz makeovers",
+          "durationSeconds": 3472,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 41,
+            "title": "SWD data viz makeovers",
+            "covers": [
+              3
+            ],
+            "videoId": "7o94ysD8bRU",
+            "captions": false,
+            "coverage": 0.16666666666666666,
+            "evidence": {
+              "coverage": 7.5,
+              "duration": 12,
+              "language": 10,
+              "freshness": 5.681219306416416,
+              "credibility": 0,
+              "educational": 6
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCjhGlILWNloXJdR2NTCBMlA",
+            "estimated": true,
+            "rationale": "Covers: Data storytelling.",
+            "thumbnail": "https://i.ytimg.com/vi/7o94ysD8bRU/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T18:15:51.307Z",
+            "description": "",
+            "publishedAt": "2021-10-19T20:08:47Z",
+            "channelTitle": "storytelling with data",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              3
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 3472,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-US"
+          }
+        },
+        {
+          "orderIndex": 8,
+          "youtubeVideoId": "IDKycjqQHfY",
+          "title": "Watch a Senior Data Analyst Ace Google Case Study Interview Question: Ads' Revenue vs. User Searches",
+          "durationSeconds": 1293,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Watch a Senior Data Analyst Ace Google Case Study Interview Question: Ads' Revenue vs. User Searches",
+            "covers": [
+              4
+            ],
+            "videoId": "IDKycjqQHfY",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCcQx1UnmorvmSEZef4X7-6g",
+            "rationale": "Covers: Recommendation writing.",
+            "thumbnail": "https://i.ytimg.com/vi/IDKycjqQHfY/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T18:15:51.307Z",
+            "description": "",
+            "publishedAt": "2024-02-13T17:38:14Z",
+            "channelTitle": "Jay Feng",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 1293,
             "languageConfirmed": true,
             "defaultAudioLanguage": "en-US"
           }

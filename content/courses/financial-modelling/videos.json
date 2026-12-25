@@ -94,11 +94,11 @@
         ],
         "coverage": {
           "total": 8,
-          "matched": 7
+          "matched": 8
         },
         "searched": 237,
-        "checkedAt": "2026-12-22T15:54:53.328Z",
-        "rationale": "6 parts cover 7 of 8 outline points.",
+        "checkedAt": "2026-12-25T17:50:09.271Z",
+        "rationale": "7 parts cover 8 of 8 outline points.",
         "waterfall": "45e8d3223d9a3b87cebe5e7b65de795cd7fabbfc593ac04960ace249a5482656",
         "candidates": [
           {
@@ -537,6 +537,38 @@
             "languageConfirmed": true,
             "defaultAudioLanguage": "en"
           }
+        },
+        {
+          "orderIndex": 7,
+          "youtubeVideoId": "_OXj8BGxNPY",
+          "title": "How to Maintain Document Version Control on Your Project",
+          "durationSeconds": 422,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "How to Maintain Document Version Control on Your Project",
+            "covers": [
+              7
+            ],
+            "videoId": "_OXj8BGxNPY",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCMZfp1_wquyegVY9SoER0Nw",
+            "rationale": "Covers: Model documentation & version-control habits.",
+            "thumbnail": "https://i.ytimg.com/vi/_OXj8BGxNPY/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.015Z",
+            "description": "",
+            "publishedAt": "2021-05-27T04:15:00Z",
+            "channelTitle": "Online PM Courses - Mike Clayton",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 422,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-GB"
+          }
         }
       ],
       "fallbackSuggestions": []
@@ -552,11 +584,11 @@
         "backups": [],
         "coverage": {
           "total": 8,
-          "matched": 7
+          "matched": 8
         },
         "searched": 13,
-        "checkedAt": "2026-12-22T15:54:53.331Z",
-        "rationale": "6 parts cover 7 of 8 outline points.",
+        "checkedAt": "2026-12-25T17:50:09.272Z",
+        "rationale": "7 parts cover 8 of 8 outline points.",
         "waterfall": "27c4b6b1ffe8c598cc4a3b7b31990eca9a2aa29708b85ee38e9c2a22827a131e",
         "candidates": [
           {
@@ -816,6 +848,38 @@
         },
         {
           "orderIndex": 6,
+          "youtubeVideoId": "TIBWDIKaG1Q",
+          "title": "Mapping a Trial Balance to Create a Set of Financial Statements",
+          "durationSeconds": 871,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Mapping a Trial Balance to Create a Set of Financial Statements",
+            "covers": [
+              5
+            ],
+            "videoId": "TIBWDIKaG1Q",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCrdjXR70BwWIX--ZtQB42XQ",
+            "rationale": "Covers: Mapping DSE line items to a standard model taxonomy.",
+            "thumbnail": "https://i.ytimg.com/vi/TIBWDIKaG1Q/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.014Z",
+            "description": "",
+            "publishedAt": "2020-03-03T08:00:35Z",
+            "channelTitle": "Minty Analyst",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 871,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 7,
           "youtubeVideoId": "HiWBnQYIzu0",
           "title": "Historical Financial Analysis & Normalisation for Valuation",
           "durationSeconds": 725,
@@ -1170,11 +1234,11 @@
         "backups": [],
         "coverage": {
           "total": 8,
-          "matched": 7
+          "matched": 8
         },
         "searched": 11,
-        "checkedAt": "2026-12-22T15:54:53.333Z",
-        "rationale": "6 parts cover 7 of 8 outline points.",
+        "checkedAt": "2026-12-25T17:50:09.273Z",
+        "rationale": "7 parts cover 8 of 8 outline points.",
         "waterfall": "562cb7d3219c46dae95ac18636292bc4dee5eb7d6358802dcbb326b251e02847",
         "candidates": [
           {
@@ -1462,6 +1526,38 @@
             "durationSeconds": 791,
             "languageConfirmed": true,
             "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 7,
+          "youtubeVideoId": "SVmRSn2fj8w",
+          "title": "Financial modeling and best practice - Excel for finance professionals | CFA Institute",
+          "durationSeconds": 2202,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Financial modeling and best practice - Excel for finance professionals | CFA Institute",
+            "covers": [
+              7
+            ],
+            "videoId": "SVmRSn2fj8w",
+            "captions": true,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UC8Zy7crsNBL8NJCc_ueF-CA",
+            "rationale": "Covers: Presenting model assumptions and limitations.",
+            "thumbnail": "https://i.ytimg.com/vi/SVmRSn2fj8w/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.014Z",
+            "description": "",
+            "publishedAt": "2026-12-04T09:00:34Z",
+            "channelTitle": "CFA Institute",
+            "privacyStatus": "public",
+            "defaultLanguage": "en-US",
+            "durationSeconds": 2202,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-GB"
           }
         }
       ],
@@ -1876,11 +1972,11 @@
         ],
         "coverage": {
           "total": 8,
-          "matched": 7
+          "matched": 8
         },
         "searched": 213,
-        "checkedAt": "2026-12-22T15:54:53.336Z",
-        "rationale": "5 parts cover 7 of 8 outline points.",
+        "checkedAt": "2026-12-25T17:50:09.274Z",
+        "rationale": "6 parts cover 8 of 8 outline points.",
         "waterfall": "a0b538930423b5c68df065075bd34be69250701ddc87210209c47e35a6e2446b",
         "candidates": [
           {
@@ -2285,6 +2381,50 @@
             "languageConfirmed": true,
             "defaultAudioLanguage": "en-IN"
           }
+        },
+        {
+          "orderIndex": 6,
+          "youtubeVideoId": "-xaPESQkQNc",
+          "title": "How to Sanity Check Your DCF Analysis and Avoid the Top 3 Errors",
+          "durationSeconds": 1060,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 34,
+            "title": "How to Sanity Check Your DCF Analysis and Avoid the Top 3 Errors",
+            "covers": [
+              6
+            ],
+            "videoId": "-xaPESQkQNc",
+            "captions": false,
+            "coverage": 0.125,
+            "evidence": {
+              "coverage": 5.625,
+              "duration": 12,
+              "language": 10,
+              "freshness": 0.409720841836303,
+              "credibility": 0,
+              "educational": 6
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UC4LeewYWZ3ruS3Bc64ldXuw",
+            "estimated": true,
+            "rationale": "Covers: WACC sensitivity & sanity checks.",
+            "thumbnail": "https://i.ytimg.com/vi/-xaPESQkQNc/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.014Z",
+            "description": "",
+            "publishedAt": "2015-06-23T07:46:17Z",
+            "channelTitle": "Mergers & Inquisitions / Breaking Into Wall Street",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              4
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 1060,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-US"
+          }
         }
       ],
       "fallbackSuggestions": []
@@ -2300,11 +2440,11 @@
         "backups": [],
         "coverage": {
           "total": 8,
-          "matched": 7
+          "matched": 8
         },
         "searched": 9,
-        "checkedAt": "2026-12-22T15:54:53.336Z",
-        "rationale": "5 parts cover 7 of 8 outline points.",
+        "checkedAt": "2026-12-25T17:50:09.274Z",
+        "rationale": "6 parts cover 8 of 8 outline points.",
         "waterfall": "10e70d0fb2d196cb35dadcd20ee1e8f90e6cd600a2c72649833146ab27b53d02",
         "candidates": [
           {
@@ -2525,6 +2665,38 @@
             "languageConfirmed": true,
             "defaultAudioLanguage": "en-US"
           }
+        },
+        {
+          "orderIndex": 6,
+          "youtubeVideoId": "mOp7n1nnO9s",
+          "title": "Session 16: Valuing Emerging Market Companies",
+          "durationSeconds": 3144,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Session 16: Valuing Emerging Market Companies",
+            "covers": [
+              7
+            ],
+            "videoId": "mOp7n1nnO9s",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCLvnJL8htRR1T9cbSccaoVw",
+            "rationale": "Covers: Interpreting multiples in frontier-market contexts.",
+            "thumbnail": "https://i.ytimg.com/vi/mOp7n1nnO9s/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.015Z",
+            "description": "",
+            "publishedAt": "2020-03-31T00:50:04Z",
+            "channelTitle": "Aswath Damodaran",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 3144,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
         }
       ],
       "fallbackSuggestions": []
@@ -2540,11 +2712,11 @@
         "backups": [],
         "coverage": {
           "total": 8,
-          "matched": 5
+          "matched": 8
         },
         "searched": 8,
-        "checkedAt": "2026-12-22T15:54:53.337Z",
-        "rationale": "4 parts cover 5 of 8 outline points.",
+        "checkedAt": "2026-12-25T17:50:09.276Z",
+        "rationale": "7 parts cover 8 of 8 outline points.",
         "waterfall": "1442bffd29265ff3e32ad0db727926993efaceba481c636e4a677ce0d973b711",
         "candidates": [
           {
@@ -2672,6 +2844,52 @@
         },
         {
           "orderIndex": 3,
+          "youtubeVideoId": "CneobYZNN1A",
+          "title": "How Investment Bankers Value a Company (Football Field Valuation)",
+          "durationSeconds": 2096,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 55,
+            "title": "How Investment Bankers Value a Company (Football Field Valuation)",
+            "covers": [
+              2
+            ],
+            "videoId": "CneobYZNN1A",
+            "captions": false,
+            "coverage": 0.375,
+            "evidence": {
+              "coverage": 16.875,
+              "duration": 12,
+              "language": 10,
+              "freshness": 9.805599515515544,
+              "credibility": 0,
+              "educational": 6
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCUcnLrPvGAv-n97hLGqe-qA",
+            "estimated": true,
+            "rationale": "Covers: Weighting valuation methods & explaining ranges.",
+            "thumbnail": "https://i.ytimg.com/vi/CneobYZNN1A/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.014Z",
+            "description": "",
+            "publishedAt": "2026-10-01T12:53:54Z",
+            "channelTitle": "Wall Street Prep",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              0,
+              1,
+              2
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 2096,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 4,
           "youtubeVideoId": "y1RtXyMpNxs",
           "title": "How to Write an Equity Research Report That Gets Shortlisted | Complete Buy-Side Approach",
           "durationSeconds": 2220,
@@ -2703,7 +2921,7 @@
           }
         },
         {
-          "orderIndex": 4,
+          "orderIndex": 5,
           "youtubeVideoId": "-UY9s_kwQ2Q",
           "title": "Valuation Reports, Sensitivity Analysis & Review Process",
           "durationSeconds": 758,
@@ -2752,6 +2970,83 @@
             "durationSeconds": 758,
             "languageConfirmed": true,
             "defaultAudioLanguage": "en-US"
+          }
+        },
+        {
+          "orderIndex": 6,
+          "youtubeVideoId": "nTFHrhuOuTs",
+          "title": "How to Create a Football Field Chart in PowerPoint",
+          "durationSeconds": 559,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 45,
+            "title": "How to Create a Football Field Chart in PowerPoint",
+            "covers": [
+              5
+            ],
+            "videoId": "nTFHrhuOuTs",
+            "captions": false,
+            "coverage": 0.25,
+            "evidence": {
+              "coverage": 11.25,
+              "duration": 9,
+              "language": 10,
+              "freshness": 9.002567440806652,
+              "credibility": 0,
+              "educational": 6
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCQFFQaiSYg0Eu3NgJmmgNqg",
+            "estimated": true,
+            "rationale": "Covers: Designing a concise valuation deck.",
+            "thumbnail": "https://i.ytimg.com/vi/nTFHrhuOuTs/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.015Z",
+            "description": "",
+            "publishedAt": "2025-10-14T13:38:36Z",
+            "channelTitle": "Strong Slides",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              1,
+              2
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 559,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 7,
+          "youtubeVideoId": "7qd0Hzaw5nU",
+          "title": "How to pitch a stock (equity research)",
+          "durationSeconds": 791,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "How to pitch a stock (equity research)",
+            "covers": [
+              6
+            ],
+            "videoId": "7qd0Hzaw5nU",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UC0NJ_WIou1gD6J7tL1lgDdQ",
+            "rationale": "Covers: Presenting assumptions to investment committees.",
+            "thumbnail": "https://i.ytimg.com/vi/7qd0Hzaw5nU/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.014Z",
+            "description": "",
+            "publishedAt": "2025-01-30T10:00:09Z",
+            "channelTitle": "Henry Chien (Buttonwood)",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 791,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
           }
         }
       ],
@@ -3055,11 +3350,11 @@
         "backups": [],
         "coverage": {
           "total": 8,
-          "matched": 6
+          "matched": 8
         },
         "searched": 26,
-        "checkedAt": "2026-12-22T15:54:53.340Z",
-        "rationale": "5 parts cover 6 of 8 outline points.",
+        "checkedAt": "2026-12-25T17:50:09.279Z",
+        "rationale": "7 parts cover 8 of 8 outline points.",
         "waterfall": "2b998b3dee6c98f6da3c5db23aee45c57eef3b43b1d7b3fb8abb43a59e04d23a",
         "candidates": [
           {
@@ -3319,6 +3614,70 @@
         },
         {
           "orderIndex": 5,
+          "youtubeVideoId": "1w3qVo6nPis",
+          "title": "Capital Budgeting | Risk Adjusted Discount Rate Method | Certainty Equivalent Approach | Part 4",
+          "durationSeconds": 1484,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Capital Budgeting | Risk Adjusted Discount Rate Method | Certainty Equivalent Approach | Part 4",
+            "covers": [
+              5
+            ],
+            "videoId": "1w3qVo6nPis",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UC6E97LDJTFJgzWU7G3CHILw",
+            "rationale": "Covers: Project risk, discount-rate selection & sensitivity.",
+            "thumbnail": "https://i.ytimg.com/vi/1w3qVo6nPis/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.014Z",
+            "description": "",
+            "publishedAt": "2017-07-08T06:18:19Z",
+            "channelTitle": "Edupedia World by Exambyte",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 1484,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 6,
+          "youtubeVideoId": "4BuCl2hoOxc",
+          "title": "What is a Feasibility Report and How to Make?",
+          "durationSeconds": 1095,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "What is a Feasibility Report and How to Make?",
+            "covers": [
+              6
+            ],
+            "videoId": "4BuCl2hoOxc",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCi3IkW3o1cNTQKrnMnM17RA",
+            "rationale": "Covers: Feasibility memo & investment recommendation.",
+            "thumbnail": "https://i.ytimg.com/vi/4BuCl2hoOxc/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.014Z",
+            "description": "",
+            "publishedAt": "2023-01-09T12:30:03Z",
+            "channelTitle": "Project's Mind",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 1095,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 7,
           "youtubeVideoId": "rFgIyuJLeKU",
           "title": "Session 16: Options in Projects and Project Post-mortems",
           "durationSeconds": 2785,
@@ -3363,11 +3722,11 @@
         "backups": [],
         "coverage": {
           "total": 8,
-          "matched": 7
+          "matched": 8
         },
         "searched": 241,
-        "checkedAt": "2026-12-22T15:54:53.341Z",
-        "rationale": "5 parts cover 7 of 8 outline points.",
+        "checkedAt": "2026-12-25T17:50:09.280Z",
+        "rationale": "6 parts cover 8 of 8 outline points.",
         "waterfall": "5fec76881e477ccef84b33c7141d6be79c2bb7d35af06bcf07b9d938cdc35b36",
         "candidates": [
           {
@@ -3737,6 +4096,50 @@
         },
         {
           "orderIndex": 5,
+          "youtubeVideoId": "H50RAbK0sE8",
+          "title": "Budgetary Control for Managers",
+          "durationSeconds": 367,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 27,
+            "title": "Budgetary Control for Managers",
+            "covers": [
+              5
+            ],
+            "videoId": "H50RAbK0sE8",
+            "captions": false,
+            "coverage": 0.125,
+            "evidence": {
+              "coverage": 5.625,
+              "duration": 9,
+              "language": 10,
+              "freshness": 2.53476734394673,
+              "credibility": 0,
+              "educational": 0
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCl9CUCvOPotOcl9ZZEzPZsA",
+            "estimated": true,
+            "rationale": "Covers: Budget controls, approvals & variance thresholds.",
+            "thumbnail": "https://i.ytimg.com/vi/H50RAbK0sE8/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.014Z",
+            "description": "",
+            "publishedAt": "2018-01-09T17:33:38Z",
+            "channelTitle": "GreggU",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              5
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 367,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 6,
           "youtubeVideoId": "A5KxZhuwhv4",
           "title": "Clean Up and Combine P&L Statements from Multiple Excel Files || Power Query Case Study",
           "durationSeconds": 1211,
@@ -3824,11 +4227,11 @@
         ],
         "coverage": {
           "total": 8,
-          "matched": 7
+          "matched": 8
         },
         "searched": 240,
-        "checkedAt": "2026-12-22T15:54:53.342Z",
-        "rationale": "6 parts cover 7 of 8 outline points.",
+        "checkedAt": "2026-12-25T17:50:09.283Z",
+        "rationale": "7 parts cover 8 of 8 outline points.",
         "waterfall": "1cd2f6fba66ab59ec6e88028ef5c6356df79db0089e996117103d8a61d835882",
         "candidates": [
           {
@@ -4236,6 +4639,38 @@
         },
         {
           "orderIndex": 6,
+          "youtubeVideoId": "Tczxhi7Aw4g",
+          "title": "Finance Presentation Skills: How to present Financial Data | Best CFO Presentations👔",
+          "durationSeconds": 650,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Finance Presentation Skills: How to present Financial Data | Best CFO Presentations👔",
+            "covers": [
+              6
+            ],
+            "videoId": "Tczxhi7Aw4g",
+            "captions": true,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UC6IPpz1QzzKNoPV-h_cr3ZQ",
+            "rationale": "Covers: Capstone presentation & defense preparation.",
+            "thumbnail": "https://i.ytimg.com/vi/Tczxhi7Aw4g/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.014Z",
+            "description": "",
+            "publishedAt": "2025-05-22T11:30:32Z",
+            "channelTitle": "Financial Leadership Foundations",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 650,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 7,
           "youtubeVideoId": "2bxc79nAknk",
           "title": "When I learned FP&A everything about my career changed!",
           "durationSeconds": 612,

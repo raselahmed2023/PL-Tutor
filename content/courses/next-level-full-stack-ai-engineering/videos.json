@@ -3200,11 +3200,11 @@
         "backups": [],
         "coverage": {
           "total": 6,
-          "matched": 5
+          "matched": 6
         },
         "searched": 437,
-        "checkedAt": "2026-12-22T15:55:01.135Z",
-        "rationale": "6 parts cover 5 of 6 outline points.",
+        "checkedAt": "2026-12-25T17:50:09.284Z",
+        "rationale": "7 parts cover 6 of 6 outline points.",
         "waterfall": "d92661e586925c38205c0f35f526a31aad3cdde444e257012d09923dd4ac2e3c",
         "candidates": [
           {
@@ -3408,6 +3408,38 @@
       "videos": [
         {
           "orderIndex": 1,
+          "youtubeVideoId": "8J9a9GzAkA4",
+          "title": "How to Securely Store Client OpenAI Keys [Source Code Included]",
+          "durationSeconds": 1897,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "How to Securely Store Client OpenAI Keys [Source Code Included]",
+            "covers": [
+              1
+            ],
+            "videoId": "8J9a9GzAkA4",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCEzrs7gK6Nf6t_tadEprzxQ",
+            "rationale": "Covers: Client-only BYOK headers.",
+            "thumbnail": "https://i.ytimg.com/vi/8J9a9GzAkA4/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.014Z",
+            "description": "",
+            "publishedAt": "2024-02-01T13:45:02Z",
+            "channelTitle": "aiwithbrandon",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 1897,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-US"
+          }
+        },
+        {
+          "orderIndex": 2,
           "youtubeVideoId": "obim9ba6Vmg",
           "title": "Vercel AI SDK Crash Course: Build a Next.js AI Agent from Scratch",
           "durationSeconds": 4260,
@@ -3451,7 +3483,7 @@
           }
         },
         {
-          "orderIndex": 2,
+          "orderIndex": 3,
           "youtubeVideoId": "GvsivbT2RZE",
           "title": "AI SDK V5 Tutorial - 27 - Provider and Model Management",
           "durationSeconds": 674,
@@ -3483,7 +3515,7 @@
           }
         },
         {
-          "orderIndex": 3,
+          "orderIndex": 4,
           "youtubeVideoId": "I1IumhBz1E8",
           "title": "LLM API Tutorial 10 – Errors, Rate Limits, Retries: OpenAI, Claude, Gemini | Full Course 2026",
           "durationSeconds": 1629,
@@ -3515,7 +3547,7 @@
           }
         },
         {
-          "orderIndex": 4,
+          "orderIndex": 5,
           "youtubeVideoId": "h7fa6XtAcNs",
           "title": "AI SDK V5 Tutorial - 9 - Generate Structured Data",
           "durationSeconds": 956,
@@ -3559,7 +3591,7 @@
           }
         },
         {
-          "orderIndex": 5,
+          "orderIndex": 6,
           "youtubeVideoId": "_CAQjcEnBrM",
           "title": "LLM API Tutorial 3 – Tokens, Context Windows, Cost: OpenAI, Claude, Gemini | Full Course 2026",
           "durationSeconds": 1304,
@@ -3604,7 +3636,7 @@
           }
         },
         {
-          "orderIndex": 6,
+          "orderIndex": 7,
           "youtubeVideoId": "elmi7UgiBhs",
           "title": "Logging Prompts, Costs, and Outcomes Safely | AI Engineering Lecture 77",
           "durationSeconds": 511,

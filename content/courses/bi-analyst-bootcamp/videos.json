@@ -15,8 +15,8 @@
           "matched": 6
         },
         "searched": 54,
-        "checkedAt": "2026-12-22T13:13:03.529Z",
-        "rationale": "6 parts cover 6 of 6 outline points.",
+        "checkedAt": "2026-12-25T18:15:51.326Z",
+        "rationale": "8 parts cover 6 of 6 outline points.",
         "waterfall": "94ee680f8d49dab6eda0413a3524a20b1559c736aa0137f0b077f12b1d8add1f",
         "candidates": [
           {
@@ -279,6 +279,70 @@
             "languageConfirmed": true,
             "defaultAudioLanguage": "en-US"
           }
+        },
+        {
+          "orderIndex": 7,
+          "youtubeVideoId": "AALj6r-IWfY",
+          "title": "Fact Types: Transactional, Periodic, Accumulate Snapshot, and Factless - A Comprehensive Comparison\"",
+          "durationSeconds": 1149,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Fact Types: Transactional, Periodic, Accumulate Snapshot, and Factless - A Comprehensive Comparison\"",
+            "covers": [
+              1
+            ],
+            "videoId": "AALj6r-IWfY",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCzt21i48GAKeOhE7yZZKfmg",
+            "rationale": "Covers: Fact table grain definition and additive measures.",
+            "thumbnail": "https://i.ytimg.com/vi/AALj6r-IWfY/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T18:15:51.307Z",
+            "description": "",
+            "publishedAt": "2023-08-02T05:45:53Z",
+            "channelTitle": "COURSE PLEASE",
+            "privacyStatus": "public",
+            "defaultLanguage": "en-CA",
+            "durationSeconds": 1149,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-CA"
+          }
+        },
+        {
+          "orderIndex": 8,
+          "youtubeVideoId": "ltQgbSs99WU",
+          "title": "Data Modeling: One Big Table vs Kimball vs Relational for data engineers",
+          "durationSeconds": 2519,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Data Modeling: One Big Table vs Kimball vs Relational for data engineers",
+            "covers": [
+              2
+            ],
+            "videoId": "ltQgbSs99WU",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCAq9f7jFEA7Mtl3qOZy2h1A",
+            "rationale": "Covers: Star schema vs snowflake schema trade-offs.",
+            "thumbnail": "https://i.ytimg.com/vi/ltQgbSs99WU/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T18:15:51.307Z",
+            "description": "",
+            "publishedAt": "2024-03-01T02:44:14Z",
+            "channelTitle": "DataExpert",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 2519,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-GB"
+          }
         }
       ],
       "fallbackSuggestions": []
@@ -297,8 +361,8 @@
           "matched": 6
         },
         "searched": 352,
-        "checkedAt": "2026-12-22T13:13:03.532Z",
-        "rationale": "6 parts cover 6 of 6 outline points.",
+        "checkedAt": "2026-12-25T18:15:51.327Z",
+        "rationale": "8 parts cover 6 of 6 outline points.",
         "waterfall": "dcba1905c794b0e1f8fbfe9f4b30740b4f2339ef5d2ccf32fd9e3fde515b3508",
         "candidates": [
           {
@@ -739,6 +803,84 @@
             "languageConfirmed": true,
             "defaultAudioLanguage": "en"
           }
+        },
+        {
+          "orderIndex": 7,
+          "youtubeVideoId": "tw1q_sA0vEs",
+          "title": "SQL Gaps and Islands: Consecutive Login Days, Streaks, Sessions, Retention | Real-Time #8",
+          "durationSeconds": 468,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 42,
+            "title": "SQL Gaps and Islands: Consecutive Login Days, Streaks, Sessions, Retention | Real-Time #8",
+            "covers": [
+              1,
+              4
+            ],
+            "videoId": "tw1q_sA0vEs",
+            "captions": false,
+            "coverage": 0.16666666666666666,
+            "evidence": {
+              "coverage": 7.5,
+              "duration": 9,
+              "language": 10,
+              "freshness": 9.89283779694379,
+              "credibility": 0,
+              "educational": 6
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCtoDB5EEbt8C9fX72xjacLg",
+            "estimated": true,
+            "rationale": "Covers: Window functions: OVER, PARTITION BY, ORDER BY; SQL customer retention cohort queries.",
+            "thumbnail": "https://i.ytimg.com/vi/tw1q_sA0vEs/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T18:15:51.307Z",
+            "description": "",
+            "publishedAt": "2026-11-08T19:00:13Z",
+            "channelTitle": "TechBrothersIT",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              4
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 468,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 8,
+          "youtubeVideoId": "-7cT0651_lw",
+          "title": "Advanced SQL Project | Netflix Data Analysis Using SQL (Guided) - Portfolio Series #4/10 - Datasets",
+          "durationSeconds": 5333,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Advanced SQL Project | Netflix Data Analysis Using SQL (Guided) - Portfolio Series #4/10 - Datasets",
+            "covers": [
+              0,
+              1
+            ],
+            "videoId": "-7cT0651_lw",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCD7FERT7OXNgLYkvEyy3qGQ",
+            "rationale": "Covers: Modular analytical SQL with Common Table Expressions; Window functions: OVER, PARTITION BY, ORDER BY.",
+            "thumbnail": "https://i.ytimg.com/vi/-7cT0651_lw/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T18:15:51.306Z",
+            "description": "",
+            "publishedAt": "2024-09-07T04:00:00Z",
+            "channelTitle": "Zero Analyst",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 5333,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
         }
       ],
       "fallbackSuggestions": []
@@ -754,11 +896,11 @@
         "backups": [],
         "coverage": {
           "total": 6,
-          "matched": 5
+          "matched": 6
         },
         "searched": 312,
-        "checkedAt": "2026-12-22T13:13:03.533Z",
-        "rationale": "6 parts cover 5 of 6 outline points.",
+        "checkedAt": "2026-12-25T18:15:51.327Z",
+        "rationale": "8 parts cover 6 of 6 outline points.",
         "waterfall": "1abd8dc4d0cd1c50522053ee9872dc597ffe378cddf41c3fc26e7ac920c45476",
         "candidates": [
           {
@@ -1114,6 +1256,38 @@
         },
         {
           "orderIndex": 5,
+          "youtubeVideoId": "kT8YWX4NE2o",
+          "title": "Building Resilient Data Pipelines: The Power of Idempotency - Mihir Kavatkar",
+          "durationSeconds": 1527,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Building Resilient Data Pipelines: The Power of Idempotency - Mihir Kavatkar",
+            "covers": [
+              3
+            ],
+            "videoId": "kT8YWX4NE2o",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCMjMBMGt0WJQLeluw6qNJuA",
+            "rationale": "Covers: Idempotent partition loads and deduplication.",
+            "thumbnail": "https://i.ytimg.com/vi/kT8YWX4NE2o/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.015Z",
+            "description": "",
+            "publishedAt": "2025-06-04T17:11:08Z",
+            "channelTitle": "PyCon US",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 1527,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-US"
+          }
+        },
+        {
+          "orderIndex": 6,
           "youtubeVideoId": "6svVYbAcfHc",
           "title": "What Are Data Contracts? (And How They Actually Work in Production)",
           "durationSeconds": 705,
@@ -1145,7 +1319,7 @@
           }
         },
         {
-          "orderIndex": 6,
+          "orderIndex": 7,
           "youtubeVideoId": "aCZUiCzoJt4",
           "title": "How to test and debug your dbt models",
           "durationSeconds": 367,
@@ -1175,6 +1349,39 @@
             "languageConfirmed": true,
             "defaultAudioLanguage": "en"
           }
+        },
+        {
+          "orderIndex": 8,
+          "youtubeVideoId": "L9ojYFidnIA",
+          "title": "End-to-End ELT Pipeline with PostgreSQL & dbt (Data Build Tool) 🔥 | API raw Data to Transformed 🔥",
+          "durationSeconds": 3475,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "End-to-End ELT Pipeline with PostgreSQL & dbt (Data Build Tool) 🔥 | API raw Data to Transformed 🔥",
+            "covers": [
+              0,
+              1
+            ],
+            "videoId": "L9ojYFidnIA",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCYg2Xa699XhuDwl3n5M8W-w",
+            "rationale": "Covers: ETL vs cloud-warehouse ELT architecture; Staging, intermediate, and mart transformation layers.",
+            "thumbnail": "https://i.ytimg.com/vi/L9ojYFidnIA/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T18:15:51.307Z",
+            "description": "",
+            "publishedAt": "2025-09-15T05:00:33Z",
+            "channelTitle": "CK Data Tech",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 3475,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-US"
+          }
         }
       ],
       "fallbackSuggestions": []
@@ -1190,11 +1397,11 @@
         "backups": [],
         "coverage": {
           "total": 6,
-          "matched": 5
+          "matched": 6
         },
         "searched": 311,
-        "checkedAt": "2026-12-22T13:13:03.534Z",
-        "rationale": "5 parts cover 5 of 6 outline points.",
+        "checkedAt": "2026-12-25T18:15:51.328Z",
+        "rationale": "8 parts cover 6 of 6 outline points.",
         "waterfall": "b00277b5e9c3210f5f15ab1ec154a4f56cc5a16b5b620e16f41b986799f99d84",
         "candidates": [
           {
@@ -1463,6 +1670,38 @@
         },
         {
           "orderIndex": 3,
+          "youtubeVideoId": "2DkB1PM8sNk",
+          "title": "KPI BASICS #6: 5 Basic KPI Formulas to Quantify Performance Measures",
+          "durationSeconds": 439,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "KPI BASICS #6: 5 Basic KPI Formulas to Quantify Performance Measures",
+            "covers": [
+              2
+            ],
+            "videoId": "2DkB1PM8sNk",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCiHFKk4iHKBxpt8XyCmoIsg",
+            "rationale": "Covers: Writing unambiguous numerator/denominator metric specs.",
+            "thumbnail": "https://i.ytimg.com/vi/2DkB1PM8sNk/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.014Z",
+            "description": "",
+            "publishedAt": "2022-12-14T23:00:03Z",
+            "channelTitle": "Stacey Barr, PuMP and KPIs",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 439,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-GB"
+          }
+        },
+        {
+          "orderIndex": 4,
           "youtubeVideoId": "9eV8XHLe_fI",
           "title": "Finally. Semantic Layer. Explained in 9 minutes.",
           "durationSeconds": 545,
@@ -1494,7 +1733,7 @@
           }
         },
         {
-          "orderIndex": 4,
+          "orderIndex": 5,
           "youtubeVideoId": "zNeR3BXSOGw",
           "title": "How to Version Control Your Metrics to Create a Single Source of Truth for Business Metrics",
           "durationSeconds": 1229,
@@ -1526,7 +1765,7 @@
           }
         },
         {
-          "orderIndex": 5,
+          "orderIndex": 6,
           "youtubeVideoId": "I5LtnL9fxVA",
           "title": "Build a Cohort Analysis Dashboard in Power BI | Step-by-Step",
           "durationSeconds": 864,
@@ -1556,6 +1795,71 @@
             "languageConfirmed": true,
             "defaultAudioLanguage": "en-IN"
           }
+        },
+        {
+          "orderIndex": 7,
+          "youtubeVideoId": "kCrgz6HXP3c",
+          "title": "LTV:CAC Cohort Analysis",
+          "durationSeconds": 1582,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "LTV:CAC Cohort Analysis",
+            "covers": [
+              5
+            ],
+            "videoId": "kCrgz6HXP3c",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCjtbFqsqVORPBJMein0zLWQ",
+            "rationale": "Covers: Segmenting KPIs by acquisition channel and cohort.",
+            "thumbnail": "https://i.ytimg.com/vi/kCrgz6HXP3c/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T18:15:51.307Z",
+            "description": "",
+            "publishedAt": "2019-09-24T21:26:13Z",
+            "channelTitle": "Common Thread Collective",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 1582,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 8,
+          "youtubeVideoId": "_nM0kp0EMdE",
+          "title": "Hands-on: the dbt Semantic Layer",
+          "durationSeconds": 2249,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Hands-on: the dbt Semantic Layer",
+            "covers": [
+              3,
+              4
+            ],
+            "videoId": "_nM0kp0EMdE",
+            "captions": true,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCVpBwKK-ecMEV75y1dYLE5w",
+            "rationale": "Covers: Centralized semantic layers across BI tools; Preventing metric drift across Finance and Growth.",
+            "thumbnail": "https://i.ytimg.com/vi/_nM0kp0EMdE/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T18:15:51.307Z",
+            "description": "",
+            "publishedAt": "2022-10-25T19:06:24Z",
+            "channelTitle": "dbt Labs",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 2249,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-US"
+          }
         }
       ],
       "fallbackSuggestions": []
@@ -1574,8 +1878,8 @@
           "matched": 6
         },
         "searched": 28,
-        "checkedAt": "2026-12-22T13:13:03.535Z",
-        "rationale": "5 parts cover 6 of 6 outline points.",
+        "checkedAt": "2026-12-25T18:15:51.328Z",
+        "rationale": "8 parts cover 6 of 6 outline points.",
         "waterfall": "e892f9cb9ce6e906d5bb9e743cd9fdd2cd4ad06d4360819dc3d782aac43f33da",
         "candidates": [
           {
@@ -1999,6 +2303,102 @@
             "languageConfirmed": true,
             "defaultAudioLanguage": "en"
           }
+        },
+        {
+          "orderIndex": 6,
+          "youtubeVideoId": "Z4HrYGZUjuw",
+          "title": "Power Query Custom Functions - Easily Create Your Own Custom Functions in 3 Easy Steps",
+          "durationSeconds": 1041,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Power Query Custom Functions - Easily Create Your Own Custom Functions in 3 Easy Steps",
+            "covers": [
+              0
+            ],
+            "videoId": "Z4HrYGZUjuw",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCcZhWH_xKNZFIBbBjz1VsWw",
+            "rationale": "Covers: Power Query M shaping, merging, and appending.",
+            "thumbnail": "https://i.ytimg.com/vi/Z4HrYGZUjuw/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T18:15:51.307Z",
+            "description": "",
+            "publishedAt": "2022-02-12T22:00:20Z",
+            "channelTitle": "Miss Microsoft",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 1041,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 7,
+          "youtubeVideoId": "Kui_1G6kQIQ",
+          "title": "Configuring Incremental Refresh in Power BI",
+          "durationSeconds": 961,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Configuring Incremental Refresh in Power BI",
+            "covers": [
+              1
+            ],
+            "videoId": "Kui_1G6kQIQ",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCxc-6L_IdxVphs4fn6cVeEQ",
+            "rationale": "Covers: Preserving SQL query folding for fast refreshes.",
+            "thumbnail": "https://i.ytimg.com/vi/Kui_1G6kQIQ/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T18:15:51.307Z",
+            "description": "",
+            "publishedAt": "2022-06-07T10:05:24Z",
+            "channelTitle": "BI Gorilla",
+            "privacyStatus": "public",
+            "defaultLanguage": "en-GB",
+            "durationSeconds": 961,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 8,
+          "youtubeVideoId": "Vzr9a5JjwHw",
+          "title": "Deep Dive: Power BI composite models and aggregations",
+          "durationSeconds": 2959,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Deep Dive: Power BI composite models and aggregations",
+            "covers": [
+              5
+            ],
+            "videoId": "Vzr9a5JjwHw",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UC40_DLjKbvxkhMc7N4UevkA",
+            "rationale": "Covers: Cardinality, hidden keys, and model compression.",
+            "thumbnail": "https://i.ytimg.com/vi/Vzr9a5JjwHw/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T18:15:51.307Z",
+            "description": "",
+            "publishedAt": "2020-10-26T11:17:47Z",
+            "channelTitle": "Kasper On BI",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 2959,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
         }
       ],
       "fallbackSuggestions": []
@@ -2017,8 +2417,8 @@
           "matched": 6
         },
         "searched": 29,
-        "checkedAt": "2026-12-22T13:13:03.536Z",
-        "rationale": "6 parts cover 6 of 6 outline points.",
+        "checkedAt": "2026-12-25T18:15:51.329Z",
+        "rationale": "8 parts cover 6 of 6 outline points.",
         "waterfall": "5f0264abf33acc9eb804c935db8c83d3c501fac3f2b81a8bb8669c90928263a5",
         "candidates": [
           {
@@ -2369,6 +2769,82 @@
             "languageConfirmed": true,
             "defaultAudioLanguage": "en"
           }
+        },
+        {
+          "orderIndex": 7,
+          "youtubeVideoId": "Ui32qzLL-dQ",
+          "title": "Power BI DAX Tricks: Use SUMMARIZE + X Functions to Solve ANY Calculation!",
+          "durationSeconds": 1235,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 48,
+            "title": "Power BI DAX Tricks: Use SUMMARIZE + X Functions to Solve ANY Calculation!",
+            "covers": [
+              2
+            ],
+            "videoId": "Ui32qzLL-dQ",
+            "captions": true,
+            "coverage": 0.16666666666666666,
+            "evidence": {
+              "coverage": 7.5,
+              "duration": 12,
+              "language": 10,
+              "freshness": 8.121600783725633,
+              "credibility": 0,
+              "educational": 10
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UC5CugyvTdOloiuTc9nN09TA",
+            "estimated": true,
+            "rationale": "Covers: Iterator functions: SUMX, AVERAGEX, RANKX.",
+            "thumbnail": "https://i.ytimg.com/vi/Ui32qzLL-dQ/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T18:15:51.307Z",
+            "description": "",
+            "publishedAt": "2024-09-23T11:00:26Z",
+            "channelTitle": "Pragmatic Works",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              2
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 1235,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 8,
+          "youtubeVideoId": "a4zYT-N-zsU",
+          "title": "Creating calculation groups in Power BI Desktop using Tabular Editor",
+          "durationSeconds": 929,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Creating calculation groups in Power BI Desktop using Tabular Editor",
+            "covers": [
+              3
+            ],
+            "videoId": "a4zYT-N-zsU",
+            "captions": true,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCcc21gBGNJwZM_eDEByeN-Q",
+            "rationale": "Covers: Time intelligence: YTD, QTD, SAMEPERIODLASTYEAR.",
+            "thumbnail": "https://i.ytimg.com/vi/a4zYT-N-zsU/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T18:15:51.307Z",
+            "description": "",
+            "publishedAt": "2020-07-15T15:00:12Z",
+            "channelTitle": "SQLBI",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 929,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
         }
       ],
       "fallbackSuggestions": []
@@ -2387,8 +2863,8 @@
           "matched": 6
         },
         "searched": 260,
-        "checkedAt": "2026-12-22T13:13:03.538Z",
-        "rationale": "6 parts cover 6 of 6 outline points.",
+        "checkedAt": "2026-12-25T18:15:51.329Z",
+        "rationale": "8 parts cover 6 of 6 outline points.",
         "waterfall": "5233157cd08df06f1951a01752d9ce05167d523ef81ef89287d94ffe80226679",
         "candidates": [
           {
@@ -2836,6 +3312,70 @@
             "languageConfirmed": true,
             "defaultAudioLanguage": "en-GB"
           }
+        },
+        {
+          "orderIndex": 7,
+          "youtubeVideoId": "z-znftky_QE",
+          "title": "How to Speed Up Your Tableau Dashboards | Data Coach",
+          "durationSeconds": 2899,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "How to Speed Up Your Tableau Dashboards | Data Coach",
+            "covers": [
+              5
+            ],
+            "videoId": "z-znftky_QE",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCYCYUcVtiueIYWZmUy8TSiQ",
+            "rationale": "Covers: Extract vs live connection performance trade-offs.",
+            "thumbnail": "https://i.ytimg.com/vi/z-znftky_QE/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T18:15:51.307Z",
+            "description": "",
+            "publishedAt": "2021-01-16T17:24:51Z",
+            "channelTitle": "Data Coach",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 2899,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 8,
+          "youtubeVideoId": "VxsJ-YlVl5I",
+          "title": "Create a Stunning Advanced Dashboard in Tableau",
+          "durationSeconds": 4330,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Create a Stunning Advanced Dashboard in Tableau",
+            "covers": [
+              1
+            ],
+            "videoId": "VxsJ-YlVl5I",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCL2ls5uXExB4p6_aZF2rUyg",
+            "rationale": "Covers: Interactive parameters, sets, and action filters.",
+            "thumbnail": "https://i.ytimg.com/vi/VxsJ-YlVl5I/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T18:15:51.307Z",
+            "description": "",
+            "publishedAt": "2024-06-03T13:00:28Z",
+            "channelTitle": "Anthony Smoak",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 4330,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
         }
       ],
       "fallbackSuggestions": []
@@ -2851,11 +3391,11 @@
         "backups": [],
         "coverage": {
           "total": 6,
-          "matched": 5
+          "matched": 6
         },
         "searched": 305,
-        "checkedAt": "2026-12-22T13:13:03.539Z",
-        "rationale": "6 parts cover 5 of 6 outline points.",
+        "checkedAt": "2026-12-25T18:15:51.330Z",
+        "rationale": "8 parts cover 6 of 6 outline points.",
         "waterfall": "3a1709af9f6823bc5bd9aeaadaa43ce73062ecfd63e320da16ff9c61b0c56fb1",
         "candidates": [
           {
@@ -3262,6 +3802,70 @@
             "privacyStatus": "public",
             "defaultLanguage": "en",
             "durationSeconds": 2580,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 7,
+          "youtubeVideoId": "GP1tGmGYlTg",
+          "title": "Data Warehouse Interview Questions Answered! Data Warehousing Explained",
+          "durationSeconds": 959,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Data Warehouse Interview Questions Answered! Data Warehousing Explained",
+            "covers": [
+              5
+            ],
+            "videoId": "GP1tGmGYlTg",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCQq79zHGZJNzm3SPOfLNmrw",
+            "rationale": "Covers: Defending BI architecture trade-offs in interviews.",
+            "thumbnail": "https://i.ytimg.com/vi/GP1tGmGYlTg/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.014Z",
+            "description": "",
+            "publishedAt": "2026-10-22T14:58:18Z",
+            "channelTitle": "The Data and AI Guy",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 959,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-US"
+          }
+        },
+        {
+          "orderIndex": 8,
+          "youtubeVideoId": "Hyz0LZN1b2Y",
+          "title": "Last Minute Data Modeling and Warehousing Interview Prep Kit : Complete Revision in 2 Hours",
+          "durationSeconds": 6576,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Last Minute Data Modeling and Warehousing Interview Prep Kit : Complete Revision in 2 Hours",
+            "covers": [
+              5
+            ],
+            "videoId": "Hyz0LZN1b2Y",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCk7NcgnqCmui1AV7MTXZwOw",
+            "rationale": "Covers: Defending BI architecture trade-offs in interviews.",
+            "thumbnail": "https://i.ytimg.com/vi/Hyz0LZN1b2Y/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T18:15:51.307Z",
+            "description": "",
+            "publishedAt": "2026-03-03T12:29:20Z",
+            "channelTitle": "Ankit Bansal",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 6576,
             "languageConfirmed": true,
             "defaultAudioLanguage": "en"
           }

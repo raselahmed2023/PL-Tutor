@@ -3907,11 +3907,11 @@
         "backups": [],
         "coverage": {
           "total": 6,
-          "matched": 5
+          "matched": 6
         },
         "searched": 748,
-        "checkedAt": "2026-12-22T15:54:58.693Z",
-        "rationale": "5 parts cover 5 of 6 outline points.",
+        "checkedAt": "2026-12-25T17:50:09.311Z",
+        "rationale": "6 parts cover 6 of 6 outline points.",
         "waterfall": "8e307140e1d3fe03a3d1b924309e398a6156248c3333fcf22bd229c7b98482e5",
         "candidates": [
           {
@@ -4244,6 +4244,38 @@
             "durationSeconds": 3696,
             "languageConfirmed": true,
             "defaultAudioLanguage": "en-US"
+          }
+        },
+        {
+          "orderIndex": 6,
+          "youtubeVideoId": "iIq8FLt1hUY",
+          "title": "Figma tutorial: Component properties",
+          "durationSeconds": 1094,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Figma tutorial: Component properties",
+            "covers": [
+              5
+            ],
+            "videoId": "iIq8FLt1hUY",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCQsVmhSa4X-G3lHlUtejzLA",
+            "rationale": "Covers: Preventing instance detachment across product squads.",
+            "thumbnail": "https://i.ytimg.com/vi/iIq8FLt1hUY/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.015Z",
+            "description": "",
+            "publishedAt": "2022-06-22T16:00:14Z",
+            "channelTitle": "Figma",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 1094,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
           }
         }
       ],

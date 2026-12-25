@@ -56,11 +56,11 @@
         ],
         "coverage": {
           "total": 8,
-          "matched": 7
+          "matched": 8
         },
         "searched": 143,
-        "checkedAt": "2026-12-22T15:55:07.553Z",
-        "rationale": "6 parts cover 7 of 8 outline points.",
+        "checkedAt": "2026-12-25T17:50:09.227Z",
+        "rationale": "7 parts cover 8 of 8 outline points.",
         "waterfall": "cc04f4c2e419fcfb9d08f3baa4d2a1aa462c746a3fb1c7f139ad9894a7593658",
         "candidates": [
           {
@@ -502,6 +502,50 @@
             "languageConfirmed": true,
             "defaultAudioLanguage": "en"
           }
+        },
+        {
+          "orderIndex": 7,
+          "youtubeVideoId": "OgZq59CVjTA",
+          "title": "Software Engineering Ethics Explained - IEEE CS:ACM Code of Ethics",
+          "durationSeconds": 1093,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 36,
+            "title": "Software Engineering Ethics Explained - IEEE CS:ACM Code of Ethics",
+            "covers": [
+              7
+            ],
+            "videoId": "OgZq59CVjTA",
+            "captions": false,
+            "coverage": 0.125,
+            "evidence": {
+              "coverage": 5.625,
+              "duration": 12,
+              "language": 10,
+              "freshness": 8.793614659463964,
+              "credibility": 0,
+              "educational": 0
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UC5bp1dwyNlNUXMnbQcuCTaw",
+            "estimated": true,
+            "rationale": "Covers: Ethical & professional responsibility as an engineer.",
+            "thumbnail": "https://i.ytimg.com/vi/OgZq59CVjTA/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.014Z",
+            "description": "",
+            "publishedAt": "2025-07-14T23:37:38Z",
+            "channelTitle": "The Programming Professor",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              7
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 1093,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-US"
+          }
         }
       ],
       "fallbackSuggestions": []
@@ -606,11 +650,11 @@
         ],
         "coverage": {
           "total": 8,
-          "matched": 7
+          "matched": 8
         },
         "searched": 666,
-        "checkedAt": "2026-12-22T15:55:07.555Z",
-        "rationale": "6 parts cover 7 of 8 outline points.",
+        "checkedAt": "2026-12-25T17:50:09.228Z",
+        "rationale": "8 parts cover 8 of 8 outline points.",
         "waterfall": "b2d8284616bd808674f764c4bf6eca12c659e48f14570a629d28ae480a3328bc",
         "candidates": [
           {
@@ -992,6 +1036,70 @@
         },
         {
           "orderIndex": 5,
+          "youtubeVideoId": "6tQ6MS8cHMk",
+          "title": "How to Use VS Code: The Ultimate Beginner's Guide",
+          "durationSeconds": 1379,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "How to Use VS Code: The Ultimate Beginner's Guide",
+            "covers": [
+              4
+            ],
+            "videoId": "6tQ6MS8cHMk",
+            "captions": true,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCCmKG_jTmuEhXqioTXbOXOQ",
+            "rationale": "Covers: VS Code, browser DevTools & workspace organization.",
+            "thumbnail": "https://i.ytimg.com/vi/6tQ6MS8cHMk/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.014Z",
+            "description": "",
+            "publishedAt": "2026-07-13T16:00:34Z",
+            "channelTitle": "JavaScript King",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 1379,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 6,
+          "youtubeVideoId": "x4q86IjJFag",
+          "title": "Google Chrome Developer Tools Crash Course",
+          "durationSeconds": 3080,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Google Chrome Developer Tools Crash Course",
+            "covers": [
+              4
+            ],
+            "videoId": "x4q86IjJFag",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UC29ju8bIPH5as8OGnQzwJyA",
+            "rationale": "Covers: VS Code, browser DevTools & workspace organization.",
+            "thumbnail": "https://i.ytimg.com/vi/x4q86IjJFag/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.015Z",
+            "description": "",
+            "publishedAt": "2017-09-28T16:29:33Z",
+            "channelTitle": "Traversy Media",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 3080,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 7,
           "youtubeVideoId": "Wmgh6bZyjuI",
           "title": "API Keys and Secrets: Keep Them Safe When Vibe Coding | The Build Club · Film 38",
           "durationSeconds": 953,
@@ -1024,7 +1132,7 @@
           }
         },
         {
-          "orderIndex": 6,
+          "orderIndex": 8,
           "youtubeVideoId": "hcTC20JJeh0",
           "title": "Technical Proposals and Solution Documentation",
           "durationSeconds": 1501,
@@ -1723,11 +1831,11 @@
         ],
         "coverage": {
           "total": 8,
-          "matched": 6
+          "matched": 8
         },
         "searched": 103,
-        "checkedAt": "2026-12-22T15:55:07.559Z",
-        "rationale": "6 parts cover 6 of 8 outline points.",
+        "checkedAt": "2026-12-25T17:50:09.229Z",
+        "rationale": "8 parts cover 8 of 8 outline points.",
         "waterfall": "ec908834a0f671f4e19067ec7de5b715a5c7c14870cac0003ff1fab78273e2c4",
         "candidates": [
           {
@@ -1907,6 +2015,50 @@
         },
         {
           "orderIndex": 3,
+          "youtubeVideoId": "g8-Xrpl_Uhk",
+          "title": "What is \"State\" in Programming?",
+          "durationSeconds": 374,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 30,
+            "title": "What is \"State\" in Programming?",
+            "covers": [
+              2
+            ],
+            "videoId": "g8-Xrpl_Uhk",
+            "captions": false,
+            "coverage": 0.125,
+            "evidence": {
+              "coverage": 5.625,
+              "duration": 9,
+              "language": 10,
+              "freshness": 5.060323893742447,
+              "credibility": 0,
+              "educational": 0
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCSJbGtTlrDami-tDGPUV9-w",
+            "estimated": true,
+            "rationale": "Covers: Core software fundamentals: inputs, state & outputs.",
+            "thumbnail": "https://i.ytimg.com/vi/g8-Xrpl_Uhk/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.015Z",
+            "description": "",
+            "publishedAt": "2021-01-20T16:23:42Z",
+            "channelTitle": "Academind",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              0
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 374,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 4,
           "youtubeVideoId": "QgxkYbGr2II",
           "title": "CSS Selectors Tutorial for Beginners",
           "durationSeconds": 1234,
@@ -1938,7 +2090,7 @@
           }
         },
         {
-          "orderIndex": 4,
+          "orderIndex": 5,
           "youtubeVideoId": "qSNUi7pRmWg",
           "title": "Accessibility Savvy: Semantic HTML and Accessibility",
           "durationSeconds": 1937,
@@ -1982,7 +2134,7 @@
           }
         },
         {
-          "orderIndex": 5,
+          "orderIndex": 6,
           "youtubeVideoId": "0n8X3amB04g",
           "title": "CSS Box Model, Box Sizing, Google Chrome Developer Tools | CSS Course for Beginners",
           "durationSeconds": 986,
@@ -2014,7 +2166,7 @@
           }
         },
         {
-          "orderIndex": 6,
+          "orderIndex": 7,
           "youtubeVideoId": "-XwZpYIyCEA",
           "title": "Inline, Internal & External CSS | Sigma Web Development Course - Tutorial #15",
           "durationSeconds": 664,
@@ -2055,6 +2207,38 @@
             "durationSeconds": 664,
             "languageConfirmed": true,
             "defaultAudioLanguage": "hi"
+          }
+        },
+        {
+          "orderIndex": 8,
+          "youtubeVideoId": "SWr6NW2osqc",
+          "title": "How To Read Documentations For Beginners",
+          "durationSeconds": 1022,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "How To Read Documentations For Beginners",
+            "covers": [
+              7
+            ],
+            "videoId": "SWr6NW2osqc",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UC8wZnXYK_CGKlBcZp-GxYPA",
+            "rationale": "Covers: Reading documentation & building from specs.",
+            "thumbnail": "https://i.ytimg.com/vi/SWr6NW2osqc/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.014Z",
+            "description": "",
+            "publishedAt": "2023-04-22T16:22:42Z",
+            "channelTitle": "NeuralNine",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 1022,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
           }
         }
       ],
@@ -2574,11 +2758,11 @@
         "backups": [],
         "coverage": {
           "total": 8,
-          "matched": 6
+          "matched": 8
         },
         "searched": 100,
-        "checkedAt": "2026-12-22T15:55:07.565Z",
-        "rationale": "6 parts cover 6 of 8 outline points.",
+        "checkedAt": "2026-12-25T17:50:09.230Z",
+        "rationale": "8 parts cover 8 of 8 outline points.",
         "waterfall": "38c8e9d1f3d73c04a4994ca5c5fc4bbfda9a19cc59edd57ab75f08fb792dad6f",
         "candidates": [
           {
@@ -2737,6 +2921,70 @@
         },
         {
           "orderIndex": 4,
+          "youtubeVideoId": "X_TbI4fueBI",
+          "title": "Use ChatGPT to learn to code - the right way",
+          "durationSeconds": 439,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Use ChatGPT to learn to code - the right way",
+            "covers": [
+              3
+            ],
+            "videoId": "X_TbI4fueBI",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UC68KSmHePPePCjW4v57VPQg",
+            "rationale": "Covers: Prompting AI to explain errors instead of copying blindly.",
+            "thumbnail": "https://i.ytimg.com/vi/X_TbI4fueBI/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.015Z",
+            "description": "",
+            "publishedAt": "2023-03-22T20:52:56Z",
+            "channelTitle": "Python Programmer",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 439,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-GB"
+          }
+        },
+        {
+          "orderIndex": 5,
+          "youtubeVideoId": "8FlWUa04f2g",
+          "title": "Avoid These HTML & CSS Mistakes At All Costs",
+          "durationSeconds": 999,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Avoid These HTML & CSS Mistakes At All Costs",
+            "covers": [
+              4
+            ],
+            "videoId": "8FlWUa04f2g",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCRLEADhMcb8WUdnQ5_Alk7g",
+            "rationale": "Covers: Code review checklists for HTML/CSS projects.",
+            "thumbnail": "https://i.ytimg.com/vi/8FlWUa04f2g/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.014Z",
+            "description": "",
+            "publishedAt": "2021-07-20T14:00:05Z",
+            "channelTitle": "Aaron Jack",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 999,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 6,
           "youtubeVideoId": "FNKBbcmb7XY",
           "title": "User Stories, Use Cases and Acceptance Criteria | Translating Business Needs into Requirements",
           "durationSeconds": 1048,
@@ -2768,7 +3016,7 @@
           }
         },
         {
-          "orderIndex": 5,
+          "orderIndex": 7,
           "youtubeVideoId": "AD-3nVI3-_U",
           "title": "How to Deploy a Static Website to GitHub Pages - Free Hosting Tutorial",
           "durationSeconds": 1433,
@@ -2812,7 +3060,7 @@
           }
         },
         {
-          "orderIndex": 6,
+          "orderIndex": 8,
           "youtubeVideoId": "_PPWWRV6gbA",
           "title": "The Only Markdown Crash Course You Will Ever Need",
           "durationSeconds": 1336,
@@ -2857,11 +3105,11 @@
         "backups": [],
         "coverage": {
           "total": 8,
-          "matched": 7
+          "matched": 8
         },
         "searched": 99,
-        "checkedAt": "2026-12-22T15:55:07.567Z",
-        "rationale": "6 parts cover 7 of 8 outline points.",
+        "checkedAt": "2026-12-25T17:50:09.230Z",
+        "rationale": "7 parts cover 8 of 8 outline points.",
         "waterfall": "dd2fbdfc97fe4089207816d0353279dd0ba8310718c6376d1d4783ee4d6c29d8",
         "candidates": [
           {
@@ -3218,6 +3466,38 @@
             "languageConfirmed": true,
             "defaultAudioLanguage": "en"
           }
+        },
+        {
+          "orderIndex": 7,
+          "youtubeVideoId": "N65RvNkZFGE",
+          "title": "JavaScript Practice Exercises For Beginners: Beginner Exercises Part 1",
+          "durationSeconds": 847,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "JavaScript Practice Exercises For Beginners: Beginner Exercises Part 1",
+            "covers": [
+              7
+            ],
+            "videoId": "N65RvNkZFGE",
+            "captions": true,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCuvTObpdx__W966kbdIZ4_Q",
+            "rationale": "Covers: Small logic exercises & edge-case tests.",
+            "thumbnail": "https://i.ytimg.com/vi/N65RvNkZFGE/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.014Z",
+            "description": "",
+            "publishedAt": "2019-02-13T23:47:31Z",
+            "channelTitle": "Code With Bubb",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 847,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-GB"
+          }
         }
       ],
       "fallbackSuggestions": []
@@ -3233,11 +3513,11 @@
         "backups": [],
         "coverage": {
           "total": 8,
-          "matched": 6
+          "matched": 8
         },
         "searched": 652,
-        "checkedAt": "2026-12-22T15:55:07.568Z",
-        "rationale": "6 parts cover 6 of 8 outline points.",
+        "checkedAt": "2026-12-25T17:50:09.232Z",
+        "rationale": "8 parts cover 8 of 8 outline points.",
         "waterfall": "ffb90ba46635e422e1d2805a3ee54348a2bced0c21e74ab9df61f863b6cf4c3d",
         "candidates": [
           {
@@ -3657,6 +3937,82 @@
             "languageConfirmed": true,
             "defaultAudioLanguage": "bn"
           }
+        },
+        {
+          "orderIndex": 7,
+          "youtubeVideoId": "LEBho3PUV3s",
+          "title": "JavaScript JSON Parse Tutorial - What is it and how to use it?",
+          "durationSeconds": 599,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "JavaScript JSON Parse Tutorial - What is it and how to use it?",
+            "covers": [
+              6
+            ],
+            "videoId": "LEBho3PUV3s",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCuvTObpdx__W966kbdIZ4_Q",
+            "rationale": "Covers: JSON parsing & data transformation.",
+            "thumbnail": "https://i.ytimg.com/vi/LEBho3PUV3s/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.014Z",
+            "description": "",
+            "publishedAt": "2019-02-11T17:30:55Z",
+            "channelTitle": "Code With Bubb",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 599,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-GB"
+          }
+        },
+        {
+          "orderIndex": 8,
+          "youtubeVideoId": "blBoIyNhGvY",
+          "title": "Javascript Error Handling | Handle Errors in Javascript | Try Catch Finally",
+          "durationSeconds": 903,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 38,
+            "title": "Javascript Error Handling | Handle Errors in Javascript | Try Catch Finally",
+            "covers": [
+              7
+            ],
+            "videoId": "blBoIyNhGvY",
+            "captions": false,
+            "coverage": 0.125,
+            "evidence": {
+              "coverage": 5.625,
+              "duration": 12,
+              "language": 10,
+              "freshness": 4.815994978705605,
+              "credibility": 0,
+              "educational": 6
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCY38RvRIxYODO4penyxUwTg",
+            "estimated": true,
+            "rationale": "Covers: Error handling with try/catch & validation.",
+            "thumbnail": "https://i.ytimg.com/vi/blBoIyNhGvY/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.015Z",
+            "description": "",
+            "publishedAt": "2020-10-05T14:15:01Z",
+            "channelTitle": "Dave Gray",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              7
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 903,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-US"
+          }
         }
       ],
       "fallbackSuggestions": []
@@ -3671,10 +4027,10 @@
         "status": "selected",
         "coverage": {
           "total": 8,
-          "matched": 7
+          "matched": 8
         },
-        "checkedAt": "2026-12-22T15:55:07.569Z",
-        "rationale": "6 parts cover 7 of 8 outline points.",
+        "checkedAt": "2026-12-25T17:50:09.233Z",
+        "rationale": "7 parts cover 8 of 8 outline points.",
         "reference": "https://cs50.harvard.edu/web/weeks/5/",
         "candidates": []
       },
@@ -3923,6 +4279,38 @@
             "languageConfirmed": true,
             "defaultAudioLanguage": "bn"
           }
+        },
+        {
+          "orderIndex": 7,
+          "youtubeVideoId": "LaQmIiIzaM4",
+          "title": "Tips to Tackle Coding Assignments",
+          "durationSeconds": 786,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Tips to Tackle Coding Assignments",
+            "covers": [
+              7
+            ],
+            "videoId": "LaQmIiIzaM4",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCjk3q6_JrHveu8SyT1legmg",
+            "rationale": "Covers: Problem solving & assignment delivery workflow.",
+            "thumbnail": "https://i.ytimg.com/vi/LaQmIiIzaM4/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.014Z",
+            "description": "",
+            "publishedAt": "2021-04-02T15:00:09Z",
+            "channelTitle": "Cedric Vicera",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 786,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
         }
       ],
       "fallbackSuggestions": []
@@ -3938,11 +4326,11 @@
         "backups": [],
         "coverage": {
           "total": 8,
-          "matched": 6
+          "matched": 8
         },
         "searched": 73,
-        "checkedAt": "2026-12-22T15:55:07.571Z",
-        "rationale": "6 parts cover 6 of 8 outline points.",
+        "checkedAt": "2026-12-25T17:50:09.235Z",
+        "rationale": "8 parts cover 8 of 8 outline points.",
         "waterfall": "082b67746f5d4792bcb1d29a6f0b68c365f84cd2d38f03a8e9db3154a9cdc159",
         "candidates": [
           {
@@ -4157,6 +4545,97 @@
         },
         {
           "orderIndex": 5,
+          "youtubeVideoId": "vk18eFGpdOw",
+          "title": "TypeScript Error: How to Fix Common Issues",
+          "durationSeconds": 935,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 49,
+            "title": "TypeScript Error: How to Fix Common Issues",
+            "covers": [
+              4
+            ],
+            "videoId": "vk18eFGpdOw",
+            "captions": false,
+            "coverage": 0.125,
+            "evidence": {
+              "coverage": 5.625,
+              "duration": 12,
+              "language": 10,
+              "freshness": 7.681055455368384,
+              "credibility": 8,
+              "educational": 6
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCssWuTdNCWN4RSF3wHzzjMw",
+            "estimated": true,
+            "rationale": "Covers: Type safety & type error resolution.",
+            "thumbnail": "https://i.ytimg.com/vi/vk18eFGpdOw/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.015Z",
+            "description": "",
+            "publishedAt": "2024-03-14T08:23:40Z",
+            "channelTitle": "Monsterlessons Academy",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              4
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 935,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 6,
+          "youtubeVideoId": "Wf9DtMw8czA",
+          "title": "React + TypeScript in the AI Era: What Every Developer Must Know",
+          "durationSeconds": 2123,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 60,
+            "title": "React + TypeScript in the AI Era: What Every Developer Must Know",
+            "covers": [
+              5
+            ],
+            "videoId": "Wf9DtMw8czA",
+            "captions": false,
+            "coverage": 0.5,
+            "evidence": {
+              "coverage": 22.5,
+              "duration": 12,
+              "language": 10,
+              "freshness": 9.944956596958153,
+              "credibility": 0,
+              "educational": 6
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCaYr5yxgOyk599Mnb3TGh-g",
+            "estimated": true,
+            "rationale": "Covers: TypeScript with AI: explaining and fixing type errors.",
+            "thumbnail": "https://i.ytimg.com/vi/Wf9DtMw8czA/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.015Z",
+            "description": "",
+            "publishedAt": "2026-12-01T14:49:24Z",
+            "channelTitle": "tapaScript by Tapas Adhikary",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              1,
+              4,
+              5,
+              7
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 2123,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 7,
           "youtubeVideoId": "JZjUv_qFtvM",
           "title": "Typescript &  Zod tutorial with React-Hook-Form",
           "durationSeconds": 1950,
@@ -4207,7 +4686,7 @@
           }
         },
         {
-          "orderIndex": 6,
+          "orderIndex": 8,
           "youtubeVideoId": "ymSRTXT-iK4",
           "title": "TypeScript Generics are EASY once you know this",
           "durationSeconds": 1341,
@@ -4252,11 +4731,11 @@
         "backups": [],
         "coverage": {
           "total": 8,
-          "matched": 7
+          "matched": 8
         },
         "searched": 72,
-        "checkedAt": "2026-12-22T15:55:07.572Z",
-        "rationale": "6 parts cover 7 of 8 outline points.",
+        "checkedAt": "2026-12-25T17:50:09.236Z",
+        "rationale": "7 parts cover 8 of 8 outline points.",
         "waterfall": "c75001027b724f4a10bb4b847aa0037f1c79bafcc3007a42f4a3eed3a3dabe78",
         "candidates": [
           {
@@ -4727,6 +5206,38 @@
             ],
             "defaultLanguage": "en",
             "durationSeconds": 1420,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 7,
+          "youtubeVideoId": "-Olw8ytbSZw",
+          "title": "Build React web app in minutes using Cursor AI",
+          "durationSeconds": 551,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Build React web app in minutes using Cursor AI",
+            "covers": [
+              7
+            ],
+            "videoId": "-Olw8ytbSZw",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCnvVoAUlmljcetRMyQQRyUg",
+            "rationale": "Covers: AI-assisted component development workflow.",
+            "thumbnail": "https://i.ytimg.com/vi/-Olw8ytbSZw/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.014Z",
+            "description": "",
+            "publishedAt": "2025-03-25T21:51:18Z",
+            "channelTitle": "Nick Babich",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 551,
             "languageConfirmed": true,
             "defaultAudioLanguage": "en"
           }
@@ -5382,11 +5893,11 @@
         "backups": [],
         "coverage": {
           "total": 8,
-          "matched": 5
+          "matched": 8
         },
         "searched": 137,
-        "checkedAt": "2026-12-22T15:55:07.576Z",
-        "rationale": "5 parts cover 5 of 8 outline points.",
+        "checkedAt": "2026-12-25T17:50:09.240Z",
+        "rationale": "8 parts cover 8 of 8 outline points.",
         "waterfall": "e4d6a694fdab4310d9e4239aca11eeb61acb756db5e90a2504f3c46848608289",
         "candidates": [
           {
@@ -5555,6 +6066,50 @@
         },
         {
           "orderIndex": 4,
+          "youtubeVideoId": "Gv4hd49lI4E",
+          "title": "Spec-Driven Development: The Discipline Behind Reliable AI Coding",
+          "durationSeconds": 1092,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 43,
+            "title": "Spec-Driven Development: The Discipline Behind Reliable AI Coding",
+            "covers": [
+              3
+            ],
+            "videoId": "Gv4hd49lI4E",
+            "captions": false,
+            "coverage": 0.125,
+            "evidence": {
+              "coverage": 5.625,
+              "duration": 12,
+              "language": 10,
+              "freshness": 9.513492385405312,
+              "credibility": 0,
+              "educational": 6
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCp6CS32dzZtnU6RqKDtXnkg",
+            "estimated": true,
+            "rationale": "Covers: Task-sized prompting & feature decomposition.",
+            "thumbnail": "https://i.ytimg.com/vi/Gv4hd49lI4E/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.014Z",
+            "description": "",
+            "publishedAt": "2026-05-26T12:09:54Z",
+            "channelTitle": "deepsense",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              0
+            ],
+            "defaultLanguage": "en-US",
+            "durationSeconds": 1092,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-US"
+          }
+        },
+        {
+          "orderIndex": 5,
           "youtubeVideoId": "oYqF0y9oIlI",
           "title": "UAT, Acceptance Criteria and Customer Sign-Off",
           "durationSeconds": 1801,
@@ -5586,7 +6141,83 @@
           }
         },
         {
-          "orderIndex": 5,
+          "orderIndex": 6,
+          "youtubeVideoId": "bW3i_8xov4w",
+          "title": "Free AI Templates for Claude Code, Codex and Gemini",
+          "durationSeconds": 563,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 34,
+            "title": "Free AI Templates for Claude Code, Codex and Gemini",
+            "covers": [
+              5
+            ],
+            "videoId": "bW3i_8xov4w",
+            "captions": false,
+            "coverage": 0.125,
+            "evidence": {
+              "coverage": 5.625,
+              "duration": 9,
+              "language": 10,
+              "freshness": 9.510720496330519,
+              "credibility": 0,
+              "educational": 0
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCxWCnBPnLrCBsMg-0TWTzpQ",
+            "estimated": true,
+            "rationale": "Covers: Prompt templates for planning, coding & review.",
+            "thumbnail": "https://i.ytimg.com/vi/bW3i_8xov4w/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.015Z",
+            "description": "",
+            "publishedAt": "2026-05-25T07:00:25Z",
+            "channelTitle": "Mike Møller Nielsen",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              5
+            ],
+            "defaultLanguage": "en-GB",
+            "durationSeconds": 563,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-US"
+          }
+        },
+        {
+          "orderIndex": 7,
+          "youtubeVideoId": "QlWyrYuEC84",
+          "title": "Claude Code's Hidden Superpower: Plan Mode for Smart Developers",
+          "durationSeconds": 1224,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Claude Code's Hidden Superpower: Plan Mode for Smart Developers",
+            "covers": [
+              6
+            ],
+            "videoId": "QlWyrYuEC84",
+            "captions": true,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCc98QQw1D-y38wg6mO3w4MQ",
+            "rationale": "Covers: AI plan evaluation & risk reviews.",
+            "thumbnail": "https://i.ytimg.com/vi/QlWyrYuEC84/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.014Z",
+            "description": "",
+            "publishedAt": "2025-10-24T14:38:55Z",
+            "channelTitle": "Dan Vega",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 1224,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 8,
           "youtubeVideoId": "shCjq7zWXAE",
           "title": "How to Undo Changes in Claude Code: /rewind, Esc Esc + 4 Limits",
           "durationSeconds": 581,
@@ -5763,11 +6394,11 @@
         ],
         "coverage": {
           "total": 8,
-          "matched": 6
+          "matched": 8
         },
         "searched": 646,
-        "checkedAt": "2026-12-22T15:55:07.584Z",
-        "rationale": "6 parts cover 6 of 8 outline points.",
+        "checkedAt": "2026-12-25T17:50:09.241Z",
+        "rationale": "8 parts cover 8 of 8 outline points.",
         "waterfall": "37ddb3698ff73472481add7dd98e77652333d89d28b443c148024fdf4cef0811",
         "candidates": [
           {
@@ -6153,6 +6784,70 @@
         },
         {
           "orderIndex": 5,
+          "youtubeVideoId": "bsKEmu5CHfk",
+          "title": "Making Effective Technical Decisions As a Senior Software Engineer",
+          "durationSeconds": 745,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Making Effective Technical Decisions As a Senior Software Engineer",
+            "covers": [
+              4
+            ],
+            "videoId": "bsKEmu5CHfk",
+            "captions": true,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCbyskOFVFRYlqMXfKgXDbsw",
+            "rationale": "Covers: Engineering judgment & decision-making.",
+            "thumbnail": "https://i.ytimg.com/vi/bsKEmu5CHfk/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.015Z",
+            "description": "",
+            "publishedAt": "2025-05-13T21:03:14Z",
+            "channelTitle": "Alexandre Juca",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 745,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-US"
+          }
+        },
+        {
+          "orderIndex": 6,
+          "youtubeVideoId": "lfIvJF1ia6M",
+          "title": "Lesson 145 - Analyzing Tradeoffs",
+          "durationSeconds": 474,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Lesson 145 - Analyzing Tradeoffs",
+            "covers": [
+              5
+            ],
+            "videoId": "lfIvJF1ia6M",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UC-Z7T0lAq_xECevIz8E5R5w",
+            "rationale": "Covers: Trade-offs: speed, maintainability & cost.",
+            "thumbnail": "https://i.ytimg.com/vi/lfIvJF1ia6M/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.015Z",
+            "description": "",
+            "publishedAt": "2022-09-25T16:41:19Z",
+            "channelTitle": "Software Architecture Monday",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 474,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 7,
           "youtubeVideoId": "uINO-vKPuTw",
           "title": "How to Manage Change Requests as a Business Analyst",
           "durationSeconds": 465,
@@ -6196,7 +6891,7 @@
           }
         },
         {
-          "orderIndex": 6,
+          "orderIndex": 8,
           "youtubeVideoId": "TsTsrP1lxdA",
           "title": "How to Do a Project Handover... and When to do it!",
           "durationSeconds": 518,
@@ -6714,11 +7409,11 @@
         "backups": [],
         "coverage": {
           "total": 8,
-          "matched": 7
+          "matched": 8
         },
         "searched": 12,
-        "checkedAt": "2026-12-22T15:55:07.588Z",
-        "rationale": "6 parts cover 7 of 8 outline points.",
+        "checkedAt": "2026-12-25T17:50:09.243Z",
+        "rationale": "7 parts cover 8 of 8 outline points.",
         "waterfall": "167225f9ff26136f10f745a7ed6482e4541c44a1dd40e7749ee51917b351baaa",
         "candidates": [
           {
@@ -7036,6 +7731,38 @@
             "languageConfirmed": true,
             "defaultAudioLanguage": "en"
           }
+        },
+        {
+          "orderIndex": 7,
+          "youtubeVideoId": "V0-4LnHwFho",
+          "title": "Google Oauth: error redirect_uri_mismatch the javascript origin Quick Fix.",
+          "durationSeconds": 390,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Google Oauth: error redirect_uri_mismatch the javascript origin Quick Fix.",
+            "covers": [
+              7
+            ],
+            "videoId": "V0-4LnHwFho",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCyqzvMN8newXIxyYIkFzPvA",
+            "rationale": "Covers: OAuth environment configuration & troubleshooting.",
+            "thumbnail": "https://i.ytimg.com/vi/V0-4LnHwFho/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.015Z",
+            "description": "",
+            "publishedAt": "2021-03-19T14:35:07Z",
+            "channelTitle": "DAIMTO Developer Tips",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 390,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-US"
+          }
         }
       ],
       "fallbackSuggestions": []
@@ -7093,11 +7820,11 @@
         ],
         "coverage": {
           "total": 8,
-          "matched": 7
+          "matched": 8
         },
         "searched": 604,
-        "checkedAt": "2026-12-22T15:55:07.589Z",
-        "rationale": "6 parts cover 7 of 8 outline points.",
+        "checkedAt": "2026-12-25T17:50:09.245Z",
+        "rationale": "7 parts cover 8 of 8 outline points.",
         "waterfall": "df43ec77963e1c18c4d1208bb06def72d1a59e5ff2c8f87dffd2a0cdafd82999",
         "candidates": [
           {
@@ -7383,6 +8110,50 @@
         },
         {
           "orderIndex": 3,
+          "youtubeVideoId": "viaDjz68dg0",
+          "title": "Building a Full-stack web application: The End-To-End Process",
+          "durationSeconds": 1709,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 36,
+            "title": "Building a Full-stack web application: The End-To-End Process",
+            "covers": [
+              2
+            ],
+            "videoId": "viaDjz68dg0",
+            "captions": false,
+            "coverage": 0.125,
+            "evidence": {
+              "coverage": 5.625,
+              "duration": 12,
+              "language": 10,
+              "freshness": 8.392859294195375,
+              "credibility": 0,
+              "educational": 0
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCCaoFqm6mQB3tLkxXUuHQ8A",
+            "estimated": true,
+            "rationale": "Covers: Database, API & UI integration planning.",
+            "thumbnail": "https://i.ytimg.com/vi/viaDjz68dg0/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.015Z",
+            "description": "",
+            "publishedAt": "2025-01-20T08:00:05Z",
+            "channelTitle": "Dr. Ehoneah Obed",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              2
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 1709,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 4,
           "youtubeVideoId": "3pKL7ixauAc",
           "title": "The Multi-Agent Code Review Workflow For My Production Android Apps",
           "durationSeconds": 1788,
@@ -7414,7 +8185,7 @@
           }
         },
         {
-          "orderIndex": 4,
+          "orderIndex": 5,
           "youtubeVideoId": "JmP9H3kuNsE",
           "title": "How to deploy a Next.js project on Vercel | Nextjs Full Stack Project series",
           "durationSeconds": 4029,
@@ -7458,7 +8229,7 @@
           }
         },
         {
-          "orderIndex": 5,
+          "orderIndex": 6,
           "youtubeVideoId": "rb1wGBml724",
           "title": "When try...catch isn’t enough: Implementing a user-centric approach to frontend error monitoring",
           "durationSeconds": 1627,
@@ -7490,7 +8261,7 @@
           }
         },
         {
-          "orderIndex": 6,
+          "orderIndex": 7,
           "youtubeVideoId": "5QOoj6xQo3E",
           "title": "Build a Great Technical Demo | Expert Corner",
           "durationSeconds": 1322,
@@ -7534,10 +8305,10 @@
         "status": "selected",
         "coverage": {
           "total": 8,
-          "matched": 5
+          "matched": 8
         },
-        "checkedAt": "2026-12-22T15:55:07.591Z",
-        "rationale": "6 parts cover 5 of 8 outline points.",
+        "checkedAt": "2026-12-25T17:50:09.249Z",
+        "rationale": "8 parts cover 8 of 8 outline points.",
         "reference": "https://cs50.harvard.edu/x/weeks/6/"
       },
       "videos": [
@@ -7620,70 +8391,50 @@
         },
         {
           "orderIndex": 3,
-          "youtubeVideoId": "DZwmZ8Usvnk",
-          "title": "Python Tutorial for Beginners 6: Conditionals and Booleans - If, Else, and Elif Statements",
-          "durationSeconds": 988,
+          "youtubeVideoId": "YM5U1R6Dbl8",
+          "title": "Python Tutorial for Beginners p.17: Control Flow - if/elif/else statements, for-loops & while-loops",
+          "durationSeconds": 1303,
           "youtubeStatus": "active",
           "metadata": {
-            "score": 0,
-            "title": "Python Tutorial for Beginners 6: Conditionals and Booleans - If, Else, and Elif Statements",
+            "score": 53,
+            "title": "Python Tutorial for Beginners p.17: Control Flow - if/elif/else statements, for-loops & while-loops",
             "covers": [
               2
             ],
-            "videoId": "DZwmZ8Usvnk",
+            "videoId": "YM5U1R6Dbl8",
             "captions": false,
-            "coverage": 0,
+            "coverage": 0.125,
+            "evidence": {
+              "coverage": 5.625,
+              "duration": 12,
+              "language": 10,
+              "freshness": 9.3169679346655,
+              "credibility": 0,
+              "educational": 16
+            },
             "language": "English",
             "available": true,
-            "channelId": "UCCezIgC97PvUuR4_gbFUs5g",
+            "channelId": "UCCtkE-r-0Mvp7PwAvxzSdvw",
+            "estimated": true,
             "rationale": "Covers: Control flow, loops & comprehensions.",
-            "thumbnail": "https://i.ytimg.com/vi/DZwmZ8Usvnk/hqdefault.jpg",
+            "thumbnail": "https://i.ytimg.com/vi/YM5U1R6Dbl8/hqdefault.jpg",
             "embeddable": true,
-            "verifiedAt": "2026-12-22T15:55:07.548Z",
+            "verifiedAt": "2026-12-25T17:50:09.015Z",
             "description": "",
-            "publishedAt": "2017-05-17T18:00:00Z",
-            "channelTitle": "Corey Schafer",
+            "publishedAt": "2026-03-01T08:53:06Z",
+            "channelTitle": "Sebastian Mantey",
             "privacyStatus": "public",
+            "matchedBullets": [
+              2
+            ],
             "defaultLanguage": "en",
-            "durationSeconds": 988,
+            "durationSeconds": 1303,
             "languageConfirmed": true,
-            "defaultAudioLanguage": "en"
+            "defaultAudioLanguage": "en-US"
           }
         },
         {
           "orderIndex": 4,
-          "youtubeVideoId": "23vCap6iYSs",
-          "title": "Python While Loops & For Loops | Python tutorial for Beginners",
-          "durationSeconds": 1391,
-          "youtubeStatus": "active",
-          "metadata": {
-            "score": 0,
-            "title": "Python While Loops & For Loops | Python tutorial for Beginners",
-            "covers": [
-              2
-            ],
-            "videoId": "23vCap6iYSs",
-            "captions": false,
-            "coverage": 0,
-            "language": "English",
-            "available": true,
-            "channelId": "UCY38RvRIxYODO4penyxUwTg",
-            "rationale": "Covers: Control flow, loops & comprehensions.",
-            "thumbnail": "https://i.ytimg.com/vi/23vCap6iYSs/hqdefault.jpg",
-            "embeddable": true,
-            "verifiedAt": "2026-12-22T15:55:07.547Z",
-            "description": "",
-            "publishedAt": "2023-04-04T13:00:02Z",
-            "channelTitle": "Dave Gray",
-            "privacyStatus": "public",
-            "defaultLanguage": "en",
-            "durationSeconds": 1391,
-            "languageConfirmed": true,
-            "defaultAudioLanguage": "en"
-          }
-        },
-        {
-          "orderIndex": 5,
           "youtubeVideoId": "9Os0o3wzS_I",
           "title": "Python Tutorial for Beginners 8: Functions",
           "durationSeconds": 1308,
@@ -7727,6 +8478,38 @@
           }
         },
         {
+          "orderIndex": 5,
+          "youtubeVideoId": "CqvZ3vGoGs0",
+          "title": "Python Tutorial for Beginners 9: Import Modules and Exploring The Standard Library",
+          "durationSeconds": 1317,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Python Tutorial for Beginners 9: Import Modules and Exploring The Standard Library",
+            "covers": [
+              4
+            ],
+            "videoId": "CqvZ3vGoGs0",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCCezIgC97PvUuR4_gbFUs5g",
+            "rationale": "Covers: Modules, imports & package organization.",
+            "thumbnail": "https://i.ytimg.com/vi/CqvZ3vGoGs0/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.014Z",
+            "description": "",
+            "publishedAt": "2017-05-17T19:30:00Z",
+            "channelTitle": "Corey Schafer",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 1317,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
           "orderIndex": 6,
           "youtubeVideoId": "Uh2ebFW8OYM",
           "title": "Python Tutorial: File Objects - Reading and Writing to Files",
@@ -7756,6 +8539,82 @@
             "durationSeconds": 1473,
             "languageConfirmed": true,
             "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 7,
+          "youtubeVideoId": "PHzm_Iox1mE",
+          "title": "Python Exception Handling Tutorial for Beginners",
+          "durationSeconds": 736,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 48,
+            "title": "Python Exception Handling Tutorial for Beginners",
+            "covers": [
+              6
+            ],
+            "videoId": "PHzm_Iox1mE",
+            "captions": false,
+            "coverage": 0.125,
+            "evidence": {
+              "coverage": 5.625,
+              "duration": 9,
+              "language": 10,
+              "freshness": 7.070040411607135,
+              "credibility": 0,
+              "educational": 16
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCY38RvRIxYODO4penyxUwTg",
+            "estimated": true,
+            "rationale": "Covers: Exception handling fundamentals.",
+            "thumbnail": "https://i.ytimg.com/vi/PHzm_Iox1mE/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.014Z",
+            "description": "",
+            "publishedAt": "2023-06-20T13:00:18Z",
+            "channelTitle": "Dave Gray",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              6
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 736,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 8,
+          "youtubeVideoId": "LtKl2JRASlM",
+          "title": "Writing Pythonic Code - Idiomatic Python",
+          "durationSeconds": 546,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Writing Pythonic Code - Idiomatic Python",
+            "covers": [
+              7
+            ],
+            "videoId": "LtKl2JRASlM",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCI0vQvr9aFn27yR6Ej6n5UA",
+            "rationale": "Covers: Readable, idiomatic Python style.",
+            "thumbnail": "https://i.ytimg.com/vi/LtKl2JRASlM/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.014Z",
+            "description": "",
+            "publishedAt": "2021-10-28T17:00:08Z",
+            "channelTitle": "Real Python",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 546,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-US"
           }
         }
       ],
@@ -8358,11 +9217,11 @@
         ],
         "coverage": {
           "total": 8,
-          "matched": 7
+          "matched": 8
         },
         "searched": 19,
-        "checkedAt": "2026-12-22T15:55:07.593Z",
-        "rationale": "6 parts cover 7 of 8 outline points.",
+        "checkedAt": "2026-12-25T17:50:09.251Z",
+        "rationale": "7 parts cover 8 of 8 outline points.",
         "waterfall": "0b1a05e03a11b4e5457610c9f5c45947e7809a9eb90122bc399f5b5942aa7f8f",
         "candidates": [
           {
@@ -8759,6 +9618,38 @@
         },
         {
           "orderIndex": 5,
+          "youtubeVideoId": "FcWdzqCpj5c",
+          "title": "pydantic-settings - Modern, Type-Safe Configuration for Python Apps",
+          "durationSeconds": 1129,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "pydantic-settings - Modern, Type-Safe Configuration for Python Apps",
+            "covers": [
+              4
+            ],
+            "videoId": "FcWdzqCpj5c",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCTwxaBjziKfy6y_uWu30orA",
+            "rationale": "Covers: Backend configuration & environment variables.",
+            "thumbnail": "https://i.ytimg.com/vi/FcWdzqCpj5c/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.014Z",
+            "description": "",
+            "publishedAt": "2026-01-15T09:43:46Z",
+            "channelTitle": "BugBytes",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 1129,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-GB"
+          }
+        },
+        {
+          "orderIndex": 6,
           "youtubeVideoId": "VyoGAoxQhxM",
           "title": "Python FastAPI Tutorial (Part 6): Completing CRUD - Update and Delete (PUT, PATCH, DELETE)",
           "durationSeconds": 2182,
@@ -8804,7 +9695,7 @@
           }
         },
         {
-          "orderIndex": 6,
+          "orderIndex": 7,
           "youtubeVideoId": "0WcavHYspn8",
           "title": "FastAPI Tutorial #27 | API Testing with Pytest + FastAPI | Test Endpoints",
           "durationSeconds": 521,
@@ -9160,11 +10051,11 @@
         "backups": [],
         "coverage": {
           "total": 8,
-          "matched": 7
+          "matched": 8
         },
         "searched": 69,
-        "checkedAt": "2026-12-22T15:55:07.596Z",
-        "rationale": "6 parts cover 7 of 8 outline points.",
+        "checkedAt": "2026-12-25T17:50:09.252Z",
+        "rationale": "7 parts cover 8 of 8 outline points.",
         "waterfall": "da13ec9efeca010799f567764b6cf3e677c6b8f89acc3b353997f4a1c8b81af3",
         "candidates": [
           {
@@ -9503,6 +10394,50 @@
             "languageConfirmed": true,
             "defaultAudioLanguage": "en"
           }
+        },
+        {
+          "orderIndex": 7,
+          "youtubeVideoId": "-uXRueIXKug",
+          "title": "HashiCorp Vault Tutorial | Vault Secrets Management | Vault DevOps",
+          "durationSeconds": 761,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 43,
+            "title": "HashiCorp Vault Tutorial | Vault Secrets Management | Vault DevOps",
+            "covers": [
+              7
+            ],
+            "videoId": "-uXRueIXKug",
+            "captions": false,
+            "coverage": 0.125,
+            "evidence": {
+              "coverage": 5.625,
+              "duration": 9,
+              "language": 10,
+              "freshness": 8.184525828643496,
+              "credibility": 0,
+              "educational": 10
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCoOq-DtESvayx5yJE5H6-qQ",
+            "estimated": true,
+            "rationale": "Covers: Secrets management and audit logging.",
+            "thumbnail": "https://i.ytimg.com/vi/-uXRueIXKug/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.014Z",
+            "description": "",
+            "publishedAt": "2024-10-21T00:30:00Z",
+            "channelTitle": "Thetips4you",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              3
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 761,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-IN"
+          }
         }
       ],
       "fallbackSuggestions": []
@@ -9810,11 +10745,11 @@
         ],
         "coverage": {
           "total": 8,
-          "matched": 6
+          "matched": 8
         },
         "searched": 598,
-        "checkedAt": "2026-12-22T15:55:07.599Z",
-        "rationale": "6 parts cover 6 of 8 outline points.",
+        "checkedAt": "2026-12-25T17:50:09.255Z",
+        "rationale": "8 parts cover 8 of 8 outline points.",
         "waterfall": "ea1e816b59bb8e35ae36bc593c81e650af8702120500f75825517c6805f24eb0",
         "candidates": [
           {
@@ -10222,6 +11157,50 @@
         },
         {
           "orderIndex": 6,
+          "youtubeVideoId": "RgHcSM-UEcM",
+          "title": "Vercel AI SDK: Stream Structured Output in Real-Time",
+          "durationSeconds": 649,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 40,
+            "title": "Vercel AI SDK: Stream Structured Output in Real-Time",
+            "covers": [
+              5
+            ],
+            "videoId": "RgHcSM-UEcM",
+            "captions": false,
+            "coverage": 0.125,
+            "evidence": {
+              "coverage": 5.625,
+              "duration": 9,
+              "language": 10,
+              "freshness": 8.945278969962862,
+              "credibility": 0,
+              "educational": 6
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCtevzRsHEKhs-RK8pAqwSyQ",
+            "estimated": true,
+            "rationale": "Covers: Streaming UX & fallback handling.",
+            "thumbnail": "https://i.ytimg.com/vi/RgHcSM-UEcM/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.014Z",
+            "description": "",
+            "publishedAt": "2025-09-19T11:00:52Z",
+            "channelTitle": "Leon van Zyl",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              3
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 649,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 7,
           "youtubeVideoId": "IysX7_W_lkM",
           "title": "I Changed ONE Prompt and BROKE My AI! Prompt Versioning & AI CI/CD",
           "durationSeconds": 686,
@@ -10263,6 +11242,50 @@
             "durationSeconds": 686,
             "languageConfirmed": true,
             "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 8,
+          "youtubeVideoId": "8lcXh_5DUPE",
+          "title": "🔥AI Guardrails Explained | How to Secure AI Systems| Intellipaat",
+          "durationSeconds": 1049,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 38,
+            "title": "🔥AI Guardrails Explained | How to Secure AI Systems| Intellipaat",
+            "covers": [
+              7
+            ],
+            "videoId": "8lcXh_5DUPE",
+            "captions": false,
+            "coverage": 0.125,
+            "evidence": {
+              "coverage": 5.625,
+              "duration": 12,
+              "language": 10,
+              "freshness": 9.976678009549733,
+              "credibility": 0,
+              "educational": 0
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCCktnahuRFYIBtNnKT5IYyg",
+            "estimated": true,
+            "rationale": "Covers: Safety boundaries & refusal behavior.",
+            "thumbnail": "https://i.ytimg.com/vi/8lcXh_5DUPE/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.014Z",
+            "description": "",
+            "publishedAt": "2026-12-15T12:30:26Z",
+            "channelTitle": "Intellipaat",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              0
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 1049,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-IN"
           }
         }
       ],
@@ -10629,11 +11652,11 @@
         "backups": [],
         "coverage": {
           "total": 8,
-          "matched": 7
+          "matched": 8
         },
         "searched": 594,
-        "checkedAt": "2026-12-22T15:55:07.602Z",
-        "rationale": "6 parts cover 7 of 8 outline points.",
+        "checkedAt": "2026-12-25T17:50:09.258Z",
+        "rationale": "7 parts cover 8 of 8 outline points.",
         "waterfall": "b8ece496d7d6acd4713ee3774bb5fbf34ce5967b7145493d55cd9fb5d5448da6",
         "candidates": [
           {
@@ -11103,6 +12126,50 @@
             "languageConfirmed": true,
             "defaultAudioLanguage": "en-IN"
           }
+        },
+        {
+          "orderIndex": 7,
+          "youtubeVideoId": "tfMvT-8Q-TE",
+          "title": "Build a Full Stack AI SaaS Application in 60 Minutes",
+          "durationSeconds": 3705,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 43,
+            "title": "Build a Full Stack AI SaaS Application in 60 Minutes",
+            "covers": [
+              7
+            ],
+            "videoId": "tfMvT-8Q-TE",
+            "captions": false,
+            "coverage": 0.125,
+            "evidence": {
+              "coverage": 5.625,
+              "duration": 12,
+              "language": 10,
+              "freshness": 8.988247964119578,
+              "credibility": 0,
+              "educational": 6
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCuE6iwZKgGz8s6kznBRI9LQ",
+            "estimated": true,
+            "rationale": "Covers: AI-powered full-stack project integration.",
+            "thumbnail": "https://i.ytimg.com/vi/tfMvT-8Q-TE/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.015Z",
+            "description": "",
+            "publishedAt": "2025-10-08T07:00:50Z",
+            "channelTitle": "Developers Digest",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              7
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 3705,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
         }
       ],
       "fallbackSuggestions": []
@@ -11118,11 +12185,11 @@
         "backups": [],
         "coverage": {
           "total": 8,
-          "matched": 7
+          "matched": 8
         },
         "searched": 4,
-        "checkedAt": "2026-12-22T15:55:07.604Z",
-        "rationale": "6 parts cover 7 of 8 outline points.",
+        "checkedAt": "2026-12-25T17:50:09.259Z",
+        "rationale": "7 parts cover 8 of 8 outline points.",
         "waterfall": "3fc2417b325379f97febbd6344e234cd38d6bcdb5fc670d59a2f73ab12d76a08",
         "candidates": [
           {
@@ -11434,6 +12501,38 @@
             "languageConfirmed": true,
             "defaultAudioLanguage": "en-US"
           }
+        },
+        {
+          "orderIndex": 7,
+          "youtubeVideoId": "em-DP6XlSMI",
+          "title": "Business Requirement Document (BRD) Tutorial and EXAMPLE",
+          "durationSeconds": 899,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Business Requirement Document (BRD) Tutorial and EXAMPLE",
+            "covers": [
+              7
+            ],
+            "videoId": "em-DP6XlSMI",
+            "captions": true,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UC0MgfX0-FkINpUaKFUbGRnw",
+            "rationale": "Covers: Documenting business context for engineers.",
+            "thumbnail": "https://i.ytimg.com/vi/em-DP6XlSMI/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.015Z",
+            "description": "",
+            "publishedAt": "2023-03-29T16:19:06Z",
+            "channelTitle": "The Business Analysis Doctor - IIBA Certification",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 899,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
         }
       ],
       "fallbackSuggestions": []
@@ -11449,11 +12548,11 @@
         "backups": [],
         "coverage": {
           "total": 8,
-          "matched": 7
+          "matched": 8
         },
         "searched": 3,
-        "checkedAt": "2026-12-22T15:55:07.605Z",
-        "rationale": "6 parts cover 7 of 8 outline points.",
+        "checkedAt": "2026-12-25T17:50:09.261Z",
+        "rationale": "7 parts cover 8 of 8 outline points.",
         "waterfall": "9e611bc9d0a0bb72631719b734c3be4b35e5ebe8677925cf8017d1412ca0a8d8",
         "candidates": [
           {
@@ -11677,6 +12776,38 @@
         },
         {
           "orderIndex": 5,
+          "youtubeVideoId": "vuGuV3yYTm8",
+          "title": "SOC 2 vs ISO 27001 vs GDPR: Which One Do You Need?",
+          "durationSeconds": 820,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "SOC 2 vs ISO 27001 vs GDPR: Which One Do You Need?",
+            "covers": [
+              5
+            ],
+            "videoId": "vuGuV3yYTm8",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCBZV-vtTqGAWN4T5XQ62syA",
+            "rationale": "Covers: Security, compliance & data-handling requirements.",
+            "thumbnail": "https://i.ytimg.com/vi/vuGuV3yYTm8/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.015Z",
+            "description": "",
+            "publishedAt": "2026-10-08T15:00:09Z",
+            "channelTitle": "Sprinto",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 820,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-US"
+          }
+        },
+        {
+          "orderIndex": 6,
           "youtubeVideoId": "50y0N1vnH0Y",
           "title": "How to Create Architecture Diagrams with MCP: Claude, Draw.io & Excalidraw !",
           "durationSeconds": 527,
@@ -11720,7 +12851,7 @@
           }
         },
         {
-          "orderIndex": 6,
+          "orderIndex": 7,
           "youtubeVideoId": "4FXBdAb56eo",
           "title": "Requirements Estimation: How to Create a Business Analyst Timeline",
           "durationSeconds": 616,
@@ -11765,11 +12896,11 @@
         "backups": [],
         "coverage": {
           "total": 8,
-          "matched": 6
+          "matched": 8
         },
         "searched": 642,
-        "checkedAt": "2026-12-22T15:55:07.606Z",
-        "rationale": "6 parts cover 6 of 8 outline points.",
+        "checkedAt": "2026-12-25T17:50:09.263Z",
+        "rationale": "8 parts cover 8 of 8 outline points.",
         "waterfall": "77760e66f6ba6000e532f608c556c706a04bdfa8998a123ab4a46a0406121c87",
         "candidates": [],
         "reviewPass": "681c7f7b632f48988293e3c35b4d564eff92e8845643705424d455e21f7532c4"
@@ -11809,6 +12940,38 @@
         },
         {
           "orderIndex": 2,
+          "youtubeVideoId": "Bolzhwfg0kc",
+          "title": "The New AI SDLC: 6 Stages Every Engineer Must Know in 2027",
+          "durationSeconds": 1269,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "The New AI SDLC: 6 Stages Every Engineer Must Know in 2027",
+            "covers": [
+              1
+            ],
+            "videoId": "Bolzhwfg0kc",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCNU_lfiiWBdtULKOw6X0Dig",
+            "rationale": "Covers: Modern SDLC & solution proposal writing.",
+            "thumbnail": "https://i.ytimg.com/vi/Bolzhwfg0kc/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.014Z",
+            "description": "",
+            "publishedAt": "2026-12-19T09:53:52Z",
+            "channelTitle": "Krish Naik",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 1269,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 3,
           "youtubeVideoId": "UnCzxfqNwOM",
           "title": "Customer Feedback Loops & Figma Prototypes - From Startup Idea to Venture Launch",
           "durationSeconds": 3031,
@@ -11852,7 +13015,7 @@
           }
         },
         {
-          "orderIndex": 3,
+          "orderIndex": 4,
           "youtubeVideoId": "EZbIx94dMeU",
           "title": "How to Present a MIND-BLOWING Software Demo That Closes Sales",
           "durationSeconds": 649,
@@ -11884,7 +13047,7 @@
           }
         },
         {
-          "orderIndex": 4,
+          "orderIndex": 5,
           "youtubeVideoId": "FXebvCkO1b8",
           "title": "Professional Client Communication Strategies | Business English for Work",
           "durationSeconds": 1760,
@@ -11928,7 +13091,7 @@
           }
         },
         {
-          "orderIndex": 5,
+          "orderIndex": 6,
           "youtubeVideoId": "hV-tHjXcBqc",
           "title": "'Could You Just...' How to STOP Scope Creep",
           "durationSeconds": 423,
@@ -11960,7 +13123,7 @@
           }
         },
         {
-          "orderIndex": 6,
+          "orderIndex": 7,
           "youtubeVideoId": "xxARTGo_Oqg",
           "title": "How to Actually Deliver AI Projects (APIs, Hosting & Handover Explained)",
           "durationSeconds": 1310,
@@ -11990,6 +13153,38 @@
             "languageConfirmed": true,
             "defaultAudioLanguage": "en"
           }
+        },
+        {
+          "orderIndex": 8,
+          "youtubeVideoId": "pJc0l2DASpo",
+          "title": "Lesson 31 - Presenting Architecture",
+          "durationSeconds": 528,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Lesson 31 - Presenting Architecture",
+            "covers": [
+              7
+            ],
+            "videoId": "pJc0l2DASpo",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UC-Z7T0lAq_xECevIz8E5R5w",
+            "rationale": "Covers: Presentation & architecture defense skills.",
+            "thumbnail": "https://i.ytimg.com/vi/pJc0l2DASpo/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.015Z",
+            "description": "",
+            "publishedAt": "2018-08-16T15:40:23Z",
+            "channelTitle": "Software Architecture Monday",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 528,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
         }
       ],
       "fallbackSuggestions": []
@@ -12005,11 +13200,11 @@
         "backups": [],
         "coverage": {
           "total": 8,
-          "matched": 6
+          "matched": 8
         },
         "searched": 630,
-        "checkedAt": "2026-12-22T15:55:07.608Z",
-        "rationale": "6 parts cover 6 of 8 outline points.",
+        "checkedAt": "2026-12-25T17:50:09.266Z",
+        "rationale": "8 parts cover 8 of 8 outline points.",
         "waterfall": "6af9731288f250ecd24c048bf7d9e4d508a3d3152fed4c798c978bd54c272bf5",
         "candidates": [
           {
@@ -12327,6 +13522,50 @@
         },
         {
           "orderIndex": 4,
+          "youtubeVideoId": "X8ctOX2mEw4",
+          "title": "A Project Manager's Guide to Creating a Risk Register",
+          "durationSeconds": 635,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 35,
+            "title": "A Project Manager's Guide to Creating a Risk Register",
+            "covers": [
+              3
+            ],
+            "videoId": "X8ctOX2mEw4",
+            "captions": true,
+            "coverage": 0.125,
+            "evidence": {
+              "coverage": 5.625,
+              "duration": 9,
+              "language": 10,
+              "freshness": 5.986403057055458,
+              "credibility": 0,
+              "educational": 4
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCIBJXulalYQ0dYY5fB7LsfA",
+            "estimated": true,
+            "rationale": "Covers: Project planning, milestones & risk register.",
+            "thumbnail": "https://i.ytimg.com/vi/X8ctOX2mEw4/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.015Z",
+            "description": "",
+            "publishedAt": "2022-03-02T14:00:25Z",
+            "channelTitle": "Adriana Girdler",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              3
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 635,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 5,
           "youtubeVideoId": "QzA12C5NsjU",
           "title": "Claude.md | Claude Code — The Most Important File | CampusX",
           "durationSeconds": 2788,
@@ -12358,7 +13597,7 @@
           }
         },
         {
-          "orderIndex": 5,
+          "orderIndex": 6,
           "youtubeVideoId": "ow1we5PzK-o",
           "title": "The Multi-Agent Architecture That Actually Ships — Luke Alvoeiro, Factory",
           "durationSeconds": 1111,
@@ -12408,7 +13647,39 @@
           }
         },
         {
-          "orderIndex": 6,
+          "orderIndex": 7,
+          "youtubeVideoId": "J7X1iE3LEzs",
+          "title": "Understanding Deployment Environments: Dev, Test, Staging & Production Explained!",
+          "durationSeconds": 835,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Understanding Deployment Environments: Dev, Test, Staging & Production Explained!",
+            "covers": [
+              6
+            ],
+            "videoId": "J7X1iE3LEzs",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCPUBgWSsvuYwyRsGQ_Vt8lg",
+            "rationale": "Covers: Environment, secrets & deployment planning.",
+            "thumbnail": "https://i.ytimg.com/vi/J7X1iE3LEzs/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.014Z",
+            "description": "",
+            "publishedAt": "2025-01-26T00:00:12Z",
+            "channelTitle": "Super SQA | QA Automation",
+            "privacyStatus": "public",
+            "defaultLanguage": "en-US",
+            "durationSeconds": 835,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-US"
+          }
+        },
+        {
+          "orderIndex": 8,
           "youtubeVideoId": "23ILxUhJ9yM",
           "title": "Definition of Done: Stop Letting Projects Drag On Forever",
           "durationSeconds": 593,
@@ -12465,11 +13736,11 @@
         "backups": [],
         "coverage": {
           "total": 8,
-          "matched": 7
+          "matched": 8
         },
         "searched": 133,
-        "checkedAt": "2026-12-22T15:55:07.609Z",
-        "rationale": "6 parts cover 7 of 8 outline points.",
+        "checkedAt": "2026-12-25T17:50:09.267Z",
+        "rationale": "7 parts cover 8 of 8 outline points.",
         "waterfall": "e765353c30ee6b6b3b36fb970f24d09e5a8291dfe5e6ac3ee260668b140e7c9e",
         "candidates": [
           {
@@ -12752,6 +14023,38 @@
             "languageConfirmed": true,
             "defaultAudioLanguage": "en-IN"
           }
+        },
+        {
+          "orderIndex": 7,
+          "youtubeVideoId": "wQyW9uxaz5o",
+          "title": "What is Iterative and Incremental development?",
+          "durationSeconds": 442,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "What is Iterative and Incremental development?",
+            "covers": [
+              7
+            ],
+            "videoId": "wQyW9uxaz5o",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCmWxXicbngdZAk0X2j8ZU9Q",
+            "rationale": "Covers: Iterative delivery with verification evidence.",
+            "thumbnail": "https://i.ytimg.com/vi/wQyW9uxaz5o/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.015Z",
+            "description": "",
+            "publishedAt": "2023-04-05T07:52:08Z",
+            "channelTitle": "Software Testing 101",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 442,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
         }
       ],
       "fallbackSuggestions": []
@@ -12767,11 +14070,11 @@
         "backups": [],
         "coverage": {
           "total": 8,
-          "matched": 6
+          "matched": 8
         },
         "searched": 649,
-        "checkedAt": "2026-12-22T15:55:07.610Z",
-        "rationale": "6 parts cover 6 of 8 outline points.",
+        "checkedAt": "2026-12-25T17:50:09.270Z",
+        "rationale": "8 parts cover 8 of 8 outline points.",
         "waterfall": "2bce59fc67760c7ed745dd5a2f9f4a3016b2dfd9a482ea474a60c817e3dac933",
         "candidates": [
           {
@@ -13064,6 +14367,50 @@
         },
         {
           "orderIndex": 3,
+          "youtubeVideoId": "XhFVtuNDAoM",
+          "title": "Quality Assurance in Agile Software",
+          "durationSeconds": 1062,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 34,
+            "title": "Quality Assurance in Agile Software",
+            "covers": [
+              2
+            ],
+            "videoId": "XhFVtuNDAoM",
+            "captions": false,
+            "coverage": 0.125,
+            "evidence": {
+              "coverage": 5.625,
+              "duration": 12,
+              "language": 10,
+              "freshness": 5.9868779821395375,
+              "credibility": 0,
+              "educational": 0
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCCfqyGl3nq_V0bo64CjZh8g",
+            "estimated": true,
+            "rationale": "Covers: Quality assurance & engineering ownership.",
+            "thumbnail": "https://i.ytimg.com/vi/XhFVtuNDAoM/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.015Z",
+            "description": "",
+            "publishedAt": "2022-03-02T19:00:10Z",
+            "channelTitle": "Modern Software Engineering",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              2
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 1062,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-GB"
+          }
+        },
+        {
+          "orderIndex": 4,
           "youtubeVideoId": "nu0ikcFXK6g",
           "title": "The Production Readiness Review | AI Engineering Lecture 96",
           "durationSeconds": 516,
@@ -13095,7 +14442,7 @@
           }
         },
         {
-          "orderIndex": 4,
+          "orderIndex": 5,
           "youtubeVideoId": "sRf1noFtwnQ",
           "title": "Logging, Monitoring, Observability and Production Debugging",
           "durationSeconds": 2101,
@@ -13140,7 +14487,7 @@
           }
         },
         {
-          "orderIndex": 5,
+          "orderIndex": 6,
           "youtubeVideoId": "GefpkF3K428",
           "title": "🛡️ Database Backup and Recovery: A Beginner's Guide to Data Protection",
           "durationSeconds": 418,
@@ -13172,7 +14519,7 @@
           }
         },
         {
-          "orderIndex": 6,
+          "orderIndex": 7,
           "youtubeVideoId": "SceI9z7Pfcc",
           "title": "Chapter 11: Handover & Platformization | The Forward Deployed Engineer Operating System",
           "durationSeconds": 2042,
@@ -13211,6 +14558,38 @@
             ],
             "defaultLanguage": "en-US",
             "durationSeconds": 2042,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-US"
+          }
+        },
+        {
+          "orderIndex": 8,
+          "youtubeVideoId": "Y_D114Tr5nI",
+          "title": "Crack the Project Retro / Technical Deep Dive Interview at OpenAI & Anthropic",
+          "durationSeconds": 2273,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Crack the Project Retro / Technical Deep Dive Interview at OpenAI & Anthropic",
+            "covers": [
+              7
+            ],
+            "videoId": "Y_D114Tr5nI",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UC42_kehN0g5CBot5tlFDmxg",
+            "rationale": "Covers: Final demo, architecture defense & next steps.",
+            "thumbnail": "https://i.ytimg.com/vi/Y_D114Tr5nI/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.015Z",
+            "description": "",
+            "publishedAt": "2026-04-23T22:35:09Z",
+            "channelTitle": "ShowOffer - Tech Interview Coaching Platform",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 2273,
             "languageConfirmed": true,
             "defaultAudioLanguage": "en-US"
           }

@@ -12,11 +12,11 @@
         "backups": [],
         "coverage": {
           "total": 7,
-          "matched": 6
+          "matched": 7
         },
         "searched": 501,
-        "checkedAt": "2026-12-22T15:55:04.468Z",
-        "rationale": "6 parts cover 6 of 7 outline points.",
+        "checkedAt": "2026-12-25T17:50:09.170Z",
+        "rationale": "7 parts cover 7 of 7 outline points.",
         "waterfall": "65ebb004b09ce79ce342cdf675541ae45693ac1250ea9a7317382bd2fbbeaa71",
         "candidates": [
           {
@@ -449,6 +449,38 @@
             "languageConfirmed": true,
             "defaultAudioLanguage": "en-US"
           }
+        },
+        {
+          "orderIndex": 7,
+          "youtubeVideoId": "Lg_AM9a-qpA",
+          "title": "How to Build a SECURE Malware Analysis Lab (FlareVM + VMware Pro)",
+          "durationSeconds": 2083,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "How to Build a SECURE Malware Analysis Lab (FlareVM + VMware Pro)",
+            "covers": [
+              6
+            ],
+            "videoId": "Lg_AM9a-qpA",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UC7RUTWLRR1_-GPQRfQ3Qj2w",
+            "rationale": "Covers: Security lab safety and isolation principles.",
+            "thumbnail": "https://i.ytimg.com/vi/Lg_AM9a-qpA/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.014Z",
+            "description": "",
+            "publishedAt": "2024-10-12T14:00:30Z",
+            "channelTitle": "Cyber Studies",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 2083,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
         }
       ],
       "fallbackSuggestions": []
@@ -464,11 +496,11 @@
         "backups": [],
         "coverage": {
           "total": 7,
-          "matched": 6
+          "matched": 7
         },
         "searched": 453,
-        "checkedAt": "2026-12-22T15:55:04.471Z",
-        "rationale": "6 parts cover 6 of 7 outline points.",
+        "checkedAt": "2026-12-25T17:50:09.172Z",
+        "rationale": "7 parts cover 7 of 7 outline points.",
         "waterfall": "c65cdc91ab9762dedf7b1fa207c67f8d2736a9970dcfc5bb80ca04693e48aa20",
         "candidates": [
           {
@@ -861,6 +893,38 @@
             "durationSeconds": 1115,
             "languageConfirmed": true,
             "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 7,
+          "youtubeVideoId": "Mf_dHyDXXBo",
+          "title": "Ethical Hacking Laws: Authorization, Scope & Rules of Engagement Explained",
+          "durationSeconds": 613,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Ethical Hacking Laws: Authorization, Scope & Rules of Engagement Explained",
+            "covers": [
+              6
+            ],
+            "videoId": "Mf_dHyDXXBo",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UC4qfBTnhw6i-lXsR2-SPH5w",
+            "rationale": "Covers: Ethical guardrails for offensive tooling.",
+            "thumbnail": "https://i.ytimg.com/vi/Mf_dHyDXXBo/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.014Z",
+            "description": "",
+            "publishedAt": "2026-10-15T05:00:13Z",
+            "channelTitle": "Joshua Moses | Cybertrace Foundation",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 613,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-US"
           }
         }
       ],
@@ -3798,10 +3862,10 @@
         "status": "selected",
         "coverage": {
           "total": 7,
-          "matched": 6
+          "matched": 7
         },
-        "checkedAt": "2026-12-22T15:55:04.485Z",
-        "rationale": "6 parts cover 6 of 7 outline points.",
+        "checkedAt": "2026-12-25T17:50:09.175Z",
+        "rationale": "7 parts cover 7 of 7 outline points.",
         "reference": "https://cs50.harvard.edu/python/weeks/0/"
       },
       "videos": [
@@ -4037,6 +4101,50 @@
             "languageConfirmed": true,
             "defaultAudioLanguage": "en"
           }
+        },
+        {
+          "orderIndex": 7,
+          "youtubeVideoId": "w5Q_e4Nrw9c",
+          "title": "Create Professional Python Programs Using Argparse",
+          "durationSeconds": 1968,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 34,
+            "title": "Create Professional Python Programs Using Argparse",
+            "covers": [
+              6
+            ],
+            "videoId": "w5Q_e4Nrw9c",
+            "captions": false,
+            "coverage": 0.14285714285714285,
+            "evidence": {
+              "coverage": 6.428571428571428,
+              "duration": 12,
+              "language": 10,
+              "freshness": 6.038818378298729,
+              "credibility": 0,
+              "educational": 0
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCFFLP0dKesrKWccYscdAr9A",
+            "estimated": true,
+            "rationale": "Covers: Writing readable, reusable security scripts.",
+            "thumbnail": "https://i.ytimg.com/vi/w5Q_e4Nrw9c/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.015Z",
+            "description": "",
+            "publishedAt": "2022-03-25T13:22:27Z",
+            "channelTitle": "theurbanpenguin",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              0
+            ],
+            "defaultLanguage": "en-GB",
+            "durationSeconds": 1968,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-GB"
+          }
         }
       ],
       "fallbackSuggestions": []
@@ -4135,11 +4243,11 @@
         ],
         "coverage": {
           "total": 7,
-          "matched": 6
+          "matched": 7
         },
         "searched": 480,
-        "checkedAt": "2026-12-22T15:55:04.487Z",
-        "rationale": "6 parts cover 6 of 7 outline points.",
+        "checkedAt": "2026-12-25T17:50:09.177Z",
+        "rationale": "7 parts cover 7 of 7 outline points.",
         "waterfall": "1a2d4072b9d499c6a8ba8a1964fd24f3655ded9d94b70489c386c33daeddcf1c",
         "candidates": [
           {
@@ -4528,6 +4636,38 @@
         },
         {
           "orderIndex": 6,
+          "youtubeVideoId": "IUNbM1n9Lqg",
+          "title": "NMap 101: Timing Options Part 1, Haktip 100",
+          "durationSeconds": 418,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "NMap 101: Timing Options Part 1, Haktip 100",
+            "covers": [
+              5
+            ],
+            "videoId": "IUNbM1n9Lqg",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UC3s0BtrBJpwNDaflRSoiieQ",
+            "rationale": "Covers: Rate limiting, logging and safe scanning.",
+            "thumbnail": "https://i.ytimg.com/vi/IUNbM1n9Lqg/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.014Z",
+            "description": "",
+            "publishedAt": "2014-05-30T16:00:06Z",
+            "channelTitle": "Hak5",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 418,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-US"
+          }
+        },
+        {
+          "orderIndex": 7,
           "youtubeVideoId": "3IAu6-pgw7I",
           "title": "Creating command line utility in python | Python Tutorial - Day #85",
           "durationSeconds": 1112,
@@ -4572,11 +4712,11 @@
         "backups": [],
         "coverage": {
           "total": 7,
-          "matched": 6
+          "matched": 7
         },
         "searched": 467,
-        "checkedAt": "2026-12-22T15:55:04.488Z",
-        "rationale": "6 parts cover 6 of 7 outline points.",
+        "checkedAt": "2026-12-25T17:50:09.178Z",
+        "rationale": "7 parts cover 7 of 7 outline points.",
         "waterfall": "0e9a9984aee5fc315699e7fe43cb0430920ba4db11de071e78637e8ad3ab115a",
         "candidates": [
           {
@@ -4989,6 +5129,50 @@
         },
         {
           "orderIndex": 6,
+          "youtubeVideoId": "T3ffMxyM8kg",
+          "title": "Shell Scripting 101: Handling errors",
+          "durationSeconds": 704,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 29,
+            "title": "Shell Scripting 101: Handling errors",
+            "covers": [
+              5
+            ],
+            "videoId": "T3ffMxyM8kg",
+            "captions": false,
+            "coverage": 0.14285714285714285,
+            "evidence": {
+              "coverage": 6.428571428571428,
+              "duration": 9,
+              "language": 10,
+              "freshness": 3.4654877858793656,
+              "credibility": 0,
+              "educational": 0
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCxIk9S7AovyiYVmeBw2a1gQ",
+            "estimated": true,
+            "rationale": "Covers: Script error handling and safe quoting.",
+            "thumbnail": "https://i.ytimg.com/vi/T3ffMxyM8kg/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.014Z",
+            "description": "",
+            "publishedAt": "2019-02-21T15:59:42Z",
+            "channelTitle": "Networking with Rich",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              5
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 704,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 7,
           "youtubeVideoId": "6K8drcW68YQ",
           "title": "Parse Security Logs with Python | Extract IoCs & Detect Suspicious Activity | Hands-On",
           "durationSeconds": 1191,
@@ -5033,11 +5217,11 @@
         "backups": [],
         "coverage": {
           "total": 7,
-          "matched": 6
+          "matched": 7
         },
         "searched": 473,
-        "checkedAt": "2026-12-22T15:55:04.490Z",
-        "rationale": "6 parts cover 6 of 7 outline points.",
+        "checkedAt": "2026-12-25T17:50:09.179Z",
+        "rationale": "7 parts cover 7 of 7 outline points.",
         "waterfall": "a25e0ce7426e993261ccbf1f525726f09273b6cb40e4b05a648ba013c99344aa",
         "candidates": [
           {
@@ -5446,6 +5630,38 @@
             "durationSeconds": 2702,
             "languageConfirmed": true,
             "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 7,
+          "youtubeVideoId": "5FRL0HnZ5Q8",
+          "title": "Create new user with read only access",
+          "durationSeconds": 493,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Create new user with read only access",
+            "covers": [
+              6
+            ],
+            "videoId": "5FRL0HnZ5Q8",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCpNoZoCZVXHO2v_pHhg-M1g",
+            "rationale": "Covers: Read-only investigation safety practices.",
+            "thumbnail": "https://i.ytimg.com/vi/5FRL0HnZ5Q8/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.014Z",
+            "description": "",
+            "publishedAt": "2023-01-11T18:30:05Z",
+            "channelTitle": "Raptor Analytics",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 493,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-IN"
           }
         }
       ],
@@ -6025,11 +6241,11 @@
         "backups": [],
         "coverage": {
           "total": 7,
-          "matched": 6
+          "matched": 7
         },
         "searched": 119,
-        "checkedAt": "2026-12-22T15:55:04.496Z",
-        "rationale": "6 parts cover 6 of 7 outline points.",
+        "checkedAt": "2026-12-25T17:50:09.181Z",
+        "rationale": "7 parts cover 7 of 7 outline points.",
         "waterfall": "3fa67b59f67ac5f7954fea36117d33c8fd8923106ed1d26fd4bfb7dae5dab27a",
         "candidates": [
           {
@@ -6331,6 +6547,38 @@
             "durationSeconds": 436,
             "languageConfirmed": true,
             "defaultAudioLanguage": "hi"
+          }
+        },
+        {
+          "orderIndex": 7,
+          "youtubeVideoId": "kHOEKmWH9js",
+          "title": "What Are ROE Rules Of Engagement In Pentesting? Watch Today!!",
+          "durationSeconds": 706,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "What Are ROE Rules Of Engagement In Pentesting? Watch Today!!",
+            "covers": [
+              6
+            ],
+            "videoId": "kHOEKmWH9js",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCYuizWN2ac4L7CZ-WWHZQKw",
+            "rationale": "Covers: Documenting scope, timing and evidence.",
+            "thumbnail": "https://i.ytimg.com/vi/kHOEKmWH9js/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.015Z",
+            "description": "",
+            "publishedAt": "2024-03-22T14:00:06Z",
+            "channelTitle": "InfoSec Pat",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 706,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-US"
           }
         }
       ],
@@ -6745,11 +6993,11 @@
         "backups": [],
         "coverage": {
           "total": 7,
-          "matched": 6
+          "matched": 7
         },
         "searched": 93,
-        "checkedAt": "2026-12-22T15:55:04.498Z",
-        "rationale": "6 parts cover 6 of 7 outline points.",
+        "checkedAt": "2026-12-25T17:50:09.182Z",
+        "rationale": "7 parts cover 7 of 7 outline points.",
         "waterfall": "8c536e4e92bfa5688f95ee4d78760a2b9aa834d2fc743295d260b9b49dc9d8ab",
         "candidates": [
           {
@@ -7124,6 +7372,50 @@
         },
         {
           "orderIndex": 6,
+          "youtubeVideoId": "BDsRy9EzBVg",
+          "title": "Fingerprint Web Apps & Servers for Better Recon [Tutorial]",
+          "durationSeconds": 819,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 41,
+            "title": "Fingerprint Web Apps & Servers for Better Recon [Tutorial]",
+            "covers": [
+              5
+            ],
+            "videoId": "BDsRy9EzBVg",
+            "captions": false,
+            "coverage": 0.14285714285714285,
+            "evidence": {
+              "coverage": 6.428571428571428,
+              "duration": 9,
+              "language": 10,
+              "freshness": 5.30500650181467,
+              "credibility": 0,
+              "educational": 10
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCgTNupxATBfWmfehv21ym-g",
+            "estimated": true,
+            "rationale": "Covers: Web server and framework attack surface.",
+            "thumbnail": "https://i.ytimg.com/vi/BDsRy9EzBVg/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.014Z",
+            "description": "",
+            "publishedAt": "2021-05-07T22:15:37Z",
+            "channelTitle": "Null Byte",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              5
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 819,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 7,
           "youtubeVideoId": "mWFdupc9fd8",
           "title": "Burp Suite #3 How Burp Suite Proxy Works? MITM Attack?",
           "durationSeconds": 965,
@@ -7303,11 +7595,11 @@
         ],
         "coverage": {
           "total": 7,
-          "matched": 6
+          "matched": 7
         },
         "searched": 473,
-        "checkedAt": "2026-12-22T15:55:04.500Z",
-        "rationale": "6 parts cover 6 of 7 outline points.",
+        "checkedAt": "2026-12-25T17:50:09.184Z",
+        "rationale": "7 parts cover 7 of 7 outline points.",
         "waterfall": "fae20993f5b79758c15c08d63bddc78eae5cd10a65d7e0d93709cb776cb1c7ba",
         "candidates": [
           {
@@ -7686,6 +7978,50 @@
         },
         {
           "orderIndex": 5,
+          "youtubeVideoId": "Cqlgcjt6vgI",
+          "title": "Complete Logger++ burp suite Extension Guide | logger++ filter",
+          "durationSeconds": 1571,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 34,
+            "title": "Complete Logger++ burp suite Extension Guide | logger++ filter",
+            "covers": [
+              4
+            ],
+            "videoId": "Cqlgcjt6vgI",
+            "captions": false,
+            "coverage": 0.14285714285714285,
+            "evidence": {
+              "coverage": 6.428571428571428,
+              "duration": 12,
+              "language": 10,
+              "freshness": 5.589265496953719,
+              "credibility": 0,
+              "educational": 0
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCAR_Q3NELYO4hAJRzwqXtnQ",
+            "estimated": true,
+            "rationale": "Covers: Safe evidence capture during testing.",
+            "thumbnail": "https://i.ytimg.com/vi/Cqlgcjt6vgI/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.014Z",
+            "description": "",
+            "publishedAt": "2021-09-09T12:26:15Z",
+            "channelTitle": "CyberWorldSec",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              0
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 1571,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 6,
           "youtubeVideoId": "67cuz8aOvjk",
           "title": "Security Misconfigurations & How to Fix Them: OWASP Top 10 A05 Explained with Examples",
           "durationSeconds": 703,
@@ -7729,7 +8065,7 @@
           }
         },
         {
-          "orderIndex": 6,
+          "orderIndex": 7,
           "youtubeVideoId": "oBtJ7bryKII",
           "title": "How To Write A Pentest Report That Gets Your Findings Fixed",
           "durationSeconds": 1230,
@@ -7786,11 +8122,11 @@
         "backups": [],
         "coverage": {
           "total": 7,
-          "matched": 6
+          "matched": 7
         },
         "searched": 91,
-        "checkedAt": "2026-12-22T15:55:04.501Z",
-        "rationale": "6 parts cover 6 of 7 outline points.",
+        "checkedAt": "2026-12-25T17:50:09.186Z",
+        "rationale": "7 parts cover 7 of 7 outline points.",
         "waterfall": "88ff993116015fe19750474d13658c506c7651a3ae336b14387be4b8866c6193",
         "candidates": [
           {
@@ -8009,6 +8345,38 @@
         },
         {
           "orderIndex": 5,
+          "youtubeVideoId": "AXhwKhPam3Y",
+          "title": "SQL injection for Bug Bounty | POC | Report",
+          "durationSeconds": 637,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "SQL injection for Bug Bounty | POC | Report",
+            "covers": [
+              4
+            ],
+            "videoId": "AXhwKhPam3Y",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCAndnmvdiphDqLLDrGnBuhA",
+            "rationale": "Covers: Impact assessment and evidence capture.",
+            "thumbnail": "https://i.ytimg.com/vi/AXhwKhPam3Y/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.014Z",
+            "description": "",
+            "publishedAt": "2023-02-05T11:30:05Z",
+            "channelTitle": "Ryan John",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 637,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 6,
           "youtubeVideoId": "G3mfy1NFbrE",
           "title": "Secure Python Code to Prevent SQL Injection",
           "durationSeconds": 557,
@@ -8040,7 +8408,7 @@
           }
         },
         {
-          "orderIndex": 6,
+          "orderIndex": 7,
           "youtubeVideoId": "u1T6maebDIc",
           "title": "Exploiting and Detecting SQLi - SYO-701 | CompTIA Security+ SQL Injection Tutorial",
           "durationSeconds": 2121,
@@ -8098,11 +8466,11 @@
         "backups": [],
         "coverage": {
           "total": 7,
-          "matched": 6
+          "matched": 7
         },
         "searched": 90,
-        "checkedAt": "2026-12-22T15:55:04.502Z",
-        "rationale": "4 parts cover 6 of 7 outline points.",
+        "checkedAt": "2026-12-25T17:50:09.187Z",
+        "rationale": "5 parts cover 7 of 7 outline points.",
         "waterfall": "7a185e36d09a5e1590206a527ca0544ac848bc4529dbfe61867336b9b423abdb",
         "candidates": [
           {
@@ -8317,6 +8685,38 @@
             "durationSeconds": 1141,
             "languageConfirmed": true,
             "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 5,
+          "youtubeVideoId": "BafY_znH50M",
+          "title": "Vulnerability Remediation (Verify Fixes & Close Findings)",
+          "durationSeconds": 986,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Vulnerability Remediation (Verify Fixes & Close Findings)",
+            "covers": [
+              6
+            ],
+            "videoId": "BafY_znH50M",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCB9_utoq3uGpdG_HZtkFkkA",
+            "rationale": "Covers: Patch verification and regression tests.",
+            "thumbnail": "https://i.ytimg.com/vi/BafY_znH50M/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.014Z",
+            "description": "",
+            "publishedAt": "2026-12-21T14:30:05Z",
+            "channelTitle": "Learn Facet",
+            "privacyStatus": "public",
+            "defaultLanguage": "en-US",
+            "durationSeconds": 986,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-US"
           }
         }
       ],
@@ -8659,11 +9059,11 @@
         ],
         "coverage": {
           "total": 7,
-          "matched": 6
+          "matched": 7
         },
         "searched": 450,
-        "checkedAt": "2026-12-22T15:55:04.505Z",
-        "rationale": "6 parts cover 6 of 7 outline points.",
+        "checkedAt": "2026-12-25T17:50:09.188Z",
+        "rationale": "7 parts cover 7 of 7 outline points.",
         "waterfall": "7030d327ea76b840da54b36029115e141717c441b23992b4e34526fc343ba40f",
         "candidates": [
           {
@@ -8834,6 +9234,38 @@
       "videos": [
         {
           "orderIndex": 1,
+          "youtubeVideoId": "SkUcO4ML5U0",
+          "title": "Using source maps in DevTools #DevToolsTips",
+          "durationSeconds": 419,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Using source maps in DevTools #DevToolsTips",
+            "covers": [
+              0
+            ],
+            "videoId": "SkUcO4ML5U0",
+            "captions": true,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCnUYZLuoy1rq1aVMwx4aTzw",
+            "rationale": "Covers: Reading minified and bundled JavaScript.",
+            "thumbnail": "https://i.ytimg.com/vi/SkUcO4ML5U0/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.014Z",
+            "description": "",
+            "publishedAt": "2023-04-27T17:54:03Z",
+            "channelTitle": "Chrome for Developers",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 419,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-US"
+          }
+        },
+        {
+          "orderIndex": 2,
           "youtubeVideoId": "cdXObRuRLU8",
           "title": "Class 81 | JavaScript for Hacking |Browser Sources and Network | Part 01",
           "durationSeconds": 1764,
@@ -8879,7 +9311,7 @@
           }
         },
         {
-          "orderIndex": 2,
+          "orderIndex": 3,
           "youtubeVideoId": "K1VodcxayD0",
           "title": "Finding Secrets with JavaScript Console with BB King",
           "durationSeconds": 4310,
@@ -8911,7 +9343,7 @@
           }
         },
         {
-          "orderIndex": 3,
+          "orderIndex": 4,
           "youtubeVideoId": "Khpn2fsbtZU",
           "title": "Business Logic Vulnerabilities - Lab #1 Excessive trust in client-side controls | Long Version",
           "durationSeconds": 1568,
@@ -8961,7 +9393,7 @@
           }
         },
         {
-          "orderIndex": 4,
+          "orderIndex": 5,
           "youtubeVideoId": "GYkaOm3muBs",
           "title": "Class 77 | JavaScript for Hacking | Cookie, LocalStorage, SessionStorage | Part 01",
           "durationSeconds": 2135,
@@ -9006,7 +9438,7 @@
           }
         },
         {
-          "orderIndex": 5,
+          "orderIndex": 6,
           "youtubeVideoId": "XSgNXcJUr2Y",
           "title": "How Does Prototype Pollution Actually Work?",
           "durationSeconds": 760,
@@ -9038,7 +9470,7 @@
           }
         },
         {
-          "orderIndex": 6,
+          "orderIndex": 7,
           "youtubeVideoId": "tmGiEG8a2Io",
           "title": "5 Security Layers Every Frontend Dev Needs",
           "durationSeconds": 547,
@@ -9207,11 +9639,11 @@
         ],
         "coverage": {
           "total": 7,
-          "matched": 6
+          "matched": 7
         },
         "searched": 457,
-        "checkedAt": "2026-12-22T15:55:04.507Z",
-        "rationale": "6 parts cover 6 of 7 outline points.",
+        "checkedAt": "2026-12-25T17:50:09.189Z",
+        "rationale": "7 parts cover 7 of 7 outline points.",
         "waterfall": "874286a20e11c03f262fc265796fb6e646eb412d8dfc76f1408a447d021c53b9",
         "candidates": [
           {
@@ -9635,6 +10067,50 @@
             "durationSeconds": 1072,
             "languageConfirmed": true,
             "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 7,
+          "youtubeVideoId": "3K1-a7dnA60",
+          "title": "Burp Suite tutorial: IDOR vulnerability automation using Autorize and AutoRepeater (bug bounty)",
+          "durationSeconds": 695,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 39,
+            "title": "Burp Suite tutorial: IDOR vulnerability automation using Autorize and AutoRepeater (bug bounty)",
+            "covers": [
+              6
+            ],
+            "videoId": "3K1-a7dnA60",
+            "captions": false,
+            "coverage": 0.14285714285714285,
+            "evidence": {
+              "coverage": 6.428571428571428,
+              "duration": 9,
+              "language": 10,
+              "freshness": 3.7567838600685732,
+              "credibility": 0,
+              "educational": 10
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCQN2DsjnYH60SFBIA6IkNwg",
+            "estimated": true,
+            "rationale": "Covers: Access control test matrices.",
+            "thumbnail": "https://i.ytimg.com/vi/3K1-a7dnA60/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.014Z",
+            "description": "",
+            "publishedAt": "2019-06-29T08:11:48Z",
+            "channelTitle": "STÖK",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              1
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 695,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-US"
           }
         }
       ],
@@ -10139,11 +10615,11 @@
         ],
         "coverage": {
           "total": 7,
-          "matched": 6
+          "matched": 7
         },
         "searched": 485,
-        "checkedAt": "2026-12-22T15:55:04.511Z",
-        "rationale": "6 parts cover 6 of 7 outline points.",
+        "checkedAt": "2026-12-25T17:50:09.191Z",
+        "rationale": "7 parts cover 7 of 7 outline points.",
         "waterfall": "9661d3a8d3e592ca6dd8d52ad8075d669ed67352fd357610e88e8b5c578f5158",
         "candidates": [
           {
@@ -10545,6 +11021,38 @@
             "languageConfirmed": true,
             "defaultAudioLanguage": "en"
           }
+        },
+        {
+          "orderIndex": 7,
+          "youtubeVideoId": "UgjNOqfsGiQ",
+          "title": "Adding API Security Constraints Using OpenAPI",
+          "durationSeconds": 1497,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Adding API Security Constraints Using OpenAPI",
+            "covers": [
+              6
+            ],
+            "videoId": "UgjNOqfsGiQ",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCU-S0JPd2cXjUmW-hPZdzqA",
+            "rationale": "Covers: API gateway, schema validation and monitoring.",
+            "thumbnail": "https://i.ytimg.com/vi/UgjNOqfsGiQ/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.015Z",
+            "description": "",
+            "publishedAt": "2020-10-23T04:15:10Z",
+            "channelTitle": "Cloud-Native Development",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 1497,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-US"
+          }
         }
       ],
       "fallbackSuggestions": []
@@ -10560,11 +11068,11 @@
         "backups": [],
         "coverage": {
           "total": 7,
-          "matched": 6
+          "matched": 7
         },
         "searched": 483,
-        "checkedAt": "2026-12-22T15:55:04.521Z",
-        "rationale": "5 parts cover 6 of 7 outline points.",
+        "checkedAt": "2026-12-25T17:50:09.192Z",
+        "rationale": "6 parts cover 7 of 7 outline points.",
         "waterfall": "3e06392066ae38cc6a7e4f0bf00cc52b4237e8a27e3e29e598412373c1d8eac5",
         "candidates": [
           {
@@ -10964,6 +11472,38 @@
             "languageConfirmed": true,
             "defaultAudioLanguage": "en"
           }
+        },
+        {
+          "orderIndex": 6,
+          "youtubeVideoId": "FCYaSv_KziQ",
+          "title": "Vulnerability Management: What to Fix First and How to Prove It's Fixed",
+          "durationSeconds": 638,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Vulnerability Management: What to Fix First and How to Prove It's Fixed",
+            "covers": [
+              6
+            ],
+            "videoId": "FCYaSv_KziQ",
+            "captions": true,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCc6u-mLdHRuLUvtRwuBqM8Q",
+            "rationale": "Covers: Writing remediation acceptance criteria.",
+            "thumbnail": "https://i.ytimg.com/vi/FCYaSv_KziQ/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.014Z",
+            "description": "",
+            "publishedAt": "2026-11-23T12:20:27Z",
+            "channelTitle": "Fortivance Academy",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 638,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
         }
       ],
       "fallbackSuggestions": []
@@ -10979,11 +11519,11 @@
         "backups": [],
         "coverage": {
           "total": 7,
-          "matched": 6
+          "matched": 7
         },
         "searched": 9,
-        "checkedAt": "2026-12-22T15:55:04.522Z",
-        "rationale": "6 parts cover 6 of 7 outline points.",
+        "checkedAt": "2026-12-25T17:50:09.193Z",
+        "rationale": "7 parts cover 7 of 7 outline points.",
         "waterfall": "61be63a0747d1d51a148ae4b1de046ecd6d28a5677a54bf0f850b496718d6e27",
         "candidates": [
           {
@@ -11301,6 +11841,38 @@
         },
         {
           "orderIndex": 6,
+          "youtubeVideoId": "F6aWVPsXT9w",
+          "title": "Understanding Scope, Ethics and Code of Conduct (CoC)",
+          "durationSeconds": 851,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Understanding Scope, Ethics and Code of Conduct (CoC)",
+            "covers": [
+              5
+            ],
+            "videoId": "F6aWVPsXT9w",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCcBgAEHAW0ESGwfoLJYg_Tg",
+            "rationale": "Covers: Responsible testing limits and rate control.",
+            "thumbnail": "https://i.ytimg.com/vi/F6aWVPsXT9w/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.014Z",
+            "description": "",
+            "publishedAt": "2024-02-29T15:40:00Z",
+            "channelTitle": "Intigriti",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 851,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 7,
           "youtubeVideoId": "WqP2WTmWGnE",
           "title": "Stop Submitting Duplicate Bug Reports in 2025 (Bug Bounty) 🎯",
           "durationSeconds": 474,
@@ -11345,11 +11917,11 @@
         "backups": [],
         "coverage": {
           "total": 7,
-          "matched": 5
+          "matched": 7
         },
         "searched": 8,
-        "checkedAt": "2026-12-22T15:55:04.523Z",
-        "rationale": "5 parts cover 5 of 7 outline points.",
+        "checkedAt": "2026-12-25T17:50:09.196Z",
+        "rationale": "7 parts cover 7 of 7 outline points.",
         "waterfall": "f39ef22783918d769e4ce832484d6e2ab414b60550b42d7776bcb1eb8ec409c9",
         "candidates": [
           {
@@ -11526,6 +12098,38 @@
         },
         {
           "orderIndex": 4,
+          "youtubeVideoId": "k4au1knpNvA",
+          "title": "How to Redact a Screenshot 🖍️ We Tested Marker, Blur and Pixelate",
+          "durationSeconds": 514,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "How to Redact a Screenshot 🖍️ We Tested Marker, Blur and Pixelate",
+            "covers": [
+              3
+            ],
+            "videoId": "k4au1knpNvA",
+            "captions": true,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCTDzGCkAXzWq7Wi_W3Upx9g",
+            "rationale": "Covers: Evidence redaction and responsible handling.",
+            "thumbnail": "https://i.ytimg.com/vi/k4au1knpNvA/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.015Z",
+            "description": "",
+            "publishedAt": "2026-12-21T14:36:34Z",
+            "channelTitle": "Meikuio",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 514,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 5,
           "youtubeVideoId": "4NZF6Aw9VKk",
           "title": "The Bug Bounty Report Lifecycle: Team, Bounties, Report Anatomy, Triage | Bug Bounty Program Ep 25",
           "durationSeconds": 528,
@@ -11570,7 +12174,39 @@
           }
         },
         {
-          "orderIndex": 5,
+          "orderIndex": 6,
+          "youtubeVideoId": "8a1yTN2kFNw",
+          "title": "Conduct a Penetration Test Like a Pro in 6 Phases  [Tutorial]",
+          "durationSeconds": 817,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Conduct a Penetration Test Like a Pro in 6 Phases  [Tutorial]",
+            "covers": [
+              5
+            ],
+            "videoId": "8a1yTN2kFNw",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCgTNupxATBfWmfehv21ym-g",
+            "rationale": "Covers: Checkpoint review of offensive skills.",
+            "thumbnail": "https://i.ytimg.com/vi/8a1yTN2kFNw/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.014Z",
+            "description": "",
+            "publishedAt": "2020-08-24T21:03:40Z",
+            "channelTitle": "Null Byte",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 817,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 7,
           "youtubeVideoId": "zMJGDOqxS2o",
           "title": "#NahamCon2022 - @Farah_Hawaa: What I learnt from a year of triaging bug bounty reports",
           "durationSeconds": 1094,
@@ -11627,11 +12263,11 @@
         "backups": [],
         "coverage": {
           "total": 7,
-          "matched": 6
+          "matched": 7
         },
         "searched": 451,
-        "checkedAt": "2026-12-22T15:55:04.524Z",
-        "rationale": "6 parts cover 6 of 7 outline points.",
+        "checkedAt": "2026-12-25T17:53:31.356Z",
+        "rationale": "7 parts cover 7 of 7 outline points.",
         "waterfall": "f50ebc296d01c44a5c955048f269968d3156bbfcf583834e7ad86e97e24396ce",
         "candidates": [
           {
@@ -12000,6 +12636,51 @@
         },
         {
           "orderIndex": 5,
+          "youtubeVideoId": "oUTq2hn7X2M",
+          "title": "CompTIA PenTest+ (PT0-003) Domain 5: Post-exploitation and Lateral Movement",
+          "durationSeconds": 416,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 48,
+            "title": "CompTIA PenTest+ (PT0-003) Domain 5: Post-exploitation and Lateral Movement",
+            "covers": [
+              4
+            ],
+            "videoId": "oUTq2hn7X2M",
+            "captions": false,
+            "coverage": 0.2857142857142857,
+            "evidence": {
+              "coverage": 12.857142857142856,
+              "duration": 9,
+              "language": 10,
+              "freshness": 9.985870641937284,
+              "credibility": 0,
+              "educational": 6
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCJXk9PS_6Zjwj8JzE7LtIVg",
+            "estimated": true,
+            "rationale": "Covers: Safe exploitation and cleanup.",
+            "thumbnail": "https://i.ytimg.com/vi/oUTq2hn7X2M/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:53:31.344Z",
+            "description": "",
+            "publishedAt": "2026-12-19T13:15:45Z",
+            "channelTitle": "Core Concept Learning",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              4,
+              6
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 416,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 6,
           "youtubeVideoId": "PSHzn1HDByk",
           "title": "How Do You Keep Digital Evidence Admissible in Court? | DFIR Interview (1/5)",
           "durationSeconds": 681,
@@ -12043,7 +12724,7 @@
           }
         },
         {
-          "orderIndex": 6,
+          "orderIndex": 7,
           "youtubeVideoId": "yz00N4adlSQ",
           "title": "Mastering Post Exploitation in Pentesting  A Deep Dive",
           "durationSeconds": 504,
@@ -12142,11 +12823,11 @@
         ],
         "coverage": {
           "total": 7,
-          "matched": 6
+          "matched": 7
         },
         "searched": 462,
-        "checkedAt": "2026-12-22T15:55:04.525Z",
-        "rationale": "5 parts cover 6 of 7 outline points.",
+        "checkedAt": "2026-12-25T17:50:09.197Z",
+        "rationale": "6 parts cover 7 of 7 outline points.",
         "waterfall": "eb56da93fdb87d508bfe9140514a258d0fd03a9260f069a06e608ca2b70f791a",
         "candidates": [
           {
@@ -12498,6 +13179,38 @@
         },
         {
           "orderIndex": 5,
+          "youtubeVideoId": "LudXWSi9tE0",
+          "title": "True vs False Positives in Vulnerability Scanning: Validate Findings | CompTIA CySA+ (CS0-004) 2.3",
+          "durationSeconds": 1009,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "True vs False Positives in Vulnerability Scanning: Validate Findings | CompTIA CySA+ (CS0-004) 2.3",
+            "covers": [
+              5
+            ],
+            "videoId": "LudXWSi9tE0",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UC2GUTkJK7cwjtEaz0yb6SGg",
+            "rationale": "Covers: Limitations and false-positive risks.",
+            "thumbnail": "https://i.ytimg.com/vi/LudXWSi9tE0/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.014Z",
+            "description": "",
+            "publishedAt": "2026-12-23T21:30:13Z",
+            "channelTitle": "Kandi Brian",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 1009,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 6,
           "youtubeVideoId": "mSLJ3BfN1J8",
           "title": "CompTIA PenTest+ EP.26 (PT0-003 2025) | Cleanup & Restoration | PenTest+ Exam Prep",
           "durationSeconds": 4354,
@@ -12549,11 +13262,11 @@
         "backups": [],
         "coverage": {
           "total": 7,
-          "matched": 6
+          "matched": 7
         },
         "searched": 455,
-        "checkedAt": "2026-12-22T15:55:04.526Z",
-        "rationale": "6 parts cover 6 of 7 outline points.",
+        "checkedAt": "2026-12-25T17:50:09.199Z",
+        "rationale": "7 parts cover 7 of 7 outline points.",
         "waterfall": "8d5cd5939a1e22e77f5433632ebd9e183374e8fe1596d4c288da5616b535f4c8",
         "candidates": [
           {
@@ -12916,6 +13629,50 @@
             "languageConfirmed": true,
             "defaultAudioLanguage": "en-GB"
           }
+        },
+        {
+          "orderIndex": 7,
+          "youtubeVideoId": "k8e96YxElKU",
+          "title": "What Is Credential Stuffing? How Hackers Break Into Your Accounts and How to Stop It",
+          "durationSeconds": 576,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 45,
+            "title": "What Is Credential Stuffing? How Hackers Break Into Your Accounts and How to Stop It",
+            "covers": [
+              6
+            ],
+            "videoId": "k8e96YxElKU",
+            "captions": true,
+            "coverage": 0.14285714285714285,
+            "evidence": {
+              "coverage": 6.428571428571428,
+              "duration": 9,
+              "language": 10,
+              "freshness": 9.62308621908827,
+              "credibility": 0,
+              "educational": 10
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UC2Bl6rQMIRUV1oRjN2vkYaw",
+            "estimated": true,
+            "rationale": "Covers: Reporting credential exposure impact.",
+            "thumbnail": "https://i.ytimg.com/vi/k8e96YxElKU/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.015Z",
+            "description": "",
+            "publishedAt": "2026-07-13T13:00:16Z",
+            "channelTitle": "FinCrime Agent",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              5
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 576,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
         }
       ],
       "fallbackSuggestions": []
@@ -13055,11 +13812,11 @@
         ],
         "coverage": {
           "total": 7,
-          "matched": 6
+          "matched": 7
         },
         "searched": 458,
-        "checkedAt": "2026-12-22T15:55:04.527Z",
-        "rationale": "4 parts cover 6 of 7 outline points.",
+        "checkedAt": "2026-12-25T17:50:09.200Z",
+        "rationale": "5 parts cover 7 of 7 outline points.",
         "waterfall": "6dcd9ecd2c3909b749b87a380852806f5539430c919c313c8340f49f4e0006a0",
         "candidates": [
           {
@@ -13444,6 +14201,38 @@
             "languageConfirmed": true,
             "defaultAudioLanguage": "hi"
           }
+        },
+        {
+          "orderIndex": 5,
+          "youtubeVideoId": "-mfKFI9Gi7w",
+          "title": "Part 19 CompTIA PenTest+ PT0-003 Certification Course 5.4 Explain cleanup and restoration activities",
+          "durationSeconds": 2802,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Part 19 CompTIA PenTest+ PT0-003 Certification Course 5.4 Explain cleanup and restoration activities",
+            "covers": [
+              6
+            ],
+            "videoId": "-mfKFI9Gi7w",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCQfbytC9FkC-OedpTrD2gMg",
+            "rationale": "Covers: Cleanup and audit evidence.",
+            "thumbnail": "https://i.ytimg.com/vi/-mfKFI9Gi7w/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.014Z",
+            "description": "",
+            "publishedAt": "2024-06-05T17:48:22Z",
+            "channelTitle": "SecureTechIn",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 2802,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
         }
       ],
       "fallbackSuggestions": []
@@ -13501,11 +14290,11 @@
         ],
         "coverage": {
           "total": 7,
-          "matched": 4
+          "matched": 7
         },
         "searched": 468,
-        "checkedAt": "2026-12-22T15:55:04.528Z",
-        "rationale": "4 parts cover 4 of 7 outline points.",
+        "checkedAt": "2026-12-25T17:50:09.202Z",
+        "rationale": "7 parts cover 7 of 7 outline points.",
         "waterfall": "9f66a47c643b2bccfffefe49d5e5b3506447a6ad53eff6c86538221bd4aa0657",
         "candidates": [
           {
@@ -13786,6 +14575,70 @@
         },
         {
           "orderIndex": 3,
+          "youtubeVideoId": "WxUr_oIT9aI",
+          "title": "How to Properly Manage a Pentest",
+          "durationSeconds": 3617,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "How to Properly Manage a Pentest",
+            "covers": [
+              2
+            ],
+            "videoId": "WxUr_oIT9aI",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCG-48Ki-b6W_siaUkukJOSw",
+            "rationale": "Covers: Time management across objectives.",
+            "thumbnail": "https://i.ytimg.com/vi/WxUr_oIT9aI/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.015Z",
+            "description": "",
+            "publishedAt": "2025-11-14T10:36:48Z",
+            "channelTitle": "Simply Cyber - Gerald Auger, PhD",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 3617,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 4,
+          "youtubeVideoId": "4t1MvfNK8Wc",
+          "title": "Effective Notes for OSCP, CTFs and Pentest with Obsidian (2025)",
+          "durationSeconds": 980,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Effective Notes for OSCP, CTFs and Pentest with Obsidian (2025)",
+            "covers": [
+              3
+            ],
+            "videoId": "4t1MvfNK8Wc",
+            "captions": true,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCPhsvJnTmjEbzxcmyiKVmHQ",
+            "rationale": "Covers: Evidence organization and testing logs.",
+            "thumbnail": "https://i.ytimg.com/vi/4t1MvfNK8Wc/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.014Z",
+            "description": "",
+            "publishedAt": "2025-03-15T12:44:21Z",
+            "channelTitle": "0xbro",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 980,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 5,
           "youtubeVideoId": "VYvqbTxHvJo",
           "title": "How To Scope A Penetration Test And Plan Questions - 2024 InfoSec Pat",
           "durationSeconds": 756,
@@ -13817,7 +14670,39 @@
           }
         },
         {
-          "orderIndex": 4,
+          "orderIndex": 6,
+          "youtubeVideoId": "LDia1A-UUHY",
+          "title": "Red Team Frameworks | OPSEC | TryHackMe",
+          "durationSeconds": 1970,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Red Team Frameworks | OPSEC | TryHackMe",
+            "covers": [
+              5
+            ],
+            "videoId": "LDia1A-UUHY",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCNSdU_1ehXtGclimTVckHmQ",
+            "rationale": "Covers: Client-safe operational security.",
+            "thumbnail": "https://i.ytimg.com/vi/LDia1A-UUHY/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.014Z",
+            "description": "",
+            "publishedAt": "2023-08-03T15:08:55Z",
+            "channelTitle": "Motasem Hamdan ",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 1970,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 7,
           "youtubeVideoId": "_ocQProHg3o",
           "title": "Mastering Penetration Testing Report Writing | Complete Professional Guide | Day 27",
           "durationSeconds": 494,
@@ -13875,11 +14760,11 @@
         "backups": [],
         "coverage": {
           "total": 7,
-          "matched": 5
+          "matched": 7
         },
         "searched": 463,
-        "checkedAt": "2026-12-22T15:55:04.529Z",
-        "rationale": "4 parts cover 5 of 7 outline points.",
+        "checkedAt": "2026-12-25T17:50:09.205Z",
+        "rationale": "6 parts cover 7 of 7 outline points.",
         "waterfall": "e0629f83b41eb0f2d0d4dc218e2feb0e57dc55cfe8334622a3d2c88d084c4930",
         "candidates": [
           {
@@ -14165,6 +15050,82 @@
         },
         {
           "orderIndex": 4,
+          "youtubeVideoId": "796dzUUaqPM",
+          "title": "🔍 Lab - Explore PenTest Reports | Cybersecurity Lab Walkthrough 🔐",
+          "durationSeconds": 1190,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 37,
+            "title": "🔍 Lab - Explore PenTest Reports | Cybersecurity Lab Walkthrough 🔐",
+            "covers": [
+              4
+            ],
+            "videoId": "796dzUUaqPM",
+            "captions": false,
+            "coverage": 0.14285714285714285,
+            "evidence": {
+              "coverage": 6.428571428571428,
+              "duration": 12,
+              "language": 10,
+              "freshness": 8.653905789096763,
+              "credibility": 0,
+              "educational": 0
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCLBJZQAcGF5Lgwe597tdvWg",
+            "estimated": true,
+            "rationale": "Covers: Appendices and evidence references.",
+            "thumbnail": "https://i.ytimg.com/vi/796dzUUaqPM/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.014Z",
+            "description": "",
+            "publishedAt": "2025-05-14T18:00:06Z",
+            "channelTitle": "VICTOR CHIDI",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              0
+            ],
+            "defaultLanguage": "en-GB",
+            "durationSeconds": 1190,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-GB"
+          }
+        },
+        {
+          "orderIndex": 5,
+          "youtubeVideoId": "eWNqaFf60fg",
+          "title": "Part 1—Things NOT to Do in Pentest Reports: Tips, Tricks, & Traps in Report Writing | Bronwen Aker",
+          "durationSeconds": 1488,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Part 1—Things NOT to Do in Pentest Reports: Tips, Tricks, & Traps in Report Writing | Bronwen Aker",
+            "covers": [
+              5
+            ],
+            "videoId": "eWNqaFf60fg",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCJ2U9Dq9NckqHMbcUupgF0A",
+            "rationale": "Covers: Quality review and consistency.",
+            "thumbnail": "https://i.ytimg.com/vi/eWNqaFf60fg/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.015Z",
+            "description": "",
+            "publishedAt": "2023-02-06T18:25:03Z",
+            "channelTitle": "Black Hills Information Security",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 1488,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 6,
           "youtubeVideoId": "tbRduOxD9D0",
           "title": "Post Penetration Test: The Essential Follow Up Actions",
           "durationSeconds": 460,
@@ -14512,11 +15473,11 @@
         "backups": [],
         "coverage": {
           "total": 7,
-          "matched": 6
+          "matched": 7
         },
         "searched": 13,
-        "checkedAt": "2026-12-22T15:55:04.531Z",
-        "rationale": "6 parts cover 6 of 7 outline points.",
+        "checkedAt": "2026-12-25T17:50:09.206Z",
+        "rationale": "7 parts cover 7 of 7 outline points.",
         "waterfall": "ffa01c28b3f6e30700fd2b252bcb1c9f182756d8afcf6d50a1c766e749fe9a12",
         "candidates": [
           {
@@ -14816,6 +15777,38 @@
             "durationSeconds": 1820,
             "languageConfirmed": true,
             "defaultAudioLanguage": "en-US"
+          }
+        },
+        {
+          "orderIndex": 7,
+          "youtubeVideoId": "KsgYbZK7Yyk",
+          "title": "How To Test Your Security with Atomic Red Team",
+          "durationSeconds": 789,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "How To Test Your Security with Atomic Red Team",
+            "covers": [
+              6
+            ],
+            "videoId": "KsgYbZK7Yyk",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCVeW9qkBjo3zosnqUbG7CFw",
+            "rationale": "Covers: Detection validation and improvement.",
+            "thumbnail": "https://i.ytimg.com/vi/KsgYbZK7Yyk/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.014Z",
+            "description": "",
+            "publishedAt": "2023-04-25T13:00:11Z",
+            "channelTitle": "John Hammond",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 789,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
           }
         }
       ],
@@ -16125,11 +17118,11 @@
         "backups": [],
         "coverage": {
           "total": 7,
-          "matched": 6
+          "matched": 7
         },
         "searched": 480,
-        "checkedAt": "2026-12-22T15:55:04.536Z",
-        "rationale": "6 parts cover 6 of 7 outline points.",
+        "checkedAt": "2026-12-25T17:50:09.207Z",
+        "rationale": "7 parts cover 7 of 7 outline points.",
         "waterfall": "696dfb7e5aa8a3593fc38e235ede3975528c789c927cd29d45a64b119c36e8c2",
         "candidates": [
           {
@@ -16570,6 +17563,38 @@
             "languageConfirmed": true,
             "defaultAudioLanguage": "en"
           }
+        },
+        {
+          "orderIndex": 7,
+          "youtubeVideoId": "ly0-x0BNTAA",
+          "title": "AWS Security Hub Automated Response And Remediation Tutorial! Learn Cloud Security Now!",
+          "durationSeconds": 1034,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "AWS Security Hub Automated Response And Remediation Tutorial! Learn Cloud Security Now!",
+            "covers": [
+              6
+            ],
+            "videoId": "ly0-x0BNTAA",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UC1szFCBUWXY3ESff8dJjjzw",
+            "rationale": "Covers: Misconfiguration remediation workflow.",
+            "thumbnail": "https://i.ytimg.com/vi/ly0-x0BNTAA/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.015Z",
+            "description": "",
+            "publishedAt": "2022-09-16T11:16:25Z",
+            "channelTitle": "Loi Liang Yang",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 1034,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
         }
       ],
       "fallbackSuggestions": []
@@ -16585,11 +17610,11 @@
         "backups": [],
         "coverage": {
           "total": 7,
-          "matched": 6
+          "matched": 7
         },
         "searched": 12,
-        "checkedAt": "2026-12-22T15:55:04.538Z",
-        "rationale": "6 parts cover 6 of 7 outline points.",
+        "checkedAt": "2026-12-25T17:50:09.208Z",
+        "rationale": "7 parts cover 7 of 7 outline points.",
         "waterfall": "f0781bf5d77b55601e37185ee5c1274ab0059944366dc0b649f5bf7cdb182332",
         "candidates": [
           {
@@ -16878,6 +17903,38 @@
             "durationSeconds": 3137,
             "languageConfirmed": true,
             "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 7,
+          "youtubeVideoId": "7Gqn2dbt_JY",
+          "title": "Architecture Decision Records (ADR) - The Basics",
+          "durationSeconds": 507,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Architecture Decision Records (ADR) - The Basics",
+            "covers": [
+              6
+            ],
+            "videoId": "7Gqn2dbt_JY",
+            "captions": true,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UC-IZRRGQVsf5oyrwl-x-3Zw",
+            "rationale": "Covers: Architecture review documentation.",
+            "thumbnail": "https://i.ytimg.com/vi/7Gqn2dbt_JY/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.014Z",
+            "description": "",
+            "publishedAt": "2022-06-17T07:58:44Z",
+            "channelTitle": "Saxion Media Xpert Centre",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 507,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-US"
           }
         }
       ],
@@ -19210,11 +20267,11 @@
         "backups": [],
         "coverage": {
           "total": 7,
-          "matched": 6
+          "matched": 7
         },
         "searched": 477,
-        "checkedAt": "2026-12-22T15:55:04.545Z",
-        "rationale": "6 parts cover 6 of 7 outline points.",
+        "checkedAt": "2026-12-25T17:50:09.208Z",
+        "rationale": "7 parts cover 7 of 7 outline points.",
         "waterfall": "0c6c7fefaf25a051d3a49d73f44d73b95e1d66f3c74e65d103018f77be68a67d",
         "candidates": [
           {
@@ -19688,6 +20745,38 @@
             "languageConfirmed": true,
             "defaultAudioLanguage": "en"
           }
+        },
+        {
+          "orderIndex": 7,
+          "youtubeVideoId": "fhSH2uV-jK8",
+          "title": "How to Conduct Gap Assessment in ISO 27001",
+          "durationSeconds": 1098,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "How to Conduct Gap Assessment in ISO 27001",
+            "covers": [
+              6
+            ],
+            "videoId": "fhSH2uV-jK8",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCfZMpaSGpTa4JoqoZHCJBcw",
+            "rationale": "Covers: Security policy and gap assessment.",
+            "thumbnail": "https://i.ytimg.com/vi/fhSH2uV-jK8/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.015Z",
+            "description": "",
+            "publishedAt": "2024-09-29T12:15:33Z",
+            "channelTitle": "Prabh Nair",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 1098,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-IN"
+          }
         }
       ],
       "fallbackSuggestions": []
@@ -19703,11 +20792,11 @@
         "backups": [],
         "coverage": {
           "total": 7,
-          "matched": 6
+          "matched": 7
         },
         "searched": 471,
-        "checkedAt": "2026-12-22T15:55:04.546Z",
-        "rationale": "6 parts cover 6 of 7 outline points.",
+        "checkedAt": "2026-12-25T17:50:09.209Z",
+        "rationale": "7 parts cover 7 of 7 outline points.",
         "waterfall": "4db37424551fee0dfaa4d8d6da2ef480a9237df360efb1224caa2c8c6d29de56",
         "candidates": [
           {
@@ -20095,6 +21184,38 @@
         },
         {
           "orderIndex": 6,
+          "youtubeVideoId": "29ydqCWusUI",
+          "title": "Incident Response, Digital Forensics & Chain of Custody | Cyber Security | GTU BCA Sem 6",
+          "durationSeconds": 545,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Incident Response, Digital Forensics & Chain of Custody | Cyber Security | GTU BCA Sem 6",
+            "covers": [
+              5
+            ],
+            "videoId": "29ydqCWusUI",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCmZiorUoSGXEFJ4uTNpa5ZA",
+            "rationale": "Covers: Evidence retention and confidentiality.",
+            "thumbnail": "https://i.ytimg.com/vi/29ydqCWusUI/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.014Z",
+            "description": "",
+            "publishedAt": "2026-12-14T03:00:19Z",
+            "channelTitle": "Dr Shanti Verma Lectures",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 545,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-GB"
+          }
+        },
+        {
+          "orderIndex": 7,
           "youtubeVideoId": "r-6LBjlM14Y",
           "title": "Writing Reports: The Overlooked Pen Testing Skill | Pen Test HackFest Summit 2021",
           "durationSeconds": 1597,
@@ -20139,11 +21260,11 @@
         "backups": [],
         "coverage": {
           "total": 7,
-          "matched": 6
+          "matched": 7
         },
         "searched": 443,
-        "checkedAt": "2026-12-22T15:55:04.547Z",
-        "rationale": "6 parts cover 6 of 7 outline points.",
+        "checkedAt": "2026-12-25T17:50:09.210Z",
+        "rationale": "7 parts cover 7 of 7 outline points.",
         "waterfall": "76361930b6e44e42a83055f968d642398bbc1f6f589b0f5e5594d5b20f6b4225",
         "candidates": [
           {
@@ -20607,6 +21728,50 @@
             "languageConfirmed": true,
             "defaultAudioLanguage": "hi"
           }
+        },
+        {
+          "orderIndex": 7,
+          "youtubeVideoId": "oNtMnm6-IJE",
+          "title": "The Impact of CTF Write-Ups | Noob Village Defcon 34",
+          "durationSeconds": 848,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 35,
+            "title": "The Impact of CTF Write-Ups | Noob Village Defcon 34",
+            "covers": [
+              6
+            ],
+            "videoId": "oNtMnm6-IJE",
+            "captions": false,
+            "coverage": 0.14285714285714285,
+            "evidence": {
+              "coverage": 6.428571428571428,
+              "duration": 9,
+              "language": 10,
+              "freshness": 9.696760626864316,
+              "credibility": 0,
+              "educational": 0
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCGX_oAbc0_CLEdwMI5n64oQ",
+            "estimated": true,
+            "rationale": "Covers: Ethical showcase of offensive skills.",
+            "thumbnail": "https://i.ytimg.com/vi/oNtMnm6-IJE/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.015Z",
+            "description": "",
+            "publishedAt": "2026-08-14T20:00:01Z",
+            "channelTitle": "GingerHacker",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              4
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 848,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
         }
       ],
       "fallbackSuggestions": []
@@ -20622,11 +21787,11 @@
         "backups": [],
         "coverage": {
           "total": 7,
-          "matched": 6
+          "matched": 7
         },
         "searched": 24,
-        "checkedAt": "2026-12-22T15:55:04.549Z",
-        "rationale": "6 parts cover 6 of 7 outline points.",
+        "checkedAt": "2026-12-25T17:50:09.210Z",
+        "rationale": "7 parts cover 7 of 7 outline points.",
         "waterfall": "ab86a55ec807c3f3786b5acd542d09c456403f63a9a89918c12fdd9b88582e87",
         "candidates": [
           {
@@ -20849,6 +22014,38 @@
         },
         {
           "orderIndex": 6,
+          "youtubeVideoId": "dcpyl3_Xt04",
+          "title": "The Cybersecurity Certifications That Still Matter in 2026",
+          "durationSeconds": 748,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "The Cybersecurity Certifications That Still Matter in 2026",
+            "covers": [
+              5
+            ],
+            "videoId": "dcpyl3_Xt04",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCBx-0t-mR-xkbff_vU8zj8Q",
+            "rationale": "Covers: Certifications and continuous learning plan.",
+            "thumbnail": "https://i.ytimg.com/vi/dcpyl3_Xt04/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.015Z",
+            "description": "",
+            "publishedAt": "2026-01-31T17:01:04Z",
+            "channelTitle": "Dr. K Cybersecurity",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 748,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-US"
+          }
+        },
+        {
+          "orderIndex": 7,
           "youtubeVideoId": "E3iODBg2nrg",
           "title": "🔐 The Cybersecurity Career Roadmap NOBODY Shows You | GRC, OT/ICS, AI Governance & the Path to CISO",
           "durationSeconds": 1310,
@@ -20906,11 +22103,11 @@
         "backups": [],
         "coverage": {
           "total": 7,
-          "matched": 6
+          "matched": 7
         },
         "searched": 464,
-        "checkedAt": "2026-12-22T15:55:04.550Z",
-        "rationale": "5 parts cover 6 of 7 outline points.",
+        "checkedAt": "2026-12-25T17:50:09.211Z",
+        "rationale": "6 parts cover 7 of 7 outline points.",
         "waterfall": "c92d38ac50cc390019893398332b05ed443c5fa97a29b72d7fc6f1fcfe9b619d",
         "candidates": [
           {
@@ -21100,6 +22297,38 @@
         },
         {
           "orderIndex": 5,
+          "youtubeVideoId": "xPnYSYypKPo",
+          "title": "Easy BLUR EFFECT PLUGIN For ANY OBS SOURCE!",
+          "durationSeconds": 524,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Easy BLUR EFFECT PLUGIN For ANY OBS SOURCE!",
+            "covers": [
+              5
+            ],
+            "videoId": "xPnYSYypKPo",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCp70l75kpG3ISyxpIsL6hfQ",
+            "rationale": "Covers: Recording and sharing demo securely.",
+            "thumbnail": "https://i.ytimg.com/vi/xPnYSYypKPo/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.015Z",
+            "description": "",
+            "publishedAt": "2020-07-31T07:30:02Z",
+            "channelTitle": "Andi Stone",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 524,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-GB"
+          }
+        },
+        {
+          "orderIndex": 6,
           "youtubeVideoId": "sPWRjjj2iok",
           "title": "How to Give & Get Constructive Feedback | Dr. Adam Grant & Dr. Andrew Huberman",
           "durationSeconds": 655,
@@ -21156,11 +22385,11 @@
         "backups": [],
         "coverage": {
           "total": 7,
-          "matched": 5
+          "matched": 7
         },
         "searched": 472,
-        "checkedAt": "2026-12-22T15:55:04.551Z",
-        "rationale": "5 parts cover 5 of 7 outline points.",
+        "checkedAt": "2026-12-25T17:50:09.212Z",
+        "rationale": "7 parts cover 7 of 7 outline points.",
         "waterfall": "1a1f748eb8aee1a7292bd0d40db9064ec4e81b10e8d8cfe968add658389e4e8e",
         "candidates": [
           {
@@ -21286,6 +22515,38 @@
       "videos": [
         {
           "orderIndex": 1,
+          "youtubeVideoId": "EHatAncaeYU",
+          "title": "Using a Risk-Based Approach to Prioritize Vulnerability Remediation",
+          "durationSeconds": 1700,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Using a Risk-Based Approach to Prioritize Vulnerability Remediation",
+            "covers": [
+              0
+            ],
+            "videoId": "EHatAncaeYU",
+            "captions": true,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCY0Jgct-HBdSsgwPRppQg0Q",
+            "rationale": "Covers: Capstone review and remediation planning.",
+            "thumbnail": "https://i.ytimg.com/vi/EHatAncaeYU/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.014Z",
+            "description": "",
+            "publishedAt": "2023-06-01T11:00:17Z",
+            "channelTitle": "ISACA HQ",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 1700,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 2,
           "youtubeVideoId": "Xp_jAakX_J8",
           "title": "Learn How to Hack with CTFs as a COMPLETE Beginner | Beginners Guide to CTFs 101",
           "durationSeconds": 699,
@@ -21317,7 +22578,7 @@
           }
         },
         {
-          "orderIndex": 2,
+          "orderIndex": 3,
           "youtubeVideoId": "CCSrJpTk6Ao",
           "title": "The Unspoken Rules of Cybersecurity Conferences",
           "durationSeconds": 1612,
@@ -21349,7 +22610,7 @@
           }
         },
         {
-          "orderIndex": 3,
+          "orderIndex": 4,
           "youtubeVideoId": "XIaPbcXAWTc",
           "title": "Cyber Security Roadmap Bangla 2027 | How to Start Cyber Security for Beginners",
           "durationSeconds": 560,
@@ -21393,7 +22654,7 @@
           }
         },
         {
-          "orderIndex": 4,
+          "orderIndex": 5,
           "youtubeVideoId": "frE7-kZRHnQ",
           "title": "How to Pass your Security+ SY0-801 V8 Exam",
           "durationSeconds": 811,
@@ -21425,7 +22686,39 @@
           }
         },
         {
-          "orderIndex": 5,
+          "orderIndex": 6,
+          "youtubeVideoId": "2d0M0zqcfAY",
+          "title": "Cybersecurity Roadmap 2026: The 5 Skills You Actually Need to Get Hired",
+          "durationSeconds": 806,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Cybersecurity Roadmap 2026: The 5 Skills You Actually Need to Get Hired",
+            "covers": [
+              5
+            ],
+            "videoId": "2d0M0zqcfAY",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCILeoY9tGgmi-1kVeA6Ndcg",
+            "rationale": "Covers: Final professional checklist.",
+            "thumbnail": "https://i.ytimg.com/vi/2d0M0zqcfAY/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.014Z",
+            "description": "",
+            "publishedAt": "2026-03-01T07:44:37Z",
+            "channelTitle": "Luke Gough",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 806,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 7,
           "youtubeVideoId": "8UEAjsHh92E",
           "title": "Could You Pass This SOC Analyst Interview? Watch Junior vs. Senior Answer the Same Question",
           "durationSeconds": 1249,

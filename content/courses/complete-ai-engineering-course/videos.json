@@ -2511,11 +2511,11 @@
         ],
         "coverage": {
           "total": 8,
-          "matched": 7
+          "matched": 8
         },
         "searched": 903,
-        "checkedAt": "2026-12-22T15:54:37.589Z",
-        "rationale": "6 parts cover 7 of 8 outline points.",
+        "checkedAt": "2026-12-25T17:50:09.039Z",
+        "rationale": "7 parts cover 8 of 8 outline points.",
         "waterfall": "81e07eee0ad1e848f4734caf16406ad0e0bfbba010816b55f692be7527d3e202",
         "candidates": [
           {
@@ -2955,6 +2955,38 @@
             "languageConfirmed": true,
             "defaultAudioLanguage": "en"
           }
+        },
+        {
+          "orderIndex": 7,
+          "youtubeVideoId": "9U7tAZCrif4",
+          "title": "Prediction lecture 1: Prediction vs causal inference",
+          "durationSeconds": 635,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Prediction lecture 1: Prediction vs causal inference",
+            "covers": [
+              7
+            ],
+            "videoId": "9U7tAZCrif4",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCn8GibO87Ibfm1HteB78d7A",
+            "rationale": "Covers: Choosing ranking, forecasting or causal methods.",
+            "thumbnail": "https://i.ytimg.com/vi/9U7tAZCrif4/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.014Z",
+            "description": "",
+            "publishedAt": "2020-08-10T14:47:27Z",
+            "channelTitle": "MetricsProf",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 635,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
         }
       ],
       "fallbackSuggestions": []
@@ -2970,11 +3002,11 @@
         "backups": [],
         "coverage": {
           "total": 8,
-          "matched": 7
+          "matched": 8
         },
         "searched": 904,
-        "checkedAt": "2026-12-22T15:54:37.590Z",
-        "rationale": "5 parts cover 7 of 8 outline points.",
+        "checkedAt": "2026-12-25T17:50:09.042Z",
+        "rationale": "6 parts cover 8 of 8 outline points.",
         "waterfall": "8f67885a4c5d8db59b7719705f20e1cfb1bd8c4a1c9f4252e45a31f4014ed9d7",
         "candidates": [
           {
@@ -3384,6 +3416,38 @@
             ],
             "defaultLanguage": "en",
             "durationSeconds": 1263,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 6,
+          "youtubeVideoId": "DOsmXcvD0ww",
+          "title": "59. Practical Tips & Engineering for Reinforcement Learning",
+          "durationSeconds": 969,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "59. Practical Tips & Engineering for Reinforcement Learning",
+            "covers": [
+              7
+            ],
+            "videoId": "DOsmXcvD0ww",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCdAMRJgu-tC-Hju0m9nGQ0A",
+            "rationale": "Covers: Debugging RL and XAI limitations.",
+            "thumbnail": "https://i.ytimg.com/vi/DOsmXcvD0ww/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.014Z",
+            "description": "",
+            "publishedAt": "2025-06-27T01:00:14Z",
+            "channelTitle": "Emmanuel Jesuyon Dansu",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 969,
             "languageConfirmed": true,
             "defaultAudioLanguage": "en"
           }
@@ -3958,10 +4022,10 @@
         "status": "selected",
         "coverage": {
           "total": 8,
-          "matched": 7
+          "matched": 8
         },
-        "checkedAt": "2026-12-22T15:54:37.593Z",
-        "rationale": "6 parts cover 7 of 8 outline points.",
+        "checkedAt": "2026-12-25T17:50:09.043Z",
+        "rationale": "7 parts cover 8 of 8 outline points.",
         "reference": "https://karpathy.ai/zero-to-hero.html"
       },
       "videos": [
@@ -4157,6 +4221,50 @@
         },
         {
           "orderIndex": 6,
+          "youtubeVideoId": "OH79hSCmik0",
+          "title": "Training Stability: Learning Rate Schedules, Warmup, Batch Size & Gradient Accumulation",
+          "durationSeconds": 649,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 45,
+            "title": "Training Stability: Learning Rate Schedules, Warmup, Batch Size & Gradient Accumulation",
+            "covers": [
+              5
+            ],
+            "videoId": "OH79hSCmik0",
+            "captions": true,
+            "coverage": 0.125,
+            "evidence": {
+              "coverage": 5.625,
+              "duration": 9,
+              "language": 10,
+              "freshness": 9.877882188891636,
+              "credibility": 0,
+              "educational": 10
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCz97VyFLx0kirNt7bR9ITWw",
+            "estimated": true,
+            "rationale": "Covers: Batch size, gradient accumulation & LR scaling.",
+            "thumbnail": "https://i.ytimg.com/vi/OH79hSCmik0/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.014Z",
+            "description": "",
+            "publishedAt": "2026-11-02T05:15:15Z",
+            "channelTitle": "64TechBits",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              5
+            ],
+            "defaultLanguage": "en-US",
+            "durationSeconds": 649,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-US"
+          }
+        },
+        {
+          "orderIndex": 7,
           "youtubeVideoId": "Z4unUK0vn4k",
           "title": "Track Your ML Experiments with MLflow | Quick Tutorial",
           "durationSeconds": 1198,
@@ -4213,11 +4321,11 @@
         "backups": [],
         "coverage": {
           "total": 8,
-          "matched": 7
+          "matched": 8
         },
         "searched": 43,
-        "checkedAt": "2026-12-22T15:54:37.594Z",
-        "rationale": "6 parts cover 7 of 8 outline points.",
+        "checkedAt": "2026-12-25T17:50:09.048Z",
+        "rationale": "7 parts cover 8 of 8 outline points.",
         "waterfall": "ee114a9cf6990d32018b63190eeed343e45979d08b9660779d2ef55240250465",
         "candidates": []
       },
@@ -4462,6 +4570,38 @@
             "durationSeconds": 467,
             "languageConfirmed": true,
             "defaultAudioLanguage": "en-IN"
+          }
+        },
+        {
+          "orderIndex": 7,
+          "youtubeVideoId": "XJnwfEBJr6M",
+          "title": "Why Computer Vision Models Fail in Production | Hidden Edge Cases & Deployment Mistakes 🚀",
+          "durationSeconds": 561,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Why Computer Vision Models Fail in Production | Hidden Edge Cases & Deployment Mistakes 🚀",
+            "covers": [
+              7
+            ],
+            "videoId": "XJnwfEBJr6M",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UC0TV4a3Wbj19bzlAaF3Va_g",
+            "rationale": "Covers: Debugging visual model failures.",
+            "thumbnail": "https://i.ytimg.com/vi/XJnwfEBJr6M/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.015Z",
+            "description": "",
+            "publishedAt": "2026-05-21T14:15:02Z",
+            "channelTitle": "Ultralytics",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 561,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
           }
         }
       ],
@@ -4745,11 +4885,11 @@
         "backups": [],
         "coverage": {
           "total": 8,
-          "matched": 7
+          "matched": 8
         },
         "searched": 985,
-        "checkedAt": "2026-12-22T15:54:37.596Z",
-        "rationale": "5 parts cover 7 of 8 outline points.",
+        "checkedAt": "2026-12-25T17:50:09.049Z",
+        "rationale": "6 parts cover 8 of 8 outline points.",
         "waterfall": "90deaa71cbbcb6dcd5ed02667d1697aaf2364dc6320d8ef5b25d0a9b3e679767",
         "candidates": [
           {
@@ -5155,6 +5295,38 @@
             "languageConfirmed": true,
             "defaultAudioLanguage": "en"
           }
+        },
+        {
+          "orderIndex": 6,
+          "youtubeVideoId": "4pC4yeB1nzI",
+          "title": "How to Train a Benchmark Model for your Machine Learning Project",
+          "durationSeconds": 541,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "How to Train a Benchmark Model for your Machine Learning Project",
+            "covers": [
+              7
+            ],
+            "videoId": "4pC4yeB1nzI",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCpNUYWW0kiqyh0j5Qy3aU7w",
+            "rationale": "Covers: Portfolio benchmark design across modalities.",
+            "thumbnail": "https://i.ytimg.com/vi/4pC4yeB1nzI/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.014Z",
+            "description": "",
+            "publishedAt": "2024-05-02T09:00:06Z",
+            "channelTitle": "Mısra Turp",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 541,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
         }
       ],
       "fallbackSuggestions": []
@@ -5339,10 +5511,10 @@
         "status": "selected",
         "coverage": {
           "total": 8,
-          "matched": 7
+          "matched": 8
         },
-        "checkedAt": "2026-12-22T15:54:37.597Z",
-        "rationale": "4 parts cover 7 of 8 outline points.",
+        "checkedAt": "2026-12-25T17:50:09.055Z",
+        "rationale": "5 parts cover 8 of 8 outline points.",
         "reference": "https://karpathy.ai/zero-to-hero.html"
       },
       "videos": [
@@ -5504,6 +5676,50 @@
             "languageConfirmed": true,
             "defaultAudioLanguage": "en"
           }
+        },
+        {
+          "orderIndex": 5,
+          "youtubeVideoId": "dYxEmKbZfr4",
+          "title": "Your Softmax Is Broken. Here's the Fix.",
+          "durationSeconds": 1804,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 47,
+            "title": "Your Softmax Is Broken. Here's the Fix.",
+            "covers": [
+              7
+            ],
+            "videoId": "dYxEmKbZfr4",
+            "captions": true,
+            "coverage": 0.125,
+            "evidence": {
+              "coverage": 5.625,
+              "duration": 12,
+              "language": 10,
+              "freshness": 9.859425065752783,
+              "credibility": 0,
+              "educational": 10
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCkQS_dP6GJTmYnMlox-YiKQ",
+            "estimated": true,
+            "rationale": "Covers: Numerical stability in attention.",
+            "thumbnail": "https://i.ytimg.com/vi/dYxEmKbZfr4/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.015Z",
+            "description": "",
+            "publishedAt": "2026-10-25T03:06:00Z",
+            "channelTitle": "Jia-Bin Huang",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              7
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 1804,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-US"
+          }
         }
       ],
       "fallbackSuggestions": []
@@ -5652,11 +5868,11 @@
         ],
         "coverage": {
           "total": 8,
-          "matched": 7
+          "matched": 8
         },
         "searched": 30,
-        "checkedAt": "2026-12-22T15:54:37.598Z",
-        "rationale": "4 parts cover 7 of 8 outline points.",
+        "checkedAt": "2026-12-25T17:50:09.055Z",
+        "rationale": "5 parts cover 8 of 8 outline points.",
         "waterfall": "5678e6080743f5473a2b023704e03a09e539020ce5b48057846de643876b6438",
         "candidates": [
           {
@@ -6039,6 +6255,38 @@
             "languageConfirmed": true,
             "defaultAudioLanguage": "en"
           }
+        },
+        {
+          "orderIndex": 5,
+          "youtubeVideoId": "4PQyRJd9d_E",
+          "title": "Visualize BERT Attention",
+          "durationSeconds": 1863,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Visualize BERT Attention",
+            "covers": [
+              7
+            ],
+            "videoId": "4PQyRJd9d_E",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCIpGx7F3BEvudNLrWLBU3lw",
+            "rationale": "Covers: Debugging attention maps and gradients.",
+            "thumbnail": "https://i.ytimg.com/vi/4PQyRJd9d_E/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.014Z",
+            "description": "",
+            "publishedAt": "2020-12-08T15:59:53Z",
+            "channelTitle": "Arithmetically Intense",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 1863,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-US"
+          }
         }
       ],
       "fallbackSuggestions": [
@@ -6160,11 +6408,11 @@
         ],
         "coverage": {
           "total": 8,
-          "matched": 7
+          "matched": 8
         },
         "searched": 29,
-        "checkedAt": "2026-12-22T15:54:37.598Z",
-        "rationale": "5 parts cover 7 of 8 outline points.",
+        "checkedAt": "2026-12-25T17:50:09.056Z",
+        "rationale": "6 parts cover 8 of 8 outline points.",
         "waterfall": "8db2d35205de97c4e0de7d55e62bb58023f788d709d3c5e50ffac10f44dbaece",
         "candidates": [
           {
@@ -6480,6 +6728,50 @@
         },
         {
           "orderIndex": 4,
+          "youtubeVideoId": "nR_udZkK8CU",
+          "title": "Paper Club with Vahan - YaRN: Efficient Context Window Extension of Large Language Models",
+          "durationSeconds": 2834,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 35,
+            "title": "Paper Club with Vahan - YaRN: Efficient Context Window Extension of Large Language Models",
+            "covers": [
+              3
+            ],
+            "videoId": "nR_udZkK8CU",
+            "captions": false,
+            "coverage": 0.125,
+            "evidence": {
+              "coverage": 5.625,
+              "duration": 12,
+              "language": 10,
+              "freshness": 7.396028372035051,
+              "credibility": 0,
+              "educational": 0
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCyRXlm2atZrHv9GtKM3kzbQ",
+            "estimated": true,
+            "rationale": "Covers: YaRN and context-length extension.",
+            "thumbnail": "https://i.ytimg.com/vi/nR_udZkK8CU/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.015Z",
+            "description": "",
+            "publishedAt": "2023-11-10T10:08:15Z",
+            "channelTitle": "nPlan",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              3
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 2834,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-GB"
+          }
+        },
+        {
+          "orderIndex": 5,
           "youtubeVideoId": "2FaI2Fen1mQ",
           "title": "The GELU, SiLU and SwiGLU activation functions, clearly explained!!!",
           "durationSeconds": 1458,
@@ -6523,7 +6815,7 @@
           }
         },
         {
-          "orderIndex": 5,
+          "orderIndex": 6,
           "youtubeVideoId": "Zp_WLVXYeGA",
           "title": "The Full Transformer Block: Residuals, LayerNorm, GPT vs BERT vs T5",
           "durationSeconds": 949,
@@ -6824,11 +7116,11 @@
         "backups": [],
         "coverage": {
           "total": 8,
-          "matched": 7
+          "matched": 8
         },
         "searched": 22,
-        "checkedAt": "2026-12-22T15:54:37.600Z",
-        "rationale": "6 parts cover 7 of 8 outline points.",
+        "checkedAt": "2026-12-25T17:50:09.056Z",
+        "rationale": "7 parts cover 8 of 8 outline points.",
         "waterfall": "ce2730e19fdecc347e44b93237077029af5ab5264b50c2abf58e850830086738",
         "candidates": [
           {
@@ -7128,6 +7420,50 @@
             "languageConfirmed": true,
             "defaultAudioLanguage": "en-US"
           }
+        },
+        {
+          "orderIndex": 7,
+          "youtubeVideoId": "9jrulCT5hFE",
+          "title": "AI for QA & SDET | Structured Outputs, JSON Schema Validation and LLM Testing",
+          "durationSeconds": 502,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 35,
+            "title": "AI for QA & SDET | Structured Outputs, JSON Schema Validation and LLM Testing",
+            "covers": [
+              7
+            ],
+            "videoId": "9jrulCT5hFE",
+            "captions": false,
+            "coverage": 0.125,
+            "evidence": {
+              "coverage": 5.625,
+              "duration": 9,
+              "language": 10,
+              "freshness": 9.987602931993138,
+              "credibility": 0,
+              "educational": 0
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCwuAfFzAIAKU9qVYBVHiT3A",
+            "estimated": true,
+            "rationale": "Covers: Reliability testing for structured generation.",
+            "thumbnail": "https://i.ytimg.com/vi/9jrulCT5hFE/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.014Z",
+            "description": "",
+            "publishedAt": "2026-12-20T07:25:43Z",
+            "channelTitle": "AutomateWithTech",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              7
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 502,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-IN"
+          }
         }
       ],
       "fallbackSuggestions": []
@@ -7143,11 +7479,11 @@
         "backups": [],
         "coverage": {
           "total": 7,
-          "matched": 6
+          "matched": 7
         },
         "searched": 3,
-        "checkedAt": "2026-12-22T15:54:37.602Z",
-        "rationale": "6 parts cover 6 of 7 outline points.",
+        "checkedAt": "2026-12-25T17:50:09.058Z",
+        "rationale": "7 parts cover 7 of 7 outline points.",
         "waterfall": "99c5fdbe919b130b50f63a56b4bd1775a9c824706699b6b4b355b00d7782435e",
         "candidates": [
           {
@@ -7435,6 +7771,50 @@
             "languageConfirmed": true,
             "defaultAudioLanguage": "en-US"
           }
+        },
+        {
+          "orderIndex": 7,
+          "youtubeVideoId": "2TT384U4vQg",
+          "title": "Deep dive - Better Attention layers for Transformer models",
+          "durationSeconds": 2454,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 42,
+            "title": "Deep dive - Better Attention layers for Transformer models",
+            "covers": [
+              6
+            ],
+            "videoId": "2TT384U4vQg",
+            "captions": false,
+            "coverage": 0.14285714285714285,
+            "evidence": {
+              "coverage": 6.428571428571428,
+              "duration": 12,
+              "language": 10,
+              "freshness": 7.6111745385950345,
+              "credibility": 0,
+              "educational": 6
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCVonoXm3SI_Q0ZNHd5JPawA",
+            "estimated": true,
+            "rationale": "Covers: Efficiency vs quality trade-offs.",
+            "thumbnail": "https://i.ytimg.com/vi/2TT384U4vQg/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.014Z",
+            "description": "",
+            "publishedAt": "2024-02-12T17:18:11Z",
+            "channelTitle": "Julien Simon",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              1
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 2454,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
         }
       ],
       "fallbackSuggestions": []
@@ -7450,11 +7830,11 @@
         "backups": [],
         "coverage": {
           "total": 8,
-          "matched": 6
+          "matched": 8
         },
         "searched": 2,
-        "checkedAt": "2026-12-22T15:54:37.603Z",
-        "rationale": "6 parts cover 6 of 8 outline points.",
+        "checkedAt": "2026-12-25T17:50:09.060Z",
+        "rationale": "8 parts cover 8 of 8 outline points.",
         "waterfall": "36f9c4102f5ea4d1e2e8cf4d0bf9b6c7676879a132ddbc3102e9d99d9b1d4630",
         "candidates": [
           {
@@ -7770,6 +8150,84 @@
             "languageConfirmed": true,
             "defaultAudioLanguage": "en-US"
           }
+        },
+        {
+          "orderIndex": 7,
+          "youtubeVideoId": "5Tdt19ShWvs",
+          "title": "DENSE VS MOE EXPLAINED: Why Sparse Models Are Faster, Not Smaller",
+          "durationSeconds": 827,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 56,
+            "title": "DENSE VS MOE EXPLAINED: Why Sparse Models Are Faster, Not Smaller",
+            "covers": [
+              6
+            ],
+            "videoId": "5Tdt19ShWvs",
+            "captions": true,
+            "coverage": 0.375,
+            "evidence": {
+              "coverage": 16.875,
+              "duration": 9,
+              "language": 10,
+              "freshness": 9.780886720895548,
+              "credibility": 0,
+              "educational": 10
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UC0J6lXGGtUF4736AhNdqyog",
+            "estimated": true,
+            "rationale": "Covers: Parameter count vs active compute trade-offs.",
+            "thumbnail": "https://i.ytimg.com/vi/5Tdt19ShWvs/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.014Z",
+            "description": "",
+            "publishedAt": "2026-09-20T16:56:22Z",
+            "channelTitle": "The Automation Stack ",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              0,
+              3,
+              6
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 827,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 8,
+          "youtubeVideoId": "RYRR5ma4uh8",
+          "title": "GPU VRAM Calculation for LLM Inference and Training",
+          "durationSeconds": 871,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "GPU VRAM Calculation for LLM Inference and Training",
+            "covers": [
+              7
+            ],
+            "videoId": "RYRR5ma4uh8",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UC-zVytOQB62OwMhKRi0TDvg",
+            "rationale": "Covers: Architecture selection for serving budgets.",
+            "thumbnail": "https://i.ytimg.com/vi/RYRR5ma4uh8/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.014Z",
+            "description": "",
+            "publishedAt": "2024-07-31T09:55:00Z",
+            "channelTitle": "AI Anytime",
+            "privacyStatus": "public",
+            "defaultLanguage": "en-IN",
+            "durationSeconds": 871,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-IN"
+          }
         }
       ],
       "fallbackSuggestions": []
@@ -7785,11 +8243,11 @@
         "backups": [],
         "coverage": {
           "total": 8,
-          "matched": 6
+          "matched": 8
         },
         "searched": 1,
-        "checkedAt": "2026-12-22T15:54:37.604Z",
-        "rationale": "5 parts cover 6 of 8 outline points.",
+        "checkedAt": "2026-12-25T17:50:09.062Z",
+        "rationale": "7 parts cover 8 of 8 outline points.",
         "waterfall": "999453c3b4efbea4b9cbc5b67758ac587af78dfaf2d6f35796b8111e7060d17b",
         "candidates": [
           {
@@ -7916,6 +8374,52 @@
         },
         {
           "orderIndex": 3,
+          "youtubeVideoId": "3HWASalUiBA",
+          "title": "Hardware-Aware AI, Not Just Bigger Models",
+          "durationSeconds": 834,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 45,
+            "title": "Hardware-Aware AI, Not Just Bigger Models",
+            "covers": [
+              3
+            ],
+            "videoId": "3HWASalUiBA",
+            "captions": false,
+            "coverage": 0.375,
+            "evidence": {
+              "coverage": 16.875,
+              "duration": 9,
+              "language": 10,
+              "freshness": 9.613987595671619,
+              "credibility": 0,
+              "educational": 0
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UC9iWqvsWjhowkHWVJquHwkg",
+            "estimated": true,
+            "rationale": "Covers: Hardware-aware architecture choices.",
+            "thumbnail": "https://i.ytimg.com/vi/3HWASalUiBA/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.014Z",
+            "description": "",
+            "publishedAt": "2026-07-09T13:17:39Z",
+            "channelTitle": "EDGE AI FOUNDATION",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              1,
+              3,
+              6
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 834,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 4,
           "youtubeVideoId": "rKx15oygSKE",
           "title": "LLM Serving Architecture: Gateways, Routing, Caching & Cost | Module 2.1",
           "durationSeconds": 526,
@@ -7959,7 +8463,7 @@
           }
         },
         {
-          "orderIndex": 4,
+          "orderIndex": 5,
           "youtubeVideoId": "7hbf4klU3ks",
           "title": "Lec 20. Scaling Laws",
           "durationSeconds": 2303,
@@ -7991,7 +8495,51 @@
           }
         },
         {
-          "orderIndex": 5,
+          "orderIndex": 6,
+          "youtubeVideoId": "1JaL5eVqFq0",
+          "title": "What Do LLM Benchmarks Actually Tell Us? (+ How to Run Your Own)",
+          "durationSeconds": 1856,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 42,
+            "title": "What Do LLM Benchmarks Actually Tell Us? (+ How to Run Your Own)",
+            "covers": [
+              6
+            ],
+            "videoId": "1JaL5eVqFq0",
+            "captions": false,
+            "coverage": 0.125,
+            "evidence": {
+              "coverage": 5.625,
+              "duration": 12,
+              "language": 10,
+              "freshness": 8.281538993750052,
+              "credibility": 0,
+              "educational": 6
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCy6rH4hKHMLdd5s-FUrto7Q",
+            "estimated": true,
+            "rationale": "Covers: Architecture evaluation benchmarks.",
+            "thumbnail": "https://i.ytimg.com/vi/1JaL5eVqFq0/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.014Z",
+            "description": "",
+            "publishedAt": "2024-12-02T13:00:03Z",
+            "channelTitle": "Adam Lucek",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              6
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 1856,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 7,
           "youtubeVideoId": "ZLbVdvOoTKM",
           "title": "How to Build an LLM from Scratch | An Overview",
           "durationSeconds": 2145,
@@ -8092,11 +8640,11 @@
         ],
         "coverage": {
           "total": 7,
-          "matched": 6
+          "matched": 7
         },
         "searched": 40,
-        "checkedAt": "2026-12-22T15:54:37.605Z",
-        "rationale": "6 parts cover 6 of 7 outline points.",
+        "checkedAt": "2026-12-25T17:50:09.063Z",
+        "rationale": "7 parts cover 7 of 7 outline points.",
         "waterfall": "cfac6529e527bcf12c428176c4d6edf5990290e0347ebeb458446331aae1a6dc",
         "candidates": [
           {
@@ -8446,6 +8994,50 @@
             "languageConfirmed": true,
             "defaultAudioLanguage": "en-US"
           }
+        },
+        {
+          "orderIndex": 7,
+          "youtubeVideoId": "AVQzG2MY858",
+          "title": "LLM vs. SLM vs. FM: Choosing the Right AI Model",
+          "durationSeconds": 849,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 39,
+            "title": "LLM vs. SLM vs. FM: Choosing the Right AI Model",
+            "covers": [
+              6
+            ],
+            "videoId": "AVQzG2MY858",
+            "captions": true,
+            "coverage": 0.14285714285714285,
+            "evidence": {
+              "coverage": 6.428571428571428,
+              "duration": 9,
+              "language": 10,
+              "freshness": 9.235129359699934,
+              "credibility": 0,
+              "educational": 4
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCKWaEZ-_VweaEx1j62do_vQ",
+            "estimated": true,
+            "rationale": "Covers: When smaller or reasoning models win.",
+            "thumbnail": "https://i.ytimg.com/vi/AVQzG2MY858/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.014Z",
+            "description": "",
+            "publishedAt": "2026-01-24T12:00:31Z",
+            "channelTitle": "IBM Technology",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              0
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 849,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
         }
       ],
       "fallbackSuggestions": []
@@ -8543,11 +9135,11 @@
         ],
         "coverage": {
           "total": 7,
-          "matched": 5
+          "matched": 7
         },
         "searched": 949,
-        "checkedAt": "2026-12-22T15:54:37.606Z",
-        "rationale": "5 parts cover 5 of 7 outline points.",
+        "checkedAt": "2026-12-25T17:50:09.065Z",
+        "rationale": "7 parts cover 7 of 7 outline points.",
         "waterfall": "453d3dc200d542537ffe9b69b00c49693383dc9e4063b8ab8f453efa4f96a71a",
         "candidates": [
           {
@@ -8973,6 +9565,82 @@
             "durationSeconds": 2921,
             "languageConfirmed": true,
             "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 6,
+          "youtubeVideoId": "Dpsv-1CXotA",
+          "title": "Mercury 2 Explained: The Elegant New Language Model Nobody Talks About",
+          "durationSeconds": 551,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 35,
+            "title": "Mercury 2 Explained: The Elegant New Language Model Nobody Talks About",
+            "covers": [
+              5
+            ],
+            "videoId": "Dpsv-1CXotA",
+            "captions": false,
+            "coverage": 0.14285714285714285,
+            "evidence": {
+              "coverage": 6.428571428571428,
+              "duration": 9,
+              "language": 10,
+              "freshness": 9.399755551119224,
+              "credibility": 0,
+              "educational": 0
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UC5M-w62kRmrD3-Saf-qGTug",
+            "estimated": true,
+            "rationale": "Covers: Latency, quality and controllability trade-offs.",
+            "thumbnail": "https://i.ytimg.com/vi/Dpsv-1CXotA/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.014Z",
+            "description": "",
+            "publishedAt": "2026-04-06T15:44:40Z",
+            "channelTitle": "Turing Post TV",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              1
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 551,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-US"
+          }
+        },
+        {
+          "orderIndex": 7,
+          "youtubeVideoId": "lONyteDR4XE",
+          "title": "LLM Building Blocks & Transformer Alternatives",
+          "durationSeconds": 1629,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "LLM Building Blocks & Transformer Alternatives",
+            "covers": [
+              6
+            ],
+            "videoId": "lONyteDR4XE",
+            "captions": true,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UC_CzsS7UTjcxJ-xXp1ftxtA",
+            "rationale": "Covers: Emerging model paradigms and use cases.",
+            "thumbnail": "https://i.ytimg.com/vi/lONyteDR4XE/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.015Z",
+            "description": "",
+            "publishedAt": "2025-10-27T15:27:11Z",
+            "channelTitle": "Sebastian Raschka",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 1629,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-US"
           }
         }
       ],
@@ -9422,11 +10090,11 @@
         "backups": [],
         "coverage": {
           "total": 8,
-          "matched": 6
+          "matched": 8
         },
         "searched": 41,
-        "checkedAt": "2026-12-22T15:54:37.608Z",
-        "rationale": "6 parts cover 6 of 8 outline points.",
+        "checkedAt": "2026-12-25T17:50:09.068Z",
+        "rationale": "8 parts cover 8 of 8 outline points.",
         "waterfall": "4081ecceeca89b90d54de41806b19efe94d95af46224060a60c09197f0704d4e",
         "candidates": [
           {
@@ -9755,6 +10423,83 @@
         },
         {
           "orderIndex": 6,
+          "youtubeVideoId": "S1Ezy99fM_A",
+          "title": "How to pick LoRA fine-tuning parameters?",
+          "durationSeconds": 3826,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "How to pick LoRA fine-tuning parameters?",
+            "covers": [
+              5
+            ],
+            "videoId": "S1Ezy99fM_A",
+            "captions": true,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCruC3Lkt_-StdHlPiyWbPSg",
+            "rationale": "Covers: Adapter training hyperparameters and evaluation.",
+            "thumbnail": "https://i.ytimg.com/vi/S1Ezy99fM_A/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.014Z",
+            "description": "",
+            "publishedAt": "2024-05-24T05:11:07Z",
+            "channelTitle": "Trelis Research",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 3826,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-US"
+          }
+        },
+        {
+          "orderIndex": 7,
+          "youtubeVideoId": "ccq3AGPmgLw",
+          "title": "Why Fine Tuning Makes AI Forget",
+          "durationSeconds": 437,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 50,
+            "title": "Why Fine Tuning Makes AI Forget",
+            "covers": [
+              6
+            ],
+            "videoId": "ccq3AGPmgLw",
+            "captions": true,
+            "coverage": 0.25,
+            "evidence": {
+              "coverage": 11.25,
+              "duration": 9,
+              "language": 10,
+              "freshness": 9.95667126492509,
+              "credibility": 0,
+              "educational": 10
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCwrwQB61Kq2neVhPvbgSqFQ",
+            "estimated": true,
+            "rationale": "Covers: Overfitting, catastrophic forgetting and data mix.",
+            "thumbnail": "https://i.ytimg.com/vi/ccq3AGPmgLw/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.015Z",
+            "description": "",
+            "publishedAt": "2026-12-06T18:03:08Z",
+            "channelTitle": "Habboub's Lab",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              2,
+              6
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 437,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 8,
           "youtubeVideoId": "ZalNVkpZoUw",
           "title": "Serve Multiple LoRA Adapters on a Single GPU",
           "durationSeconds": 3422,
@@ -10294,11 +11039,11 @@
         ],
         "coverage": {
           "total": 8,
-          "matched": 6
+          "matched": 8
         },
         "searched": 944,
-        "checkedAt": "2026-12-22T15:54:37.610Z",
-        "rationale": "4 parts cover 6 of 8 outline points.",
+        "checkedAt": "2026-12-25T17:50:09.070Z",
+        "rationale": "6 parts cover 8 of 8 outline points.",
         "waterfall": "1eb591047c0af6d8d2099f938521b82e0ecddbf29dc669961270c8c1c05a014f",
         "candidates": [
           {
@@ -10618,6 +11363,38 @@
         },
         {
           "orderIndex": 4,
+          "youtubeVideoId": "lHt20Ink8Zs",
+          "title": "RL is an infrastructure problem now",
+          "durationSeconds": 1068,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "RL is an infrastructure problem now",
+            "covers": [
+              5
+            ],
+            "videoId": "lHt20Ink8Zs",
+            "captions": true,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCMUy_WsUIYbM_hKR9drb9dA",
+            "rationale": "Covers: Policy/ref model infrastructure.",
+            "thumbnail": "https://i.ytimg.com/vi/lHt20Ink8Zs/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.015Z",
+            "description": "",
+            "publishedAt": "2026-12-21T13:00:18Z",
+            "channelTitle": "Julia Turc",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 1068,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-US"
+          }
+        },
+        {
+          "orderIndex": 5,
           "youtubeVideoId": "quyqRIHRa60",
           "title": "Understanding Constitutional AI - the paper and key concepts",
           "durationSeconds": 675,
@@ -10646,6 +11423,51 @@
             "durationSeconds": 675,
             "languageConfirmed": true,
             "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 6,
+          "youtubeVideoId": "GhDEJiDlfns",
+          "title": "RewardBench: Evaluating Reward Models for Language Modeling",
+          "durationSeconds": 1227,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 41,
+            "title": "RewardBench: Evaluating Reward Models for Language Modeling",
+            "covers": [
+              7
+            ],
+            "videoId": "GhDEJiDlfns",
+            "captions": false,
+            "coverage": 0.25,
+            "evidence": {
+              "coverage": 11.25,
+              "duration": 12,
+              "language": 10,
+              "freshness": 7.696594400133935,
+              "credibility": 0,
+              "educational": 0
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCCkJI-ZJ0i3hUhare_oqZFQ",
+            "estimated": true,
+            "rationale": "Covers: Evaluating reward model quality.",
+            "thumbnail": "https://i.ytimg.com/vi/GhDEJiDlfns/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.014Z",
+            "description": "",
+            "publishedAt": "2024-03-21T03:51:06Z",
+            "channelTitle": "Arxiv Papers",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              1,
+              7
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 1227,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-US"
           }
         }
       ],
@@ -10994,11 +11816,11 @@
         "backups": [],
         "coverage": {
           "total": 8,
-          "matched": 7
+          "matched": 8
         },
         "searched": 80,
-        "checkedAt": "2026-12-22T15:54:37.613Z",
-        "rationale": "6 parts cover 7 of 8 outline points.",
+        "checkedAt": "2026-12-25T17:50:09.072Z",
+        "rationale": "7 parts cover 8 of 8 outline points.",
         "waterfall": "e5f5773ac5931efcb8c14f0092580331a9eeee10248dc22dccd6e55123186d02",
         "candidates": [
           {
@@ -11311,6 +12133,38 @@
             ],
             "defaultLanguage": "en",
             "durationSeconds": 844,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 7,
+          "youtubeVideoId": "H3YvlRBEx1I",
+          "title": "The Illusion of Thinking // The new Apple AI paper is...something",
+          "durationSeconds": 668,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "The Illusion of Thinking // The new Apple AI paper is...something",
+            "covers": [
+              7
+            ],
+            "videoId": "H3YvlRBEx1I",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UC9rTsvTxJnx1DNrDA3Rqa6A",
+            "rationale": "Covers: Reasoning prompt failure modes.",
+            "thumbnail": "https://i.ytimg.com/vi/H3YvlRBEx1I/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.014Z",
+            "description": "",
+            "publishedAt": "2025-06-11T16:45:22Z",
+            "channelTitle": "Dr. Trefor Bazett",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 668,
             "languageConfirmed": true,
             "defaultAudioLanguage": "en"
           }
@@ -11666,11 +12520,11 @@
         "backups": [],
         "coverage": {
           "total": 7,
-          "matched": 6
+          "matched": 7
         },
         "searched": 13,
-        "checkedAt": "2026-12-22T15:54:37.616Z",
-        "rationale": "6 parts cover 6 of 7 outline points.",
+        "checkedAt": "2026-12-25T17:50:09.073Z",
+        "rationale": "7 parts cover 7 of 7 outline points.",
         "waterfall": "4afa40d034de5a15c13ced0960e72e8a05676d5b912ce1e9319a0d2094e981ac",
         "candidates": [
           {
@@ -11976,6 +12830,38 @@
             "durationSeconds": 1564,
             "languageConfirmed": true,
             "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 7,
+          "youtubeVideoId": "BgfSCTdlvAA",
+          "title": "New \"task type\" embedding from the DeepMind team improves RAG search quality",
+          "durationSeconds": 494,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "New \"task type\" embedding from the DeepMind team improves RAG search quality",
+            "covers": [
+              6
+            ],
+            "videoId": "BgfSCTdlvAA",
+            "captions": true,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCJS9pqu9BzkAMNTmzNMNhvg",
+            "rationale": "Covers: Query/document embedding alignment.",
+            "thumbnail": "https://i.ytimg.com/vi/BgfSCTdlvAA/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.014Z",
+            "description": "",
+            "publishedAt": "2024-11-15T20:00:08Z",
+            "channelTitle": "Google Cloud Tech",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 494,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-US"
           }
         }
       ],
@@ -12919,11 +13805,11 @@
         "backups": [],
         "coverage": {
           "total": 8,
-          "matched": 7
+          "matched": 8
         },
         "searched": 953,
-        "checkedAt": "2026-12-22T15:54:37.620Z",
-        "rationale": "6 parts cover 7 of 8 outline points.",
+        "checkedAt": "2026-12-25T17:50:09.075Z",
+        "rationale": "7 parts cover 8 of 8 outline points.",
         "waterfall": "ece3ed39038b710af66335e531a1b47b045de81ac34901313456147341a962bd",
         "candidates": [
           {
@@ -13303,6 +14189,38 @@
         },
         {
           "orderIndex": 5,
+          "youtubeVideoId": "LRswXEc5chE",
+          "title": "A Semantic Cache using LangChain",
+          "durationSeconds": 1120,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "A Semantic Cache using LangChain",
+            "covers": [
+              5
+            ],
+            "videoId": "LRswXEc5chE",
+            "captions": true,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCD78lHSwYqMlyetR0_P4Vig",
+            "rationale": "Covers: Embedding caching and semantic caching.",
+            "thumbnail": "https://i.ytimg.com/vi/LRswXEc5chE/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.014Z",
+            "description": "",
+            "publishedAt": "2025-03-03T15:35:41Z",
+            "channelTitle": "Redis",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 1120,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 6,
           "youtubeVideoId": "QjYEyNo1Xpk",
           "title": "RAG Context Assembly: Evidence Packs and Citation Checks | AI Eng Vol 3 Ch 11",
           "durationSeconds": 404,
@@ -13346,7 +14264,7 @@
           }
         },
         {
-          "orderIndex": 6,
+          "orderIndex": 7,
           "youtubeVideoId": "9Dkz3ckRj8c",
           "title": "How to Test RAG Retrievers(Hands-On) | CampusX",
           "durationSeconds": 6422,
@@ -13391,11 +14309,11 @@
         "backups": [],
         "coverage": {
           "total": 8,
-          "matched": 6
+          "matched": 8
         },
         "searched": 11,
-        "checkedAt": "2026-12-22T15:54:37.621Z",
-        "rationale": "6 parts cover 6 of 8 outline points.",
+        "checkedAt": "2026-12-25T17:50:09.077Z",
+        "rationale": "8 parts cover 8 of 8 outline points.",
         "waterfall": "630e526f2912e3e0d67cab8d02503f8ed5294493ef21f711bc41cf04690eb794",
         "candidates": [
           {
@@ -13661,6 +14579,51 @@
         },
         {
           "orderIndex": 5,
+          "youtubeVideoId": "04ighIjMcAI",
+          "title": "Building adaptive RAG from scratch with Command-R",
+          "durationSeconds": 1674,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 41,
+            "title": "Building adaptive RAG from scratch with Command-R",
+            "covers": [
+              4
+            ],
+            "videoId": "04ighIjMcAI",
+            "captions": false,
+            "coverage": 0.25,
+            "evidence": {
+              "coverage": 11.25,
+              "duration": 12,
+              "language": 10,
+              "freshness": 7.729684659268554,
+              "credibility": 0,
+              "educational": 0
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCC-lyoTfSrcJzA1ab3APAgw",
+            "estimated": true,
+            "rationale": "Covers: Tool-based retrieval routing.",
+            "thumbnail": "https://i.ytimg.com/vi/04ighIjMcAI/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.014Z",
+            "description": "",
+            "publishedAt": "2024-04-04T15:56:05Z",
+            "channelTitle": "LangChain",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              0,
+              4
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 1674,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 6,
           "youtubeVideoId": "7KLzDljc6QE",
           "title": "RAG Evaluation Explained — RAGAS Metrics + 20 Interview Q&A You Must Know",
           "durationSeconds": 899,
@@ -13707,7 +14670,7 @@
           }
         },
         {
-          "orderIndex": 6,
+          "orderIndex": 7,
           "youtubeVideoId": "-wGzSnhQKPM",
           "title": "RAG - but with Verified Citations!",
           "durationSeconds": 2010,
@@ -13736,6 +14699,51 @@
             "durationSeconds": 2010,
             "languageConfirmed": true,
             "defaultAudioLanguage": "en-IE"
+          }
+        },
+        {
+          "orderIndex": 8,
+          "youtubeVideoId": "X0wq8LvJ3Ec",
+          "title": "The different types of RAG implementation (and which one is best)",
+          "durationSeconds": 724,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 45,
+            "title": "The different types of RAG implementation (and which one is best)",
+            "covers": [
+              7
+            ],
+            "videoId": "X0wq8LvJ3Ec",
+            "captions": false,
+            "coverage": 0.25,
+            "evidence": {
+              "coverage": 11.25,
+              "duration": 9,
+              "language": 10,
+              "freshness": 9.213930345437127,
+              "credibility": 0,
+              "educational": 6
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCGNSFAtTqsJnQ0pamtSkBpA",
+            "estimated": true,
+            "rationale": "Covers: RAG architecture selection.",
+            "thumbnail": "https://i.ytimg.com/vi/X0wq8LvJ3Ec/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.015Z",
+            "description": "",
+            "publishedAt": "2026-01-15T05:00:43Z",
+            "channelTitle": "NetApp Instaclustr",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              1,
+              7
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 724,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
           }
         }
       ],
@@ -15082,11 +16090,11 @@
         "backups": [],
         "coverage": {
           "total": 8,
-          "matched": 7
+          "matched": 8
         },
         "searched": 122,
-        "checkedAt": "2026-12-22T15:54:37.631Z",
-        "rationale": "6 parts cover 7 of 8 outline points.",
+        "checkedAt": "2026-12-25T17:50:09.079Z",
+        "rationale": "7 parts cover 8 of 8 outline points.",
         "waterfall": "e7190bd1967375306cc6ab0061000442936b667b102be509982113da91a349f7",
         "candidates": [
           {
@@ -15550,6 +16558,50 @@
             "durationSeconds": 2211,
             "languageConfirmed": true,
             "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 7,
+          "youtubeVideoId": "IMwLExspNgE",
+          "title": "AI Agents vs Workflows: Which One Should You Choose?",
+          "durationSeconds": 1083,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 43,
+            "title": "AI Agents vs Workflows: Which One Should You Choose?",
+            "covers": [
+              7
+            ],
+            "videoId": "IMwLExspNgE",
+            "captions": false,
+            "coverage": 0.125,
+            "evidence": {
+              "coverage": 5.625,
+              "duration": 12,
+              "language": 10,
+              "freshness": 8.936502272062302,
+              "credibility": 0,
+              "educational": 6
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCFlzajVv85qdx_WJfbcjhVw",
+            "estimated": true,
+            "rationale": "Covers: When autonomous agents beat workflows.",
+            "thumbnail": "https://i.ytimg.com/vi/IMwLExspNgE/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.014Z",
+            "description": "",
+            "publishedAt": "2025-09-15T14:41:26Z",
+            "channelTitle": "Michele Torti",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              7
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 1083,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-US"
           }
         }
       ],
@@ -19393,11 +20445,11 @@
         "backups": [],
         "coverage": {
           "total": 7,
-          "matched": 6
+          "matched": 7
         },
         "searched": 954,
-        "checkedAt": "2026-12-22T15:54:37.642Z",
-        "rationale": "6 parts cover 6 of 7 outline points.",
+        "checkedAt": "2026-12-25T17:50:09.081Z",
+        "rationale": "7 parts cover 7 of 7 outline points.",
         "waterfall": "b586fc260647146faae322a1eac44f176cad519e038ae62d023f0cc428b67de7",
         "candidates": [
           {
@@ -19777,6 +20829,50 @@
             "languageConfirmed": true,
             "defaultAudioLanguage": "en-US"
           }
+        },
+        {
+          "orderIndex": 7,
+          "youtubeVideoId": "-OUmHDuaPPA",
+          "title": "What is LLM Red Teaming? How Generative AI Safety Testing Works",
+          "durationSeconds": 781,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 44,
+            "title": "What is LLM Red Teaming? How Generative AI Safety Testing Works",
+            "covers": [
+              6
+            ],
+            "videoId": "-OUmHDuaPPA",
+            "captions": true,
+            "coverage": 0.14285714285714285,
+            "evidence": {
+              "coverage": 6.428571428571428,
+              "duration": 9,
+              "language": 10,
+              "freshness": 8.580661206782729,
+              "credibility": 0,
+              "educational": 10
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCrnY0mjgFXhwzUus_a35WcA",
+            "estimated": true,
+            "rationale": "Covers: Safety evaluation and reporting.",
+            "thumbnail": "https://i.ytimg.com/vi/-OUmHDuaPPA/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.014Z",
+            "description": "",
+            "publishedAt": "2025-04-12T15:31:38Z",
+            "channelTitle": "AI Lingua",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              0
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 781,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
         }
       ],
       "fallbackSuggestions": []
@@ -19792,11 +20888,11 @@
         "backups": [],
         "coverage": {
           "total": 7,
-          "matched": 6
+          "matched": 7
         },
         "searched": 31,
-        "checkedAt": "2026-12-22T15:54:37.643Z",
-        "rationale": "6 parts cover 6 of 7 outline points.",
+        "checkedAt": "2026-12-25T17:50:09.082Z",
+        "rationale": "7 parts cover 7 of 7 outline points.",
         "waterfall": "b7b7f4a7a23685fffdd84da8e2d13190171a268314bdbba38e480a33be7b478c",
         "candidates": [
           {
@@ -20104,6 +21200,50 @@
             "durationSeconds": 3255,
             "languageConfirmed": true,
             "defaultAudioLanguage": "en-GB"
+          }
+        },
+        {
+          "orderIndex": 7,
+          "youtubeVideoId": "UJy-zvWMs4g",
+          "title": "Vision Language Models: Leaderboards, Evaluation Benchmarks, and Learning",
+          "durationSeconds": 1642,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 36,
+            "title": "Vision Language Models: Leaderboards, Evaluation Benchmarks, and Learning",
+            "covers": [
+              6
+            ],
+            "videoId": "UJy-zvWMs4g",
+            "captions": false,
+            "coverage": 0.14285714285714285,
+            "evidence": {
+              "coverage": 6.428571428571428,
+              "duration": 12,
+              "language": 10,
+              "freshness": 7.750032504531397,
+              "credibility": 0,
+              "educational": 0
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UC-zVytOQB62OwMhKRi0TDvg",
+            "estimated": true,
+            "rationale": "Covers: Multimodal alignment and evaluation.",
+            "thumbnail": "https://i.ytimg.com/vi/UJy-zvWMs4g/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.015Z",
+            "description": "",
+            "publishedAt": "2024-04-13T13:58:40Z",
+            "channelTitle": "AI Anytime",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              4
+            ],
+            "defaultLanguage": "en-IN",
+            "durationSeconds": 1642,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-IN"
           }
         }
       ],
@@ -20471,11 +21611,11 @@
         ],
         "coverage": {
           "total": 7,
-          "matched": 6
+          "matched": 7
         },
         "searched": 896,
-        "checkedAt": "2026-12-22T15:54:37.645Z",
-        "rationale": "6 parts cover 6 of 7 outline points.",
+        "checkedAt": "2026-12-25T17:50:09.084Z",
+        "rationale": "7 parts cover 7 of 7 outline points.",
         "waterfall": "470ca61d6c0b8c54dda7c08cbdc80c0092d9dd4a51f83f5dca927850b7dc19f5",
         "candidates": [
           {
@@ -20932,6 +22072,38 @@
             "durationSeconds": 591,
             "languageConfirmed": true,
             "defaultAudioLanguage": "en-US"
+          }
+        },
+        {
+          "orderIndex": 7,
+          "youtubeVideoId": "zfdPb3DLqXA",
+          "title": "AI Bias Detection in Image Generators",
+          "durationSeconds": 1160,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "AI Bias Detection in Image Generators",
+            "covers": [
+              6
+            ],
+            "videoId": "zfdPb3DLqXA",
+            "captions": true,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCIf6t3gpKr_D46xuWlj9UAQ",
+            "rationale": "Covers: Safety, bias and evaluation for generative media.",
+            "thumbnail": "https://i.ytimg.com/vi/zfdPb3DLqXA/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.015Z",
+            "description": "",
+            "publishedAt": "2025-01-27T21:03:02Z",
+            "channelTitle": "Knowledge at Wharton",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 1160,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
           }
         }
       ],
@@ -23159,11 +24331,11 @@
         "backups": [],
         "coverage": {
           "total": 7,
-          "matched": 6
+          "matched": 7
         },
         "searched": 897,
-        "checkedAt": "2026-12-22T15:54:37.654Z",
-        "rationale": "5 parts cover 6 of 7 outline points.",
+        "checkedAt": "2026-12-25T17:50:09.086Z",
+        "rationale": "6 parts cover 7 of 7 outline points.",
         "waterfall": "1413754e9352ff18f4e67e43f189d67307ebbfe8417a50831c29c981f99a9da5",
         "candidates": [
           {
@@ -23516,6 +24688,38 @@
             "languageConfirmed": true,
             "defaultAudioLanguage": "en"
           }
+        },
+        {
+          "orderIndex": 6,
+          "youtubeVideoId": "aTk90v2NjFY",
+          "title": "How to Measure Voice Agent Quality: Introducing the VAQI Benchmark",
+          "durationSeconds": 440,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "How to Measure Voice Agent Quality: Introducing the VAQI Benchmark",
+            "covers": [
+              6
+            ],
+            "videoId": "aTk90v2NjFY",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCZD2IkWTzZvajgiy9CjNfxA",
+            "rationale": "Covers: Barge-in evaluation metrics.",
+            "thumbnail": "https://i.ytimg.com/vi/aTk90v2NjFY/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.015Z",
+            "description": "",
+            "publishedAt": "2025-06-16T13:28:47Z",
+            "channelTitle": "Deepgram",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 440,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-US"
+          }
         }
       ],
       "fallbackSuggestions": []
@@ -23531,11 +24735,11 @@
         "backups": [],
         "coverage": {
           "total": 7,
-          "matched": 4
+          "matched": 5
         },
         "searched": 929,
-        "checkedAt": "2026-12-22T15:54:37.654Z",
-        "rationale": "4 parts cover 4 of 7 outline points.",
+        "checkedAt": "2026-12-25T17:50:09.087Z",
+        "rationale": "5 parts cover 5 of 7 outline points.",
         "waterfall": "333ef9175b46f52e2b2ae0d5b46e931c28509e10f104f848b29c1c231ea799ad",
         "candidates": [
           {
@@ -23806,6 +25010,38 @@
         },
         {
           "orderIndex": 3,
+          "youtubeVideoId": "c6t4q0tE61E",
+          "title": "How to Build Reliable Voice Agents with LiveKit: Interruptions & Handoffs",
+          "durationSeconds": 1350,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "How to Build Reliable Voice Agents with LiveKit: Interruptions & Handoffs",
+            "covers": [
+              3
+            ],
+            "videoId": "c6t4q0tE61E",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCjCYGoX0EzoYRYRX3c6gGHA",
+            "rationale": "Covers: Overlap-aware turn state.",
+            "thumbnail": "https://i.ytimg.com/vi/c6t4q0tE61E/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.015Z",
+            "description": "",
+            "publishedAt": "2026-08-10T13:15:25Z",
+            "channelTitle": "Arindam Majumder",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 1350,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-IN"
+          }
+        },
+        {
+          "orderIndex": 4,
           "youtubeVideoId": "kxu0yL2kJgY",
           "title": "Langchain Conversation Summary Memory vs Conversation Summary Buffer Memory | Chatbot #ai #llm #rag",
           "durationSeconds": 2652,
@@ -23849,7 +25085,7 @@
           }
         },
         {
-          "orderIndex": 4,
+          "orderIndex": 5,
           "youtubeVideoId": "2nHM-2I19vo",
           "title": "Smart Turn vs LiveKit turn detector: end-of-turn detection explained for voice agents (29 min)",
           "durationSeconds": 1753,
@@ -23894,11 +25130,11 @@
         "backups": [],
         "coverage": {
           "total": 7,
-          "matched": 6
+          "matched": 7
         },
         "searched": 12,
-        "checkedAt": "2026-12-22T15:54:37.655Z",
-        "rationale": "4 parts cover 6 of 7 outline points.",
+        "checkedAt": "2026-12-25T17:50:09.088Z",
+        "rationale": "5 parts cover 7 of 7 outline points.",
         "waterfall": "708f8d36f5ab3dfae2d874998a0f855224553f4d9f90aa15507cba713464d15d",
         "candidates": [
           {
@@ -23994,6 +25230,38 @@
         },
         {
           "orderIndex": 2,
+          "youtubeVideoId": "4XqexiQSx_Y",
+          "title": "Reinforcement Learning with GRPO, Clearly Explained!!!",
+          "durationSeconds": 1591,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Reinforcement Learning with GRPO, Clearly Explained!!!",
+            "covers": [
+              1
+            ],
+            "videoId": "4XqexiQSx_Y",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCtYLUTtgS3k1Fg4y5tAhLbw",
+            "rationale": "Covers: GRPO benchmarks for full-duplex voice agents.",
+            "thumbnail": "https://i.ytimg.com/vi/4XqexiQSx_Y/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.014Z",
+            "description": "",
+            "publishedAt": "2026-11-16T05:00:36Z",
+            "channelTitle": "StatQuest with Josh Starmer",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 1591,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 3,
           "youtubeVideoId": "LDN-OdKPc-0",
           "title": "GLM-4-Voice explained: the open voice chatbot trained on speech that was never audio (30 min)",
           "durationSeconds": 1887,
@@ -24038,7 +25306,7 @@
           }
         },
         {
-          "orderIndex": 3,
+          "orderIndex": 4,
           "youtubeVideoId": "ycSxhQTKX7Y",
           "title": "Fix Your Al Voice Agent Before Users Break It",
           "durationSeconds": 682,
@@ -24083,7 +25351,7 @@
           }
         },
         {
-          "orderIndex": 4,
+          "orderIndex": 5,
           "youtubeVideoId": "M8__xPTqzhY",
           "title": "Voice agent testing explained: task success, latency, barge-in, not just word errors (30 min)",
           "durationSeconds": 1850,
@@ -24834,11 +26102,11 @@
         "backups": [],
         "coverage": {
           "total": 7,
-          "matched": 5
+          "matched": 7
         },
         "searched": 918,
-        "checkedAt": "2026-12-22T15:54:37.660Z",
-        "rationale": "6 parts cover 5 of 7 outline points.",
+        "checkedAt": "2026-12-25T17:50:09.090Z",
+        "rationale": "8 parts cover 7 of 7 outline points.",
         "waterfall": "c25e3dbea30fe9e38df285abbbd0a2d6a2d4bbcc62cc409dfa4ea63cd4d527b1",
         "candidates": [
           {
@@ -25125,6 +26393,82 @@
         },
         {
           "orderIndex": 4,
+          "youtubeVideoId": "zSpIJe9lKqM",
+          "title": "Gathering user input - Getting Started with Twilio Voice",
+          "durationSeconds": 517,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Gathering user input - Getting Started with Twilio Voice",
+            "covers": [
+              3
+            ],
+            "videoId": "zSpIJe9lKqM",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCD3Gb1HmUfDUa11cLVIezkA",
+            "rationale": "Covers: DTMF detection and handling.",
+            "thumbnail": "https://i.ytimg.com/vi/zSpIJe9lKqM/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.015Z",
+            "description": "",
+            "publishedAt": "2022-03-22T12:15:03Z",
+            "channelTitle": "TwilioDevs",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 517,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-US"
+          }
+        },
+        {
+          "orderIndex": 5,
+          "youtubeVideoId": "4qrJOseCuoo",
+          "title": "How to use AMD Answering Machine Detection on Asterisk",
+          "durationSeconds": 556,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 33,
+            "title": "How to use AMD Answering Machine Detection on Asterisk",
+            "covers": [
+              4
+            ],
+            "videoId": "4qrJOseCuoo",
+            "captions": false,
+            "coverage": 0.14285714285714285,
+            "evidence": {
+              "coverage": 6.428571428571428,
+              "duration": 9,
+              "language": 10,
+              "freshness": 7.291384191420345,
+              "credibility": 0,
+              "educational": 0
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCvTQ6WM-MSvCFVNCEtI6HPg",
+            "estimated": true,
+            "rationale": "Covers: Answering machine detection (AMD).",
+            "thumbnail": "https://i.ytimg.com/vi/4qrJOseCuoo/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.014Z",
+            "description": "",
+            "publishedAt": "2023-09-25T13:21:52Z",
+            "channelTitle": "LinuxHelp",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              4
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 556,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 6,
           "youtubeVideoId": "MOcrBtIgIWo",
           "title": "Retell AI Outbound Calling: The Complete Guide",
           "durationSeconds": 1868,
@@ -25156,7 +26500,7 @@
           }
         },
         {
-          "orderIndex": 5,
+          "orderIndex": 7,
           "youtubeVideoId": "TQRWht58WRg",
           "title": "AI Cold Calling Laws Explained (TCPA Basics)",
           "durationSeconds": 679,
@@ -25188,7 +26532,7 @@
           }
         },
         {
-          "orderIndex": 6,
+          "orderIndex": 8,
           "youtubeVideoId": "SuwmPIkOWhI",
           "title": "How to Connect Your Voice Agent to ANY Business Phone System (Full Guide)",
           "durationSeconds": 1015,
@@ -25233,11 +26577,11 @@
         "backups": [],
         "coverage": {
           "total": 7,
-          "matched": 3
+          "matched": 6
         },
         "searched": 6,
-        "checkedAt": "2026-12-22T15:54:37.660Z",
-        "rationale": "3 parts cover 3 of 7 outline points.",
+        "checkedAt": "2026-12-25T17:50:09.094Z",
+        "rationale": "6 parts cover 6 of 7 outline points.",
         "waterfall": "5b70378b5b5b49098401439ffc09822884b4e0347ff0cd4ea5dee13b98eb4220",
         "candidates": [
           {
@@ -25320,6 +26664,50 @@
         },
         {
           "orderIndex": 2,
+          "youtubeVideoId": "RU7K3brWKPc",
+          "title": "Call Transfer with AI Voice Agents | Retell AI Tutorial",
+          "durationSeconds": 797,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 50,
+            "title": "Call Transfer with AI Voice Agents | Retell AI Tutorial",
+            "covers": [
+              1
+            ],
+            "videoId": "RU7K3brWKPc",
+            "captions": false,
+            "coverage": 0.14285714285714285,
+            "evidence": {
+              "coverage": 6.428571428571428,
+              "duration": 9,
+              "language": 10,
+              "freshness": 8.811143219330157,
+              "credibility": 0,
+              "educational": 16
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UC6yJlQ2wi4JF3utPickt9QQ",
+            "estimated": true,
+            "rationale": "Covers: Transfer failure detection and fallback.",
+            "thumbnail": "https://i.ytimg.com/vi/RU7K3brWKPc/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.014Z",
+            "description": "",
+            "publishedAt": "2025-07-22T16:00:49Z",
+            "channelTitle": "Tommy Chryst",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              0
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 797,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 3,
           "youtubeVideoId": "bc9kI5TRhX4",
           "title": "Production Voice AI Workflows: Consent and Escalations",
           "durationSeconds": 763,
@@ -25371,7 +26759,7 @@
           }
         },
         {
-          "orderIndex": 3,
+          "orderIndex": 4,
           "youtubeVideoId": "z6l5nyE_6-I",
           "title": "Voice Agent observability with LangSmith",
           "durationSeconds": 458,
@@ -25401,6 +26789,94 @@
             "languageConfirmed": true,
             "defaultAudioLanguage": "en"
           }
+        },
+        {
+          "orderIndex": 5,
+          "youtubeVideoId": "uinxJe-AaBU",
+          "title": "I Built a Voice Agent That Handles Real Interruptions: LangGraph + Redis Checkpointing in Production",
+          "durationSeconds": 1185,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 44,
+            "title": "I Built a Voice Agent That Handles Real Interruptions: LangGraph + Redis Checkpointing in Production",
+            "covers": [
+              5
+            ],
+            "videoId": "uinxJe-AaBU",
+            "captions": false,
+            "coverage": 0.14285714285714285,
+            "evidence": {
+              "coverage": 6.428571428571428,
+              "duration": 12,
+              "language": 10,
+              "freshness": 9.502258935723884,
+              "credibility": 0,
+              "educational": 6
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCTNBKXpwWwnlXxDYUaNz3Qw",
+            "estimated": true,
+            "rationale": "Covers: Call state persistence.",
+            "thumbnail": "https://i.ytimg.com/vi/uinxJe-AaBU/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.015Z",
+            "description": "",
+            "publishedAt": "2026-05-21T13:59:53Z",
+            "channelTitle": "Edward Blake",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              5
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 1185,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-US"
+          }
+        },
+        {
+          "orderIndex": 6,
+          "youtubeVideoId": "NUmOZ3nnS7I",
+          "title": "Incident Management in SRE Explained (Google SRE Book)",
+          "durationSeconds": 1138,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 38,
+            "title": "Incident Management in SRE Explained (Google SRE Book)",
+            "covers": [
+              6
+            ],
+            "videoId": "NUmOZ3nnS7I",
+            "captions": false,
+            "coverage": 0.14285714285714285,
+            "evidence": {
+              "coverage": 6.428571428571428,
+              "duration": 12,
+              "language": 10,
+              "freshness": 9.803137699159631,
+              "credibility": 0,
+              "educational": 0
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCh7dyZMOHspOSnDYTNfyMSA",
+            "estimated": true,
+            "rationale": "Covers: Production voice incident runbooks.",
+            "thumbnail": "https://i.ytimg.com/vi/NUmOZ3nnS7I/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.014Z",
+            "description": "",
+            "publishedAt": "2026-09-30T11:00:07Z",
+            "channelTitle": "Tech Tutorials with Piyush",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              5
+            ],
+            "defaultLanguage": "en-IN",
+            "durationSeconds": 1138,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-CA"
+          }
         }
       ],
       "fallbackSuggestions": []
@@ -25416,11 +26892,11 @@
         "backups": [],
         "coverage": {
           "total": 7,
-          "matched": 6
+          "matched": 7
         },
         "searched": 11,
-        "checkedAt": "2026-12-22T15:54:37.661Z",
-        "rationale": "5 parts cover 6 of 7 outline points.",
+        "checkedAt": "2026-12-25T17:50:09.097Z",
+        "rationale": "6 parts cover 7 of 7 outline points.",
         "waterfall": "1d13390fbe883d56e22951915ee9a596077e3de5ebf6f3e563fee6cc1e3d4279",
         "candidates": [
           {
@@ -25601,6 +27077,38 @@
         },
         {
           "orderIndex": 4,
+          "youtubeVideoId": "qDiqnZ6A6is",
+          "title": "How To Capture Emails with 100% Accuracy (Voice AI Agent Tutorial)",
+          "durationSeconds": 1808,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "How To Capture Emails with 100% Accuracy (Voice AI Agent Tutorial)",
+            "covers": [
+              3
+            ],
+            "videoId": "qDiqnZ6A6is",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UC_Zlfeeie_hiRUJckqEp8hg",
+            "rationale": "Covers: Confirm/correct flows and read-back.",
+            "thumbnail": "https://i.ytimg.com/vi/qDiqnZ6A6is/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.015Z",
+            "description": "",
+            "publishedAt": "2025-11-13T22:02:13Z",
+            "channelTitle": "Alejo Pijuan",
+            "privacyStatus": "public",
+            "defaultLanguage": "en-US",
+            "durationSeconds": 1808,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-US"
+          }
+        },
+        {
+          "orderIndex": 5,
           "youtubeVideoId": "Au_QMaUsBVo",
           "title": "Beginner's Guide to Multi-Agent Voice Systems In Retell AI (Full Walkthrough)",
           "durationSeconds": 1285,
@@ -25647,7 +27155,7 @@
           }
         },
         {
-          "orderIndex": 5,
+          "orderIndex": 6,
           "youtubeVideoId": "SPZESugYsHo",
           "title": "Build Voice AI Call Analytics with Vapi End-of-Call Reports, GoHighLevel & Supabase",
           "durationSeconds": 2371,
@@ -26479,11 +27987,11 @@
         "backups": [],
         "coverage": {
           "total": 7,
-          "matched": 5
+          "matched": 7
         },
         "searched": 871,
-        "checkedAt": "2026-12-22T15:54:37.666Z",
-        "rationale": "4 parts cover 5 of 7 outline points.",
+        "checkedAt": "2026-12-25T17:53:31.355Z",
+        "rationale": "6 parts cover 7 of 7 outline points.",
         "waterfall": "c5d689b362d97d261faad671645bb1364ef8dd4b010b1d98900baf4fab099f0d",
         "candidates": [
           {
@@ -26668,6 +28176,38 @@
         },
         {
           "orderIndex": 3,
+          "youtubeVideoId": "1CERl6k8FJg",
+          "title": "CosyVoice 3 explained: a million hours, 9 languages, but does it clone better in the wild? (29 min)",
+          "durationSeconds": 1870,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "CosyVoice 3 explained: a million hours, 9 languages, but does it clone better in the wild? (29 min)",
+            "covers": [
+              3
+            ],
+            "videoId": "1CERl6k8FJg",
+            "captions": true,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCOJKepKP1fOkkDC2y-kRfeQ",
+            "rationale": "Covers: FSQ (finite scalar quantization) audio tokens.",
+            "thumbnail": "https://i.ytimg.com/vi/1CERl6k8FJg/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:53:31.343Z",
+            "description": "",
+            "publishedAt": "2026-12-21T17:24:04Z",
+            "channelTitle": "speech world",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 1870,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 4,
           "youtubeVideoId": "824P0Y37rLQ",
           "title": "Neural audio codecs explained: SoundStream, EnCodec and RVQ, audio as tokens (30 min)",
           "durationSeconds": 1909,
@@ -26711,7 +28251,52 @@
           }
         },
         {
-          "orderIndex": 4,
+          "orderIndex": 5,
+          "youtubeVideoId": "m5J4Dfa46nw",
+          "title": "Moshi explained: Kyutai’s full-duplex speech LLM that listens while it talks (Mimi, Inner Monologue)",
+          "durationSeconds": 397,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 52,
+            "title": "Moshi explained: Kyutai’s full-duplex speech LLM that listens while it talks (Mimi, Inner Monologue)",
+            "covers": [
+              5
+            ],
+            "videoId": "m5J4Dfa46nw",
+            "captions": true,
+            "coverage": 0.2857142857142857,
+            "evidence": {
+              "coverage": 12.857142857142856,
+              "duration": 9,
+              "language": 10,
+              "freshness": 9.88007000548204,
+              "credibility": 0,
+              "educational": 10
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCOJKepKP1fOkkDC2y-kRfeQ",
+            "estimated": true,
+            "rationale": "Covers: S2S (speech-to-speech) training data.",
+            "thumbnail": "https://i.ytimg.com/vi/m5J4Dfa46nw/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:53:31.344Z",
+            "description": "",
+            "publishedAt": "2026-11-03T04:19:28Z",
+            "channelTitle": "speech world",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              0,
+              4
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 397,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 6,
           "youtubeVideoId": "7EoYnMOHR5A",
           "title": "Best Way to Add 100+ Languages to Your Voice AI Agent (Vapi Tutorial)",
           "durationSeconds": 522,
@@ -27154,11 +28739,11 @@
         "backups": [],
         "coverage": {
           "total": 7,
-          "matched": 5
+          "matched": 7
         },
         "searched": 936,
-        "checkedAt": "2026-12-22T15:54:37.667Z",
-        "rationale": "4 parts cover 5 of 7 outline points.",
+        "checkedAt": "2026-12-25T17:50:09.100Z",
+        "rationale": "6 parts cover 7 of 7 outline points.",
         "waterfall": "1902655061ee31682dfed342cb1fa6b92985d0181d041fabd4d7e2201ba5941c",
         "candidates": [
           {
@@ -27413,6 +28998,38 @@
         },
         {
           "orderIndex": 2,
+          "youtubeVideoId": "KCyL4NN10QA",
+          "title": "WebSockets Performance Testing | K6 WebSockets Testing CaseStudy | Grafana Office Hours (Part 6)",
+          "durationSeconds": 1170,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "WebSockets Performance Testing | K6 WebSockets Testing CaseStudy | Grafana Office Hours (Part 6)",
+            "covers": [
+              2
+            ],
+            "videoId": "KCyL4NN10QA",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCqjQWK-mNPgn9HcJdoLNxlw",
+            "rationale": "Covers: Load testing realtime audio pipelines.",
+            "thumbnail": "https://i.ytimg.com/vi/KCyL4NN10QA/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.014Z",
+            "description": "",
+            "publishedAt": "2023-10-08T08:54:49Z",
+            "channelTitle": "Huzaifa Asif ",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 1170,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 3,
           "youtubeVideoId": "4hRhhSTkjis",
           "title": "AI Voice Agent Course | #11 Fallback Handling (STT, LLM, TTS Failures Explained)",
           "durationSeconds": 757,
@@ -27464,7 +29081,7 @@
           }
         },
         {
-          "orderIndex": 3,
+          "orderIndex": 4,
           "youtubeVideoId": "KENbu2e7myY",
           "title": "Deploy Voice AI Agents to Production with Full Observability",
           "durationSeconds": 1129,
@@ -27508,7 +29125,7 @@
           }
         },
         {
-          "orderIndex": 4,
+          "orderIndex": 5,
           "youtubeVideoId": "Onik41ViaTE",
           "title": "How to Make Your AI Voice Agents HIPAA Compliant",
           "durationSeconds": 769,
@@ -27550,6 +29167,38 @@
             "languageConfirmed": true,
             "defaultAudioLanguage": "en"
           }
+        },
+        {
+          "orderIndex": 6,
+          "youtubeVideoId": "Fv0nwb1Qn6A",
+          "title": "Blameless Postmortem Culture In Software Engineering",
+          "durationSeconds": 563,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Blameless Postmortem Culture In Software Engineering",
+            "covers": [
+              6
+            ],
+            "videoId": "Fv0nwb1Qn6A",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCaO6VoaYJv4kS-TQO_M-N_g",
+            "rationale": "Covers: Incident response for voice outages.",
+            "thumbnail": "https://i.ytimg.com/vi/Fv0nwb1Qn6A/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.014Z",
+            "description": "",
+            "publishedAt": "2020-05-17T13:30:01Z",
+            "channelTitle": "Clément Mihailescu",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 563,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
         }
       ],
       "fallbackSuggestions": []
@@ -27565,11 +29214,11 @@
         "backups": [],
         "coverage": {
           "total": 7,
-          "matched": 5
+          "matched": 7
         },
         "searched": 9,
-        "checkedAt": "2026-12-22T15:54:37.669Z",
-        "rationale": "5 parts cover 5 of 7 outline points.",
+        "checkedAt": "2026-12-25T17:50:09.102Z",
+        "rationale": "7 parts cover 7 of 7 outline points.",
         "waterfall": "804a54d83955e041485eb0a59cec1f401b99994bc96fd7420d33a3137b1fcaf8",
         "candidates": [
           {
@@ -27670,6 +29319,38 @@
         },
         {
           "orderIndex": 2,
+          "youtubeVideoId": "h5E2GMudS5E",
+          "title": "How to Build and Deploy an AI Voice Agent using Pipecat",
+          "durationSeconds": 560,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "How to Build and Deploy an AI Voice Agent using Pipecat",
+            "covers": [
+              1
+            ],
+            "videoId": "h5E2GMudS5E",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCtatfZMf-8EkIwASXM4ts0A",
+            "rationale": "Covers: Realtime pipeline integration and versioning.",
+            "thumbnail": "https://i.ytimg.com/vi/h5E2GMudS5E/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.015Z",
+            "description": "",
+            "publishedAt": "2025-07-02T20:05:03Z",
+            "channelTitle": "AssemblyAI",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 560,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-US"
+          }
+        },
+        {
+          "orderIndex": 3,
           "youtubeVideoId": "zh2_pqoEC4g",
           "title": "AI voice laws explained: consent, deepfake labels and watermarks in India, EU and US (29 min)",
           "durationSeconds": 1813,
@@ -27701,7 +29382,39 @@
           }
         },
         {
-          "orderIndex": 3,
+          "orderIndex": 4,
+          "youtubeVideoId": "0vcZgmKbhK4",
+          "title": "LLM Evals in CI, Shadow and Canary Release | LLM Evaluation Part 4",
+          "durationSeconds": 973,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "LLM Evals in CI, Shadow and Canary Release | LLM Evaluation Part 4",
+            "covers": [
+              3
+            ],
+            "videoId": "0vcZgmKbhK4",
+            "captions": true,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UC_LWT3ZAweh3Dycl1m_VQBA",
+            "rationale": "Covers: Audio/prompt/model rollout strategies.",
+            "thumbnail": "https://i.ytimg.com/vi/0vcZgmKbhK4/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.014Z",
+            "description": "",
+            "publishedAt": "2026-12-14T20:49:07Z",
+            "channelTitle": "Dev With Data",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 973,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 5,
           "youtubeVideoId": "AGMc9z-iPQI",
           "title": "MASTER Voice Agent Testing in 20 Minutes (Retell AI Guide)",
           "durationSeconds": 1200,
@@ -27733,7 +29446,7 @@
           }
         },
         {
-          "orderIndex": 4,
+          "orderIndex": 6,
           "youtubeVideoId": "sQvPju_Qd78",
           "title": "Running real-time applications on Modal: Low-Latency Voice Agents",
           "durationSeconds": 3413,
@@ -27765,7 +29478,7 @@
           }
         },
         {
-          "orderIndex": 5,
+          "orderIndex": 7,
           "youtubeVideoId": "ShdKs9HzXfE",
           "title": "Most Agentic AI Demos Fail This Production Checklist",
           "durationSeconds": 740,
@@ -28128,11 +29841,11 @@
         "backups": [],
         "coverage": {
           "total": 8,
-          "matched": 7
+          "matched": 8
         },
         "searched": 77,
-        "checkedAt": "2026-12-22T15:54:37.672Z",
-        "rationale": "6 parts cover 7 of 8 outline points.",
+        "checkedAt": "2026-12-25T17:50:09.104Z",
+        "rationale": "7 parts cover 8 of 8 outline points.",
         "waterfall": "e10bd13d3a888f843918f220ffedcb3b8a9448cc3d43cc2569758e659d365e7d",
         "candidates": [
           {
@@ -28454,6 +30167,50 @@
         },
         {
           "orderIndex": 6,
+          "youtubeVideoId": "j4AmIK6OvHc",
+          "title": "Latency Is a Budget. Humanlike Is the Goal. — Jesse Hall, LiveKit",
+          "durationSeconds": 1021,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 43,
+            "title": "Latency Is a Budget. Humanlike Is the Goal. — Jesse Hall, LiveKit",
+            "covers": [
+              5
+            ],
+            "videoId": "j4AmIK6OvHc",
+            "captions": false,
+            "coverage": 0.125,
+            "evidence": {
+              "coverage": 5.625,
+              "duration": 12,
+              "language": 10,
+              "freshness": 9.827331712408421,
+              "credibility": 0,
+              "educational": 6
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCLKPca3kwwd-B59HNr-_lvA",
+            "estimated": true,
+            "rationale": "Covers: Voice AI systems and latency budget questions.",
+            "thumbnail": "https://i.ytimg.com/vi/j4AmIK6OvHc/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.015Z",
+            "description": "",
+            "publishedAt": "2026-10-11T01:30:13Z",
+            "channelTitle": "AI Engineer",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              5
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 1021,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 7,
           "youtubeVideoId": "R1643i27GjM",
           "title": "AI Engineer Interviews: 5 Areas to Prepare (With Real Examples)",
           "durationSeconds": 1743,

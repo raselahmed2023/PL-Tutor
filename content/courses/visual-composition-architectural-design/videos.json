@@ -15,8 +15,8 @@
           "matched": 6
         },
         "searched": 177,
-        "checkedAt": "2026-12-22T15:54:55.970Z",
-        "rationale": "5 parts cover 6 of 6 outline points.",
+        "checkedAt": "2026-12-25T18:15:51.324Z",
+        "rationale": "8 parts cover 6 of 6 outline points.",
         "waterfall": "1f16d297dc3fae5d639d213606a8730719cff380e2e43aea8c6e0df8d9bbf56e",
         "candidates": [
           {
@@ -349,6 +349,116 @@
             "languageConfirmed": true,
             "defaultAudioLanguage": "en-GB"
           }
+        },
+        {
+          "orderIndex": 6,
+          "youtubeVideoId": "KtgygB-gvFo",
+          "title": "InDesign – Working with Modular Baseline Grids",
+          "durationSeconds": 1042,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 34,
+            "title": "InDesign – Working with Modular Baseline Grids",
+            "covers": [
+              1
+            ],
+            "videoId": "KtgygB-gvFo",
+            "captions": false,
+            "coverage": 0.16666666666666666,
+            "evidence": {
+              "coverage": 7.5,
+              "duration": 12,
+              "language": 10,
+              "freshness": 4.825356614465823,
+              "credibility": 0,
+              "educational": 0
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UC_nUjVWHYCgdA31T4WSm6cA",
+            "estimated": true,
+            "rationale": "Covers: Baseline grids.",
+            "thumbnail": "https://i.ytimg.com/vi/KtgygB-gvFo/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T18:15:51.307Z",
+            "description": "",
+            "publishedAt": "2020-10-09T17:09:20Z",
+            "channelTitle": "Stephen Kelman",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              1
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 1042,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 7,
+          "youtubeVideoId": "CzkcFvv8K-k",
+          "title": "The Ultimate Guide for Grids in Swiss Posters",
+          "durationSeconds": 757,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "The Ultimate Guide for Grids in Swiss Posters",
+            "covers": [
+              0,
+              4
+            ],
+            "videoId": "CzkcFvv8K-k",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCK29LsmiFk49p1oMhvCncVA",
+            "rationale": "Covers: Column grids; Alignment discipline.",
+            "thumbnail": "https://i.ytimg.com/vi/CzkcFvv8K-k/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T18:15:51.307Z",
+            "description": "",
+            "publishedAt": "2024-07-30T13:30:07Z",
+            "channelTitle": "Jason Makes Posters",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 757,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 8,
+          "youtubeVideoId": "MNMTjffhRcU",
+          "title": "Grid Systems in Graphic Design - Book Review & Flip-Through",
+          "durationSeconds": 2635,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Grid Systems in Graphic Design - Book Review & Flip-Through",
+            "covers": [
+              0,
+              1
+            ],
+            "videoId": "MNMTjffhRcU",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCz5RvE9k2Lcycu2mU9rCdsw",
+            "rationale": "Covers: Column grids; Baseline grids.",
+            "thumbnail": "https://i.ytimg.com/vi/MNMTjffhRcU/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T18:15:51.307Z",
+            "description": "",
+            "publishedAt": "2025-03-02T13:15:37Z",
+            "channelTitle": "Jectives",
+            "privacyStatus": "public",
+            "defaultLanguage": "en-US",
+            "durationSeconds": 2635,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-US"
+          }
         }
       ],
       "fallbackSuggestions": []
@@ -367,8 +477,8 @@
           "matched": 6
         },
         "searched": 212,
-        "checkedAt": "2026-12-22T15:54:55.971Z",
-        "rationale": "6 parts cover 6 of 6 outline points.",
+        "checkedAt": "2026-12-25T18:15:51.325Z",
+        "rationale": "8 parts cover 6 of 6 outline points.",
         "waterfall": "8ee7fbd67dbb8fe4eaf2858a3375c4ba21847a8902b0a9a3648f4082f1db71f4",
         "candidates": [],
         "reviewPass": "fece2b6632e50497870255a522ee4051ccba3dc864e548ecd22235ce3cfc4f0b"
@@ -577,6 +687,84 @@
             "languageConfirmed": true,
             "defaultAudioLanguage": "en"
           }
+        },
+        {
+          "orderIndex": 7,
+          "youtubeVideoId": "0JRt4h2h6-s",
+          "title": "The Pattern That Never Repeats — Islamic Geometry and the Five Tiles",
+          "durationSeconds": 768,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 62,
+            "title": "The Pattern That Never Repeats — Islamic Geometry and the Five Tiles",
+            "covers": [
+              2
+            ],
+            "videoId": "0JRt4h2h6-s",
+            "captions": true,
+            "coverage": 0.3333333333333333,
+            "evidence": {
+              "coverage": 15,
+              "duration": 9,
+              "language": 10,
+              "freshness": 9.93390584930413,
+              "credibility": 8,
+              "educational": 10
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UC-GGrPMfj5qTwffxautNnmg",
+            "estimated": true,
+            "rationale": "Covers: Girih modular tiles.",
+            "thumbnail": "https://i.ytimg.com/vi/0JRt4h2h6-s/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T18:15:51.307Z",
+            "description": "",
+            "publishedAt": "2026-11-26T19:00:24Z",
+            "channelTitle": "ART SCHOOL — Art from everywhere, for everyone.",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              0,
+              2
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 768,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 8,
+          "youtubeVideoId": "5y3ESeAv7kQ",
+          "title": "Penrose Tilings, Quasicrystals, and Islamic Architecture",
+          "durationSeconds": 2392,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Penrose Tilings, Quasicrystals, and Islamic Architecture",
+            "covers": [
+              2,
+              3
+            ],
+            "videoId": "5y3ESeAv7kQ",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UC5sLop9Ek5LLvh7hFLkhy-Q",
+            "rationale": "Covers: Girih modular tiles; Tessellation rhythm.",
+            "thumbnail": "https://i.ytimg.com/vi/5y3ESeAv7kQ/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T18:15:51.307Z",
+            "description": "",
+            "publishedAt": "2021-12-15T01:25:34Z",
+            "channelTitle": "Fiske Planetarium",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 2392,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
         }
       ],
       "fallbackSuggestions": []
@@ -592,11 +780,11 @@
         "backups": [],
         "coverage": {
           "total": 5,
-          "matched": 4
+          "matched": 5
         },
         "searched": 221,
-        "checkedAt": "2026-12-22T15:54:55.972Z",
-        "rationale": "5 parts cover 4 of 5 outline points.",
+        "checkedAt": "2026-12-25T18:15:51.325Z",
+        "rationale": "8 parts cover 5 of 5 outline points.",
         "waterfall": "bc9e54f2aadba22a3e77291205667aab7aff579a4ad500370039160ea6d8db2e",
         "candidates": [
           {
@@ -901,6 +1089,38 @@
         },
         {
           "orderIndex": 5,
+          "youtubeVideoId": "qmHLUP5ZoLs",
+          "title": "Halftone dot pattern in Illustrator - turn a gradient filled shape into fading dots",
+          "durationSeconds": 411,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Halftone dot pattern in Illustrator - turn a gradient filled shape into fading dots",
+            "covers": [
+              3
+            ],
+            "videoId": "qmHLUP5ZoLs",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UC31bW-FYjdc5gsc_Zg77vkA",
+            "rationale": "Covers: Pattern density control.",
+            "thumbnail": "https://i.ytimg.com/vi/qmHLUP5ZoLs/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.015Z",
+            "description": "",
+            "publishedAt": "2015-10-22T13:00:01Z",
+            "channelTitle": "Helen Bradley",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 411,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 6,
           "youtubeVideoId": "jZ_J3ubVvvo",
           "title": "Architecture and Design: Crafts and Aesthetics of the Islamic World",
           "durationSeconds": 375,
@@ -927,6 +1147,82 @@
             "privacyStatus": "public",
             "defaultLanguage": "en",
             "durationSeconds": 375,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 7,
+          "youtubeVideoId": "C_konuQKGtQ",
+          "title": "The Beauty of Symmetry: An Introduction to the Wallpaper Group",
+          "durationSeconds": 1142,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 44,
+            "title": "The Beauty of Symmetry: An Introduction to the Wallpaper Group",
+            "covers": [
+              0
+            ],
+            "videoId": "C_konuQKGtQ",
+            "captions": false,
+            "coverage": 0.2,
+            "evidence": {
+              "coverage": 9,
+              "duration": 12,
+              "language": 10,
+              "freshness": 6.87861737148896,
+              "credibility": 0,
+              "educational": 6
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UC9rTsvTxJnx1DNrDA3Rqa6A",
+            "estimated": true,
+            "rationale": "Covers: Symmetry groups.",
+            "thumbnail": "https://i.ytimg.com/vi/C_konuQKGtQ/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T18:15:51.307Z",
+            "description": "",
+            "publishedAt": "2023-03-28T15:48:58Z",
+            "channelTitle": "Dr. Trefor Bazett",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              0
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 1142,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 8,
+          "youtubeVideoId": "O5McNs9QWkU",
+          "title": "Islamic Star Pattern - Grasshopper Tutorial",
+          "durationSeconds": 1471,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Islamic Star Pattern - Grasshopper Tutorial",
+            "covers": [
+              2
+            ],
+            "videoId": "O5McNs9QWkU",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCjLDKM9EzNdASaNdjBhTqug",
+            "rationale": "Covers: Vector construction.",
+            "thumbnail": "https://i.ytimg.com/vi/O5McNs9QWkU/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T18:15:51.307Z",
+            "description": "",
+            "publishedAt": "2018-07-22T11:39:58Z",
+            "channelTitle": "Rhino Grasshopper",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 1471,
             "languageConfirmed": true,
             "defaultAudioLanguage": "en"
           }
@@ -1033,8 +1329,8 @@
           "matched": 6
         },
         "searched": 175,
-        "checkedAt": "2026-12-22T15:54:55.973Z",
-        "rationale": "6 parts cover 6 of 6 outline points.",
+        "checkedAt": "2026-12-25T18:15:51.326Z",
+        "rationale": "8 parts cover 6 of 6 outline points.",
         "waterfall": "8edf95e3d20a00497df422298faf857556582a5633e740d215b7b62fdc5b6ca8",
         "candidates": [
           {
@@ -1470,6 +1766,70 @@
             "durationSeconds": 6216,
             "languageConfirmed": true,
             "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 7,
+          "youtubeVideoId": "l3xpTtn7zo8",
+          "title": "Josef Albers: The Magic of Color | ART+COLOR",
+          "durationSeconds": 891,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Josef Albers: The Magic of Color | ART+COLOR",
+            "covers": [
+              0
+            ],
+            "videoId": "l3xpTtn7zo8",
+            "captions": true,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCjinaEHPgFP_HHL63kRZsnQ",
+            "rationale": "Covers: Color harmony.",
+            "thumbnail": "https://i.ytimg.com/vi/l3xpTtn7zo8/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T18:15:51.307Z",
+            "description": "",
+            "publishedAt": "2023-07-21T22:44:35Z",
+            "channelTitle": "David Zwirner",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 891,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-US"
+          }
+        },
+        {
+          "orderIndex": 8,
+          "youtubeVideoId": "fdmFETPUvk0",
+          "title": "Master Architectural Section Drawing in Minutes",
+          "durationSeconds": 1460,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Master Architectural Section Drawing in Minutes",
+            "covers": [
+              3
+            ],
+            "videoId": "fdmFETPUvk0",
+            "captions": true,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCJBizn67P0CRTW_l1i6NT3g",
+            "rationale": "Covers: Orthographic drawing.",
+            "thumbnail": "https://i.ytimg.com/vi/fdmFETPUvk0/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T18:15:51.307Z",
+            "description": "",
+            "publishedAt": "2024-11-28T07:28:33Z",
+            "channelTitle": "Rayon Academy",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 1460,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-US"
           }
         }
       ],

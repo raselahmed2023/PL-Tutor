@@ -139,8 +139,8 @@
           "matched": 6
         },
         "searched": 319,
-        "checkedAt": "2026-12-22T15:54:48.663Z",
-        "rationale": "6 parts cover 6 of 6 outline points.",
+        "checkedAt": "2026-12-25T18:15:51.310Z",
+        "rationale": "8 parts cover 6 of 6 outline points.",
         "waterfall": "39f99b49fe4fee68b0f1045cc6d4f5441dfcb199d9ad4e2dea0a373acde3db97",
         "candidates": [
           {
@@ -608,6 +608,70 @@
             "languageConfirmed": true,
             "defaultAudioLanguage": "en"
           }
+        },
+        {
+          "orderIndex": 7,
+          "youtubeVideoId": "rYz83XPxiZo",
+          "title": "6. Singular Value Decomposition (SVD)",
+          "durationSeconds": 3214,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "6. Singular Value Decomposition (SVD)",
+            "covers": [
+              0
+            ],
+            "videoId": "rYz83XPxiZo",
+            "captions": true,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCEBb1b_L6zDS3xTUrIALZOw",
+            "rationale": "Covers: Vectors and matrices.",
+            "thumbnail": "https://i.ytimg.com/vi/rYz83XPxiZo/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T18:15:51.307Z",
+            "description": "",
+            "publishedAt": "2019-05-16T16:18:07Z",
+            "channelTitle": "MIT OpenCourseWare",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 3214,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 8,
+          "youtubeVideoId": "dB-u77Y5a6A",
+          "title": "Lecture 6: Backpropagation",
+          "durationSeconds": 4276,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Lecture 6: Backpropagation",
+            "covers": [
+              1
+            ],
+            "videoId": "dB-u77Y5a6A",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCt1vg77htpC37o1QZziCjTw",
+            "rationale": "Covers: Gradients and optimization.",
+            "thumbnail": "https://i.ytimg.com/vi/dB-u77Y5a6A/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T18:15:51.307Z",
+            "description": "",
+            "publishedAt": "2020-08-10T13:58:38Z",
+            "channelTitle": "Michigan Online",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 4276,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
         }
       ],
       "fallbackSuggestions": []
@@ -664,8 +728,8 @@
           "matched": 6
         },
         "searched": 37,
-        "checkedAt": "2026-12-22T15:54:48.665Z",
-        "rationale": "6 parts cover 6 of 6 outline points.",
+        "checkedAt": "2026-12-25T18:15:51.313Z",
+        "rationale": "8 parts cover 6 of 6 outline points.",
         "reference": "https://www.youtube.com/watch?v=SIEaLBXr0rk",
         "candidates": []
       },
@@ -915,6 +979,96 @@
             "languageConfirmed": true,
             "defaultAudioLanguage": "en"
           }
+        },
+        {
+          "orderIndex": 7,
+          "youtubeVideoId": "JJpVCJGg7Z8",
+          "title": "Hyperparameter Tuning in Python: Boost Model Accuracy with Scikit-Learn",
+          "durationSeconds": 1854,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 52,
+            "title": "Hyperparameter Tuning in Python: Boost Model Accuracy with Scikit-Learn",
+            "covers": [
+              1,
+              3
+            ],
+            "videoId": "JJpVCJGg7Z8",
+            "captions": false,
+            "coverage": 0.3333333333333333,
+            "evidence": {
+              "coverage": 15,
+              "duration": 12,
+              "language": 10,
+              "freshness": 8.655766801235412,
+              "credibility": 0,
+              "educational": 6
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCwcXQMYphMbpuw8ok9HQguw",
+            "estimated": true,
+            "rationale": "Covers: Feature pipelines; Cross-validation.",
+            "thumbnail": "https://i.ytimg.com/vi/JJpVCJGg7Z8/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T18:15:51.307Z",
+            "description": "",
+            "publishedAt": "2025-05-15T14:00:23Z",
+            "channelTitle": "Code with Josh",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              0,
+              3
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 1854,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 8,
+          "youtubeVideoId": "XXFLFWHP9Nc",
+          "title": "11.5 Nested CV for Algorithm Selection (L11 Model Eval. Part 4)",
+          "durationSeconds": 1040,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 38,
+            "title": "11.5 Nested CV for Algorithm Selection (L11 Model Eval. Part 4)",
+            "covers": [
+              3
+            ],
+            "videoId": "XXFLFWHP9Nc",
+            "captions": true,
+            "coverage": 0.16666666666666666,
+            "evidence": {
+              "coverage": 7.5,
+              "duration": 12,
+              "language": 10,
+              "freshness": 4.931567559188067,
+              "credibility": 0,
+              "educational": 4
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UC_CzsS7UTjcxJ-xXp1ftxtA",
+            "estimated": true,
+            "rationale": "Covers: Cross-validation.",
+            "thumbnail": "https://i.ytimg.com/vi/XXFLFWHP9Nc/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T18:15:51.307Z",
+            "description": "",
+            "publishedAt": "2020-11-25T06:24:35Z",
+            "channelTitle": "Sebastian Raschka",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              3
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 1040,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
         }
       ],
       "fallbackSuggestions": []
@@ -1033,11 +1187,11 @@
         "backups": [],
         "coverage": {
           "total": 6,
-          "matched": 5
+          "matched": 6
         },
         "searched": 15,
-        "checkedAt": "2026-12-22T15:54:48.666Z",
-        "rationale": "6 parts cover 5 of 6 outline points.",
+        "checkedAt": "2026-12-25T18:15:51.313Z",
+        "rationale": "8 parts cover 6 of 6 outline points.",
         "waterfall": "3b4475b76e99160a8ba2192454e63c6cb335b8288db6a8c646f0a75e01ab9131",
         "candidates": [
           {
@@ -1337,6 +1491,82 @@
             "languageConfirmed": true,
             "defaultAudioLanguage": "en"
           }
+        },
+        {
+          "orderIndex": 7,
+          "youtubeVideoId": "JoAxZsdw_3w",
+          "title": "Carrying Out Error Analysis (C3W2L01)",
+          "durationSeconds": 632,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 33,
+            "title": "Carrying Out Error Analysis (C3W2L01)",
+            "covers": [
+              5
+            ],
+            "videoId": "JoAxZsdw_3w",
+            "captions": true,
+            "coverage": 0.16666666666666666,
+            "evidence": {
+              "coverage": 7.5,
+              "duration": 9,
+              "language": 10,
+              "freshness": 2.2224648710083574,
+              "credibility": 0,
+              "educational": 4
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCcIXc5mJsHVYTZR1maL5l9w",
+            "estimated": true,
+            "rationale": "Covers: Error analysis.",
+            "thumbnail": "https://i.ytimg.com/vi/JoAxZsdw_3w/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.014Z",
+            "description": "",
+            "publishedAt": "2017-08-25T20:23:18Z",
+            "channelTitle": "DeepLearningAI",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              5
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 632,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-US"
+          }
+        },
+        {
+          "orderIndex": 8,
+          "youtubeVideoId": "OtD8wVaFm6E",
+          "title": "XGBoost Part 1 (of 4): Regression",
+          "durationSeconds": 1546,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "XGBoost Part 1 (of 4): Regression",
+            "covers": [
+              1
+            ],
+            "videoId": "OtD8wVaFm6E",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCtYLUTtgS3k1Fg4y5tAhLbw",
+            "rationale": "Covers: Tree ensembles.",
+            "thumbnail": "https://i.ytimg.com/vi/OtD8wVaFm6E/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T18:15:51.307Z",
+            "description": "",
+            "publishedAt": "2019-12-16T14:00:04Z",
+            "channelTitle": "StatQuest with Josh Starmer",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 1546,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
         }
       ],
       "fallbackSuggestions": []
@@ -1355,8 +1585,8 @@
           "matched": 5
         },
         "searched": 14,
-        "checkedAt": "2026-12-22T15:54:48.667Z",
-        "rationale": "5 parts cover 5 of 5 outline points.",
+        "checkedAt": "2026-12-25T18:15:51.314Z",
+        "rationale": "8 parts cover 5 of 5 outline points.",
         "waterfall": "4d82c7dba0e908b75bd70926588641e9cc07f029d372d3b92c993ae678ea165e",
         "candidates": [
           {
@@ -1629,6 +1859,114 @@
             "languageConfirmed": true,
             "defaultAudioLanguage": "en"
           }
+        },
+        {
+          "orderIndex": 6,
+          "youtubeVideoId": "1hXmxGC2okE",
+          "title": "Data Distribution Shift | Covariate Shift | Label Shift | Concept Drift | Explained with Example",
+          "durationSeconds": 693,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 53,
+            "title": "Data Distribution Shift | Covariate Shift | Label Shift | Concept Drift | Explained with Example",
+            "covers": [
+              2
+            ],
+            "videoId": "1hXmxGC2okE",
+            "captions": false,
+            "coverage": 0.2,
+            "evidence": {
+              "coverage": 9,
+              "duration": 9,
+              "language": 10,
+              "freshness": 9.267513892216138,
+              "credibility": 0,
+              "educational": 16
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCQqvaMq6Wu40s3RH5ss3P5A",
+            "estimated": true,
+            "rationale": "Covers: Distribution shift.",
+            "thumbnail": "https://i.ytimg.com/vi/1hXmxGC2okE/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T18:15:51.307Z",
+            "description": "",
+            "publishedAt": "2026-02-07T17:05:47Z",
+            "channelTitle": "RoboSathi",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              2
+            ],
+            "defaultLanguage": "en-IN",
+            "durationSeconds": 693,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-IN"
+          }
+        },
+        {
+          "orderIndex": 7,
+          "youtubeVideoId": "zyXapWWWGG4",
+          "title": "Explain Machine Learning Models with SHAP in Python",
+          "durationSeconds": 812,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Explain Machine Learning Models with SHAP in Python",
+            "covers": [
+              3
+            ],
+            "videoId": "zyXapWWWGG4",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UC8wZnXYK_CGKlBcZp-GxYPA",
+            "rationale": "Covers: Feature importance pitfalls.",
+            "thumbnail": "https://i.ytimg.com/vi/zyXapWWWGG4/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T18:15:51.307Z",
+            "description": "",
+            "publishedAt": "2024-02-26T13:00:53Z",
+            "channelTitle": "NeuralNine",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 812,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 8,
+          "youtubeVideoId": "z64a7USuGX0",
+          "title": "What the Books Get Wrong about AI [Double Descent]",
+          "durationSeconds": 2046,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "What the Books Get Wrong about AI [Double Descent]",
+            "covers": [
+              0
+            ],
+            "videoId": "z64a7USuGX0",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UConVfxXodg78Tzh5nNu85Ew",
+            "rationale": "Covers: Bias-variance trade-offs.",
+            "thumbnail": "https://i.ytimg.com/vi/z64a7USuGX0/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T18:15:51.307Z",
+            "description": "",
+            "publishedAt": "2025-10-19T17:43:56Z",
+            "channelTitle": "Welch Labs",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 2046,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
         }
       ],
       "fallbackSuggestions": []
@@ -1778,8 +2116,8 @@
           "matched": 6
         },
         "searched": 55,
-        "checkedAt": "2026-12-22T15:54:48.668Z",
-        "rationale": "5 parts cover 6 of 6 outline points.",
+        "checkedAt": "2026-12-25T18:15:51.315Z",
+        "rationale": "8 parts cover 6 of 6 outline points.",
         "waterfall": "9ea813d0bf217df89d774e85a14a23919ba0304834aeb4dc382e47e5fd6ab551",
         "candidates": [
           {
@@ -2185,6 +2523,102 @@
             "languageConfirmed": true,
             "defaultAudioLanguage": "en"
           }
+        },
+        {
+          "orderIndex": 6,
+          "youtubeVideoId": "0InBN_a4cQQ",
+          "title": "Feature Store for Machine Learning: The Beginner's Guide (+Feast)",
+          "durationSeconds": 661,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Feature Store for Machine Learning: The Beginner's Guide (+Feast)",
+            "covers": [
+              0
+            ],
+            "videoId": "0InBN_a4cQQ",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCHad_trDmJ7dzcodX431IeA",
+            "rationale": "Covers: Feature pipelines.",
+            "thumbnail": "https://i.ytimg.com/vi/0InBN_a4cQQ/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T18:15:51.307Z",
+            "description": "",
+            "publishedAt": "2022-01-24T07:13:32Z",
+            "channelTitle": "Alexander Sergeenko",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 661,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-US"
+          }
+        },
+        {
+          "orderIndex": 7,
+          "youtubeVideoId": "uZy2Lwioi3g",
+          "title": "Airflow Tutorial: End-to-End Machine Learning Pipeline with Docker Operator",
+          "durationSeconds": 821,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Airflow Tutorial: End-to-End Machine Learning Pipeline with Docker Operator",
+            "covers": [
+              4
+            ],
+            "videoId": "uZy2Lwioi3g",
+            "captions": true,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCHoLIMtg_OigNlJmjHX9J8Q",
+            "rationale": "Covers: Retraining triggers.",
+            "thumbnail": "https://i.ytimg.com/vi/uZy2Lwioi3g/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T18:15:51.307Z",
+            "description": "",
+            "publishedAt": "2023-10-24T22:00:33Z",
+            "channelTitle": "coder2j",
+            "privacyStatus": "public",
+            "defaultLanguage": "en-US",
+            "durationSeconds": 821,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-US"
+          }
+        },
+        {
+          "orderIndex": 8,
+          "youtubeVideoId": "ciqWMIf7Pz0",
+          "title": "MLOPS Github Action With CICD Pipeline One Shot Tutorial",
+          "durationSeconds": 4113,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "MLOPS Github Action With CICD Pipeline One Shot Tutorial",
+            "covers": [
+              5
+            ],
+            "videoId": "ciqWMIf7Pz0",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCNU_lfiiWBdtULKOw6X0Dig",
+            "rationale": "Covers: Reproducible artifacts.",
+            "thumbnail": "https://i.ytimg.com/vi/ciqWMIf7Pz0/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T18:15:51.307Z",
+            "description": "",
+            "publishedAt": "2024-09-03T06:45:02Z",
+            "channelTitle": "Krish Naik",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 4113,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
         }
       ],
       "fallbackSuggestions": []
@@ -2203,8 +2637,8 @@
           "matched": 6
         },
         "searched": 53,
-        "checkedAt": "2026-12-22T15:54:48.669Z",
-        "rationale": "5 parts cover 6 of 6 outline points.",
+        "checkedAt": "2026-12-25T18:15:51.316Z",
+        "rationale": "8 parts cover 6 of 6 outline points.",
         "waterfall": "d5eb8eac4a082f4263a6328747b7fa191c2f296ea7ddf57dcc24ba43e105651a",
         "candidates": [
           {
@@ -2507,6 +2941,127 @@
             "languageConfirmed": true,
             "defaultAudioLanguage": "en"
           }
+        },
+        {
+          "orderIndex": 6,
+          "youtubeVideoId": "HHkmfI_yncc",
+          "title": "How to Deploy ML Models in Production with BentoML",
+          "durationSeconds": 2055,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 42,
+            "title": "How to Deploy ML Models in Production with BentoML",
+            "covers": [
+              0,
+              1
+            ],
+            "videoId": "HHkmfI_yncc",
+            "captions": false,
+            "coverage": 0.16666666666666666,
+            "evidence": {
+              "coverage": 7.5,
+              "duration": 12,
+              "language": 10,
+              "freshness": 6.316728978228172,
+              "credibility": 0,
+              "educational": 6
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCZPFjMe1uRSirmSpznqvJfQ",
+            "estimated": true,
+            "rationale": "Covers: Model serving APIs; Container packaging.",
+            "thumbnail": "https://i.ytimg.com/vi/HHkmfI_yncc/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T18:15:51.307Z",
+            "description": "",
+            "publishedAt": "2022-07-25T09:11:59Z",
+            "channelTitle": "Valerio Velardo - The Sound of AI",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              0
+            ],
+            "defaultLanguage": "en-GB",
+            "durationSeconds": 2055,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-GB"
+          }
+        },
+        {
+          "orderIndex": 7,
+          "youtubeVideoId": "DQRNt8Diyw4",
+          "title": "Deploying machine learning models on Kubernetes",
+          "durationSeconds": 1592,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 46,
+            "title": "Deploying machine learning models on Kubernetes",
+            "covers": [
+              1
+            ],
+            "videoId": "DQRNt8Diyw4",
+            "captions": true,
+            "coverage": 0.16666666666666666,
+            "evidence": {
+              "coverage": 7.5,
+              "duration": 12,
+              "language": 10,
+              "freshness": 6.857549256069325,
+              "credibility": 0,
+              "educational": 10
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCYBSjwkGTK06NnDnFsOcR7g",
+            "estimated": true,
+            "rationale": "Covers: Container packaging.",
+            "thumbnail": "https://i.ytimg.com/vi/DQRNt8Diyw4/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T18:15:51.307Z",
+            "description": "",
+            "publishedAt": "2023-03-19T10:11:47Z",
+            "channelTitle": "mildlyoverfitted",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              0
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 1592,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 8,
+          "youtubeVideoId": "WDww8ce12Mc",
+          "title": "Faster and Lighter Model Inference with ONNX Runtime from Cloud to Client",
+          "durationSeconds": 1196,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Faster and Lighter Model Inference with ONNX Runtime from Cloud to Client",
+            "covers": [
+              2
+            ],
+            "videoId": "WDww8ce12Mc",
+            "captions": true,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCsMica-v34Irf9KVTh6xx-g",
+            "rationale": "Covers: Latency budgets.",
+            "thumbnail": "https://i.ytimg.com/vi/WDww8ce12Mc/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T18:15:51.307Z",
+            "description": "",
+            "publishedAt": "2020-10-16T17:00:10Z",
+            "channelTitle": "Microsoft Developer",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 1196,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
         }
       ],
       "fallbackSuggestions": []
@@ -2603,11 +3158,11 @@
         ],
         "coverage": {
           "total": 6,
-          "matched": 5
+          "matched": 6
         },
         "searched": 360,
-        "checkedAt": "2026-12-22T15:54:48.671Z",
-        "rationale": "6 parts cover 5 of 6 outline points.",
+        "checkedAt": "2026-12-25T18:15:51.316Z",
+        "rationale": "8 parts cover 6 of 6 outline points.",
         "waterfall": "37939af98c903a76562b7ae5225159be186bb017312801c9b3eede791315f91f",
         "candidates": [
           {
@@ -3034,6 +3589,38 @@
         },
         {
           "orderIndex": 6,
+          "youtubeVideoId": "oc_p0ZgoyA8",
+          "title": "Tobias Sterbak:  How to baseline in NLP and where to go from there",
+          "durationSeconds": 1835,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Tobias Sterbak:  How to baseline in NLP and where to go from there",
+            "covers": [
+              4
+            ],
+            "videoId": "oc_p0ZgoyA8",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCOjD18EJYcsBog4IozkF_7w",
+            "rationale": "Covers: Baseline selection.",
+            "thumbnail": "https://i.ytimg.com/vi/oc_p0ZgoyA8/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.015Z",
+            "description": "",
+            "publishedAt": "2023-06-20T10:01:11Z",
+            "channelTitle": "PyData",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 1835,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 7,
           "youtubeVideoId": "MOBs6MNepDk",
           "title": "PyCon.DE 2018: Reproducibility, And Selection Bias In Machine Learning - Valerio Maggio",
           "durationSeconds": 2070,
@@ -3063,6 +3650,39 @@
             "languageConfirmed": true,
             "defaultAudioLanguage": "en"
           }
+        },
+        {
+          "orderIndex": 8,
+          "youtubeVideoId": "K6Wui3mn-uI",
+          "title": "How To Read AI Research Papers Effectively",
+          "durationSeconds": 4099,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "How To Read AI Research Papers Effectively",
+            "covers": [
+              1,
+              2
+            ],
+            "videoId": "K6Wui3mn-uI",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCcIXc5mJsHVYTZR1maL5l9w",
+            "rationale": "Covers: Systematic literature search; Research gap mapping.",
+            "thumbnail": "https://i.ytimg.com/vi/K6Wui3mn-uI/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T18:15:51.307Z",
+            "description": "",
+            "publishedAt": "2024-03-21T18:31:57Z",
+            "channelTitle": "DeepLearningAI",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 4099,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-US"
+          }
         }
       ],
       "fallbackSuggestions": []
@@ -3078,11 +3698,11 @@
         "backups": [],
         "coverage": {
           "total": 6,
-          "matched": 5
+          "matched": 6
         },
         "searched": 359,
-        "checkedAt": "2026-12-22T15:54:48.672Z",
-        "rationale": "5 parts cover 5 of 6 outline points.",
+        "checkedAt": "2026-12-25T18:15:51.317Z",
+        "rationale": "8 parts cover 6 of 6 outline points.",
         "waterfall": "f9917b8f3b9736e4828456717895e53907fe74e99092780ab0376b70f33346eb",
         "candidates": [
           {
@@ -3130,6 +3750,38 @@
       "videos": [
         {
           "orderIndex": 1,
+          "youtubeVideoId": "BfPVFbvr-3U",
+          "title": "Research Variables 101: Dependent, Independent, Control Variables & More (With Examples)",
+          "durationSeconds": 697,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Research Variables 101: Dependent, Independent, Control Variables & More (With Examples)",
+            "covers": [
+              0
+            ],
+            "videoId": "BfPVFbvr-3U",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCHac4-z13FBSD-ue8Jt40Eg",
+            "rationale": "Covers: Controlled variables.",
+            "thumbnail": "https://i.ytimg.com/vi/BfPVFbvr-3U/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.014Z",
+            "description": "",
+            "publishedAt": "2023-10-09T12:00:11Z",
+            "channelTitle": "Grad Coach",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 697,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 2,
           "youtubeVideoId": "4Ko-wt0aITg",
           "title": "Training and Validation Methodology - Ablation Studies",
           "durationSeconds": 1036,
@@ -3161,7 +3813,7 @@
           }
         },
         {
-          "orderIndex": 2,
+          "orderIndex": 3,
           "youtubeVideoId": "BfoeXjX2v0Q",
           "title": "MLVU 3.5: Statistics for Machine Learning Experiments",
           "durationSeconds": 974,
@@ -3193,7 +3845,7 @@
           }
         },
         {
-          "orderIndex": 3,
+          "orderIndex": 4,
           "youtubeVideoId": "cTy1FmXFoA4",
           "title": "Confidence intervals - simply explained",
           "durationSeconds": 772,
@@ -3225,7 +3877,7 @@
           }
         },
         {
-          "orderIndex": 4,
+          "orderIndex": 5,
           "youtubeVideoId": "Ob9llA_QhQY",
           "title": "How to Release Code With Github",
           "durationSeconds": 467,
@@ -3257,7 +3909,7 @@
           }
         },
         {
-          "orderIndex": 5,
+          "orderIndex": 6,
           "youtubeVideoId": "nllKcuX7rEc",
           "title": "Publishing Jupyter Notebooks with Quarto | RStudio",
           "durationSeconds": 2165,
@@ -3286,6 +3938,71 @@
             "durationSeconds": 2165,
             "languageConfirmed": true,
             "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 7,
+          "youtubeVideoId": "JmBwrYvKdtg",
+          "title": "Machine Learning Model Comparison with Bootstrap Resampling | sklearn Implementation",
+          "durationSeconds": 577,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Machine Learning Model Comparison with Bootstrap Resampling | sklearn Implementation",
+            "covers": [
+              2,
+              3
+            ],
+            "videoId": "JmBwrYvKdtg",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCts-XMcexTiPSR8QbyRGFxA",
+            "rationale": "Covers: Statistical significance; Error bars.",
+            "thumbnail": "https://i.ytimg.com/vi/JmBwrYvKdtg/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T18:15:51.307Z",
+            "description": "",
+            "publishedAt": "2020-06-29T14:00:05Z",
+            "channelTitle": "Deep Learning with Yacine",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 577,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 8,
+          "youtubeVideoId": "aESJT1fHAus",
+          "title": "How to Publish Your First AI Research Paper, Step by Step (Free Live Lesson)",
+          "durationSeconds": 4038,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "How to Publish Your First AI Research Paper, Step by Step (Free Live Lesson)",
+            "covers": [
+              5
+            ],
+            "videoId": "aESJT1fHAus",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCdEov4L0bpJ_h6W3sJxkfUA",
+            "rationale": "Covers: Reproducible reporting.",
+            "thumbnail": "https://i.ytimg.com/vi/aESJT1fHAus/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T18:15:51.307Z",
+            "description": "",
+            "publishedAt": "2026-12-10T06:09:44Z",
+            "channelTitle": "Vizuara",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 4038,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-IN"
           }
         }
       ],
@@ -3347,8 +4064,8 @@
           "matched": 6
         },
         "searched": 311,
-        "checkedAt": "2026-12-22T15:54:48.673Z",
-        "rationale": "6 parts cover 6 of 6 outline points.",
+        "checkedAt": "2026-12-25T18:15:51.317Z",
+        "rationale": "8 parts cover 6 of 6 outline points.",
         "waterfall": "c391a94349112de8ad38b12d3de42a24ef388f1ee55558d2b4276522f1e761c2",
         "candidates": [
           {
@@ -3753,6 +4470,82 @@
             "durationSeconds": 1488,
             "languageConfirmed": true,
             "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 7,
+          "youtubeVideoId": "R5MPqm0V6aQ",
+          "title": "RAG Reranking Explained: How To Improve RAG Results",
+          "durationSeconds": 865,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "RAG Reranking Explained: How To Improve RAG Results",
+            "covers": [
+              0
+            ],
+            "videoId": "R5MPqm0V6aQ",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCuxhTSKtnMJizinblLs9xOA",
+            "rationale": "Covers: Retrieval trade-offs.",
+            "thumbnail": "https://i.ytimg.com/vi/R5MPqm0V6aQ/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T18:15:51.307Z",
+            "description": "",
+            "publishedAt": "2025-10-06T14:00:50Z",
+            "channelTitle": "pixegami",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 865,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 8,
+          "youtubeVideoId": "pnlT_xatpVQ",
+          "title": "LLM-as-a-Judge 101",
+          "durationSeconds": 2629,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 39,
+            "title": "LLM-as-a-Judge 101",
+            "covers": [
+              1
+            ],
+            "videoId": "pnlT_xatpVQ",
+            "captions": false,
+            "coverage": 0.16666666666666666,
+            "evidence": {
+              "coverage": 7.5,
+              "duration": 12,
+              "language": 10,
+              "freshness": 9.06963984594836,
+              "credibility": 0,
+              "educational": 0
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCrVHzD-psX5IMCGoEWHXmGw",
+            "estimated": true,
+            "rationale": "Covers: Prompt and context evaluation.",
+            "thumbnail": "https://i.ytimg.com/vi/pnlT_xatpVQ/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T18:15:51.307Z",
+            "description": "",
+            "publishedAt": "2025-11-12T23:37:11Z",
+            "channelTitle": "Arize AI",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              1
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 2629,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-US"
           }
         }
       ],

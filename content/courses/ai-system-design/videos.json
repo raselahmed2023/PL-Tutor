@@ -1337,11 +1337,11 @@
         "backups": [],
         "coverage": {
           "total": 7,
-          "matched": 6
+          "matched": 7
         },
         "searched": 39,
-        "checkedAt": "2026-12-22T15:54:41.354Z",
-        "rationale": "4 parts cover 6 of 7 outline points.",
+        "checkedAt": "2026-12-25T17:50:09.128Z",
+        "rationale": "5 parts cover 7 of 7 outline points.",
         "waterfall": "61127c6ac9d38133c869791e5bc3a1610d2d2bd2899b71ba1930c453ff313644",
         "candidates": [
           {
@@ -1559,6 +1559,38 @@
             "languageConfirmed": true,
             "defaultAudioLanguage": "en"
           }
+        },
+        {
+          "orderIndex": 5,
+          "youtubeVideoId": "otCouSz64Z8",
+          "title": "Learn How to Run an LLM Inference Performance Benchmark on NVIDIA GPUs - DevConf.US 2025",
+          "durationSeconds": 1965,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Learn How to Run an LLM Inference Performance Benchmark on NVIDIA GPUs - DevConf.US 2025",
+            "covers": [
+              6
+            ],
+            "videoId": "otCouSz64Z8",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCmYAQDZIQGm_kPvemBc_qwg",
+            "rationale": "Covers: Profiling prefill/decode bottlenecks.",
+            "thumbnail": "https://i.ytimg.com/vi/otCouSz64Z8/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.015Z",
+            "description": "",
+            "publishedAt": "2025-09-30T08:30:03Z",
+            "channelTitle": "DevConf",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 1965,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
         }
       ],
       "fallbackSuggestions": []
@@ -1574,11 +1606,11 @@
         "backups": [],
         "coverage": {
           "total": 7,
-          "matched": 6
+          "matched": 7
         },
         "searched": 38,
-        "checkedAt": "2026-12-22T15:54:41.356Z",
-        "rationale": "6 parts cover 6 of 7 outline points.",
+        "checkedAt": "2026-12-25T17:50:09.129Z",
+        "rationale": "7 parts cover 7 of 7 outline points.",
         "waterfall": "1a4332c0fb7a09b437938c4a628d66d3d2d71be98d9363d76ca4f62c0068b5b4",
         "candidates": [
           {
@@ -1855,6 +1887,50 @@
             "languageConfirmed": true,
             "defaultAudioLanguage": "en"
           }
+        },
+        {
+          "orderIndex": 7,
+          "youtubeVideoId": "_P-JY65_W78",
+          "title": "Inference Office Hours: Building Fault Tolerance in Systems of Scale for LLM inference",
+          "durationSeconds": 2313,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 37,
+            "title": "Inference Office Hours: Building Fault Tolerance in Systems of Scale for LLM inference",
+            "covers": [
+              6
+            ],
+            "videoId": "_P-JY65_W78",
+            "captions": false,
+            "coverage": 0.14285714285714285,
+            "evidence": {
+              "coverage": 6.428571428571428,
+              "duration": 12,
+              "language": 10,
+              "freshness": 9.009372540766725,
+              "credibility": 0,
+              "educational": 0
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCBHcMCGaiJhv-ESTcWGJPcw",
+            "estimated": true,
+            "rationale": "Covers: Fault tolerance in distributed inference.",
+            "thumbnail": "https://i.ytimg.com/vi/_P-JY65_W78/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.015Z",
+            "description": "",
+            "publishedAt": "2025-10-17T13:13:39Z",
+            "channelTitle": "NVIDIA Developer",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              6
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 2313,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-US"
+          }
         }
       ],
       "fallbackSuggestions": []
@@ -1994,11 +2070,11 @@
         ],
         "coverage": {
           "total": 7,
-          "matched": 6
+          "matched": 7
         },
         "searched": 645,
-        "checkedAt": "2026-12-22T15:54:41.357Z",
-        "rationale": "5 parts cover 6 of 7 outline points.",
+        "checkedAt": "2026-12-25T17:50:09.130Z",
+        "rationale": "6 parts cover 7 of 7 outline points.",
         "waterfall": "89c039ba0dcb0886f3fbd0e513ff1509bbaf89e9a0aadb7facf1fdfce5b960ac",
         "candidates": [
           {
@@ -2342,6 +2418,50 @@
         },
         {
           "orderIndex": 4,
+          "youtubeVideoId": "xQeGrgQJJDc",
+          "title": "AWS Auto Scaling Deep Dive",
+          "durationSeconds": 637,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 42,
+            "title": "AWS Auto Scaling Deep Dive",
+            "covers": [
+              3
+            ],
+            "videoId": "xQeGrgQJJDc",
+            "captions": true,
+            "coverage": 0.14285714285714285,
+            "evidence": {
+              "coverage": 6.428571428571428,
+              "duration": 9,
+              "language": 10,
+              "freshness": 6.814531097369043,
+              "credibility": 0,
+              "educational": 10
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCZGGwqjk5jfO4vN1SOCJ2ew",
+            "estimated": true,
+            "rationale": "Covers: Scale-up/scale-down hysteresis and cooldowns.",
+            "thumbnail": "https://i.ytimg.com/vi/xQeGrgQJJDc/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.015Z",
+            "description": "",
+            "publishedAt": "2023-02-28T13:15:05Z",
+            "channelTitle": "Digital Cloud Training",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              5
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 637,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 5,
           "youtubeVideoId": "i9YZVKls4Ro",
           "title": "How to Set Up LLM Failover & Load Balancing | Kong AI Gateway",
           "durationSeconds": 440,
@@ -2373,7 +2493,7 @@
           }
         },
         {
-          "orderIndex": 5,
+          "orderIndex": 6,
           "youtubeVideoId": "kxBho6zQ_m4",
           "title": "Scaling LLM Apps: Autoscaling, Capacity Planning & FinOps | Module 5.4",
           "durationSeconds": 536,
@@ -2474,11 +2594,11 @@
         ],
         "coverage": {
           "total": 7,
-          "matched": 6
+          "matched": 7
         },
         "searched": 644,
-        "checkedAt": "2026-12-22T15:54:41.358Z",
-        "rationale": "5 parts cover 6 of 7 outline points.",
+        "checkedAt": "2026-12-25T17:50:09.131Z",
+        "rationale": "6 parts cover 7 of 7 outline points.",
         "waterfall": "be7e5cfcac30945b5d5644c99d1899d38759a099fecb3e3a594729afb6d32e34",
         "candidates": [
           {
@@ -2886,6 +3006,50 @@
             "languageConfirmed": true,
             "defaultAudioLanguage": "en-US"
           }
+        },
+        {
+          "orderIndex": 6,
+          "youtubeVideoId": "CbauI5dEeH0",
+          "title": "Sensitivity Analysis Explained: Find the Assumptions That Actually Matter",
+          "durationSeconds": 398,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 35,
+            "title": "Sensitivity Analysis Explained: Find the Assumptions That Actually Matter",
+            "covers": [
+              6
+            ],
+            "videoId": "CbauI5dEeH0",
+            "captions": false,
+            "coverage": 0.14285714285714285,
+            "evidence": {
+              "coverage": 6.428571428571428,
+              "duration": 9,
+              "language": 10,
+              "freshness": 9.774034988639821,
+              "credibility": 0,
+              "educational": 0
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UC8nSeqREGKDRnqgt_t7qpOw",
+            "estimated": true,
+            "rationale": "Covers: Sensitivity analysis and assumptions.",
+            "thumbnail": "https://i.ytimg.com/vi/CbauI5dEeH0/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.014Z",
+            "description": "",
+            "publishedAt": "2026-09-17T16:51:53Z",
+            "channelTitle": "Business Growth with Joe",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              6
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 398,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-US"
+          }
         }
       ],
       "fallbackSuggestions": [
@@ -2908,11 +3072,11 @@
         "backups": [],
         "coverage": {
           "total": 7,
-          "matched": 6
+          "matched": 7
         },
         "searched": 45,
-        "checkedAt": "2026-12-22T15:54:41.360Z",
-        "rationale": "5 parts cover 6 of 7 outline points.",
+        "checkedAt": "2026-12-25T17:50:09.133Z",
+        "rationale": "6 parts cover 7 of 7 outline points.",
         "waterfall": "54d03b42ff16988ef758536734c0c1f9e556626bb942e11add7f9a38559ed504",
         "candidates": [
           {
@@ -3149,6 +3313,51 @@
             "privacyStatus": "public",
             "defaultLanguage": "en",
             "durationSeconds": 972,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 6,
+          "youtubeVideoId": "TFCx-CixBAM",
+          "title": "llm-d Observability: Observing LLM Inference at Scale on Kubernetes - Guangya Liu & Nicole Xin",
+          "durationSeconds": 1399,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 45,
+            "title": "llm-d Observability: Observing LLM Inference at Scale on Kubernetes - Guangya Liu & Nicole Xin",
+            "covers": [
+              6
+            ],
+            "videoId": "TFCx-CixBAM",
+            "captions": false,
+            "coverage": 0.2857142857142857,
+            "evidence": {
+              "coverage": 12.857142857142856,
+              "duration": 12,
+              "language": 10,
+              "freshness": 9.918608509175813,
+              "credibility": 0,
+              "educational": 0
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCvqbFHwN-nwalWPjPUKpvTA",
+            "estimated": true,
+            "rationale": "Covers: Routing observability and fairness.",
+            "thumbnail": "https://i.ytimg.com/vi/TFCx-CixBAM/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.014Z",
+            "description": "",
+            "publishedAt": "2026-11-20T01:39:45Z",
+            "channelTitle": "CNCF [Cloud Native Computing Foundation]",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              2,
+              6
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 1399,
             "languageConfirmed": true,
             "defaultAudioLanguage": "en"
           }
@@ -3502,11 +3711,11 @@
         "backups": [],
         "coverage": {
           "total": 7,
-          "matched": 6
+          "matched": 7
         },
         "searched": 624,
-        "checkedAt": "2026-12-22T15:54:41.362Z",
-        "rationale": "5 parts cover 6 of 7 outline points.",
+        "checkedAt": "2026-12-25T17:50:09.135Z",
+        "rationale": "6 parts cover 7 of 7 outline points.",
         "waterfall": "b861086efc1bf2ce955189a55e7b37b8b7749c56f375fd92ee9ef1c03e7ef22a",
         "candidates": [
           {
@@ -3756,6 +3965,51 @@
         },
         {
           "orderIndex": 4,
+          "youtubeVideoId": "d1mavaurIv8",
+          "title": "Model Caching Strategies That Will Save 42% AI Cost",
+          "durationSeconds": 638,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 47,
+            "title": "Model Caching Strategies That Will Save 42% AI Cost",
+            "covers": [
+              4
+            ],
+            "videoId": "d1mavaurIv8",
+            "captions": false,
+            "coverage": 0.2857142857142857,
+            "evidence": {
+              "coverage": 12.857142857142856,
+              "duration": 9,
+              "language": 10,
+              "freshness": 9.055078619862304,
+              "credibility": 0,
+              "educational": 6
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCIIVhYYaFBnWnkowbrrjdMg",
+            "estimated": true,
+            "rationale": "Covers: Embedding cache for retrieval pipelines.",
+            "thumbnail": "https://i.ytimg.com/vi/d1mavaurIv8/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.015Z",
+            "description": "",
+            "publishedAt": "2025-11-06T14:01:08Z",
+            "channelTitle": "Swarnendu De",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              0,
+              6
+            ],
+            "defaultLanguage": "en-IN",
+            "durationSeconds": 638,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-IN"
+          }
+        },
+        {
+          "orderIndex": 5,
           "youtubeVideoId": "TnTR9l6fYNM",
           "title": "Semantic Caching for LLMs: How It Works and Where It Fails",
           "durationSeconds": 751,
@@ -3800,7 +4054,7 @@
           }
         },
         {
-          "orderIndex": 5,
+          "orderIndex": 6,
           "youtubeVideoId": "oj8NX7NZHXg",
           "title": "LLM Cost and Observability with Kong AI Gateway",
           "durationSeconds": 1779,
@@ -5222,11 +5476,11 @@
         ],
         "coverage": {
           "total": 7,
-          "matched": 6
+          "matched": 7
         },
         "searched": 648,
-        "checkedAt": "2026-12-22T15:54:41.367Z",
-        "rationale": "5 parts cover 6 of 7 outline points.",
+        "checkedAt": "2026-12-25T17:50:09.137Z",
+        "rationale": "6 parts cover 7 of 7 outline points.",
         "waterfall": "f4f06afd13f8adc9a0aa9cf8e7435c846c8a33ef2a7a6dd96e1db8677c7daf84",
         "candidates": [
           {
@@ -5637,6 +5891,51 @@
             "durationSeconds": 2030,
             "languageConfirmed": true,
             "defaultAudioLanguage": "hi"
+          }
+        },
+        {
+          "orderIndex": 6,
+          "youtubeVideoId": "DeEjQ1r6ip8",
+          "title": "How to Measure OCR Quality",
+          "durationSeconds": 1889,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 51,
+            "title": "How to Measure OCR Quality",
+            "covers": [
+              6
+            ],
+            "videoId": "DeEjQ1r6ip8",
+            "captions": false,
+            "coverage": 0.2857142857142857,
+            "evidence": {
+              "coverage": 12.857142857142856,
+              "duration": 12,
+              "language": 10,
+              "freshness": 9.867924125593623,
+              "credibility": 0,
+              "educational": 6
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UC__dUuqF5w4OnbW221JxmKg",
+            "estimated": true,
+            "rationale": "Covers: Parsing quality evaluation.",
+            "thumbnail": "https://i.ytimg.com/vi/DeEjQ1r6ip8/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.014Z",
+            "description": "",
+            "publishedAt": "2026-10-28T20:30:12Z",
+            "channelTitle": "Hamel Husain",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              0,
+              6
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 1889,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
           }
         }
       ],
@@ -8114,11 +8413,11 @@
         ],
         "coverage": {
           "total": 7,
-          "matched": 6
+          "matched": 7
         },
         "searched": 624,
-        "checkedAt": "2026-12-22T15:54:41.375Z",
-        "rationale": "4 parts cover 6 of 7 outline points.",
+        "checkedAt": "2026-12-25T17:50:09.139Z",
+        "rationale": "5 parts cover 7 of 7 outline points.",
         "waterfall": "c45b44a1739f965e32ca245e8a6b26ea7843f8081f72e955caf8d0e2fa9fa215",
         "candidates": [
           {
@@ -8506,6 +8805,38 @@
             ],
             "defaultLanguage": "en",
             "durationSeconds": 800,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 5,
+          "youtubeVideoId": "-M8v4tXQ7Hs",
+          "title": "How to avoid the \"Noisy Neighbor\" problem in your software architecture?",
+          "durationSeconds": 501,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "How to avoid the \"Noisy Neighbor\" problem in your software architecture?",
+            "covers": [
+              6
+            ],
+            "videoId": "-M8v4tXQ7Hs",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCqAL_b-jUOTPjrTSNl2SNaQ",
+            "rationale": "Covers: Multi-tenant quota isolation.",
+            "thumbnail": "https://i.ytimg.com/vi/-M8v4tXQ7Hs/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.013Z",
+            "description": "",
+            "publishedAt": "2024-01-02T19:44:32Z",
+            "channelTitle": "Software Developer Diaries",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 501,
             "languageConfirmed": true,
             "defaultAudioLanguage": "en"
           }
@@ -9160,11 +9491,11 @@
         "backups": [],
         "coverage": {
           "total": 7,
-          "matched": 6
+          "matched": 7
         },
         "searched": 71,
-        "checkedAt": "2026-12-22T15:54:41.388Z",
-        "rationale": "6 parts cover 6 of 7 outline points.",
+        "checkedAt": "2026-12-25T17:50:09.140Z",
+        "rationale": "7 parts cover 7 of 7 outline points.",
         "waterfall": "193c90774ac519a877a9707a98665bcfa422f33115ac853157de41596d7f6bed",
         "candidates": [
           {
@@ -9599,6 +9930,38 @@
         },
         {
           "orderIndex": 6,
+          "youtubeVideoId": "6t7YJcEFUIY",
+          "title": "LangGraph interrupt: Making it easier to build human-in-the-loop agents",
+          "durationSeconds": 469,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "LangGraph interrupt: Making it easier to build human-in-the-loop agents",
+            "covers": [
+              5
+            ],
+            "videoId": "6t7YJcEFUIY",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCC-lyoTfSrcJzA1ab3APAgw",
+            "rationale": "Covers: Tool permissions and side-effect approval.",
+            "thumbnail": "https://i.ytimg.com/vi/6t7YJcEFUIY/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.014Z",
+            "description": "",
+            "publishedAt": "2024-12-14T16:37:22Z",
+            "channelTitle": "LangChain",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 469,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 7,
           "youtubeVideoId": "qsycb-T0NUw",
           "title": "Why AI Agents Fail in Production: Silent Tool Errors",
           "durationSeconds": 693,
@@ -10068,11 +10431,11 @@
         ],
         "coverage": {
           "total": 7,
-          "matched": 6
+          "matched": 7
         },
         "searched": 69,
-        "checkedAt": "2026-12-22T15:54:41.390Z",
-        "rationale": "5 parts cover 6 of 7 outline points.",
+        "checkedAt": "2026-12-25T17:50:09.141Z",
+        "rationale": "6 parts cover 7 of 7 outline points.",
         "waterfall": "c96745825384e09b9f29dae9930204c6129c915922911ac64f405ee4ade5991d",
         "candidates": [
           {
@@ -10298,6 +10661,38 @@
         },
         {
           "orderIndex": 3,
+          "youtubeVideoId": "GMAoTeD9siU",
+          "title": "Subagents: Parallel Execution and Context Isolation",
+          "durationSeconds": 1781,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Subagents: Parallel Execution and Context Isolation",
+            "covers": [
+              3
+            ],
+            "videoId": "GMAoTeD9siU",
+            "captions": true,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCs5Y5_7XK8HLDX0SLNwkd3w",
+            "rationale": "Covers: Shared state vs isolated context.",
+            "thumbnail": "https://i.ytimg.com/vi/GMAoTeD9siU/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.014Z",
+            "description": "",
+            "publishedAt": "2026-02-09T08:00:31Z",
+            "channelTitle": "Visual Studio Code",
+            "privacyStatus": "public",
+            "defaultLanguage": "en-US",
+            "durationSeconds": 1781,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-US"
+          }
+        },
+        {
+          "orderIndex": 4,
           "youtubeVideoId": "AF5BBIj3N-Q",
           "title": "Agent Handoffs | OpenAI Agent SDK with Typescript",
           "durationSeconds": 1088,
@@ -10341,7 +10736,7 @@
           }
         },
         {
-          "orderIndex": 4,
+          "orderIndex": 5,
           "youtubeVideoId": "OuGQ5zuWHuk",
           "title": "How We Cut AI Agent Token Costs by 35% Using Benchmarks",
           "durationSeconds": 1926,
@@ -10385,7 +10780,7 @@
           }
         },
         {
-          "orderIndex": 5,
+          "orderIndex": 6,
           "youtubeVideoId": "NB8Rexhq0zQ",
           "title": "How Salesforce Evaluates Multi-Agent AI Systems | Arize Observe 2026",
           "durationSeconds": 1363,
@@ -10444,11 +10839,11 @@
         "backups": [],
         "coverage": {
           "total": 7,
-          "matched": 6
+          "matched": 7
         },
         "searched": 68,
-        "checkedAt": "2026-12-22T15:54:41.391Z",
-        "rationale": "4 parts cover 6 of 7 outline points.",
+        "checkedAt": "2026-12-25T17:50:09.142Z",
+        "rationale": "5 parts cover 7 of 7 outline points.",
         "waterfall": "5161f57ae6a16414ab1ef06d0b07d7121c4b78a5ec434e67821805285ce85b09",
         "candidates": [
           {
@@ -10689,6 +11084,38 @@
             "privacyStatus": "public",
             "defaultLanguage": "en",
             "durationSeconds": 1108,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 5,
+          "youtubeVideoId": "28z8UyjpjAk",
+          "title": "Distributed tracing for multi-agent AI systems with OpenTelemetry",
+          "durationSeconds": 1110,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Distributed tracing for multi-agent AI systems with OpenTelemetry",
+            "covers": [
+              6
+            ],
+            "videoId": "28z8UyjpjAk",
+            "captions": true,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCgV0RWjqmZ-Zl6vfoH2Wqjg",
+            "rationale": "Covers: A2A failure handling and observability.",
+            "thumbnail": "https://i.ytimg.com/vi/28z8UyjpjAk/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.014Z",
+            "description": "",
+            "publishedAt": "2026-08-06T12:54:09Z",
+            "channelTitle": "Will Velida",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 1110,
             "languageConfirmed": true,
             "defaultAudioLanguage": "en"
           }
@@ -12257,11 +12684,11 @@
         "backups": [],
         "coverage": {
           "total": 7,
-          "matched": 6
+          "matched": 7
         },
         "searched": 8,
-        "checkedAt": "2026-12-22T15:54:41.398Z",
-        "rationale": "6 parts cover 6 of 7 outline points.",
+        "checkedAt": "2026-12-25T17:50:09.143Z",
+        "rationale": "7 parts cover 7 of 7 outline points.",
         "waterfall": "112a9ed5096160bc84fb8f1e8287bdbfdfb8977479a3e818b4a91f304280925b",
         "candidates": [
           {
@@ -12554,6 +12981,38 @@
             "durationSeconds": 2410,
             "languageConfirmed": true,
             "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 7,
+          "youtubeVideoId": "adIMess3KaM",
+          "title": "AI Phone Calls Are Illegal (Unless You Do This)",
+          "durationSeconds": 2498,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "AI Phone Calls Are Illegal (Unless You Do This)",
+            "covers": [
+              6
+            ],
+            "videoId": "adIMess3KaM",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCzGcYErpBX4ldvv0l7MWLfw",
+            "rationale": "Covers: Call compliance, recording and retention.",
+            "thumbnail": "https://i.ytimg.com/vi/adIMess3KaM/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.015Z",
+            "description": "",
+            "publishedAt": "2025-02-13T15:00:03Z",
+            "channelTitle": "Samin Yasar",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 2498,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-US"
           }
         }
       ],
@@ -12878,11 +13337,11 @@
         "backups": [],
         "coverage": {
           "total": 7,
-          "matched": 6
+          "matched": 7
         },
         "searched": 649,
-        "checkedAt": "2026-12-22T15:54:41.402Z",
-        "rationale": "6 parts cover 6 of 7 outline points.",
+        "checkedAt": "2026-12-25T17:50:09.144Z",
+        "rationale": "7 parts cover 7 of 7 outline points.",
         "waterfall": "5d24e903167e8fee7318c10bfe44e0e7aac824c178155cc2df65b85f61d4feda",
         "candidates": [
           {
@@ -13282,6 +13741,50 @@
         },
         {
           "orderIndex": 6,
+          "youtubeVideoId": "Qd6BElc53EQ",
+          "title": "RAI 28 | Monitoring, Auditing and Incident Response | Responsible AI Course | Uplatz",
+          "durationSeconds": 496,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 45,
+            "title": "RAI 28 | Monitoring, Auditing and Incident Response | Responsible AI Course | Uplatz",
+            "covers": [
+              5
+            ],
+            "videoId": "Qd6BElc53EQ",
+            "captions": false,
+            "coverage": 0.14285714285714285,
+            "evidence": {
+              "coverage": 6.428571428571428,
+              "duration": 9,
+              "language": 10,
+              "freshness": 9.88853746419246,
+              "credibility": 0,
+              "educational": 10
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCmV-T7lTMIf1pIWqo2yKMQw",
+            "estimated": true,
+            "rationale": "Covers: Incident response and safety reporting.",
+            "thumbnail": "https://i.ytimg.com/vi/Qd6BElc53EQ/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.014Z",
+            "description": "",
+            "publishedAt": "2026-11-06T21:20:21Z",
+            "channelTitle": "Uplatz",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              5
+            ],
+            "defaultLanguage": "en-GB",
+            "durationSeconds": 496,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 7,
           "youtubeVideoId": "tzFXMKqTj3E",
           "title": "Building the Plumbing for AI Security: Gateways and Defense-in-Depth | Check Point Software",
           "durationSeconds": 2801,
@@ -15615,11 +16118,11 @@
         ],
         "coverage": {
           "total": 7,
-          "matched": 6
+          "matched": 7
         },
         "searched": 642,
-        "checkedAt": "2026-12-22T15:54:41.410Z",
-        "rationale": "6 parts cover 6 of 7 outline points.",
+        "checkedAt": "2026-12-25T17:50:09.145Z",
+        "rationale": "7 parts cover 7 of 7 outline points.",
         "waterfall": "22f09f427641d991ee8a81deade2a096a928711953fa0a6937ea8c8e9c9f861d",
         "candidates": [
           {
@@ -16074,6 +16577,50 @@
             "durationSeconds": 4540,
             "languageConfirmed": true,
             "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 7,
+          "youtubeVideoId": "iIiPo4qv97o",
+          "title": "MLFlow Tutorial Part-4 : Model Versioning and Model Registry using MLFlow | MLFlow | Karndeep Singh",
+          "durationSeconds": 1237,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 45,
+            "title": "MLFlow Tutorial Part-4 : Model Versioning and Model Registry using MLFlow | MLFlow | Karndeep Singh",
+            "covers": [
+              6
+            ],
+            "videoId": "iIiPo4qv97o",
+            "captions": false,
+            "coverage": 0.14285714285714285,
+            "evidence": {
+              "coverage": 6.428571428571428,
+              "duration": 12,
+              "language": 10,
+              "freshness": 6.715895480407255,
+              "credibility": 0,
+              "educational": 10
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCswr5O1wBDdyULYqIfgtY4Q",
+            "estimated": true,
+            "rationale": "Covers: Training evaluation and rollback.",
+            "thumbnail": "https://i.ytimg.com/vi/iIiPo4qv97o/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.015Z",
+            "description": "",
+            "publishedAt": "2023-01-16T07:41:01Z",
+            "channelTitle": "Karndeep Singh",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              5
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 1237,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-IN"
           }
         }
       ],
@@ -17670,11 +18217,11 @@
         ],
         "coverage": {
           "total": 7,
-          "matched": 6
+          "matched": 7
         },
         "searched": 17,
-        "checkedAt": "2026-12-22T15:54:41.416Z",
-        "rationale": "4 parts cover 6 of 7 outline points.",
+        "checkedAt": "2026-12-25T17:50:09.146Z",
+        "rationale": "5 parts cover 7 of 7 outline points.",
         "waterfall": "7fe1496d7e49100ca17b9fba152ea3a78e3f3efa53562c8f46fc34b32d12f041",
         "candidates": [
           {
@@ -18024,6 +18571,38 @@
             "durationSeconds": 3683,
             "languageConfirmed": true,
             "defaultAudioLanguage": "hi"
+          }
+        },
+        {
+          "orderIndex": 5,
+          "youtubeVideoId": "HcC9Du6RWwk",
+          "title": "How to Pass a System Design Interview (The 45-Minute Blueprint)",
+          "durationSeconds": 777,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "How to Pass a System Design Interview (The 45-Minute Blueprint)",
+            "covers": [
+              6
+            ],
+            "videoId": "HcC9Du6RWwk",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCfRoKBBToKjXolFYSDe7Y7g",
+            "rationale": "Covers: Closing questions and next-step architecture review.",
+            "thumbnail": "https://i.ytimg.com/vi/HcC9Du6RWwk/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-25T17:50:09.014Z",
+            "description": "",
+            "publishedAt": "2026-07-21T07:00:31Z",
+            "channelTitle": "Code with Lucian",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 777,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
           }
         }
       ],
