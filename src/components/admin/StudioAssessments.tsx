@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { keepBlanksInArabic } from "@/lib/arabic-text";
 import { difficulties, draftBankSchema, skills, type EditorialQuestion } from "@/lib/assessment-quality";
 import { Area, button, Input, primary, type Lesson, type Save } from "./StudioFields";
 import styles from "./admin.module.css";
@@ -33,11 +34,11 @@ export function QuizEditor({ lesson, save }: { lesson: Lesson; save: Save }) {
     {questions.map((q, i) => {
       const options = Array.isArray(q.options) ? q.options : ["", "", "", ""];
       return preview ? <article className={styles.card} key={i}>
-        <strong>{i + 1}. {q.prompt}</strong>
+        <strong>{i + 1}. {keepBlanksInArabic(q.prompt ?? "")}</strong>
         <ol className="list-inside list-[upper-alpha]">{options.map((o, k) => <li key={k}>{o}</li>)}</ol>
         <details><summary>Check answer</summary><p>{options[q.correctIndex ?? -1]}</p><p>{q.explanation}</p></details>
       </article> : <details className={styles.card} key={i}>
-        <summary>{i + 1}. {q.prompt || "New question"}</summary>
+        <summary>{i + 1}. {keepBlanksInArabic(q.prompt || "New question")}</summary>
         <div className={styles.form}>
           <label className={styles.field}>Prompt
             <textarea className={styles.textarea} value={q.prompt ?? ""} onChange={e => change(i, { prompt: e.target.value })} />

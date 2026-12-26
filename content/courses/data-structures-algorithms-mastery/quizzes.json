@@ -180,7 +180,7 @@
         },
         {
           "id": "723ce85289d5971d-11",
-          "prompt": "Compute each total over exactly five consecutive days. Which option fits?",
+          "prompt": "Move a five-day total forward one day at a time by adding the new day and dropping the oldest one. Which option fits?",
           "options": [
             "fixed window",
             "two pointers",
@@ -612,7 +612,7 @@
         },
         {
           "id": "b4fcf2e3b841d36d-16",
-          "prompt": "Compute each total over exactly five consecutive days. Which option fits?",
+          "prompt": "Move a five-day total forward one day at a time by adding the new day and dropping the oldest one. Which option fits?",
           "options": [
             "two pointers",
             "subsequence",
@@ -663,7 +663,7 @@
         },
         {
           "id": "b4fcf2e3b841d36d-19",
-          "prompt": "An empty queue receives 4 and 9 in order, loses its front and receives 2. What is its next front value?",
+          "prompt": "An empty queue receives 4 and 9 in order, loses its front and receives 2. Which value is now at its front?",
           "options": [
             "9",
             "2",

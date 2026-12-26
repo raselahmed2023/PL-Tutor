@@ -163,7 +163,7 @@
         },
         {
           "id": "e08a00d93232fd54-10",
-          "prompt": "During discovery interviews you want to understand past behavior instead of hypothetical future promises. Which option fits?",
+          "prompt": "A team asks what progress commuters want to make when they buy a milkshake every morning, instead of asking which flavor they like. Which option fits?",
           "options": [
             "Contextual Inquiry",
             "Jobs to Be Done",
@@ -180,7 +180,7 @@
         },
         {
           "id": "e08a00d93232fd54-11",
-          "prompt": "You want users to organize 40 product concepts into their own natural categories before naming the nav. Which option fits?",
+          "prompt": "A researcher sits beside warehouse staff during a shift, watches them pack real orders and asks questions as they work. Which option fits?",
           "options": [
             "Opportunity Solution Tree",
             "Tree Testing",
@@ -197,7 +197,7 @@
         },
         {
           "id": "e08a00d93232fd54-12",
-          "prompt": "A wireframe omits what happens when an API search returns zero records or times out. Which option fits?",
+          "prompt": "A PM needs one diagram that connects a retention goal to customer pain points, possible solutions and experiments. Which option fits?",
           "options": [
             "Open Card Sorting",
             "Jobs to Be Done",
@@ -214,7 +214,7 @@
         },
         {
           "id": "e08a00d93232fd54-13",
-          "prompt": "Stakeholders jump straight to building a feature before agreeing on which user problem it solves. Which option fits?",
+          "prompt": "Participants sort 40 product concepts into groups that make sense to them and name each group themselves. Which option fits?",
           "options": [
             "Open Card Sorting",
             "Tree Testing",
@@ -231,7 +231,7 @@
         },
         {
           "id": "e08a00d93232fd54-14",
-          "prompt": "A team tests whether users can locate billing settings in a hierarchy before styling the UI. Which option fits?",
+          "prompt": "Before any screen is designed, participants look for “Billing settings” in a plain text menu. Which option fits?",
           "options": [
             "Jobs to Be Done",
             "Tree Testing",
@@ -248,7 +248,7 @@
         },
         {
           "id": "e08a00d93232fd54-15",
-          "prompt": "You must establish customer friction before deciding on interface layout. Which option fits?",
+          "prompt": "During an interview, the researcher asks, “Wouldn’t you love a faster export button?” Which option fits?",
           "options": [
             "Empathy Map",
             "Closed Card Sorting",
@@ -265,7 +265,7 @@
         },
         {
           "id": "e08a00d93232fd54-16",
-          "prompt": "Taxonomy labels should mirror user vocabulary rather than internal database table names. Which option fits?",
+          "prompt": "The team wants one page that sets what users say beside what they think, do and feel. Which option fits?",
           "options": [
             "Edge-State Flow",
             "Task Flow Diagram",
@@ -282,7 +282,7 @@
         },
         {
           "id": "e08a00d93232fd54-17",
-          "prompt": "A complete flow covers error recovery alongside the ideal happy path. Which option fits?",
+          "prompt": "A wireframe leaves out what happens when a search returns nothing or the connection fails. Which option fits?",
           "options": [
             "Edge-State Flow",
             "Closed Card Sorting",
@@ -299,7 +299,7 @@
         },
         {
           "id": "e08a00d93232fd54-18",
-          "prompt": "Discovery artifacts connect qualitative observations to concrete product decisions. Which option fits?",
+          "prompt": "Five menu names are already fixed, and the team wants to see whether users put each item under the expected name. Which option fits?",
           "options": [
             "Task Flow Diagram",
             "Closed Card Sorting",
@@ -332,14 +332,14 @@
         },
         {
           "id": "e08a00d93232fd54-20",
-          "prompt": "An interviewer asks 'Wouldn't you love a faster export button?' during a customer interview.",
+          "prompt": "In an open card sort, 24 of 30 participants put “Invoices” beside “Payment methods”, and only 3 put it under “Reports”. Where should the team place “Invoices” first, and how should it check the choice?",
           "options": [
-            "Research notes show contradictions between what users claim in meetings and how they behave on screen.",
-            "You already defined five top-level menu labels and want to validate whether users file items accurately.",
-            "A designer documents every screen decision needed for a user to submit an expense claim."
+            "Beside “Payment methods”, followed by a tree test of the new menu",
+            "Under “Reports”, because the finance team owns that page",
+            "In both places, without testing the menu again"
           ],
           "correctIndex": 0,
-          "explanation": "A PM needs to connect a business retention goal to specific customer pain points and experiments.",
+          "explanation": "80% of the participants chose the same group, so it is the strongest starting point. A tree test then shows whether people find the item in the new menu.",
           "skill": "advanced",
           "topic": "Information Architecture",
           "objective": "Apply Information Architecture in a new situation and justify the result.",
@@ -510,7 +510,7 @@
         },
         {
           "id": "91bc8ca9bc977c8d-10",
-          "prompt": "A facilitator asks a participant to book a trip without hints while narrating every expectation. Which option fits?",
+          "prompt": "A researcher joins a video call, watches a customer update their billing details and asks follow-up questions about each hesitation. Which option fits?",
           "options": [
             "Heuristic Evaluation",
             "Retention Cohort",
@@ -527,7 +527,7 @@
         },
         {
           "id": "91bc8ca9bc977c8d-11",
-          "prompt": "Three UX reviewers audit a checkout flow against Nielsen's error prevention and consistency rules. Which option fits?",
+          "prompt": "Three UX reviewers check a checkout flow against Nielsen’s rules for error prevention and consistency. No customers take part. Which option fits?",
           "options": [
             "Activation Metric",
             "Severity Rating",
@@ -544,7 +544,7 @@
         },
         {
           "id": "91bc8ca9bc977c8d-12",
-          "prompt": "Leadership celebrates 100k cumulative downloads while Day-7 active retention sits near 2%. Which option fits?",
+          "prompt": "Only 22% of new workspaces publish their first document within a week of signing up. Which option fits?",
           "options": [
             "Activation Metric",
             "Retention Cohort",
@@ -561,7 +561,7 @@
         },
         {
           "id": "91bc8ca9bc977c8d-13",
-          "prompt": "Analytics engineers standardize user_id and plan_tier properties across web and mobile events. Which option fits?",
+          "prompt": "A product manager compares how many January signups still return in week 4 with how many February signups do. Which option fits?",
           "options": [
             "Severity Rating",
             "Retention Cohort",
@@ -578,7 +578,7 @@
         },
         {
           "id": "91bc8ca9bc977c8d-14",
-          "prompt": "Only 22% of new workspaces ever invite a teammate or publish their first document. Which option fits?",
+          "prompt": "Testing found 14 usability bugs, and the team must decide which of them block the launch. Which option fits?",
           "options": [
             "Moderated Usability Test",
             "Activation Metric",
@@ -595,7 +595,7 @@
         },
         {
           "id": "91bc8ca9bc977c8d-15",
-          "prompt": "Task flows from IA define the exact scenarios tested during usability sessions. Which option fits?",
+          "prompt": "A participant books a trip in a prototype and says everything they expect, notice and wonder about as they go. Which option fits?",
           "options": [
             "DAU/MAU Stickiness",
             "Vanity Metric",
@@ -612,7 +612,7 @@
         },
         {
           "id": "91bc8ca9bc977c8d-16",
-          "prompt": "Edge states uncovered in wireframing often drive the highest-severity usability failures. Which option fits?",
+          "prompt": "The team wants to know whether people use the app almost every day or only now and then during a month. Which option fits?",
           "options": [
             "DAU/MAU Stickiness",
             "Task Completion Rate",
@@ -629,7 +629,7 @@
         },
         {
           "id": "91bc8ca9bc977c8d-17",
-          "prompt": "Interview synthesis provides context for why funnel telemetry drops off. Which option fits?",
+          "prompt": "In a prototype test, only one of five users saves the form without help. Which measure reports this result?",
           "options": [
             "Vanity Metric",
             "Task Completion Rate",
@@ -646,7 +646,7 @@
         },
         {
           "id": "91bc8ca9bc977c8d-18",
-          "prompt": "Consistent naming in IA simplifies event taxonomy instrumentation. Which option fits?",
+          "prompt": "Leadership celebrates 100,000 total downloads, although only 2% of new users still open the app after a week. Which option fits?",
           "options": [
             "Event Instrumentation",
             "DAU/MAU Stickiness",
@@ -672,24 +672,24 @@
           "correctIndex": 1,
           "explanation": "Measuring activation by cohort reveals whether new users fail to reach core value immediately after signup.",
           "skill": "advanced",
-          "topic": "Usability Evaluation",
-          "objective": "Apply Usability Evaluation in a new situation and justify the result.",
+          "topic": "Funnel & Cohort Telemetry",
+          "objective": "Apply Funnel & Cohort Telemetry in a new situation and justify the result.",
           "draft": true,
           "difficulty": "advanced"
         },
         {
           "id": "91bc8ca9bc977c8d-20",
-          "prompt": "Product managers compare Week-4 retention of January signups against February signups.",
+          "prompt": "Five people test a checkout. Four finish the payment, but three of those four first open the wrong menu. What should the report say?",
           "options": [
-            "You want to measure whether a SaaS workflow drives daily habit versus occasional monthly lookups.",
-            "In a 5-user prototype test, four users fail to find the save action on the edit screen.",
-            "A team needs to decide which of 14 usability bugs found in testing must block launch."
+            "The completion rate is 20%, because only one person made no mistake",
+            "The checkout needs no change, because most people finished",
+            "The completion rate is 80%, and the wrong menu is a problem to fix"
           ],
           "correctIndex": 2,
-          "explanation": "A moderated test asks participants to complete a realistic billing update end-to-end.",
+          "explanation": "Four of five people finished, which is 80%. Completion alone hides the detour that three of them made, so both findings belong in the report.",
           "skill": "advanced",
-          "topic": "Funnel & Cohort Telemetry",
-          "objective": "Apply Funnel & Cohort Telemetry in a new situation and justify the result.",
+          "topic": "Usability Evaluation",
+          "objective": "Apply Usability Evaluation in a new situation and justify the result.",
           "draft": true,
           "difficulty": "advanced"
         }
@@ -857,7 +857,7 @@
         },
         {
           "id": "413622fd9ed81474-10",
-          "prompt": "Sales pressures engineering to add custom SSO exports into a Q2 onboarding revamp PRD. Which option fits?",
+          "prompt": "Sales keeps asking for SSO exports in the onboarding release. The PM wants the document itself to say that this is out of scope. Which option fits?",
           "options": [
             "RICE Scoring",
             "Now-Next-Later Roadmap",
@@ -874,7 +874,7 @@
         },
         {
           "id": "413622fd9ed81474-11",
-          "prompt": "Two initiatives promise identical revenue lift, yet one takes two engineer-weeks and the other takes twelve. Which option fits?",
+          "prompt": "Two ideas promise the same revenue, but one takes two weeks of work and the other takes twelve. The PM wants one score that shows the difference. Which option fits?",
           "options": [
             "Kano Model",
             "Acceptance Criteria",
@@ -891,7 +891,7 @@
         },
         {
           "id": "413622fd9ed81474-12",
-          "prompt": "Leadership demands exact launch dates six months ahead for an unvalidated AI workflow. Which option fits?",
+          "prompt": "A survey asks customers how they feel when a feature is there and how they feel when it is missing. Which option fits?",
           "options": [
             "Kano Model",
             "Now-Next-Later Roadmap",
@@ -908,7 +908,7 @@
         },
         {
           "id": "413622fd9ed81474-13",
-          "prompt": "A feature score is inflated because a PM assumed 100% impact with zero customer data. Which option fits?",
+          "prompt": "Leadership wants exact launch dates six months ahead for an unproven idea. The PM offers a plan without fixed dates instead. Which option fits?",
           "options": [
             "Acceptance Criteria",
             "Now-Next-Later Roadmap",
@@ -925,7 +925,7 @@
         },
         {
           "id": "413622fd9ed81474-14",
-          "prompt": "Engineers interpret a user story differently because boundary validation rules were omitted. Which option fits?",
+          "prompt": "Two engineers build the same user story differently, because nobody wrote down which inputs must be rejected. Which option fits?",
           "options": [
             "PRD Non-Goals",
             "Kano Model",
@@ -942,7 +942,7 @@
         },
         {
           "id": "413622fd9ed81474-15",
-          "prompt": "User discovery interviews supply the evidence driving RICE confidence scores. Which option fits?",
+          "prompt": "Every week that the audit log ships after May 1 costs the company 25,000 dollars in penalties. Which option fits?",
           "options": [
             "Opportunity Sizing",
             "Must-Have Attribute",
@@ -959,7 +959,7 @@
         },
         {
           "id": "413622fd9ed81474-16",
-          "prompt": "Activation funnel bottlenecks anchor opportunity sizing for roadmap items. Which option fits?",
+          "prompt": "Before the team starts, a PM multiplies the number of accounts that could use a report by the share likely to buy it. Which option fits?",
           "options": [
             "Opportunity Sizing",
             "Trade-Off Log",
@@ -976,7 +976,7 @@
         },
         {
           "id": "413622fd9ed81474-17",
-          "prompt": "Clear edge-state flows translate directly into engineering acceptance criteria. Which option fits?",
+          "prompt": "Six months after launch, a new PM asks why the team chose webhooks and rejected polling. Which option fits?",
           "options": [
             "Must-Have Attribute",
             "Trade-Off Log",
@@ -993,7 +993,7 @@
         },
         {
           "id": "413622fd9ed81474-18",
-          "prompt": "Usability findings help classify broken baseline workflows versus delighters. Which option fits?",
+          "prompt": "Customers never praise a working login, but they complain at once when it fails. Which option fits?",
           "options": [
             "Confidence Multiplier",
             "Opportunity Sizing",
@@ -1019,24 +1019,24 @@
           "correctIndex": 2,
           "explanation": "RICE(A) = (4000*2*0.5)/4 = 1000 while RICE(B) = (2000*3*1.0)/2 = 3000, showing higher confidence and lower effort win.",
           "skill": "advanced",
-          "topic": "PRD Scoping",
-          "objective": "Apply PRD Scoping in a new situation and justify the result.",
+          "topic": "RICE & Prioritization",
+          "objective": "Apply RICE & Prioritization in a new situation and justify the result.",
           "draft": true,
           "difficulty": "advanced"
         },
         {
           "id": "413622fd9ed81474-20",
-          "prompt": "Compliance deadlines penalize a company $25k per week after May 1 if audit logs miss launch.",
+          "prompt": "A PRD for faster onboarding has one goal: raise week-1 activation from 30% to 40%. Which request belongs in its list of non-goals for this release?",
           "options": [
-            "Basic mobile login fails; adding animated confetti elsewhere will not raise satisfaction.",
-            "Six months after launch, a new PM asks why the team chose webhooks over polling.",
-            "Before committing a sprint, you estimate how many paying accounts could plausibly adopt a new report."
+            "Redesigning the invoice export for existing accounts",
+            "Removing two optional fields from the signup form",
+            "Showing a sample project at the first login"
           ],
           "correctIndex": 0,
-          "explanation": "You need a lightweight scoring formula comparing reach, impact, confidence, and effort.",
+          "explanation": "The export does not change how new accounts reach their first value. A shorter form and a sample project both serve the activation goal.",
           "skill": "advanced",
-          "topic": "RICE & Prioritization",
-          "objective": "Apply RICE & Prioritization in a new situation and justify the result.",
+          "topic": "PRD Scoping",
+          "objective": "Apply PRD Scoping in a new situation and justify the result.",
           "draft": true,
           "difficulty": "advanced"
         }
@@ -1204,7 +1204,7 @@
         },
         {
           "id": "a50cd1c9106345ca-10",
-          "prompt": "An onboarding A/B test boosts Day-1 clicks by 18%, but support tickets and churn double. Which option fits?",
+          "prompt": "Every team plans around one number, completed weekly team sessions, because it reflects the value that customers get. Which option fits?",
           "options": [
             "Guardrail Metric",
             "Peeking Problem",
@@ -1221,7 +1221,7 @@
         },
         {
           "id": "a50cd1c9106345ca-11",
-          "prompt": "A 50/50 split experiment logs 52,000 control users and 45,000 treatment users. Which option fits?",
+          "prompt": "A test raises first-day clicks by 18%, but support tickets double. Which kind of measure is there to catch such harm?",
           "options": [
             "Sample Ratio Mismatch",
             "Phased Rollout",
@@ -1238,7 +1238,7 @@
         },
         {
           "id": "a50cd1c9106345ca-12",
-          "prompt": "A stakeholder asks to ship the treatment on Day 2 because p < 0.05 appeared briefly. Which option fits?",
+          "prompt": "A test that should split traffic 50/50 counts 52,000 users in one group and 45,000 in the other. Which option fits?",
           "options": [
             "Sample Ratio Mismatch",
             "Peeking Problem",
@@ -1255,7 +1255,7 @@
         },
         {
           "id": "a50cd1c9106345ca-13",
-          "prompt": "An engagement lift disappears completely by Week 3 as returning users grow accustomed to the layout. Which option fits?",
+          "prompt": "On day 2 of a two-week test, the p-value drops below 0.05 for a moment, and a stakeholder wants to stop and ship. Which option fits?",
           "options": [
             "Phased Rollout",
             "Peeking Problem",
@@ -1272,7 +1272,7 @@
         },
         {
           "id": "a50cd1c9106345ca-14",
-          "prompt": "Before releasing billing changes to all enterprise accounts, the team enables it for 5% of traffic. Which option fits?",
+          "prompt": "A billing change goes to 5% of accounts first, then to 25%, and to everyone only if nothing breaks. Which option fits?",
           "options": [
             "North Star Metric",
             "Sample Ratio Mismatch",
@@ -1289,7 +1289,7 @@
         },
         {
           "id": "a50cd1c9106345ca-15",
-          "prompt": "RICE opportunity sizing estimates the minimum detectable effect needed in A/B tests. Which option fits?",
+          "prompt": "The website, the sales deck and the ads each describe a different target customer and benefit. Which text should they all be based on?",
           "options": [
             "Pre-Mortem Review",
             "Statistical Power",
@@ -1306,7 +1306,7 @@
         },
         {
           "id": "a50cd1c9106345ca-16",
-          "prompt": "PRD non-goals clarify which launch segments are deferred past V1 GTM. Which option fits?",
+          "prompt": "Two weeks before launch, the team imagines that the release has failed and lists every reason why. Which option fits?",
           "options": [
             "Pre-Mortem Review",
             "Novelty Effect",
@@ -1323,7 +1323,7 @@
         },
         {
           "id": "a50cd1c9106345ca-17",
-          "prompt": "Activation and retention cohorts supply the baseline variance for power calculations. Which option fits?",
+          "prompt": "A new layout gets many extra clicks in week 1. By week 3 the difference is gone, because people are used to it. Which option fits?",
           "options": [
             "Statistical Power",
             "Novelty Effect",
@@ -1340,7 +1340,7 @@
         },
         {
           "id": "a50cd1c9106345ca-18",
-          "prompt": "Trade-off logs keep cross-functional stakeholders aligned during launch compromises. Which option fits?",
+          "prompt": "With only 200 visitors per group, a test finds no difference, although the new page really is 10% better. What was too low?",
           "options": [
             "Cross-Functional Sync",
             "Pre-Mortem Review",
@@ -1373,14 +1373,14 @@
         },
         {
           "id": "a50cd1c9106345ca-20",
-          "prompt": "Marketing and sales disagree on who the ideal customer profile and value proposition target.",
+          "prompt": "A launch is planned for Tuesday. The code passed all tests, but support has no answer texts and nobody has agreed when to switch the feature off. What should the PM do?",
           "options": [
-            "An underpowered experiment concludes 'no difference' despite missing a 10% real lift.",
-            "A PM gathers engineering, legal, and support two weeks pre-launch to ask 'Why might this fail?'.",
-            "Teams align around a unifying value metric such as weekly collaborative sessions completed."
+            "Release to everyone, because the tests passed",
+            "Delay the full release until support is prepared and a switch-off limit is agreed",
+            "Cancel the feature, because the launch plan has gaps"
           ],
           "correctIndex": 1,
-          "explanation": "Support lacks troubleshooting macros on launch day because GTM enablement was skipped.",
+          "explanation": "Passing tests show that the code works. A launch also needs prepared support and an agreed limit for switching the feature off, and both can be settled before the release.",
           "skill": "advanced",
           "topic": "GTM & Launch Readiness",
           "objective": "Apply GTM & Launch Readiness in a new situation and justify the result.",
@@ -1551,7 +1551,7 @@
         },
         {
           "id": "f8d9d24fc1e72da8-10",
-          "prompt": "A button component breaks when translated into German because its frame width was fixed. Which option fits?",
+          "prompt": "On a pricing page, the footer link is bigger and brighter than the “Buy” button, so people look at it first. Which option fits?",
           "options": [
             "8pt Spatial Grid",
             "Visual Hierarchy",
@@ -1568,7 +1568,7 @@
         },
         {
           "id": "f8d9d24fc1e72da8-11",
-          "prompt": "A designer maintains 18 separate button components instead of one unified set with size and state axes. Which option fits?",
+          "prompt": "Designers pick gaps such as 11px, 15px and 19px freely. Which rule limits them to fixed steps?",
           "options": [
             "Figma Auto-Layout",
             "Hug Contents",
@@ -1585,7 +1585,7 @@
         },
         {
           "id": "f8d9d24fc1e72da8-12",
-          "prompt": "Body text and H2 headings share almost the same weight and size, leaving the page hard to scan. Which option fits?",
+          "prompt": "Whenever a list gets a new entry, the designer moves every other entry by hand. The frame should keep gaps and padding by itself. Which option fits?",
           "options": [
             "Fill Container",
             "Visual Hierarchy",
@@ -1602,7 +1602,7 @@
         },
         {
           "id": "f8d9d24fc1e72da8-13",
-          "prompt": "Inside a card header, the title needs to stretch while the action badge stays compact. Which option fits?",
+          "prompt": "In a card header, which sizing lets the title take all the width that the badge leaves free?",
           "options": [
             "Fill Container",
             "Hug Contents",
@@ -1619,7 +1619,7 @@
         },
         {
           "id": "f8d9d24fc1e72da8-14",
-          "prompt": "An optional trailing icon on an input field should toggle on or off without detaching instances. Which option fits?",
+          "prompt": "Which sizing keeps a pill badge exactly as wide as its text plus padding, in every language?",
           "options": [
             "Visual Hierarchy",
             "Hug Contents",
@@ -1636,7 +1636,7 @@
         },
         {
           "id": "f8d9d24fc1e72da8-15",
-          "prompt": "Information architecture sets the content priority that visual hierarchy communicates. Which option fits?",
+          "prompt": "A designer keeps 18 separate buttons for all sizes and states instead of one set that contains them. Which option fits?",
           "options": [
             "Boolean Property",
             "Constraints",
@@ -1653,7 +1653,7 @@
         },
         {
           "id": "f8d9d24fc1e72da8-16",
-          "prompt": "Low-fidelity wireframes define the containers later built with Auto-Layout. Which option fits?",
+          "prompt": "The small icon in an input field should be switched on or off on each copy without detaching it. Which option fits?",
           "options": [
             "Typography Scale",
             "Slot Pattern",
@@ -1670,7 +1670,7 @@
         },
         {
           "id": "f8d9d24fc1e72da8-17",
-          "prompt": "Edge states from discovery determine which component error/empty variants are required. Which option fits?",
+          "prompt": "Headings and body text have almost the same size and weight, so readers can’t see where a section starts. Which option fits?",
           "options": [
             "Typography Scale",
             "Constraints",
@@ -1687,7 +1687,7 @@
         },
         {
           "id": "f8d9d24fc1e72da8-18",
-          "prompt": "User flows highlight repeated patterns worthy of reusable Figma components. Which option fits?",
+          "prompt": "When the frame gets narrower, the icons on the right side slide out of view because they are pinned to the left edge. Which option fits?",
           "options": [
             "Slot Pattern",
             "Constraints",
@@ -1720,14 +1720,14 @@
         },
         {
           "id": "f8d9d24fc1e72da8-20",
-          "prompt": "Spacing across cards alternates randomly between 11px, 15px, and 19px.",
+          "prompt": "An input field needs three sizes, an error state and an optional icon. Which setup covers every case with the fewest versions to build and maintain, while all copies stay linked to one component?",
           "options": [
-            "A modal body needs to accept arbitrary nested forms or tables without detaching the modal component.",
-            "A top navigation bar shrinks incorrectly on tablet widths because child icons were pinned left-only.",
-            "Labels inside a pill badge should resize automatically around any text string."
+            "Variants for size and state, and a boolean property for the icon",
+            "A separate component for every combination of size, state and icon",
+            "One component that designers detach and edit on each screen"
           ],
           "correctIndex": 0,
-          "explanation": "A form layout feels cramped until vertical gaps follow a structured rhythmic spacing scale.",
+          "explanation": "Size and state are fixed sets of looks, so they suit variants. The icon is only shown or hidden, and a boolean does that without doubling the number of variants.",
           "skill": "advanced",
           "topic": "Component API Design",
           "objective": "Apply Component API Design in a new situation and justify the result.",
@@ -1898,7 +1898,7 @@
         },
         {
           "id": "07ed6b2434dad753-10",
-          "prompt": "Changing a brand color requires editing 400 hard-coded hex fills because semantic aliases were skipped. Which option fits?",
+          "prompt": "A palette lists blue-600 as #2563EB without saying where the color is used. Which option fits?",
           "options": [
             "Primitive Token",
             "Semantic Token",
@@ -1915,7 +1915,7 @@
         },
         {
           "id": "07ed6b2434dad753-11",
-          "prompt": "Light-gray placeholder text on a white input fails legibility for low-vision users. Which option fits?",
+          "prompt": "Alerts, inputs and banners should all use one color name that means “error”, whatever shade of red stands behind it. Which option fits?",
           "options": [
             "Figma Variables",
             "Semantic Token",
@@ -1932,7 +1932,7 @@
         },
         {
           "id": "07ed6b2434dad753-12",
-          "prompt": "A dark mode switch must swap surface and text colors across 30 screens automatically. Which option fits?",
+          "prompt": "Which Figma feature stores a light and a dark value for each color and swaps them on 30 screens at once?",
           "options": [
             "WCAG Contrast Ratio",
             "Primitive Token",
@@ -1949,7 +1949,7 @@
         },
         {
           "id": "07ed6b2434dad753-13",
-          "prompt": "Keyboard-only users cannot tell which menu link is active when pressing Tab. Which option fits?",
+          "prompt": "Gray 14px text measures only 3.1:1 against the card behind it. Which option fits?",
           "options": [
             "Keyboard Focus Ring",
             "Semantic Token",
@@ -1966,7 +1966,7 @@
         },
         {
           "id": "07ed6b2434dad753-14",
-          "prompt": "A prototype drawer jumps abruptly instead of sliding smoothly because layer names differed. Which option fits?",
+          "prompt": "People who move through a menu with the Tab key can’t see which link is selected. Which option fits?",
           "options": [
             "Keyboard Focus Ring",
             "Primitive Token",
@@ -1983,7 +1983,7 @@
         },
         {
           "id": "07ed6b2434dad753-15",
-          "prompt": "Figma Auto-Layout and variants form the building blocks governed by the design system. Which option fits?",
+          "prompt": "In a prototype, a drawer jumps open instead of sliding, because its layers have different names in the two frames. Which option fits?",
           "options": [
             "Component Governance",
             "Smart Animate",
@@ -2000,7 +2000,7 @@
         },
         {
           "id": "07ed6b2434dad753-16",
-          "prompt": "Typography and 8pt grid choices encode directly into primitive and semantic token scales. Which option fits?",
+          "prompt": "Teams keep building their own date pickers, because nobody knows how to propose a change to the shared library. Which option fits?",
           "options": [
             "Redline Annotations",
             "ARIA Role Spec",
@@ -2017,7 +2017,7 @@
         },
         {
           "id": "07ed6b2434dad753-17",
-          "prompt": "Usability testing catches prototype interaction flaws before developer handoff. Which option fits?",
+          "prompt": "Developers get only pictures and have to guess spacing, focus order and behavior on small screens. Which option fits?",
           "options": [
             "Component Token",
             "Smart Animate",
@@ -2034,7 +2034,7 @@
         },
         {
           "id": "07ed6b2434dad753-18",
-          "prompt": "Edge-state wireframes ensure handoff specs cover loading, empty, and error ARIA states. Which option fits?",
+          "prompt": "The primary button needs a background setting of its own that can change without affecting any other element. Which option fits?",
           "options": [
             "Component Token",
             "ARIA Role Spec",
@@ -2067,14 +2067,14 @@
         },
         {
           "id": "07ed6b2434dad753-20",
-          "prompt": "Product teams duplicate custom datepickers because there is no contribution workflow for the library.",
+          "prompt": "A designer hands over a dialog that looks right in every mockup. Which addition helps developers most to make it work with a keyboard and a screen reader?",
           "options": [
-            "A team needs both light theme and high-contrast theme bindings without duplicating components.",
-            "You want error text color to share one semantic meaning across alerts, inputs, and banners.",
-            "Developers guess focus order, screen-reader labels, and breakpoint behavior from static PNGs."
+            "A second mockup with a larger shadow",
+            "An export of every icon in three sizes",
+            "Notes on the focus order, the key that closes it and the name that is read aloud"
           ],
           "correctIndex": 2,
-          "explanation": "A 14px body copy color measures 3.1:1 against its card surface.",
+          "explanation": "Mockups show how the dialog looks. Focus order, closing with a key and the spoken name are behavior, so somebody must write them down.",
           "skill": "advanced",
           "topic": "Accessibility & Handoff",
           "objective": "Apply Accessibility & Handoff in a new situation and justify the result.",
@@ -2245,7 +2245,7 @@
         },
         {
           "id": "dc38b97c7144a8cd-10",
-          "prompt": "A portfolio case study shows only final polished mockups without explaining user research or trade-offs. Which option fits?",
+          "prompt": "Before a feature goes to all users, engineering, design and support go through the open problems and decide yes or no. Which option fits?",
           "options": [
             "Post-Launch Telemetry",
             "Launch Readiness Review",
@@ -2262,7 +2262,7 @@
         },
         {
           "id": "dc38b97c7144a8cd-11",
-          "prompt": "Two hours after launch, checkout latency spikes; the team has no pre-agreed revert threshold. Which option fits?",
+          "prompt": "The release went out on time, but in the first week nobody looks at errors or at how many people use it. Which option fits?",
           "options": [
             "Case Study Narrative",
             "Post-Mortem Learning",
@@ -2279,7 +2279,7 @@
         },
         {
           "id": "dc38b97c7144a8cd-12",
-          "prompt": "Designers and PMs walk into an interview unable to quantify what changed after their feature shipped. Which option fits?",
+          "prompt": "A portfolio page shows only polished screens. It never says what the problem was or why the designer chose this solution. Which option fits?",
           "options": [
             "Design-Eng Critique",
             "Launch Readiness Review",
@@ -2296,7 +2296,7 @@
         },
         {
           "id": "dc38b97c7144a8cd-13",
-          "prompt": "Before toggling a feature flag to 100%, engineering, design, and support review open blockers. Which option fits?",
+          "prompt": "Before building starts, a designer and two engineers look at a draft screen together and discuss edge cases and effort. Which option fits?",
           "options": [
             "Design-Eng Critique",
             "Post-Mortem Learning",
@@ -2313,7 +2313,7 @@
         },
         {
           "id": "dc38b97c7144a8cd-14",
-          "prompt": "A launch finishes on time, yet nobody checks Week-1 funnel metrics to plan V1.1 fixes. Which option fits?",
+          "prompt": "After an outage, the team looks for what to improve in its process, without blaming anyone. Which option fits?",
           "options": [
             "Launch Readiness Review",
             "Post-Mortem Learning",
@@ -2330,7 +2330,7 @@
         },
         {
           "id": "dc38b97c7144a8cd-15",
-          "prompt": "Discovery, metrics, PRD prioritization, and design systems converge in launch readiness. Which option fits?",
+          "prompt": "In an interview, a designer can’t say how much faster people finished the task after the redesign. Which option fits?",
           "options": [
             "Rollback Criteria",
             "Iteration Backlog",
@@ -2347,7 +2347,7 @@
         },
         {
           "id": "dc38b97c7144a8cd-16",
-          "prompt": "Guardrail metrics defined during experimentation become live rollback criteria. Which option fits?",
+          "prompt": "Two hours after launch the checkout slows down, and nobody knows at which point the feature should be switched off. Which option fits?",
           "options": [
             "Stakeholder Alignment Brief",
             "Cross-Track Synthesis",
@@ -2364,7 +2364,7 @@
         },
         {
           "id": "dc38b97c7144a8cd-17",
-          "prompt": "Usability testing evidence strengthens portfolio impact claims. Which option fits?",
+          "prompt": "A director asks for one page with the scope, the risks, the owners and the next decisions. Which option fits?",
           "options": [
             "Stakeholder Alignment Brief",
             "Iteration Backlog",
@@ -2381,7 +2381,7 @@
         },
         {
           "id": "dc38b97c7144a8cd-18",
-          "prompt": "Handoff specs and edge states reduce late-stage launch defects. Which option fits?",
+          "prompt": "Users report three confusing texts in the first two days. Nothing is urgent, but the next version should fix them. Which option fits?",
           "options": [
             "Cross-Track Synthesis",
             "Iteration Backlog",
@@ -2407,24 +2407,24 @@
           "correctIndex": 1,
           "explanation": "Hiring panels look for structured reasoning linking discovery evidence, constraints, trade-offs, and measurable impact.",
           "skill": "advanced",
-          "topic": "Launch Governance",
-          "objective": "Apply Launch Governance in a new situation and justify the result.",
+          "topic": "Portfolio & Case Defense",
+          "objective": "Apply Portfolio & Case Defense in a new situation and justify the result.",
           "draft": true,
           "difficulty": "advanced"
         },
         {
           "id": "dc38b97c7144a8cd-20",
-          "prompt": "During critique, reviewers focus on personal taste rather than user tasks and constraints.",
+          "prompt": "The team agreed to switch a feature off if more than 2% of requests fail within ten minutes. After the release, 90 of 3,000 requests fail in ten minutes. What follows?",
           "options": [
-            "A post-launch incident happened because monitoring alerts were missing; the team runs a blameless review.",
-            "A candidate connects discovery insights, PRD scope, and Figma system constraints in one story.",
-            "An executive asks for a one-page update summarizing risks, owners, and next milestones."
+            "Keep the feature on, because the error rate is 0.3%",
+            "Collect data for a week before deciding",
+            "Switch the feature off, because the error rate is 3%"
           ],
           "correctIndex": 2,
-          "explanation": "Customer support flags three confusing error messages during the first 48 hours of release.",
+          "explanation": "90 divided by 3,000 is 3%, which is above the agreed 2%. A limit that was set before the launch only helps if the team acts on it.",
           "skill": "advanced",
-          "topic": "Portfolio & Case Defense",
-          "objective": "Apply Portfolio & Case Defense in a new situation and justify the result.",
+          "topic": "Launch Governance",
+          "objective": "Apply Launch Governance in a new situation and justify the result.",
           "draft": true,
           "difficulty": "advanced"
         }

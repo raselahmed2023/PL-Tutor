@@ -10,7 +10,7 @@
       "questions": [
         {
           "id": "89227d1ca24c234c-1",
-          "prompt": "Which option best matches “integer type”?",
+          "prompt": "Which option best matches “the usual type for whole numbers”?",
           "options": [
             "char",
             "int",
@@ -18,7 +18,7 @@
             "return"
           ],
           "correctIndex": 1,
-          "explanation": "The relevant distinction for “int” is “integer type”.",
+          "explanation": "The relevant distinction for “int” is “the usual type for whole numbers”.",
           "skill": "foundation",
           "topic": "int",
           "objective": "Recognize the prerequisite concept int.",
@@ -256,7 +256,7 @@
             "int"
           ],
           "correctIndex": 3,
-          "explanation": "The relevant distinction for “int” is “integer type”.",
+          "explanation": "The relevant distinction for “int” is “the usual type for whole numbers”.",
           "skill": "scenario",
           "topic": "int",
           "objective": "Identify when to apply int in context.",
@@ -459,7 +459,7 @@
         },
         {
           "id": "7f9e8dc2f0db17ee-7",
-          "prompt": "Which choice serves this purpose or conveys this meaning? “ordered unique keys”",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “ordered unique keys without attached values”",
           "options": [
             "std::sort",
             "std::set",
@@ -467,7 +467,7 @@
             "std::map"
           ],
           "correctIndex": 1,
-          "explanation": "The relevant distinction for “std::set” is “ordered unique keys”.",
+          "explanation": "The relevant distinction for “std::set” is “ordered unique keys without attached values”.",
           "skill": "concept",
           "topic": "std::set",
           "objective": "Distinguish std::set from related concepts.",
@@ -552,7 +552,7 @@
             "std::map"
           ],
           "correctIndex": 2,
-          "explanation": "The relevant distinction for “std::set” is “ordered unique keys”.",
+          "explanation": "The relevant distinction for “std::set” is “ordered unique keys without attached values”.",
           "skill": "application",
           "topic": "std::set",
           "objective": "Identify when to apply std::set in context.",
@@ -738,7 +738,7 @@
         },
         {
           "id": "50a5e3e383bf0702-3",
-          "prompt": "Which option best matches “ordered unique keys”?",
+          "prompt": "Which option best matches “ordered unique keys without attached values”?",
           "options": [
             "std::sort",
             "std::vector",
@@ -746,7 +746,7 @@
             "std::map"
           ],
           "correctIndex": 2,
-          "explanation": "The relevant distinction for “std::set” is “ordered unique keys”.",
+          "explanation": "The relevant distinction for “std::set” is “ordered unique keys without attached values”.",
           "skill": "foundation",
           "topic": "std::set",
           "objective": "Recognize the prerequisite concept std::set.",
@@ -984,7 +984,7 @@
             "std::map"
           ],
           "correctIndex": 0,
-          "explanation": "The relevant distinction for “std::set” is “ordered unique keys”.",
+          "explanation": "The relevant distinction for “std::set” is “ordered unique keys without attached values”.",
           "skill": "scenario",
           "topic": "std::set",
           "objective": "Identify when to apply std::set in context.",

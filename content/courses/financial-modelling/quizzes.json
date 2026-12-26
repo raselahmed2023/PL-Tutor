@@ -282,7 +282,7 @@
         },
         {
           "id": "e06cb7586a5d1a6c-17",
-          "prompt": "Classify an unpaid bank loan. Which option fits?",
+          "prompt": "Classify a bank loan that the business still has to repay. Which option fits?",
           "options": [
             "liability",
             "equity",

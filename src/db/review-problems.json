@@ -145,7 +145,7 @@
   ],
   "VAD": [
     "Turn detection",
-    "A speaker pauses for 300 ms, resumes for 200 ms, then pauses for 800 ms. With a 500 ms continuous silence rule, when does the turn end measured from the first pause's start?",
+    "A speaker pauses for 300 ms, resumes for 200 ms, then pauses for 800 ms. The system ends a turn after 500 ms of continuous silence. How long after the start of the first pause does it end the turn?",
     "1,000 ms",
     "500 ms",
     "800 ms",
@@ -383,7 +383,7 @@
     "هذا كتابي",
     "هذا كتابها",
     "هذا كتابنا",
-    "كتاب শব্দের শেষে ي বক্তার নিজের মালিকানা বোঝায়। অন্য দুটি প্রত্যয় যথাক্রমে তার ও আমাদের অর্থ দেয়।",
+    "كتاب শব্দের শেষে ي বক্তার নিজের মালিকানা বোঝায়। ـها যুক্ত হলে অর্থ হয় ‘তার’, আর ـنا যুক্ত হলে ‘আমাদের’।",
     "দ্বিবচন"
   ],
   "ثلاثة": [
@@ -410,7 +410,7 @@
     "نقرأ",
     "أقرأ",
     "يقرأ",
-    "দ্বিতীয় অংশে কর্তা نحن। তাই প্রথম পুরুষ বহুবচনের ن দিয়ে ক্রিয়া শুরু হয়।",
+    "দ্বিতীয় অংশে কর্তা نحن। তাই উত্তম পুরুষ বহুবচনের ن দিয়ে ক্রিয়া শুরু হয়।",
     "কর্তা অনুযায়ী ক্রিয়া"
   ],
   "سأسافر": [
@@ -739,7 +739,7 @@
   ],
   "push": [
     "Queue trace",
-    "An empty queue receives 4 and 9 in order, loses its front and receives 2. What is its next front value?",
+    "An empty queue receives 4 and 9 in order, loses its front and receives 2. Which value is now at its front?",
     "9",
     "2",
     "4",
@@ -942,7 +942,7 @@
     "Send the entire private record to a browser script",
     "Require the browser to connect directly to the database",
     "The browser needs the permitted button state and action, while private query results stay on the server.",
-    "Public data selection"
+    "Retrieval evaluation"
   ],
   "trigger": [
     "Scheduled workflows",
@@ -955,7 +955,7 @@
   ],
   "schema": [
     "Retry delays",
-    "A workflow waits 2 seconds before the first retry, then doubles each wait. How much waiting occurs before the third retry, excluding task execution?",
+    "A workflow waits 2 seconds before the first retry and doubles the wait before each later retry. How long does it wait in total up to the start of the third retry, not counting the time the task runs?",
     "14 seconds",
     "8 seconds",
     "6 seconds",
@@ -982,7 +982,7 @@
   ],
   "lead qualification": [
     "Triage",
-    "A workflow sends high-priority tickets to people and the remaining tickets to a knowledge base. Of 80 tickets, 12 are high priority and four others lack a category and also need a person. How many reach the knowledge base?",
+    "A workflow sends high-priority tickets and tickets without a category to people, and the rest to a knowledge base. Of 80 tickets, 12 are high priority and four others have no category. How many reach the knowledge base?",
     "64",
     "68",
     "76",
@@ -1085,7 +1085,7 @@
     "বৃষ্টির কারণে বাড়িতে আছি",
     "বাড়িতে আছি বলে বৃষ্টি হচ্ছে",
     "বৃষ্টি না হলে বাড়িতে থাকি",
-    "Bu yüzden আগের ঘটনার ফলের সঙ্গে পরের অংশকে যুক্ত করেছে।",
+    "Bu yüzden পরের অংশটিকে আগের ঘটনার ফল হিসেবে যুক্ত করেছে।",
     "শর্ত"
   ],
   "haber": [

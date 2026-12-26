@@ -163,7 +163,7 @@
         },
         {
           "id": "6a4043e012ebe144-10",
-          "prompt": "An order-line fact table accidentally mixes order-header shipping fees with line-item amounts, inflating totals. Which option fits?",
+          "prompt": "A sales table sits in the middle and joins directly to one flat table each for products, customers and dates. Which option fits?",
           "options": [
             "Fact Table Grain",
             "Conformed Dimension",
@@ -180,7 +180,7 @@
         },
         {
           "id": "6a4043e012ebe144-11",
-          "prompt": "A customer moved cities in June; finance wants January sales attributed to their January city. Which option fits?",
+          "prompt": "One table mixes rows for single order lines with rows for whole orders, so the totals are too high. Which option fits?",
           "options": [
             "Fact Table Grain",
             "Slowly Changing Dimension Type 2",
@@ -197,7 +197,7 @@
         },
         {
           "id": "6a4043e012ebe144-12",
-          "prompt": "You need to rank top 3 products per region without collapsing individual product rows. Which option fits?",
+          "prompt": "A customer moved in June, and finance still wants January sales counted for the old city. Which option fits?",
           "options": [
             "Conformed Dimension",
             "Slowly Changing Dimension Type 2",
@@ -214,7 +214,7 @@
         },
         {
           "id": "6a4043e012ebe144-13",
-          "prompt": "Both sales and support dashboards need to slice metrics by identical fiscal quarters and regions. Which option fits?",
+          "prompt": "Sales and support reports must use exactly the same calendar and the same regions. Which option fits?",
           "options": [
             "Window Function",
             "Fact Table Grain",
@@ -231,7 +231,7 @@
         },
         {
           "id": "6a4043e012ebe144-14",
-          "prompt": "A source CRM recycles customer IDs after account deletion, risking collisions in historical warehouse joins. Which option fits?",
+          "prompt": "Rank the three best products in each region, and keep every product row in the result. Which option fits?",
           "options": [
             "Star Schema",
             "Slowly Changing Dimension Type 2",
@@ -248,7 +248,7 @@
         },
         {
           "id": "6a4043e012ebe144-15",
-          "prompt": "Clean relational concepts (keys, joins, normalization) underpin dimensional warehouse modeling. Which option fits?",
+          "prompt": "A 120-line query with four nested subqueries should be split into named steps that can be read from top to bottom. Which option fits?",
           "options": [
             "Common Table Expression",
             "Surrogate Key",
@@ -265,7 +265,7 @@
         },
         {
           "id": "6a4043e012ebe144-16",
-          "prompt": "Clear business questions determine the grain required for each fact table. Which option fits?",
+          "prompt": "The CRM gives the numbers of deleted customers to new ones, so old sales could join to the wrong person. Which option fits?",
           "options": [
             "Snowflake Schema",
             "Surrogate Key",
@@ -282,7 +282,7 @@
         },
         {
           "id": "6a4043e012ebe144-17",
-          "prompt": "Date dimensions standardize calendar, fiscal, and holiday slicing. Which option fits?",
+          "prompt": "The product table is split into brand, category and department tables that join to each other. Which option fits?",
           "options": [
             "OLTP vs OLAP",
             "Common Table Expression",
@@ -299,7 +299,7 @@
         },
         {
           "id": "6a4043e012ebe144-18",
-          "prompt": "Window functions build cohort and rolling retention metrics directly in SQL. Which option fits?",
+          "prompt": "Reports that read billions of rows slow down the shop’s checkout, because both use the same database. Which option fits?",
           "options": [
             "Rolling Window Aggregation",
             "Surrogate Key",
@@ -332,14 +332,14 @@
         },
         {
           "id": "6a4043e012ebe144-20",
-          "prompt": "A 120-line SQL report with four nested subqueries needs clearer step-by-step readability.",
+          "prompt": "Orders are 100 and 50 on Monday, 30 on Tuesday and 20 on Wednesday. A query groups them by day and adds SUM(SUM(amount)) OVER (ORDER BY day), with the days in calendar order. What does it show for Tuesday?",
           "options": [
-            "You compute a 28-day rolling active user count for each calendar date in SQL.",
-            "Power BI performs slowly because normalized 5-hop dimension tables require many extra joins.",
-            "Analytical queries scan billions of historical rows and slow down the production checkout database."
+            "30",
+            "200",
+            "180"
           ],
           "correctIndex": 2,
-          "explanation": "An executive dashboard compares revenue by product category directly joined to sales transactions.",
+          "explanation": "The daily totals are 150, 30 and 20. The running total on Tuesday adds Monday and Tuesday: 150 + 30 = 180.",
           "skill": "advanced",
           "topic": "Analytical BI SQL",
           "objective": "Apply Analytical BI SQL in a new situation and justify the result.",
@@ -510,7 +510,7 @@
         },
         {
           "id": "6f7aa6a5376ad592-10",
-          "prompt": "Re-running yesterday's failed ingestion job doubled all order rows in the warehouse table. Which option fits?",
+          "prompt": "Raw app events are first loaded into the warehouse, and SQL cleans them there afterwards. Which option fits?",
           "options": [
             "ELT Architecture",
             "Incremental Watermark",
@@ -527,7 +527,7 @@
         },
         {
           "id": "6f7aa6a5376ad592-11",
-          "prompt": "Marketing and Finance present two different Monthly Recurring Revenue totals in the same board meeting. Which option fits?",
+          "prompt": "Rebuilding a table with 500 million rows every hour is a waste, because only today’s rows change. Which option fits?",
           "options": [
             "Idempotent Load",
             "Incremental Watermark",
@@ -544,7 +544,7 @@
         },
         {
           "id": "6f7aa6a5376ad592-12",
-          "prompt": "A backend engineer renames a JSON field, silently turning an executive dashboard KPI to zero. Which option fits?",
+          "prompt": "Yesterday’s failed job was started again and doubled every order. Which quality was it missing?",
           "options": [
             "Metric Driver Tree",
             "ELT Architecture",
@@ -561,7 +561,7 @@
         },
         {
           "id": "6f7aa6a5376ad592-13",
-          "prompt": "Rebuilding a 500M-row table from scratch every hour wastes compute when only today's rows changed. Which option fits?",
+          "prompt": "Executives ask why revenue fell. You split it into traffic, conversion, order value and churn. Which option fits?",
           "options": [
             "Semantic Layer",
             "Incremental Watermark",
@@ -578,7 +578,7 @@
         },
         {
           "id": "6f7aa6a5376ad592-14",
-          "prompt": "Executives ask why net revenue fell; you break it into traffic, conversion, AOV, and churn drivers. Which option fits?",
+          "prompt": "Power BI and Looker should both read the same definition of net retention, without a copy of the formula in each tool. Which option fits?",
           "options": [
             "Semantic Layer",
             "ELT Architecture",
@@ -595,7 +595,7 @@
         },
         {
           "id": "6f7aa6a5376ad592-15",
-          "prompt": "Star schema fact and dimension tables live in the mart layer built by ELT transforms. Which option fits?",
+          "prompt": "The app team and the analysts agree in writing on the field names, the types and how fresh the event data must be. Which option fits?",
           "options": [
             "Schema Drift",
             "Data Contract",
@@ -612,7 +612,7 @@
         },
         {
           "id": "6f7aa6a5376ad592-16",
-          "prompt": "Fact grain rules dictate deduplication keys needed for idempotent loads. Which option fits?",
+          "prompt": "An engineer renames a field in the app’s data, and a dashboard silently drops to zero. What happened to the source?",
           "options": [
             "Freshness Test",
             "Metric Governance",
@@ -629,7 +629,7 @@
         },
         {
           "id": "6f7aa6a5376ad592-17",
-          "prompt": "SQL window functions and CTEs power clean staging-to-mart transformations. Which option fits?",
+          "prompt": "A table was not updated for 14 hours, and nobody was warned. Which automatic check was missing?",
           "options": [
             "Staging Layer",
             "Data Contract",
@@ -646,7 +646,7 @@
         },
         {
           "id": "6f7aa6a5376ad592-18",
-          "prompt": "Conformed dimensions make centralized semantic layers consistent across domains. Which option fits?",
+          "prompt": "Raw exports contain dates as text and three spellings of the same currency. Where should this be cleaned first?",
           "options": [
             "Staging Layer",
             "Metric Governance",
@@ -672,24 +672,24 @@
           "correctIndex": 0,
           "explanation": "Centralizing metric definitions in a shared semantic layer eliminates conflicting formulas across dashboards.",
           "skill": "advanced",
-          "topic": "Pipeline Reliability",
-          "objective": "Apply Pipeline Reliability in a new situation and justify the result.",
+          "topic": "KPI & Semantic Governance",
+          "objective": "Apply KPI & Semantic Governance in a new situation and justify the result.",
           "draft": true,
           "difficulty": "advanced"
         },
         {
           "id": "6f7aa6a5376ad592-20",
-          "prompt": "A warehouse table hasn't refreshed in 14 hours, yet stakeholders view stale numbers without warning.",
+          "prompt": "A nightly job loads only orders whose updated_at is later than the last saved timestamp. One order arrives two days late with an old updated_at. What happens, and what is a common fix?",
           "options": [
-            "An orchestration workflow extracts API events into object storage and transforms them inside Snowflake/Postgres.",
-            "Raw CRM exports use messy string dates and inconsistent currency codes across regions.",
-            "Both Power BI and Looker need identical Net Retention logic without duplicating SQL formulas."
+            "The job loads the order twice, so the timestamp filter should be removed",
+            "The job skips the order, so each run should also reload the last few days",
+            "The job stops with an error, so the late order must be deleted"
           ],
           "correctIndex": 1,
-          "explanation": "A team needs automated null and uniqueness assertions running after every transformation build.",
+          "explanation": "The old timestamp lies before the saved one, so the filter leaves the order out. Reloading a short overlap catches late rows, and an idempotent load keeps them from being doubled.",
           "skill": "advanced",
-          "topic": "KPI & Semantic Governance",
-          "objective": "Apply KPI & Semantic Governance in a new situation and justify the result.",
+          "topic": "Pipeline Reliability",
+          "objective": "Apply Pipeline Reliability in a new situation and justify the result.",
           "draft": true,
           "difficulty": "advanced"
         }
@@ -857,7 +857,7 @@
         },
         {
           "id": "801f8e6467afe91c-10",
-          "prompt": "A Power BI refresh takes 40 minutes because a custom Power Query step broke SQL pushdown. Which option fits?",
+          "prompt": "A refresh takes 40 minutes, because after one custom step Power Query no longer lets the SQL server do the work. Which option fits?",
           "options": [
             "Filter Context",
             "Query Folding",
@@ -874,7 +874,7 @@
         },
         {
           "id": "801f8e6467afe91c-11",
-          "prompt": "An analyst needs Total Sales for 'Enterprise' regardless of what segment a report slicer selects. Which option fits?",
+          "prompt": "The same sales measure shows a different number in each cell of a matrix, because each cell has its own year and region. Which option fits?",
           "options": [
             "Row Context",
             "Unidirectional Filter",
@@ -891,7 +891,7 @@
         },
         {
           "id": "801f8e6467afe91c-12",
-          "prompt": "You need to multiply Quantity by Unit Price on each line item and sum the result without adding a stored column. Which option fits?",
+          "prompt": "A calculated column multiplies quantity and price of the current line, one line at a time. Which option fits?",
           "options": [
             "CALCULATE Function",
             "Query Folding",
@@ -908,7 +908,7 @@
         },
         {
           "id": "801f8e6467afe91c-13",
-          "prompt": "SAMEPERIODLASTYEAR returns blank because the date column has gaps on weekends. Which option fits?",
+          "prompt": "Which DAX tool lets a measure show “Enterprise” sales, whatever segment the slicer selects?",
           "options": [
             "CALCULATE Function",
             "Unidirectional Filter",
@@ -925,7 +925,7 @@
         },
         {
           "id": "801f8e6467afe91c-14",
-          "prompt": "Turning on two-way cross-filtering across four tables introduces circular ambiguity errors. Which option fits?",
+          "prompt": "Choosing a product filters the sales rows, but choosing a sales row does not filter the product list. Which option fits?",
           "options": [
             "Query Folding",
             "Unidirectional Filter",
@@ -942,7 +942,7 @@
         },
         {
           "id": "801f8e6467afe91c-15",
-          "prompt": "Star schema design directly determines clean 1-to-many Power BI relationships. Which option fits?",
+          "prompt": "Year-over-year figures are wrong, because the model takes its dates from sales rows and some days have no sales. Which option fits?",
           "options": [
             "Iterator Function",
             "DAX VAR Reuse",
@@ -959,7 +959,7 @@
         },
         {
           "id": "801f8e6467afe91c-16",
-          "prompt": "Conformed date and customer dimensions enable multi-fact Power BI models. Which option fits?",
+          "prompt": "Multiply quantity by price on each row and add up the results, without storing a new column. Which option fits?",
           "options": [
             "Context Transition",
             "Bidirectional Trap",
@@ -976,7 +976,7 @@
         },
         {
           "id": "801f8e6467afe91c-17",
-          "prompt": "Power Query shaping implements staging cleanup before DAX analytical measures. Which option fits?",
+          "prompt": "A calculated column in the customer table uses the measure [Total Sales], and each row gets only that customer’s sales. Which option fits?",
           "options": [
             "Context Transition",
             "DAX VAR Reuse",
@@ -993,7 +993,7 @@
         },
         {
           "id": "801f8e6467afe91c-18",
-          "prompt": "Metric definitions from the KPI tree translate cleanly into explicit DAX measures. Which option fits?",
+          "prompt": "A measure works out [Total Revenue] three times in one IF, and the visuals are slow. Which option fits?",
           "options": [
             "Bidirectional Trap",
             "DAX VAR Reuse",
@@ -1026,14 +1026,14 @@
         },
         {
           "id": "801f8e6467afe91c-20",
-          "prompt": "A measure calls [Total Revenue] three times inside an IF statement, slowing down matrix visuals.",
+          "prompt": "A table has two order lines: 2 pieces at 10 each and 3 pieces at 20 each. One measure is SUMX(Lines, Lines[Qty] * Lines[Price]), the other is SUM(Lines[Qty]) * SUM(Lines[Price]). What do they return?",
           "options": [
-            "A Power BI model has two fact tables (Orders and Budgets) sharing dim_date and dim_region.",
-            "You need to understand why [Total Sales] behaves differently inside a measure vs a calculated column.",
-            "Combining 12 monthly CSV files in Power Query into one clean table before loading."
+            "80 and 150",
+            "150 and 80",
+            "80 and 80"
           ],
           "correctIndex": 0,
-          "explanation": "Using VAR and DIVIDE prevents zero-division errors and simplifies margin percentage DAX.",
+          "explanation": "SUMX works line by line: 20 + 60 = 80. The other measure multiplies two totals, 5 × 30 = 150, which is not the revenue.",
           "skill": "advanced",
           "topic": "DAX Context & Performance",
           "objective": "Apply DAX Context & Performance in a new situation and justify the result.",
@@ -1204,7 +1204,7 @@
         },
         {
           "id": "92bb31287380d13f-10",
-          "prompt": "You want each customer's first purchase cohort date computed regardless of which dimensions sit on a Tableau sheet. Which option fits?",
+          "prompt": "A Tableau sheet must show each customer’s first order date, whatever other fields are on the sheet. Which option fits?",
           "options": [
             "LookML Explore",
             "Chart Junk Removal",
@@ -1221,7 +1221,7 @@
         },
         {
           "id": "92bb31287380d13f-11",
-          "prompt": "A dashboard uses 3D pie charts, rainbow gradients, and 18 KPI cards with no clear takeaway. Which option fits?",
+          "prompt": "In Looker, joins and measures are defined once as code, so that every analyst builds reports from the same fields. Which option fits?",
           "options": [
             "LookML Explore",
             "Pre-Attentive Attribute",
@@ -1238,7 +1238,7 @@
         },
         {
           "id": "92bb31287380d13f-12",
-          "prompt": "Clicking a region bar in an executive summary filters the trendline and customer table below. Which option fits?",
+          "prompt": "Nine bars are gray and one is orange, so readers see the problem region in a split second. Which option fits?",
           "options": [
             "Chart Junk Removal",
             "Pre-Attentive Attribute",
@@ -1255,7 +1255,7 @@
         },
         {
           "id": "92bb31287380d13f-13",
-          "prompt": "A live Tableau connection times out when 200 executives open the Monday morning deck simultaneously. Which option fits?",
+          "prompt": "3D pies, heavy gridlines and rainbow backgrounds hide the message of a report. What should the analyst do first?",
           "options": [
             "Dashboard Action Filter",
             "LookML Explore",
@@ -1272,7 +1272,7 @@
         },
         {
           "id": "92bb31287380d13f-14",
-          "prompt": "A Looker team needs reusable metric definitions governed in Git version control. Which option fits?",
+          "prompt": "A click on one region in the summary also narrows the trend line and the customer table. Which option fits?",
           "options": [
             "FIXED LOD Expression",
             "Pre-Attentive Attribute",
@@ -1289,7 +1289,7 @@
         },
         {
           "id": "92bb31287380d13f-15",
-          "prompt": "KPI metric trees define which headlines belong on Page 1 of the executive suite. Which option fits?",
+          "prompt": "A slide is titled “Sales Chart”. It should say “Lost customers in Europe caused most of the gap”. Which option fits?",
           "options": [
             "Executive Headline",
             "Variance Narrative",
@@ -1306,7 +1306,7 @@
         },
         {
           "id": "92bb31287380d13f-16",
-          "prompt": "Semantic layer models in LookML or star schemas power fast Tableau extracts. Which option fits?",
+          "prompt": "The CFO asks why the margin missed the plan, what moved it and what happens next. Which option fits?",
           "options": [
             "Extract vs Live Connection",
             "Variance Narrative",
@@ -1323,7 +1323,7 @@
         },
         {
           "id": "92bb31287380d13f-17",
-          "prompt": "SQL cohort logic parallels Tableau FIXED LOD customer-acquisition expressions. Which option fits?",
+          "prompt": "A dashboard times out when 200 managers open it on Monday morning, although hourly data would be fresh enough. Which option fits?",
           "options": [
             "Bullet Chart",
             "Executive Headline",
@@ -1340,7 +1340,7 @@
         },
         {
           "id": "92bb31287380d13f-18",
-          "prompt": "Data quality and freshness checks establish executive trust in Monday reporting. Which option fits?",
+          "prompt": "Show actual sales against the target for ten regions, each in one thin row. Which option fits?",
           "options": [
             "Drill-Through Governance",
             "Variance Narrative",
@@ -1373,14 +1373,14 @@
         },
         {
           "id": "92bb31287380d13f-20",
-          "prompt": "CFO asks why Q3 gross margin missed plan by 240 bps despite higher unit volume.",
+          "prompt": "Sales were 4.6 million against a plan of 5.0 million. One lost contract explains 0.3 million of the gap. Which sentence fits best at the top of the report?",
           "options": [
-            "A dashboard title reads 'Sales Chart' instead of stating 'EMEA Churn Drove 70% of Q3 ARR Miss'.",
-            "You need to show revenue actual vs quarterly quota across 10 sales territories in minimal space.",
-            "Analysts export raw CSVs because the executive view lacks a clean operational drill-down."
+            "Sales missed the plan by 8%, mostly because one contract was lost",
+            "Sales by month and region in the current year",
+            "Sales reached 4.6 million, so the year is on track"
           ],
           "correctIndex": 0,
-          "explanation": "Two colors in a chart carry no meaning while failing red-green colorblind contrast.",
+          "explanation": "The gap is 0.4 million, which is 8% of the plan, and the lost contract explains three quarters of it. A good first line names the result and its main cause.",
           "skill": "advanced",
           "topic": "Executive Storytelling",
           "objective": "Apply Executive Storytelling in a new situation and justify the result.",

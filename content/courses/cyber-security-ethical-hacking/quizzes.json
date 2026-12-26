@@ -323,7 +323,7 @@
             "Assign three distinct roles and share a copy of last year's admissions records."
           ],
           "correctIndex": 1,
-          "explanation": "The first plan separates roles, keeps one source of exercise data and avoids using anyone's personal records.",
+          "explanation": "Distinct roles separate the three students, all of them share one fictional dataset, and no personal records are used.",
           "skill": "advanced",
           "topic": "Training environment design",
           "objective": "Apply Training environment design in a new situation and justify the result.",
@@ -1014,7 +1014,7 @@
           "options": [
             "Read access only to a monthly aggregate that excludes names, with no access to the base table.",
             "Read access to the full payroll table with a dashboard that hides the names.",
-            "Read and write access to a copy of payroll with names removed."
+            "Read and write access to the payroll table with the name column hidden."
           ],
           "correctIndex": 0,
           "explanation": "The aggregate exposes only the needed values. Removing base-table access protects names, and the read-only grant prevents edits.",
@@ -1619,7 +1619,7 @@
         },
         {
           "id": "e9c05d0cd4a054d6-14",
-          "prompt": "After a corrective change, a small chance of service interruption remains. What should the owner assess before accepting that remaining exposure?",
+          "prompt": "After a corrective change, a small chance of service interruption remains, and the owner is asked to accept it. What is this remaining exposure called?",
           "options": [
             "Asset inventory",
             "Business impact",
@@ -2398,7 +2398,7 @@
         },
         {
           "id": "fa6ccae83753c1e6-19",
-          "prompt": "A team receives 12 submissions. Three refer to the same underlying issue, two others are outside the program, and the remainder describe separate eligible issues. How many distinct eligible issues remain?",
+          "prompt": "A team receives 12 submissions. Three refer to the same eligible issue, two others are outside the program, and each of the rest describes a separate eligible issue. How many distinct eligible issues remain?",
           "options": [
             "7",
             "8",
@@ -2524,7 +2524,7 @@
         },
         {
           "id": "63555e8a41550b6e-6",
-          "prompt": "Which choice serves this purpose or conveys this meaning? “rating of potential impact and likelihood”",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “rating of how serious a finding is”",
           "options": [
             "severity",
             "remediation",
@@ -2532,7 +2532,7 @@
             "scope"
           ],
           "correctIndex": 0,
-          "explanation": "The relevant distinction for “severity” is “rating of potential impact and likelihood”.",
+          "explanation": "The relevant distinction for “severity” is “rating of how serious a finding is”.",
           "skill": "concept",
           "topic": "severity",
           "objective": "Distinguish severity from related concepts.",
@@ -2609,7 +2609,7 @@
         },
         {
           "id": "63555e8a41550b6e-11",
-          "prompt": "A risk owner assigns an impact and likelihood rating. Which option fits?",
+          "prompt": "A reviewer rates a finding as critical, high, medium or low. Which option fits?",
           "options": [
             "remediation",
             "severity",
@@ -2617,7 +2617,7 @@
             "scope"
           ],
           "correctIndex": 1,
-          "explanation": "The relevant distinction for “severity” is “rating of potential impact and likelihood”.",
+          "explanation": "The relevant distinction for “severity” is “rating of how serious a finding is”.",
           "skill": "application",
           "topic": "severity",
           "objective": "Identify when to apply severity in context.",
@@ -3497,7 +3497,7 @@
         },
         {
           "id": "20d5f853a01c1f0a-2",
-          "prompt": "Which option best matches “rating of potential impact and likelihood”?",
+          "prompt": "Which option best matches “rating of how serious a finding is”?",
           "options": [
             "remediation",
             "severity",
@@ -3505,7 +3505,7 @@
             "scope"
           ],
           "correctIndex": 1,
-          "explanation": "The relevant distinction for “severity” is “rating of potential impact and likelihood”.",
+          "explanation": "The relevant distinction for “severity” is “rating of how serious a finding is”.",
           "skill": "foundation",
           "topic": "severity",
           "objective": "Recognize the prerequisite concept severity.",
@@ -3735,7 +3735,7 @@
         },
         {
           "id": "20d5f853a01c1f0a-16",
-          "prompt": "A risk owner assigns an impact and likelihood rating. Which option fits?",
+          "prompt": "A reviewer rates a finding as critical, high, medium or low. Which option fits?",
           "options": [
             "remediation",
             "executive summary",
@@ -3743,7 +3743,7 @@
             "severity"
           ],
           "correctIndex": 3,
-          "explanation": "The relevant distinction for “severity” is “rating of potential impact and likelihood”.",
+          "explanation": "The relevant distinction for “severity” is “rating of how serious a finding is”.",
           "skill": "scenario",
           "topic": "severity",
           "objective": "Identify when to apply severity in context.",

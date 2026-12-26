@@ -2,38 +2,42 @@
 
 ## Status on December 26, 2026
 
-The course files now hold **165 quizzes, one for each module**. Every quiz has 20 different questions. Two are approved (both in the demo course) and **163 are drafts that wait for a reviewer**. **17 of these drafts have wrong answer keys** and must be corrected first.
+The course files hold **165 quizzes, one for each module**, with 20 different questions each. The 2 quizzes of the demo course are approved. The other **163 are checked drafts**: their questions and answers were corrected and solved again, but no teacher has approved them.
 
-The live site still uses the older question banks described below. It doesn't open a quiz with repeated or unreviewed questions. So today only the demo course has a quiz that opens. In the other courses, learners see a notice that the checkpoint needs editorial review, and the next module stays locked. To solve this:
+The live site still uses the older question banks described below. It doesn't open a quiz with repeated or unapproved questions, so today only the demo course has a quiz that opens. In the other courses, learners see a notice that the checkpoint needs editorial review, and the next module stays locked. To open the quizzes:
 
-1. The 17 drafts below are corrected.
-2. A subject reviewer solves each quiz without the answer key and checks the other choices and the explanations.
-3. The reviewer removes the draft mark from the approved questions.
-4. The approved quizzes are copied to the live database, with a backup first.
+1. The owner or a subject reviewer approves them.
+2. The draft marks are removed from the approved questions in `content/courses/<slug>/quizzes.json`.
+3. After a fresh backup, `npm run db:quizzes -- --apply` copies them to the live database. The [deployment guide](deployment_guide.md) has the steps.
 
-### Drafts with wrong answer keys
+### What was checked
 
-A check on December 26 found the same fault in every quiz of three courses:
+|Check|Result|
+|---|---|
+|Every different question of the 163 drafts, solved without the answer key|2,404 of 2,404 answers agree with the key|
+|The 68 questions with a new wording or new choices, solved again|68 of 68 agree|
+|The reasons given for the 326 worked problems|No wrong answer and no wrong calculation. 12 texts were corrected|
+|The copy to the live site, tried on a temporary database filled from a live backup|All 165 quizzes open and can be passed. Videos, IDs and learner progress stay the same|
 
-|Course|Quizzes with the fault|
-|---|---:|
-|PL-BI-201|4|
-|PL-LC-201|6|
-|PL-PDM-201|7|
+The questions were solved by independent AI reviewers, not by teachers. Such a check finds wrong keys, a second right answer and unclear wording. It doesn't show how hard a quiz is for real learners, and a fluent speaker should still read the language quizzes.
 
-In these quizzes, most of the questions 10–18 and question 20 have a wrong or meaningless answer, so nobody can reach 90%. Questions 1–9 and 19 are fine. The structural checks can't notice this, because every question has a valid form.
+### What was corrected
 
-The cause is the order of the entries in `src/db/expansion-checkpoints.json`. `reviewBank` in `src/db/review-bank.ts` expects this order:
+* **17 quizzes had wrong answer keys:** all quizzes of `PL-BI-201` (4), `PL-LC-201` (6) and `PL-PDM-201` (7). Their situations and problems stood in the wrong order in `src/db/expansion-checkpoints.json`, so most of the questions 10–18 and question 20 had a meaningless answer. All 17 lists were written again.
+* **AI RAG Checkpoint** (`PL-FSAI-201`, module 5) had no question about AI. It now covers document chunks, tool descriptions, a second AI provider and measuring retrieval.
+* **About 40 questions** could be read in two ways or had a second possible answer. They have a clearer wording.
+* **12 explanations** used the wrong Bangla grammar term for "I" and "we" or pointed to "the first option", although the site shuffles the options.
+* **Arabic sentences with a blank** showed the blank on the wrong side. The quiz page now keeps it in place (`src/lib/arabic-text.ts`).
+
+### How the lists are built
+
+`reviewBank` in `src/db/review-bank.ts` turns lists of terms, situations and problems into 20 questions. It expects a fixed order. A unit test stops lists in which a situation stands where a problem belongs:
 
 |Field|Expected content|
 |---|---|
 |`cases` 1–5|One situation for each of the cards 1–5, in the same order|
 |`cases` 6–10|One complete problem: question, right answer, two wrong answers, reason|
 |`prior` 1–4|One situation for each of the cards 6–9, in the same order|
-
-The file holds ten situations in a free order in `cases` and general statements in `prior`. Correct the file, then build the `quizzes.json` of these three courses again.
-
-The other 146 drafts come from files with the right order. One situation question from each of them was read, and every answer was right. That sample doesn't replace a review.
 
 The rest of this page is the review from December 15–17, 2026.
 

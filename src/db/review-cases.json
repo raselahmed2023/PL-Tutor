@@ -349,7 +349,7 @@
   ],
   "vector dimension": [
     "Each stored point contains 384 coordinates.",
-    "An index sacrifices exactness to speed up nearest-neighbor lookup.",
+    "Which general kind of search gives up exact results to make nearest-neighbor lookup faster?",
     "A search navigates several layers of proximity graphs.",
     "Only records tagged with the current organization qualify.",
     "An existing ID is updated and an absent ID is inserted.",
@@ -537,7 +537,7 @@
     "كَتَبْتُ",
     "كَتَبَ",
     "كَتَبْنَا",
-    "অতীতে ـتُ প্রথম পুরুষ একবচন বোঝায়।"
+    "অতীতে ـتُ উত্তম পুরুষ একবচন বোঝায়।"
   ],
   "أكتب": [
     "কলম হাতে বলুন। ___ رسالة।",
@@ -561,7 +561,7 @@
     "আমরা",
     "আমি",
     "তারা",
-    "سـ ভবিষ্যৎ আর نـ প্রথম পুরুষ বহুবচন চিহ্নিত করে।"
+    "سـ ভবিষ্যৎ আর نـ উত্তম পুরুষ বহুবচন চিহ্নিত করে।"
   ],
   "ماذا": [
     "প্রমিত আরবিতে ‘কী চাও’ প্রশ্নটি শুরু করুন। ___ تريد؟",
@@ -733,7 +733,7 @@
   ],
   "您好": [
     "অধ্যাপককে আনুষ্ঠানিকভাবে সম্ভাষণ করুন।",
-    "সহকর্মীদের সভার সময় জানান।",
+    "আগামীকাল সকালে আমাদের একটি সভা আছে। 我们明天上午有一个___。",
     "উচ্চশিক্ষার প্রতিষ্ঠানের নাম বলুন।",
     "পেশাগত প্রকল্পের দায়িত্ব নিন।",
     "ইলেকট্রনিক চিঠি পাঠান।",
@@ -784,7 +784,7 @@
     "Every point moves 20 mm right without turning.",
     "A motif turns 90° around its center.",
     "A motif is flipped across a vertical axis.",
-    "Three identical regular six-sided tiles meet at each vertex.",
+    "Every tile on a floor has equal sides and only 120° angles, so three tiles meet at each corner point. What shape is each tile?",
     "How many 60° corners fit exactly around one interior vertex?",
     "6",
     "3",
@@ -889,7 +889,7 @@
   ],
   "scope": [
     "An agreement specifies which services a review covers.",
-    "A risk owner assigns an impact and likelihood rating.",
+    "A reviewer rates a finding as critical, high, medium or low.",
     "A maintainer proposes a corrective change.",
     "A reviewer checks whether the correction resolved the original problem.",
     "Leadership needs a short business-focused overview of a review.",
@@ -973,7 +973,7 @@
   ],
   "prefix sum": [
     "Repeated range totals use differences between cumulative totals.",
-    "Compute each total over exactly five consecutive days.",
+    "Move a five-day total forward one day at a time by adding the new day and dropping the oldest one.",
     "Search a sorted array by moving inward from opposite ends.",
     "Choose letters occupying one uninterrupted portion of a string.",
     "Choose letters in original order while allowing skipped positions.",
@@ -1038,10 +1038,10 @@
     "Politely acknowledge that you are cutting into a conversation.",
     "Say goodbye when you expect to meet again.",
     "A colleague asks “Would you mind opening the window?” Which reply clearly agrees to open it?",
-    "Of course, I’ll open it now.",
+    "Not at all, I’ll open it now.",
     "I prefer it closed.",
     "Where did you park?",
-    "The reply explicitly accepts the requested action."
+    "“Not at all” means that you do not mind, and the rest of the reply accepts the request."
   ],
   "Once upon a time": [
     "Open a traditional fairy tale.",
@@ -1077,7 +1077,7 @@
     "Send it by 3 pm UTC on 4 May.",
     "Send it soon.",
     "Send it after lunch.",
-    "The first request specifies the date, time and time zone."
+    "“By 3 pm UTC on 4 May” gives the date, the time and the time zone."
   ],
   "break the ice": [
     "Start a friendly game so new colleagues feel at ease.",
@@ -1113,7 +1113,7 @@
     "Lower demand caused an early end to the trial.",
     "The trial reduced demand.",
     "Demand increased after the trial.",
-    "Only the first option keeps the same cause and effect."
+    "Lower demand stays the cause and the early end stays the effect. The other wordings reverse or change this link."
   ],
   "strict equality": [
     "Compare 3 with \"3\" in JavaScript without converting either operand.",
@@ -1137,7 +1137,7 @@
     "$49.99 and $50.00",
     "$30 and $40",
     "$60 and $70",
-    "The first pair straddles the exact transition."
+    "$49.99 lies just below the limit and $50.00 exactly on it, so this pair shows whether the limit itself counts."
   ],
   "primary key": [
     "One unique non-null identifier distinguishes each record.",
@@ -1213,10 +1213,10 @@
   ],
   "middleware": [
     "Run a shared request check before individual endpoint logic.",
-    "Extract 42 from the path pattern /orders/{id}.",
+    "Extract 42 from /orders/42, which matches the pattern /orders/{id}.",
     "The server rejects malformed JSON as a bad request.",
     "A valid lookup references a resource that does not exist.",
-    "An unexpected internal exception prevents the service from responding.",
+    "An unexpected internal exception prevents the service from completing the request.",
     "A POST creates a new resource synchronously. Which HTTP response most specifically communicates creation?",
     "201",
     "202",
@@ -1249,20 +1249,20 @@
   ],
   "server component": [
     "Read private data during rendering without shipping the rendering component’s code to the browser.",
-    "A button uses local state and an onClick handler.",
     "Show a placeholder while a nested component waits for data.",
-    "The browser attaches React behavior to server-rendered interactive markup.",
-    "An app directory module must respond to GET with JSON.",
-    "Which value is safe to send from a private server query to a public course card?",
-    "Published title",
-    "Database connection string",
-    "Provider token",
-    "Only intentionally public display fields should cross into the browser."
+    "A 90-page handbook must be cut into short passages before it is embedded and searched.",
+    "The model needs to know that get_weather expects a city as text and an optional date.",
+    "One AI provider answers with errors, and the app sends the same request to a second provider.",
+    "A RAG feature is tested with 20 questions. For 17 of them, the passage with the answer is among the first five results. For what share of the questions did the search find the passage?",
+    "85%",
+    "15%",
+    "17%",
+    "17 of 20 questions is 85%. For the other 15%, the model never sees the passage, so a better prompt alone cannot help."
   ],
   "trigger": [
     "A new form submission starts a workflow.",
     "A step writes an approved row to a spreadsheet.",
-    "A workflow should begin at 9 am every weekday.",
+    "Which kind of trigger starts a workflow at 9 am every weekday?",
     "A remote system sends an HTTP event to start a workflow.",
     "The history view contains one record for each complete run.",
     "A daily workflow runs once per day and has three actions per run. How many actions execute over a week with no retries?",
@@ -1358,14 +1358,14 @@
   "geliyorum": [
     "‘আমি আসছি’ বলে অপেক্ষা করতে বলুন।",
     "নিজের অন্যত্র যাওয়া বোঝান।",
-    "এখন বই পড়ছেন। Kitap ___।",
-    "এখন চিঠি লিখছেন। Mektup ___।",
-    "অফিসে এখন কাজ করছেন। Ofiste ___।",
+    "আমি এখন বই পড়ছি। Kitap ___।",
+    "আমি এখন চিঠি লিখছি। Mektup ___।",
+    "আমি এখন অফিসে কাজ করছি। Ofiste ___।",
     "‘আমরা আসছি’ কোনটি?",
     "Geliyoruz.",
     "Geliyorum.",
     "Geliyorlar.",
-    "-uz প্রথম পুরুষ বহুবচন নির্দেশ করে।"
+    "-uz উত্তম পুরুষ বহুবচন নির্দেশ করে।"
   ],
   "annem": [
     "নিজের মায়ের পরিচয় দিন।",
@@ -1377,11 +1377,11 @@
     "kitabımız",
     "kitabım",
     "kitabın",
-    "প্রথম পুরুষ বহুবচনে -ımız যুক্ত হয় এবং p ধ্বনি b হয়।"
+    "উত্তম পুরুষ বহুবচনে -ımız যুক্ত হয় এবং p ধ্বনি b হয়।"
   ],
   "geldim": [
-    "গতকাল এখানে এসেছিলাম।",
-    "গতকাল অন্যত্র গিয়েছিলাম।",
+    "আমি এখানে এসেছিলাম। Buraya ___।",
+    "আমি অন্য জায়গায় গিয়েছিলাম। Başka bir yere ___।",
     "নিজে একটি চিঠি লিখেছিলাম।",
     "নিজের চোখে ঘটনাটি দেখেছিলাম।",
     "আজকের আগের দিন বোঝান।",
@@ -1389,7 +1389,7 @@
     "Gittik.",
     "Gittim.",
     "Gittin.",
-    "-k প্রথম পুরুষ বহুবচন বোঝায়।"
+    "-k উত্তম পুরুষ বহুবচন বোঝায়।"
   ],
   "gelmiş": [
     "খবরে শুনেছেন যে সে এখানে এসেছে।",
@@ -1453,7 +1453,7 @@
   ],
   "haber": [
     "বুলেটিনে একটি সংবাদের কথা বলুন।",
-    "মাঠ থেকে প্রতিবেদক তথ্য পাঠাচ্ছেন।",
+    "যিনি ঘটনাস্থল থেকে খবর পাঠান, তাঁকে কী বলে?",
     "নিজের মত দিয়ে বাক্য শুরু করুন।",
     "আগের কথায় আপত্তি যোগ করুন।",
     "আলোচকের সঙ্গে সহমত জানান।",
@@ -1485,7 +1485,7 @@
   "scalar": [
     "A measurement is represented by a single number.",
     "A point is represented by an ordered list of coordinates.",
-    "Left multiplication leaves every compatible matrix unchanged.",
+    "Left multiplication by it leaves every compatible matrix unchanged.",
     "Measure the length of a vector.",
     "Find the local slope of a differentiable curve."
   ],
@@ -1546,7 +1546,7 @@
     "Reverse a sequence by swapping its ends directly."
   ],
   "syllable": [
-    "Count the spoken beats in ‘banana’.",
+    "Split ‘banana’ into ba-na-na. What is each part called?",
     "Compare the sounds in ‘ship’ and ‘sheep’.",
     "Join the final sound of one word to the next vowel.",
     "Record your speech to listen back for errors.",
@@ -1562,7 +1562,7 @@
   "revenue": [
     "Record proceeds from ordinary sales before costs.",
     "Classify equipment owned by a business.",
-    "Classify an unpaid bank loan.",
+    "Classify a bank loan that the business still has to repay.",
     "Compute the owners’ residual interest after debts.",
     "Allocate equipment cost over its useful life."
   ],

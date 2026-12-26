@@ -1,6 +1,6 @@
 # Testing report
 
-Updated 26 December 2026. These are the results for the version with course access, on Windows 11 with Node 24.19.0, npm 11.17.0 and an installed Chrome.
+Updated 26 December 2026. These are the results for the version with the corrected quizzes, on Windows 11 with Node 24.19.0, npm 11.17.0 and an installed Chrome.
 
 ## Results
 
@@ -9,7 +9,7 @@ Updated 26 December 2026. These are the results for the version with course acce
 |`npm run validate:content`|The files in `content/courses/`|20 courses, 665 classes, 1,330 reading links and 165 quizzes, 0 errors|
 |`npm run typecheck`|Routes and TypeScript|No errors|
 |`npm run lint`|ESLint|No errors or warnings|
-|`npm test`|Rules, without a browser|80 passed, 0 failed|
+|`npm test`|Rules, without a browser|85 passed, 0 failed|
 |`npm run build`|Production build|Passed|
 |`npm run test:migrations`|All migrations on an old and an empty database|Passed|
 |`npm run test:journey`|A learner from enrollment to certificate|Passed|
@@ -54,18 +54,19 @@ Each command creates its own temporary PostgreSQL database on your computer and 
 
 **Screen widths.** 320, 360, 375, 390, 414, 768, 1024, 1366, 1440 and 1920 pixels. No page may scroll sideways.
 
-**Unit tests.** Nightly unlock times and daylight saving, homework and quiz locks, full access, quiz grading, playback, tracks, class parts, certificate PDF with a long Bangla name, video selection rules, YouTube quota, news feeds, API key handling and the course files.
+**Unit tests.** Nightly unlock times and daylight saving, homework and quiz locks, full access, quiz grading, quiz lists and their copy to a database, Arabic sentences with a blank, playback, tracks, class parts, certificate PDF with a long Bangla name, video selection rules, YouTube quota, news feeds, API key handling and the course files.
 
 ## Checked once for this release
 
 * All 20 courses were opened by an admin in a temporary database. No lesson was locked, and both paths of the two-path courses could be chosen.
+* The quiz copy ran on a temporary database filled from a live backup. Then all 165 quizzes were opened and passed on the built site, and a learner's next module opened after the first quiz.
 * Every page was scanned in the dark and light theme for text that is hard to read. The scan led to fixes on the sign-in page, dashboard, notifications, analytics, roadmaps, certificate pages and control room.
 
 ## Not tested yet
 
-* Signing in with Google, GitHub and Facebook on the live site, until the [callback addresses](environment_setup.md) are registered.
+* A complete sign-in with Google, GitHub and Facebook on the live site. The [callback addresses](environment_setup.md) of GitHub and Facebook must be registered first.
 * AI chat and voice with real provider keys, the welcome email and the hosted background jobs.
 * Whole videos from start to end, real phones and tablets, screen readers and QR codes on paper.
-* The quiz questions, by a subject expert. A sample found wrong answer keys in 17 quizzes. See the [quiz report](quiz_quality_report.md).
+* The quiz questions, by a teacher. AI reviewers solved all of them without the answer key. See the [quiz report](quiz_quality_report.md).
 
 A passed check doesn't prove that a video plays in every country, that the design works for everyone or that the course content is right. Copy and focus protection only discourage copying.

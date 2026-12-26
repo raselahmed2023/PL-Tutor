@@ -143,5 +143,6 @@ Code in `src/server/` and `src/db/` runs only on the server. Browser components 
 | `npm run test:viewports` | `scripts/check-viewports.ts` | Public pages at ten screen widths |
 | `npm run test:publication` | `scripts/verify-publication.ts` | Publishing rules, with real YouTube checks |
 | `npm run db:stage` | `scripts/staging.ts` | Video work in a private local database. See the [migration guide](database_migration_guide.md) |
+| `npm run db:quizzes` | `scripts/sync-quizzes.ts` | Copies approved quizzes to the database in `DATABASE_URL`. See the [deployment guide](deployment_guide.md) |
 
 The other files in `scripts/` belong to `db:stage`: finding videos, checking them, exporting course files and copying them to the live database.

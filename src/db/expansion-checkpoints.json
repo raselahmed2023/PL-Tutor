@@ -13,23 +13,23 @@
       ["Task Flow Diagram", "Tracing step-by-step screens and decisions required to complete one core user goal"]
     ],
     "cases": [
-      "During discovery interviews you want to understand past behavior instead of hypothetical future promises.",
-      "You want users to organize 40 product concepts into their own natural categories before naming the nav.",
-      "A wireframe omits what happens when an API search returns zero records or times out.",
-      "Stakeholders jump straight to building a feature before agreeing on which user problem it solves.",
-      "A team tests whether users can locate billing settings in a hierarchy before styling the UI.",
-      "An interviewer asks 'Wouldn't you love a faster export button?' during a customer interview.",
-      "Research notes show contradictions between what users claim in meetings and how they behave on screen.",
-      "You already defined five top-level menu labels and want to validate whether users file items accurately.",
-      "A designer documents every screen decision needed for a user to submit an expense claim.",
-      "A PM needs to connect a business retention goal to specific customer pain points and experiments."
+      "A team asks what progress commuters want to make when they buy a milkshake every morning, instead of asking which flavor they like.",
+      "A researcher sits beside warehouse staff during a shift, watches them pack real orders and asks questions as they work.",
+      "A PM needs one diagram that connects a retention goal to customer pain points, possible solutions and experiments.",
+      "Participants sort 40 product concepts into groups that make sense to them and name each group themselves.",
+      "Before any screen is designed, participants look for “Billing settings” in a plain text menu.",
+      "In an open card sort, 24 of 30 participants put “Invoices” beside “Payment methods”, and only 3 put it under “Reports”. Where should the team place “Invoices” first, and how should it check the choice?",
+      "Beside “Payment methods”, followed by a tree test of the new menu",
+      "Under “Reports”, because the finance team owns that page",
+      "In both places, without testing the menu again",
+      "80% of the participants chose the same group, so it is the strongest starting point. A tree test then shows whether people find the item in the new menu."
     ],
     "prior": [
-      "You must establish customer friction before deciding on interface layout.",
-      "Taxonomy labels should mirror user vocabulary rather than internal database table names.",
-      "A complete flow covers error recovery alongside the ideal happy path.",
-      "Discovery artifacts connect qualitative observations to concrete product decisions.",
-      "Evaluating navigation structure early avoids expensive visual redesign later."
+      "During an interview, the researcher asks, “Wouldn’t you love a faster export button?”",
+      "The team wants one page that sets what users say beside what they think, do and feel.",
+      "A wireframe leaves out what happens when a search returns nothing or the connection fails.",
+      "Five menu names are already fixed, and the team wants to see whether users put each item under the expected name.",
+      "A designer draws every screen and decision between opening the app and submitting an expense claim."
     ],
     "topics": ["Discovery Framing", "Information Architecture"],
     "problem": [
@@ -54,25 +54,25 @@
       ["Event Instrumentation", "Defining unambiguous client and server telemetry events with consistent properties"]
     ],
     "cases": [
-      "A facilitator asks a participant to book a trip without hints while narrating every expectation.",
-      "Three UX reviewers audit a checkout flow against Nielsen's error prevention and consistency rules.",
-      "Leadership celebrates 100k cumulative downloads while Day-7 active retention sits near 2%.",
-      "Analytics engineers standardize user_id and plan_tier properties across web and mobile events.",
-      "Only 22% of new workspaces ever invite a teammate or publish their first document.",
-      "Product managers compare Week-4 retention of January signups against February signups.",
-      "A team needs to decide which of 14 usability bugs found in testing must block launch.",
-      "You want to measure whether a SaaS workflow drives daily habit versus occasional monthly lookups.",
-      "In a 5-user prototype test, four users fail to find the save action on the edit screen.",
-      "A moderated test asks participants to complete a realistic billing update end-to-end."
+      "A researcher joins a video call, watches a customer update their billing details and asks follow-up questions about each hesitation.",
+      "Three UX reviewers check a checkout flow against Nielsen’s rules for error prevention and consistency. No customers take part.",
+      "Only 22% of new workspaces publish their first document within a week of signing up.",
+      "A product manager compares how many January signups still return in week 4 with how many February signups do.",
+      "Testing found 14 usability bugs, and the team must decide which of them block the launch.",
+      "Five people test a checkout. Four finish the payment, but three of those four first open the wrong menu. What should the report say?",
+      "The completion rate is 80%, and the wrong menu is a problem to fix",
+      "The completion rate is 20%, because only one person made no mistake",
+      "The checkout needs no change, because most people finished",
+      "Four of five people finished, which is 80%. Completion alone hides the detour that three of them made, so both findings belong in the report."
     ],
     "prior": [
-      "Task flows from IA define the exact scenarios tested during usability sessions.",
-      "Edge states uncovered in wireframing often drive the highest-severity usability failures.",
-      "Interview synthesis provides context for why funnel telemetry drops off.",
-      "Consistent naming in IA simplifies event taxonomy instrumentation.",
-      "Testing with five representative users surfaces most major task blockers."
+      "A participant books a trip in a prototype and says everything they expect, notice and wonder about as they go.",
+      "The team wants to know whether people use the app almost every day or only now and then during a month.",
+      "In a prototype test, only one of five users saves the form without help. Which measure reports this result?",
+      "Leadership celebrates 100,000 total downloads, although only 2% of new users still open the app after a week.",
+      "Engineers agree on the same event names and the same user and plan fields for the website and the mobile app."
     ],
-    "topics": ["Usability Evaluation", "Funnel & Cohort Telemetry"],
+    "topics": ["Funnel & Cohort Telemetry", "Usability Evaluation"],
     "problem": [
       "Signups doubled after an ad campaign, yet weekly active teams stayed flat. Which diagnostic metric isolates the breakdown?",
       "Activation rate to the core value milestone segmented by signup cohort",
@@ -95,25 +95,25 @@
       ["Confidence Multiplier", "RICE adjustment discounting speculative impact estimates that lack research evidence"]
     ],
     "cases": [
-      "Sales pressures engineering to add custom SSO exports into a Q2 onboarding revamp PRD.",
-      "Two initiatives promise identical revenue lift, yet one takes two engineer-weeks and the other takes twelve.",
-      "Leadership demands exact launch dates six months ahead for an unvalidated AI workflow.",
-      "A feature score is inflated because a PM assumed 100% impact with zero customer data.",
-      "Engineers interpret a user story differently because boundary validation rules were omitted.",
-      "Compliance deadlines penalize a company $25k per week after May 1 if audit logs miss launch.",
-      "Basic mobile login fails; adding animated confetti elsewhere will not raise satisfaction.",
-      "Six months after launch, a new PM asks why the team chose webhooks over polling.",
-      "Before committing a sprint, you estimate how many paying accounts could plausibly adopt a new report.",
-      "You need a lightweight scoring formula comparing reach, impact, confidence, and effort."
+      "Sales keeps asking for SSO exports in the onboarding release. The PM wants the document itself to say that this is out of scope.",
+      "Two ideas promise the same revenue, but one takes two weeks of work and the other takes twelve. The PM wants one score that shows the difference.",
+      "A survey asks customers how they feel when a feature is there and how they feel when it is missing.",
+      "Leadership wants exact launch dates six months ahead for an unproven idea. The PM offers a plan without fixed dates instead.",
+      "Two engineers build the same user story differently, because nobody wrote down which inputs must be rejected.",
+      "A PRD for faster onboarding has one goal: raise week-1 activation from 30% to 40%. Which request belongs in its list of non-goals for this release?",
+      "Redesigning the invoice export for existing accounts",
+      "Removing two optional fields from the signup form",
+      "Showing a sample project at the first login",
+      "The export does not change how new accounts reach their first value. A shorter form and a sample project both serve the activation goal."
     ],
     "prior": [
-      "User discovery interviews supply the evidence driving RICE confidence scores.",
-      "Activation funnel bottlenecks anchor opportunity sizing for roadmap items.",
-      "Clear edge-state flows translate directly into engineering acceptance criteria.",
-      "Usability findings help classify broken baseline workflows versus delighters.",
-      "Problem framing prevents PRDs from turning into unvalidated feature wishlists."
+      "Every week that the audit log ships after May 1 costs the company 25,000 dollars in penalties.",
+      "Before the team starts, a PM multiplies the number of accounts that could use a report by the share likely to buy it.",
+      "Six months after launch, a new PM asks why the team chose webhooks and rejected polling.",
+      "Customers never praise a working login, but they complain at once when it fails.",
+      "A feature scores very high only because the PM guessed its impact without any customer data."
     ],
-    "topics": ["PRD Scoping", "RICE & Prioritization"],
+    "topics": ["RICE & Prioritization", "PRD Scoping"],
     "problem": [
       "Initiative A reaches 4,000 users/quarter (Impact 2, Confidence 50%, Effort 4 person-months). Initiative B reaches 2,000 users (Impact 3, Confidence 100%, Effort 2 person-months). Which scores higher on RICE?",
       "Initiative B (3,000) outranks Initiative A (1,000)",
@@ -136,23 +136,23 @@
       ["Cross-Functional Sync", "Aligning engineering, design, marketing, and support around launch readiness and ownership"]
     ],
     "cases": [
-      "An onboarding A/B test boosts Day-1 clicks by 18%, but support tickets and churn double.",
-      "A 50/50 split experiment logs 52,000 control users and 45,000 treatment users.",
-      "A stakeholder asks to ship the treatment on Day 2 because p < 0.05 appeared briefly.",
-      "An engagement lift disappears completely by Week 3 as returning users grow accustomed to the layout.",
-      "Before releasing billing changes to all enterprise accounts, the team enables it for 5% of traffic.",
-      "Marketing and sales disagree on who the ideal customer profile and value proposition target.",
-      "A PM gathers engineering, legal, and support two weeks pre-launch to ask 'Why might this fail?'.",
-      "An underpowered experiment concludes 'no difference' despite missing a 10% real lift.",
-      "Teams align around a unifying value metric such as weekly collaborative sessions completed.",
-      "Support lacks troubleshooting macros on launch day because GTM enablement was skipped."
+      "Every team plans around one number, completed weekly team sessions, because it reflects the value that customers get.",
+      "A test raises first-day clicks by 18%, but support tickets double. Which kind of measure is there to catch such harm?",
+      "A test that should split traffic 50/50 counts 52,000 users in one group and 45,000 in the other.",
+      "On day 2 of a two-week test, the p-value drops below 0.05 for a moment, and a stakeholder wants to stop and ship.",
+      "A billing change goes to 5% of accounts first, then to 25%, and to everyone only if nothing breaks.",
+      "A launch is planned for Tuesday. The code passed all tests, but support has no answer texts and nobody has agreed when to switch the feature off. What should the PM do?",
+      "Delay the full release until support is prepared and a switch-off limit is agreed",
+      "Release to everyone, because the tests passed",
+      "Cancel the feature, because the launch plan has gaps",
+      "Passing tests show that the code works. A launch also needs prepared support and an agreed limit for switching the feature off, and both can be settled before the release."
     ],
     "prior": [
-      "RICE opportunity sizing estimates the minimum detectable effect needed in A/B tests.",
-      "PRD non-goals clarify which launch segments are deferred past V1 GTM.",
-      "Activation and retention cohorts supply the baseline variance for power calculations.",
-      "Trade-off logs keep cross-functional stakeholders aligned during launch compromises.",
-      "Usability testing mitigates major UX errors before exposing an A/B test to live traffic."
+      "The website, the sales deck and the ads each describe a different target customer and benefit. Which text should they all be based on?",
+      "Two weeks before launch, the team imagines that the release has failed and lists every reason why.",
+      "A new layout gets many extra clicks in week 1. By week 3 the difference is gone, because people are used to it.",
+      "With only 200 visitors per group, a test finds no difference, although the new page really is 10% better. What was too low?",
+      "Support has no answer texts on launch day, because the teams never agreed who prepares what."
     ],
     "topics": ["Experiment Integrity", "GTM & Launch Readiness"],
     "problem": [
@@ -177,23 +177,23 @@
       ["Slot Pattern", "Exposing a swappable placeholder sub-component inside a card or modal shell"]
     ],
     "cases": [
-      "A button component breaks when translated into German because its frame width was fixed.",
-      "A designer maintains 18 separate button components instead of one unified set with size and state axes.",
-      "Body text and H2 headings share almost the same weight and size, leaving the page hard to scan.",
-      "Inside a card header, the title needs to stretch while the action badge stays compact.",
-      "An optional trailing icon on an input field should toggle on or off without detaching instances.",
-      "Spacing across cards alternates randomly between 11px, 15px, and 19px.",
-      "A modal body needs to accept arbitrary nested forms or tables without detaching the modal component.",
-      "A top navigation bar shrinks incorrectly on tablet widths because child icons were pinned left-only.",
-      "Labels inside a pill badge should resize automatically around any text string.",
-      "A form layout feels cramped until vertical gaps follow a structured rhythmic spacing scale."
+      "On a pricing page, the footer link is bigger and brighter than the “Buy” button, so people look at it first.",
+      "Designers pick gaps such as 11px, 15px and 19px freely. Which rule limits them to fixed steps?",
+      "Whenever a list gets a new entry, the designer moves every other entry by hand. The frame should keep gaps and padding by itself.",
+      "In a card header, which sizing lets the title take all the width that the badge leaves free?",
+      "Which sizing keeps a pill badge exactly as wide as its text plus padding, in every language?",
+      "An input field needs three sizes, an error state and an optional icon. Which setup covers every case with the fewest versions to build and maintain, while all copies stay linked to one component?",
+      "Variants for size and state, and a boolean property for the icon",
+      "A separate component for every combination of size, state and icon",
+      "One component that designers detach and edit on each screen",
+      "Size and state are fixed sets of looks, so they suit variants. The icon is only shown or hidden, and a boolean does that without doubling the number of variants."
     ],
     "prior": [
-      "Information architecture sets the content priority that visual hierarchy communicates.",
-      "Low-fidelity wireframes define the containers later built with Auto-Layout.",
-      "Edge states from discovery determine which component error/empty variants are required.",
-      "User flows highlight repeated patterns worthy of reusable Figma components.",
-      "Usability testing flags unclear hierarchy when users miss primary actions."
+      "A designer keeps 18 separate buttons for all sizes and states instead of one set that contains them.",
+      "The small icon in an input field should be switched on or off on each copy without detaching it.",
+      "Headings and body text have almost the same size and weight, so readers can’t see where a section starts.",
+      "When the frame gets narrower, the icons on the right side slide out of view because they are pinned to the left edge.",
+      "A pop-up window must hold any form or table without being detached from its component."
     ],
     "topics": ["Auto-Layout Constraints", "Component API Design"],
     "problem": [
@@ -218,23 +218,23 @@
       ["ARIA Role Spec", "Accessible role, state, and label expectations documented alongside visual states"]
     ],
     "cases": [
-      "Changing a brand color requires editing 400 hard-coded hex fills because semantic aliases were skipped.",
-      "Light-gray placeholder text on a white input fails legibility for low-vision users.",
-      "A dark mode switch must swap surface and text colors across 30 screens automatically.",
-      "Keyboard-only users cannot tell which menu link is active when pressing Tab.",
-      "A prototype drawer jumps abruptly instead of sliding smoothly because layer names differed.",
-      "Product teams duplicate custom datepickers because there is no contribution workflow for the library.",
-      "Developers guess focus order, screen-reader labels, and breakpoint behavior from static PNGs.",
-      "A team needs both light theme and high-contrast theme bindings without duplicating components.",
-      "You want error text color to share one semantic meaning across alerts, inputs, and banners.",
-      "A 14px body copy color measures 3.1:1 against its card surface."
+      "A palette lists blue-600 as #2563EB without saying where the color is used.",
+      "Alerts, inputs and banners should all use one color name that means “error”, whatever shade of red stands behind it.",
+      "Which Figma feature stores a light and a dark value for each color and swaps them on 30 screens at once?",
+      "Gray 14px text measures only 3.1:1 against the card behind it.",
+      "People who move through a menu with the Tab key can’t see which link is selected.",
+      "A designer hands over a dialog that looks right in every mockup. Which addition helps developers most to make it work with a keyboard and a screen reader?",
+      "Notes on the focus order, the key that closes it and the name that is read aloud",
+      "A second mockup with a larger shadow",
+      "An export of every icon in three sizes",
+      "Mockups show how the dialog looks. Focus order, closing with a key and the spoken name are behavior, so somebody must write them down."
     ],
     "prior": [
-      "Figma Auto-Layout and variants form the building blocks governed by the design system.",
-      "Typography and 8pt grid choices encode directly into primitive and semantic token scales.",
-      "Usability testing catches prototype interaction flaws before developer handoff.",
-      "Edge-state wireframes ensure handoff specs cover loading, empty, and error ARIA states.",
-      "Component slot patterns keep shared system libraries flexible without detaching."
+      "In a prototype, a drawer jumps open instead of sliding, because its layers have different names in the two frames.",
+      "Teams keep building their own date pickers, because nobody knows how to propose a change to the shared library.",
+      "Developers get only pictures and have to guess spacing, focus order and behavior on small screens.",
+      "The primary button needs a background setting of its own that can change without affecting any other element.",
+      "A finished-looking dropdown is announced only as “group”, because its role, state and label were never written down."
     ],
     "topics": ["Token Architecture", "Accessibility & Handoff"],
     "problem": [
@@ -259,25 +259,25 @@
       ["Cross-Track Synthesis", "Connecting business strategy, user research, system UX, and delivery constraints coherently"]
     ],
     "cases": [
-      "A portfolio case study shows only final polished mockups without explaining user research or trade-offs.",
-      "Two hours after launch, checkout latency spikes; the team has no pre-agreed revert threshold.",
-      "Designers and PMs walk into an interview unable to quantify what changed after their feature shipped.",
-      "Before toggling a feature flag to 100%, engineering, design, and support review open blockers.",
-      "A launch finishes on time, yet nobody checks Week-1 funnel metrics to plan V1.1 fixes.",
-      "During critique, reviewers focus on personal taste rather than user tasks and constraints.",
-      "An executive asks for a one-page update summarizing risks, owners, and next milestones.",
-      "A post-launch incident happened because monitoring alerts were missing; the team runs a blameless review.",
-      "A candidate connects discovery insights, PRD scope, and Figma system constraints in one story.",
-      "Customer support flags three confusing error messages during the first 48 hours of release."
+      "Before a feature goes to all users, engineering, design and support go through the open problems and decide yes or no.",
+      "The release went out on time, but in the first week nobody looks at errors or at how many people use it.",
+      "A portfolio page shows only polished screens. It never says what the problem was or why the designer chose this solution.",
+      "Before building starts, a designer and two engineers look at a draft screen together and discuss edge cases and effort.",
+      "After an outage, the team looks for what to improve in its process, without blaming anyone.",
+      "The team agreed to switch a feature off if more than 2% of requests fail within ten minutes. After the release, 90 of 3,000 requests fail in ten minutes. What follows?",
+      "Switch the feature off, because the error rate is 3%",
+      "Keep the feature on, because the error rate is 0.3%",
+      "Collect data for a week before deciding",
+      "90 divided by 3,000 is 3%, which is above the agreed 2%. A limit that was set before the launch only helps if the team acts on it."
     ],
     "prior": [
-      "Discovery, metrics, PRD prioritization, and design systems converge in launch readiness.",
-      "Guardrail metrics defined during experimentation become live rollback criteria.",
-      "Usability testing evidence strengthens portfolio impact claims.",
-      "Handoff specs and edge states reduce late-stage launch defects.",
-      "Trade-off logs provide the exact material needed for strong interview case studies."
+      "In an interview, a designer can’t say how much faster people finished the task after the redesign.",
+      "Two hours after launch the checkout slows down, and nobody knows at which point the feature should be switched off.",
+      "A director asks for one page with the scope, the risks, the owners and the next decisions.",
+      "Users report three confusing texts in the first two days. Nothing is urgent, but the next version should fix them.",
+      "A candidate shows in one story how research, business goals, design system and delivery limits fit together."
     ],
-    "topics": ["Launch Governance", "Portfolio & Case Defense"],
+    "topics": ["Portfolio & Case Defense", "Launch Governance"],
     "problem": [
       "In a final product interview, what elevates a PM/Design capstone presentation above showing polished screens?",
       "Framing the user problem, quantified trade-offs, validation evidence, and post-launch metric outcomes",
@@ -300,23 +300,23 @@
       ["Rolling Window Aggregation", "Computing 7-day or 30-day moving metrics across ordered date frames in SQL"]
     ],
     "cases": [
-      "An order-line fact table accidentally mixes order-header shipping fees with line-item amounts, inflating totals.",
-      "A customer moved cities in June; finance wants January sales attributed to their January city.",
-      "You need to rank top 3 products per region without collapsing individual product rows.",
-      "Both sales and support dashboards need to slice metrics by identical fiscal quarters and regions.",
-      "A source CRM recycles customer IDs after account deletion, risking collisions in historical warehouse joins.",
-      "A 120-line SQL report with four nested subqueries needs clearer step-by-step readability.",
-      "Analytical queries scan billions of historical rows and slow down the production checkout database.",
-      "You compute a 28-day rolling active user count for each calendar date in SQL.",
-      "Power BI performs slowly because normalized 5-hop dimension tables require many extra joins.",
-      "An executive dashboard compares revenue by product category directly joined to sales transactions."
+      "A sales table sits in the middle and joins directly to one flat table each for products, customers and dates.",
+      "One table mixes rows for single order lines with rows for whole orders, so the totals are too high.",
+      "A customer moved in June, and finance still wants January sales counted for the old city.",
+      "Sales and support reports must use exactly the same calendar and the same regions.",
+      "Rank the three best products in each region, and keep every product row in the result.",
+      "Orders are 100 and 50 on Monday, 30 on Tuesday and 20 on Wednesday. A query groups them by day and adds SUM(SUM(amount)) OVER (ORDER BY day), with the days in calendar order. What does it show for Tuesday?",
+      "180",
+      "30",
+      "200",
+      "The daily totals are 150, 30 and 20. The running total on Tuesday adds Monday and Tuesday: 150 + 30 = 180."
     ],
     "prior": [
-      "Clean relational concepts (keys, joins, normalization) underpin dimensional warehouse modeling.",
-      "Clear business questions determine the grain required for each fact table.",
-      "Date dimensions standardize calendar, fiscal, and holiday slicing.",
-      "Window functions build cohort and rolling retention metrics directly in SQL.",
-      "Separating OLAP workloads protects production OLTP reliability."
+      "A 120-line query with four nested subqueries should be split into named steps that can be read from top to bottom.",
+      "The CRM gives the numbers of deleted customers to new ones, so old sales could join to the wrong person.",
+      "The product table is split into brand, category and department tables that join to each other.",
+      "Reports that read billions of rows slow down the shop’s checkout, because both use the same database.",
+      "Show the average of the last seven days for every calendar date."
     ],
     "topics": ["Dimensional Modeling", "Analytical BI SQL"],
     "problem": [
@@ -341,25 +341,25 @@
       ["Metric Governance", "Ownership and review process preventing conflicting 'Revenue' formulas across departments"]
     ],
     "cases": [
-      "Re-running yesterday's failed ingestion job doubled all order rows in the warehouse table.",
-      "Marketing and Finance present two different Monthly Recurring Revenue totals in the same board meeting.",
-      "A backend engineer renames a JSON field, silently turning an executive dashboard KPI to zero.",
-      "Rebuilding a 500M-row table from scratch every hour wastes compute when only today's rows changed.",
-      "Executives ask why net revenue fell; you break it into traffic, conversion, AOV, and churn drivers.",
-      "A warehouse table hasn't refreshed in 14 hours, yet stakeholders view stale numbers without warning.",
-      "Raw CRM exports use messy string dates and inconsistent currency codes across regions.",
-      "An orchestration workflow extracts API events into object storage and transforms them inside Snowflake/Postgres.",
-      "Both Power BI and Looker need identical Net Retention logic without duplicating SQL formulas.",
-      "A team needs automated null and uniqueness assertions running after every transformation build."
+      "Raw app events are first loaded into the warehouse, and SQL cleans them there afterwards.",
+      "Rebuilding a table with 500 million rows every hour is a waste, because only today’s rows change.",
+      "Yesterday’s failed job was started again and doubled every order. Which quality was it missing?",
+      "Executives ask why revenue fell. You split it into traffic, conversion, order value and churn.",
+      "Power BI and Looker should both read the same definition of net retention, without a copy of the formula in each tool.",
+      "A nightly job loads only orders whose updated_at is later than the last saved timestamp. One order arrives two days late with an old updated_at. What happens, and what is a common fix?",
+      "The job skips the order, so each run should also reload the last few days",
+      "The job loads the order twice, so the timestamp filter should be removed",
+      "The job stops with an error, so the late order must be deleted",
+      "The old timestamp lies before the saved one, so the filter leaves the order out. Reloading a short overlap catches late rows, and an idempotent load keeps them from being doubled."
     ],
     "prior": [
-      "Star schema fact and dimension tables live in the mart layer built by ELT transforms.",
-      "Fact grain rules dictate deduplication keys needed for idempotent loads.",
-      "SQL window functions and CTEs power clean staging-to-mart transformations.",
-      "Conformed dimensions make centralized semantic layers consistent across domains.",
-      "Reliable metrics depend on upstream freshness and schema quality gates."
+      "The app team and the analysts agree in writing on the field names, the types and how fresh the event data must be.",
+      "An engineer renames a field in the app’s data, and a dashboard silently drops to zero. What happened to the source?",
+      "A table was not updated for 14 hours, and nobody was warned. Which automatic check was missing?",
+      "Raw exports contain dates as text and three spellings of the same currency. Where should this be cleaned first?",
+      "Marketing and finance show two different totals for monthly recurring revenue, and nobody owns the definition."
     ],
-    "topics": ["Pipeline Reliability", "KPI & Semantic Governance"],
+    "topics": ["KPI & Semantic Governance", "Pipeline Reliability"],
     "problem": [
       "Sales and Finance dashboards show different Gross Margin numbers because each BI workbook defines cost differently. What fixes this permanently?",
       "Define Gross Margin once in a governed semantic layer / warehouse mart consumed by all BI tools",
@@ -382,23 +382,23 @@
       ["Bidirectional Trap", "Ambiguous or slow filter propagation caused by overusing two-way relationships"]
     ],
     "cases": [
-      "A Power BI refresh takes 40 minutes because a custom Power Query step broke SQL pushdown.",
-      "An analyst needs Total Sales for 'Enterprise' regardless of what segment a report slicer selects.",
-      "You need to multiply Quantity by Unit Price on each line item and sum the result without adding a stored column.",
-      "SAMEPERIODLASTYEAR returns blank because the date column has gaps on weekends.",
-      "Turning on two-way cross-filtering across four tables introduces circular ambiguity errors.",
-      "A measure calls [Total Revenue] three times inside an IF statement, slowing down matrix visuals.",
-      "A Power BI model has two fact tables (Orders and Budgets) sharing dim_date and dim_region.",
-      "You need to understand why [Total Sales] behaves differently inside a measure vs a calculated column.",
-      "Combining 12 monthly CSV files in Power Query into one clean table before loading.",
-      "Using VAR and DIVIDE prevents zero-division errors and simplifies margin percentage DAX."
+      "A refresh takes 40 minutes, because after one custom step Power Query no longer lets the SQL server do the work.",
+      "The same sales measure shows a different number in each cell of a matrix, because each cell has its own year and region.",
+      "A calculated column multiplies quantity and price of the current line, one line at a time.",
+      "Which DAX tool lets a measure show “Enterprise” sales, whatever segment the slicer selects?",
+      "Choosing a product filters the sales rows, but choosing a sales row does not filter the product list.",
+      "A table has two order lines: 2 pieces at 10 each and 3 pieces at 20 each. One measure is SUMX(Lines, Lines[Qty] * Lines[Price]), the other is SUM(Lines[Qty]) * SUM(Lines[Price]). What do they return?",
+      "80 and 150",
+      "150 and 80",
+      "80 and 80",
+      "SUMX works line by line: 20 + 60 = 80. The other measure multiplies two totals, 5 × 30 = 150, which is not the revenue."
     ],
     "prior": [
-      "Star schema design directly determines clean 1-to-many Power BI relationships.",
-      "Conformed date and customer dimensions enable multi-fact Power BI models.",
-      "Power Query shaping implements staging cleanup before DAX analytical measures.",
-      "Metric definitions from the KPI tree translate cleanly into explicit DAX measures.",
-      "Clean warehouse grains prevent accidental many-to-many Power BI workarounds."
+      "Year-over-year figures are wrong, because the model takes its dates from sales rows and some days have no sales.",
+      "Multiply quantity by price on each row and add up the results, without storing a new column.",
+      "A calculated column in the customer table uses the measure [Total Sales], and each row gets only that customer’s sales.",
+      "A measure works out [Total Revenue] three times in one IF, and the visuals are slow.",
+      "After two-way filters were switched on between four tables, Power BI reports ambiguous paths."
     ],
     "topics": ["Power Query & Star Schema", "DAX Context & Performance"],
     "problem": [
@@ -423,23 +423,23 @@
       ["Drill-Through Governance", "Structuring executive overview -> diagnostic slice -> row-level detail without clutter"]
     ],
     "cases": [
-      "You want each customer's first purchase cohort date computed regardless of which dimensions sit on a Tableau sheet.",
-      "A dashboard uses 3D pie charts, rainbow gradients, and 18 KPI cards with no clear takeaway.",
-      "Clicking a region bar in an executive summary filters the trendline and customer table below.",
-      "A live Tableau connection times out when 200 executives open the Monday morning deck simultaneously.",
-      "A Looker team needs reusable metric definitions governed in Git version control.",
-      "CFO asks why Q3 gross margin missed plan by 240 bps despite higher unit volume.",
-      "A dashboard title reads 'Sales Chart' instead of stating 'EMEA Churn Drove 70% of Q3 ARR Miss'.",
-      "You need to show revenue actual vs quarterly quota across 10 sales territories in minimal space.",
-      "Analysts export raw CSVs because the executive view lacks a clean operational drill-down.",
-      "Two colors in a chart carry no meaning while failing red-green colorblind contrast."
+      "A Tableau sheet must show each customer’s first order date, whatever other fields are on the sheet.",
+      "In Looker, joins and measures are defined once as code, so that every analyst builds reports from the same fields.",
+      "Nine bars are gray and one is orange, so readers see the problem region in a split second.",
+      "3D pies, heavy gridlines and rainbow backgrounds hide the message of a report. What should the analyst do first?",
+      "A click on one region in the summary also narrows the trend line and the customer table.",
+      "Sales were 4.6 million against a plan of 5.0 million. One lost contract explains 0.3 million of the gap. Which sentence fits best at the top of the report?",
+      "Sales missed the plan by 8%, mostly because one contract was lost",
+      "Sales by month and region in the current year",
+      "Sales reached 4.6 million, so the year is on track",
+      "The gap is 0.4 million, which is 8% of the plan, and the lost contract explains three quarters of it. A good first line names the result and its main cause."
     ],
     "prior": [
-      "KPI metric trees define which headlines belong on Page 1 of the executive suite.",
-      "Semantic layer models in LookML or star schemas power fast Tableau extracts.",
-      "SQL cohort logic parallels Tableau FIXED LOD customer-acquisition expressions.",
-      "Data quality and freshness checks establish executive trust in Monday reporting.",
-      "DAX and Tableau calculated fields share the same need for explicit aggregation grain."
+      "A slide is titled “Sales Chart”. It should say “Lost customers in Europe caused most of the gap”.",
+      "The CFO asks why the margin missed the plan, what moved it and what happens next.",
+      "A dashboard times out when 200 managers open it on Monday morning, although hourly data would be fresh enough.",
+      "Show actual sales against the target for ten regions, each in one thin row.",
+      "Managers export raw files, because the overview offers no clear path from the summary to single rows."
     ],
     "topics": ["LOD & Semantic Modeling", "Executive Storytelling"],
     "problem": [
@@ -464,25 +464,25 @@
       ["Product Except Self", "Combining prefix and suffix running products in two passes without division"]
     ],
     "cases": [
-      "Find two indices adding up to target in an unsorted array in O(n) time.",
-      "Group a list of strings that are permutations of each other.",
-      "Find the length of the longest substring with no repeating characters.",
-      "Check if an alphanumeric string reads the same forward and backward using O(1) extra space.",
-      "Find all unique triplets summing to zero in an integer array.",
-      "Return the k most frequent integers in better than O(n log n) time.",
-      "Determine whether two strings contain identical character multiplicities.",
-      "Find the maximum single buy-sell stock profit in one chronological scan.",
-      "Check if an array contains any duplicate value in linear time.",
-      "Find two elements summing to target in an already sorted 1-indexed array with O(1) space."
+      "Find two positions in an unsorted array whose values add up to a target, in one pass.",
+      "Decide whether two words use exactly the same letters equally often.",
+      "Answer thousands of questions about the sum between two positions of an array that never changes, each in O(1) time.",
+      "Check whether a word reads the same forward and backward, using O(1) extra space.",
+      "Find the shortest run of neighboring positive numbers whose sum reaches a target, in O(n) time and O(1) extra space.",
+      "Two Sum runs through [3, 2, 4] with target 6. At each position it first looks for the missing value in a map and then stores the current value with its index. Which pair of indexes does it return?",
+      "[1, 2]",
+      "[0, 0]",
+      "[0, 2]",
+      "At index 2 the value 4 needs 2, which was stored at index 1. Looking before storing also stops index 0 from being paired with itself, although 3 + 3 is 6."
     ],
     "prior": [
-      "Hash tables provide O(1) amortized lookup at the expense of O(n) space.",
-      "Sorting takes O(n log n) time and unlocks two-pointer scans.",
-      "Contiguous subarray questions signal sliding window or prefix sum patterns.",
-      "Loop invariants guarantee when the left pointer can safely advance.",
-      "Handling empty inputs, single elements, and duplicates prevents subtle bugs."
+      "Return the k most common numbers in O(n) time, using the fact that no number occurs more than n times.",
+      "The search for triplets with sum zero returns the same triplet twice, because the sorted array contains equal neighbors.",
+      "All numbers are positive, so taking away the leftmost one always makes the sum of the window smaller.",
+      "While looking for the longest text without repeated letters, the left edge jumps right past the earlier copy of a letter.",
+      "Return for each position the product of all other numbers, without dividing."
     ],
-    "topics": ["Hashing & Frequency Maps", "Pointers & Sliding Windows"],
+    "topics": ["Pointers & Sliding Windows", "Hashing & Frequency Maps"],
     "problem": [
       "In 'Longest Substring Without Repeating Characters', the window currently covers [L..R] and s[R+1] already appeared at index idx >= L. Where should L move for O(n) time?",
       "Set L = idx + 1 directly and update the last-seen index of s[R+1]",
@@ -505,25 +505,25 @@
       ["Overflow-Safe Midpoint", "Computing left + Math.floor((right - left) / 2) to stay within safe bounds"]
     ],
     "cases": [
-      "For each day's temperature, find how many days you must wait for a warmer temperature.",
-      "Find the minimum integer banana-eating speed k so all piles finish within h hours.",
-      "Design a data structure supporting O(1) get and O(1) put with least-recently-used eviction.",
-      "Remove the nth node from the end of a singly linked list in one pass.",
-      "Find the minimum element in a rotated sorted array with distinct elements in O(log n) time.",
-      "Evaluate an arithmetic expression written in Reverse Polish Notation.",
-      "Determine whether a linked list contains a cycle using O(1) auxiliary memory.",
-      "Find the largest rectangular area in a histogram using a monotonic stack.",
-      "Search a target inside a row-sorted and column-sorted 2D matrix in O(log(m*n)) time.",
-      "Merge two sorted linked lists cleanly without special-casing an empty initial head."
+      "For every day in a list of temperatures, find how many days pass until a warmer one.",
+      "Decide whether every bracket in “{[()]}” is closed in the right order.",
+      "Support push, pop and reading the smallest stored value, each in O(1) time.",
+      "Find the slowest eating speed with which all piles of bananas are finished in h hours.",
+      "Find the smallest value in [6, 7, 9, 1, 3], a sorted array that was turned, in O(log n) time.",
+      "The daily temperatures are [70, 72, 69, 75]. Which list says how many days each day waits for a warmer one, with 0 if none comes?",
+      "[1, 2, 1, 0]",
+      "[1, 1, 1, 0]",
+      "[3, 2, 1, 0]",
+      "The first day waits one day for 72. The second waits two days for 75, because 69 is colder. The third waits one day, and nothing follows the last day."
     ],
     "prior": [
-      "Two pointers extend naturally into fast-and-slow linked-list traversal.",
-      "Hash maps combine with doubly linked lists to power O(1) cache operations.",
-      "Sorted order or monotonic predicate feasibility enables O(log n) binary search.",
-      "Amortized O(n) holds when each element enters and leaves a stack at most once.",
-      "Careful pointer saving prevents broken chains during in-place list edits."
+      "Decide whether following the links of a list ever leads back to an earlier node, using O(1) extra space.",
+      "Merge two sorted lists without a special case for the very first node of the result.",
+      "Turn the list 1 → 2 → 3 into 3 → 2 → 1 without creating new nodes.",
+      "A music app moves each played song to the front of its history and drops the oldest one, always in constant time.",
+      "Two large indexes are added before the sum is halved, and the result suddenly becomes negative."
     ],
-    "topics": ["Monotonic Stack & Binary Search", "Linked Lists & LRU Cache"],
+    "topics": ["Linked Lists & LRU Cache", "Monotonic Stack & Binary Search"],
     "problem": [
       "To achieve O(1) average time for both get(key) and put(key, value) in an LRU Cache, which combination of data structures works together?",
       "A Hash Map from key to node reference paired with a Doubly Linked List ordered by recency",
@@ -546,23 +546,23 @@
       ["Heapify Complexity", "Building a binary heap bottom-up in O(n) time instead of O(n log n) individual pushes"]
     ],
     "cases": [
-      "Verify that an entire binary tree satisfies global Binary Search Tree ordering rules.",
-      "Design an autocomplete/dictionary supporting insert, exact search, and startsWith in word length time.",
-      "Track the running median of an unbounded integer stream in O(log n) per insertion.",
-      "Return the values of a binary tree grouped level by level from top to bottom.",
-      "Find the kth largest element in an unsorted array without fully sorting it.",
-      "Support word lookups containing '.' wildcard characters over a stored dictionary.",
-      "Find the lowest common ancestor of two nodes inside a Binary Search Tree.",
-      "Compute the maximum depth of a binary tree recursively or with BFS.",
-      "Return the k most frequent words ordered by frequency descending and lexicographically on ties.",
-      "Invert a binary tree by mirroring every node's left and right children."
+      "A node can report its height only after both of its children have reported theirs.",
+      "Print a tree row by row, from the root down to the lowest leaves.",
+      "Check that a whole tree is a valid binary search tree, including nodes far below the root.",
+      "In a binary search tree, walk down from the root until 4 and 9 lie on different sides.",
+      "Suggest every stored word that starts with “inter” while the user is typing.",
+      "A trie stores “car”, “card” and “care”. Its root holds no letter. How many letter nodes does it have, and how many of them end a word?",
+      "5 nodes, and 3 of them end a word",
+      "11 nodes, and 3 of them end a word",
+      "5 nodes, and 2 of them end a word",
+      "The words share c, a and r, so only d and e are added. That makes five nodes. The nodes r, d and e each end one of the three words."
     ],
     "prior": [
-      "Queue-based BFS from linear structures translates directly to tree level traversal.",
-      "Call stack mechanics explain recursive tree traversals cleanly.",
-      "Hash maps inside Trie nodes handle sparse or arbitrary alphabets flexibly.",
-      "O(log k) heap operations beat O(n log n) re-sorting on streaming data.",
-      "Always pass tight range bounds down recursive BST validation calls."
+      "Numbers keep arriving, and you must always know the tenth largest one without storing them all.",
+      "After each delivery, a screen shows the middle value of all delivery times so far, without sorting them again.",
+      "A crossword helper gets “c.t” and must find cat, cot and cut among its stored words.",
+      "Change a tree into its mirror image.",
+      "A million numbers are already in an array. Make them a heap faster than by adding them one at a time."
     ],
     "topics": ["Tree & BST Invariants", "Tries & Dual-Heap Patterns"],
     "problem": [
@@ -587,25 +587,25 @@
       ["Graph Cloning Map", "Using oldNode -> clonedNode map during DFS/BFS so cyclic edges reuse cloned instances"]
     ],
     "cases": [
-      "Generate all distinct permutations or subsets of an input array.",
-      "Determine whether all courses with prerequisite pairs can be finished.",
-      "Find the minimum minutes until every fresh orange adjacent to rotten oranges rots.",
-      "Compute shortest signal propagation delay across weighted directed network edges.",
-      "Place n queens on an n x n board with no two attacking by row, column, or diagonal.",
-      "Count separate land islands inside a 2D binary matrix.",
-      "Check if a given word exists along non-reused adjacent cells in a character grid.",
-      "Deep-copy a connected undirected graph that contains cycles.",
-      "Find all unique combinations of candidates summing to a target with reuse allowed.",
-      "Detect whether a directed dependency graph contains any circular prerequisite loop."
+      "List every subset of [1, 2, 3] by adding a number, searching on and then taking the number out again.",
+      "The input [2, 2, 3] contains a number twice, but no combination may appear twice in the result.",
+      "Count the separate islands on a map made of land and water cells.",
+      "For every house on a grid, find the distance to the nearest of several hospitals in a single pass.",
+      "Put courses in an order in which every course comes after its prerequisites.",
+      "A function collects subsets in the list “path” and saves each one with results.push(path). In the end, every saved subset is empty. What is wrong?",
+      "It saves the same list every time and should save a copy",
+      "It must sort the input before the search starts",
+      "It must stop removing the last element after each call",
+      "All entries point to one list, and backtracking empties that list in the end. A copy such as [...path] keeps each subset as it was at that moment."
     ],
     "prior": [
-      "Tree DFS generalizes directly to graph DFS once a visited set prevents infinite cycles.",
-      "Heaps from the previous module power Dijkstra's priority-queue shortest path.",
-      "BFS queues naturally compute shortest unweighted distances on grids and graphs.",
-      "Cloning requires memoizing visited references just like avoiding repeated subtrees.",
-      "Restoring mutable state cleanly is critical whenever backtracking shares one grid or path buffer."
+      "Find out whether a set of one-way dependencies contains a loop, by marking nodes as new, in progress or finished.",
+      "Cables are added one at a time, and after each one you must say how many separate networks are left.",
+      "Find the fastest route between two cities when every road has its own travel time.",
+      "Place eight queens on a chessboard and check in O(1) time whether a field is attacked.",
+      "Copy a network of nodes that contains loops, so that every node is copied exactly once."
     ],
-    "topics": ["Backtracking State & Pruning", "Graph Traversals & Shortest Paths"],
+    "topics": ["Graph Traversals & Shortest Paths", "Backtracking State & Pruning"],
     "problem": [
       "In 'Rotting Oranges', why do we push ALL initially rotten oranges into the BFS queue at t = 0 instead of running separate BFS passes one by one?",
       "Multi-source BFS simulates simultaneous spread in one O(m*n) pass giving exact minimum elapsed minutes",
@@ -628,25 +628,25 @@
       ["Patience / Binary Search LIS", "Maintaining smallest possible tail per subsequence length for O(n log n) LIS"]
     ],
     "cases": [
-      "Count distinct ways to climb n stairs taking 1 or 2 steps at a time.",
-      "Find the fewest coins needed to sum to an amount when each coin has unlimited supply.",
-      "Determine whether a string can be segmented into space-separated dictionary words.",
-      "Compute the minimum insert, delete, and replace operations to turn word1 into word2.",
-      "Determine if an array can be partitioned into two subsets with equal total sum.",
-      "Count distinct robot paths from top-left to bottom-right moving only right or down.",
-      "Maximize loot from houses along a street without robbing two adjacent houses.",
-      "Count ways to assign + and - signs to numbers so their expression equals target.",
-      "Find the length of the longest strictly increasing subsequence in an array.",
-      "Find the longest subsequence common to two text strings."
+      "The cheapest route from A to C through B always contains the cheapest route from A to B. Which property is this?",
+      "While a simple recursive function works out fib(30), it calculates fib(3) thousands of times. Which property of the problem is this?",
+      "A recursive function first looks in a map and returns the saved result if it has seen the same input before.",
+      "A loop fills dp[0], dp[1], dp[2] and so on, so every value is ready before it is needed.",
+      "Choose jobs for the highest total pay, but never two jobs on neighboring days.",
+      "A stair has 5 steps, and you climb 1 or 2 steps at a time. There is 1 way to reach step 1 and there are 2 ways to reach step 2. How many ways lead to the top?",
+      "8",
+      "5",
+      "10",
+      "Each number of ways is the sum of the two before it: 3 for step 3, 5 for step 4 and 8 for step 5."
     ],
     "prior": [
-      "Backtracking recursion trees expose overlapping subproblems solved by DP memoization.",
-      "Directed acyclic dependency graphs explain bottom-up tabulation ordering.",
-      "Binary search optimizes LIS tail maintenance from O(n^2) down to O(n log n).",
-      "Clear state definitions (indices + remaining capacity) prevent off-by-one transition errors.",
-      "Always verify base cases such as empty string or zero amount before iterating."
+      "A machine pays out 47 cents with as few pieces as possible and never runs out of any kind.",
+      "Compare two versions of a file and find the longest list of lines that appear in both, in the same order.",
+      "A spell checker counts how many letters must be added, removed or changed to turn “recieve” into “receive”.",
+      "Each parcel can be loaded once. A single array with one entry per weight up to the limit, updated from high to low, finds the best load.",
+      "Find the length of the longest rising series of numbers in O(n log n) time, by keeping the smallest last value for each length."
     ],
-    "topics": ["1D State Transitions", "2D Grid & Knapsack DP"],
+    "topics": ["2D Grid & Knapsack DP", "1D State Transitions"],
     "problem": [
       "When space-optimizing 0/1 Knapsack (Partition Equal Subset Sum) to a 1D boolean array dp[sum], why must the inner loop iterate sum DOWN from target to num?",
       "To prevent reusing the same element multiple times within a single iteration",
@@ -669,23 +669,23 @@
       ["Invariant Edge Checklist", "Testing empty arrays, negative sums, single elements, and full overlaps before finalizing"]
     ],
     "cases": [
-      "Find the contiguous subarray with the largest sum in O(n) time.",
-      "Merge all overlapping meeting intervals after sorting.",
-      "Find the minimum number of intervals to remove so the rest are non-overlapping.",
-      "Locate the single number appearing once while all others appear twice using O(1) space.",
-      "Return an array where ans[i] equals the count of 1 bits in binary i for 0..n.",
-      "Insert a new interval into a sorted non-overlapping interval list and merge overlaps.",
-      "Determine whether you can reach the last index given max jump lengths at each position.",
-      "Find the missing integer in [0..n] using XOR or Gauss sum in O(1) extra space.",
-      "Reverse the bits of a 32-bit unsigned integer.",
-      "In a 45-minute interview, walk through brute force, invariant optimization, and dry-run tests."
+      "Find the run of neighboring numbers with the largest sum, in one pass and with negative numbers allowed.",
+      "Each field says how far you may jump from it. Decide whether you can reach the last field.",
+      "Join overlapping meetings into longer blocks by going through them from the earliest beginning.",
+      "A room gets many requests for fixed times. Accept as many of them as possible.",
+      "Every number in a list appears twice except one. Find it with O(1) extra space.",
+      "Starting with n = 12, which is 1100 in binary, you repeat n = n & (n - 1) until n is 0. Which values does n take, and how many 1-bits does this count?",
+      "8 and then 0, so two 1-bits",
+      "6, 3, 1 and then 0, so four 1-bits",
+      "11, 10, 9 and so on down to 0, so twelve 1-bits",
+      "Each step clears the lowest 1-bit: 1100 becomes 1000 and then 0000. Two steps mean two 1-bits."
     ],
     "prior": [
-      "Greedy interval choices contrast with DP when local optimal steps hold globally.",
-      "Kadane's algorithm simplifies a 1D DP subarray state to two scalar variables.",
-      "Sorting + scanning mirrors two-pointer and sweep-line thinking.",
-      "Bitwise parity checks replace O(n) hash maps when O(1) memory is required.",
-      "Clear communication of constraints and edge cases closes the coding interview loop."
+      "Count the 1-bits of a single large number with one loop step per 1-bit instead of one per position.",
+      "Fill a table with the number of 1-bits for every value from 0 to n, using results that are already in the table.",
+      "Read a 32-bit number from its last bit to its first, and write the bits in that order.",
+      "Before writing code, a candidate says that a hash map saves time but needs O(n) memory, and asks whether that is fine.",
+      "Before finishing, a candidate tries the code with an empty array and with only negative numbers."
     ],
     "topics": ["Greedy & Interval Sweeps", "Bit Manipulation & Mock Delivery"],
     "problem": [

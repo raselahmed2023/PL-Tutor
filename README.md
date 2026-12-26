@@ -67,7 +67,7 @@ All **20 courses** live as version-controlled JSON bundles under [`content/cours
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | 20 | 165 | 665 | 3,569 | 1,269 | 1,330 | 165 (20 questions each) |
 
-**Video hours** are the real length of a course's videos, rounded to a whole hour. The two courses with a choice of path (`PL-AIML-301` and `PL-PDM-201`) count the videos of both paths. 163 of the 165 quizzes are drafts. Students can't take them before a review, and 17 of them need corrected answers first. The [project status](docs/implementation_tracker.md) lists what is open.
+**Video hours** are the real length of a course's videos, rounded to a whole hour. The two courses with a choice of path (`PL-AIML-301` and `PL-PDM-201`) count the videos of both paths. 163 of the 165 quizzes are checked drafts. Learners can take them after an approval. The [project status](docs/implementation_tracker.md) lists what is open.
 
 <details>
 <summary><strong>Browse All 20 Structured Courses (Engineering &amp; AI · Data, Product &amp; Business · Languages &amp; Visual Arts)</strong></summary>

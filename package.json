@@ -18,6 +18,7 @@
     "db:review": "node --import tsx src/db/course-review.ts",
     "typecheck": "next typegen && tsc --noEmit",
     "db:stage": "node --import tsx scripts/staging.ts",
+    "db:quizzes": "node --import tsx scripts/sync-quizzes.ts",
     "db:baseline": "node --import tsx src/db/baseline.ts",
     "test:journey": "node --import tsx scripts/learner-journey.ts",
     "test:migrations": "node --import tsx scripts/verify-migrations.ts",

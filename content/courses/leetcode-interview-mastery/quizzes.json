@@ -163,7 +163,7 @@
         },
         {
           "id": "79d388b3fecb99ec-10",
-          "prompt": "Find two indices adding up to target in an unsorted array in O(n) time. Which option fits?",
+          "prompt": "Find two positions in an unsorted array whose values add up to a target, in one pass. Which option fits?",
           "options": [
             "Frequency Counter",
             "Opposite-Ends Two Pointers",
@@ -180,7 +180,7 @@
         },
         {
           "id": "79d388b3fecb99ec-11",
-          "prompt": "Group a list of strings that are permutations of each other. Which option fits?",
+          "prompt": "Decide whether two words use exactly the same letters equally often. Which option fits?",
           "options": [
             "Prefix Sum Array",
             "Variable Sliding Window",
@@ -197,7 +197,7 @@
         },
         {
           "id": "79d388b3fecb99ec-12",
-          "prompt": "Find the length of the longest substring with no repeating characters. Which option fits?",
+          "prompt": "Answer thousands of questions about the sum between two positions of an array that never changes, each in O(1) time. Which option fits?",
           "options": [
             "Prefix Sum Array",
             "Opposite-Ends Two Pointers",
@@ -214,7 +214,7 @@
         },
         {
           "id": "79d388b3fecb99ec-13",
-          "prompt": "Check if an alphanumeric string reads the same forward and backward using O(1) extra space. Which option fits?",
+          "prompt": "Check whether a word reads the same forward and backward, using O(1) extra space. Which option fits?",
           "options": [
             "Variable Sliding Window",
             "Opposite-Ends Two Pointers",
@@ -231,7 +231,7 @@
         },
         {
           "id": "79d388b3fecb99ec-14",
-          "prompt": "Find all unique triplets summing to zero in an integer array. Which option fits?",
+          "prompt": "Find the shortest run of neighboring positive numbers whose sum reaches a target, in O(n) time and O(1) extra space. Which option fits?",
           "options": [
             "Hash Map Complement Lookup",
             "Prefix Sum Array",
@@ -248,7 +248,7 @@
         },
         {
           "id": "79d388b3fecb99ec-15",
-          "prompt": "Hash tables provide O(1) amortized lookup at the expense of O(n) space. Which option fits?",
+          "prompt": "Return the k most common numbers in O(n) time, using the fact that no number occurs more than n times. Which option fits?",
           "options": [
             "Deduplication After Sorting",
             "Character Index Window",
@@ -265,7 +265,7 @@
         },
         {
           "id": "79d388b3fecb99ec-16",
-          "prompt": "Sorting takes O(n log n) time and unlocks two-pointer scans. Which option fits?",
+          "prompt": "The search for triplets with sum zero returns the same triplet twice, because the sorted array contains equal neighbors. Which option fits?",
           "options": [
             "Deduplication After Sorting",
             "Monotonic Window Property",
@@ -282,7 +282,7 @@
         },
         {
           "id": "79d388b3fecb99ec-17",
-          "prompt": "Contiguous subarray questions signal sliding window or prefix sum patterns. Which option fits?",
+          "prompt": "All numbers are positive, so taking away the leftmost one always makes the sum of the window smaller. Which option fits?",
           "options": [
             "Character Index Window",
             "Monotonic Window Property",
@@ -299,7 +299,7 @@
         },
         {
           "id": "79d388b3fecb99ec-18",
-          "prompt": "Loop invariants guarantee when the left pointer can safely advance. Which option fits?",
+          "prompt": "While looking for the longest text without repeated letters, the left edge jumps right past the earlier copy of a letter. Which option fits?",
           "options": [
             "Product Except Self",
             "Deduplication After Sorting",
@@ -325,24 +325,24 @@
           "correctIndex": 1,
           "explanation": "Jumping L directly to idx + 1 maintains a valid duplicate-free window in one O(n) pass.",
           "skill": "advanced",
-          "topic": "Hashing & Frequency Maps",
-          "objective": "Apply Hashing & Frequency Maps in a new situation and justify the result.",
+          "topic": "Pointers & Sliding Windows",
+          "objective": "Apply Pointers & Sliding Windows in a new situation and justify the result.",
           "draft": true,
           "difficulty": "advanced"
         },
         {
           "id": "79d388b3fecb99ec-20",
-          "prompt": "Return the k most frequent integers in better than O(n log n) time.",
+          "prompt": "Two Sum runs through [3, 2, 4] with target 6. At each position it first looks for the missing value in a map and then stores the current value with its index. Which pair of indexes does it return?",
           "options": [
-            "Find the maximum single buy-sell stock profit in one chronological scan.",
-            "Check if an array contains any duplicate value in linear time.",
-            "Determine whether two strings contain identical character multiplicities."
+            "[0, 0]",
+            "[0, 2]",
+            "[1, 2]"
           ],
           "correctIndex": 2,
-          "explanation": "Find two elements summing to target in an already sorted 1-indexed array with O(1) space.",
+          "explanation": "At index 2 the value 4 needs 2, which was stored at index 1. Looking before storing also stops index 0 from being paired with itself, although 3 + 3 is 6.",
           "skill": "advanced",
-          "topic": "Pointers & Sliding Windows",
-          "objective": "Apply Pointers & Sliding Windows in a new situation and justify the result.",
+          "topic": "Hashing & Frequency Maps",
+          "objective": "Apply Hashing & Frequency Maps in a new situation and justify the result.",
           "draft": true,
           "difficulty": "advanced"
         }
@@ -510,7 +510,7 @@
         },
         {
           "id": "511047d4ca1c5c68-10",
-          "prompt": "For each day's temperature, find how many days you must wait for a warmer temperature. Which option fits?",
+          "prompt": "For every day in a list of temperatures, find how many days pass until a warmer one. Which option fits?",
           "options": [
             "Bracket Matching Stack",
             "Binary Search on Answer",
@@ -527,7 +527,7 @@
         },
         {
           "id": "511047d4ca1c5c68-11",
-          "prompt": "Find the minimum integer banana-eating speed k so all piles finish within h hours. Which option fits?",
+          "prompt": "Decide whether every bracket in “{[()]}” is closed in the right order. Which option fits?",
           "options": [
             "Min Stack Design",
             "Rotated Array Pivot Check",
@@ -544,7 +544,7 @@
         },
         {
           "id": "511047d4ca1c5c68-12",
-          "prompt": "Design a data structure supporting O(1) get and O(1) put with least-recently-used eviction. Which option fits?",
+          "prompt": "Support push, pop and reading the smallest stored value, each in O(1) time. Which option fits?",
           "options": [
             "Min Stack Design",
             "Binary Search on Answer",
@@ -561,7 +561,7 @@
         },
         {
           "id": "511047d4ca1c5c68-13",
-          "prompt": "Remove the nth node from the end of a singly linked list in one pass. Which option fits?",
+          "prompt": "Find the slowest eating speed with which all piles of bananas are finished in h hours. Which option fits?",
           "options": [
             "Rotated Array Pivot Check",
             "Binary Search on Answer",
@@ -578,7 +578,7 @@
         },
         {
           "id": "511047d4ca1c5c68-14",
-          "prompt": "Find the minimum element in a rotated sorted array with distinct elements in O(log n) time. Which option fits?",
+          "prompt": "Find the smallest value in [6, 7, 9, 1, 3], a sorted array that was turned, in O(log n) time. Which option fits?",
           "options": [
             "Monotonic Decreasing Stack",
             "Min Stack Design",
@@ -595,7 +595,7 @@
         },
         {
           "id": "511047d4ca1c5c68-15",
-          "prompt": "Two pointers extend naturally into fast-and-slow linked-list traversal. Which option fits?",
+          "prompt": "Decide whether following the links of a list ever leads back to an earlier node, using O(1) extra space. Which option fits?",
           "options": [
             "Dummy Head Node",
             "Doubly Linked List + Hash Map",
@@ -612,7 +612,7 @@
         },
         {
           "id": "511047d4ca1c5c68-16",
-          "prompt": "Hash maps combine with doubly linked lists to power O(1) cache operations. Which option fits?",
+          "prompt": "Merge two sorted lists without a special case for the very first node of the result. Which option fits?",
           "options": [
             "Dummy Head Node",
             "In-Place List Reversal",
@@ -629,7 +629,7 @@
         },
         {
           "id": "511047d4ca1c5c68-17",
-          "prompt": "Sorted order or monotonic predicate feasibility enables O(log n) binary search. Which option fits?",
+          "prompt": "Turn the list 1 → 2 → 3 into 3 → 2 → 1 without creating new nodes. Which option fits?",
           "options": [
             "Doubly Linked List + Hash Map",
             "In-Place List Reversal",
@@ -646,7 +646,7 @@
         },
         {
           "id": "511047d4ca1c5c68-18",
-          "prompt": "Amortized O(n) holds when each element enters and leaves a stack at most once. Which option fits?",
+          "prompt": "A music app moves each played song to the front of its history and drops the oldest one, always in constant time. Which option fits?",
           "options": [
             "Overflow-Safe Midpoint",
             "Dummy Head Node",
@@ -672,24 +672,24 @@
           "correctIndex": 0,
           "explanation": "The Hash Map gives O(1) lookup while the Doubly Linked List enables O(1) unlink and move-to-front.",
           "skill": "advanced",
-          "topic": "Monotonic Stack & Binary Search",
-          "objective": "Apply Monotonic Stack & Binary Search in a new situation and justify the result.",
+          "topic": "Linked Lists & LRU Cache",
+          "objective": "Apply Linked Lists & LRU Cache in a new situation and justify the result.",
           "draft": true,
           "difficulty": "advanced"
         },
         {
           "id": "511047d4ca1c5c68-20",
-          "prompt": "Evaluate an arithmetic expression written in Reverse Polish Notation.",
+          "prompt": "The daily temperatures are [70, 72, 69, 75]. Which list says how many days each day waits for a warmer one, with 0 if none comes?",
           "options": [
-            "Find the largest rectangular area in a histogram using a monotonic stack.",
-            "Determine whether a linked list contains a cycle using O(1) auxiliary memory.",
-            "Search a target inside a row-sorted and column-sorted 2D matrix in O(log(m*n)) time."
+            "[1, 1, 1, 0]",
+            "[1, 2, 1, 0]",
+            "[3, 2, 1, 0]"
           ],
           "correctIndex": 1,
-          "explanation": "Merge two sorted linked lists cleanly without special-casing an empty initial head.",
+          "explanation": "The first day waits one day for 72. The second waits two days for 75, because 69 is colder. The third waits one day, and nothing follows the last day.",
           "skill": "advanced",
-          "topic": "Linked Lists & LRU Cache",
-          "objective": "Apply Linked Lists & LRU Cache in a new situation and justify the result.",
+          "topic": "Monotonic Stack & Binary Search",
+          "objective": "Apply Monotonic Stack & Binary Search in a new situation and justify the result.",
           "draft": true,
           "difficulty": "advanced"
         }
@@ -857,7 +857,7 @@
         },
         {
           "id": "97aff2b6bf94cdab-10",
-          "prompt": "Verify that an entire binary tree satisfies global Binary Search Tree ordering rules. Which option fits?",
+          "prompt": "A node can report its height only after both of its children have reported theirs. Which option fits?",
           "options": [
             "Postorder Bottom-Up DFS",
             "Level-Order BFS",
@@ -874,7 +874,7 @@
         },
         {
           "id": "97aff2b6bf94cdab-11",
-          "prompt": "Design an autocomplete/dictionary supporting insert, exact search, and startsWith in word length time. Which option fits?",
+          "prompt": "Print a tree row by row, from the root down to the lowest leaves. Which option fits?",
           "options": [
             "BST Range Invariant",
             "Level-Order BFS",
@@ -891,7 +891,7 @@
         },
         {
           "id": "97aff2b6bf94cdab-12",
-          "prompt": "Track the running median of an unbounded integer stream in O(log n) per insertion. Which option fits?",
+          "prompt": "Check that a whole tree is a valid binary search tree, including nodes far below the root. Which option fits?",
           "options": [
             "BST Lowest Common Ancestor",
             "Postorder Bottom-Up DFS",
@@ -908,7 +908,7 @@
         },
         {
           "id": "97aff2b6bf94cdab-13",
-          "prompt": "Return the values of a binary tree grouped level by level from top to bottom. Which option fits?",
+          "prompt": "In a binary search tree, walk down from the root until 4 and 9 lie on different sides. Which option fits?",
           "options": [
             "Trie Prefix Node",
             "Level-Order BFS",
@@ -925,7 +925,7 @@
         },
         {
           "id": "97aff2b6bf94cdab-14",
-          "prompt": "Find the kth largest element in an unsorted array without fully sorting it. Which option fits?",
+          "prompt": "Suggest every stored word that starts with “inter” while the user is typing. Which option fits?",
           "options": [
             "Trie Prefix Node",
             "Postorder Bottom-Up DFS",
@@ -942,7 +942,7 @@
         },
         {
           "id": "97aff2b6bf94cdab-15",
-          "prompt": "Queue-based BFS from linear structures translates directly to tree level traversal. Which option fits?",
+          "prompt": "Numbers keep arriving, and you must always know the tenth largest one without storing them all. Which option fits?",
           "options": [
             "Two-Heap Running Median",
             "K-Sized Min-Heap",
@@ -959,7 +959,7 @@
         },
         {
           "id": "97aff2b6bf94cdab-16",
-          "prompt": "Call stack mechanics explain recursive tree traversals cleanly. Which option fits?",
+          "prompt": "After each delivery, a screen shows the middle value of all delivery times so far, without sorting them again. Which option fits?",
           "options": [
             "Wildcard Trie DFS",
             "Heapify Complexity",
@@ -976,7 +976,7 @@
         },
         {
           "id": "97aff2b6bf94cdab-17",
-          "prompt": "Hash maps inside Trie nodes handle sparse or arbitrary alphabets flexibly. Which option fits?",
+          "prompt": "A crossword helper gets “c.t” and must find cat, cot and cut among its stored words. Which option fits?",
           "options": [
             "Tree Symmetry / Inversion",
             "K-Sized Min-Heap",
@@ -993,7 +993,7 @@
         },
         {
           "id": "97aff2b6bf94cdab-18",
-          "prompt": "O(log k) heap operations beat O(n log n) re-sorting on streaming data. Which option fits?",
+          "prompt": "Change a tree into its mirror image. Which option fits?",
           "options": [
             "Tree Symmetry / Inversion",
             "Heapify Complexity",
@@ -1026,14 +1026,14 @@
         },
         {
           "id": "97aff2b6bf94cdab-20",
-          "prompt": "Support word lookups containing '.' wildcard characters over a stored dictionary.",
+          "prompt": "A trie stores “car”, “card” and “care”. Its root holds no letter. How many letter nodes does it have, and how many of them end a word?",
           "options": [
-            "Compute the maximum depth of a binary tree recursively or with BFS.",
-            "Return the k most frequent words ordered by frequency descending and lexicographically on ties.",
-            "Find the lowest common ancestor of two nodes inside a Binary Search Tree."
+            "11 nodes, and 3 of them end a word",
+            "5 nodes, and 2 of them end a word",
+            "5 nodes, and 3 of them end a word"
           ],
           "correctIndex": 2,
-          "explanation": "Invert a binary tree by mirroring every node's left and right children.",
+          "explanation": "The words share c, a and r, so only d and e are added. That makes five nodes. The nodes r, d and e each end one of the three words.",
           "skill": "advanced",
           "topic": "Tries & Dual-Heap Patterns",
           "objective": "Apply Tries & Dual-Heap Patterns in a new situation and justify the result.",
@@ -1204,7 +1204,7 @@
         },
         {
           "id": "a6db94ff06a1cb4c-10",
-          "prompt": "Generate all distinct permutations or subsets of an input array. Which option fits?",
+          "prompt": "List every subset of [1, 2, 3] by adding a number, searching on and then taking the number out again. Which option fits?",
           "options": [
             "Duplicate Pruning Sort",
             "Multi-Source BFS",
@@ -1221,7 +1221,7 @@
         },
         {
           "id": "a6db94ff06a1cb4c-11",
-          "prompt": "Determine whether all courses with prerequisite pairs can be finished. Which option fits?",
+          "prompt": "The input [2, 2, 3] contains a number twice, but no combination may appear twice in the result. Which option fits?",
           "options": [
             "Duplicate Pruning Sort",
             "Grid Flood-Fill DFS/BFS",
@@ -1238,7 +1238,7 @@
         },
         {
           "id": "a6db94ff06a1cb4c-12",
-          "prompt": "Find the minimum minutes until every fresh orange adjacent to rotten oranges rots. Which option fits?",
+          "prompt": "Count the separate islands on a map made of land and water cells. Which option fits?",
           "options": [
             "Multi-Source BFS",
             "Grid Flood-Fill DFS/BFS",
@@ -1255,7 +1255,7 @@
         },
         {
           "id": "a6db94ff06a1cb4c-13",
-          "prompt": "Compute shortest signal propagation delay across weighted directed network edges. Which option fits?",
+          "prompt": "For every house on a grid, find the distance to the nearest of several hospitals in a single pass. Which option fits?",
           "options": [
             "Kahn Topological Sort",
             "Duplicate Pruning Sort",
@@ -1272,7 +1272,7 @@
         },
         {
           "id": "a6db94ff06a1cb4c-14",
-          "prompt": "Place n queens on an n x n board with no two attacking by row, column, or diagonal. Which option fits?",
+          "prompt": "Put courses in an order in which every course comes after its prerequisites. Which option fits?",
           "options": [
             "Choose-Explore-Unchoose",
             "Grid Flood-Fill DFS/BFS",
@@ -1289,7 +1289,7 @@
         },
         {
           "id": "a6db94ff06a1cb4c-15",
-          "prompt": "Tree DFS generalizes directly to graph DFS once a visited set prevents infinite cycles. Which option fits?",
+          "prompt": "Find out whether a set of one-way dependencies contains a loop, by marking nodes as new, in progress or finished. Which option fits?",
           "options": [
             "Three-Color Cycle Detection",
             "Union-Find (DSU)",
@@ -1306,7 +1306,7 @@
         },
         {
           "id": "a6db94ff06a1cb4c-16",
-          "prompt": "Heaps from the previous module power Dijkstra's priority-queue shortest path. Which option fits?",
+          "prompt": "Cables are added one at a time, and after each one you must say how many separate networks are left. Which option fits?",
           "options": [
             "Dijkstra Shortest Path",
             "Union-Find (DSU)",
@@ -1323,7 +1323,7 @@
         },
         {
           "id": "a6db94ff06a1cb4c-17",
-          "prompt": "BFS queues naturally compute shortest unweighted distances on grids and graphs. Which option fits?",
+          "prompt": "Find the fastest route between two cities when every road has its own travel time. Which option fits?",
           "options": [
             "Constraint Diagonal Tracking",
             "Three-Color Cycle Detection",
@@ -1340,7 +1340,7 @@
         },
         {
           "id": "a6db94ff06a1cb4c-18",
-          "prompt": "Cloning requires memoizing visited references just like avoiding repeated subtrees. Which option fits?",
+          "prompt": "Place eight queens on a chessboard and check in O(1) time whether a field is attacked. Which option fits?",
           "options": [
             "Graph Cloning Map",
             "Union-Find (DSU)",
@@ -1366,24 +1366,24 @@
           "correctIndex": 1,
           "explanation": "Seeding all sources together computes each cell's shortest distance to the nearest rotten orange simultaneously.",
           "skill": "advanced",
-          "topic": "Backtracking State & Pruning",
-          "objective": "Apply Backtracking State & Pruning in a new situation and justify the result.",
+          "topic": "Graph Traversals & Shortest Paths",
+          "objective": "Apply Graph Traversals & Shortest Paths in a new situation and justify the result.",
           "draft": true,
           "difficulty": "advanced"
         },
         {
           "id": "a6db94ff06a1cb4c-20",
-          "prompt": "Count separate land islands inside a 2D binary matrix.",
+          "prompt": "A function collects subsets in the list “path” and saves each one with results.push(path). In the end, every saved subset is empty. What is wrong?",
           "options": [
-            "Deep-copy a connected undirected graph that contains cycles.",
-            "Find all unique combinations of candidates summing to a target with reuse allowed.",
-            "Check if a given word exists along non-reused adjacent cells in a character grid."
+            "It must sort the input before the search starts",
+            "It must stop removing the last element after each call",
+            "It saves the same list every time and should save a copy"
           ],
           "correctIndex": 2,
-          "explanation": "Detect whether a directed dependency graph contains any circular prerequisite loop.",
+          "explanation": "All entries point to one list, and backtracking empties that list in the end. A copy such as [...path] keeps each subset as it was at that moment.",
           "skill": "advanced",
-          "topic": "Graph Traversals & Shortest Paths",
-          "objective": "Apply Graph Traversals & Shortest Paths in a new situation and justify the result.",
+          "topic": "Backtracking State & Pruning",
+          "objective": "Apply Backtracking State & Pruning in a new situation and justify the result.",
           "draft": true,
           "difficulty": "advanced"
         }
@@ -1551,7 +1551,7 @@
         },
         {
           "id": "47d6f287a1304b43-10",
-          "prompt": "Count distinct ways to climb n stairs taking 1 or 2 steps at a time. Which option fits?",
+          "prompt": "The cheapest route from A to C through B always contains the cheapest route from A to B. Which property is this?",
           "options": [
             "Optimal Substructure",
             "Overlapping Subproblems",
@@ -1568,7 +1568,7 @@
         },
         {
           "id": "47d6f287a1304b43-11",
-          "prompt": "Find the fewest coins needed to sum to an amount when each coin has unlimited supply. Which option fits?",
+          "prompt": "While a simple recursive function works out fib(30), it calculates fib(3) thousands of times. Which property of the problem is this?",
           "options": [
             "Top-Down Memoization",
             "Overlapping Subproblems",
@@ -1585,7 +1585,7 @@
         },
         {
           "id": "47d6f287a1304b43-12",
-          "prompt": "Determine whether a string can be segmented into space-separated dictionary words. Which option fits?",
+          "prompt": "A recursive function first looks in a map and returns the saved result if it has seen the same input before. Which option fits?",
           "options": [
             "Bottom-Up Tabulation",
             "Optimal Substructure",
@@ -1602,7 +1602,7 @@
         },
         {
           "id": "47d6f287a1304b43-13",
-          "prompt": "Compute the minimum insert, delete, and replace operations to turn word1 into word2. Which option fits?",
+          "prompt": "A loop fills dp[0], dp[1], dp[2] and so on, so every value is ready before it is needed. Which option fits?",
           "options": [
             "House Robber Recurrence",
             "Overlapping Subproblems",
@@ -1619,7 +1619,7 @@
         },
         {
           "id": "47d6f287a1304b43-14",
-          "prompt": "Determine if an array can be partitioned into two subsets with equal total sum. Which option fits?",
+          "prompt": "Choose jobs for the highest total pay, but never two jobs on neighboring days. Which option fits?",
           "options": [
             "House Robber Recurrence",
             "Optimal Substructure",
@@ -1636,7 +1636,7 @@
         },
         {
           "id": "47d6f287a1304b43-15",
-          "prompt": "Backtracking recursion trees expose overlapping subproblems solved by DP memoization. Which option fits?",
+          "prompt": "A machine pays out 47 cents with as few pieces as possible and never runs out of any kind. Which option fits?",
           "options": [
             "Longest Common Subsequence",
             "Unbounded Coin Change",
@@ -1653,7 +1653,7 @@
         },
         {
           "id": "47d6f287a1304b43-16",
-          "prompt": "Directed acyclic dependency graphs explain bottom-up tabulation ordering. Which option fits?",
+          "prompt": "Compare two versions of a file and find the longest list of lines that appear in both, in the same order. Which option fits?",
           "options": [
             "Levenshtein Edit Distance",
             "Patience / Binary Search LIS",
@@ -1670,7 +1670,7 @@
         },
         {
           "id": "47d6f287a1304b43-17",
-          "prompt": "Binary search optimizes LIS tail maintenance from O(n^2) down to O(n log n). Which option fits?",
+          "prompt": "A spell checker counts how many letters must be added, removed or changed to turn “recieve” into “receive”. Which option fits?",
           "options": [
             "0/1 Knapsack Space Compression",
             "Unbounded Coin Change",
@@ -1687,7 +1687,7 @@
         },
         {
           "id": "47d6f287a1304b43-18",
-          "prompt": "Clear state definitions (indices + remaining capacity) prevent off-by-one transition errors. Which option fits?",
+          "prompt": "Each parcel can be loaded once. A single array with one entry per weight up to the limit, updated from high to low, finds the best load. Which option fits?",
           "options": [
             "0/1 Knapsack Space Compression",
             "Patience / Binary Search LIS",
@@ -1713,24 +1713,24 @@
           "correctIndex": 2,
           "explanation": "Iterating backwards ensures dp[s - num] still reflects the previous item's state rather than already including num.",
           "skill": "advanced",
-          "topic": "1D State Transitions",
-          "objective": "Apply 1D State Transitions in a new situation and justify the result.",
+          "topic": "2D Grid & Knapsack DP",
+          "objective": "Apply 2D Grid & Knapsack DP in a new situation and justify the result.",
           "draft": true,
           "difficulty": "advanced"
         },
         {
           "id": "47d6f287a1304b43-20",
-          "prompt": "Count distinct robot paths from top-left to bottom-right moving only right or down.",
+          "prompt": "A stair has 5 steps, and you climb 1 or 2 steps at a time. There is 1 way to reach step 1 and there are 2 ways to reach step 2. How many ways lead to the top?",
           "options": [
-            "Maximize loot from houses along a street without robbing two adjacent houses.",
-            "Count ways to assign + and - signs to numbers so their expression equals target.",
-            "Find the length of the longest strictly increasing subsequence in an array."
+            "8",
+            "5",
+            "10"
           ],
           "correctIndex": 0,
-          "explanation": "Find the longest subsequence common to two text strings.",
+          "explanation": "Each number of ways is the sum of the two before it: 3 for step 3, 5 for step 4 and 8 for step 5.",
           "skill": "advanced",
-          "topic": "2D Grid & Knapsack DP",
-          "objective": "Apply 2D Grid & Knapsack DP in a new situation and justify the result.",
+          "topic": "1D State Transitions",
+          "objective": "Apply 1D State Transitions in a new situation and justify the result.",
           "draft": true,
           "difficulty": "advanced"
         }
@@ -1898,7 +1898,7 @@
         },
         {
           "id": "473491f981a1ad74-10",
-          "prompt": "Find the contiguous subarray with the largest sum in O(n) time. Which option fits?",
+          "prompt": "Find the run of neighboring numbers with the largest sum, in one pass and with negative numbers allowed. Which option fits?",
           "options": [
             "Kadane Maximum Subarray",
             "Greedy Reach Envelope",
@@ -1915,7 +1915,7 @@
         },
         {
           "id": "473491f981a1ad74-11",
-          "prompt": "Merge all overlapping meeting intervals after sorting. Which option fits?",
+          "prompt": "Each field says how far you may jump from it. Decide whether you can reach the last field. Which option fits?",
           "options": [
             "Interval Sort by Start",
             "Greedy Reach Envelope",
@@ -1932,7 +1932,7 @@
         },
         {
           "id": "473491f981a1ad74-12",
-          "prompt": "Find the minimum number of intervals to remove so the rest are non-overlapping. Which option fits?",
+          "prompt": "Join overlapping meetings into longer blocks by going through them from the earliest beginning. Which option fits?",
           "options": [
             "Earliest End Greedy",
             "Kadane Maximum Subarray",
@@ -1949,7 +1949,7 @@
         },
         {
           "id": "473491f981a1ad74-13",
-          "prompt": "Locate the single number appearing once while all others appear twice using O(1) space. Which option fits?",
+          "prompt": "A room gets many requests for fixed times. Accept as many of them as possible. Which option fits?",
           "options": [
             "XOR Cancellation Identity",
             "Greedy Reach Envelope",
@@ -1966,7 +1966,7 @@
         },
         {
           "id": "473491f981a1ad74-14",
-          "prompt": "Return an array where ans[i] equals the count of 1 bits in binary i for 0..n. Which option fits?",
+          "prompt": "Every number in a list appears twice except one. Find it with O(1) extra space. Which option fits?",
           "options": [
             "XOR Cancellation Identity",
             "Kadane Maximum Subarray",
@@ -1983,7 +1983,7 @@
         },
         {
           "id": "473491f981a1ad74-15",
-          "prompt": "Greedy interval choices contrast with DP when local optimal steps hold globally. Which option fits?",
+          "prompt": "Count the 1-bits of a single large number with one loop step per 1-bit instead of one per position. Which option fits?",
           "options": [
             "DP Bit Counting Relation",
             "Brian Kernighan Bit Trick",
@@ -2000,7 +2000,7 @@
         },
         {
           "id": "473491f981a1ad74-16",
-          "prompt": "Kadane's algorithm simplifies a 1D DP subarray state to two scalar variables. Which option fits?",
+          "prompt": "Fill a table with the number of 1-bits for every value from 0 to n, using results that are already in the table. Which option fits?",
           "options": [
             "Bitwise Mask Reversal",
             "Invariant Edge Checklist",
@@ -2017,7 +2017,7 @@
         },
         {
           "id": "473491f981a1ad74-17",
-          "prompt": "Sorting + scanning mirrors two-pointer and sweep-line thinking. Which option fits?",
+          "prompt": "Read a 32-bit number from its last bit to its first, and write the bits in that order. Which option fits?",
           "options": [
             "Complexity Budget Trade-Off",
             "Brian Kernighan Bit Trick",
@@ -2034,7 +2034,7 @@
         },
         {
           "id": "473491f981a1ad74-18",
-          "prompt": "Bitwise parity checks replace O(n) hash maps when O(1) memory is required. Which option fits?",
+          "prompt": "Before writing code, a candidate says that a hash map saves time but needs O(n) memory, and asks whether that is fine. Which option fits?",
           "options": [
             "Complexity Budget Trade-Off",
             "Invariant Edge Checklist",
@@ -2067,14 +2067,14 @@
         },
         {
           "id": "473491f981a1ad74-20",
-          "prompt": "Insert a new interval into a sorted non-overlapping interval list and merge overlaps.",
+          "prompt": "Starting with n = 12, which is 1100 in binary, you repeat n = n & (n - 1) until n is 0. Which values does n take, and how many 1-bits does this count?",
           "options": [
-            "Determine whether you can reach the last index given max jump lengths at each position.",
-            "Find the missing integer in [0..n] using XOR or Gauss sum in O(1) extra space.",
-            "Reverse the bits of a 32-bit unsigned integer."
+            "8 and then 0, so two 1-bits",
+            "6, 3, 1 and then 0, so four 1-bits",
+            "11, 10, 9 and so on down to 0, so twelve 1-bits"
           ],
           "correctIndex": 0,
-          "explanation": "In a 45-minute interview, walk through brute force, invariant optimization, and dry-run tests.",
+          "explanation": "Each step clears the lowest 1-bit: 1100 becomes 1000 and then 0000. Two steps mean two 1-bits.",
           "skill": "advanced",
           "topic": "Bit Manipulation & Mock Delivery",
           "objective": "Apply Bit Manipulation & Mock Delivery in a new situation and justify the result.",

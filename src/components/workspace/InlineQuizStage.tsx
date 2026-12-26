@@ -1,6 +1,7 @@
 "use client";
 
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { keepBlanksInArabic } from "@/lib/arabic-text";
 import styles from "./workspace.module.css";
 
 export interface QuizStageQuestion {
@@ -245,7 +246,7 @@ export function InlineQuizStage({
           {questions.map((question, index) => (
             <fieldset key={question.id} className="mb-4 rounded-xl border border-white/10 bg-[#0b0e0d] p-4">
               <legend className="mb-2 text-sm font-semibold text-white">
-                {index + 1}. {question.prompt}
+                {index + 1}. {keepBlanksInArabic(question.prompt)}
               </legend>
               <div className="grid gap-2">
                 {question.options.map((option, optionIndex) => {
@@ -291,7 +292,7 @@ export function InlineQuizStage({
           {result.passed && result.review?.length ? <details className="mt-3">
             <summary>Review answers and explanations</summary>
             {result.review.map((entry, index) => <article className="my-3" key={index}>
-              <h3>{index + 1}. {entry.prompt}</h3>
+              <h3>{index + 1}. {keepBlanksInArabic(entry.prompt)}</h3>
               <p>{entry.correct ? "Correct" : "Review"} · {entry.correct_answer}</p>
               {entry.explanation && <p>{entry.explanation}</p>}
             </article>)}

@@ -1568,7 +1568,7 @@
         },
         {
           "id": "bc14cb62a5363566-11",
-          "prompt": "An index sacrifices exactness to speed up nearest-neighbor lookup. Which option fits?",
+          "prompt": "Which general kind of search gives up exact results to make nearest-neighbor lookup faster?",
           "options": [
             "HNSW",
             "upsert",
@@ -1847,7 +1847,7 @@
         },
         {
           "id": "4e9b2be1fb89af20-7",
-          "prompt": "Which choice serves this purpose or conveys this meaning? “fraction of relevant passages among all relevant ones retrieved in the first k”",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “fraction of all relevant passages that appear in the first k results”",
           "options": [
             "recall at k",
             "citation accuracy",
@@ -1855,7 +1855,7 @@
             "query rewriting"
           ],
           "correctIndex": 0,
-          "explanation": "The relevant distinction for “recall at k” is “fraction of relevant passages among all relevant ones retrieved in the first k”.",
+          "explanation": "The relevant distinction for “recall at k” is “fraction of all relevant passages that appear in the first k results”.",
           "skill": "concept",
           "topic": "recall at k",
           "objective": "Distinguish recall at k from related concepts.",
@@ -1940,7 +1940,7 @@
             "query rewriting"
           ],
           "correctIndex": 1,
-          "explanation": "The relevant distinction for “recall at k” is “fraction of relevant passages among all relevant ones retrieved in the first k”.",
+          "explanation": "The relevant distinction for “recall at k” is “fraction of all relevant passages that appear in the first k results”.",
           "skill": "application",
           "topic": "recall at k",
           "objective": "Identify when to apply recall at k in context.",
@@ -2000,7 +2000,7 @@
         },
         {
           "id": "4e9b2be1fb89af20-16",
-          "prompt": "An index sacrifices exactness to speed up nearest-neighbor lookup. Which option fits?",
+          "prompt": "Which general kind of search gives up exact results to make nearest-neighbor lookup faster?",
           "options": [
             "HNSW",
             "ANN",
@@ -2126,7 +2126,7 @@
         },
         {
           "id": "3ef7359a1a1531f7-3",
-          "prompt": "Which option best matches “fraction of relevant passages among all relevant ones retrieved in the first k”?",
+          "prompt": "Which option best matches “fraction of all relevant passages that appear in the first k results”?",
           "options": [
             "recall at k",
             "citation accuracy",
@@ -2134,7 +2134,7 @@
             "query rewriting"
           ],
           "correctIndex": 0,
-          "explanation": "The relevant distinction for “recall at k” is “fraction of relevant passages among all relevant ones retrieved in the first k”.",
+          "explanation": "The relevant distinction for “recall at k” is “fraction of all relevant passages that appear in the first k results”.",
           "skill": "foundation",
           "topic": "recall at k",
           "objective": "Recognize the prerequisite concept recall at k.",
@@ -2372,7 +2372,7 @@
             "query rewriting"
           ],
           "correctIndex": 2,
-          "explanation": "The relevant distinction for “recall at k” is “fraction of relevant passages among all relevant ones retrieved in the first k”.",
+          "explanation": "The relevant distinction for “recall at k” is “fraction of all relevant passages that appear in the first k results”.",
           "skill": "scenario",
           "topic": "recall at k",
           "objective": "Identify when to apply recall at k in context.",

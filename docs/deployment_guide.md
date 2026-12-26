@@ -48,6 +48,16 @@ npm run db:stage -- promote --apply     # Copies to the database in DATABASE_URL
 
 `promote` copies videos, their review data and reading links into existing courses, one course at a time. It adds courses that don't exist yet. It doesn't change titles, outlines or quizzes of existing courses. Take a backup first.
 
+Approved quizzes have their own command:
+
+```powershell
+npm run db:quizzes                      # Compares only, writes nothing
+npm run db:quizzes -- --apply           # Copies to the database in DATABASE_URL
+npm run db:quizzes -- --apply PL-DA-101 # Only this course
+```
+
+`db:quizzes` replaces question banks, adds missing quizzes, projects and modules, and puts every lesson in the order of the course file. It deletes nothing and keeps videos and learner progress. A course with a draft quiz, or with a lesson that the course file doesn't know, is skipped.
+
 ## Go back to an older version
 
 * **Code:** use [Instant Rollback](https://vercel.com/docs/instant-rollback) in Vercel. After a rollback, new pushes don't go live until you promote a deployment again. You can also revert the commit and push.
@@ -55,8 +65,8 @@ npm run db:stage -- promote --apply     # Copies to the database in DATABASE_URL
 
 ## Still open
 
-1. **Quizzes:** on the live site only the demo course has a quiz that opens. A closed quiz keeps the next module locked. 163 of the 165 prepared quizzes wait for a reviewer, and 17 of them need corrected answers first. See the [quiz report](quiz_quality_report.md).
-2. **Sign-in:** the three callback addresses in [environment setup](environment_setup.md) must be registered with Google, GitHub and Facebook.
+1. **Quizzes:** on the live site only the demo course has a quiz that opens. A closed quiz keeps the next module locked. The other 163 are checked, but they wait for an approval and for the copy to the live database. See the [quiz report](quiz_quality_report.md).
+2. **Sign-in:** the callback addresses in [environment setup](environment_setup.md) must be registered with GitHub and Facebook. Google accepts its address.
 3. **Email:** Resend needs a verified sender domain. Then set `EMAIL_FROM`.
 4. **Jobs:** set `INNGEST_EVENT_KEY` and `INNGEST_SIGNING_KEY` and register `/api/inngest` ([Inngest on Vercel](https://www.inngest.com/docs/deploy/vercel)). Until then the nightly video check doesn't run, and generating a course from a request answers with an error.
 5. **Videos:** no editor has approved the selected videos yet.

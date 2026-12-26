@@ -27,7 +27,7 @@
         },
         {
           "id": "35988d26b4d1c7f6-2",
-          "prompt": "Which option best matches “type of a function that cannot return normally or finish”?",
+          "prompt": "Which option best matches “return type of a function that cannot return normally or finish”?",
           "options": [
             "unknown",
             "optional property",
@@ -35,7 +35,7 @@
             "tuple"
           ],
           "correctIndex": 2,
-          "explanation": "The relevant distinction for “never” is “type of a function that cannot return normally or finish”.",
+          "explanation": "The relevant distinction for “never” is “return type of a function that cannot return normally or finish”.",
           "skill": "foundation",
           "topic": "never",
           "objective": "Recognize the prerequisite concept never.",
@@ -273,7 +273,7 @@
             "tuple"
           ],
           "correctIndex": 0,
-          "explanation": "The relevant distinction for “never” is “type of a function that cannot return normally or finish”.",
+          "explanation": "The relevant distinction for “never” is “return type of a function that cannot return normally or finish”.",
           "skill": "scenario",
           "topic": "never",
           "objective": "Identify when to apply never in context.",
@@ -527,7 +527,7 @@
         },
         {
           "id": "515ee259df8fedab-11",
-          "prompt": "Extract 42 from the path pattern /orders/{id}. Which option fits?",
+          "prompt": "Extract 42 from /orders/42, which matches the pattern /orders/{id}. Which option fits?",
           "options": [
             "400",
             "500",
@@ -578,7 +578,7 @@
         },
         {
           "id": "515ee259df8fedab-14",
-          "prompt": "An unexpected internal exception prevents the service from responding. Which option fits?",
+          "prompt": "An unexpected internal exception prevents the service from completing the request. Which option fits?",
           "options": [
             "middleware",
             "400",
@@ -959,7 +959,7 @@
         },
         {
           "id": "08daa7a6a7e8d51f-16",
-          "prompt": "Extract 42 from the path pattern /orders/{id}. Which option fits?",
+          "prompt": "Extract 42 from /orders/42, which matches the pattern /orders/{id}. Which option fits?",
           "options": [
             "400",
             "500",
@@ -1468,10 +1468,10 @@
           "id": "e1933858135b09f0-5",
           "prompt": "Which choice serves this purpose or conveys this meaning? “render React on the server without shipping its component code to the client”",
           "options": [
-            "client component",
+            "Suspense",
             "server component",
-            "hydration",
-            "route handler"
+            "tool schema",
+            "failover"
           ],
           "correctIndex": 1,
           "explanation": "The relevant distinction for “server component” is “render React on the server without shipping its component code to the client”.",
@@ -1483,31 +1483,14 @@
         },
         {
           "id": "e1933858135b09f0-6",
-          "prompt": "Which choice serves this purpose or conveys this meaning? “interactive component that can use state”",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “show fallback UI while children load”",
           "options": [
+            "chunking",
+            "failover",
             "Suspense",
-            "route handler",
-            "client component",
             "server component"
           ],
           "correctIndex": 2,
-          "explanation": "The relevant distinction for “client component” is “interactive component that can use state”.",
-          "skill": "concept",
-          "topic": "client component",
-          "objective": "Distinguish client component from related concepts.",
-          "draft": true,
-          "difficulty": "intermediate"
-        },
-        {
-          "id": "e1933858135b09f0-7",
-          "prompt": "Which choice serves this purpose or conveys this meaning? “show fallback UI while children load”",
-          "options": [
-            "hydration",
-            "server component",
-            "client component",
-            "Suspense"
-          ],
-          "correctIndex": 3,
           "explanation": "The relevant distinction for “Suspense” is “show fallback UI while children load”.",
           "skill": "concept",
           "topic": "Suspense",
@@ -1516,36 +1499,53 @@
           "difficulty": "intermediate"
         },
         {
-          "id": "e1933858135b09f0-8",
-          "prompt": "Which choice serves this purpose or conveys this meaning? “attach React behavior to rendered HTML”",
+          "id": "e1933858135b09f0-7",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “split documents into passages that can be retrieved”",
           "options": [
-            "hydration",
-            "route handler",
-            "client component",
-            "Suspense"
+            "tool schema",
+            "server component",
+            "Suspense",
+            "chunking"
+          ],
+          "correctIndex": 3,
+          "explanation": "The relevant distinction for “chunking” is “split documents into passages that can be retrieved”.",
+          "skill": "concept",
+          "topic": "chunking",
+          "objective": "Distinguish chunking from related concepts.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "e1933858135b09f0-8",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “describe the name, purpose and inputs of a function that the model may call”",
+          "options": [
+            "tool schema",
+            "failover",
+            "Suspense",
+            "chunking"
           ],
           "correctIndex": 0,
-          "explanation": "The relevant distinction for “hydration” is “attach React behavior to rendered HTML”.",
+          "explanation": "The relevant distinction for “tool schema” is “describe the name, purpose and inputs of a function that the model may call”.",
           "skill": "concept",
-          "topic": "hydration",
-          "objective": "Distinguish hydration from related concepts.",
+          "topic": "tool schema",
+          "objective": "Distinguish tool schema from related concepts.",
           "draft": true,
           "difficulty": "intermediate"
         },
         {
           "id": "e1933858135b09f0-9",
-          "prompt": "Which choice serves this purpose or conveys this meaning? “implement an HTTP endpoint in the app directory”",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “switch to another provider when the first one fails”",
           "options": [
             "server component",
-            "route handler",
-            "Suspense",
-            "hydration"
+            "failover",
+            "chunking",
+            "tool schema"
           ],
           "correctIndex": 1,
-          "explanation": "The relevant distinction for “route handler” is “implement an HTTP endpoint in the app directory”.",
+          "explanation": "The relevant distinction for “failover” is “switch to another provider when the first one fails”.",
           "skill": "concept",
-          "topic": "route handler",
-          "objective": "Distinguish route handler from related concepts.",
+          "topic": "failover",
+          "objective": "Distinguish failover from related concepts.",
           "draft": true,
           "difficulty": "intermediate"
         },
@@ -1553,10 +1553,10 @@
           "id": "e1933858135b09f0-10",
           "prompt": "Read private data during rendering without shipping the rendering component’s code to the browser. Which option fits?",
           "options": [
-            "client component",
-            "hydration",
+            "Suspense",
+            "tool schema",
             "server component",
-            "route handler"
+            "failover"
           ],
           "correctIndex": 2,
           "explanation": "The relevant distinction for “server component” is “render React on the server without shipping its component code to the client”.",
@@ -1568,31 +1568,14 @@
         },
         {
           "id": "e1933858135b09f0-11",
-          "prompt": "A button uses local state and an onClick handler. Which option fits?",
-          "options": [
-            "Suspense",
-            "route handler",
-            "server component",
-            "client component"
-          ],
-          "correctIndex": 3,
-          "explanation": "The relevant distinction for “client component” is “interactive component that can use state”.",
-          "skill": "application",
-          "topic": "client component",
-          "objective": "Identify when to apply client component in context.",
-          "draft": true,
-          "difficulty": "intermediate"
-        },
-        {
-          "id": "e1933858135b09f0-12",
           "prompt": "Show a placeholder while a nested component waits for data. Which option fits?",
           "options": [
-            "Suspense",
-            "hydration",
+            "chunking",
+            "failover",
             "server component",
-            "client component"
+            "Suspense"
           ],
-          "correctIndex": 0,
+          "correctIndex": 3,
           "explanation": "The relevant distinction for “Suspense” is “show fallback UI while children load”.",
           "skill": "application",
           "topic": "Suspense",
@@ -1601,36 +1584,53 @@
           "difficulty": "intermediate"
         },
         {
-          "id": "e1933858135b09f0-13",
-          "prompt": "The browser attaches React behavior to server-rendered interactive markup. Which option fits?",
+          "id": "e1933858135b09f0-12",
+          "prompt": "A 90-page handbook must be cut into short passages before it is embedded and searched. Which option fits?",
           "options": [
-            "route handler",
-            "hydration",
-            "client component",
+            "chunking",
+            "tool schema",
+            "server component",
             "Suspense"
           ],
-          "correctIndex": 1,
-          "explanation": "The relevant distinction for “hydration” is “attach React behavior to rendered HTML”.",
+          "correctIndex": 0,
+          "explanation": "The relevant distinction for “chunking” is “split documents into passages that can be retrieved”.",
           "skill": "application",
-          "topic": "hydration",
-          "objective": "Identify when to apply hydration in context.",
+          "topic": "chunking",
+          "objective": "Identify when to apply chunking in context.",
+          "draft": true,
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "e1933858135b09f0-13",
+          "prompt": "The model needs to know that get_weather expects a city as text and an optional date. Which option fits?",
+          "options": [
+            "failover",
+            "tool schema",
+            "Suspense",
+            "chunking"
+          ],
+          "correctIndex": 1,
+          "explanation": "The relevant distinction for “tool schema” is “describe the name, purpose and inputs of a function that the model may call”.",
+          "skill": "application",
+          "topic": "tool schema",
+          "objective": "Identify when to apply tool schema in context.",
           "draft": true,
           "difficulty": "intermediate"
         },
         {
           "id": "e1933858135b09f0-14",
-          "prompt": "An app directory module must respond to GET with JSON. Which option fits?",
+          "prompt": "One AI provider answers with errors, and the app sends the same request to a second provider. Which option fits?",
           "options": [
             "server component",
-            "Suspense",
-            "route handler",
-            "hydration"
+            "chunking",
+            "failover",
+            "tool schema"
           ],
           "correctIndex": 2,
-          "explanation": "The relevant distinction for “route handler” is “implement an HTTP endpoint in the app directory”.",
+          "explanation": "The relevant distinction for “failover” is “switch to another provider when the first one fails”.",
           "skill": "application",
-          "topic": "route handler",
-          "objective": "Identify when to apply route handler in context.",
+          "topic": "failover",
+          "objective": "Identify when to apply failover in context.",
           "draft": true,
           "difficulty": "intermediate"
         },
@@ -1720,17 +1720,17 @@
         },
         {
           "id": "e1933858135b09f0-20",
-          "prompt": "Which value is safe to send from a private server query to a public course card?",
+          "prompt": "A RAG feature is tested with 20 questions. For 17 of them, the passage with the answer is among the first five results. For what share of the questions did the search find the passage?",
           "options": [
-            "Database connection string",
-            "Published title",
-            "Provider token"
+            "15%",
+            "85%",
+            "17%"
           ],
           "correctIndex": 1,
-          "explanation": "Only intentionally public display fields should cross into the browser.",
+          "explanation": "17 of 20 questions is 85%. For the other 15%, the model never sees the passage, so a better prompt alone cannot help.",
           "skill": "advanced",
-          "topic": "Public data selection",
-          "objective": "Apply Public data selection in a new situation and justify the result.",
+          "topic": "Retrieval evaluation",
+          "objective": "Apply Retrieval evaluation in a new situation and justify the result.",
           "draft": true,
           "difficulty": "advanced"
         }

@@ -248,7 +248,7 @@
         },
         {
           "id": "017aad9b4f49a282-15",
-          "prompt": "Count the spoken beats in ‘banana’. Which option fits?",
+          "prompt": "Split ‘banana’ into ba-na-na. What is each part called?",
           "options": [
             "minimal pair",
             "self-recording",
@@ -683,10 +683,10 @@
           "options": [
             "I prefer it closed.",
             "Where did you park?",
-            "Of course, I’ll open it now."
+            "Not at all, I’ll open it now."
           ],
           "correctIndex": 2,
-          "explanation": "The reply explicitly accepts the requested action.",
+          "explanation": "“Not at all” means that you do not mind, and the rest of the reply accepts the request.",
           "skill": "advanced",
           "topic": "Agreeing to a request",
           "objective": "Apply Agreeing to a request in a new situation and justify the result.",
@@ -1727,7 +1727,7 @@
             "Send it after lunch."
           ],
           "correctIndex": 1,
-          "explanation": "The first request specifies the date, time and time zone.",
+          "explanation": "“By 3 pm UTC on 4 May” gives the date, the time and the time zone.",
           "skill": "advanced",
           "topic": "Meeting deadlines",
           "objective": "Apply Meeting deadlines in a new situation and justify the result.",
@@ -2768,7 +2768,7 @@
             "Lower demand caused an early end to the trial."
           ],
           "correctIndex": 2,
-          "explanation": "Only the first option keeps the same cause and effect.",
+          "explanation": "Lower demand stays the cause and the early end stays the effect. The other wordings reverse or change this link.",
           "skill": "advanced",
           "topic": "Paraphrasing cause",
           "objective": "Apply Paraphrasing cause in a new situation and justify the result.",

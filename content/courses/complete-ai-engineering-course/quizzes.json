@@ -1881,7 +1881,7 @@
         },
         {
           "id": "2ba4769b3899c6ce-9",
-          "prompt": "Which choice serves this purpose or conveys this meaning? “share key and value heads across query groups”",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “share one key and value head within each group of query heads”",
           "options": [
             "RoPE",
             "RMSNorm",
@@ -1889,7 +1889,7 @@
             "GQA"
           ],
           "correctIndex": 3,
-          "explanation": "The relevant distinction for “GQA” is “share key and value heads across query groups”.",
+          "explanation": "The relevant distinction for “GQA” is “share one key and value head within each group of query heads”.",
           "skill": "concept",
           "topic": "GQA",
           "objective": "Distinguish GQA from related concepts.",
@@ -1974,7 +1974,7 @@
             "residual connection"
           ],
           "correctIndex": 0,
-          "explanation": "The relevant distinction for “GQA” is “share key and value heads across query groups”.",
+          "explanation": "The relevant distinction for “GQA” is “share one key and value head within each group of query heads”.",
           "skill": "application",
           "topic": "GQA",
           "objective": "Identify when to apply GQA in context.",
@@ -2160,7 +2160,7 @@
         },
         {
           "id": "d6813690721adcb1-5",
-          "prompt": "Which choice serves this purpose or conveys this meaning? “bidirectional representation as in BERT”",
+          "prompt": "Which choice serves this purpose or conveys this meaning? “an architecture that has no decoder and reads text in both directions, as in BERT”",
           "options": [
             "decoder-only",
             "masked LM",
@@ -2168,7 +2168,7 @@
             "multimodal LM"
           ],
           "correctIndex": 2,
-          "explanation": "The relevant distinction for “encoder-only” is “bidirectional representation as in BERT”.",
+          "explanation": "The relevant distinction for “encoder-only” is “an architecture that has no decoder and reads text in both directions, as in BERT”.",
           "skill": "concept",
           "topic": "encoder-only",
           "objective": "Distinguish encoder-only from related concepts.",
@@ -2253,7 +2253,7 @@
             "encoder-only"
           ],
           "correctIndex": 3,
-          "explanation": "The relevant distinction for “encoder-only” is “bidirectional representation as in BERT”.",
+          "explanation": "The relevant distinction for “encoder-only” is “an architecture that has no decoder and reads text in both directions, as in BERT”.",
           "skill": "application",
           "topic": "encoder-only",
           "objective": "Identify when to apply encoder-only in context.",
@@ -2439,7 +2439,7 @@
       "questions": [
         {
           "id": "cffc2ecf4e497443-1",
-          "prompt": "Which option best matches “bidirectional representation as in BERT”?",
+          "prompt": "Which option best matches “an architecture that has no decoder and reads text in both directions, as in BERT”?",
           "options": [
             "decoder-only",
             "masked LM",
@@ -2447,7 +2447,7 @@
             "encoder-only"
           ],
           "correctIndex": 3,
-          "explanation": "The relevant distinction for “encoder-only” is “bidirectional representation as in BERT”.",
+          "explanation": "The relevant distinction for “encoder-only” is “an architecture that has no decoder and reads text in both directions, as in BERT”.",
           "skill": "foundation",
           "topic": "encoder-only",
           "objective": "Recognize the prerequisite concept encoder-only.",
@@ -2685,7 +2685,7 @@
             "multimodal LM"
           ],
           "correctIndex": 1,
-          "explanation": "The relevant distinction for “encoder-only” is “bidirectional representation as in BERT”.",
+          "explanation": "The relevant distinction for “encoder-only” is “an architecture that has no decoder and reads text in both directions, as in BERT”.",
           "skill": "scenario",
           "topic": "encoder-only",
           "objective": "Identify when to apply encoder-only in context.",
@@ -6215,7 +6215,7 @@
         },
         {
           "id": "73b10e604f095b24-19",
-          "prompt": "A speaker pauses for 300 ms, resumes for 200 ms, then pauses for 800 ms. With a 500 ms continuous silence rule, when does the turn end measured from the first pause's start?",
+          "prompt": "A speaker pauses for 300 ms, resumes for 200 ms, then pauses for 800 ms. The system ends a turn after 500 ms of continuous silence. How long after the start of the first pause does it end the turn?",
           "options": [
             "500 ms",
             "1,000 ms",

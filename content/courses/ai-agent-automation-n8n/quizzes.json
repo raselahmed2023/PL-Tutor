@@ -197,7 +197,7 @@
         },
         {
           "id": "61c63c3fabda9e0e-12",
-          "prompt": "A workflow should begin at 9 am every weekday. Which option fits?",
+          "prompt": "Which kind of trigger starts a workflow at 9 am every weekday?",
           "options": [
             "schedule",
             "webhook",
@@ -629,7 +629,7 @@
         },
         {
           "id": "ca4452326c5d5fa6-17",
-          "prompt": "A workflow should begin at 9 am every weekday. Which option fits?",
+          "prompt": "Which kind of trigger starts a workflow at 9 am every weekday?",
           "options": [
             "webhook",
             "trigger",
@@ -663,7 +663,7 @@
         },
         {
           "id": "ca4452326c5d5fa6-19",
-          "prompt": "A workflow waits 2 seconds before the first retry, then doubles each wait. How much waiting occurs before the third retry, excluding task execution?",
+          "prompt": "A workflow waits 2 seconds before the first retry and doubles the wait before each later retry. How long does it wait in total up to the start of the third retry, not counting the time the task runs?",
           "options": [
             "8 seconds",
             "14 seconds",
@@ -1704,7 +1704,7 @@
         },
         {
           "id": "960295d6dacb742e-19",
-          "prompt": "A workflow sends high-priority tickets to people and the remaining tickets to a knowledge base. Of 80 tickets, 12 are high priority and four others lack a category and also need a person. How many reach the knowledge base?",
+          "prompt": "A workflow sends high-priority tickets and tickets without a category to people, and the rest to a knowledge base. Of 80 tickets, 12 are high priority and four others have no category. How many reach the knowledge base?",
           "options": [
             "64",
             "68",

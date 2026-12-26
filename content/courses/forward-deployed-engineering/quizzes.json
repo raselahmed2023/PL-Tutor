@@ -1727,7 +1727,7 @@
             "$49.99 and $50.00"
           ],
           "correctIndex": 2,
-          "explanation": "The first pair straddles the exact transition.",
+          "explanation": "$49.99 lies just below the limit and $50.00 exactly on it, so this pair shows whether the limit itself counts.",
           "skill": "advanced",
           "topic": "Boundary testing",
           "objective": "Apply Boundary testing in a new situation and justify the result.",
