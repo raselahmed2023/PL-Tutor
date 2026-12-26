@@ -22,7 +22,6 @@
           "skill": "foundation",
           "topic": "Common Table Expression",
           "objective": "Recognize the prerequisite concept Common Table Expression.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -39,7 +38,6 @@
           "skill": "foundation",
           "topic": "Surrogate Key",
           "objective": "Recognize the prerequisite concept Surrogate Key.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -56,7 +54,6 @@
           "skill": "foundation",
           "topic": "Snowflake Schema",
           "objective": "Recognize the prerequisite concept Snowflake Schema.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -73,7 +70,6 @@
           "skill": "foundation",
           "topic": "OLTP vs OLAP",
           "objective": "Recognize the prerequisite concept OLTP vs OLAP.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -90,7 +86,6 @@
           "skill": "concept",
           "topic": "Star Schema",
           "objective": "Distinguish Star Schema from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -107,7 +102,6 @@
           "skill": "concept",
           "topic": "Fact Table Grain",
           "objective": "Distinguish Fact Table Grain from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -124,7 +118,6 @@
           "skill": "concept",
           "topic": "Slowly Changing Dimension Type 2",
           "objective": "Distinguish Slowly Changing Dimension Type 2 from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -141,7 +134,6 @@
           "skill": "concept",
           "topic": "Conformed Dimension",
           "objective": "Distinguish Conformed Dimension from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -158,7 +150,6 @@
           "skill": "concept",
           "topic": "Window Function",
           "objective": "Distinguish Window Function from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -175,7 +166,6 @@
           "skill": "application",
           "topic": "Star Schema",
           "objective": "Identify when to apply Star Schema in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -192,7 +182,6 @@
           "skill": "application",
           "topic": "Fact Table Grain",
           "objective": "Identify when to apply Fact Table Grain in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -209,7 +198,6 @@
           "skill": "application",
           "topic": "Slowly Changing Dimension Type 2",
           "objective": "Identify when to apply Slowly Changing Dimension Type 2 in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -226,7 +214,6 @@
           "skill": "application",
           "topic": "Conformed Dimension",
           "objective": "Identify when to apply Conformed Dimension in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -243,7 +230,6 @@
           "skill": "application",
           "topic": "Window Function",
           "objective": "Identify when to apply Window Function in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -260,7 +246,6 @@
           "skill": "scenario",
           "topic": "Common Table Expression",
           "objective": "Identify when to apply Common Table Expression in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -277,7 +262,6 @@
           "skill": "scenario",
           "topic": "Surrogate Key",
           "objective": "Identify when to apply Surrogate Key in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -294,7 +278,6 @@
           "skill": "scenario",
           "topic": "Snowflake Schema",
           "objective": "Identify when to apply Snowflake Schema in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -311,7 +294,6 @@
           "skill": "scenario",
           "topic": "OLTP vs OLAP",
           "objective": "Identify when to apply OLTP vs OLAP in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -327,7 +309,6 @@
           "skill": "advanced",
           "topic": "Dimensional Modeling",
           "objective": "Apply Dimensional Modeling in a new situation and justify the result.",
-          "draft": true,
           "difficulty": "advanced"
         },
         {
@@ -343,7 +324,6 @@
           "skill": "advanced",
           "topic": "Analytical BI SQL",
           "objective": "Apply Analytical BI SQL in a new situation and justify the result.",
-          "draft": true,
           "difficulty": "advanced"
         }
       ]
@@ -369,7 +349,6 @@
           "skill": "foundation",
           "topic": "Data Contract",
           "objective": "Recognize the prerequisite concept Data Contract.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -386,7 +365,6 @@
           "skill": "foundation",
           "topic": "Schema Drift",
           "objective": "Recognize the prerequisite concept Schema Drift.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -403,7 +381,6 @@
           "skill": "foundation",
           "topic": "Freshness Test",
           "objective": "Recognize the prerequisite concept Freshness Test.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -420,7 +397,6 @@
           "skill": "foundation",
           "topic": "Staging Layer",
           "objective": "Recognize the prerequisite concept Staging Layer.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -437,7 +413,6 @@
           "skill": "concept",
           "topic": "ELT Architecture",
           "objective": "Distinguish ELT Architecture from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -454,7 +429,6 @@
           "skill": "concept",
           "topic": "Incremental Watermark",
           "objective": "Distinguish Incremental Watermark from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -471,7 +445,6 @@
           "skill": "concept",
           "topic": "Idempotent Load",
           "objective": "Distinguish Idempotent Load from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -488,7 +461,6 @@
           "skill": "concept",
           "topic": "Metric Driver Tree",
           "objective": "Distinguish Metric Driver Tree from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -505,7 +477,6 @@
           "skill": "concept",
           "topic": "Semantic Layer",
           "objective": "Distinguish Semantic Layer from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -522,7 +493,6 @@
           "skill": "application",
           "topic": "ELT Architecture",
           "objective": "Identify when to apply ELT Architecture in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -539,7 +509,6 @@
           "skill": "application",
           "topic": "Incremental Watermark",
           "objective": "Identify when to apply Incremental Watermark in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -556,7 +525,6 @@
           "skill": "application",
           "topic": "Idempotent Load",
           "objective": "Identify when to apply Idempotent Load in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -573,7 +541,6 @@
           "skill": "application",
           "topic": "Metric Driver Tree",
           "objective": "Identify when to apply Metric Driver Tree in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -590,7 +557,6 @@
           "skill": "application",
           "topic": "Semantic Layer",
           "objective": "Identify when to apply Semantic Layer in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -607,7 +573,6 @@
           "skill": "scenario",
           "topic": "Data Contract",
           "objective": "Identify when to apply Data Contract in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -624,7 +589,6 @@
           "skill": "scenario",
           "topic": "Schema Drift",
           "objective": "Identify when to apply Schema Drift in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -641,7 +605,6 @@
           "skill": "scenario",
           "topic": "Freshness Test",
           "objective": "Identify when to apply Freshness Test in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -658,7 +621,6 @@
           "skill": "scenario",
           "topic": "Staging Layer",
           "objective": "Identify when to apply Staging Layer in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -674,7 +636,6 @@
           "skill": "advanced",
           "topic": "KPI & Semantic Governance",
           "objective": "Apply KPI & Semantic Governance in a new situation and justify the result.",
-          "draft": true,
           "difficulty": "advanced"
         },
         {
@@ -690,7 +651,6 @@
           "skill": "advanced",
           "topic": "Pipeline Reliability",
           "objective": "Apply Pipeline Reliability in a new situation and justify the result.",
-          "draft": true,
           "difficulty": "advanced"
         }
       ]
@@ -716,7 +676,6 @@
           "skill": "foundation",
           "topic": "Marked Date Table",
           "objective": "Recognize the prerequisite concept Marked Date Table.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -733,7 +692,6 @@
           "skill": "foundation",
           "topic": "Iterator Function",
           "objective": "Recognize the prerequisite concept Iterator Function.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -750,7 +708,6 @@
           "skill": "foundation",
           "topic": "Context Transition",
           "objective": "Recognize the prerequisite concept Context Transition.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -767,7 +724,6 @@
           "skill": "foundation",
           "topic": "DAX VAR Reuse",
           "objective": "Recognize the prerequisite concept DAX VAR Reuse.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -784,7 +740,6 @@
           "skill": "concept",
           "topic": "Query Folding",
           "objective": "Distinguish Query Folding from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -801,7 +756,6 @@
           "skill": "concept",
           "topic": "Filter Context",
           "objective": "Distinguish Filter Context from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -818,7 +772,6 @@
           "skill": "concept",
           "topic": "Row Context",
           "objective": "Distinguish Row Context from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -835,7 +788,6 @@
           "skill": "concept",
           "topic": "CALCULATE Function",
           "objective": "Distinguish CALCULATE Function from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -852,7 +804,6 @@
           "skill": "concept",
           "topic": "Unidirectional Filter",
           "objective": "Distinguish Unidirectional Filter from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -869,7 +820,6 @@
           "skill": "application",
           "topic": "Query Folding",
           "objective": "Identify when to apply Query Folding in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -886,7 +836,6 @@
           "skill": "application",
           "topic": "Filter Context",
           "objective": "Identify when to apply Filter Context in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -903,7 +852,6 @@
           "skill": "application",
           "topic": "Row Context",
           "objective": "Identify when to apply Row Context in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -920,7 +868,6 @@
           "skill": "application",
           "topic": "CALCULATE Function",
           "objective": "Identify when to apply CALCULATE Function in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -937,7 +884,6 @@
           "skill": "application",
           "topic": "Unidirectional Filter",
           "objective": "Identify when to apply Unidirectional Filter in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -954,7 +900,6 @@
           "skill": "scenario",
           "topic": "Marked Date Table",
           "objective": "Identify when to apply Marked Date Table in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -971,7 +916,6 @@
           "skill": "scenario",
           "topic": "Iterator Function",
           "objective": "Identify when to apply Iterator Function in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -988,7 +932,6 @@
           "skill": "scenario",
           "topic": "Context Transition",
           "objective": "Identify when to apply Context Transition in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1005,7 +948,6 @@
           "skill": "scenario",
           "topic": "DAX VAR Reuse",
           "objective": "Identify when to apply DAX VAR Reuse in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1021,7 +963,6 @@
           "skill": "advanced",
           "topic": "Power Query & Star Schema",
           "objective": "Apply Power Query & Star Schema in a new situation and justify the result.",
-          "draft": true,
           "difficulty": "advanced"
         },
         {
@@ -1037,7 +978,6 @@
           "skill": "advanced",
           "topic": "DAX Context & Performance",
           "objective": "Apply DAX Context & Performance in a new situation and justify the result.",
-          "draft": true,
           "difficulty": "advanced"
         }
       ]
@@ -1063,7 +1003,6 @@
           "skill": "foundation",
           "topic": "Executive Headline",
           "objective": "Recognize the prerequisite concept Executive Headline.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -1080,7 +1019,6 @@
           "skill": "foundation",
           "topic": "Variance Narrative",
           "objective": "Recognize the prerequisite concept Variance Narrative.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -1097,7 +1035,6 @@
           "skill": "foundation",
           "topic": "Extract vs Live Connection",
           "objective": "Recognize the prerequisite concept Extract vs Live Connection.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -1114,7 +1051,6 @@
           "skill": "foundation",
           "topic": "Bullet Chart",
           "objective": "Recognize the prerequisite concept Bullet Chart.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -1131,7 +1067,6 @@
           "skill": "concept",
           "topic": "FIXED LOD Expression",
           "objective": "Distinguish FIXED LOD Expression from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1148,7 +1083,6 @@
           "skill": "concept",
           "topic": "LookML Explore",
           "objective": "Distinguish LookML Explore from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1165,7 +1099,6 @@
           "skill": "concept",
           "topic": "Pre-Attentive Attribute",
           "objective": "Distinguish Pre-Attentive Attribute from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1182,7 +1115,6 @@
           "skill": "concept",
           "topic": "Chart Junk Removal",
           "objective": "Distinguish Chart Junk Removal from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1199,7 +1131,6 @@
           "skill": "concept",
           "topic": "Dashboard Action Filter",
           "objective": "Distinguish Dashboard Action Filter from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1216,7 +1147,6 @@
           "skill": "application",
           "topic": "FIXED LOD Expression",
           "objective": "Identify when to apply FIXED LOD Expression in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1233,7 +1163,6 @@
           "skill": "application",
           "topic": "LookML Explore",
           "objective": "Identify when to apply LookML Explore in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1250,7 +1179,6 @@
           "skill": "application",
           "topic": "Pre-Attentive Attribute",
           "objective": "Identify when to apply Pre-Attentive Attribute in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1267,7 +1195,6 @@
           "skill": "application",
           "topic": "Chart Junk Removal",
           "objective": "Identify when to apply Chart Junk Removal in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1284,7 +1211,6 @@
           "skill": "application",
           "topic": "Dashboard Action Filter",
           "objective": "Identify when to apply Dashboard Action Filter in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1301,7 +1227,6 @@
           "skill": "scenario",
           "topic": "Executive Headline",
           "objective": "Identify when to apply Executive Headline in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1318,7 +1243,6 @@
           "skill": "scenario",
           "topic": "Variance Narrative",
           "objective": "Identify when to apply Variance Narrative in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1335,7 +1259,6 @@
           "skill": "scenario",
           "topic": "Extract vs Live Connection",
           "objective": "Identify when to apply Extract vs Live Connection in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1352,7 +1275,6 @@
           "skill": "scenario",
           "topic": "Bullet Chart",
           "objective": "Identify when to apply Bullet Chart in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1368,7 +1290,6 @@
           "skill": "advanced",
           "topic": "LOD & Semantic Modeling",
           "objective": "Apply LOD & Semantic Modeling in a new situation and justify the result.",
-          "draft": true,
           "difficulty": "advanced"
         },
         {
@@ -1384,7 +1305,6 @@
           "skill": "advanced",
           "topic": "Executive Storytelling",
           "objective": "Apply Executive Storytelling in a new situation and justify the result.",
-          "draft": true,
           "difficulty": "advanced"
         }
       ]

@@ -22,7 +22,6 @@
           "skill": "foundation",
           "topic": "syllable",
           "objective": "Recognize the prerequisite concept syllable.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -39,7 +38,6 @@
           "skill": "foundation",
           "topic": "minimal pair",
           "objective": "Recognize the prerequisite concept minimal pair.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -56,7 +54,6 @@
           "skill": "foundation",
           "topic": "linking",
           "objective": "Recognize the prerequisite concept linking.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -73,7 +70,6 @@
           "skill": "foundation",
           "topic": "self-recording",
           "objective": "Recognize the prerequisite concept self-recording.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -90,7 +86,6 @@
           "skill": "concept",
           "topic": "stress",
           "objective": "Distinguish stress from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -107,7 +102,6 @@
           "skill": "concept",
           "topic": "intonation",
           "objective": "Distinguish intonation from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -124,7 +118,6 @@
           "skill": "concept",
           "topic": "shadowing",
           "objective": "Distinguish shadowing from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -141,7 +134,6 @@
           "skill": "concept",
           "topic": "contraction",
           "objective": "Distinguish contraction from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -158,7 +150,6 @@
           "skill": "concept",
           "topic": "pause",
           "objective": "Distinguish pause from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -175,7 +166,6 @@
           "skill": "application",
           "topic": "stress",
           "objective": "Identify when to apply stress in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -192,7 +182,6 @@
           "skill": "application",
           "topic": "intonation",
           "objective": "Identify when to apply intonation in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -209,7 +198,6 @@
           "skill": "application",
           "topic": "shadowing",
           "objective": "Identify when to apply shadowing in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -226,7 +214,6 @@
           "skill": "application",
           "topic": "contraction",
           "objective": "Identify when to apply contraction in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -243,7 +230,6 @@
           "skill": "application",
           "topic": "pause",
           "objective": "Identify when to apply pause in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -260,7 +246,6 @@
           "skill": "scenario",
           "topic": "syllable",
           "objective": "Identify when to apply syllable in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -277,7 +262,6 @@
           "skill": "scenario",
           "topic": "minimal pair",
           "objective": "Identify when to apply minimal pair in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -294,7 +278,6 @@
           "skill": "scenario",
           "topic": "linking",
           "objective": "Identify when to apply linking in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -311,7 +294,6 @@
           "skill": "scenario",
           "topic": "self-recording",
           "objective": "Identify when to apply self-recording in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -327,7 +309,6 @@
           "skill": "advanced",
           "topic": "Emphasis",
           "objective": "Apply Emphasis in a new situation and justify the result.",
-          "draft": true,
           "difficulty": "advanced"
         },
         {
@@ -343,7 +324,6 @@
           "skill": "advanced",
           "topic": "Contractions",
           "objective": "Apply Contractions in a new situation and justify the result.",
-          "draft": true,
           "difficulty": "advanced"
         }
       ]
@@ -369,7 +349,6 @@
           "skill": "foundation",
           "topic": "stress",
           "objective": "Recognize the prerequisite concept stress.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -386,7 +365,6 @@
           "skill": "foundation",
           "topic": "intonation",
           "objective": "Recognize the prerequisite concept intonation.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -403,7 +381,6 @@
           "skill": "foundation",
           "topic": "shadowing",
           "objective": "Recognize the prerequisite concept shadowing.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -420,7 +397,6 @@
           "skill": "foundation",
           "topic": "contraction",
           "objective": "Recognize the prerequisite concept contraction.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -437,7 +413,6 @@
           "skill": "concept",
           "topic": "How’s it going?",
           "objective": "Distinguish How’s it going? from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -454,7 +429,6 @@
           "skill": "concept",
           "topic": "Could you repeat that?",
           "objective": "Distinguish Could you repeat that? from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -471,7 +445,6 @@
           "skill": "concept",
           "topic": "That sounds great!",
           "objective": "Distinguish That sounds great! from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -488,7 +461,6 @@
           "skill": "concept",
           "topic": "Sorry to interrupt.",
           "objective": "Distinguish Sorry to interrupt. from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -505,7 +477,6 @@
           "skill": "concept",
           "topic": "See you later.",
           "objective": "Distinguish See you later. from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -522,7 +493,6 @@
           "skill": "application",
           "topic": "How’s it going?",
           "objective": "Identify when to apply How’s it going? in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -539,7 +509,6 @@
           "skill": "application",
           "topic": "Could you repeat that?",
           "objective": "Identify when to apply Could you repeat that? in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -556,7 +525,6 @@
           "skill": "application",
           "topic": "That sounds great!",
           "objective": "Identify when to apply That sounds great! in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -573,7 +541,6 @@
           "skill": "application",
           "topic": "Sorry to interrupt.",
           "objective": "Identify when to apply Sorry to interrupt. in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -590,7 +557,6 @@
           "skill": "application",
           "topic": "See you later.",
           "objective": "Identify when to apply See you later. in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -607,7 +573,6 @@
           "skill": "scenario",
           "topic": "stress",
           "objective": "Identify when to apply stress in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -624,7 +589,6 @@
           "skill": "scenario",
           "topic": "intonation",
           "objective": "Identify when to apply intonation in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -641,7 +605,6 @@
           "skill": "scenario",
           "topic": "shadowing",
           "objective": "Identify when to apply shadowing in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -658,7 +621,6 @@
           "skill": "scenario",
           "topic": "contraction",
           "objective": "Identify when to apply contraction in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -674,7 +636,6 @@
           "skill": "advanced",
           "topic": "Polite requests",
           "objective": "Apply Polite requests in a new situation and justify the result.",
-          "draft": true,
           "difficulty": "advanced"
         },
         {
@@ -690,7 +651,6 @@
           "skill": "advanced",
           "topic": "Agreeing to a request",
           "objective": "Apply Agreeing to a request in a new situation and justify the result.",
-          "draft": true,
           "difficulty": "advanced"
         }
       ]
@@ -716,7 +676,6 @@
           "skill": "foundation",
           "topic": "How’s it going?",
           "objective": "Recognize the prerequisite concept How’s it going?.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -733,7 +692,6 @@
           "skill": "foundation",
           "topic": "Could you repeat that?",
           "objective": "Recognize the prerequisite concept Could you repeat that?.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -750,7 +708,6 @@
           "skill": "foundation",
           "topic": "That sounds great!",
           "objective": "Recognize the prerequisite concept That sounds great!.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -767,7 +724,6 @@
           "skill": "foundation",
           "topic": "Sorry to interrupt.",
           "objective": "Recognize the prerequisite concept Sorry to interrupt..",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -784,7 +740,6 @@
           "skill": "concept",
           "topic": "Once upon a time",
           "objective": "Distinguish Once upon a time from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -801,7 +756,6 @@
           "skill": "concept",
           "topic": "Meanwhile",
           "objective": "Distinguish Meanwhile from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -818,7 +772,6 @@
           "skill": "concept",
           "topic": "Suddenly",
           "objective": "Distinguish Suddenly from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -835,7 +788,6 @@
           "skill": "concept",
           "topic": "Eventually",
           "objective": "Distinguish Eventually from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -852,7 +804,6 @@
           "skill": "concept",
           "topic": "Years earlier",
           "objective": "Distinguish Years earlier from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -869,7 +820,6 @@
           "skill": "application",
           "topic": "Once upon a time",
           "objective": "Identify when to apply Once upon a time in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -886,7 +836,6 @@
           "skill": "application",
           "topic": "Meanwhile",
           "objective": "Identify when to apply Meanwhile in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -903,7 +852,6 @@
           "skill": "application",
           "topic": "Suddenly",
           "objective": "Identify when to apply Suddenly in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -920,7 +868,6 @@
           "skill": "application",
           "topic": "Eventually",
           "objective": "Identify when to apply Eventually in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -937,7 +884,6 @@
           "skill": "application",
           "topic": "Years earlier",
           "objective": "Identify when to apply Years earlier in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -954,7 +900,6 @@
           "skill": "scenario",
           "topic": "How’s it going?",
           "objective": "Identify when to apply How’s it going? in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -971,7 +916,6 @@
           "skill": "scenario",
           "topic": "Could you repeat that?",
           "objective": "Identify when to apply Could you repeat that? in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -988,7 +932,6 @@
           "skill": "scenario",
           "topic": "That sounds great!",
           "objective": "Identify when to apply That sounds great! in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1005,7 +948,6 @@
           "skill": "scenario",
           "topic": "Sorry to interrupt.",
           "objective": "Identify when to apply Sorry to interrupt. in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1021,7 +963,6 @@
           "skill": "advanced",
           "topic": "Narrative time",
           "objective": "Apply Narrative time in a new situation and justify the result.",
-          "draft": true,
           "difficulty": "advanced"
         },
         {
@@ -1037,7 +978,6 @@
           "skill": "advanced",
           "topic": "Past perfect",
           "objective": "Apply Past perfect in a new situation and justify the result.",
-          "draft": true,
           "difficulty": "advanced"
         }
       ]
@@ -1063,7 +1003,6 @@
           "skill": "foundation",
           "topic": "Once upon a time",
           "objective": "Recognize the prerequisite concept Once upon a time.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -1080,7 +1019,6 @@
           "skill": "foundation",
           "topic": "Meanwhile",
           "objective": "Recognize the prerequisite concept Meanwhile.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -1097,7 +1035,6 @@
           "skill": "foundation",
           "topic": "Suddenly",
           "objective": "Recognize the prerequisite concept Suddenly.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -1114,7 +1051,6 @@
           "skill": "foundation",
           "topic": "Eventually",
           "objective": "Recognize the prerequisite concept Eventually.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -1131,7 +1067,6 @@
           "skill": "concept",
           "topic": "In my view",
           "objective": "Distinguish In my view from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1148,7 +1083,6 @@
           "skill": "concept",
           "topic": "I see your point",
           "objective": "Distinguish I see your point from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1165,7 +1099,6 @@
           "skill": "concept",
           "topic": "Nevertheless",
           "objective": "Distinguish Nevertheless from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1182,7 +1115,6 @@
           "skill": "concept",
           "topic": "For instance",
           "objective": "Distinguish For instance from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1199,7 +1131,6 @@
           "skill": "concept",
           "topic": "Therefore",
           "objective": "Distinguish Therefore from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1216,7 +1147,6 @@
           "skill": "application",
           "topic": "In my view",
           "objective": "Identify when to apply In my view in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1233,7 +1163,6 @@
           "skill": "application",
           "topic": "I see your point",
           "objective": "Identify when to apply I see your point in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1250,7 +1179,6 @@
           "skill": "application",
           "topic": "Nevertheless",
           "objective": "Identify when to apply Nevertheless in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1267,7 +1195,6 @@
           "skill": "application",
           "topic": "For instance",
           "objective": "Identify when to apply For instance in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1284,7 +1211,6 @@
           "skill": "application",
           "topic": "Therefore",
           "objective": "Identify when to apply Therefore in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1301,7 +1227,6 @@
           "skill": "scenario",
           "topic": "Once upon a time",
           "objective": "Identify when to apply Once upon a time in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1318,7 +1243,6 @@
           "skill": "scenario",
           "topic": "Meanwhile",
           "objective": "Identify when to apply Meanwhile in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1335,7 +1259,6 @@
           "skill": "scenario",
           "topic": "Suddenly",
           "objective": "Identify when to apply Suddenly in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1352,7 +1275,6 @@
           "skill": "scenario",
           "topic": "Eventually",
           "objective": "Identify when to apply Eventually in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1368,7 +1290,6 @@
           "skill": "advanced",
           "topic": "Arguments",
           "objective": "Apply Arguments in a new situation and justify the result.",
-          "draft": true,
           "difficulty": "advanced"
         },
         {
@@ -1384,7 +1305,6 @@
           "skill": "advanced",
           "topic": "Consequences",
           "objective": "Apply Consequences in a new situation and justify the result.",
-          "draft": true,
           "difficulty": "advanced"
         }
       ]
@@ -1410,7 +1330,6 @@
           "skill": "foundation",
           "topic": "In my view",
           "objective": "Recognize the prerequisite concept In my view.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -1427,7 +1346,6 @@
           "skill": "foundation",
           "topic": "I see your point",
           "objective": "Recognize the prerequisite concept I see your point.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -1444,7 +1362,6 @@
           "skill": "foundation",
           "topic": "Nevertheless",
           "objective": "Recognize the prerequisite concept Nevertheless.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -1461,7 +1378,6 @@
           "skill": "foundation",
           "topic": "For instance",
           "objective": "Recognize the prerequisite concept For instance.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -1478,7 +1394,6 @@
           "skill": "concept",
           "topic": "You’re on mute.",
           "objective": "Distinguish You’re on mute. from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1495,7 +1410,6 @@
           "skill": "concept",
           "topic": "The line is breaking up.",
           "objective": "Distinguish The line is breaking up. from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1512,7 +1426,6 @@
           "skill": "concept",
           "topic": "I’ll share my screen.",
           "objective": "Distinguish I’ll share my screen. from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1529,7 +1442,6 @@
           "skill": "concept",
           "topic": "Let’s recap.",
           "objective": "Distinguish Let’s recap. from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1546,7 +1458,6 @@
           "skill": "concept",
           "topic": "May I put you on hold?",
           "objective": "Distinguish May I put you on hold? from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1563,7 +1474,6 @@
           "skill": "application",
           "topic": "You’re on mute.",
           "objective": "Identify when to apply You’re on mute. in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1580,7 +1490,6 @@
           "skill": "application",
           "topic": "The line is breaking up.",
           "objective": "Identify when to apply The line is breaking up. in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1597,7 +1506,6 @@
           "skill": "application",
           "topic": "I’ll share my screen.",
           "objective": "Identify when to apply I’ll share my screen. in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1614,7 +1522,6 @@
           "skill": "application",
           "topic": "Let’s recap.",
           "objective": "Identify when to apply Let’s recap. in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1631,7 +1538,6 @@
           "skill": "application",
           "topic": "May I put you on hold?",
           "objective": "Identify when to apply May I put you on hold? in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1648,7 +1554,6 @@
           "skill": "scenario",
           "topic": "In my view",
           "objective": "Identify when to apply In my view in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1665,7 +1570,6 @@
           "skill": "scenario",
           "topic": "I see your point",
           "objective": "Identify when to apply I see your point in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1682,7 +1586,6 @@
           "skill": "scenario",
           "topic": "Nevertheless",
           "objective": "Identify when to apply Nevertheless in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1699,7 +1602,6 @@
           "skill": "scenario",
           "topic": "For instance",
           "objective": "Identify when to apply For instance in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1715,7 +1617,6 @@
           "skill": "advanced",
           "topic": "Phone clarity",
           "objective": "Apply Phone clarity in a new situation and justify the result.",
-          "draft": true,
           "difficulty": "advanced"
         },
         {
@@ -1731,7 +1632,6 @@
           "skill": "advanced",
           "topic": "Meeting deadlines",
           "objective": "Apply Meeting deadlines in a new situation and justify the result.",
-          "draft": true,
           "difficulty": "advanced"
         }
       ]
@@ -1757,7 +1657,6 @@
           "skill": "foundation",
           "topic": "You’re on mute.",
           "objective": "Recognize the prerequisite concept You’re on mute..",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -1774,7 +1673,6 @@
           "skill": "foundation",
           "topic": "The line is breaking up.",
           "objective": "Recognize the prerequisite concept The line is breaking up..",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -1791,7 +1689,6 @@
           "skill": "foundation",
           "topic": "I’ll share my screen.",
           "objective": "Recognize the prerequisite concept I’ll share my screen..",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -1808,7 +1705,6 @@
           "skill": "foundation",
           "topic": "Let’s recap.",
           "objective": "Recognize the prerequisite concept Let’s recap..",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -1825,7 +1721,6 @@
           "skill": "concept",
           "topic": "break the ice",
           "objective": "Distinguish break the ice from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1842,7 +1737,6 @@
           "skill": "concept",
           "topic": "under the weather",
           "objective": "Distinguish under the weather from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1859,7 +1753,6 @@
           "skill": "concept",
           "topic": "on the same page",
           "objective": "Distinguish on the same page from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1876,7 +1769,6 @@
           "skill": "concept",
           "topic": "call it a day",
           "objective": "Distinguish call it a day from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1893,7 +1785,6 @@
           "skill": "concept",
           "topic": "a piece of cake",
           "objective": "Distinguish a piece of cake from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1910,7 +1801,6 @@
           "skill": "application",
           "topic": "break the ice",
           "objective": "Identify when to apply break the ice in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1927,7 +1817,6 @@
           "skill": "application",
           "topic": "under the weather",
           "objective": "Identify when to apply under the weather in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1944,7 +1833,6 @@
           "skill": "application",
           "topic": "on the same page",
           "objective": "Identify when to apply on the same page in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1961,7 +1849,6 @@
           "skill": "application",
           "topic": "call it a day",
           "objective": "Identify when to apply call it a day in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1978,7 +1865,6 @@
           "skill": "application",
           "topic": "a piece of cake",
           "objective": "Identify when to apply a piece of cake in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1995,7 +1881,6 @@
           "skill": "scenario",
           "topic": "You’re on mute.",
           "objective": "Identify when to apply You’re on mute. in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -2012,7 +1897,6 @@
           "skill": "scenario",
           "topic": "The line is breaking up.",
           "objective": "Identify when to apply The line is breaking up. in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -2029,7 +1913,6 @@
           "skill": "scenario",
           "topic": "I’ll share my screen.",
           "objective": "Identify when to apply I’ll share my screen. in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -2046,7 +1929,6 @@
           "skill": "scenario",
           "topic": "Let’s recap.",
           "objective": "Identify when to apply Let’s recap. in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -2062,7 +1944,6 @@
           "skill": "advanced",
           "topic": "Idioms in context",
           "objective": "Apply Idioms in context in a new situation and justify the result.",
-          "draft": true,
           "difficulty": "advanced"
         },
         {
@@ -2078,7 +1959,6 @@
           "skill": "advanced",
           "topic": "Idiomatic meaning",
           "objective": "Apply Idiomatic meaning in a new situation and justify the result.",
-          "draft": true,
           "difficulty": "advanced"
         }
       ]
@@ -2104,7 +1984,6 @@
           "skill": "foundation",
           "topic": "break the ice",
           "objective": "Recognize the prerequisite concept break the ice.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -2121,7 +2000,6 @@
           "skill": "foundation",
           "topic": "under the weather",
           "objective": "Recognize the prerequisite concept under the weather.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -2138,7 +2016,6 @@
           "skill": "foundation",
           "topic": "on the same page",
           "objective": "Recognize the prerequisite concept on the same page.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -2155,7 +2032,6 @@
           "skill": "foundation",
           "topic": "call it a day",
           "objective": "Recognize the prerequisite concept call it a day.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -2172,7 +2048,6 @@
           "skill": "concept",
           "topic": "hook",
           "objective": "Distinguish hook from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -2189,7 +2064,6 @@
           "skill": "concept",
           "topic": "agenda",
           "objective": "Distinguish agenda from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -2206,7 +2080,6 @@
           "skill": "concept",
           "topic": "signposting",
           "objective": "Distinguish signposting from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -2223,7 +2096,6 @@
           "skill": "concept",
           "topic": "Q&A",
           "objective": "Distinguish Q&A from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -2240,7 +2112,6 @@
           "skill": "concept",
           "topic": "call to action",
           "objective": "Distinguish call to action from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -2257,7 +2128,6 @@
           "skill": "application",
           "topic": "hook",
           "objective": "Identify when to apply hook in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -2274,7 +2144,6 @@
           "skill": "application",
           "topic": "agenda",
           "objective": "Identify when to apply agenda in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -2291,7 +2160,6 @@
           "skill": "application",
           "topic": "signposting",
           "objective": "Identify when to apply signposting in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -2308,7 +2176,6 @@
           "skill": "application",
           "topic": "Q&A",
           "objective": "Identify when to apply Q&A in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -2325,7 +2192,6 @@
           "skill": "application",
           "topic": "call to action",
           "objective": "Identify when to apply call to action in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -2342,7 +2208,6 @@
           "skill": "scenario",
           "topic": "break the ice",
           "objective": "Identify when to apply break the ice in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -2359,7 +2224,6 @@
           "skill": "scenario",
           "topic": "under the weather",
           "objective": "Identify when to apply under the weather in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -2376,7 +2240,6 @@
           "skill": "scenario",
           "topic": "on the same page",
           "objective": "Identify when to apply on the same page in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -2393,7 +2256,6 @@
           "skill": "scenario",
           "topic": "call it a day",
           "objective": "Identify when to apply call it a day in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -2409,7 +2271,6 @@
           "skill": "advanced",
           "topic": "Presentation structure",
           "objective": "Apply Presentation structure in a new situation and justify the result.",
-          "draft": true,
           "difficulty": "advanced"
         },
         {
@@ -2425,7 +2286,6 @@
           "skill": "advanced",
           "topic": "Evidence of impact",
           "objective": "Apply Evidence of impact in a new situation and justify the result.",
-          "draft": true,
           "difficulty": "advanced"
         }
       ]
@@ -2451,7 +2311,6 @@
           "skill": "foundation",
           "topic": "hook",
           "objective": "Recognize the prerequisite concept hook.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -2468,7 +2327,6 @@
           "skill": "foundation",
           "topic": "agenda",
           "objective": "Recognize the prerequisite concept agenda.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -2485,7 +2343,6 @@
           "skill": "foundation",
           "topic": "signposting",
           "objective": "Recognize the prerequisite concept signposting.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -2502,7 +2359,6 @@
           "skill": "foundation",
           "topic": "Q&A",
           "objective": "Recognize the prerequisite concept Q&A.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -2519,7 +2375,6 @@
           "skill": "concept",
           "topic": "clarify",
           "objective": "Distinguish clarify from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -2536,7 +2391,6 @@
           "skill": "concept",
           "topic": "paraphrase",
           "objective": "Distinguish paraphrase from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -2553,7 +2407,6 @@
           "skill": "concept",
           "topic": "summarize",
           "objective": "Distinguish summarize from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -2570,7 +2423,6 @@
           "skill": "concept",
           "topic": "elaborate",
           "objective": "Distinguish elaborate from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -2587,7 +2439,6 @@
           "skill": "concept",
           "topic": "contrast",
           "objective": "Distinguish contrast from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -2604,7 +2455,6 @@
           "skill": "application",
           "topic": "clarify",
           "objective": "Identify when to apply clarify in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -2621,7 +2471,6 @@
           "skill": "application",
           "topic": "paraphrase",
           "objective": "Identify when to apply paraphrase in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -2638,7 +2487,6 @@
           "skill": "application",
           "topic": "summarize",
           "objective": "Identify when to apply summarize in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -2655,7 +2503,6 @@
           "skill": "application",
           "topic": "elaborate",
           "objective": "Identify when to apply elaborate in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -2672,7 +2519,6 @@
           "skill": "application",
           "topic": "contrast",
           "objective": "Identify when to apply contrast in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -2689,7 +2535,6 @@
           "skill": "scenario",
           "topic": "hook",
           "objective": "Identify when to apply hook in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -2706,7 +2551,6 @@
           "skill": "scenario",
           "topic": "agenda",
           "objective": "Identify when to apply agenda in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -2723,7 +2567,6 @@
           "skill": "scenario",
           "topic": "signposting",
           "objective": "Identify when to apply signposting in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -2740,7 +2583,6 @@
           "skill": "scenario",
           "topic": "Q&A",
           "objective": "Identify when to apply Q&A in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -2756,7 +2598,6 @@
           "skill": "advanced",
           "topic": "Faithful summaries",
           "objective": "Apply Faithful summaries in a new situation and justify the result.",
-          "draft": true,
           "difficulty": "advanced"
         },
         {
@@ -2772,7 +2613,6 @@
           "skill": "advanced",
           "topic": "Paraphrasing cause",
           "objective": "Apply Paraphrasing cause in a new situation and justify the result.",
-          "draft": true,
           "difficulty": "advanced"
         }
       ]

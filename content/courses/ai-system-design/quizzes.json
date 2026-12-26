@@ -22,7 +22,6 @@
           "skill": "foundation",
           "topic": "prompt",
           "objective": "Recognize the prerequisite concept prompt.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -39,7 +38,6 @@
           "skill": "foundation",
           "topic": "completion",
           "objective": "Recognize the prerequisite concept completion.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -56,7 +54,6 @@
           "skill": "foundation",
           "topic": "prefill",
           "objective": "Recognize the prerequisite concept prefill.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -73,7 +70,6 @@
           "skill": "foundation",
           "topic": "decoding",
           "objective": "Recognize the prerequisite concept decoding.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -90,7 +86,6 @@
           "skill": "concept",
           "topic": "TTFT",
           "objective": "Distinguish TTFT from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -107,7 +102,6 @@
           "skill": "concept",
           "topic": "TPOT",
           "objective": "Distinguish TPOT from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -124,7 +118,6 @@
           "skill": "concept",
           "topic": "throughput",
           "objective": "Distinguish throughput from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -141,7 +134,6 @@
           "skill": "concept",
           "topic": "latency",
           "objective": "Distinguish latency from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -158,7 +150,6 @@
           "skill": "concept",
           "topic": "concurrency",
           "objective": "Distinguish concurrency from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -175,7 +166,6 @@
           "skill": "application",
           "topic": "TTFT",
           "objective": "Identify when to apply TTFT in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -192,7 +182,6 @@
           "skill": "application",
           "topic": "TPOT",
           "objective": "Identify when to apply TPOT in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -209,7 +198,6 @@
           "skill": "application",
           "topic": "throughput",
           "objective": "Identify when to apply throughput in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -226,7 +214,6 @@
           "skill": "application",
           "topic": "latency",
           "objective": "Identify when to apply latency in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -243,7 +230,6 @@
           "skill": "application",
           "topic": "concurrency",
           "objective": "Identify when to apply concurrency in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -260,7 +246,6 @@
           "skill": "scenario",
           "topic": "prompt",
           "objective": "Identify when to apply prompt in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -277,7 +262,6 @@
           "skill": "scenario",
           "topic": "completion",
           "objective": "Identify when to apply completion in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -294,7 +278,6 @@
           "skill": "scenario",
           "topic": "prefill",
           "objective": "Identify when to apply prefill in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -311,7 +294,6 @@
           "skill": "scenario",
           "topic": "decoding",
           "objective": "Identify when to apply decoding in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -327,7 +309,6 @@
           "skill": "advanced",
           "topic": "Concurrent throughput",
           "objective": "Apply Concurrent throughput in a new situation and justify the result.",
-          "draft": true,
           "difficulty": "advanced"
         },
         {
@@ -343,7 +324,6 @@
           "skill": "advanced",
           "topic": "Token timing",
           "objective": "Apply Token timing in a new situation and justify the result.",
-          "draft": true,
           "difficulty": "advanced"
         }
       ]
@@ -369,7 +349,6 @@
           "skill": "foundation",
           "topic": "TTFT",
           "objective": "Recognize the prerequisite concept TTFT.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -386,7 +365,6 @@
           "skill": "foundation",
           "topic": "TPOT",
           "objective": "Recognize the prerequisite concept TPOT.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -403,7 +381,6 @@
           "skill": "foundation",
           "topic": "throughput",
           "objective": "Recognize the prerequisite concept throughput.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -420,7 +397,6 @@
           "skill": "foundation",
           "topic": "latency",
           "objective": "Recognize the prerequisite concept latency.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -437,7 +413,6 @@
           "skill": "concept",
           "topic": "scale out",
           "objective": "Distinguish scale out from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -454,7 +429,6 @@
           "skill": "concept",
           "topic": "scale up",
           "objective": "Distinguish scale up from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -471,7 +445,6 @@
           "skill": "concept",
           "topic": "cold start",
           "objective": "Distinguish cold start from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -488,7 +461,6 @@
           "skill": "concept",
           "topic": "cooldown",
           "objective": "Distinguish cooldown from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -505,7 +477,6 @@
           "skill": "concept",
           "topic": "queue depth",
           "objective": "Distinguish queue depth from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -522,7 +493,6 @@
           "skill": "application",
           "topic": "scale out",
           "objective": "Identify when to apply scale out in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -539,7 +509,6 @@
           "skill": "application",
           "topic": "scale up",
           "objective": "Identify when to apply scale up in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -556,7 +525,6 @@
           "skill": "application",
           "topic": "cold start",
           "objective": "Identify when to apply cold start in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -573,7 +541,6 @@
           "skill": "application",
           "topic": "cooldown",
           "objective": "Identify when to apply cooldown in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -590,7 +557,6 @@
           "skill": "application",
           "topic": "queue depth",
           "objective": "Identify when to apply queue depth in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -607,7 +573,6 @@
           "skill": "scenario",
           "topic": "TTFT",
           "objective": "Identify when to apply TTFT in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -624,7 +589,6 @@
           "skill": "scenario",
           "topic": "TPOT",
           "objective": "Identify when to apply TPOT in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -641,7 +605,6 @@
           "skill": "scenario",
           "topic": "throughput",
           "objective": "Identify when to apply throughput in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -658,7 +621,6 @@
           "skill": "scenario",
           "topic": "latency",
           "objective": "Identify when to apply latency in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -674,7 +636,6 @@
           "skill": "advanced",
           "topic": "Queue capacity",
           "objective": "Apply Queue capacity in a new situation and justify the result.",
-          "draft": true,
           "difficulty": "advanced"
         },
         {
@@ -690,7 +651,6 @@
           "skill": "advanced",
           "topic": "Queue growth",
           "objective": "Apply Queue growth in a new situation and justify the result.",
-          "draft": true,
           "difficulty": "advanced"
         }
       ]
@@ -716,7 +676,6 @@
           "skill": "foundation",
           "topic": "scale out",
           "objective": "Recognize the prerequisite concept scale out.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -733,7 +692,6 @@
           "skill": "foundation",
           "topic": "scale up",
           "objective": "Recognize the prerequisite concept scale up.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -750,7 +708,6 @@
           "skill": "foundation",
           "topic": "cold start",
           "objective": "Recognize the prerequisite concept cold start.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -767,7 +724,6 @@
           "skill": "foundation",
           "topic": "cooldown",
           "objective": "Recognize the prerequisite concept cooldown.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -784,7 +740,6 @@
           "skill": "concept",
           "topic": "QPS",
           "objective": "Distinguish QPS from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -801,7 +756,6 @@
           "skill": "concept",
           "topic": "round robin",
           "objective": "Distinguish round robin from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -818,7 +772,6 @@
           "skill": "concept",
           "topic": "least connections",
           "objective": "Distinguish least connections from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -835,7 +788,6 @@
           "skill": "concept",
           "topic": "headroom",
           "objective": "Distinguish headroom from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -852,7 +804,6 @@
           "skill": "concept",
           "topic": "utilization",
           "objective": "Distinguish utilization from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -869,7 +820,6 @@
           "skill": "application",
           "topic": "QPS",
           "objective": "Identify when to apply QPS in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -886,7 +836,6 @@
           "skill": "application",
           "topic": "round robin",
           "objective": "Identify when to apply round robin in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -903,7 +852,6 @@
           "skill": "application",
           "topic": "least connections",
           "objective": "Identify when to apply least connections in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -920,7 +868,6 @@
           "skill": "application",
           "topic": "headroom",
           "objective": "Identify when to apply headroom in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -937,7 +884,6 @@
           "skill": "application",
           "topic": "utilization",
           "objective": "Identify when to apply utilization in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -954,7 +900,6 @@
           "skill": "scenario",
           "topic": "scale out",
           "objective": "Identify when to apply scale out in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -971,7 +916,6 @@
           "skill": "scenario",
           "topic": "scale up",
           "objective": "Identify when to apply scale up in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -988,7 +932,6 @@
           "skill": "scenario",
           "topic": "cold start",
           "objective": "Identify when to apply cold start in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1005,7 +948,6 @@
           "skill": "scenario",
           "topic": "cooldown",
           "objective": "Identify when to apply cooldown in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1021,7 +963,6 @@
           "skill": "advanced",
           "topic": "Balanced routing",
           "objective": "Apply Balanced routing in a new situation and justify the result.",
-          "draft": true,
           "difficulty": "advanced"
         },
         {
@@ -1037,7 +978,6 @@
           "skill": "advanced",
           "topic": "Capacity headroom",
           "objective": "Apply Capacity headroom in a new situation and justify the result.",
-          "draft": true,
           "difficulty": "advanced"
         }
       ]
@@ -1063,7 +1003,6 @@
           "skill": "foundation",
           "topic": "QPS",
           "objective": "Recognize the prerequisite concept QPS.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -1080,7 +1019,6 @@
           "skill": "foundation",
           "topic": "round robin",
           "objective": "Recognize the prerequisite concept round robin.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -1097,7 +1035,6 @@
           "skill": "foundation",
           "topic": "least connections",
           "objective": "Recognize the prerequisite concept least connections.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -1114,7 +1051,6 @@
           "skill": "foundation",
           "topic": "headroom",
           "objective": "Recognize the prerequisite concept headroom.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -1131,7 +1067,6 @@
           "skill": "concept",
           "topic": "TTL",
           "objective": "Distinguish TTL from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1148,7 +1083,6 @@
           "skill": "concept",
           "topic": "cache hit",
           "objective": "Distinguish cache hit from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1165,7 +1099,6 @@
           "skill": "concept",
           "topic": "cache miss",
           "objective": "Distinguish cache miss from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1182,7 +1115,6 @@
           "skill": "concept",
           "topic": "eviction",
           "objective": "Distinguish eviction from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1199,7 +1131,6 @@
           "skill": "concept",
           "topic": "semantic cache",
           "objective": "Distinguish semantic cache from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1216,7 +1147,6 @@
           "skill": "application",
           "topic": "TTL",
           "objective": "Identify when to apply TTL in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1233,7 +1163,6 @@
           "skill": "application",
           "topic": "cache hit",
           "objective": "Identify when to apply cache hit in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1250,7 +1179,6 @@
           "skill": "application",
           "topic": "cache miss",
           "objective": "Identify when to apply cache miss in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1267,7 +1195,6 @@
           "skill": "application",
           "topic": "eviction",
           "objective": "Identify when to apply eviction in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1284,7 +1211,6 @@
           "skill": "application",
           "topic": "semantic cache",
           "objective": "Identify when to apply semantic cache in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1301,7 +1227,6 @@
           "skill": "scenario",
           "topic": "QPS",
           "objective": "Identify when to apply QPS in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1318,7 +1243,6 @@
           "skill": "scenario",
           "topic": "round robin",
           "objective": "Identify when to apply round robin in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1335,7 +1259,6 @@
           "skill": "scenario",
           "topic": "least connections",
           "objective": "Identify when to apply least connections in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1352,7 +1275,6 @@
           "skill": "scenario",
           "topic": "headroom",
           "objective": "Identify when to apply headroom in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1368,7 +1290,6 @@
           "skill": "advanced",
           "topic": "Expiration",
           "objective": "Apply Expiration in a new situation and justify the result.",
-          "draft": true,
           "difficulty": "advanced"
         },
         {
@@ -1384,7 +1305,6 @@
           "skill": "advanced",
           "topic": "Cache miss rate",
           "objective": "Apply Cache miss rate in a new situation and justify the result.",
-          "draft": true,
           "difficulty": "advanced"
         }
       ]
@@ -1410,7 +1330,6 @@
           "skill": "foundation",
           "topic": "TTL",
           "objective": "Recognize the prerequisite concept TTL.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -1427,7 +1346,6 @@
           "skill": "foundation",
           "topic": "cache hit",
           "objective": "Recognize the prerequisite concept cache hit.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -1444,7 +1362,6 @@
           "skill": "foundation",
           "topic": "cache miss",
           "objective": "Recognize the prerequisite concept cache miss.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -1461,7 +1378,6 @@
           "skill": "foundation",
           "topic": "eviction",
           "objective": "Recognize the prerequisite concept eviction.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -1478,7 +1394,6 @@
           "skill": "concept",
           "topic": "vector dimension",
           "objective": "Distinguish vector dimension from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1495,7 +1410,6 @@
           "skill": "concept",
           "topic": "ANN",
           "objective": "Distinguish ANN from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1512,7 +1426,6 @@
           "skill": "concept",
           "topic": "HNSW",
           "objective": "Distinguish HNSW from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1529,7 +1442,6 @@
           "skill": "concept",
           "topic": "metadata filter",
           "objective": "Distinguish metadata filter from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1546,7 +1458,6 @@
           "skill": "concept",
           "topic": "upsert",
           "objective": "Distinguish upsert from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1563,7 +1474,6 @@
           "skill": "application",
           "topic": "vector dimension",
           "objective": "Identify when to apply vector dimension in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1580,7 +1490,6 @@
           "skill": "application",
           "topic": "ANN",
           "objective": "Identify when to apply ANN in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1597,7 +1506,6 @@
           "skill": "application",
           "topic": "HNSW",
           "objective": "Identify when to apply HNSW in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1614,7 +1522,6 @@
           "skill": "application",
           "topic": "metadata filter",
           "objective": "Identify when to apply metadata filter in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1631,7 +1538,6 @@
           "skill": "application",
           "topic": "upsert",
           "objective": "Identify when to apply upsert in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1648,7 +1554,6 @@
           "skill": "scenario",
           "topic": "TTL",
           "objective": "Identify when to apply TTL in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1665,7 +1570,6 @@
           "skill": "scenario",
           "topic": "cache hit",
           "objective": "Identify when to apply cache hit in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1682,7 +1586,6 @@
           "skill": "scenario",
           "topic": "cache miss",
           "objective": "Identify when to apply cache miss in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1699,7 +1602,6 @@
           "skill": "scenario",
           "topic": "eviction",
           "objective": "Identify when to apply eviction in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1715,7 +1617,6 @@
           "skill": "advanced",
           "topic": "Vector maintenance",
           "objective": "Apply Vector maintenance in a new situation and justify the result.",
-          "draft": true,
           "difficulty": "advanced"
         },
         {
@@ -1731,7 +1632,6 @@
           "skill": "advanced",
           "topic": "Vector storage",
           "objective": "Apply Vector storage in a new situation and justify the result.",
-          "draft": true,
           "difficulty": "advanced"
         }
       ]
@@ -1757,7 +1657,6 @@
           "skill": "foundation",
           "topic": "vector dimension",
           "objective": "Recognize the prerequisite concept vector dimension.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -1774,7 +1673,6 @@
           "skill": "foundation",
           "topic": "ANN",
           "objective": "Recognize the prerequisite concept ANN.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -1791,7 +1689,6 @@
           "skill": "foundation",
           "topic": "HNSW",
           "objective": "Recognize the prerequisite concept HNSW.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -1808,7 +1705,6 @@
           "skill": "foundation",
           "topic": "metadata filter",
           "objective": "Recognize the prerequisite concept metadata filter.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -1825,7 +1721,6 @@
           "skill": "concept",
           "topic": "hybrid search",
           "objective": "Distinguish hybrid search from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1842,7 +1737,6 @@
           "skill": "concept",
           "topic": "query rewriting",
           "objective": "Distinguish query rewriting from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1859,7 +1753,6 @@
           "skill": "concept",
           "topic": "recall at k",
           "objective": "Distinguish recall at k from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1876,7 +1769,6 @@
           "skill": "concept",
           "topic": "citation accuracy",
           "objective": "Distinguish citation accuracy from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1893,7 +1785,6 @@
           "skill": "concept",
           "topic": "chunk overlap",
           "objective": "Distinguish chunk overlap from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1910,7 +1801,6 @@
           "skill": "application",
           "topic": "hybrid search",
           "objective": "Identify when to apply hybrid search in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1927,7 +1817,6 @@
           "skill": "application",
           "topic": "query rewriting",
           "objective": "Identify when to apply query rewriting in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1944,7 +1833,6 @@
           "skill": "application",
           "topic": "recall at k",
           "objective": "Identify when to apply recall at k in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1961,7 +1849,6 @@
           "skill": "application",
           "topic": "citation accuracy",
           "objective": "Identify when to apply citation accuracy in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1978,7 +1865,6 @@
           "skill": "application",
           "topic": "chunk overlap",
           "objective": "Identify when to apply chunk overlap in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1995,7 +1881,6 @@
           "skill": "scenario",
           "topic": "vector dimension",
           "objective": "Identify when to apply vector dimension in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -2012,7 +1897,6 @@
           "skill": "scenario",
           "topic": "ANN",
           "objective": "Identify when to apply ANN in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -2029,7 +1913,6 @@
           "skill": "scenario",
           "topic": "HNSW",
           "objective": "Identify when to apply HNSW in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -2046,7 +1929,6 @@
           "skill": "scenario",
           "topic": "metadata filter",
           "objective": "Identify when to apply metadata filter in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -2062,7 +1944,6 @@
           "skill": "advanced",
           "topic": "Chunking",
           "objective": "Apply Chunking in a new situation and justify the result.",
-          "draft": true,
           "difficulty": "advanced"
         },
         {
@@ -2078,7 +1959,6 @@
           "skill": "advanced",
           "topic": "Retrieval recall",
           "objective": "Apply Retrieval recall in a new situation and justify the result.",
-          "draft": true,
           "difficulty": "advanced"
         }
       ]
@@ -2104,7 +1984,6 @@
           "skill": "foundation",
           "topic": "hybrid search",
           "objective": "Recognize the prerequisite concept hybrid search.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -2121,7 +2000,6 @@
           "skill": "foundation",
           "topic": "query rewriting",
           "objective": "Recognize the prerequisite concept query rewriting.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -2138,7 +2016,6 @@
           "skill": "foundation",
           "topic": "recall at k",
           "objective": "Recognize the prerequisite concept recall at k.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -2155,7 +2032,6 @@
           "skill": "foundation",
           "topic": "citation accuracy",
           "objective": "Recognize the prerequisite concept citation accuracy.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -2172,7 +2048,6 @@
           "skill": "concept",
           "topic": "backpressure",
           "objective": "Distinguish backpressure from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -2189,7 +2064,6 @@
           "skill": "concept",
           "topic": "rate limit",
           "objective": "Distinguish rate limit from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -2206,7 +2080,6 @@
           "skill": "concept",
           "topic": "dead-letter queue",
           "objective": "Distinguish dead-letter queue from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -2223,7 +2096,6 @@
           "skill": "concept",
           "topic": "SSE",
           "objective": "Distinguish SSE from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -2240,7 +2112,6 @@
           "skill": "concept",
           "topic": "idempotency key",
           "objective": "Distinguish idempotency key from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -2257,7 +2128,6 @@
           "skill": "application",
           "topic": "backpressure",
           "objective": "Identify when to apply backpressure in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -2274,7 +2144,6 @@
           "skill": "application",
           "topic": "rate limit",
           "objective": "Identify when to apply rate limit in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -2291,7 +2160,6 @@
           "skill": "application",
           "topic": "dead-letter queue",
           "objective": "Identify when to apply dead-letter queue in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -2308,7 +2176,6 @@
           "skill": "application",
           "topic": "SSE",
           "objective": "Identify when to apply SSE in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -2325,7 +2192,6 @@
           "skill": "application",
           "topic": "idempotency key",
           "objective": "Identify when to apply idempotency key in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -2342,7 +2208,6 @@
           "skill": "scenario",
           "topic": "hybrid search",
           "objective": "Identify when to apply hybrid search in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -2359,7 +2224,6 @@
           "skill": "scenario",
           "topic": "query rewriting",
           "objective": "Identify when to apply query rewriting in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -2376,7 +2240,6 @@
           "skill": "scenario",
           "topic": "recall at k",
           "objective": "Identify when to apply recall at k in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -2393,7 +2256,6 @@
           "skill": "scenario",
           "topic": "citation accuracy",
           "objective": "Identify when to apply citation accuracy in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -2409,7 +2271,6 @@
           "skill": "advanced",
           "topic": "Retry safety",
           "objective": "Apply Retry safety in a new situation and justify the result.",
-          "draft": true,
           "difficulty": "advanced"
         },
         {
@@ -2425,7 +2286,6 @@
           "skill": "advanced",
           "topic": "Queue backlog",
           "objective": "Apply Queue backlog in a new situation and justify the result.",
-          "draft": true,
           "difficulty": "advanced"
         }
       ]
@@ -2451,7 +2311,6 @@
           "skill": "foundation",
           "topic": "backpressure",
           "objective": "Recognize the prerequisite concept backpressure.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -2468,7 +2327,6 @@
           "skill": "foundation",
           "topic": "rate limit",
           "objective": "Recognize the prerequisite concept rate limit.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -2485,7 +2343,6 @@
           "skill": "foundation",
           "topic": "dead-letter queue",
           "objective": "Recognize the prerequisite concept dead-letter queue.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -2502,7 +2359,6 @@
           "skill": "foundation",
           "topic": "SSE",
           "objective": "Recognize the prerequisite concept SSE.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -2519,7 +2375,6 @@
           "skill": "concept",
           "topic": "tool schema",
           "objective": "Distinguish tool schema from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -2536,7 +2391,6 @@
           "skill": "concept",
           "topic": "resource",
           "objective": "Distinguish resource from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -2553,7 +2407,6 @@
           "skill": "concept",
           "topic": "MCP client",
           "objective": "Distinguish MCP client from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -2570,7 +2423,6 @@
           "skill": "concept",
           "topic": "session memory",
           "objective": "Distinguish session memory from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -2587,7 +2439,6 @@
           "skill": "concept",
           "topic": "tool result",
           "objective": "Distinguish tool result from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -2604,7 +2455,6 @@
           "skill": "application",
           "topic": "tool schema",
           "objective": "Identify when to apply tool schema in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -2621,7 +2471,6 @@
           "skill": "application",
           "topic": "resource",
           "objective": "Identify when to apply resource in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -2638,7 +2487,6 @@
           "skill": "application",
           "topic": "MCP client",
           "objective": "Identify when to apply MCP client in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -2655,7 +2503,6 @@
           "skill": "application",
           "topic": "session memory",
           "objective": "Identify when to apply session memory in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -2672,7 +2519,6 @@
           "skill": "application",
           "topic": "tool result",
           "objective": "Identify when to apply tool result in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -2689,7 +2535,6 @@
           "skill": "scenario",
           "topic": "backpressure",
           "objective": "Identify when to apply backpressure in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -2706,7 +2551,6 @@
           "skill": "scenario",
           "topic": "rate limit",
           "objective": "Identify when to apply rate limit in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -2723,7 +2567,6 @@
           "skill": "scenario",
           "topic": "dead-letter queue",
           "objective": "Identify when to apply dead-letter queue in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -2740,7 +2583,6 @@
           "skill": "scenario",
           "topic": "SSE",
           "objective": "Identify when to apply SSE in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -2756,7 +2598,6 @@
           "skill": "advanced",
           "topic": "Session scope",
           "objective": "Apply Session scope in a new situation and justify the result.",
-          "draft": true,
           "difficulty": "advanced"
         },
         {
@@ -2772,7 +2613,6 @@
           "skill": "advanced",
           "topic": "Tool input validation",
           "objective": "Apply Tool input validation in a new situation and justify the result.",
-          "draft": true,
           "difficulty": "advanced"
         }
       ]
@@ -2798,7 +2638,6 @@
           "skill": "foundation",
           "topic": "tool schema",
           "objective": "Recognize the prerequisite concept tool schema.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -2815,7 +2654,6 @@
           "skill": "foundation",
           "topic": "resource",
           "objective": "Recognize the prerequisite concept resource.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -2832,7 +2670,6 @@
           "skill": "foundation",
           "topic": "MCP client",
           "objective": "Recognize the prerequisite concept MCP client.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -2849,7 +2686,6 @@
           "skill": "foundation",
           "topic": "session memory",
           "objective": "Recognize the prerequisite concept session memory.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -2866,7 +2702,6 @@
           "skill": "concept",
           "topic": "supervisor",
           "objective": "Distinguish supervisor from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -2883,7 +2718,6 @@
           "skill": "concept",
           "topic": "worker",
           "objective": "Distinguish worker from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -2900,7 +2734,6 @@
           "skill": "concept",
           "topic": "fan-out",
           "objective": "Distinguish fan-out from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -2917,7 +2750,6 @@
           "skill": "concept",
           "topic": "fan-in",
           "objective": "Distinguish fan-in from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -2934,7 +2766,6 @@
           "skill": "concept",
           "topic": "shared state",
           "objective": "Distinguish shared state from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -2951,7 +2782,6 @@
           "skill": "application",
           "topic": "supervisor",
           "objective": "Identify when to apply supervisor in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -2968,7 +2798,6 @@
           "skill": "application",
           "topic": "worker",
           "objective": "Identify when to apply worker in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -2985,7 +2814,6 @@
           "skill": "application",
           "topic": "fan-out",
           "objective": "Identify when to apply fan-out in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -3002,7 +2830,6 @@
           "skill": "application",
           "topic": "fan-in",
           "objective": "Identify when to apply fan-in in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -3019,7 +2846,6 @@
           "skill": "application",
           "topic": "shared state",
           "objective": "Identify when to apply shared state in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -3036,7 +2862,6 @@
           "skill": "scenario",
           "topic": "tool schema",
           "objective": "Identify when to apply tool schema in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -3053,7 +2878,6 @@
           "skill": "scenario",
           "topic": "resource",
           "objective": "Identify when to apply resource in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -3070,7 +2894,6 @@
           "skill": "scenario",
           "topic": "MCP client",
           "objective": "Identify when to apply MCP client in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -3087,7 +2910,6 @@
           "skill": "scenario",
           "topic": "session memory",
           "objective": "Identify when to apply session memory in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -3103,7 +2925,6 @@
           "skill": "advanced",
           "topic": "Parallel work",
           "objective": "Apply Parallel work in a new situation and justify the result.",
-          "draft": true,
           "difficulty": "advanced"
         },
         {
@@ -3119,7 +2940,6 @@
           "skill": "advanced",
           "topic": "Parallel completion",
           "objective": "Apply Parallel completion in a new situation and justify the result.",
-          "draft": true,
           "difficulty": "advanced"
         }
       ]
@@ -3145,7 +2965,6 @@
           "skill": "foundation",
           "topic": "supervisor",
           "objective": "Recognize the prerequisite concept supervisor.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -3162,7 +2981,6 @@
           "skill": "foundation",
           "topic": "worker",
           "objective": "Recognize the prerequisite concept worker.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -3179,7 +2997,6 @@
           "skill": "foundation",
           "topic": "fan-out",
           "objective": "Recognize the prerequisite concept fan-out.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -3196,7 +3013,6 @@
           "skill": "foundation",
           "topic": "fan-in",
           "objective": "Recognize the prerequisite concept fan-in.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -3213,7 +3029,6 @@
           "skill": "concept",
           "topic": "edge inference",
           "objective": "Distinguish edge inference from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -3230,7 +3045,6 @@
           "skill": "concept",
           "topic": "frame rate",
           "objective": "Distinguish frame rate from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -3247,7 +3061,6 @@
           "skill": "concept",
           "topic": "downsampling",
           "objective": "Distinguish downsampling from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -3264,7 +3077,6 @@
           "skill": "concept",
           "topic": "streaming",
           "objective": "Distinguish streaming from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -3281,7 +3093,6 @@
           "skill": "concept",
           "topic": "synchronization",
           "objective": "Distinguish synchronization from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -3298,7 +3109,6 @@
           "skill": "application",
           "topic": "edge inference",
           "objective": "Identify when to apply edge inference in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -3315,7 +3125,6 @@
           "skill": "application",
           "topic": "frame rate",
           "objective": "Identify when to apply frame rate in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -3332,7 +3141,6 @@
           "skill": "application",
           "topic": "downsampling",
           "objective": "Identify when to apply downsampling in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -3349,7 +3157,6 @@
           "skill": "application",
           "topic": "streaming",
           "objective": "Identify when to apply streaming in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -3366,7 +3173,6 @@
           "skill": "application",
           "topic": "synchronization",
           "objective": "Identify when to apply synchronization in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -3383,7 +3189,6 @@
           "skill": "scenario",
           "topic": "supervisor",
           "objective": "Identify when to apply supervisor in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -3400,7 +3205,6 @@
           "skill": "scenario",
           "topic": "worker",
           "objective": "Identify when to apply worker in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -3417,7 +3221,6 @@
           "skill": "scenario",
           "topic": "fan-out",
           "objective": "Identify when to apply fan-out in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -3434,7 +3237,6 @@
           "skill": "scenario",
           "topic": "fan-in",
           "objective": "Identify when to apply fan-in in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -3450,7 +3252,6 @@
           "skill": "advanced",
           "topic": "Frame sampling",
           "objective": "Apply Frame sampling in a new situation and justify the result.",
-          "draft": true,
           "difficulty": "advanced"
         },
         {
@@ -3466,7 +3267,6 @@
           "skill": "advanced",
           "topic": "Frame timing",
           "objective": "Apply Frame timing in a new situation and justify the result.",
-          "draft": true,
           "difficulty": "advanced"
         }
       ]
@@ -3492,7 +3292,6 @@
           "skill": "foundation",
           "topic": "edge inference",
           "objective": "Recognize the prerequisite concept edge inference.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -3509,7 +3308,6 @@
           "skill": "foundation",
           "topic": "frame rate",
           "objective": "Recognize the prerequisite concept frame rate.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -3526,7 +3324,6 @@
           "skill": "foundation",
           "topic": "downsampling",
           "objective": "Recognize the prerequisite concept downsampling.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -3543,7 +3340,6 @@
           "skill": "foundation",
           "topic": "streaming",
           "objective": "Recognize the prerequisite concept streaming.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -3560,7 +3356,6 @@
           "skill": "concept",
           "topic": "output filter",
           "objective": "Distinguish output filter from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -3577,7 +3372,6 @@
           "skill": "concept",
           "topic": "allowlist",
           "objective": "Distinguish allowlist from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -3594,7 +3388,6 @@
           "skill": "concept",
           "topic": "watermark",
           "objective": "Distinguish watermark from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -3611,7 +3404,6 @@
           "skill": "concept",
           "topic": "safety evaluation",
           "objective": "Distinguish safety evaluation from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -3628,7 +3420,6 @@
           "skill": "concept",
           "topic": "audit trail",
           "objective": "Distinguish audit trail from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -3645,7 +3436,6 @@
           "skill": "application",
           "topic": "output filter",
           "objective": "Identify when to apply output filter in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -3662,7 +3452,6 @@
           "skill": "application",
           "topic": "allowlist",
           "objective": "Identify when to apply allowlist in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -3679,7 +3468,6 @@
           "skill": "application",
           "topic": "watermark",
           "objective": "Identify when to apply watermark in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -3696,7 +3484,6 @@
           "skill": "application",
           "topic": "safety evaluation",
           "objective": "Identify when to apply safety evaluation in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -3713,7 +3500,6 @@
           "skill": "application",
           "topic": "audit trail",
           "objective": "Identify when to apply audit trail in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -3730,7 +3516,6 @@
           "skill": "scenario",
           "topic": "edge inference",
           "objective": "Identify when to apply edge inference in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -3747,7 +3532,6 @@
           "skill": "scenario",
           "topic": "frame rate",
           "objective": "Identify when to apply frame rate in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -3764,7 +3548,6 @@
           "skill": "scenario",
           "topic": "downsampling",
           "objective": "Identify when to apply downsampling in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -3781,7 +3564,6 @@
           "skill": "scenario",
           "topic": "streaming",
           "objective": "Identify when to apply streaming in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -3797,7 +3579,6 @@
           "skill": "advanced",
           "topic": "Safety evaluation",
           "objective": "Apply Safety evaluation in a new situation and justify the result.",
-          "draft": true,
           "difficulty": "advanced"
         },
         {
@@ -3813,7 +3594,6 @@
           "skill": "advanced",
           "topic": "Classification precision",
           "objective": "Apply Classification precision in a new situation and justify the result.",
-          "draft": true,
           "difficulty": "advanced"
         }
       ]
@@ -3839,7 +3619,6 @@
           "skill": "foundation",
           "topic": "output filter",
           "objective": "Recognize the prerequisite concept output filter.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -3856,7 +3635,6 @@
           "skill": "foundation",
           "topic": "allowlist",
           "objective": "Recognize the prerequisite concept allowlist.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -3873,7 +3651,6 @@
           "skill": "foundation",
           "topic": "watermark",
           "objective": "Recognize the prerequisite concept watermark.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -3890,7 +3667,6 @@
           "skill": "foundation",
           "topic": "safety evaluation",
           "objective": "Recognize the prerequisite concept safety evaluation.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -3907,7 +3683,6 @@
           "skill": "concept",
           "topic": "tenant isolation",
           "objective": "Distinguish tenant isolation from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -3924,7 +3699,6 @@
           "skill": "concept",
           "topic": "data minimization",
           "objective": "Distinguish data minimization from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -3941,7 +3715,6 @@
           "skill": "concept",
           "topic": "retention period",
           "objective": "Distinguish retention period from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -3958,7 +3731,6 @@
           "skill": "concept",
           "topic": "pseudonymization",
           "objective": "Distinguish pseudonymization from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -3975,7 +3747,6 @@
           "skill": "concept",
           "topic": "consent",
           "objective": "Distinguish consent from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -3992,7 +3763,6 @@
           "skill": "application",
           "topic": "tenant isolation",
           "objective": "Identify when to apply tenant isolation in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -4009,7 +3779,6 @@
           "skill": "application",
           "topic": "data minimization",
           "objective": "Identify when to apply data minimization in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -4026,7 +3795,6 @@
           "skill": "application",
           "topic": "retention period",
           "objective": "Identify when to apply retention period in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -4043,7 +3811,6 @@
           "skill": "application",
           "topic": "pseudonymization",
           "objective": "Identify when to apply pseudonymization in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -4060,7 +3827,6 @@
           "skill": "application",
           "topic": "consent",
           "objective": "Identify when to apply consent in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -4077,7 +3843,6 @@
           "skill": "scenario",
           "topic": "output filter",
           "objective": "Identify when to apply output filter in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -4094,7 +3859,6 @@
           "skill": "scenario",
           "topic": "allowlist",
           "objective": "Identify when to apply allowlist in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -4111,7 +3875,6 @@
           "skill": "scenario",
           "topic": "watermark",
           "objective": "Identify when to apply watermark in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -4128,7 +3891,6 @@
           "skill": "scenario",
           "topic": "safety evaluation",
           "objective": "Identify when to apply safety evaluation in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -4144,7 +3906,6 @@
           "skill": "advanced",
           "topic": "Record retention",
           "objective": "Apply Record retention in a new situation and justify the result.",
-          "draft": true,
           "difficulty": "advanced"
         },
         {
@@ -4160,7 +3921,6 @@
           "skill": "advanced",
           "topic": "Reversible identifiers",
           "objective": "Apply Reversible identifiers in a new situation and justify the result.",
-          "draft": true,
           "difficulty": "advanced"
         }
       ]
@@ -4186,7 +3946,6 @@
           "skill": "foundation",
           "topic": "tenant isolation",
           "objective": "Recognize the prerequisite concept tenant isolation.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -4203,7 +3962,6 @@
           "skill": "foundation",
           "topic": "data minimization",
           "objective": "Recognize the prerequisite concept data minimization.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -4220,7 +3978,6 @@
           "skill": "foundation",
           "topic": "retention period",
           "objective": "Recognize the prerequisite concept retention period.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -4237,7 +3994,6 @@
           "skill": "foundation",
           "topic": "pseudonymization",
           "objective": "Recognize the prerequisite concept pseudonymization.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -4254,7 +4010,6 @@
           "skill": "concept",
           "topic": "prompt version",
           "objective": "Distinguish prompt version from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -4271,7 +4026,6 @@
           "skill": "concept",
           "topic": "correlation ID",
           "objective": "Distinguish correlation ID from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -4288,7 +4042,6 @@
           "skill": "concept",
           "topic": "dashboard",
           "objective": "Distinguish dashboard from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -4305,7 +4058,6 @@
           "skill": "concept",
           "topic": "alert",
           "objective": "Distinguish alert from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -4322,7 +4074,6 @@
           "skill": "concept",
           "topic": "offline evaluation",
           "objective": "Distinguish offline evaluation from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -4339,7 +4090,6 @@
           "skill": "application",
           "topic": "prompt version",
           "objective": "Identify when to apply prompt version in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -4356,7 +4106,6 @@
           "skill": "application",
           "topic": "correlation ID",
           "objective": "Identify when to apply correlation ID in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -4373,7 +4122,6 @@
           "skill": "application",
           "topic": "dashboard",
           "objective": "Identify when to apply dashboard in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -4390,7 +4138,6 @@
           "skill": "application",
           "topic": "alert",
           "objective": "Identify when to apply alert in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -4407,7 +4154,6 @@
           "skill": "application",
           "topic": "offline evaluation",
           "objective": "Identify when to apply offline evaluation in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -4424,7 +4170,6 @@
           "skill": "scenario",
           "topic": "tenant isolation",
           "objective": "Identify when to apply tenant isolation in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -4441,7 +4186,6 @@
           "skill": "scenario",
           "topic": "data minimization",
           "objective": "Identify when to apply data minimization in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -4458,7 +4202,6 @@
           "skill": "scenario",
           "topic": "retention period",
           "objective": "Identify when to apply retention period in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -4475,7 +4218,6 @@
           "skill": "scenario",
           "topic": "pseudonymization",
           "objective": "Identify when to apply pseudonymization in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -4491,7 +4233,6 @@
           "skill": "advanced",
           "topic": "Regression analysis",
           "objective": "Apply Regression analysis in a new situation and justify the result.",
-          "draft": true,
           "difficulty": "advanced"
         },
         {
@@ -4507,7 +4248,6 @@
           "skill": "advanced",
           "topic": "Failure rate",
           "objective": "Apply Failure rate in a new situation and justify the result.",
-          "draft": true,
           "difficulty": "advanced"
         }
       ]
@@ -4533,7 +4273,6 @@
           "skill": "foundation",
           "topic": "prompt version",
           "objective": "Recognize the prerequisite concept prompt version.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -4550,7 +4289,6 @@
           "skill": "foundation",
           "topic": "correlation ID",
           "objective": "Recognize the prerequisite concept correlation ID.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -4567,7 +4305,6 @@
           "skill": "foundation",
           "topic": "dashboard",
           "objective": "Recognize the prerequisite concept dashboard.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -4584,7 +4321,6 @@
           "skill": "foundation",
           "topic": "alert",
           "objective": "Recognize the prerequisite concept alert.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -4601,7 +4337,6 @@
           "skill": "concept",
           "topic": "pruning",
           "objective": "Distinguish pruning from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -4618,7 +4353,6 @@
           "skill": "concept",
           "topic": "adapter",
           "objective": "Distinguish adapter from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -4635,7 +4369,6 @@
           "skill": "concept",
           "topic": "routing",
           "objective": "Distinguish routing from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -4652,7 +4385,6 @@
           "skill": "concept",
           "topic": "token budget",
           "objective": "Distinguish token budget from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -4669,7 +4401,6 @@
           "skill": "concept",
           "topic": "cost per task",
           "objective": "Distinguish cost per task from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -4686,7 +4417,6 @@
           "skill": "application",
           "topic": "pruning",
           "objective": "Identify when to apply pruning in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -4703,7 +4433,6 @@
           "skill": "application",
           "topic": "adapter",
           "objective": "Identify when to apply adapter in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -4720,7 +4449,6 @@
           "skill": "application",
           "topic": "routing",
           "objective": "Identify when to apply routing in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -4737,7 +4465,6 @@
           "skill": "application",
           "topic": "token budget",
           "objective": "Identify when to apply token budget in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -4754,7 +4481,6 @@
           "skill": "application",
           "topic": "cost per task",
           "objective": "Identify when to apply cost per task in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -4771,7 +4497,6 @@
           "skill": "scenario",
           "topic": "prompt version",
           "objective": "Identify when to apply prompt version in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -4788,7 +4513,6 @@
           "skill": "scenario",
           "topic": "correlation ID",
           "objective": "Identify when to apply correlation ID in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -4805,7 +4529,6 @@
           "skill": "scenario",
           "topic": "dashboard",
           "objective": "Identify when to apply dashboard in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -4822,7 +4545,6 @@
           "skill": "scenario",
           "topic": "alert",
           "objective": "Identify when to apply alert in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -4838,7 +4560,6 @@
           "skill": "advanced",
           "topic": "Cost routing",
           "objective": "Apply Cost routing in a new situation and justify the result.",
-          "draft": true,
           "difficulty": "advanced"
         },
         {
@@ -4854,7 +4575,6 @@
           "skill": "advanced",
           "topic": "Cost per completion",
           "objective": "Apply Cost per completion in a new situation and justify the result.",
-          "draft": true,
           "difficulty": "advanced"
         }
       ]
@@ -4880,7 +4600,6 @@
           "skill": "foundation",
           "topic": "pruning",
           "objective": "Recognize the prerequisite concept pruning.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -4897,7 +4616,6 @@
           "skill": "foundation",
           "topic": "adapter",
           "objective": "Recognize the prerequisite concept adapter.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -4914,7 +4632,6 @@
           "skill": "foundation",
           "topic": "routing",
           "objective": "Recognize the prerequisite concept routing.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -4931,7 +4648,6 @@
           "skill": "foundation",
           "topic": "token budget",
           "objective": "Recognize the prerequisite concept token budget.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -4948,7 +4664,6 @@
           "skill": "concept",
           "topic": "SLO",
           "objective": "Distinguish SLO from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -4965,7 +4680,6 @@
           "skill": "concept",
           "topic": "SLI",
           "objective": "Distinguish SLI from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -4982,7 +4696,6 @@
           "skill": "concept",
           "topic": "functional requirement",
           "objective": "Distinguish functional requirement from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -4999,7 +4712,6 @@
           "skill": "concept",
           "topic": "capacity estimate",
           "objective": "Distinguish capacity estimate from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -5016,7 +4728,6 @@
           "skill": "concept",
           "topic": "failure mode",
           "objective": "Distinguish failure mode from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -5033,7 +4744,6 @@
           "skill": "application",
           "topic": "SLO",
           "objective": "Identify when to apply SLO in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -5050,7 +4760,6 @@
           "skill": "application",
           "topic": "SLI",
           "objective": "Identify when to apply SLI in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -5067,7 +4776,6 @@
           "skill": "application",
           "topic": "functional requirement",
           "objective": "Identify when to apply functional requirement in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -5084,7 +4792,6 @@
           "skill": "application",
           "topic": "capacity estimate",
           "objective": "Identify when to apply capacity estimate in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -5101,7 +4808,6 @@
           "skill": "application",
           "topic": "failure mode",
           "objective": "Identify when to apply failure mode in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -5118,7 +4824,6 @@
           "skill": "scenario",
           "topic": "pruning",
           "objective": "Identify when to apply pruning in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -5135,7 +4840,6 @@
           "skill": "scenario",
           "topic": "adapter",
           "objective": "Identify when to apply adapter in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -5152,7 +4856,6 @@
           "skill": "scenario",
           "topic": "routing",
           "objective": "Identify when to apply routing in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -5169,7 +4872,6 @@
           "skill": "scenario",
           "topic": "token budget",
           "objective": "Identify when to apply token budget in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -5185,7 +4887,6 @@
           "skill": "advanced",
           "topic": "Reliability budget",
           "objective": "Apply Reliability budget in a new situation and justify the result.",
-          "draft": true,
           "difficulty": "advanced"
         },
         {
@@ -5201,7 +4902,6 @@
           "skill": "advanced",
           "topic": "Service objectives",
           "objective": "Apply Service objectives in a new situation and justify the result.",
-          "draft": true,
           "difficulty": "advanced"
         }
       ]

@@ -22,7 +22,6 @@
           "skill": "foundation",
           "topic": "column",
           "objective": "Recognize the prerequisite concept column.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -39,7 +38,6 @@
           "skill": "foundation",
           "topic": "row",
           "objective": "Recognize the prerequisite concept row.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -56,7 +54,6 @@
           "skill": "foundation",
           "topic": "module",
           "objective": "Recognize the prerequisite concept module.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -73,7 +70,6 @@
           "skill": "foundation",
           "topic": "whitespace",
           "objective": "Recognize the prerequisite concept whitespace.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -90,7 +86,6 @@
           "skill": "concept",
           "topic": "gutter",
           "objective": "Distinguish gutter from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -107,7 +102,6 @@
           "skill": "concept",
           "topic": "margin",
           "objective": "Distinguish margin from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -124,7 +118,6 @@
           "skill": "concept",
           "topic": "baseline grid",
           "objective": "Distinguish baseline grid from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -141,7 +134,6 @@
           "skill": "concept",
           "topic": "hierarchy",
           "objective": "Distinguish hierarchy from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -158,7 +150,6 @@
           "skill": "concept",
           "topic": "alignment",
           "objective": "Distinguish alignment from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -175,7 +166,6 @@
           "skill": "application",
           "topic": "gutter",
           "objective": "Identify when to apply gutter in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -192,7 +182,6 @@
           "skill": "application",
           "topic": "margin",
           "objective": "Identify when to apply margin in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -209,7 +198,6 @@
           "skill": "application",
           "topic": "baseline grid",
           "objective": "Identify when to apply baseline grid in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -226,7 +214,6 @@
           "skill": "application",
           "topic": "hierarchy",
           "objective": "Identify when to apply hierarchy in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -243,7 +230,6 @@
           "skill": "application",
           "topic": "alignment",
           "objective": "Identify when to apply alignment in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -260,7 +246,6 @@
           "skill": "scenario",
           "topic": "column",
           "objective": "Identify when to apply column in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -277,7 +262,6 @@
           "skill": "scenario",
           "topic": "row",
           "objective": "Identify when to apply row in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -294,7 +278,6 @@
           "skill": "scenario",
           "topic": "module",
           "objective": "Identify when to apply module in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -311,7 +294,6 @@
           "skill": "scenario",
           "topic": "whitespace",
           "objective": "Identify when to apply whitespace in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -327,7 +309,6 @@
           "skill": "advanced",
           "topic": "Page margins",
           "objective": "Apply Page margins in a new situation and justify the result.",
-          "draft": true,
           "difficulty": "advanced"
         },
         {
@@ -343,7 +324,6 @@
           "skill": "advanced",
           "topic": "Column width",
           "objective": "Apply Column width in a new situation and justify the result.",
-          "draft": true,
           "difficulty": "advanced"
         }
       ]
@@ -369,7 +349,6 @@
           "skill": "foundation",
           "topic": "gutter",
           "objective": "Recognize the prerequisite concept gutter.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -386,7 +365,6 @@
           "skill": "foundation",
           "topic": "margin",
           "objective": "Recognize the prerequisite concept margin.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -403,7 +381,6 @@
           "skill": "foundation",
           "topic": "baseline grid",
           "objective": "Recognize the prerequisite concept baseline grid.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -420,7 +397,6 @@
           "skill": "foundation",
           "topic": "hierarchy",
           "objective": "Recognize the prerequisite concept hierarchy.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -437,7 +413,6 @@
           "skill": "concept",
           "topic": "tessellation",
           "objective": "Distinguish tessellation from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -454,7 +429,6 @@
           "skill": "concept",
           "topic": "translation",
           "objective": "Distinguish translation from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -471,7 +445,6 @@
           "skill": "concept",
           "topic": "rotation",
           "objective": "Distinguish rotation from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -488,7 +461,6 @@
           "skill": "concept",
           "topic": "reflection",
           "objective": "Distinguish reflection from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -505,7 +477,6 @@
           "skill": "concept",
           "topic": "regular hexagon",
           "objective": "Distinguish regular hexagon from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -522,7 +493,6 @@
           "skill": "application",
           "topic": "tessellation",
           "objective": "Identify when to apply tessellation in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -539,7 +509,6 @@
           "skill": "application",
           "topic": "translation",
           "objective": "Identify when to apply translation in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -556,7 +525,6 @@
           "skill": "application",
           "topic": "rotation",
           "objective": "Identify when to apply rotation in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -573,7 +541,6 @@
           "skill": "application",
           "topic": "reflection",
           "objective": "Identify when to apply reflection in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -590,7 +557,6 @@
           "skill": "application",
           "topic": "regular hexagon",
           "objective": "Identify when to apply regular hexagon in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -607,7 +573,6 @@
           "skill": "scenario",
           "topic": "gutter",
           "objective": "Identify when to apply gutter in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -624,7 +589,6 @@
           "skill": "scenario",
           "topic": "margin",
           "objective": "Identify when to apply margin in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -641,7 +605,6 @@
           "skill": "scenario",
           "topic": "baseline grid",
           "objective": "Identify when to apply baseline grid in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -658,7 +621,6 @@
           "skill": "scenario",
           "topic": "hierarchy",
           "objective": "Identify when to apply hierarchy in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -674,7 +636,6 @@
           "skill": "advanced",
           "topic": "Rotational symmetry",
           "objective": "Apply Rotational symmetry in a new situation and justify the result.",
-          "draft": true,
           "difficulty": "advanced"
         },
         {
@@ -690,7 +651,6 @@
           "skill": "advanced",
           "topic": "Angles at a vertex",
           "objective": "Apply Angles at a vertex in a new situation and justify the result.",
-          "draft": true,
           "difficulty": "advanced"
         }
       ]
@@ -716,7 +676,6 @@
           "skill": "foundation",
           "topic": "tessellation",
           "objective": "Recognize the prerequisite concept tessellation.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -733,7 +692,6 @@
           "skill": "foundation",
           "topic": "translation",
           "objective": "Recognize the prerequisite concept translation.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -750,7 +708,6 @@
           "skill": "foundation",
           "topic": "rotation",
           "objective": "Recognize the prerequisite concept rotation.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -767,7 +724,6 @@
           "skill": "foundation",
           "topic": "reflection",
           "objective": "Recognize the prerequisite concept reflection.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -784,7 +740,6 @@
           "skill": "concept",
           "topic": "hue",
           "objective": "Distinguish hue from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -801,7 +756,6 @@
           "skill": "concept",
           "topic": "saturation",
           "objective": "Distinguish saturation from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -818,7 +772,6 @@
           "skill": "concept",
           "topic": "kerning",
           "objective": "Distinguish kerning from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -835,7 +788,6 @@
           "skill": "concept",
           "topic": "leading",
           "objective": "Distinguish leading from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -852,7 +804,6 @@
           "skill": "concept",
           "topic": "vanishing point",
           "objective": "Distinguish vanishing point from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -869,7 +820,6 @@
           "skill": "application",
           "topic": "hue",
           "objective": "Identify when to apply hue in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -886,7 +836,6 @@
           "skill": "application",
           "topic": "saturation",
           "objective": "Identify when to apply saturation in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -903,7 +852,6 @@
           "skill": "application",
           "topic": "kerning",
           "objective": "Identify when to apply kerning in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -920,7 +868,6 @@
           "skill": "application",
           "topic": "leading",
           "objective": "Identify when to apply leading in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -937,7 +884,6 @@
           "skill": "application",
           "topic": "vanishing point",
           "objective": "Identify when to apply vanishing point in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -954,7 +900,6 @@
           "skill": "scenario",
           "topic": "tessellation",
           "objective": "Identify when to apply tessellation in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -971,7 +916,6 @@
           "skill": "scenario",
           "topic": "translation",
           "objective": "Identify when to apply translation in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -988,7 +932,6 @@
           "skill": "scenario",
           "topic": "rotation",
           "objective": "Identify when to apply rotation in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1005,7 +948,6 @@
           "skill": "scenario",
           "topic": "reflection",
           "objective": "Identify when to apply reflection in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1021,7 +963,6 @@
           "skill": "advanced",
           "topic": "Type spacing",
           "objective": "Apply Type spacing in a new situation and justify the result.",
-          "draft": true,
           "difficulty": "advanced"
         },
         {
@@ -1037,7 +978,6 @@
           "skill": "advanced",
           "topic": "Baseline spacing",
           "objective": "Apply Baseline spacing in a new situation and justify the result.",
-          "draft": true,
           "difficulty": "advanced"
         }
       ]
@@ -1063,7 +1003,6 @@
           "skill": "foundation",
           "topic": "Negative space",
           "objective": "Recognize the prerequisite concept Negative space.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -1080,7 +1019,6 @@
           "skill": "foundation",
           "topic": "Alignment",
           "objective": "Recognize the prerequisite concept Alignment.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -1097,7 +1035,6 @@
           "skill": "foundation",
           "topic": "Contrast",
           "objective": "Recognize the prerequisite concept Contrast.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -1114,7 +1051,6 @@
           "skill": "foundation",
           "topic": "Proximity",
           "objective": "Recognize the prerequisite concept Proximity.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -1131,7 +1067,6 @@
           "skill": "concept",
           "topic": "Identity system",
           "objective": "Distinguish Identity system from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1148,7 +1083,6 @@
           "skill": "concept",
           "topic": "Modular grid",
           "objective": "Distinguish Modular grid from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1165,7 +1099,6 @@
           "skill": "concept",
           "topic": "Tessellation",
           "objective": "Distinguish Tessellation from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1182,7 +1115,6 @@
           "skill": "concept",
           "topic": "Typographic scale",
           "objective": "Distinguish Typographic scale from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1199,7 +1131,6 @@
           "skill": "concept",
           "topic": "Design rationale",
           "objective": "Distinguish Design rationale from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1216,7 +1147,6 @@
           "skill": "application",
           "topic": "Identity system",
           "objective": "Identify when to apply Identity system in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1233,7 +1163,6 @@
           "skill": "application",
           "topic": "Modular grid",
           "objective": "Identify when to apply Modular grid in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1250,7 +1179,6 @@
           "skill": "application",
           "topic": "Tessellation",
           "objective": "Identify when to apply Tessellation in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1267,7 +1195,6 @@
           "skill": "application",
           "topic": "Typographic scale",
           "objective": "Identify when to apply Typographic scale in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1284,7 +1211,6 @@
           "skill": "application",
           "topic": "Design rationale",
           "objective": "Identify when to apply Design rationale in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1301,7 +1227,6 @@
           "skill": "scenario",
           "topic": "Negative space",
           "objective": "Identify when to apply Negative space in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1318,7 +1243,6 @@
           "skill": "scenario",
           "topic": "Alignment",
           "objective": "Identify when to apply Alignment in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1335,7 +1259,6 @@
           "skill": "scenario",
           "topic": "Contrast",
           "objective": "Identify when to apply Contrast in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1352,7 +1275,6 @@
           "skill": "scenario",
           "topic": "Proximity",
           "objective": "Identify when to apply Proximity in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1368,7 +1290,6 @@
           "skill": "advanced",
           "topic": "Pattern repeats",
           "objective": "Apply Pattern repeats in a new situation and justify the result.",
-          "draft": true,
           "difficulty": "advanced"
         },
         {
@@ -1384,7 +1305,6 @@
           "skill": "advanced",
           "topic": "Board geometry",
           "objective": "Apply Board geometry in a new situation and justify the result.",
-          "draft": true,
           "difficulty": "advanced"
         }
       ]

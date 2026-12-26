@@ -22,7 +22,6 @@
           "skill": "foundation",
           "topic": "scalar",
           "objective": "Recognize the prerequisite concept scalar.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -39,7 +38,6 @@
           "skill": "foundation",
           "topic": "vector",
           "objective": "Recognize the prerequisite concept vector.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -56,7 +54,6 @@
           "skill": "foundation",
           "topic": "identity matrix",
           "objective": "Recognize the prerequisite concept identity matrix.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -73,7 +70,6 @@
           "skill": "foundation",
           "topic": "norm",
           "objective": "Recognize the prerequisite concept norm.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -90,7 +86,6 @@
           "skill": "concept",
           "topic": "dot product",
           "objective": "Distinguish dot product from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -107,7 +102,6 @@
           "skill": "concept",
           "topic": "mean",
           "objective": "Distinguish mean from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -124,7 +118,6 @@
           "skill": "concept",
           "topic": "variance",
           "objective": "Distinguish variance from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -141,7 +134,6 @@
           "skill": "concept",
           "topic": "matrix transpose",
           "objective": "Distinguish matrix transpose from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -158,7 +150,6 @@
           "skill": "concept",
           "topic": "gradient",
           "objective": "Distinguish gradient from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -175,7 +166,6 @@
           "skill": "application",
           "topic": "dot product",
           "objective": "Identify when to apply dot product in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -192,7 +182,6 @@
           "skill": "application",
           "topic": "mean",
           "objective": "Identify when to apply mean in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -209,7 +198,6 @@
           "skill": "application",
           "topic": "variance",
           "objective": "Identify when to apply variance in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -226,7 +214,6 @@
           "skill": "application",
           "topic": "matrix transpose",
           "objective": "Identify when to apply matrix transpose in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -243,7 +230,6 @@
           "skill": "application",
           "topic": "gradient",
           "objective": "Identify when to apply gradient in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -260,7 +246,6 @@
           "skill": "scenario",
           "topic": "scalar",
           "objective": "Identify when to apply scalar in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -277,7 +262,6 @@
           "skill": "scenario",
           "topic": "vector",
           "objective": "Identify when to apply vector in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -294,7 +278,6 @@
           "skill": "scenario",
           "topic": "identity matrix",
           "objective": "Identify when to apply identity matrix in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -311,7 +294,6 @@
           "skill": "scenario",
           "topic": "norm",
           "objective": "Identify when to apply norm in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -327,7 +309,6 @@
           "skill": "advanced",
           "topic": "Population variance",
           "objective": "Apply Population variance in a new situation and justify the result.",
-          "draft": true,
           "difficulty": "advanced"
         },
         {
@@ -343,7 +324,6 @@
           "skill": "advanced",
           "topic": "Dot product",
           "objective": "Apply Dot product in a new situation and justify the result.",
-          "draft": true,
           "difficulty": "advanced"
         }
       ]
@@ -369,7 +349,6 @@
           "skill": "foundation",
           "topic": "dot product",
           "objective": "Recognize the prerequisite concept dot product.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -386,7 +365,6 @@
           "skill": "foundation",
           "topic": "mean",
           "objective": "Recognize the prerequisite concept mean.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -403,7 +381,6 @@
           "skill": "foundation",
           "topic": "variance",
           "objective": "Recognize the prerequisite concept variance.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -420,7 +397,6 @@
           "skill": "foundation",
           "topic": "matrix transpose",
           "objective": "Recognize the prerequisite concept matrix transpose.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -437,7 +413,6 @@
           "skill": "concept",
           "topic": "decision tree",
           "objective": "Distinguish decision tree from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -454,7 +429,6 @@
           "skill": "concept",
           "topic": "random forest",
           "objective": "Distinguish random forest from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -471,7 +445,6 @@
           "skill": "concept",
           "topic": "k-nearest neighbors",
           "objective": "Distinguish k-nearest neighbors from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -488,7 +461,6 @@
           "skill": "concept",
           "topic": "k-means",
           "objective": "Distinguish k-means from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -505,7 +477,6 @@
           "skill": "concept",
           "topic": "logistic regression",
           "objective": "Distinguish logistic regression from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -522,7 +493,6 @@
           "skill": "application",
           "topic": "decision tree",
           "objective": "Identify when to apply decision tree in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -539,7 +509,6 @@
           "skill": "application",
           "topic": "random forest",
           "objective": "Identify when to apply random forest in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -556,7 +525,6 @@
           "skill": "application",
           "topic": "k-nearest neighbors",
           "objective": "Identify when to apply k-nearest neighbors in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -573,7 +541,6 @@
           "skill": "application",
           "topic": "k-means",
           "objective": "Identify when to apply k-means in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -590,7 +557,6 @@
           "skill": "application",
           "topic": "logistic regression",
           "objective": "Identify when to apply logistic regression in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -607,7 +573,6 @@
           "skill": "scenario",
           "topic": "dot product",
           "objective": "Identify when to apply dot product in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -624,7 +589,6 @@
           "skill": "scenario",
           "topic": "mean",
           "objective": "Identify when to apply mean in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -641,7 +605,6 @@
           "skill": "scenario",
           "topic": "variance",
           "objective": "Identify when to apply variance in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -658,7 +621,6 @@
           "skill": "scenario",
           "topic": "matrix transpose",
           "objective": "Identify when to apply matrix transpose in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -674,7 +636,6 @@
           "skill": "advanced",
           "topic": "Clustering",
           "objective": "Apply Clustering in a new situation and justify the result.",
-          "draft": true,
           "difficulty": "advanced"
         },
         {
@@ -690,7 +651,6 @@
           "skill": "advanced",
           "topic": "Nearest-neighbor voting",
           "objective": "Apply Nearest-neighbor voting in a new situation and justify the result.",
-          "draft": true,
           "difficulty": "advanced"
         }
       ]
@@ -716,7 +676,6 @@
           "skill": "foundation",
           "topic": "decision tree",
           "objective": "Recognize the prerequisite concept decision tree.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -733,7 +692,6 @@
           "skill": "foundation",
           "topic": "random forest",
           "objective": "Recognize the prerequisite concept random forest.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -750,7 +708,6 @@
           "skill": "foundation",
           "topic": "k-nearest neighbors",
           "objective": "Recognize the prerequisite concept k-nearest neighbors.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -767,7 +724,6 @@
           "skill": "foundation",
           "topic": "k-means",
           "objective": "Recognize the prerequisite concept k-means.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -784,7 +740,6 @@
           "skill": "concept",
           "topic": "model registry",
           "objective": "Distinguish model registry from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -801,7 +756,6 @@
           "skill": "concept",
           "topic": "data drift",
           "objective": "Distinguish data drift from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -818,7 +772,6 @@
           "skill": "concept",
           "topic": "feature store",
           "objective": "Distinguish feature store from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -835,7 +788,6 @@
           "skill": "concept",
           "topic": "shadow deployment",
           "objective": "Distinguish shadow deployment from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -852,7 +804,6 @@
           "skill": "concept",
           "topic": "training-serving skew",
           "objective": "Distinguish training-serving skew from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -869,7 +820,6 @@
           "skill": "application",
           "topic": "model registry",
           "objective": "Identify when to apply model registry in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -886,7 +836,6 @@
           "skill": "application",
           "topic": "data drift",
           "objective": "Identify when to apply data drift in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -903,7 +852,6 @@
           "skill": "application",
           "topic": "feature store",
           "objective": "Identify when to apply feature store in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -920,7 +868,6 @@
           "skill": "application",
           "topic": "shadow deployment",
           "objective": "Identify when to apply shadow deployment in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -937,7 +884,6 @@
           "skill": "application",
           "topic": "training-serving skew",
           "objective": "Identify when to apply training-serving skew in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -954,7 +900,6 @@
           "skill": "scenario",
           "topic": "decision tree",
           "objective": "Identify when to apply decision tree in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -971,7 +916,6 @@
           "skill": "scenario",
           "topic": "random forest",
           "objective": "Identify when to apply random forest in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -988,7 +932,6 @@
           "skill": "scenario",
           "topic": "k-nearest neighbors",
           "objective": "Identify when to apply k-nearest neighbors in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1005,7 +948,6 @@
           "skill": "scenario",
           "topic": "k-means",
           "objective": "Identify when to apply k-means in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1021,7 +963,6 @@
           "skill": "advanced",
           "topic": "Pipeline parity",
           "objective": "Apply Pipeline parity in a new situation and justify the result.",
-          "draft": true,
           "difficulty": "advanced"
         },
         {
@@ -1037,7 +978,6 @@
           "skill": "advanced",
           "topic": "Shadow evaluation",
           "objective": "Apply Shadow evaluation in a new situation and justify the result.",
-          "draft": true,
           "difficulty": "advanced"
         }
       ]
@@ -1063,7 +1003,6 @@
           "skill": "foundation",
           "topic": "model registry",
           "objective": "Recognize the prerequisite concept model registry.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -1080,7 +1019,6 @@
           "skill": "foundation",
           "topic": "data drift",
           "objective": "Recognize the prerequisite concept data drift.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -1097,7 +1035,6 @@
           "skill": "foundation",
           "topic": "feature store",
           "objective": "Recognize the prerequisite concept feature store.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -1114,7 +1051,6 @@
           "skill": "foundation",
           "topic": "shadow deployment",
           "objective": "Recognize the prerequisite concept shadow deployment.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -1131,7 +1067,6 @@
           "skill": "concept",
           "topic": "null hypothesis",
           "objective": "Distinguish null hypothesis from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1148,7 +1083,6 @@
           "skill": "concept",
           "topic": "confounder",
           "objective": "Distinguish confounder from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1165,7 +1099,6 @@
           "skill": "concept",
           "topic": "replication",
           "objective": "Distinguish replication from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1182,7 +1115,6 @@
           "skill": "concept",
           "topic": "citation",
           "objective": "Distinguish citation from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1199,7 +1131,6 @@
           "skill": "concept",
           "topic": "abstract",
           "objective": "Distinguish abstract from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1216,7 +1147,6 @@
           "skill": "application",
           "topic": "null hypothesis",
           "objective": "Identify when to apply null hypothesis in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1233,7 +1163,6 @@
           "skill": "application",
           "topic": "confounder",
           "objective": "Identify when to apply confounder in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1250,7 +1179,6 @@
           "skill": "application",
           "topic": "replication",
           "objective": "Identify when to apply replication in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1267,7 +1195,6 @@
           "skill": "application",
           "topic": "citation",
           "objective": "Identify when to apply citation in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1284,7 +1211,6 @@
           "skill": "application",
           "topic": "abstract",
           "objective": "Identify when to apply abstract in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1301,7 +1227,6 @@
           "skill": "scenario",
           "topic": "model registry",
           "objective": "Identify when to apply model registry in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1318,7 +1243,6 @@
           "skill": "scenario",
           "topic": "data drift",
           "objective": "Identify when to apply data drift in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1335,7 +1259,6 @@
           "skill": "scenario",
           "topic": "feature store",
           "objective": "Identify when to apply feature store in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1352,7 +1275,6 @@
           "skill": "scenario",
           "topic": "shadow deployment",
           "objective": "Identify when to apply shadow deployment in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1368,7 +1290,6 @@
           "skill": "advanced",
           "topic": "Research design",
           "objective": "Apply Research design in a new situation and justify the result.",
-          "draft": true,
           "difficulty": "advanced"
         },
         {
@@ -1384,7 +1305,6 @@
           "skill": "advanced",
           "topic": "Significance decisions",
           "objective": "Apply Significance decisions in a new situation and justify the result.",
-          "draft": true,
           "difficulty": "advanced"
         }
       ]
@@ -1410,7 +1330,6 @@
           "skill": "foundation",
           "topic": "Retrieval recall",
           "objective": "Recognize the prerequisite concept Retrieval recall.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -1427,7 +1346,6 @@
           "skill": "foundation",
           "topic": "Retrieval precision",
           "objective": "Recognize the prerequisite concept Retrieval precision.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -1444,7 +1362,6 @@
           "skill": "foundation",
           "topic": "Latency budget",
           "objective": "Recognize the prerequisite concept Latency budget.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -1461,7 +1378,6 @@
           "skill": "foundation",
           "topic": "Reference answer",
           "objective": "Recognize the prerequisite concept Reference answer.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -1478,7 +1394,6 @@
           "skill": "concept",
           "topic": "Lexical retrieval",
           "objective": "Distinguish Lexical retrieval from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1495,7 +1410,6 @@
           "skill": "concept",
           "topic": "Reranking",
           "objective": "Distinguish Reranking from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1512,7 +1426,6 @@
           "skill": "concept",
           "topic": "Groundedness check",
           "objective": "Distinguish Groundedness check from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1529,7 +1442,6 @@
           "skill": "concept",
           "topic": "Abstention",
           "objective": "Distinguish Abstention from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1546,7 +1458,6 @@
           "skill": "concept",
           "topic": "Human escalation",
           "objective": "Distinguish Human escalation from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1563,7 +1474,6 @@
           "skill": "application",
           "topic": "Lexical retrieval",
           "objective": "Identify when to apply Lexical retrieval in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1580,7 +1490,6 @@
           "skill": "application",
           "topic": "Reranking",
           "objective": "Identify when to apply Reranking in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1597,7 +1506,6 @@
           "skill": "application",
           "topic": "Groundedness check",
           "objective": "Identify when to apply Groundedness check in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1614,7 +1522,6 @@
           "skill": "application",
           "topic": "Abstention",
           "objective": "Identify when to apply Abstention in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1631,7 +1538,6 @@
           "skill": "application",
           "topic": "Human escalation",
           "objective": "Identify when to apply Human escalation in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1648,7 +1554,6 @@
           "skill": "scenario",
           "topic": "Retrieval recall",
           "objective": "Identify when to apply Retrieval recall in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1665,7 +1570,6 @@
           "skill": "scenario",
           "topic": "Retrieval precision",
           "objective": "Identify when to apply Retrieval precision in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1682,7 +1586,6 @@
           "skill": "scenario",
           "topic": "Latency budget",
           "objective": "Identify when to apply Latency budget in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1699,7 +1602,6 @@
           "skill": "scenario",
           "topic": "Reference answer",
           "objective": "Identify when to apply Reference answer in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1715,7 +1617,6 @@
           "skill": "advanced",
           "topic": "End-to-end answer accuracy",
           "objective": "Apply End-to-end answer accuracy in a new situation and justify the result.",
-          "draft": true,
           "difficulty": "advanced"
         },
         {
@@ -1731,7 +1632,6 @@
           "skill": "advanced",
           "topic": "Evaluation cost",
           "objective": "Apply Evaluation cost in a new situation and justify the result.",
-          "draft": true,
           "difficulty": "advanced"
         }
       ]

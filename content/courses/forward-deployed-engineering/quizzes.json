@@ -22,7 +22,6 @@
           "skill": "foundation",
           "topic": "Browser",
           "objective": "Recognize the prerequisite concept Browser.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -39,7 +38,6 @@
           "skill": "foundation",
           "topic": "Web server",
           "objective": "Recognize the prerequisite concept Web server.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -56,7 +54,6 @@
           "skill": "foundation",
           "topic": "Repository",
           "objective": "Recognize the prerequisite concept Repository.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -73,7 +70,6 @@
           "skill": "foundation",
           "topic": "Commit",
           "objective": "Recognize the prerequisite concept Commit.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -90,7 +86,6 @@
           "skill": "concept",
           "topic": "Problem statement",
           "objective": "Distinguish Problem statement from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -107,7 +102,6 @@
           "skill": "concept",
           "topic": "Success metric",
           "objective": "Distinguish Success metric from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -124,7 +118,6 @@
           "skill": "concept",
           "topic": "Feature branch",
           "objective": "Distinguish Feature branch from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -141,7 +134,6 @@
           "skill": "concept",
           "topic": "Pull request",
           "objective": "Distinguish Pull request from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -158,7 +150,6 @@
           "skill": "concept",
           "topic": "Deployment",
           "objective": "Distinguish Deployment from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -175,7 +166,6 @@
           "skill": "application",
           "topic": "Problem statement",
           "objective": "Identify when to apply Problem statement in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -192,7 +182,6 @@
           "skill": "application",
           "topic": "Success metric",
           "objective": "Identify when to apply Success metric in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -209,7 +198,6 @@
           "skill": "application",
           "topic": "Feature branch",
           "objective": "Identify when to apply Feature branch in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -226,7 +214,6 @@
           "skill": "application",
           "topic": "Pull request",
           "objective": "Identify when to apply Pull request in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -243,7 +230,6 @@
           "skill": "application",
           "topic": "Deployment",
           "objective": "Identify when to apply Deployment in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -260,7 +246,6 @@
           "skill": "scenario",
           "topic": "Browser",
           "objective": "Identify when to apply Browser in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -277,7 +262,6 @@
           "skill": "scenario",
           "topic": "Web server",
           "objective": "Identify when to apply Web server in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -294,7 +278,6 @@
           "skill": "scenario",
           "topic": "Repository",
           "objective": "Identify when to apply Repository in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -311,7 +294,6 @@
           "skill": "scenario",
           "topic": "Commit",
           "objective": "Identify when to apply Commit in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -327,7 +309,6 @@
           "skill": "advanced",
           "topic": "Measuring time saved",
           "objective": "Apply Measuring time saved in a new situation and justify the result.",
-          "draft": true,
           "difficulty": "advanced"
         },
         {
@@ -343,7 +324,6 @@
           "skill": "advanced",
           "topic": "Responsible use of a coding assistant",
           "objective": "Apply Responsible use of a coding assistant in a new situation and justify the result.",
-          "draft": true,
           "difficulty": "advanced"
         }
       ]
@@ -369,7 +349,6 @@
           "skill": "foundation",
           "topic": "HTML",
           "objective": "Recognize the prerequisite concept HTML.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -386,7 +365,6 @@
           "skill": "foundation",
           "topic": "CSS",
           "objective": "Recognize the prerequisite concept CSS.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -403,7 +381,6 @@
           "skill": "foundation",
           "topic": "JavaScript",
           "objective": "Recognize the prerequisite concept JavaScript.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -420,7 +397,6 @@
           "skill": "foundation",
           "topic": "Alternative text",
           "objective": "Recognize the prerequisite concept Alternative text.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -437,7 +413,6 @@
           "skill": "concept",
           "topic": "Semantic HTML",
           "objective": "Distinguish Semantic HTML from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -454,7 +429,6 @@
           "skill": "concept",
           "topic": "Flexbox",
           "objective": "Distinguish Flexbox from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -471,7 +445,6 @@
           "skill": "concept",
           "topic": "CSS Grid",
           "objective": "Distinguish CSS Grid from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -488,7 +461,6 @@
           "skill": "concept",
           "topic": "Design token",
           "objective": "Distinguish Design token from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -505,7 +477,6 @@
           "skill": "concept",
           "topic": "Acceptance criterion",
           "objective": "Distinguish Acceptance criterion from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -522,7 +493,6 @@
           "skill": "application",
           "topic": "Semantic HTML",
           "objective": "Identify when to apply Semantic HTML in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -539,7 +509,6 @@
           "skill": "application",
           "topic": "Flexbox",
           "objective": "Identify when to apply Flexbox in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -556,7 +525,6 @@
           "skill": "application",
           "topic": "CSS Grid",
           "objective": "Identify when to apply CSS Grid in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -573,7 +541,6 @@
           "skill": "application",
           "topic": "Design token",
           "objective": "Identify when to apply Design token in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -590,7 +557,6 @@
           "skill": "application",
           "topic": "Acceptance criterion",
           "objective": "Identify when to apply Acceptance criterion in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -607,7 +573,6 @@
           "skill": "scenario",
           "topic": "HTML",
           "objective": "Identify when to apply HTML in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -624,7 +589,6 @@
           "skill": "scenario",
           "topic": "CSS",
           "objective": "Identify when to apply CSS in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -641,7 +605,6 @@
           "skill": "scenario",
           "topic": "JavaScript",
           "objective": "Identify when to apply JavaScript in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -658,7 +621,6 @@
           "skill": "scenario",
           "topic": "Alternative text",
           "objective": "Identify when to apply Alternative text in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -674,7 +636,6 @@
           "skill": "advanced",
           "topic": "Accessible interaction",
           "objective": "Apply Accessible interaction in a new situation and justify the result.",
-          "draft": true,
           "difficulty": "advanced"
         },
         {
@@ -690,7 +651,6 @@
           "skill": "advanced",
           "topic": "CSS box sizing",
           "objective": "Apply CSS box sizing in a new situation and justify the result.",
-          "draft": true,
           "difficulty": "advanced"
         }
       ]
@@ -716,7 +676,6 @@
           "skill": "foundation",
           "topic": "boolean",
           "objective": "Recognize the prerequisite concept boolean.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -733,7 +692,6 @@
           "skill": "foundation",
           "topic": "string",
           "objective": "Recognize the prerequisite concept string.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -750,7 +708,6 @@
           "skill": "foundation",
           "topic": "number",
           "objective": "Recognize the prerequisite concept number.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -767,7 +724,6 @@
           "skill": "foundation",
           "topic": "undefined",
           "objective": "Recognize the prerequisite concept undefined.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -784,7 +740,6 @@
           "skill": "concept",
           "topic": "strict equality",
           "objective": "Distinguish strict equality from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -801,7 +756,6 @@
           "skill": "concept",
           "topic": "ternary",
           "objective": "Distinguish ternary from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -818,7 +772,6 @@
           "skill": "concept",
           "topic": "break",
           "objective": "Distinguish break from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -835,7 +788,6 @@
           "skill": "concept",
           "topic": "continue",
           "objective": "Distinguish continue from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -852,7 +804,6 @@
           "skill": "concept",
           "topic": "const",
           "objective": "Distinguish const from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -869,7 +820,6 @@
           "skill": "application",
           "topic": "strict equality",
           "objective": "Identify when to apply strict equality in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -886,7 +836,6 @@
           "skill": "application",
           "topic": "ternary",
           "objective": "Identify when to apply ternary in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -903,7 +852,6 @@
           "skill": "application",
           "topic": "break",
           "objective": "Identify when to apply break in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -920,7 +868,6 @@
           "skill": "application",
           "topic": "continue",
           "objective": "Identify when to apply continue in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -937,7 +884,6 @@
           "skill": "application",
           "topic": "const",
           "objective": "Identify when to apply const in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -954,7 +900,6 @@
           "skill": "scenario",
           "topic": "boolean",
           "objective": "Identify when to apply boolean in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -971,7 +916,6 @@
           "skill": "scenario",
           "topic": "string",
           "objective": "Identify when to apply string in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -988,7 +932,6 @@
           "skill": "scenario",
           "topic": "number",
           "objective": "Identify when to apply number in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1005,7 +948,6 @@
           "skill": "scenario",
           "topic": "undefined",
           "objective": "Identify when to apply undefined in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1021,7 +963,6 @@
           "skill": "advanced",
           "topic": "Control flow",
           "objective": "Apply Control flow in a new situation and justify the result.",
-          "draft": true,
           "difficulty": "advanced"
         },
         {
@@ -1037,7 +978,6 @@
           "skill": "advanced",
           "topic": "Array filtering",
           "objective": "Apply Array filtering in a new situation and justify the result.",
-          "draft": true,
           "difficulty": "advanced"
         }
       ]
@@ -1063,7 +1003,6 @@
           "skill": "foundation",
           "topic": "Union type",
           "objective": "Recognize the prerequisite concept Union type.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -1080,7 +1019,6 @@
           "skill": "foundation",
           "topic": "Tuple",
           "objective": "Recognize the prerequisite concept Tuple.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -1097,7 +1035,6 @@
           "skill": "foundation",
           "topic": "Generic type parameter",
           "objective": "Recognize the prerequisite concept Generic type parameter.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -1114,7 +1051,6 @@
           "skill": "foundation",
           "topic": "Prop",
           "objective": "Recognize the prerequisite concept Prop.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -1131,7 +1067,6 @@
           "skill": "concept",
           "topic": "Type narrowing",
           "objective": "Distinguish Type narrowing from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1148,7 +1083,6 @@
           "skill": "concept",
           "topic": "Runtime validation",
           "objective": "Distinguish Runtime validation from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1165,7 +1099,6 @@
           "skill": "concept",
           "topic": "Controlled input",
           "objective": "Distinguish Controlled input from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1182,7 +1115,6 @@
           "skill": "concept",
           "topic": "Lifting state",
           "objective": "Distinguish Lifting state from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1199,7 +1131,6 @@
           "skill": "concept",
           "topic": "Empty state",
           "objective": "Distinguish Empty state from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1216,7 +1147,6 @@
           "skill": "application",
           "topic": "Type narrowing",
           "objective": "Identify when to apply Type narrowing in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1233,7 +1163,6 @@
           "skill": "application",
           "topic": "Runtime validation",
           "objective": "Identify when to apply Runtime validation in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1250,7 +1179,6 @@
           "skill": "application",
           "topic": "Controlled input",
           "objective": "Identify when to apply Controlled input in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1267,7 +1195,6 @@
           "skill": "application",
           "topic": "Lifting state",
           "objective": "Identify when to apply Lifting state in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1284,7 +1211,6 @@
           "skill": "application",
           "topic": "Empty state",
           "objective": "Identify when to apply Empty state in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1301,7 +1227,6 @@
           "skill": "scenario",
           "topic": "Union type",
           "objective": "Identify when to apply Union type in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1318,7 +1243,6 @@
           "skill": "scenario",
           "topic": "Tuple",
           "objective": "Identify when to apply Tuple in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1335,7 +1259,6 @@
           "skill": "scenario",
           "topic": "Generic type parameter",
           "objective": "Identify when to apply Generic type parameter in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1352,7 +1275,6 @@
           "skill": "scenario",
           "topic": "Prop",
           "objective": "Identify when to apply Prop in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1368,7 +1290,6 @@
           "skill": "advanced",
           "topic": "Stale response handling",
           "objective": "Apply Stale response handling in a new situation and justify the result.",
-          "draft": true,
           "difficulty": "advanced"
         },
         {
@@ -1384,7 +1305,6 @@
           "skill": "advanced",
           "topic": "Array transformations",
           "objective": "Apply Array transformations in a new situation and justify the result.",
-          "draft": true,
           "difficulty": "advanced"
         }
       ]
@@ -1410,7 +1330,6 @@
           "skill": "foundation",
           "topic": "strict equality",
           "objective": "Recognize the prerequisite concept strict equality.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -1427,7 +1346,6 @@
           "skill": "foundation",
           "topic": "ternary",
           "objective": "Recognize the prerequisite concept ternary.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -1444,7 +1362,6 @@
           "skill": "foundation",
           "topic": "break",
           "objective": "Recognize the prerequisite concept break.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -1461,7 +1378,6 @@
           "skill": "foundation",
           "topic": "continue",
           "objective": "Recognize the prerequisite concept continue.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -1478,7 +1394,6 @@
           "skill": "concept",
           "topic": "prototype",
           "objective": "Distinguish prototype from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1495,7 +1410,6 @@
           "skill": "concept",
           "topic": "acceptance test",
           "objective": "Distinguish acceptance test from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1512,7 +1426,6 @@
           "skill": "concept",
           "topic": "code review",
           "objective": "Distinguish code review from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1529,7 +1442,6 @@
           "skill": "concept",
           "topic": "refactor",
           "objective": "Distinguish refactor from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1546,7 +1458,6 @@
           "skill": "concept",
           "topic": "version control",
           "objective": "Distinguish version control from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1563,7 +1474,6 @@
           "skill": "application",
           "topic": "prototype",
           "objective": "Identify when to apply prototype in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1580,7 +1490,6 @@
           "skill": "application",
           "topic": "acceptance test",
           "objective": "Identify when to apply acceptance test in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1597,7 +1506,6 @@
           "skill": "application",
           "topic": "code review",
           "objective": "Identify when to apply code review in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1614,7 +1522,6 @@
           "skill": "application",
           "topic": "refactor",
           "objective": "Identify when to apply refactor in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1631,7 +1538,6 @@
           "skill": "application",
           "topic": "version control",
           "objective": "Identify when to apply version control in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1648,7 +1554,6 @@
           "skill": "scenario",
           "topic": "strict equality",
           "objective": "Identify when to apply strict equality in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1665,7 +1570,6 @@
           "skill": "scenario",
           "topic": "ternary",
           "objective": "Identify when to apply ternary in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1682,7 +1586,6 @@
           "skill": "scenario",
           "topic": "break",
           "objective": "Identify when to apply break in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1699,7 +1602,6 @@
           "skill": "scenario",
           "topic": "continue",
           "objective": "Identify when to apply continue in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1715,7 +1617,6 @@
           "skill": "advanced",
           "topic": "Behavioral equivalence",
           "objective": "Apply Behavioral equivalence in a new situation and justify the result.",
-          "draft": true,
           "difficulty": "advanced"
         },
         {
@@ -1731,7 +1632,6 @@
           "skill": "advanced",
           "topic": "Boundary testing",
           "objective": "Apply Boundary testing in a new situation and justify the result.",
-          "draft": true,
           "difficulty": "advanced"
         }
       ]
@@ -1757,7 +1657,6 @@
           "skill": "foundation",
           "topic": "Authentication",
           "objective": "Recognize the prerequisite concept Authentication.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -1774,7 +1673,6 @@
           "skill": "foundation",
           "topic": "Authorization",
           "objective": "Recognize the prerequisite concept Authorization.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -1791,7 +1689,6 @@
           "skill": "foundation",
           "topic": "Session",
           "objective": "Recognize the prerequisite concept Session.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -1808,7 +1705,6 @@
           "skill": "foundation",
           "topic": "Callback URL",
           "objective": "Recognize the prerequisite concept Callback URL.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -1825,7 +1721,6 @@
           "skill": "concept",
           "topic": "Server Component",
           "objective": "Distinguish Server Component from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1842,7 +1737,6 @@
           "skill": "concept",
           "topic": "Client Component",
           "objective": "Distinguish Client Component from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1859,7 +1753,6 @@
           "skill": "concept",
           "topic": "Route Handler",
           "objective": "Distinguish Route Handler from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1876,7 +1769,6 @@
           "skill": "concept",
           "topic": "Shared layout",
           "objective": "Distinguish Shared layout from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1893,7 +1785,6 @@
           "skill": "concept",
           "topic": "Error boundary",
           "objective": "Distinguish Error boundary from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1910,7 +1801,6 @@
           "skill": "application",
           "topic": "Server Component",
           "objective": "Identify when to apply Server Component in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1927,7 +1817,6 @@
           "skill": "application",
           "topic": "Client Component",
           "objective": "Identify when to apply Client Component in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1944,7 +1833,6 @@
           "skill": "application",
           "topic": "Route Handler",
           "objective": "Identify when to apply Route Handler in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1961,7 +1849,6 @@
           "skill": "application",
           "topic": "Shared layout",
           "objective": "Identify when to apply Shared layout in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1978,7 +1865,6 @@
           "skill": "application",
           "topic": "Error boundary",
           "objective": "Identify when to apply Error boundary in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1995,7 +1881,6 @@
           "skill": "scenario",
           "topic": "Authentication",
           "objective": "Identify when to apply Authentication in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -2012,7 +1897,6 @@
           "skill": "scenario",
           "topic": "Authorization",
           "objective": "Identify when to apply Authorization in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -2029,7 +1913,6 @@
           "skill": "scenario",
           "topic": "Session",
           "objective": "Identify when to apply Session in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -2046,7 +1929,6 @@
           "skill": "scenario",
           "topic": "Callback URL",
           "objective": "Identify when to apply Callback URL in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -2062,7 +1944,6 @@
           "skill": "advanced",
           "topic": "Record ownership",
           "objective": "Apply Record ownership in a new situation and justify the result.",
-          "draft": true,
           "difficulty": "advanced"
         },
         {
@@ -2078,7 +1959,6 @@
           "skill": "advanced",
           "topic": "Private rendering and caching",
           "objective": "Apply Private rendering and caching in a new situation and justify the result.",
-          "draft": true,
           "difficulty": "advanced"
         }
       ]
@@ -2104,7 +1984,6 @@
           "skill": "foundation",
           "topic": "List",
           "objective": "Recognize the prerequisite concept List.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -2121,7 +2000,6 @@
           "skill": "foundation",
           "topic": "Tuple",
           "objective": "Recognize the prerequisite concept Tuple.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -2138,7 +2016,6 @@
           "skill": "foundation",
           "topic": "Dictionary",
           "objective": "Recognize the prerequisite concept Dictionary.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -2155,7 +2032,6 @@
           "skill": "foundation",
           "topic": "Set",
           "objective": "Recognize the prerequisite concept Set.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -2172,7 +2048,6 @@
           "skill": "concept",
           "topic": "Virtual environment",
           "objective": "Distinguish Virtual environment from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -2189,7 +2064,6 @@
           "skill": "concept",
           "topic": "Pydantic model",
           "objective": "Distinguish Pydantic model from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -2206,7 +2080,6 @@
           "skill": "concept",
           "topic": "Path parameter",
           "objective": "Distinguish Path parameter from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -2223,7 +2096,6 @@
           "skill": "concept",
           "topic": "Query parameter",
           "objective": "Distinguish Query parameter from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -2240,7 +2112,6 @@
           "skill": "concept",
           "topic": "TestClient",
           "objective": "Distinguish TestClient from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -2257,7 +2128,6 @@
           "skill": "application",
           "topic": "Virtual environment",
           "objective": "Identify when to apply Virtual environment in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -2274,7 +2144,6 @@
           "skill": "application",
           "topic": "Pydantic model",
           "objective": "Identify when to apply Pydantic model in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -2291,7 +2160,6 @@
           "skill": "application",
           "topic": "Path parameter",
           "objective": "Identify when to apply Path parameter in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -2308,7 +2176,6 @@
           "skill": "application",
           "topic": "Query parameter",
           "objective": "Identify when to apply Query parameter in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -2325,7 +2192,6 @@
           "skill": "application",
           "topic": "TestClient",
           "objective": "Identify when to apply TestClient in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -2342,7 +2208,6 @@
           "skill": "scenario",
           "topic": "List",
           "objective": "Identify when to apply List in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -2359,7 +2224,6 @@
           "skill": "scenario",
           "topic": "Tuple",
           "objective": "Identify when to apply Tuple in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -2376,7 +2240,6 @@
           "skill": "scenario",
           "topic": "Dictionary",
           "objective": "Identify when to apply Dictionary in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -2393,7 +2256,6 @@
           "skill": "scenario",
           "topic": "Set",
           "objective": "Identify when to apply Set in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -2409,7 +2271,6 @@
           "skill": "advanced",
           "topic": "Boundary testing",
           "objective": "Apply Boundary testing in a new situation and justify the result.",
-          "draft": true,
           "difficulty": "advanced"
         },
         {
@@ -2425,7 +2286,6 @@
           "skill": "advanced",
           "topic": "Python comprehensions",
           "objective": "Apply Python comprehensions in a new situation and justify the result.",
-          "draft": true,
           "difficulty": "advanced"
         }
       ]
@@ -2451,7 +2311,6 @@
           "skill": "foundation",
           "topic": "prototype",
           "objective": "Recognize the prerequisite concept prototype.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -2468,7 +2327,6 @@
           "skill": "foundation",
           "topic": "acceptance test",
           "objective": "Recognize the prerequisite concept acceptance test.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -2485,7 +2343,6 @@
           "skill": "foundation",
           "topic": "code review",
           "objective": "Recognize the prerequisite concept code review.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -2502,7 +2359,6 @@
           "skill": "foundation",
           "topic": "refactor",
           "objective": "Recognize the prerequisite concept refactor.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -2519,7 +2375,6 @@
           "skill": "concept",
           "topic": "primary key",
           "objective": "Distinguish primary key from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -2536,7 +2391,6 @@
           "skill": "concept",
           "topic": "foreign key",
           "objective": "Distinguish foreign key from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -2553,7 +2407,6 @@
           "skill": "concept",
           "topic": "transaction",
           "objective": "Distinguish transaction from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -2570,7 +2423,6 @@
           "skill": "concept",
           "topic": "index",
           "objective": "Distinguish index from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -2587,7 +2439,6 @@
           "skill": "concept",
           "topic": "view",
           "objective": "Distinguish view from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -2604,7 +2455,6 @@
           "skill": "application",
           "topic": "primary key",
           "objective": "Identify when to apply primary key in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -2621,7 +2471,6 @@
           "skill": "application",
           "topic": "foreign key",
           "objective": "Identify when to apply foreign key in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -2638,7 +2487,6 @@
           "skill": "application",
           "topic": "transaction",
           "objective": "Identify when to apply transaction in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -2655,7 +2503,6 @@
           "skill": "application",
           "topic": "index",
           "objective": "Identify when to apply index in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -2672,7 +2519,6 @@
           "skill": "application",
           "topic": "view",
           "objective": "Identify when to apply view in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -2689,7 +2535,6 @@
           "skill": "scenario",
           "topic": "prototype",
           "objective": "Identify when to apply prototype in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -2706,7 +2551,6 @@
           "skill": "scenario",
           "topic": "acceptance test",
           "objective": "Identify when to apply acceptance test in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -2723,7 +2567,6 @@
           "skill": "scenario",
           "topic": "code review",
           "objective": "Identify when to apply code review in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -2740,7 +2583,6 @@
           "skill": "scenario",
           "topic": "refactor",
           "objective": "Identify when to apply refactor in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -2756,7 +2598,6 @@
           "skill": "advanced",
           "topic": "Referential integrity",
           "objective": "Apply Referential integrity in a new situation and justify the result.",
-          "draft": true,
           "difficulty": "advanced"
         },
         {
@@ -2772,7 +2613,6 @@
           "skill": "advanced",
           "topic": "Transaction rollback",
           "objective": "Apply Transaction rollback in a new situation and justify the result.",
-          "draft": true,
           "difficulty": "advanced"
         }
       ]
@@ -2798,7 +2638,6 @@
           "skill": "foundation",
           "topic": "Token budget",
           "objective": "Recognize the prerequisite concept Token budget.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -2815,7 +2654,6 @@
           "skill": "foundation",
           "topic": "Webhook",
           "objective": "Recognize the prerequisite concept Webhook.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -2832,7 +2670,6 @@
           "skill": "foundation",
           "topic": "Queue",
           "objective": "Recognize the prerequisite concept Queue.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -2849,7 +2686,6 @@
           "skill": "foundation",
           "topic": "Latency",
           "objective": "Recognize the prerequisite concept Latency.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -2866,7 +2702,6 @@
           "skill": "concept",
           "topic": "Output schema",
           "objective": "Distinguish Output schema from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -2883,7 +2718,6 @@
           "skill": "concept",
           "topic": "Embedding",
           "objective": "Distinguish Embedding from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -2900,7 +2734,6 @@
           "skill": "concept",
           "topic": "Retrieval grounding",
           "objective": "Distinguish Retrieval grounding from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -2917,7 +2750,6 @@
           "skill": "concept",
           "topic": "Evaluation set",
           "objective": "Distinguish Evaluation set from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -2934,7 +2766,6 @@
           "skill": "concept",
           "topic": "Idempotency key",
           "objective": "Distinguish Idempotency key from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -2951,7 +2782,6 @@
           "skill": "application",
           "topic": "Output schema",
           "objective": "Identify when to apply Output schema in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -2968,7 +2798,6 @@
           "skill": "application",
           "topic": "Embedding",
           "objective": "Identify when to apply Embedding in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -2985,7 +2814,6 @@
           "skill": "application",
           "topic": "Retrieval grounding",
           "objective": "Identify when to apply Retrieval grounding in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -3002,7 +2830,6 @@
           "skill": "application",
           "topic": "Evaluation set",
           "objective": "Identify when to apply Evaluation set in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -3019,7 +2846,6 @@
           "skill": "application",
           "topic": "Idempotency key",
           "objective": "Identify when to apply Idempotency key in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -3036,7 +2862,6 @@
           "skill": "scenario",
           "topic": "Token budget",
           "objective": "Identify when to apply Token budget in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -3053,7 +2878,6 @@
           "skill": "scenario",
           "topic": "Webhook",
           "objective": "Identify when to apply Webhook in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -3070,7 +2894,6 @@
           "skill": "scenario",
           "topic": "Queue",
           "objective": "Identify when to apply Queue in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -3087,7 +2910,6 @@
           "skill": "scenario",
           "topic": "Latency",
           "objective": "Identify when to apply Latency in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -3103,7 +2925,6 @@
           "skill": "advanced",
           "topic": "Cost-constrained model selection",
           "objective": "Apply Cost-constrained model selection in a new situation and justify the result.",
-          "draft": true,
           "difficulty": "advanced"
         },
         {
@@ -3119,7 +2940,6 @@
           "skill": "advanced",
           "topic": "Token allocation",
           "objective": "Apply Token allocation in a new situation and justify the result.",
-          "draft": true,
           "difficulty": "advanced"
         }
       ]
@@ -3145,7 +2965,6 @@
           "skill": "foundation",
           "topic": "Stakeholder",
           "objective": "Recognize the prerequisite concept Stakeholder.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -3162,7 +2981,6 @@
           "skill": "foundation",
           "topic": "Baseline",
           "objective": "Recognize the prerequisite concept Baseline.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -3179,7 +2997,6 @@
           "skill": "foundation",
           "topic": "Acceptance criterion",
           "objective": "Recognize the prerequisite concept Acceptance criterion.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -3196,7 +3013,6 @@
           "skill": "foundation",
           "topic": "Prototype",
           "objective": "Recognize the prerequisite concept Prototype.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -3213,7 +3029,6 @@
           "skill": "concept",
           "topic": "Process map",
           "objective": "Distinguish Process map from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -3230,7 +3045,6 @@
           "skill": "concept",
           "topic": "Bottleneck",
           "objective": "Distinguish Bottleneck from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -3247,7 +3061,6 @@
           "skill": "concept",
           "topic": "Functional requirement",
           "objective": "Distinguish Functional requirement from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -3264,7 +3077,6 @@
           "skill": "concept",
           "topic": "Non-functional requirement",
           "objective": "Distinguish Non-functional requirement from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -3281,7 +3093,6 @@
           "skill": "concept",
           "topic": "Minimum viable product",
           "objective": "Distinguish Minimum viable product from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -3298,7 +3109,6 @@
           "skill": "application",
           "topic": "Process map",
           "objective": "Identify when to apply Process map in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -3315,7 +3125,6 @@
           "skill": "application",
           "topic": "Bottleneck",
           "objective": "Identify when to apply Bottleneck in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -3332,7 +3141,6 @@
           "skill": "application",
           "topic": "Functional requirement",
           "objective": "Identify when to apply Functional requirement in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -3349,7 +3157,6 @@
           "skill": "application",
           "topic": "Non-functional requirement",
           "objective": "Identify when to apply Non-functional requirement in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -3366,7 +3173,6 @@
           "skill": "application",
           "topic": "Minimum viable product",
           "objective": "Identify when to apply Minimum viable product in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -3383,7 +3189,6 @@
           "skill": "scenario",
           "topic": "Stakeholder",
           "objective": "Identify when to apply Stakeholder in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -3400,7 +3205,6 @@
           "skill": "scenario",
           "topic": "Baseline",
           "objective": "Identify when to apply Baseline in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -3417,7 +3221,6 @@
           "skill": "scenario",
           "topic": "Acceptance criterion",
           "objective": "Identify when to apply Acceptance criterion in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -3434,7 +3237,6 @@
           "skill": "scenario",
           "topic": "Prototype",
           "objective": "Identify when to apply Prototype in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -3450,7 +3252,6 @@
           "skill": "advanced",
           "topic": "Measurable success criteria",
           "objective": "Apply Measurable success criteria in a new situation and justify the result.",
-          "draft": true,
           "difficulty": "advanced"
         },
         {
@@ -3466,7 +3267,6 @@
           "skill": "advanced",
           "topic": "Process capacity",
           "objective": "Apply Process capacity in a new situation and justify the result.",
-          "draft": true,
           "difficulty": "advanced"
         }
       ]
@@ -3492,7 +3292,6 @@
           "skill": "foundation",
           "topic": "primary key",
           "objective": "Recognize the prerequisite concept primary key.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -3509,7 +3308,6 @@
           "skill": "foundation",
           "topic": "foreign key",
           "objective": "Recognize the prerequisite concept foreign key.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -3526,7 +3324,6 @@
           "skill": "foundation",
           "topic": "transaction",
           "objective": "Recognize the prerequisite concept transaction.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -3543,7 +3340,6 @@
           "skill": "foundation",
           "topic": "index",
           "objective": "Recognize the prerequisite concept index.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -3560,7 +3356,6 @@
           "skill": "concept",
           "topic": "discovery",
           "objective": "Distinguish discovery from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -3577,7 +3372,6 @@
           "skill": "concept",
           "topic": "milestone",
           "objective": "Distinguish milestone from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -3594,7 +3388,6 @@
           "skill": "concept",
           "topic": "deployment",
           "objective": "Distinguish deployment from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -3611,7 +3404,6 @@
           "skill": "concept",
           "topic": "runbook",
           "objective": "Distinguish runbook from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -3628,7 +3420,6 @@
           "skill": "concept",
           "topic": "retrospective",
           "objective": "Distinguish retrospective from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -3645,7 +3436,6 @@
           "skill": "application",
           "topic": "discovery",
           "objective": "Identify when to apply discovery in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -3662,7 +3452,6 @@
           "skill": "application",
           "topic": "milestone",
           "objective": "Identify when to apply milestone in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -3679,7 +3468,6 @@
           "skill": "application",
           "topic": "deployment",
           "objective": "Identify when to apply deployment in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -3696,7 +3484,6 @@
           "skill": "application",
           "topic": "runbook",
           "objective": "Identify when to apply runbook in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -3713,7 +3500,6 @@
           "skill": "application",
           "topic": "retrospective",
           "objective": "Identify when to apply retrospective in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -3730,7 +3516,6 @@
           "skill": "scenario",
           "topic": "primary key",
           "objective": "Identify when to apply primary key in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -3747,7 +3532,6 @@
           "skill": "scenario",
           "topic": "foreign key",
           "objective": "Identify when to apply foreign key in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -3764,7 +3548,6 @@
           "skill": "scenario",
           "topic": "transaction",
           "objective": "Identify when to apply transaction in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -3781,7 +3564,6 @@
           "skill": "scenario",
           "topic": "index",
           "objective": "Identify when to apply index in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -3797,7 +3579,6 @@
           "skill": "advanced",
           "topic": "Release dependencies",
           "objective": "Apply Release dependencies in a new situation and justify the result.",
-          "draft": true,
           "difficulty": "advanced"
         },
         {
@@ -3813,7 +3594,6 @@
           "skill": "advanced",
           "topic": "Parallel release planning",
           "objective": "Apply Parallel release planning in a new situation and justify the result.",
-          "draft": true,
           "difficulty": "advanced"
         }
       ]

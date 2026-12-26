@@ -22,7 +22,6 @@
           "skill": "foundation",
           "topic": "Confidentiality",
           "objective": "Recognize the prerequisite concept Confidentiality.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -39,7 +38,6 @@
           "skill": "foundation",
           "topic": "Integrity",
           "objective": "Recognize the prerequisite concept Integrity.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -56,7 +54,6 @@
           "skill": "foundation",
           "topic": "Availability",
           "objective": "Recognize the prerequisite concept Availability.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -73,7 +70,6 @@
           "skill": "foundation",
           "topic": "Accountability",
           "objective": "Recognize the prerequisite concept Accountability.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -90,7 +86,6 @@
           "skill": "concept",
           "topic": "Written authorization",
           "objective": "Distinguish Written authorization from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -107,7 +102,6 @@
           "skill": "concept",
           "topic": "Rules of engagement",
           "objective": "Distinguish Rules of engagement from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -124,7 +118,6 @@
           "skill": "concept",
           "topic": "Lab isolation",
           "objective": "Distinguish Lab isolation from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -141,7 +134,6 @@
           "skill": "concept",
           "topic": "Threat model",
           "objective": "Distinguish Threat model from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -158,7 +150,6 @@
           "skill": "concept",
           "topic": "Synthetic data",
           "objective": "Distinguish Synthetic data from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -175,7 +166,6 @@
           "skill": "application",
           "topic": "Written authorization",
           "objective": "Identify when to apply Written authorization in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -192,7 +182,6 @@
           "skill": "application",
           "topic": "Rules of engagement",
           "objective": "Identify when to apply Rules of engagement in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -209,7 +198,6 @@
           "skill": "application",
           "topic": "Lab isolation",
           "objective": "Identify when to apply Lab isolation in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -226,7 +214,6 @@
           "skill": "application",
           "topic": "Threat model",
           "objective": "Identify when to apply Threat model in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -243,7 +230,6 @@
           "skill": "application",
           "topic": "Synthetic data",
           "objective": "Identify when to apply Synthetic data in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -260,7 +246,6 @@
           "skill": "scenario",
           "topic": "Confidentiality",
           "objective": "Identify when to apply Confidentiality in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -277,7 +262,6 @@
           "skill": "scenario",
           "topic": "Integrity",
           "objective": "Identify when to apply Integrity in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -294,7 +278,6 @@
           "skill": "scenario",
           "topic": "Availability",
           "objective": "Identify when to apply Availability in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -311,7 +294,6 @@
           "skill": "scenario",
           "topic": "Accountability",
           "objective": "Identify when to apply Accountability in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -327,7 +309,6 @@
           "skill": "advanced",
           "topic": "Training environment design",
           "objective": "Apply Training environment design in a new situation and justify the result.",
-          "draft": true,
           "difficulty": "advanced"
         },
         {
@@ -343,7 +324,6 @@
           "skill": "advanced",
           "topic": "Exercise scheduling",
           "objective": "Apply Exercise scheduling in a new situation and justify the result.",
-          "draft": true,
           "difficulty": "advanced"
         }
       ]
@@ -369,7 +349,6 @@
           "skill": "foundation",
           "topic": "Absolute path",
           "objective": "Recognize the prerequisite concept Absolute path.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -386,7 +365,6 @@
           "skill": "foundation",
           "topic": "Relative path",
           "objective": "Recognize the prerequisite concept Relative path.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -403,7 +381,6 @@
           "skill": "foundation",
           "topic": "Process",
           "objective": "Recognize the prerequisite concept Process.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -420,7 +397,6 @@
           "skill": "foundation",
           "topic": "IP address",
           "objective": "Recognize the prerequisite concept IP address.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -437,7 +413,6 @@
           "skill": "concept",
           "topic": "File owner",
           "objective": "Distinguish File owner from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -454,7 +429,6 @@
           "skill": "concept",
           "topic": "Group permission",
           "objective": "Distinguish Group permission from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -471,7 +445,6 @@
           "skill": "concept",
           "topic": "DNS",
           "objective": "Distinguish DNS from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -488,7 +461,6 @@
           "skill": "concept",
           "topic": "TCP",
           "objective": "Distinguish TCP from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -505,7 +477,6 @@
           "skill": "concept",
           "topic": "TLS",
           "objective": "Distinguish TLS from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -522,7 +493,6 @@
           "skill": "application",
           "topic": "File owner",
           "objective": "Identify when to apply File owner in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -539,7 +509,6 @@
           "skill": "application",
           "topic": "Group permission",
           "objective": "Identify when to apply Group permission in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -556,7 +525,6 @@
           "skill": "application",
           "topic": "DNS",
           "objective": "Identify when to apply DNS in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -573,7 +541,6 @@
           "skill": "application",
           "topic": "TCP",
           "objective": "Identify when to apply TCP in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -590,7 +557,6 @@
           "skill": "application",
           "topic": "TLS",
           "objective": "Identify when to apply TLS in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -607,7 +573,6 @@
           "skill": "scenario",
           "topic": "Absolute path",
           "objective": "Identify when to apply Absolute path in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -624,7 +589,6 @@
           "skill": "scenario",
           "topic": "Relative path",
           "objective": "Identify when to apply Relative path in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -641,7 +605,6 @@
           "skill": "scenario",
           "topic": "Process",
           "objective": "Identify when to apply Process in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -658,7 +621,6 @@
           "skill": "scenario",
           "topic": "IP address",
           "objective": "Identify when to apply IP address in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -674,7 +636,6 @@
           "skill": "advanced",
           "topic": "Comparing log timestamps",
           "objective": "Apply Comparing log timestamps in a new situation and justify the result.",
-          "draft": true,
           "difficulty": "advanced"
         },
         {
@@ -690,7 +651,6 @@
           "skill": "advanced",
           "topic": "Effective file access",
           "objective": "Apply Effective file access in a new situation and justify the result.",
-          "draft": true,
           "difficulty": "advanced"
         }
       ]
@@ -716,7 +676,6 @@
           "skill": "foundation",
           "topic": "Virtual machine",
           "objective": "Recognize the prerequisite concept Virtual machine.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -733,7 +692,6 @@
           "skill": "foundation",
           "topic": "Operating system",
           "objective": "Recognize the prerequisite concept Operating system.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -750,7 +708,6 @@
           "skill": "foundation",
           "topic": "Primary key",
           "objective": "Recognize the prerequisite concept Primary key.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -767,7 +724,6 @@
           "skill": "foundation",
           "topic": "Transaction",
           "objective": "Recognize the prerequisite concept Transaction.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -784,7 +740,6 @@
           "skill": "concept",
           "topic": "Least privilege",
           "objective": "Distinguish Least privilege from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -801,7 +756,6 @@
           "skill": "concept",
           "topic": "Database view",
           "objective": "Distinguish Database view from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -818,7 +772,6 @@
           "skill": "concept",
           "topic": "Service account",
           "objective": "Distinguish Service account from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -835,7 +788,6 @@
           "skill": "concept",
           "topic": "Recovery point objective",
           "objective": "Distinguish Recovery point objective from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -852,7 +804,6 @@
           "skill": "concept",
           "topic": "Recovery time objective",
           "objective": "Distinguish Recovery time objective from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -869,7 +820,6 @@
           "skill": "application",
           "topic": "Least privilege",
           "objective": "Identify when to apply Least privilege in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -886,7 +836,6 @@
           "skill": "application",
           "topic": "Database view",
           "objective": "Identify when to apply Database view in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -903,7 +852,6 @@
           "skill": "application",
           "topic": "Service account",
           "objective": "Identify when to apply Service account in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -920,7 +868,6 @@
           "skill": "application",
           "topic": "Recovery point objective",
           "objective": "Identify when to apply Recovery point objective in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -937,7 +884,6 @@
           "skill": "application",
           "topic": "Recovery time objective",
           "objective": "Identify when to apply Recovery time objective in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -954,7 +900,6 @@
           "skill": "scenario",
           "topic": "Virtual machine",
           "objective": "Identify when to apply Virtual machine in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -971,7 +916,6 @@
           "skill": "scenario",
           "topic": "Operating system",
           "objective": "Identify when to apply Operating system in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -988,7 +932,6 @@
           "skill": "scenario",
           "topic": "Primary key",
           "objective": "Identify when to apply Primary key in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1005,7 +948,6 @@
           "skill": "scenario",
           "topic": "Transaction",
           "objective": "Identify when to apply Transaction in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1021,7 +963,6 @@
           "skill": "advanced",
           "topic": "Restricted reporting access",
           "objective": "Apply Restricted reporting access in a new situation and justify the result.",
-          "draft": true,
           "difficulty": "advanced"
         },
         {
@@ -1037,7 +978,6 @@
           "skill": "advanced",
           "topic": "Restoration targets",
           "objective": "Apply Restoration targets in a new situation and justify the result.",
-          "draft": true,
           "difficulty": "advanced"
         }
       ]
@@ -1063,7 +1003,6 @@
           "skill": "foundation",
           "topic": "SELECT",
           "objective": "Recognize the prerequisite concept SELECT.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -1080,7 +1019,6 @@
           "skill": "foundation",
           "topic": "INSERT",
           "objective": "Recognize the prerequisite concept INSERT.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -1097,7 +1035,6 @@
           "skill": "foundation",
           "topic": "UPDATE",
           "objective": "Recognize the prerequisite concept UPDATE.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -1114,7 +1051,6 @@
           "skill": "foundation",
           "topic": "Bash cd",
           "objective": "Recognize the prerequisite concept Bash cd.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -1131,7 +1067,6 @@
           "skill": "concept",
           "topic": "Python len",
           "objective": "Distinguish Python len from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1148,7 +1083,6 @@
           "skill": "concept",
           "topic": "Bash pwd",
           "objective": "Distinguish Bash pwd from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1165,7 +1099,6 @@
           "skill": "concept",
           "topic": "SQL WHERE",
           "objective": "Distinguish SQL WHERE from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1182,7 +1115,6 @@
           "skill": "concept",
           "topic": "SQL ORDER BY",
           "objective": "Distinguish SQL ORDER BY from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1199,7 +1131,6 @@
           "skill": "concept",
           "topic": "Python dict",
           "objective": "Distinguish Python dict from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1216,7 +1147,6 @@
           "skill": "application",
           "topic": "Python len",
           "objective": "Identify when to apply Python len in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1233,7 +1163,6 @@
           "skill": "application",
           "topic": "Bash pwd",
           "objective": "Identify when to apply Bash pwd in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1250,7 +1179,6 @@
           "skill": "application",
           "topic": "SQL WHERE",
           "objective": "Identify when to apply SQL WHERE in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1267,7 +1195,6 @@
           "skill": "application",
           "topic": "SQL ORDER BY",
           "objective": "Identify when to apply SQL ORDER BY in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1284,7 +1211,6 @@
           "skill": "application",
           "topic": "Python dict",
           "objective": "Identify when to apply Python dict in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1301,7 +1227,6 @@
           "skill": "scenario",
           "topic": "SELECT",
           "objective": "Identify when to apply SELECT in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1318,7 +1243,6 @@
           "skill": "scenario",
           "topic": "INSERT",
           "objective": "Identify when to apply INSERT in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1335,7 +1259,6 @@
           "skill": "scenario",
           "topic": "UPDATE",
           "objective": "Identify when to apply UPDATE in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1352,7 +1275,6 @@
           "skill": "scenario",
           "topic": "Bash cd",
           "objective": "Identify when to apply Bash cd in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1368,7 +1290,6 @@
           "skill": "advanced",
           "topic": "Dictionary lookup",
           "objective": "Apply Dictionary lookup in a new situation and justify the result.",
-          "draft": true,
           "difficulty": "advanced"
         },
         {
@@ -1384,7 +1305,6 @@
           "skill": "advanced",
           "topic": "Python sequence length",
           "objective": "Apply Python sequence length in a new situation and justify the result.",
-          "draft": true,
           "difficulty": "advanced"
         }
       ]
@@ -1410,7 +1330,6 @@
           "skill": "foundation",
           "topic": "Asset owner",
           "objective": "Recognize the prerequisite concept Asset owner.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -1427,7 +1346,6 @@
           "skill": "foundation",
           "topic": "Likelihood",
           "objective": "Recognize the prerequisite concept Likelihood.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -1444,7 +1362,6 @@
           "skill": "foundation",
           "topic": "Network segmentation",
           "objective": "Recognize the prerequisite concept Network segmentation.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -1461,7 +1378,6 @@
           "skill": "foundation",
           "topic": "Change approval",
           "objective": "Recognize the prerequisite concept Change approval.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -1478,7 +1394,6 @@
           "skill": "concept",
           "topic": "Asset inventory",
           "objective": "Distinguish Asset inventory from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1495,7 +1410,6 @@
           "skill": "concept",
           "topic": "Severity rating",
           "objective": "Distinguish Severity rating from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1512,7 +1426,6 @@
           "skill": "concept",
           "topic": "Business impact",
           "objective": "Distinguish Business impact from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1529,7 +1442,6 @@
           "skill": "concept",
           "topic": "Remediation plan",
           "objective": "Distinguish Remediation plan from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1546,7 +1458,6 @@
           "skill": "concept",
           "topic": "Residual risk",
           "objective": "Distinguish Residual risk from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1563,7 +1474,6 @@
           "skill": "application",
           "topic": "Asset inventory",
           "objective": "Identify when to apply Asset inventory in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1580,7 +1490,6 @@
           "skill": "application",
           "topic": "Severity rating",
           "objective": "Identify when to apply Severity rating in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1597,7 +1506,6 @@
           "skill": "application",
           "topic": "Business impact",
           "objective": "Identify when to apply Business impact in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1614,7 +1522,6 @@
           "skill": "application",
           "topic": "Remediation plan",
           "objective": "Identify when to apply Remediation plan in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1631,7 +1538,6 @@
           "skill": "application",
           "topic": "Residual risk",
           "objective": "Identify when to apply Residual risk in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1648,7 +1554,6 @@
           "skill": "scenario",
           "topic": "Asset owner",
           "objective": "Identify when to apply Asset owner in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1665,7 +1570,6 @@
           "skill": "scenario",
           "topic": "Likelihood",
           "objective": "Identify when to apply Likelihood in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1682,7 +1586,6 @@
           "skill": "scenario",
           "topic": "Network segmentation",
           "objective": "Identify when to apply Network segmentation in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1699,7 +1602,6 @@
           "skill": "scenario",
           "topic": "Change approval",
           "objective": "Identify when to apply Change approval in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1715,7 +1617,6 @@
           "skill": "advanced",
           "topic": "Assessment coverage",
           "objective": "Apply Assessment coverage in a new situation and justify the result.",
-          "draft": true,
           "difficulty": "advanced"
         },
         {
@@ -1731,7 +1632,6 @@
           "skill": "advanced",
           "topic": "Risk-based prioritization",
           "objective": "Apply Risk-based prioritization in a new situation and justify the result.",
-          "draft": true,
           "difficulty": "advanced"
         }
       ]
@@ -1757,7 +1657,6 @@
           "skill": "foundation",
           "topic": "Python len",
           "objective": "Recognize the prerequisite concept Python len.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -1774,7 +1673,6 @@
           "skill": "foundation",
           "topic": "Bash pwd",
           "objective": "Recognize the prerequisite concept Bash pwd.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -1791,7 +1689,6 @@
           "skill": "foundation",
           "topic": "SQL WHERE",
           "objective": "Recognize the prerequisite concept SQL WHERE.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -1808,7 +1705,6 @@
           "skill": "foundation",
           "topic": "SQL ORDER BY",
           "objective": "Recognize the prerequisite concept SQL ORDER BY.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -1825,7 +1721,6 @@
           "skill": "concept",
           "topic": "authorization",
           "objective": "Distinguish authorization from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1842,7 +1737,6 @@
           "skill": "concept",
           "topic": "authentication",
           "objective": "Distinguish authentication from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1859,7 +1753,6 @@
           "skill": "concept",
           "topic": "parameter binding",
           "objective": "Distinguish parameter binding from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1876,7 +1769,6 @@
           "skill": "concept",
           "topic": "output encoding",
           "objective": "Distinguish output encoding from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1893,7 +1785,6 @@
           "skill": "concept",
           "topic": "secure defaults",
           "objective": "Distinguish secure defaults from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1910,7 +1801,6 @@
           "skill": "application",
           "topic": "authorization",
           "objective": "Identify when to apply authorization in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1927,7 +1817,6 @@
           "skill": "application",
           "topic": "authentication",
           "objective": "Identify when to apply authentication in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1944,7 +1833,6 @@
           "skill": "application",
           "topic": "parameter binding",
           "objective": "Identify when to apply parameter binding in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1961,7 +1849,6 @@
           "skill": "application",
           "topic": "output encoding",
           "objective": "Identify when to apply output encoding in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1978,7 +1865,6 @@
           "skill": "application",
           "topic": "secure defaults",
           "objective": "Identify when to apply secure defaults in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -1995,7 +1881,6 @@
           "skill": "scenario",
           "topic": "Python len",
           "objective": "Identify when to apply Python len in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -2012,7 +1897,6 @@
           "skill": "scenario",
           "topic": "Bash pwd",
           "objective": "Identify when to apply Bash pwd in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -2029,7 +1913,6 @@
           "skill": "scenario",
           "topic": "SQL WHERE",
           "objective": "Identify when to apply SQL WHERE in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -2046,7 +1929,6 @@
           "skill": "scenario",
           "topic": "SQL ORDER BY",
           "objective": "Identify when to apply SQL ORDER BY in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -2062,7 +1944,6 @@
           "skill": "advanced",
           "topic": "Access control",
           "objective": "Apply Access control in a new situation and justify the result.",
-          "draft": true,
           "difficulty": "advanced"
         },
         {
@@ -2078,7 +1959,6 @@
           "skill": "advanced",
           "topic": "HTTP permission errors",
           "objective": "Apply HTTP permission errors in a new situation and justify the result.",
-          "draft": true,
           "difficulty": "advanced"
         }
       ]
@@ -2104,7 +1984,6 @@
           "skill": "foundation",
           "topic": "Point of contact",
           "objective": "Recognize the prerequisite concept Point of contact.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -2121,7 +2000,6 @@
           "skill": "foundation",
           "topic": "Observation",
           "objective": "Recognize the prerequisite concept Observation.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -2138,7 +2016,6 @@
           "skill": "foundation",
           "topic": "Hypothesis",
           "objective": "Recognize the prerequisite concept Hypothesis.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -2155,7 +2032,6 @@
           "skill": "foundation",
           "topic": "Remediation owner",
           "objective": "Recognize the prerequisite concept Remediation owner.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -2172,7 +2048,6 @@
           "skill": "concept",
           "topic": "Program scope",
           "objective": "Distinguish Program scope from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -2189,7 +2064,6 @@
           "skill": "concept",
           "topic": "Disclosure policy",
           "objective": "Distinguish Disclosure policy from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -2206,7 +2080,6 @@
           "skill": "concept",
           "topic": "Evidence redaction",
           "objective": "Distinguish Evidence redaction from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -2223,7 +2096,6 @@
           "skill": "concept",
           "topic": "Impact statement",
           "objective": "Distinguish Impact statement from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -2240,7 +2112,6 @@
           "skill": "concept",
           "topic": "Duplicate report",
           "objective": "Distinguish Duplicate report from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -2257,7 +2128,6 @@
           "skill": "application",
           "topic": "Program scope",
           "objective": "Identify when to apply Program scope in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -2274,7 +2144,6 @@
           "skill": "application",
           "topic": "Disclosure policy",
           "objective": "Identify when to apply Disclosure policy in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -2291,7 +2160,6 @@
           "skill": "application",
           "topic": "Evidence redaction",
           "objective": "Identify when to apply Evidence redaction in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -2308,7 +2176,6 @@
           "skill": "application",
           "topic": "Impact statement",
           "objective": "Identify when to apply Impact statement in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -2325,7 +2192,6 @@
           "skill": "application",
           "topic": "Duplicate report",
           "objective": "Identify when to apply Duplicate report in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -2342,7 +2208,6 @@
           "skill": "scenario",
           "topic": "Point of contact",
           "objective": "Identify when to apply Point of contact in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -2359,7 +2224,6 @@
           "skill": "scenario",
           "topic": "Observation",
           "objective": "Identify when to apply Observation in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -2376,7 +2240,6 @@
           "skill": "scenario",
           "topic": "Hypothesis",
           "objective": "Identify when to apply Hypothesis in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -2393,7 +2256,6 @@
           "skill": "scenario",
           "topic": "Remediation owner",
           "objective": "Identify when to apply Remediation owner in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -2409,7 +2271,6 @@
           "skill": "advanced",
           "topic": "Counting unique reports",
           "objective": "Apply Counting unique reports in a new situation and justify the result.",
-          "draft": true,
           "difficulty": "advanced"
         },
         {
@@ -2425,7 +2286,6 @@
           "skill": "advanced",
           "topic": "Permission boundaries",
           "objective": "Apply Permission boundaries in a new situation and justify the result.",
-          "draft": true,
           "difficulty": "advanced"
         }
       ]
@@ -2451,7 +2311,6 @@
           "skill": "foundation",
           "topic": "authorization",
           "objective": "Recognize the prerequisite concept authorization.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -2468,7 +2327,6 @@
           "skill": "foundation",
           "topic": "authentication",
           "objective": "Recognize the prerequisite concept authentication.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -2485,7 +2343,6 @@
           "skill": "foundation",
           "topic": "parameter binding",
           "objective": "Recognize the prerequisite concept parameter binding.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -2502,7 +2359,6 @@
           "skill": "foundation",
           "topic": "output encoding",
           "objective": "Recognize the prerequisite concept output encoding.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -2519,7 +2375,6 @@
           "skill": "concept",
           "topic": "scope",
           "objective": "Distinguish scope from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -2536,7 +2391,6 @@
           "skill": "concept",
           "topic": "severity",
           "objective": "Distinguish severity from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -2553,7 +2407,6 @@
           "skill": "concept",
           "topic": "remediation",
           "objective": "Distinguish remediation from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -2570,7 +2423,6 @@
           "skill": "concept",
           "topic": "retest",
           "objective": "Distinguish retest from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -2587,7 +2439,6 @@
           "skill": "concept",
           "topic": "executive summary",
           "objective": "Distinguish executive summary from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -2604,7 +2455,6 @@
           "skill": "application",
           "topic": "scope",
           "objective": "Identify when to apply scope in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -2621,7 +2471,6 @@
           "skill": "application",
           "topic": "severity",
           "objective": "Identify when to apply severity in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -2638,7 +2487,6 @@
           "skill": "application",
           "topic": "remediation",
           "objective": "Identify when to apply remediation in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -2655,7 +2503,6 @@
           "skill": "application",
           "topic": "retest",
           "objective": "Identify when to apply retest in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -2672,7 +2519,6 @@
           "skill": "application",
           "topic": "executive summary",
           "objective": "Identify when to apply executive summary in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -2689,7 +2535,6 @@
           "skill": "scenario",
           "topic": "authorization",
           "objective": "Identify when to apply authorization in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -2706,7 +2551,6 @@
           "skill": "scenario",
           "topic": "authentication",
           "objective": "Identify when to apply authentication in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -2723,7 +2567,6 @@
           "skill": "scenario",
           "topic": "parameter binding",
           "objective": "Identify when to apply parameter binding in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -2740,7 +2583,6 @@
           "skill": "scenario",
           "topic": "output encoding",
           "objective": "Identify when to apply output encoding in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -2756,7 +2598,6 @@
           "skill": "advanced",
           "topic": "Review status",
           "objective": "Apply Review status in a new situation and justify the result.",
-          "draft": true,
           "difficulty": "advanced"
         },
         {
@@ -2772,7 +2613,6 @@
           "skill": "advanced",
           "topic": "Correction coverage",
           "objective": "Apply Correction coverage in a new situation and justify the result.",
-          "draft": true,
           "difficulty": "advanced"
         }
       ]
@@ -2798,7 +2638,6 @@
           "skill": "foundation",
           "topic": "Event timestamp",
           "objective": "Recognize the prerequisite concept Event timestamp.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -2815,7 +2654,6 @@
           "skill": "foundation",
           "topic": "Ingestion time",
           "objective": "Recognize the prerequisite concept Ingestion time.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -2832,7 +2670,6 @@
           "skill": "foundation",
           "topic": "Normalization",
           "objective": "Recognize the prerequisite concept Normalization.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -2849,7 +2686,6 @@
           "skill": "foundation",
           "topic": "False positive",
           "objective": "Recognize the prerequisite concept False positive.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -2866,7 +2702,6 @@
           "skill": "concept",
           "topic": "Security operations center",
           "objective": "Distinguish Security operations center from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -2883,7 +2718,6 @@
           "skill": "concept",
           "topic": "SIEM",
           "objective": "Distinguish SIEM from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -2900,7 +2734,6 @@
           "skill": "concept",
           "topic": "Endpoint telemetry",
           "objective": "Distinguish Endpoint telemetry from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -2917,7 +2750,6 @@
           "skill": "concept",
           "topic": "Alert triage",
           "objective": "Distinguish Alert triage from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -2934,7 +2766,6 @@
           "skill": "concept",
           "topic": "Response playbook",
           "objective": "Distinguish Response playbook from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -2951,7 +2782,6 @@
           "skill": "application",
           "topic": "Security operations center",
           "objective": "Identify when to apply Security operations center in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -2968,7 +2798,6 @@
           "skill": "application",
           "topic": "SIEM",
           "objective": "Identify when to apply SIEM in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -2985,7 +2814,6 @@
           "skill": "application",
           "topic": "Endpoint telemetry",
           "objective": "Identify when to apply Endpoint telemetry in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -3002,7 +2830,6 @@
           "skill": "application",
           "topic": "Alert triage",
           "objective": "Identify when to apply Alert triage in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -3019,7 +2846,6 @@
           "skill": "application",
           "topic": "Response playbook",
           "objective": "Identify when to apply Response playbook in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -3036,7 +2862,6 @@
           "skill": "scenario",
           "topic": "Event timestamp",
           "objective": "Identify when to apply Event timestamp in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -3053,7 +2878,6 @@
           "skill": "scenario",
           "topic": "Ingestion time",
           "objective": "Identify when to apply Ingestion time in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -3070,7 +2894,6 @@
           "skill": "scenario",
           "topic": "Normalization",
           "objective": "Identify when to apply Normalization in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -3087,7 +2910,6 @@
           "skill": "scenario",
           "topic": "False positive",
           "objective": "Identify when to apply False positive in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -3103,7 +2925,6 @@
           "skill": "advanced",
           "topic": "Alert precision",
           "objective": "Apply Alert precision in a new situation and justify the result.",
-          "draft": true,
           "difficulty": "advanced"
         },
         {
@@ -3119,7 +2940,6 @@
           "skill": "advanced",
           "topic": "Queue reconciliation",
           "objective": "Apply Queue reconciliation in a new situation and justify the result.",
-          "draft": true,
           "difficulty": "advanced"
         }
       ]
@@ -3145,7 +2965,6 @@
           "skill": "foundation",
           "topic": "Incident timeline",
           "objective": "Recognize the prerequisite concept Incident timeline.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -3162,7 +2981,6 @@
           "skill": "foundation",
           "topic": "Known-good baseline",
           "objective": "Recognize the prerequisite concept Known-good baseline.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -3179,7 +2997,6 @@
           "skill": "foundation",
           "topic": "Evidence preservation",
           "objective": "Recognize the prerequisite concept Evidence preservation.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -3196,7 +3013,6 @@
           "skill": "foundation",
           "topic": "Tabletop exercise",
           "objective": "Recognize the prerequisite concept Tabletop exercise.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -3213,7 +3029,6 @@
           "skill": "concept",
           "topic": "Incident commander",
           "objective": "Distinguish Incident commander from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -3230,7 +3045,6 @@
           "skill": "concept",
           "topic": "Containment",
           "objective": "Distinguish Containment from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -3247,7 +3061,6 @@
           "skill": "concept",
           "topic": "Chain of custody",
           "objective": "Distinguish Chain of custody from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -3264,7 +3077,6 @@
           "skill": "concept",
           "topic": "Recovery validation",
           "objective": "Distinguish Recovery validation from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -3281,7 +3093,6 @@
           "skill": "concept",
           "topic": "Lessons learned review",
           "objective": "Distinguish Lessons learned review from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -3298,7 +3109,6 @@
           "skill": "application",
           "topic": "Incident commander",
           "objective": "Identify when to apply Incident commander in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -3315,7 +3125,6 @@
           "skill": "application",
           "topic": "Containment",
           "objective": "Identify when to apply Containment in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -3332,7 +3141,6 @@
           "skill": "application",
           "topic": "Chain of custody",
           "objective": "Identify when to apply Chain of custody in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -3349,7 +3157,6 @@
           "skill": "application",
           "topic": "Recovery validation",
           "objective": "Identify when to apply Recovery validation in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -3366,7 +3173,6 @@
           "skill": "application",
           "topic": "Lessons learned review",
           "objective": "Identify when to apply Lessons learned review in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -3383,7 +3189,6 @@
           "skill": "scenario",
           "topic": "Incident timeline",
           "objective": "Identify when to apply Incident timeline in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -3400,7 +3205,6 @@
           "skill": "scenario",
           "topic": "Known-good baseline",
           "objective": "Identify when to apply Known-good baseline in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -3417,7 +3221,6 @@
           "skill": "scenario",
           "topic": "Evidence preservation",
           "objective": "Identify when to apply Evidence preservation in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -3434,7 +3237,6 @@
           "skill": "scenario",
           "topic": "Tabletop exercise",
           "objective": "Identify when to apply Tabletop exercise in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -3450,7 +3252,6 @@
           "skill": "advanced",
           "topic": "Exercise acceptance criteria",
           "objective": "Apply Exercise acceptance criteria in a new situation and justify the result.",
-          "draft": true,
           "difficulty": "advanced"
         },
         {
@@ -3466,7 +3267,6 @@
           "skill": "advanced",
           "topic": "Response deadlines",
           "objective": "Apply Response deadlines in a new situation and justify the result.",
-          "draft": true,
           "difficulty": "advanced"
         }
       ]
@@ -3492,7 +3292,6 @@
           "skill": "foundation",
           "topic": "scope",
           "objective": "Recognize the prerequisite concept scope.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -3509,7 +3308,6 @@
           "skill": "foundation",
           "topic": "severity",
           "objective": "Recognize the prerequisite concept severity.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -3526,7 +3324,6 @@
           "skill": "foundation",
           "topic": "remediation",
           "objective": "Recognize the prerequisite concept remediation.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -3543,7 +3340,6 @@
           "skill": "foundation",
           "topic": "retest",
           "objective": "Recognize the prerequisite concept retest.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -3560,7 +3356,6 @@
           "skill": "concept",
           "topic": "CI",
           "objective": "Distinguish CI from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -3577,7 +3372,6 @@
           "skill": "concept",
           "topic": "secret manager",
           "objective": "Distinguish secret manager from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -3594,7 +3388,6 @@
           "skill": "concept",
           "topic": "dependency inventory",
           "objective": "Distinguish dependency inventory from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -3611,7 +3404,6 @@
           "skill": "concept",
           "topic": "infrastructure as code",
           "objective": "Distinguish infrastructure as code from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -3628,7 +3420,6 @@
           "skill": "concept",
           "topic": "backup",
           "objective": "Distinguish backup from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -3645,7 +3436,6 @@
           "skill": "application",
           "topic": "CI",
           "objective": "Identify when to apply CI in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -3662,7 +3452,6 @@
           "skill": "application",
           "topic": "secret manager",
           "objective": "Identify when to apply secret manager in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -3679,7 +3468,6 @@
           "skill": "application",
           "topic": "dependency inventory",
           "objective": "Identify when to apply dependency inventory in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -3696,7 +3484,6 @@
           "skill": "application",
           "topic": "infrastructure as code",
           "objective": "Identify when to apply infrastructure as code in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -3713,7 +3500,6 @@
           "skill": "application",
           "topic": "backup",
           "objective": "Identify when to apply backup in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -3730,7 +3516,6 @@
           "skill": "scenario",
           "topic": "scope",
           "objective": "Identify when to apply scope in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -3747,7 +3532,6 @@
           "skill": "scenario",
           "topic": "severity",
           "objective": "Identify when to apply severity in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -3764,7 +3548,6 @@
           "skill": "scenario",
           "topic": "remediation",
           "objective": "Identify when to apply remediation in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -3781,7 +3564,6 @@
           "skill": "scenario",
           "topic": "retest",
           "objective": "Identify when to apply retest in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -3797,7 +3579,6 @@
           "skill": "advanced",
           "topic": "Recovery readiness",
           "objective": "Apply Recovery readiness in a new situation and justify the result.",
-          "draft": true,
           "difficulty": "advanced"
         },
         {
@@ -3813,7 +3594,6 @@
           "skill": "advanced",
           "topic": "Backup intervals",
           "objective": "Apply Backup intervals in a new situation and justify the result.",
-          "draft": true,
           "difficulty": "advanced"
         }
       ]
@@ -3839,7 +3619,6 @@
           "skill": "foundation",
           "topic": "Data classification",
           "objective": "Recognize the prerequisite concept Data classification.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -3856,7 +3635,6 @@
           "skill": "foundation",
           "topic": "Purpose limitation",
           "objective": "Recognize the prerequisite concept Purpose limitation.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -3873,7 +3651,6 @@
           "skill": "foundation",
           "topic": "Role-based access control",
           "objective": "Recognize the prerequisite concept Role-based access control.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -3890,7 +3667,6 @@
           "skill": "foundation",
           "topic": "Regression test",
           "objective": "Recognize the prerequisite concept Regression test.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -3907,7 +3683,6 @@
           "skill": "concept",
           "topic": "Human approval gate",
           "objective": "Distinguish Human approval gate from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -3924,7 +3699,6 @@
           "skill": "concept",
           "topic": "Tool allowlist",
           "objective": "Distinguish Tool allowlist from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -3941,7 +3715,6 @@
           "skill": "concept",
           "topic": "Output validation",
           "objective": "Distinguish Output validation from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -3958,7 +3731,6 @@
           "skill": "concept",
           "topic": "Untrusted content",
           "objective": "Distinguish Untrusted content from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -3975,7 +3747,6 @@
           "skill": "concept",
           "topic": "Audit trail",
           "objective": "Distinguish Audit trail from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -3992,7 +3763,6 @@
           "skill": "application",
           "topic": "Human approval gate",
           "objective": "Identify when to apply Human approval gate in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -4009,7 +3779,6 @@
           "skill": "application",
           "topic": "Tool allowlist",
           "objective": "Identify when to apply Tool allowlist in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -4026,7 +3795,6 @@
           "skill": "application",
           "topic": "Output validation",
           "objective": "Identify when to apply Output validation in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -4043,7 +3811,6 @@
           "skill": "application",
           "topic": "Untrusted content",
           "objective": "Identify when to apply Untrusted content in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -4060,7 +3827,6 @@
           "skill": "application",
           "topic": "Audit trail",
           "objective": "Identify when to apply Audit trail in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -4077,7 +3843,6 @@
           "skill": "scenario",
           "topic": "Data classification",
           "objective": "Identify when to apply Data classification in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -4094,7 +3859,6 @@
           "skill": "scenario",
           "topic": "Purpose limitation",
           "objective": "Identify when to apply Purpose limitation in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -4111,7 +3875,6 @@
           "skill": "scenario",
           "topic": "Role-based access control",
           "objective": "Identify when to apply Role-based access control in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -4128,7 +3891,6 @@
           "skill": "scenario",
           "topic": "Regression test",
           "objective": "Identify when to apply Regression test in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -4144,7 +3906,6 @@
           "skill": "advanced",
           "topic": "Evaluating permitted tasks",
           "objective": "Apply Evaluating permitted tasks in a new situation and justify the result.",
-          "draft": true,
           "difficulty": "advanced"
         },
         {
@@ -4160,7 +3921,6 @@
           "skill": "advanced",
           "topic": "Independent authorization",
           "objective": "Apply Independent authorization in a new situation and justify the result.",
-          "draft": true,
           "difficulty": "advanced"
         }
       ]
@@ -4186,7 +3946,6 @@
           "skill": "foundation",
           "topic": "CI",
           "objective": "Recognize the prerequisite concept CI.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -4203,7 +3962,6 @@
           "skill": "foundation",
           "topic": "secret manager",
           "objective": "Recognize the prerequisite concept secret manager.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -4220,7 +3978,6 @@
           "skill": "foundation",
           "topic": "dependency inventory",
           "objective": "Recognize the prerequisite concept dependency inventory.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -4237,7 +3994,6 @@
           "skill": "foundation",
           "topic": "infrastructure as code",
           "objective": "Recognize the prerequisite concept infrastructure as code.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -4254,7 +4010,6 @@
           "skill": "concept",
           "topic": "governance",
           "objective": "Distinguish governance from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -4271,7 +4026,6 @@
           "skill": "concept",
           "topic": "risk register",
           "objective": "Distinguish risk register from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -4288,7 +4042,6 @@
           "skill": "concept",
           "topic": "compliance",
           "objective": "Distinguish compliance from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -4305,7 +4058,6 @@
           "skill": "concept",
           "topic": "control",
           "objective": "Distinguish control from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -4322,7 +4074,6 @@
           "skill": "concept",
           "topic": "evidence",
           "objective": "Distinguish evidence from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -4339,7 +4090,6 @@
           "skill": "application",
           "topic": "governance",
           "objective": "Identify when to apply governance in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -4356,7 +4106,6 @@
           "skill": "application",
           "topic": "risk register",
           "objective": "Identify when to apply risk register in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -4373,7 +4122,6 @@
           "skill": "application",
           "topic": "compliance",
           "objective": "Identify when to apply compliance in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -4390,7 +4138,6 @@
           "skill": "application",
           "topic": "control",
           "objective": "Identify when to apply control in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -4407,7 +4154,6 @@
           "skill": "application",
           "topic": "evidence",
           "objective": "Identify when to apply evidence in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -4424,7 +4170,6 @@
           "skill": "scenario",
           "topic": "CI",
           "objective": "Identify when to apply CI in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -4441,7 +4186,6 @@
           "skill": "scenario",
           "topic": "secret manager",
           "objective": "Identify when to apply secret manager in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -4458,7 +4202,6 @@
           "skill": "scenario",
           "topic": "dependency inventory",
           "objective": "Identify when to apply dependency inventory in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -4475,7 +4218,6 @@
           "skill": "scenario",
           "topic": "infrastructure as code",
           "objective": "Identify when to apply infrastructure as code in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -4491,7 +4233,6 @@
           "skill": "advanced",
           "topic": "Audit evidence",
           "objective": "Apply Audit evidence in a new situation and justify the result.",
-          "draft": true,
           "difficulty": "advanced"
         },
         {
@@ -4507,7 +4248,6 @@
           "skill": "advanced",
           "topic": "Review coverage",
           "objective": "Apply Review coverage in a new situation and justify the result.",
-          "draft": true,
           "difficulty": "advanced"
         }
       ]
@@ -4533,7 +4273,6 @@
           "skill": "foundation",
           "topic": "Baseline measurement",
           "objective": "Recognize the prerequisite concept Baseline measurement.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -4550,7 +4289,6 @@
           "skill": "foundation",
           "topic": "Control objective",
           "objective": "Recognize the prerequisite concept Control objective.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -4567,7 +4305,6 @@
           "skill": "foundation",
           "topic": "Finding",
           "objective": "Recognize the prerequisite concept Finding.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -4584,7 +4321,6 @@
           "skill": "foundation",
           "topic": "Recommendation",
           "objective": "Recognize the prerequisite concept Recommendation.",
-          "draft": true,
           "difficulty": "beginner"
         },
         {
@@ -4601,7 +4337,6 @@
           "skill": "concept",
           "topic": "Executive summary",
           "objective": "Distinguish Executive summary from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -4618,7 +4353,6 @@
           "skill": "concept",
           "topic": "Evidence appendix",
           "objective": "Distinguish Evidence appendix from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -4635,7 +4369,6 @@
           "skill": "concept",
           "topic": "Acceptance criterion",
           "objective": "Distinguish Acceptance criterion from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -4652,7 +4385,6 @@
           "skill": "concept",
           "topic": "Limitations statement",
           "objective": "Distinguish Limitations statement from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -4669,7 +4401,6 @@
           "skill": "concept",
           "topic": "Handover plan",
           "objective": "Distinguish Handover plan from related concepts.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -4686,7 +4417,6 @@
           "skill": "application",
           "topic": "Executive summary",
           "objective": "Identify when to apply Executive summary in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -4703,7 +4433,6 @@
           "skill": "application",
           "topic": "Evidence appendix",
           "objective": "Identify when to apply Evidence appendix in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -4720,7 +4449,6 @@
           "skill": "application",
           "topic": "Acceptance criterion",
           "objective": "Identify when to apply Acceptance criterion in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -4737,7 +4465,6 @@
           "skill": "application",
           "topic": "Limitations statement",
           "objective": "Identify when to apply Limitations statement in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -4754,7 +4481,6 @@
           "skill": "application",
           "topic": "Handover plan",
           "objective": "Identify when to apply Handover plan in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -4771,7 +4497,6 @@
           "skill": "scenario",
           "topic": "Baseline measurement",
           "objective": "Identify when to apply Baseline measurement in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -4788,7 +4513,6 @@
           "skill": "scenario",
           "topic": "Control objective",
           "objective": "Identify when to apply Control objective in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -4805,7 +4529,6 @@
           "skill": "scenario",
           "topic": "Finding",
           "objective": "Identify when to apply Finding in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -4822,7 +4545,6 @@
           "skill": "scenario",
           "topic": "Recommendation",
           "objective": "Identify when to apply Recommendation in context.",
-          "draft": true,
           "difficulty": "intermediate"
         },
         {
@@ -4838,7 +4560,6 @@
           "skill": "advanced",
           "topic": "Interpreting evaluation results",
           "objective": "Apply Interpreting evaluation results in a new situation and justify the result.",
-          "draft": true,
           "difficulty": "advanced"
         },
         {
@@ -4854,7 +4575,6 @@
           "skill": "advanced",
           "topic": "Weighted rubric scoring",
           "objective": "Apply Weighted rubric scoring in a new situation and justify the result.",
-          "draft": true,
           "difficulty": "advanced"
         }
       ]

@@ -144,7 +144,7 @@ async function verifySeeds(database: URL, client: Client) {
   const before = await fingerprint();
   await runScript(database, "seed", ["--drafts"]);
   assert.deepEqual(await fingerprint(), before);
-  console.log("Fresh demo, 19 draft courses, 163 unapproved checkpoints and repeat seed preservation passed.");
+  console.log(`Fresh demo, ${unpublished.length} draft courses with ${banks.length} quizzes and repeat seed preservation passed.`);
 }
 
 async function main() {
