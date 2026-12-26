@@ -77,7 +77,7 @@
               "Jobs to Be Done (JTBD) framing in production or applied projects",
               "Empathy mapping from behavioral observations in production or applied projects"
             ],
-            "outcome": "You can apply User interview planning and avoiding leading questions in a real project and defend your trade-offs."
+            "outcome": "Run user interviews without leading questions and turn what you saw into a clear problem statement."
           },
           "instructionMarkdown": null,
           "pluginData": null,
@@ -134,7 +134,7 @@
               "Sitemaps and navigation taxonomy in production or applied projects",
               "Tree testing for findability validation in production or applied projects"
             ],
-            "outcome": "You can apply Open and closed card sorting in a real project and defend your trade-offs."
+            "outcome": "Organize a product with card sorting and tree testing, then map the main flow in wireframes."
           },
           "instructionMarkdown": null,
           "pluginData": null,
@@ -215,7 +215,7 @@
               "Think-aloud protocol and non-leading prompts in production or applied projects",
               "Writing realistic scenario task scripts in production or applied projects"
             ],
-            "outcome": "You can apply Moderated usability test facilitation in a real project and defend your trade-offs."
+            "outcome": "Plan and run a usability test with realistic tasks and rank the problems you observe."
           },
           "instructionMarkdown": null,
           "pluginData": null,
@@ -272,7 +272,7 @@
               "Defining core activation events and time-to-value in production or applied projects",
               "Week-by-week retention cohort tables in production or applied projects"
             ],
-            "outcome": "You can apply AARRR pirate metrics funnel structure in a real project and defend your trade-offs."
+            "outcome": "Define activation, retention and funnel metrics and tell useful signals from vanity metrics."
           },
           "instructionMarkdown": null,
           "pluginData": null,
@@ -382,7 +382,7 @@
               "Scoping explicit non-goals to stop feature creep in production or applied projects",
               "Writing testable acceptance criteria and edge rules in production or applied projects"
             ],
-            "outcome": "You can apply PRD structure: problem, evidence, goals, and metrics in a real project and defend your trade-offs."
+            "outcome": "Write a PRD with the problem, goals, non-goals and acceptance criteria that can be tested."
           },
           "instructionMarkdown": null,
           "pluginData": null,
@@ -439,7 +439,7 @@
               "Calibrating confidence multipliers with evidence in production or applied projects",
               "Kano model: must-haves, performance, and delighters in production or applied projects"
             ],
-            "outcome": "You can apply RICE scoring: reach, impact, confidence, and effort in a real project and defend your trade-offs."
+            "outcome": "Rank product ideas with RICE and Kano and back each confidence score with evidence."
           },
           "instructionMarkdown": null,
           "pluginData": null,
@@ -520,7 +520,7 @@
               "Selecting safety guardrail metrics before launch in production or applied projects",
               "Hypothesis framing and minimum detectable effect in production or applied projects"
             ],
-            "outcome": "You can apply North Star metrics and input driver trees in a real project and defend your trade-offs."
+            "outcome": "Plan an A/B test with a hypothesis, sample size and guardrail metrics, and read it without peeking."
           },
           "instructionMarkdown": null,
           "pluginData": null,
@@ -577,7 +577,7 @@
               "Phased rollout plans (5%, 25%, 100%) and rollback in production or applied projects",
               "Cross-functional readiness: sales, support, docs, legal in production or applied projects"
             ],
-            "outcome": "You can apply GTM positioning, ICP, and value messaging in a real project and defend your trade-offs."
+            "outcome": "Plan a phased launch with positioning, team readiness, risks and a rollback point."
           },
           "instructionMarkdown": null,
           "pluginData": null,
@@ -699,7 +699,7 @@
               "Modular typography scales and line-height rhythm in production or applied projects",
               "8pt spatial grid and consistent spacing cadence in production or applied projects"
             ],
-            "outcome": "You can apply Visual weight: scale, contrast, spacing, and alignment in a real project and defend your trade-offs."
+            "outcome": "Lay out a screen with a type scale, an 8-point grid and a clear order of attention."
           },
           "instructionMarkdown": null,
           "pluginData": null,
@@ -756,7 +756,7 @@
               "Hug contents vs fill container vs fixed sizing in production or applied projects",
               "Responsive frame constraints and nested layouts in production or applied projects"
             ],
-            "outcome": "You can apply Figma Auto-Layout padding, gap, and wrap rules in a real project and defend your trade-offs."
+            "outcome": "Build a responsive Figma component with Auto Layout, variants and component properties."
           },
           "instructionMarkdown": null,
           "pluginData": null,
@@ -837,7 +837,7 @@
               "Figma Variables for light, dark, and brand modes in production or applied projects",
               "Color, spacing, radius, and elevation token scales in production or applied projects"
             ],
-            "outcome": "You can apply Primitive vs semantic vs component token tiers in a real project and defend your trade-offs."
+            "outcome": "Set up primitive, semantic and component tokens that support light, dark and brand themes."
           },
           "instructionMarkdown": null,
           "pluginData": null,
@@ -894,7 +894,7 @@
               "WCAG 2.2 AA contrast ratios (4.5:1 text, 3:1 UI) in production or applied projects",
               "Keyboard tab order and visible focus indicators in production or applied projects"
             ],
-            "outcome": "You can apply Interactive flow linking and Smart Animate states in a real project and defend your trade-offs."
+            "outcome": "Hand off an interactive prototype that meets WCAG 2.2 AA contrast, focus and keyboard rules."
           },
           "instructionMarkdown": null,
           "pluginData": null,
@@ -1004,7 +1004,7 @@
               "Pre-agreed feature flag rollback thresholds in production or applied projects",
               "Post-launch telemetry triage and iteration backlogs in production or applied projects"
             ],
-            "outcome": "You can apply Launch readiness checklists across PM, Design, Eng in a real project and defend your trade-offs."
+            "outcome": "Run a launch review with rollback limits and turn the results into a portfolio case study."
           },
           "instructionMarkdown": null,
           "pluginData": null,

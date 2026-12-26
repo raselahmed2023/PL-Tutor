@@ -77,7 +77,7 @@
               "Module boundaries in production or applied projects",
               "Async concurrency in production or applied projects"
             ],
-            "outcome": "You can apply Strict TypeScript modeling in a real project and defend your trade-offs."
+            "outcome": "Model data with strict TypeScript types and handle async errors and configuration predictably."
           },
           "instructionMarkdown": null,
           "pluginData": null,
@@ -104,7 +104,7 @@
               "Input validation in production or applied projects",
               "Error shapes in production or applied projects"
             ],
-            "outcome": "You can apply Domain boundaries in a real project and defend your trade-offs."
+            "outcome": "Draw a service boundary with validated input, one error shape and a place to test it."
           },
           "instructionMarkdown": null,
           "pluginData": null,
@@ -185,7 +185,7 @@
               "Middleware ordering in production or applied projects",
               "Schema validation in production or applied projects"
             ],
-            "outcome": "You can apply Routing structure in a real project and defend your trade-offs."
+            "outcome": "Build an Express API with ordered middleware, schema validation, one error format and rate limits."
           },
           "instructionMarkdown": null,
           "pluginData": null,
@@ -266,7 +266,7 @@
               "Foreign keys and constraints in production or applied projects",
               "Drizzle schema in production or applied projects"
             ],
-            "outcome": "You can apply Normalization in a real project and defend your trade-offs."
+            "outcome": "Design a normalized schema with constraints in Drizzle and change it safely through migrations."
           },
           "instructionMarkdown": null,
           "pluginData": null,
@@ -294,7 +294,7 @@
               "Locking basics in production or applied projects",
               "Composite indexes in production or applied projects"
             ],
-            "outcome": "You can apply Isolation levels in a real project and defend your trade-offs."
+            "outcome": "Use transactions, composite indexes and EXPLAIN plans to keep queries correct and fast."
           },
           "instructionMarkdown": null,
           "pluginData": null,
@@ -375,7 +375,7 @@
               "Session cookies in production or applied projects",
               "Role checks in production or applied projects"
             ],
-            "outcome": "You can apply OAuth flows in a real project and defend your trade-offs."
+            "outcome": "Sign users in with OAuth and session cookies and check role and tenant on every request."
           },
           "instructionMarkdown": null,
           "pluginData": null,
@@ -456,7 +456,7 @@
               "Route handlers in production or applied projects",
               "Streaming responses in production or applied projects"
             ],
-            "outcome": "You can apply Server components in a real project and defend your trade-offs."
+            "outcome": "Build an App Router page that streams its response and refreshes its cached data correctly."
           },
           "instructionMarkdown": null,
           "pluginData": null,
@@ -483,7 +483,7 @@
               "Retrieval evaluation in production or applied projects",
               "Tool schemas in production or applied projects"
             ],
-            "outcome": "You can apply Chunking strategies in a real project and defend your trade-offs."
+            "outcome": "Design a RAG pipeline with tested retrieval, strict tool schemas and defenses against prompt injection."
           },
           "instructionMarkdown": null,
           "pluginData": null,
@@ -511,7 +511,7 @@
               "Client-only BYOK headers in production or applied projects",
               "Structured output validation in production or applied projects"
             ],
-            "outcome": "You can apply Provider routing in a real project and defend your trade-offs."
+            "outcome": "Route AI requests across providers with user-supplied keys, validated output and a streaming fallback."
           },
           "instructionMarkdown": null,
           "pluginData": null,
@@ -592,7 +592,7 @@
               "Reverse proxy routing in production or applied projects",
               "CI pipelines in production or applied projects"
             ],
-            "outcome": "You can apply Container builds in a real project and defend your trade-offs."
+            "outcome": "Ship an app in containers behind NGINX with a CI pipeline, health checks, metrics and logs."
           },
           "instructionMarkdown": null,
           "pluginData": null,
@@ -685,7 +685,7 @@
               "Queues and workers in production or applied projects",
               "Caching layers in production or applied projects"
             ],
-            "outcome": "You can apply Capacity estimation in a real project and defend your trade-offs."
+            "outcome": "Sketch an AI product's architecture with capacity estimates, queues, caches and a cost limit."
           },
           "instructionMarkdown": null,
           "pluginData": null,
@@ -713,7 +713,7 @@
               "Contract tests in production or applied projects",
               "Fixtures and factories in production or applied projects"
             ],
-            "outcome": "You can apply Unit vs integration tests in a real project and defend your trade-offs."
+            "outcome": "Choose the right mix of unit, integration and contract tests and enforce it as a CI gate."
           },
           "instructionMarkdown": null,
           "pluginData": null,

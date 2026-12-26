@@ -66,7 +66,7 @@
               "Absolute vs relative references in production or applied projects",
               "Pivot tables in production or applied projects"
             ],
-            "outcome": "You can apply Lookup functions in a real project and defend your trade-offs."
+            "outcome": "Summarize a raw spreadsheet with lookups, pivot tables, slicers and basic statistics."
           },
           "instructionMarkdown": null,
           "pluginData": null,
@@ -94,7 +94,7 @@
               "Duplicate handling in production or applied projects",
               "Date and text parsing in production or applied projects"
             ],
-            "outcome": "You can apply Power Query basics in a real project and defend your trade-offs."
+            "outcome": "Clean duplicates, dates and text with Power Query and compare scenarios in Excel."
           },
           "instructionMarkdown": null,
           "pluginData": null,
@@ -175,7 +175,7 @@
               "Relationships and cardinality in production or applied projects",
               "DAX base measures in production or applied projects"
             ],
-            "outcome": "You can apply Star schema modeling in a real project and defend your trade-offs."
+            "outcome": "Build a star-schema model in Power BI with reusable DAX measures and row-level security."
           },
           "instructionMarkdown": null,
           "pluginData": null,
@@ -202,7 +202,7 @@
               "Visual hierarchy in production or applied projects",
               "KPI selection in production or applied projects"
             ],
-            "outcome": "You can apply Audience questions in a real project and defend your trade-offs."
+            "outcome": "Design a dashboard page that answers one audience question with the few KPIs that matter."
           },
           "instructionMarkdown": null,
           "pluginData": null,
@@ -283,7 +283,7 @@
               "GROUP BY and HAVING in production or applied projects",
               "Subqueries in production or applied projects"
             ],
-            "outcome": "You can apply INNER vs LEFT joins in a real project and defend your trade-offs."
+            "outcome": "Join and aggregate several tables with CTEs without counting rows twice."
           },
           "instructionMarkdown": null,
           "pluginData": null,
@@ -311,7 +311,7 @@
               "Running totals in production or applied projects",
               "Ranking functions in production or applied projects"
             ],
-            "outcome": "You can apply Window partitions in a real project and defend your trade-offs."
+            "outcome": "Write running totals and rankings with window functions and read an EXPLAIN plan to speed them up."
           },
           "instructionMarkdown": null,
           "pluginData": null,
@@ -421,7 +421,7 @@
               "Missing-value analysis in production or applied projects",
               "Type conversion in production or applied projects"
             ],
-            "outcome": "You can apply DataFrame inspection in a real project and defend your trade-offs."
+            "outcome": "Explore a new dataset in pandas: check types and missing values, group it and plot it."
           },
           "instructionMarkdown": null,
           "pluginData": null,
@@ -448,7 +448,7 @@
               "Hypothesis framing in production or applied projects",
               "Outlier investigation in production or applied projects"
             ],
-            "outcome": "You can apply Profiling data quality in a real project and defend your trade-offs."
+            "outcome": "Take a raw CSV to an insight you have tested, documented and tied to an action."
           },
           "instructionMarkdown": null,
           "pluginData": null,
@@ -541,7 +541,7 @@
               "Dashboard narratives in production or applied projects",
               "Stakeholder trade-offs in production or applied projects"
             ],
-            "outcome": "You can apply Executive summaries in a real project and defend your trade-offs."
+            "outcome": "Write a short executive summary that states the finding, the trade-off and your recommendation."
           },
           "instructionMarkdown": null,
           "pluginData": null,

@@ -61,7 +61,7 @@
               "Fact table grain definition and additive measures in production or applied projects",
               "Star schema vs snowflake schema trade-offs in production or applied projects"
             ],
-            "outcome": "You can apply OLTP transactional vs OLAP analytical systems in a real project and defend your trade-offs."
+            "outcome": "Design a star schema with a clear fact grain, conformed dimensions and the right SCD type."
           },
           "instructionMarkdown": null,
           "pluginData": null,
@@ -118,7 +118,7 @@
               "Window functions: OVER, PARTITION BY, ORDER BY in production or applied projects",
               "Ranking, lead/lag, and period-over-period comparisons in production or applied projects"
             ],
-            "outcome": "You can apply Modular analytical SQL with Common Table Expressions in a real project and defend your trade-offs."
+            "outcome": "Write analytical SQL with CTEs and window functions for rankings, rolling trends and retention cohorts."
           },
           "instructionMarkdown": null,
           "pluginData": null,
@@ -199,7 +199,7 @@
               "Staging, intermediate, and mart transformation layers in production or applied projects",
               "Incremental loading with high-watermark checkpoints in production or applied projects"
             ],
-            "outcome": "You can apply ETL vs cloud-warehouse ELT architecture in a real project and defend your trade-offs."
+            "outcome": "Build an incremental ELT load that can be retried safely and that reports stale or broken data."
           },
           "instructionMarkdown": null,
           "pluginData": null,
@@ -256,7 +256,7 @@
               "North Star vs diagnostic operational KPIs in production or applied projects",
               "Writing unambiguous numerator/denominator metric specs in production or applied projects"
             ],
-            "outcome": "You can apply Decomposing revenue and retention into KPI driver trees in a real project and defend your trade-offs."
+            "outcome": "Break a business goal into a KPI tree and define every metric once in a semantic layer."
           },
           "instructionMarkdown": null,
           "pluginData": null,
@@ -366,7 +366,7 @@
               "Preserving SQL query folding for fast refreshes in production or applied projects",
               "Star-schema 1-to-many relationships in Power BI in production or applied projects"
             ],
-            "outcome": "You can apply Power Query M shaping, merging, and appending in a real project and defend your trade-offs."
+            "outcome": "Shape data in Power Query without breaking query folding and connect it in a clean star model."
           },
           "instructionMarkdown": null,
           "pluginData": null,
@@ -423,7 +423,7 @@
               "CALCULATE filter overrides and context transition in production or applied projects",
               "Iterator functions: SUMX, AVERAGEX, RANKX in production or applied projects"
             ],
-            "outcome": "You can apply Row context vs filter context fundamentals in a real project and defend your trade-offs."
+            "outcome": "Write DAX measures that use filter context, CALCULATE and time intelligence correctly."
           },
           "instructionMarkdown": null,
           "pluginData": null,
@@ -504,7 +504,7 @@
               "Interactive parameters, sets, and action filters in production or applied projects",
               "Looker LookML views, explores, and governed measures in production or applied projects"
             ],
-            "outcome": "You can apply Tableau FIXED, INCLUDE, and EXCLUDE LOD expressions in a real project and defend your trade-offs."
+            "outcome": "Build an interactive Tableau or Looker dashboard with LOD expressions, parameters and governed measures."
           },
           "instructionMarkdown": null,
           "pluginData": null,
@@ -561,7 +561,7 @@
               "Writing concise KPI variance narratives (what, why, action) in production or applied projects",
               "Structuring executive overview -> diagnostic -> row detail in production or applied projects"
             ],
-            "outcome": "You can apply Action-oriented insight headlines vs generic titles in a real project and defend your trade-offs."
+            "outcome": "Present a KPI change with a clear headline, its causes and the action you recommend."
           },
           "instructionMarkdown": null,
           "pluginData": null,

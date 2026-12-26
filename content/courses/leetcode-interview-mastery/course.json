@@ -69,7 +69,7 @@
               "Frequency counters and canonical anagram keys in production or applied projects",
               "Bucket sort for O(n) Top-K frequent elements in production or applied projects"
             ],
-            "outcome": "You can apply O(1) hash complement lookups (Two Sum pattern) in a real project and defend your trade-offs."
+            "outcome": "Replace nested loops with hash maps, frequency counts, bucket sort and prefix sums."
           },
           "instructionMarkdown": null,
           "pluginData": {
@@ -134,7 +134,7 @@
               "Sorting + deduplication skip rules in 3Sum in production or applied projects",
               "Variable sliding window expand/shrink invariants in production or applied projects"
             ],
-            "outcome": "You can apply Opposite-ends two pointers on sorted arrays and strings in a real project and defend your trade-offs."
+            "outcome": "Solve pair and substring problems in one pass with two pointers or a sliding window."
           },
           "instructionMarkdown": null,
           "pluginData": {
@@ -223,7 +223,7 @@
               "O(1) Min Stack state pairing in production or applied projects",
               "Monotonic decreasing stack for next warmer day in production or applied projects"
             ],
-            "outcome": "You can apply LIFO bracket matching and RPN stack evaluation in a real project and defend your trade-offs."
+            "outcome": "Use a stack or monotonic stack for matching, next-greater and histogram problems, and explain the O(n) cost."
           },
           "instructionMarkdown": null,
           "pluginData": {
@@ -288,7 +288,7 @@
               "Treating a sorted 2D matrix as a 1D index space in production or applied projects",
               "Binary search on monotonic feasibility answers (Koko) in production or applied projects"
             ],
-            "outcome": "You can apply Classic binary search and overflow-safe midpoints in a real project and defend your trade-offs."
+            "outcome": "Write a bug-free binary search on arrays, matrices, rotated arrays and answer ranges."
           },
           "instructionMarkdown": null,
           "pluginData": {
@@ -353,7 +353,7 @@
               "Iterative and recursive in-place list reversal in production or applied projects",
               "Floyd fast-and-slow pointer cycle detection in production or applied projects"
             ],
-            "outcome": "You can apply Sentinel dummy heads for clean edge handling in a real project and defend your trade-offs."
+            "outcome": "Reverse, merge and repair linked lists with dummy nodes and fast-slow pointers, and build an LRU cache."
           },
           "instructionMarkdown": null,
           "pluginData": {
@@ -471,7 +471,7 @@
               "Level-order BFS snapshots with FIFO queues in production or applied projects",
               "Mirroring and recursive subtree height calculation in production or applied projects"
             ],
-            "outcome": "You can apply Preorder, inorder, and postorder DFS patterns in a real project and defend your trade-offs."
+            "outcome": "Choose top-down bounds or bottom-up results for tree depth, BST validation and common-ancestor problems."
           },
           "instructionMarkdown": null,
           "pluginData": {
@@ -536,7 +536,7 @@
               "Wildcard '.' DFS branching over Trie children in production or applied projects",
               "K-sized min-heap for Kth largest element in production or applied projects"
             ],
-            "outcome": "You can apply Trie node design for O(L) prefix and word lookup in a real project and defend your trade-offs."
+            "outcome": "Build a trie for prefix search and use heaps for top-k and streaming-median problems."
           },
           "instructionMarkdown": null,
           "pluginData": {
@@ -625,7 +625,7 @@
               "Subsets vs combinations vs permutations branching in production or applied projects",
               "Sorting and skipping duplicates cleanly in production or applied projects"
             ],
-            "outcome": "You can apply Choose-explore-unchoose recursion tree template in a real project and defend your trade-offs."
+            "outcome": "Write one choose-explore-unchoose template for subsets, permutations, grid search and N-Queens."
           },
           "instructionMarkdown": null,
           "pluginData": {
@@ -690,7 +690,7 @@
               "Connected components and flood fill on 2D grids in production or applied projects",
               "Cloning cyclic graphs with old->new node maps in production or applied projects"
             ],
-            "outcome": "You can apply Adjacency list representation and visited cycle guards in a real project and defend your trade-offs."
+            "outcome": "Recognize which graph tool fits a problem: flood fill, multi-source BFS, topological sort or union-find."
           },
           "instructionMarkdown": null,
           "pluginData": {
@@ -808,7 +808,7 @@
               "Top-down memoization vs bottom-up tabulation in production or applied projects",
               "Linear decision recurrences (Climbing Stairs, House Robber) in production or applied projects"
             ],
-            "outcome": "You can apply Recognizing optimal substructure and overlapping states in a real project and defend your trade-offs."
+            "outcome": "Define dp[i], its base cases and its transition, then solve it by memoization and by tabulation."
           },
           "instructionMarkdown": null,
           "pluginData": {
@@ -873,7 +873,7 @@
               "Longest Common Subsequence (LCS) match/skip table in production or applied projects",
               "Edit Distance insert/delete/replace transitions in production or applied projects"
             ],
-            "outcome": "You can apply 2D grid path counting and rolling 1D row optimization in a real project and defend your trade-offs."
+            "outcome": "Fill a 2D DP table for grid paths, LCS, edit distance and subset-sum problems."
           },
           "instructionMarkdown": null,
           "pluginData": {
@@ -962,7 +962,7 @@
               "Greedy reach envelope for Jump Game in production or applied projects",
               "Sorting intervals by start time to merge/insert in production or applied projects"
             ],
-            "outcome": "You can apply Kadane's algorithm for maximum subarray sum in a real project and defend your trade-offs."
+            "outcome": "Decide when a greedy rule is safe and solve interval, jump and maximum-subarray problems with it."
           },
           "instructionMarkdown": null,
           "pluginData": {
@@ -1027,7 +1027,7 @@
               "Brian Kernighan bit clearing n & (n - 1) in production or applied projects",
               "DP bit counting relation bits[i >> 1] + (i & 1) in production or applied projects"
             ],
-            "outcome": "You can apply XOR cancellation (a ^ a = 0) for unpaired/missing numbers in a real project and defend your trade-offs."
+            "outcome": "Use XOR, masks and bit clearing, and pace a 45-minute interview from clarifying to testing."
           },
           "instructionMarkdown": null,
           "pluginData": {

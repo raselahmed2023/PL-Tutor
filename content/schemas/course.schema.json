@@ -2,7 +2,13 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://pl-academy.org/schemas/course.schema.json",
   "title": "PL Academy Course Bundle Schemas",
-  "description": "Schema definitions for modular course bundles under content/courses/<course-slug>/",
+  "description": "The four files of a course folder under content/courses/<course-slug>/. npm run validate:content checks more, such as positions and hours.",
+  "anyOf": [
+    { "$ref": "#/$defs/course" },
+    { "$ref": "#/$defs/videos" },
+    { "$ref": "#/$defs/readings" },
+    { "$ref": "#/$defs/quizzes" }
+  ],
   "$defs": {
     "youtubeId": {
       "type": "string",
@@ -137,6 +143,8 @@
               "sourcing": { "type": ["object", "null"] },
               "videos": {
                 "type": "array",
+                "minItems": 1,
+                "maxItems": 8,
                 "items": {
                   "type": "object",
                   "required": ["orderIndex", "youtubeVideoId", "title", "durationSeconds"],
@@ -218,10 +226,11 @@
               "moduleOrder": { "type": "integer", "minimum": 1 },
               "itemOrder": { "type": "integer", "minimum": 1 },
               "title": { "type": "string", "minLength": 1 },
-              "passThreshold": { "type": "integer", "minimum": 1, "maximum": 100 },
+              "passThreshold": { "const": 90 },
               "questions": {
                 "type": "array",
                 "minItems": 20,
+                "maxItems": 20,
                 "items": {
                   "type": "object",
                   "required": ["id", "prompt", "options", "correctIndex", "explanation", "skill", "topic", "objective", "difficulty"],

@@ -68,7 +68,7 @@
               "Two pointers in production or applied projects",
               "Variable sliding window in production or applied projects"
             ],
-            "outcome": "You can apply Complexity analysis in a real project and defend your trade-offs."
+            "outcome": "Solve array problems in linear time with two pointers, sliding windows and prefix sums."
           },
           "instructionMarkdown": null,
           "pluginData": null,
@@ -95,7 +95,7 @@
               "Space-time trade-offs in production or applied projects",
               "Hash map invariants in production or applied projects"
             ],
-            "outcome": "You can apply Amortized analysis in a real project and defend your trade-offs."
+            "outcome": "Compare the time and space cost of two solutions and spot hidden quadratic loops."
           },
           "instructionMarkdown": null,
           "pluginData": null,
@@ -176,7 +176,7 @@
               "Queue and deque in production or applied projects",
               "Monotonic stack in production or applied projects"
             ],
-            "outcome": "You can apply Stack invariants in a real project and defend your trade-offs."
+            "outcome": "Use stacks, queues and a monotonic stack for bracket matching and next-greater-element problems."
           },
           "instructionMarkdown": null,
           "pluginData": null,
@@ -204,7 +204,7 @@
               "Dummy heads in production or applied projects",
               "Fast and slow pointers in production or applied projects"
             ],
-            "outcome": "You can apply Singly and doubly linked lists in a real project and defend your trade-offs."
+            "outcome": "Reverse a linked list in place and detect a cycle without losing a node."
           },
           "instructionMarkdown": null,
           "pluginData": null,
@@ -285,7 +285,7 @@
               "Level order BFS in production or applied projects",
               "BST invariants in production or applied projects"
             ],
-            "outcome": "You can apply Preorder, inorder, postorder in a real project and defend your trade-offs."
+            "outcome": "Choose the right tree traversal and return value for BST, diameter and common-ancestor problems."
           },
           "instructionMarkdown": null,
           "pluginData": null,
@@ -313,7 +313,7 @@
               "Connected components in production or applied projects",
               "Cycle detection in production or applied projects"
             ],
-            "outcome": "You can apply Adjacency lists in a real project and defend your trade-offs."
+            "outcome": "Model a problem as a graph and solve it with BFS, DFS or a topological sort."
           },
           "instructionMarkdown": null,
           "pluginData": null,
@@ -423,7 +423,7 @@
               "1D DP in production or applied projects",
               "Grid DP in production or applied projects"
             ],
-            "outcome": "You can apply Memoization vs tabulation in a real project and defend your trade-offs."
+            "outcome": "Name the state and the transition of a DP problem and code it top-down or bottom-up."
           },
           "instructionMarkdown": null,
           "pluginData": null,
@@ -451,7 +451,7 @@
               "Backtracking templates in production or applied projects",
               "Pruning in production or applied projects"
             ],
-            "outcome": "You can apply Greedy exchange arguments in a real project and defend your trade-offs."
+            "outcome": "Decide between greedy and backtracking, prune the search and explain your reasoning aloud."
           },
           "instructionMarkdown": null,
           "pluginData": null,

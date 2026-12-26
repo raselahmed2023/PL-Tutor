@@ -70,7 +70,7 @@
               "Gradients and optimization in production or applied projects",
               "Probability distributions in production or applied projects"
             ],
-            "outcome": "You can apply Vectors and matrices in a real project and defend your trade-offs."
+            "outcome": "Explain how vectors, gradients, probability and the loss function work together when a model learns."
           },
           "instructionMarkdown": null,
           "pluginData": null,
@@ -98,7 +98,7 @@
               "Feature pipelines in production or applied projects",
               "Metric selection in production or applied projects"
             ],
-            "outcome": "You can apply Train-validation-test split in a real project and defend your trade-offs."
+            "outcome": "Build a scikit-learn baseline pipeline with a clean data split, cross-validation and a metric that fits the task."
           },
           "instructionMarkdown": null,
           "pluginData": null,
@@ -179,7 +179,7 @@
               "Tree ensembles in production or applied projects",
               "Precision and recall in production or applied projects"
             ],
-            "outcome": "You can apply Linear and logistic regression in a real project and defend your trade-offs."
+            "outcome": "Train regression, logistic and tree models and choose the metric and threshold from the cost of each error."
           },
           "instructionMarkdown": null,
           "pluginData": null,
@@ -206,7 +206,7 @@
               "Target leakage in production or applied projects",
               "Distribution shift in production or applied projects"
             ],
-            "outcome": "You can apply Bias-variance trade-offs in a real project and defend your trade-offs."
+            "outcome": "Find data leakage, distribution shift and overfitting before you start tuning a model."
           },
           "instructionMarkdown": null,
           "pluginData": null,
@@ -316,7 +316,7 @@
               "Experiment tracking in production or applied projects",
               "Model registry in production or applied projects"
             ],
-            "outcome": "You can apply Feature pipelines in a real project and defend your trade-offs."
+            "outcome": "Track experiments, data versions and registered models so that every release can be reproduced."
           },
           "instructionMarkdown": null,
           "pluginData": null,
@@ -344,7 +344,7 @@
               "Container packaging in production or applied projects",
               "Latency budgets in production or applied projects"
             ],
-            "outcome": "You can apply Model serving APIs in a real project and defend your trade-offs."
+            "outcome": "Serve a model with FastAPI and Docker and plan its latency budget, drift monitoring and rollback."
           },
           "instructionMarkdown": null,
           "pluginData": null,
@@ -466,7 +466,7 @@
               "Systematic literature search in production or applied projects",
               "Research gap mapping in production or applied projects"
             ],
-            "outcome": "You can apply FINER criteria in a real project and defend your trade-offs."
+            "outcome": "Turn a broad interest into one FINER research question backed by a literature review and a gap map."
           },
           "instructionMarkdown": null,
           "pluginData": null,
@@ -494,7 +494,7 @@
               "Ablation design in production or applied projects",
               "Statistical significance in production or applied projects"
             ],
-            "outcome": "You can apply Controlled variables in a real project and defend your trade-offs."
+            "outcome": "Design a controlled experiment with baselines, ablations, error bars and artifacts others can rerun."
           },
           "instructionMarkdown": null,
           "pluginData": null,
@@ -616,7 +616,7 @@
               "Prompt and context evaluation in production or applied projects",
               "Hallucination checks in production or applied projects"
             ],
-            "outcome": "You can apply Retrieval trade-offs in a real project and defend your trade-offs."
+            "outcome": "Measure retrieval quality and hallucinations in an LLM app and add guardrails within a cost budget."
           },
           "instructionMarkdown": null,
           "pluginData": null,
