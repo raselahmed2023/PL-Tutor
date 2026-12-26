@@ -36,7 +36,8 @@ export function ProfessorTou({ course, item }: { course: string; item: Workspace
       current.current?.abort();
       call.current?.stop();
     }
-    function visibility() { if (document.hidden) stop(); }
+    // Another tab gets the microphone back, but a written answer keeps coming.
+    function visibility() { if (document.hidden) call.current?.stop(); }
     window.addEventListener("pagehide", stop);
     document.addEventListener("visibilitychange", visibility);
     return () => {
@@ -57,14 +58,13 @@ export function ProfessorTou({ course, item }: { course: string; item: Workspace
   if (!item.unlocked || item.itemType === "quiz") return null;
 
   function close() {
-    current.current?.abort();
     call.current?.stop();
     setOpen(false);
     launcher.current?.focus();
   }
 
   function request(body: object): RequestInit {
-    const headers = new Headers({ "Content-Type": "application/json", Accept: "text/plain" });
+    const headers = new Headers({ "Content-Type": "application/json" });
     if (byok.config?.provider === provider) {
       headers.set("X-User-AI-Provider", provider);
       headers.set("X-User-AI-Key", byok.config.key);

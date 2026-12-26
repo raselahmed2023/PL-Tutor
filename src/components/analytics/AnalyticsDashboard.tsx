@@ -66,7 +66,7 @@ export function AnalyticsDashboard({ initialData }: { initialData: AnalyticsDash
       <StreakHeader streak={data.streak} />
       <div className={styles.analysisGrid}>
         <section className={styles.panel}>
-          <h2 className={styles.panelTitle}>Active courses · {formatDuration(data.study_seconds)} of study time</h2>
+          <h2 className={styles.panelTitle}>Your courses · {formatDuration(data.study_seconds)} of study time</h2>
           <p className={styles.panelSub}>Time recorded during playback, adjusted for speed.</p>
           <h3 className="mt-4 text-sm font-semibold text-emerald-200">Topics to revisit</h3>
           {data.weak_topics.length ? <ul>{data.weak_topics.map(row =>
@@ -199,7 +199,7 @@ function ModuleDetailsTab({ data, timeZone }: { data: AnalyticsDashboardData; ti
                 </span>
               )}
               <span className={`${styles.badge} ${row.unlocked ? styles.badgeGreen : styles.badgeMuted}`}>
-                {row.unlocked ? "Unlocked" : `Opens ${formatLocalDateTime(row.unlock_at, timeZone)}`}
+                {row.unlocked ? "Unlocked" : row.lock_reason ?? `Opens ${formatLocalDateTime(row.unlock_at, timeZone)}`}
               </span>
             </div>
           </div>
@@ -313,7 +313,7 @@ function QuizMarksTab({ data, timeZone }: { data: AnalyticsDashboardData; timeZo
 
 function VideoWatchTab({ data, timeZone }: { data: AnalyticsDashboardData; timeZone: string }) {
   const rows = data.tabs.video_watch_history;
-  if (!rows.length) return <p className={styles.emptyState}>No class videos are available yet.</p>;
+  if (!rows.length) return <p className={styles.emptyState}>Classes you have started will appear here.</p>;
   return (
     <>
       {rows.map((row) => {

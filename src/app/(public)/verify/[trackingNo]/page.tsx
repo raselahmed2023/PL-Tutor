@@ -2,8 +2,13 @@ import { headers } from "next/headers";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { CertificatePreview } from "@/components/certificate/CertificatePreview";
+import { privatePageMetadata } from "@/lib/site";
+import { trackLabel } from "@/lib/tracks";
 import { getCertificateVerification, normalizeTrackingNumber } from "@/server/verification";
 import styles from "../verify.module.css";
+
+// The learner's name stays out of link previews and search results.
+export const metadata = privatePageMetadata("Certificate record");
 
 async function verificationUrl(trackingNumber: string) {
   let origin = process.env.NEXT_PUBLIC_APP_URL || process.env.BETTER_AUTH_URL;
@@ -43,7 +48,7 @@ export default async function Page({ params }: { params: Promise<{ trackingNo: s
       <dl className={styles.metrics}>
         <div><dt>Quiz average</dt><dd>{certificate.quizAvgPercent}%</dd></div>
         <div><dt>On-time completion</dt><dd>{certificate.onTimeRatePercent}%</dd></div>
-        {certificate.selectedTrack && <div><dt>Specialization</dt><dd>{certificate.selectedTrack === "thesis" ? "Academic / Thesis" : "Industry"}</dd></div>}
+        {certificate.selectedTrack && <div><dt>Specialization</dt><dd>{trackLabel(certificate.selectedTrack)}</dd></div>}
         {certificate.handsOnBadge && <div><dt>Hands-On Experience Badge</dt><dd>Awarded</dd></div>}
       </dl>
       {categories.map(([type, label]) => {

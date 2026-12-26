@@ -8,6 +8,8 @@ import styles from "./admin.module.css";
 interface BlogModerationTabProps {
   adminPosts: AdminBlogPost[];
   studentPosts: AdminBlogPost[];
+  hasMore: boolean;
+  onMore: () => Promise<void>;
   onRefresh: () => Promise<void>;
   onNotify: (text: string, ok?: boolean) => void;
 }
@@ -15,10 +17,13 @@ interface BlogModerationTabProps {
 export function BlogModerationTab({
   adminPosts,
   studentPosts,
+  hasMore,
+  onMore,
   onRefresh,
   onNotify,
 }: BlogModerationTabProps) {
   const [deleting, setDeleting] = useState<string | null>(null);
+  const [loadingMore, setLoadingMore] = useState(false);
 
   async function deletePost(slug: string, title: string) {
     if (deleting) return;
@@ -50,7 +55,7 @@ export function BlogModerationTab({
           </p>
         </div>
         <span className={`${styles.badge} ${styles.badgeMuted}`}>
-          {adminPosts.length + studentPosts.length} posts
+          {adminPosts.length + studentPosts.length} posts{hasMore && " shown"}
         </span>
       </div>
 
@@ -87,6 +92,22 @@ export function BlogModerationTab({
           )}
         </div>
       </div>
+      {hasMore && (
+        <div className={styles.buttonRow} style={{ marginTop: 14 }}>
+          <button
+            type="button"
+            className={`${styles.button} ${styles.buttonGhost}`}
+            disabled={loadingMore}
+            onClick={async () => {
+              setLoadingMore(true);
+              await onMore();
+              setLoadingMore(false);
+            }}
+          >
+            {loadingMore ? "Loading…" : "Show older posts"}
+          </button>
+        </div>
+      )}
     </section>
   );
 }

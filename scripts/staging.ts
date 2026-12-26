@@ -89,8 +89,8 @@ async function run() {
       console.log("Imported", data.courses.length, "drafts, excluding learner and video rows.");
       return;
     }
-    const scripts:Record<string,string> = { source:"scripts/source-videos.ts", "enrich-readings":"scripts/enrich-readings.ts", "export-content":"scripts/export-content.ts", review:"src/db/course-review.ts", report:"scripts/catalog-report.ts", candidates:"scripts/recheck-catalog.ts", academic:"scripts/academic-videos.ts", seed:"src/db/seed.ts", promote:"scripts/promote-staging.ts" };
-    if (!Object.hasOwn(scripts,action)) throw Error("Expected backup, import, source, enrich-readings, export-content, candidates, academic, checkpoints, seed, promote, report or review.");
+    const scripts:Record<string,string> = { source:"scripts/source-videos.ts", "enrich-readings":"scripts/enrich-readings.ts", "export-content":"scripts/export-content.ts", review:"src/db/course-review.ts", report:"scripts/catalog-report.ts", candidates:"scripts/recheck-catalog.ts", academic:"scripts/academic-videos.ts", seed:"src/db/seed.ts", quizzes:"scripts/sync-quizzes.ts", promote:"scripts/promote-staging.ts" };
+    if (!Object.hasOwn(scripts,action)) throw Error("Expected backup, import, source, enrich-readings, export-content, candidates, academic, checkpoints, seed, quizzes, promote, report or review.");
     const env = action === "promote"
       ? { ...process.env, STAGING_DATABASE_URL: process.env.DATABASE_URL ?? "", TARGET_DATABASE_URL: targetDatabaseUrl }
       : process.env;

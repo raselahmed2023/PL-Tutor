@@ -20,11 +20,6 @@ export async function POST(request: Request, { params }: { params: Promise<{ id:
   if (!rawAnswers || typeof rawAnswers !== "object" || Array.isArray(rawAnswers)) {
     return apiError(400, "INVALID_ANSWERS", "Submit answers keyed by question id.");
   }
-  const answers: Record<string, number> = {};
-  for (const [key, value] of Object.entries(rawAnswers as Record<string, unknown>)) {
-    if (typeof value === "number" && Number.isInteger(value)) answers[key] = value;
-  }
-
   const [attempt] = await db.select({
     id: quizAttempts.id,
     enrollmentId: quizAttempts.enrollmentId,
@@ -49,6 +44,11 @@ export async function POST(request: Request, { params }: { params: Promise<{ id:
 
   const snapshot = readSnapshot(attempt.questionsSnapshot);
   if (attempt.passThreshold !== 90 || !validCheckpoint(snapshot)) return apiError(503, "QUIZ_UNAVAILABLE", "This checkpoint needs editorial review.");
+  const answers: Record<string, number> = {};
+  for (const { id: question } of snapshot) {
+    const value: unknown = Object.hasOwn(rawAnswers, question) ? rawAnswers[question] : null;
+    if (typeof value === "number" && Number.isInteger(value)) answers[question] = value;
+  }
 
   const enrollment = await findActiveEnrollment(session.user.id, attempt.courseId);
   if (!enrollment || attempt.enrollmentId !== enrollment.id) return apiError(403, "NOT_ENROLLED", "Enroll in this course to submit its quiz.");

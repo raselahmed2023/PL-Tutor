@@ -1,15 +1,19 @@
 import Link from "next/link";
 import { and, desc, eq, sql } from "drizzle-orm";
-import { certificates, courseRequests, courses, db, notifications } from "@/db";
+import { formatLocalDateTime } from "@/components/analytics/format";
+import { certificates, courseRequests, courses, db, notifications, user as users } from "@/db";
+import { privatePageMetadata } from "@/lib/site";
 import { requirePageAccess } from "@/server/auth-guards";
-import { listActiveEnrollments } from "@/server/enrollment-service";
+import { safeTimeZone } from "@/server/drip-engine";
+import { listEnrollments } from "@/server/enrollment-service";
 import { getWorkspace } from "@/server/workspace";
 
-export const metadata = { title: "Notifications | PL Academy", robots: { index: false } };
+export const metadata = privatePageMetadata("Notifications");
 
 export default async function Notifications() {
   const { user } = await requirePageAccess();
-  const [adminNotices, active, requests, issued] = await Promise.all([
+  const [[learner], adminNotices, active, requests, issued] = await Promise.all([
+    db.select({ timeZone: users.timezone }).from(users).where(eq(users.id, user.id)),
     db.select({
       id: notifications.id,
       title: notifications.title,
@@ -23,7 +27,7 @@ export default async function Notifications() {
       .where(eq(notifications.userId, user.id))
       .orderBy(desc(notifications.createdAt))
       .limit(30),
-    listActiveEnrollments(user.id),
+    listEnrollments(user.id),
     db.select({ id: courseRequests.id, title: courseRequests.title, status: courseRequests.status, slug: courses.slug })
       .from(courseRequests).leftJoin(courses, and(eq(courses.isPublished, true),
         sql`${courses.roadmapMetadata}->>'generation_request_id' = ${courseRequests.id}`))
@@ -87,8 +91,8 @@ export default async function Notifications() {
                 <span className="font-mono text-xs text-emerald-300">
                   {item.courseCode ? `${item.courseCode} · ${item.courseTitle}` : "PL Academy Notice"}
                 </span>
-                <time className="text-xs text-zinc-400" suppressHydrationWarning>
-                  {item.createdAt.toLocaleString()}
+                <time className="text-xs text-zinc-400" dateTime={item.createdAt.toISOString()}>
+                  {formatLocalDateTime(item.createdAt.toISOString(), safeTimeZone(learner?.timeZone))}
                 </time>
               </div>
               <h3 className="mt-1.5 text-base font-semibold text-zinc-100">{item.title}</h3>

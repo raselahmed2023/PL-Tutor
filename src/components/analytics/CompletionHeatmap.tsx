@@ -1,6 +1,6 @@
 "use client";
 
-import { useMemo, useState, type KeyboardEvent } from "react";
+import { useEffect, useMemo, useRef, useState, type KeyboardEvent } from "react";
 import type { HeatmapCell } from "./types";
 import { formatLocalDate, formatLocalTime } from "./format";
 import styles from "./analytics.module.css";
@@ -8,6 +8,11 @@ import styles from "./analytics.module.css";
 export function CompletionHeatmap({ cells, timeZone }: { cells: HeatmapCell[]; timeZone: string }) {
   const [hoveredDate, setHoveredDate] = useState<string | null>(null);
   const [focusedDate, setFocusedDate] = useState<string | null>(null);
+  const scroller = useRef<HTMLDivElement>(null);
+  useEffect(() => {
+    // The newest weeks are at the right end.
+    if (scroller.current) scroller.current.scrollLeft = scroller.current.scrollWidth;
+  }, []);
   const tabDate = cells.some(cell => cell.date === focusedDate) ? focusedDate : cells.at(-1)?.date;
   const hoveredCell = useMemo(
     () => cells.find((cell) => cell.date === hoveredDate) ?? null,
@@ -56,7 +61,7 @@ export function CompletionHeatmap({ cells, timeZone }: { cells: HeatmapCell[]; t
         </div>
       </div>
 
-      <div className={styles.heatmapScroll}>
+      <div className={styles.heatmapScroll} ref={scroller}>
         <div
           className={styles.heatmapGrid}
           role="group"

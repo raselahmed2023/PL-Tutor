@@ -1,10 +1,10 @@
-import type { Metadata } from "next";
 import { redirect } from "next/navigation";
 import { AnalyticsDashboard } from "@/components/analytics/AnalyticsDashboard";
+import { privatePageMetadata } from "@/lib/site";
 import { getAnalyticsDashboard } from "@/server/analytics-service";
 import { getSession } from "@/server/auth-guards";
 
-export const metadata: Metadata = { title: "Analytics · PL Academy" };
+export const metadata = privatePageMetadata("Analytics");
 
 export default async function Page() {
   const session = await getSession();

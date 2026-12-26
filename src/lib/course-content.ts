@@ -2,6 +2,7 @@ import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { z } from "zod";
 import { ALLOWED_PLUGINS, MISSION_TRACKS } from "./admin";
+import { MAX_CLASS_PARTS } from "./class-parts";
 import { courseVideoHours } from "./course-hours";
 import { validQuiz, validRubric, type EditorialQuestion } from "./assessment-quality";
 import { isValidReadingUrl } from "./reading-resources";
@@ -38,6 +39,13 @@ const AssignmentSchema = z.object({
   prompt: z.string().trim().min(1),
   rubric: z.array(RubricCriterionSchema).min(1),
 });
+
+/** Homework without its assignment could never be approved, and the lessons after it would stay locked. */
+const HOMEWORK: Partial<Record<z.infer<typeof ItemTypeSchema>, z.infer<typeof AssignmentSchema>["type"]>> = {
+  assignment: "optional_assignment",
+  project: "module_project",
+  capstone: "final_capstone",
+};
 
 const CourseItemSchema = z.object({
   key: z.string().regex(SLUG_REGEX),
@@ -153,8 +161,8 @@ export const QuizzesJsonSchema = z.object({
     moduleOrder: z.number().int().min(1),
     itemOrder: z.number().int().min(1),
     title: z.string().trim().min(1),
-    passThreshold: z.number().int().min(1).max(100).default(90),
-    questions: z.array(QuestionSchema).min(20, "Each module quiz requires at least 20 MCQs"),
+    passThreshold: z.literal(90).default(90),
+    questions: z.array(QuestionSchema).length(20, "Each module quiz needs exactly 20 questions"),
   })),
 });
 
@@ -302,8 +310,6 @@ export function validateAllCourseBundles(coursesRoot = getCoursesContentRoot()):
     }
 
     const missionMap = new Map(course.missions.map((m) => [m.title, m]));
-    const classKeys = new Set<string>();
-    const quizKeys = new Set<string>();
     const allItemKeys = new Set<string>();
 
     course.modules.forEach((mod, modIdx) => {
@@ -345,12 +351,10 @@ export function validateAllCourseBundles(coursesRoot = getCoursesContentRoot()):
         allItemKeys.add(item.key);
 
         if (item.itemType === "class" || item.itemType === "conceptual_session") {
-          classKeys.add(item.key);
           if (seenClassIndex === -1) seenClassIndex = itemIdx;
           lastTaughtIndex = itemIdx;
         }
         if (item.itemType === "quiz") {
-          quizKeys.add(item.key);
           quizIndex = itemIdx;
         }
         if (item.itemType === "assignment") {
@@ -369,6 +373,14 @@ export function validateAllCourseBundles(coursesRoot = getCoursesContentRoot()):
               message: `Assignment "${item.title}" in "${mod.title}" must precede the module quiz`,
             });
           }
+        }
+        const homework = HOMEWORK[item.itemType];
+        if (item.assignment?.type !== homework) {
+          issues.push({
+            course: dirName,
+            file: "course.json",
+            message: homework ? `"${item.title}" needs an assignment of type "${homework}"` : `"${item.title}" can't have an assignment`,
+          });
         }
         if (item.assignment && !validRubric(item.assignment.rubric)) {
           issues.push({
@@ -400,74 +412,55 @@ export function validateAllCourseBundles(coursesRoot = getCoursesContentRoot()):
       }
     });
 
-    const seenVideoKeys = new Set<string>();
+    const report = (file: string, message: string) => issues.push({ course: dirName, file, message });
+
+    // Every lesson of these types needs one entry, and the entry must sit where course.json has the lesson.
+    function checkEntries(file: string, entries: { itemKey: string; moduleOrder: number; itemOrder: number; title: string }[], types: string[]) {
+      const lessons = new Map(course.modules.flatMap((mod) => mod.items.filter((item) => types.includes(item.itemType))
+        .map((item) => [item.key, { moduleOrder: mod.orderIndex, itemOrder: item.orderIndex, title: item.title }] as const)));
+      const missing = new Set(lessons.keys());
+      for (const entry of entries) {
+        const lesson = lessons.get(entry.itemKey);
+        if (!lesson) report(file, `Unknown itemKey "${entry.itemKey}"`);
+        else if (!missing.delete(entry.itemKey)) report(file, `itemKey "${entry.itemKey}" appears more than once`);
+        else if (lesson.moduleOrder !== entry.moduleOrder || lesson.itemOrder !== entry.itemOrder || lesson.title !== entry.title) {
+          report(file, `"${entry.itemKey}" has another position or title than in course.json`);
+        }
+      }
+      for (const key of missing) report(file, `Missing entry for itemKey "${key}"`);
+    }
+    checkEntries("videos.json", videos.items, ["class", "conceptual_session"]);
+    checkEntries("readings.json", readings.items, ["class", "conceptual_session"]);
+    checkEntries("quizzes.json", quizzes.quizzes, ["quiz"]);
+
     for (const entry of videos.items) {
-      if (!classKeys.has(entry.itemKey)) {
-        issues.push({
-          course: dirName,
-          file: "videos.json",
-          message: `Unknown class itemKey "${entry.itemKey}"`,
-        });
+      if (!entry.videos.length || entry.videos.length > MAX_CLASS_PARTS) {
+        report("videos.json", `"${entry.title}" needs 1 to ${MAX_CLASS_PARTS} videos (found ${entry.videos.length})`);
       }
-      seenVideoKeys.add(entry.itemKey);
+      entry.videos.forEach((video, index) => {
+        if (video.orderIndex !== index + 1) {
+          report("videos.json", `Video ${index + 1} of "${entry.title}" has orderIndex ${video.orderIndex}, expected ${index + 1}`);
+        }
+        const from = video.metadata?.startSeconds ?? 0;
+        const to = video.metadata?.endSeconds ?? video.durationSeconds;
+        if (typeof from !== "number" || typeof to !== "number" || from < 0 || from >= to || to > video.durationSeconds) {
+          report("videos.json", `The section of video ${index + 1} in "${entry.title}" must lie inside the video`);
+        }
+      });
     }
 
-    const seenReadingKeys = new Set<string>();
     for (const entry of readings.items) {
-      if (!classKeys.has(entry.itemKey)) {
-        issues.push({
-          course: dirName,
-          file: "readings.json",
-          message: `Unknown class itemKey "${entry.itemKey}"`,
-        });
-      }
-      if (entry.resources.length > 2) {
-        issues.push({
-          course: dirName,
-          file: "readings.json",
-          message: `Class "${entry.title}" exceeds max 2 reading links (${entry.resources.length})`,
-        });
-      }
       const uniqueUrls = new Set(entry.resources.map((r) => r.url.replace(/\/+$/, "").toLowerCase()));
-      if (uniqueUrls.size !== entry.resources.length) {
-        issues.push({
-          course: dirName,
-          file: "readings.json",
-          message: `Duplicate reading URL in "${entry.title}"`,
-        });
-      }
-      seenReadingKeys.add(entry.itemKey);
+      if (uniqueUrls.size !== entry.resources.length) report("readings.json", `Duplicate reading URL in "${entry.title}"`);
     }
 
-    const seenQuizKeys = new Set<string>();
-    for (const qEntry of quizzes.quizzes) {
-      if (!quizKeys.has(qEntry.itemKey)) {
-        issues.push({
-          course: dirName,
-          file: "quizzes.json",
-          message: `Unknown quiz itemKey "${qEntry.itemKey}"`,
-        });
-      }
-      if (!validQuiz(qEntry.questions as EditorialQuestion[])) {
-        issues.push({
-          course: dirName,
-          file: "quizzes.json",
-          message: `Quiz "${qEntry.title}" failed validQuiz invariant (20+ unique MCQs, valid options & explanations)`,
-        });
-      }
-      seenQuizKeys.add(qEntry.itemKey);
-    }
-    for (const qKey of quizKeys) {
-      if (!seenQuizKeys.has(qKey)) {
-        issues.push({
-          course: dirName,
-          file: "quizzes.json",
-          message: `Missing quiz entry for itemKey "${qKey}"`,
-        });
+    for (const quiz of quizzes.quizzes) {
+      if (!validQuiz(quiz.questions as EditorialQuestion[])) {
+        report("quizzes.json", `Quiz "${quiz.title}" needs 20 different questions with distinct options, a correct answer and an explanation`);
       }
     }
 
-    const hours = courseVideoHours(videos.items.flatMap((entry) => entry.videos.map((video) => video.durationSeconds)));
+    const hours = courseVideoHours(videos.items.flatMap((entry) => entry.videos));
     if (course.totalHours !== hours) {
       issues.push({
         course: dirName,

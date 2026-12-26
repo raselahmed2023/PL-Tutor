@@ -43,7 +43,7 @@ export function CompleteEnrollment({ slug }: { slug: string }) {
   return <main className="mx-auto max-w-lg p-8">
     <h1 className="text-2xl">Enroll in {slug}</h1>
     {error && <p role="alert" className="my-3 text-amber-300">{error}</p>}
-    <button className="my-5 mr-4 rounded-lg bg-emerald-800 px-4 py-3" disabled={busy} onClick={enroll}>
+    <button className="my-5 mr-4 rounded-lg bg-emerald-800 px-4 py-3 text-white" disabled={busy} onClick={enroll}>
       {busy ? "Enrolling…" : "Confirm enrollment"}
     </button>
     <Link href="/dashboard" className="text-emerald-300">My courses</Link>

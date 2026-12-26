@@ -161,6 +161,8 @@ html[data-theme="light"] .public-header { --bar-opacity: 78%; }
   text-decoration: none;
 }
 .profile-dropdown a:hover, .profile-dropdown button:hover { background: var(--accent-tint, #18231d); color: var(--accent-ink, #a7f3d0); }
+.profile-dropdown-error { padding: .35rem .7rem .5rem; font-size: .78rem; line-height: 1.4; color: var(--amber, #fbbf24); }
+html[data-theme="light"] .profile-dropdown .dropdown-logout { color: #b91c1c; }
 .profile-dropdown .dropdown-logout { color: #ef4444; border-top: 1px solid var(--border, #2c3230); border-radius: 0 0 .45rem .45rem; margin-top: .25rem; padding-top: .6rem; }
 .byok-overlay {
   margin: auto; width: min(92%, 27rem); background: transparent; border-radius: .9rem;

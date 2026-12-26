@@ -12,7 +12,7 @@ import { reviewPass, reviewQueries } from "../scripts/review-topics";
 import { validTeachingLanguage } from "../src/server/course-quality";
 import { BLOCKED_MATCHES } from "../src/server/blocked-matches";
 import { validateAllCourseBundles } from "../src/lib/course-content";
-import { buildSessionNaturalKey, parsePromoteOptions, PROMOTE_EXPANSION_CODES, videosEqual } from "../scripts/promote-staging";
+import { buildSessionNaturalKey, parsePromoteOptions, videosEqual } from "../scripts/promote-staging";
 import { parseExportContentOptions, withoutDescriptions } from "../scripts/export-content";
 import { buildReadingResourcesForLesson, parseEnrichOptions } from "../scripts/enrich-readings";
 import { sanitizeReadingResources } from "../src/lib/reading-resources";
@@ -673,9 +673,9 @@ test("Expansion courses register roadmap folders, exclude prose, and build clean
 });
 
 test("Promote staging option parser, natural keys, and idempotent video diff behave safely", () => {
-  assert.deepEqual([...PROMOTE_EXPANSION_CODES], ["PL-PDM-201", "PL-BI-201", "PL-LC-201"]);
   assert.deepEqual(parsePromoteOptions([]), { apply: false, dryRun: true, publish: false, codes: [] });
-  assert.deepEqual(parsePromoteOptions(["--dry-run", "--publish"]), { apply: false, dryRun: true, publish: true, codes: [] });
+  assert.deepEqual(parsePromoteOptions(["--dry-run", "--publish", "PL-BI-201"]), { apply: false, dryRun: true, publish: true, codes: ["PL-BI-201"] });
+  assert.throws(() => parsePromoteOptions(["--publish"]), /Name the courses/);
   assert.deepEqual(
     parsePromoteOptions(["--apply", "--courses=PL-PDM-201,PL-LC-201"]),
     { apply: true, dryRun: false, publish: false, codes: ["PL-PDM-201", "PL-LC-201"] },

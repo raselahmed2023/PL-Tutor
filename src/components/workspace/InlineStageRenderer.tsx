@@ -1,10 +1,13 @@
 "use client";
 
-import { useState } from "react";
+import { formatLocalDateTime } from "@/components/analytics/format";
 import { partLabel } from "@/lib/class-parts";
+import { usefulInsights } from "@/lib/learning-insights";
+import { textLang } from "@/lib/text-lang";
 import { YouTubeClassPlayer } from "./YouTubeClassPlayer";
 import { Rubric } from "./Rubric";
 import { InlineQuizStage } from "./InlineQuizStage";
+import { useDraft } from "./draft";
 import type { WorkspaceItem } from "./types";
 import styles from "./workspace.module.css";
 
@@ -17,6 +20,7 @@ export interface HomeworkSubmissionPayload {
 export interface InlineStageRendererProps {
   item: WorkspaceItem;
   enrollmentId: string;
+  timeZone: string;
   maxPlaybackSpeed: number;
   onComplete: () => Promise<void>;
   onTimestamp: (value: string) => void;
@@ -26,7 +30,7 @@ export interface InlineStageRendererProps {
   nextItem?: WorkspaceItem | null;
   onNext?: () => void;
   onPrevious?: () => void;
-  onHomeworkSubmit?: (payload: HomeworkSubmissionPayload) => void | Promise<void>;
+  onHomeworkSubmit?: (payload: HomeworkSubmissionPayload) => Promise<boolean>;
   onQuizSubmitted?: () => void;
   submitting?: boolean;
   nextDisabled?: boolean;
@@ -40,6 +44,7 @@ function homeworkLabel(title: string) {
 export function InlineStageRenderer({
   item,
   enrollmentId,
+  timeZone,
   maxPlaybackSpeed,
   onComplete,
   onTimestamp,
@@ -54,16 +59,29 @@ export function InlineStageRenderer({
   submitting = false,
   nextDisabled = false,
 }: InlineStageRendererProps) {
-  const [submissionContent, setSubmissionContent] = useState("");
-  const [submissionUrl, setSubmissionUrl] = useState("");
-  const [demoUrl, setDemoUrl] = useState("");
+  const insights = usefulInsights(item);
+  const [submissionContent, setSubmissionContent] = useDraft(enrollmentId, item.id, "answer");
+  const [submissionUrl, setSubmissionUrl] = useDraft(enrollmentId, item.id, "link");
+  const [demoUrl, setDemoUrl] = useDraft(enrollmentId, item.id, "demo");
+
+  async function submitHomework() {
+    const sent = await onHomeworkSubmit?.({
+      submission_content: submissionContent.trim() || undefined,
+      submission_url: submissionUrl.trim() || undefined,
+      demo_url: demoUrl.trim() || undefined,
+    });
+    if (!sent) return;
+    setSubmissionContent("");
+    setSubmissionUrl("");
+    setDemoUrl("");
+  }
 
   const unsubmittedMandatoryHomework = item.requiresSubmissionToAdvance
     && !item.homeworkSubmitted
     && !item.submission;
   const nextBlocked = nextItem ? !nextItem.unlocked || !!nextItem.blockedByHomework : false;
   const lockedReason = unsubmittedMandatoryHomework
-    ? `Submit ${homeworkLabel(item.title)} to unlock the next lesson`
+    ? `Submit ${homeworkLabel(item.title)}. The next lesson opens when it is approved.`
     : nextItem?.lockReason ?? nextItem?.blockedByHomework?.message ?? null;
   const disabled = quizActive || nextDisabled || submitting || unsubmittedMandatoryHomework || nextBlocked || !nextItem;
 
@@ -71,7 +89,7 @@ export function InlineStageRenderer({
     <section className={styles.stage} data-item-type={item.itemType} data-item-id={item.id}>
       <header className={styles.stageHeader}>
         <span className={styles.kicker}>{item.itemType.replaceAll("_", " ")}</span>
-        <h2>{item.title}</h2>
+        <h2 lang={textLang(item.title)}>{item.title}</h2>
       </header>
 
       {item.lockReason && (
@@ -117,33 +135,34 @@ export function InlineStageRenderer({
           <ul className={styles.bullets}>
             {item.topicBullets.map((bullet, index) => {
               const parts = item.videos.length > 1 ? item.videos.flatMap((video, i) => video.covers.includes(index) ? [partLabel(item.title, i + 1)] : []) : [];
-              return <li key={index}>{bullet}{parts.length > 0 && <strong> ({parts.join(", ")})</strong>}</li>;
+              return <li key={index} lang={textLang(bullet)}>{bullet}{parts.length > 0 && <strong> ({parts.join(", ")})</strong>}</li>;
             })}
           </ul>
         </div>
       )}
 
-      {item.learningInsights && (
+      {insights && (
         <div className={styles.section}>
           <h3>Learning Insights</h3>
-          <p>{item.learningInsights.whyLearn}</p>
-          <p>{item.learningInsights.practicalConnection}</p>
-          <ul className={styles.bullets}>{item.learningInsights.applications?.map((application, index) => <li key={index}>{application}</li>)}</ul>
-          <p><strong>Outcome:</strong> {item.learningInsights.outcome}</p>
+          {insights.reasons.map((reason, index) => <p key={index} lang={textLang(reason)}>{reason}</p>)}
+          {insights.applications.length > 0 && <ul className={styles.bullets}>
+            {insights.applications.map((application, index) => <li key={index} lang={textLang(application)}>{application}</li>)}
+          </ul>}
+          {insights.outcome && <p><strong>Outcome:</strong> <span lang={textLang(insights.outcome)}>{insights.outcome}</span></p>}
         </div>
       )}
 
-      {item.instructionMarkdown && (
+      {item.instructionMarkdown && item.instructionMarkdown.trim() !== item.assignment?.prompt.trim() && (
         <div className={styles.section}>
           <h3>Instructions</h3>
-          <p>{item.instructionMarkdown}</p>
+          <p lang={textLang(item.instructionMarkdown)}>{item.instructionMarkdown}</p>
         </div>
       )}
 
       {item.assignment && (
         <div className={styles.section}>
           <h3>{item.requiresSubmissionToAdvance ? "Mandatory Homework" : "Assignment"}</h3>
-          <p className="whitespace-pre-wrap">{item.assignment.prompt}</p>
+          <p className="whitespace-pre-wrap" lang={textLang(item.assignment.prompt)}>{item.assignment.prompt}</p>
           <Rubric value={item.assignment.rubric}/>
           {!item.submission && <p role="status">Not submitted</p>}
           {item.submission && (
@@ -156,7 +175,7 @@ export function InlineStageRenderer({
           {item.submissionHistory.length > 0 && <details data-allow-copy="true" className="mt-3">
             <summary>My submissions ({item.submissionHistory.length})</summary>
             {item.submissionHistory.map(entry => <article key={entry.id} className="my-3 rounded-xl border border-white/10 p-3">
-              <p><time suppressHydrationWarning>{new Date(entry.createdAt).toLocaleString()}</time> · {entry.adminStatus.replaceAll("_", " ")} {entry.score != null && `· ${entry.score}/100`}</p>
+              <p><time dateTime={entry.createdAt}>{formatLocalDateTime(entry.createdAt, timeZone)}</time> · {entry.adminStatus.replaceAll("_", " ")} {entry.score != null && `· ${entry.score}/100`}</p>
               <p className="whitespace-pre-wrap">{entry.submissionContent}</p>
               {entry.submissionUrl && /^https?:\/\//i.test(entry.submissionUrl) && <a className="mr-4 underline" href={entry.submissionUrl} rel="noopener noreferrer" target="_blank">Submitted work</a>}
               {entry.demoUrl && /^https?:\/\//i.test(entry.demoUrl) && <a className="underline" href={entry.demoUrl} rel="noopener noreferrer" target="_blank">Live demo</a>}
@@ -183,11 +202,7 @@ export function InlineStageRenderer({
                 type="button"
                 className={styles.button}
                 disabled={submitting || (!submissionContent.trim() && !submissionUrl.trim() && !demoUrl.trim())}
-                onClick={() => onHomeworkSubmit?.({
-                  submission_content: submissionContent.trim() || undefined,
-                  submission_url: submissionUrl.trim() || undefined,
-                  demo_url: demoUrl.trim() || undefined,
-                })}
+                onClick={() => void submitHomework()}
               >
                 {submitting ? "Submitting..." : item.submission ? "Resubmit work" : "Submit work"}
               </button>

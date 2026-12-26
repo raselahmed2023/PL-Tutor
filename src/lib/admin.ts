@@ -1,3 +1,6 @@
+/** The most submissions the review list loads at once. */
+export const REVIEW_QUEUE_LIMIT = 200;
+
 export const ALLOWED_PLUGINS = [
   "dsa_visualizer",
   "leetcode",

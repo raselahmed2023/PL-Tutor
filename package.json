@@ -11,7 +11,6 @@
     "test": "node --import tsx --test tests/*.test.ts",
     "db:generate": "drizzle-kit generate",
     "db:migrate": "drizzle-kit migrate",
-    "db:push": "drizzle-kit push",
     "db:studio": "drizzle-kit studio",
     "db:seed": "node --import tsx src/db/seed.ts",
     "db:resync-videos": "node --import tsx src/db/resync-youtube-links.ts",
@@ -19,13 +18,15 @@
     "typecheck": "next typegen && tsc --noEmit",
     "db:stage": "node --import tsx scripts/staging.ts",
     "db:quizzes": "node --import tsx scripts/sync-quizzes.ts",
+    "db:texts": "node --import tsx scripts/sync-quizzes.ts --texts",
     "db:baseline": "node --import tsx src/db/baseline.ts",
     "test:journey": "node --import tsx scripts/learner-journey.ts",
     "test:migrations": "node --import tsx scripts/verify-migrations.ts",
     "test:publication": "node --import tsx scripts/verify-publication.ts",
     "test:fixture": "node --import tsx scripts/fixture-server.ts --serve",
     "test:viewports": "node --import tsx scripts/check-viewports.ts",
-    "test:portal": "node --import tsx scripts/check-portal.ts"
+    "test:portal": "node --import tsx scripts/check-portal.ts",
+    "test:access": "node --import tsx scripts/check-access.ts"
   },
   "dependencies": {
     "@ai-sdk/anthropic": "^4.0.120",

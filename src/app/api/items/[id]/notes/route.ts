@@ -1,8 +1,11 @@
 import { and, asc, eq } from "drizzle-orm";
 import { db, lessonNotes } from "@/db";
+import { checkLimit } from "@/server/api-limit";
 import { apiError } from "@/server/api-skeleton";
 import { getSession } from "@/server/auth-guards";
 import { canAccessStudyTools } from "@/server/workspace";
+
+const NOTES_PER_LESSON = 200;
 
 export async function GET(_request: Request, { params }: { params: Promise<{ id: string }> }) {
   const session = await getSession();
@@ -47,7 +50,14 @@ export async function POST(request: Request, { params }: { params: Promise<{ id:
     return apiError(404, "ITEM_NOT_FOUND", "This lesson is unavailable.");
   }
 
+  const limited = await checkLimit(session.user.id, "note");
+  if (limited) return limited;
+
   try {
+    const saved = await db.$count(lessonNotes, and(eq(lessonNotes.userId, session.user.id), eq(lessonNotes.moduleItemId, id)));
+    if (saved >= NOTES_PER_LESSON) {
+      return apiError(409, "NOTE_LIMIT", `This lesson already has ${NOTES_PER_LESSON} notes. Delete one before you add another.`);
+    }
     const [note] = await db.insert(lessonNotes).values({
       userId: session.user.id,
       moduleItemId: id,

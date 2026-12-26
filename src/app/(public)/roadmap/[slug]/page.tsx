@@ -4,9 +4,10 @@ import { EnrollButton } from "@/components/courses/EnrollButton";
 import { InteractiveRoadmapCanvas } from "@/components/roadmap/InteractiveRoadmapCanvas";
 import { RoadmapShowcase } from "@/components/roadmap/RoadmapShowcase";
 import styles from "@/components/roadmap/roadmap.module.css";
+import { pageMetadata } from "@/lib/site";
 import { getSession } from "@/server/auth-guards";
 import { findActiveEnrollment, slotsAreFull } from "@/server/enrollment-service";
-import { getPublishedRoadmap } from "@/server/public-courses";
+import { getPublishedRoadmap, getPublishedSummary } from "@/server/public-courses";
 
 const SHOWCASE_CODES = [
   "PL-FIN-101",
@@ -21,6 +22,13 @@ const SHOWCASE_CODES = [
   "PL-CHN-101",
   "PL-ARA-101",
 ];
+
+export async function generateMetadata({ params }: PageProps<"/roadmap/[slug]">) {
+  const { slug } = await params;
+  const course = await getPublishedSummary(slug);
+  if (!course) notFound();
+  return pageMetadata(course.title + " roadmap", course.summary, "/roadmap/" + encodeURIComponent(slug));
+}
 
 export default async function RoadmapPage({ params }: PageProps<"/roadmap/[slug]">) {
   const { slug } = await params;

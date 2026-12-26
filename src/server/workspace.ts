@@ -1,4 +1,4 @@
-import { and, asc, desc, eq, isNotNull, isNull } from "drizzle-orm";
+import { and, asc, desc, eq, getTableColumns, isNotNull, isNull, sql } from "drizzle-orm";
 import {
   assignments,
   assignmentSubmissions,
@@ -18,6 +18,7 @@ import {
 import {
   computeSequentialHomeworkGate,
   computeUnlockAt,
+  HOUR_MS,
   safeTimeZone,
   type EarlyUnlockHours,
   type HomeworkGateLock,
@@ -27,7 +28,7 @@ import { workspaceVideo } from "./workspace-video";
 import type { Playback } from "@/lib/playback";
 import { sanitizeReadingResources, type ReadingResource } from "@/lib/reading-resources";
 import { findActiveEnrollment, hasFullAccess, type SelectedTrack } from "./enrollment-service";
-import { isBranchTrack } from "@/lib/tracks";
+import { courseBranchTracks, isBranchTrack } from "@/lib/tracks";
 
 export interface LearningInsights {
   whyLearn: string;
@@ -152,6 +153,9 @@ export interface WorkspaceData {
   enrollment: { id: string; activeItemId: string | null; completedAt: string | null; selectedTrack: SelectedTrack | null; startedAt: string };
   /** Every lesson is open: no nightly wait, and no homework or quiz lock. */
   fullAccess: boolean;
+  timeZone: string;
+  /** The modules that appear once the learner has chosen a track. Progress counts them from the start. */
+  later: { modules: number; items: number; quizzes: number };
   needsTrackSelection: boolean;
   canSelectTrack: boolean;
   gemsBalance: number;
@@ -210,6 +214,11 @@ export function foundationComplete(modules: FoundationModule[], branchStart: num
     if (item.itemType === "project" || item.requiresSubmissionToAdvance) return item.submission?.adminStatus === "approved";
     return true;
   }));
+}
+
+/** New content or another time zone can move the schedule. Whatever the learner has already worked on stays open. */
+function staysOpen(lesson: { studied?: boolean; submitted: boolean; quizPassed: boolean }) {
+  return !!lesson.studied || lesson.submitted || lesson.quizPassed;
 }
 
 interface ScheduleMaps {
@@ -327,7 +336,11 @@ export async function getWorkspace(userId: string, slug: string): Promise<Worksp
     .where(eq(modules.courseId, course.id))
     .orderBy(asc(modules.orderIndex), asc(moduleItems.orderIndex));
 
-  const videoRows = await db.select({ video: classVideos }).from(classVideos)
+  // The stored search details are up to 430 KB per course. The player only needs these.
+  const videoRows = await db.select({ video: { ...getTableColumns(classVideos),
+    metadata: sql<Record<string, unknown> | null>`jsonb_build_object('startSeconds', ${classVideos.metadata}->'startSeconds',
+      'endSeconds', ${classVideos.metadata}->'endSeconds', 'covers', ${classVideos.metadata}->'covers', 'replacedAt', ${classVideos.metadata}->'replacedAt')`,
+  } }).from(classVideos)
     .innerJoin(moduleItems, eq(moduleItems.id, classVideos.moduleItemId))
     .innerJoin(modules, eq(modules.id, moduleItems.moduleId))
     .where(eq(modules.courseId, course.id))
@@ -439,6 +452,15 @@ export async function getWorkspace(userId: string, slug: string): Promise<Worksp
     return !!mission?.isBonusReward;
   });
 
+  const paths = course.hasDualTrack && !track ? courseBranchTracks(courseMissions).map((key) => {
+    const hidden = courseModules.filter((module) => !includedModules.includes(module)
+      && isModuleInTrack(module.missionId ? missionById.get(module.missionId) : undefined, key, module.orderIndex, branchStart));
+    const items = hidden.flatMap((module) => itemsByModule.get(module.id) ?? []);
+    return { modules: hidden.length, items: items.length, quizzes: items.filter((item) => item.itemType === "quiz").length };
+  }) : [];
+  // The longer track counts, so the percentage never drops after the choice.
+  const later = paths.sort((a, b) => b.items - a.items)[0] ?? { modules: 0, items: 0, quizzes: 0 };
+
   const earlyByItem = new Map(progressRows.map((row) => [row.moduleItemId, row.earlyUnlockHours]));
   const pacingModules = [...coreModules, ...bonusModules];
   const pacingItemsByModule = new Map<string, PacingItem[]>();
@@ -505,10 +527,14 @@ export async function getWorkspace(userId: string, slug: string): Promise<Worksp
       const progress = progressByItem.get(item.id);
       const early = (progress?.earlyUnlockHours ?? 0) as EarlyUnlockHours;
       const unlockAt = fullAccess ? moduleUnlockAt : itemUnlock.get(item.id) ?? moduleUnlockAt;
-      const itemHomeworkLock = fullAccess ? null : homeworkLockByItem.get(item.id) ?? null;
-      const itemIsUnlocked = fullAccess || (gateOpen && !itemHomeworkLock && now >= unlockAt.getTime());
       const quiz = quizByItem.get(item.id) ?? null;
       const assignment = assignmentByItem.get(item.id) ?? null;
+      const alwaysOpen = fullAccess || staysOpen({
+        studied: progress?.isCompleted || !!progress?.playback, submitted: !!assignment && latestSubmission.has(assignment.id),
+        quizPassed: !!quiz && quizPassed,
+      });
+      const itemHomeworkLock = alwaysOpen ? null : homeworkLockByItem.get(item.id) ?? null;
+      const itemIsUnlocked = alwaysOpen || (gateOpen && !itemHomeworkLock && now >= unlockAt.getTime());
       return {
         id: item.id,
         title: item.title,
@@ -539,7 +565,7 @@ export async function getWorkspace(userId: string, slug: string): Promise<Worksp
         unlocked: itemIsUnlocked,
         unlockAt: unlockAt.toISOString(),
         earlyUnlockHours: early,
-        lockReason: !gateOpen ? "Pass the previous quiz first" : itemHomeworkLock?.message ?? null,
+        lockReason: itemIsUnlocked ? null : !gateOpen ? "Pass the previous quiz first" : itemHomeworkLock?.message ?? null,
         blockedByHomework: itemHomeworkLock,
         requiresSubmissionToAdvance: !fullAccess && homeworkGateItemIds.has(item.id),
         homeworkSubmitted: submittedHomeworkItemIds.has(item.id),
@@ -560,7 +586,7 @@ export async function getWorkspace(userId: string, slug: string): Promise<Worksp
       unlockAt: moduleUnlockAt.toISOString(),
       quizPassed,
       hasQuiz: items.some((item) => item.itemType === "quiz"),
-      lockReason: moduleHomeworkLock?.message ?? null,
+      lockReason: !gateOpen ? "Pass the previous quiz first" : moduleHomeworkLock?.message ?? null,
       blockedByHomework: moduleHomeworkLock,
       items: builtItems,
     };
@@ -586,6 +612,8 @@ export async function getWorkspace(userId: string, slug: string): Promise<Worksp
         startedAt: enrollment.startedAt.toISOString(),
       },
       fullAccess,
+      timeZone,
+      later,
       canSelectTrack,
       needsTrackSelection: canSelectTrack && !enrollment.selectedTrack,
       gemsBalance: learner?.gemsBalance ?? 0,
@@ -608,7 +636,7 @@ export interface ItemSchedule {
   itemType: WorkspaceItemType;
   /** When the lesson opens for this person. */
   unlockAt: Date;
-  /** The nightly time in the normal schedule. It decides whether a class was finished on time. */
+  /** The nightly time in the normal schedule, also when Gems opened the class earlier. It decides whether a class was finished on time. */
   scheduledAt: Date;
   hasDualTrack: boolean;
   maxPlaybackSpeed: number;
@@ -637,6 +665,7 @@ export async function getItemSchedule(userId: string, itemId: string): Promise<I
       moduleId: modules.id, moduleOrder: modules.orderIndex, missionId: modules.missionId,
       track: missions.trackKey, isBonusReward: missions.isBonusReward, assignmentId: assignments.id,
       early: itemProgress.earlyUnlockHours, passedAt: moduleProgress.quizPassedAt,
+      studied: sql<boolean>`coalesce(${itemProgress.isCompleted}, false) or ${itemProgress.playback} is not null`,
     }).from(moduleItems)
       .innerJoin(modules, eq(modules.id, moduleItems.moduleId))
       .leftJoin(missions, eq(missions.id, modules.missionId))
@@ -682,10 +711,14 @@ export async function getItemSchedule(userId: string, itemId: string): Promise<I
     startedAt: row.startedAt, timeZone, earlyByItem, passedModules,
     startOrdinal: core.classCount, ignoreGate: true,
   });
-  const fullAccess = hasFullAccess(row.role, row.fullAccessAt);
-  const scheduledAt = core.itemUnlock.get(itemId) ?? bonus.itemUnlock.get(itemId);
-  if (!scheduledAt || !(fullAccess || (core.moduleGate.get(row.moduleId) ?? bonus.moduleGate.get(row.moduleId)))) return null;
-  const homeworkLock = fullAccess ? null : coreHomeworkGate.lockByItemId.get(itemId)
+  const lesson = itemRows.find(item => item.id === itemId);
+  const alwaysOpen = hasFullAccess(row.role, row.fullAccessAt) || staysOpen({
+    studied: lesson?.studied, submitted: submissionRows.some(entry => entry.assignmentId === lesson?.assignmentId),
+    quizPassed: row.itemType === "quiz" && passedModules.has(row.moduleId),
+  });
+  const opensAt = core.itemUnlock.get(itemId) ?? bonus.itemUnlock.get(itemId);
+  if (!opensAt || !(alwaysOpen || (core.moduleGate.get(row.moduleId) ?? bonus.moduleGate.get(row.moduleId)))) return null;
+  const homeworkLock = alwaysOpen ? null : coreHomeworkGate.lockByItemId.get(itemId)
     ?? bonusHomeworkGate.lockByItemId.get(itemId)
     ?? null;
 
@@ -694,8 +727,8 @@ export async function getItemSchedule(userId: string, itemId: string): Promise<I
     courseId: row.courseId,
     courseSlug: row.slug,
     itemType: row.itemType as WorkspaceItemType,
-    unlockAt: fullAccess ? row.startedAt : scheduledAt,
-    scheduledAt,
+    unlockAt: alwaysOpen ? row.startedAt : opensAt,
+    scheduledAt: new Date(opensAt.getTime() + (earlyByItem.get(itemId) ?? 0) * HOUR_MS),
     hasDualTrack: row.hasDualTrack,
     maxPlaybackSpeed: row.maxPlaybackSpeed,
     homeworkLock,

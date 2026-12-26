@@ -1,4 +1,4 @@
-import { and, asc, desc, eq, inArray, isNull, or, sql } from "drizzle-orm";
+import { and, asc, count, desc, eq, inArray, isNull, max, min, or, sql } from "drizzle-orm";
 import {
   assignmentSubmissions,
   assignments,
@@ -14,7 +14,6 @@ import {
   modules,
   notifications,
   quizAttempts,
-  quizzes,
   user,
   videoReports,
 } from "@/db";
@@ -22,6 +21,7 @@ import { visibleStreak } from "./drip-engine";
 import { selectNoticeRecipients, type NoticeTargetScope } from "@/lib/notice-targets";
 import { courseQuality } from "./course-quality";
 import { courseVideoHours } from "@/lib/course-hours";
+import { REVIEW_QUEUE_LIMIT } from "@/lib/admin";
 import { youtubeId } from "@/lib/studio";
 import { verifyVideo } from "./youtube-sourcer";
 import { assertCatalogVideoUsage, StudioError } from "./course-studio";
@@ -29,8 +29,11 @@ import { hasRegionLimits, matchesTeachingAudio } from "./video-verification";
 import { validPlaylist, validTeachingLanguage } from "./course-quality";
 import { inngest } from "@/inngest/client";
 import { issueCertificateIfEligible } from "./certificate-service";
-import { generateCourseFromRequest } from "./curriculum-engine";
+import { DriveReaderError } from "./drive-link-parser";
+import { generateCourseFromRequest, GenerationError } from "./curriculum-engine";
 import { findActiveEnrollment } from "./enrollment-service";
+
+const REQUESTS_SHOWN = 200;
 
 function isPlainObject(value: unknown): value is Record<string, unknown> {
   return !!value && typeof value === "object" && !Array.isArray(value);
@@ -56,7 +59,8 @@ export async function listCourseRequests() {
     studentCode: user.studentCode,
   }).from(courseRequests)
     .innerJoin(user, eq(user.id, courseRequests.userId))
-    .orderBy(desc(courseRequests.createdAt));
+    .orderBy(sql`${courseRequests.status} in ('pending', 'generating') desc`, desc(courseRequests.createdAt))
+    .limit(REQUESTS_SHOWN);
   return rows.map((row) => ({
     id: row.id,
     user_id: row.userId,
@@ -95,7 +99,8 @@ async function isInngestDevServerRunning() {
   return false;
 }
 
-export async function startCourseGeneration(requestId: string, adminId?: string) {
+/** `restart` starts a request again whose job stopped without a result. */
+export async function startCourseGeneration(requestId: string, adminId?: string, restart = false) {
   const [request] = await db.select({
     id: courseRequests.id,
     status: courseRequests.status,
@@ -104,7 +109,7 @@ export async function startCourseGeneration(requestId: string, adminId?: string)
   if (!request) return { status: "not_found" } as const;
   if (request.status === "approved") return { status: "already_approved", request } as const;
 
-  if (request.status === "generating") return { status:"in_progress" } as const;
+  if (request.status === "generating" && !restart) return { status:"in_progress" } as const;
   if (process.env.NODE_ENV === "production" && !process.env.INNGEST_EVENT_KEY?.trim()) {
     return { status:"failed", message:"Configure the course generation queue before starting a job." } as const;
   }
@@ -124,7 +129,7 @@ export async function startCourseGeneration(requestId: string, adminId?: string)
       return { status: "queued", request: { ...request, status: "generating" } } as const;
     } catch {
       if (process.env.NODE_ENV === "production") {
-        await db.update(courseRequests).set({status:request.status}).where(and(eq(courseRequests.id,requestId),eq(courseRequests.status,"generating")));
+        await db.update(courseRequests).set({status:"pending"}).where(and(eq(courseRequests.id,requestId),eq(courseRequests.status,"generating")));
         return { status:"failed", message:"Course generation could not be queued. Retry the request." } as const;
       }
       console.warn("Inngest dispatch failed. Running development fallback.");
@@ -144,12 +149,10 @@ export async function startCourseGeneration(requestId: string, adminId?: string)
       request: fresh ?? { ...request, status: "approved" },
       course: result.course,
     } as const;
-  } catch {
+  } catch (error) {
     console.error("Synchronous curriculum generation failed.");
-    return {
-      status: "failed",
-      message: "Course generation failed.",
-    } as const;
+    const reason = error instanceof GenerationError || error instanceof DriveReaderError ? error.message : "The course draft could not be created.";
+    return { status: "failed", message: reason + " The request is open again." } as const;
   }
 }
 
@@ -306,7 +309,8 @@ export async function publishCourse(courseId: string, body: Record<string, unkno
     if (final.revision !== revision || (publish && final.issues.length)) return false;
     await tx.update(courses).set({
       isPublished: publish,
-      ...(publish && { totalHours: courseVideoHours(final.lessons.flatMap(lesson => lesson.videos.map(video => video.duration))) }),
+      ...(publish && { totalHours: courseVideoHours(final.lessons.flatMap(lesson =>
+        lesson.videos.map(video => ({ durationSeconds: video.duration, metadata: video.metadata })))) }),
     }).where(eq(courses.id, courseId));
     return true;
   });
@@ -344,7 +348,10 @@ export async function listAdminSubmissions() {
     .innerJoin(courses, eq(courses.id, assignments.courseId))
     .innerJoin(user, eq(user.id, assignmentSubmissions.userId))
     .innerJoin(enrollments, and(eq(enrollments.id, assignmentSubmissions.enrollmentId), isNull(enrollments.softCancelledAt)))
-    .orderBy(sql`case when ${assignmentSubmissions.adminStatus} = 'pending' then 0 else 1 end`, desc(assignmentSubmissions.createdAt));
+    // Waiting work comes first, the oldest at the top. The latest reviewed work follows.
+    .orderBy(sql`case when ${assignmentSubmissions.adminStatus} = 'pending' then ${assignmentSubmissions.createdAt} end nulls last`,
+      desc(assignmentSubmissions.createdAt))
+    .limit(REVIEW_QUEUE_LIMIT);
 
   return rows.map((row) => ({
     id: row.id,
@@ -521,7 +528,8 @@ export async function reviewSubmission(
   let certificateTrackingNo: string | null = null;
   let certificateCreated = false;
   if (adminStatus === "approved") {
-    badgeAwarded = await awardHandsOnBadgeIfEligible(submission.userId, submission.courseId, adminId);
+    // The review is saved. A problem here must not look like a failed review.
+    badgeAwarded = await awardHandsOnBadgeIfEligible(submission.userId, submission.courseId, adminId).catch(() => false);
     const certificate = await issueCertificateIfEligible(submission.userId, submission.courseId).catch(() => null);
     certificateTrackingNo = certificate?.trackingNumber ?? null;
     certificateCreated = certificate?.created ?? false;
@@ -640,6 +648,10 @@ export async function swapDeadLink(body: Record<string, unknown>, adminId: strin
       metadata: { ...detail, replacedAt, approvedAt: replacedAt, approvedBy: adminId }, fallbackSuggestions: [],
     }).where(and(eq(classVideos.id, video.key), eq(classVideos.youtubeVideoId, video.id))).returning({ id: classVideos.id });
     if (!updated) return { status: "invalid", message: "The video changed during verification. Refresh the queue." };
+    const videos = await tx.select({ durationSeconds: classVideos.durationSeconds, metadata: classVideos.metadata }).from(classVideos)
+      .innerJoin(moduleItems, eq(moduleItems.id, classVideos.moduleItemId))
+      .innerJoin(modules, eq(modules.id, moduleItems.moduleId)).where(eq(modules.courseId, course.id));
+    await tx.update(courses).set({ totalHours: courseVideoHours(videos) }).where(eq(courses.id, course.id));
     return { status: "ok", video: { id: video.key, module_item_id: lesson.id, title: detail.title,
       youtube_video_id: replacement, youtube_status: "active" } };
   });
@@ -743,6 +755,32 @@ function matchesStudentFilter(student: AdminStudentCourseRow, status: string) {
   return true;
 }
 
+/** Finished and required lessons per enrollment, split by track. Work counts once it is approved, a quiz once it is passed. */
+async function progressByEnrollment() {
+  const { rows } = await db.execute<{ enrollment_id: string; track: string; total: number; done: number }>(sql`
+    select e.id as enrollment_id, coalesce(s.track_key, 'shared') as track, count(*)::int as total,
+      count(*) filter (where case
+        when a.id is not null then latest.admin_status = 'approved'
+        when i.item_type = 'quiz' then mp.quiz_passed_at is not null
+        else p.is_completed end)::int as done
+    from enrollments e
+    join "user" u on u.id = e.user_id and u.role = 'learner'
+    join modules m on m.course_id = e.course_id
+    join module_items i on i.module_id = m.id
+    left join missions s on s.id = m.mission_id
+    left join assignments a on a.module_item_id = i.id
+    left join item_progress p on p.enrollment_id = e.id and p.module_item_id = i.id
+    left join module_progress mp on mp.enrollment_id = e.id and mp.module_id = m.id
+    left join (select distinct on (enrollment_id, assignment_id) enrollment_id, assignment_id, admin_status
+      from assignment_submissions order by enrollment_id, assignment_id, created_at desc, id desc) latest
+      on latest.enrollment_id = e.id and latest.assignment_id = a.id
+    where not coalesce(s.is_bonus_reward, false) and coalesce(s.track_key, 'shared') <> 'bonus'
+    group by e.id, coalesce(s.track_key, 'shared')`);
+  const byEnrollment = new Map<string, typeof rows>();
+  for (const row of rows) byEnrollment.set(row.enrollment_id, [...(byEnrollment.get(row.enrollment_id) ?? []), row]);
+  return byEnrollment;
+}
+
 export async function getAdminStudentAnalytics(options: {
   course?: string | null;
   status?: string | null;
@@ -755,6 +793,7 @@ export async function getAdminStudentAnalytics(options: {
     slug: courses.slug,
     title: courses.title,
     category: courses.category,
+    hasDualTrack: courses.hasDualTrack,
   }).from(courses)
     .where(eq(courses.isPublished, true))
     .orderBy(asc(courses.title), asc(courses.code));
@@ -779,61 +818,23 @@ export async function getAdminStudentAnalytics(options: {
     .innerJoin(user, eq(user.id, enrollments.userId))
     .where(eq(user.role, "learner"));
 
-  const [progressRows, quizRows, submissionRows] = await Promise.all([
-    db.select({
-      enrollmentId: itemProgress.enrollmentId,
-      isCompleted: itemProgress.isCompleted,
-      updatedAt: itemProgress.updatedAt,
-    }).from(itemProgress)
-      .innerJoin(enrollments, eq(enrollments.id, itemProgress.enrollmentId))
-      .innerJoin(user, eq(user.id, enrollments.userId))
-      .where(eq(user.role, "learner")),
-    db.select({
-      userId: quizAttempts.userId,
-      courseId: modules.courseId,
-      startedAt: quizAttempts.startedAt,
-    }).from(quizAttempts)
-      .innerJoin(quizzes, eq(quizzes.id, quizAttempts.quizId))
-      .innerJoin(moduleItems, eq(moduleItems.id, quizzes.moduleItemId))
-      .innerJoin(modules, eq(modules.id, moduleItems.moduleId))
-      .innerJoin(user, eq(user.id, quizAttempts.userId))
-      .where(eq(user.role, "learner")),
-    db.select({
-      enrollmentId: assignmentSubmissions.enrollmentId,
-      createdAt: assignmentSubmissions.createdAt,
-    }).from(assignmentSubmissions)
-      .innerJoin(user, eq(user.id, assignmentSubmissions.userId))
-      .where(eq(user.role, "learner")),
+  // The first and last activity of each day is enough to see gaps of a week, and keeps these lists short.
+  const [progressDays, quizDays, submissionDays, progress] = await Promise.all([
+    db.select({ enrollmentId: itemProgress.enrollmentId, first: min(itemProgress.updatedAt), last: max(itemProgress.updatedAt) })
+      .from(itemProgress).groupBy(itemProgress.enrollmentId, sql`date_trunc('day', ${itemProgress.updatedAt})`),
+    db.select({ enrollmentId: quizAttempts.enrollmentId, first: min(quizAttempts.startedAt), last: max(quizAttempts.startedAt) })
+      .from(quizAttempts).groupBy(quizAttempts.enrollmentId, sql`date_trunc('day', ${quizAttempts.startedAt})`),
+    db.select({ enrollmentId: assignmentSubmissions.enrollmentId, first: min(assignmentSubmissions.createdAt), last: max(assignmentSubmissions.createdAt) })
+      .from(assignmentSubmissions).groupBy(assignmentSubmissions.enrollmentId, sql`date_trunc('day', ${assignmentSubmissions.createdAt})`),
+    progressByEnrollment(),
   ]);
 
-  const itemCountRows = publishedCourses.length
-    ? await db.select({
-        courseId: modules.courseId,
-        count: sql<number>`count(${moduleItems.id})::int`,
-      }).from(modules)
-        .leftJoin(moduleItems, eq(moduleItems.moduleId, modules.id))
-        .where(inArray(modules.courseId, publishedCourses.map((course) => course.id)))
-        .groupBy(modules.courseId)
-    : [];
-  const totalItemsByCourse = new Map(itemCountRows.map((row) => [row.courseId, row.count]));
-
   const eventsByEnrollment = new Map<string, number[]>();
-  const completedByEnrollment = new Map<string, number>();
-  for (const row of progressRows) {
-    const timestamp = row.updatedAt.getTime();
-    const existing = eventsByEnrollment.get(row.enrollmentId);
-    if (existing) existing.push(timestamp);
-    else eventsByEnrollment.set(row.enrollmentId, [timestamp]);
-    if (row.isCompleted) {
-      completedByEnrollment.set(row.enrollmentId, (completedByEnrollment.get(row.enrollmentId) ?? 0) + 1);
-    }
-  }
-  for (const submission of submissionRows) {
-    if (!submission.enrollmentId) continue;
-    const timestamp = submission.createdAt.getTime();
-    const existing = eventsByEnrollment.get(submission.enrollmentId);
-    if (existing) existing.push(timestamp);
-    else eventsByEnrollment.set(submission.enrollmentId, [timestamp]);
+  for (const { enrollmentId, first, last } of [...progressDays, ...quizDays, ...submissionDays]) {
+    if (!enrollmentId || !first || !last) continue;
+    const events = eventsByEnrollment.get(enrollmentId) ?? [];
+    events.push(first.getTime(), last.getTime());
+    eventsByEnrollment.set(enrollmentId, events);
   }
 
   const enrollmentsByUserCourse = new Map<string, typeof enrollmentRows>();
@@ -845,25 +846,6 @@ export async function getAdminStudentAnalytics(options: {
   }
   for (const list of enrollmentsByUserCourse.values()) {
     list.sort((a, b) => a.startedAt.getTime() - b.startedAt.getTime() || a.id.localeCompare(b.id));
-  }
-
-  // Attribute quiz activity to the enrollment that was active when the attempt started.
-  for (const quiz of quizRows) {
-    const candidates = enrollmentsByUserCourse.get(`${quiz.userId}:${quiz.courseId}`);
-    if (!candidates?.length) continue;
-    const attemptTime = quiz.startedAt.getTime();
-    let chosen: typeof enrollmentRows[number] | null = null;
-    for (const candidate of candidates) {
-      const start = candidate.startedAt.getTime();
-      const cancelledAt = candidate.softCancelledAt
-        ? candidate.softCancelledAt.getTime()
-        : Number.POSITIVE_INFINITY;
-      if (start <= attemptTime && attemptTime <= cancelledAt) chosen = candidate;
-    }
-    if (!chosen) continue;
-    const events = eventsByEnrollment.get(chosen.id);
-    if (events) events.push(attemptTime);
-    else eventsByEnrollment.set(chosen.id, [attemptTime]);
   }
 
   const reEnrolledIds = new Set<string>();
@@ -941,7 +923,6 @@ export async function getAdminStudentAnalytics(options: {
   }
 
   const courseBreakdowns: AdminCourseStudentBreakdown[] = publishedCourses.map((course) => {
-    const totalItems = totalItemsByCourse.get(course.id) ?? 0;
     const userMap = analysesByCourseUser.get(course.id) ?? new Map<string, EnrollmentAnalysis[]>();
     const students: AdminStudentCourseRow[] = [];
 
@@ -958,10 +939,14 @@ export async function getAdminStudentAnalytics(options: {
       const isFall = userAnalyses.some((analysis) => analysis.fall);
       const isBackToCourse = userAnalyses.some((analysis) => analysis.backToCourse);
       const isCompleted = userAnalyses.some((analysis) => analysis.completed);
-      const completedItems = completedByEnrollment.get(primary.row.id) ?? 0;
-      const progressPercent = totalItems > 0
-        ? Math.min(100, Math.round((completedItems / totalItems) * 100))
-        : isCompleted ? 100 : 0;
+      // The learner's own path: the shared lessons and the chosen track. Before the choice, the longer track counts.
+      const parts = progress.get(primary.row.id) ?? [];
+      const track = course.hasDualTrack ? parts.filter((part) => part.track !== "shared")
+        .sort((a, b) => Number(b.track === primary.row.selectedTrack) - Number(a.track === primary.row.selectedTrack) || b.total - a.total)[0] : null;
+      const path = [...parts.filter((part) => part.track === "shared"), ...(track ? [track] : [])];
+      const requiredItems = path.reduce((sum, part) => sum + part.total, 0);
+      const progressPercent = primary.completed ? 100
+        : requiredItems ? Math.round((path.reduce((sum, part) => sum + part.done, 0) / requiredItems) * 100) : 0;
       const latestActivity = userAnalyses.reduce<number | null>((latest, analysis) => {
         if (analysis.lastTs === null) return latest;
         return latest === null || analysis.lastTs > latest ? analysis.lastTs : latest;
@@ -1130,8 +1115,9 @@ export async function sendAdminNotice(
 }
 
 export async function listAdminNotices(limit = 40): Promise<AdminSentNoticeSummary[]> {
+  // Every copy of one notice carries the same time.
   const rows = await db.select({
-    id: notifications.id,
+    id: min(notifications.id),
     courseId: notifications.courseId,
     courseTitle: courses.title,
     courseCode: courses.code,
@@ -1139,32 +1125,22 @@ export async function listAdminNotices(limit = 40): Promise<AdminSentNoticeSumma
     message: notifications.message,
     targetScope: notifications.targetScope,
     createdAt: notifications.createdAt,
+    recipients: count(),
   }).from(notifications)
     .leftJoin(courses, eq(courses.id, notifications.courseId))
+    .groupBy(notifications.courseId, courses.title, courses.code, notifications.title, notifications.message,
+      notifications.targetScope, notifications.createdAt)
     .orderBy(desc(notifications.createdAt))
-    .limit(limit * 10);
-
-  const grouped = new Map<string, AdminSentNoticeSummary>();
-  for (const row of rows) {
-    const createdIso = row.createdAt.toISOString();
-    const key = `${row.courseId ?? "all"}::${row.targetScope}::${row.title}::${row.message}::${createdIso.slice(0, 19)}`;
-    const existing = grouped.get(key);
-    if (existing) {
-      existing.recipient_count += 1;
-    } else {
-      grouped.set(key, {
-        id: row.id,
-        course_id: row.courseId,
-        course_title: row.courseTitle,
-        course_code: row.courseCode,
-        title: row.title,
-        message: row.message,
-        target_scope: row.targetScope,
-        recipient_count: 1,
-        created_at: createdIso,
-      });
-    }
-    if (grouped.size >= limit) break;
-  }
-  return [...grouped.values()];
+    .limit(limit);
+  return rows.map((row) => ({
+    id: row.id ?? "",
+    course_id: row.courseId,
+    course_title: row.courseTitle,
+    course_code: row.courseCode,
+    title: row.title,
+    message: row.message,
+    target_scope: row.targetScope,
+    recipient_count: row.recipients,
+    created_at: row.createdAt.toISOString(),
+  }));
 }

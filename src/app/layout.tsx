@@ -5,18 +5,16 @@ import "@fontsource/instrument-serif/latin-400.css";
 import "@fontsource/instrument-serif/latin-400-italic.css";
 import "./globals.css";
 import { GlobalIntegrityGuard } from "@/components/layout/GlobalIntegrityGuard";
-import { siteOrigin } from "@/lib/site";
+import { shareCard, siteOrigin } from "@/lib/site";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteOrigin()),
   title: "PL Academy",
   description: "Guided evening classes in science, business, and art at PL Academy.",
   openGraph: {
+    ...shareCard,
     title: "PL Academy",
-    siteName: "PL Academy",
     description: "Guided evening classes in science, business, and art.",
-    images: [{ url: "/images/evening-study.webp", alt: "PL Academy evening classroom" }],
-    type: "website",
   },
 };
 

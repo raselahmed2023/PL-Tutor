@@ -8,6 +8,7 @@ export interface ProfileDropdownProps {
   subtitle: string;
   initials: string;
   role: string;
+  error: string;
   open: boolean;
   buttonRef: RefObject<HTMLButtonElement | null>;
   onToggle: () => void;
@@ -21,6 +22,7 @@ export function ProfileDropdown({
   subtitle,
   initials,
   role,
+  error,
   open,
   buttonRef,
   onToggle,
@@ -87,6 +89,7 @@ export function ProfileDropdown({
           >
             Logout
           </button>
+          {error && <p role="alert" className="profile-dropdown-error">{error}</p>}
         </div>
       )}
     </>

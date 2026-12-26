@@ -1,7 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { clockLabel, hasPlayedEveryChapter, isPlaybackEvent, recordPlayback, videoKey, type PlaybackEvent } from "../src/lib/playback";
-import { adjacentDayKey, computeSequentialHomeworkGate, computeUnlockAt, safeTimeZone, visibleStreak } from "../src/server/drip-engine";
+import { clockLabel, hasPlayedEveryChapter, isPlaybackEvent, recordPlayback, videoClip, videoKey, type PlaybackEvent } from "../src/lib/playback";
+import { adjacentDayKey, advanceStreak, computeSequentialHomeworkGate, computeUnlockAt, safeTimeZone, visibleStreak } from "../src/server/drip-engine";
 import { buildSnapshot, gradeSnapshot, publicQuestions, quizExpiry, validCheckpoint } from "../src/server/quiz-service";
 import { hasEnrollmentSlot, hasFullAccess } from "../src/server/enrollment-service";
 import { foundationComplete, scheduleModules } from "../src/server/workspace";
@@ -17,6 +17,8 @@ import { gemAmounts } from "../src/server/gems-service";
 import { courseBranchTracks, isBranchTrack, trackLabel } from "../src/lib/tracks";
 import { activityMeta, condenseGist, deriveNodeGateInfo, formatItemGist, formatMissionGist, formatModuleGist, partitionRoadmapGroups } from "../src/components/roadmap/roadmap-flow";
 import { selectNoticeRecipients } from "../src/lib/notice-targets";
+import { usefulInsights } from "../src/lib/learning-insights";
+import { textLang } from "../src/lib/text-lang";
 import QRCode from "qrcode";
 import { renderCertificatePdf } from "../src/server/cert-pdf-template";
 
@@ -44,7 +46,18 @@ test("Day boundaries and DST changes preserve local evening scheduling and strea
   const midnight = new Date("2026-03-09T04:05:00Z");
   assert.equal(adjacentDayKey(midnight, zone, -1), "2026-03-08");
   assert.equal(visibleStreak(6, "2026-03-08", zone, midnight), 6);
-  assert.equal(visibleStreak(6, "2026-03-07", zone, midnight), 0);
+  // The class after March 7 opened on the evening of the 8th and is on time until the evening of the 9th.
+  assert.equal(visibleStreak(6, "2026-03-07", zone, midnight), 6);
+  assert.equal(visibleStreak(6, "2026-03-07", zone, new Date("2026-03-10T00:59:00Z")), 6);
+  assert.equal(visibleStreak(6, "2026-03-07", zone, new Date("2026-03-10T01:01:00Z")), 0);
+  assert.equal(visibleStreak(6, "2026-03-06", zone, midnight), 0);
+  const evening = new Date("2026-03-09T01:00:00Z");
+  assert.deepEqual(advanceStreak(3, "2026-03-07", evening, zone, midnight), { day: "2026-03-08", streak: 4 });
+  assert.equal(advanceStreak(4, "2026-03-08", evening, zone, midnight), null);
+  assert.deepEqual(advanceStreak(4, "2026-03-05", evening, zone, midnight), { day: "2026-03-08", streak: 1 });
+  assert.deepEqual(advanceStreak(0, null, evening, zone, midnight), { day: "2026-03-08", streak: 1 });
+  // A class opened early counts for the day it was finished.
+  assert.deepEqual(advanceStreak(2, "2026-03-08", new Date("2026-03-12T01:00:00Z"), zone, midnight), { day: "2026-03-09", streak: 3 });
   assert.equal(adjacentDayKey(new Date("2026-12-31T15:59:00Z"), "Asia/Dhaka", 1), "2027-01-01");
   assert.equal(safeTimeZone("invalid-zone"), "UTC");
 });
@@ -125,7 +138,7 @@ test("Server quiz snapshot remaps answers, hides explanations and keys, and reta
 });
 
 test("Progress tracks only plausible playback, preserves resume positions and isolates chapter replacements", () => {
-  const clip = { id:"lesson-1", youtubeVideoId:"fixtureOnly", title:"Fixture", durationSeconds:120, backups:[] };
+  const clip = { id:"lesson-1", youtubeVideoId:"fixtureOnly", title:"Fixture", durationSeconds:120, broken:false, backups:[] };
   const event: PlaybackEvent = { event:"start", videoId:clip.id, youtubeVideoId:clip.youtubeVideoId, rate:2, position:0 };
   assert.equal(isPlaybackEvent(event), true);
   assert.equal(isPlaybackEvent({...event,position:-8}), false);
@@ -142,6 +155,13 @@ test("Progress tracks only plausible playback, preserves resume positions and is
   assert.equal(hasPlayedEveryChapter(state,[clip]), true);
   assert.equal(hasPlayedEveryChapter(state,[clip,{...clip,id:"different"}]), false);
   assert.equal(hasPlayedEveryChapter(state,[{...clip,youtubeVideoId:"replacement"}]), false);
+  const gone = {...clip,id:"gone",broken:true};
+  assert.equal(hasPlayedEveryChapter(state,[clip,gone]), true);
+  assert.equal(hasPlayedEveryChapter(state,[clip,{...gone,backups:[clip]}]), false);
+  assert.equal(hasPlayedEveryChapter(null,[gone]), false);
+  assert.deepEqual(videoClip(600), {start:0,end:undefined,seconds:600});
+  assert.deepEqual(videoClip(600,{startSeconds:100,endSeconds:400}), {start:100,end:400,seconds:300});
+  assert.deepEqual(videoClip(600,{startSeconds:100}), {start:100,end:undefined,seconds:500});
   state = recordPlayback(state,{...event,event:"pause",position:95},clip,10000);
   assert.equal(state.positions[key].watched, 10);
   assert.equal(clockLabel(4021), "1:07:01");
@@ -192,6 +212,29 @@ test("A long Bengali learner name and mixed-script title render a single-page PD
   assert.equal(pdf.match(/\/Type \/Page\b/g)?.length, 1);
   assert.match(pdf, /Bengali/);
   assert.match(pdf, /\/Subtype \/Image/);
+});
+
+test("Learning Insights leave out sentences that only repeat the title or the topics", () => {
+  const insights = {
+    whyLearn: "Class 09: Agent Loops establishes why Tool selection matters in real professional work.",
+    practicalConnection: "Unbounded loops waste tokens.",
+    applications: ["Tool selection in production or applied projects", "Support bots with a cost limit"],
+    outcome: "Design a bounded agent loop.",
+  };
+  const lesson = { itemType: "class", title: "Class 09: Agent Loops", topicBullets: ["Tool selection", "Loop limits"], learningInsights: insights };
+  assert.deepEqual(usefulInsights(lesson), {
+    reasons: ["Unbounded loops waste tokens."], applications: ["Support bots with a cost limit"], outcome: "Design a bounded agent loop.",
+  });
+  assert.equal(usefulInsights({ ...lesson, itemType: "quiz" }), null);
+  assert.equal(usefulInsights({ ...lesson, learningInsights: null }), null);
+  assert.equal(usefulInsights({ ...lesson, learningInsights: { ...insights, practicalConnection: "", applications: [], outcome: " " } }), null);
+});
+
+test("Course texts are marked with the language of their script", () => {
+  assert.equal(textLang("আরবি বর্ণমালা: ا ب ت"), "bn");
+  assert.equal(textLang("你好"), "zh-Hans");
+  assert.equal(textLang("كتاب"), "ar");
+  assert.equal(textLang("Merhaba"), undefined);
 });
 
 test("Dual-track helpers support both technical/thesis and product tracks cleanly", () => {

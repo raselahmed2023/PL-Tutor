@@ -5,8 +5,17 @@ import { ArticleActions, CommentComposer, PostComposer, Reactions, RemoveComment
 import { loginLink } from "@/lib/return-to";
 import styles from "@/components/blog/editorial.module.css";
 import { articleDate, blogFeeds } from "@/lib/blog";
+import { pageMetadata } from "@/lib/site";
 import { getSession } from "@/server/auth-guards";
-import { getBlogPost } from "@/server/blogs";
+import { getBlogPost, getBlogSummary } from "@/server/blogs";
+
+export async function generateMetadata({ params }: PageProps<"/blog/[slug]">) {
+  const { slug } = await params;
+  const post = await getBlogSummary(slug).catch(() => undefined);
+  if (post === undefined) return { title: "Blog | PL Academy" };
+  if (!post) notFound();
+  return pageMetadata(post.title, post.excerpt, "/blog/" + encodeURIComponent(slug));
+}
 
 export default async function Page({ params }: PageProps<"/blog/[slug]">) {
   const { slug } = await params;

@@ -25,6 +25,7 @@
 .form > div { display: flex; gap: .65rem; }
 .form input, .form button { padding: .85rem 1rem; border-radius: 3px; font: inherit; }
 .form input { flex: 1; min-width: 0; background: #fff; border: 1px solid #919c90; color: var(--ink); }
+.form input::placeholder { color: #6b756d; opacity: 1; }
 .form button { padding-inline: 1.6rem; color: white; background: var(--forest); font-weight: 600; cursor: pointer; }
 .form p { color: #923821; font-size: .9rem; margin-top: .6rem; }
 .record { max-width: 65rem; margin: auto; }

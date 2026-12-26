@@ -24,6 +24,12 @@ export async function listPublishedCourses(category?: CourseCategory) {
 
 export type PublishedCourse = Awaited<ReturnType<typeof listPublishedCourses>>[number];
 
+export async function getPublishedSummary(slug: string) {
+  const [course] = await db.select({ title: courses.title, summary: courses.summary }).from(courses)
+    .where(and(eq(courses.slug, slug), eq(courses.isPublished, true))).limit(1);
+  return course ?? null;
+}
+
 export function serializePublicCourse({ totalHours, hasDualTrack, enabledPlugins, ...details }: PublishedCourse) {
   return { ...details, total_hours: totalHours, has_dual_track: hasDualTrack, enabled_plugins: enabledPlugins };
 }

@@ -37,11 +37,11 @@ html[data-theme="light"] {
   --border: #e5e7eb;
   --text: #111827;
   --text-muted: #4b5563;
-  --accent: #059669;
+  --accent: #047857;
   --accent-strong: #065f46;
   --accent-tint: rgb(5 150 105 / 10%);
   --accent-ink: #065f46;
-  --amber: #d97706;
+  --amber: #b45309;
   --amber-tint: rgb(217 119 6 / 11%);
   --amber-ink: #92400e;
   --input-bg: #ffffff;
@@ -59,12 +59,13 @@ body {
   min-height: 100vh;
   background: var(--bg);
   color: var(--text);
-  font-family: "DM Sans Variable", "Noto Sans Bengali Variable", system-ui, sans-serif;
+  /* The last names give the Chinese course simplified letter shapes on every system. */
+  font-family: "DM Sans Variable", "Noto Sans Bengali Variable", system-ui, "PingFang SC", "Microsoft YaHei", "Noto Sans SC", sans-serif;
   transition: background-color 0.2s ease, color 0.2s ease;
 }
 
 :focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
-:where(section, main, form)[id] { scroll-margin-top: 6rem; }
+:where(section, main, form, h2)[id] { scroll-margin-top: 6rem; }
 
 html[data-integrity-blurred] body:has([data-protected-content="true"])::after,
 html[data-integrity-capture] body:has([data-protected-content="true"])::after {
@@ -95,6 +96,11 @@ html[data-integrity-capture] body:has([data-protected-content="true"])::after {
 body:has([data-protected-content="true"]) .integrity-watermark { display: block; }
 button:enabled, summary { cursor: pointer; }
 button:disabled { cursor: not-allowed; opacity: .65; }
+html[data-theme="light"] ::placeholder { color: #626a77; }
+progress { appearance: none; height: .5rem; overflow: hidden; border: 0; border-radius: 99px; background: var(--border); }
+progress::-webkit-progress-bar { background: transparent; }
+progress::-webkit-progress-value { border-radius: 99px; background: var(--accent); }
+progress::-moz-progress-bar { border-radius: 99px; background: var(--accent); }
 :where(main, article, p, h1, h2, h3) { overflow-wrap: anywhere; }
 
 /* Coherent Light Mode adaptation for utility-styled workspace/portal views (excludes theater & hero photography). */
@@ -110,13 +116,21 @@ html[data-theme="light"] main :is(.text-zinc-50, .text-zinc-100, .text-zinc-200)
 html[data-theme="light"] main :is(.text-zinc-300, .text-zinc-400, .text-zinc-500):not([data-keep-dark="true"], [data-keep-dark="true"] *) {
   color: var(--text-muted);
 }
-html[data-theme="light"] main :is(.text-emerald-200, .text-emerald-300):not([data-keep-dark="true"], [data-keep-dark="true"] *) {
+html[data-theme="light"] main :is(.text-emerald-100, .text-emerald-200, .text-emerald-300):not([data-keep-dark="true"], [data-keep-dark="true"] *) {
   color: var(--accent-ink);
+}
+html[data-theme="light"] main .text-red-300:not([data-keep-dark="true"], [data-keep-dark="true"] *) {
+  color: #b91c1c;
+}
+@media (hover: hover) {
+  html[data-theme="light"] main :is(.hover\:text-emerald-200:hover, .hover\:text-emerald-300:hover, .group:hover .group-hover\:text-emerald-200):not([data-keep-dark="true"], [data-keep-dark="true"] *) {
+    color: var(--accent-ink);
+  }
 }
 html[data-theme="light"] main :is(.border-white\/10, .border-white\/15, .border-white\/20, .border-emerald-900\/40, .border-emerald-900\/50):not([data-keep-dark="true"], [data-keep-dark="true"] *) {
   border-color: var(--border);
 }
-html[data-theme="light"] main :is(.bg-emerald-500\/15, .bg-emerald-950\/50, .bg-emerald-950\/60, .bg-emerald-950\/70):not([data-keep-dark="true"], [data-keep-dark="true"] *) {
+html[data-theme="light"] main :is(.bg-\[\#14532d\]\/40, .bg-emerald-500\/15, .bg-emerald-950\/20, .bg-emerald-950\/50, .bg-emerald-950\/60, .bg-emerald-950\/70):not([data-keep-dark="true"], [data-keep-dark="true"] *) {
   background-color: var(--accent-tint);
 }
 html[data-theme="light"] main .bg-white\/10:not([data-keep-dark="true"], [data-keep-dark="true"] *) {

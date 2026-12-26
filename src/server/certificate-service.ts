@@ -4,6 +4,7 @@ import {
   assignments,
   assignmentSubmissions,
   certificates,
+  classVideos,
   courses,
   db,
   enrollments,
@@ -15,6 +16,8 @@ import {
   quizzes,
   user,
 } from "@/db";
+import { courseVideoHours } from "@/lib/course-hours";
+import { dateKeyInZone, safeTimeZone } from "./drip-engine";
 
 export interface IssuedCertificate {
   trackingNumber: string;
@@ -25,10 +28,6 @@ function certificateCode(courseCode: string) {
   const cleaned = courseCode.toUpperCase().replace(/^PL-/, "");
   const segment = cleaned.split("-").find((part) => /^[A-Z0-9]+$/.test(part) && !/^\d+$/.test(part));
   return segment ?? "COURSE";
-}
-
-function isoDate(date: Date) {
-  return date.toISOString().slice(0, 10);
 }
 
 function roundOne(value: number) {
@@ -121,12 +120,11 @@ export async function issueCertificateIfEligible(userId: string, courseId: strin
     code: courses.code,
     title: courses.title,
     summary: courses.summary,
-    totalHours: courses.totalHours,
     hasDualTrack: courses.hasDualTrack,
   }).from(courses).where(eq(courses.id, courseId)).limit(1);
   const [learner] = await db.select({
     name: user.name,
-    studentCode: user.studentCode,
+    timezone: user.timezone,
   }).from(user).where(eq(user.id, userId)).limit(1);
   if (!course || !learner) return null;
 
@@ -255,22 +253,27 @@ export async function issueCertificateIfEligible(userId: string, courseId: strin
     ? roundOne((trackedCompletions.filter((progress) => progress.completedOnTime).length / trackedCompletions.length) * 100)
     : 0;
 
-  const now = new Date();
-  const issuedAt = now;
-  const startDate = isoDate(enrollment.startedAt);
-  const finishedDate = isoDate(now);
+  // Only the learner's own path counts, not the other track or the bonus electives.
+  const totalHours = courseVideoHours(await db.select({ durationSeconds: classVideos.durationSeconds, metadata: classVideos.metadata })
+    .from(classVideos).where(inArray(classVideos.moduleItemId, requiredItemIds)));
+
+  const issuedAt = new Date();
+  const timeZone = safeTimeZone(learner.timezone);
+  const startDate = dateKeyInZone(enrollment.startedAt, timeZone);
+  const finishedDate = dateKeyInZone(issuedAt, timeZone);
   const prefix = certificateCode(course.code);
-  const year = now.getUTCFullYear();
+  const year = finishedDate.slice(0, 4);
 
   for (let attempt = 0; attempt < 5; attempt += 1) {
-    const trackingNumber = `PLA-${year}-${prefix}-${String(randomInt(0, 100000)).padStart(5, "0")}`;
+    // Anyone with a number can open its record, so the numbers must not be easy to go through one by one.
+    const trackingNumber = `PLA-${year}-${prefix}-${String(randomInt(0, 1e10)).padStart(10, "0")}`;
     const sha256Hash = createHash("sha256").update(JSON.stringify({
       tracking_number: trackingNumber,
       user_id: userId,
       course_id: courseId,
       course_code: course.code,
       selected_track: selectedTrack,
-      total_hours: course.totalHours,
+      total_hours: totalHours,
       start_date: startDate,
       finished_date: finishedDate,
       quiz_avg_percent: quizAvgPercent,
@@ -291,7 +294,7 @@ export async function issueCertificateIfEligible(userId: string, courseId: strin
           courseId,
           courseCode: course.code,
           selectedTrack,
-          totalHours: course.totalHours,
+          totalHours,
           startDate,
           finishedDate,
           quizAvgPercent,

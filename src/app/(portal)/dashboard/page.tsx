@@ -3,10 +3,14 @@ import { redirect } from "next/navigation";
 import { DashboardClient, type DashboardBadge, type DashboardCertificate, type DashboardCourseCard, type DashboardData } from "@/components/dashboard/DashboardClient";
 import { badges, certificates, courses, db, enrollments, user } from "@/db";
 import { safeTimeZone, visibleStreak } from "@/server/drip-engine";
-import { hasFullAccess, listActiveEnrollments, MAX_ACTIVE_COURSES } from "@/server/enrollment-service";
+import { issueCertificateIfEligible } from "@/server/certificate-service";
+import { hasFullAccess, listEnrollments, MAX_ACTIVE_COURSES } from "@/server/enrollment-service";
 import { getSession } from "@/server/auth-guards";
 import { interleaveCurriculumItems } from "@/lib/curriculum";
-import { getWorkspace, type WorkspaceModule } from "@/server/workspace";
+import { privatePageMetadata } from "@/lib/site";
+import { getWorkspace, type WorkspaceData, type WorkspaceModule } from "@/server/workspace";
+
+export const metadata = privatePageMetadata("Dashboard");
 
 function isItemDone(item: WorkspaceModule["items"][number], moduleQuizPassed: boolean) {
   if (item.assignment) return item.submission?.adminStatus === "approved";
@@ -15,12 +19,12 @@ function isItemDone(item: WorkspaceModule["items"][number], moduleQuizPassed: bo
 
 function summarizeCourse(
   enrollment: { courseId: string; slug: string; code: string; title: string; category: string; totalHours: number; activeItemId: string | null },
-  workspaceModules: WorkspaceModule[],
+  workspace: WorkspaceData | null,
   certificateTrackingNo: string | null,
   fullAccess: boolean,
 ): DashboardCourseCard {
-  const coreModules = workspaceModules.filter((mod) => !mod.isBonusReward);
-  let totalItems = 0;
+  const coreModules = (workspace?.modules ?? []).filter((mod) => !mod.isBonusReward);
+  let totalItems = workspace?.later.items ?? 0;
   let completedItems = 0;
   let modulesCompleted = 0;
   for (const mod of coreModules) {
@@ -52,7 +56,9 @@ function summarizeCourse(
     completedItems,
     totalItems,
     modulesCompleted,
-    modulesTotal: coreModules.length,
+    modulesTotal: coreModules.length + (workspace?.later.modules ?? 0),
+    available: !!workspace,
+    needsTrack: !!workspace?.needsTrackSelection,
     currentStepTitle: currentStep?.title ?? null,
     currentStepId: currentStep?.id ?? null,
     nextUnlockAt,
@@ -81,8 +87,16 @@ export default async function DashboardPage({ searchParams }: PageProps<"/dashbo
   }).from(user).where(eq(user.id, session.user.id)).limit(1);
   if (!profile) redirect("/login");
 
-  const activeEnrollments = await listActiveEnrollments(session.user.id);
-
+  const activeEnrollments = await listEnrollments(session.user.id);
+  const workspaces = new Map(await Promise.all(activeEnrollments.map(async (enrollment) => {
+    const workspace = await getWorkspace(session.user.id, enrollment.slug);
+    return [enrollment.courseId, workspace.status === "ok" ? workspace.data : null] as const;
+  })));
+  // The last step normally issues the certificate. This catches up when that failed, for example during a short outage.
+  await Promise.all(activeEnrollments.map(async (enrollment) => {
+    const card = summarizeCourse(enrollment, workspaces.get(enrollment.courseId) ?? null, null, false);
+    if (card.percent === 100) await issueCertificateIfEligible(session.user.id, enrollment.courseId).catch(() => null);
+  }));
 
   const [certificateRows, badgeRows, completedCourses] = await Promise.all([
     db.select({
@@ -112,11 +126,8 @@ export default async function DashboardPage({ searchParams }: PageProps<"/dashbo
 
   const certificateByCourse = new Map(certificateRows.map((row) => [row.courseId, row.trackingNumber]));
 
-  const courseCards = await Promise.all(activeEnrollments.map(async enrollment => {
-    const workspace = await getWorkspace(session.user.id, enrollment.slug);
-    return summarizeCourse(enrollment, workspace.status === "ok" ? workspace.data.modules : [],
-      certificateByCourse.get(enrollment.courseId) ?? null, hasFullAccess(session.user.role, enrollment.fullAccessAt));
-  }));
+  const courseCards = activeEnrollments.map((enrollment) => summarizeCourse(enrollment, workspaces.get(enrollment.courseId) ?? null,
+    certificateByCourse.get(enrollment.courseId) ?? null, hasFullAccess(session.user.role, enrollment.fullAccessAt)));
 
   const data: DashboardData = {
     user: {

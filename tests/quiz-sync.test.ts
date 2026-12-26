@@ -17,7 +17,8 @@ function database(bundle: CourseBundle) {
   const banks = new Map(bundle.quizzes.quizzes.map((quiz) => [quiz.itemKey, quiz]));
   const modules: LiveModule[] = bundle.course.modules.map((mod) => ({ id: `m${mod.orderIndex}`, order: mod.orderIndex, title: mod.title }));
   const items: LiveItem[] = bundle.course.modules.flatMap((mod) => mod.items.map((item) => ({
-    id: item.key, moduleId: `m${mod.orderIndex}`, order: item.orderIndex, type: item.itemType, title: item.title, minutes: 20,
+    id: item.key, moduleId: `m${mod.orderIndex}`, order: item.orderIndex, type: item.itemType, title: item.title,
+    minutes: item.targetDurationMinutes ?? 20,
     bank: banks.get(item.key)?.questions ?? null, passThreshold: banks.get(item.key)?.passThreshold ?? null,
   })));
   return { modules, items };
@@ -57,6 +58,11 @@ test("an older layout gets the missing module, quiz and question banks, and keep
   assert.deepEqual(plan.newItems.map(({ item }) => item.itemType), ["quiz"]);
   assert.deepEqual(plan.movedItems.filter(({ live }) => moved.includes(live!)).length, moved.length);
   assert.deepEqual(plan.newBanks.map(({ live }) => live), [old]);
+
+  // Early versions gave a quiz 15 minutes.
+  const other = database(bundle), short = other.items.find((item) => item.type === "quiz")!;
+  short.minutes = 15;
+  assert.deepEqual(planCourse(bundle, other.modules, other.items).newBanks.map(({ live }) => live), [short]);
 });
 
 test("drafts and unknown items stop the quiz sync of a course", () => {

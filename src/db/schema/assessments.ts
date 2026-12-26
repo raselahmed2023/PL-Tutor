@@ -28,6 +28,7 @@ export const quizAttempts = pgTable("quiz_attempts", {
 }, (t) => [
   quizStatuses.check(t.status),
   index("quiz_attempts_enrollment_quiz").on(t.enrollmentId, t.quizId, t.startedAt),
+  index("quiz_attempts_user_started").on(t.userId, t.startedAt),
 ]);
 
 export const assignments = pgTable("assignments", {

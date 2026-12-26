@@ -1,7 +1,9 @@
 import { and, eq } from "drizzle-orm";
+import { after } from "next/server";
 import { classVideos, db, videoReports } from "@/db";
 import { apiError } from "@/server/api-skeleton";
 import { getSession } from "@/server/auth-guards";
+import { refreshVideoStatus } from "@/server/video-status";
 import { getItemSchedule } from "@/server/workspace";
 import { workspaceVideo } from "@/server/workspace-video";
 
@@ -21,8 +23,12 @@ export async function POST(request: Request, { params }: { params: Promise<{ id:
   if (!row || ![row, ...workspaceVideo(row).backups].some(source => source.youtubeVideoId === body.youtubeVideoId)) {
     return apiError(404, "UNKNOWN_VIDEO", "This video is no longer part of this lesson.");
   }
-  await db.insert(videoReports).values({
+  const [added] = await db.insert(videoReports).values({
     classVideoId: row.id, enrollmentId: access.enrollmentId, youtubeVideoId: body.youtubeVideoId,
-  }).onConflictDoNothing();
+  }).onConflictDoNothing().returning({ id: videoReports.id });
+  // The first report of a lesson's own video checks it at once, so the next learner gets the backup.
+  if (added && row.youtubeStatus === "active" && body.youtubeVideoId === row.youtubeVideoId) {
+    after(() => refreshVideoStatus([{ id: row.id, videoId: row.youtubeVideoId, status: row.youtubeStatus }]).then(() => undefined));
+  }
   return Response.json({ reported: true });
 }

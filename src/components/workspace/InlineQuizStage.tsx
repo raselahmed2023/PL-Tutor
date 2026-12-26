@@ -2,6 +2,7 @@
 
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { keepBlanksInArabic } from "@/lib/arabic-text";
+import { textLang } from "@/lib/text-lang";
 import styles from "./workspace.module.css";
 
 export interface QuizStageQuestion {
@@ -81,10 +82,13 @@ export function InlineQuizStage({
   const [result, setResult] = useState<QuizSubmitResult | null>(null);
   const [error, setError] = useState<string | null>(null);
   const [terminated, setTerminated] = useState(false);
+  const [checked, setChecked] = useState(false);
+  const outcome = useRef<HTMLHeadingElement>(null);
   const answersRef = useRef(answers);
   const submittedRef = useRef(false);
   const serverOffset = useRef(0);
   useEffect(() => { answersRef.current = answers; }, [answers]);
+  useEffect(() => { if (result) outcome.current?.focus(); }, [result]);
 
   const active = Boolean(activeAttemptId && activeStartedAt && !result && !terminated);
   useEffect(() => {
@@ -200,6 +204,7 @@ export function InlineQuizStage({
       setThreshold(payload.pass_threshold ?? passThreshold);
       setRemaining(Math.max(0, Math.ceil((Date.parse(started) + duration * 1000 - receivedAt - serverOffset.current) / 1000)));
       setAnswers({});
+      setChecked(false);
       submittedRef.current = false;
     } catch {
       setError("The quiz could not be started. Please try again.");
@@ -207,6 +212,8 @@ export function InlineQuizStage({
       setStarting(false);
     }
   }
+
+  const unanswered = questions.flatMap((question, index) => answers[question.id] === undefined ? [index + 1] : []);
 
   const timerTone = useMemo(() => {
     if (remaining < 120) return "bg-red-500/20 text-red-300 border-red-500 animate-pulse";
@@ -245,17 +252,17 @@ export function InlineQuizStage({
         <div className={styles.section}>
           {questions.map((question, index) => (
             <fieldset key={question.id} className="mb-4 rounded-xl border border-white/10 bg-[#0b0e0d] p-4">
-              <legend className="mb-2 text-sm font-semibold text-white">
+              <legend lang={textLang(question.prompt)} className="float-left mb-2 w-full text-sm font-semibold text-zinc-100">
                 {index + 1}. {keepBlanksInArabic(question.prompt)}
               </legend>
-              <div className="grid gap-2">
+              <div className="clear-both grid gap-2">
                 {question.options.map((option, optionIndex) => {
                   const selected = answers[question.id] === optionIndex;
                   return (
                     <label
                       key={optionIndex}
                       className={`flex cursor-pointer items-center gap-2 rounded-lg border px-3 py-2 text-sm ${
-                        selected ? "border-emerald-500 bg-emerald-500/10 text-emerald-100" : "border-white/10 text-zinc-300"
+                        selected ? "border-emerald-500 bg-emerald-500/10 text-emerald-200" : "border-white/10 text-zinc-300"
                       }`}
                     >
                       <input
@@ -265,36 +272,44 @@ export function InlineQuizStage({
                         onChange={() => setAnswers((current) => ({ ...current, [question.id]: optionIndex }))}
                         disabled={submitting}
                       />
-                      <span>{option}</span>
+                      <span lang={textLang(option)}>{option}</span>
                     </label>
                   );
                 })}
               </div>
             </fieldset>
           ))}
+          {checked && unanswered.length > 0 && (
+            <p className={`${styles.lockNotice} mb-3`} role="alert">
+              {unanswered.length === 1 ? "One question has" : `${unanswered.length} questions have`} no answer yet: {unanswered.join(", ")}.
+            </p>
+          )}
           <button
             type="button"
             className={`${styles.button} ${styles.nextButton}`}
-            onClick={() => void submitQuiz(false)}
+            onClick={() => {
+              if (unanswered.length && !checked) setChecked(true);
+              else void submitQuiz(false);
+            }}
             disabled={submitting}
           >
-            {submitting ? "Submitting…" : "Submit Quiz"}
+            {submitting ? "Submitting…" : checked && unanswered.length ? "Submit anyway" : "Submit Quiz"}
           </button>
         </div>
       )}
 
       {result && (
         <div className={styles.section}>
-          <h3>{result.passed ? "Quiz Passed" : "Quiz Not Passed"}</h3>
+          <h3 ref={outcome} tabIndex={-1}>{result.passed ? "Quiz Passed" : "Quiz Not Passed"}</h3>
           <p>
             Score: <strong>{result.score_percent}%</strong> ({result.correct}/{result.total}) · Pass gate: {result.pass_threshold}%.
           </p>
           {result.passed && result.review?.length ? <details className="mt-3">
             <summary>Review answers and explanations</summary>
             {result.review.map((entry, index) => <article className="my-3" key={index}>
-              <h3>{index + 1}. {keepBlanksInArabic(entry.prompt)}</h3>
-              <p>{entry.correct ? "Correct" : "Review"} · {entry.correct_answer}</p>
-              {entry.explanation && <p>{entry.explanation}</p>}
+              <h3 lang={textLang(entry.prompt)}>{index + 1}. {keepBlanksInArabic(entry.prompt)}</h3>
+              <p>{entry.correct ? "Correct" : "Review"} · <span lang={textLang(entry.correct_answer)}>{entry.correct_answer}</span></p>
+              {entry.explanation && <p lang={textLang(entry.explanation)}>{entry.explanation}</p>}
             </article>)}
           </details> : null}
           {result.awarded_gems ? <p>+{result.awarded_gems} Gems awarded.</p> : null}

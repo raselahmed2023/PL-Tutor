@@ -1,7 +1,8 @@
 import Link from "next/link";
+import { pageMetadata } from "@/lib/site";
 import { listPublishedCourses } from "@/server/public-courses";
 
-export const metadata = { title: "Course roadmaps | PL Academy" };
+export const metadata = pageMetadata("Course roadmaps", "The lessons, projects and time commitment of every PL Academy course.", "/roadmap");
 export const dynamic = "force-dynamic";
 
 export default async function Roadmaps() {

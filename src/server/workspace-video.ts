@@ -1,4 +1,4 @@
-import type { VideoSource } from "@/lib/playback";
+import { videoClip, type VideoSource } from "@/lib/playback";
 import type { classVideos } from "@/db";
 import { coveredPoints } from "@/lib/class-parts";
 import { hasVerifiedVideo } from "./video-verification";
@@ -17,11 +17,10 @@ function verifiedSources(value: unknown, primaryId: string): VideoSource[] {
 
 export function workspaceVideo(row: typeof classVideos.$inferSelect) {
   const metadata = row.metadata;
-  const start = typeof metadata?.startSeconds === "number" && metadata.startSeconds > 0 ? metadata.startSeconds : 0;
-  const end = typeof metadata?.endSeconds === "number" && metadata.endSeconds > start ? metadata.endSeconds : undefined;
+  const { start, end, seconds } = videoClip(row.durationSeconds, metadata);
   return {
     id: row.id, orderIndex: row.orderIndex, title: row.title, youtubeVideoId: row.youtubeVideoId,
-    durationSeconds: end ? end - start : row.durationSeconds, startSeconds: start, endSeconds: end,
+    durationSeconds: seconds, startSeconds: start, endSeconds: end,
     broken: row.youtubeStatus !== "active", covers: coveredPoints(metadata),
     replacedAt: typeof metadata?.replacedAt === "string" ? metadata.replacedAt : undefined,
     backups: verifiedSources(row.fallbackSuggestions, row.youtubeVideoId),

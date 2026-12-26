@@ -25,6 +25,8 @@ export class DriveReaderError extends Error {
 
 const MAX_DOCUMENT_BYTES = 15 * 1024 * 1024;
 const MAX_EXTRACTED_CHARS = 150_000;
+/** After this time a PDF isn't read any further. The text found until then is kept. */
+const MAX_READING_MS = 10_000;
 const ALLOWED_FETCH_HOSTS = new Set([
   "drive.google.com",
   "docs.google.com",
@@ -154,7 +156,8 @@ function extractTextOperators(content: string) {
     parts.push(decodePdfHex(match[1]));
   }
 
-  const arrayPattern = /\[((?:\((?:\\.|[^\\()])*\)|<[0-9A-Fa-f\s]+>|[^\[\]])*)\]\s*TJ/g;
+  // Each alternative starts with another character. If they overlapped, a list without TJ would take forever.
+  const arrayPattern = /\[((?:\((?:\\.|[^\\()])*\)|<[0-9A-Fa-f\s]+>|[^\[\]()<>])*)\]\s*TJ/g;
   while ((match = arrayPattern.exec(content))) {
     const inner = match[1];
     const tokenPattern = /\(((?:\\.|[^\\()])*)\)|<([0-9A-Fa-f\s]+)>/g;
@@ -166,31 +169,37 @@ function extractTextOperators(content: string) {
     if (segment) parts.push(segment);
   }
 
-  return parts.join(" ").replace(/[ \t]+/g, " ").replace(/\s*\n\s*/g, "\n").trim();
+  return parts.join(" ").replace(/[^\S\n]+/g, " ").replace(/ ?\n[ \n]*/g, "\n").trim();
 }
 
 export function extractPdfText(bytes: Uint8Array) {
   const raw = Buffer.from(bytes).toString("latin1");
+  const deadline = Date.now() + MAX_READING_MS;
   const chunks: string[] = [];
-  const streamRegex = /stream\r?\n([\s\S]*?)\r?\nendstream/g;
+  let found = 0;
+  const streamStart = /stream\r?\n/g;
+  const streamEnd = "\nendstream";
   let match: RegExpExecArray | null;
 
-  while ((match = streamRegex.exec(raw))) {
+  while (found <= MAX_EXTRACTED_CHARS && Date.now() < deadline && (match = streamStart.exec(raw))) {
+    const start = streamStart.lastIndex;
+    const end = raw.indexOf(streamEnd, start);
+    if (end < 0) break;
+    streamStart.lastIndex = end + streamEnd.length;
+    const body = raw.slice(start, raw[end - 1] === "\r" ? end - 1 : end);
     const header = raw.slice(Math.max(0, match.index - 400), match.index);
-    let content = "";
+    let content = body;
     if (header.includes("/FlateDecode")) {
       try {
-        content = inflateSync(Buffer.from(match[1], "latin1"), { maxOutputLength: MAX_DOCUMENT_BYTES }).toString("latin1");
+        content = inflateSync(Buffer.from(body, "latin1"), { maxOutputLength: MAX_DOCUMENT_BYTES }).toString("latin1");
       } catch {
         continue;
       }
-    } else {
-      content = match[1];
     }
     if (!content.includes("Tj") && !content.includes("TJ")) continue;
     const extracted = extractTextOperators(content);
     if (extracted) chunks.push(extracted);
-    if (chunks.join("\n").length > MAX_EXTRACTED_CHARS) break;
+    found += extracted.length;
   }
 
   let text = chunks.join("\n").trim();
@@ -201,11 +210,11 @@ export function extractPdfText(bytes: Uint8Array) {
 }
 
 export function stripHtmlToText(html: string) {
-  const withoutBlocks = html
-    .replace(/<(script|style)[\s\S]*?<\/\1>/gi, " ")
+  const withoutBlocks = html.split(/<(?=(?:script|style)\b)/i)
+    .map((part, index) => index ? part.replace(/^[\s\S]*?(?:<\/(?:script|style)>|$)/i, " ") : part).join("")
     .replace(/<\/(p|div|li|tr|h[1-6]|br)>/gi, "\n")
     .replace(/<br\s*\/?>/gi, "\n")
-    .replace(/<[^>]+>/g, " ");
+    .replace(/<[^<>]+>/g, " ");
   const decoded = withoutBlocks
     .replace(/&nbsp;/gi, " ")
     .replace(/&amp;/gi, "&")

@@ -28,6 +28,13 @@ export function videoKey(videoId: string, youtubeVideoId: string) {
   return videoId + ":" + youtubeVideoId;
 }
 
+/** A class part can use only a section of its video. */
+export function videoClip(durationSeconds: number, metadata?: Record<string, unknown> | null) {
+  const start = typeof metadata?.startSeconds === "number" && metadata.startSeconds > 0 ? metadata.startSeconds : 0;
+  const end = typeof metadata?.endSeconds === "number" && metadata.endSeconds > start ? metadata.endSeconds : undefined;
+  return { start, end, seconds: (end ?? durationSeconds) - start };
+}
+
 export function clipBounds(video: VideoSource) {
   const start = video.startSeconds ?? 0;
   const end = video.endSeconds ?? start + video.durationSeconds;
@@ -72,9 +79,18 @@ export function recordPlayback(previous: Playback | null, event: PlaybackEvent, 
   };
 }
 
-export function hasPlayedEveryChapter(playback: Playback | null, chapters: {id: string; youtubeVideoId: string; backups: VideoSource[]}[]) {
-  return chapters.length > 0 && chapters.every(chapter => [chapter, ...chapter.backups].some(source =>
+type Chapter = { id: string; youtubeVideoId: string; broken: boolean; backups: VideoSource[] };
+
+/** The video is gone from YouTube and nobody has added a replacement yet. */
+export function isUnplayable(chapter: Pick<Chapter, "broken" | "backups">) {
+  return chapter.broken && !chapter.backups.length;
+}
+
+/** A part that can't be played doesn't hold the lesson back, as long as the learner watched another one. */
+export function hasPlayedEveryChapter(playback: Playback | null, chapters: Chapter[]) {
+  const watched = chapters.filter(chapter => [chapter, ...chapter.backups].some(source =>
     (playback?.positions[videoKey(chapter.id, source.youtubeVideoId)]?.watched ?? 0) > 0));
+  return watched.length > 0 && chapters.every(chapter => watched.includes(chapter) || isUnplayable(chapter));
 }
 
 export function clockLabel(seconds: number) {

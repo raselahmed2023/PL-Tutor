@@ -1,4 +1,5 @@
 export const DAILY_UNLOCK_HOUR = 21;
+export const HOUR_MS = 60 * 60 * 1000;
 export type EarlyUnlockHours = 0 | 2 | 3;
 
 export function localUnlockHour(early: EarlyUnlockHours = 0) {
@@ -107,8 +108,18 @@ export function adjacentDayKey(date: Date, timeZone: string, shift: -1 | 1) {
   return `${year}-${String(month).padStart(2, "0")}-${String(day).padStart(2, "0")}`;
 }
 
+/** The class after `last` opens the next evening and stays on time for 24 hours, so a streak lasts until 9 PM two days later. */
 export function visibleStreak(streak: number, last: string | null, timeZone: string, now = new Date()) {
-  return last === dateKeyInZone(now, timeZone) || last === adjacentDayKey(now, timeZone, -1) ? streak : 0;
+  const oldest = adjacentDayKey(new Date(now.getTime() - DAILY_UNLOCK_HOUR * HOUR_MS), timeZone, -1);
+  return last !== null && last >= oldest ? streak : 0;
+}
+
+/** A class counts for the evening it opened, also when it is finished after midnight. Returns null when that evening already counts. */
+export function advanceStreak(streak: number, last: string | null, scheduledAt: Date, timeZone: string, now = new Date()) {
+  const evening = scheduledAt < now ? scheduledAt : now;
+  const day = dateKeyInZone(evening, timeZone);
+  if (last !== null && last >= day) return null;
+  return { day, streak: last === adjacentDayKey(evening, timeZone, -1) ? streak + 1 : 1 };
 }
 
 export interface SequentialHomeworkItem {

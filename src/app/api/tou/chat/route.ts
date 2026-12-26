@@ -1,7 +1,7 @@
 import { z } from "zod";
 import { apiError } from "@/server/api-skeleton";
 import { getSession } from "@/server/auth-guards";
-import { chatWithFallback, resolveProviders, streamMentorReply, type ChatMessage } from "@/server/ai-router";
+import { resolveProviders, streamMentorReply, type ChatMessage } from "@/server/ai-router";
 import { authorizeTou, touRequest } from "@/server/tou-access";
 
 const chat = touRequest.extend({
@@ -22,8 +22,7 @@ export async function POST(request: Request) {
   if (!attempts.length) return apiError(503, "AI_NOT_CONFIGURED", "That provider is not configured. Add a key in your profile settings.");
   const input: ChatMessage[] = [{ role: "system", content: access.system }, ...messages];
   try {
-    if (request.headers.get("accept") === "text/plain") return await streamMentorReply(input, attempts, request.signal);
-    return Response.json(await chatWithFallback(input, attempts), { headers: { "Cache-Control": "no-store" } });
+    return await streamMentorReply(input, attempts, request.signal);
   } catch {
     return apiError(502, "AI_UNAVAILABLE", "Professor Tou could not respond. Check your key or try again later.");
   }

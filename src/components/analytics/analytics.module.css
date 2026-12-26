@@ -117,7 +117,7 @@
 .statHint {
   margin: 7px 0 0;
   font-size: 0.75rem;
-  color: #71717a;
+  color: #a1a1aa;
 }
 
 .panel {
@@ -578,7 +578,7 @@
   color: #111827;
 }
 :global(html[data-theme="light"]) .eyebrow {
-  color: #059669;
+  color: #047857;
 }
 :global(html[data-theme="light"]) .title,
 :global(html[data-theme="light"]) .panelTitle,
@@ -603,7 +603,7 @@
   color: #4b5563;
 }
 :global(html[data-theme="light"]) .statStreak .statValue {
-  color: #059669;
+  color: #047857;
 }
 :global(html[data-theme="light"]) .statGems .statValue,
 :global(html[data-theme="light"]) .vaultBalance {
@@ -638,13 +638,13 @@
 }
 :global(html[data-theme="light"]) .tabActive,
 :global(html[data-theme="light"]) .buttonEmerald {
-  background: #059669;
-  border-color: #059669;
+  background: #047857;
+  border-color: #047857;
   color: #ffffff;
 }
 :global(html[data-theme="light"]) .buttonAmber {
-  background: #d97706;
-  border-color: #d97706;
+  background: #b45309;
+  border-color: #b45309;
   color: #ffffff;
 }
 :global(html[data-theme="light"]) .buttonGhost {
@@ -687,6 +687,12 @@
 :global(html[data-theme="light"]) .badgeMuted {
   background: #f3f4f6;
   color: #4b5563;
+}
+:global(html[data-theme="light"]) .eventOnTime {
+  color: #047857;
+}
+:global(html[data-theme="light"]) .eventLate {
+  color: #b45309;
 }
 :global(html[data-theme="light"]) .progressTrack {
   background: #e5e7eb;

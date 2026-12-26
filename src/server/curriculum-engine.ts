@@ -1,5 +1,5 @@
 import { randomInt } from "node:crypto";
-import { eq, sql } from "drizzle-orm";
+import { and, eq, sql } from "drizzle-orm";
 import { z } from "zod";
 import { nanoid } from "nanoid";
 import {
@@ -13,7 +13,7 @@ import {
   modules,
   quizzes,
 } from "@/db";
-import { ALLOWED_PLUGINS } from "@/lib/admin";
+import { ALLOWED_PLUGINS, MISSION_TRACKS } from "@/lib/admin";
 import { difficulties, rubricSchema, skills, type EditorialQuestion } from "@/lib/assessment-quality";
 import { chatWithFallback, resolveProviders, type ChatMessage } from "./ai-router";
 import { fetchDriveDocumentText } from "./drive-link-parser";
@@ -28,8 +28,6 @@ const ITEM_TYPE_VALUES = [
   "capstone",
   "mock_interview",
 ] as const;
-
-import { MISSION_TRACKS } from "@/lib/admin";
 
 const TRACK_VALUES = MISSION_TRACKS;
 
@@ -108,8 +106,6 @@ const pass2Schema = z.object({
 });
 
 type CourseBlueprint = z.infer<typeof courseBlueprintSchema>;
-type MissionBlueprint = z.infer<typeof missionBlueprintSchema>;
-type ModuleBlueprint = z.infer<typeof moduleBlueprintSchema>;
 type ItemBlueprint = z.infer<typeof itemBlueprintSchema>;
 type Pass2Blueprint = z.infer<typeof pass2Schema>;
 
@@ -151,6 +147,9 @@ export type GeneratedCourseSummary = {
   quizCount: number;
   assignmentCount: number;
 };
+
+/** Its message is written for the admin who started the generation. */
+export class GenerationError extends Error {}
 
 export type GenerateCourseResult =
   | { status: "not_found" }
@@ -291,132 +290,6 @@ function buildFallbackRubric(item: ItemBlueprint) {
   ];
 }
 
-function fallbackBlueprint(request: CourseRequestRecord): CourseBlueprint {
-  const goals = request.goals?.trim() || `Build practical mastery in ${request.title}.`;
-  const bullets = [
-    "Core concepts and vocabulary",
-    "Hands-on workflow and tooling",
-    "Data, architecture, and design patterns",
-    "Common failure modes and debugging",
-    "Testing, evaluation, and quality gates",
-    "Production or research application",
-  ];
-  const classInsights = fallbackInsights({ item_type: "class", title: `Foundations of ${request.title}`, topic_bullets: bullets });
-  const foundationMission: MissionBlueprint = {
-    title: `Mission 01: Foundations of ${request.title}`,
-    track_key: "shared",
-    is_bonus_reward: false,
-    order_index: 1,
-  };
-  const missions: MissionBlueprint[] = [foundationMission];
-  const modulesList: ModuleBlueprint[] = [
-    {
-      title: "Foundations & Core Mental Models",
-      mission_index: 0,
-      is_career_prep: false,
-      learning_objectives: ["Build the core mental model", "Complete a guided hands-on walkthrough"],
-      items: [
-        {
-          item_type: "class",
-          title: `Class 01: Foundations of ${request.title}`,
-          target_duration_minutes: 120,
-          topic_bullets: bullets,
-          learning_insights: classInsights,
-        },
-        {
-          item_type: "assignment",
-          title: "Foundations Practice",
-          target_duration_minutes: 30,
-          topic_bullets: [],
-          instruction_markdown: `Apply the foundation concepts of ${request.title}.`,
-        },
-        { item_type: "quiz", title: "Foundations Checkpoint Quiz", target_duration_minutes: 20, topic_bullets: [] },
-      ],
-    },
-  ];
-
-  if (request.enableDualTrack) {
-    missions.push({
-      title: "Track A: Industry / Production Engineering",
-      track_key: "industry",
-      is_bonus_reward: false,
-      order_index: 2,
-    });
-    missions.push({
-      title: "Track B: Academic / Research & Thesis",
-      track_key: "thesis",
-      is_bonus_reward: false,
-      order_index: 3,
-    });
-    modulesList.push({
-      title: "Industry Track: Production Delivery",
-      mission_index: 1,
-      is_career_prep: false,
-      learning_objectives: ["Ship a production-ready deliverable", "Document operational trade-offs"],
-      items: [
-        {
-          item_type: "class",
-          title: "Class 02: Production Implementation & Observability",
-          target_duration_minutes: 120,
-          topic_bullets: bullets,
-          learning_insights: fallbackInsights({ item_type: "class", title: "Production Implementation", topic_bullets: bullets }),
-        },
-        { item_type: "capstone", title: "Industry Capstone Project", target_duration_minutes: 120, topic_bullets: [] },
-        { item_type: "mock_interview", title: "Mock Technical Interview", target_duration_minutes: 30, topic_bullets: [] },
-      ],
-    });
-    modulesList.push({
-      title: "Thesis Track: Research & Manuscript",
-      mission_index: 2,
-      is_career_prep: false,
-      learning_objectives: ["Formulate a research question", "Reproduce experiments and defend findings"],
-      items: [
-        {
-          item_type: "class",
-          title: "Class 02: Research Methods & Experimental Design",
-          target_duration_minutes: 120,
-          topic_bullets: bullets,
-          learning_insights: fallbackInsights({ item_type: "class", title: "Research Methods", topic_bullets: bullets }),
-        },
-        { item_type: "capstone", title: "Thesis Manuscript", target_duration_minutes: 120, topic_bullets: [] },
-        { item_type: "mock_interview", title: "Mock Thesis Defense", target_duration_minutes: 30, topic_bullets: [] },
-      ],
-    });
-  } else {
-    modulesList.push({
-      title: "Applied Project & Capstone",
-      mission_index: 0,
-      is_career_prep: true,
-      learning_objectives: ["Synthesize the course into a portfolio-grade capstone"],
-      items: [
-        {
-          item_type: "class",
-          title: `Class 02: Applied Workflow for ${request.title}`,
-          target_duration_minutes: 120,
-          topic_bullets: bullets,
-          learning_insights: fallbackInsights({ item_type: "class", title: "Applied Workflow", topic_bullets: bullets }),
-        },
-        { item_type: "capstone", title: `${request.title} Final Capstone`, target_duration_minutes: 120, topic_bullets: [] },
-        { item_type: "mock_interview", title: "Portfolio & Interview Defense", target_duration_minutes: 30, topic_bullets: [] },
-      ],
-    });
-  }
-
-  return {
-    title: request.title,
-    summary: `A structured draft course for ${request.title} driven by: ${goals}`,
-    language: request.preferredLanguage || "English",
-    total_hours: request.enableDualTrack ? 40 : 24,
-    category: request.category,
-    has_dual_track: request.enableDualTrack,
-    max_playback_speed: 2,
-    enabled_plugins: [],
-    roadmap_metadata: { generated_fallback: true, goals },
-    missions,
-    modules: modulesList,
-  };
-}
-
 function pass1SystemPrompt() {
   return `You are PL Academy's Curriculum Architect. Design an academically rigorous, outcome-driven course using PL Academy's 6-layer hierarchy.
 
@@ -493,10 +366,7 @@ Rules:
 - Return JSON only, no markdown commentary.`;
 }
 
-async function generatePass1(
-  request: CourseRequestRecord,
-  sourceText: string,
-): Promise<{ blueprint: CourseBlueprint; source: "ai" | "fallback" }> {
+async function generatePass1(request: CourseRequestRecord, sourceText: string): Promise<CourseBlueprint> {
   const truncatedSource = sourceText.slice(0, 60_000);
   const userPrompt = `Create a complete course blueprint for this learner request.
 
@@ -516,52 +386,59 @@ ${truncatedSource || "(No extra source text supplied; research the topic from yo
 Return the strict JSON blueprint.`;
 
   try {
-    const blueprint = await generateStructured(
+    return await generateStructured(
       courseBlueprintSchema,
       pass1SystemPrompt(),
       userPrompt,
       "Pass 1 curriculum",
     );
-    return { blueprint, source: "ai" };
   } catch {
-    console.warn("Curriculum generation unavailable. A draft outline needs review.");
-    return { blueprint: fallbackBlueprint(request), source: "fallback" };
+    throw new GenerationError(resolveProviders().length
+      ? "The AI providers gave no usable course plan."
+      : "No AI provider is configured for the academy.");
   }
 }
 
+/** Asks for one module at a time. An answer for the whole course would be longer than the models can write. */
 async function generatePass2(blueprint: CourseBlueprint): Promise<Pass2Blueprint> {
-  const hasQuiz = blueprint.modules.some((mod) => mod.items.some((item) => item.item_type === "quiz"));
-  const hasAssignment = blueprint.modules.some((mod) =>
-    mod.items.some((item) => ["assignment", "project", "capstone"].includes(item.item_type)));
-  if (!hasQuiz && !hasAssignment) return { quizzes: [], assignments: [] };
+  const result: Pass2Blueprint = { quizzes: [], assignments: [] };
+  const waiting = blueprint.modules.map((mod, index) => ({ mod, index })).filter(({ mod }) =>
+    mod.items.some((item) => ["quiz", "assignment", "project", "capstone"].includes(item.item_type)));
 
-  const moduleSummary = blueprint.modules.map((mod, moduleIndex) => ({
-    module_index: moduleIndex,
-    title: mod.title,
-    learning_objectives: mod.learning_objectives,
-    items: mod.items.map((item, itemIndex) => ({
-      item_index: itemIndex,
-      item_type: item.item_type,
-      title: item.title,
-      topic_bullets: item.topic_bullets,
-    })),
-  }));
-
-  try {
-    return await generateStructured(
-      pass2Schema,
-      pass2SystemPrompt(),
-      `Course: ${blueprint.title}\nModules: ${JSON.stringify(moduleSummary)}`,
-      "Pass 2 assessments",
-    );
-  } catch {
-    console.warn("Assessment generation unavailable. The draft requires editorial completion.");
-    return { quizzes: [], assignments: [] };
+  async function work() {
+    for (let next = waiting.shift(); next; next = waiting.shift()) {
+      const { mod, index } = next;
+      const summary = {
+        module_index: index,
+        title: mod.title,
+        learning_objectives: mod.learning_objectives,
+        items: mod.items.map((item, itemIndex) => ({
+          item_index: itemIndex,
+          item_type: item.item_type,
+          title: item.title,
+          topic_bullets: item.topic_bullets,
+        })),
+      };
+      try {
+        const answer = await generateStructured(
+          pass2Schema,
+          pass2SystemPrompt(),
+          `Course: ${blueprint.title}\nModules: ${JSON.stringify([summary])}`,
+          "Pass 2 assessments",
+        );
+        result.quizzes.push(...answer.quizzes.filter((quiz) => quiz.module_index === index));
+        result.assignments.push(...answer.assignments.filter((assignment) => assignment.module_index === index));
+      } catch {
+        console.warn("The assessments of one module are missing. The draft requires editorial completion.");
+      }
+    }
   }
+  await Promise.all([work(), work(), work(), work()]);
+  return result;
 }
 
-async function findExistingGeneratedCourse(requestId: string) {
-  const [course] = await db.select({
+async function findExistingGeneratedCourse(requestId: string, reader: Pick<typeof db, "select"> = db) {
+  const [course] = await reader.select({
     id: courses.id,
     code: courses.code,
     slug: courses.slug,
@@ -570,7 +447,7 @@ async function findExistingGeneratedCourse(requestId: string) {
     .where(sql`${courses.roadmapMetadata}->>'generation_request_id' = ${requestId}`)
     .limit(1);
   if (!course) return null;
-  const [counts] = await db.select({
+  const [counts] = await reader.select({
     moduleCount: sql<number>`count(distinct ${modules.id})::int`,
     itemCount: sql<number>`count(distinct ${moduleItems.id})::int`,
     videoCount: sql<number>`count(${classVideos.id})::int`,
@@ -628,7 +505,7 @@ export async function generateCourseFromRequest(
       sourceText = [request.title, request.goals].filter(Boolean).join("\n\n");
     }
 
-    const { blueprint } = await generatePass1(request, sourceText);
+    const blueprint = await generatePass1(request, sourceText);
     const pass2 = await generatePass2(blueprint);
     const preferredLanguage = request.preferredLanguage || blueprint.language;
     // Commit a recoverable draft before spending any YouTube quota.
@@ -664,7 +541,12 @@ export async function generateCourseFromRequest(
       video_sourcing_policy: "quality-first-hi-en-bn",
     };
 
-    const persisted = await db.transaction(async (tx) => {
+    const saved = await db.transaction(async (tx) => {
+      // A job that was started again may run next to the first one. Only one of them creates the course.
+      await tx.select({ id: courseRequests.id }).from(courseRequests).where(eq(courseRequests.id, requestId)).for("update");
+      const existing = await findExistingGeneratedCourse(requestId, tx);
+      if (existing) return { course: existing, reused: true };
+
       const [course] = await tx.insert(courses).values({
         code: identity.code,
         slug: identity.slug,
@@ -764,7 +646,7 @@ export async function generateCourseFromRequest(
 
       await tx.update(courseRequests).set({ status: "approved" }).where(eq(courseRequests.id, requestId));
 
-      return {
+      const summary: GeneratedCourseSummary = {
         id: course.id,
         code: course.code,
         slug: course.slug,
@@ -774,13 +656,19 @@ export async function generateCourseFromRequest(
         videoCount,
         quizCount,
         assignmentCount,
-      } satisfies GeneratedCourseSummary;
+      };
+      return { course: summary, reused: false };
     });
 
-    return { status: "generated", course: persisted, reused: false };
+    return { status: "generated", ...saved };
   } catch (error) {
-    await db.update(courseRequests).set({ status: "rejected" }).where(eq(courseRequests.id, requestId))
-      .catch(() => undefined);
+    await reopenCourseRequest(requestId).catch(() => undefined);
     throw error;
   }
+}
+
+/** A generation that failed or was cut off doesn't use up the learner's request. */
+export async function reopenCourseRequest(requestId: string) {
+  await db.update(courseRequests).set({ status: "pending" })
+    .where(and(eq(courseRequests.id, requestId), eq(courseRequests.status, "generating")));
 }

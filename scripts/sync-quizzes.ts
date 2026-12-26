@@ -10,12 +10,17 @@ import { normalizedJson } from "./promote-staging";
 // Brings the quizzes of existing courses in line with content/courses. It replaces question banks, adds missing
 // quizzes, projects and modules, and gives every item the position from the course file. Ids, videos and learner
 // progress stay as they are, and nothing is ever deleted.
+// With --texts it copies something else instead: the outline, insights, instructions, homework and reading links
+// of lessons that the database already has.
 
 export interface LiveModule { id: string; order: number; title: string }
 export interface LiveItem {
   id: string; moduleId: string; order: number; type: string; title: string; minutes: number;
   bank: unknown; passThreshold: number | null;
 }
+
+type FileItem = CourseBundle["course"]["modules"][number]["items"][number];
+const minutesOf = (item: FileItem) => item.targetDurationMinutes ?? defaultMinutes(item.itemType);
 
 /** Compares one course with the database. Items are matched by type and title, first inside the same module. */
 export function planCourse(bundle: CourseBundle, modules: LiveModule[], items: LiveItem[]) {
@@ -46,8 +51,8 @@ export function planCourse(bundle: CourseBundle, modules: LiveModule[], items: L
     movedModules: layout.filter(({ live, mod }) => live && live.order !== mod.orderIndex),
     newItems: entries.filter(({ live }) => !live),
     movedItems: entries.filter(({ live, module, item }) => live && (live.moduleId !== module?.id || live.order !== item.orderIndex)),
-    newBanks: entries.filter(({ live, quiz }) => live && quiz &&
-      (normalizedJson(live.bank) !== normalizedJson(quiz.questions) || live.passThreshold !== quiz.passThreshold)),
+    newBanks: entries.filter(({ item, live, quiz }) => live && quiz && (live.minutes !== minutesOf(item) ||
+      normalizedJson(live.bank) !== normalizedJson(quiz.questions) || live.passThreshold !== quiz.passThreshold)),
   };
 }
 
@@ -89,7 +94,7 @@ async function writeCourse(client: Client, courseId: string, bundle: CourseBundl
         await client.query(
           `INSERT INTO module_items (id, module_id, order_index, item_type, title, target_duration_minutes, topic_bullets,
              learning_insights, instruction_markdown) VALUES ($1,$2,$3,$4,$5,$6,$7::jsonb,$8::jsonb,$9)`,
-          [itemId, moduleId, item.orderIndex, item.itemType, item.title, item.targetDurationMinutes ?? defaultMinutes(item.itemType),
+          [itemId, moduleId, item.orderIndex, item.itemType, item.title, minutesOf(item),
             JSON.stringify(item.topicBullets ?? []), item.learningInsights ? JSON.stringify(item.learningInsights) : null,
             item.instructionMarkdown ?? null]);
         if (item.assignment) {
@@ -105,6 +110,7 @@ async function writeCourse(client: Client, courseId: string, bundle: CourseBundl
           `INSERT INTO quizzes (id, module_item_id, question_bank, pass_threshold) VALUES ($1,$2,$3::jsonb,$4)
            ON CONFLICT (module_item_id) DO UPDATE SET question_bank = excluded.question_bank, pass_threshold = excluded.pass_threshold`,
           [nanoid(), itemId, JSON.stringify(quiz.questions), quiz.passThreshold]);
+        await client.query("UPDATE module_items SET target_duration_minutes = $1 WHERE id = $2", [minutesOf(item), itemId]);
       }
     }
   }
@@ -141,7 +147,68 @@ export async function syncQuizzes(client: Client, bundles: CourseBundle[], apply
       console.log(code.padEnd(12), `${plan.newBanks.length} quizzes replaced, ${plan.newItems.length} items added,`,
         `${plan.newModules.length} modules added, ${plan.movedItems.length} items moved`);
     } catch (error) {
-      await client.query("ROLLBACK");
+      // A lost connection rolls back by itself. Its message says more than the failed ROLLBACK.
+      await client.query("ROLLBACK").catch(() => undefined);
+      throw error;
+    }
+  }
+  console.log(apply ? "Applied:" : "Trial run, nothing written:", JSON.stringify(totals));
+  return totals;
+}
+
+/** Copies the texts of every lesson that both sides have. Without `apply` it only counts what differs. */
+export async function syncTexts(client: Client, bundles: CourseBundle[], apply: boolean) {
+  const totals = { courses: 0, skipped: 0, lessonsChanged: 0, lessonsNotInDatabase: 0 };
+  for (const bundle of bundles) {
+    const { code } = bundle.course;
+    const readings = new Map(bundle.readings.items.map((entry) => [entry.itemKey, entry.resources]));
+    await client.query(apply ? "BEGIN" : "BEGIN ISOLATION LEVEL REPEATABLE READ READ ONLY");
+    try {
+      const course = (await client.query<{ id: string }>(`SELECT id FROM courses WHERE code = $1${apply ? " FOR UPDATE" : ""}`, [code])).rows[0];
+      if (!course) {
+        totals.skipped++;
+        console.log(code.padEnd(12), "skipped: not in this database");
+        await client.query("ROLLBACK");
+        continue;
+      }
+      const live = await readCourse(client, course.id);
+      const current = new Map((await client.query<{ id: string; texts: Record<string, unknown> }>(
+        `SELECT i.id, jsonb_build_object('outline', i.topic_bullets, 'insights', i.learning_insights, 'instruction', i.instruction_markdown,
+           'minutes', i.target_duration_minutes, 'prompt', a.prompt, 'rubric', a.rubric, 'readings', i.reading_resources) AS texts
+         FROM module_items i JOIN modules m ON m.id = i.module_id LEFT JOIN assignments a ON a.module_item_id = i.id
+         WHERE m.course_id = $1`, [course.id])).rows.map((row) => [row.id, row.texts]));
+      const changes: Record<string, number> = {};
+      let lessons = 0;
+      for (const { item, live: row } of planCourse(bundle, live.modules, live.items).layout.flatMap((mod) => mod.items)) {
+        if (!row) { totals.lessonsNotInDatabase++; continue; }
+        const wanted: Record<string, unknown> = {
+          outline: item.topicBullets ?? [], insights: item.learningInsights ?? null, instruction: item.instructionMarkdown ?? null,
+          minutes: minutesOf(item), prompt: item.assignment?.prompt ?? null, rubric: item.assignment?.rubric ?? null,
+          readings: readings.get(item.key) ?? [],
+        };
+        const before = current.get(row.id) ?? {};
+        const changed = Object.keys(wanted).filter((field) => normalizedJson(before[field]) !== normalizedJson(wanted[field]));
+        if (!changed.length) continue;
+        lessons++;
+        for (const field of changed) changes[field] = (changes[field] ?? 0) + 1;
+        if (!apply) continue;
+        await client.query(
+          `UPDATE module_items SET topic_bullets = $1::jsonb, learning_insights = $2::jsonb, instruction_markdown = $3,
+             target_duration_minutes = $4, reading_resources = $5::jsonb WHERE id = $6`,
+          [JSON.stringify(wanted.outline), wanted.insights && JSON.stringify(wanted.insights), wanted.instruction, wanted.minutes,
+            JSON.stringify(wanted.readings), row.id]);
+        if (item.assignment) {
+          await client.query("UPDATE assignments SET prompt = $1, rubric = $2::jsonb WHERE module_item_id = $3",
+            [item.assignment.prompt, JSON.stringify(item.assignment.rubric), row.id]);
+        }
+      }
+      await client.query(apply ? "COMMIT" : "ROLLBACK");
+      totals.courses++;
+      totals.lessonsChanged += lessons;
+      console.log(code.padEnd(12), `${lessons} lessons changed`, Object.entries(changes).map(([field, count]) => `${field} ${count}`).join(", "));
+    } catch (error) {
+      // A lost connection rolls back by itself. Its message says more than the failed ROLLBACK.
+      await client.query("ROLLBACK").catch(() => undefined);
       throw error;
     }
   }
@@ -152,17 +219,19 @@ export async function syncQuizzes(client: Client, bundles: CourseBundle[], apply
 async function main() {
   const args = process.argv.slice(2);
   const codes = args.filter((arg) => /^PL-[A-Z0-9]+-\d+$/.test(arg));
-  const unknown = args.filter((arg) => !codes.includes(arg) && arg !== "--apply" && arg !== "--dry-run");
+  const unknown = args.filter((arg) => !codes.includes(arg) && !["--apply", "--dry-run", "--texts"].includes(arg));
   if (unknown.length || (args.includes("--apply") && args.includes("--dry-run"))) {
     throw new Error("Expected --dry-run or --apply, and optional course codes.");
   }
   const { bundles, issues } = validateAllCourseBundles();
   if (issues.length) throw new Error("Fix the course files first: npm run validate:content");
+  const missing = codes.filter((code) => !bundles.some(({ course }) => course.code === code));
+  if (missing.length) throw new Error(`No course file has the code ${missing.join(", ")}.`);
   if (!process.env.DATABASE_URL) throw new Error("DATABASE_URL is required.");
   const client = new Client({ connectionString: process.env.DATABASE_URL });
   await client.connect();
   try {
-    await syncQuizzes(client, codes.length ? bundles.filter(({ course }) => codes.includes(course.code)) : bundles, args.includes("--apply"));
+    await (args.includes("--texts") ? syncTexts : syncQuizzes)(client, codes.length ? bundles.filter(({ course }) => codes.includes(course.code)) : bundles, args.includes("--apply"));
   } finally {
     await client.end();
   }
@@ -171,7 +240,7 @@ async function main() {
 if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1])).href) {
   main().catch((error) => {
     const message = error instanceof Error ? error.message : String(error);
-    console.error("Quiz sync failed:", message.includes("://") ? "check DATABASE_URL" : message);
+    console.error("Course sync failed:", message.includes("://") ? "check DATABASE_URL" : message);
     process.exitCode = 1;
   });
 }

@@ -1,7 +1,8 @@
 import { and, eq, lt } from "drizzle-orm";
 import { inngest } from "./client";
 import { classVideos, courses, db, moduleItems, modules, youtubeCache } from "@/db";
-import { auditYouTubeVideos, sourceClassVideos } from "@/server/youtube-sourcer";
+import { refreshVideoStatus } from "@/server/video-status";
+import { sourceClassVideos } from "@/server/youtube-sourcer";
 import { YouTubeError } from "@/server/youtube-api";
 
 export const dailyDeadLinkAudit = inngest.createFunction(
@@ -10,23 +11,10 @@ export const dailyDeadLinkAudit = inngest.createFunction(
   async ({ step }) => {
     await step.run("expire-cache", () => db.delete(youtubeCache).where(lt(youtubeCache.expiresAt,new Date())).then(() => true));
     if (!process.env.YOUTUBE_API_KEY?.trim()) return { skipped:true };
-    const audit = await step.run("audit-unique-ids", async () => {
-      const rows = await db.select({
-        id:classVideos.id, itemId:classVideos.moduleItemId, videoId:classVideos.youtubeVideoId,
-      }).from(classVideos).where(eq(classVideos.youtubeStatus,"active"));
-      const checks = await auditYouTubeVideos(rows.map(row => row.videoId));
-      const broken = rows.filter(row => {
-        const check = checks.get(row.videoId);
-        return check && !check.available && check.reason !== "api_unavailable";
-      });
-      // A quota or transport error cannot invalidate an existing lesson.
-      for (const row of broken) {
-        await db.update(classVideos).set({youtubeStatus:"broken"}).where(and(
-          eq(classVideos.id,row.id),eq(classVideos.youtubeVideoId,row.videoId)));
-      }
-      return { checked:checks.size, unverifiable:[...checks.values()].filter(c => c.reason === "api_unavailable").length,
-        broken:broken.length };
-    });
+    // Broken videos are checked too, because some become public again.
+    const audit = await step.run("audit-unique-ids", async () => refreshVideoStatus(await db.select({
+      id:classVideos.id, videoId:classVideos.youtubeVideoId, status:classVideos.youtubeStatus,
+    }).from(classVideos)));
     // Retry previously deferred suggestions, always using the specific lesson's context.
     const jobs = await step.run("pending-backups",async () => {
       const rows = await db.select({id:classVideos.moduleItemId,backups:classVideos.fallbackSuggestions}).from(classVideos)

@@ -3,6 +3,7 @@ import { homedir } from "node:os";
 import { readFileSync, writeFileSync } from "node:fs";
 import { and, eq } from "drizzle-orm";
 import { classVideos, courses, db, moduleItems, modules } from "../src/db";
+import { failureText } from "../src/db/failure";
 import { videoDetails } from "../src/server/youtube-api";
 import { describeVideo, scoreVideo } from "../src/server/youtube-sourcer";
 import { validPlaylist, validTeachingLanguage } from "../src/server/course-quality";
@@ -75,5 +76,5 @@ async function main() {
     });
   }
 }
-main().catch(error=>{ console.error("Editorial import stopped",error.code ?? error.constructor.name);process.exitCode=1; })
+main().catch(error=>{ console.error("Editorial import stopped:", failureText(error));process.exitCode=1; })
   .finally(()=>db.$client.end());

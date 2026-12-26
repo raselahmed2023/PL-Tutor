@@ -67,6 +67,20 @@
   font-weight: 600;
 }
 
+.toast {
+  position: fixed;
+  inset: auto 1rem 5.75rem;
+  z-index: 60;
+  display: flex;
+  align-items: start;
+  justify-content: space-between;
+  gap: 1rem;
+  width: fit-content;
+  max-width: 36rem;
+  margin: 0 auto;
+  box-shadow: 0 12px 28px rgb(0 0 0 / 34%);
+}
+
 .submissionBox {
   display: grid;
   gap: .55rem;
@@ -462,12 +476,12 @@
   color: #047857;
 }
 :global(html[data-theme="light"]) .nextButton {
-  background: #059669;
-  border-color: #059669;
+  background: #047857;
+  border-color: #047857;
   color: #ffffff;
 }
 :global(html[data-theme="light"]) .nextButton:hover:not(:disabled) {
-  background: #047857;
+  background: #065f46;
   color: #ffffff;
 }
 :global(html[data-theme="light"]) .drawer {
@@ -496,7 +510,7 @@
   color: #4b5563;
 }
 :global(html[data-theme="light"]) .readingAction {
-  color: #059669;
+  color: #047857;
 }
 :global(html[data-theme="light"]) .readingType {
   background: #ecfdf5;

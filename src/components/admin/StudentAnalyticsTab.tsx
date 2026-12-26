@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { trackLabel } from "@/lib/tracks";
 import type {
   AdminCourseStudentBreakdown,
@@ -54,19 +54,15 @@ export function StudentAnalyticsTab({ data, onRefresh }: StudentAnalyticsTabProp
   const [statusFilter, setStatusFilter] = useState<StudentFilter>("All");
   const [refreshing, setRefreshing] = useState(false);
 
-  useEffect(() => {
-    if (!selectedCourseId) return;
-    function onKeyDown(event: KeyboardEvent) {
-      if (event.key === "Escape") setSelectedCourseId(null);
-    }
-    window.addEventListener("keydown", onKeyDown);
-    return () => window.removeEventListener("keydown", onKeyDown);
-  }, [selectedCourseId]);
+  const drawer = useRef<HTMLDialogElement>(null);
 
   const selectedCourse = useMemo<AdminCourseStudentBreakdown | null>(() => {
     if (!data || !selectedCourseId) return null;
     return data.courses.find((course) => course.courseId === selectedCourseId) ?? null;
   }, [data, selectedCourseId]);
+
+  const drawerOpen = selectedCourse !== null;
+  useEffect(() => { if (drawerOpen) drawer.current?.showModal(); }, [drawerOpen]);
 
   const filteredStudents = useMemo(() => {
     if (!selectedCourse) return [];
@@ -213,130 +209,127 @@ export function StudentAnalyticsTab({ data, onRefresh }: StudentAnalyticsTabProp
       </section>
 
       {selectedCourse && (
-        <div
-          className={styles.drawerOverlay}
+        <dialog
+          ref={drawer}
+          className={styles.drawer}
+          aria-label={`${selectedCourse.title} enrollment breakdown`}
+          onClose={() => setSelectedCourseId(null)}
           onMouseDown={(event) => {
-            if (event.target === event.currentTarget) setSelectedCourseId(null);
+            // A click left of the drawer is a click on the page behind it.
+            if (event.clientX < event.currentTarget.getBoundingClientRect().left) event.currentTarget.close();
           }}
         >
-          <aside
-            className={styles.drawer}
-            role="dialog"
-            aria-modal="true"
-            aria-label={`${selectedCourse.title} enrollment breakdown`}
-          >
-            <div className={styles.drawerHeader}>
-              <div>
-                <p className={styles.eyebrow}>Course drill-down</p>
-                <h2 className={styles.drawerTitle}>{selectedCourse.title}</h2>
-                <p className={styles.rowSub}>{selectedCourse.code} · {selectedCourse.category}</p>
-              </div>
+          <div className={styles.drawerHeader}>
+            <div>
+              <p className={styles.eyebrow}>Course drill-down</p>
+              <h2 className={styles.drawerTitle}>{selectedCourse.title}</h2>
+              <p className={styles.rowSub}>{selectedCourse.code} · {selectedCourse.category}</p>
+            </div>
+            <button
+              type="button"
+              className={`${styles.button} ${styles.buttonGhost}`}
+              onClick={() => drawer.current?.close()}
+            >
+              Close
+            </button>
+          </div>
+
+          <div className={styles.drawerStats}>
+            <div className={styles.miniStat}>
+              <span className={styles.miniStatLabel}>Total Enrolled</span>
+              <strong className={styles.miniStatValue}>{selectedCourse.totalEnrolled}</strong>
+            </div>
+            <div className={styles.miniStat}>
+              <span className={styles.miniStatLabel}>Running</span>
+              <strong className={`${styles.miniStatValue} ${styles.cellRunning}`}>{selectedCourse.running}</strong>
+            </div>
+            <div className={styles.miniStat}>
+              <span className={styles.miniStatLabel}>Active</span>
+              <strong className={`${styles.miniStatValue} ${styles.cellActive}`}>{selectedCourse.active}</strong>
+            </div>
+            <div className={styles.miniStat}>
+              <span className={styles.miniStatLabel}>Fall</span>
+              <strong className={`${styles.miniStatValue} ${styles.cellFall}`}>{selectedCourse.fall}</strong>
+            </div>
+            <div className={styles.miniStat}>
+              <span className={styles.miniStatLabel}>Back to Course</span>
+              <strong className={`${styles.miniStatValue} ${styles.cellBack}`}>{selectedCourse.backToCourse}</strong>
+            </div>
+            <div className={styles.miniStat}>
+              <span className={styles.miniStatLabel}>Completed</span>
+              <strong className={`${styles.miniStatValue} ${styles.cellCompleted}`}>{selectedCourse.completed}</strong>
+            </div>
+            <div className={styles.miniStat}>
+              <span className={styles.miniStatLabel}>Avg Completion</span>
+              <strong className={styles.miniStatValue}>{selectedCourse.averageCompletionPercent}%</strong>
+            </div>
+          </div>
+
+          <div className={styles.filterBar} role="group" aria-label="Filter enrolled learners">
+            {courseCounts.map(({ filter, count }) => (
               <button
+                key={filter}
                 type="button"
-                className={`${styles.button} ${styles.buttonGhost}`}
-                onClick={() => setSelectedCourseId(null)}
+                aria-pressed={statusFilter === filter}
+                className={`${styles.filterChip} ${statusFilter === filter ? styles.filterChipActive : ""}`}
+                onClick={() => setStatusFilter(filter)}
               >
-                Close
+                {filter}
+                <span className={styles.filterCount}>{count}</span>
               </button>
-            </div>
+            ))}
+          </div>
 
-            <div className={styles.drawerStats}>
-              <div className={styles.miniStat}>
-                <span className={styles.miniStatLabel}>Total Enrolled</span>
-                <strong className={styles.miniStatValue}>{selectedCourse.totalEnrolled}</strong>
-              </div>
-              <div className={styles.miniStat}>
-                <span className={styles.miniStatLabel}>Running</span>
-                <strong className={`${styles.miniStatValue} ${styles.cellRunning}`}>{selectedCourse.running}</strong>
-              </div>
-              <div className={styles.miniStat}>
-                <span className={styles.miniStatLabel}>Active</span>
-                <strong className={`${styles.miniStatValue} ${styles.cellActive}`}>{selectedCourse.active}</strong>
-              </div>
-              <div className={styles.miniStat}>
-                <span className={styles.miniStatLabel}>Fall</span>
-                <strong className={`${styles.miniStatValue} ${styles.cellFall}`}>{selectedCourse.fall}</strong>
-              </div>
-              <div className={styles.miniStat}>
-                <span className={styles.miniStatLabel}>Back to Course</span>
-                <strong className={`${styles.miniStatValue} ${styles.cellBack}`}>{selectedCourse.backToCourse}</strong>
-              </div>
-              <div className={styles.miniStat}>
-                <span className={styles.miniStatLabel}>Completed</span>
-                <strong className={`${styles.miniStatValue} ${styles.cellCompleted}`}>{selectedCourse.completed}</strong>
-              </div>
-              <div className={styles.miniStat}>
-                <span className={styles.miniStatLabel}>Avg Completion</span>
-                <strong className={styles.miniStatValue}>{selectedCourse.averageCompletionPercent}%</strong>
-              </div>
-            </div>
-
-            <div className={styles.filterBar} role="group" aria-label="Filter enrolled learners">
-              {courseCounts.map(({ filter, count }) => (
-                <button
-                  key={filter}
-                  type="button"
-                  aria-pressed={statusFilter === filter}
-                  className={`${styles.filterChip} ${statusFilter === filter ? styles.filterChipActive : ""}`}
-                  onClick={() => setStatusFilter(filter)}
-                >
-                  {filter}
-                  <span className={styles.filterCount}>{count}</span>
-                </button>
-              ))}
-            </div>
-
-            {filteredStudents.length === 0 ? (
-              <p className={styles.emptyState}>No enrolled learners match this filter for the selected course.</p>
-            ) : (
-              <div className={styles.tableWrap}>
-                <table className={`${styles.table} ${styles.studentTable}`}>
-                  <thead>
-                    <tr>
-                      <th>Student</th>
-                      <th>Email</th>
-                      <th>Status</th>
-                      <th>Track</th>
-                      <th>Progress</th>
-                      <th>Last Active</th>
+          {filteredStudents.length === 0 ? (
+            <p className={styles.emptyState}>No enrolled learners match this filter for the selected course.</p>
+          ) : (
+            <div className={styles.tableWrap}>
+              <table className={`${styles.table} ${styles.studentTable}`}>
+                <thead>
+                  <tr>
+                    <th>Student</th>
+                    <th>Email</th>
+                    <th>Status</th>
+                    <th>Track</th>
+                    <th>Progress</th>
+                    <th>Last Active</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {filteredStudents.map((student) => (
+                    <tr key={student.user_id}>
+                      <td>
+                        <div className={styles.courseCell}>
+                          <strong>{student.name}</strong>
+                          <span className={styles.rowSub}>{student.student_code}</span>
+                        </div>
+                      </td>
+                      <td>{student.email}</td>
+                      <td>
+                        <span className={`${styles.badge} ${statusBadgeClass(student.status)}`}>
+                          {statusLabel(student.status)}
+                        </span>
+                      </td>
+                      <td>{trackLabel(student.selectedTrack)}</td>
+                      <td>
+                        <div className={styles.progressCell}>
+                          <div className={styles.progressTrack}>
+                            <div
+                              className={styles.progressFill}
+                              style={{ width: `${Math.min(100, Math.max(0, student.progressPercent))}%` }}
+                            />
+                          </div>
+                          <span className={styles.progressValue}>{student.progressPercent}%</span>
+                        </div>
+                      </td>
+                      <td>{student.lastActiveAt ? formatAdminDate(student.lastActiveAt) : "No activity"}</td>
                     </tr>
-                  </thead>
-                  <tbody>
-                    {filteredStudents.map((student) => (
-                      <tr key={student.user_id}>
-                        <td>
-                          <div className={styles.courseCell}>
-                            <strong>{student.name}</strong>
-                            <span className={styles.rowSub}>{student.student_code}</span>
-                          </div>
-                        </td>
-                        <td>{student.email}</td>
-                        <td>
-                          <span className={`${styles.badge} ${statusBadgeClass(student.status)}`}>
-                            {statusLabel(student.status)}
-                          </span>
-                        </td>
-                        <td>{trackLabel(student.selectedTrack)}</td>
-                        <td>
-                          <div className={styles.progressCell}>
-                            <div className={styles.progressTrack}>
-                              <div
-                                className={styles.progressFill}
-                                style={{ width: `${Math.min(100, Math.max(0, student.progressPercent))}%` }}
-                              />
-                            </div>
-                            <span className={styles.progressValue}>{student.progressPercent}%</span>
-                          </div>
-                        </td>
-                        <td>{student.lastActiveAt ? formatAdminDate(student.lastActiveAt) : "No activity"}</td>
-                      </tr>
-                    ))}
-                  </tbody>
-                </table>
-              </div>
-            )}
-          </aside>
-        </div>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          )}
+        </dialog>
       )}
     </>
   );

@@ -131,6 +131,7 @@ async function runExport(args: string[]) {
     let coursesUpdated = 0;
     let videoItemsExported = 0;
     let readingItemsExported = 0;
+    const lessonsWithOldVideos: string[] = [];
 
     for (const course of courseRows.rows) {
       const dir = join(root, course.slug);
@@ -204,6 +205,9 @@ async function runExport(args: string[]) {
           if (stagedMeta?.sourcing) entry.sourcing = withoutDescriptions(stagedMeta.sourcing);
           videoItemsExported++;
           changed = true;
+        } else if (stagedMeta && entry.videos.length) {
+          // Staging has no usable video for this lesson, so the file keeps its own.
+          lessonsWithOldVideos.push(`${course.code} ${entry.title}`);
         }
       }
 
@@ -225,7 +229,7 @@ async function runExport(args: string[]) {
           const coursePath = join(dir, "course.json");
           const courseJson = JSON.parse(readFileSync(coursePath, "utf8")) as { totalHours: number };
           courseJson.totalHours = courseVideoHours(videosJson.items.flatMap((entry) =>
-            (entry.videos as { durationSeconds: number }[]).map((video) => video.durationSeconds)));
+            entry.videos as { durationSeconds: number; metadata?: Record<string, unknown> }[]));
           writeFileSync(coursePath, JSON.stringify(courseJson, null, 2) + "\n", "utf8");
           writeFileSync(readingsPath, JSON.stringify(readingsJson, null, 2) + "\n", "utf8");
         }
@@ -245,6 +249,8 @@ async function runExport(args: string[]) {
       coursesUpdated,
       videoItemsExported,
       readingItemsExported,
+      lessonsWithOldVideosCount: lessonsWithOldVideos.length,
+      lessonsWithOldVideos: lessonsWithOldVideos.slice(0, 10),
     }));
   } finally {
     await client.end();

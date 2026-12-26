@@ -5,14 +5,17 @@ import { useRouter, useSearchParams } from "next/navigation";
 import { useCallback, useEffect, useRef, useState, useTransition, type RefObject } from "react";
 import { interleaveCurriculumItems } from "@/lib/curriculum";
 import { courseBranchTracks, trackLabel } from "@/lib/tracks";
+import { formatLocalDateTime } from "@/components/analytics/format";
 import { ProfessorTou } from "@/components/tou/ProfessorTou";
 import { resolveWorkspacePlugins } from "@/components/plugins/registry";
 import { InlineStageRenderer } from "./InlineStageRenderer";
 import { RightSyllabusRail } from "./RightSyllabusRail";
+import { useDraft } from "./draft";
 import type { WorkspaceData } from "./types";
 import styles from "./workspace.module.css";
 
-function Notes({id, timestamp}: {id:string; timestamp: RefObject<string>}) {
+function Notes({id, enrollmentId, timestamp}: {id:string; enrollmentId:string; timestamp: RefObject<string>}) {
+  const [draft,setDraft] = useDraft(enrollmentId, id, "note");
   const [notes,setNotes] = useState<{id:string;content:string;video_timestamp:string}[]>([]);
   const [error,setError] = useState("");
   const [saving,setSaving] = useState(false);
@@ -31,46 +34,54 @@ function Notes({id, timestamp}: {id:string; timestamp: RefObject<string>}) {
     {notes.map(note => <p key={note.id} className="my-3 whitespace-pre-wrap break-words"><span className="mr-3 font-mono text-emerald-300">{note.video_timestamp}</span>{note.content}</p>)}
     <form onSubmit={async event => {
       event.preventDefault();
-      const form = event.currentTarget;
-      const content = String(new FormData(form).get("content")).trim();
+      const content = draft.trim();
       if (!content || saving) return;
       setSaving(true);
       try {
         const res = await fetch(url,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({content,video_timestamp:timestamp.current || "00:00"})});
-        if (!res.ok) throw Error();
-        const data = await res.json();
+        const data = await res.json().catch(() => null);
+        if (!res.ok || !data) {
+          setError(data?.error?.message ?? "Could not save your note.");
+          return;
+        }
         setNotes(current => [...current,{id:data.id,content,video_timestamp:data.video_timestamp}]);
-        form.reset();
+        setDraft("");
         setError("");
       } catch { setError("Could not save your note."); } finally {setSaving(false);}
     }}>
-      <textarea className="my-3 block w-full rounded border border-white/20 p-3" aria-label="Lesson note" name="content" required />
+      <textarea className="my-3 block w-full rounded border border-white/20 p-3" aria-label="Lesson note" maxLength={5000} required
+        value={draft} onChange={event => setDraft(event.target.value)} />
       <button className={styles.button} disabled={saving}>Save note</button>
       {error && <p role="alert">{error}</p>}
     </form>
   </details>;
 }
 
-function UnlockCountdown({ at }: { at: string }) {
+function UnlockCountdown({ at, timeZone }: { at: string; timeZone: string }) {
   const [remaining, setRemaining] = useState<number | null>(null);
   useEffect(() => {
     const timer = window.setInterval(() => setRemaining(Math.max(0, Math.ceil((Date.parse(at) - Date.now()) / 1000))), 1000);
     return () => window.clearInterval(timer);
   }, [at]);
-  return <p className="mt-4 text-zinc-400">Next lesson opens <time suppressHydrationWarning>{new Date(at).toLocaleString()}</time>
+  return <p className="mt-4 text-zinc-400">Next lesson opens <time dateTime={at}>{formatLocalDateTime(at, timeZone)}</time>
     {remaining != null && ` · ${Math.floor(remaining / 3600)}h ${Math.floor(remaining / 60) % 60}m ${remaining % 60}s`}
   </p>;
 }
 
+/** Loads the page again when the next lesson opens. The server's clock decides, so a device that is ahead asks again. */
 function useUnlockRefresh(upcoming: string[]) {
   const router = useRouter();
+  const next = upcoming.length ? Math.min(...upcoming.map(at => Date.parse(at))) : null;
   useEffect(() => {
-    const now = Date.now();
-    const future = upcoming.map(Date.parse).filter(time => time > now);
-    if (!future.length) return;
-    const timer = window.setTimeout(() => router.refresh(), Math.min(2147483647, Math.min(...future) - now + 300));
+    if (next === null) return;
+    let timer = 0;
+    const wait = () => {
+      const left = next - Date.now();
+      timer = window.setTimeout(() => { router.refresh(); wait(); }, left > 0 ? Math.min(2147483647, left + 300) : 30000);
+    };
+    wait();
     return () => window.clearTimeout(timer);
-  }, [upcoming, router]);
+  }, [next, router]);
 }
 
 export function LearningWorkspace({data}: {data:WorkspaceData}) {
@@ -95,6 +106,7 @@ export function LearningWorkspace({data}: {data:WorkspaceData}) {
     ?? open.filter(i => !i.unit.isBonusReward).at(-1) ?? open.at(-1);
   const itemId = item?.id;
   const core = items.filter(entry => !entry.unit.isBonusReward);
+  const coreTotal = core.length + data.later.items;
   const running = items.filter(entry => entry.unit.id === item?.unit.id);
   useEffect(() => {
     if (!itemId) return;
@@ -115,15 +127,26 @@ export function LearningWorkspace({data}: {data:WorkspaceData}) {
   useUnlockRefresh(items.filter(i => !i.unlocked && !i.lockReason).map(i => i.unlockAt));
   const path = "/api/courses/"+encodeURIComponent(data.course.slug);
   const refresh = () => transition(() => router.refresh());
+  /** Keeps this lesson on the screen when it is finished and the page loads again. */
+  function stay() {
+    const params = new URLSearchParams(window.location.search);
+    if (!itemId || selected === itemId || params.get("lesson") !== selected) return; // Or the learner has opened another lesson.
+    params.set("lesson", itemId);
+    window.history.replaceState(null, "", "?" + params);
+  }
   async function save(url:string,method:string,body?:unknown) {
-    if (busy || refreshing) return;
+    if (busy || refreshing) return false;
     setError(""); setBusy(true);
-    try {
-      const response = await fetch(url,{method,headers:{"Content-Type":"application/json"},body:JSON.stringify(body)});
-      if (!response.ok) throw Error((await response.json()).error?.message ?? "Try again.");
-      refresh();
-    } catch (e) {setError(e instanceof Error ? e.message : "Unable to save.");}
-    finally {setBusy(false);}
+    const response = await fetch(url,{method,headers:{"Content-Type":"application/json"},body:JSON.stringify(body)}).catch(() => null);
+    const problem = response?.ok ? null : await response?.json().catch(() => null);
+    setBusy(false);
+    if (!response?.ok) {
+      setError(problem?.error?.message ?? "This could not be saved. Check your connection and try again.");
+      return false;
+    }
+    stay();
+    refresh();
+    return true;
   }
   const filtered = data.modules.map(m => ({
     ...m, items:m.items.filter(i => [i.title, m.title, m.missionTitle, ...i.topicBullets].join(" ").toLowerCase().includes(query.trim().toLowerCase())),
@@ -132,13 +155,11 @@ export function LearningWorkspace({data}: {data:WorkspaceData}) {
     if (quizActive) return;
     drawer.current?.close();
     timestamp.current = "";
+    stay();
     const params = new URLSearchParams(window.location.search);
-    if (!params.has("lesson") && itemId) {
-      params.set("lesson", itemId);
-      window.history.replaceState(null, "", "?" + params);
-    }
     params.set("lesson", id);
     window.history.pushState(null, "", "?" + params);
+    if (refreshing) refresh(); // The new address cancels a refresh that is still running.
     setError("");
     document.getElementById("lesson")?.focus();
   }
@@ -147,7 +168,7 @@ export function LearningWorkspace({data}: {data:WorkspaceData}) {
   const rail = <>
     {item && <div className="my-3 text-sm text-zinc-300">
       <p>Running module · {item.unit.title}</p>
-      <progress className="my-1 block w-full accent-emerald-400" aria-label="Running module progress" value={running.filter(entry => entry.done).length} max={running.length || 1}/>
+      <progress className="my-1 block w-full" aria-label="Running module progress" value={running.filter(entry => entry.done).length} max={running.length || 1}/>
       {running.filter(entry => entry.done).length} of {running.length} complete
     </div>}
     <input type="search" className="my-3 w-full rounded-lg border border-white/20 p-3" placeholder="Search lessons" aria-label="Search lessons" value={query} onChange={e=>search(e.target.value)} />
@@ -159,18 +180,14 @@ export function LearningWorkspace({data}: {data:WorkspaceData}) {
     </details>}
   </>;
   const complete = async () => {
-    if (!item) return;
-    const params = new URLSearchParams(window.location.search);
-    params.set("lesson", item.id);
-    window.history.replaceState(null, "", "?" + params);
-    await save("/api/items/"+item.id+"/progress","PATCH",{is_completed:true, enrollment_id:data.enrollment.id});
+    if (item) await save("/api/items/"+item.id+"/progress","PATCH",{is_completed:true, enrollment_id:data.enrollment.id});
   };
   return <main data-protected-content="true" className="mx-auto w-full min-w-0 max-w-7xl break-words px-4 py-8">
     <Link href="/dashboard" className="text-emerald-300">← My courses</Link>
     <h1 className="my-3 text-2xl font-semibold">{data.course.title}</h1>
     <div className="mb-5 flex flex-wrap items-center gap-3 text-sm text-zinc-300">
-      <progress className="accent-emerald-400" aria-label="Course completion" max={core.length || 1} value={core.filter(i=>i.done).length}/>
-      {core.filter(i=>i.done).length} / {core.length} core items complete
+      <progress aria-label="Course completion" max={coreTotal || 1} value={core.filter(i=>i.done).length}/>
+      {core.filter(i=>i.done).length} / {coreTotal} core items complete
       {data.fullAccess && <span className="rounded-full border border-emerald-900/50 bg-emerald-500/15 px-2.5 py-1 text-xs font-semibold text-emerald-300">Full access</span>}
       {data.course.hasDualTrack && !quizActive && <select className="min-w-0 max-w-full" aria-label="Learning track" value={data.enrollment.selectedTrack ?? ""} disabled={!data.canSelectTrack || busy || refreshing}
         onChange={e=>void save(path+"/track","PATCH",{selected_track:e.target.value})}>
@@ -185,15 +202,18 @@ export function LearningWorkspace({data}: {data:WorkspaceData}) {
         {rail}
       </dialog>
     </>}
-    {error && <p role="alert" className="mb-4 text-amber-300">{error}</p>}
+    {error && <div role="alert" className={styles.lockNotice + " " + styles.toast}>
+      <p>{error}</p>
+      <button type="button" aria-label="Close this message" onClick={() => setError("")}>✕</button>
+    </div>}
     <div className="grid grid-cols-1 gap-6 lg:grid-cols-[minmax(0,1fr)_340px]">
       <section id="lesson" tabIndex={-1} className="min-w-0">
         {item ? <>
           <InlineStageRenderer key={item.id} item={item} nextItem={next} submitting={busy || refreshing}
-            enrollmentId={data.enrollment.id} maxPlaybackSpeed={data.course.maxPlaybackSpeed} onComplete={complete}
+            enrollmentId={data.enrollment.id} timeZone={data.timeZone} maxPlaybackSpeed={data.course.maxPlaybackSpeed} onComplete={complete}
             onTimestamp={onTimestamp} quizActive={quizActive} onQuizActive={setQuizItem} quizPassed={item.unit.quizPassed}
             onHomeworkSubmit={item.assignment ? payload => save("/api/assignments/"+item.assignment!.id+"/submit","POST",payload) : undefined}
-            onQuizSubmitted={refresh}
+            onQuizSubmitted={() => { stay(); refresh(); }}
             onPrevious={previous ? () => go(previous.id) : undefined}
             onNext={next?.unlocked ? () => go(next.id) : undefined}/>
           {!quizActive && <div className="mt-4 flex flex-wrap items-center gap-3">
@@ -202,8 +222,8 @@ export function LearningWorkspace({data}: {data:WorkspaceData}) {
             <button className={styles.button} disabled={busy || refreshing} onClick={()=>void save("/api/items/"+item.id+"/bookmark",item.bookmarked?"DELETE":"POST")}>{item.bookmarked?"Remove bookmark":"Bookmark"}</button>
           </div>}
           {!quizActive && next?.assignment && <p className="mt-4 text-sm text-emerald-300">Related work · {next.title}</p>}
-          {!quizActive && next && !next.unlocked && !next.lockReason && <UnlockCountdown at={next.unlockAt}/>}
-          {!item.quiz && <><Notes key={item.id} id={item.id} timestamp={timestamp}/>
+          {!quizActive && next && !next.unlocked && !next.lockReason && <UnlockCountdown at={next.unlockAt} timeZone={data.timeZone}/>}
+          {!item.quiz && <><Notes key={item.id} id={item.id} enrollmentId={data.enrollment.id} timestamp={timestamp}/>
             <ProfessorTou key={"tou-" + item.id} course={data.course.title} item={item}/>
             {resolveWorkspacePlugins(data.course.enabledPlugins, item).map((plugin) => {
               const PluginComponent = plugin.component;
@@ -212,11 +232,12 @@ export function LearningWorkspace({data}: {data:WorkspaceData}) {
                   key={`${plugin.id}-${item.id}`}
                   item={item}
                   course={data.course}
+                  enrollmentId={data.enrollment.id}
                 />
               );
             })}
           </>}
-          <p className="mt-5 text-xs text-zinc-500">Course material is protected by copyright. Please respect the educators’ work.</p>
+          <p className="mt-5 text-xs text-zinc-400">Course material is protected by copyright. Please respect the educators’ work.</p>
         </> : <p>No lessons are open yet.</p>}
       </section>
       {!quizActive && <details open className="hidden min-w-0 lg:block">

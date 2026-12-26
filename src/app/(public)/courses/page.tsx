@@ -1,11 +1,11 @@
-import type { Metadata } from "next";
 import Link from "next/link";
 import { CourseCatalogGrid } from "@/components/courses/CourseCatalogGrid";
+import { pageMetadata } from "@/lib/site";
 import { getSession } from "@/server/auth-guards";
 import { getCatalogState } from "@/server/enrollment-service";
 import { listPublishedCourses } from "@/server/public-courses";
 
-export const metadata: Metadata = { title: "Courses | PL Academy" };
+export const metadata = pageMetadata("Courses", "Every PL Academy course in science, business and art, with its language and hours of video.", "/courses");
 
 const disciplines = ["All", "Science", "Business", "Art"] as const;
 

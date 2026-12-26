@@ -4,7 +4,7 @@ import { hasPlayedEveryChapter, isPlaybackEvent, recordPlayback } from "@/lib/pl
 import { apiError } from "@/server/api-skeleton";
 import { getSession } from "@/server/auth-guards";
 import { issueCertificateIfEligible } from "@/server/certificate-service";
-import { safeTimeZone } from "@/server/drip-engine";
+import { HOUR_MS, safeTimeZone } from "@/server/drip-engine";
 import { recordDailyCompletion } from "@/server/gems-service";
 import { getItemSchedule } from "@/server/workspace";
 import { workspaceVideo } from "@/server/workspace-video";
@@ -67,7 +67,7 @@ export async function PATCH(request: Request, { params }: { params: Promise<{ id
         return apiError(409, "WATCH_REQUIRED", "Play each video and pause to save your progress before marking the lesson complete.");
       }
       const onTime = willComplete && videoLesson
-        ? now.getTime() - schedule.scheduledAt.getTime() <= 24 * 60 * 60 * 1000
+        ? now.getTime() - schedule.scheduledAt.getTime() <= 24 * HOUR_MS
         : existing?.completedOnTime ?? null;
       const watched = Object.values(playback?.positions ?? {}).reduce((n, p) => n + p.watched, 0);
       const values = {
@@ -89,7 +89,7 @@ export async function PATCH(request: Request, { params }: { params: Promise<{ id
       let streak: number | null = null;
       if (willComplete && videoLesson && onTime) {
         const [learner] = await tx.select({ timezone: user.timezone }).from(user).where(eq(user.id, learnerId));
-        const daily = await recordDailyCompletion(tx, learnerId, safeTimeZone(learner?.timezone), id);
+        const daily = await recordDailyCompletion(tx, learnerId, safeTimeZone(learner?.timezone), id, schedule.scheduledAt);
         awardedGems = daily.awarded ? 10 : 0;
         streak = daily.streak;
       }
@@ -101,7 +101,8 @@ export async function PATCH(request: Request, { params }: { params: Promise<{ id
     });
     if (result instanceof Response) return result;
     const certificate = body.is_completed && result.is_completed
-      ? await issueCertificateIfEligible(learnerId, schedule.courseId)
+      // The lesson is saved. The dashboard issues the certificate later if this attempt fails.
+      ? await issueCertificateIfEligible(learnerId, schedule.courseId).catch(() => null)
       : null;
     return Response.json({ ...result, certificate_tracking_no: certificate?.trackingNumber ?? null });
   } catch {

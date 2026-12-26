@@ -1,8 +1,12 @@
-import type { Metadata } from "next";
 import { BlogFeed } from "@/components/blog/BlogFeed";
 import { pageNumber } from "@/lib/pagination";
+import { pageMetadata } from "@/lib/site";
 
-export const metadata: Metadata = { title: "Blog | PL Academy" };
+export async function generateMetadata({ searchParams }: PageProps<"/blog">) {
+  return (await searchParams).tab === "admin"
+    ? pageMetadata("Admin Blog", "Articles and updates from the PL Academy team.", "/blog?tab=admin")
+    : pageMetadata("Student Blog", "Project notes and essays from PL Academy learners.", "/blog");
+}
 
 export default async function Page({ searchParams }: PageProps<"/blog">) {
   const { tab, page } = await searchParams;

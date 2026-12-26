@@ -39,9 +39,10 @@ export function SyllabusRequest() {
       <label>Starting material<select className={control} value={mode} name="input_mode" onChange={e => setMode(e.target.value)}>
         <option value="outline">A written outline</option><option value="drive_link">Google Drive or Docs link</option><option value="auto_research">A topic to research</option>
       </select></label>
-      {mode === "outline" && <label>Outline<textarea className={control} name="raw_outline" rows={4} maxLength={15000} required /></label>}
-      {mode === "drive_link" && <><label>Document URL<input className={control} name="source_drive_url" type="url" maxLength={2048} required /></label>
-        <label><input type="checkbox" name="view_permission_confirmed" required /> Anyone with the link can view this document.</label></>}
+      {/* Fields of the other choices stay in the form, so changing the choice keeps what was typed. Disabled fields aren't sent. */}
+      <label hidden={mode !== "outline"}>Outline<textarea className={control} name="raw_outline" rows={4} maxLength={15000} required disabled={mode !== "outline"} /></label>
+      <label hidden={mode !== "drive_link"}>Document URL<input className={control} name="source_drive_url" type="url" maxLength={2048} required disabled={mode !== "drive_link"} /></label>
+      <label hidden={mode !== "drive_link"}><input type="checkbox" name="view_permission_confirmed" required disabled={mode !== "drive_link"} /> Anyone with the link can view this document.</label>
       <label>Learning goals (optional)<textarea className={control} name="goals" rows={2} maxLength={3000} /></label>
       <button type="submit" disabled={pending} className="justify-self-start rounded bg-emerald-200 px-4 py-2 font-medium text-emerald-950 disabled:opacity-60">{pending ? "Sending…" : "Submit request"}</button>
       {message && <p role="status">{message}</p>}

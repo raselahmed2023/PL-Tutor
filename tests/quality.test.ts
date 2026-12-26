@@ -1,9 +1,12 @@
 import assert from "node:assert/strict";
+import { cpSync, mkdtempSync, readdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
+import { tmpdir } from "node:os";
+import { join } from "node:path";
 import test from "node:test";
 import {reviewBank,checkpointTitle} from "../src/db/review-bank";
 import cards from "../src/db/review-cards.json";
 import {courseBranchTracks} from "../src/lib/tracks";
-import {validateAllCourseBundles} from "../src/lib/course-content";
+import {getCoursesContentRoot,validateAllCourseBundles} from "../src/lib/course-content";
 import {validQuiz,validRubric} from "../src/server/course-quality";
 import {buildSnapshot,gradeSnapshot,publicQuestions} from "../src/server/quiz-service";
 import {computeUnlockAt} from "../src/server/drip-engine";
@@ -120,17 +123,46 @@ test("Expansion courses satisfy curriculum interleaving, checkpoints, dual-track
   assert.deepEqual(lc.enabledPlugins, ["leetcode","dsa_visualizer"]);
 });
 
-test("Modular content/courses bundles validate across all 20 courses and preserve demo data", () => {
+test("Every course folder is valid and the demo data is preserved", () => {
   const { bundles, issues } = validateAllCourseBundles();
   assert.deepEqual(issues, []);
-  assert.equal(bundles.length, 20);
+  assert.equal(bundles.length, readdirSync(getCoursesContentRoot()).length);
   const demo = bundles.find((b) => b.course.code === "PL-DEMO-101");
   assert.ok(demo);
   assert.equal(demo.course.isPublished, true);
   assert.equal(demo.videos.items.reduce((sum, i) => sum + i.videos.length, 0), 2);
   assert.equal(demo.quizzes.quizzes.length, 2);
-  const totalDraftQuizzes = bundles
-    .filter((b) => b.course.code !== "PL-DEMO-101")
-    .reduce((sum, b) => sum + b.quizzes.quizzes.length, 0);
-  assert.equal(totalDraftQuizzes, 163);
+});
+
+test("The course files are refused when they would break a lesson", () => {
+  const slug = validateAllCourseBundles().bundles.find(b => b.course.code === "PL-DEMO-101")!.dirName;
+  const root = mkdtempSync(join(tmpdir(), "pl-courses-"));
+  try {
+    // eslint-disable-next-line @typescript-eslint/no-explicit-any
+    function messages(file: string, change: (data: any) => void) {
+      cpSync(join(getCoursesContentRoot(), slug), join(root, slug), { recursive: true });
+      const path = join(root, slug, file);
+      const data = JSON.parse(readFileSync(path, "utf8"));
+      change(data);
+      writeFileSync(path, JSON.stringify(data));
+      return validateAllCourseBundles(root).issues.map(issue => issue.message).join("\n");
+    }
+    assert.equal(messages("course.json", () => {}), "");
+    // eslint-disable-next-line @typescript-eslint/no-explicit-any
+    const homework = (data: any) => data.modules.flatMap((mod: any) => mod.items).find((item: any) => item.assignment);
+    assert.match(messages("course.json", data => { delete homework(data).assignment; }), /needs an assignment of type/);
+    assert.match(messages("course.json", data => { homework(data).assignment.type = "final_capstone"; homework(data).itemType = "project"; }), /"module_project"/);
+    assert.match(messages("quizzes.json", data => { data.quizzes[0].passThreshold = 80; }), /passThreshold/);
+    assert.match(messages("quizzes.json", data => { data.quizzes[0].questions.pop(); }), /exactly 20/);
+    for (const file of ["videos.json", "readings.json"]) {
+      assert.match(messages(file, data => { data.items.pop(); }), /Missing entry/);
+      assert.match(messages(file, data => { data.items.push(data.items[0]); }), /more than once/);
+      assert.match(messages(file, data => { data.items[0].itemOrder += 1; }), /another position/);
+    }
+    assert.match(messages("videos.json", data => { data.items[0].videos = []; }), /needs 1 to 8 videos/);
+    assert.match(messages("videos.json", data => { data.items[0].videos[0].orderIndex = 2; }), /expected 1/);
+    assert.match(messages("videos.json", data => { data.items[0].videos[0].metadata = { startSeconds: 99999 }; }), /inside the video/);
+  } finally {
+    rmSync(root, { recursive: true, force: true });
+  }
 });

@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useDraft } from "@/components/workspace/draft";
 import type { CoursePluginProps } from "./types";
 
 type CompanionKind = "monaco" | "excalidraw" | "fde_roleplay";
@@ -35,9 +35,9 @@ const COMPANION_CONFIG: Record<CompanionKind, {
   },
 };
 
-function WorkspaceCompanion({ kind, item }: CoursePluginProps & { kind: CompanionKind }) {
+function WorkspaceCompanion({ kind, item, enrollmentId }: CoursePluginProps & { kind: CompanionKind }) {
   const config = COMPANION_CONFIG[kind];
-  const [scratch, setScratch] = useState("");
+  const [scratch, setScratch] = useDraft(enrollmentId, item.id, "scratchpad");
   const topics = item.topicBullets.slice(0, 3);
 
   return (

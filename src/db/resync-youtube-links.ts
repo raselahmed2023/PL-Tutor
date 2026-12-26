@@ -1,5 +1,6 @@
 import "./load-env";
 import { asc, eq } from "drizzle-orm";
+import { failureText } from "./failure";
 import { courses, db } from "./index";
 import { sourceCourse } from "../server/video-job";
 
@@ -27,6 +28,6 @@ async function main() {
   }
 }
 main().catch(error => {
-  console.error("Sourcing stopped safely.", error.code ?? error.constructor.name);
+  console.error("Sourcing stopped safely:", failureText(error));
   process.exitCode=1;
 }).finally(()=>db.$client.end());

@@ -1,4 +1,3 @@
-import type { Metadata } from "next";
 import { redirect } from "next/navigation";
 import { AcademyEmblem } from "@/components/layout/AcademyEmblem";
 import { SignInButtons } from "@/components/layout/SignInButtons";
@@ -6,9 +5,10 @@ import { SubjectBackdrop } from "@/components/layout/SubjectBackdrop";
 import { getSession } from "@/server/auth-guards";
 import { CompleteEnrollment } from "@/components/layout/CompleteEnrollment";
 import { safeReturnTo } from "@/lib/return-to";
+import { privatePageMetadata } from "@/lib/site";
 import styles from "./login.module.css";
 
-export const metadata: Metadata = { title: "Sign in | PL Academy" };
+export const metadata = privatePageMetadata("Sign in");
 
 export default async function LoginPage({ searchParams }: PageProps<"/login">) {
   const { error, intent, enroll, next } = await searchParams;

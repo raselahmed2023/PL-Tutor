@@ -42,12 +42,13 @@ export function RequestsStudioTab({
   });
   const pendingCount = requests.filter((request) => request.status === "pending").length;
 
-  async function startGeneration(requestId: string) {
+  async function startGeneration(requestId: string, restart = false) {
     if (generatingId) return;
+    if (restart && !window.confirm("Start this draft again? Do this only if nothing has happened for 15 minutes.")) return;
     setGeneratingId(requestId);
     try {
       const response = await fetch(`/api/admin/requests/${encodeURIComponent(requestId)}/generate`, {
-        method: "POST",
+        method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ restart }),
       });
       const result = await response.json().catch(() => null);
       if (!response.ok) {
@@ -147,7 +148,17 @@ export function RequestsStudioTab({
                       {generatingId === request.id ? "Starting…" : "Generate draft"}
                     </button>
                   ) : request.status === "generating" ? (
-                    <span className={`${styles.badge} ${styles.badgeAmber}`}>Curriculum generation in progress</span>
+                    <>
+                      <span className={`${styles.badge} ${styles.badgeAmber}`}>Curriculum generation in progress</span>
+                      <button
+                        type="button"
+                        className={`${styles.button} ${styles.buttonGhost}`}
+                        disabled={generatingId !== null}
+                        onClick={() => void startGeneration(request.id, true)}
+                      >
+                        {generatingId === request.id ? "Starting…" : "Start again"}
+                      </button>
+                    </>
                   ) : (
                     <span className={`${styles.badge} ${styles.badgeGreen}`}>Request approved</span>
                   )}

@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { keepBlanksInArabic } from "@/lib/arabic-text";
 import { difficulties, draftBankSchema, skills, type EditorialQuestion } from "@/lib/assessment-quality";
 import { Area, button, Input, primary, type Lesson, type Save } from "./StudioFields";
@@ -13,8 +13,13 @@ function initialQuestions(bank: unknown): Question[] {
   return Array.isArray(bank) ? bank.filter(q => q && typeof q === "object") : [];
 }
 
-export function QuizEditor({ lesson, save }: { lesson: Lesson; save: Save }) {
+export function QuizEditor({ lesson, save, onUnsaved }: { lesson: Lesson; save: Save; onUnsaved: (unsaved: boolean) => void }) {
   const [questions, setQuestions] = useState(() => initialQuestions(lesson.bank));
+  const unsaved = JSON.stringify(questions) !== JSON.stringify(initialQuestions(lesson.bank));
+  useEffect(() => {
+    onUnsaved(unsaved);
+    return () => onUnsaved(false);
+  }, [unsaved, onUnsaved]);
   const [preview, setPreview] = useState(false);
   const [reviewed, setReviewed] = useState(false);
   const parsed = draftBankSchema.safeParse(questions);
@@ -28,7 +33,7 @@ export function QuizEditor({ lesson, save }: { lesson: Lesson; save: Save }) {
 
   return <div className={styles.form}>
     <div className={styles.buttonRow}>
-      <strong>{questions.length} / 20 questions · 20 minutes · 90% to pass</strong>
+      <strong>{questions.length} / 20 questions · 20 minutes · 90% to pass{unsaved && " · Not saved yet"}</strong>
       <button type="button" className={button} onClick={() => setPreview(!preview)}>{preview ? "Edit questions" : "Preview quiz"}</button>
     </div>
     {questions.map((q, i) => {

@@ -43,5 +43,7 @@ export async function authorizeTou(request: Request, userId: string, input: z.in
     .leftJoin(assignments, eq(assignments.moduleItemId, moduleItems.id))
     .where(eq(moduleItems.id, input.lesson)).limit(1);
   if (!context) return { error: apiError(404, "LESSON_MISSING", "Lesson unavailable.") };
+  const spent = key ? null : await checkLimit(userId, operation === "chat" ? "chat_day" : "voice_day");
+  if (spent) return { error: spent };
   return { system: touSystemPrompt(input.mode, JSON.stringify(context).slice(0, 4500)), key: key ?? undefined };
 }

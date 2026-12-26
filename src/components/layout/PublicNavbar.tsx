@@ -26,6 +26,7 @@ interface ProfileSummary {
 }
 
 type ByokProvider = "gemini" | "openai" | "anthropic";
+type Account = { name: string; email: string };
 
 function SignInLink({ path }: { path: string }) {
   return (
@@ -40,15 +41,17 @@ function SignInDestination({ pathname }: { pathname: string }) {
   return <SignInLink path={pathname !== "/" && params ? pathname + "?" + params : pathname} />;
 }
 
-export function PublicNavbar() {
+/** `user` is the signed-in person on private pages. Without it the browser asks first, and the bar shows "Sign in" until then. */
+export function PublicNavbar({ user }: { user?: Account }) {
   const pathname = usePathname();
-  return <Navigation key={pathname} />;
+  return <Navigation key={pathname} user={user} />;
 }
 
-function Navigation() {
+function Navigation({ user }: { user?: Account }) {
   const pathname = usePathname();
   const router = useRouter();
-  const { data: session } = authClient.useSession();
+  const { data: session, isPending, error: sessionError } = authClient.useSession();
+  const account = session?.user ?? (isPending || sessionError ? user : undefined);
   const byok = useByokConfig();
   const [navOpen, setNavOpen] = useState(false);
   const [menuOpen, setMenuOpen] = useState(false);
@@ -57,6 +60,7 @@ function Navigation() {
   const [byokProvider, setByokProvider] = useState<ByokProvider>("gemini");
   const [byokKey, setByokKey] = useState("");
   const [settingsError, setSettingsError] = useState("");
+  const [logoutError, setLogoutError] = useState("");
   const dialog = useRef<HTMLDialogElement>(null);
   const menu = useRef<HTMLDivElement>(null);
   const profileButton = useRef<HTMLButtonElement>(null);
@@ -86,10 +90,7 @@ function Navigation() {
   }, [menuOpen]);
 
   useEffect(() => {
-    if (!session) {
-
-      return;
-    }
+    if (!session) return;
     let cancelled = false;
     fetch("/api/me/profile", { cache: "no-store" })
       .then((response) => (response.ok ? response.json() : null))
@@ -104,7 +105,12 @@ function Navigation() {
 
   async function logout() {
     byok.save(null);
-    await authClient.signOut();
+    setLogoutError("");
+    const failed = await authClient.signOut().then(result => !!result.error, () => true);
+    if (failed) {
+      setLogoutError("You are still signed in. Check your connection and try again.");
+      return;
+    }
     setMenuOpen(false);
     setNavOpen(false);
     router.push("/");
@@ -125,7 +131,7 @@ function Navigation() {
   }
 
   const role = profile?.role ?? "learner";
-  const displayName = profile?.name ?? session?.user.name ?? "Learner";
+  const displayName = profile?.name ?? account?.name ?? "Learner";
   const initials = displayName.trim().split(/\s+/).slice(0, 2).map((part) => part[0]?.toUpperCase() ?? "").join("") || "PL";
 
   return (
@@ -159,7 +165,7 @@ function Navigation() {
 
         <div className="nav-actions" ref={menu}>
           <ThemeToggle />
-          {session ? (
+          {account ? (
             <>
               <span className="gems-pill" data-allow-copy="true" aria-label="Gems balance">
                 <span className="gems-dot" aria-hidden="true">◆</span>
@@ -167,12 +173,14 @@ function Navigation() {
               </span>
               <ProfileDropdown
                 displayName={displayName}
-                subtitle={profile?.student_code ?? session.user.email}
+                subtitle={profile?.student_code ?? account.email}
                 initials={initials}
                 role={role}
+                error={logoutError}
                 open={menuOpen}
                 buttonRef={profileButton}
                 onToggle={() => {
+                  setLogoutError("");
                   setNavOpen(false);
                   setMenuOpen((open) => !open);
                 }}

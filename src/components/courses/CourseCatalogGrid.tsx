@@ -49,7 +49,7 @@ export function CourseCatalogGrid({
               </div>
               <div className="min-w-0">
                 <p className="font-mono text-[0.7rem] font-semibold uppercase tracking-[0.12em] text-emerald-300">
-                  {course.category} <span className="text-zinc-500">/</span> {course.code}
+                  {course.category} <span className="text-zinc-400">/</span> {course.code}
                 </p>
                 <h3 className={`mt-1 text-xl font-semibold leading-tight text-zinc-50 ${cards ? "" : "md:text-2xl"}`}>
                   <Link href={`/courses/${encodeURIComponent(course.slug)}`} className="hover:text-emerald-200">
@@ -57,7 +57,7 @@ export function CourseCatalogGrid({
                   </Link>
                 </h3>
                 <p className={`mt-1.5 text-sm leading-relaxed text-zinc-400 ${cards ? "line-clamp-3" : ""}`}>{course.summary}</p>
-                <p className="mt-2 text-xs text-zinc-500">
+                <p className="mt-2 text-xs text-zinc-400">
                   {course.totalHours} {course.totalHours === 1 ? "hour" : "hours"} of video · {course.language}
                 </p>
               </div>

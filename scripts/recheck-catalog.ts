@@ -3,6 +3,7 @@ import { basename, join } from "node:path";
 import { homedir } from "node:os";
 import { eq } from "drizzle-orm";
 import { classVideos, courses, db, moduleItems } from "../src/db";
+import { failureText } from "../src/db/failure";
 import { courseQuality, validPlaylist } from "../src/server/course-quality";
 import { auditYouTubeVideos, scoreVideo, type VideoMetadata } from "../src/server/youtube-sourcer";
 
@@ -62,5 +63,5 @@ async function main() {
     console.log(course.code,matched,"selected,",suggested,"sessions with possible catalog matches");
   }
 }
-main().catch(error => { console.error("Catalog check stopped",error.code ?? error.constructor.name);process.exitCode=1; })
+main().catch(error => { console.error("Catalog check stopped:", failureText(error));process.exitCode=1; })
   .finally(() => db.$client.end());

@@ -2,8 +2,7 @@ import { resolve } from "node:path";
 import { pathToFileURL } from "node:url";
 import { nanoid } from "nanoid";
 import { Client } from "pg";
-
-export const PROMOTE_EXPANSION_CODES = ["PL-PDM-201", "PL-BI-201", "PL-LC-201"] as const;
+import { courseVideoHours } from "../src/lib/course-hours";
 
 export interface PromoteOptions {
   apply: boolean;
@@ -57,6 +56,7 @@ export function parsePromoteOptions(args: string[]): PromoteOptions {
   if (apply && explicitDryRun) {
     throw new Error("Use either --dry-run or --apply, not both.");
   }
+  if (publish && !codes.length) throw new Error("Name the courses that --publish should show to learners.");
 
   return {
     apply,
@@ -134,7 +134,8 @@ async function assertTargetSchemaReady(target: Client) {
 
 type Write = (sql: string, params: unknown[]) => Promise<unknown>;
 
-async function copyExpansionCourses(
+/** Adds the courses that the target doesn't have yet. Existing ones are only published, and only when asked. */
+async function copyMissingCourses(
   staging: Client,
   target: Client,
   write: Write,
@@ -142,7 +143,6 @@ async function copyExpansionCourses(
   publishNew: boolean,
 ) {
   const summary = { added: [] as string[], publishedExisting: [] as string[], existingKept: [] as string[] };
-  if (!codesToEnsure.length) return summary;
 
   const stagedCourses = await staging.query<{
     id: string;
@@ -160,6 +160,8 @@ async function copyExpansionCourses(
     roadmap_metadata: unknown;
     is_published: boolean;
   }>(`SELECT * FROM courses WHERE code = ANY($1) ORDER BY code`, [[...codesToEnsure]]);
+  const unknown = codesToEnsure.filter((code) => !stagedCourses.rows.some((course) => course.code === code));
+  if (unknown.length) throw new Error(`The staging database has no course ${unknown.join(", ")}.`);
 
   for (const course of stagedCourses.rows) {
     const existing = await target.query<{ id: string; is_published: boolean }>(
@@ -369,21 +371,14 @@ export async function runPromote(
   try {
     await assertTargetSchemaReady(target);
 
-    const newCoursesToCopy = options.codes.length
-      ? options.codes.filter((code) => (PROMOTE_EXPANSION_CODES as readonly string[]).includes(code))
-      : [...PROMOTE_EXPANSION_CODES];
+    const codes = options.codes.length ? options.codes
+      : (await staging.query<{ code: string }>("SELECT code FROM courses ORDER BY code")).rows.map((row) => row.code);
 
     // A trial run skips every write, and the database refuses any that slip through. It never locks live rows.
     const write: Write = async (sql, params) => { if (options.apply) await target.query(sql, params); };
     await target.query(options.apply ? "BEGIN" : "BEGIN ISOLATION LEVEL REPEATABLE READ READ ONLY");
     try {
-      const courseSummary = await copyExpansionCourses(
-        staging,
-        target,
-        write,
-        newCoursesToCopy,
-        options.publish,
-      );
+      const courseSummary = await copyMissingCourses(staging, target, write, codes, options.publish);
 
       const stagedVideos = await staging.query<{
         course_code: string;
@@ -560,6 +555,28 @@ export async function runPromote(
         );
       }
 
+      // The hours on a course card are the length of the videos that learners now have.
+      const lengths = new Map<string, Parameters<typeof courseVideoHours>[0]>();
+      const lessonsWithOldVideos: string[] = [];
+      for (const [key, item] of targetItemByKey) {
+        if (!codes.includes(item.course_code)) continue;
+        const incoming = grouped.get(key);
+        const kept = targetVideosByItem.get(item.id) ?? [];
+        if (!incoming && kept.length) lessonsWithOldVideos.push(key);
+        lengths.set(item.course_code, [...(lengths.get(item.course_code) ?? []), ...(incoming
+          ? incoming.map((video) => ({ durationSeconds: video.durationSeconds, metadata: video.metadata as Record<string, unknown> | null }))
+          : kept.map((video) => ({ durationSeconds: video.duration_seconds, metadata: video.metadata as Record<string, unknown> | null })))]);
+      }
+      const hoursCorrected: string[] = [];
+      const targetHours = await target.query<{ code: string; total_hours: number }>("SELECT code, total_hours FROM courses WHERE code = ANY($1)", [codes]);
+      for (const { code, total_hours: before } of targetHours.rows) {
+        const videos = lengths.get(code) ?? [];
+        const hours = courseVideoHours(videos);
+        if (!videos.length || hours === before) continue;
+        hoursCorrected.push(`${code} ${before} -> ${hours}`);
+        await write("UPDATE courses SET total_hours = $1 WHERE code = $2", [hours, code]);
+      }
+
       const stagedReadings = await staging.query<{
         course_code: string;
         module_order: number;
@@ -623,13 +640,18 @@ export async function runPromote(
         readingsMatched,
         readingsUnchanged,
         readingsUpdated,
+        hoursCorrected,
         sessionsUnmatchedCount: sessionsUnmatched.length,
         sessionsUnmatched: sessionsUnmatched.slice(0, 10),
+        // Staging has no usable video for these lessons, so the target keeps its own.
+        lessonsWithOldVideosCount: lessonsWithOldVideos.length,
+        lessonsWithOldVideos: lessonsWithOldVideos.slice(0, 10),
       };
       console.log(JSON.stringify(report, null, 2));
       return report;
     } catch (error) {
-      await target.query("ROLLBACK");
+      // A lost connection rolls back by itself. Its message says more than the failed ROLLBACK.
+      await target.query("ROLLBACK").catch(() => undefined);
       throw error;
     }
   } finally {

@@ -8,7 +8,8 @@ import { resolveProviders, streamMentorReply, touSystemPrompt } from "../src/ser
 import { parseByok } from "../src/hooks/useByokConfig";
 import { decodePcm } from "../src/components/tou/live-voice";
 import { readBlogPost } from "../src/server/blogs";
-import { parseDriveDocumentLink, readDriveDocument } from "../src/server/drive-link-parser";
+import { deflateSync } from "node:zlib";
+import { extractPdfText, parseDriveDocumentLink, readDriveDocument, stripHtmlToText } from "../src/server/drive-link-parser";
 import { isAcademyRequest } from "../src/server/request-origin";
 
 test("Mentor and course requests use the configured public origin behind a proxy", () => {
@@ -29,6 +30,25 @@ test("Drive reader bounds redirects and rejects non-Google destinations before r
   }));
   await assert.rejects(readDriveDocument("https://docs.google.com/document/d/example/edit"), { code: "DRIVE_REDIRECT_BLOCKED" });
   assert.equal(network.mock.callCount(), 1);
+});
+
+test("Document text is read in reasonable time, whatever the file contains", () => {
+  const page = "BT [(Hel) -20 (lo \\(PDF\\))] TJ (Second line) Tj <4F4B> Tj ET";
+  const compressed = deflateSync(Buffer.from(page, "latin1")).toString("latin1");
+  const pdf = (text: string) => Buffer.from("%PDF-1.7\n" + text, "latin1");
+  assert.equal(extractPdfText(pdf(`<< /Filter /FlateDecode >>\nstream\r\n${compressed}\r\nendstream`)), "Second line OK Hello (PDF)");
+  assert.equal(extractPdfText(pdf(`stream\n(One) Tj\nendstream stream\n(Two) Tj\nendstream`)), "One\nTwo");
+
+  const started = performance.now();
+  // Bookmark names in a list, streams that never end and tags that never close.
+  assert.equal(extractPdfText(pdf("[" + "(Chapter) ".repeat(100_000) + "] (Text) Tj")), "Text");
+  extractPdfText(pdf("stream\n".repeat(300_000) + "Tj"));
+  extractPdfText(pdf("(" + "\u00a0".repeat(300_000) + ") Tj"));
+  stripHtmlToText("<script ".repeat(300_000));
+  stripHtmlToText("<".repeat(1_000_000));
+  assert.ok(performance.now() - started < 5000, "a crafted document blocks the reader");
+
+  assert.equal(stripHtmlToText("<style>p{}</style><p>One &amp; two</p><script>if (a < b) {}</script><p>Three</p>"), "One & two\n Three");
 });
 
 test("Only local destinations survive OAuth, including selected lessons and comment anchors", () => {

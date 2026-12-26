@@ -1,6 +1,7 @@
 import "./load-env";
 import {eq} from "drizzle-orm";
 import {db,courses,moduleItems,quizzes,classVideos} from "./index";
+import {failureText} from "./failure";
 import {MAX_CLASS_PARTS} from "../lib/class-parts";
 import {assertCatalogVideoUsage} from "../server/course-studio";
 import {hasRegionLimits} from "../server/video-verification";
@@ -64,4 +65,4 @@ async function main() {
     await tx.insert(classVideos).values(values);
   });
 }
-main().catch(error=>{ console.error("Review failed.", error.code ?? error.constructor.name);process.exitCode=1; }).finally(()=>db.$client.end());
+main().catch(error=>{ console.error("Review failed:", failureText(error));process.exitCode=1; }).finally(()=>db.$client.end());

@@ -1,9 +1,9 @@
-import type { Metadata } from "next";
 import { redirect } from "next/navigation";
+import { pageMetadata } from "@/lib/site";
 import { normalizeTrackingNumber } from "@/server/verification";
 import styles from "./verify.module.css";
 
-export const metadata: Metadata = { title: "Verify a certificate · PL Academy" };
+export const metadata = pageMetadata("Verify a certificate", "Look up a PL Academy certificate by its tracking number.", "/verify");
 
 export default async function Page({ searchParams }: PageProps<"/verify">) {
   const { track } = await searchParams;

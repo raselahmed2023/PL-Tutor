@@ -32,7 +32,8 @@ function createAuth() {
             const isAdmin = profile.email.toLowerCase() === adminEmail;
             // Reserve the administrator address for a provider that verifies ownership.
             if (isAdmin && !profile.emailVerified) return false;
-            return { data: { role: isAdmin ? "admin" : "learner" } };
+            // The name comes from the provider and appears on articles, comments and certificates.
+            return { data: { name: [...profile.name].slice(0, 80).join(""), role: isAdmin ? "admin" : "learner" } };
           },
         },
       },

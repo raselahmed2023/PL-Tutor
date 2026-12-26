@@ -4,6 +4,8 @@ import { OpenCatalog } from "@/components/home/OpenCatalog";
 import { StudyIcon } from "@/components/home/StudyIcon";
 import styles from "@/components/home/home.module.css";
 
+export const metadata = { alternates: { canonical: "/" } };
+
 const rhythm = [
   { icon: "book", title: "Pick ≤ 3 Courses", text: "Explore open roadmaps first, then commit to up to three active enrollments for deep focus." },
   { icon: "clock", title: "9:00 PM Daily Class & Readings", text: "Start Day 1 immediately. New classes and 1–2 curated reading guides unlock nightly at 9:00 PM." },

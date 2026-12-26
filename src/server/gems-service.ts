@@ -1,6 +1,6 @@
 import { eq, sql } from "drizzle-orm";
 import { db, gemTransactions, user } from "@/db";
-import { adjacentDayKey, dateKeyInZone } from "./drip-engine";
+import { advanceStreak } from "./drip-engine";
 
 export const gemAmounts = { daily_video: 10, quiz_pass: 25, early_unlock_redeem: -20 } as const;
 export type GemReason = "daily_video" | "quiz_pass" | "streak_bonus" | "early_unlock_redeem";
@@ -48,6 +48,7 @@ export async function recordDailyCompletion(
   userId: string,
   timeZone: string,
   referenceId: string,
+  scheduledAt: Date,
 ) {
   const [learner] = await tx.select({
     currentStreak: user.currentStreak,
@@ -55,17 +56,15 @@ export async function recordDailyCompletion(
     lastStreakDate: user.lastStreakDate,
   }).from(user).where(eq(user.id, userId)).for("update");
 
-  let nextStreak = learner?.currentStreak ?? 0;
-  if (learner && learner.lastStreakDate !== dateKeyInZone(new Date(), timeZone)) {
-    const yesterday = adjacentDayKey(new Date(), timeZone, -1);
-    nextStreak = learner.lastStreakDate === yesterday ? learner.currentStreak + 1 : 1;
+  const next = learner && advanceStreak(learner.currentStreak, learner.lastStreakDate, scheduledAt, timeZone);
+  if (next) {
     await tx.update(user).set({
-      currentStreak: nextStreak,
-      longestStreak: Math.max(nextStreak, learner.longestStreak),
-      lastStreakDate: dateKeyInZone(new Date(), timeZone),
+      currentStreak: next.streak,
+      longestStreak: Math.max(next.streak, learner.longestStreak),
+      lastStreakDate: next.day,
     }).where(eq(user.id, userId));
   }
 
   const awarded = await awardGems(tx, userId, gemAmounts.daily_video, "daily_video", referenceId);
-  return { awarded, streak: nextStreak };
+  return { awarded, streak: next?.streak ?? learner?.currentStreak ?? 0 };
 }

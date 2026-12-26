@@ -1,6 +1,6 @@
 "use client";
 
-import { useRef, useState, type FormEvent } from "react";
+import { useEffect, useRef, useState, type FormEvent } from "react";
 import { ALLOWED_PLUGINS, MISSION_TRACKS, PLUGIN_LABELS, type AllowedPlugin, type MissionTrackKey } from "@/lib/admin";
 import { difficulties } from "@/lib/assessment-quality";
 import { lessonTypes } from "@/lib/studio";
@@ -166,7 +166,14 @@ function LessonEditor({ lesson, moduleId, save }: { lesson?: Lesson; moduleId: s
   </form>;
 }
 
-function CurriculumEditor({ report, save, source }: { report: CourseReview; save: Save; source: Source }) {
+/** Asks first when the open quiz has changes that aren't saved. */
+function canLeave(unsaved: boolean) {
+  return !unsaved || window.confirm("This quiz has changes that aren't saved. Leave it and lose them?");
+}
+
+function CurriculumEditor({ report, save, source, unsaved, onUnsaved }: {
+  report: CourseReview; save: Save; source: Source; unsaved: boolean; onUnsaved: (unsaved: boolean) => void;
+}) {
   const published = report.course.isPublished;
   const [selected, setSelected] = useState("");
   const active = report.modules.find(m => m.id === selected) ?? report.modules[0];
@@ -189,12 +196,16 @@ function CurriculumEditor({ report, save, source }: { report: CourseReview; save
     <strong>Curriculum preview</strong>
     {active && <div className={styles.formGrid}>
       <label className={styles.field}>Module
-        <select className={styles.select} value={active.id} onChange={e => { setSelected(e.target.value); setItemId(""); }}>
+        <select className={styles.select} value={active.id} onChange={e => {
+          if (!canLeave(unsaved)) return;
+          setSelected(e.target.value);
+          setItemId("");
+        }}>
           {report.modules.map((m, i) => <option value={m.id} key={m.id}>{i + 1}. {m.title}</option>)}
         </select>
       </label>
       {lesson && <label className={styles.field}>Lesson
-        <select className={styles.select} value={lesson.id} onChange={e => setItemId(e.target.value)}>
+        <select className={styles.select} value={lesson.id} onChange={e => { if (canLeave(unsaved)) setItemId(e.target.value); }}>
           {lessons.map((l, i) => <option value={l.id} key={l.id}>{i + 1}. {l.title}</option>)}
         </select>
       </label>}
@@ -209,24 +220,24 @@ function CurriculumEditor({ report, save, source }: { report: CourseReview; save
         </details>
         <details><summary>Add class, assessment or other item</summary><LessonEditor key={report.revision} moduleId={active.id} save={save} /></details>
       </>}
-      {lesson && <div key={lesson.id + report.revision} className={styles.card}>
+      {lesson && <div key={lesson.id} className={styles.card}>
         <strong>{lesson.title} · {lesson.minutes} min</strong>
         <p>{lesson.topics.join(" · ")}</p>
         <p className={styles.muted}>{lesson.insights?.outcome}</p>
         <p className="whitespace-pre-wrap">{lesson.instruction}</p>
         {!published && <details>
           <summary>Edit or reorder lesson</summary>
-          <LessonEditor lesson={lesson} moduleId={active.id} save={save} />
+          <LessonEditor key={report.revision} lesson={lesson} moduleId={active.id} save={save} />
           <Move kind="lesson" id={lesson.id} index={lessons.indexOf(lesson)} length={lessons.length} save={save} />
         </details>}
         {["class", "conceptual_session"].includes(lesson.type) &&
-          <VideoEditor lesson={lesson} save={save} source={source} published={published} />}
+          <VideoEditor key={report.revision} lesson={lesson} save={save} source={source} published={published} />}
         {lesson.type === "quiz" && (published
           ? <pre className={styles.pre}>{JSON.stringify(lesson.bank, null, 2)}</pre>
-          : <QuizEditor lesson={lesson} save={save} />)}
+          : <QuizEditor key={JSON.stringify(lesson.bank)} lesson={lesson} save={save} onUnsaved={onUnsaved} />)}
         {["assignment", "project", "capstone"].includes(lesson.type) && (published
           ? <><p>{lesson.prompt}</p><pre className={styles.pre}>{JSON.stringify(lesson.rubric, null, 2)}</pre></>
-          : <AssignmentEditor lesson={lesson} save={save} />)}
+          : <AssignmentEditor key={JSON.stringify([lesson.prompt, lesson.rubric])} lesson={lesson} save={save} />)}
       </div>}
     </div>}
   </>;
@@ -242,6 +253,8 @@ export function CourseStudioCard({ course, onRefresh, onNotify }: Actions & { co
   const [sourcing, setSourcing] = useState(false);
   const [needsReload, setNeedsReload] = useState(false);
   const pause = useRef(false);
+  const [unsaved, setUnsaved] = useState(false);
+  useEffect(() => () => { pause.current = true; }, []);
   const [busy, setBusy] = useState(false);
   const [message, setMessage] = useState("");
   const path = "/api/admin/courses/" + encodeURIComponent(course.id);
@@ -305,7 +318,9 @@ export function CourseStudioCard({ course, onRefresh, onNotify }: Actions & { co
     } finally { setSourcing(false); }
   }, { sourcingJob: true });
   function publish(next: boolean) {
-    if (!next && !window.confirm("Unpublish this course? It will disappear from the public catalog.")) return;
+    const issues = review?.issues.length ?? 0;
+    if (!next && !window.confirm("Unpublish this course? It disappears from the catalog, and enrolled learners can't open it until it is published again."
+      + (issues ? ` The quality report has ${issues} open ${issues === 1 ? "issue" : "issues"}, and you can't publish the course again before ${issues === 1 ? "it is" : "they are"} solved.` : ""))) return;
     void run(async () => {
       await api(path + "/publish", "PATCH", { is_published: next, reviewed: next, review_revision: review?.revision });
       return next ? "Course published." : "Course returned to draft.";
@@ -324,7 +339,10 @@ export function CourseStudioCard({ course, onRefresh, onNotify }: Actions & { co
     </div>
     <p className={styles.muted}>{course.summary}</p>
     <div className={styles.buttonRow}>
-      <button type="button" className={button} disabled={busy} onClick={() => review ? setReview(null) : void run()}>
+      <button type="button" className={button} disabled={busy} onClick={() => {
+        if (!review) void run();
+        else if (canLeave(unsaved)) setReview(null);
+      }}>
         {review ? "Close Studio" : "Preview and review course"}</button>
       {review && <button type="button" className={button} disabled={busy} onClick={() => void run()}>Reload saved draft</button>}
     </div>
@@ -346,7 +364,7 @@ export function CourseStudioCard({ course, onRefresh, onNotify }: Actions & { co
         <button type="button" className={button} onClick={() => source("audit")}>Check dead links</button>
       </div>
       {job && <p role="status">{job.processed} processed · {job.selected} selected · {job.pending} pending · {job.usage.search} searches and {job.usage.details} metadata requests today</p>}
-      <CurriculumEditor report={review} save={save} source={source} />
+      <CurriculumEditor report={review} save={save} source={source} unsaved={unsaved} onUnsaved={setUnsaved} />
       {review.course.isPublished
         ? <button type="button" className={styles.button + " " + styles.buttonDanger} onClick={() => publish(false)}>Unpublish course</button>
         : <form key={review.revision} className={styles.form} onSubmit={event => { event.preventDefault(); publish(true); }}>

@@ -68,12 +68,8 @@ export function StudentsNoticesTab({
     [selectedNoticeCourse],
   );
 
-  const effectiveStudentId = useMemo(() => {
-    if (noticeStudentId && courseStudentsForNotice.some((s) => s.user_id === noticeStudentId)) {
-      return noticeStudentId;
-    }
-    return courseStudentsForNotice[0]?.user_id ?? "";
-  }, [courseStudentsForNotice, noticeStudentId]);
+  // Only the learner who was chosen gets the notice, never the first one in the list.
+  const effectiveStudentId = courseStudentsForNotice.some((s) => s.user_id === noticeStudentId) ? noticeStudentId : "";
 
   const recipientPreviewCount = useMemo(() => {
     if (!selectedNoticeCourse) return 0;
@@ -84,6 +80,7 @@ export function StudentsNoticesTab({
     ).length;
   }, [selectedNoticeCourse, noticeTarget, effectiveStudentId]);
 
+  const searching = searchQuery.trim() !== "" || activityFilter !== "all";
   const filteredCourses = useMemo(() => {
     const query = searchQuery.trim().toLowerCase();
     return courses
@@ -233,15 +230,14 @@ export function StudentsNoticesTab({
                 onChange={(event) => setNoticeStudentId(event.target.value)}
                 required
               >
-                {courseStudentsForNotice.length === 0 ? (
-                  <option value="">No enrolled students in this course</option>
-                ) : (
-                  courseStudentsForNotice.map((student) => (
-                    <option key={student.user_id} value={student.user_id}>
-                      {student.name} ({student.student_code}) · {student.isActive ? "Active" : "Inactive"} · {student.progressPercent}%
-                    </option>
-                  ))
-                )}
+                <option value="" disabled>
+                  {courseStudentsForNotice.length === 0 ? "No enrolled students in this course" : "Choose a student"}
+                </option>
+                {courseStudentsForNotice.map((student) => (
+                  <option key={student.user_id} value={student.user_id}>
+                    {student.name} ({student.student_code}) · {student.isActive ? "Active" : "Inactive"} · {student.progressPercent}%
+                  </option>
+                ))}
               </select>
             </label>
           )}
@@ -359,7 +355,7 @@ export function StudentsNoticesTab({
               <details
                 key={course.courseId}
                 className={styles.courseAccordion}
-                open={courseFilter !== "all" || idx === 0 || course.filteredStudents.length > 0 && filteredCourses.length <= 3}
+                open={searching ? course.filteredStudents.length > 0 : courseFilter !== "all" || idx === 0 || filteredCourses.length <= 3}
               >
                 <summary className={styles.courseAccordionSummary}>
                   <div className={styles.courseCell}>
@@ -441,6 +437,8 @@ export function StudentsNoticesTab({
                                 <button
                                   type="button"
                                   className={`${styles.button} ${styles.buttonGhost}`}
+                                  disabled={!student.isRunning && !student.isCompleted}
+                                  title={student.isRunning || student.isCompleted ? undefined : "This learner has left the course."}
                                   onClick={() => handleQuickMessage(course.courseId, student)}
                                 >
                                   Notice

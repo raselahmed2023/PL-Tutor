@@ -363,6 +363,26 @@
   line-height: 1.45;
 }
 
+/* The answer to an action stays in sight, also when the button is far down the page. */
+.stickyNotice {
+  position: sticky;
+  top: 4.75rem;
+  z-index: 40;
+  display: flex;
+  align-items: start;
+  justify-content: space-between;
+  gap: 12px;
+  box-shadow: var(--shadow-card);
+}
+
+.stickyNotice.noticeSuccess {
+  background: #0d1f18;
+}
+
+.stickyNotice.noticeError {
+  background: #211a0c;
+}
+
 .noticeSuccess {
   background: rgba(16, 185, 129, 0.12);
   color: #6ee7b7;
@@ -648,7 +668,7 @@
   margin: 8px 0 0;
   font-size: 0.73rem;
   line-height: 1.4;
-  color: #71717a;
+  color: #a1a1aa;
 }
 
 .tableWrap {
@@ -745,27 +765,30 @@
   color: #6ee7b7;
 }
 
-.drawerOverlay {
-  position: fixed;
-  inset: 0;
-  z-index: 150;
-  display: flex;
-  justify-content: flex-end;
-  background: rgba(9, 9, 11, 0.72);
-  backdrop-filter: blur(4px);
-}
-
 .drawer {
-  display: flex;
   flex-direction: column;
   gap: 16px;
   width: min(780px, 100vw);
-  height: 100%;
+  max-width: none;
+  height: 100dvh;
+  max-height: none;
+  margin: 0 0 0 auto;
   padding: 24px;
   overflow-y: auto;
+  border: 0;
   border-left: 1px solid #27272a;
   background: #111113;
+  color: #fafafa;
   box-shadow: -24px 0 60px rgba(0, 0, 0, 0.45);
+}
+
+.drawer[open] {
+  display: flex;
+}
+
+.drawer::backdrop {
+  background: rgba(9, 9, 11, 0.72);
+  backdrop-filter: blur(4px);
 }
 
 .drawerHeader {
@@ -1037,8 +1060,14 @@
 }
 /* :where keeps the coloured numbers above this rule. */
 :global(html[data-theme="light"]) :where(.table td),
-:global(html[data-theme="light"]) :is(.avgCell, .blogGroupTitle) {
+:global(html[data-theme="light"]) :is(.avgCell, .numCell, .blogGroupTitle, .inlineCheck) {
   color: #374151;
+}
+:global(html[data-theme="light"]) .studio summary {
+  color: #047857;
+}
+:global(html[data-theme="light"]) .reviewIssues {
+  color: #92400e;
 }
 :global(html[data-theme="light"]) .tab {
   color: #4b5563;
@@ -1126,9 +1155,17 @@
 :global(html[data-theme="light"]) .monoCode,
 :global(html[data-theme="light"]) .link,
 :global(html[data-theme="light"]) .kpiActive .kpiValue,
+:global(html[data-theme="light"]) .badgeRunning,
 :global(html[data-theme="light"]) .cellActive,
+:global(html[data-theme="light"]) .cellRunning,
 :global(html[data-theme="light"]) .cellCompleted {
   color: #047857;
+}
+:global(html[data-theme="light"]) .cellFall {
+  color: #be123c;
+}
+:global(html[data-theme="light"]) .cellBack {
+  color: #b45309;
 }
 :global(html[data-theme="light"]) .progressTrack {
   background: #e5e7eb;

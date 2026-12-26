@@ -71,6 +71,7 @@ export interface ModuleDetailRow {
   order_index: number;
   unlocked: boolean;
   unlock_at: string;
+  lock_reason: string | null;
   quiz_passed: boolean;
   has_quiz: boolean;
   total_items: number;

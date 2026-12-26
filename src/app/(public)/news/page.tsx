@@ -2,10 +2,11 @@ import Link from "next/link";
 import { DailyNewsWire } from "@/components/blog/DailyNewsWire";
 import { Pagination } from "@/components/blog/Pagination";
 import { pageNumber, pageOf } from "@/lib/pagination";
+import { pageMetadata } from "@/lib/site";
 import styles from "@/components/blog/editorial.module.css";
 import { getDailyNews, isNewsTopic, newsTopics } from "@/server/news-aggregator";
 
-export const metadata = { title: "Daily News | PL Academy" };
+export const metadata = pageMetadata("Daily News", "Bangladesh finance and tech headlines with international business, science and design news.", "/news");
 
 export default async function Page({ searchParams }: PageProps<"/news">) {
   const { topic: value, page: rawPage } = await searchParams;

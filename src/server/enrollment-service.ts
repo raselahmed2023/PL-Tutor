@@ -20,12 +20,13 @@ type Transaction = Parameters<Parameters<typeof db.transaction>[0]>[0];
 type Executor = typeof db | Transaction;
 type Viewer = { id: string; role?: string | null };
 
-/** Courses that an admin opened for this person don't use one of the three places. */
+/** Courses that an admin opened for this person or took offline don't use one of the three places. */
 export async function countActiveEnrollments(userId: string, executor: Executor = db) {
   const [row] = await executor.select({ count: sql<number>`count(*)::int` }).from(enrollments)
+    .innerJoin(courses, eq(courses.id, enrollments.courseId))
     .where(and(
       eq(enrollments.userId, userId), isNull(enrollments.softCancelledAt), isNull(enrollments.completedAt),
-      isNull(enrollments.fullAccessAt),
+      isNull(enrollments.fullAccessAt), eq(courses.isPublished, true),
     ));
   return row?.count ?? 0;
 }
@@ -110,7 +111,7 @@ export async function setSelectedTrack(userId: string, workspace: WorkspaceResul
   return updated ? { status: "ok" } : { status: "not_enrolled" };
 }
 
-export async function listActiveEnrollments(userId: string) {
+export async function listEnrollments(userId: string, includeCompleted = false) {
   return db.select({
     id: enrollments.id,
     activeItemId: enrollments.activeItemId,
@@ -126,17 +127,16 @@ export async function listActiveEnrollments(userId: string) {
     category: courses.category,
     totalHours: courses.totalHours,
     hasDualTrack: courses.hasDualTrack,
+    isPublished: courses.isPublished,
   }).from(enrollments).innerJoin(courses, eq(courses.id, enrollments.courseId))
-    .where(and(eq(enrollments.userId, userId), isNull(enrollments.softCancelledAt), isNull(enrollments.completedAt)))
+    .where(and(eq(enrollments.userId, userId), isNull(enrollments.softCancelledAt),
+      includeCompleted ? undefined : isNull(enrollments.completedAt)))
     .orderBy(asc(enrollments.startedAt), asc(courses.title));
 }
 
 /** What the catalog cards need to know about the signed-in person. */
 export async function getCatalogState(viewer: Viewer | null | undefined) {
   if (!viewer) return { enrolledCourseIds: [], slotsFull: false };
-  const active = await listActiveEnrollments(viewer.id);
-  return {
-    enrolledCourseIds: active.map(enrollment => enrollment.courseId),
-    slotsFull: viewer.role !== "admin" && !hasEnrollmentSlot(active.filter(enrollment => !enrollment.fullAccessAt).length),
-  };
+  const [joined, slotsFull] = await Promise.all([listEnrollments(viewer.id, true), slotsAreFull(viewer)]);
+  return { enrolledCourseIds: joined.map(enrollment => enrollment.courseId), slotsFull };
 }

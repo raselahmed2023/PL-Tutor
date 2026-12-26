@@ -3,6 +3,7 @@ import { basename, join } from "node:path";
 import { homedir } from "node:os";
 import { asc } from "drizzle-orm";
 import { courses, db } from "../src/db";
+import { failureText } from "../src/db/failure";
 import { courseQuality, validPlaylist, validRubric, validTeachingLanguage } from "../src/server/course-quality";
 import { describeVideo, scoreVideo } from "../src/server/youtube-sourcer";
 import { videoDetails, usage, quotaDate } from "../src/server/youtube-api";
@@ -135,4 +136,4 @@ async function main() {
     "All courses require editorial review. The publication check recomputes the revision after edits and revalidates videos with YouTube. A failed or unavailable verification blocks publication.",
     ...issues,""].join("\n"));
 }
-main().catch(error=>{console.error("Inventory failed",error.code ?? error.constructor.name);process.exitCode=1;}).finally(()=>db.$client.end());
+main().catch(error=>{console.error("Inventory failed:", failureText(error));process.exitCode=1;}).finally(()=>db.$client.end());

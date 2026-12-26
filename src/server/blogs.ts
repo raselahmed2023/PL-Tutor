@@ -1,4 +1,4 @@
-import { and, asc, desc, eq, sql } from "drizzle-orm";
+import { and, desc, eq, sql } from "drizzle-orm";
 import { PAGE_SIZE } from "@/lib/pagination";
 import { nanoid } from "nanoid";
 import { blogComments, blogLikes, blogPosts, db, user } from "@/db";
@@ -19,6 +19,13 @@ export async function listBlogPosts(category: BlogCategory, page = 1, viewerId?:
   return { posts: posts.slice(0, PAGE_SIZE), page, has_more: posts.length > PAGE_SIZE };
 }
 
+export async function getBlogSummary(slug: string) {
+  const [post] = await db.select({ title: blogPosts.title, excerpt: blogPosts.excerpt }).from(blogPosts).where(eq(blogPosts.slug, slug));
+  return post ?? null;
+}
+
+const COMMENTS_SHOWN = 200;
+
 export async function getBlogPost(slug: string, viewerId?: string) {
   const [post] = await db.select({ ...summary(viewerId), id: blogPosts.id, content_md: blogPosts.contentMd,
     isAuthor: sql<boolean>`${blogPosts.authorId} = ${viewerId ?? ""}`, updated_at: blogPosts.updatedAt })
@@ -27,8 +34,8 @@ export async function getBlogPost(slug: string, viewerId?: string) {
   const comments = await db.select({
     id: blogComments.id, body: blogComments.body, author: user.name, created_at: blogComments.createdAt,
   }).from(blogComments).innerJoin(user, eq(blogComments.userId, user.id))
-    .where(eq(blogComments.postId, post.id)).orderBy(asc(blogComments.createdAt), asc(blogComments.id));
-  return { ...post, comments };
+    .where(eq(blogComments.postId, post.id)).orderBy(desc(blogComments.createdAt), desc(blogComments.id)).limit(COMMENTS_SHOWN);
+  return { ...post, comments: comments.reverse() };
 }
 
 export function readBlogPost(body: Record<string, unknown>) {

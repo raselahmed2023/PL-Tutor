@@ -1,6 +1,6 @@
 import { nanoid } from "nanoid";
 import { sql } from "drizzle-orm";
-import { boolean, check, integer, jsonb, pgTable, text, timestamp, uniqueIndex } from "drizzle-orm/pg-core";
+import { boolean, check, index, integer, jsonb, pgTable, text, timestamp, uniqueIndex } from "drizzle-orm/pg-core";
 import { user } from "./auth";
 import { classVideos, courses, moduleItems, modules } from "./courses";
 import type { Playback } from "@/lib/playback";
@@ -55,7 +55,7 @@ export const lessonNotes = pgTable("lesson_notes", {
   videoTimestamp: text("video_timestamp").notNull(),
   content: text("content").notNull(),
   createdAt: timestamp("created_at", { withTimezone: true }).notNull().defaultNow(),
-});
+}, (t) => [index("lesson_notes_user_item").on(t.userId, t.moduleItemId)]);
 
 export const videoReports = pgTable("video_reports", {
   id: text("id").primaryKey().$defaultFn(nanoid),

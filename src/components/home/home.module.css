@@ -14,8 +14,8 @@
 .primary, .secondary, .courseLink { display: inline-flex; align-items: center; justify-content: center; gap: .7rem; font-size: .88rem; font-weight: 600; }
 .primary { background: #a8dfbc; color: #102d20; border-radius: 5px; padding: .8rem 1.12rem; }
 .primary:hover { background: #c4eecf; }
-:global(html[data-theme="light"]) .primary { background: #059669; color: #ffffff; }
-:global(html[data-theme="light"]) .primary:hover { background: #047857; }
+:global(html[data-theme="light"]) .primary { background: #047857; color: #ffffff; }
+:global(html[data-theme="light"]) .primary:hover { background: #065f46; }
 :global(html[data-theme="light"]) .hero .primary { background: #a8dfbc; color: #102d20; }
 :global(html[data-theme="light"]) .hero .primary:hover { background: #c4eecf; }
 .primary svg, .secondary svg, .courseLink svg { width: 17px; height: 17px; }

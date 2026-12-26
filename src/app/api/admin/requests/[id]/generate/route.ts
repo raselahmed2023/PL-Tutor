@@ -2,13 +2,14 @@ import { apiError } from "@/server/api-skeleton";
 import { requireAdminSession } from "@/server/admin-guard";
 import { startCourseGeneration } from "@/server/admin-service";
 
-export async function POST(_request: Request, { params }: { params: Promise<{ id: string }> }) {
+export async function POST(request: Request, { params }: { params: Promise<{ id: string }> }) {
   const guard = await requireAdminSession();
   if ("error" in guard) return guard.error;
   const { id } = await params;
+  const body = await request.json().catch(() => null);
 
   try {
-    const result = await startCourseGeneration(id, guard.session.user.id);
+    const result = await startCourseGeneration(id, guard.session.user.id, body?.restart === true);
     if (result.status === "not_found") {
       return apiError(404, "REQUEST_NOT_FOUND", "This course request could not be found.");
     }

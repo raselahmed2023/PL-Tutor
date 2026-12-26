@@ -3,6 +3,7 @@
 import { Rubric } from "../workspace/Rubric";
 import { useState } from "react";
 import type { AdminSubmission, ReviewResponse } from "./types";
+import { REVIEW_QUEUE_LIMIT } from "@/lib/admin";
 import { formatAdminDate } from "./format";
 import styles from "./admin.module.css";
 
@@ -39,6 +40,11 @@ export function AssignmentReviewTab({ submissions, onRefresh, onNotify }: Assign
         </span>
       </div>
 
+      {submissions.length >= REVIEW_QUEUE_LIMIT && (
+        <p className={`${styles.notice} ${styles.noticeError}`}>
+          This list shows {REVIEW_QUEUE_LIMIT} submissions, the longest waiting first. More can follow after you review these.
+        </p>
+      )}
       {submissions.length === 0 ? (
         <p className={styles.emptyState}>No assignment submissions are waiting for review.</p>
       ) : (

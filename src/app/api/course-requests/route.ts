@@ -1,3 +1,4 @@
+import { and, eq, inArray } from "drizzle-orm";
 import { courseRequests, db } from "@/db";
 import { categories, requestModes } from "@/db/schema/domains";
 import { getSession } from "@/server/auth-guards";
@@ -5,6 +6,8 @@ import { apiError } from "@/server/api-skeleton";
 import { driveDocumentId } from "@/server/drive-link-parser";
 import { checkLimit } from "@/server/api-limit";
 import { isAcademyRequest } from "@/server/request-origin";
+
+const OPEN_REQUESTS = 5;
 
 function readText(value: unknown, maxLength: number) {
   if (typeof value !== "string") return null;
@@ -38,6 +41,10 @@ export async function POST(request: Request) {
   }
   const limited = await checkLimit(session.user.id, "request");
   if (limited) return limited;
+  const open = await db.$count(courseRequests, and(eq(courseRequests.userId, session.user.id), inArray(courseRequests.status, ["pending", "generating"])));
+  if (open >= OPEN_REQUESTS) {
+    return apiError(409, "REQUEST_LIMIT", `You already have ${OPEN_REQUESTS} open requests. Wait until one is reviewed before you send another.`);
+  }
   const [created] = await db.insert(courseRequests).values({
     userId: session.user.id, title, category, preferredLanguage, inputMode, sourceDriveUrl, rawOutline, goals,
     viewPermissionConfirmed: inputMode === "drive_link", enableDualTrack: body.enable_dual_track === true,

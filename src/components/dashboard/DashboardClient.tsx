@@ -24,6 +24,9 @@ export interface DashboardCourseCard {
   certificateTrackingNo: string | null;
   /** Every lesson is open, and the course doesn't use a focus slot. */
   fullAccess: boolean;
+  /** False while an admin has taken the course offline. */
+  available: boolean;
+  needsTrack: boolean;
 }
 
 export interface DashboardBadge {
@@ -120,7 +123,7 @@ export function DashboardClient({
             <p className="text-sm text-zinc-400">
               {data.user.isAdmin
                 ? "You can open every course, and all lessons are unlocked."
-                : `Active focus slots: ${data.courses.filter((course) => !course.fullAccess).length} / ${data.maxActive}`}
+                : `Active focus slots: ${data.courses.filter((course) => !course.fullAccess && course.available).length} / ${data.maxActive}`}
             </p>
           </div>
           <Link href="/courses" className="text-sm font-medium text-emerald-300 hover:text-emerald-200">
@@ -150,36 +153,39 @@ export function DashboardClient({
                         {course.category} / {course.code}
                       </p>
                       <h3 className="mt-1 text-xl font-semibold text-zinc-50">{course.title}</h3>
-                      <p className="mt-1 text-xs text-zinc-400">
+                      {course.available && <p className="mt-1 text-xs text-zinc-400">
                         {course.completedItems}/{course.totalItems} items · {course.modulesCompleted}/{course.modulesTotal} modules · {course.totalHours}h course
-                      </p>
+                      </p>}
                     </div>
                     <div className="flex flex-wrap items-center gap-2">
                       {course.fullAccess && (
                         <span className="rounded-full border border-emerald-900/50 bg-emerald-500/15 px-2.5 py-1 text-xs font-semibold text-emerald-300">Full access</span>
                       )}
-                      <Link
+                      {course.available && <Link
                         href={`/courses/${encodeURIComponent(course.slug)}${course.currentStepId ? "?lesson=" + encodeURIComponent(course.currentStepId) : ""}`}
                         className="inline-flex rounded-lg border border-emerald-400/60 bg-emerald-500/15 px-3 py-2 text-sm font-semibold text-emerald-200 hover:bg-emerald-500/25"
                       >
-                        Continue Class →
-                      </Link>
+                        {course.needsTrack ? "Choose Your Track →" : "Continue Class →"}
+                      </Link>}
                     </div>
                   </div>
 
                   <div className="mt-4 h-2 overflow-hidden rounded-full bg-white/10">
                     <div className="h-full rounded-full bg-gradient-to-r from-emerald-700 to-emerald-400" style={{ width: `${course.percent}%` }} />
                   </div>
-                  <div className="mt-2 flex flex-wrap items-center justify-between gap-2 text-xs text-zinc-400">
+                  {!course.available && <p className="mt-2 text-sm text-amber-300">This course is offline while the team works on it. Your progress is saved.</p>}
+                  {course.available && <div className="mt-2 flex flex-wrap items-center justify-between gap-2 text-xs text-zinc-400">
                     <span>{course.percent}% complete{course.currentStepTitle ? ` · Next: ${course.currentStepTitle}` : ""}</span>
-                    {course.nextLockReason ? (
+                    {course.needsTrack ? (
+                      <span className="font-medium text-amber-300">Choose a track in the course to open the next modules</span>
+                    ) : course.nextLockReason ? (
                       <span className="font-medium text-amber-300">{course.nextLockReason}</span>
                     ) : countdown ? (
                       <span className="font-mono text-emerald-300" suppressHydrationWarning>Next unlock in {countdown}</span>
                     ) : (
                       <span className="text-emerald-300">Next lesson available now</span>
                     )}
-                  </div>
+                  </div>}
                   {course.certificateTrackingNo && (
                     <p className="mt-3 text-xs text-emerald-300">
                       Certificate issued:{" "}

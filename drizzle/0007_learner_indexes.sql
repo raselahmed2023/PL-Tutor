@@ -1,0 +1,2 @@
+CREATE INDEX "lesson_notes_user_item" ON "lesson_notes" USING btree ("user_id","module_item_id");--> statement-breakpoint
+CREATE INDEX "quiz_attempts_user_started" ON "quiz_attempts" USING btree ("user_id","started_at");

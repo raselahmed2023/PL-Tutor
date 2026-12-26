@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { useCallback, useEffect, useState } from "react";
+import { useCallback, useEffect, useMemo, useState, type ReactNode } from "react";
 import { AssignmentReviewTab } from "./AssignmentReviewTab";
 import { BlogModerationTab } from "./BlogModerationTab";
 import { CourseAccessTab } from "./CourseAccessTab";
@@ -22,6 +22,35 @@ import type {
 import styles from "./admin.module.css";
 
 type AdminTabKey = "requests" | "assignments" | "dead_links" | "blogs" | "students" | "students_notices" | "access";
+type ListKey = "requests" | "courses" | "submissions" | "deadLinks" | "blogs" | "students" | "notices" | "access";
+
+/** The lists each tab shows. */
+const usedBy: Record<AdminTabKey, ListKey[]> = {
+  requests: ["requests", "courses"],
+  assignments: ["submissions"],
+  dead_links: ["deadLinks"],
+  blogs: ["blogs"],
+  students: ["students"],
+  students_notices: ["students", "notices"],
+  access: ["access", "courses"],
+};
+
+async function read<T>(url: string) {
+  const response = await fetch(url, { cache: "no-store" });
+  if (!response.ok) throw new Error(url + " answered " + response.status);
+  return await response.json() as T;
+}
+
+async function readBlog(category: string, pages: number) {
+  const posts: AdminBlogPost[] = [];
+  let hasMore = true;
+  for (let page = 1; page <= pages && hasMore; page++) {
+    const feed = await read<{ posts: AdminBlogPost[]; has_more: boolean }>(`/api/blogs?category=${category}&page=${page}`);
+    posts.push(...feed.posts);
+    hasMore = feed.has_more;
+  }
+  return { posts, hasMore };
+}
 
 export function AdminControlRoom() {
   const [activeTab, setActiveTab] = useState<AdminTabKey>("requests");
@@ -29,11 +58,11 @@ export function AdminControlRoom() {
   const [courses, setCourses] = useState<AdminCourse[]>([]);
   const [submissions, setSubmissions] = useState<AdminSubmission[]>([]);
   const [deadLinks, setDeadLinks] = useState<AdminDeadLink[]>([]);
-  const [adminPosts, setAdminPosts] = useState<AdminBlogPost[]>([]);
-  const [studentPosts, setStudentPosts] = useState<AdminBlogPost[]>([]);
+  const [blogs, setBlogs] = useState({ admin: [] as AdminBlogPost[], student: [] as AdminBlogPost[], hasMore: false, pages: 1 });
   const [studentAnalytics, setStudentAnalytics] = useState<AdminStudentAnalytics | null>(null);
   const [adminNotices, setAdminNotices] = useState<AdminSentNotice[]>([]);
   const [access, setAccess] = useState<CourseAccessGrant[]>([]);
+  const [failed, setFailed] = useState<ListKey[]>([]);
   const [loading, setLoading] = useState(true);
   const [notice, setNotice] = useState<{ text: string; ok: boolean } | null>(null);
 
@@ -41,153 +70,92 @@ export function AdminControlRoom() {
     setNotice({ text, ok });
   }, []);
 
-  const loadRequests = useCallback(async () => {
-    try {
-      const response = await fetch("/api/admin/requests", { cache: "no-store" });
-      if (!response.ok) return;
-      const data = await response.json() as { requests?: AdminCourseRequest[] };
-      setRequests(data.requests ?? []);
-    } catch {
-      // Leave the previous snapshot in place.
+  const load = useMemo(() => {
+    /** After a failure the last list stays on the screen, and its tabs say so. */
+    async function keep(list: ListKey, task: () => Promise<void>) {
+      const ok = await task().then(() => true, () => false);
+      setFailed(current => ok ? current.filter(entry => entry !== list) : [...new Set([...current, list])]);
     }
-  }, []);
-
-  const loadCourses = useCallback(async () => {
-    try {
-      const response = await fetch("/api/admin/courses", { cache: "no-store" });
-      if (!response.ok) return;
-      const data = await response.json() as { courses?: AdminCourse[] };
-      setCourses(data.courses ?? []);
-    } catch {
-      // Leave the previous snapshot in place.
-    }
-  }, []);
-
-  const loadSubmissions = useCallback(async () => {
-    try {
-      const response = await fetch("/api/admin/submissions", { cache: "no-store" });
-      if (!response.ok) return;
-      const data = await response.json() as { submissions?: AdminSubmission[] };
-      setSubmissions(data.submissions ?? []);
-    } catch {
-      // Leave the previous snapshot in place.
-    }
-  }, []);
-
-  const loadDeadLinks = useCallback(async () => {
-    try {
-      const response = await fetch("/api/admin/dead-links", { cache: "no-store" });
-      if (!response.ok) return;
-      const data = await response.json() as { dead_links?: AdminDeadLink[] };
-      setDeadLinks(data.dead_links ?? []);
-    } catch {
-      // Leave the previous snapshot in place.
-    }
-  }, []);
-
-  const loadBlogs = useCallback(async () => {
-    const [adminResponse, studentResponse] = await Promise.allSettled([
-      fetch("/api/blogs?category=admin_update", { cache: "no-store" }),
-      fetch("/api/blogs?category=student_blog", { cache: "no-store" }),
-    ]);
-    if (adminResponse.status === "fulfilled" && adminResponse.value.ok) {
-      const data = await adminResponse.value.json().catch(() => null) as { posts?: AdminBlogPost[] } | null;
-      setAdminPosts(data?.posts ?? []);
-    }
-    if (studentResponse.status === "fulfilled" && studentResponse.value.ok) {
-      const data = await studentResponse.value.json().catch(() => null) as { posts?: AdminBlogPost[] } | null;
-      setStudentPosts(data?.posts ?? []);
-    }
-  }, []);
-
-  const loadStudentAnalytics = useCallback(async () => {
-    try {
-      const response = await fetch("/api/admin/students", { cache: "no-store" });
-      if (!response.ok) return;
-      const data = await response.json().catch(() => null) as AdminStudentAnalytics | null;
-      if (data) setStudentAnalytics(data);
-    } catch {
-      // Leave the previous snapshot in place.
-    }
-  }, []);
-
-  const loadAdminNotices = useCallback(async () => {
-    try {
-      const response = await fetch("/api/admin/notices", { cache: "no-store" });
-      if (!response.ok) return;
-      const data = await response.json().catch(() => null) as { notices?: AdminSentNotice[] } | null;
-      if (data?.notices) setAdminNotices(data.notices);
-    } catch {
-      // Leave the previous snapshot in place.
-    }
-  }, []);
-
-  const loadAccess = useCallback(async () => {
-    try {
-      const response = await fetch("/api/admin/access", { cache: "no-store" });
-      if (!response.ok) return;
-      const data = await response.json() as { access?: CourseAccessGrant[] };
-      setAccess(data.access ?? []);
-    } catch {
-      // Leave the previous snapshot in place.
-    }
+    return {
+      requests: () => keep("requests", async () =>
+        setRequests((await read<{ requests: AdminCourseRequest[] }>("/api/admin/requests")).requests)),
+      courses: () => keep("courses", async () =>
+        setCourses((await read<{ courses: AdminCourse[] }>("/api/admin/courses")).courses)),
+      submissions: () => keep("submissions", async () =>
+        setSubmissions((await read<{ submissions: AdminSubmission[] }>("/api/admin/submissions")).submissions)),
+      deadLinks: () => keep("deadLinks", async () =>
+        setDeadLinks((await read<{ dead_links: AdminDeadLink[] }>("/api/admin/dead-links")).dead_links)),
+      blogs: (pages: number) => keep("blogs", async () => {
+        const [admin, student] = await Promise.all([readBlog("admin_update", pages), readBlog("student_blog", pages)]);
+        setBlogs({ admin: admin.posts, student: student.posts, hasMore: admin.hasMore || student.hasMore, pages });
+      }),
+      students: () => keep("students", async () =>
+        setStudentAnalytics(await read<AdminStudentAnalytics>("/api/admin/students"))),
+      notices: () => keep("notices", async () =>
+        setAdminNotices((await read<{ notices: AdminSentNotice[] }>("/api/admin/notices")).notices)),
+      access: () => keep("access", async () =>
+        setAccess((await read<{ access: CourseAccessGrant[] }>("/api/admin/access")).access)),
+    };
   }, []);
 
   useEffect(() => {
     let cancelled = false;
-    void (async () => {
-      await Promise.allSettled([
-        loadRequests(),
-        loadCourses(),
-        loadSubmissions(),
-        loadDeadLinks(),
-        loadBlogs(),
-        loadStudentAnalytics(),
-        loadAdminNotices(),
-        loadAccess(),
-      ]);
-      if (!cancelled) setLoading(false);
-    })();
+    void Promise.all([
+      load.requests(), load.courses(), load.submissions(), load.deadLinks(),
+      load.blogs(1), load.students(), load.notices(), load.access(),
+    ]).then(() => { if (!cancelled) setLoading(false); });
     return () => { cancelled = true; };
-  }, [loadRequests, loadCourses, loadSubmissions, loadDeadLinks, loadBlogs, loadStudentAnalytics, loadAdminNotices, loadAccess]);
+  }, [load]);
 
-  const tabs: Array<{ key: AdminTabKey; label: string; count: number }> = [
+  const tabs: Array<{ key: AdminTabKey; label: string; count: number; panel: ReactNode }> = [
     {
       key: "requests",
       label: "Course Requests & Studio",
       count: requests.filter((request) => request.status === "pending").length,
+      panel: <RequestsStudioTab requests={requests} courses={courses} onRefreshRequests={load.requests}
+        onRefreshCourses={load.courses} onNotify={notify} />,
     },
     {
       key: "assignments",
       label: "Assignment Review",
       count: submissions.filter((submission) => submission.admin_status === "pending").length,
+      panel: <AssignmentReviewTab submissions={submissions} onRefresh={load.submissions} onNotify={notify} />,
     },
     {
       key: "dead_links",
       label: "Dead-Link Audit",
       count: deadLinks.length,
+      panel: <DeadLinksTab deadLinks={deadLinks} onRefresh={load.deadLinks} onNotify={notify} />,
     },
     {
       key: "blogs",
       label: "Blog Moderation",
-      count: adminPosts.length + studentPosts.length,
+      count: blogs.admin.length + blogs.student.length,
+      panel: <BlogModerationTab adminPosts={blogs.admin} studentPosts={blogs.student} hasMore={blogs.hasMore}
+        onMore={() => load.blogs(blogs.pages + 1)} onRefresh={() => load.blogs(blogs.pages)} onNotify={notify} />,
     },
     {
       key: "students",
       label: "Student Analytics",
       count: studentAnalytics?.metrics.active ?? 0,
+      panel: <StudentAnalyticsTab data={studentAnalytics} onRefresh={load.students} />,
     },
     {
       key: "students_notices",
       label: "Students & Notices",
       count: studentAnalytics?.metrics.totalLearners ?? 0,
+      panel: <StudentsNoticesTab data={studentAnalytics} notices={adminNotices} onRefreshStudents={load.students}
+        onRefreshNotices={load.notices} onNotify={notify} />,
     },
     {
       key: "access",
       label: "Course Access",
       count: access.length,
+      panel: <CourseAccessTab courses={courses} access={access}
+        onRefresh={async () => { await Promise.all([load.access(), load.students()]); }} onNotify={notify} />,
     },
   ];
+  const unavailable = usedBy[activeTab].filter(list => failed.includes(list));
 
   return (
     <main className={styles.page}>
@@ -204,12 +172,10 @@ export function AdminControlRoom() {
       </div>
 
       {notice && (
-        <p
-          role="status"
-          className={`${styles.notice} ${notice.ok ? styles.noticeSuccess : styles.noticeError}`}
-        >
-          {notice.text}
-        </p>
+        <div className={`${styles.notice} ${styles.stickyNotice} ${notice.ok ? styles.noticeSuccess : styles.noticeError}`}>
+          <p role="status">{notice.text}</p>
+          <button type="button" aria-label="Close this message" onClick={() => setNotice(null)}>✕</button>
+        </div>
       )}
 
       <nav className={styles.tabBar} role="tablist" aria-label="Admin queues">
@@ -228,65 +194,22 @@ export function AdminControlRoom() {
         ))}
       </nav>
 
-      <div role="tabpanel" className={styles.tabPanel}>
-        {loading && (
-          <p className={styles.emptyState}>Loading the control room queues…</p>
-        )}
-        {!loading && activeTab === "requests" && (
-          <RequestsStudioTab
-            requests={requests}
-            courses={courses}
-            onRefreshRequests={loadRequests}
-            onRefreshCourses={loadCourses}
-            onNotify={notify}
-          />
-        )}
-        {!loading && activeTab === "assignments" && (
-          <AssignmentReviewTab
-            submissions={submissions}
-            onRefresh={loadSubmissions}
-            onNotify={notify}
-          />
-        )}
-        {!loading && activeTab === "dead_links" && (
-          <DeadLinksTab
-            deadLinks={deadLinks}
-            onRefresh={loadDeadLinks}
-            onNotify={notify}
-          />
-        )}
-        {!loading && activeTab === "blogs" && (
-          <BlogModerationTab
-            adminPosts={adminPosts}
-            studentPosts={studentPosts}
-            onRefresh={loadBlogs}
-            onNotify={notify}
-          />
-        )}
-        {!loading && activeTab === "students" && (
-          <StudentAnalyticsTab
-            data={studentAnalytics}
-            onRefresh={loadStudentAnalytics}
-          />
-        )}
-        {!loading && activeTab === "students_notices" && (
-          <StudentsNoticesTab
-            data={studentAnalytics}
-            notices={adminNotices}
-            onRefreshStudents={loadStudentAnalytics}
-            onRefreshNotices={loadAdminNotices}
-            onNotify={notify}
-          />
-        )}
-        {!loading && activeTab === "access" && (
-          <CourseAccessTab
-            courses={courses}
-            access={access}
-            onRefresh={async () => { await Promise.all([loadAccess(), loadStudentAnalytics()]); }}
-            onNotify={notify}
-          />
-        )}
-      </div>
+      {loading && <p className={styles.emptyState}>Loading the control room queues…</p>}
+      {!loading && unavailable.length > 0 && (
+        <div role="alert" className={`${styles.notice} ${styles.noticeError} ${styles.buttonRow}`}>
+          <span>This list could not be loaded. It may be empty or out of date.</span>
+          <button type="button" className={`${styles.button} ${styles.buttonGhost}`}
+            onClick={() => { for (const list of unavailable) void (list === "blogs" ? load.blogs(blogs.pages) : load[list]()); }}>
+            Try again
+          </button>
+        </div>
+      )}
+      {/* Hidden tabs stay alive, so a half-written review or notice and a running video search aren't lost. */}
+      {!loading && tabs.map((tab) => (
+        <div key={tab.key} role="tabpanel" aria-label={tab.label} hidden={activeTab !== tab.key} className={styles.tabPanel}>
+          {tab.panel}
+        </div>
+      ))}
     </main>
   );
 }

@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState, type MouseEvent } from "react";
-import { clipBounds, clockLabel, videoKey, type PlaybackEvent } from "@/lib/playback";
+import { clipBounds, clockLabel, isUnplayable, videoKey, type Playback, type PlaybackEvent } from "@/lib/playback";
 import { partLabel } from "@/lib/class-parts";
 import type { WorkspaceItem } from "./types";
 import styles from "./workspace.module.css";
@@ -66,6 +66,24 @@ function playerError(code: number) {
   return "Playback failed. Check your connection or try a verified backup.";
 }
 
+type StoppedAt = Pick<Playback, "current" | "youtubeVideoId" | "lastAt"> & { positions: Record<string, { position: number }> };
+
+/** Where each lesson was stopped in this browser tab. The page itself keeps the positions from when it was loaded. */
+const stopped = new Map<string, StoppedAt>();
+
+function remember(lesson: string, videoId: string, youtubeVideoId: string, position: number) {
+  stopped.set(lesson, {
+    current: videoId, youtubeVideoId, lastAt: Date.now(),
+    positions: { ...stopped.get(lesson)?.positions, [videoKey(videoId, youtubeVideoId)]: { position } },
+  });
+}
+
+function stoppedAt(lesson: string, saved: StoppedAt | null | undefined) {
+  const here = stopped.get(lesson);
+  if (!here || (saved && saved.lastAt > here.lastAt)) return saved;
+  return { ...here, positions: { ...saved?.positions, ...here.positions } };
+}
+
 type PlayerProps = {
   item: WorkspaceItem;
   enrollmentId: string;
@@ -76,7 +94,8 @@ type PlayerProps = {
 };
 
 export function YouTubeClassPlayer({ item, enrollmentId, maxPlaybackSpeed, onTimestamp, onComplete, busy }: PlayerProps) {
-  const [initial] = useState(item.progress?.playback);
+  const lesson = enrollmentId + ":" + item.id;
+  const [initial] = useState(() => stoppedAt(lesson, item.progress?.playback));
   const [index, setIndex] = useState(() => Math.max(0, item.videos.findIndex(v => v.id === initial?.current)));
   const [choice, choose] = useState(() => initial?.youtubeVideoId ?? "");
   const [retry, setRetry] = useState(0);
@@ -144,6 +163,7 @@ export function YouTubeClassPlayer({ item, enrollmentId, maxPlaybackSpeed, onTim
       const current = instance.getCurrentTime();
       if (!Number.isFinite(current)) return;
       resume.current[key] = current;
+      remember(lesson, videoId, youtubeVideoId, current);
       setPosition(current);
       onTimestamp("Video " + (index + 1) + " · " + clockLabel(current));
       if (!event) return;
@@ -306,7 +326,7 @@ export function YouTubeClassPlayer({ item, enrollmentId, maxPlaybackSpeed, onTim
       instance?.destroy();
       host.replaceChildren();
     };
-  }, [videoId, youtubeVideoId, key, itemId, index, count, savedPosition, start, end, selected?.endSeconds, selected?.title, maxPlaybackSpeed, onTimestamp, enrollmentId, retry]);
+  }, [videoId, youtubeVideoId, key, itemId, index, count, savedPosition, start, end, selected?.endSeconds, selected?.title, maxPlaybackSpeed, onTimestamp, enrollmentId, lesson, retry]);
 
   function changeChapter(next: number) {
     autoplay.current = false;
@@ -368,6 +388,7 @@ export function YouTubeClassPlayer({ item, enrollmentId, maxPlaybackSpeed, onTim
     const targetPos = start + clamped;
     setPosition(targetPos);
     resume.current[key] = targetPos;
+    remember(lesson, videoId, youtubeVideoId, targetPos);
     onTimestamp("Video " + (index + 1) + " · " + clockLabel(targetPos));
     player.current?.seekTo(targetPos, true);
   }
@@ -452,6 +473,10 @@ export function YouTubeClassPlayer({ item, enrollmentId, maxPlaybackSpeed, onTim
     <div className={styles.section}>
       <h3>{count > 1 ? `${partLabel(item.title, index + 1)} · ` : ""}{selected.title}</h3>
       {topicsOf(chapter).length > 0 && <p className="mt-1 text-sm">Covers: {topicsOf(chapter).join("; ")}</p>}
+      {isUnplayable(chapter) ? <p role="status" className={styles.lockNotice}>
+        This video is no longer on YouTube. The course team will add a new one.{" "}
+        {count > 1 ? "You can finish the lesson with the other parts." : "You can finish this lesson as soon as it is here."}
+      </p> : <>
       <div
         ref={containerRef}
         data-keep-dark="true"
@@ -588,6 +613,7 @@ export function YouTubeClassPlayer({ item, enrollmentId, maxPlaybackSpeed, onTim
         <button type="button" className={styles.button} onClick={() => void flagVideo()} disabled={report === "Reporting…" || report === "Reported for review."}>Report video</button>
         {report && <span role="status" className="text-sm">{report}</span>}
       </div>
+      </>}
 
       {chapter.backups.length > 0 && <label className="block text-sm">Video source
         <select className={styles.source} value={youtubeVideoId} onChange={e => choose(e.target.value)}>

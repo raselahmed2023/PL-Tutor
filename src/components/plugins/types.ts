@@ -12,6 +12,7 @@ export interface CoursePluginCourseContext {
 export interface CoursePluginProps {
   item: WorkspaceItem;
   course: CoursePluginCourseContext;
+  enrollmentId: string;
 }
 
 export interface CoursePluginDefinition {

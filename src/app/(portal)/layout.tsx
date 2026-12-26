@@ -4,10 +4,10 @@ import { requirePageAccess } from "@/server/auth-guards";
 import "../(public)/public.css";
 
 export default async function Layout({ children }: { children: ReactNode }) {
-  await requirePageAccess();
+  const { user } = await requirePageAccess();
   return (
     <div className="public-site min-h-screen">
-      <PublicNavbar />
+      <PublicNavbar user={{ name: user.name, email: user.email }} />
       {children}
     </div>
   );

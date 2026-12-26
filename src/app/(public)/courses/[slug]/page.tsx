@@ -3,11 +3,19 @@ import { notFound } from "next/navigation";
 import { EnrollButton } from "@/components/courses/EnrollButton";
 import { RoadmapShowcase } from "@/components/roadmap/RoadmapShowcase";
 import styles from "@/components/roadmap/roadmap.module.css";
+import { pageMetadata } from "@/lib/site";
 import { getSession } from "@/server/auth-guards";
 import { slotsAreFull } from "@/server/enrollment-service";
 import { getWorkspace } from "@/server/workspace";
 import { LearningWorkspace } from "@/components/workspace/LearningWorkspace";
-import { getPublishedRoadmap } from "@/server/public-courses";
+import { getPublishedRoadmap, getPublishedSummary } from "@/server/public-courses";
+
+export async function generateMetadata({ params }: PageProps<"/courses/[slug]">) {
+  const { slug } = await params;
+  const course = await getPublishedSummary(slug);
+  if (!course) notFound();
+  return pageMetadata(course.title, course.summary, "/courses/" + encodeURIComponent(slug));
+}
 
 export default async function CourseDetailPage({ params }: PageProps<"/courses/[slug]">) {
   const { slug } = await params;

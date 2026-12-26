@@ -50,6 +50,13 @@
       "when": 1798254667987,
       "tag": "0006_course_access",
       "breakpoints": true
+    },
+    {
+      "idx": 7,
+      "version": "7",
+      "when": 1798278475556,
+      "tag": "0007_learner_indexes",
+      "breakpoints": true
     }
   ]
 }
