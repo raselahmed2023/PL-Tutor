@@ -69,13 +69,10 @@ Both delete nothing and keep videos and learner progress. They find a lesson by 
 
 ## Still open
 
-1. **Quizzes:** on the live site only the demo course has a quiz that opens. A closed quiz keeps the next module locked. The other 163 are checked, but they wait for an approval and for the copy to the live database. See the [quiz report](quiz_quality_report.md).
-2. **Reading links and corrected texts:** they are in the course files and wait for `npm run db:texts -- --apply` on the live database. Until then the classroom shows no reading links.
-3. **Migration `0007`:** two indexes for speed. The site works without them.
-4. **Sign-in:** the callback addresses in [environment setup](environment_setup.md) must be registered with GitHub and Facebook. Google accepts its address.
-5. **Email:** Resend needs a verified sender domain. Then set `EMAIL_FROM`.
-6. **Jobs:** set `INNGEST_EVENT_KEY` and `INNGEST_SIGNING_KEY` and register `/api/inngest` ([Inngest on Vercel](https://www.inngest.com/docs/deploy/vercel)). Until then the nightly video check doesn't run, and generating a course from a request answers with an error.
-7. **Videos:** no editor has approved the selected videos yet.
+1. **Sign-in:** the callback addresses in [environment setup](environment_setup.md) must be registered with GitHub and Facebook. Google accepts its address.
+2. **Email:** Resend needs a verified sender domain. Then set `EMAIL_FROM`.
+3. **Jobs:** set `INNGEST_EVENT_KEY` and `INNGEST_SIGNING_KEY` and register `/api/inngest` ([Inngest on Vercel](https://www.inngest.com/docs/deploy/vercel)). Until then the nightly video check doesn't run, and generating a course from a request answers with an error.
+4. **Review by people:** no editor has approved the selected videos, and no teacher has reviewed the [quiz questions](quiz_quality_report.md).
 
 ## Limits to know
 

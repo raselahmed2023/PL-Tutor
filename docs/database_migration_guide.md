@@ -1,6 +1,6 @@
 # Database migration and draft staging
 
-Updated 26 December 2026. The live database has the migrations up to `0006`. The last one only adds two indexes, and the code works without it.
+Updated 26 December 2026. The live database has all of these migrations.
 
 |File|What it adds|
 |---|---|

@@ -2,22 +2,24 @@
 
 ## Status on December 26, 2026
 
-The course files hold **165 quizzes, one for each module**, with 20 different questions each. The 2 quizzes of the demo course are approved. The other **163 are checked drafts**: their questions and answers were corrected and solved again, but no teacher has approved them.
+The site has **165 quizzes, one for each module**, with 20 different questions each. The live database and the course files hold the same questions, and every quiz opens.
 
-The live site still uses the older question banks described below. It doesn't open a quiz with repeated or unapproved questions, so today only the demo course has a quiz that opens. In the other courses, learners see a notice that the checkpoint needs editorial review, and the next module stays locked. To open the quizzes:
+The owner approved the 163 quizzes outside the demo course on December 26, 2026, after the checks below. **No teacher has reviewed them yet.** To correct a question:
 
-1. The owner or a subject reviewer approves them.
-2. The draft marks are removed from the approved questions in `content/courses/<slug>/quizzes.json`.
-3. After a fresh backup, `npm run db:quizzes -- --apply` copies them to the live database. The [deployment guide](deployment_guide.md) has the steps.
+1. Change it in `content/courses/<slug>/quizzes.json` and run `npm run validate:content`.
+2. After a fresh backup, `npm run db:quizzes -- --apply PL-DA-101` copies the quizzes of that course to the live database. The [deployment guide](deployment_guide.md) has the steps.
+
+New questions carry `"draft": true` until somebody has approved them. A course with such a question isn't copied.
 
 ### What was checked
 
 |Check|Result|
 |---|---|
-|Every different question of the 163 drafts, solved without the answer key|2,404 of 2,404 answers agree with the key|
+|Every different question of the 163 quizzes, solved without the answer key|2,404 of 2,404 answers agree with the key|
 |The 68 questions with a new wording or new choices, solved again|68 of 68 agree|
 |The reasons given for the 326 worked problems|No wrong answer and no wrong calculation. 12 texts were corrected|
-|The copy to the live site, tried on a temporary database filled from a live backup|All 165 quizzes open and can be passed. Videos, IDs and learner progress stay the same|
+|The copy to the live database, practised on a temporary database filled from a live backup|All 165 quizzes open and can be passed. Videos, IDs and learner progress stay the same|
+|The live database after the copy|All 165 quizzes match the course files and pass the rules of the site. No learner record changed|
 
 The questions were solved by independent AI reviewers, not by teachers. Such a check finds wrong keys, a second right answer and unclear wording. It doesn't show how hard a quiz is for real learners, and a fluent speaker should still read the language quizzes.
 

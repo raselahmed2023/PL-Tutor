@@ -67,7 +67,8 @@ Each command creates its own temporary PostgreSQL database on your computer and 
 ## Checked once for this release
 
 * All 20 courses were opened by an admin in a temporary database. No lesson was locked, and both paths of the two-path courses could be chosen.
-* The planned update of the live database ran on a temporary database filled from a live backup: spelling, quizzes, texts, reading links, one video length and course hours. Learner records stayed the same, and a second run changed nothing. Then all 165 quizzes were opened and passed on the built site, and a learner's next module opened after the first quiz.
+* The update of the live database was practised on a temporary database filled from a live backup: spelling, quizzes, texts, reading links, one video length and course hours. A second run changed nothing. Then all 165 quizzes were opened and passed on the built site, and a learner's next module opened after the first quiz.
+* The same update then ran on the live database. Afterwards all quizzes, texts, reading links, videos and hours matched the prepared content, and no learner record had changed.
 * Every page was scanned in the dark and light theme for text that is hard to read. The scan includes running, unanswered and failed quizzes, homework in every state, the phone syllabus, Professor Tou and all tabs of the control room. It found 39 spots with pale text, and they are corrected.
 * All 3,794 videos and spare videos still exist on YouTube and can be embedded. Of the 62 different reading addresses, 55 answer normally and 7 refuse automatic requests.
 
