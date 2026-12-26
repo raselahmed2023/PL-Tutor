@@ -1,8 +1,10 @@
 "use client";
 
+import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useState, type FormEvent } from "react";
 import { blogFeeds, type BlogCategory } from "@/lib/blog";
+import { loginLink } from "@/lib/return-to";
 import styles from "./editorial.module.css";
 
 function useBlogMutation() {
@@ -19,8 +21,10 @@ function useBlogMutation() {
         throw new Error(data?.error?.message || "The request could not be completed.");
       }
       await onSuccess(response);
+      return true;
     } catch (cause) {
       setError(cause instanceof Error ? cause.message : "Please try again.");
+      return false;
     } finally {
       setPending(false);
     }
@@ -96,6 +100,56 @@ export function CommentComposer({ slug }: { slug: string }) {
       {error && <p role="alert">{error}</p>}
       <button className={styles.primary} disabled={pending}>{pending ? "Posting…" : "Post comment"}</button>
     </form>
+  );
+}
+
+type Reactable = { slug: string; title: string; liked: boolean; like_count: number; comment_count: number };
+
+/** Like button and comment count, shared by the feed cards and the article page. */
+export function Reactions({ post, signedIn }: { post: Reactable; signedIn: boolean }) {
+  const router = useRouter();
+  const { submit, pending, error } = useBlogMutation();
+  const [like, setLike] = useState({ liked: post.liked, like_count: post.like_count });
+  const path = `/blog/${encodeURIComponent(post.slug)}`;
+
+  async function toggle() {
+    const before = like;
+    setLike({ liked: !before.liked, like_count: before.like_count + (before.liked ? -1 : 1) });
+    const saved = await submit(`/api/blogs/${encodeURIComponent(post.slug)}/like`,
+      before.liked ? { method: "DELETE" } : jsonPost({}), async (response) => {
+        setLike(await response.json());
+        router.refresh();
+      });
+    if (!saved) setLike(before);
+  }
+
+  const likes = <><ReactionIcon name="heart" filled={like.liked} />{like.like_count}</>;
+  const likeLabel = `Like ${post.title} · ${like.like_count} ${like.like_count === 1 ? "like" : "likes"}`;
+  return (
+    <div className={styles.reactions}>
+      {signedIn ? (
+        <button type="button" className={styles.reaction} aria-pressed={like.liked} aria-label={likeLabel}
+          disabled={pending} onClick={() => void toggle()}>{likes}</button>
+      ) : (
+        <Link className={styles.reaction} href={loginLink(path)} aria-label={`${likeLabel} · Sign in to like`}>{likes}</Link>
+      )}
+      <Link className={styles.reaction} href={`${path}#comments`}
+        aria-label={`${post.comment_count} ${post.comment_count === 1 ? "comment" : "comments"} on ${post.title}`}>
+        <ReactionIcon name="comment" />{post.comment_count}
+      </Link>
+      {error && <p role="alert">{error}</p>}
+    </div>
+  );
+}
+
+function ReactionIcon({ name, filled = false }: { name: "heart" | "comment"; filled?: boolean }) {
+  return (
+    <svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill={filled ? "currentColor" : "none"}
+      stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">
+      {name === "heart"
+        ? <path d="M12 20.5C5.5 16 3 12.6 3 9.2A4.7 4.7 0 0 1 7.7 4.5c1.8 0 3.4 1 4.3 2.6.9-1.6 2.5-2.6 4.3-2.6A4.7 4.7 0 0 1 21 9.2c0 3.4-2.5 6.8-9 11.3Z" />
+        : <path d="M4 5h16v11H11l-5 4v-4H4Z" />}
+    </svg>
   );
 }
 

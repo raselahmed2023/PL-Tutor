@@ -5,7 +5,8 @@ import { listActiveEnrollments } from "@/server/enrollment-service";
 import { listPublishedCourses, type PublishedCourse } from "@/server/public-courses";
 import styles from "./home.module.css";
 
-const HOMEPAGE_COURSE_LIMIT = 6;
+// Three rows of three cards on a desktop screen.
+const HOMEPAGE_COURSE_LIMIT = 9;
 
 function selectFeaturedPreview(courses: PublishedCourse[]) {
   if (courses.length <= HOMEPAGE_COURSE_LIMIT) return courses;
@@ -63,7 +64,7 @@ export async function OpenCatalog() {
       ) : previewCourses.length === 0 ? (
         <p className={styles.empty}>No published courses yet.</p>
       ) : (
-        <CourseCatalogGrid courses={previewCourses} enrolledCourseIds={enrolledCourseIds} />
+        <CourseCatalogGrid layout="cards" courses={previewCourses} enrolledCourseIds={enrolledCourseIds} />
       )}
       <div className="mt-6 flex flex-wrap items-center justify-between gap-3">
         {allCourses && allCourses.length > (previewCourses?.length ?? 0) && (

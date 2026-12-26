@@ -62,7 +62,7 @@
    * `title` (`text`, NOT NULL)
    * `summary` (`text`, NOT NULL)
    * `language` (`text`, NOT NULL)
-   * `total_hours` (`integer`, NOT NULL)
+   * `total_hours` (`integer`, NOT NULL — real length of the course videos, rounded to a whole hour; recalculated when a course is published)
    * `has_dual_track` (`boolean`, DEFAULT `false`)
    * `max_playback_speed` (`real`, DEFAULT `2.0` — `2.0 | 2.5`)
    * `drip_hour_local` (`integer`, DEFAULT `21` — 9:00 PM)
@@ -235,6 +235,7 @@
     * `user_id` (`text`, FK -> `user.id` ON DELETE CASCADE)
     * `body` (`text`, NOT NULL)
     * `created_at` (`timestamp`, DEFAULT `now()`)
+    * **`blog_likes`** (one like per reader and article): `post_id` (`text`, FK -> `blog_posts.id` ON DELETE CASCADE), `user_id` (`text`, FK -> `user.id` ON DELETE CASCADE), `created_at`. *Primary Key:* `(post_id, user_id)`.
 
 21. **`certificates`** & **`badges`**:
     * **`certificates`**: `id`, `tracking_number` (UNIQUE, `'PLA-2026-DSA-00482'`), `user_id`, `course_id`, `course_code`, `selected_track` (NULLABLE), `total_hours`, `start_date`, `finished_date`, `quiz_avg_percent`, `on_time_rate_percent`, `sha256_hash` (UNIQUE), `open_badge_json` (`jsonb`), `capstone_proof_urls` (`jsonb`), `issued_at`.

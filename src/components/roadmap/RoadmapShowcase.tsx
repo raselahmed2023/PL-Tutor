@@ -442,7 +442,7 @@ const engShowcase: ShowcaseConfig = {
   ],
   assessmentsValue: "60 Homeworks + 8 Quizzes",
   assessmentsText:
-    "Sixty mandatory per-class homeworks—one after every 45-minute class with a strict sequential unlock gate—plus eight strict 90% Module Quizzes.",
+    "Sixty mandatory per-class homeworks—one after every class with a strict sequential unlock gate—plus eight strict 90% Module Quizzes.",
   certificateValue: "Certificate + Badge & Mock Assessment",
   trackingNumber: "PLA-YYYY-ENG-XXXXX",
   includesMockInterview: true,
@@ -654,16 +654,15 @@ export function RoadmapShowcase({
     0,
   );
 
+  // The mastery headline suits the "… Mastery" programs only. Languages, art and bootcamps get the plain heading.
+  const isMasteryProgram = /\bmastery\b/i.test(roadmap.course.title);
+
   return (
     <div className={styles.showcase}>
-      <section
-        className={styles.showcaseSection}
-        aria-labelledby="what-you-get-title"
-        aria-label="WHAT YOU GET — Built for structured mastery"
-      >
+      <section className={styles.showcaseSection} aria-labelledby="what-you-get-title">
         <header className={styles.showcaseHeader}>
-          <p className={styles.eyebrow}>WHAT YOU GET</p>
-          <h2 id="what-you-get-title">Built for structured mastery</h2>
+          {isMasteryProgram && <p className={styles.eyebrow}>WHAT YOU GET</p>}
+          <h2 id="what-you-get-title">{isMasteryProgram ? "Built for structured mastery" : "What you get"}</h2>
         </header>
         <div className={styles.benefitGrid}>
           <article className={styles.benefitCard}>

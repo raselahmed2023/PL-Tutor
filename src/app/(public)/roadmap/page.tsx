@@ -14,7 +14,7 @@ export default async function Roadmaps() {
       {courses.map(course => <li key={course.id}>
         <Link className="block h-full rounded-xl border border-white/10 bg-[#111113] p-5 hover:border-emerald-700"
           href={`/roadmap/${encodeURIComponent(course.slug)}`}>
-          <span className="text-sm text-emerald-300">{course.category} · {course.totalHours} hours</span>
+          <span className="text-sm text-emerald-300">{course.category} · {course.totalHours} hours of video</span>
           <h2 className="mt-2 text-xl">{course.title} ↗</h2>
           <p className="mt-2 text-sm text-zinc-400">{course.summary}</p>
         </Link>

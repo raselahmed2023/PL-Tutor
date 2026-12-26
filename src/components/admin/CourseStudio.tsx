@@ -40,7 +40,7 @@ function CourseFields({ course }: { course?: CourseReview["course"] }) {
       <Input name="title" label="Course title" defaultValue={course?.title} maxLength={240} />
       <Choice name="category" label="Category" value={course?.category} options={["Science", "Business", "Art"]} />
       <Input name="language" label="Language" defaultValue={course?.language} maxLength={100} />
-      <Input name="totalHours" label="Total hours" type="number" min={1} max={5000} defaultValue={course?.totalHours} />
+      <Input name="totalHours" label="Planned hours (real video hours replace this on publish)" type="number" min={1} max={5000} defaultValue={course?.totalHours} />
     </div>
     <Area name="summary" label="Course description" value={course?.summary} required />
   </>;

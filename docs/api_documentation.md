@@ -93,6 +93,7 @@
 * `GET /api/blogs/[slug]` — Public. Fetches the full detailed article (`title`, `content_md`, `category`, `tags`, `author`, `created_at`) and its ordered comment thread for `/blog/[slug]`.
 * `POST /api/blogs` — Authenticated. Generates a unique `slug` and publishes an article (`role === 'admin'` may create `admin_update` or `student_blog`; `role === 'learner'` may create `student_blog`).
 * `POST /api/blogs/[slug]/comments` — Authenticated. Body: `{ "body": "..." }`. Adds a comment to the detailed article thread.
+* `POST /api/blogs/[slug]/like` / `DELETE /api/blogs/[slug]/like` — Authenticated. Likes or unlikes an article (one like per reader; repeat calls are safe). Returns `{ "liked": true, "like_count": 3 }`. Article lists and details include `like_count` and `comment_count`.
 * `DELETE /api/blogs/[slug]` — Admin only (`role === 'admin'`). Permanently deletes a blog post and its comments.
 
 ---

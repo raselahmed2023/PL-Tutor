@@ -2,7 +2,7 @@ import Link from "next/link";
 import { articleDate, blogFeeds, type BlogCategory } from "@/lib/blog";
 import { getSession } from "@/server/auth-guards";
 import { listBlogPosts } from "@/server/blogs";
-import { PostComposer } from "./BlogForms";
+import { PostComposer, Reactions } from "./BlogForms";
 import { Pagination } from "./Pagination";
 import styles from "./editorial.module.css";
 
@@ -17,10 +17,8 @@ export async function BlogFeed({
   paginationPath?: string;
   showTabs?: boolean;
 }) {
-  const [session, result] = await Promise.all([
-    getSession().catch(() => null),
-    listBlogPosts(category, page).catch(() => null),
-  ]);
+  const session = await getSession().catch(() => null);
+  const result = await listBlogPosts(category, page, session?.user.id).catch(() => null);
   const posts = result?.posts;
   const student = category === "student_blog";
   return (
@@ -47,12 +45,12 @@ export async function BlogFeed({
       {posts?.length ? (
         <div className={styles.grid}>
           {posts.map((post) => (
-            <Link key={post.slug} href={`/blog/${encodeURIComponent(post.slug)}`} className={styles.card}>
+            <article key={post.slug} className={styles.card}>
               <time className={styles.meta} dateTime={post.created_at.toISOString()}>{articleDate.format(post.created_at)} UTC</time>
-              <h2>{post.title}</h2>
+              <h2><Link href={`/blog/${encodeURIComponent(post.slug)}`} className={styles.cardLink}>{post.title}</Link></h2>
               <p>{post.excerpt}</p>
-              <div className={styles.byline}><span>{post.author}</span><span aria-hidden="true">↗</span></div>
-            </Link>
+              <div className={styles.byline}><span>{post.author}</span><Reactions post={post} signedIn={!!session} /></div>
+            </article>
           ))}
         </div>
       ) : (

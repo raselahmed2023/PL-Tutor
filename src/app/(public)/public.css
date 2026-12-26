@@ -17,15 +17,21 @@
   background: var(--chrome-bg);
   color: var(--chrome-text);
 }
+/* See-through bar. The blur keeps the links readable while the page scrolls underneath. */
 .public-header {
+  --bar-opacity: 55%;
   position: sticky; top: 0; z-index: 100;
-  border-bottom: 1px solid var(--chrome-line);
+  background: color-mix(in srgb, var(--chrome-bg) var(--bar-opacity), transparent);
+  -webkit-backdrop-filter: blur(14px) saturate(1.3); backdrop-filter: blur(14px) saturate(1.3);
+  border-bottom: 1px solid color-mix(in srgb, var(--chrome-line) 65%, transparent);
 }
+/* Dark text over the dark homepage picture needs a little more backing. */
+html[data-theme="light"] .public-header, .public-site:has(.verification-layout) .public-header { --bar-opacity: 78%; }
 .public-bar, .footer-columns {
   width: min(92%, var(--content-width)); margin-inline: auto;
 }
 .public-bar {
-  min-height: 76px; display: flex; align-items: center; gap: clamp(.85rem, 2.5vw, 2.4rem);
+  min-height: 60px; display: flex; align-items: center; gap: clamp(.85rem, 2.5vw, 2.4rem);
 }
 .academy-brand {
   color: var(--chrome-text); display: inline-flex; align-items: center; gap: .45rem;
@@ -51,21 +57,16 @@
 .footer-columns p { margin-top: .65rem; }
 .footer-columns a:not(.academy-brand) { display: table; margin-top: .5rem; }
 
-/* Black & White Light On / Light Off Desk-Lamp Switch */
+/* Black & White Desk-Lamp Theme Switch */
 .theme-switch {
   display: inline-flex;
   align-items: center;
-  gap: .45rem;
   height: 2.15rem;
-  padding: .22rem .6rem .22rem .26rem;
+  padding: .24rem;
   border-radius: 999px;
   border: 1px solid #3f3f46;
   background: #111113;
   color: #f4f4f5;
-  font-size: .74rem;
-  font-weight: 650;
-  line-height: 1;
-  white-space: nowrap;
   cursor: pointer;
   transition: background-color .18s ease, color .18s ease, border-color .18s ease, box-shadow .18s ease;
 }
@@ -111,7 +112,7 @@
 }
 
 @media (max-width: 1020px) {
-  .public-bar { min-height: 63px; gap: .6rem; }
+  .public-bar { min-height: 56px; gap: .6rem; }
   .nav-toggle { display: block; margin-left: auto; }
   .public-nav { display: none; }
   .public-nav[data-open="true"] { display: grid; position: absolute; inset: 100% 0 auto; background: var(--chrome-bg); padding: 1rem 5%; grid-template-columns: 1fr 1fr; border-bottom: 1px solid var(--chrome-line); gap: .25rem 1rem; }
@@ -182,8 +183,7 @@
   .nav-actions { margin-left: auto; }
 }
 @media (max-width: 480px) {
-  .gems-pill, .nav-account span, .theme-switch-label { display: none; }
-  .theme-switch { padding: .2rem; }
+  .gems-pill, .nav-account span { display: none; }
   .academy-brand span { font-size: 1.5rem; }
   .nav-account, .nav-toggle { padding: .55rem .6rem; }
   .footer-columns { grid-template-columns: minmax(0,1fr) minmax(0,1fr); }

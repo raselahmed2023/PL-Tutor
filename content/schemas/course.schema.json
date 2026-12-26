@@ -41,7 +41,7 @@
         "title": { "type": "string", "minLength": 1 },
         "summary": { "type": "string", "minLength": 1 },
         "language": { "type": "string", "minLength": 1 },
-        "totalHours": { "type": "integer", "minimum": 1 },
+        "totalHours": { "type": "integer", "minimum": 1, "description": "Total length of the course videos in videos.json, rounded to a whole hour." },
         "isPublished": { "type": "boolean" },
         "hasDualTrack": { "type": "boolean" },
         "maxPlaybackSpeed": { "enum": [2, 2.5] },

@@ -1,23 +1,26 @@
 import { and, asc, desc, eq, sql } from "drizzle-orm";
 import { PAGE_SIZE } from "@/lib/pagination";
 import { nanoid } from "nanoid";
-import { blogComments, blogPosts, db, user } from "@/db";
+import { blogComments, blogLikes, blogPosts, db, user } from "@/db";
 import { isBlogCategory, type BlogCategory } from "@/lib/blog";
 
-const summary = {
+const summary = (viewerId = "") => ({
   slug: blogPosts.slug, title: blogPosts.title, excerpt: blogPosts.excerpt,
   category: blogPosts.category, tags: blogPosts.tags, author: user.name, created_at: blogPosts.createdAt,
-};
+  like_count: db.$count(blogLikes, eq(blogLikes.postId, blogPosts.id)),
+  comment_count: db.$count(blogComments, eq(blogComments.postId, blogPosts.id)),
+  liked: sql<boolean>`exists (select 1 from ${blogLikes} where ${blogLikes.postId} = ${blogPosts.id} and ${blogLikes.userId} = ${viewerId})`,
+});
 
-export async function listBlogPosts(category: BlogCategory, page = 1) {
-  const posts = await db.select(summary).from(blogPosts).innerJoin(user, eq(blogPosts.authorId, user.id))
+export async function listBlogPosts(category: BlogCategory, page = 1, viewerId?: string) {
+  const posts = await db.select(summary(viewerId)).from(blogPosts).innerJoin(user, eq(blogPosts.authorId, user.id))
     .where(eq(blogPosts.category, category)).orderBy(desc(blogPosts.createdAt), desc(blogPosts.id))
     .limit(PAGE_SIZE + 1).offset((page - 1) * PAGE_SIZE);
   return { posts: posts.slice(0, PAGE_SIZE), page, has_more: posts.length > PAGE_SIZE };
 }
 
 export async function getBlogPost(slug: string, viewerId?: string) {
-  const [post] = await db.select({ ...summary, id: blogPosts.id, content_md: blogPosts.contentMd,
+  const [post] = await db.select({ ...summary(viewerId), id: blogPosts.id, content_md: blogPosts.contentMd,
     isAuthor: sql<boolean>`${blogPosts.authorId} = ${viewerId ?? ""}`, updated_at: blogPosts.updatedAt })
     .from(blogPosts).innerJoin(user, eq(blogPosts.authorId, user.id)).where(eq(blogPosts.slug, slug));
   if (!post) return null;
@@ -79,6 +82,17 @@ export function commentOnPost(slug: string, userId: string, body: string) {
     const [comment] = await tx.insert(blogComments).values({ postId: post.id, userId, body })
       .returning({ id: blogComments.id, body: blogComments.body, created_at: blogComments.createdAt });
     return comment;
+  });
+}
+
+export function setBlogLike(slug: string, userId: string, liked: boolean) {
+  return db.transaction(async (tx) => {
+    const [post] = await tx.select({ id: blogPosts.id }).from(blogPosts)
+      .where(eq(blogPosts.slug, slug)).for("key share");
+    if (!post) return null;
+    if (liked) await tx.insert(blogLikes).values({ postId: post.id, userId }).onConflictDoNothing();
+    else await tx.delete(blogLikes).where(and(eq(blogLikes.postId, post.id), eq(blogLikes.userId, userId)));
+    return { liked, like_count: await tx.$count(blogLikes, eq(blogLikes.postId, post.id)) };
   });
 }
 

@@ -53,7 +53,7 @@ export default async function RoadmapPage({ params }: PageProps<"/roadmap/[slug]
           <li>{course.category}</li>
           <li>{course.language}</li>
           <li>
-            {course.total_hours} {course.total_hours === 1 ? "hour" : "hours"}
+            {course.total_hours} {course.total_hours === 1 ? "hour" : "hours"} of video
           </li>
         </ul>
         <div className="mt-5 flex flex-wrap items-center gap-3">

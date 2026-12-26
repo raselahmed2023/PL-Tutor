@@ -33,7 +33,7 @@ export default async function CourseDetailPage({ params }: PageProps<"/courses/[
         <ul className={styles.facts} aria-label="Course details">
           <li>{course.category}</li>
           <li>{course.language}</li>
-          <li>{course.total_hours} {course.total_hours === 1 ? "hour" : "hours"}</li>
+          <li>{course.total_hours} {course.total_hours === 1 ? "hour" : "hours"} of video</li>
         </ul>
         <div className="mt-5 flex flex-wrap items-center gap-3">
           <EnrollButton slug={course.slug} slotsFull={Boolean(full)} />

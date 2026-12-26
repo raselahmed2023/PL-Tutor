@@ -21,6 +21,7 @@ import {
 import { visibleStreak } from "./drip-engine";
 import { selectNoticeRecipients, type NoticeTargetScope } from "@/lib/notice-targets";
 import { courseQuality } from "./course-quality";
+import { courseVideoHours } from "@/lib/course-hours";
 import { youtubeId } from "@/lib/studio";
 import { verifyVideo } from "./youtube-sourcer";
 import { assertCatalogVideoUsage, StudioError } from "./course-studio";
@@ -303,7 +304,10 @@ export async function publishCourse(courseId: string, body: Record<string, unkno
     if (!course) return false;
     const final = await courseQuality(courseId, tx);
     if (final.revision !== revision || (publish && final.issues.length)) return false;
-    await tx.update(courses).set({ isPublished: publish }).where(eq(courses.id, courseId));
+    await tx.update(courses).set({
+      isPublished: publish,
+      ...(publish && { totalHours: courseVideoHours(final.lessons.flatMap(lesson => lesson.videos.map(video => video.duration))) }),
+    }).where(eq(courses.id, courseId));
     return true;
   });
   if (!saved) return { status: "conflict", message: "The course changed since your review. Reload Course Studio." };

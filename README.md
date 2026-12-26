@@ -65,38 +65,38 @@ All **20 courses** (`665` guided classes, `1,330` curated reading links, `>= 20`
 
 ### Engineering, AI & Security (11 Courses)
 
-| Code | Course Title | Classes | Hours | Language | Bundle |
+| Code | Course Title | Classes | Video hours | Language | Bundle |
 | --- | --- | :---: | :---: | --- | --- |
-| `PL-DEMO-101` | Relational Data for a Lending Library | 2 | 5h | English | [`content/courses/pl-demo-101`](content/courses/pl-demo-101) |
-| `PL-CSF-101` | CS Foundation Track: C, C++, Data Structures & Algorithms | 18 | 72h | English | [`content/courses/cs-foundation-c-cpp-dsa`](content/courses/cs-foundation-c-cpp-dsa) |
-| `PL-DSA-101` | Data Structures & Algorithms Mastery | 8 | 36h | English | [`content/courses/data-structures-algorithms-mastery`](content/courses/data-structures-algorithms-mastery) |
-| `PL-LC-201` | LeetCode Coding Interview Mastery | 13 | 64h | English | [`content/courses/leetcode-interview-mastery`](content/courses/leetcode-interview-mastery) |
-| `PL-FDE-201` | Forward Deployed & AI-Native Engineering | 33 | 88h | English | [`content/courses/forward-deployed-engineering`](content/courses/forward-deployed-engineering) |
-| `PL-FSAI-201` | Next-Level Full-Stack & AI Engineering | 12 | 60h | English | [`content/courses/next-level-full-stack-ai-engineering`](content/courses/next-level-full-stack-ai-engineering) |
-| `PL-N8N-201` | AI Agent & Automation Engineering Bootcamp with n8n | 24 | 48h | English | [`content/courses/ai-agent-automation-n8n`](content/courses/ai-agent-automation-n8n) |
-| `PL-AIML-301` | AI & Machine Learning Engineering | 9 | 56h | English | [`content/courses/ai-machine-learning-engineering`](content/courses/ai-machine-learning-engineering) |
-| `PL-AISD-402` | AI System Design Mastery | 42 | 84h | English | [`content/courses/ai-system-design`](content/courses/ai-system-design) |
-| `PL-AIE-401` | Complete AI Engineering Course | 76 | 152h | English | [`content/courses/complete-ai-engineering-course`](content/courses/complete-ai-engineering-course) |
-| `PL-CYB-201` | Cyber Security and Ethical Hacking | 52 | 104h | English | [`content/courses/cyber-security-ethical-hacking`](content/courses/cyber-security-ethical-hacking) |
+| `PL-DEMO-101` | Relational Data for a Lending Library | 2 | 3h | English | [`content/courses/pl-demo-101`](content/courses/pl-demo-101) |
+| `PL-CSF-101` | CS Foundation Track: C, C++, Data Structures & Algorithms | 18 | 43h | English | [`content/courses/cs-foundation-c-cpp-dsa`](content/courses/cs-foundation-c-cpp-dsa) |
+| `PL-DSA-101` | Data Structures & Algorithms Mastery | 8 | 19h | English | [`content/courses/data-structures-algorithms-mastery`](content/courses/data-structures-algorithms-mastery) |
+| `PL-LC-201` | LeetCode Coding Interview Mastery | 13 | 36h | English | [`content/courses/leetcode-interview-mastery`](content/courses/leetcode-interview-mastery) |
+| `PL-FDE-201` | Forward Deployed & AI-Native Engineering | 33 | 97h | English | [`content/courses/forward-deployed-engineering`](content/courses/forward-deployed-engineering) |
+| `PL-FSAI-201` | Next-Level Full-Stack & AI Engineering | 12 | 29h | English | [`content/courses/next-level-full-stack-ai-engineering`](content/courses/next-level-full-stack-ai-engineering) |
+| `PL-N8N-201` | AI Agent & Automation Engineering Bootcamp with n8n | 24 | 56h | English | [`content/courses/ai-agent-automation-n8n`](content/courses/ai-agent-automation-n8n) |
+| `PL-AIML-301` | AI & Machine Learning Engineering | 9 | 34h | English | [`content/courses/ai-machine-learning-engineering`](content/courses/ai-machine-learning-engineering) |
+| `PL-AISD-402` | AI System Design Mastery | 42 | 95h | English | [`content/courses/ai-system-design`](content/courses/ai-system-design) |
+| `PL-AIE-401` | Complete AI Engineering Course | 76 | 209h | English | [`content/courses/complete-ai-engineering-course`](content/courses/complete-ai-engineering-course) |
+| `PL-CYB-201` | Cyber Security and Ethical Hacking | 52 | 133h | English | [`content/courses/cyber-security-ethical-hacking`](content/courses/cyber-security-ethical-hacking) |
 
 ### Data, Product & Business (4 Courses)
 
-| Code | Course Title | Classes | Hours | Language | Bundle |
+| Code | Course Title | Classes | Video hours | Language | Bundle |
 | --- | --- | :---: | :---: | --- | --- |
-| `PL-DA-101` | Full Stack Data Analytics Bootcamp | 9 | 48h | English | [`content/courses/full-stack-data-analytics-bootcamp`](content/courses/full-stack-data-analytics-bootcamp) |
-| `PL-BI-201` | Business Intelligence (BI) Analyst | 8 | 36h | English | [`content/courses/bi-analyst-bootcamp`](content/courses/bi-analyst-bootcamp) |
-| `PL-FIN-101` | Financial Modelling | 12 | 24h | English | [`content/courses/financial-modelling`](content/courses/financial-modelling) |
-| `PL-PDM-201` | Product Design & Management Mastery | 13 | 48h | English | [`content/courses/product-design-management-mastery`](content/courses/product-design-management-mastery) |
+| `PL-DA-101` | Full Stack Data Analytics Bootcamp | 9 | 28h | English | [`content/courses/full-stack-data-analytics-bootcamp`](content/courses/full-stack-data-analytics-bootcamp) |
+| `PL-BI-201` | Business Intelligence (BI) Analyst | 8 | 26h | English | [`content/courses/bi-analyst-bootcamp`](content/courses/bi-analyst-bootcamp) |
+| `PL-FIN-101` | Financial Modelling | 12 | 34h | English | [`content/courses/financial-modelling`](content/courses/financial-modelling) |
+| `PL-PDM-201` | Product Design & Management Mastery | 13 | 27h | English | [`content/courses/product-design-management-mastery`](content/courses/product-design-management-mastery) |
 
 ### Languages & Visual Arts (5 Courses)
 
-| Code | Course Title | Classes | Hours | Language | Bundle |
+| Code | Course Title | Classes | Video hours | Language | Bundle |
 | --- | --- | :---: | :---: | --- | --- |
-| `PL-ENG-101` | 60-Day Natural Spoken English & All-Round Fluency Bootcamp | 60 | 45h | English | [`content/courses/60-day-natural-english-fluency`](content/courses/60-day-natural-english-fluency) |
-| `PL-ARA-101` | ৩ মাসে আরবি ভাষা শিক্ষা — বাংলা থেকে সাবলীল কথোপকথন (Primary to Mid-Level B1+) | 90 | 68h | Bangla | [`content/courses/3-month-arabic-fluency-bangla`](content/courses/3-month-arabic-fluency-bangla) |
-| `PL-CHN-101` | ৩ মাসে চাইনিজ (মান্দারিন) ভাষা শিক্ষা — বাংলা মাধ্যম (Primary to HSK 3–4 / B1+) | 90 | 68h | Bangla | [`content/courses/3-month-mandarin-chinese-bangla`](content/courses/3-month-mandarin-chinese-bangla) |
-| `PL-TUR-101` | ৩ মাসে তুর্কি (Turkish) ভাষা শিক্ষা — বাংলা মাধ্যম (Primary to Mid-Level B1+) | 90 | 68h | Bangla | [`content/courses/3-month-turkish-fluency-bangla`](content/courses/3-month-turkish-fluency-bangla) |
-| `PL-ART-102` | Visual Composition & Architectural Design | 4 | 32h | English | [`content/courses/visual-composition-architectural-design`](content/courses/visual-composition-architectural-design) |
+| `PL-ENG-101` | 60-Day Natural Spoken English & All-Round Fluency Bootcamp | 60 | 94h | English | [`content/courses/60-day-natural-english-fluency`](content/courses/60-day-natural-english-fluency) |
+| `PL-ARA-101` | ৩ মাসে আরবি ভাষা শিক্ষা — বাংলা থেকে সাবলীল কথোপকথন (Primary to Mid-Level B1+) | 90 | 113h | Bangla | [`content/courses/3-month-arabic-fluency-bangla`](content/courses/3-month-arabic-fluency-bangla) |
+| `PL-CHN-101` | ৩ মাসে চাইনিজ (মান্দারিন) ভাষা শিক্ষা — বাংলা মাধ্যম (Primary to HSK 3–4 / B1+) | 90 | 85h | Bangla | [`content/courses/3-month-mandarin-chinese-bangla`](content/courses/3-month-mandarin-chinese-bangla) |
+| `PL-TUR-101` | ৩ মাসে তুর্কি (Turkish) ভাষা শিক্ষা — বাংলা মাধ্যম (Primary to Mid-Level B1+) | 90 | 96h | Bangla | [`content/courses/3-month-turkish-fluency-bangla`](content/courses/3-month-turkish-fluency-bangla) |
+| `PL-ART-102` | Visual Composition & Architectural Design | 4 | 12h | English | [`content/courses/visual-composition-architectural-design`](content/courses/visual-composition-architectural-design) |
 
 </details>
 

@@ -2,6 +2,7 @@ import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { z } from "zod";
 import { ALLOWED_PLUGINS, MISSION_TRACKS } from "./admin";
+import { courseVideoHours } from "./course-hours";
 import { validQuiz, validRubric, type EditorialQuestion } from "./assessment-quality";
 import { isValidReadingUrl } from "./reading-resources";
 
@@ -464,6 +465,15 @@ export function validateAllCourseBundles(coursesRoot = getCoursesContentRoot()):
           message: `Missing quiz entry for itemKey "${qKey}"`,
         });
       }
+    }
+
+    const hours = courseVideoHours(videos.items.flatMap((entry) => entry.videos.map((video) => video.durationSeconds)));
+    if (course.totalHours !== hours) {
+      issues.push({
+        course: dirName,
+        file: "course.json",
+        message: `totalHours is ${course.totalHours} but the videos add up to ${hours}. Set totalHours to ${hours}`,
+      });
     }
 
     bundles.push({ dirName, course, videos, readings, quizzes });

@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import Markdown from "react-markdown";
-import { ArticleActions, CommentComposer, PostComposer, RemoveComment } from "@/components/blog/BlogForms";
+import { ArticleActions, CommentComposer, PostComposer, Reactions, RemoveComment } from "@/components/blog/BlogForms";
 import { loginLink } from "@/lib/return-to";
 import styles from "@/components/blog/editorial.module.css";
 import { articleDate, blogFeeds } from "@/lib/blog";
@@ -31,12 +31,14 @@ export default async function Page({ params }: PageProps<"/blog/[slug]">) {
           a: ({ href, children }) => href && /^https?:\/\//i.test(href) ?
             <a href={href} rel="noopener noreferrer nofollow ugc">{children}</a> : <span>{children}</span>,
         }}>{post.content_md}</Markdown></div>
+        <Reactions post={post} signedIn={!!session} />
         {post.isAuthor && <PostComposer key={post.updated_at.toISOString()} category={post.category}
           post={{ slug: post.slug, title: post.title, content_md: post.content_md, tags: post.tags }} />}
         <ArticleActions slug={post.slug} category={post.category} canDelete={session?.user.role === "admin"} />
       </article>
       <section className={styles.comments} aria-labelledby="comments">
         <h2 id="comments">Comments ({post.comments.length})</h2>
+        {!post.comments.length && <p className={styles.meta}>No comments yet. Start the discussion.</p>}
         <ol>
           {post.comments.map((comment) => (
             <li key={comment.id}>

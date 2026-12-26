@@ -64,9 +64,18 @@
 .meta .regionBadgeIntl { background: var(--amber-tint); color: var(--amber-ink); }
 .status, .empty { padding: 2rem 1.25rem; background: var(--surface); border-left: 2px solid var(--accent); margin-top: 1.75rem; }
 .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr)); gap: 1rem; }
-.card { display: flex; flex-direction: column; padding: 1.6rem; background: var(--surface); border: 1px solid var(--border); border-radius: .6rem; }
+.card { position: relative; display: flex; flex-direction: column; padding: 1.6rem; background: var(--surface); border: 1px solid var(--border); border-radius: .6rem; }
 .card:hover { border-color: var(--accent); }
-.byline { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; margin-top: auto; padding-top: 1.75rem; color: var(--text-muted); font-size: .85rem; }
+/* The title link covers the card; the reaction buttons sit above it. */
+.cardLink::after { content: ""; position: absolute; inset: 0; border-radius: inherit; }
+.reactions { position: relative; display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; }
+.article .reactions { margin: 1.75rem 0; }
+.reaction { display: inline-flex; align-items: center; gap: .4rem; min-height: 2.25rem; padding: .3rem .7rem; border: 1px solid var(--border); border-radius: 999px; background: var(--surface-2); color: var(--text); font-size: .85rem; font-weight: 550; font-variant-numeric: tabular-nums; cursor: pointer; }
+.reaction:hover { border-color: var(--accent); }
+.reaction[aria-pressed="true"] { border-color: #e11d48; color: #f43f5e; }
+.reaction:disabled { cursor: progress; }
+.reactions [role="alert"] { margin: 0; color: var(--amber); font-size: .8rem; }
+.byline { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 1rem; margin-top: auto; padding-top: 1.75rem; color: var(--text-muted); font-size: .85rem; }
 .composer { margin: 0 0 2rem; }
 .composer summary { list-style: none; }
 .composer summary::-webkit-details-marker { display: none; }

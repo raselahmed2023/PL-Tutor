@@ -3,6 +3,7 @@ import { join } from "node:path";
 import { pathToFileURL } from "node:url";
 import { Client } from "pg";
 import { getCoursesContentRoot, validateAllCourseBundles } from "../src/lib/course-content";
+import { courseVideoHours } from "../src/lib/course-hours";
 import { sanitizeReadingResources } from "../src/lib/reading-resources";
 
 interface ExportOptions {
@@ -221,6 +222,11 @@ async function runExport(args: string[]) {
         coursesUpdated++;
         if (!options.dryRun) {
           writeFileSync(videosPath, JSON.stringify(videosJson, null, 2) + "\n", "utf8");
+          const coursePath = join(dir, "course.json");
+          const courseJson = JSON.parse(readFileSync(coursePath, "utf8")) as { totalHours: number };
+          courseJson.totalHours = courseVideoHours(videosJson.items.flatMap((entry) =>
+            (entry.videos as { durationSeconds: number }[]).map((video) => video.durationSeconds)));
+          writeFileSync(coursePath, JSON.stringify(courseJson, null, 2) + "\n", "utf8");
           writeFileSync(readingsPath, JSON.stringify(readingsJson, null, 2) + "\n", "utf8");
         }
       }

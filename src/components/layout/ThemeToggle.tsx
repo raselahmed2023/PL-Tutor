@@ -33,7 +33,7 @@ function applyTheme(next: Theme) {
   window.dispatchEvent(new Event(THEME_EVENT));
 }
 
-/** Tactile Black & White desk-lamp switch toggling Light On (paper) and Light Off (obsidian). */
+/** Tactile Black & White desk-lamp switch between the light (paper) and dark (obsidian) themes. */
 export function ThemeToggle() {
   const theme = useSyncExternalStore(subscribeTheme, readThemeSnapshot, () => "dark");
   const isLight = theme === "light";
@@ -44,8 +44,8 @@ export function ThemeToggle() {
       className="theme-switch"
       data-theme-state={theme}
       aria-pressed={isLight}
-      aria-label={isLight ? "Light On — Switch to Dark Mode (Light Off)" : "Light Off — Switch to Light Mode (Light On)"}
-      title={isLight ? "Light On · Click to turn lamp off" : "Light Off · Click to turn lamp on"}
+      aria-label="Light mode"
+      title={isLight ? "Switch to dark mode" : "Switch to light mode"}
       onClick={() => applyTheme(isLight ? "dark" : "light")}
       suppressHydrationWarning
     >
@@ -62,9 +62,6 @@ export function ThemeToggle() {
             </svg>
           )}
         </span>
-      </span>
-      <span className="theme-switch-label" suppressHydrationWarning>
-        {isLight ? "Light On" : "Light Off"}
       </span>
     </button>
   );

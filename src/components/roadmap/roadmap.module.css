@@ -845,8 +845,8 @@
 /* ---------- Sticky Desktop / Slide-Over Mobile Stage Inspector ---------- */
 .inspector {
   position: sticky;
-  top: 5.25rem;
-  max-height: calc(100vh - 6rem);
+  top: 4.25rem;
+  max-height: calc(100vh - 5rem);
   overflow-y: auto;
   min-width: 0;
   border: 1px solid #2b3831;

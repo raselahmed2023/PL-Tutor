@@ -2,7 +2,7 @@ import { sql } from "drizzle-orm";
 import { apiRateLimits as counters, db } from "@/db";
 import { apiError } from "./api-skeleton";
 
-const limits = { chat: 15, voice: 4, post: 5, comment: 12, request: 5, leetcode: 10 } as const;
+const limits = { chat: 15, voice: 4, post: 5, comment: 12, like: 30, request: 5, leetcode: 10 } as const;
 
 // One reusable row per learner and operation. PostgreSQL serializes competing upserts.
 export async function checkLimit(userId: string, operation: keyof typeof limits) {
