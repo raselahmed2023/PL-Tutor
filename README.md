@@ -16,11 +16,13 @@
 [![PRs Welcome](https://img.shields.io/badge/PRs-Welcome-10B981?style=flat-square)](CONTRIBUTING.md)
 
 <p>
+  <a href="https://pl-tutor.vercel.app"><strong>Live Site</strong></a> ·
   <a href="#why-pl-academy">Why PL Academy</a> ·
   <a href="#features">Features</a> ·
   <a href="#course-catalog">Course Catalog</a> ·
   <a href="#architecture">Architecture</a> ·
   <a href="#quick-start">Quick Start</a> ·
+  <a href="#deployment">Deployment</a> ·
   <a href="#contribute">Contribute</a> ·
   <a href="#license">License</a>
 </p>
@@ -43,22 +45,29 @@ Self-study fails when platforms reward endless browsing instead of steady finish
 
 | Area | What PL Academy Ships |
 | --- | --- |
+| **Course Cards & Catalog** | The homepage shows nine courses as cards: three per line on a desktop, two on a tablet and one on a phone. `/courses` lists every course with category filters and search. The hours on each card are the real length of its videos. |
 | **Animated Minimalist Roadmaps** | Full-width centered `roadmap.sh`-style vertical curriculum spine at `/roadmap/[slug]` with GPU-accelerated SVG connectors, Dual-Track branching, header `EnrollButton`, and a direct GitHub contribution bar. |
-| **3-Course Focus Cap & 9:00 PM Drip** | Learners hold at most **3 active enrollments** (`Bonus Electives` excluded; soft-cancel disabled) so finishing a course opens the next slot. Classes unlock nightly at `9:00 PM` local time, with a **20-Gem Vault** to recover missed days or unlock sessions early. |
-| **Distraction-Free Classroom** | Inline workspace at `/courses/[slug]` using `controls=0&rel=0&modestbranding=1` YouTube embeds, a custom React player bar, Obsidian pause/end resume overlays masking `"More videos"` shelves, **Balanced Depth** lectures (`6m–5h` with `15–75m` sweet-spot boost), and **1–2** beginner-friendly reading guides per class. |
-| **Anti-Cheat Inline Assessments** | Interleaved homework assignments, **90%-gated** module quizzes (`20+` MCQs, `20`-min timer, server-stripped `correctIndex`), and `GlobalIntegrityGuard` focus-blur/copy deterrence with a smart `data-allow-copy="true"` allowlist for notes, readings, code sandboxes, and submission boxes. |
+| **3-Course Focus Cap & 9:00 PM Drip** | Learners hold at most **3 active enrollments** (`Bonus Electives` excluded; soft-cancel disabled) so finishing a course opens the next slot. A course that an admin opened for a learner doesn't use a slot. Classes unlock nightly at `9:00 PM` local time, with a **20-Gem Vault** to recover missed days or unlock sessions early. |
+| **Distraction-Free Classroom** | Inline workspace at `/courses/[slug]` using `controls=0&rel=0&modestbranding=1` YouTube embeds, a custom React player bar, Obsidian pause/end resume overlays masking `"More videos"` shelves, up to **8 video parts per class** (`7.1`, `7.2`, …) matched to the points of its outline, and **1–2** beginner-friendly reading guides per class. |
+| **Anti-Cheat Inline Assessments** | Interleaved homework that an admin reviews, **90%-gated** module quizzes (`20` different MCQs, `20`-min timer, server-stripped `correctIndex`), and `GlobalIntegrityGuard` focus-blur/copy deterrence with a smart `data-allow-copy="true"` allowlist for notes, readings, code sandboxes, and submission boxes. |
 | **Professor Tou (Live AI & Voice)** | On-demand floating mentor (`text` + **Gemini Multimodal Live** voice mock interviews) built on Vercel AI SDK across Gemini, OpenAI, and Anthropic with strictly client-side **BYOK** request headers. |
 | **Verifiable Credentials (`/verify`)** | On-the-fly borderless cotton-paper (`#FAF9F6`) PDF certificates (`@react-pdf/renderer`), Islamic girih watermark, corner QR code, SHA-256 verification hash, **Open Badges 3.0** assertions, and public lookup at `/verify/[trackingNo]`. |
-| **Light On / Light Off Theme Switch** | Tactile black-and-white desk-lamp toggle in `PublicNavbar` persisting `pl-theme` (`dark` obsidian default or `light` paper mode) via zero-flash pre-hydration script in `src/app/layout.tsx`. |
-| **Analytics, News Wire & Unified Blog** | `/analytics` attendance heatmap + Gem ledger, `/news` daily RSS briefing (`Business`, `Art`, `Tech`, `Science`), and a single `/blog` feed with isolated **Student** and **Admin** tabs (`?tab=student` / `?tab=admin`). |
-| **Admin Control Room (`/admin`)** | Integrated **Course Studio** (curriculum builder, plugin toggles, multilingual video swapper) paired with **Students & Notices** monitoring (per-course progress, Active/Inactive status, and targeted `POST /api/admin/notices` announcements). |
+| **Light & Dark Theme** | Icon-only switch in the slim, see-through `PublicNavbar`. The choice is saved as `pl-theme` (`dark` obsidian by default, or `light` paper) and applied before the first paint by the script in `src/app/layout.tsx`. |
+| **Analytics, News Wire & Unified Blog** | `/analytics` attendance heatmap + Gem ledger, `/news` daily RSS briefing (Bangladesh finance and tech, international, `Business`, `Tech`, `Science`, `Art`), and a single `/blog` feed with isolated **Student** and **Admin** tabs (`?tab=student` / `?tab=admin`). Signed-in readers can **like** and **comment** on every article. |
+| **Admin Control Room (`/admin`)** | **Course Studio** (curriculum builder, plugin toggles, multilingual video swapper, publication checks), assignment review, dead-link queue, blog moderation, student analytics, **Students & Notices** (per-course progress, Active/Inactive status, and targeted announcements), and **Course Access**, which opens every lesson of one course for one person. Admins can open every course themselves. |
 | **Extensible Plugin Registry** | Typed `CoursePluginDefinition` registry in [`src/components/plugins/registry.ts`](src/components/plugins/registry.ts) lazy-loading opt-in per-course tools (`leetcode`, `dsa_visualizer`, `monaco`, `excalidraw`, `fde_roleplay`) via `next/dynamic`. |
 
 ---
 
 ## Course Catalog
 
-All **20 courses** (`665` guided classes, `1,330` curated reading links, `>= 20` MCQs per module quiz) live as version-controlled JSON bundles under [`content/courses/`](content/courses).
+All **20 courses** live as version-controlled JSON bundles under [`content/courses/`](content/courses):
+
+| Courses | Modules | Classes | Videos | Video hours | Reading links | Module quizzes |
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| 20 | 165 | 665 | 3,569 | 1,269 | 1,330 | 165 (20 questions each) |
+
+**Video hours** are the real length of a course's videos, rounded to a whole hour. The two courses with a choice of path (`PL-AIML-301` and `PL-PDM-201`) count the videos of both paths. 163 of the 165 quizzes are drafts. Students can't take them before a review, and 17 of them need corrected answers first. The [project status](docs/implementation_tracker.md) lists what is open.
 
 <details>
 <summary><strong>Browse All 20 Structured Courses (Engineering &amp; AI · Data, Product &amp; Business · Languages &amp; Visual Arts)</strong></summary>
@@ -121,7 +130,7 @@ flowchart LR
   end
 
   subgraph App["Next.js App Router (MIT)"]
-    Public["Public Showcase\n/, /roadmap/[slug], /news, /blog, /verify"]
+    Public["Public Showcase\n/, /courses, /roadmap/[slug], /news, /blog, /verify"]
     Work["Workspace (/courses/[slug])\nDistraction-Free Player + Quizzes + Reading"]
     Plug["Lazy Plugin Registry\n(leetcode, dsa_visualizer, monaco, excalidraw, fde_roleplay)"]
     Admin["Portal & Admin\n/dashboard, /analytics, /admin"]
@@ -141,7 +150,11 @@ flowchart LR
   PG <--> Inngest
 ```
 
-Further design docs live under [`docs/`](docs/): [`pl_academy_prd.md`](docs/pl_academy_prd.md) · [`system_design_document.md`](docs/system_design_document.md) · [`database_design.md`](docs/database_design.md) · [`api_documentation.md`](docs/api_documentation.md) · [`curriculum_engine.md`](docs/curriculum_engine.md).
+Further reading in [`docs/`](docs/):
+
+- **Design:** [product requirements](docs/pl_academy_prd.md) · [system design](docs/system_design_document.md) · [database](docs/database_design.md) · [API](docs/api_documentation.md) · [project structure](docs/project_structure.md) · [curriculum engine](docs/curriculum_engine.md)
+- **Operations:** [environment setup](docs/environment_setup.md) · [database migrations](docs/database_migration_guide.md) · [deployment](docs/deployment_guide.md)
+- **Status:** [what is done and open](docs/implementation_tracker.md) · [test results](docs/testing_report.md)
 
 ---
 
@@ -182,18 +195,27 @@ npm run dev
 | **Jobs & Email** | `RESEND_API_KEY`, `EMAIL_FROM`, `APP_URL`, `INNGEST_EVENT_KEY`, `INNGEST_SIGNING_KEY`, `INNGEST_ENABLE_JOBS` | Welcome emails and background course/dead-link workflows. |
 | **AI & Live Voice** | `GOOGLE_GENERATIVE_AI_API_KEY`, `ANTHROPIC_API_KEY`, `OPENAI_API_KEY`, `GEMINI_MODEL`, `GEMINI_LIVE_MODEL`, `GEMINI_LIVE_API_VERSION`, `ANTHROPIC_MODEL`, `OPENAI_MODEL` | Optional server-side Professor Tou keys (learners can also pass client-only BYOK headers). |
 
-**Verification Gate (matches [`.github/workflows/ci.yml`](.github/workflows/ci.yml)):**
+**Verification Gate (the same five checks run in [`.github/workflows/ci.yml`](.github/workflows/ci.yml)):**
 
 ```powershell
 npm run validate:content
 npm run typecheck
 npm run lint
 npm test
-npm run test:migrations
 npm run build
 ```
 
+Also run `npm run test:migrations` when you change the database schema. The [testing report](docs/testing_report.md) lists the browser checks.
+
 </details>
+
+---
+
+## Deployment
+
+The site runs on **Vercel** with a **Neon PostgreSQL** database at [pl-tutor.vercel.app](https://pl-tutor.vercel.app). Every push to `main` builds and publishes a new version.
+
+Run new database migrations on the live database **before** you push code that needs them, because the build does not run migrations. The [deployment guide](docs/deployment_guide.md) has the full steps, and [environment setup](docs/environment_setup.md) lists the settings and sign-in callback addresses.
 
 ---
 
@@ -203,8 +225,8 @@ PL Academy embraces a `roadmap.sh`-style open curriculum workflow — you don't 
 
 | Pathway | How to Contribute | Links |
 | --- | --- | --- |
-| **Suggest a Better Video or Reading** | Upgrade any class in `content/courses/<slug>/videos.json` or `readings.json` under our **Balanced Depth** (`6m–5h`, `15–75m` sweet spot) & **Topic-Discussion-First** policy (`1–2` beginner-friendly reading links max). | [`suggest-video.md`](.github/ISSUE_TEMPLATE/suggest-video.md) · [`broken-link.md`](.github/ISSUE_TEMPLATE/broken-link.md) |
-| **Add or Refine a Course** | Add a folder under `content/courses/<new-slug>/` matching [`content/schemas/course.schema.json`](content/schemas/course.schema.json) (`>= 20` MCQs per module quiz, interleaved `class -> assignment` pairs) and run `npm run validate:content`. | [`new-course.md`](.github/ISSUE_TEMPLATE/new-course.md) · [`CONTRIBUTING.md`](CONTRIBUTING.md) |
+| **Suggest a Better Video or Reading** | Upgrade any class in `content/courses/<slug>/videos.json` or `readings.json`. A class holds up to `8` videos of `6m–5h` that together cover its outline, and at most `2` beginner-friendly reading links. Set `totalHours` to the new video total; `npm run validate:content` tells you the right number. | [`suggest-video.md`](.github/ISSUE_TEMPLATE/suggest-video.md) · [`broken-link.md`](.github/ISSUE_TEMPLATE/broken-link.md) |
+| **Add or Refine a Course** | Add a folder under `content/courses/<new-slug>/` matching [`content/schemas/course.schema.json`](content/schemas/course.schema.json) (exactly `20` different MCQs per module quiz, interleaved `class -> assignment` pairs) and run `npm run validate:content`. | [`new-course.md`](.github/ISSUE_TEMPLATE/new-course.md) · [`CONTRIBUTING.md`](CONTRIBUTING.md) |
 | **Build an Opt-In Workspace Plugin** | Implement `CoursePluginProps`, wrap inputs in `data-allow-copy="true"`, and lazy-register in `COURSE_PLUGIN_REGISTRY` without touching `LearningWorkspace.tsx`. | [`src/components/plugins/registry.ts`](src/components/plugins/registry.ts) · [`CONTRIBUTING.md`](CONTRIBUTING.md) |
 | **Report Bugs or Vulnerabilities** | File UI/backend issues with reproduction steps, or privately report security findings via GitHub Security Advisories. | [`bug-report.md`](.github/ISSUE_TEMPLATE/bug-report.md) · [`SECURITY.md`](SECURITY.md) |
 

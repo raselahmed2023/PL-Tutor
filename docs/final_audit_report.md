@@ -1,5 +1,7 @@
 # PL Academy release audit
 
+> **Older report.** It describes the project on 17 December 2026, before the videos were added and before the first deployment. The current state is in the [project status](implementation_tracker.md).
+
 17 December 2026 · existing main branch · PR #3 included
 
 **Hold the production rollout.** The application builds locally and its main learner journey works on isolated data. The published catalog still contains legacy content. No changes were made to the configured database, and no production deployment was requested or performed.

@@ -1,5 +1,42 @@
 # Quiz quality review
 
+## Status on December 26, 2026
+
+The course files now hold **165 quizzes, one for each module**. Every quiz has 20 different questions. Two are approved (both in the demo course) and **163 are drafts that wait for a reviewer**. **17 of these drafts have wrong answer keys** and must be corrected first.
+
+The live site still uses the older question banks described below. It doesn't open a quiz with repeated or unreviewed questions. So today only the demo course has a quiz that opens. In the other courses, learners see a notice that the checkpoint needs editorial review, and the next module stays locked. To solve this:
+
+1. The 17 drafts below are corrected.
+2. A subject reviewer solves each quiz without the answer key and checks the other choices and the explanations.
+3. The reviewer removes the draft mark from the approved questions.
+4. The approved quizzes are copied to the live database, with a backup first.
+
+### Drafts with wrong answer keys
+
+A check on December 26 found the same fault in every quiz of three courses:
+
+|Course|Quizzes with the fault|
+|---|---:|
+|PL-BI-201|4|
+|PL-LC-201|6|
+|PL-PDM-201|7|
+
+In these quizzes, most of the questions 10–18 and question 20 have a wrong or meaningless answer, so nobody can reach 90%. Questions 1–9 and 19 are fine. The structural checks can't notice this, because every question has a valid form.
+
+The cause is the order of the entries in `src/db/expansion-checkpoints.json`. `reviewBank` in `src/db/review-bank.ts` expects this order:
+
+|Field|Expected content|
+|---|---|
+|`cases` 1–5|One situation for each of the cards 1–5, in the same order|
+|`cases` 6–10|One complete problem: question, right answer, two wrong answers, reason|
+|`prior` 1–4|One situation for each of the cards 6–9, in the same order|
+
+The file holds ten situations in a free order in `cases` and general statements in `prior`. Correct the file, then build the `quizzes.json` of these three courses again.
+
+The other 146 drafts come from files with the right order. One situation question from each of them was read, and every answer was right. That sample doesn't replace a review.
+
+The rest of this page is the review from December 15–17, 2026.
+
 ## Findings from the December 15, 2026 catalog
 
 The read-only snapshot contained 147 modules and 124 stored checkpoints. In 123 banks a single prompt was repeated 20 times. The remaining bank belonged to the SQL demo. It did not repeat one prompt, but its legacy questions need editorial metadata and explanations.

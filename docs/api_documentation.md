@@ -1,53 +1,60 @@
-# REST API Documentation: PL Academy (v6.1 — Locked)
+# REST API Documentation: PL Academy
+
+Updated 26 December 2026. This page describes the routes on `main`.
 
 ## 1. Conventions & Security
 
-* **Runtime:** Next.js App Router Route Handlers (`/api/...`).
-* **Authentication:** Better Auth session cookie (Database Session + Signed JWT Cookie Cache) supporting **Google (Gmail), GitHub, and Facebook** OAuth via the unified `/login` page.
-* **Authorization:** All `/api/admin/*` routes strictly enforce `session.user.role === 'admin'`.
-* **BYOK Headers (Client-Only):** Optional user-provided AI keys are transmitted per-request via `X-User-AI-Provider` and `X-User-AI-Key` headers and are never persisted on the server.
-* **Standard Error Shape:**
+* **Runtime:** Next.js App Router Route Handlers under `src/app/api/`.
+* **Authentication:** Better Auth session cookie (database session plus a signed JWT cookie cache of 5 minutes) with **Google (Gmail), GitHub, and Facebook** OAuth through the single `/login` page. API routes read the session from the database, not from the cookie cache.
+* **Authorization:** Every `/api/admin/*` route requires `session.user.role === 'admin'` (`401` when signed out, `403` for other roles).
+* **Origin check:** Blog writes, course requests and Professor Tou reject calls that come from another website (`403 FORBIDDEN`). Blog writes and course requests accept only `application/json` (`415`).
+* **BYOK headers:** A learner can send their own AI key per request with `X-User-AI-Provider` and `X-User-AI-Key`. The server never stores it.
+* **Limits per learner and minute:** 15 chat messages, 4 voice sessions, 5 articles or edits, 12 comments, 30 likes, 5 course requests and 10 LeetCode checks. Above that the route answers `429 RATE_LIMITED` with `Retry-After: 60`.
+* **Standard error shape:**
   ```json
   {
     "error": {
       "code": "ENROLLMENT_LIMIT_REACHED",
-      "message": "You have reached the maximum of 3 active courses."
+      "message": "You already have 3 active courses. Complete or finish one course before enrolling in another."
     }
   }
   ```
+  Common codes are `UNAUTHORIZED` (401), `FORBIDDEN` (403), `LOCKED` (403, the lesson isn't open yet) and `HOMEWORK_REQUIRED` (403, earlier homework isn't approved yet). A `503` means the database or a provider can't be reached.
 
 ---
 
 ## 2. Auth, Welcome Email & Learner Profile
 
-* `GET / POST /api/auth/[...all]` — Public. Better Auth handler for **Google, GitHub, and Facebook** OAuth sign-in. First-time logins automatically provision the `user` row, generate a unique `student_code` (e.g., `PLA-2026-0412`), and dispatch the automated Welcome Email via Resend.
-* `PATCH /api/me/timezone` — Authenticated. Body: `{ "timezone": "Asia/Dhaka" }`. Syncs the learner's browser IANA timezone for 9:00 PM local drip calculation.
+* `GET / POST /api/auth/[...all]`: Public. Better Auth handler for the three OAuth providers. The first login creates the `user` row with a unique `student_code` (e.g. `PLA-2026-0412`). Each login sends the Welcome Email through Resend if it hasn't been delivered yet.
+* `GET /api/me/profile`: Authenticated. Returns `student_code`, `gems_balance`, `current_streak`, `longest_streak`, `role`, `name` and `email`.
+* `PATCH /api/me/timezone`: Authenticated. Body: `{ "timezone": "Asia/Dhaka" }`. Saves the browser's IANA timezone for the 9:00 PM local schedule. Returns `204`.
 
 ---
 
 ## 3. Public Catalog, Visual Roadmaps & Daily News (No Login Required)
 
-* `GET /api/courses?category=All|Science|Business|Art` — Public catalog returning published courses (`is_published = true`), `has_dual_track` flag, and `enabled_plugins` metadata.
-* `GET /api/courses/[slug]/roadmap` — Public interactive visual curriculum roadmap stages (including Mission blocks, optional Industry vs. Thesis specialization branches, and Bonus Electives).
-* `GET /api/news?topic=All|Business|Art|Tech|Science` — Public cached daily news briefing aggregated from free APIs and authentic sources (`1h` ISR cache, strictly isolated from Admin and Student blogs).
+* `GET /api/courses?category=All|Science|Business|Art`: Published courses with `total_hours` (the real video length, rounded to a whole hour), `has_dual_track` and `enabled_plugins`.
+* `GET /api/courses/[slug]/roadmap`: Course, missions and stages with item titles, planned minutes, topic bullets and assignment briefs. Videos, readings and answer keys stay private.
+* `GET /api/news?topic=All|BD Finance %26 Tech|International|Business|Tech|Science|Art&page=1`: Daily news from RSS feeds and Hacker News, cached for one hour. It never mixes with blog articles.
 
 ---
 
-## 4. Enrollment (Max 3 Cap), Dual-Track, Soft Cancel & Inline Workspace
+## 4. Enrollment, Tracks & Inline Workspace
 
-* `POST /api/courses/[slug]/enroll` — Authenticated. Transactionally enforces a maximum of **3 active courses** (`409 ENROLLMENT_LIMIT_REACHED` if at `3/3`); initializes Module 1 with **Day 1 Instant** unlock.
-* `PATCH /api/courses/[slug]/track` — Authenticated. Body: `{ "selected_track": "industry" | "thesis" }`. Sets or switches the learner's specialization branch on dual-track courses after Foundation.
-* `POST /api/courses/[slug]/cancel` — Authenticated. Soft-cancels active enrollment (`soft_cancelled_at = now()`), freeing 1 of the 3 focus slots (re-enrolling later starts fresh from Day 1, Module 1).
-* `GET /api/courses/[slug]/workspace` — Authenticated. Returns `missions` (filtered by `shared` + `selected_track` + collapsible `bonus`), `modules`, ordered `module_items` (`class` with `class_videos` + `topic_bullets` + `learning_insights`, `instruction`, `conceptual_session`, `assignment`, `quiz`, `project`, `capstone`, `mock_interview`), computed **Day 1 Instant / Day 2+ 9:00 PM** unlock states, `item_progress`, and `enabled_plugins`.
-* `PATCH /api/items/[id]/progress` — Authenticated. Body: `{ "watched_seconds": 3600, "is_completed": true, "plugin_state"?: {} }`. If completed within 24 hours of unlock, logs `completed_on_time = true`, increments `current_streak`, and atomically credits **+10 Gems**.
-* `GET / POST / DELETE /api/items/[id]/notes` — Authenticated. Manages timestamped **Keep Notes**.
-* `POST / DELETE /api/items/[id]/bookmark` — Authenticated. Toggles lesson bookmarks.
+* `POST /api/courses/[slug]/enroll`: Authenticated. Creates the enrollment (`201`) or returns the existing one. A learner can hold at most **3 active courses** (`409 ENROLLMENT_LIMIT_REACHED`). Finished courses and courses that an admin opened for the learner don't count. Admins have no limit. The first class opens at once.
+* `PATCH /api/courses/[slug]/track`: Authenticated. Body: `{ "selected_track": "industry" }`. Chooses the branch of a dual-track course: `industry` or `thesis` for AI & Machine Learning, `product_management` or `product_design` for Product Design & Management. The shared foundation must be complete first (`403 FOUNDATION_INCOMPLETE`), except with full access.
+* `POST /api/courses/[slug]/cancel`: Authenticated. Always answers `403 SOFT_CANCEL_DISABLED`. A learner frees a slot by finishing a course.
+* `GET /api/courses/[slug]/workspace`: Authenticated and enrolled. Returns the course, the enrollment, missions and ordered modules with their items. Each item carries its unlock time, lock reason, progress, bookmark and submissions. Lesson content (videos, readings, briefs) is included only for open items. With `fullAccess: true` every item is open: the reader is an admin, or an admin opened the course for them (section 10).
+* `PATCH /api/items/[id]/progress`: Authenticated. Body: `{ "is_completed"?: true, "playback"?: {...}, "plugin_state"?: {...}, "selected"?: true, "enrollment_id"?: "..." }`. `playback` events from the player record watch time. A class can be completed only after every video part was played (`409 WATCH_REQUIRED`). Completing it within 24 hours of its place in the nightly schedule counts as on time, advances the streak and credits **+10 Gems** once.
+* `GET / POST / DELETE /api/items/[id]/notes`: Authenticated. Timestamped **Keep Notes**. Create with `{ "content": "...", "video_timestamp": "12:30" }` and delete with `{ "note_id": "..." }`.
+* `POST / DELETE /api/items/[id]/bookmark`: Authenticated. Adds or removes a bookmark.
+* `POST /api/items/[id]/report`: Authenticated. Body: `{ "videoId": "...", "youtubeVideoId": "..." }`. Reports a video that doesn't play. It then appears in the admin dead-link queue.
 
 ---
 
 ## 5. Course Requests (Zero-Storage Drive/Docs Links Only)
 
-* `POST /api/course-requests` — Authenticated. Body:
+* `POST /api/course-requests`: Authenticated. `input_mode` is `drive_link`, `outline` (with `raw_outline`) or `auto_research`. Body:
   ```json
   {
     "title": "Full Stack Data Analytics Bootcamp",
@@ -65,50 +72,84 @@
 
 ## 6. Actionable Analytics & 20-Gem Early Unlock
 
-* `GET /api/analytics/dashboard` — Authenticated. Returns `current_streak`, `gems_balance`, On-Time vs. Late heatmap cells, Quiz/Assignment averages, and 5-tab analytics telemetry.
-* `POST /api/gems/redeem-early-access` — Authenticated. Body: `{ "module_item_id": "...", "early_unlock_hours": 2 | 3 }`. Atomically deducts **20 Gems** to pull tomorrow's 9:00 PM class unlock forward to **6:00 PM** or **7:00 PM** local time (enforces max 1 redemption per drip cycle).
+* `GET /api/analytics/dashboard`: Authenticated. Returns the streak, Gem balance, 365-day On-Time/Late heatmap, course and module progress, assignment and quiz marks, and watch history.
+* `POST /api/gems/redeem-early-access`: Authenticated. Body: `{ "module_item_id": "...", "early_unlock_hours": 2 | 3 }`. Spends **20 Gems** to open tomorrow's class at **7:00 PM** or **6:00 PM** local time. Only the next scheduled class qualifies, once per day.
 
 ---
 
 ## 7. Inline Quizzes (Anti-Cheat) & Inline Assignments
 
-* `POST /api/quizzes/[id]/start` — Authenticated. Verifies `now > cooldown_until`; creates reshuffled `questions_snapshot`; returns `attempt_id` and questions (strictly omitting answer keys).
-* `POST /api/quizzes/attempts/[id]/submit` — Authenticated. Body: `{ "answers": { "q1": 2, "q2": 1 } }`. If `score_percent >= 90`: unlocks next module + credits **+25 Gems**; else sets `cooldown_until = now + 10m`.
-* `POST /api/quizzes/attempts/[id]/terminate` — Authenticated. Triggered on tab-switch (`visibilitychange` / `blur`); immediately invalidates attempt and sets `cooldown_until = now + 10m`.
-* `POST /api/assignments/[id]/submit` — Authenticated. Body: `{ "submission_url": "https://github.com/...", "demo_url"?: "...", "submission_content": "..." }`. Submits or re-submits an inline optional assignment, module project, or final capstone for Admin review.
+* `POST /api/quizzes/[id]/start`: Authenticated. Starts a 20-minute attempt or resumes a running one. Questions and choices are shuffled, and the answer key never leaves the server. The quiz bank must hold exactly 20 different, reviewed questions. A bank with repeated or draft questions answers `503 QUIZ_UNAVAILABLE`. During the 10-minute cooldown the route answers `429 QUIZ_COOLDOWN`.
+* `POST /api/quizzes/attempts/[id]/submit`: Authenticated. Body: `{ "answers": { "q1": 2, "q2": 1 } }`. A score of **90%** or more opens the next module, credits **+25 Gems** once and returns the explanations. A lower score starts a 10-minute cooldown.
+* `POST /api/quizzes/attempts/[id]/terminate`: Authenticated. The workspace calls it when the learner leaves the tab. It ends the attempt and starts the cooldown.
+* `POST /api/assignments/[id]/submit`: Authenticated. Body: `{ "submission_url"?: "https://github.com/...", "demo_url"?: "...", "submission_content"?: "..." }`. Submits homework, a project or the capstone for review. A new version is accepted only after the reviewer asks for a revision (`409 ALREADY_SUBMITTED`).
 
 ---
 
 ## 8. Opt-In Plugins & Professor Tou (Strictly On-Demand)
 
-* `POST /api/plugins/leetcode/verify` — Authenticated. Active only if `'leetcode'` is in the course's `enabled_plugins`.
-* `POST /api/tou/chat` — Authenticated. Strictly on-demand streaming chat (`mode: "doubt" | "socratic" | "roleplay"`). Uses client BYOK headers first, falling back to `Gemini -> Claude -> OpenAI` (0 DB storage; 1-hour client TTL).
-* `POST /api/tou/voice/token` — Authenticated. Issues an ephemeral token for **Gemini Multimodal Live API** voice sessions (including Mock Interviews & Mock Thesis Defense).
+* `POST /api/plugins/leetcode/verify`: Authenticated. Body: `{ "lesson": "...", "username": "...", "problem": "two-sum" }`. Checks the public list of recent accepted solutions when the course has the `leetcode` plugin. The result never grades or unlocks anything.
+* `POST /api/tou/chat`: Authenticated. Body: `{ "mode", "lesson", "provider", "messages" }`. Modes are `doubt`, `explain`, `socratic`, `assignment`, `roleplay` and `career`. `provider` is `gemini`, `anthropic`, `openai` or `auto` (tries them in that order). Send `Accept: text/plain` for a streamed answer. The chat isn't stored on the server, and it is blocked while a quiz is running (`409 QUIZ_ACTIVE`).
+* `POST /api/tou/voice/token`: Authenticated. Issues a single-use token (30 minutes) for a **Gemini Live** voice session.
 
 ---
 
-## 9. Strictly Separated Blogs (`/blog/admin`, `/blog/student`) & Detail Pages (`/blog/[slug]`)
+## 9. Blog (`/blog`, `/blog/[slug]`)
 
-* `GET /api/blogs?category=admin_update|student_blog` — Public. Strictly filtered by `category` so Admin articles (`/blog/admin`) and Student articles (`/blog/student`) never mix.
-* `GET /api/blogs/[slug]` — Public. Fetches the full detailed article (`title`, `content_md`, `category`, `tags`, `author`, `created_at`) and its ordered comment thread for `/blog/[slug]`.
-* `POST /api/blogs` — Authenticated. Generates a unique `slug` and publishes an article (`role === 'admin'` may create `admin_update` or `student_blog`; `role === 'learner'` may create `student_blog`).
-* `POST /api/blogs/[slug]/comments` — Authenticated. Body: `{ "body": "..." }`. Adds a comment to the detailed article thread.
-* `POST /api/blogs/[slug]/like` / `DELETE /api/blogs/[slug]/like` — Authenticated. Likes or unlikes an article (one like per reader; repeat calls are safe). Returns `{ "liked": true, "like_count": 3 }`. Article lists and details include `like_count` and `comment_count`.
-* `DELETE /api/blogs/[slug]` — Admin only (`role === 'admin'`). Permanently deletes a blog post and its comments.
+The page `/blog` has two separate tabs, `?tab=student` and `?tab=admin`. The old addresses `/blog/student` and `/blog/admin` redirect there.
+
+* `GET /api/blogs?category=admin_update|student_blog&page=1`: Public. One category per call, so official and student articles never mix. Each entry includes `like_count` and `comment_count`.
+* `GET /api/blogs/[slug]`: Public. The full article (`title`, `content_md`, `category`, `tags`, `author`, `created_at`, `like_count`, `comment_count`) and its comments in order.
+* `POST /api/blogs`: Authenticated. Body: `{ "category", "title", "content_md", "excerpt"?, "tags"? }`. Only an admin can publish `admin_update`.
+* `PATCH /api/blogs/[slug]`: Author only. Same body as above. The category can't change.
+* `DELETE /api/blogs/[slug]`: Admin only. Permanently deletes the article with its comments and likes.
+* `POST /api/blogs/[slug]/comments`: Authenticated. Body: `{ "body": "..." }`, up to 4,000 characters.
+* `DELETE /api/blogs/[slug]/comments?id=...`: Admin only. Deletes one comment.
+* `POST / DELETE /api/blogs/[slug]/like`: Authenticated. Likes or unlikes an article. Each reader has one like per article, and repeated calls are safe. Returns `{ "liked": true, "like_count": 3 }`.
 
 ---
 
 ## 10. Admin Control Room (`role === 'admin'` Required)
 
-* `GET /api/admin/requests` & `POST /api/admin/requests/[id]/generate` — Lists pending requests and triggers the Inngest Two-Pass Curriculum Engine (ephemeral Drive/Docs reader + 6-layer structure + Option A ~2-hour YouTube class assembler).
-* `PATCH /api/admin/courses/[id]/publish` — Finalizes video swaps, `enabled_plugins`, `max_playback_speed`, Mission/Track structure, and sets `is_published = true`.
-* `PATCH /api/admin/submissions/[id]/review` — Body: `{ "admin_status": "approved" | "revision_requested", "score_out_of_100"?: 98 }`. Auto-awards the **Hands-On Experience Badge** when **ALL** `optional_assignment` items in the learner's active track are approved.
-* `GET / PATCH /api/admin/dead-links` — Lists broken `class_videos` detected by the `03:00 UTC` cron and swaps in a suggested replacement `youtube_video_id`.
+### Requests and drafts
+
+* `GET /api/admin/requests`: Lists the course requests.
+* `POST /api/admin/requests/[id]/generate`: Starts the two-pass Curriculum Engine. In production it goes to the Inngest queue (`202`) and needs `INNGEST_EVENT_KEY`.
+* `GET /api/admin/courses`: Lists all courses, drafts included, for Course Studio.
+* `POST /api/admin/courses`: Creates an unpublished draft.
+* `PATCH /api/admin/courses/[id]`: Body: `{ "revision": "...", "change": { "action": "lesson", ... } }`. Applies one Course Studio edit to a draft. A stale revision answers `409 DRAFT_CONFLICT`.
+* `POST /api/admin/courses/[id]/source`: Body: `{ "mode": "all" | "missing" | "single" | "resume" | "retry" | "audit", "itemId"?: "..." }`. Looks for videos for one lesson of a draft per call. `audit` rechecks the existing videos.
+* `GET /api/admin/courses/[id]/publish?live=true`: Quality report with the current revision and every open issue. `live=true` also checks the videos with YouTube.
+* `PATCH /api/admin/courses/[id]/publish`: Body: `{ "is_published": true, "review_revision": "...", "reviewed": true }`. Publishes only when the report has no issues, and recalculates `total_hours` from the videos. A stale revision answers `409 REVISION_CONFLICT`.
+
+### Reviews, links and students
+
+* `GET /api/admin/submissions`: Submissions, pending ones first.
+* `PATCH /api/admin/submissions/[id]/review`: Body: `{ "admin_status": "approved" | "revision_requested", "score_out_of_100"?: 98, "feedback"?: "..." }`. Feedback is required for a revision. An approval can also award the **Hands-On Experience Badge** and issue the certificate.
+* `GET /api/admin/dead-links`: Videos that the nightly check marked as broken or that learners reported.
+* `PATCH /api/admin/dead-links`: Body: `{ "id": "...", "expected_id": "...", "youtube_video_id": "...", "reviewed": true }`. Replaces one of these videos after checking the new one with YouTube.
+* `GET /api/admin/students?course=...&status=...`: Learners per course with progress, streak, last activity and status.
+* `GET /api/admin/notices`: Sent notices with the number of recipients.
+* `POST /api/admin/notices`: Body: `{ "course_id", "target": "course_all" | "course_inactive" | "specific_student", "student_id"?, "title", "message" }`. The notice appears on the learner's `/notifications` page.
+
+### Course access
+
+Admins can open every published course without a grant. These routes open a single course for someone else.
+
+* `GET /api/admin/access`: Everyone with full access to a course: `{ "access": [{ "id", "course_code", "course_title", "name", "email", "student_code", "granted_at", "granted_by" }] }`.
+* `POST /api/admin/access`: Body: `{ "course_id": "...", "person": "email or student ID" }`. Opens every lesson of one published course for one person, enrolls them if needed and sends them a notice. Answers `201`, or `200` with `already_granted: true`. Errors: `404 COURSE_NOT_FOUND`, `404 PERSON_NOT_FOUND` (the person must have signed in once) and `409 ALREADY_ADMIN`.
+* `DELETE /api/admin/access?id=<enrollment id>`: Ends the full access (`204`). The person stays enrolled and keeps all progress. The normal schedule applies again.
 
 ---
 
 ## 11. Public Verification & On-The-Fly Certificates
 
-* `GET /api/verify/search?track=PLA-2026-DSA-00482` — Public. Tracking Number lookup returning certificate metadata, `selected_track`, `sha256_hash`, **Hands-On Experience Badge**, Quiz Average, Approved Assignments, Module Projects, and Final Capstone Showcase.
-* `GET /api/certificates/[trackingNo]/pdf` — Public. Streams an on-the-fly borderless MIT-style landscape PDF (`@react-pdf/renderer`) on `#FAF9F6` cotton paper with Islamic geometric girih watermark, **small bottom-right corner QR code**, and dual signatures (**Professor YT**, **Professor Tou**).
-* `GET /verify/[trackingNo]` *(SSR Page)* & `GET /api/verify/[trackingNo]/badge.json` — Public verification portal + **Open Badges 3.0** JSON-LD credential.
+* `GET /api/verify/search?track=PLA-2026-DEMO-00101`: Public. Certificate details, `selected_track`, `sha256_hash`, badge, quiz average, on-time rate, approved coursework and capstone links.
+* `GET /api/certificates/[trackingNo]/pdf`: Public. Renders the landscape PDF (`@react-pdf/renderer`) on `#FAF9F6` with the Islamic geometric girih watermark, a small QR code in the bottom-right corner, and the signatures of **Professor YT** and **Professor Tou**. The file isn't stored.
+* `GET /api/verify/[trackingNo]/badge.json`: Public. **Open Badges 3.0** JSON-LD credential. The page for people is `/verify/[trackingNo]`.
+
+---
+
+## 12. Background Jobs
+
+* `GET / POST / PUT /api/inngest`: Endpoint for Inngest, protected by its signing key. It runs `generate-course` (event `academy/course.generate`) and `daily-dead-link-audit` (every day at `03:00 UTC`).

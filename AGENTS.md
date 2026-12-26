@@ -20,10 +20,12 @@ Before creating or modifying any code, always review the specification documents
 ### Global Quality-First & Topic-Discussion-First YouTube Sourcing Policy
 - Treat **Hindi, English, and Bangla** as equal eligible high-quality pools; never force any single language as a rigid primary tier for general courses (Bangla-medium language courses `PL-ARA-101`, `PL-CHN-101`, and `PL-TUR-101` prioritize Bangla explanations).
 - Search/verify public, embeddable (`embeddable=true`), region-unrestricted YouTube videos covering each class or conceptual session's `topic_bullets`.
-- Prioritize **topical concept coverage & teaching clarity** over rigid `45m`/`2h` duration buckets: accept educational videos between **6 minutes (`360`s) and 5 hours (`18000`s)**, selecting **1–2 crisp, high-signal videos** per class without filler padding.
+- Prioritize **topical concept coverage & teaching clarity** over rigid `45m`/`2h` duration buckets: accept educational videos between **6 minutes (`360`s) and 5 hours (`18000`s)**.
+- **Class parts:** a class holds as many videos as its outline needs, **up to 8** (`MAX_CLASS_PARTS` in `src/lib/class-parts.ts`). They are numbered `7.1`, `7.2`, … and each one covers named outline points. Never add a video only to fill time.
 - **Playlist-Spine First + Basic → Advanced:** try one cohesive playlist per module before any one-off video. Missions 1–2 favor step-by-step foundations over conference talks and crash recaps; Mission 3+ favors intermediate, advanced and university lectures over videos for absolute beginners.
 - **Teaching language:** a video needs an audio tag. There are two exceptions: an untagged video inside a `scripts/course-playlists.json` playlist where at least 90% of tagged videos match the declared language, and a proposal in `scripts/academic-proposals.json` where a reviewer names the language and the reason. Neither exception overrides an existing audio tag.
 - **Language lessons (Arabic, Chinese, Turkish):** the video's title must name the lesson's topic. A description or an episode number is never enough. Topic words come from `scripts/language-topics.json` and `languageConcepts` in `scripts/review-topics.ts`.
+- **Real hours:** `totalHours` is the real length of a course's videos, rounded to a whole hour. Never estimate it. `npm run validate:content` rejects any other number, and publishing in Course Studio recalculates it.
 - **Rejected matches:** add a wrong lesson/video pair to `src/server/blocked-matches.ts`. The video stays available to other lessons.
 - Populate `fallback_suggestions` with up to 3 runner-up academic backups spanning Hindi, English, and Bangla.
 
@@ -32,7 +34,7 @@ Before creating or modifying any code, always review the specification documents
 ## 2. Strict UI, Routing & Content Separation Rules
 
 1. **Theme & Dual Aesthetic:**
-   - **All Public, Auth, Portal, Workspace & Admin Routes:** Distraction-free dark theme (`#09090B` Obsidian Charcoal background, `#111113` surface cards, `#14532D` / `#10B981` Deep Forest Green accents, `#F59E0B` Amber highlights).
+   - **All Public, Auth, Portal, Workspace & Admin Routes:** Distraction-free dark theme by default (`#09090B` Obsidian Charcoal background, `#111113` surface cards, `#14532D` / `#10B981` Deep Forest Green accents, `#F59E0B` Amber highlights). Readers can switch to a light paper theme. The choice is saved as `pl-theme`. Check every new screen in both themes.
    - **Certificates & Public Verification (`/verify` & `/verify/[trackingNo]`):** Ultra-minimalist off-white cotton paper (`#FAF9F6`) inspired by MIT Professional Education & Stanford Online, with borderless landscape layout, Islamic geometric girih watermark, small bottom-right QR code, Tracking Number (`PLA-2026-DEMO-00101` etc.), and dual signatures (**Professor YT**, **Professor Tou**).
 
 2. **Authentication (`/login` Only — No Separate Register Page):**
@@ -40,17 +42,19 @@ Before creating or modifying any code, always review the specification documents
    - First-time OAuth logins automatically create the learner record, generate a unique `student_code` (e.g., `PLA-2026-0412`), sync browser IANA timezone, and dispatch a Welcome Email.
 
 3. **Hidden Student Portal (`/dashboard`) & Unified Navbar:**
-   - **Never** expose `Student Portal` or `Dashboard` prominently on the public homepage or public front navigation (`Open course catalog` on `/` shows 6 featured courses without category filter pills; full filtering lives on `/courses`).
+   - **Never** expose `Student Portal` or `Dashboard` prominently on the public homepage or public front navigation (`Open course catalog` on `/` shows 9 featured courses as cards without category filter pills: three per line on a desktop, two on a tablet, one on a phone. Full filtering lives on `/courses`).
+   - Keep the navbar slim (`60px`, `56px` on small screens) and see-through with a blur. The theme switch is an icon-only button without a text label.
    - Keep `/dashboard` protected behind authentication and accessible via `ProfileDropdown` or direct URL, without duplicate Logout/Gems header clutter. `/admin` shares the same unified top navbar and includes a **Students & Notices** monitoring + announcement tab (`POST /api/admin/notices`).
 
 4. **Strictly Separated News & Blog Feeds (`/news` + Unified `/blog` with 2 Isolated Tabs):**
    - Do **NOT** render any pinned `Admin Notice` banner on public feeds.
-   - **Daily News (`/news`):** Automated daily briefing filtered by `All`, `Business`, `Art`, `Tech`, and `Science`.
+   - **Daily News (`/news`):** Automated daily briefing filtered by `All`, `BD Finance & Tech`, `International`, `Business`, `Tech`, `Science`, and `Art`.
    - **Blog (`/blog`):** Single unified route with two completely separate tabs — **Student** (`/blog?tab=student`, featuring learner essays + compact `+ Write Post` composer for logged-in users) and **Admin** (`/blog?tab=admin`, official platform articles written by Admin only); `/blog/student` and `/blog/admin` redirect cleanly to `/blog?tab=...`.
-   - **Detailed Blog Pages (`/blog/[slug]`):** Full article view with tags, copyable share link, and authenticated comments thread (Admin permanent delete capability).
+   - **Detailed Blog Pages (`/blog/[slug]`):** Full article view with tags, copyable share link, a like button (one like per signed-in reader), and authenticated comments thread (Admin permanent delete capability). Feed cards show the like and comment counts.
 
 5. **Full-Width Animated Minimalist Roadmap (`/roadmap/[slug]`):**
    - Render a centered full-width `roadmap.sh`-style vertical spine & alternating branch pills (`max-width: 1160px`) with GPU-accelerated SVG connector animations (`prefers-reduced-motion` respected), header `EnrollButton`, and a subtle footer link (`Suggest a better video or improve this roadmap on GitHub →`) pointing to `content/courses/<slug>`. No right-side `StageInspector` drawer.
+   - The heading `Built for structured mastery` belongs only to courses with "Mastery" in their title. Every other course uses `What you get`.
 
 6. **Unified Inline Workspace (`/courses/[slug]` — No Separate `/arena` Page):**
    - **Distraction-Free YouTube Player:** Uses `controls=0&rel=0&modestbranding=1&iv_load_policy=3`, a custom React control bar, and an Obsidian Resume Overlay when `paused`/`ended` to mask native `"More videos"` recommendations.
@@ -65,6 +69,7 @@ Before creating or modifying any code, always review the specification documents
 8. **Strict 3-Active-Course Focus Cap (No Student Soft-Cancel):**
    - Enforce a maximum of **3 active enrolled courses** per learner (`Bonus Electives` excluded).
    - Student-initiated soft-cancel is disabled (`403 SOFT_CANCEL_DISABLED`). Learners must complete/finish one active course to free a slot before enrolling in a fourth course.
+   - **Full access:** An admin opens every published course with all lessons unlocked. In `/admin` → **Course Access** an admin can open one course completely for one person (`enrollments.full_access_at`). Such a course has no nightly wait, homework lock or quiz lock, and doesn't count toward the 3 courses. Quiz rules, homework review and certificate rules stay the same. Check it with `hasFullAccess` in `src/server/enrollment-service.ts`.
 
 ---
 
@@ -75,6 +80,8 @@ Before finishing any pull request or task:
 3. Run `npm run lint` and ensure zero lint errors or warnings.
 4. Run `npm test` and ensure all tests pass.
 5. Run `npm run build` and ensure the production build succeeds cleanly.
+
+Every push to `main` publishes the live site. If a change adds a migration, run it on the live database (with the owner's approval and a fresh backup) **before** pushing the code. See `/docs/deployment_guide.md`.
 
 <!-- BEGIN:nextjs-agent-rules -->
 

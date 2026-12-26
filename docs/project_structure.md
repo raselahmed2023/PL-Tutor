@@ -1,154 +1,147 @@
-# Frontend & Backend Project Structure: PL Academy (v6.1 — Locked)
+# Project Structure: PL Academy
+
+Updated 26 December 2026. This page follows the files on `main`.
 
 ## 1. Root Repository Layout
 
 ```text
-pl-academy/
-├── AGENTS.md                             # Codex master rules & UI/routing overrides
-├── docs/                                 # Locked v6.1 Blueprint Documentation
-│   ├── pl_academy_prd.md
-│   ├── system_design_document.md
-│   ├── database_design.md
-│   ├── api_documentation.md
-│   ├── project_structure.md
-│   └── curriculum_engine.md
-├── drizzle/                              # SQL migrations (Drizzle Kit)
-├── src/
-│   ├── app/                              # Frontend Pages + Backend API Route Handlers
-│   ├── components/                       # Frontend UI, Inline Workspace, Lazy Plugins, Branding
-│   ├── hooks/                            # GlobalIntegrity, BYOK, 1-hr Tou TTL, Timezone Sync
-│   ├── db/                               # PostgreSQL + Drizzle ORM (21 Tables) + Demo Seed
-│   ├── server/                           # Pure Backend Services & Domain Engines
-│   ├── inngest/                          # Async Curriculum Engine & Daily Dead-Link Cron
-│   ├── lib/                              # Shared Zod Validators, Types & Constants
-│   └── middleware.ts                     # Auth & Admin route guards
+PL-Tutor/
+├── AGENTS.md                 # Rules for people and coding agents who change this repository
+├── README.md                 # Overview, setup and course format
+├── CONTRIBUTING.md           # How to suggest videos and edit courses
+├── CODE_OF_CONDUCT.md, SECURITY.md, LICENSE
+├── content/
+│   ├── courses/<slug>/       # course.json, videos.json, readings.json, quizzes.json (20 courses)
+│   └── schemas/              # course.schema.json
+├── docs/                     # Product, design, operations and status documents
+├── drizzle/                  # SQL migrations 0000–0006 and their snapshots
+├── scripts/                  # Content checks, video staging, browser tests
+├── src/                      # Application code (see below)
+├── tests/                    # Unit tests (node:test)
+├── .github/                  # Checks for every push, issue forms, pull request form
 ├── drizzle.config.ts
-├── next.config.ts
-└── .env.local
+├── next.config.ts            # Security headers and the font for certificate PDFs
+├── vercel.json               # Region of the hosted functions
+└── .env.example              # Template for .env.local
 ```
 
 ---
 
-## 2. Frontend Structure (`src/app/` + `src/components/` + `src/hooks/`)
+## 2. Frontend (`src/app/` + `src/components/` + `src/hooks/`)
 
 ```text
 src/
+├── proxy.ts                              # Sends signed-out visitors from private pages to /login
 ├── app/
-│   ├── layout.tsx                        # Root dark layout (#09090B) + GlobalIntegrityGuard wrapper
-│   ├── globals.css                       # Tailwind + roadmap SVG flow, animated logo & 404 beaker keyframes
-│   ├── not-found.tsx                     # Animated boiling beaker 404 (horizontal PL + water waves + Go Home)
+│   ├── layout.tsx                        # Root layout, theme, GlobalIntegrityGuard
+│   ├── globals.css                       # Tailwind, colours for the dark and light theme
+│   ├── error.tsx, loading.tsx
+│   ├── not-found.tsx                     # Boiling beaker 404 page
+│   ├── robots.ts, sitemap.ts, icon.svg
 │   │
-│   ├── (public)/                         # NO LOGIN REQUIRED
-│   │   ├── layout.tsx                    # PublicNavbar (AnimatedNavLogo) + Multi-Column Footer (Portal hidden)
-│   │   ├── page.tsx                      # Homepage (Cozy Animated Hero, 4-Step Rhythm, Open Catalog, Highlights)
-│   │   ├── roadmap/[slug]/page.tsx       # Public Interactive Visual Roadmap (Node Graph + Dual-Track Fork)
-│   │   ├── news/page.tsx                 # Daily News ONLY (Business, Art, Tech, Science — data-allow-copy="true")
-│   │   ├── blog/                         # Strictly separated blogs + detailed article route (data-allow-copy="true")
-│   │   │   ├── admin/page.tsx            # Admin Blog ONLY (no pinned Admin Notice banner)
-│   │   │   ├── student/page.tsx          # Student Blog ONLY + compact "+ Write Post" tab/form
-│   │   │   └── [slug]/page.tsx           # Full Detailed Article Page + Authenticated Comments + Admin Delete
-│   │   └── verify/
-│   │       ├── page.tsx                  # Public Tracking Number Search (/verify)
-│   │       └── [trackingNo]/page.tsx     # Light-Theme MIT Certificate (#FAF9F6) + Corner QR + Coursework Showcase
+│   ├── (public)/                         # No login needed
+│   │   ├── layout.tsx, public.css        # Navbar and footer
+│   │   ├── page.tsx                      # Homepage
+│   │   ├── courses/page.tsx              # Full catalog with filters
+│   │   ├── courses/[slug]/page.tsx       # Course details, or the classroom for enrolled learners
+│   │   ├── roadmap/page.tsx              # All roadmaps
+│   │   ├── roadmap/[slug]/page.tsx       # Animated roadmap of one course
+│   │   ├── news/page.tsx                 # Daily news only
+│   │   ├── blog/page.tsx                 # One page, two separate tabs (student, admin)
+│   │   ├── blog/[slug]/page.tsx          # Article with likes and comments
+│   │   ├── blog/student/, blog/admin/    # Old addresses, redirect to /blog?tab=...
+│   │   └── verify/                       # Certificate search and public certificate page
 │   │
-│   ├── (auth)/
-│   │   └── login/page.tsx                # Minimalist Sign In ONLY (PL Academy Logo + Google, GitHub, Facebook OAuth)
+│   ├── (auth)/login/page.tsx             # Google, GitHub and Facebook sign-in
 │   │
-│   ├── (portal)/                         # AUTHENTICATED LEARNER PORTAL (Hidden from public front page)
-│   │   ├── layout.tsx                    # Session guard + Timezone sync + Gems Pill + Profile Dropdown
-│   │   ├── dashboard/page.tsx            # Hidden Student Portal (Max 3 Courses + Soft Cancel + Drive/Docs Request)
-│   │   ├── analytics/page.tsx            # Actionable Dashboard (Streak, Heatmap, 20-Gem Vault, 5 Tabs)
-│   │   └── courses/[slug]/page.tsx       # UNIFIED INLINE WORKSPACE (Videos, Conceptual, Quizzes, Assignments, Capstone)
+│   ├── (portal)/                         # Signed-in learners
+│   │   ├── dashboard/page.tsx
+│   │   ├── analytics/page.tsx
+│   │   └── notifications/page.tsx
 │   │
-│   └── (admin)/
-│       ├── layout.tsx                    # Strict role === 'admin' guard
-│       └── admin/page.tsx                # 4-Tab Control Room (Requests, Assignments, Dead Links, Blog Delete)
+│   └── (admin)/admin/page.tsx            # Admin Control Room, role === 'admin' only
 │
 ├── components/
-│   ├── layout/                           # AnimatedNavLogo, PLAcademyLogo, AnimatedBeaker404, GlobalIntegrityGuard, PublicNavbar, ProfileDropdown, Footer
-│   ├── home/                             # CozyHeroSection, CozyStudyIllustration, RhythmSteps, OpenCatalog, CourseCoverArt, CustomSyllabusCallout, HighlightsSection
-│   ├── roadmap/                          # InteractiveRoadmapCanvas, StageInspector, DualTrackForkDiagram
-│   ├── workspace/
-│   │   ├── InlineStageRenderer.tsx       # Switches Video | Instruction | ConceptualSession | Quiz | Assignment/Project | MockInterview
-│   │   ├── YouTubeClassPlayer.tsx        # ~2-hr class player with sub-video pills & Max Speed Cap (2x/2.5x)
-│   │   ├── InlineQuizStage.tsx           # 90% gate, tab-switch kill, 10m cooldown (locks Notes/Rail/Tou)
-│   │   ├── InlineAssignmentStage.tsx     # data-allow-copy="true" submission box + Submitted/Re-Submit view
-│   │   ├── TrackSelectorBanner.tsx       # Industry Engineering vs. Academic/Thesis track picker (dual-track courses)
-│   │   ├── LearningInsightsTab.tsx       # Why Learn, Practical Connection, Application Areas, Outcome
-│   │   ├── KeepNotesTab.tsx              # data-allow-copy="true" timestamped notes
-│   │   └── RightSyllabusRail.tsx         # Running Module progress, Search Lesson, 3-Level Mission -> Module -> Items + Bonus Electives
-│   ├── analytics/                        # StreakHeader, CompletionHeatmap, GemsEarlyAccessVault, AnalyticsTabsBar
-│   ├── tou/                              # ProfessorTouDrawer (On-demand Voice/Text + Mock Defense), ByokSettingsModal
-│   ├── plugins/                          # Lazy next/dynamic: PluginRegistry, DsaVisualizer, LeetCode, Monaco, Excalidraw, GtmRoleplay
-│   ├── blog/                             # AdminBlogList, StudentBlogListAndComposer, BlogDetailView, BlogCommentsThread, DailyNewsWire
-│   ├── certificate/                      # MitCertificatePreview, IslamicGirihWatermark, CornerQrCode, Signatures, CourseworkShowcase
-│   └── modals/                           # SoftCancelModal, EnrollmentLimitModal
+│   ├── layout/                           # PublicNavbar, ProfileDropdown, ThemeToggle, SignInButtons, AcademyEmblem,
+│   │                                     # BoilingBeaker, GlobalIntegrityGuard, TimezoneSync, CompleteEnrollment
+│   ├── home/                             # OpenCatalog, StudyIcon, SyllabusRequest
+│   ├── courses/                          # CourseCatalogGrid, EnrollButton
+│   ├── roadmap/                          # InteractiveRoadmapCanvas, RoadmapShowcase
+│   ├── workspace/                        # LearningWorkspace, InlineStageRenderer, InlineQuizStage,
+│   │                                     # YouTubeClassPlayer, RightSyllabusRail, Rubric
+│   ├── plugins/                          # registry.ts, DsaVisualizer, LeetCodePractice, WorkspaceCompanion
+│   ├── tou/                              # ProfessorTou, live-voice.ts
+│   ├── dashboard/                        # DashboardClient
+│   ├── analytics/                        # AnalyticsDashboard, StreakHeader, CompletionHeatmap, GemsEarlyAccessVault
+│   ├── blog/                             # BlogFeed, BlogForms (composer, comments, likes), DailyNewsWire, Pagination
+│   ├── certificate/                      # CertificatePreview, GirihWatermark
+│   └── admin/                            # AdminControlRoom, its seven tabs and Course Studio
 │
-└── hooks/
-    ├── useGlobalIntegrity.ts             # Whole-web copy/right-click/PrintScreen guard respecting data-allow-copy="true"
-    ├── useByokConfig.ts                  # Client-only localStorage BYOK keys
-    ├── useTouEphemeralChat.ts            # Client-only 1-hour TTL chat cleanup
-    └── useTimezoneSync.ts                # Auto IANA timezone sync
+└── hooks/                                # useGlobalIntegrity, useByokConfig, useTouEphemeralChat, useTimezoneSync
 ```
+
+There is no separate `/arena` or `/register` page. The classroom opens at the same address as the course page.
 
 ---
 
-## 3. Backend Structure (`src/app/api/` + `src/db/` + `src/server/` + `src/inngest/`)
+## 3. Backend (`src/app/api/` + `src/server/` + `src/db/` + `src/inngest/`)
 
 ```text
 src/
 ├── app/api/
-│   ├── auth/[...all]/route.ts            # Better Auth (Google, GitHub, Facebook + JWT Cookie Cache + Welcome Email)
-│   ├── me/timezone/route.ts
-│   ├── courses/
-│   │   ├── route.ts                      # GET public catalog (?category=All|Science|Business|Art)
-│   │   └── [slug]/
-│   │       ├── roadmap/route.ts          # GET public visual roadmap (Missions + Dual-Track)
-│   │       ├── enroll/route.ts           # POST atomic Max-3 enrollment
-│   │       ├── track/route.ts            # PATCH select Industry vs. Thesis specialization track
-│   │       ├── cancel/route.ts           # POST soft-cancel
-│   │       └── workspace/route.ts        # GET missions + modules + ordered module_items + class_videos + drip math
-│   ├── items/[id]/
-│   │   ├── progress/route.ts             # PATCH watch progress + Streak & +10 Gems
-│   │   ├── notes/route.ts                # GET/POST/DELETE Keep Notes
-│   │   └── bookmark/route.ts             # POST/DELETE Bookmarks
-│   ├── course-requests/route.ts          # POST Google Drive/Docs view-link request
-│   ├── analytics/dashboard/route.ts
-│   ├── gems/redeem-early-access/route.ts # POST -20 Gems -> 6/7 PM tomorrow
-│   ├── quizzes/
-│   │   ├── [id]/start/route.ts
-│   │   └── attempts/[id]/
-│   │       ├── submit/route.ts           # >=90% unlocks next module + 25 Gems
-│   │       └── terminate/route.ts        # Tab-switch kill + 10m cooldown
-│   ├── assignments/[id]/submit/route.ts  # Inline assignment / project / capstone submission
-│   ├── plugins/leetcode/verify/route.ts
-│   ├── tou/
-│   │   ├── chat/route.ts                 # BYOK headers -> fallback chain (0 DB)
-│   │   └── voice/token/route.ts          # Gemini Live API voice token
-│   ├── blogs/
-│   │   ├── route.ts                      # GET (?category=admin_update|student_blog) & POST
-│   │   └── [slug]/
-│   │       ├── route.ts                  # GET full article detail & DELETE (Admin)
-│   │       └── comments/route.ts         # POST logged-in comments
-│   ├── news/route.ts                     # GET cached daily news (?topic=All|Business|Art|Tech|Science)
-│   ├── admin/                            # role === 'admin' strictly enforced
-│   │   ├── requests/route.ts
-│   │   ├── requests/[id]/generate/route.ts
-│   │   ├── courses/[id]/publish/route.ts
-│   │   ├── submissions/[id]/review/route.ts
-│   │   └── dead-links/route.ts
-│   ├── certificates/[trackingNo]/pdf/route.ts
-│   ├── verify/
-│   │   ├── search/route.ts
-│   │   └── [trackingNo]/badge.json/route.ts
-│   └── inngest/route.ts
+│   ├── auth/[...all]/                    # Better Auth
+│   ├── me/profile, me/timezone
+│   ├── courses/, courses/[slug]/         # Catalog, roadmap, enroll, track, cancel, workspace
+│   ├── items/[id]/                       # progress, notes, bookmark, report
+│   ├── quizzes/[id]/start
+│   ├── quizzes/attempts/[id]/            # submit, terminate
+│   ├── assignments/[id]/submit
+│   ├── analytics/dashboard, gems/redeem-early-access
+│   ├── plugins/leetcode/verify
+│   ├── tou/chat, tou/voice/token
+│   ├── blogs/, blogs/[slug]/             # Articles, comments, like
+│   ├── news/, course-requests/
+│   ├── verify/search, verify/[trackingNo]/badge.json
+│   ├── certificates/[trackingNo]/pdf
+│   ├── admin/                            # requests, courses, source, publish, submissions, dead-links, students,
+│   │                                     # notices, access
+│   └── inngest/
+│
+├── server/                               # Server-only services
+│   ├── auth.ts, auth-guards.ts, admin-guard.ts, request-origin.ts, api-limit.ts, api-skeleton.ts
+│   ├── enrollment-service.ts, course-access.ts, workspace.ts, workspace-video.ts, drip-engine.ts
+│   ├── quiz-service.ts, gems-service.ts, analytics-service.ts
+│   ├── badge-service.ts, certificate-service.ts, cert-pdf-template.tsx, verification.ts
+│   ├── course-studio.ts, course-quality.ts, curriculum-engine.ts, drive-link-parser.ts, admin-service.ts
+│   ├── youtube-api.ts, youtube-sourcer.ts, video-job.ts, video-verification.ts, blocked-matches.ts
+│   └── ai-router.ts, tou-access.ts, blogs.ts, blog-api.ts, news-aggregator.ts, public-courses.ts, email.ts
 │
 ├── db/
-│   ├── index.ts
-│   ├── seed.ts                           # Seeds 1 lightweight demo course (PL-DEMO-101) for Phases 1–4
-│   └── schema/                           # 21 Drizzle PostgreSQL tables (auth, courses+missions, pacing, assessments, gamification, blogs, credentials)
+│   ├── index.ts                          # Connection pool and Drizzle client
+│   ├── schema/                           # 30 tables, see database_design.md
+│   ├── seed.ts, seed-builders.ts         # Loads content/courses into a local database
+│   └── baseline.ts, course-review.ts, resync-youtube-links.ts, review-bank.ts and quiz data
 │
-├── server/                               # auth, auth-guards, drip-engine, enrollment-service, gems-service, ai-router, youtube-sourcer, drive-link-parser, news-aggregator, email, badge-service, cert-pdf-template
-│
-└── inngest/                              # client, generate-course (6-Layer Curriculum Engine), daily-dead-link-audit
+├── inngest/                              # generate-course, daily-dead-link-audit
+└── lib/                                  # Rules and types shared by server and browser: class-parts, course-hours,
+                                          # tracks, playback, studio, course-content, assessment-quality, blog, …
 ```
+
+Code in `src/server/` and `src/db/` runs only on the server. Browser components use the API routes and import shared rules from `src/lib/`.
+
+---
+
+## 4. Scripts and tests
+
+| Command | Script | Purpose |
+| --- | --- | --- |
+| `npm run validate:content` | `scripts/validate-content.ts` | Checks the course files |
+| `npm test` | `tests/*.test.ts` | Unit tests |
+| `npm run test:migrations` | `scripts/verify-migrations.ts` | Applies all migrations to a temporary database |
+| `npm run test:journey` | `scripts/learner-journey.ts` | Enrollment to certificate, against the built app |
+| `npm run test:portal` | `scripts/check-portal.ts` | Signed-in pages in a browser |
+| `npm run test:viewports` | `scripts/check-viewports.ts` | Public pages at ten screen widths |
+| `npm run test:publication` | `scripts/verify-publication.ts` | Publishing rules, with real YouTube checks |
+| `npm run db:stage` | `scripts/staging.ts` | Video work in a private local database. See the [migration guide](database_migration_guide.md) |
+
+The other files in `scripts/` belong to `db:stage`: finding videos, checking them, exporting course files and copying them to the live database.

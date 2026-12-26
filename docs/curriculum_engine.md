@@ -1,4 +1,6 @@
-# PL Academy — Curriculum Engine & Course Maintenance Playbook (v6.1 — Final)
+# PL Academy — Curriculum Engine & Course Maintenance Playbook
+
+Updated 26 December 2026.
 
 > **Purpose:** This document is the official operational standard and AI System Specification for creating, structuring, sourcing, and maintaining every course on **PL Academy** across **Science, Business, and Art**. It synthesizes proven patterns from real-world industry and academic bootcamps (*Data Analytics*, *AI/ML Engineering + Thesis*, and *Next-Level Full-Stack + AI Engineering*). Both the Admin Control Room and the Inngest Two-Pass Course Generator must follow these rules strictly.
 
@@ -14,34 +16,40 @@ Every PL Academy course—regardless of discipline—is structured using a **6-l
    * Short courses (3–4 modules) may use a single default Mission or display Modules directly.
 3. **Tool & Domain-Pillar Modules:**
    * Every major tool, framework, or domain pillar is its own dedicated **Module** (e.g., *Excel & Statistics*, *Power BI & Tableau*, *SQL & PostgreSQL*, *Docker & CI/CD*, *RAG & LangGraph*).
-   * **Optional Dual-Track Branching (Advanced / Long Courses):** After a shared **Foundation Phase**, long courses may branch into two specialized tracks—e.g., **Track A: Industry / Production Engineering** vs. **Track B: Academic / Research & Thesis** (structured into research milestones: FINER problem formulation, literature review, LaTeX proposal, methodology, experiments, ablation studies, manuscript writing, and Mock Viva Defense).
-4. **~2-Hour Structured Classes + Conceptual Deep-Dive Sessions:**
-   * **Core Classes (`~2 hours` each):** Every Class contains **6–10 concrete sub-topic bullets** and is scheduled on **Day 1 Instant · Day 2+ 9:00 PM** local time (or **6:00 PM / 7:00 PM** when **20 Gems** are redeemed).
-   * **Conceptual Deep-Dive Sessions:** Each Mission/Milestone includes **1–3 Conceptual Sessions** focusing on mental models, debugging real production failures, or guided mini-projects (e.g., *"Normalize this live into 3NF"*, *"RAG in the real world: what breaks at scale"*).
+   * **Optional Dual-Track Branching (Advanced / Long Courses):** After a shared **Foundation Phase**, long courses may branch into two specialized tracks—e.g., **Track A: Industry / Production Engineering** vs. **Track B: Academic / Research & Thesis** (structured into research milestones: FINER problem formulation, literature review, LaTeX proposal, methodology, experiments, ablation studies, manuscript writing, and Mock Viva Defense), or **Product Management** vs. **Product Design**.
+4. **Structured Classes + Conceptual Deep-Dive Sessions:**
+   * **Core Classes:** Every Class contains **6–10 concrete sub-topic bullets**, taught in up to **8 numbered video parts**, and is scheduled on **Day 1 Instant · Day 2+ 9:00 PM** local time (or **6:00 PM / 7:00 PM** when **20 Gems** are redeemed).
+   * **Conceptual Deep-Dive Sessions:** A Mission/Milestone can include Conceptual Sessions focusing on mental models, debugging real production failures, or guided mini-projects (e.g., *"Normalize this live into 3NF"*, *"RAG in the real world: what breaks at scale"*).
 5. **Interleaved Assignments, Inline Module Quizzes & Tiered Projects:**
-   * **Interleaved Hands-On Assignments:** Placed after every **2–3 classes** or as a dedicated **Mission-End Assignment Module** with explicit grading rubrics and submission rules. Approving **ALL** optional/interleaved assignments in the learner's active track awards the **Hands-On Experience Badge**.
+   * **Interleaved Hands-On Assignments:** Placed after every **2–3 classes** or as a dedicated **Mission-End Assignment Module** with explicit grading rubrics and submission rules. Homework directly after a class keeps the next lessons closed until an admin approves it. Approving **ALL** interleaved assignments in the learner's active track awards the **Hands-On Experience Badge**.
    * **Inline Module Quiz (90% Gate):** Placed immediately after the final class of each module. Runs inline inside `/courses/[slug]` and strictly gates entry to the next module.
    * **Tiered Project Portfolio:** Foundation/Module Projects (portfolio builds per major tool/mission) culminating in **ONE Enterprise / Production Final Capstone Project** (or **Thesis Manuscript**) showcased publicly on `/verify/[trackingNo]`.
 6. **Bonus Elective Modules & Career / Defense Finale:**
-   * **Bonus Elective / Reward Modules:** Optional deep-dive modules unlocked via high streaks or after core completion (e.g., *System Design*, *Testing & Quality*, *AI System Design*, *Cloud/AWS Deployment*)—never blocking graduation and never counting against the **3-Course Focus Cap**.
+   * **Bonus Elective / Reward Modules:** Optional deep-dive modules (e.g., *System Design*, *Testing & Quality*, *AI System Design*, *Cloud/AWS Deployment*)—never blocking graduation and never counting against the **3-Course Focus Cap**.
    * **Career & Interview Cracking / Mock Defense Finale:** Every course closes with **Portfolio & GitHub Optimization, ATS Resume/CV Review, LinkedIn Strategy, Local/Global Job Guidelines**, and a **Live Voice Mock Interview (or Mock Thesis Defense)** powered by **Professor Tou**.
 
 ---
 
-## 2. How Each ~2-Hour Class Is Assembled from YouTube
+## 2. How Each Class Is Assembled from YouTube
 
-Because YouTube rarely has a single 2-hour video covering all 6–10 syllabus bullets cleanly, the **Quality-First Multi-Language YouTube Sourcer** constructs each Class using one of two modes:
+One video rarely covers all 6–10 syllabus bullets, so a Class is split into numbered parts. The outline decides how many parts there are, not a fixed length.
 
-| Assembly Mode | When to Use | Target Runtime | Quality Requirements |
-| :--- | :--- | :--- | :--- |
-| **Mode A: Single Deep Lecture** | One credible masterclass or university lecture covers all Class bullets cleanly. | `90 – 120 mins` | `videoEmbeddable=true`, clear audio, high academic rigor, zero clickbait. |
-| **Mode B: Sequenced Sub-Videos** | Multiple focused lectures are needed to cover every syllabus bullet without fluff. | `3–6 sub-videos` totaling `~1.5 – 2.0 hours` | Ordered strictly as `Class X-1`, `Class X-2`, `Class X-3` matching the bullet sequence. |
+| Rule | Value |
+| :--- | :--- |
+| **Parts per class** | 1 to 8 videos (`MAX_CLASS_PARTS` in `src/lib/class-parts.ts`) |
+| **Numbering** | `7.1`, `7.2`, `7.3` … for Class 7, in the order of the bullets |
+| **Length of one video** | 6 minutes to 5 hours |
+| **Coverage** | Every bullet is taught by at least one part. `metadata.covers` on a video names its bullets, and the classroom shows the part numbers next to each bullet |
+| **Quality** | Public, embeddable, not limited to some countries, clear teaching, no clickbait |
+| **No filler** | Never add a video only to make a class longer. The same section of a video never appears twice in the catalog |
+
+**Course hours** (`totalHours`) are the real length of all videos, rounded to a whole hour. `npm run validate:content` rejects any other number, and publishing recalculates it.
 
 ### Quality-First Multi-Language Policy (Hindi / English / Bangla)
 1. **Equal Eligible Pools:** Treat **Hindi, English, and Bangla** as eligible high-quality pools. Never force any single language as a rigid primary tier; Hindi and English are broadly available, and Bangla is included whenever a strong Bangla lecture excels on the topic.
-2. **Multi-Language Search & Best-Fit Quality Scoring:** Search YouTube Data API v3 (`videoEmbeddable=true`) across candidate queries in **Hindi, English, and Bangla** for the class's `topic_bullets`. Score every candidate by **syllabus topic-bullet coverage, educator/university rigor (MIT OCW, Stanford, Harvard, UC Berkeley, CMU, Princeton, NPTEL, and top vetted Hindi/Bangla/English domain educators), clarity, and recency**—never by view count alone.
-3. **Pick the Best Language per Class (No Redundant Mixing):** Select whichever language (**Hindi**, **English**, or **Bangla**) delivers the highest quality and cleanest full coverage of that class's `topic_bullets`—either **1 deep `90–120 min` lecture** or **`3–6` sequenced sub-videos totaling `~1.5–2.0 hours`**. If one language already covers the topic bullets well, do **not** append redundant videos from another language. Only combine across languages if a specific sub-topic lacks quality coverage in the winning language.
-4. **Fallback Suggestions:** Populate `fallback_suggestions` (3 academic backups per video) using the highest-scoring runner-up videos across Hindi, English, and Bangla.
+2. **Multi-Language Search & Best-Fit Quality Scoring:** Collect candidates in **Hindi, English, and Bangla** for the class's `topic_bullets`, first from known playlists and trusted channels, then from a web search. Verify every candidate with the YouTube Data API (`videos.list`). YouTube's own search (`search.list`) stays off. Score every candidate by **syllabus topic-bullet coverage, educator/university rigor (MIT OCW, Stanford, Harvard, UC Berkeley, CMU, Princeton, NPTEL, and top vetted Hindi/Bangla/English domain educators), clarity, and recency**—never by view count alone.
+3. **Pick the Best Fit per Bullet (No Redundant Mixing):** Select whichever language (**Hindi**, **English**, or **Bangla**) teaches the `topic_bullets` best. If one language already covers them well, do **not** append redundant videos from another language. The Arabic, Chinese and Turkish courses prefer explanations in Bangla, and a video there must name the lesson's topic in its title.
+4. **Fallback Suggestions:** Populate `fallback_suggestions` (up to 3 academic backups per video) using the highest-scoring runner-up videos across Hindi, English, and Bangla.
 
 ---
 
@@ -49,8 +57,8 @@ Because YouTube rarely has a single 2-hour video covering all 6–10 syllabus bu
 
 Every generated `class` item must include:
 * `title`: Clear, outcome-focused title (e.g., *Class 19: SQL Joins & Relational Data Analysis*).
-* `topic_bullets`: Array of **6–10 exact concepts/tools** covered in that ~2-hour block.
-* `target_duration_minutes`: Default `120` (~2 hours).
+* `topic_bullets`: Array of **6–10 exact concepts/tools** covered in that class.
+* `target_duration_minutes`: Planned effort, default `120`. It isn't the length of the videos.
 * `learning_insights` (rendered in the default mid-section tab below the player):
   * `whyLearn`: Why this topic matters and what breaks without it.
   * `practicalConnection`: Concrete industry/research use case (real companies, papers, or production stacks).
@@ -64,10 +72,10 @@ Every generated `class` item must include:
 All items inside a Module live in a single ordered sequence (`module_items.order_index`) navigated via the **Right Syllabus Rail** (`Mission -> Module -> Items`) or the **`Previous` / `Next`** buttons directly below the stage (no separate `/arena` page):
 
 1. `instruction` *(optional)* — Environment setup, submission rules, or prerequisite notes.
-2. `class` — ~2-hour YouTube lecture (single video or sequenced sub-videos `1-1`, `1-2`, ...).
+2. `class` — YouTube class with up to 8 numbered parts (`1.1`, `1.2`, ...).
 3. `conceptual_session` *(optional)* — Mental-model deep dive, architecture walkthrough, or guided mini-project.
-4. `assignment` — Interleaved Hands-On Assignment (every 2–3 classes or mission-end assignment module).
-5. `quiz` — Mandatory **90% Anti-Cheat Module Quiz** right after the module's final class.
+4. `assignment` — Interleaved Hands-On Assignment (every 2–3 classes or mission-end assignment module). The next lesson waits for its approval.
+5. `quiz` — Mandatory **90% Anti-Cheat Module Quiz** right after the module's final class. One quiz per module.
 6. `project` — Module/Mission-End Applied Portfolio Project.
 7. `capstone` — Final Enterprise Capstone Project (or Thesis Manuscript).
 8. `mock_interview` — Closing Interview Cracking Week or Mock Thesis Defense paired with **Professor Tou Live Voice**.
@@ -78,10 +86,10 @@ All items inside a Module live in a single ordered sequence (`module_items.order
 
 | Area | Copy / Paste Policy | Protection Active |
 | :--- | :--- | :--- |
-| **Course Videos, Insights, Instructions & Quiz Prompts** | **Blocked** (Site-Wide `GlobalIntegrityGuard`) | `PrintScreen` deterrence, focus-blur, floating user-email watermark, Copyright Warning. |
+| **Course Videos, Insights, Instructions & Quiz Prompts** | **Blocked** (`GlobalIntegrityGuard`, inside the classroom) | `PrintScreen` deterrence, focus-blur, floating user-email watermark, Copyright Warning. |
 | **Active Inline Quiz** | **Strictly Blocked** | Locks Keep Notes, Right Syllabus Rail & Professor Tou; tab-switch immediately terminates attempt + 10-min cooldown. |
 | **Assignment / Project / Capstone Submission Box** | **Explicitly Allowed** (`data-allow-copy="true"`) | Learners can freely copy/paste GitHub URLs, live demo links, code snippets, and written answers inside the submission box. |
-| **Daily News & Blog Pages (`/news`, `/blog/admin`, `/blog/student`, `/blog/[slug]`)** | **Explicitly Allowed** (`data-allow-copy="true"`) | Visitors and learners can freely copy/paste article links, text, and comments. |
+| **Daily News & Blog Pages (`/news`, `/blog`, `/blog/[slug]`)** | **Explicitly Allowed** (`data-allow-copy="true"`) | Visitors and learners can freely copy/paste article links, text, and comments. |
 | **Utility Inputs (Drive/Docs Link, Keep Notes, Verify Search, BYOK)** | **Explicitly Allowed** (`data-allow-copy="true"`) | Smooth pasting of links, notes, tracking numbers, and API keys. |
 
 ---
@@ -97,25 +105,28 @@ All items inside a Module live in a single ordered sequence (`module_items.order
 * **Output (Zod-Validated JSON):** Course metadata, `roadmap_metadata` (for the public interactive visual roadmap at `/roadmap/[slug]`), Missions/Milestones, Tool/Domain Modules, optional Dual-Track branches, sequential `module_items` (Classes with 6–10 `topic_bullets` + `learning_insights`, Conceptual Sessions, Interleaved Assignments, Module Quizzes, Projects, Final Capstone, Bonus Electives, and Career/Defense Finale).
 
 ### Pass 2 — Assessment & YouTube Builder
-* Generates 12–15 high-rigor MCQ questions per Module Quiz (`pass_threshold: 90`) and structured rubrics for every Assignment, Project, and Capstone.
-* Executes **Quality-First Multi-Language YouTube Sourcing (Hindi / English / Bangla)** for every `class` and `conceptual_session`, picking the best-fit language per class and populating `class_videos` (`youtube_video_id`, `duration_seconds`, `order_index`) and `fallback_suggestions` (3 highest-scoring runner-up academic backups across Hindi, English, and Bangla).
+* Generates exactly **20 different MCQ questions** per Module Quiz (`pass_threshold: 90`, 20 minutes): 4 foundation, 5 concept, 5 application, 4 scenario and 2 advanced. Every question has four choices, an explanation, an objective and a difficulty.
+* Generates a 100-point rubric for every Assignment, Project, and Capstone.
+* Generated questions stay drafts (`draft: true`) and closed to learners until a reviewer approves them.
+* Executes **Quality-First Multi-Language YouTube Sourcing (Hindi / English / Bangla)** for every `class` and `conceptual_session`, one lesson per background step, populating `class_videos` (`youtube_video_id`, `duration_seconds`, `order_index`) and `fallback_suggestions` (up to 3 runner-up academic backups across Hindi, English, and Bangla). Nothing is published automatically.
 
 ---
 
-## 7. Phased Rollout & Ongoing Course Maintenance SOP
+## 7. Publishing & Ongoing Course Maintenance SOP
 
-1. **Phased Course Rollout Rule (Development Discipline):**
-   * **Phases 1–4 (Platform Buildout):** Seed only **1 lightweight demo course (`PL-DEMO-101`)** in `src/db/seed.ts` to verify all end-to-end workflows (9:00 PM drip, inline 90% quiz, inline assignment box, Gems, and Certificate PDF) quickly.
-   * **Phase 5 (Production Catalog Launch):** Generate, audit, and publish full production courses across **Science, Business, and Art** using the Admin Control Room (`/admin`).
-2. **Pre-Publish Audit (Admin Course Studio):**
-   * Verify every `class` combined runtime is `~1.5 – 2.0 hours` and every YouTube video embeds cleanly.
-   * Verify interleaved Assignments and Module Quizzes sit in exact sequential order.
+1. **Where courses live:** The files in `content/courses/<slug>/` are the open source of the catalog. The live site reads its own database. The [deployment guide](deployment_guide.md) explains how changes get there.
+2. **Pre-Publish Audit (Admin Course Studio):** The quality report must have no open issue:
+   * Every class has 6–10 outline points, complete Learning Insights, and 1–8 approved videos with a confirmed teaching language.
+   * Every module with classes has one quiz after its last class, with 20 different reviewed questions, 20 minutes and a 90% pass mark.
+   * Every assignment, project and capstone has a brief and a 100-point rubric. Each path has at least one assignment, one project and exactly one capstone.
+   * No video section is used twice, and YouTube confirms every video at the moment of publishing.
    * Enable only relevant **Opt-In Plugins** (`dsa_visualizer`, `leetcode`, `monaco`, `excalidraw`, `fde_roleplay`), set `max_playback_speed` (`2.0x` or `2.5x`), and publish.
 3. **Automated Daily Dead-Link Audit (`03:00 UTC` Cron):**
    * Batch-checks all active `class_videos.youtube_video_id` records via YouTube Data API v3.
-   * Marks broken/private videos as `broken`, auto-fetches 3 academic replacements, and queues them in the Admin **Dead-Link Audit Queue** for 1-click swap (zero learner progress lost).
+   * Marks broken/private videos as `broken` and queues them in the Admin **Dead-Link Audit Queue** with up to 3 suggestions. The admin checks and swaps the video (zero learner progress lost).
+   * Needs the Inngest keys. New suggestions also need YouTube searches, which are off on the live site.
 4. **Quarterly Syllabus Refresh:**
-   * Admin reviews outdated framework/tool versions (e.g., Next.js, LangGraph, Power BI updates), swaps sub-videos without resetting learner progress, and publishes an update in the **Admin Blog (`/blog/admin`)**.
+   * Admin reviews outdated framework/tool versions (e.g., Next.js, LangGraph, Power BI updates), swaps sub-videos without resetting learner progress, and publishes an update in the **Admin Blog (`/blog?tab=admin`)**.
 
 ---
 

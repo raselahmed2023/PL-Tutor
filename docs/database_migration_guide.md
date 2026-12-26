@@ -1,8 +1,27 @@
 # Database migration and draft staging
 
+Updated 26 December 2026. The live database has all seven migrations.
+
+|File|What it adds|
+|---|---|
+|`0000_baseline`|The original tables|
+|`0001_academy`|Playback, saved lesson, reports, YouTube cache and usage, request limits, links to an enrollment|
+|`0002_tiresome_red_shift`|Product Management and Product Design tracks|
+|`0003_steep_stepford_cuckoos`|Notices for learners|
+|`0004_powerful_gateway`|Reading links per lesson|
+|`0005_blog_likes`|Likes on blog articles|
+|`0006_course_access`|Full access to one course for one person|
+
+## Add a migration
+
+1. Change the schema in `src/db/schema/` and run `npm run db:generate -- --name=short_name`.
+2. Read the generated SQL. Prefer new tables and nullable columns, because the live code keeps running while the migration is applied.
+3. Run `npm run test:migrations`. It upgrades an old and an empty database in a temporary local cluster.
+4. Update the live database before the code is pushed. The [deployment guide](deployment_guide.md) has the steps.
+
 ## Choose the database path first
 
-The configured catalog was inspected read-only. It matched the pre-migration column and index check. No adoption or migration was applied to that database. A catalog export was stored outside the repository. It excludes identities, enrollments and all learner progress, so it cannot restore a service.
+A catalog export from `db:stage -- backup` excludes identities, enrollments and all learner progress, so it cannot restore a service.
 
 Before a shared upgrade, take a provider snapshot or full PostgreSQL backup, verify a restore on a separate database and record the recovery point. Pause writes and background jobs while applying the tested upgrade. Keep the database URL in protected configuration.
 
@@ -12,7 +31,7 @@ Before a shared upgrade, take a provider snapshot or full PostgreSQL backup, ver
 npm run db:migrate
 ```
 
-On a fresh **local development** database only, create the small published demo and optionally sixteen additional unpublished courses.
+On a fresh **local development** database only, create the small published demo and optionally the other 19 courses as unpublished drafts.
 
 ```powershell
 npm run db:seed
@@ -59,7 +78,7 @@ The staging wrapper uses a private local cluster on 127.0.0.1 port 55438. Files 
 For a **new** staging folder, run `npm run db:stage -- backup` and substitute the printed filename in the following commands. The import requires an empty clone. It removes publication and creator references and leaves original video assignments in the backup.
 
 ```powershell
-$backup = "catalog-backup-20261215.json"
+$backup = "catalog-backup-1797000000000.json"  # The name printed by the backup command
 npm run db:stage -- import $backup
 npm run db:stage -- checkpoints
 npm run db:stage -- complete-checkpoints
@@ -79,7 +98,7 @@ For the existing clone, resume from the last committed lesson. Do not reimport. 
 ```powershell
 npm run db:stage -- source --providers=playlist,web,local
 npm run db:stage -- review PL-AIE-401
-npm run db:stage -- report catalog-backup-20261215.json
+npm run db:stage -- report $backup
 ```
 
 The CLI checks the following providers in order until it can assemble a qualifying lesson. Use `--providers=playlist,web` or any other nonempty subset to restrict discovery.
@@ -94,4 +113,14 @@ Successful web hits and local IDs are cached by provider and query in `search-ca
 
 Use `--course=cs-foundation-c-cpp-dsa --limit=15 --dry-run` to preview at most 15 eligible lessons. Dry runs still use provider quota and update discovery caches and usage counters. Existing course codes are also supported as positional arguments. The wrapper saves a private `pre-source-*.json` backup before the first draft write, commits each lesson separately, and skips existing videos, editorial selections, protected references and unchanged completed attempts. Held IDs stay excluded. A provider outage leaves incomplete lessons retryable. If verification fails, the current lesson is left untouched and the command exits with an error.
 
-Repeat the same command after an interruption. Use `npm run db:stage -- source --course=complete-ai-engineering-course --retry --limit=2` to reconsider unresolved lessons even when their inputs are unchanged. A complete scan can still leave lessons without a qualifying playlist. Confirm the topic coverage, teaching language and quality in Course Studio before approval. The wrapper never promotes drafts. The reporting command rewrites the local Markdown reports from the clone and the specified snapshot.
+Repeat the same command after an interruption. Use `npm run db:stage -- source --course=complete-ai-engineering-course --retry --limit=2` to reconsider unresolved lessons even when their inputs are unchanged. A complete scan can still leave lessons without a qualifying playlist. Confirm the topic coverage, teaching language and quality in Course Studio before approval. The reporting command rewrites the local Markdown reports from the clone and the specified snapshot.
+
+### Copy staging to the course files and the live database
+
+```powershell
+npm run db:stage -- export-content      # Writes content/courses/*/videos.json and readings
+npm run db:stage -- promote --dry-run   # Compares with DATABASE_URL, writes nothing
+npm run db:stage -- promote --apply     # Copies to DATABASE_URL, one course at a time
+```
+
+`promote --apply` changes the live site at once when `DATABASE_URL` points there. Get the owner's approval and take a backup first.

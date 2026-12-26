@@ -1,3 +1,5 @@
+> **Older copy.** These are the first instructions the project was built with. The rules that apply now are in [AGENTS.md](../AGENTS.md).
+
 # AGENTS.md — PL Academy Engineering & Product Guardrails
 
 ## 1. Source of Truth & Architecture

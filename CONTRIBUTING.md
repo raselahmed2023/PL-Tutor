@@ -42,18 +42,20 @@ Every course lives in its own modular folder under `content/courses/<course-slug
 ```text
 content/courses/<course-slug>/
   ├── course.json      # Metadata, tracks, enabledPlugins, missions, modules, items
-  ├── videos.json      # Primary & backup 11-char YouTube video IDs per class
+  ├── videos.json      # Up to 8 YouTube videos per class, plus optional backups
   ├── readings.json    # Curated beginner-friendly Further Reading links (max 1–2 per class)
-  └── quizzes.json     # >= 20 MCQs per module checkpoint (90% pass gate)
+  └── quizzes.json     # Exactly 20 different MCQs per module quiz (90% pass gate)
 ```
 
 ### 1. Suggesting or Upgrading a Video (`videos.json`)
 PL Academy follows a **Topic-Discussion-First + Global Quality-First** policy:
 - Treat **English, Hindi, and Bangla** educators as equal high-quality pools (`PL-ARA-101`, `PL-CHN-101`, and `PL-TUR-101` prioritize Bangla explanations).
 - Any educational video between **6 minutes (`360`s) and 5 hours (`18000`s)** is eligible when it directly covers the class topic bullets clearly.
-- Pick **1–2 crisp, high-signal videos** per class (do not pad to hit arbitrary lengths).
+- Use as many videos as the outline needs, **up to 8 per class**. The site numbers them `7.1`, `7.2`, … in `orderIndex` order. Every video should cover at least one outline point that the others don't (do not pad to hit arbitrary lengths).
+- One video belongs to one class. Don't use the same video twice.
 - All video IDs must be **public** and **embeddable** (`11`-character YouTube IDs matching `^[A-Za-z0-9_-]{11}$`).
 - Optionally add up to 3 runner-up alternatives under `fallbackSuggestions`.
+- Update `totalHours` in `course.json`. It is the real length of all the course's videos, rounded to a whole hour. `npm run validate:content` prints the right number when it doesn't match.
 
 ### 2. Updating Recommended Blogs & Reading (`readings.json`)
 - Include **1–2** beginner-friendly official documentation links, technical blogs, or structured guides per `class` or `conceptual_session`.
@@ -65,7 +67,9 @@ PL Academy follows a **Topic-Discussion-First + Global Quality-First** policy:
 3. Follow curriculum rules:
    - Unique course `code` (`PL-XXX-NNN`) and `slug`.
    - Interleaved ordering: every `assignment` must follow a taught class/session and appear before any module `quiz`.
-   - Every non-bonus module with taught classes requires a `quiz` (`passThreshold: 90`) placed after the final class, containing **at least 20 distinct MCQs** across `foundation`, `concept`, `application`, `scenario`, and `advanced` skills.
+   - Every non-bonus module with taught classes requires a `quiz` (`passThreshold: 90`) placed after the final class, containing **exactly 20 distinct MCQs** across `foundation`, `concept`, `application`, `scenario`, and `advanced` skills.
+   - Mark new questions with `"draft": true`. Students can't open a quiz that holds draft questions, so a reviewer removes the mark after checking the answers.
+   - Every `assignment`, `project` and `capstone` rubric must add up to 100 points.
 4. Run validation before committing:
    ```powershell
    npm run validate:content
@@ -86,7 +90,7 @@ Community contributors can add interactive lesson tools cleanly via `src/compone
 
 ## Verification Checklist Before Opening a PR
 
-Run all checks locally:
+Run all checks locally. The same five run on GitHub for every pull request:
 ```powershell
 npm run validate:content
 npm run typecheck
