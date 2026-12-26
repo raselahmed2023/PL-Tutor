@@ -2305,7 +2305,7 @@
           "targetDurationMinutes": 120,
           "topicBullets": [
             "Security risks in AI-written code",
-            "ARTEX framework for AI code assurance",
+            "ARTEX: how AI-driven attacks work, and how to check AI-written code",
             "Hallucinated packages and dependency confusion",
             "Insecure defaults and secrets in generated code",
             "AI code review checklists",
@@ -2313,14 +2313,14 @@
             "Secure prompting and verification loops"
           ],
           "learningInsights": {
-            "whyLearn": "Class 46: ARTEX and AI-Written Code establishes why Security risks in AI-written code and ARTEX framework for AI code assurance matter in real professional work.",
+            "whyLearn": "Class 46: ARTEX and AI-Written Code establishes why security risks in AI-written code and AI-driven attack tools such as ARTEX matter in real professional work.",
             "practicalConnection": "AI-generated code accelerates delivery but can embed insecure patterns and fake dependencies.",
             "applications": [
               "Security risks in AI-written code in production or applied projects",
-              "ARTEX framework for AI code assurance in production or applied projects",
+              "Defending production systems against AI-driven attacks such as ARTEX",
               "Hallucinated packages and dependency confusion in production or applied projects"
             ],
-            "outcome": "Audit AI-written code using ARTEX-style verification and secure review practices."
+            "outcome": "Explain how AI-driven attacks such as ARTEX work, and audit AI-written code using secure review practices."
           },
           "instructionMarkdown": null,
           "pluginData": null,
