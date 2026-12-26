@@ -994,35 +994,35 @@ All courses require editorial review. The publication check recomputes the revis
 
 ### PL-ARA-101
 
-- M01 (দিন ১–৭): আরবি অক্ষর, হরকত, তানوين, সুকুন ও শাদ্দাহ / Day 01: আরবি বর্ণমালা পরিচিতি: ২৮টি অক্ষর — review teaching language, topic coverage and playlist quality.
-- M01 (দিন ১–৭): আরবি অক্ষর, হরকত, তানوين, সুকুন ও শাদ্দাহ / Day 01: আরবি বর্ণমালা পরিচিতি: ২৮টি অক্ষর — confirm teaching language and approve SLOOXcDEfr4
-- M01 (দিন ১–৭): আরবি অক্ষর, হরকত, তানوين, সুকুন ও শাদ্দাহ / Day 01: আরবি বর্ণমালা পরিচিতি: ২৮টি অক্ষর — confirm teaching language and approve DSMI5nmKVmE
-- M01 (দিন ১–৭): আরবি অক্ষর, হরকত, তানوين, সুকুন ও শাদ্দাহ / Day 01: আরবি বর্ণমালা পরিচিতি: ২৮টি অক্ষর — confirm teaching language and approve ICnTD0kGb0Y
-- M01 (দিন ১–৭): আরবি অক্ষর, হরকত, তানوين, সুকুন ও শাদ্দাহ / Day 02: অক্ষরের রূপ: আলাদা, শুরু, মধ্য, শেষ — review teaching language, topic coverage and playlist quality.
-- M01 (দিন ১–৭): আরবি অক্ষর, হরকত, তানوين, সুকুন ও শাদ্দাহ / Day 02: অক্ষরের রূপ: আলাদা, শুরু, মধ্য, শেষ — confirm teaching language and approve 0FpqFZlmvhE
-- M01 (দিন ১–৭): আরবি অক্ষর, হরকত, তানوين, সুকুন ও শাদ্দাহ / Day 02: অক্ষরের রূপ: আলাদা, শুরু, মধ্য, শেষ — confirm teaching language and approve M0awygRqI0g
-- M01 (দিন ১–৭): আরবি অক্ষর, হরকত, তানوين, সুকুন ও শাদ্দাহ / Day 02: অক্ষরের রূপ: আলাদা, শুরু, মধ্য, শেষ — confirm teaching language and approve CAZiRbfsEm0
-- M01 (দিন ১–৭): আরবি অক্ষর, হরকত, তানوين, সুকুন ও শাদ্দাহ / Day 03: হরকত: ফাতহা, কাসরা, দাম্মা — review teaching language, topic coverage and playlist quality.
-- M01 (দিন ১–৭): আরবি অক্ষর, হরকত, তানوين, সুকুন ও শাদ্দাহ / Day 03: হরকত: ফাতহা, কাসরা, দাম্মা — confirm teaching language and approve upFLVOImuwg
-- M01 (দিন ১–৭): আরবি অক্ষর, হরকত, তানوين, সুকুন ও শাদ্দাহ / Day 03: হরকত: ফাতহা, কাসরা, দাম্মা — confirm teaching language and approve b_sN1Cx_OKg
-- M01 (দিন ১–৭): আরবি অক্ষর, হরকত, তানوين, সুকুন ও শাদ্দাহ / Day 03: হরকত: ফাতহা, কাসরা, দাম্মা — confirm teaching language and approve wdyOzxGQ1Ww
-- M01 (দিন ১–৭): আরবি অক্ষর, হরকত, তানوين, সুকুন ও শাদ্দাহ / Day 04: তানوين, সুকুন ও শাদ্দাহ — review teaching language, topic coverage and playlist quality.
-- M01 (দিন ১–৭): আরবি অক্ষর, হরকত, তানوين, সুকুন ও শাদ্দাহ / Day 04: তানوين, সুকুন ও শাদ্দাহ — confirm teaching language and approve lhxHSOHSz30
-- M01 (দিন ১–৭): আরবি অক্ষর, হরকত, তানوين, সুকুন ও শাদ্দাহ / Day 04: তানوين, সুকুন ও শাদ্দাহ — confirm teaching language and approve osOnG7UiOPM
-- M01 (দিন ১–৭): আরবি অক্ষর, হরকত, তানوين, সুকুন ও শাদ্দাহ / Day 04: তানوين, সুকুন ও শাদ্দাহ — confirm teaching language and approve wldLev9wHXw
-- M01 (দিন ১–৭): আরবি অক্ষর, হরকত, তানوين, সুকুন ও শাদ্দাহ / Day 05: সংযুক্ত অক্ষর ও অ-সংযোগকারী — review teaching language, topic coverage and playlist quality.
-- M01 (দিন ১–৭): আরবি অক্ষর, হরকত, তানوين, সুকুন ও শাদ্দাহ / Day 05: সংযুক্ত অক্ষর ও অ-সংযোগকারী — confirm teaching language and approve laZzO1vZDwQ
-- M01 (দিন ১–৭): আরবি অক্ষর, হরকত, তানوين, সুকুন ও শাদ্দাহ / Day 05: সংযুক্ত অক্ষর ও অ-সংযোগকারী — confirm teaching language and approve d0MmPwqk39k
-- M01 (দিন ১–৭): আরবি অক্ষর, হরকত, তানوين, সুকুন ও শাদ্দাহ / Day 05: সংযুক্ত অক্ষর ও অ-সংযোগকারী — confirm teaching language and approve X9Y7eJn-IvQ
-- M01 (দিন ১–৭): আরবি অক্ষর, হরকত, তানوين, সুকুন ও শাদ্দাহ / Day 06: ছোট হরকতযুক্ত শব্দ জোরে পড়া — review teaching language, topic coverage and playlist quality.
-- M01 (দিন ১–৭): আরবি অক্ষর, হরকত, তানوين, সুকুন ও শাদ্দাহ / Day 06: ছোট হরকতযুক্ত শব্দ জোরে পড়া — confirm teaching language and approve SYJYd6WXR3o
-- M01 (দিন ১–৭): আরবি অক্ষর, হরকত, তানوين, সুকুন ও শাদ্দাহ / Day 06: ছোট হরকতযুক্ত শব্দ জোরে পড়া — confirm teaching language and approve 2P7S4VWPhLE
-- M01 (দিন ১–৭): আরবি অক্ষর, হরকত, তানوين, সুকুন ও শাদ্দাহ / Day 06: ছোট হরকতযুক্ত শব্দ জোরে পড়া — confirm teaching language and approve sRxNxcmmEU0
-- M01 (দিন ১–৭): আরবি অক্ষর, হরকত, তানوين, সুকুন ও শাদ্দাহ / Day 07: লিপি ও হরকত পাঠ ড্রিল — review teaching language, topic coverage and playlist quality.
-- M01 (দিন ১–৭): আরবি অক্ষর, হরকত, তানوين, সুকুন ও শাদ্দাহ / Day 07: লিপি ও হরকত পাঠ ড্রিল — confirm teaching language and approve ySd13-U9lus
-- M01 (দিন ১–৭): আরবি অক্ষর, হরকত, তানوين, সুকুন ও শাদ্দাহ / Day 07: লিপি ও হরকত পাঠ ড্রিল — confirm teaching language and approve PeH4dm_W5YU
-- M01 (দিন ১–৭): আরবি অক্ষর, হরকত, তানوين, সুকুন ও শাদ্দাহ / Day 07: লিপি ও হরকত পাঠ ড্রিল — confirm teaching language and approve Y6sL2g0OMMo
-- M01 (দিন ১–৭): আরবি অক্ষর, হরকত, তানوين, সুকুন ও শাদ্দাহ / Quiz 01: আরবি অক্ষর, হরকত, তানوين, সুকুন ও শাদ্দাহ (৯০% গেট) — review the draft questions and confirm their educational accuracy.
+- M01 (দিন ১–৭): আরবি অক্ষর, হরকত, তানভীন, সুকুন ও শাদ্দাহ / Day 01: আরবি বর্ণমালা পরিচিতি: ২৮টি অক্ষর — review teaching language, topic coverage and playlist quality.
+- M01 (দিন ১–৭): আরবি অক্ষর, হরকত, তানভীন, সুকুন ও শাদ্দাহ / Day 01: আরবি বর্ণমালা পরিচিতি: ২৮টি অক্ষর — confirm teaching language and approve SLOOXcDEfr4
+- M01 (দিন ১–৭): আরবি অক্ষর, হরকত, তানভীন, সুকুন ও শাদ্দাহ / Day 01: আরবি বর্ণমালা পরিচিতি: ২৮টি অক্ষর — confirm teaching language and approve DSMI5nmKVmE
+- M01 (দিন ১–৭): আরবি অক্ষর, হরকত, তানভীন, সুকুন ও শাদ্দাহ / Day 01: আরবি বর্ণমালা পরিচিতি: ২৮টি অক্ষর — confirm teaching language and approve ICnTD0kGb0Y
+- M01 (দিন ১–৭): আরবি অক্ষর, হরকত, তানভীন, সুকুন ও শাদ্দাহ / Day 02: অক্ষরের রূপ: আলাদা, শুরু, মধ্য, শেষ — review teaching language, topic coverage and playlist quality.
+- M01 (দিন ১–৭): আরবি অক্ষর, হরকত, তানভীন, সুকুন ও শাদ্দাহ / Day 02: অক্ষরের রূপ: আলাদা, শুরু, মধ্য, শেষ — confirm teaching language and approve 0FpqFZlmvhE
+- M01 (দিন ১–৭): আরবি অক্ষর, হরকত, তানভীন, সুকুন ও শাদ্দাহ / Day 02: অক্ষরের রূপ: আলাদা, শুরু, মধ্য, শেষ — confirm teaching language and approve M0awygRqI0g
+- M01 (দিন ১–৭): আরবি অক্ষর, হরকত, তানভীন, সুকুন ও শাদ্দাহ / Day 02: অক্ষরের রূপ: আলাদা, শুরু, মধ্য, শেষ — confirm teaching language and approve CAZiRbfsEm0
+- M01 (দিন ১–৭): আরবি অক্ষর, হরকত, তানভীন, সুকুন ও শাদ্দাহ / Day 03: হরকত: ফাতহা, কাসরা, দাম্মা — review teaching language, topic coverage and playlist quality.
+- M01 (দিন ১–৭): আরবি অক্ষর, হরকত, তানভীন, সুকুন ও শাদ্দাহ / Day 03: হরকত: ফাতহা, কাসরা, দাম্মা — confirm teaching language and approve upFLVOImuwg
+- M01 (দিন ১–৭): আরবি অক্ষর, হরকত, তানভীন, সুকুন ও শাদ্দাহ / Day 03: হরকত: ফাতহা, কাসরা, দাম্মা — confirm teaching language and approve b_sN1Cx_OKg
+- M01 (দিন ১–৭): আরবি অক্ষর, হরকত, তানভীন, সুকুন ও শাদ্দাহ / Day 03: হরকত: ফাতহা, কাসরা, দাম্মা — confirm teaching language and approve wdyOzxGQ1Ww
+- M01 (দিন ১–৭): আরবি অক্ষর, হরকত, তানভীন, সুকুন ও শাদ্দাহ / Day 04: তানভীন, সুকুন ও শাদ্দাহ — review teaching language, topic coverage and playlist quality.
+- M01 (দিন ১–৭): আরবি অক্ষর, হরকত, তানভীন, সুকুন ও শাদ্দাহ / Day 04: তানভীন, সুকুন ও শাদ্দাহ — confirm teaching language and approve lhxHSOHSz30
+- M01 (দিন ১–৭): আরবি অক্ষর, হরকত, তানভীন, সুকুন ও শাদ্দাহ / Day 04: তানভীন, সুকুন ও শাদ্দাহ — confirm teaching language and approve osOnG7UiOPM
+- M01 (দিন ১–৭): আরবি অক্ষর, হরকত, তানভীন, সুকুন ও শাদ্দাহ / Day 04: তানভীন, সুকুন ও শাদ্দাহ — confirm teaching language and approve wldLev9wHXw
+- M01 (দিন ১–৭): আরবি অক্ষর, হরকত, তানভীন, সুকুন ও শাদ্দাহ / Day 05: সংযুক্ত অক্ষর ও অ-সংযোগকারী — review teaching language, topic coverage and playlist quality.
+- M01 (দিন ১–৭): আরবি অক্ষর, হরকত, তানভীন, সুকুন ও শাদ্দাহ / Day 05: সংযুক্ত অক্ষর ও অ-সংযোগকারী — confirm teaching language and approve laZzO1vZDwQ
+- M01 (দিন ১–৭): আরবি অক্ষর, হরকত, তানভীন, সুকুন ও শাদ্দাহ / Day 05: সংযুক্ত অক্ষর ও অ-সংযোগকারী — confirm teaching language and approve d0MmPwqk39k
+- M01 (দিন ১–৭): আরবি অক্ষর, হরকত, তানভীন, সুকুন ও শাদ্দাহ / Day 05: সংযুক্ত অক্ষর ও অ-সংযোগকারী — confirm teaching language and approve X9Y7eJn-IvQ
+- M01 (দিন ১–৭): আরবি অক্ষর, হরকত, তানভীন, সুকুন ও শাদ্দাহ / Day 06: ছোট হরকতযুক্ত শব্দ জোরে পড়া — review teaching language, topic coverage and playlist quality.
+- M01 (দিন ১–৭): আরবি অক্ষর, হরকত, তানভীন, সুকুন ও শাদ্দাহ / Day 06: ছোট হরকতযুক্ত শব্দ জোরে পড়া — confirm teaching language and approve SYJYd6WXR3o
+- M01 (দিন ১–৭): আরবি অক্ষর, হরকত, তানভীন, সুকুন ও শাদ্দাহ / Day 06: ছোট হরকতযুক্ত শব্দ জোরে পড়া — confirm teaching language and approve 2P7S4VWPhLE
+- M01 (দিন ১–৭): আরবি অক্ষর, হরকত, তানভীন, সুকুন ও শাদ্দাহ / Day 06: ছোট হরকতযুক্ত শব্দ জোরে পড়া — confirm teaching language and approve sRxNxcmmEU0
+- M01 (দিন ১–৭): আরবি অক্ষর, হরকত, তানভীন, সুকুন ও শাদ্দাহ / Day 07: লিপি ও হরকত পাঠ ড্রিল — review teaching language, topic coverage and playlist quality.
+- M01 (দিন ১–৭): আরবি অক্ষর, হরকত, তানভীন, সুকুন ও শাদ্দাহ / Day 07: লিপি ও হরকত পাঠ ড্রিল — confirm teaching language and approve ySd13-U9lus
+- M01 (দিন ১–৭): আরবি অক্ষর, হরকত, তানভীন, সুকুন ও শাদ্দাহ / Day 07: লিপি ও হরকত পাঠ ড্রিল — confirm teaching language and approve PeH4dm_W5YU
+- M01 (দিন ১–৭): আরবি অক্ষর, হরকত, তানভীন, সুকুন ও শাদ্দাহ / Day 07: লিপি ও হরকত পাঠ ড্রিল — confirm teaching language and approve Y6sL2g0OMMo
+- M01 (দিন ১–৭): আরবি অক্ষর, হরকত, তানভীন, সুকুন ও শাদ্দাহ / Quiz 01: আরবি অক্ষর, হরকত, তানভীন, সুকুন ও শাদ্দাহ (৯০% গেট) — review the draft questions and confirm their educational accuracy.
 - M02 (দিন ৮–১৫): সূর্য/চন্দ্র অক্ষর, মাখারিজ, অভিবাদন ও পরিচয় / Day 08: সূর্য ও চন্দ্র অক্ষর (الشمسية والقمرية) — review teaching language, topic coverage and playlist quality.
 - M02 (দিন ৮–১৫): সূর্য/চন্দ্র অক্ষর, মাখারিজ, অভিবাদন ও পরিচয় / Day 08: সূর্য ও চন্দ্র অক্ষর (الشمسية والقمرية) — confirm teaching language and approve kPXrfJrNAvA
 - M02 (দিন ৮–১৫): সূর্য/চন্দ্র অক্ষর, মাখারিজ, অভিবাদন ও পরিচয় / Day 08: সূর্য ও চন্দ্র অক্ষর (الشمسية والقمرية) — confirm teaching language and approve vCyCaK_qpdA

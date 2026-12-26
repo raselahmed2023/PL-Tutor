@@ -1,6 +1,6 @@
 # Testing report
 
-Updated 26 December 2026. These are the results for the version with the corrected quizzes, on Windows 11 with Node 24.19.0, npm 11.17.0 and an installed Chrome.
+Updated 26 December 2026. These are the results for the version after the full check of the site, on Windows 11 with Node 24.19.0, npm 11.17.0 and an installed Chrome.
 
 ## Results
 
@@ -9,15 +9,16 @@ Updated 26 December 2026. These are the results for the version with the correct
 |`npm run validate:content`|The files in `content/courses/`|20 courses, 665 classes, 1,330 reading links and 165 quizzes, 0 errors|
 |`npm run typecheck`|Routes and TypeScript|No errors|
 |`npm run lint`|ESLint|No errors or warnings|
-|`npm test`|Rules, without a browser|85 passed, 0 failed|
+|`npm test`|Rules, without a browser|89 passed, 0 failed|
 |`npm run build`|Production build|Passed|
 |`npm run test:migrations`|All migrations on an old and an empty database|Passed|
 |`npm run test:journey`|A learner from enrollment to certificate|Passed|
+|`npm run test:access`|Who can open each page and API route|Passed, 4 private pages and 56 API methods|
 |`npm run test:portal`|Signed-in pages in Chrome|Passed, 8 views at 10 screen widths|
 |`npm run test:viewports`|Public pages in Chrome|Passed, 11 pages at 10 screen widths|
 |`npm run test:publication`|Publishing a course, with real YouTube data|Passed|
 
-GitHub runs the first five on every push to `main` and on every pull request. Run the other five yourself before a release.
+GitHub runs the first five on every push to `main` and on every pull request. Run the other six yourself before a release.
 
 ## Run the longer checks
 
@@ -25,6 +26,7 @@ GitHub runs the first five on every push to `main` and on every pull request. Ru
 npm run build                        # The checks below start the built site
 npm run test:migrations
 npm run test:journey
+npm run test:access
 $env:PLAYWRIGHT_CHANNEL = "chrome"   # Use the installed Chrome
 npm run test:portal
 npm run test:viewports
@@ -48,6 +50,12 @@ Each command creates its own temporary PostgreSQL database on your computer and 
 * An admin opens more than three courses with nothing locked.
 * A person with full access can use later lessons, homework and quizzes at once and still has three free places. Unknown people, admins and unpublished courses are refused. When the access ends, the lessons lock again and the progress stays.
 
+**Private pages and API routes.** The check finds every page and route in `src/app` and asks for each one as a visitor, with a forged and an expired session, as a learner and as an admin.
+
+* Private pages lead to the sign-in page, and only an admin gets the control room.
+* Private API methods refuse visitors, admin methods refuse learners, and nobody can read or change another person's notes, quiz attempts or articles. A removed admin role and a closed session count at once.
+* A new route counts as private until it's added to the public list, so a forgotten check fails the test.
+
 **Signed-in pages.** Dashboard, analytics, notifications, classroom, control room, the Course Access tab, blog and an article. The check also sends a syllabus request, searches the syllabus on a phone, creates a draft course, gives and removes full access, likes and comments on articles, moderates them, stores an API key for one tab and signs out.
 
 **Public pages.** Homepage, catalog, course, roadmaps, certificate search and certificate, sign-in, both blog feeds and news. The check also covers the phone menu, the way back after sign-in and the redirect of private pages.
@@ -59,8 +67,9 @@ Each command creates its own temporary PostgreSQL database on your computer and 
 ## Checked once for this release
 
 * All 20 courses were opened by an admin in a temporary database. No lesson was locked, and both paths of the two-path courses could be chosen.
-* The quiz copy ran on a temporary database filled from a live backup. Then all 165 quizzes were opened and passed on the built site, and a learner's next module opened after the first quiz.
-* Every page was scanned in the dark and light theme for text that is hard to read. The scan led to fixes on the sign-in page, dashboard, notifications, analytics, roadmaps, certificate pages and control room.
+* The planned update of the live database ran on a temporary database filled from a live backup: spelling, quizzes, texts, reading links, one video length and course hours. Learner records stayed the same, and a second run changed nothing. Then all 165 quizzes were opened and passed on the built site, and a learner's next module opened after the first quiz.
+* Every page was scanned in the dark and light theme for text that is hard to read. The scan includes running, unanswered and failed quizzes, homework in every state, the phone syllabus, Professor Tou and all tabs of the control room. It found 39 spots with pale text, and they are corrected.
+* All 3,794 videos and spare videos still exist on YouTube and can be embedded. Of the 62 different reading addresses, 55 answer normally and 7 refuse automatic requests.
 
 ## Not tested yet
 

@@ -1,6 +1,6 @@
 # Database migration and draft staging
 
-Updated 26 December 2026. The live database has all seven migrations.
+Updated 26 December 2026. The live database has the migrations up to `0006`. The last one only adds two indexes, and the code works without it.
 
 |File|What it adds|
 |---|---|
@@ -11,6 +11,7 @@ Updated 26 December 2026. The live database has all seven migrations.
 |`0004_powerful_gateway`|Reading links per lesson|
 |`0005_blog_likes`|Likes on blog articles|
 |`0006_course_access`|Full access to one course for one person|
+|`0007_learner_indexes`|Faster search for a learner's notes and running quizzes|
 
 ## Add a migration
 
@@ -55,7 +56,7 @@ npm run db:baseline -- --apply
 npm run db:migrate
 ```
 
-The adoption command inserts the first migration hash and timestamp into the journal exactly once. It does not execute the original table creation statements. For a database with the matching Drizzle history already recorded, skip adoption and run only `npm run db:migrate`. Never use `db:push`, a reset or an edited journal to work around a failed check.
+The adoption command inserts the first migration hash and timestamp into the journal exactly once. It does not execute the original table creation statements. For a database with the matching Drizzle history already recorded, skip adoption and run only `npm run db:migrate`. Never use `drizzle-kit push`, a reset or an edited journal to work around a failed check.
 
 ## Validate the upgrade
 
@@ -73,7 +74,7 @@ Compare row counts, issued tracking numbers, awards and learner access with the 
 
 ## Isolated video and checkpoint staging
 
-The staging wrapper uses a private local cluster on 127.0.0.1 port 55438. Files live under `%LOCALAPPDATA%\PL-Academy\staging` on Windows or the home directory fallback. Keep this directory private. Run one staging command at a time. Only `backup` reads the configured source database, in a read-only repeatable-read transaction. The other commands run against the local clone.
+The staging wrapper uses a private local cluster on 127.0.0.1 port 55438. Files live under `%LOCALAPPDATA%\PL-Academy\staging` on Windows or the home directory fallback. Keep this directory private. Run one staging command at a time. `backup` reads the configured source database in a read-only repeatable-read transaction. `promote` compares the clone with that database, and `promote --apply` writes to it. The other commands use only the local clone.
 
 For a **new** staging folder, run `npm run db:stage -- backup` and substitute the printed filename in the following commands. The import requires an empty clone. It removes publication and creator references and leaves original video assignments in the backup.
 
@@ -120,7 +121,7 @@ Repeat the same command after an interruption. Use `npm run db:stage -- source -
 ```powershell
 npm run db:stage -- export-content      # Writes content/courses/*/videos.json and readings
 npm run db:stage -- promote --dry-run   # Compares with DATABASE_URL, writes nothing
-npm run db:stage -- promote --apply     # Copies to DATABASE_URL, one course at a time
+npm run db:stage -- promote --apply     # Copies to DATABASE_URL, all courses in one step
 ```
 
 `promote --apply` changes the live site at once when `DATABASE_URL` points there. Get the owner's approval and take a backup first.

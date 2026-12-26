@@ -1,6 +1,6 @@
 # Database Design: PL Academy
 
-Updated 26 December 2026. The source of truth is `src/db/schema/`. This page describes migrations `0000`–`0006`.
+Updated 26 December 2026. The source of truth is `src/db/schema/`. This page describes migrations `0000`–`0007`.
 
 ## 1. Core Database Decisions
 
@@ -306,5 +306,6 @@ Updated 26 December 2026. The source of truth is `src/db/schema/`. This page des
 | `0004_powerful_gateway` | `module_items.reading_resources`. |
 | `0005_blog_likes` | `blog_likes`. |
 | `0006_course_access` | `enrollments.full_access_at` and `enrollments.full_access_by`. |
+| `0007_learner_indexes` | Indexes `lesson_notes(user_id, module_item_id)` and `quiz_attempts(user_id, started_at)`. |
 
-All seven are applied on the live database. The [migration guide](database_migration_guide.md) explains how to add the next one.
+All but the last one are applied on the live database. The code works without it. The [migration guide](database_migration_guide.md) explains how to add the next one.

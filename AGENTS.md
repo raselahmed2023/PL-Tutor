@@ -11,7 +11,7 @@ Before creating or modifying any code, always review the specification documents
 - `content/courses/<slug>/` & `content/schemas/course.schema.json` — Open-source per-course JSON bundles (`course.json`, `videos.json`, `readings.json`, `quizzes.json`) loaded idempotently by `src/db/seed.ts` and validated via `npm run validate:content`.
 
 ### Core Tech Stack
-- **Framework:** Next.js (App Router, TypeScript), Tailwind CSS, shadcn/ui
+- **Framework:** Next.js (App Router, TypeScript), Tailwind CSS and CSS modules, no component library
 - **Auth:** Better Auth (Google, GitHub, Facebook OAuth + Signed JWT Cookie Cache)
 - **Database:** PostgreSQL (Neon / Supabase / embedded local PG) + Drizzle ORM
 - **AI & Voice:** Vercel AI SDK (Gemini, OpenAI, Anthropic with client-only BYOK headers) + Gemini Multimodal Live API

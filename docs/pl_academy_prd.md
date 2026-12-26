@@ -130,7 +130,7 @@ Updated 26 December 2026.
 ---
 
 ## 11. Technical Stack
-* **Framework & Styling:** TypeScript, Next.js (App Router), Tailwind CSS, shadcn/ui
+* **Framework & Styling:** TypeScript, Next.js (App Router), Tailwind CSS and CSS modules
 * **Auth & Database:** Better Auth (Google, GitHub, Facebook OAuth + Signed JWT Cookie Cache), PostgreSQL (Neon on the live site), Drizzle ORM
 * **AI, Email & Jobs:** Vercel AI SDK (Gemini, OpenAI, Anthropic + client-only BYOK), Gemini Multimodal Live API, Resend (Welcome Emails), Inngest (async Curriculum Engine & daily dead-link cron)
 * **Video, PDF & Hosting:** YouTube Data API v3, YouTube IFrame Player API, `@react-pdf/renderer`, Vercel

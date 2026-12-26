@@ -74,7 +74,7 @@ PL Academy uses a **Modular Monolith + Async Worker** architecture built in **10
 * Completing today's class within 24h logs `completed_on_time = true`, increments `current_streak`, and credits `+10 Gems`. Passing a Module Quiz (`>= 90%`) credits `+25 Gems` and unlocks the next module.
 
 ### E. Daily Dead-Link Audit & On-The-Fly Certificates
-* Inngest daily cron (`0 3 * * *`) checks all active `class_videos.youtube_video_id` records, marks unavailable ones as `broken`, and keeps up to 3 replacement suggestions for the admin. New suggestions need YouTube searches, which are switched off on the live site (`YOUTUBE_SEARCH_BUDGET=0`).
+* Inngest daily cron (`0 3 * * *`) checks all `class_videos.youtube_video_id` records, marks unavailable ones as `broken` and returning ones as `active`, and keeps up to 3 replacement suggestions for the admin. New suggestions need YouTube searches, which are switched off on the live site (`YOUTUBE_SEARCH_BUDGET=0`).
 * Certificates render on-the-fly via `GET /api/certificates/[trackingNo]/pdf` with small corner QR code, Islamic geometric girih watermark, Tracking Number, and dual signatures (**Professor YT**, **Professor Tou**), verified publicly at `/verify/[trackingNo]`.
 * A certificate is issued when all required classes are complete, every quiz is passed with at least 90%, and all module projects and the one final capstone are approved. Bonus electives and the other branch don't count.
 

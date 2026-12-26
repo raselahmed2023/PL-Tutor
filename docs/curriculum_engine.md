@@ -64,6 +64,7 @@ Every generated `class` item must include:
   * `practicalConnection`: Concrete industry/research use case (real companies, papers, or production stacks).
   * `applications`: 3–5 common real-world application areas.
   * `outcome`: Exact capability the learner gains by the end of the class.
+  * Don't repeat the title or an outline point. The classroom hides such sentences, because the page already shows both.
 
 ---
 
@@ -109,6 +110,7 @@ All items inside a Module live in a single ordered sequence (`module_items.order
 * Generates a 100-point rubric for every Assignment, Project, and Capstone.
 * Generated questions stay drafts (`draft: true`) and closed to learners until a reviewer approves them.
 * Executes **Quality-First Multi-Language YouTube Sourcing (Hindi / English / Bangla)** for every `class` and `conceptual_session`, one lesson per background step, populating `class_videos` (`youtube_video_id`, `duration_seconds`, `order_index`) and `fallback_suggestions` (up to 3 runner-up academic backups across Hindi, English, and Bangla). Nothing is published automatically.
+* A run that fails saves no draft. It opens the request again and sends the admin a notice. An admin can also restart a request that got stuck.
 
 ---
 
@@ -122,7 +124,7 @@ All items inside a Module live in a single ordered sequence (`module_items.order
    * No video section is used twice, and YouTube confirms every video at the moment of publishing.
    * Enable only relevant **Opt-In Plugins** (`dsa_visualizer`, `leetcode`, `monaco`, `excalidraw`, `fde_roleplay`), set `max_playback_speed` (`2.0x` or `2.5x`), and publish.
 3. **Automated Daily Dead-Link Audit (`03:00 UTC` Cron):**
-   * Batch-checks all active `class_videos.youtube_video_id` records via YouTube Data API v3.
+   * Batch-checks all `class_videos.youtube_video_id` records via YouTube Data API v3. A video that is back becomes `active` again.
    * Marks broken/private videos as `broken` and queues them in the Admin **Dead-Link Audit Queue** with up to 3 suggestions. The admin checks and swaps the video (zero learner progress lost).
    * Needs the Inngest keys. New suggestions also need YouTube searches, which are off on the live site.
 4. **Quarterly Syllabus Refresh:**

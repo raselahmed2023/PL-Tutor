@@ -14,7 +14,7 @@ PL-Tutor/
 │   ├── courses/<slug>/       # course.json, videos.json, readings.json, quizzes.json (20 courses)
 │   └── schemas/              # course.schema.json
 ├── docs/                     # Product, design, operations and status documents
-├── drizzle/                  # SQL migrations 0000–0006 and their snapshots
+├── drizzle/                  # SQL migrations 0000–0007 and their snapshots
 ├── scripts/                  # Content checks, video staging, browser tests
 ├── src/                      # Application code (see below)
 ├── tests/                    # Unit tests (node:test)
@@ -37,7 +37,7 @@ src/
 │   ├── globals.css                       # Tailwind, colours for the dark and light theme
 │   ├── error.tsx, loading.tsx
 │   ├── not-found.tsx                     # Boiling beaker 404 page
-│   ├── robots.ts, sitemap.ts, icon.svg
+│   ├── robots.ts, sitemap.ts, icon.svg, favicon.ico, apple-icon.png
 │   │
 │   ├── (public)/                         # No login needed
 │   │   ├── layout.tsx, public.css        # Navbar and footer
@@ -68,7 +68,7 @@ src/
 │   ├── courses/                          # CourseCatalogGrid, EnrollButton
 │   ├── roadmap/                          # InteractiveRoadmapCanvas, RoadmapShowcase
 │   ├── workspace/                        # LearningWorkspace, InlineStageRenderer, InlineQuizStage,
-│   │                                     # YouTubeClassPlayer, RightSyllabusRail, Rubric
+│   │                                     # YouTubeClassPlayer, RightSyllabusRail, Rubric, draft.ts (unsent texts)
 │   ├── plugins/                          # registry.ts, DsaVisualizer, LeetCodePractice, WorkspaceCompanion
 │   ├── tou/                              # ProfessorTou, live-voice.ts
 │   ├── dashboard/                        # DashboardClient
@@ -113,7 +113,7 @@ src/
 │   ├── quiz-service.ts, gems-service.ts, analytics-service.ts
 │   ├── badge-service.ts, certificate-service.ts, cert-pdf-template.tsx, verification.ts
 │   ├── course-studio.ts, course-quality.ts, curriculum-engine.ts, drive-link-parser.ts, admin-service.ts
-│   ├── youtube-api.ts, youtube-sourcer.ts, video-job.ts, video-verification.ts, blocked-matches.ts
+│   ├── youtube-api.ts, youtube-sourcer.ts, video-job.ts, video-status.ts, video-verification.ts, blocked-matches.ts
 │   └── ai-router.ts, tou-access.ts, blogs.ts, blog-api.ts, news-aggregator.ts, public-courses.ts, email.ts
 │
 ├── db/
@@ -124,7 +124,8 @@ src/
 │
 ├── inngest/                              # generate-course, daily-dead-link-audit
 └── lib/                                  # Rules and types shared by server and browser: class-parts, course-hours,
-                                          # tracks, playback, studio, course-content, assessment-quality, blog, …
+                                          # tracks, playback, studio, course-content, assessment-quality, blog,
+                                          # site (page titles and share cards), learning-insights, …
 ```
 
 Code in `src/server/` and `src/db/` runs only on the server. Browser components use the API routes and import shared rules from `src/lib/`.
@@ -141,8 +142,10 @@ Code in `src/server/` and `src/db/` runs only on the server. Browser components 
 | `npm run test:journey` | `scripts/learner-journey.ts` | Enrollment to certificate, against the built app |
 | `npm run test:portal` | `scripts/check-portal.ts` | Signed-in pages in a browser |
 | `npm run test:viewports` | `scripts/check-viewports.ts` | Public pages at ten screen widths |
+| `npm run test:access` | `scripts/check-access.ts` | Private pages and API routes refuse everyone who isn't allowed in |
 | `npm run test:publication` | `scripts/verify-publication.ts` | Publishing rules, with real YouTube checks |
 | `npm run db:stage` | `scripts/staging.ts` | Video work in a private local database. See the [migration guide](database_migration_guide.md) |
 | `npm run db:quizzes` | `scripts/sync-quizzes.ts` | Copies approved quizzes to the database in `DATABASE_URL`. See the [deployment guide](deployment_guide.md) |
+| `npm run db:texts` | `scripts/sync-quizzes.ts --texts` | Copies lesson texts and reading links to the same database |
 
 The other files in `scripts/` belong to `db:stage`: finding videos, checking them, exporting course files and copying them to the live database.

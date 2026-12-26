@@ -47,7 +47,7 @@ Self-study fails when platforms reward endless browsing instead of steady finish
 | --- | --- |
 | **Course Cards & Catalog** | The homepage shows nine courses as cards: three per line on a desktop, two on a tablet and one on a phone. `/courses` lists every course with category filters and search. The hours on each card are the real length of its videos. |
 | **Animated Minimalist Roadmaps** | Full-width centered `roadmap.sh`-style vertical curriculum spine at `/roadmap/[slug]` with GPU-accelerated SVG connectors, Dual-Track branching, header `EnrollButton`, and a direct GitHub contribution bar. |
-| **3-Course Focus Cap & 9:00 PM Drip** | Learners hold at most **3 active enrollments** (`Bonus Electives` excluded; soft-cancel disabled) so finishing a course opens the next slot. A course that an admin opened for a learner doesn't use a slot. Classes unlock nightly at `9:00 PM` local time, with a **20-Gem Vault** to recover missed days or unlock sessions early. |
+| **3-Course Focus Cap & 9:00 PM Drip** | Learners hold at most **3 active enrollments** (`Bonus Electives` excluded; soft-cancel disabled) so finishing a course opens the next slot. A course that an admin opened for a learner doesn't use a slot. Classes unlock nightly at `9:00 PM` local time, with a **20-Gem Vault** that opens tomorrow's class two or three hours early. |
 | **Distraction-Free Classroom** | Inline workspace at `/courses/[slug]` using `controls=0&rel=0&modestbranding=1` YouTube embeds, a custom React player bar, Obsidian pause/end resume overlays masking `"More videos"` shelves, up to **8 video parts per class** (`7.1`, `7.2`, …) matched to the points of its outline, and **1–2** beginner-friendly reading guides per class. |
 | **Anti-Cheat Inline Assessments** | Interleaved homework that an admin reviews, **90%-gated** module quizzes (`20` different MCQs, `20`-min timer, server-stripped `correctIndex`), and `GlobalIntegrityGuard` focus-blur/copy deterrence with a smart `data-allow-copy="true"` allowlist for notes, readings, code sandboxes, and submission boxes. |
 | **Professor Tou (Live AI & Voice)** | On-demand floating mentor (`text` + **Gemini Multimodal Live** voice mock interviews) built on Vercel AI SDK across Gemini, OpenAI, and Anthropic with strictly client-side **BYOK** request headers. |
@@ -65,7 +65,7 @@ All **20 courses** live as version-controlled JSON bundles under [`content/cours
 
 | Courses | Modules | Classes | Videos | Video hours | Reading links | Module quizzes |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| 20 | 165 | 665 | 3,569 | 1,269 | 1,330 | 165 (20 questions each) |
+| 20 | 165 | 665 | 3,569 | 1,268 | 1,330 | 165 (20 questions each) |
 
 **Video hours** are the real length of a course's videos, rounded to a whole hour. The two courses with a choice of path (`PL-AIML-301` and `PL-PDM-201`) count the videos of both paths. 163 of the 165 quizzes are checked drafts. Learners can take them after an approval. The [project status](docs/implementation_tracker.md) lists what is open.
 
