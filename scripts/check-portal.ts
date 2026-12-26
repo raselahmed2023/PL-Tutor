@@ -89,7 +89,7 @@ async function run() {
     assert.equal(enrollment.status(), 201);
     await checkWidths(learner, "/dashboard");
     assert.equal(await learner.getByRole("button", { name: "Soft Cancel" }).count(), 0);
-    assert.equal(await learner.getByRole("button", { name: "Logout" }).count(), 0);
+    assert.equal(await learner.getByRole("menuitem", { name: "Logout" }).count(), 0);
     const cancelRes = await learner.request.post("/api/courses/pl-demo-101/cancel", { data: {} });
     assert.equal(cancelRes.status(), 403);
     await learner.getByLabel("Course title").fill("Logic and reasoning");
@@ -138,7 +138,7 @@ async function run() {
     console.log("PASS isolated mentor unconfigured state");
     await checkWidths(admin, "/admin");
     await checkDraftStudio(admin, learner);
-    await checkWidths(learner, "/blog/student");
+    await checkWidths(learner, "/blog");
     await learner.getByText("+ Write Post").click();
     await learner.getByLabel("Title", { exact: true }).fill("Practice journal");
     await learner.getByLabel("Article", { exact: true }).fill("An example with **Markdown**.");
@@ -165,13 +165,13 @@ async function run() {
     console.log("PASS article creation, author edit, comments, moderation and feed separation");
 
     await learner.getByRole("button", { name: "Open profile menu" }).click();
-    await learner.getByRole("button", { name: "Professor Tou BYOK Settings" }).click();
+    await learner.getByRole("menuitem", { name: "Professor Tou BYOK Settings" }).click();
     await learner.getByLabel("API Key").fill("fixture-value");
     await learner.getByRole("button", { name: "Save settings" }).click();
     assert.equal(await learner.evaluate(() => !!sessionStorage.getItem("pl:byok") && !localStorage.getItem("pl:byok")), true);
     await learner.goto("/dashboard");
     await learner.getByRole("button", { name: "Open profile menu" }).click();
-    await learner.getByRole("button", { name: "Logout" }).click();
+    await learner.getByRole("menuitem", { name: "Logout" }).click();
     await learner.waitForURL(url + "/");
     assert.equal(await learner.evaluate(() => sessionStorage.getItem("pl:byok")), null);
     console.log("PASS temporary credentials and dashboard logout");

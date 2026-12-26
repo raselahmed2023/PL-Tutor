@@ -189,3 +189,11 @@
   .footer-columns { grid-template-columns: minmax(0,1fr) minmax(0,1fr); }
   .footer-columns > div:first-child { grid-column: 1 / -1; }
 }
+@media (max-width: 359px) {
+  .public-bar { gap: .35rem; }
+  .academy-brand { gap: .3rem; }
+  .academy-brand svg { width: 24px; height: 24px; }
+  .academy-brand span { font-size: 1.25rem; }
+  .nav-actions { gap: .35rem; }
+  .nav-account, .nav-toggle { padding-inline: .5rem; }
+}

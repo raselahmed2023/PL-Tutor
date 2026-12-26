@@ -92,7 +92,7 @@
   font-size: .86rem;
   font-weight: 600;
   text-decoration: none;
-  flex-shrink: 0;
+  max-width: 100%;
 }
 .communityLink:hover { background: var(--accent); color: #ffffff; }
 .faqList { display: grid; gap: .75rem; }

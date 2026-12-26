@@ -12,7 +12,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     db.select({ slug: blogPosts.slug, updated: blogPosts.updatedAt }).from(blogPosts),
   ]);
   return [
-    ...["/", "/courses", "/roadmap", "/news", "/blog/admin", "/blog/student", "/verify"].map(path => ({ url: base + path })),
+    ...["/", "/courses", "/roadmap", "/news", "/blog", "/verify"].map(path => ({ url: base + path })),
     ...published.flatMap(({ slug }) => ["courses", "roadmap"].map(route => ({ url: base + "/" + route + "/" + encodeURIComponent(slug) }))),
     ...articles.map(({ slug, updated }) => ({ url: base + "/blog/" + encodeURIComponent(slug), lastModified: updated })),
   ];
