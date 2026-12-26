@@ -564,7 +564,7 @@
     {
       "itemKey": "m02-i02-class-03-regression-regularization",
       "moduleOrder": 2,
-      "itemOrder": 2,
+      "itemOrder": 3,
       "title": "Class 03: Regression & Regularization",
       "sourcing": {
         "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
@@ -1056,7 +1056,7 @@
     {
       "itemKey": "m02-i03-class-04-tree-models-classical-ml",
       "moduleOrder": 2,
-      "itemOrder": 3,
+      "itemOrder": 5,
       "title": "Class 04: Tree Models & Classical ML",
       "sourcing": {
         "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
@@ -1391,7 +1391,7 @@
     {
       "itemKey": "m02-i04-class-05-unsupervised-learning-dimensionality-reduction",
       "moduleOrder": 2,
-      "itemOrder": 4,
+      "itemOrder": 7,
       "title": "Class 05: Unsupervised Learning & Dimensionality Reduction",
       "sourcing": {
         "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
@@ -1873,7 +1873,7 @@
     {
       "itemKey": "m02-i05-class-06-self-supervised-contrastive-representation-learning",
       "moduleOrder": 2,
-      "itemOrder": 5,
+      "itemOrder": 9,
       "title": "Class 06: Self-Supervised, Contrastive & Representation Learning",
       "sourcing": {
         "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
@@ -2461,7 +2461,7 @@
     {
       "itemKey": "m02-i06-class-07-ranking-arima-causal-inference",
       "moduleOrder": 2,
-      "itemOrder": 6,
+      "itemOrder": 11,
       "title": "Class 07: Ranking, ARIMA & Causal Inference",
       "sourcing": {
         "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
@@ -2994,7 +2994,7 @@
     {
       "itemKey": "m02-i07-class-08-reinforcement-learning-explainable-ai",
       "moduleOrder": 2,
-      "itemOrder": 7,
+      "itemOrder": 13,
       "title": "Class 08: Reinforcement Learning & Explainable AI",
       "sourcing": {
         "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
@@ -3746,7 +3746,7 @@
     {
       "itemKey": "m03-i02-class-10-backpropagation-math-optimization",
       "moduleOrder": 3,
-      "itemOrder": 2,
+      "itemOrder": 3,
       "title": "Class 10: Backpropagation Math & Optimization",
       "sourcing": {
         "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
@@ -4015,7 +4015,7 @@
     {
       "itemKey": "m03-i03-class-11-normalization-regularization-training-stability",
       "moduleOrder": 3,
-      "itemOrder": 3,
+      "itemOrder": 5,
       "title": "Class 11: Normalization, Regularization & Training Stability",
       "sourcing": {
         "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
@@ -4313,7 +4313,7 @@
     {
       "itemKey": "m03-i04-class-12-cnns-detection-segmentation",
       "moduleOrder": 3,
-      "itemOrder": 4,
+      "itemOrder": 7,
       "title": "Class 12: CNNs, Detection & Segmentation",
       "sourcing": {
         "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
@@ -4610,7 +4610,7 @@
     {
       "itemKey": "m03-i05-class-13-lstm-gru-sequence-modeling",
       "moduleOrder": 3,
-      "itemOrder": 5,
+      "itemOrder": 9,
       "title": "Class 13: LSTM, GRU & Sequence Modeling",
       "sourcing": {
         "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
@@ -4877,7 +4877,7 @@
     {
       "itemKey": "m03-i06-class-14-gnns-pytorch-tensorflow",
       "moduleOrder": 3,
-      "itemOrder": 6,
+      "itemOrder": 11,
       "title": "Class 14: GNNs, PyTorch & TensorFlow",
       "sourcing": {
         "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
@@ -5504,7 +5504,7 @@
     {
       "itemKey": "m04-i02-class-16-q-k-v-math-d-k-causal-masking",
       "moduleOrder": 4,
-      "itemOrder": 2,
+      "itemOrder": 3,
       "title": "Class 16: Q/K/V Math, √d_k & Causal Masking",
       "sourcing": {
         "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
@@ -5727,7 +5727,7 @@
     {
       "itemKey": "m04-i03-class-17-multi-head-cross-attention",
       "moduleOrder": 4,
-      "itemOrder": 3,
+      "itemOrder": 5,
       "title": "Class 17: Multi-Head & Cross-Attention",
       "sourcing": {
         "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
@@ -6313,7 +6313,7 @@
     {
       "itemKey": "m04-i04-class-18-rope-alibi-yarn-ffn",
       "moduleOrder": 4,
-      "itemOrder": 4,
+      "itemOrder": 7,
       "title": "Class 18: RoPE, ALiBi, YaRN & FFN",
       "sourcing": {
         "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
@@ -7108,7 +7108,7 @@
     {
       "itemKey": "m05-i02-class-20-constrained-decoding-streaming-hallucinations",
       "moduleOrder": 5,
-      "itemOrder": 2,
+      "itemOrder": 3,
       "title": "Class 20: Constrained Decoding, Streaming & Hallucinations",
       "sourcing": {
         "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
@@ -7822,7 +7822,7 @@
     {
       "itemKey": "m06-i02-class-22-moe-gqa-mla-swiglu-deepseek-v4",
       "moduleOrder": 6,
-      "itemOrder": 2,
+      "itemOrder": 3,
       "title": "Class 22: MoE, GQA, MLA, SwiGLU & DeepSeek-V4",
       "sourcing": {
         "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
@@ -8235,7 +8235,7 @@
     {
       "itemKey": "m06-i03-class-23-modern-llm-architecture-synthesis",
       "moduleOrder": 6,
-      "itemOrder": 3,
+      "itemOrder": 5,
       "title": "Class 23: Modern LLM Architecture Synthesis",
       "sourcing": {
         "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
@@ -9045,7 +9045,7 @@
     {
       "itemKey": "m07-i02-class-25-recursive-lms-diffusion-lms-jev-system-one-models",
       "moduleOrder": 7,
-      "itemOrder": 2,
+      "itemOrder": 3,
       "title": "Class 25: Recursive LMs, Diffusion LMs & Jev System One Models",
       "sourcing": {
         "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
@@ -10082,7 +10082,7 @@
     {
       "itemKey": "m08-i02-class-27-instruction-tuning-lora-qlora-prefix-tuning",
       "moduleOrder": 8,
-      "itemOrder": 2,
+      "itemOrder": 3,
       "title": "Class 27: Instruction Tuning, LoRA, QLoRA & Prefix Tuning",
       "sourcing": {
         "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
@@ -10549,7 +10549,7 @@
     {
       "itemKey": "m08-i03-class-28-distillation-slerp-ties-dare-merging",
       "moduleOrder": 8,
-      "itemOrder": 3,
+      "itemOrder": 5,
       "title": "Class 28: Distillation, SLERP, TIES & DARE Merging",
       "sourcing": {
         "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
@@ -10908,7 +10908,7 @@
     {
       "itemKey": "m08-i04-class-29-rlhf-reward-models-ppo-reward-hacking",
       "moduleOrder": 8,
-      "itemOrder": 4,
+      "itemOrder": 7,
       "title": "Class 29: RLHF, Reward Models, PPO & Reward Hacking",
       "sourcing": {
         "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
@@ -11476,7 +11476,7 @@
     {
       "itemKey": "m08-i05-class-30-dpo-grpo-rlaif-rlvr-ai-alignment",
       "moduleOrder": 8,
-      "itemOrder": 5,
+      "itemOrder": 9,
       "title": "Class 30: DPO, GRPO, RLAIF, RLVR & AI Alignment",
       "sourcing": {
         "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
@@ -12175,7 +12175,7 @@
     {
       "itemKey": "m09-i02-class-32-context-engineering-compaction-caching-system-prompts",
       "moduleOrder": 9,
-      "itemOrder": 2,
+      "itemOrder": 3,
       "title": "Class 32: Context Engineering, Compaction, Caching & System Prompts",
       "sourcing": {
         "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
@@ -12870,7 +12870,7 @@
     {
       "itemKey": "m10-i02-class-34-vector-databases-ann-hnsw-pq",
       "moduleOrder": 10,
-      "itemOrder": 2,
+      "itemOrder": 3,
       "title": "Class 34: Vector Databases, ANN, HNSW & PQ",
       "sourcing": {
         "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
@@ -13227,7 +13227,7 @@
     {
       "itemKey": "m10-i03-class-35-inverted-index-bm25-hybrid-search-rerankers-colbert",
       "moduleOrder": 10,
-      "itemOrder": 3,
+      "itemOrder": 5,
       "title": "Class 35: Inverted Index, BM25, Hybrid Search, Rerankers & ColBERT",
       "sourcing": {
         "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
@@ -13797,7 +13797,7 @@
     {
       "itemKey": "m10-i04-class-36-chunking-contextual-retrieval-hyde-multi-query-caching",
       "moduleOrder": 10,
-      "itemOrder": 4,
+      "itemOrder": 7,
       "title": "Class 36: Chunking, Contextual Retrieval, HyDE, Multi-Query & Caching",
       "sourcing": {
         "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
@@ -14301,7 +14301,7 @@
     {
       "itemKey": "m10-i05-class-37-agentic-rag-graphrag-vectorless-rag-text-to-sql",
       "moduleOrder": 10,
-      "itemOrder": 5,
+      "itemOrder": 9,
       "title": "Class 37: Agentic RAG, GraphRAG, Vectorless RAG & Text-to-SQL",
       "sourcing": {
         "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
@@ -15186,7 +15186,7 @@
     {
       "itemKey": "m11-i02-class-39-agent-memory-stack-chatgpt-memory",
       "moduleOrder": 11,
-      "itemOrder": 2,
+      "itemOrder": 3,
       "title": "Class 39: Agent Memory Stack & ChatGPT Memory",
       "sourcing": {
         "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
@@ -15554,7 +15554,7 @@
     {
       "itemKey": "m11-i03-class-40-mcp-agent-skills-okf-multi-agent-a2a",
       "moduleOrder": 11,
-      "itemOrder": 3,
+      "itemOrder": 5,
       "title": "Class 40: MCP, Agent Skills, OKF, Multi-Agent & A2A",
       "sourcing": {
         "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
@@ -16082,7 +16082,7 @@
     {
       "itemKey": "m11-i04-class-41-sakana-fugu-computer-use-browser-hitl-deep-research-age",
       "moduleOrder": 11,
-      "itemOrder": 4,
+      "itemOrder": 7,
       "title": "Class 41: Sakana Fugu, Computer-Use, Browser, HITL & Deep Research Agents",
       "sourcing": {
         "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
@@ -17226,7 +17226,7 @@
     {
       "itemKey": "m12-i02-class-43-langchain-langgraph-claude-code-cursor",
       "moduleOrder": 12,
-      "itemOrder": 2,
+      "itemOrder": 3,
       "title": "Class 43: LangChain, LangGraph, Claude Code & Cursor",
       "sourcing": {
         "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
@@ -18102,7 +18102,7 @@
     {
       "itemKey": "m13-i02-class-45-continuous-batching-scheduling-throughput",
       "moduleOrder": 13,
-      "itemOrder": 2,
+      "itemOrder": 3,
       "title": "Class 45: Continuous Batching, Scheduling & Throughput",
       "sourcing": {
         "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
@@ -18392,7 +18392,7 @@
     {
       "itemKey": "m13-i03-class-46-speculative-decoding-n-gram-medusa-eagle",
       "moduleOrder": 13,
-      "itemOrder": 3,
+      "itemOrder": 5,
       "title": "Class 46: Speculative Decoding, N-gram, Medusa & EAGLE",
       "sourcing": {
         "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
@@ -18915,7 +18915,7 @@
     {
       "itemKey": "m13-i04-class-47-quantization-pruning-gguf-llama-cpp-ollama-vllm-sglang",
       "moduleOrder": 13,
-      "itemOrder": 4,
+      "itemOrder": 7,
       "title": "Class 47: Quantization, Pruning, GGUF, llama.cpp, Ollama, vLLM, SGLang & TensorRT-LLM",
       "sourcing": {
         "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
@@ -19863,7 +19863,7 @@
     {
       "itemKey": "m14-i02-class-49-rag-eval-agent-eval-observability",
       "moduleOrder": 14,
-      "itemOrder": 2,
+      "itemOrder": 3,
       "title": "Class 49: RAG Eval, Agent Eval & Observability",
       "sourcing": {
         "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
@@ -20437,7 +20437,7 @@
     {
       "itemKey": "m15-i02-class-51-jailbreaking-watermarking-data-poisoning",
       "moduleOrder": 15,
-      "itemOrder": 2,
+      "itemOrder": 3,
       "title": "Class 51: Jailbreaking, Watermarking & Data Poisoning",
       "sourcing": {
         "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
@@ -21252,7 +21252,7 @@
     {
       "itemKey": "m16-i02-class-53-diffusion-flow-matching-gans-vaes-super-resolution",
       "moduleOrder": 16,
-      "itemOrder": 2,
+      "itemOrder": 3,
       "title": "Class 53: Diffusion, Flow Matching, GANs, VAEs & Super-Resolution",
       "sourcing": {
         "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
@@ -21561,7 +21561,7 @@
     {
       "itemKey": "m16-i03-class-54-text-to-video-nerf-deepfake-detection",
       "moduleOrder": 16,
-      "itemOrder": 3,
+      "itemOrder": 5,
       "title": "Class 54: Text-to-Video, NeRF & Deepfake Detection",
       "sourcing": {
         "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
@@ -22547,7 +22547,7 @@
     {
       "itemKey": "m17-i02-class-56-cloud-vs-on-device-federated-learning-model-ops",
       "moduleOrder": 17,
-      "itemOrder": 2,
+      "itemOrder": 3,
       "title": "Class 56: Cloud vs On-Device, Federated Learning & Model Ops",
       "sourcing": {
         "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
@@ -22838,7 +22838,7 @@
     {
       "itemKey": "m17-i03-class-57-shadow-deployment-llmops-vs-mlops-tflite-llm-routing-ga",
       "moduleOrder": 17,
-      "itemOrder": 3,
+      "itemOrder": 5,
       "title": "Class 57: Shadow Deployment, LLMOps vs MLOps, TFLite, LLM Routing & Gateway",
       "sourcing": {
         "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
@@ -23159,7 +23159,7 @@
     {
       "itemKey": "m17-i04-class-58-ai-system-design-sse-websockets-webrtc",
       "moduleOrder": 17,
-      "itemOrder": 4,
+      "itemOrder": 7,
       "title": "Class 58: AI System Design, SSE/WebSockets & WebRTC",
       "sourcing": {
         "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
@@ -24096,7 +24096,7 @@
     {
       "itemKey": "m18-i02-class-60-dynamic-endpointing-long-pauses-noise-vs-interruption",
       "moduleOrder": 18,
-      "itemOrder": 2,
+      "itemOrder": 3,
       "title": "Class 60: Dynamic Endpointing, Long Pauses & Noise vs Interruption",
       "sourcing": {
         "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
@@ -24323,7 +24323,7 @@
     {
       "itemKey": "m18-i03-class-61-barge-in-buffer-clearing-backchannels-overlap",
       "moduleOrder": 18,
-      "itemOrder": 3,
+      "itemOrder": 5,
       "title": "Class 61: Barge-In, Buffer Clearing, Backchannels & Overlap",
       "sourcing": {
         "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
@@ -24727,7 +24727,7 @@
     {
       "itemKey": "m18-i04-class-62-context-truncation-vap-turn-prediction",
       "moduleOrder": 18,
-      "itemOrder": 4,
+      "itemOrder": 7,
       "title": "Class 62: Context Truncation, VAP & Turn Prediction",
       "sourcing": {
         "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
@@ -25219,7 +25219,7 @@
     {
       "itemKey": "m18-i05-class-63-full-duplex-grpo-benchmarks-voice-failure-modes",
       "moduleOrder": 18,
-      "itemOrder": 5,
+      "itemOrder": 9,
       "title": "Class 63: Full-Duplex GRPO Benchmarks & Voice Failure Modes",
       "sourcing": {
         "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
@@ -25844,7 +25844,7 @@
     {
       "itemKey": "m19-i02-class-65-frames-sample-rates-webrtc-websocket-opus-jitter",
       "moduleOrder": 19,
-      "itemOrder": 2,
+      "itemOrder": 3,
       "title": "Class 65: Frames, Sample Rates, WebRTC, WebSocket, Opus & Jitter",
       "sourcing": {
         "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
@@ -26191,7 +26191,7 @@
     {
       "itemKey": "m19-i03-class-66-phone-calls-sip-rtp-phone-asr-dtmf-amd-outbound-agents",
       "moduleOrder": 19,
-      "itemOrder": 3,
+      "itemOrder": 5,
       "title": "Class 66: Phone Calls, SIP/RTP, Phone ASR, DTMF, AMD & Outbound Agents",
       "sourcing": {
         "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
@@ -26666,7 +26666,7 @@
     {
       "itemKey": "m19-i04-class-67-reliability-warm-call-transfer",
       "moduleOrder": 19,
-      "itemOrder": 4,
+      "itemOrder": 7,
       "title": "Class 67: Reliability & Warm Call Transfer",
       "sourcing": {
         "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
@@ -27365,7 +27365,7 @@
     {
       "itemKey": "m20-i02-class-69-ssml-pronunciation-emotion-style-tts-voice-fine-tuning",
       "moduleOrder": 20,
-      "itemOrder": 2,
+      "itemOrder": 3,
       "title": "Class 69: SSML, Pronunciation, Emotion/Style TTS, Voice Fine-Tuning & DPO",
       "sourcing": {
         "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
@@ -27699,7 +27699,7 @@
     {
       "itemKey": "m20-i03-class-70-streaming-asr-keyword-boosting-contextual-biasing-confo",
       "moduleOrder": 20,
-      "itemOrder": 3,
+      "itemOrder": 5,
       "title": "Class 70: Streaming ASR, Keyword Boosting, Contextual Biasing, Conformer & TDT",
       "sourcing": {
         "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
@@ -28140,7 +28140,7 @@
     {
       "itemKey": "m20-i04-class-71-audio-adapters-speech-reasoning-gap-codecs-s2s-data-lan",
       "moduleOrder": 20,
-      "itemOrder": 4,
+      "itemOrder": 7,
       "title": "Class 71: Audio Adapters, Speech Reasoning Gap, Codecs, S2S Data & Language Switching",
       "sourcing": {
         "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
@@ -28494,7 +28494,7 @@
     {
       "itemKey": "m20-i05-class-72-simulated-callers-voice-metrics-call-debugging-live-gua",
       "moduleOrder": 20,
-      "itemOrder": 5,
+      "itemOrder": 9,
       "title": "Class 72: Simulated Callers, Voice Metrics, Call Debugging & Live Guardrails",
       "sourcing": {
         "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
@@ -28892,7 +28892,7 @@
     {
       "itemKey": "m20-i06-class-73-scaling-voice-agents-concurrency-cost-min-load-escalati",
       "moduleOrder": 20,
-      "itemOrder": 6,
+      "itemOrder": 11,
       "title": "Class 73: Scaling Voice Agents — Concurrency, Cost/Min, Load & Escalation",
       "sourcing": {
         "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
@@ -29367,7 +29367,7 @@
     {
       "itemKey": "m20-i07-class-74-voice-production-synthesis-architecture-review",
       "moduleOrder": 20,
-      "itemOrder": 7,
+      "itemOrder": 13,
       "title": "Class 74: Voice Production Synthesis & Architecture Review",
       "sourcing": {
         "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",

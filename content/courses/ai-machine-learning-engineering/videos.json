@@ -679,7 +679,7 @@
     {
       "itemKey": "m01-i02-class-02-python-ml-pipelines-with-numpy-pandas-scikit-learn",
       "moduleOrder": 1,
-      "itemOrder": 2,
+      "itemOrder": 3,
       "title": "Class 02: Python ML Pipelines with NumPy, Pandas & scikit-learn",
       "sourcing": {
         "held": [
@@ -1574,7 +1574,7 @@
     {
       "itemKey": "m02-i02-conceptual-deep-dive-bias-variance-leakage-debugging-models",
       "moduleOrder": 2,
-      "itemOrder": 2,
+      "itemOrder": 3,
       "title": "Conceptual Deep Dive: Bias-Variance, Leakage & Debugging Models",
       "sourcing": {
         "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
@@ -2626,7 +2626,7 @@
     {
       "itemKey": "m03-i02-class-05-deploying-models-with-fastapi-docker-monitoring",
       "moduleOrder": 3,
-      "itemOrder": 2,
+      "itemOrder": 3,
       "title": "Class 05: Deploying Models with FastAPI, Docker & Monitoring",
       "sourcing": {
         "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
@@ -3690,7 +3690,7 @@
     {
       "itemKey": "m04-i02-class-07-experimental-design-ablation-studies-reproducibility",
       "moduleOrder": 4,
-      "itemOrder": 2,
+      "itemOrder": 3,
       "title": "Class 07: Experimental Design, Ablation Studies & Reproducibility",
       "sourcing": {
         "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",

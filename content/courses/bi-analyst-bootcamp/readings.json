@@ -8,17 +8,39 @@
       "title": "Class 01: Dimensional Modeling, Star Schema & Fact/Dimension Tables",
       "resources": [
         {
-          "title": "Microsoft Learn: Understand Star Schema & Power BI Modeling",
-          "url": "https://learn.microsoft.com/en-us/power-bi/guidance/star-schema",
+          "title": "Dimensional Modeling: Dimension Tables",
+          "url": "https://learn.microsoft.com/en-us/fabric/data-warehouse/dimensional-modeling-dimension-tables",
           "source": "Microsoft Learn",
-          "summary": "Official Microsoft architecture guide explaining fact tables, dimensions, cardinality, and filter propagation.",
+          "summary": "Surrogate keys, conformed dimensions, snowflakes, bridge tables and slowly changing dimensions.",
           "type": "docs"
         },
         {
-          "title": "PostgreSQL Tutorial: Tables, Keys & Core SQL Syntax",
-          "url": "https://www.postgresql.org/docs/current/tutorial-sql.html",
-          "source": "PostgreSQL Docs",
-          "summary": "Official step-by-step SQL introduction covering tables, primary/foreign keys, views, and joins.",
+          "title": "Dimensional Modeling: Fact Tables",
+          "url": "https://learn.microsoft.com/en-us/fabric/data-warehouse/dimensional-modeling-fact-tables",
+          "source": "Microsoft Learn",
+          "summary": "Granularity, fact table types and which measures can be added up safely.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m01-i02-homework-01-star-schema-scd-type-2-warehouse-design",
+      "moduleOrder": 1,
+      "itemOrder": 2,
+      "title": "Homework 01: Star Schema & SCD Type 2 Warehouse Design",
+      "resources": [
+        {
+          "title": "Dimensional Modeling: Dimension Tables",
+          "url": "https://learn.microsoft.com/en-us/fabric/data-warehouse/dimensional-modeling-dimension-tables",
+          "source": "Microsoft Learn",
+          "summary": "Surrogate keys, conformed dimensions, snowflakes, bridge tables and slowly changing dimensions.",
+          "type": "docs"
+        },
+        {
+          "title": "Understand Star Schema and the Importance for Power BI",
+          "url": "https://learn.microsoft.com/en-us/power-bi/guidance/star-schema",
+          "source": "Microsoft Learn",
+          "summary": "What dimension and fact tables do in a Power BI model, with common design cases.",
           "type": "docs"
         }
       ]
@@ -30,18 +52,40 @@
       "title": "Class 02: SQL for Business Intelligence & Analytical Queries",
       "resources": [
         {
-          "title": "PostgreSQL Window Functions & CTEs",
-          "url": "https://www.postgresql.org/docs/current/tutorial-window.html",
-          "source": "PostgreSQL Docs",
-          "summary": "Official SQL walkthrough for OVER(), PARTITION BY, ranking functions, and analytical queries.",
+          "title": "SQL Window Functions",
+          "url": "https://www.thoughtspot.com/sql-tutorial/sql-window-functions",
+          "source": "ThoughtSpot SQL Tutorial",
+          "summary": "Running totals, rankings and row-to-row comparisons, each with a query to try.",
+          "type": "guide"
+        },
+        {
+          "title": "Calculate Cohort Retention Analysis with SQL",
+          "url": "https://www.holistics.io/blog/calculate-cohort-retention-analysis-with-sql/",
+          "source": "Holistics",
+          "summary": "Builds a monthly retention table step by step with CTEs.",
+          "type": "blog"
+        }
+      ]
+    },
+    {
+      "itemKey": "m01-i04-homework-02-analytical-bi-sql-cohort-window-pack",
+      "moduleOrder": 1,
+      "itemOrder": 4,
+      "title": "Homework 02: Analytical BI SQL Cohort & Window Pack",
+      "resources": [
+        {
+          "title": "Northwind Database for Postgres",
+          "url": "https://github.com/pthom/northwind_psql",
+          "source": "GitHub, pthom",
+          "summary": "One SQL file that creates a small trading company with customers, products and orders.",
           "type": "docs"
         },
         {
-          "title": "PostgreSQL Tutorial: Tables, Keys & Core SQL Syntax",
-          "url": "https://www.postgresql.org/docs/current/tutorial-sql.html",
-          "source": "PostgreSQL Docs",
-          "summary": "Official step-by-step SQL introduction covering tables, primary/foreign keys, views, and joins.",
-          "type": "docs"
+          "title": "Calculate Cohort Retention Analysis with SQL",
+          "url": "https://www.holistics.io/blog/calculate-cohort-retention-analysis-with-sql/",
+          "source": "Holistics",
+          "summary": "Builds a monthly retention table step by step with CTEs.",
+          "type": "blog"
         }
       ]
     },
@@ -52,17 +96,39 @@
       "title": "Class 03: ETL vs. ELT Pipelines, Incremental Loads & Data Quality",
       "resources": [
         {
-          "title": "Microsoft Learn: Power Query Data Preparation & Transformations",
-          "url": "https://learn.microsoft.com/en-us/power-query/power-query-what-is-power-query",
+          "title": "Extract, Transform, and Load (ETL)",
+          "url": "https://learn.microsoft.com/en-us/azure/architecture/data-guide/relational-data/etl",
           "source": "Microsoft Learn",
-          "summary": "Official guide for repeatable ETL shaping, merging tables, unpivoting columns, and query folding.",
+          "summary": "How ETL and ELT differ, when to choose which, and how to keep loads safe to repeat.",
           "type": "docs"
         },
         {
-          "title": "PostgreSQL Window Functions & CTEs",
-          "url": "https://www.postgresql.org/docs/current/tutorial-window.html",
-          "source": "PostgreSQL Docs",
-          "summary": "Official SQL walkthrough for OVER(), PARTITION BY, ranking functions, and analytical queries.",
+          "title": "Configure Incremental Models",
+          "url": "https://docs.getdbt.com/docs/build/incremental-models",
+          "source": "dbt Docs",
+          "summary": "Load only new rows, avoid duplicates with a unique key and handle changed columns.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m02-i02-homework-03-idempotent-elt-staging-model-quality-tests",
+      "moduleOrder": 2,
+      "itemOrder": 2,
+      "title": "Homework 03: Idempotent ELT Staging Model & Quality Tests",
+      "resources": [
+        {
+          "title": "Configure Incremental Models",
+          "url": "https://docs.getdbt.com/docs/build/incremental-models",
+          "source": "dbt Docs",
+          "summary": "Load only new rows, avoid duplicates with a unique key and handle changed columns.",
+          "type": "docs"
+        },
+        {
+          "title": "Add Data Tests to Your DAG",
+          "url": "https://docs.getdbt.com/docs/build/data-tests",
+          "source": "dbt Docs",
+          "summary": "Tests for unique, not null, accepted values and relationships, plus tests in plain SQL.",
           "type": "docs"
         }
       ]
@@ -74,18 +140,62 @@
       "title": "Class 04: KPI Frameworks, Metric Trees & Semantic Layers",
       "resources": [
         {
-          "title": "Storytelling with Data: Effective Charts & Executive Reports",
-          "url": "https://www.storytellingwithdata.com/blog",
-          "source": "Storytelling with Data",
-          "summary": "Practical editorial essays on removing visual clutter, choosing right chart encodings, and framing KPIs.",
+          "title": "What Is a Metric Tree?",
+          "url": "https://mixpanel.com/blog/metric-tree/",
+          "source": "Mixpanel",
+          "summary": "Splits a North Star metric such as revenue into the smaller metrics that drive it.",
           "type": "blog"
         },
         {
-          "title": "Microsoft Learn: Power Query Data Preparation & Transformations",
-          "url": "https://learn.microsoft.com/en-us/power-query/power-query-what-is-power-query",
-          "source": "Microsoft Learn",
-          "summary": "Official guide for repeatable ETL shaping, merging tables, unpivoting columns, and query folding.",
+          "title": "Semantic Layer: What It Is and When to Adopt It",
+          "url": "https://www.getdbt.com/blog/semantic-layer-introduction",
+          "source": "dbt Labs",
+          "summary": "Why teams define each metric once and let every BI tool read the same definition.",
+          "type": "blog"
+        }
+      ]
+    },
+    {
+      "itemKey": "m02-i04-homework-04-enterprise-kpi-driver-tree-semantic-spec",
+      "moduleOrder": 2,
+      "itemOrder": 4,
+      "title": "Homework 04: Enterprise KPI Driver Tree & Semantic Spec",
+      "resources": [
+        {
+          "title": "What Is a Metric Tree?",
+          "url": "https://mixpanel.com/blog/metric-tree/",
+          "source": "Mixpanel",
+          "summary": "Splits a North Star metric such as revenue into the smaller metrics that drive it.",
+          "type": "blog"
+        },
+        {
+          "title": "Ratio Metrics",
+          "url": "https://docs.getdbt.com/docs/build/ratio",
+          "source": "dbt Docs",
+          "summary": "How a ratio is written with a named numerator, denominator and filter.",
           "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m02-i05-project-01-star-schema-warehouse-sql-kpi-layer",
+      "moduleOrder": 2,
+      "itemOrder": 5,
+      "title": "Project 01: Star Schema Warehouse & SQL KPI Layer",
+      "resources": [
+        {
+          "title": "Online Retail",
+          "url": "https://archive.ics.uci.edu/dataset/352/online+retail",
+          "source": "UCI Machine Learning Repository",
+          "summary": "About 540,000 real sales lines of a British online shop, free to use, with cancellations.",
+          "type": "docs"
+        },
+        {
+          "title": "How We Structure Our dbt Projects",
+          "url": "https://docs.getdbt.com/best-practices/how-we-structure/1-guide-overview",
+          "source": "dbt Docs",
+          "summary": "What belongs in staging, intermediate and mart models, with names and folders.",
+          "type": "guide"
         }
       ]
     },
@@ -96,17 +206,39 @@
       "title": "Class 05: Power Query M Transformations & BI Data Modeling",
       "resources": [
         {
-          "title": "PostgreSQL Official Tutorial & SQL Query Guide",
-          "url": "https://www.postgresql.org/docs/current/queries.html",
-          "source": "PostgreSQL Docs",
-          "summary": "Official PostgreSQL reference on joins, grouping, filtering, subqueries, and relational design.",
+          "title": "Overview of Query Evaluation and Query Folding in Power Query",
+          "url": "https://learn.microsoft.com/en-us/power-query/query-folding-basics",
+          "source": "Microsoft Learn",
+          "summary": "Which steps run at the source, which run on your computer, and why that changes the speed.",
           "type": "docs"
         },
         {
-          "title": "Microsoft Learn: Understand Star Schema & Power BI Modeling",
-          "url": "https://learn.microsoft.com/en-us/power-bi/guidance/star-schema",
+          "title": "Bi-Directional Relationship Guidance",
+          "url": "https://learn.microsoft.com/en-us/power-bi/guidance/relationships-bidirectional-filtering",
           "source": "Microsoft Learn",
-          "summary": "Official Microsoft architecture guide explaining fact tables, dimensions, cardinality, and filter propagation.",
+          "summary": "When filtering in both directions helps, what it costs, and what to use instead.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m03-i02-homework-05-power-query-shaping-star-model-checklist",
+      "moduleOrder": 3,
+      "itemOrder": 2,
+      "title": "Homework 05: Power Query Shaping & Star Model Checklist",
+      "resources": [
+        {
+          "title": "Overview of Query Evaluation and Query Folding in Power Query",
+          "url": "https://learn.microsoft.com/en-us/power-query/query-folding-basics",
+          "source": "Microsoft Learn",
+          "summary": "Which steps run at the source, which run on your computer, and why that changes the speed.",
+          "type": "docs"
+        },
+        {
+          "title": "Set and Use Date Tables in Power BI Desktop",
+          "url": "https://learn.microsoft.com/en-us/power-bi/transform-model/desktop-date-tables",
+          "source": "Microsoft Learn",
+          "summary": "What a date table must contain and how to mark it in Power BI Desktop.",
           "type": "docs"
         }
       ]
@@ -118,18 +250,40 @@
       "title": "Class 06: DAX Measures, CALCULATE & Time Intelligence",
       "resources": [
         {
-          "title": "Microsoft Learn: DAX Overview, CALCULATE & Filter Context",
-          "url": "https://learn.microsoft.com/en-us/dax/dax-overview",
+          "title": "Row Context and Filter Context in DAX",
+          "url": "https://www.sqlbi.com/articles/row-context-and-filter-context-in-dax/",
+          "source": "SQLBI",
+          "summary": "The two contexts behind every DAX result, explained with small examples.",
+          "type": "blog"
+        },
+        {
+          "title": "Standard Time-Related Calculations",
+          "url": "https://www.daxpatterns.com/standard-time-related-calculations/",
+          "source": "DAX Patterns",
+          "summary": "Ready formulas for year-to-date, previous year and growth, with the reasoning.",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m03-i04-homework-06-dax-time-intelligence-margin-measure-pack",
+      "moduleOrder": 3,
+      "itemOrder": 4,
+      "title": "Homework 06: DAX Time-Intelligence & Margin Measure Pack",
+      "resources": [
+        {
+          "title": "Download the Financial Sample Excel Workbook for Power BI",
+          "url": "https://learn.microsoft.com/en-us/power-bi/create-reports/sample-financial-download",
           "source": "Microsoft Learn",
-          "summary": "Official DAX specification covering evaluation context, context transition, and time-intelligence formulas.",
+          "summary": "A free Excel table with sales, costs and profit by segment, country and product.",
           "type": "docs"
         },
         {
-          "title": "PostgreSQL Window Functions & CTEs",
-          "url": "https://www.postgresql.org/docs/current/tutorial-window.html",
-          "source": "PostgreSQL Docs",
-          "summary": "Official SQL walkthrough for OVER(), PARTITION BY, ranking functions, and analytical queries.",
-          "type": "docs"
+          "title": "Standard Time-Related Calculations",
+          "url": "https://www.daxpatterns.com/standard-time-related-calculations/",
+          "source": "DAX Patterns",
+          "summary": "Ready formulas for year-to-date, previous year and growth, with the reasoning.",
+          "type": "guide"
         }
       ]
     },
@@ -140,17 +294,39 @@
       "title": "Class 07: Tableau & Looker Interactive Dashboards",
       "resources": [
         {
-          "title": "Storytelling with Data: Effective Charts & Executive Reports",
-          "url": "https://www.storytellingwithdata.com/blog",
-          "source": "Storytelling with Data",
-          "summary": "Practical editorial essays on removing visual clutter, choosing right chart encodings, and framing KPIs.",
-          "type": "blog"
+          "title": "Level of Detail Expressions",
+          "url": "https://help.tableau.com/current/pro/desktop/en-us/calculations_calculatedfields_lod.htm",
+          "source": "Tableau Help",
+          "summary": "FIXED, INCLUDE and EXCLUDE with their syntax and examples.",
+          "type": "docs"
         },
         {
-          "title": "PostgreSQL Tutorial: Tables, Keys & Core SQL Syntax",
-          "url": "https://www.postgresql.org/docs/current/tutorial-sql.html",
-          "source": "PostgreSQL Docs",
-          "summary": "Official step-by-step SQL introduction covering tables, primary/foreign keys, views, and joins.",
+          "title": "Introduction to LookML",
+          "url": "https://docs.cloud.google.com/looker/docs/what-is-lookml",
+          "source": "Google Cloud Documentation",
+          "summary": "How views, explores and measures describe data once for every Looker report.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m04-i02-homework-07-tableau-lod-interactive-drill-down-spec",
+      "moduleOrder": 4,
+      "itemOrder": 2,
+      "title": "Homework 07: Tableau LOD & Interactive Drill-Down Spec",
+      "resources": [
+        {
+          "title": "Level of Detail Expressions",
+          "url": "https://help.tableau.com/current/pro/desktop/en-us/calculations_calculatedfields_lod.htm",
+          "source": "Tableau Help",
+          "summary": "FIXED, INCLUDE and EXCLUDE with their syntax and examples.",
+          "type": "docs"
+        },
+        {
+          "title": "Tableau Public",
+          "url": "https://www.tableau.com/products/public",
+          "source": "Tableau",
+          "summary": "The free Tableau edition for building and publishing dashboards with public data.",
           "type": "docs"
         }
       ]
@@ -162,17 +338,83 @@
       "title": "Class 08: Executive Reporting, Narrative Decks & BI Case Defense",
       "resources": [
         {
-          "title": "Storytelling with Data: Effective Charts & Executive Reports",
-          "url": "https://www.storytellingwithdata.com/blog",
-          "source": "Storytelling with Data",
-          "summary": "Practical editorial essays on removing visual clutter, choosing right chart encodings, and framing KPIs.",
+          "title": "Transforming Slide Titles",
+          "url": "https://www.storytellingwithdata.com/blog/2020/3/5/transforming-slide-titles",
+          "source": "storytelling with data",
+          "summary": "Four titles for the same chart, and tips for writing one that states the point.",
           "type": "blog"
         },
         {
-          "title": "PostgreSQL Tutorial: Tables, Keys & Core SQL Syntax",
-          "url": "https://www.postgresql.org/docs/current/tutorial-sql.html",
-          "source": "PostgreSQL Docs",
-          "summary": "Official step-by-step SQL introduction covering tables, primary/foreign keys, views, and joins.",
+          "title": "Create Effective Executive Summary Slides",
+          "url": "https://www.storytellingwithdata.com/blog/2022/1/14/executive-summary-slides",
+          "source": "storytelling with data",
+          "summary": "A crowded quarterly slide is rebuilt step by step into one clear page.",
+          "type": "blog"
+        }
+      ]
+    },
+    {
+      "itemKey": "m04-i04-homework-08-executive-weekly-business-review-memo",
+      "moduleOrder": 4,
+      "itemOrder": 4,
+      "title": "Homework 08: Executive Weekly Business Review Memo",
+      "resources": [
+        {
+          "title": "Create Effective Executive Summary Slides",
+          "url": "https://www.storytellingwithdata.com/blog/2022/1/14/executive-summary-slides",
+          "source": "storytelling with data",
+          "summary": "A crowded quarterly slide is rebuilt step by step into one clear page.",
+          "type": "blog"
+        },
+        {
+          "title": "Bringing Financial Reports Alive in Excel: Building the Report",
+          "url": "https://www.icaew.com/technical/technology/excel-community/excel-community-articles/2025/bringing-financial-reports-alive-in-excel-with-visualisation-5",
+          "source": "ICAEW",
+          "summary": "Layout of a board report and five levels of commentary on a variance.",
+          "type": "blog"
+        }
+      ]
+    },
+    {
+      "itemKey": "m04-i05-project-02-multi-page-power-bi-tableau-executive-suite",
+      "moduleOrder": 4,
+      "itemOrder": 5,
+      "title": "Project 02: Multi-Page Power BI & Tableau Executive Suite",
+      "resources": [
+        {
+          "title": "Contoso Data Generator V2: Data",
+          "url": "https://github.com/sql-bi/Contoso-Data-Generator-V2-Data/releases/tag/ready-to-use-data-2024",
+          "source": "SQLBI on GitHub",
+          "summary": "Free sales data of an invented shop as CSV, Parquet or Power BI files in several sizes.",
+          "type": "docs"
+        },
+        {
+          "title": "Drillthrough in Power BI Reports",
+          "url": "https://learn.microsoft.com/en-us/power-bi/create-reports/desktop-drillthrough",
+          "source": "Microsoft Learn",
+          "summary": "How to jump from a summary page to a detail page that keeps the filter.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m04-i07-final-capstone-end-to-end-enterprise-bi-analytics-platform",
+      "moduleOrder": 4,
+      "itemOrder": 7,
+      "title": "Final Capstone: End-to-End Enterprise BI Analytics Platform",
+      "resources": [
+        {
+          "title": "Online Retail II",
+          "url": "https://archive.ics.uci.edu/dataset/502/online+retail+ii",
+          "source": "UCI Machine Learning Repository",
+          "summary": "Two years of sales lines from the same British online shop, more than a million rows.",
+          "type": "docs"
+        },
+        {
+          "title": "Contoso Data Generator V2: Data",
+          "url": "https://github.com/sql-bi/Contoso-Data-Generator-V2-Data/releases/tag/ready-to-use-data-2024",
+          "source": "SQLBI on GitHub",
+          "summary": "Free sales data of an invented shop as CSV, Parquet or Power BI files in several sizes.",
           "type": "docs"
         }
       ]

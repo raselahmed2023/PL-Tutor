@@ -4,7 +4,7 @@
     {
       "itemKey": "m01-i09-milestone-01-quiz-introduction-to-c-programming",
       "moduleOrder": 1,
-      "itemOrder": 9,
+      "itemOrder": 11,
       "title": "Milestone 01 Quiz: Introduction to C Programming",
       "passThreshold": 90,
       "questions": [
@@ -331,7 +331,7 @@
     {
       "itemKey": "m02-i04-milestone-02-quiz-introduction-to-cpp-for-dsa",
       "moduleOrder": 2,
-      "itemOrder": 4,
+      "itemOrder": 5,
       "title": "Milestone 02 Quiz: Introduction to C++ for DSA",
       "passThreshold": 90,
       "questions": [
@@ -658,7 +658,7 @@
     {
       "itemKey": "m03-i06-data-structures-midterm-quiz",
       "moduleOrder": 3,
-      "itemOrder": 6,
+      "itemOrder": 7,
       "title": "Data Structures Midterm Quiz",
       "passThreshold": 90,
       "questions": [
@@ -985,7 +985,7 @@
     {
       "itemKey": "m04-i06-milestone-03-quiz-introduction-to-data-structures",
       "moduleOrder": 4,
-      "itemOrder": 6,
+      "itemOrder": 7,
       "title": "Milestone 03 Quiz: Introduction to Data Structures",
       "passThreshold": 90,
       "questions": [
@@ -1312,7 +1312,7 @@
     {
       "itemKey": "m05-i07-milestone-04-quiz-introduction-to-algorithms",
       "moduleOrder": 5,
-      "itemOrder": 7,
+      "itemOrder": 10,
       "title": "Milestone 04 Quiz: Introduction to Algorithms",
       "passThreshold": 90,
       "questions": [
@@ -1639,8 +1639,8 @@
     {
       "itemKey": "m06-i02-bonus-week-advanced-algorithms-checkpoint",
       "moduleOrder": 6,
-      "itemOrder": 2,
-      "title": "Bonus Week — Advanced Algorithms checkpoint",
+      "itemOrder": 3,
+      "title": "Bonus — Advanced Algorithms checkpoint",
       "passThreshold": 90,
       "questions": [
         {

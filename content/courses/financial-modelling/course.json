@@ -50,12 +50,12 @@
             "Model documentation & version-control habits"
           ],
           "learningInsights": {
-            "whyLearn": "Class 01: Financial Modelling & Excel for Finance establishes why Financial modelling workflow & model architecture and Excel shortcuts, navigation & formula discipline matter in real professional work.",
+            "whyLearn": "Other people will open your file, change a number and trust the result. A sheet with numbers typed into its formulas breaks at that moment; one with separate inputs shows exactly what changed.",
             "practicalConnection": "Every corporate finance decision starts with a clean, auditable Excel model that links assumptions to outputs.",
             "applications": [
-              "Financial modelling workflow & model architecture in production or applied projects",
-              "Excel shortcuts, navigation & formula discipline in production or applied projects",
-              "Named ranges, structured references & dynamic arrays in production or applied projects"
+              "Compare two car loans by monthly payment and total interest",
+              "Let your manager change the sales growth in one cell and watch the profit follow",
+              "Find the cell where somebody typed a number over a formula"
             ],
             "outcome": "Build a structured, formula-driven financial model from scratch using professional Excel conventions."
           },
@@ -64,8 +64,41 @@
           "assignment": null
         },
         {
-          "key": "m01-i02-class-02-dse-financial-statement-mapping-accounting-foundations",
+          "key": "m01-i01-practice-build-a-loan-calculator-that-others-can-check",
           "orderIndex": 2,
+          "itemType": "assignment",
+          "title": "Practice 01: Build a loan calculator that others can check",
+          "targetDurationMinutes": 45,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "A friend compares two car loans and asks for your help. Build a small workbook that somebody else can open, change and trust. Excel, Excel for the web and the free LibreOffice Calc all work.\n1. Sheet Inputs: loan 800,000 taka, 11 percent per year, 36 monthly payments. Give the three cells names, color them as inputs and use data validation so that the rate stays between 0 and 30 percent.\n2. Sheet Schedule: 36 rows with opening balance, interest, repayment and closing balance. Calculate the payment with PMT; it should be about 26,191 taka. Every column uses one formula in all rows and no typed numbers.\n3. Add two checks that show OK or ERROR: the last closing balance is zero, and the repayment column adds up to the loan. Break one cell to test them.\n4. Add the second offer, 13 percent over 24 months, and one cell that switches between the offers. Compare monthly payment and total interest.\n5. Write a short Read me sheet: purpose, version, date and what the colors mean.\nHand in: the workbook and three sentences on which loan you would take and why.\nGo further: Add one extra payment of 50,000 taka in month 12 and show how much interest it saves.",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "A friend compares two car loans and asks for your help. Build a small workbook that somebody else can open, change and trust. Excel, Excel for the web and the free LibreOffice Calc all work.\n1. Sheet Inputs: loan 800,000 taka, 11 percent per year, 36 monthly payments. Give the three cells names, color them as inputs and use data validation so that the rate stays between 0 and 30 percent.\n2. Sheet Schedule: 36 rows with opening balance, interest, repayment and closing balance. Calculate the payment with PMT; it should be about 26,191 taka. Every column uses one formula in all rows and no typed numbers.\n3. Add two checks that show OK or ERROR: the last closing balance is zero, and the repayment column adds up to the loan. Break one cell to test them.\n4. Add the second offer, 13 percent over 24 months, and one cell that switches between the offers. Compare monthly payment and total interest.\n5. Write a short Read me sheet: purpose, version, date and what the colors mean.\nHand in: the workbook and three sentences on which loan you would take and why.\nGo further: Add one extra payment of 50,000 taka in month 12 and show how much interest it saves.",
+            "rubric": [
+              {
+                "criterion": "Inputs, calculations and results are clearly separated",
+                "points": 25
+              },
+              {
+                "criterion": "Payment and schedule are correct and use one formula per column",
+                "points": 25
+              },
+              {
+                "criterion": "Both checks work and react when you break the sheet on purpose",
+                "points": 25
+              },
+              {
+                "criterion": "The recommendation names monthly payment and total interest",
+                "points": 25
+              }
+            ]
+          }
+        },
+        {
+          "key": "m01-i02-class-02-dse-financial-statement-mapping-accounting-foundations",
+          "orderIndex": 3,
           "itemType": "class",
           "title": "Class 02: DSE Financial Statement Mapping & Accounting Foundations",
           "targetDurationMinutes": 120,
@@ -80,12 +113,12 @@
             "Common accounting adjustments for modelling"
           ],
           "learningInsights": {
-            "whyLearn": "Class 02: DSE Financial Statement Mapping & Accounting Foundations establishes why Reading annual reports & DSE disclosures and Income statement, balance sheet & cash flow linkages matter in real professional work.",
+            "whyLearn": "Two companies in the same sector can name and group the same cost in different ways. Without one common list of lines you compare words, not businesses, and a one-time land sale can look like a good year.",
             "practicalConnection": "Analysts must translate raw DSE annual reports into a consistent taxonomy before any forecast or valuation is credible.",
             "applications": [
-              "Reading annual reports & DSE disclosures in production or applied projects",
-              "Income statement, balance sheet & cash flow linkages in production or applied projects",
-              "Revenue recognition & expense classification in production or applied projects"
+              "Put five years of a listed company's figures into one sheet with the same lines",
+              "Take a one-time gain out of the profit before you judge the business",
+              "Check that the change in cash agrees with the two balance sheets"
             ],
             "outcome": "Normalize a DSE-listed company's historical statements into a clean, model-ready structure."
           },
@@ -94,8 +127,41 @@
           "assignment": null
         },
         {
+          "key": "m01-i02-practice-prove-that-four-statements-belong-together",
+          "orderIndex": 4,
+          "itemType": "assignment",
+          "title": "Practice 02: Prove that four statements belong together",
+          "targetDurationMinutes": 50,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Before you map a whole annual report you should find your way in one. Open the latest annual report of a company listed on the Dhaka Stock Exchange, for example Grameenphone, and show with numbers that its statements fit together.\n1. Note the page of each statement: profit or loss, financial position, changes in equity, cash flows. Add the pages of the notes on fixed assets and on loans.\n2. Write down revenue, profit for the year, total assets, total equity and closing cash for both years. Note the unit: taka, thousand or million.\n3. Show four links: closing cash appears in two statements; the profit flows into equity; fixed assets move from opening to closing by additions, depreciation and disposals; loans (or lease liabilities, if there are no loans) move by new borrowing and repayment.\n4. If a link does not fit at once, look for the reason, such as leases, currency effects or a bank overdraft, and write it down.\nHand in: one page with page numbers, the figures and your four links.\nGo further: Find one income or cost that will probably not come back next year and name the note in which you found it.",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "Before you map a whole annual report you should find your way in one. Open the latest annual report of a company listed on the Dhaka Stock Exchange, for example Grameenphone, and show with numbers that its statements fit together.\n1. Note the page of each statement: profit or loss, financial position, changes in equity, cash flows. Add the pages of the notes on fixed assets and on loans.\n2. Write down revenue, profit for the year, total assets, total equity and closing cash for both years. Note the unit: taka, thousand or million.\n3. Show four links: closing cash appears in two statements; the profit flows into equity; fixed assets move from opening to closing by additions, depreciation and disposals; loans (or lease liabilities, if there are no loans) move by new borrowing and repayment.\n4. If a link does not fit at once, look for the reason, such as leases, currency effects or a bank overdraft, and write it down.\nHand in: one page with page numbers, the figures and your four links.\nGo further: Find one income or cost that will probably not come back next year and name the note in which you found it.",
+            "rubric": [
+              {
+                "criterion": "Page numbers and units are noted for every figure",
+                "points": 25
+              },
+              {
+                "criterion": "The five key figures are correct for both years",
+                "points": 25
+              },
+              {
+                "criterion": "Four links are shown with numbers, not only described",
+                "points": 25
+              },
+              {
+                "criterion": "Every difference has a reason or is marked as open",
+                "points": 25
+              }
+            ]
+          }
+        },
+        {
           "key": "m01-i03-class-03-building-an-integrated-3-statement-model",
-          "orderIndex": 3,
+          "orderIndex": 5,
           "itemType": "class",
           "title": "Class 03: Building an Integrated 3-Statement Model",
           "targetDurationMinutes": 120,
@@ -110,12 +176,12 @@
             "Formatting a model for review and presentation"
           ],
           "learningInsights": {
-            "whyLearn": "Class 03: Building an Integrated 3-Statement Model establishes why Model driver design & forecast assumptions and Revenue build, cost structure & operating schedules matter in real professional work.",
+            "whyLearn": "A company can show a profit and still run out of money. You only see this coming when profit, balance sheet and cash flow are linked and a change in one moves the other two.",
             "practicalConnection": "Banking, NBFI and corporate finance teams rely on a balanced 3-statement model as the single source of truth for forecasts.",
             "applications": [
-              "Model driver design & forecast assumptions in production or applied projects",
-              "Revenue build, cost structure & operating schedules in production or applied projects",
-              "PP&E, depreciation & capex schedule in production or applied projects"
+              "Show how much cash a growing company needs when its customers pay later",
+              "Test whether planned loan payments still fit after a weak sales year",
+              "Locate a balance sheet difference with check cells instead of guessing"
             ],
             "outcome": "Construct a fully linked income statement, balance sheet and cash flow model with integrity checks."
           },
@@ -124,8 +190,41 @@
           "assignment": null
         },
         {
+          "key": "m01-i03-practice-forecast-a-workshop-that-earns-money-but-loses-cash",
+          "orderIndex": 6,
+          "itemType": "assignment",
+          "title": "Practice 03: Forecast a workshop that earns money but loses cash",
+          "targetDurationMinutes": 75,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Build a three-year model of a small furniture workshop. All numbers are in thousand taka.\nOpening balance sheet: cash 180, receivables 300, inventory 240, fixed assets 1,000; payables 120, loan 600, equity 1,000. Last year's sales: 2,000.\n1. Income statement: sales grow 10 percent a year, cost of goods is 60 percent of sales, other costs start at 500 and rise 5 percent a year, tax is 25 percent.\n2. Schedules: depreciation is 10 percent of opening fixed assets, new machines cost 150 a year, the loan costs 12 percent on its opening balance and 100 are repaid each year.\n3. Working capital: receivables 15 percent of sales, inventory 20 percent and payables 10 percent of cost of goods.\n4. Cash flow and balance sheet with a check row that must be zero in every year. In the first year you should see a profit of 156 and a closing cash of 144.\n5. Explain in three sentences why cash falls in the first year although the workshop makes a profit.\nHand in: the workbook with all formulas and your explanation.\nGo further: Let customers pay later, with receivables at 25 percent of sales. How much extra credit does the workshop need, and in which year most?",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "Build a three-year model of a small furniture workshop. All numbers are in thousand taka.\nOpening balance sheet: cash 180, receivables 300, inventory 240, fixed assets 1,000; payables 120, loan 600, equity 1,000. Last year's sales: 2,000.\n1. Income statement: sales grow 10 percent a year, cost of goods is 60 percent of sales, other costs start at 500 and rise 5 percent a year, tax is 25 percent.\n2. Schedules: depreciation is 10 percent of opening fixed assets, new machines cost 150 a year, the loan costs 12 percent on its opening balance and 100 are repaid each year.\n3. Working capital: receivables 15 percent of sales, inventory 20 percent and payables 10 percent of cost of goods.\n4. Cash flow and balance sheet with a check row that must be zero in every year. In the first year you should see a profit of 156 and a closing cash of 144.\n5. Explain in three sentences why cash falls in the first year although the workshop makes a profit.\nHand in: the workbook with all formulas and your explanation.\nGo further: Let customers pay later, with receivables at 25 percent of sales. How much extra credit does the workshop need, and in which year most?",
+            "rubric": [
+              {
+                "criterion": "The balance sheet check is zero in all three years",
+                "points": 25
+              },
+              {
+                "criterion": "Fixed assets, loan and working capital each have their own schedule",
+                "points": 25
+              },
+              {
+                "criterion": "Assumptions stand in one place and no number is typed into a formula",
+                "points": 25
+              },
+              {
+                "criterion": "The explanation uses numbers from the cash flow statement",
+                "points": 25
+              }
+            ]
+          }
+        },
+        {
           "key": "m01-i04-class-04-scenario-analysis-sensitivity-model-integrity-audits",
-          "orderIndex": 4,
+          "orderIndex": 7,
           "itemType": "class",
           "title": "Class 04: Scenario Analysis, Sensitivity & Model Integrity Audits",
           "targetDurationMinutes": 120,
@@ -140,12 +239,12 @@
             "Presenting model assumptions and limitations"
           ],
           "learningInsights": {
-            "whyLearn": "Class 04: Scenario Analysis, Sensitivity & Model Integrity Audits establishes why Base, upside & downside scenario architecture and CHOOSE / INDEX scenario switches without hard-coding matter in real professional work.",
+            "whyLearn": "Your forecast will be wrong in some way, and that is normal. What you can prepare is how far the result moves when sales, prices or interest change, and you can make sure that a mistake in the file is not the real cause.",
             "practicalConnection": "Investors stress-test assumptions before committing capital and expect models to remain transparent under multiple scenarios.",
             "applications": [
-              "Base, upside & downside scenario architecture in production or applied projects",
-              "CHOOSE / INDEX scenario switches without hard-coding in production or applied projects",
-              "Data tables & two-way sensitivity analysis in production or applied projects"
+              "Switch a whole model from the normal case to the weak case with one cell",
+              "Find the sales level at which a small factory stops losing money",
+              "Review a colleague's workbook with a checklist before the bank sees it"
             ],
             "outcome": "Add flexible scenarios, sensitivity tables and an audit trail that survives a finance review."
           },
@@ -154,18 +253,51 @@
           "assignment": null
         },
         {
-          "key": "m01-i05-dse-statement-mapper",
-          "orderIndex": 5,
+          "key": "m01-i04-practice-test-how-much-bad-news-a-bakery-can-take",
+          "orderIndex": 8,
           "itemType": "assignment",
-          "title": "DSE Statement Mapper",
-          "targetDurationMinutes": 30,
+          "title": "Practice 04: Test how much bad news a bakery can take",
+          "targetDurationMinutes": 60,
           "topicBullets": [],
           "learningInsights": null,
-          "instructionMarkdown": "Select a DSE-listed company's latest annual report, map its consolidated income statement, balance sheet and cash flow items into a standardized financial model taxonomy, and document normalization adjustments. Submit a Drive or GitHub link with your workbook and assumptions note.",
+          "instructionMarkdown": "A bakery sells one kind of bread and wants to know what happens if things go wrong. Build one small model with three situations, then check an older file of yours like a stranger would.\n1. Inputs per month. Normal: price 120 taka, 5,000 breads, variable cost 75. Weak: 115, 4,000 and 80. Strong: 125, 5,800 and 74. Fixed cost is 160,000 in all cases.\n2. Let one cell choose the active case with INDEX or CHOOSE. The profit must show 65,000, then -20,000, then 135,800.\n3. Calculate how many breads the bakery has to sell in each case to reach a profit of zero.\n4. Build a two-way data table (in LibreOffice Calc: Data, Multiple Operations): price from 105 to 130, breads from 3,500 to 6,000. Color the losses.\n5. Open your workshop model from the last class or any older workbook. Look for typed numbers inside formulas, rows with different formulas and missing units. Note cell, risk and repair for each finding.\nHand in: the workbook, the list of findings and two sentences for the owner about the largest danger.\nGo further: Use Goal Seek to find the variable cost at which the weak case reaches zero.",
           "pluginData": null,
           "assignment": {
             "type": "optional_assignment",
-            "prompt": "Select a DSE-listed company's latest annual report, map its consolidated income statement, balance sheet and cash flow items into a standardized financial model taxonomy, and document normalization adjustments. Submit a Drive or GitHub link with your workbook and assumptions note.",
+            "prompt": "A bakery sells one kind of bread and wants to know what happens if things go wrong. Build one small model with three situations, then check an older file of yours like a stranger would.\n1. Inputs per month. Normal: price 120 taka, 5,000 breads, variable cost 75. Weak: 115, 4,000 and 80. Strong: 125, 5,800 and 74. Fixed cost is 160,000 in all cases.\n2. Let one cell choose the active case with INDEX or CHOOSE. The profit must show 65,000, then -20,000, then 135,800.\n3. Calculate how many breads the bakery has to sell in each case to reach a profit of zero.\n4. Build a two-way data table (in LibreOffice Calc: Data, Multiple Operations): price from 105 to 130, breads from 3,500 to 6,000. Color the losses.\n5. Open your workshop model from the last class or any older workbook. Look for typed numbers inside formulas, rows with different formulas and missing units. Note cell, risk and repair for each finding.\nHand in: the workbook, the list of findings and two sentences for the owner about the largest danger.\nGo further: Use Goal Seek to find the variable cost at which the weak case reaches zero.",
+            "rubric": [
+              {
+                "criterion": "One switch changes the whole model and the three profits are right",
+                "points": 25
+              },
+              {
+                "criterion": "Break-even numbers and the data table are correct",
+                "points": 25
+              },
+              {
+                "criterion": "The review lists cell, risk and repair for every finding",
+                "points": 25
+              },
+              {
+                "criterion": "The message to the owner names the largest danger",
+                "points": 25
+              }
+            ]
+          }
+        },
+        {
+          "key": "m01-i05-dse-statement-mapper",
+          "orderIndex": 9,
+          "itemType": "assignment",
+          "title": "DSE Statement Mapper",
+          "targetDurationMinutes": 120,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Turn a published annual report into a clean table that a model can use. Choose a company listed on the Dhaka Stock Exchange that is not a bank or an insurer, and take its latest report with two years of figures.\n1. Sheet Raw: copy every line of the income statement, balance sheet and cash flow statement (the consolidated ones, if there are any) for both years, with page number, note number and unit.\n2. Sheet Mapping: give each raw line one of about 25 standard lines, such as revenue, cost of goods, staff cost, depreciation, receivables or short-term loans. No raw line may stay empty.\n3. Sheet Model: collect the standard lines with SUMIFS. Check rows prove that revenue, profit, total assets and closing cash equal the report.\n4. Normalize: mark at least three items that will probably not repeat or that sit in a misleading place, move them and show the profit before and after.\n5. Write a note of half a page: your choices, open questions and which report you used.\nHand in: the workbook and the note as a link.\nGo further: Add a third year from the older report. If a figure for the same year has changed between the two reports, explain why.",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "Turn a published annual report into a clean table that a model can use. Choose a company listed on the Dhaka Stock Exchange that is not a bank or an insurer, and take its latest report with two years of figures.\n1. Sheet Raw: copy every line of the income statement, balance sheet and cash flow statement (the consolidated ones, if there are any) for both years, with page number, note number and unit.\n2. Sheet Mapping: give each raw line one of about 25 standard lines, such as revenue, cost of goods, staff cost, depreciation, receivables or short-term loans. No raw line may stay empty.\n3. Sheet Model: collect the standard lines with SUMIFS. Check rows prove that revenue, profit, total assets and closing cash equal the report.\n4. Normalize: mark at least three items that will probably not repeat or that sit in a misleading place, move them and show the profit before and after.\n5. Write a note of half a page: your choices, open questions and which report you used.\nHand in: the workbook and the note as a link.\nGo further: Add a third year from the older report. If a figure for the same year has changed between the two reports, explain why.",
             "rubric": [
               {
                 "criterion": "Statement mapping completeness",
@@ -184,7 +316,7 @@
         },
         {
           "key": "m01-i06-module-1-quiz-foundations",
-          "orderIndex": 6,
+          "orderIndex": 10,
           "itemType": "quiz",
           "title": "Module 1 Quiz: Foundations",
           "targetDurationMinutes": 20,
@@ -196,17 +328,17 @@
         },
         {
           "key": "m01-i07-integrated-3-statement-model",
-          "orderIndex": 7,
+          "orderIndex": 11,
           "itemType": "project",
           "title": "Integrated 3-Statement Model",
-          "targetDurationMinutes": 90,
+          "targetDurationMinutes": 300,
           "topicBullets": [],
           "learningInsights": null,
-          "instructionMarkdown": "Build a dynamic integrated 3-statement model for a DSE-listed company with historicals, driver-based forecasts, supporting schedules, check cells and scenario toggles. Submit the workbook link and a short model guide.",
+          "instructionMarkdown": "Build a full three-statement model for the company you have mapped, or for another company listed on the Dhaka Stock Exchange that is not a bank. A stranger should understand and test it without calling you.\n1. Structure: separate sheets for cover and guide, inputs, history, schedules, the three statements and checks. Same columns for the same years on every sheet.\n2. History: at least two, better three published years from your mapping, with page references.\n3. Drivers: forecast five years. Build revenue from at least two drivers, such as customers and revenue per customer, and explain each assumption with history or a source.\n4. Schedules: fixed assets with depreciation and new investment, loans with interest, working capital in days, tax and equity.\n5. Link the statements. Cash comes only from the cash flow statement and the balance sheet balances in every year.\n6. Checks: one line each for balance, cash, signs, missing values and loan not below zero, and one overall sign on the cover. If you use average loans for interest, add a switch that turns the circular part off.\n7. Scenarios: base, weak and strong, chosen in one cell. Show revenue, profit, cash and debt side by side.\n8. Review your own file with a checklist, repair what you find and keep the list.\nHand in: the workbook link and a model guide of at most two pages with structure, main assumptions, limits and your review list.\nGo further: Find out how far sales may fall before cash turns negative in any year, and show the path.",
           "pluginData": null,
           "assignment": {
             "type": "module_project",
-            "prompt": "Build a dynamic integrated 3-statement model for a DSE-listed company with historicals, driver-based forecasts, supporting schedules, check cells and scenario toggles. Submit the workbook link and a short model guide.",
+            "prompt": "Build a full three-statement model for the company you have mapped, or for another company listed on the Dhaka Stock Exchange that is not a bank. A stranger should understand and test it without calling you.\n1. Structure: separate sheets for cover and guide, inputs, history, schedules, the three statements and checks. Same columns for the same years on every sheet.\n2. History: at least two, better three published years from your mapping, with page references.\n3. Drivers: forecast five years. Build revenue from at least two drivers, such as customers and revenue per customer, and explain each assumption with history or a source.\n4. Schedules: fixed assets with depreciation and new investment, loans with interest, working capital in days, tax and equity.\n5. Link the statements. Cash comes only from the cash flow statement and the balance sheet balances in every year.\n6. Checks: one line each for balance, cash, signs, missing values and loan not below zero, and one overall sign on the cover. If you use average loans for interest, add a switch that turns the circular part off.\n7. Scenarios: base, weak and strong, chosen in one cell. Show revenue, profit, cash and debt side by side.\n8. Review your own file with a checklist, repair what you find and keep the list.\nHand in: the workbook link and a model guide of at most two pages with structure, main assumptions, limits and your review list.\nGo further: Find out how far sales may fall before cash turns negative in any year, and show the path.",
             "rubric": [
               {
                 "criterion": "Three-statement linkage and balancing",
@@ -256,12 +388,12 @@
             "Valuation bridge from enterprise value to share price"
           ],
           "learningInsights": {
-            "whyLearn": "Class 05: DCF Foundations & Free Cash Flow Forecasting establishes why Valuation principles & enterprise vs equity value and FCFF vs FCFE and when to use each matter in real professional work.",
+            "whyLearn": "A valuation like this can look exact to the last taka and still rest on one weak guess about growth. You learn which few numbers carry the result, so you can defend them or say openly that they are uncertain.",
             "practicalConnection": "DCF remains the core intrinsic valuation method used by investment banks, corporate development teams and investors.",
             "applications": [
-              "Valuation principles & enterprise vs equity value in production or applied projects",
-              "FCFF vs FCFE and when to use each in production or applied projects",
-              "Revenue, EBIT, NOPAT & reinvestment drivers in production or applied projects"
+              "Estimate what a share is worth from the cash the company may earn",
+              "Check how much of a value comes from the years after the forecast",
+              "Explain to a colleague why company value and share value are not the same"
             ],
             "outcome": "Build a defensible unlevered DCF with explicit FCFF drivers and a clean valuation bridge."
           },
@@ -270,8 +402,41 @@
           "assignment": null
         },
         {
-          "key": "m02-i02-class-06-bangladesh-bd-wacc-cost-of-capital-modelling",
+          "key": "m02-i01-practice-value-a-company-from-five-years-of-cash-flow",
           "orderIndex": 2,
+          "itemType": "assignment",
+          "title": "Practice 05: Value a company from five years of cash flow",
+          "targetDurationMinutes": 60,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Build a small valuation from the first assumption to the price of one share. All amounts are in million taka and the company is invented.\n1. Forecast five years: sales were 1,000 last year and grow by 12, 10, 8, 7 and 6 percent. The operating profit margin is 15 percent, the tax rate 25 percent.\n2. Free cash flow to the firm: profit after tax plus depreciation (4 percent of sales) minus investment (6 percent of sales) minus extra working capital (10 percent of the sales increase). The first year should show 91.6.\n3. Discount at 14 percent with cash flows at the end of each year. Add a terminal value with 5 percent growth.\n4. Subtract net debt of 250 and divide by 50 million shares. The result should be about 18.4 taka per share.\n5. Write how many percent of the company value come from the terminal value, and what a discount rate of 15 percent does to the share price.\nHand in: the workbook and four sentences on which assumption worries you most.\nGo further: Discount at the middle of each year instead of the end and explain why the value rises.",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "Build a small valuation from the first assumption to the price of one share. All amounts are in million taka and the company is invented.\n1. Forecast five years: sales were 1,000 last year and grow by 12, 10, 8, 7 and 6 percent. The operating profit margin is 15 percent, the tax rate 25 percent.\n2. Free cash flow to the firm: profit after tax plus depreciation (4 percent of sales) minus investment (6 percent of sales) minus extra working capital (10 percent of the sales increase). The first year should show 91.6.\n3. Discount at 14 percent with cash flows at the end of each year. Add a terminal value with 5 percent growth.\n4. Subtract net debt of 250 and divide by 50 million shares. The result should be about 18.4 taka per share.\n5. Write how many percent of the company value come from the terminal value, and what a discount rate of 15 percent does to the share price.\nHand in: the workbook and four sentences on which assumption worries you most.\nGo further: Discount at the middle of each year instead of the end and explain why the value rises.",
+            "rubric": [
+              {
+                "criterion": "Free cash flow is built from profit after tax, investment and working capital",
+                "points": 25
+              },
+              {
+                "criterion": "Terminal value and discounting are correct",
+                "points": 25
+              },
+              {
+                "criterion": "The step from company value to share price is shown",
+                "points": 25
+              },
+              {
+                "criterion": "The weakest assumption is named with its effect in numbers",
+                "points": 25
+              }
+            ]
+          }
+        },
+        {
+          "key": "m02-i02-class-06-bangladesh-bd-wacc-cost-of-capital-modelling",
+          "orderIndex": 3,
           "itemType": "class",
           "title": "Class 06: Bangladesh (BD) WACC & Cost of Capital Modelling",
           "targetDurationMinutes": 120,
@@ -286,12 +451,12 @@
             "Discount rate selection across sectors and currencies"
           ],
           "learningInsights": {
-            "whyLearn": "Class 06: Bangladesh (BD) WACC & Cost of Capital Modelling establishes why Risk-free rate selection for Bangladesh government securities and Equity risk premium & country risk premium matter in real professional work.",
+            "whyLearn": "Copying a discount rate from an American textbook is a tempting shortcut, and it usually makes a company in Dhaka look too valuable. Interest rates, inflation and country risk are different here, so you build the rate piece by piece.",
             "practicalConnection": "A WACC built for Bangladesh's rates, country risk and DSE capital structures changes valuation conclusions materially.",
             "applications": [
-              "Risk-free rate selection for Bangladesh government securities in production or applied projects",
-              "Equity risk premium & country risk premium in production or applied projects",
-              "Beta estimation: comparables, unlevering & relevering in production or applied projects"
+              "Read the yield of a long government bond as the starting point of your rate",
+              "Set the return that a textile project in taka has to reach",
+              "Show how the value changes when the rate is one point higher"
             ],
             "outcome": "Construct and defend a Bangladesh-specific WACC with transparent source assumptions."
           },
@@ -300,8 +465,41 @@
           "assignment": null
         },
         {
+          "key": "m02-i02-practice-build-a-discount-rate-for-a-textile-company-in-taka",
+          "orderIndex": 4,
+          "itemType": "assignment",
+          "title": "Practice 06: Build a discount rate for a textile company in taka",
+          "targetDurationMinutes": 60,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "A textile company asks which return its projects in taka must reach. Build the rate step by step and show where each number comes from.\n1. Risk-free rate: look up the present yield of a ten-year government bond, for example at Bangladesh Bank. Subtract the default spread of Bangladesh from Damodaran's table, so that country risk is not counted twice. If you find no yield, assume 9 percent and mark it as an assumption.\n2. Equity risk premium: take the total premium for Bangladesh from the same table and note which part is country risk.\n3. Beta: three similar companies have 1.10, 0.90 and 1.25 with debt to equity of 40, 20 and 60 percent. Take the debt effect out at 25 percent tax (average 0.83) and put it back at 50 percent (1.14).\n4. Cost of equity with CAPM, cost of debt 13 percent before tax, one third debt and two thirds equity. Calculate the WACC.\n5. Show the WACC for a beta 0.1 and a risk-free rate 1 point lower and higher.\nHand in: the sheet with source and date for every input, and a paragraph that defends the most uncertain one.\nGo further: Look up the tax rate that really applies to a listed company and see how much the WACC moves.",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "A textile company asks which return its projects in taka must reach. Build the rate step by step and show where each number comes from.\n1. Risk-free rate: look up the present yield of a ten-year government bond, for example at Bangladesh Bank. Subtract the default spread of Bangladesh from Damodaran's table, so that country risk is not counted twice. If you find no yield, assume 9 percent and mark it as an assumption.\n2. Equity risk premium: take the total premium for Bangladesh from the same table and note which part is country risk.\n3. Beta: three similar companies have 1.10, 0.90 and 1.25 with debt to equity of 40, 20 and 60 percent. Take the debt effect out at 25 percent tax (average 0.83) and put it back at 50 percent (1.14).\n4. Cost of equity with CAPM, cost of debt 13 percent before tax, one third debt and two thirds equity. Calculate the WACC.\n5. Show the WACC for a beta 0.1 and a risk-free rate 1 point lower and higher.\nHand in: the sheet with source and date for every input, and a paragraph that defends the most uncertain one.\nGo further: Look up the tax rate that really applies to a listed company and see how much the WACC moves.",
+            "rubric": [
+              {
+                "criterion": "Every input has a source, a date or the mark assumption",
+                "points": 25
+              },
+              {
+                "criterion": "Country risk is counted once and this is explained",
+                "points": 25
+              },
+              {
+                "criterion": "Beta is unlevered and relevered correctly",
+                "points": 25
+              },
+              {
+                "criterion": "The WACC table is correct and the weakest input is defended",
+                "points": 25
+              }
+            ]
+          }
+        },
+        {
           "key": "m02-i03-class-07-dse-comparable-companies-market-multiples",
-          "orderIndex": 3,
+          "orderIndex": 5,
           "itemType": "class",
           "title": "Class 07: DSE Comparable Companies & Market Multiples",
           "targetDurationMinutes": 120,
@@ -316,12 +514,12 @@
             "Interpreting multiples in frontier-market contexts"
           ],
           "learningInsights": {
-            "whyLearn": "Class 07: DSE Comparable Companies & Market Multiples establishes why Selecting DSE peer sets by sector & business model and EV/EBITDA, EV/EBIT, P/E, P/B & EV/Sales multiples matter in real professional work.",
+            "whyLearn": "\"This share is cheap\" says nothing until you compare it with similar companies. The hard part is choosing who is similar and cleaning the profit figures, because one odd year can spoil the whole comparison.",
             "practicalConnection": "Market multiples provide a reality check on DCF outputs and are the language of public-market valuation discussions.",
             "applications": [
-              "Selecting DSE peer sets by sector & business model in production or applied projects",
-              "EV/EBITDA, EV/EBIT, P/E, P/B & EV/Sales multiples in production or applied projects",
-              "Normalizing earnings, EBITDA & one-off items in production or applied projects"
+              "Compare the price-earnings ratios of four listed cement companies",
+              "Estimate the value of a family business from similar listed companies",
+              "Notice when a low multiple only reflects a one-time profit"
             ],
             "outcome": "Build a normalized DSE peer comps table and apply market multiples to a target company."
           },
@@ -330,8 +528,41 @@
           "assignment": null
         },
         {
+          "key": "m02-i03-practice-clean-four-peers-and-price-a-fifth-company",
+          "orderIndex": 6,
+          "itemType": "assignment",
+          "title": "Practice 07: Clean four peers and price a fifth company",
+          "targetDurationMinutes": 50,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Four listed companies sell similar goods. Use them to estimate what a fifth one is worth. Price in taka, all other numbers in millions.\nA: price 60, shares 100, debt 2,000, cash 500, EBITDA 1,250, profit 500\nB: price 85, shares 80, debt 1,000, cash 300, EBITDA 1,000, profit 425\nC: price 42, shares 150, debt 3,200, cash 500, EBITDA 1,500, profit 900\nD: price 150, shares 40, debt 800, cash 800, EBITDA 750, profit 400\n1. Calculate market value, enterprise value, EV/EBITDA and P/E for each company.\n2. The profit of C contains a land sale of 480 before tax. Take it out at 25 percent tax; the EBITDA does not contain it. The P/E moves from 7.0 to 11.7.\n3. Take the median of both multiples and explain why you do not use the average.\n4. Company E has EBITDA 900, profit 350, debt 1,400, cash 200 and 60 shares. Calculate its share price with both medians.\nHand in: the comps table and three sentences on which of the two prices you trust more.\nGo further: Company D grows much faster than the others. Describe how you would treat it.",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "Four listed companies sell similar goods. Use them to estimate what a fifth one is worth. Price in taka, all other numbers in millions.\nA: price 60, shares 100, debt 2,000, cash 500, EBITDA 1,250, profit 500\nB: price 85, shares 80, debt 1,000, cash 300, EBITDA 1,000, profit 425\nC: price 42, shares 150, debt 3,200, cash 500, EBITDA 1,500, profit 900\nD: price 150, shares 40, debt 800, cash 800, EBITDA 750, profit 400\n1. Calculate market value, enterprise value, EV/EBITDA and P/E for each company.\n2. The profit of C contains a land sale of 480 before tax. Take it out at 25 percent tax; the EBITDA does not contain it. The P/E moves from 7.0 to 11.7.\n3. Take the median of both multiples and explain why you do not use the average.\n4. Company E has EBITDA 900, profit 350, debt 1,400, cash 200 and 60 shares. Calculate its share price with both medians.\nHand in: the comps table and three sentences on which of the two prices you trust more.\nGo further: Company D grows much faster than the others. Describe how you would treat it.",
+            "rubric": [
+              {
+                "criterion": "Enterprise value and both multiples are right for all four companies",
+                "points": 25
+              },
+              {
+                "criterion": "The one-time gain is removed after tax",
+                "points": 25
+              },
+              {
+                "criterion": "Both share prices of E follow from the medians and its net debt",
+                "points": 25
+              },
+              {
+                "criterion": "The answer explains the difference between the two prices",
+                "points": 25
+              }
+            ]
+          }
+        },
+        {
           "key": "m02-i04-class-08-football-field-valuation-investment-memo-deck",
-          "orderIndex": 4,
+          "orderIndex": 7,
           "itemType": "class",
           "title": "Class 08: Football Field Valuation & Investment Memo Deck",
           "targetDurationMinutes": 120,
@@ -346,12 +577,12 @@
             "Common valuation pitfalls & review questions"
           ],
           "learningInsights": {
-            "whyLearn": "Class 08: Football Field Valuation & Investment Memo Deck establishes why Triangulating DCF, comps & precedent transactions and Building a football field valuation chart matter in real professional work.",
+            "whyLearn": "Your methods will not agree, and hiding that makes people suspicious. With the ranges side by side you can say where they overlap, why one of them is far away and what you would pay.",
             "practicalConnection": "Decision-makers want one chart that shows the valuation range across methods and the risks behind it.",
             "applications": [
-              "Triangulating DCF, comps & precedent transactions in production or applied projects",
-              "Building a football field valuation chart in production or applied projects",
-              "Weighting valuation methods & explaining ranges in production or applied projects"
+              "Set a price range before talks about buying a smaller competitor",
+              "Write a two-page memo that tells an investment committee what could go wrong",
+              "Defend your growth assumption when a partner says it is too high"
             ],
             "outcome": "Synthesize DCF and comps into a football field valuation and a concise investment recommendation deck."
           },
@@ -360,18 +591,51 @@
           "assignment": null
         },
         {
-          "key": "m02-i05-dcf-bd-wacc-model",
-          "orderIndex": 5,
+          "key": "m02-i04-practice-draw-one-chart-and-recommend-a-price",
+          "orderIndex": 8,
           "itemType": "assignment",
-          "title": "DCF & BD WACC Model",
-          "targetDurationMinutes": 30,
+          "title": "Practice 08: Draw one chart and recommend a price",
+          "targetDurationMinutes": 60,
           "topicBullets": [],
           "learningInsights": null,
-          "instructionMarkdown": "Build an unlevered DCF model with a Bangladesh-specific WACC build-up, FCFF forecasts, terminal value, sensitivity tables and an enterprise-to-equity value bridge. Submit your model and assumptions summary.",
+          "instructionMarkdown": "An investor wants to know if a share at 72 taka is worth buying, and reads only one page. These are your results per share, from low to high:\nDCF 62 to 95; EV/EBITDA of peers 70 to 92; P/E of peers 66 to 84; prices paid in earlier deals 80 to 105; market price in the last year 58 to 81.\n1. Build the football field in Excel: a stacked bar chart whose first part is invisible and whose second part is high minus low. Add a line at 72.\n2. Write under each bar in a few words what it rests on, for example the growth and discount rate behind the DCF.\n3. Choose weights for the methods and calculate a middle value. Explain why earlier deals are often higher: the buyer pays for control.\n4. Write half a page: buy, wait or pass; the price you would pay; two reasons; two risks; and one fact that would change your mind.\nHand in: the chart and the half page as one PDF.\nGo further: Write the three hardest questions an investment committee could ask and answer each in two sentences.",
           "pluginData": null,
           "assignment": {
             "type": "optional_assignment",
-            "prompt": "Build an unlevered DCF model with a Bangladesh-specific WACC build-up, FCFF forecasts, terminal value, sensitivity tables and an enterprise-to-equity value bridge. Submit your model and assumptions summary.",
+            "prompt": "An investor wants to know if a share at 72 taka is worth buying, and reads only one page. These are your results per share, from low to high:\nDCF 62 to 95; EV/EBITDA of peers 70 to 92; P/E of peers 66 to 84; prices paid in earlier deals 80 to 105; market price in the last year 58 to 81.\n1. Build the football field in Excel: a stacked bar chart whose first part is invisible and whose second part is high minus low. Add a line at 72.\n2. Write under each bar in a few words what it rests on, for example the growth and discount rate behind the DCF.\n3. Choose weights for the methods and calculate a middle value. Explain why earlier deals are often higher: the buyer pays for control.\n4. Write half a page: buy, wait or pass; the price you would pay; two reasons; two risks; and one fact that would change your mind.\nHand in: the chart and the half page as one PDF.\nGo further: Write the three hardest questions an investment committee could ask and answer each in two sentences.",
+            "rubric": [
+              {
+                "criterion": "The chart shows all five ranges and the present price correctly",
+                "points": 25
+              },
+              {
+                "criterion": "Each range states what it rests on",
+                "points": 25
+              },
+              {
+                "criterion": "Weights and middle value are explained",
+                "points": 25
+              },
+              {
+                "criterion": "The recommendation names a price, two risks and what would change it",
+                "points": 25
+              }
+            ]
+          }
+        },
+        {
+          "key": "m02-i05-dcf-bd-wacc-model",
+          "orderIndex": 9,
+          "itemType": "assignment",
+          "title": "DCF & BD WACC Model",
+          "targetDurationMinutes": 180,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Value a real company listed on the Dhaka Stock Exchange with your own cash flow forecast and a discount rate made for Bangladesh. Use the company from your three-statement model, or take a published report and forecast only the lines you need.\n1. WACC sheet: risk-free rate, equity risk premium, beta from at least three similar companies, cost of debt, tax rate and weights. Every input has a source and a date. Explain how you avoid counting country risk twice.\n2. FCFF sheet: five years of sales, operating profit, tax, depreciation, investment and working capital.\n3. Terminal value with stable growth. Check it with an exit multiple and stay below the long-term growth of the economy in taka.\n4. Bridge: company value, minus debt and leases, minus minority interests, plus cash, divided by the number of shares. Compare with the market price.\n5. Two-way table of the share price: WACC and terminal growth, each in five steps.\nHand in: the model and one page with your assumptions, their sources and the three that matter most.\nGo further: Work backwards. Which sales growth would justify today's market price?",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "Value a real company listed on the Dhaka Stock Exchange with your own cash flow forecast and a discount rate made for Bangladesh. Use the company from your three-statement model, or take a published report and forecast only the lines you need.\n1. WACC sheet: risk-free rate, equity risk premium, beta from at least three similar companies, cost of debt, tax rate and weights. Every input has a source and a date. Explain how you avoid counting country risk twice.\n2. FCFF sheet: five years of sales, operating profit, tax, depreciation, investment and working capital.\n3. Terminal value with stable growth. Check it with an exit multiple and stay below the long-term growth of the economy in taka.\n4. Bridge: company value, minus debt and leases, minus minority interests, plus cash, divided by the number of shares. Compare with the market price.\n5. Two-way table of the share price: WACC and terminal growth, each in five steps.\nHand in: the model and one page with your assumptions, their sources and the three that matter most.\nGo further: Work backwards. Which sales growth would justify today's market price?",
             "rubric": [
               {
                 "criterion": "FCFF and terminal value logic",
@@ -390,7 +654,7 @@
         },
         {
           "key": "m02-i06-module-2-quiz-valuation",
-          "orderIndex": 6,
+          "orderIndex": 10,
           "itemType": "quiz",
           "title": "Module 2 Quiz: Valuation",
           "targetDurationMinutes": 20,
@@ -402,17 +666,17 @@
         },
         {
           "key": "m02-i07-dse-comps-football-field-deck",
-          "orderIndex": 7,
+          "orderIndex": 11,
           "itemType": "project",
           "title": "DSE Comps & Football Field Deck",
-          "targetDurationMinutes": 90,
+          "targetDurationMinutes": 300,
           "topicBullets": [],
           "learningInsights": null,
-          "instructionMarkdown": "Construct a DSE comparable companies table and a football field valuation chart combining DCF, trading comps and scenario ranges. Submit the working Excel file plus a concise valuation deck.",
+          "instructionMarkdown": "Recommend to an investment committee whether to buy a share on the Dhaka Stock Exchange. You deliver a workbook that can be checked and a deck of six to eight slides. Practice work, not advice for real money.\n1. Choose a target and four to six listed peers. Write one line per company on why it belongs in the group, and name one that you left out and why.\n2. Collect price, number of shares, debt, cash, minority interests, EBITDA and profit from annual reports and the website of the exchange. Note source and date. Use the same period for all.\n3. Clean the numbers: remove at least one-time gains and losses, and show profit before and after.\n4. Calculate EV/EBITDA, P/E and one more multiple. Show lowest, median and highest value and apply them to the target.\n5. Add your DCF with its base, weak and strong case.\n6. Build the football field with all methods, the 52-week price range and a line at the present price. Explain the weights and why one range is far away from the others.\n7. Write the deck: recommendation and price first, then the company, the chart, assumptions, catalysts, risks and what would change your mind.\n8. Check the last version: every number on a slide can be found in the workbook.\nHand in: the Excel file and the deck as PDF.\nGo further: Record a five-minute presentation and answer three critical questions you wrote yourself.",
           "pluginData": null,
           "assignment": {
             "type": "module_project",
-            "prompt": "Construct a DSE comparable companies table and a football field valuation chart combining DCF, trading comps and scenario ranges. Submit the working Excel file plus a concise valuation deck.",
+            "prompt": "Recommend to an investment committee whether to buy a share on the Dhaka Stock Exchange. You deliver a workbook that can be checked and a deck of six to eight slides. Practice work, not advice for real money.\n1. Choose a target and four to six listed peers. Write one line per company on why it belongs in the group, and name one that you left out and why.\n2. Collect price, number of shares, debt, cash, minority interests, EBITDA and profit from annual reports and the website of the exchange. Note source and date. Use the same period for all.\n3. Clean the numbers: remove at least one-time gains and losses, and show profit before and after.\n4. Calculate EV/EBITDA, P/E and one more multiple. Show lowest, median and highest value and apply them to the target.\n5. Add your DCF with its base, weak and strong case.\n6. Build the football field with all methods, the 52-week price range and a line at the present price. Explain the weights and why one range is far away from the others.\n7. Write the deck: recommendation and price first, then the company, the chart, assumptions, catalysts, risks and what would change your mind.\n8. Check the last version: every number on a slide can be found in the workbook.\nHand in: the Excel file and the deck as PDF.\nGo further: Record a five-minute presentation and answer three critical questions you wrote yourself.",
             "rubric": [
               {
                 "criterion": "Peer selection and multiple calculations",
@@ -458,12 +722,12 @@
             "Variance commentary & action-oriented reporting"
           ],
           "learningInsights": {
-            "whyLearn": "Class 09: FP&A Planning, Budgeting & Variance Analysis establishes why Annual operating plan & budget calendar and Driver-based revenue and cost budgeting matter in real professional work.",
+            "whyLearn": "Total sales can be exactly on budget while a higher price covers up that fewer people buy. Splitting the difference into price, volume and mix shows you such things while there is still time to react.",
             "practicalConnection": "FP&A teams explain why results differ from plan and turn variance analysis into concrete management actions.",
             "applications": [
-              "Annual operating plan & budget calendar in production or applied projects",
-              "Driver-based revenue and cost budgeting in production or applied projects",
-              "Headcount, opex & department cost planning in production or applied projects"
+              "Explain in three sentences why sales were below plan last month",
+              "Build a salary budget from the number of people and their starting months",
+              "Update the forecast for the rest of the year after a weak quarter"
             ],
             "outcome": "Build a driver-based budget model and explain monthly variances with clear bridges and commentary."
           },
@@ -472,8 +736,41 @@
           "assignment": null
         },
         {
-          "key": "m03-i02-class-10-capex-feasibility-project-financial-evaluation",
+          "key": "m03-i01-practice-explain-a-month-that-looks-almost-normal",
           "orderIndex": 2,
+          "itemType": "assignment",
+          "title": "Practice 09: Explain a month that looks almost normal",
+          "targetDurationMinutes": 45,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "A small shop sold for 198,000 taka instead of the planned 200,000. The owner thinks nothing happened. Show what is hidden behind the small difference.\nTea: planned 1,000 packs at 100 taka, sold 1,200 at 95\nCoffee: planned 500 packs at 200 taka, sold 400 at 210\n1. Price effect: (actual price - planned price) x actual packs, for each product.\n2. Volume effect: the extra packs in total x the average planned price per pack.\n3. Mix effect: what is left. The three effects must add up to -2,000.\n4. Draw a bridge from 200,000 to 198,000 with a waterfall chart (or stacked columns with an invisible first part) and give it a title that states the main point.\n5. Write three sentences for the owner: what happened, a possible reason to check, and one action for next month. Then forecast next month and say which prices and which mix you use, the planned or the new ones.\nHand in: the workbook with the bridge and your three sentences.\nGo further: Coffee earns 80 taka per pack and tea 25 at planned prices. Show what the month did to the profit.",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "A small shop sold for 198,000 taka instead of the planned 200,000. The owner thinks nothing happened. Show what is hidden behind the small difference.\nTea: planned 1,000 packs at 100 taka, sold 1,200 at 95\nCoffee: planned 500 packs at 200 taka, sold 400 at 210\n1. Price effect: (actual price - planned price) x actual packs, for each product.\n2. Volume effect: the extra packs in total x the average planned price per pack.\n3. Mix effect: what is left. The three effects must add up to -2,000.\n4. Draw a bridge from 200,000 to 198,000 with a waterfall chart (or stacked columns with an invisible first part) and give it a title that states the main point.\n5. Write three sentences for the owner: what happened, a possible reason to check, and one action for next month. Then forecast next month and say which prices and which mix you use, the planned or the new ones.\nHand in: the workbook with the bridge and your three sentences.\nGo further: Coffee earns 80 taka per pack and tea 25 at planned prices. Show what the month did to the profit.",
+            "rubric": [
+              {
+                "criterion": "Price, volume and mix are calculated correctly and add up",
+                "points": 25
+              },
+              {
+                "criterion": "The waterfall chart starts and ends at the right totals",
+                "points": 25
+              },
+              {
+                "criterion": "The comment names a cause to check and one action",
+                "points": 25
+              },
+              {
+                "criterion": "The forecast states which prices and which mix it uses",
+                "points": 25
+              }
+            ]
+          }
+        },
+        {
+          "key": "m03-i02-class-10-capex-feasibility-project-financial-evaluation",
+          "orderIndex": 3,
           "itemType": "class",
           "title": "Class 10: Capex Feasibility & Project Financial Evaluation",
           "targetDurationMinutes": 120,
@@ -488,12 +785,12 @@
             "Post-investment review & capex tracking"
           ],
           "learningInsights": {
-            "whyLearn": "Class 10: Capex Feasibility & Project Financial Evaluation establishes why Capex business case & cash flow forecasting and NPV, IRR, payback & profitability index matter in real professional work.",
+            "whyLearn": "Money already spent on a project feels like a reason to go on with it, but it is not. You learn to count only what changes from today on, which sometimes means stopping a plan that everybody likes.",
             "practicalConnection": "Companies approve capital projects with NPV, IRR and scenario analysis before committing cash.",
             "applications": [
-              "Capex business case & cash flow forecasting in production or applied projects",
-              "NPV, IRR, payback & profitability index in production or applied projects",
-              "Incremental cash flows & sunk-cost discipline in production or applied projects"
+              "Decide whether solar panels on a factory roof pay for themselves",
+              "Compare leasing a delivery van with buying it on credit",
+              "Check a year later if a new machine really saved the promised money"
             ],
             "outcome": "Evaluate a capex project end-to-end and write an evidence-based investment recommendation."
           },
@@ -502,8 +799,41 @@
           "assignment": null
         },
         {
+          "key": "m03-i02-practice-decide-on-a-packing-machine-without-the-old-costs",
+          "orderIndex": 4,
+          "itemType": "assignment",
+          "title": "Practice 10: Decide on a packing machine without the old costs",
+          "targetDurationMinutes": 60,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "A food company thinks about a packing machine. Some people want it because a lot of money has already gone into the plan. Calculate what counts from today on.\nData in taka: machine 5,000,000, installation 400,000, feasibility study 300,000 (already paid). It saves 1,900,000 a year for five years and needs 150,000 maintenance a year. Extra stock of 200,000 is needed at once and comes back at the end. After five years the machine is sold for 600,000. Tax 25 percent, depreciation in equal parts to zero, required return 14 percent.\n1. Write down which amounts belong in the decision and which one does not, with the reason.\n2. Build the yearly cash flow after tax. A normal year should show 1,582,500.\n3. Calculate NPV, IRR and payback. Excel's NPV treats its first value as one year away, so add today's payment outside the function. The NPV should be about 170,000.\n4. Repeat it with savings that are 10 percent lower.\nHand in: the workbook and a recommendation of at most 120 words.\nGo further: Include the study by mistake, see how the answer flips, and explain it to a colleague in two sentences.",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "A food company thinks about a packing machine. Some people want it because a lot of money has already gone into the plan. Calculate what counts from today on.\nData in taka: machine 5,000,000, installation 400,000, feasibility study 300,000 (already paid). It saves 1,900,000 a year for five years and needs 150,000 maintenance a year. Extra stock of 200,000 is needed at once and comes back at the end. After five years the machine is sold for 600,000. Tax 25 percent, depreciation in equal parts to zero, required return 14 percent.\n1. Write down which amounts belong in the decision and which one does not, with the reason.\n2. Build the yearly cash flow after tax. A normal year should show 1,582,500.\n3. Calculate NPV, IRR and payback. Excel's NPV treats its first value as one year away, so add today's payment outside the function. The NPV should be about 170,000.\n4. Repeat it with savings that are 10 percent lower.\nHand in: the workbook and a recommendation of at most 120 words.\nGo further: Include the study by mistake, see how the answer flips, and explain it to a colleague in two sentences.",
+            "rubric": [
+              {
+                "criterion": "Only cash flows that change with the decision are included",
+                "points": 25
+              },
+              {
+                "criterion": "Tax, depreciation, resale and stock are treated correctly",
+                "points": 25
+              },
+              {
+                "criterion": "NPV, IRR and payback are right, with today's payment outside NPV",
+                "points": 25
+              },
+              {
+                "criterion": "The recommendation mentions how sensitive the result is",
+                "points": 25
+              }
+            ]
+          }
+        },
+        {
           "key": "m03-i03-class-11-annual-budget-consolidation-management-reporting",
-          "orderIndex": 3,
+          "orderIndex": 5,
           "itemType": "class",
           "title": "Class 11: Annual Budget Consolidation & Management Reporting",
           "targetDurationMinutes": 120,
@@ -518,12 +848,12 @@
             "Presenting numbers clearly to decision-makers"
           ],
           "learningInsights": {
-            "whyLearn": "Class 11: Annual Budget Consolidation & Management Reporting establishes why Consolidating departmental budgets into the master plan and Three-statement budget model integration matter in real professional work.",
+            "whyLearn": "Ten departments send ten files, and each one has its own layout. Without fixed templates and checks you spend the budget season hunting for broken links, and nobody asks whether the plan makes sense.",
             "practicalConnection": "Annual budget consolidation links departmental plans with funding, cash flow and board-level reporting.",
             "applications": [
-              "Consolidating departmental budgets into the master plan in production or applied projects",
-              "Three-statement budget model integration in production or applied projects",
-              "Balance sheet, cash flow & funding requirement forecasts in production or applied projects"
+              "Merge the budgets of sales, production and office into one company plan",
+              "Show the board in which month the company needs a bank loan",
+              "Decide from which difference on a manager has to give an explanation"
             ],
             "outcome": "Consolidate departmental budgets into an integrated annual plan and prepare management reporting."
           },
@@ -532,8 +862,41 @@
           "assignment": null
         },
         {
+          "key": "m03-i03-practice-turn-three-department-budgets-into-one-plan",
+          "orderIndex": 6,
+          "itemType": "assignment",
+          "title": "Practice 11: Turn three department budgets into one plan",
+          "targetDurationMinutes": 60,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Three departments of a small company have sent their numbers for the four quarters, in thousand taka. Join them and find out whether the company can pay its bills all year.\nSales department: sales 900, 1,100, 1,300, 1,500; marketing 80, 60, 60, 120\nProduction: cost of goods 540, 660, 780, 900\nOffice: costs 200 in every quarter; a delivery van for 250 in the second quarter\n1. Make one sheet per department with exactly the same rows and columns, and one sheet that adds them up. Add a check that the total equals the three parts.\n2. Cash plan: customers pay 70 percent in the same quarter and 30 percent in the next. In the first quarter 240 from last year come in. Everything else is paid at once. Opening cash is 150.\n3. Closing cash should be 200, 70, 270 and 490. The bank wants at least 100 at any time. When and how much must the company borrow?\n4. Write the board comment: result of the year, the tight quarter, your proposal, in at most 100 words.\nHand in: the workbook and the comment.\nGo further: Sales in the second half are 15 percent lower, and so is the cost of goods. Show the new cash plan.",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "Three departments of a small company have sent their numbers for the four quarters, in thousand taka. Join them and find out whether the company can pay its bills all year.\nSales department: sales 900, 1,100, 1,300, 1,500; marketing 80, 60, 60, 120\nProduction: cost of goods 540, 660, 780, 900\nOffice: costs 200 in every quarter; a delivery van for 250 in the second quarter\n1. Make one sheet per department with exactly the same rows and columns, and one sheet that adds them up. Add a check that the total equals the three parts.\n2. Cash plan: customers pay 70 percent in the same quarter and 30 percent in the next. In the first quarter 240 from last year come in. Everything else is paid at once. Opening cash is 150.\n3. Closing cash should be 200, 70, 270 and 490. The bank wants at least 100 at any time. When and how much must the company borrow?\n4. Write the board comment: result of the year, the tight quarter, your proposal, in at most 100 words.\nHand in: the workbook and the comment.\nGo further: Sales in the second half are 15 percent lower, and so is the cost of goods. Show the new cash plan.",
+            "rubric": [
+              {
+                "criterion": "All department sheets share one layout and the sum is checked",
+                "points": 25
+              },
+              {
+                "criterion": "Receipts and payments fall into the right quarter",
+                "points": 25
+              },
+              {
+                "criterion": "The borrowing need is right in time and amount",
+                "points": 25
+              },
+              {
+                "criterion": "The comment gives result, risk and proposal in plain words",
+                "points": 25
+              }
+            ]
+          }
+        },
+        {
           "key": "m03-i04-class-12-fp-a-annual-cycle-capstone",
-          "orderIndex": 4,
+          "orderIndex": 7,
           "itemType": "class",
           "title": "Class 12: FP&A Annual Cycle & Capstone",
           "targetDurationMinutes": 120,
@@ -548,12 +911,12 @@
             "Career pathways in corporate finance & FP&A"
           ],
           "learningInsights": {
-            "whyLearn": "Class 12: FP&A Annual Cycle & Capstone establishes why End-to-end FP&A annual cycle walkthrough and Budget-to-actual close & management review matter in real professional work.",
+            "whyLearn": "So far you have built the parts one by one. In a finance team they depend on each other: the budget sets the target, the monthly close tests it, and the next forecast learns from both.",
             "practicalConnection": "The annual FP&A cycle connects planning, forecasting, reporting and capital allocation into one operating rhythm.",
             "applications": [
-              "End-to-end FP&A annual cycle walkthrough in production or applied projects",
-              "Budget-to-actual close & management review in production or applied projects",
-              "Capstone scope, assumptions & model architecture in production or applied projects"
+              "Plan who delivers which numbers by when in the budget season",
+              "Check your capstone workbook the way a strict reviewer would",
+              "Answer interview questions with a model you have built yourself"
             ],
             "outcome": "Complete the capstone and present a fully integrated annual budget and investment recommendation."
           },
@@ -562,18 +925,51 @@
           "assignment": null
         },
         {
-          "key": "m03-i05-fp-a-variance-capex-pack",
-          "orderIndex": 5,
+          "key": "m03-i04-practice-plan-your-capstone-before-you-build-it",
+          "orderIndex": 8,
           "itemType": "assignment",
-          "title": "FP&A Variance & Capex Pack",
-          "targetDurationMinutes": 30,
+          "title": "Practice 12: Plan your capstone before you build it",
+          "targetDurationMinutes": 60,
           "topicBullets": [],
           "learningInsights": null,
-          "instructionMarkdown": "Create an FP&A variance analysis pack with price/volume/mix bridges plus a capex feasibility model using NPV, IRR, payback and sensitivity analysis. Submit the workbook and a one-page recommendation.",
+          "instructionMarkdown": "Large models get messy when the plan comes last. Prepare your capstone like a budget season: who, what, when, and how you will notice mistakes.\n1. Calendar: list ten steps from the first sales plan to the approval by the board, for a company whose year starts in January. Give each step an owner, a date and the thing that is delivered.\n2. Scope: choose a real or invented company, name its three or four departments and write down what your capstone leaves out.\n3. Architecture: draw all sheets of the workbook as boxes and add arrows that show how numbers flow from inputs to the board page.\n4. Assumptions: list the ten that matter most, each with a source, a low and a high value.\n5. Checks: write eight tests with the result you expect. Then review one workbook from an earlier class and note five findings.\nHand in: two pages with calendar, scope, drawing, assumptions and tests, plus your five findings.\nGo further: Mark the two steps where a delay would hurt the whole calendar and write what you would do.",
           "pluginData": null,
           "assignment": {
             "type": "optional_assignment",
-            "prompt": "Create an FP&A variance analysis pack with price/volume/mix bridges plus a capex feasibility model using NPV, IRR, payback and sensitivity analysis. Submit the workbook and a one-page recommendation.",
+            "prompt": "Large models get messy when the plan comes last. Prepare your capstone like a budget season: who, what, when, and how you will notice mistakes.\n1. Calendar: list ten steps from the first sales plan to the approval by the board, for a company whose year starts in January. Give each step an owner, a date and the thing that is delivered.\n2. Scope: choose a real or invented company, name its three or four departments and write down what your capstone leaves out.\n3. Architecture: draw all sheets of the workbook as boxes and add arrows that show how numbers flow from inputs to the board page.\n4. Assumptions: list the ten that matter most, each with a source, a low and a high value.\n5. Checks: write eight tests with the result you expect. Then review one workbook from an earlier class and note five findings.\nHand in: two pages with calendar, scope, drawing, assumptions and tests, plus your five findings.\nGo further: Mark the two steps where a delay would hurt the whole calendar and write what you would do.",
+            "rubric": [
+              {
+                "criterion": "The calendar has owners, dates and deliverables that follow in a sensible order",
+                "points": 25
+              },
+              {
+                "criterion": "The drawing shows where every output comes from",
+                "points": 25
+              },
+              {
+                "criterion": "Assumptions have sources and a realistic range",
+                "points": 25
+              },
+              {
+                "criterion": "Tests are concrete and the review findings are real",
+                "points": 25
+              }
+            ]
+          }
+        },
+        {
+          "key": "m03-i05-fp-a-variance-capex-pack",
+          "orderIndex": 9,
+          "itemType": "assignment",
+          "title": "FP&A Variance & Capex Pack",
+          "targetDurationMinutes": 120,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "The managing director of a shoe factory has two questions: why are sales above plan, and should we put solar panels on the roof? Answer both with one workbook and one page.\nSchool shoes: plan 4,000 pairs at 900 taka, actual 4,400 at 880\nSandals: plan 6,000 at 400, actual 5,400 at 420\nOffice shoes: plan 1,000 at 1,800, actual 1,100 at 1,750\nSolar roof: costs 6,000,000 taka, saves 1,400,000 in the first year and 3 percent more each year for ten years, maintenance 80,000 a year. Equal depreciation over ten years, tax 25 percent, required return 13 percent.\n1. Split the difference of 265,000 taka into price, volume and mix and draw the bridge.\n2. Build the yearly cash flow of the roof. The first year should show 1,140,000 after tax. Calculate NPV, IRR and payback.\n3. Two-way table: NPV for savings 20 percent lower to 20 percent higher and required returns from 11 to 17 percent.\n4. One page: both answers first, then the numbers, the largest risk and the next step.\nHand in: the workbook and the page.\nGo further: Show at which first-year saving the roof stops being worth it.",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "The managing director of a shoe factory has two questions: why are sales above plan, and should we put solar panels on the roof? Answer both with one workbook and one page.\nSchool shoes: plan 4,000 pairs at 900 taka, actual 4,400 at 880\nSandals: plan 6,000 at 400, actual 5,400 at 420\nOffice shoes: plan 1,000 at 1,800, actual 1,100 at 1,750\nSolar roof: costs 6,000,000 taka, saves 1,400,000 in the first year and 3 percent more each year for ten years, maintenance 80,000 a year. Equal depreciation over ten years, tax 25 percent, required return 13 percent.\n1. Split the difference of 265,000 taka into price, volume and mix and draw the bridge.\n2. Build the yearly cash flow of the roof. The first year should show 1,140,000 after tax. Calculate NPV, IRR and payback.\n3. Two-way table: NPV for savings 20 percent lower to 20 percent higher and required returns from 11 to 17 percent.\n4. One page: both answers first, then the numbers, the largest risk and the next step.\nHand in: the workbook and the page.\nGo further: Show at which first-year saving the roof stops being worth it.",
             "rubric": [
               {
                 "criterion": "Variance decomposition accuracy",
@@ -592,7 +988,7 @@
         },
         {
           "key": "m03-i06-module-3-quiz-fp-a",
-          "orderIndex": 6,
+          "orderIndex": 10,
           "itemType": "quiz",
           "title": "Module 3 Quiz: FP&A",
           "targetDurationMinutes": 20,
@@ -604,17 +1000,17 @@
         },
         {
           "key": "m03-i07-final-annual-budget-capstone",
-          "orderIndex": 7,
+          "orderIndex": 11,
           "itemType": "capstone",
           "title": "Final Annual Budget Capstone",
-          "targetDurationMinutes": 120,
+          "targetDurationMinutes": 600,
           "topicBullets": [],
           "learningInsights": null,
-          "instructionMarkdown": "Build a complete annual budget capstone for a company: integrated budgeted 3-statement model, departmental consolidation, scenario analysis, KPI dashboard and investment recommendation. Submit the model and executive summary.",
+          "instructionMarkdown": "Prepare the complete annual budget of a company and defend it in front of its board. Choose a company you know from public reports, or invent one, for example a furniture maker with 60 employees, one factory and two shops. Write at the start which numbers are real and which are assumed.\n1. Opening position: last year's income statement, balance sheet and cash flow, in balance.\n2. Department budgets by month for at least three departments, all on the same template: sales with price and volume, production with material and staff, office with people and other costs. Staff cost follows from the number of people and their starting month.\n3. Consolidate them into a monthly budget with income statement, balance sheet and cash flow that are linked. Add schedules for fixed assets, loans, working capital and tax.\n4. Funding: show the lowest cash month, the credit that is needed and how it is paid back.\n5. Investment: one project above a limit you set, with NPV, IRR, payback and a clear yes or no. Its cash flows are part of the budget.\n6. Scenarios: base, a fall in sales, and a rise in material cost, chosen in one cell. Add a two-way table for the two assumptions that move profit most.\n7. Reporting: one dashboard page with sales, margin, profit, cash and two operating numbers against last year, under a headline. Then invent the results of the first quarter, explain the differences by price, volume, mix and cost, and say what you would change.\n8. Audit: a sheet with at least ten checks that show OK or ERROR, a list of the mistakes you found in your own review, and a guide of one page.\nHand in: the workbook, an executive summary of at most two pages with your recommendation, and a recording of up to ten minutes in which you present the budget.\nGo further: Replace the yearly budget by a rolling forecast for the next twelve months and explain what the board would gain and lose.",
           "pluginData": null,
           "assignment": {
             "type": "final_capstone",
-            "prompt": "Build a complete annual budget capstone for a company: integrated budgeted 3-statement model, departmental consolidation, scenario analysis, KPI dashboard and investment recommendation. Submit the model and executive summary.",
+            "prompt": "Prepare the complete annual budget of a company and defend it in front of its board. Choose a company you know from public reports, or invent one, for example a furniture maker with 60 employees, one factory and two shops. Write at the start which numbers are real and which are assumed.\n1. Opening position: last year's income statement, balance sheet and cash flow, in balance.\n2. Department budgets by month for at least three departments, all on the same template: sales with price and volume, production with material and staff, office with people and other costs. Staff cost follows from the number of people and their starting month.\n3. Consolidate them into a monthly budget with income statement, balance sheet and cash flow that are linked. Add schedules for fixed assets, loans, working capital and tax.\n4. Funding: show the lowest cash month, the credit that is needed and how it is paid back.\n5. Investment: one project above a limit you set, with NPV, IRR, payback and a clear yes or no. Its cash flows are part of the budget.\n6. Scenarios: base, a fall in sales, and a rise in material cost, chosen in one cell. Add a two-way table for the two assumptions that move profit most.\n7. Reporting: one dashboard page with sales, margin, profit, cash and two operating numbers against last year, under a headline. Then invent the results of the first quarter, explain the differences by price, volume, mix and cost, and say what you would change.\n8. Audit: a sheet with at least ten checks that show OK or ERROR, a list of the mistakes you found in your own review, and a guide of one page.\nHand in: the workbook, an executive summary of at most two pages with your recommendation, and a recording of up to ten minutes in which you present the budget.\nGo further: Replace the yearly budget by a rolling forecast for the next twelve months and explain what the board would gain and lose.",
             "rubric": [
               {
                 "criterion": "Integrated budget model architecture",
@@ -637,7 +1033,7 @@
         },
         {
           "key": "m03-i08-mock-finance-interview",
-          "orderIndex": 8,
+          "orderIndex": 12,
           "itemType": "mock_interview",
           "title": "Mock Finance Interview",
           "targetDurationMinutes": 30,

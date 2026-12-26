@@ -16,15 +16,19 @@ import {
   user,
 } from "@/db";
 import {
-  computeSequentialHomeworkGate,
+  computeProjectLocks,
   computeUnlockAt,
+  dailyClasses,
   HOUR_MS,
+  isRequiredWork,
   safeTimeZone,
+  type CourseStep,
   type EarlyUnlockHours,
-  type HomeworkGateLock,
-  type SequentialHomeworkItem,
+  type ProjectLock,
 } from "./drip-engine";
 import { workspaceVideo } from "./workspace-video";
+import { opensAfterRest } from "@/lib/class-rhythm";
+import { countsForProgress } from "@/lib/curriculum";
 import type { Playback } from "@/lib/playback";
 import { sanitizeReadingResources, type ReadingResource } from "@/lib/reading-resources";
 import { findActiveEnrollment, hasFullAccess, type SelectedTrack } from "./enrollment-service";
@@ -102,10 +106,11 @@ export interface WorkspaceItem {
   unlocked: boolean;
   unlockAt: string;
   earlyUnlockHours: EarlyUnlockHours;
+  /** This class opens after two rest days. */
+  afterRest: boolean;
   lockReason: string | null;
-  blockedByHomework: HomeworkGateLock | null;
-  requiresSubmissionToAdvance: boolean;
-  homeworkSubmitted: boolean;
+  /** Module projects and the capstone must be handed in to go on. Homework is optional. */
+  required: boolean;
 }
 
 export interface WorkspaceModule {
@@ -123,7 +128,6 @@ export interface WorkspaceModule {
   quizPassed: boolean;
   hasQuiz: boolean;
   lockReason: string | null;
-  blockedByHomework: HomeworkGateLock | null;
   items: WorkspaceItem[];
 }
 
@@ -151,11 +155,11 @@ export interface WorkspaceCourse {
 export interface WorkspaceData {
   course: WorkspaceCourse;
   enrollment: { id: string; activeItemId: string | null; completedAt: string | null; selectedTrack: SelectedTrack | null; startedAt: string };
-  /** Every lesson is open: no nightly wait, and no homework or quiz lock. */
+  /** Every lesson is open: no waiting for the evening, no rest days, and no project or quiz lock. */
   fullAccess: boolean;
   timeZone: string;
-  /** The modules that appear once the learner has chosen a track. Progress counts them from the start. */
-  later: { modules: number; items: number; quizzes: number };
+  /** The modules that appear once the learner has chosen a track. Progress counts their required steps from the start. */
+  later: { modules: number; items: number; homework: number; quizzes: number };
   needsTrackSelection: boolean;
   canSelectTrack: boolean;
   gemsBalance: number;
@@ -171,14 +175,6 @@ export type WorkspaceResult =
 interface PacingModule {
   id: string;
   missionId: string | null;
-}
-
-interface PacingItem {
-  id: string;
-  itemType: string;
-  title: string;
-  orderIndex: number;
-  assignmentId: string | null;
 }
 
 function activeTrack(course: WorkspaceCourse, selectedTrack: SelectedTrack | null) {
@@ -199,9 +195,9 @@ function isModuleInTrack(
 }
 
 type FoundationModule = Pick<WorkspaceModule, "trackKey" | "orderIndex" | "quizPassed"> & {
-  items: Array<Pick<WorkspaceItem, "itemType" | "requiresSubmissionToAdvance"> & {
+  items: Array<Pick<WorkspaceItem, "itemType"> & {
     progress?: { isCompleted: boolean } | null;
-    submission?: { adminStatus: string } | null;
+    submission?: object | null;
   }>;
 };
 
@@ -211,8 +207,7 @@ export function foundationComplete(modules: FoundationModule[], branchStart: num
   return foundation.every(mod => mod.items.every(item => {
     if (item.itemType === "quiz") return mod.quizPassed;
     if (item.itemType === "class" || item.itemType === "conceptual_session") return item.progress?.isCompleted === true;
-    if (item.itemType === "project" || item.requiresSubmissionToAdvance) return item.submission?.adminStatus === "approved";
-    return true;
+    return !isRequiredWork(item.itemType) || !!item.submission;
   }));
 }
 
@@ -225,11 +220,13 @@ interface ScheduleMaps {
   itemUnlock: Map<string, Date>;
   moduleUnlock: Map<string, Date>;
   moduleGate: Map<string, boolean>;
+  /** The number of each class in the learner's own sequence. */
+  classNumber: Map<string, number>;
 }
 
 export function scheduleModules(
   moduleList: PacingModule[],
-  itemsByModule: Map<string, PacingItem[]>,
+  itemsByModule: Map<string, CourseStep[]>,
   options: {
     startedAt: Date;
     timeZone: string;
@@ -242,6 +239,7 @@ export function scheduleModules(
   const itemUnlock = new Map<string, Date>();
   const moduleUnlock = new Map<string, Date>();
   const moduleGate = new Map<string, boolean>();
+  const classNumber = new Map<string, number>();
   let ordinal = options.startOrdinal ?? 0;
   let gate = true;
 
@@ -255,6 +253,7 @@ export function scheduleModules(
         const early = (options.earlyByItem.get(item.id) ?? 0) as EarlyUnlockHours;
         const unlock = computeUnlockAt(ordinal, options.startedAt, options.timeZone, early);
         itemUnlock.set(item.id, unlock);
+        classNumber.set(item.id, ordinal);
         firstClassUnlock ??= unlock;
         lastClassUnlock = unlock;
       } else if (lastClassUnlock) {
@@ -273,7 +272,7 @@ export function scheduleModules(
     gate = gate && (!hasQuiz || options.passedModules.has(mod.id));
   }
 
-  return { itemUnlock, moduleUnlock, moduleGate, classCount: ordinal };
+  return { itemUnlock, moduleUnlock, moduleGate, classNumber, classCount: ordinal };
 }
 
 export async function getWorkspace(userId: string, slug: string): Promise<WorkspaceResult> {
@@ -456,52 +455,37 @@ export async function getWorkspace(userId: string, slug: string): Promise<Worksp
     const hidden = courseModules.filter((module) => !includedModules.includes(module)
       && isModuleInTrack(module.missionId ? missionById.get(module.missionId) : undefined, key, module.orderIndex, branchStart));
     const items = hidden.flatMap((module) => itemsByModule.get(module.id) ?? []);
-    return { modules: hidden.length, items: items.length, quizzes: items.filter((item) => item.itemType === "quiz").length };
+    const required = items.filter(countsForProgress).length;
+    return { modules: hidden.length, items: required, homework: items.length - required, quizzes: items.filter((item) => item.itemType === "quiz").length };
   }) : [];
   // The longer track counts, so the percentage never drops after the choice.
-  const later = paths.sort((a, b) => b.items - a.items)[0] ?? { modules: 0, items: 0, quizzes: 0 };
+  const later = paths.sort((a, b) => b.items - a.items)[0] ?? { modules: 0, items: 0, homework: 0, quizzes: 0 };
 
   const earlyByItem = new Map(progressRows.map((row) => [row.moduleItemId, row.earlyUnlockHours]));
-  const pacingModules = [...coreModules, ...bonusModules];
-  const pacingItemsByModule = new Map<string, PacingItem[]>();
-  const gateItemsByModule = new Map<string, SequentialHomeworkItem[]>();
-  for (const mod of pacingModules) {
-    const moduleItemsForPacing = itemsByModule.get(mod.id) ?? [];
-    pacingItemsByModule.set(mod.id, moduleItemsForPacing.map((item) => ({
-      id: item.id,
-      itemType: item.itemType,
-      title: item.title,
-      orderIndex: item.orderIndex,
-      assignmentId: assignmentIdByItem.get(item.id) ?? null,
-    })));
-    gateItemsByModule.set(mod.id, moduleItemsForPacing.map((item) => ({
-      id: item.id,
-      moduleId: item.moduleId,
-      orderIndex: item.orderIndex,
-      itemType: item.itemType,
-      title: item.title,
-      assignmentId: assignmentIdByItem.get(item.id) ?? null,
-    })));
-  }
+  const stepsByModule = new Map<string, CourseStep[]>(includedModules.map((mod) => [mod.id, (itemsByModule.get(mod.id) ?? []).map((item) => ({
+    id: item.id, itemType: item.itemType, title: item.title, orderIndex: item.orderIndex, assignmentId: assignmentIdByItem.get(item.id) ?? null,
+  }))]));
 
-  const submittedAssignmentIds = new Set([...latestSubmission].filter(([,s])=>s.adminStatus === "approved").map(([id])=>id));
-  const coreHomeworkGate = computeSequentialHomeworkGate(coreModules, gateItemsByModule, submittedAssignmentIds);
-  const bonusHomeworkGate = computeSequentialHomeworkGate(bonusModules, gateItemsByModule, submittedAssignmentIds);
-  const homeworkLockByItem = new Map([...coreHomeworkGate.lockByItemId, ...bonusHomeworkGate.lockByItemId]);
-  const homeworkLockByModule = new Map([...coreHomeworkGate.lockByModuleId, ...bonusHomeworkGate.lockByModuleId]);
-  const homeworkGateItemIds = new Set([...coreHomeworkGate.homeworkItemIds, ...bonusHomeworkGate.homeworkItemIds]);
-  const submittedHomeworkItemIds = new Set([
-    ...coreHomeworkGate.submittedHomeworkItemIds,
-    ...bonusHomeworkGate.submittedHomeworkItemIds,
-  ]);
+  const handedIn = new Set(latestSubmission.keys());
+  const workedOn = new Set(itemRows.filter((item) => {
+    const progress = progressByItem.get(item.id);
+    return staysOpen({
+      studied: progress?.isCompleted || !!progress?.playback, submitted: handedIn.has(assignmentIdByItem.get(item.id) ?? ""),
+      quizPassed: quizByItem.has(item.id) && passedModules.has(item.moduleId),
+    });
+  }).map((item) => item.id));
+  const coreLocks = computeProjectLocks(coreModules, stepsByModule, handedIn, workedOn);
+  const bonusLocks = computeProjectLocks(bonusModules, stepsByModule, handedIn, workedOn);
+  const projectLockByItem = new Map([...coreLocks.items, ...bonusLocks.items]);
+  const projectLockByModule = new Map([...coreLocks.modules, ...bonusLocks.modules]);
 
-  const core = scheduleModules(coreModules, pacingItemsByModule, {
+  const core = scheduleModules(coreModules, stepsByModule, {
     startedAt: enrollment.startedAt,
     timeZone,
     earlyByItem,
     passedModules,
   });
-  const bonus = scheduleModules(bonusModules, pacingItemsByModule, {
+  const bonus = scheduleModules(bonusModules, stepsByModule, {
     startedAt: enrollment.startedAt,
     timeZone,
     earlyByItem,
@@ -512,15 +496,17 @@ export async function getWorkspace(userId: string, slug: string): Promise<Worksp
   const itemUnlock = new Map([...core.itemUnlock, ...bonus.itemUnlock]);
   const moduleUnlock = new Map([...core.moduleUnlock, ...bonus.moduleUnlock]);
   const moduleGate = new Map([...core.moduleGate, ...bonus.moduleGate]);
+  const classNumber = new Map([...core.classNumber, ...bonus.classNumber]);
 
   const now = Date.now();
+  const daily = dailyClasses(enrollment.startedAt, timeZone);
   const builtModules: WorkspaceModule[] = includedModules.map((module) => {
     const mission = module.missionId ? missionById.get(module.missionId) : undefined;
     const items = itemsByModule.get(module.id) ?? [];
     const moduleUnlockAt = fullAccess ? enrollment.startedAt : moduleUnlock.get(module.id) ?? enrollment.startedAt;
     const gateOpen = fullAccess || (moduleGate.get(module.id) ?? true);
-    const moduleHomeworkLock = fullAccess ? null : homeworkLockByModule.get(module.id) ?? null;
-    const moduleIsUnlocked = fullAccess || (gateOpen && !moduleHomeworkLock && now >= moduleUnlockAt.getTime());
+    const moduleProjectLock = fullAccess ? null : projectLockByModule.get(module.id) ?? null;
+    const moduleIsUnlocked = fullAccess || (gateOpen && !moduleProjectLock && now >= moduleUnlockAt.getTime());
     const quizPassed = passedModules.has(module.id);
 
     const builtItems: WorkspaceItem[] = items.map((item) => {
@@ -529,12 +515,9 @@ export async function getWorkspace(userId: string, slug: string): Promise<Worksp
       const unlockAt = fullAccess ? moduleUnlockAt : itemUnlock.get(item.id) ?? moduleUnlockAt;
       const quiz = quizByItem.get(item.id) ?? null;
       const assignment = assignmentByItem.get(item.id) ?? null;
-      const alwaysOpen = fullAccess || staysOpen({
-        studied: progress?.isCompleted || !!progress?.playback, submitted: !!assignment && latestSubmission.has(assignment.id),
-        quizPassed: !!quiz && quizPassed,
-      });
-      const itemHomeworkLock = alwaysOpen ? null : homeworkLockByItem.get(item.id) ?? null;
-      const itemIsUnlocked = alwaysOpen || (gateOpen && !itemHomeworkLock && now >= unlockAt.getTime());
+      const alwaysOpen = fullAccess || workedOn.has(item.id);
+      const itemProjectLock = alwaysOpen ? null : projectLockByItem.get(item.id) ?? null;
+      const itemIsUnlocked = alwaysOpen || (gateOpen && !itemProjectLock && now >= unlockAt.getTime());
       return {
         id: item.id,
         title: item.title,
@@ -565,10 +548,9 @@ export async function getWorkspace(userId: string, slug: string): Promise<Worksp
         unlocked: itemIsUnlocked,
         unlockAt: unlockAt.toISOString(),
         earlyUnlockHours: early,
-        lockReason: itemIsUnlocked ? null : !gateOpen ? "Pass the previous quiz first" : itemHomeworkLock?.message ?? null,
-        blockedByHomework: itemHomeworkLock,
-        requiresSubmissionToAdvance: !fullAccess && homeworkGateItemIds.has(item.id),
-        homeworkSubmitted: submittedHomeworkItemIds.has(item.id),
+        afterRest: !fullAccess && opensAfterRest(classNumber.get(item.id) ?? 0, daily),
+        lockReason: itemIsUnlocked ? null : !gateOpen ? "Pass the previous quiz first" : itemProjectLock?.message ?? null,
+        required: isRequiredWork(item.itemType),
       };
     });
 
@@ -586,8 +568,7 @@ export async function getWorkspace(userId: string, slug: string): Promise<Worksp
       unlockAt: moduleUnlockAt.toISOString(),
       quizPassed,
       hasQuiz: items.some((item) => item.itemType === "quiz"),
-      lockReason: !gateOpen ? "Pass the previous quiz first" : moduleHomeworkLock?.message ?? null,
-      blockedByHomework: moduleHomeworkLock,
+      lockReason: !gateOpen ? "Pass the previous quiz first" : moduleProjectLock?.message ?? null,
       items: builtItems,
     };
   });
@@ -636,11 +617,13 @@ export interface ItemSchedule {
   itemType: WorkspaceItemType;
   /** When the lesson opens for this person. */
   unlockAt: Date;
-  /** The nightly time in the normal schedule, also when Gems opened the class earlier. It decides whether a class was finished on time. */
+  /** The evening in the normal schedule, also when Gems opened the class earlier. */
   scheduledAt: Date;
+  /** A class is on time until the next one opens. After every fifth class that includes the two rest days. */
+  dueAt: Date;
   hasDualTrack: boolean;
   maxPlaybackSpeed: number;
-  homeworkLock: HomeworkGateLock | null;
+  projectLock: ProjectLock | null;
 }
 
 export async function getItemSchedule(userId: string, itemId: string): Promise<ItemSchedule | null> {
@@ -674,20 +657,17 @@ export async function getItemSchedule(userId: string, itemId: string): Promise<I
       .leftJoin(moduleProgress, and(eq(moduleProgress.enrollmentId, row.enrollmentId), eq(moduleProgress.moduleId, modules.id)))
       .where(eq(modules.courseId, row.courseId))
       .orderBy(asc(modules.orderIndex), asc(moduleItems.orderIndex)),
-    db.selectDistinctOn([assignmentSubmissions.assignmentId], {
-      assignmentId: assignmentSubmissions.assignmentId, status: assignmentSubmissions.adminStatus,
-    }).from(assignmentSubmissions)
-      .where(and(eq(assignmentSubmissions.userId, userId), eq(assignmentSubmissions.enrollmentId, row.enrollmentId)))
-      .orderBy(assignmentSubmissions.assignmentId, desc(assignmentSubmissions.createdAt), desc(assignmentSubmissions.id)),
+    db.selectDistinct({ assignmentId: assignmentSubmissions.assignmentId }).from(assignmentSubmissions)
+      .where(and(eq(assignmentSubmissions.userId, userId), eq(assignmentSubmissions.enrollmentId, row.enrollmentId))),
   ]);
-  const approvedIds = new Set(submissionRows.filter(s => s.status === "approved").map(entry => entry.assignmentId));
+  const handedIn = new Set(submissionRows.map(entry => entry.assignmentId));
   const track = row.hasDualTrack ? row.selectedTrack : null;
   const branchStart = row.hasDualTrack
     ? itemRows.find(item => isBranchTrack(item.track))?.moduleOrder ?? Infinity
     : Infinity;
   const coreModules: (PacingModule & {orderIndex:number})[] = [];
   const bonusModules: typeof coreModules = [];
-  const itemsByModule = new Map<string, (SequentialHomeworkItem & PacingItem)[]>();
+  const itemsByModule = new Map<string, CourseStep[]>();
   const earlyByItem = new Map<string, number>();
   const passedModules = new Set<string>();
   for (const item of itemRows) {
@@ -701,8 +681,6 @@ export async function getItemSchedule(userId: string, itemId: string): Promise<I
     }
     itemsByModule.get(item.moduleId)!.push(item);
   }
-  const coreHomeworkGate = computeSequentialHomeworkGate(coreModules, itemsByModule, approvedIds);
-  const bonusHomeworkGate = computeSequentialHomeworkGate(bonusModules, itemsByModule, approvedIds);
 
   const core = scheduleModules(coreModules, itemsByModule, {
     startedAt: row.startedAt, timeZone, earlyByItem, passedModules,
@@ -711,16 +689,17 @@ export async function getItemSchedule(userId: string, itemId: string): Promise<I
     startedAt: row.startedAt, timeZone, earlyByItem, passedModules,
     startOrdinal: core.classCount, ignoreGate: true,
   });
-  const lesson = itemRows.find(item => item.id === itemId);
-  const alwaysOpen = hasFullAccess(row.role, row.fullAccessAt) || staysOpen({
-    studied: lesson?.studied, submitted: submissionRows.some(entry => entry.assignmentId === lesson?.assignmentId),
-    quizPassed: row.itemType === "quiz" && passedModules.has(row.moduleId),
-  });
+  const workedOn = new Set(itemRows.filter(item => staysOpen({
+    studied: item.studied, submitted: handedIn.has(item.assignmentId ?? ""),
+    quizPassed: item.itemType === "quiz" && passedModules.has(item.moduleId),
+  })).map(item => item.id));
+  const alwaysOpen = hasFullAccess(row.role, row.fullAccessAt) || workedOn.has(itemId);
   const opensAt = core.itemUnlock.get(itemId) ?? bonus.itemUnlock.get(itemId);
   if (!opensAt || !(alwaysOpen || (core.moduleGate.get(row.moduleId) ?? bonus.moduleGate.get(row.moduleId)))) return null;
-  const homeworkLock = alwaysOpen ? null : coreHomeworkGate.lockByItemId.get(itemId)
-    ?? bonusHomeworkGate.lockByItemId.get(itemId)
+  const projectLock = alwaysOpen ? null : computeProjectLocks(coreModules, itemsByModule, handedIn, workedOn).items.get(itemId)
+    ?? computeProjectLocks(bonusModules, itemsByModule, handedIn, workedOn).items.get(itemId)
     ?? null;
+  const classNumber = core.classNumber.get(itemId) ?? bonus.classNumber.get(itemId) ?? 0;
 
   return {
     enrollmentId: row.enrollmentId,
@@ -729,15 +708,16 @@ export async function getItemSchedule(userId: string, itemId: string): Promise<I
     itemType: row.itemType as WorkspaceItemType,
     unlockAt: alwaysOpen ? row.startedAt : opensAt,
     scheduledAt: new Date(opensAt.getTime() + (earlyByItem.get(itemId) ?? 0) * HOUR_MS),
+    dueAt: computeUnlockAt(classNumber + 1, row.startedAt, timeZone),
     hasDualTrack: row.hasDualTrack,
     maxPlaybackSpeed: row.maxPlaybackSpeed,
-    homeworkLock,
+    projectLock,
   };
 }
 
 export async function canAccessStudyTools(userId: string, itemId: string) {
   const access = await getItemSchedule(userId, itemId);
-  return !!access && access.itemType !== "quiz" && !access.homeworkLock && access.unlockAt.getTime() <= Date.now();
+  return !!access && access.itemType !== "quiz" && !access.projectLock && access.unlockAt.getTime() <= Date.now();
 }
 
 export async function getCourseBySlugForEnrollment(slug: string) {

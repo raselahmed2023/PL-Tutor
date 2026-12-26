@@ -8,39 +8,83 @@
       "title": "Class 01: LLMs, Capabilities & Failure Modes",
       "resources": [
         {
-          "title": "Anthropic Guide: Building Effective AI Agents & Workflows",
-          "url": "https://www.anthropic.com/engineering/building-effective-agents",
-          "source": "Anthropic Engineering",
-          "summary": "Production engineering patterns comparing deterministic workflows, routing, tool use, and autonomous agents.",
-          "type": "blog"
+          "title": "How Do Transformers Work?",
+          "url": "https://huggingface.co/learn/llm-course/chapter1/4",
+          "source": "Hugging Face",
+          "summary": "The parts of a language model and how it learns to predict text.",
+          "type": "guide"
         },
         {
-          "title": "OpenAI Guide: Prompt Engineering & Evals Best Practices",
-          "url": "https://platform.openai.com/docs/guides/prompt-engineering",
-          "source": "OpenAI Docs",
-          "summary": "Official engineering reference for reliable instructions, structured extraction, and systematic LLM evaluation.",
-          "type": "docs"
+          "title": "LLM Settings",
+          "url": "https://www.promptingguide.ai/introduction/settings",
+          "source": "Prompt Engineering Guide",
+          "summary": "Temperature, top-p, length and penalties in simple terms.",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m01-i01-practice-find-out-where-a-model-fails",
+      "moduleOrder": 1,
+      "itemOrder": 2,
+      "title": "Practice 01: Find out where a model fails",
+      "resources": [
+        {
+          "title": "LLM Settings",
+          "url": "https://www.promptingguide.ai/introduction/settings",
+          "source": "Prompt Engineering Guide",
+          "summary": "Temperature, top-p, length and penalties in simple terms.",
+          "type": "guide"
+        },
+        {
+          "title": "Ollama Quickstart",
+          "url": "https://docs.ollama.com/quickstart",
+          "source": "Ollama Docs",
+          "summary": "Install Ollama and talk to a language model on your own computer.",
+          "type": "guide"
         }
       ]
     },
     {
       "itemKey": "m01-i02-class-02-prompt-engineering-structured-outputs",
       "moduleOrder": 1,
-      "itemOrder": 2,
+      "itemOrder": 3,
       "title": "Class 02: Prompt Engineering & Structured Outputs",
       "resources": [
         {
-          "title": "Anthropic Guide: Building Effective AI Agents & Workflows",
-          "url": "https://www.anthropic.com/engineering/building-effective-agents",
-          "source": "Anthropic Engineering",
-          "summary": "Production engineering patterns comparing deterministic workflows, routing, tool use, and autonomous agents.",
-          "type": "blog"
+          "title": "Few-Shot Prompting",
+          "url": "https://www.promptingguide.ai/techniques/fewshot",
+          "source": "Prompt Engineering Guide",
+          "summary": "Teach a format with a handful of examples.",
+          "type": "guide"
         },
         {
-          "title": "OpenAI Guide: Prompt Engineering & Evals Best Practices",
-          "url": "https://platform.openai.com/docs/guides/prompt-engineering",
-          "source": "OpenAI Docs",
-          "summary": "Official engineering reference for reliable instructions, structured extraction, and systematic LLM evaluation.",
+          "title": "Creating Your First JSON Schema",
+          "url": "https://json-schema.org/learn/getting-started-step-by-step",
+          "source": "JSON Schema",
+          "summary": "Required fields, types and limits, step by step.",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m01-i03-assignment-01-prompt-structured-output-lab",
+      "moduleOrder": 1,
+      "itemOrder": 4,
+      "title": "Assignment 01: Prompt & Structured Output Lab",
+      "resources": [
+        {
+          "title": "Creating Your First JSON Schema",
+          "url": "https://json-schema.org/learn/getting-started-step-by-step",
+          "source": "JSON Schema",
+          "summary": "Required fields, types and limits, step by step.",
+          "type": "guide"
+        },
+        {
+          "title": "JSON Schema Validator",
+          "url": "https://www.jsonschemavalidator.net/",
+          "source": "Newtonsoft",
+          "summary": "Paste a schema and an answer and see every mistake at once.",
           "type": "docs"
         }
       ]
@@ -48,21 +92,43 @@
     {
       "itemKey": "m01-i04-class-03-workflows-vs-ai-agents",
       "moduleOrder": 1,
-      "itemOrder": 4,
+      "itemOrder": 5,
       "title": "Class 03: Workflows vs. AI Agents",
       "resources": [
         {
-          "title": "n8n Official Documentation: Workflows, Webhooks & Error Handling",
-          "url": "https://docs.n8n.io/workflows/",
-          "source": "n8n Docs",
-          "summary": "Official guide for building deterministic automation graphs, webhook triggers, retries, and AI agent nodes.",
-          "type": "docs"
+          "title": "Building Effective Agents",
+          "url": "https://www.anthropic.com/research/building-effective-agents",
+          "source": "Anthropic",
+          "summary": "When a fixed workflow is enough and when you need an agent.",
+          "type": "blog"
         },
         {
-          "title": "Model Context Protocol (MCP) Architecture Introduction",
-          "url": "https://modelcontextprotocol.io/introduction",
-          "source": "MCP Specification",
-          "summary": "Official protocol specification for connecting AI applications securely to external tools and data sources.",
+          "title": "Advanced AI in n8n",
+          "url": "https://docs.n8n.io/build/integrate-ai",
+          "source": "n8n Docs",
+          "summary": "The AI building blocks of n8n in one place.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m01-i04-practice-draw-a-flow-and-an-agent-for-the-same-job",
+      "moduleOrder": 1,
+      "itemOrder": 6,
+      "title": "Practice 03: Draw a flow and an agent for the same job",
+      "resources": [
+        {
+          "title": "Building Effective Agents",
+          "url": "https://www.anthropic.com/research/building-effective-agents",
+          "source": "Anthropic",
+          "summary": "When a fixed workflow is enough and when you need an agent.",
+          "type": "blog"
+        },
+        {
+          "title": "Excalidraw",
+          "url": "https://excalidraw.com/",
+          "source": "Excalidraw",
+          "summary": "A free drawing board in the browser for flows and simple diagrams.",
           "type": "docs"
         }
       ]
@@ -70,22 +136,44 @@
     {
       "itemKey": "m01-i05-class-04-n8n-core-mechanics-debugging",
       "moduleOrder": 1,
-      "itemOrder": 5,
+      "itemOrder": 7,
       "title": "Class 04: n8n Core Mechanics & Debugging",
       "resources": [
         {
-          "title": "n8n Official Documentation: Workflows, Webhooks & Error Handling",
-          "url": "https://docs.n8n.io/workflows/",
+          "title": "A Very Quick Quickstart",
+          "url": "https://docs.n8n.io/build-your-first-workflow",
           "source": "n8n Docs",
-          "summary": "Official guide for building deterministic automation graphs, webhook triggers, retries, and AI agent nodes.",
-          "type": "docs"
+          "summary": "Build and run a first workflow in a few minutes.",
+          "type": "guide"
         },
         {
-          "title": "Anthropic Guide: Building Effective AI Agents & Workflows",
-          "url": "https://www.anthropic.com/engineering/building-effective-agents",
-          "source": "Anthropic Engineering",
-          "summary": "Production engineering patterns comparing deterministic workflows, routing, tool use, and autonomous agents.",
-          "type": "blog"
+          "title": "Debug and Re-Run Past Executions",
+          "url": "https://docs.n8n.io/build/understand-workflows/understand-executions/debug-executions",
+          "source": "n8n Docs",
+          "summary": "Load the data of a failed run back into the editor.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m01-i05-practice-build-a-contact-form-and-break-it-on-purpose",
+      "moduleOrder": 1,
+      "itemOrder": 8,
+      "title": "Practice 04: Build a contact form and break it on purpose",
+      "resources": [
+        {
+          "title": "Install n8n with npm",
+          "url": "https://docs.n8n.io/deploy/host-n8n/install-options/install-with-npm",
+          "source": "n8n Docs",
+          "summary": "Start n8n on your own computer with one command, without paying.",
+          "type": "guide"
+        },
+        {
+          "title": "Debug and Re-Run Past Executions",
+          "url": "https://docs.n8n.io/build/understand-workflows/understand-executions/debug-executions",
+          "source": "n8n Docs",
+          "summary": "Load the data of a failed run back into the editor.",
+          "type": "docs"
         }
       ]
     },
@@ -96,83 +184,193 @@
       "title": "Class 05: JSON, Data Transformation & Routing",
       "resources": [
         {
-          "title": "n8n Official Documentation: Workflows, Webhooks & Error Handling",
-          "url": "https://docs.n8n.io/workflows/",
+          "title": "Data Structure",
+          "url": "https://docs.n8n.io/build/work-with-data/understand-n8ns-data-structure",
           "source": "n8n Docs",
-          "summary": "Official guide for building deterministic automation graphs, webhook triggers, retries, and AI agent nodes.",
+          "summary": "Items, JSON and binary data between nodes.",
           "type": "docs"
         },
         {
-          "title": "Anthropic Guide: Building Effective AI Agents & Workflows",
-          "url": "https://www.anthropic.com/engineering/building-effective-agents",
-          "source": "Anthropic Engineering",
-          "summary": "Production engineering patterns comparing deterministic workflows, routing, tool use, and autonomous agents.",
-          "type": "blog"
+          "title": "Transforming Data",
+          "url": "https://docs.n8n.io/build/work-with-data/transform-data/approaches-for-transforming-data",
+          "source": "n8n Docs",
+          "summary": "Which node to use to filter, sort, split and merge.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m02-i01-practice-clean-a-messy-order-list",
+      "moduleOrder": 2,
+      "itemOrder": 2,
+      "title": "Practice 05: Clean a messy order list",
+      "resources": [
+        {
+          "title": "Transforming Data",
+          "url": "https://docs.n8n.io/build/work-with-data/transform-data/approaches-for-transforming-data",
+          "source": "n8n Docs",
+          "summary": "Which node to use to filter, sort, split and merge.",
+          "type": "docs"
+        },
+        {
+          "title": "Data Structure",
+          "url": "https://docs.n8n.io/build/work-with-data/understand-n8ns-data-structure",
+          "source": "n8n Docs",
+          "summary": "Items, JSON and binary data between nodes.",
+          "type": "docs"
         }
       ]
     },
     {
       "itemKey": "m02-i02-class-06-http-rest-apis-webhooks",
       "moduleOrder": 2,
-      "itemOrder": 2,
+      "itemOrder": 3,
       "title": "Class 06: HTTP, REST APIs & Webhooks",
       "resources": [
         {
-          "title": "n8n Official Documentation: Workflows, Webhooks & Error Handling",
-          "url": "https://docs.n8n.io/workflows/",
+          "title": "HTTP Request Node",
+          "url": "https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.httprequest/",
           "source": "n8n Docs",
-          "summary": "Official guide for building deterministic automation graphs, webhook triggers, retries, and AI agent nodes.",
+          "summary": "Calling any API: login, headers, paging and errors.",
           "type": "docs"
         },
         {
-          "title": "web.dev Modern Web Engineering Articles",
-          "url": "https://web.dev/articles",
-          "source": "web.dev",
-          "summary": "Google Chrome team engineering deep dives on rendering performance, accessibility, and web APIs.",
-          "type": "blog"
+          "title": "Webhook Node",
+          "url": "https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.webhook/",
+          "source": "n8n Docs",
+          "summary": "Starting a workflow from another system.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m02-i03-assignment-02-api-webhook-data-pipeline-lab",
+      "moduleOrder": 2,
+      "itemOrder": 4,
+      "title": "Assignment 02: API & Webhook Data Pipeline Lab",
+      "resources": [
+        {
+          "title": "DummyJSON Auth",
+          "url": "https://dummyjson.com/docs/auth",
+          "source": "DummyJSON",
+          "summary": "Practice login with a token and calls that need this token.",
+          "type": "docs"
+        },
+        {
+          "title": "Webhook Node",
+          "url": "https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.webhook/",
+          "source": "n8n Docs",
+          "summary": "Starting a workflow from another system.",
+          "type": "docs"
         }
       ]
     },
     {
       "itemKey": "m02-i04-class-07-batching-scheduling-state-control",
       "moduleOrder": 2,
-      "itemOrder": 4,
+      "itemOrder": 5,
       "title": "Class 07: Batching, Scheduling & State Control",
       "resources": [
         {
-          "title": "n8n Official Documentation: Workflows, Webhooks & Error Handling",
-          "url": "https://docs.n8n.io/workflows/",
+          "title": "Looping",
+          "url": "https://docs.n8n.io/build/flow-logic/loop",
           "source": "n8n Docs",
-          "summary": "Official guide for building deterministic automation graphs, webhook triggers, retries, and AI agent nodes.",
+          "summary": "When n8n loops by itself and when you need a loop node.",
           "type": "docs"
         },
         {
-          "title": "Anthropic Guide: Building Effective AI Agents & Workflows",
-          "url": "https://www.anthropic.com/engineering/building-effective-agents",
-          "source": "Anthropic Engineering",
-          "summary": "Production engineering patterns comparing deterministic workflows, routing, tool use, and autonomous agents.",
-          "type": "blog"
+          "title": "Waiting",
+          "url": "https://docs.n8n.io/build/flow-logic/wait",
+          "source": "n8n Docs",
+          "summary": "Pausing a workflow until a time or a webhook.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m02-i04-practice-load-194-products-in-small-steps-and-survive-a-stop",
+      "moduleOrder": 2,
+      "itemOrder": 6,
+      "title": "Practice 07: Load 194 products in small steps and survive a stop",
+      "resources": [
+        {
+          "title": "Looping",
+          "url": "https://docs.n8n.io/build/flow-logic/loop",
+          "source": "n8n Docs",
+          "summary": "When n8n loops by itself and when you need a loop node.",
+          "type": "docs"
+        },
+        {
+          "title": "DummyJSON Documentation",
+          "url": "https://dummyjson.com/docs",
+          "source": "DummyJSON",
+          "summary": "A free practice API with products, carts and users, page by page.",
+          "type": "docs"
         }
       ]
     },
     {
       "itemKey": "m02-i05-class-08-error-handling-retries-human-gates",
       "moduleOrder": 2,
-      "itemOrder": 5,
+      "itemOrder": 7,
       "title": "Class 08: Error Handling, Retries & Human Gates",
       "resources": [
         {
-          "title": "n8n Official Documentation: Workflows, Webhooks & Error Handling",
-          "url": "https://docs.n8n.io/workflows/",
+          "title": "Error Handling",
+          "url": "https://docs.n8n.io/build/flow-logic/handle-errors-gracefully",
           "source": "n8n Docs",
-          "summary": "Official guide for building deterministic automation graphs, webhook triggers, retries, and AI agent nodes.",
+          "summary": "Error workflows and stopping on purpose.",
           "type": "docs"
         },
         {
-          "title": "OpenAI Guide: Prompt Engineering & Evals Best Practices",
-          "url": "https://platform.openai.com/docs/guides/prompt-engineering",
-          "source": "OpenAI Docs",
-          "summary": "Official engineering reference for reliable instructions, structured extraction, and systematic LLM evaluation.",
+          "title": "Timeouts, Retries and Backoff with Jitter",
+          "url": "https://builder.aws.com/content/3EumjoZascWd1oZiEgL8ORlv3qE/timeouts-retries-and-backoff-with-jitter",
+          "source": "Amazon Builders' Library",
+          "summary": "How large systems fail politely instead of all at once.",
+          "type": "blog"
+        }
+      ]
+    },
+    {
+      "itemKey": "m02-i05-practice-make-a-payment-reminder-flow-that-fails-safely",
+      "moduleOrder": 2,
+      "itemOrder": 8,
+      "title": "Practice 08: Make a payment reminder flow that fails safely",
+      "resources": [
+        {
+          "title": "Error Handling",
+          "url": "https://docs.n8n.io/build/flow-logic/handle-errors-gracefully",
+          "source": "n8n Docs",
+          "summary": "Error workflows and stopping on purpose.",
+          "type": "docs"
+        },
+        {
+          "title": "Error Trigger Node",
+          "url": "https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.errortrigger/",
+          "source": "n8n Docs",
+          "summary": "Which data an error workflow gets and when it runs.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m02-i07-project-01-research-task-automation-system",
+      "moduleOrder": 2,
+      "itemOrder": 10,
+      "title": "Project 01: Research & Task Automation System",
+      "resources": [
+        {
+          "title": "HTTP Request Node",
+          "url": "https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.httprequest/",
+          "source": "n8n Docs",
+          "summary": "Calling any API: login, headers, paging and errors.",
+          "type": "docs"
+        },
+        {
+          "title": "Error Handling",
+          "url": "https://docs.n8n.io/build/flow-logic/handle-errors-gracefully",
+          "source": "n8n Docs",
+          "summary": "Error workflows and stopping on purpose.",
           "type": "docs"
         }
       ]
@@ -184,17 +382,39 @@
       "title": "Class 09: Agent Architecture & Execution Loops",
       "resources": [
         {
-          "title": "Anthropic Guide: Building Effective AI Agents & Workflows",
-          "url": "https://www.anthropic.com/engineering/building-effective-agents",
-          "source": "Anthropic Engineering",
-          "summary": "Production engineering patterns comparing deterministic workflows, routing, tool use, and autonomous agents.",
-          "type": "blog"
+          "title": "AI Agent Node",
+          "url": "https://docs.n8n.io/integrations/builtin/cluster-nodes/root-nodes/n8n-nodes-langchain.agent/",
+          "source": "n8n Docs",
+          "summary": "Connecting a model, memory and tools to one agent.",
+          "type": "docs"
         },
         {
-          "title": "Model Context Protocol (MCP) Architecture Introduction",
-          "url": "https://modelcontextprotocol.io/introduction",
-          "source": "MCP Specification",
-          "summary": "Official protocol specification for connecting AI applications securely to external tools and data sources.",
+          "title": "ReAct: Reasoning and Acting in Language Models",
+          "url": "https://arxiv.org/abs/2210.03629",
+          "source": "arXiv",
+          "summary": "The pattern behind most tool-using agents.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m03-i01-practice-put-limits-on-a-small-agent-and-read-its-steps",
+      "moduleOrder": 3,
+      "itemOrder": 2,
+      "title": "Practice 09: Put limits on a small agent and read its steps",
+      "resources": [
+        {
+          "title": "Tools AI Agent Options",
+          "url": "https://docs.n8n.io/integrations/builtin/cluster-nodes/root-nodes/n8n-nodes-langchain.agent/tools-agent/",
+          "source": "n8n Docs",
+          "summary": "System message, step limit and how to show the steps in between.",
+          "type": "docs"
+        },
+        {
+          "title": "Ollama Credentials",
+          "url": "https://docs.n8n.io/integrations/builtin/credentials/ollama/",
+          "source": "n8n Docs",
+          "summary": "Connect n8n to a model that runs on your own computer.",
           "type": "docs"
         }
       ]
@@ -202,66 +422,154 @@
     {
       "itemKey": "m03-i02-class-10-tool-calling-schemas-validation",
       "moduleOrder": 3,
-      "itemOrder": 2,
+      "itemOrder": 3,
       "title": "Class 10: Tool Calling, Schemas & Validation",
       "resources": [
         {
-          "title": "Anthropic Guide: Building Effective AI Agents & Workflows",
-          "url": "https://www.anthropic.com/engineering/building-effective-agents",
-          "source": "Anthropic Engineering",
-          "summary": "Production engineering patterns comparing deterministic workflows, routing, tool use, and autonomous agents.",
-          "type": "blog"
+          "title": "What Is a Tool in AI?",
+          "url": "https://docs.n8n.io/build/integrate-ai/understand-ai-components/how-tools-work",
+          "source": "n8n Docs",
+          "summary": "How an agent uses workflows and nodes as tools.",
+          "type": "guide"
         },
         {
-          "title": "Model Context Protocol (MCP) Architecture Introduction",
-          "url": "https://modelcontextprotocol.io/introduction",
-          "source": "MCP Specification",
-          "summary": "Official protocol specification for connecting AI applications securely to external tools and data sources.",
+          "title": "Tool Use Overview",
+          "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/overview",
+          "source": "Claude Docs",
+          "summary": "How a model asks for a tool and gets the result back.",
           "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m03-i03-assignment-03-tool-calling-agent-lab",
+      "moduleOrder": 3,
+      "itemOrder": 4,
+      "title": "Assignment 03: Tool-Calling Agent Lab",
+      "resources": [
+        {
+          "title": "Geocoding API",
+          "url": "https://open-meteo.com/en/docs/geocoding-api",
+          "source": "Open-Meteo",
+          "summary": "Turn the name of a city into coordinates, free and without a key.",
+          "type": "docs"
+        },
+        {
+          "title": "Human-in-the-Loop for Tools",
+          "url": "https://docs.n8n.io/build/integrate-ai/ai-examples/human-in-the-loop-for-tools",
+          "source": "n8n Docs",
+          "summary": "Let a person approve a tool call before the agent runs it.",
+          "type": "guide"
         }
       ]
     },
     {
       "itemKey": "m03-i04-class-11-memory-context-window-management",
       "moduleOrder": 3,
-      "itemOrder": 4,
+      "itemOrder": 5,
       "title": "Class 11: Memory & Context Window Management",
       "resources": [
         {
-          "title": "Anthropic Guide: Building Effective AI Agents & Workflows",
-          "url": "https://www.anthropic.com/engineering/building-effective-agents",
-          "source": "Anthropic Engineering",
-          "summary": "Production engineering patterns comparing deterministic workflows, routing, tool use, and autonomous agents.",
-          "type": "blog"
+          "title": "What Is Memory in AI?",
+          "url": "https://docs.n8n.io/build/integrate-ai/understand-ai-components/how-memory-works",
+          "source": "n8n Docs",
+          "summary": "Memory nodes and which one fits.",
+          "type": "guide"
         },
         {
-          "title": "OpenAI Guide: Prompt Engineering & Evals Best Practices",
-          "url": "https://platform.openai.com/docs/guides/prompt-engineering",
-          "source": "OpenAI Docs",
-          "summary": "Official engineering reference for reliable instructions, structured extraction, and systematic LLM evaluation.",
+          "title": "Effective Context Engineering for AI Agents",
+          "url": "https://www.anthropic.com/research/effective-context-engineering-for-ai-agents",
+          "source": "Anthropic",
+          "summary": "What to keep in the context, what to compact and what to load later.",
+          "type": "blog"
+        }
+      ]
+    },
+    {
+      "itemKey": "m03-i04-practice-give-a-chat-assistant-a-memory-with-limits",
+      "moduleOrder": 3,
+      "itemOrder": 6,
+      "title": "Practice 11: Give a chat assistant a memory with limits",
+      "resources": [
+        {
+          "title": "Simple Memory Node",
+          "url": "https://docs.n8n.io/integrations/builtin/cluster-nodes/sub-nodes/n8n-nodes-langchain.memorybufferwindow/",
+          "source": "n8n Docs",
+          "summary": "Session key and number of messages the agent remembers.",
           "type": "docs"
+        },
+        {
+          "title": "What Is Memory in AI?",
+          "url": "https://docs.n8n.io/build/integrate-ai/understand-ai-components/how-memory-works",
+          "source": "n8n Docs",
+          "summary": "Memory nodes and which one fits.",
+          "type": "guide"
         }
       ]
     },
     {
       "itemKey": "m03-i05-class-12-production-integrations-agent-testing",
       "moduleOrder": 3,
-      "itemOrder": 5,
+      "itemOrder": 7,
       "title": "Class 12: Production Integrations & Agent Testing",
       "resources": [
         {
-          "title": "Model Context Protocol (MCP) Architecture Introduction",
-          "url": "https://modelcontextprotocol.io/introduction",
-          "source": "MCP Specification",
-          "summary": "Official protocol specification for connecting AI applications securely to external tools and data sources.",
+          "title": "Evaluations Overview",
+          "url": "https://docs.n8n.io/build/integrate-ai/test-and-improve-ai-workflows/understand-why-to-test",
+          "source": "n8n Docs",
+          "summary": "Testing an AI workflow with a fixed set of cases.",
           "type": "docs"
         },
         {
-          "title": "Anthropic Guide: Building Effective AI Agents & Workflows",
-          "url": "https://www.anthropic.com/engineering/building-effective-agents",
-          "source": "Anthropic Engineering",
-          "summary": "Production engineering patterns comparing deterministic workflows, routing, tool use, and autonomous agents.",
+          "title": "Demystifying Evals for AI Agents",
+          "url": "https://www.anthropic.com/research/demystifying-evals-for-ai-agents",
+          "source": "Anthropic",
+          "summary": "Tasks, graders and how to start with a small set.",
           "type": "blog"
+        }
+      ]
+    },
+    {
+      "itemKey": "m03-i05-practice-write-an-exam-for-your-agent",
+      "moduleOrder": 3,
+      "itemOrder": 8,
+      "title": "Practice 12: Write an exam for your agent",
+      "resources": [
+        {
+          "title": "Run Quick Evaluations",
+          "url": "https://docs.n8n.io/build/integrate-ai/test-and-improve-ai-workflows/run-quick-evaluations",
+          "source": "n8n Docs",
+          "summary": "Send every row of a test table through your workflow and compare.",
+          "type": "guide"
+        },
+        {
+          "title": "Demystifying Evals for AI Agents",
+          "url": "https://www.anthropic.com/research/demystifying-evals-for-ai-agents",
+          "source": "Anthropic",
+          "summary": "Tasks, graders and how to start with a small set.",
+          "type": "blog"
+        }
+      ]
+    },
+    {
+      "itemKey": "m03-i07-project-02-personal-assistant-with-multiple-tools-memory",
+      "moduleOrder": 3,
+      "itemOrder": 10,
+      "title": "Project 02: Personal Assistant with Multiple Tools & Memory",
+      "resources": [
+        {
+          "title": "AI Agent Node",
+          "url": "https://docs.n8n.io/integrations/builtin/cluster-nodes/root-nodes/n8n-nodes-langchain.agent/",
+          "source": "n8n Docs",
+          "summary": "Connecting a model, memory and tools to one agent.",
+          "type": "docs"
+        },
+        {
+          "title": "Human-in-the-Loop for Tools",
+          "url": "https://docs.n8n.io/build/integrate-ai/ai-examples/human-in-the-loop-for-tools",
+          "source": "n8n Docs",
+          "summary": "Let a person approve a tool call before the agent runs it.",
+          "type": "guide"
         }
       ]
     },
@@ -272,17 +580,39 @@
       "title": "Class 13: Document Ingestion, Chunking & Vector Search",
       "resources": [
         {
-          "title": "pgvector: Open-Source Vector Similarity Search for PostgreSQL",
-          "url": "https://github.com/pgvector/pgvector",
-          "source": "pgvector",
-          "summary": "Technical reference covering HNSW vs IVFFlat indexing, distance operators, and hybrid SQL vector retrieval.",
+          "title": "RAG in n8n",
+          "url": "https://docs.n8n.io/build/integrate-ai/understand-ai-components/retrieve-relevant-context",
+          "source": "n8n Docs",
+          "summary": "Loading documents, splitting them and asking questions.",
           "type": "guide"
         },
         {
-          "title": "Model Context Protocol (MCP) Architecture Introduction",
-          "url": "https://modelcontextprotocol.io/introduction",
-          "source": "MCP Specification",
-          "summary": "Official protocol specification for connecting AI applications securely to external tools and data sources.",
+          "title": "What Are Vector Databases?",
+          "url": "https://docs.n8n.io/build/integrate-ai/understand-ai-components/store-and-search-data-with-vectors",
+          "source": "n8n Docs",
+          "summary": "Storing and finding text by meaning in n8n.",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m04-i01-practice-make-a-small-handbook-searchable",
+      "moduleOrder": 4,
+      "itemOrder": 2,
+      "title": "Practice 13: Make a small handbook searchable",
+      "resources": [
+        {
+          "title": "RAG in n8n",
+          "url": "https://docs.n8n.io/build/integrate-ai/understand-ai-components/retrieve-relevant-context",
+          "source": "n8n Docs",
+          "summary": "Loading documents, splitting them and asking questions.",
+          "type": "guide"
+        },
+        {
+          "title": "Simple Vector Store Node",
+          "url": "https://docs.n8n.io/integrations/builtin/cluster-nodes/root-nodes/n8n-nodes-langchain.vectorstoreinmemory/",
+          "source": "n8n Docs",
+          "summary": "A store in memory for first tests, with its limits.",
           "type": "docs"
         }
       ]
@@ -290,66 +620,154 @@
     {
       "itemKey": "m04-i02-class-14-ground-truth-rag-pipelines-retrieval-eval",
       "moduleOrder": 4,
-      "itemOrder": 2,
+      "itemOrder": 3,
       "title": "Class 14: Ground-Truth RAG Pipelines & Retrieval Eval",
       "resources": [
         {
-          "title": "Anthropic Guide: Building Effective AI Agents & Workflows",
-          "url": "https://www.anthropic.com/engineering/building-effective-agents",
-          "source": "Anthropic Engineering",
-          "summary": "Production engineering patterns comparing deterministic workflows, routing, tool use, and autonomous agents.",
-          "type": "blog"
+          "title": "Metrics for RAG and Agents",
+          "url": "https://docs.ragas.io/en/stable/concepts/metrics/",
+          "source": "Ragas",
+          "summary": "Faithfulness, context recall and other scores defined.",
+          "type": "docs"
         },
         {
-          "title": "OpenAI Guide: Prompt Engineering & Evals Best Practices",
-          "url": "https://platform.openai.com/docs/guides/prompt-engineering",
-          "source": "OpenAI Docs",
-          "summary": "Official engineering reference for reliable instructions, structured extraction, and systematic LLM evaluation.",
+          "title": "Metric-Based Evaluations",
+          "url": "https://docs.n8n.io/build/integrate-ai/test-and-improve-ai-workflows/use-metrics-to-measure-quality",
+          "source": "n8n Docs",
+          "summary": "Scoring answers automatically after every change.",
           "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m04-i03-assignment-04-grounded-rag-retrieval-evaluation-lab",
+      "moduleOrder": 4,
+      "itemOrder": 4,
+      "title": "Assignment 04: Grounded RAG & Retrieval Evaluation Lab",
+      "resources": [
+        {
+          "title": "Metrics for RAG and Agents",
+          "url": "https://docs.ragas.io/en/stable/concepts/metrics/",
+          "source": "Ragas",
+          "summary": "Faithfulness, context recall and other scores defined.",
+          "type": "docs"
+        },
+        {
+          "title": "RAG in n8n",
+          "url": "https://docs.n8n.io/build/integrate-ai/understand-ai-components/retrieve-relevant-context",
+          "source": "n8n Docs",
+          "summary": "Loading documents, splitting them and asking questions.",
+          "type": "guide"
         }
       ]
     },
     {
       "itemKey": "m04-i04-class-15-model-context-protocol-mcp",
       "moduleOrder": 4,
-      "itemOrder": 4,
+      "itemOrder": 5,
       "title": "Class 15: Model Context Protocol (MCP)",
       "resources": [
         {
-          "title": "Model Context Protocol (MCP) Architecture Introduction",
-          "url": "https://modelcontextprotocol.io/introduction",
-          "source": "MCP Specification",
-          "summary": "Official protocol specification for connecting AI applications securely to external tools and data sources.",
+          "title": "MCP Architecture Overview",
+          "url": "https://modelcontextprotocol.io/docs/learn/architecture",
+          "source": "Model Context Protocol",
+          "summary": "Hosts, clients, servers and the messages between them.",
           "type": "docs"
         },
         {
-          "title": "Anthropic Guide: Building Effective AI Agents & Workflows",
-          "url": "https://www.anthropic.com/engineering/building-effective-agents",
-          "source": "Anthropic Engineering",
-          "summary": "Production engineering patterns comparing deterministic workflows, routing, tool use, and autonomous agents.",
-          "type": "blog"
+          "title": "MCP Client Tool Node",
+          "url": "https://docs.n8n.io/integrations/builtin/cluster-nodes/sub-nodes/n8n-nodes-langchain.toolmcp/",
+          "source": "n8n Docs",
+          "summary": "Giving an n8n agent the tools of an MCP server.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m04-i04-practice-offer-two-n8n-tools-through-an-mcp-server",
+      "moduleOrder": 4,
+      "itemOrder": 6,
+      "title": "Practice 15: Offer two n8n tools through an MCP server",
+      "resources": [
+        {
+          "title": "MCP Server Trigger Node",
+          "url": "https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-langchain.mcptrigger/",
+          "source": "n8n Docs",
+          "summary": "Offer n8n tools to other AI apps, with a token.",
+          "type": "docs"
+        },
+        {
+          "title": "MCP Inspector",
+          "url": "https://modelcontextprotocol.io/docs/tools/inspector",
+          "source": "Model Context Protocol",
+          "summary": "List and call the tools of an MCP server in your browser.",
+          "type": "docs"
         }
       ]
     },
     {
       "itemKey": "m04-i05-class-16-multi-agent-systems-orchestration",
       "moduleOrder": 4,
-      "itemOrder": 5,
+      "itemOrder": 7,
       "title": "Class 16: Multi-Agent Systems & Orchestration",
       "resources": [
         {
-          "title": "Model Context Protocol (MCP) Architecture Introduction",
-          "url": "https://modelcontextprotocol.io/introduction",
-          "source": "MCP Specification",
-          "summary": "Official protocol specification for connecting AI applications securely to external tools and data sources.",
+          "title": "How We Built Our Multi-Agent Research System",
+          "url": "https://www.anthropic.com/research/multi-agent-research-system",
+          "source": "Anthropic",
+          "summary": "Lessons from a lead agent that directs several searchers.",
+          "type": "blog"
+        },
+        {
+          "title": "Sub-Workflows",
+          "url": "https://docs.n8n.io/build/flow-logic/break-workflows-into-smaller-parts",
+          "source": "n8n Docs",
+          "summary": "Splitting a large automation into parts that call each other.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m04-i05-practice-compare-one-agent-with-a-small-team",
+      "moduleOrder": 4,
+      "itemOrder": 8,
+      "title": "Practice 16: Compare one agent with a small team",
+      "resources": [
+        {
+          "title": "Sub-Workflows",
+          "url": "https://docs.n8n.io/build/flow-logic/break-workflows-into-smaller-parts",
+          "source": "n8n Docs",
+          "summary": "Splitting a large automation into parts that call each other.",
           "type": "docs"
         },
         {
-          "title": "Anthropic Guide: Building Effective AI Agents & Workflows",
-          "url": "https://www.anthropic.com/engineering/building-effective-agents",
-          "source": "Anthropic Engineering",
-          "summary": "Production engineering patterns comparing deterministic workflows, routing, tool use, and autonomous agents.",
+          "title": "How We Built Our Multi-Agent Research System",
+          "url": "https://www.anthropic.com/research/multi-agent-research-system",
+          "source": "Anthropic",
+          "summary": "Lessons from a lead agent that directs several searchers.",
           "type": "blog"
+        }
+      ]
+    },
+    {
+      "itemKey": "m04-i07-project-03-rag-mcp-multi-agent-knowledge-orchestration-system",
+      "moduleOrder": 4,
+      "itemOrder": 10,
+      "title": "Project 03: RAG & MCP Multi-Agent Knowledge Orchestration System",
+      "resources": [
+        {
+          "title": "MCP Client Tool Node",
+          "url": "https://docs.n8n.io/integrations/builtin/cluster-nodes/sub-nodes/n8n-nodes-langchain.toolmcp/",
+          "source": "n8n Docs",
+          "summary": "Giving an n8n agent the tools of an MCP server.",
+          "type": "docs"
+        },
+        {
+          "title": "Metrics for RAG and Agents",
+          "url": "https://docs.ragas.io/en/stable/concepts/metrics/",
+          "source": "Ragas",
+          "summary": "Faithfulness, context recall and other scores defined.",
+          "type": "docs"
         }
       ]
     },
@@ -360,61 +778,149 @@
       "title": "Class 17: Support, Triage & Sales Workflows",
       "resources": [
         {
-          "title": "n8n Official Documentation: Workflows, Webhooks & Error Handling",
-          "url": "https://docs.n8n.io/workflows/",
+          "title": "Text Classifier Node",
+          "url": "https://docs.n8n.io/integrations/builtin/cluster-nodes/root-nodes/n8n-nodes-langchain.text-classifier/",
           "source": "n8n Docs",
-          "summary": "Official guide for building deterministic automation graphs, webhook triggers, retries, and AI agent nodes.",
+          "summary": "Sorting messages into your own categories.",
           "type": "docs"
         },
         {
-          "title": "Anthropic Guide: Building Effective AI Agents & Workflows",
-          "url": "https://www.anthropic.com/engineering/building-effective-agents",
-          "source": "Anthropic Engineering",
-          "summary": "Production engineering patterns comparing deterministic workflows, routing, tool use, and autonomous agents.",
-          "type": "blog"
+          "title": "Sentiment Analysis Node",
+          "url": "https://docs.n8n.io/integrations/builtin/cluster-nodes/root-nodes/n8n-nodes-langchain.sentimentanalysis/",
+          "source": "n8n Docs",
+          "summary": "Sending unhappy customers to a person first.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m05-i01-practice-sort-30-support-messages-and-draft-the-answers",
+      "moduleOrder": 5,
+      "itemOrder": 2,
+      "title": "Practice 17: Sort 30 support messages and draft the answers",
+      "resources": [
+        {
+          "title": "Customer Support Dataset",
+          "url": "https://huggingface.co/datasets/bitext/Bitext-customer-support-llm-chatbot-training-dataset",
+          "source": "Bitext on Hugging Face",
+          "summary": "Generated customer questions with topic and intent, free to use for tests.",
+          "type": "docs"
+        },
+        {
+          "title": "Text Classifier Node",
+          "url": "https://docs.n8n.io/integrations/builtin/cluster-nodes/root-nodes/n8n-nodes-langchain.text-classifier/",
+          "source": "n8n Docs",
+          "summary": "Sorting messages into your own categories.",
+          "type": "docs"
         }
       ]
     },
     {
       "itemKey": "m05-i02-class-18-web-research-extraction-enrichment",
       "moduleOrder": 5,
-      "itemOrder": 2,
+      "itemOrder": 3,
       "title": "Class 18: Web Research, Extraction & Enrichment",
       "resources": [
         {
-          "title": "n8n Official Documentation: Workflows, Webhooks & Error Handling",
-          "url": "https://docs.n8n.io/workflows/",
-          "source": "n8n Docs",
-          "summary": "Official guide for building deterministic automation graphs, webhook triggers, retries, and AI agent nodes.",
+          "title": "Introduction to robots.txt",
+          "url": "https://developers.google.com/search/docs/crawling-indexing/robots/intro",
+          "source": "Google Search Central",
+          "summary": "What a site allows robots to read.",
           "type": "docs"
         },
         {
-          "title": "Anthropic Guide: Building Effective AI Agents & Workflows",
-          "url": "https://www.anthropic.com/engineering/building-effective-agents",
-          "source": "Anthropic Engineering",
-          "summary": "Production engineering patterns comparing deterministic workflows, routing, tool use, and autonomous agents.",
-          "type": "blog"
+          "title": "Information Extractor Node",
+          "url": "https://docs.n8n.io/integrations/builtin/cluster-nodes/root-nodes/n8n-nodes-langchain.information-extractor/",
+          "source": "n8n Docs",
+          "summary": "Turning web text into fields with a fixed schema.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m05-i02-practice-watch-a-practice-bookshop-for-changes",
+      "moduleOrder": 5,
+      "itemOrder": 4,
+      "title": "Practice 18: Watch a practice bookshop for changes",
+      "resources": [
+        {
+          "title": "Books to Scrape",
+          "url": "https://books.toscrape.com/",
+          "source": "toscrape.com",
+          "summary": "A bookshop that exists only to practice collecting data from pages.",
+          "type": "docs"
+        },
+        {
+          "title": "HTML Node",
+          "url": "https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.html/",
+          "source": "n8n Docs",
+          "summary": "Pull titles, prices and links out of a page with CSS selectors.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m05-i03-assignment-05-business-workflow-automation-lab",
+      "moduleOrder": 5,
+      "itemOrder": 5,
+      "title": "Assignment 05: Business Workflow Automation Lab",
+      "resources": [
+        {
+          "title": "Information Extractor Node",
+          "url": "https://docs.n8n.io/integrations/builtin/cluster-nodes/root-nodes/n8n-nodes-langchain.information-extractor/",
+          "source": "n8n Docs",
+          "summary": "Turning web text into fields with a fixed schema.",
+          "type": "docs"
+        },
+        {
+          "title": "Business Process Mapping",
+          "url": "https://en.wikipedia.org/wiki/Business_process_mapping",
+          "source": "Wikipedia",
+          "summary": "Drawing a process before you automate it.",
+          "type": "docs"
         }
       ]
     },
     {
       "itemKey": "m05-i04-class-19-voice-real-time-communication-agents",
       "moduleOrder": 5,
-      "itemOrder": 4,
+      "itemOrder": 6,
       "title": "Class 19: Voice & Real-Time Communication Agents",
       "resources": [
         {
-          "title": "Model Context Protocol (MCP) Architecture Introduction",
-          "url": "https://modelcontextprotocol.io/introduction",
-          "source": "MCP Specification",
-          "summary": "Official protocol specification for connecting AI applications securely to external tools and data sources.",
-          "type": "docs"
+          "title": "Voice AI and Voice Agents: An Illustrated Primer",
+          "url": "https://voiceaiandvoiceagents.com/",
+          "source": "Daily",
+          "summary": "Latency, transport, turn-taking and models in one free guide.",
+          "type": "guide"
         },
         {
-          "title": "n8n Official Documentation: Workflows, Webhooks & Error Handling",
-          "url": "https://docs.n8n.io/workflows/",
-          "source": "n8n Docs",
-          "summary": "Official guide for building deterministic automation graphs, webhook triggers, retries, and AI agent nodes.",
+          "title": "Turn Detection and Interruptions",
+          "url": "https://docs.livekit.io/agents/logic/turns/",
+          "source": "LiveKit Docs",
+          "summary": "VAD, endpointing and turn models in a voice agent.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m05-i04-practice-plan-and-time-a-phone-assistant-without-a-phone-line",
+      "moduleOrder": 5,
+      "itemOrder": 7,
+      "title": "Practice 19: Plan and time a phone assistant without a phone line",
+      "resources": [
+        {
+          "title": "Voice AI and Voice Agents: An Illustrated Primer",
+          "url": "https://voiceaiandvoiceagents.com/",
+          "source": "Daily",
+          "summary": "Latency, transport, turn-taking and models in one free guide.",
+          "type": "guide"
+        },
+        {
+          "title": "Whisper: Speech to Text",
+          "url": "https://github.com/openai/whisper",
+          "source": "GitHub",
+          "summary": "An open model that turns recordings into text on your own computer.",
           "type": "docs"
         }
       ]
@@ -422,22 +928,66 @@
     {
       "itemKey": "m05-i05-class-20-end-to-end-business-automation-roi",
       "moduleOrder": 5,
-      "itemOrder": 5,
+      "itemOrder": 8,
       "title": "Class 20: End-to-End Business Automation & ROI",
       "resources": [
         {
-          "title": "n8n Official Documentation: Workflows, Webhooks & Error Handling",
-          "url": "https://docs.n8n.io/workflows/",
-          "source": "n8n Docs",
-          "summary": "Official guide for building deterministic automation graphs, webhook triggers, retries, and AI agent nodes.",
+          "title": "n8n Case Studies",
+          "url": "https://n8n.io/case-studies/",
+          "source": "n8n",
+          "summary": "What companies automated and what they saved.",
+          "type": "blog"
+        },
+        {
+          "title": "Business Process Mapping",
+          "url": "https://en.wikipedia.org/wiki/Business_process_mapping",
+          "source": "Wikipedia",
+          "summary": "Drawing a process before you automate it.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m05-i05-practice-find-out-if-an-automation-pays-off",
+      "moduleOrder": 5,
+      "itemOrder": 9,
+      "title": "Practice 20: Find out if an automation pays off",
+      "resources": [
+        {
+          "title": "Business Process Mapping",
+          "url": "https://en.wikipedia.org/wiki/Business_process_mapping",
+          "source": "Wikipedia",
+          "summary": "Drawing a process before you automate it.",
           "type": "docs"
         },
         {
-          "title": "Anthropic Guide: Building Effective AI Agents & Workflows",
-          "url": "https://www.anthropic.com/engineering/building-effective-agents",
-          "source": "Anthropic Engineering",
-          "summary": "Production engineering patterns comparing deterministic workflows, routing, tool use, and autonomous agents.",
+          "title": "n8n Case Studies",
+          "url": "https://n8n.io/case-studies/",
+          "source": "n8n",
+          "summary": "What companies automated and what they saved.",
           "type": "blog"
+        }
+      ]
+    },
+    {
+      "itemKey": "m05-i07-project-04-ai-powered-business-operations-automation-system",
+      "moduleOrder": 5,
+      "itemOrder": 11,
+      "title": "Project 04: AI-Powered Business Operations Automation System",
+      "resources": [
+        {
+          "title": "Business Process Mapping",
+          "url": "https://en.wikipedia.org/wiki/Business_process_mapping",
+          "source": "Wikipedia",
+          "summary": "Drawing a process before you automate it.",
+          "type": "docs"
+        },
+        {
+          "title": "Human-in-the-Loop for Tools",
+          "url": "https://docs.n8n.io/build/integrate-ai/ai-examples/human-in-the-loop-for-tools",
+          "source": "n8n Docs",
+          "summary": "Let a person approve a tool call before the agent runs it.",
+          "type": "guide"
         }
       ]
     },
@@ -448,17 +998,39 @@
       "title": "Class 21: Self-Hosting, Docker & Production Config",
       "resources": [
         {
-          "title": "Anthropic Guide: Building Effective AI Agents & Workflows",
-          "url": "https://www.anthropic.com/engineering/building-effective-agents",
-          "source": "Anthropic Engineering",
-          "summary": "Production engineering patterns comparing deterministic workflows, routing, tool use, and autonomous agents.",
-          "type": "blog"
+          "title": "Hosting n8n with Docker Compose",
+          "url": "https://docs.n8n.io/deploy/host-n8n/install-options/use-a-cloud-provider/use-docker-compose",
+          "source": "n8n Docs",
+          "summary": "Server, domain, certificate and volumes step by step.",
+          "type": "guide"
         },
         {
-          "title": "n8n Official Documentation: Workflows, Webhooks & Error Handling",
-          "url": "https://docs.n8n.io/workflows/",
+          "title": "Securing n8n",
+          "url": "https://docs.n8n.io/deploy/host-n8n/configure-n8n/security",
           "source": "n8n Docs",
-          "summary": "Official guide for building deterministic automation graphs, webhook triggers, retries, and AI agent nodes.",
+          "summary": "The security settings of a self-hosted instance.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m06-i01-practice-run-n8n-with-docker-compose-and-restore-a-backup",
+      "moduleOrder": 6,
+      "itemOrder": 2,
+      "title": "Practice 21: Run n8n with Docker Compose and restore a backup",
+      "resources": [
+        {
+          "title": "Hosting n8n with Docker Compose",
+          "url": "https://docs.n8n.io/deploy/host-n8n/install-options/use-a-cloud-provider/use-docker-compose",
+          "source": "n8n Docs",
+          "summary": "Server, domain, certificate and volumes step by step.",
+          "type": "guide"
+        },
+        {
+          "title": "SQL Dump: Backup and Restore",
+          "url": "https://www.postgresql.org/docs/current/backup-dump.html",
+          "source": "PostgreSQL",
+          "summary": "Save a database to a file and bring it back.",
           "type": "docs"
         }
       ]
@@ -466,65 +1038,153 @@
     {
       "itemKey": "m06-i02-class-22-security-guardrails-prompt-defense",
       "moduleOrder": 6,
-      "itemOrder": 2,
+      "itemOrder": 3,
       "title": "Class 22: Security, Guardrails & Prompt Defense",
       "resources": [
         {
-          "title": "Anthropic Guide: Building Effective AI Agents & Workflows",
-          "url": "https://www.anthropic.com/engineering/building-effective-agents",
-          "source": "Anthropic Engineering",
-          "summary": "Production engineering patterns comparing deterministic workflows, routing, tool use, and autonomous agents.",
-          "type": "blog"
+          "title": "Guardrails Node",
+          "url": "https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-langchain.guardrails/",
+          "source": "n8n Docs",
+          "summary": "Checking text for personal data, secrets and attacks.",
+          "type": "docs"
         },
         {
-          "title": "OpenAI Guide: Prompt Engineering & Evals Best Practices",
-          "url": "https://platform.openai.com/docs/guides/prompt-engineering",
-          "source": "OpenAI Docs",
-          "summary": "Official engineering reference for reliable instructions, structured extraction, and systematic LLM evaluation.",
+          "title": "LLM01: Prompt Injection",
+          "url": "https://genai.owasp.org/llmrisk/llm01-prompt-injection/",
+          "source": "OWASP",
+          "summary": "Direct and indirect injection with scenarios and defences.",
           "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m06-i02-practice-attack-your-own-support-bot-and-close-the-holes",
+      "moduleOrder": 6,
+      "itemOrder": 4,
+      "title": "Practice 22: Attack your own support bot and close the holes",
+      "resources": [
+        {
+          "title": "Guardrails Node",
+          "url": "https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-langchain.guardrails/",
+          "source": "n8n Docs",
+          "summary": "Checking text for personal data, secrets and attacks.",
+          "type": "docs"
+        },
+        {
+          "title": "The Lethal Trifecta for AI Agents",
+          "url": "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/",
+          "source": "Simon Willison",
+          "summary": "Three abilities that are dangerous together in one agent.",
+          "type": "blog"
         }
       ]
     },
     {
       "itemKey": "m06-i03-class-23-observability-evals-cost-optimization",
       "moduleOrder": 6,
-      "itemOrder": 3,
+      "itemOrder": 5,
       "title": "Class 23: Observability, Evals & Cost Optimization",
       "resources": [
         {
-          "title": "OpenAI Guide: Prompt Engineering & Evals Best Practices",
-          "url": "https://platform.openai.com/docs/guides/prompt-engineering",
-          "source": "OpenAI Docs",
-          "summary": "Official engineering reference for reliable instructions, structured extraction, and systematic LLM evaluation.",
+          "title": "LLM Observability and Tracing",
+          "url": "https://langfuse.com/docs/observability/overview",
+          "source": "Langfuse",
+          "summary": "Seeing every step, its cost and its time.",
           "type": "docs"
         },
         {
-          "title": "Anthropic Guide: Building Effective AI Agents & Workflows",
-          "url": "https://www.anthropic.com/engineering/building-effective-agents",
-          "source": "Anthropic Engineering",
-          "summary": "Production engineering patterns comparing deterministic workflows, routing, tool use, and autonomous agents.",
-          "type": "blog"
+          "title": "Prompt Caching",
+          "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-caching",
+          "source": "Claude Docs",
+          "summary": "Reuse a stable prefix to save time and money.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m06-i03-practice-measure-quality-time-and-cost-of-one-ai-step",
+      "moduleOrder": 6,
+      "itemOrder": 6,
+      "title": "Practice 23: Measure quality, time and cost of one AI step",
+      "resources": [
+        {
+          "title": "LLM Observability and Tracing",
+          "url": "https://langfuse.com/docs/observability/overview",
+          "source": "Langfuse",
+          "summary": "Seeing every step, its cost and its time.",
+          "type": "docs"
+        },
+        {
+          "title": "Metric-Based Evaluations",
+          "url": "https://docs.n8n.io/build/integrate-ai/test-and-improve-ai-workflows/use-metrics-to-measure-quality",
+          "source": "n8n Docs",
+          "summary": "Scoring answers automatically after every change.",
+          "type": "docs"
         }
       ]
     },
     {
       "itemKey": "m06-i04-class-24-capstone-demo-portfolio-career-research-prep",
       "moduleOrder": 6,
-      "itemOrder": 4,
+      "itemOrder": 7,
       "title": "Class 24: Capstone Demo, Portfolio & Career/Research Prep",
       "resources": [
         {
-          "title": "Anthropic Guide: Building Effective AI Agents & Workflows",
-          "url": "https://www.anthropic.com/engineering/building-effective-agents",
-          "source": "Anthropic Engineering",
-          "summary": "Production engineering patterns comparing deterministic workflows, routing, tool use, and autonomous agents.",
-          "type": "blog"
+          "title": "Managing Your Profile README",
+          "url": "https://docs.github.com/en/account-and-profile/how-tos/profile-customization/managing-your-profile-readme",
+          "source": "GitHub Docs",
+          "summary": "A first impression for people who look at your work.",
+          "type": "guide"
         },
         {
-          "title": "OpenAI Guide: Prompt Engineering & Evals Best Practices",
-          "url": "https://platform.openai.com/docs/guides/prompt-engineering",
-          "source": "OpenAI Docs",
-          "summary": "Official engineering reference for reliable instructions, structured extraction, and systematic LLM evaluation.",
+          "title": "The STAR Method for Behavioral Interviews",
+          "url": "https://capd.mit.edu/resources/the-star-method-for-behavioral-interviews/",
+          "source": "MIT Career Advising",
+          "summary": "Situation, task, action, result, with a worked example.",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m06-i04-practice-prepare-your-project-for-a-stranger-and-a-hard-question",
+      "moduleOrder": 6,
+      "itemOrder": 8,
+      "title": "Practice 24: Prepare your project for a stranger and a hard question",
+      "resources": [
+        {
+          "title": "About README Files",
+          "url": "https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-readmes",
+          "source": "GitHub Docs",
+          "summary": "What a README should tell a visitor and where to put it.",
+          "type": "docs"
+        },
+        {
+          "title": "The STAR Method for Behavioral Interviews",
+          "url": "https://capd.mit.edu/resources/the-star-method-for-behavioral-interviews/",
+          "source": "MIT Career Advising",
+          "summary": "Situation, task, action, result, with a worked example.",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m06-i06-project-05-ai-customer-support-agent",
+      "moduleOrder": 6,
+      "itemOrder": 10,
+      "title": "Project 05: AI Customer Support Agent",
+      "resources": [
+        {
+          "title": "Guardrails Node",
+          "url": "https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-langchain.guardrails/",
+          "source": "n8n Docs",
+          "summary": "Checking text for personal data, secrets and attacks.",
+          "type": "docs"
+        },
+        {
+          "title": "Evaluations Overview",
+          "url": "https://docs.n8n.io/build/integrate-ai/test-and-improve-ai-workflows/understand-why-to-test",
+          "source": "n8n Docs",
+          "summary": "Testing an AI workflow with a fixed set of cases.",
           "type": "docs"
         }
       ]

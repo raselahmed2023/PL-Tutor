@@ -74,7 +74,7 @@ export function CourseAccessTab({ courses, access, onRefresh, onNotify }: Course
           <div>
             <h2 className={styles.panelTitle}>Give full access to a course</h2>
             <p className={styles.panelSub}>
-              Every lesson of the course opens at once: no nightly wait, and no homework or quiz lock. The course
+              Every lesson of the course opens at once: no waiting, no rest days, and no project or quiz lock. The course
               doesn&apos;t use one of the person&apos;s 3 active places. Admins can already open every course.
             </p>
           </div>

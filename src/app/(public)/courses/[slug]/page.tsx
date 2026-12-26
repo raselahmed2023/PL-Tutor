@@ -50,7 +50,7 @@ export default async function CourseDetailPage({ params }: PageProps<"/courses/[
           </Link>
         </div>
       </header>
-      <RoadmapShowcase roadmap={roadmap} enrolled={false} slotsFull={slotsFull} />
+      <RoadmapShowcase roadmap={roadmap} />
     </main>
   );
 }

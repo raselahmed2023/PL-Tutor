@@ -70,12 +70,12 @@
             "Synthesizing qualitative research themes"
           ],
           "learningInsights": {
-            "whyLearn": "Class 01: User Research, Empathy & Problem Discovery establishes why User interview planning and avoiding leading questions and Jobs to Be Done (JTBD) framing matter in real professional work.",
+            "whyLearn": "People are polite, so \"would you use this?\" often gets a friendly yes. Questions about what somebody did last time give you facts, and those facts may point to a different problem than the one you had in mind.",
             "practicalConnection": "Teams waste months building polished solutions to unvalidated problems when discovery starts with feature ideas instead of user friction.",
             "applications": [
-              "User interview planning and avoiding leading questions in production or applied projects",
-              "Jobs to Be Done (JTBD) framing in production or applied projects",
-              "Empathy mapping from behavioral observations in production or applied projects"
+              "Ask a shop owner to walk you through the last stock count step by step",
+              "Group the notes from six talks into three problems worth solving",
+              "Look behind a feature request by asking what the person wants to get done"
             ],
             "outcome": "Run user interviews without leading questions and turn what you saw into a clear problem statement."
           },
@@ -88,14 +88,14 @@
           "orderIndex": 2,
           "itemType": "assignment",
           "title": "Homework 01: Discovery Interview & Opportunity Synthesis",
-          "targetDurationMinutes": 30,
+          "targetDurationMinutes": 120,
           "topicBullets": [],
           "learningInsights": null,
-          "instructionMarkdown": "Run three structured problem-discovery interviews for a realistic workflow problem, synthesize a JTBD statement, an empathy map, and an opportunity solution tree.",
+          "instructionMarkdown": "Find out how people really handle a small everyday problem before you think of an app. If you have no topic: how do people in a shared flat divide the cost of food, gas and internet?\n1. Write six open questions about the last time it happened, such as \"Tell me how you settled the bills last month\". Cross out questions that suggest an answer or ask \"would you use\".\n2. Talk to three adults you know for 15 minutes each, also by phone. Ask if you may take notes and write P1, P2, P3 instead of names. If you find nobody, use 30 public reviews of two expense apps.\n3. Collect at least 12 facts or quotes and sort them into an empathy map: says, thinks, does, feels.\n4. Write one job statement (When ..., I want to ..., so that ...) and one problem sentence without a solution in it.\n5. Draw an opportunity solution tree: one outcome, three needs from your notes, two ideas per need, one small test.\nHand in: questions, notes without names, empathy map, both sentences and the tree.\nGo further: Mark the fact that contradicts your first idea most and write what you would ask next.",
           "pluginData": null,
           "assignment": {
             "type": "optional_assignment",
-            "prompt": "Run three structured problem-discovery interviews for a realistic workflow problem, synthesize a JTBD statement, an empathy map, and an opportunity solution tree.",
+            "prompt": "Find out how people really handle a small everyday problem before you think of an app. If you have no topic: how do people in a shared flat divide the cost of food, gas and internet?\n1. Write six open questions about the last time it happened, such as \"Tell me how you settled the bills last month\". Cross out questions that suggest an answer or ask \"would you use\".\n2. Talk to three adults you know for 15 minutes each, also by phone. Ask if you may take notes and write P1, P2, P3 instead of names. If you find nobody, use 30 public reviews of two expense apps.\n3. Collect at least 12 facts or quotes and sort them into an empathy map: says, thinks, does, feels.\n4. Write one job statement (When ..., I want to ..., so that ...) and one problem sentence without a solution in it.\n5. Draw an opportunity solution tree: one outcome, three needs from your notes, two ideas per need, one small test.\nHand in: questions, notes without names, empathy map, both sentences and the tree.\nGo further: Mark the fact that contradicts your first idea most and write what you would ask next.",
             "rubric": [
               {
                 "criterion": "Unbiased interview evidence",
@@ -127,12 +127,12 @@
             "Edge-state design: empty, loading, error, and denied states"
           ],
           "learningInsights": {
-            "whyLearn": "Class 02: Information Architecture, User Flows & Wireframing establishes why Open and closed card sorting and Sitemaps and navigation taxonomy matter in real professional work.",
+            "whyLearn": "Nobody praises a good menu, but everybody notices when they cannot find the refund page. You test names and groups with simple cards and lists, long before anyone draws a finished screen.",
             "practicalConnection": "Clear information architecture ensures users locate critical workflows without guessing internal team terminology.",
             "applications": [
-              "Open and closed card sorting in production or applied projects",
-              "Sitemaps and navigation taxonomy in production or applied projects",
-              "Tree testing for findability validation in production or applied projects"
+              "Sort the help pages of a mobile wallet the way its customers would",
+              "Draw what a booking app shows when there is no free seat",
+              "Check with a text-only menu if people find where to change their address"
             ],
             "outcome": "Organize a product with card sorting and tree testing, then map the main flow in wireframes."
           },
@@ -145,14 +145,14 @@
           "orderIndex": 4,
           "itemType": "assignment",
           "title": "Homework 02: Sitemap, User Flow & Edge-State Wireframes",
-          "targetDurationMinutes": 30,
+          "targetDurationMinutes": 90,
           "topicBullets": [],
           "learningInsights": null,
-          "instructionMarkdown": "Create a validated navigation sitemap, end-to-end task flow, and low-fidelity wireframes covering empty, loading, and error states for your product concept.",
+          "instructionMarkdown": "Give your product idea an order and a path before you draw nice screens. Without your own idea, take an app in which a shared flat records and splits its costs.\n1. Write 20 cards, one content or action each, such as \"add expense\", \"who owes whom\" or \"photo of the gas bill\". Sort them into four to six groups and name the groups in the words of your users.\n2. Draw the sitemap with at most three levels. Test it as plain text: write five search tasks, such as \"you typed a wrong amount\", and follow the labels. Change at least one label.\n3. Draw the flow \"add an expense and split it\" from start to end, with every decision: who paid, equal or unequal shares, somebody was away, no internet.\n4. Sketch the screens of this flow in gray boxes on paper, in Penpot or in Figma. Add four states: nothing there yet, loading, error, no access.\nHand in: sorted cards, sitemap, flow and wireframes in one PDF or board link.\nGo further: Let one person do your five search tasks with the text menu and note where they hesitate.",
           "pluginData": null,
           "assignment": {
             "type": "optional_assignment",
-            "prompt": "Create a validated navigation sitemap, end-to-end task flow, and low-fidelity wireframes covering empty, loading, and error states for your product concept.",
+            "prompt": "Give your product idea an order and a path before you draw nice screens. Without your own idea, take an app in which a shared flat records and splits its costs.\n1. Write 20 cards, one content or action each, such as \"add expense\", \"who owes whom\" or \"photo of the gas bill\". Sort them into four to six groups and name the groups in the words of your users.\n2. Draw the sitemap with at most three levels. Test it as plain text: write five search tasks, such as \"you typed a wrong amount\", and follow the labels. Change at least one label.\n3. Draw the flow \"add an expense and split it\" from start to end, with every decision: who paid, equal or unequal shares, somebody was away, no internet.\n4. Sketch the screens of this flow in gray boxes on paper, in Penpot or in Figma. Add four states: nothing there yet, loading, error, no access.\nHand in: sorted cards, sitemap, flow and wireframes in one PDF or board link.\nGo further: Let one person do your five search tasks with the text menu and note where they hesitate.",
             "rubric": [
               {
                 "criterion": "IA and taxonomy clarity",
@@ -208,12 +208,12 @@
             "Severity scoring and prioritized fix plans"
           ],
           "learningInsights": {
-            "whyLearn": "Class 03: Usability Testing & Qualitative Validation establishes why Moderated usability test facilitation and Think-aloud protocol and non-leading prompts matter in real professional work.",
+            "whyLearn": "You know your own design too well to see where it is confusing. The difficult skill is to stay quiet while somebody searches for a button, because that silence is where you learn something.",
             "practicalConnection": "Observing five target users struggle through real tasks exposes navigation and copy blind spots faster than internal debate.",
             "applications": [
-              "Moderated usability test facilitation in production or applied projects",
-              "Think-aloud protocol and non-leading prompts in production or applied projects",
-              "Writing realistic scenario task scripts in production or applied projects"
+              "Watch three people try to pay a bill in your prototype",
+              "Review a public service website against ten known design rules",
+              "Decide which of twelve problems must be fixed before the release"
             ],
             "outcome": "Plan and run a usability test with realistic tasks and rank the problems you observe."
           },
@@ -226,14 +226,14 @@
           "orderIndex": 2,
           "itemType": "assignment",
           "title": "Homework 03: Usability Test Script & Heuristic Audit",
-          "targetDurationMinutes": 30,
+          "targetDurationMinutes": 90,
           "topicBullets": [],
           "learningInsights": null,
-          "instructionMarkdown": "Write a five-task usability test protocol, conduct a heuristic evaluation on an interactive flow, and rank findings with severity scores and fixes.",
+          "instructionMarkdown": "Prepare a usability test and check a real product yourself. Choose a public website or app with a flow you can follow without paying or typing private data, for example finding a train time or finding out how to return an order in a shop.\n1. Write the protocol: goal of the test, who should take part, a short welcome text and the sentence that asks people to think aloud.\n2. Write five tasks as situations that do not use the words on the buttons. Not \"click on Returns\" but \"the shirt is too small, find out what you can do\". Add for each when it counts as done and how long it may take.\n3. Walk through the flow with the ten heuristics and note at least ten findings: place, broken heuristic, what happens, screenshot.\n4. Rate each finding from 0 to 4 by how often it happens, how hard it hits and whether it stays.\n5. Turn it into a plan: worst problems first, with a repair and its effort (small, medium, large).\nHand in: protocol with tasks, and the table of findings with plan.\nGo further: Run the test with one person and compare: what did you miss, what did only you see?",
           "pluginData": null,
           "assignment": {
             "type": "optional_assignment",
-            "prompt": "Write a five-task usability test protocol, conduct a heuristic evaluation on an interactive flow, and rank findings with severity scores and fixes.",
+            "prompt": "Prepare a usability test and check a real product yourself. Choose a public website or app with a flow you can follow without paying or typing private data, for example finding a train time or finding out how to return an order in a shop.\n1. Write the protocol: goal of the test, who should take part, a short welcome text and the sentence that asks people to think aloud.\n2. Write five tasks as situations that do not use the words on the buttons. Not \"click on Returns\" but \"the shirt is too small, find out what you can do\". Add for each when it counts as done and how long it may take.\n3. Walk through the flow with the ten heuristics and note at least ten findings: place, broken heuristic, what happens, screenshot.\n4. Rate each finding from 0 to 4 by how often it happens, how hard it hits and whether it stays.\n5. Turn it into a plan: worst problems first, with a repair and its effort (small, medium, large).\nHand in: protocol with tasks, and the table of findings with plan.\nGo further: Run the test with one person and compare: what did you miss, what did only you see?",
             "rubric": [
               {
                 "criterion": "Unbiased task script",
@@ -265,12 +265,12 @@
             "Product analytics event instrumentation schemas"
           ],
           "learningInsights": {
-            "whyLearn": "Class 04: Core Product Metrics, Funnels & Activation establishes why AARRR pirate metrics funnel structure and Defining core activation events and time-to-value matter in real professional work.",
+            "whyLearn": "Downloads can rise every month while almost nobody opens the app a second time. You learn to choose numbers that show whether people get something out of the product, and to plan the events that record them.",
             "practicalConnection": "Shared metric definitions align design improvements and PM roadmap bets around measurable activation and retention gains.",
             "applications": [
-              "AARRR pirate metrics funnel structure in production or applied projects",
-              "Defining core activation events and time-to-value in production or applied projects",
-              "Week-by-week retention cohort tables in production or applied projects"
+              "Find the step of a sign-up form where most people give up",
+              "Define what a new user must have done before you call them active",
+              "Read a retention table to see whether the last release kept people longer"
             ],
             "outcome": "Define activation, retention and funnel metrics and tell useful signals from vanity metrics."
           },
@@ -283,14 +283,14 @@
           "orderIndex": 4,
           "itemType": "assignment",
           "title": "Homework 04: Product Funnel & Event Instrumentation Spec",
-          "targetDurationMinutes": 30,
+          "targetDurationMinutes": 75,
           "topicBullets": [],
           "learningInsights": null,
-          "instructionMarkdown": "Define an AARRR funnel, activation event criteria, retention cohort metric, and typed event tracking spec for your core user journey.",
+          "instructionMarkdown": "A flat-share cost app has these numbers for one month: 2,000 installs, 1,200 sign-ups, 540 users who add a first expense, 310 who invite a flatmate and 240 who are still active in the next month. Use them, or the journey of your own product with numbers you mark as invented.\n1. Place the steps in the AARRR funnel and calculate every conversion rate. Where are most people lost in number, and where in percent? It is not the same step.\n2. Define activation in one sentence with action, amount and time limit, and say why this action shows that the app has helped.\n3. Define one retention metric: who counts, which action, which period, numerator and denominator.\n4. Write a tracking plan with eight events: name in one style (expense_added), trigger, properties with data type, and which metric needs it. Collect no private details.\n5. Name two numbers that would look good in a report but lead to no decision, and what you show instead.\nHand in: the funnel, the definitions and the event table.\nGo further: Write three checks that would show you that an event is sent twice or not at all.",
           "pluginData": null,
           "assignment": {
             "type": "optional_assignment",
-            "prompt": "Define an AARRR funnel, activation event criteria, retention cohort metric, and typed event tracking spec for your core user journey.",
+            "prompt": "A flat-share cost app has these numbers for one month: 2,000 installs, 1,200 sign-ups, 540 users who add a first expense, 310 who invite a flatmate and 240 who are still active in the next month. Use them, or the journey of your own product with numbers you mark as invented.\n1. Place the steps in the AARRR funnel and calculate every conversion rate. Where are most people lost in number, and where in percent? It is not the same step.\n2. Define activation in one sentence with action, amount and time limit, and say why this action shows that the app has helped.\n3. Define one retention metric: who counts, which action, which period, numerator and denominator.\n4. Write a tracking plan with eight events: name in one style (expense_added), trigger, properties with data type, and which metric needs it. Collect no private details.\n5. Name two numbers that would look good in a report but lead to no decision, and what you show instead.\nHand in: the funnel, the definitions and the event table.\nGo further: Write three checks that would show you that an event is sent twice or not at all.",
             "rubric": [
               {
                 "criterion": "Metric precision",
@@ -312,14 +312,14 @@
           "orderIndex": 5,
           "itemType": "project",
           "title": "Project 01: Discovery, Wireframes & Usability Audit Dossier",
-          "targetDurationMinutes": 90,
+          "targetDurationMinutes": 300,
           "topicBullets": [],
           "learningInsights": null,
-          "instructionMarkdown": "Compile your research synthesis, information architecture, edge-state wireframes, usability test findings, and activation metric baseline into a single product discovery dossier.",
+          "instructionMarkdown": "Collect everything you have learned about one product idea in a dossier that a new team member could read in 20 minutes. Improve your homework instead of only pasting it together. Without your own idea, continue with the cost app for shared flats.\n1. Problem page: who has the problem, how often, what they do today, and the job statement. Every statement points to a note from your interviews or reviews (P1, P2 and so on).\n2. Research summary: method, number of people or reviews, five themes with evidence, and what surprised you. Leave out names and private details.\n3. Structure: sitemap and main flow. Draw a table that links each part of the menu to the need it serves. Parts without a need are removed or explained.\n4. Wireframes of the main flow with the states empty, loading, error and no access, clickable or as numbered pictures.\n5. Usability check: let three people try the flow with your task script. If you cannot find three, do one session and a second full heuristic review on another day. Record who finished which task, how long it took and what was said.\n6. Findings with severity from 0 to 4, the three repairs you made, and pictures before and after.\n7. Metrics: activation, one retention metric and the funnel with a baseline. Say which numbers are measured and which are assumed, and which metric the repairs should move.\n8. One closing page: what you know, what you only believe, and the next test.\nHand in: a PDF or board link with a table of contents, plus the notes without names.\nGo further: Remove one third of the pages and check if the decision still becomes clear.",
           "pluginData": null,
           "assignment": {
             "type": "module_project",
-            "prompt": "Compile your research synthesis, information architecture, edge-state wireframes, usability test findings, and activation metric baseline into a single product discovery dossier.",
+            "prompt": "Collect everything you have learned about one product idea in a dossier that a new team member could read in 20 minutes. Improve your homework instead of only pasting it together. Without your own idea, continue with the cost app for shared flats.\n1. Problem page: who has the problem, how often, what they do today, and the job statement. Every statement points to a note from your interviews or reviews (P1, P2 and so on).\n2. Research summary: method, number of people or reviews, five themes with evidence, and what surprised you. Leave out names and private details.\n3. Structure: sitemap and main flow. Draw a table that links each part of the menu to the need it serves. Parts without a need are removed or explained.\n4. Wireframes of the main flow with the states empty, loading, error and no access, clickable or as numbered pictures.\n5. Usability check: let three people try the flow with your task script. If you cannot find three, do one session and a second full heuristic review on another day. Record who finished which task, how long it took and what was said.\n6. Findings with severity from 0 to 4, the three repairs you made, and pictures before and after.\n7. Metrics: activation, one retention metric and the funnel with a baseline. Say which numbers are measured and which are assumed, and which metric the repairs should move.\n8. One closing page: what you know, what you only believe, and the next test.\nHand in: a PDF or board link with a table of contents, plus the notes without names.\nGo further: Remove one third of the pages and check if the decision still becomes clear.",
             "rubric": [
               {
                 "criterion": "Research-to-IA traceability",
@@ -375,12 +375,12 @@
             "Decision trade-off logs for engineering alignment"
           ],
           "learningInsights": {
-            "whyLearn": "Class 05: PRDs, Product Specs & Outcome-Driven Roadmapping establishes why PRD structure: problem, evidence, goals, and metrics and Scoping explicit non-goals to stop feature creep matter in real professional work.",
+            "whyLearn": "Misunderstandings are cheap on paper and expensive in code. A short document that also says what you will not build saves you from hearing \"I thought that was included\" just before the release.",
             "practicalConnection": "Crisp PRDs align engineering and design on what success looks like and what is intentionally deferred.",
             "applications": [
-              "PRD structure: problem, evidence, goals, and metrics in production or applied projects",
-              "Scoping explicit non-goals to stop feature creep in production or applied projects",
-              "Writing testable acceptance criteria and edge rules in production or applied projects"
+              "Write on one page why a delivery app needs order tracking and how you will judge it",
+              "Turn \"the search should be fast\" into a rule that a tester can check",
+              "Show partners what comes now, next and later without promising dates"
             ],
             "outcome": "Write a PRD with the problem, goals, non-goals and acceptance criteria that can be tested."
           },
@@ -393,14 +393,14 @@
           "orderIndex": 2,
           "itemType": "assignment",
           "title": "Homework 05: One-Page PRD & Now-Next-Later Roadmap",
-          "targetDurationMinutes": 30,
+          "targetDurationMinutes": 75,
           "topicBullets": [],
           "learningInsights": null,
-          "instructionMarkdown": "Draft a complete PRD with quantified goals, explicit non-goals, testable acceptance criteria, and a Now-Next-Later outcome roadmap.",
+          "instructionMarkdown": "Write the page that lets a developer and a tester start tomorrow. Use the best idea from your discovery, or this one: users of a flat-share cost app forget to pay each other, and the app should remind them.\n1. Problem and evidence: three sentences, at least two facts from your research. Mark guesses as guesses.\n2. Goal with a number, such as \"the share of debts settled within seven days rises from 40 to 55 percent\", and the date on which you will look at it.\n3. Non-goals: three things you will not build now, each with a reason.\n4. Six acceptance criteria that can be answered with yes or no, written as Given, When, Then. Two of them cover special cases, such as a flatmate who has left or a person who has switched reminders off.\n5. Roadmap with Now, Next and Later: two outcomes each, no dates. Note one dependency on another team and one decision with the option you rejected.\nHand in: the PRD on one page and the roadmap.\nGo further: Read it as an angry tester and find two places where two people could understand different things.",
           "pluginData": null,
           "assignment": {
             "type": "optional_assignment",
-            "prompt": "Draft a complete PRD with quantified goals, explicit non-goals, testable acceptance criteria, and a Now-Next-Later outcome roadmap.",
+            "prompt": "Write the page that lets a developer and a tester start tomorrow. Use the best idea from your discovery, or this one: users of a flat-share cost app forget to pay each other, and the app should remind them.\n1. Problem and evidence: three sentences, at least two facts from your research. Mark guesses as guesses.\n2. Goal with a number, such as \"the share of debts settled within seven days rises from 40 to 55 percent\", and the date on which you will look at it.\n3. Non-goals: three things you will not build now, each with a reason.\n4. Six acceptance criteria that can be answered with yes or no, written as Given, When, Then. Two of them cover special cases, such as a flatmate who has left or a person who has switched reminders off.\n5. Roadmap with Now, Next and Later: two outcomes each, no dates. Note one dependency on another team and one decision with the option you rejected.\nHand in: the PRD on one page and the roadmap.\nGo further: Read it as an angry tester and find two places where two people could understand different things.",
             "rubric": [
               {
                 "criterion": "Problem and goal clarity",
@@ -432,12 +432,12 @@
             "Handling stakeholder requests with transparent trade-offs"
           ],
           "learningInsights": {
-            "whyLearn": "Class 06: Prioritization Frameworks — RICE, Kano & Opportunity Sizing establishes why RICE scoring: reach, impact, confidence, and effort and Calibrating confidence multipliers with evidence matter in real professional work.",
+            "whyLearn": "There are always more ideas than people to build them. A score does not decide for you, but it shows which guess the ranking depends on, and that is a better discussion than who likes which idea.",
             "practicalConnection": "Quantified prioritization replaces loudest-voice roadmap decisions with repeatable reach, impact, and confidence math.",
             "applications": [
-              "RICE scoring: reach, impact, confidence, and effort in production or applied projects",
-              "Calibrating confidence multipliers with evidence in production or applied projects",
-              "Kano model: must-haves, performance, and delighters in production or applied projects"
+              "Rank eight feature ideas for a small team that can build two",
+              "Lower the score of an idea that is backed by opinions only",
+              "Explain to the sales team why their request has to wait"
             ],
             "outcome": "Rank product ideas with RICE and Kano and back each confidence score with evidence."
           },
@@ -450,14 +450,14 @@
           "orderIndex": 4,
           "itemType": "assignment",
           "title": "Homework 06: RICE Backlog Scoring & Opportunity Sizing Sheet",
-          "targetDurationMinutes": 30,
+          "targetDurationMinutes": 60,
           "topicBullets": [],
           "learningInsights": null,
-          "instructionMarkdown": "Evaluate six candidate initiatives using RICE, classify each under the Kano model, estimate opportunity size, and justify your top two picks.",
+          "instructionMarkdown": "Your small team can build two of six ideas next. Reach is users per quarter, effort is person-months.\nReminder before payment day: reach 3,000, impact 1, confidence 80 percent, effort 1\nPhoto of the receipt: 1,800, 1, 50 percent, 3\nMonthly summary as PDF: 1,200, 0.5, 80 percent, 1\nSettle by mobile wallet: 2,500, 2, 50 percent, 5\nDark mode: 4,000, 0.25, 100 percent, 1\nTry it without sign-up: 2,000, 2, 80 percent, 2\n1. Calculate the scores in a sheet with formulas. The reminder should get 2,400.\n2. Sort each idea by Kano (must-have, performance, delighter, indifferent) and write the pair of questions you would ask to check it.\n3. Size the two best ideas: how many more active users per quarter, with your assumptions visible.\n4. Raise and lower one confidence value. Does the order change?\n5. Write to the sales team, which wants the wallet first, why it has to wait and what would change your mind.\nHand in: the sheet and the message of at most 120 words.\nGo further: Add the cost of waiting one quarter to two ideas and compare the new order.",
           "pluginData": null,
           "assignment": {
             "type": "optional_assignment",
-            "prompt": "Evaluate six candidate initiatives using RICE, classify each under the Kano model, estimate opportunity size, and justify your top two picks.",
+            "prompt": "Your small team can build two of six ideas next. Reach is users per quarter, effort is person-months.\nReminder before payment day: reach 3,000, impact 1, confidence 80 percent, effort 1\nPhoto of the receipt: 1,800, 1, 50 percent, 3\nMonthly summary as PDF: 1,200, 0.5, 80 percent, 1\nSettle by mobile wallet: 2,500, 2, 50 percent, 5\nDark mode: 4,000, 0.25, 100 percent, 1\nTry it without sign-up: 2,000, 2, 80 percent, 2\n1. Calculate the scores in a sheet with formulas. The reminder should get 2,400.\n2. Sort each idea by Kano (must-have, performance, delighter, indifferent) and write the pair of questions you would ask to check it.\n3. Size the two best ideas: how many more active users per quarter, with your assumptions visible.\n4. Raise and lower one confidence value. Does the order change?\n5. Write to the sales team, which wants the wallet first, why it has to wait and what would change your mind.\nHand in: the sheet and the message of at most 120 words.\nGo further: Add the cost of waiting one quarter to two ideas and compare the new order.",
             "rubric": [
               {
                 "criterion": "RICE math accuracy",
@@ -513,12 +513,12 @@
             "Interpreting novelty effects and rollout criteria"
           ],
           "learningInsights": {
-            "whyLearn": "Class 07: North Star Metrics & A/B Testing Experimentation establishes why North Star metrics and input driver trees and Selecting safety guardrail metrics before launch matter in real professional work.",
+            "whyLearn": "If you look at a test every morning and stop when it looks good, chance will fool you sooner or later. Fixing the sample size and the rules first is dull work, but only then does the result mean something.",
             "practicalConnection": "Disciplined experimentation prevents shipping false positives driven by peeking, novelty spikes, or broken assignment splits.",
             "applications": [
-              "North Star metrics and input driver trees in production or applied projects",
-              "Selecting safety guardrail metrics before launch in production or applied projects",
-              "Hypothesis framing and minimum detectable effect in production or applied projects"
+              "Work out how many visitors a test of a new pay button needs",
+              "Stop trusting a test because its two equal groups are clearly not equal in size",
+              "Watch refunds and complaints while you test a higher delivery fee"
             ],
             "outcome": "Plan an A/B test with a hypothesis, sample size and guardrail metrics, and read it without peeking."
           },
@@ -531,14 +531,14 @@
           "orderIndex": 2,
           "itemType": "assignment",
           "title": "Homework 07: Experiment Design & Guardrail Spec",
-          "targetDurationMinutes": 30,
+          "targetDurationMinutes": 75,
           "topicBullets": [],
           "learningInsights": null,
-          "instructionMarkdown": "Write an A/B test specification with North Star metric, two guardrail metrics, power assumptions, SRM checks, and ship/revert thresholds.",
+          "instructionMarkdown": "Plan a test on paper so well that nobody can argue about the result later. In a flat-share cost app 45 percent of new users add a first expense, and 1,200 people sign up per month. You want to test a sign-up without e-mail confirmation.\n1. Write the hypothesis: change, group, expected effect, reason. Name the North Star metric it should help in the end.\n2. Use the sample size calculator (5 percent significance, 80 percent power). For a rise of 3 points you need about 4,300 users per group. How long would that take? Try 8 points and decide what you do.\n3. Choose two guardrails with a limit each, such as fake accounts or support requests.\n4. Plan the check of the split: a 50/50 test ends with 660 and 540 users. Calculate chi-square (12) and explain why you must not trust this result.\n5. Write down before the start: end date, no early stop, and the rules for ship, repeat and go back.\nHand in: the test plan on one or two pages with your calculation.\nGo further: The effect is large in the first days and then fades. Write two explanations and how you would tell them apart.",
           "pluginData": null,
           "assignment": {
             "type": "optional_assignment",
-            "prompt": "Write an A/B test specification with North Star metric, two guardrail metrics, power assumptions, SRM checks, and ship/revert thresholds.",
+            "prompt": "Plan a test on paper so well that nobody can argue about the result later. In a flat-share cost app 45 percent of new users add a first expense, and 1,200 people sign up per month. You want to test a sign-up without e-mail confirmation.\n1. Write the hypothesis: change, group, expected effect, reason. Name the North Star metric it should help in the end.\n2. Use the sample size calculator (5 percent significance, 80 percent power). For a rise of 3 points you need about 4,300 users per group. How long would that take? Try 8 points and decide what you do.\n3. Choose two guardrails with a limit each, such as fake accounts or support requests.\n4. Plan the check of the split: a 50/50 test ends with 660 and 540 users. Calculate chi-square (12) and explain why you must not trust this result.\n5. Write down before the start: end date, no early stop, and the rules for ship, repeat and go back.\nHand in: the test plan on one or two pages with your calculation.\nGo further: The effect is large in the first days and then fades. Write two explanations and how you would tell them apart.",
             "rubric": [
               {
                 "criterion": "Hypothesis rigor",
@@ -570,12 +570,12 @@
             "Structured PM product-sense and metric-debugging cases"
           ],
           "learningInsights": {
-            "whyLearn": "Class 08: Go-To-Market (GTM) Launch, Stakeholder Alignment & PM Cases establishes why GTM positioning, ICP, and value messaging and Phased rollout plans (5%, 25%, 100%) and rollback matter in real professional work.",
+            "whyLearn": "A release that surprises the support team becomes a bad day for customers. Opening it to a few people first, with a clear point at which you go back, turns a large risk into a small one.",
             "practicalConnection": "A feature only creates business impact when positioning, sales/support enablement, and phased rollout risk controls land together.",
             "applications": [
-              "GTM positioning, ICP, and value messaging in production or applied projects",
-              "Phased rollout plans (5%, 25%, 100%) and rollback in production or applied projects",
-              "Cross-functional readiness: sales, support, docs, legal in production or applied projects"
+              "Release a new checkout to five percent of users and decide what would stop it",
+              "Describe in one sentence for whom your app is and what it replaces",
+              "Collect with the team what could go wrong before the launch, not after it"
             ],
             "outcome": "Plan a phased launch with positioning, team readiness, risks and a rollback point."
           },
@@ -588,14 +588,14 @@
           "orderIndex": 4,
           "itemType": "assignment",
           "title": "Homework 08: GTM Launch Brief & Pre-Mortem Risk Matrix",
-          "targetDurationMinutes": 30,
+          "targetDurationMinutes": 75,
           "topicBullets": [],
           "learningInsights": null,
-          "instructionMarkdown": "Prepare a GTM launch brief covering target ICP messaging, phased rollout schedule, support enablement checklist, and a five-item pre-mortem risk plan.",
+          "instructionMarkdown": "The feature is finished. Now plan how it reaches people without a bad surprise. Use the feature from your PRD, for example payment reminders in a flat-share cost app.\n1. Positioning in four lines: for whom, which problem, what they use today, why yours is better for them. Then write the message for the app store in at most 30 words.\n2. Rollout in three steps, 5, 25 and 100 percent of users. For each step: how long you wait, which two numbers you watch and at which value you go back.\n3. Readiness list for product, design, engineering, support and legal with owner and done sign. Write the three questions support will get most, with answers.\n4. Pre-mortem: imagine the launch has failed after a month. Write ten reasons, keep the five worst, and give each likelihood, damage, an early sign and a countermeasure.\n5. Write five sentences to your director: what starts when, what you need, what the largest risk is.\nHand in: the brief on two pages and the risk table.\nGo further: On the second morning sign-ups fall by 20 percent. List the first five things you check, in order.",
           "pluginData": null,
           "assignment": {
             "type": "optional_assignment",
-            "prompt": "Prepare a GTM launch brief covering target ICP messaging, phased rollout schedule, support enablement checklist, and a five-item pre-mortem risk plan.",
+            "prompt": "The feature is finished. Now plan how it reaches people without a bad surprise. Use the feature from your PRD, for example payment reminders in a flat-share cost app.\n1. Positioning in four lines: for whom, which problem, what they use today, why yours is better for them. Then write the message for the app store in at most 30 words.\n2. Rollout in three steps, 5, 25 and 100 percent of users. For each step: how long you wait, which two numbers you watch and at which value you go back.\n3. Readiness list for product, design, engineering, support and legal with owner and done sign. Write the three questions support will get most, with answers.\n4. Pre-mortem: imagine the launch has failed after a month. Write ten reasons, keep the five worst, and give each likelihood, damage, an early sign and a countermeasure.\n5. Write five sentences to your director: what starts when, what you need, what the largest risk is.\nHand in: the brief on two pages and the risk table.\nGo further: On the second morning sign-ups fall by 20 percent. List the first five things you check, in order.",
             "rubric": [
               {
                 "criterion": "Positioning clarity",
@@ -617,14 +617,14 @@
           "orderIndex": 5,
           "itemType": "project",
           "title": "Project 02: Full PRD, RICE Roadmap & GTM Launch Plan",
-          "targetDurationMinutes": 90,
+          "targetDurationMinutes": 300,
           "topicBullets": [],
           "learningInsights": null,
-          "instructionMarkdown": "Deliver an executive-ready PM launch package combining PRD, RICE backlog scoring, A/B experimentation plan, and cross-functional GTM playbook.",
+          "instructionMarkdown": "Deliver the complete plan for one feature, from the reason to build it up to the morning of the launch. Use your own product or the cost app for shared flats. All parts must tell the same story: same users, same goal, same numbers.\n1. Summary on one page for a director: problem, plan, expected result, what you need, largest risk.\n2. PRD: evidence, goal with a number, non-goals, user stories, at least ten acceptance criteria with special cases, open questions and a log of three decisions with the rejected options.\n3. Backlog: at least eight ideas with RICE scores in a sheet, a source for every reach value and evidence for every confidence value. Add the Kano group and size the two best ideas in users or taka.\n4. Roadmap with Now, Next and Later that follows from the scores. Explain every place where you do not follow them.\n5. Experiment plan: hypothesis, main metric, two guardrails, sample size with its assumptions, length, check of the split, and rules for ship and go back.\n6. Launch plan: positioning, target group, rollout in steps with limits, readiness list for five teams, help text for support and the message to users.\n7. Pre-mortem with at least eight risks, each with owner and early sign.\n8. Read everything once more only for contradictions and list the ones you repaired.\nHand in: one document or PDF of at most 15 pages and the link to the sheet.\nGo further: Cut the budget to half. Mark what you drop and what that does to the goal.",
           "pluginData": null,
           "assignment": {
             "type": "module_project",
-            "prompt": "Deliver an executive-ready PM launch package combining PRD, RICE backlog scoring, A/B experimentation plan, and cross-functional GTM playbook.",
+            "prompt": "Deliver the complete plan for one feature, from the reason to build it up to the morning of the launch. Use your own product or the cost app for shared flats. All parts must tell the same story: same users, same goal, same numbers.\n1. Summary on one page for a director: problem, plan, expected result, what you need, largest risk.\n2. PRD: evidence, goal with a number, non-goals, user stories, at least ten acceptance criteria with special cases, open questions and a log of three decisions with the rejected options.\n3. Backlog: at least eight ideas with RICE scores in a sheet, a source for every reach value and evidence for every confidence value. Add the Kano group and size the two best ideas in users or taka.\n4. Roadmap with Now, Next and Later that follows from the scores. Explain every place where you do not follow them.\n5. Experiment plan: hypothesis, main metric, two guardrails, sample size with its assumptions, length, check of the split, and rules for ship and go back.\n6. Launch plan: positioning, target group, rollout in steps with limits, readiness list for five teams, help text for support and the message to users.\n7. Pre-mortem with at least eight risks, each with owner and early sign.\n8. Read everything once more only for contradictions and list the ones you repaired.\nHand in: one document or PDF of at most 15 pages and the link to the sheet.\nGo further: Cut the budget to half. Mark what you drop and what that does to the goal.",
             "rubric": [
               {
                 "criterion": "Strategic coherence",
@@ -692,12 +692,12 @@
             "Color balance and restraint for UI clarity"
           ],
           "learningInsights": {
-            "whyLearn": "Class 09: Visual Hierarchy, Typography, Grids & Layout Systems establishes why Visual weight: scale, contrast, spacing, and alignment and Modular typography scales and line-height rhythm matter in real professional work.",
+            "whyLearn": "If everything on a screen is bold, nothing is. With a few text sizes and fixed spacing you decide what people see first, and you stop arguing about single pixels.",
             "practicalConnection": "Deliberate hierarchy and spatial rhythm make dense product screens scannable at a glance without visual noise.",
             "applications": [
-              "Visual weight: scale, contrast, spacing, and alignment in production or applied projects",
-              "Modular typography scales and line-height rhythm in production or applied projects",
-              "8pt spatial grid and consistent spacing cadence in production or applied projects"
+              "Make the amount due the first thing people see on an invoice page",
+              "Rebuild a crowded settings page with four text sizes and one spacing scale",
+              "Move a product list from desktop to phone without shrinking everything"
             ],
             "outcome": "Lay out a screen with a type scale, an 8-point grid and a clear order of attention."
           },
@@ -710,14 +710,14 @@
           "orderIndex": 2,
           "itemType": "assignment",
           "title": "Homework 09: Responsive Screen Redesign on 8pt Grid",
-          "targetDurationMinutes": 30,
+          "targetDurationMinutes": 90,
           "topicBullets": [],
           "learningInsights": null,
-          "instructionMarkdown": "Redesign a cluttered dashboard screen using an 8pt spatial grid, a modular type scale, and clear focal hierarchy across desktop and mobile widths.",
+          "instructionMarkdown": "Rescue a screen on which everything shouts. It is the monthly page of a flat-share cost app, and it contains: month switch, total 18,450 taka, your share 6,150, \"you owe 1,200\", eight expenses with date, person and amount, three charts, buttons for add, settle, invite and export, an advertisement and a tip of the day.\n1. Put all of it on one screen quickly, all in similar size. This is your \"before\".\n2. Decide what people must see first, second and third, and write it down. Remove or hide at least three elements and say why.\n3. Set the rules: a type scale with at most five sizes and matching line heights, spacing only in steps of 8 (4 inside small parts), one accent color.\n4. Redraw the screen for 1440 px and for 390 px width in Penpot or Figma. On the phone the order may change, the text may not shrink below 16 px for reading.\n5. Add notes with the distances and text sizes you used.\nHand in: before, desktop and mobile as images, and your rules on half a page.\nGo further: Blur the picture strongly. Is the first thing you still notice the one you wanted?",
           "pluginData": null,
           "assignment": {
             "type": "optional_assignment",
-            "prompt": "Redesign a cluttered dashboard screen using an 8pt spatial grid, a modular type scale, and clear focal hierarchy across desktop and mobile widths.",
+            "prompt": "Rescue a screen on which everything shouts. It is the monthly page of a flat-share cost app, and it contains: month switch, total 18,450 taka, your share 6,150, \"you owe 1,200\", eight expenses with date, person and amount, three charts, buttons for add, settle, invite and export, an advertisement and a tip of the day.\n1. Put all of it on one screen quickly, all in similar size. This is your \"before\".\n2. Decide what people must see first, second and third, and write it down. Remove or hide at least three elements and say why.\n3. Set the rules: a type scale with at most five sizes and matching line heights, spacing only in steps of 8 (4 inside small parts), one accent color.\n4. Redraw the screen for 1440 px and for 390 px width in Penpot or Figma. On the phone the order may change, the text may not shrink below 16 px for reading.\n5. Add notes with the distances and text sizes you used.\nHand in: before, desktop and mobile as images, and your rules on half a page.\nGo further: Blur the picture strongly. Is the first thing you still notice the one you wanted?",
             "rubric": [
               {
                 "criterion": "Typography and hierarchy",
@@ -749,12 +749,12 @@
             "Slot component architecture for flexible containers"
           ],
           "learningInsights": {
-            "whyLearn": "Class 10: Figma Auto-Layout, Constraints & Component Architecture establishes why Figma Auto-Layout padding, gap, and wrap rules and Hug contents vs fill container vs fixed sizing matter in real professional work.",
+            "whyLearn": "Moving twenty buttons by hand after one text change is how a design file eats your evening. Parts that stretch by themselves and share one source let you change a thing once and see it everywhere.",
             "practicalConnection": "Well-architected Auto-Layout components adapt cleanly to long translations and dynamic data without breaking.",
             "applications": [
-              "Figma Auto-Layout padding, gap, and wrap rules in production or applied projects",
-              "Hug contents vs fill container vs fixed sizing in production or applied projects",
-              "Responsive frame constraints and nested layouts in production or applied projects"
+              "Build a button that grows when \"Save\" becomes a longer word in Bangla",
+              "Create one card that works with and without a picture",
+              "Change the corner radius of every button in the file with one edit"
             ],
             "outcome": "Build a responsive Figma component with Auto Layout, variants and component properties."
           },
@@ -767,14 +767,14 @@
           "orderIndex": 4,
           "itemType": "assignment",
           "title": "Homework 10: Responsive Auto-Layout Component Library",
-          "targetDurationMinutes": 30,
+          "targetDurationMinutes": 120,
           "topicBullets": [],
           "learningInsights": null,
-          "instructionMarkdown": "Build a mini Figma component kit containing responsive cards, buttons, inputs, and a modal using Auto-Layout, variants, and boolean/slot properties.",
+          "instructionMarkdown": "Build a small kit whose parts do not break when the content changes. The free plan of Figma is enough; in Penpot use flex layout and components instead.\n1. Button with Auto Layout: hug contents, variants for primary and secondary, for two sizes and for normal, hover, focus and disabled.\n2. Input field: label, text, help line. Variants for empty, filled, error and disabled; a boolean property switches the help line on and off.\n3. Card: picture, title, text and button. The picture can be switched off, the text fills the width, and a slot or instance swap lets others put in their own content.\n4. Modal with title, content and two buttons that stays centered in the frame and has a maximum width.\n5. Test page: each part with a very short text, with a Bangla sentence of 60 letters and at 320, 768 and 1200 px. Repair what breaks and note it.\nHand in: the link to view the file and a screenshot of the test page.\nGo further: Change padding and corner radius of the button in one place and show that the card and the modal follow.",
           "pluginData": null,
           "assignment": {
             "type": "optional_assignment",
-            "prompt": "Build a mini Figma component kit containing responsive cards, buttons, inputs, and a modal using Auto-Layout, variants, and boolean/slot properties.",
+            "prompt": "Build a small kit whose parts do not break when the content changes. The free plan of Figma is enough; in Penpot use flex layout and components instead.\n1. Button with Auto Layout: hug contents, variants for primary and secondary, for two sizes and for normal, hover, focus and disabled.\n2. Input field: label, text, help line. Variants for empty, filled, error and disabled; a boolean property switches the help line on and off.\n3. Card: picture, title, text and button. The picture can be switched off, the text fills the width, and a slot or instance swap lets others put in their own content.\n4. Modal with title, content and two buttons that stays centered in the frame and has a maximum width.\n5. Test page: each part with a very short text, with a Bangla sentence of 60 letters and at 320, 768 and 1200 px. Repair what breaks and note it.\nHand in: the link to view the file and a screenshot of the test page.\nGo further: Change padding and corner radius of the button in one place and show that the card and the modal follow.",
             "rubric": [
               {
                 "criterion": "Auto-Layout resilience",
@@ -830,12 +830,12 @@
             "Preventing instance detachment across product squads"
           ],
           "learningInsights": {
-            "whyLearn": "Class 11: Design Tokens & Scalable Design Systems establishes why Primitive vs semantic vs component token tiers and Figma Variables for light, dark, and brand modes matter in real professional work.",
+            "whyLearn": "A color called \"blue 500\" says how it looks, a color called \"link text\" says what it is for. Only the second name still makes sense when the blue gets lighter in dark mode or turns green for another brand.",
             "practicalConnection": "Semantic design tokens enable dark mode, theming, and safe global UI updates across design and frontend codebases.",
             "applications": [
-              "Primitive vs semantic vs component token tiers in production or applied projects",
-              "Figma Variables for light, dark, and brand modes in production or applied projects",
-              "Color, spacing, radius, and elevation token scales in production or applied projects"
+              "Add a dark mode without repainting every screen",
+              "Give a second brand its own colors while the components stay the same",
+              "Agree on names that designers and developers both use"
             ],
             "outcome": "Set up primitive, semantic and component tokens that support light, dark and brand themes."
           },
@@ -848,14 +848,14 @@
           "orderIndex": 2,
           "itemType": "assignment",
           "title": "Homework 11: Multi-Mode Design Token & Variable System",
-          "targetDurationMinutes": 30,
+          "targetDurationMinutes": 120,
           "topicBullets": [],
           "learningInsights": null,
-          "instructionMarkdown": "Create a three-tier token architecture (primitive, semantic, component) in Figma Variables supporting light and dark modes with component usage docs.",
+          "instructionMarkdown": "Give your component kit names instead of fixed colors, so that a dark mode needs no second drawing. Modes for variables need a paid or Education plan in Figma (free for students). Penpot has tokens with sets and themes for free.\n1. Primitive tokens: two color rows with five steps each, a spacing row (4, 8, 16, 24, 32) and three corner radii.\n2. Semantic tokens such as text.default, text.link, surface.page, surface.card and border.focus. Each points to a primitive, never to a color code.\n3. Component tokens for the button only: background, text, border, spacing.\n4. Light and dark values. Careful: link blue #2563EB has a contrast of 5.17 to 1 on white but only 3.43 to 1 on #111827, so dark mode needs a lighter blue. Check all text pairs for at least 4.5 to 1.\n5. Connect button, input and card to the tokens, switch the mode and write one page of rules: when to use which token, and two wrong examples.\nHand in: the file link, both modes side by side and the page of rules.\nGo further: Add a second brand by changing only the primitives or one theme.",
           "pluginData": null,
           "assignment": {
             "type": "optional_assignment",
-            "prompt": "Create a three-tier token architecture (primitive, semantic, component) in Figma Variables supporting light and dark modes with component usage docs.",
+            "prompt": "Give your component kit names instead of fixed colors, so that a dark mode needs no second drawing. Modes for variables need a paid or Education plan in Figma (free for students). Penpot has tokens with sets and themes for free.\n1. Primitive tokens: two color rows with five steps each, a spacing row (4, 8, 16, 24, 32) and three corner radii.\n2. Semantic tokens such as text.default, text.link, surface.page, surface.card and border.focus. Each points to a primitive, never to a color code.\n3. Component tokens for the button only: background, text, border, spacing.\n4. Light and dark values. Careful: link blue #2563EB has a contrast of 5.17 to 1 on white but only 3.43 to 1 on #111827, so dark mode needs a lighter blue. Check all text pairs for at least 4.5 to 1.\n5. Connect button, input and card to the tokens, switch the mode and write one page of rules: when to use which token, and two wrong examples.\nHand in: the file link, both modes side by side and the page of rules.\nGo further: Add a second brand by changing only the primitives or one theme.",
             "rubric": [
               {
                 "criterion": "Token layering discipline",
@@ -887,12 +887,12 @@
             "Developer handoff walkthroughs and QA sign-off"
           ],
           "learningInsights": {
-            "whyLearn": "Class 12: Interactive Prototyping, Accessibility (WCAG) & Dev Handoff establishes why Interactive flow linking and Smart Animate states and WCAG 2.2 AA contrast ratios (4.5:1 text, 3:1 UI) matter in real professional work.",
+            "whyLearn": "Some people use your product without a mouse, without perfect sight, or with the sun on the screen. Problems for them are easy to repair in a prototype and slow to repair in finished code.",
             "practicalConnection": "Accessible contrast, focus states, and explicit redlines eliminate guesswork and rework during engineering implementation.",
             "applications": [
-              "Interactive flow linking and Smart Animate states in production or applied projects",
-              "WCAG 2.2 AA contrast ratios (4.5:1 text, 3:1 UI) in production or applied projects",
-              "Keyboard tab order and visible focus indicators in production or applied projects"
+              "Check gray text on white with a contrast tool before anyone builds it",
+              "Go through a sign-up form using only the Tab and Enter keys",
+              "Note for the developer what happens when a name is too long for its field"
             ],
             "outcome": "Hand off an interactive prototype that meets WCAG 2.2 AA contrast, focus and keyboard rules."
           },
@@ -905,14 +905,14 @@
           "orderIndex": 4,
           "itemType": "assignment",
           "title": "Homework 12: Accessible Prototype & Redline Handoff Spec",
-          "targetDurationMinutes": 30,
+          "targetDurationMinutes": 120,
           "topicBullets": [],
           "learningInsights": null,
-          "instructionMarkdown": "Deliver a clickable Figma prototype for a core multi-step flow annotated with WCAG contrast checks, keyboard focus order, ARIA labels, and edge-state redlines.",
+          "instructionMarkdown": "Make a flow clickable and describe it so well that a developer needs no call. Take a flow with at least four steps, such as adding an expense: amount, people, check, done.\n1. Connect the screens in Figma or Penpot, with a way back, an error state and a success message. Animate at most one change, and only if it explains something.\n2. Check the contrast of all texts (4.5 to 1), large texts and input borders (3 to 1) and list the values. Light gray #9CA3AF on white only reaches 2.54.\n3. Number the keyboard order on every screen. Draw the visible focus for one button and one field, and say where the focus goes after an error.\n4. Write names for screen readers: every icon button, every field with its error text, and the message that is read aloud after saving.\n5. Add notes for the developer as plain text next to the screens: distances, widths, loading, very long names, empty lists. Dev Mode is not needed.\nHand in: the prototype link and the pages with notes.\nGo further: Go through a real form with the keyboard only and list three things you will avoid.",
           "pluginData": null,
           "assignment": {
             "type": "optional_assignment",
-            "prompt": "Deliver a clickable Figma prototype for a core multi-step flow annotated with WCAG contrast checks, keyboard focus order, ARIA labels, and edge-state redlines.",
+            "prompt": "Make a flow clickable and describe it so well that a developer needs no call. Take a flow with at least four steps, such as adding an expense: amount, people, check, done.\n1. Connect the screens in Figma or Penpot, with a way back, an error state and a success message. Animate at most one change, and only if it explains something.\n2. Check the contrast of all texts (4.5 to 1), large texts and input borders (3 to 1) and list the values. Light gray #9CA3AF on white only reaches 2.54.\n3. Number the keyboard order on every screen. Draw the visible focus for one button and one field, and say where the focus goes after an error.\n4. Write names for screen readers: every icon button, every field with its error text, and the message that is read aloud after saving.\n5. Add notes for the developer as plain text next to the screens: distances, widths, loading, very long names, empty lists. Dev Mode is not needed.\nHand in: the prototype link and the pages with notes.\nGo further: Go through a real form with the keyboard only and list three things you will avoid.",
             "rubric": [
               {
                 "criterion": "Prototype completeness",
@@ -934,14 +934,14 @@
           "orderIndex": 5,
           "itemType": "project",
           "title": "Project 03: Tokenized Figma Design System & Accessible Prototype",
-          "targetDurationMinutes": 90,
+          "targetDurationMinutes": 360,
           "topicBullets": [],
           "learningInsights": null,
-          "instructionMarkdown": "Assemble your tokenized UI kit, semantic variables, interactive multi-state prototype, and annotated engineering handoff specs into a cohesive design system deliverable.",
+          "instructionMarkdown": "Deliver a small design system that another designer can use and a developer can build. Use Penpot (free) or Figma; for modes in Figma you need a paid plan or the Education plan, which is free for students. Continue with your kit and your flow from the homework.\n1. Principles and names: half a page on how layers, components and tokens are named, with examples.\n2. Tokens in three layers (primitive, semantic, component) for color, text, spacing, radius and shadow, with light and dark values. Export them or show them as a table.\n3. At least eight components with states and sizes: button, input, select, checkbox, card, modal, message and navigation. All colors and spacings come from tokens.\n4. One documentation page per component: purpose, properties, do and do not, and behavior with long text.\n5. A prototype of a flow with at least five screens, built only from your components, on phone and desktop, in light and dark. Include loading, empty and error states.\n6. Accessibility report: contrast table for both modes, focus order, visible focus, names for screen readers, touch areas of at least 24 by 24 px. List what you repaired.\n7. Handoff: measurements, breakpoints, special cases, and a checklist with which a tester can accept or reject each screen.\n8. Rules for growth: who may add a component, how versions are numbered, and how you prevent copies that lose their link to the library.\nHand in: links to library and prototype, the documentation and the accessibility report as PDF.\nGo further: Rebuild one component in HTML and CSS with your token names as CSS variables.",
           "pluginData": null,
           "assignment": {
             "type": "module_project",
-            "prompt": "Assemble your tokenized UI kit, semantic variables, interactive multi-state prototype, and annotated engineering handoff specs into a cohesive design system deliverable.",
+            "prompt": "Deliver a small design system that another designer can use and a developer can build. Use Penpot (free) or Figma; for modes in Figma you need a paid plan or the Education plan, which is free for students. Continue with your kit and your flow from the homework.\n1. Principles and names: half a page on how layers, components and tokens are named, with examples.\n2. Tokens in three layers (primitive, semantic, component) for color, text, spacing, radius and shadow, with light and dark values. Export them or show them as a table.\n3. At least eight components with states and sizes: button, input, select, checkbox, card, modal, message and navigation. All colors and spacings come from tokens.\n4. One documentation page per component: purpose, properties, do and do not, and behavior with long text.\n5. A prototype of a flow with at least five screens, built only from your components, on phone and desktop, in light and dark. Include loading, empty and error states.\n6. Accessibility report: contrast table for both modes, focus order, visible focus, names for screen readers, touch areas of at least 24 by 24 px. List what you repaired.\n7. Handoff: measurements, breakpoints, special cases, and a checklist with which a tester can accept or reject each screen.\n8. Rules for growth: who may add a component, how versions are numbered, and how you prevent copies that lose their link to the library.\nHand in: links to library and prototype, the documentation and the accessibility report as PDF.\nGo further: Rebuild one component in HTML and CSS with your token names as CSS variables.",
             "rubric": [
               {
                 "criterion": "System scalability and tokens",
@@ -997,12 +997,12 @@
             "Defending cross-functional constraints in interviews"
           ],
           "learningInsights": {
-            "whyLearn": "Class 13: Cross-Functional Product Delivery, Critique & Launch Reviews establishes why Launch readiness checklists across PM, Design, Eng and Pre-agreed feature flag rollback thresholds matter in real professional work.",
+            "whyLearn": "At midnight, with a broken release, nobody decides well. Agree with your team before the launch at which number a feature is switched off, and the hard call has already been made in daylight.",
             "practicalConnection": "Top product practitioners connect discovery evidence, system constraints, and post-launch outcomes into clear decision stories.",
             "applications": [
-              "Launch readiness checklists across PM, Design, Eng in production or applied projects",
-              "Pre-agreed feature flag rollback thresholds in production or applied projects",
-              "Post-launch telemetry triage and iteration backlogs in production or applied projects"
+              "Go through a readiness list with design, engineering and support before a release",
+              "Switch a feature off when errors pass the limit you agreed on",
+              "Write a case study that shows what you decided, why, and what happened"
             ],
             "outcome": "Run a launch review with rollback limits and turn the results into a portfolio case study."
           },
@@ -1015,14 +1015,14 @@
           "orderIndex": 2,
           "itemType": "assignment",
           "title": "Homework 13: Quantified Case Study & Launch Readiness Checklist",
-          "targetDurationMinutes": 30,
+          "targetDurationMinutes": 90,
           "topicBullets": [],
           "learningInsights": null,
-          "instructionMarkdown": "Draft a structured portfolio case study outlining problem framing, constraints, rejected alternatives, validation data, and a launch readiness/rollback checklist.",
+          "instructionMarkdown": "Tell the story of one project so that a stranger understands your decisions, and add the list that would make its launch safe. Take your best project from this course.\n1. Write the case study in at most 700 words: situation, problem with evidence, your role, limits (time, technology, money), three options, your choice and why the other two lost.\n2. Show the check: what you tested with whom, what you changed, with one picture before and one after.\n3. Put numbers in honestly. Separate measured (\"2 of 3 people found the button, before 0 of 3\"), estimated and still unknown.\n4. Launch readiness: 15 points for product, design, engineering and support, each answered with yes, no or open, and with an owner.\n5. Rollback plan: three numbers with a limit, who watches them, who may switch the feature off, and what users are told.\nHand in: the case study as a page or PDF, the checklist and the rollback plan.\nGo further: Cut the story to 60 seconds of speech and record it. Which sentence did you miss least?",
           "pluginData": null,
           "assignment": {
             "type": "optional_assignment",
-            "prompt": "Draft a structured portfolio case study outlining problem framing, constraints, rejected alternatives, validation data, and a launch readiness/rollback checklist.",
+            "prompt": "Tell the story of one project so that a stranger understands your decisions, and add the list that would make its launch safe. Take your best project from this course.\n1. Write the case study in at most 700 words: situation, problem with evidence, your role, limits (time, technology, money), three options, your choice and why the other two lost.\n2. Show the check: what you tested with whom, what you changed, with one picture before and one after.\n3. Put numbers in honestly. Separate measured (\"2 of 3 people found the button, before 0 of 3\"), estimated and still unknown.\n4. Launch readiness: 15 points for product, design, engineering and support, each answered with yes, no or open, and with an owner.\n5. Rollback plan: three numbers with a limit, who watches them, who may switch the feature off, and what users are told.\nHand in: the case study as a page or PDF, the checklist and the rollback plan.\nGo further: Cut the story to 60 seconds of speech and record it. Which sentence did you miss least?",
             "rubric": [
               {
                 "criterion": "Narrative and trade-off depth",
@@ -1056,14 +1056,14 @@
           "orderIndex": 4,
           "itemType": "capstone",
           "title": "Final Capstone: End-to-End Product Launch Package",
-          "targetDurationMinutes": 120,
+          "targetDurationMinutes": 600,
           "topicBullets": [],
           "learningInsights": null,
-          "instructionMarkdown": "Submit an end-to-end product launch capstone linking shared discovery research, usability validation, and your specialization deliverable (PRD/GTM launch plan or tokenized Figma design system & accessible prototype) with live links.",
+          "instructionMarkdown": "Bring one product from the first question to a launch that could really happen, and present it as your final work. Choose one track for the deep part: product management or product design. You may build on your projects, but the result must read as one piece.\n1. Problem: research with at least five people or 40 public reviews, without names. Show method, themes with evidence, the job statement and an opportunity tree with the branch you chose.\n2. Solution: sitemap, main flow and wireframes with special states. Explain two ideas you dropped.\n3. Check: a usability test with at least three people, or one person plus two full heuristic reviews. Show tasks, success rate, severity and what you changed.\n4. If you chose product management: PRD with testable acceptance criteria, a scored backlog of at least eight ideas, a Now, Next, Later roadmap, an experiment plan with sample size and guardrails, and a launch plan with positioning and rollout steps.\n5. If you chose product design: a library with three token layers and light and dark mode, at least eight documented components, a prototype on phone and desktop, an accessibility report against WCAG 2.2 AA and notes for developers.\n6. Numbers: activation, one retention metric and the North Star metric, each with formula and baseline. Estimate the effect, show the assumptions and mark what is measured and what is assumed.\n7. Launch: readiness list for product, design, engineering and support, limits for going back, and a plan for the first two weeks after the start.\n8. Presentation of at most ten slides or a recording of up to ten minutes. The first slide holds the decision you ask for, the last one the three weakest points of your work and what you would do with one more month.\nHand in: one page with working links to research, prototype or PRD, launch plan and presentation. Test the links in a private browser window.\nGo further: Add a small part from the other track, such as an experiment plan for your prototype or a clickable screen for your PRD.",
           "pluginData": null,
           "assignment": {
             "type": "final_capstone",
-            "prompt": "Submit an end-to-end product launch capstone linking shared discovery research, usability validation, and your specialization deliverable (PRD/GTM launch plan or tokenized Figma design system & accessible prototype) with live links.",
+            "prompt": "Bring one product from the first question to a launch that could really happen, and present it as your final work. Choose one track for the deep part: product management or product design. You may build on your projects, but the result must read as one piece.\n1. Problem: research with at least five people or 40 public reviews, without names. Show method, themes with evidence, the job statement and an opportunity tree with the branch you chose.\n2. Solution: sitemap, main flow and wireframes with special states. Explain two ideas you dropped.\n3. Check: a usability test with at least three people, or one person plus two full heuristic reviews. Show tasks, success rate, severity and what you changed.\n4. If you chose product management: PRD with testable acceptance criteria, a scored backlog of at least eight ideas, a Now, Next, Later roadmap, an experiment plan with sample size and guardrails, and a launch plan with positioning and rollout steps.\n5. If you chose product design: a library with three token layers and light and dark mode, at least eight documented components, a prototype on phone and desktop, an accessibility report against WCAG 2.2 AA and notes for developers.\n6. Numbers: activation, one retention metric and the North Star metric, each with formula and baseline. Estimate the effect, show the assumptions and mark what is measured and what is assumed.\n7. Launch: readiness list for product, design, engineering and support, limits for going back, and a plan for the first two weeks after the start.\n8. Presentation of at most ten slides or a recording of up to ten minutes. The first slide holds the decision you ask for, the last one the three weakest points of your work and what you would do with one more month.\nHand in: one page with working links to research, prototype or PRD, launch plan and presentation. Test the links in a private browser window.\nGo further: Add a small part from the other track, such as an experiment plan for your prototype or a clickable screen for your PRD.",
             "rubric": [
               {
                 "criterion": "Research and problem grounding",

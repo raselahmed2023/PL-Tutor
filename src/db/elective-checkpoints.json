@@ -40,7 +40,7 @@
     ],
     "topics": ["Request budgeting", "Model storage"]
   },
-  "Bonus Week — Advanced Algorithms": {
+  "Bonus — Advanced Algorithms": {
     "cards": [
       ["Unbounded knapsack", "maximize value within a capacity when each item type can be used any number of times"],
       ["Merge sort", "order a sequence by recursively sorting its halves and combining the ordered runs"],

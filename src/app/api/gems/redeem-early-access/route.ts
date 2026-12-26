@@ -27,7 +27,7 @@ export async function POST(request: Request) {
   }
 
   const workspace = await getWorkspace(session.user.id, schedule.courseSlug).catch(() => null);
-  if (schedule.homeworkLock || !workspace || workspace.status !== "ok"
+  if (schedule.projectLock || !workspace || workspace.status !== "ok"
     || workspace.data.enrollment.id !== schedule.enrollmentId || workspace.data.enrollment.completedAt) {
     return apiError(409, "LOCKED", "Complete the previous requirements to redeem early access.");
   }

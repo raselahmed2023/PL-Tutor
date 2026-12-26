@@ -40,7 +40,7 @@ const AssignmentSchema = z.object({
   rubric: z.array(RubricCriterionSchema).min(1),
 });
 
-/** Homework without its assignment could never be approved, and the lessons after it would stay locked. */
+/** Homework and projects without their assignment could never be handed in, and the lessons after a project would stay locked. */
 const HOMEWORK: Partial<Record<z.infer<typeof ItemTypeSchema>, z.infer<typeof AssignmentSchema>["type"]>> = {
   assignment: "optional_assignment",
   project: "module_project",
@@ -137,7 +137,7 @@ export const ReadingsJsonSchema = z.object({
     moduleOrder: z.number().int().min(1),
     itemOrder: z.number().int().min(1),
     title: z.string().trim().min(1),
-    resources: z.array(ReadingEntrySchema).max(2, "Maximum 2 reading links allowed per class"),
+    resources: z.array(ReadingEntrySchema).max(2, "Maximum 2 reading links allowed per lesson"),
   })),
 });
 
@@ -415,9 +415,9 @@ export function validateAllCourseBundles(coursesRoot = getCoursesContentRoot()):
     const report = (file: string, message: string) => issues.push({ course: dirName, file, message });
 
     // Every lesson of these types needs one entry, and the entry must sit where course.json has the lesson.
-    function checkEntries(file: string, entries: { itemKey: string; moduleOrder: number; itemOrder: number; title: string }[], types: string[]) {
-      const lessons = new Map(course.modules.flatMap((mod) => mod.items.filter((item) => types.includes(item.itemType))
-        .map((item) => [item.key, { moduleOrder: mod.orderIndex, itemOrder: item.orderIndex, title: item.title }] as const)));
+    function checkEntries(file: string, entries: { itemKey: string; moduleOrder: number; itemOrder: number; title: string }[], types: string[], optional: string[] = []) {
+      const lessons = new Map(course.modules.flatMap((mod) => mod.items.filter((item) => types.includes(item.itemType) || optional.includes(item.itemType))
+        .map((item) => [item.key, { type: item.itemType, moduleOrder: mod.orderIndex, itemOrder: item.orderIndex, title: item.title }] as const)));
       const missing = new Set(lessons.keys());
       for (const entry of entries) {
         const lesson = lessons.get(entry.itemKey);
@@ -427,10 +427,10 @@ export function validateAllCourseBundles(coursesRoot = getCoursesContentRoot()):
           report(file, `"${entry.itemKey}" has another position or title than in course.json`);
         }
       }
-      for (const key of missing) report(file, `Missing entry for itemKey "${key}"`);
+      for (const key of missing) if (types.includes(lessons.get(key)!.type)) report(file, `Missing entry for itemKey "${key}"`);
     }
     checkEntries("videos.json", videos.items, ["class", "conceptual_session"]);
-    checkEntries("readings.json", readings.items, ["class", "conceptual_session"]);
+    checkEntries("readings.json", readings.items, ["class", "conceptual_session"], ["assignment", "project", "capstone"]);
     checkEntries("quizzes.json", quizzes.quizzes, ["quiz"]);
 
     for (const entry of videos.items) {

@@ -4,7 +4,7 @@
   "slug": "cs-foundation-c-cpp-dsa",
   "category": "Science",
   "title": "CS Foundation Track: C, C++, Data Structures & Algorithms",
-  "summary": "A 17-week core CS foundation in C, C++, data structures and algorithms with 10 assignments, visualizers, LeetCode practice, two module projects, and a graph/DP capstone.",
+  "summary": "A core CS foundation in C, C++, data structures and algorithms with practice for every class, visualizers, LeetCode problems, two module projects, and a graph/DP capstone.",
   "language": "English",
   "totalHours": 43,
   "isPublished": false,
@@ -21,27 +21,27 @@
   },
   "missions": [
     {
-      "title": "Milestone 01 — Introduction to C Programming (5 Weeks, 3 Assignments)",
+      "title": "Milestone 01 — Introduction to C Programming",
       "trackKey": "shared",
       "isBonusReward": false
     },
     {
-      "title": "Milestone 02 — Introduction to C++ for DSA (2 Weeks, 1 Assignment)",
+      "title": "Milestone 02 — Introduction to C++ for DSA",
       "trackKey": "shared",
       "isBonusReward": false
     },
     {
-      "title": "Milestone 03 — Introduction to Data Structures (6 Weeks, 4 Assignments)",
+      "title": "Milestone 03 — Introduction to Data Structures",
       "trackKey": "shared",
       "isBonusReward": false
     },
     {
-      "title": "Milestone 04 — Introduction to Algorithms (4 Weeks, 2 Assignments)",
+      "title": "Milestone 04 — Introduction to Algorithms",
       "trackKey": "shared",
       "isBonusReward": false
     },
     {
-      "title": "Bonus Week — Advanced Algorithms",
+      "title": "Bonus — Advanced Algorithms",
       "trackKey": "bonus",
       "isBonusReward": true
     }
@@ -50,7 +50,7 @@
     {
       "orderIndex": 1,
       "title": "Introduction to C Programming",
-      "mission": "Milestone 01 — Introduction to C Programming (5 Weeks, 3 Assignments)",
+      "mission": "Milestone 01 — Introduction to C Programming",
       "isCareerPrep": false,
       "learningObjectives": [
         "Write clean C programs using control flow, arrays, strings, functions, pointers and recursion.",
@@ -61,7 +61,7 @@
           "key": "m01-i01-week-01-c-programming-basic-syntax-variables-data-types-operator",
           "orderIndex": 1,
           "itemType": "class",
-          "title": "Week 01: C Programming Basic Syntax, Variables, Data Types, Operators, Conditional Statement and Loop",
+          "title": "Class 01: C Programming Basic Syntax, Variables, Data Types, Operators, Conditional Statement and Loop",
           "targetDurationMinutes": 120,
           "topicBullets": [
             "C program structure, compilation & execution",
@@ -74,12 +74,12 @@
             "Debugging common C syntax and logic errors"
           ],
           "learningInsights": {
-            "whyLearn": "Week 01: C Programming Basic Syntax, Variables, Data Types, Operators, Conditional Statement and Loop establishes why C program structure, compilation & execution and Variables, constants & primitive data types matter in real professional work.",
+            "whyLearn": "C hides very little: 7 / 2 gives 3, a forgotten & in scanf breaks the program, and the compiler only warns you. Getting used to that now makes every later language easier to understand.",
             "practicalConnection": "C control flow and data types underpin every later pointer, array and data structure exercise.",
             "applications": [
-              "C program structure, compilation & execution in production or applied projects",
-              "Variables, constants & primitive data types in production or applied projects",
-              "Operators, precedence & type conversions in production or applied projects"
+              "Write a rickshaw fare calculator with different prices by distance",
+              "Check whether a number typed by the user is in the allowed range",
+              "Find out with a few printf lines why a loop runs one time too many"
             ],
             "outcome": "Write, compile and debug C programs using variables, conditionals and loops."
           },
@@ -92,14 +92,14 @@
           "orderIndex": 2,
           "itemType": "assignment",
           "title": "Assignment 01: Control Flow, Loops & Number Pattern Problem Set in C",
-          "targetDurationMinutes": 30,
+          "targetDurationMinutes": 60,
           "topicBullets": [],
           "learningInsights": null,
-          "instructionMarkdown": "Solve a graded set of C control-flow problems: decision trees, loop-based number patterns, prime/factor checks and iterative sums. Submit your C source files, sample outputs and complexity notes.",
+          "instructionMarkdown": "Practise control flow until the small cases stop surprising you. Everything is plain C, compiled with warnings on.\n1. Write a program that reads a whole number and prints whether it is negative, zero or positive, and whether it is even or odd.\n2. Print a triangle of stars whose height the user chooses, then the multiplication table from 1 to n.\n3. Check with a loop and a yes-or-no variable whether a number is prime. Put that inside a second loop to print all primes up to a number the user gives.\n4. Read ten numbers in a loop and print their sum, their average and the largest, without storing all ten.\n5. For one loop, write in a comment how many times it runs for an input of n, in plain words.\nHand in: the C source files, a screenshot of one run of each, and your complexity note.\nGo further: make the prime check stop at the square root of the number and explain why that is enough.",
           "pluginData": null,
           "assignment": {
             "type": "optional_assignment",
-            "prompt": "Solve a graded set of C control-flow problems: decision trees, loop-based number patterns, prime/factor checks and iterative sums. Submit your C source files, sample outputs and complexity notes.",
+            "prompt": "Practise control flow until the small cases stop surprising you. Everything is plain C, compiled with warnings on.\n1. Write a program that reads a whole number and prints whether it is negative, zero or positive, and whether it is even or odd.\n2. Print a triangle of stars whose height the user chooses, then the multiplication table from 1 to n.\n3. Check with a loop and a yes-or-no variable whether a number is prime. Put that inside a second loop to print all primes up to a number the user gives.\n4. Read ten numbers in a loop and print their sum, their average and the largest, without storing all ten.\n5. For one loop, write in a comment how many times it runs for an input of n, in plain words.\nHand in: the C source files, a screenshot of one run of each, and your complexity note.\nGo further: make the prime check stop at the square root of the number and explain why that is enough.",
             "rubric": [
               {
                 "criterion": "Correct conditional and loop logic",
@@ -124,7 +124,7 @@
           "key": "m01-i03-week-02-recap-conditional-statements-loop-and-array",
           "orderIndex": 3,
           "itemType": "class",
-          "title": "Week 02: Recap (Conditional Statements, Loop) and Array",
+          "title": "Class 02: Recap (Conditional Statements, Loop) and Array",
           "targetDurationMinutes": 120,
           "topicBullets": [
             "Conditional & loop recap through pattern problems",
@@ -137,12 +137,12 @@
             "Bounds checking & off-by-one debugging"
           ],
           "learningInsights": {
-            "whyLearn": "Week 02: Recap (Conditional Statements, Loop) and Array establishes why Conditional & loop recap through pattern problems and Array declaration, initialization & indexing matter in real professional work.",
+            "whyLearn": "C does not stop you when you read element 10 of an array with 10 elements; it may simply return whatever lies there. Learning to think from 0 to n-1 now saves you hours of strange bugs.",
             "practicalConnection": "Arrays let programs store and process collections instead of repeating variables by hand.",
             "applications": [
-              "Conditional & loop recap through pattern problems in production or applied projects",
-              "Array declaration, initialization & indexing in production or applied projects",
-              "Array traversal & element-wise operations in production or applied projects"
+              "Find the highest and the average mark of a class from a list of numbers",
+              "Count how often each digit appears in a long number",
+              "Rotate a duty list so that everybody moves one place"
             ],
             "outcome": "Traverse and manipulate one-dimensional arrays without out-of-bounds bugs."
           },
@@ -151,10 +151,43 @@
           "assignment": null
         },
         {
-          "key": "m01-i04-week-03-array-and-string-operations",
+          "key": "m01-i03-practice-find-the-second-largest-without-sorting",
           "orderIndex": 4,
+          "itemType": "assignment",
+          "title": "Practice 02: Find the second largest without sorting",
+          "targetDurationMinutes": 45,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Arrays in C start at zero and give no warning when you walk off the end. You practise safe indexing on a few small tasks.\n1. Make an array of twelve invented marks between 0 and 100.\n2. Find the largest and the second largest in one pass, without sorting. Second largest means the next smaller value, even if the top mark appears twice.\n3. Count how many marks are above the average, which you compute first.\n4. Rotate the array three places to the right in place, so the last three move to the front.\n5. For each loop, write the range of the index and why it never reaches the array length.\nHand in: the C file, the output for your array, and two sentences on what would happen if an index reached twelve.\nGo further: read the array size from the user and refuse a size that your fixed array cannot hold.",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "Arrays in C start at zero and give no warning when you walk off the end. You practise safe indexing on a few small tasks.\n1. Make an array of twelve invented marks between 0 and 100.\n2. Find the largest and the second largest in one pass, without sorting. Second largest means the next smaller value, even if the top mark appears twice.\n3. Count how many marks are above the average, which you compute first.\n4. Rotate the array three places to the right in place, so the last three move to the front.\n5. For each loop, write the range of the index and why it never reaches the array length.\nHand in: the C file, the output for your array, and two sentences on what would happen if an index reached twelve.\nGo further: read the array size from the user and refuse a size that your fixed array cannot hold.",
+            "rubric": [
+              {
+                "criterion": "The largest and second largest are correct, including when values repeat",
+                "points": 25
+              },
+              {
+                "criterion": "The count above average matches the data",
+                "points": 25
+              },
+              {
+                "criterion": "The rotation is done in place and keeps every value",
+                "points": 25
+              },
+              {
+                "criterion": "Each loop's index range is stated and stays inside the array",
+                "points": 25
+              }
+            ]
+          }
+        },
+        {
+          "key": "m01-i04-week-03-array-and-string-operations",
+          "orderIndex": 5,
           "itemType": "class",
-          "title": "Week 03: Array and String operations",
+          "title": "Class 03: Array and String operations",
           "targetDurationMinutes": 120,
           "topicBullets": [
             "1D array algorithms & prefix sums",
@@ -167,12 +200,12 @@
             "Memory layout of arrays and C strings"
           ],
           "learningInsights": {
-            "whyLearn": "Week 03: Array and String operations establishes why 1D array algorithms & prefix sums and Character arrays & null-terminated strings matter in real professional work.",
+            "whyLearn": "A C string is only an array with a zero byte at the end, and forgetting that byte is a classic cause of crashes and security holes. If you can write strlen and a palindrome check yourself, you know what library functions do for you.",
             "practicalConnection": "String processing and array scanning are the foundation of parsing, search and interview problems.",
             "applications": [
-              "1D array algorithms & prefix sums in production or applied projects",
-              "Character arrays & null-terminated strings in production or applied projects",
-              "String input, length & comparison functions in production or applied projects"
+              "Check whether two words are anagrams by counting their letters",
+              "Read a name safely without writing past the end of the buffer",
+              "Answer many range-sum questions about daily sales with prefix sums"
             ],
             "outcome": "Implement robust C string and 1D array operations with pointer-safe loops."
           },
@@ -182,17 +215,17 @@
         },
         {
           "key": "m01-i05-assignment-02-1d-array-string-manipulation-lab",
-          "orderIndex": 5,
+          "orderIndex": 6,
           "itemType": "assignment",
           "title": "Assignment 02: 1D Array & String Manipulation Lab",
-          "targetDurationMinutes": 30,
+          "targetDurationMinutes": 75,
           "topicBullets": [],
           "learningInsights": null,
-          "instructionMarkdown": "Build a C lab covering array rotation, frequency counting, string reversal, palindrome detection and substring search. Include sample inputs and edge-case tests for empty and embedded-space strings.",
+          "instructionMarkdown": "Treat a C string as what it is: an array of characters ending in a zero byte. These tasks fail quickly if you forget that byte.\n1. Write your own my_strlen and my_reverse without using the library versions. A function such as int my_strlen(char s[]) works like a small main that returns a value; Class 04 explains it fully.\n2. Read a word safely (limit the length) and print whether it is a palindrome, ignoring case.\n3. Count how often each letter appears in a sentence and print the letters that appear most often.\n4. Search for a short word inside a longer text and print the position of the first match, or that it is absent.\n5. Test each function with an empty string and a string with a space in it.\nHand in: the C source, sample runs including the empty and spaced inputs, and one line on why the terminating zero matters.\nGo further: check whether two words are anagrams by comparing their letter counts.",
           "pluginData": null,
           "assignment": {
             "type": "optional_assignment",
-            "prompt": "Build a C lab covering array rotation, frequency counting, string reversal, palindrome detection and substring search. Include sample inputs and edge-case tests for empty and embedded-space strings.",
+            "prompt": "Treat a C string as what it is: an array of characters ending in a zero byte. These tasks fail quickly if you forget that byte.\n1. Write your own my_strlen and my_reverse without using the library versions. A function such as int my_strlen(char s[]) works like a small main that returns a value; Class 04 explains it fully.\n2. Read a word safely (limit the length) and print whether it is a palindrome, ignoring case.\n3. Count how often each letter appears in a sentence and print the letters that appear most often.\n4. Search for a short word inside a longer text and print the position of the first match, or that it is absent.\n5. Test each function with an empty string and a string with a space in it.\nHand in: the C source, sample runs including the empty and spaced inputs, and one line on why the terminating zero matters.\nGo further: check whether two words are anagrams by comparing their letter counts.",
             "rubric": [
               {
                 "criterion": "Array manipulation correctness",
@@ -215,9 +248,9 @@
         },
         {
           "key": "m01-i06-week-04-nested-loop-recap-function-pointer",
-          "orderIndex": 6,
+          "orderIndex": 7,
           "itemType": "class",
-          "title": "Week 04: Nested loop recap, Function & Pointer",
+          "title": "Class 04: Nested loop recap, Function & Pointer",
           "targetDurationMinutes": 120,
           "topicBullets": [
             "Nested loop patterns & matrix-style logic",
@@ -230,12 +263,12 @@
             "Modular code organization & debugging"
           ],
           "learningInsights": {
-            "whyLearn": "Week 04: Nested loop recap, Function & Pointer establishes why Nested loop patterns & matrix-style logic and Function declaration, definition & prototypes matter in real professional work.",
+            "whyLearn": "Everyone writes a swap function once that swaps nothing, because C hands over copies. Pointers explain why, and they are the reason arrays change inside a function while plain numbers do not.",
             "practicalConnection": "Functions and pointers turn large programs into reusable, memory-aware modules.",
             "applications": [
-              "Nested loop patterns & matrix-style logic in production or applied projects",
-              "Function declaration, definition & prototypes in production or applied projects",
-              "Parameters, return values & call by value in production or applied projects"
+              "Write a function that returns both the minimum and the maximum through pointers",
+              "Split a long main into small functions that you can test one by one",
+              "Read a warning about an incompatible pointer type and know what to fix"
             ],
             "outcome": "Decompose programs into functions and use pointers to modify caller data safely."
           },
@@ -244,10 +277,43 @@
           "assignment": null
         },
         {
+          "key": "m01-i06-practice-return-two-answers-through-pointers",
+          "orderIndex": 8,
+          "itemType": "assignment",
+          "title": "Practice 04: Return two answers through pointers",
+          "targetDurationMinutes": 45,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "A function in C gets copies, so a plain swap changes nothing. You use pointers to send results back and to split a long task into small functions.\n1. Write swap(int *a, int *b) and show that two variables really change after calling it.\n2. Write min_max(const int *arr, int n, int *min, int *max) that returns both results through pointers.\n3. Split a program that reads marks, finds the average and prints those above it into three small functions.\n4. Call min_max on an array of one element and make sure it still works.\n5. Add a short comment on why min and max are pointers while arr is not changed.\nHand in: the C file, a run of each function, and the one-element test result.\nGo further: pass a function pointer so the same code can find either the minimum or the maximum.",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "A function in C gets copies, so a plain swap changes nothing. You use pointers to send results back and to split a long task into small functions.\n1. Write swap(int *a, int *b) and show that two variables really change after calling it.\n2. Write min_max(const int *arr, int n, int *min, int *max) that returns both results through pointers.\n3. Split a program that reads marks, finds the average and prints those above it into three small functions.\n4. Call min_max on an array of one element and make sure it still works.\n5. Add a short comment on why min and max are pointers while arr is not changed.\nHand in: the C file, a run of each function, and the one-element test result.\nGo further: pass a function pointer so the same code can find either the minimum or the maximum.",
+            "rubric": [
+              {
+                "criterion": "swap really exchanges the two values, shown by output",
+                "points": 25
+              },
+              {
+                "criterion": "min_max returns both results correctly through pointers",
+                "points": 25
+              },
+              {
+                "criterion": "The program is split into small, named functions without repeated code",
+                "points": 25
+              },
+              {
+                "criterion": "The one-element case works and the comment on pointers is correct",
+                "points": 25
+              }
+            ]
+          }
+        },
+        {
           "key": "m01-i07-week-05-2d-array-and-recursion",
-          "orderIndex": 7,
+          "orderIndex": 9,
           "itemType": "class",
-          "title": "Week 05: 2D array and Recursion",
+          "title": "Class 05: 2D array and Recursion",
           "targetDurationMinutes": 120,
           "topicBullets": [
             "2D array declaration, traversal & row/column operations",
@@ -260,12 +326,12 @@
             "Memoization intuition & stack overflow risks"
           ],
           "learningInsights": {
-            "whyLearn": "Week 05: 2D array and Recursion establishes why 2D array declaration, traversal & row/column operations and Matrix addition, multiplication & transpose matter in real professional work.",
+            "whyLearn": "Recursion feels like a trick until you follow the calls on paper and see each one wait for the next. A missing base case then stops being a mystery: the stack is simply full.",
             "practicalConnection": "2D arrays and recursion unlock matrices, backtracking and tree/graph thinking.",
             "applications": [
-              "2D array declaration, traversal & row/column operations in production or applied projects",
-              "Matrix addition, multiplication & transpose in production or applied projects",
-              "Matrix search & boundary traversal in production or applied projects"
+              "Store a seat plan or a game board as rows and columns and print it",
+              "Transpose a table of marks so that students become columns",
+              "Draw the call tree of Fibonacci and see how often the same value is computed"
             ],
             "outcome": "Implement matrix operations and recursive solutions with safe base cases."
           },
@@ -275,17 +341,17 @@
         },
         {
           "key": "m01-i08-assignment-03-functions-pointers-2d-matrix-recursion-problem-set",
-          "orderIndex": 8,
+          "orderIndex": 10,
           "itemType": "assignment",
           "title": "Assignment 03: Functions, Pointers, 2D Matrix & Recursion Problem Set",
-          "targetDurationMinutes": 30,
+          "targetDurationMinutes": 75,
           "topicBullets": [],
           "learningInsights": null,
-          "instructionMarkdown": "Complete a C problem set covering pointer-based swaps, function decomposition, matrix multiplication/transpose and recursive solutions for factorial, Fibonacci and array problems. Submit source code, test outputs and short recursion call-stack notes.",
+          "instructionMarkdown": "Matrices and recursion in one set. Draw the call tree on paper before you trust the recursion.\n1. Read two small matrices and print their product and the transpose of the first, each done by its own function. Read the two sizes in a function that gives them back through pointers.\n2. Write recursive factorial and Fibonacci, and a recursive sum of an array.\n3. For Fibonacci of 6, write how many calls happen and why the same values are computed again and again.\n4. Write a recursive function that prints a board row by row, to practise nested structure.\n5. Add the base case first in each recursive function and say what happens without it.\nHand in: the C source, the matrix and recursion outputs, and your Fibonacci call-count note.\nGo further: rewrite Fibonacci with a loop and compare the number of steps with the recursive version.",
           "pluginData": null,
           "assignment": {
             "type": "optional_assignment",
-            "prompt": "Complete a C problem set covering pointer-based swaps, function decomposition, matrix multiplication/transpose and recursive solutions for factorial, Fibonacci and array problems. Submit source code, test outputs and short recursion call-stack notes.",
+            "prompt": "Matrices and recursion in one set. Draw the call tree on paper before you trust the recursion.\n1. Read two small matrices and print their product and the transpose of the first, each done by its own function. Read the two sizes in a function that gives them back through pointers.\n2. Write recursive factorial and Fibonacci, and a recursive sum of an array.\n3. For Fibonacci of 6, write how many calls happen and why the same values are computed again and again.\n4. Write a recursive function that prints a board row by row, to practise nested structure.\n5. Add the base case first in each recursive function and say what happens without it.\nHand in: the C source, the matrix and recursion outputs, and your Fibonacci call-count note.\nGo further: rewrite Fibonacci with a loop and compare the number of steps with the recursive version.",
             "rubric": [
               {
                 "criterion": "Pointer and function correctness",
@@ -308,7 +374,7 @@
         },
         {
           "key": "m01-i09-milestone-01-quiz-introduction-to-c-programming",
-          "orderIndex": 9,
+          "orderIndex": 11,
           "itemType": "quiz",
           "title": "Milestone 01 Quiz: Introduction to C Programming",
           "targetDurationMinutes": 20,
@@ -320,17 +386,17 @@
         },
         {
           "key": "m01-i10-project-01-cli-student-record-matrix-engine-in-c",
-          "orderIndex": 10,
+          "orderIndex": 12,
           "itemType": "project",
           "title": "Project 01: CLI Student Record & Matrix Engine in C",
-          "targetDurationMinutes": 90,
+          "targetDurationMinutes": 240,
           "topicBullets": [],
           "learningInsights": null,
-          "instructionMarkdown": "Build a command-line C application that stores and searches student records using arrays/structs, computes grade summaries and performs 2D matrix operations. Add input validation, menu-driven flow and a README. Submit source files, README and sample run transcript.",
+          "instructionMarkdown": "Build a menu-driven C program that keeps student records and does matrix work, clean enough that someone else can run it.\n1. Store students in an array of structs: id, name, three marks. A struct groups values under one name: struct Student { int id; char name[50]; int marks[3]; }; and s.id reads one field. Offer a menu to add, list, search by id and delete.\n2. Compute per student the total and average, and show the class average and the top student.\n3. Add a 2D matrix part: read a matrix and offer transpose and multiplication with a second matrix.\n4. Validate every input: refuse marks outside 0 to 100, a missing id, and a matrix size that does not fit; never crash on bad input.\n5. Manage memory correctly if you allocate any, and check with a tool that nothing leaks.\n6. Write a README with how to build, how to run, and a sample session.\nHand in: the source files, the README, and a transcript of one full run covering every menu item.\nGo further: save the records to a file and load them again when the program starts.",
           "pluginData": null,
           "assignment": {
             "type": "module_project",
-            "prompt": "Build a command-line C application that stores and searches student records using arrays/structs, computes grade summaries and performs 2D matrix operations. Add input validation, menu-driven flow and a README. Submit source files, README and sample run transcript.",
+            "prompt": "Build a menu-driven C program that keeps student records and does matrix work, clean enough that someone else can run it.\n1. Store students in an array of structs: id, name, three marks. A struct groups values under one name: struct Student { int id; char name[50]; int marks[3]; }; and s.id reads one field. Offer a menu to add, list, search by id and delete.\n2. Compute per student the total and average, and show the class average and the top student.\n3. Add a 2D matrix part: read a matrix and offer transpose and multiplication with a second matrix.\n4. Validate every input: refuse marks outside 0 to 100, a missing id, and a matrix size that does not fit; never crash on bad input.\n5. Manage memory correctly if you allocate any, and check with a tool that nothing leaks.\n6. Write a README with how to build, how to run, and a sample session.\nHand in: the source files, the README, and a transcript of one full run covering every menu item.\nGo further: save the records to a file and load them again when the program starts.",
             "rubric": [
               {
                 "criterion": "Correct C data modeling and memory handling",
@@ -356,7 +422,7 @@
     {
       "orderIndex": 2,
       "title": "Introduction to C++ for DSA",
-      "mission": "Milestone 02 — Introduction to C++ for DSA (2 Weeks, 1 Assignment)",
+      "mission": "Milestone 02 — Introduction to C++ for DSA",
       "isCareerPrep": false,
       "learningObjectives": [
         "Use C++ memory management, classes and standard strings for data structure work.",
@@ -367,7 +433,7 @@
           "key": "m02-i01-week-01-introduction-to-cpp-dynamic-memory-allocation",
           "orderIndex": 1,
           "itemType": "class",
-          "title": "Week 01: Introduction to C++, Dynamic Memory Allocation",
+          "title": "Class 06: Introduction to C++, Dynamic Memory Allocation",
           "targetDurationMinutes": 120,
           "topicBullets": [
             "C++ toolchain, iostream & namespaces",
@@ -380,12 +446,12 @@
             "C++ I/O, strings & basic STL familiarity"
           ],
           "learningInsights": {
-            "whyLearn": "Week 01: Introduction to C++, Dynamic Memory Allocation establishes why C++ toolchain, iostream & namespaces and References vs pointers & const correctness matter in real professional work.",
+            "whyLearn": "Memory you take with new stays yours until you give it back, and a program that forgets will slowly eat the machine. Do it by hand once and you will understand why modern C++ prefers vectors and smart pointers.",
             "practicalConnection": "Contest and interview DSA in C++ relies on safe dynamic allocation and predictable memory ownership.",
             "applications": [
-              "C++ toolchain, iostream & namespaces in production or applied projects",
-              "References vs pointers & const correctness in production or applied projects",
-              "new/delete, heap vs stack memory in production or applied projects"
+              "Grow an array at run time when the user enters more values than expected",
+              "Find a memory leak in your own program with AddressSanitizer or Valgrind",
+              "Replace a raw new and delete pair with unique_ptr in a small project"
             ],
             "outcome": "Allocate, resize and release dynamic memory without leaks or dangling pointers."
           },
@@ -394,10 +460,43 @@
           "assignment": null
         },
         {
-          "key": "m02-i02-week-02-string-class-objects",
+          "key": "m02-i01-practice-grow-an-array-by-hand-and-prove-it-does-not-leak",
           "orderIndex": 2,
+          "itemType": "assignment",
+          "title": "Practice 06: Grow an array by hand and prove it does not leak",
+          "targetDurationMinutes": 60,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Memory you take with new is yours until you give it back. You grow an array at run time, then check with a tool that you freed everything.\n1. Read numbers until the user stops. Start with room for four, and when it is full, make a new array of double the size, copy the old values and delete the old array.\n2. Print the array and its current capacity after each growth.\n3. Run the program under Valgrind or with AddressSanitizer and show that no memory leaks and nothing is read out of bounds. On Windows, do this inside WSL (Ubuntu) with g++ and Valgrind; Valgrind does not run on Windows itself.\n4. Introduce a leak on purpose (skip one delete), show the tool reporting it, then fix it.\n5. Write two sentences on why a std::vector would do this for you.\nHand in: the C++ file, the output showing the growth, and the tool report before and after the fix.\nGo further: replace your manual array with std::vector and compare the amount of code.",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "Memory you take with new is yours until you give it back. You grow an array at run time, then check with a tool that you freed everything.\n1. Read numbers until the user stops. Start with room for four, and when it is full, make a new array of double the size, copy the old values and delete the old array.\n2. Print the array and its current capacity after each growth.\n3. Run the program under Valgrind or with AddressSanitizer and show that no memory leaks and nothing is read out of bounds. On Windows, do this inside WSL (Ubuntu) with g++ and Valgrind; Valgrind does not run on Windows itself.\n4. Introduce a leak on purpose (skip one delete), show the tool reporting it, then fix it.\n5. Write two sentences on why a std::vector would do this for you.\nHand in: the C++ file, the output showing the growth, and the tool report before and after the fix.\nGo further: replace your manual array with std::vector and compare the amount of code.",
+            "rubric": [
+              {
+                "criterion": "The array doubles correctly and keeps all values",
+                "points": 25
+              },
+              {
+                "criterion": "The clean run shows no leaks and no out-of-bounds access",
+                "points": 25
+              },
+              {
+                "criterion": "The deliberate leak is shown by the tool and then fixed",
+                "points": 25
+              },
+              {
+                "criterion": "The note explains what a vector does for you",
+                "points": 25
+              }
+            ]
+          }
+        },
+        {
+          "key": "m02-i02-week-02-string-class-objects",
+          "orderIndex": 3,
           "itemType": "class",
-          "title": "Week 02: String, Class & Objects",
+          "title": "Class 07: String, Class & Objects",
           "targetDurationMinutes": 120,
           "topicBullets": [
             "std::string operations & manipulation",
@@ -410,12 +509,12 @@
             "Sorting objects with custom comparators"
           ],
           "learningInsights": {
-            "whyLearn": "Week 02: String, Class & Objects establishes why std::string operations & manipulation and Classes, objects & constructors matter in real professional work.",
+            "whyLearn": "As soon as a student has a name, a number and a mark, three separate arrays become a mess. A class keeps the data together with the rules that protect it, and a comparator lets you sort it any way you like.",
             "practicalConnection": "STL strings, classes and comparators are the building blocks of reusable DSA libraries.",
             "applications": [
-              "std::string operations & manipulation in production or applied projects",
-              "Classes, objects & constructors in production or applied projects",
-              "Encapsulation, access modifiers & getters/setters in production or applied projects"
+              "Sort students by mark and, when marks are equal, by name",
+              "Keep a bank balance private so that it cannot go below zero by mistake",
+              "Clean up spaces and capitals in names typed by users"
             ],
             "outcome": "Design C++ classes and custom comparators for sortable, reusable data structures."
           },
@@ -425,17 +524,17 @@
         },
         {
           "key": "m02-i03-assignment-04-dynamic-memory-allocation-oop-student-sorter-custo",
-          "orderIndex": 3,
+          "orderIndex": 4,
           "itemType": "assignment",
           "title": "Assignment 04: Dynamic Memory Allocation, OOP Student Sorter & Custom Comparator Lab in C++",
-          "targetDurationMinutes": 30,
+          "targetDurationMinutes": 90,
           "topicBullets": [],
           "learningInsights": null,
-          "instructionMarkdown": "Implement a C++ Student class with encapsulated fields, dynamic array storage and multiple sorting strategies using operator overloading and custom comparators. Verify with copy/move and edge-case tests.",
+          "instructionMarkdown": "Bring data and the rules that protect it together in a class, then sort it the way you choose. Plain C++ with a compiler.\n1. Write a Student class with private name, id and marks, a constructor, and methods to read and print safely.\n2. Store several students in a dynamic structure and sort them by mark, and when marks tie, by name, using a custom comparator.\n3. Protect a value, for example keep a balance that cannot go below zero, and show the guard rejecting a bad change.\n4. Trim spaces and fix the capitals of names that users type.\n5. Build and run with no leaks; add two or three small tests of your comparator.\nHand in: the C++ source, a run that shows the sorted students and the rejected bad change, and your tests.\nGo further: add a move constructor and explain in one line when it is used.",
           "pluginData": null,
           "assignment": {
             "type": "optional_assignment",
-            "prompt": "Implement a C++ Student class with encapsulated fields, dynamic array storage and multiple sorting strategies using operator overloading and custom comparators. Verify with copy/move and edge-case tests.",
+            "prompt": "Bring data and the rules that protect it together in a class, then sort it the way you choose. Plain C++ with a compiler.\n1. Write a Student class with private name, id and marks, a constructor, and methods to read and print safely.\n2. Store several students in a dynamic structure and sort them by mark, and when marks tie, by name, using a custom comparator.\n3. Protect a value, for example keep a balance that cannot go below zero, and show the guard rejecting a bad change.\n4. Trim spaces and fix the capitals of names that users type.\n5. Build and run with no leaks; add two or three small tests of your comparator.\nHand in: the C++ source, a run that shows the sorted students and the rejected bad change, and your tests.\nGo further: add a move constructor and explain in one line when it is used.",
             "rubric": [
               {
                 "criterion": "Dynamic memory ownership and leak safety",
@@ -458,7 +557,7 @@
         },
         {
           "key": "m02-i04-milestone-02-quiz-introduction-to-cpp-for-dsa",
-          "orderIndex": 4,
+          "orderIndex": 5,
           "itemType": "quiz",
           "title": "Milestone 02 Quiz: Introduction to C++ for DSA",
           "targetDurationMinutes": 20,
@@ -473,7 +572,7 @@
     {
       "orderIndex": 3,
       "title": "Introduction to Data Structures",
-      "mission": "Milestone 03 — Introduction to Data Structures (6 Weeks, 4 Assignments)",
+      "mission": "Milestone 03 — Introduction to Data Structures",
       "isCareerPrep": false,
       "learningObjectives": [
         "Implement linear and hierarchical data structures from scratch and with STL.",
@@ -484,7 +583,7 @@
           "key": "m03-i01-week-01-complexity-vector-binary-search",
           "orderIndex": 1,
           "itemType": "class",
-          "title": "Week 01: Complexity, Vector & Binary Search",
+          "title": "Class 08: Complexity, Vector & Binary Search",
           "targetDurationMinutes": 120,
           "topicBullets": [
             "Time & space complexity, Big-O analysis",
@@ -497,12 +596,12 @@
             "Prefix sums & range query basics"
           ],
           "learningInsights": {
-            "whyLearn": "Week 01: Complexity, Vector & Binary Search establishes why Time & space complexity, Big-O analysis and Asymptotic best/average/worst case matter in real professional work.",
+            "whyLearn": "With a million sorted values a linear search may need a million steps, a binary search about twenty. Knowing such numbers before you write code tells you which idea is worth typing at all.",
             "practicalConnection": "Complexity thinking and binary search turn brute-force loops into efficient solutions.",
             "applications": [
-              "Time & space complexity, Big-O analysis in production or applied projects",
-              "Asymptotic best/average/worst case in production or applied projects",
-              "std::vector operations, capacity & amortized cost in production or applied projects"
+              "Estimate whether an O(n^2) solution can finish before the time limit",
+              "Find the first date in a sorted log that is later than a given time",
+              "Search for the smallest box size that still fits all parcels in five trips"
             ],
             "outcome": "Analyze operations in Big-O and apply vector, prefix-sum and binary-search patterns."
           },
@@ -515,14 +614,14 @@
           "orderIndex": 2,
           "itemType": "assignment",
           "title": "Assignment 05: Prefix Sum, Vector & Binary Search Problem Set",
-          "targetDurationMinutes": 30,
+          "targetDurationMinutes": 75,
           "topicBullets": [],
           "learningInsights": null,
-          "instructionMarkdown": "Solve a set of problems on static/dynamic vectors, prefix sums, binary search bounds and binary search on answer. Submit code, complexity table and edge-case tests.",
+          "instructionMarkdown": "Count the steps before you run the code, then use binary search where a yes-or-no test flips once. C++ with vectors.\n1. Write five short code snippets of your own (one loop, two loops one after the other, a loop in a loop, a loop that halves n, a loop over all pairs) and note the big-O cost of each with one line on why.\n2. Implement binary search that returns the first position not less than a target (a lower bound) and test it on a sorted vector with repeats.\n3. Use prefix sums to answer ten range-sum questions on a vector of 20 numbers in one step each.\n4. Solve one \"search on the answer\" task: the smallest weight limit per trip so that all parcels, loaded in the given order, are moved in five trips. Invent 12 weights.\n5. Write a complexity table for your four solutions.\nHand in: the code, the complexity table, and tests that include an empty range and a target larger than everything.\nGo further: show with timing on 1,000 and 1,000,000 items that your search grows far slower than a linear scan. Repeat each search many thousand times, because one alone is too quick to measure.",
           "pluginData": null,
           "assignment": {
             "type": "optional_assignment",
-            "prompt": "Solve a set of problems on static/dynamic vectors, prefix sums, binary search bounds and binary search on answer. Submit code, complexity table and edge-case tests.",
+            "prompt": "Count the steps before you run the code, then use binary search where a yes-or-no test flips once. C++ with vectors.\n1. Write five short code snippets of your own (one loop, two loops one after the other, a loop in a loop, a loop that halves n, a loop over all pairs) and note the big-O cost of each with one line on why.\n2. Implement binary search that returns the first position not less than a target (a lower bound) and test it on a sorted vector with repeats.\n3. Use prefix sums to answer ten range-sum questions on a vector of 20 numbers in one step each.\n4. Solve one \"search on the answer\" task: the smallest weight limit per trip so that all parcels, loaded in the given order, are moved in five trips. Invent 12 weights.\n5. Write a complexity table for your four solutions.\nHand in: the code, the complexity table, and tests that include an empty range and a target larger than everything.\nGo further: show with timing on 1,000 and 1,000,000 items that your search grows far slower than a linear scan. Repeat each search many thousand times, because one alone is too quick to measure.",
             "rubric": [
               {
                 "criterion": "Big-O reasoning accuracy",
@@ -547,7 +646,7 @@
           "key": "m03-i03-week-02-singly-linked-list",
           "orderIndex": 3,
           "itemType": "class",
-          "title": "Week 02: Singly Linked List",
+          "title": "Class 09: Singly Linked List",
           "targetDurationMinutes": 120,
           "topicBullets": [
             "Node structure & pointer linking",
@@ -560,12 +659,12 @@
             "Time/space trade-offs vs arrays"
           ],
           "learningInsights": {
-            "whyLearn": "Week 02: Singly Linked List establishes why Node structure & pointer linking and Insertion at head, tail & position matter in real professional work.",
+            "whyLearn": "Change two pointers in the wrong order and the rest of the list is gone, with no error message. Drawing boxes and arrows before coding is a habit you will need again for trees and graphs.",
             "practicalConnection": "Linked lists teach pointer manipulation and form the basis of queues, stacks and graph adjacency.",
             "applications": [
-              "Node structure & pointer linking in production or applied projects",
-              "Insertion at head, tail & position in production or applied projects",
-              "Deletion & node memory management in production or applied projects"
+              "Insert a new task into the middle of a list without moving the others",
+              "Detect whether a chain of references runs in a circle",
+              "Merge two sorted customer lists into one sorted list"
             ],
             "outcome": "Build and manipulate singly linked lists safely with correct pointer updates."
           },
@@ -574,10 +673,43 @@
           "assignment": null
         },
         {
-          "key": "m03-i04-week-03-stl-list-linked-list-problem-solving-midterm",
+          "key": "m03-i03-practice-reverse-a-linked-list-without-losing-half-of-it",
           "orderIndex": 4,
+          "itemType": "assignment",
+          "title": "Practice 09: Reverse a linked list without losing half of it",
+          "targetDurationMinutes": 60,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Change two pointers in the wrong order and the rest of the list is gone. You draw the boxes first, then write the code. C++ with your own nodes.\n1. Build a singly linked list from a vector of values and print it.\n2. Insert a value after a given position and delete a value by its content, both with a drawing of the pointers before and after.\n3. Reverse the whole list using a dummy head and one saved pointer, and print it.\n4. Detect whether a list has a loop with a slow and a fast pointer, on a list you deliberately make circular.\n5. Test insert and delete at the front, in the middle and at the end.\nHand in: the C++ file, the drawings for insert and reverse, and the output of the loop test on a normal and a circular list.\nGo further: merge two sorted lists into one sorted list without copying the values.",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "Change two pointers in the wrong order and the rest of the list is gone. You draw the boxes first, then write the code. C++ with your own nodes.\n1. Build a singly linked list from a vector of values and print it.\n2. Insert a value after a given position and delete a value by its content, both with a drawing of the pointers before and after.\n3. Reverse the whole list using a dummy head and one saved pointer, and print it.\n4. Detect whether a list has a loop with a slow and a fast pointer, on a list you deliberately make circular.\n5. Test insert and delete at the front, in the middle and at the end.\nHand in: the C++ file, the drawings for insert and reverse, and the output of the loop test on a normal and a circular list.\nGo further: merge two sorted lists into one sorted list without copying the values.",
+            "rubric": [
+              {
+                "criterion": "Insert and delete work at front, middle and end",
+                "points": 25
+              },
+              {
+                "criterion": "The reversal keeps every value and is shown by output",
+                "points": 25
+              },
+              {
+                "criterion": "The loop test is correct on both a normal and a circular list",
+                "points": 25
+              },
+              {
+                "criterion": "The drawings match what the code does to the pointers",
+                "points": 25
+              }
+            ]
+          }
+        },
+        {
+          "key": "m03-i04-week-03-stl-list-linked-list-problem-solving-midterm",
+          "orderIndex": 5,
           "itemType": "class",
-          "title": "Week 03: STL List, Linked List Problem Solving & Midterm",
+          "title": "Class 10: STL List, Linked List Problem Solving & Midterm",
           "targetDurationMinutes": 120,
           "topicBullets": [
             "std::list members, iterators & splice",
@@ -590,12 +722,12 @@
             "Complexity & edge-case checking"
           ],
           "learningInsights": {
-            "whyLearn": "Week 03: STL List, Linked List Problem Solving & Midterm establishes why std::list members, iterators & splice and Doubly linked list operations matter in real professional work.",
+            "whyLearn": "In daily C++ you rarely write your own list, but you must know when std::list helps and when a vector is faster in practice. The midterm shows you early which of the basics still need another round.",
             "practicalConnection": "STL list and interview linked-list patterns mirror browser history, LRU caches and streaming buffers.",
             "applications": [
-              "std::list members, iterators & splice in production or applied projects",
-              "Doubly linked list operations in production or applied projects",
-              "LRU cache & browser history patterns in production or applied projects"
+              "Build a back and forward button with a doubly linked list",
+              "Keep the last few opened files and drop the one not used for longest",
+              "Redo the three problems you got wrong before you move on to trees"
             ],
             "outcome": "Solve linked-list interview problems and consolidate arrays/vectors/lists for the midterm."
           },
@@ -605,17 +737,17 @@
         },
         {
           "key": "m03-i05-assignment-06-singly-stl-linked-list-operations-browser-history",
-          "orderIndex": 5,
+          "orderIndex": 6,
           "itemType": "assignment",
           "title": "Assignment 06: Singly/STL Linked List Operations & Browser History Simulator",
-          "targetDurationMinutes": 30,
+          "targetDurationMinutes": 90,
           "topicBullets": [],
           "learningInsights": null,
-          "instructionMarkdown": "Implement singly and STL linked list operations plus a browser history simulator supporting back/forward navigation and duplicate/cycle checks. Submit source, tests and a short complexity analysis.",
+          "instructionMarkdown": "Use both your own list and the standard one, and build a small browser history on top. C++.\n1. Implement the core singly linked list operations and, separately, do the same with std::list.\n2. Build a browser history with back and forward: visiting a new page clears the forward side.\n3. Keep the history to a maximum length and drop the oldest page when it is full.\n4. Add a check that refuses to go back when there is nothing behind, and the same for forward. Also write a test that finds a cycle in your own list with a slow and a fast pointer.\n5. Note the big-O cost of each operation, and write two or three lines on when std::list beats a vector and when a vector is faster in practice.\nHand in: the source, a run that shows back, forward and the length limit working, and your note.\nGo further: remove repeated pages from the history and keep only the latest visit of each.",
           "pluginData": null,
           "assignment": {
             "type": "optional_assignment",
-            "prompt": "Implement singly and STL linked list operations plus a browser history simulator supporting back/forward navigation and duplicate/cycle checks. Submit source, tests and a short complexity analysis.",
+            "prompt": "Use both your own list and the standard one, and build a small browser history on top. C++.\n1. Implement the core singly linked list operations and, separately, do the same with std::list.\n2. Build a browser history with back and forward: visiting a new page clears the forward side.\n3. Keep the history to a maximum length and drop the oldest page when it is full.\n4. Add a check that refuses to go back when there is nothing behind, and the same for forward. Also write a test that finds a cycle in your own list with a slow and a fast pointer.\n5. Note the big-O cost of each operation, and write two or three lines on when std::list beats a vector and when a vector is faster in practice.\nHand in: the source, a run that shows back, forward and the length limit working, and your note.\nGo further: remove repeated pages from the history and keep only the latest visit of each.",
             "rubric": [
               {
                 "criterion": "Pointer and iterator correctness",
@@ -638,7 +770,7 @@
         },
         {
           "key": "m03-i06-data-structures-midterm-quiz",
-          "orderIndex": 6,
+          "orderIndex": 7,
           "itemType": "quiz",
           "title": "Data Structures Midterm Quiz",
           "targetDurationMinutes": 20,
@@ -653,7 +785,7 @@
     {
       "orderIndex": 4,
       "title": "Stacks, Queues and Trees",
-      "mission": "Milestone 03 — Introduction to Data Structures (6 Weeks, 4 Assignments)",
+      "mission": "Milestone 03 — Introduction to Data Structures",
       "isCareerPrep": false,
       "learningObjectives": [
         "Implement and test stacks, queues, heaps and binary trees.",
@@ -664,7 +796,7 @@
           "key": "m04-i01-week-04-stack-queue",
           "orderIndex": 1,
           "itemType": "class",
-          "title": "Week 04: Stack & Queue",
+          "title": "Class 11: Stack & Queue",
           "targetDurationMinutes": 120,
           "topicBullets": [
             "Stack LIFO model & array/linked implementations",
@@ -677,12 +809,12 @@
             "BFS queue foundation patterns"
           ],
           "learningInsights": {
-            "whyLearn": "Week 04: Stack & Queue establishes why Stack LIFO model & array/linked implementations and Balanced parentheses & bracket matching matter in real professional work.",
+            "whyLearn": "The undo key, the print queue and your compiler's bracket check all follow one of two simple rules: last in first out, or first in first out. See which rule a problem follows and half of the solution is there.",
             "practicalConnection": "Stacks and queues power parsing, undo history, scheduling and graph traversal.",
             "applications": [
-              "Stack LIFO model & array/linked implementations in production or applied projects",
-              "Balanced parentheses & bracket matching in production or applied projects",
-              "Infix, postfix & expression evaluation in production or applied projects"
+              "Check whether every bracket in a line of code is closed in the right order",
+              "Evaluate a typed sum like 3 + 4 * 2 with the correct order of operations",
+              "Serve support tickets in the order in which they arrived"
             ],
             "outcome": "Implement stacks, queues and deques and solve bracket and expression problems."
           },
@@ -695,14 +827,14 @@
           "orderIndex": 2,
           "itemType": "assignment",
           "title": "Assignment 07: Custom Stack/Queue Engine, Balanced Brackets & Expression Evaluator",
-          "targetDurationMinutes": 30,
+          "targetDurationMinutes": 90,
           "topicBullets": [],
           "learningInsights": null,
-          "instructionMarkdown": "Build custom stack and queue implementations plus balanced-bracket validation and a postfix expression evaluator. Include tests for empty, overflow and malformed expression cases.",
+          "instructionMarkdown": "Two structures, two rules: last in first out, and first in first out. Build both yourself, then use them. C++.\n1. Implement a stack and a queue with your own array or list, each with the usual operations and a check for empty and full.\n2. Use the stack to test whether the brackets in a line of code are balanced, including the three kinds of bracket.\n3. Evaluate a postfix expression such as 3 4 + 5 * with your stack.\n4. Serve support tickets in arrival order with your queue, and show one being added while another is served.\n5. Test the empty case, an overflow if your stack is fixed size, and a malformed expression.\nHand in: the source, runs of the bracket check and the evaluator, and the three edge-case tests.\nGo further: turn a normal infix expression like 3 + 4 * 2 into postfix with the shunting-yard idea.",
           "pluginData": null,
           "assignment": {
             "type": "optional_assignment",
-            "prompt": "Build custom stack and queue implementations plus balanced-bracket validation and a postfix expression evaluator. Include tests for empty, overflow and malformed expression cases.",
+            "prompt": "Two structures, two rules: last in first out, and first in first out. Build both yourself, then use them. C++.\n1. Implement a stack and a queue with your own array or list, each with the usual operations and a check for empty and full.\n2. Use the stack to test whether the brackets in a line of code are balanced, including the three kinds of bracket.\n3. Evaluate a postfix expression such as 3 4 + 5 * with your stack.\n4. Serve support tickets in arrival order with your queue, and show one being added while another is served.\n5. Test the empty case, an overflow if your stack is fixed size, and a malformed expression.\nHand in: the source, runs of the bracket check and the evaluator, and the three edge-case tests.\nGo further: turn a normal infix expression like 3 + 4 * 2 into postfix with the shunting-yard idea.",
             "rubric": [
               {
                 "criterion": "Custom stack/queue implementation correctness",
@@ -727,7 +859,7 @@
           "key": "m04-i03-week-05-binary-tree",
           "orderIndex": 3,
           "itemType": "class",
-          "title": "Week 05: Binary Tree",
+          "title": "Class 12: Binary Tree",
           "targetDurationMinutes": 120,
           "topicBullets": [
             "Tree terminology, height & node structure",
@@ -740,12 +872,12 @@
             "Binary tree construction from traversals"
           ],
           "learningInsights": {
-            "whyLearn": "Week 05: Binary Tree establishes why Tree terminology, height & node structure and Preorder, inorder & postorder traversals matter in real professional work.",
+            "whyLearn": "A tree is the first structure where a loop feels clumsy and recursion feels natural. Ask a node for the answer of its left and right side, combine them, and height, size and diameter all follow the same pattern.",
             "practicalConnection": "Binary trees introduce recursive structure used in parsers, file systems and search indexes.",
             "applications": [
-              "Tree terminology, height & node structure in production or applied projects",
-              "Preorder, inorder & postorder traversals in production or applied projects",
-              "Level-order BFS traversal in production or applied projects"
+              "Compute the total size of a folder that contains other folders",
+              "Print a family tree or an organisation chart level by level",
+              "Evaluate a formula that is stored as a tree of operators and numbers"
             ],
             "outcome": "Traverse binary trees recursively and iteratively and solve common tree interview patterns."
           },
@@ -754,10 +886,43 @@
           "assignment": null
         },
         {
-          "key": "m04-i04-week-06-bst-heap-stl",
+          "key": "m04-i03-practice-ask-each-tree-node-two-questions",
           "orderIndex": 4,
+          "itemType": "assignment",
+          "title": "Practice 12: Ask each tree node two questions",
+          "targetDurationMinutes": 60,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "A tree is where recursion feels natural: ask a node for the answer of its two sides and combine them. C++ with your own nodes.\n1. Build a small binary tree by hand, with at least six nodes.\n2. Print it in preorder, inorder and postorder, and also level by level.\n3. Compute its height and the number of nodes, each with one short recursive function.\n4. Compute the total size of a folder that contains folders, using the same idea on a small invented tree.\n5. For one function, write the two questions you asked: what do I need from below, what do I return up.\nHand in: the C++ file, the four traversals of your tree, and the height and size results.\nGo further: compute the diameter, the longest path between any two nodes, and explain how it reuses height.",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "A tree is where recursion feels natural: ask a node for the answer of its two sides and combine them. C++ with your own nodes.\n1. Build a small binary tree by hand, with at least six nodes.\n2. Print it in preorder, inorder and postorder, and also level by level.\n3. Compute its height and the number of nodes, each with one short recursive function.\n4. Compute the total size of a folder that contains folders, using the same idea on a small invented tree.\n5. For one function, write the two questions you asked: what do I need from below, what do I return up.\nHand in: the C++ file, the four traversals of your tree, and the height and size results.\nGo further: compute the diameter, the longest path between any two nodes, and explain how it reuses height.",
+            "rubric": [
+              {
+                "criterion": "The four traversals are correct for the built tree",
+                "points": 25
+              },
+              {
+                "criterion": "Height and node count are computed with clean recursion",
+                "points": 25
+              },
+              {
+                "criterion": "The folder-size task uses the same from-below pattern",
+                "points": 25
+              },
+              {
+                "criterion": "The two questions for one function are stated correctly",
+                "points": 25
+              }
+            ]
+          }
+        },
+        {
+          "key": "m04-i04-week-06-bst-heap-stl",
+          "orderIndex": 5,
           "itemType": "class",
-          "title": "Week 06: BST, Heap & STL",
+          "title": "Class 13: BST, Heap & STL",
           "targetDurationMinutes": 120,
           "topicBullets": [
             "BST search, insert & delete operations",
@@ -770,12 +935,12 @@
             "Choosing STL container by complexity"
           ],
           "learningInsights": {
-            "whyLearn": "Week 06: BST, Heap & STL establishes why BST search, insert & delete operations and BST validation & kth smallest element matter in real professional work.",
+            "whyLearn": "In code, map, unordered_map and priority_queue look alike, but they behave very differently as data grows. Build a search tree and a heap once, and you will choose the right one by reason instead of habit.",
             "practicalConnection": "BSTs, heaps and STL associative containers decide lookup, priority and scheduling performance.",
             "applications": [
-              "BST search, insert & delete operations in production or applied projects",
-              "BST validation & kth smallest element in production or applied projects",
-              "Balanced BST concepts & rotations overview in production or applied projects"
+              "Always serve the most urgent patient first with a priority queue",
+              "Keep a sorted leaderboard that changes after every game",
+              "Count words in a long text with unordered_map and compare the time with map"
             ],
             "outcome": "Implement BST and heap operations and select the right STL container by complexity."
           },
@@ -785,17 +950,17 @@
         },
         {
           "key": "m04-i05-assignment-08-binary-tree-traversals-bst-operations-priority-que",
-          "orderIndex": 5,
+          "orderIndex": 6,
           "itemType": "assignment",
           "title": "Assignment 08: Binary Tree Traversals, BST Operations & Priority Queue/Heap Problem Set",
-          "targetDurationMinutes": 30,
+          "targetDurationMinutes": 90,
           "topicBullets": [],
           "learningInsights": null,
-          "instructionMarkdown": "Solve tree traversal, height/diameter, BST insert/delete/validate and heap/priority-queue problems. Include iterative and recursive variants and a container-selection cheat sheet.",
+          "instructionMarkdown": "Search trees and heaps, and the reason to choose one container over another. C++.\n1. Implement a binary search tree with insert, search and an inorder print that comes out sorted. Print the same tree in preorder and level by level too.\n2. Add delete, including a node with two children, and test it.\n3. Implement a binary heap with push and pop, or use priority_queue, and keep a leaderboard that changes after each game.\n4. Validate that a given tree really is a search tree by passing limits down from the top.\n5. Write a short cheat sheet: when you would reach for a map, an unordered_map or a priority_queue, with one reason each.\nHand in: the source, a run showing the sorted output and the leaderboard, the delete test, and the cheat sheet.\nGo further: measure the time to count words in a long text with map and with unordered_map and explain the difference.",
           "pluginData": null,
           "assignment": {
             "type": "optional_assignment",
-            "prompt": "Solve tree traversal, height/diameter, BST insert/delete/validate and heap/priority-queue problems. Include iterative and recursive variants and a container-selection cheat sheet.",
+            "prompt": "Search trees and heaps, and the reason to choose one container over another. C++.\n1. Implement a binary search tree with insert, search and an inorder print that comes out sorted. Print the same tree in preorder and level by level too.\n2. Add delete, including a node with two children, and test it.\n3. Implement a binary heap with push and pop, or use priority_queue, and keep a leaderboard that changes after each game.\n4. Validate that a given tree really is a search tree by passing limits down from the top.\n5. Write a short cheat sheet: when you would reach for a map, an unordered_map or a priority_queue, with one reason each.\nHand in: the source, a run showing the sorted output and the leaderboard, the delete test, and the cheat sheet.\nGo further: measure the time to count words in a long text with map and with unordered_map and explain the difference.",
             "rubric": [
               {
                 "criterion": "Tree traversal correctness",
@@ -818,7 +983,7 @@
         },
         {
           "key": "m04-i06-milestone-03-quiz-introduction-to-data-structures",
-          "orderIndex": 6,
+          "orderIndex": 7,
           "itemType": "quiz",
           "title": "Milestone 03 Quiz: Introduction to Data Structures",
           "targetDurationMinutes": 20,
@@ -830,17 +995,17 @@
         },
         {
           "key": "m04-i07-project-02-custom-stl-inspired-data-structures-library",
-          "orderIndex": 7,
+          "orderIndex": 8,
           "itemType": "project",
           "title": "Project 02: Custom STL-Inspired Data Structures Library",
-          "targetDurationMinutes": 90,
+          "targetDurationMinutes": 300,
           "topicBullets": [],
           "learningInsights": null,
-          "instructionMarkdown": "Build a reusable C++ library implementing a dynamic array, linked list, stack, queue, BST, heap and hash map with clean APIs, custom comparators, tests and complexity documentation. Submit source, README and test suite.",
+          "instructionMarkdown": "Build a small reusable library of the data structures from this course, with clean interfaces, tests and notes on cost. C++.\n1. Implement a dynamic array, a singly linked list, a stack, a queue, a binary search tree, a binary heap and a hash map, each as its own class with a clear interface. For the hash map, keep a vector of buckets: std::hash of the key, modulo the number of buckets, picks the bucket, and each bucket is a short list.\n2. Let the ordered structures take a custom comparator, so a user can order them their own way.\n3. Manage memory safely: no leaks, no reads out of bounds. Check with a tool.\n4. Write a test for each structure that covers the empty case, one element, and a few normal operations.\n5. Write a short table of the cost of the main operation of each structure, and one line on when to pick it.\n6. Write a README with how to build, how to run the tests, and a tiny example for each structure.\nHand in: the source files, the test suite, the complexity table and the README.\nGo further: add one more structure, for example a trie or a min-max heap, with its own tests and a note on its use.",
           "pluginData": null,
           "assignment": {
             "type": "module_project",
-            "prompt": "Build a reusable C++ library implementing a dynamic array, linked list, stack, queue, BST, heap and hash map with clean APIs, custom comparators, tests and complexity documentation. Submit source, README and test suite.",
+            "prompt": "Build a small reusable library of the data structures from this course, with clean interfaces, tests and notes on cost. C++.\n1. Implement a dynamic array, a singly linked list, a stack, a queue, a binary search tree, a binary heap and a hash map, each as its own class with a clear interface. For the hash map, keep a vector of buckets: std::hash of the key, modulo the number of buckets, picks the bucket, and each bucket is a short list.\n2. Let the ordered structures take a custom comparator, so a user can order them their own way.\n3. Manage memory safely: no leaks, no reads out of bounds. Check with a tool.\n4. Write a test for each structure that covers the empty case, one element, and a few normal operations.\n5. Write a short table of the cost of the main operation of each structure, and one line on when to pick it.\n6. Write a README with how to build, how to run the tests, and a tiny example for each structure.\nHand in: the source files, the test suite, the complexity table and the README.\nGo further: add one more structure, for example a trie or a min-max heap, with its own tests and a note on its use.",
             "rubric": [
               {
                 "criterion": "API design and modularity",
@@ -866,7 +1031,7 @@
     {
       "orderIndex": 5,
       "title": "Introduction to Algorithms",
-      "mission": "Milestone 04 — Introduction to Algorithms (4 Weeks, 2 Assignments)",
+      "mission": "Milestone 04 — Introduction to Algorithms",
       "isCareerPrep": true,
       "learningObjectives": [
         "Model graphs and apply BFS, DFS and shortest-path algorithms.",
@@ -877,7 +1042,7 @@
           "key": "m05-i01-week-01-graph-representation-traversal",
           "orderIndex": 1,
           "itemType": "class",
-          "title": "Week 01: Graph Representation & Traversal",
+          "title": "Class 14: Graph Representation & Traversal",
           "targetDurationMinutes": 120,
           "topicBullets": [
             "Graph terminology, directed/undirected & weights",
@@ -890,12 +1055,12 @@
             "Graph input modeling & complexity"
           ],
           "learningInsights": {
-            "whyLearn": "Week 01: Graph Representation & Traversal establishes why Graph terminology, directed/undirected & weights and Adjacency matrix vs adjacency list matter in real professional work.",
+            "whyLearn": "Cities and roads, people and friendships, squares of a maze: draw them as points and lines and one small piece of code explores them all. The real step is seeing the graph in a story that never mentions the word.",
             "practicalConnection": "Graph traversal is the backbone of navigation, social networks, dependency scheduling and grid search.",
             "applications": [
-              "Graph terminology, directed/undirected & weights in production or applied projects",
-              "Adjacency matrix vs adjacency list in production or applied projects",
-              "BFS traversal & shortest path in unweighted graphs in production or applied projects"
+              "Find the fewest bus changes between two stops",
+              "Count separate islands or rooms on a grid map",
+              "Put courses in an order that respects what must come first"
             ],
             "outcome": "Represent graphs and implement BFS/DFS across adjacency lists and grids."
           },
@@ -904,18 +1069,51 @@
           "assignment": null
         },
         {
-          "key": "m05-i02-assignment-09-grid-graph-traversal-lab-bfs-dfs-connected-compone",
+          "key": "m05-i01-practice-see-the-graph-hidden-in-a-story",
           "orderIndex": 2,
           "itemType": "assignment",
-          "title": "Assignment 09: Grid & Graph Traversal Lab — BFS/DFS & Connected Components",
-          "targetDurationMinutes": 30,
+          "title": "Practice 14: See the graph hidden in a story",
+          "targetDurationMinutes": 60,
           "topicBullets": [],
           "learningInsights": null,
-          "instructionMarkdown": "Implement BFS and DFS over adjacency lists and 2D grids, count connected components/islands, compute unweighted shortest paths and output a topological order for a DAG. Submit source, visual traces and complexity notes.",
+          "instructionMarkdown": "Cities and roads, people and friendships, a maze: all are points and lines. The real step is seeing the graph in a story that never says the word. C++.\n1. Store a small graph of eight nodes as an adjacency list, built from a list of edges.\n2. Print a breadth-first and a depth-first order from a chosen start node.\n3. Count the separate groups in the graph, so you could count islands or rooms.\n4. On a small grid with some blocked squares, find the fewest steps between two cells with breadth-first search.\n5. For one of the tasks, write the two sentences that translate the story into nodes and edges.\nHand in: the C++ file, the two traversal orders, the group count and the grid path length.\nGo further: print the actual shortest path on the grid, not only its length.",
           "pluginData": null,
           "assignment": {
             "type": "optional_assignment",
-            "prompt": "Implement BFS and DFS over adjacency lists and 2D grids, count connected components/islands, compute unweighted shortest paths and output a topological order for a DAG. Submit source, visual traces and complexity notes.",
+            "prompt": "Cities and roads, people and friendships, a maze: all are points and lines. The real step is seeing the graph in a story that never says the word. C++.\n1. Store a small graph of eight nodes as an adjacency list, built from a list of edges.\n2. Print a breadth-first and a depth-first order from a chosen start node.\n3. Count the separate groups in the graph, so you could count islands or rooms.\n4. On a small grid with some blocked squares, find the fewest steps between two cells with breadth-first search.\n5. For one of the tasks, write the two sentences that translate the story into nodes and edges.\nHand in: the C++ file, the two traversal orders, the group count and the grid path length.\nGo further: print the actual shortest path on the grid, not only its length.",
+            "rubric": [
+              {
+                "criterion": "The graph is built correctly from the edge list",
+                "points": 25
+              },
+              {
+                "criterion": "Both traversal orders are correct from the chosen start",
+                "points": 25
+              },
+              {
+                "criterion": "The group count and the grid path length are correct",
+                "points": 25
+              },
+              {
+                "criterion": "The story-to-graph translation is stated clearly for one task",
+                "points": 25
+              }
+            ]
+          }
+        },
+        {
+          "key": "m05-i02-assignment-09-grid-graph-traversal-lab-bfs-dfs-connected-compone",
+          "orderIndex": 3,
+          "itemType": "assignment",
+          "title": "Assignment 09: Grid & Graph Traversal Lab — BFS/DFS & Connected Components",
+          "targetDurationMinutes": 120,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Traverse graphs and grids, count what is connected, and put tasks in a workable order. C++.\n1. Implement breadth-first and depth-first search over an adjacency list and over a 2D grid.\n2. Count connected components and, on a grid, count islands.\n3. Compute the fewest edges between two nodes in an unweighted graph and print the path.\n4. Produce a topological order for a small set of course requirements, and report clearly when a cycle makes it impossible.\n5. Write the big-O cost of each part and a short trace of one breadth-first search.\nHand in: the source, the outputs for each part, the cycle report, and your complexity notes.\nGo further: solve the same shortest-path task on a grid with a few walls and compare the result with the graph version.",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "Traverse graphs and grids, count what is connected, and put tasks in a workable order. C++.\n1. Implement breadth-first and depth-first search over an adjacency list and over a 2D grid.\n2. Count connected components and, on a grid, count islands.\n3. Compute the fewest edges between two nodes in an unweighted graph and print the path.\n4. Produce a topological order for a small set of course requirements, and report clearly when a cycle makes it impossible.\n5. Write the big-O cost of each part and a short trace of one breadth-first search.\nHand in: the source, the outputs for each part, the cycle report, and your complexity notes.\nGo further: solve the same shortest-path task on a grid with a few walls and compare the result with the graph version.",
             "rubric": [
               {
                 "criterion": "BFS/DFS correctness on graphs and grids",
@@ -938,9 +1136,9 @@
         },
         {
           "key": "m05-i03-week-02-cycle-detection-dijkstra",
-          "orderIndex": 3,
+          "orderIndex": 4,
           "itemType": "class",
-          "title": "Week 02: Cycle Detection & Dijkstra",
+          "title": "Class 15: Cycle Detection & Dijkstra",
           "targetDurationMinutes": 120,
           "topicBullets": [
             "Cycle detection in undirected graphs",
@@ -953,12 +1151,12 @@
             "Complexity analysis of shortest-path variants"
           ],
           "learningInsights": {
-            "whyLearn": "Week 02: Cycle Detection & Dijkstra establishes why Cycle detection in undirected graphs and Cycle detection in directed graphs matter in real professional work.",
+            "whyLearn": "Breadth-first search finds the fewest stops, but the fewest stops are not always the quickest way. Dijkstra fixes that, and one negative weight can make its answer wrong, so you need to know when not to use it.",
             "practicalConnection": "Cycle detection prevents infinite loops and invalid plans; Dijkstra solves weighted shortest paths at scale.",
             "applications": [
-              "Cycle detection in undirected graphs in production or applied projects",
-              "Cycle detection in directed graphs in production or applied projects",
-              "Bipartite checking & coloring in production or applied projects"
+              "Work out the cheapest delivery route when every road has a cost",
+              "Warn a user when two spreadsheet cells depend on each other in a circle",
+              "Print the route itself and not only its length"
             ],
             "outcome": "Detect graph cycles and compute weighted shortest paths using Dijkstra with a priority queue."
           },
@@ -967,10 +1165,43 @@
           "assignment": null
         },
         {
+          "key": "m05-i03-practice-know-when-the-fewest-stops-is-not-the-cheapest-way",
+          "orderIndex": 5,
+          "itemType": "assignment",
+          "title": "Practice 15: Know when the fewest stops is not the cheapest way",
+          "targetDurationMinutes": 75,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Breadth-first search finds the fewest stops, but not the cheapest route when roads have different costs. You meet Dijkstra and its one blind spot. C++.\n1. Build a small weighted graph of six nodes from a list of edges with costs.\n2. Find the cheapest cost from one node to all others with Dijkstra, using a priority queue.\n3. Reconstruct and print the actual cheapest route to one chosen node, not only its cost.\n4. On a directed graph with A to B 2, A to C 5, C to B -4 and B to D 1, run a Dijkstra that finishes each node only once. Show that it reports 3 for D although 2 is right, and say why.\n5. Detect whether a directed graph has a cycle, and say why that matters for ordering tasks.\nHand in: the C++ file, the cost table, the printed route, and your note on the negative edge.\nGo further: warn when two spreadsheet cells depend on each other in a circle, using your cycle check.",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "Breadth-first search finds the fewest stops, but not the cheapest route when roads have different costs. You meet Dijkstra and its one blind spot. C++.\n1. Build a small weighted graph of six nodes from a list of edges with costs.\n2. Find the cheapest cost from one node to all others with Dijkstra, using a priority queue.\n3. Reconstruct and print the actual cheapest route to one chosen node, not only its cost.\n4. On a directed graph with A to B 2, A to C 5, C to B -4 and B to D 1, run a Dijkstra that finishes each node only once. Show that it reports 3 for D although 2 is right, and say why.\n5. Detect whether a directed graph has a cycle, and say why that matters for ordering tasks.\nHand in: the C++ file, the cost table, the printed route, and your note on the negative edge.\nGo further: warn when two spreadsheet cells depend on each other in a circle, using your cycle check.",
+            "rubric": [
+              {
+                "criterion": "Dijkstra gives the correct cheapest costs on the test graph",
+                "points": 25
+              },
+              {
+                "criterion": "The route to one node is reconstructed and printed",
+                "points": 25
+              },
+              {
+                "criterion": "The negative-edge example shows Dijkstra failing, with a reason",
+                "points": 25
+              },
+              {
+                "criterion": "The cycle check is correct and its use for ordering is explained",
+                "points": 25
+              }
+            ]
+          }
+        },
+        {
           "key": "m05-i04-week-03-bellman-ford-floyd-warshall-algorithm-dsu",
-          "orderIndex": 4,
+          "orderIndex": 6,
           "itemType": "class",
-          "title": "Week 03: Bellman-Ford, Floyd-Warshall Algorithm & DSU",
+          "title": "Class 16: Bellman-Ford, Floyd-Warshall Algorithm & DSU",
           "targetDurationMinutes": 120,
           "topicBullets": [
             "Bellman-Ford relaxation & negative cycles",
@@ -983,12 +1214,12 @@
             "Choosing shortest path algorithm by constraints"
           ],
           "learningInsights": {
-            "whyLearn": "Week 03: Bellman-Ford, Floyd-Warshall Algorithm & DSU establishes why Bellman-Ford relaxation & negative cycles and Floyd-Warshall all-pairs shortest paths matter in real professional work.",
+            "whyLearn": "Real costs can be negative, for example a discount or a gain, and then Dijkstra no longer helps. With three more tools you can handle that case, compare every pair of places and answer \"are these two connected\" almost instantly.",
             "practicalConnection": "Bellman-Ford, Floyd-Warshall and DSU cover negative edges, all-pairs paths and connectivity audits.",
             "applications": [
-              "Bellman-Ford relaxation & negative cycles in production or applied projects",
-              "Floyd-Warshall all-pairs shortest paths in production or applied projects",
-              "Path reconstruction in Floyd-Warshall in production or applied projects"
+              "Spot a chain of currency exchanges that ends with more money than it started",
+              "Fill a distance table between all branches of a small company",
+              "Track which computers belong to the same network while cables are added"
             ],
             "outcome": "Apply Bellman-Ford, Floyd-Warshall and DSU to weighted graph and cycle problems."
           },
@@ -998,17 +1229,17 @@
         },
         {
           "key": "m05-i05-assignment-10-weighted-shortest-path-dijkstra-bellman-ford-floyd",
-          "orderIndex": 5,
+          "orderIndex": 7,
           "itemType": "assignment",
           "title": "Assignment 10: Weighted Shortest Path — Dijkstra, Bellman-Ford, Floyd-Warshall & DSU Cycle Auditor",
-          "targetDurationMinutes": 30,
+          "targetDurationMinutes": 120,
           "topicBullets": [],
           "learningInsights": null,
-          "instructionMarkdown": "Build a weighted graph solver supporting Dijkstra, Bellman-Ford with negative-cycle detection, Floyd-Warshall all-pairs distances and DSU cycle auditing. Compare outputs across algorithms on shared test graphs.",
+          "instructionMarkdown": "Shortest paths when costs can be negative, all pairs at once, and fast \"are these connected\" answers. C++.\n1. Implement Bellman-Ford and use it to detect a negative cycle; report it clearly when present.\n2. Implement Floyd-Warshall for all-pairs distances on a small graph and reconstruct one path.\n3. Implement a disjoint-set structure with union by size and path compression.\n4. Use the disjoint set to track which computers belong to the same network as cables are added one by one, and report every cable that closes a cycle because both ends were already connected.\n5. Run Dijkstra, Bellman-Ford and Floyd-Warshall on one shared test graph and compare their results and when each one fits.\nHand in: the source, the outputs of all three algorithms on the shared graph, the negative-cycle report, and the network-connection trace.\nGo further: find a chain of currency exchanges that ends with more money than it started, using the negative-cycle idea. Take minus the logarithm of each rate as the edge cost.",
           "pluginData": null,
           "assignment": {
             "type": "optional_assignment",
-            "prompt": "Build a weighted graph solver supporting Dijkstra, Bellman-Ford with negative-cycle detection, Floyd-Warshall all-pairs distances and DSU cycle auditing. Compare outputs across algorithms on shared test graphs.",
+            "prompt": "Shortest paths when costs can be negative, all pairs at once, and fast \"are these connected\" answers. C++.\n1. Implement Bellman-Ford and use it to detect a negative cycle; report it clearly when present.\n2. Implement Floyd-Warshall for all-pairs distances on a small graph and reconstruct one path.\n3. Implement a disjoint-set structure with union by size and path compression.\n4. Use the disjoint set to track which computers belong to the same network as cables are added one by one, and report every cable that closes a cycle because both ends were already connected.\n5. Run Dijkstra, Bellman-Ford and Floyd-Warshall on one shared test graph and compare their results and when each one fits.\nHand in: the source, the outputs of all three algorithms on the shared graph, the negative-cycle report, and the network-connection trace.\nGo further: find a chain of currency exchanges that ends with more money than it started, using the negative-cycle idea. Take minus the logarithm of each rate as the edge cost.",
             "rubric": [
               {
                 "criterion": "Dijkstra and Bellman-Ford correctness",
@@ -1031,9 +1262,9 @@
         },
         {
           "key": "m05-i06-week-04-dynamic-programming-0-1-knapsack",
-          "orderIndex": 6,
+          "orderIndex": 8,
           "itemType": "class",
-          "title": "Week 04: Dynamic Programming, 0-1 Knapsack",
+          "title": "Class 17: Dynamic Programming, 0-1 Knapsack",
           "targetDurationMinutes": 120,
           "topicBullets": [
             "DP intuition: overlapping subproblems & optimal substructure",
@@ -1046,12 +1277,12 @@
             "DP debugging: state definition & base cases"
           ],
           "learningInsights": {
-            "whyLearn": "Week 04: Dynamic Programming, 0-1 Knapsack establishes why DP intuition: overlapping subproblems & optimal substructure and Memoization vs tabulation matter in real professional work.",
+            "whyLearn": "Many learners fear this topic because they look for a formula. The real work is one sentence, what does dp[i][w] mean, and once that sentence is right the code is short.",
             "practicalConnection": "Dynamic programming turns exponential search into polynomial optimization for resource allocation problems.",
             "applications": [
-              "DP intuition: overlapping subproblems & optimal substructure in production or applied projects",
-              "Memoization vs tabulation in production or applied projects",
-              "1D DP: climbing stairs, house robber & coin change in production or applied projects"
+              "Choose which parcels to load when the van has a weight limit",
+              "Pay an amount with the fewest coins when the greedy way fails",
+              "Decide which small projects to do with a fixed number of hours"
             ],
             "outcome": "Formulate DP states and solve 0-1 knapsack and foundational optimization problems."
           },
@@ -1060,8 +1291,41 @@
           "assignment": null
         },
         {
+          "key": "m05-i06-practice-write-the-one-sentence-that-unlocks-a-dp",
+          "orderIndex": 9,
+          "itemType": "assignment",
+          "title": "Practice 17: Write the one sentence that unlocks a DP",
+          "targetDurationMinutes": 75,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "People fear dynamic programming because they hunt for a formula. The real work is one sentence: what does the table entry mean. C++.\n1. Start from the slow recursion for the 0-1 knapsack and say out loud what it recomputes.\n2. Write the meaning of dp[i][w] in one clear sentence before you write any code.\n3. Fill the table for a small set of parcels with weights and values and a van limit, and read off the best value.\n4. Recover which parcels were chosen by walking back through the table.\n5. Solve one more small DP, the fewest coins for an amount where the greedy way fails (coins 1, 3, 4 and amount 6), and state its table meaning too.\nHand in: the C++ file, the two one-sentence meanings, the filled knapsack result and the chosen parcels.\nGo further: reduce the knapsack to a single-row table and explain why the inner loop must run backwards.",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "People fear dynamic programming because they hunt for a formula. The real work is one sentence: what does the table entry mean. C++.\n1. Start from the slow recursion for the 0-1 knapsack and say out loud what it recomputes.\n2. Write the meaning of dp[i][w] in one clear sentence before you write any code.\n3. Fill the table for a small set of parcels with weights and values and a van limit, and read off the best value.\n4. Recover which parcels were chosen by walking back through the table.\n5. Solve one more small DP, the fewest coins for an amount where the greedy way fails (coins 1, 3, 4 and amount 6), and state its table meaning too.\nHand in: the C++ file, the two one-sentence meanings, the filled knapsack result and the chosen parcels.\nGo further: reduce the knapsack to a single-row table and explain why the inner loop must run backwards.",
+            "rubric": [
+              {
+                "criterion": "The meaning of dp[i][w] is stated in one correct sentence",
+                "points": 25
+              },
+              {
+                "criterion": "The knapsack value is correct for the test parcels",
+                "points": 25
+              },
+              {
+                "criterion": "The chosen parcels are recovered from the table",
+                "points": 25
+              },
+              {
+                "criterion": "The coin problem is solved with its own stated table meaning",
+                "points": 25
+              }
+            ]
+          }
+        },
+        {
           "key": "m05-i07-milestone-04-quiz-introduction-to-algorithms",
-          "orderIndex": 7,
+          "orderIndex": 10,
           "itemType": "quiz",
           "title": "Milestone 04 Quiz: Introduction to Algorithms",
           "targetDurationMinutes": 20,
@@ -1073,17 +1337,17 @@
         },
         {
           "key": "m05-i08-final-capstone-graph-navigation-dp-resource-optimization-engine",
-          "orderIndex": 8,
+          "orderIndex": 11,
           "itemType": "capstone",
           "title": "Final Capstone: Graph Navigation & DP Resource Optimization Engine",
-          "targetDurationMinutes": 120,
+          "targetDurationMinutes": 600,
           "topicBullets": [],
           "learningInsights": null,
-          "instructionMarkdown": "Build an integrated graph navigation and DP resource optimization engine combining graph traversal, Dijkstra/Bellman-Ford shortest paths, DSU connectivity checks and knapsack/subset DP optimization. Include visual traces, complexity analysis, tests and a README. Submit source code and demo evidence.",
+          "instructionMarkdown": "Build one C++ program that joins the graph and dynamic-programming ideas of the course into a small route-and-resource planner, with tests and a clear write-up.\n1. Model a small transport map as a weighted graph read from a file: nodes are places, edges have a cost. Write one edge per line (from, to, cost); std::ifstream reads it just like cin.\n2. Offer shortest paths two ways: Dijkstra for non-negative costs, and Bellman-Ford that also reports a negative cycle. Reconstruct and print the route, not only its cost.\n3. Use a disjoint-set structure to answer whether two places are connected, updated as links are added.\n4. Add a resource step: given a budget and a list of deliveries each with a cost and a value, choose the set with the best total value using knapsack dynamic programming, and show which were chosen.\n5. Validate inputs and handle the awkward cases: an unreachable place, an empty graph, a budget of zero.\n6. Write tests that cover each part, including a negative cycle and an unreachable node, and a short trace of one run.\n7. Write the complexity of each part and a README with build steps, how to run, and a sample session.\nHand in: the source files, the test suite, the complexity notes and the README with a full sample run.\nGo further: add a second objective, for example the fewest stops among all cheapest routes, and explain how you combined the two.",
           "pluginData": null,
           "assignment": {
             "type": "final_capstone",
-            "prompt": "Build an integrated graph navigation and DP resource optimization engine combining graph traversal, Dijkstra/Bellman-Ford shortest paths, DSU connectivity checks and knapsack/subset DP optimization. Include visual traces, complexity analysis, tests and a README. Submit source code and demo evidence.",
+            "prompt": "Build one C++ program that joins the graph and dynamic-programming ideas of the course into a small route-and-resource planner, with tests and a clear write-up.\n1. Model a small transport map as a weighted graph read from a file: nodes are places, edges have a cost. Write one edge per line (from, to, cost); std::ifstream reads it just like cin.\n2. Offer shortest paths two ways: Dijkstra for non-negative costs, and Bellman-Ford that also reports a negative cycle. Reconstruct and print the route, not only its cost.\n3. Use a disjoint-set structure to answer whether two places are connected, updated as links are added.\n4. Add a resource step: given a budget and a list of deliveries each with a cost and a value, choose the set with the best total value using knapsack dynamic programming, and show which were chosen.\n5. Validate inputs and handle the awkward cases: an unreachable place, an empty graph, a budget of zero.\n6. Write tests that cover each part, including a negative cycle and an unreachable node, and a short trace of one run.\n7. Write the complexity of each part and a README with build steps, how to run, and a sample session.\nHand in: the source files, the test suite, the complexity notes and the README with a full sample run.\nGo further: add a second objective, for example the fewest stops among all cheapest routes, and explain how you combined the two.",
             "rubric": [
               {
                 "criterion": "Graph modeling and traversal correctness",
@@ -1110,7 +1374,7 @@
         },
         {
           "key": "m05-i09-professor-tou-live-technical-coding-interview",
-          "orderIndex": 9,
+          "orderIndex": 12,
           "itemType": "mock_interview",
           "title": "Professor Tou Live Technical Coding Interview",
           "targetDurationMinutes": 30,
@@ -1124,8 +1388,8 @@
     },
     {
       "orderIndex": 6,
-      "title": "Bonus Week — Advanced Algorithms",
-      "mission": "Bonus Week — Advanced Algorithms",
+      "title": "Bonus — Advanced Algorithms",
+      "mission": "Bonus — Advanced Algorithms",
       "isCareerPrep": false,
       "learningObjectives": [
         "Extend core DSA patterns to advanced knapsack, sorting, LCS and MST problems."
@@ -1135,7 +1399,7 @@
           "key": "m06-i01-bonus-week-knapsack-variation-merge-sort-lcs-mst",
           "orderIndex": 1,
           "itemType": "class",
-          "title": "Bonus Week: Knapsack Variation, Merge Sort, LCS, MST",
+          "title": "Class 18: Knapsack Variation, Merge Sort, LCS, MST",
           "targetDurationMinutes": 120,
           "topicBullets": [
             "Unbounded & bounded knapsack variations",
@@ -1148,12 +1412,12 @@
             "Selecting advanced patterns in interviews"
           ],
           "learningInsights": {
-            "whyLearn": "Bonus Week: Knapsack Variation, Merge Sort, LCS, MST establishes why Unbounded & bounded knapsack variations and Merge sort divide & conquer matter in real professional work.",
+            "whyLearn": "These four look unrelated, yet each is a small change to something you already know: a loop direction, a merge step, a table over two texts, a sorted list of edges. Spotting the relation saves you from learning them by heart.",
             "practicalConnection": "Bonus advanced patterns appear frequently in coding interviews, competitive programming and real optimization systems.",
             "applications": [
-              "Unbounded & bounded knapsack variations in production or applied projects",
-              "Merge sort divide & conquer in production or applied projects",
-              "Merge sort complexity & inversion counting in production or applied projects"
+              "Show the differences between two versions of a text, as a diff tool does",
+              "Connect all buildings of a campus with the least cable",
+              "Count how far a ranking is from the correct order with merge sort"
             ],
             "outcome": "Recognize and implement knapsack variants, merge sort, LCS and MST algorithms."
           },
@@ -1162,10 +1426,43 @@
           "assignment": null
         },
         {
-          "key": "m06-i02-bonus-week-advanced-algorithms-checkpoint",
+          "key": "m06-i01-practice-see-four-hard-looking-topics-as-small-variations",
           "orderIndex": 2,
+          "itemType": "assignment",
+          "title": "Practice 18: See four hard-looking topics as small variations",
+          "targetDurationMinutes": 75,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "These four look unrelated, yet each is a small change to something you know: a merge step, a table over two texts, a sorted list of edges. Spotting that saves rote learning. C++.\n1. Implement merge sort and, during the merge, count how many pairs are out of order (inversions) in a list.\n2. Compute the longest common subsequence of two short words with a table, and say what each cell means.\n3. Build a minimum spanning tree of a small weighted graph with Kruskal, reusing your disjoint-set structure.\n4. Solve one knapsack variation, for example unlimited copies of each item, and note the one change from the 0-1 version.\n5. For each of the four, write one line on which earlier idea it is built from.\nHand in: the C++ file, the outputs of all four parts, and your four one-line connections.\nGo further: show the differences between two versions of a short text, as a diff tool does, using the subsequence table.",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "These four look unrelated, yet each is a small change to something you know: a merge step, a table over two texts, a sorted list of edges. Spotting that saves rote learning. C++.\n1. Implement merge sort and, during the merge, count how many pairs are out of order (inversions) in a list.\n2. Compute the longest common subsequence of two short words with a table, and say what each cell means.\n3. Build a minimum spanning tree of a small weighted graph with Kruskal, reusing your disjoint-set structure.\n4. Solve one knapsack variation, for example unlimited copies of each item, and note the one change from the 0-1 version.\n5. For each of the four, write one line on which earlier idea it is built from.\nHand in: the C++ file, the outputs of all four parts, and your four one-line connections.\nGo further: show the differences between two versions of a short text, as a diff tool does, using the subsequence table.",
+            "rubric": [
+              {
+                "criterion": "Merge sort is correct and the inversion count matches the data",
+                "points": 25
+              },
+              {
+                "criterion": "The subsequence table is correct and its cells are explained",
+                "points": 25
+              },
+              {
+                "criterion": "The spanning tree is correct and reuses the disjoint set",
+                "points": 25
+              },
+              {
+                "criterion": "The knapsack variation works and the four connections are sound",
+                "points": 25
+              }
+            ]
+          }
+        },
+        {
+          "key": "m06-i02-bonus-week-advanced-algorithms-checkpoint",
+          "orderIndex": 3,
           "itemType": "quiz",
-          "title": "Bonus Week — Advanced Algorithms checkpoint",
+          "title": "Bonus — Advanced Algorithms checkpoint",
           "targetDurationMinutes": 20,
           "topicBullets": [],
           "learningInsights": null,

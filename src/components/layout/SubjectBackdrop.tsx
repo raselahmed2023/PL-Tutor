@@ -36,6 +36,49 @@ const curve = (
   </svg>
 );
 
+const flask = (
+  <svg viewBox="0 0 84 104" {...lines}>
+    <path className={styles.liquid} d="M20 66Q31 60 42 66T64 66L76 90Q79 100 68 100H16Q5 100 8 90Z" />
+    <path d="M30 4H54M33 4V38L8 90Q5 100 16 100H68Q79 100 76 90L51 38V4M20 66Q31 60 42 66T64 66" />
+    <g className={styles.bubbles}>
+      <circle cx="32" cy="92" r="3" /><circle cx="46" cy="94" r="2" /><circle cx="57" cy="91" r="2.6" /><circle cx="41" cy="58" r="1.8" />
+    </g>
+  </svg>
+);
+const tubes = (
+  <svg viewBox="0 0 96 84" {...lines}>
+    <path className={styles.liquid} d="M21 40H39V70Q39 79 30 79T21 70Z" />
+    <path className={styles.liquid} d="M57 54H75V70Q75 79 66 79T57 70Z" />
+    <path className={styles.guide} d="M4 28H21M39 28H57M75 28H92" />
+    <path d="M17 5H43M21 5V70Q21 79 30 79T39 70V5M53 5H79M57 5V70Q57 79 66 79T75 70V5M21 40H39M57 54H75" />
+    <g className={styles.bubbles}>
+      <circle cx="28" cy="72" r="2.2" /><circle cx="33" cy="66" r="1.6" /><circle cx="64" cy="73" r="1.8" /><circle cx="69" cy="69" r="2.2" />
+    </g>
+  </svg>
+);
+const atom = (
+  <svg viewBox="0 0 100 100" {...lines}>
+    <ellipse className={styles.guide} cx="50" cy="50" rx="46" ry="17" transform="rotate(60 50 50)" />
+    <ellipse className={styles.guide} cx="50" cy="50" rx="46" ry="17" transform="rotate(120 50 50)" />
+    <ellipse className={styles.drawn} cx="50" cy="50" rx="46" ry="17" pathLength={1} />
+    <circle cx="50" cy="50" r="4.5" />
+  </svg>
+);
+const helix = (
+  <svg viewBox="0 0 44 128" {...lines}>
+    <path className={styles.guide} d="M7 8H37M11 16H33M11 32H33M7 40H37M7 48H37M11 56H33M11 72H33M7 80H37M7 88H37M11 96H33M11 112H33M7 120H37" />
+    <path d="M38 4C38 24 6 24 6 44S38 64 38 84S6 104 6 124" />
+    <path className={styles.drawn} pathLength={1} d="M6 4C6 24 38 24 38 44S6 64 6 84S38 104 38 124" />
+  </svg>
+);
+const palette = (
+  <svg viewBox="0 0 100 90" {...lines}>
+    <path d="M50 6C22 6 5 24 5 46S23 84 44 84C53 84 54 77 51 71S52 59 62 59H80C90 59 95 53 95 44C95 22 75 6 50 6Z" />
+    <path className={styles.liquid} d="M31 29A5.5 5.5 0 1 1 30.9 29M51 17A5.5 5.5 0 1 1 50.9 17M73 24A5.5 5.5 0 1 1 72.9 24M23 49A5.5 5.5 0 1 1 22.9 49" />
+    <path className={styles.guide} d="M31 29A5.5 5.5 0 1 1 30.9 29M51 17A5.5 5.5 0 1 1 50.9 17M73 24A5.5 5.5 0 1 1 72.9 24M23 49A5.5 5.5 0 1 1 22.9 49" />
+  </svg>
+);
+
 interface Mark {
   show: ReactNode;
   kind?: "math" | "code" | "term";
@@ -71,6 +114,16 @@ const marks: Mark[] = [
   { show: "∞", kind: "math", size: 40, at: [76, 93], roomy: "low" },
 ];
 
+/** Every mark moves in its own time, so the marks never move together. */
+function drift(index: number) {
+  return {
+    "--turn": `${(index % 5) * 3 - 6}deg`,
+    "--rise": `${index % 2 ? 16 : -18}px`,
+    "--time": `${15 + (index * 7) % 12}s`,
+    "--wait": `${-(index * 5) % 19}s`,
+  };
+}
+
 /** Numbers, code, math, business and art, floating softly behind a page that is otherwise empty. */
 export function SubjectBackdrop() {
   return (
@@ -85,14 +138,67 @@ export function SubjectBackdrop() {
           style={{
             "--x": `${at[0]}%`, "--y": `${at[1]}%`, "--size": size,
             ...(phone && { "--phone-x": `${phone[0]}%`, "--phone-y": `${phone[1]}%`, "--phone-size": phone[2] }),
-            "--turn": `${(index % 5) * 3 - 6}deg`,
-            "--rise": `${index % 2 ? 16 : -18}px`,
-            "--time": `${15 + (index * 7) % 12}s`,
-            "--wait": `${-(index * 5) % 19}s`,
+            ...drift(index),
           } as CSSProperties}
         >
           {show}
         </span>
+      ))}
+    </div>
+  );
+}
+
+interface SideMark extends Pick<Mark, "show" | "kind" | "size" | "accent"> {
+  /** Center in percent of the strip beside the page. */
+  at: [x: number, y: number];
+  /** Left out in a narrow strip or in a low window. */
+  roomy?: "narrow" | "low";
+}
+
+const sides: SideMark[][] = [
+  [
+    { show: flask, size: 80, at: [50, 11] },
+    { show: "2H₂ + O₂ → 2H₂O", kind: "math", size: 16, at: [50, 22], roomy: "narrow" },
+    { show: "KPI", kind: "term", size: 13, at: [36, 28], accent: true, roomy: "low" },
+    { show: growth, size: 98, at: [51, 39] },
+    { show: "π", kind: "math", size: 44, at: [68, 51] },
+    { show: "{ }", kind: "code", size: 22, at: [30, 57], accent: true, roomy: "low" },
+    { show: palette, size: 86, at: [50, 68] },
+    { show: "E = mc²", kind: "math", size: 22, at: [47, 79], roomy: "narrow" },
+    { show: helix, size: 34, at: [60, 91] },
+  ],
+  [
+    { show: spiral, size: 102, at: [50, 10] },
+    { show: "H₂O", kind: "math", size: 24, at: [34, 21], accent: true },
+    { show: atom, size: 90, at: [51, 33] },
+    { show: "P&L", kind: "term", size: 13, at: [64, 46], roomy: "low" },
+    { show: curve, size: 96, at: [50, 56] },
+    { show: "∑", kind: "math", size: 38, at: [32, 67] },
+    { show: tubes, size: 86, at: [50, 79] },
+    { show: "ROI", kind: "term", size: 13, at: [66, 89], accent: true, roomy: "low" },
+    { show: "</>", kind: "code", size: 18, at: [36, 95] },
+  ],
+];
+
+/** The same soft drawings, with the reactions of a small lab, in the empty strips left and right of a page. They stay there while the page scrolls. */
+export function SideBackdrop() {
+  return (
+    <div className={styles.sides} aria-hidden="true">
+      {sides.map((marksOfSide, side) => (
+        <div key={side} className={styles.side}>
+          {marksOfSide.map(({ show, kind, size, at, accent, roomy }, index) => (
+            <span
+              key={index}
+              className={[
+                styles.mark, kind ? styles[kind] : styles.figure, accent && styles.accent,
+                roomy === "narrow" && styles.notWhenNarrow, roomy === "low" && styles.notWhenLow,
+              ].filter(Boolean).join(" ")}
+              style={{ "--x": `${at[0]}%`, "--y": `${at[1]}%`, "--size": size, ...drift(index + side * 4) } as CSSProperties}
+            >
+              {show}
+            </span>
+          ))}
+        </div>
       ))}
     </div>
   );

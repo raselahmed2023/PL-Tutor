@@ -8,62 +8,128 @@
       "title": "Class 01: AI vs. Regular System Design, Tokens, BPE & QKV Recap",
       "resources": [
         {
-          "title": "The Illustrated Transformer",
-          "url": "https://jalammar.github.io/illustrated-transformer/",
-          "source": "Jay Alammar",
-          "summary": "Visual step-by-step blog walkthrough of multi-head self-attention, positional encoding, and transformers.",
+          "title": "Building A Generative AI Platform",
+          "url": "https://huyenchip.com/2024/07/25/genai-platform.html",
+          "source": "Chip Huyen",
+          "summary": "How a single model call grows into a system with context, guardrails, router, cache and monitoring.",
           "type": "blog"
         },
         {
-          "title": "vLLM Documentation: High-Throughput LLM Serving",
-          "url": "https://docs.vllm.ai/en/latest/",
-          "source": "vLLM Docs",
-          "summary": "Official reference on PagedAttention, continuous batching, quantization formats, and GPU inference optimization.",
+          "title": "Transformer Explainer",
+          "url": "https://poloclub.github.io/transformer-explainer/",
+          "source": "Georgia Tech",
+          "summary": "An interactive picture of tokens, query, key and value, and how the next word is chosen.",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m01-i01-practice-count-tokens-and-follow-one-request",
+      "moduleOrder": 1,
+      "itemOrder": 2,
+      "title": "Practice 01: Count tokens and follow one request",
+      "resources": [
+        {
+          "title": "tiktoken",
+          "url": "https://github.com/openai/tiktoken",
+          "source": "OpenAI on GitHub",
+          "summary": "A fast tokenizer for Python with short examples, to count the tokens of a text on your computer.",
           "type": "docs"
+        },
+        {
+          "title": "Transformer Explainer",
+          "url": "https://poloclub.github.io/transformer-explainer/",
+          "source": "Georgia Tech",
+          "summary": "An interactive picture of tokens, query, key and value, and how the next word is chosen.",
+          "type": "guide"
         }
       ]
     },
     {
       "itemKey": "m01-i02-class-02-inference-engines-vllm-sglang-tensorrt-llm-tgi-llama-cp",
       "moduleOrder": 1,
-      "itemOrder": 2,
+      "itemOrder": 3,
       "title": "Class 02: Inference Engines — vLLM, SGLang, TensorRT-LLM, TGI, llama.cpp, GGUF & Ollama",
       "resources": [
         {
-          "title": "vLLM Documentation: High-Throughput LLM Serving",
-          "url": "https://docs.vllm.ai/en/latest/",
-          "source": "vLLM Docs",
-          "summary": "Official reference on PagedAttention, continuous batching, quantization formats, and GPU inference optimization.",
-          "type": "docs"
+          "title": "Choosing the Right Inference Framework",
+          "url": "https://handbook.modular.com/getting-started/choosing-the-right-inference-framework/",
+          "source": "LLM Inference Handbook",
+          "summary": "vLLM, SGLang, TensorRT-LLM, llama.cpp and Ollama compared by the job they are made for.",
+          "type": "guide"
         },
         {
-          "title": "The Illustrated Transformer",
-          "url": "https://jalammar.github.io/illustrated-transformer/",
-          "source": "Jay Alammar",
-          "summary": "Visual step-by-step blog walkthrough of multi-head self-attention, positional encoding, and transformers.",
-          "type": "blog"
+          "title": "GGUF",
+          "url": "https://huggingface.co/docs/hub/gguf",
+          "source": "Hugging Face",
+          "summary": "The model file format of llama.cpp and Ollama, with a table of its quantization types.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m01-i02-practice-run-one-model-in-two-sizes",
+      "moduleOrder": 1,
+      "itemOrder": 4,
+      "title": "Practice 02: Run one model in two sizes",
+      "resources": [
+        {
+          "title": "Quickstart",
+          "url": "https://docs.ollama.com/quickstart",
+          "source": "Ollama",
+          "summary": "How to install Ollama and run an open model on your own computer.",
+          "type": "guide"
+        },
+        {
+          "title": "Choosing the Right Inference Framework",
+          "url": "https://handbook.modular.com/getting-started/choosing-the-right-inference-framework/",
+          "source": "LLM Inference Handbook",
+          "summary": "vLLM, SGLang, TensorRT-LLM, llama.cpp and Ollama compared by the job they are made for.",
+          "type": "guide"
         }
       ]
     },
     {
       "itemKey": "m01-i03-class-03-ai-hardware-inference-metrics-gpu-hbm-tpu-lpu-sram-ttft",
       "moduleOrder": 1,
-      "itemOrder": 3,
+      "itemOrder": 5,
       "title": "Class 03: AI Hardware & Inference Metrics — GPU HBM, TPU, LPU SRAM, TTFT, TPS, TPOT & Token Billing",
       "resources": [
         {
-          "title": "The Illustrated Transformer",
-          "url": "https://jalammar.github.io/illustrated-transformer/",
-          "source": "Jay Alammar",
-          "summary": "Visual step-by-step blog walkthrough of multi-head self-attention, positional encoding, and transformers.",
-          "type": "blog"
+          "title": "LLM Benchmarking: Metrics",
+          "url": "https://docs.nvidia.com/nim/benchmarking/llm/metrics",
+          "source": "NVIDIA",
+          "summary": "Exact definitions of TTFT, inter-token latency, tokens per second and requests per second.",
+          "type": "docs"
         },
         {
-          "title": "vLLM Documentation: High-Throughput LLM Serving",
-          "url": "https://docs.vllm.ai/en/latest/",
-          "source": "vLLM Docs",
-          "summary": "Official reference on PagedAttention, continuous batching, quantization formats, and GPU inference optimization.",
+          "title": "How to Think About GPUs",
+          "url": "https://jax-ml.github.io/scaling-book/gpus/",
+          "source": "How to Scale Your Model",
+          "summary": "What is inside a GPU, how fast its memory is and how it differs from a TPU.",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m01-i04-assignment-01-ai-system-design-foundations-token-math-inference",
+      "moduleOrder": 1,
+      "itemOrder": 6,
+      "title": "Assignment 01: AI System Design Foundations, Token Math & Inference Engine Selection",
+      "resources": [
+        {
+          "title": "LLM Benchmarking: Metrics",
+          "url": "https://docs.nvidia.com/nim/benchmarking/llm/metrics",
+          "source": "NVIDIA",
+          "summary": "Exact definitions of TTFT, inter-token latency, tokens per second and requests per second.",
           "type": "docs"
+        },
+        {
+          "title": "Choosing the Right Inference Framework",
+          "url": "https://handbook.modular.com/getting-started/choosing-the-right-inference-framework/",
+          "source": "LLM Inference Handbook",
+          "summary": "vLLM, SGLang, TensorRT-LLM, llama.cpp and Ollama compared by the job they are made for.",
+          "type": "guide"
         }
       ]
     },
@@ -74,39 +140,83 @@
       "title": "Class 04: Compute-Bound Prefill vs. Memory-Bound Decode & Chunked Prefill",
       "resources": [
         {
-          "title": "The Illustrated Transformer",
-          "url": "https://jalammar.github.io/illustrated-transformer/",
-          "source": "Jay Alammar",
-          "summary": "Visual step-by-step blog walkthrough of multi-head self-attention, positional encoding, and transformers.",
+          "title": "Prefill and Decode for Concurrent Requests",
+          "url": "https://huggingface.co/blog/tngtech/llm-performance-prefill-decode-concurrent-requests",
+          "source": "TNG on Hugging Face",
+          "summary": "Pictures of what happens on the GPU when several users send prompts at the same time.",
           "type": "blog"
         },
         {
-          "title": "vLLM Documentation: High-Throughput LLM Serving",
-          "url": "https://docs.vllm.ai/en/latest/",
-          "source": "vLLM Docs",
-          "summary": "Official reference on PagedAttention, continuous batching, quantization formats, and GPU inference optimization.",
+          "title": "Taming Throughput-Latency Tradeoff in LLM Inference with Sarathi-Serve",
+          "url": "https://arxiv.org/abs/2403.02310",
+          "source": "arXiv",
+          "summary": "The paper behind chunked prefill: long prompts are cut up so that running answers do not stall.",
           "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m02-i01-practice-measure-reading-and-writing-speed",
+      "moduleOrder": 2,
+      "itemOrder": 2,
+      "title": "Practice 04: Measure reading and writing speed",
+      "resources": [
+        {
+          "title": "Usage",
+          "url": "https://docs.ollama.com/api/usage",
+          "source": "Ollama",
+          "summary": "The numbers in every Ollama answer: tokens read, tokens written and the time for both.",
+          "type": "docs"
+        },
+        {
+          "title": "Prefill and Decode for Concurrent Requests",
+          "url": "https://huggingface.co/blog/tngtech/llm-performance-prefill-decode-concurrent-requests",
+          "source": "TNG on Hugging Face",
+          "summary": "Pictures of what happens on the GPU when several users send prompts at the same time.",
+          "type": "blog"
         }
       ]
     },
     {
       "itemKey": "m02-i02-class-05-prefill-decode-disaggregation-nvlink-infiniband-rdma-pa",
       "moduleOrder": 2,
-      "itemOrder": 2,
+      "itemOrder": 3,
       "title": "Class 05: Prefill-Decode Disaggregation, NVLink/InfiniBand/RDMA & Parallelism",
       "resources": [
         {
-          "title": "Patterns of Distributed Systems & Software Architecture",
-          "url": "https://martinfowler.com/articles/patterns-of-distributed-systems/",
-          "source": "Martin Fowler",
-          "summary": "Authoritative engineering series explaining replication logs, heartbeats, partitioning, caching, and fault tolerance.",
+          "title": "Throughput Is Not All You Need (DistServe)",
+          "url": "https://haoailab.com/blogs/distserve/",
+          "source": "Hao AI Lab",
+          "summary": "Why prefill and decode run better on separate GPUs, and what moving the KV cache costs.",
           "type": "blog"
         },
         {
-          "title": "vLLM Documentation: High-Throughput LLM Serving",
-          "url": "https://docs.vllm.ai/en/latest/",
+          "title": "Parallelism and Scaling",
+          "url": "https://docs.vllm.ai/en/latest/serving/parallelism_scaling/",
           "source": "vLLM Docs",
-          "summary": "Official reference on PagedAttention, continuous batching, quantization formats, and GPU inference optimization.",
+          "summary": "When one GPU is enough, when to split a model over GPUs and when over several machines.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m02-i02-practice-work-out-what-moves-between-two-gpu-servers",
+      "moduleOrder": 2,
+      "itemOrder": 4,
+      "title": "Practice 05: Work out what moves between two GPU servers",
+      "resources": [
+        {
+          "title": "Throughput Is Not All You Need (DistServe)",
+          "url": "https://haoailab.com/blogs/distserve/",
+          "source": "Hao AI Lab",
+          "summary": "Why prefill and decode run better on separate GPUs, and what moving the KV cache costs.",
+          "type": "blog"
+        },
+        {
+          "title": "Parallelism and Scaling",
+          "url": "https://docs.vllm.ai/en/latest/serving/parallelism_scaling/",
+          "source": "vLLM Docs",
+          "summary": "When one GPU is enough, when to split a model over GPUs and when over several machines.",
           "type": "docs"
         }
       ]
@@ -114,22 +224,44 @@
     {
       "itemKey": "m02-i03-class-06-auto-scaling-warm-pools-capacity-planning",
       "moduleOrder": 2,
-      "itemOrder": 3,
+      "itemOrder": 5,
       "title": "Class 06: Auto-Scaling, Warm Pools & Capacity Planning",
       "resources": [
         {
-          "title": "Patterns of Distributed Systems & Software Architecture",
-          "url": "https://martinfowler.com/articles/patterns-of-distributed-systems/",
-          "source": "Martin Fowler",
-          "summary": "Authoritative engineering series explaining replication logs, heartbeats, partitioning, caching, and fault tolerance.",
+          "title": "Best Practices for Autoscaling LLM Inference",
+          "url": "https://docs.cloud.google.com/kubernetes-engine/docs/best-practices/machine-learning/inference/autoscaling",
+          "source": "Google Cloud",
+          "summary": "Queue size, batch size and GPU metrics compared as signals for adding servers.",
+          "type": "guide"
+        },
+        {
+          "title": "LLM Autoscaling and Cold Starts",
+          "url": "https://handbook.modular.com/infrastructure-and-operations/fast-scaling/",
+          "source": "LLM Inference Handbook",
+          "summary": "The four stages of a cold start, how to shorten each one and when to scale up or down.",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m02-i04-assignment-02-prefill-decode-bottleneck-analysis-auto-scaling-pl",
+      "moduleOrder": 2,
+      "itemOrder": 6,
+      "title": "Assignment 02: Prefill/Decode Bottleneck Analysis & Auto-Scaling Plan",
+      "resources": [
+        {
+          "title": "Prefill and Decode for Concurrent Requests",
+          "url": "https://huggingface.co/blog/tngtech/llm-performance-prefill-decode-concurrent-requests",
+          "source": "TNG on Hugging Face",
+          "summary": "Pictures of what happens on the GPU when several users send prompts at the same time.",
           "type": "blog"
         },
         {
-          "title": "The Illustrated Transformer",
-          "url": "https://jalammar.github.io/illustrated-transformer/",
-          "source": "Jay Alammar",
-          "summary": "Visual step-by-step blog walkthrough of multi-head self-attention, positional encoding, and transformers.",
-          "type": "blog"
+          "title": "Best Practices for Autoscaling LLM Inference",
+          "url": "https://docs.cloud.google.com/kubernetes-engine/docs/best-practices/machine-learning/inference/autoscaling",
+          "source": "Google Cloud",
+          "summary": "Queue size, batch size and GPU metrics compared as signals for adding servers.",
+          "type": "guide"
         }
       ]
     },
@@ -140,40 +272,128 @@
       "title": "Class 07: Back-of-the-Envelope Token, GPU & Cost Estimation",
       "resources": [
         {
-          "title": "The Illustrated Transformer",
-          "url": "https://jalammar.github.io/illustrated-transformer/",
-          "source": "Jay Alammar",
-          "summary": "Visual step-by-step blog walkthrough of multi-head self-attention, positional encoding, and transformers.",
+          "title": "Transformer Inference Arithmetic",
+          "url": "https://kipp.ly/p/transformer-inference-arithmetic",
+          "source": "kipply",
+          "summary": "Memory, latency and batch size worked out by hand from a few simple formulas.",
           "type": "blog"
         },
         {
-          "title": "pgvector: Open-Source Vector Similarity Search for PostgreSQL",
-          "url": "https://github.com/pgvector/pgvector",
-          "source": "pgvector",
-          "summary": "Technical reference covering HNSW vs IVFFlat indexing, distance operators, and hybrid SQL vector retrieval.",
+          "title": "How Much Does Your LLM Inference Cost?",
+          "url": "https://developer.nvidia.com/blog/llm-inference-benchmarking-how-much-does-your-llm-inference-cost/",
+          "source": "NVIDIA",
+          "summary": "From measured throughput and peak load to the number of servers and the cost per million tokens.",
+          "type": "blog"
+        }
+      ]
+    },
+    {
+      "itemKey": "m03-i01-practice-find-the-mistakes-in-a-cost-estimate",
+      "moduleOrder": 3,
+      "itemOrder": 2,
+      "title": "Practice 07: Find the mistakes in a cost estimate",
+      "resources": [
+        {
+          "title": "Calculating GPU Memory for Serving LLMs",
+          "url": "https://handbook.modular.com/getting-started/calculating-gpu-memory-for-llms/",
+          "source": "LLM Inference Handbook",
+          "summary": "A simple formula for the GPU memory of a model in different bit sizes, with worked examples.",
           "type": "guide"
+        },
+        {
+          "title": "How Much Does Your LLM Inference Cost?",
+          "url": "https://developer.nvidia.com/blog/llm-inference-benchmarking-how-much-does-your-llm-inference-cost/",
+          "source": "NVIDIA",
+          "summary": "From measured throughput and peak load to the number of servers and the cost per million tokens.",
+          "type": "blog"
         }
       ]
     },
     {
       "itemKey": "m03-i02-class-08-llm-load-balancing-least-outstanding-tokens-prefix-awar",
       "moduleOrder": 3,
-      "itemOrder": 2,
+      "itemOrder": 3,
       "title": "Class 08: LLM Load Balancing — Least Outstanding Tokens, Prefix-Aware Routing & Sticky Sessions",
       "resources": [
         {
-          "title": "The Illustrated Transformer",
-          "url": "https://jalammar.github.io/illustrated-transformer/",
-          "source": "Jay Alammar",
-          "summary": "Visual step-by-step blog walkthrough of multi-head self-attention, positional encoding, and transformers.",
+          "title": "Inference Routing",
+          "url": "https://handbook.modular.com/inference-optimization/inference-routing/",
+          "source": "LLM Inference Handbook",
+          "summary": "Round-robin, least-loaded, prefix-aware and cache-aware routing side by side.",
+          "type": "guide"
+        },
+        {
+          "title": "Introducing Gateway API Inference Extension",
+          "url": "https://kubernetes.io/blog/2025/06/05/introducing-gateway-api-inference-extension/",
+          "source": "Kubernetes Blog",
+          "summary": "How a gateway picks a model server by queue length, memory use and loaded adapters, with benchmarks.",
+          "type": "blog"
+        }
+      ]
+    },
+    {
+      "itemKey": "m03-i02-practice-simulate-three-ways-to-share-out-requests",
+      "moduleOrder": 3,
+      "itemOrder": 4,
+      "title": "Practice 08: Simulate three ways to share out requests",
+      "resources": [
+        {
+          "title": "Inference Routing",
+          "url": "https://handbook.modular.com/inference-optimization/inference-routing/",
+          "source": "LLM Inference Handbook",
+          "summary": "Round-robin, least-loaded, prefix-aware and cache-aware routing side by side.",
+          "type": "guide"
+        },
+        {
+          "title": "Introducing Gateway API Inference Extension",
+          "url": "https://kubernetes.io/blog/2025/06/05/introducing-gateway-api-inference-extension/",
+          "source": "Kubernetes Blog",
+          "summary": "How a gateway picks a model server by queue length, memory use and loaded adapters, with benchmarks.",
+          "type": "blog"
+        }
+      ]
+    },
+    {
+      "itemKey": "m03-i03-assignment-03-back-of-the-envelope-gpu-token-cost-estimation-pac",
+      "moduleOrder": 3,
+      "itemOrder": 5,
+      "title": "Assignment 03: Back-of-the-Envelope GPU, Token & Cost Estimation Pack",
+      "resources": [
+        {
+          "title": "Transformer Inference Arithmetic",
+          "url": "https://kipp.ly/p/transformer-inference-arithmetic",
+          "source": "kipply",
+          "summary": "Memory, latency and batch size worked out by hand from a few simple formulas.",
           "type": "blog"
         },
         {
-          "title": "Patterns of Distributed Systems & Software Architecture",
-          "url": "https://martinfowler.com/articles/patterns-of-distributed-systems/",
-          "source": "Martin Fowler",
-          "summary": "Authoritative engineering series explaining replication logs, heartbeats, partitioning, caching, and fault tolerance.",
+          "title": "How Much Does Your LLM Inference Cost?",
+          "url": "https://developer.nvidia.com/blog/llm-inference-benchmarking-how-much-does-your-llm-inference-cost/",
+          "source": "NVIDIA",
+          "summary": "From measured throughput and peak load to the number of servers and the cost per million tokens.",
           "type": "blog"
+        }
+      ]
+    },
+    {
+      "itemKey": "m03-i05-project-01-high-throughput-self-hosted-llm-inference-cluster-des",
+      "moduleOrder": 3,
+      "itemOrder": 7,
+      "title": "Project 01: High-Throughput Self-Hosted LLM Inference Cluster Design",
+      "resources": [
+        {
+          "title": "Best Practices for Autoscaling LLM Inference",
+          "url": "https://docs.cloud.google.com/kubernetes-engine/docs/best-practices/machine-learning/inference/autoscaling",
+          "source": "Google Cloud",
+          "summary": "Queue size, batch size and GPU metrics compared as signals for adding servers.",
+          "type": "guide"
+        },
+        {
+          "title": "Calculating GPU Memory for Serving LLMs",
+          "url": "https://handbook.modular.com/getting-started/calculating-gpu-memory-for-llms/",
+          "source": "LLM Inference Handbook",
+          "summary": "A simple formula for the GPU memory of a model in different bit sizes, with worked examples.",
+          "type": "guide"
         }
       ]
     },
@@ -184,61 +404,127 @@
       "title": "Class 09: KV Cache, PagedAttention & KV Cache Compression",
       "resources": [
         {
-          "title": "vLLM Documentation: High-Throughput LLM Serving",
-          "url": "https://docs.vllm.ai/en/latest/",
-          "source": "vLLM Docs",
-          "summary": "Official reference on PagedAttention, continuous batching, quantization formats, and GPU inference optimization.",
-          "type": "docs"
+          "title": "KV Cache Compression",
+          "url": "https://handbook.modular.com/inference-optimization/kv-cache-compression/",
+          "source": "LLM Inference Handbook",
+          "summary": "Attention types like GQA and MLA, fewer bits, eviction and merging: ways to shrink the cache.",
+          "type": "guide"
         },
         {
-          "title": "The Illustrated Transformer",
-          "url": "https://jalammar.github.io/illustrated-transformer/",
-          "source": "Jay Alammar",
-          "summary": "Visual step-by-step blog walkthrough of multi-head self-attention, positional encoding, and transformers.",
-          "type": "blog"
+          "title": "Efficient Memory Management for LLM Serving with PagedAttention",
+          "url": "https://arxiv.org/abs/2309.06180",
+          "source": "arXiv",
+          "summary": "The vLLM paper: the KV cache is stored in pages, like memory in an operating system.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m04-i01-practice-write-a-kv-cache-calculator",
+      "moduleOrder": 4,
+      "itemOrder": 2,
+      "title": "Practice 09: Write a KV cache calculator",
+      "resources": [
+        {
+          "title": "KV Cache Compression",
+          "url": "https://handbook.modular.com/inference-optimization/kv-cache-compression/",
+          "source": "LLM Inference Handbook",
+          "summary": "Attention types like GQA and MLA, fewer bits, eviction and merging: ways to shrink the cache.",
+          "type": "guide"
+        },
+        {
+          "title": "Efficient Memory Management for LLM Serving with PagedAttention",
+          "url": "https://arxiv.org/abs/2309.06180",
+          "source": "arXiv",
+          "summary": "The vLLM paper: the KV cache is stored in pages, like memory in an operating system.",
+          "type": "docs"
         }
       ]
     },
     {
       "itemKey": "m04-i02-class-10-prompt-cache-semantic-cache-embedding-cache",
       "moduleOrder": 4,
-      "itemOrder": 2,
+      "itemOrder": 3,
       "title": "Class 10: Prompt Cache, Semantic Cache & Embedding Cache",
       "resources": [
         {
-          "title": "The Illustrated Transformer",
-          "url": "https://jalammar.github.io/illustrated-transformer/",
-          "source": "Jay Alammar",
-          "summary": "Visual step-by-step blog walkthrough of multi-head self-attention, positional encoding, and transformers.",
-          "type": "blog"
+          "title": "Prompt Caching",
+          "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-caching",
+          "source": "Claude Docs",
+          "summary": "Reuse the unchanged beginning of a prompt, with prices, lifetimes and common mistakes.",
+          "type": "docs"
         },
         {
-          "title": "Anthropic Guide: Building Effective AI Agents & Workflows",
-          "url": "https://www.anthropic.com/engineering/building-effective-agents",
-          "source": "Anthropic Engineering",
-          "summary": "Production engineering patterns comparing deterministic workflows, routing, tool use, and autonomous agents.",
-          "type": "blog"
+          "title": "Introduction to Semantic Cache",
+          "url": "https://learn.microsoft.com/en-us/azure/cosmos-db/gen-ai/semantic-cache",
+          "source": "Microsoft Learn",
+          "summary": "How to set the similarity score, why chat history matters and how to keep the cache clean.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m04-i02-practice-find-a-safe-threshold-for-a-semantic-cache",
+      "moduleOrder": 4,
+      "itemOrder": 4,
+      "title": "Practice 10: Find a safe threshold for a semantic cache",
+      "resources": [
+        {
+          "title": "Introduction to Semantic Cache",
+          "url": "https://learn.microsoft.com/en-us/azure/cosmos-db/gen-ai/semantic-cache",
+          "source": "Microsoft Learn",
+          "summary": "How to set the similarity score, why chat history matters and how to keep the cache clean.",
+          "type": "docs"
+        },
+        {
+          "title": "Semantic Textual Similarity",
+          "url": "https://sbert.net/docs/sentence_transformer/usage/semantic_textual_similarity.html",
+          "source": "Sentence Transformers",
+          "summary": "Compare texts with cosine similarity in a few lines.",
+          "type": "docs"
         }
       ]
     },
     {
       "itemKey": "m04-i03-class-11-llm-routing-rule-classifier-embedding-llm-as-router-cas",
       "moduleOrder": 4,
-      "itemOrder": 3,
+      "itemOrder": 5,
       "title": "Class 11: LLM Routing — Rule, Classifier, Embedding, LLM-as-Router & Cascade",
       "resources": [
         {
-          "title": "The Illustrated Transformer",
-          "url": "https://jalammar.github.io/illustrated-transformer/",
-          "source": "Jay Alammar",
-          "summary": "Visual step-by-step blog walkthrough of multi-head self-attention, positional encoding, and transformers.",
+          "title": "Multi-LLM Routing Strategies",
+          "url": "https://aws.amazon.com/blogs/machine-learning/multi-llm-routing-strategies-for-generative-ai-applications-on-aws/",
+          "source": "AWS",
+          "summary": "Fixed routing, an LLM as router and routing by embeddings, each with code and measured delays.",
           "type": "blog"
         },
         {
-          "title": "Anthropic Guide: Building Effective AI Agents & Workflows",
-          "url": "https://www.anthropic.com/engineering/building-effective-agents",
-          "source": "Anthropic Engineering",
-          "summary": "Production engineering patterns comparing deterministic workflows, routing, tool use, and autonomous agents.",
+          "title": "RouteLLM: Cost-Effective LLM Routing",
+          "url": "https://www.lmsys.org/blog/2024-07-01-routellm/",
+          "source": "LMSYS",
+          "summary": "Routers trained to choose between a strong and a cheap model, with open code and results.",
+          "type": "blog"
+        }
+      ]
+    },
+    {
+      "itemKey": "m04-i04-assignment-04-multi-layer-caching-llm-routing-design",
+      "moduleOrder": 4,
+      "itemOrder": 6,
+      "title": "Assignment 04: Multi-Layer Caching & LLM Routing Design",
+      "resources": [
+        {
+          "title": "Prompt Caching",
+          "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-caching",
+          "source": "Claude Docs",
+          "summary": "Reuse the unchanged beginning of a prompt, with prices, lifetimes and common mistakes.",
+          "type": "docs"
+        },
+        {
+          "title": "Multi-LLM Routing Strategies",
+          "url": "https://aws.amazon.com/blogs/machine-learning/multi-llm-routing-strategies-for-generative-ai-applications-on-aws/",
+          "source": "AWS",
+          "summary": "Fixed routing, an LLM as router and routing by embeddings, each with code and measured delays.",
           "type": "blog"
         }
       ]
@@ -250,40 +536,84 @@
       "title": "Class 12: Vector Databases, Cosine/Dot Product, ANN, HNSW, IVF+PQ, DiskANN & ScaNN",
       "resources": [
         {
-          "title": "pgvector: Open-Source Vector Similarity Search for PostgreSQL",
-          "url": "https://github.com/pgvector/pgvector",
-          "source": "pgvector",
-          "summary": "Technical reference covering HNSW vs IVFFlat indexing, distance operators, and hybrid SQL vector retrieval.",
+          "title": "Hierarchical Navigable Small Worlds (HNSW)",
+          "url": "https://www.pinecone.io/learn/series/faiss/hnsw/",
+          "source": "Pinecone",
+          "summary": "How the graph index finds neighbours, how to tune it and how IVF and DiskANN differ.",
           "type": "guide"
         },
         {
-          "title": "vLLM Documentation: High-Throughput LLM Serving",
-          "url": "https://docs.vllm.ai/en/latest/",
-          "source": "vLLM Docs",
-          "summary": "Official reference on PagedAttention, continuous batching, quantization formats, and GPU inference optimization.",
+          "title": "Guidelines to Choose an Index",
+          "url": "https://github.com/facebookresearch/faiss/wiki/Guidelines-to-choose-an-index",
+          "source": "Faiss Wiki",
+          "summary": "Which index fits your number of vectors, your memory and the accuracy you need.",
           "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m05-i01-practice-choose-a-vector-index-with-pen-and-paper",
+      "moduleOrder": 5,
+      "itemOrder": 2,
+      "title": "Practice 12: Choose a vector index with pen and paper",
+      "resources": [
+        {
+          "title": "Guidelines to Choose an Index",
+          "url": "https://github.com/facebookresearch/faiss/wiki/Guidelines-to-choose-an-index",
+          "source": "Faiss Wiki",
+          "summary": "Which index fits your number of vectors, your memory and the accuracy you need.",
+          "type": "docs"
+        },
+        {
+          "title": "Hierarchical Navigable Small Worlds (HNSW)",
+          "url": "https://www.pinecone.io/learn/series/faiss/hnsw/",
+          "source": "Pinecone",
+          "summary": "How the graph index finds neighbours, how to tune it and how IVF and DiskANN differ.",
+          "type": "guide"
         }
       ]
     },
     {
       "itemKey": "m05-i02-class-13-embedding-pipelines-model-selection-matryoshka-embeddin",
       "moduleOrder": 5,
-      "itemOrder": 2,
+      "itemOrder": 3,
       "title": "Class 13: Embedding Pipelines, Model Selection & Matryoshka Embeddings",
       "resources": [
         {
-          "title": "pgvector: Open-Source Vector Similarity Search for PostgreSQL",
-          "url": "https://github.com/pgvector/pgvector",
-          "source": "pgvector",
-          "summary": "Technical reference covering HNSW vs IVFFlat indexing, distance operators, and hybrid SQL vector retrieval.",
-          "type": "guide"
+          "title": "Introduction to Matryoshka Embedding Models",
+          "url": "https://huggingface.co/blog/matryoshka",
+          "source": "Hugging Face",
+          "summary": "Embeddings that you can cut short, how they are trained and how much quality is lost.",
+          "type": "blog"
         },
         {
-          "title": "GitHub Actions Documentation & CI/CD Workflows",
-          "url": "https://docs.github.com/en/actions",
-          "source": "GitHub Docs",
-          "summary": "Official manual for automated testing, build pipelines, secrets management, and continuous deployment.",
+          "title": "MTEB: Massive Text Embedding Benchmark",
+          "url": "https://docs.mteb.org/",
+          "source": "MTEB",
+          "summary": "The package and leaderboard for comparing embedding models in many languages and tasks.",
           "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m05-i03-assignment-05-vector-database-benchmark-ann-index-embedding-pipe",
+      "moduleOrder": 5,
+      "itemOrder": 4,
+      "title": "Assignment 05: Vector Database Benchmark, ANN Index & Embedding Pipeline",
+      "resources": [
+        {
+          "title": "BeIR SciFact Data Set",
+          "url": "https://huggingface.co/datasets/BeIR/scifact",
+          "source": "Hugging Face",
+          "summary": "A free data set of science texts and questions with the correct matches, made for testing search.",
+          "type": "docs"
+        },
+        {
+          "title": "Getting Started",
+          "url": "https://github.com/facebookresearch/faiss/wiki/Getting-started",
+          "source": "Faiss Wiki",
+          "summary": "Build a first index in Python, add vectors and search them, with code you can copy.",
+          "type": "guide"
         }
       ]
     },
@@ -294,61 +624,127 @@
       "title": "Class 14: Document Parsing, OCR, Tables, Chunking & Contextual Retrieval",
       "resources": [
         {
-          "title": "pgvector: Open-Source Vector Similarity Search for PostgreSQL",
-          "url": "https://github.com/pgvector/pgvector",
-          "source": "pgvector",
-          "summary": "Technical reference covering HNSW vs IVFFlat indexing, distance operators, and hybrid SQL vector retrieval.",
+          "title": "RAG Chunking Phase",
+          "url": "https://learn.microsoft.com/en-us/azure/architecture/ai-ml/guide/rag/rag-chunking-phase",
+          "source": "Azure Architecture Center",
+          "summary": "Chunking methods from fixed size to layout analysis, each with its effort and cost.",
           "type": "guide"
         },
         {
-          "title": "Anthropic Guide: Building Effective AI Agents & Workflows",
-          "url": "https://www.anthropic.com/engineering/building-effective-agents",
-          "source": "Anthropic Engineering",
-          "summary": "Production engineering patterns comparing deterministic workflows, routing, tool use, and autonomous agents.",
+          "title": "Introducing Contextual Retrieval",
+          "url": "https://www.anthropic.com/research/contextual-retrieval",
+          "source": "Anthropic",
+          "summary": "Adding a short explanation to each chunk before indexing, with measured results.",
           "type": "blog"
+        }
+      ]
+    },
+    {
+      "itemKey": "m06-i01-practice-rescue-a-table-from-a-pdf",
+      "moduleOrder": 6,
+      "itemOrder": 2,
+      "title": "Practice 14: Rescue a table from a PDF",
+      "resources": [
+        {
+          "title": "Quickstart",
+          "url": "https://docling-project.github.io/docling/getting_started/quickstart/",
+          "source": "Docling",
+          "summary": "Turn a PDF into Markdown or JSON with a few lines of Python or one command.",
+          "type": "guide"
+        },
+        {
+          "title": "pdfplumber",
+          "url": "https://github.com/jsvine/pdfplumber",
+          "source": "GitHub",
+          "summary": "A light Python tool that reads text and tables from PDF files and shows what it found.",
+          "type": "docs"
         }
       ]
     },
     {
       "itemKey": "m06-i02-class-15-hybrid-search-bm25-vector-rrf-hyde-query-rewriting-rera",
       "moduleOrder": 6,
-      "itemOrder": 2,
+      "itemOrder": 3,
       "title": "Class 15: Hybrid Search (BM25 + Vector/RRF), HyDE, Query Rewriting, Rerankers & ColBERT",
       "resources": [
         {
-          "title": "pgvector: Open-Source Vector Similarity Search for PostgreSQL",
-          "url": "https://github.com/pgvector/pgvector",
-          "source": "pgvector",
-          "summary": "Technical reference covering HNSW vs IVFFlat indexing, distance operators, and hybrid SQL vector retrieval.",
-          "type": "guide"
+          "title": "Hybrid Search Scoring with Reciprocal Rank Fusion",
+          "url": "https://learn.microsoft.com/en-us/azure/search/hybrid-search-ranking",
+          "source": "Microsoft Learn",
+          "summary": "How RRF joins the results of keyword and vector search, with the formula and an example.",
+          "type": "docs"
         },
         {
-          "title": "Anthropic Guide: Building Effective AI Agents & Workflows",
-          "url": "https://www.anthropic.com/engineering/building-effective-agents",
-          "source": "Anthropic Engineering",
-          "summary": "Production engineering patterns comparing deterministic workflows, routing, tool use, and autonomous agents.",
-          "type": "blog"
+          "title": "Retrieve and Re-Rank",
+          "url": "https://sbert.net/examples/sentence_transformer/applications/retrieve_rerank/README.html",
+          "source": "Sentence Transformers",
+          "summary": "A fast first search, then a cross-encoder that sorts the best results, with code.",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m06-i02-practice-join-two-result-lists-and-repair-weak-queries",
+      "moduleOrder": 6,
+      "itemOrder": 4,
+      "title": "Practice 15: Join two result lists and repair weak queries",
+      "resources": [
+        {
+          "title": "Hybrid Search Scoring with Reciprocal Rank Fusion",
+          "url": "https://learn.microsoft.com/en-us/azure/search/hybrid-search-ranking",
+          "source": "Microsoft Learn",
+          "summary": "How RRF joins the results of keyword and vector search, with the formula and an example.",
+          "type": "docs"
+        },
+        {
+          "title": "Quickstart",
+          "url": "https://www.sbert.net/docs/quickstart.html",
+          "source": "Sentence Transformers",
+          "summary": "Short Python examples for embeddings, rerankers and ColBERT-style models that run on a laptop.",
+          "type": "guide"
         }
       ]
     },
     {
       "itemKey": "m06-i03-class-16-agentic-rag-graphrag-vectorless-rag-retrieval-routing",
       "moduleOrder": 6,
-      "itemOrder": 3,
+      "itemOrder": 5,
       "title": "Class 16: Agentic RAG, GraphRAG, Vectorless RAG & Retrieval Routing",
       "resources": [
         {
-          "title": "Anthropic Guide: Building Effective AI Agents & Workflows",
-          "url": "https://www.anthropic.com/engineering/building-effective-agents",
-          "source": "Anthropic Engineering",
-          "summary": "Production engineering patterns comparing deterministic workflows, routing, tool use, and autonomous agents.",
-          "type": "blog"
+          "title": "Welcome to GraphRAG",
+          "url": "https://microsoft.github.io/graphrag/",
+          "source": "Microsoft",
+          "summary": "Building a knowledge graph from text to answer questions about a whole collection.",
+          "type": "docs"
         },
         {
-          "title": "pgvector: Open-Source Vector Similarity Search for PostgreSQL",
-          "url": "https://github.com/pgvector/pgvector",
-          "source": "pgvector",
-          "summary": "Technical reference covering HNSW vs IVFFlat indexing, distance operators, and hybrid SQL vector retrieval.",
+          "title": "PageIndex: Vectorless, Reasoning-Based RAG",
+          "url": "https://pageindex.ai/blog/pageindex-intro",
+          "source": "PageIndex",
+          "summary": "Finding passages through a document's table of contents instead of through vectors.",
+          "type": "blog"
+        }
+      ]
+    },
+    {
+      "itemKey": "m06-i03-practice-send-ten-questions-to-the-right-kind-of-search",
+      "moduleOrder": 6,
+      "itemOrder": 6,
+      "title": "Practice 16: Send ten questions to the right kind of search",
+      "resources": [
+        {
+          "title": "sqlite3: DB-API for SQLite Databases",
+          "url": "https://docs.python.org/3/library/sqlite3.html",
+          "source": "Python",
+          "summary": "How to use a small database file from Python, starting with a short tutorial.",
+          "type": "docs"
+        },
+        {
+          "title": "Build a Custom RAG Agent",
+          "url": "https://docs.langchain.com/oss/python/langgraph/agentic-rag",
+          "source": "LangChain Docs",
+          "summary": "An agent that decides when to search and when to rewrite the query.",
           "type": "guide"
         }
       ]
@@ -356,22 +752,110 @@
     {
       "itemKey": "m06-i04-class-17-context-window-management-context-rot-lost-in-the-middl",
       "moduleOrder": 6,
-      "itemOrder": 4,
+      "itemOrder": 7,
       "title": "Class 17: Context Window Management — Context Rot, Lost in the Middle, RoPE Decay & Compaction",
       "resources": [
         {
-          "title": "Anthropic Guide: Building Effective AI Agents & Workflows",
-          "url": "https://www.anthropic.com/engineering/building-effective-agents",
-          "source": "Anthropic Engineering",
-          "summary": "Production engineering patterns comparing deterministic workflows, routing, tool use, and autonomous agents.",
+          "title": "Context Rot",
+          "url": "https://www.trychroma.com/research/context-rot",
+          "source": "Chroma",
+          "summary": "Experiments that show how answers get worse as the input grows, even below the limit.",
           "type": "blog"
         },
         {
-          "title": "The Illustrated Transformer",
-          "url": "https://jalammar.github.io/illustrated-transformer/",
-          "source": "Jay Alammar",
-          "summary": "Visual step-by-step blog walkthrough of multi-head self-attention, positional encoding, and transformers.",
+          "title": "Effective Context Engineering for AI Agents",
+          "url": "https://www.anthropic.com/research/effective-context-engineering-for-ai-agents",
+          "source": "Anthropic",
+          "summary": "What to keep in the context, what to compact and what to load only when it is needed.",
           "type": "blog"
+        }
+      ]
+    },
+    {
+      "itemKey": "m06-i04-practice-hide-a-fact-in-a-long-text",
+      "moduleOrder": 6,
+      "itemOrder": 8,
+      "title": "Practice 17: Hide a fact in a long text",
+      "resources": [
+        {
+          "title": "Lost in the Middle",
+          "url": "https://arxiv.org/abs/2307.03172",
+          "source": "arXiv",
+          "summary": "How models overlook facts placed in the middle of a long input.",
+          "type": "docs"
+        },
+        {
+          "title": "Effective Context Engineering for AI Agents",
+          "url": "https://www.anthropic.com/research/effective-context-engineering-for-ai-agents",
+          "source": "Anthropic",
+          "summary": "What to keep in the context, what to compact and what to load only when it is needed.",
+          "type": "blog"
+        }
+      ]
+    },
+    {
+      "itemKey": "m06-i05-assignment-06-parsing-chunking-hybrid-search-with-bm25-rrf-hyde",
+      "moduleOrder": 6,
+      "itemOrder": 9,
+      "title": "Assignment 06: Parsing, Chunking & Hybrid Search with BM25, RRF, HyDE & Rerankers",
+      "resources": [
+        {
+          "title": "Quickstart",
+          "url": "https://www.sbert.net/docs/quickstart.html",
+          "source": "Sentence Transformers",
+          "summary": "Short Python examples for embeddings, rerankers and ColBERT-style models that run on a laptop.",
+          "type": "guide"
+        },
+        {
+          "title": "Evaluation Measures in Information Retrieval",
+          "url": "https://www.pinecone.io/learn/offline-evaluation/",
+          "source": "Pinecone",
+          "summary": "Recall, MRR, MAP and NDCG explained with one small example and Python code.",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m06-i06-assignment-07-context-window-graphrag-agentic-vectorless-rag-des",
+      "moduleOrder": 6,
+      "itemOrder": 10,
+      "title": "Assignment 07: Context Window, GraphRAG & Agentic/Vectorless RAG Design",
+      "resources": [
+        {
+          "title": "PageIndex: Vectorless, Reasoning-Based RAG",
+          "url": "https://pageindex.ai/blog/pageindex-intro",
+          "source": "PageIndex",
+          "summary": "Finding passages through a document's table of contents instead of through vectors.",
+          "type": "blog"
+        },
+        {
+          "title": "Welcome to GraphRAG",
+          "url": "https://microsoft.github.io/graphrag/",
+          "source": "Microsoft",
+          "summary": "Building a knowledge graph from text to answer questions about a whole collection.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m06-i08-project-02-enterprise-multi-source-knowledge-engine-with-hybrid",
+      "moduleOrder": 6,
+      "itemOrder": 12,
+      "title": "Project 02: Enterprise Multi-Source Knowledge Engine with Hybrid, Graph & Vectorless RAG",
+      "resources": [
+        {
+          "title": "RAG Chunking Phase",
+          "url": "https://learn.microsoft.com/en-us/azure/architecture/ai-ml/guide/rag/rag-chunking-phase",
+          "source": "Azure Architecture Center",
+          "summary": "Chunking methods from fixed size to layout analysis, each with its effort and cost.",
+          "type": "guide"
+        },
+        {
+          "title": "Welcome to GraphRAG",
+          "url": "https://microsoft.github.io/graphrag/",
+          "source": "Microsoft",
+          "summary": "Building a knowledge graph from text to answer questions about a whole collection.",
+          "type": "docs"
         }
       ]
     },
@@ -382,39 +866,83 @@
       "title": "Class 18: Streaming — SSE [DONE] vs WebSockets & Long LB Timeouts",
       "resources": [
         {
-          "title": "Patterns of Distributed Systems & Software Architecture",
-          "url": "https://martinfowler.com/articles/patterns-of-distributed-systems/",
-          "source": "Martin Fowler",
-          "summary": "Authoritative engineering series explaining replication logs, heartbeats, partitioning, caching, and fault tolerance.",
-          "type": "blog"
+          "title": "Using Server-Sent Events",
+          "url": "https://developer.mozilla.org/en-US/docs/Web/API/Server-sent_events/Using_server-sent_events",
+          "source": "MDN",
+          "summary": "The format of an event stream, reconnecting after a break and closing it properly.",
+          "type": "guide"
         },
         {
-          "title": "PostgreSQL Indexes, EXPLAIN & Transaction Isolation",
-          "url": "https://www.postgresql.org/docs/current/indexes.html",
-          "source": "PostgreSQL Docs",
-          "summary": "Deep official documentation on B-tree/GIN index selection, query planning, and safe database concurrency.",
+          "title": "WebSocket Proxying",
+          "url": "https://nginx.org/en/docs/http/websocket.html",
+          "source": "nginx",
+          "summary": "The headers a proxy must pass on, and the 60-second timeout that closes quiet connections.",
           "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m07-i01-practice-stream-words-from-your-own-server",
+      "moduleOrder": 7,
+      "itemOrder": 2,
+      "title": "Practice 18: Stream words from your own server",
+      "resources": [
+        {
+          "title": "Server-Sent Events (SSE)",
+          "url": "https://fastapi.tiangolo.com/tutorial/server-sent-events/",
+          "source": "FastAPI",
+          "summary": "How to stream events from a FastAPI endpoint, name them and resume after a broken connection.",
+          "type": "guide"
+        },
+        {
+          "title": "Using Server-Sent Events",
+          "url": "https://developer.mozilla.org/en-US/docs/Web/API/Server-sent_events/Using_server-sent_events",
+          "source": "MDN",
+          "summary": "The format of an event stream, reconnecting after a break and closing it properly.",
+          "type": "guide"
         }
       ]
     },
     {
       "itemKey": "m07-i02-class-19-async-job-queues-kafka-vs-sqs-rabbitmq",
       "moduleOrder": 7,
-      "itemOrder": 2,
+      "itemOrder": 3,
       "title": "Class 19: Async Job Queues — Kafka vs SQS/RabbitMQ",
       "resources": [
         {
-          "title": "Patterns of Distributed Systems & Software Architecture",
-          "url": "https://martinfowler.com/articles/patterns-of-distributed-systems/",
-          "source": "Martin Fowler",
-          "summary": "Authoritative engineering series explaining replication logs, heartbeats, partitioning, caching, and fault tolerance.",
-          "type": "blog"
+          "title": "Asynchronous Request-Reply Pattern",
+          "url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/asynchronous-request-reply",
+          "source": "Azure Architecture Center",
+          "summary": "Answer 202 with a status address at once and let the client fetch the result later.",
+          "type": "docs"
         },
         {
-          "title": "PostgreSQL Indexes, EXPLAIN & Transaction Isolation",
-          "url": "https://www.postgresql.org/docs/current/indexes.html",
-          "source": "PostgreSQL Docs",
-          "summary": "Deep official documentation on B-tree/GIN index selection, query planning, and safe database concurrency.",
+          "title": "What Is the Difference Between Kafka and RabbitMQ?",
+          "url": "https://aws.amazon.com/compare/the-difference-between-rabbitmq-and-kafka/",
+          "source": "AWS",
+          "summary": "Order, replay, deletion and priority compared, with advice on when to use which.",
+          "type": "blog"
+        }
+      ]
+    },
+    {
+      "itemKey": "m07-i02-practice-build-a-small-job-queue-in-sqlite",
+      "moduleOrder": 7,
+      "itemOrder": 4,
+      "title": "Practice 19: Build a small job queue in SQLite",
+      "resources": [
+        {
+          "title": "Asynchronous Request-Reply Pattern",
+          "url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/asynchronous-request-reply",
+          "source": "Azure Architecture Center",
+          "summary": "Answer 202 with a status address at once and let the client fetch the result later.",
+          "type": "docs"
+        },
+        {
+          "title": "sqlite3: DB-API for SQLite Databases",
+          "url": "https://docs.python.org/3/library/sqlite3.html",
+          "source": "Python",
+          "summary": "How to use a small database file from Python, starting with a short tutorial.",
           "type": "docs"
         }
       ]
@@ -422,22 +950,44 @@
     {
       "itemKey": "m07-i03-class-20-multi-dimensional-rate-limiting-ai-gateway-architecture",
       "moduleOrder": 7,
-      "itemOrder": 3,
+      "itemOrder": 5,
       "title": "Class 20: Multi-Dimensional Rate Limiting & AI Gateway Architecture",
       "resources": [
         {
-          "title": "Patterns of Distributed Systems & Software Architecture",
-          "url": "https://martinfowler.com/articles/patterns-of-distributed-systems/",
-          "source": "Martin Fowler",
-          "summary": "Authoritative engineering series explaining replication logs, heartbeats, partitioning, caching, and fault tolerance.",
-          "type": "blog"
+          "title": "Usage-Based Rate Limiting",
+          "url": "https://theagentrouter.ai/docs/capabilities/traffic/usage-based-ratelimiting/",
+          "source": "Agent Router (formerly Envoy AI Gateway)",
+          "summary": "Limits that count input, output and total tokens for each user and model.",
+          "type": "docs"
         },
         {
-          "title": "The Illustrated Transformer",
-          "url": "https://jalammar.github.io/illustrated-transformer/",
-          "source": "Jay Alammar",
-          "summary": "Visual step-by-step blog walkthrough of multi-head self-attention, positional encoding, and transformers.",
-          "type": "blog"
+          "title": "LiteLLM AI Gateway",
+          "url": "https://docs.litellm.ai/docs/simple_proxy",
+          "source": "LiteLLM",
+          "summary": "One self-hosted address in front of many model providers, with keys, budgets and logs.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m07-i04-assignment-08-streaming-async-queue-multi-dimensional-rate-limit",
+      "moduleOrder": 7,
+      "itemOrder": 6,
+      "title": "Assignment 08: Streaming, Async Queue & Multi-Dimensional Rate-Limit Architecture",
+      "resources": [
+        {
+          "title": "Usage-Based Rate Limiting",
+          "url": "https://theagentrouter.ai/docs/capabilities/traffic/usage-based-ratelimiting/",
+          "source": "Agent Router (formerly Envoy AI Gateway)",
+          "summary": "Limits that count input, output and total tokens for each user and model.",
+          "type": "docs"
+        },
+        {
+          "title": "WebSocket Proxying",
+          "url": "https://nginx.org/en/docs/http/websocket.html",
+          "source": "nginx",
+          "summary": "The headers a proxy must pass on, and the 60-second timeout that closes quiet connections.",
+          "type": "docs"
         }
       ]
     },
@@ -448,17 +998,39 @@
       "title": "Class 21: Agent Foundations, AI Orchestration vs Agents, Loop & Graph Engineering",
       "resources": [
         {
-          "title": "Anthropic Guide: Building Effective AI Agents & Workflows",
-          "url": "https://www.anthropic.com/engineering/building-effective-agents",
-          "source": "Anthropic Engineering",
-          "summary": "Production engineering patterns comparing deterministic workflows, routing, tool use, and autonomous agents.",
+          "title": "Building Effective Agents",
+          "url": "https://www.anthropic.com/research/building-effective-agents",
+          "source": "Anthropic",
+          "summary": "Fixed workflows and real agents explained, and when the simpler one is enough.",
           "type": "blog"
         },
         {
-          "title": "Model Context Protocol (MCP) Architecture Introduction",
-          "url": "https://modelcontextprotocol.io/introduction",
-          "source": "MCP Specification",
-          "summary": "Official protocol specification for connecting AI applications securely to external tools and data sources.",
+          "title": "Workflows and Agents",
+          "url": "https://docs.langchain.com/oss/python/langgraph/workflows-agents",
+          "source": "LangChain Docs",
+          "summary": "Chains, routing, orchestrators, evaluator loops and agents, each as a small graph in code.",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m08-i01-practice-do-one-job-as-a-workflow-and-as-an-agent",
+      "moduleOrder": 8,
+      "itemOrder": 2,
+      "title": "Practice 21: Do one job as a workflow and as an agent",
+      "resources": [
+        {
+          "title": "Workflows and Agents",
+          "url": "https://docs.langchain.com/oss/python/langgraph/workflows-agents",
+          "source": "LangChain Docs",
+          "summary": "Chains, routing, orchestrators, evaluator loops and agents, each as a small graph in code.",
+          "type": "guide"
+        },
+        {
+          "title": "LangGraph Persistence",
+          "url": "https://docs.langchain.com/oss/python/langgraph/persistence",
+          "source": "LangChain Docs",
+          "summary": "Checkpoints, threads and going back in time.",
           "type": "docs"
         }
       ]
@@ -466,21 +1038,43 @@
     {
       "itemKey": "m08-i02-class-22-react-plan-and-execute-reflection-deep-research-compute",
       "moduleOrder": 8,
-      "itemOrder": 2,
+      "itemOrder": 3,
       "title": "Class 22: ReAct, Plan-and-Execute, Reflection, Deep Research & Computer-Use Agents",
       "resources": [
         {
-          "title": "Anthropic Guide: Building Effective AI Agents & Workflows",
-          "url": "https://www.anthropic.com/engineering/building-effective-agents",
-          "source": "Anthropic Engineering",
-          "summary": "Production engineering patterns comparing deterministic workflows, routing, tool use, and autonomous agents.",
+          "title": "LLM Powered Autonomous Agents",
+          "url": "https://lilianweng.github.io/posts/2023-06-23-agent/",
+          "source": "Lil'Log",
+          "summary": "Planning, ReAct, self-reflection, memory and tool use, with the research behind them.",
           "type": "blog"
         },
         {
-          "title": "Model Context Protocol (MCP) Architecture Introduction",
-          "url": "https://modelcontextprotocol.io/introduction",
-          "source": "MCP Specification",
-          "summary": "Official protocol specification for connecting AI applications securely to external tools and data sources.",
+          "title": "Computer Use Tool",
+          "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/computer-use-tool",
+          "source": "Claude Docs",
+          "summary": "How an agent sees a screen and clicks, and which safety steps belong to it.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m08-i02-practice-play-the-model-in-a-react-loop",
+      "moduleOrder": 8,
+      "itemOrder": 4,
+      "title": "Practice 22: Play the model in a ReAct loop",
+      "resources": [
+        {
+          "title": "ReAct: Reasoning and Acting in Language Models",
+          "url": "https://arxiv.org/abs/2210.03629",
+          "source": "arXiv",
+          "summary": "The pattern behind most tool-using agents.",
+          "type": "docs"
+        },
+        {
+          "title": "Computer Use Tool",
+          "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/computer-use-tool",
+          "source": "Claude Docs",
+          "summary": "How an agent sees a screen and clicks, and which safety steps belong to it.",
           "type": "docs"
         }
       ]
@@ -488,21 +1082,43 @@
     {
       "itemKey": "m08-i03-class-23-tool-calling-mcp-agent-skills-structured-output",
       "moduleOrder": 8,
-      "itemOrder": 3,
+      "itemOrder": 5,
       "title": "Class 23: Tool Calling, MCP, Agent Skills & Structured Output",
       "resources": [
         {
-          "title": "Anthropic Guide: Building Effective AI Agents & Workflows",
-          "url": "https://www.anthropic.com/engineering/building-effective-agents",
-          "source": "Anthropic Engineering",
-          "summary": "Production engineering patterns comparing deterministic workflows, routing, tool use, and autonomous agents.",
+          "title": "Writing Effective Tools for Agents",
+          "url": "https://www.anthropic.com/research/writing-tools-for-agents",
+          "source": "Anthropic",
+          "summary": "How to name, describe and test tools so that an agent uses them correctly.",
           "type": "blog"
         },
         {
-          "title": "Model Context Protocol (MCP) Architecture Introduction",
-          "url": "https://modelcontextprotocol.io/introduction",
-          "source": "MCP Specification",
-          "summary": "Official protocol specification for connecting AI applications securely to external tools and data sources.",
+          "title": "Agent Skills Overview",
+          "url": "https://agentskills.io/home",
+          "source": "Agent Skills",
+          "summary": "What a SKILL.md folder contains and why an agent loads it only step by step.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m08-i03-practice-offer-a-book-database-through-an-mcp-server",
+      "moduleOrder": 8,
+      "itemOrder": 6,
+      "title": "Practice 23: Offer a book database through an MCP server",
+      "resources": [
+        {
+          "title": "Build an MCP Server",
+          "url": "https://modelcontextprotocol.io/docs/2026-07-28/develop/build-server",
+          "source": "Model Context Protocol",
+          "summary": "Step by step to a first MCP server with two tools, in Python, TypeScript and other languages.",
+          "type": "guide"
+        },
+        {
+          "title": "MCP Inspector",
+          "url": "https://modelcontextprotocol.io/docs/2026-07-28/tools/inspector",
+          "source": "Model Context Protocol",
+          "summary": "A test tool that shows the tools of your MCP server and lets you call them by hand.",
           "type": "docs"
         }
       ]
@@ -510,22 +1126,44 @@
     {
       "itemKey": "m08-i04-class-24-4-layer-agent-memory-stack-write-read-update-forget",
       "moduleOrder": 8,
-      "itemOrder": 4,
+      "itemOrder": 7,
       "title": "Class 24: 4-Layer Agent Memory Stack — Write, Read, Update & Forget",
       "resources": [
         {
-          "title": "Anthropic Guide: Building Effective AI Agents & Workflows",
-          "url": "https://www.anthropic.com/engineering/building-effective-agents",
-          "source": "Anthropic Engineering",
-          "summary": "Production engineering patterns comparing deterministic workflows, routing, tool use, and autonomous agents.",
+          "title": "Memory Overview",
+          "url": "https://docs.langchain.com/oss/python/concepts/memory",
+          "source": "LangChain Docs",
+          "summary": "Short-term and long-term memory, and when an agent should write something down.",
+          "type": "docs"
+        },
+        {
+          "title": "Mem0: Scalable Long-Term Memory for AI Agents",
+          "url": "https://arxiv.org/abs/2504.19413",
+          "source": "arXiv",
+          "summary": "A memory that adds, updates and deletes facts, tested on long conversations.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m08-i05-assignment-09-tool-calling-agent-with-mcp-skills-memory-stack",
+      "moduleOrder": 8,
+      "itemOrder": 8,
+      "title": "Assignment 09: Tool-Calling Agent with MCP, Skills & Memory Stack",
+      "resources": [
+        {
+          "title": "Writing Effective Tools for Agents",
+          "url": "https://www.anthropic.com/research/writing-tools-for-agents",
+          "source": "Anthropic",
+          "summary": "How to name, describe and test tools so that an agent uses them correctly.",
           "type": "blog"
         },
         {
-          "title": "pgvector: Open-Source Vector Similarity Search for PostgreSQL",
-          "url": "https://github.com/pgvector/pgvector",
-          "source": "pgvector",
-          "summary": "Technical reference covering HNSW vs IVFFlat indexing, distance operators, and hybrid SQL vector retrieval.",
-          "type": "guide"
+          "title": "Agent Skills Overview",
+          "url": "https://agentskills.io/home",
+          "source": "Agent Skills",
+          "summary": "What a SKILL.md folder contains and why an agent loads it only step by step.",
+          "type": "docs"
         }
       ]
     },
@@ -536,17 +1174,39 @@
       "title": "Class 25: Multi-Agent Principles, Roles & Orchestration Patterns",
       "resources": [
         {
-          "title": "Anthropic Guide: Building Effective AI Agents & Workflows",
-          "url": "https://www.anthropic.com/engineering/building-effective-agents",
-          "source": "Anthropic Engineering",
-          "summary": "Production engineering patterns comparing deterministic workflows, routing, tool use, and autonomous agents.",
-          "type": "blog"
+          "title": "AI Agent Orchestration Patterns",
+          "url": "https://learn.microsoft.com/en-us/azure/architecture/ai-ml/guide/ai-agent-design-patterns",
+          "source": "Azure Architecture Center",
+          "summary": "Sequential, concurrent, group chat and handoff patterns, with when to avoid each one.",
+          "type": "guide"
         },
         {
-          "title": "vLLM Documentation: High-Throughput LLM Serving",
-          "url": "https://docs.vllm.ai/en/latest/",
-          "source": "vLLM Docs",
-          "summary": "Official reference on PagedAttention, continuous batching, quantization formats, and GPU inference optimization.",
+          "title": "Why Do Multi-Agent LLM Systems Fail?",
+          "url": "https://arxiv.org/abs/2503.13657",
+          "source": "arXiv",
+          "summary": "A list of typical failures in multi-agent systems, taken from many real runs.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m09-i01-practice-write-the-contracts-between-three-agents",
+      "moduleOrder": 9,
+      "itemOrder": 2,
+      "title": "Practice 25: Write the contracts between three agents",
+      "resources": [
+        {
+          "title": "AI Agent Orchestration Patterns",
+          "url": "https://learn.microsoft.com/en-us/azure/architecture/ai-ml/guide/ai-agent-design-patterns",
+          "source": "Azure Architecture Center",
+          "summary": "Sequential, concurrent, group chat and handoff patterns, with when to avoid each one.",
+          "type": "guide"
+        },
+        {
+          "title": "Why Do Multi-Agent LLM Systems Fail?",
+          "url": "https://arxiv.org/abs/2503.13657",
+          "source": "arXiv",
+          "summary": "A list of typical failures in multi-agent systems, taken from many real runs.",
           "type": "docs"
         }
       ]
@@ -554,21 +1214,65 @@
     {
       "itemKey": "m09-i02-class-26-ai-subagents-a2a-agent2agent-protocol",
       "moduleOrder": 9,
-      "itemOrder": 2,
+      "itemOrder": 3,
       "title": "Class 26: AI SubAgents & A2A Agent2Agent Protocol",
       "resources": [
         {
-          "title": "Patterns of Distributed Systems & Software Architecture",
-          "url": "https://martinfowler.com/articles/patterns-of-distributed-systems/",
-          "source": "Martin Fowler",
-          "summary": "Authoritative engineering series explaining replication logs, heartbeats, partitioning, caching, and fault tolerance.",
-          "type": "blog"
+          "title": "A2A and MCP: Detailed Comparison",
+          "url": "https://a2a-protocol.org/latest/topics/a2a-and-mcp/",
+          "source": "A2A Protocol",
+          "summary": "Which protocol connects tools and which connects agents, shown with a car repair shop.",
+          "type": "docs"
         },
         {
-          "title": "PostgreSQL Indexes, EXPLAIN & Transaction Isolation",
-          "url": "https://www.postgresql.org/docs/current/indexes.html",
-          "source": "PostgreSQL Docs",
-          "summary": "Deep official documentation on B-tree/GIN index selection, query planning, and safe database concurrency.",
+          "title": "Create Custom Subagents",
+          "url": "https://code.claude.com/docs/en/sub-agents",
+          "source": "Claude Code Docs",
+          "summary": "Helpers with their own context, tools and rights, and when it is worth using them.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m09-i03-assignment-10-multi-agent-orchestration-a2a-protocol-design",
+      "moduleOrder": 9,
+      "itemOrder": 4,
+      "title": "Assignment 10: Multi-Agent Orchestration & A2A Protocol Design",
+      "resources": [
+        {
+          "title": "Core Concepts and Components in A2A",
+          "url": "https://a2a-protocol.org/latest/topics/key-concepts/",
+          "source": "A2A Protocol",
+          "summary": "What an Agent Card, a task, a message and an artifact are, and how two agents exchange them.",
+          "type": "docs"
+        },
+        {
+          "title": "A2A and MCP: Detailed Comparison",
+          "url": "https://a2a-protocol.org/latest/topics/a2a-and-mcp/",
+          "source": "A2A Protocol",
+          "summary": "Which protocol connects tools and which connects agents, shown with a car repair shop.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m09-i05-project-03-multi-agent-enterprise-operations-platform-with-ai-ga",
+      "moduleOrder": 9,
+      "itemOrder": 6,
+      "title": "Project 03: Multi-Agent Enterprise Operations Platform with AI Gateway, MCP & A2A",
+      "resources": [
+        {
+          "title": "AI Agent Orchestration Patterns",
+          "url": "https://learn.microsoft.com/en-us/azure/architecture/ai-ml/guide/ai-agent-design-patterns",
+          "source": "Azure Architecture Center",
+          "summary": "Sequential, concurrent, group chat and handoff patterns, with when to avoid each one.",
+          "type": "guide"
+        },
+        {
+          "title": "LiteLLM AI Gateway",
+          "url": "https://docs.litellm.ai/docs/simple_proxy",
+          "source": "LiteLLM",
+          "summary": "One self-hosted address in front of many model providers, with keys, budgets and logs.",
           "type": "docs"
         }
       ]
@@ -580,61 +1284,127 @@
       "title": "Class 27: Multimodal Systems & Token Costs",
       "resources": [
         {
-          "title": "The Illustrated Transformer",
-          "url": "https://jalammar.github.io/illustrated-transformer/",
-          "source": "Jay Alammar",
-          "summary": "Visual step-by-step blog walkthrough of multi-head self-attention, positional encoding, and transformers.",
-          "type": "blog"
+          "title": "Vision",
+          "url": "https://platform.claude.com/docs/en/build-with-claude/vision",
+          "source": "Claude Docs",
+          "summary": "Image formats, size limits and a table of how many tokens a picture costs.",
+          "type": "docs"
         },
         {
-          "title": "pgvector: Open-Source Vector Similarity Search for PostgreSQL",
-          "url": "https://github.com/pgvector/pgvector",
-          "source": "pgvector",
-          "summary": "Technical reference covering HNSW vs IVFFlat indexing, distance operators, and hybrid SQL vector retrieval.",
-          "type": "guide"
+          "title": "Presigned URLs for Amazon S3",
+          "url": "https://docs.aws.amazon.com/AmazonS3/latest/userguide/using-presigned-url.html",
+          "source": "AWS",
+          "summary": "Giving access to one private file for a limited time without opening the whole storage.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m10-i01-practice-calculate-what-pictures-cost",
+      "moduleOrder": 10,
+      "itemOrder": 2,
+      "title": "Practice 27: Calculate what pictures cost",
+      "resources": [
+        {
+          "title": "Vision",
+          "url": "https://platform.claude.com/docs/en/build-with-claude/vision",
+          "source": "Claude Docs",
+          "summary": "Image formats, size limits and a table of how many tokens a picture costs.",
+          "type": "docs"
+        },
+        {
+          "title": "Presigned URLs for Amazon S3",
+          "url": "https://docs.aws.amazon.com/AmazonS3/latest/userguide/using-presigned-url.html",
+          "source": "AWS",
+          "summary": "Giving access to one private file for a limited time without opening the whole storage.",
+          "type": "docs"
         }
       ]
     },
     {
       "itemKey": "m10-i02-class-28-edge-ai-on-device-inference",
       "moduleOrder": 10,
-      "itemOrder": 2,
+      "itemOrder": 3,
       "title": "Class 28: Edge AI & On-Device Inference",
       "resources": [
         {
-          "title": "vLLM Documentation: High-Throughput LLM Serving",
-          "url": "https://docs.vllm.ai/en/latest/",
-          "source": "vLLM Docs",
-          "summary": "Official reference on PagedAttention, continuous batching, quantization formats, and GPU inference optimization.",
+          "title": "Apple's On-Device and Server Foundation Models",
+          "url": "https://machinelearning.apple.com/research/introducing-apple-foundation-models",
+          "source": "Apple Machine Learning Research",
+          "summary": "How a small model was compressed for the phone, next to a larger one that runs on servers.",
+          "type": "blog"
+        },
+        {
+          "title": "Gemini Nano",
+          "url": "https://developer.android.com/ai/gemini-nano",
+          "source": "Android Developers",
+          "summary": "Running a model on an Android phone, how data stays private and when to add the cloud.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m10-i02-practice-test-a-small-model-without-internet",
+      "moduleOrder": 10,
+      "itemOrder": 4,
+      "title": "Practice 28: Test a small model without internet",
+      "resources": [
+        {
+          "title": "Gemini Nano",
+          "url": "https://developer.android.com/ai/gemini-nano",
+          "source": "Android Developers",
+          "summary": "Running a model on an Android phone, how data stays private and when to add the cloud.",
           "type": "docs"
         },
         {
-          "title": "Patterns of Distributed Systems & Software Architecture",
-          "url": "https://martinfowler.com/articles/patterns-of-distributed-systems/",
-          "source": "Martin Fowler",
-          "summary": "Authoritative engineering series explaining replication logs, heartbeats, partitioning, caching, and fault tolerance.",
-          "type": "blog"
+          "title": "Quickstart",
+          "url": "https://docs.ollama.com/quickstart",
+          "source": "Ollama",
+          "summary": "How to install Ollama and run an open model on your own computer.",
+          "type": "guide"
         }
       ]
     },
     {
       "itemKey": "m10-i03-class-29-real-time-voice-ai-architecture-latency-turn-taking",
       "moduleOrder": 10,
-      "itemOrder": 3,
+      "itemOrder": 5,
       "title": "Class 29: Real-Time Voice AI Architecture, Latency & Turn-Taking",
       "resources": [
         {
-          "title": "Patterns of Distributed Systems & Software Architecture",
-          "url": "https://martinfowler.com/articles/patterns-of-distributed-systems/",
-          "source": "Martin Fowler",
-          "summary": "Authoritative engineering series explaining replication logs, heartbeats, partitioning, caching, and fault tolerance.",
-          "type": "blog"
+          "title": "Voice AI and Voice Agents: An Illustrated Primer",
+          "url": "https://voiceaiandvoiceagents.com/",
+          "source": "Daily",
+          "summary": "Where the milliseconds go in a voice agent, from microphone and models to turn-taking.",
+          "type": "guide"
         },
         {
-          "title": "vLLM Documentation: High-Throughput LLM Serving",
-          "url": "https://docs.vllm.ai/en/latest/",
-          "source": "vLLM Docs",
-          "summary": "Official reference on PagedAttention, continuous batching, quantization formats, and GPU inference optimization.",
+          "title": "Turns Overview",
+          "url": "https://docs.livekit.io/agents/logic/turns/",
+          "source": "LiveKit Docs",
+          "summary": "How an agent notices that you have finished speaking and what it does when you interrupt.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m10-i03-practice-bring-a-spoken-answer-below-800-milliseconds",
+      "moduleOrder": 10,
+      "itemOrder": 6,
+      "title": "Practice 29: Bring a spoken answer below 800 milliseconds",
+      "resources": [
+        {
+          "title": "Voice AI and Voice Agents: An Illustrated Primer",
+          "url": "https://voiceaiandvoiceagents.com/",
+          "source": "Daily",
+          "summary": "Where the milliseconds go in a voice agent, from microphone and models to turn-taking.",
+          "type": "guide"
+        },
+        {
+          "title": "Turns Overview",
+          "url": "https://docs.livekit.io/agents/logic/turns/",
+          "source": "LiveKit Docs",
+          "summary": "How an agent notices that you have finished speaking and what it does when you interrupt.",
           "type": "docs"
         }
       ]
@@ -642,22 +1412,44 @@
     {
       "itemKey": "m10-i04-class-30-voice-telephony-spoken-prompts-ssml-voice-scaling",
       "moduleOrder": 10,
-      "itemOrder": 4,
+      "itemOrder": 7,
       "title": "Class 30: Voice Telephony, Spoken Prompts, SSML & Voice Scaling",
       "resources": [
         {
-          "title": "Anthropic Guide: Building Effective AI Agents & Workflows",
-          "url": "https://www.anthropic.com/engineering/building-effective-agents",
-          "source": "Anthropic Engineering",
-          "summary": "Production engineering patterns comparing deterministic workflows, routing, tool use, and autonomous agents.",
-          "type": "blog"
+          "title": "Telephony Introduction",
+          "url": "https://docs.livekit.io/telephony/",
+          "source": "LiveKit Docs",
+          "summary": "Connecting a voice agent to phone numbers and SIP, for incoming and outgoing calls.",
+          "type": "docs"
         },
         {
-          "title": "Patterns of Distributed Systems & Software Architecture",
-          "url": "https://martinfowler.com/articles/patterns-of-distributed-systems/",
-          "source": "Martin Fowler",
-          "summary": "Authoritative engineering series explaining replication logs, heartbeats, partitioning, caching, and fault tolerance.",
-          "type": "blog"
+          "title": "Speech Synthesis Markup Language (SSML)",
+          "url": "https://docs.cloud.google.com/text-to-speech/docs/ssml",
+          "source": "Google Cloud",
+          "summary": "Tags for pauses, dates, numbers and emphasis, each with an example to copy.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m10-i05-assignment-11-multimodal-edge-real-time-voice-ai-system-design",
+      "moduleOrder": 10,
+      "itemOrder": 8,
+      "title": "Assignment 11: Multimodal, Edge & Real-Time Voice AI System Design",
+      "resources": [
+        {
+          "title": "Telephony Introduction",
+          "url": "https://docs.livekit.io/telephony/",
+          "source": "LiveKit Docs",
+          "summary": "Connecting a voice agent to phone numbers and SIP, for incoming and outgoing calls.",
+          "type": "docs"
+        },
+        {
+          "title": "Voice AI and Voice Agents: An Illustrated Primer",
+          "url": "https://voiceaiandvoiceagents.com/",
+          "source": "Daily",
+          "summary": "Where the milliseconds go in a voice agent, from microphone and models to turn-taking.",
+          "type": "guide"
         }
       ]
     },
@@ -668,40 +1460,84 @@
       "title": "Class 31: Guardrails, Prompt Injection & Dual-LLM Pattern",
       "resources": [
         {
-          "title": "Anthropic Guide: Building Effective AI Agents & Workflows",
-          "url": "https://www.anthropic.com/engineering/building-effective-agents",
-          "source": "Anthropic Engineering",
-          "summary": "Production engineering patterns comparing deterministic workflows, routing, tool use, and autonomous agents.",
+          "title": "The Dual LLM Pattern",
+          "url": "https://simonwillison.net/2023/Apr/25/dual-llm-pattern/",
+          "source": "Simon Willison",
+          "summary": "A trusted model that never sees foreign text and a second one that has no tools.",
           "type": "blog"
         },
         {
-          "title": "The Illustrated Transformer",
-          "url": "https://jalammar.github.io/illustrated-transformer/",
-          "source": "Jay Alammar",
-          "summary": "Visual step-by-step blog walkthrough of multi-head self-attention, positional encoding, and transformers.",
+          "title": "LLM Prompt Injection Prevention Cheat Sheet",
+          "url": "https://cheatsheetseries.owasp.org/cheatsheets/LLM_Prompt_Injection_Prevention_Cheat_Sheet.html",
+          "source": "OWASP",
+          "summary": "Attack types, defences in several layers and a checklist for your own app.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m11-i01-practice-build-a-code-gate-for-refunds",
+      "moduleOrder": 11,
+      "itemOrder": 2,
+      "title": "Practice 31: Build a code gate for refunds",
+      "resources": [
+        {
+          "title": "The Dual LLM Pattern",
+          "url": "https://simonwillison.net/2023/Apr/25/dual-llm-pattern/",
+          "source": "Simon Willison",
+          "summary": "A trusted model that never sees foreign text and a second one that has no tools.",
           "type": "blog"
+        },
+        {
+          "title": "LLM Prompt Injection Prevention Cheat Sheet",
+          "url": "https://cheatsheetseries.owasp.org/cheatsheets/LLM_Prompt_Injection_Prevention_Cheat_Sheet.html",
+          "source": "OWASP",
+          "summary": "Attack types, defences in several layers and a checklist for your own app.",
+          "type": "docs"
         }
       ]
     },
     {
       "itemKey": "m11-i02-class-32-data-poisoning-ai-red-teaming-llm-watermarking",
       "moduleOrder": 11,
-      "itemOrder": 2,
+      "itemOrder": 3,
       "title": "Class 32: Data Poisoning, AI Red Teaming & LLM Watermarking",
       "resources": [
         {
-          "title": "Anthropic Guide: Building Effective AI Agents & Workflows",
-          "url": "https://www.anthropic.com/engineering/building-effective-agents",
-          "source": "Anthropic Engineering",
-          "summary": "Production engineering patterns comparing deterministic workflows, routing, tool use, and autonomous agents.",
-          "type": "blog"
+          "title": "LLM Red Teaming",
+          "url": "https://www.promptfoo.dev/docs/red-team/",
+          "source": "Promptfoo",
+          "summary": "How a red team test is planned, which threats it covers and how to read the result.",
+          "type": "guide"
         },
         {
-          "title": "The Illustrated Transformer",
-          "url": "https://jalammar.github.io/illustrated-transformer/",
-          "source": "Jay Alammar",
-          "summary": "Visual step-by-step blog walkthrough of multi-head self-attention, positional encoding, and transformers.",
-          "type": "blog"
+          "title": "A Watermark for Large Language Models",
+          "url": "https://arxiv.org/abs/2301.10226",
+          "source": "arXiv",
+          "summary": "How a hidden pattern in generated text can be detected later, and where that fails.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m11-i03-assignment-12-guardrails-dual-llm-prompt-defense-ai-red-team-lab",
+      "moduleOrder": 11,
+      "itemOrder": 4,
+      "title": "Assignment 12: Guardrails, Dual-LLM Prompt Defense & AI Red Team Lab",
+      "resources": [
+        {
+          "title": "garak, LLM Vulnerability Scanner",
+          "url": "https://github.com/NVIDIA/garak",
+          "source": "NVIDIA on GitHub",
+          "summary": "A free scanner that attacks a model with known tricks, including models running in Ollama.",
+          "type": "docs"
+        },
+        {
+          "title": "LLM Red Teaming",
+          "url": "https://www.promptfoo.dev/docs/red-team/",
+          "source": "Promptfoo",
+          "summary": "How a red team test is planned, which threats it covers and how to read the result.",
+          "type": "guide"
         }
       ]
     },
@@ -712,17 +1548,39 @@
       "title": "Class 33: Privacy & Compliance — GDPR, HIPAA, EU AI Act, DPDP, PII Redaction & Data Residency",
       "resources": [
         {
-          "title": "PostgreSQL Indexes, EXPLAIN & Transaction Isolation",
-          "url": "https://www.postgresql.org/docs/current/indexes.html",
-          "source": "PostgreSQL Docs",
-          "summary": "Deep official documentation on B-tree/GIN index selection, query planning, and safe database concurrency.",
+          "title": "Presidio",
+          "url": "https://presidio.dataprivacystack.org/",
+          "source": "Presidio",
+          "summary": "An open tool that finds names, numbers and other personal data in text and masks them.",
           "type": "docs"
         },
         {
-          "title": "Docker Get Started: Containers, Images & Compose",
-          "url": "https://docs.docker.com/get-started/",
-          "source": "Docker Docs",
-          "summary": "Official guide to reproducible container builds, multi-service Compose stacks, and runtime isolation.",
+          "title": "AI Act",
+          "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai",
+          "source": "European Commission",
+          "summary": "The four risk levels of the EU law on AI, the duties for each and the dates.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m12-i01-practice-mask-personal-data-in-a-support-chat",
+      "moduleOrder": 12,
+      "itemOrder": 2,
+      "title": "Practice 33: Mask personal data in a support chat",
+      "resources": [
+        {
+          "title": "Presidio",
+          "url": "https://presidio.dataprivacystack.org/",
+          "source": "Presidio",
+          "summary": "An open tool that finds names, numbers and other personal data in text and masks them.",
+          "type": "docs"
+        },
+        {
+          "title": "Art. 5 GDPR: Principles of Processing Personal Data",
+          "url": "https://gdpr-info.eu/art-5-gdpr/",
+          "source": "GDPR Info",
+          "summary": "The short legal text on purpose, minimal data, storage limits and accountability.",
           "type": "docs"
         }
       ]
@@ -730,22 +1588,66 @@
     {
       "itemKey": "m12-i02-class-34-audit-logs-multi-tenant-isolation",
       "moduleOrder": 12,
-      "itemOrder": 2,
+      "itemOrder": 3,
       "title": "Class 34: Audit Logs & Multi-Tenant Isolation",
       "resources": [
         {
-          "title": "Anthropic Guide: Building Effective AI Agents & Workflows",
-          "url": "https://www.anthropic.com/engineering/building-effective-agents",
-          "source": "Anthropic Engineering",
-          "summary": "Production engineering patterns comparing deterministic workflows, routing, tool use, and autonomous agents.",
-          "type": "blog"
+          "title": "Design a Secure Multitenant RAG Solution",
+          "url": "https://learn.microsoft.com/en-us/azure/architecture/ai-ml/guide/secure-multitenant-rag",
+          "source": "Azure Architecture Center",
+          "summary": "Where tenant data can mix in a RAG system, and one store per tenant compared with a shared one.",
+          "type": "guide"
         },
         {
-          "title": "Patterns of Distributed Systems & Software Architecture",
-          "url": "https://martinfowler.com/articles/patterns-of-distributed-systems/",
-          "source": "Martin Fowler",
-          "summary": "Authoritative engineering series explaining replication logs, heartbeats, partitioning, caching, and fault tolerance.",
-          "type": "blog"
+          "title": "Logging Cheat Sheet",
+          "url": "https://cheatsheetseries.owasp.org/cheatsheets/Logging_Cheat_Sheet.html",
+          "source": "OWASP",
+          "summary": "Which events to log, which data must stay out and how to protect the logs.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m12-i03-assignment-13-gdpr-hipaa-multi-tenant-privacy-compliance-archite",
+      "moduleOrder": 12,
+      "itemOrder": 4,
+      "title": "Assignment 13: GDPR/HIPAA Multi-Tenant Privacy & Compliance Architecture",
+      "resources": [
+        {
+          "title": "Guidance on HIPAA and Cloud Computing",
+          "url": "https://www.hhs.gov/hipaa/for-professionals/special-topics/health-information-technology/cloud-computing/index.html",
+          "source": "HHS",
+          "summary": "Official answers on health data in the cloud and when a provider needs a contract (BAA).",
+          "type": "docs"
+        },
+        {
+          "title": "Design a Secure Multitenant RAG Solution",
+          "url": "https://learn.microsoft.com/en-us/azure/architecture/ai-ml/guide/secure-multitenant-rag",
+          "source": "Azure Architecture Center",
+          "summary": "Where tenant data can mix in a RAG system, and one store per tenant compared with a shared one.",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m12-i05-project-04-hipaa-gdpr-compliant-multi-tenant-voice-chat-platform",
+      "moduleOrder": 12,
+      "itemOrder": 6,
+      "title": "Project 04: HIPAA/GDPR-Compliant Multi-Tenant Voice & Chat Platform with Dual-LLM Guardrails",
+      "resources": [
+        {
+          "title": "Threat Modeling Cheat Sheet",
+          "url": "https://cheatsheetseries.owasp.org/cheatsheets/Threat_Modeling_Cheat_Sheet.html",
+          "source": "OWASP",
+          "summary": "Four questions that lead you from a system drawing to a list of threats and answers.",
+          "type": "guide"
+        },
+        {
+          "title": "Voice AI and Voice Agents: An Illustrated Primer",
+          "url": "https://voiceaiandvoiceagents.com/",
+          "source": "Daily",
+          "summary": "Where the milliseconds go in a voice agent, from microphone and models to turn-taking.",
+          "type": "guide"
         }
       ]
     },
@@ -756,39 +1658,83 @@
       "title": "Class 35: AI Observability — OpenTelemetry Traces, Spans & Platforms",
       "resources": [
         {
-          "title": "Anthropic Guide: Building Effective AI Agents & Workflows",
-          "url": "https://www.anthropic.com/engineering/building-effective-agents",
-          "source": "Anthropic Engineering",
-          "summary": "Production engineering patterns comparing deterministic workflows, routing, tool use, and autonomous agents.",
-          "type": "blog"
+          "title": "Traces",
+          "url": "https://opentelemetry.io/docs/concepts/signals/traces/",
+          "source": "OpenTelemetry",
+          "summary": "What spans, attributes and context are, with a small example of one request.",
+          "type": "docs"
         },
         {
-          "title": "Patterns of Distributed Systems & Software Architecture",
-          "url": "https://martinfowler.com/articles/patterns-of-distributed-systems/",
-          "source": "Martin Fowler",
-          "summary": "Authoritative engineering series explaining replication logs, heartbeats, partitioning, caching, and fault tolerance.",
-          "type": "blog"
+          "title": "AI Observability and Application Tracing",
+          "url": "https://langfuse.com/docs/observability/overview",
+          "source": "Langfuse",
+          "summary": "An open platform that shows each prompt, answer, tool call, cost and delay.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m13-i01-practice-trace-a-small-answer-with-opentelemetry",
+      "moduleOrder": 13,
+      "itemOrder": 2,
+      "title": "Practice 35: Trace a small answer with OpenTelemetry",
+      "resources": [
+        {
+          "title": "Instrumentation",
+          "url": "https://opentelemetry.io/docs/languages/python/instrumentation/",
+          "source": "OpenTelemetry",
+          "summary": "How to create spans in Python, nest them, add attributes and record errors.",
+          "type": "guide"
+        },
+        {
+          "title": "What Is Arize Phoenix?",
+          "url": "https://arize.com/docs/phoenix",
+          "source": "Arize",
+          "summary": "A free open-source tool to look at traces and test results, also on your own computer.",
+          "type": "docs"
         }
       ]
     },
     {
       "itemKey": "m13-i02-class-36-evals-llm-as-a-judge-bias-mitigation-rag-triad-agent-ev",
       "moduleOrder": 13,
-      "itemOrder": 2,
+      "itemOrder": 3,
       "title": "Class 36: Evals — LLM-as-a-Judge, Bias Mitigation, RAG Triad & Agent Evaluation",
       "resources": [
         {
-          "title": "Anthropic Guide: Building Effective AI Agents & Workflows",
-          "url": "https://www.anthropic.com/engineering/building-effective-agents",
-          "source": "Anthropic Engineering",
-          "summary": "Production engineering patterns comparing deterministic workflows, routing, tool use, and autonomous agents.",
-          "type": "blog"
+          "title": "The RAG Triad",
+          "url": "https://www.trulens.org/getting_started/core_concepts/rag_triad/",
+          "source": "TruLens",
+          "summary": "Context relevance, groundedness and answer relevance explained in one picture.",
+          "type": "docs"
         },
         {
-          "title": "The Illustrated Transformer",
-          "url": "https://jalammar.github.io/illustrated-transformer/",
-          "source": "Jay Alammar",
-          "summary": "Visual step-by-step blog walkthrough of multi-head self-attention, positional encoding, and transformers.",
+          "title": "Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena",
+          "url": "https://arxiv.org/abs/2306.05685",
+          "source": "arXiv",
+          "summary": "How well model judges agree with people, and their biases for position and length.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m13-i02-practice-check-whether-a-judge-model-is-fair",
+      "moduleOrder": 13,
+      "itemOrder": 4,
+      "title": "Practice 36: Check whether a judge model is fair",
+      "resources": [
+        {
+          "title": "Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena",
+          "url": "https://arxiv.org/abs/2306.05685",
+          "source": "arXiv",
+          "summary": "How well model judges agree with people, and their biases for position and length.",
+          "type": "docs"
+        },
+        {
+          "title": "Your AI Product Needs Evals",
+          "url": "https://hamel.dev/blog/posts/evals/",
+          "source": "Hamel Husain",
+          "summary": "Three levels of tests for an AI feature, shown on a real product.",
           "type": "blog"
         }
       ]
@@ -796,21 +1742,43 @@
     {
       "itemKey": "m13-i03-class-37-prompt-management-dspy-fault-tolerance",
       "moduleOrder": 13,
-      "itemOrder": 3,
+      "itemOrder": 5,
       "title": "Class 37: Prompt Management, DSPy & Fault Tolerance",
       "resources": [
         {
-          "title": "Anthropic Guide: Building Effective AI Agents & Workflows",
-          "url": "https://www.anthropic.com/engineering/building-effective-agents",
-          "source": "Anthropic Engineering",
-          "summary": "Production engineering patterns comparing deterministic workflows, routing, tool use, and autonomous agents.",
-          "type": "blog"
+          "title": "DSPy: Program, Don't Prompt, Your LLMs",
+          "url": "https://dspy.ai/current/",
+          "source": "DSPy",
+          "summary": "Describe a task as inputs and outputs and let an optimizer improve the prompt.",
+          "type": "docs"
         },
         {
-          "title": "GitHub Actions Documentation & CI/CD Workflows",
-          "url": "https://docs.github.com/en/actions",
-          "source": "GitHub Docs",
-          "summary": "Official manual for automated testing, build pipelines, secrets management, and continuous deployment.",
+          "title": "Timeouts, Retries and Backoff with Jitter",
+          "url": "https://builder.aws.com/content/3EumjoZascWd1oZiEgL8ORlv3qE/timeouts-retries-and-backoff-with-jitter",
+          "source": "AWS Builder Center",
+          "summary": "Why careless retries make an outage worse, and how Amazon sets limits and pauses.",
+          "type": "blog"
+        }
+      ]
+    },
+    {
+      "itemKey": "m13-i04-assignment-14-opentelemetry-observability-eval-pipeline-prompt-m",
+      "moduleOrder": 13,
+      "itemOrder": 6,
+      "title": "Assignment 14: OpenTelemetry Observability, Eval Pipeline & Prompt Management Design",
+      "resources": [
+        {
+          "title": "AI Observability and Application Tracing",
+          "url": "https://langfuse.com/docs/observability/overview",
+          "source": "Langfuse",
+          "summary": "An open platform that shows each prompt, answer, tool call, cost and delay.",
+          "type": "docs"
+        },
+        {
+          "title": "DSPy: Program, Don't Prompt, Your LLMs",
+          "url": "https://dspy.ai/current/",
+          "source": "DSPy",
+          "summary": "Describe a task as inputs and outputs and let an optimizer improve the prompt.",
           "type": "docs"
         }
       ]
@@ -822,17 +1790,39 @@
       "title": "Class 38: Cost Optimization Levers, RAG vs. Fine-Tuning, LoRA/QLoRA & Registry",
       "resources": [
         {
-          "title": "Anthropic Guide: Building Effective AI Agents & Workflows",
-          "url": "https://www.anthropic.com/engineering/building-effective-agents",
-          "source": "Anthropic Engineering",
-          "summary": "Production engineering patterns comparing deterministic workflows, routing, tool use, and autonomous agents.",
-          "type": "blog"
+          "title": "Comparing RAG and Fine-Tuning",
+          "url": "https://docs.aws.amazon.com/prescriptive-guidance/latest/retrieval-augmented-generation-options/rag-vs-fine-tuning.html",
+          "source": "AWS",
+          "summary": "A table with advantages and limits of both ways and when to combine them.",
+          "type": "docs"
         },
         {
-          "title": "Hugging Face LLM Course & PEFT Fine-Tuning Docs",
-          "url": "https://huggingface.co/learn/nlp-course",
+          "title": "LoRA (Low-Rank Adaptation)",
+          "url": "https://huggingface.co/learn/llm-course/chapter11/4",
           "source": "Hugging Face",
-          "summary": "Comprehensive open course covering tokenization, pretrained transformers, datasets, and parameter-efficient fine-tuning.",
+          "summary": "What an adapter trains, how to set it up in code and how to merge it afterwards.",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m14-i01-practice-decide-between-prompt-search-and-training",
+      "moduleOrder": 14,
+      "itemOrder": 2,
+      "title": "Practice 38: Decide between prompt, search and training",
+      "resources": [
+        {
+          "title": "Comparing RAG and Fine-Tuning",
+          "url": "https://docs.aws.amazon.com/prescriptive-guidance/latest/retrieval-augmented-generation-options/rag-vs-fine-tuning.html",
+          "source": "AWS",
+          "summary": "A table with advantages and limits of both ways and when to combine them.",
+          "type": "docs"
+        },
+        {
+          "title": "LoRA (Low-Rank Adaptation)",
+          "url": "https://huggingface.co/learn/llm-course/chapter11/4",
+          "source": "Hugging Face",
+          "summary": "What an adapter trains, how to set it up in code and how to merge it afterwards.",
           "type": "guide"
         }
       ]
@@ -840,44 +1830,110 @@
     {
       "itemKey": "m14-i02-class-39-inference-optimization-quantization-batching-speculativ",
       "moduleOrder": 14,
-      "itemOrder": 2,
+      "itemOrder": 3,
       "title": "Class 39: Inference Optimization — Quantization, Batching, Speculative Decoding & LRMs",
       "resources": [
         {
-          "title": "vLLM Documentation: High-Throughput LLM Serving",
-          "url": "https://docs.vllm.ai/en/latest/",
-          "source": "vLLM Docs",
-          "summary": "Official reference on PagedAttention, continuous batching, quantization formats, and GPU inference optimization.",
-          "type": "docs"
+          "title": "An Introduction to Speculative Decoding",
+          "url": "https://developer.nvidia.com/blog/an-introduction-to-speculative-decoding-for-reducing-latency-in-ai-inference/",
+          "source": "NVIDIA",
+          "summary": "Draft models, EAGLE and multi-token prediction explained with drawings.",
+          "type": "blog"
         },
         {
-          "title": "GitHub Actions Documentation & CI/CD Workflows",
-          "url": "https://docs.github.com/en/actions",
-          "source": "GitHub Docs",
-          "summary": "Official manual for automated testing, build pipelines, secrets management, and continuous deployment.",
-          "type": "docs"
+          "title": "How Continuous Batching Enables Higher Throughput",
+          "url": "https://www.anyscale.com/blog/continuous-batching-llm-inference",
+          "source": "Anyscale",
+          "summary": "Static and continuous batching drawn step by step and measured on the same GPU.",
+          "type": "blog"
+        }
+      ]
+    },
+    {
+      "itemKey": "m14-i02-practice-schedule-eight-requests-by-hand",
+      "moduleOrder": 14,
+      "itemOrder": 4,
+      "title": "Practice 39: Schedule eight requests by hand",
+      "resources": [
+        {
+          "title": "How Continuous Batching Enables Higher Throughput",
+          "url": "https://www.anyscale.com/blog/continuous-batching-llm-inference",
+          "source": "Anyscale",
+          "summary": "Static and continuous batching drawn step by step and measured on the same GPU.",
+          "type": "blog"
+        },
+        {
+          "title": "An Introduction to Speculative Decoding",
+          "url": "https://developer.nvidia.com/blog/an-introduction-to-speculative-decoding-for-reducing-latency-in-ai-inference/",
+          "source": "NVIDIA",
+          "summary": "Draft models, EAGLE and multi-token prediction explained with drawings.",
+          "type": "blog"
         }
       ]
     },
     {
       "itemKey": "m14-i03-class-40-architecture-level-optimization-flash-attention-moe-dis",
       "moduleOrder": 14,
-      "itemOrder": 3,
+      "itemOrder": 5,
       "title": "Class 40: Architecture-Level Optimization — Flash Attention, MoE, Distillation & GQA",
       "resources": [
         {
-          "title": "vLLM Documentation: High-Throughput LLM Serving",
-          "url": "https://docs.vllm.ai/en/latest/",
-          "source": "vLLM Docs",
-          "summary": "Official reference on PagedAttention, continuous batching, quantization formats, and GPU inference optimization.",
-          "type": "docs"
+          "title": "Optimizing Your LLM in Production",
+          "url": "https://huggingface.co/blog/optimize-llm",
+          "source": "Hugging Face",
+          "summary": "Lower precision, Flash Attention, GQA and the KV cache tried out with code and numbers.",
+          "type": "blog"
         },
         {
-          "title": "Patterns of Distributed Systems & Software Architecture",
-          "url": "https://martinfowler.com/articles/patterns-of-distributed-systems/",
-          "source": "Martin Fowler",
-          "summary": "Authoritative engineering series explaining replication logs, heartbeats, partitioning, caching, and fault tolerance.",
+          "title": "Mixture of Experts Explained",
+          "url": "https://huggingface.co/blog/moe",
+          "source": "Hugging Face",
+          "summary": "How experts and routing work, and when a sparse model is worth its extra memory.",
           "type": "blog"
+        }
+      ]
+    },
+    {
+      "itemKey": "m14-i04-assignment-15-cost-optimization-fine-tuning-inference-optimizati",
+      "moduleOrder": 14,
+      "itemOrder": 6,
+      "title": "Assignment 15: Cost Optimization & Fine-Tuning/Inference Optimization Analysis",
+      "resources": [
+        {
+          "title": "Optimizing Your LLM in Production",
+          "url": "https://huggingface.co/blog/optimize-llm",
+          "source": "Hugging Face",
+          "summary": "Lower precision, Flash Attention, GQA and the KV cache tried out with code and numbers.",
+          "type": "blog"
+        },
+        {
+          "title": "Prompt Caching",
+          "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-caching",
+          "source": "Claude Docs",
+          "summary": "Reuse the unchanged beginning of a prompt, with prices, lifetimes and common mistakes.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m14-i06-project-05-end-to-end-observability-eval-gate-cost-optimized-inf",
+      "moduleOrder": 14,
+      "itemOrder": 8,
+      "title": "Project 05: End-to-End Observability, Eval Gate & Cost-Optimized Inference Pipeline",
+      "resources": [
+        {
+          "title": "Instrumentation",
+          "url": "https://opentelemetry.io/docs/languages/python/instrumentation/",
+          "source": "OpenTelemetry",
+          "summary": "How to create spans in Python, nest them, add attributes and record errors.",
+          "type": "guide"
+        },
+        {
+          "title": "Quickstart for GitHub Actions",
+          "url": "https://docs.github.com/en/actions/get-started/quickstart",
+          "source": "GitHub Docs",
+          "summary": "Your first workflow, from the file to the result.",
+          "type": "guide"
         }
       ]
     },
@@ -888,40 +1944,106 @@
       "title": "Class 41: The 8-Step AI System Design Interview Framework",
       "resources": [
         {
-          "title": "Anthropic Guide: Building Effective AI Agents & Workflows",
-          "url": "https://www.anthropic.com/engineering/building-effective-agents",
-          "source": "Anthropic Engineering",
-          "summary": "Production engineering patterns comparing deterministic workflows, routing, tool use, and autonomous agents.",
-          "type": "blog"
+          "title": "Design a Machine Learning System",
+          "url": "https://huyenchip.com/machine-learning-systems-design/design-a-machine-learning-system.html",
+          "source": "Chip Huyen",
+          "summary": "From goal and data to serving, with the questions to ask at every step.",
+          "type": "guide"
         },
         {
-          "title": "Patterns of Distributed Systems & Software Architecture",
-          "url": "https://martinfowler.com/articles/patterns-of-distributed-systems/",
-          "source": "Martin Fowler",
-          "summary": "Authoritative engineering series explaining replication logs, heartbeats, partitioning, caching, and fault tolerance.",
-          "type": "blog"
+          "title": "The System Design Primer",
+          "url": "https://github.com/donnemartin/system-design-primer",
+          "source": "GitHub",
+          "summary": "How to approach a design interview, with building blocks and worked examples.",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m15-i01-practice-speak-through-a-design-against-the-clock",
+      "moduleOrder": 15,
+      "itemOrder": 2,
+      "title": "Practice 41: Speak through a design against the clock",
+      "resources": [
+        {
+          "title": "Design a Machine Learning System",
+          "url": "https://huyenchip.com/machine-learning-systems-design/design-a-machine-learning-system.html",
+          "source": "Chip Huyen",
+          "summary": "From goal and data to serving, with the questions to ask at every step.",
+          "type": "guide"
+        },
+        {
+          "title": "The System Design Primer",
+          "url": "https://github.com/donnemartin/system-design-primer",
+          "source": "GitHub",
+          "summary": "How to approach a design interview, with building blocks and worked examples.",
+          "type": "guide"
         }
       ]
     },
     {
       "itemKey": "m15-i02-class-42-real-world-case-studies-claude-code-cursor-10k-call-voi",
       "moduleOrder": 15,
-      "itemOrder": 2,
+      "itemOrder": 3,
       "title": "Class 42: Real-World Case Studies — Claude Code, Cursor & 10k-Call Voice Agent + Top 12 Scenarios",
       "resources": [
         {
-          "title": "Patterns of Distributed Systems & Software Architecture",
-          "url": "https://martinfowler.com/articles/patterns-of-distributed-systems/",
-          "source": "Martin Fowler",
-          "summary": "Authoritative engineering series explaining replication logs, heartbeats, partitioning, caching, and fault tolerance.",
+          "title": "How Claude Code Works",
+          "url": "https://code.claude.com/docs/en/how-claude-code-works",
+          "source": "Claude Code Docs",
+          "summary": "The loop of a coding agent, its tools and what it does when the context fills up.",
+          "type": "docs"
+        },
+        {
+          "title": "Securely Indexing Large Codebases",
+          "url": "https://cursor.com/blog/secure-codebase-indexing",
+          "source": "Cursor",
+          "summary": "How an editor builds and reuses a search index of your code and checks who may see which file.",
+          "type": "blog"
+        }
+      ]
+    },
+    {
+      "itemKey": "m15-i03-assignment-16-8-step-ai-system-design-mock-interview-blueprint-c",
+      "moduleOrder": 15,
+      "itemOrder": 4,
+      "title": "Assignment 16: 8-Step AI System Design Mock Interview Blueprint & Case Study",
+      "resources": [
+        {
+          "title": "Building A Generative AI Platform",
+          "url": "https://huyenchip.com/2024/07/25/genai-platform.html",
+          "source": "Chip Huyen",
+          "summary": "How a single model call grows into a system with context, guardrails, router, cache and monitoring.",
           "type": "blog"
         },
         {
-          "title": "PostgreSQL Indexes, EXPLAIN & Transaction Isolation",
-          "url": "https://www.postgresql.org/docs/current/indexes.html",
-          "source": "PostgreSQL Docs",
-          "summary": "Deep official documentation on B-tree/GIN index selection, query planning, and safe database concurrency.",
-          "type": "docs"
+          "title": "How Much Does Your LLM Inference Cost?",
+          "url": "https://developer.nvidia.com/blog/llm-inference-benchmarking-how-much-does-your-llm-inference-cost/",
+          "source": "NVIDIA",
+          "summary": "From measured throughput and peak load to the number of servers and the cost per million tokens.",
+          "type": "blog"
+        }
+      ]
+    },
+    {
+      "itemKey": "m15-i05-project-06-full-scale-production-ai-platform-architecture-refere",
+      "moduleOrder": 15,
+      "itemOrder": 6,
+      "title": "Project 06: Full-Scale Production AI Platform Architecture & Reference Implementation",
+      "resources": [
+        {
+          "title": "Building A Generative AI Platform",
+          "url": "https://huyenchip.com/2024/07/25/genai-platform.html",
+          "source": "Chip Huyen",
+          "summary": "How a single model call grows into a system with context, guardrails, router, cache and monitoring.",
+          "type": "blog"
+        },
+        {
+          "title": "Service Level Objectives",
+          "url": "https://sre.google/sre-book/service-level-objectives/",
+          "source": "Google SRE Book",
+          "summary": "How to choose what you measure and which goal is good enough, with examples.",
+          "type": "blog"
         }
       ]
     }

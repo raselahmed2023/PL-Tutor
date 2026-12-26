@@ -1,21 +1,21 @@
 # Testing report
 
-Updated 26 December 2026. These are the results for the version after the full check of the site, on Windows 11 with Node 24.19.0, npm 11.17.0 and an installed Chrome.
+Updated 27 December 2026. These are the results for the version with rest days and a task after every class, on Windows 11 with Node 24.19.0, npm 11.17.0 and an installed Edge.
 
 ## Results
 
 |Command|What it checks|Result|
 |---|---|---|
-|`npm run validate:content`|The files in `content/courses/`|20 courses, 665 classes, 1,330 reading links and 165 quizzes, 0 errors|
+|`npm run validate:content`|The files in `content/courses/`|20 courses, 665 classes, 784 tasks, 2,898 reading links and 165 quizzes, 0 errors|
 |`npm run typecheck`|Routes and TypeScript|No errors|
 |`npm run lint`|ESLint|No errors or warnings|
-|`npm test`|Rules, without a browser|89 passed, 0 failed|
+|`npm test`|Rules, without a browser|95 passed, 0 failed|
 |`npm run build`|Production build|Passed|
 |`npm run test:migrations`|All migrations on an old and an empty database|Passed|
 |`npm run test:journey`|A learner from enrollment to certificate|Passed|
 |`npm run test:access`|Who can open each page and API route|Passed, 4 private pages and 56 API methods|
-|`npm run test:portal`|Signed-in pages in Chrome|Passed, 8 views at 10 screen widths|
-|`npm run test:viewports`|Public pages in Chrome|Passed, 11 pages at 10 screen widths|
+|`npm run test:portal`|Signed-in pages in Edge|Passed, 8 views at 10 screen widths|
+|`npm run test:viewports`|Public pages in Edge|Passed, 11 pages at 10 screen widths|
 |`npm run test:publication`|Publishing a course, with real YouTube data|Passed|
 
 GitHub runs the first five on every push to `main` and on every pull request. Run the other six yourself before a release.
@@ -62,7 +62,7 @@ Each command creates its own temporary PostgreSQL database on your computer and 
 
 **Screen widths.** 320, 360, 375, 390, 414, 768, 1024, 1366, 1440 and 1920 pixels. No page may scroll sideways.
 
-**Unit tests.** Nightly unlock times and daylight saving, homework and quiz locks, full access, quiz grading, quiz lists and their copy to a database, Arabic sentences with a blank, playback, tracks, class parts, certificate PDF with a long Bangla name, video selection rules, YouTube quota, news feeds, API key handling and the course files.
+**Unit tests.** Nightly unlock times, rest days and daylight saving, project and quiz locks, optional homework, new titles in a running course, the nightly video check, full access, quiz grading, quiz lists and their copy to a database, Arabic sentences with a blank, playback, tracks, class parts, certificate PDF with a long Bangla name, video selection rules, YouTube quota, news feeds, API key handling and the course files.
 
 ## Checked once for this release
 
@@ -70,13 +70,16 @@ Each command creates its own temporary PostgreSQL database on your computer and 
 * The update of the live database was practised on a temporary database filled from a live backup: spelling, quizzes, texts, reading links, one video length and course hours. A second run changed nothing. Then all 165 quizzes were opened and passed on the built site, and a learner's next module opened after the first quiz.
 * The same update then ran on the live database. Afterwards all quizzes, texts, reading links, videos and hours matched the prepared content, and no learner record had changed.
 * Every page was scanned in the dark and light theme for text that is hard to read. The scan includes running, unanswered and failed quizzes, homework in every state, the phone syllabus, Professor Tou and all tabs of the control room. It found 39 spots with pale text, and they are corrected.
-* All 3,794 videos and spare videos still exist on YouTube and can be embedded. Of the 62 different reading addresses, 55 answer normally and 7 refuse automatic requests.
+* The update for this version was practised on a temporary database with the course files of the last version and a learner in the middle of three courses. All 1,412 lessons kept their row, no learner record changed, no open lesson closed, and a second run changed nothing. The new site also worked with the old database, which is the moment between the deployment and the update.
+* All 1,498 different linked pages were checked. 1,417 open for an automatic visitor. 80 pages of Wikipedia and its sister sites limit such visits, and their own interface confirms that the pages exist. One university page only opens in a real browser.
+* All 3,794 videos and spare videos still exist on YouTube and can be embedded.
 
 ## Not tested yet
 
 * A complete sign-in with Google, GitHub and Facebook on the live site. The [callback addresses](environment_setup.md) of GitHub and Facebook must be registered first.
 * AI chat and voice with real provider keys, the welcome email and the hosted background jobs.
 * Whole videos from start to end, real phones and tablets, screen readers and QR codes on paper.
+* The homework tasks, step by step, by a person. AI reviewers recalculated the numbers and tested single steps.
 * The quiz questions, by a teacher. AI reviewers solved all of them without the answer key. See the [quiz report](quiz_quality_report.md).
 
 A passed check doesn't prove that a video plays in every country, that the design works for everyone or that the course content is right. Copy and focus protection only discourage copying.

@@ -57,7 +57,7 @@ Module numbers below refer to the original order within each course. The fresh d
 |---|---:|---|
 |PL-AIE-401|1|Module 00: Must Know|
 |PL-AIML-301|5|Generative AI & Vectorless RAG Elective|
-|PL-CSF-101|5|Bonus Week — Advanced Algorithms|
+|PL-CSF-101|5|Bonus — Advanced Algorithms|
 |PL-CYB-201|1|Cyber Basics, Law and Lab Setup|
 |PL-CYB-201|2|Linux and Networking|
 |PL-CYB-201|3|OS, Databases, Cloud and VPS|

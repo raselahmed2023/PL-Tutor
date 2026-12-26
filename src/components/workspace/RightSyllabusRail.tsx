@@ -1,28 +1,29 @@
 "use client";
 
+import { formatOpening } from "@/components/analytics/format";
 import type { WorkspaceItem, WorkspaceModule } from "./types";
 import { interleaveCurriculumItems } from "@/lib/curriculum";
 import styles from "./workspace.module.css";
 
 export interface RightSyllabusRailProps {
   modules: WorkspaceModule[];
+  timeZone: string;
   searching?: boolean;
   activeItemId?: string | null;
   onSelectItem?: (itemId: string) => void;
 }
 
 function itemTypeLabel(item: WorkspaceItem) {
-  return item.itemType.replaceAll("_", " ");
+  return item.itemType === "assignment" ? "homework, optional" : item.itemType.replaceAll("_", " ");
 }
 
-function lockBadgeLabel(item: WorkspaceItem) {
-  if (!item.unlocked || item.blockedByHomework) {
-    return item.lockReason ?? item.blockedByHomework?.message ?? "Locked";
-  }
-  return null;
+function lockBadgeLabel(item: WorkspaceItem, timeZone: string) {
+  if (item.unlocked) return null;
+  if (item.lockReason) return item.lockReason;
+  return item.itemType === "class" || item.itemType === "conceptual_session" ? `Opens ${formatOpening(item.unlockAt, timeZone)}` : "Locked";
 }
 
-export function RightSyllabusRail({ modules, activeItemId, onSelectItem, searching }: RightSyllabusRailProps) {
+export function RightSyllabusRail({ modules, activeItemId, onSelectItem, searching, timeZone }: RightSyllabusRailProps) {
   const missionGroups: Array<{ key: string; title: string; modules: WorkspaceModule[] }> = [];
   for (const unit of modules) {
     const key = unit.missionId ?? "course";
@@ -51,10 +52,11 @@ export function RightSyllabusRail({ modules, activeItemId, onSelectItem, searchi
               </summary>
               <ol className={styles.items}>
                 {interleaveCurriculumItems(module.items).map((item) => {
-                  const badge = lockBadgeLabel(item);
-                  const locked = !item.unlocked || !!item.blockedByHomework;
+                  const badge = lockBadgeLabel(item, timeZone);
+                  const locked = !item.unlocked;
                   return (
                     <li key={item.id}>
+                      {item.afterRest && <p className={styles.restDays}>Two rest days</p>}
                       <button
                         type="button"
                         className={styles.itemButton}
@@ -70,6 +72,7 @@ export function RightSyllabusRail({ modules, activeItemId, onSelectItem, searchi
                         <span className={styles.itemTitleText}>{item.title}</span>
                         <span className={styles.itemMetaRow}>
                           <span className={styles.kicker}>{itemTypeLabel(item)}</span>
+                          {item.required && <span className={styles.kicker}>required</span>}
                           {badge && <span className={styles.lockBadge}>{badge}</span>}
                         </span>
                       </button>

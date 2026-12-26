@@ -11,7 +11,8 @@ Updated 26 December 2026. The site is live at [pl-tutor.vercel.app](https://pl-t
 |Pages and API|Vercel, connected to this repository|Functions run in `cle1` (`vercel.json`), close to the database|
 |Database|Neon PostgreSQL|Connection string in `DATABASE_URL`|
 |Settings|Environment variables of the Vercel project|Listed in [environment setup](environment_setup.md). A changed value needs a new deployment|
-|Background jobs|Inngest, at `/api/inngest`|Waiting for its two keys|
+|Nightly video check|Vercel Cron, at `/api/cron/video-check`|Runs with the first deployment that has it|
+|Course generation|Inngest, at `/api/inngest`|Waiting for its two keys|
 |Welcome email|Resend|Waiting for a sender address on your own domain|
 
 ## Release a change
@@ -57,10 +58,12 @@ npm run db:quizzes -- --apply PL-DA-101 # Only this course
 npm run db:texts                        # The same three forms work for the lesson texts
 ```
 
-* `db:quizzes` replaces question banks, adds missing quizzes, projects and modules, and puts every lesson in the order of the course file. A course with a draft quiz, or with a lesson that the course file doesn't know, is skipped.
+* `db:quizzes` replaces question banks, adds missing quizzes, homework, projects and modules, and gives every course, module and lesson the title and order of the course file. A course with a draft quiz, or with a lesson that the course file doesn't know, is skipped.
 * `db:texts` copies outlines, insights, instructions, homework texts, planned minutes and reading links of lessons that the database already has. It overwrites changes that were made in Course Studio.
 
-Both delete nothing and keep videos and learner progress. They find a lesson by its title, so rename a lesson in the database before you rename it in the file.
+Both delete nothing and keep videos and learner progress. They find a lesson by its type and title. A lesson with a new title is recognized when at least half of its words are the same, and a title that fits two lessons equally well is not matched at all. The comparison lists every old and new title: read that list before you use `--apply`, because progress and homework stay with the old row. Run `db:quizzes` before `db:texts`.
+
+In a release that changes both, deploy the code first and update the database as soon as the new version is live. When a course gets a new address, add the old one to `renamedCourses` in `next.config.ts`. Between the deployment and the database update the old address leads to a page that doesn't exist yet, so don't leave a break between the two.
 
 ## Go back to an older version
 
@@ -71,7 +74,7 @@ Both delete nothing and keep videos and learner progress. They find a lesson by 
 
 1. **Sign-in:** the callback addresses in [environment setup](environment_setup.md) must be registered with GitHub and Facebook. Google accepts its address.
 2. **Email:** Resend needs a verified sender domain. Then set `EMAIL_FROM`.
-3. **Jobs:** set `INNGEST_EVENT_KEY` and `INNGEST_SIGNING_KEY` and register `/api/inngest` ([Inngest on Vercel](https://www.inngest.com/docs/deploy/vercel)). Until then the nightly video check doesn't run, and generating a course from a request answers with an error.
+3. **Jobs:** set `INNGEST_EVENT_KEY` and `INNGEST_SIGNING_KEY` and register `/api/inngest` ([Inngest on Vercel](https://www.inngest.com/docs/deploy/vercel)). Until then generating a course from a request answers with an error. The nightly video check doesn't need them.
 4. **Review by people:** no editor has approved the selected videos, and no teacher has reviewed the [quiz questions](quiz_quality_report.md).
 
 ## Limits to know

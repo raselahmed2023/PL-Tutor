@@ -4,7 +4,7 @@
     {
       "itemKey": "m01-i05-getting-ready-to-build-checkpoint",
       "moduleOrder": 1,
-      "itemOrder": 5,
+      "itemOrder": 7,
       "title": "Getting Ready to Build checkpoint",
       "passThreshold": 90,
       "questions": [
@@ -331,7 +331,7 @@
     {
       "itemKey": "m02-i05-software-engineering-fundamentals-checkpoint",
       "moduleOrder": 2,
-      "itemOrder": 5,
+      "itemOrder": 8,
       "title": "Software Engineering Fundamentals checkpoint",
       "passThreshold": 90,
       "questions": [
@@ -658,7 +658,7 @@
     {
       "itemKey": "m03-i05-milestone-2-90-quiz-gate",
       "moduleOrder": 3,
-      "itemOrder": 5,
+      "itemOrder": 7,
       "title": "Milestone 2 90% Quiz Gate",
       "passThreshold": 90,
       "questions": [
@@ -985,7 +985,7 @@
     {
       "itemKey": "m04-i05-interactive-software-engineering-checkpoint",
       "moduleOrder": 4,
-      "itemOrder": 5,
+      "itemOrder": 8,
       "title": "Interactive Software Engineering checkpoint",
       "passThreshold": 90,
       "questions": [
@@ -1312,7 +1312,7 @@
     {
       "itemKey": "m05-i05-foundation-90-quiz-gate",
       "moduleOrder": 5,
-      "itemOrder": 5,
+      "itemOrder": 7,
       "title": "Foundation 90% Quiz Gate",
       "passThreshold": 90,
       "questions": [
@@ -1639,7 +1639,7 @@
     {
       "itemKey": "m06-i05-full-cycle-feature-development-checkpoint",
       "moduleOrder": 6,
-      "itemOrder": 5,
+      "itemOrder": 8,
       "title": "Full-Cycle Feature Development checkpoint",
       "passThreshold": 90,
       "questions": [
@@ -1966,7 +1966,7 @@
     {
       "itemKey": "m07-i05-backend-engineering-with-python-fastapi-checkpoint",
       "moduleOrder": 7,
-      "itemOrder": 5,
+      "itemOrder": 7,
       "title": "Backend Engineering with Python & FastAPI checkpoint",
       "passThreshold": 90,
       "questions": [
@@ -2293,7 +2293,7 @@
     {
       "itemKey": "m08-i06-backend-90-quiz-gate",
       "moduleOrder": 8,
-      "itemOrder": 6,
+      "itemOrder": 8,
       "title": "Backend 90% Quiz Gate",
       "passThreshold": 90,
       "questions": [
@@ -2620,7 +2620,7 @@
     {
       "itemKey": "m09-i06-applied-ai-engineering-integrations-checkpoint",
       "moduleOrder": 9,
-      "itemOrder": 6,
+      "itemOrder": 8,
       "title": "Applied AI Engineering & Integrations checkpoint",
       "passThreshold": 90,
       "questions": [
@@ -2947,7 +2947,7 @@
     {
       "itemKey": "m10-i05-business-discovery-solution-architecture-checkpoint",
       "moduleOrder": 10,
-      "itemOrder": 5,
+      "itemOrder": 7,
       "title": "Business Discovery & Solution Architecture checkpoint",
       "passThreshold": 90,
       "questions": [
@@ -3274,7 +3274,7 @@
     {
       "itemKey": "m11-i06-core-90-quiz-gate",
       "moduleOrder": 11,
-      "itemOrder": 6,
+      "itemOrder": 8,
       "title": "Core 90% Quiz Gate",
       "passThreshold": 90,
       "questions": [

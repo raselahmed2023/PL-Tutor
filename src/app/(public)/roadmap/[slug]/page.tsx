@@ -2,26 +2,12 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { EnrollButton } from "@/components/courses/EnrollButton";
 import { InteractiveRoadmapCanvas } from "@/components/roadmap/InteractiveRoadmapCanvas";
-import { RoadmapShowcase } from "@/components/roadmap/RoadmapShowcase";
+import { hasShowcase, RoadmapShowcase } from "@/components/roadmap/RoadmapShowcase";
 import styles from "@/components/roadmap/roadmap.module.css";
 import { pageMetadata } from "@/lib/site";
 import { getSession } from "@/server/auth-guards";
 import { findActiveEnrollment, slotsAreFull } from "@/server/enrollment-service";
 import { getPublishedRoadmap, getPublishedSummary } from "@/server/public-courses";
-
-const SHOWCASE_CODES = [
-  "PL-FIN-101",
-  "PL-N8N-201",
-  "PL-CSF-101",
-  "PL-FDE-201",
-  "PL-CYB-201",
-  "PL-AIE-401",
-  "PL-AISD-402",
-  "PL-ENG-101",
-  "PL-TUR-101",
-  "PL-CHN-101",
-  "PL-ARA-101",
-];
 
 export async function generateMetadata({ params }: PageProps<"/roadmap/[slug]">) {
   const { slug } = await params;
@@ -72,16 +58,9 @@ export default async function RoadmapPage({ params }: PageProps<"/roadmap/[slug]
           />
         </div>
       </header>
-      {SHOWCASE_CODES.includes(course.code) ? (
-        <RoadmapShowcase roadmap={roadmap} enrolled={enrolled} slotsFull={slotsFull} />
-      ) : (
-        <InteractiveRoadmapCanvas
-          key={course.id}
-          roadmap={roadmap}
-          enrolled={enrolled}
-          slotsFull={slotsFull}
-        />
-      )}
+      {hasShowcase(course.code)
+        ? <RoadmapShowcase roadmap={roadmap} />
+        : <InteractiveRoadmapCanvas key={course.id} roadmap={roadmap} />}
     </main>
   );
 }

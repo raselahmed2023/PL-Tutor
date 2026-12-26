@@ -331,7 +331,8 @@ Rules:
 - Group related modules into Missions/Milestones. For dual-track courses include a shared Foundation Mission plus separate industry and thesis track missions and optional bonus electives.
 - Every major tool or domain pillar gets its own Module.
 - Every core class has 6-10 concrete topic_bullets, target_duration_minutes around 120, and complete learning_insights.
-- Include Conceptual Deep-Dive Sessions, interleaved Assignments every 2-3 classes (or mission-end assignments), a 90% Module Quiz after each module's final class, Module/Mission Projects, ONE Final Capstone (or Thesis Manuscript) per track, and a closing Mock Interview / Mock Defense.
+- Include Conceptual Deep-Dive Sessions, one Assignment directly after every class (learners may skip it, so later lessons can't depend on it), a 90% Module Quiz after each module's final class, Module/Mission Projects, ONE Final Capstone (or Thesis Manuscript) per track, and a closing Mock Interview / Mock Defense.
+- Never name a length of the course in days, weeks or months. Classes are numbered "Class 01: ...".
 - Bonus Elective modules use mission track_key "bonus" and is_bonus_reward true; they never block graduation.
 - Use the learner's preferred language for titles and content where practical.
 - module.mission_index is the 0-based index into the missions array (or null).
@@ -361,7 +362,7 @@ Rules:
 - For each module checkpoint generate exactly 20 independent questions based on its syllabus and learning objectives.
 - Use 4 foundation, 5 concept, 5 application, 4 scenario and 2 advanced questions. Provide four plausible options, one objectively correct zero-based index and a brief explanation of why the answer follows. Never reveal a different answer in the prompt.
 - Use short code traces, output predictions, debugging and design choices where relevant. Cybersecurity questions must be defensive. Language lessons should include authentic dialogue, translation, grammar, correction and comprehension in the designated teaching language.
-- Every assignment, project and capstone must specify the task, concrete deliverables, submission formats, a relevant example and measurable rubric criteria with positive integer points totaling 100.
+- Every assignment, project and capstone must specify the task, concrete deliverables, submission formats, a relevant example and measurable rubric criteria with positive integer points totaling 100. Write the task as 3 to 5 numbered steps and one line that says what to hand in. Project and capstone are required work, assignments are optional.
 - module_index and item_index are 0-based indices into the provided course blueprint arrays.
 - Return JSON only, no markdown commentary.`;
 }

@@ -6,7 +6,7 @@ import { safeTimeZone, visibleStreak } from "@/server/drip-engine";
 import { issueCertificateIfEligible } from "@/server/certificate-service";
 import { hasFullAccess, listEnrollments, MAX_ACTIVE_COURSES } from "@/server/enrollment-service";
 import { getSession } from "@/server/auth-guards";
-import { interleaveCurriculumItems } from "@/lib/curriculum";
+import { countsForProgress, interleaveCurriculumItems, nextStep } from "@/lib/curriculum";
 import { privatePageMetadata } from "@/lib/site";
 import { getWorkspace, type WorkspaceData, type WorkspaceModule } from "@/server/workspace";
 
@@ -28,15 +28,16 @@ function summarizeCourse(
   let completedItems = 0;
   let modulesCompleted = 0;
   for (const mod of coreModules) {
-    const done = mod.items.filter((item) => isItemDone(item, mod.quizPassed)).length;
-    totalItems += mod.items.length;
+    const required = mod.items.filter(countsForProgress);
+    const done = required.filter((item) => isItemDone(item, mod.quizPassed)).length;
+    totalItems += required.length;
     completedItems += done;
-    if (mod.items.length > 0 && done === mod.items.length) modulesCompleted += 1;
+    if (required.length > 0 && done === required.length) modulesCompleted += 1;
   }
+  const homework = coreModules.flatMap((mod) => mod.items).filter((item) => !countsForProgress(item));
   const allItems = coreModules.flatMap((mod) => interleaveCurriculumItems(mod.items).map((item) => ({ item, mod })));
-  const remaining = allItems.filter(({ item, mod }) =>
-    !isItemDone(item, mod.quizPassed) && item.unlocked && item.submission?.adminStatus !== "pending");
-  const currentStep = remaining.find(entry => entry.item.id === enrollment.activeItemId)?.item ?? remaining[0]?.item;
+  const finished = new Set(allItems.filter(({ item, mod }) => isItemDone(item, mod.quizPassed) || item.submission?.adminStatus === "pending").map(({ item }) => item.id));
+  const currentStep = nextStep(allItems.map(({ item }) => item).filter((item) => item.unlocked), enrollment.activeItemId, (item) => finished.has(item.id));
   const nextLockedClass = allItems.find(({ item, mod }) =>
     (item.itemType === "class" || item.itemType === "conceptual_session")
     && !item.unlocked
@@ -55,6 +56,8 @@ function summarizeCourse(
     percent: totalItems ? Math.round((completedItems / totalItems) * 100) : 0,
     completedItems,
     totalItems,
+    homeworkHandedIn: homework.filter((item) => item.submission).length,
+    homeworkTotal: homework.length + (workspace?.later.homework ?? 0),
     modulesCompleted,
     modulesTotal: coreModules.length + (workspace?.later.modules ?? 0),
     available: !!workspace,
@@ -62,6 +65,7 @@ function summarizeCourse(
     currentStepTitle: currentStep?.title ?? null,
     currentStepId: currentStep?.id ?? null,
     nextUnlockAt,
+    nextAfterRest: !!nextLockedClass?.item.afterRest,
     nextUnlockTitle: nextLockedClass?.item.title ?? null,
     nextLockReason: nextLockedClass?.item.lockReason ?? null,
     certificateTrackingNo,

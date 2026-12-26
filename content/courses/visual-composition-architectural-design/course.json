@@ -60,12 +60,12 @@
             "Negative space"
           ],
           "learningInsights": {
-            "whyLearn": "Class 01: Swiss Grid Systems & Modular Layouts establishes why Column grids and Baseline grids matter in real professional work.",
+            "whyLearn": "An empty page is harder than a page with a few lines on it. The grid takes over the small decisions about width and position, so you can spend your attention on what the content needs.",
             "practicalConnection": "A disciplined grid makes complex layouts feel calm, legible, and intentional.",
             "applications": [
-              "Column grids in production or applied projects",
-              "Baseline grids in production or applied projects",
-              "Margins and gutters in production or applied projects"
+              "Lay out an event poster so that date and place are found at once",
+              "Keep all pages of a small exhibition leaflet in line with each other",
+              "Repair a slide on which nothing lines up"
             ],
             "outcome": "Set up a column and baseline grid and arrange type on it with a clear hierarchy."
           },
@@ -78,14 +78,14 @@
           "orderIndex": 2,
           "itemType": "assignment",
           "title": "Rebuild a Poster on a 12-Column Grid",
-          "targetDurationMinutes": 30,
+          "targetDurationMinutes": 90,
           "topicBullets": [],
           "learningInsights": null,
-          "instructionMarkdown": "Recreate an existing poster using a 12-column grid, then annotate every alignment decision.",
+          "instructionMarkdown": "Take a poster you like, for example for a concert, a film or an exhibition, and find out how it is built by making it again on a strict grid. It is a study: name the original designer if you know the name, and do not publish it as your own work.\n1. Create an A3 page (297 x 420 mm) in Inkscape or Penpot, both free. Penpot counts in pixels: take 10 px for 1 mm there. Set 15 mm margins and 12 columns with 5 mm gutters; each column is then 17.67 mm wide. Add horizontal lines every 6 mm for the text.\n2. Rebuild the poster with gray boxes for pictures and real text. Use at most three text sizes. Every edge sits on a column, every line of text on a horizontal line.\n3. Decide what is read first, second and third, and strengthen this order with size and empty space, not with color.\n4. Write at least eight short notes on the page: which element starts at which column, and why.\nHand in: the original, your version with visible grid, your version without grid, and the notes.\nGo further: Break the grid once on purpose and explain what the break draws attention to.",
           "pluginData": null,
           "assignment": {
             "type": "optional_assignment",
-            "prompt": "Recreate an existing poster using a 12-column grid, then annotate every alignment decision.",
+            "prompt": "Take a poster you like, for example for a concert, a film or an exhibition, and find out how it is built by making it again on a strict grid. It is a study: name the original designer if you know the name, and do not publish it as your own work.\n1. Create an A3 page (297 x 420 mm) in Inkscape or Penpot, both free. Penpot counts in pixels: take 10 px for 1 mm there. Set 15 mm margins and 12 columns with 5 mm gutters; each column is then 17.67 mm wide. Add horizontal lines every 6 mm for the text.\n2. Rebuild the poster with gray boxes for pictures and real text. Use at most three text sizes. Every edge sits on a column, every line of text on a horizontal line.\n3. Decide what is read first, second and third, and strengthen this order with size and empty space, not with color.\n4. Write at least eight short notes on the page: which element starts at which column, and why.\nHand in: the original, your version with visible grid, your version without grid, and the notes.\nGo further: Break the grid once on purpose and explain what the break draws attention to.",
             "rubric": [
               {
                 "criterion": "Grid adherence",
@@ -141,12 +141,12 @@
             "Watermark restraint"
           ],
           "learningInsights": {
-            "whyLearn": "Class 02: Islamic Geometric Patterns & Girih Construction establishes why Compass and straightedge construction and Eight-point stars matter in real professional work.",
+            "whyLearn": "These patterns look complicated, yet they grow from circles and straight lines that you can draw at your own table. Making one by hand shows you the construction that the finished picture hides.",
             "practicalConnection": "Geometric tessellations teach modular design systems that scale from print to architecture.",
             "applications": [
-              "Compass and straightedge construction in production or applied projects",
-              "Eight-point stars in production or applied projects",
-              "Girih modular tiles in production or applied projects"
+              "Draw an eight-point star with only a compass and a ruler",
+              "Recognize the hidden circles in the tile work of an old mosque",
+              "Plan a carved window screen from a single repeated tile"
             ],
             "outcome": "Construct an eight-point star and a repeating girih pattern with compass and straightedge."
           },
@@ -155,8 +155,41 @@
           "assignment": null
         },
         {
-          "key": "m02-i02-conceptual-deep-dive-from-compass-construction-to-digital-tessel",
+          "key": "m02-i01-practice-draw-a-star-by-hand-and-find-its-neighbors",
           "orderIndex": 2,
+          "itemType": "assignment",
+          "title": "Practice 02: Draw a star by hand and find its neighbors",
+          "targetDurationMinutes": 60,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Two short drawings show you how these patterns are made. You need paper, pencil, ruler, compass and a protractor; no computer today.\n1. Star: draw a circle with a radius of 5 cm, a horizontal and a vertical line through the center and both diagonals. Connect the eight points on the circle to two squares. Each side should measure about 7.1 cm. Go over the outer line: that is the eight-point star.\n2. Repeat it four times in a square so that the tips touch. Look at the shape that appears in the middle and color it.\n3. Girih tile: draw a pentagon with equal sides of 6 cm and angles of 108 degrees. Mark the middle of each side. From each mark draw two lines inwards at 54 degrees to the side, until they meet the lines of the neighboring sides. A five-point star appears.\n4. Draw a second pentagon on one side of the first and continue the lines. They should run on straight across the shared side.\nHand in: photos of both sheets with the helping lines still visible, and two sentences on what surprised you.\nGo further: Look for one pattern in a building near you or in a museum picture and sketch the shape that repeats.",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "Two short drawings show you how these patterns are made. You need paper, pencil, ruler, compass and a protractor; no computer today.\n1. Star: draw a circle with a radius of 5 cm, a horizontal and a vertical line through the center and both diagonals. Connect the eight points on the circle to two squares. Each side should measure about 7.1 cm. Go over the outer line: that is the eight-point star.\n2. Repeat it four times in a square so that the tips touch. Look at the shape that appears in the middle and color it.\n3. Girih tile: draw a pentagon with equal sides of 6 cm and angles of 108 degrees. Mark the middle of each side. From each mark draw two lines inwards at 54 degrees to the side, until they meet the lines of the neighboring sides. A five-point star appears.\n4. Draw a second pentagon on one side of the first and continue the lines. They should run on straight across the shared side.\nHand in: photos of both sheets with the helping lines still visible, and two sentences on what surprised you.\nGo further: Look for one pattern in a building near you or in a museum picture and sketch the shape that repeats.",
+            "rubric": [
+              {
+                "criterion": "The star is drawn with compass and ruler, with sides of equal length",
+                "points": 25
+              },
+              {
+                "criterion": "The four stars touch and the shape between them is found",
+                "points": 25
+              },
+              {
+                "criterion": "The lines of the girih tile meet the sides in the middle and at 54 degrees",
+                "points": 25
+              },
+              {
+                "criterion": "Helping lines are visible and the photos are readable",
+                "points": 25
+              }
+            ]
+          }
+        },
+        {
+          "key": "m02-i02-conceptual-deep-dive-from-compass-construction-to-digital-tessel",
+          "orderIndex": 3,
           "itemType": "conceptual_session",
           "title": "Conceptual Deep Dive: From Compass Construction to Digital Tessellation",
           "targetDurationMinutes": 60,
@@ -168,12 +201,12 @@
             "Cultural context"
           ],
           "learningInsights": {
-            "whyLearn": "Conceptual Deep Dive: From Compass Construction to Digital Tessellation establishes why Symmetry groups and Tile adjacencies matter in real professional work.",
+            "whyLearn": "A tile that is off by a hair looks fine alone and shows ugly seams as soon as it repeats. Knowing how a pattern turns, mirrors and shifts lets you draw one small piece exactly and leave the rest to the program.",
             "practicalConnection": "Respecting geometric construction rules keeps digital patterns authentic and repeatable.",
             "applications": [
-              "Symmetry groups in production or applied projects",
-              "Tile adjacencies in production or applied projects",
-              "Vector construction in production or applied projects"
+              "Turn a compass drawing into a vector tile for wrapping paper",
+              "Make a pattern lighter behind a text so that the words stay readable",
+              "Name the region and the period a pattern comes from in your portfolio"
             ],
             "outcome": "Turn a hand-made geometric construction into a clean vector tile that repeats without gaps."
           },
@@ -183,17 +216,17 @@
         },
         {
           "key": "m02-i03-design-a-repeatable-girih-pattern",
-          "orderIndex": 3,
+          "orderIndex": 4,
           "itemType": "assignment",
           "title": "Design a Repeatable Girih Pattern",
-          "targetDurationMinutes": 30,
+          "targetDurationMinutes": 120,
           "topicBullets": [],
           "learningInsights": null,
-          "instructionMarkdown": "Create a seamless girih-inspired pattern tile in vector software with construction lines and a color study.",
+          "instructionMarkdown": "Design a pattern tile that can cover a wall, a page or a scarf without a visible seam. Work in Inkscape (free) or another vector program.\n1. Choose a layout that repeats. One that works: regular decagons that touch along whole sides, with bowtie-shaped gaps between them. With sides of 100 px and one flat side on top, the repeating rectangle measures 361.8 x 498.0 px, with a decagon in the center and one at each corner.\n2. Draw the construction on its own layer. From the middle of every side draw two lines at 54 degrees to the side, so that they run on from tile to tile. Hide the tile edges and keep the lines.\n3. Cut the rectangle and repeat it three by three with tiled clones. Look at the seams at 400 percent and repair them.\n4. Color study: the same tile in three versions with at most four colors: strong, quiet, and one that can stand behind black text. Check that text on the quiet version reaches a contrast of 4.5 to 1.\n5. Note where similar patterns were used and which source you read.\nHand in: the SVG file with construction layer, the nine-tile picture and the three color versions.\nGo further: Say which of the 17 symmetry groups your pattern belongs to.",
           "pluginData": null,
           "assignment": {
             "type": "optional_assignment",
-            "prompt": "Create a seamless girih-inspired pattern tile in vector software with construction lines and a color study.",
+            "prompt": "Design a pattern tile that can cover a wall, a page or a scarf without a visible seam. Work in Inkscape (free) or another vector program.\n1. Choose a layout that repeats. One that works: regular decagons that touch along whole sides, with bowtie-shaped gaps between them. With sides of 100 px and one flat side on top, the repeating rectangle measures 361.8 x 498.0 px, with a decagon in the center and one at each corner.\n2. Draw the construction on its own layer. From the middle of every side draw two lines at 54 degrees to the side, so that they run on from tile to tile. Hide the tile edges and keep the lines.\n3. Cut the rectangle and repeat it three by three with tiled clones. Look at the seams at 400 percent and repair them.\n4. Color study: the same tile in three versions with at most four colors: strong, quiet, and one that can stand behind black text. Check that text on the quiet version reaches a contrast of 4.5 to 1.\n5. Note where similar patterns were used and which source you read.\nHand in: the SVG file with construction layer, the nine-tile picture and the three color versions.\nGo further: Say which of the 17 symmetry groups your pattern belongs to.",
             "rubric": [
               {
                 "criterion": "Geometric accuracy",
@@ -212,7 +245,7 @@
         },
         {
           "key": "m02-i04-geometric-patterns-checkpoint",
-          "orderIndex": 4,
+          "orderIndex": 5,
           "itemType": "quiz",
           "title": "Geometric Patterns Checkpoint",
           "targetDurationMinutes": 20,
@@ -249,12 +282,12 @@
             "Material and light cues"
           ],
           "learningInsights": {
-            "whyLearn": "Class 03: Color Systems, Typography & Spatial Drawing establishes why Color harmony and Contrast and accessibility matter in real professional work.",
+            "whyLearn": "A board hangs on a wall, and you are not always there to explain it. Drawings in the right view, two or three calm colors and text that can be read from a step away have to do the talking.",
             "practicalConnection": "Architectural presentations combine spatial clarity with restrained color and typography.",
             "applications": [
-              "Color harmony in production or applied projects",
-              "Contrast and accessibility in production or applied projects",
-              "Editorial typography in production or applied projects"
+              "Show a small library as a plan, a section and one perspective on a single sheet",
+              "Choose a palette in which the text stays readable on every background",
+              "Use shadows to explain where the daylight enters a room"
             ],
             "outcome": "Combine a restrained palette, readable type and correct orthographic and perspective drawing on one sheet."
           },
@@ -267,14 +300,14 @@
           "orderIndex": 2,
           "itemType": "assignment",
           "title": "Compose an Architectural Presentation Board",
-          "targetDurationMinutes": 30,
+          "targetDurationMinutes": 150,
           "topicBullets": [],
           "learningInsights": null,
-          "instructionMarkdown": "Create a presentation board that combines an orthographic drawing, a perspective sketch, and a typographic grid.",
+          "instructionMarkdown": "Explain a small building to people who see only one sheet. Design a reading pavilion of 6 x 4 m, 3 m high, with one door and two windows, and present it on an A2 board (420 x 594 mm). Drawings by hand are fine if you photograph or scan them.\n1. Draw the plan and one section at 1:50, so the plan is 12 x 8 cm. Cut walls are thick, everything else is thin. Add north arrow, scale bar and door swing.\n2. Draw a one-point perspective of the inside with horizon at eye height (1.6 m) and a person for scale.\n3. Set up a grid for the board, for example 6 columns with 10 mm gutters. The perspective gets the largest place, plan and section stand in line with each other.\n4. Use one typeface in three sizes: title, headings, text. Write at most 80 words. Take two or three colors from the materials, such as brick, wood and shade, and use shadows to show where daylight enters.\n5. Hang it up or show it full screen and step back two meters: what can you still read?\nHand in: the board as PDF and one picture with the grid visible.\nGo further: Redraw the perspective for the evening and change only light and shadow.",
           "pluginData": null,
           "assignment": {
             "type": "optional_assignment",
-            "prompt": "Create a presentation board that combines an orthographic drawing, a perspective sketch, and a typographic grid.",
+            "prompt": "Explain a small building to people who see only one sheet. Design a reading pavilion of 6 x 4 m, 3 m high, with one door and two windows, and present it on an A2 board (420 x 594 mm). Drawings by hand are fine if you photograph or scan them.\n1. Draw the plan and one section at 1:50, so the plan is 12 x 8 cm. Cut walls are thick, everything else is thin. Add north arrow, scale bar and door swing.\n2. Draw a one-point perspective of the inside with horizon at eye height (1.6 m) and a person for scale.\n3. Set up a grid for the board, for example 6 columns with 10 mm gutters. The perspective gets the largest place, plan and section stand in line with each other.\n4. Use one typeface in three sizes: title, headings, text. Write at most 80 words. Take two or three colors from the materials, such as brick, wood and shade, and use shadows to show where daylight enters.\n5. Hang it up or show it full screen and step back two meters: what can you still read?\nHand in: the board as PDF and one picture with the grid visible.\nGo further: Redraw the perspective for the evening and change only light and shadow.",
             "rubric": [
               {
                 "criterion": "Spatial legibility",
@@ -308,14 +341,14 @@
           "orderIndex": 4,
           "itemType": "project",
           "title": "Prototype a wayfinding system for a gallery",
-          "targetDurationMinutes": 90,
+          "targetDurationMinutes": 240,
           "topicBullets": [],
           "learningInsights": null,
-          "instructionMarkdown": "Use one modular grid to design a gallery entrance sign and a reading-room direction sign. Adapt your geometric motif to both sizes without obscuring the route. Submit an annotated grid, two scaled sign layouts, a grayscale contrast check and the result of one reader test. Identify one change you made after the test and show the before and after versions.",
+          "instructionMarkdown": "A small gallery needs signs that lead visitors from the entrance to the reading room. Design both signs on one modular grid and show with a test that they work.\n1. Define sizes and scale, for example an entrance sign of 1200 x 600 mm and a direction sign of 600 x 200 mm, drawn at 1:10. Write down from which distance each one must be readable.\n2. Set up one module, such as 50 mm, for margins, columns, text and arrow on both signs. Write all distances next to the drawing.\n3. Choose one typeface and two or three sizes. The entrance sign answers \"where am I\", the direction sign \"where do I go\". The arrow stands next to the word it belongs to.\n4. Fit your geometric motif to both sizes: the tile from your pattern homework or the eight-point star from class 2. Reduce or cut it on the small sign and keep it away from text and arrow.\n5. Turn both layouts into grayscale and measure the contrast of text and arrow against the background; aim for at least 4.5 to 1.\n6. Test with one reader: print one sign at real size or show it at real size on a screen, step back to the planned distance and show it for three seconds. Ask where the reading room is and note the answer without names.\n7. Change one thing because of the test and show the version before and after, with the reason.\nHand in: the annotated grid, both sign layouts to scale, the grayscale check with values, the test result and the before and after versions in one PDF.\nGo further: Add a third sign in Bangla and English and keep the same order of reading.",
           "pluginData": null,
           "assignment": {
             "type": "module_project",
-            "prompt": "Use one modular grid to design a gallery entrance sign and a reading-room direction sign. Adapt your geometric motif to both sizes without obscuring the route. Submit an annotated grid, two scaled sign layouts, a grayscale contrast check and the result of one reader test. Identify one change you made after the test and show the before and after versions.",
+            "prompt": "A small gallery needs signs that lead visitors from the entrance to the reading room. Design both signs on one modular grid and show with a test that they work.\n1. Define sizes and scale, for example an entrance sign of 1200 x 600 mm and a direction sign of 600 x 200 mm, drawn at 1:10. Write down from which distance each one must be readable.\n2. Set up one module, such as 50 mm, for margins, columns, text and arrow on both signs. Write all distances next to the drawing.\n3. Choose one typeface and two or three sizes. The entrance sign answers \"where am I\", the direction sign \"where do I go\". The arrow stands next to the word it belongs to.\n4. Fit your geometric motif to both sizes: the tile from your pattern homework or the eight-point star from class 2. Reduce or cut it on the small sign and keep it away from text and arrow.\n5. Turn both layouts into grayscale and measure the contrast of text and arrow against the background; aim for at least 4.5 to 1.\n6. Test with one reader: print one sign at real size or show it at real size on a screen, step back to the planned distance and show it for three seconds. Ask where the reading room is and note the answer without names.\n7. Change one thing because of the test and show the version before and after, with the reason.\nHand in: the annotated grid, both sign layouts to scale, the grayscale check with values, the test result and the before and after versions in one PDF.\nGo further: Add a third sign in Bangla and English and keep the same order of reading.",
             "rubric": [
               {
                 "criterion": "Consistent grid, spacing and scaled dimensions",
@@ -365,14 +398,14 @@
           "orderIndex": 2,
           "itemType": "capstone",
           "title": "Final Capstone: Architectural Identity & Pattern System",
-          "targetDurationMinutes": 120,
+          "targetDurationMinutes": 480,
           "topicBullets": [],
           "learningInsights": null,
-          "instructionMarkdown": "Create a complete visual identity and architectural presentation system combining a Swiss grid, an original geometric tessellation, typography, and three application boards.",
+          "instructionMarkdown": "Create the complete visual identity of a cultural place and present it like a studio. Choose a real kind of place, such as a neighborhood library, a craft museum or a music school, with an invented name.\n1. Concept: half a page on who comes here, how it should feel and which one idea holds everything together. Add three keywords and five pictures with sources.\n2. Grid: one modular grid with fixed margins, gutters and line spacing that works for a poster, a sign and a small card. Show its measurements.\n3. Pattern: an original tile, built from your own construction and not traced. Show the construction lines, the repeat of three by three, a dense and a light version, and name the tradition you learned from.\n4. Type and color: one or two typefaces with a clear order of sizes, and a palette of at most five colors with contrast values for text.\n5. Three application boards in A2: an exhibition poster, an entrance with signs shown in plan, elevation and perspective, and a third use you choose, such as a carved screen, a book cover or a ticket.\n6. Rules on two pages: how grid, pattern, type and color are used, smallest sizes, and two examples of wrong use.\n7. Own review: put the boards side by side, note five weak points, repair at least three and show one before and after.\n8. Presentation: ten slides or a recording of up to eight minutes: idea, construction, system, boards, and answers to three critical questions you wrote yourself.\nHand in: the boards, the rules and the construction drawings as PDF, the pattern as SVG, and the presentation.\nGo further: Let your pattern become a wall or a window screen and draw how light falls through it at noon.",
           "pluginData": null,
           "assignment": {
             "type": "final_capstone",
-            "prompt": "Create a complete visual identity and architectural presentation system combining a Swiss grid, an original geometric tessellation, typography, and three application boards.",
+            "prompt": "Create the complete visual identity of a cultural place and present it like a studio. Choose a real kind of place, such as a neighborhood library, a craft museum or a music school, with an invented name.\n1. Concept: half a page on who comes here, how it should feel and which one idea holds everything together. Add three keywords and five pictures with sources.\n2. Grid: one modular grid with fixed margins, gutters and line spacing that works for a poster, a sign and a small card. Show its measurements.\n3. Pattern: an original tile, built from your own construction and not traced. Show the construction lines, the repeat of three by three, a dense and a light version, and name the tradition you learned from.\n4. Type and color: one or two typefaces with a clear order of sizes, and a palette of at most five colors with contrast values for text.\n5. Three application boards in A2: an exhibition poster, an entrance with signs shown in plan, elevation and perspective, and a third use you choose, such as a carved screen, a book cover or a ticket.\n6. Rules on two pages: how grid, pattern, type and color are used, smallest sizes, and two examples of wrong use.\n7. Own review: put the boards side by side, note five weak points, repair at least three and show one before and after.\n8. Presentation: ten slides or a recording of up to eight minutes: idea, construction, system, boards, and answers to three critical questions you wrote yourself.\nHand in: the boards, the rules and the construction drawings as PDF, the pattern as SVG, and the presentation.\nGo further: Let your pattern become a wall or a window screen and draw how light falls through it at noon.",
             "rubric": [
               {
                 "criterion": "Concept and cohesion",

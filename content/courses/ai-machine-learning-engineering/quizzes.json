@@ -4,7 +4,7 @@
     {
       "itemKey": "m01-i04-ml-foundations-checkpoint",
       "moduleOrder": 1,
-      "itemOrder": 4,
+      "itemOrder": 5,
       "title": "ML Foundations Checkpoint",
       "passThreshold": 90,
       "questions": [
@@ -331,7 +331,7 @@
     {
       "itemKey": "m02-i05-classical-ml-checkpoint",
       "moduleOrder": 2,
-      "itemOrder": 5,
+      "itemOrder": 7,
       "title": "Classical ML Checkpoint",
       "passThreshold": 90,
       "questions": [
@@ -658,7 +658,7 @@
     {
       "itemKey": "m03-i04-mlops-checkpoint",
       "moduleOrder": 3,
-      "itemOrder": 4,
+      "itemOrder": 5,
       "title": "MLOps Checkpoint",
       "passThreshold": 90,
       "questions": [
@@ -985,7 +985,7 @@
     {
       "itemKey": "m04-i04-research-methods-checkpoint",
       "moduleOrder": 4,
-      "itemOrder": 4,
+      "itemOrder": 6,
       "title": "Research Methods Checkpoint",
       "passThreshold": 90,
       "questions": [

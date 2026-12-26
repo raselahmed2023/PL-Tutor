@@ -8,39 +8,83 @@
       "title": "Class 01: Linear Algebra, Probability & Optimization for ML",
       "resources": [
         {
-          "title": "Python Official Data Structures & Collections Reference",
-          "url": "https://docs.python.org/3/tutorial/datastructures.html",
-          "source": "Python Docs",
-          "summary": "Official reference for lists, dictionaries, sets, deques, heaps, and Pythonic iteration patterns.",
-          "type": "docs"
+          "title": "Linear Algebra",
+          "url": "https://d2l.ai/chapter_preliminaries/linear-algebra.html",
+          "source": "Dive into Deep Learning",
+          "summary": "Vectors, matrices and norms with code.",
+          "type": "guide"
         },
         {
-          "title": "Pandas Official User Guide: Grouping, Reshaping & Time Series",
-          "url": "https://pandas.pydata.org/docs/user_guide/index.html",
-          "source": "Pandas Docs",
-          "summary": "Official Python DataFrame documentation for vectorized transforms, missing data, groupby, and merges.",
-          "type": "docs"
+          "title": "Mathematics for Machine Learning",
+          "url": "https://mml-book.github.io/",
+          "source": "Deisenroth, Faisal and Ong",
+          "summary": "A free textbook with exactly the maths you need.",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m01-i01-practice-do-four-calculations-that-every-model-depends-on",
+      "moduleOrder": 1,
+      "itemOrder": 2,
+      "title": "Practice 01: Do four calculations that every model depends on",
+      "resources": [
+        {
+          "title": "Mathematics for Machine Learning",
+          "url": "https://mml-book.github.io/",
+          "source": "Deisenroth, Faisal and Ong",
+          "summary": "A free textbook with exactly the maths you need.",
+          "type": "guide"
+        },
+        {
+          "title": "Probability and Statistics",
+          "url": "https://d2l.ai/chapter_preliminaries/probability.html",
+          "source": "Dive into Deep Learning",
+          "summary": "Conditional probability and expectations with code.",
+          "type": "guide"
         }
       ]
     },
     {
       "itemKey": "m01-i02-class-02-python-ml-pipelines-with-numpy-pandas-scikit-learn",
       "moduleOrder": 1,
-      "itemOrder": 2,
+      "itemOrder": 3,
       "title": "Class 02: Python ML Pipelines with NumPy, Pandas & scikit-learn",
       "resources": [
         {
-          "title": "Pandas Official User Guide: Grouping, Reshaping & Time Series",
-          "url": "https://pandas.pydata.org/docs/user_guide/index.html",
-          "source": "Pandas Docs",
-          "summary": "Official Python DataFrame documentation for vectorized transforms, missing data, groupby, and merges.",
+          "title": "Pipelines and Composite Estimators",
+          "url": "https://scikit-learn.org/stable/modules/compose.html",
+          "source": "scikit-learn",
+          "summary": "Chain preparation and model so that nothing leaks.",
           "type": "docs"
         },
         {
-          "title": "scikit-learn User Guide: Supervised, Unsupervised & Model Evaluation",
-          "url": "https://scikit-learn.org/stable/user_guide.html",
-          "source": "scikit-learn Docs",
-          "summary": "Official ML guide for feature pipelines, cross-validation, tree ensembles, and bias-variance diagnostics.",
+          "title": "Getting Started with pandas",
+          "url": "https://pandas.pydata.org/docs/getting_started/index.html",
+          "source": "pandas",
+          "summary": "Short tutorials for reading, selecting and joining tables.",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m01-i03-build-a-reproducible-ml-baseline",
+      "moduleOrder": 1,
+      "itemOrder": 4,
+      "title": "Build a Reproducible ML Baseline",
+      "resources": [
+        {
+          "title": "Pipelines and Composite Estimators",
+          "url": "https://scikit-learn.org/stable/modules/compose.html",
+          "source": "scikit-learn",
+          "summary": "Chain preparation and model so that nothing leaks.",
+          "type": "docs"
+        },
+        {
+          "title": "Adult",
+          "url": "https://archive.ics.uci.edu/dataset/2/adult",
+          "source": "UCI Machine Learning Repository",
+          "summary": "Census data for predicting whether an income is above a limit.",
           "type": "docs"
         }
       ]
@@ -52,39 +96,127 @@
       "title": "Class 03: Regression, Classification & Model Evaluation",
       "resources": [
         {
-          "title": "scikit-learn User Guide: Supervised, Unsupervised & Model Evaluation",
-          "url": "https://scikit-learn.org/stable/user_guide.html",
-          "source": "scikit-learn Docs",
-          "summary": "Official ML guide for feature pipelines, cross-validation, tree ensembles, and bias-variance diagnostics.",
+          "title": "Metrics and Scoring",
+          "url": "https://scikit-learn.org/stable/modules/model_evaluation.html",
+          "source": "scikit-learn",
+          "summary": "Precision, recall, ROC and when each one misleads.",
           "type": "docs"
         },
         {
-          "title": "Anthropic Guide: Building Effective AI Agents & Workflows",
-          "url": "https://www.anthropic.com/engineering/building-effective-agents",
-          "source": "Anthropic Engineering",
-          "summary": "Production engineering patterns comparing deterministic workflows, routing, tool use, and autonomous agents.",
-          "type": "blog"
+          "title": "Probability Calibration",
+          "url": "https://scikit-learn.org/stable/modules/calibration.html",
+          "source": "scikit-learn",
+          "summary": "Making a predicted 70% really mean 70%.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m02-i01-practice-test-whether-a-model-s-percentages-can-be-trusted",
+      "moduleOrder": 2,
+      "itemOrder": 2,
+      "title": "Practice 03: Test whether a model's percentages can be trusted",
+      "resources": [
+        {
+          "title": "Default of Credit Card Clients",
+          "url": "https://archive.ics.uci.edu/dataset/350/default+of+credit+card+clients",
+          "source": "UCI Machine Learning Repository",
+          "summary": "30,000 clients and whether they paid the next bill.",
+          "type": "docs"
+        },
+        {
+          "title": "Probability Calibration",
+          "url": "https://scikit-learn.org/stable/modules/calibration.html",
+          "source": "scikit-learn",
+          "summary": "Making a predicted 70% really mean 70%.",
+          "type": "docs"
         }
       ]
     },
     {
       "itemKey": "m02-i02-conceptual-deep-dive-bias-variance-leakage-debugging-models",
       "moduleOrder": 2,
-      "itemOrder": 2,
+      "itemOrder": 3,
       "title": "Conceptual Deep Dive: Bias-Variance, Leakage & Debugging Models",
       "resources": [
         {
-          "title": "scikit-learn User Guide: Supervised, Unsupervised & Model Evaluation",
-          "url": "https://scikit-learn.org/stable/user_guide.html",
-          "source": "scikit-learn Docs",
-          "summary": "Official ML guide for feature pipelines, cross-validation, tree ensembles, and bias-variance diagnostics.",
+          "title": "Common Pitfalls and Recommended Practices",
+          "url": "https://scikit-learn.org/stable/common_pitfalls.html",
+          "source": "scikit-learn",
+          "summary": "Data leakage and other quiet mistakes.",
           "type": "docs"
         },
         {
-          "title": "FastAPI Tutorial & Async Request Handling",
-          "url": "https://fastapi.tiangolo.com/tutorial/",
-          "source": "FastAPI Docs",
-          "summary": "Step-by-step official documentation for Pydantic validation, dependency injection, and async endpoints.",
+          "title": "The Bias-Variance Tradeoff",
+          "url": "https://mlu-explain.github.io/bias-variance/",
+          "source": "MLU-Explain",
+          "summary": "A visual essay you can play with.",
+          "type": "blog"
+        }
+      ]
+    },
+    {
+      "itemKey": "m02-i02-practice-debug-a-model-that-is-too-good-to-be-true",
+      "moduleOrder": 2,
+      "itemOrder": 4,
+      "title": "Practice: Debug a model that is too good to be true",
+      "resources": [
+        {
+          "title": "Common Pitfalls and Recommended Practices",
+          "url": "https://scikit-learn.org/stable/common_pitfalls.html",
+          "source": "scikit-learn",
+          "summary": "Data leakage and other quiet mistakes.",
+          "type": "docs"
+        },
+        {
+          "title": "Permutation Importance vs Random Forest Feature Importance",
+          "url": "https://scikit-learn.org/stable/auto_examples/inspection/plot_permutation_importance.html",
+          "source": "scikit-learn",
+          "summary": "Works with the Titanic data and shows how a chart can mislead.",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m02-i03-train-and-evaluate-a-tabular-ml-model",
+      "moduleOrder": 2,
+      "itemOrder": 5,
+      "title": "Train and Evaluate a Tabular ML Model",
+      "resources": [
+        {
+          "title": "Real World Datasets",
+          "url": "https://scikit-learn.org/stable/datasets/real_world.html",
+          "source": "scikit-learn",
+          "summary": "News texts, California housing and others, loaded with one line.",
+          "type": "docs"
+        },
+        {
+          "title": "Metrics and Scoring",
+          "url": "https://scikit-learn.org/stable/modules/model_evaluation.html",
+          "source": "scikit-learn",
+          "summary": "Precision, recall, ROC and when each one misleads.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m02-i04-foundation-ml-benchmark-project",
+      "moduleOrder": 2,
+      "itemOrder": 6,
+      "title": "Foundation ML Benchmark Project",
+      "resources": [
+        {
+          "title": "Datasets",
+          "url": "https://archive.ics.uci.edu/datasets",
+          "source": "UCI Machine Learning Repository",
+          "summary": "Hundreds of free tables, sorted by task and size.",
+          "type": "docs"
+        },
+        {
+          "title": "Cross-Validation",
+          "url": "https://scikit-learn.org/stable/modules/cross_validation.html",
+          "source": "scikit-learn",
+          "summary": "How to split data and measure a model fairly.",
           "type": "docs"
         }
       ]
@@ -96,17 +228,39 @@
       "title": "Class 04: Feature Stores, Training Pipelines & Model Registry",
       "resources": [
         {
-          "title": "PyTorch Tutorials: Tensors, Autograd & Neural Networks",
-          "url": "https://pytorch.org/tutorials/beginner/basics/intro.html",
-          "source": "PyTorch Docs",
-          "summary": "Official hands-on guide to tensor computation graphs, loss optimization, and modular neural architectures.",
+          "title": "MLflow Tracking",
+          "url": "https://mlflow.org/docs/latest/ml/tracking/",
+          "source": "MLflow",
+          "summary": "Recording parameters, metrics and files of every run.",
           "type": "docs"
         },
         {
-          "title": "scikit-learn User Guide: Supervised, Unsupervised & Model Evaluation",
-          "url": "https://scikit-learn.org/stable/user_guide.html",
-          "source": "scikit-learn Docs",
-          "summary": "Official ML guide for feature pipelines, cross-validation, tree ensembles, and bias-variance diagnostics.",
+          "title": "Versioning Data and Models",
+          "url": "https://doc.dvc.org/example-scenarios/versioning-data-and-models",
+          "source": "DVC",
+          "summary": "Git-like history for large files.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m03-i01-practice-trace-one-prediction-back-to-its-data",
+      "moduleOrder": 3,
+      "itemOrder": 2,
+      "title": "Practice 04: Trace one prediction back to its data",
+      "resources": [
+        {
+          "title": "MLflow Tracking",
+          "url": "https://mlflow.org/docs/latest/ml/tracking/",
+          "source": "MLflow",
+          "summary": "Recording parameters, metrics and files of every run.",
+          "type": "docs"
+        },
+        {
+          "title": "Versioning Data and Models",
+          "url": "https://doc.dvc.org/example-scenarios/versioning-data-and-models",
+          "source": "DVC",
+          "summary": "Git-like history for large files.",
           "type": "docs"
         }
       ]
@@ -114,22 +268,66 @@
     {
       "itemKey": "m03-i02-class-05-deploying-models-with-fastapi-docker-monitoring",
       "moduleOrder": 3,
-      "itemOrder": 2,
+      "itemOrder": 3,
       "title": "Class 05: Deploying Models with FastAPI, Docker & Monitoring",
       "resources": [
         {
-          "title": "FastAPI Tutorial & Async Request Handling",
-          "url": "https://fastapi.tiangolo.com/tutorial/",
-          "source": "FastAPI Docs",
-          "summary": "Step-by-step official documentation for Pydantic validation, dependency injection, and async endpoints.",
+          "title": "FastAPI in Containers",
+          "url": "https://fastapi.tiangolo.com/deployment/docker/",
+          "source": "FastAPI",
+          "summary": "From an API file to a Docker image.",
           "type": "docs"
         },
         {
-          "title": "Docker Get Started: Containers, Images & Compose",
-          "url": "https://docs.docker.com/get-started/",
-          "source": "Docker Docs",
-          "summary": "Official guide to reproducible container builds, multi-service Compose stacks, and runtime isolation.",
+          "title": "What Is Data Drift in ML?",
+          "url": "https://www.evidentlyai.com/ml-in-production/data-drift",
+          "source": "Evidently AI",
+          "summary": "How to notice that live data no longer looks like training data.",
+          "type": "blog"
+        }
+      ]
+    },
+    {
+      "itemKey": "m03-i03-containerize-and-deploy-a-model-api",
+      "moduleOrder": 3,
+      "itemOrder": 4,
+      "title": "Containerize and Deploy a Model API",
+      "resources": [
+        {
+          "title": "FastAPI in Containers",
+          "url": "https://fastapi.tiangolo.com/deployment/docker/",
+          "source": "FastAPI",
+          "summary": "From an API file to a Docker image.",
           "type": "docs"
+        },
+        {
+          "title": "Pipelines and Composite Estimators",
+          "url": "https://scikit-learn.org/stable/modules/compose.html",
+          "source": "scikit-learn",
+          "summary": "Chain preparation and model so that nothing leaks.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m03-i05-industry-capstone-production-ml-service",
+      "moduleOrder": 3,
+      "itemOrder": 6,
+      "title": "Industry Capstone: Production ML Service",
+      "resources": [
+        {
+          "title": "MLOps: Continuous Delivery and Automation",
+          "url": "https://docs.cloud.google.com/architecture/mlops-continuous-delivery-and-automation-pipelines-in-machine-learning",
+          "source": "Google Cloud",
+          "summary": "Three levels of MLOps, from manual to fully automated.",
+          "type": "guide"
+        },
+        {
+          "title": "Data and ML Checks",
+          "url": "https://docs.evidentlyai.com/quickstart_ml",
+          "source": "Evidently",
+          "summary": "Create a first drift report from two tables.",
+          "type": "guide"
         }
       ]
     },
@@ -140,40 +338,128 @@
       "title": "Class 06: Research Problem Formulation & Literature Review",
       "resources": [
         {
-          "title": "FastAPI Tutorial & Async Request Handling",
-          "url": "https://fastapi.tiangolo.com/tutorial/",
-          "source": "FastAPI Docs",
-          "summary": "Step-by-step official documentation for Pydantic validation, dependency injection, and async endpoints.",
+          "title": "Research Question",
+          "url": "https://en.wikipedia.org/wiki/Research_question",
+          "source": "Wikipedia",
+          "summary": "Forming a question, including the FINER criteria.",
           "type": "docs"
         },
         {
-          "title": "The Illustrated Transformer",
-          "url": "https://jalammar.github.io/illustrated-transformer/",
-          "source": "Jay Alammar",
-          "summary": "Visual step-by-step blog walkthrough of multi-head self-attention, positional encoding, and transformers.",
-          "type": "blog"
+          "title": "PRISMA Statement",
+          "url": "https://www.prisma-statement.org/",
+          "source": "PRISMA",
+          "summary": "The checklist and flow diagram for systematic reviews.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m04-i01-practice-turn-a-broad-topic-into-one-finer-question",
+      "moduleOrder": 4,
+      "itemOrder": 2,
+      "title": "Practice 06: Turn a broad topic into one FINER question",
+      "resources": [
+        {
+          "title": "Research Question",
+          "url": "https://en.wikipedia.org/wiki/Research_question",
+          "source": "Wikipedia",
+          "summary": "Forming a question, including the FINER criteria.",
+          "type": "docs"
+        },
+        {
+          "title": "Quick Start Guide",
+          "url": "https://www.zotero.org/support/quick_start_guide",
+          "source": "Zotero",
+          "summary": "Collect sources and create reference lists with a free program.",
+          "type": "guide"
         }
       ]
     },
     {
       "itemKey": "m04-i02-class-07-experimental-design-ablation-studies-reproducibility",
       "moduleOrder": 4,
-      "itemOrder": 2,
+      "itemOrder": 3,
       "title": "Class 07: Experimental Design, Ablation Studies & Reproducibility",
       "resources": [
         {
-          "title": "FastAPI Tutorial & Async Request Handling",
-          "url": "https://fastapi.tiangolo.com/tutorial/",
-          "source": "FastAPI Docs",
-          "summary": "Step-by-step official documentation for Pydantic validation, dependency injection, and async endpoints.",
+          "title": "NeurIPS Paper Checklist Guidelines",
+          "url": "https://neurips.cc/public/guides/PaperChecklist",
+          "source": "NeurIPS",
+          "summary": "What reviewers expect about error bars, data and code.",
+          "type": "guide"
+        },
+        {
+          "title": "Ablation (Artificial Intelligence)",
+          "url": "https://en.wikipedia.org/wiki/Ablation_(artificial_intelligence)",
+          "source": "Wikipedia",
+          "summary": "Removing one part at a time to see what it contributes.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m04-i02-practice-run-an-ablation-that-you-can-believe",
+      "moduleOrder": 4,
+      "itemOrder": 4,
+      "title": "Practice 07: Run an ablation that you can believe",
+      "resources": [
+        {
+          "title": "Ablation (Artificial Intelligence)",
+          "url": "https://en.wikipedia.org/wiki/Ablation_(artificial_intelligence)",
+          "source": "Wikipedia",
+          "summary": "Removing one part at a time to see what it contributes.",
           "type": "docs"
         },
         {
-          "title": "The Illustrated Transformer",
-          "url": "https://jalammar.github.io/illustrated-transformer/",
-          "source": "Jay Alammar",
-          "summary": "Visual step-by-step blog walkthrough of multi-head self-attention, positional encoding, and transformers.",
-          "type": "blog"
+          "title": "NeurIPS Paper Checklist Guidelines",
+          "url": "https://neurips.cc/public/guides/PaperChecklist",
+          "source": "NeurIPS",
+          "summary": "What reviewers expect about error bars, data and code.",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m04-i03-write-a-finer-research-proposal",
+      "moduleOrder": 4,
+      "itemOrder": 5,
+      "title": "Write a FINER Research Proposal",
+      "resources": [
+        {
+          "title": "Research Question",
+          "url": "https://en.wikipedia.org/wiki/Research_question",
+          "source": "Wikipedia",
+          "summary": "Forming a question, including the FINER criteria.",
+          "type": "docs"
+        },
+        {
+          "title": "NeurIPS Paper Checklist Guidelines",
+          "url": "https://neurips.cc/public/guides/PaperChecklist",
+          "source": "NeurIPS",
+          "summary": "What reviewers expect about error bars, data and code.",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m04-i05-thesis-manuscript-novel-ml-contribution",
+      "moduleOrder": 4,
+      "itemOrder": 7,
+      "title": "Thesis Manuscript: Novel ML Contribution",
+      "resources": [
+        {
+          "title": "NeurIPS Paper Checklist Guidelines",
+          "url": "https://neurips.cc/public/guides/PaperChecklist",
+          "source": "NeurIPS",
+          "summary": "What reviewers expect about error bars, data and code.",
+          "type": "guide"
+        },
+        {
+          "title": "Guide for Reproducible Research",
+          "url": "https://book.the-turing-way.org/reproducible-research/reproducible-research/",
+          "source": "The Turing Way",
+          "summary": "How to organize code, data and versions so that others can repeat your work.",
+          "type": "guide"
         }
       ]
     },
@@ -184,18 +470,40 @@
       "title": "Bonus Class: Retrieval, Evaluation & Guardrails for LLM Apps",
       "resources": [
         {
-          "title": "Anthropic Guide: Building Effective AI Agents & Workflows",
-          "url": "https://www.anthropic.com/engineering/building-effective-agents",
-          "source": "Anthropic Engineering",
-          "summary": "Production engineering patterns comparing deterministic workflows, routing, tool use, and autonomous agents.",
-          "type": "blog"
+          "title": "Metrics for RAG and Agents",
+          "url": "https://docs.ragas.io/en/stable/concepts/metrics/",
+          "source": "Ragas",
+          "summary": "Faithfulness, context recall and other scores defined.",
+          "type": "docs"
         },
         {
-          "title": "The Illustrated Transformer",
-          "url": "https://jalammar.github.io/illustrated-transformer/",
-          "source": "Jay Alammar",
-          "summary": "Visual step-by-step blog walkthrough of multi-head self-attention, positional encoding, and transformers.",
-          "type": "blog"
+          "title": "NeMo Guardrails",
+          "url": "https://docs.nvidia.com/nemo/guardrails/about-nemo-guardrails-library/overview",
+          "source": "NVIDIA",
+          "summary": "Rules around a chat model for input, output and topics.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m05-i02-ship-a-small-rag-evaluation-harness",
+      "moduleOrder": 5,
+      "itemOrder": 2,
+      "title": "Ship a Small RAG Evaluation Harness",
+      "resources": [
+        {
+          "title": "Metrics for RAG and Agents",
+          "url": "https://docs.ragas.io/en/stable/concepts/metrics/",
+          "source": "Ragas",
+          "summary": "Faithfulness, context recall and other scores defined.",
+          "type": "docs"
+        },
+        {
+          "title": "BM25S",
+          "url": "https://github.com/xhluca/bm25s",
+          "source": "GitHub",
+          "summary": "A small and fast keyword search library for Python.",
+          "type": "docs"
         }
       ]
     }

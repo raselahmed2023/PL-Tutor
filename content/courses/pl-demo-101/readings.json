@@ -8,17 +8,39 @@
       "title": "Relate books, readers and loans",
       "resources": [
         {
-          "title": "PostgreSQL Tutorial: Tables, Keys & Core SQL Syntax",
-          "url": "https://www.postgresql.org/docs/current/tutorial-sql.html",
-          "source": "PostgreSQL Docs",
-          "summary": "Official step-by-step SQL introduction covering tables, primary/foreign keys, views, and joins.",
+          "title": "Foreign Keys",
+          "url": "https://www.postgresql.org/docs/current/tutorial-fk.html",
+          "source": "PostgreSQL Documentation",
+          "summary": "Why the database should refuse a row that points to nothing.",
           "type": "docs"
         },
         {
-          "title": "PostgreSQL Official Tutorial & SQL Query Guide",
-          "url": "https://www.postgresql.org/docs/current/queries.html",
-          "source": "PostgreSQL Docs",
-          "summary": "Official PostgreSQL reference on joins, grouping, filtering, subqueries, and relational design.",
+          "title": "SQL Lesson 7: OUTER JOINs",
+          "url": "https://sqlbolt.com/lesson/select_queries_with_outer_joins",
+          "source": "SQLBolt",
+          "summary": "Keep rows without a match, with an exercise you solve in the browser.",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m01-i01-practice-count-loans-without-losing-a-book",
+      "moduleOrder": 1,
+      "itemOrder": 2,
+      "title": "Practice: Count loans without losing a book",
+      "resources": [
+        {
+          "title": "SQL Lesson 7: OUTER JOINs",
+          "url": "https://sqlbolt.com/lesson/select_queries_with_outer_joins",
+          "source": "SQLBolt",
+          "summary": "Keep rows without a match, with an exercise you solve in the browser.",
+          "type": "guide"
+        },
+        {
+          "title": "Subquery Expressions",
+          "url": "https://www.postgresql.org/docs/current/functions-subquery.html",
+          "source": "PostgreSQL Documentation",
+          "summary": "EXISTS, IN and NOT IN, and what NULL does to a NOT IN.",
           "type": "docs"
         }
       ]
@@ -30,17 +52,83 @@
       "title": "Maintain a changing library catalog",
       "resources": [
         {
-          "title": "PostgreSQL Tutorial: Tables, Keys & Core SQL Syntax",
-          "url": "https://www.postgresql.org/docs/current/tutorial-sql.html",
-          "source": "PostgreSQL Docs",
-          "summary": "Official step-by-step SQL introduction covering tables, primary/foreign keys, views, and joins.",
+          "title": "Constraints",
+          "url": "https://www.postgresql.org/docs/current/ddl-constraints.html",
+          "source": "PostgreSQL Documentation",
+          "summary": "Primary keys, foreign keys and what happens to linked rows when one is deleted.",
           "type": "docs"
         },
         {
-          "title": "PostgreSQL Official Tutorial & SQL Query Guide",
-          "url": "https://www.postgresql.org/docs/current/queries.html",
-          "source": "PostgreSQL Docs",
-          "summary": "Official PostgreSQL reference on joins, grouping, filtering, subqueries, and relational design.",
+          "title": "Trigger Functions",
+          "url": "https://www.postgresql.org/docs/current/plpgsql-trigger.html",
+          "source": "PostgreSQL Documentation",
+          "summary": "Ready examples that write every change of a table into an audit table.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m02-i02-track-a-returned-book",
+      "moduleOrder": 2,
+      "itemOrder": 2,
+      "title": "Track a returned book",
+      "resources": [
+        {
+          "title": "Updating Data",
+          "url": "https://www.postgresql.org/docs/current/dml-update.html",
+          "source": "PostgreSQL Documentation",
+          "summary": "How UPDATE picks rows with WHERE and changes one or several columns.",
+          "type": "docs"
+        },
+        {
+          "title": "Transactions",
+          "url": "https://www.postgresql.org/docs/current/tutorial-transactions.html",
+          "source": "PostgreSQL Documentation",
+          "summary": "BEGIN, COMMIT and ROLLBACK: several changes that happen together or not at all.",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m02-i04-reconcile-a-catalog-import",
+      "moduleOrder": 2,
+      "itemOrder": 4,
+      "title": "Reconcile a catalog import",
+      "resources": [
+        {
+          "title": "COPY",
+          "url": "https://www.postgresql.org/docs/current/sql-copy.html",
+          "source": "PostgreSQL Documentation",
+          "summary": "Load a CSV file into a table and write a query result back to a file.",
+          "type": "docs"
+        },
+        {
+          "title": "INSERT",
+          "url": "https://www.postgresql.org/docs/current/sql-insert.html",
+          "source": "PostgreSQL Documentation",
+          "summary": "Insert rows, and use ON CONFLICT to skip or update rows that already exist.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m02-i05-publish-a-library-circulation-report",
+      "moduleOrder": 2,
+      "itemOrder": 5,
+      "title": "Publish a library circulation report",
+      "resources": [
+        {
+          "title": "Table Expressions",
+          "url": "https://www.postgresql.org/docs/current/queries-table-expressions.html",
+          "source": "PostgreSQL Documentation",
+          "summary": "FROM, joins, WHERE, GROUP BY and HAVING with small tables and their results.",
+          "type": "docs"
+        },
+        {
+          "title": "Foreign Keys",
+          "url": "https://www.postgresql.org/docs/current/tutorial-fk.html",
+          "source": "PostgreSQL Documentation",
+          "summary": "Why the database should refuse a row that points to nothing.",
           "type": "docs"
         }
       ]

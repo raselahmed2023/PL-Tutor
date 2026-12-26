@@ -8,39 +8,83 @@
       "title": "Class 01: Engineering Mindset & The New Era of Software Development",
       "resources": [
         {
-          "title": "React Learn: Thinking in React & State Architecture",
-          "url": "https://react.dev/learn",
-          "source": "React Docs",
-          "summary": "Interactive React documentation on component composition, state synchronization, and effect lifecycle.",
-          "type": "docs"
+          "title": "Not All AI-Assisted Programming Is Vibe Coding",
+          "url": "https://simonwillison.net/2025/Mar/19/vibe-coding/",
+          "source": "Simon Willison",
+          "summary": "When loose AI coding is fine and what a responsible developer still has to check.",
+          "type": "blog"
         },
         {
-          "title": "Docker Get Started: Containers, Images & Compose",
-          "url": "https://docs.docker.com/get-started/",
-          "source": "Docker Docs",
-          "summary": "Official guide to reproducible container builds, multi-service Compose stacks, and runtime isolation.",
-          "type": "docs"
+          "title": "A Debugging Manifesto",
+          "url": "https://jvns.ca/blog/2022/12/08/a-debugging-manifesto/",
+          "source": "Julia Evans",
+          "summary": "Eight short sentences about the right attitude when a program does not work.",
+          "type": "blog"
+        }
+      ]
+    },
+    {
+      "itemKey": "m01-i01-practice-take-one-everyday-problem-apart",
+      "moduleOrder": 1,
+      "itemOrder": 2,
+      "title": "Practice 01: Take one everyday problem apart",
+      "resources": [
+        {
+          "title": "A Debugging Manifesto",
+          "url": "https://jvns.ca/blog/2022/12/08/a-debugging-manifesto/",
+          "source": "Julia Evans",
+          "summary": "Eight short sentences about the right attitude when a program does not work.",
+          "type": "blog"
+        },
+        {
+          "title": "Not All AI-Assisted Programming Is Vibe Coding",
+          "url": "https://simonwillison.net/2025/Mar/19/vibe-coding/",
+          "source": "Simon Willison",
+          "summary": "When loose AI coding is fine and what a responsible developer still has to check.",
+          "type": "blog"
         }
       ]
     },
     {
       "itemKey": "m01-i02-class-02-fde-gtm-engineering-mindset-ai-native-development-envir",
       "moduleOrder": 1,
-      "itemOrder": 2,
+      "itemOrder": 3,
       "title": "Class 02: FDE, GTM Engineering Mindset & AI-Native Development Environment",
       "resources": [
         {
-          "title": "React Learn: Thinking in React & State Architecture",
-          "url": "https://react.dev/learn",
-          "source": "React Docs",
-          "summary": "Interactive React documentation on component composition, state synchronization, and effect lifecycle.",
-          "type": "docs"
+          "title": "What Are Forward Deployed Engineers?",
+          "url": "https://newsletter.pragmaticengineer.com/p/forward-deployed-engineers",
+          "source": "The Pragmatic Engineer",
+          "summary": "Where the role comes from, what a working day looks like and how companies differ.",
+          "type": "blog"
         },
         {
-          "title": "Learn Web Development: HTML, CSS & Layout",
-          "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development",
-          "source": "MDN Web Docs",
-          "summary": "Structured official guide covering semantic HTML, responsive CSS layout, and browser fundamentals.",
+          "title": "Build with AI in VS Code",
+          "url": "https://code.visualstudio.com/docs/agents/overview",
+          "source": "Visual Studio Code",
+          "summary": "Suggestions, chat and agents in the editor, and how to keep control of their changes.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m01-i02-practice-explain-the-job-and-set-up-a-safe-workspace",
+      "moduleOrder": 1,
+      "itemOrder": 4,
+      "title": "Practice 02: Explain the job and set up a safe workspace",
+      "resources": [
+        {
+          "title": "What Are Forward Deployed Engineers?",
+          "url": "https://newsletter.pragmaticengineer.com/p/forward-deployed-engineers",
+          "source": "The Pragmatic Engineer",
+          "summary": "Where the role comes from, what a working day looks like and how companies differ.",
+          "type": "blog"
+        },
+        {
+          "title": "Build with AI in VS Code",
+          "url": "https://code.visualstudio.com/docs/agents/overview",
+          "source": "Visual Studio Code",
+          "summary": "Suggestions, chat and agents in the editor, and how to keep control of their changes.",
           "type": "docs"
         }
       ]
@@ -48,22 +92,44 @@
     {
       "itemKey": "m01-i03-class-03-ai-coding-agent-fundamentals-developer-tools-git-github",
       "moduleOrder": 1,
-      "itemOrder": 3,
+      "itemOrder": 5,
       "title": "Class 03: AI Coding Agent Fundamentals, Developer Tools, Git/GitHub & First Deployment",
       "resources": [
         {
-          "title": "Vercel AI SDK: Streaming Text, Tools & Structured Objects",
-          "url": "https://ai-sdk.dev/docs/introduction",
-          "source": "Vercel AI SDK",
-          "summary": "Official TypeScript SDK guide for streaming LLM responses, typed tool invocation, and multi-provider adapters.",
-          "type": "docs"
+          "title": "Tutorial: Agentic Coding in VS Code",
+          "url": "https://code.visualstudio.com/docs/agents/agents-tutorial",
+          "source": "Visual Studio Code",
+          "summary": "Build a small portfolio page with an agent, then review and commit the changes.",
+          "type": "guide"
         },
         {
-          "title": "Docker Get Started: Containers, Images & Compose",
-          "url": "https://docs.docker.com/get-started/",
-          "source": "Docker Docs",
-          "summary": "Official guide to reproducible container builds, multi-service Compose stacks, and runtime isolation.",
-          "type": "docs"
+          "title": "Hello World",
+          "url": "https://docs.github.com/en/get-started/using-github/hello-world",
+          "source": "GitHub Docs",
+          "summary": "Your first repository, branch, commit and pull request, step by step in the browser.",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m01-i04-assignment-01-ai-native-dev-setup-git-github-branching-first-liv",
+      "moduleOrder": 1,
+      "itemOrder": 6,
+      "title": "Assignment 01: AI-Native Dev Setup, Git/GitHub Branching & First Live Deployment",
+      "resources": [
+        {
+          "title": "Hello World",
+          "url": "https://docs.github.com/en/get-started/using-github/hello-world",
+          "source": "GitHub Docs",
+          "summary": "Your first repository, branch, commit and pull request, step by step in the browser.",
+          "type": "guide"
+        },
+        {
+          "title": "Quickstart for GitHub Pages",
+          "url": "https://docs.github.com/en/pages/quickstart",
+          "source": "GitHub Docs",
+          "summary": "How to publish a small website for free straight from a GitHub repository.",
+          "type": "guide"
         }
       ]
     },
@@ -74,39 +140,83 @@
       "title": "Class 04: Core Software Fundamentals & Software Interface Structure",
       "resources": [
         {
-          "title": "Learn Web Development: HTML, CSS & Layout",
-          "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development",
-          "source": "MDN Web Docs",
-          "summary": "Structured official guide covering semantic HTML, responsive CSS layout, and browser fundamentals.",
-          "type": "docs"
+          "title": "Semantic HTML",
+          "url": "https://web.dev/learn/html/semantic-html",
+          "source": "web.dev",
+          "summary": "Why header, nav and main tell a screen reader more than a page full of div elements.",
+          "type": "guide"
         },
         {
-          "title": "web.dev Modern Web Engineering Articles",
-          "url": "https://web.dev/articles",
+          "title": "What Are Browser Developer Tools?",
+          "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Howto/Tools_and_setup/What_are_browser_developer_tools",
+          "source": "MDN",
+          "summary": "Open the inspector, the console and the debugger, and change a page live.",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m02-i01-practice-build-a-form-that-works-without-a-mouse",
+      "moduleOrder": 2,
+      "itemOrder": 2,
+      "title": "Practice 04: Build a form that works without a mouse",
+      "resources": [
+        {
+          "title": "Semantic HTML",
+          "url": "https://web.dev/learn/html/semantic-html",
           "source": "web.dev",
-          "summary": "Google Chrome team engineering deep dives on rendering performance, accessibility, and web APIs.",
-          "type": "blog"
+          "summary": "Why header, nav and main tell a screen reader more than a page full of div elements.",
+          "type": "guide"
+        },
+        {
+          "title": "Your First Form",
+          "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Forms/Your_first_form",
+          "source": "MDN",
+          "summary": "Build a contact form step by step with labels, fields and a button.",
+          "type": "guide"
         }
       ]
     },
     {
       "itemKey": "m02-i02-class-05-interface-design-responsive-layouts-flexbox-grid-tailwi",
       "moduleOrder": 2,
-      "itemOrder": 2,
+      "itemOrder": 3,
       "title": "Class 05: Interface Design, Responsive Layouts, Flexbox/Grid & Tailwind CSS",
       "resources": [
         {
-          "title": "Learn Web Development: HTML, CSS & Layout",
-          "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development",
-          "source": "MDN Web Docs",
-          "summary": "Structured official guide covering semantic HTML, responsive CSS layout, and browser fundamentals.",
-          "type": "docs"
+          "title": "Responsive Web Design",
+          "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/CSS_layout/Responsive_Design",
+          "source": "MDN",
+          "summary": "Media queries, Flexbox, Grid and flexible images working together on all screens.",
+          "type": "guide"
         },
         {
-          "title": "Butterick's Practical Typography: Hierarchy, Spacing & Grids",
-          "url": "https://practicaltypography.com/",
-          "source": "Practical Typography",
-          "summary": "Classic visual design reference on type pairing, line length, vertical rhythm, and readable composition.",
+          "title": "Responsive Design",
+          "url": "https://tailwindcss.com/docs/responsive-design",
+          "source": "Tailwind CSS",
+          "summary": "Breakpoint prefixes, why you start with the phone and container queries.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m02-i02-practice-lay-out-a-newspaper-front-page-for-three-screens",
+      "moduleOrder": 2,
+      "itemOrder": 4,
+      "title": "Practice 05: Lay out a newspaper front page for three screens",
+      "resources": [
+        {
+          "title": "Grid by Example",
+          "url": "https://gridbyexample.com/",
+          "source": "Rachel Andrew",
+          "summary": "Many small CSS Grid layouts with their code, from simple columns to whole pages.",
+          "type": "guide"
+        },
+        {
+          "title": "A Complete Guide to CSS Flexbox",
+          "url": "https://css-tricks.com/snippets/css/a-guide-to-flexbox/",
+          "source": "CSS-Tricks",
+          "summary": "Every Flexbox property with a small picture, split into parent and children.",
           "type": "guide"
         }
       ]
@@ -114,21 +224,87 @@
     {
       "itemKey": "m02-i03-class-06-git-github-workflow-ai-learning-companion-practical-pro",
       "moduleOrder": 2,
-      "itemOrder": 3,
+      "itemOrder": 5,
       "title": "Class 06: Git/GitHub Workflow, AI Learning Companion & Practical Project Prep",
       "resources": [
         {
-          "title": "Learn Web Development: HTML, CSS & Layout",
-          "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development",
-          "source": "MDN Web Docs",
-          "summary": "Structured official guide covering semantic HTML, responsive CSS layout, and browser fundamentals.",
+          "title": "GitHub Flow",
+          "url": "https://docs.github.com/en/get-started/using-github/github-flow",
+          "source": "GitHub Docs",
+          "summary": "Branch, change, pull request, review, merge: the workflow most teams use.",
           "type": "docs"
         },
         {
-          "title": "JavaScript Reference & Asynchronous Programming",
-          "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript",
-          "source": "MDN Web Docs",
-          "summary": "Authoritative reference for modern JavaScript semantics, closures, promises, and execution context.",
+          "title": "Learning to Debug with GitHub Copilot",
+          "url": "https://docs.github.com/en/get-started/learning-to-code/learning-to-debug-with-github-copilot",
+          "source": "GitHub Docs",
+          "summary": "How to ask an AI for an explanation of an error and check its answer yourself.",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m02-i03-practice-repair-a-broken-page-with-the-ai-as-a-teacher",
+      "moduleOrder": 2,
+      "itemOrder": 6,
+      "title": "Practice 06: Repair a broken page with the AI as a teacher",
+      "resources": [
+        {
+          "title": "Learning to Debug with GitHub Copilot",
+          "url": "https://docs.github.com/en/get-started/learning-to-code/learning-to-debug-with-github-copilot",
+          "source": "GitHub Docs",
+          "summary": "How to ask an AI for an explanation of an error and check its answer yourself.",
+          "type": "guide"
+        },
+        {
+          "title": "GitHub Flow",
+          "url": "https://docs.github.com/en/get-started/using-github/github-flow",
+          "source": "GitHub Docs",
+          "summary": "Branch, change, pull request, review, merge: the workflow most teams use.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m02-i04-assignment-02-multi-breakpoint-flexbox-grid-tailwind-component-k",
+      "moduleOrder": 2,
+      "itemOrder": 7,
+      "title": "Assignment 02: Multi-Breakpoint Flexbox/Grid & Tailwind Component Kit",
+      "resources": [
+        {
+          "title": "Responsive Design",
+          "url": "https://tailwindcss.com/docs/responsive-design",
+          "source": "Tailwind CSS",
+          "summary": "Breakpoint prefixes, why you start with the phone and container queries.",
+          "type": "docs"
+        },
+        {
+          "title": "Contrast Checker",
+          "url": "https://webaim.org/resources/contrastchecker/",
+          "source": "WebAIM",
+          "summary": "Type in two colours and see whether text in them can be read by people with weak eyesight.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m02-i06-project-01-production-landing-design-system",
+      "moduleOrder": 2,
+      "itemOrder": 9,
+      "title": "Project 01: Production Landing & Design System",
+      "resources": [
+        {
+          "title": "Introduction to Lighthouse",
+          "url": "https://developer.chrome.com/docs/lighthouse/overview",
+          "source": "Chrome for Developers",
+          "summary": "How to test speed, accessibility and search basics of a page from Chrome or the command line.",
+          "type": "guide"
+        },
+        {
+          "title": "Contrast Checker",
+          "url": "https://webaim.org/resources/contrastchecker/",
+          "source": "WebAIM",
+          "summary": "Type in two colours and see whether text in them can be read by people with weak eyesight.",
           "type": "docs"
         }
       ]
@@ -140,39 +316,83 @@
       "title": "Class 07: JavaScript Fundamentals, Data Types, Variables, Operators, Conditionals & Loops",
       "resources": [
         {
-          "title": "JavaScript Reference & Asynchronous Programming",
-          "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript",
-          "source": "MDN Web Docs",
-          "summary": "Authoritative reference for modern JavaScript semantics, closures, promises, and execution context.",
+          "title": "Program Structure",
+          "url": "https://eloquentjavascript.net/02_program_structure.html",
+          "source": "Eloquent JavaScript",
+          "summary": "Bindings, conditions and loops from a free book, with small exercises at the end.",
+          "type": "guide"
+        },
+        {
+          "title": "Debug JavaScript",
+          "url": "https://developer.chrome.com/docs/devtools/javascript",
+          "source": "Chrome DevTools",
+          "summary": "Find a real bug with breakpoints and by looking at the values, step by step.",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m03-i01-practice-calculate-a-shopping-cart-that-nobody-can-break",
+      "moduleOrder": 3,
+      "itemOrder": 2,
+      "title": "Practice 07: Calculate a shopping cart that nobody can break",
+      "resources": [
+        {
+          "title": "Equality Comparisons and Sameness",
+          "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Equality_comparisons_and_sameness",
+          "source": "MDN",
+          "summary": "What == and === really compare in JavaScript, with a table of surprising cases.",
           "type": "docs"
         },
         {
-          "title": "The TypeScript Handbook: Everyday Types & Generics",
-          "url": "https://www.typescriptlang.org/docs/handbook/intro.html",
-          "source": "TypeScript Handbook",
-          "summary": "Official TypeScript handbook explaining type inference, narrowing, generics, and type-safe APIs.",
-          "type": "docs"
+          "title": "Debug JavaScript",
+          "url": "https://developer.chrome.com/docs/devtools/javascript",
+          "source": "Chrome DevTools",
+          "summary": "Find a real bug with breakpoints and by looking at the values, step by step.",
+          "type": "guide"
         }
       ]
     },
     {
       "itemKey": "m03-i02-class-08-arrays-objects-functions-string-manipulation-scope-clos",
       "moduleOrder": 3,
-      "itemOrder": 2,
+      "itemOrder": 3,
       "title": "Class 08: Arrays, Objects, Functions, String Manipulation, Scope & Closures",
       "resources": [
         {
-          "title": "JavaScript Reference & Asynchronous Programming",
-          "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript",
-          "source": "MDN Web Docs",
-          "summary": "Authoritative reference for modern JavaScript semantics, closures, promises, and execution context.",
-          "type": "docs"
+          "title": "Array Methods",
+          "url": "https://javascript.info/array-methods",
+          "source": "The Modern JavaScript Tutorial",
+          "summary": "filter, map, sort, reduce and friends with examples and tasks to solve.",
+          "type": "guide"
         },
         {
-          "title": "C Standard Library & Core Language Reference",
-          "url": "https://en.cppreference.com/w/c",
-          "source": "cppreference",
-          "summary": "Complete technical reference for C memory management, pointers, structs, and standard library functions.",
+          "title": "Closures",
+          "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Closures",
+          "source": "MDN",
+          "summary": "How a function remembers its surroundings, with counters and a common loop mistake.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m03-i02-practice-turn-raw-orders-into-a-report",
+      "moduleOrder": 3,
+      "itemOrder": 4,
+      "title": "Practice 08: Turn raw orders into a report",
+      "resources": [
+        {
+          "title": "Array Methods",
+          "url": "https://javascript.info/array-methods",
+          "source": "The Modern JavaScript Tutorial",
+          "summary": "filter, map, sort, reduce and friends with examples and tasks to solve.",
+          "type": "guide"
+        },
+        {
+          "title": "Closures",
+          "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Closures",
+          "source": "MDN",
+          "summary": "How a function remembers its surroundings, with counters and a common loop mistake.",
           "type": "docs"
         }
       ]
@@ -180,22 +400,44 @@
     {
       "itemKey": "m03-i03-class-09-modern-js-asynchronous-programming-dom-manipulation-api",
       "moduleOrder": 3,
-      "itemOrder": 3,
+      "itemOrder": 5,
       "title": "Class 09: Modern JS, Asynchronous Programming, DOM Manipulation, API Integration & AI-Assisted Apps",
       "resources": [
         {
-          "title": "JavaScript Reference & Asynchronous Programming",
-          "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript",
-          "source": "MDN Web Docs",
-          "summary": "Authoritative reference for modern JavaScript semantics, closures, promises, and execution context.",
-          "type": "docs"
+          "title": "Using the Fetch API",
+          "url": "https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch",
+          "source": "MDN",
+          "summary": "Send requests, check the status, cancel them and read JSON answers.",
+          "type": "guide"
         },
         {
-          "title": "web.dev Modern Web Engineering Articles",
-          "url": "https://web.dev/articles",
-          "source": "web.dev",
-          "summary": "Google Chrome team engineering deep dives on rendering performance, accessibility, and web APIs.",
-          "type": "blog"
+          "title": "DOM Scripting Introduction",
+          "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/DOM_scripting",
+          "source": "MDN",
+          "summary": "Find, create and remove page elements, ending with a working shopping list.",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m03-i04-assignment-03-async-js-state-engine-dom-controller-live-rest-api",
+      "moduleOrder": 3,
+      "itemOrder": 6,
+      "title": "Assignment 03: Async JS State Engine, DOM Controller & Live REST API Fetcher",
+      "resources": [
+        {
+          "title": "Using the Fetch API",
+          "url": "https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch",
+          "source": "MDN",
+          "summary": "Send requests, check the status, cancel them and read JSON answers.",
+          "type": "guide"
+        },
+        {
+          "title": "DummyJSON Docs",
+          "url": "https://dummyjson.com/docs",
+          "source": "DummyJSON",
+          "summary": "A free test API with products, carts and users, including search, paging and slow answers.",
+          "type": "docs"
         }
       ]
     },
@@ -206,17 +448,39 @@
       "title": "Class 10: TypeScript Fundamentals, Type Safety, Error Resolution & TypeScript with AI",
       "resources": [
         {
-          "title": "The TypeScript Handbook: Everyday Types & Generics",
-          "url": "https://www.typescriptlang.org/docs/handbook/intro.html",
+          "title": "Everyday Types",
+          "url": "https://www.typescriptlang.org/docs/handbook/2/everyday-types.html",
           "source": "TypeScript Handbook",
-          "summary": "Official TypeScript handbook explaining type inference, narrowing, generics, and type-safe APIs.",
+          "summary": "Primitives, arrays, objects, unions, aliases and interfaces with short examples.",
           "type": "docs"
         },
         {
-          "title": "Drizzle ORM: Type-Safe PostgreSQL Queries & Migrations",
-          "url": "https://orm.drizzle.team/docs/overview",
-          "source": "Drizzle Docs",
-          "summary": "Official guide for SQL-first schema modeling, prepared statements, and Drizzle Kit migrations.",
+          "title": "Understanding Errors",
+          "url": "https://www.typescriptlang.org/docs/handbook/2/understanding-errors.html",
+          "source": "TypeScript Handbook",
+          "summary": "How to read a long type error, line by line, until the real cause appears.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m04-i01-practice-type-a-weather-answer-and-catch-a-wrong-one",
+      "moduleOrder": 4,
+      "itemOrder": 2,
+      "title": "Practice 10: Type a weather answer and catch a wrong one",
+      "resources": [
+        {
+          "title": "Weather Forecast API",
+          "url": "https://open-meteo.com/en/docs",
+          "source": "Open-Meteo",
+          "summary": "A free weather API without a key; choose a place and values and copy the address.",
+          "type": "docs"
+        },
+        {
+          "title": "Zod Documentation",
+          "url": "https://zod.dev/",
+          "source": "Zod",
+          "summary": "Describe data once and get validation and types.",
           "type": "docs"
         }
       ]
@@ -224,44 +488,132 @@
     {
       "itemKey": "m04-i02-class-11-component-based-development-with-react-event-handling-i",
       "moduleOrder": 4,
-      "itemOrder": 2,
+      "itemOrder": 3,
       "title": "Class 11: Component-Based Development with React, Event Handling & Interactive Forms",
       "resources": [
         {
-          "title": "React Learn: Thinking in React & State Architecture",
-          "url": "https://react.dev/learn",
-          "source": "React Docs",
-          "summary": "Interactive React documentation on component composition, state synchronization, and effect lifecycle.",
-          "type": "docs"
+          "title": "Thinking in React",
+          "url": "https://react.dev/learn/thinking-in-react",
+          "source": "React",
+          "summary": "From a drawing to components, and how to decide where a piece of state lives.",
+          "type": "guide"
         },
         {
-          "title": "Drizzle ORM: Type-Safe PostgreSQL Queries & Migrations",
-          "url": "https://orm.drizzle.team/docs/overview",
-          "source": "Drizzle Docs",
-          "summary": "Official guide for SQL-first schema modeling, prepared statements, and Drizzle Kit migrations.",
-          "type": "docs"
+          "title": "Reacting to Input with State",
+          "url": "https://react.dev/learn/reacting-to-input-with-state",
+          "source": "React",
+          "summary": "A form with its empty, typing, sending, success and error states, built step by step.",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m04-i02-practice-split-a-bill-between-friends",
+      "moduleOrder": 4,
+      "itemOrder": 4,
+      "title": "Practice 11: Split a bill between friends",
+      "resources": [
+        {
+          "title": "Thinking in React",
+          "url": "https://react.dev/learn/thinking-in-react",
+          "source": "React",
+          "summary": "From a drawing to components, and how to decide where a piece of state lives.",
+          "type": "guide"
+        },
+        {
+          "title": "Reacting to Input with State",
+          "url": "https://react.dev/learn/reacting-to-input-with-state",
+          "source": "React",
+          "summary": "A form with its empty, typing, sending, success and error states, built step by step.",
+          "type": "guide"
         }
       ]
     },
     {
       "itemKey": "m04-i03-class-12-rest-api-integration-data-flow-ai-assisted-components-p",
       "moduleOrder": 4,
-      "itemOrder": 3,
+      "itemOrder": 5,
       "title": "Class 12: REST API Integration, Data Flow, AI-Assisted Components, Project & Deployment",
       "resources": [
         {
-          "title": "web.dev Modern Web Engineering Articles",
-          "url": "https://web.dev/articles",
-          "source": "web.dev",
-          "summary": "Google Chrome team engineering deep dives on rendering performance, accessibility, and web APIs.",
-          "type": "blog"
+          "title": "TanStack Query: Overview",
+          "url": "https://tanstack.com/query/latest/docs/framework/react/overview",
+          "source": "TanStack",
+          "summary": "Why data from a server needs caching, retries and refreshing, with a first example.",
+          "type": "docs"
         },
         {
-          "title": "React Learn: Thinking in React & State Architecture",
-          "url": "https://react.dev/learn",
-          "source": "React Docs",
-          "summary": "Interactive React documentation on component composition, state synchronization, and effect lifecycle.",
+          "title": "Environment Variables",
+          "url": "https://vercel.com/docs/environment-variables",
+          "source": "Vercel",
+          "summary": "Different keys for development, preview and production, and why a new build is needed.",
           "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m04-i03-practice-show-the-four-faces-of-a-list",
+      "moduleOrder": 4,
+      "itemOrder": 6,
+      "title": "Practice 12: Show the four faces of a list",
+      "resources": [
+        {
+          "title": "TanStack Query: Overview",
+          "url": "https://tanstack.com/query/latest/docs/framework/react/overview",
+          "source": "TanStack",
+          "summary": "Why data from a server needs caching, retries and refreshing, with a first example.",
+          "type": "docs"
+        },
+        {
+          "title": "Open Library APIs",
+          "url": "https://openlibrary.org/developers/api",
+          "source": "Open Library",
+          "summary": "Free APIs for searching books, authors and covers, with the rules for using them.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m04-i04-assignment-04-strict-typescript-generic-utilities-zod-validation",
+      "moduleOrder": 4,
+      "itemOrder": 7,
+      "title": "Assignment 04: Strict TypeScript Generic Utilities, Zod Validation & Interactive React Forms",
+      "resources": [
+        {
+          "title": "Zod Documentation",
+          "url": "https://zod.dev/",
+          "source": "Zod",
+          "summary": "Describe data once and get validation and types.",
+          "type": "docs"
+        },
+        {
+          "title": "React Testing Library",
+          "url": "https://testing-library.com/docs/react-testing-library/intro/",
+          "source": "Testing Library",
+          "summary": "Why tests should use a component like a person does, and how to install the library.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m04-i06-project-02-deployed-type-safe-react-app",
+      "moduleOrder": 4,
+      "itemOrder": 9,
+      "title": "Project 02: Deployed Type-Safe React App",
+      "resources": [
+        {
+          "title": "TanStack Query: Overview",
+          "url": "https://tanstack.com/query/latest/docs/framework/react/overview",
+          "source": "TanStack",
+          "summary": "Why data from a server needs caching, retries and refreshing, with a first example.",
+          "type": "docs"
+        },
+        {
+          "title": "Using TypeScript",
+          "url": "https://react.dev/learn/typescript",
+          "source": "React",
+          "summary": "How to type props, hooks and events in React components.",
+          "type": "guide"
         }
       ]
     },
@@ -272,61 +624,127 @@
       "title": "Class 13: Agentic Development Environment & Context Management",
       "resources": [
         {
-          "title": "React Learn: Thinking in React & State Architecture",
-          "url": "https://react.dev/learn",
-          "source": "React Docs",
-          "summary": "Interactive React documentation on component composition, state synchronization, and effect lifecycle.",
+          "title": "AGENTS.md",
+          "url": "https://agents.md/",
+          "source": "Agentic AI Foundation",
+          "summary": "The open format for telling coding agents how to build, test and change a project.",
           "type": "docs"
         },
         {
-          "title": "Vercel AI SDK: Streaming Text, Tools & Structured Objects",
-          "url": "https://ai-sdk.dev/docs/introduction",
-          "source": "Vercel AI SDK",
-          "summary": "Official TypeScript SDK guide for streaming LLM responses, typed tool invocation, and multi-provider adapters.",
+          "title": "Best Practices for Claude Code",
+          "url": "https://code.claude.com/docs/en/best-practices",
+          "source": "Claude Code Docs",
+          "summary": "Telling an agent what it cannot see, keeping rules short and checking its work.",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m05-i01-practice-measure-what-your-agents-md-changes",
+      "moduleOrder": 5,
+      "itemOrder": 2,
+      "title": "Practice 13: Measure what your AGENTS.md changes",
+      "resources": [
+        {
+          "title": "AGENTS.md",
+          "url": "https://agents.md/",
+          "source": "Agentic AI Foundation",
+          "summary": "The open format for telling coding agents how to build, test and change a project.",
           "type": "docs"
+        },
+        {
+          "title": "How to Write a Great agents.md",
+          "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-write-a-great-agents-md-lessons-from-over-2500-repositories/",
+          "source": "GitHub Blog",
+          "summary": "What good instruction files have in common, with a starter template.",
+          "type": "blog"
         }
       ]
     },
     {
       "itemKey": "m05-i02-class-14-specification-driven-development-requirements-task-size",
       "moduleOrder": 5,
-      "itemOrder": 2,
+      "itemOrder": 3,
       "title": "Class 14: Specification-Driven Development, Requirements & Task-Sized Prompting",
       "resources": [
         {
-          "title": "React Learn: Thinking in React & State Architecture",
-          "url": "https://react.dev/learn",
-          "source": "React Docs",
-          "summary": "Interactive React documentation on component composition, state synchronization, and effect lifecycle.",
-          "type": "docs"
+          "title": "Understanding Spec-Driven Development",
+          "url": "https://martinfowler.com/articles/exploring-gen-ai/sdd-3-tools.html",
+          "source": "Martin Fowler's site",
+          "summary": "Three spec tools tried on real tasks, with honest doubts about each one.",
+          "type": "blog"
         },
         {
-          "title": "PostgreSQL Tutorial: Tables, Keys & Core SQL Syntax",
-          "url": "https://www.postgresql.org/docs/current/tutorial-sql.html",
-          "source": "PostgreSQL Docs",
-          "summary": "Official step-by-step SQL introduction covering tables, primary/foreign keys, views, and joins.",
-          "type": "docs"
+          "title": "How to Write a Good Spec for AI Agents",
+          "url": "https://addyosmani.com/blog/good-spec/",
+          "source": "Addy Osmani",
+          "summary": "What belongs in a spec, how to split the work and which mistakes to avoid.",
+          "type": "blog"
+        }
+      ]
+    },
+    {
+      "itemKey": "m05-i02-practice-write-a-spec-that-leaves-nothing-to-guess",
+      "moduleOrder": 5,
+      "itemOrder": 4,
+      "title": "Practice 14: Write a spec that leaves nothing to guess",
+      "resources": [
+        {
+          "title": "How to Write a Good Spec for AI Agents",
+          "url": "https://addyosmani.com/blog/good-spec/",
+          "source": "Addy Osmani",
+          "summary": "What belongs in a spec, how to split the work and which mistakes to avoid.",
+          "type": "blog"
+        },
+        {
+          "title": "Writing User Stories",
+          "url": "https://www.gov.uk/service-manual/agile-delivery/writing-user-stories",
+          "source": "GOV.UK",
+          "summary": "The format of a user story and how to add acceptance criteria that can be checked.",
+          "type": "guide"
         }
       ]
     },
     {
       "itemKey": "m05-i03-class-15-ai-plan-evaluation-feature-development-code-review-reco",
       "moduleOrder": 5,
-      "itemOrder": 3,
+      "itemOrder": 5,
       "title": "Class 15: AI Plan Evaluation, Feature Development, Code Review, Recovery & Handover",
       "resources": [
         {
-          "title": "React Learn: Thinking in React & State Architecture",
-          "url": "https://react.dev/learn",
-          "source": "React Docs",
-          "summary": "Interactive React documentation on component composition, state synchronization, and effect lifecycle.",
+          "title": "What to Look for in a Code Review",
+          "url": "https://google.github.io/eng-practices/review/reviewer/looking-for.html",
+          "source": "Google Engineering Practices",
+          "summary": "Design, behaviour, complexity, tests and names: a reviewer's list from Google.",
           "type": "docs"
         },
         {
-          "title": "Vercel AI SDK: Streaming Text, Tools & Structured Objects",
-          "url": "https://ai-sdk.dev/docs/introduction",
-          "source": "Vercel AI SDK",
-          "summary": "Official TypeScript SDK guide for streaming LLM responses, typed tool invocation, and multi-provider adapters.",
+          "title": "How to Undo (Almost) Anything with Git",
+          "url": "https://blog.github.com/open-source/git/how-to-undo-almost-anything-with-git/",
+          "source": "GitHub Blog",
+          "summary": "The right command for each kind of mistake, from a wrong message to a lost commit.",
+          "type": "blog"
+        }
+      ]
+    },
+    {
+      "itemKey": "m05-i04-assignment-05-spec-driven-agentic-build-agents-md-context-pack-t",
+      "moduleOrder": 5,
+      "itemOrder": 6,
+      "title": "Assignment 05: Spec-Driven Agentic Build: `AGENTS.md` Context Pack, Task-Sized Prompts & Code Review Recovery Audit",
+      "resources": [
+        {
+          "title": "Best Practices for Claude Code",
+          "url": "https://code.claude.com/docs/en/best-practices",
+          "source": "Claude Code Docs",
+          "summary": "Telling an agent what it cannot see, keeping rules short and checking its work.",
+          "type": "guide"
+        },
+        {
+          "title": "git-bisect Documentation",
+          "url": "https://git-scm.com/docs/git-bisect",
+          "source": "Git",
+          "summary": "How Git finds the commit that broke something by halving the history again and again.",
           "type": "docs"
         }
       ]
@@ -338,17 +756,39 @@
       "title": "Class 16: Next.js Architecture, Routing, Rendering & Data Fetching",
       "resources": [
         {
-          "title": "Next.js App Router Architecture & Server Components",
-          "url": "https://nextjs.org/docs/app",
-          "source": "Next.js Docs",
-          "summary": "Official Next.js App Router guide covering Server Components, streaming, caching, and Route Handlers.",
+          "title": "Layouts and Pages",
+          "url": "https://nextjs.org/docs/app/getting-started/layouts-and-pages",
+          "source": "Next.js",
+          "summary": "How folders become routes, shared layouts and pages with a variable part.",
           "type": "docs"
         },
         {
-          "title": "web.dev Modern Web Engineering Articles",
-          "url": "https://web.dev/articles",
+          "title": "Rendering on the Web",
+          "url": "https://web.dev/articles/rendering-on-the-web",
           "source": "web.dev",
-          "summary": "Google Chrome team engineering deep dives on rendering performance, accessibility, and web APIs.",
+          "summary": "Server, static and client rendering compared by speed, cost and search engines.",
+          "type": "blog"
+        }
+      ]
+    },
+    {
+      "itemKey": "m06-i01-practice-choose-how-each-page-is-built",
+      "moduleOrder": 6,
+      "itemOrder": 2,
+      "title": "Practice 16: Choose how each page is built",
+      "resources": [
+        {
+          "title": "Installation",
+          "url": "https://nextjs.org/docs/app/getting-started/installation",
+          "source": "Next.js",
+          "summary": "Create a new Next.js project with TypeScript and Tailwind and start it on your computer.",
+          "type": "guide"
+        },
+        {
+          "title": "Rendering on the Web",
+          "url": "https://web.dev/articles/rendering-on-the-web",
+          "source": "web.dev",
+          "summary": "Server, static and client rendering compared by speed, cost and search engines.",
           "type": "blog"
         }
       ]
@@ -356,21 +796,43 @@
     {
       "itemKey": "m06-i02-class-17-ui-integration-shadcn-ui-authentication-betterauth-oaut",
       "moduleOrder": 6,
-      "itemOrder": 2,
+      "itemOrder": 3,
       "title": "Class 17: UI Integration, shadcn/ui, Authentication & BetterAuth OAuth",
       "resources": [
         {
-          "title": "OWASP Authentication & Cryptography Cheat Sheets",
-          "url": "https://cheatsheetseries.owasp.org/",
-          "source": "OWASP Cheat Sheets",
-          "summary": "Actionable defensive checklists for session lifecycle, password hashing, TLS configuration, and least privilege.",
+          "title": "shadcn/ui: Introduction",
+          "url": "https://ui.shadcn.com/docs",
+          "source": "shadcn/ui",
+          "summary": "Why the components are copied into your project and what that lets you change.",
           "type": "docs"
         },
         {
-          "title": "React Learn: Thinking in React & State Architecture",
-          "url": "https://react.dev/learn",
-          "source": "React Docs",
-          "summary": "Interactive React documentation on component composition, state synchronization, and effect lifecycle.",
+          "title": "OAuth",
+          "url": "https://better-auth.com/docs/concepts/oauth",
+          "source": "Better Auth",
+          "summary": "Sign-in with Google, GitHub and others: setup, scopes and linking accounts.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m06-i02-practice-lock-a-page-on-the-server-not-on-the-screen",
+      "moduleOrder": 6,
+      "itemOrder": 4,
+      "title": "Practice 17: Lock a page on the server, not on the screen",
+      "resources": [
+        {
+          "title": "Next.js Integration",
+          "url": "https://better-auth.com/docs/integrations/next",
+          "source": "Better Auth",
+          "summary": "Connect Better Auth to Next.js and check the session in pages and server actions.",
+          "type": "docs"
+        },
+        {
+          "title": "Session Management",
+          "url": "https://better-auth.com/docs/concepts/session-management",
+          "source": "Better Auth",
+          "summary": "Cookies, expiry and signing out other devices.",
           "type": "docs"
         }
       ]
@@ -378,21 +840,87 @@
     {
       "itemKey": "m06-i03-class-18-specification-to-deployment-workflow-full-cycle-develop",
       "moduleOrder": 6,
-      "itemOrder": 3,
+      "itemOrder": 5,
       "title": "Class 18: Specification-to-Deployment Workflow & Full-Cycle Development Project",
       "resources": [
         {
-          "title": "GitHub Actions Documentation & CI/CD Workflows",
-          "url": "https://docs.github.com/en/actions",
-          "source": "GitHub Docs",
-          "summary": "Official manual for automated testing, build pipelines, secrets management, and continuous deployment.",
+          "title": "Guide to Splitting User Stories",
+          "url": "https://www.humanizingwork.com/the-humanizing-work-guide-to-splitting-user-stories/",
+          "source": "Humanizing Work",
+          "summary": "Patterns for cutting a big feature into thin slices that each work from end to end.",
+          "type": "guide"
+        },
+        {
+          "title": "Production Checklist",
+          "url": "https://nextjs.org/docs/app/guides/production-checklist",
+          "source": "Next.js",
+          "summary": "What to check in routing, data, security and speed before a Next.js app goes live.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m06-i03-practice-cut-a-feature-into-thin-slices",
+      "moduleOrder": 6,
+      "itemOrder": 6,
+      "title": "Practice 18: Cut a feature into thin slices",
+      "resources": [
+        {
+          "title": "Guide to Splitting User Stories",
+          "url": "https://www.humanizingwork.com/the-humanizing-work-guide-to-splitting-user-stories/",
+          "source": "Humanizing Work",
+          "summary": "Patterns for cutting a big feature into thin slices that each work from end to end.",
+          "type": "guide"
+        },
+        {
+          "title": "Production Checklist",
+          "url": "https://nextjs.org/docs/app/guides/production-checklist",
+          "source": "Next.js",
+          "summary": "What to check in routing, data, security and speed before a Next.js app goes live.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m06-i04-assignment-06-next-js-app-router-shadcn-ui-betterauth-oauth-prot",
+      "moduleOrder": 6,
+      "itemOrder": 7,
+      "title": "Assignment 06: Next.js App Router, `shadcn/ui` & BetterAuth OAuth Protected Routes",
+      "resources": [
+        {
+          "title": "OAuth",
+          "url": "https://better-auth.com/docs/concepts/oauth",
+          "source": "Better Auth",
+          "summary": "Sign-in with Google, GitHub and others: setup, scopes and linking accounts.",
           "type": "docs"
         },
         {
-          "title": "Docker Get Started: Containers, Images & Compose",
-          "url": "https://docs.docker.com/get-started/",
-          "source": "Docker Docs",
-          "summary": "Official guide to reproducible container builds, multi-service Compose stacks, and runtime isolation.",
+          "title": "shadcn/ui: Introduction",
+          "url": "https://ui.shadcn.com/docs",
+          "source": "shadcn/ui",
+          "summary": "Why the components are copied into your project and what that lets you change.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m06-i06-project-03-full-cycle-authenticated-saas-web-app",
+      "moduleOrder": 6,
+      "itemOrder": 9,
+      "title": "Project 03: Full-Cycle Authenticated SaaS Web App",
+      "resources": [
+        {
+          "title": "Production Checklist",
+          "url": "https://nextjs.org/docs/app/guides/production-checklist",
+          "source": "Next.js",
+          "summary": "What to check in routing, data, security and speed before a Next.js app goes live.",
+          "type": "docs"
+        },
+        {
+          "title": "OWASP Top 10 API Security Risks 2023",
+          "url": "https://api-security.owasp.org/editions/2023/en/0x11-t10/",
+          "source": "OWASP",
+          "summary": "The ten most common security mistakes in APIs, each with a page of its own.",
           "type": "docs"
         }
       ]
@@ -404,17 +932,39 @@
       "title": "Class 19: Python Programming, Data Structures, Control Flow & Functions",
       "resources": [
         {
-          "title": "Node.js Learn: Event Loop & Asynchronous Backend Architecture",
-          "url": "https://nodejs.org/en/learn/asynchronous-work/event-loop-timers-and-nexttick",
-          "source": "Node.js Docs",
-          "summary": "Canonical guide to how libuv, timers, promises, and non-blocking I/O work inside Node.js.",
+          "title": "Data Structures",
+          "url": "https://docs.python.org/3/tutorial/datastructures.html",
+          "source": "Python Tutorial",
+          "summary": "Lists, tuples, sets and dictionaries, and how to loop over them well.",
           "type": "docs"
         },
         {
-          "title": "Python Official Data Structures & Collections Reference",
+          "title": "More Control Flow Tools",
+          "url": "https://docs.python.org/3/tutorial/controlflow.html",
+          "source": "Python Tutorial",
+          "summary": "Conditions, loops and functions with default and keyword arguments.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m07-i01-practice-answer-six-questions-about-a-sales-file",
+      "moduleOrder": 7,
+      "itemOrder": 2,
+      "title": "Practice 19: Answer six questions about a sales file",
+      "resources": [
+        {
+          "title": "Data Structures",
           "url": "https://docs.python.org/3/tutorial/datastructures.html",
-          "source": "Python Docs",
-          "summary": "Official reference for lists, dictionaries, sets, deques, heaps, and Pythonic iteration patterns.",
+          "source": "Python Tutorial",
+          "summary": "Lists, tuples, sets and dictionaries, and how to loop over them well.",
+          "type": "docs"
+        },
+        {
+          "title": "More Control Flow Tools",
+          "url": "https://docs.python.org/3/tutorial/controlflow.html",
+          "source": "Python Tutorial",
+          "summary": "Conditions, loops and functions with default and keyword arguments.",
           "type": "docs"
         }
       ]
@@ -422,44 +972,88 @@
     {
       "itemKey": "m07-i02-class-20-functions-modules-exception-handling-data-processing-vi",
       "moduleOrder": 7,
-      "itemOrder": 2,
+      "itemOrder": 3,
       "title": "Class 20: Functions, Modules, Exception Handling, Data Processing & Virtual Environments",
       "resources": [
         {
-          "title": "Node.js Learn: Event Loop & Asynchronous Backend Architecture",
-          "url": "https://nodejs.org/en/learn/asynchronous-work/event-loop-timers-and-nexttick",
-          "source": "Node.js Docs",
-          "summary": "Canonical guide to how libuv, timers, promises, and non-blocking I/O work inside Node.js.",
-          "type": "docs"
+          "title": "Install Packages in a Virtual Environment",
+          "url": "https://packaging.python.org/en/latest/guides/installing-using-pip-and-virtual-environments/",
+          "source": "Python Packaging User Guide",
+          "summary": "Create an environment, install fixed versions and share a requirements file.",
+          "type": "guide"
         },
         {
-          "title": "The TypeScript Handbook: Everyday Types & Generics",
-          "url": "https://www.typescriptlang.org/docs/handbook/intro.html",
-          "source": "TypeScript Handbook",
-          "summary": "Official TypeScript handbook explaining type inference, narrowing, generics, and type-safe APIs.",
+          "title": "Errors and Exceptions",
+          "url": "https://docs.python.org/3/tutorial/errors.html",
+          "source": "Python Tutorial",
+          "summary": "Catching, raising and naming errors, and cleaning up after them.",
           "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m07-i02-practice-clean-a-messy-export-and-prove-it-with-tests",
+      "moduleOrder": 7,
+      "itemOrder": 4,
+      "title": "Practice 20: Clean a messy export and prove it with tests",
+      "resources": [
+        {
+          "title": "Install Packages in a Virtual Environment",
+          "url": "https://packaging.python.org/en/latest/guides/installing-using-pip-and-virtual-environments/",
+          "source": "Python Packaging User Guide",
+          "summary": "Create an environment, install fixed versions and share a requirements file.",
+          "type": "guide"
+        },
+        {
+          "title": "Get Started",
+          "url": "https://docs.pytest.org/en/stable/getting-started.html",
+          "source": "pytest",
+          "summary": "Install pytest, write a first test and check that a function raises the right error.",
+          "type": "guide"
         }
       ]
     },
     {
       "itemKey": "m07-i03-class-21-fastapi-rest-api-design-pydantic-validation-crud-testin",
       "moduleOrder": 7,
-      "itemOrder": 3,
+      "itemOrder": 5,
       "title": "Class 21: FastAPI, REST API Design, Pydantic Validation & CRUD Testing",
       "resources": [
         {
-          "title": "FastAPI Tutorial & Async Request Handling",
-          "url": "https://fastapi.tiangolo.com/tutorial/",
-          "source": "FastAPI Docs",
-          "summary": "Step-by-step official documentation for Pydantic validation, dependency injection, and async endpoints.",
-          "type": "docs"
+          "title": "Best Practices for RESTful Web API Design",
+          "url": "https://learn.microsoft.com/en-us/azure/architecture/best-practices/api-design",
+          "source": "Azure Architecture Center",
+          "summary": "Names of addresses, HTTP methods, status codes, paging and versions.",
+          "type": "guide"
         },
         {
-          "title": "web.dev Modern Web Engineering Articles",
-          "url": "https://web.dev/articles",
-          "source": "web.dev",
-          "summary": "Google Chrome team engineering deep dives on rendering performance, accessibility, and web APIs.",
-          "type": "blog"
+          "title": "Testing",
+          "url": "https://fastapi.tiangolo.com/tutorial/testing/",
+          "source": "FastAPI",
+          "summary": "Check your endpoints with TestClient and pytest without starting a server.",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m07-i04-assignment-07-validated-fastapi-crud-microservice-pydantic-v2-sc",
+      "moduleOrder": 7,
+      "itemOrder": 6,
+      "title": "Assignment 07: Validated FastAPI CRUD Microservice, Pydantic v2 Schemas & Pytest Suite",
+      "resources": [
+        {
+          "title": "Testing",
+          "url": "https://fastapi.tiangolo.com/tutorial/testing/",
+          "source": "FastAPI",
+          "summary": "Check your endpoints with TestClient and pytest without starting a server.",
+          "type": "guide"
+        },
+        {
+          "title": "SQL (Relational) Databases",
+          "url": "https://fastapi.tiangolo.com/tutorial/sql-databases/",
+          "source": "FastAPI",
+          "summary": "A complete small API with SQLite: create, read, update and delete with separate models.",
+          "type": "guide"
         }
       ]
     },
@@ -470,39 +1064,83 @@
       "title": "Class 22: SQL, Relational Database Design, Normalization & Advanced Queries",
       "resources": [
         {
-          "title": "PostgreSQL Official Tutorial & SQL Query Guide",
-          "url": "https://www.postgresql.org/docs/current/queries.html",
-          "source": "PostgreSQL Docs",
-          "summary": "Official PostgreSQL reference on joins, grouping, filtering, subqueries, and relational design.",
+          "title": "Database Normalization",
+          "url": "https://en.wikipedia.org/wiki/Database_normalization",
+          "source": "Wikipedia",
+          "summary": "One example table taken from first to third normal form and beyond.",
           "type": "docs"
         },
         {
-          "title": "PostgreSQL Tutorial: Tables, Keys & Core SQL Syntax",
-          "url": "https://www.postgresql.org/docs/current/tutorial-sql.html",
-          "source": "PostgreSQL Docs",
-          "summary": "Official step-by-step SQL introduction covering tables, primary/foreign keys, views, and joins.",
+          "title": "Window Functions",
+          "url": "https://www.postgresql.org/docs/current/tutorial-window.html",
+          "source": "PostgreSQL",
+          "summary": "Ranking and running totals explained with a small table of salaries.",
           "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m08-i01-practice-repair-a-table-that-stores-everything-twice",
+      "moduleOrder": 8,
+      "itemOrder": 2,
+      "title": "Practice 22: Repair a table that stores everything twice",
+      "resources": [
+        {
+          "title": "Database Normalization",
+          "url": "https://en.wikipedia.org/wiki/Database_normalization",
+          "source": "Wikipedia",
+          "summary": "One example table taken from first to third normal form and beyond.",
+          "type": "docs"
+        },
+        {
+          "title": "Getting Started with PGlite",
+          "url": "https://pglite.dev/docs/",
+          "source": "PGlite",
+          "summary": "A small PostgreSQL that runs in the browser or in Node, without installing a server.",
+          "type": "guide"
         }
       ]
     },
     {
       "itemKey": "m08-i02-class-23-postgresql-supabase-api-security-jwt-auth-rbac-transact",
       "moduleOrder": 8,
-      "itemOrder": 2,
+      "itemOrder": 3,
       "title": "Class 23: PostgreSQL, Supabase, API Security, JWT, Auth/RBAC & Transactions",
       "resources": [
         {
-          "title": "PostgreSQL Official Tutorial & SQL Query Guide",
-          "url": "https://www.postgresql.org/docs/current/queries.html",
-          "source": "PostgreSQL Docs",
-          "summary": "Official PostgreSQL reference on joins, grouping, filtering, subqueries, and relational design.",
+          "title": "Custom Claims and Role-Based Access Control",
+          "url": "https://supabase.com/docs/guides/api/custom-claims-and-role-based-access-control-rbac",
+          "source": "Supabase",
+          "summary": "Put a user's role into the JWT and check it with rules in the database.",
+          "type": "guide"
+        },
+        {
+          "title": "Introduction to JSON Web Tokens",
+          "url": "https://www.jwt.io/introduction",
+          "source": "jwt.io",
+          "summary": "What is inside a token, how the signature works and why it is not encryption.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m08-i02-practice-read-a-token-stop-an-injection-undo-a-payment",
+      "moduleOrder": 8,
+      "itemOrder": 4,
+      "title": "Practice 23: Read a token, stop an injection, undo a payment",
+      "resources": [
+        {
+          "title": "Introduction to JSON Web Tokens",
+          "url": "https://www.jwt.io/introduction",
+          "source": "jwt.io",
+          "summary": "What is inside a token, how the signature works and why it is not encryption.",
           "type": "docs"
         },
         {
-          "title": "Node.js Learn: Event Loop & Asynchronous Backend Architecture",
-          "url": "https://nodejs.org/en/learn/asynchronous-work/event-loop-timers-and-nexttick",
-          "source": "Node.js Docs",
-          "summary": "Canonical guide to how libuv, timers, promises, and non-blocking I/O work inside Node.js.",
+          "title": "Row Level Security",
+          "url": "https://supabase.com/docs/guides/database/postgres/row-level-security",
+          "source": "Supabase",
+          "summary": "Rules inside PostgreSQL that decide who may read or change which row, with examples.",
           "type": "docs"
         }
       ]
@@ -510,22 +1148,66 @@
     {
       "itemKey": "m08-i03-class-24-ci-cd-pipeline-fundamentals-backend-deployment",
       "moduleOrder": 8,
-      "itemOrder": 3,
+      "itemOrder": 5,
       "title": "Class 24: CI/CD Pipeline Fundamentals & Backend Deployment",
       "resources": [
         {
-          "title": "GitHub Actions Documentation & CI/CD Workflows",
-          "url": "https://docs.github.com/en/actions",
+          "title": "Building and Testing Python",
+          "url": "https://docs.github.com/en/actions/tutorials/build-and-test-code/python",
           "source": "GitHub Docs",
-          "summary": "Official manual for automated testing, build pipelines, secrets management, and continuous deployment.",
+          "summary": "A pipeline that installs, checks and tests a Python project on every push.",
+          "type": "guide"
+        },
+        {
+          "title": "Continuous Integration",
+          "url": "https://martinfowler.com/articles/continuousIntegration.html",
+          "source": "Martin Fowler",
+          "summary": "Why small daily merges with automatic tests cause less trouble than big ones.",
+          "type": "blog"
+        }
+      ]
+    },
+    {
+      "itemKey": "m08-i04-assignment-08-normalized-3nf-postgresql-supabase-schema-complex",
+      "moduleOrder": 8,
+      "itemOrder": 6,
+      "title": "Assignment 08: Normalized 3NF PostgreSQL/Supabase Schema & Complex SQL Analytics",
+      "resources": [
+        {
+          "title": "Window Functions",
+          "url": "https://www.postgresql.org/docs/current/tutorial-window.html",
+          "source": "PostgreSQL",
+          "summary": "Ranking and running totals explained with a small table of salaries.",
           "type": "docs"
         },
         {
-          "title": "Docker Get Started: Containers, Images & Compose",
-          "url": "https://docs.docker.com/get-started/",
-          "source": "Docker Docs",
-          "summary": "Official guide to reproducible container builds, multi-service Compose stacks, and runtime isolation.",
+          "title": "Using EXPLAIN",
+          "url": "https://www.postgresql.org/docs/current/using-explain.html",
+          "source": "PostgreSQL",
+          "summary": "Reading a query plan from the inside out.",
           "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m08-i05-assignment-09-jwt-rbac-security-github-actions-ci-cd-pipeline",
+      "moduleOrder": 8,
+      "itemOrder": 7,
+      "title": "Assignment 09: JWT RBAC Security & GitHub Actions CI/CD Pipeline",
+      "resources": [
+        {
+          "title": "OAuth2 with Password and JWT Tokens",
+          "url": "https://fastapi.tiangolo.com/tutorial/security/oauth2-jwt/",
+          "source": "FastAPI",
+          "summary": "A login that stores hashed passwords and returns a signed token with an end time.",
+          "type": "guide"
+        },
+        {
+          "title": "Building and Testing Python",
+          "url": "https://docs.github.com/en/actions/tutorials/build-and-test-code/python",
+          "source": "GitHub Docs",
+          "summary": "A pipeline that installs, checks and tests a Python project on every push.",
+          "type": "guide"
         }
       ]
     },
@@ -536,17 +1218,39 @@
       "title": "Class 25: LLMs, AI APIs, Model Selection, Context Engineering & Structured Outputs",
       "resources": [
         {
-          "title": "Node.js Learn: Event Loop & Asynchronous Backend Architecture",
-          "url": "https://nodejs.org/en/learn/asynchronous-work/event-loop-timers-and-nexttick",
-          "source": "Node.js Docs",
-          "summary": "Canonical guide to how libuv, timers, promises, and non-blocking I/O work inside Node.js.",
+          "title": "Structured Outputs",
+          "url": "https://platform.claude.com/docs/en/build-with-claude/structured-outputs",
+          "source": "Claude Docs",
+          "summary": "Make an answer follow a JSON schema so that your code can rely on it.",
           "type": "docs"
         },
         {
-          "title": "React Learn: Thinking in React & State Architecture",
-          "url": "https://react.dev/learn",
-          "source": "React Docs",
-          "summary": "Interactive React documentation on component composition, state synchronization, and effect lifecycle.",
+          "title": "Choosing the Right Model",
+          "url": "https://platform.claude.com/docs/en/about-claude/models/choosing-a-model",
+          "source": "Claude Docs",
+          "summary": "Start small or start strong: two ways to compare ability, speed and cost.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m09-i01-practice-read-invoices-into-fixed-fields",
+      "moduleOrder": 9,
+      "itemOrder": 2,
+      "title": "Practice 25: Read invoices into fixed fields",
+      "resources": [
+        {
+          "title": "Structured Outputs",
+          "url": "https://docs.ollama.com/capabilities/structured-outputs",
+          "source": "Ollama",
+          "summary": "How to make a local model answer in JSON that follows your schema, with Python examples.",
+          "type": "docs"
+        },
+        {
+          "title": "Choosing the Right Model",
+          "url": "https://platform.claude.com/docs/en/about-claude/models/choosing-a-model",
+          "source": "Claude Docs",
+          "summary": "Start small or start strong: two ways to compare ability, speed and cost.",
           "type": "docs"
         }
       ]
@@ -554,43 +1258,131 @@
     {
       "itemKey": "m09-i02-class-26-ai-feature-engineering-rag-embeddings-semantic-search-f",
       "moduleOrder": 9,
-      "itemOrder": 2,
+      "itemOrder": 3,
       "title": "Class 26: AI Feature Engineering, RAG/Embeddings, Semantic Search & Function Calling",
       "resources": [
         {
-          "title": "pgvector: Open-Source Vector Similarity Search for PostgreSQL",
-          "url": "https://github.com/pgvector/pgvector",
-          "source": "pgvector",
-          "summary": "Technical reference covering HNSW vs IVFFlat indexing, distance operators, and hybrid SQL vector retrieval.",
+          "title": "AI Semantic Search",
+          "url": "https://supabase.com/docs/guides/ai/semantic-search",
+          "source": "Supabase",
+          "summary": "Search by meaning in Postgres: embeddings, distance, filters and indexes.",
           "type": "guide"
         },
         {
-          "title": "Anthropic Guide: Building Effective AI Agents & Workflows",
-          "url": "https://www.anthropic.com/engineering/building-effective-agents",
-          "source": "Anthropic Engineering",
-          "summary": "Production engineering patterns comparing deterministic workflows, routing, tool use, and autonomous agents.",
-          "type": "blog"
+          "title": "Tool Use with Claude",
+          "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/overview",
+          "source": "Claude Docs",
+          "summary": "How a model asks for one of your functions and gets the result back.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m09-i02-practice-find-products-by-meaning-and-check-the-stock",
+      "moduleOrder": 9,
+      "itemOrder": 4,
+      "title": "Practice 26: Find products by meaning and check the stock",
+      "resources": [
+        {
+          "title": "Embeddings",
+          "url": "https://docs.ollama.com/capabilities/embeddings",
+          "source": "Ollama",
+          "summary": "How to turn texts into vectors with a local model, one at a time or many at once.",
+          "type": "docs"
+        },
+        {
+          "title": "Tool Calling",
+          "url": "https://docs.ollama.com/capabilities/tool-calling",
+          "source": "Ollama",
+          "summary": "How a local model asks for a function and gets its result back, including a full agent loop.",
+          "type": "docs"
         }
       ]
     },
     {
       "itemKey": "m09-i03-class-27-ai-evaluation-guardrails-third-party-apis-webhooks-n8n",
       "moduleOrder": 9,
-      "itemOrder": 3,
+      "itemOrder": 5,
       "title": "Class 27: AI Evaluation, Guardrails, Third-Party APIs, Webhooks & n8n Automation",
       "resources": [
         {
-          "title": "Anthropic Guide: Building Effective AI Agents & Workflows",
-          "url": "https://www.anthropic.com/engineering/building-effective-agents",
-          "source": "Anthropic Engineering",
-          "summary": "Production engineering patterns comparing deterministic workflows, routing, tool use, and autonomous agents.",
+          "title": "Your AI Product Needs Evals",
+          "url": "https://hamel.dev/blog/posts/evals/",
+          "source": "Hamel Husain",
+          "summary": "Three levels of tests for an AI feature, shown on a real product.",
           "type": "blog"
         },
         {
-          "title": "n8n Official Documentation: Workflows, Webhooks & Error Handling",
-          "url": "https://docs.n8n.io/workflows/",
+          "title": "Receive Events in Your Webhook Endpoint",
+          "url": "https://docs.stripe.com/webhooks",
+          "source": "Stripe Docs",
+          "summary": "Check signatures, answer quickly and handle the same event arriving twice.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m09-i04-assignment-10-structured-llm-extraction-semantic-rag-pgvector-re",
+      "moduleOrder": 9,
+      "itemOrder": 6,
+      "title": "Assignment 10: Structured LLM Extraction, Semantic RAG `pgvector` & Retrieval Eval Suite",
+      "resources": [
+        {
+          "title": "pgvector",
+          "url": "https://github.com/pgvector/pgvector",
+          "source": "GitHub",
+          "summary": "How to store vectors in PostgreSQL, search the nearest ones and add an index.",
+          "type": "docs"
+        },
+        {
+          "title": "Structured Outputs",
+          "url": "https://docs.ollama.com/capabilities/structured-outputs",
+          "source": "Ollama",
+          "summary": "How to make a local model answer in JSON that follows your schema, with Python examples.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m09-i05-assignment-11-multi-tool-function-calling-n8n-webhook-automation",
+      "moduleOrder": 9,
+      "itemOrder": 7,
+      "title": "Assignment 11: Multi-Tool Function Calling & n8n Webhook Automation",
+      "resources": [
+        {
+          "title": "Tool Calling",
+          "url": "https://docs.ollama.com/capabilities/tool-calling",
+          "source": "Ollama",
+          "summary": "How a local model asks for a function and gets its result back, including a full agent loop.",
+          "type": "docs"
+        },
+        {
+          "title": "Webhook Node",
+          "url": "https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.webhook/",
           "source": "n8n Docs",
-          "summary": "Official guide for building deterministic automation graphs, webhook triggers, retries, and AI agent nodes.",
+          "summary": "Starting a workflow from another system.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m09-i07-project-04-ai-powered-full-stack-product",
+      "moduleOrder": 9,
+      "itemOrder": 9,
+      "title": "Project 04: AI-Powered Full-Stack Product",
+      "resources": [
+        {
+          "title": "Your AI Product Needs Evals",
+          "url": "https://hamel.dev/blog/posts/evals/",
+          "source": "Hamel Husain",
+          "summary": "Three levels of tests for an AI feature, shown on a real product.",
+          "type": "blog"
+        },
+        {
+          "title": "Structured Outputs",
+          "url": "https://platform.claude.com/docs/en/build-with-claude/structured-outputs",
+          "source": "Claude Docs",
+          "summary": "Make an answer follow a JSON schema so that your code can rely on it.",
           "type": "docs"
         }
       ]
@@ -602,62 +1394,128 @@
       "title": "Class 28: Business & Customer Understanding, Business Models & Process Mapping",
       "resources": [
         {
-          "title": "web.dev Modern Web Engineering Articles",
-          "url": "https://web.dev/articles",
-          "source": "web.dev",
-          "summary": "Google Chrome team engineering deep dives on rendering performance, accessibility, and web APIs.",
-          "type": "blog"
+          "title": "Designing the Business Model",
+          "url": "https://openstax.org/books/entrepreneurship/pages/11-2-designing-the-business-model",
+          "source": "OpenStax",
+          "summary": "A free textbook chapter on how a business earns money, with the business model canvas explained.",
+          "type": "guide"
         },
         {
-          "title": "React Learn: Thinking in React & State Architecture",
-          "url": "https://react.dev/learn",
-          "source": "React Docs",
-          "summary": "Interactive React documentation on component composition, state synchronization, and effect lifecycle.",
-          "type": "docs"
+          "title": "Process Mapping in 7 Steps",
+          "url": "https://www.atlassian.com/work-management/project-management/process-mapping",
+          "source": "Atlassian",
+          "summary": "Types of process maps, their symbols and how to find the slow step.",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m10-i01-practice-find-the-real-bottleneck-in-a-tailor-shop",
+      "moduleOrder": 10,
+      "itemOrder": 2,
+      "title": "Practice 28: Find the real bottleneck in a tailor shop",
+      "resources": [
+        {
+          "title": "Process Mapping in 7 Steps",
+          "url": "https://www.atlassian.com/work-management/project-management/process-mapping",
+          "source": "Atlassian",
+          "summary": "Types of process maps, their symbols and how to find the slow step.",
+          "type": "guide"
+        },
+        {
+          "title": "5 Whys Analysis",
+          "url": "https://www.atlassian.com/team-playbook/plays/5-whys",
+          "source": "Atlassian",
+          "summary": "How to ask why several times until you reach the real cause, with an example.",
+          "type": "guide"
         }
       ]
     },
     {
       "itemKey": "m10-i02-class-29-discovery-calls-requirements-engineering-scoping-soluti",
       "moduleOrder": 10,
-      "itemOrder": 2,
+      "itemOrder": 3,
       "title": "Class 29: Discovery Calls, Requirements Engineering, Scoping & Solution Architecture",
       "resources": [
         {
-          "title": "React Learn: Thinking in React & State Architecture",
-          "url": "https://react.dev/learn",
-          "source": "React Docs",
-          "summary": "Interactive React documentation on component composition, state synchronization, and effect lifecycle.",
-          "type": "docs"
+          "title": "User Interviews 101",
+          "url": "https://www.nngroup.com/articles/user-interviews/",
+          "source": "Nielsen Norman Group",
+          "summary": "Preparing questions, listening well and avoiding answers that only please you.",
+          "type": "blog"
         },
         {
-          "title": "Patterns of Distributed Systems & Software Architecture",
-          "url": "https://martinfowler.com/articles/patterns-of-distributed-systems/",
-          "source": "Martin Fowler",
-          "summary": "Authoritative engineering series explaining replication logs, heartbeats, partitioning, caching, and fault tolerance.",
+          "title": "The C4 Model",
+          "url": "https://c4model.com/",
+          "source": "Simon Brown",
+          "summary": "Four levels of architecture drawings, from the whole system down to the code.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m10-i02-practice-turn-call-notes-into-requirements",
+      "moduleOrder": 10,
+      "itemOrder": 4,
+      "title": "Practice 29: Turn call notes into requirements",
+      "resources": [
+        {
+          "title": "User Interviews 101",
+          "url": "https://www.nngroup.com/articles/user-interviews/",
+          "source": "Nielsen Norman Group",
+          "summary": "Preparing questions, listening well and avoiding answers that only please you.",
           "type": "blog"
+        },
+        {
+          "title": "The C4 Model",
+          "url": "https://c4model.com/",
+          "source": "Simon Brown",
+          "summary": "Four levels of architecture drawings, from the whole system down to the code.",
+          "type": "docs"
         }
       ]
     },
     {
       "itemKey": "m10-i03-class-30-mvp-planning-sdlc-proposals-prototyping-demos-client-co",
       "moduleOrder": 10,
-      "itemOrder": 3,
+      "itemOrder": 5,
       "title": "Class 30: MVP Planning, SDLC, Proposals, Prototyping, Demos & Client Communication",
       "resources": [
         {
-          "title": "Patterns of Distributed Systems & Software Architecture",
-          "url": "https://martinfowler.com/articles/patterns-of-distributed-systems/",
-          "source": "Martin Fowler",
-          "summary": "Authoritative engineering series explaining replication logs, heartbeats, partitioning, caching, and fault tolerance.",
+          "title": "Making Sense of MVP",
+          "url": "https://blog.crisp.se/2016/01/25/henrikkniberg/making-sense-of-mvp",
+          "source": "Henrik Kniberg",
+          "summary": "The skateboard picture: why every early version should already be usable.",
           "type": "blog"
         },
         {
-          "title": "Learn Web Development: HTML, CSS & Layout",
-          "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development",
-          "source": "MDN Web Docs",
-          "summary": "Structured official guide covering semantic HTML, responsive CSS layout, and browser fundamentals.",
-          "type": "docs"
+          "title": "Write the Pitch",
+          "url": "https://basecamp.com/shapeup/1.5-chapter-06",
+          "source": "Shape Up, Basecamp",
+          "summary": "A proposal in five parts: problem, time limit, solution, risks and what is left out.",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m10-i04-assignment-12-customer-discovery-synthesis-bottleneck-process-ma",
+      "moduleOrder": 10,
+      "itemOrder": 6,
+      "title": "Assignment 12: Customer Discovery Synthesis, Bottleneck Process Map & Scoped MVP Architecture Proposal",
+      "resources": [
+        {
+          "title": "Stakeholder Analysis for UX Projects",
+          "url": "https://www.nngroup.com/articles/stakeholder-analysis/",
+          "source": "Nielsen Norman Group",
+          "summary": "Sort the people around a project by influence and interest and plan how to talk to them.",
+          "type": "blog"
+        },
+        {
+          "title": "Write the Pitch",
+          "url": "https://basecamp.com/shapeup/1.5-chapter-06",
+          "source": "Shape Up, Basecamp",
+          "summary": "A proposal in five parts: problem, time limit, solution, risks and what is left out.",
+          "type": "guide"
         }
       ]
     },
@@ -668,39 +1526,83 @@
       "title": "Class 31: Real-World Project Brief, Technical Architecture & AI Agent Setup",
       "resources": [
         {
-          "title": "GitHub Actions Documentation & CI/CD Workflows",
-          "url": "https://docs.github.com/en/actions",
-          "source": "GitHub Docs",
-          "summary": "Official manual for automated testing, build pipelines, secrets management, and continuous deployment.",
-          "type": "docs"
+          "title": "Architecture Decision Record",
+          "url": "https://martinfowler.com/bliki/ArchitectureDecisionRecord.html",
+          "source": "Martin Fowler",
+          "summary": "How to write down one decision, its reasons and its consequences on a short page.",
+          "type": "blog"
         },
         {
-          "title": "Vercel AI SDK: Streaming Text, Tools & Structured Objects",
-          "url": "https://ai-sdk.dev/docs/introduction",
-          "source": "Vercel AI SDK",
-          "summary": "Official TypeScript SDK guide for streaming LLM responses, typed tool invocation, and multi-provider adapters.",
-          "type": "docs"
+          "title": "How to Write a Great agents.md",
+          "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-write-a-great-agents-md-lessons-from-over-2500-repositories/",
+          "source": "GitHub Blog",
+          "summary": "What good instruction files have in common, with a starter template.",
+          "type": "blog"
+        }
+      ]
+    },
+    {
+      "itemKey": "m11-i01-practice-write-the-decision-the-risks-and-the-work-plan",
+      "moduleOrder": 11,
+      "itemOrder": 2,
+      "title": "Practice 31: Write the decision, the risks and the work plan",
+      "resources": [
+        {
+          "title": "Architecture Decision Record",
+          "url": "https://martinfowler.com/bliki/ArchitectureDecisionRecord.html",
+          "source": "Martin Fowler",
+          "summary": "How to write down one decision, its reasons and its consequences on a short page.",
+          "type": "blog"
+        },
+        {
+          "title": "Risk Register: How to Create One",
+          "url": "https://asana.com/resources/risk-register",
+          "source": "Asana",
+          "summary": "What belongs in a list of project risks, with an example that is already filled in.",
+          "type": "guide"
         }
       ]
     },
     {
       "itemKey": "m11-i02-class-32-end-to-end-product-development-ai-features-integrations",
       "moduleOrder": 11,
-      "itemOrder": 2,
+      "itemOrder": 3,
       "title": "Class 32: End-to-End Product Development, AI Features, Integrations & Change Requests",
       "resources": [
         {
-          "title": "React Learn: Thinking in React & State Architecture",
-          "url": "https://react.dev/learn",
-          "source": "React Docs",
-          "summary": "Interactive React documentation on component composition, state synchronization, and effect lifecycle.",
+          "title": "Small Changes",
+          "url": "https://google.github.io/eng-practices/review/developer/small-cls.html",
+          "source": "Google Engineering Practices",
+          "summary": "Why small changes are reviewed faster and better, and how to split large ones.",
           "type": "docs"
         },
         {
-          "title": "PostgreSQL Indexes, EXPLAIN & Transaction Isolation",
-          "url": "https://www.postgresql.org/docs/current/indexes.html",
-          "source": "PostgreSQL Docs",
-          "summary": "Deep official documentation on B-tree/GIN index selection, query planning, and safe database concurrency.",
+          "title": "Decide When to Stop",
+          "url": "https://basecamp.com/shapeup/3.5-chapter-14",
+          "source": "Shape Up, Basecamp",
+          "summary": "How projects grow without anyone deciding it, and how to cut wishes fairly.",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m11-i02-practice-sort-the-wishes-after-a-demo",
+      "moduleOrder": 11,
+      "itemOrder": 4,
+      "title": "Practice 32: Sort the wishes after a demo",
+      "resources": [
+        {
+          "title": "Decide When to Stop",
+          "url": "https://basecamp.com/shapeup/3.5-chapter-14",
+          "source": "Shape Up, Basecamp",
+          "summary": "How projects grow without anyone deciding it, and how to cut wishes fairly.",
+          "type": "guide"
+        },
+        {
+          "title": "Small Changes",
+          "url": "https://google.github.io/eng-practices/review/developer/small-cls.html",
+          "source": "Google Engineering Practices",
+          "summary": "Why small changes are reviewed faster and better, and how to split large ones.",
           "type": "docs"
         }
       ]
@@ -708,22 +1610,88 @@
     {
       "itemKey": "m11-i03-class-33-testing-code-review-qa-production-readiness-monitoring",
       "moduleOrder": 11,
-      "itemOrder": 3,
+      "itemOrder": 5,
       "title": "Class 33: Testing, Code Review, QA, Production Readiness, Monitoring & Client Handover",
       "resources": [
         {
-          "title": "GitHub Actions Documentation & CI/CD Workflows",
-          "url": "https://docs.github.com/en/actions",
-          "source": "GitHub Docs",
-          "summary": "Official manual for automated testing, build pipelines, secrets management, and continuous deployment.",
+          "title": "Launch Coordination Checklist",
+          "url": "https://sre.google/sre-book/launch-checklist/",
+          "source": "Google SRE Book",
+          "summary": "Google's questions before a launch, from load and backups to monitoring.",
           "type": "docs"
         },
         {
-          "title": "web.dev Modern Web Engineering Articles",
-          "url": "https://web.dev/articles",
-          "source": "web.dev",
-          "summary": "Google Chrome team engineering deep dives on rendering performance, accessibility, and web APIs.",
+          "title": "The Practical Test Pyramid",
+          "url": "https://martinfowler.com/articles/practical-test-pyramid.html",
+          "source": "Martin Fowler's site",
+          "summary": "Which tests to write on which level, with a complete example.",
           "type": "blog"
+        }
+      ]
+    },
+    {
+      "itemKey": "m11-i04-assignment-13-automated-integration-testing-security-hardening-m",
+      "moduleOrder": 11,
+      "itemOrder": 6,
+      "title": "Assignment 13: Automated Integration Testing, Security Hardening & Monitoring Audit",
+      "resources": [
+        {
+          "title": "Installation",
+          "url": "https://playwright.dev/docs/intro",
+          "source": "Playwright",
+          "summary": "Set up browser tests, run the example test and read the report.",
+          "type": "guide"
+        },
+        {
+          "title": "HTTP Security Response Headers Cheat Sheet",
+          "url": "https://cheatsheetseries.owasp.org/cheatsheets/HTTP_Headers_Cheat_Sheet.html",
+          "source": "OWASP",
+          "summary": "Which security headers a website should send, with recommended values.",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m11-i05-assignment-14-client-change-request-iteration-handover-runbook",
+      "moduleOrder": 11,
+      "itemOrder": 7,
+      "title": "Assignment 14: Client Change-Request Iteration & Handover Runbook",
+      "resources": [
+        {
+          "title": "Launch Coordination Checklist",
+          "url": "https://sre.google/sre-book/launch-checklist/",
+          "source": "Google SRE Book",
+          "summary": "Google's questions before a launch, from load and backups to monitoring.",
+          "type": "docs"
+        },
+        {
+          "title": "Postmortem Culture: Learning from Failure",
+          "url": "https://sre.google/workbook/postmortem-culture/",
+          "source": "Google SRE Workbook",
+          "summary": "A bad and a good incident report side by side, and what makes the difference.",
+          "type": "blog"
+        }
+      ]
+    },
+    {
+      "itemKey": "m11-i07-final-capstone-end-to-end-client-solution-delivery",
+      "moduleOrder": 11,
+      "itemOrder": 9,
+      "title": "Final Capstone: End-to-End Client Solution Delivery",
+      "resources": [
+        {
+          "title": "Launch Coordination Checklist",
+          "url": "https://sre.google/sre-book/launch-checklist/",
+          "source": "Google SRE Book",
+          "summary": "Google's questions before a launch, from load and backups to monitoring.",
+          "type": "docs"
+        },
+        {
+          "title": "The C4 Model",
+          "url": "https://c4model.com/",
+          "source": "Simon Brown",
+          "summary": "Four levels of architecture drawings, from the whole system down to the code.",
+          "type": "docs"
         }
       ]
     }

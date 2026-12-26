@@ -8,18 +8,40 @@
       "title": "Class 01: User Research, Empathy & Problem Discovery",
       "resources": [
         {
-          "title": "Nielsen Norman Group: 10 Usability Heuristics & UX Research",
-          "url": "https://www.nngroup.com/articles/ten-usability-heuristics/",
+          "title": "User Interviews 101",
+          "url": "https://www.nngroup.com/articles/user-interviews/",
           "source": "Nielsen Norman Group",
-          "summary": "Evidence-based UX research guide covering usability heuristics, mental models, and user testing methods.",
-          "type": "blog"
+          "summary": "How to plan questions, build trust and ask follow-ups without leading the person.",
+          "type": "guide"
         },
         {
-          "title": "SVPG Articles: Product Discovery, Empowered Teams & Strategy",
-          "url": "https://www.svpg.com/articles/",
-          "source": "Silicon Valley Product Group",
-          "summary": "Essays by Marty Cagan and SVPG partners on product discovery, outcome roadmaps, and risk validation.",
-          "type": "blog"
+          "title": "Opportunity Solution Trees",
+          "url": "https://www.producttalk.org/opportunity-solution-trees/",
+          "source": "Product Talk, Teresa Torres",
+          "summary": "Connects one outcome to customer needs, possible solutions and tests in a single picture.",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m01-i02-homework-01-discovery-interview-opportunity-synthesis",
+      "moduleOrder": 1,
+      "itemOrder": 2,
+      "title": "Homework 01: Discovery Interview & Opportunity Synthesis",
+      "resources": [
+        {
+          "title": "User Interviews 101",
+          "url": "https://www.nngroup.com/articles/user-interviews/",
+          "source": "Nielsen Norman Group",
+          "summary": "How to plan questions, build trust and ask follow-ups without leading the person.",
+          "type": "guide"
+        },
+        {
+          "title": "Empathy Mapping: The First Step in Design Thinking",
+          "url": "https://www.nngroup.com/articles/empathy-mapping/",
+          "source": "Nielsen Norman Group",
+          "summary": "What users say, think, do and feel in one picture, and how to fill it from research.",
+          "type": "guide"
         }
       ]
     },
@@ -30,17 +52,39 @@
       "title": "Class 02: Information Architecture, User Flows & Wireframing",
       "resources": [
         {
-          "title": "Nielsen Norman Group: 10 Usability Heuristics & UX Research",
-          "url": "https://www.nngroup.com/articles/ten-usability-heuristics/",
+          "title": "Card Sorting: Uncover Users' Mental Models",
+          "url": "https://www.nngroup.com/articles/card-sorting-definition/",
           "source": "Nielsen Norman Group",
-          "summary": "Evidence-based UX research guide covering usability heuristics, mental models, and user testing methods.",
+          "summary": "Open, closed and hybrid card sorting, step by step.",
+          "type": "guide"
+        },
+        {
+          "title": "Tree Testing: Evaluate Menu Labels and Categories",
+          "url": "https://www.nngroup.com/articles/tree-testing/",
+          "source": "Nielsen Norman Group",
+          "summary": "Checks whether people find things in a menu before any screen is designed.",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m01-i04-homework-02-sitemap-user-flow-edge-state-wireframes",
+      "moduleOrder": 1,
+      "itemOrder": 4,
+      "title": "Homework 02: Sitemap, User Flow & Edge-State Wireframes",
+      "resources": [
+        {
+          "title": "User Journeys vs. User Flows",
+          "url": "https://www.nngroup.com/articles/user-journeys-vs-user-flows/",
+          "source": "Nielsen Norman Group",
+          "summary": "When to draw the whole experience and when to draw the steps inside a product.",
           "type": "blog"
         },
         {
-          "title": "SVPG Articles: Product Discovery, Empowered Teams & Strategy",
-          "url": "https://www.svpg.com/articles/",
-          "source": "Silicon Valley Product Group",
-          "summary": "Essays by Marty Cagan and SVPG partners on product discovery, outcome roadmaps, and risk validation.",
+          "title": "Designing Empty States in Complex Applications",
+          "url": "https://www.nngroup.com/articles/empty-state-interface-design/",
+          "source": "Nielsen Norman Group",
+          "summary": "What a screen should say when there is nothing to show yet.",
           "type": "blog"
         }
       ]
@@ -52,18 +96,40 @@
       "title": "Class 03: Usability Testing & Qualitative Validation",
       "resources": [
         {
-          "title": "Nielsen Norman Group: 10 Usability Heuristics & UX Research",
-          "url": "https://www.nngroup.com/articles/ten-usability-heuristics/",
-          "source": "Nielsen Norman Group",
-          "summary": "Evidence-based UX research guide covering usability heuristics, mental models, and user testing methods.",
-          "type": "blog"
+          "title": "Using Moderated Usability Testing",
+          "url": "https://www.gov.uk/service-manual/user-research/using-moderated-usability-testing",
+          "source": "GOV.UK Service Manual",
+          "summary": "How to plan tasks, run the session and note what people really do.",
+          "type": "guide"
         },
         {
-          "title": "SVPG Articles: Product Discovery, Empowered Teams & Strategy",
-          "url": "https://www.svpg.com/articles/",
-          "source": "Silicon Valley Product Group",
-          "summary": "Essays by Marty Cagan and SVPG partners on product discovery, outcome roadmaps, and risk validation.",
-          "type": "blog"
+          "title": "10 Usability Heuristics for User Interface Design",
+          "url": "https://www.nngroup.com/articles/ten-usability-heuristics/",
+          "source": "Nielsen Norman Group",
+          "summary": "Jakob Nielsen's ten rules with short tips for each.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m02-i02-homework-03-usability-test-script-heuristic-audit",
+      "moduleOrder": 2,
+      "itemOrder": 2,
+      "title": "Homework 03: Usability Test Script & Heuristic Audit",
+      "resources": [
+        {
+          "title": "Turn User Goals into Task Scenarios for Usability Testing",
+          "url": "https://www.nngroup.com/articles/task-scenarios-usability-testing/",
+          "source": "Nielsen Norman Group",
+          "summary": "How to write realistic tasks that do not give the answer away.",
+          "type": "guide"
+        },
+        {
+          "title": "Severity Ratings for Usability Problems",
+          "url": "https://www.nngroup.com/articles/how-to-rate-the-severity-of-usability-problems/",
+          "source": "Nielsen Norman Group",
+          "summary": "A scale from 0 to 4 and the three things that decide how bad a problem is.",
+          "type": "docs"
         }
       ]
     },
@@ -74,18 +140,62 @@
       "title": "Class 04: Core Product Metrics, Funnels & Activation",
       "resources": [
         {
-          "title": "SVPG Articles: Product Discovery, Empowered Teams & Strategy",
-          "url": "https://www.svpg.com/articles/",
-          "source": "Silicon Valley Product Group",
-          "summary": "Essays by Marty Cagan and SVPG partners on product discovery, outcome roadmaps, and risk validation.",
+          "title": "The AARRR Pirate Funnel Explained",
+          "url": "https://posthog.com/product-engineers/aarrr-pirate-funnel",
+          "source": "PostHog",
+          "summary": "Acquisition, activation, retention, referral and revenue, with example metrics.",
           "type": "blog"
         },
         {
-          "title": "Nielsen Norman Group: 10 Usability Heuristics & UX Research",
-          "url": "https://www.nngroup.com/articles/ten-usability-heuristics/",
-          "source": "Nielsen Norman Group",
-          "summary": "Evidence-based UX research guide covering usability heuristics, mental models, and user testing methods.",
+          "title": "How We Found Our Activation Metric",
+          "url": "https://posthog.com/product-engineers/activation-metrics",
+          "source": "PostHog",
+          "summary": "One product team tests which early actions go together with people staying.",
           "type": "blog"
+        }
+      ]
+    },
+    {
+      "itemKey": "m02-i04-homework-04-product-funnel-event-instrumentation-spec",
+      "moduleOrder": 2,
+      "itemOrder": 4,
+      "title": "Homework 04: Product Funnel & Event Instrumentation Spec",
+      "resources": [
+        {
+          "title": "Create a Tracking Plan",
+          "url": "https://docs.mixpanel.com/docs/tracking-best-practices/tracking-plan",
+          "source": "Mixpanel Docs",
+          "summary": "Which events and properties to list before anyone writes tracking code.",
+          "type": "docs"
+        },
+        {
+          "title": "What Are Vanity Metrics and How to Stop Using Them",
+          "url": "https://amplitude.com/blog/vanity-metrics",
+          "source": "Amplitude",
+          "summary": "How to tell a number that only looks good from one that leads to a decision.",
+          "type": "blog"
+        }
+      ]
+    },
+    {
+      "itemKey": "m02-i05-project-01-discovery-wireframes-usability-audit-dossier",
+      "moduleOrder": 2,
+      "itemOrder": 5,
+      "title": "Project 01: Discovery, Wireframes & Usability Audit Dossier",
+      "resources": [
+        {
+          "title": "Using In-Depth Interviews",
+          "url": "https://www.gov.uk/service-manual/user-research/using-in-depth-interviews",
+          "source": "GOV.UK Service Manual",
+          "summary": "How to plan interviews, write a discussion guide and run a talk with one person.",
+          "type": "guide"
+        },
+        {
+          "title": "Using Moderated Usability Testing",
+          "url": "https://www.gov.uk/service-manual/user-research/using-moderated-usability-testing",
+          "source": "GOV.UK Service Manual",
+          "summary": "How to plan tasks, run the session and note what people really do.",
+          "type": "guide"
         }
       ]
     },
@@ -96,18 +206,40 @@
       "title": "Class 05: PRDs, Product Specs & Outcome-Driven Roadmapping",
       "resources": [
         {
-          "title": "SVPG Articles: Product Discovery, Empowered Teams & Strategy",
-          "url": "https://www.svpg.com/articles/",
-          "source": "Silicon Valley Product Group",
-          "summary": "Essays by Marty Cagan and SVPG partners on product discovery, outcome roadmaps, and risk validation.",
-          "type": "blog"
+          "title": "How to Create a Product Requirements Document (PRD)",
+          "url": "https://www.atlassian.com/agile/product-management/requirements",
+          "source": "Atlassian",
+          "summary": "The parts of a one-page PRD, from goals and assumptions to what you are not doing.",
+          "type": "guide"
         },
         {
-          "title": "web.dev Modern Web Engineering Articles",
-          "url": "https://web.dev/articles",
-          "source": "web.dev",
-          "summary": "Google Chrome team engineering deep dives on rendering performance, accessibility, and web APIs.",
+          "title": "Why I Invented the Now-Next-Later Roadmap",
+          "url": "https://www.prodpad.com/blog/invented-now-next-later-roadmap/",
+          "source": "ProdPad",
+          "summary": "Why dated roadmaps break, and how three time horizons replace the dates.",
           "type": "blog"
+        }
+      ]
+    },
+    {
+      "itemKey": "m03-i02-homework-05-one-page-prd-now-next-later-roadmap",
+      "moduleOrder": 3,
+      "itemOrder": 2,
+      "title": "Homework 05: One-Page PRD & Now-Next-Later Roadmap",
+      "resources": [
+        {
+          "title": "How to Create a Product Requirements Document (PRD)",
+          "url": "https://www.atlassian.com/agile/product-management/requirements",
+          "source": "Atlassian",
+          "summary": "The parts of a one-page PRD, from goals and assumptions to what you are not doing.",
+          "type": "guide"
+        },
+        {
+          "title": "Writing User Stories",
+          "url": "https://www.gov.uk/service-manual/agile-delivery/writing-user-stories",
+          "source": "GOV.UK Service Manual",
+          "summary": "Actor, need and goal of a story, and how to write acceptance criteria.",
+          "type": "guide"
         }
       ]
     },
@@ -118,18 +250,40 @@
       "title": "Class 06: Prioritization Frameworks — RICE, Kano & Opportunity Sizing",
       "resources": [
         {
-          "title": "SVPG Articles: Product Discovery, Empowered Teams & Strategy",
-          "url": "https://www.svpg.com/articles/",
-          "source": "Silicon Valley Product Group",
-          "summary": "Essays by Marty Cagan and SVPG partners on product discovery, outcome roadmaps, and risk validation.",
+          "title": "RICE: Simple Prioritization for Product Managers",
+          "url": "https://www.intercom.com/blog/rice-simple-prioritization-for-product-managers",
+          "source": "Intercom",
+          "summary": "Reach, impact, confidence and effort from the team that introduced the score.",
           "type": "blog"
         },
         {
-          "title": "web.dev Modern Web Engineering Articles",
-          "url": "https://web.dev/articles",
-          "source": "web.dev",
-          "summary": "Google Chrome team engineering deep dives on rendering performance, accessibility, and web APIs.",
+          "title": "The Complete Guide to the Kano Model",
+          "url": "https://foldingburritos.com/blog/kano-model/",
+          "source": "Folding Burritos",
+          "summary": "Question pairs, the evaluation table and the categories of customer reaction.",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m03-i04-homework-06-rice-backlog-scoring-opportunity-sizing-sheet",
+      "moduleOrder": 3,
+      "itemOrder": 4,
+      "title": "Homework 06: RICE Backlog Scoring & Opportunity Sizing Sheet",
+      "resources": [
+        {
+          "title": "RICE: Simple Prioritization for Product Managers",
+          "url": "https://www.intercom.com/blog/rice-simple-prioritization-for-product-managers",
+          "source": "Intercom",
+          "summary": "Reach, impact, confidence and effort from the team that introduced the score.",
           "type": "blog"
+        },
+        {
+          "title": "The Complete Guide to the Kano Model",
+          "url": "https://foldingburritos.com/blog/kano-model/",
+          "source": "Folding Burritos",
+          "summary": "Question pairs, the evaluation table and the categories of customer reaction.",
+          "type": "guide"
         }
       ]
     },
@@ -140,17 +294,39 @@
       "title": "Class 07: North Star Metrics & A/B Testing Experimentation",
       "resources": [
         {
-          "title": "SVPG Articles: Product Discovery, Empowered Teams & Strategy",
-          "url": "https://www.svpg.com/articles/",
-          "source": "Silicon Valley Product Group",
-          "summary": "Essays by Marty Cagan and SVPG partners on product discovery, outcome roadmaps, and risk validation.",
+          "title": "How Not To Run an A/B Test",
+          "url": "https://www.evanmiller.org/how-not-to-run-an-ab-test.html",
+          "source": "Evan Miller",
+          "summary": "Shows why stopping a test as soon as it looks significant gives false winners.",
           "type": "blog"
         },
         {
-          "title": "Nielsen Norman Group: 10 Usability Heuristics & UX Research",
-          "url": "https://www.nngroup.com/articles/ten-usability-heuristics/",
-          "source": "Nielsen Norman Group",
-          "summary": "Evidence-based UX research guide covering usability heuristics, mental models, and user testing methods.",
+          "title": "Diagnosing Sample Ratio Mismatch in A/B Testing",
+          "url": "https://www.microsoft.com/en-us/research/articles/diagnosing-sample-ratio-mismatch-in-a-b-testing/",
+          "source": "Microsoft Research",
+          "summary": "What an uneven split of users tells you and where to search for the cause.",
+          "type": "blog"
+        }
+      ]
+    },
+    {
+      "itemKey": "m04-i02-homework-07-experiment-design-guardrail-spec",
+      "moduleOrder": 4,
+      "itemOrder": 2,
+      "title": "Homework 07: Experiment Design & Guardrail Spec",
+      "resources": [
+        {
+          "title": "Sample Size Calculator",
+          "url": "https://www.evanmiller.org/ab-testing/sample-size.html",
+          "source": "Evan Miller",
+          "summary": "Type in the present rate and the smallest change you care about, read the size per group.",
+          "type": "docs"
+        },
+        {
+          "title": "Diagnosing Sample Ratio Mismatch in A/B Testing",
+          "url": "https://www.microsoft.com/en-us/research/articles/diagnosing-sample-ratio-mismatch-in-a-b-testing/",
+          "source": "Microsoft Research",
+          "summary": "What an uneven split of users tells you and where to search for the cause.",
           "type": "blog"
         }
       ]
@@ -162,18 +338,62 @@
       "title": "Class 08: Go-To-Market (GTM) Launch, Stakeholder Alignment & PM Cases",
       "resources": [
         {
-          "title": "SVPG Articles: Product Discovery, Empowered Teams & Strategy",
-          "url": "https://www.svpg.com/articles/",
-          "source": "Silicon Valley Product Group",
-          "summary": "Essays by Marty Cagan and SVPG partners on product discovery, outcome roadmaps, and risk validation.",
-          "type": "blog"
+          "title": "A Quickstart Guide to Positioning",
+          "url": "https://www.aprildunford.com/post/a-quickstart-guide-to-positioning",
+          "source": "April Dunford",
+          "summary": "Alternatives, own strengths, value, best customers and market category in order.",
+          "type": "guide"
         },
         {
-          "title": "web.dev Modern Web Engineering Articles",
-          "url": "https://web.dev/articles",
-          "source": "web.dev",
-          "summary": "Google Chrome team engineering deep dives on rendering performance, accessibility, and web APIs.",
-          "type": "blog"
+          "title": "Pre-Mortem",
+          "url": "https://www.atlassian.com/team-playbook/plays/pre-mortem",
+          "source": "Atlassian Team Playbook",
+          "summary": "A workshop plan: imagine the project failed, list the causes and assign actions.",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m04-i04-homework-08-gtm-launch-brief-pre-mortem-risk-matrix",
+      "moduleOrder": 4,
+      "itemOrder": 4,
+      "title": "Homework 08: GTM Launch Brief & Pre-Mortem Risk Matrix",
+      "resources": [
+        {
+          "title": "Launch Coordination Checklist",
+          "url": "https://sre.google/sre-book/launch-checklist/",
+          "source": "Google SRE Book",
+          "summary": "A real checklist for launches: capacity, failures, monitoring, security and rollout.",
+          "type": "docs"
+        },
+        {
+          "title": "Pre-Mortem",
+          "url": "https://www.atlassian.com/team-playbook/plays/pre-mortem",
+          "source": "Atlassian Team Playbook",
+          "summary": "A workshop plan: imagine the project failed, list the causes and assign actions.",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m04-i05-project-02-full-prd-rice-roadmap-gtm-launch-plan",
+      "moduleOrder": 4,
+      "itemOrder": 5,
+      "title": "Project 02: Full PRD, RICE Roadmap & GTM Launch Plan",
+      "resources": [
+        {
+          "title": "How to Create a Product Requirements Document (PRD)",
+          "url": "https://www.atlassian.com/agile/product-management/requirements",
+          "source": "Atlassian",
+          "summary": "The parts of a one-page PRD, from goals and assumptions to what you are not doing.",
+          "type": "guide"
+        },
+        {
+          "title": "Launch Coordination Checklist",
+          "url": "https://sre.google/sre-book/launch-checklist/",
+          "source": "Google SRE Book",
+          "summary": "A real checklist for launches: capacity, failures, monitoring, security and rollout.",
+          "type": "docs"
         }
       ]
     },
@@ -184,18 +404,40 @@
       "title": "Class 09: Visual Hierarchy, Typography, Grids & Layout Systems",
       "resources": [
         {
-          "title": "Butterick's Practical Typography: Hierarchy, Spacing & Grids",
-          "url": "https://practicaltypography.com/",
-          "source": "Practical Typography",
-          "summary": "Classic visual design reference on type pairing, line length, vertical rhythm, and readable composition.",
-          "type": "guide"
+          "title": "Visual Hierarchy in UX: Definition",
+          "url": "https://www.nngroup.com/articles/visual-hierarchy-ux-definition/",
+          "source": "Nielsen Norman Group",
+          "summary": "How contrast, scale and grouping lead the eye through a screen.",
+          "type": "blog"
         },
         {
-          "title": "Figma Help Center: Auto Layout, Components & Design Systems",
-          "url": "https://help.figma.com/hc/en-us/categories/360002051613-Design",
-          "source": "Figma Learn",
-          "summary": "Official documentation for responsive Auto Layout frames, component variants, variables, and prototyping.",
+          "title": "2x Grid",
+          "url": "https://www.carbondesignsystem.com/building-blocks/foundations/2x-grid/overview",
+          "source": "IBM Carbon Design System",
+          "summary": "A complete grid in use: mini units, columns, margins and breakpoints.",
           "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m05-i02-homework-09-responsive-screen-redesign-on-8pt-grid",
+      "moduleOrder": 5,
+      "itemOrder": 2,
+      "title": "Homework 09: Responsive Screen Redesign on 8pt Grid",
+      "resources": [
+        {
+          "title": "Spacing",
+          "url": "https://www.carbondesignsystem.com/building-blocks/foundations/spacing/overview",
+          "source": "IBM Carbon Design System",
+          "summary": "A spacing scale and how to use small and large steps inside and between components.",
+          "type": "docs"
+        },
+        {
+          "title": "Learn Responsive Design: Typography",
+          "url": "https://web.dev/learn/design/typography",
+          "source": "web.dev, Google",
+          "summary": "Font size, line length and line height that adapt to the screen.",
+          "type": "guide"
         }
       ]
     },
@@ -206,18 +448,40 @@
       "title": "Class 10: Figma Auto-Layout, Constraints & Component Architecture",
       "resources": [
         {
-          "title": "Figma Help Center: Auto Layout, Components & Design Systems",
-          "url": "https://help.figma.com/hc/en-us/categories/360002051613-Design",
-          "source": "Figma Learn",
-          "summary": "Official documentation for responsive Auto Layout frames, component variants, variables, and prototyping.",
+          "title": "Guide to Auto Layout in Figma",
+          "url": "https://help.figma.com/hc/en-us/articles/360040451373-Guide-to-auto-layout-in-Figma",
+          "source": "Figma Help",
+          "summary": "Padding, gap, wrap, and the resizing options hug, fill and fixed.",
           "type": "docs"
         },
         {
-          "title": "Butterick's Practical Typography: Hierarchy, Spacing & Grids",
-          "url": "https://practicaltypography.com/",
-          "source": "Practical Typography",
-          "summary": "Classic visual design reference on type pairing, line length, vertical rhythm, and readable composition.",
-          "type": "guide"
+          "title": "Explore Component Properties",
+          "url": "https://help.figma.com/hc/en-us/articles/5579474826519-Explore-component-properties",
+          "source": "Figma Help",
+          "summary": "Boolean, text, instance swap, variant and slot properties and when to use each.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m05-i04-homework-10-responsive-auto-layout-component-library",
+      "moduleOrder": 5,
+      "itemOrder": 4,
+      "title": "Homework 10: Responsive Auto-Layout Component Library",
+      "resources": [
+        {
+          "title": "Create and Use Variants",
+          "url": "https://help.figma.com/hc/en-us/articles/360056440594-Create-and-use-variants",
+          "source": "Figma Help",
+          "summary": "Put the states and sizes of one component into a single set.",
+          "type": "docs"
+        },
+        {
+          "title": "Apply Constraints to Define How Layers Resize",
+          "url": "https://help.figma.com/hc/en-us/articles/360039957734-Apply-constraints-to-define-how-layers-resize",
+          "source": "Figma Help",
+          "summary": "How layers stay left, right, centered or scale when their frame changes size.",
+          "type": "docs"
         }
       ]
     },
@@ -228,17 +492,39 @@
       "title": "Class 11: Design Tokens & Scalable Design Systems",
       "resources": [
         {
-          "title": "Figma Help Center: Auto Layout, Components & Design Systems",
-          "url": "https://help.figma.com/hc/en-us/categories/360002051613-Design",
-          "source": "Figma Learn",
-          "summary": "Official documentation for responsive Auto Layout frames, component variants, variables, and prototyping.",
+          "title": "Design Token-Based UI Architecture",
+          "url": "https://martinfowler.com/articles/design-token-based-ui-architecture.html",
+          "source": "martinfowler.com",
+          "summary": "Option, decision and component tokens, and how they flow from design to code.",
+          "type": "blog"
+        },
+        {
+          "title": "Design Tokens Format Module 2025.10",
+          "url": "https://www.designtokens.org/tr/2025.10/format/",
+          "source": "Design Tokens Community Group",
+          "summary": "The shared file format: tokens, groups, types and references between tokens.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m06-i02-homework-11-multi-mode-design-token-variable-system",
+      "moduleOrder": 6,
+      "itemOrder": 2,
+      "title": "Homework 11: Multi-Mode Design Token & Variable System",
+      "resources": [
+        {
+          "title": "Design Tokens",
+          "url": "https://help.penpot.app/user-guide/design-systems/design-tokens/",
+          "source": "Penpot User Guide",
+          "summary": "Create tokens, sets and themes in the free design tool Penpot.",
           "type": "docs"
         },
         {
-          "title": "W3C WCAG Accessibility Standards & Guidelines",
-          "url": "https://www.w3.org/WAI/standards-guidelines/wcag/",
-          "source": "W3C WAI",
-          "summary": "International accessibility reference covering contrast ratios, keyboard navigation, and semantic structure.",
+          "title": "Modes for Variables",
+          "url": "https://help.figma.com/hc/en-us/articles/15343816063383-Modes-for-variables",
+          "source": "Figma Help",
+          "summary": "One variable with several values, such as light and dark, and which plans include it.",
           "type": "docs"
         }
       ]
@@ -250,18 +536,62 @@
       "title": "Class 12: Interactive Prototyping, Accessibility (WCAG) & Dev Handoff",
       "resources": [
         {
-          "title": "W3C WCAG Accessibility Standards & Guidelines",
-          "url": "https://www.w3.org/WAI/standards-guidelines/wcag/",
-          "source": "W3C WAI",
-          "summary": "International accessibility reference covering contrast ratios, keyboard navigation, and semantic structure.",
+          "title": "Understanding WCAG 2.2",
+          "url": "https://www.gov.uk/service-manual/helping-people-to-use-your-service/understanding-wcag",
+          "source": "GOV.UK Service Manual",
+          "summary": "The accessibility principles, each with concrete things to check.",
+          "type": "guide"
+        },
+        {
+          "title": "Guide to Dev Mode in Figma",
+          "url": "https://help.figma.com/hc/en-us/articles/15023124644247-Guide-to-Dev-Mode-in-Figma",
+          "source": "Figma Help",
+          "summary": "How developers inspect a design, see its status and compare versions.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m06-i04-homework-12-accessible-prototype-redline-handoff-spec",
+      "moduleOrder": 6,
+      "itemOrder": 4,
+      "title": "Homework 12: Accessible Prototype & Redline Handoff Spec",
+      "resources": [
+        {
+          "title": "Contrast Checker",
+          "url": "https://webaim.org/resources/contrastchecker/",
+          "source": "WebAIM",
+          "summary": "Type in text and background color and read the ratio with pass or fail.",
           "type": "docs"
         },
         {
-          "title": "web.dev Modern Web Engineering Articles",
-          "url": "https://web.dev/articles",
-          "source": "web.dev",
-          "summary": "Google Chrome team engineering deep dives on rendering performance, accessibility, and web APIs.",
-          "type": "blog"
+          "title": "Learn Accessibility: Keyboard Focus",
+          "url": "https://web.dev/learn/accessibility/focus",
+          "source": "web.dev, Google",
+          "summary": "Focus order, visible focus and skip links, with things to test yourself.",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m06-i05-project-03-tokenized-figma-design-system-accessible-prototype",
+      "moduleOrder": 6,
+      "itemOrder": 5,
+      "title": "Project 03: Tokenized Figma Design System & Accessible Prototype",
+      "resources": [
+        {
+          "title": "Guide to Prototyping in Figma",
+          "url": "https://help.figma.com/hc/en-us/articles/360040314193-Guide-to-prototyping-in-Figma",
+          "source": "Figma Help",
+          "summary": "Connections, triggers, animations and overlays for a clickable prototype.",
+          "type": "docs"
+        },
+        {
+          "title": "Design Tokens",
+          "url": "https://help.penpot.app/user-guide/design-systems/design-tokens/",
+          "source": "Penpot User Guide",
+          "summary": "Create tokens, sets and themes in the free design tool Penpot.",
+          "type": "docs"
         }
       ]
     },
@@ -272,18 +602,62 @@
       "title": "Class 13: Cross-Functional Product Delivery, Critique & Launch Reviews",
       "resources": [
         {
-          "title": "web.dev Modern Web Engineering Articles",
-          "url": "https://web.dev/articles",
-          "source": "web.dev",
-          "summary": "Google Chrome team engineering deep dives on rendering performance, accessibility, and web APIs.",
-          "type": "blog"
+          "title": "Design Critiques: Encourage a Positive Culture to Improve Products",
+          "url": "https://www.nngroup.com/articles/design-critiques/",
+          "source": "Nielsen Norman Group",
+          "summary": "Roles, rules and a running order for useful feedback on a design.",
+          "type": "guide"
         },
         {
-          "title": "SVPG Articles: Product Discovery, Empowered Teams & Strategy",
-          "url": "https://www.svpg.com/articles/",
-          "source": "Silicon Valley Product Group",
-          "summary": "Essays by Marty Cagan and SVPG partners on product discovery, outcome roadmaps, and risk validation.",
+          "title": "Feature Toggles (aka Feature Flags)",
+          "url": "https://martinfowler.com/articles/feature-toggles.html",
+          "source": "Pete Hodgson, martinfowler.com",
+          "summary": "Kinds of flags, how long each should live, and switching a feature off safely.",
           "type": "blog"
+        }
+      ]
+    },
+    {
+      "itemKey": "m07-i02-homework-13-quantified-case-study-launch-readiness-checklist",
+      "moduleOrder": 7,
+      "itemOrder": 2,
+      "title": "Homework 13: Quantified Case Study & Launch Readiness Checklist",
+      "resources": [
+        {
+          "title": "5 Steps to Creating a UX-Design Portfolio",
+          "url": "https://www.nngroup.com/articles/ux-design-portfolios/",
+          "source": "Nielsen Norman Group",
+          "summary": "How to choose projects and tell the story of each one.",
+          "type": "guide"
+        },
+        {
+          "title": "Launch Coordination Checklist",
+          "url": "https://sre.google/sre-book/launch-checklist/",
+          "source": "Google SRE Book",
+          "summary": "A real checklist for launches: capacity, failures, monitoring, security and rollout.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m07-i04-final-capstone-end-to-end-product-launch-package",
+      "moduleOrder": 7,
+      "itemOrder": 4,
+      "title": "Final Capstone: End-to-End Product Launch Package",
+      "resources": [
+        {
+          "title": "5 Steps to Creating a UX-Design Portfolio",
+          "url": "https://www.nngroup.com/articles/ux-design-portfolios/",
+          "source": "Nielsen Norman Group",
+          "summary": "How to choose projects and tell the story of each one.",
+          "type": "guide"
+        },
+        {
+          "title": "Opportunity Solution Trees",
+          "url": "https://www.producttalk.org/opportunity-solution-trees/",
+          "source": "Product Talk, Teresa Torres",
+          "summary": "Connects one outcome to customer needs, possible solutions and tests in a single picture.",
+          "type": "guide"
         }
       ]
     }

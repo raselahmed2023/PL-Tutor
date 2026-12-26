@@ -8,17 +8,39 @@
       "title": "Class 01: TypeScript Architecture & Async Patterns",
       "resources": [
         {
-          "title": "The TypeScript Handbook: Everyday Types & Generics",
-          "url": "https://www.typescriptlang.org/docs/handbook/intro.html",
+          "title": "Narrowing",
+          "url": "https://www.typescriptlang.org/docs/handbook/2/narrowing.html",
           "source": "TypeScript Handbook",
-          "summary": "Official TypeScript handbook explaining type inference, narrowing, generics, and type-safe APIs.",
+          "summary": "Let the compiler prove which type a value has.",
           "type": "docs"
         },
         {
-          "title": "JavaScript Reference & Asynchronous Programming",
-          "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript",
-          "source": "MDN Web Docs",
-          "summary": "Authoritative reference for modern JavaScript semantics, closures, promises, and execution context.",
+          "title": "Asynchronous JavaScript",
+          "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Async_JS",
+          "source": "MDN",
+          "summary": "Promises and async functions from the beginning.",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m01-i01-practice-catch-three-failures-that-typescript-cannot-see",
+      "moduleOrder": 1,
+      "itemOrder": 2,
+      "title": "Practice 01: Catch three failures that TypeScript cannot see",
+      "resources": [
+        {
+          "title": "Zod Documentation",
+          "url": "https://zod.dev/",
+          "source": "Zod",
+          "summary": "Describe data once and get validation and types.",
+          "type": "docs"
+        },
+        {
+          "title": "JSONPlaceholder",
+          "url": "https://jsonplaceholder.typicode.com/",
+          "source": "Typicode",
+          "summary": "A free practice API with users, posts and todos.",
           "type": "docs"
         }
       ]
@@ -26,22 +48,44 @@
     {
       "itemKey": "m01-i02-conceptual-deep-dive-designing-typed-service-boundaries",
       "moduleOrder": 1,
-      "itemOrder": 2,
+      "itemOrder": 3,
       "title": "Conceptual Deep Dive: Designing Typed Service Boundaries",
       "resources": [
         {
-          "title": "The TypeScript Handbook: Everyday Types & Generics",
-          "url": "https://www.typescriptlang.org/docs/handbook/intro.html",
-          "source": "TypeScript Handbook",
-          "summary": "Official TypeScript handbook explaining type inference, narrowing, generics, and type-safe APIs.",
+          "title": "Bounded Context",
+          "url": "https://martinfowler.com/bliki/BoundedContext.html",
+          "source": "Martin Fowler",
+          "summary": "Why one model for the whole company never fits.",
+          "type": "blog"
+        },
+        {
+          "title": "Zod Documentation",
+          "url": "https://zod.dev/",
+          "source": "Zod",
+          "summary": "Describe data once and get validation and types.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m01-i03-mission-end-assignment-build-a-typed-rest-api",
+      "moduleOrder": 1,
+      "itemOrder": 4,
+      "title": "Mission-End Assignment: Build a Typed REST API",
+      "resources": [
+        {
+          "title": "RFC 9457: Problem Details for HTTP APIs",
+          "url": "https://www.rfc-editor.org/rfc/rfc9457.html",
+          "source": "RFC Editor",
+          "summary": "A standard shape for error responses.",
           "type": "docs"
         },
         {
-          "title": "Node.js Learn: Event Loop & Asynchronous Backend Architecture",
-          "url": "https://nodejs.org/en/learn/asynchronous-work/event-loop-timers-and-nexttick",
-          "source": "Node.js Docs",
-          "summary": "Canonical guide to how libuv, timers, promises, and non-blocking I/O work inside Node.js.",
-          "type": "docs"
+          "title": "Getting Started",
+          "url": "https://vitest.dev/guide/",
+          "source": "Vitest",
+          "summary": "Write and run the first tests of a TypeScript project.",
+          "type": "guide"
         }
       ]
     },
@@ -52,17 +96,39 @@
       "title": "Class 02: Express APIs, Validation & Error Contracts",
       "resources": [
         {
-          "title": "Node.js Learn: Event Loop & Asynchronous Backend Architecture",
-          "url": "https://nodejs.org/en/learn/asynchronous-work/event-loop-timers-and-nexttick",
-          "source": "Node.js Docs",
-          "summary": "Canonical guide to how libuv, timers, promises, and non-blocking I/O work inside Node.js.",
+          "title": "Error Handling",
+          "url": "https://expressjs.com/en/guide/error-handling/",
+          "source": "Express",
+          "summary": "Where error middleware goes and what it receives.",
           "type": "docs"
         },
         {
-          "title": "Next.js App Router Architecture & Server Components",
-          "url": "https://nextjs.org/docs/app",
-          "source": "Next.js Docs",
-          "summary": "Official Next.js App Router guide covering Server Components, streaming, caching, and Route Handlers.",
+          "title": "RFC 9457: Problem Details for HTTP APIs",
+          "url": "https://www.rfc-editor.org/rfc/rfc9457.html",
+          "source": "RFC Editor",
+          "summary": "A standard shape for error responses.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m02-i02-mission-end-assignment-harden-a-public-api",
+      "moduleOrder": 2,
+      "itemOrder": 2,
+      "title": "Mission-End Assignment: Harden a Public API",
+      "resources": [
+        {
+          "title": "Error Handling",
+          "url": "https://expressjs.com/en/guide/error-handling/",
+          "source": "Express",
+          "summary": "Where error middleware goes and what it receives.",
+          "type": "docs"
+        },
+        {
+          "title": "SuperTest",
+          "url": "https://github.com/forwardemail/supertest",
+          "source": "GitHub",
+          "summary": "Send requests to an Express app inside a test.",
           "type": "docs"
         }
       ]
@@ -74,39 +140,105 @@
       "title": "Class 03: Relational Modeling & Drizzle Migrations",
       "resources": [
         {
-          "title": "PostgreSQL Official Tutorial & SQL Query Guide",
-          "url": "https://www.postgresql.org/docs/current/queries.html",
-          "source": "PostgreSQL Docs",
-          "summary": "Official PostgreSQL reference on joins, grouping, filtering, subqueries, and relational design.",
+          "title": "Drizzle Migrations",
+          "url": "https://orm.drizzle.team/docs/migrations",
+          "source": "Drizzle ORM",
+          "summary": "From a TypeScript schema to safe database changes.",
           "type": "docs"
         },
         {
-          "title": "Drizzle ORM: Type-Safe PostgreSQL Queries & Migrations",
-          "url": "https://orm.drizzle.team/docs/overview",
-          "source": "Drizzle Docs",
-          "summary": "Official guide for SQL-first schema modeling, prepared statements, and Drizzle Kit migrations.",
+          "title": "Constraints",
+          "url": "https://www.postgresql.org/docs/current/ddl-constraints.html",
+          "source": "PostgreSQL",
+          "summary": "Primary keys, foreign keys, unique and check rules.",
           "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m03-i01-practice-change-a-table-without-losing-a-row",
+      "moduleOrder": 3,
+      "itemOrder": 2,
+      "title": "Practice 03: Change a table without losing a row",
+      "resources": [
+        {
+          "title": "Drizzle Migrations",
+          "url": "https://orm.drizzle.team/docs/migrations",
+          "source": "Drizzle ORM",
+          "summary": "From a TypeScript schema to safe database changes.",
+          "type": "docs"
+        },
+        {
+          "title": "Getting Started with PGlite",
+          "url": "https://pglite.dev/docs/",
+          "source": "PGlite",
+          "summary": "PostgreSQL inside Node or the browser, without an installation.",
+          "type": "guide"
         }
       ]
     },
     {
       "itemKey": "m03-i02-class-04-transactions-indexes-query-tuning",
       "moduleOrder": 3,
-      "itemOrder": 2,
+      "itemOrder": 3,
       "title": "Class 04: Transactions, Indexes & Query Tuning",
       "resources": [
         {
-          "title": "PostgreSQL Official Tutorial & SQL Query Guide",
-          "url": "https://www.postgresql.org/docs/current/queries.html",
-          "source": "PostgreSQL Docs",
-          "summary": "Official PostgreSQL reference on joins, grouping, filtering, subqueries, and relational design.",
+          "title": "Use The Index, Luke",
+          "url": "https://use-the-index-luke.com/",
+          "source": "Markus Winand",
+          "summary": "A free book about indexes for developers.",
+          "type": "guide"
+        },
+        {
+          "title": "Transaction Isolation",
+          "url": "https://www.postgresql.org/docs/current/transaction-iso.html",
+          "source": "PostgreSQL",
+          "summary": "What each isolation level allows, with examples.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m03-i02-practice-make-a-slow-query-fast-and-prove-it",
+      "moduleOrder": 3,
+      "itemOrder": 4,
+      "title": "Practice 04: Make a slow query fast and prove it",
+      "resources": [
+        {
+          "title": "Using EXPLAIN",
+          "url": "https://www.postgresql.org/docs/current/using-explain.html",
+          "source": "PostgreSQL",
+          "summary": "Reading a query plan from the inside out.",
           "type": "docs"
         },
         {
-          "title": "PostgreSQL Indexes, EXPLAIN & Transaction Isolation",
-          "url": "https://www.postgresql.org/docs/current/indexes.html",
-          "source": "PostgreSQL Docs",
-          "summary": "Deep official documentation on B-tree/GIN index selection, query planning, and safe database concurrency.",
+          "title": "Use The Index, Luke",
+          "url": "https://use-the-index-luke.com/",
+          "source": "Markus Winand",
+          "summary": "A free book about indexes for developers.",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m03-i03-multi-tenant-saas-data-layer",
+      "moduleOrder": 3,
+      "itemOrder": 5,
+      "title": "Multi-Tenant SaaS Data Layer",
+      "resources": [
+        {
+          "title": "Row Security Policies",
+          "url": "https://www.postgresql.org/docs/current/ddl-rowsecurity.html",
+          "source": "PostgreSQL",
+          "summary": "Let the database decide which rows a user may see.",
+          "type": "docs"
+        },
+        {
+          "title": "Drizzle Migrations",
+          "url": "https://orm.drizzle.team/docs/migrations",
+          "source": "Drizzle ORM",
+          "summary": "From a TypeScript schema to safe database changes.",
           "type": "docs"
         }
       ]
@@ -118,17 +250,39 @@
       "title": "Class 05: Sessions, OAuth & Tenant Isolation",
       "resources": [
         {
-          "title": "OWASP Top 10 & Application Security Cheat Sheet Series",
-          "url": "https://owasp.org/www-project-top-ten/",
-          "source": "OWASP",
-          "summary": "Industry-standard taxonomy and defensive engineering patterns for broken access control, injection, and auth flaws.",
-          "type": "guide"
+          "title": "Session Management",
+          "url": "https://better-auth.com/docs/concepts/session-management",
+          "source": "Better Auth",
+          "summary": "Cookies, expiry and signing out other devices.",
+          "type": "docs"
         },
         {
-          "title": "Node.js Learn: Event Loop & Asynchronous Backend Architecture",
-          "url": "https://nodejs.org/en/learn/asynchronous-work/event-loop-timers-and-nexttick",
-          "source": "Node.js Docs",
-          "summary": "Canonical guide to how libuv, timers, promises, and non-blocking I/O work inside Node.js.",
+          "title": "CSRF Prevention Cheat Sheet",
+          "url": "https://cheatsheetseries.owasp.org/cheatsheets/Cross-Site_Request_Forgery_Prevention_Cheat_Sheet.html",
+          "source": "OWASP",
+          "summary": "Tokens, origin checks and SameSite cookies.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m04-i02-mission-end-assignment-add-multi-tenant-auth",
+      "moduleOrder": 4,
+      "itemOrder": 2,
+      "title": "Mission-End Assignment: Add Multi-Tenant Auth",
+      "resources": [
+        {
+          "title": "Organization",
+          "url": "https://better-auth.com/docs/plugins/organization",
+          "source": "Better Auth",
+          "summary": "Companies, members, roles and invitations.",
+          "type": "docs"
+        },
+        {
+          "title": "CSRF Prevention Cheat Sheet",
+          "url": "https://cheatsheetseries.owasp.org/cheatsheets/Cross-Site_Request_Forgery_Prevention_Cheat_Sheet.html",
+          "source": "OWASP",
+          "summary": "Tokens, origin checks and SameSite cookies.",
           "type": "docs"
         }
       ]
@@ -140,17 +294,39 @@
       "title": "Class 06: Next.js App Router & Streaming UI",
       "resources": [
         {
-          "title": "Next.js App Router Architecture & Server Components",
-          "url": "https://nextjs.org/docs/app",
-          "source": "Next.js Docs",
-          "summary": "Official Next.js App Router guide covering Server Components, streaming, caching, and Route Handlers.",
+          "title": "Server and Client Components",
+          "url": "https://nextjs.org/docs/app/getting-started/server-and-client-components",
+          "source": "Next.js",
+          "summary": "What runs where and how to mix both.",
           "type": "docs"
         },
         {
-          "title": "React Learn: Thinking in React & State Architecture",
-          "url": "https://react.dev/learn",
-          "source": "React Docs",
-          "summary": "Interactive React documentation on component composition, state synchronization, and effect lifecycle.",
+          "title": "Fetching Data and Streaming",
+          "url": "https://nextjs.org/docs/app/getting-started/fetching-data",
+          "source": "Next.js",
+          "summary": "Show parts of a page while the rest still loads.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m05-i01-practice-stream-a-slow-page-and-keep-its-data-fresh",
+      "moduleOrder": 5,
+      "itemOrder": 2,
+      "title": "Practice 06: Stream a slow page and keep its data fresh",
+      "resources": [
+        {
+          "title": "Fetching Data and Streaming",
+          "url": "https://nextjs.org/docs/app/getting-started/fetching-data",
+          "source": "Next.js",
+          "summary": "Show parts of a page while the rest still loads.",
+          "type": "docs"
+        },
+        {
+          "title": "Mutating Data",
+          "url": "https://nextjs.org/docs/app/getting-started/mutating-data",
+          "source": "Next.js",
+          "summary": "Forms, server actions and fresh data after a save.",
           "type": "docs"
         }
       ]
@@ -158,21 +334,43 @@
     {
       "itemKey": "m05-i02-conceptual-deep-dive-designing-rag-pipelines-tool-calling",
       "moduleOrder": 5,
-      "itemOrder": 2,
+      "itemOrder": 3,
       "title": "Conceptual Deep Dive: Designing RAG Pipelines & Tool Calling",
       "resources": [
         {
-          "title": "Anthropic Guide: Building Effective AI Agents & Workflows",
-          "url": "https://www.anthropic.com/engineering/building-effective-agents",
-          "source": "Anthropic Engineering",
-          "summary": "Production engineering patterns comparing deterministic workflows, routing, tool use, and autonomous agents.",
+          "title": "Contextual Retrieval",
+          "url": "https://www.anthropic.com/research/contextual-retrieval",
+          "source": "Anthropic",
+          "summary": "Adding context to each chunk before indexing, with measurements.",
           "type": "blog"
         },
         {
-          "title": "pgvector: Open-Source Vector Similarity Search for PostgreSQL",
-          "url": "https://github.com/pgvector/pgvector",
-          "source": "pgvector",
-          "summary": "Technical reference covering HNSW vs IVFFlat indexing, distance operators, and hybrid SQL vector retrieval.",
+          "title": "LLM01: Prompt Injection",
+          "url": "https://genai.owasp.org/llmrisk/llm01-prompt-injection/",
+          "source": "OWASP",
+          "summary": "Direct and indirect injection with scenarios and defences.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m05-i02-practice-plan-a-rag-feature-on-two-pages-before-you-code",
+      "moduleOrder": 5,
+      "itemOrder": 4,
+      "title": "Practice: Plan a RAG feature on two pages before you code",
+      "resources": [
+        {
+          "title": "Contextual Retrieval",
+          "url": "https://www.anthropic.com/research/contextual-retrieval",
+          "source": "Anthropic",
+          "summary": "Adding context to each chunk before indexing, with measurements.",
+          "type": "blog"
+        },
+        {
+          "title": "Creating Your First JSON Schema",
+          "url": "https://json-schema.org/learn/getting-started-step-by-step",
+          "source": "JSON Schema",
+          "summary": "Required fields, types and limits, step by step.",
           "type": "guide"
         }
       ]
@@ -180,21 +378,65 @@
     {
       "itemKey": "m05-i03-class-07-ai-sdk-integration-with-byok-failover",
       "moduleOrder": 5,
-      "itemOrder": 3,
+      "itemOrder": 5,
       "title": "Class 07: AI SDK Integration with BYOK Failover",
       "resources": [
         {
-          "title": "Vercel AI SDK: Streaming Text, Tools & Structured Objects",
-          "url": "https://ai-sdk.dev/docs/introduction",
-          "source": "Vercel AI SDK",
-          "summary": "Official TypeScript SDK guide for streaming LLM responses, typed tool invocation, and multi-provider adapters.",
+          "title": "Provider and Model Management",
+          "url": "https://ai-sdk.dev/docs/ai-sdk-core/provider-management",
+          "source": "AI SDK",
+          "summary": "Switching between providers behind one interface.",
           "type": "docs"
         },
         {
-          "title": "React Learn: Thinking in React & State Architecture",
-          "url": "https://react.dev/learn",
-          "source": "React Docs",
-          "summary": "Interactive React documentation on component composition, state synchronization, and effect lifecycle.",
+          "title": "Generating Structured Data",
+          "url": "https://ai-sdk.dev/docs/ai-sdk-core/generating-structured-data",
+          "source": "AI SDK",
+          "summary": "Typed objects instead of free text from a model.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m05-i03-practice-switch-providers-in-the-middle-of-trouble",
+      "moduleOrder": 5,
+      "itemOrder": 6,
+      "title": "Practice 07: Switch providers in the middle of trouble",
+      "resources": [
+        {
+          "title": "Testing",
+          "url": "https://ai-sdk.dev/docs/ai-sdk-core/testing",
+          "source": "AI SDK",
+          "summary": "Mock models that answer, stream or fail as you decide.",
+          "type": "docs"
+        },
+        {
+          "title": "Provider and Model Management",
+          "url": "https://ai-sdk.dev/docs/ai-sdk-core/provider-management",
+          "source": "AI SDK",
+          "summary": "Switching between providers behind one interface.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m05-i04-mission-end-assignment-ship-an-ai-rag-feature",
+      "moduleOrder": 5,
+      "itemOrder": 7,
+      "title": "Mission-End Assignment: Ship an AI RAG Feature",
+      "resources": [
+        {
+          "title": "pgvector",
+          "url": "https://github.com/pgvector/pgvector",
+          "source": "GitHub",
+          "summary": "Store vectors in PostgreSQL and search for the nearest ones.",
+          "type": "docs"
+        },
+        {
+          "title": "LLM01: Prompt Injection",
+          "url": "https://genai.owasp.org/llmrisk/llm01-prompt-injection/",
+          "source": "OWASP",
+          "summary": "Direct and indirect injection with scenarios and defences.",
           "type": "docs"
         }
       ]
@@ -206,17 +448,61 @@
       "title": "Class 08: Docker, NGINX, CI/CD & Observability",
       "resources": [
         {
-          "title": "Docker Get Started: Containers, Images & Compose",
-          "url": "https://docs.docker.com/get-started/",
+          "title": "Building Best Practices",
+          "url": "https://docs.docker.com/build/building/best-practices/",
           "source": "Docker Docs",
-          "summary": "Official guide to reproducible container builds, multi-service Compose stacks, and runtime isolation.",
+          "summary": "Small, repeatable and safer images.",
           "type": "docs"
         },
         {
-          "title": "GitHub Actions Documentation & CI/CD Workflows",
-          "url": "https://docs.github.com/en/actions",
+          "title": "Quickstart for GitHub Actions",
+          "url": "https://docs.github.com/en/actions/get-started/quickstart",
           "source": "GitHub Docs",
-          "summary": "Official manual for automated testing, build pipelines, secrets management, and continuous deployment.",
+          "summary": "Your first workflow, from the file to the result.",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m06-i01-practice-put-an-app-behind-nginx-and-break-it-on-purpose",
+      "moduleOrder": 6,
+      "itemOrder": 2,
+      "title": "Practice 08: Put an app behind NGINX and break it on purpose",
+      "resources": [
+        {
+          "title": "Building Best Practices",
+          "url": "https://docs.docker.com/build/building/best-practices/",
+          "source": "Docker Docs",
+          "summary": "Small, repeatable and safer images.",
+          "type": "docs"
+        },
+        {
+          "title": "Docker Compose Quickstart",
+          "url": "https://docs.docker.com/compose/gettingstarted/",
+          "source": "Docker Docs",
+          "summary": "Start several containers together with one file.",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m06-i03-deployed-multi-tenant-ai-saas-capstone",
+      "moduleOrder": 6,
+      "itemOrder": 4,
+      "title": "Deployed Multi-Tenant AI SaaS Capstone",
+      "resources": [
+        {
+          "title": "Creating PostgreSQL Service Containers",
+          "url": "https://docs.github.com/en/actions/tutorials/use-containerized-services/create-postgresql-service-containers",
+          "source": "GitHub Docs",
+          "summary": "Run tests against a real PostgreSQL in every pull request.",
+          "type": "guide"
+        },
+        {
+          "title": "Vercel Hobby Plan",
+          "url": "https://vercel.com/docs/plans/hobby",
+          "source": "Vercel",
+          "summary": "What the free plan for personal projects includes.",
           "type": "docs"
         }
       ]
@@ -228,40 +514,84 @@
       "title": "Bonus Class: System Design for AI Products",
       "resources": [
         {
-          "title": "Patterns of Distributed Systems & Software Architecture",
-          "url": "https://martinfowler.com/articles/patterns-of-distributed-systems/",
-          "source": "Martin Fowler",
-          "summary": "Authoritative engineering series explaining replication logs, heartbeats, partitioning, caching, and fault tolerance.",
+          "title": "Timeouts, Retries and Backoff with Jitter",
+          "url": "https://builder.aws.com/content/3EumjoZascWd1oZiEgL8ORlv3qE/timeouts-retries-and-backoff-with-jitter",
+          "source": "Amazon Builders' Library",
+          "summary": "How large systems fail politely instead of all at once.",
           "type": "blog"
         },
         {
-          "title": "Next.js App Router Architecture & Server Components",
-          "url": "https://nextjs.org/docs/app",
-          "source": "Next.js Docs",
-          "summary": "Official Next.js App Router guide covering Server Components, streaming, caching, and Route Handlers.",
-          "type": "docs"
+          "title": "The System Design Primer",
+          "url": "https://github.com/donnemartin/system-design-primer",
+          "source": "GitHub",
+          "summary": "Trade-offs, building blocks and worked interview questions.",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m07-i01-practice-size-an-ai-study-helper-for-2-000-students",
+      "moduleOrder": 7,
+      "itemOrder": 2,
+      "title": "Practice: Size an AI study helper for 2,000 students",
+      "resources": [
+        {
+          "title": "The System Design Primer",
+          "url": "https://github.com/donnemartin/system-design-primer",
+          "source": "GitHub",
+          "summary": "Trade-offs, building blocks and worked interview questions.",
+          "type": "guide"
+        },
+        {
+          "title": "Timeouts, Retries and Backoff with Jitter",
+          "url": "https://builder.aws.com/content/3EumjoZascWd1oZiEgL8ORlv3qE/timeouts-retries-and-backoff-with-jitter",
+          "source": "Amazon Builders' Library",
+          "summary": "How large systems fail politely instead of all at once.",
+          "type": "blog"
         }
       ]
     },
     {
       "itemKey": "m07-i02-bonus-class-testing-strategy-quality-gates",
       "moduleOrder": 7,
-      "itemOrder": 2,
+      "itemOrder": 3,
       "title": "Bonus Class: Testing Strategy & Quality Gates",
       "resources": [
         {
-          "title": "GitHub Actions Documentation & CI/CD Workflows",
-          "url": "https://docs.github.com/en/actions",
-          "source": "GitHub Docs",
-          "summary": "Official manual for automated testing, build pipelines, secrets management, and continuous deployment.",
-          "type": "docs"
+          "title": "The Practical Test Pyramid",
+          "url": "https://martinfowler.com/articles/practical-test-pyramid.html",
+          "source": "Martin Fowler",
+          "summary": "Which tests to write on which level, with examples.",
+          "type": "blog"
         },
         {
-          "title": "Anthropic Guide: Building Effective AI Agents & Workflows",
-          "url": "https://www.anthropic.com/engineering/building-effective-agents",
-          "source": "Anthropic Engineering",
-          "summary": "Production engineering patterns comparing deterministic workflows, routing, tool use, and autonomous agents.",
+          "title": "Flaky Tests at Google and How We Mitigate Them",
+          "url": "https://testing.googleblog.com/2016/05/flaky-tests-at-google-and-how-we.html",
+          "source": "Google Testing Blog",
+          "summary": "Why tests fail at random and what a large team does about it.",
           "type": "blog"
+        }
+      ]
+    },
+    {
+      "itemKey": "m07-i03-bonus-assignment-add-quality-gates",
+      "moduleOrder": 7,
+      "itemOrder": 4,
+      "title": "Bonus Assignment: Add Quality Gates",
+      "resources": [
+        {
+          "title": "The Practical Test Pyramid",
+          "url": "https://martinfowler.com/articles/practical-test-pyramid.html",
+          "source": "Martin Fowler",
+          "summary": "Which tests to write on which level, with examples.",
+          "type": "blog"
+        },
+        {
+          "title": "Creating PostgreSQL Service Containers",
+          "url": "https://docs.github.com/en/actions/tutorials/use-containerized-services/create-postgresql-service-containers",
+          "source": "GitHub Docs",
+          "summary": "Run tests against a real PostgreSQL in every pull request.",
+          "type": "guide"
         }
       ]
     }

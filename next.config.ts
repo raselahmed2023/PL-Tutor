@@ -11,11 +11,24 @@ const securityHeaders = [
   { key: "Permissions-Policy", value: "camera=(), geolocation=(), microphone=(self)" },
 ];
 
+/** Courses that got a new address. Old links and bookmarks still lead to the course. */
+const renamedCourses = {
+  "3-month-arabic-fluency-bangla": "arabic-fluency-bangla",
+  "3-month-mandarin-chinese-bangla": "mandarin-chinese-bangla",
+  "3-month-turkish-fluency-bangla": "turkish-fluency-bangla",
+  "60-day-natural-english-fluency": "natural-english-fluency",
+};
+
 const nextConfig: NextConfig = {
   poweredByHeader: false,
   turbopack: { root: __dirname },
   async headers() {
     return [{ source: "/:path*", headers: securityHeaders }];
+  },
+  async redirects() {
+    return Object.entries(renamedCourses).flatMap(([from, to]) => ["courses", "roadmap"].map((page) => (
+      { source: `/${page}/${from}`, destination: `/${page}/${to}`, permanent: true }
+    )));
   },
   outputFileTracingIncludes: {
     "/api/certificates/*/pdf": [

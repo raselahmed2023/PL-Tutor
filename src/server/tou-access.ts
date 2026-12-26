@@ -32,7 +32,7 @@ export async function authorizeTou(request: Request, userId: string, input: z.in
   if (active) return { error: apiError(409, "QUIZ_ACTIVE", "Finish your quiz before asking Professor Tou.") };
 
   const schedule = await getItemSchedule(userId, input.lesson);
-  if (!schedule || schedule.itemType === "quiz" || schedule.homeworkLock || schedule.unlockAt.getTime() > Date.now()) {
+  if (!schedule || schedule.itemType === "quiz" || schedule.projectLock || schedule.unlockAt.getTime() > Date.now()) {
     return { error: apiError(403, "LESSON_LOCKED", "Choose an unlocked lesson outside a quiz.") };
   }
   const [context] = await db.select({

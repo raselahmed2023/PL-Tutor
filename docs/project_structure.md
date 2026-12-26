@@ -105,6 +105,7 @@ src/
 │   ├── certificates/[trackingNo]/pdf
 │   ├── admin/                            # requests, courses, source, publish, submissions, dead-links, students,
 │   │                                     # notices, access
+│   ├── cron/video-check                  # nightly video check, started by Vercel Cron
 │   └── inngest/
 │
 ├── server/                               # Server-only services

@@ -25,6 +25,11 @@ export function formatLocalTime(iso: string, timeZone: string) {
   }
 }
 
+/** "Sun, Jan 4, 9:00 PM" */
+export function formatOpening(iso: string, timeZone: string) {
+  return new Intl.DateTimeFormat("en", { weekday: "short", month: "short", day: "numeric", hour: "numeric", minute: "2-digit", timeZone }).format(new Date(iso));
+}
+
 export function formatLocalDate(dateKey: string) {
   try {
     return new Intl.DateTimeFormat("en", {

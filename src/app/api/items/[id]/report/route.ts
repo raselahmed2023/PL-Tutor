@@ -16,7 +16,7 @@ export async function POST(request: Request, { params }: { params: Promise<{ id:
     return apiError(400, "INVALID_VIDEO", "Choose a video to report.");
   }
   const access = await getItemSchedule(session.user.id, id);
-  if (!access || access.homeworkLock || access.unlockAt.getTime() > Date.now()) {
+  if (!access || access.projectLock || access.unlockAt.getTime() > Date.now()) {
     return apiError(403, "LOCKED", "This lesson is not available.");
   }
   const [row] = await db.select().from(classVideos).where(and(eq(classVideos.id, body.videoId), eq(classVideos.moduleItemId, id)));

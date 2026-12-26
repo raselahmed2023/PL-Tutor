@@ -1,11 +1,12 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { clockLabel, hasPlayedEveryChapter, isPlaybackEvent, recordPlayback, videoClip, videoKey, type PlaybackEvent } from "../src/lib/playback";
-import { adjacentDayKey, advanceStreak, computeSequentialHomeworkGate, computeUnlockAt, safeTimeZone, visibleStreak } from "../src/server/drip-engine";
+import { adjacentDayKey, advanceStreak, computeProjectLocks, computeUnlockAt, dailyClasses, dateKeyInZone, safeTimeZone, shortTitle, visibleStreak } from "../src/server/drip-engine";
+import { opensAfterRest } from "../src/lib/class-rhythm";
 import { buildSnapshot, gradeSnapshot, publicQuestions, quizExpiry, validCheckpoint } from "../src/server/quiz-service";
 import { hasEnrollmentSlot, hasFullAccess } from "../src/server/enrollment-service";
 import { foundationComplete, scheduleModules } from "../src/server/workspace";
-import { interleaveCurriculumItems } from "../src/lib/curriculum";
+import { countsForProgress, interleaveCurriculumItems, nextStep } from "../src/lib/curriculum";
 import { hasVerifiedVideo, isWithinEducationalDuration } from "../src/server/video-verification";
 import { validPlaylist } from "../src/server/course-quality";
 import { sanitizeReadingResources } from "../src/lib/reading-resources";
@@ -15,7 +16,7 @@ import { coveredPoints, MAX_CLASS_PARTS, partLabel } from "../src/lib/class-part
 import { workspaceVideo } from "../src/server/workspace-video";
 import { gemAmounts } from "../src/server/gems-service";
 import { courseBranchTracks, isBranchTrack, trackLabel } from "../src/lib/tracks";
-import { activityMeta, condenseGist, deriveNodeGateInfo, formatItemGist, formatMissionGist, formatModuleGist, partitionRoadmapGroups } from "../src/components/roadmap/roadmap-flow";
+import { condenseGist, formatItemGist, formatMissionGist, formatModuleGist, partitionRoadmapGroups } from "../src/components/roadmap/roadmap-flow";
 import { selectNoticeRecipients } from "../src/lib/notice-targets";
 import { usefulInsights } from "../src/lib/learning-insights";
 import { textLang } from "../src/lib/text-lang";
@@ -46,15 +47,16 @@ test("Day boundaries and DST changes preserve local evening scheduling and strea
   const midnight = new Date("2026-03-09T04:05:00Z");
   assert.equal(adjacentDayKey(midnight, zone, -1), "2026-03-08");
   assert.equal(visibleStreak(6, "2026-03-08", zone, midnight), 6);
-  // The class after March 7 opened on the evening of the 8th and is on time until the evening of the 9th.
-  assert.equal(visibleStreak(6, "2026-03-07", zone, midnight), 6);
-  assert.equal(visibleStreak(6, "2026-03-07", zone, new Date("2026-03-10T00:59:00Z")), 6);
-  assert.equal(visibleStreak(6, "2026-03-07", zone, new Date("2026-03-10T01:01:00Z")), 0);
-  assert.equal(visibleStreak(6, "2026-03-06", zone, midnight), 0);
+  // After March 7 come two rest days. The next class opens on the evening of the 10th and is on time until the evening of the 11th.
+  assert.equal(visibleStreak(6, "2026-03-07", zone, new Date("2026-03-12T00:59:00Z")), 6);
+  assert.equal(visibleStreak(6, "2026-03-07", zone, new Date("2026-03-12T01:01:00Z")), 0);
+  assert.equal(visibleStreak(6, "2026-03-04", zone, midnight), 0);
+  assert.equal(visibleStreak(6, null, zone, midnight), 0);
   const evening = new Date("2026-03-09T01:00:00Z");
   assert.deepEqual(advanceStreak(3, "2026-03-07", evening, zone, midnight), { day: "2026-03-08", streak: 4 });
   assert.equal(advanceStreak(4, "2026-03-08", evening, zone, midnight), null);
-  assert.deepEqual(advanceStreak(4, "2026-03-05", evening, zone, midnight), { day: "2026-03-08", streak: 1 });
+  assert.deepEqual(advanceStreak(4, "2026-03-05", evening, zone, midnight), { day: "2026-03-08", streak: 5 });
+  assert.deepEqual(advanceStreak(4, "2026-03-04", evening, zone, midnight), { day: "2026-03-08", streak: 1 });
   assert.deepEqual(advanceStreak(0, null, evening, zone, midnight), { day: "2026-03-08", streak: 1 });
   // A class opened early counts for the day it was finished.
   assert.deepEqual(advanceStreak(2, "2026-03-08", new Date("2026-03-12T01:00:00Z"), zone, midnight), { day: "2026-03-09", streak: 3 });
@@ -62,8 +64,40 @@ test("Day boundaries and DST changes preserve local evening scheduling and strea
   assert.equal(safeTimeZone("invalid-zone"), "UTC");
 });
 
+test("Five classes open on five evenings, then two rest days follow", () => {
+  const start = new Date("2027-01-03T08:00:00Z"); // A Sunday afternoon in Dhaka
+  const days = Array.from({ length: 12 }, (_, i) => dateKeyInZone(computeUnlockAt(i + 1, start, "Asia/Dhaka"), "Asia/Dhaka"));
+  assert.deepEqual(days, ["2027-01-03", "2027-01-04", "2027-01-05", "2027-01-06", "2027-01-07",
+    "2027-01-10", "2027-01-11", "2027-01-12", "2027-01-13", "2027-01-14", "2027-01-17", "2027-01-18"]);
+  assert.equal(computeUnlockAt(6, start, "Asia/Dhaka").toISOString(), "2027-01-10T15:00:00.000Z");
+  assert.deepEqual([1, 2, 5, 6, 7, 10, 11, 16].map(number => opensAfterRest(number)), [false, false, false, true, false, false, true, true]);
+  // Finishing every class on its evening keeps the streak through the rest days.
+  let streak = 0;
+  let last: string | null = null;
+  for (let i = 1; i <= 12; i += 1) {
+    const opened = computeUnlockAt(i, start, "Asia/Dhaka");
+    const next = advanceStreak(streak, last, opened, "Asia/Dhaka", new Date(opened.getTime() + 60_000));
+    assert.ok(next);
+    ({ streak, day: last } = next);
+  }
+  assert.equal(streak, 12);
+});
+
+test("A course that was already running keeps its open classes when the rest days begin", () => {
+  const zone = "Asia/Dhaka";
+  const start = new Date("2026-12-16T16:00:00Z"); // 10 PM in Dhaka, eleven days before the rest days began
+  assert.equal(dailyClasses(start, zone), 12);
+  const day = (number: number) => dateKeyInZone(computeUnlockAt(number, start, zone), zone);
+  // One class every evening up to the 27th, then five more, and only then the first rest days.
+  assert.deepEqual([1, 2, 11, 12, 13, 17, 18, 22, 23].map(day), ["2026-12-16", "2026-12-17", "2026-12-26", "2026-12-27", "2026-12-28",
+    "2027-01-01", "2027-01-04", "2027-01-08", "2027-01-11"]);
+  assert.deepEqual([6, 11, 12, 13, 17, 18, 22, 23].map(number => opensAfterRest(number, 12)), [false, false, false, false, false, true, false, true]);
+  assert.equal(dailyClasses(new Date("2026-12-27T00:00:00Z"), zone), 0);
+  assert.equal(dailyClasses(new Date("2026-12-26T23:59:00Z"), "America/New_York"), 1);
+});
+
 const makeItem = (id: string, orderIndex: number, itemType: string, moduleId = "m1") => ({
-  id, orderIndex, itemType, moduleId, title: id, assignmentId: itemType === "assignment" ? "work" : null,
+  id, orderIndex, itemType, moduleId, title: id, assignmentId: ["assignment", "project", "capstone"].includes(itemType) ? id + "-work" : null,
 });
 test("First lesson and introduction open together, prior quiz gates every following module", () => {
   const modules = ["m1", "m2", "m3"].map(id => ({id, missionId:null}));
@@ -82,16 +116,39 @@ test("First lesson and introduction open together, prior quiz gates every follow
   assert.equal(passed.moduleGate.get("m3"), true);
 });
 
-test("Sequenced work blocks later lessons until the current enrollment has approval", () => {
+test("Homework never blocks a lesson, a project blocks what follows until it is handed in", () => {
   const items = new Map([
-    ["m1", [makeItem("one",1,"class"), makeItem("homework",2,"assignment"), makeItem("exam",3,"quiz")]],
-    ["m2", [makeItem("two",1,"class","m2")]],
+    ["m1", [makeItem("one",1,"class"), makeItem("homework",2,"assignment"), makeItem("exam",3,"quiz"), {...makeItem("project",4,"project"), title:"Project 01: Build a CLI"}]],
+    ["m2", [makeItem("two",1,"class","m2"), makeItem("capstone",2,"capstone","m2"), makeItem("interview",3,"mock_interview","m2")]],
   ]);
-  const modules = [{id:"m1"},{id:"m2"}];
-  const gate = computeSequentialHomeworkGate(modules, items, new Set());
-  assert.deepEqual([...gate.lockedItemIds], ["exam","two"]);
-  assert.equal(gate.lockedModuleIds.has("m2"), true);
-  assert.equal(computeSequentialHomeworkGate(modules, items, new Set(["work"])).lockedItemIds.size, 0);
+  const modules = [{id:"m2",orderIndex:2},{id:"m1",orderIndex:1}];
+  const closed = computeProjectLocks(modules, items, new Set());
+  assert.deepEqual([...closed.items.keys()], ["two","capstone","interview"]);
+  assert.deepEqual([...closed.modules.keys()], ["m2"]);
+  assert.deepEqual(closed.items.get("two"), {itemId:"project", title:"Project 01: Build a CLI", assignmentId:"project-work", message:"Hand in Project 01 first"});
+  const handedIn = computeProjectLocks(modules, items, new Set(["project-work"]));
+  assert.deepEqual([...handedIn.items.keys()], ["interview"]);
+  assert.equal(handedIn.modules.size, 0);
+  assert.equal(computeProjectLocks(modules, items, new Set(["project-work","capstone-work"])).items.size, 0);
+  // Someone who was already further when projects became required keeps going, up to the next project.
+  const further = computeProjectLocks(modules, items, new Set(), new Set(["one","two"]));
+  assert.deepEqual([...further.items.keys()], ["interview"]);
+  assert.equal(further.modules.size, 0);
+  assert.deepEqual([...computeProjectLocks(modules, items, new Set(), new Set(["one"])).items.keys()], ["two","capstone","interview"]);
+  assert.equal(shortTitle("Integrated 3-Statement Model"), "Integrated 3-Statement Model");
+});
+
+test("The next step skips homework, and only required steps count for the progress", () => {
+  const items = [makeItem("one",1,"class"), makeItem("homework",2,"assignment"), makeItem("two",3,"class"), makeItem("exam",4,"quiz"), makeItem("project",5,"project")];
+  assert.deepEqual(items.filter(countsForProgress).map(item => item.id), ["one","two","exam","project"]);
+  const next = (active: string | null, done: string[], open = items) => nextStep(open, active, item => done.includes(item.id))?.id;
+  assert.equal(next(null, []), "one");
+  assert.equal(next("one", ["one"]), "two");
+  assert.equal(next("two", ["one"]), "two");
+  // Nothing new is open: on a rest day the homework is the next step.
+  assert.equal(next("one", ["one"], items.slice(0, 2)), "homework");
+  assert.equal(next("two", ["one","two"], items.slice(0, 3)), "homework");
+  assert.equal(next("one", ["one","homework"], items.slice(0, 2)), undefined);
 });
 
 test("A saved mission-end assignment stays in the same order as the server's lesson gates", () => {
@@ -101,15 +158,16 @@ test("A saved mission-end assignment stays in the same order as the server's les
     .map(item => item.item_type), ["class","quiz","assignment"]);
 });
 
-test("Foundation progress requires completed lessons, approval and the checkpoint, excluding later shared work", () => {
-  const lesson = {itemType:"class" as const, requiresSubmissionToAdvance:false, progress:{isCompleted:true}};
-  const quiz = {itemType:"quiz" as const, requiresSubmissionToAdvance:false};
-  const work = {itemType:"assignment" as const, requiresSubmissionToAdvance:true, submission:{adminStatus:"approved"}};
-  const shared = {trackKey:"shared" as const, orderIndex:1, quizPassed:true, items:[lesson,work,quiz]};
+test("Foundation progress requires completed lessons, handed-in projects and the checkpoint, not homework or later shared work", () => {
+  const lesson = {itemType:"class" as const, progress:{isCompleted:true}};
+  const quiz = {itemType:"quiz" as const};
+  const homework = {itemType:"assignment" as const, submission:null};
+  const project = {itemType:"project" as const, submission:{}};
+  const shared = {trackKey:"shared" as const, orderIndex:1, quizPassed:true, items:[lesson,homework,quiz,project]};
   assert.equal(foundationComplete([shared, {...shared, orderIndex:5, quizPassed:false}], 2), true);
   assert.equal(foundationComplete([{...shared, quizPassed:false}], 2), false);
-  assert.equal(foundationComplete([{...shared, items:[{...lesson, progress:{isCompleted:false}},work,quiz]}], 2), false);
-  assert.equal(foundationComplete([{...shared, items:[lesson,{...work, submission:{adminStatus:"pending"}},quiz]}], 2), false);
+  assert.equal(foundationComplete([{...shared, items:[{...lesson, progress:{isCompleted:false}},homework,quiz,project]}], 2), false);
+  assert.equal(foundationComplete([{...shared, items:[lesson,homework,quiz,{...project, submission:null}]}], 2), false);
   assert.equal(foundationComplete([shared], 1), false);
   assert.equal(foundationComplete([shared], Infinity), false);
 });
@@ -191,7 +249,7 @@ test("Public verification validates tracking input and the workspace rejects unv
 
 test("Class parts are numbered after the lesson and keep only valid outline points", () => {
   assert.equal(partLabel("Class 07: Tableau & Looker", 2), "7.2");
-  assert.equal(partLabel("Day 45: ক্যাপস্টোন", 1), "45.1");
+  assert.equal(partLabel("Class 45: ক্যাপস্টোন", 1), "45.1");
   assert.equal(partLabel("Conceptual Deep Dive: Graphs", 3), "Part 3");
   assert.deepEqual(coveredPoints({ covers: [3, 0, 3, -1, 1.5, "2"] }), [0, 3]);
   assert.deepEqual(coveredPoints(null), []);
@@ -250,7 +308,7 @@ test("Dual-track helpers support both technical/thesis and product tracks cleanl
   assert.equal(trackLabel("product_design"), "Product Design (UI & Design Systems)");
 });
 
-test("Roadmap flow partitions dual-track foundation, branches, shared finale, and gate rules", () => {
+test("Roadmap flow partitions dual-track foundation, branches, and shared finale", () => {
   const sampleRoadmap = {
     course: {
       id: "c1",
@@ -299,14 +357,6 @@ test("Roadmap flow partitions dual-track foundation, branches, shared finale, an
   assert.deepEqual(flow.trackGroups.product_design.map((g) => g.mission?.id), ["m3"]);
   assert.deepEqual(flow.finaleGroups.map((g) => g.mission?.id), ["m4"]);
   assert.deepEqual(flow.bonusGroups.map((g) => g.mission?.id), ["m5"]);
-
-  const classGate = deriveNodeGateInfo(sampleRoadmap.stages[0], sampleRoadmap.stages[0].items[0], sampleRoadmap.stages, sampleRoadmap.missions);
-  assert.ok(classGate.gateRules.some((r) => r.includes("Homework 01")));
-  assert.ok(classGate.gateRules.some((r) => r.includes("90%")));
-  const trackGate = deriveNodeGateInfo(sampleRoadmap.stages[1], null, sampleRoadmap.stages, sampleRoadmap.missions);
-  assert.ok(trackGate.prerequisites.some((r) => r.includes("Product Management")));
-  assert.ok(trackGate.prerequisites.some((r) => r.includes("Discovery")));
-  assert.equal(activityMeta("quiz").chipNote, "90% · 20m");
 });
 
 test("Roadmap gist helpers condense verbose titles into crisp single-line pills", () => {
@@ -319,11 +369,14 @@ test("Roadmap gist helpers condense verbose titles into crisp single-line pills"
   );
   assert.equal(
     formatItemGist({
-      title: "Day 01: Thinking in English — Stop Translating Word-by-Word",
+      title: "Class 01: Thinking in English — Stop Translating Word-by-Word",
       item_type: "class",
     }),
-    "D01 · Thinking in English",
+    "C01 · Thinking in English",
   );
+  assert.equal(formatItemGist({ title: "Practice 04: Compare a workflow with an agent", item_type: "assignment" }), "Practice 04 · Compare a workflow with an agent");
+  assert.equal(formatItemGist({ title: "Class 03: Workflows vs. AI Agents & Decision Rules", item_type: "class" }), "C03 · Workflows vs AI Agents");
+  assert.equal(formatItemGist({ title: "Practice: Read a wireframe", item_type: "assignment" }), "Practice · Read a wireframe");
   assert.equal(
     formatItemGist({
       title: "Module 02 Quiz: Spontaneous Everyday Conversations & Social Ease (90% Gate)",

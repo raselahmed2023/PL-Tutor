@@ -10,7 +10,7 @@
 
 .mark {
   --zoom: 1;
-  --width: calc(var(--size) * var(--zoom));
+  --width: max(11, calc(var(--size) * var(--zoom)));
   position: absolute;
   left: var(--x);
   top: var(--y);
@@ -30,12 +30,35 @@
 
 .figure { opacity: 0.32; }
 .figure svg { display: block; width: calc(var(--width) * 1px); height: auto; }
-.figure path { stroke-width: calc(130px / var(--width)); }
+.figure :is(path, circle, ellipse) { stroke-width: calc(130px / var(--width)); }
 .guide { opacity: 0.45; }
 .drawn {
   stroke: var(--accent);
   stroke-dasharray: 1;
   animation: draw calc(var(--time) * 1.4) ease-in-out var(--wait) infinite alternate;
+}
+
+/* A slow reaction in the glass: the liquid changes its color and the bubbles rise. */
+.figure .liquid {
+  fill: var(--accent);
+  stroke: none;
+  opacity: 0.55;
+  animation: react calc(var(--time) * 0.6) ease-in-out var(--wait) infinite alternate;
+}
+.bubbles circle { stroke: var(--accent); animation: rise 5s ease-in infinite; }
+.bubbles circle:nth-child(2) { animation-delay: -1.4s; }
+.bubbles circle:nth-child(3) { animation-delay: -2.6s; }
+.bubbles circle:nth-child(4) { animation-delay: -3.8s; }
+
+@keyframes react {
+  0%, 35% { fill: var(--accent); }
+  100% { fill: var(--amber); }
+}
+
+@keyframes rise {
+  0% { opacity: 0; transform: translateY(2px); }
+  25% { opacity: 1; }
+  100% { opacity: 0; transform: translateY(-24px); }
 }
 
 @keyframes float {
@@ -64,3 +87,35 @@
   .mark { --width: var(--phone-size); left: var(--phone-x); top: var(--phone-y); }
   .notOnPhone { display: none; }
 }
+
+/* The strips beside a page. The text of every page is at most 1250px wide, so the marks never touch it. */
+.sides {
+  position: fixed;
+  inset: 60px 0 0;
+  z-index: -1;
+  display: none;
+  pointer-events: none;
+  user-select: none;
+}
+.side {
+  position: absolute;
+  inset-block: 0;
+  left: 0;
+  width: calc((100% - 1250px) / 2);
+  overflow: hidden;
+}
+.side + .side { left: auto; right: 0; }
+
+/* Lessons and quizzes need a calm page: there the marks are still. */
+:global(.public-site:has([data-protected-content="true"])) .sides :is(.mark, .drawn, .liquid, .bubbles circle) { animation: none; }
+
+@media (min-width: 1360px) {
+  .sides { display: block; }
+  .side .mark { --zoom: 0.42; }
+}
+@media (min-width: 1440px) { .side .mark { --zoom: 0.7; } }
+@media (min-width: 1520px) { .side .mark { --zoom: 1; } }
+/* They grow only in a window that is also high enough, so they never touch each other. */
+@media (min-width: 1680px) and (min-height: 840px) { .side .mark { --zoom: 1.25; } }
+@media (min-width: 1860px) and (min-height: 940px) { .side .mark { --zoom: 1.5; } }
+@media (max-width: 1519px) { .notWhenNarrow { display: none; } }

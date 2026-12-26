@@ -452,7 +452,7 @@
     {
       "itemKey": "m01-i02-conceptual-deep-dive-designing-typed-service-boundaries",
       "moduleOrder": 1,
-      "itemOrder": 2,
+      "itemOrder": 3,
       "title": "Conceptual Deep Dive: Designing Typed Service Boundaries",
       "sourcing": {
         "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
@@ -1428,7 +1428,7 @@
     {
       "itemKey": "m03-i02-class-04-transactions-indexes-query-tuning",
       "moduleOrder": 3,
-      "itemOrder": 2,
+      "itemOrder": 3,
       "title": "Class 04: Transactions, Indexes & Query Tuning",
       "sourcing": {
         "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
@@ -2763,7 +2763,7 @@
     {
       "itemKey": "m05-i02-conceptual-deep-dive-designing-rag-pipelines-tool-calling",
       "moduleOrder": 5,
-      "itemOrder": 2,
+      "itemOrder": 3,
       "title": "Conceptual Deep Dive: Designing RAG Pipelines & Tool Calling",
       "sourcing": {
         "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
@@ -3192,7 +3192,7 @@
     {
       "itemKey": "m05-i03-class-07-ai-sdk-integration-with-byok-failover",
       "moduleOrder": 5,
-      "itemOrder": 3,
+      "itemOrder": 5,
       "title": "Class 07: AI SDK Integration with BYOK Failover",
       "sourcing": {
         "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
@@ -4579,7 +4579,7 @@
     {
       "itemKey": "m07-i02-bonus-class-testing-strategy-quality-gates",
       "moduleOrder": 7,
-      "itemOrder": 2,
+      "itemOrder": 3,
       "title": "Bonus Class: Testing Strategy & Quality Gates",
       "sourcing": {
         "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",

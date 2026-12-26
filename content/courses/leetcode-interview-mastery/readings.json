@@ -8,18 +8,40 @@
       "title": "Class 01: Arrays, Hashing & Frequency Maps",
       "resources": [
         {
-          "title": "VisuAlgo: Interactive Data Structure & Algorithm Visualizations",
-          "url": "https://visualgo.net/en",
-          "source": "VisuAlgo",
-          "summary": "Visual step-by-step trace tool for sorting, BSTs, heaps, shortest paths, and recursion trees.",
+          "title": "Hash Table Cheatsheet",
+          "url": "https://www.techinterviewhandbook.org/algorithms/hash-table/",
+          "source": "Tech Interview Handbook",
+          "summary": "What each operation costs and typical questions that use a map.",
           "type": "guide"
         },
         {
-          "title": "Learn C++ & Modern STL Foundations",
-          "url": "https://www.learncpp.com/",
-          "source": "LearnCpp",
-          "summary": "Structured C++ handbook covering RAII, references, classes, object lifetimes, and STL containers.",
+          "title": "collections: Container Datatypes",
+          "url": "https://docs.python.org/3/library/collections.html",
+          "source": "Python Documentation",
+          "summary": "Counter, defaultdict, deque and OrderedDict with recipes.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m01-i02-homework-01-arrays-hashing-problem-set",
+      "moduleOrder": 1,
+      "itemOrder": 2,
+      "title": "Homework 01: Arrays & Hashing Problem Set",
+      "resources": [
+        {
+          "title": "Hash Table Cheatsheet",
+          "url": "https://www.techinterviewhandbook.org/algorithms/hash-table/",
+          "source": "Tech Interview Handbook",
+          "summary": "What each operation costs and typical questions that use a map.",
           "type": "guide"
+        },
+        {
+          "title": "collections: Container Datatypes",
+          "url": "https://docs.python.org/3/library/collections.html",
+          "source": "Python Documentation",
+          "summary": "Counter, defaultdict, deque and OrderedDict with recipes.",
+          "type": "docs"
         }
       ]
     },
@@ -30,18 +52,40 @@
       "title": "Class 02: Two Pointers & Sliding Window Patterns",
       "resources": [
         {
-          "title": "VisuAlgo: Interactive Data Structure & Algorithm Visualizations",
-          "url": "https://visualgo.net/en",
-          "source": "VisuAlgo",
-          "summary": "Visual step-by-step trace tool for sorting, BSTs, heaps, shortest paths, and recursion trees.",
+          "title": "Array Cheatsheet",
+          "url": "https://www.techinterviewhandbook.org/algorithms/array/",
+          "source": "Tech Interview Handbook",
+          "summary": "Sliding window, two pointers and the special cases of array questions.",
           "type": "guide"
         },
         {
-          "title": "C Standard Library & Core Language Reference",
-          "url": "https://en.cppreference.com/w/c",
-          "source": "cppreference",
-          "summary": "Complete technical reference for C memory management, pointers, structs, and standard library functions.",
-          "type": "docs"
+          "title": "Sliding Window",
+          "url": "https://usaco.guide/gold/sliding-window",
+          "source": "USACO Guide",
+          "summary": "Windows of fixed and changing size, from sets to a queue that stays sorted.",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m01-i04-homework-02-two-pointers-sliding-window-problem-set",
+      "moduleOrder": 1,
+      "itemOrder": 4,
+      "title": "Homework 02: Two Pointers & Sliding Window Problem Set",
+      "resources": [
+        {
+          "title": "Array Cheatsheet",
+          "url": "https://www.techinterviewhandbook.org/algorithms/array/",
+          "source": "Tech Interview Handbook",
+          "summary": "Sliding window, two pointers and the special cases of array questions.",
+          "type": "guide"
+        },
+        {
+          "title": "Sliding Window",
+          "url": "https://usaco.guide/gold/sliding-window",
+          "source": "USACO Guide",
+          "summary": "Windows of fixed and changing size, from sets to a queue that stays sorted.",
+          "type": "guide"
         }
       ]
     },
@@ -52,18 +96,40 @@
       "title": "Class 03: Stack & Monotonic Stack Patterns",
       "resources": [
         {
-          "title": "VisuAlgo: Interactive Data Structure & Algorithm Visualizations",
-          "url": "https://visualgo.net/en",
-          "source": "VisuAlgo",
-          "summary": "Visual step-by-step trace tool for sorting, BSTs, heaps, shortest paths, and recursion trees.",
+          "title": "Stack Cheatsheet",
+          "url": "https://www.techinterviewhandbook.org/algorithms/stack/",
+          "source": "Tech Interview Handbook",
+          "summary": "Costs, special cases and practice questions for stacks.",
           "type": "guide"
         },
         {
-          "title": "CP-Algorithms: Graph, Tree & Dynamic Programming Guides",
-          "url": "https://cp-algorithms.com/",
-          "source": "CP-Algorithms",
-          "summary": "Mathematically rigorous algorithm articles with proofs and clean C++/Python implementations.",
+          "title": "All Nearest Smaller Values",
+          "url": "https://en.wikipedia.org/wiki/All_nearest_smaller_values",
+          "source": "Wikipedia",
+          "summary": "The problem behind the histogram task, solved with one stack in linear time.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m02-i02-homework-03-stack-monotonic-stack-drill",
+      "moduleOrder": 2,
+      "itemOrder": 2,
+      "title": "Homework 03: Stack & Monotonic Stack Drill",
+      "resources": [
+        {
+          "title": "Stack Cheatsheet",
+          "url": "https://www.techinterviewhandbook.org/algorithms/stack/",
+          "source": "Tech Interview Handbook",
+          "summary": "Costs, special cases and practice questions for stacks.",
           "type": "guide"
+        },
+        {
+          "title": "All Nearest Smaller Values",
+          "url": "https://en.wikipedia.org/wiki/All_nearest_smaller_values",
+          "source": "Wikipedia",
+          "summary": "The problem behind the histogram task, solved with one stack in linear time.",
+          "type": "docs"
         }
       ]
     },
@@ -74,18 +140,40 @@
       "title": "Class 04: Binary Search on Sorted Arrays & Answer Spaces",
       "resources": [
         {
-          "title": "CP-Algorithms: Graph, Tree & Dynamic Programming Guides",
-          "url": "https://cp-algorithms.com/",
-          "source": "CP-Algorithms",
-          "summary": "Mathematically rigorous algorithm articles with proofs and clean C++/Python implementations.",
+          "title": "Nearly All Binary Searches and Mergesorts Are Broken",
+          "url": "https://research.google/blog/extra-extra-read-all-about-it-nearly-all-binary-searches-and-mergesorts-are-broken/",
+          "source": "Google Research Blog",
+          "summary": "The overflow bug that hid in the Java library for years, and its fix.",
+          "type": "blog"
+        },
+        {
+          "title": "Binary Search",
+          "url": "https://usaco.guide/silver/binary-search",
+          "source": "USACO Guide",
+          "summary": "Search on the answer when a yes/no test changes only once.",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m02-i04-homework-04-binary-search-answer-space-set",
+      "moduleOrder": 2,
+      "itemOrder": 4,
+      "title": "Homework 04: Binary Search & Answer-Space Set",
+      "resources": [
+        {
+          "title": "Binary Search",
+          "url": "https://usaco.guide/silver/binary-search",
+          "source": "USACO Guide",
+          "summary": "Search on the answer when a yes/no test changes only once.",
           "type": "guide"
         },
         {
-          "title": "VisuAlgo: Interactive Data Structure & Algorithm Visualizations",
-          "url": "https://visualgo.net/en",
-          "source": "VisuAlgo",
-          "summary": "Visual step-by-step trace tool for sorting, BSTs, heaps, shortest paths, and recursion trees.",
-          "type": "guide"
+          "title": "Nearly All Binary Searches and Mergesorts Are Broken",
+          "url": "https://research.google/blog/extra-extra-read-all-about-it-nearly-all-binary-searches-and-mergesorts-are-broken/",
+          "source": "Google Research Blog",
+          "summary": "The overflow bug that hid in the Java library for years, and its fix.",
+          "type": "blog"
         }
       ]
     },
@@ -96,17 +184,61 @@
       "title": "Class 05: Linked Lists, Fast-Slow Pointers & LRU Cache",
       "resources": [
         {
-          "title": "VisuAlgo: Interactive Data Structure & Algorithm Visualizations",
-          "url": "https://visualgo.net/en",
-          "source": "VisuAlgo",
-          "summary": "Visual step-by-step trace tool for sorting, BSTs, heaps, shortest paths, and recursion trees.",
+          "title": "Floyd's Linked List Cycle Finding Algorithm",
+          "url": "https://cp-algorithms.com/others/tortoise_and_hare.html",
+          "source": "CP-Algorithms",
+          "summary": "Slow and fast pointer, with the proof that they meet and find the start.",
           "type": "guide"
         },
         {
-          "title": "Learn C++ & Modern STL Foundations",
-          "url": "https://www.learncpp.com/",
-          "source": "LearnCpp",
-          "summary": "Structured C++ handbook covering RAII, references, classes, object lifetimes, and STL containers.",
+          "title": "LinkedHashMap",
+          "url": "https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/util/LinkedHashMap.html",
+          "source": "Java SE 21 API",
+          "summary": "A map that remembers order and can work as an LRU cache.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m02-i06-homework-05-linked-list-lru-cache-implementation",
+      "moduleOrder": 2,
+      "itemOrder": 6,
+      "title": "Homework 05: Linked List & LRU Cache Implementation",
+      "resources": [
+        {
+          "title": "Linked List Cheatsheet",
+          "url": "https://www.techinterviewhandbook.org/algorithms/linked-list/",
+          "source": "Tech Interview Handbook",
+          "summary": "Dummy node, two pointers and the special cases to test.",
+          "type": "guide"
+        },
+        {
+          "title": "LinkedHashMap",
+          "url": "https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/util/LinkedHashMap.html",
+          "source": "Java SE 21 API",
+          "summary": "A map that remembers order and can work as an LRU cache.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m02-i07-project-01-linear-patterns-cache-design-workbench",
+      "moduleOrder": 2,
+      "itemOrder": 7,
+      "title": "Project 01: Linear Patterns & Cache Design Workbench",
+      "resources": [
+        {
+          "title": "Sliding Window",
+          "url": "https://usaco.guide/gold/sliding-window",
+          "source": "USACO Guide",
+          "summary": "Windows of fixed and changing size, from sets to a queue that stays sorted.",
+          "type": "guide"
+        },
+        {
+          "title": "Linked List Cheatsheet",
+          "url": "https://www.techinterviewhandbook.org/algorithms/linked-list/",
+          "source": "Tech Interview Handbook",
+          "summary": "Dummy node, two pointers and the special cases to test.",
           "type": "guide"
         }
       ]
@@ -118,17 +250,39 @@
       "title": "Class 06: Binary Trees, BSTs & Recursive Traversals",
       "resources": [
         {
-          "title": "CP-Algorithms: Graph, Tree & Dynamic Programming Guides",
-          "url": "https://cp-algorithms.com/",
-          "source": "CP-Algorithms",
-          "summary": "Mathematically rigorous algorithm articles with proofs and clean C++/Python implementations.",
+          "title": "Tree Cheatsheet",
+          "url": "https://www.techinterviewhandbook.org/algorithms/tree/",
+          "source": "Tech Interview Handbook",
+          "summary": "Terms, traversals, common routines and special cases of tree questions.",
           "type": "guide"
         },
         {
-          "title": "VisuAlgo: Interactive Data Structure & Algorithm Visualizations",
-          "url": "https://visualgo.net/en",
-          "source": "VisuAlgo",
-          "summary": "Visual step-by-step trace tool for sorting, BSTs, heaps, shortest paths, and recursion trees.",
+          "title": "Binary Search Trees",
+          "url": "https://algs4.cs.princeton.edu/32bst/",
+          "source": "Algorithms, 4th Edition, Princeton",
+          "summary": "Search, insert, delete and order operations, with exercises (in Java).",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m03-i02-homework-06-tree-bst-traversal-set",
+      "moduleOrder": 3,
+      "itemOrder": 2,
+      "title": "Homework 06: Tree & BST Traversal Set",
+      "resources": [
+        {
+          "title": "Tree Cheatsheet",
+          "url": "https://www.techinterviewhandbook.org/algorithms/tree/",
+          "source": "Tech Interview Handbook",
+          "summary": "Terms, traversals, common routines and special cases of tree questions.",
+          "type": "guide"
+        },
+        {
+          "title": "Binary Search Trees",
+          "url": "https://algs4.cs.princeton.edu/32bst/",
+          "source": "Algorithms, 4th Edition, Princeton",
+          "summary": "Search, insert, delete and order operations, with exercises (in Java).",
           "type": "guide"
         }
       ]
@@ -140,18 +294,40 @@
       "title": "Class 07: Tries (Prefix Trees) & Heap / Priority Queue Patterns",
       "resources": [
         {
-          "title": "CP-Algorithms: Graph, Tree & Dynamic Programming Guides",
-          "url": "https://cp-algorithms.com/",
-          "source": "CP-Algorithms",
-          "summary": "Mathematically rigorous algorithm articles with proofs and clean C++/Python implementations.",
+          "title": "Tries",
+          "url": "https://algs4.cs.princeton.edu/52trie/",
+          "source": "Algorithms, 4th Edition, Princeton",
+          "summary": "Store words by their letters and answer prefix questions (in Java).",
           "type": "guide"
         },
         {
-          "title": "VisuAlgo: Interactive Data Structure & Algorithm Visualizations",
-          "url": "https://visualgo.net/en",
-          "source": "VisuAlgo",
-          "summary": "Visual step-by-step trace tool for sorting, BSTs, heaps, shortest paths, and recursion trees.",
+          "title": "heapq: Heap Queue Algorithm",
+          "url": "https://docs.python.org/3/library/heapq.html",
+          "source": "Python Documentation",
+          "summary": "Push, pop, nlargest and merge, with a theory section at the end.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m03-i04-homework-07-trie-priority-queue-practice-set",
+      "moduleOrder": 3,
+      "itemOrder": 4,
+      "title": "Homework 07: Trie & Priority Queue Practice Set",
+      "resources": [
+        {
+          "title": "Tries",
+          "url": "https://algs4.cs.princeton.edu/52trie/",
+          "source": "Algorithms, 4th Edition, Princeton",
+          "summary": "Store words by their letters and answer prefix questions (in Java).",
           "type": "guide"
+        },
+        {
+          "title": "heapq: Heap Queue Algorithm",
+          "url": "https://docs.python.org/3/library/heapq.html",
+          "source": "Python Documentation",
+          "summary": "Push, pop, nlargest and merge, with a theory section at the end.",
+          "type": "docs"
         }
       ]
     },
@@ -162,18 +338,40 @@
       "title": "Class 08: Backtracking, Subsets & Constraint Search",
       "resources": [
         {
-          "title": "VisuAlgo: Interactive Data Structure & Algorithm Visualizations",
-          "url": "https://visualgo.net/en",
-          "source": "VisuAlgo",
-          "summary": "Visual step-by-step trace tool for sorting, BSTs, heaps, shortest paths, and recursion trees.",
+          "title": "Backtracking (Algorithms, Chapter 2)",
+          "url": "https://jeffe.cs.illinois.edu/teaching/algorithms/book/02-backtracking.pdf",
+          "source": "Jeff Erickson, University of Illinois",
+          "summary": "Queens, subset sum and text splitting solved by recursive trying (PDF).",
           "type": "guide"
         },
         {
-          "title": "CP-Algorithms: Graph, Tree & Dynamic Programming Guides",
-          "url": "https://cp-algorithms.com/",
-          "source": "CP-Algorithms",
-          "summary": "Mathematically rigorous algorithm articles with proofs and clean C++/Python implementations.",
+          "title": "Eight Queens Puzzle",
+          "url": "https://en.wikipedia.org/wiki/Eight_queens_puzzle",
+          "source": "Wikipedia",
+          "summary": "The puzzle, the number of solutions and how backtracking finds them.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m04-i02-homework-08-backtracking-pruning-problem-set",
+      "moduleOrder": 4,
+      "itemOrder": 2,
+      "title": "Homework 08: Backtracking & Pruning Problem Set",
+      "resources": [
+        {
+          "title": "Backtracking (Algorithms, Chapter 2)",
+          "url": "https://jeffe.cs.illinois.edu/teaching/algorithms/book/02-backtracking.pdf",
+          "source": "Jeff Erickson, University of Illinois",
+          "summary": "Queens, subset sum and text splitting solved by recursive trying (PDF).",
           "type": "guide"
+        },
+        {
+          "title": "Eight Queens Puzzle",
+          "url": "https://en.wikipedia.org/wiki/Eight_queens_puzzle",
+          "source": "Wikipedia",
+          "summary": "The puzzle, the number of solutions and how backtracking finds them.",
+          "type": "docs"
         }
       ]
     },
@@ -184,17 +382,61 @@
       "title": "Class 09: Graphs — BFS, DFS, Topological Sort & Union-Find",
       "resources": [
         {
-          "title": "CP-Algorithms: Graph, Tree & Dynamic Programming Guides",
-          "url": "https://cp-algorithms.com/",
-          "source": "CP-Algorithms",
-          "summary": "Mathematically rigorous algorithm articles with proofs and clean C++/Python implementations.",
+          "title": "Graph Cheatsheet",
+          "url": "https://www.techinterviewhandbook.org/algorithms/graph/",
+          "source": "Tech Interview Handbook",
+          "summary": "Ways to store a graph, search templates and special cases.",
           "type": "guide"
         },
         {
-          "title": "VisuAlgo: Interactive Data Structure & Algorithm Visualizations",
-          "url": "https://visualgo.net/en",
-          "source": "VisuAlgo",
-          "summary": "Visual step-by-step trace tool for sorting, BSTs, heaps, shortest paths, and recursion trees.",
+          "title": "Topological Sort",
+          "url": "https://usaco.guide/gold/toposort",
+          "source": "USACO Guide",
+          "summary": "Both ways to sort a graph of requirements, and how a cycle shows up.",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m04-i04-homework-09-graph-traversals-shortest-path-set",
+      "moduleOrder": 4,
+      "itemOrder": 4,
+      "title": "Homework 09: Graph Traversals & Shortest Path Set",
+      "resources": [
+        {
+          "title": "Graph Cheatsheet",
+          "url": "https://www.techinterviewhandbook.org/algorithms/graph/",
+          "source": "Tech Interview Handbook",
+          "summary": "Ways to store a graph, search templates and special cases.",
+          "type": "guide"
+        },
+        {
+          "title": "Topological Sort",
+          "url": "https://usaco.guide/gold/toposort",
+          "source": "USACO Guide",
+          "summary": "Both ways to sort a graph of requirements, and how a cycle shows up.",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m04-i05-project-02-graph-search-pattern-visualizer",
+      "moduleOrder": 4,
+      "itemOrder": 5,
+      "title": "Project 02: Graph & Search Pattern Visualizer",
+      "resources": [
+        {
+          "title": "Graph Cheatsheet",
+          "url": "https://www.techinterviewhandbook.org/algorithms/graph/",
+          "source": "Tech Interview Handbook",
+          "summary": "Ways to store a graph, search templates and special cases.",
+          "type": "guide"
+        },
+        {
+          "title": "Topological Sort",
+          "url": "https://usaco.guide/gold/toposort",
+          "source": "USACO Guide",
+          "summary": "Both ways to sort a graph of requirements, and how a cycle shows up.",
           "type": "guide"
         }
       ]
@@ -206,17 +448,39 @@
       "title": "Class 10: 1D Dynamic Programming & State Transitions",
       "resources": [
         {
-          "title": "CP-Algorithms: Graph, Tree & Dynamic Programming Guides",
-          "url": "https://cp-algorithms.com/",
-          "source": "CP-Algorithms",
-          "summary": "Mathematically rigorous algorithm articles with proofs and clean C++/Python implementations.",
+          "title": "Dynamic Programming Cheatsheet",
+          "url": "https://www.techinterviewhandbook.org/algorithms/dynamic-programming/",
+          "source": "Tech Interview Handbook",
+          "summary": "How to recognise the topic, with a short list of questions worth doing.",
           "type": "guide"
         },
         {
-          "title": "Learn C++ & Modern STL Foundations",
-          "url": "https://www.learncpp.com/",
-          "source": "LearnCpp",
-          "summary": "Structured C++ handbook covering RAII, references, classes, object lifetimes, and STL containers.",
+          "title": "Longest Increasing Subsequence",
+          "url": "https://cp-algorithms.com/dynamic_programming/longest_increasing_subsequence.html",
+          "source": "CP-Algorithms",
+          "summary": "The quadratic table and the faster version with binary search.",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m05-i02-homework-10-1d-dynamic-programming-drill",
+      "moduleOrder": 5,
+      "itemOrder": 2,
+      "title": "Homework 10: 1D Dynamic Programming Drill",
+      "resources": [
+        {
+          "title": "Dynamic Programming Cheatsheet",
+          "url": "https://www.techinterviewhandbook.org/algorithms/dynamic-programming/",
+          "source": "Tech Interview Handbook",
+          "summary": "How to recognise the topic, with a short list of questions worth doing.",
+          "type": "guide"
+        },
+        {
+          "title": "Longest Increasing Subsequence",
+          "url": "https://cp-algorithms.com/dynamic_programming/longest_increasing_subsequence.html",
+          "source": "CP-Algorithms",
+          "summary": "The quadratic table and the faster version with binary search.",
           "type": "guide"
         }
       ]
@@ -228,17 +492,39 @@
       "title": "Class 11: 2D Dynamic Programming & Grid/String Recurrences",
       "resources": [
         {
-          "title": "CP-Algorithms: Graph, Tree & Dynamic Programming Guides",
-          "url": "https://cp-algorithms.com/",
-          "source": "CP-Algorithms",
-          "summary": "Mathematically rigorous algorithm articles with proofs and clean C++/Python implementations.",
+          "title": "Paths on Grids",
+          "url": "https://usaco.guide/gold/paths-grids",
+          "source": "USACO Guide",
+          "summary": "Count paths in a grid and find a longest common subsequence.",
           "type": "guide"
         },
         {
-          "title": "C Standard Library & Core Language Reference",
-          "url": "https://en.cppreference.com/w/c",
-          "source": "cppreference",
-          "summary": "Complete technical reference for C memory management, pointers, structs, and standard library functions.",
+          "title": "Levantine Arabic",
+          "url": "https://en.wikipedia.org/wiki/Levantine_Arabic",
+          "source": "Wikipedia",
+          "summary": "সিরিয়া, লেবানন, জর্ডান ও ফিলিস্তিনের কথ্য আরবির পরিচয়।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m05-i04-homework-11-2d-dp-knapsack-transition-set",
+      "moduleOrder": 5,
+      "itemOrder": 4,
+      "title": "Homework 11: 2D DP & Knapsack Transition Set",
+      "resources": [
+        {
+          "title": "Paths on Grids",
+          "url": "https://usaco.guide/gold/paths-grids",
+          "source": "USACO Guide",
+          "summary": "Count paths in a grid and find a longest common subsequence.",
+          "type": "guide"
+        },
+        {
+          "title": "Levantine Arabic",
+          "url": "https://en.wikipedia.org/wiki/Levantine_Arabic",
+          "source": "Wikipedia",
+          "summary": "সিরিয়া, লেবানন, জর্ডান ও ফিলিস্তিনের কথ্য আরবির পরিচয়।",
           "type": "docs"
         }
       ]
@@ -250,17 +536,39 @@
       "title": "Class 12: Greedy Algorithms & Interval Scheduling",
       "resources": [
         {
-          "title": "CP-Algorithms: Graph, Tree & Dynamic Programming Guides",
-          "url": "https://cp-algorithms.com/",
-          "source": "CP-Algorithms",
-          "summary": "Mathematically rigorous algorithm articles with proofs and clean C++/Python implementations.",
+          "title": "Interval Cheatsheet",
+          "url": "https://www.techinterviewhandbook.org/algorithms/interval/",
+          "source": "Tech Interview Handbook",
+          "summary": "Test two intervals for overlap, merge them and special cases to ask about.",
           "type": "guide"
         },
         {
-          "title": "VisuAlgo: Interactive Data Structure & Algorithm Visualizations",
-          "url": "https://visualgo.net/en",
-          "source": "VisuAlgo",
-          "summary": "Visual step-by-step trace tool for sorting, BSTs, heaps, shortest paths, and recursion trees.",
+          "title": "Search the Subarray with the Maximum/Minimum Sum",
+          "url": "https://cp-algorithms.com/others/maximum_average_segment.html",
+          "source": "CP-Algorithms",
+          "summary": "Two ways to find the best stretch in one pass, with a proof.",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m06-i02-homework-12-greedy-interval-sweep-set",
+      "moduleOrder": 6,
+      "itemOrder": 2,
+      "title": "Homework 12: Greedy & Interval Sweep Set",
+      "resources": [
+        {
+          "title": "Interval Cheatsheet",
+          "url": "https://www.techinterviewhandbook.org/algorithms/interval/",
+          "source": "Tech Interview Handbook",
+          "summary": "Test two intervals for overlap, merge them and special cases to ask about.",
+          "type": "guide"
+        },
+        {
+          "title": "Search the Subarray with the Maximum/Minimum Sum",
+          "url": "https://cp-algorithms.com/others/maximum_average_segment.html",
+          "source": "CP-Algorithms",
+          "summary": "Two ways to find the best stretch in one pass, with a proof.",
           "type": "guide"
         }
       ]
@@ -272,17 +580,83 @@
       "title": "Class 13: Bit Manipulation & Timed Interview Synthesis",
       "resources": [
         {
-          "title": "CP-Algorithms: Graph, Tree & Dynamic Programming Guides",
-          "url": "https://cp-algorithms.com/",
+          "title": "Bit Manipulation",
+          "url": "https://cp-algorithms.com/algebra/bit-manipulation.html",
           "source": "CP-Algorithms",
-          "summary": "Mathematically rigorous algorithm articles with proofs and clean C++/Python implementations.",
+          "summary": "Shifts, masks and tricks such as clearing the lowest set bit.",
           "type": "guide"
         },
         {
-          "title": "Learn C++ & Modern STL Foundations",
-          "url": "https://www.learncpp.com/",
-          "source": "LearnCpp",
-          "summary": "Structured C++ handbook covering RAII, references, classes, object lifetimes, and STL containers.",
+          "title": "Coding Interview Cheatsheet",
+          "url": "https://www.techinterviewhandbook.org/coding-interview-cheatsheet/",
+          "source": "Tech Interview Handbook",
+          "summary": "What to do and say before, during and after a coding interview.",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m06-i04-homework-13-bitwise-tricks-timed-mock-reflection",
+      "moduleOrder": 6,
+      "itemOrder": 4,
+      "title": "Homework 13: Bitwise Tricks & Timed Mock Reflection",
+      "resources": [
+        {
+          "title": "Bit Manipulation",
+          "url": "https://cp-algorithms.com/algebra/bit-manipulation.html",
+          "source": "CP-Algorithms",
+          "summary": "Shifts, masks and tricks such as clearing the lowest set bit.",
+          "type": "guide"
+        },
+        {
+          "title": "Coding Interview Cheatsheet",
+          "url": "https://www.techinterviewhandbook.org/coding-interview-cheatsheet/",
+          "source": "Tech Interview Handbook",
+          "summary": "What to do and say before, during and after a coding interview.",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m06-i05-project-03-50-problem-pattern-mastery-matrix",
+      "moduleOrder": 6,
+      "itemOrder": 5,
+      "title": "Project 03: 50-Problem Pattern Mastery Matrix",
+      "resources": [
+        {
+          "title": "Coding Interview Cheatsheet",
+          "url": "https://www.techinterviewhandbook.org/coding-interview-cheatsheet/",
+          "source": "Tech Interview Handbook",
+          "summary": "What to do and say before, during and after a coding interview.",
+          "type": "guide"
+        },
+        {
+          "title": "Interval Cheatsheet",
+          "url": "https://www.techinterviewhandbook.org/algorithms/interval/",
+          "source": "Tech Interview Handbook",
+          "summary": "Test two intervals for overlap, merge them and special cases to ask about.",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m06-i07-final-capstone-production-grade-interview-pattern-portfolio",
+      "moduleOrder": 6,
+      "itemOrder": 7,
+      "title": "Final Capstone: Production-Grade Interview Pattern Portfolio",
+      "resources": [
+        {
+          "title": "Coding Interview Cheatsheet",
+          "url": "https://www.techinterviewhandbook.org/coding-interview-cheatsheet/",
+          "source": "Tech Interview Handbook",
+          "summary": "What to do and say before, during and after a coding interview.",
+          "type": "guide"
+        },
+        {
+          "title": "Dynamic Programming Cheatsheet",
+          "url": "https://www.techinterviewhandbook.org/algorithms/dynamic-programming/",
+          "source": "Tech Interview Handbook",
+          "summary": "How to recognise the topic, with a short list of questions worth doing.",
           "type": "guide"
         }
       ]

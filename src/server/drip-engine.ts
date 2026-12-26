@@ -1,3 +1,5 @@
+import { classDay, REST_DAYS, REST_DAYS_SINCE } from "@/lib/class-rhythm";
+
 export const DAILY_UNLOCK_HOUR = 21;
 export const HOUR_MS = 60 * 60 * 1000;
 export type EarlyUnlockHours = 0 | 2 | 3;
@@ -84,17 +86,24 @@ function addCalendarDays({ year, month, day }: Pick<LocalDigits, "year" | "month
   return { year: next.getUTCFullYear(), month: next.getUTCMonth() + 1, day: next.getUTCDate() };
 }
 
+/** The classes that a running course had already opened, one each evening, when the rest days began. A newer course has none. */
+export function dailyClasses(startedAt: Date, timeZone: string) {
+  if (startedAt >= REST_DAYS_SINCE) return 0;
+  const zone = safeTimeZone(timeZone);
+  const [first, last] = [startedAt, REST_DAYS_SINCE].map((date) => Date.parse(dateKeyInZone(date, zone)));
+  return (last - first) / (24 * HOUR_MS) + 1;
+}
+
 /**
- * Day 1 Instant · Day 2+ 9:00 PM local drip.
- * `ordinal` is the 1-based position of the class in the learner's pacing sequence.
- * The first class unlocks at enrollment; every later class unlocks at 9:00 PM local
+ * The first class opens at enrollment, every later class at 9:00 PM local time
  * (6:00 / 7:00 PM when 20 Gems were spent on a 2 or 3 hour early unlock).
+ * `ordinal` is the 1-based position of the class in the learner's sequence. After every fifth class come two rest days.
  */
 export function computeUnlockAt(ordinal: number, startedAt: Date, timeZone: string, earlyHours: EarlyUnlockHours = 0) {
   if (ordinal <= 1) return new Date(startedAt);
   const zone = safeTimeZone(timeZone);
   const local = localDigits(startedAt, zone);
-  const target = addCalendarDays(local, ordinal - 1);
+  const target = addCalendarDays(local, classDay(ordinal, dailyClasses(startedAt, zone)));
   return zonedTimeToUtc(target.year, target.month, target.day, localUnlockHour(earlyHours), zone);
 }
 
@@ -103,14 +112,17 @@ export function dateKeyInZone(date: Date, timeZone: string) {
   return `${digits.year}-${String(digits.month).padStart(2, "0")}-${String(digits.day).padStart(2, "0")}`;
 }
 
-export function adjacentDayKey(date: Date, timeZone: string, shift: -1 | 1) {
+export function adjacentDayKey(date: Date, timeZone: string, shift: number) {
   const { year, month, day } = addCalendarDays(localDigits(date, safeTimeZone(timeZone)), shift);
   return `${year}-${String(month).padStart(2, "0")}-${String(day).padStart(2, "0")}`;
 }
 
-/** The class after `last` opens the next evening and stays on time for 24 hours, so a streak lasts until 9 PM two days later. */
+/** Two days without a class never end a streak, because every course has two rest days. */
+const STREAK_DAYS = REST_DAYS + 1;
+
+/** The class after `last` opens at most three evenings later and stays on time for at least 24 hours. Then the streak is over. */
 export function visibleStreak(streak: number, last: string | null, timeZone: string, now = new Date()) {
-  const oldest = adjacentDayKey(new Date(now.getTime() - DAILY_UNLOCK_HOUR * HOUR_MS), timeZone, -1);
+  const oldest = adjacentDayKey(new Date(now.getTime() - DAILY_UNLOCK_HOUR * HOUR_MS), timeZone, -STREAK_DAYS);
   return last !== null && last >= oldest ? streak : 0;
 }
 
@@ -119,107 +131,58 @@ export function advanceStreak(streak: number, last: string | null, scheduledAt: 
   const evening = scheduledAt < now ? scheduledAt : now;
   const day = dateKeyInZone(evening, timeZone);
   if (last !== null && last >= day) return null;
-  return { day, streak: last === adjacentDayKey(evening, timeZone, -1) ? streak + 1 : 1 };
+  return { day, streak: last !== null && last >= adjacentDayKey(evening, timeZone, -STREAK_DAYS) ? streak + 1 : 1 };
 }
 
-export interface SequentialHomeworkItem {
+export interface CourseStep {
   id: string;
-  moduleId: string;
   orderIndex: number;
   itemType: string;
   title: string;
   assignmentId?: string | null;
 }
 
-export interface HomeworkGateLock {
-  homeworkItemId: string;
-  homeworkTitle: string;
-  homeworkLabel: string;
+/** The required project that a learner has to hand in before the lessons behind it open. */
+export interface ProjectLock {
+  itemId: string;
+  title: string;
   assignmentId: string | null;
   message: string;
 }
 
-export interface SequentialHomeworkGate {
-  homeworkItemIds: Set<string>;
-  submittedHomeworkItemIds: Set<string>;
-  lockedItemIds: Set<string>;
-  lockedModuleIds: Set<string>;
-  lockByItemId: Map<string, HomeworkGateLock>;
-  lockByModuleId: Map<string, HomeworkGateLock>;
+/** Module projects and the capstone are required. Homework is optional. */
+export function isRequiredWork(itemType: string) {
+  return itemType === "project" || itemType === "capstone";
 }
 
-export function homeworkLabelFromTitle(title: string) {
-  const match = title.match(/Homework\s+\d+/i);
-  if (match) return match[0];
-  const fallback = title.replace(/\s*[:.\-–—].*$/, "").trim();
-  return fallback || title;
+/** "Project 01: Build a CLI" is "Project 01" in a short message. */
+export function shortTitle(title: string) {
+  return title.replace(/\s*[:–—]\s.*$/, "").trim() || title;
 }
 
-export function homeworkGateMessage(title: string) {
-  return `Approval required for ${homeworkLabelFromTitle(title)}`;
-}
-
-export function isSequentialHomeworkPair(
-  previous: { itemType: string } | undefined,
-  current: { itemType: string },
-) {
-  return (previous?.itemType === "class" || previous?.itemType === "conceptual_session") && current.itemType === "assignment";
-}
-
-export function computeSequentialHomeworkGate(
+/**
+ * Everything behind a required project stays closed until the project is handed in. Homework never closes anything.
+ * A learner who already worked on a later lesson (`workedOn`) passed the project before it was required, so it closes nothing.
+ */
+export function computeProjectLocks(
   modules: Array<{ id: string; orderIndex?: number }>,
-  itemsByModule: Map<string, SequentialHomeworkItem[]>,
-  submittedAssignmentIds: Set<string>,
-): SequentialHomeworkGate {
-  const result: SequentialHomeworkGate = {
-    homeworkItemIds: new Set<string>(),
-    submittedHomeworkItemIds: new Set<string>(),
-    lockedItemIds: new Set<string>(),
-    lockedModuleIds: new Set<string>(),
-    lockByItemId: new Map<string, HomeworkGateLock>(),
-    lockByModuleId: new Map<string, HomeworkGateLock>(),
-  };
-
-  const orderedModules = [...modules].sort((a, b) => (a.orderIndex ?? 0) - (b.orderIndex ?? 0));
-  let activeLock: HomeworkGateLock | null = null;
-
-  for (const mod of orderedModules) {
-    const moduleLock = activeLock;
-    if (moduleLock) {
-      result.lockedModuleIds.add(mod.id);
-      result.lockByModuleId.set(mod.id, moduleLock);
-    }
-
-    const items = [...(itemsByModule.get(mod.id) ?? [])].sort((a, b) => a.orderIndex - b.orderIndex);
-    for (let index = 0; index < items.length; index += 1) {
-      const item = items[index];
-      const previous = items[index - 1];
-
-      if (activeLock) {
-        result.lockedItemIds.add(item.id);
-        result.lockByItemId.set(item.id, activeLock);
-      }
-
-      if (isSequentialHomeworkPair(previous, item)) {
-        result.homeworkItemIds.add(item.id);
-        const submitted = (item.assignmentId !== undefined && item.assignmentId !== null
-          && submittedAssignmentIds.has(item.assignmentId))
-          || submittedAssignmentIds.has(item.id);
-        if (submitted) {
-          result.submittedHomeworkItemIds.add(item.id);
-        } else if (!activeLock) {
-          const lock: HomeworkGateLock = {
-            homeworkItemId: item.id,
-            homeworkTitle: item.title,
-            homeworkLabel: homeworkLabelFromTitle(item.title),
-            assignmentId: item.assignmentId ?? null,
-            message: homeworkGateMessage(item.title),
-          };
-          activeLock = lock;
-        }
+  itemsByModule: Map<string, CourseStep[]>,
+  handedInAssignmentIds: Set<string>,
+  workedOn: Set<string> = new Set(),
+) {
+  const locks = { items: new Map<string, ProjectLock>(), modules: new Map<string, ProjectLock>() };
+  const ordered = [...modules].sort((a, b) => (a.orderIndex ?? 0) - (b.orderIndex ?? 0))
+    .map((mod) => ({ id: mod.id, items: [...(itemsByModule.get(mod.id) ?? [])].sort((a, b) => a.orderIndex - b.orderIndex) }));
+  let ahead = ordered.flatMap((mod) => mod.items).findLastIndex((item) => workedOn.has(item.id));
+  let lock: ProjectLock | null = null;
+  for (const mod of ordered) {
+    if (lock) locks.modules.set(mod.id, lock);
+    for (const item of mod.items) {
+      if (lock) locks.items.set(item.id, lock);
+      else if (ahead-- <= 0 && isRequiredWork(item.itemType) && !(item.assignmentId && handedInAssignmentIds.has(item.assignmentId))) {
+        lock = { itemId: item.id, title: item.title, assignmentId: item.assignmentId ?? null, message: `Hand in ${shortTitle(item.title)} first` };
       }
     }
   }
-
-  return result;
+  return locks;
 }

@@ -21,7 +21,7 @@ export async function POST(request: Request) {
   const limited = await checkLimit(session.user.id, "leetcode");
   if (limited) return limited;
   const schedule = await getItemSchedule(session.user.id, lesson);
-  if (!schedule || schedule.itemType !== "class" || schedule.homeworkLock || schedule.unlockAt.getTime() > Date.now()) {
+  if (!schedule || schedule.itemType !== "class" || schedule.projectLock || schedule.unlockAt.getTime() > Date.now()) {
     return apiError(403, "CLASS_LOCKED", "Select an unlocked class.");
   }
   const [course] = await db.select({ plugins: courses.enabledPlugins }).from(courses).where(eq(courses.id, schedule.courseId));

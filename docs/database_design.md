@@ -146,7 +146,7 @@ Updated 26 December 2026. The source of truth is `src/db/schema/`. This page des
     * `id` (`text`, PK)
     * `enrollment_id` (`text`, FK -> `enrollments.id` ON DELETE CASCADE)
     * `module_id` (`text`, FK -> `modules.id` ON DELETE CASCADE)
-    * `unlocked_at` (`timestamp`, NOT NULL — Day 1 instant / Day 2+ 9:00 PM anchor)
+    * `unlocked_at` (`timestamp`, NOT NULL — first class at once, then 9:00 PM on five evenings, followed by two rest days)
     * `quiz_passed_at` (`timestamp`, NULLABLE)
     * *Unique Index:* `(enrollment_id, module_id)`
 

@@ -1,7 +1,7 @@
-import { and, eq, lt } from "drizzle-orm";
+import { and, eq } from "drizzle-orm";
 import { inngest } from "./client";
-import { classVideos, courses, db, moduleItems, modules, youtubeCache } from "@/db";
-import { refreshVideoStatus } from "@/server/video-status";
+import { classVideos, courses, db, moduleItems, modules } from "@/db";
+import { checkAllVideos } from "@/server/video-status";
 import { sourceClassVideos } from "@/server/youtube-sourcer";
 import { YouTubeError } from "@/server/youtube-api";
 
@@ -9,12 +9,9 @@ export const dailyDeadLinkAudit = inngest.createFunction(
   { id: "daily-dead-link-audit", name: "Daily Dead-Link Audit", retries: 1 },
   { cron: "0 3 * * *" },
   async ({ step }) => {
-    await step.run("expire-cache", () => db.delete(youtubeCache).where(lt(youtubeCache.expiresAt,new Date())).then(() => true));
     if (!process.env.YOUTUBE_API_KEY?.trim()) return { skipped:true };
-    // Broken videos are checked too, because some become public again.
-    const audit = await step.run("audit-unique-ids", async () => refreshVideoStatus(await db.select({
-      id:classVideos.id, videoId:classVideos.youtubeVideoId, status:classVideos.youtubeStatus,
-    }).from(classVideos)));
+    // Vercel Cron does this part too. Whoever comes first does it, the other one skips it.
+    const audit = await step.run("audit-unique-ids", () => checkAllVideos());
     // Retry previously deferred suggestions, always using the specific lesson's context.
     const jobs = await step.run("pending-backups",async () => {
       const rows = await db.select({id:classVideos.moduleItemId,backups:classVideos.fallbackSuggestions}).from(classVideos)

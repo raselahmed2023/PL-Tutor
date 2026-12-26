@@ -1,15 +1,11 @@
 import { interleaveCurriculumItems } from "@/lib/curriculum";
-import { courseBranchTracks, isBranchTrack, trackLabel, type BranchTrack } from "@/lib/tracks";
-import type { PublicRoadmap, RoadmapMission, RoadmapStage } from "./types";
-
-export type RoadmapItem = Omit<RoadmapStage["items"][number], "assignment_prompt" | "assignment_type"> & {
-  assignment_prompt?: string | null;
-  assignment_type?: string | null;
-};
+import { courseBranchTracks, isBranchTrack, type BranchTrack } from "@/lib/tracks";
+import type { PublicRoadmap, RoadmapItem, RoadmapMission, RoadmapStage } from "./types";
 
 const STOP_TAIL_WORDS = new Set([
   "a", "an", "and", "the", "to", "of", "in", "on", "for", "from", "with", "without", "about",
   "or", "via", "using", "into", "describing", "covering", "including", "plus", "then",
+  "at", "as", "by", "is", "are", "your", "its", "showing", "/", "+", "&",
 ]);
 
 function capitalizeFirst(value: string) {
@@ -19,11 +15,11 @@ function capitalizeFirst(value: string) {
 
 /** Condense a verbose curriculum title into a crisp 2-5 word gist for the roadmap canvas. */
 export function condenseGist(rawTitle: string, maxWords = 4): string {
-  const withoutParens = rawTitle.replace(/\([^)]*\)/g, " ").replace(/\s+/g, " ").trim();
+  const withoutParens = rawTitle.replace(/\([^)]*\)/g, " ").replace(/\bvs\./gi, "vs").replace(/\s+/g, " ").trim();
   const afterColon = withoutParens.includes(":")
     ? withoutParens.slice(withoutParens.indexOf(":") + 1).trim()
     : withoutParens;
-  const primaryClause = afterColon.split(/\s*[—–]\s*|[.;]/)[0]?.trim() || afterColon;
+  const primaryClause = afterColon.split(/\s*[—–]\s*|[.;](?=\s|$)/)[0]?.trim() || afterColon;
   const stripped = primaryClause
     .replace(
       /^(?:complete\s+(?:today'?s\s+)?|submit\s+(?:a|an|your|the)\s+|record\s+(?:a|an|your|the)?\s*(?:\d+[-–]?(?:second|minute|sec|min)\s+)?|write\s+(?:a|an|your|the)\s+|create\s+(?:a|an|your|the)\s+|build\s+(?:a|an|your|the)\s+|design\s+(?:a|an|your|the)\s+|prepare\s+(?:a|an|your|the)\s+|draft\s+(?:a|an|your|the)\s+|implement\s+(?:a|an|your|the)\s+|deliver\s+(?:a|an|your|the)\s+|practice\s+(?:a|an|your|the)?\s*)/i,
@@ -33,8 +29,10 @@ export function condenseGist(rawTitle: string, maxWords = 4): string {
     .trim();
 
   const words = (stripped || primaryClause).split(/\s+/).filter(Boolean);
-  const sliced = words.slice(0, Math.max(2, maxWords));
-  while (sliced.length > 2 && STOP_TAIL_WORDS.has(sliced[sliced.length - 1].toLowerCase().replace(/[,:]+$/, ""))) {
+  // "Workflows vs AI" needs its last word.
+  const limit = Math.max(2, maxWords);
+  const sliced = words.slice(0, words.slice(0, limit).includes("vs") ? limit + 1 : limit);
+  while (sliced.length > 1 && STOP_TAIL_WORDS.has(sliced[sliced.length - 1].toLowerCase().replace(/[,:]+$/, ""))) {
     sliced.pop();
   }
   const clean = sliced.join(" ").replace(/[,:&\-–—]+$/g, "").trim();
@@ -64,11 +62,12 @@ export function formatModuleGist(title: string, orderIndex: number): { badge: st
 
 export function formatItemGist(item: Pick<RoadmapItem, "title" | "item_type">): string {
   const raw = item.title.trim();
-  const dayMatch = raw.match(/^Day\s+(\d+)\s*:\s*(.+)$/i);
-  if (dayMatch) return `D${dayMatch[1].padStart(2, "0")} · ${condenseGist(dayMatch[2], 3)}`;
-
   const classMatch = raw.match(/^Class\s+(\d+)\s*:\s*(.+)$/i);
   if (classMatch) return `C${classMatch[1].padStart(2, "0")} · ${condenseGist(classMatch[2], 3)}`;
+
+  const practiceMatch = raw.match(/^Practice(?:\s+(\d+))?\s*:\s*(.+)$/i);
+  // These titles are short sentences. Cut to a few words they mean nothing.
+  if (practiceMatch) return `Practice${practiceMatch[1] ? ` ${practiceMatch[1].padStart(2, "0")}` : ""} · ${practiceMatch[2]}`;
 
   const hwMatch = raw.match(/^Homework\s+(\d+)\s*:\s*(.+)$/i);
   if (hwMatch) return `HW ${hwMatch[1].padStart(2, "0")} · ${condenseGist(hwMatch[2], 3)}`;
@@ -105,27 +104,6 @@ export interface PartitionedRoadmap {
   trackGroups: Record<string, StageGroup[]>;
   finaleGroups: StageGroup[];
   bonusGroups: StageGroup[];
-}
-
-export interface ActivityMeta {
-  shortLabel: string;
-  label: string;
-  chipNote?: string;
-}
-
-const ACTIVITY_META: Record<string, ActivityMeta> = {
-  class: { shortLabel: "Class", label: "Class" },
-  conceptual_session: { shortLabel: "Conceptual", label: "Conceptual session", chipNote: "Deep dive" },
-  assignment: { shortLabel: "Homework", label: "Assignment", chipNote: "Interleaved gate" },
-  quiz: { shortLabel: "Quiz Gate", label: "Quiz", chipNote: "90% · 20m" },
-  project: { shortLabel: "Milestone", label: "Project", chipNote: "Project" },
-  capstone: { shortLabel: "Capstone", label: "Capstone", chipNote: "Final Capstone" },
-  mock_interview: { shortLabel: "Mock", label: "Mock interview", chipNote: "Prof. Tou" },
-  instruction: { shortLabel: "Guide", label: "Instructions" },
-};
-
-export function activityMeta(itemType: string): ActivityMeta {
-  return ACTIVITY_META[itemType] ?? { shortLabel: "Lesson", label: "Lesson" };
 }
 
 export function trackOfGroup(group: StageGroup): string {
@@ -194,115 +172,4 @@ export function partitionRoadmapGroups(roadmap: PublicRoadmap): PartitionedRoadm
     finaleGroups,
     bonusGroups,
   };
-}
-
-export interface NodeGateInfo {
-  prerequisites: string[];
-  gateRules: string[];
-}
-
-export function deriveNodeGateInfo(
-  stage: RoadmapStage,
-  item: RoadmapItem | null,
-  allStages: RoadmapStage[],
-  missions: RoadmapMission[],
-): NodeGateInfo {
-  const missionById = new Map((Array.isArray(missions) ? missions : []).map((mission) => [mission.id, mission]));
-  const mission = stage.mission_id ? missionById.get(stage.mission_id) : undefined;
-  const trackKey = mission?.is_bonus_reward ? "bonus" : (mission?.track_key ?? "shared");
-  const items = orderedStageItems(stage);
-
-  const orderedStages = [...(Array.isArray(allStages) ? allStages : [])]
-    .sort((a, b) => a.order_index - b.order_index);
-  const sameLaneStages = orderedStages.filter((candidate) => {
-    const candidateMission = candidate.mission_id ? missionById.get(candidate.mission_id) : undefined;
-    const candidateTrack = candidateMission?.is_bonus_reward
-      ? "bonus"
-      : (candidateMission?.track_key ?? "shared");
-    return candidateTrack === trackKey || candidateTrack === "shared";
-  });
-  const stagePosition = sameLaneStages.findIndex((candidate) => candidate.id === stage.id);
-  const previousStage = stagePosition > 0 ? sameLaneStages[stagePosition - 1] : undefined;
-  const previousStageQuiz = previousStage
-    ? orderedStageItems(previousStage).find((entry) => entry.item_type === "quiz")
-    : undefined;
-
-  const prerequisites: string[] = [];
-  const gateRules: string[] = [];
-
-  if (isBranchTrack(trackKey)) {
-    prerequisites.push(`Select ${trackLabel(trackKey)} track after Shared Foundation`);
-  }
-
-  if (trackKey === "bonus") {
-    prerequisites.push("Bonus elective unlocked inside your enrolled course (does not count toward the 3-course cap)");
-  } else if (previousStage) {
-    prerequisites.push(
-      previousStageQuiz
-        ? `Pass "${previousStage.title}" quiz gate (>= 90%)`
-        : `Complete Module ${previousStage.order_index}: ${previousStage.title}`,
-    );
-  } else {
-    prerequisites.push("Open from Day 1 upon enrollment (no prior module prerequisites)");
-  }
-
-  if (item) {
-    const itemIndex = items.findIndex((entry) => entry.id === item.id);
-    const prevItem = itemIndex > 0 ? items[itemIndex - 1] : undefined;
-    const nextItem = itemIndex >= 0 && itemIndex + 1 < items.length ? items[itemIndex + 1] : undefined;
-
-    if (prevItem) {
-      prerequisites.push(`Preceding step: ${prevItem.title}`);
-    }
-
-    switch (item.item_type) {
-      case "class":
-      case "conceptual_session": {
-        gateRules.push("Unlocks at 9:00 PM local cohort time (or early via Gems)");
-        if (nextItem?.item_type === "assignment") {
-          gateRules.push(`Interleaved homework gate: complete "${nextItem.title}" directly after this session before advancing`);
-        }
-        const moduleQuiz = items.find((entry) => entry.item_type === "quiz");
-        if (moduleQuiz) {
-          gateRules.push(`Module checkpoint: pass "${moduleQuiz.title}" (>= 90%, 20 min) after finishing lessons`);
-        }
-        break;
-      }
-      case "assignment":
-        gateRules.push("Mandatory interleaved homework: submit right after the preceding class to unlock the next step");
-        gateRules.push("Verified against rubric criteria inside the inline workspace");
-        break;
-      case "quiz":
-        gateRules.push("Anti-cheat module checkpoint: >= 20 MCQs, 20-minute countdown, 90% pass threshold");
-        gateRules.push("10-minute cooldown applies after an unsuccessful attempt; passing unlocks the next module");
-        break;
-      case "project":
-        gateRules.push("Milestone project deliverable with 100-point rubric verification");
-        gateRules.push("Evaluated toward the Admin-verified Hands-On Experience Badge");
-        break;
-      case "capstone":
-        gateRules.push("Required Final Capstone submission with live artifact/proof verification");
-        gateRules.push("Must be approved alongside module quizzes for Certificate & OpenBadge issuance");
-        break;
-      case "mock_interview":
-        gateRules.push("Interactive 1-on-1 mock defense / interview assessment with Professor Tou");
-        break;
-      default:
-        gateRules.push("Review module guidance before starting the first lesson");
-        break;
-    }
-  } else {
-    const hwCount = items.filter((entry) => entry.item_type === "assignment").length;
-    const quizItem = items.find((entry) => entry.item_type === "quiz");
-    if (hwCount > 0) {
-      gateRules.push(`${hwCount} interleaved ${hwCount === 1 ? "homework" : "homeworks"} gated directly after lessons`);
-    }
-    if (quizItem) {
-      gateRules.push(`Module exit gate: ${quizItem.title} (>= 90% score in 20 minutes)`);
-    } else {
-      gateRules.push("Unlocks sequentially via the 9:00 PM daily cohort schedule");
-    }
-  }
-
-  return { prerequisites, gateRules };
 }

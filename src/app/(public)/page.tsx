@@ -8,9 +8,9 @@ export const metadata = { alternates: { canonical: "/" } };
 
 const rhythm = [
   { icon: "book", title: "Pick ≤ 3 Courses", text: "Explore open roadmaps first, then commit to up to three active enrollments for deep focus." },
-  { icon: "clock", title: "9:00 PM Daily Class & Readings", text: "Start Day 1 immediately. New classes and 1–2 curated reading guides unlock nightly at 9:00 PM." },
-  { icon: "pencil", title: "Homework & 90% Quiz Gate", text: "Complete interleaved practice and clear each timed 20-MCQ module quiz at 90%." },
-  { icon: "award", title: "Verified Certificate", text: "Finish milestone projects and your capstone to earn a QR-verifiable Tracking Number." },
+  { icon: "clock", title: "5 Classes, 2 Rest Days", text: "Your first class opens at once, the next ones at 9:00 PM. After five classes come two free days to practice and recharge." },
+  { icon: "pencil", title: "Homework & 90% Quiz Gate", text: "Homework is optional, but it helps you most. Each module ends with a timed 20-question quiz that you pass at 90%." },
+  { icon: "award", title: "Verified Certificate", text: "Finish the required projects and your capstone to earn a QR-verifiable Tracking Number." },
 ] as const;
 
 const faqs = [
@@ -19,16 +19,16 @@ const faqs = [
     a: "Real mastery comes from steady evening practice, not endless course hoarding. Completing an active course opens a new slot automatically so you finish what you start.",
   },
   {
-    q: "How does the 9:00 PM daily drip schedule work?",
-    a: "Your first class opens the moment you enroll. Each next class unlocks at 9:00 PM in your synced timezone, and on-time daily study streaks earn Bonus Gems.",
+    q: "When do new classes open, and when can I rest?",
+    a: "Your first class opens the moment you enroll. The next ones open at 9:00 PM in your timezone, five evenings in a row. Then come two rest days without a new class, so you can practice, do your homework and recharge. Rest days never break your streak.",
   },
   {
     q: "How do assessments and Verified Certificates work?",
-    a: "Classes pair curated videos and further reading with interleaved homework and 90%-gated timed quizzes. Graduating issues a verifiable certificate with a public Tracking Number on /verify.",
+    a: "Each module ends with a timed quiz that you pass at 90%. The projects and the final capstone are reviewed by an instructor. Finish all of them to get a verifiable certificate with a public Tracking Number on /verify.",
   },
   {
-    q: "How can I contribute a course or suggest a better video?",
-    a: "PL Academy is open-source (MIT code + CC BY-SA 4.0 curriculum). Every course lives in JSON under content/courses/ so anyone can suggest a clearer tutorial video or new track on GitHub.",
+    q: "Do I have to do the homework?",
+    a: "No. Homework is optional and never locks a class, but we strongly recommend it, because practice is what makes a lesson stay. The module projects and the capstone are required. If an instructor approves all your homework, you also earn the Hands-On Experience Badge.",
   },
 ] as const;
 
@@ -53,7 +53,7 @@ export default async function HomePage() {
           <span className={styles.statsDot} aria-hidden="true">·</span>
           <span><strong>660+</strong> Guided Classes</span>
           <span className={styles.statsDot} aria-hidden="true">·</span>
-          <span><strong>Free</strong> &amp; Open-Source</span>
+          <span><strong>Free</strong> to Study</span>
           <span className={styles.statsDot} aria-hidden="true">·</span>
           <span><strong>Verifiable</strong> Certificates</span>
         </div>
@@ -75,18 +75,18 @@ export default async function HomePage() {
           <div className={styles.helpGrid}>
             <article className={styles.helpCard}>
               <StudyIcon name="clock" />
-              <h3>Structured 9:00 PM Pacing</h3>
-              <p>Day 1 starts instantly, then one focused class unlocks nightly at 9:00 PM in your local timezone so progress stays calm and consistent.</p>
+              <h3>Steady Pace with Rest Days</h3>
+              <p>One focused class opens at 9:00 PM in your timezone, five evenings in a row. Then you have two free days, so you stay on track without burning out.</p>
             </article>
             <article className={styles.helpCard}>
               <StudyIcon name="pencil" />
-              <h3>Hands-On Assignments</h3>
-              <p>Practice with graded assignments and clear rubrics. Earn the Hands-On Experience Badge when your instructor approves all optional assignments.</p>
+              <h3>Hands-On Homework</h3>
+              <p>Every class has a task to practice, with clear steps, helpful links and a rubric. It is optional. Do all of it well and you earn the Hands-On Experience Badge.</p>
             </article>
             <article className={styles.helpCard}>
               <StudyIcon name="layers" />
               <h3>Real-World Projects</h3>
-              <p>Build portfolio-ready module projects and a final capstone that demonstrate practical ability, not just memorized theory.</p>
+              <p>Build the required module projects and a final capstone for your portfolio. They show what you can do, not just what you remember.</p>
             </article>
             <article className={styles.helpCard}>
               <StudyIcon name="book" />
@@ -116,22 +116,6 @@ export default async function HomePage() {
             <Link href="/news"><StudyIcon name="globe" /><h3>Daily News <span>↗</span></h3><p>Read the briefing across business, art, tech, and science.</p></Link>
             <Link href="/blog?tab=admin"><StudyIcon name="book" /><h3>Admin Blog <span>↗</span></h3><p>Articles and updates from the academy.</p></Link>
             <Link href="/blog?tab=student"><StudyIcon name="quill" /><h3>Student Blog <span>↗</span></h3><p>Projects, reflections, and field notes from fellow learners.</p></Link>
-          </div>
-        </section>
-        <section className={styles.section} aria-labelledby="community-banner-title">
-          <div className={styles.communityBanner}>
-            <div className={styles.communityText}>
-              <strong id="community-banner-title">MIT + CC BY-SA 4.0 · Open-Source Curriculum</strong>
-              <p>Every roadmap, reading guide, and quiz bank lives cleanly in open GitHub pull requests.</p>
-            </div>
-            <a
-              href="https://github.com/raselahmed2023/PL-Tutor"
-              target="_blank"
-              rel="noreferrer"
-              className={styles.communityLink}
-            >
-              Contribute a Course or Suggest a Better Video on GitHub →
-            </a>
           </div>
         </section>
         <section className={styles.section} aria-labelledby="faq-title">

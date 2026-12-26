@@ -8,61 +8,127 @@
       "title": "Class 01: Financial Modelling & Excel for Finance",
       "resources": [
         {
-          "title": "Storytelling with Data: Effective Charts & Executive Reports",
-          "url": "https://www.storytellingwithdata.com/blog",
-          "source": "Storytelling with Data",
-          "summary": "Practical editorial essays on removing visual clutter, choosing right chart encodings, and framing KPIs.",
+          "title": "Intro to Financial Modelling, Part 2: Laying Out a Model",
+          "url": "https://www.icaew.com/technical/technology/excel-community/excel-community-articles/2020/intro-to-financial-modelling-part-2",
+          "source": "ICAEW",
+          "summary": "How to separate inputs, calculations and outputs and give a model one timeline.",
           "type": "blog"
         },
         {
-          "title": "Discounted Cash Flow (DCF) Valuation Formula & Walkthrough",
-          "url": "https://www.investopedia.com/terms/d/dcf.asp",
-          "source": "Investopedia",
-          "summary": "Step-by-step guide to projecting unlevered free cash flow, discount factors, and terminal valuation.",
+          "title": "8.5 Equal Payments with a Financial Calculator and Excel",
+          "url": "https://openstax.org/books/principles-finance/pages/8-5-equal-payments-with-a-financial-calculator-and-excel",
+          "source": "OpenStax Principles of Finance",
+          "summary": "Worked loan and savings problems with the PV, FV and PMT functions of Excel.",
           "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m01-i01-practice-build-a-loan-calculator-that-others-can-check",
+      "moduleOrder": 1,
+      "itemOrder": 2,
+      "title": "Practice 01: Build a loan calculator that others can check",
+      "resources": [
+        {
+          "title": "8.5 Equal Payments with a Financial Calculator and Excel",
+          "url": "https://openstax.org/books/principles-finance/pages/8-5-equal-payments-with-a-financial-calculator-and-excel",
+          "source": "OpenStax Principles of Finance",
+          "summary": "Worked loan and savings problems with the PV, FV and PMT functions of Excel.",
+          "type": "guide"
+        },
+        {
+          "title": "Intro to Financial Modelling, Part 2: Laying Out a Model",
+          "url": "https://www.icaew.com/technical/technology/excel-community/excel-community-articles/2020/intro-to-financial-modelling-part-2",
+          "source": "ICAEW",
+          "summary": "How to separate inputs, calculations and outputs and give a model one timeline.",
+          "type": "blog"
         }
       ]
     },
     {
       "itemKey": "m01-i02-class-02-dse-financial-statement-mapping-accounting-foundations",
       "moduleOrder": 1,
-      "itemOrder": 2,
+      "itemOrder": 3,
       "title": "Class 02: DSE Financial Statement Mapping & Accounting Foundations",
       "resources": [
         {
-          "title": "Financial Statements: Income Statement, Balance Sheet & Cash Flow",
-          "url": "https://www.investopedia.com/terms/f/financial-statements.asp",
-          "source": "Investopedia",
-          "summary": "Clear structural breakdown of the three core financial statements and how operating items reconcile.",
-          "type": "guide"
+          "title": "Use of IFRS Standards: Bangladesh",
+          "url": "https://www.ifrs.org/use-around-the-world/use-of-ifrs-standards-by-jurisdiction/view-jurisdiction/bangladesh/",
+          "source": "IFRS Foundation",
+          "summary": "Which accounting rules listed companies, banks and insurers in Bangladesh must follow.",
+          "type": "docs"
         },
         {
-          "title": "Storytelling with Data: Effective Charts & Executive Reports",
-          "url": "https://www.storytellingwithdata.com/blog",
-          "source": "Storytelling with Data",
-          "summary": "Practical editorial essays on removing visual clutter, choosing right chart encodings, and framing KPIs.",
-          "type": "blog"
+          "title": "Beginners' Guide to Financial Statement",
+          "url": "https://www.sec.gov/about/reports-publications/investorpubsbegfinstmtguide",
+          "source": "U.S. SEC",
+          "summary": "How to read a balance sheet, income statement and cash flow statement, and how they connect.",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m01-i02-practice-prove-that-four-statements-belong-together",
+      "moduleOrder": 1,
+      "itemOrder": 4,
+      "title": "Practice 02: Prove that four statements belong together",
+      "resources": [
+        {
+          "title": "Annual Report",
+          "url": "https://www.grameenphone.com/about/investor-relations/ir-annual-report",
+          "source": "Grameenphone",
+          "summary": "Published annual reports of a company listed on the Dhaka Stock Exchange.",
+          "type": "docs"
+        },
+        {
+          "title": "Beginners' Guide to Financial Statement",
+          "url": "https://www.sec.gov/about/reports-publications/investorpubsbegfinstmtguide",
+          "source": "U.S. SEC",
+          "summary": "How to read a balance sheet, income statement and cash flow statement, and how they connect.",
+          "type": "guide"
         }
       ]
     },
     {
       "itemKey": "m01-i03-class-03-building-an-integrated-3-statement-model",
       "moduleOrder": 1,
-      "itemOrder": 3,
+      "itemOrder": 5,
       "title": "Class 03: Building an Integrated 3-Statement Model",
       "resources": [
         {
-          "title": "Financial Statements: Income Statement, Balance Sheet & Cash Flow",
-          "url": "https://www.investopedia.com/terms/f/financial-statements.asp",
-          "source": "Investopedia",
-          "summary": "Clear structural breakdown of the three core financial statements and how operating items reconcile.",
+          "title": "18.4 Generating the Complete Forecast",
+          "url": "https://openstax.org/books/principles-finance/pages/18-4-generating-the-complete-forecast",
+          "source": "OpenStax Principles of Finance",
+          "summary": "A shop's income statement and balance sheet are forecast month by month and linked.",
           "type": "guide"
         },
         {
-          "title": "CFI Financial Modeling & FP&A Best Practices",
-          "url": "https://corporatefinanceinstitute.com/resources/financial-modeling/",
-          "source": "Corporate Finance Institute",
-          "summary": "Practical corporate finance articles on driver-based forecasting, three-statement linking, and model auditing.",
+          "title": "Intro to Financial Modelling, Part 17: Loan Calculations",
+          "url": "https://www.icaew.com/technical/technology/excel-community/excel-community-articles/2021/intro-to-financial-modelling-part-17",
+          "source": "ICAEW",
+          "summary": "Opening to closing balance rows, timing flags, checks and why loans become circular.",
+          "type": "blog"
+        }
+      ]
+    },
+    {
+      "itemKey": "m01-i03-practice-forecast-a-workshop-that-earns-money-but-loses-cash",
+      "moduleOrder": 1,
+      "itemOrder": 6,
+      "title": "Practice 03: Forecast a workshop that earns money but loses cash",
+      "resources": [
+        {
+          "title": "18.4 Generating the Complete Forecast",
+          "url": "https://openstax.org/books/principles-finance/pages/18-4-generating-the-complete-forecast",
+          "source": "OpenStax Principles of Finance",
+          "summary": "A shop's income statement and balance sheet are forecast month by month and linked.",
+          "type": "guide"
+        },
+        {
+          "title": "Intro to Financial Modelling, Part 17: Loan Calculations",
+          "url": "https://www.icaew.com/technical/technology/excel-community/excel-community-articles/2021/intro-to-financial-modelling-part-17",
+          "source": "ICAEW",
+          "summary": "Opening to closing balance rows, timing flags, checks and why loans become circular.",
           "type": "blog"
         }
       ]
@@ -70,22 +136,88 @@
     {
       "itemKey": "m01-i04-class-04-scenario-analysis-sensitivity-model-integrity-audits",
       "moduleOrder": 1,
-      "itemOrder": 4,
+      "itemOrder": 7,
       "title": "Class 04: Scenario Analysis, Sensitivity & Model Integrity Audits",
       "resources": [
         {
-          "title": "Aswath Damodaran Valuation Resources & Corporate Finance Notes",
-          "url": "https://pages.stern.nyu.edu/~adamodar/",
-          "source": "NYU Stern (Damodaran)",
-          "summary": "University valuation reference covering WACC, country risk, industry multiples, and cash flow modeling.",
+          "title": "Intro to Financial Modelling, Part 18: Sensitivities and Scenarios",
+          "url": "https://www.icaew.com/technical/technology/excel-community/excel-community-articles/2021/intro-to-financial-modelling-part-18",
+          "source": "ICAEW",
+          "summary": "The difference between changing one input and changing a whole situation.",
+          "type": "blog"
+        },
+        {
+          "title": "Intro to Financial Modelling, Part 14: Error Reduction",
+          "url": "https://www.icaew.com/technical/technology/excel-community/excel-community-articles/2021/intro-to-financial-modelling-part-14",
+          "source": "ICAEW",
+          "summary": "A review process for models and seven kinds of error to look for.",
+          "type": "blog"
+        }
+      ]
+    },
+    {
+      "itemKey": "m01-i04-practice-test-how-much-bad-news-a-bakery-can-take",
+      "moduleOrder": 1,
+      "itemOrder": 8,
+      "title": "Practice 04: Test how much bad news a bakery can take",
+      "resources": [
+        {
+          "title": "Calculate Multiple Results by Using a Data Table",
+          "url": "https://support.microsoft.com/en-us/excel/calculate-multiple-results-by-using-a-data-table",
+          "source": "Microsoft Support",
+          "summary": "How to build one- and two-variable data tables from an existing formula.",
+          "type": "docs"
+        },
+        {
+          "title": "Intro to Financial Modelling, Part 14: Error Reduction",
+          "url": "https://www.icaew.com/technical/technology/excel-community/excel-community-articles/2021/intro-to-financial-modelling-part-14",
+          "source": "ICAEW",
+          "summary": "A review process for models and seven kinds of error to look for.",
+          "type": "blog"
+        }
+      ]
+    },
+    {
+      "itemKey": "m01-i05-dse-statement-mapper",
+      "moduleOrder": 1,
+      "itemOrder": 9,
+      "title": "DSE Statement Mapper",
+      "resources": [
+        {
+          "title": "Annual Report",
+          "url": "https://www.grameenphone.com/about/investor-relations/ir-annual-report",
+          "source": "Grameenphone",
+          "summary": "Published annual reports of a company listed on the Dhaka Stock Exchange.",
+          "type": "docs"
+        },
+        {
+          "title": "Use of IFRS Standards: Bangladesh",
+          "url": "https://www.ifrs.org/use-around-the-world/use-of-ifrs-standards-by-jurisdiction/view-jurisdiction/bangladesh/",
+          "source": "IFRS Foundation",
+          "summary": "Which accounting rules listed companies, banks and insurers in Bangladesh must follow.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m01-i07-integrated-3-statement-model",
+      "moduleOrder": 1,
+      "itemOrder": 11,
+      "title": "Integrated 3-Statement Model",
+      "resources": [
+        {
+          "title": "18.4 Generating the Complete Forecast",
+          "url": "https://openstax.org/books/principles-finance/pages/18-4-generating-the-complete-forecast",
+          "source": "OpenStax Principles of Finance",
+          "summary": "A shop's income statement and balance sheet are forecast month by month and linked.",
           "type": "guide"
         },
         {
-          "title": "CFI Financial Modeling & FP&A Best Practices",
-          "url": "https://corporatefinanceinstitute.com/resources/financial-modeling/",
-          "source": "Corporate Finance Institute",
-          "summary": "Practical corporate finance articles on driver-based forecasting, three-statement linking, and model auditing.",
-          "type": "blog"
+          "title": "How to Review a Spreadsheet",
+          "url": "https://www.icaew.com/technical/technology/excel-community/how-to-review-a-spreadsheet",
+          "source": "ICAEW",
+          "summary": "Five review stages and the kinds of error each one is meant to find.",
+          "type": "guide"
         }
       ]
     },
@@ -96,61 +228,127 @@
       "title": "Class 05: DCF Foundations & Free Cash Flow Forecasting",
       "resources": [
         {
-          "title": "Discounted Cash Flow (DCF) Valuation Formula & Walkthrough",
-          "url": "https://www.investopedia.com/terms/d/dcf.asp",
-          "source": "Investopedia",
-          "summary": "Step-by-step guide to projecting unlevered free cash flow, discount factors, and terminal valuation.",
+          "title": "Discounted Cashflow Models: How to Choose the Right One",
+          "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/lectures/basics.html",
+          "source": "Aswath Damodaran, NYU Stern",
+          "summary": "Which cash flow to discount, with which rate and which growth pattern.",
           "type": "guide"
         },
         {
-          "title": "CFI Financial Modeling & FP&A Best Practices",
-          "url": "https://corporatefinanceinstitute.com/resources/financial-modeling/",
-          "source": "Corporate Finance Institute",
-          "summary": "Practical corporate finance articles on driver-based forecasting, three-statement linking, and model auditing.",
-          "type": "blog"
+          "title": "Estimating Terminal Value",
+          "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/valquestions/termvalapproaches.htm",
+          "source": "Aswath Damodaran, NYU Stern",
+          "summary": "Liquidation, multiple and stable growth: three ways to value the years after the forecast.",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m02-i01-practice-value-a-company-from-five-years-of-cash-flow",
+      "moduleOrder": 2,
+      "itemOrder": 2,
+      "title": "Practice 05: Value a company from five years of cash flow",
+      "resources": [
+        {
+          "title": "Discounted Cashflow Models: How to Choose the Right One",
+          "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/lectures/basics.html",
+          "source": "Aswath Damodaran, NYU Stern",
+          "summary": "Which cash flow to discount, with which rate and which growth pattern.",
+          "type": "guide"
+        },
+        {
+          "title": "Estimating Terminal Value",
+          "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/valquestions/termvalapproaches.htm",
+          "source": "Aswath Damodaran, NYU Stern",
+          "summary": "Liquidation, multiple and stable growth: three ways to value the years after the forecast.",
+          "type": "guide"
         }
       ]
     },
     {
       "itemKey": "m02-i02-class-06-bangladesh-bd-wacc-cost-of-capital-modelling",
       "moduleOrder": 2,
-      "itemOrder": 2,
+      "itemOrder": 3,
       "title": "Class 06: Bangladesh (BD) WACC & Cost of Capital Modelling",
       "resources": [
         {
-          "title": "Aswath Damodaran Valuation Resources & Corporate Finance Notes",
-          "url": "https://pages.stern.nyu.edu/~adamodar/",
-          "source": "NYU Stern (Damodaran)",
-          "summary": "University valuation reference covering WACC, country risk, industry multiples, and cash flow modeling.",
-          "type": "guide"
+          "title": "Country Default Spreads and Risk Premiums",
+          "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/ctryprem.html",
+          "source": "Aswath Damodaran, NYU Stern",
+          "summary": "A table with rating, default spread and equity risk premium by country, Bangladesh included.",
+          "type": "docs"
         },
         {
-          "title": "Discounted Cash Flow (DCF) Valuation Formula & Walkthrough",
-          "url": "https://www.investopedia.com/terms/d/dcf.asp",
-          "source": "Investopedia",
-          "summary": "Step-by-step guide to projecting unlevered free cash flow, discount factors, and terminal valuation.",
+          "title": "17.3 Calculating the Weighted Average Cost of Capital",
+          "url": "https://openstax.org/books/principles-finance/pages/17-3-calculating-the-weighted-average-cost-of-capital",
+          "source": "OpenStax Principles of Finance",
+          "summary": "Weights, cost of debt after tax and cost of equity brought together in worked examples.",
           "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m02-i02-practice-build-a-discount-rate-for-a-textile-company-in-taka",
+      "moduleOrder": 2,
+      "itemOrder": 4,
+      "title": "Practice 06: Build a discount rate for a textile company in taka",
+      "resources": [
+        {
+          "title": "Country Default Spreads and Risk Premiums",
+          "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/ctryprem.html",
+          "source": "Aswath Damodaran, NYU Stern",
+          "summary": "A table with rating, default spread and equity risk premium by country, Bangladesh included.",
+          "type": "docs"
+        },
+        {
+          "title": "Bangladesh: Taxes on Corporate Income",
+          "url": "https://taxsummaries.pwc.com/bangladesh/corporate/taxes-on-corporate-income",
+          "source": "PwC Worldwide Tax Summaries",
+          "summary": "Corporate tax rates in Bangladesh for publicly traded companies, banks, telecoms and others.",
+          "type": "docs"
         }
       ]
     },
     {
       "itemKey": "m02-i03-class-07-dse-comparable-companies-market-multiples",
       "moduleOrder": 2,
-      "itemOrder": 3,
+      "itemOrder": 5,
       "title": "Class 07: DSE Comparable Companies & Market Multiples",
       "resources": [
         {
-          "title": "Aswath Damodaran Valuation Resources & Corporate Finance Notes",
-          "url": "https://pages.stern.nyu.edu/~adamodar/",
-          "source": "NYU Stern (Damodaran)",
-          "summary": "University valuation reference covering WACC, country risk, industry multiples, and cash flow modeling.",
+          "title": "11.1 Multiple Approaches to Stock Valuation",
+          "url": "https://openstax.org/books/principles-finance/pages/11-1-multiple-approaches-to-stock-valuation",
+          "source": "OpenStax Principles of Finance",
+          "summary": "P/E, P/B and enterprise value multiples, with small calculations.",
           "type": "guide"
         },
         {
-          "title": "Financial Statements: Income Statement, Balance Sheet & Cash Flow",
-          "url": "https://www.investopedia.com/terms/f/financial-statements.asp",
-          "source": "Investopedia",
-          "summary": "Clear structural breakdown of the three core financial statements and how operating items reconcile.",
+          "title": "An Introduction to Valuation",
+          "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/background/valintro.htm",
+          "source": "Aswath Damodaran, NYU Stern",
+          "summary": "Compares discounted cash flow with relative valuation and shows how peers are chosen.",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m02-i03-practice-clean-four-peers-and-price-a-fifth-company",
+      "moduleOrder": 2,
+      "itemOrder": 6,
+      "title": "Practice 07: Clean four peers and price a fifth company",
+      "resources": [
+        {
+          "title": "11.1 Multiple Approaches to Stock Valuation",
+          "url": "https://openstax.org/books/principles-finance/pages/11-1-multiple-approaches-to-stock-valuation",
+          "source": "OpenStax Principles of Finance",
+          "summary": "P/E, P/B and enterprise value multiples, with small calculations.",
+          "type": "guide"
+        },
+        {
+          "title": "An Introduction to Valuation",
+          "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/background/valintro.htm",
+          "source": "Aswath Damodaran, NYU Stern",
+          "summary": "Compares discounted cash flow with relative valuation and shows how peers are chosen.",
           "type": "guide"
         }
       ]
@@ -158,21 +356,87 @@
     {
       "itemKey": "m02-i04-class-08-football-field-valuation-investment-memo-deck",
       "moduleOrder": 2,
-      "itemOrder": 4,
+      "itemOrder": 7,
       "title": "Class 08: Football Field Valuation & Investment Memo Deck",
       "resources": [
         {
-          "title": "Aswath Damodaran Valuation Resources & Corporate Finance Notes",
-          "url": "https://pages.stern.nyu.edu/~adamodar/",
-          "source": "NYU Stern (Damodaran)",
-          "summary": "University valuation reference covering WACC, country risk, industry multiples, and cash flow modeling.",
-          "type": "guide"
+          "title": "Football Field Analysis",
+          "url": "https://www.fe.training/free-resources/valuation/football-field-analysis/",
+          "source": "Financial Edge",
+          "summary": "Tips for value ranges that are neither too wide nor too narrow, with a full example.",
+          "type": "blog"
         },
         {
-          "title": "Discounted Cash Flow (DCF) Valuation Formula & Walkthrough",
-          "url": "https://www.investopedia.com/terms/d/dcf.asp",
-          "source": "Investopedia",
-          "summary": "Step-by-step guide to projecting unlevered free cash flow, discount factors, and terminal valuation.",
+          "title": "25 Questions on DCF Valuation",
+          "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/valquestions/valquestions.htm",
+          "source": "Aswath Damodaran, NYU Stern",
+          "summary": "Hard questions about cash flow, growth and discount rates, each with an answer.",
+          "type": "blog"
+        }
+      ]
+    },
+    {
+      "itemKey": "m02-i04-practice-draw-one-chart-and-recommend-a-price",
+      "moduleOrder": 2,
+      "itemOrder": 8,
+      "title": "Practice 08: Draw one chart and recommend a price",
+      "resources": [
+        {
+          "title": "Football Field Analysis",
+          "url": "https://www.fe.training/free-resources/valuation/football-field-analysis/",
+          "source": "Financial Edge",
+          "summary": "Tips for value ranges that are neither too wide nor too narrow, with a full example.",
+          "type": "blog"
+        },
+        {
+          "title": "25 Questions on DCF Valuation",
+          "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/valquestions/valquestions.htm",
+          "source": "Aswath Damodaran, NYU Stern",
+          "summary": "Hard questions about cash flow, growth and discount rates, each with an answer.",
+          "type": "blog"
+        }
+      ]
+    },
+    {
+      "itemKey": "m02-i05-dcf-bd-wacc-model",
+      "moduleOrder": 2,
+      "itemOrder": 9,
+      "title": "DCF & BD WACC Model",
+      "resources": [
+        {
+          "title": "Country Default Spreads and Risk Premiums",
+          "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/ctryprem.html",
+          "source": "Aswath Damodaran, NYU Stern",
+          "summary": "A table with rating, default spread and equity risk premium by country, Bangladesh included.",
+          "type": "docs"
+        },
+        {
+          "title": "Spreadsheet Programs",
+          "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/spreadsh.htm",
+          "source": "Aswath Damodaran, NYU Stern",
+          "summary": "Free valuation spreadsheets to compare with your own model.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m02-i07-dse-comps-football-field-deck",
+      "moduleOrder": 2,
+      "itemOrder": 11,
+      "title": "DSE Comps & Football Field Deck",
+      "resources": [
+        {
+          "title": "Football Field Analysis",
+          "url": "https://www.fe.training/free-resources/valuation/football-field-analysis/",
+          "source": "Financial Edge",
+          "summary": "Tips for value ranges that are neither too wide nor too narrow, with a full example.",
+          "type": "blog"
+        },
+        {
+          "title": "11.1 Multiple Approaches to Stock Valuation",
+          "url": "https://openstax.org/books/principles-finance/pages/11-1-multiple-approaches-to-stock-valuation",
+          "source": "OpenStax Principles of Finance",
+          "summary": "P/E, P/B and enterprise value multiples, with small calculations.",
           "type": "guide"
         }
       ]
@@ -184,39 +448,83 @@
       "title": "Class 09: FP&A Planning, Budgeting & Variance Analysis",
       "resources": [
         {
-          "title": "CFI Financial Modeling & FP&A Best Practices",
-          "url": "https://corporatefinanceinstitute.com/resources/financial-modeling/",
-          "source": "Corporate Finance Institute",
-          "summary": "Practical corporate finance articles on driver-based forecasting, three-statement linking, and model auditing.",
+          "title": "7.1 Describe How and Why Managers Use Budgets",
+          "url": "https://openstax.org/books/principles-managerial-accounting/pages/7-1-describe-how-and-why-managers-use-budgets",
+          "source": "OpenStax Managerial Accounting",
+          "summary": "What a master budget is and how rolling and zero-based budgets differ.",
+          "type": "guide"
+        },
+        {
+          "title": "A Quantifiable Approach To Price Volume Mix Analysis",
+          "url": "https://www.fticonsulting.com/uk/insights/white-papers/quantifiable-approach-price-volume-mix-analysis",
+          "source": "FTI Consulting",
+          "summary": "Explains a sales increase by price, volume and mix, product by product.",
+          "type": "blog"
+        }
+      ]
+    },
+    {
+      "itemKey": "m03-i01-practice-explain-a-month-that-looks-almost-normal",
+      "moduleOrder": 3,
+      "itemOrder": 2,
+      "title": "Practice 09: Explain a month that looks almost normal",
+      "resources": [
+        {
+          "title": "A Quantifiable Approach To Price Volume Mix Analysis",
+          "url": "https://www.fticonsulting.com/uk/insights/white-papers/quantifiable-approach-price-volume-mix-analysis",
+          "source": "FTI Consulting",
+          "summary": "Explains a sales increase by price, volume and mix, product by product.",
           "type": "blog"
         },
         {
-          "title": "Storytelling with Data: Effective Charts & Executive Reports",
-          "url": "https://www.storytellingwithdata.com/blog",
-          "source": "Storytelling with Data",
-          "summary": "Practical editorial essays on removing visual clutter, choosing right chart encodings, and framing KPIs.",
-          "type": "blog"
+          "title": "Create a Waterfall Chart",
+          "url": "https://support.microsoft.com/en-us/excel/create-a-waterfall-chart",
+          "source": "Microsoft Support",
+          "summary": "A bridge chart in Excel with rising bars, falling bars and totals.",
+          "type": "docs"
         }
       ]
     },
     {
       "itemKey": "m03-i02-class-10-capex-feasibility-project-financial-evaluation",
       "moduleOrder": 3,
-      "itemOrder": 2,
+      "itemOrder": 3,
       "title": "Class 10: Capex Feasibility & Project Financial Evaluation",
       "resources": [
         {
-          "title": "Discounted Cash Flow (DCF) Valuation Formula & Walkthrough",
-          "url": "https://www.investopedia.com/terms/d/dcf.asp",
-          "source": "Investopedia",
-          "summary": "Step-by-step guide to projecting unlevered free cash flow, discount factors, and terminal valuation.",
+          "title": "16.6 Using Excel to Make Company Investment Decisions",
+          "url": "https://openstax.org/books/principles-finance/pages/16-6-using-excel-to-make-company-investment-decisions",
+          "source": "OpenStax Principles of Finance",
+          "summary": "NPV, IRR and an NPV profile in Excel, including the trap in the NPV function.",
           "type": "guide"
         },
         {
-          "title": "Aswath Damodaran Valuation Resources & Corporate Finance Notes",
-          "url": "https://pages.stern.nyu.edu/~adamodar/",
-          "source": "NYU Stern (Damodaran)",
-          "summary": "University valuation reference covering WACC, country risk, industry multiples, and cash flow modeling.",
+          "title": "10.1 Identify Relevant Information for Decision-Making",
+          "url": "https://openstax.org/books/principles-managerial-accounting/pages/10-1-identify-relevant-information-for-decision-making",
+          "source": "OpenStax Managerial Accounting",
+          "summary": "Which costs change with a decision, and why sunk costs stay out of it.",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m03-i02-practice-decide-on-a-packing-machine-without-the-old-costs",
+      "moduleOrder": 3,
+      "itemOrder": 4,
+      "title": "Practice 10: Decide on a packing machine without the old costs",
+      "resources": [
+        {
+          "title": "16.6 Using Excel to Make Company Investment Decisions",
+          "url": "https://openstax.org/books/principles-finance/pages/16-6-using-excel-to-make-company-investment-decisions",
+          "source": "OpenStax Principles of Finance",
+          "summary": "NPV, IRR and an NPV profile in Excel, including the trap in the NPV function.",
+          "type": "guide"
+        },
+        {
+          "title": "10.1 Identify Relevant Information for Decision-Making",
+          "url": "https://openstax.org/books/principles-managerial-accounting/pages/10-1-identify-relevant-information-for-decision-making",
+          "source": "OpenStax Managerial Accounting",
+          "summary": "Which costs change with a decision, and why sunk costs stay out of it.",
           "type": "guide"
         }
       ]
@@ -224,21 +532,43 @@
     {
       "itemKey": "m03-i03-class-11-annual-budget-consolidation-management-reporting",
       "moduleOrder": 3,
-      "itemOrder": 3,
+      "itemOrder": 5,
       "title": "Class 11: Annual Budget Consolidation & Management Reporting",
       "resources": [
         {
-          "title": "CFI Financial Modeling & FP&A Best Practices",
-          "url": "https://corporatefinanceinstitute.com/resources/financial-modeling/",
-          "source": "Corporate Finance Institute",
-          "summary": "Practical corporate finance articles on driver-based forecasting, three-statement linking, and model auditing.",
-          "type": "blog"
+          "title": "7.3 Prepare Financial Budgets",
+          "url": "https://openstax.org/books/principles-managerial-accounting/pages/7-3-prepare-financial-budgets",
+          "source": "OpenStax Managerial Accounting",
+          "summary": "From the operating budgets to a cash budget and a budgeted balance sheet.",
+          "type": "guide"
         },
         {
-          "title": "Storytelling with Data: Effective Charts & Executive Reports",
-          "url": "https://www.storytellingwithdata.com/blog",
-          "source": "Storytelling with Data",
-          "summary": "Practical editorial essays on removing visual clutter, choosing right chart encodings, and framing KPIs.",
+          "title": "Bringing Financial Reports Alive in Excel: Building the Report",
+          "url": "https://www.icaew.com/technical/technology/excel-community/excel-community-articles/2025/bringing-financial-reports-alive-in-excel-with-visualisation-5",
+          "source": "ICAEW",
+          "summary": "Layout of a board report and five levels of commentary on a variance.",
+          "type": "blog"
+        }
+      ]
+    },
+    {
+      "itemKey": "m03-i03-practice-turn-three-department-budgets-into-one-plan",
+      "moduleOrder": 3,
+      "itemOrder": 6,
+      "title": "Practice 11: Turn three department budgets into one plan",
+      "resources": [
+        {
+          "title": "Consolidate Data in Multiple Worksheets",
+          "url": "https://support.microsoft.com/en-us/excel/consolidate-data-in-multiple-worksheets",
+          "source": "Microsoft Support",
+          "summary": "Adds up several department sheets by position or by category.",
+          "type": "docs"
+        },
+        {
+          "title": "Bringing Financial Reports Alive in Excel: Building the Report",
+          "url": "https://www.icaew.com/technical/technology/excel-community/excel-community-articles/2025/bringing-financial-reports-alive-in-excel-with-visualisation-5",
+          "source": "ICAEW",
+          "summary": "Layout of a board report and five levels of commentary on a variance.",
           "type": "blog"
         }
       ]
@@ -246,21 +576,87 @@
     {
       "itemKey": "m03-i04-class-12-fp-a-annual-cycle-capstone",
       "moduleOrder": 3,
-      "itemOrder": 4,
+      "itemOrder": 7,
       "title": "Class 12: FP&A Annual Cycle & Capstone",
       "resources": [
         {
-          "title": "CFI Financial Modeling & FP&A Best Practices",
-          "url": "https://corporatefinanceinstitute.com/resources/financial-modeling/",
-          "source": "Corporate Finance Institute",
-          "summary": "Practical corporate finance articles on driver-based forecasting, three-statement linking, and model auditing.",
+          "title": "What Is Financial Planning and Analysis (FP&A)?",
+          "url": "https://www.ibm.com/think/topics/fpa-financial-planning-analysis",
+          "source": "IBM",
+          "summary": "The work of an FP&A team: collect data, plan, budget, monitor and report.",
           "type": "blog"
         },
         {
-          "title": "Storytelling with Data: Effective Charts & Executive Reports",
-          "url": "https://www.storytellingwithdata.com/blog",
-          "source": "Storytelling with Data",
-          "summary": "Practical editorial essays on removing visual clutter, choosing right chart encodings, and framing KPIs.",
+          "title": "How to Review a Spreadsheet",
+          "url": "https://www.icaew.com/technical/technology/excel-community/how-to-review-a-spreadsheet",
+          "source": "ICAEW",
+          "summary": "Five review stages and the kinds of error each one is meant to find.",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m03-i04-practice-plan-your-capstone-before-you-build-it",
+      "moduleOrder": 3,
+      "itemOrder": 8,
+      "title": "Practice 12: Plan your capstone before you build it",
+      "resources": [
+        {
+          "title": "How to Review a Spreadsheet",
+          "url": "https://www.icaew.com/technical/technology/excel-community/how-to-review-a-spreadsheet",
+          "source": "ICAEW",
+          "summary": "Five review stages and the kinds of error each one is meant to find.",
+          "type": "guide"
+        },
+        {
+          "title": "What Is Financial Planning and Analysis (FP&A)?",
+          "url": "https://www.ibm.com/think/topics/fpa-financial-planning-analysis",
+          "source": "IBM",
+          "summary": "The work of an FP&A team: collect data, plan, budget, monitor and report.",
+          "type": "blog"
+        }
+      ]
+    },
+    {
+      "itemKey": "m03-i05-fp-a-variance-capex-pack",
+      "moduleOrder": 3,
+      "itemOrder": 9,
+      "title": "FP&A Variance & Capex Pack",
+      "resources": [
+        {
+          "title": "A Quantifiable Approach To Price Volume Mix Analysis",
+          "url": "https://www.fticonsulting.com/uk/insights/white-papers/quantifiable-approach-price-volume-mix-analysis",
+          "source": "FTI Consulting",
+          "summary": "Explains a sales increase by price, volume and mix, product by product.",
+          "type": "blog"
+        },
+        {
+          "title": "16.2 Net Present Value (NPV) Method",
+          "url": "https://openstax.org/books/principles-finance/pages/16-2-net-present-value-npv-method",
+          "source": "OpenStax Principles of Finance",
+          "summary": "Discounts the cash flows of an investment step by step and explains the decision rule.",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m03-i07-final-annual-budget-capstone",
+      "moduleOrder": 3,
+      "itemOrder": 11,
+      "title": "Final Annual Budget Capstone",
+      "resources": [
+        {
+          "title": "7.3 Prepare Financial Budgets",
+          "url": "https://openstax.org/books/principles-managerial-accounting/pages/7-3-prepare-financial-budgets",
+          "source": "OpenStax Managerial Accounting",
+          "summary": "From the operating budgets to a cash budget and a budgeted balance sheet.",
+          "type": "guide"
+        },
+        {
+          "title": "Bringing Financial Reports Alive in Excel: Building the Report",
+          "url": "https://www.icaew.com/technical/technology/excel-community/excel-community-articles/2025/bringing-financial-reports-alive-in-excel-with-visualisation-5",
+          "source": "ICAEW",
+          "summary": "Layout of a board report and five levels of commentary on a variance.",
           "type": "blog"
         }
       ]

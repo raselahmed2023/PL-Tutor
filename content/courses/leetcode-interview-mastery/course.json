@@ -62,12 +62,12 @@
             "Time vs auxiliary space trade-off justification"
           ],
           "learningInsights": {
-            "whyLearn": "Class 01: Arrays, Hashing & Frequency Maps establishes why O(1) hash complement lookups (Two Sum pattern) and Frequency counters and canonical anagram keys matter in real professional work.",
+            "whyLearn": "\"Have I seen this value before\" is the hidden question in a surprising number of problems. A hash map answers it in one step on average, and you should also be able to say what that costs in memory.",
             "practicalConnection": "Recognizing when a hash map or prefix array replaces a nested loop unlocks linear solutions on nearly every array interview.",
             "applications": [
-              "O(1) hash complement lookups (Two Sum pattern) in production or applied projects",
-              "Frequency counters and canonical anagram keys in production or applied projects",
-              "Bucket sort for O(n) Top-K frequent elements in production or applied projects"
+              "Find two payments that add up to a refund without comparing every pair",
+              "Group words that use the same letters, as a word game does",
+              "Show the ten most searched terms without sorting the whole log"
             ],
             "outcome": "Replace nested loops with hash maps, frequency counts, bucket sort and prefix sums."
           },
@@ -88,14 +88,14 @@
           "orderIndex": 2,
           "itemType": "assignment",
           "title": "Homework 01: Arrays & Hashing Problem Set",
-          "targetDurationMinutes": 30,
+          "targetDurationMinutes": 75,
           "topicBullets": [],
           "learningInsights": null,
-          "instructionMarkdown": "Solve at least three of the class LeetCode array/hashing problems, verify accepted submissions via the LeetCode plugin, and write time/space complexity notes with edge cases.",
+          "instructionMarkdown": "Build the habit behind \"have I seen this before\": a hash map that answers in one step. Solve the class problems and prove you know the cost.\n1. Solve three of the class problems, for example two-sum, contains-duplicate, valid-anagram, group-anagrams and top-k-frequent-elements. Get each accepted on LeetCode.\n2. For each, write one line on what the map stores (value to index, letter to count) and why that makes the lookup one step.\n3. Give the time and space cost of each, and say what the extra memory buys you.\n4. Test the edge cases: an empty input, all equal values, and no answer.\nHand in: the accepted submission links, the per-problem map notes, and the complexity notes.\nGo further: solve one of them without a hash map and explain why the simple version is slower.",
           "pluginData": null,
           "assignment": {
             "type": "optional_assignment",
-            "prompt": "Solve at least three of the class LeetCode array/hashing problems, verify accepted submissions via the LeetCode plugin, and write time/space complexity notes with edge cases.",
+            "prompt": "Build the habit behind \"have I seen this before\": a hash map that answers in one step. Solve the class problems and prove you know the cost.\n1. Solve three of the class problems, for example two-sum, contains-duplicate, valid-anagram, group-anagrams and top-k-frequent-elements. Get each accepted on LeetCode.\n2. For each, write one line on what the map stores (value to index, letter to count) and why that makes the lookup one step.\n3. Give the time and space cost of each, and say what the extra memory buys you.\n4. Test the edge cases: an empty input, all equal values, and no answer.\nHand in: the accepted submission links, the per-problem map notes, and the complexity notes.\nGo further: solve one of them without a hash map and explain why the simple version is slower.",
             "rubric": [
               {
                 "criterion": "Correct pattern choice",
@@ -127,12 +127,12 @@
             "Tracing pointer motion visually to catch off-by-one bugs"
           ],
           "learningInsights": {
-            "whyLearn": "Class 02: Two Pointers & Sliding Window Patterns establishes why Opposite-ends two pointers on sorted arrays and strings and Sorting + deduplication skip rules in 3Sum matter in real professional work.",
+            "whyLearn": "Interviewers like these tasks because the slow answer is obvious and the fast one needs a reason. You have to say why moving a pointer can never skip a better solution, and tracing it by hand gives you that sentence.",
             "practicalConnection": "Two pointers and sliding windows turn O(n^2) pair and substring searches into crisp O(n) passes.",
             "applications": [
-              "Opposite-ends two pointers on sorted arrays and strings in production or applied projects",
-              "Sorting + deduplication skip rules in 3Sum in production or applied projects",
-              "Variable sliding window expand/shrink invariants in production or applied projects"
+              "Find the longest stretch of a text without a repeated character",
+              "Compute the best day to buy and to sell from a price history in one pass",
+              "Compare two sorted lists of customers and print who is missing"
             ],
             "outcome": "Solve pair and substring problems in one pass with two pointers or a sliding window."
           },
@@ -153,14 +153,14 @@
           "orderIndex": 4,
           "itemType": "assignment",
           "title": "Homework 02: Two Pointers & Sliding Window Problem Set",
-          "targetDurationMinutes": 30,
+          "targetDurationMinutes": 75,
           "topicBullets": [],
           "learningInsights": null,
-          "instructionMarkdown": "Solve at least three two-pointer and sliding-window problems, trace window invariants in the DSA Visualizer, and document duplicate-skip rules.",
+          "instructionMarkdown": "Practise the two shapes that replace a double loop: two pointers and a sliding window. Say why moving a pointer never skips the answer.\n1. Solve three of the class problems, for example valid-palindrome, two-sum-ii, 3sum, best-time-to-buy-and-sell-stock and longest-substring-without-repeating-characters. Get each accepted.\n2. For each, write the window or pointer invariant: what stays true after every step.\n3. Trace one sliding-window problem for a small input in the DSA visualizer or on paper.\n4. Write the rule you used to skip duplicates where the problem needed it, for example in 3sum.\n5. Give the time argument for each solution. One walk with two pointers is O(n); 3sum repeats that walk for every first number, so it is O(n^2).\nHand in: the accepted links, the invariants, the one traced example and the duplicate-skip rule.\nGo further: take one two-pointer solution and explain what breaks if the array is not sorted first.",
           "pluginData": null,
           "assignment": {
             "type": "optional_assignment",
-            "prompt": "Solve at least three two-pointer and sliding-window problems, trace window invariants in the DSA Visualizer, and document duplicate-skip rules.",
+            "prompt": "Practise the two shapes that replace a double loop: two pointers and a sliding window. Say why moving a pointer never skips the answer.\n1. Solve three of the class problems, for example valid-palindrome, two-sum-ii, 3sum, best-time-to-buy-and-sell-stock and longest-substring-without-repeating-characters. Get each accepted.\n2. For each, write the window or pointer invariant: what stays true after every step.\n3. Trace one sliding-window problem for a small input in the DSA visualizer or on paper.\n4. Write the rule you used to skip duplicates where the problem needed it, for example in 3sum.\n5. Give the time argument for each solution. One walk with two pointers is O(n); 3sum repeats that walk for every first number, so it is O(n^2).\nHand in: the accepted links, the invariants, the one traced example and the duplicate-skip rule.\nGo further: take one two-pointer solution and explain what breaks if the array is not sorted first.",
             "rubric": [
               {
                 "criterion": "Loop invariant clarity",
@@ -216,12 +216,12 @@
             "Handling empty stacks and remaining unpopped items"
           ],
           "learningInsights": {
-            "whyLearn": "Class 03: Stack & Monotonic Stack Patterns establishes why LIFO bracket matching and RPN stack evaluation and O(1) Min Stack state pairing matter in real professional work.",
+            "whyLearn": "The histogram problem looks impossible in one pass until you notice that each bar only waits for the first shorter one. Each item is pushed once and popped at most once, and that is the whole proof you give for O(n).",
             "practicalConnection": "Monotonic stacks track pending elements waiting for a larger or smaller boundary in one linear pass.",
             "applications": [
-              "LIFO bracket matching and RPN stack evaluation in production or applied projects",
-              "O(1) Min Stack state pairing in production or applied projects",
-              "Monotonic decreasing stack for next warmer day in production or applied projects"
+              "Evaluate a calculator input in reverse Polish notation",
+              "Keep the current minimum of a stack available at any time without searching",
+              "Find the largest free rectangle under a row of bars of different height"
             ],
             "outcome": "Use a stack or monotonic stack for matching, next-greater and histogram problems, and explain the O(n) cost."
           },
@@ -242,14 +242,14 @@
           "orderIndex": 2,
           "itemType": "assignment",
           "title": "Homework 03: Stack & Monotonic Stack Drill",
-          "targetDurationMinutes": 30,
+          "targetDurationMinutes": 75,
           "topicBullets": [],
           "learningInsights": null,
-          "instructionMarkdown": "Solve three stack problems including one monotonic stack question, verify submissions, and explain why amortized time remains O(n).",
+          "instructionMarkdown": "Keep only the candidates that can still win, and show the whole pass stays linear. Include one monotonic-stack problem.\n1. Solve three of the class problems, for example valid-parentheses, min-stack, evaluate-reverse-polish-notation, daily-temperatures and largest-rectangle-in-histogram. Get each accepted.\n2. For the monotonic-stack problem, explain why each index is pushed once and popped at most once, so the total time is O(n) even though there is a loop inside a loop.\n3. Write the stack invariant for one problem: what the stack holds at any moment.\n4. Test the boundaries: an empty input, one element, and an already sorted input.\nHand in: the accepted links, the amortized-time explanation, the invariant and the boundary tests.\nGo further: solve the histogram problem and explain how a sentinel bar at the end removes a special case.",
           "pluginData": null,
           "assignment": {
             "type": "optional_assignment",
-            "prompt": "Solve three stack problems including one monotonic stack question, verify submissions, and explain why amortized time remains O(n).",
+            "prompt": "Keep only the candidates that can still win, and show the whole pass stays linear. Include one monotonic-stack problem.\n1. Solve three of the class problems, for example valid-parentheses, min-stack, evaluate-reverse-polish-notation, daily-temperatures and largest-rectangle-in-histogram. Get each accepted.\n2. For the monotonic-stack problem, explain why each index is pushed once and popped at most once, so the total time is O(n) even though there is a loop inside a loop.\n3. Write the stack invariant for one problem: what the stack holds at any moment.\n4. Test the boundaries: an empty input, one element, and an already sorted input.\nHand in: the accepted links, the amortized-time explanation, the invariant and the boundary tests.\nGo further: solve the histogram problem and explain how a sentinel bar at the end removes a special case.",
             "rubric": [
               {
                 "criterion": "Stack invariant proof",
@@ -281,12 +281,12 @@
             "Avoiding infinite loops on 2-element search intervals"
           ],
           "learningInsights": {
-            "whyLearn": "Class 04: Binary Search on Sorted Arrays & Answer Spaces establishes why Classic binary search and overflow-safe midpoints and Treating a sorted 2D matrix as a 1D index space matter in real professional work.",
+            "whyLearn": "The idea takes a minute to explain, yet even the version in the Java library hid an overflow bug for years. Fix one style for your borders and use it every time.",
             "practicalConnection": "Binary search applies far beyond sorted arrays whenever a feasibility check flips cleanly from false to true.",
             "applications": [
-              "Classic binary search and overflow-safe midpoints in production or applied projects",
-              "Treating a sorted 2D matrix as a 1D index space in production or applied projects",
-              "Binary search on monotonic feasibility answers (Koko) in production or applied projects"
+              "Find the lowest server speed that still finishes the work in time",
+              "Search a sorted list that was rotated at an unknown point",
+              "Find the first broken build among hundreds of versions"
             ],
             "outcome": "Write a bug-free binary search on arrays, matrices, rotated arrays and answer ranges."
           },
@@ -307,14 +307,14 @@
           "orderIndex": 4,
           "itemType": "assignment",
           "title": "Homework 04: Binary Search & Answer-Space Set",
-          "targetDurationMinutes": 30,
+          "targetDurationMinutes": 75,
           "topicBullets": [],
           "learningInsights": null,
-          "instructionMarkdown": "Solve three binary search problems spanning 2D search, answer-space search, and rotated arrays, and document loop termination conditions.",
+          "instructionMarkdown": "Fix one binary-search style and use it everywhere, including when you search on the answer rather than on an array. Watch the midpoint overflow.\n1. Solve three of the class problems, for example binary-search, search-a-2d-matrix, koko-eating-bananas, find-minimum-in-rotated-sorted-array and search-in-rotated-sorted-array. Get each accepted.\n2. For each, state the yes-or-no test that flips exactly once, and which side you keep.\n3. Write your loop-termination rule (how the range shrinks and when it stops) and use the same rule in all three.\n4. Compute the midpoint in a way that cannot overflow and say why the naive way once failed in a real library.\nHand in: the accepted links, the monotonic test for each, your termination rule and the overflow note.\nGo further: solve koko-eating-bananas and explain what the two ends of your search range mean.",
           "pluginData": null,
           "assignment": {
             "type": "optional_assignment",
-            "prompt": "Solve three binary search problems spanning 2D search, answer-space search, and rotated arrays, and document loop termination conditions.",
+            "prompt": "Fix one binary-search style and use it everywhere, including when you search on the answer rather than on an array. Watch the midpoint overflow.\n1. Solve three of the class problems, for example binary-search, search-a-2d-matrix, koko-eating-bananas, find-minimum-in-rotated-sorted-array and search-in-rotated-sorted-array. Get each accepted.\n2. For each, state the yes-or-no test that flips exactly once, and which side you keep.\n3. Write your loop-termination rule (how the range shrinks and when it stops) and use the same rule in all three.\n4. Compute the midpoint in a way that cannot overflow and say why the naive way once failed in a real library.\nHand in: the accepted links, the monotonic test for each, your termination rule and the overflow note.\nGo further: solve koko-eating-bananas and explain what the two ends of your search range mean.",
             "rubric": [
               {
                 "criterion": "Monotonic predicate framing",
@@ -346,12 +346,12 @@
             "LRU Cache via Hash Map + Doubly Linked List"
           ],
           "learningInsights": {
-            "whyLearn": "Class 05: Linked Lists, Fast-Slow Pointers & LRU Cache establishes why Sentinel dummy heads for clean edge handling and Iterative and recursive in-place list reversal matter in real professional work.",
+            "whyLearn": "An LRU cache is a favourite because neither a map nor a list can do it alone; only together do they give constant time. The same pointer habits carry you through the shorter list questions before it.",
             "practicalConnection": "Pointer discipline and sentinel nodes eliminate null-pointer edge failures during live coding interviews.",
             "applications": [
-              "Sentinel dummy heads for clean edge handling in production or applied projects",
-              "Iterative and recursive in-place list reversal in production or applied projects",
-              "Floyd fast-and-slow pointer cycle detection in production or applied projects"
+              "Keep the most recently viewed products in memory and drop the one viewed longest ago",
+              "Reorder a playlist without copying it",
+              "Explain aloud why the slow pointer stops in the middle of the list"
             ],
             "outcome": "Reverse, merge and repair linked lists with dummy nodes and fast-slow pointers, and build an LRU cache."
           },
@@ -372,14 +372,14 @@
           "orderIndex": 6,
           "itemType": "assignment",
           "title": "Homework 05: Linked List & LRU Cache Implementation",
-          "targetDurationMinutes": 30,
+          "targetDurationMinutes": 90,
           "topicBullets": [],
           "learningInsights": null,
-          "instructionMarkdown": "Solve three linked-list/cache problems including LRU Cache, trace pointer re-linking step-by-step, and verify O(1) cache ops.",
+          "instructionMarkdown": "Pointer problems reward a dummy head and one saved pointer. Finish with an LRU cache, where a map and a list together give constant time.\n1. Solve three of the class problems. One of them is lru-cache; choose the others from reverse-linked-list, merge-two-sorted-lists, linked-list-cycle and remove-nth-node-from-end-of-list. Get each accepted.\n2. For the pointer problems, draw the links before and after one key step.\n3. For the LRU cache, explain why neither a map nor a list alone reaches constant time, and how the two together do.\n4. Verify the cache operations are O(1) and test the edge cases: a one-node list and removing the head.\nHand in: the accepted links, the pointer drawings, the LRU design note and the edge-case tests.\nGo further: reverse a linked list in groups of k and state how the invariant changes.",
           "pluginData": null,
           "assignment": {
             "type": "optional_assignment",
-            "prompt": "Solve three linked-list/cache problems including LRU Cache, trace pointer re-linking step-by-step, and verify O(1) cache ops.",
+            "prompt": "Pointer problems reward a dummy head and one saved pointer. Finish with an LRU cache, where a map and a list together give constant time.\n1. Solve three of the class problems. One of them is lru-cache; choose the others from reverse-linked-list, merge-two-sorted-lists, linked-list-cycle and remove-nth-node-from-end-of-list. Get each accepted.\n2. For the pointer problems, draw the links before and after one key step.\n3. For the LRU cache, explain why neither a map nor a list alone reaches constant time, and how the two together do.\n4. Verify the cache operations are O(1) and test the edge cases: a one-node list and removing the head.\nHand in: the accepted links, the pointer drawings, the LRU design note and the edge-case tests.\nGo further: reverse a linked list in groups of k and state how the invariant changes.",
             "rubric": [
               {
                 "criterion": "Pointer safety",
@@ -401,14 +401,14 @@
           "orderIndex": 7,
           "itemType": "project",
           "title": "Project 01: Linear Patterns & Cache Design Workbench",
-          "targetDurationMinutes": 90,
+          "targetDurationMinutes": 240,
           "topicBullets": [],
           "learningInsights": null,
-          "instructionMarkdown": "Implement and test a clean library covering sliding window, monotonic stack, binary search on answer, and an O(1) LRU Cache with edge-case unit tests.",
+          "instructionMarkdown": "Turn the linear patterns of this block into a small, tested library you could reuse in interviews. Choose C++ or Python.\n1. Implement four reusable pieces: a sliding window (longest substring without a repeat), a monotonic stack (next greater element), binary search on an answer (smallest feasible value), and an O(1) LRU cache.\n2. Give each a clean function or class interface with a short docstring of what it does and its cost.\n3. Write unit tests for each, covering the empty input, one element, and a normal case; for the cache, a one-item capacity and removing the head.\n4. For the cache, show the operations are O(1) and explain the map-and-list design.\n5. Write the time and space cost of each piece and a short README with how to run the tests.\nHand in: the source, the test suite, the complexity notes and the README.\nGo further: add a fixed-size sliding-window maximum using a double-ended queue, with its own tests.",
           "pluginData": null,
           "assignment": {
             "type": "module_project",
-            "prompt": "Implement and test a clean library covering sliding window, monotonic stack, binary search on answer, and an O(1) LRU Cache with edge-case unit tests.",
+            "prompt": "Turn the linear patterns of this block into a small, tested library you could reuse in interviews. Choose C++ or Python.\n1. Implement four reusable pieces: a sliding window (longest substring without a repeat), a monotonic stack (next greater element), binary search on an answer (smallest feasible value), and an O(1) LRU cache.\n2. Give each a clean function or class interface with a short docstring of what it does and its cost.\n3. Write unit tests for each, covering the empty input, one element, and a normal case; for the cache, a one-item capacity and removing the head.\n4. For the cache, show the operations are O(1) and explain the map-and-list design.\n5. Write the time and space cost of each piece and a short README with how to run the tests.\nHand in: the source, the test suite, the complexity notes and the README.\nGo further: add a fixed-size sliding-window maximum using a double-ended queue, with its own tests.",
             "rubric": [
               {
                 "criterion": "Algorithm correctness",
@@ -464,12 +464,12 @@
             "Iterative DFS stack vs call-stack space complexity"
           ],
           "learningInsights": {
-            "whyLearn": "Class 06: Binary Trees, BSTs & Recursive Traversals establishes why Preorder, inorder, and postorder DFS patterns and Level-order BFS snapshots with FIFO queues matter in real professional work.",
+            "whyLearn": "Comparing a node only with its two children is the classic wrong answer to \"is this a search tree\". Passing limits down from the top solves it, and that habit helps in many other tree questions.",
             "practicalConnection": "Choosing between top-down bounds and bottom-up subtree aggregation simplifies almost every tree question.",
             "applications": [
-              "Preorder, inorder, and postorder DFS patterns in production or applied projects",
-              "Level-order BFS snapshots with FIFO queues in production or applied projects",
-              "Mirroring and recursive subtree height calculation in production or applied projects"
+              "Check an index tree for a value that sits on the wrong side",
+              "Return the nodes of a menu level by level for display",
+              "Replace recursion with your own stack when a tree is very deep"
             ],
             "outcome": "Choose top-down bounds or bottom-up results for tree depth, BST validation and common-ancestor problems."
           },
@@ -490,14 +490,14 @@
           "orderIndex": 2,
           "itemType": "assignment",
           "title": "Homework 06: Tree & BST Traversal Set",
-          "targetDurationMinutes": 30,
+          "targetDurationMinutes": 75,
           "topicBullets": [],
           "learningInsights": null,
-          "instructionMarkdown": "Solve three tree/BST problems covering BFS level order, BST validation, and LCA, explaining why local parent-child checks fail BST validation.",
+          "instructionMarkdown": "The classic wrong answer to \"is this a search tree\" checks only the two children. You pass limits down from the top instead. Cover a traversal, a validation and an ancestor.\n1. Solve three of the class problems, for example invert-binary-tree, maximum-depth, level-order, validate-bst and lca-of-bst. Get each accepted.\n2. For level order, say which structure you use and why breadth-first fits.\n3. For validate-bst, show the limits you pass down and explain why checking only parent and child fails.\n4. Write clean base cases for each recursion and give the time and space cost.\nHand in: the accepted links, the traversal choice, the limit argument and the complexity notes.\nGo further: rewrite one recursive traversal with your own stack and say when that is worth it.",
           "pluginData": null,
           "assignment": {
             "type": "optional_assignment",
-            "prompt": "Solve three tree/BST problems covering BFS level order, BST validation, and LCA, explaining why local parent-child checks fail BST validation.",
+            "prompt": "The classic wrong answer to \"is this a search tree\" checks only the two children. You pass limits down from the top instead. Cover a traversal, a validation and an ancestor.\n1. Solve three of the class problems, for example invert-binary-tree, maximum-depth, level-order, validate-bst and lca-of-bst. Get each accepted.\n2. For level order, say which structure you use and why breadth-first fits.\n3. For validate-bst, show the limits you pass down and explain why checking only parent and child fails.\n4. Write clean base cases for each recursion and give the time and space cost.\nHand in: the accepted links, the traversal choice, the limit argument and the complexity notes.\nGo further: rewrite one recursive traversal with your own stack and say when that is worth it.",
             "rubric": [
               {
                 "criterion": "Traversal design",
@@ -529,12 +529,12 @@
             "O(n) heapify vs O(n log k) selection trade-offs"
           ],
           "learningInsights": {
-            "whyLearn": "Class 07: Tries (Prefix Trees) & Heap / Priority Queue Patterns establishes why Trie node design for O(L) prefix and word lookup and Wildcard '.' DFS branching over Trie children matter in real professional work.",
+            "whyLearn": "Search boxes complete your word after three letters, and dashboards keep a running top ten. Behind both is the same idea: store the data so that the next question is already half answered.",
             "practicalConnection": "Tries accelerate prefix dictionaries while heaps maintain top-k and median streams without full re-sorting.",
             "applications": [
-              "Trie node design for O(L) prefix and word lookup in production or applied projects",
-              "Wildcard '.' DFS branching over Trie children in production or applied projects",
-              "K-sized min-heap for Kth largest element in production or applied projects"
+              "Suggest city names while the user is still typing",
+              "Keep the median of incoming response times up to date",
+              "Find the 100 largest orders in a file that does not fit into memory"
             ],
             "outcome": "Build a trie for prefix search and use heaps for top-k and streaming-median problems."
           },
@@ -555,14 +555,14 @@
           "orderIndex": 4,
           "itemType": "assignment",
           "title": "Homework 07: Trie & Priority Queue Practice Set",
-          "targetDurationMinutes": 30,
+          "targetDurationMinutes": 90,
           "topicBullets": [],
           "learningInsights": null,
-          "instructionMarkdown": "Solve three Trie or Heap problems (including Trie implementation or streaming median) and analyze memory/time complexity.",
+          "instructionMarkdown": "Store data so the next question is already half answered: a trie for prefixes, a heap for the running top. Include both implement-trie and find-median-from-data-stream, because steps 2 and 3 are about them.\n1. Solve three of the class problems, for example implement-trie, add-and-search-words, kth-largest, top-k-frequent-words and find-median-from-data-stream. Get each accepted.\n2. For the trie, describe a node and how a word is stored and searched by its letters.\n3. For the median problem, explain the two heaps and the rule that keeps them balanced.\n4. Give the time and space cost of each, and for the trie the memory in terms of words and alphabet.\nHand in: the accepted links, the trie node description, the dual-heap rule and the complexity notes.\nGo further: support a wildcard that matches any one letter in the word search and explain the extra branching.",
           "pluginData": null,
           "assignment": {
             "type": "optional_assignment",
-            "prompt": "Solve three Trie or Heap problems (including Trie implementation or streaming median) and analyze memory/time complexity.",
+            "prompt": "Store data so the next question is already half answered: a trie for prefixes, a heap for the running top. Include both implement-trie and find-median-from-data-stream, because steps 2 and 3 are about them.\n1. Solve three of the class problems, for example implement-trie, add-and-search-words, kth-largest, top-k-frequent-words and find-median-from-data-stream. Get each accepted.\n2. For the trie, describe a node and how a word is stored and searched by its letters.\n3. For the median problem, explain the two heaps and the rule that keeps them balanced.\n4. Give the time and space cost of each, and for the trie the memory in terms of words and alphabet.\nHand in: the accepted links, the trie node description, the dual-heap rule and the complexity notes.\nGo further: support a wildcard that matches any one letter in the word search and explain the extra branching.",
             "rubric": [
               {
                 "criterion": "Trie or dual-heap invariant",
@@ -618,12 +618,12 @@
             "Estimating exponential branching time complexity"
           ],
           "learningInsights": {
-            "whyLearn": "Class 08: Backtracking, Subsets & Constraint Search establishes why Choose-explore-unchoose recursion tree template and Subsets vs combinations vs permutations branching matter in real professional work.",
+            "whyLearn": "The most common bug is forgetting to undo a choice, so one branch spoils the next. With a fixed order of choose, explore and undo you write the skeleton first and think only about what to skip.",
             "practicalConnection": "A disciplined choose-explore-unchoose template turns combinatorial search problems into clean, bug-free recursion.",
             "applications": [
-              "Choose-explore-unchoose recursion tree template in production or applied projects",
-              "Subsets vs combinations vs permutations branching in production or applied projects",
-              "Sorting and skipping duplicates cleanly in production or applied projects"
+              "List all possible teams of three from a group of eight",
+              "Search for a word on a letter grid by moving to neighbouring cells",
+              "Estimate before coding whether the number of branches is still affordable"
             ],
             "outcome": "Write one choose-explore-unchoose template for subsets, permutations, grid search and N-Queens."
           },
@@ -644,14 +644,14 @@
           "orderIndex": 2,
           "itemType": "assignment",
           "title": "Homework 08: Backtracking & Pruning Problem Set",
-          "targetDurationMinutes": 30,
+          "targetDurationMinutes": 90,
           "topicBullets": [],
           "learningInsights": null,
-          "instructionMarkdown": "Solve three backtracking problems spanning subsets/combinations, grid word search, or N-Queens, and draw the recursion tree for a small input.",
+          "instructionMarkdown": "The common backtracking bug is forgetting to undo a choice, so one branch spoils the next. You practise choose, explore, undo and draw the recursion tree.\n1. Solve three of the class problems, for example subsets, combination-sum, permutations, word-search and n-queens. Get each accepted.\n2. For each, write the three repeated steps: choose, explore, undo, and where the undo happens in your code.\n3. Draw the recursion tree for one small input, for example subsets of three items.\n4. Add pruning to one problem (stop a branch early) and say which branches it removes.\n5. Estimate the number of branches for each and give the time cost.\nHand in: the accepted links, the choose-explore-undo notes, the one recursion tree and the pruning note.\nGo further: solve n-queens for n equals 6 and report how pruning changed the number of positions tried.",
           "pluginData": null,
           "assignment": {
             "type": "optional_assignment",
-            "prompt": "Solve three backtracking problems spanning subsets/combinations, grid word search, or N-Queens, and draw the recursion tree for a small input.",
+            "prompt": "The common backtracking bug is forgetting to undo a choice, so one branch spoils the next. You practise choose, explore, undo and draw the recursion tree.\n1. Solve three of the class problems, for example subsets, combination-sum, permutations, word-search and n-queens. Get each accepted.\n2. For each, write the three repeated steps: choose, explore, undo, and where the undo happens in your code.\n3. Draw the recursion tree for one small input, for example subsets of three items.\n4. Add pruning to one problem (stop a branch early) and say which branches it removes.\n5. Estimate the number of branches for each and give the time cost.\nHand in: the accepted links, the choose-explore-undo notes, the one recursion tree and the pruning note.\nGo further: solve n-queens for n equals 6 and report how pruning changed the number of positions tried.",
             "rubric": [
               {
                 "criterion": "State restore discipline",
@@ -683,12 +683,12 @@
             "Dijkstra min-heap shortest path on weighted graphs"
           ],
           "learningInsights": {
-            "whyLearn": "Class 09: Graphs — BFS, DFS, Topological Sort & Union-Find establishes why Adjacency list representation and visited cycle guards and Connected components and flood fill on 2D grids matter in real professional work.",
+            "whyLearn": "The word graph almost never appears in the task; you read about courses, rotting oranges or cloned contacts. Your first minute goes into naming the nodes and the edges, and after that the choice of tool is short.",
             "practicalConnection": "Recognizing grid flood-fill, multi-source BFS, DAG prerequisites, and weighted shortest paths covers 90% of graph interviews.",
             "applications": [
-              "Adjacency list representation and visited cycle guards in production or applied projects",
-              "Connected components and flood fill on 2D grids in production or applied projects",
-              "Cloning cyclic graphs with old->new node maps in production or applied projects"
+              "Decide whether a list of course requirements can be completed at all",
+              "Simulate how a fire spreads from several places at the same time",
+              "Check after each new cable whether two offices are connected"
             ],
             "outcome": "Recognize which graph tool fits a problem: flood fill, multi-source BFS, topological sort or union-find."
           },
@@ -709,14 +709,14 @@
           "orderIndex": 4,
           "itemType": "assignment",
           "title": "Homework 09: Graph Traversals & Shortest Path Set",
-          "targetDurationMinutes": 30,
+          "targetDurationMinutes": 90,
           "topicBullets": [],
           "learningInsights": null,
-          "instructionMarkdown": "Solve three graph problems spanning islands/cloning, course-schedule cycle detection, and multi-source BFS or Dijkstra.",
+          "instructionMarkdown": "The word graph rarely appears; you read about islands, courses or a spreading fire. Spend the first minute naming nodes and edges, then the tool is short.\n1. Solve three of the class problems: course-schedule, rotting-oranges and one of number-of-islands, clone-graph or network-delay-time. Get each accepted.\n2. For each, write one or two sentences that say what a node is and what an edge is.\n3. For course-schedule, explain why a cycle makes an order impossible and how your code detects it.\n4. For rotting-oranges, explain why several starting points need a multi-source breadth-first search.\n5. Give the time and space cost of each, and note how you avoided revisiting nodes.\nHand in: the accepted links, the node-and-edge descriptions, the cycle and multi-source notes and the complexity notes.\nGo further: track which offices are connected as cables are added, using a disjoint-set structure.",
           "pluginData": null,
           "assignment": {
             "type": "optional_assignment",
-            "prompt": "Solve three graph problems spanning islands/cloning, course-schedule cycle detection, and multi-source BFS or Dijkstra.",
+            "prompt": "The word graph rarely appears; you read about islands, courses or a spreading fire. Spend the first minute naming nodes and edges, then the tool is short.\n1. Solve three of the class problems: course-schedule, rotting-oranges and one of number-of-islands, clone-graph or network-delay-time. Get each accepted.\n2. For each, write one or two sentences that say what a node is and what an edge is.\n3. For course-schedule, explain why a cycle makes an order impossible and how your code detects it.\n4. For rotting-oranges, explain why several starting points need a multi-source breadth-first search.\n5. Give the time and space cost of each, and note how you avoided revisiting nodes.\nHand in: the accepted links, the node-and-edge descriptions, the cycle and multi-source notes and the complexity notes.\nGo further: track which offices are connected as cables are added, using a disjoint-set structure.",
             "rubric": [
               {
                 "criterion": "Graph modeling accuracy",
@@ -738,14 +738,14 @@
           "orderIndex": 5,
           "itemType": "project",
           "title": "Project 02: Graph & Search Pattern Visualizer",
-          "targetDurationMinutes": 90,
+          "targetDurationMinutes": 240,
           "topicBullets": [],
           "learningInsights": null,
-          "instructionMarkdown": "Build and test reusable BFS, multi-source BFS, topological sort, and Dijkstra utilities and trace one graph traversal in the DSA Visualizer.",
+          "instructionMarkdown": "Build a small, tested graph utility set and trace one run, so you can reach for it under interview pressure. Choose C++ or Python.\n1. Implement breadth-first search (with shortest path for unweighted graphs), multi-source breadth-first search, topological sort with cycle detection, and Dijkstra for non-negative weights.\n2. Represent the graph from an edge list with a directed flag, and print the adjacency list.\n3. Write tests for each: a connected graph, a disconnected graph, a graph with a cycle, and a weighted graph for Dijkstra.\n4. Apply multi-source breadth-first search to a rotting-oranges style grid and print the time to fill it.\n5. Trace one traversal step by step in the DSA visualizer or on paper, and write the cost of each utility.\nHand in: the source, the test suite, the traced run, the complexity notes and a short README.\nGo further: add a connectivity check with a disjoint-set structure and compare it with breadth-first search.",
           "pluginData": null,
           "assignment": {
             "type": "module_project",
-            "prompt": "Build and test reusable BFS, multi-source BFS, topological sort, and Dijkstra utilities and trace one graph traversal in the DSA Visualizer.",
+            "prompt": "Build a small, tested graph utility set and trace one run, so you can reach for it under interview pressure. Choose C++ or Python.\n1. Implement breadth-first search (with shortest path for unweighted graphs), multi-source breadth-first search, topological sort with cycle detection, and Dijkstra for non-negative weights.\n2. Represent the graph from an edge list with a directed flag, and print the adjacency list.\n3. Write tests for each: a connected graph, a disconnected graph, a graph with a cycle, and a weighted graph for Dijkstra.\n4. Apply multi-source breadth-first search to a rotting-oranges style grid and print the time to fill it.\n5. Trace one traversal step by step in the DSA visualizer or on paper, and write the cost of each utility.\nHand in: the source, the test suite, the traced run, the complexity notes and a short README.\nGo further: add a connectivity check with a disjoint-set structure and compare it with breadth-first search.",
             "rubric": [
               {
                 "criterion": "Traversal and shortest-path accuracy",
@@ -801,12 +801,12 @@
             "Word Break prefix segmentation state transitions"
           ],
           "learningInsights": {
-            "whyLearn": "Class 10: 1D Dynamic Programming & State Transitions establishes why Recognizing optimal substructure and overlapping states and Top-down memoization vs bottom-up tabulation matter in real professional work.",
+            "whyLearn": "It is easy to hear whether you understand a recurrence or only remember one. Start from the slow recursion, say what it repeats, and both the memo and the table follow from that.",
             "practicalConnection": "Naming the exact meaning of dp[i] and its base cases makes writing DP transitions mechanical instead of guesswork.",
             "applications": [
-              "Recognizing optimal substructure and overlapping states in production or applied projects",
-              "Top-down memoization vs bottom-up tabulation in production or applied projects",
-              "Linear decision recurrences (Climbing Stairs, House Robber) in production or applied projects"
+              "Find the fewest coins for an amount when the coin values are unusual",
+              "Split a hashtag into real words with the help of a dictionary",
+              "Plan jobs that may not be done on two days in a row"
             ],
             "outcome": "Define dp[i], its base cases and its transition, then solve it by memoization and by tabulation."
           },
@@ -827,14 +827,14 @@
           "orderIndex": 2,
           "itemType": "assignment",
           "title": "Homework 10: 1D Dynamic Programming Drill",
-          "targetDurationMinutes": 30,
+          "targetDurationMinutes": 90,
           "topicBullets": [],
           "learningInsights": null,
-          "instructionMarkdown": "Solve three 1D DP problems, document the state definition dp[i], recurrence, base cases, and transition from memoization to tabulation.",
+          "instructionMarkdown": "It is easy to hear whether you understand a recurrence or only remember one. Start from the slow recursion, say what it repeats, then build the table.\n1. Solve three of the class problems, for example climbing-stairs, house-robber, coin-change, longest-increasing-subsequence and word-break. Get each accepted.\n2. For each, write the state dp[i] in one clear sentence and the recurrence in one line.\n3. Write the base cases and show one solution both as memoization and as a table.\n4. Give the time and space cost, and where possible reduce the space to a few variables.\n5. Test the edge cases: an amount or length of zero and an input with no valid answer.\nHand in: the accepted links, the state and recurrence for each, one memo-and-table pair and the complexity notes.\nGo further: for coin-change, recover which coins were chosen, not only their count.",
           "pluginData": null,
           "assignment": {
             "type": "optional_assignment",
-            "prompt": "Solve three 1D DP problems, document the state definition dp[i], recurrence, base cases, and transition from memoization to tabulation.",
+            "prompt": "It is easy to hear whether you understand a recurrence or only remember one. Start from the slow recursion, say what it repeats, then build the table.\n1. Solve three of the class problems, for example climbing-stairs, house-robber, coin-change, longest-increasing-subsequence and word-break. Get each accepted.\n2. For each, write the state dp[i] in one clear sentence and the recurrence in one line.\n3. Write the base cases and show one solution both as memoization and as a table.\n4. Give the time and space cost, and where possible reduce the space to a few variables.\n5. Test the edge cases: an amount or length of zero and an input with no valid answer.\nHand in: the accepted links, the state and recurrence for each, one memo-and-table pair and the complexity notes.\nGo further: for coin-change, recover which coins were chosen, not only their count.",
             "rubric": [
               {
                 "criterion": "State definition precision",
@@ -866,12 +866,12 @@
             "Reconstructing decisions vs counting combinations"
           ],
           "learningInsights": {
-            "whyLearn": "Class 11: 2D Dynamic Programming & Grid/String Recurrences establishes why 2D grid path counting and rolling 1D row optimization and Longest Common Subsequence (LCS) match/skip table matter in real professional work.",
+            "whyLearn": "Two inputs, one table: once a row stands for the first text and a column for the second, most of these tasks are filled in cell by cell. The inner loop that runs backwards then makes sense too, because each item may be used only once.",
             "practicalConnection": "Two-dimensional DP unifies string matching, grid traversal, and subset-sum partition interview questions.",
             "applications": [
-              "2D grid path counting and rolling 1D row optimization in production or applied projects",
-              "Longest Common Subsequence (LCS) match/skip table in production or applied projects",
-              "Edit Distance insert/delete/replace transitions in production or applied projects"
+              "Measure how many edits separate two spellings of a name",
+              "Count the shortest routes through a city grid with closed streets",
+              "Check whether a set of weights can be split evenly on two sides"
             ],
             "outcome": "Fill a 2D DP table for grid paths, LCS, edit distance and subset-sum problems."
           },
@@ -892,14 +892,14 @@
           "orderIndex": 4,
           "itemType": "assignment",
           "title": "Homework 11: 2D DP & Knapsack Transition Set",
-          "targetDurationMinutes": 30,
+          "targetDurationMinutes": 90,
           "topicBullets": [],
           "learningInsights": null,
-          "instructionMarkdown": "Solve three 2D DP problems including LCS/Edit Distance or Partition Subset Sum, explaining backwards iteration for 1D knapsack optimization.",
+          "instructionMarkdown": "Two inputs, one table: a row for the first string, a column for the second. Once the cell meaning is right, you fill it in step by step.\n1. Solve three of the class problems. One of them is target-sum or partition-equal-subset-sum; choose the others from unique-paths, longest-common-subsequence and edit-distance. Get each accepted.\n2. For each 2D problem, write what one cell dp[i][j] means and the recurrence that fills it.\n3. For the subset-sum or target-sum problem, write why the 1D version runs its inner loop backwards.\n4. Give the time and space cost of each.\n5. Test a small input by hand and compare it with your program's table.\nHand in: the accepted links, the cell meanings and recurrences, the backwards-loop reason and the hand-checked table.\nGo further: reconstruct the actual common subsequence for longest-common-subsequence from the table.",
           "pluginData": null,
           "assignment": {
             "type": "optional_assignment",
-            "prompt": "Solve three 2D DP problems including LCS/Edit Distance or Partition Subset Sum, explaining backwards iteration for 1D knapsack optimization.",
+            "prompt": "Two inputs, one table: a row for the first string, a column for the second. Once the cell meaning is right, you fill it in step by step.\n1. Solve three of the class problems. One of them is target-sum or partition-equal-subset-sum; choose the others from unique-paths, longest-common-subsequence and edit-distance. Get each accepted.\n2. For each 2D problem, write what one cell dp[i][j] means and the recurrence that fills it.\n3. For the subset-sum or target-sum problem, write why the 1D version runs its inner loop backwards.\n4. Give the time and space cost of each.\n5. Test a small input by hand and compare it with your program's table.\nHand in: the accepted links, the cell meanings and recurrences, the backwards-loop reason and the hand-checked table.\nGo further: reconstruct the actual common subsequence for longest-common-subsequence from the table.",
             "rubric": [
               {
                 "criterion": "2D state table correctness",
@@ -955,12 +955,12 @@
             "Handling touching vs strictly overlapping interval edges"
           ],
           "learningInsights": {
-            "whyLearn": "Class 12: Greedy Algorithms & Interval Scheduling establishes why Kadane's algorithm for maximum subarray sum and Greedy reach envelope for Jump Game matter in real professional work.",
+            "whyLearn": "Sort by start or sort by end: that small decision separates the right answer from one that only passes the examples. You will also meet cases where greed fails and you have to fall back on dynamic programming.",
             "practicalConnection": "Knowing when a local greedy invariant holds—especially on interval timelines—delivers O(n log n) solutions cleanly.",
             "applications": [
-              "Kadane's algorithm for maximum subarray sum in production or applied projects",
-              "Greedy reach envelope for Jump Game in production or applied projects",
-              "Sorting intervals by start time to merge/insert in production or applied projects"
+              "Merge overlapping bookings in a meeting calendar",
+              "Drop as few appointments as possible so that the rest do not clash",
+              "Find the stretch of days with the best total result in a sales table"
             ],
             "outcome": "Decide when a greedy rule is safe and solve interval, jump and maximum-subarray problems with it."
           },
@@ -981,14 +981,14 @@
           "orderIndex": 2,
           "itemType": "assignment",
           "title": "Homework 12: Greedy & Interval Sweep Set",
-          "targetDurationMinutes": 30,
+          "targetDurationMinutes": 75,
           "topicBullets": [],
           "learningInsights": null,
-          "instructionMarkdown": "Solve three greedy/interval problems, verify accepted submissions, and contrast why end-time sorting works for non-overlapping removals.",
+          "instructionMarkdown": "Sort by start or sort by end: that small choice separates a correct greedy from one that only passes the examples. Some cases still need dynamic programming.\n1. Solve three of the class problems: maximum-subarray, non-overlapping-intervals and one of jump-game, merge-intervals or insert-interval. Get each accepted.\n2. For each interval problem, write which key you sorted by, and show with a small example what goes wrong, or which extra rule you need, with the other key.\n3. For maximum-subarray, state the one-pass rule and why it never needs to look back.\n4. Name one case where a greedy choice is wrong and say what you would use instead.\n5. Give the time cost of each, including the sort.\nHand in: the accepted links, the sort-key reasons, the one-pass rule and the greedy-fails note.\nGo further: prove for non-overlapping-intervals that always keeping the interval that ends first is optimal.",
           "pluginData": null,
           "assignment": {
             "type": "optional_assignment",
-            "prompt": "Solve three greedy/interval problems, verify accepted submissions, and contrast why end-time sorting works for non-overlapping removals.",
+            "prompt": "Sort by start or sort by end: that small choice separates a correct greedy from one that only passes the examples. Some cases still need dynamic programming.\n1. Solve three of the class problems: maximum-subarray, non-overlapping-intervals and one of jump-game, merge-intervals or insert-interval. Get each accepted.\n2. For each interval problem, write which key you sorted by, and show with a small example what goes wrong, or which extra rule you need, with the other key.\n3. For maximum-subarray, state the one-pass rule and why it never needs to look back.\n4. Name one case where a greedy choice is wrong and say what you would use instead.\n5. Give the time cost of each, including the sort.\nHand in: the accepted links, the sort-key reasons, the one-pass rule and the greedy-fails note.\nGo further: prove for non-overlapping-intervals that always keeping the interval that ends first is optimal.",
             "rubric": [
               {
                 "criterion": "Sort key selection",
@@ -1020,12 +1020,12 @@
             "Communicating invariants and dry-running tricky edges aloud"
           ],
           "learningInsights": {
-            "whyLearn": "Class 13: Bit Manipulation & Timed Interview Synthesis establishes why XOR cancellation (a ^ a = 0) for unpaired/missing numbers and Brian Kernighan bit clearing n & (n - 1) matter in real professional work.",
+            "whyLearn": "Two equal numbers cancel out under XOR, which finds a missing ticket number without any extra memory. The timed part matters just as much: some people who know the answer still fail because they never get to testing it.",
             "practicalConnection": "Bitwise identities solve O(1)-space parity problems while structured interview pacing keeps you calm under 45-minute pressure.",
             "applications": [
-              "XOR cancellation (a ^ a = 0) for unpaired/missing numbers in production or applied projects",
-              "Brian Kernighan bit clearing n & (n - 1) in production or applied projects",
-              "DP bit counting relation bits[i >> 1] + (i & 1) in production or applied projects"
+              "Store eight yes or no settings in a single byte",
+              "Find the one badge number that was scanned only once",
+              "Rehearse 45 minutes with a clock: questions, simple idea, better idea, code, tests"
             ],
             "outcome": "Use XOR, masks and bit clearing, and pace a 45-minute interview from clarifying to testing."
           },
@@ -1046,14 +1046,14 @@
           "orderIndex": 4,
           "itemType": "assignment",
           "title": "Homework 13: Bitwise Tricks & Timed Mock Reflection",
-          "targetDurationMinutes": 30,
+          "targetDurationMinutes": 75,
           "topicBullets": [],
           "learningInsights": null,
-          "instructionMarkdown": "Solve three bit-manipulation problems in a timed 45-minute block, verify submissions, and write a concise post-mortem on communication and edge cases.",
+          "instructionMarkdown": "Two equal numbers cancel under XOR, which finds a missing value with no extra memory. The timed part matters too: some people who know the answer never reach the tests.\n1. Solve three of the class problems, for example single-number, number-of-1-bits, counting-bits, reverse-bits and missing-number, within a timed 45-minute block. Get each accepted.\n2. For each, write the bit identity you used, for example XOR of equal numbers is zero, or clearing the lowest set bit.\n3. Write a short post-mortem: where time went, what you said out loud, and the edge cases you traced by hand (zero, the largest value, one bit set).\n4. Note one place where you nearly made an off-by-one or sign mistake with bits.\nHand in: the accepted links, the bit identities, the timed post-mortem and the edge-case notes.\nGo further: store eight yes-or-no settings in a single byte and write the read and set operations.",
           "pluginData": null,
           "assignment": {
             "type": "optional_assignment",
-            "prompt": "Solve three bit-manipulation problems in a timed 45-minute block, verify submissions, and write a concise post-mortem on communication and edge cases.",
+            "prompt": "Two equal numbers cancel under XOR, which finds a missing value with no extra memory. The timed part matters too: some people who know the answer never reach the tests.\n1. Solve three of the class problems, for example single-number, number-of-1-bits, counting-bits, reverse-bits and missing-number, within a timed 45-minute block. Get each accepted.\n2. For each, write the bit identity you used, for example XOR of equal numbers is zero, or clearing the lowest set bit.\n3. Write a short post-mortem: where time went, what you said out loud, and the edge cases you traced by hand (zero, the largest value, one bit set).\n4. Note one place where you nearly made an off-by-one or sign mistake with bits.\nHand in: the accepted links, the bit identities, the timed post-mortem and the edge-case notes.\nGo further: store eight yes-or-no settings in a single byte and write the read and set operations.",
             "rubric": [
               {
                 "criterion": "Bitwise identity correctness",
@@ -1075,14 +1075,14 @@
           "orderIndex": 5,
           "itemType": "project",
           "title": "Project 03: 50-Problem Pattern Mastery Matrix",
-          "targetDurationMinutes": 90,
+          "targetDurationMinutes": 300,
           "topicBullets": [],
           "learningInsights": null,
-          "instructionMarkdown": "Compile a categorized 50-problem pattern workbook mapping problem signals to templates, Big-O bounds, and classic pitfalls across all 13 interview modules.",
+          "instructionMarkdown": "Compile a workbook that maps a problem's signals to the right pattern and template, so a new problem becomes quick to place. Across all thirteen classes.\n1. Collect fifty problems you have solved, grouped by pattern: arrays and hashing, two pointers, sliding window, stack, binary search, linked list, trees, tries and heaps, backtracking, graphs, 1D DP, 2D DP, greedy and intervals, and bit tricks.\n2. For each pattern, write the signals in a problem statement that point to it, for example \"sorted array\" or \"every window of size k\".\n3. For each pattern, give a short reference template and its typical time and space cost.\n4. For each pattern, list one classic pitfall and the invariant that avoids it.\n5. Add a one-page index that, given a signal, names the pattern to try first.\nHand in: the workbook as a document or repository, with the fifty problems grouped, the signals, templates, pitfalls and the index.\nGo further: for three problems, show two patterns that could solve them and explain which you would pick in an interview and why.",
           "pluginData": null,
           "assignment": {
             "type": "module_project",
-            "prompt": "Compile a categorized 50-problem pattern workbook mapping problem signals to templates, Big-O bounds, and classic pitfalls across all 13 interview modules.",
+            "prompt": "Compile a workbook that maps a problem's signals to the right pattern and template, so a new problem becomes quick to place. Across all thirteen classes.\n1. Collect fifty problems you have solved, grouped by pattern: arrays and hashing, two pointers, sliding window, stack, binary search, linked list, trees, tries and heaps, backtracking, graphs, 1D DP, 2D DP, greedy and intervals, and bit tricks.\n2. For each pattern, write the signals in a problem statement that point to it, for example \"sorted array\" or \"every window of size k\".\n3. For each pattern, give a short reference template and its typical time and space cost.\n4. For each pattern, list one classic pitfall and the invariant that avoids it.\n5. Add a one-page index that, given a signal, names the pattern to try first.\nHand in: the workbook as a document or repository, with the fifty problems grouped, the signals, templates, pitfalls and the index.\nGo further: for three problems, show two patterns that could solve them and explain which you would pick in an interview and why.",
             "rubric": [
               {
                 "criterion": "Pattern signal taxonomy",
@@ -1116,14 +1116,14 @@
           "orderIndex": 7,
           "itemType": "capstone",
           "title": "Final Capstone: Production-Grade Interview Pattern Portfolio",
-          "targetDurationMinutes": 120,
+          "targetDurationMinutes": 600,
           "topicBullets": [],
           "learningInsights": null,
-          "instructionMarkdown": "Submit your complete interview engineering portfolio featuring verified solutions across all 13 LeetCode pattern modules, documented invariants, unit-tested reference templates, and mock debrief reflections.",
+          "instructionMarkdown": "Assemble a portfolio that proves you can solve, explain and test interview problems across every pattern in the course. Choose C++ or Python.\n1. Include verified solutions across all thirteen pattern modules: arrays and hashing, two pointers and sliding window, stack, binary search, linked lists, trees, tries and heaps, backtracking, graphs, 1D DP, 2D DP, greedy and intervals, and bit manipulation. Aim for at least two problems per module.\n2. For each solution, document the approach, the invariant or state meaning, the time and space cost, and the edge cases you tested.\n3. Build a small set of reference templates (for example sliding window, binary search on answer, backtracking skeleton, graph traversal, DP table) and unit-test each.\n4. For four problems, add a step-by-step trace of a small input.\n5. For three problems, write a two-minute spoken-style walkthrough as in an interview, from the first idea through the tests.\n6. Write a short debrief: which patterns are solid, which still need work, and a weekly plan to close the gap.\n7. Verify every listed solution is accepted on LeetCode and link it.\nHand in: a repository or document with the solutions, the tested templates, the four traces, the three walkthroughs and the debrief.\nGo further: for one problem, present a slower and a faster solution and name the exact change that improved the cost, with its new bound.",
           "pluginData": null,
           "assignment": {
             "type": "final_capstone",
-            "prompt": "Submit your complete interview engineering portfolio featuring verified solutions across all 13 LeetCode pattern modules, documented invariants, unit-tested reference templates, and mock debrief reflections.",
+            "prompt": "Assemble a portfolio that proves you can solve, explain and test interview problems across every pattern in the course. Choose C++ or Python.\n1. Include verified solutions across all thirteen pattern modules: arrays and hashing, two pointers and sliding window, stack, binary search, linked lists, trees, tries and heaps, backtracking, graphs, 1D DP, 2D DP, greedy and intervals, and bit manipulation. Aim for at least two problems per module.\n2. For each solution, document the approach, the invariant or state meaning, the time and space cost, and the edge cases you tested.\n3. Build a small set of reference templates (for example sliding window, binary search on answer, backtracking skeleton, graph traversal, DP table) and unit-test each.\n4. For four problems, add a step-by-step trace of a small input.\n5. For three problems, write a two-minute spoken-style walkthrough as in an interview, from the first idea through the tests.\n6. Write a short debrief: which patterns are solid, which still need work, and a weekly plan to close the gap.\n7. Verify every listed solution is accepted on LeetCode and link it.\nHand in: a repository or document with the solutions, the tested templates, the four traces, the three walkthroughs and the debrief.\nGo further: for one problem, present a slower and a faster solution and name the exact change that improved the cost, with its new bound.",
             "rubric": [
               {
                 "criterion": "Full pattern breadth",

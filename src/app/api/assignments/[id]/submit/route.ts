@@ -38,8 +38,8 @@ export async function POST(request: Request, { params }: { params: Promise<{ id:
   if (!enrollment) return apiError(403, "NOT_ENROLLED", "Enroll in this course to submit its work.");
   const schedule = await getItemSchedule(session.user.id, assignment.moduleItemId).catch(() => null);
   if (!schedule || schedule.enrollmentId !== enrollment.id || schedule.unlockAt.getTime() > Date.now()) return apiError(403, "LOCKED", "This lesson is still locked.");
-  if (schedule.homeworkLock) {
-    return apiError(403, "HOMEWORK_REQUIRED", schedule.homeworkLock.message);
+  if (schedule.projectLock) {
+    return apiError(403, "PROJECT_REQUIRED", schedule.projectLock.message);
   }
 
   const body = await request.json().catch(() => null);

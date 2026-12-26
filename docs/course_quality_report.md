@@ -994,451 +994,451 @@ All courses require editorial review. The publication check recomputes the revis
 
 ### PL-ARA-101
 
-- M01 (দিন ১–৭): আরবি অক্ষর, হরকত, তানভীন, সুকুন ও শাদ্দাহ / Day 01: আরবি বর্ণমালা পরিচিতি: ২৮টি অক্ষর — review teaching language, topic coverage and playlist quality.
-- M01 (দিন ১–৭): আরবি অক্ষর, হরকত, তানভীন, সুকুন ও শাদ্দাহ / Day 01: আরবি বর্ণমালা পরিচিতি: ২৮টি অক্ষর — confirm teaching language and approve SLOOXcDEfr4
-- M01 (দিন ১–৭): আরবি অক্ষর, হরকত, তানভীন, সুকুন ও শাদ্দাহ / Day 01: আরবি বর্ণমালা পরিচিতি: ২৮টি অক্ষর — confirm teaching language and approve DSMI5nmKVmE
-- M01 (দিন ১–৭): আরবি অক্ষর, হরকত, তানভীন, সুকুন ও শাদ্দাহ / Day 01: আরবি বর্ণমালা পরিচিতি: ২৮টি অক্ষর — confirm teaching language and approve ICnTD0kGb0Y
-- M01 (দিন ১–৭): আরবি অক্ষর, হরকত, তানভীন, সুকুন ও শাদ্দাহ / Day 02: অক্ষরের রূপ: আলাদা, শুরু, মধ্য, শেষ — review teaching language, topic coverage and playlist quality.
-- M01 (দিন ১–৭): আরবি অক্ষর, হরকত, তানভীন, সুকুন ও শাদ্দাহ / Day 02: অক্ষরের রূপ: আলাদা, শুরু, মধ্য, শেষ — confirm teaching language and approve 0FpqFZlmvhE
-- M01 (দিন ১–৭): আরবি অক্ষর, হরকত, তানভীন, সুকুন ও শাদ্দাহ / Day 02: অক্ষরের রূপ: আলাদা, শুরু, মধ্য, শেষ — confirm teaching language and approve M0awygRqI0g
-- M01 (দিন ১–৭): আরবি অক্ষর, হরকত, তানভীন, সুকুন ও শাদ্দাহ / Day 02: অক্ষরের রূপ: আলাদা, শুরু, মধ্য, শেষ — confirm teaching language and approve CAZiRbfsEm0
-- M01 (দিন ১–৭): আরবি অক্ষর, হরকত, তানভীন, সুকুন ও শাদ্দাহ / Day 03: হরকত: ফাতহা, কাসরা, দাম্মা — review teaching language, topic coverage and playlist quality.
-- M01 (দিন ১–৭): আরবি অক্ষর, হরকত, তানভীন, সুকুন ও শাদ্দাহ / Day 03: হরকত: ফাতহা, কাসরা, দাম্মা — confirm teaching language and approve upFLVOImuwg
-- M01 (দিন ১–৭): আরবি অক্ষর, হরকত, তানভীন, সুকুন ও শাদ্দাহ / Day 03: হরকত: ফাতহা, কাসরা, দাম্মা — confirm teaching language and approve b_sN1Cx_OKg
-- M01 (দিন ১–৭): আরবি অক্ষর, হরকত, তানভীন, সুকুন ও শাদ্দাহ / Day 03: হরকত: ফাতহা, কাসরা, দাম্মা — confirm teaching language and approve wdyOzxGQ1Ww
-- M01 (দিন ১–৭): আরবি অক্ষর, হরকত, তানভীন, সুকুন ও শাদ্দাহ / Day 04: তানভীন, সুকুন ও শাদ্দাহ — review teaching language, topic coverage and playlist quality.
-- M01 (দিন ১–৭): আরবি অক্ষর, হরকত, তানভীন, সুকুন ও শাদ্দাহ / Day 04: তানভীন, সুকুন ও শাদ্দাহ — confirm teaching language and approve lhxHSOHSz30
-- M01 (দিন ১–৭): আরবি অক্ষর, হরকত, তানভীন, সুকুন ও শাদ্দাহ / Day 04: তানভীন, সুকুন ও শাদ্দাহ — confirm teaching language and approve osOnG7UiOPM
-- M01 (দিন ১–৭): আরবি অক্ষর, হরকত, তানভীন, সুকুন ও শাদ্দাহ / Day 04: তানভীন, সুকুন ও শাদ্দাহ — confirm teaching language and approve wldLev9wHXw
-- M01 (দিন ১–৭): আরবি অক্ষর, হরকত, তানভীন, সুকুন ও শাদ্দাহ / Day 05: সংযুক্ত অক্ষর ও অ-সংযোগকারী — review teaching language, topic coverage and playlist quality.
-- M01 (দিন ১–৭): আরবি অক্ষর, হরকত, তানভীন, সুকুন ও শাদ্দাহ / Day 05: সংযুক্ত অক্ষর ও অ-সংযোগকারী — confirm teaching language and approve laZzO1vZDwQ
-- M01 (দিন ১–৭): আরবি অক্ষর, হরকত, তানভীন, সুকুন ও শাদ্দাহ / Day 05: সংযুক্ত অক্ষর ও অ-সংযোগকারী — confirm teaching language and approve d0MmPwqk39k
-- M01 (দিন ১–৭): আরবি অক্ষর, হরকত, তানভীন, সুকুন ও শাদ্দাহ / Day 05: সংযুক্ত অক্ষর ও অ-সংযোগকারী — confirm teaching language and approve X9Y7eJn-IvQ
-- M01 (দিন ১–৭): আরবি অক্ষর, হরকত, তানভীন, সুকুন ও শাদ্দাহ / Day 06: ছোট হরকতযুক্ত শব্দ জোরে পড়া — review teaching language, topic coverage and playlist quality.
-- M01 (দিন ১–৭): আরবি অক্ষর, হরকত, তানভীন, সুকুন ও শাদ্দাহ / Day 06: ছোট হরকতযুক্ত শব্দ জোরে পড়া — confirm teaching language and approve SYJYd6WXR3o
-- M01 (দিন ১–৭): আরবি অক্ষর, হরকত, তানভীন, সুকুন ও শাদ্দাহ / Day 06: ছোট হরকতযুক্ত শব্দ জোরে পড়া — confirm teaching language and approve 2P7S4VWPhLE
-- M01 (দিন ১–৭): আরবি অক্ষর, হরকত, তানভীন, সুকুন ও শাদ্দাহ / Day 06: ছোট হরকতযুক্ত শব্দ জোরে পড়া — confirm teaching language and approve sRxNxcmmEU0
-- M01 (দিন ১–৭): আরবি অক্ষর, হরকত, তানভীন, সুকুন ও শাদ্দাহ / Day 07: লিপি ও হরকত পাঠ ড্রিল — review teaching language, topic coverage and playlist quality.
-- M01 (দিন ১–৭): আরবি অক্ষর, হরকত, তানভীন, সুকুন ও শাদ্দাহ / Day 07: লিপি ও হরকত পাঠ ড্রিল — confirm teaching language and approve ySd13-U9lus
-- M01 (দিন ১–৭): আরবি অক্ষর, হরকত, তানভীন, সুকুন ও শাদ্দাহ / Day 07: লিপি ও হরকত পাঠ ড্রিল — confirm teaching language and approve PeH4dm_W5YU
-- M01 (দিন ১–৭): আরবি অক্ষর, হরকত, তানভীন, সুকুন ও শাদ্দাহ / Day 07: লিপি ও হরকত পাঠ ড্রিল — confirm teaching language and approve Y6sL2g0OMMo
-- M01 (দিন ১–৭): আরবি অক্ষর, হরকত, তানভীন, সুকুন ও শাদ্দাহ / Quiz 01: আরবি অক্ষর, হরকত, তানভীন, সুকুন ও শাদ্দাহ (৯০% গেট) — review the draft questions and confirm their educational accuracy.
-- M02 (দিন ৮–১৫): সূর্য/চন্দ্র অক্ষর, মাখারিজ, অভিবাদন ও পরিচয় / Day 08: সূর্য ও চন্দ্র অক্ষর (الشمسية والقمرية) — review teaching language, topic coverage and playlist quality.
-- M02 (দিন ৮–১৫): সূর্য/চন্দ্র অক্ষর, মাখারিজ, অভিবাদন ও পরিচয় / Day 08: সূর্য ও চন্দ্র অক্ষর (الشمسية والقمرية) — confirm teaching language and approve kPXrfJrNAvA
-- M02 (দিন ৮–১৫): সূর্য/চন্দ্র অক্ষর, মাখারিজ, অভিবাদন ও পরিচয় / Day 08: সূর্য ও চন্দ্র অক্ষর (الشمسية والقمرية) — confirm teaching language and approve vCyCaK_qpdA
-- M02 (দিন ৮–১৫): সূর্য/চন্দ্র অক্ষর, মাখারিজ, অভিবাদন ও পরিচয় / Day 08: সূর্য ও চন্দ্র অক্ষর (الشمسية والقمرية) — confirm teaching language and approve 0Mx30JjF8G4
-- M02 (দিন ৮–১৫): সূর্য/চন্দ্র অক্ষর, মাখারিজ, অভিবাদন ও পরিচয় / Day 09: জোরালো ব্যঞ্জন ও মাখারিজ উচ্চারণ — review teaching language, topic coverage and playlist quality.
-- M02 (দিন ৮–১৫): সূর্য/চন্দ্র অক্ষর, মাখারিজ, অভিবাদন ও পরিচয় / Day 09: জোরালো ব্যঞ্জন ও মাখারিজ উচ্চারণ — confirm teaching language and approve Nz7BUoOpcXA
-- M02 (দিন ৮–১৫): সূর্য/চন্দ্র অক্ষর, মাখারিজ, অভিবাদন ও পরিচয় / Day 09: জোরালো ব্যঞ্জন ও মাখারিজ উচ্চারণ — confirm teaching language and approve I1BEoHQzK8E
-- M02 (দিন ৮–১৫): সূর্য/চন্দ্র অক্ষর, মাখারিজ, অভিবাদন ও পরিচয় / Day 09: জোরালো ব্যঞ্জন ও মাখারিজ উচ্চারণ — confirm teaching language and approve mbwm1L_M9Ys
-- M02 (দিন ৮–১৫): সূর্য/চন্দ্র অক্ষর, মাখারিজ, অভিবাদন ও পরিচয় / Day 09: জোরালো ব্যঞ্জন ও মাখারিজ উচ্চারণ — confirm teaching language and approve H8ZYySphV1E
-- M02 (দিন ৮–১৫): সূর্য/চন্দ্র অক্ষর, মাখারিজ, অভিবাদন ও পরিচয় / Day 10: গলার অক্ষর ও উচ্চারণের স্পষ্টতা — review teaching language, topic coverage and playlist quality.
-- M02 (দিন ৮–১৫): সূর্য/চন্দ্র অক্ষর, মাখারিজ, অভিবাদন ও পরিচয় / Day 10: গলার অক্ষর ও উচ্চারণের স্পষ্টতা — confirm teaching language and approve LqfGa4iTpcA
-- M02 (দিন ৮–১৫): সূর্য/চন্দ্র অক্ষর, মাখারিজ, অভিবাদন ও পরিচয় / Day 10: গলার অক্ষর ও উচ্চারণের স্পষ্টতা — confirm teaching language and approve 2xeoijRQ5t8
-- M02 (দিন ৮–১৫): সূর্য/চন্দ্র অক্ষর, মাখারিজ, অভিবাদন ও পরিচয় / Day 10: গলার অক্ষর ও উচ্চারণের স্পষ্টতা — confirm teaching language and approve sC1fp-YRoAE
-- M02 (দিন ৮–১৫): সূর্য/চন্দ্র অক্ষর, মাখারিজ, অভিবাদন ও পরিচয় / Day 11: অভিবাদন ও পরিচয় — review teaching language, topic coverage and playlist quality.
-- M02 (দিন ৮–১৫): সূর্য/চন্দ্র অক্ষর, মাখারিজ, অভিবাদন ও পরিচয় / Day 11: অভিবাদন ও পরিচয় — confirm teaching language and approve Y_fYRxpvhgk
-- M02 (দিন ৮–১৫): সূর্য/চন্দ্র অক্ষর, মাখারিজ, অভিবাদন ও পরিচয় / Day 11: অভিবাদন ও পরিচয় — confirm teaching language and approve lcQo_XHIRTo
-- M02 (দিন ৮–১৫): সূর্য/চন্দ্র অক্ষর, মাখারিজ, অভিবাদন ও পরিচয় / Day 11: অভিবাদন ও পরিচয় — confirm teaching language and approve eYW3VW0lnHw
-- M02 (দিন ৮–১৫): সূর্য/চন্দ্র অক্ষর, মাখারিজ, অভিবাদন ও পরিচয় / Day 12: ভদ্রতা ও সাংস্কৃতিক অভিবাদন — review teaching language, topic coverage and playlist quality.
-- M02 (দিন ৮–১৫): সূর্য/চন্দ্র অক্ষর, মাখারিজ, অভিবাদন ও পরিচয় / Day 12: ভদ্রতা ও সাংস্কৃতিক অভিবাদন — confirm teaching language and approve ASevlAYIyfw
-- M02 (দিন ৮–১৫): সূর্য/চন্দ্র অক্ষর, মাখারিজ, অভিবাদন ও পরিচয় / Day 12: ভদ্রতা ও সাংস্কৃতিক অভিবাদন — confirm teaching language and approve gpBVkA7L4JQ
-- M02 (দিন ৮–১৫): সূর্য/চন্দ্র অক্ষর, মাখারিজ, অভিবাদন ও পরিচয় / Day 12: ভদ্রতা ও সাংস্কৃতিক অভিবাদন — confirm teaching language and approve vM57ZAYbshk
-- M02 (দিন ৮–১৫): সূর্য/চন্দ্র অক্ষর, মাখারিজ, অভিবাদন ও পরিচয় / Day 13: নিজের পরিচয় ও নাম জিজ্ঞাসা — review teaching language, topic coverage and playlist quality.
-- M02 (দিন ৮–১৫): সূর্য/চন্দ্র অক্ষর, মাখারিজ, অভিবাদন ও পরিচয় / Day 13: নিজের পরিচয় ও নাম জিজ্ঞাসা — confirm teaching language and approve 3bWEoIS2Teg
-- M02 (দিন ৮–১৫): সূর্য/চন্দ্র অক্ষর, মাখারিজ, অভিবাদন ও পরিচয় / Day 13: নিজের পরিচয় ও নাম জিজ্ঞাসা — confirm teaching language and approve TVRfyrjSucs
-- M02 (দিন ৮–১৫): সূর্য/চন্দ্র অক্ষর, মাখারিজ, অভিবাদন ও পরিচয় / Day 13: নিজের পরিচয় ও নাম জিজ্ঞাসা — confirm teaching language and approve RBhZ7gKOt0g
-- M02 (দিন ৮–১৫): সূর্য/চন্দ্র অক্ষর, মাখারিজ, অভিবাদন ও পরিচয় / Day 14: স্থানীয় অভিবাদন শোনা — review teaching language, topic coverage and playlist quality.
-- M02 (দিন ৮–১৫): সূর্য/চন্দ্র অক্ষর, মাখারিজ, অভিবাদন ও পরিচয় / Day 14: স্থানীয় অভিবাদন শোনা — confirm teaching language and approve 2MqMNFgloeM
-- M02 (দিন ৮–১৫): সূর্য/চন্দ্র অক্ষর, মাখারিজ, অভিবাদন ও পরিচয় / Day 14: স্থানীয় অভিবাদন শোনা — confirm teaching language and approve lVl7zw3eE9U
-- M02 (দিন ৮–১৫): সূর্য/চন্দ্র অক্ষর, মাখারিজ, অভিবাদন ও পরিচয় / Day 14: স্থানীয় অভিবাদন শোনা — confirm teaching language and approve IJTtZmy0j0A
-- M02 (দিন ৮–১৫): সূর্য/চন্দ্র অক্ষর, মাখারিজ, অভিবাদন ও পরিচয় / Day 15: অভিবাদন ও পরিচয় রোলপ্লে — review teaching language, topic coverage and playlist quality.
-- M02 (দিন ৮–১৫): সূর্য/চন্দ্র অক্ষর, মাখারিজ, অভিবাদন ও পরিচয় / Day 15: অভিবাদন ও পরিচয় রোলপ্লে — confirm teaching language and approve hjWu9Y9oJZ4
-- M02 (দিন ৮–১৫): সূর্য/চন্দ্র অক্ষর, মাখারিজ, অভিবাদন ও পরিচয় / Day 15: অভিবাদন ও পরিচয় রোলপ্লে — confirm teaching language and approve Jv8tdRMkpDo
-- M02 (দিন ৮–১৫): সূর্য/চন্দ্র অক্ষর, মাখারিজ, অভিবাদন ও পরিচয় / Day 15: অভিবাদন ও পরিচয় রোলপ্লে — confirm teaching language and approve OYjcRxXk02c
-- M02 (দিন ৮–১৫): সূর্য/চন্দ্র অক্ষর, মাখারিজ, অভিবাদন ও পরিচয় / Quiz 02: সূর্য/চন্দ্র অক্ষর, মাখারিজ, অভিবাদন ও পরিচয় (৯০% গেট) — review the draft questions and confirm their educational accuracy.
-- M03 (দিন ১৬–২২): লিঙ্গ, একবচন/দ্বিবচন/বহুবচন, সর্বনাম ও ইদাফা / Day 16: ব্যাকরণিক লিঙ্গ: পুংলিঙ্গ ও স্ত্রীলিঙ্গ — review teaching language, topic coverage and playlist quality.
-- M03 (দিন ১৬–২২): লিঙ্গ, একবচন/দ্বিবচন/বহুবচন, সর্বনাম ও ইদাফা / Day 16: ব্যাকরণিক লিঙ্গ: পুংলিঙ্গ ও স্ত্রীলিঙ্গ — confirm teaching language and approve UT7ph2F-x1Y
-- M03 (দিন ১৬–২২): লিঙ্গ, একবচন/দ্বিবচন/বহুবচন, সর্বনাম ও ইদাফা / Day 16: ব্যাকরণিক লিঙ্গ: পুংলিঙ্গ ও স্ত্রীলিঙ্গ — confirm teaching language and approve QPgKHsb9P2c
-- M03 (দিন ১৬–২২): লিঙ্গ, একবচন/দ্বিবচন/বহুবচন, সর্বনাম ও ইদাফা / Day 16: ব্যাকরণিক লিঙ্গ: পুংলিঙ্গ ও স্ত্রীলিঙ্গ — confirm teaching language and approve pKGVTmJiqII
-- M03 (দিন ১৬–২২): লিঙ্গ, একবচন/দ্বিবচন/বহুবচন, সর্বনাম ও ইদাফা / Day 16: ব্যাকরণিক লিঙ্গ: পুংলিঙ্গ ও স্ত্রীলিঙ্গ — confirm teaching language and approve z6tIcdhFhsE
-- M03 (দিন ১৬–২২): লিঙ্গ, একবচন/দ্বিবচন/বহুবচন, সর্বনাম ও ইদাফা / Day 17: একবচন, দ্বিবচন ও বহুবচন — review teaching language, topic coverage and playlist quality.
-- M03 (দিন ১৬–২২): লিঙ্গ, একবচন/দ্বিবচন/বহুবচন, সর্বনাম ও ইদাফা / Day 17: একবচন, দ্বিবচন ও বহুবচন — confirm teaching language and approve uR4b1demKCI
-- M03 (দিন ১৬–২২): লিঙ্গ, একবচন/দ্বিবচন/বহুবচন, সর্বনাম ও ইদাফা / Day 17: একবচন, দ্বিবচন ও বহুবচন — confirm teaching language and approve R5YXDYM9JNc
-- M03 (দিন ১৬–২২): লিঙ্গ, একবচন/দ্বিবচন/বহুবচন, সর্বনাম ও ইদাফা / Day 17: একবচন, দ্বিবচন ও বহুবচন — confirm teaching language and approve qfglnI0lKi8
-- M03 (দিন ১৬–২২): লিঙ্গ, একবচন/দ্বিবচন/বহুবচন, সর্বনাম ও ইদাফা / Day 18: সংযুক্ত অধিকারসূচক সর্বনাম — review teaching language, topic coverage and playlist quality.
-- M03 (দিন ১৬–২২): লিঙ্গ, একবচন/দ্বিবচন/বহুবচন, সর্বনাম ও ইদাফা / Day 18: সংযুক্ত অধিকারসূচক সর্বনাম — confirm teaching language and approve x-BgkBgPcgs
-- M03 (দিন ১৬–২২): লিঙ্গ, একবচন/দ্বিবচন/বহুবচন, সর্বনাম ও ইদাফা / Day 18: সংযুক্ত অধিকারসূচক সর্বনাম — confirm teaching language and approve yH1TGi2dCSQ
-- M03 (দিন ১৬–২২): লিঙ্গ, একবচন/দ্বিবচন/বহুবচন, সর্বনাম ও ইদাফা / Day 18: সংযুক্ত অধিকারসূচক সর্বনাম — confirm teaching language and approve IOiVohk11SQ
-- M03 (দিন ১৬–২২): লিঙ্গ, একবচন/দ্বিবচন/বহুবচন, সর্বনাম ও ইদাফা / Day 19: ইদাফা গঠন (الإضافة) — review teaching language, topic coverage and playlist quality.
-- M03 (দিন ১৬–২২): লিঙ্গ, একবচন/দ্বিবচন/বহুবচন, সর্বনাম ও ইদাফা / Day 19: ইদাফা গঠন (الإضافة) — confirm teaching language and approve iv6ohg7yXaw
-- M03 (দিন ১৬–২২): লিঙ্গ, একবচন/দ্বিবচন/বহুবচন, সর্বনাম ও ইদাফা / Day 19: ইদাফা গঠন (الإضافة) — confirm teaching language and approve xFIBfFaGRR8
-- M03 (দিন ১৬–২২): লিঙ্গ, একবচন/দ্বিবচন/বহুবচন, সর্বনাম ও ইদাফা / Day 19: ইদাফা গঠন (الإضافة) — confirm teaching language and approve PIFQaiu8T9U
-- M03 (দিন ১৬–২২): লিঙ্গ, একবচন/দ্বিবচন/বহুবচন, সর্বনাম ও ইদাফা / Day 20: নির্দেশক ও সর্বনাম — review teaching language, topic coverage and playlist quality.
-- M03 (দিন ১৬–২২): লিঙ্গ, একবচন/দ্বিবচন/বহুবচন, সর্বনাম ও ইদাফা / Day 20: নির্দেশক ও সর্বনাম — confirm teaching language and approve K6sV4Azdceo
-- M03 (দিন ১৬–২২): লিঙ্গ, একবচন/দ্বিবচন/বহুবচন, সর্বনাম ও ইদাফা / Day 20: নির্দেশক ও সর্বনাম — confirm teaching language and approve eXIPy-Lz_88
-- M03 (দিন ১৬–২২): লিঙ্গ, একবচন/দ্বিবচন/বহুবচন, সর্বনাম ও ইদাফা / Day 20: নির্দেশক ও সর্বনাম — confirm teaching language and approve _DJug9zbgCI
-- M03 (দিন ১৬–২২): লিঙ্গ, একবচন/দ্বিবচন/বহুবচন, সর্বনাম ও ইদাফা / Day 20: নির্দেশক ও সর্বনাম — confirm teaching language and approve gIl7StHETIU
-- M03 (দিন ১৬–২২): লিঙ্গ, একবচন/দ্বিবচন/বহুবচন, সর্বনাম ও ইদাফা / Day 21: সর্বনাম দিয়ে পরিবার বর্ণনা — review teaching language, topic coverage and playlist quality.
-- M03 (দিন ১৬–২২): লিঙ্গ, একবচন/দ্বিবচন/বহুবচন, সর্বনাম ও ইদাফা / Day 21: সর্বনাম দিয়ে পরিবার বর্ণনা — confirm teaching language and approve I-M62qXcYr8
-- M03 (দিন ১৬–২২): লিঙ্গ, একবচন/দ্বিবচন/বহুবচন, সর্বনাম ও ইদাফা / Day 21: সর্বনাম দিয়ে পরিবার বর্ণনা — confirm teaching language and approve XCr0yWZqtZ0
-- M03 (দিন ১৬–২২): লিঙ্গ, একবচন/দ্বিবচন/বহুবচন, সর্বনাম ও ইদাফা / Day 21: সর্বনাম দিয়ে পরিবার বর্ণনা — confirm teaching language and approve thO1A4uyFko
-- M03 (দিন ১৬–২২): লিঙ্গ, একবচন/দ্বিবচন/বহুবচন, সর্বনাম ও ইদাফা / Day 22: পরিবার ও মালিকানা স্পিকিং ড্রিল — review teaching language, topic coverage and playlist quality.
-- M03 (দিন ১৬–২২): লিঙ্গ, একবচন/দ্বিবচন/বহুবচন, সর্বনাম ও ইদাফা / Day 22: পরিবার ও মালিকানা স্পিকিং ড্রিল — confirm teaching language and approve GFx8VRLY0fs
-- M03 (দিন ১৬–২২): লিঙ্গ, একবচন/দ্বিবচন/বহুবচন, সর্বনাম ও ইদাফা / Day 22: পরিবার ও মালিকানা স্পিকিং ড্রিল — confirm teaching language and approve -2yG1-8_UKU
-- M03 (দিন ১৬–২২): লিঙ্গ, একবচন/দ্বিবচন/বহুবচন, সর্বনাম ও ইদাফা / Day 22: পরিবার ও মালিকানা স্পিকিং ড্রিল — confirm teaching language and approve UyoxpDPc5h0
-- M03 (দিন ১৬–২২): লিঙ্গ, একবচন/দ্বিবচন/বহুবচন, সর্বনাম ও ইদাফা / Day 22: পরিবার ও মালিকানা স্পিকিং ড্রিল — confirm teaching language and approve _KPLfeHCJak
-- M03 (দিন ১৬–২২): লিঙ্গ, একবচন/দ্বিবচন/বহুবচন, সর্বনাম ও ইদাফা / Quiz 03: লিঙ্গ, একবচন/দ্বিবচন/বহুবচন, সর্বনাম ও ইদাফা (৯০% গেট) — review the draft questions and confirm their educational accuracy.
-- M04 (দিন ২৩–৩০): সংখ্যা, সময়, অব্যয় ও দৈনন্দিন টিকে থাকা / Day 23: সংখ্যা ১–২০ ও গণনা — review teaching language, topic coverage and playlist quality.
-- M04 (দিন ২৩–৩০): সংখ্যা, সময়, অব্যয় ও দৈনন্দিন টিকে থাকা / Day 23: সংখ্যা ১–২০ ও গণনা — confirm teaching language and approve 7XC5GI845F4
-- M04 (দিন ২৩–৩০): সংখ্যা, সময়, অব্যয় ও দৈনন্দিন টিকে থাকা / Day 23: সংখ্যা ১–২০ ও গণনা — confirm teaching language and approve 8tLR7neULYY
-- M04 (দিন ২৩–৩০): সংখ্যা, সময়, অব্যয় ও দৈনন্দিন টিকে থাকা / Day 23: সংখ্যা ১–২০ ও গণনা — confirm teaching language and approve U-Dqg_OVOaw
-- M04 (দিন ২৩–৩০): সংখ্যা, সময়, অব্যয় ও দৈনন্দিন টিকে থাকা / Day 24: দশক, শতক ও দাম — review teaching language, topic coverage and playlist quality.
-- M04 (দিন ২৩–৩০): সংখ্যা, সময়, অব্যয় ও দৈনন্দিন টিকে থাকা / Day 24: দশক, শতক ও দাম — confirm teaching language and approve O5bCM8cRQiY
-- M04 (দিন ২৩–৩০): সংখ্যা, সময়, অব্যয় ও দৈনন্দিন টিকে থাকা / Day 24: দশক, শতক ও দাম — confirm teaching language and approve 0yfDH1MYdtY
-- M04 (দিন ২৩–৩০): সংখ্যা, সময়, অব্যয় ও দৈনন্দিন টিকে থাকা / Day 24: দশক, শতক ও দাম — confirm teaching language and approve 2oKmzgBlS00
-- M04 (দিন ২৩–৩০): সংখ্যা, সময়, অব্যয় ও দৈনন্দিন টিকে থাকা / Day 25: সময় বলা ও সপ্তাহের দিন — review teaching language, topic coverage and playlist quality.
-- M04 (দিন ২৩–৩০): সংখ্যা, সময়, অব্যয় ও দৈনন্দিন টিকে থাকা / Day 25: সময় বলা ও সপ্তাহের দিন — confirm teaching language and approve j6D9IkLF1nA
-- M04 (দিন ২৩–৩০): সংখ্যা, সময়, অব্যয় ও দৈনন্দিন টিকে থাকা / Day 25: সময় বলা ও সপ্তাহের দিন — confirm teaching language and approve kKMxiRp7Pr8
-- M04 (দিন ২৩–৩০): সংখ্যা, সময়, অব্যয় ও দৈনন্দিন টিকে থাকা / Day 25: সময় বলা ও সপ্তাহের দিন — confirm teaching language and approve 7K37vmUiHwU
-- M04 (দিন ২৩–৩০): সংখ্যা, সময়, অব্যয় ও দৈনন্দিন টিকে থাকা / Day 26: অব্যয় في, من, إلى, على — review teaching language, topic coverage and playlist quality.
-- M04 (দিন ২৩–৩০): সংখ্যা, সময়, অব্যয় ও দৈনন্দিন টিকে থাকা / Day 26: অব্যয় في, من, إلى, على — confirm teaching language and approve 2D6q9SingyU
-- M04 (দিন ২৩–৩০): সংখ্যা, সময়, অব্যয় ও দৈনন্দিন টিকে থাকা / Day 26: অব্যয় في, من, إلى, على — confirm teaching language and approve kd8_4JL6iEw
-- M04 (দিন ২৩–৩০): সংখ্যা, সময়, অব্যয় ও দৈনন্দিন টিকে থাকা / Day 26: অব্যয় في, من, إلى, على — confirm teaching language and approve 0eqXibae58o
-- M04 (দিন ২৩–৩০): সংখ্যা, সময়, অব্যয় ও দৈনন্দিন টিকে থাকা / Day 27: সুক ও ক্যাফের কথোপকথন — review teaching language, topic coverage and playlist quality.
-- M04 (দিন ২৩–৩০): সংখ্যা, সময়, অব্যয় ও দৈনন্দিন টিকে থাকা / Day 27: সুক ও ক্যাফের কথোপকথন — confirm teaching language and approve IireHPQW3rY
-- M04 (দিন ২৩–৩০): সংখ্যা, সময়, অব্যয় ও দৈনন্দিন টিকে থাকা / Day 27: সুক ও ক্যাফের কথোপকথন — confirm teaching language and approve rsUnFCx8Rp8
-- M04 (দিন ২৩–৩০): সংখ্যা, সময়, অব্যয় ও দৈনন্দিন টিকে থাকা / Day 27: সুক ও ক্যাফের কথোপকথন — confirm teaching language and approve hSluSRWkj-4
-- M04 (দিন ২৩–৩০): সংখ্যা, সময়, অব্যয় ও দৈনন্দিন টিকে থাকা / Day 28: ট্যাক্সি ও দিক জিজ্ঞাসা — review teaching language, topic coverage and playlist quality.
-- M04 (দিন ২৩–৩০): সংখ্যা, সময়, অব্যয় ও দৈনন্দিন টিকে থাকা / Day 28: ট্যাক্সি ও দিক জিজ্ঞাসা — confirm teaching language and approve 18qvT5tEmvw
-- M04 (দিন ২৩–৩০): সংখ্যা, সময়, অব্যয় ও দৈনন্দিন টিকে থাকা / Day 28: ট্যাক্সি ও দিক জিজ্ঞাসা — confirm teaching language and approve OJrCjlY1sXc
-- M04 (দিন ২৩–৩০): সংখ্যা, সময়, অব্যয় ও দৈনন্দিন টিকে থাকা / Day 28: ট্যাক্সি ও দিক জিজ্ঞাসা — confirm teaching language and approve Ycy9QAQ-SJE
-- M04 (দিন ২৩–৩০): সংখ্যা, সময়, অব্যয় ও দৈনন্দিন টিকে থাকা / Day 29: দৈনন্দিন টিকে থাকার অনুরোধ — review teaching language, topic coverage and playlist quality.
-- M04 (দিন ২৩–৩০): সংখ্যা, সময়, অব্যয় ও দৈনন্দিন টিকে থাকা / Day 29: দৈনন্দিন টিকে থাকার অনুরোধ — confirm teaching language and approve SJcaJ9lfpjw
-- M04 (দিন ২৩–৩০): সংখ্যা, সময়, অব্যয় ও দৈনন্দিন টিকে থাকা / Day 29: দৈনন্দিন টিকে থাকার অনুরোধ — confirm teaching language and approve 2eIr1QQoMVs
-- M04 (দিন ২৩–৩০): সংখ্যা, সময়, অব্যয় ও দৈনন্দিন টিকে থাকা / Day 29: দৈনন্দিন টিকে থাকার অনুরোধ — confirm teaching language and approve BuAzW7NvquQ
-- M04 (দিন ২৩–৩০): সংখ্যা, সময়, অব্যয় ও দৈনন্দিন টিকে থাকা / Day 29: দৈনন্দিন টিকে থাকার অনুরোধ — confirm teaching language and approve SbWE9ni_3gU
-- M04 (দিন ২৩–৩০): সংখ্যা, সময়, অব্যয় ও দৈনন্দিন টিকে থাকা / Day 30: সুক, ক্যাফে ও ট্যাক্সি রোলপ্লে — review teaching language, topic coverage and playlist quality.
-- M04 (দিন ২৩–৩০): সংখ্যা, সময়, অব্যয় ও দৈনন্দিন টিকে থাকা / Day 30: সুক, ক্যাফে ও ট্যাক্সি রোলপ্লে — confirm teaching language and approve tks6W5I1YWk
-- M04 (দিন ২৩–৩০): সংখ্যা, সময়, অব্যয় ও দৈনন্দিন টিকে থাকা / Day 30: সুক, ক্যাফে ও ট্যাক্সি রোলপ্লে — confirm teaching language and approve 9ExwrGgKBXo
-- M04 (দিন ২৩–৩০): সংখ্যা, সময়, অব্যয় ও দৈনন্দিন টিকে থাকা / Day 30: সুক, ক্যাফে ও ট্যাক্সি রোলপ্লে — confirm teaching language and approve 8v8HGHpF84c
-- M04 (দিন ২৩–৩০): সংখ্যা, সময়, অব্যয় ও দৈনন্দিন টিকে থাকা / Quiz 04: সংখ্যা, সময়, অব্যয় ও দৈনন্দিন টিকে থাকা (৯০% গেট) — review the draft questions and confirm their educational accuracy.
-- M05 (দিন ৩১–৩৭): মূল-ছাঁদ পদ্ধতি ও অতীত কাল / Day 31: তিন-অক্ষর মূল ف-ع-ل গঠন — review teaching language, topic coverage and playlist quality.
-- M05 (দিন ৩১–৩৭): মূল-ছাঁদ পদ্ধতি ও অতীত কাল / Day 31: তিন-অক্ষর মূল ف-ع-ل গঠন — confirm teaching language and approve DqA8U6MZYY4
-- M05 (দিন ৩১–৩৭): মূল-ছাঁদ পদ্ধতি ও অতীত কাল / Day 31: তিন-অক্ষর মূল ف-ع-ل গঠন — confirm teaching language and approve 8qjUg9GsT6Y
-- M05 (দিন ৩১–৩৭): মূল-ছাঁদ পদ্ধতি ও অতীত কাল / Day 31: তিন-অক্ষর মূল ف-ع-ل গঠন — confirm teaching language and approve QzGG66l6frQ
-- M05 (দিন ৩১–৩৭): মূল-ছাঁদ পদ্ধতি ও অতীত কাল / Day 32: মূল পরিবার ও শব্দের ছাঁদ — review teaching language, topic coverage and playlist quality.
-- M05 (দিন ৩১–৩৭): মূল-ছাঁদ পদ্ধতি ও অতীত কাল / Day 32: মূল পরিবার ও শব্দের ছাঁদ — confirm teaching language and approve xnB5rupv1l8
-- M05 (দিন ৩১–৩৭): মূল-ছাঁদ পদ্ধতি ও অতীত কাল / Day 32: মূল পরিবার ও শব্দের ছাঁদ — confirm teaching language and approve -iz2bdqZWYo
-- M05 (দিন ৩১–৩৭): মূল-ছাঁদ পদ্ধতি ও অতীত কাল / Day 32: মূল পরিবার ও শব্দের ছাঁদ — confirm teaching language and approve kh28jIw8zJ0
-- M05 (দিন ৩১–৩৭): মূল-ছাঁদ পদ্ধতি ও অতীত কাল / Day 33: অতীত কাল الماضي প্রয়োগ — review teaching language, topic coverage and playlist quality.
-- M05 (দিন ৩১–৩৭): মূল-ছাঁদ পদ্ধতি ও অতীত কাল / Day 33: অতীত কাল الماضي প্রয়োগ — confirm teaching language and approve Pnb73T4PUDQ
-- M05 (দিন ৩১–৩৭): মূল-ছাঁদ পদ্ধতি ও অতীত কাল / Day 33: অতীত কাল الماضي প্রয়োগ — confirm teaching language and approve 0SedMhaZJQw
-- M05 (দিন ৩১–৩৭): মূল-ছাঁদ পদ্ধতি ও অতীত কাল / Day 33: অতীত কাল الماضي প্রয়োগ — confirm teaching language and approve PKDV_ZhqXMg
-- M05 (দিন ৩১–৩৭): মূল-ছাঁদ পদ্ধতি ও অতীত কাল / Day 34: সর্বনামসহ অতীত কাল — review teaching language, topic coverage and playlist quality.
-- M05 (দিন ৩১–৩৭): মূল-ছাঁদ পদ্ধতি ও অতীত কাল / Day 34: সর্বনামসহ অতীত কাল — confirm teaching language and approve MwabQwEJms0
-- M05 (দিন ৩১–৩৭): মূল-ছাঁদ পদ্ধতি ও অতীত কাল / Day 34: সর্বনামসহ অতীত কাল — confirm teaching language and approve 78hwa27FI3A
-- M05 (দিন ৩১–৩৭): মূল-ছাঁদ পদ্ধতি ও অতীত কাল / Day 34: সর্বনামসহ অতীত কাল — confirm teaching language and approve m6q6RGY3YmA
-- M05 (দিন ৩১–৩৭): মূল-ছাঁদ পদ্ধতি ও অতীত কাল / Day 35: অতীত নেতিবাচকতা ও প্রশ্ন — review teaching language, topic coverage and playlist quality.
-- M05 (দিন ৩১–৩৭): মূল-ছাঁদ পদ্ধতি ও অতীত কাল / Day 35: অতীত নেতিবাচকতা ও প্রশ্ন — confirm teaching language and approve kuUT5NiFOhM
-- M05 (দিন ৩১–৩৭): মূল-ছাঁদ পদ্ধতি ও অতীত কাল / Day 35: অতীত নেতিবাচকতা ও প্রশ্ন — confirm teaching language and approve aqSvTWF4aE4
-- M05 (দিন ৩১–৩৭): মূল-ছাঁদ পদ্ধতি ও অতীত কাল / Day 35: অতীত নেতিবাচকতা ও প্রশ্ন — confirm teaching language and approve di1Rq-vD4bw
-- M05 (দিন ৩১–৩৭): মূল-ছাঁদ পদ্ধতি ও অতীত কাল / Day 36: গতকালের ঘটনা বর্ণনা — review teaching language, topic coverage and playlist quality.
-- M05 (দিন ৩১–৩৭): মূল-ছাঁদ পদ্ধতি ও অতীত কাল / Day 36: গতকালের ঘটনা বর্ণনা — confirm teaching language and approve 8qPRp4QGqRk
-- M05 (দিন ৩১–৩৭): মূল-ছাঁদ পদ্ধতি ও অতীত কাল / Day 36: গতকালের ঘটনা বর্ণনা — confirm teaching language and approve 7P0p6U6Ht4I
-- M05 (দিন ৩১–৩৭): মূল-ছাঁদ পদ্ধতি ও অতীত কাল / Day 36: গতকালের ঘটনা বর্ণনা — confirm teaching language and approve ILAohioQaUs
-- M05 (দিন ৩১–৩৭): মূল-ছাঁদ পদ্ধতি ও অতীত কাল / Day 37: অতীত কাল গল্প বলার ড্রিল — review teaching language, topic coverage and playlist quality.
-- M05 (দিন ৩১–৩৭): মূল-ছাঁদ পদ্ধতি ও অতীত কাল / Day 37: অতীত কাল গল্প বলার ড্রিল — confirm teaching language and approve KLL0MLOOkZ8
-- M05 (দিন ৩১–৩৭): মূল-ছাঁদ পদ্ধতি ও অতীত কাল / Day 37: অতীত কাল গল্প বলার ড্রিল — confirm teaching language and approve zr0M0jPFazo
-- M05 (দিন ৩১–৩৭): মূল-ছাঁদ পদ্ধতি ও অতীত কাল / Day 37: অতীত কাল গল্প বলার ড্রিল — confirm teaching language and approve EJfDXXav7sI
-- M05 (দিন ৩১–৩৭): মূল-ছাঁদ পদ্ধতি ও অতীত কাল / Day 37: অতীত কাল গল্প বলার ড্রিল — confirm teaching language and approve zoZ0OaxbDSs
-- M05 (দিন ৩১–৩৭): মূল-ছাঁদ পদ্ধতি ও অতীত কাল / Quiz 05: মূল-ছাঁদ পদ্ধতি ও অতীত কাল (৯০% গেট) — review the draft questions and confirm their educational accuracy.
-- M06 (দিন ৩৮–৪৫): বর্তমান কাল, নেতিবাচকতা ও দৈনন্দিন রুটিন / Day 38: বর্তমান কাল المضارع প্রয়োগ — review teaching language, topic coverage and playlist quality.
-- M06 (দিন ৩৮–৪৫): বর্তমান কাল, নেতিবাচকতা ও দৈনন্দিন রুটিন / Day 38: বর্তমান কাল المضارع প্রয়োগ — confirm teaching language and approve -FJuuodi9LU
-- M06 (দিন ৩৮–৪৫): বর্তমান কাল, নেতিবাচকতা ও দৈনন্দিন রুটিন / Day 38: বর্তমান কাল المضارع প্রয়োগ — confirm teaching language and approve -r408AWxXQg
-- M06 (দিন ৩৮–৪৫): বর্তমান কাল, নেতিবাচকতা ও দৈনন্দিন রুটিন / Day 38: বর্তমান কাল المضارع প্রয়োগ — confirm teaching language and approve GBcfF0qUDtM
-- M06 (দিন ৩৮–৪৫): বর্তমান কাল, নেতিবাচকতা ও দৈনন্দিন রুটিন / Day 38: বর্তমান কাল المضارع প্রয়োগ — confirm teaching language and approve lHjTjCpqH6E
-- M06 (দিন ৩৮–৪৫): বর্তমান কাল, নেতিবাচকতা ও দৈনন্দিন রুটিন / Day 39: বর্তমান কালের ব্যক্তিগত উপসর্গ — review teaching language, topic coverage and playlist quality.
-- M06 (দিন ৩৮–৪৫): বর্তমান কাল, নেতিবাচকতা ও দৈনন্দিন রুটিন / Day 39: বর্তমান কালের ব্যক্তিগত উপসর্গ — confirm teaching language and approve FvLyIxCMC4w
-- M06 (দিন ৩৮–৪৫): বর্তমান কাল, নেতিবাচকতা ও দৈনন্দিন রুটিন / Day 39: বর্তমান কালের ব্যক্তিগত উপসর্গ — confirm teaching language and approve 9pmujy6RCIk
-- M06 (দিন ৩৮–৪৫): বর্তমান কাল, নেতিবাচকতা ও দৈনন্দিন রুটিন / Day 39: বর্তমান কালের ব্যক্তিগত উপসর্গ — confirm teaching language and approve uuVZ9TtQAoE
-- M06 (দিন ৩৮–৪৫): বর্তমান কাল, নেতিবাচকতা ও দৈনন্দিন রুটিন / Day 40: নেতিবাচকতা لا, ما, لم, لن — review teaching language, topic coverage and playlist quality.
-- M06 (দিন ৩৮–৪৫): বর্তমান কাল, নেতিবাচকতা ও দৈনন্দিন রুটিন / Day 40: নেতিবাচকতা لا, ما, لم, لن — confirm teaching language and approve wN63wpfc8Jk
-- M06 (দিন ৩৮–৪৫): বর্তমান কাল, নেতিবাচকতা ও দৈনন্দিন রুটিন / Day 40: নেতিবাচকতা لا, ما, لم, لن — confirm teaching language and approve RQcxHRJhbuw
-- M06 (দিন ৩৮–৪৫): বর্তমান কাল, নেতিবাচকতা ও দৈনন্দিন রুটিন / Day 40: নেতিবাচকতা لا, ما, لم, لن — confirm teaching language and approve OKl8NH5ubrA
-- M06 (দিন ৩৮–৪৫): বর্তমান কাল, নেতিবাচকতা ও দৈনন্দিন রুটিন / Day 40: নেতিবাচকতা لا, ما, لم, لن — confirm teaching language and approve GjlYGT9_Ga0
-- M06 (দিন ৩৮–৪৫): বর্তমান কাল, নেতিবাচকতা ও দৈনন্দিন রুটিন / Day 41: বর্তমান কালে দৈনন্দিন রুটিন — review teaching language, topic coverage and playlist quality.
-- M06 (দিন ৩৮–৪৫): বর্তমান কাল, নেতিবাচকতা ও দৈনন্দিন রুটিন / Day 41: বর্তমান কালে দৈনন্দিন রুটিন — confirm teaching language and approve yPD_FXZoHLI
-- M06 (দিন ৩৮–৪৫): বর্তমান কাল, নেতিবাচকতা ও দৈনন্দিন রুটিন / Day 41: বর্তমান কালে দৈনন্দিন রুটিন — confirm teaching language and approve on0UshcNNjU
-- M06 (দিন ৩৮–৪৫): বর্তমান কাল, নেতিবাচকতা ও দৈনন্দিন রুটিন / Day 41: বর্তমান কালে দৈনন্দিন রুটিন — confirm teaching language and approve 8aSHTePSN20
-- M06 (দিন ৩৮–৪৫): বর্তমান কাল, নেতিবাচকতা ও দৈনন্দিন রুটিন / Day 42: সময় ও কম্পাঙ্কের প্রকাশ — review teaching language, topic coverage and playlist quality.
-- M06 (দিন ৩৮–৪৫): বর্তমান কাল, নেতিবাচকতা ও দৈনন্দিন রুটিন / Day 42: সময় ও কম্পাঙ্কের প্রকাশ — confirm teaching language and approve 6AJwVvH601U
-- M06 (দিন ৩৮–৪৫): বর্তমান কাল, নেতিবাচকতা ও দৈনন্দিন রুটিন / Day 42: সময় ও কম্পাঙ্কের প্রকাশ — confirm teaching language and approve tyOpy8lBw7w
-- M06 (দিন ৩৮–৪৫): বর্তমান কাল, নেতিবাচকতা ও দৈনন্দিন রুটিন / Day 42: সময় ও কম্পাঙ্কের প্রকাশ — confirm teaching language and approve _ZhH5bdGN8U
-- M06 (দিন ৩৮–৪৫): বর্তমান কাল, নেতিবাচকতা ও দৈনন্দিন রুটিন / Day 43: Professor Tou-এর সাথে রুটিনের স্পারিং — review teaching language, topic coverage and playlist quality.
-- M06 (দিন ৩৮–৪৫): বর্তমান কাল, নেতিবাচকতা ও দৈনন্দিন রুটিন / Day 43: Professor Tou-এর সাথে রুটিনের স্পারিং — confirm teaching language and approve 1MgIeN5EvvA
-- M06 (দিন ৩৮–৪৫): বর্তমান কাল, নেতিবাচকতা ও দৈনন্দিন রুটিন / Day 43: Professor Tou-এর সাথে রুটিনের স্পারিং — confirm teaching language and approve sDfuAXt1srs
-- M06 (দিন ৩৮–৪৫): বর্তমান কাল, নেতিবাচকতা ও দৈনন্দিন রুটিন / Day 43: Professor Tou-এর সাথে রুটিনের স্পারিং — confirm teaching language and approve vtd8nV497uY
-- M06 (দিন ৩৮–৪৫): বর্তমান কাল, নেতিবাচকতা ও দৈনন্দিন রুটিন / Day 44: দৈনন্দিন রুটিন আবার বলা — review teaching language, topic coverage and playlist quality.
-- M06 (দিন ৩৮–৪৫): বর্তমান কাল, নেতিবাচকতা ও দৈনন্দিন রুটিন / Day 44: দৈনন্দিন রুটিন আবার বলা — confirm teaching language and approve acKLIgfw2ME
-- M06 (দিন ৩৮–৪৫): বর্তমান কাল, নেতিবাচকতা ও দৈনন্দিন রুটিন / Day 44: দৈনন্দিন রুটিন আবার বলা — confirm teaching language and approve ENZE1Knq3nU
-- M06 (দিন ৩৮–৪৫): বর্তমান কাল, নেতিবাচকতা ও দৈনন্দিন রুটিন / Day 44: দৈনন্দিন রুটিন আবার বলা — confirm teaching language and approve ycXv3tHP7L0
-- M06 (দিন ৩৮–৪৫): বর্তমান কাল, নেতিবাচকতা ও দৈনন্দিন রুটিন / Day 44: দৈনন্দিন রুটিন আবার বলা — confirm teaching language and approve -eoWSwVGgC8
-- M06 (দিন ৩৮–৪৫): বর্তমান কাল, নেতিবাচকতা ও দৈনন্দিন রুটিন / Day 45: বর্তমান কাল সাবলীলতা ড্রিল — review teaching language, topic coverage and playlist quality.
-- M06 (দিন ৩৮–৪৫): বর্তমান কাল, নেতিবাচকতা ও দৈনন্দিন রুটিন / Day 45: বর্তমান কাল সাবলীলতা ড্রিল — confirm teaching language and approve zWAl6-Pn01s
-- M06 (দিন ৩৮–৪৫): বর্তমান কাল, নেতিবাচকতা ও দৈনন্দিন রুটিন / Day 45: বর্তমান কাল সাবলীলতা ড্রিল — confirm teaching language and approve EdaIUQbw5jg
-- M06 (দিন ৩৮–৪৫): বর্তমান কাল, নেতিবাচকতা ও দৈনন্দিন রুটিন / Day 45: বর্তমান কাল সাবলীলতা ড্রিল — confirm teaching language and approve I3zZwuxQWb4
-- M06 (দিন ৩৮–৪৫): বর্তমান কাল, নেতিবাচকতা ও দৈনন্দিন রুটিন / Day 45: বর্তমান কাল সাবলীলতা ড্রিল — confirm teaching language and approve Ke59gas_g1s
-- M06 (দিন ৩৮–৪৫): বর্তমান কাল, নেতিবাচকতা ও দৈনন্দিন রুটিন / Quiz 06: বর্তমান কাল, নেতিবাচকতা ও দৈনন্দিন রুটিন (৯০% গেট) — review the draft questions and confirm their educational accuracy.
-- M07 (দিন ৪৬–৫২): ভবিষ্যৎ, অনুজ্ঞা ও ভ্রমণ বুকিং / Day 46: ভবিষ্যৎ سـ / سوف — review teaching language, topic coverage and playlist quality.
-- M07 (দিন ৪৬–৫২): ভবিষ্যৎ, অনুজ্ঞা ও ভ্রমণ বুকিং / Day 46: ভবিষ্যৎ سـ / سوف — confirm teaching language and approve TtXiMPq27Z0
-- M07 (দিন ৪৬–৫২): ভবিষ্যৎ, অনুজ্ঞা ও ভ্রমণ বুকিং / Day 46: ভবিষ্যৎ سـ / سوف — confirm teaching language and approve tQJLGtVzoKg
-- M07 (দিন ৪৬–৫২): ভবিষ্যৎ, অনুজ্ঞা ও ভ্রমণ বুকিং / Day 46: ভবিষ্যৎ سـ / سوف — confirm teaching language and approve CYcu1dwTTYo
-- M07 (দিন ৪৬–৫২): ভবিষ্যৎ, অনুজ্ঞা ও ভ্রমণ বুকিং / Day 47: ভবিষ্যৎ পরিকল্পনা ও ইচ্ছা — review teaching language, topic coverage and playlist quality.
-- M07 (দিন ৪৬–৫২): ভবিষ্যৎ, অনুজ্ঞা ও ভ্রমণ বুকিং / Day 47: ভবিষ্যৎ পরিকল্পনা ও ইচ্ছা — confirm teaching language and approve A29pKV9NUO8
-- M07 (দিন ৪৬–৫২): ভবিষ্যৎ, অনুজ্ঞা ও ভ্রমণ বুকিং / Day 47: ভবিষ্যৎ পরিকল্পনা ও ইচ্ছা — confirm teaching language and approve gGU10C27GSc
-- M07 (দিন ৪৬–৫২): ভবিষ্যৎ, অনুজ্ঞা ও ভ্রমণ বুকিং / Day 47: ভবিষ্যৎ পরিকল্পনা ও ইচ্ছা — confirm teaching language and approve C838WCExY10
-- M07 (দিন ৪৬–৫২): ভবিষ্যৎ, অনুজ্ঞা ও ভ্রমণ বুকিং / Day 48: অনুজ্ঞা الأمر গঠন — review teaching language, topic coverage and playlist quality.
-- M07 (দিন ৪৬–৫২): ভবিষ্যৎ, অনুজ্ঞা ও ভ্রমণ বুকিং / Day 48: অনুজ্ঞা الأمر গঠন — confirm teaching language and approve ikUoajVZKK0
-- M07 (দিন ৪৬–৫২): ভবিষ্যৎ, অনুজ্ঞা ও ভ্রমণ বুকিং / Day 48: অনুজ্ঞা الأمر গঠন — confirm teaching language and approve odaFR9s1BZM
-- M07 (দিন ৪৬–৫২): ভবিষ্যৎ, অনুজ্ঞা ও ভ্রমণ বুকিং / Day 48: অনুজ্ঞা الأمر গঠন — confirm teaching language and approve yE23Wp6-v9s
-- M07 (দিন ৪৬–৫২): ভবিষ্যৎ, অনুজ্ঞা ও ভ্রমণ বুকিং / Day 48: অনুজ্ঞা الأمر গঠন — confirm teaching language and approve CJPjaaIf1_k
-- M07 (দিন ৪৬–৫২): ভবিষ্যৎ, অনুজ্ঞা ও ভ্রমণ বুকিং / Day 49: ভদ্র আদেশ ও অনুরোধ — review teaching language, topic coverage and playlist quality.
-- M07 (দিন ৪৬–৫২): ভবিষ্যৎ, অনুজ্ঞা ও ভ্রমণ বুকিং / Day 49: ভদ্র আদেশ ও অনুরোধ — confirm teaching language and approve 2tRAr178JBU
-- M07 (দিন ৪৬–৫২): ভবিষ্যৎ, অনুজ্ঞা ও ভ্রমণ বুকিং / Day 49: ভদ্র আদেশ ও অনুরোধ — confirm teaching language and approve lYpErI7VYUU
-- M07 (দিন ৪৬–৫২): ভবিষ্যৎ, অনুজ্ঞা ও ভ্রমণ বুকিং / Day 49: ভদ্র আদেশ ও অনুরোধ — confirm teaching language and approve mDZ3y6yNyi4
-- M07 (দিন ৪৬–৫২): ভবিষ্যৎ, অনুজ্ঞা ও ভ্রমণ বুকিং / Day 50: দিকনির্দেশ ও চলাচল — review teaching language, topic coverage and playlist quality.
-- M07 (দিন ৪৬–৫২): ভবিষ্যৎ, অনুজ্ঞা ও ভ্রমণ বুকিং / Day 50: দিকনির্দেশ ও চলাচল — confirm teaching language and approve h1cZYHrG7EY
-- M07 (দিন ৪৬–৫২): ভবিষ্যৎ, অনুজ্ঞা ও ভ্রমণ বুকিং / Day 50: দিকনির্দেশ ও চলাচল — confirm teaching language and approve nCIRXhLPb7s
-- M07 (দিন ৪৬–৫২): ভবিষ্যৎ, অনুজ্ঞা ও ভ্রমণ বুকিং / Day 50: দিকনির্দেশ ও চলাচল — confirm teaching language and approve 2ttevhCTGt8
-- M07 (দিন ৪৬–৫২): ভবিষ্যৎ, অনুজ্ঞা ও ভ্রমণ বুকিং / Day 51: ভ্রমণ ও হোটেল বুকিং — review teaching language, topic coverage and playlist quality.
-- M07 (দিন ৪৬–৫২): ভবিষ্যৎ, অনুজ্ঞা ও ভ্রমণ বুকিং / Day 51: ভ্রমণ ও হোটেল বুকিং — confirm teaching language and approve f-GSTR_5vu8
-- M07 (দিন ৪৬–৫২): ভবিষ্যৎ, অনুজ্ঞা ও ভ্রমণ বুকিং / Day 51: ভ্রমণ ও হোটেল বুকিং — confirm teaching language and approve 9tOU_CKfIw0
-- M07 (দিন ৪৬–৫২): ভবিষ্যৎ, অনুজ্ঞা ও ভ্রমণ বুকিং / Day 51: ভ্রমণ ও হোটেল বুকিং — confirm teaching language and approve k-KTHeFHAWY
-- M07 (দিন ৪৬–৫২): ভবিষ্যৎ, অনুজ্ঞা ও ভ্রমণ বুকিং / Day 51: ভ্রমণ ও হোটেল বুকিং — confirm teaching language and approve 2vrfdv3uuTA
-- M07 (দিন ৪৬–৫২): ভবিষ্যৎ, অনুজ্ঞা ও ভ্রমণ বুকিং / Day 52: ভবিষ্যৎ, অনুজ্ঞা ও ভ্রমণ রোলপ্লে — review teaching language, topic coverage and playlist quality.
-- M07 (দিন ৪৬–৫২): ভবিষ্যৎ, অনুজ্ঞা ও ভ্রমণ বুকিং / Day 52: ভবিষ্যৎ, অনুজ্ঞা ও ভ্রমণ রোলপ্লে — confirm teaching language and approve fL47WqYk1L8
-- M07 (দিন ৪৬–৫২): ভবিষ্যৎ, অনুজ্ঞা ও ভ্রমণ বুকিং / Day 52: ভবিষ্যৎ, অনুজ্ঞা ও ভ্রমণ রোলপ্লে — confirm teaching language and approve tDRd43Dl0kY
-- M07 (দিন ৪৬–৫২): ভবিষ্যৎ, অনুজ্ঞা ও ভ্রমণ বুকিং / Day 52: ভবিষ্যৎ, অনুজ্ঞা ও ভ্রমণ রোলপ্লে — confirm teaching language and approve CQ3iCRcMt9g
-- M07 (দিন ৪৬–৫২): ভবিষ্যৎ, অনুজ্ঞা ও ভ্রমণ বুকিং / Quiz 07: ভবিষ্যৎ, অনুজ্ঞা ও ভ্রমণ বুকিং (৯০% গেট) — review the draft questions and confirm their educational accuracy.
-- M08 (দিন ৫৩–৬০): MSA বনাম কথ্য উপভাষা সেতু / Day 53: MSA বনাম কথ্য আরবি পরিচিতি — review teaching language, topic coverage and playlist quality.
-- M08 (দিন ৫৩–৬০): MSA বনাম কথ্য উপভাষা সেতু / Day 53: MSA বনাম কথ্য আরবি পরিচিতি — confirm teaching language and approve 4KIAf0vgZbc
-- M08 (দিন ৫৩–৬০): MSA বনাম কথ্য উপভাষা সেতু / Day 53: MSA বনাম কথ্য আরবি পরিচিতি — confirm teaching language and approve tEEw9_cFymg
-- M08 (দিন ৫৩–৬০): MSA বনাম কথ্য উপভাষা সেতু / Day 53: MSA বনাম কথ্য আরবি পরিচিতি — confirm teaching language and approve W5X6b_IybEA
-- M08 (দিন ৫৩–৬০): MSA বনাম কথ্য উপভাষা সেতু / Day 54: লেভান্তিন উচ্চ-ব্যবহৃত phrase — review teaching language, topic coverage and playlist quality.
-- M08 (দিন ৫৩–৬০): MSA বনাম কথ্য উপভাষা সেতু / Day 54: লেভান্তিন উচ্চ-ব্যবহৃত phrase — confirm teaching language and approve gSCYltKMhJ4
-- M08 (দিন ৫৩–৬০): MSA বনাম কথ্য উপভাষা সেতু / Day 54: লেভান্তিন উচ্চ-ব্যবহৃত phrase — confirm teaching language and approve ANocJtckH90
-- M08 (দিন ৫৩–৬০): MSA বনাম কথ্য উপভাষা সেতু / Day 54: লেভান্তিন উচ্চ-ব্যবহৃত phrase — confirm teaching language and approve a5Aa4l88PDM
-- M08 (দিন ৫৩–৬০): MSA বনাম কথ্য উপভাষা সেতু / Day 55: মিশরীয় উচ্চ-ব্যবহৃত phrase — review teaching language, topic coverage and playlist quality.
-- M08 (দিন ৫৩–৬০): MSA বনাম কথ্য উপভাষা সেতু / Day 55: মিশরীয় উচ্চ-ব্যবহৃত phrase — confirm teaching language and approve bEJN8rqWPAM
-- M08 (দিন ৫৩–৬০): MSA বনাম কথ্য উপভাষা সেতু / Day 55: মিশরীয় উচ্চ-ব্যবহৃত phrase — confirm teaching language and approve 7PwCt6q8gyc
-- M08 (দিন ৫৩–৬০): MSA বনাম কথ্য উপভাষা সেতু / Day 55: মিশরীয় উচ্চ-ব্যবহৃত phrase — confirm teaching language and approve W4WZZVhnjIs
-- M08 (দিন ৫৩–৬০): MSA বনাম কথ্য উপভাষা সেতু / Day 55: মিশরীয় উচ্চ-ব্যবহৃত phrase — confirm teaching language and approve 2-oRq9u6K7M
-- M08 (দিন ৫৩–৬০): MSA বনাম কথ্য উপভাষা সেতু / Day 56: উপসাগরীয় উচ্চ-ব্যবহৃত phrase — review teaching language, topic coverage and playlist quality.
-- M08 (দিন ৫৩–৬০): MSA বনাম কথ্য উপভাষা সেতু / Day 56: উপসাগরীয় উচ্চ-ব্যবহৃত phrase — confirm teaching language and approve ZVRVga4yX9U
-- M08 (দিন ৫৩–৬০): MSA বনাম কথ্য উপভাষা সেতু / Day 56: উপসাগরীয় উচ্চ-ব্যবহৃত phrase — confirm teaching language and approve 065ubkEeVis
-- M08 (দিন ৫৩–৬০): MSA বনাম কথ্য উপভাষা সেতু / Day 56: উপসাগরীয় উচ্চ-ব্যবহৃত phrase — confirm teaching language and approve QuR5KGyhCcg
-- M08 (দিন ৫৩–৬০): MSA বনাম কথ্য উপভাষা সেতু / Day 57: বিভিন্ন উপভাষার শ্রবণ — review teaching language, topic coverage and playlist quality.
-- M08 (দিন ৫৩–৬০): MSA বনাম কথ্য উপভাষা সেতু / Day 57: বিভিন্ন উপভাষার শ্রবণ — confirm teaching language and approve 2vyWZA_0XlM
-- M08 (দিন ৫৩–৬০): MSA বনাম কথ্য উপভাষা সেতু / Day 57: বিভিন্ন উপভাষার শ্রবণ — confirm teaching language and approve pH0uoXAoykU
-- M08 (দিন ৫৩–৬০): MSA বনাম কথ্য উপভাষা সেতু / Day 57: বিভিন্ন উপভাষার শ্রবণ — confirm teaching language and approve rR0lAP97cFw
-- M08 (দিন ৫৩–৬০): MSA বনাম কথ্য উপভাষা সেতু / Day 58: কোড-সুইচিং ও ভাষার ধারা — review teaching language, topic coverage and playlist quality.
-- M08 (দিন ৫৩–৬০): MSA বনাম কথ্য উপভাষা সেতু / Day 58: কোড-সুইচিং ও ভাষার ধারা — confirm teaching language and approve dti-BkzdhfQ
-- M08 (দিন ৫৩–৬০): MSA বনাম কথ্য উপভাষা সেতু / Day 58: কোড-সুইচিং ও ভাষার ধারা — confirm teaching language and approve ZK02MmVXAaQ
-- M08 (দিন ৫৩–৬০): MSA বনাম কথ্য উপভাষা সেতু / Day 58: কোড-সুইচিং ও ভাষার ধারা — confirm teaching language and approve 7tyls4vE1lw
-- M08 (দিন ৫৩–৬০): MSA বনাম কথ্য উপভাষা সেতু / Day 59: উপভাষা বোঝাপড়ার অনুশীলন — review teaching language, topic coverage and playlist quality.
-- M08 (দিন ৫৩–৬০): MSA বনাম কথ্য উপভাষা সেতু / Day 59: উপভাষা বোঝাপড়ার অনুশীলন — confirm teaching language and approve -eHtaK7o4o0
-- M08 (দিন ৫৩–৬০): MSA বনাম কথ্য উপভাষা সেতু / Day 59: উপভাষা বোঝাপড়ার অনুশীলন — confirm teaching language and approve 3eZ9b3hq3PQ
-- M08 (দিন ৫৩–৬০): MSA বনাম কথ্য উপভাষা সেতু / Day 59: উপভাষা বোঝাপড়ার অনুশীলন — confirm teaching language and approve TmTXeVRU_L8
-- M08 (দিন ৫৩–৬০): MSA বনাম কথ্য উপভাষা সেতু / Day 60: উপভাষা সেতু রোলপ্লে — review teaching language, topic coverage and playlist quality.
-- M08 (দিন ৫৩–৬০): MSA বনাম কথ্য উপভাষা সেতু / Day 60: উপভাষা সেতু রোলপ্লে — confirm teaching language and approve lPRryzYwIrE
-- M08 (দিন ৫৩–৬০): MSA বনাম কথ্য উপভাষা সেতু / Day 60: উপভাষা সেতু রোলপ্লে — confirm teaching language and approve jGCidnu2DxA
-- M08 (দিন ৫৩–৬০): MSA বনাম কথ্য উপভাষা সেতু / Day 60: উপভাষা সেতু রোলপ্লে — confirm teaching language and approve aSVD0365hE8
-- M08 (দিন ৫৩–৬০): MSA বনাম কথ্য উপভাষা সেতু / Day 60: উপভাষা সেতু রোলপ্লে — confirm teaching language and approve uMqOXGCAFIs
-- M08 (দিন ৫৩–৬০): MSA বনাম কথ্য উপভাষা সেতু / Quiz 08: MSA বনাম কথ্য উপভাষা সেতু (৯০% গেট) — review the draft questions and confirm their educational accuracy.
-- M09 (দিন ৬১–৬৭): উদ্ভূত ক্রিয়ার রূপ II–X ও পড়া / Day 61: উদ্ভূত ক্রিয়ার রূপ II–IV — review teaching language, topic coverage and playlist quality.
-- M09 (দিন ৬১–৬৭): উদ্ভূত ক্রিয়ার রূপ II–X ও পড়া / Day 61: উদ্ভূত ক্রিয়ার রূপ II–IV — confirm teaching language and approve ujOPO-4FYFo
-- M09 (দিন ৬১–৬৭): উদ্ভূত ক্রিয়ার রূপ II–X ও পড়া / Day 61: উদ্ভূত ক্রিয়ার রূপ II–IV — confirm teaching language and approve Zhnlfd2xMmE
-- M09 (দিন ৬১–৬৭): উদ্ভূত ক্রিয়ার রূপ II–X ও পড়া / Day 61: উদ্ভূত ক্রিয়ার রূপ II–IV — confirm teaching language and approve gQTojpgsZic
-- M09 (দিন ৬১–৬৭): উদ্ভূত ক্রিয়ার রূপ II–X ও পড়া / Day 61: উদ্ভূত ক্রিয়ার রূপ II–IV — confirm teaching language and approve DxE4c7wW-qc
-- M09 (দিন ৬১–৬৭): উদ্ভূত ক্রিয়ার রূপ II–X ও পড়া / Day 61: উদ্ভূত ক্রিয়ার রূপ II–IV — confirm teaching language and approve MdVla55AseA
-- M09 (দিন ৬১–৬৭): উদ্ভূত ক্রিয়ার রূপ II–X ও পড়া / Day 61: উদ্ভূত ক্রিয়ার রূপ II–IV — confirm teaching language and approve MaY7BWENQJo
-- M09 (দিন ৬১–৬৭): উদ্ভূত ক্রিয়ার রূপ II–X ও পড়া / Day 62: উদ্ভূত ক্রিয়ার রূপ V–VII — review teaching language, topic coverage and playlist quality.
-- M09 (দিন ৬১–৬৭): উদ্ভূত ক্রিয়ার রূপ II–X ও পড়া / Day 62: উদ্ভূত ক্রিয়ার রূপ V–VII — confirm teaching language and approve mylFjmQtxC4
-- M09 (দিন ৬১–৬৭): উদ্ভূত ক্রিয়ার রূপ II–X ও পড়া / Day 62: উদ্ভূত ক্রিয়ার রূপ V–VII — confirm teaching language and approve QOijhzp_co4
-- M09 (দিন ৬১–৬৭): উদ্ভূত ক্রিয়ার রূপ II–X ও পড়া / Day 62: উদ্ভূত ক্রিয়ার রূপ V–VII — confirm teaching language and approve zycjzweI8WQ
-- M09 (দিন ৬১–৬৭): উদ্ভূত ক্রিয়ার রূপ II–X ও পড়া / Day 62: উদ্ভূত ক্রিয়ার রূপ V–VII — confirm teaching language and approve HE-vEiY5prw
-- M09 (দিন ৬১–৬৭): উদ্ভূত ক্রিয়ার রূপ II–X ও পড়া / Day 62: উদ্ভূত ক্রিয়ার রূপ V–VII — confirm teaching language and approve taKK58IQuQY
-- M09 (দিন ৬১–৬৭): উদ্ভূত ক্রিয়ার রূপ II–X ও পড়া / Day 62: উদ্ভূত ক্রিয়ার রূপ V–VII — confirm teaching language and approve Vg7bHifT4eg
-- M09 (দিন ৬১–৬৭): উদ্ভূত ক্রিয়ার রূপ II–X ও পড়া / Day 63: উদ্ভূত ক্রিয়ার রূপ VIII–X — review teaching language, topic coverage and playlist quality.
-- M09 (দিন ৬১–৬৭): উদ্ভূত ক্রিয়ার রূপ II–X ও পড়া / Day 63: উদ্ভূত ক্রিয়ার রূপ VIII–X — confirm teaching language and approve 6fmqfknimjc
-- M09 (দিন ৬১–৬৭): উদ্ভূত ক্রিয়ার রূপ II–X ও পড়া / Day 63: উদ্ভূত ক্রিয়ার রূপ VIII–X — confirm teaching language and approve QjFMga1u0GU
-- M09 (দিন ৬১–৬৭): উদ্ভূত ক্রিয়ার রূপ II–X ও পড়া / Day 63: উদ্ভূত ক্রিয়ার রূপ VIII–X — confirm teaching language and approve cvGe-cm6Z_o
-- M09 (দিন ৬১–৬৭): উদ্ভূত ক্রিয়ার রূপ II–X ও পড়া / Day 63: উদ্ভূত ক্রিয়ার রূপ VIII–X — confirm teaching language and approve vqx7jdzrl_Q
-- M09 (দিন ৬১–৬৭): উদ্ভূত ক্রিয়ার রূপ II–X ও পড়া / Day 63: উদ্ভূত ক্রিয়ার রূপ VIII–X — confirm teaching language and approve ZEqSoIhmAbY
-- M09 (দিন ৬১–৬৭): উদ্ভূত ক্রিয়ার রূপ II–X ও পড়া / Day 63: উদ্ভূত ক্রিয়ার রূপ VIII–X — confirm teaching language and approve AoQ2hMI7P4A
-- M09 (দিন ৬১–৬৭): উদ্ভূত ক্রিয়ার রূপ II–X ও পড়া / Day 64: সাধারণ উদ্ভূত ক্রিয়ার ছাঁদ — review teaching language, topic coverage and playlist quality.
-- M09 (দিন ৬১–৬৭): উদ্ভূত ক্রিয়ার রূপ II–X ও পড়া / Day 64: সাধারণ উদ্ভূত ক্রিয়ার ছাঁদ — confirm teaching language and approve aG1BBlRkv6c
-- M09 (দিন ৬১–৬৭): উদ্ভূত ক্রিয়ার রূপ II–X ও পড়া / Day 64: সাধারণ উদ্ভূত ক্রিয়ার ছাঁদ — confirm teaching language and approve Pwyxx22PQUI
-- M09 (দিন ৬১–৬৭): উদ্ভূত ক্রিয়ার রূপ II–X ও পড়া / Day 64: সাধারণ উদ্ভূত ক্রিয়ার ছাঁদ — confirm teaching language and approve 3vm_M6w6hmU
-- M09 (দিন ৬১–৬৭): উদ্ভূত ক্রিয়ার রূপ II–X ও পড়া / Day 64: সাধারণ উদ্ভূত ক্রিয়ার ছাঁদ — confirm teaching language and approve IEpXJUyzSHA
-- M09 (দিন ৬১–৬৭): উদ্ভূত ক্রিয়ার রূপ II–X ও পড়া / Day 64: সাধারণ উদ্ভূত ক্রিয়ার ছাঁদ — confirm teaching language and approve EGqtNjyxhVU
-- M09 (দিন ৬১–৬৭): উদ্ভূত ক্রিয়ার রূপ II–X ও পড়া / Day 64: সাধারণ উদ্ভূত ক্রিয়ার ছাঁদ — confirm teaching language and approve Ks5ESTiXZG4
-- M09 (দিন ৬১–৬৭): উদ্ভূত ক্রিয়ার রূপ II–X ও পড়া / Day 65: হরকতবিহীন লেখা পড়া — review teaching language, topic coverage and playlist quality.
-- M09 (দিন ৬১–৬৭): উদ্ভূত ক্রিয়ার রূপ II–X ও পড়া / Day 65: হরকতবিহীন লেখা পড়া — confirm teaching language and approve wkUeY67uVtY
-- M09 (দিন ৬১–৬৭): উদ্ভূত ক্রিয়ার রূপ II–X ও পড়া / Day 65: হরকতবিহীন লেখা পড়া — confirm teaching language and approve gH6VqnBKoL0
-- M09 (দিন ৬১–৬৭): উদ্ভূত ক্রিয়ার রূপ II–X ও পড়া / Day 65: হরকতবিহীন লেখা পড়া — confirm teaching language and approve b0jgIT6cajs
-- M09 (দিন ৬১–৬৭): উদ্ভূত ক্রিয়ার রূপ II–X ও পড়া / Day 65: হরকতবিহীন লেখা পড়া — confirm teaching language and approve doeqSFLiXDw
-- M09 (দিন ৬১–৬৭): উদ্ভূত ক্রিয়ার রূপ II–X ও পড়া / Day 66: জোরে পড়া ও শব্দ অর্থ অনুমান — review teaching language, topic coverage and playlist quality.
-- M09 (দিন ৬১–৬৭): উদ্ভূত ক্রিয়ার রূপ II–X ও পড়া / Day 66: জোরে পড়া ও শব্দ অর্থ অনুমান — confirm teaching language and approve kyh_U4jx-WE
-- M09 (দিন ৬১–৬৭): উদ্ভূত ক্রিয়ার রূপ II–X ও পড়া / Day 66: জোরে পড়া ও শব্দ অর্থ অনুমান — confirm teaching language and approve FWB9nEcBC1A
-- M09 (দিন ৬১–৬৭): উদ্ভূত ক্রিয়ার রূপ II–X ও পড়া / Day 66: জোরে পড়া ও শব্দ অর্থ অনুমান — confirm teaching language and approve BypjqWeASIo
-- M09 (দিন ৬১–৬৭): উদ্ভূত ক্রিয়ার রূপ II–X ও পড়া / Day 66: জোরে পড়া ও শব্দ অর্থ অনুমান — confirm teaching language and approve Y6hin3DVp2w
-- M09 (দিন ৬১–৬৭): উদ্ভূত ক্রিয়ার রূপ II–X ও পড়া / Day 66: জোরে পড়া ও শব্দ অর্থ অনুমান — confirm teaching language and approve BzmmhevRFuA
-- M09 (দিন ৬১–৬৭): উদ্ভূত ক্রিয়ার রূপ II–X ও পড়া / Day 66: জোরে পড়া ও শব্দ অর্থ অনুমান — confirm teaching language and approve ngwHUzAF2FM
-- M09 (দিন ৬১–৬৭): উদ্ভূত ক্রিয়ার রূপ II–X ও পড়া / Day 66: জোরে পড়া ও শব্দ অর্থ অনুমান — confirm teaching language and approve Tr5lu-DFxU4
-- M09 (দিন ৬১–৬৭): উদ্ভূত ক্রিয়ার রূপ II–X ও পড়া / Day 67: উদ্ভূত রূপ ড্রিল — review teaching language, topic coverage and playlist quality.
-- M09 (দিন ৬১–৬৭): উদ্ভূত ক্রিয়ার রূপ II–X ও পড়া / Day 67: উদ্ভূত রূপ ড্রিল — confirm teaching language and approve IebD5c2VvSY
-- M09 (দিন ৬১–৬৭): উদ্ভূত ক্রিয়ার রূপ II–X ও পড়া / Day 67: উদ্ভূত রূপ ড্রিল — confirm teaching language and approve Vwh_l-cb2gE
-- M09 (দিন ৬১–৬৭): উদ্ভূত ক্রিয়ার রূপ II–X ও পড়া / Day 67: উদ্ভূত রূপ ড্রিল — confirm teaching language and approve 0Tn5v6LcPqg
-- M09 (দিন ৬১–৬৭): উদ্ভূত ক্রিয়ার রূপ II–X ও পড়া / Day 67: উদ্ভূত রূপ ড্রিল — confirm teaching language and approve Y0I7ojPawMU
-- M09 (দিন ৬১–৬৭): উদ্ভূত ক্রিয়ার রূপ II–X ও পড়া / Quiz 09: উদ্ভূত ক্রিয়ার রূপ II–X ও পড়া (৯০% গেট) — review the draft questions and confirm their educational accuracy.
-- M10 (দিন ৬৮–৭৫): মতামত, বিতর্ক ও পেশাদার আরবি / Day 68: আরবিতে মতামত প্রকাশ — review teaching language, topic coverage and playlist quality.
-- M10 (দিন ৬৮–৭৫): মতামত, বিতর্ক ও পেশাদার আরবি / Day 68: আরবিতে মতামত প্রকাশ — confirm teaching language and approve Z_9FVgCQySg
-- M10 (দিন ৬৮–৭৫): মতামত, বিতর্ক ও পেশাদার আরবি / Day 68: আরবিতে মতামত প্রকাশ — confirm teaching language and approve z-_88Siz0-I
-- M10 (দিন ৬৮–৭৫): মতামত, বিতর্ক ও পেশাদার আরবি / Day 68: আরবিতে মতামত প্রকাশ — confirm teaching language and approve 5_WBhpgLDWk
-- M10 (দিন ৬৮–৭৫): মতামত, বিতর্ক ও পেশাদার আরবি / Day 69: ভদ্র একমত ও ভিন্নমত — review teaching language, topic coverage and playlist quality.
-- M10 (দিন ৬৮–৭৫): মতামত, বিতর্ক ও পেশাদার আরবি / Day 69: ভদ্র একমত ও ভিন্নমত — confirm teaching language and approve TR18KFJLzXs
-- M10 (দিন ৬৮–৭৫): মতামত, বিতর্ক ও পেশাদার আরবি / Day 69: ভদ্র একমত ও ভিন্নমত — confirm teaching language and approve ZH-UGlR7EWk
-- M10 (দিন ৬৮–৭৫): মতামত, বিতর্ক ও পেশাদার আরবি / Day 69: ভদ্র একমত ও ভিন্নমত — confirm teaching language and approve GAWogU9sk3w
-- M10 (দিন ৬৮–৭৫): মতামত, বিতর্ক ও পেশাদার আরবি / Day 69: ভদ্র একমত ও ভিন্নমত — confirm teaching language and approve LUCNChGTq18
-- M10 (দিন ৬৮–৭৫): মতামত, বিতর্ক ও পেশাদার আরবি / Day 70: বিতর্কের সংযোগ ও যুক্তি — review teaching language, topic coverage and playlist quality.
-- M10 (দিন ৬৮–৭৫): মতামত, বিতর্ক ও পেশাদার আরবি / Day 70: বিতর্কের সংযোগ ও যুক্তি — confirm teaching language and approve 7Nv_UQvXh0M
-- M10 (দিন ৬৮–৭৫): মতামত, বিতর্ক ও পেশাদার আরবি / Day 70: বিতর্কের সংযোগ ও যুক্তি — confirm teaching language and approve P9afZoU-H4Y
-- M10 (দিন ৬৮–৭৫): মতামত, বিতর্ক ও পেশাদার আরবি / Day 70: বিতর্কের সংযোগ ও যুক্তি — confirm teaching language and approve LObmIrWOA7M
-- M10 (দিন ৬৮–৭৫): মতামত, বিতর্ক ও পেশাদার আরবি / Day 70: বিতর্কের সংযোগ ও যুক্তি — confirm teaching language and approve EJRrLsIe2RQ
-- M10 (দিন ৬৮–৭৫): মতামত, বিতর্ক ও পেশাদার আরবি / Day 70: বিতর্কের সংযোগ ও যুক্তি — confirm teaching language and approve 1mCSMdjmUxY
-- M10 (দিন ৬৮–৭৫): মতামত, বিতর্ক ও পেশাদার আরবি / Day 71: আনুষ্ঠানিক ইমেইলের গঠন — review teaching language, topic coverage and playlist quality.
-- M10 (দিন ৬৮–৭৫): মতামত, বিতর্ক ও পেশাদার আরবি / Day 71: আনুষ্ঠানিক ইমেইলের গঠন — confirm teaching language and approve vN1THEIMpMs
-- M10 (দিন ৬৮–৭৫): মতামত, বিতর্ক ও পেশাদার আরবি / Day 71: আনুষ্ঠানিক ইমেইলের গঠন — confirm teaching language and approve CBvlhXLfDWE
-- M10 (দিন ৬৮–৭৫): মতামত, বিতর্ক ও পেশাদার আরবি / Day 71: আনুষ্ঠানিক ইমেইলের গঠন — confirm teaching language and approve ZNX4FEUO5yQ
-- M10 (দিন ৬৮–৭৫): মতামত, বিতর্ক ও পেশাদার আরবি / Day 71: আনুষ্ঠানিক ইমেইলের গঠন — confirm teaching language and approve PjjiTyeEaJg
-- M10 (দিন ৬৮–৭৫): মতামত, বিতর্ক ও পেশাদার আরবি / Day 71: আনুষ্ঠানিক ইমেইলের গঠন — confirm teaching language and approve m4NWrce74qM
-- M10 (দিন ৬৮–৭৫): মতামত, বিতর্ক ও পেশাদার আরবি / Day 72: পেশাদার আরবি শব্দভাণ্ডার — review teaching language, topic coverage and playlist quality.
-- M10 (দিন ৬৮–৭৫): মতামত, বিতর্ক ও পেশাদার আরবি / Day 72: পেশাদার আরবি শব্দভাণ্ডার — confirm teaching language and approve gCBPRJL9Z50
-- M10 (দিন ৬৮–৭৫): মতামত, বিতর্ক ও পেশাদার আরবি / Day 72: পেশাদার আরবি শব্দভাণ্ডার — confirm teaching language and approve -FuIAM-2fAU
-- M10 (দিন ৬৮–৭৫): মতামত, বিতর্ক ও পেশাদার আরবি / Day 72: পেশাদার আরবি শব্দভাণ্ডার — confirm teaching language and approve 0ZZA4AvChgs
-- M10 (দিন ৬৮–৭৫): মতামত, বিতর্ক ও পেশাদার আরবি / Day 72: পেশাদার আরবি শব্দভাণ্ডার — confirm teaching language and approve ahuxzN9TCJY
-- M10 (দিন ৬৮–৭৫): মতামত, বিতর্ক ও পেশাদার আরবি / Day 72: পেশাদার আরবি শব্দভাণ্ডার — confirm teaching language and approve xYmUhCrU3_w
-- M10 (দিন ৬৮–৭৫): মতামত, বিতর্ক ও পেশাদার আরবি / Day 73: মিটিং ও কর্মক্ষেত্রের অনুরোধ — review teaching language, topic coverage and playlist quality.
-- M10 (দিন ৬৮–৭৫): মতামত, বিতর্ক ও পেশাদার আরবি / Day 73: মিটিং ও কর্মক্ষেত্রের অনুরোধ — confirm teaching language and approve bjHFtYuOCnk
-- M10 (দিন ৬৮–৭৫): মতামত, বিতর্ক ও পেশাদার আরবি / Day 73: মিটিং ও কর্মক্ষেত্রের অনুরোধ — confirm teaching language and approve s6Vo7KHH16A
-- M10 (দিন ৬৮–৭৫): মতামত, বিতর্ক ও পেশাদার আরবি / Day 73: মিটিং ও কর্মক্ষেত্রের অনুরোধ — confirm teaching language and approve PIq12rG8sbA
-- M10 (দিন ৬৮–৭৫): মতামত, বিতর্ক ও পেশাদার আরবি / Day 73: মিটিং ও কর্মক্ষেত্রের অনুরোধ — confirm teaching language and approve JCqjcIeX7lw
-- M10 (দিন ৬৮–৭৫): মতামত, বিতর্ক ও পেশাদার আরবি / Day 73: মিটিং ও কর্মক্ষেত্রের অনুরোধ — confirm teaching language and approve a96BWOi_E00
-- M10 (দিন ৬৮–৭৫): মতামত, বিতর্ক ও পেশাদার আরবি / Day 73: মিটিং ও কর্মক্ষেত্রের অনুরোধ — confirm teaching language and approve ga8JdVe13n8
-- M10 (দিন ৬৮–৭৫): মতামত, বিতর্ক ও পেশাদার আরবি / Day 74: সমস্যা সমাধান ও দরকষাকষি — review teaching language, topic coverage and playlist quality.
-- M10 (দিন ৬৮–৭৫): মতামত, বিতর্ক ও পেশাদার আরবি / Day 74: সমস্যা সমাধান ও দরকষাকষি — confirm teaching language and approve d94-P61jiWA
-- M10 (দিন ৬৮–৭৫): মতামত, বিতর্ক ও পেশাদার আরবি / Day 74: সমস্যা সমাধান ও দরকষাকষি — confirm teaching language and approve EuG0RbdOY-g
-- M10 (দিন ৬৮–৭৫): মতামত, বিতর্ক ও পেশাদার আরবি / Day 74: সমস্যা সমাধান ও দরকষাকষি — confirm teaching language and approve RccP6CF6VTk
-- M10 (দিন ৬৮–৭৫): মতামত, বিতর্ক ও পেশাদার আরবি / Day 74: সমস্যা সমাধান ও দরকষাকষি — confirm teaching language and approve HZi4jR9YQiM
-- M10 (দিন ৬৮–৭৫): মতামত, বিতর্ক ও পেশাদার আরবি / Day 74: সমস্যা সমাধান ও দরকষাকষি — confirm teaching language and approve 7dEoMfESelU
-- M10 (দিন ৬৮–৭৫): মতামত, বিতর্ক ও পেশাদার আরবি / Day 75: মতামত ও পেশাদার রোলপ্লে — review teaching language, topic coverage and playlist quality.
-- M10 (দিন ৬৮–৭৫): মতামত, বিতর্ক ও পেশাদার আরবি / Day 75: মতামত ও পেশাদার রোলপ্লে — confirm teaching language and approve bVL8hJEYoJA
-- M10 (দিন ৬৮–৭৫): মতামত, বিতর্ক ও পেশাদার আরবি / Day 75: মতামত ও পেশাদার রোলপ্লে — confirm teaching language and approve YWAsfO1BcFo
-- M10 (দিন ৬৮–৭৫): মতামত, বিতর্ক ও পেশাদার আরবি / Day 75: মতামত ও পেশাদার রোলপ্লে — confirm teaching language and approve ztswLlpC9mQ
-- M10 (দিন ৬৮–৭৫): মতামত, বিতর্ক ও পেশাদার আরবি / Day 75: মতামত ও পেশাদার রোলপ্লে — confirm teaching language and approve MPfr95maSAc
-- M10 (দিন ৬৮–৭৫): মতামত, বিতর্ক ও পেশাদার আরবি / Day 75: মতামত ও পেশাদার রোলপ্লে — confirm teaching language and approve dHF--S1HIaw
-- M10 (দিন ৬৮–৭৫): মতামত, বিতর্ক ও পেশাদার আরবি / Day 75: মতামত ও পেশাদার রোলপ্লে — confirm teaching language and approve dePlHdXCPDs
-- M10 (দিন ৬৮–৭৫): মতামত, বিতর্ক ও পেশাদার আরবি / Quiz 10: মতামত, বিতর্ক ও পেশাদার আরবি (৯০% গেট) — review the draft questions and confirm their educational accuracy.
-- M11 (দিন ৭৬–৮২): সংবাদ, পডকাস্ট, বাগধারা ও সাংস্কৃতিক সূক্ষ্মতা / Day 76: আরবি সংবাদের শিরোনাম — review teaching language, topic coverage and playlist quality.
-- M11 (দিন ৭৬–৮২): সংবাদ, পডকাস্ট, বাগধারা ও সাংস্কৃতিক সূক্ষ্মতা / Day 76: আরবি সংবাদের শিরোনাম — confirm teaching language and approve BgYTEtqqyRE
-- M11 (দিন ৭৬–৮২): সংবাদ, পডকাস্ট, বাগধারা ও সাংস্কৃতিক সূক্ষ্মতা / Day 76: আরবি সংবাদের শিরোনাম — confirm teaching language and approve xT9t9g1hc_U
-- M11 (দিন ৭৬–৮২): সংবাদ, পডকাস্ট, বাগধারা ও সাংস্কৃতিক সূক্ষ্মতা / Day 76: আরবি সংবাদের শিরোনাম — confirm teaching language and approve dJm7iOUq0ao
-- M11 (দিন ৭৬–৮২): সংবাদ, পডকাস্ট, বাগধারা ও সাংস্কৃতিক সূক্ষ্মতা / Day 76: আরবি সংবাদের শিরোনাম — confirm teaching language and approve kQY33W6ujHc
-- M11 (দিন ৭৬–৮২): সংবাদ, পডকাস্ট, বাগধারা ও সাংস্কৃতিক সূক্ষ্মতা / Day 76: আরবি সংবাদের শিরোনাম — confirm teaching language and approve oQm52qKp258
-- M11 (দিন ৭৬–৮২): সংবাদ, পডকাস্ট, বাগধারা ও সাংস্কৃতিক সূক্ষ্মতা / Day 77: পডকাস্ট শোনা ও সারাংশ — review teaching language, topic coverage and playlist quality.
-- M11 (দিন ৭৬–৮২): সংবাদ, পডকাস্ট, বাগধারা ও সাংস্কৃতিক সূক্ষ্মতা / Day 77: পডকাস্ট শোনা ও সারাংশ — confirm teaching language and approve k-7cWjaTPhI
-- M11 (দিন ৭৬–৮২): সংবাদ, পডকাস্ট, বাগধারা ও সাংস্কৃতিক সূক্ষ্মতা / Day 77: পডকাস্ট শোনা ও সারাংশ — confirm teaching language and approve 03XzZEhVMfs
-- M11 (দিন ৭৬–৮২): সংবাদ, পডকাস্ট, বাগধারা ও সাংস্কৃতিক সূক্ষ্মতা / Day 77: পডকাস্ট শোনা ও সারাংশ — confirm teaching language and approve 9JL41VWVLUc
-- M11 (দিন ৭৬–৮২): সংবাদ, পডকাস্ট, বাগধারা ও সাংস্কৃতিক সূক্ষ্মতা / Day 77: পডকাস্ট শোনা ও সারাংশ — confirm teaching language and approve H-iD87IcfgI
-- M11 (দিন ৭৬–৮২): সংবাদ, পডকাস্ট, বাগধারা ও সাংস্কৃতিক সূক্ষ্মতা / Day 77: পডকাস্ট শোনা ও সারাংশ — confirm teaching language and approve dyVGtC6DOlI
-- M11 (দিন ৭৬–৮২): সংবাদ, পডকাস্ট, বাগধারা ও সাংস্কৃতিক সূক্ষ্মতা / Day 77: পডকাস্ট শোনা ও সারাংশ — confirm teaching language and approve Rf014XYEe7k
-- M11 (দিন ৭৬–৮২): সংবাদ, পডকাস্ট, বাগধারা ও সাংস্কৃতিক সূক্ষ্মতা / Day 78: বাগধারা ও প্রবাদ (১) — review teaching language, topic coverage and playlist quality.
-- M11 (দিন ৭৬–৮২): সংবাদ, পডকাস্ট, বাগধারা ও সাংস্কৃতিক সূক্ষ্মতা / Day 78: বাগধারা ও প্রবাদ (১) — confirm teaching language and approve JBhXVd8znEg
-- M11 (দিন ৭৬–৮২): সংবাদ, পডকাস্ট, বাগধারা ও সাংস্কৃতিক সূক্ষ্মতা / Day 78: বাগধারা ও প্রবাদ (১) — confirm teaching language and approve 4aLr9UjXaJ0
-- M11 (দিন ৭৬–৮২): সংবাদ, পডকাস্ট, বাগধারা ও সাংস্কৃতিক সূক্ষ্মতা / Day 78: বাগধারা ও প্রবাদ (১) — confirm teaching language and approve GVSM7yDX_mQ
-- M11 (দিন ৭৬–৮২): সংবাদ, পডকাস্ট, বাগধারা ও সাংস্কৃতিক সূক্ষ্মতা / Day 78: বাগধারা ও প্রবাদ (১) — confirm teaching language and approve fSRx-cq2nb4
-- M11 (দিন ৭৬–৮২): সংবাদ, পডকাস্ট, বাগধারা ও সাংস্কৃতিক সূক্ষ্মতা / Day 79: বাগধারা ও প্রবাদ (২) — review teaching language, topic coverage and playlist quality.
-- M11 (দিন ৭৬–৮২): সংবাদ, পডকাস্ট, বাগধারা ও সাংস্কৃতিক সূক্ষ্মতা / Day 79: বাগধারা ও প্রবাদ (২) — confirm teaching language and approve DcWQ2GhbqHI
-- M11 (দিন ৭৬–৮২): সংবাদ, পডকাস্ট, বাগধারা ও সাংস্কৃতিক সূক্ষ্মতা / Day 79: বাগধারা ও প্রবাদ (২) — confirm teaching language and approve DwVJgXuT-KM
-- M11 (দিন ৭৬–৮২): সংবাদ, পডকাস্ট, বাগধারা ও সাংস্কৃতিক সূক্ষ্মতা / Day 79: বাগধারা ও প্রবাদ (২) — confirm teaching language and approve aI9cppuOtDM
-- M11 (দিন ৭৬–৮২): সংবাদ, পডকাস্ট, বাগধারা ও সাংস্কৃতিক সূক্ষ্মতা / Day 79: বাগধারা ও প্রবাদ (২) — confirm teaching language and approve F0WBQARcyZQ
-- M11 (দিন ৭৬–৮২): সংবাদ, পডকাস্ট, বাগধারা ও সাংস্কৃতিক সূক্ষ্মতা / Day 79: বাগধারা ও প্রবাদ (২) — confirm teaching language and approve voMLXh7Da10
-- M11 (দিন ৭৬–৮২): সংবাদ, পডকাস্ট, বাগধারা ও সাংস্কৃতিক সূক্ষ্মতা / Day 80: সাংস্কৃতিক সূক্ষ্মতা ও ভদ্রতা — review teaching language, topic coverage and playlist quality.
-- M11 (দিন ৭৬–৮২): সংবাদ, পডকাস্ট, বাগধারা ও সাংস্কৃতিক সূক্ষ্মতা / Day 80: সাংস্কৃতিক সূক্ষ্মতা ও ভদ্রতা — confirm teaching language and approve 5IiyOWPdHHs
-- M11 (দিন ৭৬–৮২): সংবাদ, পডকাস্ট, বাগধারা ও সাংস্কৃতিক সূক্ষ্মতা / Day 80: সাংস্কৃতিক সূক্ষ্মতা ও ভদ্রতা — confirm teaching language and approve 08wfDXq67F4
-- M11 (দিন ৭৬–৮২): সংবাদ, পডকাস্ট, বাগধারা ও সাংস্কৃতিক সূক্ষ্মতা / Day 80: সাংস্কৃতিক সূক্ষ্মতা ও ভদ্রতা — confirm teaching language and approve mv2AttgpcCA
-- M11 (দিন ৭৬–৮২): সংবাদ, পডকাস্ট, বাগধারা ও সাংস্কৃতিক সূক্ষ্মতা / Day 80: সাংস্কৃতিক সূক্ষ্মতা ও ভদ্রতা — confirm teaching language and approve kns6-qhY-o8
-- M11 (দিন ৭৬–৮২): সংবাদ, পডকাস্ট, বাগধারা ও সাংস্কৃতিক সূক্ষ্মতা / Day 80: সাংস্কৃতিক সূক্ষ্মতা ও ভদ্রতা — confirm teaching language and approve xpOWuWp07d0
-- M11 (দিন ৭৬–৮২): সংবাদ, পডকাস্ট, বাগধারা ও সাংস্কৃতিক সূক্ষ্মতা / Day 80: সাংস্কৃতিক সূক্ষ্মতা ও ভদ্রতা — confirm teaching language and approve g-hVmypW3bk
-- M11 (দিন ৭৬–৮২): সংবাদ, পডকাস্ট, বাগধারা ও সাংস্কৃতিক সূক্ষ্মতা / Day 81: সংবাদ আলোচনা ও ভিন্নভাবে বলা — review teaching language, topic coverage and playlist quality.
-- M11 (দিন ৭৬–৮২): সংবাদ, পডকাস্ট, বাগধারা ও সাংস্কৃতিক সূক্ষ্মতা / Day 81: সংবাদ আলোচনা ও ভিন্নভাবে বলা — confirm teaching language and approve _hfuwtXhjH8
-- M11 (দিন ৭৬–৮২): সংবাদ, পডকাস্ট, বাগধারা ও সাংস্কৃতিক সূক্ষ্মতা / Day 81: সংবাদ আলোচনা ও ভিন্নভাবে বলা — confirm teaching language and approve EFDZcRFiAnc
-- M11 (দিন ৭৬–৮২): সংবাদ, পডকাস্ট, বাগধারা ও সাংস্কৃতিক সূক্ষ্মতা / Day 81: সংবাদ আলোচনা ও ভিন্নভাবে বলা — confirm teaching language and approve pX8lKtZr0QM
-- M11 (দিন ৭৬–৮২): সংবাদ, পডকাস্ট, বাগধারা ও সাংস্কৃতিক সূক্ষ্মতা / Day 81: সংবাদ আলোচনা ও ভিন্নভাবে বলা — confirm teaching language and approve WD7cVO3JVP4
-- M11 (দিন ৭৬–৮২): সংবাদ, পডকাস্ট, বাগধারা ও সাংস্কৃতিক সূক্ষ্মতা / Day 81: সংবাদ আলোচনা ও ভিন্নভাবে বলা — confirm teaching language and approve rCpLJpav6Os
-- M11 (দিন ৭৬–৮২): সংবাদ, পডকাস্ট, বাগধারা ও সাংস্কৃতিক সূক্ষ্মতা / Day 81: সংবাদ আলোচনা ও ভিন্নভাবে বলা — confirm teaching language and approve nIDIszwiDNo
-- M11 (দিন ৭৬–৮২): সংবাদ, পডকাস্ট, বাগধারা ও সাংস্কৃতিক সূক্ষ্মতা / Day 82: সংবাদ ও বাগধারার সারাংশ শোকেস — review teaching language, topic coverage and playlist quality.
-- M11 (দিন ৭৬–৮২): সংবাদ, পডকাস্ট, বাগধারা ও সাংস্কৃতিক সূক্ষ্মতা / Day 82: সংবাদ ও বাগধারার সারাংশ শোকেস — confirm teaching language and approve iy5RXaeXPbw
-- M11 (দিন ৭৬–৮২): সংবাদ, পডকাস্ট, বাগধারা ও সাংস্কৃতিক সূক্ষ্মতা / Day 82: সংবাদ ও বাগধারার সারাংশ শোকেস — confirm teaching language and approve teGkN97QOa4
-- M11 (দিন ৭৬–৮২): সংবাদ, পডকাস্ট, বাগধারা ও সাংস্কৃতিক সূক্ষ্মতা / Day 82: সংবাদ ও বাগধারার সারাংশ শোকেস — confirm teaching language and approve LtXmQTeEUKA
-- M11 (দিন ৭৬–৮২): সংবাদ, পডকাস্ট, বাগধারা ও সাংস্কৃতিক সূক্ষ্মতা / Day 82: সংবাদ ও বাগধারার সারাংশ শোকেস — confirm teaching language and approve 4WIQRzX3f1U
-- M11 (দিন ৭৬–৮২): সংবাদ, পডকাস্ট, বাগধারা ও সাংস্কৃতিক সূক্ষ্মতা / Day 82: সংবাদ ও বাগধারার সারাংশ শোকেস — confirm teaching language and approve R8QKmb33K-A
-- M11 (দিন ৭৬–৮২): সংবাদ, পডকাস্ট, বাগধারা ও সাংস্কৃতিক সূক্ষ্মতা / Quiz 11: সংবাদ, পডকাস্ট, বাগধারা ও সাংস্কৃতিক সূক্ষ্মতা (৯০% গেট) — review the draft questions and confirm their educational accuracy.
-- M12 (দিন ৮৩–৯০): স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল দূরীকরণ ও ক্যাপস্টোন / Day 83: স্বতঃস্ফূর্ত প্রশ্নোত্তর ড্রিল — review teaching language, topic coverage and playlist quality.
-- M12 (দিন ৮৩–৯০): স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল দূরীকরণ ও ক্যাপস্টোন / Day 83: স্বতঃস্ফূর্ত প্রশ্নোত্তর ড্রিল — confirm teaching language and approve WBzy6U42yYg
-- M12 (দিন ৮৩–৯০): স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল দূরীকরণ ও ক্যাপস্টোন / Day 83: স্বতঃস্ফূর্ত প্রশ্নোত্তর ড্রিল — confirm teaching language and approve gwc52QZShck
-- M12 (দিন ৮৩–৯০): স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল দূরীকরণ ও ক্যাপস্টোন / Day 83: স্বতঃস্ফূর্ত প্রশ্নোত্তর ড্রিল — confirm teaching language and approve e1yVYR4lX24
-- M12 (দিন ৮৩–৯০): স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল দূরীকরণ ও ক্যাপস্টোন / Day 83: স্বতঃস্ফূর্ত প্রশ্নোত্তর ড্রিল — confirm teaching language and approve 4_RTUWdvm6g
-- M12 (দিন ৮৩–৯০): স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল দূরীকরণ ও ক্যাপস্টোন / Day 83: স্বতঃস্ফূর্ত প্রশ্নোত্তর ড্রিল — confirm teaching language and approve aPnUzlse7gk
-- M12 (দিন ৮৩–৯০): স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল দূরীকরণ ও ক্যাপস্টোন / Day 84: সময় নেওয়া ও ভিন্নভাবে বলা — review teaching language, topic coverage and playlist quality.
-- M12 (দিন ৮৩–৯০): স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল দূরীকরণ ও ক্যাপস্টোন / Day 84: সময় নেওয়া ও ভিন্নভাবে বলা — confirm teaching language and approve sVj6nRPYmeA
-- M12 (দিন ৮৩–৯০): স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল দূরীকরণ ও ক্যাপস্টোন / Day 84: সময় নেওয়া ও ভিন্নভাবে বলা — confirm teaching language and approve Lhltujnvwbs
-- M12 (দিন ৮৩–৯০): স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল দূরীকরণ ও ক্যাপস্টোন / Day 84: সময় নেওয়া ও ভিন্নভাবে বলা — confirm teaching language and approve QiXVTTV0Exw
-- M12 (দিন ৮৩–৯০): স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল দূরীকরণ ও ক্যাপস্টোন / Day 84: সময় নেওয়া ও ভিন্নভাবে বলা — confirm teaching language and approve by933b6jbJ4
-- M12 (দিন ৮৩–৯০): স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল দূরীকরণ ও ক্যাপস্টোন / Day 85: ব্যক্তিগত ভুল দূরীকরণ বিশ্লেষণ — review teaching language, topic coverage and playlist quality.
-- M12 (দিন ৮৩–৯০): স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল দূরীকরণ ও ক্যাপস্টোন / Day 85: ব্যক্তিগত ভুল দূরীকরণ বিশ্লেষণ — confirm teaching language and approve novV0Yk-b-Q
-- M12 (দিন ৮৩–৯০): স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল দূরীকরণ ও ক্যাপস্টোন / Day 85: ব্যক্তিগত ভুল দূরীকরণ বিশ্লেষণ — confirm teaching language and approve ZPFqJMLMyJI
-- M12 (দিন ৮৩–৯০): স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল দূরীকরণ ও ক্যাপস্টোন / Day 85: ব্যক্তিগত ভুল দূরীকরণ বিশ্লেষণ — confirm teaching language and approve EwaPq_1xQec
-- M12 (দিন ৮৩–৯০): স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল দূরীকরণ ও ক্যাপস্টোন / Day 86: মাখারিজ ও উচ্চারণ পরিমার্জন — review teaching language, topic coverage and playlist quality.
-- M12 (দিন ৮৩–৯০): স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল দূরীকরণ ও ক্যাপস্টোন / Day 86: মাখারিজ ও উচ্চারণ পরিমার্জন — confirm teaching language and approve zy4GVrl3H94
-- M12 (দিন ৮৩–৯০): স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল দূরীকরণ ও ক্যাপস্টোন / Day 86: মাখারিজ ও উচ্চারণ পরিমার্জন — confirm teaching language and approve X-iZ4yZrltA
-- M12 (দিন ৮৩–৯০): স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল দূরীকরণ ও ক্যাপস্টোন / Day 86: মাখারিজ ও উচ্চারণ পরিমার্জন — confirm teaching language and approve kjOtPAOlQUw
-- M12 (দিন ৮৩–৯০): স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল দূরীকরণ ও ক্যাপস্টোন / Day 86: মাখারিজ ও উচ্চারণ পরিমার্জন — confirm teaching language and approve 9o0sd6jQyBw
-- M12 (দিন ৮৩–৯০): স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল দূরীকরণ ও ক্যাপস্টোন / Day 86: মাখারিজ ও উচ্চারণ পরিমার্জন — confirm teaching language and approve 7muMNOtMvAU
-- M12 (দিন ৮৩–৯০): স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল দূরীকরণ ও ক্যাপস্টোন / Day 87: ক্যাপস্টোনের গঠন ও মহড়া — review teaching language, topic coverage and playlist quality.
-- M12 (দিন ৮৩–৯০): স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল দূরীকরণ ও ক্যাপস্টোন / Day 87: ক্যাপস্টোনের গঠন ও মহড়া — confirm teaching language and approve z6nYlrON7Ng
-- M12 (দিন ৮৩–৯০): স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল দূরীকরণ ও ক্যাপস্টোন / Day 87: ক্যাপস্টোনের গঠন ও মহড়া — confirm teaching language and approve -2LG8dkvuvE
-- M12 (দিন ৮৩–৯০): স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল দূরীকরণ ও ক্যাপস্টোন / Day 87: ক্যাপস্টোনের গঠন ও মহড়া — confirm teaching language and approve ymSpsOEoqbE
-- M12 (দিন ৮৩–৯০): স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল দূরীকরণ ও ক্যাপস্টোন / Day 88: মক কথোপকথনের স্পিড রাউন্ড — review teaching language, topic coverage and playlist quality.
-- M12 (দিন ৮৩–৯০): স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল দূরীকরণ ও ক্যাপস্টোন / Day 88: মক কথোপকথনের স্পিড রাউন্ড — confirm teaching language and approve ObnA_4wXMco
-- M12 (দিন ৮৩–৯০): স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল দূরীকরণ ও ক্যাপস্টোন / Day 88: মক কথোপকথনের স্পিড রাউন্ড — confirm teaching language and approve 2AeUoliMeDc
-- M12 (দিন ৮৩–৯০): স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল দূরীকরণ ও ক্যাপস্টোন / Day 88: মক কথোপকথনের স্পিড রাউন্ড — confirm teaching language and approve 77lHOzH_yWg
-- M12 (দিন ৮৩–৯০): স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল দূরীকরণ ও ক্যাপস্টোন / Day 88: মক কথোপকথনের স্পিড রাউন্ড — confirm teaching language and approve 3ja1MXXpdiU
-- M12 (দিন ৮৩–৯০): স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল দূরীকরণ ও ক্যাপস্টোন / Day 89: চূড়ান্ত সাবলীলতা ড্রিল ও ফিডব্যাক — review teaching language, topic coverage and playlist quality.
-- M12 (দিন ৮৩–৯০): স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল দূরীকরণ ও ক্যাপস্টোন / Day 89: চূড়ান্ত সাবলীলতা ড্রিল ও ফিডব্যাক — confirm teaching language and approve MrM8mQa_5-U
-- M12 (দিন ৮৩–৯০): স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল দূরীকরণ ও ক্যাপস্টোন / Day 89: চূড়ান্ত সাবলীলতা ড্রিল ও ফিডব্যাক — confirm teaching language and approve bsklegW_CpE
-- M12 (দিন ৮৩–৯০): স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল দূরীকরণ ও ক্যাপস্টোন / Day 89: চূড়ান্ত সাবলীলতা ড্রিল ও ফিডব্যাক — confirm teaching language and approve 4cr1w7hR7hg
-- M12 (দিন ৮৩–৯০): স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল দূরীকরণ ও ক্যাপস্টোন / Day 89: চূড়ান্ত সাবলীলতা ড্রিল ও ফিডব্যাক — confirm teaching language and approve cOYFsxB6BcI
-- M12 (দিন ৮৩–৯০): স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল দূরীকরণ ও ক্যাপস্টোন / Day 89: চূড়ান্ত সাবলীলতা ড্রিল ও ফিডব্যাক — confirm teaching language and approve YB9nJyCoF0o
-- M12 (দিন ৮৩–৯০): স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল দূরীকরণ ও ক্যাপস্টোন / Day 90: Graduation: স্বতঃস্ফূর্ত আরবি আলাপ — review teaching language, topic coverage and playlist quality.
-- M12 (দিন ৮৩–৯০): স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল দূরীকরণ ও ক্যাপস্টোন / Day 90: Graduation: স্বতঃস্ফূর্ত আরবি আলাপ — confirm teaching language and approve Nw2embf-9tc
-- M12 (দিন ৮৩–৯০): স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল দূরীকরণ ও ক্যাপস্টোন / Day 90: Graduation: স্বতঃস্ফূর্ত আরবি আলাপ — confirm teaching language and approve djXLy9Dx72Q
-- M12 (দিন ৮৩–৯০): স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল দূরীকরণ ও ক্যাপস্টোন / Day 90: Graduation: স্বতঃস্ফূর্ত আরবি আলাপ — confirm teaching language and approve lg4Ulkba_oo
-- M12 (দিন ৮৩–৯০): স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল দূরীকরণ ও ক্যাপস্টোন / Day 90: Graduation: স্বতঃস্ফূর্ত আরবি আলাপ — confirm teaching language and approve zbndmqW9_ZM
-- M12 (দিন ৮৩–৯০): স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল দূরীকরণ ও ক্যাপস্টোন / Day 90: Graduation: স্বতঃস্ফূর্ত আরবি আলাপ — confirm teaching language and approve x--iToePrhU
-- M12 (দিন ৮৩–৯০): স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল দূরীকরণ ও ক্যাপস্টোন / Quiz 12: স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল দূরীকরণ ও ক্যাপস্টোন (৯০% গেট) — review the draft questions and confirm their educational accuracy.
+- M01: আরবি অক্ষর, হরকত, তানভীন, সুকুন ও শাদ্দাহ / Class 01: আরবি বর্ণমালা পরিচিতি: ২৮টি অক্ষর — review teaching language, topic coverage and playlist quality.
+- M01: আরবি অক্ষর, হরকত, তানভীন, সুকুন ও শাদ্দাহ / Class 01: আরবি বর্ণমালা পরিচিতি: ২৮টি অক্ষর — confirm teaching language and approve SLOOXcDEfr4
+- M01: আরবি অক্ষর, হরকত, তানভীন, সুকুন ও শাদ্দাহ / Class 01: আরবি বর্ণমালা পরিচিতি: ২৮টি অক্ষর — confirm teaching language and approve DSMI5nmKVmE
+- M01: আরবি অক্ষর, হরকত, তানভীন, সুকুন ও শাদ্দাহ / Class 01: আরবি বর্ণমালা পরিচিতি: ২৮টি অক্ষর — confirm teaching language and approve ICnTD0kGb0Y
+- M01: আরবি অক্ষর, হরকত, তানভীন, সুকুন ও শাদ্দাহ / Class 02: অক্ষরের রূপ: আলাদা, শুরু, মধ্য, শেষ — review teaching language, topic coverage and playlist quality.
+- M01: আরবি অক্ষর, হরকত, তানভীন, সুকুন ও শাদ্দাহ / Class 02: অক্ষরের রূপ: আলাদা, শুরু, মধ্য, শেষ — confirm teaching language and approve 0FpqFZlmvhE
+- M01: আরবি অক্ষর, হরকত, তানভীন, সুকুন ও শাদ্দাহ / Class 02: অক্ষরের রূপ: আলাদা, শুরু, মধ্য, শেষ — confirm teaching language and approve M0awygRqI0g
+- M01: আরবি অক্ষর, হরকত, তানভীন, সুকুন ও শাদ্দাহ / Class 02: অক্ষরের রূপ: আলাদা, শুরু, মধ্য, শেষ — confirm teaching language and approve CAZiRbfsEm0
+- M01: আরবি অক্ষর, হরকত, তানভীন, সুকুন ও শাদ্দাহ / Class 03: হরকত: ফাতহা, কাসরা, দাম্মা — review teaching language, topic coverage and playlist quality.
+- M01: আরবি অক্ষর, হরকত, তানভীন, সুকুন ও শাদ্দাহ / Class 03: হরকত: ফাতহা, কাসরা, দাম্মা — confirm teaching language and approve upFLVOImuwg
+- M01: আরবি অক্ষর, হরকত, তানভীন, সুকুন ও শাদ্দাহ / Class 03: হরকত: ফাতহা, কাসরা, দাম্মা — confirm teaching language and approve b_sN1Cx_OKg
+- M01: আরবি অক্ষর, হরকত, তানভীন, সুকুন ও শাদ্দাহ / Class 03: হরকত: ফাতহা, কাসরা, দাম্মা — confirm teaching language and approve wdyOzxGQ1Ww
+- M01: আরবি অক্ষর, হরকত, তানভীন, সুকুন ও শাদ্দাহ / Class 04: তানভীন, সুকুন ও শাদ্দাহ — review teaching language, topic coverage and playlist quality.
+- M01: আরবি অক্ষর, হরকত, তানভীন, সুকুন ও শাদ্দাহ / Class 04: তানভীন, সুকুন ও শাদ্দাহ — confirm teaching language and approve lhxHSOHSz30
+- M01: আরবি অক্ষর, হরকত, তানভীন, সুকুন ও শাদ্দাহ / Class 04: তানভীন, সুকুন ও শাদ্দাহ — confirm teaching language and approve osOnG7UiOPM
+- M01: আরবি অক্ষর, হরকত, তানভীন, সুকুন ও শাদ্দাহ / Class 04: তানভীন, সুকুন ও শাদ্দাহ — confirm teaching language and approve wldLev9wHXw
+- M01: আরবি অক্ষর, হরকত, তানভীন, সুকুন ও শাদ্দাহ / Class 05: সংযুক্ত অক্ষর ও অ-সংযোগকারী — review teaching language, topic coverage and playlist quality.
+- M01: আরবি অক্ষর, হরকত, তানভীন, সুকুন ও শাদ্দাহ / Class 05: সংযুক্ত অক্ষর ও অ-সংযোগকারী — confirm teaching language and approve laZzO1vZDwQ
+- M01: আরবি অক্ষর, হরকত, তানভীন, সুকুন ও শাদ্দাহ / Class 05: সংযুক্ত অক্ষর ও অ-সংযোগকারী — confirm teaching language and approve d0MmPwqk39k
+- M01: আরবি অক্ষর, হরকত, তানভীন, সুকুন ও শাদ্দাহ / Class 05: সংযুক্ত অক্ষর ও অ-সংযোগকারী — confirm teaching language and approve X9Y7eJn-IvQ
+- M01: আরবি অক্ষর, হরকত, তানভীন, সুকুন ও শাদ্দাহ / Class 06: ছোট হরকতযুক্ত শব্দ জোরে পড়া — review teaching language, topic coverage and playlist quality.
+- M01: আরবি অক্ষর, হরকত, তানভীন, সুকুন ও শাদ্দাহ / Class 06: ছোট হরকতযুক্ত শব্দ জোরে পড়া — confirm teaching language and approve SYJYd6WXR3o
+- M01: আরবি অক্ষর, হরকত, তানভীন, সুকুন ও শাদ্দাহ / Class 06: ছোট হরকতযুক্ত শব্দ জোরে পড়া — confirm teaching language and approve 2P7S4VWPhLE
+- M01: আরবি অক্ষর, হরকত, তানভীন, সুকুন ও শাদ্দাহ / Class 06: ছোট হরকতযুক্ত শব্দ জোরে পড়া — confirm teaching language and approve sRxNxcmmEU0
+- M01: আরবি অক্ষর, হরকত, তানভীন, সুকুন ও শাদ্দাহ / Class 07: লিপি ও হরকত পাঠ ড্রিল — review teaching language, topic coverage and playlist quality.
+- M01: আরবি অক্ষর, হরকত, তানভীন, সুকুন ও শাদ্দাহ / Class 07: লিপি ও হরকত পাঠ ড্রিল — confirm teaching language and approve ySd13-U9lus
+- M01: আরবি অক্ষর, হরকত, তানভীন, সুকুন ও শাদ্দাহ / Class 07: লিপি ও হরকত পাঠ ড্রিল — confirm teaching language and approve PeH4dm_W5YU
+- M01: আরবি অক্ষর, হরকত, তানভীন, সুকুন ও শাদ্দাহ / Class 07: লিপি ও হরকত পাঠ ড্রিল — confirm teaching language and approve Y6sL2g0OMMo
+- M01: আরবি অক্ষর, হরকত, তানভীন, সুকুন ও শাদ্দাহ / Quiz 01: আরবি অক্ষর, হরকত, তানভীন, সুকুন ও শাদ্দাহ (৯০% গেট) — review the draft questions and confirm their educational accuracy.
+- M02: সূর্য/চন্দ্র অক্ষর, মাখারিজ, অভিবাদন ও পরিচয় / Class 08: সূর্য ও চন্দ্র অক্ষর (الشمسية والقمرية) — review teaching language, topic coverage and playlist quality.
+- M02: সূর্য/চন্দ্র অক্ষর, মাখারিজ, অভিবাদন ও পরিচয় / Class 08: সূর্য ও চন্দ্র অক্ষর (الشمسية والقمرية) — confirm teaching language and approve kPXrfJrNAvA
+- M02: সূর্য/চন্দ্র অক্ষর, মাখারিজ, অভিবাদন ও পরিচয় / Class 08: সূর্য ও চন্দ্র অক্ষর (الشمسية والقمرية) — confirm teaching language and approve vCyCaK_qpdA
+- M02: সূর্য/চন্দ্র অক্ষর, মাখারিজ, অভিবাদন ও পরিচয় / Class 08: সূর্য ও চন্দ্র অক্ষর (الشمسية والقمرية) — confirm teaching language and approve 0Mx30JjF8G4
+- M02: সূর্য/চন্দ্র অক্ষর, মাখারিজ, অভিবাদন ও পরিচয় / Class 09: জোরালো ব্যঞ্জন ও মাখারিজ উচ্চারণ — review teaching language, topic coverage and playlist quality.
+- M02: সূর্য/চন্দ্র অক্ষর, মাখারিজ, অভিবাদন ও পরিচয় / Class 09: জোরালো ব্যঞ্জন ও মাখারিজ উচ্চারণ — confirm teaching language and approve Nz7BUoOpcXA
+- M02: সূর্য/চন্দ্র অক্ষর, মাখারিজ, অভিবাদন ও পরিচয় / Class 09: জোরালো ব্যঞ্জন ও মাখারিজ উচ্চারণ — confirm teaching language and approve I1BEoHQzK8E
+- M02: সূর্য/চন্দ্র অক্ষর, মাখারিজ, অভিবাদন ও পরিচয় / Class 09: জোরালো ব্যঞ্জন ও মাখারিজ উচ্চারণ — confirm teaching language and approve mbwm1L_M9Ys
+- M02: সূর্য/চন্দ্র অক্ষর, মাখারিজ, অভিবাদন ও পরিচয় / Class 09: জোরালো ব্যঞ্জন ও মাখারিজ উচ্চারণ — confirm teaching language and approve H8ZYySphV1E
+- M02: সূর্য/চন্দ্র অক্ষর, মাখারিজ, অভিবাদন ও পরিচয় / Class 10: গলার অক্ষর ও উচ্চারণের স্পষ্টতা — review teaching language, topic coverage and playlist quality.
+- M02: সূর্য/চন্দ্র অক্ষর, মাখারিজ, অভিবাদন ও পরিচয় / Class 10: গলার অক্ষর ও উচ্চারণের স্পষ্টতা — confirm teaching language and approve LqfGa4iTpcA
+- M02: সূর্য/চন্দ্র অক্ষর, মাখারিজ, অভিবাদন ও পরিচয় / Class 10: গলার অক্ষর ও উচ্চারণের স্পষ্টতা — confirm teaching language and approve 2xeoijRQ5t8
+- M02: সূর্য/চন্দ্র অক্ষর, মাখারিজ, অভিবাদন ও পরিচয় / Class 10: গলার অক্ষর ও উচ্চারণের স্পষ্টতা — confirm teaching language and approve sC1fp-YRoAE
+- M02: সূর্য/চন্দ্র অক্ষর, মাখারিজ, অভিবাদন ও পরিচয় / Class 11: অভিবাদন ও পরিচয় — review teaching language, topic coverage and playlist quality.
+- M02: সূর্য/চন্দ্র অক্ষর, মাখারিজ, অভিবাদন ও পরিচয় / Class 11: অভিবাদন ও পরিচয় — confirm teaching language and approve Y_fYRxpvhgk
+- M02: সূর্য/চন্দ্র অক্ষর, মাখারিজ, অভিবাদন ও পরিচয় / Class 11: অভিবাদন ও পরিচয় — confirm teaching language and approve lcQo_XHIRTo
+- M02: সূর্য/চন্দ্র অক্ষর, মাখারিজ, অভিবাদন ও পরিচয় / Class 11: অভিবাদন ও পরিচয় — confirm teaching language and approve eYW3VW0lnHw
+- M02: সূর্য/চন্দ্র অক্ষর, মাখারিজ, অভিবাদন ও পরিচয় / Class 12: ভদ্রতা ও সাংস্কৃতিক অভিবাদন — review teaching language, topic coverage and playlist quality.
+- M02: সূর্য/চন্দ্র অক্ষর, মাখারিজ, অভিবাদন ও পরিচয় / Class 12: ভদ্রতা ও সাংস্কৃতিক অভিবাদন — confirm teaching language and approve ASevlAYIyfw
+- M02: সূর্য/চন্দ্র অক্ষর, মাখারিজ, অভিবাদন ও পরিচয় / Class 12: ভদ্রতা ও সাংস্কৃতিক অভিবাদন — confirm teaching language and approve gpBVkA7L4JQ
+- M02: সূর্য/চন্দ্র অক্ষর, মাখারিজ, অভিবাদন ও পরিচয় / Class 12: ভদ্রতা ও সাংস্কৃতিক অভিবাদন — confirm teaching language and approve vM57ZAYbshk
+- M02: সূর্য/চন্দ্র অক্ষর, মাখারিজ, অভিবাদন ও পরিচয় / Class 13: নিজের পরিচয় ও নাম জিজ্ঞাসা — review teaching language, topic coverage and playlist quality.
+- M02: সূর্য/চন্দ্র অক্ষর, মাখারিজ, অভিবাদন ও পরিচয় / Class 13: নিজের পরিচয় ও নাম জিজ্ঞাসা — confirm teaching language and approve 3bWEoIS2Teg
+- M02: সূর্য/চন্দ্র অক্ষর, মাখারিজ, অভিবাদন ও পরিচয় / Class 13: নিজের পরিচয় ও নাম জিজ্ঞাসা — confirm teaching language and approve TVRfyrjSucs
+- M02: সূর্য/চন্দ্র অক্ষর, মাখারিজ, অভিবাদন ও পরিচয় / Class 13: নিজের পরিচয় ও নাম জিজ্ঞাসা — confirm teaching language and approve RBhZ7gKOt0g
+- M02: সূর্য/চন্দ্র অক্ষর, মাখারিজ, অভিবাদন ও পরিচয় / Class 14: স্থানীয় অভিবাদন শোনা — review teaching language, topic coverage and playlist quality.
+- M02: সূর্য/চন্দ্র অক্ষর, মাখারিজ, অভিবাদন ও পরিচয় / Class 14: স্থানীয় অভিবাদন শোনা — confirm teaching language and approve 2MqMNFgloeM
+- M02: সূর্য/চন্দ্র অক্ষর, মাখারিজ, অভিবাদন ও পরিচয় / Class 14: স্থানীয় অভিবাদন শোনা — confirm teaching language and approve lVl7zw3eE9U
+- M02: সূর্য/চন্দ্র অক্ষর, মাখারিজ, অভিবাদন ও পরিচয় / Class 14: স্থানীয় অভিবাদন শোনা — confirm teaching language and approve IJTtZmy0j0A
+- M02: সূর্য/চন্দ্র অক্ষর, মাখারিজ, অভিবাদন ও পরিচয় / Class 15: অভিবাদন ও পরিচয় রোলপ্লে — review teaching language, topic coverage and playlist quality.
+- M02: সূর্য/চন্দ্র অক্ষর, মাখারিজ, অভিবাদন ও পরিচয় / Class 15: অভিবাদন ও পরিচয় রোলপ্লে — confirm teaching language and approve hjWu9Y9oJZ4
+- M02: সূর্য/চন্দ্র অক্ষর, মাখারিজ, অভিবাদন ও পরিচয় / Class 15: অভিবাদন ও পরিচয় রোলপ্লে — confirm teaching language and approve Jv8tdRMkpDo
+- M02: সূর্য/চন্দ্র অক্ষর, মাখারিজ, অভিবাদন ও পরিচয় / Class 15: অভিবাদন ও পরিচয় রোলপ্লে — confirm teaching language and approve OYjcRxXk02c
+- M02: সূর্য/চন্দ্র অক্ষর, মাখারিজ, অভিবাদন ও পরিচয় / Quiz 02: সূর্য/চন্দ্র অক্ষর, মাখারিজ, অভিবাদন ও পরিচয় (৯০% গেট) — review the draft questions and confirm their educational accuracy.
+- M03: লিঙ্গ, একবচন/দ্বিবচন/বহুবচন, সর্বনাম ও ইদাফা / Class 16: ব্যাকরণিক লিঙ্গ: পুংলিঙ্গ ও স্ত্রীলিঙ্গ — review teaching language, topic coverage and playlist quality.
+- M03: লিঙ্গ, একবচন/দ্বিবচন/বহুবচন, সর্বনাম ও ইদাফা / Class 16: ব্যাকরণিক লিঙ্গ: পুংলিঙ্গ ও স্ত্রীলিঙ্গ — confirm teaching language and approve UT7ph2F-x1Y
+- M03: লিঙ্গ, একবচন/দ্বিবচন/বহুবচন, সর্বনাম ও ইদাফা / Class 16: ব্যাকরণিক লিঙ্গ: পুংলিঙ্গ ও স্ত্রীলিঙ্গ — confirm teaching language and approve QPgKHsb9P2c
+- M03: লিঙ্গ, একবচন/দ্বিবচন/বহুবচন, সর্বনাম ও ইদাফা / Class 16: ব্যাকরণিক লিঙ্গ: পুংলিঙ্গ ও স্ত্রীলিঙ্গ — confirm teaching language and approve pKGVTmJiqII
+- M03: লিঙ্গ, একবচন/দ্বিবচন/বহুবচন, সর্বনাম ও ইদাফা / Class 16: ব্যাকরণিক লিঙ্গ: পুংলিঙ্গ ও স্ত্রীলিঙ্গ — confirm teaching language and approve z6tIcdhFhsE
+- M03: লিঙ্গ, একবচন/দ্বিবচন/বহুবচন, সর্বনাম ও ইদাফা / Class 17: একবচন, দ্বিবচন ও বহুবচন — review teaching language, topic coverage and playlist quality.
+- M03: লিঙ্গ, একবচন/দ্বিবচন/বহুবচন, সর্বনাম ও ইদাফা / Class 17: একবচন, দ্বিবচন ও বহুবচন — confirm teaching language and approve uR4b1demKCI
+- M03: লিঙ্গ, একবচন/দ্বিবচন/বহুবচন, সর্বনাম ও ইদাফা / Class 17: একবচন, দ্বিবচন ও বহুবচন — confirm teaching language and approve R5YXDYM9JNc
+- M03: লিঙ্গ, একবচন/দ্বিবচন/বহুবচন, সর্বনাম ও ইদাফা / Class 17: একবচন, দ্বিবচন ও বহুবচন — confirm teaching language and approve qfglnI0lKi8
+- M03: লিঙ্গ, একবচন/দ্বিবচন/বহুবচন, সর্বনাম ও ইদাফা / Class 18: সংযুক্ত অধিকারসূচক সর্বনাম — review teaching language, topic coverage and playlist quality.
+- M03: লিঙ্গ, একবচন/দ্বিবচন/বহুবচন, সর্বনাম ও ইদাফা / Class 18: সংযুক্ত অধিকারসূচক সর্বনাম — confirm teaching language and approve x-BgkBgPcgs
+- M03: লিঙ্গ, একবচন/দ্বিবচন/বহুবচন, সর্বনাম ও ইদাফা / Class 18: সংযুক্ত অধিকারসূচক সর্বনাম — confirm teaching language and approve yH1TGi2dCSQ
+- M03: লিঙ্গ, একবচন/দ্বিবচন/বহুবচন, সর্বনাম ও ইদাফা / Class 18: সংযুক্ত অধিকারসূচক সর্বনাম — confirm teaching language and approve IOiVohk11SQ
+- M03: লিঙ্গ, একবচন/দ্বিবচন/বহুবচন, সর্বনাম ও ইদাফা / Class 19: ইদাফা গঠন (الإضافة) — review teaching language, topic coverage and playlist quality.
+- M03: লিঙ্গ, একবচন/দ্বিবচন/বহুবচন, সর্বনাম ও ইদাফা / Class 19: ইদাফা গঠন (الإضافة) — confirm teaching language and approve iv6ohg7yXaw
+- M03: লিঙ্গ, একবচন/দ্বিবচন/বহুবচন, সর্বনাম ও ইদাফা / Class 19: ইদাফা গঠন (الإضافة) — confirm teaching language and approve xFIBfFaGRR8
+- M03: লিঙ্গ, একবচন/দ্বিবচন/বহুবচন, সর্বনাম ও ইদাফা / Class 19: ইদাফা গঠন (الإضافة) — confirm teaching language and approve PIFQaiu8T9U
+- M03: লিঙ্গ, একবচন/দ্বিবচন/বহুবচন, সর্বনাম ও ইদাফা / Class 20: নির্দেশক ও সর্বনাম — review teaching language, topic coverage and playlist quality.
+- M03: লিঙ্গ, একবচন/দ্বিবচন/বহুবচন, সর্বনাম ও ইদাফা / Class 20: নির্দেশক ও সর্বনাম — confirm teaching language and approve K6sV4Azdceo
+- M03: লিঙ্গ, একবচন/দ্বিবচন/বহুবচন, সর্বনাম ও ইদাফা / Class 20: নির্দেশক ও সর্বনাম — confirm teaching language and approve eXIPy-Lz_88
+- M03: লিঙ্গ, একবচন/দ্বিবচন/বহুবচন, সর্বনাম ও ইদাফা / Class 20: নির্দেশক ও সর্বনাম — confirm teaching language and approve _DJug9zbgCI
+- M03: লিঙ্গ, একবচন/দ্বিবচন/বহুবচন, সর্বনাম ও ইদাফা / Class 20: নির্দেশক ও সর্বনাম — confirm teaching language and approve gIl7StHETIU
+- M03: লিঙ্গ, একবচন/দ্বিবচন/বহুবচন, সর্বনাম ও ইদাফা / Class 21: সর্বনাম দিয়ে পরিবার বর্ণনা — review teaching language, topic coverage and playlist quality.
+- M03: লিঙ্গ, একবচন/দ্বিবচন/বহুবচন, সর্বনাম ও ইদাফা / Class 21: সর্বনাম দিয়ে পরিবার বর্ণনা — confirm teaching language and approve I-M62qXcYr8
+- M03: লিঙ্গ, একবচন/দ্বিবচন/বহুবচন, সর্বনাম ও ইদাফা / Class 21: সর্বনাম দিয়ে পরিবার বর্ণনা — confirm teaching language and approve XCr0yWZqtZ0
+- M03: লিঙ্গ, একবচন/দ্বিবচন/বহুবচন, সর্বনাম ও ইদাফা / Class 21: সর্বনাম দিয়ে পরিবার বর্ণনা — confirm teaching language and approve thO1A4uyFko
+- M03: লিঙ্গ, একবচন/দ্বিবচন/বহুবচন, সর্বনাম ও ইদাফা / Class 22: পরিবার ও মালিকানা স্পিকিং ড্রিল — review teaching language, topic coverage and playlist quality.
+- M03: লিঙ্গ, একবচন/দ্বিবচন/বহুবচন, সর্বনাম ও ইদাফা / Class 22: পরিবার ও মালিকানা স্পিকিং ড্রিল — confirm teaching language and approve GFx8VRLY0fs
+- M03: লিঙ্গ, একবচন/দ্বিবচন/বহুবচন, সর্বনাম ও ইদাফা / Class 22: পরিবার ও মালিকানা স্পিকিং ড্রিল — confirm teaching language and approve -2yG1-8_UKU
+- M03: লিঙ্গ, একবচন/দ্বিবচন/বহুবচন, সর্বনাম ও ইদাফা / Class 22: পরিবার ও মালিকানা স্পিকিং ড্রিল — confirm teaching language and approve UyoxpDPc5h0
+- M03: লিঙ্গ, একবচন/দ্বিবচন/বহুবচন, সর্বনাম ও ইদাফা / Class 22: পরিবার ও মালিকানা স্পিকিং ড্রিল — confirm teaching language and approve _KPLfeHCJak
+- M03: লিঙ্গ, একবচন/দ্বিবচন/বহুবচন, সর্বনাম ও ইদাফা / Quiz 03: লিঙ্গ, একবচন/দ্বিবচন/বহুবচন, সর্বনাম ও ইদাফা (৯০% গেট) — review the draft questions and confirm their educational accuracy.
+- M04: সংখ্যা, সময়, অব্যয় ও দৈনন্দিন টিকে থাকা / Class 23: সংখ্যা ১–২০ ও গণনা — review teaching language, topic coverage and playlist quality.
+- M04: সংখ্যা, সময়, অব্যয় ও দৈনন্দিন টিকে থাকা / Class 23: সংখ্যা ১–২০ ও গণনা — confirm teaching language and approve 7XC5GI845F4
+- M04: সংখ্যা, সময়, অব্যয় ও দৈনন্দিন টিকে থাকা / Class 23: সংখ্যা ১–২০ ও গণনা — confirm teaching language and approve 8tLR7neULYY
+- M04: সংখ্যা, সময়, অব্যয় ও দৈনন্দিন টিকে থাকা / Class 23: সংখ্যা ১–২০ ও গণনা — confirm teaching language and approve U-Dqg_OVOaw
+- M04: সংখ্যা, সময়, অব্যয় ও দৈনন্দিন টিকে থাকা / Class 24: দশক, শতক ও দাম — review teaching language, topic coverage and playlist quality.
+- M04: সংখ্যা, সময়, অব্যয় ও দৈনন্দিন টিকে থাকা / Class 24: দশক, শতক ও দাম — confirm teaching language and approve O5bCM8cRQiY
+- M04: সংখ্যা, সময়, অব্যয় ও দৈনন্দিন টিকে থাকা / Class 24: দশক, শতক ও দাম — confirm teaching language and approve 0yfDH1MYdtY
+- M04: সংখ্যা, সময়, অব্যয় ও দৈনন্দিন টিকে থাকা / Class 24: দশক, শতক ও দাম — confirm teaching language and approve 2oKmzgBlS00
+- M04: সংখ্যা, সময়, অব্যয় ও দৈনন্দিন টিকে থাকা / Class 25: সময় বলা ও সপ্তাহের দিন — review teaching language, topic coverage and playlist quality.
+- M04: সংখ্যা, সময়, অব্যয় ও দৈনন্দিন টিকে থাকা / Class 25: সময় বলা ও সপ্তাহের দিন — confirm teaching language and approve j6D9IkLF1nA
+- M04: সংখ্যা, সময়, অব্যয় ও দৈনন্দিন টিকে থাকা / Class 25: সময় বলা ও সপ্তাহের দিন — confirm teaching language and approve kKMxiRp7Pr8
+- M04: সংখ্যা, সময়, অব্যয় ও দৈনন্দিন টিকে থাকা / Class 25: সময় বলা ও সপ্তাহের দিন — confirm teaching language and approve 7K37vmUiHwU
+- M04: সংখ্যা, সময়, অব্যয় ও দৈনন্দিন টিকে থাকা / Class 26: অব্যয় في, من, إلى, على — review teaching language, topic coverage and playlist quality.
+- M04: সংখ্যা, সময়, অব্যয় ও দৈনন্দিন টিকে থাকা / Class 26: অব্যয় في, من, إلى, على — confirm teaching language and approve 2D6q9SingyU
+- M04: সংখ্যা, সময়, অব্যয় ও দৈনন্দিন টিকে থাকা / Class 26: অব্যয় في, من, إلى, على — confirm teaching language and approve kd8_4JL6iEw
+- M04: সংখ্যা, সময়, অব্যয় ও দৈনন্দিন টিকে থাকা / Class 26: অব্যয় في, من, إلى, على — confirm teaching language and approve 0eqXibae58o
+- M04: সংখ্যা, সময়, অব্যয় ও দৈনন্দিন টিকে থাকা / Class 27: সুক ও ক্যাফের কথোপকথন — review teaching language, topic coverage and playlist quality.
+- M04: সংখ্যা, সময়, অব্যয় ও দৈনন্দিন টিকে থাকা / Class 27: সুক ও ক্যাফের কথোপকথন — confirm teaching language and approve IireHPQW3rY
+- M04: সংখ্যা, সময়, অব্যয় ও দৈনন্দিন টিকে থাকা / Class 27: সুক ও ক্যাফের কথোপকথন — confirm teaching language and approve rsUnFCx8Rp8
+- M04: সংখ্যা, সময়, অব্যয় ও দৈনন্দিন টিকে থাকা / Class 27: সুক ও ক্যাফের কথোপকথন — confirm teaching language and approve hSluSRWkj-4
+- M04: সংখ্যা, সময়, অব্যয় ও দৈনন্দিন টিকে থাকা / Class 28: ট্যাক্সি ও দিক জিজ্ঞাসা — review teaching language, topic coverage and playlist quality.
+- M04: সংখ্যা, সময়, অব্যয় ও দৈনন্দিন টিকে থাকা / Class 28: ট্যাক্সি ও দিক জিজ্ঞাসা — confirm teaching language and approve 18qvT5tEmvw
+- M04: সংখ্যা, সময়, অব্যয় ও দৈনন্দিন টিকে থাকা / Class 28: ট্যাক্সি ও দিক জিজ্ঞাসা — confirm teaching language and approve OJrCjlY1sXc
+- M04: সংখ্যা, সময়, অব্যয় ও দৈনন্দিন টিকে থাকা / Class 28: ট্যাক্সি ও দিক জিজ্ঞাসা — confirm teaching language and approve Ycy9QAQ-SJE
+- M04: সংখ্যা, সময়, অব্যয় ও দৈনন্দিন টিকে থাকা / Class 29: দৈনন্দিন টিকে থাকার অনুরোধ — review teaching language, topic coverage and playlist quality.
+- M04: সংখ্যা, সময়, অব্যয় ও দৈনন্দিন টিকে থাকা / Class 29: দৈনন্দিন টিকে থাকার অনুরোধ — confirm teaching language and approve SJcaJ9lfpjw
+- M04: সংখ্যা, সময়, অব্যয় ও দৈনন্দিন টিকে থাকা / Class 29: দৈনন্দিন টিকে থাকার অনুরোধ — confirm teaching language and approve 2eIr1QQoMVs
+- M04: সংখ্যা, সময়, অব্যয় ও দৈনন্দিন টিকে থাকা / Class 29: দৈনন্দিন টিকে থাকার অনুরোধ — confirm teaching language and approve BuAzW7NvquQ
+- M04: সংখ্যা, সময়, অব্যয় ও দৈনন্দিন টিকে থাকা / Class 29: দৈনন্দিন টিকে থাকার অনুরোধ — confirm teaching language and approve SbWE9ni_3gU
+- M04: সংখ্যা, সময়, অব্যয় ও দৈনন্দিন টিকে থাকা / Class 30: সুক, ক্যাফে ও ট্যাক্সি রোলপ্লে — review teaching language, topic coverage and playlist quality.
+- M04: সংখ্যা, সময়, অব্যয় ও দৈনন্দিন টিকে থাকা / Class 30: সুক, ক্যাফে ও ট্যাক্সি রোলপ্লে — confirm teaching language and approve tks6W5I1YWk
+- M04: সংখ্যা, সময়, অব্যয় ও দৈনন্দিন টিকে থাকা / Class 30: সুক, ক্যাফে ও ট্যাক্সি রোলপ্লে — confirm teaching language and approve 9ExwrGgKBXo
+- M04: সংখ্যা, সময়, অব্যয় ও দৈনন্দিন টিকে থাকা / Class 30: সুক, ক্যাফে ও ট্যাক্সি রোলপ্লে — confirm teaching language and approve 8v8HGHpF84c
+- M04: সংখ্যা, সময়, অব্যয় ও দৈনন্দিন টিকে থাকা / Quiz 04: সংখ্যা, সময়, অব্যয় ও দৈনন্দিন টিকে থাকা (৯০% গেট) — review the draft questions and confirm their educational accuracy.
+- M05: মূল-ছাঁদ পদ্ধতি ও অতীত কাল / Class 31: তিন-অক্ষর মূল ف-ع-ل গঠন — review teaching language, topic coverage and playlist quality.
+- M05: মূল-ছাঁদ পদ্ধতি ও অতীত কাল / Class 31: তিন-অক্ষর মূল ف-ع-ل গঠন — confirm teaching language and approve DqA8U6MZYY4
+- M05: মূল-ছাঁদ পদ্ধতি ও অতীত কাল / Class 31: তিন-অক্ষর মূল ف-ع-ل গঠন — confirm teaching language and approve 8qjUg9GsT6Y
+- M05: মূল-ছাঁদ পদ্ধতি ও অতীত কাল / Class 31: তিন-অক্ষর মূল ف-ع-ل গঠন — confirm teaching language and approve QzGG66l6frQ
+- M05: মূল-ছাঁদ পদ্ধতি ও অতীত কাল / Class 32: মূল পরিবার ও শব্দের ছাঁদ — review teaching language, topic coverage and playlist quality.
+- M05: মূল-ছাঁদ পদ্ধতি ও অতীত কাল / Class 32: মূল পরিবার ও শব্দের ছাঁদ — confirm teaching language and approve xnB5rupv1l8
+- M05: মূল-ছাঁদ পদ্ধতি ও অতীত কাল / Class 32: মূল পরিবার ও শব্দের ছাঁদ — confirm teaching language and approve -iz2bdqZWYo
+- M05: মূল-ছাঁদ পদ্ধতি ও অতীত কাল / Class 32: মূল পরিবার ও শব্দের ছাঁদ — confirm teaching language and approve kh28jIw8zJ0
+- M05: মূল-ছাঁদ পদ্ধতি ও অতীত কাল / Class 33: অতীত কাল الماضي প্রয়োগ — review teaching language, topic coverage and playlist quality.
+- M05: মূল-ছাঁদ পদ্ধতি ও অতীত কাল / Class 33: অতীত কাল الماضي প্রয়োগ — confirm teaching language and approve Pnb73T4PUDQ
+- M05: মূল-ছাঁদ পদ্ধতি ও অতীত কাল / Class 33: অতীত কাল الماضي প্রয়োগ — confirm teaching language and approve 0SedMhaZJQw
+- M05: মূল-ছাঁদ পদ্ধতি ও অতীত কাল / Class 33: অতীত কাল الماضي প্রয়োগ — confirm teaching language and approve PKDV_ZhqXMg
+- M05: মূল-ছাঁদ পদ্ধতি ও অতীত কাল / Class 34: সর্বনামসহ অতীত কাল — review teaching language, topic coverage and playlist quality.
+- M05: মূল-ছাঁদ পদ্ধতি ও অতীত কাল / Class 34: সর্বনামসহ অতীত কাল — confirm teaching language and approve MwabQwEJms0
+- M05: মূল-ছাঁদ পদ্ধতি ও অতীত কাল / Class 34: সর্বনামসহ অতীত কাল — confirm teaching language and approve 78hwa27FI3A
+- M05: মূল-ছাঁদ পদ্ধতি ও অতীত কাল / Class 34: সর্বনামসহ অতীত কাল — confirm teaching language and approve m6q6RGY3YmA
+- M05: মূল-ছাঁদ পদ্ধতি ও অতীত কাল / Class 35: অতীত নেতিবাচকতা ও প্রশ্ন — review teaching language, topic coverage and playlist quality.
+- M05: মূল-ছাঁদ পদ্ধতি ও অতীত কাল / Class 35: অতীত নেতিবাচকতা ও প্রশ্ন — confirm teaching language and approve kuUT5NiFOhM
+- M05: মূল-ছাঁদ পদ্ধতি ও অতীত কাল / Class 35: অতীত নেতিবাচকতা ও প্রশ্ন — confirm teaching language and approve aqSvTWF4aE4
+- M05: মূল-ছাঁদ পদ্ধতি ও অতীত কাল / Class 35: অতীত নেতিবাচকতা ও প্রশ্ন — confirm teaching language and approve di1Rq-vD4bw
+- M05: মূল-ছাঁদ পদ্ধতি ও অতীত কাল / Class 36: গতকালের ঘটনা বর্ণনা — review teaching language, topic coverage and playlist quality.
+- M05: মূল-ছাঁদ পদ্ধতি ও অতীত কাল / Class 36: গতকালের ঘটনা বর্ণনা — confirm teaching language and approve 8qPRp4QGqRk
+- M05: মূল-ছাঁদ পদ্ধতি ও অতীত কাল / Class 36: গতকালের ঘটনা বর্ণনা — confirm teaching language and approve 7P0p6U6Ht4I
+- M05: মূল-ছাঁদ পদ্ধতি ও অতীত কাল / Class 36: গতকালের ঘটনা বর্ণনা — confirm teaching language and approve ILAohioQaUs
+- M05: মূল-ছাঁদ পদ্ধতি ও অতীত কাল / Class 37: অতীত কাল গল্প বলার ড্রিল — review teaching language, topic coverage and playlist quality.
+- M05: মূল-ছাঁদ পদ্ধতি ও অতীত কাল / Class 37: অতীত কাল গল্প বলার ড্রিল — confirm teaching language and approve KLL0MLOOkZ8
+- M05: মূল-ছাঁদ পদ্ধতি ও অতীত কাল / Class 37: অতীত কাল গল্প বলার ড্রিল — confirm teaching language and approve zr0M0jPFazo
+- M05: মূল-ছাঁদ পদ্ধতি ও অতীত কাল / Class 37: অতীত কাল গল্প বলার ড্রিল — confirm teaching language and approve EJfDXXav7sI
+- M05: মূল-ছাঁদ পদ্ধতি ও অতীত কাল / Class 37: অতীত কাল গল্প বলার ড্রিল — confirm teaching language and approve zoZ0OaxbDSs
+- M05: মূল-ছাঁদ পদ্ধতি ও অতীত কাল / Quiz 05: মূল-ছাঁদ পদ্ধতি ও অতীত কাল (৯০% গেট) — review the draft questions and confirm their educational accuracy.
+- M06: বর্তমান কাল, নেতিবাচকতা ও দৈনন্দিন রুটিন / Class 38: বর্তমান কাল المضارع প্রয়োগ — review teaching language, topic coverage and playlist quality.
+- M06: বর্তমান কাল, নেতিবাচকতা ও দৈনন্দিন রুটিন / Class 38: বর্তমান কাল المضارع প্রয়োগ — confirm teaching language and approve -FJuuodi9LU
+- M06: বর্তমান কাল, নেতিবাচকতা ও দৈনন্দিন রুটিন / Class 38: বর্তমান কাল المضارع প্রয়োগ — confirm teaching language and approve -r408AWxXQg
+- M06: বর্তমান কাল, নেতিবাচকতা ও দৈনন্দিন রুটিন / Class 38: বর্তমান কাল المضارع প্রয়োগ — confirm teaching language and approve GBcfF0qUDtM
+- M06: বর্তমান কাল, নেতিবাচকতা ও দৈনন্দিন রুটিন / Class 38: বর্তমান কাল المضارع প্রয়োগ — confirm teaching language and approve lHjTjCpqH6E
+- M06: বর্তমান কাল, নেতিবাচকতা ও দৈনন্দিন রুটিন / Class 39: বর্তমান কালের ব্যক্তিগত উপসর্গ — review teaching language, topic coverage and playlist quality.
+- M06: বর্তমান কাল, নেতিবাচকতা ও দৈনন্দিন রুটিন / Class 39: বর্তমান কালের ব্যক্তিগত উপসর্গ — confirm teaching language and approve FvLyIxCMC4w
+- M06: বর্তমান কাল, নেতিবাচকতা ও দৈনন্দিন রুটিন / Class 39: বর্তমান কালের ব্যক্তিগত উপসর্গ — confirm teaching language and approve 9pmujy6RCIk
+- M06: বর্তমান কাল, নেতিবাচকতা ও দৈনন্দিন রুটিন / Class 39: বর্তমান কালের ব্যক্তিগত উপসর্গ — confirm teaching language and approve uuVZ9TtQAoE
+- M06: বর্তমান কাল, নেতিবাচকতা ও দৈনন্দিন রুটিন / Class 40: নেতিবাচকতা لا, ما, لم, لن — review teaching language, topic coverage and playlist quality.
+- M06: বর্তমান কাল, নেতিবাচকতা ও দৈনন্দিন রুটিন / Class 40: নেতিবাচকতা لا, ما, لم, لن — confirm teaching language and approve wN63wpfc8Jk
+- M06: বর্তমান কাল, নেতিবাচকতা ও দৈনন্দিন রুটিন / Class 40: নেতিবাচকতা لا, ما, لم, لن — confirm teaching language and approve RQcxHRJhbuw
+- M06: বর্তমান কাল, নেতিবাচকতা ও দৈনন্দিন রুটিন / Class 40: নেতিবাচকতা لا, ما, لم, لن — confirm teaching language and approve OKl8NH5ubrA
+- M06: বর্তমান কাল, নেতিবাচকতা ও দৈনন্দিন রুটিন / Class 40: নেতিবাচকতা لا, ما, لم, لن — confirm teaching language and approve GjlYGT9_Ga0
+- M06: বর্তমান কাল, নেতিবাচকতা ও দৈনন্দিন রুটিন / Class 41: বর্তমান কালে দৈনন্দিন রুটিন — review teaching language, topic coverage and playlist quality.
+- M06: বর্তমান কাল, নেতিবাচকতা ও দৈনন্দিন রুটিন / Class 41: বর্তমান কালে দৈনন্দিন রুটিন — confirm teaching language and approve yPD_FXZoHLI
+- M06: বর্তমান কাল, নেতিবাচকতা ও দৈনন্দিন রুটিন / Class 41: বর্তমান কালে দৈনন্দিন রুটিন — confirm teaching language and approve on0UshcNNjU
+- M06: বর্তমান কাল, নেতিবাচকতা ও দৈনন্দিন রুটিন / Class 41: বর্তমান কালে দৈনন্দিন রুটিন — confirm teaching language and approve 8aSHTePSN20
+- M06: বর্তমান কাল, নেতিবাচকতা ও দৈনন্দিন রুটিন / Class 42: সময় ও কম্পাঙ্কের প্রকাশ — review teaching language, topic coverage and playlist quality.
+- M06: বর্তমান কাল, নেতিবাচকতা ও দৈনন্দিন রুটিন / Class 42: সময় ও কম্পাঙ্কের প্রকাশ — confirm teaching language and approve 6AJwVvH601U
+- M06: বর্তমান কাল, নেতিবাচকতা ও দৈনন্দিন রুটিন / Class 42: সময় ও কম্পাঙ্কের প্রকাশ — confirm teaching language and approve tyOpy8lBw7w
+- M06: বর্তমান কাল, নেতিবাচকতা ও দৈনন্দিন রুটিন / Class 42: সময় ও কম্পাঙ্কের প্রকাশ — confirm teaching language and approve _ZhH5bdGN8U
+- M06: বর্তমান কাল, নেতিবাচকতা ও দৈনন্দিন রুটিন / Class 43: Professor Tou-এর সাথে রুটিনের স্পারিং — review teaching language, topic coverage and playlist quality.
+- M06: বর্তমান কাল, নেতিবাচকতা ও দৈনন্দিন রুটিন / Class 43: Professor Tou-এর সাথে রুটিনের স্পারিং — confirm teaching language and approve 1MgIeN5EvvA
+- M06: বর্তমান কাল, নেতিবাচকতা ও দৈনন্দিন রুটিন / Class 43: Professor Tou-এর সাথে রুটিনের স্পারিং — confirm teaching language and approve sDfuAXt1srs
+- M06: বর্তমান কাল, নেতিবাচকতা ও দৈনন্দিন রুটিন / Class 43: Professor Tou-এর সাথে রুটিনের স্পারিং — confirm teaching language and approve vtd8nV497uY
+- M06: বর্তমান কাল, নেতিবাচকতা ও দৈনন্দিন রুটিন / Class 44: দৈনন্দিন রুটিন আবার বলা — review teaching language, topic coverage and playlist quality.
+- M06: বর্তমান কাল, নেতিবাচকতা ও দৈনন্দিন রুটিন / Class 44: দৈনন্দিন রুটিন আবার বলা — confirm teaching language and approve acKLIgfw2ME
+- M06: বর্তমান কাল, নেতিবাচকতা ও দৈনন্দিন রুটিন / Class 44: দৈনন্দিন রুটিন আবার বলা — confirm teaching language and approve ENZE1Knq3nU
+- M06: বর্তমান কাল, নেতিবাচকতা ও দৈনন্দিন রুটিন / Class 44: দৈনন্দিন রুটিন আবার বলা — confirm teaching language and approve ycXv3tHP7L0
+- M06: বর্তমান কাল, নেতিবাচকতা ও দৈনন্দিন রুটিন / Class 44: দৈনন্দিন রুটিন আবার বলা — confirm teaching language and approve -eoWSwVGgC8
+- M06: বর্তমান কাল, নেতিবাচকতা ও দৈনন্দিন রুটিন / Class 45: বর্তমান কাল সাবলীলতা ড্রিল — review teaching language, topic coverage and playlist quality.
+- M06: বর্তমান কাল, নেতিবাচকতা ও দৈনন্দিন রুটিন / Class 45: বর্তমান কাল সাবলীলতা ড্রিল — confirm teaching language and approve zWAl6-Pn01s
+- M06: বর্তমান কাল, নেতিবাচকতা ও দৈনন্দিন রুটিন / Class 45: বর্তমান কাল সাবলীলতা ড্রিল — confirm teaching language and approve EdaIUQbw5jg
+- M06: বর্তমান কাল, নেতিবাচকতা ও দৈনন্দিন রুটিন / Class 45: বর্তমান কাল সাবলীলতা ড্রিল — confirm teaching language and approve I3zZwuxQWb4
+- M06: বর্তমান কাল, নেতিবাচকতা ও দৈনন্দিন রুটিন / Class 45: বর্তমান কাল সাবলীলতা ড্রিল — confirm teaching language and approve Ke59gas_g1s
+- M06: বর্তমান কাল, নেতিবাচকতা ও দৈনন্দিন রুটিন / Quiz 06: বর্তমান কাল, নেতিবাচকতা ও দৈনন্দিন রুটিন (৯০% গেট) — review the draft questions and confirm their educational accuracy.
+- M07: ভবিষ্যৎ, অনুজ্ঞা ও ভ্রমণ বুকিং / Class 46: ভবিষ্যৎ سـ / سوف — review teaching language, topic coverage and playlist quality.
+- M07: ভবিষ্যৎ, অনুজ্ঞা ও ভ্রমণ বুকিং / Class 46: ভবিষ্যৎ سـ / سوف — confirm teaching language and approve TtXiMPq27Z0
+- M07: ভবিষ্যৎ, অনুজ্ঞা ও ভ্রমণ বুকিং / Class 46: ভবিষ্যৎ سـ / سوف — confirm teaching language and approve tQJLGtVzoKg
+- M07: ভবিষ্যৎ, অনুজ্ঞা ও ভ্রমণ বুকিং / Class 46: ভবিষ্যৎ سـ / سوف — confirm teaching language and approve CYcu1dwTTYo
+- M07: ভবিষ্যৎ, অনুজ্ঞা ও ভ্রমণ বুকিং / Class 47: ভবিষ্যৎ পরিকল্পনা ও ইচ্ছা — review teaching language, topic coverage and playlist quality.
+- M07: ভবিষ্যৎ, অনুজ্ঞা ও ভ্রমণ বুকিং / Class 47: ভবিষ্যৎ পরিকল্পনা ও ইচ্ছা — confirm teaching language and approve A29pKV9NUO8
+- M07: ভবিষ্যৎ, অনুজ্ঞা ও ভ্রমণ বুকিং / Class 47: ভবিষ্যৎ পরিকল্পনা ও ইচ্ছা — confirm teaching language and approve gGU10C27GSc
+- M07: ভবিষ্যৎ, অনুজ্ঞা ও ভ্রমণ বুকিং / Class 47: ভবিষ্যৎ পরিকল্পনা ও ইচ্ছা — confirm teaching language and approve C838WCExY10
+- M07: ভবিষ্যৎ, অনুজ্ঞা ও ভ্রমণ বুকিং / Class 48: অনুজ্ঞা الأمر গঠন — review teaching language, topic coverage and playlist quality.
+- M07: ভবিষ্যৎ, অনুজ্ঞা ও ভ্রমণ বুকিং / Class 48: অনুজ্ঞা الأمر গঠন — confirm teaching language and approve ikUoajVZKK0
+- M07: ভবিষ্যৎ, অনুজ্ঞা ও ভ্রমণ বুকিং / Class 48: অনুজ্ঞা الأمر গঠন — confirm teaching language and approve odaFR9s1BZM
+- M07: ভবিষ্যৎ, অনুজ্ঞা ও ভ্রমণ বুকিং / Class 48: অনুজ্ঞা الأمر গঠন — confirm teaching language and approve yE23Wp6-v9s
+- M07: ভবিষ্যৎ, অনুজ্ঞা ও ভ্রমণ বুকিং / Class 48: অনুজ্ঞা الأمر গঠন — confirm teaching language and approve CJPjaaIf1_k
+- M07: ভবিষ্যৎ, অনুজ্ঞা ও ভ্রমণ বুকিং / Class 49: ভদ্র আদেশ ও অনুরোধ — review teaching language, topic coverage and playlist quality.
+- M07: ভবিষ্যৎ, অনুজ্ঞা ও ভ্রমণ বুকিং / Class 49: ভদ্র আদেশ ও অনুরোধ — confirm teaching language and approve 2tRAr178JBU
+- M07: ভবিষ্যৎ, অনুজ্ঞা ও ভ্রমণ বুকিং / Class 49: ভদ্র আদেশ ও অনুরোধ — confirm teaching language and approve lYpErI7VYUU
+- M07: ভবিষ্যৎ, অনুজ্ঞা ও ভ্রমণ বুকিং / Class 49: ভদ্র আদেশ ও অনুরোধ — confirm teaching language and approve mDZ3y6yNyi4
+- M07: ভবিষ্যৎ, অনুজ্ঞা ও ভ্রমণ বুকিং / Class 50: দিকনির্দেশ ও চলাচল — review teaching language, topic coverage and playlist quality.
+- M07: ভবিষ্যৎ, অনুজ্ঞা ও ভ্রমণ বুকিং / Class 50: দিকনির্দেশ ও চলাচল — confirm teaching language and approve h1cZYHrG7EY
+- M07: ভবিষ্যৎ, অনুজ্ঞা ও ভ্রমণ বুকিং / Class 50: দিকনির্দেশ ও চলাচল — confirm teaching language and approve nCIRXhLPb7s
+- M07: ভবিষ্যৎ, অনুজ্ঞা ও ভ্রমণ বুকিং / Class 50: দিকনির্দেশ ও চলাচল — confirm teaching language and approve 2ttevhCTGt8
+- M07: ভবিষ্যৎ, অনুজ্ঞা ও ভ্রমণ বুকিং / Class 51: ভ্রমণ ও হোটেল বুকিং — review teaching language, topic coverage and playlist quality.
+- M07: ভবিষ্যৎ, অনুজ্ঞা ও ভ্রমণ বুকিং / Class 51: ভ্রমণ ও হোটেল বুকিং — confirm teaching language and approve f-GSTR_5vu8
+- M07: ভবিষ্যৎ, অনুজ্ঞা ও ভ্রমণ বুকিং / Class 51: ভ্রমণ ও হোটেল বুকিং — confirm teaching language and approve 9tOU_CKfIw0
+- M07: ভবিষ্যৎ, অনুজ্ঞা ও ভ্রমণ বুকিং / Class 51: ভ্রমণ ও হোটেল বুকিং — confirm teaching language and approve k-KTHeFHAWY
+- M07: ভবিষ্যৎ, অনুজ্ঞা ও ভ্রমণ বুকিং / Class 51: ভ্রমণ ও হোটেল বুকিং — confirm teaching language and approve 2vrfdv3uuTA
+- M07: ভবিষ্যৎ, অনুজ্ঞা ও ভ্রমণ বুকিং / Class 52: ভবিষ্যৎ, অনুজ্ঞা ও ভ্রমণ রোলপ্লে — review teaching language, topic coverage and playlist quality.
+- M07: ভবিষ্যৎ, অনুজ্ঞা ও ভ্রমণ বুকিং / Class 52: ভবিষ্যৎ, অনুজ্ঞা ও ভ্রমণ রোলপ্লে — confirm teaching language and approve fL47WqYk1L8
+- M07: ভবিষ্যৎ, অনুজ্ঞা ও ভ্রমণ বুকিং / Class 52: ভবিষ্যৎ, অনুজ্ঞা ও ভ্রমণ রোলপ্লে — confirm teaching language and approve tDRd43Dl0kY
+- M07: ভবিষ্যৎ, অনুজ্ঞা ও ভ্রমণ বুকিং / Class 52: ভবিষ্যৎ, অনুজ্ঞা ও ভ্রমণ রোলপ্লে — confirm teaching language and approve CQ3iCRcMt9g
+- M07: ভবিষ্যৎ, অনুজ্ঞা ও ভ্রমণ বুকিং / Quiz 07: ভবিষ্যৎ, অনুজ্ঞা ও ভ্রমণ বুকিং (৯০% গেট) — review the draft questions and confirm their educational accuracy.
+- M08: MSA বনাম কথ্য উপভাষা সেতু / Class 53: MSA বনাম কথ্য আরবি পরিচিতি — review teaching language, topic coverage and playlist quality.
+- M08: MSA বনাম কথ্য উপভাষা সেতু / Class 53: MSA বনাম কথ্য আরবি পরিচিতি — confirm teaching language and approve 4KIAf0vgZbc
+- M08: MSA বনাম কথ্য উপভাষা সেতু / Class 53: MSA বনাম কথ্য আরবি পরিচিতি — confirm teaching language and approve tEEw9_cFymg
+- M08: MSA বনাম কথ্য উপভাষা সেতু / Class 53: MSA বনাম কথ্য আরবি পরিচিতি — confirm teaching language and approve W5X6b_IybEA
+- M08: MSA বনাম কথ্য উপভাষা সেতু / Class 54: লেভান্তিন উচ্চ-ব্যবহৃত phrase — review teaching language, topic coverage and playlist quality.
+- M08: MSA বনাম কথ্য উপভাষা সেতু / Class 54: লেভান্তিন উচ্চ-ব্যবহৃত phrase — confirm teaching language and approve gSCYltKMhJ4
+- M08: MSA বনাম কথ্য উপভাষা সেতু / Class 54: লেভান্তিন উচ্চ-ব্যবহৃত phrase — confirm teaching language and approve ANocJtckH90
+- M08: MSA বনাম কথ্য উপভাষা সেতু / Class 54: লেভান্তিন উচ্চ-ব্যবহৃত phrase — confirm teaching language and approve a5Aa4l88PDM
+- M08: MSA বনাম কথ্য উপভাষা সেতু / Class 55: মিশরীয় উচ্চ-ব্যবহৃত phrase — review teaching language, topic coverage and playlist quality.
+- M08: MSA বনাম কথ্য উপভাষা সেতু / Class 55: মিশরীয় উচ্চ-ব্যবহৃত phrase — confirm teaching language and approve bEJN8rqWPAM
+- M08: MSA বনাম কথ্য উপভাষা সেতু / Class 55: মিশরীয় উচ্চ-ব্যবহৃত phrase — confirm teaching language and approve 7PwCt6q8gyc
+- M08: MSA বনাম কথ্য উপভাষা সেতু / Class 55: মিশরীয় উচ্চ-ব্যবহৃত phrase — confirm teaching language and approve W4WZZVhnjIs
+- M08: MSA বনাম কথ্য উপভাষা সেতু / Class 55: মিশরীয় উচ্চ-ব্যবহৃত phrase — confirm teaching language and approve 2-oRq9u6K7M
+- M08: MSA বনাম কথ্য উপভাষা সেতু / Class 56: উপসাগরীয় উচ্চ-ব্যবহৃত phrase — review teaching language, topic coverage and playlist quality.
+- M08: MSA বনাম কথ্য উপভাষা সেতু / Class 56: উপসাগরীয় উচ্চ-ব্যবহৃত phrase — confirm teaching language and approve ZVRVga4yX9U
+- M08: MSA বনাম কথ্য উপভাষা সেতু / Class 56: উপসাগরীয় উচ্চ-ব্যবহৃত phrase — confirm teaching language and approve 065ubkEeVis
+- M08: MSA বনাম কথ্য উপভাষা সেতু / Class 56: উপসাগরীয় উচ্চ-ব্যবহৃত phrase — confirm teaching language and approve QuR5KGyhCcg
+- M08: MSA বনাম কথ্য উপভাষা সেতু / Class 57: বিভিন্ন উপভাষার শ্রবণ — review teaching language, topic coverage and playlist quality.
+- M08: MSA বনাম কথ্য উপভাষা সেতু / Class 57: বিভিন্ন উপভাষার শ্রবণ — confirm teaching language and approve 2vyWZA_0XlM
+- M08: MSA বনাম কথ্য উপভাষা সেতু / Class 57: বিভিন্ন উপভাষার শ্রবণ — confirm teaching language and approve pH0uoXAoykU
+- M08: MSA বনাম কথ্য উপভাষা সেতু / Class 57: বিভিন্ন উপভাষার শ্রবণ — confirm teaching language and approve rR0lAP97cFw
+- M08: MSA বনাম কথ্য উপভাষা সেতু / Class 58: কোড-সুইচিং ও ভাষার ধারা — review teaching language, topic coverage and playlist quality.
+- M08: MSA বনাম কথ্য উপভাষা সেতু / Class 58: কোড-সুইচিং ও ভাষার ধারা — confirm teaching language and approve dti-BkzdhfQ
+- M08: MSA বনাম কথ্য উপভাষা সেতু / Class 58: কোড-সুইচিং ও ভাষার ধারা — confirm teaching language and approve ZK02MmVXAaQ
+- M08: MSA বনাম কথ্য উপভাষা সেতু / Class 58: কোড-সুইচিং ও ভাষার ধারা — confirm teaching language and approve 7tyls4vE1lw
+- M08: MSA বনাম কথ্য উপভাষা সেতু / Class 59: উপভাষা বোঝাপড়ার অনুশীলন — review teaching language, topic coverage and playlist quality.
+- M08: MSA বনাম কথ্য উপভাষা সেতু / Class 59: উপভাষা বোঝাপড়ার অনুশীলন — confirm teaching language and approve -eHtaK7o4o0
+- M08: MSA বনাম কথ্য উপভাষা সেতু / Class 59: উপভাষা বোঝাপড়ার অনুশীলন — confirm teaching language and approve 3eZ9b3hq3PQ
+- M08: MSA বনাম কথ্য উপভাষা সেতু / Class 59: উপভাষা বোঝাপড়ার অনুশীলন — confirm teaching language and approve TmTXeVRU_L8
+- M08: MSA বনাম কথ্য উপভাষা সেতু / Class 60: উপভাষা সেতু রোলপ্লে — review teaching language, topic coverage and playlist quality.
+- M08: MSA বনাম কথ্য উপভাষা সেতু / Class 60: উপভাষা সেতু রোলপ্লে — confirm teaching language and approve lPRryzYwIrE
+- M08: MSA বনাম কথ্য উপভাষা সেতু / Class 60: উপভাষা সেতু রোলপ্লে — confirm teaching language and approve jGCidnu2DxA
+- M08: MSA বনাম কথ্য উপভাষা সেতু / Class 60: উপভাষা সেতু রোলপ্লে — confirm teaching language and approve aSVD0365hE8
+- M08: MSA বনাম কথ্য উপভাষা সেতু / Class 60: উপভাষা সেতু রোলপ্লে — confirm teaching language and approve uMqOXGCAFIs
+- M08: MSA বনাম কথ্য উপভাষা সেতু / Quiz 08: MSA বনাম কথ্য উপভাষা সেতু (৯০% গেট) — review the draft questions and confirm their educational accuracy.
+- M09: উদ্ভূত ক্রিয়ার রূপ II–X ও পড়া / Class 61: উদ্ভূত ক্রিয়ার রূপ II–IV — review teaching language, topic coverage and playlist quality.
+- M09: উদ্ভূত ক্রিয়ার রূপ II–X ও পড়া / Class 61: উদ্ভূত ক্রিয়ার রূপ II–IV — confirm teaching language and approve ujOPO-4FYFo
+- M09: উদ্ভূত ক্রিয়ার রূপ II–X ও পড়া / Class 61: উদ্ভূত ক্রিয়ার রূপ II–IV — confirm teaching language and approve Zhnlfd2xMmE
+- M09: উদ্ভূত ক্রিয়ার রূপ II–X ও পড়া / Class 61: উদ্ভূত ক্রিয়ার রূপ II–IV — confirm teaching language and approve gQTojpgsZic
+- M09: উদ্ভূত ক্রিয়ার রূপ II–X ও পড়া / Class 61: উদ্ভূত ক্রিয়ার রূপ II–IV — confirm teaching language and approve DxE4c7wW-qc
+- M09: উদ্ভূত ক্রিয়ার রূপ II–X ও পড়া / Class 61: উদ্ভূত ক্রিয়ার রূপ II–IV — confirm teaching language and approve MdVla55AseA
+- M09: উদ্ভূত ক্রিয়ার রূপ II–X ও পড়া / Class 61: উদ্ভূত ক্রিয়ার রূপ II–IV — confirm teaching language and approve MaY7BWENQJo
+- M09: উদ্ভূত ক্রিয়ার রূপ II–X ও পড়া / Class 62: উদ্ভূত ক্রিয়ার রূপ V–VII — review teaching language, topic coverage and playlist quality.
+- M09: উদ্ভূত ক্রিয়ার রূপ II–X ও পড়া / Class 62: উদ্ভূত ক্রিয়ার রূপ V–VII — confirm teaching language and approve mylFjmQtxC4
+- M09: উদ্ভূত ক্রিয়ার রূপ II–X ও পড়া / Class 62: উদ্ভূত ক্রিয়ার রূপ V–VII — confirm teaching language and approve QOijhzp_co4
+- M09: উদ্ভূত ক্রিয়ার রূপ II–X ও পড়া / Class 62: উদ্ভূত ক্রিয়ার রূপ V–VII — confirm teaching language and approve zycjzweI8WQ
+- M09: উদ্ভূত ক্রিয়ার রূপ II–X ও পড়া / Class 62: উদ্ভূত ক্রিয়ার রূপ V–VII — confirm teaching language and approve HE-vEiY5prw
+- M09: উদ্ভূত ক্রিয়ার রূপ II–X ও পড়া / Class 62: উদ্ভূত ক্রিয়ার রূপ V–VII — confirm teaching language and approve taKK58IQuQY
+- M09: উদ্ভূত ক্রিয়ার রূপ II–X ও পড়া / Class 62: উদ্ভূত ক্রিয়ার রূপ V–VII — confirm teaching language and approve Vg7bHifT4eg
+- M09: উদ্ভূত ক্রিয়ার রূপ II–X ও পড়া / Class 63: উদ্ভূত ক্রিয়ার রূপ VIII–X — review teaching language, topic coverage and playlist quality.
+- M09: উদ্ভূত ক্রিয়ার রূপ II–X ও পড়া / Class 63: উদ্ভূত ক্রিয়ার রূপ VIII–X — confirm teaching language and approve 6fmqfknimjc
+- M09: উদ্ভূত ক্রিয়ার রূপ II–X ও পড়া / Class 63: উদ্ভূত ক্রিয়ার রূপ VIII–X — confirm teaching language and approve QjFMga1u0GU
+- M09: উদ্ভূত ক্রিয়ার রূপ II–X ও পড়া / Class 63: উদ্ভূত ক্রিয়ার রূপ VIII–X — confirm teaching language and approve cvGe-cm6Z_o
+- M09: উদ্ভূত ক্রিয়ার রূপ II–X ও পড়া / Class 63: উদ্ভূত ক্রিয়ার রূপ VIII–X — confirm teaching language and approve vqx7jdzrl_Q
+- M09: উদ্ভূত ক্রিয়ার রূপ II–X ও পড়া / Class 63: উদ্ভূত ক্রিয়ার রূপ VIII–X — confirm teaching language and approve ZEqSoIhmAbY
+- M09: উদ্ভূত ক্রিয়ার রূপ II–X ও পড়া / Class 63: উদ্ভূত ক্রিয়ার রূপ VIII–X — confirm teaching language and approve AoQ2hMI7P4A
+- M09: উদ্ভূত ক্রিয়ার রূপ II–X ও পড়া / Class 64: সাধারণ উদ্ভূত ক্রিয়ার ছাঁদ — review teaching language, topic coverage and playlist quality.
+- M09: উদ্ভূত ক্রিয়ার রূপ II–X ও পড়া / Class 64: সাধারণ উদ্ভূত ক্রিয়ার ছাঁদ — confirm teaching language and approve aG1BBlRkv6c
+- M09: উদ্ভূত ক্রিয়ার রূপ II–X ও পড়া / Class 64: সাধারণ উদ্ভূত ক্রিয়ার ছাঁদ — confirm teaching language and approve Pwyxx22PQUI
+- M09: উদ্ভূত ক্রিয়ার রূপ II–X ও পড়া / Class 64: সাধারণ উদ্ভূত ক্রিয়ার ছাঁদ — confirm teaching language and approve 3vm_M6w6hmU
+- M09: উদ্ভূত ক্রিয়ার রূপ II–X ও পড়া / Class 64: সাধারণ উদ্ভূত ক্রিয়ার ছাঁদ — confirm teaching language and approve IEpXJUyzSHA
+- M09: উদ্ভূত ক্রিয়ার রূপ II–X ও পড়া / Class 64: সাধারণ উদ্ভূত ক্রিয়ার ছাঁদ — confirm teaching language and approve EGqtNjyxhVU
+- M09: উদ্ভূত ক্রিয়ার রূপ II–X ও পড়া / Class 64: সাধারণ উদ্ভূত ক্রিয়ার ছাঁদ — confirm teaching language and approve Ks5ESTiXZG4
+- M09: উদ্ভূত ক্রিয়ার রূপ II–X ও পড়া / Class 65: হরকতবিহীন লেখা পড়া — review teaching language, topic coverage and playlist quality.
+- M09: উদ্ভূত ক্রিয়ার রূপ II–X ও পড়া / Class 65: হরকতবিহীন লেখা পড়া — confirm teaching language and approve wkUeY67uVtY
+- M09: উদ্ভূত ক্রিয়ার রূপ II–X ও পড়া / Class 65: হরকতবিহীন লেখা পড়া — confirm teaching language and approve gH6VqnBKoL0
+- M09: উদ্ভূত ক্রিয়ার রূপ II–X ও পড়া / Class 65: হরকতবিহীন লেখা পড়া — confirm teaching language and approve b0jgIT6cajs
+- M09: উদ্ভূত ক্রিয়ার রূপ II–X ও পড়া / Class 65: হরকতবিহীন লেখা পড়া — confirm teaching language and approve doeqSFLiXDw
+- M09: উদ্ভূত ক্রিয়ার রূপ II–X ও পড়া / Class 66: জোরে পড়া ও শব্দ অর্থ অনুমান — review teaching language, topic coverage and playlist quality.
+- M09: উদ্ভূত ক্রিয়ার রূপ II–X ও পড়া / Class 66: জোরে পড়া ও শব্দ অর্থ অনুমান — confirm teaching language and approve kyh_U4jx-WE
+- M09: উদ্ভূত ক্রিয়ার রূপ II–X ও পড়া / Class 66: জোরে পড়া ও শব্দ অর্থ অনুমান — confirm teaching language and approve FWB9nEcBC1A
+- M09: উদ্ভূত ক্রিয়ার রূপ II–X ও পড়া / Class 66: জোরে পড়া ও শব্দ অর্থ অনুমান — confirm teaching language and approve BypjqWeASIo
+- M09: উদ্ভূত ক্রিয়ার রূপ II–X ও পড়া / Class 66: জোরে পড়া ও শব্দ অর্থ অনুমান — confirm teaching language and approve Y6hin3DVp2w
+- M09: উদ্ভূত ক্রিয়ার রূপ II–X ও পড়া / Class 66: জোরে পড়া ও শব্দ অর্থ অনুমান — confirm teaching language and approve BzmmhevRFuA
+- M09: উদ্ভূত ক্রিয়ার রূপ II–X ও পড়া / Class 66: জোরে পড়া ও শব্দ অর্থ অনুমান — confirm teaching language and approve ngwHUzAF2FM
+- M09: উদ্ভূত ক্রিয়ার রূপ II–X ও পড়া / Class 66: জোরে পড়া ও শব্দ অর্থ অনুমান — confirm teaching language and approve Tr5lu-DFxU4
+- M09: উদ্ভূত ক্রিয়ার রূপ II–X ও পড়া / Class 67: উদ্ভূত রূপ ড্রিল — review teaching language, topic coverage and playlist quality.
+- M09: উদ্ভূত ক্রিয়ার রূপ II–X ও পড়া / Class 67: উদ্ভূত রূপ ড্রিল — confirm teaching language and approve IebD5c2VvSY
+- M09: উদ্ভূত ক্রিয়ার রূপ II–X ও পড়া / Class 67: উদ্ভূত রূপ ড্রিল — confirm teaching language and approve Vwh_l-cb2gE
+- M09: উদ্ভূত ক্রিয়ার রূপ II–X ও পড়া / Class 67: উদ্ভূত রূপ ড্রিল — confirm teaching language and approve 0Tn5v6LcPqg
+- M09: উদ্ভূত ক্রিয়ার রূপ II–X ও পড়া / Class 67: উদ্ভূত রূপ ড্রিল — confirm teaching language and approve Y0I7ojPawMU
+- M09: উদ্ভূত ক্রিয়ার রূপ II–X ও পড়া / Quiz 09: উদ্ভূত ক্রিয়ার রূপ II–X ও পড়া (৯০% গেট) — review the draft questions and confirm their educational accuracy.
+- M10: মতামত, বিতর্ক ও পেশাদার আরবি / Class 68: আরবিতে মতামত প্রকাশ — review teaching language, topic coverage and playlist quality.
+- M10: মতামত, বিতর্ক ও পেশাদার আরবি / Class 68: আরবিতে মতামত প্রকাশ — confirm teaching language and approve Z_9FVgCQySg
+- M10: মতামত, বিতর্ক ও পেশাদার আরবি / Class 68: আরবিতে মতামত প্রকাশ — confirm teaching language and approve z-_88Siz0-I
+- M10: মতামত, বিতর্ক ও পেশাদার আরবি / Class 68: আরবিতে মতামত প্রকাশ — confirm teaching language and approve 5_WBhpgLDWk
+- M10: মতামত, বিতর্ক ও পেশাদার আরবি / Class 69: ভদ্র একমত ও ভিন্নমত — review teaching language, topic coverage and playlist quality.
+- M10: মতামত, বিতর্ক ও পেশাদার আরবি / Class 69: ভদ্র একমত ও ভিন্নমত — confirm teaching language and approve TR18KFJLzXs
+- M10: মতামত, বিতর্ক ও পেশাদার আরবি / Class 69: ভদ্র একমত ও ভিন্নমত — confirm teaching language and approve ZH-UGlR7EWk
+- M10: মতামত, বিতর্ক ও পেশাদার আরবি / Class 69: ভদ্র একমত ও ভিন্নমত — confirm teaching language and approve GAWogU9sk3w
+- M10: মতামত, বিতর্ক ও পেশাদার আরবি / Class 69: ভদ্র একমত ও ভিন্নমত — confirm teaching language and approve LUCNChGTq18
+- M10: মতামত, বিতর্ক ও পেশাদার আরবি / Class 70: বিতর্কের সংযোগ ও যুক্তি — review teaching language, topic coverage and playlist quality.
+- M10: মতামত, বিতর্ক ও পেশাদার আরবি / Class 70: বিতর্কের সংযোগ ও যুক্তি — confirm teaching language and approve 7Nv_UQvXh0M
+- M10: মতামত, বিতর্ক ও পেশাদার আরবি / Class 70: বিতর্কের সংযোগ ও যুক্তি — confirm teaching language and approve P9afZoU-H4Y
+- M10: মতামত, বিতর্ক ও পেশাদার আরবি / Class 70: বিতর্কের সংযোগ ও যুক্তি — confirm teaching language and approve LObmIrWOA7M
+- M10: মতামত, বিতর্ক ও পেশাদার আরবি / Class 70: বিতর্কের সংযোগ ও যুক্তি — confirm teaching language and approve EJRrLsIe2RQ
+- M10: মতামত, বিতর্ক ও পেশাদার আরবি / Class 70: বিতর্কের সংযোগ ও যুক্তি — confirm teaching language and approve 1mCSMdjmUxY
+- M10: মতামত, বিতর্ক ও পেশাদার আরবি / Class 71: আনুষ্ঠানিক ইমেইলের গঠন — review teaching language, topic coverage and playlist quality.
+- M10: মতামত, বিতর্ক ও পেশাদার আরবি / Class 71: আনুষ্ঠানিক ইমেইলের গঠন — confirm teaching language and approve vN1THEIMpMs
+- M10: মতামত, বিতর্ক ও পেশাদার আরবি / Class 71: আনুষ্ঠানিক ইমেইলের গঠন — confirm teaching language and approve CBvlhXLfDWE
+- M10: মতামত, বিতর্ক ও পেশাদার আরবি / Class 71: আনুষ্ঠানিক ইমেইলের গঠন — confirm teaching language and approve ZNX4FEUO5yQ
+- M10: মতামত, বিতর্ক ও পেশাদার আরবি / Class 71: আনুষ্ঠানিক ইমেইলের গঠন — confirm teaching language and approve PjjiTyeEaJg
+- M10: মতামত, বিতর্ক ও পেশাদার আরবি / Class 71: আনুষ্ঠানিক ইমেইলের গঠন — confirm teaching language and approve m4NWrce74qM
+- M10: মতামত, বিতর্ক ও পেশাদার আরবি / Class 72: পেশাদার আরবি শব্দভাণ্ডার — review teaching language, topic coverage and playlist quality.
+- M10: মতামত, বিতর্ক ও পেশাদার আরবি / Class 72: পেশাদার আরবি শব্দভাণ্ডার — confirm teaching language and approve gCBPRJL9Z50
+- M10: মতামত, বিতর্ক ও পেশাদার আরবি / Class 72: পেশাদার আরবি শব্দভাণ্ডার — confirm teaching language and approve -FuIAM-2fAU
+- M10: মতামত, বিতর্ক ও পেশাদার আরবি / Class 72: পেশাদার আরবি শব্দভাণ্ডার — confirm teaching language and approve 0ZZA4AvChgs
+- M10: মতামত, বিতর্ক ও পেশাদার আরবি / Class 72: পেশাদার আরবি শব্দভাণ্ডার — confirm teaching language and approve ahuxzN9TCJY
+- M10: মতামত, বিতর্ক ও পেশাদার আরবি / Class 72: পেশাদার আরবি শব্দভাণ্ডার — confirm teaching language and approve xYmUhCrU3_w
+- M10: মতামত, বিতর্ক ও পেশাদার আরবি / Class 73: মিটিং ও কর্মক্ষেত্রের অনুরোধ — review teaching language, topic coverage and playlist quality.
+- M10: মতামত, বিতর্ক ও পেশাদার আরবি / Class 73: মিটিং ও কর্মক্ষেত্রের অনুরোধ — confirm teaching language and approve bjHFtYuOCnk
+- M10: মতামত, বিতর্ক ও পেশাদার আরবি / Class 73: মিটিং ও কর্মক্ষেত্রের অনুরোধ — confirm teaching language and approve s6Vo7KHH16A
+- M10: মতামত, বিতর্ক ও পেশাদার আরবি / Class 73: মিটিং ও কর্মক্ষেত্রের অনুরোধ — confirm teaching language and approve PIq12rG8sbA
+- M10: মতামত, বিতর্ক ও পেশাদার আরবি / Class 73: মিটিং ও কর্মক্ষেত্রের অনুরোধ — confirm teaching language and approve JCqjcIeX7lw
+- M10: মতামত, বিতর্ক ও পেশাদার আরবি / Class 73: মিটিং ও কর্মক্ষেত্রের অনুরোধ — confirm teaching language and approve a96BWOi_E00
+- M10: মতামত, বিতর্ক ও পেশাদার আরবি / Class 73: মিটিং ও কর্মক্ষেত্রের অনুরোধ — confirm teaching language and approve ga8JdVe13n8
+- M10: মতামত, বিতর্ক ও পেশাদার আরবি / Class 74: সমস্যা সমাধান ও দরকষাকষি — review teaching language, topic coverage and playlist quality.
+- M10: মতামত, বিতর্ক ও পেশাদার আরবি / Class 74: সমস্যা সমাধান ও দরকষাকষি — confirm teaching language and approve d94-P61jiWA
+- M10: মতামত, বিতর্ক ও পেশাদার আরবি / Class 74: সমস্যা সমাধান ও দরকষাকষি — confirm teaching language and approve EuG0RbdOY-g
+- M10: মতামত, বিতর্ক ও পেশাদার আরবি / Class 74: সমস্যা সমাধান ও দরকষাকষি — confirm teaching language and approve RccP6CF6VTk
+- M10: মতামত, বিতর্ক ও পেশাদার আরবি / Class 74: সমস্যা সমাধান ও দরকষাকষি — confirm teaching language and approve HZi4jR9YQiM
+- M10: মতামত, বিতর্ক ও পেশাদার আরবি / Class 74: সমস্যা সমাধান ও দরকষাকষি — confirm teaching language and approve 7dEoMfESelU
+- M10: মতামত, বিতর্ক ও পেশাদার আরবি / Class 75: মতামত ও পেশাদার রোলপ্লে — review teaching language, topic coverage and playlist quality.
+- M10: মতামত, বিতর্ক ও পেশাদার আরবি / Class 75: মতামত ও পেশাদার রোলপ্লে — confirm teaching language and approve bVL8hJEYoJA
+- M10: মতামত, বিতর্ক ও পেশাদার আরবি / Class 75: মতামত ও পেশাদার রোলপ্লে — confirm teaching language and approve YWAsfO1BcFo
+- M10: মতামত, বিতর্ক ও পেশাদার আরবি / Class 75: মতামত ও পেশাদার রোলপ্লে — confirm teaching language and approve ztswLlpC9mQ
+- M10: মতামত, বিতর্ক ও পেশাদার আরবি / Class 75: মতামত ও পেশাদার রোলপ্লে — confirm teaching language and approve MPfr95maSAc
+- M10: মতামত, বিতর্ক ও পেশাদার আরবি / Class 75: মতামত ও পেশাদার রোলপ্লে — confirm teaching language and approve dHF--S1HIaw
+- M10: মতামত, বিতর্ক ও পেশাদার আরবি / Class 75: মতামত ও পেশাদার রোলপ্লে — confirm teaching language and approve dePlHdXCPDs
+- M10: মতামত, বিতর্ক ও পেশাদার আরবি / Quiz 10: মতামত, বিতর্ক ও পেশাদার আরবি (৯০% গেট) — review the draft questions and confirm their educational accuracy.
+- M11: সংবাদ, পডকাস্ট, বাগধারা ও সাংস্কৃতিক সূক্ষ্মতা / Class 76: আরবি সংবাদের শিরোনাম — review teaching language, topic coverage and playlist quality.
+- M11: সংবাদ, পডকাস্ট, বাগধারা ও সাংস্কৃতিক সূক্ষ্মতা / Class 76: আরবি সংবাদের শিরোনাম — confirm teaching language and approve BgYTEtqqyRE
+- M11: সংবাদ, পডকাস্ট, বাগধারা ও সাংস্কৃতিক সূক্ষ্মতা / Class 76: আরবি সংবাদের শিরোনাম — confirm teaching language and approve xT9t9g1hc_U
+- M11: সংবাদ, পডকাস্ট, বাগধারা ও সাংস্কৃতিক সূক্ষ্মতা / Class 76: আরবি সংবাদের শিরোনাম — confirm teaching language and approve dJm7iOUq0ao
+- M11: সংবাদ, পডকাস্ট, বাগধারা ও সাংস্কৃতিক সূক্ষ্মতা / Class 76: আরবি সংবাদের শিরোনাম — confirm teaching language and approve kQY33W6ujHc
+- M11: সংবাদ, পডকাস্ট, বাগধারা ও সাংস্কৃতিক সূক্ষ্মতা / Class 76: আরবি সংবাদের শিরোনাম — confirm teaching language and approve oQm52qKp258
+- M11: সংবাদ, পডকাস্ট, বাগধারা ও সাংস্কৃতিক সূক্ষ্মতা / Class 77: পডকাস্ট শোনা ও সারাংশ — review teaching language, topic coverage and playlist quality.
+- M11: সংবাদ, পডকাস্ট, বাগধারা ও সাংস্কৃতিক সূক্ষ্মতা / Class 77: পডকাস্ট শোনা ও সারাংশ — confirm teaching language and approve k-7cWjaTPhI
+- M11: সংবাদ, পডকাস্ট, বাগধারা ও সাংস্কৃতিক সূক্ষ্মতা / Class 77: পডকাস্ট শোনা ও সারাংশ — confirm teaching language and approve 03XzZEhVMfs
+- M11: সংবাদ, পডকাস্ট, বাগধারা ও সাংস্কৃতিক সূক্ষ্মতা / Class 77: পডকাস্ট শোনা ও সারাংশ — confirm teaching language and approve 9JL41VWVLUc
+- M11: সংবাদ, পডকাস্ট, বাগধারা ও সাংস্কৃতিক সূক্ষ্মতা / Class 77: পডকাস্ট শোনা ও সারাংশ — confirm teaching language and approve H-iD87IcfgI
+- M11: সংবাদ, পডকাস্ট, বাগধারা ও সাংস্কৃতিক সূক্ষ্মতা / Class 77: পডকাস্ট শোনা ও সারাংশ — confirm teaching language and approve dyVGtC6DOlI
+- M11: সংবাদ, পডকাস্ট, বাগধারা ও সাংস্কৃতিক সূক্ষ্মতা / Class 77: পডকাস্ট শোনা ও সারাংশ — confirm teaching language and approve Rf014XYEe7k
+- M11: সংবাদ, পডকাস্ট, বাগধারা ও সাংস্কৃতিক সূক্ষ্মতা / Class 78: বাগধারা ও প্রবাদ (১) — review teaching language, topic coverage and playlist quality.
+- M11: সংবাদ, পডকাস্ট, বাগধারা ও সাংস্কৃতিক সূক্ষ্মতা / Class 78: বাগধারা ও প্রবাদ (১) — confirm teaching language and approve JBhXVd8znEg
+- M11: সংবাদ, পডকাস্ট, বাগধারা ও সাংস্কৃতিক সূক্ষ্মতা / Class 78: বাগধারা ও প্রবাদ (১) — confirm teaching language and approve 4aLr9UjXaJ0
+- M11: সংবাদ, পডকাস্ট, বাগধারা ও সাংস্কৃতিক সূক্ষ্মতা / Class 78: বাগধারা ও প্রবাদ (১) — confirm teaching language and approve GVSM7yDX_mQ
+- M11: সংবাদ, পডকাস্ট, বাগধারা ও সাংস্কৃতিক সূক্ষ্মতা / Class 78: বাগধারা ও প্রবাদ (১) — confirm teaching language and approve fSRx-cq2nb4
+- M11: সংবাদ, পডকাস্ট, বাগধারা ও সাংস্কৃতিক সূক্ষ্মতা / Class 79: বাগধারা ও প্রবাদ (২) — review teaching language, topic coverage and playlist quality.
+- M11: সংবাদ, পডকাস্ট, বাগধারা ও সাংস্কৃতিক সূক্ষ্মতা / Class 79: বাগধারা ও প্রবাদ (২) — confirm teaching language and approve DcWQ2GhbqHI
+- M11: সংবাদ, পডকাস্ট, বাগধারা ও সাংস্কৃতিক সূক্ষ্মতা / Class 79: বাগধারা ও প্রবাদ (২) — confirm teaching language and approve DwVJgXuT-KM
+- M11: সংবাদ, পডকাস্ট, বাগধারা ও সাংস্কৃতিক সূক্ষ্মতা / Class 79: বাগধারা ও প্রবাদ (২) — confirm teaching language and approve aI9cppuOtDM
+- M11: সংবাদ, পডকাস্ট, বাগধারা ও সাংস্কৃতিক সূক্ষ্মতা / Class 79: বাগধারা ও প্রবাদ (২) — confirm teaching language and approve F0WBQARcyZQ
+- M11: সংবাদ, পডকাস্ট, বাগধারা ও সাংস্কৃতিক সূক্ষ্মতা / Class 79: বাগধারা ও প্রবাদ (২) — confirm teaching language and approve voMLXh7Da10
+- M11: সংবাদ, পডকাস্ট, বাগধারা ও সাংস্কৃতিক সূক্ষ্মতা / Class 80: সাংস্কৃতিক সূক্ষ্মতা ও ভদ্রতা — review teaching language, topic coverage and playlist quality.
+- M11: সংবাদ, পডকাস্ট, বাগধারা ও সাংস্কৃতিক সূক্ষ্মতা / Class 80: সাংস্কৃতিক সূক্ষ্মতা ও ভদ্রতা — confirm teaching language and approve 5IiyOWPdHHs
+- M11: সংবাদ, পডকাস্ট, বাগধারা ও সাংস্কৃতিক সূক্ষ্মতা / Class 80: সাংস্কৃতিক সূক্ষ্মতা ও ভদ্রতা — confirm teaching language and approve 08wfDXq67F4
+- M11: সংবাদ, পডকাস্ট, বাগধারা ও সাংস্কৃতিক সূক্ষ্মতা / Class 80: সাংস্কৃতিক সূক্ষ্মতা ও ভদ্রতা — confirm teaching language and approve mv2AttgpcCA
+- M11: সংবাদ, পডকাস্ট, বাগধারা ও সাংস্কৃতিক সূক্ষ্মতা / Class 80: সাংস্কৃতিক সূক্ষ্মতা ও ভদ্রতা — confirm teaching language and approve kns6-qhY-o8
+- M11: সংবাদ, পডকাস্ট, বাগধারা ও সাংস্কৃতিক সূক্ষ্মতা / Class 80: সাংস্কৃতিক সূক্ষ্মতা ও ভদ্রতা — confirm teaching language and approve xpOWuWp07d0
+- M11: সংবাদ, পডকাস্ট, বাগধারা ও সাংস্কৃতিক সূক্ষ্মতা / Class 80: সাংস্কৃতিক সূক্ষ্মতা ও ভদ্রতা — confirm teaching language and approve g-hVmypW3bk
+- M11: সংবাদ, পডকাস্ট, বাগধারা ও সাংস্কৃতিক সূক্ষ্মতা / Class 81: সংবাদ আলোচনা ও ভিন্নভাবে বলা — review teaching language, topic coverage and playlist quality.
+- M11: সংবাদ, পডকাস্ট, বাগধারা ও সাংস্কৃতিক সূক্ষ্মতা / Class 81: সংবাদ আলোচনা ও ভিন্নভাবে বলা — confirm teaching language and approve _hfuwtXhjH8
+- M11: সংবাদ, পডকাস্ট, বাগধারা ও সাংস্কৃতিক সূক্ষ্মতা / Class 81: সংবাদ আলোচনা ও ভিন্নভাবে বলা — confirm teaching language and approve EFDZcRFiAnc
+- M11: সংবাদ, পডকাস্ট, বাগধারা ও সাংস্কৃতিক সূক্ষ্মতা / Class 81: সংবাদ আলোচনা ও ভিন্নভাবে বলা — confirm teaching language and approve pX8lKtZr0QM
+- M11: সংবাদ, পডকাস্ট, বাগধারা ও সাংস্কৃতিক সূক্ষ্মতা / Class 81: সংবাদ আলোচনা ও ভিন্নভাবে বলা — confirm teaching language and approve WD7cVO3JVP4
+- M11: সংবাদ, পডকাস্ট, বাগধারা ও সাংস্কৃতিক সূক্ষ্মতা / Class 81: সংবাদ আলোচনা ও ভিন্নভাবে বলা — confirm teaching language and approve rCpLJpav6Os
+- M11: সংবাদ, পডকাস্ট, বাগধারা ও সাংস্কৃতিক সূক্ষ্মতা / Class 81: সংবাদ আলোচনা ও ভিন্নভাবে বলা — confirm teaching language and approve nIDIszwiDNo
+- M11: সংবাদ, পডকাস্ট, বাগধারা ও সাংস্কৃতিক সূক্ষ্মতা / Class 82: সংবাদ ও বাগধারার সারাংশ শোকেস — review teaching language, topic coverage and playlist quality.
+- M11: সংবাদ, পডকাস্ট, বাগধারা ও সাংস্কৃতিক সূক্ষ্মতা / Class 82: সংবাদ ও বাগধারার সারাংশ শোকেস — confirm teaching language and approve iy5RXaeXPbw
+- M11: সংবাদ, পডকাস্ট, বাগধারা ও সাংস্কৃতিক সূক্ষ্মতা / Class 82: সংবাদ ও বাগধারার সারাংশ শোকেস — confirm teaching language and approve teGkN97QOa4
+- M11: সংবাদ, পডকাস্ট, বাগধারা ও সাংস্কৃতিক সূক্ষ্মতা / Class 82: সংবাদ ও বাগধারার সারাংশ শোকেস — confirm teaching language and approve LtXmQTeEUKA
+- M11: সংবাদ, পডকাস্ট, বাগধারা ও সাংস্কৃতিক সূক্ষ্মতা / Class 82: সংবাদ ও বাগধারার সারাংশ শোকেস — confirm teaching language and approve 4WIQRzX3f1U
+- M11: সংবাদ, পডকাস্ট, বাগধারা ও সাংস্কৃতিক সূক্ষ্মতা / Class 82: সংবাদ ও বাগধারার সারাংশ শোকেস — confirm teaching language and approve R8QKmb33K-A
+- M11: সংবাদ, পডকাস্ট, বাগধারা ও সাংস্কৃতিক সূক্ষ্মতা / Quiz 11: সংবাদ, পডকাস্ট, বাগধারা ও সাংস্কৃতিক সূক্ষ্মতা (৯০% গেট) — review the draft questions and confirm their educational accuracy.
+- M12: স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল দূরীকরণ ও ক্যাপস্টোন / Class 83: স্বতঃস্ফূর্ত প্রশ্নোত্তর ড্রিল — review teaching language, topic coverage and playlist quality.
+- M12: স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল দূরীকরণ ও ক্যাপস্টোন / Class 83: স্বতঃস্ফূর্ত প্রশ্নোত্তর ড্রিল — confirm teaching language and approve WBzy6U42yYg
+- M12: স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল দূরীকরণ ও ক্যাপস্টোন / Class 83: স্বতঃস্ফূর্ত প্রশ্নোত্তর ড্রিল — confirm teaching language and approve gwc52QZShck
+- M12: স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল দূরীকরণ ও ক্যাপস্টোন / Class 83: স্বতঃস্ফূর্ত প্রশ্নোত্তর ড্রিল — confirm teaching language and approve e1yVYR4lX24
+- M12: স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল দূরীকরণ ও ক্যাপস্টোন / Class 83: স্বতঃস্ফূর্ত প্রশ্নোত্তর ড্রিল — confirm teaching language and approve 4_RTUWdvm6g
+- M12: স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল দূরীকরণ ও ক্যাপস্টোন / Class 83: স্বতঃস্ফূর্ত প্রশ্নোত্তর ড্রিল — confirm teaching language and approve aPnUzlse7gk
+- M12: স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল দূরীকরণ ও ক্যাপস্টোন / Class 84: সময় নেওয়া ও ভিন্নভাবে বলা — review teaching language, topic coverage and playlist quality.
+- M12: স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল দূরীকরণ ও ক্যাপস্টোন / Class 84: সময় নেওয়া ও ভিন্নভাবে বলা — confirm teaching language and approve sVj6nRPYmeA
+- M12: স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল দূরীকরণ ও ক্যাপস্টোন / Class 84: সময় নেওয়া ও ভিন্নভাবে বলা — confirm teaching language and approve Lhltujnvwbs
+- M12: স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল দূরীকরণ ও ক্যাপস্টোন / Class 84: সময় নেওয়া ও ভিন্নভাবে বলা — confirm teaching language and approve QiXVTTV0Exw
+- M12: স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল দূরীকরণ ও ক্যাপস্টোন / Class 84: সময় নেওয়া ও ভিন্নভাবে বলা — confirm teaching language and approve by933b6jbJ4
+- M12: স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল দূরীকরণ ও ক্যাপস্টোন / Class 85: ব্যক্তিগত ভুল দূরীকরণ বিশ্লেষণ — review teaching language, topic coverage and playlist quality.
+- M12: স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল দূরীকরণ ও ক্যাপস্টোন / Class 85: ব্যক্তিগত ভুল দূরীকরণ বিশ্লেষণ — confirm teaching language and approve novV0Yk-b-Q
+- M12: স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল দূরীকরণ ও ক্যাপস্টোন / Class 85: ব্যক্তিগত ভুল দূরীকরণ বিশ্লেষণ — confirm teaching language and approve ZPFqJMLMyJI
+- M12: স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল দূরীকরণ ও ক্যাপস্টোন / Class 85: ব্যক্তিগত ভুল দূরীকরণ বিশ্লেষণ — confirm teaching language and approve EwaPq_1xQec
+- M12: স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল দূরীকরণ ও ক্যাপস্টোন / Class 86: মাখারিজ ও উচ্চারণ পরিমার্জন — review teaching language, topic coverage and playlist quality.
+- M12: স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল দূরীকরণ ও ক্যাপস্টোন / Class 86: মাখারিজ ও উচ্চারণ পরিমার্জন — confirm teaching language and approve zy4GVrl3H94
+- M12: স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল দূরীকরণ ও ক্যাপস্টোন / Class 86: মাখারিজ ও উচ্চারণ পরিমার্জন — confirm teaching language and approve X-iZ4yZrltA
+- M12: স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল দূরীকরণ ও ক্যাপস্টোন / Class 86: মাখারিজ ও উচ্চারণ পরিমার্জন — confirm teaching language and approve kjOtPAOlQUw
+- M12: স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল দূরীকরণ ও ক্যাপস্টোন / Class 86: মাখারিজ ও উচ্চারণ পরিমার্জন — confirm teaching language and approve 9o0sd6jQyBw
+- M12: স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল দূরীকরণ ও ক্যাপস্টোন / Class 86: মাখারিজ ও উচ্চারণ পরিমার্জন — confirm teaching language and approve 7muMNOtMvAU
+- M12: স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল দূরীকরণ ও ক্যাপস্টোন / Class 87: ক্যাপস্টোনের গঠন ও মহড়া — review teaching language, topic coverage and playlist quality.
+- M12: স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল দূরীকরণ ও ক্যাপস্টোন / Class 87: ক্যাপস্টোনের গঠন ও মহড়া — confirm teaching language and approve z6nYlrON7Ng
+- M12: স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল দূরীকরণ ও ক্যাপস্টোন / Class 87: ক্যাপস্টোনের গঠন ও মহড়া — confirm teaching language and approve -2LG8dkvuvE
+- M12: স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল দূরীকরণ ও ক্যাপস্টোন / Class 87: ক্যাপস্টোনের গঠন ও মহড়া — confirm teaching language and approve ymSpsOEoqbE
+- M12: স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল দূরীকরণ ও ক্যাপস্টোন / Class 88: মক কথোপকথনের স্পিড রাউন্ড — review teaching language, topic coverage and playlist quality.
+- M12: স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল দূরীকরণ ও ক্যাপস্টোন / Class 88: মক কথোপকথনের স্পিড রাউন্ড — confirm teaching language and approve ObnA_4wXMco
+- M12: স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল দূরীকরণ ও ক্যাপস্টোন / Class 88: মক কথোপকথনের স্পিড রাউন্ড — confirm teaching language and approve 2AeUoliMeDc
+- M12: স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল দূরীকরণ ও ক্যাপস্টোন / Class 88: মক কথোপকথনের স্পিড রাউন্ড — confirm teaching language and approve 77lHOzH_yWg
+- M12: স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল দূরীকরণ ও ক্যাপস্টোন / Class 88: মক কথোপকথনের স্পিড রাউন্ড — confirm teaching language and approve 3ja1MXXpdiU
+- M12: স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল দূরীকরণ ও ক্যাপস্টোন / Class 89: চূড়ান্ত সাবলীলতা ড্রিল ও ফিডব্যাক — review teaching language, topic coverage and playlist quality.
+- M12: স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল দূরীকরণ ও ক্যাপস্টোন / Class 89: চূড়ান্ত সাবলীলতা ড্রিল ও ফিডব্যাক — confirm teaching language and approve MrM8mQa_5-U
+- M12: স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল দূরীকরণ ও ক্যাপস্টোন / Class 89: চূড়ান্ত সাবলীলতা ড্রিল ও ফিডব্যাক — confirm teaching language and approve bsklegW_CpE
+- M12: স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল দূরীকরণ ও ক্যাপস্টোন / Class 89: চূড়ান্ত সাবলীলতা ড্রিল ও ফিডব্যাক — confirm teaching language and approve 4cr1w7hR7hg
+- M12: স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল দূরীকরণ ও ক্যাপস্টোন / Class 89: চূড়ান্ত সাবলীলতা ড্রিল ও ফিডব্যাক — confirm teaching language and approve cOYFsxB6BcI
+- M12: স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল দূরীকরণ ও ক্যাপস্টোন / Class 89: চূড়ান্ত সাবলীলতা ড্রিল ও ফিডব্যাক — confirm teaching language and approve YB9nJyCoF0o
+- M12: স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল দূরীকরণ ও ক্যাপস্টোন / Class 90: Graduation: স্বতঃস্ফূর্ত আরবি আলাপ — review teaching language, topic coverage and playlist quality.
+- M12: স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল দূরীকরণ ও ক্যাপস্টোন / Class 90: Graduation: স্বতঃস্ফূর্ত আরবি আলাপ — confirm teaching language and approve Nw2embf-9tc
+- M12: স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল দূরীকরণ ও ক্যাপস্টোন / Class 90: Graduation: স্বতঃস্ফূর্ত আরবি আলাপ — confirm teaching language and approve djXLy9Dx72Q
+- M12: স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল দূরীকরণ ও ক্যাপস্টোন / Class 90: Graduation: স্বতঃস্ফূর্ত আরবি আলাপ — confirm teaching language and approve lg4Ulkba_oo
+- M12: স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল দূরীকরণ ও ক্যাপস্টোন / Class 90: Graduation: স্বতঃস্ফূর্ত আরবি আলাপ — confirm teaching language and approve zbndmqW9_ZM
+- M12: স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল দূরীকরণ ও ক্যাপস্টোন / Class 90: Graduation: স্বতঃস্ফূর্ত আরবি আলাপ — confirm teaching language and approve x--iToePrhU
+- M12: স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল দূরীকরণ ও ক্যাপস্টোন / Quiz 12: স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল দূরীকরণ ও ক্যাপস্টোন (৯০% গেট) — review the draft questions and confirm their educational accuracy.
 
 ### PL-ART-102
 
@@ -1564,609 +1564,609 @@ All courses require editorial review. The publication check recomputes the revis
 
 ### PL-CHN-101
 
-- M01 (দিন ১–৭): পিনয়িন, ৪ টোন ও স্ট্রোক অর্ডার / Day 01: পিনয়িন ইনিশিয়াল ও ফাইনাল পরিচিতি — review teaching language, topic coverage and playlist quality.
-- M01 (দিন ১–৭): পিনয়িন, ৪ টোন ও স্ট্রোক অর্ডার / Day 01: পিনয়িন ইনিশিয়াল ও ফাইনাল পরিচিতি — confirm teaching language and approve 4iwv9fHUAbQ
-- M01 (দিন ১–৭): পিনয়িন, ৪ টোন ও স্ট্রোক অর্ডার / Day 01: পিনয়িন ইনিশিয়াল ও ফাইনাল পরিচিতি — confirm teaching language and approve 5pPE8-R1v3E
-- M01 (দিন ১–৭): পিনয়িন, ৪ টোন ও স্ট্রোক অর্ডার / Day 01: পিনয়িন ইনিশিয়াল ও ফাইনাল পরিচিতি — confirm teaching language and approve cjhDVf20W04
-- M01 (দিন ১–৭): পিনয়িন, ৪ টোন ও স্ট্রোক অর্ডার / Day 01: পিনয়িন ইনিশিয়াল ও ফাইনাল পরিচিতি — confirm teaching language and approve pKgFOdD9XPY
-- M01 (দিন ১–৭): পিনয়িন, ৪ টোন ও স্ট্রোক অর্ডার / Day 02: চার টোন ও নিউট্রাল টোন ড্রিল — review teaching language, topic coverage and playlist quality.
-- M01 (দিন ১–৭): পিনয়িন, ৪ টোন ও স্ট্রোক অর্ডার / Day 02: চার টোন ও নিউট্রাল টোন ড্রিল — confirm teaching language and approve Hez0ZHO-ff0
-- M01 (দিন ১–৭): পিনয়িন, ৪ টোন ও স্ট্রোক অর্ডার / Day 02: চার টোন ও নিউট্রাল টোন ড্রিল — confirm teaching language and approve 6kbdM7pQQMs
-- M01 (দিন ১–৭): পিনয়িন, ৪ টোন ও স্ট্রোক অর্ডার / Day 02: চার টোন ও নিউট্রাল টোন ড্রিল — confirm teaching language and approve 9GiSBba4qCU
-- M01 (দিন ১–৭): পিনয়িন, ৪ টোন ও স্ট্রোক অর্ডার / Day 02: চার টোন ও নিউট্রাল টোন ড্রিল — confirm teaching language and approve 1ElcjXQmFNw
-- M01 (দিন ১–৭): পিনয়িন, ৪ টোন ও স্ট্রোক অর্ডার / Day 02: চার টোন ও নিউট্রাল টোন ড্রিল — confirm teaching language and approve Q8LTM16e4Nk
-- M01 (দিন ১–৭): পিনয়িন, ৪ টোন ও স্ট্রোক অর্ডার / Day 02: চার টোন ও নিউট্রাল টোন ড্রিল — confirm teaching language and approve iNtrohDzFz8
-- M01 (দিন ১–৭): পিনয়িন, ৪ টোন ও স্ট্রোক অর্ডার / Day 03: টোন জোড়া ও টোন সান্ধি — review teaching language, topic coverage and playlist quality.
-- M01 (দিন ১–৭): পিনয়িন, ৪ টোন ও স্ট্রোক অর্ডার / Day 03: টোন জোড়া ও টোন সান্ধি — confirm teaching language and approve aJfjZUD67G8
-- M01 (দিন ১–৭): পিনয়িন, ৪ টোন ও স্ট্রোক অর্ডার / Day 03: টোন জোড়া ও টোন সান্ধি — confirm teaching language and approve TqvJqkBp2g0
-- M01 (দিন ১–৭): পিনয়িন, ৪ টোন ও স্ট্রোক অর্ডার / Day 03: টোন জোড়া ও টোন সান্ধি — confirm teaching language and approve lM8fs5Fk_3U
-- M01 (দিন ১–৭): পিনয়িন, ৪ টোন ও স্ট্রোক অর্ডার / Day 03: টোন জোড়া ও টোন সান্ধি — confirm teaching language and approve wj6-aCBObu8
-- M01 (দিন ১–৭): পিনয়িন, ৪ টোন ও স্ট্রোক অর্ডার / Day 04: কঠিন ইনিশিয়াল: zh/ch/sh, z/c/s, j/q/x — review teaching language, topic coverage and playlist quality.
-- M01 (দিন ১–৭): পিনয়িন, ৪ টোন ও স্ট্রোক অর্ডার / Day 04: কঠিন ইনিশিয়াল: zh/ch/sh, z/c/s, j/q/x — confirm teaching language and approve vO73dXhFKr4
-- M01 (দিন ১–৭): পিনয়িন, ৪ টোন ও স্ট্রোক অর্ডার / Day 04: কঠিন ইনিশিয়াল: zh/ch/sh, z/c/s, j/q/x — confirm teaching language and approve 1lZBr8_bI1U
-- M01 (দিন ১–৭): পিনয়িন, ৪ টোন ও স্ট্রোক অর্ডার / Day 04: কঠিন ইনিশিয়াল: zh/ch/sh, z/c/s, j/q/x — confirm teaching language and approve fMbe4wjhExA
-- M01 (দিন ১–৭): পিনয়িন, ৪ টোন ও স্ট্রোক অর্ডার / Day 05: চীনা র‍্যাডিক্যাল ও অক্ষর গঠন — review teaching language, topic coverage and playlist quality.
-- M01 (দিন ১–৭): পিনয়িন, ৪ টোন ও স্ট্রোক অর্ডার / Day 05: চীনা র‍্যাডিক্যাল ও অক্ষর গঠন — confirm teaching language and approve bSVrn-g06MA
-- M01 (দিন ১–৭): পিনয়িন, ৪ টোন ও স্ট্রোক অর্ডার / Day 05: চীনা র‍্যাডিক্যাল ও অক্ষর গঠন — confirm teaching language and approve NryURgnLdlw
-- M01 (দিন ১–৭): পিনয়িন, ৪ টোন ও স্ট্রোক অর্ডার / Day 05: চীনা র‍্যাডিক্যাল ও অক্ষর গঠন — confirm teaching language and approve E8Crnm1UgtI
-- M01 (দিন ১–৭): পিনয়িন, ৪ টোন ও স্ট্রোক অর্ডার / Day 06: স্ট্রোক অর্ডার ও হাতের লেখার বেসিক — review teaching language, topic coverage and playlist quality.
-- M01 (দিন ১–৭): পিনয়িন, ৪ টোন ও স্ট্রোক অর্ডার / Day 06: স্ট্রোক অর্ডার ও হাতের লেখার বেসিক — confirm teaching language and approve AKyu_qSOjVI
-- M01 (দিন ১–৭): পিনয়িন, ৪ টোন ও স্ট্রোক অর্ডার / Day 06: স্ট্রোক অর্ডার ও হাতের লেখার বেসিক — confirm teaching language and approve owyAeRXA5JM
-- M01 (দিন ১–৭): পিনয়িন, ৪ টোন ও স্ট্রোক অর্ডার / Day 06: স্ট্রোক অর্ডার ও হাতের লেখার বেসিক — confirm teaching language and approve ogPkJ3ZWW7c
-- M01 (দিন ১–৭): পিনয়িন, ৪ টোন ও স্ট্রোক অর্ডার / Day 06: স্ট্রোক অর্ডার ও হাতের লেখার বেসিক — confirm teaching language and approve -UYKNdIoMpY
-- M01 (দিন ১–৭): পিনয়িন, ৪ টোন ও স্ট্রোক অর্ডার / Day 07: পিনয়িন ও টোন উচ্চারণ ড্রিল — review teaching language, topic coverage and playlist quality.
-- M01 (দিন ১–৭): পিনয়িন, ৪ টোন ও স্ট্রোক অর্ডার / Day 07: পিনয়িন ও টোন উচ্চারণ ড্রিল — confirm teaching language and approve HOOncE7p1l4
-- M01 (দিন ১–৭): পিনয়িন, ৪ টোন ও স্ট্রোক অর্ডার / Day 07: পিনয়িন ও টোন উচ্চারণ ড্রিল — confirm teaching language and approve kQTRx4ULKy4
-- M01 (দিন ১–৭): পিনয়িন, ৪ টোন ও স্ট্রোক অর্ডার / Day 07: পিনয়িন ও টোন উচ্চারণ ড্রিল — confirm teaching language and approve TIr9K7HGJGY
-- M01 (দিন ১–৭): পিনয়িন, ৪ টোন ও স্ট্রোক অর্ডার / Quiz 01: পিনয়িন, ৪ টোন ও স্ট্রোক অর্ডার (৯০% গেট) — review the draft questions and confirm their educational accuracy.
-- M02 (দিন ৮–১৫): কোর হানজি, সংখ্যা, সময় ও টিকে থাকার মান্দারিন / Day 08: কোর হানজি ১: মানুষ, সংখ্যা, সময় — review teaching language, topic coverage and playlist quality.
-- M02 (দিন ৮–১৫): কোর হানজি, সংখ্যা, সময় ও টিকে থাকার মান্দারিন / Day 08: কোর হানজি ১: মানুষ, সংখ্যা, সময় — confirm teaching language and approve UL0Q2MK5f1k
-- M02 (দিন ৮–১৫): কোর হানজি, সংখ্যা, সময় ও টিকে থাকার মান্দারিন / Day 08: কোর হানজি ১: মানুষ, সংখ্যা, সময় — confirm teaching language and approve 1qA4kL0OWjI
-- M02 (দিন ৮–১৫): কোর হানজি, সংখ্যা, সময় ও টিকে থাকার মান্দারিন / Day 08: কোর হানজি ১: মানুষ, সংখ্যা, সময় — confirm teaching language and approve fzNU_csbX6U
-- M02 (দিন ৮–১৫): কোর হানজি, সংখ্যা, সময় ও টিকে থাকার মান্দারিন / Day 09: কোর হানজি ২: স্থান, খাবার, ক্রিয়া — review teaching language, topic coverage and playlist quality.
-- M02 (দিন ৮–১৫): কোর হানজি, সংখ্যা, সময় ও টিকে থাকার মান্দারিন / Day 09: কোর হানজি ২: স্থান, খাবার, ক্রিয়া — confirm teaching language and approve yWmZD-qqTx4
-- M02 (দিন ৮–১৫): কোর হানজি, সংখ্যা, সময় ও টিকে থাকার মান্দারিন / Day 09: কোর হানজি ২: স্থান, খাবার, ক্রিয়া — confirm teaching language and approve sVnYw_Wwbbg
-- M02 (দিন ৮–১৫): কোর হানজি, সংখ্যা, সময় ও টিকে থাকার মান্দারিন / Day 09: কোর হানজি ২: স্থান, খাবার, ক্রিয়া — confirm teaching language and approve pABxqtoqM2Y
-- M02 (দিন ৮–১৫): কোর হানজি, সংখ্যা, সময় ও টিকে থাকার মান্দারিন / Day 09: কোর হানজি ২: স্থান, খাবার, ক্রিয়া — confirm teaching language and approve o5RlVHEP0tg
-- M02 (দিন ৮–১৫): কোর হানজি, সংখ্যা, সময় ও টিকে থাকার মান্দারিন / Day 10: ০–১০০ সংখ্যা ও ফোন নম্বর — review teaching language, topic coverage and playlist quality.
-- M02 (দিন ৮–১৫): কোর হানজি, সংখ্যা, সময় ও টিকে থাকার মান্দারিন / Day 10: ০–১০০ সংখ্যা ও ফোন নম্বর — confirm teaching language and approve Y9oMtWhnY_k
-- M02 (দিন ৮–১৫): কোর হানজি, সংখ্যা, সময় ও টিকে থাকার মান্দারিন / Day 10: ০–১০০ সংখ্যা ও ফোন নম্বর — confirm teaching language and approve 7FstQR2bDXg
-- M02 (দিন ৮–১৫): কোর হানজি, সংখ্যা, সময় ও টিকে থাকার মান্দারিন / Day 10: ০–১০০ সংখ্যা ও ফোন নম্বর — confirm teaching language and approve YYi8A3Nqttc
-- M02 (দিন ৮–১৫): কোর হানজি, সংখ্যা, সময় ও টিকে থাকার মান্দারিন / Day 11: তারিখ, দিন ও ক্যালেন্ডারের প্রকাশ — review teaching language, topic coverage and playlist quality.
-- M02 (দিন ৮–১৫): কোর হানজি, সংখ্যা, সময় ও টিকে থাকার মান্দারিন / Day 11: তারিখ, দিন ও ক্যালেন্ডারের প্রকাশ — confirm teaching language and approve 0d38MJcUypQ
-- M02 (দিন ৮–১৫): কোর হানজি, সংখ্যা, সময় ও টিকে থাকার মান্দারিন / Day 11: তারিখ, দিন ও ক্যালেন্ডারের প্রকাশ — confirm teaching language and approve 3mBvFwMFSN0
-- M02 (দিন ৮–১৫): কোর হানজি, সংখ্যা, সময় ও টিকে থাকার মান্দারিন / Day 11: তারিখ, দিন ও ক্যালেন্ডারের প্রকাশ — confirm teaching language and approve FnJNIfovk3I
-- M02 (দিন ৮–১৫): কোর হানজি, সংখ্যা, সময় ও টিকে থাকার মান্দারিন / Day 12: সময় বলা ও শিডিউল — review teaching language, topic coverage and playlist quality.
-- M02 (দিন ৮–১৫): কোর হানজি, সংখ্যা, সময় ও টিকে থাকার মান্দারিন / Day 12: সময় বলা ও শিডিউল — confirm teaching language and approve qZNnIo0T9hQ
-- M02 (দিন ৮–১৫): কোর হানজি, সংখ্যা, সময় ও টিকে থাকার মান্দারিন / Day 12: সময় বলা ও শিডিউল — confirm teaching language and approve V4RHLgdnFBo
-- M02 (দিন ৮–১৫): কোর হানজি, সংখ্যা, সময় ও টিকে থাকার মান্দারিন / Day 12: সময় বলা ও শিডিউল — confirm teaching language and approve O5gO_vMtI3I
-- M02 (দিন ৮–১৫): কোর হানজি, সংখ্যা, সময় ও টিকে থাকার মান্দারিন / Day 13: 是/有/在 মৌলিক বাক্যগঠন — review teaching language, topic coverage and playlist quality.
-- M02 (দিন ৮–১৫): কোর হানজি, সংখ্যা, সময় ও টিকে থাকার মান্দারিন / Day 13: 是/有/在 মৌলিক বাক্যগঠন — confirm teaching language and approve kY9YmdA9eQo
-- M02 (দিন ৮–১৫): কোর হানজি, সংখ্যা, সময় ও টিকে থাকার মান্দারিন / Day 13: 是/有/在 মৌলিক বাক্যগঠন — confirm teaching language and approve wVhpFR3IUxI
-- M02 (দিন ৮–১৫): কোর হানজি, সংখ্যা, সময় ও টিকে থাকার মান্দারিন / Day 13: 是/有/在 মৌলিক বাক্যগঠন — confirm teaching language and approve RVfqNCK2NSQ
-- M02 (দিন ৮–১৫): কোর হানজি, সংখ্যা, সময় ও টিকে থাকার মান্দারিন / Day 13: 是/有/在 মৌলিক বাক্যগঠন — confirm teaching language and approve LbXpA4stPHw
-- M02 (দিন ৮–১৫): কোর হানজি, সংখ্যা, সময় ও টিকে থাকার মান্দারিন / Day 14: খাবার ও চা অর্ডারের মান্দারিন — review teaching language, topic coverage and playlist quality.
-- M02 (দিন ৮–১৫): কোর হানজি, সংখ্যা, সময় ও টিকে থাকার মান্দারিন / Day 14: খাবার ও চা অর্ডারের মান্দারিন — confirm teaching language and approve 1NW-4WidG7Y
-- M02 (দিন ৮–১৫): কোর হানজি, সংখ্যা, সময় ও টিকে থাকার মান্দারিন / Day 14: খাবার ও চা অর্ডারের মান্দারিন — confirm teaching language and approve LbhqkXDXW0k
-- M02 (দিন ৮–১৫): কোর হানজি, সংখ্যা, সময় ও টিকে থাকার মান্দারিন / Day 14: খাবার ও চা অর্ডারের মান্দারিন — confirm teaching language and approve 6f3R7mgdJIU
-- M02 (দিন ৮–১৫): কোর হানজি, সংখ্যা, সময় ও টিকে থাকার মান্দারিন / Day 15: মান্দারিন ক্যাফে রোলপ্লে — review teaching language, topic coverage and playlist quality.
-- M02 (দিন ৮–১৫): কোর হানজি, সংখ্যা, সময় ও টিকে থাকার মান্দারিন / Day 15: মান্দারিন ক্যাফে রোলপ্লে — confirm teaching language and approve e0w7HWGBMwk
-- M02 (দিন ৮–১৫): কোর হানজি, সংখ্যা, সময় ও টিকে থাকার মান্দারিন / Day 15: মান্দারিন ক্যাফে রোলপ্লে — confirm teaching language and approve crYw0lxLjAA
-- M02 (দিন ৮–১৫): কোর হানজি, সংখ্যা, সময় ও টিকে থাকার মান্দারিন / Day 15: মান্দারিন ক্যাফে রোলপ্লে — confirm teaching language and approve ALwSjT_6jzo
-- M02 (দিন ৮–১৫): কোর হানজি, সংখ্যা, সময় ও টিকে থাকার মান্দারিন / Quiz 02: কোর হানজি, সংখ্যা, সময় ও টিকে থাকার মান্দারিন (৯০% গেট) — review the draft questions and confirm their educational accuracy.
-- M03 (দিন ১৬–২২): মেজার ওয়ার্ড, প্রশ্ন ও পরিবার / Day 16: মেজার ওয়ার্ড 个, 本, 杯, 件, 张 — review teaching language, topic coverage and playlist quality.
-- M03 (দিন ১৬–২২): মেজার ওয়ার্ড, প্রশ্ন ও পরিবার / Day 16: মেজার ওয়ার্ড 个, 本, 杯, 件, 张 — confirm teaching language and approve kv013AEqaM0
-- M03 (দিন ১৬–২২): মেজার ওয়ার্ড, প্রশ্ন ও পরিবার / Day 16: মেজার ওয়ার্ড 个, 本, 杯, 件, 张 — confirm teaching language and approve u2X3g_St8Gw
-- M03 (দিন ১৬–২২): মেজার ওয়ার্ড, প্রশ্ন ও পরিবার / Day 16: মেজার ওয়ার্ড 个, 本, 杯, 件, 张 — confirm teaching language and approve 5BNxDj_h9iQ
-- M03 (দিন ১৬–২২): মেজার ওয়ার্ড, প্রশ্ন ও পরিবার / Day 17: আরও মেজার ওয়ার্ড ও ক্লাসিফায়ার — review teaching language, topic coverage and playlist quality.
-- M03 (দিন ১৬–২২): মেজার ওয়ার্ড, প্রশ্ন ও পরিবার / Day 17: আরও মেজার ওয়ার্ড ও ক্লাসিফায়ার — confirm teaching language and approve 9yJ24hxN0VQ
-- M03 (দিন ১৬–২২): মেজার ওয়ার্ড, প্রশ্ন ও পরিবার / Day 17: আরও মেজার ওয়ার্ড ও ক্লাসিফায়ার — confirm teaching language and approve pJ5HFnW1OhY
-- M03 (দিন ১৬–২২): মেজার ওয়ার্ড, প্রশ্ন ও পরিবার / Day 17: আরও মেজার ওয়ার্ড ও ক্লাসিফায়ার — confirm teaching language and approve X5EDxq7OWu4
-- M03 (দিন ১৬–২২): মেজার ওয়ার্ড, প্রশ্ন ও পরিবার / Day 18: প্রশ্নশব্দ 什么, 谁, 哪, 怎么, 为什么 — review teaching language, topic coverage and playlist quality.
-- M03 (দিন ১৬–২২): মেজার ওয়ার্ড, প্রশ্ন ও পরিবার / Day 18: প্রশ্নশব্দ 什么, 谁, 哪, 怎么, 为什么 — confirm teaching language and approve gtWYSI3-P-I
-- M03 (দিন ১৬–২২): মেজার ওয়ার্ড, প্রশ্ন ও পরিবার / Day 18: প্রশ্নশব্দ 什么, 谁, 哪, 怎么, 为什么 — confirm teaching language and approve CqFlXgiFbfQ
-- M03 (দিন ১৬–২২): মেজার ওয়ার্ড, প্রশ্ন ও পরিবার / Day 18: প্রশ্নশব্দ 什么, 谁, 哪, 怎么, 为什么 — confirm teaching language and approve 4UtzMAiwmUw
-- M03 (দিন ১৬–২২): মেজার ওয়ার্ড, প্রশ্ন ও পরিবার / Day 19: হ্যাঁ/না প্রশ্ন ও 吗/呢 — review teaching language, topic coverage and playlist quality.
-- M03 (দিন ১৬–২২): মেজার ওয়ার্ড, প্রশ্ন ও পরিবার / Day 19: হ্যাঁ/না প্রশ্ন ও 吗/呢 — confirm teaching language and approve uvtZpiQs4sI
-- M03 (দিন ১৬–২২): মেজার ওয়ার্ড, প্রশ্ন ও পরিবার / Day 19: হ্যাঁ/না প্রশ্ন ও 吗/呢 — confirm teaching language and approve 4-D9U6dfXJ0
-- M03 (দিন ১৬–২২): মেজার ওয়ার্ড, প্রশ্ন ও পরিবার / Day 19: হ্যাঁ/না প্রশ্ন ও 吗/呢 — confirm teaching language and approve oBpkDPswfao
-- M03 (দিন ১৬–২২): মেজার ওয়ার্ড, প্রশ্ন ও পরিবার / Day 20: পরিবারের সদস্য ও সম্পর্ক — review teaching language, topic coverage and playlist quality.
-- M03 (দিন ১৬–২২): মেজার ওয়ার্ড, প্রশ্ন ও পরিবার / Day 20: পরিবারের সদস্য ও সম্পর্ক — confirm teaching language and approve lNsrQsl-Y10
-- M03 (দিন ১৬–২২): মেজার ওয়ার্ড, প্রশ্ন ও পরিবার / Day 20: পরিবারের সদস্য ও সম্পর্ক — confirm teaching language and approve 6q5jb1t9L7o
-- M03 (দিন ১৬–২২): মেজার ওয়ার্ড, প্রশ্ন ও পরিবার / Day 20: পরিবারের সদস্য ও সম্পর্ক — confirm teaching language and approve KHNmtGuxy34
-- M03 (দিন ১৬–২২): মেজার ওয়ার্ড, প্রশ্ন ও পরিবার / Day 20: পরিবারের সদস্য ও সম্পর্ক — confirm teaching language and approve -aeW6eW9S-c
-- M03 (দিন ১৬–২২): মেজার ওয়ার্ড, প্রশ্ন ও পরিবার / Day 21: পরিবার ও বন্ধুদের বর্ণনা — review teaching language, topic coverage and playlist quality.
-- M03 (দিন ১৬–২২): মেজার ওয়ার্ড, প্রশ্ন ও পরিবার / Day 21: পরিবার ও বন্ধুদের বর্ণনা — confirm teaching language and approve k2cwkCIoTa8
-- M03 (দিন ১৬–২২): মেজার ওয়ার্ড, প্রশ্ন ও পরিবার / Day 21: পরিবার ও বন্ধুদের বর্ণনা — confirm teaching language and approve wr3r1igSaK0
-- M03 (দিন ১৬–২২): মেজার ওয়ার্ড, প্রশ্ন ও পরিবার / Day 21: পরিবার ও বন্ধুদের বর্ণনা — confirm teaching language and approve o_st_YdmpHE
-- M03 (দিন ১৬–২২): মেজার ওয়ার্ড, প্রশ্ন ও পরিবার / Day 22: মেজার ওয়ার্ড ও পরিবার কথোপকথন ড্রিল — review teaching language, topic coverage and playlist quality.
-- M03 (দিন ১৬–২২): মেজার ওয়ার্ড, প্রশ্ন ও পরিবার / Day 22: মেজার ওয়ার্ড ও পরিবার কথোপকথন ড্রিল — confirm teaching language and approve y6NbkHGg19g
-- M03 (দিন ১৬–২২): মেজার ওয়ার্ড, প্রশ্ন ও পরিবার / Day 22: মেজার ওয়ার্ড ও পরিবার কথোপকথন ড্রিল — confirm teaching language and approve Iq2i5r6qtno
-- M03 (দিন ১৬–২২): মেজার ওয়ার্ড, প্রশ্ন ও পরিবার / Day 22: মেজার ওয়ার্ড ও পরিবার কথোপকথন ড্রিল — confirm teaching language and approve S0FStImyJDo
-- M03 (দিন ১৬–২২): মেজার ওয়ার্ড, প্রশ্ন ও পরিবার / Quiz 03: মেজার ওয়ার্ড, প্রশ্ন ও পরিবার (৯০% গেট) — review the draft questions and confirm their educational accuracy.
-- M04 (দিন ২৩–৩০): দিকনির্দেশনা, যাতায়াত, কেনাকাটা ও মোবাইল পেমেন্ট / Day 23: স্থান: 上/下/里/外/前/后/旁边 — review teaching language, topic coverage and playlist quality.
-- M04 (দিন ২৩–৩০): দিকনির্দেশনা, যাতায়াত, কেনাকাটা ও মোবাইল পেমেন্ট / Day 23: স্থান: 上/下/里/外/前/后/旁边 — confirm teaching language and approve gAB7uTxl2os
-- M04 (দিন ২৩–৩০): দিকনির্দেশনা, যাতায়াত, কেনাকাটা ও মোবাইল পেমেন্ট / Day 23: স্থান: 上/下/里/外/前/后/旁边 — confirm teaching language and approve B4TicU3CXkc
-- M04 (দিন ২৩–৩০): দিকনির্দেশনা, যাতায়াত, কেনাকাটা ও মোবাইল পেমেন্ট / Day 23: স্থান: 上/下/里/外/前/后/旁边 — confirm teaching language and approve ItauKR6cGgI
-- M04 (দিন ২৩–৩০): দিকনির্দেশনা, যাতায়াত, কেনাকাটা ও মোবাইল পেমেন্ট / Day 23: স্থান: 上/下/里/外/前/后/旁边 — confirm teaching language and approve yF_sMivmMKc
-- M04 (দিন ২৩–৩০): দিকনির্দেশনা, যাতায়াত, কেনাকাটা ও মোবাইল পেমেন্ট / Day 23: স্থান: 上/下/里/外/前/后/旁边 — confirm teaching language and approve EnrDBPL7zt4
-- M04 (দিন ২৩–৩০): দিকনির্দেশনা, যাতায়াত, কেনাকাটা ও মোবাইল পেমেন্ট / Day 24: দিক জিজ্ঞাসা ও দিকনির্দেশ দেওয়া — review teaching language, topic coverage and playlist quality.
-- M04 (দিন ২৩–৩০): দিকনির্দেশনা, যাতায়াত, কেনাকাটা ও মোবাইল পেমেন্ট / Day 24: দিক জিজ্ঞাসা ও দিকনির্দেশ দেওয়া — confirm teaching language and approve Wxi5Qn-47jY
-- M04 (দিন ২৩–৩০): দিকনির্দেশনা, যাতায়াত, কেনাকাটা ও মোবাইল পেমেন্ট / Day 24: দিক জিজ্ঞাসা ও দিকনির্দেশ দেওয়া — confirm teaching language and approve calv1Zn4Pw8
-- M04 (দিন ২৩–৩০): দিকনির্দেশনা, যাতায়াত, কেনাকাটা ও মোবাইল পেমেন্ট / Day 24: দিক জিজ্ঞাসা ও দিকনির্দেশ দেওয়া — confirm teaching language and approve YugTEoyWtoU
-- M04 (দিন ২৩–৩০): দিকনির্দেশনা, যাতায়াত, কেনাকাটা ও মোবাইল পেমেন্ট / Day 25: মেট্রো, বাস ও ট্যাক্সি যাতায়াত — review teaching language, topic coverage and playlist quality.
-- M04 (দিন ২৩–৩০): দিকনির্দেশনা, যাতায়াত, কেনাকাটা ও মোবাইল পেমেন্ট / Day 25: মেট্রো, বাস ও ট্যাক্সি যাতায়াত — confirm teaching language and approve TJNw_u9Snic
-- M04 (দিন ২৩–৩০): দিকনির্দেশনা, যাতায়াত, কেনাকাটা ও মোবাইল পেমেন্ট / Day 25: মেট্রো, বাস ও ট্যাক্সি যাতায়াত — confirm teaching language and approve 1Pg1xwRyl7U
-- M04 (দিন ২৩–৩০): দিকনির্দেশনা, যাতায়াত, কেনাকাটা ও মোবাইল পেমেন্ট / Day 25: মেট্রো, বাস ও ট্যাক্সি যাতায়াত — confirm teaching language and approve Ww91DEcw6to
-- M04 (দিন ২৩–৩০): দিকনির্দেশনা, যাতায়াত, কেনাকাটা ও মোবাইল পেমেন্ট / Day 26: কেনাকাটার শব্দ ও দাম — review teaching language, topic coverage and playlist quality.
-- M04 (দিন ২৩–৩০): দিকনির্দেশনা, যাতায়াত, কেনাকাটা ও মোবাইল পেমেন্ট / Day 26: কেনাকাটার শব্দ ও দাম — confirm teaching language and approve h29Dp2QfYvg
-- M04 (দিন ২৩–৩০): দিকনির্দেশনা, যাতায়াত, কেনাকাটা ও মোবাইল পেমেন্ট / Day 26: কেনাকাটার শব্দ ও দাম — confirm teaching language and approve yEzhxAedZzc
-- M04 (দিন ২৩–৩০): দিকনির্দেশনা, যাতায়াত, কেনাকাটা ও মোবাইল পেমেন্ট / Day 26: কেনাকাটার শব্দ ও দাম — confirm teaching language and approve THV3YmIYxNQ
-- M04 (দিন ২৩–৩০): দিকনির্দেশনা, যাতায়াত, কেনাকাটা ও মোবাইল পেমেন্ট / Day 27: মোবাইল পেমেন্ট ও ডিজিটাল ওয়ালেট — review teaching language, topic coverage and playlist quality.
-- M04 (দিন ২৩–৩০): দিকনির্দেশনা, যাতায়াত, কেনাকাটা ও মোবাইল পেমেন্ট / Day 27: মোবাইল পেমেন্ট ও ডিজিটাল ওয়ালেট — confirm teaching language and approve PQwe2NDhCIc
-- M04 (দিন ২৩–৩০): দিকনির্দেশনা, যাতায়াত, কেনাকাটা ও মোবাইল পেমেন্ট / Day 27: মোবাইল পেমেন্ট ও ডিজিটাল ওয়ালেট — confirm teaching language and approve -jL7hjtvM1s
-- M04 (দিন ২৩–৩০): দিকনির্দেশনা, যাতায়াত, কেনাকাটা ও মোবাইল পেমেন্ট / Day 27: মোবাইল পেমেন্ট ও ডিজিটাল ওয়ালেট — confirm teaching language and approve ATFJW4izS40
-- M04 (দিন ২৩–৩০): দিকনির্দেশনা, যাতায়াত, কেনাকাটা ও মোবাইল পেমেন্ট / Day 28: দাম-দর ও ভদ্র অনুরোধ — review teaching language, topic coverage and playlist quality.
-- M04 (দিন ২৩–৩০): দিকনির্দেশনা, যাতায়াত, কেনাকাটা ও মোবাইল পেমেন্ট / Day 28: দাম-দর ও ভদ্র অনুরোধ — confirm teaching language and approve OXvOKByfNNc
-- M04 (দিন ২৩–৩০): দিকনির্দেশনা, যাতায়াত, কেনাকাটা ও মোবাইল পেমেন্ট / Day 28: দাম-দর ও ভদ্র অনুরোধ — confirm teaching language and approve FgTDr7VEcPY
-- M04 (দিন ২৩–৩০): দিকনির্দেশনা, যাতায়াত, কেনাকাটা ও মোবাইল পেমেন্ট / Day 28: দাম-দর ও ভদ্র অনুরোধ — confirm teaching language and approve S6VfkLgETG8
-- M04 (দিন ২৩–৩০): দিকনির্দেশনা, যাতায়াত, কেনাকাটা ও মোবাইল পেমেন্ট / Day 29: হারানো জিনিস ও সাহায্য চাওয়া — review teaching language, topic coverage and playlist quality.
-- M04 (দিন ২৩–৩০): দিকনির্দেশনা, যাতায়াত, কেনাকাটা ও মোবাইল পেমেন্ট / Day 29: হারানো জিনিস ও সাহায্য চাওয়া — confirm teaching language and approve p5bkTvx-FQI
-- M04 (দিন ২৩–৩০): দিকনির্দেশনা, যাতায়াত, কেনাকাটা ও মোবাইল পেমেন্ট / Day 29: হারানো জিনিস ও সাহায্য চাওয়া — confirm teaching language and approve zqgjJIByvzQ
-- M04 (দিন ২৩–৩০): দিকনির্দেশনা, যাতায়াত, কেনাকাটা ও মোবাইল পেমেন্ট / Day 29: হারানো জিনিস ও সাহায্য চাওয়া — confirm teaching language and approve hZM05y1AUBQ
-- M04 (দিন ২৩–৩০): দিকনির্দেশনা, যাতায়াত, কেনাকাটা ও মোবাইল পেমেন্ট / Day 30: যাতায়াত ও কেনাকাটার রোলপ্লে — review teaching language, topic coverage and playlist quality.
-- M04 (দিন ২৩–৩০): দিকনির্দেশনা, যাতায়াত, কেনাকাটা ও মোবাইল পেমেন্ট / Day 30: যাতায়াত ও কেনাকাটার রোলপ্লে — confirm teaching language and approve -azkILWhIEw
-- M04 (দিন ২৩–৩০): দিকনির্দেশনা, যাতায়াত, কেনাকাটা ও মোবাইল পেমেন্ট / Day 30: যাতায়াত ও কেনাকাটার রোলপ্লে — confirm teaching language and approve IEFPcSfGL7Q
-- M04 (দিন ২৩–৩০): দিকনির্দেশনা, যাতায়াত, কেনাকাটা ও মোবাইল পেমেন্ট / Day 30: যাতায়াত ও কেনাকাটার রোলপ্লে — confirm teaching language and approve Tpp2FfQrHZg
-- M04 (দিন ২৩–৩০): দিকনির্দেশনা, যাতায়াত, কেনাকাটা ও মোবাইল পেমেন্ট / Day 30: যাতায়াত ও কেনাকাটার রোলপ্লে — confirm teaching language and approve z8fYuFH9Y7k
-- M04 (দিন ২৩–৩০): দিকনির্দেশনা, যাতায়াত, কেনাকাটা ও মোবাইল পেমেন্ট / Quiz 04: দিকনির্দেশনা, যাতায়াত, কেনাকাটা ও মোবাইল পেমেন্ট (৯০% গেট) — review the draft questions and confirm their educational accuracy.
-- M05 (দিন ৩১–৩৭): অ্যাসপেক্ট 了, 过 ও সময়কাল / Day 31: সম্পন্ন ক্রিয়া 了 — review teaching language, topic coverage and playlist quality.
-- M05 (দিন ৩১–৩৭): অ্যাসপেক্ট 了, 过 ও সময়কাল / Day 31: সম্পন্ন ক্রিয়া 了 — confirm teaching language and approve UJ0i4PQnpho
-- M05 (দিন ৩১–৩৭): অ্যাসপেক্ট 了, 过 ও সময়কাল / Day 31: সম্পন্ন ক্রিয়া 了 — confirm teaching language and approve NDKqFFLX49k
-- M05 (দিন ৩১–৩৭): অ্যাসপেক্ট 了, 过 ও সময়কাল / Day 31: সম্পন্ন ক্রিয়া 了 — confirm teaching language and approve lw_gWWcvssQ
-- M05 (দিন ৩১–৩৭): অ্যাসপেক্ট 了, 过 ও সময়কাল / Day 32: অবস্থা-পরিবর্তন 了 ও বাক্যশেষ 了 — review teaching language, topic coverage and playlist quality.
-- M05 (দিন ৩১–৩৭): অ্যাসপেক্ট 了, 过 ও সময়কাল / Day 32: অবস্থা-পরিবর্তন 了 ও বাক্যশেষ 了 — confirm teaching language and approve vyMmPgJTKrI
-- M05 (দিন ৩১–৩৭): অ্যাসপেক্ট 了, 过 ও সময়কাল / Day 32: অবস্থা-পরিবর্তন 了 ও বাক্যশেষ 了 — confirm teaching language and approve c_HguGswfKc
-- M05 (দিন ৩১–৩৭): অ্যাসপেক্ট 了, 过 ও সময়কাল / Day 32: অবস্থা-পরিবর্তন 了 ও বাক্যশেষ 了 — confirm teaching language and approve Nh_NGYXofHk
-- M05 (দিন ৩১–৩৭): অ্যাসপেক্ট 了, 过 ও সময়কাল / Day 33: অভিজ্ঞতাসূচক 过 — review teaching language, topic coverage and playlist quality.
-- M05 (দিন ৩১–৩৭): অ্যাসপেক্ট 了, 过 ও সময়কাল / Day 33: অভিজ্ঞতাসূচক 过 — confirm teaching language and approve RHDE2NJwSqw
-- M05 (দিন ৩১–৩৭): অ্যাসপেক্ট 了, 过 ও সময়কাল / Day 33: অভিজ্ঞতাসূচক 过 — confirm teaching language and approve 6Z6kHKwvcXE
-- M05 (দিন ৩১–৩৭): অ্যাসপেক্ট 了, 过 ও সময়কাল / Day 33: অভিজ্ঞতাসূচক 过 — confirm teaching language and approve KPZWYPN2pd8
-- M05 (দিন ৩১–৩৭): অ্যাসপেক্ট 了, 过 ও সময়কাল / Day 34: 了 বনাম 过 পার্থক্য — review teaching language, topic coverage and playlist quality.
-- M05 (দিন ৩১–৩৭): অ্যাসপেক্ট 了, 过 ও সময়কাল / Day 34: 了 বনাম 过 পার্থক্য — confirm teaching language and approve wK2tyrJEY4U
-- M05 (দিন ৩১–৩৭): অ্যাসপেক্ট 了, 过 ও সময়কাল / Day 34: 了 বনাম 过 পার্থক্য — confirm teaching language and approve l9ndbFraG2o
-- M05 (দিন ৩১–৩৭): অ্যাসপেক্ট 了, 过 ও সময়কাল / Day 34: 了 বনাম 过 পার্থক্য — confirm teaching language and approve 7m3TuwgalmU
-- M05 (দিন ৩১–৩৭): অ্যাসপেক্ট 了, 过 ও সময়কাল / Day 35: সময়কাল প্রকাশ ও 多久 — review teaching language, topic coverage and playlist quality.
-- M05 (দিন ৩১–৩৭): অ্যাসপেক্ট 了, 过 ও সময়কাল / Day 35: সময়কাল প্রকাশ ও 多久 — confirm teaching language and approve 0TYldJQSipk
-- M05 (দিন ৩১–৩৭): অ্যাসপেক্ট 了, 过 ও সময়কাল / Day 35: সময়কাল প্রকাশ ও 多久 — confirm teaching language and approve dgRelCW6EYE
-- M05 (দিন ৩১–৩৭): অ্যাসপেক্ট 了, 过 ও সময়কাল / Day 35: সময়কাল প্রকাশ ও 多久 — confirm teaching language and approve wXP-n_Rdv_U
-- M05 (দিন ৩১–৩৭): অ্যাসপেক্ট 了, 过 ও সময়কাল / Day 36: অতীত অভিজ্ঞতা নিয়ে কথা বলা — review teaching language, topic coverage and playlist quality.
-- M05 (দিন ৩১–৩৭): অ্যাসপেক্ট 了, 过 ও সময়কাল / Day 36: অতীত অভিজ্ঞতা নিয়ে কথা বলা — confirm teaching language and approve ynjZYTK28HI
-- M05 (দিন ৩১–৩৭): অ্যাসপেক্ট 了, 过 ও সময়কাল / Day 36: অতীত অভিজ্ঞতা নিয়ে কথা বলা — confirm teaching language and approve JK8nXWkBwbM
-- M05 (দিন ৩১–৩৭): অ্যাসপেক্ট 了, 过 ও সময়কাল / Day 36: অতীত অভিজ্ঞতা নিয়ে কথা বলা — confirm teaching language and approve _UxECPYSWVs
-- M05 (দিন ৩১–৩৭): অ্যাসপেক্ট 了, 过 ও সময়কাল / Day 37: অ্যাসপেক্ট পার্টিকেল সাবলীলতা ড্রিল — review teaching language, topic coverage and playlist quality.
-- M05 (দিন ৩১–৩৭): অ্যাসপেক্ট 了, 过 ও সময়কাল / Day 37: অ্যাসপেক্ট পার্টিকেল সাবলীলতা ড্রিল — confirm teaching language and approve tY-ApsBmGxU
-- M05 (দিন ৩১–৩৭): অ্যাসপেক্ট 了, 过 ও সময়কাল / Day 37: অ্যাসপেক্ট পার্টিকেল সাবলীলতা ড্রিল — confirm teaching language and approve VX3j94qVXGs
-- M05 (দিন ৩১–৩৭): অ্যাসপেক্ট 了, 过 ও সময়কাল / Day 37: অ্যাসপেক্ট পার্টিকেল সাবলীলতা ড্রিল — confirm teaching language and approve K_NJYlYrqEc
-- M05 (দিন ৩১–৩৭): অ্যাসপেক্ট 了, 过 ও সময়কাল / Quiz 05: অ্যাসপেক্ট 了, 过 ও সময়কাল (৯০% গেট) — review the draft questions and confirm their educational accuracy.
-- M06 (দিন ৩৮–৪৫): 的 মডিফায়ার, বর্ণনা ও ডাক্তার দেখানো / Day 38: 的 মডিফায়ার ও অধিকার — review teaching language, topic coverage and playlist quality.
-- M06 (দিন ৩৮–৪৫): 的 মডিফায়ার, বর্ণনা ও ডাক্তার দেখানো / Day 38: 的 মডিফায়ার ও অধিকার — confirm teaching language and approve aQ7EPnd4m2w
-- M06 (দিন ৩৮–৪৫): 的 মডিফায়ার, বর্ণনা ও ডাক্তার দেখানো / Day 38: 的 মডিফায়ার ও অধিকার — confirm teaching language and approve sEveOgJn7JA
-- M06 (দিন ৩৮–৪৫): 的 মডিফায়ার, বর্ণনা ও ডাক্তার দেখানো / Day 38: 的 মডিফায়ার ও অধিকার — confirm teaching language and approve eRU8OhH4kbE
-- M06 (দিন ৩৮–৪৫): 的 মডিফায়ার, বর্ণনা ও ডাক্তার দেখানো / Day 38: 的 মডিফায়ার ও অধিকার — confirm teaching language and approve OH0XxOOji4s
-- M06 (দিন ৩৮–৪৫): 的 মডিফায়ার, বর্ণনা ও ডাক্তার দেখানো / Day 38: 的 মডিফায়ার ও অধিকার — confirm teaching language and approve V9jX3VYAIco
-- M06 (দিন ৩৮–৪৫): 的 মডিফায়ার, বর্ণনা ও ডাক্তার দেখানো / Day 39: মানুষের চেহারা ও ব্যক্তিত্ব বর্ণনা — review teaching language, topic coverage and playlist quality.
-- M06 (দিন ৩৮–৪৫): 的 মডিফায়ার, বর্ণনা ও ডাক্তার দেখানো / Day 39: মানুষের চেহারা ও ব্যক্তিত্ব বর্ণনা — confirm teaching language and approve AWV7_-wZ3EY
-- M06 (দিন ৩৮–৪৫): 的 মডিফায়ার, বর্ণনা ও ডাক্তার দেখানো / Day 39: মানুষের চেহারা ও ব্যক্তিত্ব বর্ণনা — confirm teaching language and approve RZVSZhKngvI
-- M06 (দিন ৩৮–৪৫): 的 মডিফায়ার, বর্ণনা ও ডাক্তার দেখানো / Day 39: মানুষের চেহারা ও ব্যক্তিত্ব বর্ণনা — confirm teaching language and approve 9xkCN4hNyAo
-- M06 (দিন ৩৮–৪৫): 的 মডিফায়ার, বর্ণনা ও ডাক্তার দেখানো / Day 40: স্থান ও বস্তুর বর্ণনা — review teaching language, topic coverage and playlist quality.
-- M06 (দিন ৩৮–৪৫): 的 মডিফায়ার, বর্ণনা ও ডাক্তার দেখানো / Day 40: স্থান ও বস্তুর বর্ণনা — confirm teaching language and approve w3oZ2rJ7Qa0
-- M06 (দিন ৩৮–৪৫): 的 মডিফায়ার, বর্ণনা ও ডাক্তার দেখানো / Day 40: স্থান ও বস্তুর বর্ণনা — confirm teaching language and approve a7rdoqBeAwU
-- M06 (দিন ৩৮–৪৫): 的 মডিফায়ার, বর্ণনা ও ডাক্তার দেখানো / Day 40: স্থান ও বস্তুর বর্ণনা — confirm teaching language and approve frQ2FvmB2AA
-- M06 (দিন ৩৮–৪৫): 的 মডিফায়ার, বর্ণনা ও ডাক্তার দেখানো / Day 41: ডাক্তার ও ফার্মেসি ভিজিটের বাক্য — review teaching language, topic coverage and playlist quality.
-- M06 (দিন ৩৮–৪৫): 的 মডিফায়ার, বর্ণনা ও ডাক্তার দেখানো / Day 41: ডাক্তার ও ফার্মেসি ভিজিটের বাক্য — confirm teaching language and approve 22l63-lVTKg
-- M06 (দিন ৩৮–৪৫): 的 মডিফায়ার, বর্ণনা ও ডাক্তার দেখানো / Day 41: ডাক্তার ও ফার্মেসি ভিজিটের বাক্য — confirm teaching language and approve Eb14AfOBpXs
-- M06 (দিন ৩৮–৪৫): 的 মডিফায়ার, বর্ণনা ও ডাক্তার দেখানো / Day 41: ডাক্তার ও ফার্মেসি ভিজিটের বাক্য — confirm teaching language and approve 7i64qnNQiMk
-- M06 (দিন ৩৮–৪৫): 的 মডিফায়ার, বর্ণনা ও ডাক্তার দেখানো / Day 41: ডাক্তার ও ফার্মেসি ভিজিটের বাক্য — confirm teaching language and approve a-ARz17dslo
-- M06 (দিন ৩৮–৪৫): 的 মডিফায়ার, বর্ণনা ও ডাক্তার দেখানো / Day 42: স্বাস্থ্য উপসর্গ ও পরামর্শ — review teaching language, topic coverage and playlist quality.
-- M06 (দিন ৩৮–৪৫): 的 মডিফায়ার, বর্ণনা ও ডাক্তার দেখানো / Day 42: স্বাস্থ্য উপসর্গ ও পরামর্শ — confirm teaching language and approve XugfcbhkLAA
-- M06 (দিন ৩৮–৪৫): 的 মডিফায়ার, বর্ণনা ও ডাক্তার দেখানো / Day 42: স্বাস্থ্য উপসর্গ ও পরামর্শ — confirm teaching language and approve ZV-7tQXXkH4
-- M06 (দিন ৩৮–৪৫): 的 মডিফায়ার, বর্ণনা ও ডাক্তার দেখানো / Day 42: স্বাস্থ্য উপসর্গ ও পরামর্শ — confirm teaching language and approve WKid6KSbHkM
-- M06 (দিন ৩৮–৪৫): 的 মডিফায়ার, বর্ণনা ও ডাক্তার দেখানো / Day 43: Professor Tou-এর সাথে বর্ণনার স্পারিং — review teaching language, topic coverage and playlist quality.
-- M06 (দিন ৩৮–৪৫): 的 মডিফায়ার, বর্ণনা ও ডাক্তার দেখানো / Day 43: Professor Tou-এর সাথে বর্ণনার স্পারিং — confirm teaching language and approve eU9R0IPpaRo
-- M06 (দিন ৩৮–৪৫): 的 মডিফায়ার, বর্ণনা ও ডাক্তার দেখানো / Day 43: Professor Tou-এর সাথে বর্ণনার স্পারিং — confirm teaching language and approve 1OxVNGgeIxM
-- M06 (দিন ৩৮–৪৫): 的 মডিফায়ার, বর্ণনা ও ডাক্তার দেখানো / Day 43: Professor Tou-এর সাথে বর্ণনার স্পারিং — confirm teaching language and approve LlQQZfEAJ_I
-- M06 (দিন ৩৮–৪৫): 的 মডিফায়ার, বর্ণনা ও ডাক্তার দেখানো / Day 44: অতীত স্বাস্থ্য ভিজিট আবার বলা — review teaching language, topic coverage and playlist quality.
-- M06 (দিন ৩৮–৪৫): 的 মডিফায়ার, বর্ণনা ও ডাক্তার দেখানো / Day 44: অতীত স্বাস্থ্য ভিজিট আবার বলা — confirm teaching language and approve CKyZmPTE5Do
-- M06 (দিন ৩৮–৪৫): 的 মডিফায়ার, বর্ণনা ও ডাক্তার দেখানো / Day 44: অতীত স্বাস্থ্য ভিজিট আবার বলা — confirm teaching language and approve o44tIy8fcCE
-- M06 (দিন ৩৮–৪৫): 的 মডিফায়ার, বর্ণনা ও ডাক্তার দেখানো / Day 44: অতীত স্বাস্থ্য ভিজিট আবার বলা — confirm teaching language and approve rTou0bU411o
-- M06 (দিন ৩৮–৪৫): 的 মডিফায়ার, বর্ণনা ও ডাক্তার দেখানো / Day 44: অতীত স্বাস্থ্য ভিজিট আবার বলা — confirm teaching language and approve 5VyCgNqOyxE
-- M06 (দিন ৩৮–৪৫): 的 মডিফায়ার, বর্ণনা ও ডাক্তার দেখানো / Day 45: বর্ণনা ও স্বাস্থ্য রোলপ্লে — review teaching language, topic coverage and playlist quality.
-- M06 (দিন ৩৮–৪৫): 的 মডিফায়ার, বর্ণনা ও ডাক্তার দেখানো / Day 45: বর্ণনা ও স্বাস্থ্য রোলপ্লে — confirm teaching language and approve JjiJu5KjZ_4
-- M06 (দিন ৩৮–৪৫): 的 মডিফায়ার, বর্ণনা ও ডাক্তার দেখানো / Day 45: বর্ণনা ও স্বাস্থ্য রোলপ্লে — confirm teaching language and approve wWgkxn3PPrU
-- M06 (দিন ৩৮–৪৫): 的 মডিফায়ার, বর্ণনা ও ডাক্তার দেখানো / Day 45: বর্ণনা ও স্বাস্থ্য রোলপ্লে — confirm teaching language and approve eYYi1m2guUk
-- M06 (দিন ৩৮–৪৫): 的 মডিফায়ার, বর্ণনা ও ডাক্তার দেখানো / Quiz 06: 的 মডিফায়ার, বর্ণনা ও ডাক্তার দেখানো (৯০% গেট) — review the draft questions and confirm their educational accuracy.
-- M07 (দিন ৪৬–৫২): কমপ্লিমেন্ট ও মোডাল ক্রিয়া / Day 46: রেজাল্টেটিভ কমপ্লিমেন্ট 完/到/好/见 — review teaching language, topic coverage and playlist quality.
-- M07 (দিন ৪৬–৫২): কমপ্লিমেন্ট ও মোডাল ক্রিয়া / Day 46: রেজাল্টেটিভ কমপ্লিমেন্ট 完/到/好/见 — confirm teaching language and approve Y_CPDczYTUM
-- M07 (দিন ৪৬–৫২): কমপ্লিমেন্ট ও মোডাল ক্রিয়া / Day 46: রেজাল্টেটিভ কমপ্লিমেন্ট 完/到/好/见 — confirm teaching language and approve y38iIPBLcik
-- M07 (দিন ৪৬–৫২): কমপ্লিমেন্ট ও মোডাল ক্রিয়া / Day 46: রেজাল্টেটিভ কমপ্লিমেন্ট 完/到/好/见 — confirm teaching language and approve aoE6WvN50qw
-- M07 (দিন ৪৬–৫২): কমপ্লিমেন্ট ও মোডাল ক্রিয়া / Day 47: ডিরেকশনাল কমপ্লিমেন্ট 来/去/上/下 — review teaching language, topic coverage and playlist quality.
-- M07 (দিন ৪৬–৫২): কমপ্লিমেন্ট ও মোডাল ক্রিয়া / Day 47: ডিরেকশনাল কমপ্লিমেন্ট 来/去/上/下 — confirm teaching language and approve Kyr0L8JZQao
-- M07 (দিন ৪৬–৫২): কমপ্লিমেন্ট ও মোডাল ক্রিয়া / Day 47: ডিরেকশনাল কমপ্লিমেন্ট 来/去/上/下 — confirm teaching language and approve hAx7rv3aGRE
-- M07 (দিন ৪৬–৫২): কমপ্লিমেন্ট ও মোডাল ক্রিয়া / Day 47: ডিরেকশনাল কমপ্লিমেন্ট 来/去/上/下 — confirm teaching language and approve 9HSVZKIbn5Y
-- M07 (দিন ৪৬–৫২): কমপ্লিমেন্ট ও মোডাল ক্রিয়া / Day 47: ডিরেকশনাল কমপ্লিমেন্ট 来/去/上/下 — confirm teaching language and approve U6Shead8n0I
-- M07 (দিন ৪৬–৫২): কমপ্লিমেন্ট ও মোডাল ক্রিয়া / Day 47: ডিরেকশনাল কমপ্লিমেন্ট 来/去/上/下 — confirm teaching language and approve EWAbGU3CB0M
-- M07 (দিন ৪৬–৫২): কমপ্লিমেন্ট ও মোডাল ক্রিয়া / Day 47: ডিরেকশনাল কমপ্লিমেন্ট 来/去/上/下 — confirm teaching language and approve sMG8gdUIwaI
-- M07 (দিন ৪৬–৫২): কমপ্লিমেন্ট ও মোডাল ক্রিয়া / Day 48: পটেনশিয়াল কমপ্লিমেন্ট 得/不 — review teaching language, topic coverage and playlist quality.
-- M07 (দিন ৪৬–৫২): কমপ্লিমেন্ট ও মোডাল ক্রিয়া / Day 48: পটেনশিয়াল কমপ্লিমেন্ট 得/不 — confirm teaching language and approve IZrysoLuilQ
-- M07 (দিন ৪৬–৫২): কমপ্লিমেন্ট ও মোডাল ক্রিয়া / Day 48: পটেনশিয়াল কমপ্লিমেন্ট 得/不 — confirm teaching language and approve oGQO1IkOVxQ
-- M07 (দিন ৪৬–৫২): কমপ্লিমেন্ট ও মোডাল ক্রিয়া / Day 48: পটেনশিয়াল কমপ্লিমেন্ট 得/不 — confirm teaching language and approve 2RsLdsVY-JI
-- M07 (দিন ৪৬–৫২): কমপ্লিমেন্ট ও মোডাল ক্রিয়া / Day 48: পটেনশিয়াল কমপ্লিমেন্ট 得/不 — confirm teaching language and approve g2kiiYJ2tOE
-- M07 (দিন ৪৬–৫২): কমপ্লিমেন্ট ও মোডাল ক্রিয়া / Day 49: মোডাল ক্রিয়া 会, 能, 可以 — review teaching language, topic coverage and playlist quality.
-- M07 (দিন ৪৬–৫২): কমপ্লিমেন্ট ও মোডাল ক্রিয়া / Day 49: মোডাল ক্রিয়া 会, 能, 可以 — confirm teaching language and approve wqOS8FTxpFs
-- M07 (দিন ৪৬–৫২): কমপ্লিমেন্ট ও মোডাল ক্রিয়া / Day 49: মোডাল ক্রিয়া 会, 能, 可以 — confirm teaching language and approve twmLX_CX9iM
-- M07 (দিন ৪৬–৫২): কমপ্লিমেন্ট ও মোডাল ক্রিয়া / Day 49: মোডাল ক্রিয়া 会, 能, 可以 — confirm teaching language and approve eU_XKjpQHaw
-- M07 (দিন ৪৬–৫২): কমপ্লিমেন্ট ও মোডাল ক্রিয়া / Day 50: অনুমতি চাওয়া ও অনুরোধ করা — review teaching language, topic coverage and playlist quality.
-- M07 (দিন ৪৬–৫২): কমপ্লিমেন্ট ও মোডাল ক্রিয়া / Day 50: অনুমতি চাওয়া ও অনুরোধ করা — confirm teaching language and approve NQ2DfzKx6HE
-- M07 (দিন ৪৬–৫২): কমপ্লিমেন্ট ও মোডাল ক্রিয়া / Day 50: অনুমতি চাওয়া ও অনুরোধ করা — confirm teaching language and approve adSjM8a3uLk
-- M07 (দিন ৪৬–৫২): কমপ্লিমেন্ট ও মোডাল ক্রিয়া / Day 50: অনুমতি চাওয়া ও অনুরোধ করা — confirm teaching language and approve 2xuq3VReJhg
-- M07 (দিন ৪৬–৫২): কমপ্লিমেন্ট ও মোডাল ক্রিয়া / Day 50: অনুমতি চাওয়া ও অনুরোধ করা — confirm teaching language and approve BRlTnNagpgU
-- M07 (দিন ৪৬–৫২): কমপ্লিমেন্ট ও মোডাল ক্রিয়া / Day 51: সামর্থ্য ও সম্ভাবনার কথোপকথন — review teaching language, topic coverage and playlist quality.
-- M07 (দিন ৪৬–৫২): কমপ্লিমেন্ট ও মোডাল ক্রিয়া / Day 51: সামর্থ্য ও সম্ভাবনার কথোপকথন — confirm teaching language and approve gzhCqzAzsVs
-- M07 (দিন ৪৬–৫২): কমপ্লিমেন্ট ও মোডাল ক্রিয়া / Day 51: সামর্থ্য ও সম্ভাবনার কথোপকথন — confirm teaching language and approve 4unsXW4nSuw
-- M07 (দিন ৪৬–৫২): কমপ্লিমেন্ট ও মোডাল ক্রিয়া / Day 51: সামর্থ্য ও সম্ভাবনার কথোপকথন — confirm teaching language and approve s6VrcgOrQds
-- M07 (দিন ৪৬–৫২): কমপ্লিমেন্ট ও মোডাল ক্রিয়া / Day 52: কমপ্লিমেন্ট ও মোডাল রোলপ্লে — review teaching language, topic coverage and playlist quality.
-- M07 (দিন ৪৬–৫২): কমপ্লিমেন্ট ও মোডাল ক্রিয়া / Day 52: কমপ্লিমেন্ট ও মোডাল রোলপ্লে — confirm teaching language and approve NBWzX8KFLqs
-- M07 (দিন ৪৬–৫২): কমপ্লিমেন্ট ও মোডাল ক্রিয়া / Day 52: কমপ্লিমেন্ট ও মোডাল রোলপ্লে — confirm teaching language and approve eWvaXYGiX2A
-- M07 (দিন ৪৬–৫২): কমপ্লিমেন্ট ও মোডাল ক্রিয়া / Day 52: কমপ্লিমেন্ট ও মোডাল রোলপ্লে — confirm teaching language and approve yN-WKqCgKJU
-- M07 (দিন ৪৬–৫২): কমপ্লিমেন্ট ও মোডাল ক্রিয়া / Day 52: কমপ্লিমেন্ট ও মোডাল রোলপ্লে — confirm teaching language and approve sJa4FFwH-MQ
-- M07 (দিন ৪৬–৫২): কমপ্লিমেন্ট ও মোডাল ক্রিয়া / Quiz 07: কমপ্লিমেন্ট ও মোডাল ক্রিয়া (৯০% গেট) — review the draft questions and confirm their educational accuracy.
-- M08 (দিন ৫৩–৬০): তুলনা, সংযোগ শব্দ ও মতামত / Day 53: তুলনা 比 — review teaching language, topic coverage and playlist quality.
-- M08 (দিন ৫৩–৬০): তুলনা, সংযোগ শব্দ ও মতামত / Day 53: তুলনা 比 — confirm teaching language and approve zjNk6BBprgE
-- M08 (দিন ৫৩–৬০): তুলনা, সংযোগ শব্দ ও মতামত / Day 53: তুলনা 比 — confirm teaching language and approve UiaeozYJI7o
-- M08 (দিন ৫৩–৬০): তুলনা, সংযোগ শব্দ ও মতামত / Day 53: তুলনা 比 — confirm teaching language and approve zirpSUbFIC4
-- M08 (দিন ৫৩–৬০): তুলনা, সংযোগ শব্দ ও মতামত / Day 54: নেতিবাচক তুলনা 没有 — review teaching language, topic coverage and playlist quality.
-- M08 (দিন ৫৩–৬০): তুলনা, সংযোগ শব্দ ও মতামত / Day 54: নেতিবাচক তুলনা 没有 — confirm teaching language and approve urj4ZjerieQ
-- M08 (দিন ৫৩–৬০): তুলনা, সংযোগ শব্দ ও মতামত / Day 54: নেতিবাচক তুলনা 没有 — confirm teaching language and approve M9kYM8CE0BI
-- M08 (দিন ৫৩–৬০): তুলনা, সংযোগ শব্দ ও মতামত / Day 54: নেতিবাচক তুলনা 没有 — confirm teaching language and approve g1336RslVv8
-- M08 (দিন ৫৩–৬০): তুলনা, সংযোগ শব্দ ও মতামত / Day 54: নেতিবাচক তুলনা 没有 — confirm teaching language and approve izW28xBzf08
-- M08 (দিন ৫৩–৬০): তুলনা, সংযোগ শব্দ ও মতামত / Day 55: সমানতা 一样 ও 不如 — review teaching language, topic coverage and playlist quality.
-- M08 (দিন ৫৩–৬০): তুলনা, সংযোগ শব্দ ও মতামত / Day 55: সমানতা 一样 ও 不如 — confirm teaching language and approve oK3ycuBEyNg
-- M08 (দিন ৫৩–৬০): তুলনা, সংযোগ শব্দ ও মতামত / Day 55: সমানতা 一样 ও 不如 — confirm teaching language and approve SpNOwk6DGps
-- M08 (দিন ৫৩–৬০): তুলনা, সংযোগ শব্দ ও মতামত / Day 55: সমানতা 一样 ও 不如 — confirm teaching language and approve pB8c8rtrjDA
-- M08 (দিন ৫৩–৬০): তুলনা, সংযোগ শব্দ ও মতামত / Day 56: সংযোগ শব্দ 因为/所以/但是 — review teaching language, topic coverage and playlist quality.
-- M08 (দিন ৫৩–৬০): তুলনা, সংযোগ শব্দ ও মতামত / Day 56: সংযোগ শব্দ 因为/所以/但是 — confirm teaching language and approve 7w9VCOUJb64
-- M08 (দিন ৫৩–৬০): তুলনা, সংযোগ শব্দ ও মতামত / Day 56: সংযোগ শব্দ 因为/所以/但是 — confirm teaching language and approve zhkZlTreg5M
-- M08 (দিন ৫৩–৬০): তুলনা, সংযোগ শব্দ ও মতামত / Day 56: সংযোগ শব্দ 因为/所以/但是 — confirm teaching language and approve DRGIAglGDIY
-- M08 (দিন ৫৩–৬০): তুলনা, সংযোগ শব্দ ও মতামত / Day 57: কারণ ও ফল যোগ করা — review teaching language, topic coverage and playlist quality.
-- M08 (দিন ৫৩–৬০): তুলনা, সংযোগ শব্দ ও মতামত / Day 57: কারণ ও ফল যোগ করা — confirm teaching language and approve c7_lEFm9dsk
-- M08 (দিন ৫৩–৬০): তুলনা, সংযোগ শব্দ ও মতামত / Day 57: কারণ ও ফল যোগ করা — confirm teaching language and approve Lde7eDI6un0
-- M08 (দিন ৫৩–৬০): তুলনা, সংযোগ শব্দ ও মতামত / Day 57: কারণ ও ফল যোগ করা — confirm teaching language and approve DQj3vuVSL-Y
-- M08 (দিন ৫৩–৬০): তুলনা, সংযোগ শব্দ ও মতামত / Day 57: কারণ ও ফল যোগ করা — confirm teaching language and approve JWsQNAtJfd0
-- M08 (দিন ৫৩–৬০): তুলনা, সংযোগ শব্দ ও মতামত / Day 58: ভদ্র ভিন্নমতের phrase — review teaching language, topic coverage and playlist quality.
-- M08 (দিন ৫৩–৬০): তুলনা, সংযোগ শব্দ ও মতামত / Day 58: ভদ্র ভিন্নমতের phrase — confirm teaching language and approve C9UEltrmuDw
-- M08 (দিন ৫৩–৬০): তুলনা, সংযোগ শব্দ ও মতামত / Day 58: ভদ্র ভিন্নমতের phrase — confirm teaching language and approve ed-6s8sEZA0
-- M08 (দিন ৫৩–৬০): তুলনা, সংযোগ শব্দ ও মতামত / Day 58: ভদ্র ভিন্নমতের phrase — confirm teaching language and approve _tRKOZBEq_M
-- M08 (দিন ৫৩–৬০): তুলনা, সংযোগ শব্দ ও মতামত / Day 59: মতামত প্রকাশ ও সমর্থন — review teaching language, topic coverage and playlist quality.
-- M08 (দিন ৫৩–৬০): তুলনা, সংযোগ শব্দ ও মতামত / Day 59: মতামত প্রকাশ ও সমর্থন — confirm teaching language and approve PmgRdEXFniA
-- M08 (দিন ৫৩–৬০): তুলনা, সংযোগ শব্দ ও মতামত / Day 59: মতামত প্রকাশ ও সমর্থন — confirm teaching language and approve _Ahnv7mAthc
-- M08 (দিন ৫৩–৬০): তুলনা, সংযোগ শব্দ ও মতামত / Day 59: মতামত প্রকাশ ও সমর্থন — confirm teaching language and approve ZhggrT9hIy4
-- M08 (দিন ৫৩–৬০): তুলনা, সংযোগ শব্দ ও মতামত / Day 59: মতামত প্রকাশ ও সমর্থন — confirm teaching language and approve 1BQVeka1BMU
-- M08 (দিন ৫৩–৬০): তুলনা, সংযোগ শব্দ ও মতামত / Day 60: তুলনা ও মতামত বিতর্ক — review teaching language, topic coverage and playlist quality.
-- M08 (দিন ৫৩–৬০): তুলনা, সংযোগ শব্দ ও মতামত / Day 60: তুলনা ও মতামত বিতর্ক — confirm teaching language and approve 6vnmdHW6Wp4
-- M08 (দিন ৫৩–৬০): তুলনা, সংযোগ শব্দ ও মতামত / Day 60: তুলনা ও মতামত বিতর্ক — confirm teaching language and approve T_kOtqtCFcQ
-- M08 (দিন ৫৩–৬০): তুলনা, সংযোগ শব্দ ও মতামত / Day 60: তুলনা ও মতামত বিতর্ক — confirm teaching language and approve HEHzG4r48fE
-- M08 (দিন ৫৩–৬০): তুলনা, সংযোগ শব্দ ও মতামত / Quiz 08: তুলনা, সংযোগ শব্দ ও মতামত (৯০% গেট) — review the draft questions and confirm their educational accuracy.
-- M09 (দিন ৬১–৬৭): 把, 被 ও ধারাবাহিক সংযোগ শব্দ / Day 61: 把 ডিসপোজাল গঠন — review teaching language, topic coverage and playlist quality.
-- M09 (দিন ৬১–৬৭): 把, 被 ও ধারাবাহিক সংযোগ শব্দ / Day 61: 把 ডিসপোজাল গঠন — confirm teaching language and approve RZEYLKutXpc
-- M09 (দিন ৬১–৬৭): 把, 被 ও ধারাবাহিক সংযোগ শব্দ / Day 61: 把 ডিসপোজাল গঠন — confirm teaching language and approve -RL9TIIqyhE
-- M09 (দিন ৬১–৬৭): 把, 被 ও ধারাবাহিক সংযোগ শব্দ / Day 61: 把 ডিসপোজাল গঠন — confirm teaching language and approve wOn3ohCnmC0
-- M09 (দিন ৬১–৬৭): 把, 被 ও ধারাবাহিক সংযোগ শব্দ / Day 61: 把 ডিসপোজাল গঠন — confirm teaching language and approve RCQPPl5K1gY
-- M09 (দিন ৬১–৬৭): 把, 被 ও ধারাবাহিক সংযোগ শব্দ / Day 61: 把 ডিসপোজাল গঠন — confirm teaching language and approve Kl0zTx8nK1A
-- M09 (দিন ৬১–৬৭): 把, 被 ও ধারাবাহিক সংযোগ শব্দ / Day 62: রেজাল্টেটিভ কমপ্লিমেন্টসহ 把 — review teaching language, topic coverage and playlist quality.
-- M09 (দিন ৬১–৬৭): 把, 被 ও ধারাবাহিক সংযোগ শব্দ / Day 62: রেজাল্টেটিভ কমপ্লিমেন্টসহ 把 — confirm teaching language and approve mO9ZBZj5eGs
-- M09 (দিন ৬১–৬৭): 把, 被 ও ধারাবাহিক সংযোগ শব্দ / Day 62: রেজাল্টেটিভ কমপ্লিমেন্টসহ 把 — confirm teaching language and approve hwHYOUZdkFk
-- M09 (দিন ৬১–৬৭): 把, 被 ও ধারাবাহিক সংযোগ শব্দ / Day 62: রেজাল্টেটিভ কমপ্লিমেন্টসহ 把 — confirm teaching language and approve iW7aQ5yNiVg
-- M09 (দিন ৬১–৬৭): 把, 被 ও ধারাবাহিক সংযোগ শব্দ / Day 62: রেজাল্টেটিভ কমপ্লিমেন্টসহ 把 — confirm teaching language and approve x12Iju_7kNE
-- M09 (দিন ৬১–৬৭): 把, 被 ও ধারাবাহিক সংযোগ শব্দ / Day 62: রেজাল্টেটিভ কমপ্লিমেন্টসহ 把 — confirm teaching language and approve xk8uPC_1s9o
-- M09 (দিন ৬১–৬৭): 把, 被 ও ধারাবাহিক সংযোগ শব্দ / Day 62: রেজাল্টেটিভ কমপ্লিমেন্টসহ 把 — confirm teaching language and approve abpkklCQJJc
-- M09 (দিন ৬১–৬৭): 把, 被 ও ধারাবাহিক সংযোগ শব্দ / Day 63: প্যাসিভ 被 গঠন — review teaching language, topic coverage and playlist quality.
-- M09 (দিন ৬১–৬৭): 把, 被 ও ধারাবাহিক সংযোগ শব্দ / Day 63: প্যাসিভ 被 গঠন — confirm teaching language and approve 5VzCDfUbFsw
-- M09 (দিন ৬১–৬৭): 把, 被 ও ধারাবাহিক সংযোগ শব্দ / Day 63: প্যাসিভ 被 গঠন — confirm teaching language and approve rG3bkzTTvjs
-- M09 (দিন ৬১–৬৭): 把, 被 ও ধারাবাহিক সংযোগ শব্দ / Day 63: প্যাসিভ 被 গঠন — confirm teaching language and approve SQUTQHW3ToA
-- M09 (দিন ৬১–৬৭): 把, 被 ও ধারাবাহিক সংযোগ শব্দ / Day 63: প্যাসিভ 被 গঠন — confirm teaching language and approve D259UTSparM
-- M09 (দিন ৬১–৬৭): 把, 被 ও ধারাবাহিক সংযোগ শব্দ / Day 64: বর্ণনায় 被-এর ব্যবহার — review teaching language, topic coverage and playlist quality.
-- M09 (দিন ৬১–৬৭): 把, 被 ও ধারাবাহিক সংযোগ শব্দ / Day 64: বর্ণনায় 被-এর ব্যবহার — confirm teaching language and approve UnQseY_lnxo
-- M09 (দিন ৬১–৬৭): 把, 被 ও ধারাবাহিক সংযোগ শব্দ / Day 64: বর্ণনায় 被-এর ব্যবহার — confirm teaching language and approve utF5ec4VxSU
-- M09 (দিন ৬১–৬৭): 把, 被 ও ধারাবাহিক সংযোগ শব্দ / Day 64: বর্ণনায় 被-এর ব্যবহার — confirm teaching language and approve oMo4oPeQogU
-- M09 (দিন ৬১–৬৭): 把, 被 ও ধারাবাহিক সংযোগ শব্দ / Day 64: বর্ণনায় 被-এর ব্যবহার — confirm teaching language and approve Spqr3oZ6qq8
-- M09 (দিন ৬১–৬৭): 把, 被 ও ধারাবাহিক সংযোগ শব্দ / Day 65: ধারাবাহিক সংযোগ 先/然后/再/最后 — review teaching language, topic coverage and playlist quality.
-- M09 (দিন ৬১–৬৭): 把, 被 ও ধারাবাহিক সংযোগ শব্দ / Day 65: ধারাবাহিক সংযোগ 先/然后/再/最后 — confirm teaching language and approve Y08MYLjZ2cQ
-- M09 (দিন ৬১–৬৭): 把, 被 ও ধারাবাহিক সংযোগ শব্দ / Day 65: ধারাবাহিক সংযোগ 先/然后/再/最后 — confirm teaching language and approve SP1a6BhfQUM
-- M09 (দিন ৬১–৬৭): 把, 被 ও ধারাবাহিক সংযোগ শব্দ / Day 65: ধারাবাহিক সংযোগ 先/然后/再/最后 — confirm teaching language and approve V6sHY25CAqg
-- M09 (দিন ৬১–৬৭): 把, 被 ও ধারাবাহিক সংযোগ শব্দ / Day 65: ধারাবাহিক সংযোগ 先/然后/再/最后 — confirm teaching language and approve zDecw2XeTYs
-- M09 (দিন ৬১–৬৭): 把, 被 ও ধারাবাহিক সংযোগ শব্দ / Day 65: ধারাবাহিক সংযোগ 先/然后/再/最后 — confirm teaching language and approve y6Be7umfs9s
-- M09 (দিন ৬১–৬৭): 把, 被 ও ধারাবাহিক সংযোগ শব্দ / Day 65: ধারাবাহিক সংযোগ 先/然后/再/最后 — confirm teaching language and approve vFUNSUp5A_8
-- M09 (দিন ৬১–৬৭): 把, 被 ও ধারাবাহিক সংযোগ শব্দ / Day 66: গল্পের ধারাক্রম অনুশীলন — review teaching language, topic coverage and playlist quality.
-- M09 (দিন ৬১–৬৭): 把, 被 ও ধারাবাহিক সংযোগ শব্দ / Day 66: গল্পের ধারাক্রম অনুশীলন — confirm teaching language and approve JFx7pJTVnYo
-- M09 (দিন ৬১–৬৭): 把, 被 ও ধারাবাহিক সংযোগ শব্দ / Day 66: গল্পের ধারাক্রম অনুশীলন — confirm teaching language and approve nPLlDmH1Quc
-- M09 (দিন ৬১–৬৭): 把, 被 ও ধারাবাহিক সংযোগ শব্দ / Day 66: গল্পের ধারাক্রম অনুশীলন — confirm teaching language and approve 5uHigSJzjqA
-- M09 (দিন ৬১–৬৭): 把, 被 ও ধারাবাহিক সংযোগ শব্দ / Day 66: গল্পের ধারাক্রম অনুশীলন — confirm teaching language and approve cWSV9l1ey8s
-- M09 (দিন ৬১–৬৭): 把, 被 ও ধারাবাহিক সংযোগ শব্দ / Day 67: 把/被 রূপান্তর ড্রিল — review teaching language, topic coverage and playlist quality.
-- M09 (দিন ৬১–৬৭): 把, 被 ও ধারাবাহিক সংযোগ শব্দ / Day 67: 把/被 রূপান্তর ড্রিল — confirm teaching language and approve DDWguu4a2oI
-- M09 (দিন ৬১–৬৭): 把, 被 ও ধারাবাহিক সংযোগ শব্দ / Day 67: 把/被 রূপান্তর ড্রিল — confirm teaching language and approve smPzmd-NRWY
-- M09 (দিন ৬১–৬৭): 把, 被 ও ধারাবাহিক সংযোগ শব্দ / Day 67: 把/被 রূপান্তর ড্রিল — confirm teaching language and approve sBOwxCDKJX8
-- M09 (দিন ৬১–৬৭): 把, 被 ও ধারাবাহিক সংযোগ শব্দ / Quiz 09: 把, 被 ও ধারাবাহিক সংযোগ শব্দ (৯০% গেট) — review the draft questions and confirm their educational accuracy.
-- M10 (দিন ৬৮–৭৫): কর্মক্ষেত্র/বিশ্ববিদ্যালয়ের পিচ ও আনুষ্ঠানিক বার্তা / Day 68: কর্মক্ষেত্রে মান্দারিন সেলফ-পিচ — review teaching language, topic coverage and playlist quality.
-- M10 (দিন ৬৮–৭৫): কর্মক্ষেত্র/বিশ্ববিদ্যালয়ের পিচ ও আনুষ্ঠানিক বার্তা / Day 68: কর্মক্ষেত্রে মান্দারিন সেলফ-পিচ — confirm teaching language and approve 6zVo4k81Zi4
-- M10 (দিন ৬৮–৭৫): কর্মক্ষেত্র/বিশ্ববিদ্যালয়ের পিচ ও আনুষ্ঠানিক বার্তা / Day 68: কর্মক্ষেত্রে মান্দারিন সেলফ-পিচ — confirm teaching language and approve -m463yR_OjM
-- M10 (দিন ৬৮–৭৫): কর্মক্ষেত্র/বিশ্ববিদ্যালয়ের পিচ ও আনুষ্ঠানিক বার্তা / Day 68: কর্মক্ষেত্রে মান্দারিন সেলফ-পিচ — confirm teaching language and approve zBtXfuj7PzY
-- M10 (দিন ৬৮–৭৫): কর্মক্ষেত্র/বিশ্ববিদ্যালয়ের পিচ ও আনুষ্ঠানিক বার্তা / Day 68: কর্মক্ষেত্রে মান্দারিন সেলফ-পিচ — confirm teaching language and approve 5DPpb3HU9HI
-- M10 (দিন ৬৮–৭৫): কর্মক্ষেত্র/বিশ্ববিদ্যালয়ের পিচ ও আনুষ্ঠানিক বার্তা / Day 69: বিশ্ববিদ্যালয় পরিচিতি ও লক্ষ্য — review teaching language, topic coverage and playlist quality.
-- M10 (দিন ৬৮–৭৫): কর্মক্ষেত্র/বিশ্ববিদ্যালয়ের পিচ ও আনুষ্ঠানিক বার্তা / Day 69: বিশ্ববিদ্যালয় পরিচিতি ও লক্ষ্য — confirm teaching language and approve _0i7su8Lqec
-- M10 (দিন ৬৮–৭৫): কর্মক্ষেত্র/বিশ্ববিদ্যালয়ের পিচ ও আনুষ্ঠানিক বার্তা / Day 69: বিশ্ববিদ্যালয় পরিচিতি ও লক্ষ্য — confirm teaching language and approve fIXpApdazs4
-- M10 (দিন ৬৮–৭৫): কর্মক্ষেত্র/বিশ্ববিদ্যালয়ের পিচ ও আনুষ্ঠানিক বার্তা / Day 69: বিশ্ববিদ্যালয় পরিচিতি ও লক্ষ্য — confirm teaching language and approve 53KU9N3qwfo
-- M10 (দিন ৬৮–৭৫): কর্মক্ষেত্র/বিশ্ববিদ্যালয়ের পিচ ও আনুষ্ঠানিক বার্তা / Day 69: বিশ্ববিদ্যালয় পরিচিতি ও লক্ষ্য — confirm teaching language and approve 2uthpiAL37k
-- M10 (দিন ৬৮–৭৫): কর্মক্ষেত্র/বিশ্ববিদ্যালয়ের পিচ ও আনুষ্ঠানিক বার্তা / Day 70: আনুষ্ঠানিক বার্তা ও WeChat শিষ্টাচার — review teaching language, topic coverage and playlist quality.
-- M10 (দিন ৬৮–৭৫): কর্মক্ষেত্র/বিশ্ববিদ্যালয়ের পিচ ও আনুষ্ঠানিক বার্তা / Day 70: আনুষ্ঠানিক বার্তা ও WeChat শিষ্টাচার — confirm teaching language and approve rCyI8E4Q4Yw
-- M10 (দিন ৬৮–৭৫): কর্মক্ষেত্র/বিশ্ববিদ্যালয়ের পিচ ও আনুষ্ঠানিক বার্তা / Day 70: আনুষ্ঠানিক বার্তা ও WeChat শিষ্টাচার — confirm teaching language and approve 2WrlGgFbgy0
-- M10 (দিন ৬৮–৭৫): কর্মক্ষেত্র/বিশ্ববিদ্যালয়ের পিচ ও আনুষ্ঠানিক বার্তা / Day 70: আনুষ্ঠানিক বার্তা ও WeChat শিষ্টাচার — confirm teaching language and approve 8muj2VYKns0
-- M10 (দিন ৬৮–৭৫): কর্মক্ষেত্র/বিশ্ববিদ্যালয়ের পিচ ও আনুষ্ঠানিক বার্তা / Day 70: আনুষ্ঠানিক বার্তা ও WeChat শিষ্টাচার — confirm teaching language and approve fw50RnehWEk
-- M10 (দিন ৬৮–৭৫): কর্মক্ষেত্র/বিশ্ববিদ্যালয়ের পিচ ও আনুষ্ঠানিক বার্তা / Day 70: আনুষ্ঠানিক বার্তা ও WeChat শিষ্টাচার — confirm teaching language and approve Dbl8ITRaiRI
-- M10 (দিন ৬৮–৭৫): কর্মক্ষেত্র/বিশ্ববিদ্যালয়ের পিচ ও আনুষ্ঠানিক বার্তা / Day 70: আনুষ্ঠানিক বার্তা ও WeChat শিষ্টাচার — confirm teaching language and approve Y3Jt60rvpHs
-- M10 (দিন ৬৮–৭৫): কর্মক্ষেত্র/বিশ্ববিদ্যালয়ের পিচ ও আনুষ্ঠানিক বার্তা / Day 71: আনুষ্ঠানিক ইমেইলের গঠন — review teaching language, topic coverage and playlist quality.
-- M10 (দিন ৬৮–৭৫): কর্মক্ষেত্র/বিশ্ববিদ্যালয়ের পিচ ও আনুষ্ঠানিক বার্তা / Day 71: আনুষ্ঠানিক ইমেইলের গঠন — confirm teaching language and approve 5IxkgSJ8wxA
-- M10 (দিন ৬৮–৭৫): কর্মক্ষেত্র/বিশ্ববিদ্যালয়ের পিচ ও আনুষ্ঠানিক বার্তা / Day 71: আনুষ্ঠানিক ইমেইলের গঠন — confirm teaching language and approve TAI_Y6HvpYA
-- M10 (দিন ৬৮–৭৫): কর্মক্ষেত্র/বিশ্ববিদ্যালয়ের পিচ ও আনুষ্ঠানিক বার্তা / Day 71: আনুষ্ঠানিক ইমেইলের গঠন — confirm teaching language and approve ZU-XAcu0gZg
-- M10 (দিন ৬৮–৭৫): কর্মক্ষেত্র/বিশ্ববিদ্যালয়ের পিচ ও আনুষ্ঠানিক বার্তা / Day 71: আনুষ্ঠানিক ইমেইলের গঠন — confirm teaching language and approve UcDTzphqAEU
-- M10 (দিন ৬৮–৭৫): কর্মক্ষেত্র/বিশ্ববিদ্যালয়ের পিচ ও আনুষ্ঠানিক বার্তা / Day 72: মিটিং phrase ও আপডেট — review teaching language, topic coverage and playlist quality.
-- M10 (দিন ৬৮–৭৫): কর্মক্ষেত্র/বিশ্ববিদ্যালয়ের পিচ ও আনুষ্ঠানিক বার্তা / Day 72: মিটিং phrase ও আপডেট — confirm teaching language and approve L8oNx1VDN_o
-- M10 (দিন ৬৮–৭৫): কর্মক্ষেত্র/বিশ্ববিদ্যালয়ের পিচ ও আনুষ্ঠানিক বার্তা / Day 72: মিটিং phrase ও আপডেট — confirm teaching language and approve 06lblavhTJM
-- M10 (দিন ৬৮–৭৫): কর্মক্ষেত্র/বিশ্ববিদ্যালয়ের পিচ ও আনুষ্ঠানিক বার্তা / Day 72: মিটিং phrase ও আপডেট — confirm teaching language and approve qElsWlvGQjI
-- M10 (দিন ৬৮–৭৫): কর্মক্ষেত্র/বিশ্ববিদ্যালয়ের পিচ ও আনুষ্ঠানিক বার্তা / Day 72: মিটিং phrase ও আপডেট — confirm teaching language and approve UW9v2qxweug
-- M10 (দিন ৬৮–৭৫): কর্মক্ষেত্র/বিশ্ববিদ্যালয়ের পিচ ও আনুষ্ঠানিক বার্তা / Day 72: মিটিং phrase ও আপডেট — confirm teaching language and approve 7KA-7CTNp18
-- M10 (দিন ৬৮–৭৫): কর্মক্ষেত্র/বিশ্ববিদ্যালয়ের পিচ ও আনুষ্ঠানিক বার্তা / Day 73: সংখ্যা ও প্রকল্প উপস্থাপন — review teaching language, topic coverage and playlist quality.
-- M10 (দিন ৬৮–৭৫): কর্মক্ষেত্র/বিশ্ববিদ্যালয়ের পিচ ও আনুষ্ঠানিক বার্তা / Day 73: সংখ্যা ও প্রকল্প উপস্থাপন — confirm teaching language and approve DIqbzYbeLGw
-- M10 (দিন ৬৮–৭৫): কর্মক্ষেত্র/বিশ্ববিদ্যালয়ের পিচ ও আনুষ্ঠানিক বার্তা / Day 73: সংখ্যা ও প্রকল্প উপস্থাপন — confirm teaching language and approve 94RcbaGwo34
-- M10 (দিন ৬৮–৭৫): কর্মক্ষেত্র/বিশ্ববিদ্যালয়ের পিচ ও আনুষ্ঠানিক বার্তা / Day 73: সংখ্যা ও প্রকল্প উপস্থাপন — confirm teaching language and approve myjg7IpyheQ
-- M10 (দিন ৬৮–৭৫): কর্মক্ষেত্র/বিশ্ববিদ্যালয়ের পিচ ও আনুষ্ঠানিক বার্তা / Day 73: সংখ্যা ও প্রকল্প উপস্থাপন — confirm teaching language and approve 7SYVLAgzgMM
-- M10 (দিন ৬৮–৭৫): কর্মক্ষেত্র/বিশ্ববিদ্যালয়ের পিচ ও আনুষ্ঠানিক বার্তা / Day 74: সমস্যা সমাধান ও অনুরোধ — review teaching language, topic coverage and playlist quality.
-- M10 (দিন ৬৮–৭৫): কর্মক্ষেত্র/বিশ্ববিদ্যালয়ের পিচ ও আনুষ্ঠানিক বার্তা / Day 74: সমস্যা সমাধান ও অনুরোধ — confirm teaching language and approve BGeGhNypuu8
-- M10 (দিন ৬৮–৭৫): কর্মক্ষেত্র/বিশ্ববিদ্যালয়ের পিচ ও আনুষ্ঠানিক বার্তা / Day 74: সমস্যা সমাধান ও অনুরোধ — confirm teaching language and approve aPEsVgG7lrc
-- M10 (দিন ৬৮–৭৫): কর্মক্ষেত্র/বিশ্ববিদ্যালয়ের পিচ ও আনুষ্ঠানিক বার্তা / Day 74: সমস্যা সমাধান ও অনুরোধ — confirm teaching language and approve Y8BjU70PDAY
-- M10 (দিন ৬৮–৭৫): কর্মক্ষেত্র/বিশ্ববিদ্যালয়ের পিচ ও আনুষ্ঠানিক বার্তা / Day 74: সমস্যা সমাধান ও অনুরোধ — confirm teaching language and approve E5xhw7U7yDU
-- M10 (দিন ৬৮–৭৫): কর্মক্ষেত্র/বিশ্ববিদ্যালয়ের পিচ ও আনুষ্ঠানিক বার্তা / Day 74: সমস্যা সমাধান ও অনুরোধ — confirm teaching language and approve 9STBlzLCpBU
-- M10 (দিন ৬৮–৭৫): কর্মক্ষেত্র/বিশ্ববিদ্যালয়ের পিচ ও আনুষ্ঠানিক বার্তা / Day 75: কর্মক্ষেত্র ও একাডেমিক রোলপ্লে — review teaching language, topic coverage and playlist quality.
-- M10 (দিন ৬৮–৭৫): কর্মক্ষেত্র/বিশ্ববিদ্যালয়ের পিচ ও আনুষ্ঠানিক বার্তা / Day 75: কর্মক্ষেত্র ও একাডেমিক রোলপ্লে — confirm teaching language and approve 6AG6RgMyhMk
-- M10 (দিন ৬৮–৭৫): কর্মক্ষেত্র/বিশ্ববিদ্যালয়ের পিচ ও আনুষ্ঠানিক বার্তা / Day 75: কর্মক্ষেত্র ও একাডেমিক রোলপ্লে — confirm teaching language and approve U8mw4P-1lBk
-- M10 (দিন ৬৮–৭৫): কর্মক্ষেত্র/বিশ্ববিদ্যালয়ের পিচ ও আনুষ্ঠানিক বার্তা / Day 75: কর্মক্ষেত্র ও একাডেমিক রোলপ্লে — confirm teaching language and approve Tght2vAZqaA
-- M10 (দিন ৬৮–৭৫): কর্মক্ষেত্র/বিশ্ববিদ্যালয়ের পিচ ও আনুষ্ঠানিক বার্তা / Day 75: কর্মক্ষেত্র ও একাডেমিক রোলপ্লে — confirm teaching language and approve ABUwtrZ-8Ok
-- M10 (দিন ৬৮–৭৫): কর্মক্ষেত্র/বিশ্ববিদ্যালয়ের পিচ ও আনুষ্ঠানিক বার্তা / Day 75: কর্মক্ষেত্র ও একাডেমিক রোলপ্লে — confirm teaching language and approve IBq45hde8OE
-- M10 (দিন ৬৮–৭৫): কর্মক্ষেত্র/বিশ্ববিদ্যালয়ের পিচ ও আনুষ্ঠানিক বার্তা / Day 75: কর্মক্ষেত্র ও একাডেমিক রোলপ্লে — confirm teaching language and approve MWgL3XKTnVE
-- M10 (দিন ৬৮–৭৫): কর্মক্ষেত্র/বিশ্ববিদ্যালয়ের পিচ ও আনুষ্ঠানিক বার্তা / Quiz 10: কর্মক্ষেত্র/বিশ্ববিদ্যালয়ের পিচ ও আনুষ্ঠানিক বার্তা (৯০% গেট) — review the draft questions and confirm their educational accuracy.
-- M11 (দিন ৭৬–৮২): ভ্লগ, সংবাদ, চেংইউ ও কথ্য ফিলার / Day 76: চীনা ভ্লগের শ্রবণ বোঝাপড়া — review teaching language, topic coverage and playlist quality.
-- M11 (দিন ৭৬–৮২): ভ্লগ, সংবাদ, চেংইউ ও কথ্য ফিলার / Day 76: চীনা ভ্লগের শ্রবণ বোঝাপড়া — confirm teaching language and approve V6SrjHDisDs
-- M11 (দিন ৭৬–৮২): ভ্লগ, সংবাদ, চেংইউ ও কথ্য ফিলার / Day 76: চীনা ভ্লগের শ্রবণ বোঝাপড়া — confirm teaching language and approve 90ig7Jl7MlU
-- M11 (দিন ৭৬–৮২): ভ্লগ, সংবাদ, চেংইউ ও কথ্য ফিলার / Day 76: চীনা ভ্লগের শ্রবণ বোঝাপড়া — confirm teaching language and approve 45Wju_KXTiU
-- M11 (দিন ৭৬–৮২): ভ্লগ, সংবাদ, চেংইউ ও কথ্য ফিলার / Day 76: চীনা ভ্লগের শ্রবণ বোঝাপড়া — confirm teaching language and approve e94odKwEYt0
-- M11 (দিন ৭৬–৮২): ভ্লগ, সংবাদ, চেংইউ ও কথ্য ফিলার / Day 76: চীনা ভ্লগের শ্রবণ বোঝাপড়া — confirm teaching language and approve igCKeIPe8yk
-- M11 (দিন ৭৬–৮২): ভ্লগ, সংবাদ, চেংইউ ও কথ্য ফিলার / Day 77: সংবাদের শিরোনাম ও ছোট প্রতিবেদন — review teaching language, topic coverage and playlist quality.
-- M11 (দিন ৭৬–৮২): ভ্লগ, সংবাদ, চেংইউ ও কথ্য ফিলার / Day 77: সংবাদের শিরোনাম ও ছোট প্রতিবেদন — confirm teaching language and approve hswJK-Z0WNs
-- M11 (দিন ৭৬–৮২): ভ্লগ, সংবাদ, চেংইউ ও কথ্য ফিলার / Day 77: সংবাদের শিরোনাম ও ছোট প্রতিবেদন — confirm teaching language and approve IphowwOGFys
-- M11 (দিন ৭৬–৮২): ভ্লগ, সংবাদ, চেংইউ ও কথ্য ফিলার / Day 77: সংবাদের শিরোনাম ও ছোট প্রতিবেদন — confirm teaching language and approve 6GwtQI0r_Fk
-- M11 (দিন ৭৬–৮২): ভ্লগ, সংবাদ, চেংইউ ও কথ্য ফিলার / Day 77: সংবাদের শিরোনাম ও ছোট প্রতিবেদন — confirm teaching language and approve qIp0Xgx5lKc
-- M11 (দিন ৭৬–৮২): ভ্লগ, সংবাদ, চেংইউ ও কথ্য ফিলার / Day 77: সংবাদের শিরোনাম ও ছোট প্রতিবেদন — confirm teaching language and approve 4aaVSfR3LXs
-- M11 (দিন ৭৬–৮২): ভ্লগ, সংবাদ, চেংইউ ও কথ্য ফিলার / Day 77: সংবাদের শিরোনাম ও ছোট প্রতিবেদন — confirm teaching language and approve KiPbRaUE9dQ
-- M11 (দিন ৭৬–৮২): ভ্লগ, সংবাদ, চেংইউ ও কথ্য ফিলার / Day 78: সাক্ষাৎকার ও পথের কথোপকথন — review teaching language, topic coverage and playlist quality.
-- M11 (দিন ৭৬–৮২): ভ্লগ, সংবাদ, চেংইউ ও কথ্য ফিলার / Day 78: সাক্ষাৎকার ও পথের কথোপকথন — confirm teaching language and approve UfsY7R3G5UI
-- M11 (দিন ৭৬–৮২): ভ্লগ, সংবাদ, চেংইউ ও কথ্য ফিলার / Day 78: সাক্ষাৎকার ও পথের কথোপকথন — confirm teaching language and approve 3bpC5T9NgLQ
-- M11 (দিন ৭৬–৮২): ভ্লগ, সংবাদ, চেংইউ ও কথ্য ফিলার / Day 78: সাক্ষাৎকার ও পথের কথোপকথন — confirm teaching language and approve yOgWYzy0uCA
-- M11 (দিন ৭৬–৮২): ভ্লগ, সংবাদ, চেংইউ ও কথ্য ফিলার / Day 78: সাক্ষাৎকার ও পথের কথোপকথন — confirm teaching language and approve fkGd75D99-A
-- M11 (দিন ৭৬–৮২): ভ্লগ, সংবাদ, চেংইউ ও কথ্য ফিলার / Day 78: সাক্ষাৎকার ও পথের কথোপকথন — confirm teaching language and approve DfXf2XtH0E8
-- M11 (দিন ৭৬–৮২): ভ্লগ, সংবাদ, চেংইউ ও কথ্য ফিলার / Day 79: চেংইউ বাগধারা (সেট ১) — review teaching language, topic coverage and playlist quality.
-- M11 (দিন ৭৬–৮২): ভ্লগ, সংবাদ, চেংইউ ও কথ্য ফিলার / Day 79: চেংইউ বাগধারা (সেট ১) — confirm teaching language and approve wTtvco_ndN8
-- M11 (দিন ৭৬–৮২): ভ্লগ, সংবাদ, চেংইউ ও কথ্য ফিলার / Day 79: চেংইউ বাগধারা (সেট ১) — confirm teaching language and approve fuwd9ZmrKRA
-- M11 (দিন ৭৬–৮২): ভ্লগ, সংবাদ, চেংইউ ও কথ্য ফিলার / Day 79: চেংইউ বাগধারা (সেট ১) — confirm teaching language and approve AhgNfWskZ2U
-- M11 (দিন ৭৬–৮২): ভ্লগ, সংবাদ, চেংইউ ও কথ্য ফিলার / Day 79: চেংইউ বাগধারা (সেট ১) — confirm teaching language and approve aRNBn1EUaCA
-- M11 (দিন ৭৬–৮২): ভ্লগ, সংবাদ, চেংইউ ও কথ্য ফিলার / Day 79: চেংইউ বাগধারা (সেট ১) — confirm teaching language and approve uRd9iRPTn-Q
-- M11 (দিন ৭৬–৮২): ভ্লগ, সংবাদ, চেংইউ ও কথ্য ফিলার / Day 80: চেংইউ বাগধারা (সেট ২) ও ব্যবহার — review teaching language, topic coverage and playlist quality.
-- M11 (দিন ৭৬–৮২): ভ্লগ, সংবাদ, চেংইউ ও কথ্য ফিলার / Day 80: চেংইউ বাগধারা (সেট ২) ও ব্যবহার — confirm teaching language and approve I781pwTW26Q
-- M11 (দিন ৭৬–৮২): ভ্লগ, সংবাদ, চেংইউ ও কথ্য ফিলার / Day 80: চেংইউ বাগধারা (সেট ২) ও ব্যবহার — confirm teaching language and approve ULElR1RV-r0
-- M11 (দিন ৭৬–৮২): ভ্লগ, সংবাদ, চেংইউ ও কথ্য ফিলার / Day 80: চেংইউ বাগধারা (সেট ২) ও ব্যবহার — confirm teaching language and approve rT1c3THFAkA
-- M11 (দিন ৭৬–৮২): ভ্লগ, সংবাদ, চেংইউ ও কথ্য ফিলার / Day 80: চেংইউ বাগধারা (সেট ২) ও ব্যবহার — confirm teaching language and approve idlKyUZrYWg
-- M11 (দিন ৭৬–৮২): ভ্লগ, সংবাদ, চেংইউ ও কথ্য ফিলার / Day 80: চেংইউ বাগধারা (সেট ২) ও ব্যবহার — confirm teaching language and approve J0naMQyHsdQ
-- M11 (দিন ৭৬–৮২): ভ্লগ, সংবাদ, চেংইউ ও কথ্য ফিলার / Day 80: চেংইউ বাগধারা (সেট ২) ও ব্যবহার — confirm teaching language and approve zwBgmu93lm4
-- M11 (দিন ৭৬–৮২): ভ্লগ, সংবাদ, চেংইউ ও কথ্য ফিলার / Day 81: কথ্য ফিলার ও স্বাভাবিক প্রবাহ — review teaching language, topic coverage and playlist quality.
-- M11 (দিন ৭৬–৮২): ভ্লগ, সংবাদ, চেংইউ ও কথ্য ফিলার / Day 81: কথ্য ফিলার ও স্বাভাবিক প্রবাহ — confirm teaching language and approve h5YNKo1lqfo
-- M11 (দিন ৭৬–৮২): ভ্লগ, সংবাদ, চেংইউ ও কথ্য ফিলার / Day 81: কথ্য ফিলার ও স্বাভাবিক প্রবাহ — confirm teaching language and approve g1toGMjJb5M
-- M11 (দিন ৭৬–৮২): ভ্লগ, সংবাদ, চেংইউ ও কথ্য ফিলার / Day 81: কথ্য ফিলার ও স্বাভাবিক প্রবাহ — confirm teaching language and approve PjyVr8dVocg
-- M11 (দিন ৭৬–৮২): ভ্লগ, সংবাদ, চেংইউ ও কথ্য ফিলার / Day 81: কথ্য ফিলার ও স্বাভাবিক প্রবাহ — confirm teaching language and approve RdTJP6SQ9LY
-- M11 (দিন ৭৬–৮২): ভ্লগ, সংবাদ, চেংইউ ও কথ্য ফিলার / Day 81: কথ্য ফিলার ও স্বাভাবিক প্রবাহ — confirm teaching language and approve f68tcB_s7rw
-- M11 (দিন ৭৬–৮২): ভ্লগ, সংবাদ, চেংইউ ও কথ্য ফিলার / Day 81: কথ্য ফিলার ও স্বাভাবিক প্রবাহ — confirm teaching language and approve z42klR57D3M
-- M11 (দিন ৭৬–৮২): ভ্লগ, সংবাদ, চেংইউ ও কথ্য ফিলার / Day 82: শ্রবণ ও বাগধারার সারসংক্ষেপ শোকেস — review teaching language, topic coverage and playlist quality.
-- M11 (দিন ৭৬–৮২): ভ্লগ, সংবাদ, চেংইউ ও কথ্য ফিলার / Day 82: শ্রবণ ও বাগধারার সারসংক্ষেপ শোকেস — confirm teaching language and approve SubbJ6GFmGg
-- M11 (দিন ৭৬–৮২): ভ্লগ, সংবাদ, চেংইউ ও কথ্য ফিলার / Day 82: শ্রবণ ও বাগধারার সারসংক্ষেপ শোকেস — confirm teaching language and approve A2BtYEpbxgA
-- M11 (দিন ৭৬–৮২): ভ্লগ, সংবাদ, চেংইউ ও কথ্য ফিলার / Day 82: শ্রবণ ও বাগধারার সারসংক্ষেপ শোকেস — confirm teaching language and approve gPPv1FhIOQI
-- M11 (দিন ৭৬–৮২): ভ্লগ, সংবাদ, চেংইউ ও কথ্য ফিলার / Day 82: শ্রবণ ও বাগধারার সারসংক্ষেপ শোকেস — confirm teaching language and approve E16OQhFknBk
-- M11 (দিন ৭৬–৮২): ভ্লগ, সংবাদ, চেংইউ ও কথ্য ফিলার / Day 82: শ্রবণ ও বাগধারার সারসংক্ষেপ শোকেস — confirm teaching language and approve Vh6GsuV6iIQ
-- M11 (দিন ৭৬–৮২): ভ্লগ, সংবাদ, চেংইউ ও কথ্য ফিলার / Day 82: শ্রবণ ও বাগধারার সারসংক্ষেপ শোকেস — confirm teaching language and approve dH2aOmeDjJM
-- M11 (দিন ৭৬–৮২): ভ্লগ, সংবাদ, চেংইউ ও কথ্য ফিলার / Quiz 11: ভ্লগ, সংবাদ, চেংইউ ও কথ্য ফিলার (৯০% গেট) — review the draft questions and confirm their educational accuracy.
-- M12 (দিন ৮৩–৯০): অক্ষর সমন্বয়, তাৎক্ষণিক প্রশ্নোত্তর ও ক্যাপস্টোন / Day 83: ৮০০+ সক্রিয় অক্ষর সমন্বয় — review teaching language, topic coverage and playlist quality.
-- M12 (দিন ৮৩–৯০): অক্ষর সমন্বয়, তাৎক্ষণিক প্রশ্নোত্তর ও ক্যাপস্টোন / Day 83: ৮০০+ সক্রিয় অক্ষর সমন্বয় — confirm teaching language and approve UbmtTnLJ0kc
-- M12 (দিন ৮৩–৯০): অক্ষর সমন্বয়, তাৎক্ষণিক প্রশ্নোত্তর ও ক্যাপস্টোন / Day 83: ৮০০+ সক্রিয় অক্ষর সমন্বয় — confirm teaching language and approve Lk-B-x4Z_J0
-- M12 (দিন ৮৩–৯০): অক্ষর সমন্বয়, তাৎক্ষণিক প্রশ্নোত্তর ও ক্যাপস্টোন / Day 83: ৮০০+ সক্রিয় অক্ষর সমন্বয় — confirm teaching language and approve JgYfUMa5S6k
-- M12 (দিন ৮৩–৯০): অক্ষর সমন্বয়, তাৎক্ষণিক প্রশ্নোত্তর ও ক্যাপস্টোন / Day 83: ৮০০+ সক্রিয় অক্ষর সমন্বয় — confirm teaching language and approve v47D1l9VwzY
-- M12 (দিন ৮৩–৯০): অক্ষর সমন্বয়, তাৎক্ষণিক প্রশ্নোত্তর ও ক্যাপস্টোন / Day 83: ৮০০+ সক্রিয় অক্ষর সমন্বয় — confirm teaching language and approve gdBu8kLulMM
-- M12 (দিন ৮৩–৯০): অক্ষর সমন্বয়, তাৎক্ষণিক প্রশ্নোত্তর ও ক্যাপস্টোন / Day 84: শব্দ গঠন ও পড়ার সাবলীলতা — review teaching language, topic coverage and playlist quality.
-- M12 (দিন ৮৩–৯০): অক্ষর সমন্বয়, তাৎক্ষণিক প্রশ্নোত্তর ও ক্যাপস্টোন / Day 84: শব্দ গঠন ও পড়ার সাবলীলতা — confirm teaching language and approve z5y5YbJM-Bg
-- M12 (দিন ৮৩–৯০): অক্ষর সমন্বয়, তাৎক্ষণিক প্রশ্নোত্তর ও ক্যাপস্টোন / Day 84: শব্দ গঠন ও পড়ার সাবলীলতা — confirm teaching language and approve QREKgULCDxw
-- M12 (দিন ৮৩–৯০): অক্ষর সমন্বয়, তাৎক্ষণিক প্রশ্নোত্তর ও ক্যাপস্টোন / Day 84: শব্দ গঠন ও পড়ার সাবলীলতা — confirm teaching language and approve uJSiI5jndfA
-- M12 (দিন ৮৩–৯০): অক্ষর সমন্বয়, তাৎক্ষণিক প্রশ্নোত্তর ও ক্যাপস্টোন / Day 84: শব্দ গঠন ও পড়ার সাবলীলতা — confirm teaching language and approve NWFdsuLZqEQ
-- M12 (দিন ৮৩–৯০): অক্ষর সমন্বয়, তাৎক্ষণিক প্রশ্নোত্তর ও ক্যাপস্টোন / Day 84: শব্দ গঠন ও পড়ার সাবলীলতা — confirm teaching language and approve fEgsaH04Fdk
-- M12 (দিন ৮৩–৯০): অক্ষর সমন্বয়, তাৎক্ষণিক প্রশ্নোত্তর ও ক্যাপস্টোন / Day 84: শব্দ গঠন ও পড়ার সাবলীলতা — confirm teaching language and approve 0qBe43q9b-4
-- M12 (দিন ৮৩–৯০): অক্ষর সমন্বয়, তাৎক্ষণিক প্রশ্নোত্তর ও ক্যাপস্টোন / Day 84: শব্দ গঠন ও পড়ার সাবলীলতা — confirm teaching language and approve 2KFhTq0LnRA
-- M12 (দিন ৮৩–৯০): অক্ষর সমন্বয়, তাৎক্ষণিক প্রশ্নোত্তর ও ক্যাপস্টোন / Day 85: তাৎক্ষণিক প্রশ্নোত্তর ড্রিল — review teaching language, topic coverage and playlist quality.
-- M12 (দিন ৮৩–৯০): অক্ষর সমন্বয়, তাৎক্ষণিক প্রশ্নোত্তর ও ক্যাপস্টোন / Day 85: তাৎক্ষণিক প্রশ্নোত্তর ড্রিল — confirm teaching language and approve fud-K05hUcw
-- M12 (দিন ৮৩–৯০): অক্ষর সমন্বয়, তাৎক্ষণিক প্রশ্নোত্তর ও ক্যাপস্টোন / Day 85: তাৎক্ষণিক প্রশ্নোত্তর ড্রিল — confirm teaching language and approve ES9CBIllWkg
-- M12 (দিন ৮৩–৯০): অক্ষর সমন্বয়, তাৎক্ষণিক প্রশ্নোত্তর ও ক্যাপস্টোন / Day 85: তাৎক্ষণিক প্রশ্নোত্তর ড্রিল — confirm teaching language and approve M_Z0_OVZDv8
-- M12 (দিন ৮৩–৯০): অক্ষর সমন্বয়, তাৎক্ষণিক প্রশ্নোত্তর ও ক্যাপস্টোন / Day 85: তাৎক্ষণিক প্রশ্নোত্তর ড্রিল — confirm teaching language and approve 4Fsf2kq0m6Y
-- M12 (দিন ৮৩–৯০): অক্ষর সমন্বয়, তাৎক্ষণিক প্রশ্নোত্তর ও ক্যাপস্টোন / Day 85: তাৎক্ষণিক প্রশ্নোত্তর ড্রিল — confirm teaching language and approve 4t-Z-Lk6TNg
-- M12 (দিন ৮৩–৯০): অক্ষর সমন্বয়, তাৎক্ষণিক প্রশ্নোত্তর ও ক্যাপস্টোন / Day 86: ভিন্নভাবে বলা ও মেরামতের কৌশল — review teaching language, topic coverage and playlist quality.
-- M12 (দিন ৮৩–৯০): অক্ষর সমন্বয়, তাৎক্ষণিক প্রশ্নোত্তর ও ক্যাপস্টোন / Day 86: ভিন্নভাবে বলা ও মেরামতের কৌশল — confirm teaching language and approve 31pt-vnAAz4
-- M12 (দিন ৮৩–৯০): অক্ষর সমন্বয়, তাৎক্ষণিক প্রশ্নোত্তর ও ক্যাপস্টোন / Day 86: ভিন্নভাবে বলা ও মেরামতের কৌশল — confirm teaching language and approve 4jodm8KJNwI
-- M12 (দিন ৮৩–৯০): অক্ষর সমন্বয়, তাৎক্ষণিক প্রশ্নোত্তর ও ক্যাপস্টোন / Day 86: ভিন্নভাবে বলা ও মেরামতের কৌশল — confirm teaching language and approve yitH-lFaofw
-- M12 (দিন ৮৩–৯০): অক্ষর সমন্বয়, তাৎক্ষণিক প্রশ্নোত্তর ও ক্যাপস্টোন / Day 86: ভিন্নভাবে বলা ও মেরামতের কৌশল — confirm teaching language and approve HQRthb2kHsE
-- M12 (দিন ৮৩–৯০): অক্ষর সমন্বয়, তাৎক্ষণিক প্রশ্নোত্তর ও ক্যাপস্টোন / Day 86: ভিন্নভাবে বলা ও মেরামতের কৌশল — confirm teaching language and approve AqQB4bLAgsQ
-- M12 (দিন ৮৩–৯০): অক্ষর সমন্বয়, তাৎক্ষণিক প্রশ্নোত্তর ও ক্যাপস্টোন / Day 87: ব্যক্তিগত ভুল বিশ্লেষণ (টোন/ব্যাকরণ) — review teaching language, topic coverage and playlist quality.
-- M12 (দিন ৮৩–৯০): অক্ষর সমন্বয়, তাৎক্ষণিক প্রশ্নোত্তর ও ক্যাপস্টোন / Day 87: ব্যক্তিগত ভুল বিশ্লেষণ (টোন/ব্যাকরণ) — confirm teaching language and approve IlTe2MISImE
-- M12 (দিন ৮৩–৯০): অক্ষর সমন্বয়, তাৎক্ষণিক প্রশ্নোত্তর ও ক্যাপস্টোন / Day 87: ব্যক্তিগত ভুল বিশ্লেষণ (টোন/ব্যাকরণ) — confirm teaching language and approve Zvsziwcnf00
-- M12 (দিন ৮৩–৯০): অক্ষর সমন্বয়, তাৎক্ষণিক প্রশ্নোত্তর ও ক্যাপস্টোন / Day 87: ব্যক্তিগত ভুল বিশ্লেষণ (টোন/ব্যাকরণ) — confirm teaching language and approve Ex5KApEHB2Q
-- M12 (দিন ৮৩–৯০): অক্ষর সমন্বয়, তাৎক্ষণিক প্রশ্নোত্তর ও ক্যাপস্টোন / Day 87: ব্যক্তিগত ভুল বিশ্লেষণ (টোন/ব্যাকরণ) — confirm teaching language and approve tW6leHw4Y9s
-- M12 (দিন ৮৩–৯০): অক্ষর সমন্বয়, তাৎক্ষণিক প্রশ্নোত্তর ও ক্যাপস্টোন / Day 87: ব্যক্তিগত ভুল বিশ্লেষণ (টোন/ব্যাকরণ) — confirm teaching language and approve SrIXGkEFCGw
-- M12 (দিন ৮৩–৯০): অক্ষর সমন্বয়, তাৎক্ষণিক প্রশ্নোত্তর ও ক্যাপস্টোন / Day 87: ব্যক্তিগত ভুল বিশ্লেষণ (টোন/ব্যাকরণ) — confirm teaching language and approve KJ16HpelCXA
-- M12 (দিন ৮৩–৯০): অক্ষর সমন্বয়, তাৎক্ষণিক প্রশ্নোত্তর ও ক্যাপস্টোন / Day 88: ক্যাপস্টোনের গঠন ও মহড়া — review teaching language, topic coverage and playlist quality.
-- M12 (দিন ৮৩–৯০): অক্ষর সমন্বয়, তাৎক্ষণিক প্রশ্নোত্তর ও ক্যাপস্টোন / Day 88: ক্যাপস্টোনের গঠন ও মহড়া — confirm teaching language and approve iJc9_I1AuBk
-- M12 (দিন ৮৩–৯০): অক্ষর সমন্বয়, তাৎক্ষণিক প্রশ্নোত্তর ও ক্যাপস্টোন / Day 88: ক্যাপস্টোনের গঠন ও মহড়া — confirm teaching language and approve qh8ST1qHNTY
-- M12 (দিন ৮৩–৯০): অক্ষর সমন্বয়, তাৎক্ষণিক প্রশ্নোত্তর ও ক্যাপস্টোন / Day 88: ক্যাপস্টোনের গঠন ও মহড়া — confirm teaching language and approve 3V13NtQc_sM
-- M12 (দিন ৮৩–৯০): অক্ষর সমন্বয়, তাৎক্ষণিক প্রশ্নোত্তর ও ক্যাপস্টোন / Day 88: ক্যাপস্টোনের গঠন ও মহড়া — confirm teaching language and approve 5WunjG4FdCA
-- M12 (দিন ৮৩–৯০): অক্ষর সমন্বয়, তাৎক্ষণিক প্রশ্নোত্তর ও ক্যাপস্টোন / Day 88: ক্যাপস্টোনের গঠন ও মহড়া — confirm teaching language and approve 0i73-A9kHMQ
-- M12 (দিন ৮৩–৯০): অক্ষর সমন্বয়, তাৎক্ষণিক প্রশ্নোত্তর ও ক্যাপস্টোন / Day 89: মক কথোপকথনের স্পিড রাউন্ড — review teaching language, topic coverage and playlist quality.
-- M12 (দিন ৮৩–৯০): অক্ষর সমন্বয়, তাৎক্ষণিক প্রশ্নোত্তর ও ক্যাপস্টোন / Day 89: মক কথোপকথনের স্পিড রাউন্ড — confirm teaching language and approve mwvTCRybOtQ
-- M12 (দিন ৮৩–৯০): অক্ষর সমন্বয়, তাৎক্ষণিক প্রশ্নোত্তর ও ক্যাপস্টোন / Day 89: মক কথোপকথনের স্পিড রাউন্ড — confirm teaching language and approve GzdMjfQdcmU
-- M12 (দিন ৮৩–৯০): অক্ষর সমন্বয়, তাৎক্ষণিক প্রশ্নোত্তর ও ক্যাপস্টোন / Day 89: মক কথোপকথনের স্পিড রাউন্ড — confirm teaching language and approve 7IRNfjikmTg
-- M12 (দিন ৮৩–৯০): অক্ষর সমন্বয়, তাৎক্ষণিক প্রশ্নোত্তর ও ক্যাপস্টোন / Day 89: মক কথোপকথনের স্পিড রাউন্ড — confirm teaching language and approve I8T-Z7eMPt8
-- M12 (দিন ৮৩–৯০): অক্ষর সমন্বয়, তাৎক্ষণিক প্রশ্নোত্তর ও ক্যাপস্টোন / Day 90: Graduation: স্বতঃস্ফূর্ত মান্দারিন আলাপ — review teaching language, topic coverage and playlist quality.
-- M12 (দিন ৮৩–৯০): অক্ষর সমন্বয়, তাৎক্ষণিক প্রশ্নোত্তর ও ক্যাপস্টোন / Day 90: Graduation: স্বতঃস্ফূর্ত মান্দারিন আলাপ — confirm teaching language and approve Te1gQHbB1ks
-- M12 (দিন ৮৩–৯০): অক্ষর সমন্বয়, তাৎক্ষণিক প্রশ্নোত্তর ও ক্যাপস্টোন / Day 90: Graduation: স্বতঃস্ফূর্ত মান্দারিন আলাপ — confirm teaching language and approve uG2bPeHLTI8
-- M12 (দিন ৮৩–৯০): অক্ষর সমন্বয়, তাৎক্ষণিক প্রশ্নোত্তর ও ক্যাপস্টোন / Day 90: Graduation: স্বতঃস্ফূর্ত মান্দারিন আলাপ — confirm teaching language and approve yRi-yLaofmg
-- M12 (দিন ৮৩–৯০): অক্ষর সমন্বয়, তাৎক্ষণিক প্রশ্নোত্তর ও ক্যাপস্টোন / Day 90: Graduation: স্বতঃস্ফূর্ত মান্দারিন আলাপ — confirm teaching language and approve bFcy4GfN8Zg
-- M12 (দিন ৮৩–৯০): অক্ষর সমন্বয়, তাৎক্ষণিক প্রশ্নোত্তর ও ক্যাপস্টোন / Day 90: Graduation: স্বতঃস্ফূর্ত মান্দারিন আলাপ — confirm teaching language and approve qxVj8mbA-pk
-- M12 (দিন ৮৩–৯০): অক্ষর সমন্বয়, তাৎক্ষণিক প্রশ্নোত্তর ও ক্যাপস্টোন / Quiz 12: অক্ষর সমন্বয়, তাৎক্ষণিক প্রশ্নোত্তর ও ক্যাপস্টোন (৯০% গেট) — review the draft questions and confirm their educational accuracy.
+- M01: পিনয়িন, ৪ টোন ও স্ট্রোক অর্ডার / Class 01: পিনয়িন ইনিশিয়াল ও ফাইনাল পরিচিতি — review teaching language, topic coverage and playlist quality.
+- M01: পিনয়িন, ৪ টোন ও স্ট্রোক অর্ডার / Class 01: পিনয়িন ইনিশিয়াল ও ফাইনাল পরিচিতি — confirm teaching language and approve 4iwv9fHUAbQ
+- M01: পিনয়িন, ৪ টোন ও স্ট্রোক অর্ডার / Class 01: পিনয়িন ইনিশিয়াল ও ফাইনাল পরিচিতি — confirm teaching language and approve 5pPE8-R1v3E
+- M01: পিনয়িন, ৪ টোন ও স্ট্রোক অর্ডার / Class 01: পিনয়িন ইনিশিয়াল ও ফাইনাল পরিচিতি — confirm teaching language and approve cjhDVf20W04
+- M01: পিনয়িন, ৪ টোন ও স্ট্রোক অর্ডার / Class 01: পিনয়িন ইনিশিয়াল ও ফাইনাল পরিচিতি — confirm teaching language and approve pKgFOdD9XPY
+- M01: পিনয়িন, ৪ টোন ও স্ট্রোক অর্ডার / Class 02: চার টোন ও নিউট্রাল টোন ড্রিল — review teaching language, topic coverage and playlist quality.
+- M01: পিনয়িন, ৪ টোন ও স্ট্রোক অর্ডার / Class 02: চার টোন ও নিউট্রাল টোন ড্রিল — confirm teaching language and approve Hez0ZHO-ff0
+- M01: পিনয়িন, ৪ টোন ও স্ট্রোক অর্ডার / Class 02: চার টোন ও নিউট্রাল টোন ড্রিল — confirm teaching language and approve 6kbdM7pQQMs
+- M01: পিনয়িন, ৪ টোন ও স্ট্রোক অর্ডার / Class 02: চার টোন ও নিউট্রাল টোন ড্রিল — confirm teaching language and approve 9GiSBba4qCU
+- M01: পিনয়িন, ৪ টোন ও স্ট্রোক অর্ডার / Class 02: চার টোন ও নিউট্রাল টোন ড্রিল — confirm teaching language and approve 1ElcjXQmFNw
+- M01: পিনয়িন, ৪ টোন ও স্ট্রোক অর্ডার / Class 02: চার টোন ও নিউট্রাল টোন ড্রিল — confirm teaching language and approve Q8LTM16e4Nk
+- M01: পিনয়িন, ৪ টোন ও স্ট্রোক অর্ডার / Class 02: চার টোন ও নিউট্রাল টোন ড্রিল — confirm teaching language and approve iNtrohDzFz8
+- M01: পিনয়িন, ৪ টোন ও স্ট্রোক অর্ডার / Class 03: টোন জোড়া ও টোন সান্ধি — review teaching language, topic coverage and playlist quality.
+- M01: পিনয়িন, ৪ টোন ও স্ট্রোক অর্ডার / Class 03: টোন জোড়া ও টোন সান্ধি — confirm teaching language and approve aJfjZUD67G8
+- M01: পিনয়িন, ৪ টোন ও স্ট্রোক অর্ডার / Class 03: টোন জোড়া ও টোন সান্ধি — confirm teaching language and approve TqvJqkBp2g0
+- M01: পিনয়িন, ৪ টোন ও স্ট্রোক অর্ডার / Class 03: টোন জোড়া ও টোন সান্ধি — confirm teaching language and approve lM8fs5Fk_3U
+- M01: পিনয়িন, ৪ টোন ও স্ট্রোক অর্ডার / Class 03: টোন জোড়া ও টোন সান্ধি — confirm teaching language and approve wj6-aCBObu8
+- M01: পিনয়িন, ৪ টোন ও স্ট্রোক অর্ডার / Class 04: কঠিন ইনিশিয়াল: zh/ch/sh, z/c/s, j/q/x — review teaching language, topic coverage and playlist quality.
+- M01: পিনয়িন, ৪ টোন ও স্ট্রোক অর্ডার / Class 04: কঠিন ইনিশিয়াল: zh/ch/sh, z/c/s, j/q/x — confirm teaching language and approve vO73dXhFKr4
+- M01: পিনয়িন, ৪ টোন ও স্ট্রোক অর্ডার / Class 04: কঠিন ইনিশিয়াল: zh/ch/sh, z/c/s, j/q/x — confirm teaching language and approve 1lZBr8_bI1U
+- M01: পিনয়িন, ৪ টোন ও স্ট্রোক অর্ডার / Class 04: কঠিন ইনিশিয়াল: zh/ch/sh, z/c/s, j/q/x — confirm teaching language and approve fMbe4wjhExA
+- M01: পিনয়িন, ৪ টোন ও স্ট্রোক অর্ডার / Class 05: চীনা র‍্যাডিক্যাল ও অক্ষর গঠন — review teaching language, topic coverage and playlist quality.
+- M01: পিনয়িন, ৪ টোন ও স্ট্রোক অর্ডার / Class 05: চীনা র‍্যাডিক্যাল ও অক্ষর গঠন — confirm teaching language and approve bSVrn-g06MA
+- M01: পিনয়িন, ৪ টোন ও স্ট্রোক অর্ডার / Class 05: চীনা র‍্যাডিক্যাল ও অক্ষর গঠন — confirm teaching language and approve NryURgnLdlw
+- M01: পিনয়িন, ৪ টোন ও স্ট্রোক অর্ডার / Class 05: চীনা র‍্যাডিক্যাল ও অক্ষর গঠন — confirm teaching language and approve E8Crnm1UgtI
+- M01: পিনয়িন, ৪ টোন ও স্ট্রোক অর্ডার / Class 06: স্ট্রোক অর্ডার ও হাতের লেখার বেসিক — review teaching language, topic coverage and playlist quality.
+- M01: পিনয়িন, ৪ টোন ও স্ট্রোক অর্ডার / Class 06: স্ট্রোক অর্ডার ও হাতের লেখার বেসিক — confirm teaching language and approve AKyu_qSOjVI
+- M01: পিনয়িন, ৪ টোন ও স্ট্রোক অর্ডার / Class 06: স্ট্রোক অর্ডার ও হাতের লেখার বেসিক — confirm teaching language and approve owyAeRXA5JM
+- M01: পিনয়িন, ৪ টোন ও স্ট্রোক অর্ডার / Class 06: স্ট্রোক অর্ডার ও হাতের লেখার বেসিক — confirm teaching language and approve ogPkJ3ZWW7c
+- M01: পিনয়িন, ৪ টোন ও স্ট্রোক অর্ডার / Class 06: স্ট্রোক অর্ডার ও হাতের লেখার বেসিক — confirm teaching language and approve -UYKNdIoMpY
+- M01: পিনয়িন, ৪ টোন ও স্ট্রোক অর্ডার / Class 07: পিনয়িন ও টোন উচ্চারণ ড্রিল — review teaching language, topic coverage and playlist quality.
+- M01: পিনয়িন, ৪ টোন ও স্ট্রোক অর্ডার / Class 07: পিনয়িন ও টোন উচ্চারণ ড্রিল — confirm teaching language and approve HOOncE7p1l4
+- M01: পিনয়িন, ৪ টোন ও স্ট্রোক অর্ডার / Class 07: পিনয়িন ও টোন উচ্চারণ ড্রিল — confirm teaching language and approve kQTRx4ULKy4
+- M01: পিনয়িন, ৪ টোন ও স্ট্রোক অর্ডার / Class 07: পিনয়িন ও টোন উচ্চারণ ড্রিল — confirm teaching language and approve TIr9K7HGJGY
+- M01: পিনয়িন, ৪ টোন ও স্ট্রোক অর্ডার / Quiz 01: পিনয়িন, ৪ টোন ও স্ট্রোক অর্ডার (৯০% গেট) — review the draft questions and confirm their educational accuracy.
+- M02: কোর হানজি, সংখ্যা, সময় ও টিকে থাকার মান্দারিন / Class 08: কোর হানজি ১: মানুষ, সংখ্যা, সময় — review teaching language, topic coverage and playlist quality.
+- M02: কোর হানজি, সংখ্যা, সময় ও টিকে থাকার মান্দারিন / Class 08: কোর হানজি ১: মানুষ, সংখ্যা, সময় — confirm teaching language and approve UL0Q2MK5f1k
+- M02: কোর হানজি, সংখ্যা, সময় ও টিকে থাকার মান্দারিন / Class 08: কোর হানজি ১: মানুষ, সংখ্যা, সময় — confirm teaching language and approve 1qA4kL0OWjI
+- M02: কোর হানজি, সংখ্যা, সময় ও টিকে থাকার মান্দারিন / Class 08: কোর হানজি ১: মানুষ, সংখ্যা, সময় — confirm teaching language and approve fzNU_csbX6U
+- M02: কোর হানজি, সংখ্যা, সময় ও টিকে থাকার মান্দারিন / Class 09: কোর হানজি ২: স্থান, খাবার, ক্রিয়া — review teaching language, topic coverage and playlist quality.
+- M02: কোর হানজি, সংখ্যা, সময় ও টিকে থাকার মান্দারিন / Class 09: কোর হানজি ২: স্থান, খাবার, ক্রিয়া — confirm teaching language and approve yWmZD-qqTx4
+- M02: কোর হানজি, সংখ্যা, সময় ও টিকে থাকার মান্দারিন / Class 09: কোর হানজি ২: স্থান, খাবার, ক্রিয়া — confirm teaching language and approve sVnYw_Wwbbg
+- M02: কোর হানজি, সংখ্যা, সময় ও টিকে থাকার মান্দারিন / Class 09: কোর হানজি ২: স্থান, খাবার, ক্রিয়া — confirm teaching language and approve pABxqtoqM2Y
+- M02: কোর হানজি, সংখ্যা, সময় ও টিকে থাকার মান্দারিন / Class 09: কোর হানজি ২: স্থান, খাবার, ক্রিয়া — confirm teaching language and approve o5RlVHEP0tg
+- M02: কোর হানজি, সংখ্যা, সময় ও টিকে থাকার মান্দারিন / Class 10: ০–১০০ সংখ্যা ও ফোন নম্বর — review teaching language, topic coverage and playlist quality.
+- M02: কোর হানজি, সংখ্যা, সময় ও টিকে থাকার মান্দারিন / Class 10: ০–১০০ সংখ্যা ও ফোন নম্বর — confirm teaching language and approve Y9oMtWhnY_k
+- M02: কোর হানজি, সংখ্যা, সময় ও টিকে থাকার মান্দারিন / Class 10: ০–১০০ সংখ্যা ও ফোন নম্বর — confirm teaching language and approve 7FstQR2bDXg
+- M02: কোর হানজি, সংখ্যা, সময় ও টিকে থাকার মান্দারিন / Class 10: ০–১০০ সংখ্যা ও ফোন নম্বর — confirm teaching language and approve YYi8A3Nqttc
+- M02: কোর হানজি, সংখ্যা, সময় ও টিকে থাকার মান্দারিন / Class 11: তারিখ, দিন ও ক্যালেন্ডারের প্রকাশ — review teaching language, topic coverage and playlist quality.
+- M02: কোর হানজি, সংখ্যা, সময় ও টিকে থাকার মান্দারিন / Class 11: তারিখ, দিন ও ক্যালেন্ডারের প্রকাশ — confirm teaching language and approve 0d38MJcUypQ
+- M02: কোর হানজি, সংখ্যা, সময় ও টিকে থাকার মান্দারিন / Class 11: তারিখ, দিন ও ক্যালেন্ডারের প্রকাশ — confirm teaching language and approve 3mBvFwMFSN0
+- M02: কোর হানজি, সংখ্যা, সময় ও টিকে থাকার মান্দারিন / Class 11: তারিখ, দিন ও ক্যালেন্ডারের প্রকাশ — confirm teaching language and approve FnJNIfovk3I
+- M02: কোর হানজি, সংখ্যা, সময় ও টিকে থাকার মান্দারিন / Class 12: সময় বলা ও শিডিউল — review teaching language, topic coverage and playlist quality.
+- M02: কোর হানজি, সংখ্যা, সময় ও টিকে থাকার মান্দারিন / Class 12: সময় বলা ও শিডিউল — confirm teaching language and approve qZNnIo0T9hQ
+- M02: কোর হানজি, সংখ্যা, সময় ও টিকে থাকার মান্দারিন / Class 12: সময় বলা ও শিডিউল — confirm teaching language and approve V4RHLgdnFBo
+- M02: কোর হানজি, সংখ্যা, সময় ও টিকে থাকার মান্দারিন / Class 12: সময় বলা ও শিডিউল — confirm teaching language and approve O5gO_vMtI3I
+- M02: কোর হানজি, সংখ্যা, সময় ও টিকে থাকার মান্দারিন / Class 13: 是/有/在 মৌলিক বাক্যগঠন — review teaching language, topic coverage and playlist quality.
+- M02: কোর হানজি, সংখ্যা, সময় ও টিকে থাকার মান্দারিন / Class 13: 是/有/在 মৌলিক বাক্যগঠন — confirm teaching language and approve kY9YmdA9eQo
+- M02: কোর হানজি, সংখ্যা, সময় ও টিকে থাকার মান্দারিন / Class 13: 是/有/在 মৌলিক বাক্যগঠন — confirm teaching language and approve wVhpFR3IUxI
+- M02: কোর হানজি, সংখ্যা, সময় ও টিকে থাকার মান্দারিন / Class 13: 是/有/在 মৌলিক বাক্যগঠন — confirm teaching language and approve RVfqNCK2NSQ
+- M02: কোর হানজি, সংখ্যা, সময় ও টিকে থাকার মান্দারিন / Class 13: 是/有/在 মৌলিক বাক্যগঠন — confirm teaching language and approve LbXpA4stPHw
+- M02: কোর হানজি, সংখ্যা, সময় ও টিকে থাকার মান্দারিন / Class 14: খাবার ও চা অর্ডারের মান্দারিন — review teaching language, topic coverage and playlist quality.
+- M02: কোর হানজি, সংখ্যা, সময় ও টিকে থাকার মান্দারিন / Class 14: খাবার ও চা অর্ডারের মান্দারিন — confirm teaching language and approve 1NW-4WidG7Y
+- M02: কোর হানজি, সংখ্যা, সময় ও টিকে থাকার মান্দারিন / Class 14: খাবার ও চা অর্ডারের মান্দারিন — confirm teaching language and approve LbhqkXDXW0k
+- M02: কোর হানজি, সংখ্যা, সময় ও টিকে থাকার মান্দারিন / Class 14: খাবার ও চা অর্ডারের মান্দারিন — confirm teaching language and approve 6f3R7mgdJIU
+- M02: কোর হানজি, সংখ্যা, সময় ও টিকে থাকার মান্দারিন / Class 15: মান্দারিন ক্যাফে রোলপ্লে — review teaching language, topic coverage and playlist quality.
+- M02: কোর হানজি, সংখ্যা, সময় ও টিকে থাকার মান্দারিন / Class 15: মান্দারিন ক্যাফে রোলপ্লে — confirm teaching language and approve e0w7HWGBMwk
+- M02: কোর হানজি, সংখ্যা, সময় ও টিকে থাকার মান্দারিন / Class 15: মান্দারিন ক্যাফে রোলপ্লে — confirm teaching language and approve crYw0lxLjAA
+- M02: কোর হানজি, সংখ্যা, সময় ও টিকে থাকার মান্দারিন / Class 15: মান্দারিন ক্যাফে রোলপ্লে — confirm teaching language and approve ALwSjT_6jzo
+- M02: কোর হানজি, সংখ্যা, সময় ও টিকে থাকার মান্দারিন / Quiz 02: কোর হানজি, সংখ্যা, সময় ও টিকে থাকার মান্দারিন (৯০% গেট) — review the draft questions and confirm their educational accuracy.
+- M03: মেজার ওয়ার্ড, প্রশ্ন ও পরিবার / Class 16: মেজার ওয়ার্ড 个, 本, 杯, 件, 张 — review teaching language, topic coverage and playlist quality.
+- M03: মেজার ওয়ার্ড, প্রশ্ন ও পরিবার / Class 16: মেজার ওয়ার্ড 个, 本, 杯, 件, 张 — confirm teaching language and approve kv013AEqaM0
+- M03: মেজার ওয়ার্ড, প্রশ্ন ও পরিবার / Class 16: মেজার ওয়ার্ড 个, 本, 杯, 件, 张 — confirm teaching language and approve u2X3g_St8Gw
+- M03: মেজার ওয়ার্ড, প্রশ্ন ও পরিবার / Class 16: মেজার ওয়ার্ড 个, 本, 杯, 件, 张 — confirm teaching language and approve 5BNxDj_h9iQ
+- M03: মেজার ওয়ার্ড, প্রশ্ন ও পরিবার / Class 17: আরও মেজার ওয়ার্ড ও ক্লাসিফায়ার — review teaching language, topic coverage and playlist quality.
+- M03: মেজার ওয়ার্ড, প্রশ্ন ও পরিবার / Class 17: আরও মেজার ওয়ার্ড ও ক্লাসিফায়ার — confirm teaching language and approve 9yJ24hxN0VQ
+- M03: মেজার ওয়ার্ড, প্রশ্ন ও পরিবার / Class 17: আরও মেজার ওয়ার্ড ও ক্লাসিফায়ার — confirm teaching language and approve pJ5HFnW1OhY
+- M03: মেজার ওয়ার্ড, প্রশ্ন ও পরিবার / Class 17: আরও মেজার ওয়ার্ড ও ক্লাসিফায়ার — confirm teaching language and approve X5EDxq7OWu4
+- M03: মেজার ওয়ার্ড, প্রশ্ন ও পরিবার / Class 18: প্রশ্নশব্দ 什么, 谁, 哪, 怎么, 为什么 — review teaching language, topic coverage and playlist quality.
+- M03: মেজার ওয়ার্ড, প্রশ্ন ও পরিবার / Class 18: প্রশ্নশব্দ 什么, 谁, 哪, 怎么, 为什么 — confirm teaching language and approve gtWYSI3-P-I
+- M03: মেজার ওয়ার্ড, প্রশ্ন ও পরিবার / Class 18: প্রশ্নশব্দ 什么, 谁, 哪, 怎么, 为什么 — confirm teaching language and approve CqFlXgiFbfQ
+- M03: মেজার ওয়ার্ড, প্রশ্ন ও পরিবার / Class 18: প্রশ্নশব্দ 什么, 谁, 哪, 怎么, 为什么 — confirm teaching language and approve 4UtzMAiwmUw
+- M03: মেজার ওয়ার্ড, প্রশ্ন ও পরিবার / Class 19: হ্যাঁ/না প্রশ্ন ও 吗/呢 — review teaching language, topic coverage and playlist quality.
+- M03: মেজার ওয়ার্ড, প্রশ্ন ও পরিবার / Class 19: হ্যাঁ/না প্রশ্ন ও 吗/呢 — confirm teaching language and approve uvtZpiQs4sI
+- M03: মেজার ওয়ার্ড, প্রশ্ন ও পরিবার / Class 19: হ্যাঁ/না প্রশ্ন ও 吗/呢 — confirm teaching language and approve 4-D9U6dfXJ0
+- M03: মেজার ওয়ার্ড, প্রশ্ন ও পরিবার / Class 19: হ্যাঁ/না প্রশ্ন ও 吗/呢 — confirm teaching language and approve oBpkDPswfao
+- M03: মেজার ওয়ার্ড, প্রশ্ন ও পরিবার / Class 20: পরিবারের সদস্য ও সম্পর্ক — review teaching language, topic coverage and playlist quality.
+- M03: মেজার ওয়ার্ড, প্রশ্ন ও পরিবার / Class 20: পরিবারের সদস্য ও সম্পর্ক — confirm teaching language and approve lNsrQsl-Y10
+- M03: মেজার ওয়ার্ড, প্রশ্ন ও পরিবার / Class 20: পরিবারের সদস্য ও সম্পর্ক — confirm teaching language and approve 6q5jb1t9L7o
+- M03: মেজার ওয়ার্ড, প্রশ্ন ও পরিবার / Class 20: পরিবারের সদস্য ও সম্পর্ক — confirm teaching language and approve KHNmtGuxy34
+- M03: মেজার ওয়ার্ড, প্রশ্ন ও পরিবার / Class 20: পরিবারের সদস্য ও সম্পর্ক — confirm teaching language and approve -aeW6eW9S-c
+- M03: মেজার ওয়ার্ড, প্রশ্ন ও পরিবার / Class 21: পরিবার ও বন্ধুদের বর্ণনা — review teaching language, topic coverage and playlist quality.
+- M03: মেজার ওয়ার্ড, প্রশ্ন ও পরিবার / Class 21: পরিবার ও বন্ধুদের বর্ণনা — confirm teaching language and approve k2cwkCIoTa8
+- M03: মেজার ওয়ার্ড, প্রশ্ন ও পরিবার / Class 21: পরিবার ও বন্ধুদের বর্ণনা — confirm teaching language and approve wr3r1igSaK0
+- M03: মেজার ওয়ার্ড, প্রশ্ন ও পরিবার / Class 21: পরিবার ও বন্ধুদের বর্ণনা — confirm teaching language and approve o_st_YdmpHE
+- M03: মেজার ওয়ার্ড, প্রশ্ন ও পরিবার / Class 22: মেজার ওয়ার্ড ও পরিবার কথোপকথন ড্রিল — review teaching language, topic coverage and playlist quality.
+- M03: মেজার ওয়ার্ড, প্রশ্ন ও পরিবার / Class 22: মেজার ওয়ার্ড ও পরিবার কথোপকথন ড্রিল — confirm teaching language and approve y6NbkHGg19g
+- M03: মেজার ওয়ার্ড, প্রশ্ন ও পরিবার / Class 22: মেজার ওয়ার্ড ও পরিবার কথোপকথন ড্রিল — confirm teaching language and approve Iq2i5r6qtno
+- M03: মেজার ওয়ার্ড, প্রশ্ন ও পরিবার / Class 22: মেজার ওয়ার্ড ও পরিবার কথোপকথন ড্রিল — confirm teaching language and approve S0FStImyJDo
+- M03: মেজার ওয়ার্ড, প্রশ্ন ও পরিবার / Quiz 03: মেজার ওয়ার্ড, প্রশ্ন ও পরিবার (৯০% গেট) — review the draft questions and confirm their educational accuracy.
+- M04: দিকনির্দেশনা, যাতায়াত, কেনাকাটা ও মোবাইল পেমেন্ট / Class 23: স্থান: 上/下/里/外/前/后/旁边 — review teaching language, topic coverage and playlist quality.
+- M04: দিকনির্দেশনা, যাতায়াত, কেনাকাটা ও মোবাইল পেমেন্ট / Class 23: স্থান: 上/下/里/外/前/后/旁边 — confirm teaching language and approve gAB7uTxl2os
+- M04: দিকনির্দেশনা, যাতায়াত, কেনাকাটা ও মোবাইল পেমেন্ট / Class 23: স্থান: 上/下/里/外/前/后/旁边 — confirm teaching language and approve B4TicU3CXkc
+- M04: দিকনির্দেশনা, যাতায়াত, কেনাকাটা ও মোবাইল পেমেন্ট / Class 23: স্থান: 上/下/里/外/前/后/旁边 — confirm teaching language and approve ItauKR6cGgI
+- M04: দিকনির্দেশনা, যাতায়াত, কেনাকাটা ও মোবাইল পেমেন্ট / Class 23: স্থান: 上/下/里/外/前/后/旁边 — confirm teaching language and approve yF_sMivmMKc
+- M04: দিকনির্দেশনা, যাতায়াত, কেনাকাটা ও মোবাইল পেমেন্ট / Class 23: স্থান: 上/下/里/外/前/后/旁边 — confirm teaching language and approve EnrDBPL7zt4
+- M04: দিকনির্দেশনা, যাতায়াত, কেনাকাটা ও মোবাইল পেমেন্ট / Class 24: দিক জিজ্ঞাসা ও দিকনির্দেশ দেওয়া — review teaching language, topic coverage and playlist quality.
+- M04: দিকনির্দেশনা, যাতায়াত, কেনাকাটা ও মোবাইল পেমেন্ট / Class 24: দিক জিজ্ঞাসা ও দিকনির্দেশ দেওয়া — confirm teaching language and approve Wxi5Qn-47jY
+- M04: দিকনির্দেশনা, যাতায়াত, কেনাকাটা ও মোবাইল পেমেন্ট / Class 24: দিক জিজ্ঞাসা ও দিকনির্দেশ দেওয়া — confirm teaching language and approve calv1Zn4Pw8
+- M04: দিকনির্দেশনা, যাতায়াত, কেনাকাটা ও মোবাইল পেমেন্ট / Class 24: দিক জিজ্ঞাসা ও দিকনির্দেশ দেওয়া — confirm teaching language and approve YugTEoyWtoU
+- M04: দিকনির্দেশনা, যাতায়াত, কেনাকাটা ও মোবাইল পেমেন্ট / Class 25: মেট্রো, বাস ও ট্যাক্সি যাতায়াত — review teaching language, topic coverage and playlist quality.
+- M04: দিকনির্দেশনা, যাতায়াত, কেনাকাটা ও মোবাইল পেমেন্ট / Class 25: মেট্রো, বাস ও ট্যাক্সি যাতায়াত — confirm teaching language and approve TJNw_u9Snic
+- M04: দিকনির্দেশনা, যাতায়াত, কেনাকাটা ও মোবাইল পেমেন্ট / Class 25: মেট্রো, বাস ও ট্যাক্সি যাতায়াত — confirm teaching language and approve 1Pg1xwRyl7U
+- M04: দিকনির্দেশনা, যাতায়াত, কেনাকাটা ও মোবাইল পেমেন্ট / Class 25: মেট্রো, বাস ও ট্যাক্সি যাতায়াত — confirm teaching language and approve Ww91DEcw6to
+- M04: দিকনির্দেশনা, যাতায়াত, কেনাকাটা ও মোবাইল পেমেন্ট / Class 26: কেনাকাটার শব্দ ও দাম — review teaching language, topic coverage and playlist quality.
+- M04: দিকনির্দেশনা, যাতায়াত, কেনাকাটা ও মোবাইল পেমেন্ট / Class 26: কেনাকাটার শব্দ ও দাম — confirm teaching language and approve h29Dp2QfYvg
+- M04: দিকনির্দেশনা, যাতায়াত, কেনাকাটা ও মোবাইল পেমেন্ট / Class 26: কেনাকাটার শব্দ ও দাম — confirm teaching language and approve yEzhxAedZzc
+- M04: দিকনির্দেশনা, যাতায়াত, কেনাকাটা ও মোবাইল পেমেন্ট / Class 26: কেনাকাটার শব্দ ও দাম — confirm teaching language and approve THV3YmIYxNQ
+- M04: দিকনির্দেশনা, যাতায়াত, কেনাকাটা ও মোবাইল পেমেন্ট / Class 27: মোবাইল পেমেন্ট ও ডিজিটাল ওয়ালেট — review teaching language, topic coverage and playlist quality.
+- M04: দিকনির্দেশনা, যাতায়াত, কেনাকাটা ও মোবাইল পেমেন্ট / Class 27: মোবাইল পেমেন্ট ও ডিজিটাল ওয়ালেট — confirm teaching language and approve PQwe2NDhCIc
+- M04: দিকনির্দেশনা, যাতায়াত, কেনাকাটা ও মোবাইল পেমেন্ট / Class 27: মোবাইল পেমেন্ট ও ডিজিটাল ওয়ালেট — confirm teaching language and approve -jL7hjtvM1s
+- M04: দিকনির্দেশনা, যাতায়াত, কেনাকাটা ও মোবাইল পেমেন্ট / Class 27: মোবাইল পেমেন্ট ও ডিজিটাল ওয়ালেট — confirm teaching language and approve ATFJW4izS40
+- M04: দিকনির্দেশনা, যাতায়াত, কেনাকাটা ও মোবাইল পেমেন্ট / Class 28: দাম-দর ও ভদ্র অনুরোধ — review teaching language, topic coverage and playlist quality.
+- M04: দিকনির্দেশনা, যাতায়াত, কেনাকাটা ও মোবাইল পেমেন্ট / Class 28: দাম-দর ও ভদ্র অনুরোধ — confirm teaching language and approve OXvOKByfNNc
+- M04: দিকনির্দেশনা, যাতায়াত, কেনাকাটা ও মোবাইল পেমেন্ট / Class 28: দাম-দর ও ভদ্র অনুরোধ — confirm teaching language and approve FgTDr7VEcPY
+- M04: দিকনির্দেশনা, যাতায়াত, কেনাকাটা ও মোবাইল পেমেন্ট / Class 28: দাম-দর ও ভদ্র অনুরোধ — confirm teaching language and approve S6VfkLgETG8
+- M04: দিকনির্দেশনা, যাতায়াত, কেনাকাটা ও মোবাইল পেমেন্ট / Class 29: হারানো জিনিস ও সাহায্য চাওয়া — review teaching language, topic coverage and playlist quality.
+- M04: দিকনির্দেশনা, যাতায়াত, কেনাকাটা ও মোবাইল পেমেন্ট / Class 29: হারানো জিনিস ও সাহায্য চাওয়া — confirm teaching language and approve p5bkTvx-FQI
+- M04: দিকনির্দেশনা, যাতায়াত, কেনাকাটা ও মোবাইল পেমেন্ট / Class 29: হারানো জিনিস ও সাহায্য চাওয়া — confirm teaching language and approve zqgjJIByvzQ
+- M04: দিকনির্দেশনা, যাতায়াত, কেনাকাটা ও মোবাইল পেমেন্ট / Class 29: হারানো জিনিস ও সাহায্য চাওয়া — confirm teaching language and approve hZM05y1AUBQ
+- M04: দিকনির্দেশনা, যাতায়াত, কেনাকাটা ও মোবাইল পেমেন্ট / Class 30: যাতায়াত ও কেনাকাটার রোলপ্লে — review teaching language, topic coverage and playlist quality.
+- M04: দিকনির্দেশনা, যাতায়াত, কেনাকাটা ও মোবাইল পেমেন্ট / Class 30: যাতায়াত ও কেনাকাটার রোলপ্লে — confirm teaching language and approve -azkILWhIEw
+- M04: দিকনির্দেশনা, যাতায়াত, কেনাকাটা ও মোবাইল পেমেন্ট / Class 30: যাতায়াত ও কেনাকাটার রোলপ্লে — confirm teaching language and approve IEFPcSfGL7Q
+- M04: দিকনির্দেশনা, যাতায়াত, কেনাকাটা ও মোবাইল পেমেন্ট / Class 30: যাতায়াত ও কেনাকাটার রোলপ্লে — confirm teaching language and approve Tpp2FfQrHZg
+- M04: দিকনির্দেশনা, যাতায়াত, কেনাকাটা ও মোবাইল পেমেন্ট / Class 30: যাতায়াত ও কেনাকাটার রোলপ্লে — confirm teaching language and approve z8fYuFH9Y7k
+- M04: দিকনির্দেশনা, যাতায়াত, কেনাকাটা ও মোবাইল পেমেন্ট / Quiz 04: দিকনির্দেশনা, যাতায়াত, কেনাকাটা ও মোবাইল পেমেন্ট (৯০% গেট) — review the draft questions and confirm their educational accuracy.
+- M05: অ্যাসপেক্ট 了, 过 ও সময়কাল / Class 31: সম্পন্ন ক্রিয়া 了 — review teaching language, topic coverage and playlist quality.
+- M05: অ্যাসপেক্ট 了, 过 ও সময়কাল / Class 31: সম্পন্ন ক্রিয়া 了 — confirm teaching language and approve UJ0i4PQnpho
+- M05: অ্যাসপেক্ট 了, 过 ও সময়কাল / Class 31: সম্পন্ন ক্রিয়া 了 — confirm teaching language and approve NDKqFFLX49k
+- M05: অ্যাসপেক্ট 了, 过 ও সময়কাল / Class 31: সম্পন্ন ক্রিয়া 了 — confirm teaching language and approve lw_gWWcvssQ
+- M05: অ্যাসপেক্ট 了, 过 ও সময়কাল / Class 32: অবস্থা-পরিবর্তন 了 ও বাক্যশেষ 了 — review teaching language, topic coverage and playlist quality.
+- M05: অ্যাসপেক্ট 了, 过 ও সময়কাল / Class 32: অবস্থা-পরিবর্তন 了 ও বাক্যশেষ 了 — confirm teaching language and approve vyMmPgJTKrI
+- M05: অ্যাসপেক্ট 了, 过 ও সময়কাল / Class 32: অবস্থা-পরিবর্তন 了 ও বাক্যশেষ 了 — confirm teaching language and approve c_HguGswfKc
+- M05: অ্যাসপেক্ট 了, 过 ও সময়কাল / Class 32: অবস্থা-পরিবর্তন 了 ও বাক্যশেষ 了 — confirm teaching language and approve Nh_NGYXofHk
+- M05: অ্যাসপেক্ট 了, 过 ও সময়কাল / Class 33: অভিজ্ঞতাসূচক 过 — review teaching language, topic coverage and playlist quality.
+- M05: অ্যাসপেক্ট 了, 过 ও সময়কাল / Class 33: অভিজ্ঞতাসূচক 过 — confirm teaching language and approve RHDE2NJwSqw
+- M05: অ্যাসপেক্ট 了, 过 ও সময়কাল / Class 33: অভিজ্ঞতাসূচক 过 — confirm teaching language and approve 6Z6kHKwvcXE
+- M05: অ্যাসপেক্ট 了, 过 ও সময়কাল / Class 33: অভিজ্ঞতাসূচক 过 — confirm teaching language and approve KPZWYPN2pd8
+- M05: অ্যাসপেক্ট 了, 过 ও সময়কাল / Class 34: 了 বনাম 过 পার্থক্য — review teaching language, topic coverage and playlist quality.
+- M05: অ্যাসপেক্ট 了, 过 ও সময়কাল / Class 34: 了 বনাম 过 পার্থক্য — confirm teaching language and approve wK2tyrJEY4U
+- M05: অ্যাসপেক্ট 了, 过 ও সময়কাল / Class 34: 了 বনাম 过 পার্থক্য — confirm teaching language and approve l9ndbFraG2o
+- M05: অ্যাসপেক্ট 了, 过 ও সময়কাল / Class 34: 了 বনাম 过 পার্থক্য — confirm teaching language and approve 7m3TuwgalmU
+- M05: অ্যাসপেক্ট 了, 过 ও সময়কাল / Class 35: সময়কাল প্রকাশ ও 多久 — review teaching language, topic coverage and playlist quality.
+- M05: অ্যাসপেক্ট 了, 过 ও সময়কাল / Class 35: সময়কাল প্রকাশ ও 多久 — confirm teaching language and approve 0TYldJQSipk
+- M05: অ্যাসপেক্ট 了, 过 ও সময়কাল / Class 35: সময়কাল প্রকাশ ও 多久 — confirm teaching language and approve dgRelCW6EYE
+- M05: অ্যাসপেক্ট 了, 过 ও সময়কাল / Class 35: সময়কাল প্রকাশ ও 多久 — confirm teaching language and approve wXP-n_Rdv_U
+- M05: অ্যাসপেক্ট 了, 过 ও সময়কাল / Class 36: অতীত অভিজ্ঞতা নিয়ে কথা বলা — review teaching language, topic coverage and playlist quality.
+- M05: অ্যাসপেক্ট 了, 过 ও সময়কাল / Class 36: অতীত অভিজ্ঞতা নিয়ে কথা বলা — confirm teaching language and approve ynjZYTK28HI
+- M05: অ্যাসপেক্ট 了, 过 ও সময়কাল / Class 36: অতীত অভিজ্ঞতা নিয়ে কথা বলা — confirm teaching language and approve JK8nXWkBwbM
+- M05: অ্যাসপেক্ট 了, 过 ও সময়কাল / Class 36: অতীত অভিজ্ঞতা নিয়ে কথা বলা — confirm teaching language and approve _UxECPYSWVs
+- M05: অ্যাসপেক্ট 了, 过 ও সময়কাল / Class 37: অ্যাসপেক্ট পার্টিকেল সাবলীলতা ড্রিল — review teaching language, topic coverage and playlist quality.
+- M05: অ্যাসপেক্ট 了, 过 ও সময়কাল / Class 37: অ্যাসপেক্ট পার্টিকেল সাবলীলতা ড্রিল — confirm teaching language and approve tY-ApsBmGxU
+- M05: অ্যাসপেক্ট 了, 过 ও সময়কাল / Class 37: অ্যাসপেক্ট পার্টিকেল সাবলীলতা ড্রিল — confirm teaching language and approve VX3j94qVXGs
+- M05: অ্যাসপেক্ট 了, 过 ও সময়কাল / Class 37: অ্যাসপেক্ট পার্টিকেল সাবলীলতা ড্রিল — confirm teaching language and approve K_NJYlYrqEc
+- M05: অ্যাসপেক্ট 了, 过 ও সময়কাল / Quiz 05: অ্যাসপেক্ট 了, 过 ও সময়কাল (৯০% গেট) — review the draft questions and confirm their educational accuracy.
+- M06: 的 মডিফায়ার, বর্ণনা ও ডাক্তার দেখানো / Class 38: 的 মডিফায়ার ও অধিকার — review teaching language, topic coverage and playlist quality.
+- M06: 的 মডিফায়ার, বর্ণনা ও ডাক্তার দেখানো / Class 38: 的 মডিফায়ার ও অধিকার — confirm teaching language and approve aQ7EPnd4m2w
+- M06: 的 মডিফায়ার, বর্ণনা ও ডাক্তার দেখানো / Class 38: 的 মডিফায়ার ও অধিকার — confirm teaching language and approve sEveOgJn7JA
+- M06: 的 মডিফায়ার, বর্ণনা ও ডাক্তার দেখানো / Class 38: 的 মডিফায়ার ও অধিকার — confirm teaching language and approve eRU8OhH4kbE
+- M06: 的 মডিফায়ার, বর্ণনা ও ডাক্তার দেখানো / Class 38: 的 মডিফায়ার ও অধিকার — confirm teaching language and approve OH0XxOOji4s
+- M06: 的 মডিফায়ার, বর্ণনা ও ডাক্তার দেখানো / Class 38: 的 মডিফায়ার ও অধিকার — confirm teaching language and approve V9jX3VYAIco
+- M06: 的 মডিফায়ার, বর্ণনা ও ডাক্তার দেখানো / Class 39: মানুষের চেহারা ও ব্যক্তিত্ব বর্ণনা — review teaching language, topic coverage and playlist quality.
+- M06: 的 মডিফায়ার, বর্ণনা ও ডাক্তার দেখানো / Class 39: মানুষের চেহারা ও ব্যক্তিত্ব বর্ণনা — confirm teaching language and approve AWV7_-wZ3EY
+- M06: 的 মডিফায়ার, বর্ণনা ও ডাক্তার দেখানো / Class 39: মানুষের চেহারা ও ব্যক্তিত্ব বর্ণনা — confirm teaching language and approve RZVSZhKngvI
+- M06: 的 মডিফায়ার, বর্ণনা ও ডাক্তার দেখানো / Class 39: মানুষের চেহারা ও ব্যক্তিত্ব বর্ণনা — confirm teaching language and approve 9xkCN4hNyAo
+- M06: 的 মডিফায়ার, বর্ণনা ও ডাক্তার দেখানো / Class 40: স্থান ও বস্তুর বর্ণনা — review teaching language, topic coverage and playlist quality.
+- M06: 的 মডিফায়ার, বর্ণনা ও ডাক্তার দেখানো / Class 40: স্থান ও বস্তুর বর্ণনা — confirm teaching language and approve w3oZ2rJ7Qa0
+- M06: 的 মডিফায়ার, বর্ণনা ও ডাক্তার দেখানো / Class 40: স্থান ও বস্তুর বর্ণনা — confirm teaching language and approve a7rdoqBeAwU
+- M06: 的 মডিফায়ার, বর্ণনা ও ডাক্তার দেখানো / Class 40: স্থান ও বস্তুর বর্ণনা — confirm teaching language and approve frQ2FvmB2AA
+- M06: 的 মডিফায়ার, বর্ণনা ও ডাক্তার দেখানো / Class 41: ডাক্তার ও ফার্মেসি ভিজিটের বাক্য — review teaching language, topic coverage and playlist quality.
+- M06: 的 মডিফায়ার, বর্ণনা ও ডাক্তার দেখানো / Class 41: ডাক্তার ও ফার্মেসি ভিজিটের বাক্য — confirm teaching language and approve 22l63-lVTKg
+- M06: 的 মডিফায়ার, বর্ণনা ও ডাক্তার দেখানো / Class 41: ডাক্তার ও ফার্মেসি ভিজিটের বাক্য — confirm teaching language and approve Eb14AfOBpXs
+- M06: 的 মডিফায়ার, বর্ণনা ও ডাক্তার দেখানো / Class 41: ডাক্তার ও ফার্মেসি ভিজিটের বাক্য — confirm teaching language and approve 7i64qnNQiMk
+- M06: 的 মডিফায়ার, বর্ণনা ও ডাক্তার দেখানো / Class 41: ডাক্তার ও ফার্মেসি ভিজিটের বাক্য — confirm teaching language and approve a-ARz17dslo
+- M06: 的 মডিফায়ার, বর্ণনা ও ডাক্তার দেখানো / Class 42: স্বাস্থ্য উপসর্গ ও পরামর্শ — review teaching language, topic coverage and playlist quality.
+- M06: 的 মডিফায়ার, বর্ণনা ও ডাক্তার দেখানো / Class 42: স্বাস্থ্য উপসর্গ ও পরামর্শ — confirm teaching language and approve XugfcbhkLAA
+- M06: 的 মডিফায়ার, বর্ণনা ও ডাক্তার দেখানো / Class 42: স্বাস্থ্য উপসর্গ ও পরামর্শ — confirm teaching language and approve ZV-7tQXXkH4
+- M06: 的 মডিফায়ার, বর্ণনা ও ডাক্তার দেখানো / Class 42: স্বাস্থ্য উপসর্গ ও পরামর্শ — confirm teaching language and approve WKid6KSbHkM
+- M06: 的 মডিফায়ার, বর্ণনা ও ডাক্তার দেখানো / Class 43: Professor Tou-এর সাথে বর্ণনার স্পারিং — review teaching language, topic coverage and playlist quality.
+- M06: 的 মডিফায়ার, বর্ণনা ও ডাক্তার দেখানো / Class 43: Professor Tou-এর সাথে বর্ণনার স্পারিং — confirm teaching language and approve eU9R0IPpaRo
+- M06: 的 মডিফায়ার, বর্ণনা ও ডাক্তার দেখানো / Class 43: Professor Tou-এর সাথে বর্ণনার স্পারিং — confirm teaching language and approve 1OxVNGgeIxM
+- M06: 的 মডিফায়ার, বর্ণনা ও ডাক্তার দেখানো / Class 43: Professor Tou-এর সাথে বর্ণনার স্পারিং — confirm teaching language and approve LlQQZfEAJ_I
+- M06: 的 মডিফায়ার, বর্ণনা ও ডাক্তার দেখানো / Class 44: অতীত স্বাস্থ্য ভিজিট আবার বলা — review teaching language, topic coverage and playlist quality.
+- M06: 的 মডিফায়ার, বর্ণনা ও ডাক্তার দেখানো / Class 44: অতীত স্বাস্থ্য ভিজিট আবার বলা — confirm teaching language and approve CKyZmPTE5Do
+- M06: 的 মডিফায়ার, বর্ণনা ও ডাক্তার দেখানো / Class 44: অতীত স্বাস্থ্য ভিজিট আবার বলা — confirm teaching language and approve o44tIy8fcCE
+- M06: 的 মডিফায়ার, বর্ণনা ও ডাক্তার দেখানো / Class 44: অতীত স্বাস্থ্য ভিজিট আবার বলা — confirm teaching language and approve rTou0bU411o
+- M06: 的 মডিফায়ার, বর্ণনা ও ডাক্তার দেখানো / Class 44: অতীত স্বাস্থ্য ভিজিট আবার বলা — confirm teaching language and approve 5VyCgNqOyxE
+- M06: 的 মডিফায়ার, বর্ণনা ও ডাক্তার দেখানো / Class 45: বর্ণনা ও স্বাস্থ্য রোলপ্লে — review teaching language, topic coverage and playlist quality.
+- M06: 的 মডিফায়ার, বর্ণনা ও ডাক্তার দেখানো / Class 45: বর্ণনা ও স্বাস্থ্য রোলপ্লে — confirm teaching language and approve JjiJu5KjZ_4
+- M06: 的 মডিফায়ার, বর্ণনা ও ডাক্তার দেখানো / Class 45: বর্ণনা ও স্বাস্থ্য রোলপ্লে — confirm teaching language and approve wWgkxn3PPrU
+- M06: 的 মডিফায়ার, বর্ণনা ও ডাক্তার দেখানো / Class 45: বর্ণনা ও স্বাস্থ্য রোলপ্লে — confirm teaching language and approve eYYi1m2guUk
+- M06: 的 মডিফায়ার, বর্ণনা ও ডাক্তার দেখানো / Quiz 06: 的 মডিফায়ার, বর্ণনা ও ডাক্তার দেখানো (৯০% গেট) — review the draft questions and confirm their educational accuracy.
+- M07: কমপ্লিমেন্ট ও মোডাল ক্রিয়া / Class 46: রেজাল্টেটিভ কমপ্লিমেন্ট 完/到/好/见 — review teaching language, topic coverage and playlist quality.
+- M07: কমপ্লিমেন্ট ও মোডাল ক্রিয়া / Class 46: রেজাল্টেটিভ কমপ্লিমেন্ট 完/到/好/见 — confirm teaching language and approve Y_CPDczYTUM
+- M07: কমপ্লিমেন্ট ও মোডাল ক্রিয়া / Class 46: রেজাল্টেটিভ কমপ্লিমেন্ট 完/到/好/见 — confirm teaching language and approve y38iIPBLcik
+- M07: কমপ্লিমেন্ট ও মোডাল ক্রিয়া / Class 46: রেজাল্টেটিভ কমপ্লিমেন্ট 完/到/好/见 — confirm teaching language and approve aoE6WvN50qw
+- M07: কমপ্লিমেন্ট ও মোডাল ক্রিয়া / Class 47: ডিরেকশনাল কমপ্লিমেন্ট 来/去/上/下 — review teaching language, topic coverage and playlist quality.
+- M07: কমপ্লিমেন্ট ও মোডাল ক্রিয়া / Class 47: ডিরেকশনাল কমপ্লিমেন্ট 来/去/上/下 — confirm teaching language and approve Kyr0L8JZQao
+- M07: কমপ্লিমেন্ট ও মোডাল ক্রিয়া / Class 47: ডিরেকশনাল কমপ্লিমেন্ট 来/去/上/下 — confirm teaching language and approve hAx7rv3aGRE
+- M07: কমপ্লিমেন্ট ও মোডাল ক্রিয়া / Class 47: ডিরেকশনাল কমপ্লিমেন্ট 来/去/上/下 — confirm teaching language and approve 9HSVZKIbn5Y
+- M07: কমপ্লিমেন্ট ও মোডাল ক্রিয়া / Class 47: ডিরেকশনাল কমপ্লিমেন্ট 来/去/上/下 — confirm teaching language and approve U6Shead8n0I
+- M07: কমপ্লিমেন্ট ও মোডাল ক্রিয়া / Class 47: ডিরেকশনাল কমপ্লিমেন্ট 来/去/上/下 — confirm teaching language and approve EWAbGU3CB0M
+- M07: কমপ্লিমেন্ট ও মোডাল ক্রিয়া / Class 47: ডিরেকশনাল কমপ্লিমেন্ট 来/去/上/下 — confirm teaching language and approve sMG8gdUIwaI
+- M07: কমপ্লিমেন্ট ও মোডাল ক্রিয়া / Class 48: পটেনশিয়াল কমপ্লিমেন্ট 得/不 — review teaching language, topic coverage and playlist quality.
+- M07: কমপ্লিমেন্ট ও মোডাল ক্রিয়া / Class 48: পটেনশিয়াল কমপ্লিমেন্ট 得/不 — confirm teaching language and approve IZrysoLuilQ
+- M07: কমপ্লিমেন্ট ও মোডাল ক্রিয়া / Class 48: পটেনশিয়াল কমপ্লিমেন্ট 得/不 — confirm teaching language and approve oGQO1IkOVxQ
+- M07: কমপ্লিমেন্ট ও মোডাল ক্রিয়া / Class 48: পটেনশিয়াল কমপ্লিমেন্ট 得/不 — confirm teaching language and approve 2RsLdsVY-JI
+- M07: কমপ্লিমেন্ট ও মোডাল ক্রিয়া / Class 48: পটেনশিয়াল কমপ্লিমেন্ট 得/不 — confirm teaching language and approve g2kiiYJ2tOE
+- M07: কমপ্লিমেন্ট ও মোডাল ক্রিয়া / Class 49: মোডাল ক্রিয়া 会, 能, 可以 — review teaching language, topic coverage and playlist quality.
+- M07: কমপ্লিমেন্ট ও মোডাল ক্রিয়া / Class 49: মোডাল ক্রিয়া 会, 能, 可以 — confirm teaching language and approve wqOS8FTxpFs
+- M07: কমপ্লিমেন্ট ও মোডাল ক্রিয়া / Class 49: মোডাল ক্রিয়া 会, 能, 可以 — confirm teaching language and approve twmLX_CX9iM
+- M07: কমপ্লিমেন্ট ও মোডাল ক্রিয়া / Class 49: মোডাল ক্রিয়া 会, 能, 可以 — confirm teaching language and approve eU_XKjpQHaw
+- M07: কমপ্লিমেন্ট ও মোডাল ক্রিয়া / Class 50: অনুমতি চাওয়া ও অনুরোধ করা — review teaching language, topic coverage and playlist quality.
+- M07: কমপ্লিমেন্ট ও মোডাল ক্রিয়া / Class 50: অনুমতি চাওয়া ও অনুরোধ করা — confirm teaching language and approve NQ2DfzKx6HE
+- M07: কমপ্লিমেন্ট ও মোডাল ক্রিয়া / Class 50: অনুমতি চাওয়া ও অনুরোধ করা — confirm teaching language and approve adSjM8a3uLk
+- M07: কমপ্লিমেন্ট ও মোডাল ক্রিয়া / Class 50: অনুমতি চাওয়া ও অনুরোধ করা — confirm teaching language and approve 2xuq3VReJhg
+- M07: কমপ্লিমেন্ট ও মোডাল ক্রিয়া / Class 50: অনুমতি চাওয়া ও অনুরোধ করা — confirm teaching language and approve BRlTnNagpgU
+- M07: কমপ্লিমেন্ট ও মোডাল ক্রিয়া / Class 51: সামর্থ্য ও সম্ভাবনার কথোপকথন — review teaching language, topic coverage and playlist quality.
+- M07: কমপ্লিমেন্ট ও মোডাল ক্রিয়া / Class 51: সামর্থ্য ও সম্ভাবনার কথোপকথন — confirm teaching language and approve gzhCqzAzsVs
+- M07: কমপ্লিমেন্ট ও মোডাল ক্রিয়া / Class 51: সামর্থ্য ও সম্ভাবনার কথোপকথন — confirm teaching language and approve 4unsXW4nSuw
+- M07: কমপ্লিমেন্ট ও মোডাল ক্রিয়া / Class 51: সামর্থ্য ও সম্ভাবনার কথোপকথন — confirm teaching language and approve s6VrcgOrQds
+- M07: কমপ্লিমেন্ট ও মোডাল ক্রিয়া / Class 52: কমপ্লিমেন্ট ও মোডাল রোলপ্লে — review teaching language, topic coverage and playlist quality.
+- M07: কমপ্লিমেন্ট ও মোডাল ক্রিয়া / Class 52: কমপ্লিমেন্ট ও মোডাল রোলপ্লে — confirm teaching language and approve NBWzX8KFLqs
+- M07: কমপ্লিমেন্ট ও মোডাল ক্রিয়া / Class 52: কমপ্লিমেন্ট ও মোডাল রোলপ্লে — confirm teaching language and approve eWvaXYGiX2A
+- M07: কমপ্লিমেন্ট ও মোডাল ক্রিয়া / Class 52: কমপ্লিমেন্ট ও মোডাল রোলপ্লে — confirm teaching language and approve yN-WKqCgKJU
+- M07: কমপ্লিমেন্ট ও মোডাল ক্রিয়া / Class 52: কমপ্লিমেন্ট ও মোডাল রোলপ্লে — confirm teaching language and approve sJa4FFwH-MQ
+- M07: কমপ্লিমেন্ট ও মোডাল ক্রিয়া / Quiz 07: কমপ্লিমেন্ট ও মোডাল ক্রিয়া (৯০% গেট) — review the draft questions and confirm their educational accuracy.
+- M08: তুলনা, সংযোগ শব্দ ও মতামত / Class 53: তুলনা 比 — review teaching language, topic coverage and playlist quality.
+- M08: তুলনা, সংযোগ শব্দ ও মতামত / Class 53: তুলনা 比 — confirm teaching language and approve zjNk6BBprgE
+- M08: তুলনা, সংযোগ শব্দ ও মতামত / Class 53: তুলনা 比 — confirm teaching language and approve UiaeozYJI7o
+- M08: তুলনা, সংযোগ শব্দ ও মতামত / Class 53: তুলনা 比 — confirm teaching language and approve zirpSUbFIC4
+- M08: তুলনা, সংযোগ শব্দ ও মতামত / Class 54: নেতিবাচক তুলনা 没有 — review teaching language, topic coverage and playlist quality.
+- M08: তুলনা, সংযোগ শব্দ ও মতামত / Class 54: নেতিবাচক তুলনা 没有 — confirm teaching language and approve urj4ZjerieQ
+- M08: তুলনা, সংযোগ শব্দ ও মতামত / Class 54: নেতিবাচক তুলনা 没有 — confirm teaching language and approve M9kYM8CE0BI
+- M08: তুলনা, সংযোগ শব্দ ও মতামত / Class 54: নেতিবাচক তুলনা 没有 — confirm teaching language and approve g1336RslVv8
+- M08: তুলনা, সংযোগ শব্দ ও মতামত / Class 54: নেতিবাচক তুলনা 没有 — confirm teaching language and approve izW28xBzf08
+- M08: তুলনা, সংযোগ শব্দ ও মতামত / Class 55: সমানতা 一样 ও 不如 — review teaching language, topic coverage and playlist quality.
+- M08: তুলনা, সংযোগ শব্দ ও মতামত / Class 55: সমানতা 一样 ও 不如 — confirm teaching language and approve oK3ycuBEyNg
+- M08: তুলনা, সংযোগ শব্দ ও মতামত / Class 55: সমানতা 一样 ও 不如 — confirm teaching language and approve SpNOwk6DGps
+- M08: তুলনা, সংযোগ শব্দ ও মতামত / Class 55: সমানতা 一样 ও 不如 — confirm teaching language and approve pB8c8rtrjDA
+- M08: তুলনা, সংযোগ শব্দ ও মতামত / Class 56: সংযোগ শব্দ 因为/所以/但是 — review teaching language, topic coverage and playlist quality.
+- M08: তুলনা, সংযোগ শব্দ ও মতামত / Class 56: সংযোগ শব্দ 因为/所以/但是 — confirm teaching language and approve 7w9VCOUJb64
+- M08: তুলনা, সংযোগ শব্দ ও মতামত / Class 56: সংযোগ শব্দ 因为/所以/但是 — confirm teaching language and approve zhkZlTreg5M
+- M08: তুলনা, সংযোগ শব্দ ও মতামত / Class 56: সংযোগ শব্দ 因为/所以/但是 — confirm teaching language and approve DRGIAglGDIY
+- M08: তুলনা, সংযোগ শব্দ ও মতামত / Class 57: কারণ ও ফল যোগ করা — review teaching language, topic coverage and playlist quality.
+- M08: তুলনা, সংযোগ শব্দ ও মতামত / Class 57: কারণ ও ফল যোগ করা — confirm teaching language and approve c7_lEFm9dsk
+- M08: তুলনা, সংযোগ শব্দ ও মতামত / Class 57: কারণ ও ফল যোগ করা — confirm teaching language and approve Lde7eDI6un0
+- M08: তুলনা, সংযোগ শব্দ ও মতামত / Class 57: কারণ ও ফল যোগ করা — confirm teaching language and approve DQj3vuVSL-Y
+- M08: তুলনা, সংযোগ শব্দ ও মতামত / Class 57: কারণ ও ফল যোগ করা — confirm teaching language and approve JWsQNAtJfd0
+- M08: তুলনা, সংযোগ শব্দ ও মতামত / Class 58: ভদ্র ভিন্নমতের phrase — review teaching language, topic coverage and playlist quality.
+- M08: তুলনা, সংযোগ শব্দ ও মতামত / Class 58: ভদ্র ভিন্নমতের phrase — confirm teaching language and approve C9UEltrmuDw
+- M08: তুলনা, সংযোগ শব্দ ও মতামত / Class 58: ভদ্র ভিন্নমতের phrase — confirm teaching language and approve ed-6s8sEZA0
+- M08: তুলনা, সংযোগ শব্দ ও মতামত / Class 58: ভদ্র ভিন্নমতের phrase — confirm teaching language and approve _tRKOZBEq_M
+- M08: তুলনা, সংযোগ শব্দ ও মতামত / Class 59: মতামত প্রকাশ ও সমর্থন — review teaching language, topic coverage and playlist quality.
+- M08: তুলনা, সংযোগ শব্দ ও মতামত / Class 59: মতামত প্রকাশ ও সমর্থন — confirm teaching language and approve PmgRdEXFniA
+- M08: তুলনা, সংযোগ শব্দ ও মতামত / Class 59: মতামত প্রকাশ ও সমর্থন — confirm teaching language and approve _Ahnv7mAthc
+- M08: তুলনা, সংযোগ শব্দ ও মতামত / Class 59: মতামত প্রকাশ ও সমর্থন — confirm teaching language and approve ZhggrT9hIy4
+- M08: তুলনা, সংযোগ শব্দ ও মতামত / Class 59: মতামত প্রকাশ ও সমর্থন — confirm teaching language and approve 1BQVeka1BMU
+- M08: তুলনা, সংযোগ শব্দ ও মতামত / Class 60: তুলনা ও মতামত বিতর্ক — review teaching language, topic coverage and playlist quality.
+- M08: তুলনা, সংযোগ শব্দ ও মতামত / Class 60: তুলনা ও মতামত বিতর্ক — confirm teaching language and approve 6vnmdHW6Wp4
+- M08: তুলনা, সংযোগ শব্দ ও মতামত / Class 60: তুলনা ও মতামত বিতর্ক — confirm teaching language and approve T_kOtqtCFcQ
+- M08: তুলনা, সংযোগ শব্দ ও মতামত / Class 60: তুলনা ও মতামত বিতর্ক — confirm teaching language and approve HEHzG4r48fE
+- M08: তুলনা, সংযোগ শব্দ ও মতামত / Quiz 08: তুলনা, সংযোগ শব্দ ও মতামত (৯০% গেট) — review the draft questions and confirm their educational accuracy.
+- M09: 把, 被 ও ধারাবাহিক সংযোগ শব্দ / Class 61: 把 ডিসপোজাল গঠন — review teaching language, topic coverage and playlist quality.
+- M09: 把, 被 ও ধারাবাহিক সংযোগ শব্দ / Class 61: 把 ডিসপোজাল গঠন — confirm teaching language and approve RZEYLKutXpc
+- M09: 把, 被 ও ধারাবাহিক সংযোগ শব্দ / Class 61: 把 ডিসপোজাল গঠন — confirm teaching language and approve -RL9TIIqyhE
+- M09: 把, 被 ও ধারাবাহিক সংযোগ শব্দ / Class 61: 把 ডিসপোজাল গঠন — confirm teaching language and approve wOn3ohCnmC0
+- M09: 把, 被 ও ধারাবাহিক সংযোগ শব্দ / Class 61: 把 ডিসপোজাল গঠন — confirm teaching language and approve RCQPPl5K1gY
+- M09: 把, 被 ও ধারাবাহিক সংযোগ শব্দ / Class 61: 把 ডিসপোজাল গঠন — confirm teaching language and approve Kl0zTx8nK1A
+- M09: 把, 被 ও ধারাবাহিক সংযোগ শব্দ / Class 62: রেজাল্টেটিভ কমপ্লিমেন্টসহ 把 — review teaching language, topic coverage and playlist quality.
+- M09: 把, 被 ও ধারাবাহিক সংযোগ শব্দ / Class 62: রেজাল্টেটিভ কমপ্লিমেন্টসহ 把 — confirm teaching language and approve mO9ZBZj5eGs
+- M09: 把, 被 ও ধারাবাহিক সংযোগ শব্দ / Class 62: রেজাল্টেটিভ কমপ্লিমেন্টসহ 把 — confirm teaching language and approve hwHYOUZdkFk
+- M09: 把, 被 ও ধারাবাহিক সংযোগ শব্দ / Class 62: রেজাল্টেটিভ কমপ্লিমেন্টসহ 把 — confirm teaching language and approve iW7aQ5yNiVg
+- M09: 把, 被 ও ধারাবাহিক সংযোগ শব্দ / Class 62: রেজাল্টেটিভ কমপ্লিমেন্টসহ 把 — confirm teaching language and approve x12Iju_7kNE
+- M09: 把, 被 ও ধারাবাহিক সংযোগ শব্দ / Class 62: রেজাল্টেটিভ কমপ্লিমেন্টসহ 把 — confirm teaching language and approve xk8uPC_1s9o
+- M09: 把, 被 ও ধারাবাহিক সংযোগ শব্দ / Class 62: রেজাল্টেটিভ কমপ্লিমেন্টসহ 把 — confirm teaching language and approve abpkklCQJJc
+- M09: 把, 被 ও ধারাবাহিক সংযোগ শব্দ / Class 63: প্যাসিভ 被 গঠন — review teaching language, topic coverage and playlist quality.
+- M09: 把, 被 ও ধারাবাহিক সংযোগ শব্দ / Class 63: প্যাসিভ 被 গঠন — confirm teaching language and approve 5VzCDfUbFsw
+- M09: 把, 被 ও ধারাবাহিক সংযোগ শব্দ / Class 63: প্যাসিভ 被 গঠন — confirm teaching language and approve rG3bkzTTvjs
+- M09: 把, 被 ও ধারাবাহিক সংযোগ শব্দ / Class 63: প্যাসিভ 被 গঠন — confirm teaching language and approve SQUTQHW3ToA
+- M09: 把, 被 ও ধারাবাহিক সংযোগ শব্দ / Class 63: প্যাসিভ 被 গঠন — confirm teaching language and approve D259UTSparM
+- M09: 把, 被 ও ধারাবাহিক সংযোগ শব্দ / Class 64: বর্ণনায় 被-এর ব্যবহার — review teaching language, topic coverage and playlist quality.
+- M09: 把, 被 ও ধারাবাহিক সংযোগ শব্দ / Class 64: বর্ণনায় 被-এর ব্যবহার — confirm teaching language and approve UnQseY_lnxo
+- M09: 把, 被 ও ধারাবাহিক সংযোগ শব্দ / Class 64: বর্ণনায় 被-এর ব্যবহার — confirm teaching language and approve utF5ec4VxSU
+- M09: 把, 被 ও ধারাবাহিক সংযোগ শব্দ / Class 64: বর্ণনায় 被-এর ব্যবহার — confirm teaching language and approve oMo4oPeQogU
+- M09: 把, 被 ও ধারাবাহিক সংযোগ শব্দ / Class 64: বর্ণনায় 被-এর ব্যবহার — confirm teaching language and approve Spqr3oZ6qq8
+- M09: 把, 被 ও ধারাবাহিক সংযোগ শব্দ / Class 65: ধারাবাহিক সংযোগ 先/然后/再/最后 — review teaching language, topic coverage and playlist quality.
+- M09: 把, 被 ও ধারাবাহিক সংযোগ শব্দ / Class 65: ধারাবাহিক সংযোগ 先/然后/再/最后 — confirm teaching language and approve Y08MYLjZ2cQ
+- M09: 把, 被 ও ধারাবাহিক সংযোগ শব্দ / Class 65: ধারাবাহিক সংযোগ 先/然后/再/最后 — confirm teaching language and approve SP1a6BhfQUM
+- M09: 把, 被 ও ধারাবাহিক সংযোগ শব্দ / Class 65: ধারাবাহিক সংযোগ 先/然后/再/最后 — confirm teaching language and approve V6sHY25CAqg
+- M09: 把, 被 ও ধারাবাহিক সংযোগ শব্দ / Class 65: ধারাবাহিক সংযোগ 先/然后/再/最后 — confirm teaching language and approve zDecw2XeTYs
+- M09: 把, 被 ও ধারাবাহিক সংযোগ শব্দ / Class 65: ধারাবাহিক সংযোগ 先/然后/再/最后 — confirm teaching language and approve y6Be7umfs9s
+- M09: 把, 被 ও ধারাবাহিক সংযোগ শব্দ / Class 65: ধারাবাহিক সংযোগ 先/然后/再/最后 — confirm teaching language and approve vFUNSUp5A_8
+- M09: 把, 被 ও ধারাবাহিক সংযোগ শব্দ / Class 66: গল্পের ধারাক্রম অনুশীলন — review teaching language, topic coverage and playlist quality.
+- M09: 把, 被 ও ধারাবাহিক সংযোগ শব্দ / Class 66: গল্পের ধারাক্রম অনুশীলন — confirm teaching language and approve JFx7pJTVnYo
+- M09: 把, 被 ও ধারাবাহিক সংযোগ শব্দ / Class 66: গল্পের ধারাক্রম অনুশীলন — confirm teaching language and approve nPLlDmH1Quc
+- M09: 把, 被 ও ধারাবাহিক সংযোগ শব্দ / Class 66: গল্পের ধারাক্রম অনুশীলন — confirm teaching language and approve 5uHigSJzjqA
+- M09: 把, 被 ও ধারাবাহিক সংযোগ শব্দ / Class 66: গল্পের ধারাক্রম অনুশীলন — confirm teaching language and approve cWSV9l1ey8s
+- M09: 把, 被 ও ধারাবাহিক সংযোগ শব্দ / Class 67: 把/被 রূপান্তর ড্রিল — review teaching language, topic coverage and playlist quality.
+- M09: 把, 被 ও ধারাবাহিক সংযোগ শব্দ / Class 67: 把/被 রূপান্তর ড্রিল — confirm teaching language and approve DDWguu4a2oI
+- M09: 把, 被 ও ধারাবাহিক সংযোগ শব্দ / Class 67: 把/被 রূপান্তর ড্রিল — confirm teaching language and approve smPzmd-NRWY
+- M09: 把, 被 ও ধারাবাহিক সংযোগ শব্দ / Class 67: 把/被 রূপান্তর ড্রিল — confirm teaching language and approve sBOwxCDKJX8
+- M09: 把, 被 ও ধারাবাহিক সংযোগ শব্দ / Quiz 09: 把, 被 ও ধারাবাহিক সংযোগ শব্দ (৯০% গেট) — review the draft questions and confirm their educational accuracy.
+- M10: কর্মক্ষেত্র/বিশ্ববিদ্যালয়ের পিচ ও আনুষ্ঠানিক বার্তা / Class 68: কর্মক্ষেত্রে মান্দারিন সেলফ-পিচ — review teaching language, topic coverage and playlist quality.
+- M10: কর্মক্ষেত্র/বিশ্ববিদ্যালয়ের পিচ ও আনুষ্ঠানিক বার্তা / Class 68: কর্মক্ষেত্রে মান্দারিন সেলফ-পিচ — confirm teaching language and approve 6zVo4k81Zi4
+- M10: কর্মক্ষেত্র/বিশ্ববিদ্যালয়ের পিচ ও আনুষ্ঠানিক বার্তা / Class 68: কর্মক্ষেত্রে মান্দারিন সেলফ-পিচ — confirm teaching language and approve -m463yR_OjM
+- M10: কর্মক্ষেত্র/বিশ্ববিদ্যালয়ের পিচ ও আনুষ্ঠানিক বার্তা / Class 68: কর্মক্ষেত্রে মান্দারিন সেলফ-পিচ — confirm teaching language and approve zBtXfuj7PzY
+- M10: কর্মক্ষেত্র/বিশ্ববিদ্যালয়ের পিচ ও আনুষ্ঠানিক বার্তা / Class 68: কর্মক্ষেত্রে মান্দারিন সেলফ-পিচ — confirm teaching language and approve 5DPpb3HU9HI
+- M10: কর্মক্ষেত্র/বিশ্ববিদ্যালয়ের পিচ ও আনুষ্ঠানিক বার্তা / Class 69: বিশ্ববিদ্যালয় পরিচিতি ও লক্ষ্য — review teaching language, topic coverage and playlist quality.
+- M10: কর্মক্ষেত্র/বিশ্ববিদ্যালয়ের পিচ ও আনুষ্ঠানিক বার্তা / Class 69: বিশ্ববিদ্যালয় পরিচিতি ও লক্ষ্য — confirm teaching language and approve _0i7su8Lqec
+- M10: কর্মক্ষেত্র/বিশ্ববিদ্যালয়ের পিচ ও আনুষ্ঠানিক বার্তা / Class 69: বিশ্ববিদ্যালয় পরিচিতি ও লক্ষ্য — confirm teaching language and approve fIXpApdazs4
+- M10: কর্মক্ষেত্র/বিশ্ববিদ্যালয়ের পিচ ও আনুষ্ঠানিক বার্তা / Class 69: বিশ্ববিদ্যালয় পরিচিতি ও লক্ষ্য — confirm teaching language and approve 53KU9N3qwfo
+- M10: কর্মক্ষেত্র/বিশ্ববিদ্যালয়ের পিচ ও আনুষ্ঠানিক বার্তা / Class 69: বিশ্ববিদ্যালয় পরিচিতি ও লক্ষ্য — confirm teaching language and approve 2uthpiAL37k
+- M10: কর্মক্ষেত্র/বিশ্ববিদ্যালয়ের পিচ ও আনুষ্ঠানিক বার্তা / Class 70: আনুষ্ঠানিক বার্তা ও WeChat শিষ্টাচার — review teaching language, topic coverage and playlist quality.
+- M10: কর্মক্ষেত্র/বিশ্ববিদ্যালয়ের পিচ ও আনুষ্ঠানিক বার্তা / Class 70: আনুষ্ঠানিক বার্তা ও WeChat শিষ্টাচার — confirm teaching language and approve rCyI8E4Q4Yw
+- M10: কর্মক্ষেত্র/বিশ্ববিদ্যালয়ের পিচ ও আনুষ্ঠানিক বার্তা / Class 70: আনুষ্ঠানিক বার্তা ও WeChat শিষ্টাচার — confirm teaching language and approve 2WrlGgFbgy0
+- M10: কর্মক্ষেত্র/বিশ্ববিদ্যালয়ের পিচ ও আনুষ্ঠানিক বার্তা / Class 70: আনুষ্ঠানিক বার্তা ও WeChat শিষ্টাচার — confirm teaching language and approve 8muj2VYKns0
+- M10: কর্মক্ষেত্র/বিশ্ববিদ্যালয়ের পিচ ও আনুষ্ঠানিক বার্তা / Class 70: আনুষ্ঠানিক বার্তা ও WeChat শিষ্টাচার — confirm teaching language and approve fw50RnehWEk
+- M10: কর্মক্ষেত্র/বিশ্ববিদ্যালয়ের পিচ ও আনুষ্ঠানিক বার্তা / Class 70: আনুষ্ঠানিক বার্তা ও WeChat শিষ্টাচার — confirm teaching language and approve Dbl8ITRaiRI
+- M10: কর্মক্ষেত্র/বিশ্ববিদ্যালয়ের পিচ ও আনুষ্ঠানিক বার্তা / Class 70: আনুষ্ঠানিক বার্তা ও WeChat শিষ্টাচার — confirm teaching language and approve Y3Jt60rvpHs
+- M10: কর্মক্ষেত্র/বিশ্ববিদ্যালয়ের পিচ ও আনুষ্ঠানিক বার্তা / Class 71: আনুষ্ঠানিক ইমেইলের গঠন — review teaching language, topic coverage and playlist quality.
+- M10: কর্মক্ষেত্র/বিশ্ববিদ্যালয়ের পিচ ও আনুষ্ঠানিক বার্তা / Class 71: আনুষ্ঠানিক ইমেইলের গঠন — confirm teaching language and approve 5IxkgSJ8wxA
+- M10: কর্মক্ষেত্র/বিশ্ববিদ্যালয়ের পিচ ও আনুষ্ঠানিক বার্তা / Class 71: আনুষ্ঠানিক ইমেইলের গঠন — confirm teaching language and approve TAI_Y6HvpYA
+- M10: কর্মক্ষেত্র/বিশ্ববিদ্যালয়ের পিচ ও আনুষ্ঠানিক বার্তা / Class 71: আনুষ্ঠানিক ইমেইলের গঠন — confirm teaching language and approve ZU-XAcu0gZg
+- M10: কর্মক্ষেত্র/বিশ্ববিদ্যালয়ের পিচ ও আনুষ্ঠানিক বার্তা / Class 71: আনুষ্ঠানিক ইমেইলের গঠন — confirm teaching language and approve UcDTzphqAEU
+- M10: কর্মক্ষেত্র/বিশ্ববিদ্যালয়ের পিচ ও আনুষ্ঠানিক বার্তা / Class 72: মিটিং phrase ও আপডেট — review teaching language, topic coverage and playlist quality.
+- M10: কর্মক্ষেত্র/বিশ্ববিদ্যালয়ের পিচ ও আনুষ্ঠানিক বার্তা / Class 72: মিটিং phrase ও আপডেট — confirm teaching language and approve L8oNx1VDN_o
+- M10: কর্মক্ষেত্র/বিশ্ববিদ্যালয়ের পিচ ও আনুষ্ঠানিক বার্তা / Class 72: মিটিং phrase ও আপডেট — confirm teaching language and approve 06lblavhTJM
+- M10: কর্মক্ষেত্র/বিশ্ববিদ্যালয়ের পিচ ও আনুষ্ঠানিক বার্তা / Class 72: মিটিং phrase ও আপডেট — confirm teaching language and approve qElsWlvGQjI
+- M10: কর্মক্ষেত্র/বিশ্ববিদ্যালয়ের পিচ ও আনুষ্ঠানিক বার্তা / Class 72: মিটিং phrase ও আপডেট — confirm teaching language and approve UW9v2qxweug
+- M10: কর্মক্ষেত্র/বিশ্ববিদ্যালয়ের পিচ ও আনুষ্ঠানিক বার্তা / Class 72: মিটিং phrase ও আপডেট — confirm teaching language and approve 7KA-7CTNp18
+- M10: কর্মক্ষেত্র/বিশ্ববিদ্যালয়ের পিচ ও আনুষ্ঠানিক বার্তা / Class 73: সংখ্যা ও প্রকল্প উপস্থাপন — review teaching language, topic coverage and playlist quality.
+- M10: কর্মক্ষেত্র/বিশ্ববিদ্যালয়ের পিচ ও আনুষ্ঠানিক বার্তা / Class 73: সংখ্যা ও প্রকল্প উপস্থাপন — confirm teaching language and approve DIqbzYbeLGw
+- M10: কর্মক্ষেত্র/বিশ্ববিদ্যালয়ের পিচ ও আনুষ্ঠানিক বার্তা / Class 73: সংখ্যা ও প্রকল্প উপস্থাপন — confirm teaching language and approve 94RcbaGwo34
+- M10: কর্মক্ষেত্র/বিশ্ববিদ্যালয়ের পিচ ও আনুষ্ঠানিক বার্তা / Class 73: সংখ্যা ও প্রকল্প উপস্থাপন — confirm teaching language and approve myjg7IpyheQ
+- M10: কর্মক্ষেত্র/বিশ্ববিদ্যালয়ের পিচ ও আনুষ্ঠানিক বার্তা / Class 73: সংখ্যা ও প্রকল্প উপস্থাপন — confirm teaching language and approve 7SYVLAgzgMM
+- M10: কর্মক্ষেত্র/বিশ্ববিদ্যালয়ের পিচ ও আনুষ্ঠানিক বার্তা / Class 74: সমস্যা সমাধান ও অনুরোধ — review teaching language, topic coverage and playlist quality.
+- M10: কর্মক্ষেত্র/বিশ্ববিদ্যালয়ের পিচ ও আনুষ্ঠানিক বার্তা / Class 74: সমস্যা সমাধান ও অনুরোধ — confirm teaching language and approve BGeGhNypuu8
+- M10: কর্মক্ষেত্র/বিশ্ববিদ্যালয়ের পিচ ও আনুষ্ঠানিক বার্তা / Class 74: সমস্যা সমাধান ও অনুরোধ — confirm teaching language and approve aPEsVgG7lrc
+- M10: কর্মক্ষেত্র/বিশ্ববিদ্যালয়ের পিচ ও আনুষ্ঠানিক বার্তা / Class 74: সমস্যা সমাধান ও অনুরোধ — confirm teaching language and approve Y8BjU70PDAY
+- M10: কর্মক্ষেত্র/বিশ্ববিদ্যালয়ের পিচ ও আনুষ্ঠানিক বার্তা / Class 74: সমস্যা সমাধান ও অনুরোধ — confirm teaching language and approve E5xhw7U7yDU
+- M10: কর্মক্ষেত্র/বিশ্ববিদ্যালয়ের পিচ ও আনুষ্ঠানিক বার্তা / Class 74: সমস্যা সমাধান ও অনুরোধ — confirm teaching language and approve 9STBlzLCpBU
+- M10: কর্মক্ষেত্র/বিশ্ববিদ্যালয়ের পিচ ও আনুষ্ঠানিক বার্তা / Class 75: কর্মক্ষেত্র ও একাডেমিক রোলপ্লে — review teaching language, topic coverage and playlist quality.
+- M10: কর্মক্ষেত্র/বিশ্ববিদ্যালয়ের পিচ ও আনুষ্ঠানিক বার্তা / Class 75: কর্মক্ষেত্র ও একাডেমিক রোলপ্লে — confirm teaching language and approve 6AG6RgMyhMk
+- M10: কর্মক্ষেত্র/বিশ্ববিদ্যালয়ের পিচ ও আনুষ্ঠানিক বার্তা / Class 75: কর্মক্ষেত্র ও একাডেমিক রোলপ্লে — confirm teaching language and approve U8mw4P-1lBk
+- M10: কর্মক্ষেত্র/বিশ্ববিদ্যালয়ের পিচ ও আনুষ্ঠানিক বার্তা / Class 75: কর্মক্ষেত্র ও একাডেমিক রোলপ্লে — confirm teaching language and approve Tght2vAZqaA
+- M10: কর্মক্ষেত্র/বিশ্ববিদ্যালয়ের পিচ ও আনুষ্ঠানিক বার্তা / Class 75: কর্মক্ষেত্র ও একাডেমিক রোলপ্লে — confirm teaching language and approve ABUwtrZ-8Ok
+- M10: কর্মক্ষেত্র/বিশ্ববিদ্যালয়ের পিচ ও আনুষ্ঠানিক বার্তা / Class 75: কর্মক্ষেত্র ও একাডেমিক রোলপ্লে — confirm teaching language and approve IBq45hde8OE
+- M10: কর্মক্ষেত্র/বিশ্ববিদ্যালয়ের পিচ ও আনুষ্ঠানিক বার্তা / Class 75: কর্মক্ষেত্র ও একাডেমিক রোলপ্লে — confirm teaching language and approve MWgL3XKTnVE
+- M10: কর্মক্ষেত্র/বিশ্ববিদ্যালয়ের পিচ ও আনুষ্ঠানিক বার্তা / Quiz 10: কর্মক্ষেত্র/বিশ্ববিদ্যালয়ের পিচ ও আনুষ্ঠানিক বার্তা (৯০% গেট) — review the draft questions and confirm their educational accuracy.
+- M11: ভ্লগ, সংবাদ, চেংইউ ও কথ্য ফিলার / Class 76: চীনা ভ্লগের শ্রবণ বোঝাপড়া — review teaching language, topic coverage and playlist quality.
+- M11: ভ্লগ, সংবাদ, চেংইউ ও কথ্য ফিলার / Class 76: চীনা ভ্লগের শ্রবণ বোঝাপড়া — confirm teaching language and approve V6SrjHDisDs
+- M11: ভ্লগ, সংবাদ, চেংইউ ও কথ্য ফিলার / Class 76: চীনা ভ্লগের শ্রবণ বোঝাপড়া — confirm teaching language and approve 90ig7Jl7MlU
+- M11: ভ্লগ, সংবাদ, চেংইউ ও কথ্য ফিলার / Class 76: চীনা ভ্লগের শ্রবণ বোঝাপড়া — confirm teaching language and approve 45Wju_KXTiU
+- M11: ভ্লগ, সংবাদ, চেংইউ ও কথ্য ফিলার / Class 76: চীনা ভ্লগের শ্রবণ বোঝাপড়া — confirm teaching language and approve e94odKwEYt0
+- M11: ভ্লগ, সংবাদ, চেংইউ ও কথ্য ফিলার / Class 76: চীনা ভ্লগের শ্রবণ বোঝাপড়া — confirm teaching language and approve igCKeIPe8yk
+- M11: ভ্লগ, সংবাদ, চেংইউ ও কথ্য ফিলার / Class 77: সংবাদের শিরোনাম ও ছোট প্রতিবেদন — review teaching language, topic coverage and playlist quality.
+- M11: ভ্লগ, সংবাদ, চেংইউ ও কথ্য ফিলার / Class 77: সংবাদের শিরোনাম ও ছোট প্রতিবেদন — confirm teaching language and approve hswJK-Z0WNs
+- M11: ভ্লগ, সংবাদ, চেংইউ ও কথ্য ফিলার / Class 77: সংবাদের শিরোনাম ও ছোট প্রতিবেদন — confirm teaching language and approve IphowwOGFys
+- M11: ভ্লগ, সংবাদ, চেংইউ ও কথ্য ফিলার / Class 77: সংবাদের শিরোনাম ও ছোট প্রতিবেদন — confirm teaching language and approve 6GwtQI0r_Fk
+- M11: ভ্লগ, সংবাদ, চেংইউ ও কথ্য ফিলার / Class 77: সংবাদের শিরোনাম ও ছোট প্রতিবেদন — confirm teaching language and approve qIp0Xgx5lKc
+- M11: ভ্লগ, সংবাদ, চেংইউ ও কথ্য ফিলার / Class 77: সংবাদের শিরোনাম ও ছোট প্রতিবেদন — confirm teaching language and approve 4aaVSfR3LXs
+- M11: ভ্লগ, সংবাদ, চেংইউ ও কথ্য ফিলার / Class 77: সংবাদের শিরোনাম ও ছোট প্রতিবেদন — confirm teaching language and approve KiPbRaUE9dQ
+- M11: ভ্লগ, সংবাদ, চেংইউ ও কথ্য ফিলার / Class 78: সাক্ষাৎকার ও পথের কথোপকথন — review teaching language, topic coverage and playlist quality.
+- M11: ভ্লগ, সংবাদ, চেংইউ ও কথ্য ফিলার / Class 78: সাক্ষাৎকার ও পথের কথোপকথন — confirm teaching language and approve UfsY7R3G5UI
+- M11: ভ্লগ, সংবাদ, চেংইউ ও কথ্য ফিলার / Class 78: সাক্ষাৎকার ও পথের কথোপকথন — confirm teaching language and approve 3bpC5T9NgLQ
+- M11: ভ্লগ, সংবাদ, চেংইউ ও কথ্য ফিলার / Class 78: সাক্ষাৎকার ও পথের কথোপকথন — confirm teaching language and approve yOgWYzy0uCA
+- M11: ভ্লগ, সংবাদ, চেংইউ ও কথ্য ফিলার / Class 78: সাক্ষাৎকার ও পথের কথোপকথন — confirm teaching language and approve fkGd75D99-A
+- M11: ভ্লগ, সংবাদ, চেংইউ ও কথ্য ফিলার / Class 78: সাক্ষাৎকার ও পথের কথোপকথন — confirm teaching language and approve DfXf2XtH0E8
+- M11: ভ্লগ, সংবাদ, চেংইউ ও কথ্য ফিলার / Class 79: চেংইউ বাগধারা (সেট ১) — review teaching language, topic coverage and playlist quality.
+- M11: ভ্লগ, সংবাদ, চেংইউ ও কথ্য ফিলার / Class 79: চেংইউ বাগধারা (সেট ১) — confirm teaching language and approve wTtvco_ndN8
+- M11: ভ্লগ, সংবাদ, চেংইউ ও কথ্য ফিলার / Class 79: চেংইউ বাগধারা (সেট ১) — confirm teaching language and approve fuwd9ZmrKRA
+- M11: ভ্লগ, সংবাদ, চেংইউ ও কথ্য ফিলার / Class 79: চেংইউ বাগধারা (সেট ১) — confirm teaching language and approve AhgNfWskZ2U
+- M11: ভ্লগ, সংবাদ, চেংইউ ও কথ্য ফিলার / Class 79: চেংইউ বাগধারা (সেট ১) — confirm teaching language and approve aRNBn1EUaCA
+- M11: ভ্লগ, সংবাদ, চেংইউ ও কথ্য ফিলার / Class 79: চেংইউ বাগধারা (সেট ১) — confirm teaching language and approve uRd9iRPTn-Q
+- M11: ভ্লগ, সংবাদ, চেংইউ ও কথ্য ফিলার / Class 80: চেংইউ বাগধারা (সেট ২) ও ব্যবহার — review teaching language, topic coverage and playlist quality.
+- M11: ভ্লগ, সংবাদ, চেংইউ ও কথ্য ফিলার / Class 80: চেংইউ বাগধারা (সেট ২) ও ব্যবহার — confirm teaching language and approve I781pwTW26Q
+- M11: ভ্লগ, সংবাদ, চেংইউ ও কথ্য ফিলার / Class 80: চেংইউ বাগধারা (সেট ২) ও ব্যবহার — confirm teaching language and approve ULElR1RV-r0
+- M11: ভ্লগ, সংবাদ, চেংইউ ও কথ্য ফিলার / Class 80: চেংইউ বাগধারা (সেট ২) ও ব্যবহার — confirm teaching language and approve rT1c3THFAkA
+- M11: ভ্লগ, সংবাদ, চেংইউ ও কথ্য ফিলার / Class 80: চেংইউ বাগধারা (সেট ২) ও ব্যবহার — confirm teaching language and approve idlKyUZrYWg
+- M11: ভ্লগ, সংবাদ, চেংইউ ও কথ্য ফিলার / Class 80: চেংইউ বাগধারা (সেট ২) ও ব্যবহার — confirm teaching language and approve J0naMQyHsdQ
+- M11: ভ্লগ, সংবাদ, চেংইউ ও কথ্য ফিলার / Class 80: চেংইউ বাগধারা (সেট ২) ও ব্যবহার — confirm teaching language and approve zwBgmu93lm4
+- M11: ভ্লগ, সংবাদ, চেংইউ ও কথ্য ফিলার / Class 81: কথ্য ফিলার ও স্বাভাবিক প্রবাহ — review teaching language, topic coverage and playlist quality.
+- M11: ভ্লগ, সংবাদ, চেংইউ ও কথ্য ফিলার / Class 81: কথ্য ফিলার ও স্বাভাবিক প্রবাহ — confirm teaching language and approve h5YNKo1lqfo
+- M11: ভ্লগ, সংবাদ, চেংইউ ও কথ্য ফিলার / Class 81: কথ্য ফিলার ও স্বাভাবিক প্রবাহ — confirm teaching language and approve g1toGMjJb5M
+- M11: ভ্লগ, সংবাদ, চেংইউ ও কথ্য ফিলার / Class 81: কথ্য ফিলার ও স্বাভাবিক প্রবাহ — confirm teaching language and approve PjyVr8dVocg
+- M11: ভ্লগ, সংবাদ, চেংইউ ও কথ্য ফিলার / Class 81: কথ্য ফিলার ও স্বাভাবিক প্রবাহ — confirm teaching language and approve RdTJP6SQ9LY
+- M11: ভ্লগ, সংবাদ, চেংইউ ও কথ্য ফিলার / Class 81: কথ্য ফিলার ও স্বাভাবিক প্রবাহ — confirm teaching language and approve f68tcB_s7rw
+- M11: ভ্লগ, সংবাদ, চেংইউ ও কথ্য ফিলার / Class 81: কথ্য ফিলার ও স্বাভাবিক প্রবাহ — confirm teaching language and approve z42klR57D3M
+- M11: ভ্লগ, সংবাদ, চেংইউ ও কথ্য ফিলার / Class 82: শ্রবণ ও বাগধারার সারসংক্ষেপ শোকেস — review teaching language, topic coverage and playlist quality.
+- M11: ভ্লগ, সংবাদ, চেংইউ ও কথ্য ফিলার / Class 82: শ্রবণ ও বাগধারার সারসংক্ষেপ শোকেস — confirm teaching language and approve SubbJ6GFmGg
+- M11: ভ্লগ, সংবাদ, চেংইউ ও কথ্য ফিলার / Class 82: শ্রবণ ও বাগধারার সারসংক্ষেপ শোকেস — confirm teaching language and approve A2BtYEpbxgA
+- M11: ভ্লগ, সংবাদ, চেংইউ ও কথ্য ফিলার / Class 82: শ্রবণ ও বাগধারার সারসংক্ষেপ শোকেস — confirm teaching language and approve gPPv1FhIOQI
+- M11: ভ্লগ, সংবাদ, চেংইউ ও কথ্য ফিলার / Class 82: শ্রবণ ও বাগধারার সারসংক্ষেপ শোকেস — confirm teaching language and approve E16OQhFknBk
+- M11: ভ্লগ, সংবাদ, চেংইউ ও কথ্য ফিলার / Class 82: শ্রবণ ও বাগধারার সারসংক্ষেপ শোকেস — confirm teaching language and approve Vh6GsuV6iIQ
+- M11: ভ্লগ, সংবাদ, চেংইউ ও কথ্য ফিলার / Class 82: শ্রবণ ও বাগধারার সারসংক্ষেপ শোকেস — confirm teaching language and approve dH2aOmeDjJM
+- M11: ভ্লগ, সংবাদ, চেংইউ ও কথ্য ফিলার / Quiz 11: ভ্লগ, সংবাদ, চেংইউ ও কথ্য ফিলার (৯০% গেট) — review the draft questions and confirm their educational accuracy.
+- M12: অক্ষর সমন্বয়, তাৎক্ষণিক প্রশ্নোত্তর ও ক্যাপস্টোন / Class 83: ৮০০+ সক্রিয় অক্ষর সমন্বয় — review teaching language, topic coverage and playlist quality.
+- M12: অক্ষর সমন্বয়, তাৎক্ষণিক প্রশ্নোত্তর ও ক্যাপস্টোন / Class 83: ৮০০+ সক্রিয় অক্ষর সমন্বয় — confirm teaching language and approve UbmtTnLJ0kc
+- M12: অক্ষর সমন্বয়, তাৎক্ষণিক প্রশ্নোত্তর ও ক্যাপস্টোন / Class 83: ৮০০+ সক্রিয় অক্ষর সমন্বয় — confirm teaching language and approve Lk-B-x4Z_J0
+- M12: অক্ষর সমন্বয়, তাৎক্ষণিক প্রশ্নোত্তর ও ক্যাপস্টোন / Class 83: ৮০০+ সক্রিয় অক্ষর সমন্বয় — confirm teaching language and approve JgYfUMa5S6k
+- M12: অক্ষর সমন্বয়, তাৎক্ষণিক প্রশ্নোত্তর ও ক্যাপস্টোন / Class 83: ৮০০+ সক্রিয় অক্ষর সমন্বয় — confirm teaching language and approve v47D1l9VwzY
+- M12: অক্ষর সমন্বয়, তাৎক্ষণিক প্রশ্নোত্তর ও ক্যাপস্টোন / Class 83: ৮০০+ সক্রিয় অক্ষর সমন্বয় — confirm teaching language and approve gdBu8kLulMM
+- M12: অক্ষর সমন্বয়, তাৎক্ষণিক প্রশ্নোত্তর ও ক্যাপস্টোন / Class 84: শব্দ গঠন ও পড়ার সাবলীলতা — review teaching language, topic coverage and playlist quality.
+- M12: অক্ষর সমন্বয়, তাৎক্ষণিক প্রশ্নোত্তর ও ক্যাপস্টোন / Class 84: শব্দ গঠন ও পড়ার সাবলীলতা — confirm teaching language and approve z5y5YbJM-Bg
+- M12: অক্ষর সমন্বয়, তাৎক্ষণিক প্রশ্নোত্তর ও ক্যাপস্টোন / Class 84: শব্দ গঠন ও পড়ার সাবলীলতা — confirm teaching language and approve QREKgULCDxw
+- M12: অক্ষর সমন্বয়, তাৎক্ষণিক প্রশ্নোত্তর ও ক্যাপস্টোন / Class 84: শব্দ গঠন ও পড়ার সাবলীলতা — confirm teaching language and approve uJSiI5jndfA
+- M12: অক্ষর সমন্বয়, তাৎক্ষণিক প্রশ্নোত্তর ও ক্যাপস্টোন / Class 84: শব্দ গঠন ও পড়ার সাবলীলতা — confirm teaching language and approve NWFdsuLZqEQ
+- M12: অক্ষর সমন্বয়, তাৎক্ষণিক প্রশ্নোত্তর ও ক্যাপস্টোন / Class 84: শব্দ গঠন ও পড়ার সাবলীলতা — confirm teaching language and approve fEgsaH04Fdk
+- M12: অক্ষর সমন্বয়, তাৎক্ষণিক প্রশ্নোত্তর ও ক্যাপস্টোন / Class 84: শব্দ গঠন ও পড়ার সাবলীলতা — confirm teaching language and approve 0qBe43q9b-4
+- M12: অক্ষর সমন্বয়, তাৎক্ষণিক প্রশ্নোত্তর ও ক্যাপস্টোন / Class 84: শব্দ গঠন ও পড়ার সাবলীলতা — confirm teaching language and approve 2KFhTq0LnRA
+- M12: অক্ষর সমন্বয়, তাৎক্ষণিক প্রশ্নোত্তর ও ক্যাপস্টোন / Class 85: তাৎক্ষণিক প্রশ্নোত্তর ড্রিল — review teaching language, topic coverage and playlist quality.
+- M12: অক্ষর সমন্বয়, তাৎক্ষণিক প্রশ্নোত্তর ও ক্যাপস্টোন / Class 85: তাৎক্ষণিক প্রশ্নোত্তর ড্রিল — confirm teaching language and approve fud-K05hUcw
+- M12: অক্ষর সমন্বয়, তাৎক্ষণিক প্রশ্নোত্তর ও ক্যাপস্টোন / Class 85: তাৎক্ষণিক প্রশ্নোত্তর ড্রিল — confirm teaching language and approve ES9CBIllWkg
+- M12: অক্ষর সমন্বয়, তাৎক্ষণিক প্রশ্নোত্তর ও ক্যাপস্টোন / Class 85: তাৎক্ষণিক প্রশ্নোত্তর ড্রিল — confirm teaching language and approve M_Z0_OVZDv8
+- M12: অক্ষর সমন্বয়, তাৎক্ষণিক প্রশ্নোত্তর ও ক্যাপস্টোন / Class 85: তাৎক্ষণিক প্রশ্নোত্তর ড্রিল — confirm teaching language and approve 4Fsf2kq0m6Y
+- M12: অক্ষর সমন্বয়, তাৎক্ষণিক প্রশ্নোত্তর ও ক্যাপস্টোন / Class 85: তাৎক্ষণিক প্রশ্নোত্তর ড্রিল — confirm teaching language and approve 4t-Z-Lk6TNg
+- M12: অক্ষর সমন্বয়, তাৎক্ষণিক প্রশ্নোত্তর ও ক্যাপস্টোন / Class 86: ভিন্নভাবে বলা ও মেরামতের কৌশল — review teaching language, topic coverage and playlist quality.
+- M12: অক্ষর সমন্বয়, তাৎক্ষণিক প্রশ্নোত্তর ও ক্যাপস্টোন / Class 86: ভিন্নভাবে বলা ও মেরামতের কৌশল — confirm teaching language and approve 31pt-vnAAz4
+- M12: অক্ষর সমন্বয়, তাৎক্ষণিক প্রশ্নোত্তর ও ক্যাপস্টোন / Class 86: ভিন্নভাবে বলা ও মেরামতের কৌশল — confirm teaching language and approve 4jodm8KJNwI
+- M12: অক্ষর সমন্বয়, তাৎক্ষণিক প্রশ্নোত্তর ও ক্যাপস্টোন / Class 86: ভিন্নভাবে বলা ও মেরামতের কৌশল — confirm teaching language and approve yitH-lFaofw
+- M12: অক্ষর সমন্বয়, তাৎক্ষণিক প্রশ্নোত্তর ও ক্যাপস্টোন / Class 86: ভিন্নভাবে বলা ও মেরামতের কৌশল — confirm teaching language and approve HQRthb2kHsE
+- M12: অক্ষর সমন্বয়, তাৎক্ষণিক প্রশ্নোত্তর ও ক্যাপস্টোন / Class 86: ভিন্নভাবে বলা ও মেরামতের কৌশল — confirm teaching language and approve AqQB4bLAgsQ
+- M12: অক্ষর সমন্বয়, তাৎক্ষণিক প্রশ্নোত্তর ও ক্যাপস্টোন / Class 87: ব্যক্তিগত ভুল বিশ্লেষণ (টোন/ব্যাকরণ) — review teaching language, topic coverage and playlist quality.
+- M12: অক্ষর সমন্বয়, তাৎক্ষণিক প্রশ্নোত্তর ও ক্যাপস্টোন / Class 87: ব্যক্তিগত ভুল বিশ্লেষণ (টোন/ব্যাকরণ) — confirm teaching language and approve IlTe2MISImE
+- M12: অক্ষর সমন্বয়, তাৎক্ষণিক প্রশ্নোত্তর ও ক্যাপস্টোন / Class 87: ব্যক্তিগত ভুল বিশ্লেষণ (টোন/ব্যাকরণ) — confirm teaching language and approve Zvsziwcnf00
+- M12: অক্ষর সমন্বয়, তাৎক্ষণিক প্রশ্নোত্তর ও ক্যাপস্টোন / Class 87: ব্যক্তিগত ভুল বিশ্লেষণ (টোন/ব্যাকরণ) — confirm teaching language and approve Ex5KApEHB2Q
+- M12: অক্ষর সমন্বয়, তাৎক্ষণিক প্রশ্নোত্তর ও ক্যাপস্টোন / Class 87: ব্যক্তিগত ভুল বিশ্লেষণ (টোন/ব্যাকরণ) — confirm teaching language and approve tW6leHw4Y9s
+- M12: অক্ষর সমন্বয়, তাৎক্ষণিক প্রশ্নোত্তর ও ক্যাপস্টোন / Class 87: ব্যক্তিগত ভুল বিশ্লেষণ (টোন/ব্যাকরণ) — confirm teaching language and approve SrIXGkEFCGw
+- M12: অক্ষর সমন্বয়, তাৎক্ষণিক প্রশ্নোত্তর ও ক্যাপস্টোন / Class 87: ব্যক্তিগত ভুল বিশ্লেষণ (টোন/ব্যাকরণ) — confirm teaching language and approve KJ16HpelCXA
+- M12: অক্ষর সমন্বয়, তাৎক্ষণিক প্রশ্নোত্তর ও ক্যাপস্টোন / Class 88: ক্যাপস্টোনের গঠন ও মহড়া — review teaching language, topic coverage and playlist quality.
+- M12: অক্ষর সমন্বয়, তাৎক্ষণিক প্রশ্নোত্তর ও ক্যাপস্টোন / Class 88: ক্যাপস্টোনের গঠন ও মহড়া — confirm teaching language and approve iJc9_I1AuBk
+- M12: অক্ষর সমন্বয়, তাৎক্ষণিক প্রশ্নোত্তর ও ক্যাপস্টোন / Class 88: ক্যাপস্টোনের গঠন ও মহড়া — confirm teaching language and approve qh8ST1qHNTY
+- M12: অক্ষর সমন্বয়, তাৎক্ষণিক প্রশ্নোত্তর ও ক্যাপস্টোন / Class 88: ক্যাপস্টোনের গঠন ও মহড়া — confirm teaching language and approve 3V13NtQc_sM
+- M12: অক্ষর সমন্বয়, তাৎক্ষণিক প্রশ্নোত্তর ও ক্যাপস্টোন / Class 88: ক্যাপস্টোনের গঠন ও মহড়া — confirm teaching language and approve 5WunjG4FdCA
+- M12: অক্ষর সমন্বয়, তাৎক্ষণিক প্রশ্নোত্তর ও ক্যাপস্টোন / Class 88: ক্যাপস্টোনের গঠন ও মহড়া — confirm teaching language and approve 0i73-A9kHMQ
+- M12: অক্ষর সমন্বয়, তাৎক্ষণিক প্রশ্নোত্তর ও ক্যাপস্টোন / Class 89: মক কথোপকথনের স্পিড রাউন্ড — review teaching language, topic coverage and playlist quality.
+- M12: অক্ষর সমন্বয়, তাৎক্ষণিক প্রশ্নোত্তর ও ক্যাপস্টোন / Class 89: মক কথোপকথনের স্পিড রাউন্ড — confirm teaching language and approve mwvTCRybOtQ
+- M12: অক্ষর সমন্বয়, তাৎক্ষণিক প্রশ্নোত্তর ও ক্যাপস্টোন / Class 89: মক কথোপকথনের স্পিড রাউন্ড — confirm teaching language and approve GzdMjfQdcmU
+- M12: অক্ষর সমন্বয়, তাৎক্ষণিক প্রশ্নোত্তর ও ক্যাপস্টোন / Class 89: মক কথোপকথনের স্পিড রাউন্ড — confirm teaching language and approve 7IRNfjikmTg
+- M12: অক্ষর সমন্বয়, তাৎক্ষণিক প্রশ্নোত্তর ও ক্যাপস্টোন / Class 89: মক কথোপকথনের স্পিড রাউন্ড — confirm teaching language and approve I8T-Z7eMPt8
+- M12: অক্ষর সমন্বয়, তাৎক্ষণিক প্রশ্নোত্তর ও ক্যাপস্টোন / Class 90: Graduation: স্বতঃস্ফূর্ত মান্দারিন আলাপ — review teaching language, topic coverage and playlist quality.
+- M12: অক্ষর সমন্বয়, তাৎক্ষণিক প্রশ্নোত্তর ও ক্যাপস্টোন / Class 90: Graduation: স্বতঃস্ফূর্ত মান্দারিন আলাপ — confirm teaching language and approve Te1gQHbB1ks
+- M12: অক্ষর সমন্বয়, তাৎক্ষণিক প্রশ্নোত্তর ও ক্যাপস্টোন / Class 90: Graduation: স্বতঃস্ফূর্ত মান্দারিন আলাপ — confirm teaching language and approve uG2bPeHLTI8
+- M12: অক্ষর সমন্বয়, তাৎক্ষণিক প্রশ্নোত্তর ও ক্যাপস্টোন / Class 90: Graduation: স্বতঃস্ফূর্ত মান্দারিন আলাপ — confirm teaching language and approve yRi-yLaofmg
+- M12: অক্ষর সমন্বয়, তাৎক্ষণিক প্রশ্নোত্তর ও ক্যাপস্টোন / Class 90: Graduation: স্বতঃস্ফূর্ত মান্দারিন আলাপ — confirm teaching language and approve bFcy4GfN8Zg
+- M12: অক্ষর সমন্বয়, তাৎক্ষণিক প্রশ্নোত্তর ও ক্যাপস্টোন / Class 90: Graduation: স্বতঃস্ফূর্ত মান্দারিন আলাপ — confirm teaching language and approve qxVj8mbA-pk
+- M12: অক্ষর সমন্বয়, তাৎক্ষণিক প্রশ্নোত্তর ও ক্যাপস্টোন / Quiz 12: অক্ষর সমন্বয়, তাৎক্ষণিক প্রশ্নোত্তর ও ক্যাপস্টোন (৯০% গেট) — review the draft questions and confirm their educational accuracy.
 
 ### PL-CSF-101
 
-- Introduction to C Programming / Week 01: C Programming Basic Syntax, Variables, Data Types, Operators, Conditional Statement and Loop — review teaching language, topic coverage and playlist quality.
-- Introduction to C Programming / Week 01: C Programming Basic Syntax, Variables, Data Types, Operators, Conditional Statement and Loop — confirm teaching language and approve SlqjA04_dpk
-- Introduction to C Programming / Week 01: C Programming Basic Syntax, Variables, Data Types, Operators, Conditional Statement and Loop — confirm teaching language and approve vvpDbhqPrww
-- Introduction to C Programming / Week 01: C Programming Basic Syntax, Variables, Data Types, Operators, Conditional Statement and Loop — confirm teaching language and approve hqf1oOE3nkc
-- Introduction to C Programming / Week 01: C Programming Basic Syntax, Variables, Data Types, Operators, Conditional Statement and Loop — confirm teaching language and approve w7D1AMHuSmU
-- Introduction to C Programming / Week 02: Recap (Conditional Statements, Loop) and Array — review teaching language, topic coverage and playlist quality.
-- Introduction to C Programming / Week 02: Recap (Conditional Statements, Loop) and Array — confirm teaching language and approve 0V7tohdnzaw
-- Introduction to C Programming / Week 02: Recap (Conditional Statements, Loop) and Array — confirm teaching language and approve 4h_7bbieZlw
-- Introduction to C Programming / Week 02: Recap (Conditional Statements, Loop) and Array — confirm teaching language and approve dxak3umHC7g
-- Introduction to C Programming / Week 02: Recap (Conditional Statements, Loop) and Array — confirm teaching language and approve j4sdJe3q39Y
-- Introduction to C Programming / Week 02: Recap (Conditional Statements, Loop) and Array — confirm teaching language and approve P6cVQQpxSFU
-- Introduction to C Programming / Week 02: Recap (Conditional Statements, Loop) and Array — confirm teaching language and approve UIddDv-ueTQ
-- Introduction to C Programming / Week 02: Recap (Conditional Statements, Loop) and Array — confirm teaching language and approve W20yTatv1_k
-- Introduction to C Programming / Week 03: Array and String operations — review teaching language, topic coverage and playlist quality.
-- Introduction to C Programming / Week 03: Array and String operations — confirm teaching language and approve _KASQfRHOws
-- Introduction to C Programming / Week 03: Array and String operations — confirm teaching language and approve Bf8a6IC1dE8
-- Introduction to C Programming / Week 03: Array and String operations — confirm teaching language and approve kiYo4G1XqL4
-- Introduction to C Programming / Week 03: Array and String operations — confirm teaching language and approve 9kaX17TZ6PU
-- Introduction to C Programming / Week 03: Array and String operations — confirm teaching language and approve p6k7C1g-x9s
-- Introduction to C Programming / Week 03: Array and String operations — confirm teaching language and approve swciWFPq3NE
-- Introduction to C Programming / Week 04: Nested loop recap, Function & Pointer — review teaching language, topic coverage and playlist quality.
-- Introduction to C Programming / Week 04: Nested loop recap, Function & Pointer — confirm teaching language and approve QqHn9NXwc44
-- Introduction to C Programming / Week 04: Nested loop recap, Function & Pointer — confirm teaching language and approve f9rcjQVoaSU
-- Introduction to C Programming / Week 04: Nested loop recap, Function & Pointer — confirm teaching language and approve IsB2NsJ2OXw
-- Introduction to C Programming / Week 04: Nested loop recap, Function & Pointer — confirm teaching language and approve ASVB8KAFypk
-- Introduction to C Programming / Week 04: Nested loop recap, Function & Pointer — confirm teaching language and approve CpjVucvAc3g
-- Introduction to C Programming / Week 04: Nested loop recap, Function & Pointer — confirm teaching language and approve _OmRGjbyzno
-- Introduction to C Programming / Week 04: Nested loop recap, Function & Pointer — confirm teaching language and approve gFCQ37jVN3g
-- Introduction to C Programming / Week 05: 2D array and Recursion — review teaching language, topic coverage and playlist quality.
-- Introduction to C Programming / Week 05: 2D array and Recursion — confirm teaching language and approve Mnl355LWDR4
-- Introduction to C Programming / Week 05: 2D array and Recursion — confirm teaching language and approve 3Zv-s9UUrFM
-- Introduction to C Programming / Week 05: 2D array and Recursion — confirm teaching language and approve yVdKa8dnKiE
-- Introduction to C Programming / Week 05: 2D array and Recursion — confirm teaching language and approve LLsIA8U3z18
-- Introduction to C Programming / Week 05: 2D array and Recursion — confirm teaching language and approve twuC1F6gLI8
-- Introduction to C Programming / Week 05: 2D array and Recursion — confirm teaching language and approve J4ucdS7uvls
-- Introduction to C Programming / Week 05: 2D array and Recursion — confirm teaching language and approve P8Xa2BitN3I
+- Introduction to C Programming / Class 01: C Programming Basic Syntax, Variables, Data Types, Operators, Conditional Statement and Loop — review teaching language, topic coverage and playlist quality.
+- Introduction to C Programming / Class 01: C Programming Basic Syntax, Variables, Data Types, Operators, Conditional Statement and Loop — confirm teaching language and approve SlqjA04_dpk
+- Introduction to C Programming / Class 01: C Programming Basic Syntax, Variables, Data Types, Operators, Conditional Statement and Loop — confirm teaching language and approve vvpDbhqPrww
+- Introduction to C Programming / Class 01: C Programming Basic Syntax, Variables, Data Types, Operators, Conditional Statement and Loop — confirm teaching language and approve hqf1oOE3nkc
+- Introduction to C Programming / Class 01: C Programming Basic Syntax, Variables, Data Types, Operators, Conditional Statement and Loop — confirm teaching language and approve w7D1AMHuSmU
+- Introduction to C Programming / Class 02: Recap (Conditional Statements, Loop) and Array — review teaching language, topic coverage and playlist quality.
+- Introduction to C Programming / Class 02: Recap (Conditional Statements, Loop) and Array — confirm teaching language and approve 0V7tohdnzaw
+- Introduction to C Programming / Class 02: Recap (Conditional Statements, Loop) and Array — confirm teaching language and approve 4h_7bbieZlw
+- Introduction to C Programming / Class 02: Recap (Conditional Statements, Loop) and Array — confirm teaching language and approve dxak3umHC7g
+- Introduction to C Programming / Class 02: Recap (Conditional Statements, Loop) and Array — confirm teaching language and approve j4sdJe3q39Y
+- Introduction to C Programming / Class 02: Recap (Conditional Statements, Loop) and Array — confirm teaching language and approve P6cVQQpxSFU
+- Introduction to C Programming / Class 02: Recap (Conditional Statements, Loop) and Array — confirm teaching language and approve UIddDv-ueTQ
+- Introduction to C Programming / Class 02: Recap (Conditional Statements, Loop) and Array — confirm teaching language and approve W20yTatv1_k
+- Introduction to C Programming / Class 03: Array and String operations — review teaching language, topic coverage and playlist quality.
+- Introduction to C Programming / Class 03: Array and String operations — confirm teaching language and approve _KASQfRHOws
+- Introduction to C Programming / Class 03: Array and String operations — confirm teaching language and approve Bf8a6IC1dE8
+- Introduction to C Programming / Class 03: Array and String operations — confirm teaching language and approve kiYo4G1XqL4
+- Introduction to C Programming / Class 03: Array and String operations — confirm teaching language and approve 9kaX17TZ6PU
+- Introduction to C Programming / Class 03: Array and String operations — confirm teaching language and approve p6k7C1g-x9s
+- Introduction to C Programming / Class 03: Array and String operations — confirm teaching language and approve swciWFPq3NE
+- Introduction to C Programming / Class 04: Nested loop recap, Function & Pointer — review teaching language, topic coverage and playlist quality.
+- Introduction to C Programming / Class 04: Nested loop recap, Function & Pointer — confirm teaching language and approve QqHn9NXwc44
+- Introduction to C Programming / Class 04: Nested loop recap, Function & Pointer — confirm teaching language and approve f9rcjQVoaSU
+- Introduction to C Programming / Class 04: Nested loop recap, Function & Pointer — confirm teaching language and approve IsB2NsJ2OXw
+- Introduction to C Programming / Class 04: Nested loop recap, Function & Pointer — confirm teaching language and approve ASVB8KAFypk
+- Introduction to C Programming / Class 04: Nested loop recap, Function & Pointer — confirm teaching language and approve CpjVucvAc3g
+- Introduction to C Programming / Class 04: Nested loop recap, Function & Pointer — confirm teaching language and approve _OmRGjbyzno
+- Introduction to C Programming / Class 04: Nested loop recap, Function & Pointer — confirm teaching language and approve gFCQ37jVN3g
+- Introduction to C Programming / Class 05: 2D array and Recursion — review teaching language, topic coverage and playlist quality.
+- Introduction to C Programming / Class 05: 2D array and Recursion — confirm teaching language and approve Mnl355LWDR4
+- Introduction to C Programming / Class 05: 2D array and Recursion — confirm teaching language and approve 3Zv-s9UUrFM
+- Introduction to C Programming / Class 05: 2D array and Recursion — confirm teaching language and approve yVdKa8dnKiE
+- Introduction to C Programming / Class 05: 2D array and Recursion — confirm teaching language and approve LLsIA8U3z18
+- Introduction to C Programming / Class 05: 2D array and Recursion — confirm teaching language and approve twuC1F6gLI8
+- Introduction to C Programming / Class 05: 2D array and Recursion — confirm teaching language and approve J4ucdS7uvls
+- Introduction to C Programming / Class 05: 2D array and Recursion — confirm teaching language and approve P8Xa2BitN3I
 - Introduction to C Programming / Milestone 01 Quiz: Introduction to C Programming — review the draft questions and confirm their educational accuracy.
-- Introduction to C++ for DSA / Week 01: Introduction to C++, Dynamic Memory Allocation — review teaching language, topic coverage and playlist quality.
-- Introduction to C++ for DSA / Week 01: Introduction to C++, Dynamic Memory Allocation — confirm teaching language and approve SeR2aDYoJAI
-- Introduction to C++ for DSA / Week 01: Introduction to C++, Dynamic Memory Allocation — confirm teaching language and approve nm7r1R5Op4I
-- Introduction to C++ for DSA / Week 01: Introduction to C++, Dynamic Memory Allocation — confirm teaching language and approve VFf9tuvroXs
-- Introduction to C++ for DSA / Week 01: Introduction to C++, Dynamic Memory Allocation — confirm teaching language and approve 254os0-YhdM
-- Introduction to C++ for DSA / Week 01: Introduction to C++, Dynamic Memory Allocation — confirm teaching language and approve CjROf4vRwFk
-- Introduction to C++ for DSA / Week 01: Introduction to C++, Dynamic Memory Allocation — confirm teaching language and approve lARP1419SsI
-- Introduction to C++ for DSA / Week 02: String, Class & Objects — review teaching language, topic coverage and playlist quality.
-- Introduction to C++ for DSA / Week 02: String, Class & Objects — confirm teaching language and approve hF2rjXgDZlc
-- Introduction to C++ for DSA / Week 02: String, Class & Objects — confirm teaching language and approve x7yjiig-Bjg
-- Introduction to C++ for DSA / Week 02: String, Class & Objects — confirm teaching language and approve 5_GQw06deQg
-- Introduction to C++ for DSA / Week 02: String, Class & Objects — confirm teaching language and approve gc7Eqba1c5g
-- Introduction to C++ for DSA / Week 02: String, Class & Objects — confirm teaching language and approve maKD6_I45O0
-- Introduction to C++ for DSA / Week 02: String, Class & Objects — confirm teaching language and approve ywNZAebgEZw
-- Introduction to C++ for DSA / Week 02: String, Class & Objects — confirm teaching language and approve JiMcwYYZhtc
+- Introduction to C++ for DSA / Class 06: Introduction to C++, Dynamic Memory Allocation — review teaching language, topic coverage and playlist quality.
+- Introduction to C++ for DSA / Class 06: Introduction to C++, Dynamic Memory Allocation — confirm teaching language and approve SeR2aDYoJAI
+- Introduction to C++ for DSA / Class 06: Introduction to C++, Dynamic Memory Allocation — confirm teaching language and approve nm7r1R5Op4I
+- Introduction to C++ for DSA / Class 06: Introduction to C++, Dynamic Memory Allocation — confirm teaching language and approve VFf9tuvroXs
+- Introduction to C++ for DSA / Class 06: Introduction to C++, Dynamic Memory Allocation — confirm teaching language and approve 254os0-YhdM
+- Introduction to C++ for DSA / Class 06: Introduction to C++, Dynamic Memory Allocation — confirm teaching language and approve CjROf4vRwFk
+- Introduction to C++ for DSA / Class 06: Introduction to C++, Dynamic Memory Allocation — confirm teaching language and approve lARP1419SsI
+- Introduction to C++ for DSA / Class 07: String, Class & Objects — review teaching language, topic coverage and playlist quality.
+- Introduction to C++ for DSA / Class 07: String, Class & Objects — confirm teaching language and approve hF2rjXgDZlc
+- Introduction to C++ for DSA / Class 07: String, Class & Objects — confirm teaching language and approve x7yjiig-Bjg
+- Introduction to C++ for DSA / Class 07: String, Class & Objects — confirm teaching language and approve 5_GQw06deQg
+- Introduction to C++ for DSA / Class 07: String, Class & Objects — confirm teaching language and approve gc7Eqba1c5g
+- Introduction to C++ for DSA / Class 07: String, Class & Objects — confirm teaching language and approve maKD6_I45O0
+- Introduction to C++ for DSA / Class 07: String, Class & Objects — confirm teaching language and approve ywNZAebgEZw
+- Introduction to C++ for DSA / Class 07: String, Class & Objects — confirm teaching language and approve JiMcwYYZhtc
 - Introduction to C++ for DSA / Milestone 02 Quiz: Introduction to C++ for DSA — review the draft questions and confirm their educational accuracy.
-- Introduction to Data Structures / Week 01: Complexity, Vector & Binary Search — review teaching language, topic coverage and playlist quality.
-- Introduction to Data Structures / Week 01: Complexity, Vector & Binary Search — confirm teaching language and approve FPu9Uld7W-E
-- Introduction to Data Structures / Week 01: Complexity, Vector & Binary Search — confirm teaching language and approve fk-AtA2vC9s
-- Introduction to Data Structures / Week 01: Complexity, Vector & Binary Search — confirm teaching language and approve sn2FfhcnYsw
-- Introduction to Data Structures / Week 01: Complexity, Vector & Binary Search — confirm teaching language and approve y6SG0rE6nn4
-- Introduction to Data Structures / Week 01: Complexity, Vector & Binary Search — confirm teaching language and approve 6zhGS79oQ4k
-- Introduction to Data Structures / Week 01: Complexity, Vector & Binary Search — confirm teaching language and approve YxRmeRyVQm4
-- Introduction to Data Structures / Week 02: Singly Linked List — review teaching language, topic coverage and playlist quality.
-- Introduction to Data Structures / Week 02: Singly Linked List — confirm teaching language and approve Nq7ok-OyEpg
-- Introduction to Data Structures / Week 02: Singly Linked List — confirm teaching language and approve VaECK03Dz-g
-- Introduction to Data Structures / Week 02: Singly Linked List — confirm teaching language and approve sYcOK51hl-A
-- Introduction to Data Structures / Week 02: Singly Linked List — confirm teaching language and approve EEUfMv78P_0
-- Introduction to Data Structures / Week 02: Singly Linked List — confirm teaching language and approve 0ougDTvVOFI
-- Introduction to Data Structures / Week 02: Singly Linked List — confirm teaching language and approve lC-yYCOnN8Q
-- Introduction to Data Structures / Week 03: STL List, Linked List Problem Solving & Midterm — review teaching language, topic coverage and playlist quality.
-- Introduction to Data Structures / Week 03: STL List, Linked List Problem Solving & Midterm — confirm teaching language and approve RRVYpIET_RU
-- Introduction to Data Structures / Week 03: STL List, Linked List Problem Solving & Midterm — confirm teaching language and approve VOQNf1VxU3Q
-- Introduction to Data Structures / Week 03: STL List, Linked List Problem Solving & Midterm — confirm teaching language and approve GsY6y0iPaHw
-- Introduction to Data Structures / Week 03: STL List, Linked List Problem Solving & Midterm — confirm teaching language and approve Wcy3_AmezeM
-- Introduction to Data Structures / Week 03: STL List, Linked List Problem Solving & Midterm — confirm teaching language and approve tC70VM0jzz0
-- Introduction to Data Structures / Week 03: STL List, Linked List Problem Solving & Midterm — confirm teaching language and approve Ign3VHqNybs
-- Introduction to Data Structures / Week 03: STL List, Linked List Problem Solving & Midterm — confirm teaching language and approve N84O4EuJ45w
+- Introduction to Data Structures / Class 08: Complexity, Vector & Binary Search — review teaching language, topic coverage and playlist quality.
+- Introduction to Data Structures / Class 08: Complexity, Vector & Binary Search — confirm teaching language and approve FPu9Uld7W-E
+- Introduction to Data Structures / Class 08: Complexity, Vector & Binary Search — confirm teaching language and approve fk-AtA2vC9s
+- Introduction to Data Structures / Class 08: Complexity, Vector & Binary Search — confirm teaching language and approve sn2FfhcnYsw
+- Introduction to Data Structures / Class 08: Complexity, Vector & Binary Search — confirm teaching language and approve y6SG0rE6nn4
+- Introduction to Data Structures / Class 08: Complexity, Vector & Binary Search — confirm teaching language and approve 6zhGS79oQ4k
+- Introduction to Data Structures / Class 08: Complexity, Vector & Binary Search — confirm teaching language and approve YxRmeRyVQm4
+- Introduction to Data Structures / Class 09: Singly Linked List — review teaching language, topic coverage and playlist quality.
+- Introduction to Data Structures / Class 09: Singly Linked List — confirm teaching language and approve Nq7ok-OyEpg
+- Introduction to Data Structures / Class 09: Singly Linked List — confirm teaching language and approve VaECK03Dz-g
+- Introduction to Data Structures / Class 09: Singly Linked List — confirm teaching language and approve sYcOK51hl-A
+- Introduction to Data Structures / Class 09: Singly Linked List — confirm teaching language and approve EEUfMv78P_0
+- Introduction to Data Structures / Class 09: Singly Linked List — confirm teaching language and approve 0ougDTvVOFI
+- Introduction to Data Structures / Class 09: Singly Linked List — confirm teaching language and approve lC-yYCOnN8Q
+- Introduction to Data Structures / Class 10: STL List, Linked List Problem Solving & Midterm — review teaching language, topic coverage and playlist quality.
+- Introduction to Data Structures / Class 10: STL List, Linked List Problem Solving & Midterm — confirm teaching language and approve RRVYpIET_RU
+- Introduction to Data Structures / Class 10: STL List, Linked List Problem Solving & Midterm — confirm teaching language and approve VOQNf1VxU3Q
+- Introduction to Data Structures / Class 10: STL List, Linked List Problem Solving & Midterm — confirm teaching language and approve GsY6y0iPaHw
+- Introduction to Data Structures / Class 10: STL List, Linked List Problem Solving & Midterm — confirm teaching language and approve Wcy3_AmezeM
+- Introduction to Data Structures / Class 10: STL List, Linked List Problem Solving & Midterm — confirm teaching language and approve tC70VM0jzz0
+- Introduction to Data Structures / Class 10: STL List, Linked List Problem Solving & Midterm — confirm teaching language and approve Ign3VHqNybs
+- Introduction to Data Structures / Class 10: STL List, Linked List Problem Solving & Midterm — confirm teaching language and approve N84O4EuJ45w
 - Introduction to Data Structures / Data Structures Midterm Quiz — review the draft questions and confirm their educational accuracy.
-- Stacks, Queues and Trees / Week 04: Stack & Queue — review teaching language, topic coverage and playlist quality.
-- Stacks, Queues and Trees / Week 04: Stack & Queue — confirm teaching language and approve MuwxQ2IB8lQ
-- Stacks, Queues and Trees / Week 04: Stack & Queue — confirm teaching language and approve xwjS0iZhw4I
-- Stacks, Queues and Trees / Week 04: Stack & Queue — confirm teaching language and approve vq-nUF0G4fI
-- Stacks, Queues and Trees / Week 04: Stack & Queue — confirm teaching language and approve If--3pm9K3U
-- Stacks, Queues and Trees / Week 04: Stack & Queue — confirm teaching language and approve 4mKKolshFD0
-- Stacks, Queues and Trees / Week 04: Stack & Queue — confirm teaching language and approve WcTMo1SHV_s
-- Stacks, Queues and Trees / Week 04: Stack & Queue — confirm teaching language and approve 6Ea980Vg8UA
-- Stacks, Queues and Trees / Week 04: Stack & Queue — confirm teaching language and approve xlVX7dXLS64
-- Stacks, Queues and Trees / Week 05: Binary Tree — review teaching language, topic coverage and playlist quality.
-- Stacks, Queues and Trees / Week 05: Binary Tree — confirm teaching language and approve 7tzHzN_Ehus
-- Stacks, Queues and Trees / Week 05: Binary Tree — confirm teaching language and approve ySp2epYvgTE
-- Stacks, Queues and Trees / Week 05: Binary Tree — confirm teaching language and approve 86g8jAQug04
-- Stacks, Queues and Trees / Week 05: Binary Tree — confirm teaching language and approve FGr-syrhvOA
-- Stacks, Queues and Trees / Week 05: Binary Tree — confirm teaching language and approve _-QHfMDde90
-- Stacks, Queues and Trees / Week 05: Binary Tree — confirm teaching language and approve aZNaLrVebKQ
-- Stacks, Queues and Trees / Week 06: BST, Heap & STL — review teaching language, topic coverage and playlist quality.
-- Stacks, Queues and Trees / Week 06: BST, Heap & STL — confirm teaching language and approve FiFiNvM29ps
-- Stacks, Queues and Trees / Week 06: BST, Heap & STL — confirm teaching language and approve kouxiP_H5WE
-- Stacks, Queues and Trees / Week 06: BST, Heap & STL — confirm teaching language and approve guzgnCSafg4
-- Stacks, Queues and Trees / Week 06: BST, Heap & STL — confirm teaching language and approve vRwi_UcZGjU
-- Stacks, Queues and Trees / Week 06: BST, Heap & STL — confirm teaching language and approve Nj6iJIZfqjg
-- Stacks, Queues and Trees / Week 06: BST, Heap & STL — confirm teaching language and approve okhdtEk1iKk
-- Stacks, Queues and Trees / Week 06: BST, Heap & STL — confirm teaching language and approve nx3Mpy1X-kk
+- Stacks, Queues and Trees / Class 11: Stack & Queue — review teaching language, topic coverage and playlist quality.
+- Stacks, Queues and Trees / Class 11: Stack & Queue — confirm teaching language and approve MuwxQ2IB8lQ
+- Stacks, Queues and Trees / Class 11: Stack & Queue — confirm teaching language and approve xwjS0iZhw4I
+- Stacks, Queues and Trees / Class 11: Stack & Queue — confirm teaching language and approve vq-nUF0G4fI
+- Stacks, Queues and Trees / Class 11: Stack & Queue — confirm teaching language and approve If--3pm9K3U
+- Stacks, Queues and Trees / Class 11: Stack & Queue — confirm teaching language and approve 4mKKolshFD0
+- Stacks, Queues and Trees / Class 11: Stack & Queue — confirm teaching language and approve WcTMo1SHV_s
+- Stacks, Queues and Trees / Class 11: Stack & Queue — confirm teaching language and approve 6Ea980Vg8UA
+- Stacks, Queues and Trees / Class 11: Stack & Queue — confirm teaching language and approve xlVX7dXLS64
+- Stacks, Queues and Trees / Class 12: Binary Tree — review teaching language, topic coverage and playlist quality.
+- Stacks, Queues and Trees / Class 12: Binary Tree — confirm teaching language and approve 7tzHzN_Ehus
+- Stacks, Queues and Trees / Class 12: Binary Tree — confirm teaching language and approve ySp2epYvgTE
+- Stacks, Queues and Trees / Class 12: Binary Tree — confirm teaching language and approve 86g8jAQug04
+- Stacks, Queues and Trees / Class 12: Binary Tree — confirm teaching language and approve FGr-syrhvOA
+- Stacks, Queues and Trees / Class 12: Binary Tree — confirm teaching language and approve _-QHfMDde90
+- Stacks, Queues and Trees / Class 12: Binary Tree — confirm teaching language and approve aZNaLrVebKQ
+- Stacks, Queues and Trees / Class 13: BST, Heap & STL — review teaching language, topic coverage and playlist quality.
+- Stacks, Queues and Trees / Class 13: BST, Heap & STL — confirm teaching language and approve FiFiNvM29ps
+- Stacks, Queues and Trees / Class 13: BST, Heap & STL — confirm teaching language and approve kouxiP_H5WE
+- Stacks, Queues and Trees / Class 13: BST, Heap & STL — confirm teaching language and approve guzgnCSafg4
+- Stacks, Queues and Trees / Class 13: BST, Heap & STL — confirm teaching language and approve vRwi_UcZGjU
+- Stacks, Queues and Trees / Class 13: BST, Heap & STL — confirm teaching language and approve Nj6iJIZfqjg
+- Stacks, Queues and Trees / Class 13: BST, Heap & STL — confirm teaching language and approve okhdtEk1iKk
+- Stacks, Queues and Trees / Class 13: BST, Heap & STL — confirm teaching language and approve nx3Mpy1X-kk
 - Stacks, Queues and Trees / Milestone 03 Quiz: Introduction to Data Structures — review the draft questions and confirm their educational accuracy.
-- Introduction to Algorithms / Week 01: Graph Representation & Traversal — review teaching language, topic coverage and playlist quality.
-- Introduction to Algorithms / Week 01: Graph Representation & Traversal — confirm teaching language and approve yF-n_vjhoAw
-- Introduction to Algorithms / Week 01: Graph Representation & Traversal — confirm teaching language and approve EQsZJCsNOSc
-- Introduction to Algorithms / Week 01: Graph Representation & Traversal — confirm teaching language and approve -tgVpUgsQ5k
-- Introduction to Algorithms / Week 01: Graph Representation & Traversal — confirm teaching language and approve 3czYbhac160
-- Introduction to Algorithms / Week 01: Graph Representation & Traversal — confirm teaching language and approve muncqlKJrH0
-- Introduction to Algorithms / Week 01: Graph Representation & Traversal — confirm teaching language and approve ChxA6H2253I
-- Introduction to Algorithms / Week 01: Graph Representation & Traversal — confirm teaching language and approve jZg3iIMmSJM
-- Introduction to Algorithms / Week 02: Cycle Detection & Dijkstra — review teaching language, topic coverage and playlist quality.
-- Introduction to Algorithms / Week 02: Cycle Detection & Dijkstra — confirm teaching language and approve BPlrALf1LDU
-- Introduction to Algorithms / Week 02: Cycle Detection & Dijkstra — confirm teaching language and approve AcppN5XFt24
-- Introduction to Algorithms / Week 02: Cycle Detection & Dijkstra — confirm teaching language and approve -vu34sct1g8
-- Introduction to Algorithms / Week 02: Cycle Detection & Dijkstra — confirm teaching language and approve 8gYBHjtjWBI
-- Introduction to Algorithms / Week 02: Cycle Detection & Dijkstra — confirm teaching language and approve rp1SMw7HSO8
-- Introduction to Algorithms / Week 02: Cycle Detection & Dijkstra — confirm teaching language and approve nsqh-z0Vj6g
-- Introduction to Algorithms / Week 02: Cycle Detection & Dijkstra — confirm teaching language and approve U83oTSsjNqY
-- Introduction to Algorithms / Week 03: Bellman-Ford, Floyd-Warshall Algorithm & DSU — review teaching language, topic coverage and playlist quality.
-- Introduction to Algorithms / Week 03: Bellman-Ford, Floyd-Warshall Algorithm & DSU — confirm teaching language and approve 3rFHlbJ7qKc
-- Introduction to Algorithms / Week 03: Bellman-Ford, Floyd-Warshall Algorithm & DSU — confirm teaching language and approve YbY8cVwWAvw
-- Introduction to Algorithms / Week 03: Bellman-Ford, Floyd-Warshall Algorithm & DSU — confirm teaching language and approve miJ88I43x4E
-- Introduction to Algorithms / Week 03: Bellman-Ford, Floyd-Warshall Algorithm & DSU — confirm teaching language and approve nnrjWxWMo3E
-- Introduction to Algorithms / Week 03: Bellman-Ford, Floyd-Warshall Algorithm & DSU — confirm teaching language and approve DMnDM_sxVig
-- Introduction to Algorithms / Week 03: Bellman-Ford, Floyd-Warshall Algorithm & DSU — confirm teaching language and approve 2raV0H9KqY8
-- Introduction to Algorithms / Week 04: Dynamic Programming, 0-1 Knapsack — review teaching language, topic coverage and playlist quality.
-- Introduction to Algorithms / Week 04: Dynamic Programming, 0-1 Knapsack — confirm teaching language and approve 1xaxczRs66w
-- Introduction to Algorithms / Week 04: Dynamic Programming, 0-1 Knapsack — confirm teaching language and approve 3GzA0mz6wp0
-- Introduction to Algorithms / Week 04: Dynamic Programming, 0-1 Knapsack — confirm teaching language and approve nLmhmB6NzcM
-- Introduction to Algorithms / Week 04: Dynamic Programming, 0-1 Knapsack — confirm teaching language and approve L5BxVQPPHoA
-- Introduction to Algorithms / Week 04: Dynamic Programming, 0-1 Knapsack — confirm teaching language and approve 7win3dcgo3k
-- Introduction to Algorithms / Week 04: Dynamic Programming, 0-1 Knapsack — confirm teaching language and approve fV-TF4OvZpk
-- Introduction to Algorithms / Week 04: Dynamic Programming, 0-1 Knapsack — confirm teaching language and approve aPQY__2H3tE
+- Introduction to Algorithms / Class 14: Graph Representation & Traversal — review teaching language, topic coverage and playlist quality.
+- Introduction to Algorithms / Class 14: Graph Representation & Traversal — confirm teaching language and approve yF-n_vjhoAw
+- Introduction to Algorithms / Class 14: Graph Representation & Traversal — confirm teaching language and approve EQsZJCsNOSc
+- Introduction to Algorithms / Class 14: Graph Representation & Traversal — confirm teaching language and approve -tgVpUgsQ5k
+- Introduction to Algorithms / Class 14: Graph Representation & Traversal — confirm teaching language and approve 3czYbhac160
+- Introduction to Algorithms / Class 14: Graph Representation & Traversal — confirm teaching language and approve muncqlKJrH0
+- Introduction to Algorithms / Class 14: Graph Representation & Traversal — confirm teaching language and approve ChxA6H2253I
+- Introduction to Algorithms / Class 14: Graph Representation & Traversal — confirm teaching language and approve jZg3iIMmSJM
+- Introduction to Algorithms / Class 15: Cycle Detection & Dijkstra — review teaching language, topic coverage and playlist quality.
+- Introduction to Algorithms / Class 15: Cycle Detection & Dijkstra — confirm teaching language and approve BPlrALf1LDU
+- Introduction to Algorithms / Class 15: Cycle Detection & Dijkstra — confirm teaching language and approve AcppN5XFt24
+- Introduction to Algorithms / Class 15: Cycle Detection & Dijkstra — confirm teaching language and approve -vu34sct1g8
+- Introduction to Algorithms / Class 15: Cycle Detection & Dijkstra — confirm teaching language and approve 8gYBHjtjWBI
+- Introduction to Algorithms / Class 15: Cycle Detection & Dijkstra — confirm teaching language and approve rp1SMw7HSO8
+- Introduction to Algorithms / Class 15: Cycle Detection & Dijkstra — confirm teaching language and approve nsqh-z0Vj6g
+- Introduction to Algorithms / Class 15: Cycle Detection & Dijkstra — confirm teaching language and approve U83oTSsjNqY
+- Introduction to Algorithms / Class 16: Bellman-Ford, Floyd-Warshall Algorithm & DSU — review teaching language, topic coverage and playlist quality.
+- Introduction to Algorithms / Class 16: Bellman-Ford, Floyd-Warshall Algorithm & DSU — confirm teaching language and approve 3rFHlbJ7qKc
+- Introduction to Algorithms / Class 16: Bellman-Ford, Floyd-Warshall Algorithm & DSU — confirm teaching language and approve YbY8cVwWAvw
+- Introduction to Algorithms / Class 16: Bellman-Ford, Floyd-Warshall Algorithm & DSU — confirm teaching language and approve miJ88I43x4E
+- Introduction to Algorithms / Class 16: Bellman-Ford, Floyd-Warshall Algorithm & DSU — confirm teaching language and approve nnrjWxWMo3E
+- Introduction to Algorithms / Class 16: Bellman-Ford, Floyd-Warshall Algorithm & DSU — confirm teaching language and approve DMnDM_sxVig
+- Introduction to Algorithms / Class 16: Bellman-Ford, Floyd-Warshall Algorithm & DSU — confirm teaching language and approve 2raV0H9KqY8
+- Introduction to Algorithms / Class 17: Dynamic Programming, 0-1 Knapsack — review teaching language, topic coverage and playlist quality.
+- Introduction to Algorithms / Class 17: Dynamic Programming, 0-1 Knapsack — confirm teaching language and approve 1xaxczRs66w
+- Introduction to Algorithms / Class 17: Dynamic Programming, 0-1 Knapsack — confirm teaching language and approve 3GzA0mz6wp0
+- Introduction to Algorithms / Class 17: Dynamic Programming, 0-1 Knapsack — confirm teaching language and approve nLmhmB6NzcM
+- Introduction to Algorithms / Class 17: Dynamic Programming, 0-1 Knapsack — confirm teaching language and approve L5BxVQPPHoA
+- Introduction to Algorithms / Class 17: Dynamic Programming, 0-1 Knapsack — confirm teaching language and approve 7win3dcgo3k
+- Introduction to Algorithms / Class 17: Dynamic Programming, 0-1 Knapsack — confirm teaching language and approve fV-TF4OvZpk
+- Introduction to Algorithms / Class 17: Dynamic Programming, 0-1 Knapsack — confirm teaching language and approve aPQY__2H3tE
 - Introduction to Algorithms / Milestone 04 Quiz: Introduction to Algorithms — review the draft questions and confirm their educational accuracy.
-- Bonus Week — Advanced Algorithms / Bonus Week: Knapsack Variation, Merge Sort, LCS, MST — review teaching language, topic coverage and playlist quality.
-- Bonus Week — Advanced Algorithms / Bonus Week: Knapsack Variation, Merge Sort, LCS, MST — confirm teaching language and approve OgvOZ6OrJoY
-- Bonus Week — Advanced Algorithms / Bonus Week: Knapsack Variation, Merge Sort, LCS, MST — confirm teaching language and approve cQDtOBTy7_Y
-- Bonus Week — Advanced Algorithms / Bonus Week: Knapsack Variation, Merge Sort, LCS, MST — confirm teaching language and approve AseUmwVNaoY
-- Bonus Week — Advanced Algorithms / Bonus Week: Knapsack Variation, Merge Sort, LCS, MST — confirm teaching language and approve sSno9rV8Rhg
-- Bonus Week — Advanced Algorithms / Bonus Week: Knapsack Variation, Merge Sort, LCS, MST — confirm teaching language and approve Q7Rz-1e2r1U
-- Bonus Week — Advanced Algorithms / Bonus Week: Knapsack Variation, Merge Sort, LCS, MST — confirm teaching language and approve 4ZlRH0eK-qQ
-- Bonus Week — Advanced Algorithms / Bonus Week: Knapsack Variation, Merge Sort, LCS, MST — confirm teaching language and approve LAnEeffb5zI
-- Bonus Week — Advanced Algorithms / Bonus Week — Advanced Algorithms checkpoint — review the draft questions and confirm their educational accuracy.
+- Bonus — Advanced Algorithms / Class 18: Knapsack Variation, Merge Sort, LCS, MST — review teaching language, topic coverage and playlist quality.
+- Bonus — Advanced Algorithms / Class 18: Knapsack Variation, Merge Sort, LCS, MST — confirm teaching language and approve OgvOZ6OrJoY
+- Bonus — Advanced Algorithms / Class 18: Knapsack Variation, Merge Sort, LCS, MST — confirm teaching language and approve cQDtOBTy7_Y
+- Bonus — Advanced Algorithms / Class 18: Knapsack Variation, Merge Sort, LCS, MST — confirm teaching language and approve AseUmwVNaoY
+- Bonus — Advanced Algorithms / Class 18: Knapsack Variation, Merge Sort, LCS, MST — confirm teaching language and approve sSno9rV8Rhg
+- Bonus — Advanced Algorithms / Class 18: Knapsack Variation, Merge Sort, LCS, MST — confirm teaching language and approve Q7Rz-1e2r1U
+- Bonus — Advanced Algorithms / Class 18: Knapsack Variation, Merge Sort, LCS, MST — confirm teaching language and approve 4ZlRH0eK-qQ
+- Bonus — Advanced Algorithms / Class 18: Knapsack Variation, Merge Sort, LCS, MST — confirm teaching language and approve LAnEeffb5zI
+- Bonus — Advanced Algorithms / Bonus — Advanced Algorithms checkpoint — review the draft questions and confirm their educational accuracy.
 
 ### PL-CYB-201
 
@@ -2712,441 +2712,441 @@ All courses require editorial review. The publication check recomputes the revis
 - Trees & Graphs / Class 05: Graph BFS, DFS & Topological Sort — confirm teaching language and approve C4gxoTaI71U
 - Trees & Graphs / Class 05: Graph BFS, DFS & Topological Sort — confirm teaching language and approve QYivmB3B7S0
 - Trees & Graphs / Trees & Graphs Checkpoint — review the draft questions and confirm their educational accuracy.
-- Dynamic Programming & Interview Week / Class 06: Dynamic Programming Patterns — review teaching language, topic coverage and playlist quality.
-- Dynamic Programming & Interview Week / Class 06: Dynamic Programming Patterns — confirm teaching language and approve CCso7BRt3Nw
-- Dynamic Programming & Interview Week / Class 06: Dynamic Programming Patterns — confirm teaching language and approve EgG3jsGoPvQ
-- Dynamic Programming & Interview Week / Class 06: Dynamic Programming Patterns — confirm teaching language and approve BRmLlJA6ncI
-- Dynamic Programming & Interview Week / Class 06: Dynamic Programming Patterns — confirm teaching language and approve _rgTlyky1uQ
-- Dynamic Programming & Interview Week / Class 06: Dynamic Programming Patterns — confirm teaching language and approve xCbYmUPvc2Q
-- Dynamic Programming & Interview Week / Class 06: Dynamic Programming Patterns — confirm teaching language and approve ASoaQq66foQ
-- Dynamic Programming & Interview Week / Class 07: Greedy, Backtracking & Interview Synthesis — review teaching language, topic coverage and playlist quality.
-- Dynamic Programming & Interview Week / Class 07: Greedy, Backtracking & Interview Synthesis — confirm teaching language and approve v0PJhk-CJBg
-- Dynamic Programming & Interview Week / Class 07: Greedy, Backtracking & Interview Synthesis — confirm teaching language and approve hVhOeaONg1Y
-- Dynamic Programming & Interview Week / Class 07: Greedy, Backtracking & Interview Synthesis — confirm teaching language and approve kyLxTdsT8ws
-- Dynamic Programming & Interview Week / Class 07: Greedy, Backtracking & Interview Synthesis — confirm teaching language and approve WYMmbu9r2Ek
-- Dynamic Programming & Interview Week / Class 07: Greedy, Backtracking & Interview Synthesis — confirm teaching language and approve 56QSCo2gBfA
-- Dynamic Programming & Interview Week / DP & Interview Checkpoint — review the draft questions and confirm their educational accuracy.
+- Dynamic Programming & Interview Prep / Class 06: Dynamic Programming Patterns — review teaching language, topic coverage and playlist quality.
+- Dynamic Programming & Interview Prep / Class 06: Dynamic Programming Patterns — confirm teaching language and approve CCso7BRt3Nw
+- Dynamic Programming & Interview Prep / Class 06: Dynamic Programming Patterns — confirm teaching language and approve EgG3jsGoPvQ
+- Dynamic Programming & Interview Prep / Class 06: Dynamic Programming Patterns — confirm teaching language and approve BRmLlJA6ncI
+- Dynamic Programming & Interview Prep / Class 06: Dynamic Programming Patterns — confirm teaching language and approve _rgTlyky1uQ
+- Dynamic Programming & Interview Prep / Class 06: Dynamic Programming Patterns — confirm teaching language and approve xCbYmUPvc2Q
+- Dynamic Programming & Interview Prep / Class 06: Dynamic Programming Patterns — confirm teaching language and approve ASoaQq66foQ
+- Dynamic Programming & Interview Prep / Class 07: Greedy, Backtracking & Interview Synthesis — review teaching language, topic coverage and playlist quality.
+- Dynamic Programming & Interview Prep / Class 07: Greedy, Backtracking & Interview Synthesis — confirm teaching language and approve v0PJhk-CJBg
+- Dynamic Programming & Interview Prep / Class 07: Greedy, Backtracking & Interview Synthesis — confirm teaching language and approve hVhOeaONg1Y
+- Dynamic Programming & Interview Prep / Class 07: Greedy, Backtracking & Interview Synthesis — confirm teaching language and approve kyLxTdsT8ws
+- Dynamic Programming & Interview Prep / Class 07: Greedy, Backtracking & Interview Synthesis — confirm teaching language and approve WYMmbu9r2Ek
+- Dynamic Programming & Interview Prep / Class 07: Greedy, Backtracking & Interview Synthesis — confirm teaching language and approve 56QSCo2gBfA
+- Dynamic Programming & Interview Prep / DP & Interview Checkpoint — review the draft questions and confirm their educational accuracy.
 
 ### PL-ENG-101
 
-- Module 01 (Days 1–7): Thinking in English, Pronunciation & Daily Fluency Habits / Day 01: Why Fluency Is a Habit, Not Perfection — review teaching language, topic coverage and playlist quality.
-- Module 01 (Days 1–7): Thinking in English, Pronunciation & Daily Fluency Habits / Day 01: Why Fluency Is a Habit, Not Perfection — confirm teaching language and approve uT3iUI22h00
-- Module 01 (Days 1–7): Thinking in English, Pronunciation & Daily Fluency Habits / Day 01: Why Fluency Is a Habit, Not Perfection — confirm teaching language and approve eEA0Y54-Ds8
-- Module 01 (Days 1–7): Thinking in English, Pronunciation & Daily Fluency Habits / Day 01: Why Fluency Is a Habit, Not Perfection — confirm teaching language and approve DcVofqbQUa4
-- Module 01 (Days 1–7): Thinking in English, Pronunciation & Daily Fluency Habits / Day 01: Why Fluency Is a Habit, Not Perfection — confirm teaching language and approve biwQIElzlPM
-- Module 01 (Days 1–7): Thinking in English, Pronunciation & Daily Fluency Habits / Day 01: Why Fluency Is a Habit, Not Perfection — confirm teaching language and approve lpfArieTg2I
-- Module 01 (Days 1–7): Thinking in English, Pronunciation & Daily Fluency Habits / Day 01: Why Fluency Is a Habit, Not Perfection — confirm teaching language and approve pKzc0ppU570
-- Module 01 (Days 1–7): Thinking in English, Pronunciation & Daily Fluency Habits / Day 02: Sound Map: Vowels & Consonant Clarity — review teaching language, topic coverage and playlist quality.
-- Module 01 (Days 1–7): Thinking in English, Pronunciation & Daily Fluency Habits / Day 02: Sound Map: Vowels & Consonant Clarity — confirm teaching language and approve 69DwHUg2f7s
-- Module 01 (Days 1–7): Thinking in English, Pronunciation & Daily Fluency Habits / Day 02: Sound Map: Vowels & Consonant Clarity — confirm teaching language and approve jtsvomse_4A
-- Module 01 (Days 1–7): Thinking in English, Pronunciation & Daily Fluency Habits / Day 02: Sound Map: Vowels & Consonant Clarity — confirm teaching language and approve 2-p40nbLHik
-- Module 01 (Days 1–7): Thinking in English, Pronunciation & Daily Fluency Habits / Day 02: Sound Map: Vowels & Consonant Clarity — confirm teaching language and approve tKsS7KZie8Y
-- Module 01 (Days 1–7): Thinking in English, Pronunciation & Daily Fluency Habits / Day 02: Sound Map: Vowels & Consonant Clarity — confirm teaching language and approve mOLFOprjXIM
-- Module 01 (Days 1–7): Thinking in English, Pronunciation & Daily Fluency Habits / Day 02: Sound Map: Vowels & Consonant Clarity — confirm teaching language and approve t2oF-NpACfk
-- Module 01 (Days 1–7): Thinking in English, Pronunciation & Daily Fluency Habits / Day 03: Word Stress, Sentence Stress & Rhythm — review teaching language, topic coverage and playlist quality.
-- Module 01 (Days 1–7): Thinking in English, Pronunciation & Daily Fluency Habits / Day 03: Word Stress, Sentence Stress & Rhythm — confirm teaching language and approve Vu6UVwkUgzc
-- Module 01 (Days 1–7): Thinking in English, Pronunciation & Daily Fluency Habits / Day 03: Word Stress, Sentence Stress & Rhythm — confirm teaching language and approve EDdmqlarRQA
-- Module 01 (Days 1–7): Thinking in English, Pronunciation & Daily Fluency Habits / Day 03: Word Stress, Sentence Stress & Rhythm — confirm teaching language and approve Haf1hUDql8s
-- Module 01 (Days 1–7): Thinking in English, Pronunciation & Daily Fluency Habits / Day 03: Word Stress, Sentence Stress & Rhythm — confirm teaching language and approve FStyKn4V8cE
-- Module 01 (Days 1–7): Thinking in English, Pronunciation & Daily Fluency Habits / Day 03: Word Stress, Sentence Stress & Rhythm — confirm teaching language and approve 59sWgIJV-FQ
-- Module 01 (Days 1–7): Thinking in English, Pronunciation & Daily Fluency Habits / Day 04: Thinking in English Without Translating — review teaching language, topic coverage and playlist quality.
-- Module 01 (Days 1–7): Thinking in English, Pronunciation & Daily Fluency Habits / Day 04: Thinking in English Without Translating — confirm teaching language and approve 9lyxxj-MFns
-- Module 01 (Days 1–7): Thinking in English, Pronunciation & Daily Fluency Habits / Day 04: Thinking in English Without Translating — confirm teaching language and approve l-UWhhE0Y2U
-- Module 01 (Days 1–7): Thinking in English, Pronunciation & Daily Fluency Habits / Day 04: Thinking in English Without Translating — confirm teaching language and approve 9UQ6OV-xqGk
-- Module 01 (Days 1–7): Thinking in English, Pronunciation & Daily Fluency Habits / Day 04: Thinking in English Without Translating — confirm teaching language and approve 2VEyd3pL88Q
-- Module 01 (Days 1–7): Thinking in English, Pronunciation & Daily Fluency Habits / Day 04: Thinking in English Without Translating — confirm teaching language and approve 5X-A7GzXCJ4
-- Module 01 (Days 1–7): Thinking in English, Pronunciation & Daily Fluency Habits / Day 04: Thinking in English Without Translating — confirm teaching language and approve ihIQ8_-49Fo
-- Module 01 (Days 1–7): Thinking in English, Pronunciation & Daily Fluency Habits / Day 05: Daily Fluency Habits & Shadowing Loop — review teaching language, topic coverage and playlist quality.
-- Module 01 (Days 1–7): Thinking in English, Pronunciation & Daily Fluency Habits / Day 05: Daily Fluency Habits & Shadowing Loop — confirm teaching language and approve GSRCsJhBN9Q
-- Module 01 (Days 1–7): Thinking in English, Pronunciation & Daily Fluency Habits / Day 05: Daily Fluency Habits & Shadowing Loop — confirm teaching language and approve JQY9GmA1PXM
-- Module 01 (Days 1–7): Thinking in English, Pronunciation & Daily Fluency Habits / Day 05: Daily Fluency Habits & Shadowing Loop — confirm teaching language and approve 8QrbRzLE830
-- Module 01 (Days 1–7): Thinking in English, Pronunciation & Daily Fluency Habits / Day 05: Daily Fluency Habits & Shadowing Loop — confirm teaching language and approve Lbkalml9Vgs
-- Module 01 (Days 1–7): Thinking in English, Pronunciation & Daily Fluency Habits / Day 05: Daily Fluency Habits & Shadowing Loop — confirm teaching language and approve DpDsIqw2pWM
-- Module 01 (Days 1–7): Thinking in English, Pronunciation & Daily Fluency Habits / Day 05: Daily Fluency Habits & Shadowing Loop — confirm teaching language and approve HKtxSMyDY-Y
-- Module 01 (Days 1–7): Thinking in English, Pronunciation & Daily Fluency Habits / Day 06: Chunking & Collocations for Natural Speech — review teaching language, topic coverage and playlist quality.
-- Module 01 (Days 1–7): Thinking in English, Pronunciation & Daily Fluency Habits / Day 06: Chunking & Collocations for Natural Speech — confirm teaching language and approve SaALUGpjPsY
-- Module 01 (Days 1–7): Thinking in English, Pronunciation & Daily Fluency Habits / Day 06: Chunking & Collocations for Natural Speech — confirm teaching language and approve EHHiVzmFa78
-- Module 01 (Days 1–7): Thinking in English, Pronunciation & Daily Fluency Habits / Day 06: Chunking & Collocations for Natural Speech — confirm teaching language and approve Mbo7nvVYdRY
-- Module 01 (Days 1–7): Thinking in English, Pronunciation & Daily Fluency Habits / Day 06: Chunking & Collocations for Natural Speech — confirm teaching language and approve W0mEQ0IyfL8
-- Module 01 (Days 1–7): Thinking in English, Pronunciation & Daily Fluency Habits / Day 06: Chunking & Collocations for Natural Speech — confirm teaching language and approve jK0IHubzHZo
-- Module 01 (Days 1–7): Thinking in English, Pronunciation & Daily Fluency Habits / Day 06: Chunking & Collocations for Natural Speech — confirm teaching language and approve k2J66Fu1O0g
-- Module 01 (Days 1–7): Thinking in English, Pronunciation & Daily Fluency Habits / Day 07: Pronunciation Polish, Fluency Baseline & Week Review — review teaching language, topic coverage and playlist quality.
-- Module 01 (Days 1–7): Thinking in English, Pronunciation & Daily Fluency Habits / Day 07: Pronunciation Polish, Fluency Baseline & Week Review — confirm teaching language and approve Nc2r_5XhkGk
-- Module 01 (Days 1–7): Thinking in English, Pronunciation & Daily Fluency Habits / Day 07: Pronunciation Polish, Fluency Baseline & Week Review — confirm teaching language and approve FzdiZnvRVbY
-- Module 01 (Days 1–7): Thinking in English, Pronunciation & Daily Fluency Habits / Day 07: Pronunciation Polish, Fluency Baseline & Week Review — confirm teaching language and approve y0M1ChWcN2E
-- Module 01 (Days 1–7): Thinking in English, Pronunciation & Daily Fluency Habits / Day 07: Pronunciation Polish, Fluency Baseline & Week Review — confirm teaching language and approve TldD2adxOnw
-- Module 01 (Days 1–7): Thinking in English, Pronunciation & Daily Fluency Habits / Day 07: Pronunciation Polish, Fluency Baseline & Week Review — confirm teaching language and approve OY0fFLfpVPM
-- Module 01 (Days 1–7): Thinking in English, Pronunciation & Daily Fluency Habits / Day 07: Pronunciation Polish, Fluency Baseline & Week Review — confirm teaching language and approve c70GoXJQyMI
-- Module 01 (Days 1–7): Thinking in English, Pronunciation & Daily Fluency Habits / Module 01 Quiz: Thinking in English, Pronunciation & Daily Fluency Habits (90% Gate) — review the draft questions and confirm their educational accuracy.
-- Module 02 (Days 8–15): Spontaneous Everyday Conversations & Social Ease / Day 08: Greetings, Small Talk & Warm Openers — review teaching language, topic coverage and playlist quality.
-- Module 02 (Days 8–15): Spontaneous Everyday Conversations & Social Ease / Day 08: Greetings, Small Talk & Warm Openers — confirm teaching language and approve h9HvFZUgxiM
-- Module 02 (Days 8–15): Spontaneous Everyday Conversations & Social Ease / Day 08: Greetings, Small Talk & Warm Openers — confirm teaching language and approve p0HgYS5xlao
-- Module 02 (Days 8–15): Spontaneous Everyday Conversations & Social Ease / Day 08: Greetings, Small Talk & Warm Openers — confirm teaching language and approve 54ebEjg4EM8
-- Module 02 (Days 8–15): Spontaneous Everyday Conversations & Social Ease / Day 08: Greetings, Small Talk & Warm Openers — confirm teaching language and approve PHEMRTCWUNY
-- Module 02 (Days 8–15): Spontaneous Everyday Conversations & Social Ease / Day 08: Greetings, Small Talk & Warm Openers — confirm teaching language and approve peNAVhITEZY
-- Module 02 (Days 8–15): Spontaneous Everyday Conversations & Social Ease / Day 08: Greetings, Small Talk & Warm Openers — confirm teaching language and approve BT49WOaP-yI
-- Module 02 (Days 8–15): Spontaneous Everyday Conversations & Social Ease / Day 09: Asking & Answering Everyday Questions — review teaching language, topic coverage and playlist quality.
-- Module 02 (Days 8–15): Spontaneous Everyday Conversations & Social Ease / Day 09: Asking & Answering Everyday Questions — confirm teaching language and approve pbMAmCi7Cfo
-- Module 02 (Days 8–15): Spontaneous Everyday Conversations & Social Ease / Day 09: Asking & Answering Everyday Questions — confirm teaching language and approve zesROb9zemA
-- Module 02 (Days 8–15): Spontaneous Everyday Conversations & Social Ease / Day 09: Asking & Answering Everyday Questions — confirm teaching language and approve 7qhm6tiIBw4
-- Module 02 (Days 8–15): Spontaneous Everyday Conversations & Social Ease / Day 09: Asking & Answering Everyday Questions — confirm teaching language and approve TLw5Q3rmnMo
-- Module 02 (Days 8–15): Spontaneous Everyday Conversations & Social Ease / Day 09: Asking & Answering Everyday Questions — confirm teaching language and approve iy3L1vzCCkc
-- Module 02 (Days 8–15): Spontaneous Everyday Conversations & Social Ease / Day 09: Asking & Answering Everyday Questions — confirm teaching language and approve aCutWBCCMaA
-- Module 02 (Days 8–15): Spontaneous Everyday Conversations & Social Ease / Day 10: Describing Your Day & Routines Naturally — review teaching language, topic coverage and playlist quality.
-- Module 02 (Days 8–15): Spontaneous Everyday Conversations & Social Ease / Day 10: Describing Your Day & Routines Naturally — confirm teaching language and approve uFpEp83Vh3k
-- Module 02 (Days 8–15): Spontaneous Everyday Conversations & Social Ease / Day 10: Describing Your Day & Routines Naturally — confirm teaching language and approve _PdhTVIinsQ
-- Module 02 (Days 8–15): Spontaneous Everyday Conversations & Social Ease / Day 10: Describing Your Day & Routines Naturally — confirm teaching language and approve kJPfFifsB0I
-- Module 02 (Days 8–15): Spontaneous Everyday Conversations & Social Ease / Day 10: Describing Your Day & Routines Naturally — confirm teaching language and approve -JqAs_vdQb8
-- Module 02 (Days 8–15): Spontaneous Everyday Conversations & Social Ease / Day 10: Describing Your Day & Routines Naturally — confirm teaching language and approve kj9TTlUN9d4
-- Module 02 (Days 8–15): Spontaneous Everyday Conversations & Social Ease / Day 10: Describing Your Day & Routines Naturally — confirm teaching language and approve 9cGMqo1R_b0
-- Module 02 (Days 8–15): Spontaneous Everyday Conversations & Social Ease / Day 11: Opinions, Preferences & Polite Disagreement — review teaching language, topic coverage and playlist quality.
-- Module 02 (Days 8–15): Spontaneous Everyday Conversations & Social Ease / Day 11: Opinions, Preferences & Polite Disagreement — confirm teaching language and approve qvqsl7ssU1U
-- Module 02 (Days 8–15): Spontaneous Everyday Conversations & Social Ease / Day 11: Opinions, Preferences & Polite Disagreement — confirm teaching language and approve Da6MVHpabQY
-- Module 02 (Days 8–15): Spontaneous Everyday Conversations & Social Ease / Day 11: Opinions, Preferences & Polite Disagreement — confirm teaching language and approve 8jQbp0y14-w
-- Module 02 (Days 8–15): Spontaneous Everyday Conversations & Social Ease / Day 11: Opinions, Preferences & Polite Disagreement — confirm teaching language and approve HakpWDCIXTw
-- Module 02 (Days 8–15): Spontaneous Everyday Conversations & Social Ease / Day 11: Opinions, Preferences & Polite Disagreement — confirm teaching language and approve _YcieLPD5hQ
-- Module 02 (Days 8–15): Spontaneous Everyday Conversations & Social Ease / Day 11: Opinions, Preferences & Polite Disagreement — confirm teaching language and approve I1GWT0Oosp8
-- Module 02 (Days 8–15): Spontaneous Everyday Conversations & Social Ease / Day 12: Making Plans, Invitations & Responding — review teaching language, topic coverage and playlist quality.
-- Module 02 (Days 8–15): Spontaneous Everyday Conversations & Social Ease / Day 12: Making Plans, Invitations & Responding — confirm teaching language and approve JQmQ2iM1StY
-- Module 02 (Days 8–15): Spontaneous Everyday Conversations & Social Ease / Day 12: Making Plans, Invitations & Responding — confirm teaching language and approve JT0FKgE-qPI
-- Module 02 (Days 8–15): Spontaneous Everyday Conversations & Social Ease / Day 12: Making Plans, Invitations & Responding — confirm teaching language and approve uW4UQ4vXCDs
-- Module 02 (Days 8–15): Spontaneous Everyday Conversations & Social Ease / Day 12: Making Plans, Invitations & Responding — confirm teaching language and approve NENNLF3-1GM
-- Module 02 (Days 8–15): Spontaneous Everyday Conversations & Social Ease / Day 12: Making Plans, Invitations & Responding — confirm teaching language and approve Qw7S_3lwjEQ
-- Module 02 (Days 8–15): Spontaneous Everyday Conversations & Social Ease / Day 13: Social Confidence, Turn-Taking & Repair — review teaching language, topic coverage and playlist quality.
-- Module 02 (Days 8–15): Spontaneous Everyday Conversations & Social Ease / Day 13: Social Confidence, Turn-Taking & Repair — confirm teaching language and approve H0-WsCoh7oc
-- Module 02 (Days 8–15): Spontaneous Everyday Conversations & Social Ease / Day 13: Social Confidence, Turn-Taking & Repair — confirm teaching language and approve Z_N58FAnhqI
-- Module 02 (Days 8–15): Spontaneous Everyday Conversations & Social Ease / Day 13: Social Confidence, Turn-Taking & Repair — confirm teaching language and approve _HIGukY0mKg
-- Module 02 (Days 8–15): Spontaneous Everyday Conversations & Social Ease / Day 13: Social Confidence, Turn-Taking & Repair — confirm teaching language and approve qBqm2qzFhyA
-- Module 02 (Days 8–15): Spontaneous Everyday Conversations & Social Ease / Day 13: Social Confidence, Turn-Taking & Repair — confirm teaching language and approve 2PyPzbBSP4U
-- Module 02 (Days 8–15): Spontaneous Everyday Conversations & Social Ease / Day 13: Social Confidence, Turn-Taking & Repair — confirm teaching language and approve WQRI5W5CboI
-- Module 02 (Days 8–15): Spontaneous Everyday Conversations & Social Ease / Day 14: Story Snippets: Sharing Experiences in Conversation — review teaching language, topic coverage and playlist quality.
-- Module 02 (Days 8–15): Spontaneous Everyday Conversations & Social Ease / Day 14: Story Snippets: Sharing Experiences in Conversation — confirm teaching language and approve gBXS0idf5DE
-- Module 02 (Days 8–15): Spontaneous Everyday Conversations & Social Ease / Day 14: Story Snippets: Sharing Experiences in Conversation — confirm teaching language and approve ZkqV4i-IbIY
-- Module 02 (Days 8–15): Spontaneous Everyday Conversations & Social Ease / Day 14: Story Snippets: Sharing Experiences in Conversation — confirm teaching language and approve AFmKq8PlP74
-- Module 02 (Days 8–15): Spontaneous Everyday Conversations & Social Ease / Day 14: Story Snippets: Sharing Experiences in Conversation — confirm teaching language and approve NeTJRCycYXQ
-- Module 02 (Days 8–15): Spontaneous Everyday Conversations & Social Ease / Day 14: Story Snippets: Sharing Experiences in Conversation — confirm teaching language and approve 4OlTWMfIQ8U
-- Module 02 (Days 8–15): Spontaneous Everyday Conversations & Social Ease / Day 14: Story Snippets: Sharing Experiences in Conversation — confirm teaching language and approve 9V-deXhzLUA
-- Module 02 (Days 8–15): Spontaneous Everyday Conversations & Social Ease / Day 15: Everyday Conversation Simulation & Milestone 01 Recording — review teaching language, topic coverage and playlist quality.
-- Module 02 (Days 8–15): Spontaneous Everyday Conversations & Social Ease / Day 15: Everyday Conversation Simulation & Milestone 01 Recording — confirm teaching language and approve LyeB2WJRZm4
-- Module 02 (Days 8–15): Spontaneous Everyday Conversations & Social Ease / Day 15: Everyday Conversation Simulation & Milestone 01 Recording — confirm teaching language and approve RbbH_MyiTWY
-- Module 02 (Days 8–15): Spontaneous Everyday Conversations & Social Ease / Day 15: Everyday Conversation Simulation & Milestone 01 Recording — confirm teaching language and approve AUZNmbKoKoE
-- Module 02 (Days 8–15): Spontaneous Everyday Conversations & Social Ease / Day 15: Everyday Conversation Simulation & Milestone 01 Recording — confirm teaching language and approve r09p4GgZs38
-- Module 02 (Days 8–15): Spontaneous Everyday Conversations & Social Ease / Day 15: Everyday Conversation Simulation & Milestone 01 Recording — confirm teaching language and approve Z9L0NkaTnik
-- Module 02 (Days 8–15): Spontaneous Everyday Conversations & Social Ease / Day 15: Everyday Conversation Simulation & Milestone 01 Recording — confirm teaching language and approve CrmdLuKOcb0
-- Module 02 (Days 8–15): Spontaneous Everyday Conversations & Social Ease / Module 02 Quiz: Spontaneous Everyday Conversations & Social Ease (90% Gate) — review the draft questions and confirm their educational accuracy.
-- Module 03 (Days 16–22): Engaging Storytelling & Narrative Fluency / Day 16: Story Structure: Hook, Context, Build-Up & Punchline — review teaching language, topic coverage and playlist quality.
-- Module 03 (Days 16–22): Engaging Storytelling & Narrative Fluency / Day 16: Story Structure: Hook, Context, Build-Up & Punchline — confirm teaching language and approve onXi_mjMRPY
-- Module 03 (Days 16–22): Engaging Storytelling & Narrative Fluency / Day 16: Story Structure: Hook, Context, Build-Up & Punchline — confirm teaching language and approve wupegQjQXZo
-- Module 03 (Days 16–22): Engaging Storytelling & Narrative Fluency / Day 16: Story Structure: Hook, Context, Build-Up & Punchline — confirm teaching language and approve 3Kcy0MK2nYY
-- Module 03 (Days 16–22): Engaging Storytelling & Narrative Fluency / Day 16: Story Structure: Hook, Context, Build-Up & Punchline — confirm teaching language and approve npsJwLk5vjU
-- Module 03 (Days 16–22): Engaging Storytelling & Narrative Fluency / Day 17: Past Tenses for Vivid Storytelling — review teaching language, topic coverage and playlist quality.
-- Module 03 (Days 16–22): Engaging Storytelling & Narrative Fluency / Day 17: Past Tenses for Vivid Storytelling — confirm teaching language and approve RP1PTU44Xxk
-- Module 03 (Days 16–22): Engaging Storytelling & Narrative Fluency / Day 17: Past Tenses for Vivid Storytelling — confirm teaching language and approve Jjj5-KnpdIQ
-- Module 03 (Days 16–22): Engaging Storytelling & Narrative Fluency / Day 17: Past Tenses for Vivid Storytelling — confirm teaching language and approve xZ0cdZG1PfI
-- Module 03 (Days 16–22): Engaging Storytelling & Narrative Fluency / Day 17: Past Tenses for Vivid Storytelling — confirm teaching language and approve lHwAg_CEXVs
-- Module 03 (Days 16–22): Engaging Storytelling & Narrative Fluency / Day 17: Past Tenses for Vivid Storytelling — confirm teaching language and approve uV_4AfGuCVU
-- Module 03 (Days 16–22): Engaging Storytelling & Narrative Fluency / Day 17: Past Tenses for Vivid Storytelling — confirm teaching language and approve kXsd25D25HI
-- Module 03 (Days 16–22): Engaging Storytelling & Narrative Fluency / Day 18: Adding Detail, Emotion & Sensory Language — review teaching language, topic coverage and playlist quality.
-- Module 03 (Days 16–22): Engaging Storytelling & Narrative Fluency / Day 18: Adding Detail, Emotion & Sensory Language — confirm teaching language and approve DjKCXBHvMQw
-- Module 03 (Days 16–22): Engaging Storytelling & Narrative Fluency / Day 18: Adding Detail, Emotion & Sensory Language — confirm teaching language and approve rxVAFAvKUlc
-- Module 03 (Days 16–22): Engaging Storytelling & Narrative Fluency / Day 18: Adding Detail, Emotion & Sensory Language — confirm teaching language and approve nec6ozGJli0
-- Module 03 (Days 16–22): Engaging Storytelling & Narrative Fluency / Day 18: Adding Detail, Emotion & Sensory Language — confirm teaching language and approve pHdzv1NfZRM
-- Module 03 (Days 16–22): Engaging Storytelling & Narrative Fluency / Day 18: Adding Detail, Emotion & Sensory Language — confirm teaching language and approve P-PSlizktNU
-- Module 03 (Days 16–22): Engaging Storytelling & Narrative Fluency / Day 18: Adding Detail, Emotion & Sensory Language — confirm teaching language and approve g-SoYFXk0A8
-- Module 03 (Days 16–22): Engaging Storytelling & Narrative Fluency / Day 19: Pacing, Pauses & Dramatic Delivery — review teaching language, topic coverage and playlist quality.
-- Module 03 (Days 16–22): Engaging Storytelling & Narrative Fluency / Day 19: Pacing, Pauses & Dramatic Delivery — confirm teaching language and approve IKUWcrVGrZE
-- Module 03 (Days 16–22): Engaging Storytelling & Narrative Fluency / Day 19: Pacing, Pauses & Dramatic Delivery — confirm teaching language and approve aIL2u5EWa7M
-- Module 03 (Days 16–22): Engaging Storytelling & Narrative Fluency / Day 19: Pacing, Pauses & Dramatic Delivery — confirm teaching language and approve 5zHOurCfqXY
-- Module 03 (Days 16–22): Engaging Storytelling & Narrative Fluency / Day 19: Pacing, Pauses & Dramatic Delivery — confirm teaching language and approve s1VdK99kU38
-- Module 03 (Days 16–22): Engaging Storytelling & Narrative Fluency / Day 19: Pacing, Pauses & Dramatic Delivery — confirm teaching language and approve GkiYLBDIcIg
-- Module 03 (Days 16–22): Engaging Storytelling & Narrative Fluency / Day 19: Pacing, Pauses & Dramatic Delivery — confirm teaching language and approve LP3T7BOpW7M
-- Module 03 (Days 16–22): Engaging Storytelling & Narrative Fluency / Day 20: Funny, Inspiring & Personal Stories — review teaching language, topic coverage and playlist quality.
-- Module 03 (Days 16–22): Engaging Storytelling & Narrative Fluency / Day 20: Funny, Inspiring & Personal Stories — confirm teaching language and approve kCeYggdUM4M
-- Module 03 (Days 16–22): Engaging Storytelling & Narrative Fluency / Day 20: Funny, Inspiring & Personal Stories — confirm teaching language and approve kUU9b9Mhk2U
-- Module 03 (Days 16–22): Engaging Storytelling & Narrative Fluency / Day 20: Funny, Inspiring & Personal Stories — confirm teaching language and approve p9KWSh06Wuo
-- Module 03 (Days 16–22): Engaging Storytelling & Narrative Fluency / Day 20: Funny, Inspiring & Personal Stories — confirm teaching language and approve 82TU1epxJLU
-- Module 03 (Days 16–22): Engaging Storytelling & Narrative Fluency / Day 20: Funny, Inspiring & Personal Stories — confirm teaching language and approve 4e9pSFN795U
-- Module 03 (Days 16–22): Engaging Storytelling & Narrative Fluency / Day 20: Funny, Inspiring & Personal Stories — confirm teaching language and approve WQCS2LDx0ow
-- Module 03 (Days 16–22): Engaging Storytelling & Narrative Fluency / Day 21: Active Listening & Follow-Up Story Questions — review teaching language, topic coverage and playlist quality.
-- Module 03 (Days 16–22): Engaging Storytelling & Narrative Fluency / Day 21: Active Listening & Follow-Up Story Questions — confirm teaching language and approve y3Zd3CRQWUk
-- Module 03 (Days 16–22): Engaging Storytelling & Narrative Fluency / Day 21: Active Listening & Follow-Up Story Questions — confirm teaching language and approve fFgLVaYpDzM
-- Module 03 (Days 16–22): Engaging Storytelling & Narrative Fluency / Day 21: Active Listening & Follow-Up Story Questions — confirm teaching language and approve j3dGWMGa3uU
-- Module 03 (Days 16–22): Engaging Storytelling & Narrative Fluency / Day 21: Active Listening & Follow-Up Story Questions — confirm teaching language and approve 9rY3Nkyf4L0
-- Module 03 (Days 16–22): Engaging Storytelling & Narrative Fluency / Day 21: Active Listening & Follow-Up Story Questions — confirm teaching language and approve YJJ75-Mfk_M
-- Module 03 (Days 16–22): Engaging Storytelling & Narrative Fluency / Day 21: Active Listening & Follow-Up Story Questions — confirm teaching language and approve oJAi0w8eHpQ
-- Module 03 (Days 16–22): Engaging Storytelling & Narrative Fluency / Day 22: Storytelling Showcase & Peer Feedback — review teaching language, topic coverage and playlist quality.
-- Module 03 (Days 16–22): Engaging Storytelling & Narrative Fluency / Day 22: Storytelling Showcase & Peer Feedback — confirm teaching language and approve CLdbTlgRB1M
-- Module 03 (Days 16–22): Engaging Storytelling & Narrative Fluency / Day 22: Storytelling Showcase & Peer Feedback — confirm teaching language and approve nSoQradJmwQ
-- Module 03 (Days 16–22): Engaging Storytelling & Narrative Fluency / Day 22: Storytelling Showcase & Peer Feedback — confirm teaching language and approve 4VEb4VE04-w
-- Module 03 (Days 16–22): Engaging Storytelling & Narrative Fluency / Day 22: Storytelling Showcase & Peer Feedback — confirm teaching language and approve 5cLK7SxO5Zg
-- Module 03 (Days 16–22): Engaging Storytelling & Narrative Fluency / Day 22: Storytelling Showcase & Peer Feedback — confirm teaching language and approve Ls8ZiSAQY5I
-- Module 03 (Days 16–22): Engaging Storytelling & Narrative Fluency / Day 22: Storytelling Showcase & Peer Feedback — confirm teaching language and approve Ei93bynGIBw
-- Module 03 (Days 16–22): Engaging Storytelling & Narrative Fluency / Module 03 Quiz: Engaging Storytelling & Narrative Fluency (90% Gate) — review the draft questions and confirm their educational accuracy.
-- Module 04 (Days 23–30): Opinions, Debates, Persuasion & Global Accents / Day 23: Signposting Opinions Clearly — review teaching language, topic coverage and playlist quality.
-- Module 04 (Days 23–30): Opinions, Debates, Persuasion & Global Accents / Day 23: Signposting Opinions Clearly — confirm teaching language and approve BcWHKyNhhK4
-- Module 04 (Days 23–30): Opinions, Debates, Persuasion & Global Accents / Day 23: Signposting Opinions Clearly — confirm teaching language and approve Rg0DxPO1D4M
-- Module 04 (Days 23–30): Opinions, Debates, Persuasion & Global Accents / Day 23: Signposting Opinions Clearly — confirm teaching language and approve DrLfR2lzEkg
-- Module 04 (Days 23–30): Opinions, Debates, Persuasion & Global Accents / Day 23: Signposting Opinions Clearly — confirm teaching language and approve H6zzIBa36Mo
-- Module 04 (Days 23–30): Opinions, Debates, Persuasion & Global Accents / Day 23: Signposting Opinions Clearly — confirm teaching language and approve 4KHt3NFJp8o
-- Module 04 (Days 23–30): Opinions, Debates, Persuasion & Global Accents / Day 23: Signposting Opinions Clearly — confirm teaching language and approve OH3rUj3vfNc
-- Module 04 (Days 23–30): Opinions, Debates, Persuasion & Global Accents / Day 24: Compare, Contrast & Evaluate Ideas — review teaching language, topic coverage and playlist quality.
-- Module 04 (Days 23–30): Opinions, Debates, Persuasion & Global Accents / Day 24: Compare, Contrast & Evaluate Ideas — confirm teaching language and approve b7VoWnANjvk
-- Module 04 (Days 23–30): Opinions, Debates, Persuasion & Global Accents / Day 24: Compare, Contrast & Evaluate Ideas — confirm teaching language and approve uCbva2g_8dw
-- Module 04 (Days 23–30): Opinions, Debates, Persuasion & Global Accents / Day 24: Compare, Contrast & Evaluate Ideas — confirm teaching language and approve D9aJ8ZulIn0
-- Module 04 (Days 23–30): Opinions, Debates, Persuasion & Global Accents / Day 24: Compare, Contrast & Evaluate Ideas — confirm teaching language and approve qZfHEviEHNI
-- Module 04 (Days 23–30): Opinions, Debates, Persuasion & Global Accents / Day 24: Compare, Contrast & Evaluate Ideas — confirm teaching language and approve ZV04bRcz9_g
-- Module 04 (Days 23–30): Opinions, Debates, Persuasion & Global Accents / Day 24: Compare, Contrast & Evaluate Ideas — confirm teaching language and approve Qdseb-luGzo
-- Module 04 (Days 23–30): Opinions, Debates, Persuasion & Global Accents / Day 25: Persuasion, Evidence & Counterarguments — review teaching language, topic coverage and playlist quality.
-- Module 04 (Days 23–30): Opinions, Debates, Persuasion & Global Accents / Day 25: Persuasion, Evidence & Counterarguments — confirm teaching language and approve 1BMnv2ojkLo
-- Module 04 (Days 23–30): Opinions, Debates, Persuasion & Global Accents / Day 25: Persuasion, Evidence & Counterarguments — confirm teaching language and approve VsUNuJR5v-k
-- Module 04 (Days 23–30): Opinions, Debates, Persuasion & Global Accents / Day 25: Persuasion, Evidence & Counterarguments — confirm teaching language and approve BNh7O7vbbGw
-- Module 04 (Days 23–30): Opinions, Debates, Persuasion & Global Accents / Day 25: Persuasion, Evidence & Counterarguments — confirm teaching language and approve ylH5emU7JRA
-- Module 04 (Days 23–30): Opinions, Debates, Persuasion & Global Accents / Day 25: Persuasion, Evidence & Counterarguments — confirm teaching language and approve XIh2obdPpOU
-- Module 04 (Days 23–30): Opinions, Debates, Persuasion & Global Accents / Day 25: Persuasion, Evidence & Counterarguments — confirm teaching language and approve NPl5Q8Ddg-s
-- Module 04 (Days 23–30): Opinions, Debates, Persuasion & Global Accents / Day 26: Debate Practice & Handling Pushback — review teaching language, topic coverage and playlist quality.
-- Module 04 (Days 23–30): Opinions, Debates, Persuasion & Global Accents / Day 26: Debate Practice & Handling Pushback — confirm teaching language and approve amJ7ApXR0tw
-- Module 04 (Days 23–30): Opinions, Debates, Persuasion & Global Accents / Day 26: Debate Practice & Handling Pushback — confirm teaching language and approve yBV3La0cNiM
-- Module 04 (Days 23–30): Opinions, Debates, Persuasion & Global Accents / Day 26: Debate Practice & Handling Pushback — confirm teaching language and approve tcrCVN6VLsA
-- Module 04 (Days 23–30): Opinions, Debates, Persuasion & Global Accents / Day 26: Debate Practice & Handling Pushback — confirm teaching language and approve lTkdDDNGvUg
-- Module 04 (Days 23–30): Opinions, Debates, Persuasion & Global Accents / Day 26: Debate Practice & Handling Pushback — confirm teaching language and approve X2_0tModWp4
-- Module 04 (Days 23–30): Opinions, Debates, Persuasion & Global Accents / Day 26: Debate Practice & Handling Pushback — confirm teaching language and approve tyZNJV7eZoU
-- Module 04 (Days 23–30): Opinions, Debates, Persuasion & Global Accents / Day 27: Global Accents: American, British & Indian English — review teaching language, topic coverage and playlist quality.
-- Module 04 (Days 23–30): Opinions, Debates, Persuasion & Global Accents / Day 27: Global Accents: American, British & Indian English — confirm teaching language and approve Aafhulxpbyo
-- Module 04 (Days 23–30): Opinions, Debates, Persuasion & Global Accents / Day 27: Global Accents: American, British & Indian English — confirm teaching language and approve F88Ix-sY4zE
-- Module 04 (Days 23–30): Opinions, Debates, Persuasion & Global Accents / Day 27: Global Accents: American, British & Indian English — confirm teaching language and approve ywh_EVepX5Y
-- Module 04 (Days 23–30): Opinions, Debates, Persuasion & Global Accents / Day 27: Global Accents: American, British & Indian English — confirm teaching language and approve x-VWlyj1n78
-- Module 04 (Days 23–30): Opinions, Debates, Persuasion & Global Accents / Day 27: Global Accents: American, British & Indian English — confirm teaching language and approve 60C5R37oSKM
-- Module 04 (Days 23–30): Opinions, Debates, Persuasion & Global Accents / Day 27: Global Accents: American, British & Indian English — confirm teaching language and approve z-rz8H8_XWo
-- Module 04 (Days 23–30): Opinions, Debates, Persuasion & Global Accents / Day 28: Understanding Fast Speech & Connected Speech — review teaching language, topic coverage and playlist quality.
-- Module 04 (Days 23–30): Opinions, Debates, Persuasion & Global Accents / Day 28: Understanding Fast Speech & Connected Speech — confirm teaching language and approve TpplCqoJuEo
-- Module 04 (Days 23–30): Opinions, Debates, Persuasion & Global Accents / Day 28: Understanding Fast Speech & Connected Speech — confirm teaching language and approve 31-xVBwGNDY
-- Module 04 (Days 23–30): Opinions, Debates, Persuasion & Global Accents / Day 28: Understanding Fast Speech & Connected Speech — confirm teaching language and approve p1reZ75Dn8c
-- Module 04 (Days 23–30): Opinions, Debates, Persuasion & Global Accents / Day 28: Understanding Fast Speech & Connected Speech — confirm teaching language and approve aEB5CEsfLJI
-- Module 04 (Days 23–30): Opinions, Debates, Persuasion & Global Accents / Day 28: Understanding Fast Speech & Connected Speech — confirm teaching language and approve ghO4BqzKQTE
-- Module 04 (Days 23–30): Opinions, Debates, Persuasion & Global Accents / Day 28: Understanding Fast Speech & Connected Speech — confirm teaching language and approve JtSagQoXdZI
-- Module 04 (Days 23–30): Opinions, Debates, Persuasion & Global Accents / Day 29: Listening for Gist, Detail & Inference — review teaching language, topic coverage and playlist quality.
-- Module 04 (Days 23–30): Opinions, Debates, Persuasion & Global Accents / Day 29: Listening for Gist, Detail & Inference — confirm teaching language and approve r-0ocCg4kR4
-- Module 04 (Days 23–30): Opinions, Debates, Persuasion & Global Accents / Day 29: Listening for Gist, Detail & Inference — confirm teaching language and approve Bhx4mi649YQ
-- Module 04 (Days 23–30): Opinions, Debates, Persuasion & Global Accents / Day 29: Listening for Gist, Detail & Inference — confirm teaching language and approve bSx6Zg9Ibgw
-- Module 04 (Days 23–30): Opinions, Debates, Persuasion & Global Accents / Day 29: Listening for Gist, Detail & Inference — confirm teaching language and approve CJk_v6dhjX0
-- Module 04 (Days 23–30): Opinions, Debates, Persuasion & Global Accents / Day 29: Listening for Gist, Detail & Inference — confirm teaching language and approve 3ozZnT72XbM
-- Module 04 (Days 23–30): Opinions, Debates, Persuasion & Global Accents / Day 29: Listening for Gist, Detail & Inference — confirm teaching language and approve GCaOatGXsc4
-- Module 04 (Days 23–30): Opinions, Debates, Persuasion & Global Accents / Day 30: Opinion Debate Showcase & Milestone 02 Recording — review teaching language, topic coverage and playlist quality.
-- Module 04 (Days 23–30): Opinions, Debates, Persuasion & Global Accents / Day 30: Opinion Debate Showcase & Milestone 02 Recording — confirm teaching language and approve RBhjYrudzf4
-- Module 04 (Days 23–30): Opinions, Debates, Persuasion & Global Accents / Day 30: Opinion Debate Showcase & Milestone 02 Recording — confirm teaching language and approve fa2W8VFdLU4
-- Module 04 (Days 23–30): Opinions, Debates, Persuasion & Global Accents / Day 30: Opinion Debate Showcase & Milestone 02 Recording — confirm teaching language and approve pSlmTDrfXBw
-- Module 04 (Days 23–30): Opinions, Debates, Persuasion & Global Accents / Day 30: Opinion Debate Showcase & Milestone 02 Recording — confirm teaching language and approve 56yoRLjT-xo
-- Module 04 (Days 23–30): Opinions, Debates, Persuasion & Global Accents / Day 30: Opinion Debate Showcase & Milestone 02 Recording — confirm teaching language and approve dbrvL9Y8H6A
-- Module 04 (Days 23–30): Opinions, Debates, Persuasion & Global Accents / Day 30: Opinion Debate Showcase & Milestone 02 Recording — confirm teaching language and approve QEEpn0YZ78s
-- Module 04 (Days 23–30): Opinions, Debates, Persuasion & Global Accents / Module 04 Quiz: Opinions, Debates, Persuasion & Global Accents (90% Gate) — review the draft questions and confirm their educational accuracy.
-- Module 05 (Days 31–37): Phone Calls, Video Meetings & High-Stakes Clarity / Day 31: Phone Calls: Openers, Spelling & Numbers — review teaching language, topic coverage and playlist quality.
-- Module 05 (Days 31–37): Phone Calls, Video Meetings & High-Stakes Clarity / Day 31: Phone Calls: Openers, Spelling & Numbers — confirm teaching language and approve P4Ph0Ct5HXc
-- Module 05 (Days 31–37): Phone Calls, Video Meetings & High-Stakes Clarity / Day 31: Phone Calls: Openers, Spelling & Numbers — confirm teaching language and approve N6vk16qzWZM
-- Module 05 (Days 31–37): Phone Calls, Video Meetings & High-Stakes Clarity / Day 31: Phone Calls: Openers, Spelling & Numbers — confirm teaching language and approve 7VM_Dd8-s_k
-- Module 05 (Days 31–37): Phone Calls, Video Meetings & High-Stakes Clarity / Day 31: Phone Calls: Openers, Spelling & Numbers — confirm teaching language and approve vPgNhHkH_f4
-- Module 05 (Days 31–37): Phone Calls, Video Meetings & High-Stakes Clarity / Day 31: Phone Calls: Openers, Spelling & Numbers — confirm teaching language and approve uchyV9lR6vk
-- Module 05 (Days 31–37): Phone Calls, Video Meetings & High-Stakes Clarity / Day 31: Phone Calls: Openers, Spelling & Numbers — confirm teaching language and approve 2L7g-qlhVco
-- Module 05 (Days 31–37): Phone Calls, Video Meetings & High-Stakes Clarity / Day 32: Clarity on Bad Connections & Rephrasing — review teaching language, topic coverage and playlist quality.
-- Module 05 (Days 31–37): Phone Calls, Video Meetings & High-Stakes Clarity / Day 32: Clarity on Bad Connections & Rephrasing — confirm teaching language and approve GgWoaIm2L_c
-- Module 05 (Days 31–37): Phone Calls, Video Meetings & High-Stakes Clarity / Day 32: Clarity on Bad Connections & Rephrasing — confirm teaching language and approve ENCnqouZgyQ
-- Module 05 (Days 31–37): Phone Calls, Video Meetings & High-Stakes Clarity / Day 32: Clarity on Bad Connections & Rephrasing — confirm teaching language and approve O3FxqzyTdhk
-- Module 05 (Days 31–37): Phone Calls, Video Meetings & High-Stakes Clarity / Day 32: Clarity on Bad Connections & Rephrasing — confirm teaching language and approve ubq2D8ESXyw
-- Module 05 (Days 31–37): Phone Calls, Video Meetings & High-Stakes Clarity / Day 32: Clarity on Bad Connections & Rephrasing — confirm teaching language and approve 8Sgu2v8xwDI
-- Module 05 (Days 31–37): Phone Calls, Video Meetings & High-Stakes Clarity / Day 33: Video Meetings: Agenda, Updates & Interruptions — review teaching language, topic coverage and playlist quality.
-- Module 05 (Days 31–37): Phone Calls, Video Meetings & High-Stakes Clarity / Day 33: Video Meetings: Agenda, Updates & Interruptions — confirm teaching language and approve O3kg_dWkmCA
-- Module 05 (Days 31–37): Phone Calls, Video Meetings & High-Stakes Clarity / Day 33: Video Meetings: Agenda, Updates & Interruptions — confirm teaching language and approve eh4M5Rviw04
-- Module 05 (Days 31–37): Phone Calls, Video Meetings & High-Stakes Clarity / Day 33: Video Meetings: Agenda, Updates & Interruptions — confirm teaching language and approve ni4PYWeBdBo
-- Module 05 (Days 31–37): Phone Calls, Video Meetings & High-Stakes Clarity / Day 33: Video Meetings: Agenda, Updates & Interruptions — confirm teaching language and approve LhtOaeMztBc
-- Module 05 (Days 31–37): Phone Calls, Video Meetings & High-Stakes Clarity / Day 33: Video Meetings: Agenda, Updates & Interruptions — confirm teaching language and approve kDXfNjwABXw
-- Module 05 (Days 31–37): Phone Calls, Video Meetings & High-Stakes Clarity / Day 33: Video Meetings: Agenda, Updates & Interruptions — confirm teaching language and approve vA-E7ryacmI
-- Module 05 (Days 31–37): Phone Calls, Video Meetings & High-Stakes Clarity / Day 34: Presenting Numbers, Data & Updates Concisely — review teaching language, topic coverage and playlist quality.
-- Module 05 (Days 31–37): Phone Calls, Video Meetings & High-Stakes Clarity / Day 34: Presenting Numbers, Data & Updates Concisely — confirm teaching language and approve e4kYvMEQU3w
-- Module 05 (Days 31–37): Phone Calls, Video Meetings & High-Stakes Clarity / Day 34: Presenting Numbers, Data & Updates Concisely — confirm teaching language and approve gYc6XaVQu1M
-- Module 05 (Days 31–37): Phone Calls, Video Meetings & High-Stakes Clarity / Day 34: Presenting Numbers, Data & Updates Concisely — confirm teaching language and approve BMU4NnG_zNk
-- Module 05 (Days 31–37): Phone Calls, Video Meetings & High-Stakes Clarity / Day 34: Presenting Numbers, Data & Updates Concisely — confirm teaching language and approve MYo2PNoDKYQ
-- Module 05 (Days 31–37): Phone Calls, Video Meetings & High-Stakes Clarity / Day 34: Presenting Numbers, Data & Updates Concisely — confirm teaching language and approve OFQq3S64MLQ
-- Module 05 (Days 31–37): Phone Calls, Video Meetings & High-Stakes Clarity / Day 34: Presenting Numbers, Data & Updates Concisely — confirm teaching language and approve JMTBQ7yxbpI
-- Module 05 (Days 31–37): Phone Calls, Video Meetings & High-Stakes Clarity / Day 35: High-Stakes Clarity: Requests, Deadlines & Follow-Ups — review teaching language, topic coverage and playlist quality.
-- Module 05 (Days 31–37): Phone Calls, Video Meetings & High-Stakes Clarity / Day 35: High-Stakes Clarity: Requests, Deadlines & Follow-Ups — confirm teaching language and approve wpnKfrKqGZU
-- Module 05 (Days 31–37): Phone Calls, Video Meetings & High-Stakes Clarity / Day 35: High-Stakes Clarity: Requests, Deadlines & Follow-Ups — confirm teaching language and approve mgVM3JV80gs
-- Module 05 (Days 31–37): Phone Calls, Video Meetings & High-Stakes Clarity / Day 35: High-Stakes Clarity: Requests, Deadlines & Follow-Ups — confirm teaching language and approve qrps2GSCb90
-- Module 05 (Days 31–37): Phone Calls, Video Meetings & High-Stakes Clarity / Day 35: High-Stakes Clarity: Requests, Deadlines & Follow-Ups — confirm teaching language and approve yAMQtvnqP4g
-- Module 05 (Days 31–37): Phone Calls, Video Meetings & High-Stakes Clarity / Day 35: High-Stakes Clarity: Requests, Deadlines & Follow-Ups — confirm teaching language and approve VSP0cqauWo4
-- Module 05 (Days 31–37): Phone Calls, Video Meetings & High-Stakes Clarity / Day 36: Handling Problems, Complaints & Solutions — review teaching language, topic coverage and playlist quality.
-- Module 05 (Days 31–37): Phone Calls, Video Meetings & High-Stakes Clarity / Day 36: Handling Problems, Complaints & Solutions — confirm teaching language and approve S0QjW5aeR74
-- Module 05 (Days 31–37): Phone Calls, Video Meetings & High-Stakes Clarity / Day 36: Handling Problems, Complaints & Solutions — confirm teaching language and approve ilsU45d27uQ
-- Module 05 (Days 31–37): Phone Calls, Video Meetings & High-Stakes Clarity / Day 36: Handling Problems, Complaints & Solutions — confirm teaching language and approve eFBobnguI68
-- Module 05 (Days 31–37): Phone Calls, Video Meetings & High-Stakes Clarity / Day 36: Handling Problems, Complaints & Solutions — confirm teaching language and approve yVXUuagWO2M
-- Module 05 (Days 31–37): Phone Calls, Video Meetings & High-Stakes Clarity / Day 36: Handling Problems, Complaints & Solutions — confirm teaching language and approve MUceNIWmxCk
-- Module 05 (Days 31–37): Phone Calls, Video Meetings & High-Stakes Clarity / Day 37: Mock Phone Call & Meeting Simulation — review teaching language, topic coverage and playlist quality.
-- Module 05 (Days 31–37): Phone Calls, Video Meetings & High-Stakes Clarity / Day 37: Mock Phone Call & Meeting Simulation — confirm teaching language and approve CKBIobXLrrc
-- Module 05 (Days 31–37): Phone Calls, Video Meetings & High-Stakes Clarity / Day 37: Mock Phone Call & Meeting Simulation — confirm teaching language and approve NEKZFA7L7Lg
-- Module 05 (Days 31–37): Phone Calls, Video Meetings & High-Stakes Clarity / Day 37: Mock Phone Call & Meeting Simulation — confirm teaching language and approve APyOhVKLTwQ
-- Module 05 (Days 31–37): Phone Calls, Video Meetings & High-Stakes Clarity / Day 37: Mock Phone Call & Meeting Simulation — confirm teaching language and approve 8hCk7xEzG0I
-- Module 05 (Days 31–37): Phone Calls, Video Meetings & High-Stakes Clarity / Day 37: Mock Phone Call & Meeting Simulation — confirm teaching language and approve 9enEDi_QHpI
-- Module 05 (Days 31–37): Phone Calls, Video Meetings & High-Stakes Clarity / Day 37: Mock Phone Call & Meeting Simulation — confirm teaching language and approve -H1kkiCfX-o
-- Module 05 (Days 31–37): Phone Calls, Video Meetings & High-Stakes Clarity / Module 05 Quiz: Phone Calls, Video Meetings & High-Stakes Clarity (90% Gate) — review the draft questions and confirm their educational accuracy.
-- Module 06 (Days 38–45): Idiomatic Fluency, Cultural Nuance & Persuasive Writing / Day 38: Everyday Idioms & Natural Expressions — review teaching language, topic coverage and playlist quality.
-- Module 06 (Days 38–45): Idiomatic Fluency, Cultural Nuance & Persuasive Writing / Day 38: Everyday Idioms & Natural Expressions — confirm teaching language and approve oekK5PZxVAk
-- Module 06 (Days 38–45): Idiomatic Fluency, Cultural Nuance & Persuasive Writing / Day 38: Everyday Idioms & Natural Expressions — confirm teaching language and approve tHNQfEeLN7c
-- Module 06 (Days 38–45): Idiomatic Fluency, Cultural Nuance & Persuasive Writing / Day 38: Everyday Idioms & Natural Expressions — confirm teaching language and approve o1i_-MPSnyg
-- Module 06 (Days 38–45): Idiomatic Fluency, Cultural Nuance & Persuasive Writing / Day 38: Everyday Idioms & Natural Expressions — confirm teaching language and approve 8qXHgu0phJ0
-- Module 06 (Days 38–45): Idiomatic Fluency, Cultural Nuance & Persuasive Writing / Day 38: Everyday Idioms & Natural Expressions — confirm teaching language and approve ipDxpT87gmw
-- Module 06 (Days 38–45): Idiomatic Fluency, Cultural Nuance & Persuasive Writing / Day 39: Phrasal Verbs for Daily & Professional Life — review teaching language, topic coverage and playlist quality.
-- Module 06 (Days 38–45): Idiomatic Fluency, Cultural Nuance & Persuasive Writing / Day 39: Phrasal Verbs for Daily & Professional Life — confirm teaching language and approve wZ6NKQtzSZI
-- Module 06 (Days 38–45): Idiomatic Fluency, Cultural Nuance & Persuasive Writing / Day 39: Phrasal Verbs for Daily & Professional Life — confirm teaching language and approve V_CRuQipoWw
-- Module 06 (Days 38–45): Idiomatic Fluency, Cultural Nuance & Persuasive Writing / Day 39: Phrasal Verbs for Daily & Professional Life — confirm teaching language and approve RuaX9qQEIjk
-- Module 06 (Days 38–45): Idiomatic Fluency, Cultural Nuance & Persuasive Writing / Day 39: Phrasal Verbs for Daily & Professional Life — confirm teaching language and approve scM-NaZrXQc
-- Module 06 (Days 38–45): Idiomatic Fluency, Cultural Nuance & Persuasive Writing / Day 39: Phrasal Verbs for Daily & Professional Life — confirm teaching language and approve M0AVadkh-mY
-- Module 06 (Days 38–45): Idiomatic Fluency, Cultural Nuance & Persuasive Writing / Day 39: Phrasal Verbs for Daily & Professional Life — confirm teaching language and approve GAjH3YPhWAk
-- Module 06 (Days 38–45): Idiomatic Fluency, Cultural Nuance & Persuasive Writing / Day 40: Cultural Nuance, Politeness & Register — review teaching language, topic coverage and playlist quality.
-- Module 06 (Days 38–45): Idiomatic Fluency, Cultural Nuance & Persuasive Writing / Day 40: Cultural Nuance, Politeness & Register — confirm teaching language and approve 2FOptwGnD8I
-- Module 06 (Days 38–45): Idiomatic Fluency, Cultural Nuance & Persuasive Writing / Day 40: Cultural Nuance, Politeness & Register — confirm teaching language and approve eJ0vo1geq5Y
-- Module 06 (Days 38–45): Idiomatic Fluency, Cultural Nuance & Persuasive Writing / Day 40: Cultural Nuance, Politeness & Register — confirm teaching language and approve C_rXbgS_ESM
-- Module 06 (Days 38–45): Idiomatic Fluency, Cultural Nuance & Persuasive Writing / Day 40: Cultural Nuance, Politeness & Register — confirm teaching language and approve 6e4CqURUD2E
-- Module 06 (Days 38–45): Idiomatic Fluency, Cultural Nuance & Persuasive Writing / Day 40: Cultural Nuance, Politeness & Register — confirm teaching language and approve DTUBWoi1lVI
-- Module 06 (Days 38–45): Idiomatic Fluency, Cultural Nuance & Persuasive Writing / Day 40: Cultural Nuance, Politeness & Register — confirm teaching language and approve l17WHpDQpaM
-- Module 06 (Days 38–45): Idiomatic Fluency, Cultural Nuance & Persuasive Writing / Day 41: Persuasive Email & Message Writing — review teaching language, topic coverage and playlist quality.
-- Module 06 (Days 38–45): Idiomatic Fluency, Cultural Nuance & Persuasive Writing / Day 41: Persuasive Email & Message Writing — confirm teaching language and approve rgjMfUVVK6U
-- Module 06 (Days 38–45): Idiomatic Fluency, Cultural Nuance & Persuasive Writing / Day 41: Persuasive Email & Message Writing — confirm teaching language and approve moIucWGgvMc
-- Module 06 (Days 38–45): Idiomatic Fluency, Cultural Nuance & Persuasive Writing / Day 41: Persuasive Email & Message Writing — confirm teaching language and approve tdmXqGVQZhA
-- Module 06 (Days 38–45): Idiomatic Fluency, Cultural Nuance & Persuasive Writing / Day 41: Persuasive Email & Message Writing — confirm teaching language and approve q0dkFO68cYA
-- Module 06 (Days 38–45): Idiomatic Fluency, Cultural Nuance & Persuasive Writing / Day 41: Persuasive Email & Message Writing — confirm teaching language and approve 3pz8KG0F9mc
-- Module 06 (Days 38–45): Idiomatic Fluency, Cultural Nuance & Persuasive Writing / Day 41: Persuasive Email & Message Writing — confirm teaching language and approve Nex0Yi1lEjs
-- Module 06 (Days 38–45): Idiomatic Fluency, Cultural Nuance & Persuasive Writing / Day 42: Storytelling in Writing & Personal Brand Posts — review teaching language, topic coverage and playlist quality.
-- Module 06 (Days 38–45): Idiomatic Fluency, Cultural Nuance & Persuasive Writing / Day 42: Storytelling in Writing & Personal Brand Posts — confirm teaching language and approve 7IFonlevMr4
-- Module 06 (Days 38–45): Idiomatic Fluency, Cultural Nuance & Persuasive Writing / Day 42: Storytelling in Writing & Personal Brand Posts — confirm teaching language and approve WNeHrEY7Oso
-- Module 06 (Days 38–45): Idiomatic Fluency, Cultural Nuance & Persuasive Writing / Day 42: Storytelling in Writing & Personal Brand Posts — confirm teaching language and approve 6gku-vSf9Rk
-- Module 06 (Days 38–45): Idiomatic Fluency, Cultural Nuance & Persuasive Writing / Day 42: Storytelling in Writing & Personal Brand Posts — confirm teaching language and approve 0UiPY-PGY0g
-- Module 06 (Days 38–45): Idiomatic Fluency, Cultural Nuance & Persuasive Writing / Day 42: Storytelling in Writing & Personal Brand Posts — confirm teaching language and approve huR0m_kzuG4
-- Module 06 (Days 38–45): Idiomatic Fluency, Cultural Nuance & Persuasive Writing / Day 42: Storytelling in Writing & Personal Brand Posts — confirm teaching language and approve 3OifaNzMjQk
-- Module 06 (Days 38–45): Idiomatic Fluency, Cultural Nuance & Persuasive Writing / Day 43: Editing for Clarity, Conciseness & Flow — review teaching language, topic coverage and playlist quality.
-- Module 06 (Days 38–45): Idiomatic Fluency, Cultural Nuance & Persuasive Writing / Day 43: Editing for Clarity, Conciseness & Flow — confirm teaching language and approve A0Lq9LAretU
-- Module 06 (Days 38–45): Idiomatic Fluency, Cultural Nuance & Persuasive Writing / Day 43: Editing for Clarity, Conciseness & Flow — confirm teaching language and approve 6cUxIOZhhLM
-- Module 06 (Days 38–45): Idiomatic Fluency, Cultural Nuance & Persuasive Writing / Day 43: Editing for Clarity, Conciseness & Flow — confirm teaching language and approve E6UcMcQp2dM
-- Module 06 (Days 38–45): Idiomatic Fluency, Cultural Nuance & Persuasive Writing / Day 43: Editing for Clarity, Conciseness & Flow — confirm teaching language and approve 8jVKYUm7J4A
-- Module 06 (Days 38–45): Idiomatic Fluency, Cultural Nuance & Persuasive Writing / Day 43: Editing for Clarity, Conciseness & Flow — confirm teaching language and approve z78ORZxE3Ko
-- Module 06 (Days 38–45): Idiomatic Fluency, Cultural Nuance & Persuasive Writing / Day 43: Editing for Clarity, Conciseness & Flow — confirm teaching language and approve ZY3w0FTB7IQ
-- Module 06 (Days 38–45): Idiomatic Fluency, Cultural Nuance & Persuasive Writing / Day 44: Humor, Metaphors & Wordplay — review teaching language, topic coverage and playlist quality.
-- Module 06 (Days 38–45): Idiomatic Fluency, Cultural Nuance & Persuasive Writing / Day 44: Humor, Metaphors & Wordplay — confirm teaching language and approve rzcbmr7ol6E
-- Module 06 (Days 38–45): Idiomatic Fluency, Cultural Nuance & Persuasive Writing / Day 44: Humor, Metaphors & Wordplay — confirm teaching language and approve tEGWeQ1FK8E
-- Module 06 (Days 38–45): Idiomatic Fluency, Cultural Nuance & Persuasive Writing / Day 44: Humor, Metaphors & Wordplay — confirm teaching language and approve HH8cfZMDphs
-- Module 06 (Days 38–45): Idiomatic Fluency, Cultural Nuance & Persuasive Writing / Day 44: Humor, Metaphors & Wordplay — confirm teaching language and approve mzJpSNyNXmA
-- Module 06 (Days 38–45): Idiomatic Fluency, Cultural Nuance & Persuasive Writing / Day 44: Humor, Metaphors & Wordplay — confirm teaching language and approve tU3kg_gw1gA
-- Module 06 (Days 38–45): Idiomatic Fluency, Cultural Nuance & Persuasive Writing / Day 44: Humor, Metaphors & Wordplay — confirm teaching language and approve ocdvXhsYqNs
-- Module 06 (Days 38–45): Idiomatic Fluency, Cultural Nuance & Persuasive Writing / Day 45: Idiomatic Fluency & Writing Showcase — review teaching language, topic coverage and playlist quality.
-- Module 06 (Days 38–45): Idiomatic Fluency, Cultural Nuance & Persuasive Writing / Day 45: Idiomatic Fluency & Writing Showcase — confirm teaching language and approve T2IeJwURA74
-- Module 06 (Days 38–45): Idiomatic Fluency, Cultural Nuance & Persuasive Writing / Day 45: Idiomatic Fluency & Writing Showcase — confirm teaching language and approve rQ0E4_cS3bw
-- Module 06 (Days 38–45): Idiomatic Fluency, Cultural Nuance & Persuasive Writing / Day 45: Idiomatic Fluency & Writing Showcase — confirm teaching language and approve 0yxcAphy_cU
-- Module 06 (Days 38–45): Idiomatic Fluency, Cultural Nuance & Persuasive Writing / Day 45: Idiomatic Fluency & Writing Showcase — confirm teaching language and approve SHLTsmQRWFY
-- Module 06 (Days 38–45): Idiomatic Fluency, Cultural Nuance & Persuasive Writing / Day 45: Idiomatic Fluency & Writing Showcase — confirm teaching language and approve 1hJOKm01F10
-- Module 06 (Days 38–45): Idiomatic Fluency, Cultural Nuance & Persuasive Writing / Day 45: Idiomatic Fluency & Writing Showcase — confirm teaching language and approve 9zmy7FIMDWU
-- Module 06 (Days 38–45): Idiomatic Fluency, Cultural Nuance & Persuasive Writing / Module 06 Quiz: Idiomatic Fluency, Cultural Nuance & Persuasive Writing (90% Gate) — review the draft questions and confirm their educational accuracy.
-- Module 07 (Days 46–52): Presentations, Interviews & Spontaneous Q&A / Day 46: Presentation Openers & Executive Presence — review teaching language, topic coverage and playlist quality.
-- Module 07 (Days 46–52): Presentations, Interviews & Spontaneous Q&A / Day 46: Presentation Openers & Executive Presence — confirm teaching language and approve fzIxD1jXn44
-- Module 07 (Days 46–52): Presentations, Interviews & Spontaneous Q&A / Day 46: Presentation Openers & Executive Presence — confirm teaching language and approve Ymoz4FxbZ5E
-- Module 07 (Days 46–52): Presentations, Interviews & Spontaneous Q&A / Day 46: Presentation Openers & Executive Presence — confirm teaching language and approve 5eAnuVzNV88
-- Module 07 (Days 46–52): Presentations, Interviews & Spontaneous Q&A / Day 46: Presentation Openers & Executive Presence — confirm teaching language and approve 04yDA4tk7W0
-- Module 07 (Days 46–52): Presentations, Interviews & Spontaneous Q&A / Day 46: Presentation Openers & Executive Presence — confirm teaching language and approve 0b8pH6Bdz3U
-- Module 07 (Days 46–52): Presentations, Interviews & Spontaneous Q&A / Day 47: Structuring Talks with Signposts & Transitions — review teaching language, topic coverage and playlist quality.
-- Module 07 (Days 46–52): Presentations, Interviews & Spontaneous Q&A / Day 47: Structuring Talks with Signposts & Transitions — confirm teaching language and approve LDTXW36b51o
-- Module 07 (Days 46–52): Presentations, Interviews & Spontaneous Q&A / Day 47: Structuring Talks with Signposts & Transitions — confirm teaching language and approve zGjv0hqKKAs
-- Module 07 (Days 46–52): Presentations, Interviews & Spontaneous Q&A / Day 47: Structuring Talks with Signposts & Transitions — confirm teaching language and approve MzFdq4aKPh4
-- Module 07 (Days 46–52): Presentations, Interviews & Spontaneous Q&A / Day 47: Structuring Talks with Signposts & Transitions — confirm teaching language and approve rEJjwEWyFqw
-- Module 07 (Days 46–52): Presentations, Interviews & Spontaneous Q&A / Day 47: Structuring Talks with Signposts & Transitions — confirm teaching language and approve H2WVdAlPBxM
-- Module 07 (Days 46–52): Presentations, Interviews & Spontaneous Q&A / Day 47: Structuring Talks with Signposts & Transitions — confirm teaching language and approve yiF9TN71jeI
-- Module 07 (Days 46–52): Presentations, Interviews & Spontaneous Q&A / Day 48: Slide Speak & Data Storytelling — review teaching language, topic coverage and playlist quality.
-- Module 07 (Days 46–52): Presentations, Interviews & Spontaneous Q&A / Day 48: Slide Speak & Data Storytelling — confirm teaching language and approve fu620eyVb80
-- Module 07 (Days 46–52): Presentations, Interviews & Spontaneous Q&A / Day 48: Slide Speak & Data Storytelling — confirm teaching language and approve CpKBwND4A1o
-- Module 07 (Days 46–52): Presentations, Interviews & Spontaneous Q&A / Day 48: Slide Speak & Data Storytelling — confirm teaching language and approve MWAA57dKgyc
-- Module 07 (Days 46–52): Presentations, Interviews & Spontaneous Q&A / Day 48: Slide Speak & Data Storytelling — confirm teaching language and approve AiblMDIJetY
-- Module 07 (Days 46–52): Presentations, Interviews & Spontaneous Q&A / Day 48: Slide Speak & Data Storytelling — confirm teaching language and approve 1y4DES_1DPo
-- Module 07 (Days 46–52): Presentations, Interviews & Spontaneous Q&A / Day 48: Slide Speak & Data Storytelling — confirm teaching language and approve aQxxH6XOM0U
-- Module 07 (Days 46–52): Presentations, Interviews & Spontaneous Q&A / Day 49: Interview Introductions & STAR Stories — review teaching language, topic coverage and playlist quality.
-- Module 07 (Days 46–52): Presentations, Interviews & Spontaneous Q&A / Day 49: Interview Introductions & STAR Stories — confirm teaching language and approve ge9QOO_F8Tg
-- Module 07 (Days 46–52): Presentations, Interviews & Spontaneous Q&A / Day 49: Interview Introductions & STAR Stories — confirm teaching language and approve ZQoybMUt2_0
-- Module 07 (Days 46–52): Presentations, Interviews & Spontaneous Q&A / Day 49: Interview Introductions & STAR Stories — confirm teaching language and approve 4Wp-GkoucT4
-- Module 07 (Days 46–52): Presentations, Interviews & Spontaneous Q&A / Day 49: Interview Introductions & STAR Stories — confirm teaching language and approve cPmXg4nYrpM
-- Module 07 (Days 46–52): Presentations, Interviews & Spontaneous Q&A / Day 49: Interview Introductions & STAR Stories — confirm teaching language and approve YfApgh2bBgU
-- Module 07 (Days 46–52): Presentations, Interviews & Spontaneous Q&A / Day 49: Interview Introductions & STAR Stories — confirm teaching language and approve fiPWkOVc77w
-- Module 07 (Days 46–52): Presentations, Interviews & Spontaneous Q&A / Day 50: Behavioral & Situational Interview Answers — review teaching language, topic coverage and playlist quality.
-- Module 07 (Days 46–52): Presentations, Interviews & Spontaneous Q&A / Day 50: Behavioral & Situational Interview Answers — confirm teaching language and approve H59ms8HCuQM
-- Module 07 (Days 46–52): Presentations, Interviews & Spontaneous Q&A / Day 50: Behavioral & Situational Interview Answers — confirm teaching language and approve FNAQwd7PSSE
-- Module 07 (Days 46–52): Presentations, Interviews & Spontaneous Q&A / Day 50: Behavioral & Situational Interview Answers — confirm teaching language and approve yidXECtZCOg
-- Module 07 (Days 46–52): Presentations, Interviews & Spontaneous Q&A / Day 50: Behavioral & Situational Interview Answers — confirm teaching language and approve bXnM9T3Tmfo
-- Module 07 (Days 46–52): Presentations, Interviews & Spontaneous Q&A / Day 50: Behavioral & Situational Interview Answers — confirm teaching language and approve mdWYB2XO0uI
-- Module 07 (Days 46–52): Presentations, Interviews & Spontaneous Q&A / Day 50: Behavioral & Situational Interview Answers — confirm teaching language and approve T2TwGYKxDFQ
-- Module 07 (Days 46–52): Presentations, Interviews & Spontaneous Q&A / Day 51: Spontaneous Q&A & Thinking on Your Feet — review teaching language, topic coverage and playlist quality.
-- Module 07 (Days 46–52): Presentations, Interviews & Spontaneous Q&A / Day 51: Spontaneous Q&A & Thinking on Your Feet — confirm teaching language and approve ZwyhiAw9p98
-- Module 07 (Days 46–52): Presentations, Interviews & Spontaneous Q&A / Day 51: Spontaneous Q&A & Thinking on Your Feet — confirm teaching language and approve LZOJGpukRTk
-- Module 07 (Days 46–52): Presentations, Interviews & Spontaneous Q&A / Day 51: Spontaneous Q&A & Thinking on Your Feet — confirm teaching language and approve Hvlc8WbgS9A
-- Module 07 (Days 46–52): Presentations, Interviews & Spontaneous Q&A / Day 51: Spontaneous Q&A & Thinking on Your Feet — confirm teaching language and approve 3UN6_LvLdsI
-- Module 07 (Days 46–52): Presentations, Interviews & Spontaneous Q&A / Day 51: Spontaneous Q&A & Thinking on Your Feet — confirm teaching language and approve 9vZIohgKQZQ
-- Module 07 (Days 46–52): Presentations, Interviews & Spontaneous Q&A / Day 51: Spontaneous Q&A & Thinking on Your Feet — confirm teaching language and approve G6iedPB8P78
-- Module 07 (Days 46–52): Presentations, Interviews & Spontaneous Q&A / Day 52: Presentation + Interview Simulation — review teaching language, topic coverage and playlist quality.
-- Module 07 (Days 46–52): Presentations, Interviews & Spontaneous Q&A / Day 52: Presentation + Interview Simulation — confirm teaching language and approve 0zW5trYrgvc
-- Module 07 (Days 46–52): Presentations, Interviews & Spontaneous Q&A / Day 52: Presentation + Interview Simulation — confirm teaching language and approve DZo68w5U_-8
-- Module 07 (Days 46–52): Presentations, Interviews & Spontaneous Q&A / Day 52: Presentation + Interview Simulation — confirm teaching language and approve srw4r3htm4U
-- Module 07 (Days 46–52): Presentations, Interviews & Spontaneous Q&A / Day 52: Presentation + Interview Simulation — confirm teaching language and approve SBjyu4xECSc
-- Module 07 (Days 46–52): Presentations, Interviews & Spontaneous Q&A / Day 52: Presentation + Interview Simulation — confirm teaching language and approve S41yi0QUicI
-- Module 07 (Days 46–52): Presentations, Interviews & Spontaneous Q&A / Day 52: Presentation + Interview Simulation — confirm teaching language and approve VOCxCPxEDFY
-- Module 07 (Days 46–52): Presentations, Interviews & Spontaneous Q&A / Module 07 Quiz: Presentations, Interviews & Spontaneous Q&A (90% Gate) — review the draft questions and confirm their educational accuracy.
-- Module 08 (Days 53–60): All-Round Natural Fluency Mastery & Graduation Capstone / Day 53: Advanced Vocabulary & Precision — review teaching language, topic coverage and playlist quality.
-- Module 08 (Days 53–60): All-Round Natural Fluency Mastery & Graduation Capstone / Day 53: Advanced Vocabulary & Precision — confirm teaching language and approve uLN6IdRtDhg
-- Module 08 (Days 53–60): All-Round Natural Fluency Mastery & Graduation Capstone / Day 53: Advanced Vocabulary & Precision — confirm teaching language and approve 6-Z26ffxZaw
-- Module 08 (Days 53–60): All-Round Natural Fluency Mastery & Graduation Capstone / Day 53: Advanced Vocabulary & Precision — confirm teaching language and approve yrUipfy1pLs
-- Module 08 (Days 53–60): All-Round Natural Fluency Mastery & Graduation Capstone / Day 53: Advanced Vocabulary & Precision — confirm teaching language and approve bMEMqjrupHk
-- Module 08 (Days 53–60): All-Round Natural Fluency Mastery & Graduation Capstone / Day 53: Advanced Vocabulary & Precision — confirm teaching language and approve hUqcqN-W9AE
-- Module 08 (Days 53–60): All-Round Natural Fluency Mastery & Graduation Capstone / Day 53: Advanced Vocabulary & Precision — confirm teaching language and approve bUyNH0R-R2Y
-- Module 08 (Days 53–60): All-Round Natural Fluency Mastery & Graduation Capstone / Day 54: Speed, Flow & Reducing Fillers — review teaching language, topic coverage and playlist quality.
-- Module 08 (Days 53–60): All-Round Natural Fluency Mastery & Graduation Capstone / Day 54: Speed, Flow & Reducing Fillers — confirm teaching language and approve cjcYjsvU1e0
-- Module 08 (Days 53–60): All-Round Natural Fluency Mastery & Graduation Capstone / Day 54: Speed, Flow & Reducing Fillers — confirm teaching language and approve PDI7QnP1eWM
-- Module 08 (Days 53–60): All-Round Natural Fluency Mastery & Graduation Capstone / Day 54: Speed, Flow & Reducing Fillers — confirm teaching language and approve -tubDR5XSRw
-- Module 08 (Days 53–60): All-Round Natural Fluency Mastery & Graduation Capstone / Day 54: Speed, Flow & Reducing Fillers — confirm teaching language and approve 4CL4jL9dSjE
-- Module 08 (Days 53–60): All-Round Natural Fluency Mastery & Graduation Capstone / Day 54: Speed, Flow & Reducing Fillers — confirm teaching language and approve S-fGB7Qqw4c
-- Module 08 (Days 53–60): All-Round Natural Fluency Mastery & Graduation Capstone / Day 54: Speed, Flow & Reducing Fillers — confirm teaching language and approve W995352_kkw
-- Module 08 (Days 53–60): All-Round Natural Fluency Mastery & Graduation Capstone / Day 55: Natural Pronunciation in Long Speech — review teaching language, topic coverage and playlist quality.
-- Module 08 (Days 53–60): All-Round Natural Fluency Mastery & Graduation Capstone / Day 55: Natural Pronunciation in Long Speech — confirm teaching language and approve kSA3s759lWk
-- Module 08 (Days 53–60): All-Round Natural Fluency Mastery & Graduation Capstone / Day 55: Natural Pronunciation in Long Speech — confirm teaching language and approve W-30UwUdvkE
-- Module 08 (Days 53–60): All-Round Natural Fluency Mastery & Graduation Capstone / Day 55: Natural Pronunciation in Long Speech — confirm teaching language and approve zym7BaJ8YE4
-- Module 08 (Days 53–60): All-Round Natural Fluency Mastery & Graduation Capstone / Day 55: Natural Pronunciation in Long Speech — confirm teaching language and approve rjCwER1Cy7Y
-- Module 08 (Days 53–60): All-Round Natural Fluency Mastery & Graduation Capstone / Day 55: Natural Pronunciation in Long Speech — confirm teaching language and approve HiOOfClEaYE
-- Module 08 (Days 53–60): All-Round Natural Fluency Mastery & Graduation Capstone / Day 55: Natural Pronunciation in Long Speech — confirm teaching language and approve Zojvgw976mM
-- Module 08 (Days 53–60): All-Round Natural Fluency Mastery & Graduation Capstone / Day 56: Social & Professional Roleplay Marathon — review teaching language, topic coverage and playlist quality.
-- Module 08 (Days 53–60): All-Round Natural Fluency Mastery & Graduation Capstone / Day 56: Social & Professional Roleplay Marathon — confirm teaching language and approve vfUIUkq_ml8
-- Module 08 (Days 53–60): All-Round Natural Fluency Mastery & Graduation Capstone / Day 56: Social & Professional Roleplay Marathon — confirm teaching language and approve Y5M4qy4vgeM
-- Module 08 (Days 53–60): All-Round Natural Fluency Mastery & Graduation Capstone / Day 56: Social & Professional Roleplay Marathon — confirm teaching language and approve sh0D2LKG3vg
-- Module 08 (Days 53–60): All-Round Natural Fluency Mastery & Graduation Capstone / Day 56: Social & Professional Roleplay Marathon — confirm teaching language and approve XA9ZZqrxSZk
-- Module 08 (Days 53–60): All-Round Natural Fluency Mastery & Graduation Capstone / Day 56: Social & Professional Roleplay Marathon — confirm teaching language and approve e6ZSCwv3CNg
-- Module 08 (Days 53–60): All-Round Natural Fluency Mastery & Graduation Capstone / Day 56: Social & Professional Roleplay Marathon — confirm teaching language and approve 72cBy9xR364
-- Module 08 (Days 53–60): All-Round Natural Fluency Mastery & Graduation Capstone / Day 57: Thinking in English Under Pressure — review teaching language, topic coverage and playlist quality.
-- Module 08 (Days 53–60): All-Round Natural Fluency Mastery & Graduation Capstone / Day 57: Thinking in English Under Pressure — confirm teaching language and approve bQBk_iH2hqs
-- Module 08 (Days 53–60): All-Round Natural Fluency Mastery & Graduation Capstone / Day 57: Thinking in English Under Pressure — confirm teaching language and approve T1WVWno6cEw
-- Module 08 (Days 53–60): All-Round Natural Fluency Mastery & Graduation Capstone / Day 57: Thinking in English Under Pressure — confirm teaching language and approve ym0wymTfQWI
-- Module 08 (Days 53–60): All-Round Natural Fluency Mastery & Graduation Capstone / Day 57: Thinking in English Under Pressure — confirm teaching language and approve j4n4hnHbg2k
-- Module 08 (Days 53–60): All-Round Natural Fluency Mastery & Graduation Capstone / Day 57: Thinking in English Under Pressure — confirm teaching language and approve 5GdldQcaBvk
-- Module 08 (Days 53–60): All-Round Natural Fluency Mastery & Graduation Capstone / Day 57: Thinking in English Under Pressure — confirm teaching language and approve soeIVZCKZv8
-- Module 08 (Days 53–60): All-Round Natural Fluency Mastery & Graduation Capstone / Day 58: Global Communication & Accent Flexibility — review teaching language, topic coverage and playlist quality.
-- Module 08 (Days 53–60): All-Round Natural Fluency Mastery & Graduation Capstone / Day 58: Global Communication & Accent Flexibility — confirm teaching language and approve -P-5RC17BHw
-- Module 08 (Days 53–60): All-Round Natural Fluency Mastery & Graduation Capstone / Day 58: Global Communication & Accent Flexibility — confirm teaching language and approve 7yH03HFazXM
-- Module 08 (Days 53–60): All-Round Natural Fluency Mastery & Graduation Capstone / Day 58: Global Communication & Accent Flexibility — confirm teaching language and approve 8kCFwMENYA8
-- Module 08 (Days 53–60): All-Round Natural Fluency Mastery & Graduation Capstone / Day 58: Global Communication & Accent Flexibility — confirm teaching language and approve MV9Vh4_Mmq0
-- Module 08 (Days 53–60): All-Round Natural Fluency Mastery & Graduation Capstone / Day 58: Global Communication & Accent Flexibility — confirm teaching language and approve kXrMzLlueMY
-- Module 08 (Days 53–60): All-Round Natural Fluency Mastery & Graduation Capstone / Day 58: Global Communication & Accent Flexibility — confirm teaching language and approve SR0HhxF7ZUA
-- Module 08 (Days 53–60): All-Round Natural Fluency Mastery & Graduation Capstone / Day 59: Final Fluency Audit & Showcase Rehearsal — review teaching language, topic coverage and playlist quality.
-- Module 08 (Days 53–60): All-Round Natural Fluency Mastery & Graduation Capstone / Day 59: Final Fluency Audit & Showcase Rehearsal — confirm teaching language and approve ERXl4S-LGKE
-- Module 08 (Days 53–60): All-Round Natural Fluency Mastery & Graduation Capstone / Day 59: Final Fluency Audit & Showcase Rehearsal — confirm teaching language and approve sKQqJ40N7fk
-- Module 08 (Days 53–60): All-Round Natural Fluency Mastery & Graduation Capstone / Day 59: Final Fluency Audit & Showcase Rehearsal — confirm teaching language and approve -AcwpQsrUUs
-- Module 08 (Days 53–60): All-Round Natural Fluency Mastery & Graduation Capstone / Day 59: Final Fluency Audit & Showcase Rehearsal — confirm teaching language and approve DFGcNDRDMpg
-- Module 08 (Days 53–60): All-Round Natural Fluency Mastery & Graduation Capstone / Day 59: Final Fluency Audit & Showcase Rehearsal — confirm teaching language and approve 65II75DtbMA
-- Module 08 (Days 53–60): All-Round Natural Fluency Mastery & Graduation Capstone / Day 60: Graduation: 10-Minute All-Round Fluency Showcase — review teaching language, topic coverage and playlist quality.
-- Module 08 (Days 53–60): All-Round Natural Fluency Mastery & Graduation Capstone / Day 60: Graduation: 10-Minute All-Round Fluency Showcase — confirm teaching language and approve IqJlqzEfyKo
-- Module 08 (Days 53–60): All-Round Natural Fluency Mastery & Graduation Capstone / Day 60: Graduation: 10-Minute All-Round Fluency Showcase — confirm teaching language and approve X6FgFpQGHQ8
-- Module 08 (Days 53–60): All-Round Natural Fluency Mastery & Graduation Capstone / Day 60: Graduation: 10-Minute All-Round Fluency Showcase — confirm teaching language and approve rXZMlyR1Fbw
-- Module 08 (Days 53–60): All-Round Natural Fluency Mastery & Graduation Capstone / Day 60: Graduation: 10-Minute All-Round Fluency Showcase — confirm teaching language and approve TFkt8aRVpfg
-- Module 08 (Days 53–60): All-Round Natural Fluency Mastery & Graduation Capstone / Day 60: Graduation: 10-Minute All-Round Fluency Showcase — confirm teaching language and approve Gtu-2r3wiPc
-- Module 08 (Days 53–60): All-Round Natural Fluency Mastery & Graduation Capstone / Day 60: Graduation: 10-Minute All-Round Fluency Showcase — confirm teaching language and approve BwCm-pxq8PQ
-- Module 08 (Days 53–60): All-Round Natural Fluency Mastery & Graduation Capstone / Module 08 Final Mastery Quiz (90% Gate) — review the draft questions and confirm their educational accuracy.
+- Module 01: Thinking in English, Pronunciation & Daily Fluency Habits / Class 01: Why Fluency Is a Habit, Not Perfection — review teaching language, topic coverage and playlist quality.
+- Module 01: Thinking in English, Pronunciation & Daily Fluency Habits / Class 01: Why Fluency Is a Habit, Not Perfection — confirm teaching language and approve uT3iUI22h00
+- Module 01: Thinking in English, Pronunciation & Daily Fluency Habits / Class 01: Why Fluency Is a Habit, Not Perfection — confirm teaching language and approve eEA0Y54-Ds8
+- Module 01: Thinking in English, Pronunciation & Daily Fluency Habits / Class 01: Why Fluency Is a Habit, Not Perfection — confirm teaching language and approve DcVofqbQUa4
+- Module 01: Thinking in English, Pronunciation & Daily Fluency Habits / Class 01: Why Fluency Is a Habit, Not Perfection — confirm teaching language and approve biwQIElzlPM
+- Module 01: Thinking in English, Pronunciation & Daily Fluency Habits / Class 01: Why Fluency Is a Habit, Not Perfection — confirm teaching language and approve lpfArieTg2I
+- Module 01: Thinking in English, Pronunciation & Daily Fluency Habits / Class 01: Why Fluency Is a Habit, Not Perfection — confirm teaching language and approve pKzc0ppU570
+- Module 01: Thinking in English, Pronunciation & Daily Fluency Habits / Class 02: Sound Map: Vowels & Consonant Clarity — review teaching language, topic coverage and playlist quality.
+- Module 01: Thinking in English, Pronunciation & Daily Fluency Habits / Class 02: Sound Map: Vowels & Consonant Clarity — confirm teaching language and approve 69DwHUg2f7s
+- Module 01: Thinking in English, Pronunciation & Daily Fluency Habits / Class 02: Sound Map: Vowels & Consonant Clarity — confirm teaching language and approve jtsvomse_4A
+- Module 01: Thinking in English, Pronunciation & Daily Fluency Habits / Class 02: Sound Map: Vowels & Consonant Clarity — confirm teaching language and approve 2-p40nbLHik
+- Module 01: Thinking in English, Pronunciation & Daily Fluency Habits / Class 02: Sound Map: Vowels & Consonant Clarity — confirm teaching language and approve tKsS7KZie8Y
+- Module 01: Thinking in English, Pronunciation & Daily Fluency Habits / Class 02: Sound Map: Vowels & Consonant Clarity — confirm teaching language and approve mOLFOprjXIM
+- Module 01: Thinking in English, Pronunciation & Daily Fluency Habits / Class 02: Sound Map: Vowels & Consonant Clarity — confirm teaching language and approve t2oF-NpACfk
+- Module 01: Thinking in English, Pronunciation & Daily Fluency Habits / Class 03: Word Stress, Sentence Stress & Rhythm — review teaching language, topic coverage and playlist quality.
+- Module 01: Thinking in English, Pronunciation & Daily Fluency Habits / Class 03: Word Stress, Sentence Stress & Rhythm — confirm teaching language and approve Vu6UVwkUgzc
+- Module 01: Thinking in English, Pronunciation & Daily Fluency Habits / Class 03: Word Stress, Sentence Stress & Rhythm — confirm teaching language and approve EDdmqlarRQA
+- Module 01: Thinking in English, Pronunciation & Daily Fluency Habits / Class 03: Word Stress, Sentence Stress & Rhythm — confirm teaching language and approve Haf1hUDql8s
+- Module 01: Thinking in English, Pronunciation & Daily Fluency Habits / Class 03: Word Stress, Sentence Stress & Rhythm — confirm teaching language and approve FStyKn4V8cE
+- Module 01: Thinking in English, Pronunciation & Daily Fluency Habits / Class 03: Word Stress, Sentence Stress & Rhythm — confirm teaching language and approve 59sWgIJV-FQ
+- Module 01: Thinking in English, Pronunciation & Daily Fluency Habits / Class 04: Thinking in English Without Translating — review teaching language, topic coverage and playlist quality.
+- Module 01: Thinking in English, Pronunciation & Daily Fluency Habits / Class 04: Thinking in English Without Translating — confirm teaching language and approve 9lyxxj-MFns
+- Module 01: Thinking in English, Pronunciation & Daily Fluency Habits / Class 04: Thinking in English Without Translating — confirm teaching language and approve l-UWhhE0Y2U
+- Module 01: Thinking in English, Pronunciation & Daily Fluency Habits / Class 04: Thinking in English Without Translating — confirm teaching language and approve 9UQ6OV-xqGk
+- Module 01: Thinking in English, Pronunciation & Daily Fluency Habits / Class 04: Thinking in English Without Translating — confirm teaching language and approve 2VEyd3pL88Q
+- Module 01: Thinking in English, Pronunciation & Daily Fluency Habits / Class 04: Thinking in English Without Translating — confirm teaching language and approve 5X-A7GzXCJ4
+- Module 01: Thinking in English, Pronunciation & Daily Fluency Habits / Class 04: Thinking in English Without Translating — confirm teaching language and approve ihIQ8_-49Fo
+- Module 01: Thinking in English, Pronunciation & Daily Fluency Habits / Class 05: Daily Fluency Habits & Shadowing Loop — review teaching language, topic coverage and playlist quality.
+- Module 01: Thinking in English, Pronunciation & Daily Fluency Habits / Class 05: Daily Fluency Habits & Shadowing Loop — confirm teaching language and approve GSRCsJhBN9Q
+- Module 01: Thinking in English, Pronunciation & Daily Fluency Habits / Class 05: Daily Fluency Habits & Shadowing Loop — confirm teaching language and approve JQY9GmA1PXM
+- Module 01: Thinking in English, Pronunciation & Daily Fluency Habits / Class 05: Daily Fluency Habits & Shadowing Loop — confirm teaching language and approve 8QrbRzLE830
+- Module 01: Thinking in English, Pronunciation & Daily Fluency Habits / Class 05: Daily Fluency Habits & Shadowing Loop — confirm teaching language and approve Lbkalml9Vgs
+- Module 01: Thinking in English, Pronunciation & Daily Fluency Habits / Class 05: Daily Fluency Habits & Shadowing Loop — confirm teaching language and approve DpDsIqw2pWM
+- Module 01: Thinking in English, Pronunciation & Daily Fluency Habits / Class 05: Daily Fluency Habits & Shadowing Loop — confirm teaching language and approve HKtxSMyDY-Y
+- Module 01: Thinking in English, Pronunciation & Daily Fluency Habits / Class 06: Chunking & Collocations for Natural Speech — review teaching language, topic coverage and playlist quality.
+- Module 01: Thinking in English, Pronunciation & Daily Fluency Habits / Class 06: Chunking & Collocations for Natural Speech — confirm teaching language and approve SaALUGpjPsY
+- Module 01: Thinking in English, Pronunciation & Daily Fluency Habits / Class 06: Chunking & Collocations for Natural Speech — confirm teaching language and approve EHHiVzmFa78
+- Module 01: Thinking in English, Pronunciation & Daily Fluency Habits / Class 06: Chunking & Collocations for Natural Speech — confirm teaching language and approve Mbo7nvVYdRY
+- Module 01: Thinking in English, Pronunciation & Daily Fluency Habits / Class 06: Chunking & Collocations for Natural Speech — confirm teaching language and approve W0mEQ0IyfL8
+- Module 01: Thinking in English, Pronunciation & Daily Fluency Habits / Class 06: Chunking & Collocations for Natural Speech — confirm teaching language and approve jK0IHubzHZo
+- Module 01: Thinking in English, Pronunciation & Daily Fluency Habits / Class 06: Chunking & Collocations for Natural Speech — confirm teaching language and approve k2J66Fu1O0g
+- Module 01: Thinking in English, Pronunciation & Daily Fluency Habits / Class 07: Pronunciation Polish, Fluency Baseline & Review — review teaching language, topic coverage and playlist quality.
+- Module 01: Thinking in English, Pronunciation & Daily Fluency Habits / Class 07: Pronunciation Polish, Fluency Baseline & Review — confirm teaching language and approve Nc2r_5XhkGk
+- Module 01: Thinking in English, Pronunciation & Daily Fluency Habits / Class 07: Pronunciation Polish, Fluency Baseline & Review — confirm teaching language and approve FzdiZnvRVbY
+- Module 01: Thinking in English, Pronunciation & Daily Fluency Habits / Class 07: Pronunciation Polish, Fluency Baseline & Review — confirm teaching language and approve y0M1ChWcN2E
+- Module 01: Thinking in English, Pronunciation & Daily Fluency Habits / Class 07: Pronunciation Polish, Fluency Baseline & Review — confirm teaching language and approve TldD2adxOnw
+- Module 01: Thinking in English, Pronunciation & Daily Fluency Habits / Class 07: Pronunciation Polish, Fluency Baseline & Review — confirm teaching language and approve OY0fFLfpVPM
+- Module 01: Thinking in English, Pronunciation & Daily Fluency Habits / Class 07: Pronunciation Polish, Fluency Baseline & Review — confirm teaching language and approve c70GoXJQyMI
+- Module 01: Thinking in English, Pronunciation & Daily Fluency Habits / Module 01 Quiz: Thinking in English, Pronunciation & Daily Fluency Habits (90% Gate) — review the draft questions and confirm their educational accuracy.
+- Module 02: Spontaneous Everyday Conversations & Social Ease / Class 08: Greetings, Small Talk & Warm Openers — review teaching language, topic coverage and playlist quality.
+- Module 02: Spontaneous Everyday Conversations & Social Ease / Class 08: Greetings, Small Talk & Warm Openers — confirm teaching language and approve h9HvFZUgxiM
+- Module 02: Spontaneous Everyday Conversations & Social Ease / Class 08: Greetings, Small Talk & Warm Openers — confirm teaching language and approve p0HgYS5xlao
+- Module 02: Spontaneous Everyday Conversations & Social Ease / Class 08: Greetings, Small Talk & Warm Openers — confirm teaching language and approve 54ebEjg4EM8
+- Module 02: Spontaneous Everyday Conversations & Social Ease / Class 08: Greetings, Small Talk & Warm Openers — confirm teaching language and approve PHEMRTCWUNY
+- Module 02: Spontaneous Everyday Conversations & Social Ease / Class 08: Greetings, Small Talk & Warm Openers — confirm teaching language and approve peNAVhITEZY
+- Module 02: Spontaneous Everyday Conversations & Social Ease / Class 08: Greetings, Small Talk & Warm Openers — confirm teaching language and approve BT49WOaP-yI
+- Module 02: Spontaneous Everyday Conversations & Social Ease / Class 09: Asking & Answering Everyday Questions — review teaching language, topic coverage and playlist quality.
+- Module 02: Spontaneous Everyday Conversations & Social Ease / Class 09: Asking & Answering Everyday Questions — confirm teaching language and approve pbMAmCi7Cfo
+- Module 02: Spontaneous Everyday Conversations & Social Ease / Class 09: Asking & Answering Everyday Questions — confirm teaching language and approve zesROb9zemA
+- Module 02: Spontaneous Everyday Conversations & Social Ease / Class 09: Asking & Answering Everyday Questions — confirm teaching language and approve 7qhm6tiIBw4
+- Module 02: Spontaneous Everyday Conversations & Social Ease / Class 09: Asking & Answering Everyday Questions — confirm teaching language and approve TLw5Q3rmnMo
+- Module 02: Spontaneous Everyday Conversations & Social Ease / Class 09: Asking & Answering Everyday Questions — confirm teaching language and approve iy3L1vzCCkc
+- Module 02: Spontaneous Everyday Conversations & Social Ease / Class 09: Asking & Answering Everyday Questions — confirm teaching language and approve aCutWBCCMaA
+- Module 02: Spontaneous Everyday Conversations & Social Ease / Class 10: Describing Your Day & Routines Naturally — review teaching language, topic coverage and playlist quality.
+- Module 02: Spontaneous Everyday Conversations & Social Ease / Class 10: Describing Your Day & Routines Naturally — confirm teaching language and approve uFpEp83Vh3k
+- Module 02: Spontaneous Everyday Conversations & Social Ease / Class 10: Describing Your Day & Routines Naturally — confirm teaching language and approve _PdhTVIinsQ
+- Module 02: Spontaneous Everyday Conversations & Social Ease / Class 10: Describing Your Day & Routines Naturally — confirm teaching language and approve kJPfFifsB0I
+- Module 02: Spontaneous Everyday Conversations & Social Ease / Class 10: Describing Your Day & Routines Naturally — confirm teaching language and approve -JqAs_vdQb8
+- Module 02: Spontaneous Everyday Conversations & Social Ease / Class 10: Describing Your Day & Routines Naturally — confirm teaching language and approve kj9TTlUN9d4
+- Module 02: Spontaneous Everyday Conversations & Social Ease / Class 10: Describing Your Day & Routines Naturally — confirm teaching language and approve 9cGMqo1R_b0
+- Module 02: Spontaneous Everyday Conversations & Social Ease / Class 11: Opinions, Preferences & Polite Disagreement — review teaching language, topic coverage and playlist quality.
+- Module 02: Spontaneous Everyday Conversations & Social Ease / Class 11: Opinions, Preferences & Polite Disagreement — confirm teaching language and approve qvqsl7ssU1U
+- Module 02: Spontaneous Everyday Conversations & Social Ease / Class 11: Opinions, Preferences & Polite Disagreement — confirm teaching language and approve Da6MVHpabQY
+- Module 02: Spontaneous Everyday Conversations & Social Ease / Class 11: Opinions, Preferences & Polite Disagreement — confirm teaching language and approve 8jQbp0y14-w
+- Module 02: Spontaneous Everyday Conversations & Social Ease / Class 11: Opinions, Preferences & Polite Disagreement — confirm teaching language and approve HakpWDCIXTw
+- Module 02: Spontaneous Everyday Conversations & Social Ease / Class 11: Opinions, Preferences & Polite Disagreement — confirm teaching language and approve _YcieLPD5hQ
+- Module 02: Spontaneous Everyday Conversations & Social Ease / Class 11: Opinions, Preferences & Polite Disagreement — confirm teaching language and approve I1GWT0Oosp8
+- Module 02: Spontaneous Everyday Conversations & Social Ease / Class 12: Making Plans, Invitations & Responding — review teaching language, topic coverage and playlist quality.
+- Module 02: Spontaneous Everyday Conversations & Social Ease / Class 12: Making Plans, Invitations & Responding — confirm teaching language and approve JQmQ2iM1StY
+- Module 02: Spontaneous Everyday Conversations & Social Ease / Class 12: Making Plans, Invitations & Responding — confirm teaching language and approve JT0FKgE-qPI
+- Module 02: Spontaneous Everyday Conversations & Social Ease / Class 12: Making Plans, Invitations & Responding — confirm teaching language and approve uW4UQ4vXCDs
+- Module 02: Spontaneous Everyday Conversations & Social Ease / Class 12: Making Plans, Invitations & Responding — confirm teaching language and approve NENNLF3-1GM
+- Module 02: Spontaneous Everyday Conversations & Social Ease / Class 12: Making Plans, Invitations & Responding — confirm teaching language and approve Qw7S_3lwjEQ
+- Module 02: Spontaneous Everyday Conversations & Social Ease / Class 13: Social Confidence, Turn-Taking & Repair — review teaching language, topic coverage and playlist quality.
+- Module 02: Spontaneous Everyday Conversations & Social Ease / Class 13: Social Confidence, Turn-Taking & Repair — confirm teaching language and approve H0-WsCoh7oc
+- Module 02: Spontaneous Everyday Conversations & Social Ease / Class 13: Social Confidence, Turn-Taking & Repair — confirm teaching language and approve Z_N58FAnhqI
+- Module 02: Spontaneous Everyday Conversations & Social Ease / Class 13: Social Confidence, Turn-Taking & Repair — confirm teaching language and approve _HIGukY0mKg
+- Module 02: Spontaneous Everyday Conversations & Social Ease / Class 13: Social Confidence, Turn-Taking & Repair — confirm teaching language and approve qBqm2qzFhyA
+- Module 02: Spontaneous Everyday Conversations & Social Ease / Class 13: Social Confidence, Turn-Taking & Repair — confirm teaching language and approve 2PyPzbBSP4U
+- Module 02: Spontaneous Everyday Conversations & Social Ease / Class 13: Social Confidence, Turn-Taking & Repair — confirm teaching language and approve WQRI5W5CboI
+- Module 02: Spontaneous Everyday Conversations & Social Ease / Class 14: Story Snippets: Sharing Experiences in Conversation — review teaching language, topic coverage and playlist quality.
+- Module 02: Spontaneous Everyday Conversations & Social Ease / Class 14: Story Snippets: Sharing Experiences in Conversation — confirm teaching language and approve gBXS0idf5DE
+- Module 02: Spontaneous Everyday Conversations & Social Ease / Class 14: Story Snippets: Sharing Experiences in Conversation — confirm teaching language and approve ZkqV4i-IbIY
+- Module 02: Spontaneous Everyday Conversations & Social Ease / Class 14: Story Snippets: Sharing Experiences in Conversation — confirm teaching language and approve AFmKq8PlP74
+- Module 02: Spontaneous Everyday Conversations & Social Ease / Class 14: Story Snippets: Sharing Experiences in Conversation — confirm teaching language and approve NeTJRCycYXQ
+- Module 02: Spontaneous Everyday Conversations & Social Ease / Class 14: Story Snippets: Sharing Experiences in Conversation — confirm teaching language and approve 4OlTWMfIQ8U
+- Module 02: Spontaneous Everyday Conversations & Social Ease / Class 14: Story Snippets: Sharing Experiences in Conversation — confirm teaching language and approve 9V-deXhzLUA
+- Module 02: Spontaneous Everyday Conversations & Social Ease / Class 15: Everyday Conversation Simulation & Milestone 01 Recording — review teaching language, topic coverage and playlist quality.
+- Module 02: Spontaneous Everyday Conversations & Social Ease / Class 15: Everyday Conversation Simulation & Milestone 01 Recording — confirm teaching language and approve LyeB2WJRZm4
+- Module 02: Spontaneous Everyday Conversations & Social Ease / Class 15: Everyday Conversation Simulation & Milestone 01 Recording — confirm teaching language and approve RbbH_MyiTWY
+- Module 02: Spontaneous Everyday Conversations & Social Ease / Class 15: Everyday Conversation Simulation & Milestone 01 Recording — confirm teaching language and approve AUZNmbKoKoE
+- Module 02: Spontaneous Everyday Conversations & Social Ease / Class 15: Everyday Conversation Simulation & Milestone 01 Recording — confirm teaching language and approve r09p4GgZs38
+- Module 02: Spontaneous Everyday Conversations & Social Ease / Class 15: Everyday Conversation Simulation & Milestone 01 Recording — confirm teaching language and approve Z9L0NkaTnik
+- Module 02: Spontaneous Everyday Conversations & Social Ease / Class 15: Everyday Conversation Simulation & Milestone 01 Recording — confirm teaching language and approve CrmdLuKOcb0
+- Module 02: Spontaneous Everyday Conversations & Social Ease / Module 02 Quiz: Spontaneous Everyday Conversations & Social Ease (90% Gate) — review the draft questions and confirm their educational accuracy.
+- Module 03: Engaging Storytelling & Narrative Fluency / Class 16: Story Structure: Hook, Context, Build-Up & Punchline — review teaching language, topic coverage and playlist quality.
+- Module 03: Engaging Storytelling & Narrative Fluency / Class 16: Story Structure: Hook, Context, Build-Up & Punchline — confirm teaching language and approve onXi_mjMRPY
+- Module 03: Engaging Storytelling & Narrative Fluency / Class 16: Story Structure: Hook, Context, Build-Up & Punchline — confirm teaching language and approve wupegQjQXZo
+- Module 03: Engaging Storytelling & Narrative Fluency / Class 16: Story Structure: Hook, Context, Build-Up & Punchline — confirm teaching language and approve 3Kcy0MK2nYY
+- Module 03: Engaging Storytelling & Narrative Fluency / Class 16: Story Structure: Hook, Context, Build-Up & Punchline — confirm teaching language and approve npsJwLk5vjU
+- Module 03: Engaging Storytelling & Narrative Fluency / Class 17: Past Tenses for Vivid Storytelling — review teaching language, topic coverage and playlist quality.
+- Module 03: Engaging Storytelling & Narrative Fluency / Class 17: Past Tenses for Vivid Storytelling — confirm teaching language and approve RP1PTU44Xxk
+- Module 03: Engaging Storytelling & Narrative Fluency / Class 17: Past Tenses for Vivid Storytelling — confirm teaching language and approve Jjj5-KnpdIQ
+- Module 03: Engaging Storytelling & Narrative Fluency / Class 17: Past Tenses for Vivid Storytelling — confirm teaching language and approve xZ0cdZG1PfI
+- Module 03: Engaging Storytelling & Narrative Fluency / Class 17: Past Tenses for Vivid Storytelling — confirm teaching language and approve lHwAg_CEXVs
+- Module 03: Engaging Storytelling & Narrative Fluency / Class 17: Past Tenses for Vivid Storytelling — confirm teaching language and approve uV_4AfGuCVU
+- Module 03: Engaging Storytelling & Narrative Fluency / Class 17: Past Tenses for Vivid Storytelling — confirm teaching language and approve kXsd25D25HI
+- Module 03: Engaging Storytelling & Narrative Fluency / Class 18: Adding Detail, Emotion & Sensory Language — review teaching language, topic coverage and playlist quality.
+- Module 03: Engaging Storytelling & Narrative Fluency / Class 18: Adding Detail, Emotion & Sensory Language — confirm teaching language and approve DjKCXBHvMQw
+- Module 03: Engaging Storytelling & Narrative Fluency / Class 18: Adding Detail, Emotion & Sensory Language — confirm teaching language and approve rxVAFAvKUlc
+- Module 03: Engaging Storytelling & Narrative Fluency / Class 18: Adding Detail, Emotion & Sensory Language — confirm teaching language and approve nec6ozGJli0
+- Module 03: Engaging Storytelling & Narrative Fluency / Class 18: Adding Detail, Emotion & Sensory Language — confirm teaching language and approve pHdzv1NfZRM
+- Module 03: Engaging Storytelling & Narrative Fluency / Class 18: Adding Detail, Emotion & Sensory Language — confirm teaching language and approve P-PSlizktNU
+- Module 03: Engaging Storytelling & Narrative Fluency / Class 18: Adding Detail, Emotion & Sensory Language — confirm teaching language and approve g-SoYFXk0A8
+- Module 03: Engaging Storytelling & Narrative Fluency / Class 19: Pacing, Pauses & Dramatic Delivery — review teaching language, topic coverage and playlist quality.
+- Module 03: Engaging Storytelling & Narrative Fluency / Class 19: Pacing, Pauses & Dramatic Delivery — confirm teaching language and approve IKUWcrVGrZE
+- Module 03: Engaging Storytelling & Narrative Fluency / Class 19: Pacing, Pauses & Dramatic Delivery — confirm teaching language and approve aIL2u5EWa7M
+- Module 03: Engaging Storytelling & Narrative Fluency / Class 19: Pacing, Pauses & Dramatic Delivery — confirm teaching language and approve 5zHOurCfqXY
+- Module 03: Engaging Storytelling & Narrative Fluency / Class 19: Pacing, Pauses & Dramatic Delivery — confirm teaching language and approve s1VdK99kU38
+- Module 03: Engaging Storytelling & Narrative Fluency / Class 19: Pacing, Pauses & Dramatic Delivery — confirm teaching language and approve GkiYLBDIcIg
+- Module 03: Engaging Storytelling & Narrative Fluency / Class 19: Pacing, Pauses & Dramatic Delivery — confirm teaching language and approve LP3T7BOpW7M
+- Module 03: Engaging Storytelling & Narrative Fluency / Class 20: Funny, Inspiring & Personal Stories — review teaching language, topic coverage and playlist quality.
+- Module 03: Engaging Storytelling & Narrative Fluency / Class 20: Funny, Inspiring & Personal Stories — confirm teaching language and approve kCeYggdUM4M
+- Module 03: Engaging Storytelling & Narrative Fluency / Class 20: Funny, Inspiring & Personal Stories — confirm teaching language and approve kUU9b9Mhk2U
+- Module 03: Engaging Storytelling & Narrative Fluency / Class 20: Funny, Inspiring & Personal Stories — confirm teaching language and approve p9KWSh06Wuo
+- Module 03: Engaging Storytelling & Narrative Fluency / Class 20: Funny, Inspiring & Personal Stories — confirm teaching language and approve 82TU1epxJLU
+- Module 03: Engaging Storytelling & Narrative Fluency / Class 20: Funny, Inspiring & Personal Stories — confirm teaching language and approve 4e9pSFN795U
+- Module 03: Engaging Storytelling & Narrative Fluency / Class 20: Funny, Inspiring & Personal Stories — confirm teaching language and approve WQCS2LDx0ow
+- Module 03: Engaging Storytelling & Narrative Fluency / Class 21: Active Listening & Follow-Up Story Questions — review teaching language, topic coverage and playlist quality.
+- Module 03: Engaging Storytelling & Narrative Fluency / Class 21: Active Listening & Follow-Up Story Questions — confirm teaching language and approve y3Zd3CRQWUk
+- Module 03: Engaging Storytelling & Narrative Fluency / Class 21: Active Listening & Follow-Up Story Questions — confirm teaching language and approve fFgLVaYpDzM
+- Module 03: Engaging Storytelling & Narrative Fluency / Class 21: Active Listening & Follow-Up Story Questions — confirm teaching language and approve j3dGWMGa3uU
+- Module 03: Engaging Storytelling & Narrative Fluency / Class 21: Active Listening & Follow-Up Story Questions — confirm teaching language and approve 9rY3Nkyf4L0
+- Module 03: Engaging Storytelling & Narrative Fluency / Class 21: Active Listening & Follow-Up Story Questions — confirm teaching language and approve YJJ75-Mfk_M
+- Module 03: Engaging Storytelling & Narrative Fluency / Class 21: Active Listening & Follow-Up Story Questions — confirm teaching language and approve oJAi0w8eHpQ
+- Module 03: Engaging Storytelling & Narrative Fluency / Class 22: Storytelling Showcase & Peer Feedback — review teaching language, topic coverage and playlist quality.
+- Module 03: Engaging Storytelling & Narrative Fluency / Class 22: Storytelling Showcase & Peer Feedback — confirm teaching language and approve CLdbTlgRB1M
+- Module 03: Engaging Storytelling & Narrative Fluency / Class 22: Storytelling Showcase & Peer Feedback — confirm teaching language and approve nSoQradJmwQ
+- Module 03: Engaging Storytelling & Narrative Fluency / Class 22: Storytelling Showcase & Peer Feedback — confirm teaching language and approve 4VEb4VE04-w
+- Module 03: Engaging Storytelling & Narrative Fluency / Class 22: Storytelling Showcase & Peer Feedback — confirm teaching language and approve 5cLK7SxO5Zg
+- Module 03: Engaging Storytelling & Narrative Fluency / Class 22: Storytelling Showcase & Peer Feedback — confirm teaching language and approve Ls8ZiSAQY5I
+- Module 03: Engaging Storytelling & Narrative Fluency / Class 22: Storytelling Showcase & Peer Feedback — confirm teaching language and approve Ei93bynGIBw
+- Module 03: Engaging Storytelling & Narrative Fluency / Module 03 Quiz: Engaging Storytelling & Narrative Fluency (90% Gate) — review the draft questions and confirm their educational accuracy.
+- Module 04: Opinions, Debates, Persuasion & Global Accents / Class 23: Signposting Opinions Clearly — review teaching language, topic coverage and playlist quality.
+- Module 04: Opinions, Debates, Persuasion & Global Accents / Class 23: Signposting Opinions Clearly — confirm teaching language and approve BcWHKyNhhK4
+- Module 04: Opinions, Debates, Persuasion & Global Accents / Class 23: Signposting Opinions Clearly — confirm teaching language and approve Rg0DxPO1D4M
+- Module 04: Opinions, Debates, Persuasion & Global Accents / Class 23: Signposting Opinions Clearly — confirm teaching language and approve DrLfR2lzEkg
+- Module 04: Opinions, Debates, Persuasion & Global Accents / Class 23: Signposting Opinions Clearly — confirm teaching language and approve H6zzIBa36Mo
+- Module 04: Opinions, Debates, Persuasion & Global Accents / Class 23: Signposting Opinions Clearly — confirm teaching language and approve 4KHt3NFJp8o
+- Module 04: Opinions, Debates, Persuasion & Global Accents / Class 23: Signposting Opinions Clearly — confirm teaching language and approve OH3rUj3vfNc
+- Module 04: Opinions, Debates, Persuasion & Global Accents / Class 24: Compare, Contrast & Evaluate Ideas — review teaching language, topic coverage and playlist quality.
+- Module 04: Opinions, Debates, Persuasion & Global Accents / Class 24: Compare, Contrast & Evaluate Ideas — confirm teaching language and approve b7VoWnANjvk
+- Module 04: Opinions, Debates, Persuasion & Global Accents / Class 24: Compare, Contrast & Evaluate Ideas — confirm teaching language and approve uCbva2g_8dw
+- Module 04: Opinions, Debates, Persuasion & Global Accents / Class 24: Compare, Contrast & Evaluate Ideas — confirm teaching language and approve D9aJ8ZulIn0
+- Module 04: Opinions, Debates, Persuasion & Global Accents / Class 24: Compare, Contrast & Evaluate Ideas — confirm teaching language and approve qZfHEviEHNI
+- Module 04: Opinions, Debates, Persuasion & Global Accents / Class 24: Compare, Contrast & Evaluate Ideas — confirm teaching language and approve ZV04bRcz9_g
+- Module 04: Opinions, Debates, Persuasion & Global Accents / Class 24: Compare, Contrast & Evaluate Ideas — confirm teaching language and approve Qdseb-luGzo
+- Module 04: Opinions, Debates, Persuasion & Global Accents / Class 25: Persuasion, Evidence & Counterarguments — review teaching language, topic coverage and playlist quality.
+- Module 04: Opinions, Debates, Persuasion & Global Accents / Class 25: Persuasion, Evidence & Counterarguments — confirm teaching language and approve 1BMnv2ojkLo
+- Module 04: Opinions, Debates, Persuasion & Global Accents / Class 25: Persuasion, Evidence & Counterarguments — confirm teaching language and approve VsUNuJR5v-k
+- Module 04: Opinions, Debates, Persuasion & Global Accents / Class 25: Persuasion, Evidence & Counterarguments — confirm teaching language and approve BNh7O7vbbGw
+- Module 04: Opinions, Debates, Persuasion & Global Accents / Class 25: Persuasion, Evidence & Counterarguments — confirm teaching language and approve ylH5emU7JRA
+- Module 04: Opinions, Debates, Persuasion & Global Accents / Class 25: Persuasion, Evidence & Counterarguments — confirm teaching language and approve XIh2obdPpOU
+- Module 04: Opinions, Debates, Persuasion & Global Accents / Class 25: Persuasion, Evidence & Counterarguments — confirm teaching language and approve NPl5Q8Ddg-s
+- Module 04: Opinions, Debates, Persuasion & Global Accents / Class 26: Debate Practice & Handling Pushback — review teaching language, topic coverage and playlist quality.
+- Module 04: Opinions, Debates, Persuasion & Global Accents / Class 26: Debate Practice & Handling Pushback — confirm teaching language and approve amJ7ApXR0tw
+- Module 04: Opinions, Debates, Persuasion & Global Accents / Class 26: Debate Practice & Handling Pushback — confirm teaching language and approve yBV3La0cNiM
+- Module 04: Opinions, Debates, Persuasion & Global Accents / Class 26: Debate Practice & Handling Pushback — confirm teaching language and approve tcrCVN6VLsA
+- Module 04: Opinions, Debates, Persuasion & Global Accents / Class 26: Debate Practice & Handling Pushback — confirm teaching language and approve lTkdDDNGvUg
+- Module 04: Opinions, Debates, Persuasion & Global Accents / Class 26: Debate Practice & Handling Pushback — confirm teaching language and approve X2_0tModWp4
+- Module 04: Opinions, Debates, Persuasion & Global Accents / Class 26: Debate Practice & Handling Pushback — confirm teaching language and approve tyZNJV7eZoU
+- Module 04: Opinions, Debates, Persuasion & Global Accents / Class 27: Global Accents: American, British & Indian English — review teaching language, topic coverage and playlist quality.
+- Module 04: Opinions, Debates, Persuasion & Global Accents / Class 27: Global Accents: American, British & Indian English — confirm teaching language and approve Aafhulxpbyo
+- Module 04: Opinions, Debates, Persuasion & Global Accents / Class 27: Global Accents: American, British & Indian English — confirm teaching language and approve F88Ix-sY4zE
+- Module 04: Opinions, Debates, Persuasion & Global Accents / Class 27: Global Accents: American, British & Indian English — confirm teaching language and approve ywh_EVepX5Y
+- Module 04: Opinions, Debates, Persuasion & Global Accents / Class 27: Global Accents: American, British & Indian English — confirm teaching language and approve x-VWlyj1n78
+- Module 04: Opinions, Debates, Persuasion & Global Accents / Class 27: Global Accents: American, British & Indian English — confirm teaching language and approve 60C5R37oSKM
+- Module 04: Opinions, Debates, Persuasion & Global Accents / Class 27: Global Accents: American, British & Indian English — confirm teaching language and approve z-rz8H8_XWo
+- Module 04: Opinions, Debates, Persuasion & Global Accents / Class 28: Understanding Fast Speech & Connected Speech — review teaching language, topic coverage and playlist quality.
+- Module 04: Opinions, Debates, Persuasion & Global Accents / Class 28: Understanding Fast Speech & Connected Speech — confirm teaching language and approve TpplCqoJuEo
+- Module 04: Opinions, Debates, Persuasion & Global Accents / Class 28: Understanding Fast Speech & Connected Speech — confirm teaching language and approve 31-xVBwGNDY
+- Module 04: Opinions, Debates, Persuasion & Global Accents / Class 28: Understanding Fast Speech & Connected Speech — confirm teaching language and approve p1reZ75Dn8c
+- Module 04: Opinions, Debates, Persuasion & Global Accents / Class 28: Understanding Fast Speech & Connected Speech — confirm teaching language and approve aEB5CEsfLJI
+- Module 04: Opinions, Debates, Persuasion & Global Accents / Class 28: Understanding Fast Speech & Connected Speech — confirm teaching language and approve ghO4BqzKQTE
+- Module 04: Opinions, Debates, Persuasion & Global Accents / Class 28: Understanding Fast Speech & Connected Speech — confirm teaching language and approve JtSagQoXdZI
+- Module 04: Opinions, Debates, Persuasion & Global Accents / Class 29: Listening for Gist, Detail & Inference — review teaching language, topic coverage and playlist quality.
+- Module 04: Opinions, Debates, Persuasion & Global Accents / Class 29: Listening for Gist, Detail & Inference — confirm teaching language and approve r-0ocCg4kR4
+- Module 04: Opinions, Debates, Persuasion & Global Accents / Class 29: Listening for Gist, Detail & Inference — confirm teaching language and approve Bhx4mi649YQ
+- Module 04: Opinions, Debates, Persuasion & Global Accents / Class 29: Listening for Gist, Detail & Inference — confirm teaching language and approve bSx6Zg9Ibgw
+- Module 04: Opinions, Debates, Persuasion & Global Accents / Class 29: Listening for Gist, Detail & Inference — confirm teaching language and approve CJk_v6dhjX0
+- Module 04: Opinions, Debates, Persuasion & Global Accents / Class 29: Listening for Gist, Detail & Inference — confirm teaching language and approve 3ozZnT72XbM
+- Module 04: Opinions, Debates, Persuasion & Global Accents / Class 29: Listening for Gist, Detail & Inference — confirm teaching language and approve GCaOatGXsc4
+- Module 04: Opinions, Debates, Persuasion & Global Accents / Class 30: Opinion Debate Showcase & Milestone 02 Recording — review teaching language, topic coverage and playlist quality.
+- Module 04: Opinions, Debates, Persuasion & Global Accents / Class 30: Opinion Debate Showcase & Milestone 02 Recording — confirm teaching language and approve RBhjYrudzf4
+- Module 04: Opinions, Debates, Persuasion & Global Accents / Class 30: Opinion Debate Showcase & Milestone 02 Recording — confirm teaching language and approve fa2W8VFdLU4
+- Module 04: Opinions, Debates, Persuasion & Global Accents / Class 30: Opinion Debate Showcase & Milestone 02 Recording — confirm teaching language and approve pSlmTDrfXBw
+- Module 04: Opinions, Debates, Persuasion & Global Accents / Class 30: Opinion Debate Showcase & Milestone 02 Recording — confirm teaching language and approve 56yoRLjT-xo
+- Module 04: Opinions, Debates, Persuasion & Global Accents / Class 30: Opinion Debate Showcase & Milestone 02 Recording — confirm teaching language and approve dbrvL9Y8H6A
+- Module 04: Opinions, Debates, Persuasion & Global Accents / Class 30: Opinion Debate Showcase & Milestone 02 Recording — confirm teaching language and approve QEEpn0YZ78s
+- Module 04: Opinions, Debates, Persuasion & Global Accents / Module 04 Quiz: Opinions, Debates, Persuasion & Global Accents (90% Gate) — review the draft questions and confirm their educational accuracy.
+- Module 05: Phone Calls, Video Meetings & High-Stakes Clarity / Class 31: Phone Calls: Openers, Spelling & Numbers — review teaching language, topic coverage and playlist quality.
+- Module 05: Phone Calls, Video Meetings & High-Stakes Clarity / Class 31: Phone Calls: Openers, Spelling & Numbers — confirm teaching language and approve P4Ph0Ct5HXc
+- Module 05: Phone Calls, Video Meetings & High-Stakes Clarity / Class 31: Phone Calls: Openers, Spelling & Numbers — confirm teaching language and approve N6vk16qzWZM
+- Module 05: Phone Calls, Video Meetings & High-Stakes Clarity / Class 31: Phone Calls: Openers, Spelling & Numbers — confirm teaching language and approve 7VM_Dd8-s_k
+- Module 05: Phone Calls, Video Meetings & High-Stakes Clarity / Class 31: Phone Calls: Openers, Spelling & Numbers — confirm teaching language and approve vPgNhHkH_f4
+- Module 05: Phone Calls, Video Meetings & High-Stakes Clarity / Class 31: Phone Calls: Openers, Spelling & Numbers — confirm teaching language and approve uchyV9lR6vk
+- Module 05: Phone Calls, Video Meetings & High-Stakes Clarity / Class 31: Phone Calls: Openers, Spelling & Numbers — confirm teaching language and approve 2L7g-qlhVco
+- Module 05: Phone Calls, Video Meetings & High-Stakes Clarity / Class 32: Clarity on Bad Connections & Rephrasing — review teaching language, topic coverage and playlist quality.
+- Module 05: Phone Calls, Video Meetings & High-Stakes Clarity / Class 32: Clarity on Bad Connections & Rephrasing — confirm teaching language and approve GgWoaIm2L_c
+- Module 05: Phone Calls, Video Meetings & High-Stakes Clarity / Class 32: Clarity on Bad Connections & Rephrasing — confirm teaching language and approve ENCnqouZgyQ
+- Module 05: Phone Calls, Video Meetings & High-Stakes Clarity / Class 32: Clarity on Bad Connections & Rephrasing — confirm teaching language and approve O3FxqzyTdhk
+- Module 05: Phone Calls, Video Meetings & High-Stakes Clarity / Class 32: Clarity on Bad Connections & Rephrasing — confirm teaching language and approve ubq2D8ESXyw
+- Module 05: Phone Calls, Video Meetings & High-Stakes Clarity / Class 32: Clarity on Bad Connections & Rephrasing — confirm teaching language and approve 8Sgu2v8xwDI
+- Module 05: Phone Calls, Video Meetings & High-Stakes Clarity / Class 33: Video Meetings: Agenda, Updates & Interruptions — review teaching language, topic coverage and playlist quality.
+- Module 05: Phone Calls, Video Meetings & High-Stakes Clarity / Class 33: Video Meetings: Agenda, Updates & Interruptions — confirm teaching language and approve O3kg_dWkmCA
+- Module 05: Phone Calls, Video Meetings & High-Stakes Clarity / Class 33: Video Meetings: Agenda, Updates & Interruptions — confirm teaching language and approve eh4M5Rviw04
+- Module 05: Phone Calls, Video Meetings & High-Stakes Clarity / Class 33: Video Meetings: Agenda, Updates & Interruptions — confirm teaching language and approve ni4PYWeBdBo
+- Module 05: Phone Calls, Video Meetings & High-Stakes Clarity / Class 33: Video Meetings: Agenda, Updates & Interruptions — confirm teaching language and approve LhtOaeMztBc
+- Module 05: Phone Calls, Video Meetings & High-Stakes Clarity / Class 33: Video Meetings: Agenda, Updates & Interruptions — confirm teaching language and approve kDXfNjwABXw
+- Module 05: Phone Calls, Video Meetings & High-Stakes Clarity / Class 33: Video Meetings: Agenda, Updates & Interruptions — confirm teaching language and approve vA-E7ryacmI
+- Module 05: Phone Calls, Video Meetings & High-Stakes Clarity / Class 34: Presenting Numbers, Data & Updates Concisely — review teaching language, topic coverage and playlist quality.
+- Module 05: Phone Calls, Video Meetings & High-Stakes Clarity / Class 34: Presenting Numbers, Data & Updates Concisely — confirm teaching language and approve e4kYvMEQU3w
+- Module 05: Phone Calls, Video Meetings & High-Stakes Clarity / Class 34: Presenting Numbers, Data & Updates Concisely — confirm teaching language and approve gYc6XaVQu1M
+- Module 05: Phone Calls, Video Meetings & High-Stakes Clarity / Class 34: Presenting Numbers, Data & Updates Concisely — confirm teaching language and approve BMU4NnG_zNk
+- Module 05: Phone Calls, Video Meetings & High-Stakes Clarity / Class 34: Presenting Numbers, Data & Updates Concisely — confirm teaching language and approve MYo2PNoDKYQ
+- Module 05: Phone Calls, Video Meetings & High-Stakes Clarity / Class 34: Presenting Numbers, Data & Updates Concisely — confirm teaching language and approve OFQq3S64MLQ
+- Module 05: Phone Calls, Video Meetings & High-Stakes Clarity / Class 34: Presenting Numbers, Data & Updates Concisely — confirm teaching language and approve JMTBQ7yxbpI
+- Module 05: Phone Calls, Video Meetings & High-Stakes Clarity / Class 35: High-Stakes Clarity: Requests, Deadlines & Follow-Ups — review teaching language, topic coverage and playlist quality.
+- Module 05: Phone Calls, Video Meetings & High-Stakes Clarity / Class 35: High-Stakes Clarity: Requests, Deadlines & Follow-Ups — confirm teaching language and approve wpnKfrKqGZU
+- Module 05: Phone Calls, Video Meetings & High-Stakes Clarity / Class 35: High-Stakes Clarity: Requests, Deadlines & Follow-Ups — confirm teaching language and approve mgVM3JV80gs
+- Module 05: Phone Calls, Video Meetings & High-Stakes Clarity / Class 35: High-Stakes Clarity: Requests, Deadlines & Follow-Ups — confirm teaching language and approve qrps2GSCb90
+- Module 05: Phone Calls, Video Meetings & High-Stakes Clarity / Class 35: High-Stakes Clarity: Requests, Deadlines & Follow-Ups — confirm teaching language and approve yAMQtvnqP4g
+- Module 05: Phone Calls, Video Meetings & High-Stakes Clarity / Class 35: High-Stakes Clarity: Requests, Deadlines & Follow-Ups — confirm teaching language and approve VSP0cqauWo4
+- Module 05: Phone Calls, Video Meetings & High-Stakes Clarity / Class 36: Handling Problems, Complaints & Solutions — review teaching language, topic coverage and playlist quality.
+- Module 05: Phone Calls, Video Meetings & High-Stakes Clarity / Class 36: Handling Problems, Complaints & Solutions — confirm teaching language and approve S0QjW5aeR74
+- Module 05: Phone Calls, Video Meetings & High-Stakes Clarity / Class 36: Handling Problems, Complaints & Solutions — confirm teaching language and approve ilsU45d27uQ
+- Module 05: Phone Calls, Video Meetings & High-Stakes Clarity / Class 36: Handling Problems, Complaints & Solutions — confirm teaching language and approve eFBobnguI68
+- Module 05: Phone Calls, Video Meetings & High-Stakes Clarity / Class 36: Handling Problems, Complaints & Solutions — confirm teaching language and approve yVXUuagWO2M
+- Module 05: Phone Calls, Video Meetings & High-Stakes Clarity / Class 36: Handling Problems, Complaints & Solutions — confirm teaching language and approve MUceNIWmxCk
+- Module 05: Phone Calls, Video Meetings & High-Stakes Clarity / Class 37: Mock Phone Call & Meeting Simulation — review teaching language, topic coverage and playlist quality.
+- Module 05: Phone Calls, Video Meetings & High-Stakes Clarity / Class 37: Mock Phone Call & Meeting Simulation — confirm teaching language and approve CKBIobXLrrc
+- Module 05: Phone Calls, Video Meetings & High-Stakes Clarity / Class 37: Mock Phone Call & Meeting Simulation — confirm teaching language and approve NEKZFA7L7Lg
+- Module 05: Phone Calls, Video Meetings & High-Stakes Clarity / Class 37: Mock Phone Call & Meeting Simulation — confirm teaching language and approve APyOhVKLTwQ
+- Module 05: Phone Calls, Video Meetings & High-Stakes Clarity / Class 37: Mock Phone Call & Meeting Simulation — confirm teaching language and approve 8hCk7xEzG0I
+- Module 05: Phone Calls, Video Meetings & High-Stakes Clarity / Class 37: Mock Phone Call & Meeting Simulation — confirm teaching language and approve 9enEDi_QHpI
+- Module 05: Phone Calls, Video Meetings & High-Stakes Clarity / Class 37: Mock Phone Call & Meeting Simulation — confirm teaching language and approve -H1kkiCfX-o
+- Module 05: Phone Calls, Video Meetings & High-Stakes Clarity / Module 05 Quiz: Phone Calls, Video Meetings & High-Stakes Clarity (90% Gate) — review the draft questions and confirm their educational accuracy.
+- Module 06: Idiomatic Fluency, Cultural Nuance & Persuasive Writing / Class 38: Everyday Idioms & Natural Expressions — review teaching language, topic coverage and playlist quality.
+- Module 06: Idiomatic Fluency, Cultural Nuance & Persuasive Writing / Class 38: Everyday Idioms & Natural Expressions — confirm teaching language and approve oekK5PZxVAk
+- Module 06: Idiomatic Fluency, Cultural Nuance & Persuasive Writing / Class 38: Everyday Idioms & Natural Expressions — confirm teaching language and approve tHNQfEeLN7c
+- Module 06: Idiomatic Fluency, Cultural Nuance & Persuasive Writing / Class 38: Everyday Idioms & Natural Expressions — confirm teaching language and approve o1i_-MPSnyg
+- Module 06: Idiomatic Fluency, Cultural Nuance & Persuasive Writing / Class 38: Everyday Idioms & Natural Expressions — confirm teaching language and approve 8qXHgu0phJ0
+- Module 06: Idiomatic Fluency, Cultural Nuance & Persuasive Writing / Class 38: Everyday Idioms & Natural Expressions — confirm teaching language and approve ipDxpT87gmw
+- Module 06: Idiomatic Fluency, Cultural Nuance & Persuasive Writing / Class 39: Phrasal Verbs for Daily & Professional Life — review teaching language, topic coverage and playlist quality.
+- Module 06: Idiomatic Fluency, Cultural Nuance & Persuasive Writing / Class 39: Phrasal Verbs for Daily & Professional Life — confirm teaching language and approve wZ6NKQtzSZI
+- Module 06: Idiomatic Fluency, Cultural Nuance & Persuasive Writing / Class 39: Phrasal Verbs for Daily & Professional Life — confirm teaching language and approve V_CRuQipoWw
+- Module 06: Idiomatic Fluency, Cultural Nuance & Persuasive Writing / Class 39: Phrasal Verbs for Daily & Professional Life — confirm teaching language and approve RuaX9qQEIjk
+- Module 06: Idiomatic Fluency, Cultural Nuance & Persuasive Writing / Class 39: Phrasal Verbs for Daily & Professional Life — confirm teaching language and approve scM-NaZrXQc
+- Module 06: Idiomatic Fluency, Cultural Nuance & Persuasive Writing / Class 39: Phrasal Verbs for Daily & Professional Life — confirm teaching language and approve M0AVadkh-mY
+- Module 06: Idiomatic Fluency, Cultural Nuance & Persuasive Writing / Class 39: Phrasal Verbs for Daily & Professional Life — confirm teaching language and approve GAjH3YPhWAk
+- Module 06: Idiomatic Fluency, Cultural Nuance & Persuasive Writing / Class 40: Cultural Nuance, Politeness & Register — review teaching language, topic coverage and playlist quality.
+- Module 06: Idiomatic Fluency, Cultural Nuance & Persuasive Writing / Class 40: Cultural Nuance, Politeness & Register — confirm teaching language and approve 2FOptwGnD8I
+- Module 06: Idiomatic Fluency, Cultural Nuance & Persuasive Writing / Class 40: Cultural Nuance, Politeness & Register — confirm teaching language and approve eJ0vo1geq5Y
+- Module 06: Idiomatic Fluency, Cultural Nuance & Persuasive Writing / Class 40: Cultural Nuance, Politeness & Register — confirm teaching language and approve C_rXbgS_ESM
+- Module 06: Idiomatic Fluency, Cultural Nuance & Persuasive Writing / Class 40: Cultural Nuance, Politeness & Register — confirm teaching language and approve 6e4CqURUD2E
+- Module 06: Idiomatic Fluency, Cultural Nuance & Persuasive Writing / Class 40: Cultural Nuance, Politeness & Register — confirm teaching language and approve DTUBWoi1lVI
+- Module 06: Idiomatic Fluency, Cultural Nuance & Persuasive Writing / Class 40: Cultural Nuance, Politeness & Register — confirm teaching language and approve l17WHpDQpaM
+- Module 06: Idiomatic Fluency, Cultural Nuance & Persuasive Writing / Class 41: Persuasive Email & Message Writing — review teaching language, topic coverage and playlist quality.
+- Module 06: Idiomatic Fluency, Cultural Nuance & Persuasive Writing / Class 41: Persuasive Email & Message Writing — confirm teaching language and approve rgjMfUVVK6U
+- Module 06: Idiomatic Fluency, Cultural Nuance & Persuasive Writing / Class 41: Persuasive Email & Message Writing — confirm teaching language and approve moIucWGgvMc
+- Module 06: Idiomatic Fluency, Cultural Nuance & Persuasive Writing / Class 41: Persuasive Email & Message Writing — confirm teaching language and approve tdmXqGVQZhA
+- Module 06: Idiomatic Fluency, Cultural Nuance & Persuasive Writing / Class 41: Persuasive Email & Message Writing — confirm teaching language and approve q0dkFO68cYA
+- Module 06: Idiomatic Fluency, Cultural Nuance & Persuasive Writing / Class 41: Persuasive Email & Message Writing — confirm teaching language and approve 3pz8KG0F9mc
+- Module 06: Idiomatic Fluency, Cultural Nuance & Persuasive Writing / Class 41: Persuasive Email & Message Writing — confirm teaching language and approve Nex0Yi1lEjs
+- Module 06: Idiomatic Fluency, Cultural Nuance & Persuasive Writing / Class 42: Storytelling in Writing & Personal Brand Posts — review teaching language, topic coverage and playlist quality.
+- Module 06: Idiomatic Fluency, Cultural Nuance & Persuasive Writing / Class 42: Storytelling in Writing & Personal Brand Posts — confirm teaching language and approve 7IFonlevMr4
+- Module 06: Idiomatic Fluency, Cultural Nuance & Persuasive Writing / Class 42: Storytelling in Writing & Personal Brand Posts — confirm teaching language and approve WNeHrEY7Oso
+- Module 06: Idiomatic Fluency, Cultural Nuance & Persuasive Writing / Class 42: Storytelling in Writing & Personal Brand Posts — confirm teaching language and approve 6gku-vSf9Rk
+- Module 06: Idiomatic Fluency, Cultural Nuance & Persuasive Writing / Class 42: Storytelling in Writing & Personal Brand Posts — confirm teaching language and approve 0UiPY-PGY0g
+- Module 06: Idiomatic Fluency, Cultural Nuance & Persuasive Writing / Class 42: Storytelling in Writing & Personal Brand Posts — confirm teaching language and approve huR0m_kzuG4
+- Module 06: Idiomatic Fluency, Cultural Nuance & Persuasive Writing / Class 42: Storytelling in Writing & Personal Brand Posts — confirm teaching language and approve 3OifaNzMjQk
+- Module 06: Idiomatic Fluency, Cultural Nuance & Persuasive Writing / Class 43: Editing for Clarity, Conciseness & Flow — review teaching language, topic coverage and playlist quality.
+- Module 06: Idiomatic Fluency, Cultural Nuance & Persuasive Writing / Class 43: Editing for Clarity, Conciseness & Flow — confirm teaching language and approve A0Lq9LAretU
+- Module 06: Idiomatic Fluency, Cultural Nuance & Persuasive Writing / Class 43: Editing for Clarity, Conciseness & Flow — confirm teaching language and approve 6cUxIOZhhLM
+- Module 06: Idiomatic Fluency, Cultural Nuance & Persuasive Writing / Class 43: Editing for Clarity, Conciseness & Flow — confirm teaching language and approve E6UcMcQp2dM
+- Module 06: Idiomatic Fluency, Cultural Nuance & Persuasive Writing / Class 43: Editing for Clarity, Conciseness & Flow — confirm teaching language and approve 8jVKYUm7J4A
+- Module 06: Idiomatic Fluency, Cultural Nuance & Persuasive Writing / Class 43: Editing for Clarity, Conciseness & Flow — confirm teaching language and approve z78ORZxE3Ko
+- Module 06: Idiomatic Fluency, Cultural Nuance & Persuasive Writing / Class 43: Editing for Clarity, Conciseness & Flow — confirm teaching language and approve ZY3w0FTB7IQ
+- Module 06: Idiomatic Fluency, Cultural Nuance & Persuasive Writing / Class 44: Humor, Metaphors & Wordplay — review teaching language, topic coverage and playlist quality.
+- Module 06: Idiomatic Fluency, Cultural Nuance & Persuasive Writing / Class 44: Humor, Metaphors & Wordplay — confirm teaching language and approve rzcbmr7ol6E
+- Module 06: Idiomatic Fluency, Cultural Nuance & Persuasive Writing / Class 44: Humor, Metaphors & Wordplay — confirm teaching language and approve tEGWeQ1FK8E
+- Module 06: Idiomatic Fluency, Cultural Nuance & Persuasive Writing / Class 44: Humor, Metaphors & Wordplay — confirm teaching language and approve HH8cfZMDphs
+- Module 06: Idiomatic Fluency, Cultural Nuance & Persuasive Writing / Class 44: Humor, Metaphors & Wordplay — confirm teaching language and approve mzJpSNyNXmA
+- Module 06: Idiomatic Fluency, Cultural Nuance & Persuasive Writing / Class 44: Humor, Metaphors & Wordplay — confirm teaching language and approve tU3kg_gw1gA
+- Module 06: Idiomatic Fluency, Cultural Nuance & Persuasive Writing / Class 44: Humor, Metaphors & Wordplay — confirm teaching language and approve ocdvXhsYqNs
+- Module 06: Idiomatic Fluency, Cultural Nuance & Persuasive Writing / Class 45: Idiomatic Fluency & Writing Showcase — review teaching language, topic coverage and playlist quality.
+- Module 06: Idiomatic Fluency, Cultural Nuance & Persuasive Writing / Class 45: Idiomatic Fluency & Writing Showcase — confirm teaching language and approve T2IeJwURA74
+- Module 06: Idiomatic Fluency, Cultural Nuance & Persuasive Writing / Class 45: Idiomatic Fluency & Writing Showcase — confirm teaching language and approve rQ0E4_cS3bw
+- Module 06: Idiomatic Fluency, Cultural Nuance & Persuasive Writing / Class 45: Idiomatic Fluency & Writing Showcase — confirm teaching language and approve 0yxcAphy_cU
+- Module 06: Idiomatic Fluency, Cultural Nuance & Persuasive Writing / Class 45: Idiomatic Fluency & Writing Showcase — confirm teaching language and approve SHLTsmQRWFY
+- Module 06: Idiomatic Fluency, Cultural Nuance & Persuasive Writing / Class 45: Idiomatic Fluency & Writing Showcase — confirm teaching language and approve 1hJOKm01F10
+- Module 06: Idiomatic Fluency, Cultural Nuance & Persuasive Writing / Class 45: Idiomatic Fluency & Writing Showcase — confirm teaching language and approve 9zmy7FIMDWU
+- Module 06: Idiomatic Fluency, Cultural Nuance & Persuasive Writing / Module 06 Quiz: Idiomatic Fluency, Cultural Nuance & Persuasive Writing (90% Gate) — review the draft questions and confirm their educational accuracy.
+- Module 07: Presentations, Interviews & Spontaneous Q&A / Class 46: Presentation Openers & Executive Presence — review teaching language, topic coverage and playlist quality.
+- Module 07: Presentations, Interviews & Spontaneous Q&A / Class 46: Presentation Openers & Executive Presence — confirm teaching language and approve fzIxD1jXn44
+- Module 07: Presentations, Interviews & Spontaneous Q&A / Class 46: Presentation Openers & Executive Presence — confirm teaching language and approve Ymoz4FxbZ5E
+- Module 07: Presentations, Interviews & Spontaneous Q&A / Class 46: Presentation Openers & Executive Presence — confirm teaching language and approve 5eAnuVzNV88
+- Module 07: Presentations, Interviews & Spontaneous Q&A / Class 46: Presentation Openers & Executive Presence — confirm teaching language and approve 04yDA4tk7W0
+- Module 07: Presentations, Interviews & Spontaneous Q&A / Class 46: Presentation Openers & Executive Presence — confirm teaching language and approve 0b8pH6Bdz3U
+- Module 07: Presentations, Interviews & Spontaneous Q&A / Class 47: Structuring Talks with Signposts & Transitions — review teaching language, topic coverage and playlist quality.
+- Module 07: Presentations, Interviews & Spontaneous Q&A / Class 47: Structuring Talks with Signposts & Transitions — confirm teaching language and approve LDTXW36b51o
+- Module 07: Presentations, Interviews & Spontaneous Q&A / Class 47: Structuring Talks with Signposts & Transitions — confirm teaching language and approve zGjv0hqKKAs
+- Module 07: Presentations, Interviews & Spontaneous Q&A / Class 47: Structuring Talks with Signposts & Transitions — confirm teaching language and approve MzFdq4aKPh4
+- Module 07: Presentations, Interviews & Spontaneous Q&A / Class 47: Structuring Talks with Signposts & Transitions — confirm teaching language and approve rEJjwEWyFqw
+- Module 07: Presentations, Interviews & Spontaneous Q&A / Class 47: Structuring Talks with Signposts & Transitions — confirm teaching language and approve H2WVdAlPBxM
+- Module 07: Presentations, Interviews & Spontaneous Q&A / Class 47: Structuring Talks with Signposts & Transitions — confirm teaching language and approve yiF9TN71jeI
+- Module 07: Presentations, Interviews & Spontaneous Q&A / Class 48: Slide Speak & Data Storytelling — review teaching language, topic coverage and playlist quality.
+- Module 07: Presentations, Interviews & Spontaneous Q&A / Class 48: Slide Speak & Data Storytelling — confirm teaching language and approve fu620eyVb80
+- Module 07: Presentations, Interviews & Spontaneous Q&A / Class 48: Slide Speak & Data Storytelling — confirm teaching language and approve CpKBwND4A1o
+- Module 07: Presentations, Interviews & Spontaneous Q&A / Class 48: Slide Speak & Data Storytelling — confirm teaching language and approve MWAA57dKgyc
+- Module 07: Presentations, Interviews & Spontaneous Q&A / Class 48: Slide Speak & Data Storytelling — confirm teaching language and approve AiblMDIJetY
+- Module 07: Presentations, Interviews & Spontaneous Q&A / Class 48: Slide Speak & Data Storytelling — confirm teaching language and approve 1y4DES_1DPo
+- Module 07: Presentations, Interviews & Spontaneous Q&A / Class 48: Slide Speak & Data Storytelling — confirm teaching language and approve aQxxH6XOM0U
+- Module 07: Presentations, Interviews & Spontaneous Q&A / Class 49: Interview Introductions & STAR Stories — review teaching language, topic coverage and playlist quality.
+- Module 07: Presentations, Interviews & Spontaneous Q&A / Class 49: Interview Introductions & STAR Stories — confirm teaching language and approve ge9QOO_F8Tg
+- Module 07: Presentations, Interviews & Spontaneous Q&A / Class 49: Interview Introductions & STAR Stories — confirm teaching language and approve ZQoybMUt2_0
+- Module 07: Presentations, Interviews & Spontaneous Q&A / Class 49: Interview Introductions & STAR Stories — confirm teaching language and approve 4Wp-GkoucT4
+- Module 07: Presentations, Interviews & Spontaneous Q&A / Class 49: Interview Introductions & STAR Stories — confirm teaching language and approve cPmXg4nYrpM
+- Module 07: Presentations, Interviews & Spontaneous Q&A / Class 49: Interview Introductions & STAR Stories — confirm teaching language and approve YfApgh2bBgU
+- Module 07: Presentations, Interviews & Spontaneous Q&A / Class 49: Interview Introductions & STAR Stories — confirm teaching language and approve fiPWkOVc77w
+- Module 07: Presentations, Interviews & Spontaneous Q&A / Class 50: Behavioral & Situational Interview Answers — review teaching language, topic coverage and playlist quality.
+- Module 07: Presentations, Interviews & Spontaneous Q&A / Class 50: Behavioral & Situational Interview Answers — confirm teaching language and approve H59ms8HCuQM
+- Module 07: Presentations, Interviews & Spontaneous Q&A / Class 50: Behavioral & Situational Interview Answers — confirm teaching language and approve FNAQwd7PSSE
+- Module 07: Presentations, Interviews & Spontaneous Q&A / Class 50: Behavioral & Situational Interview Answers — confirm teaching language and approve yidXECtZCOg
+- Module 07: Presentations, Interviews & Spontaneous Q&A / Class 50: Behavioral & Situational Interview Answers — confirm teaching language and approve bXnM9T3Tmfo
+- Module 07: Presentations, Interviews & Spontaneous Q&A / Class 50: Behavioral & Situational Interview Answers — confirm teaching language and approve mdWYB2XO0uI
+- Module 07: Presentations, Interviews & Spontaneous Q&A / Class 50: Behavioral & Situational Interview Answers — confirm teaching language and approve T2TwGYKxDFQ
+- Module 07: Presentations, Interviews & Spontaneous Q&A / Class 51: Spontaneous Q&A & Thinking on Your Feet — review teaching language, topic coverage and playlist quality.
+- Module 07: Presentations, Interviews & Spontaneous Q&A / Class 51: Spontaneous Q&A & Thinking on Your Feet — confirm teaching language and approve ZwyhiAw9p98
+- Module 07: Presentations, Interviews & Spontaneous Q&A / Class 51: Spontaneous Q&A & Thinking on Your Feet — confirm teaching language and approve LZOJGpukRTk
+- Module 07: Presentations, Interviews & Spontaneous Q&A / Class 51: Spontaneous Q&A & Thinking on Your Feet — confirm teaching language and approve Hvlc8WbgS9A
+- Module 07: Presentations, Interviews & Spontaneous Q&A / Class 51: Spontaneous Q&A & Thinking on Your Feet — confirm teaching language and approve 3UN6_LvLdsI
+- Module 07: Presentations, Interviews & Spontaneous Q&A / Class 51: Spontaneous Q&A & Thinking on Your Feet — confirm teaching language and approve 9vZIohgKQZQ
+- Module 07: Presentations, Interviews & Spontaneous Q&A / Class 51: Spontaneous Q&A & Thinking on Your Feet — confirm teaching language and approve G6iedPB8P78
+- Module 07: Presentations, Interviews & Spontaneous Q&A / Class 52: Presentation + Interview Simulation — review teaching language, topic coverage and playlist quality.
+- Module 07: Presentations, Interviews & Spontaneous Q&A / Class 52: Presentation + Interview Simulation — confirm teaching language and approve 0zW5trYrgvc
+- Module 07: Presentations, Interviews & Spontaneous Q&A / Class 52: Presentation + Interview Simulation — confirm teaching language and approve DZo68w5U_-8
+- Module 07: Presentations, Interviews & Spontaneous Q&A / Class 52: Presentation + Interview Simulation — confirm teaching language and approve srw4r3htm4U
+- Module 07: Presentations, Interviews & Spontaneous Q&A / Class 52: Presentation + Interview Simulation — confirm teaching language and approve SBjyu4xECSc
+- Module 07: Presentations, Interviews & Spontaneous Q&A / Class 52: Presentation + Interview Simulation — confirm teaching language and approve S41yi0QUicI
+- Module 07: Presentations, Interviews & Spontaneous Q&A / Class 52: Presentation + Interview Simulation — confirm teaching language and approve VOCxCPxEDFY
+- Module 07: Presentations, Interviews & Spontaneous Q&A / Module 07 Quiz: Presentations, Interviews & Spontaneous Q&A (90% Gate) — review the draft questions and confirm their educational accuracy.
+- Module 08: All-Round Natural Fluency Mastery & Graduation Capstone / Class 53: Advanced Vocabulary & Precision — review teaching language, topic coverage and playlist quality.
+- Module 08: All-Round Natural Fluency Mastery & Graduation Capstone / Class 53: Advanced Vocabulary & Precision — confirm teaching language and approve uLN6IdRtDhg
+- Module 08: All-Round Natural Fluency Mastery & Graduation Capstone / Class 53: Advanced Vocabulary & Precision — confirm teaching language and approve 6-Z26ffxZaw
+- Module 08: All-Round Natural Fluency Mastery & Graduation Capstone / Class 53: Advanced Vocabulary & Precision — confirm teaching language and approve yrUipfy1pLs
+- Module 08: All-Round Natural Fluency Mastery & Graduation Capstone / Class 53: Advanced Vocabulary & Precision — confirm teaching language and approve bMEMqjrupHk
+- Module 08: All-Round Natural Fluency Mastery & Graduation Capstone / Class 53: Advanced Vocabulary & Precision — confirm teaching language and approve hUqcqN-W9AE
+- Module 08: All-Round Natural Fluency Mastery & Graduation Capstone / Class 53: Advanced Vocabulary & Precision — confirm teaching language and approve bUyNH0R-R2Y
+- Module 08: All-Round Natural Fluency Mastery & Graduation Capstone / Class 54: Speed, Flow & Reducing Fillers — review teaching language, topic coverage and playlist quality.
+- Module 08: All-Round Natural Fluency Mastery & Graduation Capstone / Class 54: Speed, Flow & Reducing Fillers — confirm teaching language and approve cjcYjsvU1e0
+- Module 08: All-Round Natural Fluency Mastery & Graduation Capstone / Class 54: Speed, Flow & Reducing Fillers — confirm teaching language and approve PDI7QnP1eWM
+- Module 08: All-Round Natural Fluency Mastery & Graduation Capstone / Class 54: Speed, Flow & Reducing Fillers — confirm teaching language and approve -tubDR5XSRw
+- Module 08: All-Round Natural Fluency Mastery & Graduation Capstone / Class 54: Speed, Flow & Reducing Fillers — confirm teaching language and approve 4CL4jL9dSjE
+- Module 08: All-Round Natural Fluency Mastery & Graduation Capstone / Class 54: Speed, Flow & Reducing Fillers — confirm teaching language and approve S-fGB7Qqw4c
+- Module 08: All-Round Natural Fluency Mastery & Graduation Capstone / Class 54: Speed, Flow & Reducing Fillers — confirm teaching language and approve W995352_kkw
+- Module 08: All-Round Natural Fluency Mastery & Graduation Capstone / Class 55: Natural Pronunciation in Long Speech — review teaching language, topic coverage and playlist quality.
+- Module 08: All-Round Natural Fluency Mastery & Graduation Capstone / Class 55: Natural Pronunciation in Long Speech — confirm teaching language and approve kSA3s759lWk
+- Module 08: All-Round Natural Fluency Mastery & Graduation Capstone / Class 55: Natural Pronunciation in Long Speech — confirm teaching language and approve W-30UwUdvkE
+- Module 08: All-Round Natural Fluency Mastery & Graduation Capstone / Class 55: Natural Pronunciation in Long Speech — confirm teaching language and approve zym7BaJ8YE4
+- Module 08: All-Round Natural Fluency Mastery & Graduation Capstone / Class 55: Natural Pronunciation in Long Speech — confirm teaching language and approve rjCwER1Cy7Y
+- Module 08: All-Round Natural Fluency Mastery & Graduation Capstone / Class 55: Natural Pronunciation in Long Speech — confirm teaching language and approve HiOOfClEaYE
+- Module 08: All-Round Natural Fluency Mastery & Graduation Capstone / Class 55: Natural Pronunciation in Long Speech — confirm teaching language and approve Zojvgw976mM
+- Module 08: All-Round Natural Fluency Mastery & Graduation Capstone / Class 56: Social & Professional Roleplay Marathon — review teaching language, topic coverage and playlist quality.
+- Module 08: All-Round Natural Fluency Mastery & Graduation Capstone / Class 56: Social & Professional Roleplay Marathon — confirm teaching language and approve vfUIUkq_ml8
+- Module 08: All-Round Natural Fluency Mastery & Graduation Capstone / Class 56: Social & Professional Roleplay Marathon — confirm teaching language and approve Y5M4qy4vgeM
+- Module 08: All-Round Natural Fluency Mastery & Graduation Capstone / Class 56: Social & Professional Roleplay Marathon — confirm teaching language and approve sh0D2LKG3vg
+- Module 08: All-Round Natural Fluency Mastery & Graduation Capstone / Class 56: Social & Professional Roleplay Marathon — confirm teaching language and approve XA9ZZqrxSZk
+- Module 08: All-Round Natural Fluency Mastery & Graduation Capstone / Class 56: Social & Professional Roleplay Marathon — confirm teaching language and approve e6ZSCwv3CNg
+- Module 08: All-Round Natural Fluency Mastery & Graduation Capstone / Class 56: Social & Professional Roleplay Marathon — confirm teaching language and approve 72cBy9xR364
+- Module 08: All-Round Natural Fluency Mastery & Graduation Capstone / Class 57: Thinking in English Under Pressure — review teaching language, topic coverage and playlist quality.
+- Module 08: All-Round Natural Fluency Mastery & Graduation Capstone / Class 57: Thinking in English Under Pressure — confirm teaching language and approve bQBk_iH2hqs
+- Module 08: All-Round Natural Fluency Mastery & Graduation Capstone / Class 57: Thinking in English Under Pressure — confirm teaching language and approve T1WVWno6cEw
+- Module 08: All-Round Natural Fluency Mastery & Graduation Capstone / Class 57: Thinking in English Under Pressure — confirm teaching language and approve ym0wymTfQWI
+- Module 08: All-Round Natural Fluency Mastery & Graduation Capstone / Class 57: Thinking in English Under Pressure — confirm teaching language and approve j4n4hnHbg2k
+- Module 08: All-Round Natural Fluency Mastery & Graduation Capstone / Class 57: Thinking in English Under Pressure — confirm teaching language and approve 5GdldQcaBvk
+- Module 08: All-Round Natural Fluency Mastery & Graduation Capstone / Class 57: Thinking in English Under Pressure — confirm teaching language and approve soeIVZCKZv8
+- Module 08: All-Round Natural Fluency Mastery & Graduation Capstone / Class 58: Global Communication & Accent Flexibility — review teaching language, topic coverage and playlist quality.
+- Module 08: All-Round Natural Fluency Mastery & Graduation Capstone / Class 58: Global Communication & Accent Flexibility — confirm teaching language and approve -P-5RC17BHw
+- Module 08: All-Round Natural Fluency Mastery & Graduation Capstone / Class 58: Global Communication & Accent Flexibility — confirm teaching language and approve 7yH03HFazXM
+- Module 08: All-Round Natural Fluency Mastery & Graduation Capstone / Class 58: Global Communication & Accent Flexibility — confirm teaching language and approve 8kCFwMENYA8
+- Module 08: All-Round Natural Fluency Mastery & Graduation Capstone / Class 58: Global Communication & Accent Flexibility — confirm teaching language and approve MV9Vh4_Mmq0
+- Module 08: All-Round Natural Fluency Mastery & Graduation Capstone / Class 58: Global Communication & Accent Flexibility — confirm teaching language and approve kXrMzLlueMY
+- Module 08: All-Round Natural Fluency Mastery & Graduation Capstone / Class 58: Global Communication & Accent Flexibility — confirm teaching language and approve SR0HhxF7ZUA
+- Module 08: All-Round Natural Fluency Mastery & Graduation Capstone / Class 59: Final Fluency Audit & Showcase Rehearsal — review teaching language, topic coverage and playlist quality.
+- Module 08: All-Round Natural Fluency Mastery & Graduation Capstone / Class 59: Final Fluency Audit & Showcase Rehearsal — confirm teaching language and approve ERXl4S-LGKE
+- Module 08: All-Round Natural Fluency Mastery & Graduation Capstone / Class 59: Final Fluency Audit & Showcase Rehearsal — confirm teaching language and approve sKQqJ40N7fk
+- Module 08: All-Round Natural Fluency Mastery & Graduation Capstone / Class 59: Final Fluency Audit & Showcase Rehearsal — confirm teaching language and approve -AcwpQsrUUs
+- Module 08: All-Round Natural Fluency Mastery & Graduation Capstone / Class 59: Final Fluency Audit & Showcase Rehearsal — confirm teaching language and approve DFGcNDRDMpg
+- Module 08: All-Round Natural Fluency Mastery & Graduation Capstone / Class 59: Final Fluency Audit & Showcase Rehearsal — confirm teaching language and approve 65II75DtbMA
+- Module 08: All-Round Natural Fluency Mastery & Graduation Capstone / Class 60: Graduation: 10-Minute All-Round Fluency Showcase — review teaching language, topic coverage and playlist quality.
+- Module 08: All-Round Natural Fluency Mastery & Graduation Capstone / Class 60: Graduation: 10-Minute All-Round Fluency Showcase — confirm teaching language and approve IqJlqzEfyKo
+- Module 08: All-Round Natural Fluency Mastery & Graduation Capstone / Class 60: Graduation: 10-Minute All-Round Fluency Showcase — confirm teaching language and approve X6FgFpQGHQ8
+- Module 08: All-Round Natural Fluency Mastery & Graduation Capstone / Class 60: Graduation: 10-Minute All-Round Fluency Showcase — confirm teaching language and approve rXZMlyR1Fbw
+- Module 08: All-Round Natural Fluency Mastery & Graduation Capstone / Class 60: Graduation: 10-Minute All-Round Fluency Showcase — confirm teaching language and approve TFkt8aRVpfg
+- Module 08: All-Round Natural Fluency Mastery & Graduation Capstone / Class 60: Graduation: 10-Minute All-Round Fluency Showcase — confirm teaching language and approve Gtu-2r3wiPc
+- Module 08: All-Round Natural Fluency Mastery & Graduation Capstone / Class 60: Graduation: 10-Minute All-Round Fluency Showcase — confirm teaching language and approve BwCm-pxq8PQ
+- Module 08: All-Round Natural Fluency Mastery & Graduation Capstone / Module 08 Final Mastery Quiz (90% Gate) — review the draft questions and confirm their educational accuracy.
 
 ### PL-FDE-201
 
@@ -4028,462 +4028,462 @@ All courses require editorial review. The publication check recomputes the revis
 
 ### PL-TUR-101
 
-- M01 (দিন ১–৭): তুর্কি বর্ণমালা, ধ্বনি ও স্বরসঙ্গতি / Day 01: তুর্কি বর্ণমালা পরিচিতি: ২৯ অক্ষর ও ধ্বনি — review teaching language, topic coverage and playlist quality.
-- M01 (দিন ১–৭): তুর্কি বর্ণমালা, ধ্বনি ও স্বরসঙ্গতি / Day 01: তুর্কি বর্ণমালা পরিচিতি: ২৯ অক্ষর ও ধ্বনি — confirm teaching language and approve GrqhMDbK3KE
-- M01 (দিন ১–৭): তুর্কি বর্ণমালা, ধ্বনি ও স্বরসঙ্গতি / Day 01: তুর্কি বর্ণমালা পরিচিতি: ২৯ অক্ষর ও ধ্বনি — confirm teaching language and approve NXPsSWsBl8w
-- M01 (দিন ১–৭): তুর্কি বর্ণমালা, ধ্বনি ও স্বরসঙ্গতি / Day 01: তুর্কি বর্ণমালা পরিচিতি: ২৯ অক্ষর ও ধ্বনি — confirm teaching language and approve kfBeoWLCosA
-- M01 (দিন ১–৭): তুর্কি বর্ণমালা, ধ্বনি ও স্বরসঙ্গতি / Day 02: বিশেষ অক্ষর ç, ğ, ı, İ, ö, ş, ü-এর উচ্চারণ — review teaching language, topic coverage and playlist quality.
-- M01 (দিন ১–৭): তুর্কি বর্ণমালা, ধ্বনি ও স্বরসঙ্গতি / Day 02: বিশেষ অক্ষর ç, ğ, ı, İ, ö, ş, ü-এর উচ্চারণ — confirm teaching language and approve pZJGTmzHrj0
-- M01 (দিন ১–৭): তুর্কি বর্ণমালা, ধ্বনি ও স্বরসঙ্গতি / Day 02: বিশেষ অক্ষর ç, ğ, ı, İ, ö, ş, ü-এর উচ্চারণ — confirm teaching language and approve LgpYJeSPvaY
-- M01 (দিন ১–৭): তুর্কি বর্ণমালা, ধ্বনি ও স্বরসঙ্গতি / Day 02: বিশেষ অক্ষর ç, ğ, ı, İ, ö, ş, ü-এর উচ্চারণ — confirm teaching language and approve HWAnOq7L5CU
-- M01 (দিন ১–৭): তুর্কি বর্ণমালা, ধ্বনি ও স্বরসঙ্গতি / Day 02: বিশেষ অক্ষর ç, ğ, ı, İ, ö, ş, ü-এর উচ্চারণ — confirm teaching language and approve m3fqX6qh_Mo
-- M01 (দিন ১–৭): তুর্কি বর্ণমালা, ধ্বনি ও স্বরসঙ্গতি / Day 03: ২-মুখী স্বরসঙ্গতি: a/e ও মৌলিক নিয়ম — review teaching language, topic coverage and playlist quality.
-- M01 (দিন ১–৭): তুর্কি বর্ণমালা, ধ্বনি ও স্বরসঙ্গতি / Day 03: ২-মুখী স্বরসঙ্গতি: a/e ও মৌলিক নিয়ম — confirm teaching language and approve XZqRVB1TII4
-- M01 (দিন ১–৭): তুর্কি বর্ণমালা, ধ্বনি ও স্বরসঙ্গতি / Day 03: ২-মুখী স্বরসঙ্গতি: a/e ও মৌলিক নিয়ম — confirm teaching language and approve vhfCuYtnR2I
-- M01 (দিন ১–৭): তুর্কি বর্ণমালা, ধ্বনি ও স্বরসঙ্গতি / Day 03: ২-মুখী স্বরসঙ্গতি: a/e ও মৌলিক নিয়ম — confirm teaching language and approve ydV61asoLOk
-- M01 (দিন ১–৭): তুর্কি বর্ণমালা, ধ্বনি ও স্বরসঙ্গতি / Day 04: ৪-মুখী স্বরসঙ্গতি ও প্রত্যয় সংযোজন — review teaching language, topic coverage and playlist quality.
-- M01 (দিন ১–৭): তুর্কি বর্ণমালা, ধ্বনি ও স্বরসঙ্গতি / Day 04: ৪-মুখী স্বরসঙ্গতি ও প্রত্যয় সংযোজন — confirm teaching language and approve _FFQQAB2ds4
-- M01 (দিন ১–৭): তুর্কি বর্ণমালা, ধ্বনি ও স্বরসঙ্গতি / Day 04: ৪-মুখী স্বরসঙ্গতি ও প্রত্যয় সংযোজন — confirm teaching language and approve WI2x-OZE0PI
-- M01 (দিন ১–৭): তুর্কি বর্ণমালা, ধ্বনি ও স্বরসঙ্গতি / Day 04: ৪-মুখী স্বরসঙ্গতি ও প্রত্যয় সংযোজন — confirm teaching language and approve acodGMXhJ38
-- M01 (দিন ১–৭): তুর্কি বর্ণমালা, ধ্বনি ও স্বরসঙ্গতি / Day 04: ৪-মুখী স্বরসঙ্গতি ও প্রত্যয় সংযোজন — confirm teaching language and approve w-HEx08TMgo
-- M01 (দিন ১–৭): তুর্কি বর্ণমালা, ধ্বনি ও স্বরসঙ্গতি / Day 05: অভিবাদন, পরিচয় ও ভদ্র বাক্য — review teaching language, topic coverage and playlist quality.
-- M01 (দিন ১–৭): তুর্কি বর্ণমালা, ধ্বনি ও স্বরসঙ্গতি / Day 05: অভিবাদন, পরিচয় ও ভদ্র বাক্য — confirm teaching language and approve QiXb99Yp1MU
-- M01 (দিন ১–৭): তুর্কি বর্ণমালা, ধ্বনি ও স্বরসঙ্গতি / Day 05: অভিবাদন, পরিচয় ও ভদ্র বাক্য — confirm teaching language and approve Xcq0vuyGMhg
-- M01 (দিন ১–৭): তুর্কি বর্ণমালা, ধ্বনি ও স্বরসঙ্গতি / Day 05: অভিবাদন, পরিচয় ও ভদ্র বাক্য — confirm teaching language and approve OX8ejFH5dng
-- M01 (দিন ১–৭): তুর্কি বর্ণমালা, ধ্বনি ও স্বরসঙ্গতি / Day 06: ০–১০০ সংখ্যা, গণনা ও দাম — review teaching language, topic coverage and playlist quality.
-- M01 (দিন ১–৭): তুর্কি বর্ণমালা, ধ্বনি ও স্বরসঙ্গতি / Day 06: ০–১০০ সংখ্যা, গণনা ও দাম — confirm teaching language and approve PALOaIMA_tw
-- M01 (দিন ১–৭): তুর্কি বর্ণমালা, ধ্বনি ও স্বরসঙ্গতি / Day 06: ০–১০০ সংখ্যা, গণনা ও দাম — confirm teaching language and approve Y7xZkVG8vDM
-- M01 (দিন ১–৭): তুর্কি বর্ণমালা, ধ্বনি ও স্বরসঙ্গতি / Day 06: ০–১০০ সংখ্যা, গণনা ও দাম — confirm teaching language and approve TpX9myI56G0
-- M01 (দিন ১–৭): তুর্কি বর্ণমালা, ধ্বনি ও স্বরসঙ্গতি / Day 06: ০–১০০ সংখ্যা, গণনা ও দাম — confirm teaching language and approve TGeAlkKRBnA
-- M01 (দিন ১–৭): তুর্কি বর্ণমালা, ধ্বনি ও স্বরসঙ্গতি / Day 07: প্রথম সপ্তাহের উচ্চারণ ক্লিনিক ও টিকে থাকার সংলাপ — review teaching language, topic coverage and playlist quality.
-- M01 (দিন ১–৭): তুর্কি বর্ণমালা, ধ্বনি ও স্বরসঙ্গতি / Day 07: প্রথম সপ্তাহের উচ্চারণ ক্লিনিক ও টিকে থাকার সংলাপ — confirm teaching language and approve fo5bnh2mjWA
-- M01 (দিন ১–৭): তুর্কি বর্ণমালা, ধ্বনি ও স্বরসঙ্গতি / Day 07: প্রথম সপ্তাহের উচ্চারণ ক্লিনিক ও টিকে থাকার সংলাপ — confirm teaching language and approve t9RWYhdNgnM
-- M01 (দিন ১–৭): তুর্কি বর্ণমালা, ধ্বনি ও স্বরসঙ্গতি / Day 07: প্রথম সপ্তাহের উচ্চারণ ক্লিনিক ও টিকে থাকার সংলাপ — confirm teaching language and approve -Vkt52O99dE
-- M01 (দিন ১–৭): তুর্কি বর্ণমালা, ধ্বনি ও স্বরসঙ্গতি / Quiz 01: তুর্কি বর্ণমালা, ধ্বনি ও স্বরসঙ্গতি (৯০% গেট) — review the draft questions and confirm their educational accuracy.
-- M02 (দিন ৮–১৫): নামবাচক বাক্য, কারক ও টিকে থাকার কথাবার্তা / Day 08: নামবাচক বাক্য -im/-sin/-dir — review teaching language, topic coverage and playlist quality.
-- M02 (দিন ৮–১৫): নামবাচক বাক্য, কারক ও টিকে থাকার কথাবার্তা / Day 08: নামবাচক বাক্য -im/-sin/-dir — confirm teaching language and approve EGaTS4h3T1o
-- M02 (দিন ৮–১৫): নামবাচক বাক্য, কারক ও টিকে থাকার কথাবার্তা / Day 08: নামবাচক বাক্য -im/-sin/-dir — confirm teaching language and approve jIhe-Bm8FyM
-- M02 (দিন ৮–১৫): নামবাচক বাক্য, কারক ও টিকে থাকার কথাবার্তা / Day 08: নামবাচক বাক্য -im/-sin/-dir — confirm teaching language and approve LItEu8OX4lU
-- M02 (দিন ৮–১৫): নামবাচক বাক্য, কারক ও টিকে থাকার কথাবার্তা / Day 08: নামবাচক বাক্য -im/-sin/-dir — confirm teaching language and approve 7hhd4BY8Z3Q
-- M02 (দিন ৮–১৫): নামবাচক বাক্য, কারক ও টিকে থাকার কথাবার্তা / Day 09: Var/Yok: অধিকার ও অস্তিত্ব — review teaching language, topic coverage and playlist quality.
-- M02 (দিন ৮–১৫): নামবাচক বাক্য, কারক ও টিকে থাকার কথাবার্তা / Day 09: Var/Yok: অধিকার ও অস্তিত্ব — confirm teaching language and approve JSC73xB2DuE
-- M02 (দিন ৮–১৫): নামবাচক বাক্য, কারক ও টিকে থাকার কথাবার্তা / Day 09: Var/Yok: অধিকার ও অস্তিত্ব — confirm teaching language and approve 1Nq6KhDaGuA
-- M02 (দিন ৮–১৫): নামবাচক বাক্য, কারক ও টিকে থাকার কথাবার্তা / Day 09: Var/Yok: অধিকার ও অস্তিত্ব — confirm teaching language and approve TSr3h8BfPhI
-- M02 (দিন ৮–১৫): নামবাচক বাক্য, কারক ও টিকে থাকার কথাবার্তা / Day 10: অধিকরণ কারক -de/-da ও কোথায় জিজ্ঞাসা — review teaching language, topic coverage and playlist quality.
-- M02 (দিন ৮–১৫): নামবাচক বাক্য, কারক ও টিকে থাকার কথাবার্তা / Day 10: অধিকরণ কারক -de/-da ও কোথায় জিজ্ঞাসা — confirm teaching language and approve bDPxVb73rAc
-- M02 (দিন ৮–১৫): নামবাচক বাক্য, কারক ও টিকে থাকার কথাবার্তা / Day 10: অধিকরণ কারক -de/-da ও কোথায় জিজ্ঞাসা — confirm teaching language and approve sGYfKuYgyos
-- M02 (দিন ৮–১৫): নামবাচক বাক্য, কারক ও টিকে থাকার কথাবার্তা / Day 10: অধিকরণ কারক -de/-da ও কোথায় জিজ্ঞাসা — confirm teaching language and approve Hj-EYeSaywA
-- M02 (দিন ৮–১৫): নামবাচক বাক্য, কারক ও টিকে থাকার কথাবার্তা / Day 11: অপাদান কারক -den/-dan: থেকে/চেয়ে — review teaching language, topic coverage and playlist quality.
-- M02 (দিন ৮–১৫): নামবাচক বাক্য, কারক ও টিকে থাকার কথাবার্তা / Day 11: অপাদান কারক -den/-dan: থেকে/চেয়ে — confirm teaching language and approve 0nTDslTYspc
-- M02 (দিন ৮–১৫): নামবাচক বাক্য, কারক ও টিকে থাকার কথাবার্তা / Day 11: অপাদান কারক -den/-dan: থেকে/চেয়ে — confirm teaching language and approve p9QH9ZyCoeQ
-- M02 (দিন ৮–১৫): নামবাচক বাক্য, কারক ও টিকে থাকার কথাবার্তা / Day 11: অপাদান কারক -den/-dan: থেকে/চেয়ে — confirm teaching language and approve GXZyV1ccJe8
-- M02 (দিন ৮–১৫): নামবাচক বাক্য, কারক ও টিকে থাকার কথাবার্তা / Day 11: অপাদান কারক -den/-dan: থেকে/চেয়ে — confirm teaching language and approve CnK6YWSJmBQ
-- M02 (দিন ৮–১৫): নামবাচক বাক্য, কারক ও টিকে থাকার কথাবার্তা / Day 12: সম্প্রদান কারক -e/-a: দিকে/জন্য — review teaching language, topic coverage and playlist quality.
-- M02 (দিন ৮–১৫): নামবাচক বাক্য, কারক ও টিকে থাকার কথাবার্তা / Day 12: সম্প্রদান কারক -e/-a: দিকে/জন্য — confirm teaching language and approve d4uwQovOwaw
-- M02 (দিন ৮–১৫): নামবাচক বাক্য, কারক ও টিকে থাকার কথাবার্তা / Day 12: সম্প্রদান কারক -e/-a: দিকে/জন্য — confirm teaching language and approve 0x-meifa3QU
-- M02 (দিন ৮–১৫): নামবাচক বাক্য, কারক ও টিকে থাকার কথাবার্তা / Day 12: সম্প্রদান কারক -e/-a: দিকে/জন্য — confirm teaching language and approve Xr9BvIvDgAE
-- M02 (দিন ৮–১৫): নামবাচক বাক্য, কারক ও টিকে থাকার কথাবার্তা / Day 12: সম্প্রদান কারক -e/-a: দিকে/জন্য — confirm teaching language and approve --BtxDt5m9E
-- M02 (দিন ৮–১৫): নামবাচক বাক্য, কারক ও টিকে থাকার কথাবার্তা / Day 13: কর্ম কারক -i/-ı নির্দিষ্ট বস্তু — review teaching language, topic coverage and playlist quality.
-- M02 (দিন ৮–১৫): নামবাচক বাক্য, কারক ও টিকে থাকার কথাবার্তা / Day 13: কর্ম কারক -i/-ı নির্দিষ্ট বস্তু — confirm teaching language and approve RTCX3d-L46Y
-- M02 (দিন ৮–১৫): নামবাচক বাক্য, কারক ও টিকে থাকার কথাবার্তা / Day 13: কর্ম কারক -i/-ı নির্দিষ্ট বস্তু — confirm teaching language and approve hl0FRY704Ls
-- M02 (দিন ৮–১৫): নামবাচক বাক্য, কারক ও টিকে থাকার কথাবার্তা / Day 13: কর্ম কারক -i/-ı নির্দিষ্ট বস্তু — confirm teaching language and approve xbI7gJ6kwdI
-- M02 (দিন ৮–১৫): নামবাচক বাক্য, কারক ও টিকে থাকার কথাবার্তা / Day 14: ক্যাফে অর্ডার: kahve, çay, hesap — review teaching language, topic coverage and playlist quality.
-- M02 (দিন ৮–১৫): নামবাচক বাক্য, কারক ও টিকে থাকার কথাবার্তা / Day 14: ক্যাফে অর্ডার: kahve, çay, hesap — confirm teaching language and approve RKlm_magLOc
-- M02 (দিন ৮–১৫): নামবাচক বাক্য, কারক ও টিকে থাকার কথাবার্তা / Day 14: ক্যাফে অর্ডার: kahve, çay, hesap — confirm teaching language and approve itS_fIXVUp8
-- M02 (দিন ৮–১৫): নামবাচক বাক্য, কারক ও টিকে থাকার কথাবার্তা / Day 14: ক্যাফে অর্ডার: kahve, çay, hesap — confirm teaching language and approve BgEE8MJgDfU
-- M02 (দিন ৮–১৫): নামবাচক বাক্য, কারক ও টিকে থাকার কথাবার্তা / Day 15: বাজার ও দাম-দর নিয়ে টিকে থাকার রোলপ্লে — review teaching language, topic coverage and playlist quality.
-- M02 (দিন ৮–১৫): নামবাচক বাক্য, কারক ও টিকে থাকার কথাবার্তা / Day 15: বাজার ও দাম-দর নিয়ে টিকে থাকার রোলপ্লে — confirm teaching language and approve 2ZNkgPw3Knw
-- M02 (দিন ৮–১৫): নামবাচক বাক্য, কারক ও টিকে থাকার কথাবার্তা / Day 15: বাজার ও দাম-দর নিয়ে টিকে থাকার রোলপ্লে — confirm teaching language and approve K2W7UqjAUow
-- M02 (দিন ৮–১৫): নামবাচক বাক্য, কারক ও টিকে থাকার কথাবার্তা / Day 15: বাজার ও দাম-দর নিয়ে টিকে থাকার রোলপ্লে — confirm teaching language and approve E2tBqBO4B2g
-- M02 (দিন ৮–১৫): নামবাচক বাক্য, কারক ও টিকে থাকার কথাবার্তা / Day 15: বাজার ও দাম-দর নিয়ে টিকে থাকার রোলপ্লে — confirm teaching language and approve XVWNnhgZbb4
-- M02 (দিন ৮–১৫): নামবাচক বাক্য, কারক ও টিকে থাকার কথাবার্তা / Quiz 02: নামবাচক বাক্য, কারক ও টিকে থাকার কথাবার্তা (৯০% গেট) — review the draft questions and confirm their educational accuracy.
-- M03 (দিন ১৬–২২): বর্তমান অসমাপ্ত কাল -iyor ও দৈনন্দিন রুটিন / Day 16: -iyor বর্তমান অসমাপ্ত কাল গঠন ও স্বরসঙ্গতি — review teaching language, topic coverage and playlist quality.
-- M03 (দিন ১৬–২২): বর্তমান অসমাপ্ত কাল -iyor ও দৈনন্দিন রুটিন / Day 16: -iyor বর্তমান অসমাপ্ত কাল গঠন ও স্বরসঙ্গতি — confirm teaching language and approve bq-16zTR--I
-- M03 (দিন ১৬–২২): বর্তমান অসমাপ্ত কাল -iyor ও দৈনন্দিন রুটিন / Day 16: -iyor বর্তমান অসমাপ্ত কাল গঠন ও স্বরসঙ্গতি — confirm teaching language and approve X7QH13ocRLE
-- M03 (দিন ১৬–২২): বর্তমান অসমাপ্ত কাল -iyor ও দৈনন্দিন রুটিন / Day 16: -iyor বর্তমান অসমাপ্ত কাল গঠন ও স্বরসঙ্গতি — confirm teaching language and approve r-2osByMQGg
-- M03 (দিন ১৬–২২): বর্তমান অসমাপ্ত কাল -iyor ও দৈনন্দিন রুটিন / Day 16: -iyor বর্তমান অসমাপ্ত কাল গঠন ও স্বরসঙ্গতি — confirm teaching language and approve 3qtIYr7j0bk
-- M03 (দিন ১৬–২২): বর্তমান অসমাপ্ত কাল -iyor ও দৈনন্দিন রুটিন / Day 17: -iyor-এর সাথে ব্যক্তিগত প্রত্যয় — review teaching language, topic coverage and playlist quality.
-- M03 (দিন ১৬–২২): বর্তমান অসমাপ্ত কাল -iyor ও দৈনন্দিন রুটিন / Day 17: -iyor-এর সাথে ব্যক্তিগত প্রত্যয় — confirm teaching language and approve mWTM3oWAvq4
-- M03 (দিন ১৬–২২): বর্তমান অসমাপ্ত কাল -iyor ও দৈনন্দিন রুটিন / Day 17: -iyor-এর সাথে ব্যক্তিগত প্রত্যয় — confirm teaching language and approve SzJnp6a8D0U
-- M03 (দিন ১৬–২২): বর্তমান অসমাপ্ত কাল -iyor ও দৈনন্দিন রুটিন / Day 17: -iyor-এর সাথে ব্যক্তিগত প্রত্যয় — confirm teaching language and approve _-pMQyQVR5E
-- M03 (দিন ১৬–২২): বর্তমান অসমাপ্ত কাল -iyor ও দৈনন্দিন রুটিন / Day 18: নেতিবাচক রূপ -mıyor/-miyor — review teaching language, topic coverage and playlist quality.
-- M03 (দিন ১৬–২২): বর্তমান অসমাপ্ত কাল -iyor ও দৈনন্দিন রুটিন / Day 18: নেতিবাচক রূপ -mıyor/-miyor — confirm teaching language and approve VpyfwJxFA7s
-- M03 (দিন ১৬–২২): বর্তমান অসমাপ্ত কাল -iyor ও দৈনন্দিন রুটিন / Day 18: নেতিবাচক রূপ -mıyor/-miyor — confirm teaching language and approve X6bhc6AXuCU
-- M03 (দিন ১৬–২২): বর্তমান অসমাপ্ত কাল -iyor ও দৈনন্দিন রুটিন / Day 18: নেতিবাচক রূপ -mıyor/-miyor — confirm teaching language and approve dLDAJha5BRg
-- M03 (দিন ১৬–২২): বর্তমান অসমাপ্ত কাল -iyor ও দৈনন্দিন রুটিন / Day 19: প্রশ্নবোধক mi ও বাক্যের শব্দক্রম — review teaching language, topic coverage and playlist quality.
-- M03 (দিন ১৬–২২): বর্তমান অসমাপ্ত কাল -iyor ও দৈনন্দিন রুটিন / Day 19: প্রশ্নবোধক mi ও বাক্যের শব্দক্রম — confirm teaching language and approve 5rcK8Uqi9Hs
-- M03 (দিন ১৬–২২): বর্তমান অসমাপ্ত কাল -iyor ও দৈনন্দিন রুটিন / Day 19: প্রশ্নবোধক mi ও বাক্যের শব্দক্রম — confirm teaching language and approve YeOIjhkp2nA
-- M03 (দিন ১৬–২২): বর্তমান অসমাপ্ত কাল -iyor ও দৈনন্দিন রুটিন / Day 19: প্রশ্নবোধক mi ও বাক্যের শব্দক্রম — confirm teaching language and approve aZlHSvHd_Lg
-- M03 (দিন ১৬–২২): বর্তমান অসমাপ্ত কাল -iyor ও দৈনন্দিন রুটিন / Day 20: দৈনন্দিন কাজের ক্রিয়া ও সময়ের শব্দ — review teaching language, topic coverage and playlist quality.
-- M03 (দিন ১৬–২২): বর্তমান অসমাপ্ত কাল -iyor ও দৈনন্দিন রুটিন / Day 20: দৈনন্দিন কাজের ক্রিয়া ও সময়ের শব্দ — confirm teaching language and approve 9n-IWyGgZLM
-- M03 (দিন ১৬–২২): বর্তমান অসমাপ্ত কাল -iyor ও দৈনন্দিন রুটিন / Day 20: দৈনন্দিন কাজের ক্রিয়া ও সময়ের শব্দ — confirm teaching language and approve m1w3LKY2GNA
-- M03 (দিন ১৬–২২): বর্তমান অসমাপ্ত কাল -iyor ও দৈনন্দিন রুটিন / Day 20: দৈনন্দিন কাজের ক্রিয়া ও সময়ের শব্দ — confirm teaching language and approve -K4fPjyZ-54
-- M03 (দিন ১৬–২২): বর্তমান অসমাপ্ত কাল -iyor ও দৈনন্দিন রুটিন / Day 21: কাজ ও ক্লাসের রুটিন নিয়ে কথোপকথন — review teaching language, topic coverage and playlist quality.
-- M03 (দিন ১৬–২২): বর্তমান অসমাপ্ত কাল -iyor ও দৈনন্দিন রুটিন / Day 21: কাজ ও ক্লাসের রুটিন নিয়ে কথোপকথন — confirm teaching language and approve hsw9P35xTKw
-- M03 (দিন ১৬–২২): বর্তমান অসমাপ্ত কাল -iyor ও দৈনন্দিন রুটিন / Day 21: কাজ ও ক্লাসের রুটিন নিয়ে কথোপকথন — confirm teaching language and approve NJ7R1kqli_A
-- M03 (দিন ১৬–২২): বর্তমান অসমাপ্ত কাল -iyor ও দৈনন্দিন রুটিন / Day 21: কাজ ও ক্লাসের রুটিন নিয়ে কথোপকথন — confirm teaching language and approve l-G4blhewAo
-- M03 (দিন ১৬–২২): বর্তমান অসমাপ্ত কাল -iyor ও দৈনন্দিন রুটিন / Day 21: কাজ ও ক্লাসের রুটিন নিয়ে কথোপকথন — confirm teaching language and approve 1axMqa97IdY
-- M03 (দিন ১৬–২২): বর্তমান অসমাপ্ত কাল -iyor ও দৈনন্দিন রুটিন / Day 22: তৃতীয় সপ্তাহের -iyor সাবলীলতা রোলপ্লে — review teaching language, topic coverage and playlist quality.
-- M03 (দিন ১৬–২২): বর্তমান অসমাপ্ত কাল -iyor ও দৈনন্দিন রুটিন / Day 22: তৃতীয় সপ্তাহের -iyor সাবলীলতা রোলপ্লে — confirm teaching language and approve aij1Dw00nag
-- M03 (দিন ১৬–২২): বর্তমান অসমাপ্ত কাল -iyor ও দৈনন্দিন রুটিন / Day 22: তৃতীয় সপ্তাহের -iyor সাবলীলতা রোলপ্লে — confirm teaching language and approve zq8Nh34Jk9g
-- M03 (দিন ১৬–২২): বর্তমান অসমাপ্ত কাল -iyor ও দৈনন্দিন রুটিন / Day 22: তৃতীয় সপ্তাহের -iyor সাবলীলতা রোলপ্লে — confirm teaching language and approve grbiCnvI5d8
-- M03 (দিন ১৬–২২): বর্তমান অসমাপ্ত কাল -iyor ও দৈনন্দিন রুটিন / Quiz 03: বর্তমান অসমাপ্ত কাল -iyor ও দৈনন্দিন রুটিন (৯০% গেট) — review the draft questions and confirm their educational accuracy.
-- M04 (দিন ২৩–৩০): অধিকারসূচক প্রত্যয়, পরিবার, বাসা ও দিকনির্দেশনা / Day 23: অধিকারসূচক প্রত্যয় benim/senin/onun — review teaching language, topic coverage and playlist quality.
-- M04 (দিন ২৩–৩০): অধিকারসূচক প্রত্যয়, পরিবার, বাসা ও দিকনির্দেশনা / Day 23: অধিকারসূচক প্রত্যয় benim/senin/onun — confirm teaching language and approve kNDxhi1IE9Q
-- M04 (দিন ২৩–৩০): অধিকারসূচক প্রত্যয়, পরিবার, বাসা ও দিকনির্দেশনা / Day 23: অধিকারসূচক প্রত্যয় benim/senin/onun — confirm teaching language and approve bH2iRwfBFPs
-- M04 (দিন ২৩–৩০): অধিকারসূচক প্রত্যয়, পরিবার, বাসা ও দিকনির্দেশনা / Day 23: অধিকারসূচক প্রত্যয় benim/senin/onun — confirm teaching language and approve 9hVNIi9a008
-- M04 (দিন ২৩–৩০): অধিকারসূচক প্রত্যয়, পরিবার, বাসা ও দিকনির্দেশনা / Day 23: অধিকারসূচক প্রত্যয় benim/senin/onun — confirm teaching language and approve J0NP18zBWfw
-- M04 (দিন ২৩–৩০): অধিকারসূচক প্রত্যয়, পরিবার, বাসা ও দিকনির্দেশনা / Day 24: সম্বন্ধ পদ ও belirtili tamlama — review teaching language, topic coverage and playlist quality.
-- M04 (দিন ২৩–৩০): অধিকারসূচক প্রত্যয়, পরিবার, বাসা ও দিকনির্দেশনা / Day 24: সম্বন্ধ পদ ও belirtili tamlama — confirm teaching language and approve 4cQtyZqUY3w
-- M04 (দিন ২৩–৩০): অধিকারসূচক প্রত্যয়, পরিবার, বাসা ও দিকনির্দেশনা / Day 24: সম্বন্ধ পদ ও belirtili tamlama — confirm teaching language and approve 4s7oHlAVMIM
-- M04 (দিন ২৩–৩০): অধিকারসূচক প্রত্যয়, পরিবার, বাসা ও দিকনির্দেশনা / Day 24: সম্বন্ধ পদ ও belirtili tamlama — confirm teaching language and approve ox3XehxbC-I
-- M04 (দিন ২৩–৩০): অধিকারসূচক প্রত্যয়, পরিবার, বাসা ও দিকনির্দেশনা / Day 25: পরিবারের শব্দ ও সম্পর্ক — review teaching language, topic coverage and playlist quality.
-- M04 (দিন ২৩–৩০): অধিকারসূচক প্রত্যয়, পরিবার, বাসা ও দিকনির্দেশনা / Day 25: পরিবারের শব্দ ও সম্পর্ক — confirm teaching language and approve EHW21AZ3234
-- M04 (দিন ২৩–৩০): অধিকারসূচক প্রত্যয়, পরিবার, বাসা ও দিকনির্দেশনা / Day 25: পরিবারের শব্দ ও সম্পর্ক — confirm teaching language and approve HEajLN9a5OU
-- M04 (দিন ২৩–৩০): অধিকারসূচক প্রত্যয়, পরিবার, বাসা ও দিকনির্দেশনা / Day 25: পরিবারের শব্দ ও সম্পর্ক — confirm teaching language and approve rQeSGPaIb2s
-- M04 (দিন ২৩–৩০): অধিকারসূচক প্রত্যয়, পরিবার, বাসা ও দিকনির্দেশনা / Day 25: পরিবারের শব্দ ও সম্পর্ক — confirm teaching language and approve VL1fb4UgW5c
-- M04 (দিন ২৩–৩০): অধিকারসূচক প্রত্যয়, পরিবার, বাসা ও দিকনির্দেশনা / Day 25: পরিবারের শব্দ ও সম্পর্ক — confirm teaching language and approve dT5V6Vofs9Y
-- M04 (দিন ২৩–৩০): অধিকারসূচক প্রত্যয়, পরিবার, বাসা ও দিকনির্দেশনা / Day 26: বাসা, ঘর ও আসবাবের বর্ণনা — review teaching language, topic coverage and playlist quality.
-- M04 (দিন ২৩–৩০): অধিকারসূচক প্রত্যয়, পরিবার, বাসা ও দিকনির্দেশনা / Day 26: বাসা, ঘর ও আসবাবের বর্ণনা — confirm teaching language and approve JoZRmXrkm3k
-- M04 (দিন ২৩–৩০): অধিকারসূচক প্রত্যয়, পরিবার, বাসা ও দিকনির্দেশনা / Day 26: বাসা, ঘর ও আসবাবের বর্ণনা — confirm teaching language and approve IwTM9APfYaU
-- M04 (দিন ২৩–৩০): অধিকারসূচক প্রত্যয়, পরিবার, বাসা ও দিকনির্দেশনা / Day 26: বাসা, ঘর ও আসবাবের বর্ণনা — confirm teaching language and approve U0KzKgKjox4
-- M04 (দিন ২৩–৩০): অধিকারসূচক প্রত্যয়, পরিবার, বাসা ও দিকনির্দেশনা / Day 26: বাসা, ঘর ও আসবাবের বর্ণনা — confirm teaching language and approve yk2qldAs428
-- M04 (দিন ২৩–৩০): অধিকারসূচক প্রত্যয়, পরিবার, বাসা ও দিকনির্দেশনা / Day 27: কোথাও আছে বোঝানোর গঠন — review teaching language, topic coverage and playlist quality.
-- M04 (দিন ২৩–৩০): অধিকারসূচক প্রত্যয়, পরিবার, বাসা ও দিকনির্দেশনা / Day 27: কোথাও আছে বোঝানোর গঠন — confirm teaching language and approve 0ilo9yO1VGc
-- M04 (দিন ২৩–৩০): অধিকারসূচক প্রত্যয়, পরিবার, বাসা ও দিকনির্দেশনা / Day 27: কোথাও আছে বোঝানোর গঠন — confirm teaching language and approve QvXPILJ7PUw
-- M04 (দিন ২৩–৩০): অধিকারসূচক প্রত্যয়, পরিবার, বাসা ও দিকনির্দেশনা / Day 27: কোথাও আছে বোঝানোর গঠন — confirm teaching language and approve xZd80I2ky_U
-- M04 (দিন ২৩–৩০): অধিকারসূচক প্রত্যয়, পরিবার, বাসা ও দিকনির্দেশনা / Day 28: দিকনির্দেশ: sağ, sol, düz, yakın, uzak — review teaching language, topic coverage and playlist quality.
-- M04 (দিন ২৩–৩০): অধিকারসূচক প্রত্যয়, পরিবার, বাসা ও দিকনির্দেশনা / Day 28: দিকনির্দেশ: sağ, sol, düz, yakın, uzak — confirm teaching language and approve 9P27lwejZAY
-- M04 (দিন ২৩–৩০): অধিকারসূচক প্রত্যয়, পরিবার, বাসা ও দিকনির্দেশনা / Day 28: দিকনির্দেশ: sağ, sol, düz, yakın, uzak — confirm teaching language and approve soonlf7BVLs
-- M04 (দিন ২৩–৩০): অধিকারসূচক প্রত্যয়, পরিবার, বাসা ও দিকনির্দেশনা / Day 28: দিকনির্দেশ: sağ, sol, düz, yakın, uzak — confirm teaching language and approve nqh5T3zXQSc
-- M04 (দিন ২৩–৩০): অধিকারসূচক প্রত্যয়, পরিবার, বাসা ও দিকনির্দেশনা / Day 29: দিক জিজ্ঞাসা ও দিকনির্দেশ দেওয়া — review teaching language, topic coverage and playlist quality.
-- M04 (দিন ২৩–৩০): অধিকারসূচক প্রত্যয়, পরিবার, বাসা ও দিকনির্দেশনা / Day 29: দিক জিজ্ঞাসা ও দিকনির্দেশ দেওয়া — confirm teaching language and approve KRzyYzo5B0A
-- M04 (দিন ২৩–৩০): অধিকারসূচক প্রত্যয়, পরিবার, বাসা ও দিকনির্দেশনা / Day 29: দিক জিজ্ঞাসা ও দিকনির্দেশ দেওয়া — confirm teaching language and approve TYAj7h_LSw4
-- M04 (দিন ২৩–৩০): অধিকারসূচক প্রত্যয়, পরিবার, বাসা ও দিকনির্দেশনা / Day 29: দিক জিজ্ঞাসা ও দিকনির্দেশ দেওয়া — confirm teaching language and approve VCd6fjcb5dQ
-- M04 (দিন ২৩–৩০): অধিকারসূচক প্রত্যয়, পরিবার, বাসা ও দিকনির্দেশনা / Day 29: দিক জিজ্ঞাসা ও দিকনির্দেশ দেওয়া — confirm teaching language and approve EB52J8QTZSQ
-- M04 (দিন ২৩–৩০): অধিকারসূচক প্রত্যয়, পরিবার, বাসা ও দিকনির্দেশনা / Day 30: পরিবার ও বাসা নিয়ে স্পিকিং শোকেস — review teaching language, topic coverage and playlist quality.
-- M04 (দিন ২৩–৩০): অধিকারসূচক প্রত্যয়, পরিবার, বাসা ও দিকনির্দেশনা / Day 30: পরিবার ও বাসা নিয়ে স্পিকিং শোকেস — confirm teaching language and approve RYRsUDbEqhc
-- M04 (দিন ২৩–৩০): অধিকারসূচক প্রত্যয়, পরিবার, বাসা ও দিকনির্দেশনা / Day 30: পরিবার ও বাসা নিয়ে স্পিকিং শোকেস — confirm teaching language and approve FBLJd8x1IdI
-- M04 (দিন ২৩–৩০): অধিকারসূচক প্রত্যয়, পরিবার, বাসা ও দিকনির্দেশনা / Day 30: পরিবার ও বাসা নিয়ে স্পিকিং শোকেস — confirm teaching language and approve LLP8oZ6VZAA
-- M04 (দিন ২৩–৩০): অধিকারসূচক প্রত্যয়, পরিবার, বাসা ও দিকনির্দেশনা / Day 30: পরিবার ও বাসা নিয়ে স্পিকিং শোকেস — confirm teaching language and approve 9jVTDoiZi3o
-- M04 (দিন ২৩–৩০): অধিকারসূচক প্রত্যয়, পরিবার, বাসা ও দিকনির্দেশনা / Quiz 04: অধিকারসূচক প্রত্যয়, পরিবার, বাসা ও দিকনির্দেশনা (৯০% গেট) — review the draft questions and confirm their educational accuracy.
-- M05 (দিন ৩১–৩৭): নির্দিষ্ট অতীত কাল -di ও ঘটনা বর্ণনা / Day 31: নির্দিষ্ট অতীত কাল -di গঠন — review teaching language, topic coverage and playlist quality.
-- M05 (দিন ৩১–৩৭): নির্দিষ্ট অতীত কাল -di ও ঘটনা বর্ণনা / Day 31: নির্দিষ্ট অতীত কাল -di গঠন — confirm teaching language and approve URWPt_0Fhrc
-- M05 (দিন ৩১–৩৭): নির্দিষ্ট অতীত কাল -di ও ঘটনা বর্ণনা / Day 31: নির্দিষ্ট অতীত কাল -di গঠন — confirm teaching language and approve fh1ptOu8Jl8
-- M05 (দিন ৩১–৩৭): নির্দিষ্ট অতীত কাল -di ও ঘটনা বর্ণনা / Day 31: নির্দিষ্ট অতীত কাল -di গঠন — confirm teaching language and approve juMFE7gO5-8
-- M05 (দিন ৩১–৩৭): নির্দিষ্ট অতীত কাল -di ও ঘটনা বর্ণনা / Day 32: অতীতকালের ব্যক্তিগত প্রত্যয় ও স্বরসঙ্গতি — review teaching language, topic coverage and playlist quality.
-- M05 (দিন ৩১–৩৭): নির্দিষ্ট অতীত কাল -di ও ঘটনা বর্ণনা / Day 32: অতীতকালের ব্যক্তিগত প্রত্যয় ও স্বরসঙ্গতি — confirm teaching language and approve z501w6V_Rt4
-- M05 (দিন ৩১–৩৭): নির্দিষ্ট অতীত কাল -di ও ঘটনা বর্ণনা / Day 32: অতীতকালের ব্যক্তিগত প্রত্যয় ও স্বরসঙ্গতি — confirm teaching language and approve LCEKtZrG3DQ
-- M05 (দিন ৩১–৩৭): নির্দিষ্ট অতীত কাল -di ও ঘটনা বর্ণনা / Day 32: অতীতকালের ব্যক্তিগত প্রত্যয় ও স্বরসঙ্গতি — confirm teaching language and approve 7ogJ5RafSyE
-- M05 (দিন ৩১–৩৭): নির্দিষ্ট অতীত কাল -di ও ঘটনা বর্ণনা / Day 33: অতীত নেতিবাচক -medi ও প্রশ্ন — review teaching language, topic coverage and playlist quality.
-- M05 (দিন ৩১–৩৭): নির্দিষ্ট অতীত কাল -di ও ঘটনা বর্ণনা / Day 33: অতীত নেতিবাচক -medi ও প্রশ্ন — confirm teaching language and approve HABIfiM8km4
-- M05 (দিন ৩১–৩৭): নির্দিষ্ট অতীত কাল -di ও ঘটনা বর্ণনা / Day 33: অতীত নেতিবাচক -medi ও প্রশ্ন — confirm teaching language and approve wiROzKzuCNc
-- M05 (দিন ৩১–৩৭): নির্দিষ্ট অতীত কাল -di ও ঘটনা বর্ণনা / Day 33: অতীত নেতিবাচক -medi ও প্রশ্ন — confirm teaching language and approve y9GkdY-2vp8
-- M05 (দিন ৩১–৩৭): নির্দিষ্ট অতীত কাল -di ও ঘটনা বর্ণনা / Day 34: সময়ের শব্দ: dün, geçen hafta, önce — review teaching language, topic coverage and playlist quality.
-- M05 (দিন ৩১–৩৭): নির্দিষ্ট অতীত কাল -di ও ঘটনা বর্ণনা / Day 34: সময়ের শব্দ: dün, geçen hafta, önce — confirm teaching language and approve Q8hcJ04jntA
-- M05 (দিন ৩১–৩৭): নির্দিষ্ট অতীত কাল -di ও ঘটনা বর্ণনা / Day 34: সময়ের শব্দ: dün, geçen hafta, önce — confirm teaching language and approve ce-oj7Dnb8k
-- M05 (দিন ৩১–৩৭): নির্দিষ্ট অতীত কাল -di ও ঘটনা বর্ণনা / Day 34: সময়ের শব্দ: dün, geçen hafta, önce — confirm teaching language and approve fj1dBNNSjn0
-- M05 (দিন ৩১–৩৭): নির্দিষ্ট অতীত কাল -di ও ঘটনা বর্ণনা / Day 35: গত দিন ও ঘটনা বর্ণনা — review teaching language, topic coverage and playlist quality.
-- M05 (দিন ৩১–৩৭): নির্দিষ্ট অতীত কাল -di ও ঘটনা বর্ণনা / Day 35: গত দিন ও ঘটনা বর্ণনা — confirm teaching language and approve sdp6nFXhAYM
-- M05 (দিন ৩১–৩৭): নির্দিষ্ট অতীত কাল -di ও ঘটনা বর্ণনা / Day 35: গত দিন ও ঘটনা বর্ণনা — confirm teaching language and approve wk0-TNAe8-s
-- M05 (দিন ৩১–৩৭): নির্দিষ্ট অতীত কাল -di ও ঘটনা বর্ণনা / Day 35: গত দিন ও ঘটনা বর্ণনা — confirm teaching language and approve aWamFlyYRfM
-- M05 (দিন ৩১–৩৭): নির্দিষ্ট অতীত কাল -di ও ঘটনা বর্ণনা / Day 35: গত দিন ও ঘটনা বর্ণনা — confirm teaching language and approve tap7qNVzkCc
-- M05 (দিন ৩১–৩৭): নির্দিষ্ট অতীত কাল -di ও ঘটনা বর্ণনা / Day 36: গল্পের সংযোগ: sonra, önce, bu yüzden — review teaching language, topic coverage and playlist quality.
-- M05 (দিন ৩১–৩৭): নির্দিষ্ট অতীত কাল -di ও ঘটনা বর্ণনা / Day 36: গল্পের সংযোগ: sonra, önce, bu yüzden — confirm teaching language and approve 8dD_9cR75zc
-- M05 (দিন ৩১–৩৭): নির্দিষ্ট অতীত কাল -di ও ঘটনা বর্ণনা / Day 36: গল্পের সংযোগ: sonra, önce, bu yüzden — confirm teaching language and approve ZyxGpbPcLkw
-- M05 (দিন ৩১–৩৭): নির্দিষ্ট অতীত কাল -di ও ঘটনা বর্ণনা / Day 36: গল্পের সংযোগ: sonra, önce, bu yüzden — confirm teaching language and approve vHVk-S_-Xkg
-- M05 (দিন ৩১–৩৭): নির্দিষ্ট অতীত কাল -di ও ঘটনা বর্ণনা / Day 37: পঞ্চম সপ্তাহের অতীতকাল গল্প বলা — review teaching language, topic coverage and playlist quality.
-- M05 (দিন ৩১–৩৭): নির্দিষ্ট অতীত কাল -di ও ঘটনা বর্ণনা / Day 37: পঞ্চম সপ্তাহের অতীতকাল গল্প বলা — confirm teaching language and approve oGR1_nadzr8
-- M05 (দিন ৩১–৩৭): নির্দিষ্ট অতীত কাল -di ও ঘটনা বর্ণনা / Day 37: পঞ্চম সপ্তাহের অতীতকাল গল্প বলা — confirm teaching language and approve yRA8YGkrWPY
-- M05 (দিন ৩১–৩৭): নির্দিষ্ট অতীত কাল -di ও ঘটনা বর্ণনা / Day 37: পঞ্চম সপ্তাহের অতীতকাল গল্প বলা — confirm teaching language and approve _1fMEj9xSU4
-- M05 (দিন ৩১–৩৭): নির্দিষ্ট অতীত কাল -di ও ঘটনা বর্ণনা / Quiz 05: নির্দিষ্ট অতীত কাল -di ও ঘটনা বর্ণনা (৯০% গেট) — review the draft questions and confirm their educational accuracy.
-- M06 (দিন ৩৮–৪৫): অপ্রত্যক্ষ অতীত -miş, বাগধারা ও সাংস্কৃতিক প্রকাশ / Day 38: অপ্রত্যক্ষ অতীত -miş গঠন ও ব্যবহার — review teaching language, topic coverage and playlist quality.
-- M06 (দিন ৩৮–৪৫): অপ্রত্যক্ষ অতীত -miş, বাগধারা ও সাংস্কৃতিক প্রকাশ / Day 38: অপ্রত্যক্ষ অতীত -miş গঠন ও ব্যবহার — confirm teaching language and approve uNzY3YAZb4A
-- M06 (দিন ৩৮–৪৫): অপ্রত্যক্ষ অতীত -miş, বাগধারা ও সাংস্কৃতিক প্রকাশ / Day 38: অপ্রত্যক্ষ অতীত -miş গঠন ও ব্যবহার — confirm teaching language and approve 2tSJsbcqpNM
-- M06 (দিন ৩৮–৪৫): অপ্রত্যক্ষ অতীত -miş, বাগধারা ও সাংস্কৃতিক প্রকাশ / Day 38: অপ্রত্যক্ষ অতীত -miş গঠন ও ব্যবহার — confirm teaching language and approve Hi5n2fDTn_I
-- M06 (দিন ৩৮–৪৫): অপ্রত্যক্ষ অতীত -miş, বাগধারা ও সাংস্কৃতিক প্রকাশ / Day 38: অপ্রত্যক্ষ অতীত -miş গঠন ও ব্যবহার — confirm teaching language and approve kkNEEH4nBrs
-- M06 (দিন ৩৮–৪৫): অপ্রত্যক্ষ অতীত -miş, বাগধারা ও সাংস্কৃতিক প্রকাশ / Day 39: শোনা বা অনুমান করা গল্প বলা — review teaching language, topic coverage and playlist quality.
-- M06 (দিন ৩৮–৪৫): অপ্রত্যক্ষ অতীত -miş, বাগধারা ও সাংস্কৃতিক প্রকাশ / Day 39: শোনা বা অনুমান করা গল্প বলা — confirm teaching language and approve svB1wOrrPY8
-- M06 (দিন ৩৮–৪৫): অপ্রত্যক্ষ অতীত -miş, বাগধারা ও সাংস্কৃতিক প্রকাশ / Day 39: শোনা বা অনুমান করা গল্প বলা — confirm teaching language and approve gUXnYSvmYeY
-- M06 (দিন ৩৮–৪৫): অপ্রত্যক্ষ অতীত -miş, বাগধারা ও সাংস্কৃতিক প্রকাশ / Day 39: শোনা বা অনুমান করা গল্প বলা — confirm teaching language and approve Y50VLemg9lI
-- M06 (দিন ৩৮–৪৫): অপ্রত্যক্ষ অতীত -miş, বাগধারা ও সাংস্কৃতিক প্রকাশ / Day 40: অতীত -di বনাম -miş পার্থক্য — review teaching language, topic coverage and playlist quality.
-- M06 (দিন ৩৮–৪৫): অপ্রত্যক্ষ অতীত -miş, বাগধারা ও সাংস্কৃতিক প্রকাশ / Day 40: অতীত -di বনাম -miş পার্থক্য — confirm teaching language and approve 5wAARJtTMf0
-- M06 (দিন ৩৮–৪৫): অপ্রত্যক্ষ অতীত -miş, বাগধারা ও সাংস্কৃতিক প্রকাশ / Day 40: অতীত -di বনাম -miş পার্থক্য — confirm teaching language and approve 72RZvdC18Jo
-- M06 (দিন ৩৮–৪৫): অপ্রত্যক্ষ অতীত -miş, বাগধারা ও সাংস্কৃতিক প্রকাশ / Day 40: অতীত -di বনাম -miş পার্থক্য — confirm teaching language and approve jokuJ3yBJr8
-- M06 (দিন ৩৮–৪৫): অপ্রত্যক্ষ অতীত -miş, বাগধারা ও সাংস্কৃতিক প্রকাশ / Day 41: দৈনন্দিন তুর্কি বাগধারা ও সাংস্কৃতিক বাক্য — review teaching language, topic coverage and playlist quality.
-- M06 (দিন ৩৮–৪৫): অপ্রত্যক্ষ অতীত -miş, বাগধারা ও সাংস্কৃতিক প্রকাশ / Day 41: দৈনন্দিন তুর্কি বাগধারা ও সাংস্কৃতিক বাক্য — confirm teaching language and approve mTAcELO6fh4
-- M06 (দিন ৩৮–৪৫): অপ্রত্যক্ষ অতীত -miş, বাগধারা ও সাংস্কৃতিক প্রকাশ / Day 41: দৈনন্দিন তুর্কি বাগধারা ও সাংস্কৃতিক বাক্য — confirm teaching language and approve UyKcrNdw5io
-- M06 (দিন ৩৮–৪৫): অপ্রত্যক্ষ অতীত -miş, বাগধারা ও সাংস্কৃতিক প্রকাশ / Day 41: দৈনন্দিন তুর্কি বাগধারা ও সাংস্কৃতিক বাক্য — confirm teaching language and approve Px9cJesybpw
-- M06 (দিন ৩৮–৪৫): অপ্রত্যক্ষ অতীত -miş, বাগধারা ও সাংস্কৃতিক প্রকাশ / Day 42: চা সংস্কৃতি, আতিথেয়তা ও ভদ্র phrase — review teaching language, topic coverage and playlist quality.
-- M06 (দিন ৩৮–৪৫): অপ্রত্যক্ষ অতীত -miş, বাগধারা ও সাংস্কৃতিক প্রকাশ / Day 42: চা সংস্কৃতি, আতিথেয়তা ও ভদ্র phrase — confirm teaching language and approve qlnc8474vEo
-- M06 (দিন ৩৮–৪৫): অপ্রত্যক্ষ অতীত -miş, বাগধারা ও সাংস্কৃতিক প্রকাশ / Day 42: চা সংস্কৃতি, আতিথেয়তা ও ভদ্র phrase — confirm teaching language and approve Gb3X-YX_t1o
-- M06 (দিন ৩৮–৪৫): অপ্রত্যক্ষ অতীত -miş, বাগধারা ও সাংস্কৃতিক প্রকাশ / Day 42: চা সংস্কৃতি, আতিথেয়তা ও ভদ্র phrase — confirm teaching language and approve _M1sUsoedhA
-- M06 (দিন ৩৮–৪৫): অপ্রত্যক্ষ অতীত -miş, বাগধারা ও সাংস্কৃতিক প্রকাশ / Day 43: Professor Tou-এর সাথে অতীত গল্পের স্পারিং — review teaching language, topic coverage and playlist quality.
-- M06 (দিন ৩৮–৪৫): অপ্রত্যক্ষ অতীত -miş, বাগধারা ও সাংস্কৃতিক প্রকাশ / Day 43: Professor Tou-এর সাথে অতীত গল্পের স্পারিং — confirm teaching language and approve llANfUzxiko
-- M06 (দিন ৩৮–৪৫): অপ্রত্যক্ষ অতীত -miş, বাগধারা ও সাংস্কৃতিক প্রকাশ / Day 43: Professor Tou-এর সাথে অতীত গল্পের স্পারিং — confirm teaching language and approve ICdxAkWaF1g
-- M06 (দিন ৩৮–৪৫): অপ্রত্যক্ষ অতীত -miş, বাগধারা ও সাংস্কৃতিক প্রকাশ / Day 43: Professor Tou-এর সাথে অতীত গল্পের স্পারিং — confirm teaching language and approve iFiP-qCuC5A
-- M06 (দিন ৩৮–৪৫): অপ্রত্যক্ষ অতীত -miş, বাগধারা ও সাংস্কৃতিক প্রকাশ / Day 44: একই স্মৃতি দুই অতীত কালে বলা — review teaching language, topic coverage and playlist quality.
-- M06 (দিন ৩৮–৪৫): অপ্রত্যক্ষ অতীত -miş, বাগধারা ও সাংস্কৃতিক প্রকাশ / Day 44: একই স্মৃতি দুই অতীত কালে বলা — confirm teaching language and approve 1a2VMvRUle8
-- M06 (দিন ৩৮–৪৫): অপ্রত্যক্ষ অতীত -miş, বাগধারা ও সাংস্কৃতিক প্রকাশ / Day 44: একই স্মৃতি দুই অতীত কালে বলা — confirm teaching language and approve 6-4bCWtJIKs
-- M06 (দিন ৩৮–৪৫): অপ্রত্যক্ষ অতীত -miş, বাগধারা ও সাংস্কৃতিক প্রকাশ / Day 44: একই স্মৃতি দুই অতীত কালে বলা — confirm teaching language and approve gYwwnmdF9zA
-- M06 (দিন ৩৮–৪৫): অপ্রত্যক্ষ অতীত -miş, বাগধারা ও সাংস্কৃতিক প্রকাশ / Day 44: একই স্মৃতি দুই অতীত কালে বলা — confirm teaching language and approve s8EUKG_cBwQ
-- M06 (দিন ৩৮–৪৫): অপ্রত্যক্ষ অতীত -miş, বাগধারা ও সাংস্কৃতিক প্রকাশ / Day 45: অতীত ও অপ্রত্যক্ষ কালের স্পিচ শোকেস — review teaching language, topic coverage and playlist quality.
-- M06 (দিন ৩৮–৪৫): অপ্রত্যক্ষ অতীত -miş, বাগধারা ও সাংস্কৃতিক প্রকাশ / Day 45: অতীত ও অপ্রত্যক্ষ কালের স্পিচ শোকেস — confirm teaching language and approve um8soM1rCEs
-- M06 (দিন ৩৮–৪৫): অপ্রত্যক্ষ অতীত -miş, বাগধারা ও সাংস্কৃতিক প্রকাশ / Day 45: অতীত ও অপ্রত্যক্ষ কালের স্পিচ শোকেস — confirm teaching language and approve pPA0k2htGxY
-- M06 (দিন ৩৮–৪৫): অপ্রত্যক্ষ অতীত -miş, বাগধারা ও সাংস্কৃতিক প্রকাশ / Day 45: অতীত ও অপ্রত্যক্ষ কালের স্পিচ শোকেস — confirm teaching language and approve wXHyUxnD6YA
-- M06 (দিন ৩৮–৪৫): অপ্রত্যক্ষ অতীত -miş, বাগধারা ও সাংস্কৃতিক প্রকাশ / Quiz 06: অপ্রত্যক্ষ অতীত -miş, বাগধারা ও সাংস্কৃতিক প্রকাশ (৯০% গেট) — review the draft questions and confirm their educational accuracy.
-- M07 (দিন ৪৬–৫২): ভবিষ্যৎ -ecek ও ভ্রমণ পরিকল্পনা / Day 46: ভবিষ্যৎ কাল -ecek/-acak গঠন — review teaching language, topic coverage and playlist quality.
-- M07 (দিন ৪৬–৫২): ভবিষ্যৎ -ecek ও ভ্রমণ পরিকল্পনা / Day 46: ভবিষ্যৎ কাল -ecek/-acak গঠন — confirm teaching language and approve 9ntoxwB2iOY
-- M07 (দিন ৪৬–৫২): ভবিষ্যৎ -ecek ও ভ্রমণ পরিকল্পনা / Day 46: ভবিষ্যৎ কাল -ecek/-acak গঠন — confirm teaching language and approve 2QGHHrAdUvk
-- M07 (দিন ৪৬–৫২): ভবিষ্যৎ -ecek ও ভ্রমণ পরিকল্পনা / Day 46: ভবিষ্যৎ কাল -ecek/-acak গঠন — confirm teaching language and approve WnSa7iQv44s
-- M07 (দিন ৪৬–৫২): ভবিষ্যৎ -ecek ও ভ্রমণ পরিকল্পনা / Day 46: ভবিষ্যৎ কাল -ecek/-acak গঠন — confirm teaching language and approve Ux-3j_wZSV8
-- M07 (দিন ৪৬–৫২): ভবিষ্যৎ -ecek ও ভ্রমণ পরিকল্পনা / Day 47: ভবিষ্যৎ ব্যক্তিগত প্রত্যয় ও সময়সূচক — review teaching language, topic coverage and playlist quality.
-- M07 (দিন ৪৬–৫২): ভবিষ্যৎ -ecek ও ভ্রমণ পরিকল্পনা / Day 47: ভবিষ্যৎ ব্যক্তিগত প্রত্যয় ও সময়সূচক — confirm teaching language and approve DuJnLNzxweU
-- M07 (দিন ৪৬–৫২): ভবিষ্যৎ -ecek ও ভ্রমণ পরিকল্পনা / Day 47: ভবিষ্যৎ ব্যক্তিগত প্রত্যয় ও সময়সূচক — confirm teaching language and approve Za9sfDU9iJA
-- M07 (দিন ৪৬–৫২): ভবিষ্যৎ -ecek ও ভ্রমণ পরিকল্পনা / Day 47: ভবিষ্যৎ ব্যক্তিগত প্রত্যয় ও সময়সূচক — confirm teaching language and approve nGDkdG1ACJ0
-- M07 (দিন ৪৬–৫২): ভবিষ্যৎ -ecek ও ভ্রমণ পরিকল্পনা / Day 47: ভবিষ্যৎ ব্যক্তিগত প্রত্যয় ও সময়সূচক — confirm teaching language and approve WbXCIVMmF4k
-- M07 (দিন ৪৬–৫২): ভবিষ্যৎ -ecek ও ভ্রমণ পরিকল্পনা / Day 48: পরিকল্পনা ও আমন্ত্রণ করা — review teaching language, topic coverage and playlist quality.
-- M07 (দিন ৪৬–৫২): ভবিষ্যৎ -ecek ও ভ্রমণ পরিকল্পনা / Day 48: পরিকল্পনা ও আমন্ত্রণ করা — confirm teaching language and approve d-M3FVaze_E
-- M07 (দিন ৪৬–৫২): ভবিষ্যৎ -ecek ও ভ্রমণ পরিকল্পনা / Day 48: পরিকল্পনা ও আমন্ত্রণ করা — confirm teaching language and approve RnHwXl-6cQg
-- M07 (দিন ৪৬–৫২): ভবিষ্যৎ -ecek ও ভ্রমণ পরিকল্পনা / Day 48: পরিকল্পনা ও আমন্ত্রণ করা — confirm teaching language and approve jracJzbvD1Y
-- M07 (দিন ৪৬–৫২): ভবিষ্যৎ -ecek ও ভ্রমণ পরিকল্পনা / Day 49: টিকিট ও রিজার্ভেশনের বাক্য — review teaching language, topic coverage and playlist quality.
-- M07 (দিন ৪৬–৫২): ভবিষ্যৎ -ecek ও ভ্রমণ পরিকল্পনা / Day 49: টিকিট ও রিজার্ভেশনের বাক্য — confirm teaching language and approve _ERS2QTih3Y
-- M07 (দিন ৪৬–৫২): ভবিষ্যৎ -ecek ও ভ্রমণ পরিকল্পনা / Day 49: টিকিট ও রিজার্ভেশনের বাক্য — confirm teaching language and approve WOS3y3qjEG8
-- M07 (দিন ৪৬–৫২): ভবিষ্যৎ -ecek ও ভ্রমণ পরিকল্পনা / Day 49: টিকিট ও রিজার্ভেশনের বাক্য — confirm teaching language and approve 3U_UPA3p4Is
-- M07 (দিন ৪৬–৫২): ভবিষ্যৎ -ecek ও ভ্রমণ পরিকল্পনা / Day 50: আনুষ্ঠানিক অনুরোধ: rica ederim, lütfen — review teaching language, topic coverage and playlist quality.
-- M07 (দিন ৪৬–৫২): ভবিষ্যৎ -ecek ও ভ্রমণ পরিকল্পনা / Day 50: আনুষ্ঠানিক অনুরোধ: rica ederim, lütfen — confirm teaching language and approve iHVfxazQ3FI
-- M07 (দিন ৪৬–৫২): ভবিষ্যৎ -ecek ও ভ্রমণ পরিকল্পনা / Day 50: আনুষ্ঠানিক অনুরোধ: rica ederim, lütfen — confirm teaching language and approve JQFqz5bvn0A
-- M07 (দিন ৪৬–৫২): ভবিষ্যৎ -ecek ও ভ্রমণ পরিকল্পনা / Day 50: আনুষ্ঠানিক অনুরোধ: rica ederim, lütfen — confirm teaching language and approve AvYuSMqJV-U
-- M07 (দিন ৪৬–৫২): ভবিষ্যৎ -ecek ও ভ্রমণ পরিকল্পনা / Day 51: হোটেল ও বিমানবন্দরের সংলাপ — review teaching language, topic coverage and playlist quality.
-- M07 (দিন ৪৬–৫২): ভবিষ্যৎ -ecek ও ভ্রমণ পরিকল্পনা / Day 51: হোটেল ও বিমানবন্দরের সংলাপ — confirm teaching language and approve evBMzd-s-7s
-- M07 (দিন ৪৬–৫২): ভবিষ্যৎ -ecek ও ভ্রমণ পরিকল্পনা / Day 51: হোটেল ও বিমানবন্দরের সংলাপ — confirm teaching language and approve -yje2jLKHgQ
-- M07 (দিন ৪৬–৫২): ভবিষ্যৎ -ecek ও ভ্রমণ পরিকল্পনা / Day 51: হোটেল ও বিমানবন্দরের সংলাপ — confirm teaching language and approve XJo0PBMPIcE
-- M07 (দিন ৪৬–৫২): ভবিষ্যৎ -ecek ও ভ্রমণ পরিকল্পনা / Day 51: হোটেল ও বিমানবন্দরের সংলাপ — confirm teaching language and approve _9lulXclz3I
-- M07 (দিন ৪৬–৫২): ভবিষ্যৎ -ecek ও ভ্রমণ পরিকল্পনা / Day 52: ভবিষ্যৎ পরিকল্পনার রোলপ্লে ও ভ্রমণসূচি — review teaching language, topic coverage and playlist quality.
-- M07 (দিন ৪৬–৫২): ভবিষ্যৎ -ecek ও ভ্রমণ পরিকল্পনা / Day 52: ভবিষ্যৎ পরিকল্পনার রোলপ্লে ও ভ্রমণসূচি — confirm teaching language and approve 7Is2GoTzLe8
-- M07 (দিন ৪৬–৫২): ভবিষ্যৎ -ecek ও ভ্রমণ পরিকল্পনা / Day 52: ভবিষ্যৎ পরিকল্পনার রোলপ্লে ও ভ্রমণসূচি — confirm teaching language and approve l1L8qnbBVAs
-- M07 (দিন ৪৬–৫২): ভবিষ্যৎ -ecek ও ভ্রমণ পরিকল্পনা / Day 52: ভবিষ্যৎ পরিকল্পনার রোলপ্লে ও ভ্রমণসূচি — confirm teaching language and approve hYd4-buvrhA
-- M07 (দিন ৪৬–৫২): ভবিষ্যৎ -ecek ও ভ্রমণ পরিকল্পনা / Quiz 07: ভবিষ্যৎ -ecek ও ভ্রমণ পরিকল্পনা (৯০% গেট) — review the draft questions and confirm their educational accuracy.
-- M08 (দিন ৫৩–৬০): সাধারণ বর্তমান -ir, ভদ্র অনুরোধ ও পরামর্শ / Day 53: সাধারণ বর্তমান -ir/-ar/-r গঠন — review teaching language, topic coverage and playlist quality.
-- M08 (দিন ৫৩–৬০): সাধারণ বর্তমান -ir, ভদ্র অনুরোধ ও পরামর্শ / Day 53: সাধারণ বর্তমান -ir/-ar/-r গঠন — confirm teaching language and approve GFkT8LbTeTQ
-- M08 (দিন ৫৩–৬০): সাধারণ বর্তমান -ir, ভদ্র অনুরোধ ও পরামর্শ / Day 53: সাধারণ বর্তমান -ir/-ar/-r গঠন — confirm teaching language and approve _nRrBSy1LOQ
-- M08 (দিন ৫৩–৬০): সাধারণ বর্তমান -ir, ভদ্র অনুরোধ ও পরামর্শ / Day 53: সাধারণ বর্তমান -ir/-ar/-r গঠন — confirm teaching language and approve E6S2xv6WFUM
-- M08 (দিন ৫৩–৬০): সাধারণ বর্তমান -ir, ভদ্র অনুরোধ ও পরামর্শ / Day 54: অভ্যাস, সাধারণ সত্য ও প্রবাদ — review teaching language, topic coverage and playlist quality.
-- M08 (দিন ৫৩–৬০): সাধারণ বর্তমান -ir, ভদ্র অনুরোধ ও পরামর্শ / Day 54: অভ্যাস, সাধারণ সত্য ও প্রবাদ — confirm teaching language and approve GWK3Xeg-f1w
-- M08 (দিন ৫৩–৬০): সাধারণ বর্তমান -ir, ভদ্র অনুরোধ ও পরামর্শ / Day 54: অভ্যাস, সাধারণ সত্য ও প্রবাদ — confirm teaching language and approve vNbdLN76Ryc
-- M08 (দিন ৫৩–৬০): সাধারণ বর্তমান -ir, ভদ্র অনুরোধ ও পরামর্শ / Day 54: অভ্যাস, সাধারণ সত্য ও প্রবাদ — confirm teaching language and approve O2RHs4zEjEw
-- M08 (দিন ৫৩–৬০): সাধারণ বর্তমান -ir, ভদ্র অনুরোধ ও পরামর্শ / Day 55: ভদ্র অনুরোধ -ebilir misiniz? — review teaching language, topic coverage and playlist quality.
-- M08 (দিন ৫৩–৬০): সাধারণ বর্তমান -ir, ভদ্র অনুরোধ ও পরামর্শ / Day 55: ভদ্র অনুরোধ -ebilir misiniz? — confirm teaching language and approve XIzfHMpQBT8
-- M08 (দিন ৫৩–৬০): সাধারণ বর্তমান -ir, ভদ্র অনুরোধ ও পরামর্শ / Day 55: ভদ্র অনুরোধ -ebilir misiniz? — confirm teaching language and approve VePyrpblbFg
-- M08 (দিন ৫৩–৬০): সাধারণ বর্তমান -ir, ভদ্র অনুরোধ ও পরামর্শ / Day 55: ভদ্র অনুরোধ -ebilir misiniz? — confirm teaching language and approve brdpwE98r_U
-- M08 (দিন ৫৩–৬০): সাধারণ বর্তমান -ir, ভদ্র অনুরোধ ও পরামর্শ / Day 56: সামর্থ্য/সম্ভাবনা -ebilir/-abilir — review teaching language, topic coverage and playlist quality.
-- M08 (দিন ৫৩–৬০): সাধারণ বর্তমান -ir, ভদ্র অনুরোধ ও পরামর্শ / Day 56: সামর্থ্য/সম্ভাবনা -ebilir/-abilir — confirm teaching language and approve U8r0mStF1jE
-- M08 (দিন ৫৩–৬০): সাধারণ বর্তমান -ir, ভদ্র অনুরোধ ও পরামর্শ / Day 56: সামর্থ্য/সম্ভাবনা -ebilir/-abilir — confirm teaching language and approve Bm65TBGAiYg
-- M08 (দিন ৫৩–৬০): সাধারণ বর্তমান -ir, ভদ্র অনুরোধ ও পরামর্শ / Day 56: সামর্থ্য/সম্ভাবনা -ebilir/-abilir — confirm teaching language and approve ME5MUzjIoaI
-- M08 (দিন ৫৩–৬০): সাধারণ বর্তমান -ir, ভদ্র অনুরোধ ও পরামর্শ / Day 57: পরামর্শ ও কর্তব্য -meli/-malı — review teaching language, topic coverage and playlist quality.
-- M08 (দিন ৫৩–৬০): সাধারণ বর্তমান -ir, ভদ্র অনুরোধ ও পরামর্শ / Day 57: পরামর্শ ও কর্তব্য -meli/-malı — confirm teaching language and approve 4BlwlvMLdBk
-- M08 (দিন ৫৩–৬০): সাধারণ বর্তমান -ir, ভদ্র অনুরোধ ও পরামর্শ / Day 57: পরামর্শ ও কর্তব্য -meli/-malı — confirm teaching language and approve kyn4P5Z_fOA
-- M08 (দিন ৫৩–৬০): সাধারণ বর্তমান -ir, ভদ্র অনুরোধ ও পরামর্শ / Day 57: পরামর্শ ও কর্তব্য -meli/-malı — confirm teaching language and approve GvPqZgqqIik
-- M08 (দিন ৫৩–৬০): সাধারণ বর্তমান -ir, ভদ্র অনুরোধ ও পরামর্শ / Day 58: প্রস্তাব -sek/-sak ও চলো — review teaching language, topic coverage and playlist quality.
-- M08 (দিন ৫৩–৬০): সাধারণ বর্তমান -ir, ভদ্র অনুরোধ ও পরামর্শ / Day 58: প্রস্তাব -sek/-sak ও চলো — confirm teaching language and approve Cfv1FLsD1GI
-- M08 (দিন ৫৩–৬০): সাধারণ বর্তমান -ir, ভদ্র অনুরোধ ও পরামর্শ / Day 58: প্রস্তাব -sek/-sak ও চলো — confirm teaching language and approve W-8xDvIhzec
-- M08 (দিন ৫৩–৬০): সাধারণ বর্তমান -ir, ভদ্র অনুরোধ ও পরামর্শ / Day 58: প্রস্তাব -sek/-sak ও চলো — confirm teaching language and approve jnt3XFsABOU
-- M08 (দিন ৫৩–৬০): সাধারণ বর্তমান -ir, ভদ্র অনুরোধ ও পরামর্শ / Day 58: প্রস্তাব -sek/-sak ও চলো — confirm teaching language and approve JAdSBNj7vjg
-- M08 (দিন ৫৩–৬০): সাধারণ বর্তমান -ir, ভদ্র অনুরোধ ও পরামর্শ / Day 59: মতামত: bence, katılıyorum, katılmıyorum — review teaching language, topic coverage and playlist quality.
-- M08 (দিন ৫৩–৬০): সাধারণ বর্তমান -ir, ভদ্র অনুরোধ ও পরামর্শ / Day 59: মতামত: bence, katılıyorum, katılmıyorum — confirm teaching language and approve 5UTieeWRgec
-- M08 (দিন ৫৩–৬০): সাধারণ বর্তমান -ir, ভদ্র অনুরোধ ও পরামর্শ / Day 59: মতামত: bence, katılıyorum, katılmıyorum — confirm teaching language and approve vp1CuGFVUcE
-- M08 (দিন ৫৩–৬০): সাধারণ বর্তমান -ir, ভদ্র অনুরোধ ও পরামর্শ / Day 59: মতামত: bence, katılıyorum, katılmıyorum — confirm teaching language and approve P7cOdEXGhoM
-- M08 (দিন ৫৩–৬০): সাধারণ বর্তমান -ir, ভদ্র অনুরোধ ও পরামর্শ / Day 59: মতামত: bence, katılıyorum, katılmıyorum — confirm teaching language and approve 7KPT3pkWm1s
-- M08 (দিন ৫৩–৬০): সাধারণ বর্তমান -ir, ভদ্র অনুরোধ ও পরামর্শ / Day 60: সাধারণ বর্তমান ও ভদ্র কথার বিতর্ক অনুশীলন — review teaching language, topic coverage and playlist quality.
-- M08 (দিন ৫৩–৬০): সাধারণ বর্তমান -ir, ভদ্র অনুরোধ ও পরামর্শ / Day 60: সাধারণ বর্তমান ও ভদ্র কথার বিতর্ক অনুশীলন — confirm teaching language and approve SzrYdFgcr1I
-- M08 (দিন ৫৩–৬০): সাধারণ বর্তমান -ir, ভদ্র অনুরোধ ও পরামর্শ / Day 60: সাধারণ বর্তমান ও ভদ্র কথার বিতর্ক অনুশীলন — confirm teaching language and approve 3lleZwBKpCc
-- M08 (দিন ৫৩–৬০): সাধারণ বর্তমান -ir, ভদ্র অনুরোধ ও পরামর্শ / Day 60: সাধারণ বর্তমান ও ভদ্র কথার বিতর্ক অনুশীলন — confirm teaching language and approve JdtPjV2IHqI
-- M08 (দিন ৫৩–৬০): সাধারণ বর্তমান -ir, ভদ্র অনুরোধ ও পরামর্শ / Quiz 08: সাধারণ বর্তমান -ir, ভদ্র অনুরোধ ও পরামর্শ (৯০% গেট) — review the draft questions and confirm their educational accuracy.
-- M09 (দিন ৬১–৬৭): ক্রিয়াবাচক বিশেষ্য -mek/-me ও কৃদন্ত / Day 61: ক্রিয়াবাচক বিশেষ্য -mek/-mak — review teaching language, topic coverage and playlist quality.
-- M09 (দিন ৬১–৬৭): ক্রিয়াবাচক বিশেষ্য -mek/-me ও কৃদন্ত / Day 61: ক্রিয়াবাচক বিশেষ্য -mek/-mak — confirm teaching language and approve prOICYpeuVw
-- M09 (দিন ৬১–৬৭): ক্রিয়াবাচক বিশেষ্য -mek/-me ও কৃদন্ত / Day 61: ক্রিয়াবাচক বিশেষ্য -mek/-mak — confirm teaching language and approve YuQ1YQv791I
-- M09 (দিন ৬১–৬৭): ক্রিয়াবাচক বিশেষ্য -mek/-me ও কৃদন্ত / Day 61: ক্রিয়াবাচক বিশেষ্য -mek/-mak — confirm teaching language and approve qpb-t9bWsPQ
-- M09 (দিন ৬১–৬৭): ক্রিয়াবাচক বিশেষ্য -mek/-me ও কৃদন্ত / Day 61: ক্রিয়াবাচক বিশেষ্য -mek/-mak — confirm teaching language and approve YzSw8txoqHs
-- M09 (দিন ৬১–৬৭): ক্রিয়াবাচক বিশেষ্য -mek/-me ও কৃদন্ত / Day 61: ক্রিয়াবাচক বিশেষ্য -mek/-mak — confirm teaching language and approve 1bDskTKQi4o
-- M09 (দিন ৬১–৬৭): ক্রিয়াবাচক বিশেষ্য -mek/-me ও কৃদন্ত / Day 62: ক্রিয়াবাচক বিশেষ্য -me/-ma ও ইচ্ছা — review teaching language, topic coverage and playlist quality.
-- M09 (দিন ৬১–৬৭): ক্রিয়াবাচক বিশেষ্য -mek/-me ও কৃদন্ত / Day 62: ক্রিয়াবাচক বিশেষ্য -me/-ma ও ইচ্ছা — confirm teaching language and approve FRUSSu2MuBc
-- M09 (দিন ৬১–৬৭): ক্রিয়াবাচক বিশেষ্য -mek/-me ও কৃদন্ত / Day 62: ক্রিয়াবাচক বিশেষ্য -me/-ma ও ইচ্ছা — confirm teaching language and approve ojcRDvv1ats
-- M09 (দিন ৬১–৬৭): ক্রিয়াবাচক বিশেষ্য -mek/-me ও কৃদন্ত / Day 62: ক্রিয়াবাচক বিশেষ্য -me/-ma ও ইচ্ছা — confirm teaching language and approve AlYrmH6JIr8
-- M09 (দিন ৬১–৬৭): ক্রিয়াবাচক বিশেষ্য -mek/-me ও কৃদন্ত / Day 62: ক্রিয়াবাচক বিশেষ্য -me/-ma ও ইচ্ছা — confirm teaching language and approve jg6Y8e14Cyw
-- M09 (দিন ৬১–৬৭): ক্রিয়াবাচক বিশেষ্য -mek/-me ও কৃদন্ত / Day 62: ক্রিয়াবাচক বিশেষ্য -me/-ma ও ইচ্ছা — confirm teaching language and approve 2cNeXzyh6fo
-- M09 (দিন ৬১–৬৭): ক্রিয়াবাচক বিশেষ্য -mek/-me ও কৃদন্ত / Day 63: সম্পর্কবাচক কৃদন্ত -en/-an — review teaching language, topic coverage and playlist quality.
-- M09 (দিন ৬১–৬৭): ক্রিয়াবাচক বিশেষ্য -mek/-me ও কৃদন্ত / Day 63: সম্পর্কবাচক কৃদন্ত -en/-an — confirm teaching language and approve QpDEBPC00fw
-- M09 (দিন ৬১–৬৭): ক্রিয়াবাচক বিশেষ্য -mek/-me ও কৃদন্ত / Day 63: সম্পর্কবাচক কৃদন্ত -en/-an — confirm teaching language and approve YLIVLWrG1sc
-- M09 (দিন ৬১–৬৭): ক্রিয়াবাচক বিশেষ্য -mek/-me ও কৃদন্ত / Day 63: সম্পর্কবাচক কৃদন্ত -en/-an — confirm teaching language and approve CqSIRPNtA5o
-- M09 (দিন ৬১–৬৭): ক্রিয়াবাচক বিশেষ্য -mek/-me ও কৃদন্ত / Day 63: সম্পর্কবাচক কৃদন্ত -en/-an — confirm teaching language and approve fZx7mRcUcqQ
-- M09 (দিন ৬১–৬৭): ক্রিয়াবাচক বিশেষ্য -mek/-me ও কৃদন্ত / Day 63: সম্পর্কবাচক কৃদন্ত -en/-an — confirm teaching language and approve nxymj-c_N9Q
-- M09 (দিন ৬১–৬৭): ক্রিয়াবাচক বিশেষ্য -mek/-me ও কৃদন্ত / Day 63: সম্পর্কবাচক কৃদন্ত -en/-an — confirm teaching language and approve Mmbmhei5wxI
-- M09 (দিন ৬১–৬৭): ক্রিয়াবাচক বিশেষ্য -mek/-me ও কৃদন্ত / Day 64: কৃদন্ত -diği/-dığı গঠন — review teaching language, topic coverage and playlist quality.
-- M09 (দিন ৬১–৬৭): ক্রিয়াবাচক বিশেষ্য -mek/-me ও কৃদন্ত / Day 64: কৃদন্ত -diği/-dığı গঠন — confirm teaching language and approve 5nD7XNZaqHY
-- M09 (দিন ৬১–৬৭): ক্রিয়াবাচক বিশেষ্য -mek/-me ও কৃদন্ত / Day 64: কৃদন্ত -diği/-dığı গঠন — confirm teaching language and approve eU9GjaduQnc
-- M09 (দিন ৬১–৬৭): ক্রিয়াবাচক বিশেষ্য -mek/-me ও কৃদন্ত / Day 64: কৃদন্ত -diği/-dığı গঠন — confirm teaching language and approve 2UtwPSc-2pM
-- M09 (দিন ৬১–৬৭): ক্রিয়াবাচক বিশেষ্য -mek/-me ও কৃদন্ত / Day 64: কৃদন্ত -diği/-dığı গঠন — confirm teaching language and approve LF0INTWAwUI
-- M09 (দিন ৬১–৬৭): ক্রিয়াবাচক বিশেষ্য -mek/-me ও কৃদন্ত / Day 64: কৃদন্ত -diği/-dığı গঠন — confirm teaching language and approve WtOATNGdjoA
-- M09 (দিন ৬১–৬৭): ক্রিয়াবাচক বিশেষ্য -mek/-me ও কৃদন্ত / Day 64: কৃদন্ত -diği/-dığı গঠন — confirm teaching language and approve dyCoY4GTf50
-- M09 (দিন ৬১–৬৭): ক্রিয়াবাচক বিশেষ্য -mek/-me ও কৃদন্ত / Day 65: জটিল বাক্য জোড়া দেওয়ার অনুশীলন — review teaching language, topic coverage and playlist quality.
-- M09 (দিন ৬১–৬৭): ক্রিয়াবাচক বিশেষ্য -mek/-me ও কৃদন্ত / Day 65: জটিল বাক্য জোড়া দেওয়ার অনুশীলন — confirm teaching language and approve K6BOBiuOzXU
-- M09 (দিন ৬১–৬৭): ক্রিয়াবাচক বিশেষ্য -mek/-me ও কৃদন্ত / Day 65: জটিল বাক্য জোড়া দেওয়ার অনুশীলন — confirm teaching language and approve V1KjZBDgBEc
-- M09 (দিন ৬১–৬৭): ক্রিয়াবাচক বিশেষ্য -mek/-me ও কৃদন্ত / Day 65: জটিল বাক্য জোড়া দেওয়ার অনুশীলন — confirm teaching language and approve FTHhNX4lBp4
-- M09 (দিন ৬১–৬৭): ক্রিয়াবাচক বিশেষ্য -mek/-me ও কৃদন্ত / Day 65: জটিল বাক্য জোড়া দেওয়ার অনুশীলন — confirm teaching language and approve q17roCsVF-c
-- M09 (দিন ৬১–৬৭): ক্রিয়াবাচক বিশেষ্য -mek/-me ও কৃদন্ত / Day 65: জটিল বাক্য জোড়া দেওয়ার অনুশীলন — confirm teaching language and approve js-R5UAjtz0
-- M09 (দিন ৬১–৬৭): ক্রিয়াবাচক বিশেষ্য -mek/-me ও কৃদন্ত / Day 65: জটিল বাক্য জোড়া দেওয়ার অনুশীলন — confirm teaching language and approve mtlxejN1bP0
-- M09 (দিন ৬১–৬৭): ক্রিয়াবাচক বিশেষ্য -mek/-me ও কৃদন্ত / Day 65: জটিল বাক্য জোড়া দেওয়ার অনুশীলন — confirm teaching language and approve 9JQhuId7jDg
-- M09 (দিন ৬১–৬৭): ক্রিয়াবাচক বিশেষ্য -mek/-me ও কৃদন্ত / Day 65: জটিল বাক্য জোড়া দেওয়ার অনুশীলন — confirm teaching language and approve vIu5NzTKsNk
-- M09 (দিন ৬১–৬৭): ক্রিয়াবাচক বিশেষ্য -mek/-me ও কৃদন্ত / Day 66: ছোট তুর্কি অনুচ্ছেদ জোরে পড়া — review teaching language, topic coverage and playlist quality.
-- M09 (দিন ৬১–৬৭): ক্রিয়াবাচক বিশেষ্য -mek/-me ও কৃদন্ত / Day 66: ছোট তুর্কি অনুচ্ছেদ জোরে পড়া — confirm teaching language and approve Gc_dZV47vdY
-- M09 (দিন ৬১–৬৭): ক্রিয়াবাচক বিশেষ্য -mek/-me ও কৃদন্ত / Day 66: ছোট তুর্কি অনুচ্ছেদ জোরে পড়া — confirm teaching language and approve BkAxRNLmRk0
-- M09 (দিন ৬১–৬৭): ক্রিয়াবাচক বিশেষ্য -mek/-me ও কৃদন্ত / Day 66: ছোট তুর্কি অনুচ্ছেদ জোরে পড়া — confirm teaching language and approve PIHpG7G64t8
-- M09 (দিন ৬১–৬৭): ক্রিয়াবাচক বিশেষ্য -mek/-me ও কৃদন্ত / Day 66: ছোট তুর্কি অনুচ্ছেদ জোরে পড়া — confirm teaching language and approve hzJaZOvzTPE
-- M09 (দিন ৬১–৬৭): ক্রিয়াবাচক বিশেষ্য -mek/-me ও কৃদন্ত / Day 66: ছোট তুর্কি অনুচ্ছেদ জোরে পড়া — confirm teaching language and approve RiJwdlVu8Pc
-- M09 (দিন ৬১–৬৭): ক্রিয়াবাচক বিশেষ্য -mek/-me ও কৃদন্ত / Day 67: বাক্য-জটিলতা স্পিকিং ড্রিল — review teaching language, topic coverage and playlist quality.
-- M09 (দিন ৬১–৬৭): ক্রিয়াবাচক বিশেষ্য -mek/-me ও কৃদন্ত / Day 67: বাক্য-জটিলতা স্পিকিং ড্রিল — confirm teaching language and approve 9Cb2S8qsNbI
-- M09 (দিন ৬১–৬৭): ক্রিয়াবাচক বিশেষ্য -mek/-me ও কৃদন্ত / Day 67: বাক্য-জটিলতা স্পিকিং ড্রিল — confirm teaching language and approve CExL5bfwsuo
-- M09 (দিন ৬১–৬৭): ক্রিয়াবাচক বিশেষ্য -mek/-me ও কৃদন্ত / Day 67: বাক্য-জটিলতা স্পিকিং ড্রিল — confirm teaching language and approve VPq8O-aqEhk
-- M09 (দিন ৬১–৬৭): ক্রিয়াবাচক বিশেষ্য -mek/-me ও কৃদন্ত / Day 67: বাক্য-জটিলতা স্পিকিং ড্রিল — confirm teaching language and approve u7CljFa7dOk
-- M09 (দিন ৬১–৬৭): ক্রিয়াবাচক বিশেষ্য -mek/-me ও কৃদন্ত / Day 67: বাক্য-জটিলতা স্পিকিং ড্রিল — confirm teaching language and approve a1QQ6mX_yJU
-- M09 (দিন ৬১–৬৭): ক্রিয়াবাচক বিশেষ্য -mek/-me ও কৃদন্ত / Day 67: বাক্য-জটিলতা স্পিকিং ড্রিল — confirm teaching language and approve qwXAYe2Sefg
-- M09 (দিন ৬১–৬৭): ক্রিয়াবাচক বিশেষ্য -mek/-me ও কৃদন্ত / Quiz 09: ক্রিয়াবাচক বিশেষ্য -mek/-me ও কৃদন্ত (৯০% গেট) — review the draft questions and confirm their educational accuracy.
-- M10 (দিন ৬৮–৭৫): শর্তবাচক -se/-sa, কারণ-ফল ও কর্মক্ষেত্রের তুর্কি / Day 68: শর্তবাচক -se/-sa গঠন — review teaching language, topic coverage and playlist quality.
-- M10 (দিন ৬৮–৭৫): শর্তবাচক -se/-sa, কারণ-ফল ও কর্মক্ষেত্রের তুর্কি / Day 68: শর্তবাচক -se/-sa গঠন — confirm teaching language and approve MXhFer7IRsM
-- M10 (দিন ৬৮–৭৫): শর্তবাচক -se/-sa, কারণ-ফল ও কর্মক্ষেত্রের তুর্কি / Day 68: শর্তবাচক -se/-sa গঠন — confirm teaching language and approve H0WL19S2FKY
-- M10 (দিন ৬৮–৭৫): শর্তবাচক -se/-sa, কারণ-ফল ও কর্মক্ষেত্রের তুর্কি / Day 68: শর্তবাচক -se/-sa গঠন — confirm teaching language and approve 7TPJIM8w2OI
-- M10 (দিন ৬৮–৭৫): শর্তবাচক -se/-sa, কারণ-ফল ও কর্মক্ষেত্রের তুর্কি / Day 68: শর্তবাচক -se/-sa গঠন — confirm teaching language and approve 1teBEAmab2o
-- M10 (দিন ৬৮–৭৫): শর্তবাচক -se/-sa, কারণ-ফল ও কর্মক্ষেত্রের তুর্কি / Day 68: শর্তবাচক -se/-sa গঠন — confirm teaching language and approve CFbpgtvXWxE
-- M10 (দিন ৬৮–৭৫): শর্তবাচক -se/-sa, কারণ-ফল ও কর্মক্ষেত্রের তুর্কি / Day 68: শর্তবাচক -se/-sa গঠন — confirm teaching language and approve Bi8gWL2lJ5Y
-- M10 (দিন ৬৮–৭৫): শর্তবাচক -se/-sa, কারণ-ফল ও কর্মক্ষেত্রের তুর্কি / Day 69: বাস্তব ও কল্পিত শর্তবাক্য — review teaching language, topic coverage and playlist quality.
-- M10 (দিন ৬৮–৭৫): শর্তবাচক -se/-sa, কারণ-ফল ও কর্মক্ষেত্রের তুর্কি / Day 69: বাস্তব ও কল্পিত শর্তবাক্য — confirm teaching language and approve BqvyL0JW8Dw
-- M10 (দিন ৬৮–৭৫): শর্তবাচক -se/-sa, কারণ-ফল ও কর্মক্ষেত্রের তুর্কি / Day 69: বাস্তব ও কল্পিত শর্তবাক্য — confirm teaching language and approve KxMuFdJcIXM
-- M10 (দিন ৬৮–৭৫): শর্তবাচক -se/-sa, কারণ-ফল ও কর্মক্ষেত্রের তুর্কি / Day 69: বাস্তব ও কল্পিত শর্তবাক্য — confirm teaching language and approve vSazYEDprgU
-- M10 (দিন ৬৮–৭৫): শর্তবাচক -se/-sa, কারণ-ফল ও কর্মক্ষেত্রের তুর্কি / Day 69: বাস্তব ও কল্পিত শর্তবাক্য — confirm teaching language and approve oilNBUk-5Gw
-- M10 (দিন ৬৮–৭৫): শর্তবাচক -se/-sa, কারণ-ফল ও কর্মক্ষেত্রের তুর্কি / Day 69: বাস্তব ও কল্পিত শর্তবাক্য — confirm teaching language and approve z5yTwIeIRYM
-- M10 (দিন ৬৮–৭৫): শর্তবাচক -se/-sa, কারণ-ফল ও কর্মক্ষেত্রের তুর্কি / Day 69: বাস্তব ও কল্পিত শর্তবাক্য — confirm teaching language and approve axEm9v71TYU
-- M10 (দিন ৬৮–৭৫): শর্তবাচক -se/-sa, কারণ-ফল ও কর্মক্ষেত্রের তুর্কি / Day 70: কারণ-ফল: çünkü, bu yüzden, için — review teaching language, topic coverage and playlist quality.
-- M10 (দিন ৬৮–৭৫): শর্তবাচক -se/-sa, কারণ-ফল ও কর্মক্ষেত্রের তুর্কি / Day 70: কারণ-ফল: çünkü, bu yüzden, için — confirm teaching language and approve Ce6TL0xyFG0
-- M10 (দিন ৬৮–৭৫): শর্তবাচক -se/-sa, কারণ-ফল ও কর্মক্ষেত্রের তুর্কি / Day 70: কারণ-ফল: çünkü, bu yüzden, için — confirm teaching language and approve mp69AlsaFec
-- M10 (দিন ৬৮–৭৫): শর্তবাচক -se/-sa, কারণ-ফল ও কর্মক্ষেত্রের তুর্কি / Day 70: কারণ-ফল: çünkü, bu yüzden, için — confirm teaching language and approve AVVezp-WGVM
-- M10 (দিন ৬৮–৭৫): শর্তবাচক -se/-sa, কারণ-ফল ও কর্মক্ষেত্রের তুর্কি / Day 70: কারণ-ফল: çünkü, bu yüzden, için — confirm teaching language and approve S0ixchpODCU
-- M10 (দিন ৬৮–৭৫): শর্তবাচক -se/-sa, কারণ-ফল ও কর্মক্ষেত্রের তুর্কি / Day 70: কারণ-ফল: çünkü, bu yüzden, için — confirm teaching language and approve _PtL62V8Xt8
-- M10 (দিন ৬৮–৭৫): শর্তবাচক -se/-sa, কারণ-ফল ও কর্মক্ষেত্রের তুর্কি / Day 71: আনুষ্ঠানিক ইমেইলের অভিবাদন ও সমাপ্তি — review teaching language, topic coverage and playlist quality.
-- M10 (দিন ৬৮–৭৫): শর্তবাচক -se/-sa, কারণ-ফল ও কর্মক্ষেত্রের তুর্কি / Day 71: আনুষ্ঠানিক ইমেইলের অভিবাদন ও সমাপ্তি — confirm teaching language and approve 7D8FBMBTHwA
-- M10 (দিন ৬৮–৭৫): শর্তবাচক -se/-sa, কারণ-ফল ও কর্মক্ষেত্রের তুর্কি / Day 71: আনুষ্ঠানিক ইমেইলের অভিবাদন ও সমাপ্তি — confirm teaching language and approve WRgwWIHgm3o
-- M10 (দিন ৬৮–৭৫): শর্তবাচক -se/-sa, কারণ-ফল ও কর্মক্ষেত্রের তুর্কি / Day 71: আনুষ্ঠানিক ইমেইলের অভিবাদন ও সমাপ্তি — confirm teaching language and approve LJICL5uT4Jo
-- M10 (দিন ৬৮–৭৫): শর্তবাচক -se/-sa, কারণ-ফল ও কর্মক্ষেত্রের তুর্কি / Day 72: কর্মক্ষেত্রের মিটিং phrase ও আপডেট — review teaching language, topic coverage and playlist quality.
-- M10 (দিন ৬৮–৭৫): শর্তবাচক -se/-sa, কারণ-ফল ও কর্মক্ষেত্রের তুর্কি / Day 72: কর্মক্ষেত্রের মিটিং phrase ও আপডেট — confirm teaching language and approve ueBeJiKHanA
-- M10 (দিন ৬৮–৭৫): শর্তবাচক -se/-sa, কারণ-ফল ও কর্মক্ষেত্রের তুর্কি / Day 72: কর্মক্ষেত্রের মিটিং phrase ও আপডেট — confirm teaching language and approve 2xsQv0eo2zw
-- M10 (দিন ৬৮–৭৫): শর্তবাচক -se/-sa, কারণ-ফল ও কর্মক্ষেত্রের তুর্কি / Day 72: কর্মক্ষেত্রের মিটিং phrase ও আপডেট — confirm teaching language and approve nFg_jzmg8Fc
-- M10 (দিন ৬৮–৭৫): শর্তবাচক -se/-sa, কারণ-ফল ও কর্মক্ষেত্রের তুর্কি / Day 72: কর্মক্ষেত্রের মিটিং phrase ও আপডেট — confirm teaching language and approve W0G_WOIRD6Q
-- M10 (দিন ৬৮–৭৫): শর্তবাচক -se/-sa, কারণ-ফল ও কর্মক্ষেত্রের তুর্কি / Day 73: ফোন ও অ্যাপয়েন্টমেন্টের তুর্কি — review teaching language, topic coverage and playlist quality.
-- M10 (দিন ৬৮–৭৫): শর্তবাচক -se/-sa, কারণ-ফল ও কর্মক্ষেত্রের তুর্কি / Day 73: ফোন ও অ্যাপয়েন্টমেন্টের তুর্কি — confirm teaching language and approve DzmyKgo5tlo
-- M10 (দিন ৬৮–৭৫): শর্তবাচক -se/-sa, কারণ-ফল ও কর্মক্ষেত্রের তুর্কি / Day 73: ফোন ও অ্যাপয়েন্টমেন্টের তুর্কি — confirm teaching language and approve Je_VyqBSyvE
-- M10 (দিন ৬৮–৭৫): শর্তবাচক -se/-sa, কারণ-ফল ও কর্মক্ষেত্রের তুর্কি / Day 73: ফোন ও অ্যাপয়েন্টমেন্টের তুর্কি — confirm teaching language and approve cFWgvkV1_AQ
-- M10 (দিন ৬৮–৭৫): শর্তবাচক -se/-sa, কারণ-ফল ও কর্মক্ষেত্রের তুর্কি / Day 73: ফোন ও অ্যাপয়েন্টমেন্টের তুর্কি — confirm teaching language and approve jxg5STbvLcM
-- M10 (দিন ৬৮–৭৫): শর্তবাচক -se/-sa, কারণ-ফল ও কর্মক্ষেত্রের তুর্কি / Day 74: সমস্যা সমাধান ও অনুরোধের escalation — review teaching language, topic coverage and playlist quality.
-- M10 (দিন ৬৮–৭৫): শর্তবাচক -se/-sa, কারণ-ফল ও কর্মক্ষেত্রের তুর্কি / Day 74: সমস্যা সমাধান ও অনুরোধের escalation — confirm teaching language and approve LKH1g9Xbu_w
-- M10 (দিন ৬৮–৭৫): শর্তবাচক -se/-sa, কারণ-ফল ও কর্মক্ষেত্রের তুর্কি / Day 74: সমস্যা সমাধান ও অনুরোধের escalation — confirm teaching language and approve 3PSvrpKEttI
-- M10 (দিন ৬৮–৭৫): শর্তবাচক -se/-sa, কারণ-ফল ও কর্মক্ষেত্রের তুর্কি / Day 74: সমস্যা সমাধান ও অনুরোধের escalation — confirm teaching language and approve ePUDj74a7QQ
-- M10 (দিন ৬৮–৭৫): শর্তবাচক -se/-sa, কারণ-ফল ও কর্মক্ষেত্রের তুর্কি / Day 74: সমস্যা সমাধান ও অনুরোধের escalation — confirm teaching language and approve pz_4UtNoqF4
-- M10 (দিন ৬৮–৭৫): শর্তবাচক -se/-sa, কারণ-ফল ও কর্মক্ষেত্রের তুর্কি / Day 74: সমস্যা সমাধান ও অনুরোধের escalation — confirm teaching language and approve KWDI0ev89Lw
-- M10 (দিন ৬৮–৭৫): শর্তবাচক -se/-sa, কারণ-ফল ও কর্মক্ষেত্রের তুর্কি / Day 75: কর্মক্ষেত্রের রোলপ্লে ও ইমেইল রিভিউ — review teaching language, topic coverage and playlist quality.
-- M10 (দিন ৬৮–৭৫): শর্তবাচক -se/-sa, কারণ-ফল ও কর্মক্ষেত্রের তুর্কি / Day 75: কর্মক্ষেত্রের রোলপ্লে ও ইমেইল রিভিউ — confirm teaching language and approve MjiYL9eV-UE
-- M10 (দিন ৬৮–৭৫): শর্তবাচক -se/-sa, কারণ-ফল ও কর্মক্ষেত্রের তুর্কি / Day 75: কর্মক্ষেত্রের রোলপ্লে ও ইমেইল রিভিউ — confirm teaching language and approve 4J8c6dfwvsU
-- M10 (দিন ৬৮–৭৫): শর্তবাচক -se/-sa, কারণ-ফল ও কর্মক্ষেত্রের তুর্কি / Day 75: কর্মক্ষেত্রের রোলপ্লে ও ইমেইল রিভিউ — confirm teaching language and approve NdJ-SjXp1NQ
-- M10 (দিন ৬৮–৭৫): শর্তবাচক -se/-sa, কারণ-ফল ও কর্মক্ষেত্রের তুর্কি / Day 75: কর্মক্ষেত্রের রোলপ্লে ও ইমেইল রিভিউ — confirm teaching language and approve EbXWIs3kUsw
-- M10 (দিন ৬৮–৭৫): শর্তবাচক -se/-sa, কারণ-ফল ও কর্মক্ষেত্রের তুর্কি / Day 75: কর্মক্ষেত্রের রোলপ্লে ও ইমেইল রিভিউ — confirm teaching language and approve dPlGyGbEJCQ
-- M10 (দিন ৬৮–৭৫): শর্তবাচক -se/-sa, কারণ-ফল ও কর্মক্ষেত্রের তুর্কি / Day 75: কর্মক্ষেত্রের রোলপ্লে ও ইমেইল রিভিউ — confirm teaching language and approve 59xzqff7a1Q
-- M10 (দিন ৬৮–৭৫): শর্তবাচক -se/-sa, কারণ-ফল ও কর্মক্ষেত্রের তুর্কি / Quiz 10: শর্তবাচক -se/-sa, কারণ-ফল ও কর্মক্ষেত্রের তুর্কি (৯০% গেট) — review the draft questions and confirm their educational accuracy.
-- M11 (দিন ৭৬–৮২): সংবাদ, পডকাস্ট, ভাষার ধারা ও বিতর্ক / Day 76: তুর্কি সংবাদের শিরোনাম ও শ্রবণ — review teaching language, topic coverage and playlist quality.
-- M11 (দিন ৭৬–৮২): সংবাদ, পডকাস্ট, ভাষার ধারা ও বিতর্ক / Day 76: তুর্কি সংবাদের শিরোনাম ও শ্রবণ — confirm teaching language and approve nktn5XidMAc
-- M11 (দিন ৭৬–৮২): সংবাদ, পডকাস্ট, ভাষার ধারা ও বিতর্ক / Day 76: তুর্কি সংবাদের শিরোনাম ও শ্রবণ — confirm teaching language and approve F7OcOZT8DFE
-- M11 (দিন ৭৬–৮২): সংবাদ, পডকাস্ট, ভাষার ধারা ও বিতর্ক / Day 76: তুর্কি সংবাদের শিরোনাম ও শ্রবণ — confirm teaching language and approve lViDAmee6sg
-- M11 (দিন ৭৬–৮২): সংবাদ, পডকাস্ট, ভাষার ধারা ও বিতর্ক / Day 77: পডকাস্ট বোঝাপড়া ও নোট নেওয়া — review teaching language, topic coverage and playlist quality.
-- M11 (দিন ৭৬–৮২): সংবাদ, পডকাস্ট, ভাষার ধারা ও বিতর্ক / Day 77: পডকাস্ট বোঝাপড়া ও নোট নেওয়া — confirm teaching language and approve 9xbvoOv6wW0
-- M11 (দিন ৭৬–৮২): সংবাদ, পডকাস্ট, ভাষার ধারা ও বিতর্ক / Day 77: পডকাস্ট বোঝাপড়া ও নোট নেওয়া — confirm teaching language and approve 9jPm9DozScw
-- M11 (দিন ৭৬–৮২): সংবাদ, পডকাস্ট, ভাষার ধারা ও বিতর্ক / Day 77: পডকাস্ট বোঝাপড়া ও নোট নেওয়া — confirm teaching language and approve u2DXykTJPBY
-- M11 (দিন ৭৬–৮২): সংবাদ, পডকাস্ট, ভাষার ধারা ও বিতর্ক / Day 77: পডকাস্ট বোঝাপড়া ও নোট নেওয়া — confirm teaching language and approve x51k2Y_yg2E
-- M11 (দিন ৭৬–৮২): সংবাদ, পডকাস্ট, ভাষার ধারা ও বিতর্ক / Day 77: পডকাস্ট বোঝাপড়া ও নোট নেওয়া — confirm teaching language and approve hcGEBmojH3g
-- M11 (দিন ৭৬–৮২): সংবাদ, পডকাস্ট, ভাষার ধারা ও বিতর্ক / Day 77: পডকাস্ট বোঝাপড়া ও নোট নেওয়া — confirm teaching language and approve BtCK7a58lbs
-- M11 (দিন ৭৬–৮২): সংবাদ, পডকাস্ট, ভাষার ধারা ও বিতর্ক / Day 78: তুর্কি নাটকের সংলাপ ও কথ্য ভাষা — review teaching language, topic coverage and playlist quality.
-- M11 (দিন ৭৬–৮২): সংবাদ, পডকাস্ট, ভাষার ধারা ও বিতর্ক / Day 78: তুর্কি নাটকের সংলাপ ও কথ্য ভাষা — confirm teaching language and approve L0K-m66PmCE
-- M11 (দিন ৭৬–৮২): সংবাদ, পডকাস্ট, ভাষার ধারা ও বিতর্ক / Day 78: তুর্কি নাটকের সংলাপ ও কথ্য ভাষা — confirm teaching language and approve Jvo1kWWXOB8
-- M11 (দিন ৭৬–৮২): সংবাদ, পডকাস্ট, ভাষার ধারা ও বিতর্ক / Day 78: তুর্কি নাটকের সংলাপ ও কথ্য ভাষা — confirm teaching language and approve ckdppVizOWI
-- M11 (দিন ৭৬–৮২): সংবাদ, পডকাস্ট, ভাষার ধারা ও বিতর্ক / Day 78: তুর্কি নাটকের সংলাপ ও কথ্য ভাষা — confirm teaching language and approve DQckFA2zC5w
-- M11 (দিন ৭৬–৮২): সংবাদ, পডকাস্ট, ভাষার ধারা ও বিতর্ক / Day 78: তুর্কি নাটকের সংলাপ ও কথ্য ভাষা — confirm teaching language and approve i4K7QScC37g
-- M11 (দিন ৭৬–৮২): সংবাদ, পডকাস্ট, ভাষার ধারা ও বিতর্ক / Day 78: তুর্কি নাটকের সংলাপ ও কথ্য ভাষা — confirm teaching language and approve HVQ5xOfslRs
-- M11 (দিন ৭৬–৮২): সংবাদ, পডকাস্ট, ভাষার ধারা ও বিতর্ক / Day 79: আনুষ্ঠানিক বনাম কথ্য ধারা বদল — review teaching language, topic coverage and playlist quality.
-- M11 (দিন ৭৬–৮২): সংবাদ, পডকাস্ট, ভাষার ধারা ও বিতর্ক / Day 79: আনুষ্ঠানিক বনাম কথ্য ধারা বদল — confirm teaching language and approve MN8X4AWgU5w
-- M11 (দিন ৭৬–৮২): সংবাদ, পডকাস্ট, ভাষার ধারা ও বিতর্ক / Day 79: আনুষ্ঠানিক বনাম কথ্য ধারা বদল — confirm teaching language and approve cTCAsvdFwAM
-- M11 (দিন ৭৬–৮২): সংবাদ, পডকাস্ট, ভাষার ধারা ও বিতর্ক / Day 79: আনুষ্ঠানিক বনাম কথ্য ধারা বদল — confirm teaching language and approve UeJdL3XIP4E
-- M11 (দিন ৭৬–৮২): সংবাদ, পডকাস্ট, ভাষার ধারা ও বিতর্ক / Day 79: আনুষ্ঠানিক বনাম কথ্য ধারা বদল — confirm teaching language and approve QJDZxdbESi0
-- M11 (দিন ৭৬–৮২): সংবাদ, পডকাস্ট, ভাষার ধারা ও বিতর্ক / Day 80: বিতর্কের বাক্য: একমত, ভিন্নমত, প্রশ্ন — review teaching language, topic coverage and playlist quality.
-- M11 (দিন ৭৬–৮২): সংবাদ, পডকাস্ট, ভাষার ধারা ও বিতর্ক / Day 80: বিতর্কের বাক্য: একমত, ভিন্নমত, প্রশ্ন — confirm teaching language and approve 6Cv1MFRlEZY
-- M11 (দিন ৭৬–৮২): সংবাদ, পডকাস্ট, ভাষার ধারা ও বিতর্ক / Day 80: বিতর্কের বাক্য: একমত, ভিন্নমত, প্রশ্ন — confirm teaching language and approve hZxzhuOxrFU
-- M11 (দিন ৭৬–৮২): সংবাদ, পডকাস্ট, ভাষার ধারা ও বিতর্ক / Day 80: বিতর্কের বাক্য: একমত, ভিন্নমত, প্রশ্ন — confirm teaching language and approve z5-gfLvWBSo
-- M11 (দিন ৭৬–৮২): সংবাদ, পডকাস্ট, ভাষার ধারা ও বিতর্ক / Day 80: বিতর্কের বাক্য: একমত, ভিন্নমত, প্রশ্ন — confirm teaching language and approve afyT-E62fAs
-- M11 (দিন ৭৬–৮২): সংবাদ, পডকাস্ট, ভাষার ধারা ও বিতর্ক / Day 81: স্বতঃস্ফূর্ত মতামত রাউন্ডটেবিল — review teaching language, topic coverage and playlist quality.
-- M11 (দিন ৭৬–৮২): সংবাদ, পডকাস্ট, ভাষার ধারা ও বিতর্ক / Day 81: স্বতঃস্ফূর্ত মতামত রাউন্ডটেবিল — confirm teaching language and approve 7FMSqw7cVp8
-- M11 (দিন ৭৬–৮২): সংবাদ, পডকাস্ট, ভাষার ধারা ও বিতর্ক / Day 81: স্বতঃস্ফূর্ত মতামত রাউন্ডটেবিল — confirm teaching language and approve iRKOcsB3Pu8
-- M11 (দিন ৭৬–৮২): সংবাদ, পডকাস্ট, ভাষার ধারা ও বিতর্ক / Day 81: স্বতঃস্ফূর্ত মতামত রাউন্ডটেবিল — confirm teaching language and approve -ZhTCbrDqRg
-- M11 (দিন ৭৬–৮২): সংবাদ, পডকাস্ট, ভাষার ধারা ও বিতর্ক / Day 81: স্বতঃস্ফূর্ত মতামত রাউন্ডটেবিল — confirm teaching language and approve YmwLt4yxIog
-- M11 (দিন ৭৬–৮২): সংবাদ, পডকাস্ট, ভাষার ধারা ও বিতর্ক / Day 81: স্বতঃস্ফূর্ত মতামত রাউন্ডটেবিল — confirm teaching language and approve Mq_oV3qU280
-- M11 (দিন ৭৬–৮২): সংবাদ, পডকাস্ট, ভাষার ধারা ও বিতর্ক / Day 81: স্বতঃস্ফূর্ত মতামত রাউন্ডটেবিল — confirm teaching language and approve i6CEQke6ndQ
-- M11 (দিন ৭৬–৮২): সংবাদ, পডকাস্ট, ভাষার ধারা ও বিতর্ক / Day 82: সংবাদের সারসংক্ষেপ ও বিতর্ক শোকেস — review teaching language, topic coverage and playlist quality.
-- M11 (দিন ৭৬–৮২): সংবাদ, পডকাস্ট, ভাষার ধারা ও বিতর্ক / Day 82: সংবাদের সারসংক্ষেপ ও বিতর্ক শোকেস — confirm teaching language and approve i8UmcnNu0Cg
-- M11 (দিন ৭৬–৮২): সংবাদ, পডকাস্ট, ভাষার ধারা ও বিতর্ক / Day 82: সংবাদের সারসংক্ষেপ ও বিতর্ক শোকেস — confirm teaching language and approve jYGrTP8gq7Q
-- M11 (দিন ৭৬–৮২): সংবাদ, পডকাস্ট, ভাষার ধারা ও বিতর্ক / Day 82: সংবাদের সারসংক্ষেপ ও বিতর্ক শোকেস — confirm teaching language and approve 1V4QNv6GCZ8
-- M11 (দিন ৭৬–৮২): সংবাদ, পডকাস্ট, ভাষার ধারা ও বিতর্ক / Day 82: সংবাদের সারসংক্ষেপ ও বিতর্ক শোকেস — confirm teaching language and approve Xcmh5mOdudo
-- M11 (দিন ৭৬–৮২): সংবাদ, পডকাস্ট, ভাষার ধারা ও বিতর্ক / Day 82: সংবাদের সারসংক্ষেপ ও বিতর্ক শোকেস — confirm teaching language and approve Jg2f1bmWzJg
-- M11 (দিন ৭৬–৮২): সংবাদ, পডকাস্ট, ভাষার ধারা ও বিতর্ক / Day 82: সংবাদের সারসংক্ষেপ ও বিতর্ক শোকেস — confirm teaching language and approve Af-v8Aw-2BQ
-- M11 (দিন ৭৬–৮২): সংবাদ, পডকাস্ট, ভাষার ধারা ও বিতর্ক / Day 82: সংবাদের সারসংক্ষেপ ও বিতর্ক শোকেস — confirm teaching language and approve ippmTr68TdQ
-- M11 (দিন ৭৬–৮২): সংবাদ, পডকাস্ট, ভাষার ধারা ও বিতর্ক / Quiz 11: সংবাদ, পডকাস্ট, ভাষার ধারা ও বিতর্ক (৯০% গেট) — review the draft questions and confirm their educational accuracy.
-- M12 (দিন ৮৩–৯০): স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল বিশ্লেষণ ও ক্যাপস্টোন / Day 83: স্বতঃস্ফূর্ত প্রশ্নোত্তর ড্রিল — review teaching language, topic coverage and playlist quality.
-- M12 (দিন ৮৩–৯০): স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল বিশ্লেষণ ও ক্যাপস্টোন / Day 83: স্বতঃস্ফূর্ত প্রশ্নোত্তর ড্রিল — confirm teaching language and approve OOlPS9XvoZE
-- M12 (দিন ৮৩–৯০): স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল বিশ্লেষণ ও ক্যাপস্টোন / Day 83: স্বতঃস্ফূর্ত প্রশ্নোত্তর ড্রিল — confirm teaching language and approve nwGuaM2jiho
-- M12 (দিন ৮৩–৯০): স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল বিশ্লেষণ ও ক্যাপস্টোন / Day 83: স্বতঃস্ফূর্ত প্রশ্নোত্তর ড্রিল — confirm teaching language and approve R3YxLQbT4Fs
-- M12 (দিন ৮৩–৯০): স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল বিশ্লেষণ ও ক্যাপস্টোন / Day 84: ভিন্নভাবে বলা ও সময় নেওয়ার কৌশল — review teaching language, topic coverage and playlist quality.
-- M12 (দিন ৮৩–৯০): স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল বিশ্লেষণ ও ক্যাপস্টোন / Day 84: ভিন্নভাবে বলা ও সময় নেওয়ার কৌশল — confirm teaching language and approve ZS1uaMOusV0
-- M12 (দিন ৮৩–৯০): স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল বিশ্লেষণ ও ক্যাপস্টোন / Day 84: ভিন্নভাবে বলা ও সময় নেওয়ার কৌশল — confirm teaching language and approve Uo20szRxwUk
-- M12 (দিন ৮৩–৯০): স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল বিশ্লেষণ ও ক্যাপস্টোন / Day 84: ভিন্নভাবে বলা ও সময় নেওয়ার কৌশল — confirm teaching language and approve -_UHHvZVVbc
-- M12 (দিন ৮৩–৯০): স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল বিশ্লেষণ ও ক্যাপস্টোন / Day 84: ভিন্নভাবে বলা ও সময় নেওয়ার কৌশল — confirm teaching language and approve 05iruFMe684
-- M12 (দিন ৮৩–৯০): স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল বিশ্লেষণ ও ক্যাপস্টোন / Day 85: ব্যক্তিগত ভুল বিশ্লেষণ (ব্যাকরণ) — review teaching language, topic coverage and playlist quality.
-- M12 (দিন ৮৩–৯০): স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল বিশ্লেষণ ও ক্যাপস্টোন / Day 85: ব্যক্তিগত ভুল বিশ্লেষণ (ব্যাকরণ) — confirm teaching language and approve eZlw8rbkb_Q
-- M12 (দিন ৮৩–৯০): স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল বিশ্লেষণ ও ক্যাপস্টোন / Day 85: ব্যক্তিগত ভুল বিশ্লেষণ (ব্যাকরণ) — confirm teaching language and approve 4KRPI5E6T6M
-- M12 (দিন ৮৩–৯০): স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল বিশ্লেষণ ও ক্যাপস্টোন / Day 85: ব্যক্তিগত ভুল বিশ্লেষণ (ব্যাকরণ) — confirm teaching language and approve PFsAb9UJm1Y
-- M12 (দিন ৮৩–৯০): স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল বিশ্লেষণ ও ক্যাপস্টোন / Day 85: ব্যক্তিগত ভুল বিশ্লেষণ (ব্যাকরণ) — confirm teaching language and approve IMctQjs9RSI
-- M12 (দিন ৮৩–৯০): স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল বিশ্লেষণ ও ক্যাপস্টোন / Day 85: ব্যক্তিগত ভুল বিশ্লেষণ (ব্যাকরণ) — confirm teaching language and approve vo677rNEJdc
-- M12 (দিন ৮৩–৯০): স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল বিশ্লেষণ ও ক্যাপস্টোন / Day 86: উচ্চারণ ও স্বরসঙ্গতির পরিমার্জন — review teaching language, topic coverage and playlist quality.
-- M12 (দিন ৮৩–৯০): স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল বিশ্লেষণ ও ক্যাপস্টোন / Day 86: উচ্চারণ ও স্বরসঙ্গতির পরিমার্জন — confirm teaching language and approve VgSTR0PCs9I
-- M12 (দিন ৮৩–৯০): স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল বিশ্লেষণ ও ক্যাপস্টোন / Day 86: উচ্চারণ ও স্বরসঙ্গতির পরিমার্জন — confirm teaching language and approve 3FBsWz8UkSE
-- M12 (দিন ৮৩–৯০): স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল বিশ্লেষণ ও ক্যাপস্টোন / Day 86: উচ্চারণ ও স্বরসঙ্গতির পরিমার্জন — confirm teaching language and approve 06z6AA0NKbo
-- M12 (দিন ৮৩–৯০): স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল বিশ্লেষণ ও ক্যাপস্টোন / Day 86: উচ্চারণ ও স্বরসঙ্গতির পরিমার্জন — confirm teaching language and approve dNCNf6Zy5DE
-- M12 (দিন ৮৩–৯০): স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল বিশ্লেষণ ও ক্যাপস্টোন / Day 86: উচ্চারণ ও স্বরসঙ্গতির পরিমার্জন — confirm teaching language and approve lZM624XtI6w
-- M12 (দিন ৮৩–৯০): স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল বিশ্লেষণ ও ক্যাপস্টোন / Day 86: উচ্চারণ ও স্বরসঙ্গতির পরিমার্জন — confirm teaching language and approve Zc3HXNmORSk
-- M12 (দিন ৮৩–৯০): স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল বিশ্লেষণ ও ক্যাপস্টোন / Day 87: ক্যাপস্টোনের গঠন ও বিষয় নির্বাচন — review teaching language, topic coverage and playlist quality.
-- M12 (দিন ৮৩–৯০): স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল বিশ্লেষণ ও ক্যাপস্টোন / Day 87: ক্যাপস্টোনের গঠন ও বিষয় নির্বাচন — confirm teaching language and approve uvW1mz9ZIxY
-- M12 (দিন ৮৩–৯০): স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল বিশ্লেষণ ও ক্যাপস্টোন / Day 87: ক্যাপস্টোনের গঠন ও বিষয় নির্বাচন — confirm teaching language and approve 6lFaPTe0HMk
-- M12 (দিন ৮৩–৯০): স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল বিশ্লেষণ ও ক্যাপস্টোন / Day 87: ক্যাপস্টোনের গঠন ও বিষয় নির্বাচন — confirm teaching language and approve WFTzqS5MYgg
-- M12 (দিন ৮৩–৯০): স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল বিশ্লেষণ ও ক্যাপস্টোন / Day 87: ক্যাপস্টোনের গঠন ও বিষয় নির্বাচন — confirm teaching language and approve MvDlpe7voek
-- M12 (দিন ৮৩–৯০): স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল বিশ্লেষণ ও ক্যাপস্টোন / Day 87: ক্যাপস্টোনের গঠন ও বিষয় নির্বাচন — confirm teaching language and approve 8THR_vQHfZo
-- M12 (দিন ৮৩–৯০): স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল বিশ্লেষণ ও ক্যাপস্টোন / Day 87: ক্যাপস্টোনের গঠন ও বিষয় নির্বাচন — confirm teaching language and approve WsrgaZ6EbyI
-- M12 (দিন ৮৩–৯০): স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল বিশ্লেষণ ও ক্যাপস্টোন / Day 88: ফিডব্যাকসহ ক্যাপস্টোন মহড়া — review teaching language, topic coverage and playlist quality.
-- M12 (দিন ৮৩–৯০): স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল বিশ্লেষণ ও ক্যাপস্টোন / Day 88: ফিডব্যাকসহ ক্যাপস্টোন মহড়া — confirm teaching language and approve 4Z7Yw_8ToJQ
-- M12 (দিন ৮৩–৯০): স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল বিশ্লেষণ ও ক্যাপস্টোন / Day 88: ফিডব্যাকসহ ক্যাপস্টোন মহড়া — confirm teaching language and approve iYP6gQtihvI
-- M12 (দিন ৮৩–৯০): স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল বিশ্লেষণ ও ক্যাপস্টোন / Day 88: ফিডব্যাকসহ ক্যাপস্টোন মহড়া — confirm teaching language and approve _36hkqvfNMY
-- M12 (দিন ৮৩–৯০): স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল বিশ্লেষণ ও ক্যাপস্টোন / Day 88: ফিডব্যাকসহ ক্যাপস্টোন মহড়া — confirm teaching language and approve 4tE-dVXRdT0
-- M12 (দিন ৮৩–৯০): স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল বিশ্লেষণ ও ক্যাপস্টোন / Day 88: ফিডব্যাকসহ ক্যাপস্টোন মহড়া — confirm teaching language and approve 3VW0U_lUpyY
-- M12 (দিন ৮৩–৯০): স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল বিশ্লেষণ ও ক্যাপস্টোন / Day 88: ফিডব্যাকসহ ক্যাপস্টোন মহড়া — confirm teaching language and approve _9bOgcBNaeU
-- M12 (দিন ৮৩–৯০): স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল বিশ্লেষণ ও ক্যাপস্টোন / Day 89: মক কথোপকথনের স্পিড রাউন্ড — review teaching language, topic coverage and playlist quality.
-- M12 (দিন ৮৩–৯০): স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল বিশ্লেষণ ও ক্যাপস্টোন / Day 89: মক কথোপকথনের স্পিড রাউন্ড — confirm teaching language and approve nLKPUpK3vI0
-- M12 (দিন ৮৩–৯০): স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল বিশ্লেষণ ও ক্যাপস্টোন / Day 89: মক কথোপকথনের স্পিড রাউন্ড — confirm teaching language and approve rFFkkShiAa0
-- M12 (দিন ৮৩–৯০): স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল বিশ্লেষণ ও ক্যাপস্টোন / Day 89: মক কথোপকথনের স্পিড রাউন্ড — confirm teaching language and approve zyUpwXC_y4k
-- M12 (দিন ৮৩–৯০): স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল বিশ্লেষণ ও ক্যাপস্টোন / Day 89: মক কথোপকথনের স্পিড রাউন্ড — confirm teaching language and approve kSe5rOKBMlU
-- M12 (দিন ৮৩–৯০): স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল বিশ্লেষণ ও ক্যাপস্টোন / Day 90: Graduation: স্বতঃস্ফূর্ত তুর্কি আলাপ — review teaching language, topic coverage and playlist quality.
-- M12 (দিন ৮৩–৯০): স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল বিশ্লেষণ ও ক্যাপস্টোন / Day 90: Graduation: স্বতঃস্ফূর্ত তুর্কি আলাপ — confirm teaching language and approve k7wc0wqkkbE
-- M12 (দিন ৮৩–৯০): স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল বিশ্লেষণ ও ক্যাপস্টোন / Day 90: Graduation: স্বতঃস্ফূর্ত তুর্কি আলাপ — confirm teaching language and approve 5Ai0KXQT9JE
-- M12 (দিন ৮৩–৯০): স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল বিশ্লেষণ ও ক্যাপস্টোন / Day 90: Graduation: স্বতঃস্ফূর্ত তুর্কি আলাপ — confirm teaching language and approve rTe-r5BAg0E
-- M12 (দিন ৮৩–৯০): স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল বিশ্লেষণ ও ক্যাপস্টোন / Day 90: Graduation: স্বতঃস্ফূর্ত তুর্কি আলাপ — confirm teaching language and approve G0I2axX4xKA
-- M12 (দিন ৮৩–৯০): স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল বিশ্লেষণ ও ক্যাপস্টোন / Quiz 12: স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল বিশ্লেষণ ও ক্যাপস্টোন (৯০% গেট) — review the draft questions and confirm their educational accuracy.
+- M01: তুর্কি বর্ণমালা, ধ্বনি ও স্বরসঙ্গতি / Class 01: তুর্কি বর্ণমালা পরিচিতি: ২৯ অক্ষর ও ধ্বনি — review teaching language, topic coverage and playlist quality.
+- M01: তুর্কি বর্ণমালা, ধ্বনি ও স্বরসঙ্গতি / Class 01: তুর্কি বর্ণমালা পরিচিতি: ২৯ অক্ষর ও ধ্বনি — confirm teaching language and approve GrqhMDbK3KE
+- M01: তুর্কি বর্ণমালা, ধ্বনি ও স্বরসঙ্গতি / Class 01: তুর্কি বর্ণমালা পরিচিতি: ২৯ অক্ষর ও ধ্বনি — confirm teaching language and approve NXPsSWsBl8w
+- M01: তুর্কি বর্ণমালা, ধ্বনি ও স্বরসঙ্গতি / Class 01: তুর্কি বর্ণমালা পরিচিতি: ২৯ অক্ষর ও ধ্বনি — confirm teaching language and approve kfBeoWLCosA
+- M01: তুর্কি বর্ণমালা, ধ্বনি ও স্বরসঙ্গতি / Class 02: বিশেষ অক্ষর ç, ğ, ı, İ, ö, ş, ü-এর উচ্চারণ — review teaching language, topic coverage and playlist quality.
+- M01: তুর্কি বর্ণমালা, ধ্বনি ও স্বরসঙ্গতি / Class 02: বিশেষ অক্ষর ç, ğ, ı, İ, ö, ş, ü-এর উচ্চারণ — confirm teaching language and approve pZJGTmzHrj0
+- M01: তুর্কি বর্ণমালা, ধ্বনি ও স্বরসঙ্গতি / Class 02: বিশেষ অক্ষর ç, ğ, ı, İ, ö, ş, ü-এর উচ্চারণ — confirm teaching language and approve LgpYJeSPvaY
+- M01: তুর্কি বর্ণমালা, ধ্বনি ও স্বরসঙ্গতি / Class 02: বিশেষ অক্ষর ç, ğ, ı, İ, ö, ş, ü-এর উচ্চারণ — confirm teaching language and approve HWAnOq7L5CU
+- M01: তুর্কি বর্ণমালা, ধ্বনি ও স্বরসঙ্গতি / Class 02: বিশেষ অক্ষর ç, ğ, ı, İ, ö, ş, ü-এর উচ্চারণ — confirm teaching language and approve m3fqX6qh_Mo
+- M01: তুর্কি বর্ণমালা, ধ্বনি ও স্বরসঙ্গতি / Class 03: ২-মুখী স্বরসঙ্গতি: a/e ও মৌলিক নিয়ম — review teaching language, topic coverage and playlist quality.
+- M01: তুর্কি বর্ণমালা, ধ্বনি ও স্বরসঙ্গতি / Class 03: ২-মুখী স্বরসঙ্গতি: a/e ও মৌলিক নিয়ম — confirm teaching language and approve XZqRVB1TII4
+- M01: তুর্কি বর্ণমালা, ধ্বনি ও স্বরসঙ্গতি / Class 03: ২-মুখী স্বরসঙ্গতি: a/e ও মৌলিক নিয়ম — confirm teaching language and approve vhfCuYtnR2I
+- M01: তুর্কি বর্ণমালা, ধ্বনি ও স্বরসঙ্গতি / Class 03: ২-মুখী স্বরসঙ্গতি: a/e ও মৌলিক নিয়ম — confirm teaching language and approve ydV61asoLOk
+- M01: তুর্কি বর্ণমালা, ধ্বনি ও স্বরসঙ্গতি / Class 04: ৪-মুখী স্বরসঙ্গতি ও প্রত্যয় সংযোজন — review teaching language, topic coverage and playlist quality.
+- M01: তুর্কি বর্ণমালা, ধ্বনি ও স্বরসঙ্গতি / Class 04: ৪-মুখী স্বরসঙ্গতি ও প্রত্যয় সংযোজন — confirm teaching language and approve _FFQQAB2ds4
+- M01: তুর্কি বর্ণমালা, ধ্বনি ও স্বরসঙ্গতি / Class 04: ৪-মুখী স্বরসঙ্গতি ও প্রত্যয় সংযোজন — confirm teaching language and approve WI2x-OZE0PI
+- M01: তুর্কি বর্ণমালা, ধ্বনি ও স্বরসঙ্গতি / Class 04: ৪-মুখী স্বরসঙ্গতি ও প্রত্যয় সংযোজন — confirm teaching language and approve acodGMXhJ38
+- M01: তুর্কি বর্ণমালা, ধ্বনি ও স্বরসঙ্গতি / Class 04: ৪-মুখী স্বরসঙ্গতি ও প্রত্যয় সংযোজন — confirm teaching language and approve w-HEx08TMgo
+- M01: তুর্কি বর্ণমালা, ধ্বনি ও স্বরসঙ্গতি / Class 05: অভিবাদন, পরিচয় ও ভদ্র বাক্য — review teaching language, topic coverage and playlist quality.
+- M01: তুর্কি বর্ণমালা, ধ্বনি ও স্বরসঙ্গতি / Class 05: অভিবাদন, পরিচয় ও ভদ্র বাক্য — confirm teaching language and approve QiXb99Yp1MU
+- M01: তুর্কি বর্ণমালা, ধ্বনি ও স্বরসঙ্গতি / Class 05: অভিবাদন, পরিচয় ও ভদ্র বাক্য — confirm teaching language and approve Xcq0vuyGMhg
+- M01: তুর্কি বর্ণমালা, ধ্বনি ও স্বরসঙ্গতি / Class 05: অভিবাদন, পরিচয় ও ভদ্র বাক্য — confirm teaching language and approve OX8ejFH5dng
+- M01: তুর্কি বর্ণমালা, ধ্বনি ও স্বরসঙ্গতি / Class 06: ০–১০০ সংখ্যা, গণনা ও দাম — review teaching language, topic coverage and playlist quality.
+- M01: তুর্কি বর্ণমালা, ধ্বনি ও স্বরসঙ্গতি / Class 06: ০–১০০ সংখ্যা, গণনা ও দাম — confirm teaching language and approve PALOaIMA_tw
+- M01: তুর্কি বর্ণমালা, ধ্বনি ও স্বরসঙ্গতি / Class 06: ০–১০০ সংখ্যা, গণনা ও দাম — confirm teaching language and approve Y7xZkVG8vDM
+- M01: তুর্কি বর্ণমালা, ধ্বনি ও স্বরসঙ্গতি / Class 06: ০–১০০ সংখ্যা, গণনা ও দাম — confirm teaching language and approve TpX9myI56G0
+- M01: তুর্কি বর্ণমালা, ধ্বনি ও স্বরসঙ্গতি / Class 06: ০–১০০ সংখ্যা, গণনা ও দাম — confirm teaching language and approve TGeAlkKRBnA
+- M01: তুর্কি বর্ণমালা, ধ্বনি ও স্বরসঙ্গতি / Class 07: উচ্চারণ ক্লিনিক ও টিকে থাকার সংলাপ — review teaching language, topic coverage and playlist quality.
+- M01: তুর্কি বর্ণমালা, ধ্বনি ও স্বরসঙ্গতি / Class 07: উচ্চারণ ক্লিনিক ও টিকে থাকার সংলাপ — confirm teaching language and approve fo5bnh2mjWA
+- M01: তুর্কি বর্ণমালা, ধ্বনি ও স্বরসঙ্গতি / Class 07: উচ্চারণ ক্লিনিক ও টিকে থাকার সংলাপ — confirm teaching language and approve t9RWYhdNgnM
+- M01: তুর্কি বর্ণমালা, ধ্বনি ও স্বরসঙ্গতি / Class 07: উচ্চারণ ক্লিনিক ও টিকে থাকার সংলাপ — confirm teaching language and approve -Vkt52O99dE
+- M01: তুর্কি বর্ণমালা, ধ্বনি ও স্বরসঙ্গতি / Quiz 01: তুর্কি বর্ণমালা, ধ্বনি ও স্বরসঙ্গতি (৯০% গেট) — review the draft questions and confirm their educational accuracy.
+- M02: নামবাচক বাক্য, কারক ও টিকে থাকার কথাবার্তা / Class 08: নামবাচক বাক্য -im/-sin/-dir — review teaching language, topic coverage and playlist quality.
+- M02: নামবাচক বাক্য, কারক ও টিকে থাকার কথাবার্তা / Class 08: নামবাচক বাক্য -im/-sin/-dir — confirm teaching language and approve EGaTS4h3T1o
+- M02: নামবাচক বাক্য, কারক ও টিকে থাকার কথাবার্তা / Class 08: নামবাচক বাক্য -im/-sin/-dir — confirm teaching language and approve jIhe-Bm8FyM
+- M02: নামবাচক বাক্য, কারক ও টিকে থাকার কথাবার্তা / Class 08: নামবাচক বাক্য -im/-sin/-dir — confirm teaching language and approve LItEu8OX4lU
+- M02: নামবাচক বাক্য, কারক ও টিকে থাকার কথাবার্তা / Class 08: নামবাচক বাক্য -im/-sin/-dir — confirm teaching language and approve 7hhd4BY8Z3Q
+- M02: নামবাচক বাক্য, কারক ও টিকে থাকার কথাবার্তা / Class 09: Var/Yok: অধিকার ও অস্তিত্ব — review teaching language, topic coverage and playlist quality.
+- M02: নামবাচক বাক্য, কারক ও টিকে থাকার কথাবার্তা / Class 09: Var/Yok: অধিকার ও অস্তিত্ব — confirm teaching language and approve JSC73xB2DuE
+- M02: নামবাচক বাক্য, কারক ও টিকে থাকার কথাবার্তা / Class 09: Var/Yok: অধিকার ও অস্তিত্ব — confirm teaching language and approve 1Nq6KhDaGuA
+- M02: নামবাচক বাক্য, কারক ও টিকে থাকার কথাবার্তা / Class 09: Var/Yok: অধিকার ও অস্তিত্ব — confirm teaching language and approve TSr3h8BfPhI
+- M02: নামবাচক বাক্য, কারক ও টিকে থাকার কথাবার্তা / Class 10: অধিকরণ কারক -de/-da ও কোথায় জিজ্ঞাসা — review teaching language, topic coverage and playlist quality.
+- M02: নামবাচক বাক্য, কারক ও টিকে থাকার কথাবার্তা / Class 10: অধিকরণ কারক -de/-da ও কোথায় জিজ্ঞাসা — confirm teaching language and approve bDPxVb73rAc
+- M02: নামবাচক বাক্য, কারক ও টিকে থাকার কথাবার্তা / Class 10: অধিকরণ কারক -de/-da ও কোথায় জিজ্ঞাসা — confirm teaching language and approve sGYfKuYgyos
+- M02: নামবাচক বাক্য, কারক ও টিকে থাকার কথাবার্তা / Class 10: অধিকরণ কারক -de/-da ও কোথায় জিজ্ঞাসা — confirm teaching language and approve Hj-EYeSaywA
+- M02: নামবাচক বাক্য, কারক ও টিকে থাকার কথাবার্তা / Class 11: অপাদান কারক -den/-dan: থেকে/চেয়ে — review teaching language, topic coverage and playlist quality.
+- M02: নামবাচক বাক্য, কারক ও টিকে থাকার কথাবার্তা / Class 11: অপাদান কারক -den/-dan: থেকে/চেয়ে — confirm teaching language and approve 0nTDslTYspc
+- M02: নামবাচক বাক্য, কারক ও টিকে থাকার কথাবার্তা / Class 11: অপাদান কারক -den/-dan: থেকে/চেয়ে — confirm teaching language and approve p9QH9ZyCoeQ
+- M02: নামবাচক বাক্য, কারক ও টিকে থাকার কথাবার্তা / Class 11: অপাদান কারক -den/-dan: থেকে/চেয়ে — confirm teaching language and approve GXZyV1ccJe8
+- M02: নামবাচক বাক্য, কারক ও টিকে থাকার কথাবার্তা / Class 11: অপাদান কারক -den/-dan: থেকে/চেয়ে — confirm teaching language and approve CnK6YWSJmBQ
+- M02: নামবাচক বাক্য, কারক ও টিকে থাকার কথাবার্তা / Class 12: সম্প্রদান কারক -e/-a: দিকে/জন্য — review teaching language, topic coverage and playlist quality.
+- M02: নামবাচক বাক্য, কারক ও টিকে থাকার কথাবার্তা / Class 12: সম্প্রদান কারক -e/-a: দিকে/জন্য — confirm teaching language and approve d4uwQovOwaw
+- M02: নামবাচক বাক্য, কারক ও টিকে থাকার কথাবার্তা / Class 12: সম্প্রদান কারক -e/-a: দিকে/জন্য — confirm teaching language and approve 0x-meifa3QU
+- M02: নামবাচক বাক্য, কারক ও টিকে থাকার কথাবার্তা / Class 12: সম্প্রদান কারক -e/-a: দিকে/জন্য — confirm teaching language and approve Xr9BvIvDgAE
+- M02: নামবাচক বাক্য, কারক ও টিকে থাকার কথাবার্তা / Class 12: সম্প্রদান কারক -e/-a: দিকে/জন্য — confirm teaching language and approve --BtxDt5m9E
+- M02: নামবাচক বাক্য, কারক ও টিকে থাকার কথাবার্তা / Class 13: কর্ম কারক -i/-ı নির্দিষ্ট বস্তু — review teaching language, topic coverage and playlist quality.
+- M02: নামবাচক বাক্য, কারক ও টিকে থাকার কথাবার্তা / Class 13: কর্ম কারক -i/-ı নির্দিষ্ট বস্তু — confirm teaching language and approve RTCX3d-L46Y
+- M02: নামবাচক বাক্য, কারক ও টিকে থাকার কথাবার্তা / Class 13: কর্ম কারক -i/-ı নির্দিষ্ট বস্তু — confirm teaching language and approve hl0FRY704Ls
+- M02: নামবাচক বাক্য, কারক ও টিকে থাকার কথাবার্তা / Class 13: কর্ম কারক -i/-ı নির্দিষ্ট বস্তু — confirm teaching language and approve xbI7gJ6kwdI
+- M02: নামবাচক বাক্য, কারক ও টিকে থাকার কথাবার্তা / Class 14: ক্যাফে অর্ডার: kahve, çay, hesap — review teaching language, topic coverage and playlist quality.
+- M02: নামবাচক বাক্য, কারক ও টিকে থাকার কথাবার্তা / Class 14: ক্যাফে অর্ডার: kahve, çay, hesap — confirm teaching language and approve RKlm_magLOc
+- M02: নামবাচক বাক্য, কারক ও টিকে থাকার কথাবার্তা / Class 14: ক্যাফে অর্ডার: kahve, çay, hesap — confirm teaching language and approve itS_fIXVUp8
+- M02: নামবাচক বাক্য, কারক ও টিকে থাকার কথাবার্তা / Class 14: ক্যাফে অর্ডার: kahve, çay, hesap — confirm teaching language and approve BgEE8MJgDfU
+- M02: নামবাচক বাক্য, কারক ও টিকে থাকার কথাবার্তা / Class 15: বাজার ও দাম-দর নিয়ে টিকে থাকার রোলপ্লে — review teaching language, topic coverage and playlist quality.
+- M02: নামবাচক বাক্য, কারক ও টিকে থাকার কথাবার্তা / Class 15: বাজার ও দাম-দর নিয়ে টিকে থাকার রোলপ্লে — confirm teaching language and approve 2ZNkgPw3Knw
+- M02: নামবাচক বাক্য, কারক ও টিকে থাকার কথাবার্তা / Class 15: বাজার ও দাম-দর নিয়ে টিকে থাকার রোলপ্লে — confirm teaching language and approve K2W7UqjAUow
+- M02: নামবাচক বাক্য, কারক ও টিকে থাকার কথাবার্তা / Class 15: বাজার ও দাম-দর নিয়ে টিকে থাকার রোলপ্লে — confirm teaching language and approve E2tBqBO4B2g
+- M02: নামবাচক বাক্য, কারক ও টিকে থাকার কথাবার্তা / Class 15: বাজার ও দাম-দর নিয়ে টিকে থাকার রোলপ্লে — confirm teaching language and approve XVWNnhgZbb4
+- M02: নামবাচক বাক্য, কারক ও টিকে থাকার কথাবার্তা / Quiz 02: নামবাচক বাক্য, কারক ও টিকে থাকার কথাবার্তা (৯০% গেট) — review the draft questions and confirm their educational accuracy.
+- M03: বর্তমান অসমাপ্ত কাল -iyor ও দৈনন্দিন রুটিন / Class 16: -iyor বর্তমান অসমাপ্ত কাল গঠন ও স্বরসঙ্গতি — review teaching language, topic coverage and playlist quality.
+- M03: বর্তমান অসমাপ্ত কাল -iyor ও দৈনন্দিন রুটিন / Class 16: -iyor বর্তমান অসমাপ্ত কাল গঠন ও স্বরসঙ্গতি — confirm teaching language and approve bq-16zTR--I
+- M03: বর্তমান অসমাপ্ত কাল -iyor ও দৈনন্দিন রুটিন / Class 16: -iyor বর্তমান অসমাপ্ত কাল গঠন ও স্বরসঙ্গতি — confirm teaching language and approve X7QH13ocRLE
+- M03: বর্তমান অসমাপ্ত কাল -iyor ও দৈনন্দিন রুটিন / Class 16: -iyor বর্তমান অসমাপ্ত কাল গঠন ও স্বরসঙ্গতি — confirm teaching language and approve r-2osByMQGg
+- M03: বর্তমান অসমাপ্ত কাল -iyor ও দৈনন্দিন রুটিন / Class 16: -iyor বর্তমান অসমাপ্ত কাল গঠন ও স্বরসঙ্গতি — confirm teaching language and approve 3qtIYr7j0bk
+- M03: বর্তমান অসমাপ্ত কাল -iyor ও দৈনন্দিন রুটিন / Class 17: -iyor-এর সাথে ব্যক্তিগত প্রত্যয় — review teaching language, topic coverage and playlist quality.
+- M03: বর্তমান অসমাপ্ত কাল -iyor ও দৈনন্দিন রুটিন / Class 17: -iyor-এর সাথে ব্যক্তিগত প্রত্যয় — confirm teaching language and approve mWTM3oWAvq4
+- M03: বর্তমান অসমাপ্ত কাল -iyor ও দৈনন্দিন রুটিন / Class 17: -iyor-এর সাথে ব্যক্তিগত প্রত্যয় — confirm teaching language and approve SzJnp6a8D0U
+- M03: বর্তমান অসমাপ্ত কাল -iyor ও দৈনন্দিন রুটিন / Class 17: -iyor-এর সাথে ব্যক্তিগত প্রত্যয় — confirm teaching language and approve _-pMQyQVR5E
+- M03: বর্তমান অসমাপ্ত কাল -iyor ও দৈনন্দিন রুটিন / Class 18: নেতিবাচক রূপ -mıyor/-miyor — review teaching language, topic coverage and playlist quality.
+- M03: বর্তমান অসমাপ্ত কাল -iyor ও দৈনন্দিন রুটিন / Class 18: নেতিবাচক রূপ -mıyor/-miyor — confirm teaching language and approve VpyfwJxFA7s
+- M03: বর্তমান অসমাপ্ত কাল -iyor ও দৈনন্দিন রুটিন / Class 18: নেতিবাচক রূপ -mıyor/-miyor — confirm teaching language and approve X6bhc6AXuCU
+- M03: বর্তমান অসমাপ্ত কাল -iyor ও দৈনন্দিন রুটিন / Class 18: নেতিবাচক রূপ -mıyor/-miyor — confirm teaching language and approve dLDAJha5BRg
+- M03: বর্তমান অসমাপ্ত কাল -iyor ও দৈনন্দিন রুটিন / Class 19: প্রশ্নবোধক mi ও বাক্যের শব্দক্রম — review teaching language, topic coverage and playlist quality.
+- M03: বর্তমান অসমাপ্ত কাল -iyor ও দৈনন্দিন রুটিন / Class 19: প্রশ্নবোধক mi ও বাক্যের শব্দক্রম — confirm teaching language and approve 5rcK8Uqi9Hs
+- M03: বর্তমান অসমাপ্ত কাল -iyor ও দৈনন্দিন রুটিন / Class 19: প্রশ্নবোধক mi ও বাক্যের শব্দক্রম — confirm teaching language and approve YeOIjhkp2nA
+- M03: বর্তমান অসমাপ্ত কাল -iyor ও দৈনন্দিন রুটিন / Class 19: প্রশ্নবোধক mi ও বাক্যের শব্দক্রম — confirm teaching language and approve aZlHSvHd_Lg
+- M03: বর্তমান অসমাপ্ত কাল -iyor ও দৈনন্দিন রুটিন / Class 20: দৈনন্দিন কাজের ক্রিয়া ও সময়ের শব্দ — review teaching language, topic coverage and playlist quality.
+- M03: বর্তমান অসমাপ্ত কাল -iyor ও দৈনন্দিন রুটিন / Class 20: দৈনন্দিন কাজের ক্রিয়া ও সময়ের শব্দ — confirm teaching language and approve 9n-IWyGgZLM
+- M03: বর্তমান অসমাপ্ত কাল -iyor ও দৈনন্দিন রুটিন / Class 20: দৈনন্দিন কাজের ক্রিয়া ও সময়ের শব্দ — confirm teaching language and approve m1w3LKY2GNA
+- M03: বর্তমান অসমাপ্ত কাল -iyor ও দৈনন্দিন রুটিন / Class 20: দৈনন্দিন কাজের ক্রিয়া ও সময়ের শব্দ — confirm teaching language and approve -K4fPjyZ-54
+- M03: বর্তমান অসমাপ্ত কাল -iyor ও দৈনন্দিন রুটিন / Class 21: কাজ ও ক্লাসের রুটিন নিয়ে কথোপকথন — review teaching language, topic coverage and playlist quality.
+- M03: বর্তমান অসমাপ্ত কাল -iyor ও দৈনন্দিন রুটিন / Class 21: কাজ ও ক্লাসের রুটিন নিয়ে কথোপকথন — confirm teaching language and approve hsw9P35xTKw
+- M03: বর্তমান অসমাপ্ত কাল -iyor ও দৈনন্দিন রুটিন / Class 21: কাজ ও ক্লাসের রুটিন নিয়ে কথোপকথন — confirm teaching language and approve NJ7R1kqli_A
+- M03: বর্তমান অসমাপ্ত কাল -iyor ও দৈনন্দিন রুটিন / Class 21: কাজ ও ক্লাসের রুটিন নিয়ে কথোপকথন — confirm teaching language and approve l-G4blhewAo
+- M03: বর্তমান অসমাপ্ত কাল -iyor ও দৈনন্দিন রুটিন / Class 21: কাজ ও ক্লাসের রুটিন নিয়ে কথোপকথন — confirm teaching language and approve 1axMqa97IdY
+- M03: বর্তমান অসমাপ্ত কাল -iyor ও দৈনন্দিন রুটিন / Class 22: -iyor সাবলীলতা রোলপ্লে — review teaching language, topic coverage and playlist quality.
+- M03: বর্তমান অসমাপ্ত কাল -iyor ও দৈনন্দিন রুটিন / Class 22: -iyor সাবলীলতা রোলপ্লে — confirm teaching language and approve aij1Dw00nag
+- M03: বর্তমান অসমাপ্ত কাল -iyor ও দৈনন্দিন রুটিন / Class 22: -iyor সাবলীলতা রোলপ্লে — confirm teaching language and approve zq8Nh34Jk9g
+- M03: বর্তমান অসমাপ্ত কাল -iyor ও দৈনন্দিন রুটিন / Class 22: -iyor সাবলীলতা রোলপ্লে — confirm teaching language and approve grbiCnvI5d8
+- M03: বর্তমান অসমাপ্ত কাল -iyor ও দৈনন্দিন রুটিন / Quiz 03: বর্তমান অসমাপ্ত কাল -iyor ও দৈনন্দিন রুটিন (৯০% গেট) — review the draft questions and confirm their educational accuracy.
+- M04: অধিকারসূচক প্রত্যয়, পরিবার, বাসা ও দিকনির্দেশনা / Class 23: অধিকারসূচক প্রত্যয় benim/senin/onun — review teaching language, topic coverage and playlist quality.
+- M04: অধিকারসূচক প্রত্যয়, পরিবার, বাসা ও দিকনির্দেশনা / Class 23: অধিকারসূচক প্রত্যয় benim/senin/onun — confirm teaching language and approve kNDxhi1IE9Q
+- M04: অধিকারসূচক প্রত্যয়, পরিবার, বাসা ও দিকনির্দেশনা / Class 23: অধিকারসূচক প্রত্যয় benim/senin/onun — confirm teaching language and approve bH2iRwfBFPs
+- M04: অধিকারসূচক প্রত্যয়, পরিবার, বাসা ও দিকনির্দেশনা / Class 23: অধিকারসূচক প্রত্যয় benim/senin/onun — confirm teaching language and approve 9hVNIi9a008
+- M04: অধিকারসূচক প্রত্যয়, পরিবার, বাসা ও দিকনির্দেশনা / Class 23: অধিকারসূচক প্রত্যয় benim/senin/onun — confirm teaching language and approve J0NP18zBWfw
+- M04: অধিকারসূচক প্রত্যয়, পরিবার, বাসা ও দিকনির্দেশনা / Class 24: সম্বন্ধ পদ ও belirtili tamlama — review teaching language, topic coverage and playlist quality.
+- M04: অধিকারসূচক প্রত্যয়, পরিবার, বাসা ও দিকনির্দেশনা / Class 24: সম্বন্ধ পদ ও belirtili tamlama — confirm teaching language and approve 4cQtyZqUY3w
+- M04: অধিকারসূচক প্রত্যয়, পরিবার, বাসা ও দিকনির্দেশনা / Class 24: সম্বন্ধ পদ ও belirtili tamlama — confirm teaching language and approve 4s7oHlAVMIM
+- M04: অধিকারসূচক প্রত্যয়, পরিবার, বাসা ও দিকনির্দেশনা / Class 24: সম্বন্ধ পদ ও belirtili tamlama — confirm teaching language and approve ox3XehxbC-I
+- M04: অধিকারসূচক প্রত্যয়, পরিবার, বাসা ও দিকনির্দেশনা / Class 25: পরিবারের শব্দ ও সম্পর্ক — review teaching language, topic coverage and playlist quality.
+- M04: অধিকারসূচক প্রত্যয়, পরিবার, বাসা ও দিকনির্দেশনা / Class 25: পরিবারের শব্দ ও সম্পর্ক — confirm teaching language and approve EHW21AZ3234
+- M04: অধিকারসূচক প্রত্যয়, পরিবার, বাসা ও দিকনির্দেশনা / Class 25: পরিবারের শব্দ ও সম্পর্ক — confirm teaching language and approve HEajLN9a5OU
+- M04: অধিকারসূচক প্রত্যয়, পরিবার, বাসা ও দিকনির্দেশনা / Class 25: পরিবারের শব্দ ও সম্পর্ক — confirm teaching language and approve rQeSGPaIb2s
+- M04: অধিকারসূচক প্রত্যয়, পরিবার, বাসা ও দিকনির্দেশনা / Class 25: পরিবারের শব্দ ও সম্পর্ক — confirm teaching language and approve VL1fb4UgW5c
+- M04: অধিকারসূচক প্রত্যয়, পরিবার, বাসা ও দিকনির্দেশনা / Class 25: পরিবারের শব্দ ও সম্পর্ক — confirm teaching language and approve dT5V6Vofs9Y
+- M04: অধিকারসূচক প্রত্যয়, পরিবার, বাসা ও দিকনির্দেশনা / Class 26: বাসা, ঘর ও আসবাবের বর্ণনা — review teaching language, topic coverage and playlist quality.
+- M04: অধিকারসূচক প্রত্যয়, পরিবার, বাসা ও দিকনির্দেশনা / Class 26: বাসা, ঘর ও আসবাবের বর্ণনা — confirm teaching language and approve JoZRmXrkm3k
+- M04: অধিকারসূচক প্রত্যয়, পরিবার, বাসা ও দিকনির্দেশনা / Class 26: বাসা, ঘর ও আসবাবের বর্ণনা — confirm teaching language and approve IwTM9APfYaU
+- M04: অধিকারসূচক প্রত্যয়, পরিবার, বাসা ও দিকনির্দেশনা / Class 26: বাসা, ঘর ও আসবাবের বর্ণনা — confirm teaching language and approve U0KzKgKjox4
+- M04: অধিকারসূচক প্রত্যয়, পরিবার, বাসা ও দিকনির্দেশনা / Class 26: বাসা, ঘর ও আসবাবের বর্ণনা — confirm teaching language and approve yk2qldAs428
+- M04: অধিকারসূচক প্রত্যয়, পরিবার, বাসা ও দিকনির্দেশনা / Class 27: কোথাও আছে বোঝানোর গঠন — review teaching language, topic coverage and playlist quality.
+- M04: অধিকারসূচক প্রত্যয়, পরিবার, বাসা ও দিকনির্দেশনা / Class 27: কোথাও আছে বোঝানোর গঠন — confirm teaching language and approve 0ilo9yO1VGc
+- M04: অধিকারসূচক প্রত্যয়, পরিবার, বাসা ও দিকনির্দেশনা / Class 27: কোথাও আছে বোঝানোর গঠন — confirm teaching language and approve QvXPILJ7PUw
+- M04: অধিকারসূচক প্রত্যয়, পরিবার, বাসা ও দিকনির্দেশনা / Class 27: কোথাও আছে বোঝানোর গঠন — confirm teaching language and approve xZd80I2ky_U
+- M04: অধিকারসূচক প্রত্যয়, পরিবার, বাসা ও দিকনির্দেশনা / Class 28: দিকনির্দেশ: sağ, sol, düz, yakın, uzak — review teaching language, topic coverage and playlist quality.
+- M04: অধিকারসূচক প্রত্যয়, পরিবার, বাসা ও দিকনির্দেশনা / Class 28: দিকনির্দেশ: sağ, sol, düz, yakın, uzak — confirm teaching language and approve 9P27lwejZAY
+- M04: অধিকারসূচক প্রত্যয়, পরিবার, বাসা ও দিকনির্দেশনা / Class 28: দিকনির্দেশ: sağ, sol, düz, yakın, uzak — confirm teaching language and approve soonlf7BVLs
+- M04: অধিকারসূচক প্রত্যয়, পরিবার, বাসা ও দিকনির্দেশনা / Class 28: দিকনির্দেশ: sağ, sol, düz, yakın, uzak — confirm teaching language and approve nqh5T3zXQSc
+- M04: অধিকারসূচক প্রত্যয়, পরিবার, বাসা ও দিকনির্দেশনা / Class 29: দিক জিজ্ঞাসা ও দিকনির্দেশ দেওয়া — review teaching language, topic coverage and playlist quality.
+- M04: অধিকারসূচক প্রত্যয়, পরিবার, বাসা ও দিকনির্দেশনা / Class 29: দিক জিজ্ঞাসা ও দিকনির্দেশ দেওয়া — confirm teaching language and approve KRzyYzo5B0A
+- M04: অধিকারসূচক প্রত্যয়, পরিবার, বাসা ও দিকনির্দেশনা / Class 29: দিক জিজ্ঞাসা ও দিকনির্দেশ দেওয়া — confirm teaching language and approve TYAj7h_LSw4
+- M04: অধিকারসূচক প্রত্যয়, পরিবার, বাসা ও দিকনির্দেশনা / Class 29: দিক জিজ্ঞাসা ও দিকনির্দেশ দেওয়া — confirm teaching language and approve VCd6fjcb5dQ
+- M04: অধিকারসূচক প্রত্যয়, পরিবার, বাসা ও দিকনির্দেশনা / Class 29: দিক জিজ্ঞাসা ও দিকনির্দেশ দেওয়া — confirm teaching language and approve EB52J8QTZSQ
+- M04: অধিকারসূচক প্রত্যয়, পরিবার, বাসা ও দিকনির্দেশনা / Class 30: পরিবার ও বাসা নিয়ে স্পিকিং শোকেস — review teaching language, topic coverage and playlist quality.
+- M04: অধিকারসূচক প্রত্যয়, পরিবার, বাসা ও দিকনির্দেশনা / Class 30: পরিবার ও বাসা নিয়ে স্পিকিং শোকেস — confirm teaching language and approve RYRsUDbEqhc
+- M04: অধিকারসূচক প্রত্যয়, পরিবার, বাসা ও দিকনির্দেশনা / Class 30: পরিবার ও বাসা নিয়ে স্পিকিং শোকেস — confirm teaching language and approve FBLJd8x1IdI
+- M04: অধিকারসূচক প্রত্যয়, পরিবার, বাসা ও দিকনির্দেশনা / Class 30: পরিবার ও বাসা নিয়ে স্পিকিং শোকেস — confirm teaching language and approve LLP8oZ6VZAA
+- M04: অধিকারসূচক প্রত্যয়, পরিবার, বাসা ও দিকনির্দেশনা / Class 30: পরিবার ও বাসা নিয়ে স্পিকিং শোকেস — confirm teaching language and approve 9jVTDoiZi3o
+- M04: অধিকারসূচক প্রত্যয়, পরিবার, বাসা ও দিকনির্দেশনা / Quiz 04: অধিকারসূচক প্রত্যয়, পরিবার, বাসা ও দিকনির্দেশনা (৯০% গেট) — review the draft questions and confirm their educational accuracy.
+- M05: নির্দিষ্ট অতীত কাল -di ও ঘটনা বর্ণনা / Class 31: নির্দিষ্ট অতীত কাল -di গঠন — review teaching language, topic coverage and playlist quality.
+- M05: নির্দিষ্ট অতীত কাল -di ও ঘটনা বর্ণনা / Class 31: নির্দিষ্ট অতীত কাল -di গঠন — confirm teaching language and approve URWPt_0Fhrc
+- M05: নির্দিষ্ট অতীত কাল -di ও ঘটনা বর্ণনা / Class 31: নির্দিষ্ট অতীত কাল -di গঠন — confirm teaching language and approve fh1ptOu8Jl8
+- M05: নির্দিষ্ট অতীত কাল -di ও ঘটনা বর্ণনা / Class 31: নির্দিষ্ট অতীত কাল -di গঠন — confirm teaching language and approve juMFE7gO5-8
+- M05: নির্দিষ্ট অতীত কাল -di ও ঘটনা বর্ণনা / Class 32: অতীতকালের ব্যক্তিগত প্রত্যয় ও স্বরসঙ্গতি — review teaching language, topic coverage and playlist quality.
+- M05: নির্দিষ্ট অতীত কাল -di ও ঘটনা বর্ণনা / Class 32: অতীতকালের ব্যক্তিগত প্রত্যয় ও স্বরসঙ্গতি — confirm teaching language and approve z501w6V_Rt4
+- M05: নির্দিষ্ট অতীত কাল -di ও ঘটনা বর্ণনা / Class 32: অতীতকালের ব্যক্তিগত প্রত্যয় ও স্বরসঙ্গতি — confirm teaching language and approve LCEKtZrG3DQ
+- M05: নির্দিষ্ট অতীত কাল -di ও ঘটনা বর্ণনা / Class 32: অতীতকালের ব্যক্তিগত প্রত্যয় ও স্বরসঙ্গতি — confirm teaching language and approve 7ogJ5RafSyE
+- M05: নির্দিষ্ট অতীত কাল -di ও ঘটনা বর্ণনা / Class 33: অতীত নেতিবাচক -medi ও প্রশ্ন — review teaching language, topic coverage and playlist quality.
+- M05: নির্দিষ্ট অতীত কাল -di ও ঘটনা বর্ণনা / Class 33: অতীত নেতিবাচক -medi ও প্রশ্ন — confirm teaching language and approve HABIfiM8km4
+- M05: নির্দিষ্ট অতীত কাল -di ও ঘটনা বর্ণনা / Class 33: অতীত নেতিবাচক -medi ও প্রশ্ন — confirm teaching language and approve wiROzKzuCNc
+- M05: নির্দিষ্ট অতীত কাল -di ও ঘটনা বর্ণনা / Class 33: অতীত নেতিবাচক -medi ও প্রশ্ন — confirm teaching language and approve y9GkdY-2vp8
+- M05: নির্দিষ্ট অতীত কাল -di ও ঘটনা বর্ণনা / Class 34: সময়ের শব্দ: dün, geçen hafta, önce — review teaching language, topic coverage and playlist quality.
+- M05: নির্দিষ্ট অতীত কাল -di ও ঘটনা বর্ণনা / Class 34: সময়ের শব্দ: dün, geçen hafta, önce — confirm teaching language and approve Q8hcJ04jntA
+- M05: নির্দিষ্ট অতীত কাল -di ও ঘটনা বর্ণনা / Class 34: সময়ের শব্দ: dün, geçen hafta, önce — confirm teaching language and approve ce-oj7Dnb8k
+- M05: নির্দিষ্ট অতীত কাল -di ও ঘটনা বর্ণনা / Class 34: সময়ের শব্দ: dün, geçen hafta, önce — confirm teaching language and approve fj1dBNNSjn0
+- M05: নির্দিষ্ট অতীত কাল -di ও ঘটনা বর্ণনা / Class 35: গত দিন ও ঘটনা বর্ণনা — review teaching language, topic coverage and playlist quality.
+- M05: নির্দিষ্ট অতীত কাল -di ও ঘটনা বর্ণনা / Class 35: গত দিন ও ঘটনা বর্ণনা — confirm teaching language and approve sdp6nFXhAYM
+- M05: নির্দিষ্ট অতীত কাল -di ও ঘটনা বর্ণনা / Class 35: গত দিন ও ঘটনা বর্ণনা — confirm teaching language and approve wk0-TNAe8-s
+- M05: নির্দিষ্ট অতীত কাল -di ও ঘটনা বর্ণনা / Class 35: গত দিন ও ঘটনা বর্ণনা — confirm teaching language and approve aWamFlyYRfM
+- M05: নির্দিষ্ট অতীত কাল -di ও ঘটনা বর্ণনা / Class 35: গত দিন ও ঘটনা বর্ণনা — confirm teaching language and approve tap7qNVzkCc
+- M05: নির্দিষ্ট অতীত কাল -di ও ঘটনা বর্ণনা / Class 36: গল্পের সংযোগ: sonra, önce, bu yüzden — review teaching language, topic coverage and playlist quality.
+- M05: নির্দিষ্ট অতীত কাল -di ও ঘটনা বর্ণনা / Class 36: গল্পের সংযোগ: sonra, önce, bu yüzden — confirm teaching language and approve 8dD_9cR75zc
+- M05: নির্দিষ্ট অতীত কাল -di ও ঘটনা বর্ণনা / Class 36: গল্পের সংযোগ: sonra, önce, bu yüzden — confirm teaching language and approve ZyxGpbPcLkw
+- M05: নির্দিষ্ট অতীত কাল -di ও ঘটনা বর্ণনা / Class 36: গল্পের সংযোগ: sonra, önce, bu yüzden — confirm teaching language and approve vHVk-S_-Xkg
+- M05: নির্দিষ্ট অতীত কাল -di ও ঘটনা বর্ণনা / Class 37: অতীতকাল দিয়ে গল্প বলা — review teaching language, topic coverage and playlist quality.
+- M05: নির্দিষ্ট অতীত কাল -di ও ঘটনা বর্ণনা / Class 37: অতীতকাল দিয়ে গল্প বলা — confirm teaching language and approve oGR1_nadzr8
+- M05: নির্দিষ্ট অতীত কাল -di ও ঘটনা বর্ণনা / Class 37: অতীতকাল দিয়ে গল্প বলা — confirm teaching language and approve yRA8YGkrWPY
+- M05: নির্দিষ্ট অতীত কাল -di ও ঘটনা বর্ণনা / Class 37: অতীতকাল দিয়ে গল্প বলা — confirm teaching language and approve _1fMEj9xSU4
+- M05: নির্দিষ্ট অতীত কাল -di ও ঘটনা বর্ণনা / Quiz 05: নির্দিষ্ট অতীত কাল -di ও ঘটনা বর্ণনা (৯০% গেট) — review the draft questions and confirm their educational accuracy.
+- M06: অপ্রত্যক্ষ অতীত -miş, বাগধারা ও সাংস্কৃতিক প্রকাশ / Class 38: অপ্রত্যক্ষ অতীত -miş গঠন ও ব্যবহার — review teaching language, topic coverage and playlist quality.
+- M06: অপ্রত্যক্ষ অতীত -miş, বাগধারা ও সাংস্কৃতিক প্রকাশ / Class 38: অপ্রত্যক্ষ অতীত -miş গঠন ও ব্যবহার — confirm teaching language and approve uNzY3YAZb4A
+- M06: অপ্রত্যক্ষ অতীত -miş, বাগধারা ও সাংস্কৃতিক প্রকাশ / Class 38: অপ্রত্যক্ষ অতীত -miş গঠন ও ব্যবহার — confirm teaching language and approve 2tSJsbcqpNM
+- M06: অপ্রত্যক্ষ অতীত -miş, বাগধারা ও সাংস্কৃতিক প্রকাশ / Class 38: অপ্রত্যক্ষ অতীত -miş গঠন ও ব্যবহার — confirm teaching language and approve Hi5n2fDTn_I
+- M06: অপ্রত্যক্ষ অতীত -miş, বাগধারা ও সাংস্কৃতিক প্রকাশ / Class 38: অপ্রত্যক্ষ অতীত -miş গঠন ও ব্যবহার — confirm teaching language and approve kkNEEH4nBrs
+- M06: অপ্রত্যক্ষ অতীত -miş, বাগধারা ও সাংস্কৃতিক প্রকাশ / Class 39: শোনা বা অনুমান করা গল্প বলা — review teaching language, topic coverage and playlist quality.
+- M06: অপ্রত্যক্ষ অতীত -miş, বাগধারা ও সাংস্কৃতিক প্রকাশ / Class 39: শোনা বা অনুমান করা গল্প বলা — confirm teaching language and approve svB1wOrrPY8
+- M06: অপ্রত্যক্ষ অতীত -miş, বাগধারা ও সাংস্কৃতিক প্রকাশ / Class 39: শোনা বা অনুমান করা গল্প বলা — confirm teaching language and approve gUXnYSvmYeY
+- M06: অপ্রত্যক্ষ অতীত -miş, বাগধারা ও সাংস্কৃতিক প্রকাশ / Class 39: শোনা বা অনুমান করা গল্প বলা — confirm teaching language and approve Y50VLemg9lI
+- M06: অপ্রত্যক্ষ অতীত -miş, বাগধারা ও সাংস্কৃতিক প্রকাশ / Class 40: অতীত -di বনাম -miş পার্থক্য — review teaching language, topic coverage and playlist quality.
+- M06: অপ্রত্যক্ষ অতীত -miş, বাগধারা ও সাংস্কৃতিক প্রকাশ / Class 40: অতীত -di বনাম -miş পার্থক্য — confirm teaching language and approve 5wAARJtTMf0
+- M06: অপ্রত্যক্ষ অতীত -miş, বাগধারা ও সাংস্কৃতিক প্রকাশ / Class 40: অতীত -di বনাম -miş পার্থক্য — confirm teaching language and approve 72RZvdC18Jo
+- M06: অপ্রত্যক্ষ অতীত -miş, বাগধারা ও সাংস্কৃতিক প্রকাশ / Class 40: অতীত -di বনাম -miş পার্থক্য — confirm teaching language and approve jokuJ3yBJr8
+- M06: অপ্রত্যক্ষ অতীত -miş, বাগধারা ও সাংস্কৃতিক প্রকাশ / Class 41: দৈনন্দিন তুর্কি বাগধারা ও সাংস্কৃতিক বাক্য — review teaching language, topic coverage and playlist quality.
+- M06: অপ্রত্যক্ষ অতীত -miş, বাগধারা ও সাংস্কৃতিক প্রকাশ / Class 41: দৈনন্দিন তুর্কি বাগধারা ও সাংস্কৃতিক বাক্য — confirm teaching language and approve mTAcELO6fh4
+- M06: অপ্রত্যক্ষ অতীত -miş, বাগধারা ও সাংস্কৃতিক প্রকাশ / Class 41: দৈনন্দিন তুর্কি বাগধারা ও সাংস্কৃতিক বাক্য — confirm teaching language and approve UyKcrNdw5io
+- M06: অপ্রত্যক্ষ অতীত -miş, বাগধারা ও সাংস্কৃতিক প্রকাশ / Class 41: দৈনন্দিন তুর্কি বাগধারা ও সাংস্কৃতিক বাক্য — confirm teaching language and approve Px9cJesybpw
+- M06: অপ্রত্যক্ষ অতীত -miş, বাগধারা ও সাংস্কৃতিক প্রকাশ / Class 42: চা সংস্কৃতি, আতিথেয়তা ও ভদ্র phrase — review teaching language, topic coverage and playlist quality.
+- M06: অপ্রত্যক্ষ অতীত -miş, বাগধারা ও সাংস্কৃতিক প্রকাশ / Class 42: চা সংস্কৃতি, আতিথেয়তা ও ভদ্র phrase — confirm teaching language and approve qlnc8474vEo
+- M06: অপ্রত্যক্ষ অতীত -miş, বাগধারা ও সাংস্কৃতিক প্রকাশ / Class 42: চা সংস্কৃতি, আতিথেয়তা ও ভদ্র phrase — confirm teaching language and approve Gb3X-YX_t1o
+- M06: অপ্রত্যক্ষ অতীত -miş, বাগধারা ও সাংস্কৃতিক প্রকাশ / Class 42: চা সংস্কৃতি, আতিথেয়তা ও ভদ্র phrase — confirm teaching language and approve _M1sUsoedhA
+- M06: অপ্রত্যক্ষ অতীত -miş, বাগধারা ও সাংস্কৃতিক প্রকাশ / Class 43: Professor Tou-এর সাথে অতীত গল্পের স্পারিং — review teaching language, topic coverage and playlist quality.
+- M06: অপ্রত্যক্ষ অতীত -miş, বাগধারা ও সাংস্কৃতিক প্রকাশ / Class 43: Professor Tou-এর সাথে অতীত গল্পের স্পারিং — confirm teaching language and approve llANfUzxiko
+- M06: অপ্রত্যক্ষ অতীত -miş, বাগধারা ও সাংস্কৃতিক প্রকাশ / Class 43: Professor Tou-এর সাথে অতীত গল্পের স্পারিং — confirm teaching language and approve ICdxAkWaF1g
+- M06: অপ্রত্যক্ষ অতীত -miş, বাগধারা ও সাংস্কৃতিক প্রকাশ / Class 43: Professor Tou-এর সাথে অতীত গল্পের স্পারিং — confirm teaching language and approve iFiP-qCuC5A
+- M06: অপ্রত্যক্ষ অতীত -miş, বাগধারা ও সাংস্কৃতিক প্রকাশ / Class 44: একই স্মৃতি দুই অতীত কালে বলা — review teaching language, topic coverage and playlist quality.
+- M06: অপ্রত্যক্ষ অতীত -miş, বাগধারা ও সাংস্কৃতিক প্রকাশ / Class 44: একই স্মৃতি দুই অতীত কালে বলা — confirm teaching language and approve 1a2VMvRUle8
+- M06: অপ্রত্যক্ষ অতীত -miş, বাগধারা ও সাংস্কৃতিক প্রকাশ / Class 44: একই স্মৃতি দুই অতীত কালে বলা — confirm teaching language and approve 6-4bCWtJIKs
+- M06: অপ্রত্যক্ষ অতীত -miş, বাগধারা ও সাংস্কৃতিক প্রকাশ / Class 44: একই স্মৃতি দুই অতীত কালে বলা — confirm teaching language and approve gYwwnmdF9zA
+- M06: অপ্রত্যক্ষ অতীত -miş, বাগধারা ও সাংস্কৃতিক প্রকাশ / Class 44: একই স্মৃতি দুই অতীত কালে বলা — confirm teaching language and approve s8EUKG_cBwQ
+- M06: অপ্রত্যক্ষ অতীত -miş, বাগধারা ও সাংস্কৃতিক প্রকাশ / Class 45: অতীত ও অপ্রত্যক্ষ কালের স্পিচ শোকেস — review teaching language, topic coverage and playlist quality.
+- M06: অপ্রত্যক্ষ অতীত -miş, বাগধারা ও সাংস্কৃতিক প্রকাশ / Class 45: অতীত ও অপ্রত্যক্ষ কালের স্পিচ শোকেস — confirm teaching language and approve um8soM1rCEs
+- M06: অপ্রত্যক্ষ অতীত -miş, বাগধারা ও সাংস্কৃতিক প্রকাশ / Class 45: অতীত ও অপ্রত্যক্ষ কালের স্পিচ শোকেস — confirm teaching language and approve pPA0k2htGxY
+- M06: অপ্রত্যক্ষ অতীত -miş, বাগধারা ও সাংস্কৃতিক প্রকাশ / Class 45: অতীত ও অপ্রত্যক্ষ কালের স্পিচ শোকেস — confirm teaching language and approve wXHyUxnD6YA
+- M06: অপ্রত্যক্ষ অতীত -miş, বাগধারা ও সাংস্কৃতিক প্রকাশ / Quiz 06: অপ্রত্যক্ষ অতীত -miş, বাগধারা ও সাংস্কৃতিক প্রকাশ (৯০% গেট) — review the draft questions and confirm their educational accuracy.
+- M07: ভবিষ্যৎ -ecek ও ভ্রমণ পরিকল্পনা / Class 46: ভবিষ্যৎ কাল -ecek/-acak গঠন — review teaching language, topic coverage and playlist quality.
+- M07: ভবিষ্যৎ -ecek ও ভ্রমণ পরিকল্পনা / Class 46: ভবিষ্যৎ কাল -ecek/-acak গঠন — confirm teaching language and approve 9ntoxwB2iOY
+- M07: ভবিষ্যৎ -ecek ও ভ্রমণ পরিকল্পনা / Class 46: ভবিষ্যৎ কাল -ecek/-acak গঠন — confirm teaching language and approve 2QGHHrAdUvk
+- M07: ভবিষ্যৎ -ecek ও ভ্রমণ পরিকল্পনা / Class 46: ভবিষ্যৎ কাল -ecek/-acak গঠন — confirm teaching language and approve WnSa7iQv44s
+- M07: ভবিষ্যৎ -ecek ও ভ্রমণ পরিকল্পনা / Class 46: ভবিষ্যৎ কাল -ecek/-acak গঠন — confirm teaching language and approve Ux-3j_wZSV8
+- M07: ভবিষ্যৎ -ecek ও ভ্রমণ পরিকল্পনা / Class 47: ভবিষ্যৎ ব্যক্তিগত প্রত্যয় ও সময়সূচক — review teaching language, topic coverage and playlist quality.
+- M07: ভবিষ্যৎ -ecek ও ভ্রমণ পরিকল্পনা / Class 47: ভবিষ্যৎ ব্যক্তিগত প্রত্যয় ও সময়সূচক — confirm teaching language and approve DuJnLNzxweU
+- M07: ভবিষ্যৎ -ecek ও ভ্রমণ পরিকল্পনা / Class 47: ভবিষ্যৎ ব্যক্তিগত প্রত্যয় ও সময়সূচক — confirm teaching language and approve Za9sfDU9iJA
+- M07: ভবিষ্যৎ -ecek ও ভ্রমণ পরিকল্পনা / Class 47: ভবিষ্যৎ ব্যক্তিগত প্রত্যয় ও সময়সূচক — confirm teaching language and approve nGDkdG1ACJ0
+- M07: ভবিষ্যৎ -ecek ও ভ্রমণ পরিকল্পনা / Class 47: ভবিষ্যৎ ব্যক্তিগত প্রত্যয় ও সময়সূচক — confirm teaching language and approve WbXCIVMmF4k
+- M07: ভবিষ্যৎ -ecek ও ভ্রমণ পরিকল্পনা / Class 48: পরিকল্পনা ও আমন্ত্রণ করা — review teaching language, topic coverage and playlist quality.
+- M07: ভবিষ্যৎ -ecek ও ভ্রমণ পরিকল্পনা / Class 48: পরিকল্পনা ও আমন্ত্রণ করা — confirm teaching language and approve d-M3FVaze_E
+- M07: ভবিষ্যৎ -ecek ও ভ্রমণ পরিকল্পনা / Class 48: পরিকল্পনা ও আমন্ত্রণ করা — confirm teaching language and approve RnHwXl-6cQg
+- M07: ভবিষ্যৎ -ecek ও ভ্রমণ পরিকল্পনা / Class 48: পরিকল্পনা ও আমন্ত্রণ করা — confirm teaching language and approve jracJzbvD1Y
+- M07: ভবিষ্যৎ -ecek ও ভ্রমণ পরিকল্পনা / Class 49: টিকিট ও রিজার্ভেশনের বাক্য — review teaching language, topic coverage and playlist quality.
+- M07: ভবিষ্যৎ -ecek ও ভ্রমণ পরিকল্পনা / Class 49: টিকিট ও রিজার্ভেশনের বাক্য — confirm teaching language and approve _ERS2QTih3Y
+- M07: ভবিষ্যৎ -ecek ও ভ্রমণ পরিকল্পনা / Class 49: টিকিট ও রিজার্ভেশনের বাক্য — confirm teaching language and approve WOS3y3qjEG8
+- M07: ভবিষ্যৎ -ecek ও ভ্রমণ পরিকল্পনা / Class 49: টিকিট ও রিজার্ভেশনের বাক্য — confirm teaching language and approve 3U_UPA3p4Is
+- M07: ভবিষ্যৎ -ecek ও ভ্রমণ পরিকল্পনা / Class 50: আনুষ্ঠানিক অনুরোধ: rica ederim, lütfen — review teaching language, topic coverage and playlist quality.
+- M07: ভবিষ্যৎ -ecek ও ভ্রমণ পরিকল্পনা / Class 50: আনুষ্ঠানিক অনুরোধ: rica ederim, lütfen — confirm teaching language and approve iHVfxazQ3FI
+- M07: ভবিষ্যৎ -ecek ও ভ্রমণ পরিকল্পনা / Class 50: আনুষ্ঠানিক অনুরোধ: rica ederim, lütfen — confirm teaching language and approve JQFqz5bvn0A
+- M07: ভবিষ্যৎ -ecek ও ভ্রমণ পরিকল্পনা / Class 50: আনুষ্ঠানিক অনুরোধ: rica ederim, lütfen — confirm teaching language and approve AvYuSMqJV-U
+- M07: ভবিষ্যৎ -ecek ও ভ্রমণ পরিকল্পনা / Class 51: হোটেল ও বিমানবন্দরের সংলাপ — review teaching language, topic coverage and playlist quality.
+- M07: ভবিষ্যৎ -ecek ও ভ্রমণ পরিকল্পনা / Class 51: হোটেল ও বিমানবন্দরের সংলাপ — confirm teaching language and approve evBMzd-s-7s
+- M07: ভবিষ্যৎ -ecek ও ভ্রমণ পরিকল্পনা / Class 51: হোটেল ও বিমানবন্দরের সংলাপ — confirm teaching language and approve -yje2jLKHgQ
+- M07: ভবিষ্যৎ -ecek ও ভ্রমণ পরিকল্পনা / Class 51: হোটেল ও বিমানবন্দরের সংলাপ — confirm teaching language and approve XJo0PBMPIcE
+- M07: ভবিষ্যৎ -ecek ও ভ্রমণ পরিকল্পনা / Class 51: হোটেল ও বিমানবন্দরের সংলাপ — confirm teaching language and approve _9lulXclz3I
+- M07: ভবিষ্যৎ -ecek ও ভ্রমণ পরিকল্পনা / Class 52: ভবিষ্যৎ পরিকল্পনার রোলপ্লে ও ভ্রমণসূচি — review teaching language, topic coverage and playlist quality.
+- M07: ভবিষ্যৎ -ecek ও ভ্রমণ পরিকল্পনা / Class 52: ভবিষ্যৎ পরিকল্পনার রোলপ্লে ও ভ্রমণসূচি — confirm teaching language and approve 7Is2GoTzLe8
+- M07: ভবিষ্যৎ -ecek ও ভ্রমণ পরিকল্পনা / Class 52: ভবিষ্যৎ পরিকল্পনার রোলপ্লে ও ভ্রমণসূচি — confirm teaching language and approve l1L8qnbBVAs
+- M07: ভবিষ্যৎ -ecek ও ভ্রমণ পরিকল্পনা / Class 52: ভবিষ্যৎ পরিকল্পনার রোলপ্লে ও ভ্রমণসূচি — confirm teaching language and approve hYd4-buvrhA
+- M07: ভবিষ্যৎ -ecek ও ভ্রমণ পরিকল্পনা / Quiz 07: ভবিষ্যৎ -ecek ও ভ্রমণ পরিকল্পনা (৯০% গেট) — review the draft questions and confirm their educational accuracy.
+- M08: সাধারণ বর্তমান -ir, ভদ্র অনুরোধ ও পরামর্শ / Class 53: সাধারণ বর্তমান -ir/-ar/-r গঠন — review teaching language, topic coverage and playlist quality.
+- M08: সাধারণ বর্তমান -ir, ভদ্র অনুরোধ ও পরামর্শ / Class 53: সাধারণ বর্তমান -ir/-ar/-r গঠন — confirm teaching language and approve GFkT8LbTeTQ
+- M08: সাধারণ বর্তমান -ir, ভদ্র অনুরোধ ও পরামর্শ / Class 53: সাধারণ বর্তমান -ir/-ar/-r গঠন — confirm teaching language and approve _nRrBSy1LOQ
+- M08: সাধারণ বর্তমান -ir, ভদ্র অনুরোধ ও পরামর্শ / Class 53: সাধারণ বর্তমান -ir/-ar/-r গঠন — confirm teaching language and approve E6S2xv6WFUM
+- M08: সাধারণ বর্তমান -ir, ভদ্র অনুরোধ ও পরামর্শ / Class 54: অভ্যাস, সাধারণ সত্য ও প্রবাদ — review teaching language, topic coverage and playlist quality.
+- M08: সাধারণ বর্তমান -ir, ভদ্র অনুরোধ ও পরামর্শ / Class 54: অভ্যাস, সাধারণ সত্য ও প্রবাদ — confirm teaching language and approve GWK3Xeg-f1w
+- M08: সাধারণ বর্তমান -ir, ভদ্র অনুরোধ ও পরামর্শ / Class 54: অভ্যাস, সাধারণ সত্য ও প্রবাদ — confirm teaching language and approve vNbdLN76Ryc
+- M08: সাধারণ বর্তমান -ir, ভদ্র অনুরোধ ও পরামর্শ / Class 54: অভ্যাস, সাধারণ সত্য ও প্রবাদ — confirm teaching language and approve O2RHs4zEjEw
+- M08: সাধারণ বর্তমান -ir, ভদ্র অনুরোধ ও পরামর্শ / Class 55: ভদ্র অনুরোধ -ebilir misiniz? — review teaching language, topic coverage and playlist quality.
+- M08: সাধারণ বর্তমান -ir, ভদ্র অনুরোধ ও পরামর্শ / Class 55: ভদ্র অনুরোধ -ebilir misiniz? — confirm teaching language and approve XIzfHMpQBT8
+- M08: সাধারণ বর্তমান -ir, ভদ্র অনুরোধ ও পরামর্শ / Class 55: ভদ্র অনুরোধ -ebilir misiniz? — confirm teaching language and approve VePyrpblbFg
+- M08: সাধারণ বর্তমান -ir, ভদ্র অনুরোধ ও পরামর্শ / Class 55: ভদ্র অনুরোধ -ebilir misiniz? — confirm teaching language and approve brdpwE98r_U
+- M08: সাধারণ বর্তমান -ir, ভদ্র অনুরোধ ও পরামর্শ / Class 56: সামর্থ্য/সম্ভাবনা -ebilir/-abilir — review teaching language, topic coverage and playlist quality.
+- M08: সাধারণ বর্তমান -ir, ভদ্র অনুরোধ ও পরামর্শ / Class 56: সামর্থ্য/সম্ভাবনা -ebilir/-abilir — confirm teaching language and approve U8r0mStF1jE
+- M08: সাধারণ বর্তমান -ir, ভদ্র অনুরোধ ও পরামর্শ / Class 56: সামর্থ্য/সম্ভাবনা -ebilir/-abilir — confirm teaching language and approve Bm65TBGAiYg
+- M08: সাধারণ বর্তমান -ir, ভদ্র অনুরোধ ও পরামর্শ / Class 56: সামর্থ্য/সম্ভাবনা -ebilir/-abilir — confirm teaching language and approve ME5MUzjIoaI
+- M08: সাধারণ বর্তমান -ir, ভদ্র অনুরোধ ও পরামর্শ / Class 57: পরামর্শ ও কর্তব্য -meli/-malı — review teaching language, topic coverage and playlist quality.
+- M08: সাধারণ বর্তমান -ir, ভদ্র অনুরোধ ও পরামর্শ / Class 57: পরামর্শ ও কর্তব্য -meli/-malı — confirm teaching language and approve 4BlwlvMLdBk
+- M08: সাধারণ বর্তমান -ir, ভদ্র অনুরোধ ও পরামর্শ / Class 57: পরামর্শ ও কর্তব্য -meli/-malı — confirm teaching language and approve kyn4P5Z_fOA
+- M08: সাধারণ বর্তমান -ir, ভদ্র অনুরোধ ও পরামর্শ / Class 57: পরামর্শ ও কর্তব্য -meli/-malı — confirm teaching language and approve GvPqZgqqIik
+- M08: সাধারণ বর্তমান -ir, ভদ্র অনুরোধ ও পরামর্শ / Class 58: প্রস্তাব -sek/-sak ও চলো — review teaching language, topic coverage and playlist quality.
+- M08: সাধারণ বর্তমান -ir, ভদ্র অনুরোধ ও পরামর্শ / Class 58: প্রস্তাব -sek/-sak ও চলো — confirm teaching language and approve Cfv1FLsD1GI
+- M08: সাধারণ বর্তমান -ir, ভদ্র অনুরোধ ও পরামর্শ / Class 58: প্রস্তাব -sek/-sak ও চলো — confirm teaching language and approve W-8xDvIhzec
+- M08: সাধারণ বর্তমান -ir, ভদ্র অনুরোধ ও পরামর্শ / Class 58: প্রস্তাব -sek/-sak ও চলো — confirm teaching language and approve jnt3XFsABOU
+- M08: সাধারণ বর্তমান -ir, ভদ্র অনুরোধ ও পরামর্শ / Class 58: প্রস্তাব -sek/-sak ও চলো — confirm teaching language and approve JAdSBNj7vjg
+- M08: সাধারণ বর্তমান -ir, ভদ্র অনুরোধ ও পরামর্শ / Class 59: মতামত: bence, katılıyorum, katılmıyorum — review teaching language, topic coverage and playlist quality.
+- M08: সাধারণ বর্তমান -ir, ভদ্র অনুরোধ ও পরামর্শ / Class 59: মতামত: bence, katılıyorum, katılmıyorum — confirm teaching language and approve 5UTieeWRgec
+- M08: সাধারণ বর্তমান -ir, ভদ্র অনুরোধ ও পরামর্শ / Class 59: মতামত: bence, katılıyorum, katılmıyorum — confirm teaching language and approve vp1CuGFVUcE
+- M08: সাধারণ বর্তমান -ir, ভদ্র অনুরোধ ও পরামর্শ / Class 59: মতামত: bence, katılıyorum, katılmıyorum — confirm teaching language and approve P7cOdEXGhoM
+- M08: সাধারণ বর্তমান -ir, ভদ্র অনুরোধ ও পরামর্শ / Class 59: মতামত: bence, katılıyorum, katılmıyorum — confirm teaching language and approve 7KPT3pkWm1s
+- M08: সাধারণ বর্তমান -ir, ভদ্র অনুরোধ ও পরামর্শ / Class 60: সাধারণ বর্তমান ও ভদ্র কথার বিতর্ক অনুশীলন — review teaching language, topic coverage and playlist quality.
+- M08: সাধারণ বর্তমান -ir, ভদ্র অনুরোধ ও পরামর্শ / Class 60: সাধারণ বর্তমান ও ভদ্র কথার বিতর্ক অনুশীলন — confirm teaching language and approve SzrYdFgcr1I
+- M08: সাধারণ বর্তমান -ir, ভদ্র অনুরোধ ও পরামর্শ / Class 60: সাধারণ বর্তমান ও ভদ্র কথার বিতর্ক অনুশীলন — confirm teaching language and approve 3lleZwBKpCc
+- M08: সাধারণ বর্তমান -ir, ভদ্র অনুরোধ ও পরামর্শ / Class 60: সাধারণ বর্তমান ও ভদ্র কথার বিতর্ক অনুশীলন — confirm teaching language and approve JdtPjV2IHqI
+- M08: সাধারণ বর্তমান -ir, ভদ্র অনুরোধ ও পরামর্শ / Quiz 08: সাধারণ বর্তমান -ir, ভদ্র অনুরোধ ও পরামর্শ (৯০% গেট) — review the draft questions and confirm their educational accuracy.
+- M09: ক্রিয়াবাচক বিশেষ্য -mek/-me ও কৃদন্ত / Class 61: ক্রিয়াবাচক বিশেষ্য -mek/-mak — review teaching language, topic coverage and playlist quality.
+- M09: ক্রিয়াবাচক বিশেষ্য -mek/-me ও কৃদন্ত / Class 61: ক্রিয়াবাচক বিশেষ্য -mek/-mak — confirm teaching language and approve prOICYpeuVw
+- M09: ক্রিয়াবাচক বিশেষ্য -mek/-me ও কৃদন্ত / Class 61: ক্রিয়াবাচক বিশেষ্য -mek/-mak — confirm teaching language and approve YuQ1YQv791I
+- M09: ক্রিয়াবাচক বিশেষ্য -mek/-me ও কৃদন্ত / Class 61: ক্রিয়াবাচক বিশেষ্য -mek/-mak — confirm teaching language and approve qpb-t9bWsPQ
+- M09: ক্রিয়াবাচক বিশেষ্য -mek/-me ও কৃদন্ত / Class 61: ক্রিয়াবাচক বিশেষ্য -mek/-mak — confirm teaching language and approve YzSw8txoqHs
+- M09: ক্রিয়াবাচক বিশেষ্য -mek/-me ও কৃদন্ত / Class 61: ক্রিয়াবাচক বিশেষ্য -mek/-mak — confirm teaching language and approve 1bDskTKQi4o
+- M09: ক্রিয়াবাচক বিশেষ্য -mek/-me ও কৃদন্ত / Class 62: ক্রিয়াবাচক বিশেষ্য -me/-ma ও ইচ্ছা — review teaching language, topic coverage and playlist quality.
+- M09: ক্রিয়াবাচক বিশেষ্য -mek/-me ও কৃদন্ত / Class 62: ক্রিয়াবাচক বিশেষ্য -me/-ma ও ইচ্ছা — confirm teaching language and approve FRUSSu2MuBc
+- M09: ক্রিয়াবাচক বিশেষ্য -mek/-me ও কৃদন্ত / Class 62: ক্রিয়াবাচক বিশেষ্য -me/-ma ও ইচ্ছা — confirm teaching language and approve ojcRDvv1ats
+- M09: ক্রিয়াবাচক বিশেষ্য -mek/-me ও কৃদন্ত / Class 62: ক্রিয়াবাচক বিশেষ্য -me/-ma ও ইচ্ছা — confirm teaching language and approve AlYrmH6JIr8
+- M09: ক্রিয়াবাচক বিশেষ্য -mek/-me ও কৃদন্ত / Class 62: ক্রিয়াবাচক বিশেষ্য -me/-ma ও ইচ্ছা — confirm teaching language and approve jg6Y8e14Cyw
+- M09: ক্রিয়াবাচক বিশেষ্য -mek/-me ও কৃদন্ত / Class 62: ক্রিয়াবাচক বিশেষ্য -me/-ma ও ইচ্ছা — confirm teaching language and approve 2cNeXzyh6fo
+- M09: ক্রিয়াবাচক বিশেষ্য -mek/-me ও কৃদন্ত / Class 63: সম্পর্কবাচক কৃদন্ত -en/-an — review teaching language, topic coverage and playlist quality.
+- M09: ক্রিয়াবাচক বিশেষ্য -mek/-me ও কৃদন্ত / Class 63: সম্পর্কবাচক কৃদন্ত -en/-an — confirm teaching language and approve QpDEBPC00fw
+- M09: ক্রিয়াবাচক বিশেষ্য -mek/-me ও কৃদন্ত / Class 63: সম্পর্কবাচক কৃদন্ত -en/-an — confirm teaching language and approve YLIVLWrG1sc
+- M09: ক্রিয়াবাচক বিশেষ্য -mek/-me ও কৃদন্ত / Class 63: সম্পর্কবাচক কৃদন্ত -en/-an — confirm teaching language and approve CqSIRPNtA5o
+- M09: ক্রিয়াবাচক বিশেষ্য -mek/-me ও কৃদন্ত / Class 63: সম্পর্কবাচক কৃদন্ত -en/-an — confirm teaching language and approve fZx7mRcUcqQ
+- M09: ক্রিয়াবাচক বিশেষ্য -mek/-me ও কৃদন্ত / Class 63: সম্পর্কবাচক কৃদন্ত -en/-an — confirm teaching language and approve nxymj-c_N9Q
+- M09: ক্রিয়াবাচক বিশেষ্য -mek/-me ও কৃদন্ত / Class 63: সম্পর্কবাচক কৃদন্ত -en/-an — confirm teaching language and approve Mmbmhei5wxI
+- M09: ক্রিয়াবাচক বিশেষ্য -mek/-me ও কৃদন্ত / Class 64: কৃদন্ত -diği/-dığı গঠন — review teaching language, topic coverage and playlist quality.
+- M09: ক্রিয়াবাচক বিশেষ্য -mek/-me ও কৃদন্ত / Class 64: কৃদন্ত -diği/-dığı গঠন — confirm teaching language and approve 5nD7XNZaqHY
+- M09: ক্রিয়াবাচক বিশেষ্য -mek/-me ও কৃদন্ত / Class 64: কৃদন্ত -diği/-dığı গঠন — confirm teaching language and approve eU9GjaduQnc
+- M09: ক্রিয়াবাচক বিশেষ্য -mek/-me ও কৃদন্ত / Class 64: কৃদন্ত -diği/-dığı গঠন — confirm teaching language and approve 2UtwPSc-2pM
+- M09: ক্রিয়াবাচক বিশেষ্য -mek/-me ও কৃদন্ত / Class 64: কৃদন্ত -diği/-dığı গঠন — confirm teaching language and approve LF0INTWAwUI
+- M09: ক্রিয়াবাচক বিশেষ্য -mek/-me ও কৃদন্ত / Class 64: কৃদন্ত -diği/-dığı গঠন — confirm teaching language and approve WtOATNGdjoA
+- M09: ক্রিয়াবাচক বিশেষ্য -mek/-me ও কৃদন্ত / Class 64: কৃদন্ত -diği/-dığı গঠন — confirm teaching language and approve dyCoY4GTf50
+- M09: ক্রিয়াবাচক বিশেষ্য -mek/-me ও কৃদন্ত / Class 65: জটিল বাক্য জোড়া দেওয়ার অনুশীলন — review teaching language, topic coverage and playlist quality.
+- M09: ক্রিয়াবাচক বিশেষ্য -mek/-me ও কৃদন্ত / Class 65: জটিল বাক্য জোড়া দেওয়ার অনুশীলন — confirm teaching language and approve K6BOBiuOzXU
+- M09: ক্রিয়াবাচক বিশেষ্য -mek/-me ও কৃদন্ত / Class 65: জটিল বাক্য জোড়া দেওয়ার অনুশীলন — confirm teaching language and approve V1KjZBDgBEc
+- M09: ক্রিয়াবাচক বিশেষ্য -mek/-me ও কৃদন্ত / Class 65: জটিল বাক্য জোড়া দেওয়ার অনুশীলন — confirm teaching language and approve FTHhNX4lBp4
+- M09: ক্রিয়াবাচক বিশেষ্য -mek/-me ও কৃদন্ত / Class 65: জটিল বাক্য জোড়া দেওয়ার অনুশীলন — confirm teaching language and approve q17roCsVF-c
+- M09: ক্রিয়াবাচক বিশেষ্য -mek/-me ও কৃদন্ত / Class 65: জটিল বাক্য জোড়া দেওয়ার অনুশীলন — confirm teaching language and approve js-R5UAjtz0
+- M09: ক্রিয়াবাচক বিশেষ্য -mek/-me ও কৃদন্ত / Class 65: জটিল বাক্য জোড়া দেওয়ার অনুশীলন — confirm teaching language and approve mtlxejN1bP0
+- M09: ক্রিয়াবাচক বিশেষ্য -mek/-me ও কৃদন্ত / Class 65: জটিল বাক্য জোড়া দেওয়ার অনুশীলন — confirm teaching language and approve 9JQhuId7jDg
+- M09: ক্রিয়াবাচক বিশেষ্য -mek/-me ও কৃদন্ত / Class 65: জটিল বাক্য জোড়া দেওয়ার অনুশীলন — confirm teaching language and approve vIu5NzTKsNk
+- M09: ক্রিয়াবাচক বিশেষ্য -mek/-me ও কৃদন্ত / Class 66: ছোট তুর্কি অনুচ্ছেদ জোরে পড়া — review teaching language, topic coverage and playlist quality.
+- M09: ক্রিয়াবাচক বিশেষ্য -mek/-me ও কৃদন্ত / Class 66: ছোট তুর্কি অনুচ্ছেদ জোরে পড়া — confirm teaching language and approve Gc_dZV47vdY
+- M09: ক্রিয়াবাচক বিশেষ্য -mek/-me ও কৃদন্ত / Class 66: ছোট তুর্কি অনুচ্ছেদ জোরে পড়া — confirm teaching language and approve BkAxRNLmRk0
+- M09: ক্রিয়াবাচক বিশেষ্য -mek/-me ও কৃদন্ত / Class 66: ছোট তুর্কি অনুচ্ছেদ জোরে পড়া — confirm teaching language and approve PIHpG7G64t8
+- M09: ক্রিয়াবাচক বিশেষ্য -mek/-me ও কৃদন্ত / Class 66: ছোট তুর্কি অনুচ্ছেদ জোরে পড়া — confirm teaching language and approve hzJaZOvzTPE
+- M09: ক্রিয়াবাচক বিশেষ্য -mek/-me ও কৃদন্ত / Class 66: ছোট তুর্কি অনুচ্ছেদ জোরে পড়া — confirm teaching language and approve RiJwdlVu8Pc
+- M09: ক্রিয়াবাচক বিশেষ্য -mek/-me ও কৃদন্ত / Class 67: বাক্য-জটিলতা স্পিকিং ড্রিল — review teaching language, topic coverage and playlist quality.
+- M09: ক্রিয়াবাচক বিশেষ্য -mek/-me ও কৃদন্ত / Class 67: বাক্য-জটিলতা স্পিকিং ড্রিল — confirm teaching language and approve 9Cb2S8qsNbI
+- M09: ক্রিয়াবাচক বিশেষ্য -mek/-me ও কৃদন্ত / Class 67: বাক্য-জটিলতা স্পিকিং ড্রিল — confirm teaching language and approve CExL5bfwsuo
+- M09: ক্রিয়াবাচক বিশেষ্য -mek/-me ও কৃদন্ত / Class 67: বাক্য-জটিলতা স্পিকিং ড্রিল — confirm teaching language and approve VPq8O-aqEhk
+- M09: ক্রিয়াবাচক বিশেষ্য -mek/-me ও কৃদন্ত / Class 67: বাক্য-জটিলতা স্পিকিং ড্রিল — confirm teaching language and approve u7CljFa7dOk
+- M09: ক্রিয়াবাচক বিশেষ্য -mek/-me ও কৃদন্ত / Class 67: বাক্য-জটিলতা স্পিকিং ড্রিল — confirm teaching language and approve a1QQ6mX_yJU
+- M09: ক্রিয়াবাচক বিশেষ্য -mek/-me ও কৃদন্ত / Class 67: বাক্য-জটিলতা স্পিকিং ড্রিল — confirm teaching language and approve qwXAYe2Sefg
+- M09: ক্রিয়াবাচক বিশেষ্য -mek/-me ও কৃদন্ত / Quiz 09: ক্রিয়াবাচক বিশেষ্য -mek/-me ও কৃদন্ত (৯০% গেট) — review the draft questions and confirm their educational accuracy.
+- M10: শর্তবাচক -se/-sa, কারণ-ফল ও কর্মক্ষেত্রের তুর্কি / Class 68: শর্তবাচক -se/-sa গঠন — review teaching language, topic coverage and playlist quality.
+- M10: শর্তবাচক -se/-sa, কারণ-ফল ও কর্মক্ষেত্রের তুর্কি / Class 68: শর্তবাচক -se/-sa গঠন — confirm teaching language and approve MXhFer7IRsM
+- M10: শর্তবাচক -se/-sa, কারণ-ফল ও কর্মক্ষেত্রের তুর্কি / Class 68: শর্তবাচক -se/-sa গঠন — confirm teaching language and approve H0WL19S2FKY
+- M10: শর্তবাচক -se/-sa, কারণ-ফল ও কর্মক্ষেত্রের তুর্কি / Class 68: শর্তবাচক -se/-sa গঠন — confirm teaching language and approve 7TPJIM8w2OI
+- M10: শর্তবাচক -se/-sa, কারণ-ফল ও কর্মক্ষেত্রের তুর্কি / Class 68: শর্তবাচক -se/-sa গঠন — confirm teaching language and approve 1teBEAmab2o
+- M10: শর্তবাচক -se/-sa, কারণ-ফল ও কর্মক্ষেত্রের তুর্কি / Class 68: শর্তবাচক -se/-sa গঠন — confirm teaching language and approve CFbpgtvXWxE
+- M10: শর্তবাচক -se/-sa, কারণ-ফল ও কর্মক্ষেত্রের তুর্কি / Class 68: শর্তবাচক -se/-sa গঠন — confirm teaching language and approve Bi8gWL2lJ5Y
+- M10: শর্তবাচক -se/-sa, কারণ-ফল ও কর্মক্ষেত্রের তুর্কি / Class 69: বাস্তব ও কল্পিত শর্তবাক্য — review teaching language, topic coverage and playlist quality.
+- M10: শর্তবাচক -se/-sa, কারণ-ফল ও কর্মক্ষেত্রের তুর্কি / Class 69: বাস্তব ও কল্পিত শর্তবাক্য — confirm teaching language and approve BqvyL0JW8Dw
+- M10: শর্তবাচক -se/-sa, কারণ-ফল ও কর্মক্ষেত্রের তুর্কি / Class 69: বাস্তব ও কল্পিত শর্তবাক্য — confirm teaching language and approve KxMuFdJcIXM
+- M10: শর্তবাচক -se/-sa, কারণ-ফল ও কর্মক্ষেত্রের তুর্কি / Class 69: বাস্তব ও কল্পিত শর্তবাক্য — confirm teaching language and approve vSazYEDprgU
+- M10: শর্তবাচক -se/-sa, কারণ-ফল ও কর্মক্ষেত্রের তুর্কি / Class 69: বাস্তব ও কল্পিত শর্তবাক্য — confirm teaching language and approve oilNBUk-5Gw
+- M10: শর্তবাচক -se/-sa, কারণ-ফল ও কর্মক্ষেত্রের তুর্কি / Class 69: বাস্তব ও কল্পিত শর্তবাক্য — confirm teaching language and approve z5yTwIeIRYM
+- M10: শর্তবাচক -se/-sa, কারণ-ফল ও কর্মক্ষেত্রের তুর্কি / Class 69: বাস্তব ও কল্পিত শর্তবাক্য — confirm teaching language and approve axEm9v71TYU
+- M10: শর্তবাচক -se/-sa, কারণ-ফল ও কর্মক্ষেত্রের তুর্কি / Class 70: কারণ-ফল: çünkü, bu yüzden, için — review teaching language, topic coverage and playlist quality.
+- M10: শর্তবাচক -se/-sa, কারণ-ফল ও কর্মক্ষেত্রের তুর্কি / Class 70: কারণ-ফল: çünkü, bu yüzden, için — confirm teaching language and approve Ce6TL0xyFG0
+- M10: শর্তবাচক -se/-sa, কারণ-ফল ও কর্মক্ষেত্রের তুর্কি / Class 70: কারণ-ফল: çünkü, bu yüzden, için — confirm teaching language and approve mp69AlsaFec
+- M10: শর্তবাচক -se/-sa, কারণ-ফল ও কর্মক্ষেত্রের তুর্কি / Class 70: কারণ-ফল: çünkü, bu yüzden, için — confirm teaching language and approve AVVezp-WGVM
+- M10: শর্তবাচক -se/-sa, কারণ-ফল ও কর্মক্ষেত্রের তুর্কি / Class 70: কারণ-ফল: çünkü, bu yüzden, için — confirm teaching language and approve S0ixchpODCU
+- M10: শর্তবাচক -se/-sa, কারণ-ফল ও কর্মক্ষেত্রের তুর্কি / Class 70: কারণ-ফল: çünkü, bu yüzden, için — confirm teaching language and approve _PtL62V8Xt8
+- M10: শর্তবাচক -se/-sa, কারণ-ফল ও কর্মক্ষেত্রের তুর্কি / Class 71: আনুষ্ঠানিক ইমেইলের অভিবাদন ও সমাপ্তি — review teaching language, topic coverage and playlist quality.
+- M10: শর্তবাচক -se/-sa, কারণ-ফল ও কর্মক্ষেত্রের তুর্কি / Class 71: আনুষ্ঠানিক ইমেইলের অভিবাদন ও সমাপ্তি — confirm teaching language and approve 7D8FBMBTHwA
+- M10: শর্তবাচক -se/-sa, কারণ-ফল ও কর্মক্ষেত্রের তুর্কি / Class 71: আনুষ্ঠানিক ইমেইলের অভিবাদন ও সমাপ্তি — confirm teaching language and approve WRgwWIHgm3o
+- M10: শর্তবাচক -se/-sa, কারণ-ফল ও কর্মক্ষেত্রের তুর্কি / Class 71: আনুষ্ঠানিক ইমেইলের অভিবাদন ও সমাপ্তি — confirm teaching language and approve LJICL5uT4Jo
+- M10: শর্তবাচক -se/-sa, কারণ-ফল ও কর্মক্ষেত্রের তুর্কি / Class 72: কর্মক্ষেত্রের মিটিং phrase ও আপডেট — review teaching language, topic coverage and playlist quality.
+- M10: শর্তবাচক -se/-sa, কারণ-ফল ও কর্মক্ষেত্রের তুর্কি / Class 72: কর্মক্ষেত্রের মিটিং phrase ও আপডেট — confirm teaching language and approve ueBeJiKHanA
+- M10: শর্তবাচক -se/-sa, কারণ-ফল ও কর্মক্ষেত্রের তুর্কি / Class 72: কর্মক্ষেত্রের মিটিং phrase ও আপডেট — confirm teaching language and approve 2xsQv0eo2zw
+- M10: শর্তবাচক -se/-sa, কারণ-ফল ও কর্মক্ষেত্রের তুর্কি / Class 72: কর্মক্ষেত্রের মিটিং phrase ও আপডেট — confirm teaching language and approve nFg_jzmg8Fc
+- M10: শর্তবাচক -se/-sa, কারণ-ফল ও কর্মক্ষেত্রের তুর্কি / Class 72: কর্মক্ষেত্রের মিটিং phrase ও আপডেট — confirm teaching language and approve W0G_WOIRD6Q
+- M10: শর্তবাচক -se/-sa, কারণ-ফল ও কর্মক্ষেত্রের তুর্কি / Class 73: ফোন ও অ্যাপয়েন্টমেন্টের তুর্কি — review teaching language, topic coverage and playlist quality.
+- M10: শর্তবাচক -se/-sa, কারণ-ফল ও কর্মক্ষেত্রের তুর্কি / Class 73: ফোন ও অ্যাপয়েন্টমেন্টের তুর্কি — confirm teaching language and approve DzmyKgo5tlo
+- M10: শর্তবাচক -se/-sa, কারণ-ফল ও কর্মক্ষেত্রের তুর্কি / Class 73: ফোন ও অ্যাপয়েন্টমেন্টের তুর্কি — confirm teaching language and approve Je_VyqBSyvE
+- M10: শর্তবাচক -se/-sa, কারণ-ফল ও কর্মক্ষেত্রের তুর্কি / Class 73: ফোন ও অ্যাপয়েন্টমেন্টের তুর্কি — confirm teaching language and approve cFWgvkV1_AQ
+- M10: শর্তবাচক -se/-sa, কারণ-ফল ও কর্মক্ষেত্রের তুর্কি / Class 73: ফোন ও অ্যাপয়েন্টমেন্টের তুর্কি — confirm teaching language and approve jxg5STbvLcM
+- M10: শর্তবাচক -se/-sa, কারণ-ফল ও কর্মক্ষেত্রের তুর্কি / Class 74: সমস্যা সমাধান ও অনুরোধের escalation — review teaching language, topic coverage and playlist quality.
+- M10: শর্তবাচক -se/-sa, কারণ-ফল ও কর্মক্ষেত্রের তুর্কি / Class 74: সমস্যা সমাধান ও অনুরোধের escalation — confirm teaching language and approve LKH1g9Xbu_w
+- M10: শর্তবাচক -se/-sa, কারণ-ফল ও কর্মক্ষেত্রের তুর্কি / Class 74: সমস্যা সমাধান ও অনুরোধের escalation — confirm teaching language and approve 3PSvrpKEttI
+- M10: শর্তবাচক -se/-sa, কারণ-ফল ও কর্মক্ষেত্রের তুর্কি / Class 74: সমস্যা সমাধান ও অনুরোধের escalation — confirm teaching language and approve ePUDj74a7QQ
+- M10: শর্তবাচক -se/-sa, কারণ-ফল ও কর্মক্ষেত্রের তুর্কি / Class 74: সমস্যা সমাধান ও অনুরোধের escalation — confirm teaching language and approve pz_4UtNoqF4
+- M10: শর্তবাচক -se/-sa, কারণ-ফল ও কর্মক্ষেত্রের তুর্কি / Class 74: সমস্যা সমাধান ও অনুরোধের escalation — confirm teaching language and approve KWDI0ev89Lw
+- M10: শর্তবাচক -se/-sa, কারণ-ফল ও কর্মক্ষেত্রের তুর্কি / Class 75: কর্মক্ষেত্রের রোলপ্লে ও ইমেইল রিভিউ — review teaching language, topic coverage and playlist quality.
+- M10: শর্তবাচক -se/-sa, কারণ-ফল ও কর্মক্ষেত্রের তুর্কি / Class 75: কর্মক্ষেত্রের রোলপ্লে ও ইমেইল রিভিউ — confirm teaching language and approve MjiYL9eV-UE
+- M10: শর্তবাচক -se/-sa, কারণ-ফল ও কর্মক্ষেত্রের তুর্কি / Class 75: কর্মক্ষেত্রের রোলপ্লে ও ইমেইল রিভিউ — confirm teaching language and approve 4J8c6dfwvsU
+- M10: শর্তবাচক -se/-sa, কারণ-ফল ও কর্মক্ষেত্রের তুর্কি / Class 75: কর্মক্ষেত্রের রোলপ্লে ও ইমেইল রিভিউ — confirm teaching language and approve NdJ-SjXp1NQ
+- M10: শর্তবাচক -se/-sa, কারণ-ফল ও কর্মক্ষেত্রের তুর্কি / Class 75: কর্মক্ষেত্রের রোলপ্লে ও ইমেইল রিভিউ — confirm teaching language and approve EbXWIs3kUsw
+- M10: শর্তবাচক -se/-sa, কারণ-ফল ও কর্মক্ষেত্রের তুর্কি / Class 75: কর্মক্ষেত্রের রোলপ্লে ও ইমেইল রিভিউ — confirm teaching language and approve dPlGyGbEJCQ
+- M10: শর্তবাচক -se/-sa, কারণ-ফল ও কর্মক্ষেত্রের তুর্কি / Class 75: কর্মক্ষেত্রের রোলপ্লে ও ইমেইল রিভিউ — confirm teaching language and approve 59xzqff7a1Q
+- M10: শর্তবাচক -se/-sa, কারণ-ফল ও কর্মক্ষেত্রের তুর্কি / Quiz 10: শর্তবাচক -se/-sa, কারণ-ফল ও কর্মক্ষেত্রের তুর্কি (৯০% গেট) — review the draft questions and confirm their educational accuracy.
+- M11: সংবাদ, পডকাস্ট, ভাষার ধারা ও বিতর্ক / Class 76: তুর্কি সংবাদের শিরোনাম ও শ্রবণ — review teaching language, topic coverage and playlist quality.
+- M11: সংবাদ, পডকাস্ট, ভাষার ধারা ও বিতর্ক / Class 76: তুর্কি সংবাদের শিরোনাম ও শ্রবণ — confirm teaching language and approve nktn5XidMAc
+- M11: সংবাদ, পডকাস্ট, ভাষার ধারা ও বিতর্ক / Class 76: তুর্কি সংবাদের শিরোনাম ও শ্রবণ — confirm teaching language and approve F7OcOZT8DFE
+- M11: সংবাদ, পডকাস্ট, ভাষার ধারা ও বিতর্ক / Class 76: তুর্কি সংবাদের শিরোনাম ও শ্রবণ — confirm teaching language and approve lViDAmee6sg
+- M11: সংবাদ, পডকাস্ট, ভাষার ধারা ও বিতর্ক / Class 77: পডকাস্ট বোঝাপড়া ও নোট নেওয়া — review teaching language, topic coverage and playlist quality.
+- M11: সংবাদ, পডকাস্ট, ভাষার ধারা ও বিতর্ক / Class 77: পডকাস্ট বোঝাপড়া ও নোট নেওয়া — confirm teaching language and approve 9xbvoOv6wW0
+- M11: সংবাদ, পডকাস্ট, ভাষার ধারা ও বিতর্ক / Class 77: পডকাস্ট বোঝাপড়া ও নোট নেওয়া — confirm teaching language and approve 9jPm9DozScw
+- M11: সংবাদ, পডকাস্ট, ভাষার ধারা ও বিতর্ক / Class 77: পডকাস্ট বোঝাপড়া ও নোট নেওয়া — confirm teaching language and approve u2DXykTJPBY
+- M11: সংবাদ, পডকাস্ট, ভাষার ধারা ও বিতর্ক / Class 77: পডকাস্ট বোঝাপড়া ও নোট নেওয়া — confirm teaching language and approve x51k2Y_yg2E
+- M11: সংবাদ, পডকাস্ট, ভাষার ধারা ও বিতর্ক / Class 77: পডকাস্ট বোঝাপড়া ও নোট নেওয়া — confirm teaching language and approve hcGEBmojH3g
+- M11: সংবাদ, পডকাস্ট, ভাষার ধারা ও বিতর্ক / Class 77: পডকাস্ট বোঝাপড়া ও নোট নেওয়া — confirm teaching language and approve BtCK7a58lbs
+- M11: সংবাদ, পডকাস্ট, ভাষার ধারা ও বিতর্ক / Class 78: তুর্কি নাটকের সংলাপ ও কথ্য ভাষা — review teaching language, topic coverage and playlist quality.
+- M11: সংবাদ, পডকাস্ট, ভাষার ধারা ও বিতর্ক / Class 78: তুর্কি নাটকের সংলাপ ও কথ্য ভাষা — confirm teaching language and approve L0K-m66PmCE
+- M11: সংবাদ, পডকাস্ট, ভাষার ধারা ও বিতর্ক / Class 78: তুর্কি নাটকের সংলাপ ও কথ্য ভাষা — confirm teaching language and approve Jvo1kWWXOB8
+- M11: সংবাদ, পডকাস্ট, ভাষার ধারা ও বিতর্ক / Class 78: তুর্কি নাটকের সংলাপ ও কথ্য ভাষা — confirm teaching language and approve ckdppVizOWI
+- M11: সংবাদ, পডকাস্ট, ভাষার ধারা ও বিতর্ক / Class 78: তুর্কি নাটকের সংলাপ ও কথ্য ভাষা — confirm teaching language and approve DQckFA2zC5w
+- M11: সংবাদ, পডকাস্ট, ভাষার ধারা ও বিতর্ক / Class 78: তুর্কি নাটকের সংলাপ ও কথ্য ভাষা — confirm teaching language and approve i4K7QScC37g
+- M11: সংবাদ, পডকাস্ট, ভাষার ধারা ও বিতর্ক / Class 78: তুর্কি নাটকের সংলাপ ও কথ্য ভাষা — confirm teaching language and approve HVQ5xOfslRs
+- M11: সংবাদ, পডকাস্ট, ভাষার ধারা ও বিতর্ক / Class 79: আনুষ্ঠানিক বনাম কথ্য ধারা বদল — review teaching language, topic coverage and playlist quality.
+- M11: সংবাদ, পডকাস্ট, ভাষার ধারা ও বিতর্ক / Class 79: আনুষ্ঠানিক বনাম কথ্য ধারা বদল — confirm teaching language and approve MN8X4AWgU5w
+- M11: সংবাদ, পডকাস্ট, ভাষার ধারা ও বিতর্ক / Class 79: আনুষ্ঠানিক বনাম কথ্য ধারা বদল — confirm teaching language and approve cTCAsvdFwAM
+- M11: সংবাদ, পডকাস্ট, ভাষার ধারা ও বিতর্ক / Class 79: আনুষ্ঠানিক বনাম কথ্য ধারা বদল — confirm teaching language and approve UeJdL3XIP4E
+- M11: সংবাদ, পডকাস্ট, ভাষার ধারা ও বিতর্ক / Class 79: আনুষ্ঠানিক বনাম কথ্য ধারা বদল — confirm teaching language and approve QJDZxdbESi0
+- M11: সংবাদ, পডকাস্ট, ভাষার ধারা ও বিতর্ক / Class 80: বিতর্কের বাক্য: একমত, ভিন্নমত, প্রশ্ন — review teaching language, topic coverage and playlist quality.
+- M11: সংবাদ, পডকাস্ট, ভাষার ধারা ও বিতর্ক / Class 80: বিতর্কের বাক্য: একমত, ভিন্নমত, প্রশ্ন — confirm teaching language and approve 6Cv1MFRlEZY
+- M11: সংবাদ, পডকাস্ট, ভাষার ধারা ও বিতর্ক / Class 80: বিতর্কের বাক্য: একমত, ভিন্নমত, প্রশ্ন — confirm teaching language and approve hZxzhuOxrFU
+- M11: সংবাদ, পডকাস্ট, ভাষার ধারা ও বিতর্ক / Class 80: বিতর্কের বাক্য: একমত, ভিন্নমত, প্রশ্ন — confirm teaching language and approve z5-gfLvWBSo
+- M11: সংবাদ, পডকাস্ট, ভাষার ধারা ও বিতর্ক / Class 80: বিতর্কের বাক্য: একমত, ভিন্নমত, প্রশ্ন — confirm teaching language and approve afyT-E62fAs
+- M11: সংবাদ, পডকাস্ট, ভাষার ধারা ও বিতর্ক / Class 81: স্বতঃস্ফূর্ত মতামত রাউন্ডটেবিল — review teaching language, topic coverage and playlist quality.
+- M11: সংবাদ, পডকাস্ট, ভাষার ধারা ও বিতর্ক / Class 81: স্বতঃস্ফূর্ত মতামত রাউন্ডটেবিল — confirm teaching language and approve 7FMSqw7cVp8
+- M11: সংবাদ, পডকাস্ট, ভাষার ধারা ও বিতর্ক / Class 81: স্বতঃস্ফূর্ত মতামত রাউন্ডটেবিল — confirm teaching language and approve iRKOcsB3Pu8
+- M11: সংবাদ, পডকাস্ট, ভাষার ধারা ও বিতর্ক / Class 81: স্বতঃস্ফূর্ত মতামত রাউন্ডটেবিল — confirm teaching language and approve -ZhTCbrDqRg
+- M11: সংবাদ, পডকাস্ট, ভাষার ধারা ও বিতর্ক / Class 81: স্বতঃস্ফূর্ত মতামত রাউন্ডটেবিল — confirm teaching language and approve YmwLt4yxIog
+- M11: সংবাদ, পডকাস্ট, ভাষার ধারা ও বিতর্ক / Class 81: স্বতঃস্ফূর্ত মতামত রাউন্ডটেবিল — confirm teaching language and approve Mq_oV3qU280
+- M11: সংবাদ, পডকাস্ট, ভাষার ধারা ও বিতর্ক / Class 81: স্বতঃস্ফূর্ত মতামত রাউন্ডটেবিল — confirm teaching language and approve i6CEQke6ndQ
+- M11: সংবাদ, পডকাস্ট, ভাষার ধারা ও বিতর্ক / Class 82: সংবাদের সারসংক্ষেপ ও বিতর্ক শোকেস — review teaching language, topic coverage and playlist quality.
+- M11: সংবাদ, পডকাস্ট, ভাষার ধারা ও বিতর্ক / Class 82: সংবাদের সারসংক্ষেপ ও বিতর্ক শোকেস — confirm teaching language and approve i8UmcnNu0Cg
+- M11: সংবাদ, পডকাস্ট, ভাষার ধারা ও বিতর্ক / Class 82: সংবাদের সারসংক্ষেপ ও বিতর্ক শোকেস — confirm teaching language and approve jYGrTP8gq7Q
+- M11: সংবাদ, পডকাস্ট, ভাষার ধারা ও বিতর্ক / Class 82: সংবাদের সারসংক্ষেপ ও বিতর্ক শোকেস — confirm teaching language and approve 1V4QNv6GCZ8
+- M11: সংবাদ, পডকাস্ট, ভাষার ধারা ও বিতর্ক / Class 82: সংবাদের সারসংক্ষেপ ও বিতর্ক শোকেস — confirm teaching language and approve Xcmh5mOdudo
+- M11: সংবাদ, পডকাস্ট, ভাষার ধারা ও বিতর্ক / Class 82: সংবাদের সারসংক্ষেপ ও বিতর্ক শোকেস — confirm teaching language and approve Jg2f1bmWzJg
+- M11: সংবাদ, পডকাস্ট, ভাষার ধারা ও বিতর্ক / Class 82: সংবাদের সারসংক্ষেপ ও বিতর্ক শোকেস — confirm teaching language and approve Af-v8Aw-2BQ
+- M11: সংবাদ, পডকাস্ট, ভাষার ধারা ও বিতর্ক / Class 82: সংবাদের সারসংক্ষেপ ও বিতর্ক শোকেস — confirm teaching language and approve ippmTr68TdQ
+- M11: সংবাদ, পডকাস্ট, ভাষার ধারা ও বিতর্ক / Quiz 11: সংবাদ, পডকাস্ট, ভাষার ধারা ও বিতর্ক (৯০% গেট) — review the draft questions and confirm their educational accuracy.
+- M12: স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল বিশ্লেষণ ও ক্যাপস্টোন / Class 83: স্বতঃস্ফূর্ত প্রশ্নোত্তর ড্রিল — review teaching language, topic coverage and playlist quality.
+- M12: স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল বিশ্লেষণ ও ক্যাপস্টোন / Class 83: স্বতঃস্ফূর্ত প্রশ্নোত্তর ড্রিল — confirm teaching language and approve OOlPS9XvoZE
+- M12: স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল বিশ্লেষণ ও ক্যাপস্টোন / Class 83: স্বতঃস্ফূর্ত প্রশ্নোত্তর ড্রিল — confirm teaching language and approve nwGuaM2jiho
+- M12: স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল বিশ্লেষণ ও ক্যাপস্টোন / Class 83: স্বতঃস্ফূর্ত প্রশ্নোত্তর ড্রিল — confirm teaching language and approve R3YxLQbT4Fs
+- M12: স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল বিশ্লেষণ ও ক্যাপস্টোন / Class 84: ভিন্নভাবে বলা ও সময় নেওয়ার কৌশল — review teaching language, topic coverage and playlist quality.
+- M12: স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল বিশ্লেষণ ও ক্যাপস্টোন / Class 84: ভিন্নভাবে বলা ও সময় নেওয়ার কৌশল — confirm teaching language and approve ZS1uaMOusV0
+- M12: স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল বিশ্লেষণ ও ক্যাপস্টোন / Class 84: ভিন্নভাবে বলা ও সময় নেওয়ার কৌশল — confirm teaching language and approve Uo20szRxwUk
+- M12: স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল বিশ্লেষণ ও ক্যাপস্টোন / Class 84: ভিন্নভাবে বলা ও সময় নেওয়ার কৌশল — confirm teaching language and approve -_UHHvZVVbc
+- M12: স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল বিশ্লেষণ ও ক্যাপস্টোন / Class 84: ভিন্নভাবে বলা ও সময় নেওয়ার কৌশল — confirm teaching language and approve 05iruFMe684
+- M12: স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল বিশ্লেষণ ও ক্যাপস্টোন / Class 85: ব্যক্তিগত ভুল বিশ্লেষণ (ব্যাকরণ) — review teaching language, topic coverage and playlist quality.
+- M12: স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল বিশ্লেষণ ও ক্যাপস্টোন / Class 85: ব্যক্তিগত ভুল বিশ্লেষণ (ব্যাকরণ) — confirm teaching language and approve eZlw8rbkb_Q
+- M12: স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল বিশ্লেষণ ও ক্যাপস্টোন / Class 85: ব্যক্তিগত ভুল বিশ্লেষণ (ব্যাকরণ) — confirm teaching language and approve 4KRPI5E6T6M
+- M12: স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল বিশ্লেষণ ও ক্যাপস্টোন / Class 85: ব্যক্তিগত ভুল বিশ্লেষণ (ব্যাকরণ) — confirm teaching language and approve PFsAb9UJm1Y
+- M12: স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল বিশ্লেষণ ও ক্যাপস্টোন / Class 85: ব্যক্তিগত ভুল বিশ্লেষণ (ব্যাকরণ) — confirm teaching language and approve IMctQjs9RSI
+- M12: স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল বিশ্লেষণ ও ক্যাপস্টোন / Class 85: ব্যক্তিগত ভুল বিশ্লেষণ (ব্যাকরণ) — confirm teaching language and approve vo677rNEJdc
+- M12: স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল বিশ্লেষণ ও ক্যাপস্টোন / Class 86: উচ্চারণ ও স্বরসঙ্গতির পরিমার্জন — review teaching language, topic coverage and playlist quality.
+- M12: স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল বিশ্লেষণ ও ক্যাপস্টোন / Class 86: উচ্চারণ ও স্বরসঙ্গতির পরিমার্জন — confirm teaching language and approve VgSTR0PCs9I
+- M12: স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল বিশ্লেষণ ও ক্যাপস্টোন / Class 86: উচ্চারণ ও স্বরসঙ্গতির পরিমার্জন — confirm teaching language and approve 3FBsWz8UkSE
+- M12: স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল বিশ্লেষণ ও ক্যাপস্টোন / Class 86: উচ্চারণ ও স্বরসঙ্গতির পরিমার্জন — confirm teaching language and approve 06z6AA0NKbo
+- M12: স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল বিশ্লেষণ ও ক্যাপস্টোন / Class 86: উচ্চারণ ও স্বরসঙ্গতির পরিমার্জন — confirm teaching language and approve dNCNf6Zy5DE
+- M12: স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল বিশ্লেষণ ও ক্যাপস্টোন / Class 86: উচ্চারণ ও স্বরসঙ্গতির পরিমার্জন — confirm teaching language and approve lZM624XtI6w
+- M12: স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল বিশ্লেষণ ও ক্যাপস্টোন / Class 86: উচ্চারণ ও স্বরসঙ্গতির পরিমার্জন — confirm teaching language and approve Zc3HXNmORSk
+- M12: স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল বিশ্লেষণ ও ক্যাপস্টোন / Class 87: ক্যাপস্টোনের গঠন ও বিষয় নির্বাচন — review teaching language, topic coverage and playlist quality.
+- M12: স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল বিশ্লেষণ ও ক্যাপস্টোন / Class 87: ক্যাপস্টোনের গঠন ও বিষয় নির্বাচন — confirm teaching language and approve uvW1mz9ZIxY
+- M12: স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল বিশ্লেষণ ও ক্যাপস্টোন / Class 87: ক্যাপস্টোনের গঠন ও বিষয় নির্বাচন — confirm teaching language and approve 6lFaPTe0HMk
+- M12: স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল বিশ্লেষণ ও ক্যাপস্টোন / Class 87: ক্যাপস্টোনের গঠন ও বিষয় নির্বাচন — confirm teaching language and approve WFTzqS5MYgg
+- M12: স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল বিশ্লেষণ ও ক্যাপস্টোন / Class 87: ক্যাপস্টোনের গঠন ও বিষয় নির্বাচন — confirm teaching language and approve MvDlpe7voek
+- M12: স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল বিশ্লেষণ ও ক্যাপস্টোন / Class 87: ক্যাপস্টোনের গঠন ও বিষয় নির্বাচন — confirm teaching language and approve 8THR_vQHfZo
+- M12: স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল বিশ্লেষণ ও ক্যাপস্টোন / Class 87: ক্যাপস্টোনের গঠন ও বিষয় নির্বাচন — confirm teaching language and approve WsrgaZ6EbyI
+- M12: স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল বিশ্লেষণ ও ক্যাপস্টোন / Class 88: ফিডব্যাকসহ ক্যাপস্টোন মহড়া — review teaching language, topic coverage and playlist quality.
+- M12: স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল বিশ্লেষণ ও ক্যাপস্টোন / Class 88: ফিডব্যাকসহ ক্যাপস্টোন মহড়া — confirm teaching language and approve 4Z7Yw_8ToJQ
+- M12: স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল বিশ্লেষণ ও ক্যাপস্টোন / Class 88: ফিডব্যাকসহ ক্যাপস্টোন মহড়া — confirm teaching language and approve iYP6gQtihvI
+- M12: স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল বিশ্লেষণ ও ক্যাপস্টোন / Class 88: ফিডব্যাকসহ ক্যাপস্টোন মহড়া — confirm teaching language and approve _36hkqvfNMY
+- M12: স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল বিশ্লেষণ ও ক্যাপস্টোন / Class 88: ফিডব্যাকসহ ক্যাপস্টোন মহড়া — confirm teaching language and approve 4tE-dVXRdT0
+- M12: স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল বিশ্লেষণ ও ক্যাপস্টোন / Class 88: ফিডব্যাকসহ ক্যাপস্টোন মহড়া — confirm teaching language and approve 3VW0U_lUpyY
+- M12: স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল বিশ্লেষণ ও ক্যাপস্টোন / Class 88: ফিডব্যাকসহ ক্যাপস্টোন মহড়া — confirm teaching language and approve _9bOgcBNaeU
+- M12: স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল বিশ্লেষণ ও ক্যাপস্টোন / Class 89: মক কথোপকথনের স্পিড রাউন্ড — review teaching language, topic coverage and playlist quality.
+- M12: স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল বিশ্লেষণ ও ক্যাপস্টোন / Class 89: মক কথোপকথনের স্পিড রাউন্ড — confirm teaching language and approve nLKPUpK3vI0
+- M12: স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল বিশ্লেষণ ও ক্যাপস্টোন / Class 89: মক কথোপকথনের স্পিড রাউন্ড — confirm teaching language and approve rFFkkShiAa0
+- M12: স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল বিশ্লেষণ ও ক্যাপস্টোন / Class 89: মক কথোপকথনের স্পিড রাউন্ড — confirm teaching language and approve zyUpwXC_y4k
+- M12: স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল বিশ্লেষণ ও ক্যাপস্টোন / Class 89: মক কথোপকথনের স্পিড রাউন্ড — confirm teaching language and approve kSe5rOKBMlU
+- M12: স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল বিশ্লেষণ ও ক্যাপস্টোন / Class 90: Graduation: স্বতঃস্ফূর্ত তুর্কি আলাপ — review teaching language, topic coverage and playlist quality.
+- M12: স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল বিশ্লেষণ ও ক্যাপস্টোন / Class 90: Graduation: স্বতঃস্ফূর্ত তুর্কি আলাপ — confirm teaching language and approve k7wc0wqkkbE
+- M12: স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল বিশ্লেষণ ও ক্যাপস্টোন / Class 90: Graduation: স্বতঃস্ফূর্ত তুর্কি আলাপ — confirm teaching language and approve 5Ai0KXQT9JE
+- M12: স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল বিশ্লেষণ ও ক্যাপস্টোন / Class 90: Graduation: স্বতঃস্ফূর্ত তুর্কি আলাপ — confirm teaching language and approve rTe-r5BAg0E
+- M12: স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল বিশ্লেষণ ও ক্যাপস্টোন / Class 90: Graduation: স্বতঃস্ফূর্ত তুর্কি আলাপ — confirm teaching language and approve G0I2axX4xKA
+- M12: স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল বিশ্লেষণ ও ক্যাপস্টোন / Quiz 12: স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল বিশ্লেষণ ও ক্যাপস্টোন (৯০% গেট) — review the draft questions and confirm their educational accuracy.

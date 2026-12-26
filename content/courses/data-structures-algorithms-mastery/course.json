@@ -30,7 +30,7 @@
       "isBonusReward": false
     },
     {
-      "title": "Mission 03: Dynamic Programming & Interview Week",
+      "title": "Mission 03: Dynamic Programming & Interview Prep",
       "trackKey": "shared",
       "isBonusReward": false
     }
@@ -61,12 +61,12 @@
             "In-place transformations"
           ],
           "learningInsights": {
-            "whyLearn": "Class 01: Arrays, Two Pointers & Sliding Windows establishes why Complexity analysis and Two pointers matter in real professional work.",
+            "whyLearn": "Checking every pair in a list of 100,000 numbers means about five billion checks. Two indexes that only move forward, or towards each other, often answer the same question in one walk through the list.",
             "practicalConnection": "Most interview array problems reduce to a pointer invariant or a window boundary.",
             "applications": [
-              "Complexity analysis in production or applied projects",
-              "Two pointers in production or applied projects",
-              "Variable sliding window in production or applied projects"
+              "Find the busiest thirty minutes in a list of website visits",
+              "Find two prices in a sorted list that add up to a gift card",
+              "Remove duplicates from a sorted file without a second copy in memory"
             ],
             "outcome": "Solve array problems in linear time with two pointers, sliding windows and prefix sums."
           },
@@ -75,8 +75,41 @@
           "assignment": null
         },
         {
-          "key": "m01-i02-conceptual-deep-dive-visualizing-complexity-trade-offs",
+          "key": "m01-i01-practice-replace-a-double-loop-with-one-walk",
           "orderIndex": 2,
+          "itemType": "assignment",
+          "title": "Practice 01: Replace a double loop with one walk",
+          "targetDurationMinutes": 60,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Two indexes that move with a rule often answer in one pass what a double loop answers slowly. You practise the two shapes on small inputs you can check by hand.\n1. Take the array [2, 7, 11, 15] and a target 9. With two pointers on the sorted array, find the pair that sums to the target, and say why moving a pointer never skips the answer.\n2. On [100, 4, 200, 1, 3, 2], find the length of the longest run of consecutive numbers (they may stand anywhere in the list, here 1, 2, 3, 4), and give its big-O cost.\n3. On a list of 12 visit times, find the busiest window of 30 minutes with a sliding window.\n4. Remove duplicates from a sorted array in place and return the new length, without a second array.\n5. For each solution write the invariant: what is always true about the window or the two pointers.\nHand in: your code, the outputs for the given inputs, and the four invariants.\nGo further: find the longest stretch of a string with no repeated character and state its window invariant.",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "Two indexes that move with a rule often answer in one pass what a double loop answers slowly. You practise the two shapes on small inputs you can check by hand.\n1. Take the array [2, 7, 11, 15] and a target 9. With two pointers on the sorted array, find the pair that sums to the target, and say why moving a pointer never skips the answer.\n2. On [100, 4, 200, 1, 3, 2], find the length of the longest run of consecutive numbers (they may stand anywhere in the list, here 1, 2, 3, 4), and give its big-O cost.\n3. On a list of 12 visit times, find the busiest window of 30 minutes with a sliding window.\n4. Remove duplicates from a sorted array in place and return the new length, without a second array.\n5. For each solution write the invariant: what is always true about the window or the two pointers.\nHand in: your code, the outputs for the given inputs, and the four invariants.\nGo further: find the longest stretch of a string with no repeated character and state its window invariant.",
+            "rubric": [
+              {
+                "criterion": "The pair-sum and consecutive-run answers are correct with reasons",
+                "points": 25
+              },
+              {
+                "criterion": "The 30-minute window and the in-place dedup are correct",
+                "points": 25
+              },
+              {
+                "criterion": "Each solution states a true invariant",
+                "points": 25
+              },
+              {
+                "criterion": "Each solution has a correct big-O cost",
+                "points": 25
+              }
+            ]
+          }
+        },
+        {
+          "key": "m01-i02-conceptual-deep-dive-visualizing-complexity-trade-offs",
+          "orderIndex": 3,
           "itemType": "conceptual_session",
           "title": "Conceptual Deep Dive: Visualizing Complexity Trade-offs",
           "targetDurationMinutes": 60,
@@ -88,12 +121,12 @@
             "Pattern recognition"
           ],
           "learningInsights": {
-            "whyLearn": "Conceptual Deep Dive: Visualizing Complexity Trade-offs establishes why Amortized analysis and Space-time trade-offs matter in real professional work.",
+            "whyLearn": "A single innocent line, such as a search inside a loop, can turn a fast program into one that takes hours on real data. Practise seeing the cost on paper, because small test cases will not show it.",
             "practicalConnection": "Visualizing state transitions makes off-by-one bugs and hidden quadratic loops obvious.",
             "applications": [
-              "Amortized analysis in production or applied projects",
-              "Space-time trade-offs in production or applied projects",
-              "Hash map invariants in production or applied projects"
+              "Explain why appending to a Python list is cheap on average although it sometimes copies everything",
+              "Spend some memory on a dictionary to save a second loop",
+              "Time a function with 1,000 and 10,000 items and read its growth from the ratio"
             ],
             "outcome": "Compare the time and space cost of two solutions and spot hidden quadratic loops."
           },
@@ -103,17 +136,17 @@
         },
         {
           "key": "m01-i03-leetcode-array-patterns-pack",
-          "orderIndex": 3,
+          "orderIndex": 4,
           "itemType": "assignment",
           "title": "LeetCode Array Patterns Pack",
-          "targetDurationMinutes": 30,
+          "targetDurationMinutes": 90,
           "topicBullets": [],
           "learningInsights": null,
-          "instructionMarkdown": "Solve eight LeetCode array and sliding-window problems using the DSA Visualizer to trace invariants. Submit solution links and complexity notes.",
+          "instructionMarkdown": "Solve a set of array and sliding-window problems and prove you know why each works, not only that it passes. Use the DSA visualizer to trace one of them.\n1. Solve eight problems of these kinds: a pair that sums to a target, contains-duplicate, best day to buy and sell once, longest substring without a repeat, the largest average of a fixed-size window, group items by a key, and two more of the same families.\n2. For each, write the pattern used (two pointers, sliding window, hash map) in one line.\n3. For each, write the time and space cost and one sentence why.\n4. Pick one window problem and trace its window on paper or in the visualizer for a small input, step by step.\n5. List the edge cases you tested: empty input, one element, all equal, no answer.\nHand in: your solution links or files, the pattern and complexity notes, and the one traced example.\nGo further: take one problem you solved with extra memory and write a version that uses less, explaining the trade.",
           "pluginData": null,
           "assignment": {
             "type": "optional_assignment",
-            "prompt": "Solve eight LeetCode array and sliding-window problems using the DSA Visualizer to trace invariants. Submit solution links and complexity notes.",
+            "prompt": "Solve a set of array and sliding-window problems and prove you know why each works, not only that it passes. Use the DSA visualizer to trace one of them.\n1. Solve eight problems of these kinds: a pair that sums to a target, contains-duplicate, best day to buy and sell once, longest substring without a repeat, the largest average of a fixed-size window, group items by a key, and two more of the same families.\n2. For each, write the pattern used (two pointers, sliding window, hash map) in one line.\n3. For each, write the time and space cost and one sentence why.\n4. Pick one window problem and trace its window on paper or in the visualizer for a small input, step by step.\n5. List the edge cases you tested: empty input, one element, all equal, no answer.\nHand in: your solution links or files, the pattern and complexity notes, and the one traced example.\nGo further: take one problem you solved with extra memory and write a version that uses less, explaining the trade.",
             "rubric": [
               {
                 "criterion": "Pattern selection",
@@ -132,7 +165,7 @@
         },
         {
           "key": "m01-i04-arrays-windows-checkpoint",
-          "orderIndex": 4,
+          "orderIndex": 5,
           "itemType": "quiz",
           "title": "Arrays & Windows Checkpoint",
           "targetDurationMinutes": 20,
@@ -169,12 +202,12 @@
             "Sliding-window maximum"
           ],
           "learningInsights": {
-            "whyLearn": "Class 02: Stacks, Queues & Monotonic Patterns establishes why Stack invariants and Queue and deque matter in real professional work.",
+            "whyLearn": "Questions with \"next larger\", \"previous smaller\" or \"maximum in every window\" sound different and share one trick. You keep only the candidates that can still win and throw the others away for good.",
             "practicalConnection": "Monotonic stacks replace nested scans with a single linear pass.",
             "applications": [
-              "Stack invariants in production or applied projects",
-              "Queue and deque in production or applied projects",
-              "Monotonic stack in production or applied projects"
+              "Tell for each day how long you wait until a warmer one",
+              "Show the highest price of the last seven days on a live chart",
+              "Validate nested tags or brackets in a text file"
             ],
             "outcome": "Use stacks, queues and a monotonic stack for bracket matching and next-greater-element problems."
           },
@@ -183,8 +216,41 @@
           "assignment": null
         },
         {
-          "key": "m02-i02-class-03-linked-lists-in-place-reversal",
+          "key": "m02-i01-practice-keep-only-the-candidates-that-can-still-win",
           "orderIndex": 2,
+          "itemType": "assignment",
+          "title": "Practice 02: Keep only the candidates that can still win",
+          "targetDurationMinutes": 60,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Problems about \"next larger\", \"previous smaller\" or a window maximum share one trick: throw away candidates that can never win again. You build the monotonic shape on small inputs.\n1. For [73, 74, 75, 71, 69, 72, 76, 73], print for each day how many days until a warmer one (0 if none comes), using a stack.\n2. Explain why each index is pushed once and popped at most once, so the whole pass is linear.\n3. Keep the maximum of every window of size 3 over [1, 3, -1, -3, 5, 3, 6, 7] with a double-ended queue.\n4. Check with a stack whether the brackets in a short string are balanced. Test a good string and a broken one such as ([)].\n5. For the warmer-day task, write the stack's invariant in one sentence.\nHand in: your code, the outputs for the given inputs, and the linear-time argument.\nGo further: build a min-stack that returns its smallest element at any time in constant time, and explain how.",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "Problems about \"next larger\", \"previous smaller\" or a window maximum share one trick: throw away candidates that can never win again. You build the monotonic shape on small inputs.\n1. For [73, 74, 75, 71, 69, 72, 76, 73], print for each day how many days until a warmer one (0 if none comes), using a stack.\n2. Explain why each index is pushed once and popped at most once, so the whole pass is linear.\n3. Keep the maximum of every window of size 3 over [1, 3, -1, -3, 5, 3, 6, 7] with a double-ended queue.\n4. Check with a stack whether the brackets in a short string are balanced. Test a good string and a broken one such as ([)].\n5. For the warmer-day task, write the stack's invariant in one sentence.\nHand in: your code, the outputs for the given inputs, and the linear-time argument.\nGo further: build a min-stack that returns its smallest element at any time in constant time, and explain how.",
+            "rubric": [
+              {
+                "criterion": "The warmer-day output is correct for the given input",
+                "points": 25
+              },
+              {
+                "criterion": "The window-maximum output is correct with the deque",
+                "points": 25
+              },
+              {
+                "criterion": "The bracket check is correct, including a malformed case",
+                "points": 25
+              },
+              {
+                "criterion": "The linear-time argument and the stack invariant are sound",
+                "points": 25
+              }
+            ]
+          }
+        },
+        {
+          "key": "m02-i02-class-03-linked-lists-in-place-reversal",
+          "orderIndex": 3,
           "itemType": "class",
           "title": "Class 03: Linked Lists & In-Place Reversal",
           "targetDurationMinutes": 120,
@@ -197,12 +263,12 @@
             "Merge patterns"
           ],
           "learningInsights": {
-            "whyLearn": "Class 03: Linked Lists & In-Place Reversal establishes why Singly and doubly linked lists and Dummy heads matter in real professional work.",
+            "whyLearn": "Reversing a list takes about five lines, and many people still lose half of it on the first try. A dummy head and one saved pointer remove most special cases, so your code gets shorter and safer.",
             "practicalConnection": "Pointer manipulation discipline prevents lost nodes and subtle cycles.",
             "applications": [
-              "Singly and doubly linked lists in production or applied projects",
-              "Dummy heads in production or applied projects",
-              "Fast and slow pointers in production or applied projects"
+              "Reverse a chain of edits to replay them from the oldest to the newest",
+              "Delete the third item from the end in a single pass",
+              "Prove that a corrupted list runs in a loop with a slow and a fast pointer"
             ],
             "outcome": "Reverse a linked list in place and detect a cycle without losing a node."
           },
@@ -212,17 +278,17 @@
         },
         {
           "key": "m02-i03-stacks-linked-lists-practice-set",
-          "orderIndex": 3,
+          "orderIndex": 4,
           "itemType": "assignment",
           "title": "Stacks & Linked Lists Practice Set",
-          "targetDurationMinutes": 30,
+          "targetDurationMinutes": 75,
           "topicBullets": [],
           "learningInsights": null,
-          "instructionMarkdown": "Complete six stack, queue, and linked-list problems and write a short invariant explanation for each.",
+          "instructionMarkdown": "Solve a set of stack, queue and linked-list problems and explain the invariant that keeps each one correct.\n1. Solve six problems across these kinds: valid parentheses, a min-stack, daily temperatures, reverse a linked list, detect a cycle in a linked list, and remove the nth node from the end.\n2. For each, write the invariant: what stays true after every step (for example, the stack holds only unmatched openers).\n3. For the pointer problems, draw the pointers before and after one key step.\n4. Give the time and space cost of each solution.\n5. Test the awkward cases: an empty list, a single node, and brackets that never close.\nHand in: your solution links or files, the six invariants, the pointer drawings, and the complexity notes.\nGo further: reverse a linked list in groups of k and state how the invariant changes.",
           "pluginData": null,
           "assignment": {
             "type": "optional_assignment",
-            "prompt": "Complete six stack, queue, and linked-list problems and write a short invariant explanation for each.",
+            "prompt": "Solve a set of stack, queue and linked-list problems and explain the invariant that keeps each one correct.\n1. Solve six problems across these kinds: valid parentheses, a min-stack, daily temperatures, reverse a linked list, detect a cycle in a linked list, and remove the nth node from the end.\n2. For each, write the invariant: what stays true after every step (for example, the stack holds only unmatched openers).\n3. For the pointer problems, draw the pointers before and after one key step.\n4. Give the time and space cost of each solution.\n5. Test the awkward cases: an empty list, a single node, and brackets that never close.\nHand in: your solution links or files, the six invariants, the pointer drawings, and the complexity notes.\nGo further: reverse a linked list in groups of k and state how the invariant changes.",
             "rubric": [
               {
                 "criterion": "Correct pointer updates",
@@ -241,7 +307,7 @@
         },
         {
           "key": "m02-i04-linear-structures-checkpoint",
-          "orderIndex": 4,
+          "orderIndex": 5,
           "itemType": "quiz",
           "title": "Linear Structures Checkpoint",
           "targetDurationMinutes": 20,
@@ -278,12 +344,12 @@
             "Serialization"
           ],
           "learningInsights": {
-            "whyLearn": "Class 04: Binary Trees, BSTs & Traversals establishes why Preorder, inorder, postorder and Level order BFS matter in real professional work.",
+            "whyLearn": "Most mistakes here come from asking the wrong question at each node: what do I need from below, and what do I pass down. Answer those two first and the code for height, balance or a common ancestor is short.",
             "practicalConnection": "Tree problems become simple once you choose the right traversal and return value.",
             "applications": [
-              "Preorder, inorder, postorder in production or applied projects",
-              "Level order BFS in production or applied projects",
-              "BST invariants in production or applied projects"
+              "Find the closest manager that two employees share in a company tree",
+              "Save a tree to a file and rebuild exactly the same tree later",
+              "List all prices between two limits from a search tree in sorted order"
             ],
             "outcome": "Choose the right tree traversal and return value for BST, diameter and common-ancestor problems."
           },
@@ -292,8 +358,41 @@
           "assignment": null
         },
         {
-          "key": "m03-i02-class-05-graph-bfs-dfs-topological-sort",
+          "key": "m03-i01-practice-ask-each-node-what-it-needs-from-below",
           "orderIndex": 2,
+          "itemType": "assignment",
+          "title": "Practice 04: Ask each node what it needs from below",
+          "targetDurationMinutes": 60,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Most tree bugs come from asking the wrong question at a node. You fix two questions first, then the code for many tasks is short.\n1. Build a small binary tree and print it in inorder and level by level.\n2. Compute its height and check whether it is a valid binary search tree by passing limits down from the top.\n3. Find the lowest common ancestor of two nodes in a binary search tree.\n4. For one function, write the two questions: what do I need from my children, and what do I return to my parent.\n5. Give the big-O cost of each function.\nHand in: your code, the traversals, the height and validity results, the ancestor result, and the two questions.\nGo further: replace the recursion in the inorder traversal with your own stack and explain when that helps.",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "Most tree bugs come from asking the wrong question at a node. You fix two questions first, then the code for many tasks is short.\n1. Build a small binary tree and print it in inorder and level by level.\n2. Compute its height and check whether it is a valid binary search tree by passing limits down from the top.\n3. Find the lowest common ancestor of two nodes in a binary search tree.\n4. For one function, write the two questions: what do I need from my children, and what do I return to my parent.\n5. Give the big-O cost of each function.\nHand in: your code, the traversals, the height and validity results, the ancestor result, and the two questions.\nGo further: replace the recursion in the inorder traversal with your own stack and explain when that helps.",
+            "rubric": [
+              {
+                "criterion": "The traversals are correct for the built tree",
+                "points": 25
+              },
+              {
+                "criterion": "The validity check uses limits from above, not only the two children",
+                "points": 25
+              },
+              {
+                "criterion": "The lowest common ancestor is correct in the search tree",
+                "points": 25
+              },
+              {
+                "criterion": "The two questions and the complexities are correct",
+                "points": 25
+              }
+            ]
+          }
+        },
+        {
+          "key": "m03-i02-class-05-graph-bfs-dfs-topological-sort",
+          "orderIndex": 3,
           "itemType": "class",
           "title": "Class 05: Graph BFS, DFS & Topological Sort",
           "targetDurationMinutes": 120,
@@ -306,12 +405,12 @@
             "Union-find basics"
           ],
           "learningInsights": {
-            "whyLearn": "Class 05: Graph BFS, DFS & Topological Sort establishes why Adjacency lists and Connected components matter in real professional work.",
+            "whyLearn": "A build tool, a course plan and a spreadsheet all ask what must come first, and a circle in the answer means that it cannot be done. Two short traversals cover that and much more.",
             "practicalConnection": "Graph modeling turns scheduling, dependency, and grid problems into standard traversals.",
             "applications": [
-              "Adjacency lists in production or applied projects",
-              "Connected components in production or applied projects",
-              "Cycle detection in production or applied projects"
+              "Work out in which order packages must be installed",
+              "Find the shortest way out of a maze drawn as a grid",
+              "Group accounts that are linked by the same phone number"
             ],
             "outcome": "Model a problem as a graph and solve it with BFS, DFS or a topological sort."
           },
@@ -320,18 +419,51 @@
           "assignment": null
         },
         {
-          "key": "m03-i03-graph-pathfinding-toolkit",
-          "orderIndex": 3,
-          "itemType": "project",
-          "title": "Graph Pathfinding Toolkit",
-          "targetDurationMinutes": 90,
+          "key": "m03-i02-practice-name-the-nodes-and-edges-before-choosing-a-tool",
+          "orderIndex": 4,
+          "itemType": "assignment",
+          "title": "Practice 05: Name the nodes and edges before choosing a tool",
+          "targetDurationMinutes": 75,
           "topicBullets": [],
           "learningInsights": null,
-          "instructionMarkdown": "Implement BFS, DFS, and topological sort with tests, then visualize one pathfinding case with the DSA Visualizer.",
+          "instructionMarkdown": "The word graph rarely appears in the task; you read about courses or a grid. Your first minute goes into naming the nodes and the edges. You practise that on three stories.\n1. Take eight invented people and who knows whom. Store them as an adjacency list and print a breadth-first and a depth-first order.\n2. Decide whether a set of course requirements can be finished at all, by finding a topological order or reporting a cycle.\n3. On a grid with blocked cells, count the separate open regions.\n4. For each of the three stories, write the one or two sentences that say what a node is and what an edge is.\n5. Give the big-O cost of each solution.\nHand in: your code, the outputs of all three tasks, and the three node-and-edge descriptions.\nGo further: on the grid, find the fewest steps between two open cells and print the path.",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "The word graph rarely appears in the task; you read about courses or a grid. Your first minute goes into naming the nodes and the edges. You practise that on three stories.\n1. Take eight invented people and who knows whom. Store them as an adjacency list and print a breadth-first and a depth-first order.\n2. Decide whether a set of course requirements can be finished at all, by finding a topological order or reporting a cycle.\n3. On a grid with blocked cells, count the separate open regions.\n4. For each of the three stories, write the one or two sentences that say what a node is and what an edge is.\n5. Give the big-O cost of each solution.\nHand in: your code, the outputs of all three tasks, and the three node-and-edge descriptions.\nGo further: on the grid, find the fewest steps between two open cells and print the path.",
+            "rubric": [
+              {
+                "criterion": "Both traversal orders are correct from the chosen start",
+                "points": 25
+              },
+              {
+                "criterion": "The course-order task finds an order or reports a cycle correctly",
+                "points": 25
+              },
+              {
+                "criterion": "The region count on the grid is correct",
+                "points": 25
+              },
+              {
+                "criterion": "Each story has a correct node-and-edge description with a cost",
+                "points": 25
+              }
+            ]
+          }
+        },
+        {
+          "key": "m03-i03-graph-pathfinding-toolkit",
+          "orderIndex": 5,
+          "itemType": "project",
+          "title": "Graph Pathfinding Toolkit",
+          "targetDurationMinutes": 240,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Build a small graph toolkit that others could reuse, with tests and one visual trace. Choose C++ or Python.\n1. Represent a graph from an edge list, with a flag for directed or undirected, and print the adjacency list.\n2. Implement breadth-first search (with shortest path and its length for unweighted graphs), depth-first search, and topological sort that reports a cycle when ordering is impossible.\n3. Write tests for each: a normal graph, a disconnected graph, and a graph with a cycle.\n4. Apply the toolkit to one real-looking case, for example the fewest connections between two people, and print the path.\n5. Trace that one case step by step with the DSA visualizer or on paper.\n6. Write the big-O cost of each function and a short README with how to run the tests.\nHand in: the source, the test suite, the traced case, the complexity notes and the README.\nGo further: add a check that two nodes are connected using a disjoint-set structure and compare it with the breadth-first approach.",
           "pluginData": null,
           "assignment": {
             "type": "module_project",
-            "prompt": "Implement BFS, DFS, and topological sort with tests, then visualize one pathfinding case with the DSA Visualizer.",
+            "prompt": "Build a small graph toolkit that others could reuse, with tests and one visual trace. Choose C++ or Python.\n1. Represent a graph from an edge list, with a flag for directed or undirected, and print the adjacency list.\n2. Implement breadth-first search (with shortest path and its length for unweighted graphs), depth-first search, and topological sort that reports a cycle when ordering is impossible.\n3. Write tests for each: a normal graph, a disconnected graph, and a graph with a cycle.\n4. Apply the toolkit to one real-looking case, for example the fewest connections between two people, and print the path.\n5. Trace that one case step by step with the DSA visualizer or on paper.\n6. Write the big-O cost of each function and a short README with how to run the tests.\nHand in: the source, the test suite, the traced case, the complexity notes and the README.\nGo further: add a check that two nodes are connected using a disjoint-set structure and compare it with the breadth-first approach.",
             "rubric": [
               {
                 "criterion": "Graph representation",
@@ -350,17 +482,17 @@
         },
         {
           "key": "m03-i04-trees-graphs-practice-set",
-          "orderIndex": 4,
+          "orderIndex": 6,
           "itemType": "assignment",
           "title": "Trees & Graphs Practice Set",
-          "targetDurationMinutes": 30,
+          "targetDurationMinutes": 90,
           "topicBullets": [],
           "learningInsights": null,
-          "instructionMarkdown": "Solve eight tree and graph problems and document the traversal or state invariant used.",
+          "instructionMarkdown": "Solve a set of tree and graph problems and name the traversal or state that keeps each one correct.\n1. Solve eight problems across these kinds: invert a binary tree, maximum depth, level-order traversal, validate a binary search tree, number of islands, clone a graph, course schedule, and rotting oranges.\n2. For each, write which traversal you used (inorder, preorder, breadth-first, depth-first) and why it fits.\n3. For the search-tree and ordering problems, write the invariant: for a search tree, the limits that must hold at each node; for course schedule, why a cycle blocks an order.\n4. Give the time and space cost of each.\n5. Test the edge cases: an empty tree, a single node, a disconnected graph, and a graph with a cycle.\nHand in: your solution links or files, the traversal choices, the invariants, and the complexity notes.\nGo further: solve rotting oranges as a multi-source breadth-first search and explain why several starts are needed.",
           "pluginData": null,
           "assignment": {
             "type": "optional_assignment",
-            "prompt": "Solve eight tree and graph problems and document the traversal or state invariant used.",
+            "prompt": "Solve a set of tree and graph problems and name the traversal or state that keeps each one correct.\n1. Solve eight problems across these kinds: invert a binary tree, maximum depth, level-order traversal, validate a binary search tree, number of islands, clone a graph, course schedule, and rotting oranges.\n2. For each, write which traversal you used (inorder, preorder, breadth-first, depth-first) and why it fits.\n3. For the search-tree and ordering problems, write the invariant: for a search tree, the limits that must hold at each node; for course schedule, why a cycle blocks an order.\n4. Give the time and space cost of each.\n5. Test the edge cases: an empty tree, a single node, a disconnected graph, and a graph with a cycle.\nHand in: your solution links or files, the traversal choices, the invariants, and the complexity notes.\nGo further: solve rotting oranges as a multi-source breadth-first search and explain why several starts are needed.",
             "rubric": [
               {
                 "criterion": "Traversal choice",
@@ -379,7 +511,7 @@
         },
         {
           "key": "m03-i05-trees-graphs-checkpoint",
-          "orderIndex": 5,
+          "orderIndex": 7,
           "itemType": "quiz",
           "title": "Trees & Graphs Checkpoint",
           "targetDurationMinutes": 20,
@@ -393,8 +525,8 @@
     },
     {
       "orderIndex": 4,
-      "title": "Dynamic Programming & Interview Week",
-      "mission": "Mission 03: Dynamic Programming & Interview Week",
+      "title": "Dynamic Programming & Interview Prep",
+      "mission": "Mission 03: Dynamic Programming & Interview Prep",
       "isCareerPrep": true,
       "learningObjectives": [
         "Formulate DP states and transitions",
@@ -416,12 +548,12 @@
             "State design"
           ],
           "learningInsights": {
-            "whyLearn": "Class 06: Dynamic Programming Patterns establishes why Memoization vs tabulation and 1D DP matter in real professional work.",
+            "whyLearn": "A brute-force recursion that solves the same subproblem thousands of times is not wrong, only forgetful. Give it a memory, then turn it into a table, and you can see why the patterns here are variations of one idea.",
             "practicalConnection": "DP clarity comes from naming the state and transition before writing code.",
             "applications": [
-              "Memoization vs tabulation in production or applied projects",
-              "1D DP in production or applied projects",
-              "Grid DP in production or applied projects"
+              "Count the ways to walk through a grid with blocked squares",
+              "Suggest the closest word when a user makes a typing mistake",
+              "Split a list of expenses into two halves that are as equal as possible"
             ],
             "outcome": "Name the state and the transition of a DP problem and code it top-down or bottom-up."
           },
@@ -430,8 +562,41 @@
           "assignment": null
         },
         {
-          "key": "m04-i02-class-07-greedy-backtracking-interview-synthesis",
+          "key": "m04-i01-practice-turn-a-forgetful-recursion-into-a-table",
           "orderIndex": 2,
+          "itemType": "assignment",
+          "title": "Practice 06: Turn a forgetful recursion into a table",
+          "targetDurationMinutes": 75,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "A brute-force recursion that re-solves the same subproblem is not wrong, only forgetful. You give it a memory, then a table, on small inputs. Choose C++ or Python.\n1. Count the ways to climb n stairs taking one or two steps, first with plain recursion, then with memory.\n2. Write the meaning of the state in one sentence for the stair problem.\n3. Solve coin change (fewest coins for an amount) with coin values where greedy fails (1, 3, 4 and amount 6), as a table.\n4. Find the most money you can take from houses in a row without taking two in a row.\n5. For each, give the time and space cost.\nHand in: your code for all three, the state sentence, and the outputs and complexities.\nGo further: reduce the stair or house solution to a few variables instead of a full table and explain why it still works.",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "A brute-force recursion that re-solves the same subproblem is not wrong, only forgetful. You give it a memory, then a table, on small inputs. Choose C++ or Python.\n1. Count the ways to climb n stairs taking one or two steps, first with plain recursion, then with memory.\n2. Write the meaning of the state in one sentence for the stair problem.\n3. Solve coin change (fewest coins for an amount) with coin values where greedy fails (1, 3, 4 and amount 6), as a table.\n4. Find the most money you can take from houses in a row without taking two in a row.\n5. For each, give the time and space cost.\nHand in: your code for all three, the state sentence, and the outputs and complexities.\nGo further: reduce the stair or house solution to a few variables instead of a full table and explain why it still works.",
+            "rubric": [
+              {
+                "criterion": "The stair count is correct with recursion and with memory",
+                "points": 25
+              },
+              {
+                "criterion": "The state meaning is stated clearly in one sentence",
+                "points": 25
+              },
+              {
+                "criterion": "Coin change and the house problem give correct results",
+                "points": 25
+              },
+              {
+                "criterion": "The costs are correct for each solution",
+                "points": 25
+              }
+            ]
+          }
+        },
+        {
+          "key": "m04-i02-class-07-greedy-backtracking-interview-synthesis",
+          "orderIndex": 3,
           "itemType": "class",
           "title": "Class 07: Greedy, Backtracking & Interview Synthesis",
           "targetDurationMinutes": 120,
@@ -444,12 +609,12 @@
             "Interview debrief"
           ],
           "learningInsights": {
-            "whyLearn": "Class 07: Greedy, Backtracking & Interview Synthesis establishes why Greedy exchange arguments and Backtracking templates matter in real professional work.",
+            "whyLearn": "Taking the best-looking step each time is quick and sometimes wrong, while trying everything is right and sometimes far too slow. You learn to tell the two situations apart and to say why, which is what an interviewer wants to hear.",
             "practicalConnection": "Interviewers evaluate problem framing and communication as much as the final code.",
             "applications": [
-              "Greedy exchange arguments in production or applied projects",
-              "Backtracking templates in production or applied projects",
-              "Pruning in production or applied projects"
+              "Fit the most meetings into one room and argue why the rule works",
+              "Solve a Sudoku by trying, checking and stepping back",
+              "Practise explaining your plan aloud before you write the first line"
             ],
             "outcome": "Decide between greedy and backtracking, prune the search and explain your reasoning aloud."
           },
@@ -459,17 +624,17 @@
         },
         {
           "key": "m04-i03-dp-backtracking-practice-set",
-          "orderIndex": 3,
+          "orderIndex": 4,
           "itemType": "assignment",
           "title": "DP & Backtracking Practice Set",
-          "targetDurationMinutes": 30,
+          "targetDurationMinutes": 90,
           "topicBullets": [],
           "learningInsights": null,
-          "instructionMarkdown": "Complete six DP and backtracking problems with state recurrence notes and edge-case tests.",
+          "instructionMarkdown": "Solve a set of dynamic-programming and backtracking problems and show the state or the choose-explore-undo skeleton for each.\n1. Solve six problems across these kinds: climbing stairs, coin change, longest increasing subsequence, subsets, combination sum, and word break.\n2. For each DP problem, write the state meaning and the transition in one or two lines.\n3. For each backtracking problem, write the three steps you repeat: choose, explore, undo.\n4. Give the time and space cost of each, and for backtracking a rough count of branches.\n5. Test the edge cases: an amount of zero, an empty set, and an input with no valid answer.\nHand in: your solution links or files, the state and skeleton notes, and the complexity notes.\nGo further: take one DP solution and recover the actual chosen items, not only the best value.",
           "pluginData": null,
           "assignment": {
             "type": "optional_assignment",
-            "prompt": "Complete six DP and backtracking problems with state recurrence notes and edge-case tests.",
+            "prompt": "Solve a set of dynamic-programming and backtracking problems and show the state or the choose-explore-undo skeleton for each.\n1. Solve six problems across these kinds: climbing stairs, coin change, longest increasing subsequence, subsets, combination sum, and word break.\n2. For each DP problem, write the state meaning and the transition in one or two lines.\n3. For each backtracking problem, write the three steps you repeat: choose, explore, undo.\n4. Give the time and space cost of each, and for backtracking a rough count of branches.\n5. Test the edge cases: an amount of zero, an empty set, and an input with no valid answer.\nHand in: your solution links or files, the state and skeleton notes, and the complexity notes.\nGo further: take one DP solution and recover the actual chosen items, not only the best value.",
             "rubric": [
               {
                 "criterion": "State definition",
@@ -488,7 +653,7 @@
         },
         {
           "key": "m04-i04-dp-interview-checkpoint",
-          "orderIndex": 4,
+          "orderIndex": 5,
           "itemType": "quiz",
           "title": "DP & Interview Checkpoint",
           "targetDurationMinutes": 20,
@@ -500,17 +665,17 @@
         },
         {
           "key": "m04-i05-final-capstone-dsa-interview-portfolio",
-          "orderIndex": 5,
+          "orderIndex": 6,
           "itemType": "capstone",
           "title": "Final Capstone: DSA Interview Portfolio",
-          "targetDurationMinutes": 120,
+          "targetDurationMinutes": 600,
           "topicBullets": [],
           "learningInsights": null,
-          "instructionMarkdown": "Assemble a portfolio of 20 solved problems grouped by pattern, with complexity notes, visual traces, and a mock interview reflection.",
+          "instructionMarkdown": "Assemble a portfolio of twenty solved problems grouped by pattern, with clear write-ups, so you can walk an interviewer through your thinking. Choose C++ or Python.\n1. Solve twenty problems covering at least six patterns: two pointers or sliding window, stacks or monotonic stacks, linked lists, trees, graphs, and dynamic programming.\n2. Group them by pattern. For each group, write a short note on how you recognise the pattern from a problem statement.\n3. For every problem, write the chosen approach, the time and space cost, and the edge cases you tested.\n4. For four problems, add a step-by-step trace (on paper or with the DSA visualizer) of a small input.\n5. Pick two problems and write a two-minute spoken-style explanation, as you would in an interview, from the first idea to the tests.\n6. Write a short reflection: which patterns are still hard for you and your plan to practise them.\nHand in: a repository or document with the twenty solutions, the per-group notes, the four traces, the two explanations and the reflection.\nGo further: for one problem, give a slower and a faster solution and explain the exact change that improved the cost.",
           "pluginData": null,
           "assignment": {
             "type": "final_capstone",
-            "prompt": "Assemble a portfolio of 20 solved problems grouped by pattern, with complexity notes, visual traces, and a mock interview reflection.",
+            "prompt": "Assemble a portfolio of twenty solved problems grouped by pattern, with clear write-ups, so you can walk an interviewer through your thinking. Choose C++ or Python.\n1. Solve twenty problems covering at least six patterns: two pointers or sliding window, stacks or monotonic stacks, linked lists, trees, graphs, and dynamic programming.\n2. Group them by pattern. For each group, write a short note on how you recognise the pattern from a problem statement.\n3. For every problem, write the chosen approach, the time and space cost, and the edge cases you tested.\n4. For four problems, add a step-by-step trace (on paper or with the DSA visualizer) of a small input.\n5. Pick two problems and write a two-minute spoken-style explanation, as you would in an interview, from the first idea to the tests.\n6. Write a short reflection: which patterns are still hard for you and your plan to practise them.\nHand in: a repository or document with the twenty solutions, the per-group notes, the four traces, the two explanations and the reflection.\nGo further: for one problem, give a slower and a faster solution and explain the exact change that improved the cost.",
             "rubric": [
               {
                 "criterion": "Pattern coverage",
@@ -529,7 +694,7 @@
         },
         {
           "key": "m04-i06-mock-coding-interview-with-professor-tou",
-          "orderIndex": 6,
+          "orderIndex": 7,
           "itemType": "mock_interview",
           "title": "Mock Coding Interview with Professor Tou",
           "targetDurationMinutes": 30,

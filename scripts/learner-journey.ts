@@ -45,8 +45,9 @@ async function run() {
       from module_items i join modules m on m.id=i.module_id left join quizzes q on q.module_item_id=i.id
       left join assignments a on a.module_item_id=i.id left join class_videos v on v.module_item_id=i.id
       order by m.order_index,i.order_index`);
-    const [one,firstQuiz,two,homework,secondQuiz,project,capstone] = lessons;
-    assert.equal(capstone.item_type,"capstone");
+    const ofType = (type:string) => lessons.filter(row => row.item_type === type);
+    const [[one,two],[firstQuiz,secondQuiz],[project],[capstone],homework] = ["class","quiz","project","capstone","assignment"].map(ofType);
+    assert.ok(one && two && secondQuiz && project && capstone && homework.length);
     const initial = await call(slug+"/enroll","POST",{},201);
     assert.equal((await call(slug+"/enroll","POST",{})).enrollment_id,initial.enrollment_id);
     for (let i=1;i<=3;i++) {
@@ -110,20 +111,23 @@ async function run() {
     await sql("update enrollments set started_at=now()-interval '2 days' where id=$1",[current.enrollment_id]);
     await watch(two);
     await progress(two.id,{is_completed:true});
+    // Homework is optional: the quiz behind it opens without it.
+    await quiz(secondQuiz.quiz,20);
     const submit = (assignment:string, status=201) => call("/api/assignments/"+assignment+"/submit","POST",{
       submission_content:"Catalog reconciliation, evidence and test results.", submission_url:"https://example.invalid/work",
     },status);
     const review = (submission:string,revision=false) => call("/api/admin/submissions/"+submission+"/review","PATCH",{
       admin_status:revision?"revision_requested":"approved",score_out_of_100:revision?60:95,feedback:"Check edge cases and attach the output.",
     },200,admin);
-    const first = await submit(homework.assignment);
-    await submit(homework.assignment,409);
+    const first = await submit(homework[0].assignment);
+    await submit(homework[0].assignment,409);
     await review(first.submission_id,true);
-    await begin(secondQuiz.quiz,403);
-    await review((await submit(homework.assignment)).submission_id);
-    await quiz(secondQuiz.quiz,20);
-    await review((await submit(project.assignment)).submission_id);
+    for (const task of homework) await review((await submit(task.assignment)).submission_id);
+    // The project is required: the capstone opens when it is handed in, also before it is approved.
+    assert.equal((await submit(capstone.assignment,403)).error.code,"PROJECT_REQUIRED");
+    const handedIn = await submit(project.assignment);
     const final = await submit(capstone.assignment);
+    await review(handedIn.submission_id);
     assert.equal((await sql("select id from certificates where enrollment_id=$1",[current.enrollment_id])).length,0);
     await review(final.submission_id);
     const certificates = await sql("select tracking_number from certificates where enrollment_id=$1",[current.enrollment_id]);
@@ -140,7 +144,7 @@ async function run() {
     assert.ok((await call("/api/analytics/dashboard")).gems_balance >= 40);
     const [missing] = await sql("select slug from courses where slug like 'test-%' and id not in (select course_id from enrollments)");
     await call("/api/courses/"+missing.slug+"/enroll","POST",{},201);
-    console.log("PASS revision, resubmission, project and capstone approvals, badge, certificate, PDF, verification, analytics and slot release");
+    console.log("PASS optional homework, revision, resubmission, required project, capstone approval, badge, certificate, PDF, verification, analytics and slot release");
 
     const guest = await login("learner","guest");
     for (const id of ["test-4","test-5"]) {
@@ -149,9 +153,9 @@ async function run() {
     }
     const enroll = (course:string,cookie:string,status=201) => call("/api/courses/"+course+"/enroll","POST",{},status,cookie);
     const view = (cookie:string) => call(slug+"/workspace","GET",undefined,200,cookie);
-    type Step = {unlocked:boolean;lockReason:string|null;requiresSubmissionToAdvance:boolean};
+    type Step = {unlocked:boolean;lockReason:string|null};
     const allOpen = (workspace:{fullAccess:boolean;modules:{unlocked:boolean;items:Step[]}[]}) => workspace.fullAccess
-      && workspace.modules.every(unit => unit.unlocked && unit.items.every(item => item.unlocked && !item.lockReason && !item.requiresSubmissionToAdvance));
+      && workspace.modules.every(unit => unit.unlocked && unit.items.every(item => item.unlocked && !item.lockReason));
     for (const course of ["pl-demo-101","test-1","test-2","test-3","test-4"]) await enroll(course,admin);
     assert.ok(allOpen(await view(admin)));
 
@@ -175,7 +179,7 @@ async function run() {
     // Later lessons, homework and quizzes work before any earlier step is finished.
     await call("/api/items/"+two.id+"/progress","PATCH",{selected:true},204,guest);
     await call("/api/items/"+two.id+"/notes","POST",{content:"Open at once",video_timestamp:"00:01"},201,guest);
-    await call("/api/assignments/"+homework.assignment+"/submit","POST",{submission_content:"First attempt."},201,guest);
+    await call("/api/assignments/"+homework[0].assignment+"/submit","POST",{submission_content:"First attempt."},201,guest);
     const early = await call("/api/quizzes/"+secondQuiz.quiz+"/start","POST",{},200,guest);
     await call("/api/quizzes/attempts/"+early.attempt_id+"/terminate","POST",{},204,guest);
     // A grant also enrolls the person, and granted courses leave all three places free.

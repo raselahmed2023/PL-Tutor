@@ -102,7 +102,7 @@ export function buildWelcomeEmail(input: WelcomeEmailInput): WelcomeEmailContent
           <tr>
             <td class="px" style="${bodySectionStyle} padding-top:30px; padding-bottom:16px;">
               <p style="margin:0 0 14px; font-size:16px; line-height:1.65; color:#F4F4F5; font-weight:bold;">Hello ${name},</p>
-              <p style="margin:0 0 14px; font-size:15px; line-height:1.7; color:#D4D4D8;">Welcome to <strong style="color:#FAFAFA;">PL Academy</strong>! Your distraction-free evening classroom is ready — deep classes, calm nightly pacing, and verifiable mastery in Science, Business, and Art.</p>
+              <p style="margin:0 0 14px; font-size:15px; line-height:1.7; color:#D4D4D8;">Welcome to <strong style="color:#FAFAFA;">PL Academy</strong>! Your distraction-free evening classroom is ready — deep classes, a calm pace with rest days, and verifiable mastery in Science, Business, and Art.</p>
               <p style="margin:0; font-size:15px; line-height:1.7; color:#A1A1AA;">Your learner profile has been created with the official credentials below.</p>
             </td>
           </tr>
@@ -138,7 +138,7 @@ export function buildWelcomeEmail(input: WelcomeEmailInput): WelcomeEmailContent
                   </td>
                   <td valign="top" style="padding:16px 18px 14px 8px; border-bottom:1px solid #27272A;">
                     <div style="font-size:14px; line-height:1.5; font-weight:bold; color:#FAFAFA;">Calm 9:00 PM Rhythm</div>
-                    <div style="margin-top:4px; font-size:13px; line-height:1.65; color:#A1A1AA;">Start Day 1 immediately. Day 2+ classes unlock nightly at 9:00 PM local time — or 2–3 hours early via the 20-Gem Vault.</div>
+                    <div style="margin-top:4px; font-size:13px; line-height:1.65; color:#A1A1AA;">Your first class is open now. The next ones open at 9:00 PM your time (or 2–3 hours early for 20 Gems), five evenings in a row, then two rest days.</div>
                   </td>
                 </tr>
                 <tr>
@@ -205,7 +205,7 @@ export function buildWelcomeEmail(input: WelcomeEmailInput): WelcomeEmailContent
     "",
     `Hello ${rawName},`,
     "",
-    "Welcome to PL Academy! Your distraction-free evening classroom is ready — deep classes, calm nightly pacing, and verifiable mastery in Science, Business, and Art.",
+    "Welcome to PL Academy! Your distraction-free evening classroom is ready — deep classes, a calm pace with rest days, and verifiable mastery in Science, Business, and Art.",
     "",
     "YOUR OFFICIAL STUDENT ID",
     rawStudentCode,
@@ -213,7 +213,7 @@ export function buildWelcomeEmail(input: WelcomeEmailInput): WelcomeEmailContent
     "",
     "YOUR FIRST THREE STEPS",
     "1. 3-Course Focus Cap — Enroll in up to 3 active courses across Science, Business, or Art without clutter.",
-    "2. Calm 9:00 PM Rhythm — Start Day 1 immediately. Day 2+ classes unlock nightly at 9:00 PM local time, or 2–3 hours early via the 20-Gem Vault.",
+    "2. Calm 9:00 PM Rhythm — Your first class is open now. The next ones open at 9:00 PM your time (or 2–3 hours early for 20 Gems), five evenings in a row, then two rest days.",
     "3. Verified Credentials — Pass 90% inline quizzes, earn the Admin-verified Hands-On Experience Badge, and graduate with a Tracking-Numbered MIT-style certificate.",
     "",
     `Open Learner Portal: ${appUrl}/dashboard`,

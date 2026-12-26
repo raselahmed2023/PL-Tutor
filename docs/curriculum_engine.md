@@ -18,10 +18,10 @@ Every PL Academy course—regardless of discipline—is structured using a **6-l
    * Every major tool, framework, or domain pillar is its own dedicated **Module** (e.g., *Excel & Statistics*, *Power BI & Tableau*, *SQL & PostgreSQL*, *Docker & CI/CD*, *RAG & LangGraph*).
    * **Optional Dual-Track Branching (Advanced / Long Courses):** After a shared **Foundation Phase**, long courses may branch into two specialized tracks—e.g., **Track A: Industry / Production Engineering** vs. **Track B: Academic / Research & Thesis** (structured into research milestones: FINER problem formulation, literature review, LaTeX proposal, methodology, experiments, ablation studies, manuscript writing, and Mock Viva Defense), or **Product Management** vs. **Product Design**.
 4. **Structured Classes + Conceptual Deep-Dive Sessions:**
-   * **Core Classes:** Every Class contains **6–10 concrete sub-topic bullets**, taught in up to **8 numbered video parts**, and is scheduled on **Day 1 Instant · Day 2+ 9:00 PM** local time (or **6:00 PM / 7:00 PM** when **20 Gems** are redeemed).
+   * **Core Classes:** Every Class contains **6–10 concrete sub-topic bullets**, taught in up to **8 numbered video parts**, and opens in a steady rhythm: the first class at once, the next ones at **9:00 PM** local time (or **6:00 PM / 7:00 PM** when **20 Gems** are redeemed) on five evenings in a row, followed by two rest days without a new class.
    * **Conceptual Deep-Dive Sessions:** A Mission/Milestone can include Conceptual Sessions focusing on mental models, debugging real production failures, or guided mini-projects (e.g., *"Normalize this live into 3NF"*, *"RAG in the real world: what breaks at scale"*).
 5. **Interleaved Assignments, Inline Module Quizzes & Tiered Projects:**
-   * **Interleaved Hands-On Assignments:** Placed after every **2–3 classes** or as a dedicated **Mission-End Assignment Module** with explicit grading rubrics and submission rules. Homework directly after a class keeps the next lessons closed until an admin approves it. Approving **ALL** interleaved assignments in the learner's active track awards the **Hands-On Experience Badge**.
+   * **Interleaved Hands-On Assignments:** Every class is followed by a practice task or homework with numbered steps, a hand-in line, a 100-point rubric and up to two helpful links. Homework is optional but strongly encouraged: it never closes a lesson. Projects and the capstone are required, and what follows them opens once they are handed in. Approving **ALL** interleaved assignments in the learner's active track awards the **Hands-On Experience Badge**.
    * **Inline Module Quiz (90% Gate):** Placed immediately after the final class of each module. Runs inline inside `/courses/[slug]` and strictly gates entry to the next module.
    * **Tiered Project Portfolio:** Foundation/Module Projects (portfolio builds per major tool/mission) culminating in **ONE Enterprise / Production Final Capstone Project** (or **Thesis Manuscript**) showcased publicly on `/verify/[trackingNo]`.
 6. **Bonus Elective Modules & Career / Defense Finale:**
@@ -75,7 +75,7 @@ All items inside a Module live in a single ordered sequence (`module_items.order
 1. `instruction` *(optional)* — Environment setup, submission rules, or prerequisite notes.
 2. `class` — YouTube class with up to 8 numbered parts (`1.1`, `1.2`, ...).
 3. `conceptual_session` *(optional)* — Mental-model deep dive, architecture walkthrough, or guided mini-project.
-4. `assignment` — Interleaved Hands-On Assignment (every 2–3 classes or mission-end assignment module). The next lesson waits for its approval.
+4. `assignment` — Practice or homework directly after a class. Optional, it never closes the next lesson.
 5. `quiz` — Mandatory **90% Anti-Cheat Module Quiz** right after the module's final class. One quiz per module.
 6. `project` — Module/Mission-End Applied Portfolio Project.
 7. `capstone` — Final Enterprise Capstone Project (or Thesis Manuscript).
@@ -126,7 +126,7 @@ All items inside a Module live in a single ordered sequence (`module_items.order
 3. **Automated Daily Dead-Link Audit (`03:00 UTC` Cron):**
    * Batch-checks all `class_videos.youtube_video_id` records via YouTube Data API v3. A video that is back becomes `active` again.
    * Marks broken/private videos as `broken` and queues them in the Admin **Dead-Link Audit Queue** with up to 3 suggestions. The admin checks and swaps the video (zero learner progress lost).
-   * Needs the Inngest keys. New suggestions also need YouTube searches, which are off on the live site.
+   * Runs with Vercel Cron (`/api/cron/video-check`). New suggestions need the Inngest keys and YouTube searches, which are off on the live site.
 4. **Quarterly Syllabus Refresh:**
    * Admin reviews outdated framework/tool versions (e.g., Next.js, LangGraph, Power BI updates), swaps sub-videos without resetting learner progress, and publishes an update in the **Admin Blog (`/blog?tab=admin`)**.
 

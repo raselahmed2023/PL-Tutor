@@ -1,0 +1,4119 @@
+{
+  "courseCode": "PL-TUR-101",
+  "items": [
+    {
+      "itemKey": "m01-i01-day-01",
+      "moduleOrder": 1,
+      "itemOrder": 1,
+      "title": "Class 01: তুর্কি বর্ণমালা পরিচিতি: ২৯ অক্ষর ও ধ্বনি",
+      "resources": [
+        {
+          "title": "The Turkish Alphabet",
+          "url": "https://elon.io/grammar/turkish/alphabet/overview",
+          "source": "Elon.io",
+          "summary": "২৯টি অক্ষর, প্রতিটির ধ্বনি এবং ইংরেজি থেকে কোথায় আলাদা।",
+          "type": "guide"
+        },
+        {
+          "title": "The Turkish Alphabet",
+          "url": "https://fluentinturkish.com/grammar/the-turkish-alphabet",
+          "source": "Fluent in Turkish",
+          "summary": "বর্ণমালার চার্ট, উদাহরণ শব্দ ও উচ্চারণ নির্দেশনা।",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m01-i02-homework-01",
+      "moduleOrder": 1,
+      "itemOrder": 2,
+      "title": "Homework 01: তুর্কি বর্ণমালা পরিচিতি: ২৯ অক্ষর ও ধ্বনি — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "The Turkish Alphabet",
+          "url": "https://elon.io/grammar/turkish/alphabet/overview",
+          "source": "Elon.io",
+          "summary": "২৯টি অক্ষর, প্রতিটির ধ্বনি এবং ইংরেজি থেকে কোথায় আলাদা।",
+          "type": "guide"
+        },
+        {
+          "title": "YouGlish: Turkish",
+          "url": "https://youglish.com/turkish",
+          "source": "YouGlish",
+          "summary": "একটি শব্দ লিখুন, আসল ভিডিওতে মানুষ কীভাবে বলে তা শুনুন।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m01-i03-day-02-c-g-i-o-s-u",
+      "moduleOrder": 1,
+      "itemOrder": 3,
+      "title": "Class 02: বিশেষ অক্ষর ç, ğ, ı, İ, ö, ş, ü-এর উচ্চারণ",
+      "resources": [
+        {
+          "title": "Ğ: The Soft G (Yumuşak Ge)",
+          "url": "https://elon.io/grammar/turkish/alphabet/g-yumusak",
+          "source": "Elon.io",
+          "summary": "ğ নিজে শোনা যায় না, আগের স্বরকে লম্বা করে; উদাহরণসহ ব্যাখ্যা।",
+          "type": "guide"
+        },
+        {
+          "title": "Comprehensive Pronunciation Guide",
+          "url": "https://www.turkishtextbook.com/lesson/pronunciation/",
+          "source": "Turkish Textbook",
+          "summary": "ç, ş, ö, ü-সহ সব ধ্বনির নিয়ম ও ব্যতিক্রম।",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m01-i04-homework-02-c-g-i-o-s-u",
+      "moduleOrder": 1,
+      "itemOrder": 4,
+      "title": "Homework 02: বিশেষ অক্ষর ç, ğ, ı, İ, ö, ş, ü-এর উচ্চারণ — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "Ğ: The Soft G (Yumuşak Ge)",
+          "url": "https://elon.io/grammar/turkish/alphabet/g-yumusak",
+          "source": "Elon.io",
+          "summary": "ğ নিজে শোনা যায় না, আগের স্বরকে লম্বা করে; উদাহরণসহ ব্যাখ্যা।",
+          "type": "guide"
+        },
+        {
+          "title": "Turkish Keyboard",
+          "url": "https://www.lexilogos.com/keyboard/turkish.htm",
+          "source": "Lexilogos",
+          "summary": "ç, ğ, ı, ö, ş, ü সহ তুর্কি লেখা ব্রাউজারেই লিখে কপি করুন।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m01-i05-day-03-a-e",
+      "moduleOrder": 1,
+      "itemOrder": 5,
+      "title": "Class 03: ২-মুখী স্বরসঙ্গতি: a/e ও মৌলিক নিয়ম",
+      "resources": [
+        {
+          "title": "Two-Way Harmony: e / a",
+          "url": "https://elon.io/grammar/turkish/vowel-harmony/two-way",
+          "source": "Elon.io",
+          "summary": "a/e বাছাইয়ের এক লাইনের নিয়ম এবং -lar/-ler উদাহরণ।",
+          "type": "guide"
+        },
+        {
+          "title": "Turkish Vowel Harmony: Rules and Examples",
+          "url": "https://fluentinturkish.com/grammar/vowel-harmony-turkish-language",
+          "source": "Fluent in Turkish",
+          "summary": "সামনের ও পেছনের স্বর চিনে প্রত্যয় বাছাইয়ের ধাপ।",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m01-i06-homework-03-a-e",
+      "moduleOrder": 1,
+      "itemOrder": 6,
+      "title": "Homework 03: ২-মুখী স্বরসঙ্গতি: a/e ও মৌলিক নিয়ম — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "Two-Way Harmony: e / a",
+          "url": "https://elon.io/grammar/turkish/vowel-harmony/two-way",
+          "source": "Elon.io",
+          "summary": "a/e বাছাইয়ের এক লাইনের নিয়ম এবং -lar/-ler উদাহরণ।",
+          "type": "guide"
+        },
+        {
+          "title": "Sesli Sözlük: Turkish Dictionary",
+          "url": "https://www.seslisozluk.net/en/",
+          "source": "Sesli Sözlük",
+          "summary": "শব্দের ইংরেজি অর্থ, উচ্চারণ ও উদাহরণ মেলান।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m01-i07-day-04",
+      "moduleOrder": 1,
+      "itemOrder": 7,
+      "title": "Class 04: ৪-মুখী স্বরসঙ্গতি ও প্রত্যয় সংযোজন",
+      "resources": [
+        {
+          "title": "Four-Way Harmony: i / ı / u / ü",
+          "url": "https://elon.io/grammar/turkish/vowel-harmony/four-way",
+          "source": "Elon.io",
+          "summary": "ı/i/u/ü বাছাইয়ের নিয়ম এবং চার ধরনের উদাহরণ।",
+          "type": "guide"
+        },
+        {
+          "title": "Vowel Harmony",
+          "url": "https://www.turkishtextbook.com/lesson/vowel-harmony/",
+          "source": "Turkish Textbook",
+          "summary": "দুই ধরনের স্বরসঙ্গতি পাশাপাশি, অনুশীলনসহ।",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m01-i08-homework-04",
+      "moduleOrder": 1,
+      "itemOrder": 8,
+      "title": "Homework 04: ৪-মুখী স্বরসঙ্গতি ও প্রত্যয় সংযোজন — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "Four-Way Harmony: i / ı / u / ü",
+          "url": "https://elon.io/grammar/turkish/vowel-harmony/four-way",
+          "source": "Elon.io",
+          "summary": "ı/i/u/ü বাছাইয়ের নিয়ম এবং চার ধরনের উদাহরণ।",
+          "type": "guide"
+        },
+        {
+          "title": "Turkish Keyboard",
+          "url": "https://www.lexilogos.com/keyboard/turkish.htm",
+          "source": "Lexilogos",
+          "summary": "ç, ğ, ı, ö, ş, ü সহ তুর্কি লেখা ব্রাউজারেই লিখে কপি করুন।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m01-i09-day-05",
+      "moduleOrder": 1,
+      "itemOrder": 9,
+      "title": "Class 05: অভিবাদন, পরিচয় ও ভদ্র বাক্য",
+      "resources": [
+        {
+          "title": "Dialogue: Meeting Someone (A1)",
+          "url": "https://elon.io/grammar/turkish/annotated/dialogue-greetings",
+          "source": "Elon.io",
+          "summary": "পরিচয়ের পূর্ণ সংলাপ, প্রতি লাইনের ব্যাখ্যাসহ।",
+          "type": "guide"
+        },
+        {
+          "title": "Useful Turkish Phrases",
+          "url": "https://www.omniglot.com/language/phrases/turkish.php",
+          "source": "Omniglot",
+          "summary": "অভিবাদন, ধন্যবাদ ও পরিচয়ের বাক্য, অডিওসহ।",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m01-i10-homework-05",
+      "moduleOrder": 1,
+      "itemOrder": 10,
+      "title": "Homework 05: অভিবাদন, পরিচয় ও ভদ্র বাক্য — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "Dialogue: Meeting Someone (A1)",
+          "url": "https://elon.io/grammar/turkish/annotated/dialogue-greetings",
+          "source": "Elon.io",
+          "summary": "পরিচয়ের পূর্ণ সংলাপ, প্রতি লাইনের ব্যাখ্যাসহ।",
+          "type": "guide"
+        },
+        {
+          "title": "YouGlish: Turkish",
+          "url": "https://youglish.com/turkish",
+          "source": "YouGlish",
+          "summary": "একটি শব্দ লিখুন, আসল ভিডিওতে মানুষ কীভাবে বলে তা শুনুন।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m01-i11-day-06",
+      "moduleOrder": 1,
+      "itemOrder": 11,
+      "title": "Class 06: ০–১০০ সংখ্যা, গণনা ও দাম",
+      "resources": [
+        {
+          "title": "Numbers in Turkish",
+          "url": "https://www.omniglot.com/language/numbers/turkish.htm",
+          "source": "Omniglot",
+          "summary": "১ থেকে বড় সংখ্যা পর্যন্ত তালিকা ও উচ্চারণ।",
+          "type": "guide"
+        },
+        {
+          "title": "Cardinal Numbers",
+          "url": "https://elon.io/grammar/turkish/numbers/cardinals",
+          "source": "Elon.io",
+          "summary": "সংখ্যা জোড়ার নিয়ম; সংখ্যার পরে বিশেষ্য কেন একবচন থাকে।",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m01-i12-homework-06",
+      "moduleOrder": 1,
+      "itemOrder": 12,
+      "title": "Homework 06: ০–১০০ সংখ্যা, গণনা ও দাম — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "Numbers in Turkish",
+          "url": "https://www.omniglot.com/language/numbers/turkish.htm",
+          "source": "Omniglot",
+          "summary": "১ থেকে বড় সংখ্যা পর্যন্ত তালিকা ও উচ্চারণ।",
+          "type": "guide"
+        },
+        {
+          "title": "Sesli Sözlük: Turkish Dictionary",
+          "url": "https://www.seslisozluk.net/en/",
+          "source": "Sesli Sözlük",
+          "summary": "শব্দের ইংরেজি অর্থ, উচ্চারণ ও উদাহরণ মেলান।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m01-i13-day-07",
+      "moduleOrder": 1,
+      "itemOrder": 13,
+      "title": "Class 07: উচ্চারণ ক্লিনিক ও টিকে থাকার সংলাপ",
+      "resources": [
+        {
+          "title": "The Two I s: i / ı and İ / I",
+          "url": "https://elon.io/grammar/turkish/alphabet/i-versus-i",
+          "source": "Elon.io",
+          "summary": "ı ও i দুটি আলাদা অক্ষর; ভুল করলে অর্থ বদলে যায় কেন।",
+          "type": "guide"
+        },
+        {
+          "title": "Survival Vocab for Your First Visit to Turkey",
+          "url": "https://www.turkishtextbook.com/lesson/tips-for-first-time-visitors-to-turkey/",
+          "source": "Turkish Textbook",
+          "summary": "প্রথম দিনের দরকারি শব্দ, বাক্য ও আদবকায়দা।",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m01-i14-homework-07",
+      "moduleOrder": 1,
+      "itemOrder": 14,
+      "title": "Homework 07: উচ্চারণ ক্লিনিক ও টিকে থাকার সংলাপ — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "The Two I s: i / ı and İ / I",
+          "url": "https://elon.io/grammar/turkish/alphabet/i-versus-i",
+          "source": "Elon.io",
+          "summary": "ı ও i দুটি আলাদা অক্ষর; ভুল করলে অর্থ বদলে যায় কেন।",
+          "type": "guide"
+        },
+        {
+          "title": "YouGlish: Turkish",
+          "url": "https://youglish.com/turkish",
+          "source": "YouGlish",
+          "summary": "একটি শব্দ লিখুন, আসল ভিডিওতে মানুষ কীভাবে বলে তা শুনুন।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m02-i01-day-08-im-sin-dir",
+      "moduleOrder": 2,
+      "itemOrder": 1,
+      "title": "Class 08: নামবাচক বাক্য -im/-sin/-dir",
+      "resources": [
+        {
+          "title": "To Be or Not to Be: -yım, -sın, değil",
+          "url": "https://www.turkishtextbook.com/lesson/to-be-or-not-to-be/",
+          "source": "Turkish Textbook",
+          "summary": "\"আমি ছাত্র\", \"আমি ক্লান্ত নই\" ধরনের বাক্য বানানোর নিয়ম।",
+          "type": "guide"
+        },
+        {
+          "title": "Present Copula: Zero and Personal Endings",
+          "url": "https://elon.io/grammar/turkish/verbs/copula-present-zero",
+          "source": "Elon.io",
+          "summary": "-im, -sin, -iz প্রত্যয়ের ছক; তৃতীয় পুরুষে কেন কিছু লাগে না।",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m02-i02-homework-08-im-sin-dir",
+      "moduleOrder": 2,
+      "itemOrder": 2,
+      "title": "Homework 08: নামবাচক বাক্য -im/-sin/-dir — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "To Be or Not to Be: -yım, -sın, değil",
+          "url": "https://www.turkishtextbook.com/lesson/to-be-or-not-to-be/",
+          "source": "Turkish Textbook",
+          "summary": "\"আমি ছাত্র\", \"আমি ক্লান্ত নই\" ধরনের বাক্য বানানোর নিয়ম।",
+          "type": "guide"
+        },
+        {
+          "title": "Turkish Keyboard",
+          "url": "https://www.lexilogos.com/keyboard/turkish.htm",
+          "source": "Lexilogos",
+          "summary": "ç, ğ, ı, ö, ş, ü সহ তুর্কি লেখা ব্রাউজারেই লিখে কপি করুন।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m02-i03-day-09-var-yok",
+      "moduleOrder": 2,
+      "itemOrder": 3,
+      "title": "Class 09: Var/Yok: অধিকার ও অস্তিত্ব",
+      "resources": [
+        {
+          "title": "Var and Yok",
+          "url": "https://fluentinturkish.com/grammar/var-and-yok",
+          "source": "Fluent in Turkish",
+          "summary": "আছে ও নেই বোঝানোর নিয়ম, অনেক উদাহরণসহ।",
+          "type": "guide"
+        },
+        {
+          "title": "I Have / I Do Not Have",
+          "url": "https://www.turkishtextbook.com/lesson/have-possessive-var-yok/",
+          "source": "Turkish Textbook",
+          "summary": "অধিকারসূচক প্রত্যয় + var/yok দিয়ে \"আমার আছে\" বলা।",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m02-i04-homework-09-var-yok",
+      "moduleOrder": 2,
+      "itemOrder": 4,
+      "title": "Homework 09: Var/Yok: অধিকার ও অস্তিত্ব — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "Var and Yok",
+          "url": "https://fluentinturkish.com/grammar/var-and-yok",
+          "source": "Fluent in Turkish",
+          "summary": "আছে ও নেই বোঝানোর নিয়ম, অনেক উদাহরণসহ।",
+          "type": "guide"
+        },
+        {
+          "title": "Sesli Sözlük: Turkish Dictionary",
+          "url": "https://www.seslisozluk.net/en/",
+          "source": "Sesli Sözlük",
+          "summary": "শব্দের ইংরেজি অর্থ, উচ্চারণ ও উদাহরণ মেলান।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m02-i05-day-10-de-da",
+      "moduleOrder": 2,
+      "itemOrder": 5,
+      "title": "Class 10: অধিকরণ কারক -de/-da ও কোথায় জিজ্ঞাসা",
+      "resources": [
+        {
+          "title": "Locative Case: -da/-de",
+          "url": "https://www.turkishtextbook.com/lesson/at-in-and-on-da-de/",
+          "source": "Turkish Textbook",
+          "summary": "nerede? প্রশ্নের উত্তরে -da/-de/-ta/-te বসানোর নিয়ম।",
+          "type": "guide"
+        },
+        {
+          "title": "The Locative -DA: At / In / On",
+          "url": "https://elon.io/grammar/turkish/nouns/case-locative-da",
+          "source": "Elon.io",
+          "summary": "স্থান বোঝানোর কারকের পূর্ণ ব্যাখ্যা ও সাধারণ ভুল।",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m02-i06-homework-10-de-da",
+      "moduleOrder": 2,
+      "itemOrder": 6,
+      "title": "Homework 10: অধিকরণ কারক -de/-da ও কোথায় জিজ্ঞাসা — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "Locative Case: -da/-de",
+          "url": "https://www.turkishtextbook.com/lesson/at-in-and-on-da-de/",
+          "source": "Turkish Textbook",
+          "summary": "nerede? প্রশ্নের উত্তরে -da/-de/-ta/-te বসানোর নিয়ম।",
+          "type": "guide"
+        },
+        {
+          "title": "Turkish Keyboard",
+          "url": "https://www.lexilogos.com/keyboard/turkish.htm",
+          "source": "Lexilogos",
+          "summary": "ç, ğ, ı, ö, ş, ü সহ তুর্কি লেখা ব্রাউজারেই লিখে কপি করুন।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m02-i07-day-11-den-dan",
+      "moduleOrder": 2,
+      "itemOrder": 7,
+      "title": "Class 11: অপাদান কারক -den/-dan: থেকে/চেয়ে",
+      "resources": [
+        {
+          "title": "Ablative Case -DAn",
+          "url": "https://fluentinturkish.com/grammar/grammatical-cases/ablative-case",
+          "source": "Fluent in Turkish",
+          "summary": "\"থেকে\" ও \"চেয়ে\" বোঝানোর -dan/-den, উদাহরণসহ।",
+          "type": "guide"
+        },
+        {
+          "title": "Ablative Case: \"From\" in Turkish",
+          "url": "https://www.turkishtextbook.com/lesson/ablative-case-from-in-turkish-dan-den-tan-ten/",
+          "source": "Turkish Textbook",
+          "summary": "কোথা থেকে, কার কাছ থেকে বলার ধাপে ধাপে পাঠ।",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m02-i08-homework-11-den-dan",
+      "moduleOrder": 2,
+      "itemOrder": 8,
+      "title": "Homework 11: অপাদান কারক -den/-dan: থেকে/চেয়ে — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "Ablative Case -DAn",
+          "url": "https://fluentinturkish.com/grammar/grammatical-cases/ablative-case",
+          "source": "Fluent in Turkish",
+          "summary": "\"থেকে\" ও \"চেয়ে\" বোঝানোর -dan/-den, উদাহরণসহ।",
+          "type": "guide"
+        },
+        {
+          "title": "Sesli Sözlük: Turkish Dictionary",
+          "url": "https://www.seslisozluk.net/en/",
+          "source": "Sesli Sözlük",
+          "summary": "শব্দের ইংরেজি অর্থ, উচ্চারণ ও উদাহরণ মেলান।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m02-i09-day-12-e-a",
+      "moduleOrder": 2,
+      "itemOrder": 9,
+      "title": "Class 12: সম্প্রদান কারক -e/-a: দিকে/জন্য",
+      "resources": [
+        {
+          "title": "Dative Case -(y)A",
+          "url": "https://fluentinturkish.com/grammar/grammatical-cases/dative",
+          "source": "Fluent in Turkish",
+          "summary": "দিকে বা জন্য বোঝানোর -a/-e এবং মাঝের y-এর ব্যবহার।",
+          "type": "guide"
+        },
+        {
+          "title": "Dative Case: To, Toward",
+          "url": "https://www.turkishtextbook.com/lesson/to-toward/",
+          "source": "Turkish Textbook",
+          "summary": "nereye? প্রশ্নের উত্তর দেওয়ার পাঠ ও অনুশীলন।",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m02-i10-homework-12-e-a",
+      "moduleOrder": 2,
+      "itemOrder": 10,
+      "title": "Homework 12: সম্প্রদান কারক -e/-a: দিকে/জন্য — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "Dative Case -(y)A",
+          "url": "https://fluentinturkish.com/grammar/grammatical-cases/dative",
+          "source": "Fluent in Turkish",
+          "summary": "দিকে বা জন্য বোঝানোর -a/-e এবং মাঝের y-এর ব্যবহার।",
+          "type": "guide"
+        },
+        {
+          "title": "Turkish Keyboard",
+          "url": "https://www.lexilogos.com/keyboard/turkish.htm",
+          "source": "Lexilogos",
+          "summary": "ç, ğ, ı, ö, ş, ü সহ তুর্কি লেখা ব্রাউজারেই লিখে কপি করুন।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m02-i11-day-13-i",
+      "moduleOrder": 2,
+      "itemOrder": 11,
+      "title": "Class 13: কর্ম কারক -i/-ı নির্দিষ্ট বস্তু",
+      "resources": [
+        {
+          "title": "Accusative Case -(y)I",
+          "url": "https://fluentinturkish.com/grammar/grammatical-cases/accusative",
+          "source": "Fluent in Turkish",
+          "summary": "নির্দিষ্ট বস্তু বোঝাতে -ı/-i/-u/-ü কখন লাগে।",
+          "type": "guide"
+        },
+        {
+          "title": "Accusative vs Bare Object: Definiteness",
+          "url": "https://elon.io/grammar/turkish/choosing/accusative-vs-bare-object",
+          "source": "Elon.io",
+          "summary": "\"বই পড়ি\" ও \"বইটা পড়ি\"-র পার্থক্য তুর্কিতে কীভাবে হয়।",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m02-i12-homework-13-i",
+      "moduleOrder": 2,
+      "itemOrder": 12,
+      "title": "Homework 13: কর্ম কারক -i/-ı নির্দিষ্ট বস্তু — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "Accusative Case -(y)I",
+          "url": "https://fluentinturkish.com/grammar/grammatical-cases/accusative",
+          "source": "Fluent in Turkish",
+          "summary": "নির্দিষ্ট বস্তু বোঝাতে -ı/-i/-u/-ü কখন লাগে।",
+          "type": "guide"
+        },
+        {
+          "title": "Sesli Sözlük: Turkish Dictionary",
+          "url": "https://www.seslisozluk.net/en/",
+          "source": "Sesli Sözlük",
+          "summary": "শব্দের ইংরেজি অর্থ, উচ্চারণ ও উদাহরণ মেলান।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m02-i13-day-14-kahve-cay-hesap",
+      "moduleOrder": 2,
+      "itemOrder": 13,
+      "title": "Class 14: ক্যাফে অর্ডার: kahve, çay, hesap",
+      "resources": [
+        {
+          "title": "Dialogue: Ordering at a Café (A2)",
+          "url": "https://elon.io/grammar/turkish/annotated/dialogue-cafe",
+          "source": "Elon.io",
+          "summary": "চা ও কফি অর্ডারের পূর্ণ সংলাপ, লাইন ধরে ব্যাখ্যা।",
+          "type": "guide"
+        },
+        {
+          "title": "Turkish Phrasebook: Eating Out",
+          "url": "https://en.wikivoyage.org/wiki/Turkish_phrasebook#Eating",
+          "source": "Wikivoyage",
+          "summary": "মেনু, অর্ডার ও hesap চাওয়ার বাক্যের তালিকা।",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m02-i14-homework-14-kahve-cay-hesap",
+      "moduleOrder": 2,
+      "itemOrder": 14,
+      "title": "Homework 14: ক্যাফে অর্ডার: kahve, çay, hesap — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "Dialogue: Ordering at a Café (A2)",
+          "url": "https://elon.io/grammar/turkish/annotated/dialogue-cafe",
+          "source": "Elon.io",
+          "summary": "চা ও কফি অর্ডারের পূর্ণ সংলাপ, লাইন ধরে ব্যাখ্যা।",
+          "type": "guide"
+        },
+        {
+          "title": "Turkish Keyboard",
+          "url": "https://www.lexilogos.com/keyboard/turkish.htm",
+          "source": "Lexilogos",
+          "summary": "ç, ğ, ı, ö, ş, ü সহ তুর্কি লেখা ব্রাউজারেই লিখে কপি করুন।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m02-i15-day-15",
+      "moduleOrder": 2,
+      "itemOrder": 15,
+      "title": "Class 15: বাজার ও দাম-দর নিয়ে টিকে থাকার রোলপ্লে",
+      "resources": [
+        {
+          "title": "Dialogue: At the Market (A2)",
+          "url": "https://elon.io/grammar/turkish/annotated/dialogue-shopping",
+          "source": "Elon.io",
+          "summary": "দোকানে দাম জিজ্ঞাসা ও কেনার সংলাপ।",
+          "type": "guide"
+        },
+        {
+          "title": "Turkish Phrasebook: Shopping",
+          "url": "https://en.wikivoyage.org/wiki/Turkish_phrasebook#Shopping",
+          "source": "Wikivoyage",
+          "summary": "দরদাম, মাপ ও দাম কমানোর বাক্য।",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m02-i16-homework-15",
+      "moduleOrder": 2,
+      "itemOrder": 16,
+      "title": "Homework 15: বাজার ও দাম-দর নিয়ে টিকে থাকার রোলপ্লে — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "Dialogue: At the Market (A2)",
+          "url": "https://elon.io/grammar/turkish/annotated/dialogue-shopping",
+          "source": "Elon.io",
+          "summary": "দোকানে দাম জিজ্ঞাসা ও কেনার সংলাপ।",
+          "type": "guide"
+        },
+        {
+          "title": "Sesli Sözlük: Turkish Dictionary",
+          "url": "https://www.seslisozluk.net/en/",
+          "source": "Sesli Sözlük",
+          "summary": "শব্দের ইংরেজি অর্থ, উচ্চারণ ও উদাহরণ মেলান।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m02-i18-portfolio-01",
+      "moduleOrder": 2,
+      "itemOrder": 18,
+      "title": "Portfolio 01: তুর্কি টিকে থাকার কথোপকথনের রেকর্ডিং",
+      "resources": [
+        {
+          "title": "Vocaroo: অনলাইন ভয়েস রেকর্ডার",
+          "url": "https://vocaroo.com/",
+          "source": "Vocaroo",
+          "summary": "অ্যাকাউন্ট ছাড়াই ব্রাউজারে রেকর্ড করুন, তারপর লিংকটি এখানে জমা দিন।",
+          "type": "docs"
+        },
+        {
+          "title": "YouGlish: Turkish",
+          "url": "https://youglish.com/turkish",
+          "source": "YouGlish",
+          "summary": "একটি শব্দ লিখুন, আসল ভিডিওতে মানুষ কীভাবে বলে তা শুনুন।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m03-i01-day-16-iyor",
+      "moduleOrder": 3,
+      "itemOrder": 1,
+      "title": "Class 16: -iyor বর্তমান অসমাপ্ত কাল গঠন ও স্বরসঙ্গতি",
+      "resources": [
+        {
+          "title": "Continuous Present Tense (-ıyor)",
+          "url": "https://www.turkishtextbook.com/lesson/continuous-present-tense/",
+          "source": "Turkish Textbook",
+          "summary": "-iyor গঠনের ধাপ এবং স্বরে শেষ হওয়া ক্রিয়ার নিয়ম।",
+          "type": "guide"
+        },
+        {
+          "title": "Present Continuous -(I)yor",
+          "url": "https://elon.io/grammar/turkish/verbs/present-continuous-iyor",
+          "source": "Elon.io",
+          "summary": "-iyor-এর আগে স্বর কীভাবে বদলায় ও কখন এই কাল লাগে।",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m03-i02-homework-16-iyor",
+      "moduleOrder": 3,
+      "itemOrder": 2,
+      "title": "Homework 16: -iyor বর্তমান অসমাপ্ত কাল গঠন ও স্বরসঙ্গতি — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "Continuous Present Tense (-ıyor)",
+          "url": "https://www.turkishtextbook.com/lesson/continuous-present-tense/",
+          "source": "Turkish Textbook",
+          "summary": "-iyor গঠনের ধাপ এবং স্বরে শেষ হওয়া ক্রিয়ার নিয়ম।",
+          "type": "guide"
+        },
+        {
+          "title": "Turkish Verb Conjugator",
+          "url": "https://cooljugator.com/tr",
+          "source": "Cooljugator",
+          "summary": "একটি ক্রিয়া লিখুন, সব কাল ও ব্যক্তির রূপ দেখে নিজের বাক্য মেলান।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m03-i03-day-17-iyor",
+      "moduleOrder": 3,
+      "itemOrder": 3,
+      "title": "Class 17: -iyor-এর সাথে ব্যক্তিগত প্রত্যয়",
+      "resources": [
+        {
+          "title": "Type 1 Endings (-(y)Im set)",
+          "url": "https://elon.io/grammar/turkish/verbs/personal-endings-type1",
+          "source": "Elon.io",
+          "summary": "-um, -sun, -uz ইত্যাদি ব্যক্তিগত প্রত্যয়ের ছক।",
+          "type": "guide"
+        },
+        {
+          "title": "Present Continuous",
+          "url": "https://turkishteatime.com/turkish-grammar-guide/present-continuous/",
+          "source": "Turkish Tea Time",
+          "summary": "সব ব্যক্তির জন্য -iyor রূপ এক ছকে।",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m03-i04-homework-17-iyor",
+      "moduleOrder": 3,
+      "itemOrder": 4,
+      "title": "Homework 17: -iyor-এর সাথে ব্যক্তিগত প্রত্যয় — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "Type 1 Endings (-(y)Im set)",
+          "url": "https://elon.io/grammar/turkish/verbs/personal-endings-type1",
+          "source": "Elon.io",
+          "summary": "-um, -sun, -uz ইত্যাদি ব্যক্তিগত প্রত্যয়ের ছক।",
+          "type": "guide"
+        },
+        {
+          "title": "Turkish Verb Conjugator",
+          "url": "https://cooljugator.com/tr",
+          "source": "Cooljugator",
+          "summary": "একটি ক্রিয়া লিখুন, সব কাল ও ব্যক্তির রূপ দেখে নিজের বাক্য মেলান।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m03-i05-day-18-m-yor-miyor",
+      "moduleOrder": 3,
+      "itemOrder": 5,
+      "title": "Class 18: নেতিবাচক রূপ -mıyor/-miyor",
+      "resources": [
+        {
+          "title": "Negative Verbs",
+          "url": "https://www.turkishtextbook.com/lesson/negative-verbs/",
+          "source": "Turkish Textbook",
+          "summary": "-mıyor দিয়ে \"করছি না\" এবং না-বোধক প্রশ্ন।",
+          "type": "guide"
+        },
+        {
+          "title": "Verbal Negation -mA",
+          "url": "https://elon.io/grammar/turkish/verbs/negation-ma",
+          "source": "Elon.io",
+          "summary": "-ma/-me কোথায় বসে এবং -iyor-এর আগে কেন ছোট হয়।",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m03-i06-homework-18-m-yor-miyor",
+      "moduleOrder": 3,
+      "itemOrder": 6,
+      "title": "Homework 18: নেতিবাচক রূপ -mıyor/-miyor — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "Negative Verbs",
+          "url": "https://www.turkishtextbook.com/lesson/negative-verbs/",
+          "source": "Turkish Textbook",
+          "summary": "-mıyor দিয়ে \"করছি না\" এবং না-বোধক প্রশ্ন।",
+          "type": "guide"
+        },
+        {
+          "title": "Turkish Verb Conjugator",
+          "url": "https://cooljugator.com/tr",
+          "source": "Cooljugator",
+          "summary": "একটি ক্রিয়া লিখুন, সব কাল ও ব্যক্তির রূপ দেখে নিজের বাক্য মেলান।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m03-i07-day-19-mi",
+      "moduleOrder": 3,
+      "itemOrder": 7,
+      "title": "Class 19: প্রশ্নবোধক mi ও বাক্যের শব্দক্রম",
+      "resources": [
+        {
+          "title": "Yes or No Questions: mı/mi/mu/mü",
+          "url": "https://www.turkishtextbook.com/lesson/yes-or-no-questions/",
+          "source": "Turkish Textbook",
+          "summary": "mi কোথায় বসে ও ব্যক্তিগত প্রত্যয় কোথায় যায়।",
+          "type": "guide"
+        },
+        {
+          "title": "Turkish Word Order",
+          "url": "https://fluentinturkish.com/grammar/turkish-word-order",
+          "source": "Fluent in Turkish",
+          "summary": "কর্তা, কর্ম, ক্রিয়ার ক্রম এবং কখন তা বদলায়।",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m03-i08-homework-19-mi",
+      "moduleOrder": 3,
+      "itemOrder": 8,
+      "title": "Homework 19: প্রশ্নবোধক mi ও বাক্যের শব্দক্রম — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "Yes or No Questions: mı/mi/mu/mü",
+          "url": "https://www.turkishtextbook.com/lesson/yes-or-no-questions/",
+          "source": "Turkish Textbook",
+          "summary": "mi কোথায় বসে ও ব্যক্তিগত প্রত্যয় কোথায় যায়।",
+          "type": "guide"
+        },
+        {
+          "title": "Turkish Verb Conjugator",
+          "url": "https://cooljugator.com/tr",
+          "source": "Cooljugator",
+          "summary": "একটি ক্রিয়া লিখুন, সব কাল ও ব্যক্তির রূপ দেখে নিজের বাক্য মেলান।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m03-i09-day-20",
+      "moduleOrder": 3,
+      "itemOrder": 9,
+      "title": "Class 20: দৈনন্দিন কাজের ক্রিয়া ও সময়ের শব্দ",
+      "resources": [
+        {
+          "title": "Daily Routine and Habitual Actions",
+          "url": "https://elon.io/grammar/turkish/expressions/days-routine",
+          "source": "Elon.io",
+          "summary": "সপ্তাহের দিন ও রোজকার কাজের বাক্য।",
+          "type": "guide"
+        },
+        {
+          "title": "Vocabulary: Actions in the Present Continuous",
+          "url": "https://www.turkishtextbook.com/vocab/actions-present-continuous-1/",
+          "source": "Turkish Textbook",
+          "summary": "ছবি দিয়ে রোজকার কাজের ক্রিয়া শেখা।",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m03-i10-homework-20",
+      "moduleOrder": 3,
+      "itemOrder": 10,
+      "title": "Homework 20: দৈনন্দিন কাজের ক্রিয়া ও সময়ের শব্দ — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "Daily Routine and Habitual Actions",
+          "url": "https://elon.io/grammar/turkish/expressions/days-routine",
+          "source": "Elon.io",
+          "summary": "সপ্তাহের দিন ও রোজকার কাজের বাক্য।",
+          "type": "guide"
+        },
+        {
+          "title": "YouGlish: Turkish",
+          "url": "https://youglish.com/turkish",
+          "source": "YouGlish",
+          "summary": "একটি শব্দ লিখুন, আসল ভিডিওতে মানুষ কীভাবে বলে তা শুনুন।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m03-i11-day-21",
+      "moduleOrder": 3,
+      "itemOrder": 11,
+      "title": "Class 21: কাজ ও ক্লাসের রুটিন নিয়ে কথোপকথন",
+      "resources": [
+        {
+          "title": "Telling the Time",
+          "url": "https://elon.io/grammar/turkish/numbers/time-clock",
+          "source": "Elon.io",
+          "summary": "saat kaç? ও \"সাড়ে তিনটায়\" বলার নিয়ম।",
+          "type": "guide"
+        },
+        {
+          "title": "Telling the Time in Turkish",
+          "url": "https://www.omniglot.com/language/time/turkish.htm",
+          "source": "Omniglot",
+          "summary": "ঘণ্টা, সোয়া, আধা ও পৌনে বলার তালিকা।",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m03-i12-homework-21",
+      "moduleOrder": 3,
+      "itemOrder": 12,
+      "title": "Homework 21: কাজ ও ক্লাসের রুটিন নিয়ে কথোপকথন — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "Telling the Time",
+          "url": "https://elon.io/grammar/turkish/numbers/time-clock",
+          "source": "Elon.io",
+          "summary": "saat kaç? ও \"সাড়ে তিনটায়\" বলার নিয়ম।",
+          "type": "guide"
+        },
+        {
+          "title": "Turkish Keyboard",
+          "url": "https://www.lexilogos.com/keyboard/turkish.htm",
+          "source": "Lexilogos",
+          "summary": "ç, ğ, ı, ö, ş, ü সহ তুর্কি লেখা ব্রাউজারেই লিখে কপি করুন।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m03-i13-day-22-iyor",
+      "moduleOrder": 3,
+      "itemOrder": 13,
+      "title": "Class 22: -iyor সাবলীলতা রোলপ্লে",
+      "resources": [
+        {
+          "title": "Present Continuous: Full Paradigm and Negative/Question",
+          "url": "https://elon.io/grammar/turkish/verbs/present-continuous-paradigm",
+          "source": "Elon.io",
+          "summary": "হ্যাঁ, না ও প্রশ্ন, তিন ধরনের পূর্ণ ছক।",
+          "type": "guide"
+        },
+        {
+          "title": "Present Tense",
+          "url": "https://en.wikibooks.org/wiki/Turkish/Present_Tense",
+          "source": "Wikibooks",
+          "summary": "-iyor নিয়ে পাঠ ও অনেকগুলো উদাহরণ বাক্য।",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m03-i14-homework-22-iyor",
+      "moduleOrder": 3,
+      "itemOrder": 14,
+      "title": "Homework 22: -iyor সাবলীলতা রোলপ্লে — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "Present Continuous: Full Paradigm and Negative/Question",
+          "url": "https://elon.io/grammar/turkish/verbs/present-continuous-paradigm",
+          "source": "Elon.io",
+          "summary": "হ্যাঁ, না ও প্রশ্ন, তিন ধরনের পূর্ণ ছক।",
+          "type": "guide"
+        },
+        {
+          "title": "Sesli Sözlük: Turkish Dictionary",
+          "url": "https://www.seslisozluk.net/en/",
+          "source": "Sesli Sözlük",
+          "summary": "শব্দের ইংরেজি অর্থ, উচ্চারণ ও উদাহরণ মেলান।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m04-i01-day-23-benim-senin-onun",
+      "moduleOrder": 4,
+      "itemOrder": 1,
+      "title": "Class 23: অধিকারসূচক প্রত্যয় benim/senin/onun",
+      "resources": [
+        {
+          "title": "Possessive Determiners",
+          "url": "https://fluentinturkish.com/grammar/possessive-determiners",
+          "source": "Fluent in Turkish",
+          "summary": "benim, senin, onun ও তাদের প্রত্যয়ের ছক।",
+          "type": "guide"
+        },
+        {
+          "title": "Noun Possession",
+          "url": "https://www.turkishtextbook.com/lesson/noun-possession/",
+          "source": "Turkish Textbook",
+          "summary": "-ım, -ın, -ı জোড়ার পাঠ ও অনুশীলন।",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m04-i02-homework-23-benim-senin-onun",
+      "moduleOrder": 4,
+      "itemOrder": 2,
+      "title": "Homework 23: অধিকারসূচক প্রত্যয় benim/senin/onun — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "Possessive Determiners",
+          "url": "https://fluentinturkish.com/grammar/possessive-determiners",
+          "source": "Fluent in Turkish",
+          "summary": "benim, senin, onun ও তাদের প্রত্যয়ের ছক।",
+          "type": "guide"
+        },
+        {
+          "title": "Turkish Keyboard",
+          "url": "https://www.lexilogos.com/keyboard/turkish.htm",
+          "source": "Lexilogos",
+          "summary": "ç, ğ, ı, ö, ş, ü সহ তুর্কি লেখা ব্রাউজারেই লিখে কপি করুন।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m04-i03-day-24-belirtili-tamlama",
+      "moduleOrder": 4,
+      "itemOrder": 3,
+      "title": "Class 24: সম্বন্ধ পদ ও belirtili tamlama",
+      "resources": [
+        {
+          "title": "Genitive Case -(n)In",
+          "url": "https://fluentinturkish.com/grammar/grammatical-cases/genitive",
+          "source": "Fluent in Turkish",
+          "summary": "\"অমুকের\" বোঝানোর প্রত্যয় ও উদাহরণ।",
+          "type": "guide"
+        },
+        {
+          "title": "Definite Izafet: Ali nin Evi",
+          "url": "https://elon.io/grammar/turkish/nouns/izafet-definite",
+          "source": "Elon.io",
+          "summary": "evin kapısı ধরনের belirtili tamlama গঠনের নিয়ম।",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m04-i04-homework-24-belirtili-tamlama",
+      "moduleOrder": 4,
+      "itemOrder": 4,
+      "title": "Homework 24: সম্বন্ধ পদ ও belirtili tamlama — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "Genitive Case -(n)In",
+          "url": "https://fluentinturkish.com/grammar/grammatical-cases/genitive",
+          "source": "Fluent in Turkish",
+          "summary": "\"অমুকের\" বোঝানোর প্রত্যয় ও উদাহরণ।",
+          "type": "guide"
+        },
+        {
+          "title": "Sesli Sözlük: Turkish Dictionary",
+          "url": "https://www.seslisozluk.net/en/",
+          "source": "Sesli Sözlük",
+          "summary": "শব্দের ইংরেজি অর্থ, উচ্চারণ ও উদাহরণ মেলান।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m04-i05-day-25",
+      "moduleOrder": 4,
+      "itemOrder": 5,
+      "title": "Class 25: পরিবারের শব্দ ও সম্পর্ক",
+      "resources": [
+        {
+          "title": "Familial Terms",
+          "url": "https://www.turkishtextbook.com/lesson/familial-terms/",
+          "source": "Turkish Textbook",
+          "summary": "পরিবারের শব্দ এবং আদর করে ডাকার -ciğim।",
+          "type": "guide"
+        },
+        {
+          "title": "Family Words in Turkish",
+          "url": "https://www.omniglot.com/language/kinship/turkish.htm",
+          "source": "Omniglot",
+          "summary": "মামা, চাচা, খালা, ফুফুসহ আত্মীয়তার পূর্ণ তালিকা।",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m04-i06-homework-25",
+      "moduleOrder": 4,
+      "itemOrder": 6,
+      "title": "Homework 25: পরিবারের শব্দ ও সম্পর্ক — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "Familial Terms",
+          "url": "https://www.turkishtextbook.com/lesson/familial-terms/",
+          "source": "Turkish Textbook",
+          "summary": "পরিবারের শব্দ এবং আদর করে ডাকার -ciğim।",
+          "type": "guide"
+        },
+        {
+          "title": "Turkish Keyboard",
+          "url": "https://www.lexilogos.com/keyboard/turkish.htm",
+          "source": "Lexilogos",
+          "summary": "ç, ğ, ı, ö, ş, ü সহ তুর্কি লেখা ব্রাউজারেই লিখে কপি করুন।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m04-i07-day-26",
+      "moduleOrder": 4,
+      "itemOrder": 7,
+      "title": "Class 26: বাসা, ঘর ও আসবাবের বর্ণনা",
+      "resources": [
+        {
+          "title": "Vocabulary: Household Items",
+          "url": "https://www.turkishtextbook.com/vocab/household-items/",
+          "source": "Turkish Textbook",
+          "summary": "বাসার জিনিস ও আসবাবের শব্দ ছবিসহ।",
+          "type": "guide"
+        },
+        {
+          "title": "Adjective and Modifier Order",
+          "url": "https://elon.io/grammar/turkish/adjectives/word-order-in-np",
+          "source": "Elon.io",
+          "summary": "\"বড় সাদা একটা টেবিল\" বলতে শব্দের ক্রম কেমন হয়।",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m04-i08-homework-26",
+      "moduleOrder": 4,
+      "itemOrder": 8,
+      "title": "Homework 26: বাসা, ঘর ও আসবাবের বর্ণনা — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "Vocabulary: Household Items",
+          "url": "https://www.turkishtextbook.com/vocab/household-items/",
+          "source": "Turkish Textbook",
+          "summary": "বাসার জিনিস ও আসবাবের শব্দ ছবিসহ।",
+          "type": "guide"
+        },
+        {
+          "title": "Sesli Sözlük: Turkish Dictionary",
+          "url": "https://www.seslisozluk.net/en/",
+          "source": "Sesli Sözlük",
+          "summary": "শব্দের ইংরেজি অর্থ, উচ্চারণ ও উদাহরণ মেলান।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m04-i09-day-27",
+      "moduleOrder": 4,
+      "itemOrder": 9,
+      "title": "Class 27: কোথাও আছে বোঝানোর গঠন",
+      "resources": [
+        {
+          "title": "Spatial Relations as Postpositional Nouns",
+          "url": "https://elon.io/grammar/turkish/postpositions/spatial-relational",
+          "source": "Elon.io",
+          "summary": "üstünde, altında, yanında দিয়ে জিনিসের অবস্থান বলা।",
+          "type": "guide"
+        },
+        {
+          "title": "Word Order in var/yok and Locative Sentences",
+          "url": "https://elon.io/grammar/turkish/syntax/existential-word-order",
+          "source": "Elon.io",
+          "summary": "\"টেবিলে বই আছে\" ও \"বইটা টেবিলে\" বাক্যের ক্রমের পার্থক্য।",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m04-i10-homework-27",
+      "moduleOrder": 4,
+      "itemOrder": 10,
+      "title": "Homework 27: কোথাও আছে বোঝানোর গঠন — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "Spatial Relations as Postpositional Nouns",
+          "url": "https://elon.io/grammar/turkish/postpositions/spatial-relational",
+          "source": "Elon.io",
+          "summary": "üstünde, altında, yanında দিয়ে জিনিসের অবস্থান বলা।",
+          "type": "guide"
+        },
+        {
+          "title": "Sesli Sözlük: Turkish Dictionary",
+          "url": "https://www.seslisozluk.net/en/",
+          "source": "Sesli Sözlük",
+          "summary": "শব্দের ইংরেজি অর্থ, উচ্চারণ ও উদাহরণ মেলান।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m04-i11-day-28-sag-sol-duz-yak-n-uzak",
+      "moduleOrder": 4,
+      "itemOrder": 11,
+      "title": "Class 28: দিকনির্দেশ: sağ, sol, düz, yakın, uzak",
+      "resources": [
+        {
+          "title": "Turkish Phrasebook: Directions",
+          "url": "https://en.wikivoyage.org/wiki/Turkish_phrasebook#Directions",
+          "source": "Wikivoyage",
+          "summary": "ডান, বাম, সোজা ও দূরত্ব বোঝানোর বাক্য।",
+          "type": "guide"
+        },
+        {
+          "title": "Asking for Directions",
+          "url": "https://en.wikibooks.org/wiki/Turkish/Asking_for_directions",
+          "source": "Wikibooks",
+          "summary": "পথ জিজ্ঞাসার সংলাপ, শব্দ ও ব্যাখ্যা।",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m04-i12-homework-28-sag-sol-duz-yak-n-uzak",
+      "moduleOrder": 4,
+      "itemOrder": 12,
+      "title": "Homework 28: দিকনির্দেশ: sağ, sol, düz, yakın, uzak — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "Turkish Phrasebook: Directions",
+          "url": "https://en.wikivoyage.org/wiki/Turkish_phrasebook#Directions",
+          "source": "Wikivoyage",
+          "summary": "ডান, বাম, সোজা ও দূরত্ব বোঝানোর বাক্য।",
+          "type": "guide"
+        },
+        {
+          "title": "YouGlish: Turkish",
+          "url": "https://youglish.com/turkish",
+          "source": "YouGlish",
+          "summary": "একটি শব্দ লিখুন, আসল ভিডিওতে মানুষ কীভাবে বলে তা শুনুন।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m04-i13-day-29",
+      "moduleOrder": 4,
+      "itemOrder": 13,
+      "title": "Class 29: দিক জিজ্ঞাসা ও দিকনির্দেশ দেওয়া",
+      "resources": [
+        {
+          "title": "Dialogue: Asking for Directions (A2)",
+          "url": "https://elon.io/grammar/turkish/annotated/dialogue-directions",
+          "source": "Elon.io",
+          "summary": "পথ জিজ্ঞাসা ও দেখানোর সংলাপ, লাইন ধরে ব্যাখ্যা।",
+          "type": "guide"
+        },
+        {
+          "title": "Asking Directions and Transport",
+          "url": "https://elon.io/grammar/turkish/expressions/directions-transport",
+          "source": "Elon.io",
+          "summary": "বাস, মেট্রো ও রাস্তা নিয়ে রোজকার বাক্য।",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m04-i14-homework-29",
+      "moduleOrder": 4,
+      "itemOrder": 14,
+      "title": "Homework 29: দিক জিজ্ঞাসা ও দিকনির্দেশ দেওয়া — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "Dialogue: Asking for Directions (A2)",
+          "url": "https://elon.io/grammar/turkish/annotated/dialogue-directions",
+          "source": "Elon.io",
+          "summary": "পথ জিজ্ঞাসা ও দেখানোর সংলাপ, লাইন ধরে ব্যাখ্যা।",
+          "type": "guide"
+        },
+        {
+          "title": "YouGlish: Turkish",
+          "url": "https://youglish.com/turkish",
+          "source": "YouGlish",
+          "summary": "একটি শব্দ লিখুন, আসল ভিডিওতে মানুষ কীভাবে বলে তা শুনুন।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m04-i15-day-30",
+      "moduleOrder": 4,
+      "itemOrder": 15,
+      "title": "Class 30: পরিবার ও বাসা নিয়ে স্পিকিং শোকেস",
+      "resources": [
+        {
+          "title": "Dialogue: Talking About Family (A2)",
+          "url": "https://elon.io/grammar/turkish/annotated/dialogue-family",
+          "source": "Elon.io",
+          "summary": "পরিবার নিয়ে আলাপের সংলাপ, শোকেসের নমুনা হিসেবে ভালো।",
+          "type": "guide"
+        },
+        {
+          "title": "Family Words in Turkish",
+          "url": "https://www.omniglot.com/language/kinship/turkish.htm",
+          "source": "Omniglot",
+          "summary": "মামা, চাচা, খালা, ফুফুসহ আত্মীয়তার পূর্ণ তালিকা।",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m04-i16-homework-30",
+      "moduleOrder": 4,
+      "itemOrder": 16,
+      "title": "Homework 30: পরিবার ও বাসা নিয়ে স্পিকিং শোকেস — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "Dialogue: Talking About Family (A2)",
+          "url": "https://elon.io/grammar/turkish/annotated/dialogue-family",
+          "source": "Elon.io",
+          "summary": "পরিবার নিয়ে আলাপের সংলাপ, শোকেসের নমুনা হিসেবে ভালো।",
+          "type": "guide"
+        },
+        {
+          "title": "YouGlish: Turkish",
+          "url": "https://youglish.com/turkish",
+          "source": "YouGlish",
+          "summary": "একটি শব্দ লিখুন, আসল ভিডিওতে মানুষ কীভাবে বলে তা শুনুন।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m04-i18-portfolio-02",
+      "moduleOrder": 4,
+      "itemOrder": 18,
+      "title": "Portfolio 02: তুর্কি পরিবার, বাসা ও দিকনির্দেশ অডিও প্যাক",
+      "resources": [
+        {
+          "title": "Vocaroo: অনলাইন ভয়েস রেকর্ডার",
+          "url": "https://vocaroo.com/",
+          "source": "Vocaroo",
+          "summary": "অ্যাকাউন্ট ছাড়াই ব্রাউজারে রেকর্ড করুন, তারপর লিংকটি এখানে জমা দিন।",
+          "type": "docs"
+        },
+        {
+          "title": "YouGlish: Turkish",
+          "url": "https://youglish.com/turkish",
+          "source": "YouGlish",
+          "summary": "একটি শব্দ লিখুন, আসল ভিডিওতে মানুষ কীভাবে বলে তা শুনুন।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m05-i01-day-31-di",
+      "moduleOrder": 5,
+      "itemOrder": 1,
+      "title": "Class 31: নির্দিষ্ট অতীত কাল -di গঠন",
+      "resources": [
+        {
+          "title": "Past Tense Verbs (-dı/-di)",
+          "url": "https://www.turkishtextbook.com/lesson/past-tense-verbs/",
+          "source": "Turkish Textbook",
+          "summary": "-dı/-di/-du/-dü ও -tı/-ti বাছাইয়ের নিয়ম।",
+          "type": "guide"
+        },
+        {
+          "title": "The Definite Past -DI (Witnessed)",
+          "url": "https://elon.io/grammar/turkish/verbs/past-di",
+          "source": "Elon.io",
+          "summary": "নিজের দেখা ঘটনার অতীত কাল, গঠন ও ব্যবহার।",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m05-i02-homework-31-di",
+      "moduleOrder": 5,
+      "itemOrder": 2,
+      "title": "Homework 31: নির্দিষ্ট অতীত কাল -di গঠন — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "Past Tense Verbs (-dı/-di)",
+          "url": "https://www.turkishtextbook.com/lesson/past-tense-verbs/",
+          "source": "Turkish Textbook",
+          "summary": "-dı/-di/-du/-dü ও -tı/-ti বাছাইয়ের নিয়ম।",
+          "type": "guide"
+        },
+        {
+          "title": "Turkish Verb Conjugator",
+          "url": "https://cooljugator.com/tr",
+          "source": "Cooljugator",
+          "summary": "একটি ক্রিয়া লিখুন, সব কাল ও ব্যক্তির রূপ দেখে নিজের বাক্য মেলান।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m05-i03-day-32",
+      "moduleOrder": 5,
+      "itemOrder": 3,
+      "title": "Class 32: অতীতকালের ব্যক্তিগত প্রত্যয় ও স্বরসঙ্গতি",
+      "resources": [
+        {
+          "title": "Type 2 Endings (-m set)",
+          "url": "https://elon.io/grammar/turkish/verbs/personal-endings-type2",
+          "source": "Elon.io",
+          "summary": "অতীত কালের ছোট প্রত্যয় -m, -n, -k, -niz-এর ছক।",
+          "type": "guide"
+        },
+        {
+          "title": "Definite Past",
+          "url": "https://turkishteatime.com/turkish-grammar-guide/definite-past/",
+          "source": "Turkish Tea Time",
+          "summary": "সব ব্যক্তির জন্য -di রূপ এক ছকে।",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m05-i04-homework-32",
+      "moduleOrder": 5,
+      "itemOrder": 4,
+      "title": "Homework 32: অতীতকালের ব্যক্তিগত প্রত্যয় ও স্বরসঙ্গতি — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "Type 2 Endings (-m set)",
+          "url": "https://elon.io/grammar/turkish/verbs/personal-endings-type2",
+          "source": "Elon.io",
+          "summary": "অতীত কালের ছোট প্রত্যয় -m, -n, -k, -niz-এর ছক।",
+          "type": "guide"
+        },
+        {
+          "title": "Turkish Verb Conjugator",
+          "url": "https://cooljugator.com/tr",
+          "source": "Cooljugator",
+          "summary": "একটি ক্রিয়া লিখুন, সব কাল ও ব্যক্তির রূপ দেখে নিজের বাক্য মেলান।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m05-i05-day-33-medi",
+      "moduleOrder": 5,
+      "itemOrder": 5,
+      "title": "Class 33: অতীত নেতিবাচক -medi ও প্রশ্ন",
+      "resources": [
+        {
+          "title": "Definite Past: Full Paradigm and Hardening",
+          "url": "https://elon.io/grammar/turkish/verbs/past-di-paradigm",
+          "source": "Elon.io",
+          "summary": "হ্যাঁ, না (-medi) ও প্রশ্ন (-di mi?) রূপের পূর্ণ ছক।",
+          "type": "guide"
+        },
+        {
+          "title": "Seen Past Tense",
+          "url": "https://en.wikibooks.org/wiki/Turkish/Seen_Past_Tense",
+          "source": "Wikibooks",
+          "summary": "না-বোধক ও প্রশ্নসহ অতীত কালের দীর্ঘ পাঠ।",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m05-i06-homework-33-medi",
+      "moduleOrder": 5,
+      "itemOrder": 6,
+      "title": "Homework 33: অতীত নেতিবাচক -medi ও প্রশ্ন — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "Definite Past: Full Paradigm and Hardening",
+          "url": "https://elon.io/grammar/turkish/verbs/past-di-paradigm",
+          "source": "Elon.io",
+          "summary": "হ্যাঁ, না (-medi) ও প্রশ্ন (-di mi?) রূপের পূর্ণ ছক।",
+          "type": "guide"
+        },
+        {
+          "title": "Turkish Verb Conjugator",
+          "url": "https://cooljugator.com/tr",
+          "source": "Cooljugator",
+          "summary": "একটি ক্রিয়া লিখুন, সব কাল ও ব্যক্তির রূপ দেখে নিজের বাক্য মেলান।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m05-i07-day-34-dun-gecen-hafta-once",
+      "moduleOrder": 5,
+      "itemOrder": 7,
+      "title": "Class 34: সময়ের শব্দ: dün, geçen hafta, önce",
+      "resources": [
+        {
+          "title": "Time Adverbs",
+          "url": "https://elon.io/grammar/turkish/adverbs/time-adverbs",
+          "source": "Elon.io",
+          "summary": "dün, bugün, geçen hafta-র মতো সময়ের শব্দ বাক্যে কোথায় বসে।",
+          "type": "guide"
+        },
+        {
+          "title": "Before and After: önce / sonra in Time",
+          "url": "https://elon.io/grammar/turkish/postpositions/once-sonra",
+          "source": "Elon.io",
+          "summary": "\"তিন দিন আগে\", \"ক্লাসের পরে\" বলার নিয়ম।",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m05-i08-homework-34-dun-gecen-hafta-once",
+      "moduleOrder": 5,
+      "itemOrder": 8,
+      "title": "Homework 34: সময়ের শব্দ: dün, geçen hafta, önce — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "Time Adverbs",
+          "url": "https://elon.io/grammar/turkish/adverbs/time-adverbs",
+          "source": "Elon.io",
+          "summary": "dün, bugün, geçen hafta-র মতো সময়ের শব্দ বাক্যে কোথায় বসে।",
+          "type": "guide"
+        },
+        {
+          "title": "YouGlish: Turkish",
+          "url": "https://youglish.com/turkish",
+          "source": "YouGlish",
+          "summary": "একটি শব্দ লিখুন, আসল ভিডিওতে মানুষ কীভাবে বলে তা শুনুন।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m05-i09-day-35",
+      "moduleOrder": 5,
+      "itemOrder": 9,
+      "title": "Class 35: গত দিন ও ঘটনা বর্ণনা",
+      "resources": [
+        {
+          "title": "Personal Anecdote: First-Person Narrative (B1)",
+          "url": "https://elon.io/grammar/turkish/annotated/monologue-story",
+          "source": "Elon.io",
+          "summary": "নিজের একটি ঘটনা বলার পূর্ণ নমুনা, ব্যাখ্যাসহ।",
+          "type": "guide"
+        },
+        {
+          "title": "Story: Caught in the Rain",
+          "url": "https://www.turkishtextbook.com/lesson/story-caught-in-the-rain/",
+          "source": "Turkish Textbook",
+          "summary": "আসল মানুষের মুখে ছোট গল্প, অডিও ও ইংরেজি অনুবাদসহ।",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m05-i10-homework-35",
+      "moduleOrder": 5,
+      "itemOrder": 10,
+      "title": "Homework 35: গত দিন ও ঘটনা বর্ণনা — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "Personal Anecdote: First-Person Narrative (B1)",
+          "url": "https://elon.io/grammar/turkish/annotated/monologue-story",
+          "source": "Elon.io",
+          "summary": "নিজের একটি ঘটনা বলার পূর্ণ নমুনা, ব্যাখ্যাসহ।",
+          "type": "guide"
+        },
+        {
+          "title": "Turkish Verb Conjugator",
+          "url": "https://cooljugator.com/tr",
+          "source": "Cooljugator",
+          "summary": "একটি ক্রিয়া লিখুন, সব কাল ও ব্যক্তির রূপ দেখে নিজের বাক্য মেলান।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m05-i11-day-36-sonra-once-bu-yuzden",
+      "moduleOrder": 5,
+      "itemOrder": 11,
+      "title": "Class 36: গল্পের সংযোগ: sonra, önce, bu yüzden",
+      "resources": [
+        {
+          "title": "Storytelling Connectives: derken, o sırada, bir de baktım ki",
+          "url": "https://elon.io/grammar/turkish/discourse/storytelling-connectives",
+          "source": "Elon.io",
+          "summary": "sonra, derken, o sırada দিয়ে গল্প এগিয়ে নেওয়া।",
+          "type": "guide"
+        },
+        {
+          "title": "After: sonra, -dıktan sonra",
+          "url": "https://www.turkishtextbook.com/lesson/after-sonra/",
+          "source": "Turkish Textbook",
+          "summary": "\"এর পরে\" ও \"করার পরে\" বলার গঠন।",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m05-i12-homework-36-sonra-once-bu-yuzden",
+      "moduleOrder": 5,
+      "itemOrder": 12,
+      "title": "Homework 36: গল্পের সংযোগ: sonra, önce, bu yüzden — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "Storytelling Connectives: derken, o sırada, bir de baktım ki",
+          "url": "https://elon.io/grammar/turkish/discourse/storytelling-connectives",
+          "source": "Elon.io",
+          "summary": "sonra, derken, o sırada দিয়ে গল্প এগিয়ে নেওয়া।",
+          "type": "guide"
+        },
+        {
+          "title": "Turkish Keyboard",
+          "url": "https://www.lexilogos.com/keyboard/turkish.htm",
+          "source": "Lexilogos",
+          "summary": "ç, ğ, ı, ö, ş, ü সহ তুর্কি লেখা ব্রাউজারেই লিখে কপি করুন।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m05-i13-day-37",
+      "moduleOrder": 5,
+      "itemOrder": 13,
+      "title": "Class 37: অতীতকাল দিয়ে গল্প বলা",
+      "resources": [
+        {
+          "title": "Story: Late for Supper",
+          "url": "https://www.turkishtextbook.com/lesson/story-late-for-supper/",
+          "source": "Turkish Textbook",
+          "summary": "পরিবারের একটি ঘটনা শুনে বোঝার গল্প, অনুবাদসহ।",
+          "type": "guide"
+        },
+        {
+          "title": "Personal Anecdote: First-Person Narrative (B1)",
+          "url": "https://elon.io/grammar/turkish/annotated/monologue-story",
+          "source": "Elon.io",
+          "summary": "নিজের একটি ঘটনা বলার পূর্ণ নমুনা, ব্যাখ্যাসহ।",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m05-i14-homework-37",
+      "moduleOrder": 5,
+      "itemOrder": 14,
+      "title": "Homework 37: অতীতকাল দিয়ে গল্প বলা — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "Story: Late for Supper",
+          "url": "https://www.turkishtextbook.com/lesson/story-late-for-supper/",
+          "source": "Turkish Textbook",
+          "summary": "পরিবারের একটি ঘটনা শুনে বোঝার গল্প, অনুবাদসহ।",
+          "type": "guide"
+        },
+        {
+          "title": "YouGlish: Turkish",
+          "url": "https://youglish.com/turkish",
+          "source": "YouGlish",
+          "summary": "একটি শব্দ লিখুন, আসল ভিডিওতে মানুষ কীভাবে বলে তা শুনুন।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m06-i01-day-38-mis",
+      "moduleOrder": 6,
+      "itemOrder": 1,
+      "title": "Class 38: অপ্রত্যক্ষ অতীত -miş গঠন ও ব্যবহার",
+      "resources": [
+        {
+          "title": "Reported Past Tense (-miş)",
+          "url": "https://fluentinturkish.com/grammar/mis-past-reported-past-tense",
+          "source": "Fluent in Turkish",
+          "summary": "শোনা বা পরে জানা ঘটনার -miş কাল গঠন।",
+          "type": "guide"
+        },
+        {
+          "title": "Beginner -mış/-miş Forms",
+          "url": "https://www.turkishtextbook.com/lesson/beginner-mis-forms/",
+          "source": "Turkish Textbook",
+          "summary": "-miş শুরু করার সহজ পাঠ, উদাহরণসহ।",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m06-i02-homework-38-mis",
+      "moduleOrder": 6,
+      "itemOrder": 2,
+      "title": "Homework 38: অপ্রত্যক্ষ অতীত -miş গঠন ও ব্যবহার — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "Reported Past Tense (-miş)",
+          "url": "https://fluentinturkish.com/grammar/mis-past-reported-past-tense",
+          "source": "Fluent in Turkish",
+          "summary": "শোনা বা পরে জানা ঘটনার -miş কাল গঠন।",
+          "type": "guide"
+        },
+        {
+          "title": "Turkish Verb Conjugator",
+          "url": "https://cooljugator.com/tr",
+          "source": "Cooljugator",
+          "summary": "একটি ক্রিয়া লিখুন, সব কাল ও ব্যক্তির রূপ দেখে নিজের বাক্য মেলান।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m06-i03-day-39",
+      "moduleOrder": 6,
+      "itemOrder": 3,
+      "title": "Class 39: শোনা বা অনুমান করা গল্প বলা",
+      "resources": [
+        {
+          "title": "Evidentiality in Narrative and Folktales",
+          "url": "https://elon.io/grammar/turkish/complex/evidential-in-narrative",
+          "source": "Elon.io",
+          "summary": "গল্প ও রূপকথায় -miş কীভাবে বর্ণনার সুর তৈরি করে।",
+          "type": "guide"
+        },
+        {
+          "title": "Folktale Excerpt: The Storytelling -mIş (B1)",
+          "url": "https://elon.io/grammar/turkish/annotated/folktale",
+          "source": "Elon.io",
+          "summary": "bir varmış bir yokmuş দিয়ে শুরু লোককথা, ব্যাখ্যাসহ।",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m06-i04-homework-39",
+      "moduleOrder": 6,
+      "itemOrder": 4,
+      "title": "Homework 39: শোনা বা অনুমান করা গল্প বলা — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "Evidentiality in Narrative and Folktales",
+          "url": "https://elon.io/grammar/turkish/complex/evidential-in-narrative",
+          "source": "Elon.io",
+          "summary": "গল্প ও রূপকথায় -miş কীভাবে বর্ণনার সুর তৈরি করে।",
+          "type": "guide"
+        },
+        {
+          "title": "Turkish Verb Conjugator",
+          "url": "https://cooljugator.com/tr",
+          "source": "Cooljugator",
+          "summary": "একটি ক্রিয়া লিখুন, সব কাল ও ব্যক্তির রূপ দেখে নিজের বাক্য মেলান।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m06-i05-day-40-di-mis",
+      "moduleOrder": 6,
+      "itemOrder": 5,
+      "title": "Class 40: অতীত -di বনাম -miş পার্থক্য",
+      "resources": [
+        {
+          "title": "-DI vs -mIş: Witnessed vs Reported Past",
+          "url": "https://elon.io/grammar/turkish/choosing/di-vs-mis",
+          "source": "Elon.io",
+          "summary": "নিজে দেখা না শোনা, কোন ক্ষেত্রে কোন কাল, পাশাপাশি তুলনা।",
+          "type": "guide"
+        },
+        {
+          "title": "Reported Past Tense",
+          "url": "https://en.wikibooks.org/wiki/Turkish/Reported_Past_Tense",
+          "source": "Wikibooks",
+          "summary": "-miş কালের পাঠ ও অনুশীলনের বাক্য।",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m06-i06-homework-40-di-mis",
+      "moduleOrder": 6,
+      "itemOrder": 6,
+      "title": "Homework 40: অতীত -di বনাম -miş পার্থক্য — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "-DI vs -mIş: Witnessed vs Reported Past",
+          "url": "https://elon.io/grammar/turkish/choosing/di-vs-mis",
+          "source": "Elon.io",
+          "summary": "নিজে দেখা না শোনা, কোন ক্ষেত্রে কোন কাল, পাশাপাশি তুলনা।",
+          "type": "guide"
+        },
+        {
+          "title": "Turkish Keyboard",
+          "url": "https://www.lexilogos.com/keyboard/turkish.htm",
+          "source": "Lexilogos",
+          "summary": "ç, ğ, ı, ö, ş, ü সহ তুর্কি লেখা ব্রাউজারেই লিখে কপি করুন।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m06-i07-day-41",
+      "moduleOrder": 6,
+      "itemOrder": 7,
+      "title": "Class 41: দৈনন্দিন তুর্কি বাগধারা ও সাংস্কৃতিক বাক্য",
+      "resources": [
+        {
+          "title": "28 Common Turkish Idioms",
+          "url": "https://lingopie.com/blog/turkish-idioms/",
+          "source": "Lingopie",
+          "summary": "রোজকার বাগধারা, আক্ষরিক অর্থ ও আসল মানে।",
+          "type": "blog"
+        },
+        {
+          "title": "Deyimler in Context (B2)",
+          "url": "https://elon.io/grammar/turkish/annotated/idioms-in-context",
+          "source": "Elon.io",
+          "summary": "বাগধারা বাক্যের ভেতরে কীভাবে বসে তার উদাহরণ।",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m06-i08-homework-41",
+      "moduleOrder": 6,
+      "itemOrder": 8,
+      "title": "Homework 41: দৈনন্দিন তুর্কি বাগধারা ও সাংস্কৃতিক বাক্য — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "28 Common Turkish Idioms",
+          "url": "https://lingopie.com/blog/turkish-idioms/",
+          "source": "Lingopie",
+          "summary": "রোজকার বাগধারা, আক্ষরিক অর্থ ও আসল মানে।",
+          "type": "blog"
+        },
+        {
+          "title": "Turkish Keyboard",
+          "url": "https://www.lexilogos.com/keyboard/turkish.htm",
+          "source": "Lexilogos",
+          "summary": "ç, ğ, ı, ö, ş, ü সহ তুর্কি লেখা ব্রাউজারেই লিখে কপি করুন।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m06-i09-day-42-phrase",
+      "moduleOrder": 6,
+      "itemOrder": 9,
+      "title": "Class 42: চা সংস্কৃতি, আতিথেয়তা ও ভদ্র phrase",
+      "resources": [
+        {
+          "title": "Tea in Turkey",
+          "url": "https://en.wikipedia.org/wiki/Tea_in_Turkey",
+          "source": "Wikipedia",
+          "summary": "তুর্কি চায়ের ইতিহাস, পরিবেশন ও সামাজিক গুরুত্ব।",
+          "type": "docs"
+        },
+        {
+          "title": "Israr: Insistence and Hospitality",
+          "url": "https://www.turkishtextbook.com/lesson/israr-insistence-in-turkey/",
+          "source": "Turkish Textbook",
+          "summary": "বারবার সাধা কেন ভদ্রতা এবং কীভাবে উত্তর দিতে হয়।",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m06-i10-homework-42-phrase",
+      "moduleOrder": 6,
+      "itemOrder": 10,
+      "title": "Homework 42: চা সংস্কৃতি, আতিথেয়তা ও ভদ্র phrase — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "Tea in Turkey",
+          "url": "https://en.wikipedia.org/wiki/Tea_in_Turkey",
+          "source": "Wikipedia",
+          "summary": "তুর্কি চায়ের ইতিহাস, পরিবেশন ও সামাজিক গুরুত্ব।",
+          "type": "docs"
+        },
+        {
+          "title": "Turkish Keyboard",
+          "url": "https://www.lexilogos.com/keyboard/turkish.htm",
+          "source": "Lexilogos",
+          "summary": "ç, ğ, ı, ö, ş, ü সহ তুর্কি লেখা ব্রাউজারেই লিখে কপি করুন।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m06-i11-day-43-professor-tou",
+      "moduleOrder": 6,
+      "itemOrder": 11,
+      "title": "Class 43: Professor Tou-এর সাথে অতীত গল্পের স্পারিং",
+      "resources": [
+        {
+          "title": "Nasrettin Hodja: Yogurt in the Lake",
+          "url": "https://www.turkishtextbook.com/lesson/nasrettin-hodja-story-yogurt-in-the-lake/",
+          "source": "Turkish Textbook",
+          "summary": "বিখ্যাত হাসির গল্প; -miş কাল শুনে চেনার জন্য ভালো।",
+          "type": "guide"
+        },
+        {
+          "title": "Evidentiality as a Stance Resource",
+          "url": "https://elon.io/grammar/turkish/pragmatics/evidentiality-discourse",
+          "source": "Elon.io",
+          "summary": "আলাপে -miş দিয়ে বিস্ময়, সন্দেহ বা দূরত্ব বোঝানো।",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m06-i12-homework-43-professor-tou",
+      "moduleOrder": 6,
+      "itemOrder": 12,
+      "title": "Homework 43: Professor Tou-এর সাথে অতীত গল্পের স্পারিং — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "Nasrettin Hodja: Yogurt in the Lake",
+          "url": "https://www.turkishtextbook.com/lesson/nasrettin-hodja-story-yogurt-in-the-lake/",
+          "source": "Turkish Textbook",
+          "summary": "বিখ্যাত হাসির গল্প; -miş কাল শুনে চেনার জন্য ভালো।",
+          "type": "guide"
+        },
+        {
+          "title": "Turkish Verb Conjugator",
+          "url": "https://cooljugator.com/tr",
+          "source": "Cooljugator",
+          "summary": "একটি ক্রিয়া লিখুন, সব কাল ও ব্যক্তির রূপ দেখে নিজের বাক্য মেলান।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m06-i13-day-44",
+      "moduleOrder": 6,
+      "itemOrder": 13,
+      "title": "Class 44: একই স্মৃতি দুই অতীত কালে বলা",
+      "resources": [
+        {
+          "title": "-DI vs -mIş: Witnessed vs Reported Past",
+          "url": "https://elon.io/grammar/turkish/choosing/di-vs-mis",
+          "source": "Elon.io",
+          "summary": "নিজে দেখা না শোনা, কোন ক্ষেত্রে কোন কাল, পাশাপাশি তুলনা।",
+          "type": "guide"
+        },
+        {
+          "title": "Turkish Past Tenses",
+          "url": "https://fluentinturkish.com/grammar/turkish-past-tenses",
+          "source": "Fluent in Turkish",
+          "summary": "সব অতীত কাল পাশাপাশি রেখে তুলনা।",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m06-i14-homework-44",
+      "moduleOrder": 6,
+      "itemOrder": 14,
+      "title": "Homework 44: একই স্মৃতি দুই অতীত কালে বলা — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "-DI vs -mIş: Witnessed vs Reported Past",
+          "url": "https://elon.io/grammar/turkish/choosing/di-vs-mis",
+          "source": "Elon.io",
+          "summary": "নিজে দেখা না শোনা, কোন ক্ষেত্রে কোন কাল, পাশাপাশি তুলনা।",
+          "type": "guide"
+        },
+        {
+          "title": "YouGlish: Turkish",
+          "url": "https://youglish.com/turkish",
+          "source": "YouGlish",
+          "summary": "একটি শব্দ লিখুন, আসল ভিডিওতে মানুষ কীভাবে বলে তা শুনুন।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m06-i15-day-45",
+      "moduleOrder": 6,
+      "itemOrder": 15,
+      "title": "Class 45: অতীত ও অপ্রত্যক্ষ কালের স্পিচ শোকেস",
+      "resources": [
+        {
+          "title": "Story: Hiding in a Tree",
+          "url": "https://www.turkishtextbook.com/lesson/story-hiding-in-a-tree/",
+          "source": "Turkish Textbook",
+          "summary": "ছোটবেলার স্মৃতি শোনার গল্প, অনুবাদসহ।",
+          "type": "guide"
+        },
+        {
+          "title": "Turkish Past Tenses",
+          "url": "https://fluentinturkish.com/grammar/turkish-past-tenses",
+          "source": "Fluent in Turkish",
+          "summary": "সব অতীত কাল পাশাপাশি রেখে তুলনা।",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m06-i16-homework-45",
+      "moduleOrder": 6,
+      "itemOrder": 16,
+      "title": "Homework 45: অতীত ও অপ্রত্যক্ষ কালের স্পিচ শোকেস — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "Story: Hiding in a Tree",
+          "url": "https://www.turkishtextbook.com/lesson/story-hiding-in-a-tree/",
+          "source": "Turkish Textbook",
+          "summary": "ছোটবেলার স্মৃতি শোনার গল্প, অনুবাদসহ।",
+          "type": "guide"
+        },
+        {
+          "title": "Sesli Sözlük: Turkish Dictionary",
+          "url": "https://www.seslisozluk.net/en/",
+          "source": "Sesli Sözlük",
+          "summary": "শব্দের ইংরেজি অর্থ, উচ্চারণ ও উদাহরণ মেলান।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m06-i18-portfolio-03",
+      "moduleOrder": 6,
+      "itemOrder": 18,
+      "title": "Portfolio 03: তুর্কি অতীতকাল গল্প বলার শোকেস",
+      "resources": [
+        {
+          "title": "Vocaroo: অনলাইন ভয়েস রেকর্ডার",
+          "url": "https://vocaroo.com/",
+          "source": "Vocaroo",
+          "summary": "অ্যাকাউন্ট ছাড়াই ব্রাউজারে রেকর্ড করুন, তারপর লিংকটি এখানে জমা দিন।",
+          "type": "docs"
+        },
+        {
+          "title": "YouGlish: Turkish",
+          "url": "https://youglish.com/turkish",
+          "source": "YouGlish",
+          "summary": "একটি শব্দ লিখুন, আসল ভিডিওতে মানুষ কীভাবে বলে তা শুনুন।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m07-i01-day-46-ecek-acak",
+      "moduleOrder": 7,
+      "itemOrder": 1,
+      "title": "Class 46: ভবিষ্যৎ কাল -ecek/-acak গঠন",
+      "resources": [
+        {
+          "title": "Future Tense",
+          "url": "https://fluentinturkish.com/grammar/future-tense",
+          "source": "Fluent in Turkish",
+          "summary": "-ecek/-acak গঠন, না-বোধক ও প্রশ্ন।",
+          "type": "guide"
+        },
+        {
+          "title": "Future Tense (-acak/-ecek)",
+          "url": "https://www.turkishtextbook.com/lesson/future-tense-acak-ecek/",
+          "source": "Turkish Textbook",
+          "summary": "ব্যতিক্রমী ক্রিয়াসহ ভবিষ্যৎ কালের পাঠ।",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m07-i02-homework-46-ecek-acak",
+      "moduleOrder": 7,
+      "itemOrder": 2,
+      "title": "Homework 46: ভবিষ্যৎ কাল -ecek/-acak গঠন — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "Future Tense",
+          "url": "https://fluentinturkish.com/grammar/future-tense",
+          "source": "Fluent in Turkish",
+          "summary": "-ecek/-acak গঠন, না-বোধক ও প্রশ্ন।",
+          "type": "guide"
+        },
+        {
+          "title": "Turkish Verb Conjugator",
+          "url": "https://cooljugator.com/tr",
+          "source": "Cooljugator",
+          "summary": "একটি ক্রিয়া লিখুন, সব কাল ও ব্যক্তির রূপ দেখে নিজের বাক্য মেলান।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m07-i03-day-47",
+      "moduleOrder": 7,
+      "itemOrder": 3,
+      "title": "Class 47: ভবিষ্যৎ ব্যক্তিগত প্রত্যয় ও সময়সূচক",
+      "resources": [
+        {
+          "title": "Future: Full Paradigm and Softening",
+          "url": "https://elon.io/grammar/turkish/verbs/future-paradigm",
+          "source": "Elon.io",
+          "summary": "gideceğim, gideceksin-সহ পূর্ণ ছক; k থেকে ğ বদল।",
+          "type": "guide"
+        },
+        {
+          "title": "Future",
+          "url": "https://turkishteatime.com/turkish-grammar-guide/future/",
+          "source": "Turkish Tea Time",
+          "summary": "সব ব্যক্তির ভবিষ্যৎ রূপ এক ছকে।",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m07-i04-homework-47",
+      "moduleOrder": 7,
+      "itemOrder": 4,
+      "title": "Homework 47: ভবিষ্যৎ ব্যক্তিগত প্রত্যয় ও সময়সূচক — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "Future: Full Paradigm and Softening",
+          "url": "https://elon.io/grammar/turkish/verbs/future-paradigm",
+          "source": "Elon.io",
+          "summary": "gideceğim, gideceksin-সহ পূর্ণ ছক; k থেকে ğ বদল।",
+          "type": "guide"
+        },
+        {
+          "title": "Turkish Verb Conjugator",
+          "url": "https://cooljugator.com/tr",
+          "source": "Cooljugator",
+          "summary": "একটি ক্রিয়া লিখুন, সব কাল ও ব্যক্তির রূপ দেখে নিজের বাক্য মেলান।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m07-i05-day-48",
+      "moduleOrder": 7,
+      "itemOrder": 5,
+      "title": "Class 48: পরিকল্পনা ও আমন্ত্রণ করা",
+      "resources": [
+        {
+          "title": "Dialogue: Making Plans (B1)",
+          "url": "https://elon.io/grammar/turkish/annotated/dialogue-plans",
+          "source": "Elon.io",
+          "summary": "সপ্তাহান্তের পরিকল্পনা নিয়ে সংলাপ, ব্যাখ্যাসহ।",
+          "type": "guide"
+        },
+        {
+          "title": "Invitations and Offers",
+          "url": "https://elon.io/grammar/turkish/expressions/invitations-offers",
+          "source": "Elon.io",
+          "summary": "দাওয়াত দেওয়া, রাজি হওয়া ও ভদ্রভাবে না বলা।",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m07-i06-homework-48",
+      "moduleOrder": 7,
+      "itemOrder": 6,
+      "title": "Homework 48: পরিকল্পনা ও আমন্ত্রণ করা — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "Dialogue: Making Plans (B1)",
+          "url": "https://elon.io/grammar/turkish/annotated/dialogue-plans",
+          "source": "Elon.io",
+          "summary": "সপ্তাহান্তের পরিকল্পনা নিয়ে সংলাপ, ব্যাখ্যাসহ।",
+          "type": "guide"
+        },
+        {
+          "title": "YouGlish: Turkish",
+          "url": "https://youglish.com/turkish",
+          "source": "YouGlish",
+          "summary": "একটি শব্দ লিখুন, আসল ভিডিওতে মানুষ কীভাবে বলে তা শুনুন।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m07-i07-day-49",
+      "moduleOrder": 7,
+      "itemOrder": 7,
+      "title": "Class 49: টিকিট ও রিজার্ভেশনের বাক্য",
+      "resources": [
+        {
+          "title": "Buying Tickets and Traveling",
+          "url": "https://elon.io/grammar/turkish/expressions/transport-tickets",
+          "source": "Elon.io",
+          "summary": "টিকিট কেনা, আসন ও সময় জানার বাক্য।",
+          "type": "guide"
+        },
+        {
+          "title": "Turkish Phrasebook: Bus and Train",
+          "url": "https://en.wikivoyage.org/wiki/Turkish_phrasebook#Bus_and_train",
+          "source": "Wikivoyage",
+          "summary": "বাস ও ট্রেনের টিকিট নিয়ে দ্রুত দেখার তালিকা।",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m07-i08-homework-49",
+      "moduleOrder": 7,
+      "itemOrder": 8,
+      "title": "Homework 49: টিকিট ও রিজার্ভেশনের বাক্য — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "Buying Tickets and Traveling",
+          "url": "https://elon.io/grammar/turkish/expressions/transport-tickets",
+          "source": "Elon.io",
+          "summary": "টিকিট কেনা, আসন ও সময় জানার বাক্য।",
+          "type": "guide"
+        },
+        {
+          "title": "Turkish Keyboard",
+          "url": "https://www.lexilogos.com/keyboard/turkish.htm",
+          "source": "Lexilogos",
+          "summary": "ç, ğ, ı, ö, ş, ü সহ তুর্কি লেখা ব্রাউজারেই লিখে কপি করুন।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m07-i09-day-50-rica-ederim-lutfen",
+      "moduleOrder": 7,
+      "itemOrder": 9,
+      "title": "Class 50: আনুষ্ঠানিক অনুরোধ: rica ederim, lütfen",
+      "resources": [
+        {
+          "title": "Making Polite Requests",
+          "url": "https://elon.io/grammar/turkish/pragmatics/requests-politeness",
+          "source": "Elon.io",
+          "summary": "অনুরোধের ভদ্রতার ধাপ, সাধারণ থেকে আনুষ্ঠানিক।",
+          "type": "guide"
+        },
+        {
+          "title": "Softening Requests: acaba, rica etsem, -DIr",
+          "url": "https://elon.io/grammar/turkish/pragmatics/softening-rica-acaba",
+          "source": "Elon.io",
+          "summary": "rica etsem, acaba, lütfen দিয়ে কথা নরম করা।",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m07-i10-homework-50-rica-ederim-lutfen",
+      "moduleOrder": 7,
+      "itemOrder": 10,
+      "title": "Homework 50: আনুষ্ঠানিক অনুরোধ: rica ederim, lütfen — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "Making Polite Requests",
+          "url": "https://elon.io/grammar/turkish/pragmatics/requests-politeness",
+          "source": "Elon.io",
+          "summary": "অনুরোধের ভদ্রতার ধাপ, সাধারণ থেকে আনুষ্ঠানিক।",
+          "type": "guide"
+        },
+        {
+          "title": "Turkish Verb Conjugator",
+          "url": "https://cooljugator.com/tr",
+          "source": "Cooljugator",
+          "summary": "একটি ক্রিয়া লিখুন, সব কাল ও ব্যক্তির রূপ দেখে নিজের বাক্য মেলান।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m07-i11-day-51",
+      "moduleOrder": 7,
+      "itemOrder": 11,
+      "title": "Class 51: হোটেল ও বিমানবন্দরের সংলাপ",
+      "resources": [
+        {
+          "title": "Hotels and Accommodation",
+          "url": "https://elon.io/grammar/turkish/expressions/hotel-accommodation",
+          "source": "Elon.io",
+          "summary": "চেক-ইন, রুম ও সমস্যা জানানোর বাক্য।",
+          "type": "guide"
+        },
+        {
+          "title": "Turkish Phrasebook: Lodging",
+          "url": "https://en.wikivoyage.org/wiki/Turkish_phrasebook#Lodging",
+          "source": "Wikivoyage",
+          "summary": "রুম খোঁজা ও দাম জানার বাক্যের তালিকা।",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m07-i12-homework-51",
+      "moduleOrder": 7,
+      "itemOrder": 12,
+      "title": "Homework 51: হোটেল ও বিমানবন্দরের সংলাপ — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "Hotels and Accommodation",
+          "url": "https://elon.io/grammar/turkish/expressions/hotel-accommodation",
+          "source": "Elon.io",
+          "summary": "চেক-ইন, রুম ও সমস্যা জানানোর বাক্য।",
+          "type": "guide"
+        },
+        {
+          "title": "Vocaroo: অনলাইন ভয়েস রেকর্ডার",
+          "url": "https://vocaroo.com/",
+          "source": "Vocaroo",
+          "summary": "অ্যাকাউন্ট ছাড়াই ব্রাউজারে রেকর্ড করুন, তারপর লিংকটি এখানে জমা দিন।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m07-i13-day-52",
+      "moduleOrder": 7,
+      "itemOrder": 13,
+      "title": "Class 52: ভবিষ্যৎ পরিকল্পনার রোলপ্লে ও ভ্রমণসূচি",
+      "resources": [
+        {
+          "title": "Future Tense",
+          "url": "https://en.wikibooks.org/wiki/Turkish/Future_Tense",
+          "source": "Wikibooks",
+          "summary": "ভবিষ্যৎ কালের দীর্ঘ পাঠ ও অনুশীলনের বাক্য।",
+          "type": "guide"
+        },
+        {
+          "title": "Turkish Phrasebook: Taxi",
+          "url": "https://en.wikivoyage.org/wiki/Turkish_phrasebook#Taxi",
+          "source": "Wikivoyage",
+          "summary": "ট্যাক্সিতে গন্তব্য ও ভাড়া বলার বাক্য।",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m07-i14-homework-52",
+      "moduleOrder": 7,
+      "itemOrder": 14,
+      "title": "Homework 52: ভবিষ্যৎ পরিকল্পনার রোলপ্লে ও ভ্রমণসূচি — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "Future Tense",
+          "url": "https://en.wikibooks.org/wiki/Turkish/Future_Tense",
+          "source": "Wikibooks",
+          "summary": "ভবিষ্যৎ কালের দীর্ঘ পাঠ ও অনুশীলনের বাক্য।",
+          "type": "guide"
+        },
+        {
+          "title": "Sesli Sözlük: Turkish Dictionary",
+          "url": "https://www.seslisozluk.net/en/",
+          "source": "Sesli Sözlük",
+          "summary": "শব্দের ইংরেজি অর্থ, উচ্চারণ ও উদাহরণ মেলান।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m08-i01-day-53-ir-ar-r",
+      "moduleOrder": 8,
+      "itemOrder": 1,
+      "title": "Class 53: সাধারণ বর্তমান -ir/-ar/-r গঠন",
+      "resources": [
+        {
+          "title": "The Aorist (-ir/-ar/-r)",
+          "url": "https://fluentinturkish.com/grammar/aorist-tense",
+          "source": "Fluent in Turkish",
+          "summary": "সাধারণ বর্তমান গঠন এবং কোন স্বর বসে তার তালিকা।",
+          "type": "guide"
+        },
+        {
+          "title": "Simple Present Tense or Aorist",
+          "url": "https://www.turkishtextbook.com/lesson/simple-present-tense-or-aorist/",
+          "source": "Turkish Textbook",
+          "summary": "-ar/-er/-ır বাছাই ও না-বোধক -maz।",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m08-i02-homework-53-ir-ar-r",
+      "moduleOrder": 8,
+      "itemOrder": 2,
+      "title": "Homework 53: সাধারণ বর্তমান -ir/-ar/-r গঠন — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "The Aorist (-ir/-ar/-r)",
+          "url": "https://fluentinturkish.com/grammar/aorist-tense",
+          "source": "Fluent in Turkish",
+          "summary": "সাধারণ বর্তমান গঠন এবং কোন স্বর বসে তার তালিকা।",
+          "type": "guide"
+        },
+        {
+          "title": "Turkish Keyboard",
+          "url": "https://www.lexilogos.com/keyboard/turkish.htm",
+          "source": "Lexilogos",
+          "summary": "ç, ğ, ı, ö, ş, ü সহ তুর্কি লেখা ব্রাউজারেই লিখে কপি করুন।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m08-i03-day-54",
+      "moduleOrder": 8,
+      "itemOrder": 3,
+      "title": "Class 54: অভ্যাস, সাধারণ সত্য ও প্রবাদ",
+      "resources": [
+        {
+          "title": "Atasözleri II: The Gnomic Aorist (B2)",
+          "url": "https://elon.io/grammar/turkish/annotated/proverb-aorist",
+          "source": "Elon.io",
+          "summary": "প্রবাদে সাধারণ বর্তমান কেন লাগে, উদাহরণ ধরে।",
+          "type": "guide"
+        },
+        {
+          "title": "40 Turkish Proverbs (Atasözleri)",
+          "url": "https://turkishfluent.com/blog/turkish-proverbs/",
+          "source": "Turkish Fluent",
+          "summary": "ছয়টি বিষয়ে সাজানো প্রবাদ, অর্থ ও ব্যবহার।",
+          "type": "blog"
+        }
+      ]
+    },
+    {
+      "itemKey": "m08-i04-homework-54",
+      "moduleOrder": 8,
+      "itemOrder": 4,
+      "title": "Homework 54: অভ্যাস, সাধারণ সত্য ও প্রবাদ — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "Atasözleri II: The Gnomic Aorist (B2)",
+          "url": "https://elon.io/grammar/turkish/annotated/proverb-aorist",
+          "source": "Elon.io",
+          "summary": "প্রবাদে সাধারণ বর্তমান কেন লাগে, উদাহরণ ধরে।",
+          "type": "guide"
+        },
+        {
+          "title": "Turkish Verb Conjugator",
+          "url": "https://cooljugator.com/tr",
+          "source": "Cooljugator",
+          "summary": "একটি ক্রিয়া লিখুন, সব কাল ও ব্যক্তির রূপ দেখে নিজের বাক্য মেলান।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m08-i05-day-55-ebilir-misiniz",
+      "moduleOrder": 8,
+      "itemOrder": 5,
+      "title": "Class 55: ভদ্র অনুরোধ -ebilir misiniz?",
+      "resources": [
+        {
+          "title": "Ability and Possibility: -(y)Abil",
+          "url": "https://elon.io/grammar/turkish/verbs/abilitative-abil",
+          "source": "Elon.io",
+          "summary": "-ebilir দিয়ে পারা, অনুমতি ও ভদ্র অনুরোধ।",
+          "type": "guide"
+        },
+        {
+          "title": "Turkish Abilities (-abil/-ebil)",
+          "url": "https://fluentinturkish.com/grammar/turkish-abilities",
+          "source": "Fluent in Turkish",
+          "summary": "পারি, পারি না ও পারবেন কি, তিন রূপের উদাহরণ।",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m08-i06-homework-55-ebilir-misiniz",
+      "moduleOrder": 8,
+      "itemOrder": 6,
+      "title": "Homework 55: ভদ্র অনুরোধ -ebilir misiniz? — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "Ability and Possibility: -(y)Abil",
+          "url": "https://elon.io/grammar/turkish/verbs/abilitative-abil",
+          "source": "Elon.io",
+          "summary": "-ebilir দিয়ে পারা, অনুমতি ও ভদ্র অনুরোধ।",
+          "type": "guide"
+        },
+        {
+          "title": "Turkish Keyboard",
+          "url": "https://www.lexilogos.com/keyboard/turkish.htm",
+          "source": "Lexilogos",
+          "summary": "ç, ğ, ı, ö, ş, ü সহ তুর্কি লেখা ব্রাউজারেই লিখে কপি করুন।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m08-i07-day-56-ebilir-abilir",
+      "moduleOrder": 8,
+      "itemOrder": 7,
+      "title": "Class 56: সামর্থ্য/সম্ভাবনা -ebilir/-abilir",
+      "resources": [
+        {
+          "title": "Ability, Permission and Possibility",
+          "url": "https://www.turkishtextbook.com/lesson/ability-permission-and-possibility/",
+          "source": "Turkish Textbook",
+          "summary": "সামর্থ্য, অনুমতি ও সম্ভাবনার তিন ব্যবহার আলাদা করে।",
+          "type": "guide"
+        },
+        {
+          "title": "-(y)Abil vs mümkün vs olabilir: Possibility",
+          "url": "https://elon.io/grammar/turkish/choosing/abil-vs-mumkun",
+          "source": "Elon.io",
+          "summary": "-ebilir ও mümkün-এর মধ্যে কোনটি কখন।",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m08-i08-homework-56-ebilir-abilir",
+      "moduleOrder": 8,
+      "itemOrder": 8,
+      "title": "Homework 56: সামর্থ্য/সম্ভাবনা -ebilir/-abilir — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "Ability, Permission and Possibility",
+          "url": "https://www.turkishtextbook.com/lesson/ability-permission-and-possibility/",
+          "source": "Turkish Textbook",
+          "summary": "সামর্থ্য, অনুমতি ও সম্ভাবনার তিন ব্যবহার আলাদা করে।",
+          "type": "guide"
+        },
+        {
+          "title": "Turkish Keyboard",
+          "url": "https://www.lexilogos.com/keyboard/turkish.htm",
+          "source": "Lexilogos",
+          "summary": "ç, ğ, ı, ö, ş, ü সহ তুর্কি লেখা ব্রাউজারেই লিখে কপি করুন।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m08-i09-day-57-meli-mal",
+      "moduleOrder": 8,
+      "itemOrder": 9,
+      "title": "Class 57: পরামর্শ ও কর্তব্য -meli/-malı",
+      "resources": [
+        {
+          "title": "Should, Must, Need To (-malı/-meli)",
+          "url": "https://www.turkishtextbook.com/lesson/need-mali-meli/",
+          "source": "Turkish Textbook",
+          "summary": "কর্তব্য ও পরামর্শ বোঝানোর গঠন, না-বোধকসহ।",
+          "type": "guide"
+        },
+        {
+          "title": "-mAlI vs gerek vs lazım: Necessity",
+          "url": "https://elon.io/grammar/turkish/choosing/mali-vs-gerek-vs-lazim",
+          "source": "Elon.io",
+          "summary": "-malı, gerek ও lazım-এর সুরের পার্থক্য।",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m08-i10-homework-57-meli-mal",
+      "moduleOrder": 8,
+      "itemOrder": 10,
+      "title": "Homework 57: পরামর্শ ও কর্তব্য -meli/-malı — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "Should, Must, Need To (-malı/-meli)",
+          "url": "https://www.turkishtextbook.com/lesson/need-mali-meli/",
+          "source": "Turkish Textbook",
+          "summary": "কর্তব্য ও পরামর্শ বোঝানোর গঠন, না-বোধকসহ।",
+          "type": "guide"
+        },
+        {
+          "title": "YouGlish: Turkish",
+          "url": "https://youglish.com/turkish",
+          "source": "YouGlish",
+          "summary": "একটি শব্দ লিখুন, আসল ভিডিওতে মানুষ কীভাবে বলে তা শুনুন।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m08-i11-day-58-sek-sak",
+      "moduleOrder": 8,
+      "itemOrder": 11,
+      "title": "Class 58: প্রস্তাব -sek/-sak ও চলো",
+      "resources": [
+        {
+          "title": "Optative Mood (-ayım/-alım)",
+          "url": "https://www.turkishtextbook.com/lesson/optative-mood/",
+          "source": "Turkish Textbook",
+          "summary": "\"চলো যাই\" ও \"আমি করি?\" বলার রূপ।",
+          "type": "guide"
+        },
+        {
+          "title": "Suggestions and Offers",
+          "url": "https://elon.io/grammar/turkish/pragmatics/suggestions",
+          "source": "Elon.io",
+          "summary": "-sek mi?, -alım দিয়ে প্রস্তাব দেওয়া ও উত্তর।",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m08-i12-homework-58-sek-sak",
+      "moduleOrder": 8,
+      "itemOrder": 12,
+      "title": "Homework 58: প্রস্তাব -sek/-sak ও চলো — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "Optative Mood (-ayım/-alım)",
+          "url": "https://www.turkishtextbook.com/lesson/optative-mood/",
+          "source": "Turkish Textbook",
+          "summary": "\"চলো যাই\" ও \"আমি করি?\" বলার রূপ।",
+          "type": "guide"
+        },
+        {
+          "title": "Turkish Verb Conjugator",
+          "url": "https://cooljugator.com/tr",
+          "source": "Cooljugator",
+          "summary": "একটি ক্রিয়া লিখুন, সব কাল ও ব্যক্তির রূপ দেখে নিজের বাক্য মেলান।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m08-i13-day-59-bence-kat-l-yorum-kat-lm-yorum",
+      "moduleOrder": 8,
+      "itemOrder": 13,
+      "title": "Class 59: মতামত: bence, katılıyorum, katılmıyorum",
+      "resources": [
+        {
+          "title": "Giving Your Opinion: bence, sence, bana göre",
+          "url": "https://www.turkishtextbook.com/lesson/giving-opinions-bence-sence-bana-gore/",
+          "source": "Turkish Textbook",
+          "summary": "মতামত শুরু ও অন্যের মত জানতে চাওয়ার সহজ উপায়।",
+          "type": "guide"
+        },
+        {
+          "title": "Giving Opinions and Debating",
+          "url": "https://elon.io/grammar/turkish/expressions/opinions-debate",
+          "source": "Elon.io",
+          "summary": "মতামত, একমত ও ভিন্নমতের বাক্য, ভদ্রতার ধাপসহ।",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m08-i14-homework-59-bence-kat-l-yorum-kat-lm-yorum",
+      "moduleOrder": 8,
+      "itemOrder": 14,
+      "title": "Homework 59: মতামত: bence, katılıyorum, katılmıyorum — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "Giving Your Opinion: bence, sence, bana göre",
+          "url": "https://www.turkishtextbook.com/lesson/giving-opinions-bence-sence-bana-gore/",
+          "source": "Turkish Textbook",
+          "summary": "মতামত শুরু ও অন্যের মত জানতে চাওয়ার সহজ উপায়।",
+          "type": "guide"
+        },
+        {
+          "title": "YouGlish: Turkish",
+          "url": "https://youglish.com/turkish",
+          "source": "YouGlish",
+          "summary": "একটি শব্দ লিখুন, আসল ভিডিওতে মানুষ কীভাবে বলে তা শুনুন।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m08-i15-day-60",
+      "moduleOrder": 8,
+      "itemOrder": 15,
+      "title": "Class 60: সাধারণ বর্তমান ও ভদ্র কথার বিতর্ক অনুশীলন",
+      "resources": [
+        {
+          "title": "Agreeing and Disagreeing Politely",
+          "url": "https://elon.io/grammar/turkish/pragmatics/agreement-disagreement",
+          "source": "Elon.io",
+          "summary": "সম্পর্ক ঠিক রেখে একমত বা ভিন্নমত হওয়ার কৌশল।",
+          "type": "guide"
+        },
+        {
+          "title": "-(I)yor vs -(A/I)r: Now vs Generally",
+          "url": "https://elon.io/grammar/turkish/choosing/iyor-vs-ir",
+          "source": "Elon.io",
+          "summary": "-iyor ও -ir কোনটি কখন, একই বাক্যে তুলনা।",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m08-i16-homework-60",
+      "moduleOrder": 8,
+      "itemOrder": 16,
+      "title": "Homework 60: সাধারণ বর্তমান ও ভদ্র কথার বিতর্ক অনুশীলন — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "Agreeing and Disagreeing Politely",
+          "url": "https://elon.io/grammar/turkish/pragmatics/agreement-disagreement",
+          "source": "Elon.io",
+          "summary": "সম্পর্ক ঠিক রেখে একমত বা ভিন্নমত হওয়ার কৌশল।",
+          "type": "guide"
+        },
+        {
+          "title": "YouGlish: Turkish",
+          "url": "https://youglish.com/turkish",
+          "source": "YouGlish",
+          "summary": "একটি শব্দ লিখুন, আসল ভিডিওতে মানুষ কীভাবে বলে তা শুনুন।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m08-i18-portfolio-04",
+      "moduleOrder": 8,
+      "itemOrder": 18,
+      "title": "Portfolio 04: তুর্কি ভদ্র অনুরোধ, পরামর্শ ও মতামতের বক্তব্য",
+      "resources": [
+        {
+          "title": "Vocaroo: অনলাইন ভয়েস রেকর্ডার",
+          "url": "https://vocaroo.com/",
+          "source": "Vocaroo",
+          "summary": "অ্যাকাউন্ট ছাড়াই ব্রাউজারে রেকর্ড করুন, তারপর লিংকটি এখানে জমা দিন।",
+          "type": "docs"
+        },
+        {
+          "title": "YouGlish: Turkish",
+          "url": "https://youglish.com/turkish",
+          "source": "YouGlish",
+          "summary": "একটি শব্দ লিখুন, আসল ভিডিওতে মানুষ কীভাবে বলে তা শুনুন।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m09-i01-day-61-mek-mak",
+      "moduleOrder": 9,
+      "itemOrder": 1,
+      "title": "Class 61: ক্রিয়াবাচক বিশেষ্য -mek/-mak",
+      "resources": [
+        {
+          "title": "The Infinitive as a Noun: -mAk",
+          "url": "https://elon.io/grammar/turkish/non-finite/verbal-noun-mak",
+          "source": "Elon.io",
+          "summary": "\"পড়া\", \"যাওয়া\" অর্থে -mek/-mak-এর ব্যবহার।",
+          "type": "guide"
+        },
+        {
+          "title": "Infinitive",
+          "url": "https://en.wikibooks.org/wiki/Turkish/Infinitive",
+          "source": "Wikibooks",
+          "summary": "-mek/-mak দিয়ে বাক্য বানানোর পাঠ।",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m09-i02-homework-61-mek-mak",
+      "moduleOrder": 9,
+      "itemOrder": 2,
+      "title": "Homework 61: ক্রিয়াবাচক বিশেষ্য -mek/-mak — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "The Infinitive as a Noun: -mAk",
+          "url": "https://elon.io/grammar/turkish/non-finite/verbal-noun-mak",
+          "source": "Elon.io",
+          "summary": "\"পড়া\", \"যাওয়া\" অর্থে -mek/-mak-এর ব্যবহার।",
+          "type": "guide"
+        },
+        {
+          "title": "Turkish Verb Conjugator",
+          "url": "https://cooljugator.com/tr",
+          "source": "Cooljugator",
+          "summary": "একটি ক্রিয়া লিখুন, সব কাল ও ব্যক্তির রূপ দেখে নিজের বাক্য মেলান।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m09-i03-day-62-me-ma",
+      "moduleOrder": 9,
+      "itemOrder": 3,
+      "title": "Class 62: ক্রিয়াবাচক বিশেষ্য -me/-ma ও ইচ্ছা",
+      "resources": [
+        {
+          "title": "The Action Nominal -mA",
+          "url": "https://elon.io/grammar/turkish/non-finite/verbal-noun-ma",
+          "source": "Elon.io",
+          "summary": "\"আমি চাই তুমি আসো\" ধরনের বাক্যে -me/-ma।",
+          "type": "guide"
+        },
+        {
+          "title": "-mA vs -mAk vs -(y)Iş: Which Nominalization",
+          "url": "https://elon.io/grammar/turkish/choosing/ma-vs-mak-vs-is",
+          "source": "Elon.io",
+          "summary": "-ma, -mak ও -ış কোনটি কখন বসে তার তুলনা।",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m09-i04-homework-62-me-ma",
+      "moduleOrder": 9,
+      "itemOrder": 4,
+      "title": "Homework 62: ক্রিয়াবাচক বিশেষ্য -me/-ma ও ইচ্ছা — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "The Action Nominal -mA",
+          "url": "https://elon.io/grammar/turkish/non-finite/verbal-noun-ma",
+          "source": "Elon.io",
+          "summary": "\"আমি চাই তুমি আসো\" ধরনের বাক্যে -me/-ma।",
+          "type": "guide"
+        },
+        {
+          "title": "Turkish Keyboard",
+          "url": "https://www.lexilogos.com/keyboard/turkish.htm",
+          "source": "Lexilogos",
+          "summary": "ç, ğ, ı, ö, ş, ü সহ তুর্কি লেখা ব্রাউজারেই লিখে কপি করুন।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m09-i05-day-63-en-an",
+      "moduleOrder": 9,
+      "itemOrder": 5,
+      "title": "Class 63: সম্পর্কবাচক কৃদন্ত -en/-an",
+      "resources": [
+        {
+          "title": "Relative Clauses Using -an/-en",
+          "url": "https://www.turkishtextbook.com/lesson/relative-clauses-using-an-en-yan-yen/",
+          "source": "Turkish Textbook",
+          "summary": "\"যে লোকটি আসছে\" ধরনের বাক্যাংশ বানানোর পাঠ।",
+          "type": "guide"
+        },
+        {
+          "title": "Participles in Turkish",
+          "url": "https://fluentinturkish.com/grammar/participles-in-turkish",
+          "source": "Fluent in Turkish",
+          "summary": "সব ধরনের কৃদন্ত এক জায়গায়, উদাহরণসহ।",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m09-i06-homework-63-en-an",
+      "moduleOrder": 9,
+      "itemOrder": 6,
+      "title": "Homework 63: সম্পর্কবাচক কৃদন্ত -en/-an — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "Relative Clauses Using -an/-en",
+          "url": "https://www.turkishtextbook.com/lesson/relative-clauses-using-an-en-yan-yen/",
+          "source": "Turkish Textbook",
+          "summary": "\"যে লোকটি আসছে\" ধরনের বাক্যাংশ বানানোর পাঠ।",
+          "type": "guide"
+        },
+        {
+          "title": "Turkish Keyboard",
+          "url": "https://www.lexilogos.com/keyboard/turkish.htm",
+          "source": "Lexilogos",
+          "summary": "ç, ğ, ı, ö, ş, ü সহ তুর্কি লেখা ব্রাউজারেই লিখে কপি করুন।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m09-i07-day-64-digi-d-g",
+      "moduleOrder": 9,
+      "itemOrder": 7,
+      "title": "Class 64: কৃদন্ত -diği/-dığı গঠন",
+      "resources": [
+        {
+          "title": "The Object/Factive Participle -DIK",
+          "url": "https://elon.io/grammar/turkish/verbs/participle-dik",
+          "source": "Elon.io",
+          "summary": "\"আমি যে বইটা পড়েছি\" বলতে -dığı গঠনের নিয়ম।",
+          "type": "guide"
+        },
+        {
+          "title": "Word Order Inside Relative Clauses",
+          "url": "https://elon.io/grammar/turkish/non-finite/relative-clause-word-order",
+          "source": "Elon.io",
+          "summary": "বর্ণনার অংশ সবসময় বিশেষ্যের আগে বসে; ক্রম ধরে দেখানো।",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m09-i08-homework-64-digi-d-g",
+      "moduleOrder": 9,
+      "itemOrder": 8,
+      "title": "Homework 64: কৃদন্ত -diği/-dığı গঠন — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "The Object/Factive Participle -DIK",
+          "url": "https://elon.io/grammar/turkish/verbs/participle-dik",
+          "source": "Elon.io",
+          "summary": "\"আমি যে বইটা পড়েছি\" বলতে -dığı গঠনের নিয়ম।",
+          "type": "guide"
+        },
+        {
+          "title": "Sesli Sözlük: Turkish Dictionary",
+          "url": "https://www.seslisozluk.net/en/",
+          "source": "Sesli Sözlük",
+          "summary": "শব্দের ইংরেজি অর্থ, উচ্চারণ ও উদাহরণ মেলান।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m09-i09-day-65",
+      "moduleOrder": 9,
+      "itemOrder": 9,
+      "title": "Class 65: জটিল বাক্য জোড়া দেওয়ার অনুশীলন",
+      "resources": [
+        {
+          "title": "Conjunctions",
+          "url": "https://fluentinturkish.com/grammar/conjunctions",
+          "source": "Fluent in Turkish",
+          "summary": "ve, ama, çünkü, ya da দিয়ে বাক্য জোড়া।",
+          "type": "guide"
+        },
+        {
+          "title": "Converbs: Linking Clauses by Suffix",
+          "url": "https://elon.io/grammar/turkish/non-finite/converbs-overview",
+          "source": "Elon.io",
+          "summary": "-ip, -ince, -ken দিয়ে দুই বাক্য এক করার মানচিত্র।",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m09-i10-homework-65",
+      "moduleOrder": 9,
+      "itemOrder": 10,
+      "title": "Homework 65: জটিল বাক্য জোড়া দেওয়ার অনুশীলন — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "Conjunctions",
+          "url": "https://fluentinturkish.com/grammar/conjunctions",
+          "source": "Fluent in Turkish",
+          "summary": "ve, ama, çünkü, ya da দিয়ে বাক্য জোড়া।",
+          "type": "guide"
+        },
+        {
+          "title": "Vocaroo: অনলাইন ভয়েস রেকর্ডার",
+          "url": "https://vocaroo.com/",
+          "source": "Vocaroo",
+          "summary": "অ্যাকাউন্ট ছাড়াই ব্রাউজারে রেকর্ড করুন, তারপর লিংকটি এখানে জমা দিন।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m09-i11-day-66",
+      "moduleOrder": 9,
+      "itemOrder": 11,
+      "title": "Class 66: ছোট তুর্কি অনুচ্ছেদ জোরে পড়া",
+      "resources": [
+        {
+          "title": "Short Story: A Village Teacher's Journal",
+          "url": "https://www.turkishtextbook.com/lesson/short-story-a-village-teachers-journal/",
+          "source": "Turkish Textbook",
+          "summary": "জোরে পড়ার জন্য ছোট গল্প, অনুবাদসহ।",
+          "type": "guide"
+        },
+        {
+          "title": "Annotated Recipe: The Impersonal Passive (A2)",
+          "url": "https://elon.io/grammar/turkish/annotated/recipe",
+          "source": "Elon.io",
+          "summary": "ছোট, স্পষ্ট বাক্যে লেখা রেসিপি; পড়ার গতি বাড়াতে ভালো।",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m09-i12-homework-66",
+      "moduleOrder": 9,
+      "itemOrder": 12,
+      "title": "Homework 66: ছোট তুর্কি অনুচ্ছেদ জোরে পড়া — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "Short Story: A Village Teacher's Journal",
+          "url": "https://www.turkishtextbook.com/lesson/short-story-a-village-teachers-journal/",
+          "source": "Turkish Textbook",
+          "summary": "জোরে পড়ার জন্য ছোট গল্প, অনুবাদসহ।",
+          "type": "guide"
+        },
+        {
+          "title": "Sesli Sözlük: Turkish Dictionary",
+          "url": "https://www.seslisozluk.net/en/",
+          "source": "Sesli Sözlük",
+          "summary": "শব্দের ইংরেজি অর্থ, উচ্চারণ ও উদাহরণ মেলান।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m09-i13-day-67",
+      "moduleOrder": 9,
+      "itemOrder": 13,
+      "title": "Class 67: বাক্য-জটিলতা স্পিকিং ড্রিল",
+      "resources": [
+        {
+          "title": "-(y)Ip vs ve: Linking Verbs",
+          "url": "https://elon.io/grammar/turkish/choosing/ip-vs-ve",
+          "source": "Elon.io",
+          "summary": "ve-র বদলে -ip দিয়ে বাক্য মসৃণ করা।",
+          "type": "guide"
+        },
+        {
+          "title": "Converbs",
+          "url": "https://en.wikibooks.org/wiki/Turkish/Converbs",
+          "source": "Wikibooks",
+          "summary": "ক্রিয়া জুড়ে লম্বা বাক্য বানানোর পাঠ ও উদাহরণ।",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m09-i14-homework-67",
+      "moduleOrder": 9,
+      "itemOrder": 14,
+      "title": "Homework 67: বাক্য-জটিলতা স্পিকিং ড্রিল — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "-(y)Ip vs ve: Linking Verbs",
+          "url": "https://elon.io/grammar/turkish/choosing/ip-vs-ve",
+          "source": "Elon.io",
+          "summary": "ve-র বদলে -ip দিয়ে বাক্য মসৃণ করা।",
+          "type": "guide"
+        },
+        {
+          "title": "Turkish Verb Conjugator",
+          "url": "https://cooljugator.com/tr",
+          "source": "Cooljugator",
+          "summary": "একটি ক্রিয়া লিখুন, সব কাল ও ব্যক্তির রূপ দেখে নিজের বাক্য মেলান।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m10-i01-day-68-se-sa",
+      "moduleOrder": 10,
+      "itemOrder": 1,
+      "title": "Class 68: শর্তবাচক -se/-sa গঠন",
+      "resources": [
+        {
+          "title": "Turkish Conditionals",
+          "url": "https://fluentinturkish.com/grammar/turkish-conditionals",
+          "source": "Fluent in Turkish",
+          "summary": "-se/-sa দিয়ে শর্তের সব ধরন, উদাহরণসহ।",
+          "type": "guide"
+        },
+        {
+          "title": "Beginner Conditionals: How to Say \"If\"",
+          "url": "https://www.turkishtextbook.com/lesson/beginner-conditionals/",
+          "source": "Turkish Textbook",
+          "summary": "\"যদি\" বলার প্রথম পাঠ, ধাপে ধাপে।",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m10-i02-homework-68-se-sa",
+      "moduleOrder": 10,
+      "itemOrder": 2,
+      "title": "Homework 68: শর্তবাচক -se/-sa গঠন — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "Turkish Conditionals",
+          "url": "https://fluentinturkish.com/grammar/turkish-conditionals",
+          "source": "Fluent in Turkish",
+          "summary": "-se/-sa দিয়ে শর্তের সব ধরন, উদাহরণসহ।",
+          "type": "guide"
+        },
+        {
+          "title": "Turkish Keyboard",
+          "url": "https://www.lexilogos.com/keyboard/turkish.htm",
+          "source": "Lexilogos",
+          "summary": "ç, ğ, ı, ö, ş, ü সহ তুর্কি লেখা ব্রাউজারেই লিখে কপি করুন।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m10-i03-day-69",
+      "moduleOrder": 10,
+      "itemOrder": 3,
+      "title": "Class 69: বাস্তব ও কল্পিত শর্তবাক্য",
+      "resources": [
+        {
+          "title": "Real Conditions: -(y)sA on Tenses",
+          "url": "https://elon.io/grammar/turkish/complex/conditional-real",
+          "source": "Elon.io",
+          "summary": "সত্যি হতে পারে এমন শর্তের বাক্য।",
+          "type": "guide"
+        },
+        {
+          "title": "Counterfactual and Past Conditions: -sAydI",
+          "url": "https://elon.io/grammar/turkish/complex/conditional-counterfactual",
+          "source": "Elon.io",
+          "summary": "\"যদি জানতাম, যেতাম\" ধরনের কল্পিত শর্ত।",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m10-i04-homework-69",
+      "moduleOrder": 10,
+      "itemOrder": 4,
+      "title": "Homework 69: বাস্তব ও কল্পিত শর্তবাক্য — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "Real Conditions: -(y)sA on Tenses",
+          "url": "https://elon.io/grammar/turkish/complex/conditional-real",
+          "source": "Elon.io",
+          "summary": "সত্যি হতে পারে এমন শর্তের বাক্য।",
+          "type": "guide"
+        },
+        {
+          "title": "Turkish Keyboard",
+          "url": "https://www.lexilogos.com/keyboard/turkish.htm",
+          "source": "Lexilogos",
+          "summary": "ç, ğ, ı, ö, ş, ü সহ তুর্কি লেখা ব্রাউজারেই লিখে কপি করুন।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m10-i05-day-70-cunku-bu-yuzden-icin",
+      "moduleOrder": 10,
+      "itemOrder": 5,
+      "title": "Class 70: কারণ-ফল: çünkü, bu yüzden, için",
+      "resources": [
+        {
+          "title": "Cause and Result Connectives",
+          "url": "https://elon.io/grammar/turkish/discourse/cause-result",
+          "source": "Elon.io",
+          "summary": "çünkü, bu yüzden, bu nedenle দিয়ে কারণ ও ফল জোড়া।",
+          "type": "guide"
+        },
+        {
+          "title": "For, To (için)",
+          "url": "https://www.turkishtextbook.com/lesson/icin/",
+          "source": "Turkish Textbook",
+          "summary": "উদ্দেশ্য ও কারণ বোঝাতে için-এর ব্যবহার।",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m10-i06-homework-70-cunku-bu-yuzden-icin",
+      "moduleOrder": 10,
+      "itemOrder": 6,
+      "title": "Homework 70: কারণ-ফল: çünkü, bu yüzden, için — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "Cause and Result Connectives",
+          "url": "https://elon.io/grammar/turkish/discourse/cause-result",
+          "source": "Elon.io",
+          "summary": "çünkü, bu yüzden, bu nedenle দিয়ে কারণ ও ফল জোড়া।",
+          "type": "guide"
+        },
+        {
+          "title": "Turkish Keyboard",
+          "url": "https://www.lexilogos.com/keyboard/turkish.htm",
+          "source": "Lexilogos",
+          "summary": "ç, ğ, ı, ö, ş, ü সহ তুর্কি লেখা ব্রাউজারেই লিখে কপি করুন।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m10-i07-day-71",
+      "moduleOrder": 10,
+      "itemOrder": 7,
+      "title": "Class 71: আনুষ্ঠানিক ইমেইলের অভিবাদন ও সমাপ্তি",
+      "resources": [
+        {
+          "title": "Formal Letter and Email (B2)",
+          "url": "https://elon.io/grammar/turkish/annotated/formal-letter",
+          "source": "Elon.io",
+          "summary": "আনুষ্ঠানিক চিঠির পূর্ণ নমুনা, সম্বোধন থেকে শেষ পর্যন্ত।",
+          "type": "guide"
+        },
+        {
+          "title": "Formal Register: siz, -(y)InIz, Honorifics",
+          "url": "https://elon.io/grammar/turkish/register/formal-siz",
+          "source": "Elon.io",
+          "summary": "Sayın, Bey/Hanım ও siz দিয়ে সম্মানের ভাষা।",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m10-i08-homework-71",
+      "moduleOrder": 10,
+      "itemOrder": 8,
+      "title": "Homework 71: আনুষ্ঠানিক ইমেইলের অভিবাদন ও সমাপ্তি — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "Formal Letter and Email (B2)",
+          "url": "https://elon.io/grammar/turkish/annotated/formal-letter",
+          "source": "Elon.io",
+          "summary": "আনুষ্ঠানিক চিঠির পূর্ণ নমুনা, সম্বোধন থেকে শেষ পর্যন্ত।",
+          "type": "guide"
+        },
+        {
+          "title": "YouGlish: Turkish",
+          "url": "https://youglish.com/turkish",
+          "source": "YouGlish",
+          "summary": "একটি শব্দ লিখুন, আসল ভিডিওতে মানুষ কীভাবে বলে তা শুনুন।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m10-i09-day-72-phrase",
+      "moduleOrder": 10,
+      "itemOrder": 9,
+      "title": "Class 72: কর্মক্ষেত্রের মিটিং phrase ও আপডেট",
+      "resources": [
+        {
+          "title": "Turkish Business Vocabulary",
+          "url": "https://preply.com/en/blog/turkish-business-vocabulary/",
+          "source": "Preply",
+          "summary": "পদ, মিটিং ও ইমেইলের শব্দ, উদাহরণ বাক্যসহ।",
+          "type": "blog"
+        },
+        {
+          "title": "Dialogue: At Work (B2)",
+          "url": "https://elon.io/grammar/turkish/annotated/dialogue-workplace",
+          "source": "Elon.io",
+          "summary": "অফিসে কাজের অগ্রগতি জানানোর সংলাপ।",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m10-i10-homework-72-phrase",
+      "moduleOrder": 10,
+      "itemOrder": 10,
+      "title": "Homework 72: কর্মক্ষেত্রের মিটিং phrase ও আপডেট — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "Turkish Business Vocabulary",
+          "url": "https://preply.com/en/blog/turkish-business-vocabulary/",
+          "source": "Preply",
+          "summary": "পদ, মিটিং ও ইমেইলের শব্দ, উদাহরণ বাক্যসহ।",
+          "type": "blog"
+        },
+        {
+          "title": "YouGlish: Turkish",
+          "url": "https://youglish.com/turkish",
+          "source": "YouGlish",
+          "summary": "একটি শব্দ লিখুন, আসল ভিডিওতে মানুষ কীভাবে বলে তা শুনুন।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m10-i11-day-73",
+      "moduleOrder": 10,
+      "itemOrder": 11,
+      "title": "Class 73: ফোন ও অ্যাপয়েন্টমেন্টের তুর্কি",
+      "resources": [
+        {
+          "title": "Dialogue: A Phone Call (B1)",
+          "url": "https://elon.io/grammar/turkish/annotated/dialogue-phone",
+          "source": "Elon.io",
+          "summary": "ফোনে কথা শুরু, বার্তা রাখা ও শেষ করার সংলাপ।",
+          "type": "guide"
+        },
+        {
+          "title": "Time, Dates, and Appointments",
+          "url": "https://elon.io/grammar/turkish/expressions/appointments",
+          "source": "Elon.io",
+          "summary": "অ্যাপয়েন্টমেন্ট নেওয়া, বদলানো ও বাতিলের বাক্য।",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m10-i12-homework-73",
+      "moduleOrder": 10,
+      "itemOrder": 12,
+      "title": "Homework 73: ফোন ও অ্যাপয়েন্টমেন্টের তুর্কি — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "Dialogue: A Phone Call (B1)",
+          "url": "https://elon.io/grammar/turkish/annotated/dialogue-phone",
+          "source": "Elon.io",
+          "summary": "ফোনে কথা শুরু, বার্তা রাখা ও শেষ করার সংলাপ।",
+          "type": "guide"
+        },
+        {
+          "title": "YouGlish: Turkish",
+          "url": "https://youglish.com/turkish",
+          "source": "YouGlish",
+          "summary": "একটি শব্দ লিখুন, আসল ভিডিওতে মানুষ কীভাবে বলে তা শুনুন।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m10-i13-day-74-escalation",
+      "moduleOrder": 10,
+      "itemOrder": 13,
+      "title": "Class 74: সমস্যা সমাধান ও অনুরোধের escalation",
+      "resources": [
+        {
+          "title": "Complaining and Apologizing",
+          "url": "https://elon.io/grammar/turkish/pragmatics/complaints-apologies",
+          "source": "Elon.io",
+          "summary": "ভদ্রভাবে অভিযোগ জানানো ও ক্ষমা চাওয়া।",
+          "type": "guide"
+        },
+        {
+          "title": "Dialogue: Negotiating and Persuading (B2)",
+          "url": "https://elon.io/grammar/turkish/annotated/dialogue-negotiation",
+          "source": "Elon.io",
+          "summary": "দুই পক্ষের দরকষাকষির সংলাপ, কৌশল ব্যাখ্যাসহ।",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m10-i14-homework-74-escalation",
+      "moduleOrder": 10,
+      "itemOrder": 14,
+      "title": "Homework 74: সমস্যা সমাধান ও অনুরোধের escalation — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "Complaining and Apologizing",
+          "url": "https://elon.io/grammar/turkish/pragmatics/complaints-apologies",
+          "source": "Elon.io",
+          "summary": "ভদ্রভাবে অভিযোগ জানানো ও ক্ষমা চাওয়া।",
+          "type": "guide"
+        },
+        {
+          "title": "Sesli Sözlük: Turkish Dictionary",
+          "url": "https://www.seslisozluk.net/en/",
+          "source": "Sesli Sözlük",
+          "summary": "শব্দের ইংরেজি অর্থ, উচ্চারণ ও উদাহরণ মেলান।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m10-i15-day-75",
+      "moduleOrder": 10,
+      "itemOrder": 15,
+      "title": "Class 75: কর্মক্ষেত্রের রোলপ্লে ও ইমেইল রিভিউ",
+      "resources": [
+        {
+          "title": "Shifting Register Mid-Conversation",
+          "url": "https://elon.io/grammar/turkish/pragmatics/register-shifting",
+          "source": "Elon.io",
+          "summary": "একই কথা বন্ধু, সহকর্মী ও বসকে কীভাবে বলতে হয়।",
+          "type": "guide"
+        },
+        {
+          "title": "Turkish Business Vocabulary",
+          "url": "https://preply.com/en/blog/turkish-business-vocabulary/",
+          "source": "Preply",
+          "summary": "পদ, মিটিং ও ইমেইলের শব্দ, উদাহরণ বাক্যসহ।",
+          "type": "blog"
+        }
+      ]
+    },
+    {
+      "itemKey": "m10-i16-homework-75",
+      "moduleOrder": 10,
+      "itemOrder": 16,
+      "title": "Homework 75: কর্মক্ষেত্রের রোলপ্লে ও ইমেইল রিভিউ — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "Shifting Register Mid-Conversation",
+          "url": "https://elon.io/grammar/turkish/pragmatics/register-shifting",
+          "source": "Elon.io",
+          "summary": "একই কথা বন্ধু, সহকর্মী ও বসকে কীভাবে বলতে হয়।",
+          "type": "guide"
+        },
+        {
+          "title": "Sesli Sözlük: Turkish Dictionary",
+          "url": "https://www.seslisozluk.net/en/",
+          "source": "Sesli Sözlük",
+          "summary": "শব্দের ইংরেজি অর্থ, উচ্চারণ ও উদাহরণ মেলান।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m10-i18-portfolio-05",
+      "moduleOrder": 10,
+      "itemOrder": 18,
+      "title": "Portfolio 05: তুর্কি কর্মক্ষেত্রের ইমেইল ও মিটিং রোলপ্লে",
+      "resources": [
+        {
+          "title": "Vocaroo: অনলাইন ভয়েস রেকর্ডার",
+          "url": "https://vocaroo.com/",
+          "source": "Vocaroo",
+          "summary": "অ্যাকাউন্ট ছাড়াই ব্রাউজারে রেকর্ড করুন, তারপর লিংকটি এখানে জমা দিন।",
+          "type": "docs"
+        },
+        {
+          "title": "YouGlish: Turkish",
+          "url": "https://youglish.com/turkish",
+          "source": "YouGlish",
+          "summary": "একটি শব্দ লিখুন, আসল ভিডিওতে মানুষ কীভাবে বলে তা শুনুন।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m11-i01-day-76",
+      "moduleOrder": 11,
+      "itemOrder": 1,
+      "title": "Class 76: তুর্কি সংবাদের শিরোনাম ও শ্রবণ",
+      "resources": [
+        {
+          "title": "News Article: Evidentiality and Passives (B2)",
+          "url": "https://elon.io/grammar/turkish/annotated/news-article",
+          "source": "Elon.io",
+          "summary": "ছোট সংবাদ প্রতিবেদন, লাইন ধরে ব্যাখ্যা।",
+          "type": "guide"
+        },
+        {
+          "title": "Journalistic Style",
+          "url": "https://elon.io/grammar/turkish/register/journalistic",
+          "source": "Elon.io",
+          "summary": "সংবাদের ভাষা ও শিরোনাম পড়ার নিয়ম।",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m11-i02-homework-76",
+      "moduleOrder": 11,
+      "itemOrder": 2,
+      "title": "Homework 76: তুর্কি সংবাদের শিরোনাম ও শ্রবণ — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "News Article: Evidentiality and Passives (B2)",
+          "url": "https://elon.io/grammar/turkish/annotated/news-article",
+          "source": "Elon.io",
+          "summary": "ছোট সংবাদ প্রতিবেদন, লাইন ধরে ব্যাখ্যা।",
+          "type": "guide"
+        },
+        {
+          "title": "Sesli Sözlük: Turkish Dictionary",
+          "url": "https://www.seslisozluk.net/en/",
+          "source": "Sesli Sözlük",
+          "summary": "শব্দের ইংরেজি অর্থ, উচ্চারণ ও উদাহরণ মেলান।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m11-i03-day-77",
+      "moduleOrder": 11,
+      "itemOrder": 3,
+      "title": "Class 77: পডকাস্ট বোঝাপড়া ও নোট নেওয়া",
+      "resources": [
+        {
+          "title": "Video: Does Foreign Language Affect Personality?",
+          "url": "https://www.turkishtextbook.com/lesson/video-does-foreign-language-affect-personality/",
+          "source": "Turkish Textbook",
+          "summary": "শুনে মূল কথা নোট করার জন্য ছোট ভিডিও।",
+          "type": "guide"
+        },
+        {
+          "title": "Listening and Reading Comprehension",
+          "url": "https://www.turkishtextbook.com/comprehension/",
+          "source": "Turkish Textbook",
+          "summary": "আসল কথোপকথনের অডিও, লিখিত রূপ ও অনুবাদ।",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m11-i04-homework-77",
+      "moduleOrder": 11,
+      "itemOrder": 4,
+      "title": "Homework 77: পডকাস্ট বোঝাপড়া ও নোট নেওয়া — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "Video: Does Foreign Language Affect Personality?",
+          "url": "https://www.turkishtextbook.com/lesson/video-does-foreign-language-affect-personality/",
+          "source": "Turkish Textbook",
+          "summary": "শুনে মূল কথা নোট করার জন্য ছোট ভিডিও।",
+          "type": "guide"
+        },
+        {
+          "title": "Sesli Sözlük: Turkish Dictionary",
+          "url": "https://www.seslisozluk.net/en/",
+          "source": "Sesli Sözlük",
+          "summary": "শব্দের ইংরেজি অর্থ, উচ্চারণ ও উদাহরণ মেলান।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m11-i05-day-78",
+      "moduleOrder": 11,
+      "itemOrder": 5,
+      "title": "Class 78: তুর্কি নাটকের সংলাপ ও কথ্য ভাষা",
+      "resources": [
+        {
+          "title": "Colloquial and Slang",
+          "url": "https://elon.io/grammar/turkish/register/colloquial",
+          "source": "Elon.io",
+          "summary": "কথ্য তুর্কির ছোট রূপ: geliyom, napıyosun।",
+          "type": "guide"
+        },
+        {
+          "title": "Spoken Syntax and Ellipsis",
+          "url": "https://elon.io/grammar/turkish/pragmatics/spoken-syntax",
+          "source": "Elon.io",
+          "summary": "নাটক ও আড্ডায় বাক্যের ক্রম কেন ভেঙে যায়।",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m11-i06-homework-78",
+      "moduleOrder": 11,
+      "itemOrder": 6,
+      "title": "Homework 78: তুর্কি নাটকের সংলাপ ও কথ্য ভাষা — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "Colloquial and Slang",
+          "url": "https://elon.io/grammar/turkish/register/colloquial",
+          "source": "Elon.io",
+          "summary": "কথ্য তুর্কির ছোট রূপ: geliyom, napıyosun।",
+          "type": "guide"
+        },
+        {
+          "title": "YouGlish: Turkish",
+          "url": "https://youglish.com/turkish",
+          "source": "YouGlish",
+          "summary": "একটি শব্দ লিখুন, আসল ভিডিওতে মানুষ কীভাবে বলে তা শুনুন।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m11-i07-day-79",
+      "moduleOrder": 11,
+      "itemOrder": 7,
+      "title": "Class 79: আনুষ্ঠানিক বনাম কথ্য ধারা বদল",
+      "resources": [
+        {
+          "title": "Spoken vs Written Turkish: The Big Divide",
+          "url": "https://elon.io/grammar/turkish/register/spoken-vs-written",
+          "source": "Elon.io",
+          "summary": "লেখা ও মুখের ভাষার পার্থক্য, একই বাক্যে।",
+          "type": "guide"
+        },
+        {
+          "title": "sen vs siz: Familiarity and Respect",
+          "url": "https://elon.io/grammar/turkish/pragmatics/sen-vs-siz",
+          "source": "Elon.io",
+          "summary": "কাকে sen, কাকে siz এবং কখন বদলানো যায়।",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m11-i08-homework-79",
+      "moduleOrder": 11,
+      "itemOrder": 8,
+      "title": "Homework 79: আনুষ্ঠানিক বনাম কথ্য ধারা বদল — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "Spoken vs Written Turkish: The Big Divide",
+          "url": "https://elon.io/grammar/turkish/register/spoken-vs-written",
+          "source": "Elon.io",
+          "summary": "লেখা ও মুখের ভাষার পার্থক্য, একই বাক্যে।",
+          "type": "guide"
+        },
+        {
+          "title": "Sesli Sözlük: Turkish Dictionary",
+          "url": "https://www.seslisozluk.net/en/",
+          "source": "Sesli Sözlük",
+          "summary": "শব্দের ইংরেজি অর্থ, উচ্চারণ ও উদাহরণ মেলান।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m11-i09-day-80",
+      "moduleOrder": 11,
+      "itemOrder": 9,
+      "title": "Class 80: বিতর্কের বাক্য: একমত, ভিন্নমত, প্রশ্ন",
+      "resources": [
+        {
+          "title": "Agreeing and Disagreeing Politely",
+          "url": "https://elon.io/grammar/turkish/pragmatics/agreement-disagreement",
+          "source": "Elon.io",
+          "summary": "সম্পর্ক ঠিক রেখে একমত বা ভিন্নমত হওয়ার কৌশল।",
+          "type": "guide"
+        },
+        {
+          "title": "Concession: rağmen, -DIğI halde, yine de",
+          "url": "https://elon.io/grammar/turkish/discourse/concession-ragmen",
+          "source": "Elon.io",
+          "summary": "\"তা সত্ত্বেও\" দিয়ে অন্যের যুক্তি মেনে নিজের কথা বলা।",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m11-i10-homework-80",
+      "moduleOrder": 11,
+      "itemOrder": 10,
+      "title": "Homework 80: বিতর্কের বাক্য: একমত, ভিন্নমত, প্রশ্ন — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "Agreeing and Disagreeing Politely",
+          "url": "https://elon.io/grammar/turkish/pragmatics/agreement-disagreement",
+          "source": "Elon.io",
+          "summary": "সম্পর্ক ঠিক রেখে একমত বা ভিন্নমত হওয়ার কৌশল।",
+          "type": "guide"
+        },
+        {
+          "title": "Sesli Sözlük: Turkish Dictionary",
+          "url": "https://www.seslisozluk.net/en/",
+          "source": "Sesli Sözlük",
+          "summary": "শব্দের ইংরেজি অর্থ, উচ্চারণ ও উদাহরণ মেলান।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m11-i11-day-81",
+      "moduleOrder": 11,
+      "itemOrder": 11,
+      "title": "Class 81: স্বতঃস্ফূর্ত মতামত রাউন্ডটেবিল",
+      "resources": [
+        {
+          "title": "Hesitation and Hedging",
+          "url": "https://elon.io/grammar/turkish/pragmatics/hesitation-hedging",
+          "source": "Elon.io",
+          "summary": "ভাবার সময় নেওয়া ও মত নরম করার শব্দ।",
+          "type": "guide"
+        },
+        {
+          "title": "Argumentative Essay: Connectives at Work (C1)",
+          "url": "https://elon.io/grammar/turkish/annotated/essay-argument",
+          "source": "Elon.io",
+          "summary": "যুক্তি সাজানোর নমুনা লেখা, কাঠামো ব্যাখ্যাসহ।",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m11-i12-homework-81",
+      "moduleOrder": 11,
+      "itemOrder": 12,
+      "title": "Homework 81: স্বতঃস্ফূর্ত মতামত রাউন্ডটেবিল — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "Hesitation and Hedging",
+          "url": "https://elon.io/grammar/turkish/pragmatics/hesitation-hedging",
+          "source": "Elon.io",
+          "summary": "ভাবার সময় নেওয়া ও মত নরম করার শব্দ।",
+          "type": "guide"
+        },
+        {
+          "title": "Sesli Sözlük: Turkish Dictionary",
+          "url": "https://www.seslisozluk.net/en/",
+          "source": "Sesli Sözlük",
+          "summary": "শব্দের ইংরেজি অর্থ, উচ্চারণ ও উদাহরণ মেলান।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m11-i13-day-82",
+      "moduleOrder": 11,
+      "itemOrder": 13,
+      "title": "Class 82: সংবাদের সারসংক্ষেপ ও বিতর্ক শোকেস",
+      "resources": [
+        {
+          "title": "News Segment: Mulberry Molasses",
+          "url": "https://www.turkishtextbook.com/lesson/mulberry-molasses/",
+          "source": "Turkish Textbook",
+          "summary": "আসল সংবাদের ছোট অংশ শোনা, লিখিত রূপ ও অনুবাদসহ।",
+          "type": "guide"
+        },
+        {
+          "title": "News in Brief: Reporting Unconfirmed Claims (C1)",
+          "url": "https://elon.io/grammar/turkish/annotated/news-evidential",
+          "source": "Elon.io",
+          "summary": "সংবাদে নিশ্চিত ও শোনা তথ্য কীভাবে আলাদা করা হয়।",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m11-i14-homework-82",
+      "moduleOrder": 11,
+      "itemOrder": 14,
+      "title": "Homework 82: সংবাদের সারসংক্ষেপ ও বিতর্ক শোকেস — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "News Segment: Mulberry Molasses",
+          "url": "https://www.turkishtextbook.com/lesson/mulberry-molasses/",
+          "source": "Turkish Textbook",
+          "summary": "আসল সংবাদের ছোট অংশ শোনা, লিখিত রূপ ও অনুবাদসহ।",
+          "type": "guide"
+        },
+        {
+          "title": "Sesli Sözlük: Turkish Dictionary",
+          "url": "https://www.seslisozluk.net/en/",
+          "source": "Sesli Sözlük",
+          "summary": "শব্দের ইংরেজি অর্থ, উচ্চারণ ও উদাহরণ মেলান।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m12-i01-day-83",
+      "moduleOrder": 12,
+      "itemOrder": 1,
+      "title": "Class 83: স্বতঃস্ফূর্ত প্রশ্নোত্তর ড্রিল",
+      "resources": [
+        {
+          "title": "Question Words and Their Use",
+          "url": "https://elon.io/grammar/turkish/questions/wh-questions",
+          "source": "Elon.io",
+          "summary": "kim, ne, nerede, neden দিয়ে প্রশ্ন বানানো।",
+          "type": "guide"
+        },
+        {
+          "title": "Answering: evet, hayır, yok, valla",
+          "url": "https://elon.io/grammar/turkish/questions/answering-evet-hayir",
+          "source": "Elon.io",
+          "summary": "এক শব্দে না থেমে স্বাভাবিকভাবে উত্তর দেওয়া।",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m12-i02-homework-83",
+      "moduleOrder": 12,
+      "itemOrder": 2,
+      "title": "Homework 83: স্বতঃস্ফূর্ত প্রশ্নোত্তর ড্রিল — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "Question Words and Their Use",
+          "url": "https://elon.io/grammar/turkish/questions/wh-questions",
+          "source": "Elon.io",
+          "summary": "kim, ne, nerede, neden দিয়ে প্রশ্ন বানানো।",
+          "type": "guide"
+        },
+        {
+          "title": "Turkish Verb Conjugator",
+          "url": "https://cooljugator.com/tr",
+          "source": "Cooljugator",
+          "summary": "একটি ক্রিয়া লিখুন, সব কাল ও ব্যক্তির রূপ দেখে নিজের বাক্য মেলান।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m12-i03-day-84",
+      "moduleOrder": 12,
+      "itemOrder": 3,
+      "title": "Class 84: ভিন্নভাবে বলা ও সময় নেওয়ার কৌশল",
+      "resources": [
+        {
+          "title": "yani, işte, şey: Reformulation and Filler",
+          "url": "https://elon.io/grammar/turkish/discourse/yani-iste-sey",
+          "source": "Elon.io",
+          "summary": "yani, işte, şey দিয়ে ভাবার সময় নেওয়া।",
+          "type": "guide"
+        },
+        {
+          "title": "Circumlocution: Saying It Another Way",
+          "url": "https://en.wikipedia.org/wiki/Circumlocution",
+          "source": "Wikipedia",
+          "summary": "শব্দ মনে না এলে ঘুরিয়ে বলার কৌশল।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m12-i04-homework-84",
+      "moduleOrder": 12,
+      "itemOrder": 4,
+      "title": "Homework 84: ভিন্নভাবে বলা ও সময় নেওয়ার কৌশল — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "yani, işte, şey: Reformulation and Filler",
+          "url": "https://elon.io/grammar/turkish/discourse/yani-iste-sey",
+          "source": "Elon.io",
+          "summary": "yani, işte, şey দিয়ে ভাবার সময় নেওয়া।",
+          "type": "guide"
+        },
+        {
+          "title": "Turkish Keyboard",
+          "url": "https://www.lexilogos.com/keyboard/turkish.htm",
+          "source": "Lexilogos",
+          "summary": "ç, ğ, ı, ö, ş, ü সহ তুর্কি লেখা ব্রাউজারেই লিখে কপি করুন।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m12-i05-day-85",
+      "moduleOrder": 12,
+      "itemOrder": 5,
+      "title": "Class 85: ব্যক্তিগত ভুল বিশ্লেষণ (ব্যাকরণ)",
+      "resources": [
+        {
+          "title": "Top Mistakes English Speakers Make",
+          "url": "https://elon.io/grammar/turkish/common-mistakes/overview",
+          "source": "Elon.io",
+          "summary": "শিক্ষার্থীদের সবচেয়ে সাধারণ ভুল ও ঠিক করার উপায়।",
+          "type": "guide"
+        },
+        {
+          "title": "Spaced Repetition",
+          "url": "https://en.wikipedia.org/wiki/Spaced_repetition",
+          "source": "Wikipedia",
+          "summary": "ভুলগুলো সময় মেপে আবার দেখার পদ্ধতি।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m12-i06-homework-85",
+      "moduleOrder": 12,
+      "itemOrder": 6,
+      "title": "Homework 85: ব্যক্তিগত ভুল বিশ্লেষণ (ব্যাকরণ) — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "Top Mistakes English Speakers Make",
+          "url": "https://elon.io/grammar/turkish/common-mistakes/overview",
+          "source": "Elon.io",
+          "summary": "শিক্ষার্থীদের সবচেয়ে সাধারণ ভুল ও ঠিক করার উপায়।",
+          "type": "guide"
+        },
+        {
+          "title": "Sesli Sözlük: Turkish Dictionary",
+          "url": "https://www.seslisozluk.net/en/",
+          "source": "Sesli Sözlük",
+          "summary": "শব্দের ইংরেজি অর্থ, উচ্চারণ ও উদাহরণ মেলান।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m12-i07-day-86",
+      "moduleOrder": 12,
+      "itemOrder": 7,
+      "title": "Class 86: উচ্চারণ ও স্বরসঙ্গতির পরিমার্জন",
+      "resources": [
+        {
+          "title": "Intonation in Statements and Questions",
+          "url": "https://elon.io/grammar/turkish/pronunciation/intonation-questions",
+          "source": "Elon.io",
+          "summary": "বাক্যের সুর ও জোর কোথায় ওঠানামা করে।",
+          "type": "guide"
+        },
+        {
+          "title": "Vowel-Harmony Slips",
+          "url": "https://elon.io/grammar/turkish/common-mistakes/vowel-harmony",
+          "source": "Elon.io",
+          "summary": "স্বরসঙ্গতির সাধারণ ভুল ও দ্রুত যাচাইয়ের উপায়।",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m12-i08-homework-86",
+      "moduleOrder": 12,
+      "itemOrder": 8,
+      "title": "Homework 86: উচ্চারণ ও স্বরসঙ্গতির পরিমার্জন — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "Intonation in Statements and Questions",
+          "url": "https://elon.io/grammar/turkish/pronunciation/intonation-questions",
+          "source": "Elon.io",
+          "summary": "বাক্যের সুর ও জোর কোথায় ওঠানামা করে।",
+          "type": "guide"
+        },
+        {
+          "title": "YouGlish: Turkish",
+          "url": "https://youglish.com/turkish",
+          "source": "YouGlish",
+          "summary": "একটি শব্দ লিখুন, আসল ভিডিওতে মানুষ কীভাবে বলে তা শুনুন।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m12-i09-day-87",
+      "moduleOrder": 12,
+      "itemOrder": 9,
+      "title": "Class 87: ক্যাপস্টোনের গঠন ও বিষয় নির্বাচন",
+      "resources": [
+        {
+          "title": "B2 Path: Upper-Intermediate",
+          "url": "https://elon.io/grammar/turkish/learner-paths/b2-upper",
+          "source": "Elon.io",
+          "summary": "B2 স্তরে কী কী লাগে তার তালিকা; ক্যাপস্টোনের বিষয় বাছতে কাজে লাগে।",
+          "type": "guide"
+        },
+        {
+          "title": "CEFR Language Levels",
+          "url": "https://en.wikipedia.org/wiki/Common_European_Framework_of_Reference_for_Languages",
+          "source": "Wikipedia",
+          "summary": "A1 থেকে C2 স্তরে কী কী পারতে হয় তার বর্ণনা।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m12-i10-homework-87",
+      "moduleOrder": 12,
+      "itemOrder": 10,
+      "title": "Homework 87: ক্যাপস্টোনের গঠন ও বিষয় নির্বাচন — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "B2 Path: Upper-Intermediate",
+          "url": "https://elon.io/grammar/turkish/learner-paths/b2-upper",
+          "source": "Elon.io",
+          "summary": "B2 স্তরে কী কী লাগে তার তালিকা; ক্যাপস্টোনের বিষয় বাছতে কাজে লাগে।",
+          "type": "guide"
+        },
+        {
+          "title": "Turkish Keyboard",
+          "url": "https://www.lexilogos.com/keyboard/turkish.htm",
+          "source": "Lexilogos",
+          "summary": "ç, ğ, ı, ö, ş, ü সহ তুর্কি লেখা ব্রাউজারেই লিখে কপি করুন।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m12-i11-day-88",
+      "moduleOrder": 12,
+      "itemOrder": 11,
+      "title": "Class 88: ফিডব্যাকসহ ক্যাপস্টোন মহড়া",
+      "resources": [
+        {
+          "title": "Interview Excerpt: Spoken Register (B2)",
+          "url": "https://elon.io/grammar/turkish/annotated/interview-transcript",
+          "source": "Elon.io",
+          "summary": "দীর্ঘ প্রশ্নোত্তরের নমুনা, মহড়ার জন্য ভালো।",
+          "type": "guide"
+        },
+        {
+          "title": "Speech Shadowing",
+          "url": "https://en.wikipedia.org/wiki/Speech_shadowing",
+          "source": "Wikipedia",
+          "summary": "শোনার সাথে সাথে বলার কৌশল।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m12-i12-homework-88",
+      "moduleOrder": 12,
+      "itemOrder": 12,
+      "title": "Homework 88: ফিডব্যাকসহ ক্যাপস্টোন মহড়া — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "Interview Excerpt: Spoken Register (B2)",
+          "url": "https://elon.io/grammar/turkish/annotated/interview-transcript",
+          "source": "Elon.io",
+          "summary": "দীর্ঘ প্রশ্নোত্তরের নমুনা, মহড়ার জন্য ভালো।",
+          "type": "guide"
+        },
+        {
+          "title": "Sesli Sözlük: Turkish Dictionary",
+          "url": "https://www.seslisozluk.net/en/",
+          "source": "Sesli Sözlük",
+          "summary": "শব্দের ইংরেজি অর্থ, উচ্চারণ ও উদাহরণ মেলান।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m12-i13-day-89",
+      "moduleOrder": 12,
+      "itemOrder": 13,
+      "title": "Class 89: মক কথোপকথনের স্পিড রাউন্ড",
+      "resources": [
+        {
+          "title": "peki, tamam, neyse: Managing the Conversation",
+          "url": "https://elon.io/grammar/turkish/discourse/peki-tamam-neyse",
+          "source": "Elon.io",
+          "summary": "peki, tamam, neyse দিয়ে আলাপ এগিয়ে নেওয়া ও বিষয় বদলানো।",
+          "type": "guide"
+        },
+        {
+          "title": "Tag Questions: değil mi?, ha?, olur mu?",
+          "url": "https://elon.io/grammar/turkish/questions/tag-questions",
+          "source": "Elon.io",
+          "summary": "değil mi? দিয়ে কথা টেনে নেওয়া।",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m12-i14-homework-89",
+      "moduleOrder": 12,
+      "itemOrder": 14,
+      "title": "Homework 89: মক কথোপকথনের স্পিড রাউন্ড — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "peki, tamam, neyse: Managing the Conversation",
+          "url": "https://elon.io/grammar/turkish/discourse/peki-tamam-neyse",
+          "source": "Elon.io",
+          "summary": "peki, tamam, neyse দিয়ে আলাপ এগিয়ে নেওয়া ও বিষয় বদলানো।",
+          "type": "guide"
+        },
+        {
+          "title": "Turkish Verb Conjugator",
+          "url": "https://cooljugator.com/tr",
+          "source": "Cooljugator",
+          "summary": "একটি ক্রিয়া লিখুন, সব কাল ও ব্যক্তির রূপ দেখে নিজের বাক্য মেলান।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m12-i15-day-90-graduation",
+      "moduleOrder": 12,
+      "itemOrder": 15,
+      "title": "Class 90: Graduation: স্বতঃস্ফূর্ত তুর্কি আলাপ",
+      "resources": [
+        {
+          "title": "C1 Path: Advanced",
+          "url": "https://elon.io/grammar/turkish/learner-paths/c1-advanced",
+          "source": "Elon.io",
+          "summary": "৯০ দিনের পর কী শিখবেন তার তালিকা।",
+          "type": "guide"
+        },
+        {
+          "title": "Advanced Turkish Lessons",
+          "url": "https://turkishteatime.com/turkish-lessons/advanced/",
+          "source": "Turkish Tea Time",
+          "summary": "উচ্চ স্তরের সংলাপ শোনা চালিয়ে যাওয়ার তালিকা।",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m12-i16-homework-90-graduation",
+      "moduleOrder": 12,
+      "itemOrder": 16,
+      "title": "Homework 90: Graduation: স্বতঃস্ফূর্ত তুর্কি আলাপ — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "C1 Path: Advanced",
+          "url": "https://elon.io/grammar/turkish/learner-paths/c1-advanced",
+          "source": "Elon.io",
+          "summary": "৯০ দিনের পর কী শিখবেন তার তালিকা।",
+          "type": "guide"
+        },
+        {
+          "title": "YouGlish: Turkish",
+          "url": "https://youglish.com/turkish",
+          "source": "YouGlish",
+          "summary": "একটি শব্দ লিখুন, আসল ভিডিওতে মানুষ কীভাবে বলে তা শুনুন।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m12-i18-portfolio-06",
+      "moduleOrder": 12,
+      "itemOrder": 18,
+      "title": "Portfolio 06: তুর্কি সাবলীলতা মহড়ার প্যাক",
+      "resources": [
+        {
+          "title": "Vocaroo: অনলাইন ভয়েস রেকর্ডার",
+          "url": "https://vocaroo.com/",
+          "source": "Vocaroo",
+          "summary": "অ্যাকাউন্ট ছাড়াই ব্রাউজারে রেকর্ড করুন, তারপর লিংকটি এখানে জমা দিন।",
+          "type": "docs"
+        },
+        {
+          "title": "YouGlish: Turkish",
+          "url": "https://youglish.com/turkish",
+          "source": "YouGlish",
+          "summary": "একটি শব্দ লিখুন, আসল ভিডিওতে মানুষ কীভাবে বলে তা শুনুন।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m12-i19-final-capstone",
+      "moduleOrder": 12,
+      "itemOrder": 19,
+      "title": "Final Capstone: ১০ মিনিটের স্বতঃস্ফূর্ত তুর্কি বক্তৃতা ও লাইভ কথোপকথন",
+      "resources": [
+        {
+          "title": "Vocaroo: অনলাইন ভয়েস রেকর্ডার",
+          "url": "https://vocaroo.com/",
+          "source": "Vocaroo",
+          "summary": "অ্যাকাউন্ট ছাড়াই ব্রাউজারে রেকর্ড করুন, তারপর লিংকটি এখানে জমা দিন।",
+          "type": "docs"
+        },
+        {
+          "title": "YouGlish: Turkish",
+          "url": "https://youglish.com/turkish",
+          "source": "YouGlish",
+          "summary": "একটি শব্দ লিখুন, আসল ভিডিওতে মানুষ কীভাবে বলে তা শুনুন।",
+          "type": "docs"
+        }
+      ]
+    }
+  ]
+}

@@ -1,4 +1,5 @@
 .public-site {
+  isolation: isolate; /* The drawings beside the page stay behind it. */
   --chrome-bg: var(--surface, #0c0e0e);
   --chrome-text: var(--text, #eeeae0);
   --chrome-muted: var(--text-muted, #aaaead);

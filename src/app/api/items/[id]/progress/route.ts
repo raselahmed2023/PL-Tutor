@@ -4,7 +4,7 @@ import { hasPlayedEveryChapter, isPlaybackEvent, recordPlayback } from "@/lib/pl
 import { apiError } from "@/server/api-skeleton";
 import { getSession } from "@/server/auth-guards";
 import { issueCertificateIfEligible } from "@/server/certificate-service";
-import { HOUR_MS, safeTimeZone } from "@/server/drip-engine";
+import { safeTimeZone } from "@/server/drip-engine";
 import { recordDailyCompletion } from "@/server/gems-service";
 import { getItemSchedule } from "@/server/workspace";
 import { workspaceVideo } from "@/server/workspace-video";
@@ -29,7 +29,7 @@ export async function PATCH(request: Request, { params }: { params: Promise<{ id
       return apiError(404, "ITEM_NOT_FOUND", "This lesson is unavailable.");
     }
     if (schedule.unlockAt.getTime() > Date.now()) return apiError(403, "LOCKED", "This lesson is still locked.");
-    if (schedule.homeworkLock) return apiError(403, "HOMEWORK_REQUIRED", schedule.homeworkLock.message);
+    if (schedule.projectLock) return apiError(403, "PROJECT_REQUIRED", schedule.projectLock.message);
     const enrollmentFilter = and(eq(enrollments.id, schedule.enrollmentId), eq(enrollments.userId, learnerId), isNull(enrollments.softCancelledAt));
     // Selecting a lesson is independent from study activity. Do not create a watch record.
     if (body.selected === true) {
@@ -67,7 +67,7 @@ export async function PATCH(request: Request, { params }: { params: Promise<{ id
         return apiError(409, "WATCH_REQUIRED", "Play each video and pause to save your progress before marking the lesson complete.");
       }
       const onTime = willComplete && videoLesson
-        ? now.getTime() - schedule.scheduledAt.getTime() <= 24 * HOUR_MS
+        ? now <= schedule.dueAt
         : existing?.completedOnTime ?? null;
       const watched = Object.values(playback?.positions ?? {}).reduce((n, p) => n + p.watched, 0);
       const values = {

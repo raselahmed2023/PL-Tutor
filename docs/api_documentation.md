@@ -20,14 +20,14 @@ Updated 26 December 2026. This page describes the routes on `main`.
     }
   }
   ```
-  Common codes are `UNAUTHORIZED` (401), `FORBIDDEN` (403), `LOCKED` (403, the lesson isn't open yet) and `HOMEWORK_REQUIRED` (403, earlier homework isn't approved yet). A `503` means the database or a provider can't be reached.
+  Common codes are `UNAUTHORIZED` (401), `FORBIDDEN` (403), `LOCKED` (403, the lesson isn't open yet) and `PROJECT_REQUIRED` (403, an earlier project or capstone isn't handed in yet). A `503` means the database or a provider can't be reached.
 
 ---
 
 ## 2. Auth, Welcome Email & Learner Profile
 
 * `GET / POST /api/auth/[...all]`: Public. Better Auth handler for the three OAuth providers. The first login creates the `user` row with a unique `student_code` (e.g. `PLA-2026-0412`). Each login sends the Welcome Email through Resend if it hasn't been delivered yet. Only sign-in, callback, session, sign-out and error addresses are open. Every other address of the library answers `404`.
-* `GET /api/me/profile`: Authenticated. Returns `student_code`, `gems_balance`, `current_streak`, `longest_streak`, `role`, `name` and `email`. `current_streak` is 0 after a missed evening.
+* `GET /api/me/profile`: Authenticated. Returns `student_code`, `gems_balance`, `current_streak`, `longest_streak`, `role`, `name` and `email`. `current_streak` is 0 once a class wasn't finished before the next one opened. Rest days don't end it.
 * `PATCH /api/me/timezone`: Authenticated. Body: `{ "timezone": "Asia/Dhaka" }`. Saves the browser's IANA timezone for the 9:00 PM local schedule. Returns `204`. A change moves the schedule to the new 9:00 PM, so a class can open up to a day earlier or later once. Lessons the learner has already worked on stay open.
 
 ---
@@ -35,7 +35,7 @@ Updated 26 December 2026. This page describes the routes on `main`.
 ## 3. Public Catalog, Visual Roadmaps & Daily News (No Login Required)
 
 * `GET /api/courses?category=All|Science|Business|Art`: Published courses with `total_hours` (the real video length, rounded to a whole hour), `has_dual_track` and `enabled_plugins`.
-* `GET /api/courses/[slug]/roadmap`: Course, missions and stages with item titles, planned minutes, topic bullets and assignment briefs. Videos, readings and answer keys stay private.
+* `GET /api/courses/[slug]/roadmap`: Course, missions and stages with item titles, planned minutes and topic bullets. Homework texts, videos, readings and answer keys stay private.
 * `GET /api/news?topic=All|BD Finance %26 Tech|International|Business|Tech|Science|Art&page=1`: Daily news from RSS feeds and Hacker News, cached for one hour. It never mixes with blog articles.
 
 ---
@@ -46,7 +46,7 @@ Updated 26 December 2026. This page describes the routes on `main`.
 * `PATCH /api/courses/[slug]/track`: Authenticated. Body: `{ "selected_track": "industry" }`. Chooses the branch of a dual-track course: `industry` or `thesis` for AI & Machine Learning, `product_management` or `product_design` for Product Design & Management. The shared foundation must be complete first (`403 FOUNDATION_INCOMPLETE`), except with full access.
 * `POST /api/courses/[slug]/cancel`: Authenticated. Always answers `403 SOFT_CANCEL_DISABLED`. A learner frees a slot by finishing a course.
 * `GET /api/courses/[slug]/workspace`: Authenticated and enrolled. Returns the course, the enrollment, missions and ordered modules with their items. Each item carries its unlock time, lock reason, progress, bookmark and submissions. Lesson content (videos, readings, briefs) is included only for open items. With `fullAccess: true` every item is open: the reader is an admin, or an admin opened the course for them (section 10).
-* `PATCH /api/items/[id]/progress`: Authenticated. Body: `{ "is_completed"?: true, "playback"?: {...}, "plugin_state"?: {...}, "selected"?: true, "enrollment_id"?: "..." }`. `playback` events from the player record watch time. A class can be completed only after every video part was played (`409 WATCH_REQUIRED`). Completing it within 24 hours of its place in the nightly schedule counts as on time and credits **+10 Gems** once. The streak counts the evening the class opened, also when it is finished after midnight.
+* `PATCH /api/items/[id]/progress`: Authenticated. Body: `{ "is_completed"?: true, "playback"?: {...}, "plugin_state"?: {...}, "selected"?: true, "enrollment_id"?: "..." }`. `playback` events from the player record watch time. A class can be completed only after every video part was played (`409 WATCH_REQUIRED`). Completing it before the next class opens counts as on time and credits **+10 Gems** once. The streak counts the evening the class opened, also when it is finished after midnight.
 * `GET / POST / DELETE /api/items/[id]/notes`: Authenticated. Timestamped **Keep Notes**. Create with `{ "content": "...", "video_timestamp": "12:30" }` and delete with `{ "note_id": "..." }`. A note has up to 5,000 characters, and a lesson holds up to 200 notes (`409 NOTE_LIMIT`).
 * `POST / DELETE /api/items/[id]/bookmark`: Authenticated. Adds or removes a bookmark.
 * `POST /api/items/[id]/report`: Authenticated. Body: `{ "videoId": "...", "youtubeVideoId": "..." }`. Reports a video that doesn't play. It then appears in the admin dead-link queue. The first report of a lesson's own video also checks it with YouTube at once. If it is gone, learners see its backup.
@@ -74,7 +74,7 @@ Updated 26 December 2026. This page describes the routes on `main`.
 ## 6. Actionable Analytics & 20-Gem Early Unlock
 
 * `GET /api/analytics/dashboard`: Authenticated. Returns the streak, Gem balance, 365-day On-Time/Late heatmap, course and module progress, assignment and quiz marks, and watch history.
-* `POST /api/gems/redeem-early-access`: Authenticated. Body: `{ "module_item_id": "...", "early_unlock_hours": 2 | 3 }`. Spends **20 Gems** to open tomorrow's class at **7:00 PM** or **6:00 PM** local time. Only the next scheduled class qualifies, once per day.
+* `POST /api/gems/redeem-early-access`: Authenticated. Body: `{ "module_item_id": "...", "early_unlock_hours": 2 | 3 }`. Spends **20 Gems** to open tomorrow's class at **7:00 PM** or **6:00 PM** local time. Only the next scheduled class qualifies, once per day, and not on a rest day.
 
 ---
 
@@ -83,7 +83,7 @@ Updated 26 December 2026. This page describes the routes on `main`.
 * `POST /api/quizzes/[id]/start`: Authenticated. Starts a 20-minute attempt or resumes a running one. Questions and choices are shuffled, and the answer key isn't sent to the browser. The prepared banks themselves are public in this repository (`content/courses/*/quizzes.json`). The quiz bank must hold exactly 20 different, reviewed questions. A bank with repeated or draft questions answers `503 QUIZ_UNAVAILABLE`. During the 10-minute cooldown the route answers `429 QUIZ_COOLDOWN`.
 * `POST /api/quizzes/attempts/[id]/submit`: Authenticated. Body: `{ "answers": { "q1": 2, "q2": 1 } }`. A score of **90%** or more opens the next module, credits **+25 Gems** once and returns the explanations. A lower score starts a 10-minute cooldown.
 * `POST /api/quizzes/attempts/[id]/terminate`: Authenticated. The workspace calls it when the learner leaves the tab. It ends the attempt and starts the cooldown.
-* `POST /api/assignments/[id]/submit`: Authenticated. Body: `{ "submission_url"?: "https://github.com/...", "demo_url"?: "...", "submission_content"?: "..." }`. Submits homework, a project or the capstone for review. A new version is accepted only after the reviewer asks for a revision (`409 ALREADY_SUBMITTED`).
+* `POST /api/assignments/[id]/submit`: Authenticated. Body: `{ "submission_url"?: "https://github.com/...", "demo_url"?: "...", "submission_content"?: "..." }`. Submits homework, a project or the capstone for review. Homework is optional. A handed-in project or capstone opens the lessons after it. A new version is accepted only after the reviewer asks for a revision (`409 ALREADY_SUBMITTED`).
 
 ---
 
@@ -156,3 +156,4 @@ New tracking numbers end in 10 random digits, so the records of other learners c
 ## 12. Background Jobs
 
 * `GET / POST / PUT /api/inngest`: Endpoint for Inngest, protected by its signing key. It runs `generate-course` (event `academy/course.generate`) and `daily-dead-link-audit` (every day at `03:00 UTC`). The daily check marks videos that are gone as broken and marks broken ones as working when they are back.
+* `GET /api/cron/video-check`: The same nightly check without Inngest. Vercel Cron opens it at `03:00 UTC` (`vercel.json`). With `CRON_SECRET` set, it needs `Authorization: Bearer <secret>`, which Vercel sends by itself. It runs at most once in 20 hours, whoever starts it, and otherwise answers `{ "skipped": true }`.

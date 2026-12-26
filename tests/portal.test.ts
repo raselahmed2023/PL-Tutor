@@ -11,6 +11,7 @@ import { readBlogPost } from "../src/server/blogs";
 import { deflateSync } from "node:zlib";
 import { extractPdfText, parseDriveDocumentLink, readDriveDocument, stripHtmlToText } from "../src/server/drive-link-parser";
 import { isAcademyRequest } from "../src/server/request-origin";
+import { GET as runNightlyCheck } from "../src/app/api/cron/video-check/route";
 
 test("Mentor and course requests use the configured public origin behind a proxy", () => {
   const publicUrl = "https://academy.invalid/";
@@ -137,4 +138,22 @@ test("Streaming SDK handles a local OpenAI-compatible fixture and redacts creden
 test("Voice playback converts signed little-endian PCM without persisting audio", () => {
   const data = Buffer.from([0x00, 0x80, 0x00, 0x00, 0x00, 0x40]).toString("base64");
   assert.deepEqual([...decodePcm(data)], [-1, 0, 0.5]);
+});
+
+test("The nightly video check needs the cron secret when one is set, and does nothing without a YouTube key", async t => {
+  const { CRON_SECRET: secret, YOUTUBE_API_KEY: key } = process.env;
+  t.after(() => {
+    for (const [name, value] of Object.entries({ CRON_SECRET: secret, YOUTUBE_API_KEY: key })) {
+      if (value === undefined) delete process.env[name]; else process.env[name] = value;
+    }
+  });
+  delete process.env.YOUTUBE_API_KEY;
+  process.env.CRON_SECRET = "night";
+  const open = (authorization?: string) =>
+    runNightlyCheck(new Request("https://academy.invalid/api/cron/video-check", { headers: authorization ? { authorization } : {} }));
+  assert.equal((await open()).status, 401);
+  assert.equal((await open("Bearer day")).status, 401);
+  assert.deepEqual(await (await open("Bearer night")).json(), { skipped: true });
+  delete process.env.CRON_SECRET;
+  assert.deepEqual(await (await open()).json(), { skipped: true });
 });

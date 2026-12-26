@@ -9,6 +9,21 @@ export function curriculumItemType(item: TypedItem) {
   return item.itemType ?? item.item_type ?? "";
 }
 
+/** Homework is optional, so a course is complete without it. */
+export function countsForProgress(item: TypedItem) {
+  return curriculumItemType(item) !== "assignment";
+}
+
+/** The lesson to go on with: an open required step first, then the homework after the lesson the learner opened last. */
+export function nextStep<T extends TypedItem & { id: string }>(open: T[], activeId: string | null | undefined, isDone: (item: T) => boolean): T | undefined {
+  const active = open.findIndex((item) => item.id === activeId);
+  const left = open.filter((item) => !isDone(item));
+  return left.find((item) => item.id === activeId && countsForProgress(item))
+    ?? left.find(countsForProgress)
+    ?? open.slice(Math.max(active, 0)).find((item) => !isDone(item))
+    ?? left[0];
+}
+
 function isClassItem(item: TypedItem) {
   const type = curriculumItemType(item);
   return type === "class" || type === "conceptual_session";
@@ -19,7 +34,7 @@ function isAssignmentItem(item: TypedItem) {
 }
 
 export function interleaveCurriculumItems<T extends TypedItem>(items: T[]): T[] {
-  // Saved curriculum order also defines the server's homework and quiz gates.
+  // Saved curriculum order also defines the server's project and quiz gates.
   // Only infer assignment positions for outlines that have no explicit order.
   if (items.every(item => typeof (item.orderIndex ?? item.order_index) === "number")) {
     return [...items].sort((a, b) => (a.orderIndex ?? a.order_index!) - (b.orderIndex ?? b.order_index!));

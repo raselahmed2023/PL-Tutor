@@ -70,12 +70,12 @@
             "Structured logging"
           ],
           "learningInsights": {
-            "whyLearn": "Class 01: TypeScript Architecture & Async Patterns establishes why Strict TypeScript modeling and Module boundaries matter in real professional work.",
+            "whyLearn": "TypeScript checks your code, not the data that arrives while it runs, so a wrong API answer can still crash a fully typed app. A forgotten await is just as easy to miss: the request reports success while the work behind it fails.",
             "practicalConnection": "Typed contracts and predictable async handling prevent production regressions.",
             "applications": [
-              "Strict TypeScript modeling in production or applied projects",
-              "Module boundaries in production or applied projects",
-              "Async concurrency in production or applied projects"
+              "Refuse to start the server when an environment variable is missing or wrong",
+              "Load profile, orders and messages at the same time instead of one after another",
+              "Follow one failed request through the logs by its request ID"
             ],
             "outcome": "Model data with strict TypeScript types and handle async errors and configuration predictably."
           },
@@ -84,8 +84,41 @@
           "assignment": null
         },
         {
-          "key": "m01-i02-conceptual-deep-dive-designing-typed-service-boundaries",
+          "key": "m01-i01-practice-catch-three-failures-that-typescript-cannot-see",
           "orderIndex": 2,
+          "itemType": "assignment",
+          "title": "Practice 01: Catch three failures that TypeScript cannot see",
+          "targetDurationMinutes": 75,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "A program can compile without a single warning and still crash on the first answer from a server. Produce three such failures and make each one harmless.\n1. Load the ten users from JSONPlaceholder. Declare a type with a field nickname that does not exist, use \"as User[]\" and call nickname.toUpperCase(). It compiles and then it breaks.\n2. Replace the cast by a Zod schema and take the type from it. Test it with a copy of the data in which one e-mail is missing and one id is a text.\n3. Load users, posts and todos at the same time, one of them with a wrong address. fetch does not fail on a 404, so check response.ok yourself. Compare Promise.all with Promise.allSettled. What can you still show the user?\n4. Check PORT and API_URL with a schema when the program starts. A missing value must stop it at once, with a clear message.\n5. Write one JSON line per request with number, address, duration and result.\nHand in: the repository, the three error messages before and after, and one sentence about each failure.\nGo further: add a time limit of two seconds with AbortController and one retry.",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "A program can compile without a single warning and still crash on the first answer from a server. Produce three such failures and make each one harmless.\n1. Load the ten users from JSONPlaceholder. Declare a type with a field nickname that does not exist, use \"as User[]\" and call nickname.toUpperCase(). It compiles and then it breaks.\n2. Replace the cast by a Zod schema and take the type from it. Test it with a copy of the data in which one e-mail is missing and one id is a text.\n3. Load users, posts and todos at the same time, one of them with a wrong address. fetch does not fail on a 404, so check response.ok yourself. Compare Promise.all with Promise.allSettled. What can you still show the user?\n4. Check PORT and API_URL with a schema when the program starts. A missing value must stop it at once, with a clear message.\n5. Write one JSON line per request with number, address, duration and result.\nHand in: the repository, the three error messages before and after, and one sentence about each failure.\nGo further: add a time limit of two seconds with AbortController and one retry.",
+            "rubric": [
+              {
+                "criterion": "The first failure is reproduced and explained by missing checks at run time",
+                "points": 25
+              },
+              {
+                "criterion": "Types come from the schema and are not written twice",
+                "points": 25
+              },
+              {
+                "criterion": "A partial failure still gives a useful result",
+                "points": 25
+              },
+              {
+                "criterion": "Settings are checked at the start, and logs contain no secrets",
+                "points": 25
+              }
+            ]
+          }
+        },
+        {
+          "key": "m01-i02-conceptual-deep-dive-designing-typed-service-boundaries",
+          "orderIndex": 3,
           "itemType": "conceptual_session",
           "title": "Conceptual Deep Dive: Designing Typed Service Boundaries",
           "targetDurationMinutes": 60,
@@ -97,12 +130,12 @@
             "Test seams"
           ],
           "learningInsights": {
-            "whyLearn": "Conceptual Deep Dive: Designing Typed Service Boundaries establishes why Domain boundaries and Input validation matter in real professional work.",
+            "whyLearn": "If your business rules know about Express and the database, you cannot test them without starting both. Turn the direction around, so that the details depend on the rules, and swapping a tool becomes a small change.",
             "practicalConnection": "Clear service boundaries let features evolve without breaking every caller.",
             "applications": [
-              "Domain boundaries in production or applied projects",
-              "Input validation in production or applied projects",
-              "Error shapes in production or applied projects"
+              "Test a price calculation without a running server or database",
+              "Replace the email provider in one file instead of twenty",
+              "Check form data once at the entrance so that the code inside can trust it"
             ],
             "outcome": "Draw a service boundary with validated input, one error shape and a place to test it."
           },
@@ -112,17 +145,17 @@
         },
         {
           "key": "m01-i03-mission-end-assignment-build-a-typed-rest-api",
-          "orderIndex": 3,
+          "orderIndex": 4,
           "itemType": "assignment",
           "title": "Mission-End Assignment: Build a Typed REST API",
-          "targetDurationMinutes": 30,
+          "targetDurationMinutes": 180,
           "topicBullets": [],
           "learningInsights": null,
-          "instructionMarkdown": "Deliver a small typed REST API with validation, consistent errors, and tests for success and failure paths.",
+          "instructionMarkdown": "Build the interface of a small library: books, members and loans. It is small enough for one afternoon and has a rule that is easy to break.\n1. Write the contract first: five to eight routes, with input, output and errors for each. Take all types from Zod schemas, so that strict mode finds no \"any\".\n2. Separate route, business rule and storage. Data may stay in memory, but behind an interface, so that a database can follow later.\n3. Rules: a member may have at most three books, a book can be lent only once at a time, and returning it twice is an error.\n4. All errors have the same form as in RFC 9457 (type, title, status, detail). Wrong input gives 400, an unknown book 404, a broken rule 409. Internal details never reach the outside.\n5. Test with Vitest: for each route one good case and at least one bad one, and each of the three rules.\nHand in: a repository with run instructions, the contract, green tests and three example requests with their answers.\nGo further: let two requests borrow the last copy at the same moment and prove that only one succeeds.",
           "pluginData": null,
           "assignment": {
             "type": "optional_assignment",
-            "prompt": "Deliver a small typed REST API with validation, consistent errors, and tests for success and failure paths.",
+            "prompt": "Build the interface of a small library: books, members and loans. It is small enough for one afternoon and has a rule that is easy to break.\n1. Write the contract first: five to eight routes, with input, output and errors for each. Take all types from Zod schemas, so that strict mode finds no \"any\".\n2. Separate route, business rule and storage. Data may stay in memory, but behind an interface, so that a database can follow later.\n3. Rules: a member may have at most three books, a book can be lent only once at a time, and returning it twice is an error.\n4. All errors have the same form as in RFC 9457 (type, title, status, detail). Wrong input gives 400, an unknown book 404, a broken rule 409. Internal details never reach the outside.\n5. Test with Vitest: for each route one good case and at least one bad one, and each of the three rules.\nHand in: a repository with run instructions, the contract, green tests and three example requests with their answers.\nGo further: let two requests borrow the last copy at the same moment and prove that only one succeeds.",
             "rubric": [
               {
                 "criterion": "Type safety",
@@ -141,7 +174,7 @@
         },
         {
           "key": "m01-i04-typescript-backend-checkpoint",
-          "orderIndex": 4,
+          "orderIndex": 5,
           "itemType": "quiz",
           "title": "TypeScript Backend Checkpoint",
           "targetDurationMinutes": 20,
@@ -178,12 +211,12 @@
             "Pagination design"
           ],
           "learningInsights": {
-            "whyLearn": "Class 02: Express APIs, Validation & Error Contracts establishes why Routing structure and Middleware ordering matter in real professional work.",
+            "whyLearn": "In Express the order of your lines matters: a login check registered after a route does not protect it, and an error handler placed before the routes misses their errors. You will not see this until someone sends the wrong request.",
             "practicalConnection": "Consistent API contracts reduce client complexity and make failures debuggable.",
             "applications": [
-              "Routing structure in production or applied projects",
-              "Middleware ordering in production or applied projects",
-              "Schema validation in production or applied projects"
+              "Give a mobile app the same error format from every endpoint",
+              "Slow down a script that tries thousands of passwords on your login route",
+              "Page through a long order list without skipping rows when new orders arrive"
             ],
             "outcome": "Build an Express API with ordered middleware, schema validation, one error format and rate limits."
           },
@@ -196,14 +229,14 @@
           "orderIndex": 2,
           "itemType": "assignment",
           "title": "Mission-End Assignment: Harden a Public API",
-          "targetDurationMinutes": 30,
+          "targetDurationMinutes": 150,
           "topicBullets": [],
           "learningInsights": null,
-          "instructionMarkdown": "Add validation, rate limiting, structured errors, and pagination to an existing Express API endpoint set.",
+          "instructionMarkdown": "Imagine that your library interface is open to the internet tomorrow. Prepare it for wrong input, too many requests and long lists.\n1. Start with your last API or a small one with three routes. Write a table: route, input, answer, possible errors. The code must follow it exactly.\n2. Order the middleware: request number, limit for the body size, rate limit, validation, route, error handler at the end. Say what happens when two of them change places.\n3. Allow 100 requests in 15 minutes, and only 5 for a login route, which may be a dummy for now. Answer with 429 and the header Retry-After.\n4. Add pagination with a cursor to the longest list: 20 by default, 100 at most. Entries added in between must not lead to doubles or gaps.\n5. Test the bad ways with SuperTest: broken JSON, a body that is too large, a wrong cursor, the sixth login, an unknown route, an error inside a route.\nHand in: repository, the table, test output, and a short list of what is still not protected.\nGo further: run the service twice. Why does the limit in memory no longer hold, and what would you use then?",
           "pluginData": null,
           "assignment": {
             "type": "optional_assignment",
-            "prompt": "Add validation, rate limiting, structured errors, and pagination to an existing Express API endpoint set.",
+            "prompt": "Imagine that your library interface is open to the internet tomorrow. Prepare it for wrong input, too many requests and long lists.\n1. Start with your last API or a small one with three routes. Write a table: route, input, answer, possible errors. The code must follow it exactly.\n2. Order the middleware: request number, limit for the body size, rate limit, validation, route, error handler at the end. Say what happens when two of them change places.\n3. Allow 100 requests in 15 minutes, and only 5 for a login route, which may be a dummy for now. Answer with 429 and the header Retry-After.\n4. Add pagination with a cursor to the longest list: 20 by default, 100 at most. Entries added in between must not lead to doubles or gaps.\n5. Test the bad ways with SuperTest: broken JSON, a body that is too large, a wrong cursor, the sixth login, an unknown route, an error inside a route.\nHand in: repository, the table, test output, and a short list of what is still not protected.\nGo further: run the service twice. Why does the limit in memory no longer hold, and what would you use then?",
             "rubric": [
               {
                 "criterion": "Contract consistency",
@@ -259,12 +292,12 @@
             "Transactions"
           ],
           "learningInsights": {
-            "whyLearn": "Class 03: Relational Modeling & Drizzle Migrations establishes why Normalization and Foreign keys and constraints matter in real professional work.",
+            "whyLearn": "Your code will forget a check sooner or later, but a constraint in the database will not. And once customers have data, renaming a column is no longer a quick edit, it is a step that you have to plan and test.",
             "practicalConnection": "Correct constraints and migrations protect data integrity as schemas evolve.",
             "applications": [
-              "Normalization in production or applied projects",
-              "Foreign keys and constraints in production or applied projects",
-              "Drizzle schema in production or applied projects"
+              "Make it impossible to save an order for a customer who does not exist",
+              "Split a full name column into two without losing a single row",
+              "Fill a test database with sample shops and users in one command"
             ],
             "outcome": "Design a normalized schema with constraints in Drizzle and change it safely through migrations."
           },
@@ -273,8 +306,41 @@
           "assignment": null
         },
         {
-          "key": "m03-i02-class-04-transactions-indexes-query-tuning",
+          "key": "m03-i01-practice-change-a-table-without-losing-a-row",
           "orderIndex": 2,
+          "itemType": "assignment",
+          "title": "Practice 03: Change a table without losing a row",
+          "targetDurationMinutes": 90,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "A shop wants to store first and last name separately. The table is already in use, so the change has to happen in small safe steps.\n1. Start PostgreSQL in Docker, or PGlite if your computer is short of memory. Describe customers, products, orders and order lines in Drizzle, with keys, unique e-mail, a price above 0 and rules for deleting.\n2. Create the first migration and fill in 20 customers, 30 products and 200 orders with a script that always gives the same data.\n3. Try five wrong entries, such as a negative price or an order without a customer. The database itself must refuse each one.\n4. Split full_name in three migrations: add the new columns, fill them, then make them required and remove the old one. Read the SQL before you run it.\n5. Count rows and compare ten names before and after. What do you do with a name of one word?\nHand in: the schema, the migrations, the output of the five attempts and a note on the way back after each step.\nGo further: write which step could stop a table with ten million rows for a long time.",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "A shop wants to store first and last name separately. The table is already in use, so the change has to happen in small safe steps.\n1. Start PostgreSQL in Docker, or PGlite if your computer is short of memory. Describe customers, products, orders and order lines in Drizzle, with keys, unique e-mail, a price above 0 and rules for deleting.\n2. Create the first migration and fill in 20 customers, 30 products and 200 orders with a script that always gives the same data.\n3. Try five wrong entries, such as a negative price or an order without a customer. The database itself must refuse each one.\n4. Split full_name in three migrations: add the new columns, fill them, then make them required and remove the old one. Read the SQL before you run it.\n5. Count rows and compare ten names before and after. What do you do with a name of one word?\nHand in: the schema, the migrations, the output of the five attempts and a note on the way back after each step.\nGo further: write which step could stop a table with ten million rows for a long time.",
+            "rubric": [
+              {
+                "criterion": "Rules for the data are in the database and not only in the code",
+                "points": 25
+              },
+              {
+                "criterion": "The change happens in steps, so that old and new code can both run",
+                "points": 25
+              },
+              {
+                "criterion": "Numbers and names are compared before and after",
+                "points": 25
+              },
+              {
+                "criterion": "For every migration the way back is described",
+                "points": 25
+              }
+            ]
+          }
+        },
+        {
+          "key": "m03-i02-class-04-transactions-indexes-query-tuning",
+          "orderIndex": 3,
           "itemType": "class",
           "title": "Class 04: Transactions, Indexes & Query Tuning",
           "targetDurationMinutes": 120,
@@ -287,12 +353,12 @@
             "Connection pooling"
           ],
           "learningInsights": {
-            "whyLearn": "Class 04: Transactions, Indexes & Query Tuning establishes why Isolation levels and Locking basics matter in real professional work.",
+            "whyLearn": "Everything is fast with a hundred rows, so these problems stay hidden until you have real users. Two of them may also book the same room at the same moment, and both can succeed unless your transaction prevents it.",
             "practicalConnection": "Query and transaction design determine whether a SaaS stays fast under load.",
             "applications": [
-              "Isolation levels in production or applied projects",
-              "Locking basics in production or applied projects",
-              "Composite indexes in production or applied projects"
+              "Move money between two accounts so that either both steps happen or none",
+              "Read an EXPLAIN plan and see why a search ignores your index",
+              "Replace 101 small queries behind a list page with one or two"
             ],
             "outcome": "Use transactions, composite indexes and EXPLAIN plans to keep queries correct and fast."
           },
@@ -301,18 +367,51 @@
           "assignment": null
         },
         {
-          "key": "m03-i03-multi-tenant-saas-data-layer",
-          "orderIndex": 3,
-          "itemType": "project",
-          "title": "Multi-Tenant SaaS Data Layer",
-          "targetDurationMinutes": 90,
+          "key": "m03-i02-practice-make-a-slow-query-fast-and-prove-it",
+          "orderIndex": 4,
+          "itemType": "assignment",
+          "title": "Practice 04: Make a slow query fast and prove it",
+          "targetDurationMinutes": 100,
           "topicBullets": [],
           "learningInsights": null,
-          "instructionMarkdown": "Design a tenant-isolated PostgreSQL schema with migrations, query helpers, and transactional workflows.",
+          "instructionMarkdown": "\"It feels faster\" does not count here. Measure, change one thing, measure again.\n1. Create 5,000 customers and 500,000 orders with generate_series in PostgreSQL. An order has customer, status, date and amount. Run ANALYZE afterwards.\n2. Look for the last 20 open orders of one customer. Read EXPLAIN ANALYZE: which kind of scan, how many rows read, how much time?\n3. Add an index on customer, status and date. Then swap the order of its columns. Which version helps, and why?\n4. Load 50 orders with their customer names, once with 51 single queries and once with a join. Compare the time.\n5. Open two sessions and sell the last seat of a concert in both at the same moment. Show the double sale first, then prevent it with a transaction and SELECT ... FOR UPDATE.\nHand in: the SQL file, the plans before and after with your remarks, and the course of both sessions.\nGo further: measure what the index costs when you insert 100,000 new rows.",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "\"It feels faster\" does not count here. Measure, change one thing, measure again.\n1. Create 5,000 customers and 500,000 orders with generate_series in PostgreSQL. An order has customer, status, date and amount. Run ANALYZE afterwards.\n2. Look for the last 20 open orders of one customer. Read EXPLAIN ANALYZE: which kind of scan, how many rows read, how much time?\n3. Add an index on customer, status and date. Then swap the order of its columns. Which version helps, and why?\n4. Load 50 orders with their customer names, once with 51 single queries and once with a join. Compare the time.\n5. Open two sessions and sell the last seat of a concert in both at the same moment. Show the double sale first, then prevent it with a transaction and SELECT ... FOR UPDATE.\nHand in: the SQL file, the plans before and after with your remarks, and the course of both sessions.\nGo further: measure what the index costs when you insert 100,000 new rows.",
+            "rubric": [
+              {
+                "criterion": "Every claim about speed is supported by a plan or a measured time",
+                "points": 25
+              },
+              {
+                "criterion": "The order of the columns in the index is explained by the query",
+                "points": 25
+              },
+              {
+                "criterion": "The many small queries are recognized and replaced",
+                "points": 25
+              },
+              {
+                "criterion": "The double sale is shown first and then safely prevented",
+                "points": 25
+              }
+            ]
+          }
+        },
+        {
+          "key": "m03-i03-multi-tenant-saas-data-layer",
+          "orderIndex": 5,
+          "itemType": "project",
+          "title": "Multi-Tenant SaaS Data Layer",
+          "targetDurationMinutes": 480,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Several companies will write invoices in the same application, and none may ever see the data of another. Build the data layer for it, without any user interface.\n1. Draw the model: companies, users, memberships with a role, customers, invoices, lines. Each table with company data has a tenant_id, and unique values and keys include it where needed.\n2. Write it in Drizzle with migrations that build an empty database completely. Each company has its own invoice numbers without gaps.\n3. Write helpers that never run without a company number. Add row-level security in PostgreSQL as a second lock, and use a database user that cannot switch it off.\n4. Create test data: three companies of very different size and 100,000 invoices together.\n5. Write two workflows as transactions: finish an invoice with its number, and register a payment. Two at the same time must not break anything.\n6. Test the separation: read, change, delete, joins and foreign numbers in the input. Forget the company number once on purpose and show that the second lock holds.\n7. Choose five typical queries, read their plans and add indexes. Write down each one before and after.\nHand in: repository, drawing, green tests and two pages on decisions and speed.\nGo further: move one company to its own database without touching the others.",
           "pluginData": null,
           "assignment": {
             "type": "module_project",
-            "prompt": "Design a tenant-isolated PostgreSQL schema with migrations, query helpers, and transactional workflows.",
+            "prompt": "Several companies will write invoices in the same application, and none may ever see the data of another. Build the data layer for it, without any user interface.\n1. Draw the model: companies, users, memberships with a role, customers, invoices, lines. Each table with company data has a tenant_id, and unique values and keys include it where needed.\n2. Write it in Drizzle with migrations that build an empty database completely. Each company has its own invoice numbers without gaps.\n3. Write helpers that never run without a company number. Add row-level security in PostgreSQL as a second lock, and use a database user that cannot switch it off.\n4. Create test data: three companies of very different size and 100,000 invoices together.\n5. Write two workflows as transactions: finish an invoice with its number, and register a payment. Two at the same time must not break anything.\n6. Test the separation: read, change, delete, joins and foreign numbers in the input. Forget the company number once on purpose and show that the second lock holds.\n7. Choose five typical queries, read their plans and add indexes. Write down each one before and after.\nHand in: repository, drawing, green tests and two pages on decisions and speed.\nGo further: move one company to its own database without touching the others.",
             "rubric": [
               {
                 "criterion": "Tenant isolation",
@@ -331,7 +430,7 @@
         },
         {
           "key": "m03-i04-data-layer-checkpoint",
-          "orderIndex": 4,
+          "orderIndex": 6,
           "itemType": "quiz",
           "title": "Data Layer Checkpoint",
           "targetDurationMinutes": 20,
@@ -368,12 +467,12 @@
             "Audit logging"
           ],
           "learningInsights": {
-            "whyLearn": "Class 05: Sessions, OAuth & Tenant Isolation establishes why OAuth flows and Session cookies matter in real professional work.",
+            "whyLearn": "Logging in is the easy half. A common leak needs no stolen password: a signed-in user changes an ID in the address and sees another company's data, because you checked who they are but not what they may open.",
             "practicalConnection": "Auth bugs become authorization bugs unless tenant and role checks live at the boundary.",
             "applications": [
-              "OAuth flows in production or applied projects",
-              "Session cookies in production or applied projects",
-              "Role checks in production or applied projects"
+              "Write a test that company A gets an error when it asks for company B's invoice",
+              "Add a Google sign-in and keep the session in a cookie that scripts cannot read",
+              "Look up in the audit log who changed a user's role and when"
             ],
             "outcome": "Sign users in with OAuth and session cookies and check role and tenant on every request."
           },
@@ -386,14 +485,14 @@
           "orderIndex": 2,
           "itemType": "assignment",
           "title": "Mission-End Assignment: Add Multi-Tenant Auth",
-          "targetDurationMinutes": 30,
+          "targetDurationMinutes": 240,
           "topicBullets": [],
           "learningInsights": null,
-          "instructionMarkdown": "Implement OAuth login, role-gated routes, and tenant-scoped queries with tests proving isolation.",
+          "instructionMarkdown": "People log in with GitHub, belong to one or more companies and see only what their role allows. Build it so that a test can prove it.\n1. Set up Better Auth in your application with GitHub login and the plugin for organizations. The OAuth app is free. Write down which address may be the return address and why.\n2. Look at the session cookie in the browser: HttpOnly, Secure, SameSite, lifetime. On http://localhost Secure is missing; say why and when it must be there. After logging out, the old cookie must be worthless.\n3. Three roles: owner, member, reader. Check the right on the server for every route. Hiding a button is not protection.\n4. Take the company from the session and never from the address or the body. Every query gets it through one function.\n5. Tests: two companies with the same kind of data, foreign ids in the address, a reader who wants to delete, a member who was removed a minute ago, a request without login.\nHand in: repository with a setup guide, a table of roles and rights, and green tests that would fail without your checks.\nGo further: write a log of who changed which role and when, and show that nobody can change an entry afterwards.",
           "pluginData": null,
           "assignment": {
             "type": "optional_assignment",
-            "prompt": "Implement OAuth login, role-gated routes, and tenant-scoped queries with tests proving isolation.",
+            "prompt": "People log in with GitHub, belong to one or more companies and see only what their role allows. Build it so that a test can prove it.\n1. Set up Better Auth in your application with GitHub login and the plugin for organizations. The OAuth app is free. Write down which address may be the return address and why.\n2. Look at the session cookie in the browser: HttpOnly, Secure, SameSite, lifetime. On http://localhost Secure is missing; say why and when it must be there. After logging out, the old cookie must be worthless.\n3. Three roles: owner, member, reader. Check the right on the server for every route. Hiding a button is not protection.\n4. Take the company from the session and never from the address or the body. Every query gets it through one function.\n5. Tests: two companies with the same kind of data, foreign ids in the address, a reader who wants to delete, a member who was removed a minute ago, a request without login.\nHand in: repository with a setup guide, a table of roles and rights, and green tests that would fail without your checks.\nGo further: write a log of who changed which role and when, and show that nobody can change an entry afterwards.",
             "rubric": [
               {
                 "criterion": "Auth flow correctness",
@@ -449,12 +548,12 @@
             "Accessibility"
           ],
           "learningInsights": {
-            "whyLearn": "Class 06: Next.js App Router & Streaming UI establishes why Server components and Route handlers matter in real professional work.",
+            "whyLearn": "You have to know which code runs on the server and which is sent to the browser, or a secret can end up in the wrong place. The cache is the other surprise: a page may show old data after a save until you tell Next.js what changed.",
             "practicalConnection": "Streaming interfaces make AI features feel responsive while preserving clear server boundaries.",
             "applications": [
-              "Server components in production or applied projects",
-              "Route handlers in production or applied projects",
-              "Streaming responses in production or applied projects"
+              "Show the page frame at once while a slow report is still loading",
+              "Mark a message as sent right away and undo it if the server refuses",
+              "Make a streaming answer usable for people who work with a screen reader"
             ],
             "outcome": "Build an App Router page that streams its response and refreshes its cached data correctly."
           },
@@ -463,8 +562,41 @@
           "assignment": null
         },
         {
-          "key": "m05-i02-conceptual-deep-dive-designing-rag-pipelines-tool-calling",
+          "key": "m05-i01-practice-stream-a-slow-page-and-keep-its-data-fresh",
           "orderIndex": 2,
+          "itemType": "assignment",
+          "title": "Practice 06: Stream a slow page and keep its data fresh",
+          "targetDurationMinutes": 120,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "One slow number should not hold up a whole page. Build a small board for tasks and improve what the user feels.\n1. Create a page with the App Router: title, list of tasks, and a box with statistics that takes three seconds on every visit. Begin the box with await connection() from next/server, otherwise Next.js prepares it during the build. Measure when the first text appears.\n2. Put the box into Suspense with a placeholder of the same size. Measure again.\n3. Add a form that saves a new task with a server action and checks it. Leave out revalidatePath first. What does the list show?\n4. Show the new task at once with useOptimistic. Let every fifth save fail. The task must disappear again, with a message that people understand.\n5. Stream a text of 100 words from a route word by word. Add a stop button and an area with aria-live, so that screen readers are not flooded.\nHand in: the repository, both times and a recording of 30 seconds that shows a failed save.\nGo further: turn off JavaScript in the browser and see which parts still work.",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "One slow number should not hold up a whole page. Build a small board for tasks and improve what the user feels.\n1. Create a page with the App Router: title, list of tasks, and a box with statistics that takes three seconds on every visit. Begin the box with await connection() from next/server, otherwise Next.js prepares it during the build. Measure when the first text appears.\n2. Put the box into Suspense with a placeholder of the same size. Measure again.\n3. Add a form that saves a new task with a server action and checks it. Leave out revalidatePath first. What does the list show?\n4. Show the new task at once with useOptimistic. Let every fifth save fail. The task must disappear again, with a message that people understand.\n5. Stream a text of 100 words from a route word by word. Add a stop button and an area with aria-live, so that screen readers are not flooded.\nHand in: the repository, both times and a recording of 30 seconds that shows a failed save.\nGo further: turn off JavaScript in the browser and see which parts still work.",
+            "rubric": [
+              {
+                "criterion": "The first text no longer waits for the slow box, shown with two times",
+                "points": 25
+              },
+              {
+                "criterion": "Data is fresh after saving, and the reason is explained",
+                "points": 25
+              },
+              {
+                "criterion": "A failed save is taken back and explained to the user",
+                "points": 25
+              },
+              {
+                "criterion": "Streaming can be stopped and is usable with a screen reader",
+                "points": 25
+              }
+            ]
+          }
+        },
+        {
+          "key": "m05-i02-conceptual-deep-dive-designing-rag-pipelines-tool-calling",
+          "orderIndex": 3,
           "itemType": "conceptual_session",
           "title": "Conceptual Deep Dive: Designing RAG Pipelines & Tool Calling",
           "targetDurationMinutes": 60,
@@ -476,12 +608,12 @@
             "Prompt injection defenses"
           ],
           "learningInsights": {
-            "whyLearn": "Conceptual Deep Dive: Designing RAG Pipelines & Tool Calling establishes why Chunking strategies and Retrieval evaluation matter in real professional work.",
+            "whyLearn": "When an AI feature answers wrongly, the model is often not the cause: the right paragraph was never found. If you plan the search, the tools and their limits on paper, you know what to test before you build any interface.",
             "practicalConnection": "Reliable AI apps combine grounded retrieval, bounded tools, and explicit evaluation.",
             "applications": [
-              "Chunking strategies in production or applied projects",
-              "Retrieval evaluation in production or applied projects",
-              "Tool schemas in production or applied projects"
+              "Collect 20 real questions and check whether the search finds the right page for each",
+              "Define a refund tool with a maximum amount that the model cannot exceed",
+              "List the actions an uploaded file may never trigger, even if its text asks for them"
             ],
             "outcome": "Design a RAG pipeline with tested retrieval, strict tool schemas and defenses against prompt injection."
           },
@@ -490,8 +622,41 @@
           "assignment": null
         },
         {
+          "key": "m05-i02-practice-plan-a-rag-feature-on-two-pages-before-you-code",
+          "orderIndex": 4,
+          "itemType": "assignment",
+          "title": "Practice: Plan a RAG feature on two pages before you code",
+          "targetDurationMinutes": 90,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "A study portal wants a helper that answers from its own course texts and can open a ticket for the office. Decide now what is expensive to change later.\n1. Write 20 questions a student would really ask and 5 the texts cannot answer. Mark where each answer should come from.\n2. Plan the knowledge: which texts, how they are cut, which details are saved with each piece, what happens when a text changes, who may see what.\n3. Describe two functions for the model with JSON Schema: search_texts and create_ticket. Give limits for length, number and values, and say which one needs a yes from the student.\n4. Decide how you measure: right passage among the first five, correct source, honest \"I do not know\", time, cost for 1,000 questions.\n5. Write four ways to misuse it, such as orders hidden in a text, and an answer in code for each.\nHand in: two pages with one drawing, the two schemas and the 25 questions.\nGo further: work through three questions by hand with real texts and correct your plan.",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "A study portal wants a helper that answers from its own course texts and can open a ticket for the office. Decide now what is expensive to change later.\n1. Write 20 questions a student would really ask and 5 the texts cannot answer. Mark where each answer should come from.\n2. Plan the knowledge: which texts, how they are cut, which details are saved with each piece, what happens when a text changes, who may see what.\n3. Describe two functions for the model with JSON Schema: search_texts and create_ticket. Give limits for length, number and values, and say which one needs a yes from the student.\n4. Decide how you measure: right passage among the first five, correct source, honest \"I do not know\", time, cost for 1,000 questions.\n5. Write four ways to misuse it, such as orders hidden in a text, and an answer in code for each.\nHand in: two pages with one drawing, the two schemas and the 25 questions.\nGo further: work through three questions by hand with real texts and correct your plan.",
+            "rubric": [
+              {
+                "criterion": "The questions sound like students and include some without an answer",
+                "points": 25
+              },
+              {
+                "criterion": "Cutting, details, updates and rights all have a decision with a reason",
+                "points": 25
+              },
+              {
+                "criterion": "Schemas limit the input so that code can check it",
+                "points": 25
+              },
+              {
+                "criterion": "Success and misuse are described so that they can be tested",
+                "points": 25
+              }
+            ]
+          }
+        },
+        {
           "key": "m05-i03-class-07-ai-sdk-integration-with-byok-failover",
-          "orderIndex": 3,
+          "orderIndex": 5,
           "itemType": "class",
           "title": "Class 07: AI SDK Integration with BYOK Failover",
           "targetDurationMinutes": 120,
@@ -504,12 +669,12 @@
             "Auditability"
           ],
           "learningInsights": {
-            "whyLearn": "Class 07: AI SDK Integration with BYOK Failover establishes why Provider routing and Client-only BYOK headers matter in real professional work.",
+            "whyLearn": "With BYOK, short for bring your own key, your users pay for their own AI use and trust you with a key that can cost them money. One careless log line can expose it, so every place the key passes through needs your attention.",
             "practicalConnection": "Multi-provider failover keeps AI features available without storing user keys server-side.",
             "applications": [
-              "Provider routing in production or applied projects",
-              "Client-only BYOK headers in production or applied projects",
-              "Structured output validation in production or applied projects"
+              "Let users of a study app add their own API key and keep it in their browser",
+              "Continue with another provider when a stream stops in the middle of an answer",
+              "Check the model's answer against a schema before it reaches your database"
             ],
             "outcome": "Route AI requests across providers with user-supplied keys, validated output and a streaming fallback."
           },
@@ -518,18 +683,51 @@
           "assignment": null
         },
         {
-          "key": "m05-i04-mission-end-assignment-ship-an-ai-rag-feature",
-          "orderIndex": 4,
+          "key": "m05-i03-practice-switch-providers-in-the-middle-of-trouble",
+          "orderIndex": 6,
           "itemType": "assignment",
-          "title": "Mission-End Assignment: Ship an AI RAG Feature",
-          "targetDurationMinutes": 30,
+          "title": "Practice 07: Switch providers in the middle of trouble",
+          "targetDurationMinutes": 100,
           "topicBullets": [],
           "learningInsights": null,
-          "instructionMarkdown": "Build a grounded RAG endpoint with source citations, validation, and client-side BYOK support.",
+          "instructionMarkdown": "One provider is slow, another refuses the key, a third breaks off in the middle. Build the switch with invented models, so that no key and no money is needed.\n1. Make three mock models with the AI SDK: one that works, one that fails, one that stops after ten words.\n2. Write a function that tries the providers in order. Switch after a time limit, 429 or 5xx, but not after 401 or wrong input. Why not?\n3. Decide what the user sees when a stream breaks after half of the answer: continue, start again, or mark it as incomplete?\n4. Users bring their own key. It stays in the browser and travels only with the request that needs it. Search logs, error messages and stored data to show that it appears nowhere.\n5. Ask for an answer as an object and check it with Zod. Repeat a wrong one once, then report an error.\nHand in: the code, tests for at least six cases and a small table: error, switch or not, message for the user.\nGo further: leave out a provider for one minute after three failures in a row.",
           "pluginData": null,
           "assignment": {
             "type": "optional_assignment",
-            "prompt": "Build a grounded RAG endpoint with source citations, validation, and client-side BYOK support.",
+            "prompt": "One provider is slow, another refuses the key, a third breaks off in the middle. Build the switch with invented models, so that no key and no money is needed.\n1. Make three mock models with the AI SDK: one that works, one that fails, one that stops after ten words.\n2. Write a function that tries the providers in order. Switch after a time limit, 429 or 5xx, but not after 401 or wrong input. Why not?\n3. Decide what the user sees when a stream breaks after half of the answer: continue, start again, or mark it as incomplete?\n4. Users bring their own key. It stays in the browser and travels only with the request that needs it. Search logs, error messages and stored data to show that it appears nowhere.\n5. Ask for an answer as an object and check it with Zod. Repeat a wrong one once, then report an error.\nHand in: the code, tests for at least six cases and a small table: error, switch or not, message for the user.\nGo further: leave out a provider for one minute after three failures in a row.",
+            "rubric": [
+              {
+                "criterion": "Each kind of error leads to the right decision and has a reason",
+                "points": 25
+              },
+              {
+                "criterion": "A broken stream is never shown as a finished answer",
+                "points": 25
+              },
+              {
+                "criterion": "The key is proved to be absent from logs, errors and storage",
+                "points": 25
+              },
+              {
+                "criterion": "Number of attempts and total waiting time are limited",
+                "points": 25
+              }
+            ]
+          }
+        },
+        {
+          "key": "m05-i04-mission-end-assignment-ship-an-ai-rag-feature",
+          "orderIndex": 7,
+          "itemType": "assignment",
+          "title": "Mission-End Assignment: Ship an AI RAG Feature",
+          "targetDurationMinutes": 300,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Let users ask questions about their own documents and see for each sentence where it comes from. Build it with free parts on your computer.\n1. Loading: accept text and Markdown files, cut them at headings, create embeddings with a local model in Ollama such as nomic-embed-text, and save them with pgvector together with document, section and company.\n2. Search: the five nearest pieces of the user's own company. Below a similarity you have tested, the answer is \"I could not find this in your documents.\"\n3. Answer: only from the pieces, as a stream, with numbered sources that open the passage. A number without a piece is removed in code.\n4. Key: use Ollama by default. Users may enter their own key for a provider. It stays in the browser and never reaches database, log or address.\n5. Test 20 questions: 12 with an answer, 4 without, 2 about another company's text, 2 with an order hidden in a document.\nHand in: repository with setup guide, table of the 20 questions, tests, and a video of one minute.\nGo further: add keyword search and join both lists. Which of your questions gain?",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "Let users ask questions about their own documents and see for each sentence where it comes from. Build it with free parts on your computer.\n1. Loading: accept text and Markdown files, cut them at headings, create embeddings with a local model in Ollama such as nomic-embed-text, and save them with pgvector together with document, section and company.\n2. Search: the five nearest pieces of the user's own company. Below a similarity you have tested, the answer is \"I could not find this in your documents.\"\n3. Answer: only from the pieces, as a stream, with numbered sources that open the passage. A number without a piece is removed in code.\n4. Key: use Ollama by default. Users may enter their own key for a provider. It stays in the browser and never reaches database, log or address.\n5. Test 20 questions: 12 with an answer, 4 without, 2 about another company's text, 2 with an order hidden in a document.\nHand in: repository with setup guide, table of the 20 questions, tests, and a video of one minute.\nGo further: add keyword search and join both lists. Which of your questions gain?",
             "rubric": [
               {
                 "criterion": "Retrieval grounding",
@@ -548,7 +746,7 @@
         },
         {
           "key": "m05-i05-ai-rag-checkpoint",
-          "orderIndex": 5,
+          "orderIndex": 8,
           "itemType": "quiz",
           "title": "AI RAG Checkpoint",
           "targetDurationMinutes": 20,
@@ -585,12 +783,12 @@
             "Rollback plans"
           ],
           "learningInsights": {
-            "whyLearn": "Class 08: Docker, NGINX, CI/CD & Observability establishes why Container builds and Reverse proxy routing matter in real professional work.",
+            "whyLearn": "\"It works on my machine\" is rarely a problem when the same image runs on your laptop and on the server. Health checks and a rollback you have already tried make the next release far less stressful for you.",
             "practicalConnection": "Deployment automation and observability turn a demo into an operable product.",
             "applications": [
-              "Container builds in production or applied projects",
-              "Reverse proxy routing in production or applied projects",
-              "CI pipelines in production or applied projects"
+              "Run two apps on one small server under two domain names",
+              "Find out why a streamed AI answer arrives all at once behind NGINX",
+              "Undo a release in one step when it breaks the login"
             ],
             "outcome": "Ship an app in containers behind NGINX with a CI pipeline, health checks, metrics and logs."
           },
@@ -599,8 +797,41 @@
           "assignment": null
         },
         {
-          "key": "m06-i02-deployment-ci-cd-capstone-checkpoint",
+          "key": "m06-i01-practice-put-an-app-behind-nginx-and-break-it-on-purpose",
           "orderIndex": 2,
+          "itemType": "assignment",
+          "title": "Practice 08: Put an app behind NGINX and break it on purpose",
+          "targetDurationMinutes": 150,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Deployment is learned in the moment something fails. Build the whole chain on your computer and then disturb it.\n1. Write a Dockerfile with several stages for your app. The final image has no build tools, does not run as root and contains no secrets. Compare its size with a simple version.\n2. Start app, PostgreSQL and NGINX with Docker Compose, with health checks. The app waits until the database is ready.\n3. A streamed answer arrives all at once behind NGINX. Find the setting for buffering and correct it only for this route.\n4. Write a workflow in GitHub Actions: check types, test, build the image. A red test must stop the build.\n5. Stop the database, then start an image that crashes. What do the health check and the log show? Go back to the last good image and measure how long it takes.\nHand in: repository, link to a red and a green run, the log of the failure and the time needed to go back.\nGo further: update the app while a script sends one request per second. How many fail?",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "Deployment is learned in the moment something fails. Build the whole chain on your computer and then disturb it.\n1. Write a Dockerfile with several stages for your app. The final image has no build tools, does not run as root and contains no secrets. Compare its size with a simple version.\n2. Start app, PostgreSQL and NGINX with Docker Compose, with health checks. The app waits until the database is ready.\n3. A streamed answer arrives all at once behind NGINX. Find the setting for buffering and correct it only for this route.\n4. Write a workflow in GitHub Actions: check types, test, build the image. A red test must stop the build.\n5. Stop the database, then start an image that crashes. What do the health check and the log show? Go back to the last good image and measure how long it takes.\nHand in: repository, link to a red and a green run, the log of the failure and the time needed to go back.\nGo further: update the app while a script sends one request per second. How many fail?",
+            "rubric": [
+              {
+                "criterion": "The image is small, runs without root and holds no secrets",
+                "points": 25
+              },
+              {
+                "criterion": "Streaming works through NGINX, and the changed setting is explained",
+                "points": 25
+              },
+              {
+                "criterion": "A failing test stops the build, as a linked run shows",
+                "points": 25
+              },
+              {
+                "criterion": "Both failures are found by health check or log, and the way back is timed",
+                "points": 25
+              }
+            ]
+          }
+        },
+        {
+          "key": "m06-i02-deployment-ci-cd-capstone-checkpoint",
+          "orderIndex": 3,
           "itemType": "quiz",
           "title": "Deployment, CI/CD & Capstone checkpoint",
           "targetDurationMinutes": 20,
@@ -612,17 +843,17 @@
         },
         {
           "key": "m06-i03-deployed-multi-tenant-ai-saas-capstone",
-          "orderIndex": 3,
+          "orderIndex": 4,
           "itemType": "capstone",
           "title": "Deployed Multi-Tenant AI SaaS Capstone",
-          "targetDurationMinutes": 120,
+          "targetDurationMinutes": 600,
           "topicBullets": [],
           "learningInsights": null,
-          "instructionMarkdown": "Deploy a multi-tenant AI SaaS with auth, database, RAG feature, CI/CD, and observability. Submit repository, live demo, and architecture notes.",
+          "instructionMarkdown": "Bring together everything from this course in one small product for several companies, and put it on the internet. Choose a problem you know, for example the documents of tutoring centers or repair requests of apartment houses.\n1. Idea: one page with users, three functions, the limits of the first version and a drawing of the system.\n2. Base: company model with migrations, login with OAuth, three roles, separation by code and by row-level security. Test it before you go on.\n3. Main function: one workflow from start to end with validation, clear errors, pagination and pages that stream.\n4. AI: questions about the documents of the own company, with sources and an honest \"not found\". Users can bring their own key. Without a key the application still shows the passages it found. A free host cannot run Ollama, so let this search work without a model, for example with the full-text search of PostgreSQL.\n5. Safety: limits per user and company, checked uploads, orders hidden in documents, no secrets in repository or log. Write down five attacks you tried.\n6. Tests and CI: unit, integration with a real PostgreSQL in GitHub Actions, separation of companies, and 20 questions for the search. A red test stops the deployment.\n7. Operation: deploy on free plans, for example the application on Vercel and the database on Neon, separate settings for test and live, health check, logs with request number, a backup you have restored once.\n8. Measure: the slowest route before and after an improvement, right passages among the first five, cost per 1,000 questions.\nHand in: repository, address of the running application with two test companies, architecture notes of three pages, and a demo video of four minutes that also shows a refused access.\nGo further: ask three people to try it and repair the point at which most of them got stuck.",
           "pluginData": null,
           "assignment": {
             "type": "final_capstone",
-            "prompt": "Deploy a multi-tenant AI SaaS with auth, database, RAG feature, CI/CD, and observability. Submit repository, live demo, and architecture notes.",
+            "prompt": "Bring together everything from this course in one small product for several companies, and put it on the internet. Choose a problem you know, for example the documents of tutoring centers or repair requests of apartment houses.\n1. Idea: one page with users, three functions, the limits of the first version and a drawing of the system.\n2. Base: company model with migrations, login with OAuth, three roles, separation by code and by row-level security. Test it before you go on.\n3. Main function: one workflow from start to end with validation, clear errors, pagination and pages that stream.\n4. AI: questions about the documents of the own company, with sources and an honest \"not found\". Users can bring their own key. Without a key the application still shows the passages it found. A free host cannot run Ollama, so let this search work without a model, for example with the full-text search of PostgreSQL.\n5. Safety: limits per user and company, checked uploads, orders hidden in documents, no secrets in repository or log. Write down five attacks you tried.\n6. Tests and CI: unit, integration with a real PostgreSQL in GitHub Actions, separation of companies, and 20 questions for the search. A red test stops the deployment.\n7. Operation: deploy on free plans, for example the application on Vercel and the database on Neon, separate settings for test and live, health check, logs with request number, a backup you have restored once.\n8. Measure: the slowest route before and after an improvement, right passages among the first five, cost per 1,000 questions.\nHand in: repository, address of the running application with two test companies, architecture notes of three pages, and a demo video of four minutes that also shows a refused access.\nGo further: ask three people to try it and repair the point at which most of them got stuck.",
             "rubric": [
               {
                 "criterion": "End-to-end functionality",
@@ -641,7 +872,7 @@
         },
         {
           "key": "m06-i04-mock-full-stack-ai-interview",
-          "orderIndex": 4,
+          "orderIndex": 5,
           "itemType": "mock_interview",
           "title": "Mock Full-Stack + AI Interview",
           "targetDurationMinutes": 30,
@@ -678,12 +909,12 @@
             "Failure isolation"
           ],
           "learningInsights": {
-            "whyLearn": "Bonus Class: System Design for AI Products establishes why Capacity estimation and Queues and workers matter in real professional work.",
+            "whyLearn": "One slow model provider can block your whole app if every request waits for it. A rough calculation with users, tokens and seconds shows you where a queue, a cache or a spending limit belongs, before you write any code.",
             "practicalConnection": "System design interviews reward explicit trade-offs and failure-mode thinking.",
             "applications": [
-              "Capacity estimation in production or applied projects",
-              "Queues and workers in production or applied projects",
-              "Caching layers in production or applied projects"
+              "Estimate the monthly model bill for 2,000 students who ask ten questions a day",
+              "Keep login and search working while the AI part is down",
+              "Decide whether users on two continents need a second server region"
             ],
             "outcome": "Sketch an AI product's architecture with capacity estimates, queues, caches and a cost limit."
           },
@@ -692,8 +923,41 @@
           "assignment": null
         },
         {
-          "key": "m07-i02-bonus-class-testing-strategy-quality-gates",
+          "key": "m07-i01-practice-size-an-ai-study-helper-for-2-000-students",
           "orderIndex": 2,
+          "itemType": "assignment",
+          "title": "Practice: Size an AI study helper for 2,000 students",
+          "targetDurationMinutes": 75,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Before you draw boxes, calculate. A few numbers decide whether you need one small server or ten.\n1. 2,000 students ask ten questions a day, and 20 percent of them come in the busiest hour. How many per second? One answer takes 8 seconds. How many run at the same time? Check: about 1.1 and 9.\n2. A question has 1,500 input and 300 output tokens. Look up the public prices of two models, note the date and calculate a month. What changes if 30 percent come from a cache?\n3. Draw the system: browser, server, queue, search, model, database. Mark for each arrow what happens when the other side does not answer.\n4. Plan repeats with growing pauses and a bit of chance. Why would immediate repeats make a failure worse?\n5. Set steps for the budget: a message at 50 percent, a smaller model at 80, only saved answers at 100.\nHand in: the calculation, the drawing and one page with three decisions, each with the option you rejected.\nGo further: the evening before an exam brings five times the load. What breaks first?",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "Before you draw boxes, calculate. A few numbers decide whether you need one small server or ten.\n1. 2,000 students ask ten questions a day, and 20 percent of them come in the busiest hour. How many per second? One answer takes 8 seconds. How many run at the same time? Check: about 1.1 and 9.\n2. A question has 1,500 input and 300 output tokens. Look up the public prices of two models, note the date and calculate a month. What changes if 30 percent come from a cache?\n3. Draw the system: browser, server, queue, search, model, database. Mark for each arrow what happens when the other side does not answer.\n4. Plan repeats with growing pauses and a bit of chance. Why would immediate repeats make a failure worse?\n5. Set steps for the budget: a message at 50 percent, a smaller model at 80, only saved answers at 100.\nHand in: the calculation, the drawing and one page with three decisions, each with the option you rejected.\nGo further: the evening before an exam brings five times the load. What breaks first?",
+            "rubric": [
+              {
+                "criterion": "Requests per second and running answers are derived correctly",
+                "points": 25
+              },
+              {
+                "criterion": "Prices have a source and a date, and the cache is calculated in",
+                "points": 25
+              },
+              {
+                "criterion": "For each connection the behavior in a failure is decided",
+                "points": 25
+              },
+              {
+                "criterion": "Every decision names what it costs and what was rejected",
+                "points": 25
+              }
+            ]
+          }
+        },
+        {
+          "key": "m07-i02-bonus-class-testing-strategy-quality-gates",
+          "orderIndex": 3,
           "itemType": "class",
           "title": "Bonus Class: Testing Strategy & Quality Gates",
           "targetDurationMinutes": 120,
@@ -706,12 +970,12 @@
             "Coverage limits"
           ],
           "learningInsights": {
-            "whyLearn": "Bonus Class: Testing Strategy & Quality Gates establishes why Unit vs integration tests and Contract tests matter in real professional work.",
+            "whyLearn": "A test that fails at random teaches your team to ignore red, and then a real bug slips through. High coverage does not save you either, because it counts the lines that ran and not the results that were checked.",
             "practicalConnection": "A focused test pyramid catches regressions without slowing product delivery.",
             "applications": [
-              "Unit vs integration tests in production or applied projects",
-              "Contract tests in production or applied projects",
-              "Fixtures and factories in production or applied projects"
+              "Stop a merge automatically when the payment tests fail",
+              "Catch a renamed field before it breaks the mobile app that uses your API",
+              "Track down a test that fails only when it runs after another one"
             ],
             "outcome": "Choose the right mix of unit, integration and contract tests and enforce it as a CI gate."
           },
@@ -721,17 +985,17 @@
         },
         {
           "key": "m07-i03-bonus-assignment-add-quality-gates",
-          "orderIndex": 3,
+          "orderIndex": 4,
           "itemType": "assignment",
           "title": "Bonus Assignment: Add Quality Gates",
-          "targetDurationMinutes": 30,
+          "targetDurationMinutes": 200,
           "topicBullets": [],
           "learningInsights": null,
-          "instructionMarkdown": "Add unit, integration, and contract tests to a service with CI checks that block regressions.",
+          "instructionMarkdown": "A service without tests has to change next month. Give it a safety net that catches the mistakes that would hurt most.\n1. Take one of your own services. Write down the three faults that would be worst for users. Your tests start there and not with the easiest function.\n2. Write about 15 unit tests for rules, 6 integration tests with a real PostgreSQL, and 3 contract tests that compare answers with the schema the client uses. Explain your numbers.\n3. Create data with small factory functions, not with one large shared file. Every test cleans up after itself, and they pass in any order.\n4. Write a test that sometimes fails, because of time or a shared row. Find the cause and repair it without a longer waiting time.\n5. Let GitHub Actions run everything for each pull request, and protect the main branch (free in a public repository). Break one rule on purpose and show that the merge is blocked.\nHand in: repository, links to a red and a green run, and half a page about which fault is still not covered.\nGo further: change ten operators in the code by hand and count how many of these changes your tests notice.",
           "pluginData": null,
           "assignment": {
             "type": "optional_assignment",
-            "prompt": "Add unit, integration, and contract tests to a service with CI checks that block regressions.",
+            "prompt": "A service without tests has to change next month. Give it a safety net that catches the mistakes that would hurt most.\n1. Take one of your own services. Write down the three faults that would be worst for users. Your tests start there and not with the easiest function.\n2. Write about 15 unit tests for rules, 6 integration tests with a real PostgreSQL, and 3 contract tests that compare answers with the schema the client uses. Explain your numbers.\n3. Create data with small factory functions, not with one large shared file. Every test cleans up after itself, and they pass in any order.\n4. Write a test that sometimes fails, because of time or a shared row. Find the cause and repair it without a longer waiting time.\n5. Let GitHub Actions run everything for each pull request, and protect the main branch (free in a public repository). Break one rule on purpose and show that the merge is blocked.\nHand in: repository, links to a red and a green run, and half a page about which fault is still not covered.\nGo further: change ten operators in the code by hand and count how many of these changes your tests notice.",
             "rubric": [
               {
                 "criterion": "Test pyramid balance",
@@ -750,7 +1014,7 @@
         },
         {
           "key": "m07-i04-system-design-testing-elective-checkpoint",
-          "orderIndex": 4,
+          "orderIndex": 5,
           "itemType": "quiz",
           "title": "System Design & Testing Elective checkpoint",
           "targetDurationMinutes": 20,

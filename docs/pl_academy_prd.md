@@ -46,7 +46,7 @@ Updated 26 December 2026.
 
 ## 4. Course Categories, Public Visual Roadmap & 3-Course Focus Cap
 * **Three Disciplines:** Every course belongs to **Science**, **Business**, or **Art**.
-* **Public Interactive Curriculum Roadmap (`/roadmap/[slug]`):** Accessible **without login** for every published course, featuring an animated vertical pipeline, optional Dual-Track forks, and Bonus Electives. The heading `Built for structured mastery` appears only on courses with "Mastery" in their title.
+* **Public Interactive Curriculum Roadmap (`/roadmap/[slug]`):** Accessible **without login** for every published course, featuring an animated vertical pipeline, optional Dual-Track forks, and Bonus Electives. The heading `Built for structured mastery` appears only on courses with "Mastery" in their title. Language courses show no job-program section. No page names a course length in days, weeks or months.
 * **Real Course Hours:** Every course shows the real length of its videos, rounded to a whole hour.
 * **Maximum 3 Active Enrollments (Focus Cap):**
   * Any learner can hold at most **3 active enrolled courses** simultaneously.
@@ -54,7 +54,7 @@ Updated 26 December 2026.
   * **Bonus Elective / Reward Modules** inside an enrolled course never count against the 3-course cap.
 * **Full Access:**
   * An admin can open every published course, with every lesson unlocked and no course limit.
-  * An admin can give one person full access to one course. That course has no nightly wait, homework lock or quiz lock, and doesn't use one of the three slots. The person gets a notice.
+  * An admin can give one person full access to one course. That course has no nightly wait, rest days, project lock or quiz lock, and doesn't use one of the three slots. The person gets a notice.
   * When the access ends, the person stays enrolled, keeps all progress and follows the normal schedule again.
   * Certificates keep the same rules for everyone: every quiz passed with at least 90%, projects and capstone approved.
 * **No Student Cancel:** Learners can't cancel a course themselves. Finishing a course frees its slot.
@@ -69,7 +69,7 @@ Updated 26 December 2026.
   2. **Missions / Milestones:** Top-level collapsible blocks grouping related modules in bootcamp-scale courses (simple courses may remain flat).
   3. **Tool & Domain-Pillar Modules + Optional Dual-Track Branching:** Every major tool or domain pillar is its own Module. Long/advanced courses may offer a shared **Foundation Phase** followed by a learner-selectable specialization branch (**Track A: Industry / Production Engineering** vs. **Track B: Academic / Research & Thesis**, or **Product Management** vs. **Product Design**).
   4. **Structured Classes + Conceptual Deep-Dive Sessions:** Core classes with 6–10 syllabus bullets, assembled from up to 8 numbered YouTube parts (`7.1`, `7.2`, …) that together cover every bullet, paired with 1–3 **Conceptual Deep-Dive Sessions** per Mission focusing on mental models, debugging production failures, or guided mini-projects.
-  5. **Interleaved Assignments, Inline Module Quizzes & Tiered Projects:** Hands-on assignments every 2–3 classes (or dedicated Mission-End Assignment Modules), inline **90% Module Quizzes**, Foundation/Module Projects, and ONE **Enterprise Final Capstone Project** (or **Thesis Manuscript**).
+  5. **Interleaved Assignments, Inline Module Quizzes & Tiered Projects:** A practice task or homework after every class, inline **90% Module Quizzes**, Foundation/Module Projects, and ONE **Enterprise Final Capstone Project** (or **Thesis Manuscript**).
   6. **Bonus Elective Modules & Career / Defense Finale:** Optional deep-dive Bonus/Reward Modules (e.g., *System Design*, *Testing & Quality*, *AWS Deployment*) that never block graduation, plus a closing **Interview Cracking Week** (Portfolio/CV/LinkedIn + Live Voice Mock Interview or Mock Thesis Defense with **Professor Tou**).
 * **Multi-Model AI Brain + Client-Only BYOK:** Built on Vercel AI SDK supporting **Gemini, ChatGPT (OpenAI), and Claude (Anthropic)** with automatic failover and **client-only BYOK** (`sessionStorage` only, cleared at logout).
 * **Quality-First YouTube Sourcing:** Hindi, English and Bangla count equally. The best fit for the outline wins. The Arabic, Chinese and Turkish courses prefer explanations in Bangla. Every video must be public and embeddable.
@@ -81,12 +81,14 @@ Updated 26 December 2026.
   * **Left-to-Mid Main Stage:** Renders the active sequential item inline — **Video Player** (with part buttons `1.1`, `1.2`, `1.3` & `2x`/`2.5x` max speed cap), **Text Instructions**, **Conceptual Deep-Dive Sessions**, **Inline Anti-Cheat Module Quiz**, **Inline Assignment / Project / Capstone Submission** (with `Awesome!!!`, `My Submission` / `Re-Submit` state), or **Mock Interview / Mock Defense** — with **`Previous`** and **`Next`** buttons directly underneath.
   * **Below the Stage:** **Recommended Blogs & Reading**, **Today's Plan** (which part covers which outline point), **Learning Insights**, **Bookmark**, **Keep Notes** (timestamped), **Professor Tou**, conditional **Opt-In Plugin**, and a **Copyright Notice**.
   * **Right Collapsible Syllabus Rail (3-Level Tree):** `Running Module` progress bar, `Search Lesson` filter, optional **Track Selector** (for dual-track courses), and collapsible **Mission → Module → Sequential Items** tree (plus collapsible **Bonus Elective Modules**).
-* **Day 1 Instant · Day 2+ 9:00 PM Drip Schedule:**
-  * **Day 1:** Immediate start at any time upon enrollment.
-  * **Day 2 Onward:** Next class unlocks nightly at **9:00 PM** local time (even if the prior video is unfinished). Passing the **Module Quiz (90%+)** strictly gates the next module.
-  * **Homework:** Homework directly after a class keeps the following lessons closed until an admin approves it.
+* **Five Classes, Two Rest Days (9:00 PM Schedule):**
+  * **First class:** Immediate start at any time upon enrollment.
+  * **Next classes:** One class unlocks per evening at **9:00 PM** local time (even if the prior video is unfinished).
+  * **Rest days:** After five classes come two days without a new class, for practice and rest. The sixth class opens seven days after the first one. Passing the **Module Quiz (90%+)** strictly gates the next module.
+  * **Homework:** Optional but strongly encouraged. It never closes a lesson and doesn't count toward progress.
+  * **Projects and capstone:** Required. The lessons after them open once the work is handed in. The certificate needs their approval.
 * **Actionable Analytics Dashboard (`/analytics`), Streaks & 20-Gem Vault:**
-  * **Daily Streak & Heatmap:** Completing today's unlocked class within 24 hours logs an **Emerald (On-Time)** square; late completions log **Amber (Late)**.
+  * **Daily Streak & Heatmap:** Completing a class before the next one opens logs an **Emerald (On-Time)** square, and rest days don't break the streak; late completions log **Amber (Late)**.
   * **5-Tab Analytics Bar:** `Course Progress`, `Module Details`, `Assignment Marks`, `Quiz Marks`, and `Video Watch History`.
   * **Gems Economy:** **+10 Gems** per on-time daily class, **+25 Gems** per passed Module Quiz (`>= 90%`). Spend **20 Gems** to pull **tomorrow's 9:00 PM unlock** forward by 2–3 hours (**6:00 PM** or **7:00 PM** local time; max 1 redemption per cycle).
 

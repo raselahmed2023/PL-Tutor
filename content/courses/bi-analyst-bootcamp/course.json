@@ -54,12 +54,12 @@
             "Bridge tables and avoiding fan-out join inflation"
           ],
           "learningInsights": {
-            "whyLearn": "Class 01: Dimensional Modeling, Star Schema & Fact/Dimension Tables establishes why OLTP transactional vs OLAP analytical systems and Fact table grain definition and additive measures matter in real professional work.",
+            "whyLearn": "Reports become slow and confusing when they read tables that were built for taking orders. A star schema gives you one table of events and a few tables that describe them, so most questions turn into a short query.",
             "practicalConnection": "Choosing the right fact grain and SCD strategy prevents double-counted revenue and broken historical reporting.",
             "applications": [
-              "OLTP transactional vs OLAP analytical systems in production or applied projects",
-              "Fact table grain definition and additive measures in production or applied projects",
-              "Star schema vs snowflake schema trade-offs in production or applied projects"
+              "Decide with a shop owner whether one row means an order or a single order line",
+              "Keep last year's sales under the region a customer lived in back then",
+              "Let the sales report and the returns report share the same product and date tables"
             ],
             "outcome": "Design a star schema with a clear fact grain, conformed dimensions and the right SCD type."
           },
@@ -72,14 +72,14 @@
           "orderIndex": 2,
           "itemType": "assignment",
           "title": "Homework 01: Star Schema & SCD Type 2 Warehouse Design",
-          "targetDurationMinutes": 30,
+          "targetDurationMinutes": 45,
           "topicBullets": [],
           "learningInsights": null,
-          "instructionMarkdown": "Design a star schema ERD for an e-commerce/SaaS business defining fact grain, conformed dimensions, surrogate keys, and SCD Type 2 customer tier history.",
+          "instructionMarkdown": "An online shop asks: how much do we earn from Silver and from Gold customers, also after somebody has moved up? Design the warehouse tables for this question on paper or in a free drawing tool such as draw.io.\n1. Write the grain of the fact table in one sentence, for example \"one row per order line\", and name three measures that can be added up safely.\n2. Draw the fact table with the dimensions date, customer, product and shop: a surrogate key in each dimension, the matching keys in the fact table.\n3. Customer 501 was Silver from 1 January and became Gold on 10 March. Write both rows of dim_customer with surrogate key, customer number, tier, valid_from, valid_to and is_current.\n4. This customer spends 900 taka on 5 March and 1,500 taka on 12 March. Write both fact rows with their customer key and show the revenue per tier.\nHand in: the diagram as image or PDF, the grain sentence and the example rows.\nGo further: One order can use several discount codes. Add a bridge table and explain how you avoid counting the order amount twice.",
           "pluginData": null,
           "assignment": {
             "type": "optional_assignment",
-            "prompt": "Design a star schema ERD for an e-commerce/SaaS business defining fact grain, conformed dimensions, surrogate keys, and SCD Type 2 customer tier history.",
+            "prompt": "An online shop asks: how much do we earn from Silver and from Gold customers, also after somebody has moved up? Design the warehouse tables for this question on paper or in a free drawing tool such as draw.io.\n1. Write the grain of the fact table in one sentence, for example \"one row per order line\", and name three measures that can be added up safely.\n2. Draw the fact table with the dimensions date, customer, product and shop: a surrogate key in each dimension, the matching keys in the fact table.\n3. Customer 501 was Silver from 1 January and became Gold on 10 March. Write both rows of dim_customer with surrogate key, customer number, tier, valid_from, valid_to and is_current.\n4. This customer spends 900 taka on 5 March and 1,500 taka on 12 March. Write both fact rows with their customer key and show the revenue per tier.\nHand in: the diagram as image or PDF, the grain sentence and the example rows.\nGo further: One order can use several discount codes. Add a bridge table and explain how you avoid counting the order amount twice.",
             "rubric": [
               {
                 "criterion": "Grain precision",
@@ -111,12 +111,12 @@
             "Indexing, partitioning, and execution plan tuning"
           ],
           "learningInsights": {
-            "whyLearn": "Class 02: SQL for Business Intelligence & Analytical Queries establishes why Modular analytical SQL with Common Table Expressions and Window functions: OVER, PARTITION BY, ORDER BY matter in real professional work.",
+            "whyLearn": "Questions like \"how many of the January buyers came back in March?\" are slow to answer in a spreadsheet and easy to get wrong. One readable query can be run again next month and checked by a colleague line by line.",
             "practicalConnection": "Window functions and CTEs let BI analysts compute cohorts, rankings, and rolling trends cleanly inside the warehouse.",
             "applications": [
-              "Modular analytical SQL with Common Table Expressions in production or applied projects",
-              "Window functions: OVER, PARTITION BY, ORDER BY in production or applied projects",
-              "Ranking, lead/lag, and period-over-period comparisons in production or applied projects"
+              "List the three best-selling products of every region in one query",
+              "Smooth daily sales with a 28-day average so that weekends do not hide the trend",
+              "Find the step in a query plan that makes the morning report wait"
             ],
             "outcome": "Write analytical SQL with CTEs and window functions for rankings, rolling trends and retention cohorts."
           },
@@ -129,14 +129,14 @@
           "orderIndex": 4,
           "itemType": "assignment",
           "title": "Homework 02: Analytical BI SQL Cohort & Window Pack",
-          "targetDurationMinutes": 30,
+          "targetDurationMinutes": 75,
           "topicBullets": [],
           "learningInsights": null,
-          "instructionMarkdown": "Write documented SQL queries computing monthly retention cohorts, rolling 28-day revenue, top-3 products per region, and MoM growth.",
+          "instructionMarkdown": "Four questions of a trading company, answered with SQL that a colleague can read. Use the free Northwind database in PostgreSQL on your own computer: 830 orders from July 1996 to May 1998.\n1. Write a CTE order_revenue with one row per order: the sum of unit_price * quantity * (1 - discount) from order_details. It must have 830 rows and add up to about 1,265,793.\n2. Show revenue per month and the growth to the month before with LAG, then a rolling 28-day revenue per order date. Many days have no order, so use a RANGE window with an interval instead of counting rows.\n3. Rank the products inside each ship_country by revenue and keep the top three.\n4. Build the retention table: the month of each customer's first order, and how many of these customers order again one, two and three months later.\n5. Put a comment above each query: the question, and what one result row stands for.\nHand in: one .sql file and the first five rows of each result.\nGo further: Add up the freight of all orders before and after joining order_details. Explain why 64,943 turns into 207,306.",
           "pluginData": null,
           "assignment": {
             "type": "optional_assignment",
-            "prompt": "Write documented SQL queries computing monthly retention cohorts, rolling 28-day revenue, top-3 products per region, and MoM growth.",
+            "prompt": "Four questions of a trading company, answered with SQL that a colleague can read. Use the free Northwind database in PostgreSQL on your own computer: 830 orders from July 1996 to May 1998.\n1. Write a CTE order_revenue with one row per order: the sum of unit_price * quantity * (1 - discount) from order_details. It must have 830 rows and add up to about 1,265,793.\n2. Show revenue per month and the growth to the month before with LAG, then a rolling 28-day revenue per order date. Many days have no order, so use a RANGE window with an interval instead of counting rows.\n3. Rank the products inside each ship_country by revenue and keep the top three.\n4. Build the retention table: the month of each customer's first order, and how many of these customers order again one, two and three months later.\n5. Put a comment above each query: the question, and what one result row stands for.\nHand in: one .sql file and the first five rows of each result.\nGo further: Add up the freight of all orders before and after joining order_details. Explain why 64,943 turns into 207,306.",
             "rubric": [
               {
                 "criterion": "SQL correctness",
@@ -192,12 +192,12 @@
             "Automated freshness, null, and uniqueness tests"
           ],
           "learningInsights": {
-            "whyLearn": "Class 03: ETL vs. ELT Pipelines, Incremental Loads & Data Quality establishes why ETL vs cloud-warehouse ELT architecture and Staging, intermediate, and mart transformation layers matter in real professional work.",
+            "whyLearn": "Sooner or later a nightly load stops halfway and somebody starts it again. If you did not plan for that, the same sales land in the table twice, and nobody notices until the totals look too good.",
             "practicalConnection": "Idempotent ELT builds and automated freshness tests ensure leadership dashboards never break silently after retries or schema changes.",
             "applications": [
-              "ETL vs cloud-warehouse ELT architecture in production or applied projects",
-              "Staging, intermediate, and mart transformation layers in production or applied projects",
-              "Incremental loading with high-watermark checkpoints in production or applied projects"
+              "Load only the orders that are new since the last run instead of the whole history",
+              "Stop the morning report when the source file has lost a column",
+              "Repeat a load after a power cut without counting any sale twice"
             ],
             "outcome": "Build an incremental ELT load that can be retried safely and that reports stale or broken data."
           },
@@ -210,14 +210,14 @@
           "orderIndex": 2,
           "itemType": "assignment",
           "title": "Homework 03: Idempotent ELT Staging Model & Quality Tests",
-          "targetDurationMinutes": 30,
+          "targetDurationMinutes": 60,
           "topicBullets": [],
           "learningInsights": null,
-          "instructionMarkdown": "Author an incremental SQL staging-to-mart pipeline spec with deduplication keys, idempotent merge logic, and four automated data quality assertions.",
+          "instructionMarkdown": "Write a small load that can run twice without changing the result. PostgreSQL or DuckDB on your own computer is enough, and so are a few rows.\n1. Create raw_orders (order_id, customer_id, amount, status, updated_at) and insert six rows. Order 102 comes twice: \"paid\" this morning, \"refunded\" this afternoon.\n2. Build stg_orders with correct data types and one row per order_id, keeping the newest updated_at (ROW_NUMBER helps).\n3. Load mart_orders: take only rows newer than the newest updated_at already there, then insert or update by order_id with ON CONFLICT or MERGE.\n4. Write four tests as queries that return no rows when all is well: order_id is unique, amount is never empty, only known statuses appear, the newest row is less than one day old.\n5. Run the load twice, add one new order and run it again. Note row count and total amount after each run.\nHand in: the .sql file with the three layers and the tests, and the three results.\nGo further: Insert a row that arrives late, with an updated_at older than your mark. Show that the load misses it, and repair this by looking back three days each time.",
           "pluginData": null,
           "assignment": {
             "type": "optional_assignment",
-            "prompt": "Author an incremental SQL staging-to-mart pipeline spec with deduplication keys, idempotent merge logic, and four automated data quality assertions.",
+            "prompt": "Write a small load that can run twice without changing the result. PostgreSQL or DuckDB on your own computer is enough, and so are a few rows.\n1. Create raw_orders (order_id, customer_id, amount, status, updated_at) and insert six rows. Order 102 comes twice: \"paid\" this morning, \"refunded\" this afternoon.\n2. Build stg_orders with correct data types and one row per order_id, keeping the newest updated_at (ROW_NUMBER helps).\n3. Load mart_orders: take only rows newer than the newest updated_at already there, then insert or update by order_id with ON CONFLICT or MERGE.\n4. Write four tests as queries that return no rows when all is well: order_id is unique, amount is never empty, only known statuses appear, the newest row is less than one day old.\n5. Run the load twice, add one new order and run it again. Note row count and total amount after each run.\nHand in: the .sql file with the three layers and the tests, and the three results.\nGo further: Insert a row that arrives late, with an updated_at older than your mark. Show that the load misses it, and repair this by looking back three days each time.",
             "rubric": [
               {
                 "criterion": "Idempotency and incremental logic",
@@ -249,12 +249,12 @@
             "Segmenting KPIs by acquisition channel and cohort"
           ],
           "learningInsights": {
-            "whyLearn": "Class 04: KPI Frameworks, Metric Trees & Semantic Layers establishes why Decomposing revenue and retention into KPI driver trees and North Star vs diagnostic operational KPIs matter in real professional work.",
+            "whyLearn": "\"Revenue fell\" is not something a team can work on. Once you split it into visitors, conversion and order value, you see which part moved and who can do something about it.",
             "practicalConnection": "Governed metric trees and semantic layers stop departments from bringing conflicting KPI numbers into executive reviews.",
             "applications": [
-              "Decomposing revenue and retention into KPI driver trees in production or applied projects",
-              "North Star vs diagnostic operational KPIs in production or applied projects",
-              "Writing unambiguous numerator/denominator metric specs in production or applied projects"
+              "Trace a weak month back to fewer visitors, fewer buyers or smaller baskets",
+              "Write down whether returned orders count as revenue before two teams argue about it",
+              "Compare how many customers leave per sales channel with the same formula in every report"
             ],
             "outcome": "Break a business goal into a KPI tree and define every metric once in a semantic layer."
           },
@@ -267,14 +267,14 @@
           "orderIndex": 4,
           "itemType": "assignment",
           "title": "Homework 04: Enterprise KPI Driver Tree & Semantic Spec",
-          "targetDurationMinutes": 30,
+          "targetDurationMinutes": 50,
           "topicBullets": [],
           "learningInsights": null,
-          "instructionMarkdown": "Build a KPI driver tree for a subscription or retail business and write canonical semantic-layer definitions for five core executive metrics.",
+          "instructionMarkdown": "Finance says revenue fell, Growth says it rose, and both have a chart. Settle this for an online grocery shop with one tree and five clear definitions.\n1. Draw the tree from net revenue down at least three levels. Every branch must be exact maths, for example orders = visits x conversion rate.\n2. Test it with one week: 50,000 visits, conversion 3 percent, average basket 800 taka, returns 4 percent of the value. Your tree should give 1,152,000 taka. Then let conversion drop to 2.7 percent and write how much net revenue is lost.\n3. Define five metrics in a table or a YAML file: name, meaning in one sentence, formula with numerator and denominator, filters (returns, test orders, VAT), time zone, grain and owner.\n4. For two of them write a wrong reading that your definition rules out.\nHand in: the tree as an image, the calculation and the definition file.\nGo further: Write the rule for changing a definition: who asks, who approves, and what happens to old reports.",
           "pluginData": null,
           "assignment": {
             "type": "optional_assignment",
-            "prompt": "Build a KPI driver tree for a subscription or retail business and write canonical semantic-layer definitions for five core executive metrics.",
+            "prompt": "Finance says revenue fell, Growth says it rose, and both have a chart. Settle this for an online grocery shop with one tree and five clear definitions.\n1. Draw the tree from net revenue down at least three levels. Every branch must be exact maths, for example orders = visits x conversion rate.\n2. Test it with one week: 50,000 visits, conversion 3 percent, average basket 800 taka, returns 4 percent of the value. Your tree should give 1,152,000 taka. Then let conversion drop to 2.7 percent and write how much net revenue is lost.\n3. Define five metrics in a table or a YAML file: name, meaning in one sentence, formula with numerator and denominator, filters (returns, test orders, VAT), time zone, grain and owner.\n4. For two of them write a wrong reading that your definition rules out.\nHand in: the tree as an image, the calculation and the definition file.\nGo further: Write the rule for changing a definition: who asks, who approves, and what happens to old reports.",
             "rubric": [
               {
                 "criterion": "Driver tree math",
@@ -296,14 +296,14 @@
           "orderIndex": 5,
           "itemType": "project",
           "title": "Project 01: Star Schema Warehouse & SQL KPI Layer",
-          "targetDurationMinutes": 90,
+          "targetDurationMinutes": 300,
           "topicBullets": [],
           "learningInsights": null,
-          "instructionMarkdown": "Deliver a complete SQL warehouse repository containing star-schema DDL, incremental mart transforms, quality tests, and documented KPI views.",
+          "instructionMarkdown": "An online gift shop has one huge sales file and wants numbers it can trust. Build its small warehouse from the free data set Online Retail (541,909 sales lines, December 2010 to December 2011) in PostgreSQL or DuckDB on your own computer.\n1. Load the file unchanged into a raw table and count what is odd: 135,080 lines have no customer number, 9,288 lines are cancellations (the invoice number starts with C), and codes such as POST are not products.\n2. Write the grain of the fact table in one sentence. Create dim_date, dim_product, dim_customer and fact_sales with surrogate keys. Lines without a customer point to one row called \"unknown\".\n3. Clean in a staging layer: data types, one description per product code, and a written decision on the 5,268 lines that are exact copies of another line.\n4. Make the fact load incremental: first everything up to September 2011, then the rest, then the last load once more. The last run must not change any total.\n5. Write at least six tests, for example unique keys, no empty keys, every fact row finds its dimension rows, and every difference to the raw revenue of 9,747,748 pounds is explained.\n6. Create four KPI views per month: net revenue, orders, average order value and cancellation rate. Document formula, filters and the treatment of cancellations, and use the same names everywhere.\nHand in: a repository link with SQL files numbered in running order, a diagram of the star, the test results and a README with grain and KPI definitions.\nGo further: Eight customers appear with two countries. Keep their history as a slowly changing dimension of type 2 and show one of them.",
           "pluginData": null,
           "assignment": {
             "type": "module_project",
-            "prompt": "Deliver a complete SQL warehouse repository containing star-schema DDL, incremental mart transforms, quality tests, and documented KPI views.",
+            "prompt": "An online gift shop has one huge sales file and wants numbers it can trust. Build its small warehouse from the free data set Online Retail (541,909 sales lines, December 2010 to December 2011) in PostgreSQL or DuckDB on your own computer.\n1. Load the file unchanged into a raw table and count what is odd: 135,080 lines have no customer number, 9,288 lines are cancellations (the invoice number starts with C), and codes such as POST are not products.\n2. Write the grain of the fact table in one sentence. Create dim_date, dim_product, dim_customer and fact_sales with surrogate keys. Lines without a customer point to one row called \"unknown\".\n3. Clean in a staging layer: data types, one description per product code, and a written decision on the 5,268 lines that are exact copies of another line.\n4. Make the fact load incremental: first everything up to September 2011, then the rest, then the last load once more. The last run must not change any total.\n5. Write at least six tests, for example unique keys, no empty keys, every fact row finds its dimension rows, and every difference to the raw revenue of 9,747,748 pounds is explained.\n6. Create four KPI views per month: net revenue, orders, average order value and cancellation rate. Document formula, filters and the treatment of cancellations, and use the same names everywhere.\nHand in: a repository link with SQL files numbered in running order, a diagram of the star, the test results and a README with grain and KPI definitions.\nGo further: Eight customers appear with two countries. Keep their history as a slowly changing dimension of type 2 and show one of them.",
             "rubric": [
               {
                 "criterion": "Model and grain integrity",
@@ -359,12 +359,12 @@
             "Cardinality, hidden keys, and model compression"
           ],
           "learningInsights": {
-            "whyLearn": "Class 05: Power Query M Transformations & BI Data Modeling establishes why Power Query M shaping, merging, and appending and Preserving SQL query folding for fast refreshes matter in real professional work.",
+            "whyLearn": "Most of the work behind a Power BI report happens before the first chart. Shape the data well once and every refresh repeats the cleaning for you; connect the tables badly and even a correct formula shows wrong totals.",
             "practicalConnection": "Clean star relationships and query folding cut Power BI refresh times dramatically and prevent ambiguous DAX filter results.",
             "applications": [
-              "Power Query M shaping, merging, and appending in production or applied projects",
-              "Preserving SQL query folding for fast refreshes in production or applied projects",
-              "Star-schema 1-to-many relationships in Power BI in production or applied projects"
+              "Combine twelve monthly sales files into one table that grows with every new file",
+              "Find out why a slicer for products also hides some of the customers",
+              "Move a filter step to the front so that the database, not your laptop, does the work"
             ],
             "outcome": "Shape data in Power Query without breaking query folding and connect it in a clean star model."
           },
@@ -377,14 +377,14 @@
           "orderIndex": 2,
           "itemType": "assignment",
           "title": "Homework 05: Power Query Shaping & Star Model Checklist",
-          "targetDurationMinutes": 30,
+          "targetDurationMinutes": 60,
           "topicBullets": [],
           "learningInsights": null,
-          "instructionMarkdown": "Document a Power Query transformation pipeline preserving query folding alongside a verified 1-to-many Power BI star model with a marked Date dimension.",
+          "instructionMarkdown": "Bring the Northwind database from your own PostgreSQL into Power BI Desktop (free, for Windows) and let the database do as much of the work as it can. Without Windows, write the same steps as M code and draw the model.\n1. Import orders, order_details, products and customers. In Power Query remove columns you do not need, keep orders from 1997 on, set the data types and merge orders with order_details into one fact table per order line.\n2. Right-click each step and look at \"View Native Query\". Move the first step where it is gray to the end, or replace it. Gray from the start? Use Tools > Diagnose Step.\n3. Build a date table with every day of 1997 and 1998 and mark it as date table.\n4. Connect the model: one-to-many from each dimension to the fact table, filter in one direction, key columns hidden.\n5. Write your checklist: the last step that still folds, every relation with its direction, the date table, and one column you left out on purpose.\nHand in: the .pbix file or screenshots of the steps and the model, and the checklist.\nGo further: Add an index column as an early step and see what happens to \"View Native Query\" in the steps below it. Explain the reason in two sentences.",
           "pluginData": null,
           "assignment": {
             "type": "optional_assignment",
-            "prompt": "Document a Power Query transformation pipeline preserving query folding alongside a verified 1-to-many Power BI star model with a marked Date dimension.",
+            "prompt": "Bring the Northwind database from your own PostgreSQL into Power BI Desktop (free, for Windows) and let the database do as much of the work as it can. Without Windows, write the same steps as M code and draw the model.\n1. Import orders, order_details, products and customers. In Power Query remove columns you do not need, keep orders from 1997 on, set the data types and merge orders with order_details into one fact table per order line.\n2. Right-click each step and look at \"View Native Query\". Move the first step where it is gray to the end, or replace it. Gray from the start? Use Tools > Diagnose Step.\n3. Build a date table with every day of 1997 and 1998 and mark it as date table.\n4. Connect the model: one-to-many from each dimension to the fact table, filter in one direction, key columns hidden.\n5. Write your checklist: the last step that still folds, every relation with its direction, the date table, and one column you left out on purpose.\nHand in: the .pbix file or screenshots of the steps and the model, and the checklist.\nGo further: Add an index column as an early step and see what happens to \"View Native Query\" in the steps below it. Explain the reason in two sentences.",
             "rubric": [
               {
                 "criterion": "Query folding awareness",
@@ -416,12 +416,12 @@
             "Diagnosing slow visuals with DAX Studio / Performance Analyzer"
           ],
           "learningInsights": {
-            "whyLearn": "Class 06: DAX Measures, CALCULATE & Time Intelligence establishes why Row context vs filter context fundamentals and CALCULATE filter overrides and context transition matter in real professional work.",
+            "whyLearn": "A DAX formula can be right in every row and still wrong in the total. The reason is usually the filter that applies at that spot, so understand this idea before you start to collect formulas.",
             "practicalConnection": "Mastering filter context and CALCULATE separates reliable BI analysts from fragile calculated-column workarounds.",
             "applications": [
-              "Row context vs filter context fundamentals in production or applied projects",
-              "CALCULATE filter overrides and context transition in production or applied projects",
-              "Iterator functions: SUMX, AVERAGEX, RANKX in production or applied projects"
+              "Show this month next to the same month last year on one sales card",
+              "Calculate the margin in percent so that it is right for each product and for the total",
+              "Measure which formula keeps a slow report page waiting"
             ],
             "outcome": "Write DAX measures that use filter context, CALCULATE and time intelligence correctly."
           },
@@ -434,14 +434,14 @@
           "orderIndex": 4,
           "itemType": "assignment",
           "title": "Homework 06: DAX Time-Intelligence & Margin Measure Pack",
-          "targetDurationMinutes": 30,
+          "targetDurationMinutes": 60,
           "topicBullets": [],
           "learningInsights": null,
-          "instructionMarkdown": "Write and document eight production DAX measures covering Revenue, Gross Margin %, YoY Growth %, YTD Revenue, and dynamic top-N share using VAR and CALCULATE.",
+          "instructionMarkdown": "Write eight measures that a sales report can live on. Load the free Financial Sample workbook into Power BI Desktop: 700 rows of sales, costs and dates from September 2013 to December 2014.\n1. Add a marked date table for 2013 and 2014 and connect it.\n2. Write Revenue, Cost, Gross Margin and Gross Margin %, the last one with DIVIDE. For the whole file you should see 118,726,350 and 14.2 percent.\n3. Write Revenue YTD, Revenue Last Year and YoY Growth %. January to August 2014 have no earlier year, so growth must stay empty there instead of showing an error.\n4. Write Top 3 Product Share with VAR, TOPN and CALCULATE: revenue of the three best products divided by the revenue of all products. Without filters it is 60.5 percent.\n5. Put all eight into a matrix by year and month, add a slicer for country and check three cells with a calculator.\nHand in: the measures as text, each with one sentence about the filter it keeps or changes, and a screenshot of the matrix.\nGo further: Record the page with Performance Analyzer, name the slowest measure and write a second version of it.",
           "pluginData": null,
           "assignment": {
             "type": "optional_assignment",
-            "prompt": "Write and document eight production DAX measures covering Revenue, Gross Margin %, YoY Growth %, YTD Revenue, and dynamic top-N share using VAR and CALCULATE.",
+            "prompt": "Write eight measures that a sales report can live on. Load the free Financial Sample workbook into Power BI Desktop: 700 rows of sales, costs and dates from September 2013 to December 2014.\n1. Add a marked date table for 2013 and 2014 and connect it.\n2. Write Revenue, Cost, Gross Margin and Gross Margin %, the last one with DIVIDE. For the whole file you should see 118,726,350 and 14.2 percent.\n3. Write Revenue YTD, Revenue Last Year and YoY Growth %. January to August 2014 have no earlier year, so growth must stay empty there instead of showing an error.\n4. Write Top 3 Product Share with VAR, TOPN and CALCULATE: revenue of the three best products divided by the revenue of all products. Without filters it is 60.5 percent.\n5. Put all eight into a matrix by year and month, add a slicer for country and check three cells with a calculator.\nHand in: the measures as text, each with one sentence about the filter it keeps or changes, and a screenshot of the matrix.\nGo further: Record the page with Performance Analyzer, name the slowest measure and write a second version of it.",
             "rubric": [
               {
                 "criterion": "Filter context accuracy",
@@ -497,12 +497,12 @@
             "Extract vs live connection performance trade-offs"
           ],
           "learningInsights": {
-            "whyLearn": "Class 07: Tableau & Looker Interactive Dashboards establishes why Tableau FIXED, INCLUDE, and EXCLUDE LOD expressions and Interactive parameters, sets, and action filters matter in real professional work.",
+            "whyLearn": "A manager who sees a low number wants to click on it and look behind it. Here you build that path, and you calculate values the chart itself does not show, such as the date of each customer's first purchase.",
             "practicalConnection": "Combining LOD expressions with clean visual hierarchy turns static charts into responsive diagnostic BI apps.",
             "applications": [
-              "Tableau FIXED, INCLUDE, and EXCLUDE LOD expressions in production or applied projects",
-              "Interactive parameters, sets, and action filters in production or applied projects",
-              "Looker LookML views, explores, and governed measures in production or applied projects"
+              "Let a sales head click a region and see its shops on the same page",
+              "Compare each customer's first order with the later ones in Tableau",
+              "Replace a row of speedometer charts with bars that also show the target"
             ],
             "outcome": "Build an interactive Tableau or Looker dashboard with LOD expressions, parameters and governed measures."
           },
@@ -515,14 +515,14 @@
           "orderIndex": 2,
           "itemType": "assignment",
           "title": "Homework 07: Tableau LOD & Interactive Drill-Down Spec",
-          "targetDurationMinutes": 30,
+          "targetDurationMinutes": 75,
           "topicBullets": [],
           "learningInsights": null,
-          "instructionMarkdown": "Build or specify a two-tier interactive dashboard using a FIXED LOD cohort calculation, parameter switches, and action-filtered regional drill-down.",
+          "instructionMarkdown": "The director of the gift shop wants an overview, the country manager wants details. Build both levels in Tableau Public (free) with the Online Retail file from your warehouse project.\n1. Keep only lines with a customer number and without cancellations, both as data source filters and not on the Filters shelf. Create First Purchase = { FIXED [Customer ID] : MIN([Invoice Date]) } and the cohort month from it. December 2010 should hold 885 customers.\n2. Filter the view to 2011. The first purchases of December 2010 must not move. Write one sentence on why FIXED behaves like that.\n3. Overview: revenue per month split by cohort, and countries as sorted bars in one accent color. A parameter switches between revenue, orders and customers.\n4. Detail: a click on a country opens a second page with its months and ten best products, and there is a visible way back.\n5. The United Kingdom has more than 80 percent of the sales. Find a way to keep the other countries readable.\nHand in: the public link or screenshots of both pages, and the calculation with your sentence.\nGo further: Replace FIXED by INCLUDE once and describe what the numbers mean then.",
           "pluginData": null,
           "assignment": {
             "type": "optional_assignment",
-            "prompt": "Build or specify a two-tier interactive dashboard using a FIXED LOD cohort calculation, parameter switches, and action-filtered regional drill-down.",
+            "prompt": "The director of the gift shop wants an overview, the country manager wants details. Build both levels in Tableau Public (free) with the Online Retail file from your warehouse project.\n1. Keep only lines with a customer number and without cancellations, both as data source filters and not on the Filters shelf. Create First Purchase = { FIXED [Customer ID] : MIN([Invoice Date]) } and the cohort month from it. December 2010 should hold 885 customers.\n2. Filter the view to 2011. The first purchases of December 2010 must not move. Write one sentence on why FIXED behaves like that.\n3. Overview: revenue per month split by cohort, and countries as sorted bars in one accent color. A parameter switches between revenue, orders and customers.\n4. Detail: a click on a country opens a second page with its months and ten best products, and there is a visible way back.\n5. The United Kingdom has more than 80 percent of the sales. Find a way to keep the other countries readable.\nHand in: the public link or screenshots of both pages, and the calculation with your sentence.\nGo further: Replace FIXED by INCLUDE once and describe what the numbers mean then.",
             "rubric": [
               {
                 "criterion": "LOD expression accuracy",
@@ -554,12 +554,12 @@
             "Defending BI architecture trade-offs in interviews"
           ],
           "learningInsights": {
-            "whyLearn": "Class 08: Executive Reporting, Narrative Decks & BI Case Defense establishes why Action-oriented insight headlines vs generic titles and Writing concise KPI variance narratives (what, why, action) matter in real professional work.",
+            "whyLearn": "Your analysis may take days, but the person who decides often reads for one minute. What you put in the title and the first three lines then matters more than the tenth chart.",
             "practicalConnection": "Decision-makers act on dashboards that open with an unambiguous headline and traceable variance drivers.",
             "applications": [
-              "Action-oriented insight headlines vs generic titles in production or applied projects",
-              "Writing concise KPI variance narratives (what, why, action) in production or applied projects",
-              "Structuring executive overview -> diagnostic -> row detail in production or applied projects"
+              "Write a one-page Monday update on why the margin fell and what you suggest",
+              "Answer a director whose own spreadsheet shows a different sales figure",
+              "Explain in a job interview why you chose one data model over another"
             ],
             "outcome": "Present a KPI change with a clear headline, its causes and the action you recommend."
           },
@@ -572,14 +572,14 @@
           "orderIndex": 4,
           "itemType": "assignment",
           "title": "Homework 08: Executive Weekly Business Review Memo",
-          "targetDurationMinutes": 30,
+          "targetDurationMinutes": 45,
           "topicBullets": [],
           "learningInsights": null,
-          "instructionMarkdown": "Author a one-page Weekly Business Review executive brief explaining a simulated 8% margin dip using KPI driver decomposition and clear recommended actions.",
+          "instructionMarkdown": "The gross margin of an online grocery shop fell by 8 percent in one week, from 1,000,000 to 920,000 taka. Write the page that the director reads on Monday morning.\nRice: 2,000 packs, price 700, cost 560, both weeks the same.\nCooking oil: 1,500 bottles, price 900, both weeks; the cost rose from 720 to 740.\nBaby food: price 1,200, cost 800; 1,125 packs last week, 1,000 this week because it was sold out for two days.\n1. Calculate the margin per product for both weeks and check the two totals.\n2. Split the 80,000 taka: how much comes from fewer packs, how much from higher cost?\n3. Write a headline that names the loss and its main cause, not \"Margin update\".\n4. Write at most 200 words: what happened, why, what you recommend, who does it by when, and how much it should bring back.\nHand in: the one-page memo as PDF and your calculation.\nGo further: The finance team reports a fall of only 5 percent. List three questions you would ask before you correct anybody.",
           "pluginData": null,
           "assignment": {
             "type": "optional_assignment",
-            "prompt": "Author a one-page Weekly Business Review executive brief explaining a simulated 8% margin dip using KPI driver decomposition and clear recommended actions.",
+            "prompt": "The gross margin of an online grocery shop fell by 8 percent in one week, from 1,000,000 to 920,000 taka. Write the page that the director reads on Monday morning.\nRice: 2,000 packs, price 700, cost 560, both weeks the same.\nCooking oil: 1,500 bottles, price 900, both weeks; the cost rose from 720 to 740.\nBaby food: price 1,200, cost 800; 1,125 packs last week, 1,000 this week because it was sold out for two days.\n1. Calculate the margin per product for both weeks and check the two totals.\n2. Split the 80,000 taka: how much comes from fewer packs, how much from higher cost?\n3. Write a headline that names the loss and its main cause, not \"Margin update\".\n4. Write at most 200 words: what happened, why, what you recommend, who does it by when, and how much it should bring back.\nHand in: the one-page memo as PDF and your calculation.\nGo further: The finance team reports a fall of only 5 percent. List three questions you would ask before you correct anybody.",
             "rubric": [
               {
                 "criterion": "Executive brevity",
@@ -601,14 +601,14 @@
           "orderIndex": 5,
           "itemType": "project",
           "title": "Project 02: Multi-Page Power BI & Tableau Executive Suite",
-          "targetDurationMinutes": 90,
+          "targetDurationMinutes": 300,
           "topicBullets": [],
           "learningInsights": null,
-          "instructionMarkdown": "Build and document an executive-to-operational BI dashboard suite featuring KPI scorecards, YoY variance diagnostics, cohort views, and semantic metric definitions.",
+          "instructionMarkdown": "A retail chain needs reports for its director, its country managers and its shop managers. Build them in Power BI Desktop with the free Contoso data (file csv-100k.7z from the release \"Ready to use data (2024)\": 83,130 orders from 2015 to April 2024, all people invented; the newer release has other years and totals) and add one cohort page in Tableau Public.\n1. Write down first who asks what: one question for the director, two for a country manager, two for a shop manager. Every page must answer one of them.\n2. Load sales, product, customer, store and date as a star. Define six metrics in a table with name, formula, filter and owner, and use the same names in both tools. Revenue is Quantity x NetPrice: about 43.4 million for 2022 and 31.9 million for 2023.\n3. Overview page: four KPI cards with this year, last year and change, and one trend line. The most important number stands top left.\n4. Diagnosis page: which categories and countries explain the drop of 2023, sorted by size, under a headline that says it in words.\n5. Detail page: the orders behind a number, reached by drill-through with the filters kept, and a button back.\n6. In Tableau, group customers by the year of their first order with a FIXED calculation and show how much each group buys in later years. One total must match Power BI.\n7. Check five numbers with SQL or a spreadsheet and note what you compared.\nHand in: the .pbix file, the Tableau link, the metric table, your five checks and half a page on your design choices.\nGo further: Write the rule for a weekly alert: which metric, which limit, who gets it and what this person does first.",
           "pluginData": null,
           "assignment": {
             "type": "module_project",
-            "prompt": "Build and document an executive-to-operational BI dashboard suite featuring KPI scorecards, YoY variance diagnostics, cohort views, and semantic metric definitions.",
+            "prompt": "A retail chain needs reports for its director, its country managers and its shop managers. Build them in Power BI Desktop with the free Contoso data (file csv-100k.7z from the release \"Ready to use data (2024)\": 83,130 orders from 2015 to April 2024, all people invented; the newer release has other years and totals) and add one cohort page in Tableau Public.\n1. Write down first who asks what: one question for the director, two for a country manager, two for a shop manager. Every page must answer one of them.\n2. Load sales, product, customer, store and date as a star. Define six metrics in a table with name, formula, filter and owner, and use the same names in both tools. Revenue is Quantity x NetPrice: about 43.4 million for 2022 and 31.9 million for 2023.\n3. Overview page: four KPI cards with this year, last year and change, and one trend line. The most important number stands top left.\n4. Diagnosis page: which categories and countries explain the drop of 2023, sorted by size, under a headline that says it in words.\n5. Detail page: the orders behind a number, reached by drill-through with the filters kept, and a button back.\n6. In Tableau, group customers by the year of their first order with a FIXED calculation and show how much each group buys in later years. One total must match Power BI.\n7. Check five numbers with SQL or a spreadsheet and note what you compared.\nHand in: the .pbix file, the Tableau link, the metric table, your five checks and half a page on your design choices.\nGo further: Write the rule for a weekly alert: which metric, which limit, who gets it and what this person does first.",
             "rubric": [
               {
                 "criterion": "Metric and DAX/LOD accuracy",
@@ -642,14 +642,14 @@
           "orderIndex": 7,
           "itemType": "capstone",
           "title": "Final Capstone: End-to-End Enterprise BI Analytics Platform",
-          "targetDurationMinutes": 120,
+          "targetDurationMinutes": 600,
           "topicBullets": [],
           "learningInsights": null,
-          "instructionMarkdown": "Deliver a complete enterprise BI solution spanning dimensional star-schema SQL, idempotent ELT transformations, quality tests, a semantic KPI layer, interactive BI dashboards, and an executive variance presentation.",
+          "instructionMarkdown": "Put everything together: one chain from the raw file to a decision, as if a retail company had hired you as its only BI analyst. Take Online Retail II (two years, more than a million sales lines) or the Contoso data. Careful: Online Retail II has two sheets, and both contain 1 to 9 December 2010, so load these days only once. You may reuse your own code from both projects.\n1. Scope: half a page with the company, three users of your reports, five questions they ask and what you leave out.\n2. Warehouse: a star schema with at least one fact table and four dimensions, a grain sentence for every fact table, and a type 2 history for one attribute.\n3. Load: raw, staging and mart layers in SQL. The load takes only new rows and gives the same result when it runs twice.\n4. Tests: at least ten checks for keys, missing values, allowed values, relations, freshness and totals against the raw file. Break one on purpose and show how you notice it.\n5. Metrics: a KPI tree and eight definitions in one file. The SQL views, the dashboard and the slides use exactly these names and formulas.\n6. Dashboard: an overview, a diagnosis page with drill-through and a cohort page in Power BI or Tableau. Include growth to last year and explain one CALCULATE measure or one LOD calculation in your own words.\n7. Story: take the largest change between two periods, split it into its drivers and present it on five slides: headline, what happened, why, what to do, open points.\n8. Governance: one page on who owns which metric, how a definition is changed, who may see which data and what you would improve next.\nHand in: a repository link with a README that lets another person rebuild the warehouse, the dashboard file or link, the slides as PDF and a recording of up to eight minutes in which you present the story.\nGo further: Write down three hard questions a finance director could ask and answer each one with the query behind it.",
           "pluginData": null,
           "assignment": {
             "type": "final_capstone",
-            "prompt": "Deliver a complete enterprise BI solution spanning dimensional star-schema SQL, idempotent ELT transformations, quality tests, a semantic KPI layer, interactive BI dashboards, and an executive variance presentation.",
+            "prompt": "Put everything together: one chain from the raw file to a decision, as if a retail company had hired you as its only BI analyst. Take Online Retail II (two years, more than a million sales lines) or the Contoso data. Careful: Online Retail II has two sheets, and both contain 1 to 9 December 2010, so load these days only once. You may reuse your own code from both projects.\n1. Scope: half a page with the company, three users of your reports, five questions they ask and what you leave out.\n2. Warehouse: a star schema with at least one fact table and four dimensions, a grain sentence for every fact table, and a type 2 history for one attribute.\n3. Load: raw, staging and mart layers in SQL. The load takes only new rows and gives the same result when it runs twice.\n4. Tests: at least ten checks for keys, missing values, allowed values, relations, freshness and totals against the raw file. Break one on purpose and show how you notice it.\n5. Metrics: a KPI tree and eight definitions in one file. The SQL views, the dashboard and the slides use exactly these names and formulas.\n6. Dashboard: an overview, a diagnosis page with drill-through and a cohort page in Power BI or Tableau. Include growth to last year and explain one CALCULATE measure or one LOD calculation in your own words.\n7. Story: take the largest change between two periods, split it into its drivers and present it on five slides: headline, what happened, why, what to do, open points.\n8. Governance: one page on who owns which metric, how a definition is changed, who may see which data and what you would improve next.\nHand in: a repository link with a README that lets another person rebuild the warehouse, the dashboard file or link, the slides as PDF and a recording of up to eight minutes in which you present the story.\nGo further: Write down three hard questions a finance director could ask and answer each one with the query behind it.",
             "rubric": [
               {
                 "criterion": "Warehouse and SQL rigor",

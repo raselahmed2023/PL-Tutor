@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { useRouter, useSearchParams } from "next/navigation";
 import { useCallback, useEffect, useRef, useState, useTransition, type RefObject } from "react";
-import { interleaveCurriculumItems } from "@/lib/curriculum";
+import { countsForProgress, interleaveCurriculumItems, nextStep } from "@/lib/curriculum";
 import { courseBranchTracks, trackLabel } from "@/lib/tracks";
 import { formatLocalDateTime } from "@/components/analytics/format";
 import { ProfessorTou } from "@/components/tou/ProfessorTou";
@@ -57,13 +57,13 @@ function Notes({id, enrollmentId, timestamp}: {id:string; enrollmentId:string; t
   </details>;
 }
 
-function UnlockCountdown({ at, timeZone }: { at: string; timeZone: string }) {
+function UnlockCountdown({ at, timeZone, afterRest }: { at: string; timeZone: string; afterRest: boolean }) {
   const [remaining, setRemaining] = useState<number | null>(null);
   useEffect(() => {
     const timer = window.setInterval(() => setRemaining(Math.max(0, Math.ceil((Date.parse(at) - Date.now()) / 1000))), 1000);
     return () => window.clearInterval(timer);
   }, [at]);
-  return <p className="mt-4 text-zinc-400">Next lesson opens <time dateTime={at}>{formatLocalDateTime(at, timeZone)}</time>
+  return <p className="mt-4 text-zinc-400">{afterRest && "This is the last class before two rest days. Use them for homework and your notes, or simply take a break. "}Next lesson opens <time dateTime={at}>{formatLocalDateTime(at, timeZone)}</time>
     {remaining != null && ` · ${Math.floor(remaining / 3600)}h ${Math.floor(remaining / 60) % 60}m ${remaining % 60}s`}
   </p>;
 }
@@ -101,13 +101,13 @@ export function LearningWorkspace({data}: {data:WorkspaceData}) {
   })));
   const open = items.filter(i => i.unlocked);
   const item = open.find(i => i.id === (quizActive ? quizItem : selected))
-    ?? open.find(i => i.id === data.enrollment.activeItemId && !i.done && i.submission?.adminStatus !== "pending")
-    ?? open.find(i => !i.done && i.submission?.adminStatus !== "pending")
+    ?? nextStep(open, data.enrollment.activeItemId, i => i.done || i.submission?.adminStatus === "pending")
     ?? open.filter(i => !i.unit.isBonusReward).at(-1) ?? open.at(-1);
   const itemId = item?.id;
-  const core = items.filter(entry => !entry.unit.isBonusReward);
+  const core = items.filter(entry => !entry.unit.isBonusReward && countsForProgress(entry));
   const coreTotal = core.length + data.later.items;
-  const running = items.filter(entry => entry.unit.id === item?.unit.id);
+  const homework = items.filter(entry => !entry.unit.isBonusReward && !countsForProgress(entry));
+  const running = items.filter(entry => entry.unit.id === item?.unit.id && countsForProgress(entry));
   useEffect(() => {
     if (!itemId) return;
     const controller = new AbortController();
@@ -163,7 +163,7 @@ export function LearningWorkspace({data}: {data:WorkspaceData}) {
     setError("");
     document.getElementById("lesson")?.focus();
   }
-  const railProps = { activeItemId: itemId, onSelectItem: go, searching: Boolean(query.trim()) };
+  const railProps = { activeItemId: itemId, timeZone: data.timeZone, onSelectItem: go, searching: Boolean(query.trim()) };
   const bonus = filtered.filter(unit => unit.isBonusReward);
   const rail = <>
     {item && <div className="my-3 text-sm text-zinc-300">
@@ -187,7 +187,8 @@ export function LearningWorkspace({data}: {data:WorkspaceData}) {
     <h1 className="my-3 text-2xl font-semibold">{data.course.title}</h1>
     <div className="mb-5 flex flex-wrap items-center gap-3 text-sm text-zinc-300">
       <progress aria-label="Course completion" max={coreTotal || 1} value={core.filter(i=>i.done).length}/>
-      {core.filter(i=>i.done).length} / {coreTotal} core items complete
+      {core.filter(i=>i.done).length} / {coreTotal} steps complete
+      {homework.length > 0 && <span className="text-zinc-400">Homework: {homework.filter(i=>i.submission).length} of {homework.length + data.later.homework} handed in</span>}
       {data.fullAccess && <span className="rounded-full border border-emerald-900/50 bg-emerald-500/15 px-2.5 py-1 text-xs font-semibold text-emerald-300">Full access</span>}
       {data.course.hasDualTrack && !quizActive && <select className="min-w-0 max-w-full" aria-label="Learning track" value={data.enrollment.selectedTrack ?? ""} disabled={!data.canSelectTrack || busy || refreshing}
         onChange={e=>void save(path+"/track","PATCH",{selected_track:e.target.value})}>
@@ -222,7 +223,7 @@ export function LearningWorkspace({data}: {data:WorkspaceData}) {
             <button className={styles.button} disabled={busy || refreshing} onClick={()=>void save("/api/items/"+item.id+"/bookmark",item.bookmarked?"DELETE":"POST")}>{item.bookmarked?"Remove bookmark":"Bookmark"}</button>
           </div>}
           {!quizActive && next?.assignment && <p className="mt-4 text-sm text-emerald-300">Related work · {next.title}</p>}
-          {!quizActive && next && !next.unlocked && !next.lockReason && <UnlockCountdown at={next.unlockAt} timeZone={data.timeZone}/>}
+          {!quizActive && next && !next.unlocked && !next.lockReason && <UnlockCountdown at={next.unlockAt} timeZone={data.timeZone} afterRest={next.afterRest}/>}
           {!item.quiz && <><Notes key={item.id} id={item.id} enrollmentId={data.enrollment.id} timestamp={timestamp}/>
             <ProfessorTou key={"tou-" + item.id} course={data.course.title} item={item}/>
             {resolveWorkspacePlugins(data.course.enabledPlugins, item).map((plugin) => {

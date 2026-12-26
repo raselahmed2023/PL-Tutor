@@ -4,7 +4,7 @@
     {
       "itemKey": "m01-i02-module-00-must-know-checkpoint",
       "moduleOrder": 1,
-      "itemOrder": 2,
+      "itemOrder": 3,
       "title": "Module 00: Must Know checkpoint",
       "passThreshold": 90,
       "questions": [
@@ -331,7 +331,7 @@
     {
       "itemKey": "m02-i11-module-01-quiz-machine-learning-foundations-90-gate",
       "moduleOrder": 2,
-      "itemOrder": 11,
+      "itemOrder": 18,
       "title": "Module 01 Quiz: Machine Learning Foundations (90% Gate)",
       "passThreshold": 90,
       "questions": [
@@ -658,7 +658,7 @@
     {
       "itemKey": "m03-i10-module-02-quiz-deep-learning-and-neural-networks-90-gate",
       "moduleOrder": 3,
-      "itemOrder": 10,
+      "itemOrder": 16,
       "title": "Module 02 Quiz: Deep Learning and Neural Networks (90% Gate)",
       "passThreshold": 90,
       "questions": [
@@ -985,7 +985,7 @@
     {
       "itemKey": "m04-i07-module-03-quiz-generative-ai-and-the-transformer-architecture-90",
       "moduleOrder": 4,
-      "itemOrder": 7,
+      "itemOrder": 11,
       "title": "Module 03 Quiz: Generative AI and the Transformer Architecture (90% Gate)",
       "passThreshold": 90,
       "questions": [
@@ -1312,7 +1312,7 @@
     {
       "itemKey": "m05-i04-module-04-quiz-how-llms-generate-text-90-gate",
       "moduleOrder": 5,
-      "itemOrder": 4,
+      "itemOrder": 5,
       "title": "Module 04 Quiz: How LLMs Generate Text (90% Gate)",
       "passThreshold": 90,
       "questions": [
@@ -1639,7 +1639,7 @@
     {
       "itemKey": "m06-i05-module-05-quiz-modern-llm-architecture-90-gate",
       "moduleOrder": 6,
-      "itemOrder": 5,
+      "itemOrder": 7,
       "title": "Module 05 Quiz: Modern LLM Architecture (90% Gate)",
       "passThreshold": 90,
       "questions": [
@@ -1966,7 +1966,7 @@
     {
       "itemKey": "m07-i03-module-06-quiz-types-of-language-models-90-gate",
       "moduleOrder": 7,
-      "itemOrder": 3,
+      "itemOrder": 5,
       "title": "Module 06 Quiz: Types of Language Models (90% Gate)",
       "passThreshold": 90,
       "questions": [
@@ -2293,7 +2293,7 @@
     {
       "itemKey": "m08-i09-module-07-quiz-training-fine-tuning-and-alignment-90-gate",
       "moduleOrder": 8,
-      "itemOrder": 9,
+      "itemOrder": 14,
       "title": "Module 07 Quiz: Training, Fine-Tuning, and Alignment (90% Gate)",
       "passThreshold": 90,
       "questions": [
@@ -2620,7 +2620,7 @@
     {
       "itemKey": "m09-i04-module-08-quiz-prompt-engineering-and-context-engineering-90-gat",
       "moduleOrder": 9,
-      "itemOrder": 4,
+      "itemOrder": 5,
       "title": "Module 08 Quiz: Prompt Engineering and Context Engineering (90% Gate)",
       "passThreshold": 90,
       "questions": [
@@ -2947,7 +2947,7 @@
     {
       "itemKey": "m10-i08-module-09-quiz-vector-search-and-rag-90-gate",
       "moduleOrder": 10,
-      "itemOrder": 8,
+      "itemOrder": 13,
       "title": "Module 09 Quiz: Vector Search and RAG (90% Gate)",
       "passThreshold": 90,
       "questions": [
@@ -3274,7 +3274,7 @@
     {
       "itemKey": "m11-i07-module-10-quiz-ai-agents-and-agentic-systems-90-gate",
       "moduleOrder": 11,
-      "itemOrder": 7,
+      "itemOrder": 11,
       "title": "Module 10 Quiz: AI Agents and Agentic Systems (90% Gate)",
       "passThreshold": 90,
       "questions": [
@@ -3601,7 +3601,7 @@
     {
       "itemKey": "m12-i04-module-11-quiz-agentic-engineering-and-agent-frameworks-90-gate",
       "moduleOrder": 12,
-      "itemOrder": 4,
+      "itemOrder": 5,
       "title": "Module 11 Quiz: Agentic Engineering and Agent Frameworks (90% Gate)",
       "passThreshold": 90,
       "questions": [
@@ -3928,7 +3928,7 @@
     {
       "itemKey": "m13-i06-module-12-quiz-llm-inference-engineering-90-gate",
       "moduleOrder": 13,
-      "itemOrder": 6,
+      "itemOrder": 9,
       "title": "Module 12 Quiz: LLM Inference Engineering (90% Gate)",
       "passThreshold": 90,
       "questions": [
@@ -4255,7 +4255,7 @@
     {
       "itemKey": "m14-i04-module-13-quiz-evaluation-and-observability-90-gate",
       "moduleOrder": 14,
-      "itemOrder": 4,
+      "itemOrder": 5,
       "title": "Module 13 Quiz: Evaluation and Observability (90% Gate)",
       "passThreshold": 90,
       "questions": [
@@ -4582,7 +4582,7 @@
     {
       "itemKey": "m15-i04-module-14-quiz-ai-safety-and-security-90-gate",
       "moduleOrder": 15,
-      "itemOrder": 4,
+      "itemOrder": 5,
       "title": "Module 14 Quiz: AI Safety and Security (90% Gate)",
       "passThreshold": 90,
       "questions": [
@@ -4909,7 +4909,7 @@
     {
       "itemKey": "m16-i04-module-15-quiz-multimodal-ai-and-generative-models-90-gate",
       "moduleOrder": 16,
-      "itemOrder": 4,
+      "itemOrder": 7,
       "title": "Module 15 Quiz: Multimodal AI and Generative Models (90% Gate)",
       "passThreshold": 90,
       "questions": [
@@ -5236,7 +5236,7 @@
     {
       "itemKey": "m17-i06-module-16-quiz-ai-infrastructure-deployment-and-system-design-90",
       "moduleOrder": 17,
-      "itemOrder": 6,
+      "itemOrder": 9,
       "title": "Module 16 Quiz: AI Infrastructure, Deployment, and System Design (90% Gate)",
       "passThreshold": 90,
       "questions": [
@@ -5563,7 +5563,7 @@
     {
       "itemKey": "m18-i06-module-17-quiz-voice-ai-agents-architecture-turn-taking-and-inte",
       "moduleOrder": 18,
-      "itemOrder": 6,
+      "itemOrder": 11,
       "title": "Module 17 Quiz: Voice AI Agents — Architecture, Turn-Taking, and Interruptions (90% Gate)",
       "passThreshold": 90,
       "questions": [
@@ -5890,7 +5890,7 @@
     {
       "itemKey": "m19-i06-module-18-quiz-voice-ai-agents-latency-audio-and-telephony-90-ga",
       "moduleOrder": 19,
-      "itemOrder": 6,
+      "itemOrder": 9,
       "title": "Module 18 Quiz: Voice AI Agents — Latency, Audio, and Telephony (90% Gate)",
       "passThreshold": 90,
       "questions": [
@@ -6217,7 +6217,7 @@
     {
       "itemKey": "m20-i08-module-19-quiz-voice-ai-agents-conversation-design-speech-models",
       "moduleOrder": 20,
-      "itemOrder": 8,
+      "itemOrder": 15,
       "title": "Module 19 Quiz: Voice AI Agents — Conversation Design, Speech Models, and Production (90% Gate)",
       "passThreshold": 90,
       "questions": [
@@ -6544,7 +6544,7 @@
     {
       "itemKey": "m21-i02-module-20-quiz-frontier-ideas-in-ai-90-gate",
       "moduleOrder": 21,
-      "itemOrder": 2,
+      "itemOrder": 3,
       "title": "Module 20 Quiz: Frontier Ideas in AI (90% Gate)",
       "passThreshold": 90,
       "questions": [
@@ -6871,7 +6871,7 @@
     {
       "itemKey": "m22-i02-module-21-final-mastery-quiz-90-gate",
       "moduleOrder": 22,
-      "itemOrder": 2,
+      "itemOrder": 3,
       "title": "Module 21 Final Mastery Quiz (90% Gate)",
       "passThreshold": 90,
       "questions": [

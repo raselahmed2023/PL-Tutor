@@ -4,5 +4,4 @@ export type {
   WorkspaceCourse, WorkspaceData,
 } from "@/server/workspace";
 export type { SelectedTrack } from "@/server/enrollment-service";
-export type { HomeworkGateLock as WorkspaceHomeworkLock } from "@/server/drip-engine";
 export type { MissionTrackKey as TrackKey } from "@/lib/admin";

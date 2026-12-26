@@ -155,10 +155,12 @@ test("The course files are refused when they would break a lesson", () => {
     assert.match(messages("quizzes.json", data => { data.quizzes[0].passThreshold = 80; }), /passThreshold/);
     assert.match(messages("quizzes.json", data => { data.quizzes[0].questions.pop(); }), /exactly 20/);
     for (const file of ["videos.json", "readings.json"]) {
-      assert.match(messages(file, data => { data.items.pop(); }), /Missing entry/);
+      assert.match(messages(file, data => { data.items.shift(); }), /Missing entry/);
       assert.match(messages(file, data => { data.items.push(data.items[0]); }), /more than once/);
       assert.match(messages(file, data => { data.items[0].itemOrder += 1; }), /another position/);
     }
+    // Links are required for a class and optional for homework, projects and the capstone.
+    assert.equal(messages("readings.json", data => { data.items.pop(); }), "");
     assert.match(messages("videos.json", data => { data.items[0].videos = []; }), /needs 1 to 8 videos/);
     assert.match(messages("videos.json", data => { data.items[0].videos[0].orderIndex = 2; }), /expected 1/);
     assert.match(messages("videos.json", data => { data.items[0].videos[0].metadata = { startSeconds: 99999 }; }), /inside the video/);

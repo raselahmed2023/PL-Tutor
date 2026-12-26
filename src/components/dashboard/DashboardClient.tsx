@@ -14,11 +14,16 @@ export interface DashboardCourseCard {
   percent: number;
   completedItems: number;
   totalItems: number;
+  /** Optional homework. It isn't part of the percentage. */
+  homeworkHandedIn: number;
+  homeworkTotal: number;
   modulesCompleted: number;
   modulesTotal: number;
   currentStepTitle: string | null;
   currentStepId: string | null;
   nextUnlockAt: string | null;
+  /** Two rest days lie before the next class. */
+  nextAfterRest: boolean;
   nextUnlockTitle: string | null;
   nextLockReason: string | null;
   certificateTrackingNo: string | null;
@@ -154,7 +159,7 @@ export function DashboardClient({
                       </p>
                       <h3 className="mt-1 text-xl font-semibold text-zinc-50">{course.title}</h3>
                       {course.available && <p className="mt-1 text-xs text-zinc-400">
-                        {course.completedItems}/{course.totalItems} items · {course.modulesCompleted}/{course.modulesTotal} modules · {course.totalHours}h course
+                        {course.completedItems}/{course.totalItems} steps · {course.modulesCompleted}/{course.modulesTotal} modules · {course.totalHours}h of video{course.homeworkTotal > 0 && ` · homework ${course.homeworkHandedIn}/${course.homeworkTotal} handed in`}
                       </p>}
                     </div>
                     <div className="flex flex-wrap items-center gap-2">
@@ -181,7 +186,9 @@ export function DashboardClient({
                     ) : course.nextLockReason ? (
                       <span className="font-medium text-amber-300">{course.nextLockReason}</span>
                     ) : countdown ? (
-                      <span className="font-mono text-emerald-300" suppressHydrationWarning>Next unlock in {countdown}</span>
+                      <span className="text-emerald-300" suppressHydrationWarning>
+                        {course.nextAfterRest ? "Two rest days for practice and a break · next class in " : "Next class in "}<span className="font-mono">{countdown}</span>
+                      </span>
                     ) : (
                       <span className="text-emerald-300">Next lesson available now</span>
                     )}
@@ -214,7 +221,7 @@ export function DashboardClient({
         <section className="rounded-2xl border border-white/10 bg-[#111113] p-5">
           <h2 className="text-lg font-semibold">Earned Badges</h2>
           {data.badges.length === 0 ? (
-            <p className="mt-2 text-sm text-zinc-400">No badges yet — get all assignments approved to earn the Hands-On Experience Badge.</p>
+            <p className="mt-2 text-sm text-zinc-400">No badges yet. Homework is optional, but when all homework of a course is approved you earn the Hands-On Experience Badge.</p>
           ) : (
             <ul className="mt-3 grid gap-2">
               {data.badges.map((badge) => (

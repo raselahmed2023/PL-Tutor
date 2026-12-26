@@ -4,7 +4,7 @@
     {
       "itemKey": "m01-i05-module-01-quiz-ai-system-design-foundations-llm-inference-mechan",
       "moduleOrder": 1,
-      "itemOrder": 5,
+      "itemOrder": 7,
       "title": "Module 01 Quiz: AI System Design Foundations & LLM Inference Mechanics (90% Gate)",
       "passThreshold": 90,
       "questions": [
@@ -331,7 +331,7 @@
     {
       "itemKey": "m02-i05-module-02-quiz-prefill-decode-phases-scaling-auto-scaling-90-gat",
       "moduleOrder": 2,
-      "itemOrder": 5,
+      "itemOrder": 7,
       "title": "Module 02 Quiz: Prefill & Decode Phases, Scaling & Auto-Scaling (90% Gate)",
       "passThreshold": 90,
       "questions": [
@@ -658,7 +658,7 @@
     {
       "itemKey": "m03-i04-module-03-quiz-back-of-the-envelope-estimation-llm-load-balancin",
       "moduleOrder": 3,
-      "itemOrder": 4,
+      "itemOrder": 6,
       "title": "Module 03 Quiz: Back-of-the-Envelope Estimation & LLM Load Balancing (90% Gate)",
       "passThreshold": 90,
       "questions": [
@@ -985,7 +985,7 @@
     {
       "itemKey": "m04-i05-module-04-quiz-caching-in-ai-model-routing-90-gate",
       "moduleOrder": 4,
-      "itemOrder": 5,
+      "itemOrder": 7,
       "title": "Module 04 Quiz: Caching in AI & Model Routing (90% Gate)",
       "passThreshold": 90,
       "questions": [
@@ -1312,7 +1312,7 @@
     {
       "itemKey": "m05-i04-module-05-quiz-vector-databases-embeddings-pipelines-90-gate",
       "moduleOrder": 5,
-      "itemOrder": 4,
+      "itemOrder": 5,
       "title": "Module 05 Quiz: Vector Databases & Embeddings Pipelines (90% Gate)",
       "passThreshold": 90,
       "questions": [
@@ -1639,7 +1639,7 @@
     {
       "itemKey": "m06-i07-module-06-quiz-production-next-gen-rag-systems-90-gate",
       "moduleOrder": 6,
-      "itemOrder": 7,
+      "itemOrder": 11,
       "title": "Module 06 Quiz: Production & Next-Gen RAG Systems (90% Gate)",
       "passThreshold": 90,
       "questions": [
@@ -1966,7 +1966,7 @@
     {
       "itemKey": "m07-i05-module-07-quiz-streaming-async-queues-rate-limiting-the-ai-gatew",
       "moduleOrder": 7,
-      "itemOrder": 5,
+      "itemOrder": 7,
       "title": "Module 07 Quiz: Streaming, Async Queues, Rate Limiting & The AI Gateway (90% Gate)",
       "passThreshold": 90,
       "questions": [
@@ -2293,7 +2293,7 @@
     {
       "itemKey": "m08-i06-module-08-quiz-ai-agents-tool-calling-mcp-skills-memory-90-gate",
       "moduleOrder": 8,
-      "itemOrder": 6,
+      "itemOrder": 9,
       "title": "Module 08 Quiz: AI Agents, Tool Calling, MCP, Skills & Memory (90% Gate)",
       "passThreshold": 90,
       "questions": [
@@ -2620,7 +2620,7 @@
     {
       "itemKey": "m09-i04-module-09-quiz-multi-agent-systems-subagents-a2a-protocol-90-gat",
       "moduleOrder": 9,
-      "itemOrder": 4,
+      "itemOrder": 5,
       "title": "Module 09 Quiz: Multi-Agent Systems, SubAgents & A2A Protocol (90% Gate)",
       "passThreshold": 90,
       "questions": [
@@ -2947,7 +2947,7 @@
     {
       "itemKey": "m10-i06-module-10-quiz-multimodal-systems-real-time-voice-ai-edge-infere",
       "moduleOrder": 10,
-      "itemOrder": 6,
+      "itemOrder": 9,
       "title": "Module 10 Quiz: Multimodal Systems, Real-Time Voice AI & Edge Inference (90% Gate)",
       "passThreshold": 90,
       "questions": [
@@ -3274,7 +3274,7 @@
     {
       "itemKey": "m11-i04-module-11-quiz-guardrails-prompt-injection-defense-red-teaming-w",
       "moduleOrder": 11,
-      "itemOrder": 4,
+      "itemOrder": 5,
       "title": "Module 11 Quiz: Guardrails, Prompt Injection Defense, Red Teaming & Watermarking (90% Gate)",
       "passThreshold": 90,
       "questions": [
@@ -3601,7 +3601,7 @@
     {
       "itemKey": "m12-i04-module-12-quiz-data-privacy-compliance-multi-tenancy-90-gate",
       "moduleOrder": 12,
-      "itemOrder": 4,
+      "itemOrder": 5,
       "title": "Module 12 Quiz: Data Privacy, Compliance & Multi-Tenancy (90% Gate)",
       "passThreshold": 90,
       "questions": [
@@ -3928,7 +3928,7 @@
     {
       "itemKey": "m13-i05-module-13-quiz-ai-observability-evaluation-pipelines-prompt-mana",
       "moduleOrder": 13,
-      "itemOrder": 5,
+      "itemOrder": 7,
       "title": "Module 13 Quiz: AI Observability, Evaluation Pipelines & Prompt Management (90% Gate)",
       "passThreshold": 90,
       "questions": [
@@ -4255,7 +4255,7 @@
     {
       "itemKey": "m14-i05-module-14-quiz-cost-optimization-fine-tuning-infrastructure-infe",
       "moduleOrder": 14,
-      "itemOrder": 5,
+      "itemOrder": 7,
       "title": "Module 14 Quiz: Cost Optimization, Fine-Tuning Infrastructure & Inference Optimization (90% Gate)",
       "passThreshold": 90,
       "questions": [
@@ -4582,7 +4582,7 @@
     {
       "itemKey": "m15-i04-module-15-final-mastery-quiz-90-gate",
       "moduleOrder": 15,
-      "itemOrder": 4,
+      "itemOrder": 5,
       "title": "Module 15 Final Mastery Quiz (90% Gate)",
       "passThreshold": 90,
       "questions": [

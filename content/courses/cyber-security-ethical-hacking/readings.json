@@ -8,17 +8,39 @@
       "title": "Class 01: Threats, Roles and Law",
       "resources": [
         {
-          "title": "OWASP Top 10 & Application Security Cheat Sheet Series",
-          "url": "https://owasp.org/www-project-top-ten/",
-          "source": "OWASP",
-          "summary": "Industry-standard taxonomy and defensive engineering patterns for broken access control, injection, and auth flaws.",
+          "title": "An Introduction to the Cyber Threat Environment",
+          "url": "https://www.cyber.gc.ca/en/guidance/introduction-cyber-threat-environment",
+          "source": "Canadian Centre for Cyber Security",
+          "summary": "Who attacks, with which goals and methods, and what an attack surface is.",
           "type": "guide"
         },
         {
-          "title": "OWASP Authentication & Cryptography Cheat Sheets",
-          "url": "https://cheatsheetseries.owasp.org/",
-          "source": "OWASP Cheat Sheets",
-          "summary": "Actionable defensive checklists for session lifecycle, password hashing, TLS configuration, and least privilege.",
+          "title": "Vulnerability Disclosure Cheat Sheet",
+          "url": "https://cheatsheetseries.owasp.org/cheatsheets/Vulnerability_Disclosure_Cheat_Sheet.html",
+          "source": "OWASP Cheat Sheet Series",
+          "summary": "How to report a flaw responsibly and how an organisation should answer.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m01-i01-practice-read-a-permission-and-decide-six-cases",
+      "moduleOrder": 1,
+      "itemOrder": 2,
+      "title": "Practice 01: Read a permission and decide six cases",
+      "resources": [
+        {
+          "title": "Rules of Engagement (ROE) Template",
+          "url": "https://redteam.guide/docs/Templates/roe_template/",
+          "source": "Red Team Guide",
+          "summary": "A complete template: scope, times, contacts, limits and approval.",
+          "type": "guide"
+        },
+        {
+          "title": "Vulnerability Disclosure Cheat Sheet",
+          "url": "https://cheatsheetseries.owasp.org/cheatsheets/Vulnerability_Disclosure_Cheat_Sheet.html",
+          "source": "OWASP Cheat Sheet Series",
+          "summary": "How to report a flaw responsibly and how an organisation should answer.",
           "type": "docs"
         }
       ]
@@ -26,21 +48,43 @@
     {
       "itemKey": "m01-i02-class-02-lab-setup-and-ai-basics",
       "moduleOrder": 1,
-      "itemOrder": 2,
+      "itemOrder": 3,
       "title": "Class 02: Lab Setup and AI Basics",
       "resources": [
         {
-          "title": "Wireshark User Guide: Packet Inspection & Protocol Analysis",
-          "url": "https://www.wireshark.org/docs/wsug_html_chunked/",
-          "source": "Wireshark Docs",
-          "summary": "Official technical manual for packet capture filtering, TLS handshake inspection, and network forensics.",
+          "title": "Virtual Networking",
+          "url": "https://www.virtualbox.org/manual/topics/networkingdetails.html",
+          "source": "Oracle VirtualBox Manual",
+          "summary": "NAT, bridged, internal and host-only networks and what each one can reach.",
           "type": "docs"
         },
         {
-          "title": "PortSwigger Web Security Academy Reference",
-          "url": "https://portswigger.net/web-security",
-          "source": "PortSwigger Academy",
-          "summary": "Hands-on security engineering materials covering SSRF, IDOR, injection testing, and HTTP request analysis.",
+          "title": "Kali inside VirtualBox (Guest VM)",
+          "url": "https://www.kali.org/docs/virtualization/install-virtualbox-guest-vm/",
+          "source": "Kali Linux Documentation",
+          "summary": "Step by step: create the virtual machine, choose memory and disk, start Kali.",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m01-i03-assignment-01-virtualized-security-lab-setup-rules-of-engagement",
+      "moduleOrder": 1,
+      "itemOrder": 4,
+      "title": "Assignment 01: Virtualized Security Lab Setup, Rules of Engagement & Threat Modeling Brief",
+      "resources": [
+        {
+          "title": "Virtual Networking",
+          "url": "https://www.virtualbox.org/manual/topics/networkingdetails.html",
+          "source": "Oracle VirtualBox Manual",
+          "summary": "NAT, bridged, internal and host-only networks and what each one can reach.",
+          "type": "docs"
+        },
+        {
+          "title": "Rules of Engagement (ROE) Template",
+          "url": "https://redteam.guide/docs/Templates/roe_template/",
+          "source": "Red Team Guide",
+          "summary": "A complete template: scope, times, contacts, limits and approval.",
           "type": "guide"
         }
       ]
@@ -52,17 +96,39 @@
       "title": "Class 03: Linux Basics",
       "resources": [
         {
-          "title": "Wireshark User Guide: Packet Inspection & Protocol Analysis",
-          "url": "https://www.wireshark.org/docs/wsug_html_chunked/",
-          "source": "Wireshark Docs",
-          "summary": "Official technical manual for packet capture filtering, TLS handshake inspection, and network forensics.",
+          "title": "The Linux Command Line for Beginners",
+          "url": "https://ubuntu.com/tutorials/command-line-for-beginners",
+          "source": "Ubuntu Tutorials",
+          "summary": "First commands, files, folders, pipes and what sudo really does.",
+          "type": "guide"
+        },
+        {
+          "title": "OpenSSH Server",
+          "url": "https://ubuntu.com/server/docs/how-to/security/openssh-server/",
+          "source": "Ubuntu Server Documentation",
+          "summary": "Install and configure SSH, log in with keys and add a second factor.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m02-i01-practice-repair-a-service-that-does-not-start",
+      "moduleOrder": 2,
+      "itemOrder": 2,
+      "title": "Practice 03: Repair a service that does not start",
+      "resources": [
+        {
+          "title": "journalctl(1)",
+          "url": "https://man7.org/linux/man-pages/man1/journalctl.1.html",
+          "source": "Linux Manual Pages",
+          "summary": "All options to read the log of one service or one time span.",
           "type": "docs"
         },
         {
-          "title": "Docker Get Started: Containers, Images & Compose",
-          "url": "https://docs.docker.com/get-started/",
-          "source": "Docker Docs",
-          "summary": "Official guide to reproducible container builds, multi-service Compose stacks, and runtime isolation.",
+          "title": "systemd.service(5)",
+          "url": "https://man7.org/linux/man-pages/man5/systemd.service.5.html",
+          "source": "Linux Manual Pages",
+          "summary": "Every line that a service file may contain, such as ExecStart and Restart.",
           "type": "docs"
         }
       ]
@@ -70,21 +136,43 @@
     {
       "itemKey": "m02-i02-class-04-text-tools-and-windows-cli",
       "moduleOrder": 2,
-      "itemOrder": 2,
+      "itemOrder": 3,
       "title": "Class 04: Text Tools and Windows CLI",
       "resources": [
         {
-          "title": "Wireshark User Guide: Packet Inspection & Protocol Analysis",
-          "url": "https://www.wireshark.org/docs/wsug_html_chunked/",
-          "source": "Wireshark Docs",
-          "summary": "Official technical manual for packet capture filtering, TLS handshake inspection, and network forensics.",
+          "title": "Data Wrangling",
+          "url": "https://missing.csail.mit.edu/2020/data-wrangling/",
+          "source": "The Missing Semester, MIT",
+          "summary": "Turn a long SSH log into a short answer with grep, sed, sort and uniq.",
+          "type": "guide"
+        },
+        {
+          "title": "Get-WinEvent",
+          "url": "https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.diagnostics/get-winevent",
+          "source": "Microsoft Learn",
+          "summary": "Read and filter Windows event logs from PowerShell, with many examples.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m02-i03-assignment-02-linux-permissions-bash-text-processing-forensics-w",
+      "moduleOrder": 2,
+      "itemOrder": 4,
+      "title": "Assignment 02: Linux Permissions, Bash Text-Processing Forensics & Windows CLI Hardening Lab",
+      "resources": [
+        {
+          "title": "Loghub: A Collection of System Logs",
+          "url": "https://github.com/logpai/loghub",
+          "source": "LOGPAI, GitHub",
+          "summary": "Free sample logs, among them 2,000 lines from an attacked SSH server.",
           "type": "docs"
         },
         {
-          "title": "Docker Get Started: Containers, Images & Compose",
-          "url": "https://docs.docker.com/get-started/",
-          "source": "Docker Docs",
-          "summary": "Official guide to reproducible container builds, multi-service Compose stacks, and runtime isolation.",
+          "title": "Get-LocalUser",
+          "url": "https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.localaccounts/get-localuser",
+          "source": "Microsoft Learn",
+          "summary": "List the accounts of a Windows computer from PowerShell, with examples.",
           "type": "docs"
         }
       ]
@@ -92,21 +180,43 @@
     {
       "itemKey": "m02-i04-class-05-networking-models-ip-and-dns",
       "moduleOrder": 2,
-      "itemOrder": 4,
+      "itemOrder": 5,
       "title": "Class 05: Networking Models, IP and DNS",
       "resources": [
         {
-          "title": "Wireshark User Guide: Packet Inspection & Protocol Analysis",
-          "url": "https://www.wireshark.org/docs/wsug_html_chunked/",
-          "source": "Wireshark Docs",
-          "summary": "Official technical manual for packet capture filtering, TLS handshake inspection, and network forensics.",
-          "type": "docs"
+          "title": "Configure IP Addresses and Unique Subnets for New Users",
+          "url": "https://www.cisco.com/c/en/us/support/docs/ip/routing-information-protocol-rip/13788-3.html",
+          "source": "Cisco",
+          "summary": "Addresses, masks and subnets explained with worked examples in binary.",
+          "type": "guide"
         },
         {
-          "title": "Docker Get Started: Containers, Images & Compose",
-          "url": "https://docs.docker.com/get-started/",
-          "source": "Docker Docs",
-          "summary": "Official guide to reproducible container builds, multi-service Compose stacks, and runtime isolation.",
+          "title": "Domain Name System (DNS)",
+          "url": "https://beej.us/guide/bgnet0/html/split/domain-name-system-dns.html",
+          "source": "Beej's Guide to Network Concepts",
+          "summary": "How a name becomes an address: resolvers, root servers, zones and records.",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m02-i04-practice-plan-the-addresses-of-a-small-office",
+      "moduleOrder": 2,
+      "itemOrder": 6,
+      "title": "Practice 05: Plan the addresses of a small office",
+      "resources": [
+        {
+          "title": "Configure IP Addresses and Unique Subnets for New Users",
+          "url": "https://www.cisco.com/c/en/us/support/docs/ip/routing-information-protocol-rip/13788-3.html",
+          "source": "Cisco",
+          "summary": "Addresses, masks and subnets explained with worked examples in binary.",
+          "type": "guide"
+        },
+        {
+          "title": "Classless Inter-Domain Routing",
+          "url": "https://en.wikipedia.org/wiki/Classless_Inter-Domain_Routing",
+          "source": "Wikipedia",
+          "summary": "What the number after the slash means, with a table of all block sizes.",
           "type": "docs"
         }
       ]
@@ -114,22 +224,44 @@
     {
       "itemKey": "m02-i05-class-06-http-tls-and-packets",
       "moduleOrder": 2,
-      "itemOrder": 5,
+      "itemOrder": 7,
       "title": "Class 06: HTTP, TLS and Packets",
       "resources": [
         {
-          "title": "Wireshark User Guide: Packet Inspection & Protocol Analysis",
-          "url": "https://www.wireshark.org/docs/wsug_html_chunked/",
-          "source": "Wireshark Docs",
-          "summary": "Official technical manual for packet capture filtering, TLS handshake inspection, and network forensics.",
+          "title": "Building Display Filter Expressions",
+          "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChWorkBuildDisplayFilterSection.html",
+          "source": "Wireshark User's Guide",
+          "summary": "The filter language that cuts a capture down to the packets you need.",
           "type": "docs"
         },
         {
-          "title": "OWASP Authentication & Cryptography Cheat Sheets",
-          "url": "https://cheatsheetseries.owasp.org/",
-          "source": "OWASP Cheat Sheets",
-          "summary": "Actionable defensive checklists for session lifecycle, password hashing, TLS configuration, and least privilege.",
+          "title": "The Illustrated TLS 1.3 Connection",
+          "url": "https://tls13.xargs.org/",
+          "source": "xargs.org",
+          "summary": "Every byte of a TLS 1.3 handshake, shown and explained in order.",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m02-i06-assignment-03-wireshark-packet-capture-subnetting-dns-enumeratio",
+      "moduleOrder": 2,
+      "itemOrder": 8,
+      "title": "Assignment 03: Wireshark Packet Capture, Subnetting, DNS Enumeration & TLS Handshake Audit",
+      "resources": [
+        {
+          "title": "Building Display Filter Expressions",
+          "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChWorkBuildDisplayFilterSection.html",
+          "source": "Wireshark User's Guide",
+          "summary": "The filter language that cuts a capture down to the packets you need.",
           "type": "docs"
+        },
+        {
+          "title": "The Illustrated TLS 1.3 Connection",
+          "url": "https://tls13.xargs.org/",
+          "source": "xargs.org",
+          "summary": "Every byte of a TLS 1.3 handshake, shown and explained in order.",
+          "type": "guide"
         }
       ]
     },
@@ -140,17 +272,39 @@
       "title": "Class 07: Operating Systems and Databases",
       "resources": [
         {
-          "title": "OWASP Top 10 & Application Security Cheat Sheet Series",
-          "url": "https://owasp.org/www-project-top-ten/",
-          "source": "OWASP",
-          "summary": "Industry-standard taxonomy and defensive engineering patterns for broken access control, injection, and auth flaws.",
-          "type": "guide"
+          "title": "User Management",
+          "url": "https://ubuntu.com/server/docs/how-to/security/user-management/",
+          "source": "Ubuntu Server Documentation",
+          "summary": "Users, groups, sudo and password rules on an Ubuntu server.",
+          "type": "docs"
         },
         {
-          "title": "OWASP Authentication & Cryptography Cheat Sheets",
-          "url": "https://cheatsheetseries.owasp.org/",
-          "source": "OWASP Cheat Sheets",
-          "summary": "Actionable defensive checklists for session lifecycle, password hashing, TLS configuration, and least privilege.",
+          "title": "Database Security Cheat Sheet",
+          "url": "https://cheatsheetseries.owasp.org/cheatsheets/Database_Security_Cheat_Sheet.html",
+          "source": "OWASP Cheat Sheet Series",
+          "summary": "Protect the connection, the login data and the permissions of a database.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m03-i01-practice-lose-a-table-and-bring-it-back",
+      "moduleOrder": 3,
+      "itemOrder": 2,
+      "title": "Practice 07: Lose a table and bring it back",
+      "resources": [
+        {
+          "title": "SQL Dump",
+          "url": "https://www.postgresql.org/docs/current/backup-dump.html",
+          "source": "PostgreSQL Documentation",
+          "summary": "Save a database into a file and bring it back, with the usual pitfalls.",
+          "type": "docs"
+        },
+        {
+          "title": "Privileges",
+          "url": "https://www.postgresql.org/docs/current/ddl-priv.html",
+          "source": "PostgreSQL Documentation",
+          "summary": "Which rights exist, how GRANT and REVOKE work and how to list them.",
           "type": "docs"
         }
       ]
@@ -158,21 +312,43 @@
     {
       "itemKey": "m03-i02-class-08-cloud-and-vps",
       "moduleOrder": 3,
-      "itemOrder": 2,
+      "itemOrder": 3,
       "title": "Class 08: Cloud and VPS",
       "resources": [
         {
-          "title": "OWASP Authentication & Cryptography Cheat Sheets",
-          "url": "https://cheatsheetseries.owasp.org/",
-          "source": "OWASP Cheat Sheets",
-          "summary": "Actionable defensive checklists for session lifecycle, password hashing, TLS configuration, and least privilege.",
-          "type": "docs"
+          "title": "Initial Server Setup with Ubuntu",
+          "url": "https://www.digitalocean.com/community/tutorials/initial-server-setup-with-ubuntu",
+          "source": "DigitalOcean Community",
+          "summary": "First steps on a new server: own user, sudo, firewall and SSH keys.",
+          "type": "guide"
         },
         {
-          "title": "Wireshark User Guide: Packet Inspection & Protocol Analysis",
-          "url": "https://www.wireshark.org/docs/wsug_html_chunked/",
-          "source": "Wireshark Docs",
-          "summary": "Official technical manual for packet capture filtering, TLS handshake inspection, and network forensics.",
+          "title": "Shared Responsibility Model",
+          "url": "https://aws.amazon.com/compliance/shared-responsibility-model/",
+          "source": "Amazon Web Services",
+          "summary": "Which part of cloud security the provider does and which part stays with you.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m03-i03-assignment-04-hardened-linux-vps-provisioning-ssh-key-firewall-r",
+      "moduleOrder": 3,
+      "itemOrder": 4,
+      "title": "Assignment 04: Hardened Linux VPS Provisioning, SSH Key/Firewall Rules & Database Privilege Audit",
+      "resources": [
+        {
+          "title": "Initial Server Setup with Ubuntu",
+          "url": "https://www.digitalocean.com/community/tutorials/initial-server-setup-with-ubuntu",
+          "source": "DigitalOcean Community",
+          "summary": "First steps on a new server: own user, sudo, firewall and SSH keys.",
+          "type": "guide"
+        },
+        {
+          "title": "Configuring HTTPS Servers",
+          "url": "https://nginx.org/en/docs/http/configuring_https_servers.html",
+          "source": "nginx Documentation",
+          "summary": "A working HTTPS block for nginx, with certificate and protocol lines.",
           "type": "docs"
         }
       ]
@@ -184,17 +360,39 @@
       "title": "Class 09: Python Basics",
       "resources": [
         {
-          "title": "Python Official Data Structures & Collections Reference",
+          "title": "Data Structures",
           "url": "https://docs.python.org/3/tutorial/datastructures.html",
-          "source": "Python Docs",
-          "summary": "Official reference for lists, dictionaries, sets, deques, heaps, and Pythonic iteration patterns.",
+          "source": "Python Tutorial",
+          "summary": "Lists, sets and dictionaries, with short examples to try.",
           "type": "docs"
         },
         {
-          "title": "Docker Get Started: Containers, Images & Compose",
-          "url": "https://docs.docker.com/get-started/",
-          "source": "Docker Docs",
-          "summary": "Official guide to reproducible container builds, multi-service Compose stacks, and runtime isolation.",
+          "title": "CSV, JSON, and XML Files",
+          "url": "https://automatetheboringstuff.com/3e/chapter18.html",
+          "source": "Automate the Boring Stuff with Python",
+          "summary": "Read and write the file formats that scanners and web services use.",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m04-i01-practice-turn-an-untidy-device-list-into-a-clean-report",
+      "moduleOrder": 4,
+      "itemOrder": 2,
+      "title": "Practice 09: Turn an untidy device list into a clean report",
+      "resources": [
+        {
+          "title": "CSV, JSON, and XML Files",
+          "url": "https://automatetheboringstuff.com/3e/chapter18.html",
+          "source": "Automate the Boring Stuff with Python",
+          "summary": "Read and write the file formats that scanners and web services use.",
+          "type": "guide"
+        },
+        {
+          "title": "ipaddress: IPv4/IPv6 Manipulation Library",
+          "url": "https://docs.python.org/3/library/ipaddress.html",
+          "source": "Python Documentation",
+          "summary": "Check addresses and networks in Python, for example private or not.",
           "type": "docs"
         }
       ]
@@ -202,21 +400,43 @@
     {
       "itemKey": "m04-i02-class-10-python-for-networks",
       "moduleOrder": 4,
-      "itemOrder": 2,
+      "itemOrder": 3,
       "title": "Class 10: Python for Networks",
       "resources": [
         {
-          "title": "Wireshark User Guide: Packet Inspection & Protocol Analysis",
-          "url": "https://www.wireshark.org/docs/wsug_html_chunked/",
-          "source": "Wireshark Docs",
-          "summary": "Official technical manual for packet capture filtering, TLS handshake inspection, and network forensics.",
-          "type": "docs"
+          "title": "Socket Programming HOWTO",
+          "url": "https://docs.python.org/3/howto/sockets.html",
+          "source": "Python Documentation",
+          "summary": "What a socket does, how to connect, send, receive and close it properly.",
+          "type": "guide"
         },
         {
-          "title": "OWASP Authentication & Cryptography Cheat Sheets",
-          "url": "https://cheatsheetseries.owasp.org/",
-          "source": "OWASP Cheat Sheets",
-          "summary": "Actionable defensive checklists for session lifecycle, password hashing, TLS configuration, and least privilege.",
+          "title": "concurrent.futures: Launching Parallel Tasks",
+          "url": "https://docs.python.org/3/library/concurrent.futures.html",
+          "source": "Python Documentation",
+          "summary": "Run many small jobs at once with a fixed number of threads.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m04-i03-assignment-05-multi-threaded-python-network-port-banner-scanner",
+      "moduleOrder": 4,
+      "itemOrder": 4,
+      "title": "Assignment 05: Multi-Threaded Python Network Port & Banner Scanner",
+      "resources": [
+        {
+          "title": "Socket Programming HOWTO",
+          "url": "https://docs.python.org/3/howto/sockets.html",
+          "source": "Python Documentation",
+          "summary": "What a socket does, how to connect, send, receive and close it properly.",
+          "type": "guide"
+        },
+        {
+          "title": "concurrent.futures: Launching Parallel Tasks",
+          "url": "https://docs.python.org/3/library/concurrent.futures.html",
+          "source": "Python Documentation",
+          "summary": "Run many small jobs at once with a fixed number of threads.",
           "type": "docs"
         }
       ]
@@ -224,44 +444,88 @@
     {
       "itemKey": "m04-i04-class-11-bash-and-logs",
       "moduleOrder": 4,
-      "itemOrder": 4,
+      "itemOrder": 5,
       "title": "Class 11: Bash and Logs",
       "resources": [
         {
-          "title": "Wireshark User Guide: Packet Inspection & Protocol Analysis",
-          "url": "https://www.wireshark.org/docs/wsug_html_chunked/",
-          "source": "Wireshark Docs",
-          "summary": "Official technical manual for packet capture filtering, TLS handshake inspection, and network forensics.",
+          "title": "How To Monitor System Authentication Logs on Ubuntu",
+          "url": "https://www.digitalocean.com/community/tutorials/how-to-monitor-system-authentication-logs-on-ubuntu",
+          "source": "DigitalOcean Community",
+          "summary": "Where Ubuntu records logins and how to read the lines about SSH and sudo.",
+          "type": "guide"
+        },
+        {
+          "title": "BashPitfalls",
+          "url": "https://mywiki.wooledge.org/BashPitfalls",
+          "source": "Greg's Wiki",
+          "summary": "Common shell mistakes, above all missing quotes, each with the correct form.",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m04-i04-practice-report-new-admins-and-new-open-ports-every-night",
+      "moduleOrder": 4,
+      "itemOrder": 6,
+      "title": "Practice 11: Report new admins and new open ports every night",
+      "resources": [
+        {
+          "title": "ShellCheck",
+          "url": "https://www.shellcheck.net/",
+          "source": "shellcheck.net",
+          "summary": "Paste a shell script and get its mistakes explained line by line.",
           "type": "docs"
         },
         {
-          "title": "OWASP Top 10 & Application Security Cheat Sheet Series",
-          "url": "https://owasp.org/www-project-top-ten/",
-          "source": "OWASP",
-          "summary": "Industry-standard taxonomy and defensive engineering patterns for broken access control, injection, and auth flaws.",
-          "type": "guide"
+          "title": "crontab(5)",
+          "url": "https://man7.org/linux/man-pages/man5/crontab.5.html",
+          "source": "Linux Manual Pages",
+          "summary": "The five time fields of a cron line and the variables you can set.",
+          "type": "docs"
         }
       ]
     },
     {
       "itemKey": "m04-i05-class-12-sql-for-analysts",
       "moduleOrder": 4,
-      "itemOrder": 5,
+      "itemOrder": 7,
       "title": "Class 12: SQL for Analysts",
       "resources": [
         {
-          "title": "Docker Get Started: Containers, Images & Compose",
-          "url": "https://docs.docker.com/get-started/",
-          "source": "Docker Docs",
-          "summary": "Official guide to reproducible container builds, multi-service Compose stacks, and runtime isolation.",
+          "title": "Table Expressions",
+          "url": "https://www.postgresql.org/docs/current/queries-table-expressions.html",
+          "source": "PostgreSQL Documentation",
+          "summary": "How joins, WHERE, GROUP BY and HAVING work together in one query.",
           "type": "docs"
         },
         {
-          "title": "OWASP Top 10 & Application Security Cheat Sheet Series",
-          "url": "https://owasp.org/www-project-top-ten/",
-          "source": "OWASP",
-          "summary": "Industry-standard taxonomy and defensive engineering patterns for broken access control, injection, and auth flaws.",
-          "type": "guide"
+          "title": "WITH Queries (Common Table Expressions)",
+          "url": "https://www.postgresql.org/docs/current/queries-with.html",
+          "source": "PostgreSQL Documentation",
+          "summary": "Split a long query into named steps, up to recursive queries.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m04-i06-assignment-06-automated-bash-auth-log-anomaly-parser-sql-inciden",
+      "moduleOrder": 4,
+      "itemOrder": 8,
+      "title": "Assignment 06: Automated Bash Auth-Log Anomaly Parser & SQL Incident Investigation Queries",
+      "resources": [
+        {
+          "title": "Loghub: A Collection of System Logs",
+          "url": "https://github.com/logpai/loghub",
+          "source": "LOGPAI, GitHub",
+          "summary": "Free sample logs, among them 2,000 lines from an attacked SSH server.",
+          "type": "docs"
+        },
+        {
+          "title": "Command Line Shell For SQLite",
+          "url": "https://sqlite.org/cli.html",
+          "source": "SQLite Documentation",
+          "summary": "Create a database, import CSV files and run queries from the terminal.",
+          "type": "docs"
         }
       ]
     },
@@ -272,39 +536,83 @@
       "title": "Class 13: Network Defences",
       "resources": [
         {
-          "title": "Wireshark User Guide: Packet Inspection & Protocol Analysis",
-          "url": "https://www.wireshark.org/docs/wsug_html_chunked/",
-          "source": "Wireshark Docs",
-          "summary": "Official technical manual for packet capture filtering, TLS handshake inspection, and network forensics.",
+          "title": "Network Segmentation Cheat Sheet",
+          "url": "https://cheatsheetseries.owasp.org/cheatsheets/Network_Segmentation_Cheat_Sheet.html",
+          "source": "OWASP Cheat Sheet Series",
+          "summary": "How to split a network into zones and which connections to allow between them.",
           "type": "docs"
         },
         {
-          "title": "OWASP Top 10 & Application Security Cheat Sheet Series",
-          "url": "https://owasp.org/www-project-top-ten/",
-          "source": "OWASP",
-          "summary": "Industry-standard taxonomy and defensive engineering patterns for broken access control, injection, and auth flaws.",
-          "type": "guide"
+          "title": "Zero Trust Architecture Design Principles",
+          "url": "https://www.ncsc.gov.uk/collection/zero-trust/architecture-design-principles",
+          "source": "UK National Cyber Security Centre",
+          "summary": "Principles for a network where no device is trusted only for being inside.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m05-i01-practice-separate-the-network-of-a-small-clinic",
+      "moduleOrder": 5,
+      "itemOrder": 2,
+      "title": "Practice 13: Separate the network of a small clinic",
+      "resources": [
+        {
+          "title": "Network Segmentation Cheat Sheet",
+          "url": "https://cheatsheetseries.owasp.org/cheatsheets/Network_Segmentation_Cheat_Sheet.html",
+          "source": "OWASP Cheat Sheet Series",
+          "summary": "How to split a network into zones and which connections to allow between them.",
+          "type": "docs"
+        },
+        {
+          "title": "Excalidraw",
+          "url": "https://excalidraw.com/",
+          "source": "Excalidraw",
+          "summary": "A free drawing board in the browser for network and trust diagrams.",
+          "type": "docs"
         }
       ]
     },
     {
       "itemKey": "m05-i02-class-14-hardening-and-attacks",
       "moduleOrder": 5,
-      "itemOrder": 2,
+      "itemOrder": 3,
       "title": "Class 14: Hardening and Attacks",
       "resources": [
         {
-          "title": "Wireshark User Guide: Packet Inspection & Protocol Analysis",
-          "url": "https://www.wireshark.org/docs/wsug_html_chunked/",
-          "source": "Wireshark Docs",
-          "summary": "Official technical manual for packet capture filtering, TLS handshake inspection, and network forensics.",
+          "title": "Adversary-in-the-Middle (T1557)",
+          "url": "https://attack.mitre.org/techniques/T1557/",
+          "source": "MITRE ATT&CK",
+          "summary": "How attackers get between two machines, and how to prevent and detect it.",
           "type": "docs"
         },
         {
-          "title": "OWASP Top 10 & Application Security Cheat Sheet Series",
-          "url": "https://owasp.org/www-project-top-ten/",
-          "source": "OWASP",
-          "summary": "Industry-standard taxonomy and defensive engineering patterns for broken access control, injection, and auth flaws.",
+          "title": "Get Started with Lynis",
+          "url": "https://cisofy.com/documentation/lynis/get-started/",
+          "source": "CISOfy",
+          "summary": "Run a hardening audit on Linux and read the warnings and suggestions.",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m05-i02-practice-read-your-own-password-on-the-wire-then-close-the-gap",
+      "moduleOrder": 5,
+      "itemOrder": 4,
+      "title": "Practice 14: Read your own password on the wire, then close the gap",
+      "resources": [
+        {
+          "title": "Host Files with an FTP Server",
+          "url": "https://ubuntu.com/server/docs/how-to/networking/ftp/",
+          "source": "Ubuntu Server Documentation",
+          "summary": "Set up vsftpd for tests and see what it needs to be less dangerous.",
+          "type": "guide"
+        },
+        {
+          "title": "Get Started with Lynis",
+          "url": "https://cisofy.com/documentation/lynis/get-started/",
+          "source": "CISOfy",
+          "summary": "Run a hardening audit on Linux and read the warnings and suggestions.",
           "type": "guide"
         }
       ]
@@ -312,21 +620,43 @@
     {
       "itemKey": "m05-i03-class-15-scanning",
       "moduleOrder": 5,
-      "itemOrder": 3,
+      "itemOrder": 5,
       "title": "Class 15: Scanning",
       "resources": [
         {
-          "title": "OWASP Top 10 & Application Security Cheat Sheet Series",
-          "url": "https://owasp.org/www-project-top-ten/",
-          "source": "OWASP",
-          "summary": "Industry-standard taxonomy and defensive engineering patterns for broken access control, injection, and auth flaws.",
+          "title": "Nmap Overview and Demonstration",
+          "url": "https://nmap.org/book/nmap-overview-and-demos.html",
+          "source": "Nmap Network Scanning",
+          "summary": "The story of an authorised scan, with every option explained on the way.",
           "type": "guide"
         },
         {
-          "title": "Wireshark User Guide: Packet Inspection & Protocol Analysis",
-          "url": "https://www.wireshark.org/docs/wsug_html_chunked/",
-          "source": "Wireshark Docs",
-          "summary": "Official technical manual for packet capture filtering, TLS handshake inspection, and network forensics.",
+          "title": "Scanning a System",
+          "url": "https://docs.greenbone.net/GSM-Manual/gos-24.10/en/scanning.html",
+          "source": "Greenbone Manual",
+          "summary": "Targets, scan tasks and scans with and without a login on the target.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m05-i03-practice-check-by-hand-what-the-scanner-claims",
+      "moduleOrder": 5,
+      "itemOrder": 6,
+      "title": "Practice 15: Check by hand what the scanner claims",
+      "resources": [
+        {
+          "title": "Nmap Overview and Demonstration",
+          "url": "https://nmap.org/book/nmap-overview-and-demos.html",
+          "source": "Nmap Network Scanning",
+          "summary": "The story of an authorised scan, with every option explained on the way.",
+          "type": "guide"
+        },
+        {
+          "title": "Metasploitable 2",
+          "url": "https://docs.rapid7.com/metasploit/metasploitable-2/",
+          "source": "Rapid7 Documentation",
+          "summary": "The training machine with old services and how to start it safely.",
           "type": "docs"
         }
       ]
@@ -334,21 +664,43 @@
     {
       "itemKey": "m05-i04-class-16-scoring-and-findings",
       "moduleOrder": 5,
-      "itemOrder": 4,
+      "itemOrder": 7,
       "title": "Class 16: Scoring and Findings",
       "resources": [
         {
-          "title": "OWASP Top 10 & Application Security Cheat Sheet Series",
-          "url": "https://owasp.org/www-project-top-ten/",
-          "source": "OWASP",
-          "summary": "Industry-standard taxonomy and defensive engineering patterns for broken access control, injection, and auth flaws.",
-          "type": "guide"
+          "title": "CVSS v3.1 User Guide",
+          "url": "https://www.first.org/cvss/v3.1/user-guide",
+          "source": "FIRST",
+          "summary": "How to score a flaw correctly, and why the score alone is not the risk.",
+          "type": "docs"
         },
         {
-          "title": "PortSwigger Web Security Academy Reference",
-          "url": "https://portswigger.net/web-security",
-          "source": "PortSwigger Academy",
-          "summary": "Hands-on security engineering materials covering SSRF, IDOR, injection testing, and HTTP request analysis.",
+          "title": "OWASP Risk Rating Methodology",
+          "url": "https://community.owasp.org/OWASP_Risk_Rating_Methodology",
+          "source": "OWASP",
+          "summary": "Turn likelihood and damage into a risk level that fits your own business.",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m05-i05-assignment-07-network-hardening-firewall-audit-nmap-openvas-scan",
+      "moduleOrder": 5,
+      "itemOrder": 8,
+      "title": "Assignment 07: Network Hardening, Firewall Audit, Nmap/OpenVAS Scan & CVSS v3.1 Risk Matrix",
+      "resources": [
+        {
+          "title": "CVSS v3.1 User Guide",
+          "url": "https://www.first.org/cvss/v3.1/user-guide",
+          "source": "FIRST",
+          "summary": "How to score a flaw correctly, and why the score alone is not the risk.",
+          "type": "docs"
+        },
+        {
+          "title": "Greenbone Community Containers",
+          "url": "https://greenbone.github.io/docs/latest/22.4/container/index.html",
+          "source": "Greenbone Community Documentation",
+          "summary": "Hardware needs and commands to run the free scanner in containers.",
           "type": "guide"
         }
       ]
@@ -360,61 +712,127 @@
       "title": "Class 17: HTTP Internals",
       "resources": [
         {
-          "title": "OWASP Authentication & Cryptography Cheat Sheets",
-          "url": "https://cheatsheetseries.owasp.org/",
-          "source": "OWASP Cheat Sheets",
-          "summary": "Actionable defensive checklists for session lifecycle, password hashing, TLS configuration, and least privilege.",
+          "title": "HTTP Messages",
+          "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Messages",
+          "source": "MDN Web Docs",
+          "summary": "The parts of a request and an answer: start line, headers and body.",
           "type": "docs"
         },
         {
-          "title": "OWASP Top 10 & Application Security Cheat Sheet Series",
-          "url": "https://owasp.org/www-project-top-ten/",
-          "source": "OWASP",
-          "summary": "Industry-standard taxonomy and defensive engineering patterns for broken access control, injection, and auth flaws.",
-          "type": "guide"
+          "title": "Same-Origin Policy",
+          "url": "https://developer.mozilla.org/en-US/docs/Web/Security/Defenses/Same-origin_policy",
+          "source": "MDN Web Docs",
+          "summary": "What a page may read from another origin and what the browser blocks.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m06-i01-practice-follow-one-login-request-by-request",
+      "moduleOrder": 6,
+      "itemOrder": 2,
+      "title": "Practice 17: Follow one login request by request",
+      "resources": [
+        {
+          "title": "HTTP Messages",
+          "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Messages",
+          "source": "MDN Web Docs",
+          "summary": "The parts of a request and an answer: start line, headers and body.",
+          "type": "docs"
+        },
+        {
+          "title": "Damn Vulnerable Web Application (DVWA)",
+          "url": "https://github.com/digininja/DVWA",
+          "source": "GitHub",
+          "summary": "A practice site with mistakes on purpose, with setup for Docker.",
+          "type": "docs"
         }
       ]
     },
     {
       "itemKey": "m06-i02-class-18-burp-suite-and-owasp",
       "moduleOrder": 6,
-      "itemOrder": 2,
+      "itemOrder": 3,
       "title": "Class 18: Burp Suite and OWASP",
       "resources": [
         {
-          "title": "OWASP Top 10 & Application Security Cheat Sheet Series",
-          "url": "https://owasp.org/www-project-top-ten/",
-          "source": "OWASP",
-          "summary": "Industry-standard taxonomy and defensive engineering patterns for broken access control, injection, and auth flaws.",
+          "title": "Getting Started with Burp Suite",
+          "url": "https://portswigger.net/burp/documentation/desktop/getting-started",
+          "source": "PortSwigger",
+          "summary": "A first tour: intercept, change and repeat a request and set the scope.",
           "type": "guide"
         },
         {
-          "title": "PortSwigger Web Security Academy Reference",
-          "url": "https://portswigger.net/web-security",
-          "source": "PortSwigger Academy",
-          "summary": "Hands-on security engineering materials covering SSRF, IDOR, injection testing, and HTTP request analysis.",
+          "title": "OWASP Top 10:2025",
+          "url": "https://top10.owasp.org/2025/",
+          "source": "OWASP",
+          "summary": "The ten most serious groups of web risks, each with examples and prevention.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m06-i02-practice-map-a-practice-shop-and-show-what-you-tested",
+      "moduleOrder": 6,
+      "itemOrder": 4,
+      "title": "Practice 18: Map a practice shop and show what you tested",
+      "resources": [
+        {
+          "title": "Getting Started with Burp Suite",
+          "url": "https://portswigger.net/burp/documentation/desktop/getting-started",
+          "source": "PortSwigger",
+          "summary": "A first tour: intercept, change and repeat a request and set the scope.",
           "type": "guide"
+        },
+        {
+          "title": "OWASP Juice Shop",
+          "url": "https://github.com/juice-shop/juice-shop",
+          "source": "GitHub",
+          "summary": "An insecure practice shop, with ways to start it on your own machine.",
+          "type": "docs"
         }
       ]
     },
     {
       "itemKey": "m06-i03-class-19-sql-injection",
       "moduleOrder": 6,
-      "itemOrder": 3,
+      "itemOrder": 5,
       "title": "Class 19: SQL Injection",
       "resources": [
         {
-          "title": "OWASP Top 10 & Application Security Cheat Sheet Series",
-          "url": "https://owasp.org/www-project-top-ten/",
-          "source": "OWASP",
-          "summary": "Industry-standard taxonomy and defensive engineering patterns for broken access control, injection, and auth flaws.",
+          "title": "SQL Injection",
+          "url": "https://portswigger.net/web-security/sql-injection",
+          "source": "Web Security Academy",
+          "summary": "How the flaw works, how to find it, with free labs made for practice.",
           "type": "guide"
         },
         {
-          "title": "OWASP Authentication & Cryptography Cheat Sheets",
-          "url": "https://cheatsheetseries.owasp.org/",
-          "source": "OWASP Cheat Sheets",
-          "summary": "Actionable defensive checklists for session lifecycle, password hashing, TLS configuration, and least privilege.",
+          "title": "SQL Injection Prevention Cheat Sheet",
+          "url": "https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html",
+          "source": "OWASP Cheat Sheet Series",
+          "summary": "Prepared statements and other defences, with safe and unsafe code side by side.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m06-i03-practice-break-and-repair-your-own-login-query",
+      "moduleOrder": 6,
+      "itemOrder": 6,
+      "title": "Practice 19: Break and repair your own login query",
+      "resources": [
+        {
+          "title": "SQL Injection Prevention Cheat Sheet",
+          "url": "https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html",
+          "source": "OWASP Cheat Sheet Series",
+          "summary": "Prepared statements and other defences, with safe and unsafe code side by side.",
+          "type": "docs"
+        },
+        {
+          "title": "sqlite3: DB-API 2.0 Interface for SQLite",
+          "url": "https://docs.python.org/3/library/sqlite3.html",
+          "source": "Python Documentation",
+          "summary": "Use a small database file from Python, with safe placeholders for values.",
           "type": "docs"
         }
       ]
@@ -422,21 +840,43 @@
     {
       "itemKey": "m06-i04-class-20-command-injection-and-fixes",
       "moduleOrder": 6,
-      "itemOrder": 4,
+      "itemOrder": 7,
       "title": "Class 20: Command Injection and Fixes",
       "resources": [
         {
-          "title": "OWASP Top 10 & Application Security Cheat Sheet Series",
-          "url": "https://owasp.org/www-project-top-ten/",
-          "source": "OWASP",
-          "summary": "Industry-standard taxonomy and defensive engineering patterns for broken access control, injection, and auth flaws.",
+          "title": "OS Command Injection",
+          "url": "https://portswigger.net/web-security/os-command-injection",
+          "source": "Web Security Academy",
+          "summary": "How user input ends up in a shell, how to test for it, with free labs.",
           "type": "guide"
         },
         {
-          "title": "Docker Get Started: Containers, Images & Compose",
-          "url": "https://docs.docker.com/get-started/",
-          "source": "Docker Docs",
-          "summary": "Official guide to reproducible container builds, multi-service Compose stacks, and runtime isolation.",
+          "title": "OS Command Injection Defense Cheat Sheet",
+          "url": "https://cheatsheetseries.owasp.org/cheatsheets/OS_Command_Injection_Defense_Cheat_Sheet.html",
+          "source": "OWASP Cheat Sheet Series",
+          "summary": "Avoid the shell, pass arguments separately and check the input.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m06-i05-assignment-08-burp-suite-http-interception-sqli-command-injectio",
+      "moduleOrder": 6,
+      "itemOrder": 8,
+      "title": "Assignment 08: Burp Suite HTTP Interception, SQLi & Command Injection Exploitation + Parameterized Patch Lab",
+      "resources": [
+        {
+          "title": "Damn Vulnerable Web Application (DVWA)",
+          "url": "https://github.com/digininja/DVWA",
+          "source": "GitHub",
+          "summary": "A practice site with mistakes on purpose, with setup for Docker.",
+          "type": "docs"
+        },
+        {
+          "title": "OS Command Injection Defense Cheat Sheet",
+          "url": "https://cheatsheetseries.owasp.org/cheatsheets/OS_Command_Injection_Defense_Cheat_Sheet.html",
+          "source": "OWASP Cheat Sheet Series",
+          "summary": "Avoid the shell, pass arguments separately and check the input.",
           "type": "docs"
         }
       ]
@@ -444,21 +884,43 @@
     {
       "itemKey": "m06-i06-class-21-xss-csrf-csp",
       "moduleOrder": 6,
-      "itemOrder": 6,
+      "itemOrder": 9,
       "title": "Class 21: XSS, CSRF, CSP",
       "resources": [
         {
-          "title": "OWASP Top 10 & Application Security Cheat Sheet Series",
-          "url": "https://owasp.org/www-project-top-ten/",
-          "source": "OWASP",
-          "summary": "Industry-standard taxonomy and defensive engineering patterns for broken access control, injection, and auth flaws.",
+          "title": "Cross-Site Scripting (XSS)",
+          "url": "https://developer.mozilla.org/en-US/docs/Web/Security/Attacks/XSS",
+          "source": "MDN Web Docs",
+          "summary": "How foreign script gets into a page, and encoding, sanitising and CSP against it.",
           "type": "guide"
         },
         {
-          "title": "OWASP Authentication & Cryptography Cheat Sheets",
-          "url": "https://cheatsheetseries.owasp.org/",
-          "source": "OWASP Cheat Sheets",
-          "summary": "Actionable defensive checklists for session lifecycle, password hashing, TLS configuration, and least privilege.",
+          "title": "Cross-Site Request Forgery (CSRF)",
+          "url": "https://developer.mozilla.org/en-US/docs/Web/Security/Attacks/CSRF",
+          "source": "MDN Web Docs",
+          "summary": "Why a browser sends your cookies along, and tokens and SameSite as defences.",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m06-i06-practice-find-out-why-two-xss-filters-fail-and-one-holds",
+      "moduleOrder": 6,
+      "itemOrder": 10,
+      "title": "Practice 21: Find out why two XSS filters fail and one holds",
+      "resources": [
+        {
+          "title": "Cross-Site Scripting (XSS)",
+          "url": "https://developer.mozilla.org/en-US/docs/Web/Security/Attacks/XSS",
+          "source": "MDN Web Docs",
+          "summary": "How foreign script gets into a page, and encoding, sanitising and CSP against it.",
+          "type": "guide"
+        },
+        {
+          "title": "Damn Vulnerable Web Application (DVWA)",
+          "url": "https://github.com/digininja/DVWA",
+          "source": "GitHub",
+          "summary": "A practice site with mistakes on purpose, with setup for Docker.",
           "type": "docs"
         }
       ]
@@ -466,43 +928,87 @@
     {
       "itemKey": "m06-i07-class-22-javascript-analysis",
       "moduleOrder": 6,
-      "itemOrder": 7,
+      "itemOrder": 11,
       "title": "Class 22: JavaScript Analysis",
       "resources": [
         {
-          "title": "OWASP Top 10 & Application Security Cheat Sheet Series",
-          "url": "https://owasp.org/www-project-top-ten/",
-          "source": "OWASP",
-          "summary": "Industry-standard taxonomy and defensive engineering patterns for broken access control, injection, and auth flaws.",
+          "title": "Review Web Page Content for Information Leakage",
+          "url": "https://wstg.owasp.org/latest/05-Information_Gathering/05-Review_Web_Page_Content_for_Information_Leakage/",
+          "source": "OWASP Web Security Testing Guide",
+          "summary": "Look for keys, comments and source maps in what a site sends to the browser.",
           "type": "guide"
         },
         {
-          "title": "OWASP Authentication & Cryptography Cheat Sheets",
-          "url": "https://cheatsheetseries.owasp.org/",
-          "source": "OWASP Cheat Sheets",
-          "summary": "Actionable defensive checklists for session lifecycle, password hashing, TLS configuration, and least privilege.",
-          "type": "docs"
+          "title": "DOM-Based Vulnerabilities",
+          "url": "https://portswigger.net/web-security/dom-based",
+          "source": "Web Security Academy",
+          "summary": "Sources, sinks and how a value from the address reaches dangerous code.",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m06-i08-assignment-09-xss-csrf-csp-header-hardening-client-side-js-secre",
+      "moduleOrder": 6,
+      "itemOrder": 12,
+      "title": "Assignment 09: XSS, CSRF, CSP Header Hardening & Client-Side JS Secret Extraction Lab",
+      "resources": [
+        {
+          "title": "Cross-Site Request Forgery (CSRF)",
+          "url": "https://developer.mozilla.org/en-US/docs/Web/Security/Attacks/CSRF",
+          "source": "MDN Web Docs",
+          "summary": "Why a browser sends your cookies along, and tokens and SameSite as defences.",
+          "type": "guide"
+        },
+        {
+          "title": "Review Web Page Content for Information Leakage",
+          "url": "https://wstg.owasp.org/latest/05-Information_Gathering/05-Review_Web_Page_Content_for_Information_Leakage/",
+          "source": "OWASP Web Security Testing Guide",
+          "summary": "Look for keys, comments and source maps in what a site sends to the browser.",
+          "type": "guide"
         }
       ]
     },
     {
       "itemKey": "m06-i09-class-23-broken-access-control-auth-and-idor",
       "moduleOrder": 6,
-      "itemOrder": 9,
+      "itemOrder": 13,
       "title": "Class 23: Broken Access Control, Auth and IDOR",
       "resources": [
         {
-          "title": "OWASP Top 10 & Application Security Cheat Sheet Series",
-          "url": "https://owasp.org/www-project-top-ten/",
-          "source": "OWASP",
-          "summary": "Industry-standard taxonomy and defensive engineering patterns for broken access control, injection, and auth flaws.",
+          "title": "Access Control Vulnerabilities and Privilege Escalation",
+          "url": "https://portswigger.net/web-security/access-control",
+          "source": "Web Security Academy",
+          "summary": "Horizontal and vertical access errors with labs for each kind.",
           "type": "guide"
         },
         {
-          "title": "OWASP Authentication & Cryptography Cheat Sheets",
-          "url": "https://cheatsheetseries.owasp.org/",
-          "source": "OWASP Cheat Sheets",
-          "summary": "Actionable defensive checklists for session lifecycle, password hashing, TLS configuration, and least privilege.",
+          "title": "Authorization Cheat Sheet",
+          "url": "https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html",
+          "source": "OWASP Cheat Sheet Series",
+          "summary": "Deny by default, check every request, and test your permission rules.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m06-i09-practice-test-every-role-against-every-action",
+      "moduleOrder": 6,
+      "itemOrder": 14,
+      "title": "Practice 23: Test every role against every action",
+      "resources": [
+        {
+          "title": "Authorization Cheat Sheet",
+          "url": "https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html",
+          "source": "OWASP Cheat Sheet Series",
+          "summary": "Deny by default, check every request, and test your permission rules.",
+          "type": "docs"
+        },
+        {
+          "title": "OWASP Juice Shop",
+          "url": "https://github.com/juice-shop/juice-shop",
+          "source": "GitHub",
+          "summary": "An insecure practice shop, with ways to start it on your own machine.",
           "type": "docs"
         }
       ]
@@ -510,65 +1016,175 @@
     {
       "itemKey": "m06-i10-class-24-ssrf-file-upload-and-deserialization",
       "moduleOrder": 6,
-      "itemOrder": 10,
+      "itemOrder": 15,
       "title": "Class 24: SSRF, File Upload and Deserialization",
       "resources": [
         {
-          "title": "PortSwigger Web Security Academy Reference",
-          "url": "https://portswigger.net/web-security",
-          "source": "PortSwigger Academy",
-          "summary": "Hands-on security engineering materials covering SSRF, IDOR, injection testing, and HTTP request analysis.",
+          "title": "Server-Side Request Forgery (SSRF)",
+          "url": "https://portswigger.net/web-security/ssrf",
+          "source": "Web Security Academy",
+          "summary": "How a server is tricked into calling internal addresses, with free labs.",
           "type": "guide"
         },
         {
-          "title": "OWASP Top 10 & Application Security Cheat Sheet Series",
-          "url": "https://owasp.org/www-project-top-ten/",
-          "source": "OWASP",
-          "summary": "Industry-standard taxonomy and defensive engineering patterns for broken access control, injection, and auth flaws.",
+          "title": "File Upload Cheat Sheet",
+          "url": "https://cheatsheetseries.owasp.org/cheatsheets/File_Upload_Cheat_Sheet.html",
+          "source": "OWASP Cheat Sheet Series",
+          "summary": "Which checks a file upload needs, from the name to the place it is stored.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m06-i10-practice-defend-a-link-preview-and-an-upload-form",
+      "moduleOrder": 6,
+      "itemOrder": 16,
+      "title": "Practice 24: Defend a link preview and an upload form",
+      "resources": [
+        {
+          "title": "Flask Quickstart",
+          "url": "https://flask.palletsprojects.com/en/stable/quickstart/",
+          "source": "Flask Documentation",
+          "summary": "A first web app in a few lines: routes, forms, uploads and cookies.",
           "type": "guide"
+        },
+        {
+          "title": "File Upload Cheat Sheet",
+          "url": "https://cheatsheetseries.owasp.org/cheatsheets/File_Upload_Cheat_Sheet.html",
+          "source": "OWASP Cheat Sheet Series",
+          "summary": "Which checks a file upload needs, from the name to the place it is stored.",
+          "type": "docs"
         }
       ]
     },
     {
       "itemKey": "m06-i11-class-25-api-security-jwt-and-rate-limit-attacks",
       "moduleOrder": 6,
-      "itemOrder": 11,
+      "itemOrder": 17,
       "title": "Class 25: API Security, JWT and Rate-Limit Attacks",
       "resources": [
         {
-          "title": "OWASP Authentication & Cryptography Cheat Sheets",
-          "url": "https://cheatsheetseries.owasp.org/",
-          "source": "OWASP Cheat Sheets",
-          "summary": "Actionable defensive checklists for session lifecycle, password hashing, TLS configuration, and least privilege.",
+          "title": "OWASP Top 10 API Security Risks 2023",
+          "url": "https://api-security.owasp.org/editions/2023/en/0x11-t10/",
+          "source": "OWASP API Security Project",
+          "summary": "The ten most important API risks, each with an attack example and prevention.",
           "type": "docs"
         },
         {
-          "title": "OWASP Top 10 & Application Security Cheat Sheet Series",
-          "url": "https://owasp.org/www-project-top-ten/",
-          "source": "OWASP",
-          "summary": "Industry-standard taxonomy and defensive engineering patterns for broken access control, injection, and auth flaws.",
+          "title": "JWT Attacks",
+          "url": "https://portswigger.net/web-security/jwt",
+          "source": "Web Security Academy",
+          "summary": "What goes wrong when a server does not check a token properly.",
           "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m06-i11-practice-make-a-server-refuse-six-bad-tokens",
+      "moduleOrder": 6,
+      "itemOrder": 18,
+      "title": "Practice 25: Make a server refuse six bad tokens",
+      "resources": [
+        {
+          "title": "PyJWT Usage Examples",
+          "url": "https://pyjwt.readthedocs.io/en/stable/usage.html",
+          "source": "PyJWT Documentation",
+          "summary": "Create and check tokens in Python, with expiry, audience and issuer.",
+          "type": "docs"
+        },
+        {
+          "title": "RFC 8725: JSON Web Token Best Current Practices",
+          "url": "https://www.rfc-editor.org/info/rfc8725/",
+          "source": "RFC Editor",
+          "summary": "Known mistakes with tokens and the rules that prevent them.",
+          "type": "docs"
         }
       ]
     },
     {
       "itemKey": "m06-i12-class-26-owasp-patch-verification-and-secure-code-review",
       "moduleOrder": 6,
-      "itemOrder": 12,
+      "itemOrder": 19,
       "title": "Class 26: OWASP Patch Verification and Secure Code Review",
       "resources": [
         {
-          "title": "OWASP Top 10 & Application Security Cheat Sheet Series",
-          "url": "https://owasp.org/www-project-top-ten/",
-          "source": "OWASP",
-          "summary": "Industry-standard taxonomy and defensive engineering patterns for broken access control, injection, and auth flaws.",
-          "type": "guide"
+          "title": "Secure Code Review Cheat Sheet",
+          "url": "https://cheatsheetseries.owasp.org/cheatsheets/Secure_Code_Review_Cheat_Sheet.html",
+          "source": "OWASP Cheat Sheet Series",
+          "summary": "How to read code for security, with patterns to look for and a checklist.",
+          "type": "docs"
         },
         {
-          "title": "OWASP Authentication & Cryptography Cheat Sheets",
-          "url": "https://cheatsheetseries.owasp.org/",
-          "source": "OWASP Cheat Sheets",
-          "summary": "Actionable defensive checklists for session lifecycle, password hashing, TLS configuration, and least privilege.",
+          "title": "Vulnerable Dependency Management Cheat Sheet",
+          "url": "https://cheatsheetseries.owasp.org/cheatsheets/Vulnerable_Dependency_Management_Cheat_Sheet.html",
+          "source": "OWASP Cheat Sheet Series",
+          "summary": "What to do when a library you use has a known flaw, with or without a patch.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m06-i12-practice-review-a-practice-api-before-its-release",
+      "moduleOrder": 6,
+      "itemOrder": 20,
+      "title": "Practice 26: Review a practice API before its release",
+      "resources": [
+        {
+          "title": "Secure Code Review Cheat Sheet",
+          "url": "https://cheatsheetseries.owasp.org/cheatsheets/Secure_Code_Review_Cheat_Sheet.html",
+          "source": "OWASP Cheat Sheet Series",
+          "summary": "How to read code for security, with patterns to look for and a checklist.",
+          "type": "docs"
+        },
+        {
+          "title": "Getting Started with Bandit",
+          "url": "https://bandit.readthedocs.io/en/latest/start.html",
+          "source": "Bandit Documentation",
+          "summary": "Install the free Python code scanner and run it on a project folder.",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m06-i13-assignment-10-idor-ssrf-jwt-forgery-api-rate-limit-exploitation",
+      "moduleOrder": 6,
+      "itemOrder": 21,
+      "title": "Assignment 10: IDOR, SSRF, JWT Forgery & API Rate-Limit Exploitation Lab",
+      "resources": [
+        {
+          "title": "VAmPI, a Vulnerable REST API",
+          "url": "https://github.com/erev0s/VAmPI",
+          "source": "GitHub",
+          "summary": "A small practice API whose mistakes can be switched on and off.",
+          "type": "docs"
+        },
+        {
+          "title": "Server-Side Request Forgery (SSRF)",
+          "url": "https://portswigger.net/web-security/ssrf",
+          "source": "Web Security Academy",
+          "summary": "How a server is tricked into calling internal addresses, with free labs.",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m06-i14-project-01-web-application-security-audit-report",
+      "moduleOrder": 6,
+      "itemOrder": 22,
+      "title": "Project 01: Web Application Security Audit Report",
+      "resources": [
+        {
+          "title": "OWASP Top 10:2025",
+          "url": "https://top10.owasp.org/2025/",
+          "source": "OWASP",
+          "summary": "The ten most serious groups of web risks, each with examples and prevention.",
+          "type": "docs"
+        },
+        {
+          "title": "OWASP Juice Shop",
+          "url": "https://github.com/juice-shop/juice-shop",
+          "source": "GitHub",
+          "summary": "An insecure practice shop, with ways to start it on your own machine.",
           "type": "docs"
         }
       ]
@@ -580,17 +1196,39 @@
       "title": "Class 27: Bug Bounty and Recon",
       "resources": [
         {
-          "title": "PortSwigger Web Security Academy Reference",
-          "url": "https://portswigger.net/web-security",
-          "source": "PortSwigger Academy",
-          "summary": "Hands-on security engineering materials covering SSRF, IDOR, injection testing, and HTTP request analysis.",
+          "title": "Bug Bounty Programs",
+          "url": "https://wstg.owasp.org/latest/03-The_OWASP_Testing_Framework/1-Bug_Bounty_Programs/",
+          "source": "OWASP Web Security Testing Guide",
+          "summary": "How to read a program, respect its scope and work in a planned way.",
           "type": "guide"
         },
         {
-          "title": "Wireshark User Guide: Packet Inspection & Protocol Analysis",
-          "url": "https://www.wireshark.org/docs/wsug_html_chunked/",
-          "source": "Wireshark Docs",
-          "summary": "Official technical manual for packet capture filtering, TLS handshake inspection, and network forensics.",
+          "title": "Attack Surface Identification",
+          "url": "https://wstg.owasp.org/latest/05-Information_Gathering/04-Attack_Surface_Identification/",
+          "source": "OWASP Web Security Testing Guide",
+          "summary": "Find the hosts, names and applications that belong to a target in scope.",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m07-i01-practice-map-your-own-public-surface-and-set-the-rules-first",
+      "moduleOrder": 7,
+      "itemOrder": 2,
+      "title": "Practice 27: Map your own public surface and set the rules first",
+      "resources": [
+        {
+          "title": "Attack Surface Identification",
+          "url": "https://wstg.owasp.org/latest/05-Information_Gathering/04-Attack_Surface_Identification/",
+          "source": "OWASP Web Security Testing Guide",
+          "summary": "Find the hosts, names and applications that belong to a target in scope.",
+          "type": "guide"
+        },
+        {
+          "title": "Known Exploited Vulnerabilities Catalog",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+          "source": "CISA",
+          "summary": "The list of flaws that attackers are really using right now.",
           "type": "docs"
         }
       ]
@@ -598,22 +1236,44 @@
     {
       "itemKey": "m07-i02-class-28-reports-and-checkpoint",
       "moduleOrder": 7,
-      "itemOrder": 2,
+      "itemOrder": 3,
       "title": "Class 28: Reports and Checkpoint",
       "resources": [
         {
-          "title": "PortSwigger Web Security Academy Reference",
-          "url": "https://portswigger.net/web-security",
-          "source": "PortSwigger Academy",
-          "summary": "Hands-on security engineering materials covering SSRF, IDOR, injection testing, and HTTP request analysis.",
+          "title": "Quality Reports",
+          "url": "https://docs.hackerone.com/en/articles/8475116-quality-reports",
+          "source": "HackerOne Help Center",
+          "summary": "What a good report contains and what helps the team to repeat the finding.",
           "type": "guide"
         },
         {
-          "title": "Docker Get Started: Containers, Images & Compose",
-          "url": "https://docs.docker.com/get-started/",
-          "source": "Docker Docs",
-          "summary": "Official guide to reproducible container builds, multi-service Compose stacks, and runtime isolation.",
+          "title": "Reporting a Bug",
+          "url": "https://docs.bugcrowd.com/researchers/reporting-managing-submissions/reporting-a-bug/",
+          "source": "Bugcrowd Docs",
+          "summary": "The fields of a submission: target, severity, steps, proof and attachments.",
           "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m07-i03-assignment-11-passive-active-attack-surface-recon-pipeline-repro",
+      "moduleOrder": 7,
+      "itemOrder": 4,
+      "title": "Assignment 11: Passive/Active Attack Surface Recon Pipeline & Reproducible Bug Bounty Triage Report",
+      "resources": [
+        {
+          "title": "Bug Bounty Programs",
+          "url": "https://wstg.owasp.org/latest/03-The_OWASP_Testing_Framework/1-Bug_Bounty_Programs/",
+          "source": "OWASP Web Security Testing Guide",
+          "summary": "How to read a program, respect its scope and work in a planned way.",
+          "type": "guide"
+        },
+        {
+          "title": "Attack Surface Identification",
+          "url": "https://wstg.owasp.org/latest/05-Information_Gathering/04-Attack_Surface_Identification/",
+          "source": "OWASP Web Security Testing Guide",
+          "summary": "Find the hosts, names and applications that belong to a target in scope.",
+          "type": "guide"
         }
       ]
     },
@@ -624,17 +1284,39 @@
       "title": "Class 29: Method and Exploits",
       "resources": [
         {
-          "title": "PortSwigger Web Security Academy Reference",
-          "url": "https://portswigger.net/web-security",
-          "source": "PortSwigger Academy",
-          "summary": "Hands-on security engineering materials covering SSRF, IDOR, injection testing, and HTTP request analysis.",
-          "type": "guide"
+          "title": "Penetration Testing Methodologies",
+          "url": "https://wstg.owasp.org/latest/19-Appendix/G-Penetration_Testing_Methodologies/",
+          "source": "OWASP Web Security Testing Guide",
+          "summary": "The known testing standards compared, with the phases each one uses.",
+          "type": "docs"
         },
         {
-          "title": "Wireshark User Guide: Packet Inspection & Protocol Analysis",
-          "url": "https://www.wireshark.org/docs/wsug_html_chunked/",
-          "source": "Wireshark Docs",
-          "summary": "Official technical manual for packet capture filtering, TLS handshake inspection, and network forensics.",
+          "title": "Technical Guide to Information Security Testing and Assessment (SP 800-115)",
+          "url": "https://csrc.nist.gov/pubs/sp/800/115/final",
+          "source": "NIST",
+          "summary": "The official guide to planning, running and closing a security test (PDF).",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m08-i01-practice-plan-an-engagement-and-gate-every-exploit",
+      "moduleOrder": 8,
+      "itemOrder": 2,
+      "title": "Practice 29: Plan an engagement and gate every exploit",
+      "resources": [
+        {
+          "title": "Penetration Testing Methodologies",
+          "url": "https://wstg.owasp.org/latest/19-Appendix/G-Penetration_Testing_Methodologies/",
+          "source": "OWASP Web Security Testing Guide",
+          "summary": "The known testing standards compared, with the phases each one uses.",
+          "type": "docs"
+        },
+        {
+          "title": "Technical Guide to Information Security Testing and Assessment (SP 800-115)",
+          "url": "https://csrc.nist.gov/pubs/sp/800/115/final",
+          "source": "NIST",
+          "summary": "The official guide to planning, running and closing a security test (PDF).",
           "type": "docs"
         }
       ]
@@ -642,43 +1324,87 @@
     {
       "itemKey": "m08-i02-class-30-metasploit-and-evidence",
       "moduleOrder": 8,
-      "itemOrder": 2,
+      "itemOrder": 3,
       "title": "Class 30: Metasploit and Evidence",
       "resources": [
         {
-          "title": "OWASP Authentication & Cryptography Cheat Sheets",
-          "url": "https://cheatsheetseries.owasp.org/",
-          "source": "OWASP Cheat Sheets",
-          "summary": "Actionable defensive checklists for session lifecycle, password hashing, TLS configuration, and least privilege.",
+          "title": "Running Modules",
+          "url": "https://docs.metasploit.com/docs/using-metasploit/basics/using-metasploit.html",
+          "source": "Metasploit Documentation",
+          "summary": "Search a module, read its options, set the target and check before you run it.",
           "type": "docs"
         },
         {
-          "title": "PortSwigger Web Security Academy Reference",
-          "url": "https://portswigger.net/web-security",
-          "source": "PortSwigger Academy",
-          "summary": "Hands-on security engineering materials covering SSRF, IDOR, injection testing, and HTTP request analysis.",
-          "type": "guide"
+          "title": "Database Support",
+          "url": "https://docs.metasploit.com/docs/using-metasploit/intermediate/metasploit-database-support.html",
+          "source": "Metasploit Documentation",
+          "summary": "Workspaces, imported scans and stored results in the framework's database.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m08-i02-practice-prove-a-weakness-with-metasploit-and-keep-clean-evidence",
+      "moduleOrder": 8,
+      "itemOrder": 4,
+      "title": "Practice 30: Prove a weakness with Metasploit and keep clean evidence",
+      "resources": [
+        {
+          "title": "Running Modules",
+          "url": "https://docs.metasploit.com/docs/using-metasploit/basics/using-metasploit.html",
+          "source": "Metasploit Documentation",
+          "summary": "Search a module, read its options, set the target and check before you run it.",
+          "type": "docs"
+        },
+        {
+          "title": "Metasploitable 2",
+          "url": "https://docs.rapid7.com/metasploit/metasploitable-2/",
+          "source": "Rapid7 Documentation",
+          "summary": "The training machine with old services and how to start it safely.",
+          "type": "docs"
         }
       ]
     },
     {
       "itemKey": "m08-i03-class-31-password-cracking",
       "moduleOrder": 8,
-      "itemOrder": 3,
+      "itemOrder": 5,
       "title": "Class 31: Password Cracking",
       "resources": [
         {
-          "title": "OWASP Authentication & Cryptography Cheat Sheets",
-          "url": "https://cheatsheetseries.owasp.org/",
-          "source": "OWASP Cheat Sheets",
-          "summary": "Actionable defensive checklists for session lifecycle, password hashing, TLS configuration, and least privilege.",
+          "title": "Password Storage Cheat Sheet",
+          "url": "https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html",
+          "source": "OWASP Cheat Sheet Series",
+          "summary": "Argon2id, bcrypt, salt and work factor with recommended settings.",
           "type": "docs"
         },
         {
-          "title": "Docker Get Started: Containers, Images & Compose",
-          "url": "https://docs.docker.com/get-started/",
-          "source": "Docker Docs",
-          "summary": "Official guide to reproducible container builds, multi-service Compose stacks, and runtime isolation.",
+          "title": "Mask Attack",
+          "url": "https://hashcat.net/wiki/doku.php?id=mask_attack",
+          "source": "hashcat Wiki",
+          "summary": "How a mask describes a password pattern and why it beats plain brute force.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m08-i04-assignment-12-controlled-service-exploitation-with-metasploit-ev",
+      "moduleOrder": 8,
+      "itemOrder": 6,
+      "title": "Assignment 12: Controlled Service Exploitation with Metasploit, Evidence Capture & Offline Hashcat/John Cracking Lab",
+      "resources": [
+        {
+          "title": "Password Storage Cheat Sheet",
+          "url": "https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html",
+          "source": "OWASP Cheat Sheet Series",
+          "summary": "Argon2id, bcrypt, salt and work factor with recommended settings.",
+          "type": "docs"
+        },
+        {
+          "title": "Mask Attack",
+          "url": "https://hashcat.net/wiki/doku.php?id=mask_attack",
+          "source": "hashcat Wiki",
+          "summary": "How a mask describes a password pattern and why it beats plain brute force.",
           "type": "docs"
         }
       ]
@@ -686,21 +1412,43 @@
     {
       "itemKey": "m08-i05-class-32-privilege-escalation",
       "moduleOrder": 8,
-      "itemOrder": 5,
+      "itemOrder": 7,
       "title": "Class 32: Privilege Escalation",
       "resources": [
         {
-          "title": "Wireshark User Guide: Packet Inspection & Protocol Analysis",
-          "url": "https://www.wireshark.org/docs/wsug_html_chunked/",
-          "source": "Wireshark Docs",
-          "summary": "Official technical manual for packet capture filtering, TLS handshake inspection, and network forensics.",
+          "title": "Privilege Escalation (TA0004)",
+          "url": "https://attack.mitre.org/tactics/TA0004/",
+          "source": "MITRE ATT&CK",
+          "summary": "All known ways to gain higher rights, with detection and mitigation for each.",
           "type": "docs"
         },
         {
-          "title": "Docker Get Started: Containers, Images & Compose",
-          "url": "https://docs.docker.com/get-started/",
-          "source": "Docker Docs",
-          "summary": "Official guide to reproducible container builds, multi-service Compose stacks, and runtime isolation.",
+          "title": "Sudoers Manual: Preventing Shell Escapes",
+          "url": "https://www.sudo.ws/docs/man/sudoers.man/#Preventing_shell_escapes",
+          "source": "Sudo Project",
+          "summary": "Why an allowed editor can open a root shell and how to limit such rules.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m08-i05-practice-find-three-ways-up-on-your-own-machine-then-close-them",
+      "moduleOrder": 8,
+      "itemOrder": 8,
+      "title": "Practice 32: Find three ways up on your own machine, then close them",
+      "resources": [
+        {
+          "title": "Privilege Escalation (TA0004)",
+          "url": "https://attack.mitre.org/tactics/TA0004/",
+          "source": "MITRE ATT&CK",
+          "summary": "All known ways to gain higher rights, with detection and mitigation for each.",
+          "type": "docs"
+        },
+        {
+          "title": "Sudoers Manual: Preventing Shell Escapes",
+          "url": "https://www.sudo.ws/docs/man/sudoers.man/#Preventing_shell_escapes",
+          "source": "Sudo Project",
+          "summary": "Why an allowed editor can open a root shell and how to limit such rules.",
           "type": "docs"
         }
       ]
@@ -708,44 +1456,132 @@
     {
       "itemKey": "m08-i06-class-33-the-engagement",
       "moduleOrder": 8,
-      "itemOrder": 6,
+      "itemOrder": 9,
       "title": "Class 33: The Engagement",
       "resources": [
         {
-          "title": "Wireshark User Guide: Packet Inspection & Protocol Analysis",
-          "url": "https://www.wireshark.org/docs/wsug_html_chunked/",
-          "source": "Wireshark Docs",
-          "summary": "Official technical manual for packet capture filtering, TLS handshake inspection, and network forensics.",
-          "type": "docs"
+          "title": "Rules of Engagement (ROE) Template",
+          "url": "https://redteam.guide/docs/Templates/roe_template/",
+          "source": "Red Team Guide",
+          "summary": "A complete template: scope, times, contacts, limits and approval.",
+          "type": "guide"
         },
         {
-          "title": "Docker Get Started: Containers, Images & Compose",
-          "url": "https://docs.docker.com/get-started/",
-          "source": "Docker Docs",
-          "summary": "Official guide to reproducible container builds, multi-service Compose stacks, and runtime isolation.",
-          "type": "docs"
+          "title": "Penetration Testing",
+          "url": "https://www.ncsc.gov.uk/guidance/penetration-testing",
+          "source": "UK National Cyber Security Centre",
+          "summary": "What clients should expect from a test, from scoping to acting on the results.",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m08-i06-practice-run-a-kickoff-and-handle-a-scope-surprise",
+      "moduleOrder": 8,
+      "itemOrder": 10,
+      "title": "Practice 33: Run a kickoff and handle a scope surprise",
+      "resources": [
+        {
+          "title": "Rules of Engagement (ROE) Template",
+          "url": "https://redteam.guide/docs/Templates/roe_template/",
+          "source": "Red Team Guide",
+          "summary": "A complete template: scope, times, contacts, limits and approval.",
+          "type": "guide"
+        },
+        {
+          "title": "Penetration Testing",
+          "url": "https://www.ncsc.gov.uk/guidance/penetration-testing",
+          "source": "UK National Cyber Security Centre",
+          "summary": "What clients should expect from a test, from scoping to acting on the results.",
+          "type": "guide"
         }
       ]
     },
     {
       "itemKey": "m08-i07-class-34-the-report",
       "moduleOrder": 8,
-      "itemOrder": 7,
+      "itemOrder": 11,
       "title": "Class 34: The Report",
       "resources": [
         {
-          "title": "Docker Get Started: Containers, Images & Compose",
-          "url": "https://docs.docker.com/get-started/",
-          "source": "Docker Docs",
-          "summary": "Official guide to reproducible container builds, multi-service Compose stacks, and runtime isolation.",
+          "title": "Reporting Structure",
+          "url": "https://wstg.owasp.org/latest/18-Reporting/01-Reporting_Structure/",
+          "source": "OWASP Web Security Testing Guide",
+          "summary": "The parts of a test report: summary, scope, findings and appendix.",
+          "type": "guide"
+        },
+        {
+          "title": "Public Penetration Testing Reports",
+          "url": "https://github.com/juliocesarfort/public-pentesting-reports",
+          "source": "GitHub",
+          "summary": "Real published reports from many companies, good for comparing structure.",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m08-i07-practice-turn-raw-findings-into-a-report-two-readers-can-use",
+      "moduleOrder": 8,
+      "itemOrder": 12,
+      "title": "Practice 34: Turn raw findings into a report two readers can use",
+      "resources": [
+        {
+          "title": "Reporting Structure",
+          "url": "https://wstg.owasp.org/latest/18-Reporting/01-Reporting_Structure/",
+          "source": "OWASP Web Security Testing Guide",
+          "summary": "The parts of a test report: summary, scope, findings and appendix.",
+          "type": "guide"
+        },
+        {
+          "title": "Public Penetration Testing Reports",
+          "url": "https://github.com/juliocesarfort/public-pentesting-reports",
+          "source": "GitHub",
+          "summary": "Real published reports from many companies, good for comparing structure.",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m08-i08-assignment-13-linux-windows-local-privilege-escalation-post-expl",
+      "moduleOrder": 8,
+      "itemOrder": 13,
+      "title": "Assignment 13: Linux & Windows Local Privilege Escalation & Post-Exploitation Audit",
+      "resources": [
+        {
+          "title": "Privilege Escalation (TA0004)",
+          "url": "https://attack.mitre.org/tactics/TA0004/",
+          "source": "MITRE ATT&CK",
+          "summary": "All known ways to gain higher rights, with detection and mitigation for each.",
           "type": "docs"
         },
         {
-          "title": "OWASP Top 10 & Application Security Cheat Sheet Series",
-          "url": "https://owasp.org/www-project-top-ten/",
-          "source": "OWASP",
-          "summary": "Industry-standard taxonomy and defensive engineering patterns for broken access control, injection, and auth flaws.",
+          "title": "Sudoers Manual: Preventing Shell Escapes",
+          "url": "https://www.sudo.ws/docs/man/sudoers.man/#Preventing_shell_escapes",
+          "source": "Sudo Project",
+          "summary": "Why an allowed editor can open a root shell and how to limit such rules.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m08-i09-project-02-executive-technical-vapt-report",
+      "moduleOrder": 8,
+      "itemOrder": 14,
+      "title": "Project 02: Executive & Technical VAPT Report",
+      "resources": [
+        {
+          "title": "Reporting Structure",
+          "url": "https://wstg.owasp.org/latest/18-Reporting/01-Reporting_Structure/",
+          "source": "OWASP Web Security Testing Guide",
+          "summary": "The parts of a test report: summary, scope, findings and appendix.",
           "type": "guide"
+        },
+        {
+          "title": "Penetration Testing Methodologies",
+          "url": "https://wstg.owasp.org/latest/19-Appendix/G-Penetration_Testing_Methodologies/",
+          "source": "OWASP Web Security Testing Guide",
+          "summary": "The known testing standards compared, with the phases each one uses.",
+          "type": "docs"
         }
       ]
     },
@@ -756,39 +1592,83 @@
       "title": "Class 35: SIEM and Endpoints",
       "resources": [
         {
-          "title": "Wireshark User Guide: Packet Inspection & Protocol Analysis",
-          "url": "https://www.wireshark.org/docs/wsug_html_chunked/",
-          "source": "Wireshark Docs",
-          "summary": "Official technical manual for packet capture filtering, TLS handshake inspection, and network forensics.",
+          "title": "Wazuh Architecture",
+          "url": "https://documentation.wazuh.com/current/getting-started/architecture.html",
+          "source": "Wazuh Documentation",
+          "summary": "How agents, server, indexer and dashboard work together in a free SIEM.",
           "type": "docs"
         },
         {
-          "title": "OWASP Top 10 & Application Security Cheat Sheet Series",
-          "url": "https://owasp.org/www-project-top-ten/",
-          "source": "OWASP",
-          "summary": "Industry-standard taxonomy and defensive engineering patterns for broken access control, injection, and auth flaws.",
-          "type": "guide"
+          "title": "Sysmon",
+          "url": "https://learn.microsoft.com/en-us/sysinternals/downloads/sysmon",
+          "source": "Microsoft Learn",
+          "summary": "The events that Sysmon records on Windows and how to configure them.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m09-i01-practice-choose-log-sources-and-follow-one-story-through-them",
+      "moduleOrder": 9,
+      "itemOrder": 2,
+      "title": "Practice 35: Choose log sources and follow one story through them",
+      "resources": [
+        {
+          "title": "Wazuh Architecture",
+          "url": "https://documentation.wazuh.com/current/getting-started/architecture.html",
+          "source": "Wazuh Documentation",
+          "summary": "How agents, server, indexer and dashboard work together in a free SIEM.",
+          "type": "docs"
+        },
+        {
+          "title": "Sysmon",
+          "url": "https://learn.microsoft.com/en-us/sysinternals/downloads/sysmon",
+          "source": "Microsoft Learn",
+          "summary": "The events that Sysmon records on Windows and how to configure them.",
+          "type": "docs"
         }
       ]
     },
     {
       "itemKey": "m09-i02-class-36-detection-and-triage",
       "moduleOrder": 9,
-      "itemOrder": 2,
+      "itemOrder": 3,
       "title": "Class 36: Detection and Triage",
       "resources": [
         {
-          "title": "Wireshark User Guide: Packet Inspection & Protocol Analysis",
-          "url": "https://www.wireshark.org/docs/wsug_html_chunked/",
-          "source": "Wireshark Docs",
-          "summary": "Official technical manual for packet capture filtering, TLS handshake inspection, and network forensics.",
+          "title": "Sigma Rules",
+          "url": "https://sigmahq.io/docs/basics/rules.html",
+          "source": "Sigma Documentation",
+          "summary": "The parts of a detection rule: log source, selection, condition, false positives.",
           "type": "docs"
         },
         {
-          "title": "Docker Get Started: Containers, Images & Compose",
-          "url": "https://docs.docker.com/get-started/",
-          "source": "Docker Docs",
-          "summary": "Official guide to reproducible container builds, multi-service Compose stacks, and runtime isolation.",
+          "title": "Alerting and Detection Strategy Framework",
+          "url": "https://github.com/palantir/alerting-detection-strategy-framework",
+          "source": "Palantir",
+          "summary": "A template that asks what an alert means, its blind spots and how to check it.",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m09-i03-assignment-14-siem-log-ingestion-sigma-yara-detection-rule-writi",
+      "moduleOrder": 9,
+      "itemOrder": 4,
+      "title": "Assignment 14: SIEM Log Ingestion, Sigma/YARA Detection Rule Writing & EDR Alert Triage Lab",
+      "resources": [
+        {
+          "title": "Sigma Rules",
+          "url": "https://sigmahq.io/docs/basics/rules.html",
+          "source": "Sigma Documentation",
+          "summary": "The parts of a detection rule: log source, selection, condition, false positives.",
+          "type": "docs"
+        },
+        {
+          "title": "Writing YARA Rules",
+          "url": "https://yara.readthedocs.io/en/stable/writingrules.html",
+          "source": "YARA Documentation",
+          "summary": "The parts of a rule: strings, hexadecimal patterns and the condition.",
           "type": "docs"
         }
       ]
@@ -800,17 +1680,39 @@
       "title": "Class 37: IR, Forensics, Crypto",
       "resources": [
         {
-          "title": "OWASP Authentication & Cryptography Cheat Sheets",
-          "url": "https://cheatsheetseries.owasp.org/",
-          "source": "OWASP Cheat Sheets",
-          "summary": "Actionable defensive checklists for session lifecycle, password hashing, TLS configuration, and least privilege.",
-          "type": "docs"
+          "title": "Plan: Your Cyber Incident Response Processes",
+          "url": "https://www.ncsc.gov.uk/collection/incident-management/cyber-incident-response-processes",
+          "source": "UK National Cyber Security Centre",
+          "summary": "The steps from first report to recovery and who decides what.",
+          "type": "guide"
         },
         {
-          "title": "Docker Get Started: Containers, Images & Compose",
-          "url": "https://docs.docker.com/get-started/",
-          "source": "Docker Docs",
-          "summary": "Official guide to reproducible container builds, multi-service Compose stacks, and runtime isolation.",
+          "title": "RFC 3227: Guidelines for Evidence Collection and Archiving",
+          "url": "https://www.rfc-editor.org/info/rfc3227/",
+          "source": "RFC Editor",
+          "summary": "Which evidence disappears first and how to collect and store it.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m10-i01-practice-act-in-the-first-hour-without-destroying-evidence",
+      "moduleOrder": 10,
+      "itemOrder": 2,
+      "title": "Practice 37: Act in the first hour without destroying evidence",
+      "resources": [
+        {
+          "title": "Plan: Your Cyber Incident Response Processes",
+          "url": "https://www.ncsc.gov.uk/collection/incident-management/cyber-incident-response-processes",
+          "source": "UK National Cyber Security Centre",
+          "summary": "The steps from first report to recovery and who decides what.",
+          "type": "guide"
+        },
+        {
+          "title": "RFC 3227: Guidelines for Evidence Collection and Archiving",
+          "url": "https://www.rfc-editor.org/info/rfc3227/",
+          "source": "RFC Editor",
+          "summary": "Which evidence disappears first and how to collect and store it.",
           "type": "docs"
         }
       ]
@@ -818,21 +1720,65 @@
     {
       "itemKey": "m10-i02-class-38-purple-team",
       "moduleOrder": 10,
-      "itemOrder": 2,
+      "itemOrder": 3,
       "title": "Class 38: Purple Team",
       "resources": [
         {
-          "title": "Docker Get Started: Containers, Images & Compose",
-          "url": "https://docs.docker.com/get-started/",
-          "source": "Docker Docs",
-          "summary": "Official guide to reproducible container builds, multi-service Compose stacks, and runtime isolation.",
-          "type": "docs"
+          "title": "Purple Team Exercise Framework",
+          "url": "https://github.com/scythe-io/purple-team-exercise-framework",
+          "source": "SCYTHE",
+          "summary": "How to plan and run an exercise in which attackers and defenders work together.",
+          "type": "guide"
         },
         {
-          "title": "OWASP Top 10 & Application Security Cheat Sheet Series",
-          "url": "https://owasp.org/www-project-top-ten/",
-          "source": "OWASP",
-          "summary": "Industry-standard taxonomy and defensive engineering patterns for broken access control, injection, and auth flaws.",
+          "title": "Getting Started with Atomic Red Team",
+          "url": "https://github.com/redcanaryco/atomic-red-team/wiki/Getting-Started",
+          "source": "Red Canary",
+          "summary": "Choose a small test, run it in the lab, look for it in the logs, clean up.",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m10-i03-assignment-15-live-incident-containment-memory-disk-forensics-pu",
+      "moduleOrder": 10,
+      "itemOrder": 4,
+      "title": "Assignment 15: Live Incident Containment, Memory/Disk Forensics & Purple Team Attack-Defense Exercise",
+      "resources": [
+        {
+          "title": "Getting Started with Atomic Red Team",
+          "url": "https://github.com/redcanaryco/atomic-red-team/wiki/Getting-Started",
+          "source": "Red Canary",
+          "summary": "Choose a small test, run it in the lab, look for it in the logs, clean up.",
+          "type": "guide"
+        },
+        {
+          "title": "Purple Team Exercise Framework",
+          "url": "https://github.com/scythe-io/purple-team-exercise-framework",
+          "source": "SCYTHE",
+          "summary": "How to plan and run an exercise in which attackers and defenders work together.",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m10-i05-project-03-purple-team-incident-response-playbook-forensics-repo",
+      "moduleOrder": 10,
+      "itemOrder": 6,
+      "title": "Project 03: Purple Team Incident Response Playbook & Forensics Report",
+      "resources": [
+        {
+          "title": "Plan: Your Cyber Incident Response Processes",
+          "url": "https://www.ncsc.gov.uk/collection/incident-management/cyber-incident-response-processes",
+          "source": "UK National Cyber Security Centre",
+          "summary": "The steps from first report to recovery and who decides what.",
+          "type": "guide"
+        },
+        {
+          "title": "Getting Started with Atomic Red Team",
+          "url": "https://github.com/redcanaryco/atomic-red-team/wiki/Getting-Started",
+          "source": "Red Canary",
+          "summary": "Choose a small test, run it in the lab, look for it in the logs, clean up.",
           "type": "guide"
         }
       ]
@@ -844,17 +1790,39 @@
       "title": "Class 39: IAM",
       "resources": [
         {
-          "title": "OWASP Authentication & Cryptography Cheat Sheets",
-          "url": "https://cheatsheetseries.owasp.org/",
-          "source": "OWASP Cheat Sheets",
-          "summary": "Actionable defensive checklists for session lifecycle, password hashing, TLS configuration, and least privilege.",
+          "title": "Security Best Practices in IAM",
+          "url": "https://docs.aws.amazon.com/IAM/latest/UserGuide/best-practices.html",
+          "source": "AWS Documentation",
+          "summary": "Temporary keys, least privilege, MFA and removing what nobody uses.",
           "type": "docs"
         },
         {
-          "title": "Wireshark User Guide: Packet Inspection & Protocol Analysis",
-          "url": "https://www.wireshark.org/docs/wsug_html_chunked/",
-          "source": "Wireshark Docs",
-          "summary": "Official technical manual for packet capture filtering, TLS handshake inspection, and network forensics.",
+          "title": "Secrets Management Cheat Sheet",
+          "url": "https://cheatsheetseries.owasp.org/cheatsheets/Secrets_Management_Cheat_Sheet.html",
+          "source": "OWASP Cheat Sheet Series",
+          "summary": "Where to store keys and passwords, how to rotate them and who may read them.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m11-i01-practice-tighten-a-wild-cloud-policy-to-least-privilege",
+      "moduleOrder": 11,
+      "itemOrder": 2,
+      "title": "Practice 39: Tighten a wild cloud policy to least privilege",
+      "resources": [
+        {
+          "title": "Security Best Practices in IAM",
+          "url": "https://docs.aws.amazon.com/IAM/latest/UserGuide/best-practices.html",
+          "source": "AWS Documentation",
+          "summary": "Temporary keys, least privilege, MFA and removing what nobody uses.",
+          "type": "docs"
+        },
+        {
+          "title": "IAM-like Access Control",
+          "url": "https://docs.getmoto.org/en/latest/docs/iam.html",
+          "source": "Moto Docs",
+          "summary": "How to make Moto check policies like the real cloud, with a complete Python example.",
           "type": "docs"
         }
       ]
@@ -862,43 +1830,87 @@
     {
       "itemKey": "m11-i02-class-40-cloud-misconfigurations",
       "moduleOrder": 11,
-      "itemOrder": 2,
+      "itemOrder": 3,
       "title": "Class 40: Cloud Misconfigurations",
       "resources": [
         {
-          "title": "Wireshark User Guide: Packet Inspection & Protocol Analysis",
-          "url": "https://www.wireshark.org/docs/wsug_html_chunked/",
-          "source": "Wireshark Docs",
-          "summary": "Official technical manual for packet capture filtering, TLS handshake inspection, and network forensics.",
+          "title": "Blocking Public Access to Your Amazon S3 Storage",
+          "url": "https://docs.aws.amazon.com/AmazonS3/latest/userguide/access-control-block-public-access.html",
+          "source": "AWS Documentation",
+          "summary": "The four settings that keep a bucket private, and what \"public\" means.",
           "type": "docs"
         },
         {
-          "title": "PortSwigger Web Security Academy Reference",
-          "url": "https://portswigger.net/web-security",
-          "source": "PortSwigger Academy",
-          "summary": "Hands-on security engineering materials covering SSRF, IDOR, injection testing, and HTTP request analysis.",
-          "type": "guide"
+          "title": "CIS AWS Foundations Benchmark",
+          "url": "https://docs.aws.amazon.com/securityhub/latest/userguide/cis-aws-foundations-benchmark.html",
+          "source": "AWS Documentation",
+          "summary": "The list of basic checks for an AWS account, mapped to automatic controls.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m11-i02-practice-find-and-fix-three-cloud-settings-that-expose-data",
+      "moduleOrder": 11,
+      "itemOrder": 4,
+      "title": "Practice 40: Find and fix three cloud settings that expose data",
+      "resources": [
+        {
+          "title": "Blocking Public Access to Your Amazon S3 Storage",
+          "url": "https://docs.aws.amazon.com/AmazonS3/latest/userguide/access-control-block-public-access.html",
+          "source": "AWS Documentation",
+          "summary": "The four settings that keep a bucket private, and what \"public\" means.",
+          "type": "docs"
+        },
+        {
+          "title": "What Is Checkov?",
+          "url": "https://www.checkov.io/1.Welcome/What%20is%20Checkov.html",
+          "source": "Checkov Documentation",
+          "summary": "A scanner that reads Terraform and other files for unsafe settings.",
+          "type": "docs"
         }
       ]
     },
     {
       "itemKey": "m11-i03-class-41-design-and-review",
       "moduleOrder": 11,
-      "itemOrder": 3,
+      "itemOrder": 5,
       "title": "Class 41: Design and Review",
       "resources": [
         {
-          "title": "PortSwigger Web Security Academy Reference",
-          "url": "https://portswigger.net/web-security",
-          "source": "PortSwigger Academy",
-          "summary": "Hands-on security engineering materials covering SSRF, IDOR, injection testing, and HTTP request analysis.",
-          "type": "guide"
+          "title": "Secure Cloud Architecture Cheat Sheet",
+          "url": "https://cheatsheetseries.owasp.org/cheatsheets/Secure_Cloud_Architecture_Cheat_Sheet.html",
+          "source": "OWASP Cheat Sheet Series",
+          "summary": "Trust boundaries, private and public parts, and common cloud design errors.",
+          "type": "docs"
         },
         {
-          "title": "Wireshark User Guide: Packet Inspection & Protocol Analysis",
-          "url": "https://www.wireshark.org/docs/wsug_html_chunked/",
-          "source": "Wireshark Docs",
-          "summary": "Official technical manual for packet capture filtering, TLS handshake inspection, and network forensics.",
+          "title": "Disaster Recovery Options in the Cloud",
+          "url": "https://docs.aws.amazon.com/whitepapers/latest/disaster-recovery-workloads-on-aws/disaster-recovery-options-in-the-cloud.html",
+          "source": "AWS Whitepaper",
+          "summary": "Four recovery plans, from simple backup to two live sites, with cost and speed.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m11-i03-practice-review-a-cloud-design-before-anything-is-built",
+      "moduleOrder": 11,
+      "itemOrder": 6,
+      "title": "Practice 41: Review a cloud design before anything is built",
+      "resources": [
+        {
+          "title": "Secure Cloud Architecture Cheat Sheet",
+          "url": "https://cheatsheetseries.owasp.org/cheatsheets/Secure_Cloud_Architecture_Cheat_Sheet.html",
+          "source": "OWASP Cheat Sheet Series",
+          "summary": "Trust boundaries, private and public parts, and common cloud design errors.",
+          "type": "docs"
+        },
+        {
+          "title": "Disaster Recovery Options in the Cloud",
+          "url": "https://docs.aws.amazon.com/whitepapers/latest/disaster-recovery-workloads-on-aws/disaster-recovery-options-in-the-cloud.html",
+          "source": "AWS Whitepaper",
+          "summary": "Four recovery plans, from simple backup to two live sites, with cost and speed.",
           "type": "docs"
         }
       ]
@@ -906,22 +1918,44 @@
     {
       "itemKey": "m11-i04-class-42-security-in-ci",
       "moduleOrder": 11,
-      "itemOrder": 4,
+      "itemOrder": 7,
       "title": "Class 42: Security in CI",
       "resources": [
         {
-          "title": "Docker Get Started: Containers, Images & Compose",
-          "url": "https://docs.docker.com/get-started/",
-          "source": "Docker Docs",
-          "summary": "Official guide to reproducible container builds, multi-service Compose stacks, and runtime isolation.",
+          "title": "CI/CD Security Cheat Sheet",
+          "url": "https://cheatsheetseries.owasp.org/cheatsheets/CI_CD_Security_Cheat_Sheet.html",
+          "source": "OWASP Cheat Sheet Series",
+          "summary": "Protect the pipeline itself: rights, secrets, dependencies and logs.",
           "type": "docs"
         },
         {
-          "title": "OWASP Top 10 & Application Security Cheat Sheet Series",
-          "url": "https://owasp.org/www-project-top-ten/",
-          "source": "OWASP",
-          "summary": "Industry-standard taxonomy and defensive engineering patterns for broken access control, injection, and auth flaws.",
-          "type": "guide"
+          "title": "SLSA Build Track Basics",
+          "url": "https://slsa.dev/spec/v1.2/build-track-basics",
+          "source": "SLSA",
+          "summary": "The levels that show how well a build is protected against tampering.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m11-i05-assignment-16-cloud-iam-least-privilege-audit-storage-misconfigu",
+      "moduleOrder": 11,
+      "itemOrder": 8,
+      "title": "Assignment 16: Cloud IAM Least-Privilege Audit, Storage Misconfiguration Fix & CI/CD SAST/DAST Pipeline",
+      "resources": [
+        {
+          "title": "CI/CD Security Cheat Sheet",
+          "url": "https://cheatsheetseries.owasp.org/cheatsheets/CI_CD_Security_Cheat_Sheet.html",
+          "source": "OWASP Cheat Sheet Series",
+          "summary": "Protect the pipeline itself: rights, secrets, dependencies and logs.",
+          "type": "docs"
+        },
+        {
+          "title": "Gitleaks",
+          "url": "https://github.com/gitleaks/gitleaks",
+          "source": "GitHub",
+          "summary": "A free tool that finds keys and passwords in a git repository.",
+          "type": "docs"
         }
       ]
     },
@@ -932,17 +1966,39 @@
       "title": "Class 43: How LLM Apps Break",
       "resources": [
         {
-          "title": "OWASP Top 10 & Application Security Cheat Sheet Series",
-          "url": "https://owasp.org/www-project-top-ten/",
-          "source": "OWASP",
-          "summary": "Industry-standard taxonomy and defensive engineering patterns for broken access control, injection, and auth flaws.",
-          "type": "guide"
+          "title": "OWASP Top 10 for LLM and Gen AI Apps 2025",
+          "url": "https://genai.owasp.org/llm-top-10/",
+          "source": "OWASP Gen AI Security Project",
+          "summary": "The ten main risks of apps with language models, each with prevention.",
+          "type": "docs"
         },
         {
-          "title": "PortSwigger Web Security Academy Reference",
-          "url": "https://portswigger.net/web-security",
-          "source": "PortSwigger Academy",
-          "summary": "Hands-on security engineering materials covering SSRF, IDOR, injection testing, and HTTP request analysis.",
+          "title": "Web LLM Attacks",
+          "url": "https://portswigger.net/web-security/llm-attacks",
+          "source": "Web Security Academy",
+          "summary": "How to map what a chatbot can reach and test it, with free labs.",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m12-i01-practice-draw-where-a-chatbot-can-be-reached-and-hurt",
+      "moduleOrder": 12,
+      "itemOrder": 2,
+      "title": "Practice 43: Draw where a chatbot can be reached and hurt",
+      "resources": [
+        {
+          "title": "OWASP Top 10 for LLM and Gen AI Apps 2025",
+          "url": "https://genai.owasp.org/llm-top-10/",
+          "source": "OWASP Gen AI Security Project",
+          "summary": "The ten main risks of apps with language models, each with prevention.",
+          "type": "docs"
+        },
+        {
+          "title": "Web LLM Attacks",
+          "url": "https://portswigger.net/web-security/llm-attacks",
+          "source": "Web Security Academy",
+          "summary": "How to map what a chatbot can reach and test it, with free labs.",
           "type": "guide"
         }
       ]
@@ -950,43 +2006,87 @@
     {
       "itemKey": "m12-i02-class-44-prompt-injection-and-defence",
       "moduleOrder": 12,
-      "itemOrder": 2,
+      "itemOrder": 3,
       "title": "Class 44: Prompt Injection and Defence",
       "resources": [
         {
-          "title": "Docker Get Started: Containers, Images & Compose",
-          "url": "https://docs.docker.com/get-started/",
-          "source": "Docker Docs",
-          "summary": "Official guide to reproducible container builds, multi-service Compose stacks, and runtime isolation.",
+          "title": "LLM Prompt Injection Prevention Cheat Sheet",
+          "url": "https://cheatsheetseries.owasp.org/cheatsheets/LLM_Prompt_Injection_Prevention_Cheat_Sheet.html",
+          "source": "OWASP Cheat Sheet Series",
+          "summary": "Kinds of injected instructions and several layers of defence with code.",
           "type": "docs"
         },
         {
-          "title": "OWASP Top 10 & Application Security Cheat Sheet Series",
-          "url": "https://owasp.org/www-project-top-ten/",
-          "source": "OWASP",
-          "summary": "Industry-standard taxonomy and defensive engineering patterns for broken access control, injection, and auth flaws.",
-          "type": "guide"
+          "title": "The Lethal Trifecta for AI Agents",
+          "url": "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/",
+          "source": "Simon Willison's Weblog",
+          "summary": "Why private data, untrusted content and a way out must not meet in one agent.",
+          "type": "blog"
+        }
+      ]
+    },
+    {
+      "itemKey": "m12-i02-practice-make-your-assistant-follow-a-hidden-instruction-then-sto",
+      "moduleOrder": 12,
+      "itemOrder": 4,
+      "title": "Practice 44: Make your assistant follow a hidden instruction, then stop it",
+      "resources": [
+        {
+          "title": "LLM Prompt Injection Prevention Cheat Sheet",
+          "url": "https://cheatsheetseries.owasp.org/cheatsheets/LLM_Prompt_Injection_Prevention_Cheat_Sheet.html",
+          "source": "OWASP Cheat Sheet Series",
+          "summary": "Kinds of injected instructions and several layers of defence with code.",
+          "type": "docs"
+        },
+        {
+          "title": "The Lethal Trifecta for AI Agents",
+          "url": "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/",
+          "source": "Simon Willison's Weblog",
+          "summary": "Why private data, untrusted content and a way out must not meet in one agent.",
+          "type": "blog"
         }
       ]
     },
     {
       "itemKey": "m12-i03-class-45-agents-and-mcp",
       "moduleOrder": 12,
-      "itemOrder": 3,
+      "itemOrder": 5,
       "title": "Class 45: Agents and MCP",
       "resources": [
         {
-          "title": "Model Context Protocol (MCP) Architecture Introduction",
-          "url": "https://modelcontextprotocol.io/introduction",
-          "source": "MCP Specification",
-          "summary": "Official protocol specification for connecting AI applications securely to external tools and data sources.",
+          "title": "MCP Security Best Practices",
+          "url": "https://modelcontextprotocol.io/docs/tutorials/security/security_best_practices",
+          "source": "Model Context Protocol",
+          "summary": "Known attacks on MCP servers and how to limit what they can do.",
           "type": "docs"
         },
         {
-          "title": "Wireshark User Guide: Packet Inspection & Protocol Analysis",
-          "url": "https://www.wireshark.org/docs/wsug_html_chunked/",
-          "source": "Wireshark Docs",
-          "summary": "Official technical manual for packet capture filtering, TLS handshake inspection, and network forensics.",
+          "title": "AI Agent Security Cheat Sheet",
+          "url": "https://cheatsheetseries.owasp.org/cheatsheets/AI_Agent_Security_Cheat_Sheet.html",
+          "source": "OWASP Cheat Sheet Series",
+          "summary": "Rights for tools, approval steps, memory and logs of an AI agent.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m12-i03-practice-give-an-agent-s-tools-only-the-rights-they-need",
+      "moduleOrder": 12,
+      "itemOrder": 6,
+      "title": "Practice 45: Give an agent's tools only the rights they need",
+      "resources": [
+        {
+          "title": "AI Agent Security Cheat Sheet",
+          "url": "https://cheatsheetseries.owasp.org/cheatsheets/AI_Agent_Security_Cheat_Sheet.html",
+          "source": "OWASP Cheat Sheet Series",
+          "summary": "Rights for tools, approval steps, memory and logs of an AI agent.",
+          "type": "docs"
+        },
+        {
+          "title": "MCP Security Best Practices",
+          "url": "https://modelcontextprotocol.io/docs/tutorials/security/security_best_practices",
+          "source": "Model Context Protocol",
+          "summary": "Known attacks on MCP servers and how to limit what they can do.",
           "type": "docs"
         }
       ]
@@ -994,22 +2094,66 @@
     {
       "itemKey": "m12-i04-class-46-artex-and-ai-written-code",
       "moduleOrder": 12,
-      "itemOrder": 4,
+      "itemOrder": 7,
       "title": "Class 46: ARTEX and AI-Written Code",
       "resources": [
         {
-          "title": "Docker Get Started: Containers, Images & Compose",
-          "url": "https://docs.docker.com/get-started/",
-          "source": "Docker Docs",
-          "summary": "Official guide to reproducible container builds, multi-service Compose stacks, and runtime isolation.",
+          "title": "What Defenders Need to Know About ARTEX",
+          "url": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/",
+          "source": "Microsoft Security Blog",
+          "summary": "How an AI-driven testing framework works, who abuses it and how to defend.",
+          "type": "blog"
+        },
+        {
+          "title": "Security-Focused Guide for AI Code Assistant Instructions",
+          "url": "https://best.openssf.org/Security-Focused-Guide-for-AI-Code-Assistant-Instructions",
+          "source": "OpenSSF",
+          "summary": "What to tell a coding assistant so that it writes safer code.",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m12-i05-assignment-17-llm-prompt-injection-red-teaming-mcp-tool-permissi",
+      "moduleOrder": 12,
+      "itemOrder": 8,
+      "title": "Assignment 17: LLM Prompt-Injection Red-Teaming, MCP Tool Permission Sandboxing & AI-Code Security Audit",
+      "resources": [
+        {
+          "title": "LLM Prompt Injection Prevention Cheat Sheet",
+          "url": "https://cheatsheetseries.owasp.org/cheatsheets/LLM_Prompt_Injection_Prevention_Cheat_Sheet.html",
+          "source": "OWASP Cheat Sheet Series",
+          "summary": "Kinds of injected instructions and several layers of defence with code.",
           "type": "docs"
         },
         {
-          "title": "OWASP Top 10 & Application Security Cheat Sheet Series",
-          "url": "https://owasp.org/www-project-top-ten/",
-          "source": "OWASP",
-          "summary": "Industry-standard taxonomy and defensive engineering patterns for broken access control, injection, and auth flaws.",
+          "title": "Security-Focused Guide for AI Code Assistant Instructions",
+          "url": "https://best.openssf.org/Security-Focused-Guide-for-AI-Code-Assistant-Instructions",
+          "source": "OpenSSF",
+          "summary": "What to tell a coding assistant so that it writes safer code.",
           "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m12-i07-project-04-agentic-ai-threat-model-defense-suite",
+      "moduleOrder": 12,
+      "itemOrder": 10,
+      "title": "Project 04: Agentic AI Threat Model & Defense Suite",
+      "resources": [
+        {
+          "title": "OWASP Top 10 for LLM and Gen AI Apps 2025",
+          "url": "https://genai.owasp.org/llm-top-10/",
+          "source": "OWASP Gen AI Security Project",
+          "summary": "The ten main risks of apps with language models, each with prevention.",
+          "type": "docs"
+        },
+        {
+          "title": "AI Agent Security Cheat Sheet",
+          "url": "https://cheatsheetseries.owasp.org/cheatsheets/AI_Agent_Security_Cheat_Sheet.html",
+          "source": "OWASP Cheat Sheet Series",
+          "summary": "Rights for tools, approval steps, memory and logs of an AI agent.",
+          "type": "docs"
         }
       ]
     },
@@ -1020,84 +2164,172 @@
       "title": "Class 47: Frameworks",
       "resources": [
         {
-          "title": "Wireshark User Guide: Packet Inspection & Protocol Analysis",
-          "url": "https://www.wireshark.org/docs/wsug_html_chunked/",
-          "source": "Wireshark Docs",
-          "summary": "Official technical manual for packet capture filtering, TLS handshake inspection, and network forensics.",
+          "title": "CSF 2.0 Profiles",
+          "url": "https://www.nist.gov/cyberframework/profiles",
+          "source": "NIST",
+          "summary": "Describe where you stand and where you want to be, with a free template.",
           "type": "docs"
         },
         {
-          "title": "Docker Get Started: Containers, Images & Compose",
-          "url": "https://docs.docker.com/get-started/",
-          "source": "Docker Docs",
-          "summary": "Official guide to reproducible container builds, multi-service Compose stacks, and runtime isolation.",
+          "title": "ISO/IEC 27001",
+          "url": "https://www.iso27001security.com/html/27001",
+          "source": "ISO27001security",
+          "summary": "The standard explained clause by clause, with how certification works.",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m13-i01-practice-map-your-controls-to-a-framework-and-find-the-gaps",
+      "moduleOrder": 13,
+      "itemOrder": 2,
+      "title": "Practice 47: Map your controls to a framework and find the gaps",
+      "resources": [
+        {
+          "title": "CSF 2.0 Profiles",
+          "url": "https://www.nist.gov/cyberframework/profiles",
+          "source": "NIST",
+          "summary": "Describe where you stand and where you want to be, with a free template.",
           "type": "docs"
+        },
+        {
+          "title": "ISO/IEC 27001",
+          "url": "https://www.iso27001security.com/html/27001",
+          "source": "ISO27001security",
+          "summary": "The standard explained clause by clause, with how certification works.",
+          "type": "guide"
         }
       ]
     },
     {
       "itemKey": "m13-i02-class-48-law-and-communication",
       "moduleOrder": 13,
-      "itemOrder": 2,
+      "itemOrder": 3,
       "title": "Class 48: Law and Communication",
       "resources": [
         {
-          "title": "OWASP Top 10 & Application Security Cheat Sheet Series",
-          "url": "https://owasp.org/www-project-top-ten/",
-          "source": "OWASP",
-          "summary": "Industry-standard taxonomy and defensive engineering patterns for broken access control, injection, and auth flaws.",
+          "title": "Data Breach Response: A Guide for Business",
+          "url": "https://www.ftc.gov/business-guidance/resources/data-breach-response-guide-business",
+          "source": "US Federal Trade Commission",
+          "summary": "What to do after a leak: secure, fix, inform, with a sample letter.",
           "type": "guide"
         },
         {
-          "title": "OWASP Authentication & Cryptography Cheat Sheets",
-          "url": "https://cheatsheetseries.owasp.org/",
-          "source": "OWASP Cheat Sheets",
-          "summary": "Actionable defensive checklists for session lifecycle, password hashing, TLS configuration, and least privilege.",
+          "title": "Effective Communications in a Cyber Incident",
+          "url": "https://www.ncsc.gov.uk/guidance/effective-communications-in-a-cyber-incident",
+          "source": "UK National Cyber Security Centre",
+          "summary": "How to prepare messages, pick a speaker and inform people during an incident.",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m13-i02-practice-write-the-first-breach-messages-against-the-clock",
+      "moduleOrder": 13,
+      "itemOrder": 4,
+      "title": "Practice 48: Write the first breach messages against the clock",
+      "resources": [
+        {
+          "title": "Art. 33 GDPR: Notification of a Personal Data Breach",
+          "url": "https://gdpr-info.eu/art-33-gdpr/",
+          "source": "GDPR-info",
+          "summary": "What must be reported after a data breach, and the 72-hour rule.",
           "type": "docs"
+        },
+        {
+          "title": "Effective Communications in a Cyber Incident",
+          "url": "https://www.ncsc.gov.uk/guidance/effective-communications-in-a-cyber-incident",
+          "source": "UK National Cyber Security Centre",
+          "summary": "How to prepare messages, pick a speaker and inform people during an incident.",
+          "type": "guide"
         }
       ]
     },
     {
       "itemKey": "m13-i03-class-49-portfolio-and-cv",
       "moduleOrder": 13,
-      "itemOrder": 3,
+      "itemOrder": 5,
       "title": "Class 49: Portfolio and CV",
       "resources": [
         {
-          "title": "Wireshark User Guide: Packet Inspection & Protocol Analysis",
-          "url": "https://www.wireshark.org/docs/wsug_html_chunked/",
-          "source": "Wireshark Docs",
-          "summary": "Official technical manual for packet capture filtering, TLS handshake inspection, and network forensics.",
-          "type": "docs"
+          "title": "Resume Guide",
+          "url": "https://www.techinterviewhandbook.org/resume/",
+          "source": "Tech Interview Handbook",
+          "summary": "How to write a technical CV that both a person and a filter can read.",
+          "type": "guide"
         },
         {
-          "title": "Docker Get Started: Containers, Images & Compose",
-          "url": "https://docs.docker.com/get-started/",
-          "source": "Docker Docs",
-          "summary": "Official guide to reproducible container builds, multi-service Compose stacks, and runtime isolation.",
-          "type": "docs"
+          "title": "Make a README",
+          "url": "https://www.makeareadme.com/",
+          "source": "makeareadme.com",
+          "summary": "What belongs into a README, with an editor and a template to try.",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m13-i03-practice-turn-one-lab-into-portfolio-evidence",
+      "moduleOrder": 13,
+      "itemOrder": 6,
+      "title": "Practice 49: Turn one lab into portfolio evidence",
+      "resources": [
+        {
+          "title": "Resume Guide",
+          "url": "https://www.techinterviewhandbook.org/resume/",
+          "source": "Tech Interview Handbook",
+          "summary": "How to write a technical CV that both a person and a filter can read.",
+          "type": "guide"
+        },
+        {
+          "title": "Make a README",
+          "url": "https://www.makeareadme.com/",
+          "source": "makeareadme.com",
+          "summary": "What belongs into a README, with an editor and a template to try.",
+          "type": "guide"
         }
       ]
     },
     {
       "itemKey": "m13-i04-class-50-interview-and-path",
       "moduleOrder": 13,
-      "itemOrder": 4,
+      "itemOrder": 7,
       "title": "Class 50: Interview and Path",
       "resources": [
         {
-          "title": "PortSwigger Web Security Academy Reference",
-          "url": "https://portswigger.net/web-security",
-          "source": "PortSwigger Academy",
-          "summary": "Hands-on security engineering materials covering SSRF, IDOR, injection testing, and HTTP request analysis.",
+          "title": "The STAR Method for Behavioral Interviews",
+          "url": "https://capd.mit.edu/resources/the-star-method-for-behavioral-interviews/",
+          "source": "MIT Career Advising",
+          "summary": "Build an answer from situation, task, action and result.",
           "type": "guide"
         },
         {
-          "title": "Docker Get Started: Containers, Images & Compose",
-          "url": "https://docs.docker.com/get-started/",
-          "source": "Docker Docs",
-          "summary": "Official guide to reproducible container builds, multi-service Compose stacks, and runtime isolation.",
+          "title": "Cyber Career Pathways Tool",
+          "url": "https://niccs.cisa.gov/tools/cyber-career-pathways-tool",
+          "source": "CISA NICCS",
+          "summary": "Compare security job roles by their tasks, knowledge and skills.",
           "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m13-i05-assignment-18-iso-27001-nist-csf-gap-assessment-matrix-breach-co",
+      "moduleOrder": 13,
+      "itemOrder": 8,
+      "title": "Assignment 18: ISO 27001 / NIST CSF Gap Assessment Matrix, Breach Compliance Brief & Security Portfolio Package",
+      "resources": [
+        {
+          "title": "CSF 2.0 Profiles",
+          "url": "https://www.nist.gov/cyberframework/profiles",
+          "source": "NIST",
+          "summary": "Describe where you stand and where you want to be, with a free template.",
+          "type": "docs"
+        },
+        {
+          "title": "Resume Guide",
+          "url": "https://www.techinterviewhandbook.org/resume/",
+          "source": "Tech Interview Handbook",
+          "summary": "How to write a technical CV that both a person and a filter can read.",
+          "type": "guide"
         }
       ]
     },
@@ -1108,17 +2340,39 @@
       "title": "Class 51: Demonstrations",
       "resources": [
         {
-          "title": "Docker Get Started: Containers, Images & Compose",
-          "url": "https://docs.docker.com/get-started/",
-          "source": "Docker Docs",
-          "summary": "Official guide to reproducible container builds, multi-service Compose stacks, and runtime isolation.",
-          "type": "docs"
+          "title": "Ten Simple Rules for Making Good Oral Presentations",
+          "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.0030077",
+          "source": "PLOS Computational Biology",
+          "summary": "Ten short rules for a talk that people can follow and remember.",
+          "type": "blog"
         },
         {
-          "title": "OWASP Top 10 & Application Security Cheat Sheet Series",
-          "url": "https://owasp.org/www-project-top-ten/",
-          "source": "OWASP",
-          "summary": "Industry-standard taxonomy and defensive engineering patterns for broken access control, injection, and auth flaws.",
+          "title": "Getting Started with asciinema",
+          "url": "https://docs.asciinema.org/getting-started/",
+          "source": "asciinema Documentation",
+          "summary": "Record a terminal session as text and play it again as a backup for a demo.",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m14-i01-practice-rehearse-a-demo-that-survives-a-failure",
+      "moduleOrder": 14,
+      "itemOrder": 2,
+      "title": "Practice 51: Rehearse a demo that survives a failure",
+      "resources": [
+        {
+          "title": "Ten Simple Rules for Making Good Oral Presentations",
+          "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.0030077",
+          "source": "PLOS Computational Biology",
+          "summary": "Ten short rules for a talk that people can follow and remember.",
+          "type": "blog"
+        },
+        {
+          "title": "Getting Started with asciinema",
+          "url": "https://docs.asciinema.org/getting-started/",
+          "source": "asciinema Documentation",
+          "summary": "Record a terminal session as text and play it again as a backup for a demo.",
           "type": "guide"
         }
       ]
@@ -1126,22 +2380,66 @@
     {
       "itemKey": "m14-i02-class-52-review-and-next-steps",
       "moduleOrder": 14,
-      "itemOrder": 2,
+      "itemOrder": 3,
       "title": "Class 52: Review and Next Steps",
       "resources": [
         {
-          "title": "Docker Get Started: Containers, Images & Compose",
-          "url": "https://docs.docker.com/get-started/",
-          "source": "Docker Docs",
-          "summary": "Official guide to reproducible container builds, multi-service Compose stacks, and runtime isolation.",
-          "type": "docs"
+          "title": "CTF Field Guide",
+          "url": "https://trailofbits.github.io/ctf/",
+          "source": "Trail of Bits",
+          "summary": "How to learn security through competitions: topics, practice and careers.",
+          "type": "guide"
         },
         {
-          "title": "OWASP Top 10 & Application Security Cheat Sheet Series",
-          "url": "https://owasp.org/www-project-top-ten/",
-          "source": "OWASP",
-          "summary": "Industry-standard taxonomy and defensive engineering patterns for broken access control, injection, and auth flaws.",
+          "title": "Security Certification Roadmap",
+          "url": "https://pauljerimy.com/security-certification-roadmap/",
+          "source": "Paul Jerimy",
+          "summary": "A chart of security certificates by field and level.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m14-i02-practice-plan-how-you-keep-improving-after-the-course",
+      "moduleOrder": 14,
+      "itemOrder": 4,
+      "title": "Practice 52: Plan how you keep improving after the course",
+      "resources": [
+        {
+          "title": "CTF Field Guide",
+          "url": "https://trailofbits.github.io/ctf/",
+          "source": "Trail of Bits",
+          "summary": "How to learn security through competitions: topics, practice and careers.",
           "type": "guide"
+        },
+        {
+          "title": "Security Certification Roadmap",
+          "url": "https://pauljerimy.com/security-certification-roadmap/",
+          "source": "Paul Jerimy",
+          "summary": "A chart of security certificates by field and level.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m14-i04-final-capstone-end-to-end-vapt-soc-detection-ai-security-defense",
+      "moduleOrder": 14,
+      "itemOrder": 6,
+      "title": "Final Capstone: End-to-End VAPT, SOC Detection & AI Security Defense Engagement",
+      "resources": [
+        {
+          "title": "Reporting Structure",
+          "url": "https://wstg.owasp.org/latest/18-Reporting/01-Reporting_Structure/",
+          "source": "OWASP Web Security Testing Guide",
+          "summary": "The parts of a test report: summary, scope, findings and appendix.",
+          "type": "guide"
+        },
+        {
+          "title": "OWASP Top 10 for LLM and Gen AI Apps 2025",
+          "url": "https://genai.owasp.org/llm-top-10/",
+          "source": "OWASP Gen AI Security Project",
+          "summary": "The ten main risks of apps with language models, each with prevention.",
+          "type": "docs"
         }
       ]
     }

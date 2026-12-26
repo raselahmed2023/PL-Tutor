@@ -66,7 +66,7 @@ async function checkCourseAccess(admin: Page, learner: Page, measure: (page: Pag
   await remove.click();
   await admin.getByText("Nobody has full access to a single course yet.").waitFor();
   await learner.reload();
-  await learner.getByText(/core items complete/).waitFor();
+  await learner.getByText(/steps complete/).waitFor();
   assert.equal(await fullAccess(learner).count(), 0);
   assert.ok(await locked(learner).count() > 0);
   await admin.goto("/courses");

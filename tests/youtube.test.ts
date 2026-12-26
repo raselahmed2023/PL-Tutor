@@ -127,7 +127,7 @@ test("20 curated pools use distinct IDs and language tracks have Bangla and Engl
       assert.match(row.id, /^[\w-]{10,80}$/);
       assert.ok(row.title && row.channel && ["hi","bn","en"].includes(row.language));
     }
-    if (/^3-month-/.test(slug)) assert.deepEqual(new Set(entries.map(row => row.language)), new Set(["bn","en"]));
+    if (slug.endsWith("-bangla")) assert.deepEqual(new Set(entries.map(row => row.language)), new Set(["bn","en"]));
   }
 });
 
@@ -331,7 +331,7 @@ test("a malformed videos.list success cannot be saved as a completed check, whil
 });
 
 const arabic = {
-  title: "Day 01: আরবি বর্ণমালা পরিচিতি: ২৮টি অক্ষর", courseCode: "PL-ARA-101", targetDurationMinutes: 45,
+  title: "Class 01: আরবি বর্ণমালা পরিচিতি: ২৮টি অক্ষর", courseCode: "PL-ARA-101", targetDurationMinutes: 45,
   topicBullets: ["আরবি বর্ণমালা পরিচিতি: ২৮টি অক্ষর — সক্রিয় আরবি উচ্চারণ ও ব্যবহার অনুশীলন",
     "অক্ষরের রূপ: আলাদা, শুরু, মধ্য, শেষ", "হরকত: ফাতহা, কাসরা, দাম্মা",
     "সংযুক্ত অক্ষর ও অ-সংযোগকারী", "গলার অক্ষর ও উচ্চারণের স্পষ্টতা", "লিপি ও হরকত পাঠ ড্রিল"],
@@ -355,8 +355,8 @@ test("retry-review selects only machine review records, even in force retry mode
 test("bilingual phrases reach Serper with scoped OR, and split queries preserve technical identifiers", async t => {
   const [q] = reviewQueries(arabic);
   assert.equal(q, '"আরবি বর্ণমালা" OR "Arabic alphabet Bangla"');
-  assert.match(reviewQueries({ courseCode:"PL-CHN-101", title:"Day 02: চার টোন ও নিউট্রাল টোন ড্রিল" })[0], /Chinese pinyin tones Bangla/);
-  assert.match(reviewQueries({ courseCode:"PL-TUR-101", title:"Day 03: ২-মুখী স্বরসঙ্গতি: a\/e ও মৌলিক নিয়ম" })[0], /Turkish grammar vowel harmony Bangla/);
+  assert.match(reviewQueries({ courseCode:"PL-CHN-101", title:"Class 02: চার টোন ও নিউট্রাল টোন ড্রিল" })[0], /Chinese pinyin tones Bangla/);
+  assert.match(reviewQueries({ courseCode:"PL-TUR-101", title:"Class 03: ২-মুখী স্বরসঙ্গতি: a\/e ও মৌলিক নিয়ম" })[0], /Turkish grammar vowel harmony Bangla/);
   assert.match(reviewQueries(arabic, "en")[0], /Arabic alphabet.*beginner.*English/);
   const split = reviewQueries({ courseCode: "PL-AIE-401", title: "Class 01: LLM, RAG, MCP, Agent, Fine-Tuning & Quantization" });
   assert.equal(split.length, 3);
@@ -437,7 +437,7 @@ test("language episodes must name the lesson's topic in their titles and keep th
 
 test("a language video must name the lesson's topic, not a look-alike, a series or a neighbouring topic", () => {
   const matches = (courseCode: string, topic: string, title: string, channel?: string) => {
-    const lesson = { courseCode, title: "Day 09: " + topic, topicBullets: [topic], targetDurationMinutes: 45 };
+    const lesson = { courseCode, title: "Class 09: " + topic, topicBullets: [topic], targetDurationMinutes: 45 };
     return selectClassVideos(lesson, [spokenBangla(ids[0], title, "", channel)], 1, reviewPass(lesson, new Map(), "bn")).videos.length === 1;
   };
   // Topics are real lesson titles, so that their entries in language-topics.json are read.
@@ -480,7 +480,7 @@ test("the first run holds one-off language videos to the same topic rule", async
   for (const [found, expected] of [[[ids[0]], []], [[ids[0], ids[1]], [ids[1]]]]) {
     const flow = createWaterfall(sourceOptions(["--providers=web"]), new Map(),
       { stats: { webConfigured: true, failures: 0 }, web: async () => found, local: async () => [] });
-    const { videos } = await flow.source({ courseCode: "PL-CHN-101", title: "Day 14: " + topic, topicBullets: [topic], targetDurationMinutes: 45 }, []);
+    const { videos } = await flow.source({ courseCode: "PL-CHN-101", title: "Class 14: " + topic, topicBullets: [topic], targetDurationMinutes: 45 }, []);
     assert.deepEqual(videos.map(v => v.videoId), expected);
   }
 });
@@ -588,7 +588,7 @@ test("split query fixes avoid negative terms, bilingual queries include unquoted
 
   const chinese = {
     courseCode: "PL-CHN-101",
-    title: "Day 01: পিনয়িন ইনিশিয়াল ও ফাইনাল পরিচিতি",
+    title: "Class 01: পিনয়িন ইনিশিয়াল ও ফাইনাল পরিচিতি",
     targetDurationMinutes: 45,
     topicBullets: [
       "পিনয়িন ইনিশিয়াল ও ফাইনাল পরিচিতি — সক্রিয় মান্দারিন উচ্চারণ",
@@ -937,7 +937,7 @@ test("reviewer-blocked matches are rejected for their lesson only", () => {
     [code, Object.keys(titles).map(title => title.split(":")[0].replace(/^\w+ (?=\d)/, "")).join(" ")]);
   assert.deepEqual(Object.fromEntries(lessonsBlocked), {
     "PL-AIE-401": "05 12 13 43 61 66", "PL-AISD-402": "01 03 42", "PL-ARA-101": "23 24 26 32 40 57 58 62 64 74 83", "PL-BI-201": "02 05 07",
-    "PL-CHN-101": "30 35 36 40 52 65 66 70 83", "PL-CSF-101": "02", "PL-CYB-201": "02 10 11 32 42 48", "PL-DA-101": "03 04", "PL-ENG-101": "14 35 49 52",
+    "PL-CHN-101": "30 35 36 40 52 65 66 70 83", "PL-CSF-101": "09", "PL-CYB-201": "02 10 11 32 42 48", "PL-DA-101": "03 04", "PL-ENG-101": "14 35 49 52",
     "PL-FIN-101": "10 11", "PL-FSAI-201": "08 Bonus Class", "PL-LC-201": "07 10 12 13", "PL-N8N-201": "21", "PL-PDM-201": "04 07 13",
     "PL-TUR-101": "15 16 17 19 21 31 41 42 49 53 57 83",
   });

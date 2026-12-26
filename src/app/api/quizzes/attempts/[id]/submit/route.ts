@@ -54,7 +54,7 @@ export async function POST(request: Request, { params }: { params: Promise<{ id:
   if (!enrollment || attempt.enrollmentId !== enrollment.id) return apiError(403, "NOT_ENROLLED", "Enroll in this course to submit its quiz.");
 
   const schedule = await getItemSchedule(session.user.id, attempt.moduleItemId);
-  if (!schedule || schedule.enrollmentId !== enrollment.id || schedule.homeworkLock || schedule.unlockAt > now) {
+  if (!schedule || schedule.enrollmentId !== enrollment.id || schedule.projectLock || schedule.unlockAt > now) {
     return apiError(403, "LOCKED", "This checkpoint is no longer available.");
   }
   const { deadline, expired, cooldownUntil: expiredCooldown } = quizExpiry(attempt.startedAt, now.getTime());

@@ -25,6 +25,7 @@ import type {
   QuizMarkRow,
   VideoWatchRow,
 } from "@/components/analytics/types";
+import { countsForProgress } from "@/lib/curriculum";
 import { readSnapshot } from "./quiz-service";
 import { adjacentDayKey, dateKeyInZone, safeTimeZone, visibleStreak } from "./drip-engine";
 import { listEnrollments } from "./enrollment-service";
@@ -50,8 +51,9 @@ function isItemDone(item: WorkspaceItem, moduleQuizPassed: boolean) {
 }
 
 function moduleStats(mod: WorkspaceModule) {
-  const total = mod.items.length;
-  const completed = mod.items.filter((item) => isItemDone(item, mod.quizPassed)).length;
+  const required = mod.items.filter(countsForProgress);
+  const total = required.length;
+  const completed = required.filter((item) => isItemDone(item, mod.quizPassed)).length;
   return { total, completed, percent: total ? Math.round((completed / total) * 100) : 0 };
 }
 

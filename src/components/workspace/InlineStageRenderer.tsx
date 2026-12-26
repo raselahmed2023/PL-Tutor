@@ -36,9 +36,39 @@ export interface InlineStageRendererProps {
   nextDisabled?: boolean;
 }
 
-function homeworkLabel(title: string) {
-  const match = title.match(/Homework\s+\d+/i);
-  return match ? match[0] : title;
+/** What a learner should know before starting: homework is a choice, projects and the capstone are not. */
+function workInfo(item: WorkspaceItem) {
+  if (!item.required) {
+    return { heading: "Homework", badge: "Optional, highly recommended",
+      note: "You can go on without it, but this is where a class really sinks in. When all homework of the course is approved, you earn the Hands-On Experience Badge." };
+  }
+  return { heading: item.itemType === "capstone" ? "Final capstone" : "Project", badge: "Required",
+    note: "Hand this in to open the next lessons. Your certificate needs it approved." };
+}
+
+function Readings({ item, title }: { item: WorkspaceItem; title: string }) {
+  if (!item.readingResources.length) return null;
+  return (
+    <section className={styles.section} data-allow-copy="true" aria-label={title}>
+      <div className={styles.readingsHeader}>
+        <h3>{title}</h3>
+        <span className={styles.readingsCount}>{item.readingResources.length === 1 ? "1 page" : `${item.readingResources.length} pages`}</span>
+      </div>
+      <div className={styles.readingsGrid}>
+        {item.readingResources.map((resource) => (
+          <a key={resource.url} href={resource.url} target="_blank" rel="noopener noreferrer" className={styles.readingCard}>
+            <div className={styles.readingMeta}>
+              <span className={styles.readingType} data-reading-type={resource.type}>{resource.type}</span>
+              <span className={styles.readingSource}>{resource.source}</span>
+            </div>
+            <strong className={styles.readingTitle}>{resource.title}</strong>
+            <p className={styles.readingSummary}>{resource.summary}</p>
+            <span className={styles.readingAction}>Open the page ↗</span>
+          </a>
+        ))}
+      </div>
+    </section>
+  );
 }
 
 export function InlineStageRenderer({
@@ -76,14 +106,9 @@ export function InlineStageRenderer({
     setDemoUrl("");
   }
 
-  const unsubmittedMandatoryHomework = item.requiresSubmissionToAdvance
-    && !item.homeworkSubmitted
-    && !item.submission;
-  const nextBlocked = nextItem ? !nextItem.unlocked || !!nextItem.blockedByHomework : false;
-  const lockedReason = unsubmittedMandatoryHomework
-    ? `Submit ${homeworkLabel(item.title)}. The next lesson opens when it is approved.`
-    : nextItem?.lockReason ?? nextItem?.blockedByHomework?.message ?? null;
-  const disabled = quizActive || nextDisabled || submitting || unsubmittedMandatoryHomework || nextBlocked || !nextItem;
+  const work = item.assignment && workInfo(item);
+  const lockedReason = nextItem?.lockReason ?? null;
+  const disabled = quizActive || nextDisabled || submitting || !nextItem?.unlocked;
 
   return (
     <section className={styles.stage} data-item-type={item.itemType} data-item-id={item.id}>
@@ -101,33 +126,7 @@ export function InlineStageRenderer({
           onTimestamp={onTimestamp} onComplete={onComplete}/>
       )}
 
-      {(item.itemType === "class" || item.itemType === "conceptual_session") && item.readingResources.length > 0 && (
-        <section className={styles.section} data-allow-copy="true" aria-label="Recommended Blogs and Reading">
-          <div className={styles.readingsHeader}>
-            <h3>Recommended Blogs &amp; Reading</h3>
-            <span className={styles.readingsCount}>{item.readingResources.length} curated guides</span>
-          </div>
-          <div className={styles.readingsGrid}>
-            {item.readingResources.map((resource) => (
-              <a
-                key={resource.url}
-                href={resource.url}
-                target="_blank"
-                rel="noopener noreferrer"
-                className={styles.readingCard}
-              >
-                <div className={styles.readingMeta}>
-                  <span className={styles.readingType} data-reading-type={resource.type}>{resource.type}</span>
-                  <span className={styles.readingSource}>{resource.source}</span>
-                </div>
-                <strong className={styles.readingTitle}>{resource.title}</strong>
-                <p className={styles.readingSummary}>{resource.summary}</p>
-                <span className={styles.readingAction}>Open article &amp; read ↗</span>
-              </a>
-            ))}
-          </div>
-        </section>
-      )}
+      {!item.assignment && <Readings item={item} title="Recommended Blogs & Reading"/>}
 
       {item.topicBullets.length > 0 && (
         <div className={styles.section}>
@@ -161,10 +160,15 @@ export function InlineStageRenderer({
 
       {item.assignment && (
         <div className={styles.section}>
-          <h3>{item.requiresSubmissionToAdvance ? "Mandatory Homework" : "Assignment"}</h3>
+          <div className={styles.readingsHeader}>
+            <h3>{work?.heading}</h3>
+            <span className={styles.workBadge} data-required={item.required || undefined}>{work?.badge}</span>
+          </div>
+          <p className={styles.workNote}>{work?.note}</p>
           <p className="whitespace-pre-wrap" lang={textLang(item.assignment.prompt)}>{item.assignment.prompt}</p>
           <Rubric value={item.assignment.rubric}/>
-          {!item.submission && <p role="status">Not submitted</p>}
+          <Readings item={item} title="Helpful for this task"/>
+          {!item.submission && <p role="status">Not handed in yet</p>}
           {item.submission && (
             <p role="status">
               {item.submission.adminStatus === "pending" ? "Submitted · Under review" : item.submission.adminStatus === "revision_requested" ? "Revision required" : "Approved"}

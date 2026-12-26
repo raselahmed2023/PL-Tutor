@@ -79,6 +79,8 @@ async function main() {
 
   await db.transaction(async tx => {
     for (const { course, mod, item } of scope) {
+      // The links in the course files are chosen by hand. This tool only fills lessons that have none.
+      if (sanitizeReadingResources(item.readingResources).length) { unchanged++; continue; }
       const request = classRequest(course, mod, item);
       const next = buildReadingResourcesForLesson(request, roadmapIndex);
       if (next.length < 1 || next.length > 2) {

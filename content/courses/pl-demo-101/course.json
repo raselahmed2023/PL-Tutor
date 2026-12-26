@@ -47,12 +47,12 @@
             "Grouped counts"
           ],
           "learningInsights": {
-            "whyLearn": "Joining on a title can silently double-count books that share a name.",
+            "whyLearn": "If you ask a database only for books with loans, the books nobody borrows simply vanish from the answer. Here you learn to see such silent gaps, and a library is a small enough world to check by hand.",
             "practicalConnection": "A lending library needs to distinguish a title from each circulating copy.",
             "applications": [
-              "Circulation reports",
-              "Inventory reconciliation",
-              "Readership analysis"
+              "List the books that nobody has borrowed so far",
+              "Count the loans of each reader, with a zero for those who have none",
+              "Tell apart two copies of the same novel when one is lost"
             ],
             "outcome": "Join catalog and loan records without losing unborrowed books."
           },
@@ -61,8 +61,41 @@
           "assignment": null
         },
         {
-          "key": "m01-i02-relational-query-checkpoint",
+          "key": "m01-i01-practice-count-loans-without-losing-a-book",
           "orderIndex": 2,
+          "itemType": "assignment",
+          "title": "Practice: Count loans without losing a book",
+          "targetDurationMinutes": 45,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "A tiny library has four titles, five copies and three readers. Build it in PostgreSQL or SQLite and answer questions whose results you can check by hand.\n1. Create books, copies, readers and loans with primary and foreign keys (in SQLite run PRAGMA foreign_keys = ON first). Books: 1 Pather Panchali, 2 Things Fall Apart, 3 A Brief History of Time, 4 The Old Man and the Sea. Copies: 11 and 12 of book 1, 21 of book 2, 31 of book 3, 41 of book 4. Invented readers: Ayesha, Rafi, Mina.\n2. Loans: Rafi borrowed copies 11 and 12, Mina borrowed 11 and 21. Try a loan for copy 99 and note the error message.\n3. Count the loans per title with an outer join. Expected: 3, 1, 0, 0. If books 3 and 4 show 1, you have counted rows instead of loans.\n4. Find readers without loans, and readers who borrowed book 1 but not book 2 (use EXCEPT).\n5. With a nested query list the titles that have more loans than the average title.\nHand in: one .sql file that runs from an empty database, with the results as comments.\nGo further: Show how the result of step 3 changes if you count copies instead of titles.",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "A tiny library has four titles, five copies and three readers. Build it in PostgreSQL or SQLite and answer questions whose results you can check by hand.\n1. Create books, copies, readers and loans with primary and foreign keys (in SQLite run PRAGMA foreign_keys = ON first). Books: 1 Pather Panchali, 2 Things Fall Apart, 3 A Brief History of Time, 4 The Old Man and the Sea. Copies: 11 and 12 of book 1, 21 of book 2, 31 of book 3, 41 of book 4. Invented readers: Ayesha, Rafi, Mina.\n2. Loans: Rafi borrowed copies 11 and 12, Mina borrowed 11 and 21. Try a loan for copy 99 and note the error message.\n3. Count the loans per title with an outer join. Expected: 3, 1, 0, 0. If books 3 and 4 show 1, you have counted rows instead of loans.\n4. Find readers without loans, and readers who borrowed book 1 but not book 2 (use EXCEPT).\n5. With a nested query list the titles that have more loans than the average title.\nHand in: one .sql file that runs from an empty database, with the results as comments.\nGo further: Show how the result of step 3 changes if you count copies instead of titles.",
+            "rubric": [
+              {
+                "criterion": "Tables have primary keys and foreign keys that refuse a wrong loan",
+                "points": 25
+              },
+              {
+                "criterion": "All four titles appear with the right number of loans",
+                "points": 25
+              },
+              {
+                "criterion": "EXCEPT and the nested query give the right names and titles",
+                "points": 25
+              },
+              {
+                "criterion": "The file runs from an empty database and shows its results",
+                "points": 25
+              }
+            ]
+          }
+        },
+        {
+          "key": "m01-i02-relational-query-checkpoint",
+          "orderIndex": 3,
           "itemType": "quiz",
           "title": "Relational query checkpoint",
           "targetDurationMinutes": 20,
@@ -100,12 +133,12 @@
             "Triggers"
           ],
           "learningInsights": {
-            "whyLearn": "Deleting a catalog record can orphan a loan and erase the evidence behind a report.",
+            "whyLearn": "Deleting a row takes a second, and with it you can lose the history that hangs on it. You practice changing data in small, safe steps, so that a slip does not touch the whole table.",
             "practicalConnection": "A library retires damaged copies while retaining their circulation histories.",
             "applications": [
-              "Catalog imports",
-              "Audit logs",
-              "Record retirement"
+              "Load a list of new books from a CSV file into the catalog",
+              "Mark a copy as damaged instead of deleting it",
+              "Keep a log of who changed a record and when with a trigger"
             ],
             "outcome": "Load new records and update a catalog while preserving its history."
           },
@@ -121,11 +154,11 @@
           "targetDurationMinutes": 25,
           "topicBullets": [],
           "learningInsights": null,
-          "instructionMarkdown": null,
+          "instructionMarkdown": "A reader brings a book back. Record this in the database without touching any other loan, and prove it.\n1. Create the tables books (id, title) and loans (id, book_id, reader_code, loaned_on, returned_on) and insert three books and four loans. Two loans are still open, so returned_on is empty. Use codes such as R1 instead of names.\n2. Show all loans before the change.\n3. Start a transaction and set returned_on for exactly one open loan, chosen by its id and only if returned_on is still empty. The database should report one changed row; then COMMIT. If it reports any other number, use ROLLBACK.\n4. Show all loans again and list the books that are still out.\nHand in: the SQL and the results before and after.\nGo further: Run the same update a second time. It should change no row; explain why this is good.",
           "pluginData": null,
           "assignment": {
             "type": "optional_assignment",
-            "prompt": "Create sample books and loans tables, record a return, and submit the SQL and before/after query results.",
+            "prompt": "A reader brings a book back. Record this in the database without touching any other loan, and prove it.\n1. Create the tables books (id, title) and loans (id, book_id, reader_code, loaned_on, returned_on) and insert three books and four loans. Two loans are still open, so returned_on is empty. Use codes such as R1 instead of names.\n2. Show all loans before the change.\n3. Start a transaction and set returned_on for exactly one open loan, chosen by its id and only if returned_on is still empty. The database should report one changed row; then COMMIT. If it reports any other number, use ROLLBACK.\n4. Show all loans again and list the books that are still out.\nHand in: the SQL and the results before and after.\nGo further: Run the same update a second time. It should change no row; explain why this is good.",
             "rubric": [
               {
                 "criterion": "Valid sample records",
@@ -159,14 +192,14 @@
           "orderIndex": 4,
           "itemType": "project",
           "title": "Reconcile a catalog import",
-          "targetDurationMinutes": 45,
+          "targetDurationMinutes": 90,
           "topicBullets": [],
           "learningInsights": null,
-          "instructionMarkdown": null,
+          "instructionMarkdown": "The library gets a list of copies from another branch, and the list has mistakes. Build an import that accepts what is right, keeps what is wrong for checking and can run again without harm.\n1. Write a sample file with five rows: copy_id, title, loan_date. Three rows are fine, one repeats a copy_id, one has a date that does not exist, such as 2025-02-30.\n2. Load the file into a staging table in which every column is text, so that nothing is lost on the way in.\n3. Create the target table copies with real data types and a primary key, and a table rejected_rows with the original values, the reason and the time.\n4. Check in SQL: a date must have the right form and must exist, and a copy_id may appear only once. For the date, PostgreSQL 16 or later has pg_input_is_valid(loan_date, 'date'); in SQLite compare date(loan_date) with loan_date. Decide which of two equal ids wins and write down the rule.\n5. Move valid rows with INSERT ... ON CONFLICT and wrong ones into rejected_rows. In the same run count accepted and rejected rows; together they must equal the five rows of the file.\n6. Run the whole import a second time. The number of rows in copies and in rejected_rows must stay the same.\nHand in: the SQL, the sample file, the counts of both runs, and a short explanation of why a second run adds nothing.\nGo further: Send a corrected version of the wrong row and show that it is accepted and leaves the list of rejected rows.",
           "pluginData": null,
           "assignment": {
             "type": "module_project",
-            "prompt": "Build an import that accepts valid copies, flags duplicate IDs and quarantines malformed loan dates. Include a five-row sample with one duplicate and one invalid date. Submit the SQL, accepted and rejected row counts, and a short explanation of how a rerun avoids duplicating records.",
+            "prompt": "The library gets a list of copies from another branch, and the list has mistakes. Build an import that accepts what is right, keeps what is wrong for checking and can run again without harm.\n1. Write a sample file with five rows: copy_id, title, loan_date. Three rows are fine, one repeats a copy_id, one has a date that does not exist, such as 2025-02-30.\n2. Load the file into a staging table in which every column is text, so that nothing is lost on the way in.\n3. Create the target table copies with real data types and a primary key, and a table rejected_rows with the original values, the reason and the time.\n4. Check in SQL: a date must have the right form and must exist, and a copy_id may appear only once. For the date, PostgreSQL 16 or later has pg_input_is_valid(loan_date, 'date'); in SQLite compare date(loan_date) with loan_date. Decide which of two equal ids wins and write down the rule.\n5. Move valid rows with INSERT ... ON CONFLICT and wrong ones into rejected_rows. In the same run count accepted and rejected rows; together they must equal the five rows of the file.\n6. Run the whole import a second time. The number of rows in copies and in rejected_rows must stay the same.\nHand in: the SQL, the sample file, the counts of both runs, and a short explanation of why a second run adds nothing.\nGo further: Send a corrected version of the wrong row and show that it is accepted and leaves the list of rejected rows.",
             "rubric": [
               {
                 "criterion": "Valid typed staging and sample input",
@@ -192,14 +225,14 @@
           "orderIndex": 5,
           "itemType": "capstone",
           "title": "Publish a library circulation report",
-          "targetDurationMinutes": 60,
+          "targetDurationMinutes": 120,
           "topicBullets": [],
           "learningInsights": null,
-          "instructionMarkdown": null,
+          "instructionMarkdown": "Publish a report that tells the library how often each book is borrowed. Anybody must be able to rebuild it from an empty database with your files.\n1. Write setup.sql: it removes old tables, creates books, copies, readers and loans with keys and data types, and can be run twice without an error.\n2. Write data.sql with at least eight books, twelve copies, five readers with codes instead of names and twenty loans. Include two books that were never borrowed, a copy that was taken out of use and some loans that are still open.\n3. Before you write the report, count the loans of each book by hand on paper or in a spreadsheet. This is your expected result.\n4. Write report.sql: one row for every book with number of copies, all loans, open loans and date of the last loan. Books without loans show 0, not an empty field. Take care that joining copies and loans does not count a loan twice.\n5. Add a check that compares the sum of all loans in the report with the number of rows in loans.\n6. Write a README: how to run the files, what each column means, and how you treat retired copies, open loans, books without copies and two copies of the same title.\nHand in: a repository link or one written SQL script with the README, the result of the report and your count by hand.\nGo further: Add the average length of a loan in days and explain what you do with loans that are still open.",
           "pluginData": null,
           "assignment": {
             "type": "final_capstone",
-            "prompt": "Submit a repository or written SQL script that recreates a catalog, loads loan records, and reports totals for every book, including books never borrowed.",
+            "prompt": "Publish a report that tells the library how often each book is borrowed. Anybody must be able to rebuild it from an empty database with your files.\n1. Write setup.sql: it removes old tables, creates books, copies, readers and loans with keys and data types, and can be run twice without an error.\n2. Write data.sql with at least eight books, twelve copies, five readers with codes instead of names and twenty loans. Include two books that were never borrowed, a copy that was taken out of use and some loans that are still open.\n3. Before you write the report, count the loans of each book by hand on paper or in a spreadsheet. This is your expected result.\n4. Write report.sql: one row for every book with number of copies, all loans, open loans and date of the last loan. Books without loans show 0, not an empty field. Take care that joining copies and loans does not count a loan twice.\n5. Add a check that compares the sum of all loans in the report with the number of rows in loans.\n6. Write a README: how to run the files, what each column means, and how you treat retired copies, open loans, books without copies and two copies of the same title.\nHand in: a repository link or one written SQL script with the README, the result of the report and your count by hand.\nGo further: Add the average length of a loan in days and explain what you do with loans that are still open.",
             "rubric": [
               {
                 "criterion": "Reproducible setup",

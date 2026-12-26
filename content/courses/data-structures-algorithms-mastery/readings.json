@@ -8,17 +8,39 @@
       "title": "Class 01: Arrays, Two Pointers & Sliding Windows",
       "resources": [
         {
-          "title": "C Standard Library & Core Language Reference",
-          "url": "https://en.cppreference.com/w/c",
-          "source": "cppreference",
-          "summary": "Complete technical reference for C memory management, pointers, structs, and standard library functions.",
-          "type": "docs"
+          "title": "Two Pointers",
+          "url": "https://usaco.guide/silver/two-pointers",
+          "source": "USACO Guide",
+          "summary": "Two moving indexes on sorted arrays and subarrays, with problems.",
+          "type": "guide"
         },
         {
-          "title": "VisuAlgo: Interactive Data Structure & Algorithm Visualizations",
-          "url": "https://visualgo.net/en",
-          "source": "VisuAlgo",
-          "summary": "Visual step-by-step trace tool for sorting, BSTs, heaps, shortest paths, and recursion trees.",
+          "title": "Introduction to Prefix Sums",
+          "url": "https://usaco.guide/silver/prefix-sums",
+          "source": "USACO Guide",
+          "summary": "Answer range-sum questions with one subtraction, with solved examples.",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m01-i01-practice-replace-a-double-loop-with-one-walk",
+      "moduleOrder": 1,
+      "itemOrder": 2,
+      "title": "Practice 01: Replace a double loop with one walk",
+      "resources": [
+        {
+          "title": "Two Pointers",
+          "url": "https://usaco.guide/silver/two-pointers",
+          "source": "USACO Guide",
+          "summary": "Two moving indexes on sorted arrays and subarrays, with problems.",
+          "type": "guide"
+        },
+        {
+          "title": "Sliding Window",
+          "url": "https://usaco.guide/gold/sliding-window",
+          "source": "USACO Guide",
+          "summary": "Windows of fixed and changing size, from sets to a queue that stays sorted.",
           "type": "guide"
         }
       ]
@@ -26,22 +48,44 @@
     {
       "itemKey": "m01-i02-conceptual-deep-dive-visualizing-complexity-trade-offs",
       "moduleOrder": 1,
-      "itemOrder": 2,
+      "itemOrder": 3,
       "title": "Conceptual Deep Dive: Visualizing Complexity Trade-offs",
       "resources": [
         {
-          "title": "VisuAlgo: Interactive Data Structure & Algorithm Visualizations",
-          "url": "https://visualgo.net/en",
-          "source": "VisuAlgo",
-          "summary": "Visual step-by-step trace tool for sorting, BSTs, heaps, shortest paths, and recursion trees.",
+          "title": "Analysis of Algorithms",
+          "url": "https://algs4.cs.princeton.edu/14analysis/",
+          "source": "Algorithms, 4th Edition, Princeton",
+          "summary": "Measure running time, double the input and find the order of growth.",
           "type": "guide"
         },
         {
-          "title": "C Standard Library & Core Language Reference",
-          "url": "https://en.cppreference.com/w/c",
-          "source": "cppreference",
-          "summary": "Complete technical reference for C memory management, pointers, structs, and standard library functions.",
+          "title": "Amortized Analysis",
+          "url": "https://en.wikipedia.org/wiki/Amortized_analysis",
+          "source": "Wikipedia",
+          "summary": "Why a growing array is cheap on average although some steps are dear.",
           "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m01-i03-leetcode-array-patterns-pack",
+      "moduleOrder": 1,
+      "itemOrder": 4,
+      "title": "LeetCode Array Patterns Pack",
+      "resources": [
+        {
+          "title": "Array Cheatsheet",
+          "url": "https://www.techinterviewhandbook.org/algorithms/array/",
+          "source": "Tech Interview Handbook",
+          "summary": "Sliding window, two pointers and the special cases of array questions.",
+          "type": "guide"
+        },
+        {
+          "title": "Sliding Window",
+          "url": "https://usaco.guide/gold/sliding-window",
+          "source": "USACO Guide",
+          "summary": "Windows of fixed and changing size, from sets to a queue that stays sorted.",
+          "type": "guide"
         }
       ]
     },
@@ -52,40 +96,84 @@
       "title": "Class 02: Stacks, Queues & Monotonic Patterns",
       "resources": [
         {
-          "title": "VisuAlgo: Interactive Data Structure & Algorithm Visualizations",
-          "url": "https://visualgo.net/en",
-          "source": "VisuAlgo",
-          "summary": "Visual step-by-step trace tool for sorting, BSTs, heaps, shortest paths, and recursion trees.",
+          "title": "Stacks",
+          "url": "https://usaco.guide/gold/stacks",
+          "source": "USACO Guide",
+          "summary": "Nearest smaller element and other uses of a stack that stays sorted.",
           "type": "guide"
         },
         {
-          "title": "C Standard Library & Core Language Reference",
-          "url": "https://en.cppreference.com/w/c",
-          "source": "cppreference",
-          "summary": "Complete technical reference for C memory management, pointers, structs, and standard library functions.",
-          "type": "docs"
+          "title": "Minimum Stack / Minimum Queue",
+          "url": "https://cp-algorithms.com/data_structures/stack_queue_modification.html",
+          "source": "CP-Algorithms",
+          "summary": "Keep the minimum of a stack, a queue or a sliding window up to date.",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m02-i01-practice-keep-only-the-candidates-that-can-still-win",
+      "moduleOrder": 2,
+      "itemOrder": 2,
+      "title": "Practice 02: Keep only the candidates that can still win",
+      "resources": [
+        {
+          "title": "Stacks",
+          "url": "https://usaco.guide/gold/stacks",
+          "source": "USACO Guide",
+          "summary": "Nearest smaller element and other uses of a stack that stays sorted.",
+          "type": "guide"
+        },
+        {
+          "title": "Minimum Stack / Minimum Queue",
+          "url": "https://cp-algorithms.com/data_structures/stack_queue_modification.html",
+          "source": "CP-Algorithms",
+          "summary": "Keep the minimum of a stack, a queue or a sliding window up to date.",
+          "type": "guide"
         }
       ]
     },
     {
       "itemKey": "m02-i02-class-03-linked-lists-in-place-reversal",
       "moduleOrder": 2,
-      "itemOrder": 2,
+      "itemOrder": 3,
       "title": "Class 03: Linked Lists & In-Place Reversal",
       "resources": [
         {
-          "title": "VisuAlgo: Interactive Data Structure & Algorithm Visualizations",
-          "url": "https://visualgo.net/en",
-          "source": "VisuAlgo",
-          "summary": "Visual step-by-step trace tool for sorting, BSTs, heaps, shortest paths, and recursion trees.",
+          "title": "Linked List Cheatsheet",
+          "url": "https://www.techinterviewhandbook.org/algorithms/linked-list/",
+          "source": "Tech Interview Handbook",
+          "summary": "Dummy node, two pointers and the special cases to test.",
           "type": "guide"
         },
         {
-          "title": "C Standard Library & Core Language Reference",
-          "url": "https://en.cppreference.com/w/c",
-          "source": "cppreference",
-          "summary": "Complete technical reference for C memory management, pointers, structs, and standard library functions.",
-          "type": "docs"
+          "title": "Floyd's Linked List Cycle Finding Algorithm",
+          "url": "https://cp-algorithms.com/others/tortoise_and_hare.html",
+          "source": "CP-Algorithms",
+          "summary": "Slow and fast pointer, with the proof that they meet and find the start.",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m02-i03-stacks-linked-lists-practice-set",
+      "moduleOrder": 2,
+      "itemOrder": 4,
+      "title": "Stacks & Linked Lists Practice Set",
+      "resources": [
+        {
+          "title": "Stack Cheatsheet",
+          "url": "https://www.techinterviewhandbook.org/algorithms/stack/",
+          "source": "Tech Interview Handbook",
+          "summary": "Costs, special cases and practice questions for stacks.",
+          "type": "guide"
+        },
+        {
+          "title": "Linked List Cheatsheet",
+          "url": "https://www.techinterviewhandbook.org/algorithms/linked-list/",
+          "source": "Tech Interview Handbook",
+          "summary": "Dummy node, two pointers and the special cases to test.",
+          "type": "guide"
         }
       ]
     },
@@ -96,40 +184,128 @@
       "title": "Class 04: Binary Trees, BSTs & Traversals",
       "resources": [
         {
-          "title": "CP-Algorithms: Graph, Tree & Dynamic Programming Guides",
-          "url": "https://cp-algorithms.com/",
-          "source": "CP-Algorithms",
-          "summary": "Mathematically rigorous algorithm articles with proofs and clean C++/Python implementations.",
+          "title": "Tree Cheatsheet",
+          "url": "https://www.techinterviewhandbook.org/algorithms/tree/",
+          "source": "Tech Interview Handbook",
+          "summary": "Terms, traversals, common routines and special cases of tree questions.",
           "type": "guide"
         },
         {
-          "title": "C Standard Library & Core Language Reference",
-          "url": "https://en.cppreference.com/w/c",
-          "source": "cppreference",
-          "summary": "Complete technical reference for C memory management, pointers, structs, and standard library functions.",
-          "type": "docs"
+          "title": "Binary Search Tree, AVL Tree",
+          "url": "https://visualgo.net/en/bst",
+          "source": "VisuAlgo",
+          "summary": "Insert, delete and search in a tree and watch how AVL rotates.",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m03-i01-practice-ask-each-node-what-it-needs-from-below",
+      "moduleOrder": 3,
+      "itemOrder": 2,
+      "title": "Practice 04: Ask each node what it needs from below",
+      "resources": [
+        {
+          "title": "Tree Cheatsheet",
+          "url": "https://www.techinterviewhandbook.org/algorithms/tree/",
+          "source": "Tech Interview Handbook",
+          "summary": "Terms, traversals, common routines and special cases of tree questions.",
+          "type": "guide"
+        },
+        {
+          "title": "Binary Search Tree, AVL Tree",
+          "url": "https://visualgo.net/en/bst",
+          "source": "VisuAlgo",
+          "summary": "Insert, delete and search in a tree and watch how AVL rotates.",
+          "type": "guide"
         }
       ]
     },
     {
       "itemKey": "m03-i02-class-05-graph-bfs-dfs-topological-sort",
       "moduleOrder": 3,
-      "itemOrder": 2,
+      "itemOrder": 3,
       "title": "Class 05: Graph BFS, DFS & Topological Sort",
       "resources": [
         {
-          "title": "CP-Algorithms: Graph, Tree & Dynamic Programming Guides",
-          "url": "https://cp-algorithms.com/",
-          "source": "CP-Algorithms",
-          "summary": "Mathematically rigorous algorithm articles with proofs and clean C++/Python implementations.",
+          "title": "Graph Traversal",
+          "url": "https://usaco.guide/silver/graph-traversal",
+          "source": "USACO Guide",
+          "summary": "Connected components and two-colouring with depth-first and breadth-first search.",
           "type": "guide"
         },
         {
-          "title": "C Standard Library & Core Language Reference",
-          "url": "https://en.cppreference.com/w/c",
-          "source": "cppreference",
-          "summary": "Complete technical reference for C memory management, pointers, structs, and standard library functions.",
-          "type": "docs"
+          "title": "Topological Sorting",
+          "url": "https://cp-algorithms.com/graph/topological-sort.html",
+          "source": "CP-Algorithms",
+          "summary": "Order tasks so that every requirement comes first, with short code.",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m03-i02-practice-name-the-nodes-and-edges-before-choosing-a-tool",
+      "moduleOrder": 3,
+      "itemOrder": 4,
+      "title": "Practice 05: Name the nodes and edges before choosing a tool",
+      "resources": [
+        {
+          "title": "Graph Traversal",
+          "url": "https://usaco.guide/silver/graph-traversal",
+          "source": "USACO Guide",
+          "summary": "Connected components and two-colouring with depth-first and breadth-first search.",
+          "type": "guide"
+        },
+        {
+          "title": "Topological Sorting",
+          "url": "https://cp-algorithms.com/graph/topological-sort.html",
+          "source": "CP-Algorithms",
+          "summary": "Order tasks so that every requirement comes first, with short code.",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m03-i03-graph-pathfinding-toolkit",
+      "moduleOrder": 3,
+      "itemOrder": 5,
+      "title": "Graph Pathfinding Toolkit",
+      "resources": [
+        {
+          "title": "Graph Cheatsheet",
+          "url": "https://www.techinterviewhandbook.org/algorithms/graph/",
+          "source": "Tech Interview Handbook",
+          "summary": "Ways to store a graph, search templates and special cases.",
+          "type": "guide"
+        },
+        {
+          "title": "Topological Sort",
+          "url": "https://usaco.guide/gold/toposort",
+          "source": "USACO Guide",
+          "summary": "Both ways to sort a graph of requirements, and how a cycle shows up.",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m03-i04-trees-graphs-practice-set",
+      "moduleOrder": 3,
+      "itemOrder": 6,
+      "title": "Trees & Graphs Practice Set",
+      "resources": [
+        {
+          "title": "Tree Cheatsheet",
+          "url": "https://www.techinterviewhandbook.org/algorithms/tree/",
+          "source": "Tech Interview Handbook",
+          "summary": "Terms, traversals, common routines and special cases of tree questions.",
+          "type": "guide"
+        },
+        {
+          "title": "Graph Cheatsheet",
+          "url": "https://www.techinterviewhandbook.org/algorithms/graph/",
+          "source": "Tech Interview Handbook",
+          "summary": "Ways to store a graph, search templates and special cases.",
+          "type": "guide"
         }
       ]
     },
@@ -140,40 +316,106 @@
       "title": "Class 06: Dynamic Programming Patterns",
       "resources": [
         {
-          "title": "CP-Algorithms: Graph, Tree & Dynamic Programming Guides",
-          "url": "https://cp-algorithms.com/",
-          "source": "CP-Algorithms",
-          "summary": "Mathematically rigorous algorithm articles with proofs and clean C++/Python implementations.",
+          "title": "Introduction to DP",
+          "url": "https://usaco.guide/gold/intro-dp",
+          "source": "USACO Guide",
+          "summary": "First states and transitions, forward and backward, with an example problem.",
           "type": "guide"
         },
         {
-          "title": "C Standard Library & Core Language Reference",
-          "url": "https://en.cppreference.com/w/c",
-          "source": "cppreference",
-          "summary": "Complete technical reference for C memory management, pointers, structs, and standard library functions.",
-          "type": "docs"
+          "title": "Paths on Grids",
+          "url": "https://usaco.guide/gold/paths-grids",
+          "source": "USACO Guide",
+          "summary": "Count paths in a grid and find a longest common subsequence.",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m04-i01-practice-turn-a-forgetful-recursion-into-a-table",
+      "moduleOrder": 4,
+      "itemOrder": 2,
+      "title": "Practice 06: Turn a forgetful recursion into a table",
+      "resources": [
+        {
+          "title": "Introduction to DP",
+          "url": "https://usaco.guide/gold/intro-dp",
+          "source": "USACO Guide",
+          "summary": "First states and transitions, forward and backward, with an example problem.",
+          "type": "guide"
+        },
+        {
+          "title": "Dynamic Programming Cheatsheet",
+          "url": "https://www.techinterviewhandbook.org/algorithms/dynamic-programming/",
+          "source": "Tech Interview Handbook",
+          "summary": "How to recognise the topic, with a short list of questions worth doing.",
+          "type": "guide"
         }
       ]
     },
     {
       "itemKey": "m04-i02-class-07-greedy-backtracking-interview-synthesis",
       "moduleOrder": 4,
-      "itemOrder": 2,
+      "itemOrder": 3,
       "title": "Class 07: Greedy, Backtracking & Interview Synthesis",
       "resources": [
         {
-          "title": "VisuAlgo: Interactive Data Structure & Algorithm Visualizations",
-          "url": "https://visualgo.net/en",
-          "source": "VisuAlgo",
-          "summary": "Visual step-by-step trace tool for sorting, BSTs, heaps, shortest paths, and recursion trees.",
+          "title": "Greedy Algorithms with Sorting",
+          "url": "https://usaco.guide/silver/greedy-sorting",
+          "source": "USACO Guide",
+          "summary": "Scheduling and other tasks where sorting first makes a simple rule correct.",
           "type": "guide"
         },
         {
-          "title": "C Standard Library & Core Language Reference",
-          "url": "https://en.cppreference.com/w/c",
-          "source": "cppreference",
-          "summary": "Complete technical reference for C memory management, pointers, structs, and standard library functions.",
-          "type": "docs"
+          "title": "Complete Search with Recursion",
+          "url": "https://usaco.guide/bronze/complete-rec",
+          "source": "USACO Guide",
+          "summary": "Subsets, permutations and the queens problem by careful trying.",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m04-i03-dp-backtracking-practice-set",
+      "moduleOrder": 4,
+      "itemOrder": 4,
+      "title": "DP & Backtracking Practice Set",
+      "resources": [
+        {
+          "title": "Dynamic Programming Cheatsheet",
+          "url": "https://www.techinterviewhandbook.org/algorithms/dynamic-programming/",
+          "source": "Tech Interview Handbook",
+          "summary": "How to recognise the topic, with a short list of questions worth doing.",
+          "type": "guide"
+        },
+        {
+          "title": "Complete Search with Recursion",
+          "url": "https://usaco.guide/bronze/complete-rec",
+          "source": "USACO Guide",
+          "summary": "Subsets, permutations and the queens problem by careful trying.",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m04-i05-final-capstone-dsa-interview-portfolio",
+      "moduleOrder": 4,
+      "itemOrder": 6,
+      "title": "Final Capstone: DSA Interview Portfolio",
+      "resources": [
+        {
+          "title": "Coding Interview Cheatsheet",
+          "url": "https://www.techinterviewhandbook.org/coding-interview-cheatsheet/",
+          "source": "Tech Interview Handbook",
+          "summary": "What to do and say before, during and after a coding interview.",
+          "type": "guide"
+        },
+        {
+          "title": "Dynamic Programming Cheatsheet",
+          "url": "https://www.techinterviewhandbook.org/algorithms/dynamic-programming/",
+          "source": "Tech Interview Handbook",
+          "summary": "How to recognise the topic, with a short list of questions worth doing.",
+          "type": "guide"
         }
       ]
     }

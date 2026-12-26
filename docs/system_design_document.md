@@ -24,7 +24,7 @@ PL Academy uses a **Modular Monolith + Async Worker** architecture built in **10
   * **Global Protection Layer (`GlobalIntegrityGuard`):** Mounted in `src/app/layout.tsx`. Inside protected content (`data-protected-content="true"`, the classroom) it shows the learner's email as a watermark, covers the page when it loses focus, and blocks copy, paste and right-click. Copy and paste stay allowed everywhere else and inside `data-allow-copy="true"` regions (**Assignment submission boxes**, **Keep Notes**, reading links and plugins).
   * **Custom Error Boundary (`not-found.tsx`):** Animated boiling beaker 404 page with horizontal `PL` monogram, animated water waves, and **"Go to Home Page"** CTA.
 * **Database Layer:** **PostgreSQL** (Neon on the live site) with **Drizzle ORM** (`30` tables, NanoID `text` primary keys).
-* **Async Background Workers (Inngest):** Two-pass Curriculum Engine (reading public view-only Google Drive/Docs links ephemerally + assembling classes from several YouTube parts + optional Missions/Dual-Track/Bonus Electives) and daily `03:00 UTC` dead-link audit cron.
+* **Async Background Workers (Inngest):** Two-pass Curriculum Engine (reading public view-only Google Drive/Docs links ephemerally + assembling classes from several YouTube parts + optional Missions/Dual-Track/Bonus Electives). The nightly video check at `03:00 UTC` runs with Vercel Cron, and with Inngest when its keys are set.
 * **Zero-Storage Ephemeral Design:** Zero binary uploads (Google Drive/Docs links only), on-the-fly certificate PDFs (`@react-pdf/renderer`), and client-only 1-hour TTL for Professor Tou chat.
 
 ---
@@ -37,7 +37,7 @@ PL Academy uses a **Modular Monolith + Async Worker** architecture built in **10
 | **2** | **Curriculum Hierarchy** | **Course → `missions` (opt.) → `modules` → `module_items` → `class_videos`** | Supports simple 3-module courses and 6-month bootcamp hierarchies (Missions, Dual-Track branches, Conceptual Sessions, Bonus Electives). |
 | **3** | **Content Feed Separation** | **`/news` + `/blog` with two isolated tabs + `/blog/[slug]`** | Keeps automated Daily News, Admin articles, and Student articles strictly separated with zero cross-mixing and dedicated full-article detail pages. |
 | **4** | **Global Integrity Scope** | **Whole-Web Guard, Copy Block Only in the Classroom** | Protects videos, insights, and quiz prompts (`PrintScreen`, focus-blur, watermark, copy block) while allowing copy/paste in Assignment submission boxes, Daily News/Blogs, and utility inputs. |
-| **5** | **Pacing & Drip Schedule** | **Day 1 Instant · Day 2+ 9:00 PM Computed On-Read** | Computed dynamically in learner's timezone (`-2h` or `-3h` when 20 Gems redeemed). Zero per-user cron jobs. Homework keeps the next lesson closed until an admin approves it. |
+| **5** | **Pacing & Drip Schedule** | **Five Evenings at 9:00 PM, Two Rest Days, Computed On-Read** | Computed dynamically in learner's timezone (`-2h` or `-3h` when 20 Gems redeemed). Zero per-user cron jobs. Homework is optional and closes nothing. A project or capstone has to be handed in before the next lesson opens. |
 | **6** | **Enrollment Focus Cap** | **Max 3 Active Courses, No Student Cancel** | Transactionally enforced on enroll. A learner frees a slot by finishing a course. Bonus Elective modules and courses with full access never count toward the 3-course cap. Admins have no limit. |
 | **7** | **BYOK API Key Storage** | **Client-Only (`sessionStorage` + HTTPS Headers)** | Zero user API keys stored in PostgreSQL. The key is cleared at logout and when the tab closes. |
 | **8** | **Opt-In Plugin Loading** | **Strict Lazy Plugin Registry (`next/dynamic`)** | Heavy tools (`dsa_visualizer`, `monaco`, `excalidraw`) only bundle/mount on courses that enable them. |
@@ -66,15 +66,15 @@ PL Academy uses a **Modular Monolith + Async Worker** architecture built in **10
   * Right Syllabus Rail, Keep Notes, and Professor Tou drawer are temporarily locked.
   * `visibilitychange` and `window.blur` immediately call `POST /api/quizzes/attempts/[id]/terminate` (+10-minute cooldown).
 
-### D. Day 1 Instant + Day 2+ 9:00 PM Drip & 20-Gem Early Unlock
+### D. Five Classes, Two Rest Days, 9:00 PM Drip & 20-Gem Early Unlock
 * Class 1 of Module 1 unlocks immediately on enrollment.
-* Class `k >= 2` unlocks at `21:00` local time (`-2h` or `-3h` if 20 Gems redeemed via atomic `POST /api/gems/redeem-early-access`).
-* Homework directly after a class keeps every later lesson closed until an admin approves it. A module quiz keeps the next module closed until the learner passes it. Bonus electives ignore the quiz lock.
+* Class `k >= 2` unlocks at `21:00` local time (`-2h` or `-3h` if 20 Gems redeemed via atomic `POST /api/gems/redeem-early-access`). After every fifth class come two days without a new class (`src/lib/class-rhythm.ts`): class 6 opens 7 days after class 1.
+* Homework never closes a lesson. A project or capstone keeps the lessons after it closed until it is handed in. A module quiz keeps the next module closed until the learner passes it. Bonus electives ignore the quiz lock.
 * **Full access** (an admin account, or `enrollments.full_access_at`) skips all of these locks. `getWorkspace` and `getItemSchedule` still compute the nightly time, because it decides whether a class counts as on time.
-* Completing today's class within 24h logs `completed_on_time = true`, increments `current_streak`, and credits `+10 Gems`. Passing a Module Quiz (`>= 90%`) credits `+25 Gems` and unlocks the next module.
+* Completing a class before the next one opens logs `completed_on_time = true`, increments `current_streak` (rest days don't break it), and credits `+10 Gems`. Passing a Module Quiz (`>= 90%`) credits `+25 Gems` and unlocks the next module.
 
 ### E. Daily Dead-Link Audit & On-The-Fly Certificates
-* Inngest daily cron (`0 3 * * *`) checks all `class_videos.youtube_video_id` records, marks unavailable ones as `broken` and returning ones as `active`, and keeps up to 3 replacement suggestions for the admin. New suggestions need YouTube searches, which are switched off on the live site (`YOUTUBE_SEARCH_BUDGET=0`).
+* Vercel Cron (`0 3 * * *`, `/api/cron/video-check`) checks all `class_videos.youtube_video_id` records, marks unavailable ones as `broken` and returning ones as `active`, and keeps up to 3 replacement suggestions for the admin. New suggestions need YouTube searches, which are switched off on the live site (`YOUTUBE_SEARCH_BUDGET=0`).
 * Certificates render on-the-fly via `GET /api/certificates/[trackingNo]/pdf` with small corner QR code, Islamic geometric girih watermark, Tracking Number, and dual signatures (**Professor YT**, **Professor Tou**), verified publicly at `/verify/[trackingNo]`.
 * A certificate is issued when all required classes are complete, every quiz is passed with at least 90%, and all module projects and the one final capstone are approved. Bonus electives and the other branch don't count.
 

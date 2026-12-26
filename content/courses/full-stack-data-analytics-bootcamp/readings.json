@@ -8,40 +8,84 @@
       "title": "Class 01: Excel Formulas, Pivot Tables & Statistical Summaries",
       "resources": [
         {
-          "title": "PostgreSQL Tutorial: Tables, Keys & Core SQL Syntax",
-          "url": "https://www.postgresql.org/docs/current/tutorial-sql.html",
-          "source": "PostgreSQL Docs",
-          "summary": "Official step-by-step SQL introduction covering tables, primary/foreign keys, views, and joins.",
+          "title": "Create a PivotTable to Analyze Worksheet Data",
+          "url": "https://support.microsoft.com/en-us/excel/get-started/create-a-pivottable-to-analyze-worksheet-data",
+          "source": "Microsoft Support",
+          "summary": "From a clean table to a first PivotTable, with the rules the source data must follow.",
           "type": "docs"
         },
         {
-          "title": "Storytelling with Data: Effective Charts & Executive Reports",
-          "url": "https://www.storytellingwithdata.com/blog",
-          "source": "Storytelling with Data",
-          "summary": "Practical editorial essays on removing visual clutter, choosing right chart encodings, and framing KPIs.",
-          "type": "blog"
+          "title": "XLOOKUP Function",
+          "url": "https://support.microsoft.com/en-us/excel/functions/xlookup-function",
+          "source": "Microsoft Support",
+          "summary": "Syntax and worked examples for looking up values in any direction.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m01-i01-practice-answer-four-questions-from-700-sales-rows",
+      "moduleOrder": 1,
+      "itemOrder": 2,
+      "title": "Practice 01: Answer four questions from 700 sales rows",
+      "resources": [
+        {
+          "title": "Download the Financial Sample Excel Workbook for Power BI",
+          "url": "https://learn.microsoft.com/en-us/power-bi/create-reports/sample-financial-download",
+          "source": "Microsoft Learn",
+          "summary": "A free Excel table with sales, costs and profit by segment, country and product.",
+          "type": "docs"
+        },
+        {
+          "title": "Create a PivotTable to Analyze Worksheet Data",
+          "url": "https://support.microsoft.com/en-us/excel/get-started/create-a-pivottable-to-analyze-worksheet-data",
+          "source": "Microsoft Support",
+          "summary": "From a clean table to a first PivotTable, with the rules the source data must follow.",
+          "type": "docs"
         }
       ]
     },
     {
       "itemKey": "m01-i02-class-02-excel-data-cleaning-scenario-modeling",
       "moduleOrder": 1,
-      "itemOrder": 2,
+      "itemOrder": 3,
       "title": "Class 02: Excel Data Cleaning & Scenario Modeling",
       "resources": [
         {
-          "title": "CFI Financial Modeling & FP&A Best Practices",
-          "url": "https://corporatefinanceinstitute.com/resources/financial-modeling/",
-          "source": "Corporate Finance Institute",
-          "summary": "Practical corporate finance articles on driver-based forecasting, three-statement linking, and model auditing.",
-          "type": "blog"
+          "title": "Top Ten Ways to Clean Your Data",
+          "url": "https://support.microsoft.com/en-us/excel/top-ten-ways-to-clean-your-data",
+          "source": "Microsoft Support",
+          "summary": "Duplicates, extra spaces, text case, numbers stored as text and wrong dates.",
+          "type": "guide"
         },
         {
-          "title": "Microsoft Learn: Power Query Data Preparation & Transformations",
-          "url": "https://learn.microsoft.com/en-us/power-query/power-query-what-is-power-query",
-          "source": "Microsoft Learn",
-          "summary": "Official guide for repeatable ETL shaping, merging tables, unpivoting columns, and query folding.",
+          "title": "Introduction to What-If Analysis",
+          "url": "https://support.microsoft.com/en-us/excel/introduction-to-what-if-analysis",
+          "source": "Microsoft Support",
+          "summary": "Scenarios, Goal Seek and data tables, and when to use which.",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m01-i03-build-a-sales-summary-workbook",
+      "moduleOrder": 1,
+      "itemOrder": 4,
+      "title": "Build a Sales Summary Workbook",
+      "resources": [
+        {
+          "title": "Online Retail",
+          "url": "https://archive.ics.uci.edu/dataset/352/online+retail",
+          "source": "UCI Machine Learning Repository",
+          "summary": "About 540,000 real sales lines of a British online shop, free to use, with cancellations.",
           "type": "docs"
+        },
+        {
+          "title": "Top Ten Ways to Clean Your Data",
+          "url": "https://support.microsoft.com/en-us/excel/top-ten-ways-to-clean-your-data",
+          "source": "Microsoft Support",
+          "summary": "Duplicates, extra spaces, text case, numbers stored as text and wrong dates.",
+          "type": "guide"
         }
       ]
     },
@@ -52,17 +96,39 @@
       "title": "Class 03: Power BI Data Models & DAX Measures",
       "resources": [
         {
-          "title": "Microsoft Learn: Understand Star Schema & Power BI Modeling",
+          "title": "Understand Star Schema and the Importance for Power BI",
           "url": "https://learn.microsoft.com/en-us/power-bi/guidance/star-schema",
           "source": "Microsoft Learn",
-          "summary": "Official Microsoft architecture guide explaining fact tables, dimensions, cardinality, and filter propagation.",
+          "summary": "What dimension and fact tables do in a Power BI model, with common design cases.",
           "type": "docs"
         },
         {
-          "title": "PostgreSQL Tutorial: Tables, Keys & Core SQL Syntax",
-          "url": "https://www.postgresql.org/docs/current/tutorial-sql.html",
-          "source": "PostgreSQL Docs",
-          "summary": "Official step-by-step SQL introduction covering tables, primary/foreign keys, views, and joins.",
+          "title": "Tutorial: Create Your Own Measures in Power BI Desktop",
+          "url": "https://learn.microsoft.com/en-us/power-bi/transform-model/desktop-tutorial-create-measures",
+          "source": "Microsoft Learn",
+          "summary": "Build net sales and other DAX measures on a sample file, step by step.",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m02-i01-practice-model-a-shop-chain-and-hide-what-others-may-not-see",
+      "moduleOrder": 2,
+      "itemOrder": 2,
+      "title": "Practice 03: Model a shop chain and hide what others may not see",
+      "resources": [
+        {
+          "title": "Contoso Data Generator V2: Data",
+          "url": "https://github.com/sql-bi/Contoso-Data-Generator-V2-Data/releases/tag/ready-to-use-data-2024",
+          "source": "SQLBI on GitHub",
+          "summary": "Free sales data of an invented shop as CSV, Parquet or Power BI files in several sizes.",
+          "type": "docs"
+        },
+        {
+          "title": "Row-Level Security (RLS) with Power BI",
+          "url": "https://learn.microsoft.com/en-us/fabric/security/service-admin-row-level-security",
+          "source": "Microsoft Learn",
+          "summary": "Define roles with DAX filters in Power BI Desktop and test them with View as.",
           "type": "docs"
         }
       ]
@@ -70,21 +136,43 @@
     {
       "itemKey": "m02-i02-conceptual-deep-dive-designing-executive-dashboards",
       "moduleOrder": 2,
-      "itemOrder": 2,
+      "itemOrder": 3,
       "title": "Conceptual Deep Dive: Designing Executive Dashboards",
       "resources": [
         {
-          "title": "Storytelling with Data: Effective Charts & Executive Reports",
-          "url": "https://www.storytellingwithdata.com/blog",
-          "source": "Storytelling with Data",
-          "summary": "Practical editorial essays on removing visual clutter, choosing right chart encodings, and framing KPIs.",
-          "type": "blog"
+          "title": "Tips for Designing a Great Power BI Dashboard",
+          "url": "https://learn.microsoft.com/en-us/power-bi/create-reports/service-dashboards-design-tips",
+          "source": "Microsoft Learn",
+          "summary": "Think of the audience, keep to one screen, and give the main number the best place.",
+          "type": "guide"
         },
         {
-          "title": "PostgreSQL Tutorial: Tables, Keys & Core SQL Syntax",
-          "url": "https://www.postgresql.org/docs/current/tutorial-sql.html",
-          "source": "PostgreSQL Docs",
-          "summary": "Official step-by-step SQL introduction covering tables, primary/foreign keys, views, and joins.",
+          "title": "Dashboards: Making Charts and Graphs Easier to Understand",
+          "url": "https://www.nngroup.com/articles/dashboards-preattentive/",
+          "source": "Nielsen Norman Group",
+          "summary": "Why length and position are read faster than angle, area and color.",
+          "type": "blog"
+        }
+      ]
+    },
+    {
+      "itemKey": "m02-i03-build-an-interactive-retail-dashboard",
+      "moduleOrder": 2,
+      "itemOrder": 4,
+      "title": "Build an Interactive Retail Dashboard",
+      "resources": [
+        {
+          "title": "Drillthrough in Power BI Reports",
+          "url": "https://learn.microsoft.com/en-us/power-bi/create-reports/desktop-drillthrough",
+          "source": "Microsoft Learn",
+          "summary": "How to jump from a summary page to a detail page that keeps the filter.",
+          "type": "docs"
+        },
+        {
+          "title": "Retail Analysis Sample for Power BI",
+          "url": "https://learn.microsoft.com/en-us/power-bi/create-reports/sample-retail-analysis",
+          "source": "Microsoft Learn",
+          "summary": "A finished report on store sales to download, click through and compare with yours.",
           "type": "docs"
         }
       ]
@@ -96,17 +184,39 @@
       "title": "Class 04: SQL Joins, Aggregations & CTEs",
       "resources": [
         {
-          "title": "PostgreSQL Official Tutorial & SQL Query Guide",
-          "url": "https://www.postgresql.org/docs/current/queries.html",
-          "source": "PostgreSQL Docs",
-          "summary": "Official PostgreSQL reference on joins, grouping, filtering, subqueries, and relational design.",
+          "title": "Joins Between Tables",
+          "url": "https://www.postgresql.org/docs/current/tutorial-join.html",
+          "source": "PostgreSQL Documentation",
+          "summary": "Inner and outer joins on two small weather tables.",
           "type": "docs"
         },
         {
-          "title": "PostgreSQL Tutorial: Tables, Keys & Core SQL Syntax",
-          "url": "https://www.postgresql.org/docs/current/tutorial-sql.html",
-          "source": "PostgreSQL Docs",
-          "summary": "Official step-by-step SQL introduction covering tables, primary/foreign keys, views, and joins.",
+          "title": "WITH Queries (Common Table Expressions)",
+          "url": "https://www.postgresql.org/docs/current/queries-with.html",
+          "source": "PostgreSQL Documentation",
+          "summary": "How to split a long query into named steps, with simple and recursive examples.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m03-i01-practice-find-the-gaps-and-the-double-counts",
+      "moduleOrder": 3,
+      "itemOrder": 2,
+      "title": "Practice 04: Find the gaps and the double counts",
+      "resources": [
+        {
+          "title": "Northwind Database for Postgres",
+          "url": "https://github.com/pthom/northwind_psql",
+          "source": "GitHub, pthom",
+          "summary": "One SQL file that creates a small trading company with customers, products and orders.",
+          "type": "docs"
+        },
+        {
+          "title": "Subquery Expressions",
+          "url": "https://www.postgresql.org/docs/current/functions-subquery.html",
+          "source": "PostgreSQL Documentation",
+          "summary": "EXISTS, IN and NOT IN, and what NULL does to a NOT IN.",
           "type": "docs"
         }
       ]
@@ -114,21 +224,65 @@
     {
       "itemKey": "m03-i02-class-05-postgresql-window-functions-query-performance",
       "moduleOrder": 3,
-      "itemOrder": 2,
+      "itemOrder": 3,
       "title": "Class 05: PostgreSQL Window Functions & Query Performance",
       "resources": [
         {
-          "title": "PostgreSQL Official Tutorial & SQL Query Guide",
-          "url": "https://www.postgresql.org/docs/current/queries.html",
-          "source": "PostgreSQL Docs",
-          "summary": "Official PostgreSQL reference on joins, grouping, filtering, subqueries, and relational design.",
+          "title": "Window Functions",
+          "url": "https://www.postgresql.org/docs/current/tutorial-window.html",
+          "source": "PostgreSQL Documentation",
+          "summary": "Averages, ranks and running sums next to each row of an employee table.",
           "type": "docs"
         },
         {
-          "title": "PostgreSQL Tutorial: Tables, Keys & Core SQL Syntax",
-          "url": "https://www.postgresql.org/docs/current/tutorial-sql.html",
-          "source": "PostgreSQL Docs",
-          "summary": "Official step-by-step SQL introduction covering tables, primary/foreign keys, views, and joins.",
+          "title": "Using EXPLAIN",
+          "url": "https://www.postgresql.org/docs/current/using-explain.html",
+          "source": "PostgreSQL Documentation",
+          "summary": "How to read a query plan: scans, joins, estimated cost and real time.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m03-i03-write-a-cohort-retention-query-pack",
+      "moduleOrder": 3,
+      "itemOrder": 4,
+      "title": "Write a Cohort Retention Query Pack",
+      "resources": [
+        {
+          "title": "Online Retail",
+          "url": "https://archive.ics.uci.edu/dataset/352/online+retail",
+          "source": "UCI Machine Learning Repository",
+          "summary": "About 540,000 real sales lines of a British online shop, free to use, with cancellations.",
+          "type": "docs"
+        },
+        {
+          "title": "Window Functions",
+          "url": "https://www.postgresql.org/docs/current/tutorial-window.html",
+          "source": "PostgreSQL Documentation",
+          "summary": "Averages, ranks and running sums next to each row of an employee table.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m03-i04-postgresql-analytics-warehouse-project",
+      "moduleOrder": 3,
+      "itemOrder": 5,
+      "title": "PostgreSQL Analytics Warehouse Project",
+      "resources": [
+        {
+          "title": "Contoso Data Generator V2: Data",
+          "url": "https://github.com/sql-bi/Contoso-Data-Generator-V2-Data/releases/tag/ready-to-use-data-2024",
+          "source": "SQLBI on GitHub",
+          "summary": "Free sales data of an invented shop as CSV, Parquet or Power BI files in several sizes.",
+          "type": "docs"
+        },
+        {
+          "title": "COPY",
+          "url": "https://www.postgresql.org/docs/current/sql-copy.html",
+          "source": "PostgreSQL Documentation",
+          "summary": "Load a CSV file into a table and write a query result back to a file.",
           "type": "docs"
         }
       ]
@@ -140,17 +294,39 @@
       "title": "Class 06: Python Pandas EDA Workflow",
       "resources": [
         {
-          "title": "Pandas Official User Guide: Grouping, Reshaping & Time Series",
-          "url": "https://pandas.pydata.org/docs/user_guide/index.html",
-          "source": "Pandas Docs",
-          "summary": "Official Python DataFrame documentation for vectorized transforms, missing data, groupby, and merges.",
+          "title": "10 Minutes to pandas",
+          "url": "https://pandas.pydata.org/docs/user_guide/10min.html",
+          "source": "pandas Documentation",
+          "summary": "A short tour: create, inspect, select, group, merge and plot data.",
+          "type": "guide"
+        },
+        {
+          "title": "An Introduction to seaborn",
+          "url": "https://seaborn.pydata.org/tutorial/introduction.html",
+          "source": "seaborn Documentation",
+          "summary": "Statistical plots for relationships, distributions and categories with little code.",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m04-i01-practice-meet-344-penguins-and-one-misleading-trend",
+      "moduleOrder": 4,
+      "itemOrder": 2,
+      "title": "Practice 06: Meet 344 penguins and one misleading trend",
+      "resources": [
+        {
+          "title": "Data Repository for seaborn Examples",
+          "url": "https://github.com/mwaskom/seaborn-data",
+          "source": "GitHub, seaborn",
+          "summary": "Small CSV files such as penguins, tips and taxis for practising analysis.",
           "type": "docs"
         },
         {
-          "title": "Python Official Data Structures & Collections Reference",
-          "url": "https://docs.python.org/3/tutorial/datastructures.html",
-          "source": "Python Docs",
-          "summary": "Official reference for lists, dictionaries, sets, deques, heaps, and Pythonic iteration patterns.",
+          "title": "Group By: Split-Apply-Combine",
+          "url": "https://pandas.pydata.org/docs/user_guide/groupby.html",
+          "source": "pandas Documentation",
+          "summary": "Group rows, calculate one or several values per group and put the result together.",
           "type": "docs"
         }
       ]
@@ -158,21 +334,43 @@
     {
       "itemKey": "m04-i02-conceptual-deep-dive-from-raw-csv-to-validated-insight",
       "moduleOrder": 4,
-      "itemOrder": 2,
+      "itemOrder": 3,
       "title": "Conceptual Deep Dive: From Raw CSV to Validated Insight",
       "resources": [
         {
-          "title": "Pandas Official User Guide: Grouping, Reshaping & Time Series",
-          "url": "https://pandas.pydata.org/docs/user_guide/index.html",
-          "source": "Pandas Docs",
-          "summary": "Official Python DataFrame documentation for vectorized transforms, missing data, groupby, and merges.",
+          "title": "What Are Outliers in the Data?",
+          "url": "https://www.itl.nist.gov/div898/handbook/prc/section1/prc16.htm",
+          "source": "NIST/SEMATECH e-Handbook",
+          "summary": "How a box plot marks outliers, and why they should be examined before removal.",
           "type": "docs"
         },
         {
-          "title": "Python Official Data Structures & Collections Reference",
-          "url": "https://docs.python.org/3/tutorial/datastructures.html",
-          "source": "Python Docs",
-          "summary": "Official reference for lists, dictionaries, sets, deques, heaps, and Pythonic iteration patterns.",
+          "title": "Ten Simple Rules for Writing and Sharing Computational Analyses in Jupyter Notebooks",
+          "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1007007",
+          "source": "PLOS Computational Biology",
+          "summary": "Rules for notebooks that tell a story and that others can run again.",
+          "type": "blog"
+        }
+      ]
+    },
+    {
+      "itemKey": "m04-i03-complete-an-end-to-end-eda-notebook",
+      "moduleOrder": 4,
+      "itemOrder": 4,
+      "title": "Complete an End-to-End EDA Notebook",
+      "resources": [
+        {
+          "title": "Data Repository for seaborn Examples",
+          "url": "https://github.com/mwaskom/seaborn-data",
+          "source": "GitHub, seaborn",
+          "summary": "Small CSV files such as penguins, tips and taxis for practising analysis.",
+          "type": "docs"
+        },
+        {
+          "title": "NYC Taxi and Limousine Yellow Dataset",
+          "url": "https://learn.microsoft.com/en-us/azure/open-datasets/dataset-taxi-yellow",
+          "source": "Microsoft Learn",
+          "summary": "What every column of the New York taxi data means, including the rule for tips.",
           "type": "docs"
         }
       ]
@@ -184,18 +382,62 @@
       "title": "Class 07: Communicating Insights to Stakeholders",
       "resources": [
         {
-          "title": "Storytelling with Data: Effective Charts & Executive Reports",
-          "url": "https://www.storytellingwithdata.com/blog",
-          "source": "Storytelling with Data",
-          "summary": "Practical editorial essays on removing visual clutter, choosing right chart encodings, and framing KPIs.",
-          "type": "blog"
+          "title": "10.3 Effective Executive Summaries",
+          "url": "https://openstax.org/books/principles-data-science/pages/10-3-effective-executive-summaries",
+          "source": "OpenStax Principles of Data Science",
+          "summary": "What belongs in a short summary and how to turn a result into advice.",
+          "type": "guide"
         },
         {
-          "title": "PostgreSQL Tutorial: Tables, Keys & Core SQL Syntax",
-          "url": "https://www.postgresql.org/docs/current/tutorial-sql.html",
-          "source": "PostgreSQL Docs",
-          "summary": "Official step-by-step SQL introduction covering tables, primary/foreign keys, views, and joins.",
+          "title": "So What?",
+          "url": "https://www.storytellingwithdata.com/blog/2017/3/22/so-what",
+          "source": "storytelling with data",
+          "summary": "Why every chart needs its point in words, with one graph improved step by step.",
+          "type": "blog"
+        }
+      ]
+    },
+    {
+      "itemKey": "m05-i02-practice-write-the-half-page-that-decides-a-delivery-question",
+      "moduleOrder": 5,
+      "itemOrder": 3,
+      "title": "Practice 07: Write the half page that decides a delivery question",
+      "resources": [
+        {
+          "title": "10.3 Effective Executive Summaries",
+          "url": "https://openstax.org/books/principles-data-science/pages/10-3-effective-executive-summaries",
+          "source": "OpenStax Principles of Data Science",
+          "summary": "What belongs in a short summary and how to turn a result into advice.",
+          "type": "guide"
+        },
+        {
+          "title": "So What?",
+          "url": "https://www.storytellingwithdata.com/blog/2017/3/22/so-what",
+          "source": "storytelling with data",
+          "summary": "Why every chart needs its point in words, with one graph improved step by step.",
+          "type": "blog"
+        }
+      ]
+    },
+    {
+      "itemKey": "m05-i04-final-capstone-end-to-end-multi-tool-analytics-project",
+      "moduleOrder": 5,
+      "itemOrder": 5,
+      "title": "Final Capstone: End-to-End Multi-Tool Analytics Project",
+      "resources": [
+        {
+          "title": "Online Retail II",
+          "url": "https://archive.ics.uci.edu/dataset/502/online+retail+ii",
+          "source": "UCI Machine Learning Repository",
+          "summary": "Two years of sales lines from the same British online shop, more than a million rows.",
           "type": "docs"
+        },
+        {
+          "title": "2.4 Data Cleaning and Preprocessing",
+          "url": "https://openstax.org/books/principles-data-science/pages/2-4-data-cleaning-and-preprocessing",
+          "source": "OpenStax Principles of Data Science",
+          "summary": "Missing values, outliers, duplicates and formats, with the reasoning behind each choice.",
+          "type": "guide"
         }
       ]
     }

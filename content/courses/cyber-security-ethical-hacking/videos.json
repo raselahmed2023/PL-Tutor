@@ -488,7 +488,7 @@
     {
       "itemKey": "m01-i02-class-02-lab-setup-and-ai-basics",
       "moduleOrder": 1,
-      "itemOrder": 2,
+      "itemOrder": 3,
       "title": "Class 02: Lab Setup and AI Basics",
       "sourcing": {
         "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
@@ -1414,7 +1414,7 @@
     {
       "itemKey": "m02-i02-class-04-text-tools-and-windows-cli",
       "moduleOrder": 2,
-      "itemOrder": 2,
+      "itemOrder": 3,
       "title": "Class 04: Text Tools and Windows CLI",
       "sourcing": {
         "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
@@ -1950,7 +1950,7 @@
     {
       "itemKey": "m02-i04-class-05-networking-models-ip-and-dns",
       "moduleOrder": 2,
-      "itemOrder": 4,
+      "itemOrder": 5,
       "title": "Class 05: Networking Models, IP and DNS",
       "sourcing": {
         "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
@@ -2540,7 +2540,7 @@
     {
       "itemKey": "m02-i05-class-06-http-tls-and-packets",
       "moduleOrder": 2,
-      "itemOrder": 5,
+      "itemOrder": 7,
       "title": "Class 06: HTTP, TLS and Packets",
       "sourcing": {
         "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
@@ -3381,7 +3381,7 @@
     {
       "itemKey": "m03-i02-class-08-cloud-and-vps",
       "moduleOrder": 3,
-      "itemOrder": 2,
+      "itemOrder": 3,
       "title": "Class 08: Cloud and VPS",
       "sourcing": {
         "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
@@ -4152,7 +4152,7 @@
     {
       "itemKey": "m04-i02-class-10-python-for-networks",
       "moduleOrder": 4,
-      "itemOrder": 2,
+      "itemOrder": 3,
       "title": "Class 10: Python for Networks",
       "sourcing": {
         "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
@@ -4704,7 +4704,7 @@
     {
       "itemKey": "m04-i04-class-11-bash-and-logs",
       "moduleOrder": 4,
-      "itemOrder": 4,
+      "itemOrder": 5,
       "title": "Class 11: Bash and Logs",
       "sourcing": {
         "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
@@ -5209,7 +5209,7 @@
     {
       "itemKey": "m04-i05-class-12-sql-for-analysts",
       "moduleOrder": 4,
-      "itemOrder": 5,
+      "itemOrder": 7,
       "title": "Class 12: SQL for Analysts",
       "sourcing": {
         "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
@@ -5950,7 +5950,7 @@
     {
       "itemKey": "m05-i02-class-14-hardening-and-attacks",
       "moduleOrder": 5,
-      "itemOrder": 2,
+      "itemOrder": 3,
       "title": "Class 14: Hardening and Attacks",
       "sourcing": {
         "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
@@ -6233,7 +6233,7 @@
     {
       "itemKey": "m05-i03-class-15-scanning",
       "moduleOrder": 5,
-      "itemOrder": 3,
+      "itemOrder": 5,
       "title": "Class 15: Scanning",
       "sourcing": {
         "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
@@ -6587,7 +6587,7 @@
     {
       "itemKey": "m05-i04-class-16-scoring-and-findings",
       "moduleOrder": 5,
-      "itemOrder": 4,
+      "itemOrder": 7,
       "title": "Class 16: Scoring and Findings",
       "sourcing": {
         "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
@@ -7465,7 +7465,7 @@
     {
       "itemKey": "m06-i02-class-18-burp-suite-and-owasp",
       "moduleOrder": 6,
-      "itemOrder": 2,
+      "itemOrder": 3,
       "title": "Class 18: Burp Suite and OWASP",
       "sourcing": {
         "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
@@ -8114,7 +8114,7 @@
     {
       "itemKey": "m06-i03-class-19-sql-injection",
       "moduleOrder": 6,
-      "itemOrder": 3,
+      "itemOrder": 5,
       "title": "Class 19: SQL Injection",
       "sourcing": {
         "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
@@ -8458,7 +8458,7 @@
     {
       "itemKey": "m06-i04-class-20-command-injection-and-fixes",
       "moduleOrder": 6,
-      "itemOrder": 4,
+      "itemOrder": 7,
       "title": "Class 20: Command Injection and Fixes",
       "sourcing": {
         "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
@@ -8725,7 +8725,7 @@
     {
       "itemKey": "m06-i06-class-21-xss-csrf-csp",
       "moduleOrder": 6,
-      "itemOrder": 6,
+      "itemOrder": 9,
       "title": "Class 21: XSS, CSRF, CSP",
       "sourcing": {
         "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
@@ -9009,7 +9009,7 @@
     {
       "itemKey": "m06-i07-class-22-javascript-analysis",
       "moduleOrder": 6,
-      "itemOrder": 7,
+      "itemOrder": 11,
       "title": "Class 22: JavaScript Analysis",
       "sourcing": {
         "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
@@ -9507,7 +9507,7 @@
     {
       "itemKey": "m06-i09-class-23-broken-access-control-auth-and-idor",
       "moduleOrder": 6,
-      "itemOrder": 9,
+      "itemOrder": 13,
       "title": "Class 23: Broken Access Control, Auth and IDOR",
       "sourcing": {
         "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
@@ -10119,7 +10119,7 @@
     {
       "itemKey": "m06-i10-class-24-ssrf-file-upload-and-deserialization",
       "moduleOrder": 6,
-      "itemOrder": 10,
+      "itemOrder": 15,
       "title": "Class 24: SSRF, File Upload and Deserialization",
       "sourcing": {
         "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
@@ -10565,7 +10565,7 @@
     {
       "itemKey": "m06-i11-class-25-api-security-jwt-and-rate-limit-attacks",
       "moduleOrder": 6,
-      "itemOrder": 11,
+      "itemOrder": 17,
       "title": "Class 25: API Security, JWT and Rate-Limit Attacks",
       "sourcing": {
         "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
@@ -11060,7 +11060,7 @@
     {
       "itemKey": "m06-i12-class-26-owasp-patch-verification-and-secure-code-review",
       "moduleOrder": 6,
-      "itemOrder": 12,
+      "itemOrder": 19,
       "title": "Class 26: OWASP Patch Verification and Secure Code Review",
       "sourcing": {
         "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
@@ -11909,7 +11909,7 @@
     {
       "itemKey": "m07-i02-class-28-reports-and-checkpoint",
       "moduleOrder": 7,
-      "itemOrder": 2,
+      "itemOrder": 3,
       "title": "Class 28: Reports and Checkpoint",
       "sourcing": {
         "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
@@ -12773,7 +12773,7 @@
     {
       "itemKey": "m08-i02-class-30-metasploit-and-evidence",
       "moduleOrder": 8,
-      "itemOrder": 2,
+      "itemOrder": 3,
       "title": "Class 30: Metasploit and Evidence",
       "sourcing": {
         "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
@@ -13254,7 +13254,7 @@
     {
       "itemKey": "m08-i03-class-31-password-cracking",
       "moduleOrder": 8,
-      "itemOrder": 3,
+      "itemOrder": 5,
       "title": "Class 31: Password Cracking",
       "sourcing": {
         "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
@@ -13680,7 +13680,7 @@
     {
       "itemKey": "m08-i05-class-32-privilege-escalation",
       "moduleOrder": 8,
-      "itemOrder": 5,
+      "itemOrder": 7,
       "title": "Class 32: Privilege Escalation",
       "sourcing": {
         "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
@@ -14240,7 +14240,7 @@
     {
       "itemKey": "m08-i06-class-33-the-engagement",
       "moduleOrder": 8,
-      "itemOrder": 6,
+      "itemOrder": 9,
       "title": "Class 33: The Engagement",
       "sourcing": {
         "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
@@ -14752,7 +14752,7 @@
     {
       "itemKey": "m08-i07-class-34-the-report",
       "moduleOrder": 8,
-      "itemOrder": 7,
+      "itemOrder": 11,
       "title": "Class 34: The Report",
       "sourcing": {
         "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
@@ -15465,7 +15465,7 @@
     {
       "itemKey": "m09-i02-class-36-detection-and-triage",
       "moduleOrder": 9,
-      "itemOrder": 2,
+      "itemOrder": 3,
       "title": "Class 36: Detection and Triage",
       "sourcing": {
         "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
@@ -16125,7 +16125,7 @@
     {
       "itemKey": "m10-i02-class-38-purple-team",
       "moduleOrder": 10,
-      "itemOrder": 2,
+      "itemOrder": 3,
       "title": "Class 38: Purple Team",
       "sourcing": {
         "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
@@ -17110,7 +17110,7 @@
     {
       "itemKey": "m11-i02-class-40-cloud-misconfigurations",
       "moduleOrder": 11,
-      "itemOrder": 2,
+      "itemOrder": 3,
       "title": "Class 40: Cloud Misconfigurations",
       "sourcing": {
         "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
@@ -17602,7 +17602,7 @@
     {
       "itemKey": "m11-i03-class-41-design-and-review",
       "moduleOrder": 11,
-      "itemOrder": 3,
+      "itemOrder": 5,
       "title": "Class 41: Design and Review",
       "sourcing": {
         "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
@@ -17943,7 +17943,7 @@
     {
       "itemKey": "m11-i04-class-42-security-in-ci",
       "moduleOrder": 11,
-      "itemOrder": 4,
+      "itemOrder": 7,
       "title": "Class 42: Security in CI",
       "sourcing": {
         "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
@@ -19110,7 +19110,7 @@
     {
       "itemKey": "m12-i02-class-44-prompt-injection-and-defence",
       "moduleOrder": 12,
-      "itemOrder": 2,
+      "itemOrder": 3,
       "title": "Class 44: Prompt Injection and Defence",
       "sourcing": {
         "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
@@ -19519,7 +19519,7 @@
     {
       "itemKey": "m12-i03-class-45-agents-and-mcp",
       "moduleOrder": 12,
-      "itemOrder": 3,
+      "itemOrder": 5,
       "title": "Class 45: Agents and MCP",
       "sourcing": {
         "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
@@ -19845,7 +19845,7 @@
     {
       "itemKey": "m12-i04-class-46-artex-and-ai-written-code",
       "moduleOrder": 12,
-      "itemOrder": 4,
+      "itemOrder": 7,
       "title": "Class 46: ARTEX and AI-Written Code",
       "sourcing": {
         "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
@@ -20919,7 +20919,7 @@
     {
       "itemKey": "m13-i02-class-48-law-and-communication",
       "moduleOrder": 13,
-      "itemOrder": 2,
+      "itemOrder": 3,
       "title": "Class 48: Law and Communication",
       "sourcing": {
         "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
@@ -21387,7 +21387,7 @@
     {
       "itemKey": "m13-i03-class-49-portfolio-and-cv",
       "moduleOrder": 13,
-      "itemOrder": 3,
+      "itemOrder": 5,
       "title": "Class 49: Portfolio and CV",
       "sourcing": {
         "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
@@ -21914,7 +21914,7 @@
     {
       "itemKey": "m13-i04-class-50-interview-and-path",
       "moduleOrder": 13,
-      "itemOrder": 4,
+      "itemOrder": 7,
       "title": "Class 50: Interview and Path",
       "sourcing": {
         "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",
@@ -22512,7 +22512,7 @@
     {
       "itemKey": "m14-i02-class-52-review-and-next-steps",
       "moduleOrder": 14,
-      "itemOrder": 2,
+      "itemOrder": 3,
       "title": "Class 52: Review and Next Steps",
       "sourcing": {
         "reason": "Split into parts by outline point. Confirm teaching quality and coverage.",

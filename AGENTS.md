@@ -15,7 +15,7 @@ Before creating or modifying any code, always review the specification documents
 - **Auth:** Better Auth (Google, GitHub, Facebook OAuth + Signed JWT Cookie Cache)
 - **Database:** PostgreSQL (Neon / Supabase / embedded local PG) + Drizzle ORM
 - **AI & Voice:** Vercel AI SDK (Gemini, OpenAI, Anthropic with client-only BYOK headers) + Gemini Multimodal Live API
-- **Background Jobs & Email:** Inngest (async course generation & daily `03:00 UTC` dead-link cron) + Resend (Welcome Emails)
+- **Background Jobs & Email:** Inngest (async course generation), Vercel Cron (nightly video check at `03:00 UTC`, `/api/cron/video-check`) + Resend (Welcome Emails)
 
 ### Global Quality-First & Topic-Discussion-First YouTube Sourcing Policy
 - Treat **Hindi, English, and Bangla** as equal eligible high-quality pools; never force any single language as a rigid primary tier for general courses (Bangla-medium language courses `PL-ARA-101`, `PL-CHN-101`, and `PL-TUR-101` prioritize Bangla explanations).
@@ -53,8 +53,9 @@ Before creating or modifying any code, always review the specification documents
    - **Detailed Blog Pages (`/blog/[slug]`):** Full article view with tags, copyable share link, a like button (one like per signed-in reader), and authenticated comments thread (Admin permanent delete capability). Feed cards show the like and comment counts.
 
 5. **Full-Width Animated Minimalist Roadmap (`/roadmap/[slug]`):**
-   - Render a centered full-width `roadmap.sh`-style vertical spine & alternating branch pills (`max-width: 1160px`) with GPU-accelerated SVG connector animations (`prefers-reduced-motion` respected), header `EnrollButton`, and a subtle footer link (`Suggest a better video or improve this roadmap on GitHub →`) pointing to `content/courses/<slug>`. No right-side `StageInspector` drawer.
-   - The heading `Built for structured mastery` belongs only to courses with "Mastery" in their title. Every other course uses `What you get`.
+   - Render a centered full-width `roadmap.sh`-style vertical spine & alternating branch pills (`max-width: 1160px`) with GPU-accelerated SVG connector animations (`prefers-reduced-motion` respected) and a header `EnrollButton`. The GitHub repository is linked once, in the page footer (`Source on GitHub`). No right-side `StageInspector` drawer.
+   - The heading `Built for structured mastery` belongs only to courses with "Mastery" in their title. Every other course uses `What you get`. The language courses (Arabic, Chinese, Turkish, English) show neither, because they aren't job programs.
+   - Never name a course length (days, weeks or months) in titles, summaries or pages. Titles count classes (`Class 01: …`).
 
 6. **Unified Inline Workspace (`/courses/[slug]` — No Separate `/arena` Page):**
    - **Distraction-Free YouTube Player:** Uses `controls=0&rel=0&modestbranding=1&iv_load_policy=3`, a custom React control bar, and an Obsidian Resume Overlay when `paused`/`ended` to mask native `"More videos"` recommendations.
@@ -69,7 +70,9 @@ Before creating or modifying any code, always review the specification documents
 8. **Strict 3-Active-Course Focus Cap (No Student Soft-Cancel):**
    - Enforce a maximum of **3 active enrolled courses** per learner (`Bonus Electives` excluded).
    - Student-initiated soft-cancel is disabled (`403 SOFT_CANCEL_DISABLED`). Learners must complete/finish one active course to free a slot before enrolling in a fourth course.
-   - **Full access:** An admin opens every published course with all lessons unlocked. In `/admin` → **Course Access** an admin can open one course completely for one person (`enrollments.full_access_at`). Such a course has no nightly wait, homework lock or quiz lock, and doesn't count toward the 3 courses. Quiz rules, homework review and certificate rules stay the same. Check it with `hasFullAccess` in `src/server/enrollment-service.ts`.
+   - **Full access:** An admin opens every published course with all lessons unlocked. In `/admin` → **Course Access** an admin can open one course completely for one person (`enrollments.full_access_at`). Such a course has no nightly wait, rest days, project lock or quiz lock, and doesn't count toward the 3 courses. Quiz rules, homework review and certificate rules stay the same. Check it with `hasFullAccess` in `src/server/enrollment-service.ts`.
+   - **Rhythm:** Classes open on five evenings in a row, then come two rest days without a new class (`src/lib/class-rhythm.ts`). Courses that started before `REST_DAYS_SINCE` keep every class that was already open. Gems can't open a class on a rest day.
+   - **Homework:** `optional_assignment` never locks anything and doesn't count toward progress. All of it approved gives the Hands-On Experience Badge. `module_project` and `final_capstone` are required: what follows them opens once they are handed in, and the certificate needs their approval.
 
 ---
 

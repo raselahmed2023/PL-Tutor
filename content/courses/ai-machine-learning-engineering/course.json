@@ -63,12 +63,12 @@
             "Regularization"
           ],
           "learningInsights": {
-            "whyLearn": "Class 01: Linear Algebra, Probability & Optimization for ML establishes why Vectors and matrices and Gradients and optimization matter in real professional work.",
+            "whyLearn": "You do not have to prove theorems, but you should be able to read a formula and see what it does to your data. Squared error, for example, lets one extreme value pull the whole model, and the math shows you why.",
             "practicalConnection": "Every model failure can be traced back to assumptions about features, loss, or optimization.",
             "applications": [
-              "Vectors and matrices in production or applied projects",
-              "Gradients and optimization in production or applied projects",
-              "Probability distributions in production or applied projects"
+              "Explain why a positive test for a rare disease is often a false alarm",
+              "Check on paper why two matrices do not multiply before you blame the library",
+              "Turn the loss formula of a paper into five lines of NumPy"
             ],
             "outcome": "Explain how vectors, gradients, probability and the loss function work together when a model learns."
           },
@@ -77,8 +77,41 @@
           "assignment": null
         },
         {
-          "key": "m01-i02-class-02-python-ml-pipelines-with-numpy-pandas-scikit-learn",
+          "key": "m01-i01-practice-do-four-calculations-that-every-model-depends-on",
           "orderIndex": 2,
+          "itemType": "assignment",
+          "title": "Practice 01: Do four calculations that every model depends on",
+          "targetDurationMinutes": 75,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Shapes, chance, mistakes and slopes come back in every later class. Do each once by hand and then let Python check you.\n1. A table X has 100 rows and 3 columns, the weights w are 3 numbers. Which shapes do X times w and X transposed times X have? Say what one number in each result means.\n2. One person in 200 has an illness. A test finds 95 percent of the ill and gives a false alarm for 4 percent of the healthy. How likely is the illness after a positive test? Check: about 10.7 percent. Confirm it with 100,000 invented people.\n3. Take the values 2, 3, 4, 5 and 40. Which single number has the smallest sum of squared errors, and which the smallest sum of absolute errors? Check: 10.8 and 4. What does this say about outliers?\n4. For L(w) = (w - 3)² + 0.5w², find the lowest point with the derivative. Check: w = 2. Then start gradient descent at 10 with the learning rates 0.1, 0.5 and 1.\nHand in: the calculations as a photo or text, and a notebook that confirms each one.\nGo further: which learning rate is the border between success and failure in step 4? Derive it.",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "Shapes, chance, mistakes and slopes come back in every later class. Do each once by hand and then let Python check you.\n1. A table X has 100 rows and 3 columns, the weights w are 3 numbers. Which shapes do X times w and X transposed times X have? Say what one number in each result means.\n2. One person in 200 has an illness. A test finds 95 percent of the ill and gives a false alarm for 4 percent of the healthy. How likely is the illness after a positive test? Check: about 10.7 percent. Confirm it with 100,000 invented people.\n3. Take the values 2, 3, 4, 5 and 40. Which single number has the smallest sum of squared errors, and which the smallest sum of absolute errors? Check: 10.8 and 4. What does this say about outliers?\n4. For L(w) = (w - 3)² + 0.5w², find the lowest point with the derivative. Check: w = 2. Then start gradient descent at 10 with the learning rates 0.1, 0.5 and 1.\nHand in: the calculations as a photo or text, and a notebook that confirms each one.\nGo further: which learning rate is the border between success and failure in step 4? Derive it.",
+            "rubric": [
+              {
+                "criterion": "Shapes are right and the numbers in the results have a meaning",
+                "points": 25
+              },
+              {
+                "criterion": "The result of the test is derived and confirmed by simulation",
+                "points": 25
+              },
+              {
+                "criterion": "Mean and median are connected with the two kinds of error",
+                "points": 25
+              },
+              {
+                "criterion": "The behavior of all three learning rates is explained",
+                "points": 25
+              }
+            ]
+          }
+        },
+        {
+          "key": "m01-i02-class-02-python-ml-pipelines-with-numpy-pandas-scikit-learn",
+          "orderIndex": 3,
           "itemType": "class",
           "title": "Class 02: Python ML Pipelines with NumPy, Pandas & scikit-learn",
           "targetDurationMinutes": 120,
@@ -91,12 +124,12 @@
             "Reproducibility"
           ],
           "learningInsights": {
-            "whyLearn": "Class 02: Python ML Pipelines with NumPy, Pandas & scikit-learn establishes why Train-validation-test split and Feature pipelines matter in real professional work.",
+            "whyLearn": "Scaling the whole table before you split it is one line of code, and it leaks information from the test set into training. A pipeline object keeps the steps in the right order, also inside cross-validation, so you can trust the score.",
             "practicalConnection": "A clean baseline pipeline makes later modeling experiments measurable instead of anecdotal.",
             "applications": [
-              "Train-validation-test split in production or applied projects",
-              "Feature pipelines in production or applied projects",
-              "Metric selection in production or applied projects"
+              "Compare your model with always guessing the average before you show it to anyone",
+              "Clean, encode and predict a new customer file with one saved object",
+              "Give a teammate a project that produces the same scores on another computer"
             ],
             "outcome": "Build a scikit-learn baseline pipeline with a clean data split, cross-validation and a metric that fits the task."
           },
@@ -106,17 +139,17 @@
         },
         {
           "key": "m01-i03-build-a-reproducible-ml-baseline",
-          "orderIndex": 3,
+          "orderIndex": 4,
           "itemType": "assignment",
           "title": "Build a Reproducible ML Baseline",
-          "targetDurationMinutes": 30,
+          "targetDurationMinutes": 120,
           "topicBullets": [],
           "learningInsights": null,
-          "instructionMarkdown": "Create a scikit-learn pipeline on a tabular dataset with a documented split strategy, baseline model, and validation metrics.",
+          "instructionMarkdown": "Every later model has to beat a simple one. Build this simple one so cleanly that somebody else gets the same number on another computer.\n1. Load the Adult data (48,842 people, income above or below a limit). Write down the target, the columns, the missing values marked with \"?\" and one question the data cannot answer.\n2. Split it before you look at any relation: 20 percent for the test, with equal shares of both classes. Say why this kind of split fits here, and when it would be wrong.\n3. Build one pipeline: fill gaps, scale numbers, one-hot encode categories, logistic regression. Everything learns only from the training part.\n4. Compare it with a dummy model that always gives the most common answer. It is right in about three of four cases. Which metric shows the difference better than accuracy?\n5. Decide whether the columns sex and race may be used, and write down your reason. Measure both ways.\nHand in: a repository with fixed seeds, package versions, one command to run everything, and a README with the split, the metric and the results.\nGo further: put the scaling before the split on purpose. Does the number change, and why is it still a mistake?",
           "pluginData": null,
           "assignment": {
             "type": "optional_assignment",
-            "prompt": "Create a scikit-learn pipeline on a tabular dataset with a documented split strategy, baseline model, and validation metrics.",
+            "prompt": "Every later model has to beat a simple one. Build this simple one so cleanly that somebody else gets the same number on another computer.\n1. Load the Adult data (48,842 people, income above or below a limit). Write down the target, the columns, the missing values marked with \"?\" and one question the data cannot answer.\n2. Split it before you look at any relation: 20 percent for the test, with equal shares of both classes. Say why this kind of split fits here, and when it would be wrong.\n3. Build one pipeline: fill gaps, scale numbers, one-hot encode categories, logistic regression. Everything learns only from the training part.\n4. Compare it with a dummy model that always gives the most common answer. It is right in about three of four cases. Which metric shows the difference better than accuracy?\n5. Decide whether the columns sex and race may be used, and write down your reason. Measure both ways.\nHand in: a repository with fixed seeds, package versions, one command to run everything, and a README with the split, the metric and the results.\nGo further: put the scaling before the split on purpose. Does the number change, and why is it still a mistake?",
             "rubric": [
               {
                 "criterion": "Data leakage prevention",
@@ -135,7 +168,7 @@
         },
         {
           "key": "m01-i04-ml-foundations-checkpoint",
-          "orderIndex": 4,
+          "orderIndex": 5,
           "itemType": "quiz",
           "title": "ML Foundations Checkpoint",
           "targetDurationMinutes": 20,
@@ -172,12 +205,12 @@
             "Error analysis"
           ],
           "learningInsights": {
-            "whyLearn": "Class 03: Regression, Classification & Model Evaluation establishes why Linear and logistic regression and Tree ensembles matter in real professional work.",
+            "whyLearn": "If one payment in a hundred is fraud, a model that always says \"fine\" is 99% accurate and useless. You learn which curve and which threshold to look at, so that the number you report fits the decision behind it.",
             "practicalConnection": "Teams choose metrics and thresholds based on business costs, not leaderboard defaults.",
             "applications": [
-              "Linear and logistic regression in production or applied projects",
-              "Tree ensembles in production or applied projects",
-              "Precision and recall in production or applied projects"
+              "Set a fraud alarm so that the team can check every case it reports",
+              "Check whether events predicted at 70% happen about seven times in ten",
+              "Sort a model's worst mistakes into groups and fix the largest group first"
             ],
             "outcome": "Train regression, logistic and tree models and choose the metric and threshold from the cost of each error."
           },
@@ -186,8 +219,41 @@
           "assignment": null
         },
         {
-          "key": "m02-i02-conceptual-deep-dive-bias-variance-leakage-debugging-models",
+          "key": "m02-i01-practice-test-whether-a-model-s-percentages-can-be-trusted",
           "orderIndex": 2,
+          "itemType": "assignment",
+          "title": "Practice 03: Test whether a model's percentages can be trusted",
+          "targetDurationMinutes": 100,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "A bank wants to act on \"20 percent risk\". That works only if about 20 of 100 such customers really fail to pay.\n1. Load Default of Credit Card Clients (30,000 customers, 23 columns). What share did not pay in the next month? Split off one part for validation and one for the test.\n2. Train a logistic regression and gradient boosting. Draw the ROC and the precision-recall curve. Which one shows better how difficult the rare class is?\n3. A customer who is accepted and does not pay costs 5, a good customer who is refused costs 1. Calculate the cheapest threshold on validation data and not on the test part.\n4. Draw the reliability curve of both models. Where do they promise too much or too little? Calibrate one of them and compare.\n5. Look at the mistakes in three groups of your choice, such as credit limit or age. Is one group treated much worse?\nHand in: the notebook, the four charts and a recommendation of 100 words for the bank.\nGo further: derive the best threshold from the two costs alone and say why it fits only a calibrated model.",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "A bank wants to act on \"20 percent risk\". That works only if about 20 of 100 such customers really fail to pay.\n1. Load Default of Credit Card Clients (30,000 customers, 23 columns). What share did not pay in the next month? Split off one part for validation and one for the test.\n2. Train a logistic regression and gradient boosting. Draw the ROC and the precision-recall curve. Which one shows better how difficult the rare class is?\n3. A customer who is accepted and does not pay costs 5, a good customer who is refused costs 1. Calculate the cheapest threshold on validation data and not on the test part.\n4. Draw the reliability curve of both models. Where do they promise too much or too little? Calibrate one of them and compare.\n5. Look at the mistakes in three groups of your choice, such as credit limit or age. Is one group treated much worse?\nHand in: the notebook, the four charts and a recommendation of 100 words for the bank.\nGo further: derive the best threshold from the two costs alone and say why it fits only a calibrated model.",
+            "rubric": [
+              {
+                "criterion": "Both curves are read correctly and not only drawn",
+                "points": 25
+              },
+              {
+                "criterion": "The threshold comes from costs and validation data",
+                "points": 25
+              },
+              {
+                "criterion": "The reliability curve is explained before and after calibration",
+                "points": 25
+              },
+              {
+                "criterion": "Mistakes in the groups are given with their size, so that small groups are not judged too quickly",
+                "points": 25
+              }
+            ]
+          }
+        },
+        {
+          "key": "m02-i02-conceptual-deep-dive-bias-variance-leakage-debugging-models",
+          "orderIndex": 3,
           "itemType": "conceptual_session",
           "title": "Conceptual Deep Dive: Bias-Variance, Leakage & Debugging Models",
           "targetDurationMinutes": 60,
@@ -199,12 +265,12 @@
             "Ablation sanity checks"
           ],
           "learningInsights": {
-            "whyLearn": "Conceptual Deep Dive: Bias-Variance, Leakage & Debugging Models establishes why Bias-variance trade-offs and Target leakage matter in real professional work.",
+            "whyLearn": "When a score looks too good, be suspicious first and happy later. If you predict who will leave and the table has a column called \"account closed on\", the answer is already in your data, and no tuning will tell you that.",
             "practicalConnection": "Debugging a model starts with checking data leakage and evaluation integrity before tuning.",
             "applications": [
-              "Bias-variance trade-offs in production or applied projects",
-              "Target leakage in production or applied projects",
-              "Distribution shift in production or applied projects"
+              "Remove one suspicious column and see whether the score collapses",
+              "Plot training and validation error to choose between more data and a simpler model",
+              "Compare last year's customers with this month's before you trust an old model"
             ],
             "outcome": "Find data leakage, distribution shift and overfitting before you start tuning a model."
           },
@@ -213,18 +279,51 @@
           "assignment": null
         },
         {
-          "key": "m02-i03-train-and-evaluate-a-tabular-ml-model",
-          "orderIndex": 3,
+          "key": "m02-i02-practice-debug-a-model-that-is-too-good-to-be-true",
+          "orderIndex": 4,
           "itemType": "assignment",
-          "title": "Train and Evaluate a Tabular ML Model",
-          "targetDurationMinutes": 30,
+          "title": "Practice: Debug a model that is too good to be true",
+          "targetDurationMinutes": 90,
           "topicBullets": [],
           "learningInsights": null,
-          "instructionMarkdown": "Compare two classical models with cross-validation, produce an error analysis, and explain the selected metric.",
+          "instructionMarkdown": "Good results on pure chance are the clearest proof of a mistake. Build three typical faults into your own experiment, learn how each one looks, and then tell bias from variance.\n1. Make 200 rows with 10,000 random columns and random labels. Choose the 25 best columns with SelectKBest on all rows and cross-validate afterwards. The score is far above 0.5, although nothing can be learned. Repair it with a pipeline.\n2. Copy every row of a table with random labels (two classes) once, split 80 to 20 and use the nearest neighbor. Check: about 0.9. Explain where the number comes from and repair the split.\n3. Take the breast cancer data and add a column that is known only after the diagnosis and agrees with it in 95 percent of the cases. What do the score and the permutation importance show?\n4. Draw learning curves for a tree of depth 1 and one without a limit. Which suffers from bias, which from variance? Say what you would try for each.\n5. Write a checklist of seven questions for every result that looks too good.\nHand in: the notebook with score before and after each repair, and the checklist.\nGo further: copy one important column. Why do both suddenly look unimportant?",
           "pluginData": null,
           "assignment": {
             "type": "optional_assignment",
-            "prompt": "Compare two classical models with cross-validation, produce an error analysis, and explain the selected metric.",
+            "prompt": "Good results on pure chance are the clearest proof of a mistake. Build three typical faults into your own experiment, learn how each one looks, and then tell bias from variance.\n1. Make 200 rows with 10,000 random columns and random labels. Choose the 25 best columns with SelectKBest on all rows and cross-validate afterwards. The score is far above 0.5, although nothing can be learned. Repair it with a pipeline.\n2. Copy every row of a table with random labels (two classes) once, split 80 to 20 and use the nearest neighbor. Check: about 0.9. Explain where the number comes from and repair the split.\n3. Take the breast cancer data and add a column that is known only after the diagnosis and agrees with it in 95 percent of the cases. What do the score and the permutation importance show?\n4. Draw learning curves for a tree of depth 1 and one without a limit. Which suffers from bias, which from variance? Say what you would try for each.\n5. Write a checklist of seven questions for every result that looks too good.\nHand in: the notebook with score before and after each repair, and the checklist.\nGo further: copy one important column. Why do both suddenly look unimportant?",
+            "rubric": [
+              {
+                "criterion": "The first two faults are produced on random data and repaired",
+                "points": 25
+              },
+              {
+                "criterion": "The leaking column is noticed from score and importance",
+                "points": 25
+              },
+              {
+                "criterion": "Learning curves lead to a suitable next step for each tree",
+                "points": 25
+              },
+              {
+                "criterion": "The checklist would find all faults of this exercise",
+                "points": 25
+              }
+            ]
+          }
+        },
+        {
+          "key": "m02-i03-train-and-evaluate-a-tabular-ml-model",
+          "orderIndex": 5,
+          "itemType": "assignment",
+          "title": "Train and Evaluate a Tabular ML Model",
+          "targetDurationMinutes": 150,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Two models, one table and a decision somebody has to live with: which one should estimate house prices?\n1. Load California housing (20,640 areas). Look at the target: many values lie exactly at the upper limit of about 5 (the unit is 100,000 dollars). What does this mean for your model and for its errors?\n2. Split off a test part. Choose a linear model with regularization and one tree ensemble. Add a baseline that always says the median.\n3. Compare fairly: same folds, same preparation where it is needed, 20 trials each for the settings. Report mean and spread over the folds.\n4. Choose one metric, for example the mean absolute error, and explain it in one sentence that a house owner understands. Show a second metric that would lead to another view.\n5. Study the 50 largest errors: price, place, age, number of rooms. Draw them on a map from longitude and latitude. Name three patterns and one possible cause for each.\nHand in: the notebook, one table of results, the map and a recommendation of half a page with the case in which you would choose the other model.\nGo further: train without the cut-off values and compare honestly on the same test rows.",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "Two models, one table and a decision somebody has to live with: which one should estimate house prices?\n1. Load California housing (20,640 areas). Look at the target: many values lie exactly at the upper limit of about 5 (the unit is 100,000 dollars). What does this mean for your model and for its errors?\n2. Split off a test part. Choose a linear model with regularization and one tree ensemble. Add a baseline that always says the median.\n3. Compare fairly: same folds, same preparation where it is needed, 20 trials each for the settings. Report mean and spread over the folds.\n4. Choose one metric, for example the mean absolute error, and explain it in one sentence that a house owner understands. Show a second metric that would lead to another view.\n5. Study the 50 largest errors: price, place, age, number of rooms. Draw them on a map from longitude and latitude. Name three patterns and one possible cause for each.\nHand in: the notebook, one table of results, the map and a recommendation of half a page with the case in which you would choose the other model.\nGo further: train without the cut-off values and compare honestly on the same test rows.",
             "rubric": [
               {
                 "criterion": "Fair model comparison",
@@ -243,17 +342,17 @@
         },
         {
           "key": "m02-i04-foundation-ml-benchmark-project",
-          "orderIndex": 4,
+          "orderIndex": 6,
           "itemType": "project",
           "title": "Foundation ML Benchmark Project",
-          "targetDurationMinutes": 90,
+          "targetDurationMinutes": 480,
           "topicBullets": [],
           "learningInsights": null,
-          "instructionMarkdown": "Deliver a compact benchmark report with a reusable pipeline, baseline comparison, and failure examples.",
+          "instructionMarkdown": "A small office has many tables and no time to try every model. Build a benchmark that tells it where to begin, and show also where the winner fails.\n1. Choose three public tables from the UCI repository with 1,000 to 50,000 rows. At least one has categories and missing values, and one has a rare class. Write a data card of ten lines for each: origin, license, target, known problems.\n2. Build one pipeline that takes a table and a small settings file. A new table must need no new code.\n3. Fix the rules before you start: split, metric for each table, number of trials, seeds. Write down why.\n4. Compare a dummy model, a linear model, a random forest and gradient boosting. Repeat the cross-validation with different splits and report mean and spread, training time and time per prediction.\n5. Test every winner once on data that was never used before.\n6. Collect 15 failure examples, five for each table. Group them by cause and check one group with an extra experiment.\n7. Write a report of three pages: results, a table for the choice, limits, and what you would do next.\nHand in: repository, one command that rebuilds all tables, raw results as CSV, and the report.\nGo further: train with 10, 30 and 100 percent of the rows. Does the order of the models change?",
           "pluginData": null,
           "assignment": {
             "type": "module_project",
-            "prompt": "Deliver a compact benchmark report with a reusable pipeline, baseline comparison, and failure examples.",
+            "prompt": "A small office has many tables and no time to try every model. Build a benchmark that tells it where to begin, and show also where the winner fails.\n1. Choose three public tables from the UCI repository with 1,000 to 50,000 rows. At least one has categories and missing values, and one has a rare class. Write a data card of ten lines for each: origin, license, target, known problems.\n2. Build one pipeline that takes a table and a small settings file. A new table must need no new code.\n3. Fix the rules before you start: split, metric for each table, number of trials, seeds. Write down why.\n4. Compare a dummy model, a linear model, a random forest and gradient boosting. Repeat the cross-validation with different splits and report mean and spread, training time and time per prediction.\n5. Test every winner once on data that was never used before.\n6. Collect 15 failure examples, five for each table. Group them by cause and check one group with an extra experiment.\n7. Write a report of three pages: results, a table for the choice, limits, and what you would do next.\nHand in: repository, one command that rebuilds all tables, raw results as CSV, and the report.\nGo further: train with 10, 30 and 100 percent of the rows. Does the order of the models change?",
             "rubric": [
               {
                 "criterion": "Pipeline quality",
@@ -272,7 +371,7 @@
         },
         {
           "key": "m02-i05-classical-ml-checkpoint",
-          "orderIndex": 5,
+          "orderIndex": 7,
           "itemType": "quiz",
           "title": "Classical ML Checkpoint",
           "targetDurationMinutes": 20,
@@ -309,12 +408,12 @@
             "Reproducible artifacts"
           ],
           "learningInsights": {
-            "whyLearn": "Class 04: Feature Stores, Training Pipelines & Model Registry establishes why Feature pipelines and Experiment tracking matter in real professional work.",
+            "whyLearn": "A file called model_final_v2_new does not help you when someone asks which data produced last month's decision. With tracked runs and versions you can answer in a minute, and build the same model again.",
             "practicalConnection": "Production ML needs versioned data, models, and evaluation evidence for every release.",
             "applications": [
-              "Feature pipelines in production or applied projects",
-              "Experiment tracking in production or applied projects",
-              "Model registry in production or applied projects"
+              "Find the run with the best score and the exact settings behind it",
+              "Start a new training run when the error passes a limit or enough new data has arrived",
+              "Share one definition of \"active customer\" between two teams and their models"
             ],
             "outcome": "Track experiments, data versions and registered models so that every release can be reproduced."
           },
@@ -323,8 +422,41 @@
           "assignment": null
         },
         {
-          "key": "m03-i02-class-05-deploying-models-with-fastapi-docker-monitoring",
+          "key": "m03-i01-practice-trace-one-prediction-back-to-its-data",
           "orderIndex": 2,
+          "itemType": "assignment",
+          "title": "Practice 04: Trace one prediction back to its data",
+          "targetDurationMinutes": 90,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Months later somebody asks: \"Why did the model say this?\" Prepare your work so that you can answer in five minutes.\n1. Take the diabetes data from scikit-learn as a CSV file. Save a version of it and its hash with DVC or in a small text file.\n2. Start MLflow on your computer with a local SQLite database. Train five models with different settings. Save settings, metric, hash of the data and version of the code for each.\n3. Register the best one and a second one under the same name, and mark one with the alias champion. Load the model through this alias and make a prediction.\n4. Change ten values in the data, save it as a new version and train again. Now delete the model files and build the champion again from your notes alone. Is the prediction the same?\n5. Write a table for each input: available when, calculated how, by whom. Choose two reasons that would start a new training.\nHand in: a repository without the data files, a screenshot of the runs, and the path from one prediction to data, code and settings.\nGo further: let a script give the alias to a new model only if it is better on fixed test rows.",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "Months later somebody asks: \"Why did the model say this?\" Prepare your work so that you can answer in five minutes.\n1. Take the diabetes data from scikit-learn as a CSV file. Save a version of it and its hash with DVC or in a small text file.\n2. Start MLflow on your computer with a local SQLite database. Train five models with different settings. Save settings, metric, hash of the data and version of the code for each.\n3. Register the best one and a second one under the same name, and mark one with the alias champion. Load the model through this alias and make a prediction.\n4. Change ten values in the data, save it as a new version and train again. Now delete the model files and build the champion again from your notes alone. Is the prediction the same?\n5. Write a table for each input: available when, calculated how, by whom. Choose two reasons that would start a new training.\nHand in: a repository without the data files, a screenshot of the runs, and the path from one prediction to data, code and settings.\nGo further: let a script give the alias to a new model only if it is better on fixed test rows.",
+            "rubric": [
+              {
+                "criterion": "Each run knows its data, its code and its settings",
+                "points": 25
+              },
+              {
+                "criterion": "The model is loaded through the alias and not through a file name",
+                "points": 25
+              },
+              {
+                "criterion": "The rebuilt model gives the same prediction, or the difference is explained",
+                "points": 25
+              },
+              {
+                "criterion": "The reasons for new training can be measured",
+                "points": 25
+              }
+            ]
+          }
+        },
+        {
+          "key": "m03-i02-class-05-deploying-models-with-fastapi-docker-monitoring",
+          "orderIndex": 3,
           "itemType": "class",
           "title": "Class 05: Deploying Models with FastAPI, Docker & Monitoring",
           "targetDurationMinutes": 120,
@@ -337,12 +469,12 @@
             "Logging and alerts"
           ],
           "learningInsights": {
-            "whyLearn": "Class 05: Deploying Models with FastAPI, Docker & Monitoring establishes why Model serving APIs and Container packaging matter in real professional work.",
+            "whyLearn": "A notebook helps only you, while an API lets an app or a colleague use the model. After that comes the less visible part: a model with outdated data still answers every request with status 200, so you have to watch its inputs.",
             "practicalConnection": "A deployed model is a service with latency, reliability, and monitoring contracts.",
             "applications": [
-              "Model serving APIs in production or applied projects",
-              "Container packaging in production or applied projects",
-              "Latency budgets in production or applied projects"
+              "Let a phone app send a photo and get a prediction back",
+              "Reject requests with missing or impossible values before they reach the model",
+              "Get an alert when this week's inputs no longer look like the training data"
             ],
             "outcome": "Serve a model with FastAPI and Docker and plan its latency budget, drift monitoring and rollback."
           },
@@ -352,17 +484,17 @@
         },
         {
           "key": "m03-i03-containerize-and-deploy-a-model-api",
-          "orderIndex": 3,
+          "orderIndex": 4,
           "itemType": "assignment",
           "title": "Containerize and Deploy a Model API",
-          "targetDurationMinutes": 30,
+          "targetDurationMinutes": 180,
           "topicBullets": [],
           "learningInsights": null,
-          "instructionMarkdown": "Package a trained model behind a FastAPI endpoint with Docker, health checks, and basic request logging.",
+          "instructionMarkdown": "Turn a trained model into a service that another program can use without asking you anything.\n1. Take a pipeline from an earlier task, or train one on the diabetes data. Save it with its version, the date and the names of the columns.\n2. Write a FastAPI service with POST /predict, GET /health and GET /version. Describe the input with Pydantic: types, limits, an example. Wrong input gets 422 and a message that helps.\n3. The health check really predicts one known row and compares the result. If the model is missing, the service reports that it is not ready.\n4. Write a Dockerfile with fixed versions and a user without root rights. Build and start it from a fresh folder, as another person would do.\n5. Log one JSON line per request: number, model version, duration, result or error, but no personal input. Send 200 requests, ten of them wrong, and calculate the median and the slowest 5 percent.\nHand in: repository, the commands to start it, five example requests with answers, the log and the times.\nGo further: start a second container with a new model version and move 10 percent of the requests to it.",
           "pluginData": null,
           "assignment": {
             "type": "optional_assignment",
-            "prompt": "Package a trained model behind a FastAPI endpoint with Docker, health checks, and basic request logging.",
+            "prompt": "Turn a trained model into a service that another program can use without asking you anything.\n1. Take a pipeline from an earlier task, or train one on the diabetes data. Save it with its version, the date and the names of the columns.\n2. Write a FastAPI service with POST /predict, GET /health and GET /version. Describe the input with Pydantic: types, limits, an example. Wrong input gets 422 and a message that helps.\n3. The health check really predicts one known row and compares the result. If the model is missing, the service reports that it is not ready.\n4. Write a Dockerfile with fixed versions and a user without root rights. Build and start it from a fresh folder, as another person would do.\n5. Log one JSON line per request: number, model version, duration, result or error, but no personal input. Send 200 requests, ten of them wrong, and calculate the median and the slowest 5 percent.\nHand in: repository, the commands to start it, five example requests with answers, the log and the times.\nGo further: start a second container with a new model version and move 10 percent of the requests to it.",
             "rubric": [
               {
                 "criterion": "Service contract",
@@ -381,7 +513,7 @@
         },
         {
           "key": "m03-i04-mlops-checkpoint",
-          "orderIndex": 4,
+          "orderIndex": 5,
           "itemType": "quiz",
           "title": "MLOps Checkpoint",
           "targetDurationMinutes": 20,
@@ -393,17 +525,17 @@
         },
         {
           "key": "m03-i05-industry-capstone-production-ml-service",
-          "orderIndex": 5,
+          "orderIndex": 6,
           "itemType": "capstone",
           "title": "Industry Capstone: Production ML Service",
-          "targetDurationMinutes": 120,
+          "targetDurationMinutes": 600,
           "topicBullets": [],
           "learningInsights": null,
-          "instructionMarkdown": "Ship a deployed ML service with training pipeline, model registry artifact, API, Docker image, and monitoring plan. Submit repository and live demo links.",
+          "instructionMarkdown": "Build a prediction service that keeps working after the first good result. Choose a question with new data every day, for example tomorrow's highest temperature in your town from Open-Meteo (free, no key), and somebody who would use the answer.\n1. Goal: write one page with user, decision, metric, simple baseline and the damage a wrong answer can do.\n2. Data: a script gets new data, checks columns, ranges and gaps, and saves every version. Old results must be repeatable.\n3. Training: one command goes from raw data to a tested model. Split by time, compare with the baseline and record each run in MLflow.\n4. Registry: a model goes in only when it beats the current one on fixed test data. Save its data version, code version and a short model card.\n5. Service: FastAPI with checked input, health, version and a clear answer when data is missing. Test the service and the preparation of the data.\n6. Delivery: a Docker image, built and tested in GitHub Actions. Deploy it on a free host that you can use without a bank card, or run it on your own computer and show it in a recorded demo.\n7. Monitoring: compare inputs and errors of the last days with the training data, define two alarms with limits, and test both with changed data. Write what a person does after each alarm.\n8. Trade-offs: name three decisions with the rejected option, three risks, and the point at which you would switch the service off.\nHand in: repository that a stranger can start with the README, the registered model, image, link or demo video, an example report on drift, and a document of three pages on decisions and risks.\nGo further: let the service run for ten days, compare forecast and reality each day, and write what surprised you.",
           "pluginData": null,
           "assignment": {
             "type": "final_capstone",
-            "prompt": "Ship a deployed ML service with training pipeline, model registry artifact, API, Docker image, and monitoring plan. Submit repository and live demo links.",
+            "prompt": "Build a prediction service that keeps working after the first good result. Choose a question with new data every day, for example tomorrow's highest temperature in your town from Open-Meteo (free, no key), and somebody who would use the answer.\n1. Goal: write one page with user, decision, metric, simple baseline and the damage a wrong answer can do.\n2. Data: a script gets new data, checks columns, ranges and gaps, and saves every version. Old results must be repeatable.\n3. Training: one command goes from raw data to a tested model. Split by time, compare with the baseline and record each run in MLflow.\n4. Registry: a model goes in only when it beats the current one on fixed test data. Save its data version, code version and a short model card.\n5. Service: FastAPI with checked input, health, version and a clear answer when data is missing. Test the service and the preparation of the data.\n6. Delivery: a Docker image, built and tested in GitHub Actions. Deploy it on a free host that you can use without a bank card, or run it on your own computer and show it in a recorded demo.\n7. Monitoring: compare inputs and errors of the last days with the training data, define two alarms with limits, and test both with changed data. Write what a person does after each alarm.\n8. Trade-offs: name three decisions with the rejected option, three risks, and the point at which you would switch the service off.\nHand in: repository that a stranger can start with the README, the registered model, image, link or demo video, an example report on drift, and a document of three pages on decisions and risks.\nGo further: let the service run for ten days, compare forecast and reality each day, and write what surprised you.",
             "rubric": [
               {
                 "criterion": "End-to-end reproducibility",
@@ -422,7 +554,7 @@
         },
         {
           "key": "m03-i06-mock-ml-system-design-interview",
-          "orderIndex": 6,
+          "orderIndex": 7,
           "itemType": "mock_interview",
           "title": "Mock ML System Design Interview",
           "targetDurationMinutes": 30,
@@ -459,12 +591,12 @@
             "Reproducibility planning"
           ],
           "learningInsights": {
-            "whyLearn": "Class 06: Research Problem Formulation & Literature Review establishes why FINER criteria and Systematic literature search matter in real professional work.",
+            "whyLearn": "\"AI in agriculture\" is a topic, not a question, and you can lose months before you notice the difference. A question that is feasible and new tells you which data to collect, what to compare with and when you are done.",
             "practicalConnection": "A precise research question and honest gap analysis prevent unfocused experiments.",
             "applications": [
-              "FINER criteria in production or applied projects",
-              "Systematic literature search in production or applied projects",
-              "Research gap mapping in production or applied projects"
+              "Narrow a thesis idea until it names the data, the method and the comparison",
+              "Note search words and databases so that someone else finds the same papers",
+              "Show your supervisor in one table what earlier papers did and what they left open"
             ],
             "outcome": "Turn a broad interest into one FINER research question backed by a literature review and a gap map."
           },
@@ -473,8 +605,41 @@
           "assignment": null
         },
         {
-          "key": "m04-i02-class-07-experimental-design-ablation-studies-reproducibility",
+          "key": "m04-i01-practice-turn-a-broad-topic-into-one-finer-question",
           "orderIndex": 2,
+          "itemType": "assignment",
+          "title": "Practice 06: Turn a broad topic into one FINER question",
+          "targetDurationMinutes": 120,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "\"AI in education\" is a topic, not a question. Narrow it down, or a topic of your own, until one person could answer it with one computer.\n1. Write down your topic, three words for the same thing and a search text with AND and OR. Use Google Scholar and arXiv, and note date, search text and number of hits.\n2. Read 40 titles and choose ten papers. Read abstract, figures and conclusion and collect them in Zotero.\n3. Make a table: question, data, method, result, limit in the authors' words, what is missing for you. Mark which gaps are named by several papers.\n4. Write three possible questions. Give each 1 to 5 points for feasible, interesting, novel, ethical and relevant, with a reason for each number.\n5. Write the best one in one sentence with data, comparison and measure. Then write the result that would prove you wrong.\nHand in: the search notes, the table with ten papers, the three questions with points, and the final sentence.\nGo further: follow the references of the most important paper backward and forward and add two papers your search did not find.",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "\"AI in education\" is a topic, not a question. Narrow it down, or a topic of your own, until one person could answer it with one computer.\n1. Write down your topic, three words for the same thing and a search text with AND and OR. Use Google Scholar and arXiv, and note date, search text and number of hits.\n2. Read 40 titles and choose ten papers. Read abstract, figures and conclusion and collect them in Zotero.\n3. Make a table: question, data, method, result, limit in the authors' words, what is missing for you. Mark which gaps are named by several papers.\n4. Write three possible questions. Give each 1 to 5 points for feasible, interesting, novel, ethical and relevant, with a reason for each number.\n5. Write the best one in one sentence with data, comparison and measure. Then write the result that would prove you wrong.\nHand in: the search notes, the table with ten papers, the three questions with points, and the final sentence.\nGo further: follow the references of the most important paper backward and forward and add two papers your search did not find.",
+            "rubric": [
+              {
+                "criterion": "The search could be repeated by another person",
+                "points": 25
+              },
+              {
+                "criterion": "Limits in the table come from the papers and gaps are supported by them",
+                "points": 25
+              },
+              {
+                "criterion": "Points for FINER have reasons and differ between the questions",
+                "points": 25
+              },
+              {
+                "criterion": "The final question can fail and names data, comparison and measure",
+                "points": 25
+              }
+            ]
+          }
+        },
+        {
+          "key": "m04-i02-class-07-experimental-design-ablation-studies-reproducibility",
+          "orderIndex": 3,
           "itemType": "class",
           "title": "Class 07: Experimental Design, Ablation Studies & Reproducibility",
           "targetDurationMinutes": 120,
@@ -487,12 +652,12 @@
             "Reproducible reporting"
           ],
           "learningInsights": {
-            "whyLearn": "Class 07: Experimental Design, Ablation Studies & Reproducibility establishes why Controlled variables and Ablation design matter in real professional work.",
+            "whyLearn": "Train the same model with five random seeds and you get five different scores, so one better number proves little. And if you change two things at once, you never find out which of them helped.",
             "practicalConnection": "Reviewers trust claims backed by controlled baselines, ablations, and reproducible artifacts.",
             "applications": [
-              "Controlled variables in production or applied projects",
-              "Ablation design in production or applied projects",
-              "Statistical significance in production or applied projects"
+              "Remove one part of your method at a time and report what each part adds",
+              "Run every setting several times and show the spread, not only the best run",
+              "Publish code, data split and settings so that a reader can repeat your table"
             ],
             "outcome": "Design a controlled experiment with baselines, ablations, error bars and artifacts others can rerun."
           },
@@ -501,18 +666,51 @@
           "assignment": null
         },
         {
-          "key": "m04-i03-write-a-finer-research-proposal",
-          "orderIndex": 3,
+          "key": "m04-i02-practice-run-an-ablation-that-you-can-believe",
+          "orderIndex": 4,
           "itemType": "assignment",
-          "title": "Write a FINER Research Proposal",
-          "targetDurationMinutes": 30,
+          "title": "Practice 07: Run an ablation that you can believe",
+          "targetDurationMinutes": 90,
           "topicBullets": [],
           "learningInsights": null,
-          "instructionMarkdown": "Submit a concise proposal with a FINER question, related work, dataset, baselines, metrics, and a reproducibility plan.",
+          "instructionMarkdown": "A method has three parts. Which one really helps? Answer with an experiment that would also convince somebody who doubts it.\n1. The method: scale the digits data of scikit-learn, reduce it to 30 numbers with PCA, and classify with an SVM with RBF kernel. Write down what you expect from each part before you start.\n2. Build the full version and three more, each with one part removed or replaced by something simple. For example, use a linear kernel for the RBF.\n3. Test all four on the same ten random splits. Choose the settings only on the training part, and give every version the same number of trials.\n4. Draw mean and spread. Then calculate the difference to the full version for each split. In how many of ten splits is it better?\n5. Write the result in four sentences, among them one about what the experiment cannot show. The ten splits share many of the same pictures, so they are not ten independent experiments.\nHand in: one script that creates table and chart, the raw numbers and the text.\nGo further: test whether the parts depend on each other by removing two at a time.",
           "pluginData": null,
           "assignment": {
             "type": "optional_assignment",
-            "prompt": "Submit a concise proposal with a FINER question, related work, dataset, baselines, metrics, and a reproducibility plan.",
+            "prompt": "A method has three parts. Which one really helps? Answer with an experiment that would also convince somebody who doubts it.\n1. The method: scale the digits data of scikit-learn, reduce it to 30 numbers with PCA, and classify with an SVM with RBF kernel. Write down what you expect from each part before you start.\n2. Build the full version and three more, each with one part removed or replaced by something simple. For example, use a linear kernel for the RBF.\n3. Test all four on the same ten random splits. Choose the settings only on the training part, and give every version the same number of trials.\n4. Draw mean and spread. Then calculate the difference to the full version for each split. In how many of ten splits is it better?\n5. Write the result in four sentences, among them one about what the experiment cannot show. The ten splits share many of the same pictures, so they are not ten independent experiments.\nHand in: one script that creates table and chart, the raw numbers and the text.\nGo further: test whether the parts depend on each other by removing two at a time.",
+            "rubric": [
+              {
+                "criterion": "Expectations were written before the results",
+                "points": 25
+              },
+              {
+                "criterion": "Each version differs in exactly one part and gets the same effort",
+                "points": 25
+              },
+              {
+                "criterion": "Differences are compared split by split and not only as means",
+                "points": 25
+              },
+              {
+                "criterion": "The text claims no more than the experiment supports",
+                "points": 25
+              }
+            ]
+          }
+        },
+        {
+          "key": "m04-i03-write-a-finer-research-proposal",
+          "orderIndex": 5,
+          "itemType": "assignment",
+          "title": "Write a FINER Research Proposal",
+          "targetDurationMinutes": 240,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Write a proposal that a supervisor can approve or reject in ten minutes, because question, plan and risk are clear.\n1. Question: one sentence that meets FINER, and a hypothesis with the result that would refute it. Explain each of the five letters in one or two sentences for your case.\n2. Related work: eight to twelve papers, ordered by idea and not one after the other. End with the gap your work fills. Read every paper you cite at least as far as its method and its limits.\n3. Data and baselines: a public data set with license and size, and two baselines, one of them simple and strong. Explain why they are a fair comparison.\n4. Plan: main experiment, one ablation, metrics, number of repetitions, how you report spread, and an estimate of computing time. Run a tiny version now, so that you know it works.\n5. Reproducibility and risk: seeds, versions, where code and results are stored, ethical questions, three risks with a plan B, and the work steps in order.\nHand in: four pages without the references, the reference file from Zotero, and the code and result of the tiny version.\nGo further: let somebody from another field read it and mark every sentence that is unclear. Rewrite those.",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "Write a proposal that a supervisor can approve or reject in ten minutes, because question, plan and risk are clear.\n1. Question: one sentence that meets FINER, and a hypothesis with the result that would refute it. Explain each of the five letters in one or two sentences for your case.\n2. Related work: eight to twelve papers, ordered by idea and not one after the other. End with the gap your work fills. Read every paper you cite at least as far as its method and its limits.\n3. Data and baselines: a public data set with license and size, and two baselines, one of them simple and strong. Explain why they are a fair comparison.\n4. Plan: main experiment, one ablation, metrics, number of repetitions, how you report spread, and an estimate of computing time. Run a tiny version now, so that you know it works.\n5. Reproducibility and risk: seeds, versions, where code and results are stored, ethical questions, three risks with a plan B, and the work steps in order.\nHand in: four pages without the references, the reference file from Zotero, and the code and result of the tiny version.\nGo further: let somebody from another field read it and mark every sentence that is unclear. Rewrite those.",
             "rubric": [
               {
                 "criterion": "Question quality",
@@ -531,7 +729,7 @@
         },
         {
           "key": "m04-i04-research-methods-checkpoint",
-          "orderIndex": 4,
+          "orderIndex": 6,
           "itemType": "quiz",
           "title": "Research Methods Checkpoint",
           "targetDurationMinutes": 20,
@@ -543,17 +741,17 @@
         },
         {
           "key": "m04-i05-thesis-manuscript-novel-ml-contribution",
-          "orderIndex": 5,
+          "orderIndex": 7,
           "itemType": "capstone",
           "title": "Thesis Manuscript: Novel ML Contribution",
-          "targetDurationMinutes": 120,
+          "targetDurationMinutes": 600,
           "topicBullets": [],
           "learningInsights": null,
-          "instructionMarkdown": "Submit a thesis manuscript with abstract, literature review, methodology, experiments, ablations, limitations, and reproducible artifact links.",
+          "instructionMarkdown": "Write a thesis with one small contribution that is really yours and that others can check. The new part may be a method, a comparison nobody has made, a data set or a careful repetition with a surprising result.\n1. Fix question, hypothesis, metrics and rules for the evaluation in a dated file before the main experiments. Mark later changes openly.\n2. Literature: at least 20 sources, ordered by idea, with your search described so that it can be repeated. Show exactly where your work begins.\n3. Method: explain it so that a student from your course could build it again. Add a drawing, all settings and the reasons for the most important choices.\n4. Experiments: strong baselines that got the same effort, at least five repetitions with different seeds or splits, and mean with spread. A difference inside the spread is not a victory.\n5. Ablations: remove each part of your idea by itself. Add one test under harder conditions, such as less data or data from another source.\n6. Look at the errors: at least 30 cases, grouped by cause. Report also what did not work.\n7. Limits and ethics: for whom does the result not hold, what could go wrong, which data may not be used in this way?\n8. Package: repository with versions, data instructions, one command for each table and figure, and a license. Give it to another person and note where they got stuck.\nHand in: a manuscript of 25 to 40 pages with abstract, introduction, literature, method, experiments, ablations, limits and conclusion, the repository, the reference file and the note about the repetition by another person.\nGo further: shorten the work to four pages in the style of a workshop paper and answer three critical questions a reviewer could ask.",
           "pluginData": null,
           "assignment": {
             "type": "final_capstone",
-            "prompt": "Submit a thesis manuscript with abstract, literature review, methodology, experiments, ablations, limitations, and reproducible artifact links.",
+            "prompt": "Write a thesis with one small contribution that is really yours and that others can check. The new part may be a method, a comparison nobody has made, a data set or a careful repetition with a surprising result.\n1. Fix question, hypothesis, metrics and rules for the evaluation in a dated file before the main experiments. Mark later changes openly.\n2. Literature: at least 20 sources, ordered by idea, with your search described so that it can be repeated. Show exactly where your work begins.\n3. Method: explain it so that a student from your course could build it again. Add a drawing, all settings and the reasons for the most important choices.\n4. Experiments: strong baselines that got the same effort, at least five repetitions with different seeds or splits, and mean with spread. A difference inside the spread is not a victory.\n5. Ablations: remove each part of your idea by itself. Add one test under harder conditions, such as less data or data from another source.\n6. Look at the errors: at least 30 cases, grouped by cause. Report also what did not work.\n7. Limits and ethics: for whom does the result not hold, what could go wrong, which data may not be used in this way?\n8. Package: repository with versions, data instructions, one command for each table and figure, and a license. Give it to another person and note where they got stuck.\nHand in: a manuscript of 25 to 40 pages with abstract, introduction, literature, method, experiments, ablations, limits and conclusion, the repository, the reference file and the note about the repetition by another person.\nGo further: shorten the work to four pages in the style of a workshop paper and answer three critical questions a reviewer could ask.",
             "rubric": [
               {
                 "criterion": "Methodological rigor",
@@ -572,7 +770,7 @@
         },
         {
           "key": "m04-i06-mock-thesis-defense-viva",
-          "orderIndex": 6,
+          "orderIndex": 8,
           "itemType": "mock_interview",
           "title": "Mock Thesis Defense (Viva)",
           "targetDurationMinutes": 30,
@@ -609,12 +807,12 @@
             "Human review loops"
           ],
           "learningInsights": {
-            "whyLearn": "Bonus Class: Retrieval, Evaluation & Guardrails for LLM Apps establishes why Retrieval trade-offs and Prompt and context evaluation matter in real professional work.",
+            "whyLearn": "A fluent answer feels correct, and that is why people stop checking it. With a small set of questions and known answers you see in minutes whether your last change helped or only sounded better.",
             "practicalConnection": "LLM products need measurable evaluation and guardrails before users trust them.",
             "applications": [
-              "Retrieval trade-offs in production or applied projects",
-              "Prompt and context evaluation in production or applied projects",
-              "Hallucination checks in production or applied projects"
+              "Count how many answers of a help bot are not backed by its own documents",
+              "Send sensitive or uncertain answers to a person before the customer sees them",
+              "Decide whether a second checking call is worth its extra cost and delay"
             ],
             "outcome": "Measure retrieval quality and hallucinations in an LLM app and add guardrails within a cost budget."
           },
@@ -627,14 +825,14 @@
           "orderIndex": 2,
           "itemType": "assignment",
           "title": "Ship a Small RAG Evaluation Harness",
-          "targetDurationMinutes": 30,
+          "targetDurationMinutes": 180,
           "topicBullets": [],
           "learningInsights": null,
-          "instructionMarkdown": "Build a compact evaluation harness for a small retrieval-augmented app, including test questions, scoring, and failure analysis.",
+          "instructionMarkdown": "A small question service seems to work. Build the test that shows whether this is true, and what it does with questions it should not answer.\n1. Take 15 to 30 pages of public text you know well. Build the smallest service: cut the text, search with BM25, and answer with a small model in Ollama.\n2. Write the test set before you look at any answers: 25 normal questions with the right passage and a short correct answer, 5 that the text cannot answer, 5 that try to mislead the system or ask for something forbidden.\n3. Measure in code: is the right passage among the first five, is each statement supported by the passages, is the answer correct, was the refusal right? Check 15 answers by hand and compare them with the automatic score.\n4. Sort all failures: not found, found but not used, invented, wrongly refused. Repair the largest group and measure again.\n5. Add two protections, such as a lowest search score and a check that each source exists. What do they cost in normal questions?\nHand in: repository, test set, both result tables and ten failures with their cause.\nGo further: replace the search with a table of contents in which the model chooses the chapter, and compare both ways.",
           "pluginData": null,
           "assignment": {
             "type": "optional_assignment",
-            "prompt": "Build a compact evaluation harness for a small retrieval-augmented app, including test questions, scoring, and failure analysis.",
+            "prompt": "A small question service seems to work. Build the test that shows whether this is true, and what it does with questions it should not answer.\n1. Take 15 to 30 pages of public text you know well. Build the smallest service: cut the text, search with BM25, and answer with a small model in Ollama.\n2. Write the test set before you look at any answers: 25 normal questions with the right passage and a short correct answer, 5 that the text cannot answer, 5 that try to mislead the system or ask for something forbidden.\n3. Measure in code: is the right passage among the first five, is each statement supported by the passages, is the answer correct, was the refusal right? Check 15 answers by hand and compare them with the automatic score.\n4. Sort all failures: not found, found but not used, invented, wrongly refused. Repair the largest group and measure again.\n5. Add two protections, such as a lowest search score and a check that each source exists. What do they cost in normal questions?\nHand in: repository, test set, both result tables and ten failures with their cause.\nGo further: replace the search with a table of contents in which the model chooses the chapter, and compare both ways.",
             "rubric": [
               {
                 "criterion": "Evaluation coverage",

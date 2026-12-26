@@ -5,21 +5,43 @@
       "itemKey": "m01-i01-week-01-c-programming-basic-syntax-variables-data-types-operator",
       "moduleOrder": 1,
       "itemOrder": 1,
-      "title": "Week 01: C Programming Basic Syntax, Variables, Data Types, Operators, Conditional Statement and Loop",
+      "title": "Class 01: C Programming Basic Syntax, Variables, Data Types, Operators, Conditional Statement and Loop",
       "resources": [
         {
-          "title": "C Standard Library & Core Language Reference",
-          "url": "https://en.cppreference.com/w/c",
-          "source": "cppreference",
-          "summary": "Complete technical reference for C memory management, pointers, structs, and standard library functions.",
-          "type": "docs"
+          "title": "Variables and Statements",
+          "url": "https://beej.us/guide/bgc/html/split/variables-and-statements.html",
+          "source": "Beej's Guide to C",
+          "summary": "Types, printf, operators, if and loops in C, explained with short programs.",
+          "type": "guide"
         },
         {
-          "title": "Learn C++ & Modern STL Foundations",
-          "url": "https://www.learncpp.com/",
-          "source": "LearnCpp",
-          "summary": "Structured C++ handbook covering RAII, references, classes, object lifetimes, and STL containers.",
+          "title": "CS50x Notes: C",
+          "url": "https://cs50.harvard.edu/x/notes/1/",
+          "source": "Harvard University",
+          "summary": "First C programs: compile, input, conditions, loops and integer overflow.",
           "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m01-i02-assignment-01-control-flow-loops-number-pattern-problem-set-in-c",
+      "moduleOrder": 1,
+      "itemOrder": 2,
+      "title": "Assignment 01: Control Flow, Loops & Number Pattern Problem Set in C",
+      "resources": [
+        {
+          "title": "CS50x Notes: C",
+          "url": "https://cs50.harvard.edu/x/notes/1/",
+          "source": "Harvard University",
+          "summary": "First C programs: compile, input, conditions, loops and integer overflow.",
+          "type": "guide"
+        },
+        {
+          "title": "GDB Online Compiler and Debugger",
+          "url": "https://www.onlinegdb.com/",
+          "source": "onlinegdb.com",
+          "summary": "Write, run and step through C and C++ in the browser without installing.",
+          "type": "docs"
         }
       ]
     },
@@ -27,64 +49,130 @@
       "itemKey": "m01-i03-week-02-recap-conditional-statements-loop-and-array",
       "moduleOrder": 1,
       "itemOrder": 3,
-      "title": "Week 02: Recap (Conditional Statements, Loop) and Array",
+      "title": "Class 02: Recap (Conditional Statements, Loop) and Array",
       "resources": [
         {
-          "title": "C Standard Library & Core Language Reference",
-          "url": "https://en.cppreference.com/w/c",
-          "source": "cppreference",
-          "summary": "Complete technical reference for C memory management, pointers, structs, and standard library functions.",
-          "type": "docs"
+          "title": "Arrays",
+          "url": "https://beej.us/guide/bgc/html/split/arrays.html",
+          "source": "Beej's Guide to C",
+          "summary": "Declare and fill arrays, their length, and what happens out of bounds.",
+          "type": "guide"
         },
         {
-          "title": "Learn C++ & Modern STL Foundations",
-          "url": "https://www.learncpp.com/",
-          "source": "LearnCpp",
-          "summary": "Structured C++ handbook covering RAII, references, classes, object lifetimes, and STL containers.",
+          "title": "CS50x Notes: Arrays",
+          "url": "https://cs50.harvard.edu/x/notes/2/",
+          "source": "Harvard University",
+          "summary": "How a program is compiled, debugging, and arrays and strings in memory.",
           "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m01-i03-practice-find-the-second-largest-without-sorting",
+      "moduleOrder": 1,
+      "itemOrder": 4,
+      "title": "Practice 02: Find the second largest without sorting",
+      "resources": [
+        {
+          "title": "Arrays",
+          "url": "https://beej.us/guide/bgc/html/split/arrays.html",
+          "source": "Beej's Guide to C",
+          "summary": "Declare and fill arrays, their length, and what happens out of bounds.",
+          "type": "guide"
+        },
+        {
+          "title": "C Visualizer",
+          "url": "https://pythontutor.com/c.html",
+          "source": "Python Tutor",
+          "summary": "Watch a C program run line by line and see pointers and memory.",
+          "type": "docs"
         }
       ]
     },
     {
       "itemKey": "m01-i04-week-03-array-and-string-operations",
       "moduleOrder": 1,
-      "itemOrder": 4,
-      "title": "Week 03: Array and String operations",
+      "itemOrder": 5,
+      "title": "Class 03: Array and String operations",
       "resources": [
         {
-          "title": "C Standard Library & Core Language Reference",
-          "url": "https://en.cppreference.com/w/c",
-          "source": "cppreference",
-          "summary": "Complete technical reference for C memory management, pointers, structs, and standard library functions.",
-          "type": "docs"
+          "title": "Strings",
+          "url": "https://beej.us/guide/bgc/html/split/strings.html",
+          "source": "Beej's Guide to C",
+          "summary": "Strings as arrays with a zero at the end, their length and how to copy them.",
+          "type": "guide"
         },
         {
-          "title": "CP-Algorithms: Graph, Tree & Dynamic Programming Guides",
-          "url": "https://cp-algorithms.com/",
-          "source": "CP-Algorithms",
-          "summary": "Mathematically rigorous algorithm articles with proofs and clean C++/Python implementations.",
+          "title": "Null-Terminated Byte Strings",
+          "url": "https://en.cppreference.com/c/string/byte",
+          "source": "cppreference.com",
+          "summary": "All C functions for characters and strings, each with an example.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m01-i05-assignment-02-1d-array-string-manipulation-lab",
+      "moduleOrder": 1,
+      "itemOrder": 6,
+      "title": "Assignment 02: 1D Array & String Manipulation Lab",
+      "resources": [
+        {
+          "title": "Strings",
+          "url": "https://beej.us/guide/bgc/html/split/strings.html",
+          "source": "Beej's Guide to C",
+          "summary": "Strings as arrays with a zero at the end, their length and how to copy them.",
           "type": "guide"
+        },
+        {
+          "title": "Null-Terminated Byte Strings",
+          "url": "https://en.cppreference.com/c/string/byte",
+          "source": "cppreference.com",
+          "summary": "All C functions for characters and strings, each with an example.",
+          "type": "docs"
         }
       ]
     },
     {
       "itemKey": "m01-i06-week-04-nested-loop-recap-function-pointer",
       "moduleOrder": 1,
-      "itemOrder": 6,
-      "title": "Week 04: Nested loop recap, Function & Pointer",
+      "itemOrder": 7,
+      "title": "Class 04: Nested loop recap, Function & Pointer",
       "resources": [
         {
-          "title": "C Standard Library & Core Language Reference",
-          "url": "https://en.cppreference.com/w/c",
-          "source": "cppreference",
-          "summary": "Complete technical reference for C memory management, pointers, structs, and standard library functions.",
-          "type": "docs"
+          "title": "Functions",
+          "url": "https://beej.us/guide/bgc/html/split/functions.html",
+          "source": "Beej's Guide to C",
+          "summary": "Parameters, return values, passing by value and prototypes.",
+          "type": "guide"
         },
         {
-          "title": "Learn C++ & Modern STL Foundations",
-          "url": "https://www.learncpp.com/",
-          "source": "LearnCpp",
-          "summary": "Structured C++ handbook covering RAII, references, classes, object lifetimes, and STL containers.",
+          "title": "Pointers",
+          "url": "https://beej.us/guide/bgc/html/split/pointers.html",
+          "source": "Beej's Guide to C",
+          "summary": "Addresses, dereferencing and pointers as arguments, step by step.",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m01-i06-practice-return-two-answers-through-pointers",
+      "moduleOrder": 1,
+      "itemOrder": 8,
+      "title": "Practice 04: Return two answers through pointers",
+      "resources": [
+        {
+          "title": "Pointers",
+          "url": "https://beej.us/guide/bgc/html/split/pointers.html",
+          "source": "Beej's Guide to C",
+          "summary": "Addresses, dereferencing and pointers as arguments, step by step.",
+          "type": "guide"
+        },
+        {
+          "title": "Functions",
+          "url": "https://beej.us/guide/bgc/html/split/functions.html",
+          "source": "Beej's Guide to C",
+          "summary": "Parameters, return values, passing by value and prototypes.",
           "type": "guide"
         }
       ]
@@ -92,22 +180,66 @@
     {
       "itemKey": "m01-i07-week-05-2d-array-and-recursion",
       "moduleOrder": 1,
-      "itemOrder": 7,
-      "title": "Week 05: 2D array and Recursion",
+      "itemOrder": 9,
+      "title": "Class 05: 2D array and Recursion",
       "resources": [
         {
-          "title": "C Standard Library & Core Language Reference",
-          "url": "https://en.cppreference.com/w/c",
-          "source": "cppreference",
-          "summary": "Complete technical reference for C memory management, pointers, structs, and standard library functions.",
-          "type": "docs"
+          "title": "Multidimensional C-Style Arrays",
+          "url": "https://www.learncpp.com/cpp-tutorial/multidimensional-c-style-arrays/",
+          "source": "LearnCpp.com",
+          "summary": "Rows and columns, how they lie in memory and nested loops over them.",
+          "type": "guide"
         },
         {
-          "title": "VisuAlgo: Interactive Data Structure & Algorithm Visualizations",
-          "url": "https://visualgo.net/en",
-          "source": "VisuAlgo",
-          "summary": "Visual step-by-step trace tool for sorting, BSTs, heaps, shortest paths, and recursion trees.",
+          "title": "Recursion",
+          "url": "https://introcs.cs.princeton.edu/java/23recursion/",
+          "source": "Introduction to Programming, Princeton",
+          "summary": "Base case, call tree and common mistakes, with Hanoi and Fibonacci (in Java).",
           "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m01-i08-assignment-03-functions-pointers-2d-matrix-recursion-problem-set",
+      "moduleOrder": 1,
+      "itemOrder": 10,
+      "title": "Assignment 03: Functions, Pointers, 2D Matrix & Recursion Problem Set",
+      "resources": [
+        {
+          "title": "Recursion",
+          "url": "https://introcs.cs.princeton.edu/java/23recursion/",
+          "source": "Introduction to Programming, Princeton",
+          "summary": "Base case, call tree and common mistakes, with Hanoi and Fibonacci (in Java).",
+          "type": "guide"
+        },
+        {
+          "title": "Multidimensional C-Style Arrays",
+          "url": "https://www.learncpp.com/cpp-tutorial/multidimensional-c-style-arrays/",
+          "source": "LearnCpp.com",
+          "summary": "Rows and columns, how they lie in memory and nested loops over them.",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m01-i10-project-01-cli-student-record-matrix-engine-in-c",
+      "moduleOrder": 1,
+      "itemOrder": 12,
+      "title": "Project 01: CLI Student Record & Matrix Engine in C",
+      "resources": [
+        {
+          "title": "Arrays",
+          "url": "https://beej.us/guide/bgc/html/split/arrays.html",
+          "source": "Beej's Guide to C",
+          "summary": "Declare and fill arrays, their length, and what happens out of bounds.",
+          "type": "guide"
+        },
+        {
+          "title": "GDB Online Compiler and Debugger",
+          "url": "https://www.onlinegdb.com/",
+          "source": "onlinegdb.com",
+          "summary": "Write, run and step through C and C++ in the browser without installing.",
+          "type": "docs"
         }
       ]
     },
@@ -115,20 +247,42 @@
       "itemKey": "m02-i01-week-01-introduction-to-cpp-dynamic-memory-allocation",
       "moduleOrder": 2,
       "itemOrder": 1,
-      "title": "Week 01: Introduction to C++, Dynamic Memory Allocation",
+      "title": "Class 06: Introduction to C++, Dynamic Memory Allocation",
       "resources": [
         {
-          "title": "C Standard Library & Core Language Reference",
-          "url": "https://en.cppreference.com/w/c",
-          "source": "cppreference",
-          "summary": "Complete technical reference for C memory management, pointers, structs, and standard library functions.",
-          "type": "docs"
+          "title": "Dynamic Memory Allocation with new and delete",
+          "url": "https://www.learncpp.com/cpp-tutorial/dynamic-memory-allocation-with-new-and-delete/",
+          "source": "LearnCpp.com",
+          "summary": "Take memory, give it back, and what dangling pointers and leaks are.",
+          "type": "guide"
         },
         {
-          "title": "Learn C++ & Modern STL Foundations",
-          "url": "https://www.learncpp.com/",
-          "source": "LearnCpp",
-          "summary": "Structured C++ handbook covering RAII, references, classes, object lifetimes, and STL containers.",
+          "title": "Memory Management",
+          "url": "https://isocpp.org/wiki/faq/freestore-mgmt",
+          "source": "Standard C++ FAQ",
+          "summary": "Clear answers about new, delete, arrays, leaks and better alternatives.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m02-i01-practice-grow-an-array-by-hand-and-prove-it-does-not-leak",
+      "moduleOrder": 2,
+      "itemOrder": 2,
+      "title": "Practice 06: Grow an array by hand and prove it does not leak",
+      "resources": [
+        {
+          "title": "Dynamic Memory Allocation with new and delete",
+          "url": "https://www.learncpp.com/cpp-tutorial/dynamic-memory-allocation-with-new-and-delete/",
+          "source": "LearnCpp.com",
+          "summary": "Take memory, give it back, and what dangling pointers and leaks are.",
+          "type": "guide"
+        },
+        {
+          "title": "Valgrind Quick Start Guide",
+          "url": "https://valgrind.org/docs/manual/quick-start.html",
+          "source": "Valgrind",
+          "summary": "Find memory leaks and bad reads in a C or C++ program in three steps.",
           "type": "guide"
         }
       ]
@@ -136,22 +290,44 @@
     {
       "itemKey": "m02-i02-week-02-string-class-objects",
       "moduleOrder": 2,
-      "itemOrder": 2,
-      "title": "Week 02: String, Class & Objects",
+      "itemOrder": 3,
+      "title": "Class 07: String, Class & Objects",
       "resources": [
         {
-          "title": "C Standard Library & Core Language Reference",
-          "url": "https://en.cppreference.com/w/c",
-          "source": "cppreference",
-          "summary": "Complete technical reference for C memory management, pointers, structs, and standard library functions.",
-          "type": "docs"
+          "title": "Introduction to Classes",
+          "url": "https://www.learncpp.com/cpp-tutorial/introduction-to-classes/",
+          "source": "LearnCpp.com",
+          "summary": "Why data and functions belong together and how a first class looks.",
+          "type": "guide"
         },
         {
-          "title": "Learn C++ & Modern STL Foundations",
-          "url": "https://www.learncpp.com/",
-          "source": "LearnCpp",
-          "summary": "Structured C++ handbook covering RAII, references, classes, object lifetimes, and STL containers.",
+          "title": "Introduction to std::string",
+          "url": "https://www.learncpp.com/cpp-tutorial/introduction-to-stdstring/",
+          "source": "LearnCpp.com",
+          "summary": "Create, read, change and measure strings the C++ way.",
           "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m02-i03-assignment-04-dynamic-memory-allocation-oop-student-sorter-custo",
+      "moduleOrder": 2,
+      "itemOrder": 4,
+      "title": "Assignment 04: Dynamic Memory Allocation, OOP Student Sorter & Custom Comparator Lab in C++",
+      "resources": [
+        {
+          "title": "Introduction to Classes",
+          "url": "https://www.learncpp.com/cpp-tutorial/introduction-to-classes/",
+          "source": "LearnCpp.com",
+          "summary": "Why data and functions belong together and how a first class looks.",
+          "type": "guide"
+        },
+        {
+          "title": "std::sort",
+          "url": "https://en.cppreference.com/cpp/algorithm/sort",
+          "source": "cppreference.com",
+          "summary": "Sort a range, with a custom compare function and the complexity.",
+          "type": "docs"
         }
       ]
     },
@@ -159,20 +335,42 @@
       "itemKey": "m03-i01-week-01-complexity-vector-binary-search",
       "moduleOrder": 3,
       "itemOrder": 1,
-      "title": "Week 01: Complexity, Vector & Binary Search",
+      "title": "Class 08: Complexity, Vector & Binary Search",
       "resources": [
         {
-          "title": "C Standard Library & Core Language Reference",
-          "url": "https://en.cppreference.com/w/c",
-          "source": "cppreference",
-          "summary": "Complete technical reference for C memory management, pointers, structs, and standard library functions.",
-          "type": "docs"
+          "title": "Time Complexity",
+          "url": "https://usaco.guide/bronze/time-comp",
+          "source": "USACO Guide",
+          "summary": "Count the steps of a program and see which input size still fits the limit.",
+          "type": "guide"
         },
         {
-          "title": "Learn C++ & Modern STL Foundations",
-          "url": "https://www.learncpp.com/",
-          "source": "LearnCpp",
-          "summary": "Structured C++ handbook covering RAII, references, classes, object lifetimes, and STL containers.",
+          "title": "Binary Search",
+          "url": "https://cp-algorithms.com/num_methods/binary_search.html",
+          "source": "CP-Algorithms",
+          "summary": "Search in sorted arrays and search on the answer, with careful borders.",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m03-i02-assignment-05-prefix-sum-vector-binary-search-problem-set",
+      "moduleOrder": 3,
+      "itemOrder": 2,
+      "title": "Assignment 05: Prefix Sum, Vector & Binary Search Problem Set",
+      "resources": [
+        {
+          "title": "Time Complexity",
+          "url": "https://usaco.guide/bronze/time-comp",
+          "source": "USACO Guide",
+          "summary": "Count the steps of a program and see which input size still fits the limit.",
+          "type": "guide"
+        },
+        {
+          "title": "Binary Search",
+          "url": "https://cp-algorithms.com/num_methods/binary_search.html",
+          "source": "CP-Algorithms",
+          "summary": "Search in sorted arrays and search on the answer, with careful borders.",
           "type": "guide"
         }
       ]
@@ -181,20 +379,42 @@
       "itemKey": "m03-i03-week-02-singly-linked-list",
       "moduleOrder": 3,
       "itemOrder": 3,
-      "title": "Week 02: Singly Linked List",
+      "title": "Class 09: Singly Linked List",
       "resources": [
         {
-          "title": "C Standard Library & Core Language Reference",
-          "url": "https://en.cppreference.com/w/c",
-          "source": "cppreference",
-          "summary": "Complete technical reference for C memory management, pointers, structs, and standard library functions.",
-          "type": "docs"
+          "title": "Linked List, Stack, Queue, Deque",
+          "url": "https://visualgo.net/en/list",
+          "source": "VisuAlgo",
+          "summary": "Watch insert, search and delete in lists one step at a time.",
+          "type": "guide"
         },
         {
-          "title": "VisuAlgo: Interactive Data Structure & Algorithm Visualizations",
-          "url": "https://visualgo.net/en",
+          "title": "CS50x Notes: Data Structures",
+          "url": "https://cs50.harvard.edu/x/notes/5/",
+          "source": "Harvard University",
+          "summary": "Linked lists, trees, hash tables and tries in C with drawings.",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m03-i03-practice-reverse-a-linked-list-without-losing-half-of-it",
+      "moduleOrder": 3,
+      "itemOrder": 4,
+      "title": "Practice 09: Reverse a linked list without losing half of it",
+      "resources": [
+        {
+          "title": "Linked List, Stack, Queue, Deque",
+          "url": "https://visualgo.net/en/list",
           "source": "VisuAlgo",
-          "summary": "Visual step-by-step trace tool for sorting, BSTs, heaps, shortest paths, and recursion trees.",
+          "summary": "Watch insert, search and delete in lists one step at a time.",
+          "type": "guide"
+        },
+        {
+          "title": "CS50x Notes: Data Structures",
+          "url": "https://cs50.harvard.edu/x/notes/5/",
+          "source": "Harvard University",
+          "summary": "Linked lists, trees, hash tables and tries in C with drawings.",
           "type": "guide"
         }
       ]
@@ -202,21 +422,43 @@
     {
       "itemKey": "m03-i04-week-03-stl-list-linked-list-problem-solving-midterm",
       "moduleOrder": 3,
-      "itemOrder": 4,
-      "title": "Week 03: STL List, Linked List Problem Solving & Midterm",
+      "itemOrder": 5,
+      "title": "Class 10: STL List, Linked List Problem Solving & Midterm",
       "resources": [
         {
-          "title": "Learn C++ & Modern STL Foundations",
-          "url": "https://www.learncpp.com/",
-          "source": "LearnCpp",
-          "summary": "Structured C++ handbook covering RAII, references, classes, object lifetimes, and STL containers.",
-          "type": "guide"
+          "title": "std::list",
+          "url": "https://en.cppreference.com/cpp/container/list",
+          "source": "cppreference.com",
+          "summary": "The doubly linked list of C++: its functions and what each one costs.",
+          "type": "docs"
         },
         {
-          "title": "VisuAlgo: Interactive Data Structure & Algorithm Visualizations",
-          "url": "https://visualgo.net/en",
-          "source": "VisuAlgo",
-          "summary": "Visual step-by-step trace tool for sorting, BSTs, heaps, shortest paths, and recursion trees.",
+          "title": "Linked List Cheatsheet",
+          "url": "https://www.techinterviewhandbook.org/algorithms/linked-list/",
+          "source": "Tech Interview Handbook",
+          "summary": "Dummy node, two pointers and the special cases to test.",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m03-i05-assignment-06-singly-stl-linked-list-operations-browser-history",
+      "moduleOrder": 3,
+      "itemOrder": 6,
+      "title": "Assignment 06: Singly/STL Linked List Operations & Browser History Simulator",
+      "resources": [
+        {
+          "title": "std::list",
+          "url": "https://en.cppreference.com/cpp/container/list",
+          "source": "cppreference.com",
+          "summary": "The doubly linked list of C++: its functions and what each one costs.",
+          "type": "docs"
+        },
+        {
+          "title": "Linked List Cheatsheet",
+          "url": "https://www.techinterviewhandbook.org/algorithms/linked-list/",
+          "source": "Tech Interview Handbook",
+          "summary": "Dummy node, two pointers and the special cases to test.",
           "type": "guide"
         }
       ]
@@ -225,21 +467,43 @@
       "itemKey": "m04-i01-week-04-stack-queue",
       "moduleOrder": 4,
       "itemOrder": 1,
-      "title": "Week 04: Stack & Queue",
+      "title": "Class 11: Stack & Queue",
       "resources": [
         {
-          "title": "VisuAlgo: Interactive Data Structure & Algorithm Visualizations",
-          "url": "https://visualgo.net/en",
-          "source": "VisuAlgo",
-          "summary": "Visual step-by-step trace tool for sorting, BSTs, heaps, shortest paths, and recursion trees.",
+          "title": "Bags, Queues, and Stacks",
+          "url": "https://algs4.cs.princeton.edu/13stacks/",
+          "source": "Algorithms, 4th Edition, Princeton",
+          "summary": "Both structures built with arrays and with lists, plus expressions (in Java).",
           "type": "guide"
         },
         {
-          "title": "CP-Algorithms: Graph, Tree & Dynamic Programming Guides",
-          "url": "https://cp-algorithms.com/",
-          "source": "CP-Algorithms",
-          "summary": "Mathematically rigorous algorithm articles with proofs and clean C++/Python implementations.",
+          "title": "Shunting Yard Algorithm",
+          "url": "https://en.wikipedia.org/wiki/Shunting_yard_algorithm",
+          "source": "Wikipedia",
+          "summary": "Turn a typed formula into postfix form with one stack, worked through.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m04-i02-assignment-07-custom-stack-queue-engine-balanced-brackets-expres",
+      "moduleOrder": 4,
+      "itemOrder": 2,
+      "title": "Assignment 07: Custom Stack/Queue Engine, Balanced Brackets & Expression Evaluator",
+      "resources": [
+        {
+          "title": "Bags, Queues, and Stacks",
+          "url": "https://algs4.cs.princeton.edu/13stacks/",
+          "source": "Algorithms, 4th Edition, Princeton",
+          "summary": "Both structures built with arrays and with lists, plus expressions (in Java).",
           "type": "guide"
+        },
+        {
+          "title": "Shunting Yard Algorithm",
+          "url": "https://en.wikipedia.org/wiki/Shunting_yard_algorithm",
+          "source": "Wikipedia",
+          "summary": "Turn a typed formula into postfix form with one stack, worked through.",
+          "type": "docs"
         }
       ]
     },
@@ -247,20 +511,42 @@
       "itemKey": "m04-i03-week-05-binary-tree",
       "moduleOrder": 4,
       "itemOrder": 3,
-      "title": "Week 05: Binary Tree",
+      "title": "Class 12: Binary Tree",
       "resources": [
         {
-          "title": "C Standard Library & Core Language Reference",
-          "url": "https://en.cppreference.com/w/c",
-          "source": "cppreference",
-          "summary": "Complete technical reference for C memory management, pointers, structs, and standard library functions.",
+          "title": "Tree Traversal",
+          "url": "https://en.wikipedia.org/wiki/Tree_traversal",
+          "source": "Wikipedia",
+          "summary": "Preorder, inorder, postorder and level order with pictures and pseudocode.",
           "type": "docs"
         },
         {
-          "title": "CP-Algorithms: Graph, Tree & Dynamic Programming Guides",
-          "url": "https://cp-algorithms.com/",
-          "source": "CP-Algorithms",
-          "summary": "Mathematically rigorous algorithm articles with proofs and clean C++/Python implementations.",
+          "title": "Tree Cheatsheet",
+          "url": "https://www.techinterviewhandbook.org/algorithms/tree/",
+          "source": "Tech Interview Handbook",
+          "summary": "Terms, traversals, common routines and special cases of tree questions.",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m04-i03-practice-ask-each-tree-node-two-questions",
+      "moduleOrder": 4,
+      "itemOrder": 4,
+      "title": "Practice 12: Ask each tree node two questions",
+      "resources": [
+        {
+          "title": "Tree Traversal",
+          "url": "https://en.wikipedia.org/wiki/Tree_traversal",
+          "source": "Wikipedia",
+          "summary": "Preorder, inorder, postorder and level order with pictures and pseudocode.",
+          "type": "docs"
+        },
+        {
+          "title": "Tree Cheatsheet",
+          "url": "https://www.techinterviewhandbook.org/algorithms/tree/",
+          "source": "Tech Interview Handbook",
+          "summary": "Terms, traversals, common routines and special cases of tree questions.",
           "type": "guide"
         }
       ]
@@ -268,22 +554,66 @@
     {
       "itemKey": "m04-i04-week-06-bst-heap-stl",
       "moduleOrder": 4,
-      "itemOrder": 4,
-      "title": "Week 06: BST, Heap & STL",
+      "itemOrder": 5,
+      "title": "Class 13: BST, Heap & STL",
       "resources": [
         {
-          "title": "VisuAlgo: Interactive Data Structure & Algorithm Visualizations",
-          "url": "https://visualgo.net/en",
+          "title": "Binary Search Tree, AVL Tree",
+          "url": "https://visualgo.net/en/bst",
           "source": "VisuAlgo",
-          "summary": "Visual step-by-step trace tool for sorting, BSTs, heaps, shortest paths, and recursion trees.",
+          "summary": "Insert, delete and search in a tree and watch how AVL rotates.",
           "type": "guide"
         },
         {
-          "title": "Learn C++ & Modern STL Foundations",
-          "url": "https://www.learncpp.com/",
-          "source": "LearnCpp",
-          "summary": "Structured C++ handbook covering RAII, references, classes, object lifetimes, and STL containers.",
+          "title": "Priority Queues",
+          "url": "https://algs4.cs.princeton.edu/24pq/",
+          "source": "Algorithms, 4th Edition, Princeton",
+          "summary": "Binary heap, sink and swim, and heapsort with pictures (in Java).",
           "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m04-i05-assignment-08-binary-tree-traversals-bst-operations-priority-que",
+      "moduleOrder": 4,
+      "itemOrder": 6,
+      "title": "Assignment 08: Binary Tree Traversals, BST Operations & Priority Queue/Heap Problem Set",
+      "resources": [
+        {
+          "title": "Binary Search Tree, AVL Tree",
+          "url": "https://visualgo.net/en/bst",
+          "source": "VisuAlgo",
+          "summary": "Insert, delete and search in a tree and watch how AVL rotates.",
+          "type": "guide"
+        },
+        {
+          "title": "Priority Queues",
+          "url": "https://algs4.cs.princeton.edu/24pq/",
+          "source": "Algorithms, 4th Edition, Princeton",
+          "summary": "Binary heap, sink and swim, and heapsort with pictures (in Java).",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m04-i07-project-02-custom-stl-inspired-data-structures-library",
+      "moduleOrder": 4,
+      "itemOrder": 8,
+      "title": "Project 02: Custom STL-Inspired Data Structures Library",
+      "resources": [
+        {
+          "title": "CS50x Notes: Data Structures",
+          "url": "https://cs50.harvard.edu/x/notes/5/",
+          "source": "Harvard University",
+          "summary": "Linked lists, trees, hash tables and tries in C with drawings.",
+          "type": "guide"
+        },
+        {
+          "title": "std::priority_queue",
+          "url": "https://en.cppreference.com/cpp/container/priority_queue",
+          "source": "cppreference.com",
+          "summary": "The heap of C++: push, pop and top, and how to order it yourself.",
+          "type": "docs"
         }
       ]
     },
@@ -291,20 +621,64 @@
       "itemKey": "m05-i01-week-01-graph-representation-traversal",
       "moduleOrder": 5,
       "itemOrder": 1,
-      "title": "Week 01: Graph Representation & Traversal",
+      "title": "Class 14: Graph Representation & Traversal",
       "resources": [
         {
-          "title": "CP-Algorithms: Graph, Tree & Dynamic Programming Guides",
-          "url": "https://cp-algorithms.com/",
-          "source": "CP-Algorithms",
-          "summary": "Mathematically rigorous algorithm articles with proofs and clean C++/Python implementations.",
+          "title": "Undirected Graphs",
+          "url": "https://algs4.cs.princeton.edu/41graph/",
+          "source": "Algorithms, 4th Edition, Princeton",
+          "summary": "Terms, adjacency lists, depth-first and breadth-first search (in Java).",
           "type": "guide"
         },
         {
-          "title": "VisuAlgo: Interactive Data Structure & Algorithm Visualizations",
-          "url": "https://visualgo.net/en",
-          "source": "VisuAlgo",
-          "summary": "Visual step-by-step trace tool for sorting, BSTs, heaps, shortest paths, and recursion trees.",
+          "title": "Breadth-First Search",
+          "url": "https://cp-algorithms.com/graph/breadth-first-search.html",
+          "source": "CP-Algorithms",
+          "summary": "Fewest-edge paths, how to print the path, and where the idea is used.",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m05-i01-practice-see-the-graph-hidden-in-a-story",
+      "moduleOrder": 5,
+      "itemOrder": 2,
+      "title": "Practice 14: See the graph hidden in a story",
+      "resources": [
+        {
+          "title": "Undirected Graphs",
+          "url": "https://algs4.cs.princeton.edu/41graph/",
+          "source": "Algorithms, 4th Edition, Princeton",
+          "summary": "Terms, adjacency lists, depth-first and breadth-first search (in Java).",
+          "type": "guide"
+        },
+        {
+          "title": "Breadth-First Search",
+          "url": "https://cp-algorithms.com/graph/breadth-first-search.html",
+          "source": "CP-Algorithms",
+          "summary": "Fewest-edge paths, how to print the path, and where the idea is used.",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m05-i02-assignment-09-grid-graph-traversal-lab-bfs-dfs-connected-compone",
+      "moduleOrder": 5,
+      "itemOrder": 3,
+      "title": "Assignment 09: Grid & Graph Traversal Lab — BFS/DFS & Connected Components",
+      "resources": [
+        {
+          "title": "Graph Traversal",
+          "url": "https://usaco.guide/silver/graph-traversal",
+          "source": "USACO Guide",
+          "summary": "Connected components and two-colouring with depth-first and breadth-first search.",
+          "type": "guide"
+        },
+        {
+          "title": "Topological Sorting",
+          "url": "https://cp-algorithms.com/graph/topological-sort.html",
+          "source": "CP-Algorithms",
+          "summary": "Order tasks so that every requirement comes first, with short code.",
           "type": "guide"
         }
       ]
@@ -312,66 +686,154 @@
     {
       "itemKey": "m05-i03-week-02-cycle-detection-dijkstra",
       "moduleOrder": 5,
-      "itemOrder": 3,
-      "title": "Week 02: Cycle Detection & Dijkstra",
+      "itemOrder": 4,
+      "title": "Class 15: Cycle Detection & Dijkstra",
       "resources": [
         {
-          "title": "CP-Algorithms: Graph, Tree & Dynamic Programming Guides",
-          "url": "https://cp-algorithms.com/",
+          "title": "Checking a Graph for Acyclicity and Finding a Cycle",
+          "url": "https://cp-algorithms.com/graph/finding-cycle.html",
           "source": "CP-Algorithms",
-          "summary": "Mathematically rigorous algorithm articles with proofs and clean C++/Python implementations.",
+          "summary": "Three colours in a depth-first search, for directed and undirected graphs.",
           "type": "guide"
         },
         {
-          "title": "C Standard Library & Core Language Reference",
-          "url": "https://en.cppreference.com/w/c",
-          "source": "cppreference",
-          "summary": "Complete technical reference for C memory management, pointers, structs, and standard library functions.",
-          "type": "docs"
+          "title": "Dijkstra on Sparse Graphs",
+          "url": "https://cp-algorithms.com/graph/dijkstra_sparse.html",
+          "source": "CP-Algorithms",
+          "summary": "The version with a set or a priority queue, with code and running time.",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m05-i03-practice-know-when-the-fewest-stops-is-not-the-cheapest-way",
+      "moduleOrder": 5,
+      "itemOrder": 5,
+      "title": "Practice 15: Know when the fewest stops is not the cheapest way",
+      "resources": [
+        {
+          "title": "Dijkstra on Sparse Graphs",
+          "url": "https://cp-algorithms.com/graph/dijkstra_sparse.html",
+          "source": "CP-Algorithms",
+          "summary": "The version with a set or a priority queue, with code and running time.",
+          "type": "guide"
+        },
+        {
+          "title": "Checking a Graph for Acyclicity and Finding a Cycle",
+          "url": "https://cp-algorithms.com/graph/finding-cycle.html",
+          "source": "CP-Algorithms",
+          "summary": "Three colours in a depth-first search, for directed and undirected graphs.",
+          "type": "guide"
         }
       ]
     },
     {
       "itemKey": "m05-i04-week-03-bellman-ford-floyd-warshall-algorithm-dsu",
       "moduleOrder": 5,
-      "itemOrder": 4,
-      "title": "Week 03: Bellman-Ford, Floyd-Warshall Algorithm & DSU",
+      "itemOrder": 6,
+      "title": "Class 16: Bellman-Ford, Floyd-Warshall Algorithm & DSU",
       "resources": [
         {
-          "title": "CP-Algorithms: Graph, Tree & Dynamic Programming Guides",
-          "url": "https://cp-algorithms.com/",
+          "title": "Bellman-Ford Algorithm",
+          "url": "https://cp-algorithms.com/graph/bellman_ford.html",
           "source": "CP-Algorithms",
-          "summary": "Mathematically rigorous algorithm articles with proofs and clean C++/Python implementations.",
+          "summary": "Shortest paths with negative weights and how to detect a negative cycle.",
           "type": "guide"
         },
         {
-          "title": "C Standard Library & Core Language Reference",
-          "url": "https://en.cppreference.com/w/c",
-          "source": "cppreference",
-          "summary": "Complete technical reference for C memory management, pointers, structs, and standard library functions.",
-          "type": "docs"
+          "title": "Disjoint Set Union",
+          "url": "https://cp-algorithms.com/data_structures/disjoint_set_union.html",
+          "source": "CP-Algorithms",
+          "summary": "Union by size and path compression, with many uses.",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m05-i05-assignment-10-weighted-shortest-path-dijkstra-bellman-ford-floyd",
+      "moduleOrder": 5,
+      "itemOrder": 7,
+      "title": "Assignment 10: Weighted Shortest Path — Dijkstra, Bellman-Ford, Floyd-Warshall & DSU Cycle Auditor",
+      "resources": [
+        {
+          "title": "Bellman-Ford Algorithm",
+          "url": "https://cp-algorithms.com/graph/bellman_ford.html",
+          "source": "CP-Algorithms",
+          "summary": "Shortest paths with negative weights and how to detect a negative cycle.",
+          "type": "guide"
+        },
+        {
+          "title": "Disjoint Set Union",
+          "url": "https://cp-algorithms.com/data_structures/disjoint_set_union.html",
+          "source": "CP-Algorithms",
+          "summary": "Union by size and path compression, with many uses.",
+          "type": "guide"
         }
       ]
     },
     {
       "itemKey": "m05-i06-week-04-dynamic-programming-0-1-knapsack",
       "moduleOrder": 5,
-      "itemOrder": 6,
-      "title": "Week 04: Dynamic Programming, 0-1 Knapsack",
+      "itemOrder": 8,
+      "title": "Class 17: Dynamic Programming, 0-1 Knapsack",
       "resources": [
         {
-          "title": "CP-Algorithms: Graph, Tree & Dynamic Programming Guides",
-          "url": "https://cp-algorithms.com/",
+          "title": "Introduction to Dynamic Programming",
+          "url": "https://cp-algorithms.com/dynamic_programming/intro-to-dp.html",
           "source": "CP-Algorithms",
-          "summary": "Mathematically rigorous algorithm articles with proofs and clean C++/Python implementations.",
+          "summary": "From slow recursion to memo and table, shown with Fibonacci numbers.",
           "type": "guide"
         },
         {
-          "title": "C Standard Library & Core Language Reference",
-          "url": "https://en.cppreference.com/w/c",
-          "source": "cppreference",
-          "summary": "Complete technical reference for C memory management, pointers, structs, and standard library functions.",
-          "type": "docs"
+          "title": "Knapsack Problem",
+          "url": "https://cp-algorithms.com/dynamic_programming/knapsack.html",
+          "source": "CP-Algorithms",
+          "summary": "0/1 and unlimited knapsack and why the direction of the loop matters.",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m05-i06-practice-write-the-one-sentence-that-unlocks-a-dp",
+      "moduleOrder": 5,
+      "itemOrder": 9,
+      "title": "Practice 17: Write the one sentence that unlocks a DP",
+      "resources": [
+        {
+          "title": "Introduction to Dynamic Programming",
+          "url": "https://cp-algorithms.com/dynamic_programming/intro-to-dp.html",
+          "source": "CP-Algorithms",
+          "summary": "From slow recursion to memo and table, shown with Fibonacci numbers.",
+          "type": "guide"
+        },
+        {
+          "title": "Knapsack Problem",
+          "url": "https://cp-algorithms.com/dynamic_programming/knapsack.html",
+          "source": "CP-Algorithms",
+          "summary": "0/1 and unlimited knapsack and why the direction of the loop matters.",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m05-i08-final-capstone-graph-navigation-dp-resource-optimization-engine",
+      "moduleOrder": 5,
+      "itemOrder": 11,
+      "title": "Final Capstone: Graph Navigation & DP Resource Optimization Engine",
+      "resources": [
+        {
+          "title": "Dijkstra on Sparse Graphs",
+          "url": "https://cp-algorithms.com/graph/dijkstra_sparse.html",
+          "source": "CP-Algorithms",
+          "summary": "The version with a set or a priority queue, with code and running time.",
+          "type": "guide"
+        },
+        {
+          "title": "Knapsack Problem",
+          "url": "https://cp-algorithms.com/dynamic_programming/knapsack.html",
+          "source": "CP-Algorithms",
+          "summary": "0/1 and unlimited knapsack and why the direction of the loop matters.",
+          "type": "guide"
         }
       ]
     },
@@ -379,21 +841,43 @@
       "itemKey": "m06-i01-bonus-week-knapsack-variation-merge-sort-lcs-mst",
       "moduleOrder": 6,
       "itemOrder": 1,
-      "title": "Bonus Week: Knapsack Variation, Merge Sort, LCS, MST",
+      "title": "Class 18: Knapsack Variation, Merge Sort, LCS, MST",
       "resources": [
         {
-          "title": "CP-Algorithms: Graph, Tree & Dynamic Programming Guides",
-          "url": "https://cp-algorithms.com/",
-          "source": "CP-Algorithms",
-          "summary": "Mathematically rigorous algorithm articles with proofs and clean C++/Python implementations.",
+          "title": "Mergesort",
+          "url": "https://algs4.cs.princeton.edu/22mergesort/",
+          "source": "Algorithms, 4th Edition, Princeton",
+          "summary": "The merge step, top-down and bottom-up sorting and their cost (in Java).",
           "type": "guide"
         },
         {
-          "title": "C Standard Library & Core Language Reference",
-          "url": "https://en.cppreference.com/w/c",
-          "source": "cppreference",
-          "summary": "Complete technical reference for C memory management, pointers, structs, and standard library functions.",
-          "type": "docs"
+          "title": "Minimum Spanning Trees",
+          "url": "https://algs4.cs.princeton.edu/43mst/",
+          "source": "Algorithms, 4th Edition, Princeton",
+          "summary": "The cut property and the algorithms of Kruskal and Prim (in Java).",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m06-i01-practice-see-four-hard-looking-topics-as-small-variations",
+      "moduleOrder": 6,
+      "itemOrder": 2,
+      "title": "Practice 18: See four hard-looking topics as small variations",
+      "resources": [
+        {
+          "title": "Mergesort",
+          "url": "https://algs4.cs.princeton.edu/22mergesort/",
+          "source": "Algorithms, 4th Edition, Princeton",
+          "summary": "The merge step, top-down and bottom-up sorting and their cost (in Java).",
+          "type": "guide"
+        },
+        {
+          "title": "Minimum Spanning Trees",
+          "url": "https://algs4.cs.princeton.edu/43mst/",
+          "source": "Algorithms, 4th Edition, Princeton",
+          "summary": "The cut property and the algorithms of Kruskal and Prim (in Java).",
+          "type": "guide"
         }
       ]
     }

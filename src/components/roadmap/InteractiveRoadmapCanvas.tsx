@@ -9,16 +9,13 @@ import {
   orderedStageItems,
   partitionRoadmapGroups,
   trackOfGroup,
-  type RoadmapItem,
   type StageGroup,
 } from "./roadmap-flow";
-import type { PublicRoadmap, RoadmapStage } from "./types";
+import type { PublicRoadmap, RoadmapItem, RoadmapStage } from "./types";
 import styles from "./roadmap.module.css";
 
 export interface InteractiveRoadmapCanvasProps {
   roadmap: PublicRoadmap;
-  enrolled?: boolean;
-  slotsFull?: boolean;
   embedded?: boolean;
   eyebrow?: string;
   heading?: string;
@@ -27,10 +24,10 @@ export interface InteractiveRoadmapCanvasProps {
 const LEGEND_ITEMS: ReadonlyArray<{ type: string; label: string }> = [
   { type: "class", label: "Class" },
   { type: "conceptual_session", label: "Conceptual" },
-  { type: "assignment", label: "Homework" },
+  { type: "assignment", label: "Homework (optional)" },
   { type: "quiz", label: "Quiz (90%)" },
-  { type: "project", label: "Project" },
-  { type: "capstone", label: "Capstone" },
+  { type: "project", label: "Project (required)" },
+  { type: "capstone", label: "Capstone (required)" },
   { type: "mock_interview", label: "Mock" },
 ];
 
@@ -535,18 +532,6 @@ export function InteractiveRoadmapCanvas({
           </details>
         )}
       </section>
-      {!embedded && (
-        <footer className={styles.contributeBar}>
-          <a
-            href={`https://github.com/raselahmed2023/PL-Tutor/tree/main/content/courses/${encodeURIComponent(roadmap.course.slug)}`}
-            target="_blank"
-            rel="noopener noreferrer"
-            className={styles.contributeLink}
-          >
-            Suggest a better video or improve this roadmap on GitHub →
-          </a>
-        </footer>
-      )}
     </div>
   );
 }

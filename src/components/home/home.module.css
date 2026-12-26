@@ -67,34 +67,6 @@
 .helpCard svg { color: var(--accent); margin-bottom: .7rem; }
 .helpCard h3 { font-size: 1.08rem; font-weight: 600; margin-bottom: .45rem; }
 .helpCard p { color: var(--text-muted); font-size: .9rem; line-height: 1.6; }
-.communityBanner {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  flex-wrap: wrap;
-  gap: 1rem;
-  padding: 1.35rem 1.6rem;
-  border: 1px solid var(--border);
-  border-radius: 10px;
-  background: var(--surface);
-}
-.communityText strong { display: block; font-size: 1rem; color: var(--text); margin-bottom: .25rem; }
-.communityText p { margin: 0; color: var(--text-muted); font-size: .92rem; }
-.communityLink {
-  display: inline-flex;
-  align-items: center;
-  gap: .5rem;
-  padding: .62rem 1.05rem;
-  border-radius: 6px;
-  border: 1px solid var(--accent);
-  background: var(--accent-tint);
-  color: var(--accent-ink);
-  font-size: .86rem;
-  font-weight: 600;
-  text-decoration: none;
-  max-width: 100%;
-}
-.communityLink:hover { background: var(--accent); color: #ffffff; }
 .faqList { display: grid; gap: .75rem; }
 .faqItem {
   border: 1px solid var(--border);

@@ -4,7 +4,7 @@
     {
       "itemKey": "m01-i04-cyber-basics-law-and-lab-setup-checkpoint",
       "moduleOrder": 1,
-      "itemOrder": 4,
+      "itemOrder": 5,
       "title": "Cyber Basics, Law and Lab Setup checkpoint",
       "passThreshold": 90,
       "questions": [
@@ -331,7 +331,7 @@
     {
       "itemKey": "m02-i07-linux-and-networking-checkpoint",
       "moduleOrder": 2,
-      "itemOrder": 7,
+      "itemOrder": 9,
       "title": "Linux and Networking checkpoint",
       "passThreshold": 90,
       "questions": [
@@ -658,7 +658,7 @@
     {
       "itemKey": "m03-i04-os-databases-cloud-and-vps-checkpoint",
       "moduleOrder": 3,
-      "itemOrder": 4,
+      "itemOrder": 5,
       "title": "OS, Databases, Cloud and VPS checkpoint",
       "passThreshold": 90,
       "questions": [
@@ -985,7 +985,7 @@
     {
       "itemKey": "m04-i07-foundation-quiz-90-gate",
       "moduleOrder": 4,
-      "itemOrder": 7,
+      "itemOrder": 9,
       "title": "Foundation Quiz (90% Gate)",
       "passThreshold": 90,
       "questions": [
@@ -1312,7 +1312,7 @@
     {
       "itemKey": "m05-i06-network-security-and-vulnerability-assessment-checkpoint",
       "moduleOrder": 5,
-      "itemOrder": 6,
+      "itemOrder": 9,
       "title": "Network Security and Vulnerability Assessment checkpoint",
       "passThreshold": 90,
       "questions": [
@@ -1639,7 +1639,7 @@
     {
       "itemKey": "m06-i15-web-security-quiz-90-gate",
       "moduleOrder": 6,
-      "itemOrder": 15,
+      "itemOrder": 23,
       "title": "Web Security Quiz (90% Gate)",
       "passThreshold": 90,
       "questions": [
@@ -1966,7 +1966,7 @@
     {
       "itemKey": "m07-i04-recon-and-bug-bounty-checkpoint",
       "moduleOrder": 7,
-      "itemOrder": 4,
+      "itemOrder": 5,
       "title": "Recon and Bug Bounty checkpoint",
       "passThreshold": 90,
       "questions": [
@@ -2293,7 +2293,7 @@
     {
       "itemKey": "m08-i10-offensive-quiz-90-gate",
       "moduleOrder": 8,
-      "itemOrder": 10,
+      "itemOrder": 15,
       "title": "Offensive Quiz (90% Gate)",
       "passThreshold": 90,
       "questions": [
@@ -2620,7 +2620,7 @@
     {
       "itemKey": "m09-i04-soc-siem-and-edr-checkpoint",
       "moduleOrder": 9,
-      "itemOrder": 4,
+      "itemOrder": 5,
       "title": "SOC, SIEM and EDR checkpoint",
       "passThreshold": 90,
       "questions": [
@@ -2947,7 +2947,7 @@
     {
       "itemKey": "m10-i04-incident-response-and-purple-team-checkpoint",
       "moduleOrder": 10,
-      "itemOrder": 4,
+      "itemOrder": 5,
       "title": "Incident Response and Purple Team checkpoint",
       "passThreshold": 90,
       "questions": [
@@ -3274,7 +3274,7 @@
     {
       "itemKey": "m11-i06-defensive-cloud-quiz-90-gate",
       "moduleOrder": 11,
-      "itemOrder": 6,
+      "itemOrder": 9,
       "title": "Defensive & Cloud Quiz (90% Gate)",
       "passThreshold": 90,
       "questions": [
@@ -3601,7 +3601,7 @@
     {
       "itemKey": "m12-i06-ai-and-agentic-ai-security-checkpoint",
       "moduleOrder": 12,
-      "itemOrder": 6,
+      "itemOrder": 9,
       "title": "AI and Agentic AI Security checkpoint",
       "passThreshold": 90,
       "questions": [
@@ -3928,7 +3928,7 @@
     {
       "itemKey": "m13-i06-final-mastery-quiz-90-gate",
       "moduleOrder": 13,
-      "itemOrder": 6,
+      "itemOrder": 9,
       "title": "Final Mastery Quiz (90% Gate)",
       "passThreshold": 90,
       "questions": [
@@ -4255,7 +4255,7 @@
     {
       "itemKey": "m14-i03-capstone-and-demo-day-checkpoint",
       "moduleOrder": 14,
-      "itemOrder": 3,
+      "itemOrder": 5,
       "title": "Capstone and Demo Day checkpoint",
       "passThreshold": 90,
       "questions": [

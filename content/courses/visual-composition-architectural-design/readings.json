@@ -8,17 +8,39 @@
       "title": "Class 01: Swiss Grid Systems & Modular Layouts",
       "resources": [
         {
-          "title": "Butterick's Practical Typography: Hierarchy, Spacing & Grids",
-          "url": "https://practicaltypography.com/",
-          "source": "Practical Typography",
-          "summary": "Classic visual design reference on type pairing, line length, vertical rhythm, and readable composition.",
+          "title": "Building Better UI Designs With Layout Grids",
+          "url": "https://www.smashingmagazine.com/2017/12/building-better-ui-designs-layout-grids/",
+          "source": "Smashing Magazine",
+          "summary": "Column, modular, baseline and other grids and how to choose one.",
           "type": "guide"
         },
         {
-          "title": "Nielsen Norman Group: 10 Usability Heuristics & UX Research",
-          "url": "https://www.nngroup.com/articles/ten-usability-heuristics/",
-          "source": "Nielsen Norman Group",
-          "summary": "Evidence-based UX research guide covering usability heuristics, mental models, and user testing methods.",
+          "title": "Lessons From Swiss Style Graphic Design",
+          "url": "https://www.smashingmagazine.com/2009/07/lessons-from-swiss-style-graphic-design/",
+          "source": "Smashing Magazine",
+          "summary": "Where the style comes from and how grid, type and empty space work together.",
+          "type": "blog"
+        }
+      ]
+    },
+    {
+      "itemKey": "m01-i02-rebuild-a-poster-on-a-12-column-grid",
+      "moduleOrder": 1,
+      "itemOrder": 2,
+      "title": "Rebuild a Poster on a 12-Column Grid",
+      "resources": [
+        {
+          "title": "Building Better UI Designs With Layout Grids",
+          "url": "https://www.smashingmagazine.com/2017/12/building-better-ui-designs-layout-grids/",
+          "source": "Smashing Magazine",
+          "summary": "Column, modular, baseline and other grids and how to choose one.",
+          "type": "guide"
+        },
+        {
+          "title": "Setting Type on the Web to a Baseline Grid",
+          "url": "https://alistapart.com/article/settingtypeontheweb/",
+          "source": "A List Apart",
+          "summary": "Keeps text of different sizes on one shared line rhythm.",
           "type": "blog"
         }
       ]
@@ -30,40 +52,84 @@
       "title": "Class 02: Islamic Geometric Patterns & Girih Construction",
       "resources": [
         {
-          "title": "The Met Museum: Geometric Patterns in Islamic Art",
-          "url": "https://www.metmuseum.org/toah/hd/geom/hd_geom.htm",
-          "source": "The Met Museum",
-          "summary": "Curatorial essay explaining compass-and-straightedge grids, polygonal symmetry, and historic girih craft.",
-          "type": "blog"
+          "title": "Geometric Design: Working With 4 and 8",
+          "url": "https://design.tutsplus.com/tutorials/geometric-design-working-with-4-and-8--cms-22731",
+          "source": "Envato Tuts+, Joumana Medlej",
+          "summary": "Squares, octagons and eight-pointed stars with compass and ruler, drawn step by step.",
+          "type": "guide"
         },
         {
-          "title": "Pattern in Islamic Art: Construction & Geometric Archive",
-          "url": "https://patterninislamicart.com/",
-          "source": "Pattern in Islamic Art",
-          "summary": "Open academic archive illustrating 6-, 8-, 10-, and 12-fold geometric constructions and architectural tiles.",
+          "title": "The Tiles of Infinity",
+          "url": "https://archive.aramcoworld.com/issue/200905/the.tiles.of.infinity.htm",
+          "source": "Saudi Aramco World",
+          "summary": "The five girih tiles and how a researcher found them in medieval buildings.",
+          "type": "blog"
+        }
+      ]
+    },
+    {
+      "itemKey": "m02-i01-practice-draw-a-star-by-hand-and-find-its-neighbors",
+      "moduleOrder": 2,
+      "itemOrder": 2,
+      "title": "Practice 02: Draw a star by hand and find its neighbors",
+      "resources": [
+        {
+          "title": "Geometric Design: Working With 4 and 8",
+          "url": "https://design.tutsplus.com/tutorials/geometric-design-working-with-4-and-8--cms-22731",
+          "source": "Envato Tuts+, Joumana Medlej",
+          "summary": "Squares, octagons and eight-pointed stars with compass and ruler, drawn step by step.",
           "type": "guide"
+        },
+        {
+          "title": "The Tiles of Infinity",
+          "url": "https://archive.aramcoworld.com/issue/200905/the.tiles.of.infinity.htm",
+          "source": "Saudi Aramco World",
+          "summary": "The five girih tiles and how a researcher found them in medieval buildings.",
+          "type": "blog"
         }
       ]
     },
     {
       "itemKey": "m02-i02-conceptual-deep-dive-from-compass-construction-to-digital-tessel",
       "moduleOrder": 2,
-      "itemOrder": 2,
+      "itemOrder": 3,
       "title": "Conceptual Deep Dive: From Compass Construction to Digital Tessellation",
       "resources": [
         {
-          "title": "The Met Museum: Geometric Patterns in Islamic Art",
-          "url": "https://www.metmuseum.org/toah/hd/geom/hd_geom.htm",
-          "source": "The Met Museum",
-          "summary": "Curatorial essay explaining compass-and-straightedge grids, polygonal symmetry, and historic girih craft.",
+          "title": "Islamic Star Patterns",
+          "url": "https://cs.uwaterloo.ca/~csk/other/starpatterns/",
+          "source": "Craig S. Kaplan, University of Waterloo",
+          "summary": "How star patterns grow from a hidden tiling, and how software can draw them.",
           "type": "blog"
         },
         {
-          "title": "Pattern in Islamic Art: Construction & Geometric Archive",
-          "url": "https://patterninislamicart.com/",
-          "source": "Pattern in Islamic Art",
-          "summary": "Open academic archive illustrating 6-, 8-, 10-, and 12-fold geometric constructions and architectural tiles.",
+          "title": "Tiling: Symmetry Tab",
+          "url": "http://tavmjong.free.fr/INKSCAPE/MANUAL/html/Tiles-Symmetries.html",
+          "source": "Inkscape Guide, Tavmjong Bah",
+          "summary": "All 17 ways to repeat a tile, shown as pictures, with the base shape of each.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m02-i03-design-a-repeatable-girih-pattern",
+      "moduleOrder": 2,
+      "itemOrder": 4,
+      "title": "Design a Repeatable Girih Pattern",
+      "resources": [
+        {
+          "title": "Repeating Patterns Made Easy in Inkscape",
+          "url": "https://design.tutsplus.com/tutorials/repeating-patterns-made-easy-in-inkscape--cms-20284",
+          "source": "Envato Tuts+",
+          "summary": "Uses tiled clones in the free program Inkscape to repeat one drawing, step by step.",
           "type": "guide"
+        },
+        {
+          "title": "Tiling: Symmetry Tab",
+          "url": "http://tavmjong.free.fr/INKSCAPE/MANUAL/html/Tiles-Symmetries.html",
+          "source": "Inkscape Guide, Tavmjong Bah",
+          "summary": "All 17 ways to repeat a tile, shown as pictures, with the base shape of each.",
+          "type": "docs"
         }
       ]
     },
@@ -74,17 +140,83 @@
       "title": "Class 03: Color Systems, Typography & Spatial Drawing",
       "resources": [
         {
-          "title": "Butterick's Practical Typography: Hierarchy, Spacing & Grids",
-          "url": "https://practicaltypography.com/",
-          "source": "Practical Typography",
-          "summary": "Classic visual design reference on type pairing, line length, vertical rhythm, and readable composition.",
+          "title": "Orthographic Drawing: Plans & Sections",
+          "url": "https://smorgasbord.cdp.arch.columbia.edu/modules/13-arch-drawing/13-1_orthographic-drawing/",
+          "source": "Columbia GSAPP",
+          "summary": "What plans and sections show, where to cut, and how to style the lines.",
           "type": "guide"
         },
         {
-          "title": "Canva Color Wheel & Color Theory Combinations Guide",
-          "url": "https://www.canva.com/colors/color-wheel/",
-          "source": "Canva Design School",
-          "summary": "Interactive visual guide covering complementary, analogous, triadic, and high-contrast color systems.",
+          "title": "Color Theory for Designers, Part 3: How To Create Your Own Color Schemes",
+          "url": "https://www.smashingmagazine.com/2010/02/color-theory-for-designer-part-3-creating-your-own-color-palettes/",
+          "source": "Smashing Magazine",
+          "summary": "Monochromatic, analogous and complementary schemes built one after the other.",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m03-i02-compose-an-architectural-presentation-board",
+      "moduleOrder": 3,
+      "itemOrder": 2,
+      "title": "Compose an Architectural Presentation Board",
+      "resources": [
+        {
+          "title": "Orthographic Drawing: Plans & Sections",
+          "url": "https://smorgasbord.cdp.arch.columbia.edu/modules/13-arch-drawing/13-1_orthographic-drawing/",
+          "source": "Columbia GSAPP",
+          "summary": "What plans and sections show, where to cut, and how to style the lines.",
+          "type": "guide"
+        },
+        {
+          "title": "Introduction to Projection",
+          "url": "https://smorgasbord.cdp.arch.columbia.edu/modules/13-arch-drawing/13-2_projection/",
+          "source": "Columbia GSAPP",
+          "summary": "Perspective with vanishing points and axonometric views, explained with drawings.",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m03-i04-prototype-a-wayfinding-system-for-a-gallery",
+      "moduleOrder": 3,
+      "itemOrder": 4,
+      "title": "Prototype a wayfinding system for a gallery",
+      "resources": [
+        {
+          "title": "Building Better UI Designs With Layout Grids",
+          "url": "https://www.smashingmagazine.com/2017/12/building-better-ui-designs-layout-grids/",
+          "source": "Smashing Magazine",
+          "summary": "Column, modular, baseline and other grids and how to choose one.",
+          "type": "guide"
+        },
+        {
+          "title": "Contrast Checker",
+          "url": "https://webaim.org/resources/contrastchecker/",
+          "source": "WebAIM",
+          "summary": "Type in text and background color and read the ratio with pass or fail.",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m04-i02-final-capstone-architectural-identity-pattern-system",
+      "moduleOrder": 4,
+      "itemOrder": 2,
+      "title": "Final Capstone: Architectural Identity & Pattern System",
+      "resources": [
+        {
+          "title": "Islamic Star Patterns",
+          "url": "https://cs.uwaterloo.ca/~csk/other/starpatterns/",
+          "source": "Craig S. Kaplan, University of Waterloo",
+          "summary": "How star patterns grow from a hidden tiling, and how software can draw them.",
+          "type": "blog"
+        },
+        {
+          "title": "Building Better UI Designs With Layout Grids",
+          "url": "https://www.smashingmagazine.com/2017/12/building-better-ui-designs-layout-grids/",
+          "source": "Smashing Magazine",
+          "summary": "Column, modular, baseline and other grids and how to choose one.",
           "type": "guide"
         }
       ]

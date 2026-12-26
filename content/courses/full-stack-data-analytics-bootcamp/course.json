@@ -59,12 +59,12 @@
             "Data validation"
           ],
           "learningInsights": {
-            "whyLearn": "Class 01: Excel Formulas, Pivot Tables & Statistical Summaries establishes why Lookup functions and Absolute vs relative references matter in real professional work.",
+            "whyLearn": "A lot of company data still arrives as an Excel file, and the question behind it is often simple: how much, where, and compared with what. A pivot table answers that within minutes, and you do not need to write any code.",
             "practicalConnection": "Analysts turn messy operational spreadsheets into decision-ready summaries every week.",
             "applications": [
-              "Lookup functions in production or applied projects",
-              "Absolute vs relative references in production or applied projects",
-              "Pivot tables in production or applied projects"
+              "Show sales by month and shop from a raw list of receipts",
+              "Look up the price of each product in a separate price list",
+              "Compare average and median delivery times to see if a few late ones distort the picture"
             ],
             "outcome": "Summarize a raw spreadsheet with lookups, pivot tables, slicers and basic statistics."
           },
@@ -73,8 +73,41 @@
           "assignment": null
         },
         {
-          "key": "m01-i02-class-02-excel-data-cleaning-scenario-modeling",
+          "key": "m01-i01-practice-answer-four-questions-from-700-sales-rows",
           "orderIndex": 2,
+          "itemType": "assignment",
+          "title": "Practice 01: Answer four questions from 700 sales rows",
+          "targetDurationMinutes": 45,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "A manager has one table with 700 sales rows and four questions. Answer them with the free Financial Sample workbook from Microsoft in Excel, in Excel for the web or in LibreOffice Calc.\n1. Which segment sells the most, and which one loses money? Build a PivotTable with the sum of Sales and Profit per Segment. The total of Sales must be 118,726,350.\n2. How did the five countries do in each year? Put Year into the columns and add a slicer or filter for Product. Careful: 2013 only has four months.\n3. What is a typical sale? Calculate average, median and standard deviation of Sales. The average is 169,609, the median only 35,540. Explain the gap in two sentences.\n4. Type a small table with a target per country. Put the actual sales next to it with SUMIFS and fetch the target with XLOOKUP or VLOOKUP. One formula must work for all rows, so set the $ signs correctly.\nHand in: the workbook and your four answers in one or two sentences each, with a number and one thing the data does not tell.\nGo further: Let a drop-down list choose the country and show its sales, profit and rank.",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "A manager has one table with 700 sales rows and four questions. Answer them with the free Financial Sample workbook from Microsoft in Excel, in Excel for the web or in LibreOffice Calc.\n1. Which segment sells the most, and which one loses money? Build a PivotTable with the sum of Sales and Profit per Segment. The total of Sales must be 118,726,350.\n2. How did the five countries do in each year? Put Year into the columns and add a slicer or filter for Product. Careful: 2013 only has four months.\n3. What is a typical sale? Calculate average, median and standard deviation of Sales. The average is 169,609, the median only 35,540. Explain the gap in two sentences.\n4. Type a small table with a target per country. Put the actual sales next to it with SUMIFS and fetch the target with XLOOKUP or VLOOKUP. One formula must work for all rows, so set the $ signs correctly.\nHand in: the workbook and your four answers in one or two sentences each, with a number and one thing the data does not tell.\nGo further: Let a drop-down list choose the country and show its sales, profit and rank.",
+            "rubric": [
+              {
+                "criterion": "PivotTable totals agree with the source table",
+                "points": 25
+              },
+              {
+                "criterion": "Average, median and spread are correct and the gap is explained",
+                "points": 25
+              },
+              {
+                "criterion": "Lookup and SUMIFS formulas can be copied down without repair",
+                "points": 25
+              },
+              {
+                "criterion": "Each answer is short, names a number and mentions its limits",
+                "points": 25
+              }
+            ]
+          }
+        },
+        {
+          "key": "m01-i02-class-02-excel-data-cleaning-scenario-modeling",
+          "orderIndex": 3,
           "itemType": "class",
           "title": "Class 02: Excel Data Cleaning & Scenario Modeling",
           "targetDurationMinutes": 120,
@@ -87,12 +120,12 @@
             "Forecast sheets"
           ],
           "learningInsights": {
-            "whyLearn": "Class 02: Excel Data Cleaning & Scenario Modeling establishes why Power Query basics and Duplicate handling matter in real professional work.",
+            "whyLearn": "Dates stored as text and names typed in three different ways do not cause an error message; they just make your totals wrong. You also learn to clean with steps that run again, so next month's file costs you one click.",
             "practicalConnection": "Clean source tables prevent silent errors before dashboards or models consume them.",
             "applications": [
-              "Power Query basics in production or applied projects",
-              "Duplicate handling in production or applied projects",
-              "Date and text parsing in production or applied projects"
+              "Repair a customer list in which Chattogram is written in four different ways",
+              "Find the sales target that covers the rent and the salaries",
+              "Compare a careful, a normal and a hopeful plan side by side"
             ],
             "outcome": "Clean duplicates, dates and text with Power Query and compare scenarios in Excel."
           },
@@ -102,17 +135,17 @@
         },
         {
           "key": "m01-i03-build-a-sales-summary-workbook",
-          "orderIndex": 3,
+          "orderIndex": 4,
           "itemType": "assignment",
           "title": "Build a Sales Summary Workbook",
-          "targetDurationMinutes": 30,
+          "targetDurationMinutes": 75,
           "topicBullets": [],
           "learningInsights": null,
-          "instructionMarkdown": "Create a cleaned sales workbook with formulas, a pivot summary, and a scenario tab. Submit a GitHub or Drive link with a short explanation of assumptions.",
+          "instructionMarkdown": "Turn a messy export into a workbook a shop owner can use. Take the free Online Retail file and work only with December 2010. Without desktop Excel, clean in Power BI Desktop (free, same Power Query) and copy the table into LibreOffice Calc.\n1. Open the file with Power Query, keep December 2010 (42,481 rows) and load nothing else. The original file stays untouched.\n2. Clean in named steps: remove exact copies (500 rows), separate cancellations (the invoice number starts with C), drop lines with price 0 and trim the product names. Note how many rows each step removes.\n3. Add a column Amount. Build a pivot summary with sales per week, the five best countries and the ten best products. Two of the top ten are not products but fees; find them. Check one total with SUMIFS.\n4. Scenario tab: price change, volume change and share of cancellations as inputs; a careful, a normal and a hopeful case as result. Use Goal Seek to find the volume change needed for 900,000 pounds.\n5. Assumptions tab: every decision in one line with its reason.\nHand in: a link to the workbook and five sentences on your assumptions.\nGo further: Load January 2011 with the same steps by changing only the filter.",
           "pluginData": null,
           "assignment": {
             "type": "optional_assignment",
-            "prompt": "Create a cleaned sales workbook with formulas, a pivot summary, and a scenario tab. Submit a GitHub or Drive link with a short explanation of assumptions.",
+            "prompt": "Turn a messy export into a workbook a shop owner can use. Take the free Online Retail file and work only with December 2010. Without desktop Excel, clean in Power BI Desktop (free, same Power Query) and copy the table into LibreOffice Calc.\n1. Open the file with Power Query, keep December 2010 (42,481 rows) and load nothing else. The original file stays untouched.\n2. Clean in named steps: remove exact copies (500 rows), separate cancellations (the invoice number starts with C), drop lines with price 0 and trim the product names. Note how many rows each step removes.\n3. Add a column Amount. Build a pivot summary with sales per week, the five best countries and the ten best products. Two of the top ten are not products but fees; find them. Check one total with SUMIFS.\n4. Scenario tab: price change, volume change and share of cancellations as inputs; a careful, a normal and a hopeful case as result. Use Goal Seek to find the volume change needed for 900,000 pounds.\n5. Assumptions tab: every decision in one line with its reason.\nHand in: a link to the workbook and five sentences on your assumptions.\nGo further: Load January 2011 with the same steps by changing only the filter.",
             "rubric": [
               {
                 "criterion": "Clean source tables",
@@ -131,7 +164,7 @@
         },
         {
           "key": "m01-i04-excel-analytics-checkpoint",
-          "orderIndex": 4,
+          "orderIndex": 5,
           "itemType": "quiz",
           "title": "Excel Analytics Checkpoint",
           "targetDurationMinutes": 20,
@@ -168,12 +201,12 @@
             "Performance analyzer"
           ],
           "learningInsights": {
-            "whyLearn": "Class 03: Power BI Data Models & DAX Measures establishes why Star schema modeling and Relationships and cardinality matter in real professional work.",
+            "whyLearn": "If every chart has its own formula, two charts on the same page will sooner or later disagree. You define a measure once in the model and use it everywhere, also for people who may only see their own region.",
             "practicalConnection": "A clean semantic model lets one dashboard answer questions without fragile report-level formulas.",
             "applications": [
-              "Star schema modeling in production or applied projects",
-              "Relationships and cardinality in production or applied projects",
-              "DAX base measures in production or applied projects"
+              "Compare sales with the same month of last year using one measure",
+              "Let each branch manager see only the numbers of their own branch",
+              "Find the chart that makes a report page slow to open"
             ],
             "outcome": "Build a star-schema model in Power BI with reusable DAX measures and row-level security."
           },
@@ -182,8 +215,41 @@
           "assignment": null
         },
         {
-          "key": "m02-i02-conceptual-deep-dive-designing-executive-dashboards",
+          "key": "m02-i01-practice-model-a-shop-chain-and-hide-what-others-may-not-see",
           "orderIndex": 2,
+          "itemType": "assignment",
+          "title": "Practice 03: Model a shop chain and hide what others may not see",
+          "targetDurationMinutes": 75,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Build a model in Power BI Desktop (free, for Windows) that answers questions without a formula in every chart. Use the free Contoso data, file csv-100k.7z from the release \"Ready to use data (2024)\", not the newer one: 199,873 order lines from 2015 to April 2024, all customers invented.\n1. Load sales, product, store and date. Say which table holds events and which ones describe them, connect them one-to-many and mark the date table.\n2. Write base measures: Sales (Quantity x NetPrice), Cost, Margin %, Orders and Sales per Order. The year 2023 should show about 31.9 million.\n3. Write Sales Last Year with SAMEPERIODLASTYEAR and Growth %. Explain why the growth of 2023 (about -27 percent) is real, but the one of 2024 is not a fair comparison.\n4. Create a role that sees only stores in Germany and test it with \"View as\".\n5. Record the page with Performance Analyzer and name the slowest visual.\nHand in: the .pbix file or screenshots of model, measures and role test, and your explanation for 2024.\nGo further: Write a growth measure that compares 2024 only with the same months of 2023.",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "Build a model in Power BI Desktop (free, for Windows) that answers questions without a formula in every chart. Use the free Contoso data, file csv-100k.7z from the release \"Ready to use data (2024)\", not the newer one: 199,873 order lines from 2015 to April 2024, all customers invented.\n1. Load sales, product, store and date. Say which table holds events and which ones describe them, connect them one-to-many and mark the date table.\n2. Write base measures: Sales (Quantity x NetPrice), Cost, Margin %, Orders and Sales per Order. The year 2023 should show about 31.9 million.\n3. Write Sales Last Year with SAMEPERIODLASTYEAR and Growth %. Explain why the growth of 2023 (about -27 percent) is real, but the one of 2024 is not a fair comparison.\n4. Create a role that sees only stores in Germany and test it with \"View as\".\n5. Record the page with Performance Analyzer and name the slowest visual.\nHand in: the .pbix file or screenshots of model, measures and role test, and your explanation for 2024.\nGo further: Write a growth measure that compares 2024 only with the same months of 2023.",
+            "rubric": [
+              {
+                "criterion": "Relations are one-to-many and the date table is marked",
+                "points": 25
+              },
+              {
+                "criterion": "Base measures are defined once and give the right totals",
+                "points": 25
+              },
+              {
+                "criterion": "The comparison with last year is correct and its trap is explained",
+                "points": 25
+              },
+              {
+                "criterion": "The role shows only German stores, and the slowest visual is named",
+                "points": 25
+              }
+            ]
+          }
+        },
+        {
+          "key": "m02-i02-conceptual-deep-dive-designing-executive-dashboards",
+          "orderIndex": 3,
           "itemType": "conceptual_session",
           "title": "Conceptual Deep Dive: Designing Executive Dashboards",
           "targetDurationMinutes": 60,
@@ -195,12 +261,12 @@
             "Drill-through paths"
           ],
           "learningInsights": {
-            "whyLearn": "Conceptual Deep Dive: Designing Executive Dashboards establishes why Audience questions and Visual hierarchy matter in real professional work.",
+            "whyLearn": "Leaving things out is harder than adding them. A page with fifteen charts looks like a lot of work, but a busy reader cannot find the one number that needs a decision today.",
             "practicalConnection": "Stakeholders trust dashboards that lead with the decision instead of every available chart.",
             "applications": [
-              "Audience questions in production or applied projects",
-              "Visual hierarchy in production or applied projects",
-              "KPI selection in production or applied projects"
+              "Ask a manager which decision the page should help with before you draw anything",
+              "Cut a crowded sales page down to three numbers and one trend line",
+              "Use red only for what needs action so that the eye goes there first"
             ],
             "outcome": "Design a dashboard page that answers one audience question with the few KPIs that matter."
           },
@@ -210,17 +276,17 @@
         },
         {
           "key": "m02-i03-build-an-interactive-retail-dashboard",
-          "orderIndex": 3,
+          "orderIndex": 4,
           "itemType": "assignment",
           "title": "Build an Interactive Retail Dashboard",
-          "targetDurationMinutes": 30,
+          "targetDurationMinutes": 120,
           "topicBullets": [],
           "learningInsights": null,
-          "instructionMarkdown": "Publish a Power BI or Tableau dashboard with at least three KPIs, one slicer, and a drill-down view. Submit screenshots plus the file or share link.",
+          "instructionMarkdown": "The head of sales has ten minutes on Monday and one question: which country needs my attention? Build the dashboard for exactly this, in Power BI Desktop or Tableau Public (both free), with the Contoso model from the last class or another free retail data set.\n1. Write down reader, decision and three questions. Choose three or four KPIs from them, each with a comparison to last year. Cross out one KPI you like but do not need.\n2. Sketch the page on paper: KPIs on top, one trend, one comparison of countries, nothing else.\n3. Build it with a slicer for year and one for product category. Use one accent color, and only for what needs attention.\n4. Add a drill-down: from country to store to product category, or a detail page that opens from a country and keeps the filters.\n5. Test it: how many clicks do you need to find the store with the largest loss of sales in 2023? Remove one element that did not help.\nHand in: screenshots of overview and detail, the file or public link, and three sentences on what you left out.\nGo further: Look at the page in black and white. Is the most important number still the first thing you see?",
           "pluginData": null,
           "assignment": {
             "type": "optional_assignment",
-            "prompt": "Publish a Power BI or Tableau dashboard with at least three KPIs, one slicer, and a drill-down view. Submit screenshots plus the file or share link.",
+            "prompt": "The head of sales has ten minutes on Monday and one question: which country needs my attention? Build the dashboard for exactly this, in Power BI Desktop or Tableau Public (both free), with the Contoso model from the last class or another free retail data set.\n1. Write down reader, decision and three questions. Choose three or four KPIs from them, each with a comparison to last year. Cross out one KPI you like but do not need.\n2. Sketch the page on paper: KPIs on top, one trend, one comparison of countries, nothing else.\n3. Build it with a slicer for year and one for product category. Use one accent color, and only for what needs attention.\n4. Add a drill-down: from country to store to product category, or a detail page that opens from a country and keeps the filters.\n5. Test it: how many clicks do you need to find the store with the largest loss of sales in 2023? Remove one element that did not help.\nHand in: screenshots of overview and detail, the file or public link, and three sentences on what you left out.\nGo further: Look at the page in black and white. Is the most important number still the first thing you see?",
             "rubric": [
               {
                 "criterion": "KPI relevance",
@@ -239,7 +305,7 @@
         },
         {
           "key": "m02-i04-bi-dashboard-checkpoint",
-          "orderIndex": 4,
+          "orderIndex": 5,
           "itemType": "quiz",
           "title": "BI Dashboard Checkpoint",
           "targetDurationMinutes": 20,
@@ -276,12 +342,12 @@
             "NULL semantics"
           ],
           "learningInsights": {
-            "whyLearn": "Class 04: SQL Joins, Aggregations & CTEs establishes why INNER vs LEFT joins and GROUP BY and HAVING matter in real professional work.",
+            "whyLearn": "A wrong join does not fail. It quietly drops customers without orders or counts one payment several times, and the result still looks like a normal number, so you have to know what to expect.",
             "practicalConnection": "Most analytics questions start with joining event, customer, and product tables without double-counting.",
             "applications": [
-              "INNER vs LEFT joins in production or applied projects",
-              "GROUP BY and HAVING in production or applied projects",
-              "Subqueries in production or applied projects"
+              "List customers who signed up but have never ordered anything",
+              "Count orders per city, including the cities that have none",
+              "Check why the sales total doubled after one more table was joined"
             ],
             "outcome": "Join and aggregate several tables with CTEs without counting rows twice."
           },
@@ -290,8 +356,41 @@
           "assignment": null
         },
         {
-          "key": "m03-i02-class-05-postgresql-window-functions-query-performance",
+          "key": "m03-i01-practice-find-the-gaps-and-the-double-counts",
           "orderIndex": 2,
+          "itemType": "assignment",
+          "title": "Practice 04: Find the gaps and the double counts",
+          "targetDurationMinutes": 60,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Queries that run without an error can still be wrong. Catch four typical cases in the free Northwind database, running in PostgreSQL on your own computer.\n1. List the customers who never ordered: once with LEFT JOIN and IS NULL, once with NOT EXISTS. Both must return the same two companies.\n2. Add up the freight of all orders with SUM(freight::numeric): 64,942.69. The column type real alone would round. Now join order_details and add it up again: 207,306.10. Explain the difference and repair it with a CTE.\n3. Which employees have nobody reporting to them? Try employee_id NOT IN (SELECT reports_to FROM employees). You get no rows. Find the NULL that causes this and write a version that returns seven names.\n4. Show the revenue of 1997 per category, but only categories above 80,000. Four should remain. Say why this needs HAVING and not WHERE.\n5. List the countries that have suppliers but no customers, using a set operation.\nHand in: one .sql file with a comment and the result above each query.\nGo further: One row per customer with number of orders, revenue and date of the last order, including the two without orders.",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "Queries that run without an error can still be wrong. Catch four typical cases in the free Northwind database, running in PostgreSQL on your own computer.\n1. List the customers who never ordered: once with LEFT JOIN and IS NULL, once with NOT EXISTS. Both must return the same two companies.\n2. Add up the freight of all orders with SUM(freight::numeric): 64,942.69. The column type real alone would round. Now join order_details and add it up again: 207,306.10. Explain the difference and repair it with a CTE.\n3. Which employees have nobody reporting to them? Try employee_id NOT IN (SELECT reports_to FROM employees). You get no rows. Find the NULL that causes this and write a version that returns seven names.\n4. Show the revenue of 1997 per category, but only categories above 80,000. Four should remain. Say why this needs HAVING and not WHERE.\n5. List the countries that have suppliers but no customers, using a set operation.\nHand in: one .sql file with a comment and the result above each query.\nGo further: One row per customer with number of orders, revenue and date of the last order, including the two without orders.",
+            "rubric": [
+              {
+                "criterion": "Customers without orders are found in two ways with the same result",
+                "points": 25
+              },
+              {
+                "criterion": "The double count of freight is explained and repaired",
+                "points": 25
+              },
+              {
+                "criterion": "The effect of NULL in NOT IN is described correctly",
+                "points": 25
+              },
+              {
+                "criterion": "HAVING and the set operation are used for the right reason",
+                "points": 25
+              }
+            ]
+          }
+        },
+        {
+          "key": "m03-i02-class-05-postgresql-window-functions-query-performance",
+          "orderIndex": 3,
           "itemType": "class",
           "title": "Class 05: PostgreSQL Window Functions & Query Performance",
           "targetDurationMinutes": 120,
@@ -304,12 +403,12 @@
             "Query optimization"
           ],
           "learningInsights": {
-            "whyLearn": "Class 05: PostgreSQL Window Functions & Query Performance establishes why Window partitions and Running totals matter in real professional work.",
+            "whyLearn": "GROUP BY melts many rows into one, but often you want to keep every row and still see the total or the rank beside it. When such a query gets slow, the execution plan shows you where the time goes, so you do not have to guess.",
             "practicalConnection": "Window functions and index awareness separate slow dashboard queries from production-grade SQL.",
             "applications": [
-              "Window partitions in production or applied projects",
-              "Running totals in production or applied projects",
-              "Ranking functions in production or applied projects"
+              "Show each day's sales with the running total of the month next to it",
+              "Keep only the latest status of every order",
+              "Test whether a new index really makes a slow query faster"
             ],
             "outcome": "Write running totals and rankings with window functions and read an EXPLAIN plan to speed them up."
           },
@@ -319,17 +418,17 @@
         },
         {
           "key": "m03-i03-write-a-cohort-retention-query-pack",
-          "orderIndex": 3,
+          "orderIndex": 4,
           "itemType": "assignment",
           "title": "Write a Cohort Retention Query Pack",
-          "targetDurationMinutes": 30,
+          "targetDurationMinutes": 90,
           "topicBullets": [],
           "learningInsights": null,
-          "instructionMarkdown": "Submit SQL queries that compute monthly active users, cohort retention, and a top-product ranking with window functions.",
+          "instructionMarkdown": "The owner of a gift shop asks whether customers come back. Answer with a small pack of queries in PostgreSQL on the free Online Retail data (541,909 sales lines).\n1. Save the file as CSV and load it into a table. Create a view purchases without cancellations (invoice number starts with C) and without lines that lack a customer number. It should have 397,924 rows; write in a comment what one row means.\n2. Monthly active users: customers with at least one purchase per month. Check: 885 in December 2010 and 1,665 in November 2011.\n3. Cohorts: the first month of each customer with a window function, months since then, number and share of customers who come back. Of the 885 customers of December 2010, 324 buy again in January 2011.\n4. Rank the five best products per country. Codes such as POST, DOT and M are postage or manual entries, so leave them out.\n5. Run EXPLAIN ANALYZE on the slowest query, add one index and compare.\nHand in: numbered .sql files, first result rows and both query plans.\nGo further: Every cohort drops in December 2011. Find the reason in the data before you tell the owner.",
           "pluginData": null,
           "assignment": {
             "type": "optional_assignment",
-            "prompt": "Submit SQL queries that compute monthly active users, cohort retention, and a top-product ranking with window functions.",
+            "prompt": "The owner of a gift shop asks whether customers come back. Answer with a small pack of queries in PostgreSQL on the free Online Retail data (541,909 sales lines).\n1. Save the file as CSV and load it into a table. Create a view purchases without cancellations (invoice number starts with C) and without lines that lack a customer number. It should have 397,924 rows; write in a comment what one row means.\n2. Monthly active users: customers with at least one purchase per month. Check: 885 in December 2010 and 1,665 in November 2011.\n3. Cohorts: the first month of each customer with a window function, months since then, number and share of customers who come back. Of the 885 customers of December 2010, 324 buy again in January 2011.\n4. Rank the five best products per country. Codes such as POST, DOT and M are postage or manual entries, so leave them out.\n5. Run EXPLAIN ANALYZE on the slowest query, add one index and compare.\nHand in: numbered .sql files, first result rows and both query plans.\nGo further: Every cohort drops in December 2011. Find the reason in the data before you tell the owner.",
             "rubric": [
               {
                 "criterion": "Correct joins and grain handling",
@@ -348,17 +447,17 @@
         },
         {
           "key": "m03-i04-postgresql-analytics-warehouse-project",
-          "orderIndex": 4,
+          "orderIndex": 5,
           "itemType": "project",
           "title": "PostgreSQL Analytics Warehouse Project",
-          "targetDurationMinutes": 90,
+          "targetDurationMinutes": 300,
           "topicBullets": [],
           "learningInsights": null,
-          "instructionMarkdown": "Design a small star-schema PostgreSQL warehouse with staging, fact, and dimension tables, then load sample CSV data and document the schema.",
+          "instructionMarkdown": "Build a small warehouse in PostgreSQL that anybody can rebuild with one command. The free Contoso file csv-100k.7z from the release \"Ready to use data (2024)\" holds 83,130 orders of an invented shop chain as CSV files. The newer release has other numbers.\n1. Read the files orders, orderrows, product, customer, store and date. Note for each one its key and what one row means. Leave sales.csv aside; you need it in step 6.\n2. Create a schema staging with one table per file and load them with COPY. Nothing is changed at this point.\n3. Create a schema mart: fact_sales with one row per order line, made from orders and orderrows, plus dim_product, dim_customer, dim_store and dim_date. Set data types, primary keys and foreign keys.\n4. Category and subcategory repeat in every product row. Decide whether they stay in dim_product or get their own table, and give your reason.\n5. Write one script that empties and fills everything. Run it twice; all row counts must stay the same.\n6. Test your fact table against sales.csv: the same 199,873 lines and the same total of Quantity x NetPrice, about 203.7 million. Also look for order lines without an order and orders without a customer.\n7. Write five documented queries: the question, what one result row means, the SQL and the first rows. At least two use window functions.\nHand in: a repository link with numbered SQL files, a diagram, a README with the steps for loading, the test results and the five queries.\nGo further: Choose the slowest of your queries, improve it with an index and show both plans.",
           "pluginData": null,
           "assignment": {
             "type": "module_project",
-            "prompt": "Design a small star-schema PostgreSQL warehouse with staging, fact, and dimension tables, then load sample CSV data and document the schema.",
+            "prompt": "Build a small warehouse in PostgreSQL that anybody can rebuild with one command. The free Contoso file csv-100k.7z from the release \"Ready to use data (2024)\" holds 83,130 orders of an invented shop chain as CSV files. The newer release has other numbers.\n1. Read the files orders, orderrows, product, customer, store and date. Note for each one its key and what one row means. Leave sales.csv aside; you need it in step 6.\n2. Create a schema staging with one table per file and load them with COPY. Nothing is changed at this point.\n3. Create a schema mart: fact_sales with one row per order line, made from orders and orderrows, plus dim_product, dim_customer, dim_store and dim_date. Set data types, primary keys and foreign keys.\n4. Category and subcategory repeat in every product row. Decide whether they stay in dim_product or get their own table, and give your reason.\n5. Write one script that empties and fills everything. Run it twice; all row counts must stay the same.\n6. Test your fact table against sales.csv: the same 199,873 lines and the same total of Quantity x NetPrice, about 203.7 million. Also look for order lines without an order and orders without a customer.\n7. Write five documented queries: the question, what one result row means, the SQL and the first rows. At least two use window functions.\nHand in: a repository link with numbered SQL files, a diagram, a README with the steps for loading, the test results and the five queries.\nGo further: Choose the slowest of your queries, improve it with an index and show both plans.",
             "rubric": [
               {
                 "criterion": "Schema normalization and grain",
@@ -377,7 +476,7 @@
         },
         {
           "key": "m03-i05-sql-postgresql-checkpoint",
-          "orderIndex": 5,
+          "orderIndex": 6,
           "itemType": "quiz",
           "title": "SQL & PostgreSQL Checkpoint",
           "targetDurationMinutes": 20,
@@ -414,12 +513,12 @@
             "Notebook storytelling"
           ],
           "learningInsights": {
-            "whyLearn": "Class 06: Python Pandas EDA Workflow establishes why DataFrame inspection and Missing-value analysis matter in real professional work.",
+            "whyLearn": "What you check first in a new file decides how far you can trust everything after it. With pandas these checks are written down as code, so you can repeat them when the next version of the file arrives.",
             "practicalConnection": "Python EDA validates assumptions before SQL or BI results are trusted by stakeholders.",
             "applications": [
-              "DataFrame inspection in production or applied projects",
-              "Missing-value analysis in production or applied projects",
-              "Type conversion in production or applied projects"
+              "See at a glance which columns of a survey file are half empty",
+              "Work with a sales file that has more rows than Excel can hold",
+              "Plot delivery times by city to spot the slow ones"
             ],
             "outcome": "Explore a new dataset in pandas: check types and missing values, group it and plot it."
           },
@@ -428,8 +527,41 @@
           "assignment": null
         },
         {
-          "key": "m04-i02-conceptual-deep-dive-from-raw-csv-to-validated-insight",
+          "key": "m04-i01-practice-meet-344-penguins-and-one-misleading-trend",
           "orderIndex": 2,
+          "itemType": "assignment",
+          "title": "Practice 06: Meet 344 penguins and one misleading trend",
+          "targetDurationMinutes": 60,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "Use a small, friendly data set to practice the first look at new data. Download penguins.csv from the seaborn data and work in Jupyter on your computer or in Google Colab.\n1. Look first: shape, head, dtypes and describe. You should see 344 rows and 7 columns.\n2. Count the missing values per column. Two penguins have no measurements at all, eleven have no sex. Decide for each case whether you drop or keep the rows, and write the reason in a text cell.\n3. Group by species: number, average and median of body_mass_g. Which species is clearly heavier? Show it in one plot.\n4. Plot bill length against bill depth and calculate the correlation. It is negative. Now color the points by species and calculate it per species. Explain in three sentences what has happened.\n5. Put short headings and text between the cells so that a friend can follow without your help.\nHand in: the notebook or its export as HTML or PDF.\nGo further: Look for the same effect in another file of the collection.",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "Use a small, friendly data set to practice the first look at new data. Download penguins.csv from the seaborn data and work in Jupyter on your computer or in Google Colab.\n1. Look first: shape, head, dtypes and describe. You should see 344 rows and 7 columns.\n2. Count the missing values per column. Two penguins have no measurements at all, eleven have no sex. Decide for each case whether you drop or keep the rows, and write the reason in a text cell.\n3. Group by species: number, average and median of body_mass_g. Which species is clearly heavier? Show it in one plot.\n4. Plot bill length against bill depth and calculate the correlation. It is negative. Now color the points by species and calculate it per species. Explain in three sentences what has happened.\n5. Put short headings and text between the cells so that a friend can follow without your help.\nHand in: the notebook or its export as HTML or PDF.\nGo further: Look for the same effect in another file of the collection.",
+            "rubric": [
+              {
+                "criterion": "Size, types and missing values are checked before anything else",
+                "points": 25
+              },
+              {
+                "criterion": "Each decision about missing values has a reason",
+                "points": 25
+              },
+              {
+                "criterion": "Plots fit the question and have readable labels",
+                "points": 25
+              },
+              {
+                "criterion": "The change of direction between all penguins and one species is explained",
+                "points": 25
+              }
+            ]
+          }
+        },
+        {
+          "key": "m04-i02-conceptual-deep-dive-from-raw-csv-to-validated-insight",
+          "orderIndex": 3,
           "itemType": "conceptual_session",
           "title": "Conceptual Deep Dive: From Raw CSV to Validated Insight",
           "targetDurationMinutes": 60,
@@ -441,12 +573,12 @@
             "Insight-to-action mapping"
           ],
           "learningInsights": {
-            "whyLearn": "Conceptual Deep Dive: From Raw CSV to Validated Insight establishes why Profiling data quality and Hypothesis framing matter in real professional work.",
+            "whyLearn": "Surprising results are exciting, and quite often they come from a broken export or a handful of odd rows. Checking that before you tell anybody saves you from taking back a finding in front of the whole team.",
             "practicalConnection": "Analysts must distinguish a surprising chart from a validated business insight.",
             "applications": [
-              "Profiling data quality in production or applied projects",
-              "Hypothesis framing in production or applied projects",
-              "Outlier investigation in production or applied projects"
+              "Check whether a sales jump comes from one large order or from many customers",
+              "Write down what you expect before you open the data",
+              "Hand over a notebook that a colleague can run from top to bottom"
             ],
             "outcome": "Take a raw CSV to an insight you have tested, documented and tied to an action."
           },
@@ -456,17 +588,17 @@
         },
         {
           "key": "m04-i03-complete-an-end-to-end-eda-notebook",
-          "orderIndex": 3,
+          "orderIndex": 4,
           "itemType": "assignment",
           "title": "Complete an End-to-End EDA Notebook",
-          "targetDurationMinutes": 30,
+          "targetDurationMinutes": 120,
           "topicBullets": [],
           "learningInsights": null,
-          "instructionMarkdown": "Analyze a public dataset in a notebook with cleaning steps, visual exploration, and a final written insight summary.",
+          "instructionMarkdown": "One chart in this data set will try to fool you. Analyze taxis.csv from the seaborn data, 6,433 taxi trips in New York from March 2019, in a notebook with a clear path from raw file to finding.\n1. Before you plot, write down three things you expect, for example \"longer trips get higher tips\".\n2. Check and clean in visible steps: turn the times into dates, look at 44 trips without a payment type and 51 trips with distance 0, and count the rows after every step. Do not delete a high fare only because it is high.\n3. Explore with at most five charts, such as fare by distance, trips by hour and tip by payment type.\n4. Card trips have an average tip of 2.78 dollars, cash trips exactly 0. Read in the description of the data how tips are recorded and write what you may conclude and what not.\n5. Close with 120 words: finding, evidence, limits and what a taxi company could do.\nHand in: a notebook that runs from top to bottom without errors, with the text at the end.\nGo further: Test one of your expectations on card trips only and compare the result.",
           "pluginData": null,
           "assignment": {
             "type": "optional_assignment",
-            "prompt": "Analyze a public dataset in a notebook with cleaning steps, visual exploration, and a final written insight summary.",
+            "prompt": "One chart in this data set will try to fool you. Analyze taxis.csv from the seaborn data, 6,433 taxi trips in New York from March 2019, in a notebook with a clear path from raw file to finding.\n1. Before you plot, write down three things you expect, for example \"longer trips get higher tips\".\n2. Check and clean in visible steps: turn the times into dates, look at 44 trips without a payment type and 51 trips with distance 0, and count the rows after every step. Do not delete a high fare only because it is high.\n3. Explore with at most five charts, such as fare by distance, trips by hour and tip by payment type.\n4. Card trips have an average tip of 2.78 dollars, cash trips exactly 0. Read in the description of the data how tips are recorded and write what you may conclude and what not.\n5. Close with 120 words: finding, evidence, limits and what a taxi company could do.\nHand in: a notebook that runs from top to bottom without errors, with the text at the end.\nGo further: Test one of your expectations on card trips only and compare the result.",
             "rubric": [
               {
                 "criterion": "Data cleaning trail",
@@ -485,7 +617,7 @@
         },
         {
           "key": "m04-i04-python-eda-checkpoint",
-          "orderIndex": 4,
+          "orderIndex": 5,
           "itemType": "quiz",
           "title": "Python EDA Checkpoint",
           "targetDurationMinutes": 20,
@@ -534,12 +666,12 @@
             "Presentation delivery"
           ],
           "learningInsights": {
-            "whyLearn": "Class 07: Communicating Insights to Stakeholders establishes why Executive summaries and Dashboard narratives matter in real professional work.",
+            "whyLearn": "People who asked for the analysis rarely want to hear how you did it. They want to know what you found, how sure you are and what you would do, and they want it in the first few sentences.",
             "practicalConnection": "Analysts who communicate decisions clearly get their work adopted faster.",
             "applications": [
-              "Executive summaries in production or applied projects",
-              "Dashboard narratives in production or applied projects",
-              "Stakeholder trade-offs in production or applied projects"
+              "Sum up a month of analysis in half a page for a shop manager",
+              "Recommend one of two options and name what it costs",
+              "Present a weak result honestly instead of hiding it on the last slide"
             ],
             "outcome": "Write a short executive summary that states the finding, the trade-off and your recommendation."
           },
@@ -548,8 +680,41 @@
           "assignment": null
         },
         {
-          "key": "m05-i03-career-prep-final-capstone-checkpoint",
+          "key": "m05-i02-practice-write-the-half-page-that-decides-a-delivery-question",
           "orderIndex": 3,
+          "itemType": "assignment",
+          "title": "Practice 07: Write the half page that decides a delivery question",
+          "targetDurationMinutes": 45,
+          "topicBullets": [],
+          "learningInsights": null,
+          "instructionMarkdown": "A pharmacy delivers 1,800 orders a month with its own riders in one area and 1,800 with a courier company in another. It wants to use only one way from now on, and the owner needs your advice.\nOwn riders: 95 taka per order, 88 percent on time, 3.1 complaints per 100 orders\nCourier company: 70 taka per order, 79 percent on time, 5.6 complaints per 100 orders\n1. Turn the numbers into things the owner feels: taka per month, late orders per month, complaints per month.\n2. Write one sentence with your recommendation and its price. Then write a second version for the other choice. Which one can you defend better?\n3. Write the summary in at most 120 words: advice first, then finding, trade-off and what you do not know.\n4. Draw one chart that supports it and give it a title with the main point.\n5. Record yourself presenting it in 90 seconds, listen once and shorten the text.\nHand in: the half page with the chart and the recording or its final text.\nGo further: Answer the owner who says: \"My cousin says couriers are always better.\"",
+          "pluginData": null,
+          "assignment": {
+            "type": "optional_assignment",
+            "prompt": "A pharmacy delivers 1,800 orders a month with its own riders in one area and 1,800 with a courier company in another. It wants to use only one way from now on, and the owner needs your advice.\nOwn riders: 95 taka per order, 88 percent on time, 3.1 complaints per 100 orders\nCourier company: 70 taka per order, 79 percent on time, 5.6 complaints per 100 orders\n1. Turn the numbers into things the owner feels: taka per month, late orders per month, complaints per month.\n2. Write one sentence with your recommendation and its price. Then write a second version for the other choice. Which one can you defend better?\n3. Write the summary in at most 120 words: advice first, then finding, trade-off and what you do not know.\n4. Draw one chart that supports it and give it a title with the main point.\n5. Record yourself presenting it in 90 seconds, listen once and shorten the text.\nHand in: the half page with the chart and the recording or its final text.\nGo further: Answer the owner who says: \"My cousin says couriers are always better.\"",
+            "rubric": [
+              {
+                "criterion": "The first sentence contains the recommendation",
+                "points": 25
+              },
+              {
+                "criterion": "Costs, late orders and complaints per month are calculated correctly",
+                "points": 25
+              },
+              {
+                "criterion": "The trade-off and one open point are named honestly",
+                "points": 25
+              },
+              {
+                "criterion": "Chart title and text make the same point",
+                "points": 25
+              }
+            ]
+          }
+        },
+        {
+          "key": "m05-i03-career-prep-final-capstone-checkpoint",
+          "orderIndex": 4,
           "itemType": "quiz",
           "title": "Career Prep & Final Capstone checkpoint",
           "targetDurationMinutes": 20,
@@ -561,17 +726,17 @@
         },
         {
           "key": "m05-i04-final-capstone-end-to-end-multi-tool-analytics-project",
-          "orderIndex": 4,
+          "orderIndex": 5,
           "itemType": "capstone",
           "title": "Final Capstone: End-to-End Multi-Tool Analytics Project",
-          "targetDurationMinutes": 120,
+          "targetDurationMinutes": 600,
           "topicBullets": [],
           "learningInsights": null,
-          "instructionMarkdown": "Solve a business analytics question end-to-end using Excel or a spreadsheet model, SQL in PostgreSQL, Python EDA, and a BI dashboard. Submit repository and demo links.",
+          "instructionMarkdown": "Answer one business question from start to end and show that you can use the right tool for each part. The free data set Online Retail II has more than a million sales lines of a British gift shop from December 2009 to December 2011. You may use another open data set with at least 50,000 rows if it contains no personal details.\n1. Question: choose one, for example \"Which customers should the shop write to before Christmas?\" or \"Which products should it stop selling?\". Write who will decide, what the decision is and which result would change it.\n2. Data check: rows, period, missing customer numbers, cancellations, fees that are not products, exact copies. The file has two sheets, and both contain 1 to 9 December 2010; count these days only once. Put every problem into a table with its size and your decision.\n3. PostgreSQL: load the data with a script, build clean tables and write at least five queries with joins, CTEs and window functions. State what one row means in each result.\n4. Python: a notebook that reads from the clean tables, explores the question with four to six charts and tests at least one explanation that you do not believe in.\n5. Cross-check: three numbers must be the same in SQL and Python. Show the comparison.\n6. Spreadsheet: a small scenario sheet that turns your finding into money, with inputs the reader can change.\n7. Dashboard in Power BI Desktop or Tableau Public: one overview page with three or four KPIs and one detail page. Headlines say what the numbers mean.\n8. Advice: one page with finding, evidence, recommendation, what it costs, and what you are not sure about.\nHand in: a repository link with README, SQL files, notebook and spreadsheet, a link or screenshots of the dashboard, the advice page and a demo recording of up to eight minutes.\nGo further: Describe how the shop could check after three months whether your advice was right.",
           "pluginData": null,
           "assignment": {
             "type": "final_capstone",
-            "prompt": "Solve a business analytics question end-to-end using Excel or a spreadsheet model, SQL in PostgreSQL, Python EDA, and a BI dashboard. Submit repository and demo links.",
+            "prompt": "Answer one business question from start to end and show that you can use the right tool for each part. The free data set Online Retail II has more than a million sales lines of a British gift shop from December 2009 to December 2011. You may use another open data set with at least 50,000 rows if it contains no personal details.\n1. Question: choose one, for example \"Which customers should the shop write to before Christmas?\" or \"Which products should it stop selling?\". Write who will decide, what the decision is and which result would change it.\n2. Data check: rows, period, missing customer numbers, cancellations, fees that are not products, exact copies. The file has two sheets, and both contain 1 to 9 December 2010; count these days only once. Put every problem into a table with its size and your decision.\n3. PostgreSQL: load the data with a script, build clean tables and write at least five queries with joins, CTEs and window functions. State what one row means in each result.\n4. Python: a notebook that reads from the clean tables, explores the question with four to six charts and tests at least one explanation that you do not believe in.\n5. Cross-check: three numbers must be the same in SQL and Python. Show the comparison.\n6. Spreadsheet: a small scenario sheet that turns your finding into money, with inputs the reader can change.\n7. Dashboard in Power BI Desktop or Tableau Public: one overview page with three or four KPIs and one detail page. Headlines say what the numbers mean.\n8. Advice: one page with finding, evidence, recommendation, what it costs, and what you are not sure about.\nHand in: a repository link with README, SQL files, notebook and spreadsheet, a link or screenshots of the dashboard, the advice page and a demo recording of up to eight minutes.\nGo further: Describe how the shop could check after three months whether your advice was right.",
             "rubric": [
               {
                 "criterion": "Question definition and data quality",
@@ -590,7 +755,7 @@
         },
         {
           "key": "m05-i05-mock-analytics-case-interview",
-          "orderIndex": 5,
+          "orderIndex": 6,
           "itemType": "mock_interview",
           "title": "Mock Analytics Case Interview",
           "targetDurationMinutes": 30,

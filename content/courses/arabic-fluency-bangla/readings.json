@@ -1,0 +1,4119 @@
+{
+  "courseCode": "PL-ARA-101",
+  "items": [
+    {
+      "itemKey": "m01-i01-day-01",
+      "moduleOrder": 1,
+      "itemOrder": 1,
+      "title": "Class 01: আরবি বর্ণমালা পরিচিতি: ২৮টি অক্ষর",
+      "resources": [
+        {
+          "title": "Arabic Alphabet: Interactive Chart",
+          "url": "https://madinaharabic.com/free-content/reading/lesson-1/part-1",
+          "source": "Madinah Arabic",
+          "summary": "২৮টি হরফের চার্ট; প্রতিটি হরফে ক্লিক করে উচ্চারণ শোনা যায়।",
+          "type": "guide"
+        },
+        {
+          "title": "قائمة الحروف والأصوات (Table of Letters and Sounds)",
+          "url": "https://learning.aljazeera.net/en/generallanguage/%D8%A7%D9%84%D8%AD%D8%B1%D9%88%D9%81-%D9%88%D8%A7%D9%84%D8%A3%D8%B5%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-%D8%AC%D8%AF%D9%88%D9%84-%D8%A7%D9%84%D8%AD%D8%B1%D9%88%D9%81",
+          "source": "Al Jazeera Learning Arabic",
+          "summary": "প্রতিটি হরফের নাম, ধ্বনি ও উদাহরণ শব্দ এক তালিকায়।",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m01-i02-homework-01",
+      "moduleOrder": 1,
+      "itemOrder": 2,
+      "title": "Homework 01: আরবি বর্ণমালা পরিচিতি: ২৮টি অক্ষর — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "Arabic Alphabet: Interactive Chart",
+          "url": "https://madinaharabic.com/free-content/reading/lesson-1/part-1",
+          "source": "Madinah Arabic",
+          "summary": "২৮টি হরফের চার্ট; প্রতিটি হরফে ক্লিক করে উচ্চারণ শোনা যায়।",
+          "type": "guide"
+        },
+        {
+          "title": "Vocaroo: অনলাইন ভয়েস রেকর্ডার",
+          "url": "https://vocaroo.com/",
+          "source": "Vocaroo",
+          "summary": "অ্যাকাউন্ট ছাড়াই ব্রাউজারে রেকর্ড করুন, তারপর লিংকটি এখানে জমা দিন।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m01-i03-day-02",
+      "moduleOrder": 1,
+      "itemOrder": 3,
+      "title": "Class 02: অক্ষরের রূপ: আলাদা, শুরু, মধ্য, শেষ",
+      "resources": [
+        {
+          "title": "Initial, Medial, Final, and Isolated Forms",
+          "url": "https://elon.io/grammar/arabic-modern-standard/writing-system/joining-forms",
+          "source": "Elon.io",
+          "summary": "প্রতিটি হরফের চার রূপ কেন হয় এবং কীভাবে চিনতে হয়।",
+          "type": "guide"
+        },
+        {
+          "title": "Arabic Alphabet: Letter Forms",
+          "url": "https://en.wikipedia.org/wiki/Arabic_alphabet",
+          "source": "Wikipedia",
+          "summary": "প্রতিটি হরফের আলাদা, শুরু, মধ্য ও শেষ রূপের পূর্ণ তালিকা।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m01-i04-homework-02",
+      "moduleOrder": 1,
+      "itemOrder": 4,
+      "title": "Homework 02: অক্ষরের রূপ: আলাদা, শুরু, মধ্য, শেষ — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "Initial, Medial, Final, and Isolated Forms",
+          "url": "https://elon.io/grammar/arabic-modern-standard/writing-system/joining-forms",
+          "source": "Elon.io",
+          "summary": "প্রতিটি হরফের চার রূপ কেন হয় এবং কীভাবে চিনতে হয়।",
+          "type": "guide"
+        },
+        {
+          "title": "Arabic Keyboard",
+          "url": "https://www.lexilogos.com/keyboard/arabic.htm",
+          "source": "Lexilogos",
+          "summary": "কিবোর্ড না বদলে ব্রাউজারেই হরকতসহ আরবি লিখুন, তারপর কপি করুন।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m01-i05-day-03",
+      "moduleOrder": 1,
+      "itemOrder": 5,
+      "title": "Class 03: হরকত: ফাতহা, কাসরা, দাম্মা",
+      "resources": [
+        {
+          "title": "Short Vowels: a, i, u",
+          "url": "https://en.wikibooks.org/wiki/Arabic/LearnRW/a_i_u",
+          "source": "Wikibooks",
+          "summary": "ফাতহা, কাসরা ও দাম্মা পড়ার ছোট পাঠ, উদাহরণসহ।",
+          "type": "guide"
+        },
+        {
+          "title": "Arabic Diacritics",
+          "url": "https://en.wikipedia.org/wiki/Arabic_diacritics",
+          "source": "Wikipedia",
+          "summary": "সব হরকত ও চিহ্নের নাম, চেহারা ও ব্যবহার এক জায়গায়।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m01-i06-homework-03",
+      "moduleOrder": 1,
+      "itemOrder": 6,
+      "title": "Homework 03: হরকত: ফাতহা, কাসরা, দাম্মা — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "Short Vowels: a, i, u",
+          "url": "https://en.wikibooks.org/wiki/Arabic/LearnRW/a_i_u",
+          "source": "Wikibooks",
+          "summary": "ফাতহা, কাসরা ও দাম্মা পড়ার ছোট পাঠ, উদাহরণসহ।",
+          "type": "guide"
+        },
+        {
+          "title": "YouGlish: Arabic",
+          "url": "https://youglish.com/arabic",
+          "source": "YouGlish",
+          "summary": "একটি শব্দ লিখুন, আসল ভিডিওতে মানুষ কীভাবে বলে তা শুনুন।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m01-i07-day-04",
+      "moduleOrder": 1,
+      "itemOrder": 7,
+      "title": "Class 04: তানভীন, সুকুন ও শাদ্দাহ",
+      "resources": [
+        {
+          "title": "Tanween",
+          "url": "https://en.wikibooks.org/wiki/Arabic/LearnRW/Tanween",
+          "source": "Wikibooks",
+          "summary": "তানভীনের তিন রূপ পড়া ও লেখার পাঠ, অনুশীলনসহ।",
+          "type": "guide"
+        },
+        {
+          "title": "Sukuun and Shadda",
+          "url": "https://en.wikibooks.org/wiki/Arabic/LearnRW/Sukuun_and_Shadda",
+          "source": "Wikibooks",
+          "summary": "সুকুন ও শাদ্দাহযুক্ত শব্দ পড়ার পাঠ।",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m01-i08-homework-04",
+      "moduleOrder": 1,
+      "itemOrder": 8,
+      "title": "Homework 04: তানভীন, সুকুন ও শাদ্দাহ — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "Tanween",
+          "url": "https://en.wikibooks.org/wiki/Arabic/LearnRW/Tanween",
+          "source": "Wikibooks",
+          "summary": "তানভীনের তিন রূপ পড়া ও লেখার পাঠ, অনুশীলনসহ।",
+          "type": "guide"
+        },
+        {
+          "title": "Vocaroo: অনলাইন ভয়েস রেকর্ডার",
+          "url": "https://vocaroo.com/",
+          "source": "Vocaroo",
+          "summary": "অ্যাকাউন্ট ছাড়াই ব্রাউজারে রেকর্ড করুন, তারপর লিংকটি এখানে জমা দিন।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m01-i09-day-05",
+      "moduleOrder": 1,
+      "itemOrder": 9,
+      "title": "Class 05: সংযুক্ত অক্ষর ও অ-সংযোগকারী",
+      "resources": [
+        {
+          "title": "The Six Right-Joining Letters",
+          "url": "https://elon.io/grammar/arabic-modern-standard/writing-system/nonconnecting-letters",
+          "source": "Elon.io",
+          "summary": "যে ছয়টি হরফ পরের হরফের সাথে জোড়ে না, উদাহরণসহ।",
+          "type": "guide"
+        },
+        {
+          "title": "Arabic Alphabet by Group",
+          "url": "https://en.wikibooks.org/wiki/Arabic/Arabic_alphabet_(by_group)",
+          "source": "Wikibooks",
+          "summary": "একই চেহারার হরফ একসাথে সাজানো; কোনটি জোড়ে আর কোনটি জোড়ে না তা দেখা যায়।",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m01-i10-homework-05",
+      "moduleOrder": 1,
+      "itemOrder": 10,
+      "title": "Homework 05: সংযুক্ত অক্ষর ও অ-সংযোগকারী — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "The Six Right-Joining Letters",
+          "url": "https://elon.io/grammar/arabic-modern-standard/writing-system/nonconnecting-letters",
+          "source": "Elon.io",
+          "summary": "যে ছয়টি হরফ পরের হরফের সাথে জোড়ে না, উদাহরণসহ।",
+          "type": "guide"
+        },
+        {
+          "title": "YouGlish: Arabic",
+          "url": "https://youglish.com/arabic",
+          "source": "YouGlish",
+          "summary": "একটি শব্দ লিখুন, আসল ভিডিওতে মানুষ কীভাবে বলে তা শুনুন।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m01-i11-day-06",
+      "moduleOrder": 1,
+      "itemOrder": 11,
+      "title": "Class 06: ছোট হরকতযুক্ত শব্দ জোরে পড়া",
+      "resources": [
+        {
+          "title": "Arabic Reading Course: Letters",
+          "url": "https://www.arabicreadingcourse.com/letters-menu.php",
+          "source": "Arabic Reading Course",
+          "summary": "হরফ থেকে শব্দ পড়া পর্যন্ত ছোট ছোট অডিও পাঠ।",
+          "type": "guide"
+        },
+        {
+          "title": "Forming Words from Letters",
+          "url": "https://en.wikibooks.org/wiki/Arabic/Forming_words_from_letters",
+          "source": "Wikibooks",
+          "summary": "আলাদা হরফ জুড়ে শব্দ তৈরির ধাপ দেখানো হয়েছে।",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m01-i12-homework-06",
+      "moduleOrder": 1,
+      "itemOrder": 12,
+      "title": "Homework 06: ছোট হরকতযুক্ত শব্দ জোরে পড়া — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "Arabic Reading Course: Letters",
+          "url": "https://www.arabicreadingcourse.com/letters-menu.php",
+          "source": "Arabic Reading Course",
+          "summary": "হরফ থেকে শব্দ পড়া পর্যন্ত ছোট ছোট অডিও পাঠ।",
+          "type": "guide"
+        },
+        {
+          "title": "Arabic Keyboard",
+          "url": "https://www.lexilogos.com/keyboard/arabic.htm",
+          "source": "Lexilogos",
+          "summary": "কিবোর্ড না বদলে ব্রাউজারেই হরকতসহ আরবি লিখুন, তারপর কপি করুন।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m01-i13-day-07",
+      "moduleOrder": 1,
+      "itemOrder": 13,
+      "title": "Class 07: লিপি ও হরকত পাঠ ড্রিল",
+      "resources": [
+        {
+          "title": "سلسلة الحروف والأصوات (Letters and Sounds Series)",
+          "url": "https://learning.aljazeera.net/en/generallanguage/%D8%B3%D9%84%D8%B3%D9%84%D8%A9-%D8%A7%D9%84%D8%AD%D8%B1%D9%88%D9%81-%D9%88%D8%A7%D9%84%D8%A3%D8%B5%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9",
+          "source": "Al Jazeera Learning Arabic",
+          "summary": "২৮টি হরফের প্রতিটির জন্য আলাদা ছোট ভিডিও পাঠ ও অনুশীলন।",
+          "type": "guide"
+        },
+        {
+          "title": "Arabic Script and Pronunciation",
+          "url": "https://www.omniglot.com/writing/arabic.htm",
+          "source": "Omniglot",
+          "summary": "আরবি লিপি, হরকত ও উচ্চারণের সংক্ষিপ্ত চিত্রসহ পরিচিতি।",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m01-i14-homework-07",
+      "moduleOrder": 1,
+      "itemOrder": 14,
+      "title": "Homework 07: লিপি ও হরকত পাঠ ড্রিল — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "سلسلة الحروف والأصوات (Letters and Sounds Series)",
+          "url": "https://learning.aljazeera.net/en/generallanguage/%D8%B3%D9%84%D8%B3%D9%84%D8%A9-%D8%A7%D9%84%D8%AD%D8%B1%D9%88%D9%81-%D9%88%D8%A7%D9%84%D8%A3%D8%B5%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9",
+          "source": "Al Jazeera Learning Arabic",
+          "summary": "২৮টি হরফের প্রতিটির জন্য আলাদা ছোট ভিডিও পাঠ ও অনুশীলন।",
+          "type": "guide"
+        },
+        {
+          "title": "Vocaroo: অনলাইন ভয়েস রেকর্ডার",
+          "url": "https://vocaroo.com/",
+          "source": "Vocaroo",
+          "summary": "অ্যাকাউন্ট ছাড়াই ব্রাউজারে রেকর্ড করুন, তারপর লিংকটি এখানে জমা দিন।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m02-i01-day-08",
+      "moduleOrder": 2,
+      "itemOrder": 1,
+      "title": "Class 08: সূর্য ও চন্দ্র অক্ষর (الشمسية والقمرية)",
+      "resources": [
+        {
+          "title": "Sun and Moon Letters",
+          "url": "https://en.wikipedia.org/wiki/Sun_and_moon_letters",
+          "source": "Wikipedia",
+          "summary": "কোন হরফের আগে الـ-এর লাম উচ্চারিত হয় না তার তালিকা ও উদাহরণ।",
+          "type": "docs"
+        },
+        {
+          "title": "Sun and Moon Letters with الـ",
+          "url": "https://elon.io/grammar/arabic-modern-standard/pronunciation/sun-moon-letters",
+          "source": "Elon.io",
+          "summary": "الـ-এর উচ্চারণ কখন বদলায় তা শব্দ ধরে অনুশীলন।",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m02-i02-homework-08",
+      "moduleOrder": 2,
+      "itemOrder": 2,
+      "title": "Homework 08: সূর্য ও চন্দ্র অক্ষর (الشمسية والقمرية) — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "Sun and Moon Letters",
+          "url": "https://en.wikipedia.org/wiki/Sun_and_moon_letters",
+          "source": "Wikipedia",
+          "summary": "কোন হরফের আগে الـ-এর লাম উচ্চারিত হয় না তার তালিকা ও উদাহরণ।",
+          "type": "docs"
+        },
+        {
+          "title": "YouGlish: Arabic",
+          "url": "https://youglish.com/arabic",
+          "source": "YouGlish",
+          "summary": "একটি শব্দ লিখুন, আসল ভিডিওতে মানুষ কীভাবে বলে তা শুনুন।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m02-i03-day-09",
+      "moduleOrder": 2,
+      "itemOrder": 3,
+      "title": "Class 09: জোরালো ব্যঞ্জন ও মাখারিজ উচ্চারণ",
+      "resources": [
+        {
+          "title": "Emphatic ص ض ط ظ and Vowel Backing",
+          "url": "https://elon.io/grammar/arabic-modern-standard/pronunciation/emphatics",
+          "source": "Elon.io",
+          "summary": "ص ض ط ظ উচ্চারণ এবং পাশের স্বরের পরিবর্তন।",
+          "type": "guide"
+        },
+        {
+          "title": "حرف الصاد (The Letter Ṣād)",
+          "url": "https://learning.aljazeera.net/en/generallanguage/%D8%A7%D9%84%D8%AD%D8%B1%D9%88%D9%81-%D9%88%D8%A7%D9%84%D8%A3%D8%B5%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-14-%D8%AD%D8%B1%D9%81-%D8%A7%D9%84%D8%B5%D8%A7%D8%AF",
+          "source": "Al Jazeera Learning Arabic",
+          "summary": "ভারী ধ্বনি ص শোনা, س-এর সাথে তুলনা ও অনুশীলন।",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m02-i04-homework-09",
+      "moduleOrder": 2,
+      "itemOrder": 4,
+      "title": "Homework 09: জোরালো ব্যঞ্জন ও মাখারিজ উচ্চারণ — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "Emphatic ص ض ط ظ and Vowel Backing",
+          "url": "https://elon.io/grammar/arabic-modern-standard/pronunciation/emphatics",
+          "source": "Elon.io",
+          "summary": "ص ض ط ظ উচ্চারণ এবং পাশের স্বরের পরিবর্তন।",
+          "type": "guide"
+        },
+        {
+          "title": "Arabic Keyboard",
+          "url": "https://www.lexilogos.com/keyboard/arabic.htm",
+          "source": "Lexilogos",
+          "summary": "কিবোর্ড না বদলে ব্রাউজারেই হরকতসহ আরবি লিখুন, তারপর কপি করুন।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m02-i05-day-10",
+      "moduleOrder": 2,
+      "itemOrder": 5,
+      "title": "Class 10: গলার অক্ষর ও উচ্চারণের স্পষ্টতা",
+      "resources": [
+        {
+          "title": "ʿAyn ع and Hamza ء",
+          "url": "https://elon.io/grammar/arabic-modern-standard/pronunciation/ayn-and-hamza",
+          "source": "Elon.io",
+          "summary": "ع ও ء আলাদা করে শোনা ও বলার অনুশীলন।",
+          "type": "guide"
+        },
+        {
+          "title": "حرف الحاء (The Letter Ḥāʾ)",
+          "url": "https://learning.aljazeera.net/en/generallanguage/%D8%A7%D9%84%D8%AD%D8%B1%D9%88%D9%81-%D9%88%D8%A7%D9%84%D8%A3%D8%B5%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-7-%D8%AD%D8%B1%D9%81-%D8%A7%D9%84%D8%AD%D8%A7%D8%A1",
+          "source": "Al Jazeera Learning Arabic",
+          "summary": "গলার অক্ষর ح শোনা এবং ه থেকে আলাদা করার অনুশীলন।",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m02-i06-homework-10",
+      "moduleOrder": 2,
+      "itemOrder": 6,
+      "title": "Homework 10: গলার অক্ষর ও উচ্চারণের স্পষ্টতা — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "ʿAyn ع and Hamza ء",
+          "url": "https://elon.io/grammar/arabic-modern-standard/pronunciation/ayn-and-hamza",
+          "source": "Elon.io",
+          "summary": "ع ও ء আলাদা করে শোনা ও বলার অনুশীলন।",
+          "type": "guide"
+        },
+        {
+          "title": "Vocaroo: অনলাইন ভয়েস রেকর্ডার",
+          "url": "https://vocaroo.com/",
+          "source": "Vocaroo",
+          "summary": "অ্যাকাউন্ট ছাড়াই ব্রাউজারে রেকর্ড করুন, তারপর লিংকটি এখানে জমা দিন।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m02-i07-day-11",
+      "moduleOrder": 2,
+      "itemOrder": 7,
+      "title": "Class 11: অভিবাদন ও পরিচয়",
+      "resources": [
+        {
+          "title": "Greetings and Leave-Takings in MSA",
+          "url": "https://elon.io/grammar/arabic-modern-standard/pragmatics/greetings",
+          "source": "Elon.io",
+          "summary": "সময় ও সম্পর্ক অনুযায়ী অভিবাদন এবং ঠিক উত্তর।",
+          "type": "guide"
+        },
+        {
+          "title": "Useful Phrases in Modern Standard Arabic",
+          "url": "https://www.omniglot.com/language/phrases/arabic.php",
+          "source": "Omniglot",
+          "summary": "অভিবাদন, ধন্যবাদ ও পরিচয়ের বাক্য, অনেকগুলোর অডিওসহ।",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m02-i08-homework-11",
+      "moduleOrder": 2,
+      "itemOrder": 8,
+      "title": "Homework 11: অভিবাদন ও পরিচয় — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "Greetings and Leave-Takings in MSA",
+          "url": "https://elon.io/grammar/arabic-modern-standard/pragmatics/greetings",
+          "source": "Elon.io",
+          "summary": "সময় ও সম্পর্ক অনুযায়ী অভিবাদন এবং ঠিক উত্তর।",
+          "type": "guide"
+        },
+        {
+          "title": "Vocaroo: অনলাইন ভয়েস রেকর্ডার",
+          "url": "https://vocaroo.com/",
+          "source": "Vocaroo",
+          "summary": "অ্যাকাউন্ট ছাড়াই ব্রাউজারে রেকর্ড করুন, তারপর লিংকটি এখানে জমা দিন।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m02-i09-day-12",
+      "moduleOrder": 2,
+      "itemOrder": 9,
+      "title": "Class 12: ভদ্রতা ও সাংস্কৃতিক অভিবাদন",
+      "resources": [
+        {
+          "title": "As-salamu Alaykum: The Greeting and Its Reply",
+          "url": "https://en.wikipedia.org/wiki/As-salamu_alaykum",
+          "source": "Wikipedia",
+          "summary": "সালামের পূর্ণ রূপ, উত্তর এবং বিভিন্ন দেশে ব্যবহার।",
+          "type": "docs"
+        },
+        {
+          "title": "Etiquette in the Middle East",
+          "url": "https://en.wikipedia.org/wiki/Etiquette_in_the_Middle_East",
+          "source": "Wikipedia",
+          "summary": "সালাম, আতিথেয়তা, খাওয়া ও কথাবার্তার সাংস্কৃতিক ভদ্রতা।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m02-i10-homework-12",
+      "moduleOrder": 2,
+      "itemOrder": 10,
+      "title": "Homework 12: ভদ্রতা ও সাংস্কৃতিক অভিবাদন — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "As-salamu Alaykum: The Greeting and Its Reply",
+          "url": "https://en.wikipedia.org/wiki/As-salamu_alaykum",
+          "source": "Wikipedia",
+          "summary": "সালামের পূর্ণ রূপ, উত্তর এবং বিভিন্ন দেশে ব্যবহার।",
+          "type": "docs"
+        },
+        {
+          "title": "YouGlish: Arabic",
+          "url": "https://youglish.com/arabic",
+          "source": "YouGlish",
+          "summary": "একটি শব্দ লিখুন, আসল ভিডিওতে মানুষ কীভাবে বলে তা শুনুন।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m02-i11-day-13",
+      "moduleOrder": 2,
+      "itemOrder": 11,
+      "title": "Class 13: নিজের পরিচয় ও নাম জিজ্ঞাসা",
+      "resources": [
+        {
+          "title": "Dialogue: Meeting a New Colleague",
+          "url": "https://elon.io/grammar/arabic-modern-standard/texts/dialogue-introduction",
+          "source": "Elon.io",
+          "summary": "নাম, দেশ ও কাজ নিয়ে পরিচয়ের পূর্ণ সংলাপ।",
+          "type": "guide"
+        },
+        {
+          "title": "مَنْ أنتَ؟ (Who Are You?): Listening Lesson",
+          "url": "https://learning.aljazeera.net/en/languageofmedia/%D9%85%D9%86-%D8%A3%D9%86%D8%AA",
+          "source": "Al Jazeera Learning Arabic",
+          "summary": "নাম, দেশ ও পেশা জিজ্ঞাসার সহজ শোনার পাঠ।",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m02-i12-homework-13",
+      "moduleOrder": 2,
+      "itemOrder": 12,
+      "title": "Homework 13: নিজের পরিচয় ও নাম জিজ্ঞাসা — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "Dialogue: Meeting a New Colleague",
+          "url": "https://elon.io/grammar/arabic-modern-standard/texts/dialogue-introduction",
+          "source": "Elon.io",
+          "summary": "নাম, দেশ ও কাজ নিয়ে পরিচয়ের পূর্ণ সংলাপ।",
+          "type": "guide"
+        },
+        {
+          "title": "Arabic Keyboard",
+          "url": "https://www.lexilogos.com/keyboard/arabic.htm",
+          "source": "Lexilogos",
+          "summary": "কিবোর্ড না বদলে ব্রাউজারেই হরকতসহ আরবি লিখুন, তারপর কপি করুন।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m02-i13-day-14",
+      "moduleOrder": 2,
+      "itemOrder": 13,
+      "title": "Class 14: স্থানীয় অভিবাদন শোনা",
+      "resources": [
+        {
+          "title": "تَشَرَّفْنَا (Nice to Meet You): Listening Lesson",
+          "url": "https://learning.aljazeera.net/en/generallanguage/%D8%AA%D8%B4%D8%B1%D9%81%D9%86%D8%A7",
+          "source": "Al Jazeera Learning Arabic",
+          "summary": "পরিচয়ের ছোট সংলাপ শুনে বোঝার পাঠ ও প্রশ্ন।",
+          "type": "guide"
+        },
+        {
+          "title": "Greetings for Morning and Night",
+          "url": "https://en.wikibooks.org/wiki/Arabic/Intermediate_Phrases",
+          "source": "Wikibooks",
+          "summary": "সকাল ও রাতের অভিবাদন, উচ্চারণ ভেঙে দেখানো।",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m02-i14-homework-14",
+      "moduleOrder": 2,
+      "itemOrder": 14,
+      "title": "Homework 14: স্থানীয় অভিবাদন শোনা — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "تَشَرَّفْنَا (Nice to Meet You): Listening Lesson",
+          "url": "https://learning.aljazeera.net/en/generallanguage/%D8%AA%D8%B4%D8%B1%D9%81%D9%86%D8%A7",
+          "source": "Al Jazeera Learning Arabic",
+          "summary": "পরিচয়ের ছোট সংলাপ শুনে বোঝার পাঠ ও প্রশ্ন।",
+          "type": "guide"
+        },
+        {
+          "title": "YouGlish: Arabic",
+          "url": "https://youglish.com/arabic",
+          "source": "YouGlish",
+          "summary": "একটি শব্দ লিখুন, আসল ভিডিওতে মানুষ কীভাবে বলে তা শুনুন।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m02-i15-day-15",
+      "moduleOrder": 2,
+      "itemOrder": 15,
+      "title": "Class 15: অভিবাদন ও পরিচয় রোলপ্লে",
+      "resources": [
+        {
+          "title": "Styles of Greetings and Apology",
+          "url": "https://madinaharabic.com/free-content/grammar/lesson-89/part-1",
+          "source": "Madinah Arabic",
+          "summary": "অভিবাদন ও ক্ষমা চাওয়ার বাক্যের ধরন, উদাহরণ ও অনুশীলন।",
+          "type": "guide"
+        },
+        {
+          "title": "Meeting People",
+          "url": "https://en.wikibooks.org/wiki/Arabic/Meeting_people",
+          "source": "Wikibooks",
+          "summary": "নতুন মানুষের সাথে পরিচয়ের সংলাপ ও শব্দ।",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m02-i16-homework-15",
+      "moduleOrder": 2,
+      "itemOrder": 16,
+      "title": "Homework 15: অভিবাদন ও পরিচয় রোলপ্লে — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "Styles of Greetings and Apology",
+          "url": "https://madinaharabic.com/free-content/grammar/lesson-89/part-1",
+          "source": "Madinah Arabic",
+          "summary": "অভিবাদন ও ক্ষমা চাওয়ার বাক্যের ধরন, উদাহরণ ও অনুশীলন।",
+          "type": "guide"
+        },
+        {
+          "title": "Arabic Keyboard",
+          "url": "https://www.lexilogos.com/keyboard/arabic.htm",
+          "source": "Lexilogos",
+          "summary": "কিবোর্ড না বদলে ব্রাউজারেই হরকতসহ আরবি লিখুন, তারপর কপি করুন।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m02-i18-portfolio-01",
+      "moduleOrder": 2,
+      "itemOrder": 18,
+      "title": "Portfolio 01: আরবি লিপি ও অভিবাদন কথোপকথনের রেকর্ডিং",
+      "resources": [
+        {
+          "title": "Vocaroo: অনলাইন ভয়েস রেকর্ডার",
+          "url": "https://vocaroo.com/",
+          "source": "Vocaroo",
+          "summary": "অ্যাকাউন্ট ছাড়াই ব্রাউজারে রেকর্ড করুন, তারপর লিংকটি এখানে জমা দিন।",
+          "type": "docs"
+        },
+        {
+          "title": "YouGlish: Arabic",
+          "url": "https://youglish.com/arabic",
+          "source": "YouGlish",
+          "summary": "একটি শব্দ লিখুন, আসল ভিডিওতে মানুষ কীভাবে বলে তা শুনুন।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m03-i01-day-16",
+      "moduleOrder": 3,
+      "itemOrder": 1,
+      "title": "Class 16: ব্যাকরণিক লিঙ্গ: পুংলিঙ্গ ও স্ত্রীলিঙ্গ",
+      "resources": [
+        {
+          "title": "Lesson 6: هذه with Feminine Nouns",
+          "url": "https://madinaharabic.com/free-content/grammar/lesson-6/part-1",
+          "source": "Madinah Arabic",
+          "summary": "স্ত্রীলিঙ্গ শব্দ চেনা এবং هذه দিয়ে বাক্য বানানো।",
+          "type": "guide"
+        },
+        {
+          "title": "Masculine and Feminine Nouns",
+          "url": "https://elon.io/grammar/arabic-modern-standard/nouns/gender-overview",
+          "source": "Elon.io",
+          "summary": "পুংলিঙ্গ ও স্ত্রীলিঙ্গ চেনার নিয়ম ও ব্যতিক্রম।",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m03-i02-homework-16",
+      "moduleOrder": 3,
+      "itemOrder": 2,
+      "title": "Homework 16: ব্যাকরণিক লিঙ্গ: পুংলিঙ্গ ও স্ত্রীলিঙ্গ — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "Lesson 6: هذه with Feminine Nouns",
+          "url": "https://madinaharabic.com/free-content/grammar/lesson-6/part-1",
+          "source": "Madinah Arabic",
+          "summary": "স্ত্রীলিঙ্গ শব্দ চেনা এবং هذه দিয়ে বাক্য বানানো।",
+          "type": "guide"
+        },
+        {
+          "title": "Vocaroo: অনলাইন ভয়েস রেকর্ডার",
+          "url": "https://vocaroo.com/",
+          "source": "Vocaroo",
+          "summary": "অ্যাকাউন্ট ছাড়াই ব্রাউজারে রেকর্ড করুন, তারপর লিংকটি এখানে জমা দিন।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m03-i03-day-17",
+      "moduleOrder": 3,
+      "itemOrder": 3,
+      "title": "Class 17: একবচন, দ্বিবচন ও বহুবচন",
+      "resources": [
+        {
+          "title": "Singular, Dual, and Plural",
+          "url": "https://elon.io/grammar/arabic-modern-standard/nouns/singular-dual-plural",
+          "source": "Elon.io",
+          "summary": "এক, দুই ও অনেক বোঝানোর তিন রূপ এক ছকে।",
+          "type": "guide"
+        },
+        {
+          "title": "Broken Plurals",
+          "url": "https://en.wikipedia.org/wiki/Broken_plural",
+          "source": "Wikipedia",
+          "summary": "كتاب থেকে كُتُب-এর মতো ভাঙা বহুবচনের সাধারণ ছাঁদ।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m03-i04-homework-17",
+      "moduleOrder": 3,
+      "itemOrder": 4,
+      "title": "Homework 17: একবচন, দ্বিবচন ও বহুবচন — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "Singular, Dual, and Plural",
+          "url": "https://elon.io/grammar/arabic-modern-standard/nouns/singular-dual-plural",
+          "source": "Elon.io",
+          "summary": "এক, দুই ও অনেক বোঝানোর তিন রূপ এক ছকে।",
+          "type": "guide"
+        },
+        {
+          "title": "Arabic Keyboard",
+          "url": "https://www.lexilogos.com/keyboard/arabic.htm",
+          "source": "Lexilogos",
+          "summary": "কিবোর্ড না বদলে ব্রাউজারেই হরকতসহ আরবি লিখুন, তারপর কপি করুন।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m03-i05-day-18",
+      "moduleOrder": 3,
+      "itemOrder": 5,
+      "title": "Class 18: সংযুক্ত অধিকারসূচক সর্বনাম",
+      "resources": [
+        {
+          "title": "Lesson 10: Possessive Pronouns",
+          "url": "https://madinaharabic.com/free-content/grammar/lesson-10/part-1",
+          "source": "Madinah Arabic",
+          "summary": "كِتَابُكَ، كِتَابُهُ-এর মতো সংযুক্ত সর্বনামের ছক ও অনুশীলন।",
+          "type": "guide"
+        },
+        {
+          "title": "Lesson 11: Pronouns Attached to Nouns and Prepositions",
+          "url": "https://madinaharabic.com/free-content/grammar/lesson-11/part-1",
+          "source": "Madinah Arabic",
+          "summary": "فِيهِ، فِيهَا-এর মতো অব্যয়ের সাথে সর্বনাম জোড়ার পাঠ।",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m03-i06-homework-18",
+      "moduleOrder": 3,
+      "itemOrder": 6,
+      "title": "Homework 18: সংযুক্ত অধিকারসূচক সর্বনাম — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "Lesson 10: Possessive Pronouns",
+          "url": "https://madinaharabic.com/free-content/grammar/lesson-10/part-1",
+          "source": "Madinah Arabic",
+          "summary": "كِتَابُكَ، كِتَابُهُ-এর মতো সংযুক্ত সর্বনামের ছক ও অনুশীলন।",
+          "type": "guide"
+        },
+        {
+          "title": "Arabic Keyboard",
+          "url": "https://www.lexilogos.com/keyboard/arabic.htm",
+          "source": "Lexilogos",
+          "summary": "কিবোর্ড না বদলে ব্রাউজারেই হরকতসহ আরবি লিখুন, তারপর কপি করুন।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m03-i07-day-19",
+      "moduleOrder": 3,
+      "itemOrder": 7,
+      "title": "Class 19: ইদাফা গঠন (الإضافة)",
+      "resources": [
+        {
+          "title": "Lesson 5: The Possessive Expression",
+          "url": "https://madinaharabic.com/free-content/grammar/lesson-5/part-1",
+          "source": "Madinah Arabic",
+          "summary": "\"শিক্ষকের গাড়ি\" ধরনের ইদাফা গঠনের ধাপে ধাপে পাঠ।",
+          "type": "guide"
+        },
+        {
+          "title": "Building Two-Word Iḍāfa Phrases",
+          "url": "https://elon.io/grammar/arabic-modern-standard/idafa/two-word-chains",
+          "source": "Elon.io",
+          "summary": "দুই শব্দের ইদাফা: কোন শব্দে الـ বসে, কোনটিতে নয়।",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m03-i08-homework-19",
+      "moduleOrder": 3,
+      "itemOrder": 8,
+      "title": "Homework 19: ইদাফা গঠন (الإضافة) — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "Lesson 5: The Possessive Expression",
+          "url": "https://madinaharabic.com/free-content/grammar/lesson-5/part-1",
+          "source": "Madinah Arabic",
+          "summary": "\"শিক্ষকের গাড়ি\" ধরনের ইদাফা গঠনের ধাপে ধাপে পাঠ।",
+          "type": "guide"
+        },
+        {
+          "title": "Vocaroo: অনলাইন ভয়েস রেকর্ডার",
+          "url": "https://vocaroo.com/",
+          "source": "Vocaroo",
+          "summary": "অ্যাকাউন্ট ছাড়াই ব্রাউজারে রেকর্ড করুন, তারপর লিংকটি এখানে জমা দিন।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m03-i09-day-20",
+      "moduleOrder": 3,
+      "itemOrder": 9,
+      "title": "Class 20: নির্দেশক ও সর্বনাম",
+      "resources": [
+        {
+          "title": "This Is…",
+          "url": "https://madinaharabic.com/free-content/grammar/lesson-1/part-1",
+          "source": "Madinah Arabic",
+          "summary": "هذا দিয়ে প্রথম পূর্ণ বাক্য, ছবি ও অনুশীলনসহ।",
+          "type": "guide"
+        },
+        {
+          "title": "Near Demonstratives: هذا، هذه، هذان، هاتان، هؤلاء",
+          "url": "https://elon.io/grammar/arabic-modern-standard/demonstratives-relatives/near-demonstratives",
+          "source": "Elon.io",
+          "summary": "هذا، هذه، هذان، هؤلاء কোনটি কখন।",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m03-i10-homework-20",
+      "moduleOrder": 3,
+      "itemOrder": 10,
+      "title": "Homework 20: নির্দেশক ও সর্বনাম — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "This Is…",
+          "url": "https://madinaharabic.com/free-content/grammar/lesson-1/part-1",
+          "source": "Madinah Arabic",
+          "summary": "هذا দিয়ে প্রথম পূর্ণ বাক্য, ছবি ও অনুশীলনসহ।",
+          "type": "guide"
+        },
+        {
+          "title": "Arabic Keyboard",
+          "url": "https://www.lexilogos.com/keyboard/arabic.htm",
+          "source": "Lexilogos",
+          "summary": "কিবোর্ড না বদলে ব্রাউজারেই হরকতসহ আরবি লিখুন, তারপর কপি করুন।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m03-i11-day-21",
+      "moduleOrder": 3,
+      "itemOrder": 11,
+      "title": "Class 21: সর্বনাম দিয়ে পরিবার বর্ণনা",
+      "resources": [
+        {
+          "title": "أُسْرَتِي (My Family): Listening Lesson",
+          "url": "https://learning.aljazeera.net/en/generallanguage/%D8%A3%D8%B3%D8%B1%D8%AA%D9%8A",
+          "source": "Al Jazeera Learning Arabic",
+          "summary": "পরিবারের সদস্যদের কথা শুনে বোঝার সহজ পাঠ।",
+          "type": "guide"
+        },
+        {
+          "title": "Lesson 12: A Dialogue and Feminine Verbs",
+          "url": "https://madinaharabic.com/free-content/grammar/lesson-12/part-1",
+          "source": "Madinah Arabic",
+          "summary": "ছোট সংলাপ এবং পুরুষ থেকে স্ত্রী রূপে ক্রিয়া বদল।",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m03-i12-homework-21",
+      "moduleOrder": 3,
+      "itemOrder": 12,
+      "title": "Homework 21: সর্বনাম দিয়ে পরিবার বর্ণনা — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "أُسْرَتِي (My Family): Listening Lesson",
+          "url": "https://learning.aljazeera.net/en/generallanguage/%D8%A3%D8%B3%D8%B1%D8%AA%D9%8A",
+          "source": "Al Jazeera Learning Arabic",
+          "summary": "পরিবারের সদস্যদের কথা শুনে বোঝার সহজ পাঠ।",
+          "type": "guide"
+        },
+        {
+          "title": "Vocaroo: অনলাইন ভয়েস রেকর্ডার",
+          "url": "https://vocaroo.com/",
+          "source": "Vocaroo",
+          "summary": "অ্যাকাউন্ট ছাড়াই ব্রাউজারে রেকর্ড করুন, তারপর লিংকটি এখানে জমা দিন।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m03-i13-day-22",
+      "moduleOrder": 3,
+      "itemOrder": 13,
+      "title": "Class 22: পরিবার ও মালিকানা স্পিকিং ড্রিল",
+      "resources": [
+        {
+          "title": "Vocabulary: People",
+          "url": "https://madinaharabic.com/free-content/vocabulary/people/baker",
+          "source": "Madinah Arabic",
+          "summary": "মানুষ ও পেশার শব্দ, ছবি ও উচ্চারণসহ।",
+          "type": "guide"
+        },
+        {
+          "title": "Iḍāfah (Genitive Construction)",
+          "url": "https://en.wikipedia.org/wiki/I%E1%B8%8D%C4%81fah",
+          "source": "Wikipedia",
+          "summary": "দুই বিশেষ্য জুড়ে সম্বন্ধ বোঝানোর গঠন ও নিয়ম।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m03-i14-homework-22",
+      "moduleOrder": 3,
+      "itemOrder": 14,
+      "title": "Homework 22: পরিবার ও মালিকানা স্পিকিং ড্রিল — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "Vocabulary: People",
+          "url": "https://madinaharabic.com/free-content/vocabulary/people/baker",
+          "source": "Madinah Arabic",
+          "summary": "মানুষ ও পেশার শব্দ, ছবি ও উচ্চারণসহ।",
+          "type": "guide"
+        },
+        {
+          "title": "Arabic Keyboard",
+          "url": "https://www.lexilogos.com/keyboard/arabic.htm",
+          "source": "Lexilogos",
+          "summary": "কিবোর্ড না বদলে ব্রাউজারেই হরকতসহ আরবি লিখুন, তারপর কপি করুন।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m04-i01-day-23",
+      "moduleOrder": 4,
+      "itemOrder": 1,
+      "title": "Class 23: সংখ্যা ১–২০ ও গণনা",
+      "resources": [
+        {
+          "title": "Numbers in Arabic",
+          "url": "https://www.omniglot.com/language/numbers/arabic.htm",
+          "source": "Omniglot",
+          "summary": "সংখ্যার শব্দ ও আরবি অঙ্ক ١٢٣ পাশাপাশি।",
+          "type": "guide"
+        },
+        {
+          "title": "Lesson 19: Numbers 1 to 10 with Masculine Nouns",
+          "url": "https://madinaharabic.com/free-content/grammar/lesson-19/part-1",
+          "source": "Madinah Arabic",
+          "summary": "সংখ্যার সাথে পুংলিঙ্গ শব্দ বসানোর নিয়ম।",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m04-i02-homework-23",
+      "moduleOrder": 4,
+      "itemOrder": 2,
+      "title": "Homework 23: সংখ্যা ১–২০ ও গণনা — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "Numbers in Arabic",
+          "url": "https://www.omniglot.com/language/numbers/arabic.htm",
+          "source": "Omniglot",
+          "summary": "সংখ্যার শব্দ ও আরবি অঙ্ক ١٢٣ পাশাপাশি।",
+          "type": "guide"
+        },
+        {
+          "title": "YouGlish: Arabic",
+          "url": "https://youglish.com/arabic",
+          "source": "YouGlish",
+          "summary": "একটি শব্দ লিখুন, আসল ভিডিওতে মানুষ কীভাবে বলে তা শুনুন।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m04-i03-day-24",
+      "moduleOrder": 4,
+      "itemOrder": 3,
+      "title": "Class 24: দশক, শতক ও দাম",
+      "resources": [
+        {
+          "title": "Decimals, Prices, and Currencies",
+          "url": "https://elon.io/grammar/arabic-modern-standard/numbers/decimals-money",
+          "source": "Elon.io",
+          "summary": "দাম ও টাকার পরিমাণ বলার নিয়ম।",
+          "type": "guide"
+        },
+        {
+          "title": "Arabic Phrasebook: Numbers",
+          "url": "https://en.wikivoyage.org/wiki/Arabic_phrasebook#Numbers",
+          "source": "Wikivoyage",
+          "summary": "দশক, শতক ও হাজারসহ সংখ্যার তালিকা।",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m04-i04-homework-24",
+      "moduleOrder": 4,
+      "itemOrder": 4,
+      "title": "Homework 24: দশক, শতক ও দাম — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "Decimals, Prices, and Currencies",
+          "url": "https://elon.io/grammar/arabic-modern-standard/numbers/decimals-money",
+          "source": "Elon.io",
+          "summary": "দাম ও টাকার পরিমাণ বলার নিয়ম।",
+          "type": "guide"
+        },
+        {
+          "title": "Vocaroo: অনলাইন ভয়েস রেকর্ডার",
+          "url": "https://vocaroo.com/",
+          "source": "Vocaroo",
+          "summary": "অ্যাকাউন্ট ছাড়াই ব্রাউজারে রেকর্ড করুন, তারপর লিংকটি এখানে জমা দিন।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m04-i05-day-25",
+      "moduleOrder": 4,
+      "itemOrder": 5,
+      "title": "Class 25: সময় বলা ও সপ্তাহের দিন",
+      "resources": [
+        {
+          "title": "Clock Time",
+          "url": "https://elon.io/grammar/arabic-modern-standard/numbers/time",
+          "source": "Elon.io",
+          "summary": "ঘণ্টা, আধা, সোয়া ও পৌনে বলার নিয়ম।",
+          "type": "guide"
+        },
+        {
+          "title": "Arabic Phrasebook: Days of the Week",
+          "url": "https://en.wikivoyage.org/wiki/Arabic_phrasebook#Days_of_the_week",
+          "source": "Wikivoyage",
+          "summary": "সপ্তাহের সাত দিনের নাম ও উচ্চারণ।",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m04-i06-homework-25",
+      "moduleOrder": 4,
+      "itemOrder": 6,
+      "title": "Homework 25: সময় বলা ও সপ্তাহের দিন — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "Clock Time",
+          "url": "https://elon.io/grammar/arabic-modern-standard/numbers/time",
+          "source": "Elon.io",
+          "summary": "ঘণ্টা, আধা, সোয়া ও পৌনে বলার নিয়ম।",
+          "type": "guide"
+        },
+        {
+          "title": "YouGlish: Arabic",
+          "url": "https://youglish.com/arabic",
+          "source": "YouGlish",
+          "summary": "একটি শব্দ লিখুন, আসল ভিডিওতে মানুষ কীভাবে বলে তা শুনুন।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m04-i07-day-26",
+      "moduleOrder": 4,
+      "itemOrder": 7,
+      "title": "Class 26: অব্যয় في, من, إلى, على",
+      "resources": [
+        {
+          "title": "Lesson 4: Prepositions في، على، من، إلى",
+          "url": "https://madinaharabic.com/free-content/grammar/lesson-4/part-1",
+          "source": "Madinah Arabic",
+          "summary": "চারটি সবচেয়ে বেশি ব্যবহৃত অব্যয়, অডিও ও অনুশীলনসহ।",
+          "type": "guide"
+        },
+        {
+          "title": "Meanings of the Prepositions",
+          "url": "https://madinaharabic.com/free-content/grammar/lesson-76/part-1",
+          "source": "Madinah Arabic",
+          "summary": "في، من، إلى، على-এর অর্থ ও উদাহরণ বাক্য।",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m04-i08-homework-26",
+      "moduleOrder": 4,
+      "itemOrder": 8,
+      "title": "Homework 26: অব্যয় في, من, إلى, على — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "Lesson 4: Prepositions في، على، من، إلى",
+          "url": "https://madinaharabic.com/free-content/grammar/lesson-4/part-1",
+          "source": "Madinah Arabic",
+          "summary": "চারটি সবচেয়ে বেশি ব্যবহৃত অব্যয়, অডিও ও অনুশীলনসহ।",
+          "type": "guide"
+        },
+        {
+          "title": "YouGlish: Arabic",
+          "url": "https://youglish.com/arabic",
+          "source": "YouGlish",
+          "summary": "একটি শব্দ লিখুন, আসল ভিডিওতে মানুষ কীভাবে বলে তা শুনুন।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m04-i09-day-27",
+      "moduleOrder": 4,
+      "itemOrder": 9,
+      "title": "Class 27: সুক ও ক্যাফের কথোপকথন",
+      "resources": [
+        {
+          "title": "Dialogue: Ordering at a Café",
+          "url": "https://elon.io/grammar/arabic-modern-standard/texts/dialogue-cafe",
+          "source": "Elon.io",
+          "summary": "ক্যাফেতে অর্ডারের সংলাপ, লাইন ধরে ব্যাখ্যা।",
+          "type": "guide"
+        },
+        {
+          "title": "Arabic Phrasebook: Eating Out",
+          "url": "https://en.wikivoyage.org/wiki/Arabic_phrasebook#Eating",
+          "source": "Wikivoyage",
+          "summary": "ক্যাফে ও রেস্টুরেন্টে অর্ডার দেওয়ার বাক্য।",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m04-i10-homework-27",
+      "moduleOrder": 4,
+      "itemOrder": 10,
+      "title": "Homework 27: সুক ও ক্যাফের কথোপকথন — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "Dialogue: Ordering at a Café",
+          "url": "https://elon.io/grammar/arabic-modern-standard/texts/dialogue-cafe",
+          "source": "Elon.io",
+          "summary": "ক্যাফেতে অর্ডারের সংলাপ, লাইন ধরে ব্যাখ্যা।",
+          "type": "guide"
+        },
+        {
+          "title": "Arabic Keyboard",
+          "url": "https://www.lexilogos.com/keyboard/arabic.htm",
+          "source": "Lexilogos",
+          "summary": "কিবোর্ড না বদলে ব্রাউজারেই হরকতসহ আরবি লিখুন, তারপর কপি করুন।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m04-i11-day-28",
+      "moduleOrder": 4,
+      "itemOrder": 11,
+      "title": "Class 28: ট্যাক্সি ও দিক জিজ্ঞাসা",
+      "resources": [
+        {
+          "title": "Dialogue: Asking for Directions",
+          "url": "https://elon.io/grammar/arabic-modern-standard/texts/dialogue-directions",
+          "source": "Elon.io",
+          "summary": "পথ জিজ্ঞাসা ও দেখানোর সংলাপ।",
+          "type": "guide"
+        },
+        {
+          "title": "Arabic Phrasebook: Taking a Taxi",
+          "url": "https://en.wikivoyage.org/wiki/Arabic_phrasebook#Taxi",
+          "source": "Wikivoyage",
+          "summary": "ট্যাক্সি ডাকা, গন্তব্য ও ভাড়া নিয়ে বাক্য।",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m04-i12-homework-28",
+      "moduleOrder": 4,
+      "itemOrder": 12,
+      "title": "Homework 28: ট্যাক্সি ও দিক জিজ্ঞাসা — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "Dialogue: Asking for Directions",
+          "url": "https://elon.io/grammar/arabic-modern-standard/texts/dialogue-directions",
+          "source": "Elon.io",
+          "summary": "পথ জিজ্ঞাসা ও দেখানোর সংলাপ।",
+          "type": "guide"
+        },
+        {
+          "title": "Vocaroo: অনলাইন ভয়েস রেকর্ডার",
+          "url": "https://vocaroo.com/",
+          "source": "Vocaroo",
+          "summary": "অ্যাকাউন্ট ছাড়াই ব্রাউজারে রেকর্ড করুন, তারপর লিংকটি এখানে জমা দিন।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m04-i13-day-29",
+      "moduleOrder": 4,
+      "itemOrder": 13,
+      "title": "Class 29: দৈনন্দিন টিকে থাকার অনুরোধ",
+      "resources": [
+        {
+          "title": "Arabic Phrasebook: Asking for Help",
+          "url": "https://en.wikivoyage.org/wiki/Arabic_phrasebook#Problems",
+          "source": "Wikivoyage",
+          "summary": "সাহায্য চাওয়া ও সমস্যা জানানোর বাক্য।",
+          "type": "guide"
+        },
+        {
+          "title": "Being Polite",
+          "url": "https://en.wikibooks.org/wiki/Arabic/Being_Polite",
+          "source": "Wikibooks",
+          "summary": "ভদ্রতার বাক্য এবং আতিথেয়তা গ্রহণ বা ফিরিয়ে দেওয়ার নিয়ম।",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m04-i14-homework-29",
+      "moduleOrder": 4,
+      "itemOrder": 14,
+      "title": "Homework 29: দৈনন্দিন টিকে থাকার অনুরোধ — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "Arabic Phrasebook: Asking for Help",
+          "url": "https://en.wikivoyage.org/wiki/Arabic_phrasebook#Problems",
+          "source": "Wikivoyage",
+          "summary": "সাহায্য চাওয়া ও সমস্যা জানানোর বাক্য।",
+          "type": "guide"
+        },
+        {
+          "title": "Arabic Keyboard",
+          "url": "https://www.lexilogos.com/keyboard/arabic.htm",
+          "source": "Lexilogos",
+          "summary": "কিবোর্ড না বদলে ব্রাউজারেই হরকতসহ আরবি লিখুন, তারপর কপি করুন।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m04-i15-day-30",
+      "moduleOrder": 4,
+      "itemOrder": 15,
+      "title": "Class 30: সুক, ক্যাফে ও ট্যাক্সি রোলপ্লে",
+      "resources": [
+        {
+          "title": "Arabic Phrasebook: Shopping and Bargaining",
+          "url": "https://en.wikivoyage.org/wiki/Arabic_phrasebook#Shopping",
+          "source": "Wikivoyage",
+          "summary": "দাম জিজ্ঞাসা ও দরদামের বাক্য।",
+          "type": "guide"
+        },
+        {
+          "title": "سوق النساء (A Market Day): Reading Lesson",
+          "url": "https://learning.aljazeera.net/en/articles/pages/21968",
+          "source": "Al Jazeera Learning Arabic",
+          "summary": "বাজার নিয়ে ছোট পাঠ; বেচাকেনার শব্দ বাক্যে দেখা যায়।",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m04-i16-homework-30",
+      "moduleOrder": 4,
+      "itemOrder": 16,
+      "title": "Homework 30: সুক, ক্যাফে ও ট্যাক্সি রোলপ্লে — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "Arabic Phrasebook: Shopping and Bargaining",
+          "url": "https://en.wikivoyage.org/wiki/Arabic_phrasebook#Shopping",
+          "source": "Wikivoyage",
+          "summary": "দাম জিজ্ঞাসা ও দরদামের বাক্য।",
+          "type": "guide"
+        },
+        {
+          "title": "Vocaroo: অনলাইন ভয়েস রেকর্ডার",
+          "url": "https://vocaroo.com/",
+          "source": "Vocaroo",
+          "summary": "অ্যাকাউন্ট ছাড়াই ব্রাউজারে রেকর্ড করুন, তারপর লিংকটি এখানে জমা দিন।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m04-i18-portfolio-02",
+      "moduleOrder": 4,
+      "itemOrder": 18,
+      "title": "Portfolio 02: আরবি দৈনন্দিন টিকে থাকার রোলপ্লে প্যাক",
+      "resources": [
+        {
+          "title": "Vocaroo: অনলাইন ভয়েস রেকর্ডার",
+          "url": "https://vocaroo.com/",
+          "source": "Vocaroo",
+          "summary": "অ্যাকাউন্ট ছাড়াই ব্রাউজারে রেকর্ড করুন, তারপর লিংকটি এখানে জমা দিন।",
+          "type": "docs"
+        },
+        {
+          "title": "YouGlish: Arabic",
+          "url": "https://youglish.com/arabic",
+          "source": "YouGlish",
+          "summary": "একটি শব্দ লিখুন, আসল ভিডিওতে মানুষ কীভাবে বলে তা শুনুন।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m05-i01-day-31",
+      "moduleOrder": 5,
+      "itemOrder": 1,
+      "title": "Class 31: তিন-অক্ষর মূল ف-ع-ل গঠন",
+      "resources": [
+        {
+          "title": "The Morphological Measure ف-ع-ل",
+          "url": "https://madinaharabic.com/free-content/grammar/lesson-91/part-1",
+          "source": "Madinah Arabic",
+          "summary": "ف-ع-ل দিয়ে শব্দের ছাঁদ মাপার নিয়ম ও অনুশীলন।",
+          "type": "guide"
+        },
+        {
+          "title": "Using ف ع ل as a Morphological Template",
+          "url": "https://elon.io/grammar/arabic-modern-standard/roots-patterns/faal-template",
+          "source": "Elon.io",
+          "summary": "ف-ع-ل ছাঁচে মূল বসিয়ে শব্দ বানানো।",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m05-i02-homework-31",
+      "moduleOrder": 5,
+      "itemOrder": 2,
+      "title": "Homework 31: তিন-অক্ষর মূল ف-ع-ل গঠন — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "The Morphological Measure ف-ع-ل",
+          "url": "https://madinaharabic.com/free-content/grammar/lesson-91/part-1",
+          "source": "Madinah Arabic",
+          "summary": "ف-ع-ل দিয়ে শব্দের ছাঁদ মাপার নিয়ম ও অনুশীলন।",
+          "type": "guide"
+        },
+        {
+          "title": "Arabic Keyboard",
+          "url": "https://www.lexilogos.com/keyboard/arabic.htm",
+          "source": "Lexilogos",
+          "summary": "কিবোর্ড না বদলে ব্রাউজারেই হরকতসহ আরবি লিখুন, তারপর কপি করুন।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m05-i03-day-32",
+      "moduleOrder": 5,
+      "itemOrder": 3,
+      "title": "Class 32: মূল পরিবার ও শব্দের ছাঁদ",
+      "resources": [
+        {
+          "title": "Semitic Roots",
+          "url": "https://en.wikipedia.org/wiki/Semitic_root",
+          "source": "Wikipedia",
+          "summary": "তিন অক্ষরের মূল থেকে শব্দ পরিবার কীভাবে তৈরি হয়।",
+          "type": "docs"
+        },
+        {
+          "title": "Reading a Root Family",
+          "url": "https://elon.io/grammar/arabic-modern-standard/roots-patterns/root-family-reading",
+          "source": "Elon.io",
+          "summary": "এক মূলের শব্দগুলো চিনে অর্থ অনুমান করা।",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m05-i04-homework-32",
+      "moduleOrder": 5,
+      "itemOrder": 4,
+      "title": "Homework 32: মূল পরিবার ও শব্দের ছাঁদ — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "Semitic Roots",
+          "url": "https://en.wikipedia.org/wiki/Semitic_root",
+          "source": "Wikipedia",
+          "summary": "তিন অক্ষরের মূল থেকে শব্দ পরিবার কীভাবে তৈরি হয়।",
+          "type": "docs"
+        },
+        {
+          "title": "Arabic Keyboard",
+          "url": "https://www.lexilogos.com/keyboard/arabic.htm",
+          "source": "Lexilogos",
+          "summary": "কিবোর্ড না বদলে ব্রাউজারেই হরকতসহ আরবি লিখুন, তারপর কপি করুন।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m05-i05-day-33",
+      "moduleOrder": 5,
+      "itemOrder": 5,
+      "title": "Class 33: অতীত কাল الماضي প্রয়োগ",
+      "resources": [
+        {
+          "title": "Perfect-Tense Endings: Regular Verbs",
+          "url": "https://elon.io/grammar/arabic-modern-standard/verbs/perfect-basic",
+          "source": "Elon.io",
+          "summary": "অতীত কালের প্রথম পাঠ, উদাহরণসহ।",
+          "type": "guide"
+        },
+        {
+          "title": "Tenses of the Verb",
+          "url": "https://madinaharabic.com/free-content/grammar/lesson-29/part-1",
+          "source": "Madinah Arabic",
+          "summary": "অতীত, বর্তমান ও ভবিষ্যৎ কালের তুলনামূলক পাঠ।",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m05-i06-homework-33",
+      "moduleOrder": 5,
+      "itemOrder": 6,
+      "title": "Homework 33: অতীত কাল الماضي প্রয়োগ — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "Perfect-Tense Endings: Regular Verbs",
+          "url": "https://elon.io/grammar/arabic-modern-standard/verbs/perfect-basic",
+          "source": "Elon.io",
+          "summary": "অতীত কালের প্রথম পাঠ, উদাহরণসহ।",
+          "type": "guide"
+        },
+        {
+          "title": "Arabic Verb Conjugator",
+          "url": "https://cooljugator.com/ar",
+          "source": "Cooljugator",
+          "summary": "একটি ক্রিয়া লিখুন, সব সর্বনামের রূপ একসঙ্গে দেখে নিজের বাক্য মেলান।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m05-i07-day-34",
+      "moduleOrder": 5,
+      "itemOrder": 7,
+      "title": "Class 34: সর্বনামসহ অতীত কাল",
+      "resources": [
+        {
+          "title": "Regular Perfect Paradigm in Full",
+          "url": "https://elon.io/grammar/arabic-modern-standard/verbs/perfect-paradigm",
+          "source": "Elon.io",
+          "summary": "সব সর্বনামের জন্য অতীত রূপের পূর্ণ ছক।",
+          "type": "guide"
+        },
+        {
+          "title": "Conjugation of Verbs",
+          "url": "https://madinaharabic.com/free-content/grammar/lesson-28/part-1",
+          "source": "Madinah Arabic",
+          "summary": "সর্বনাম অনুযায়ী ক্রিয়ার রূপ বদলের অনুশীলন।",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m05-i08-homework-34",
+      "moduleOrder": 5,
+      "itemOrder": 8,
+      "title": "Homework 34: সর্বনামসহ অতীত কাল — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "Regular Perfect Paradigm in Full",
+          "url": "https://elon.io/grammar/arabic-modern-standard/verbs/perfect-paradigm",
+          "source": "Elon.io",
+          "summary": "সব সর্বনামের জন্য অতীত রূপের পূর্ণ ছক।",
+          "type": "guide"
+        },
+        {
+          "title": "Arabic Verb Conjugator",
+          "url": "https://cooljugator.com/ar",
+          "source": "Cooljugator",
+          "summary": "একটি ক্রিয়া লিখুন, সব সর্বনামের রূপ একসঙ্গে দেখে নিজের বাক্য মেলান।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m05-i09-day-35",
+      "moduleOrder": 5,
+      "itemOrder": 9,
+      "title": "Class 35: অতীত নেতিবাচকতা ও প্রশ্ন",
+      "resources": [
+        {
+          "title": "ما + Perfect or لم + Jussive?",
+          "url": "https://elon.io/grammar/arabic-modern-standard/choosing/ma-or-lam",
+          "source": "Elon.io",
+          "summary": "অতীতকে না বলতে ما ও لم-এর মধ্যে বাছাই।",
+          "type": "guide"
+        },
+        {
+          "title": "Question Words, Part 1",
+          "url": "https://madinaharabic.com/free-content/grammar/lesson-41/part-1",
+          "source": "Madinah Arabic",
+          "summary": "هل، أ ও অন্যান্য প্রশ্নশব্দের ব্যবহার।",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m05-i10-homework-35",
+      "moduleOrder": 5,
+      "itemOrder": 10,
+      "title": "Homework 35: অতীত নেতিবাচকতা ও প্রশ্ন — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "ما + Perfect or لم + Jussive?",
+          "url": "https://elon.io/grammar/arabic-modern-standard/choosing/ma-or-lam",
+          "source": "Elon.io",
+          "summary": "অতীতকে না বলতে ما ও لم-এর মধ্যে বাছাই।",
+          "type": "guide"
+        },
+        {
+          "title": "Arabic Verb Conjugator",
+          "url": "https://cooljugator.com/ar",
+          "source": "Cooljugator",
+          "summary": "একটি ক্রিয়া লিখুন, সব সর্বনামের রূপ একসঙ্গে দেখে নিজের বাক্য মেলান।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m05-i11-day-36",
+      "moduleOrder": 5,
+      "itemOrder": 11,
+      "title": "Class 36: গতকালের ঘটনা বর্ণনা",
+      "resources": [
+        {
+          "title": "Adverbs of Time and Place",
+          "url": "https://madinaharabic.com/free-content/grammar/lesson-69/part-1",
+          "source": "Madinah Arabic",
+          "summary": "কখন ও কোথায় বোঝানোর শব্দ বাক্যে বসানোর নিয়ম।",
+          "type": "guide"
+        },
+        {
+          "title": "Sequencing: أولًا، ثمّ، بعد ذلك، أخيرًا",
+          "url": "https://elon.io/grammar/arabic-modern-standard/discourse/sequence",
+          "source": "Elon.io",
+          "summary": "প্রথমে, তারপর, শেষে বলে ঘটনা সাজানো।",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m05-i12-homework-36",
+      "moduleOrder": 5,
+      "itemOrder": 12,
+      "title": "Homework 36: গতকালের ঘটনা বর্ণনা — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "Adverbs of Time and Place",
+          "url": "https://madinaharabic.com/free-content/grammar/lesson-69/part-1",
+          "source": "Madinah Arabic",
+          "summary": "কখন ও কোথায় বোঝানোর শব্দ বাক্যে বসানোর নিয়ম।",
+          "type": "guide"
+        },
+        {
+          "title": "Arabic Verb Conjugator",
+          "url": "https://cooljugator.com/ar",
+          "source": "Cooljugator",
+          "summary": "একটি ক্রিয়া লিখুন, সব সর্বনামের রূপ একসঙ্গে দেখে নিজের বাক্য মেলান।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m05-i13-day-37",
+      "moduleOrder": 5,
+      "itemOrder": 13,
+      "title": "Class 37: অতীত কাল গল্প বলার ড্রিল",
+      "resources": [
+        {
+          "title": "Delayed Sequence with ثمّ",
+          "url": "https://elon.io/grammar/arabic-modern-standard/clauses/thumma-sequence",
+          "source": "Elon.io",
+          "summary": "ثمّ দিয়ে গল্পের ধাপ জোড়া।",
+          "type": "guide"
+        },
+        {
+          "title": "Elementary Reading and Listening Lessons",
+          "url": "https://learning.aljazeera.net/en/lessons/level/elementary",
+          "source": "Al Jazeera Learning Arabic",
+          "summary": "সহজ লেখা ও ভিডিও, সাথে শব্দার্থ ও প্রশ্ন।",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m05-i14-homework-37",
+      "moduleOrder": 5,
+      "itemOrder": 14,
+      "title": "Homework 37: অতীত কাল গল্প বলার ড্রিল — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "Delayed Sequence with ثمّ",
+          "url": "https://elon.io/grammar/arabic-modern-standard/clauses/thumma-sequence",
+          "source": "Elon.io",
+          "summary": "ثمّ দিয়ে গল্পের ধাপ জোড়া।",
+          "type": "guide"
+        },
+        {
+          "title": "Arabic Verb Conjugator",
+          "url": "https://cooljugator.com/ar",
+          "source": "Cooljugator",
+          "summary": "একটি ক্রিয়া লিখুন, সব সর্বনামের রূপ একসঙ্গে দেখে নিজের বাক্য মেলান।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m06-i01-day-38",
+      "moduleOrder": 6,
+      "itemOrder": 1,
+      "title": "Class 38: বর্তমান কাল المضارع প্রয়োগ",
+      "resources": [
+        {
+          "title": "Imperfect-Tense Prefixes and Suffixes",
+          "url": "https://elon.io/grammar/arabic-modern-standard/verbs/imperfect-basic",
+          "source": "Elon.io",
+          "summary": "বর্তমান কালের প্রথম পাঠ, উদাহরণসহ।",
+          "type": "guide"
+        },
+        {
+          "title": "The Present Verb",
+          "url": "https://madinaharabic.com/free-content/grammar/lesson-36/part-1",
+          "source": "Madinah Arabic",
+          "summary": "বর্তমান ক্রিয়ার রূপ ও শেষ হরকতের পাঠ।",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m06-i02-homework-38",
+      "moduleOrder": 6,
+      "itemOrder": 2,
+      "title": "Homework 38: বর্তমান কাল المضارع প্রয়োগ — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "Imperfect-Tense Prefixes and Suffixes",
+          "url": "https://elon.io/grammar/arabic-modern-standard/verbs/imperfect-basic",
+          "source": "Elon.io",
+          "summary": "বর্তমান কালের প্রথম পাঠ, উদাহরণসহ।",
+          "type": "guide"
+        },
+        {
+          "title": "Arabic Verb Conjugator",
+          "url": "https://cooljugator.com/ar",
+          "source": "Cooljugator",
+          "summary": "একটি ক্রিয়া লিখুন, সব সর্বনামের রূপ একসঙ্গে দেখে নিজের বাক্য মেলান।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m06-i03-day-39",
+      "moduleOrder": 6,
+      "itemOrder": 3,
+      "title": "Class 39: বর্তমান কালের ব্যক্তিগত উপসর্গ",
+      "resources": [
+        {
+          "title": "Regular Indicative Imperfect Paradigm",
+          "url": "https://elon.io/grammar/arabic-modern-standard/verbs/imperfect-paradigm",
+          "source": "Elon.io",
+          "summary": "أ، ت، ي، ن উপসর্গসহ পূর্ণ ছক।",
+          "type": "guide"
+        },
+        {
+          "title": "Basics of Conjugation",
+          "url": "https://en.wikibooks.org/wiki/Arabic/Basics_of_Conjugation",
+          "source": "Wikibooks",
+          "summary": "ব্যক্তি, লিঙ্গ ও বচন অনুযায়ী ক্রিয়া বদলের সহজ ব্যাখ্যা।",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m06-i04-homework-39",
+      "moduleOrder": 6,
+      "itemOrder": 4,
+      "title": "Homework 39: বর্তমান কালের ব্যক্তিগত উপসর্গ — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "Regular Indicative Imperfect Paradigm",
+          "url": "https://elon.io/grammar/arabic-modern-standard/verbs/imperfect-paradigm",
+          "source": "Elon.io",
+          "summary": "أ، ت، ي، ن উপসর্গসহ পূর্ণ ছক।",
+          "type": "guide"
+        },
+        {
+          "title": "Arabic Verb Conjugator",
+          "url": "https://cooljugator.com/ar",
+          "source": "Cooljugator",
+          "summary": "একটি ক্রিয়া লিখুন, সব সর্বনামের রূপ একসঙ্গে দেখে নিজের বাক্য মেলান।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m06-i05-day-40",
+      "moduleOrder": 6,
+      "itemOrder": 5,
+      "title": "Class 40: নেতিবাচকতা لا, ما, لم, لن",
+      "resources": [
+        {
+          "title": "Negation in Arabic",
+          "url": "https://en.wikipedia.org/wiki/Negation_in_Arabic",
+          "source": "Wikipedia",
+          "summary": "لا، ما، لم، لن, ليس কোনটি কখন বসে তার তুলনা।",
+          "type": "docs"
+        },
+        {
+          "title": "Affirmative and Negative Verbs",
+          "url": "https://madinaharabic.com/free-content/grammar/lesson-31/part-1",
+          "source": "Madinah Arabic",
+          "summary": "ما، لا، لم، لن দিয়ে না-বোধক বাক্য তৈরির পাঠ।",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m06-i06-homework-40",
+      "moduleOrder": 6,
+      "itemOrder": 6,
+      "title": "Homework 40: নেতিবাচকতা لا, ما, لم, لن — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "Negation in Arabic",
+          "url": "https://en.wikipedia.org/wiki/Negation_in_Arabic",
+          "source": "Wikipedia",
+          "summary": "لا، ما، لم، لن, ليس কোনটি কখন বসে তার তুলনা।",
+          "type": "docs"
+        },
+        {
+          "title": "Arabic Verb Conjugator",
+          "url": "https://cooljugator.com/ar",
+          "source": "Cooljugator",
+          "summary": "একটি ক্রিয়া লিখুন, সব সর্বনামের রূপ একসঙ্গে দেখে নিজের বাক্য মেলান।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m06-i07-day-41",
+      "moduleOrder": 6,
+      "itemOrder": 7,
+      "title": "Class 41: বর্তমান কালে দৈনন্দিন রুটিন",
+      "resources": [
+        {
+          "title": "بَرْنامَجُكَ اليَوْمِيُّ (Your Daily Programme)",
+          "url": "https://learning.aljazeera.net/en/articles/pages/22000",
+          "source": "Al Jazeera Learning Arabic",
+          "summary": "দৈনন্দিন রুটিন নিয়ে সহজ লেখা, শব্দার্থ ও প্রশ্নসহ।",
+          "type": "guide"
+        },
+        {
+          "title": "Dialogue: Arranging a Meeting",
+          "url": "https://elon.io/grammar/arabic-modern-standard/texts/dialogue-schedule",
+          "source": "Elon.io",
+          "summary": "দিনের সময়সূচি নিয়ে সংলাপ।",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m06-i08-homework-41",
+      "moduleOrder": 6,
+      "itemOrder": 8,
+      "title": "Homework 41: বর্তমান কালে দৈনন্দিন রুটিন — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "بَرْنامَجُكَ اليَوْمِيُّ (Your Daily Programme)",
+          "url": "https://learning.aljazeera.net/en/articles/pages/22000",
+          "source": "Al Jazeera Learning Arabic",
+          "summary": "দৈনন্দিন রুটিন নিয়ে সহজ লেখা, শব্দার্থ ও প্রশ্নসহ।",
+          "type": "guide"
+        },
+        {
+          "title": "Vocaroo: অনলাইন ভয়েস রেকর্ডার",
+          "url": "https://vocaroo.com/",
+          "source": "Vocaroo",
+          "summary": "অ্যাকাউন্ট ছাড়াই ব্রাউজারে রেকর্ড করুন, তারপর লিংকটি এখানে জমা দিন।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m06-i09-day-42",
+      "moduleOrder": 6,
+      "itemOrder": 9,
+      "title": "Class 42: সময় ও কম্পাঙ্কের প্রকাশ",
+      "resources": [
+        {
+          "title": "Frequency Expressions",
+          "url": "https://elon.io/grammar/arabic-modern-standard/adverbs/frequency",
+          "source": "Elon.io",
+          "summary": "সবসময়, প্রায়ই, কখনো না বলার শব্দ।",
+          "type": "guide"
+        },
+        {
+          "title": "Vocabulary: Time",
+          "url": "https://madinaharabic.com/free-content/vocabulary/time/appointment",
+          "source": "Madinah Arabic",
+          "summary": "দিন, সময় ও অ্যাপয়েন্টমেন্টের শব্দ উচ্চারণসহ।",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m06-i10-homework-42",
+      "moduleOrder": 6,
+      "itemOrder": 10,
+      "title": "Homework 42: সময় ও কম্পাঙ্কের প্রকাশ — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "Frequency Expressions",
+          "url": "https://elon.io/grammar/arabic-modern-standard/adverbs/frequency",
+          "source": "Elon.io",
+          "summary": "সবসময়, প্রায়ই, কখনো না বলার শব্দ।",
+          "type": "guide"
+        },
+        {
+          "title": "Arabic Keyboard",
+          "url": "https://www.lexilogos.com/keyboard/arabic.htm",
+          "source": "Lexilogos",
+          "summary": "কিবোর্ড না বদলে ব্রাউজারেই হরকতসহ আরবি লিখুন, তারপর কপি করুন।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m06-i11-day-43-professor-tou",
+      "moduleOrder": 6,
+      "itemOrder": 11,
+      "title": "Class 43: Professor Tou-এর সাথে রুটিনের স্পারিং",
+      "resources": [
+        {
+          "title": "بَرْنامَجُكَ اليَوْمِيُّ (Your Daily Programme)",
+          "url": "https://learning.aljazeera.net/en/articles/pages/22000",
+          "source": "Al Jazeera Learning Arabic",
+          "summary": "দৈনন্দিন রুটিন নিয়ে সহজ লেখা, শব্দার্থ ও প্রশ্নসহ।",
+          "type": "guide"
+        },
+        {
+          "title": "Speech Shadowing",
+          "url": "https://en.wikipedia.org/wiki/Speech_shadowing",
+          "source": "Wikipedia",
+          "summary": "শোনার সাথে সাথে বলার কৌশল এবং কেন তা উচ্চারণে কাজে লাগে।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m06-i12-homework-43-professor-tou",
+      "moduleOrder": 6,
+      "itemOrder": 12,
+      "title": "Homework 43: Professor Tou-এর সাথে রুটিনের স্পারিং — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "بَرْنامَجُكَ اليَوْمِيُّ (Your Daily Programme)",
+          "url": "https://learning.aljazeera.net/en/articles/pages/22000",
+          "source": "Al Jazeera Learning Arabic",
+          "summary": "দৈনন্দিন রুটিন নিয়ে সহজ লেখা, শব্দার্থ ও প্রশ্নসহ।",
+          "type": "guide"
+        },
+        {
+          "title": "Vocaroo: অনলাইন ভয়েস রেকর্ডার",
+          "url": "https://vocaroo.com/",
+          "source": "Vocaroo",
+          "summary": "অ্যাকাউন্ট ছাড়াই ব্রাউজারে রেকর্ড করুন, তারপর লিংকটি এখানে জমা দিন।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m06-i13-day-44",
+      "moduleOrder": 6,
+      "itemOrder": 13,
+      "title": "Class 44: দৈনন্দিন রুটিন আবার বলা",
+      "resources": [
+        {
+          "title": "Expressing Present Time",
+          "url": "https://elon.io/grammar/arabic-modern-standard/verbs/present-time",
+          "source": "Elon.io",
+          "summary": "এখনকার কাজ ও রোজকার অভ্যাস আলাদা করে বলা।",
+          "type": "guide"
+        },
+        {
+          "title": "Question Words, Part 2",
+          "url": "https://madinaharabic.com/free-content/grammar/lesson-42/part-1",
+          "source": "Madinah Arabic",
+          "summary": "متى، أين، كيف দিয়ে প্রশ্ন করার অনুশীলন।",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m06-i14-homework-44",
+      "moduleOrder": 6,
+      "itemOrder": 14,
+      "title": "Homework 44: দৈনন্দিন রুটিন আবার বলা — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "Expressing Present Time",
+          "url": "https://elon.io/grammar/arabic-modern-standard/verbs/present-time",
+          "source": "Elon.io",
+          "summary": "এখনকার কাজ ও রোজকার অভ্যাস আলাদা করে বলা।",
+          "type": "guide"
+        },
+        {
+          "title": "Arabic Verb Conjugator",
+          "url": "https://cooljugator.com/ar",
+          "source": "Cooljugator",
+          "summary": "একটি ক্রিয়া লিখুন, সব সর্বনামের রূপ একসঙ্গে দেখে নিজের বাক্য মেলান।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m06-i15-day-45",
+      "moduleOrder": 6,
+      "itemOrder": 15,
+      "title": "Class 45: বর্তমান কাল সাবলীলতা ড্রিল",
+      "resources": [
+        {
+          "title": "Imperfect Aspect: Habit, Process, and General Truth",
+          "url": "https://elon.io/grammar/arabic-modern-standard/verbs/imperfect-usage",
+          "source": "Elon.io",
+          "summary": "বর্তমান রূপ দিয়ে অভ্যাস, চলমান কাজ ও ভবিষ্যৎ।",
+          "type": "guide"
+        },
+        {
+          "title": "Beginner Listening and Reading Lessons",
+          "url": "https://learning.aljazeera.net/en/lessons/level/beginner",
+          "source": "Al Jazeera Learning Arabic",
+          "summary": "শুরুর স্তরের ভিডিও ও লেখা, প্রতিটির সাথে প্রশ্ন।",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m06-i16-homework-45",
+      "moduleOrder": 6,
+      "itemOrder": 16,
+      "title": "Homework 45: বর্তমান কাল সাবলীলতা ড্রিল — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "Imperfect Aspect: Habit, Process, and General Truth",
+          "url": "https://elon.io/grammar/arabic-modern-standard/verbs/imperfect-usage",
+          "source": "Elon.io",
+          "summary": "বর্তমান রূপ দিয়ে অভ্যাস, চলমান কাজ ও ভবিষ্যৎ।",
+          "type": "guide"
+        },
+        {
+          "title": "Arabic Verb Conjugator",
+          "url": "https://cooljugator.com/ar",
+          "source": "Cooljugator",
+          "summary": "একটি ক্রিয়া লিখুন, সব সর্বনামের রূপ একসঙ্গে দেখে নিজের বাক্য মেলান।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m06-i18-portfolio-03",
+      "moduleOrder": 6,
+      "itemOrder": 18,
+      "title": "Portfolio 03: আরবি রুটিন ও অতীত/বর্তমান গল্পের শোকেস",
+      "resources": [
+        {
+          "title": "Vocaroo: অনলাইন ভয়েস রেকর্ডার",
+          "url": "https://vocaroo.com/",
+          "source": "Vocaroo",
+          "summary": "অ্যাকাউন্ট ছাড়াই ব্রাউজারে রেকর্ড করুন, তারপর লিংকটি এখানে জমা দিন।",
+          "type": "docs"
+        },
+        {
+          "title": "YouGlish: Arabic",
+          "url": "https://youglish.com/arabic",
+          "source": "YouGlish",
+          "summary": "একটি শব্দ লিখুন, আসল ভিডিওতে মানুষ কীভাবে বলে তা শুনুন।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m07-i01-day-46",
+      "moduleOrder": 7,
+      "itemOrder": 1,
+      "title": "Class 46: ভবিষ্যৎ سـ / سوف",
+      "resources": [
+        {
+          "title": "Future with سـ and سوف",
+          "url": "https://elon.io/grammar/arabic-modern-standard/verbs/future-sa-sawfa",
+          "source": "Elon.io",
+          "summary": "سـ ও سوف-এর গঠন ও সুরের পার্থক্য।",
+          "type": "guide"
+        },
+        {
+          "title": "Arabic Verbs: Tense",
+          "url": "https://en.wikipedia.org/wiki/Arabic_verbs#Tense",
+          "source": "Wikipedia",
+          "summary": "অতীত, বর্তমান এবং سـ / سوف দিয়ে ভবিষ্যৎ বোঝানোর ব্যাখ্যা।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m07-i02-homework-46",
+      "moduleOrder": 7,
+      "itemOrder": 2,
+      "title": "Homework 46: ভবিষ্যৎ سـ / سوف — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "Future with سـ and سوف",
+          "url": "https://elon.io/grammar/arabic-modern-standard/verbs/future-sa-sawfa",
+          "source": "Elon.io",
+          "summary": "سـ ও سوف-এর গঠন ও সুরের পার্থক্য।",
+          "type": "guide"
+        },
+        {
+          "title": "Arabic Verb Conjugator",
+          "url": "https://cooljugator.com/ar",
+          "source": "Cooljugator",
+          "summary": "একটি ক্রিয়া লিখুন, সব সর্বনামের রূপ একসঙ্গে দেখে নিজের বাক্য মেলান।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m07-i03-day-47",
+      "moduleOrder": 7,
+      "itemOrder": 3,
+      "title": "Class 47: ভবিষ্যৎ পরিকল্পনা ও ইচ্ছা",
+      "resources": [
+        {
+          "title": "Liking and Wanting",
+          "url": "https://elon.io/grammar/arabic-modern-standard/expressions/like-want",
+          "source": "Elon.io",
+          "summary": "চাই, পছন্দ করি ও ইচ্ছা আছে বলার গঠন।",
+          "type": "guide"
+        },
+        {
+          "title": "Probable and Recurrent Conditions with إذا",
+          "url": "https://elon.io/grammar/arabic-modern-standard/clauses/idha-conditions",
+          "source": "Elon.io",
+          "summary": "إذا দিয়ে \"যদি/যখন\" ধরনের পরিকল্পনার বাক্য।",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m07-i04-homework-47",
+      "moduleOrder": 7,
+      "itemOrder": 4,
+      "title": "Homework 47: ভবিষ্যৎ পরিকল্পনা ও ইচ্ছা — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "Liking and Wanting",
+          "url": "https://elon.io/grammar/arabic-modern-standard/expressions/like-want",
+          "source": "Elon.io",
+          "summary": "চাই, পছন্দ করি ও ইচ্ছা আছে বলার গঠন।",
+          "type": "guide"
+        },
+        {
+          "title": "Arabic Verb Conjugator",
+          "url": "https://cooljugator.com/ar",
+          "source": "Cooljugator",
+          "summary": "একটি ক্রিয়া লিখুন, সব সর্বনামের রূপ একসঙ্গে দেখে নিজের বাক্য মেলান।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m07-i05-day-48",
+      "moduleOrder": 7,
+      "itemOrder": 5,
+      "title": "Class 48: অনুজ্ঞা الأمر গঠন",
+      "resources": [
+        {
+          "title": "The Imperative Verb",
+          "url": "https://madinaharabic.com/free-content/grammar/lesson-40/part-1",
+          "source": "Madinah Arabic",
+          "summary": "আদেশের রূপ তৈরির ধাপ ও অনুশীলন।",
+          "type": "guide"
+        },
+        {
+          "title": "Basic Positive Commands",
+          "url": "https://elon.io/grammar/arabic-modern-standard/verbs/imperative-basic",
+          "source": "Elon.io",
+          "summary": "আদেশ রূপ তৈরির সহজ পাঠ।",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m07-i06-homework-48",
+      "moduleOrder": 7,
+      "itemOrder": 6,
+      "title": "Homework 48: অনুজ্ঞা الأمر গঠন — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "The Imperative Verb",
+          "url": "https://madinaharabic.com/free-content/grammar/lesson-40/part-1",
+          "source": "Madinah Arabic",
+          "summary": "আদেশের রূপ তৈরির ধাপ ও অনুশীলন।",
+          "type": "guide"
+        },
+        {
+          "title": "YouGlish: Arabic",
+          "url": "https://youglish.com/arabic",
+          "source": "YouGlish",
+          "summary": "একটি শব্দ লিখুন, আসল ভিডিওতে মানুষ কীভাবে বলে তা শুনুন।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m07-i07-day-49",
+      "moduleOrder": 7,
+      "itemOrder": 7,
+      "title": "Class 49: ভদ্র আদেশ ও অনুরোধ",
+      "resources": [
+        {
+          "title": "Polite Requests beyond the Bare Imperative",
+          "url": "https://elon.io/grammar/arabic-modern-standard/verbs/polite-requests",
+          "source": "Elon.io",
+          "summary": "আদেশকে ভদ্র অনুরোধে বদলানো।",
+          "type": "guide"
+        },
+        {
+          "title": "The Style of Request",
+          "url": "https://madinaharabic.com/free-content/grammar/lesson-88/part-1",
+          "source": "Madinah Arabic",
+          "summary": "অনুরোধ, আদেশ ও নিষেধ করার বাক্যের ধরন।",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m07-i08-homework-49",
+      "moduleOrder": 7,
+      "itemOrder": 8,
+      "title": "Homework 49: ভদ্র আদেশ ও অনুরোধ — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "Polite Requests beyond the Bare Imperative",
+          "url": "https://elon.io/grammar/arabic-modern-standard/verbs/polite-requests",
+          "source": "Elon.io",
+          "summary": "আদেশকে ভদ্র অনুরোধে বদলানো।",
+          "type": "guide"
+        },
+        {
+          "title": "YouGlish: Arabic",
+          "url": "https://youglish.com/arabic",
+          "source": "YouGlish",
+          "summary": "একটি শব্দ লিখুন, আসল ভিডিওতে মানুষ কীভাবে বলে তা শুনুন।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m07-i09-day-50",
+      "moduleOrder": 7,
+      "itemOrder": 9,
+      "title": "Class 50: দিকনির্দেশ ও চলাচল",
+      "resources": [
+        {
+          "title": "Arabic Phrasebook: Directions",
+          "url": "https://en.wikivoyage.org/wiki/Arabic_phrasebook#Directions",
+          "source": "Wikivoyage",
+          "summary": "রাস্তা জিজ্ঞাসা ও ডান, বাম, সোজা বলার বাক্য।",
+          "type": "guide"
+        },
+        {
+          "title": "Vocabulary: Places",
+          "url": "https://madinaharabic.com/free-content/vocabulary/places/alley-corridor",
+          "source": "Madinah Arabic",
+          "summary": "রাস্তা, বাজার ও ভবনের নাম উচ্চারণসহ।",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m07-i10-homework-50",
+      "moduleOrder": 7,
+      "itemOrder": 10,
+      "title": "Homework 50: দিকনির্দেশ ও চলাচল — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "Arabic Phrasebook: Directions",
+          "url": "https://en.wikivoyage.org/wiki/Arabic_phrasebook#Directions",
+          "source": "Wikivoyage",
+          "summary": "রাস্তা জিজ্ঞাসা ও ডান, বাম, সোজা বলার বাক্য।",
+          "type": "guide"
+        },
+        {
+          "title": "Arabic Verb Conjugator",
+          "url": "https://cooljugator.com/ar",
+          "source": "Cooljugator",
+          "summary": "একটি ক্রিয়া লিখুন, সব সর্বনামের রূপ একসঙ্গে দেখে নিজের বাক্য মেলান।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m07-i11-day-51",
+      "moduleOrder": 7,
+      "itemOrder": 11,
+      "title": "Class 51: ভ্রমণ ও হোটেল বুকিং",
+      "resources": [
+        {
+          "title": "Dialogue: At a Hotel Desk",
+          "url": "https://elon.io/grammar/arabic-modern-standard/texts/dialogue-hotel",
+          "source": "Elon.io",
+          "summary": "হোটেলে চেক-ইনের পূর্ণ সংলাপ।",
+          "type": "guide"
+        },
+        {
+          "title": "Arabic Phrasebook: Hotels and Lodging",
+          "url": "https://en.wikivoyage.org/wiki/Arabic_phrasebook#Lodging",
+          "source": "Wikivoyage",
+          "summary": "রুম খোঁজা, দাম ও বুকিংয়ের বাক্য।",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m07-i12-homework-51",
+      "moduleOrder": 7,
+      "itemOrder": 12,
+      "title": "Homework 51: ভ্রমণ ও হোটেল বুকিং — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "Dialogue: At a Hotel Desk",
+          "url": "https://elon.io/grammar/arabic-modern-standard/texts/dialogue-hotel",
+          "source": "Elon.io",
+          "summary": "হোটেলে চেক-ইনের পূর্ণ সংলাপ।",
+          "type": "guide"
+        },
+        {
+          "title": "Arabic Keyboard",
+          "url": "https://www.lexilogos.com/keyboard/arabic.htm",
+          "source": "Lexilogos",
+          "summary": "কিবোর্ড না বদলে ব্রাউজারেই হরকতসহ আরবি লিখুন, তারপর কপি করুন।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m07-i13-day-52",
+      "moduleOrder": 7,
+      "itemOrder": 13,
+      "title": "Class 52: ভবিষ্যৎ, অনুজ্ঞা ও ভ্রমণ রোলপ্লে",
+      "resources": [
+        {
+          "title": "Dialogue: Travel Information",
+          "url": "https://elon.io/grammar/arabic-modern-standard/texts/dialogue-travel",
+          "source": "Elon.io",
+          "summary": "ভ্রমণ নিয়ে সংলাপ, রোলপ্লের নমুনা হিসেবে ভালো।",
+          "type": "guide"
+        },
+        {
+          "title": "Arabic Phrasebook: Bus and Train",
+          "url": "https://en.wikivoyage.org/wiki/Arabic_phrasebook#Bus_and_train",
+          "source": "Wikivoyage",
+          "summary": "টিকিট কেনা ও যাত্রার বাক্য।",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m07-i14-homework-52",
+      "moduleOrder": 7,
+      "itemOrder": 14,
+      "title": "Homework 52: ভবিষ্যৎ, অনুজ্ঞা ও ভ্রমণ রোলপ্লে — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "Dialogue: Travel Information",
+          "url": "https://elon.io/grammar/arabic-modern-standard/texts/dialogue-travel",
+          "source": "Elon.io",
+          "summary": "ভ্রমণ নিয়ে সংলাপ, রোলপ্লের নমুনা হিসেবে ভালো।",
+          "type": "guide"
+        },
+        {
+          "title": "Arabic Verb Conjugator",
+          "url": "https://cooljugator.com/ar",
+          "source": "Cooljugator",
+          "summary": "একটি ক্রিয়া লিখুন, সব সর্বনামের রূপ একসঙ্গে দেখে নিজের বাক্য মেলান।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m08-i01-day-53-msa",
+      "moduleOrder": 8,
+      "itemOrder": 1,
+      "title": "Class 53: MSA বনাম কথ্য আরবি পরিচিতি",
+      "resources": [
+        {
+          "title": "Modern Standard Arabic",
+          "url": "https://en.wikipedia.org/wiki/Modern_Standard_Arabic",
+          "source": "Wikipedia",
+          "summary": "MSA কোথায় ব্যবহার হয় এবং কথ্য আরবি থেকে কোথায় আলাদা।",
+          "type": "docs"
+        },
+        {
+          "title": "MSA, Classical Arabic, and the Dialects",
+          "url": "https://elon.io/grammar/arabic-modern-standard/variation/diglossia-overview",
+          "source": "Elon.io",
+          "summary": "কোথায় MSA আর কোথায় কথ্য আরবি চলে।",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m08-i02-homework-53-msa",
+      "moduleOrder": 8,
+      "itemOrder": 2,
+      "title": "Homework 53: MSA বনাম কথ্য আরবি পরিচিতি — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "Modern Standard Arabic",
+          "url": "https://en.wikipedia.org/wiki/Modern_Standard_Arabic",
+          "source": "Wikipedia",
+          "summary": "MSA কোথায় ব্যবহার হয় এবং কথ্য আরবি থেকে কোথায় আলাদা।",
+          "type": "docs"
+        },
+        {
+          "title": "Arabic Keyboard",
+          "url": "https://www.lexilogos.com/keyboard/arabic.htm",
+          "source": "Lexilogos",
+          "summary": "কিবোর্ড না বদলে ব্রাউজারেই হরকতসহ আরবি লিখুন, তারপর কপি করুন।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m08-i03-day-54-phrase",
+      "moduleOrder": 8,
+      "itemOrder": 3,
+      "title": "Class 54: লেভান্তিন উচ্চ-ব্যবহৃত phrase",
+      "resources": [
+        {
+          "title": "MSA and Levantine Arabic: Recognition Map",
+          "url": "https://elon.io/grammar/arabic-modern-standard/variation/levantine-contrast",
+          "source": "Elon.io",
+          "summary": "MSA ও লেভান্তিন পাশাপাশি তুলনা।",
+          "type": "guide"
+        },
+        {
+          "title": "Useful Phrases in Lebanese Arabic",
+          "url": "https://www.omniglot.com/language/phrases/arabic_lebanese.php",
+          "source": "Omniglot",
+          "summary": "লেভান্তিন অঞ্চলে রোজ লাগে এমন বাক্য।",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m08-i04-homework-54-phrase",
+      "moduleOrder": 8,
+      "itemOrder": 4,
+      "title": "Homework 54: লেভান্তিন উচ্চ-ব্যবহৃত phrase — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "MSA and Levantine Arabic: Recognition Map",
+          "url": "https://elon.io/grammar/arabic-modern-standard/variation/levantine-contrast",
+          "source": "Elon.io",
+          "summary": "MSA ও লেভান্তিন পাশাপাশি তুলনা।",
+          "type": "guide"
+        },
+        {
+          "title": "Vocaroo: অনলাইন ভয়েস রেকর্ডার",
+          "url": "https://vocaroo.com/",
+          "source": "Vocaroo",
+          "summary": "অ্যাকাউন্ট ছাড়াই ব্রাউজারে রেকর্ড করুন, তারপর লিংকটি এখানে জমা দিন।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m08-i05-day-55-phrase",
+      "moduleOrder": 8,
+      "itemOrder": 5,
+      "title": "Class 55: মিশরীয় উচ্চ-ব্যবহৃত phrase",
+      "resources": [
+        {
+          "title": "MSA and Egyptian Arabic: Recognition Map",
+          "url": "https://elon.io/grammar/arabic-modern-standard/variation/egyptian-contrast",
+          "source": "Elon.io",
+          "summary": "MSA ও মিশরীয় পাশাপাশি তুলনা।",
+          "type": "guide"
+        },
+        {
+          "title": "Useful Phrases in Egyptian Arabic",
+          "url": "https://www.omniglot.com/language/phrases/arabic_egyptian.php",
+          "source": "Omniglot",
+          "summary": "মিশরে সবচেয়ে বেশি শোনা অভিবাদন ও দরকারি বাক্য।",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m08-i06-homework-55-phrase",
+      "moduleOrder": 8,
+      "itemOrder": 6,
+      "title": "Homework 55: মিশরীয় উচ্চ-ব্যবহৃত phrase — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "MSA and Egyptian Arabic: Recognition Map",
+          "url": "https://elon.io/grammar/arabic-modern-standard/variation/egyptian-contrast",
+          "source": "Elon.io",
+          "summary": "MSA ও মিশরীয় পাশাপাশি তুলনা।",
+          "type": "guide"
+        },
+        {
+          "title": "Arabic Keyboard",
+          "url": "https://www.lexilogos.com/keyboard/arabic.htm",
+          "source": "Lexilogos",
+          "summary": "কিবোর্ড না বদলে ব্রাউজারেই হরকতসহ আরবি লিখুন, তারপর কপি করুন।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m08-i07-day-56-phrase",
+      "moduleOrder": 8,
+      "itemOrder": 7,
+      "title": "Class 56: উপসাগরীয় উচ্চ-ব্যবহৃত phrase",
+      "resources": [
+        {
+          "title": "MSA and Gulf Varieties: Recognition Map",
+          "url": "https://elon.io/grammar/arabic-modern-standard/variation/gulf-contrast",
+          "source": "Elon.io",
+          "summary": "MSA ও উপসাগরীয় পাশাপাশি তুলনা।",
+          "type": "guide"
+        },
+        {
+          "title": "Gulf Arabic Alphabet and Pronunciation",
+          "url": "https://www.omniglot.com/writing/arabic_gulf.htm",
+          "source": "Omniglot",
+          "summary": "উপসাগরীয় উচ্চারণের তালিকা ও নমুনা বাক্য।",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m08-i08-homework-56-phrase",
+      "moduleOrder": 8,
+      "itemOrder": 8,
+      "title": "Homework 56: উপসাগরীয় উচ্চ-ব্যবহৃত phrase — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "MSA and Gulf Varieties: Recognition Map",
+          "url": "https://elon.io/grammar/arabic-modern-standard/variation/gulf-contrast",
+          "source": "Elon.io",
+          "summary": "MSA ও উপসাগরীয় পাশাপাশি তুলনা।",
+          "type": "guide"
+        },
+        {
+          "title": "Vocaroo: অনলাইন ভয়েস রেকর্ডার",
+          "url": "https://vocaroo.com/",
+          "source": "Vocaroo",
+          "summary": "অ্যাকাউন্ট ছাড়াই ব্রাউজারে রেকর্ড করুন, তারপর লিংকটি এখানে জমা দিন।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m08-i09-day-57",
+      "moduleOrder": 8,
+      "itemOrder": 9,
+      "title": "Class 57: বিভিন্ন উপভাষার শ্রবণ",
+      "resources": [
+        {
+          "title": "Varieties of Arabic",
+          "url": "https://en.wikipedia.org/wiki/Varieties_of_Arabic",
+          "source": "Wikipedia",
+          "summary": "উপভাষাগুলোর মানচিত্র, মিল ও অমিলের উদাহরণ।",
+          "type": "docs"
+        },
+        {
+          "title": "Egyptian Arabic",
+          "url": "https://en.wikipedia.org/wiki/Egyptian_Arabic",
+          "source": "Wikipedia",
+          "summary": "মিশরীয় উচ্চারণ ও ব্যাকরণ MSA থেকে কোথায় আলাদা।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m08-i10-homework-57",
+      "moduleOrder": 8,
+      "itemOrder": 10,
+      "title": "Homework 57: বিভিন্ন উপভাষার শ্রবণ — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "Varieties of Arabic",
+          "url": "https://en.wikipedia.org/wiki/Varieties_of_Arabic",
+          "source": "Wikipedia",
+          "summary": "উপভাষাগুলোর মানচিত্র, মিল ও অমিলের উদাহরণ।",
+          "type": "docs"
+        },
+        {
+          "title": "YouGlish: Arabic",
+          "url": "https://youglish.com/arabic",
+          "source": "YouGlish",
+          "summary": "একটি শব্দ লিখুন, আসল ভিডিওতে মানুষ কীভাবে বলে তা শুনুন।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m08-i11-day-58",
+      "moduleOrder": 8,
+      "itemOrder": 11,
+      "title": "Class 58: কোড-সুইচিং ও ভাষার ধারা",
+      "resources": [
+        {
+          "title": "Code-Switching between MSA and Dialect",
+          "url": "https://elon.io/grammar/arabic-modern-standard/variation/code-switching",
+          "source": "Elon.io",
+          "summary": "আলাপে MSA ও কথ্য রূপ মেশানোর নিয়ম।",
+          "type": "guide"
+        },
+        {
+          "title": "Code-Switching",
+          "url": "https://en.wikipedia.org/wiki/Code-switching",
+          "source": "Wikipedia",
+          "summary": "কথার মাঝে ভাষা বা ধারা বদলানোর কারণ ও ধরন।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m08-i12-homework-58",
+      "moduleOrder": 8,
+      "itemOrder": 12,
+      "title": "Homework 58: কোড-সুইচিং ও ভাষার ধারা — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "Code-Switching between MSA and Dialect",
+          "url": "https://elon.io/grammar/arabic-modern-standard/variation/code-switching",
+          "source": "Elon.io",
+          "summary": "আলাপে MSA ও কথ্য রূপ মেশানোর নিয়ম।",
+          "type": "guide"
+        },
+        {
+          "title": "YouGlish: Arabic",
+          "url": "https://youglish.com/arabic",
+          "source": "YouGlish",
+          "summary": "একটি শব্দ লিখুন, আসল ভিডিওতে মানুষ কীভাবে বলে তা শুনুন।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m08-i13-day-59",
+      "moduleOrder": 8,
+      "itemOrder": 13,
+      "title": "Class 59: উপভাষা বোঝাপড়ার অনুশীলন",
+      "resources": [
+        {
+          "title": "Levantine Arabic",
+          "url": "https://en.wikipedia.org/wiki/Levantine_Arabic",
+          "source": "Wikipedia",
+          "summary": "সিরিয়া, লেবানন, জর্ডান ও ফিলিস্তিনের কথ্য আরবির পরিচয়।",
+          "type": "docs"
+        },
+        {
+          "title": "Gulf Arabic",
+          "url": "https://en.wikipedia.org/wiki/Gulf_Arabic",
+          "source": "Wikipedia",
+          "summary": "উপসাগরীয় দেশের কথ্য আরবির ধ্বনি ও শব্দের বৈশিষ্ট্য।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m08-i14-homework-59",
+      "moduleOrder": 8,
+      "itemOrder": 14,
+      "title": "Homework 59: উপভাষা বোঝাপড়ার অনুশীলন — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "Levantine Arabic",
+          "url": "https://en.wikipedia.org/wiki/Levantine_Arabic",
+          "source": "Wikipedia",
+          "summary": "সিরিয়া, লেবানন, জর্ডান ও ফিলিস্তিনের কথ্য আরবির পরিচয়।",
+          "type": "docs"
+        },
+        {
+          "title": "Arabic Keyboard",
+          "url": "https://www.lexilogos.com/keyboard/arabic.htm",
+          "source": "Lexilogos",
+          "summary": "কিবোর্ড না বদলে ব্রাউজারেই হরকতসহ আরবি লিখুন, তারপর কপি করুন।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m08-i15-day-60",
+      "moduleOrder": 8,
+      "itemOrder": 15,
+      "title": "Class 60: উপভাষা সেতু রোলপ্লে",
+      "resources": [
+        {
+          "title": "Jordanian Arabic Phrasebook: Basics",
+          "url": "https://en.wikivoyage.org/wiki/Jordanian_Arabic_phrasebook#Basics",
+          "source": "Wikivoyage",
+          "summary": "জর্ডানের কথ্য বাক্য; পুরো লেভান্তিন অঞ্চলে বোঝা যায়।",
+          "type": "guide"
+        },
+        {
+          "title": "Egyptian Arabic Phrasebook: Basics",
+          "url": "https://en.wikivoyage.org/wiki/Egyptian_Arabic_phrasebook#Basics",
+          "source": "Wikivoyage",
+          "summary": "মিশরে প্রথম দিনেই লাগে এমন কথ্য বাক্য।",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m08-i16-homework-60",
+      "moduleOrder": 8,
+      "itemOrder": 16,
+      "title": "Homework 60: উপভাষা সেতু রোলপ্লে — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "Jordanian Arabic Phrasebook: Basics",
+          "url": "https://en.wikivoyage.org/wiki/Jordanian_Arabic_phrasebook#Basics",
+          "source": "Wikivoyage",
+          "summary": "জর্ডানের কথ্য বাক্য; পুরো লেভান্তিন অঞ্চলে বোঝা যায়।",
+          "type": "guide"
+        },
+        {
+          "title": "Vocaroo: অনলাইন ভয়েস রেকর্ডার",
+          "url": "https://vocaroo.com/",
+          "source": "Vocaroo",
+          "summary": "অ্যাকাউন্ট ছাড়াই ব্রাউজারে রেকর্ড করুন, তারপর লিংকটি এখানে জমা দিন।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m08-i18-portfolio-04-msa",
+      "moduleOrder": 8,
+      "itemOrder": 18,
+      "title": "Portfolio 04: MSA ও উপভাষা সেতুর কথোপকথন প্যাক",
+      "resources": [
+        {
+          "title": "Vocaroo: অনলাইন ভয়েস রেকর্ডার",
+          "url": "https://vocaroo.com/",
+          "source": "Vocaroo",
+          "summary": "অ্যাকাউন্ট ছাড়াই ব্রাউজারে রেকর্ড করুন, তারপর লিংকটি এখানে জমা দিন।",
+          "type": "docs"
+        },
+        {
+          "title": "YouGlish: Arabic",
+          "url": "https://youglish.com/arabic",
+          "source": "YouGlish",
+          "summary": "একটি শব্দ লিখুন, আসল ভিডিওতে মানুষ কীভাবে বলে তা শুনুন।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m09-i01-day-61-ii-iv",
+      "moduleOrder": 9,
+      "itemOrder": 1,
+      "title": "Class 61: উদ্ভূত ক্রিয়ার রূপ II–IV",
+      "resources": [
+        {
+          "title": "The Ten-Form System as a Lexical Network",
+          "url": "https://elon.io/grammar/arabic-modern-standard/roots-patterns/form-system-map",
+          "source": "Elon.io",
+          "summary": "রূপ I–X এক নজরে: ছাঁদ ও অর্থের মানচিত্র।",
+          "type": "guide"
+        },
+        {
+          "title": "Form IV أفعل",
+          "url": "https://elon.io/grammar/arabic-modern-standard/verbs/form-iv-overview",
+          "source": "Elon.io",
+          "summary": "أَفْعَلَ রূপের গঠন ও \"করানো\" অর্থ।",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m09-i02-homework-61-ii-iv",
+      "moduleOrder": 9,
+      "itemOrder": 2,
+      "title": "Homework 61: উদ্ভূত ক্রিয়ার রূপ II–IV — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "The Ten-Form System as a Lexical Network",
+          "url": "https://elon.io/grammar/arabic-modern-standard/roots-patterns/form-system-map",
+          "source": "Elon.io",
+          "summary": "রূপ I–X এক নজরে: ছাঁদ ও অর্থের মানচিত্র।",
+          "type": "guide"
+        },
+        {
+          "title": "Arabic Verb Conjugator",
+          "url": "https://cooljugator.com/ar",
+          "source": "Cooljugator",
+          "summary": "একটি ক্রিয়া লিখুন, সব সর্বনামের রূপ একসঙ্গে দেখে নিজের বাক্য মেলান।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m09-i03-day-62-v-vii",
+      "moduleOrder": 9,
+      "itemOrder": 3,
+      "title": "Class 62: উদ্ভূত ক্রিয়ার রূপ V–VII",
+      "resources": [
+        {
+          "title": "Forms II–V Pattern Relationships",
+          "url": "https://elon.io/grammar/arabic-modern-standard/roots-patterns/form-ii-v",
+          "source": "Elon.io",
+          "summary": "রূপ II ও V-এর সম্পর্ক, উদাহরণসহ।",
+          "type": "guide"
+        },
+        {
+          "title": "Measures of the Augmented Verbs",
+          "url": "https://madinaharabic.com/free-content/grammar/lesson-93/part-1",
+          "source": "Madinah Arabic",
+          "summary": "أَفْعَلَ، فَعَّلَ، اِسْتَفْعَلَ-এর মতো উদ্ভূত রূপের পাঠ।",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m09-i04-homework-62-v-vii",
+      "moduleOrder": 9,
+      "itemOrder": 4,
+      "title": "Homework 62: উদ্ভূত ক্রিয়ার রূপ V–VII — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "Forms II–V Pattern Relationships",
+          "url": "https://elon.io/grammar/arabic-modern-standard/roots-patterns/form-ii-v",
+          "source": "Elon.io",
+          "summary": "রূপ II ও V-এর সম্পর্ক, উদাহরণসহ।",
+          "type": "guide"
+        },
+        {
+          "title": "Arabic Verb Conjugator",
+          "url": "https://cooljugator.com/ar",
+          "source": "Cooljugator",
+          "summary": "একটি ক্রিয়া লিখুন, সব সর্বনামের রূপ একসঙ্গে দেখে নিজের বাক্য মেলান।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m09-i05-day-63-viii-x",
+      "moduleOrder": 9,
+      "itemOrder": 5,
+      "title": "Class 63: উদ্ভূত ক্রিয়ার রূপ VIII–X",
+      "resources": [
+        {
+          "title": "Forms VI–X Pattern Relationships",
+          "url": "https://elon.io/grammar/arabic-modern-standard/roots-patterns/form-vi-x",
+          "source": "Elon.io",
+          "summary": "রূপ VI থেকে X, প্রতিটির মূল অর্থ।",
+          "type": "guide"
+        },
+        {
+          "title": "Form X استفعل",
+          "url": "https://elon.io/grammar/arabic-modern-standard/verbs/form-x-overview",
+          "source": "Elon.io",
+          "summary": "اِسْتَفْعَلَ রূপের গঠন ও ব্যবহার।",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m09-i06-homework-63-viii-x",
+      "moduleOrder": 9,
+      "itemOrder": 6,
+      "title": "Homework 63: উদ্ভূত ক্রিয়ার রূপ VIII–X — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "Forms VI–X Pattern Relationships",
+          "url": "https://elon.io/grammar/arabic-modern-standard/roots-patterns/form-vi-x",
+          "source": "Elon.io",
+          "summary": "রূপ VI থেকে X, প্রতিটির মূল অর্থ।",
+          "type": "guide"
+        },
+        {
+          "title": "YouGlish: Arabic",
+          "url": "https://youglish.com/arabic",
+          "source": "YouGlish",
+          "summary": "একটি শব্দ লিখুন, আসল ভিডিওতে মানুষ কীভাবে বলে তা শুনুন।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m09-i07-day-64",
+      "moduleOrder": 9,
+      "itemOrder": 7,
+      "title": "Class 64: সাধারণ উদ্ভূত ক্রিয়ার ছাঁদ",
+      "resources": [
+        {
+          "title": "Choosing among Related Derived Forms",
+          "url": "https://elon.io/grammar/arabic-modern-standard/verbs/derived-form-comparison",
+          "source": "Elon.io",
+          "summary": "এক মূল থেকে বিভিন্ন রূপের অর্থ তুলনা।",
+          "type": "guide"
+        },
+        {
+          "title": "Verbal Nouns",
+          "url": "https://madinaharabic.com/free-content/grammar/lesson-50/part-1",
+          "source": "Madinah Arabic",
+          "summary": "ক্রিয়া থেকে বিশেষ্য (মাসদার) তৈরির পাঠ।",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m09-i08-homework-64",
+      "moduleOrder": 9,
+      "itemOrder": 8,
+      "title": "Homework 64: সাধারণ উদ্ভূত ক্রিয়ার ছাঁদ — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "Choosing among Related Derived Forms",
+          "url": "https://elon.io/grammar/arabic-modern-standard/verbs/derived-form-comparison",
+          "source": "Elon.io",
+          "summary": "এক মূল থেকে বিভিন্ন রূপের অর্থ তুলনা।",
+          "type": "guide"
+        },
+        {
+          "title": "Arabic Verb Conjugator",
+          "url": "https://cooljugator.com/ar",
+          "source": "Cooljugator",
+          "summary": "একটি ক্রিয়া লিখুন, সব সর্বনামের রূপ একসঙ্গে দেখে নিজের বাক্য মেলান।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m09-i09-day-65",
+      "moduleOrder": 9,
+      "itemOrder": 9,
+      "title": "Class 65: হরকতবিহীন লেখা পড়া",
+      "resources": [
+        {
+          "title": "Automatic Vocalization Tool",
+          "url": "https://learning.aljazeera.net/en/pages/%D8%AA%D8%B4%D9%83%D9%8A%D9%84-vocalization",
+          "source": "Al Jazeera Learning Arabic",
+          "summary": "হরকতবিহীন লেখা দিলে হরকত বসিয়ে দেয়; পড়া মিলিয়ে দেখা যায়।",
+          "type": "guide"
+        },
+        {
+          "title": "Strategic Vocalization in Contemporary Texts",
+          "url": "https://elon.io/grammar/arabic-modern-standard/writing-system/optional-diacritics",
+          "source": "Elon.io",
+          "summary": "হরকত ছাড়া লেখা কেন চলে এবং কীভাবে পড়তে হয়।",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m09-i10-homework-65",
+      "moduleOrder": 9,
+      "itemOrder": 10,
+      "title": "Homework 65: হরকতবিহীন লেখা পড়া — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "Automatic Vocalization Tool",
+          "url": "https://learning.aljazeera.net/en/pages/%D8%AA%D8%B4%D9%83%D9%8A%D9%84-vocalization",
+          "source": "Al Jazeera Learning Arabic",
+          "summary": "হরকতবিহীন লেখা দিলে হরকত বসিয়ে দেয়; পড়া মিলিয়ে দেখা যায়।",
+          "type": "guide"
+        },
+        {
+          "title": "Arabic Verb Conjugator",
+          "url": "https://cooljugator.com/ar",
+          "source": "Cooljugator",
+          "summary": "একটি ক্রিয়া লিখুন, সব সর্বনামের রূপ একসঙ্গে দেখে নিজের বাক্য মেলান।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m09-i11-day-66",
+      "moduleOrder": 9,
+      "itemOrder": 11,
+      "title": "Class 66: জোরে পড়া ও শব্দ অর্থ অনুমান",
+      "resources": [
+        {
+          "title": "Recovering Case in Unvocalized Prose",
+          "url": "https://elon.io/grammar/arabic-modern-standard/case-irab/parsing-unvocalized-prose",
+          "source": "Elon.io",
+          "summary": "হরকতহীন অনুচ্ছেদ ধাপে ধাপে পড়ার নমুনা।",
+          "type": "guide"
+        },
+        {
+          "title": "كيف تطوّر مهارات القراءة العميقة؟ (Deep Reading Skills)",
+          "url": "https://learning.aljazeera.net/en/languageofmedia/%D9%83%D9%8A%D9%81-%D8%AA%D8%B7%D9%88%D8%B1-%D9%85%D9%87%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D9%82%D8%B1%D8%A7%D8%A1%D8%A9-%D8%A7%D9%84%D8%B9%D9%85%D9%8A%D9%82%D8%A9",
+          "source": "Al Jazeera Learning Arabic",
+          "summary": "হরকত ছাড়া লেখা মন দিয়ে পড়ার কৌশল নিয়ে পাঠ।",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m09-i12-homework-66",
+      "moduleOrder": 9,
+      "itemOrder": 12,
+      "title": "Homework 66: জোরে পড়া ও শব্দ অর্থ অনুমান — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "Recovering Case in Unvocalized Prose",
+          "url": "https://elon.io/grammar/arabic-modern-standard/case-irab/parsing-unvocalized-prose",
+          "source": "Elon.io",
+          "summary": "হরকতহীন অনুচ্ছেদ ধাপে ধাপে পড়ার নমুনা।",
+          "type": "guide"
+        },
+        {
+          "title": "Arabic Keyboard",
+          "url": "https://www.lexilogos.com/keyboard/arabic.htm",
+          "source": "Lexilogos",
+          "summary": "কিবোর্ড না বদলে ব্রাউজারেই হরকতসহ আরবি লিখুন, তারপর কপি করুন।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m09-i13-day-67",
+      "moduleOrder": 9,
+      "itemOrder": 13,
+      "title": "Class 67: উদ্ভূত রূপ ড্রিল",
+      "resources": [
+        {
+          "title": "Appendix: Arabic Verb Forms I–X",
+          "url": "https://en.wiktionary.org/wiki/Appendix:Arabic_verbs",
+          "source": "Wiktionary",
+          "summary": "রূপ I–X-এর ছাঁদ, অর্থ ও উদাহরণের তুলনামূলক ছক।",
+          "type": "docs"
+        },
+        {
+          "title": "Arabic Verbs: Derived Forms and Their Meanings",
+          "url": "https://en.wikipedia.org/wiki/Arabic_verbs#Derivational_categories,_conjugations",
+          "source": "Wikipedia",
+          "summary": "রূপ I–X কী অর্থ যোগ করে তার ছক, উদাহরণসহ।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m09-i14-homework-67",
+      "moduleOrder": 9,
+      "itemOrder": 14,
+      "title": "Homework 67: উদ্ভূত রূপ ড্রিল — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "Appendix: Arabic Verb Forms I–X",
+          "url": "https://en.wiktionary.org/wiki/Appendix:Arabic_verbs",
+          "source": "Wiktionary",
+          "summary": "রূপ I–X-এর ছাঁদ, অর্থ ও উদাহরণের তুলনামূলক ছক।",
+          "type": "docs"
+        },
+        {
+          "title": "Arabic Verb Conjugator",
+          "url": "https://cooljugator.com/ar",
+          "source": "Cooljugator",
+          "summary": "একটি ক্রিয়া লিখুন, সব সর্বনামের রূপ একসঙ্গে দেখে নিজের বাক্য মেলান।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m10-i01-day-68",
+      "moduleOrder": 10,
+      "itemOrder": 1,
+      "title": "Class 68: আরবিতে মতামত প্রকাশ",
+      "resources": [
+        {
+          "title": "The Style of Preference (Comparison)",
+          "url": "https://madinaharabic.com/free-content/grammar/lesson-86/part-1",
+          "source": "Madinah Arabic",
+          "summary": "أَفْضَل مِنْ ধরনের তুলনা দিয়ে পছন্দ জানানোর পাঠ।",
+          "type": "guide"
+        },
+        {
+          "title": "Short Opinion Column",
+          "url": "https://elon.io/grammar/arabic-modern-standard/texts/opinion-column",
+          "source": "Elon.io",
+          "summary": "মতামত কলামের নমুনা, বাক্যের গঠন ব্যাখ্যাসহ।",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m10-i02-homework-68",
+      "moduleOrder": 10,
+      "itemOrder": 2,
+      "title": "Homework 68: আরবিতে মতামত প্রকাশ — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "The Style of Preference (Comparison)",
+          "url": "https://madinaharabic.com/free-content/grammar/lesson-86/part-1",
+          "source": "Madinah Arabic",
+          "summary": "أَفْضَل مِنْ ধরনের তুলনা দিয়ে পছন্দ জানানোর পাঠ।",
+          "type": "guide"
+        },
+        {
+          "title": "Arabic Keyboard",
+          "url": "https://www.lexilogos.com/keyboard/arabic.htm",
+          "source": "Lexilogos",
+          "summary": "কিবোর্ড না বদলে ব্রাউজারেই হরকতসহ আরবি লিখুন, তারপর কপি করুন।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m10-i03-day-69",
+      "moduleOrder": 10,
+      "itemOrder": 3,
+      "title": "Class 69: ভদ্র একমত ও ভিন্নমত",
+      "resources": [
+        {
+          "title": "Agreement and Disagreement",
+          "url": "https://elon.io/grammar/arabic-modern-standard/pragmatics/agreement-disagreement",
+          "source": "Elon.io",
+          "summary": "أوافق ও لا أظن ذلك দিয়ে সম্মান রেখে মত জানানো।",
+          "type": "guide"
+        },
+        {
+          "title": "Being Polite",
+          "url": "https://en.wikibooks.org/wiki/Arabic/Being_Polite",
+          "source": "Wikibooks",
+          "summary": "ভদ্রতার বাক্য এবং আতিথেয়তা গ্রহণ বা ফিরিয়ে দেওয়ার নিয়ম।",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m10-i04-homework-69",
+      "moduleOrder": 10,
+      "itemOrder": 4,
+      "title": "Homework 69: ভদ্র একমত ও ভিন্নমত — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "Agreement and Disagreement",
+          "url": "https://elon.io/grammar/arabic-modern-standard/pragmatics/agreement-disagreement",
+          "source": "Elon.io",
+          "summary": "أوافق ও لا أظن ذلك দিয়ে সম্মান রেখে মত জানানো।",
+          "type": "guide"
+        },
+        {
+          "title": "YouGlish: Arabic",
+          "url": "https://youglish.com/arabic",
+          "source": "YouGlish",
+          "summary": "একটি শব্দ লিখুন, আসল ভিডিওতে মানুষ কীভাবে বলে তা শুনুন।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m10-i05-day-70",
+      "moduleOrder": 10,
+      "itemOrder": 5,
+      "title": "Class 70: বিতর্কের সংযোগ ও যুক্তি",
+      "resources": [
+        {
+          "title": "Cause and Result: لذلك، لذا، ومن ثمّ",
+          "url": "https://elon.io/grammar/arabic-modern-standard/discourse/cause-result",
+          "source": "Elon.io",
+          "summary": "কারণ ও ফল জোড়ার শব্দ দিয়ে যুক্তি সাজানো।",
+          "type": "guide"
+        },
+        {
+          "title": "Arabic Connectors: A Comprehensive Guide",
+          "url": "https://kaleela.com/en/blog/arabic-connectors/",
+          "source": "Kaleela",
+          "summary": "যোগ, বৈপরীত্য, কারণ ও ধারাবাহিকতার সংযোগ শব্দ।",
+          "type": "blog"
+        }
+      ]
+    },
+    {
+      "itemKey": "m10-i06-homework-70",
+      "moduleOrder": 10,
+      "itemOrder": 6,
+      "title": "Homework 70: বিতর্কের সংযোগ ও যুক্তি — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "Cause and Result: لذلك، لذا، ومن ثمّ",
+          "url": "https://elon.io/grammar/arabic-modern-standard/discourse/cause-result",
+          "source": "Elon.io",
+          "summary": "কারণ ও ফল জোড়ার শব্দ দিয়ে যুক্তি সাজানো।",
+          "type": "guide"
+        },
+        {
+          "title": "YouGlish: Arabic",
+          "url": "https://youglish.com/arabic",
+          "source": "YouGlish",
+          "summary": "একটি শব্দ লিখুন, আসল ভিডিওতে মানুষ কীভাবে বলে তা শুনুন।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m10-i07-day-71",
+      "moduleOrder": 10,
+      "itemOrder": 7,
+      "title": "Class 71: আনুষ্ঠানিক ইমেইলের গঠন",
+      "resources": [
+        {
+          "title": "Formal Email and Letters",
+          "url": "https://elon.io/grammar/arabic-modern-standard/register/email-letters",
+          "source": "Elon.io",
+          "summary": "আনুষ্ঠানিক ইমেইলের ধাপ ও ছোট নমুনা।",
+          "type": "guide"
+        },
+        {
+          "title": "A Guide to Formal Letters in Arabic",
+          "url": "https://industryarabic.com/guide-to-arabic-formal-letters/",
+          "source": "Industry Arabic",
+          "summary": "আনুষ্ঠানিক চিঠির সম্বোধন, মূল অংশ ও শেষের বাক্য।",
+          "type": "blog"
+        }
+      ]
+    },
+    {
+      "itemKey": "m10-i08-homework-71",
+      "moduleOrder": 10,
+      "itemOrder": 8,
+      "title": "Homework 71: আনুষ্ঠানিক ইমেইলের গঠন — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "Formal Email and Letters",
+          "url": "https://elon.io/grammar/arabic-modern-standard/register/email-letters",
+          "source": "Elon.io",
+          "summary": "আনুষ্ঠানিক ইমেইলের ধাপ ও ছোট নমুনা।",
+          "type": "guide"
+        },
+        {
+          "title": "Vocaroo: অনলাইন ভয়েস রেকর্ডার",
+          "url": "https://vocaroo.com/",
+          "source": "Vocaroo",
+          "summary": "অ্যাকাউন্ট ছাড়াই ব্রাউজারে রেকর্ড করুন, তারপর লিংকটি এখানে জমা দিন।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m10-i09-day-72",
+      "moduleOrder": 10,
+      "itemOrder": 9,
+      "title": "Class 72: পেশাদার আরবি শব্দভাণ্ডার",
+      "resources": [
+        {
+          "title": "Arabic Business Vocabulary",
+          "url": "https://preply.com/en/blog/arabic-business-vocabulary/",
+          "source": "Preply",
+          "summary": "মিটিং, পদ ও দরকষাকষির শব্দ, সাথে নমুনা সংলাপ।",
+          "type": "blog"
+        },
+        {
+          "title": "Vocabulary: Jobs and Workplace",
+          "url": "https://madinaharabic.com/free-content/vocabulary/jobs-and-workplace/doctor-feminine-2",
+          "source": "Madinah Arabic",
+          "summary": "পেশা ও অফিসের শব্দ ছবি ও উচ্চারণসহ।",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m10-i10-homework-72",
+      "moduleOrder": 10,
+      "itemOrder": 10,
+      "title": "Homework 72: পেশাদার আরবি শব্দভাণ্ডার — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "Arabic Business Vocabulary",
+          "url": "https://preply.com/en/blog/arabic-business-vocabulary/",
+          "source": "Preply",
+          "summary": "মিটিং, পদ ও দরকষাকষির শব্দ, সাথে নমুনা সংলাপ।",
+          "type": "blog"
+        },
+        {
+          "title": "YouGlish: Arabic",
+          "url": "https://youglish.com/arabic",
+          "source": "YouGlish",
+          "summary": "একটি শব্দ লিখুন, আসল ভিডিওতে মানুষ কীভাবে বলে তা শুনুন।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m10-i11-day-73",
+      "moduleOrder": 10,
+      "itemOrder": 11,
+      "title": "Class 73: মিটিং ও কর্মক্ষেত্রের অনুরোধ",
+      "resources": [
+        {
+          "title": "Requests and Softening",
+          "url": "https://elon.io/grammar/arabic-modern-standard/pragmatics/requests",
+          "source": "Elon.io",
+          "summary": "সম্পর্ক অনুযায়ী অনুরোধের ধরন।",
+          "type": "guide"
+        },
+        {
+          "title": "Arabic for Business: Terms and Phrases",
+          "url": "https://talkinarabic.com/business-arabic/",
+          "source": "Talk In Arabic",
+          "summary": "কর্মক্ষেত্রে পরিচয় দেওয়া ও মিটিংয়ের বাক্য এবং আদবকায়দা।",
+          "type": "blog"
+        }
+      ]
+    },
+    {
+      "itemKey": "m10-i12-homework-73",
+      "moduleOrder": 10,
+      "itemOrder": 12,
+      "title": "Homework 73: মিটিং ও কর্মক্ষেত্রের অনুরোধ — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "Requests and Softening",
+          "url": "https://elon.io/grammar/arabic-modern-standard/pragmatics/requests",
+          "source": "Elon.io",
+          "summary": "সম্পর্ক অনুযায়ী অনুরোধের ধরন।",
+          "type": "guide"
+        },
+        {
+          "title": "Arabic Keyboard",
+          "url": "https://www.lexilogos.com/keyboard/arabic.htm",
+          "source": "Lexilogos",
+          "summary": "কিবোর্ড না বদলে ব্রাউজারেই হরকতসহ আরবি লিখুন, তারপর কপি করুন।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m10-i13-day-74",
+      "moduleOrder": 10,
+      "itemOrder": 13,
+      "title": "Class 74: সমস্যা সমাধান ও দরকষাকষি",
+      "resources": [
+        {
+          "title": "Arabic Business Vocabulary",
+          "url": "https://preply.com/en/blog/arabic-business-vocabulary/",
+          "source": "Preply",
+          "summary": "মিটিং, পদ ও দরকষাকষির শব্দ, সাথে নমুনা সংলাপ।",
+          "type": "blog"
+        },
+        {
+          "title": "The Conditional Sentence",
+          "url": "https://madinaharabic.com/free-content/grammar/lesson-87/part-1",
+          "source": "Madinah Arabic",
+          "summary": "إذا، إن، لو দিয়ে শর্ত ও যুক্তির বাক্য তৈরির পাঠ।",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m10-i14-homework-74",
+      "moduleOrder": 10,
+      "itemOrder": 14,
+      "title": "Homework 74: সমস্যা সমাধান ও দরকষাকষি — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "Arabic Business Vocabulary",
+          "url": "https://preply.com/en/blog/arabic-business-vocabulary/",
+          "source": "Preply",
+          "summary": "মিটিং, পদ ও দরকষাকষির শব্দ, সাথে নমুনা সংলাপ।",
+          "type": "blog"
+        },
+        {
+          "title": "Vocaroo: অনলাইন ভয়েস রেকর্ডার",
+          "url": "https://vocaroo.com/",
+          "source": "Vocaroo",
+          "summary": "অ্যাকাউন্ট ছাড়াই ব্রাউজারে রেকর্ড করুন, তারপর লিংকটি এখানে জমা দিন।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m10-i15-day-75",
+      "moduleOrder": 10,
+      "itemOrder": 15,
+      "title": "Class 75: মতামত ও পেশাদার রোলপ্লে",
+      "resources": [
+        {
+          "title": "Arabic for Business: Terms and Phrases",
+          "url": "https://talkinarabic.com/business-arabic/",
+          "source": "Talk In Arabic",
+          "summary": "কর্মক্ষেত্রে পরিচয় দেওয়া ও মিটিংয়ের বাক্য এবং আদবকায়দা।",
+          "type": "blog"
+        },
+        {
+          "title": "How to Write a Strong Business Email in Arabic",
+          "url": "https://www.arabicpod101.com/blog/2019/02/04/business-arabic-email/",
+          "source": "ArabicPod101",
+          "summary": "ইমেইলের অংশ, তৈরি বাক্য ও নমুনা চিঠি।",
+          "type": "blog"
+        }
+      ]
+    },
+    {
+      "itemKey": "m10-i16-homework-75",
+      "moduleOrder": 10,
+      "itemOrder": 16,
+      "title": "Homework 75: মতামত ও পেশাদার রোলপ্লে — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "Arabic for Business: Terms and Phrases",
+          "url": "https://talkinarabic.com/business-arabic/",
+          "source": "Talk In Arabic",
+          "summary": "কর্মক্ষেত্রে পরিচয় দেওয়া ও মিটিংয়ের বাক্য এবং আদবকায়দা।",
+          "type": "blog"
+        },
+        {
+          "title": "YouGlish: Arabic",
+          "url": "https://youglish.com/arabic",
+          "source": "YouGlish",
+          "summary": "একটি শব্দ লিখুন, আসল ভিডিওতে মানুষ কীভাবে বলে তা শুনুন।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m10-i18-portfolio-05",
+      "moduleOrder": 10,
+      "itemOrder": 18,
+      "title": "Portfolio 05: আরবি মতামত বিতর্ক ও পেশাদার ইমেইল প্যাক",
+      "resources": [
+        {
+          "title": "Vocaroo: অনলাইন ভয়েস রেকর্ডার",
+          "url": "https://vocaroo.com/",
+          "source": "Vocaroo",
+          "summary": "অ্যাকাউন্ট ছাড়াই ব্রাউজারে রেকর্ড করুন, তারপর লিংকটি এখানে জমা দিন।",
+          "type": "docs"
+        },
+        {
+          "title": "YouGlish: Arabic",
+          "url": "https://youglish.com/arabic",
+          "source": "YouGlish",
+          "summary": "একটি শব্দ লিখুন, আসল ভিডিওতে মানুষ কীভাবে বলে তা শুনুন।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m11-i01-day-76",
+      "moduleOrder": 11,
+      "itemOrder": 1,
+      "title": "Class 76: আরবি সংবাদের শিরোনাম",
+      "resources": [
+        {
+          "title": "Article Omission in Headlines and Labels",
+          "url": "https://elon.io/grammar/arabic-modern-standard/determiners/headlines",
+          "source": "Elon.io",
+          "summary": "শিরোনামের ছোট বাক্য পড়ার নিয়ম।",
+          "type": "guide"
+        },
+        {
+          "title": "News in Levels: Politics",
+          "url": "https://learning.aljazeera.net/en/news/levels/politics",
+          "source": "Al Jazeera Learning Arabic",
+          "summary": "একই খবর সহজ থেকে কঠিন কয়েকটি স্তরে পড়া ও শোনা যায়।",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m11-i02-homework-76",
+      "moduleOrder": 11,
+      "itemOrder": 2,
+      "title": "Homework 76: আরবি সংবাদের শিরোনাম — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "Article Omission in Headlines and Labels",
+          "url": "https://elon.io/grammar/arabic-modern-standard/determiners/headlines",
+          "source": "Elon.io",
+          "summary": "শিরোনামের ছোট বাক্য পড়ার নিয়ম।",
+          "type": "guide"
+        },
+        {
+          "title": "Arabic Keyboard",
+          "url": "https://www.lexilogos.com/keyboard/arabic.htm",
+          "source": "Lexilogos",
+          "summary": "কিবোর্ড না বদলে ব্রাউজারেই হরকতসহ আরবি লিখুন, তারপর কপি করুন।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m11-i03-day-77",
+      "moduleOrder": 11,
+      "itemOrder": 3,
+      "title": "Class 77: পডকাস্ট শোনা ও সারাংশ",
+      "resources": [
+        {
+          "title": "موجز الأخبار (News in Brief): Listening Lesson",
+          "url": "https://learning.aljazeera.net/en/articles/pages/22037",
+          "source": "Al Jazeera Learning Arabic",
+          "summary": "ছোট সংবাদ শুনে মূল কথা ধরার অনুশীলন।",
+          "type": "guide"
+        },
+        {
+          "title": "Intermediate Listening Lessons",
+          "url": "https://learning.aljazeera.net/en/lessons/level/intermediate",
+          "source": "Al Jazeera Learning Arabic",
+          "summary": "মধ্যম স্তরের ভিডিও ও অডিও, সাথে লিখিত পাঠ ও প্রশ্ন।",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m11-i04-homework-77",
+      "moduleOrder": 11,
+      "itemOrder": 4,
+      "title": "Homework 77: পডকাস্ট শোনা ও সারাংশ — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "موجز الأخبار (News in Brief): Listening Lesson",
+          "url": "https://learning.aljazeera.net/en/articles/pages/22037",
+          "source": "Al Jazeera Learning Arabic",
+          "summary": "ছোট সংবাদ শুনে মূল কথা ধরার অনুশীলন।",
+          "type": "guide"
+        },
+        {
+          "title": "YouGlish: Arabic",
+          "url": "https://youglish.com/arabic",
+          "source": "YouGlish",
+          "summary": "একটি শব্দ লিখুন, আসল ভিডিওতে মানুষ কীভাবে বলে তা শুনুন।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m11-i05-day-78",
+      "moduleOrder": 11,
+      "itemOrder": 5,
+      "title": "Class 78: বাগধারা ও প্রবাদ (১)",
+      "resources": [
+        {
+          "title": "Arabic Proverbs",
+          "url": "https://en.wikiquote.org/wiki/Arabic_proverbs",
+          "source": "Wikiquote",
+          "summary": "প্রচলিত আরবি প্রবাদ, আক্ষরিক অর্থ ও ব্যাখ্যাসহ।",
+          "type": "docs"
+        },
+        {
+          "title": "Proverbs in Contemporary Formal Arabic",
+          "url": "https://elon.io/grammar/arabic-modern-standard/expressions/proverbs",
+          "source": "Elon.io",
+          "summary": "প্রবাদের গঠন, অর্থ ও ব্যবহারের জায়গা।",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m11-i06-homework-78",
+      "moduleOrder": 11,
+      "itemOrder": 6,
+      "title": "Homework 78: বাগধারা ও প্রবাদ (১) — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "Arabic Proverbs",
+          "url": "https://en.wikiquote.org/wiki/Arabic_proverbs",
+          "source": "Wikiquote",
+          "summary": "প্রচলিত আরবি প্রবাদ, আক্ষরিক অর্থ ও ব্যাখ্যাসহ।",
+          "type": "docs"
+        },
+        {
+          "title": "Arabic Keyboard",
+          "url": "https://www.lexilogos.com/keyboard/arabic.htm",
+          "source": "Lexilogos",
+          "summary": "কিবোর্ড না বদলে ব্রাউজারেই হরকতসহ আরবি লিখুন, তারপর কপি করুন।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m11-i07-day-79",
+      "moduleOrder": 11,
+      "itemOrder": 7,
+      "title": "Class 79: বাগধারা ও প্রবাদ (২)",
+      "resources": [
+        {
+          "title": "Arabic Proverbs",
+          "url": "https://en.wikiquote.org/wiki/Arabic_proverbs",
+          "source": "Wikiquote",
+          "summary": "প্রচলিত আরবি প্রবাদ, আক্ষরিক অর্থ ও ব্যাখ্যাসহ।",
+          "type": "docs"
+        },
+        {
+          "title": "Proverbs, Formulae, and Cultural Context",
+          "url": "https://elon.io/grammar/arabic-modern-standard/culture/proverbs-etiquette",
+          "source": "Elon.io",
+          "summary": "কোন প্রবাদ কোন পরিস্থিতিতে মানায়।",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m11-i08-homework-79",
+      "moduleOrder": 11,
+      "itemOrder": 8,
+      "title": "Homework 79: বাগধারা ও প্রবাদ (২) — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "Arabic Proverbs",
+          "url": "https://en.wikiquote.org/wiki/Arabic_proverbs",
+          "source": "Wikiquote",
+          "summary": "প্রচলিত আরবি প্রবাদ, আক্ষরিক অর্থ ও ব্যাখ্যাসহ।",
+          "type": "docs"
+        },
+        {
+          "title": "Vocaroo: অনলাইন ভয়েস রেকর্ডার",
+          "url": "https://vocaroo.com/",
+          "source": "Vocaroo",
+          "summary": "অ্যাকাউন্ট ছাড়াই ব্রাউজারে রেকর্ড করুন, তারপর লিংকটি এখানে জমা দিন।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m11-i09-day-80",
+      "moduleOrder": 11,
+      "itemOrder": 9,
+      "title": "Class 80: সাংস্কৃতিক সূক্ষ্মতা ও ভদ্রতা",
+      "resources": [
+        {
+          "title": "Etiquette in the Middle East",
+          "url": "https://en.wikipedia.org/wiki/Etiquette_in_the_Middle_East",
+          "source": "Wikipedia",
+          "summary": "সালাম, আতিথেয়তা, খাওয়া ও কথাবার্তার সাংস্কৃতিক ভদ্রতা।",
+          "type": "docs"
+        },
+        {
+          "title": "Titles and Forms of Address",
+          "url": "https://elon.io/grammar/arabic-modern-standard/pragmatics/address-titles",
+          "source": "Elon.io",
+          "summary": "উপাধি ও সম্মানসূচক সম্বোধন।",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m11-i10-homework-80",
+      "moduleOrder": 11,
+      "itemOrder": 10,
+      "title": "Homework 80: সাংস্কৃতিক সূক্ষ্মতা ও ভদ্রতা — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "Etiquette in the Middle East",
+          "url": "https://en.wikipedia.org/wiki/Etiquette_in_the_Middle_East",
+          "source": "Wikipedia",
+          "summary": "সালাম, আতিথেয়তা, খাওয়া ও কথাবার্তার সাংস্কৃতিক ভদ্রতা।",
+          "type": "docs"
+        },
+        {
+          "title": "Vocaroo: অনলাইন ভয়েস রেকর্ডার",
+          "url": "https://vocaroo.com/",
+          "source": "Vocaroo",
+          "summary": "অ্যাকাউন্ট ছাড়াই ব্রাউজারে রেকর্ড করুন, তারপর লিংকটি এখানে জমা দিন।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m11-i11-day-81",
+      "moduleOrder": 11,
+      "itemOrder": 11,
+      "title": "Class 81: সংবাদ আলোচনা ও ভিন্নভাবে বলা",
+      "resources": [
+        {
+          "title": "News in Levels: Culture",
+          "url": "https://learning.aljazeera.net/en/news/levels/culture",
+          "source": "Al Jazeera Learning Arabic",
+          "summary": "সংস্কৃতির খবর স্তরভিত্তিক ভাষায়, শব্দার্থসহ।",
+          "type": "guide"
+        },
+        {
+          "title": "Reformulation: أي، بمعنى آخر، بعبارة أخرى",
+          "url": "https://elon.io/grammar/arabic-modern-standard/discourse/reformulation",
+          "source": "Elon.io",
+          "summary": "একই কথা অন্যভাবে বলার সংযোগ শব্দ।",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m11-i12-homework-81",
+      "moduleOrder": 11,
+      "itemOrder": 12,
+      "title": "Homework 81: সংবাদ আলোচনা ও ভিন্নভাবে বলা — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "News in Levels: Culture",
+          "url": "https://learning.aljazeera.net/en/news/levels/culture",
+          "source": "Al Jazeera Learning Arabic",
+          "summary": "সংস্কৃতির খবর স্তরভিত্তিক ভাষায়, শব্দার্থসহ।",
+          "type": "guide"
+        },
+        {
+          "title": "Arabic Keyboard",
+          "url": "https://www.lexilogos.com/keyboard/arabic.htm",
+          "source": "Lexilogos",
+          "summary": "কিবোর্ড না বদলে ব্রাউজারেই হরকতসহ আরবি লিখুন, তারপর কপি করুন।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m11-i13-day-82",
+      "moduleOrder": 11,
+      "itemOrder": 13,
+      "title": "Class 82: সংবাদ ও বাগধারার সারাংশ শোকেস",
+      "resources": [
+        {
+          "title": "News Style",
+          "url": "https://elon.io/grammar/arabic-modern-standard/register/news-style",
+          "source": "Elon.io",
+          "summary": "সংবাদের ভাষার বৈশিষ্ট্য ও প্রচলিত ধরন।",
+          "type": "guide"
+        },
+        {
+          "title": "News in Levels: Economy",
+          "url": "https://learning.aljazeera.net/en/news/levels/economy",
+          "source": "Al Jazeera Learning Arabic",
+          "summary": "অর্থনীতির খবর স্তরভিত্তিক ভাষায়, আলোচনার জন্য ভালো।",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m11-i14-homework-82",
+      "moduleOrder": 11,
+      "itemOrder": 14,
+      "title": "Homework 82: সংবাদ ও বাগধারার সারাংশ শোকেস — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "News Style",
+          "url": "https://elon.io/grammar/arabic-modern-standard/register/news-style",
+          "source": "Elon.io",
+          "summary": "সংবাদের ভাষার বৈশিষ্ট্য ও প্রচলিত ধরন।",
+          "type": "guide"
+        },
+        {
+          "title": "YouGlish: Arabic",
+          "url": "https://youglish.com/arabic",
+          "source": "YouGlish",
+          "summary": "একটি শব্দ লিখুন, আসল ভিডিওতে মানুষ কীভাবে বলে তা শুনুন।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m12-i01-day-83",
+      "moduleOrder": 12,
+      "itemOrder": 1,
+      "title": "Class 83: স্বতঃস্ফূর্ত প্রশ্নোত্তর ড্রিল",
+      "resources": [
+        {
+          "title": "Question Words, Part 3",
+          "url": "https://madinaharabic.com/free-content/grammar/lesson-43/part-1",
+          "source": "Madinah Arabic",
+          "summary": "كم، أيّ ও বাকি প্রশ্নশব্দের অনুশীলন।",
+          "type": "guide"
+        },
+        {
+          "title": "Short Answers and Fragments",
+          "url": "https://elon.io/grammar/arabic-modern-standard/sentences/answers-fragments",
+          "source": "Elon.io",
+          "summary": "ছোট কিন্তু ঠিক উত্তর দেওয়ার ধরন।",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m12-i02-homework-83",
+      "moduleOrder": 12,
+      "itemOrder": 2,
+      "title": "Homework 83: স্বতঃস্ফূর্ত প্রশ্নোত্তর ড্রিল — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "Question Words, Part 3",
+          "url": "https://madinaharabic.com/free-content/grammar/lesson-43/part-1",
+          "source": "Madinah Arabic",
+          "summary": "كم، أيّ ও বাকি প্রশ্নশব্দের অনুশীলন।",
+          "type": "guide"
+        },
+        {
+          "title": "YouGlish: Arabic",
+          "url": "https://youglish.com/arabic",
+          "source": "YouGlish",
+          "summary": "একটি শব্দ লিখুন, আসল ভিডিওতে মানুষ কীভাবে বলে তা শুনুন।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m12-i03-day-84",
+      "moduleOrder": 12,
+      "itemOrder": 3,
+      "title": "Class 84: সময় নেওয়া ও ভিন্নভাবে বলা",
+      "resources": [
+        {
+          "title": "Filler Words",
+          "url": "https://en.wikipedia.org/wiki/Filler_(linguistics)",
+          "source": "Wikipedia",
+          "summary": "يعني-এর মতো সময় নেওয়ার শব্দ কথায় কীভাবে কাজ করে।",
+          "type": "docs"
+        },
+        {
+          "title": "Circumlocution: Saying It Another Way",
+          "url": "https://en.wikipedia.org/wiki/Circumlocution",
+          "source": "Wikipedia",
+          "summary": "শব্দ মনে না এলে ঘুরিয়ে বলার কৌশল।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m12-i04-homework-84",
+      "moduleOrder": 12,
+      "itemOrder": 4,
+      "title": "Homework 84: সময় নেওয়া ও ভিন্নভাবে বলা — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "Filler Words",
+          "url": "https://en.wikipedia.org/wiki/Filler_(linguistics)",
+          "source": "Wikipedia",
+          "summary": "يعني-এর মতো সময় নেওয়ার শব্দ কথায় কীভাবে কাজ করে।",
+          "type": "docs"
+        },
+        {
+          "title": "Arabic Keyboard",
+          "url": "https://www.lexilogos.com/keyboard/arabic.htm",
+          "source": "Lexilogos",
+          "summary": "কিবোর্ড না বদলে ব্রাউজারেই হরকতসহ আরবি লিখুন, তারপর কপি করুন।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m12-i05-day-85",
+      "moduleOrder": 12,
+      "itemOrder": 5,
+      "title": "Class 85: ব্যক্তিগত ভুল দূরীকরণ বিশ্লেষণ",
+      "resources": [
+        {
+          "title": "Unlabeled Mixing of MSA and Dialect",
+          "url": "https://elon.io/grammar/arabic-modern-standard/errors/dialect-mixing",
+          "source": "Elon.io",
+          "summary": "MSA ও কথ্য মিশে যাওয়ার সাধারণ ভুল।",
+          "type": "guide"
+        },
+        {
+          "title": "Ask the Teacher: Questions and Answers",
+          "url": "https://learning.aljazeera.net/en/asktheteacher",
+          "source": "Al Jazeera Learning Arabic",
+          "summary": "শিক্ষার্থীদের সাধারণ ভুল ও প্রশ্নের উত্তর; নিজের প্রশ্নও করা যায়।",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m12-i06-homework-85",
+      "moduleOrder": 12,
+      "itemOrder": 6,
+      "title": "Homework 85: ব্যক্তিগত ভুল দূরীকরণ বিশ্লেষণ — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "Unlabeled Mixing of MSA and Dialect",
+          "url": "https://elon.io/grammar/arabic-modern-standard/errors/dialect-mixing",
+          "source": "Elon.io",
+          "summary": "MSA ও কথ্য মিশে যাওয়ার সাধারণ ভুল।",
+          "type": "guide"
+        },
+        {
+          "title": "Arabic Verb Conjugator",
+          "url": "https://cooljugator.com/ar",
+          "source": "Cooljugator",
+          "summary": "একটি ক্রিয়া লিখুন, সব সর্বনামের রূপ একসঙ্গে দেখে নিজের বাক্য মেলান।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m12-i07-day-86",
+      "moduleOrder": 12,
+      "itemOrder": 7,
+      "title": "Class 86: মাখারিজ ও উচ্চারণ পরিমার্জন",
+      "resources": [
+        {
+          "title": "Arabic Phonology",
+          "url": "https://en.wikipedia.org/wiki/Arabic_phonology",
+          "source": "Wikipedia",
+          "summary": "আরবি ব্যঞ্জন ও স্বরধ্বনির পূর্ণ ছক, জোরালো ধ্বনিসহ।",
+          "type": "docs"
+        },
+        {
+          "title": "ح versus ه and خ versus ح",
+          "url": "https://elon.io/grammar/arabic-modern-standard/pronunciation/haa-pairs",
+          "source": "Elon.io",
+          "summary": "ح, ه ও خ-এর পার্থক্য জোড়া শব্দ দিয়ে।",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m12-i08-homework-86",
+      "moduleOrder": 12,
+      "itemOrder": 8,
+      "title": "Homework 86: মাখারিজ ও উচ্চারণ পরিমার্জন — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "Arabic Phonology",
+          "url": "https://en.wikipedia.org/wiki/Arabic_phonology",
+          "source": "Wikipedia",
+          "summary": "আরবি ব্যঞ্জন ও স্বরধ্বনির পূর্ণ ছক, জোরালো ধ্বনিসহ।",
+          "type": "docs"
+        },
+        {
+          "title": "Vocaroo: অনলাইন ভয়েস রেকর্ডার",
+          "url": "https://vocaroo.com/",
+          "source": "Vocaroo",
+          "summary": "অ্যাকাউন্ট ছাড়াই ব্রাউজারে রেকর্ড করুন, তারপর লিংকটি এখানে জমা দিন।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m12-i09-day-87",
+      "moduleOrder": 12,
+      "itemOrder": 9,
+      "title": "Class 87: ক্যাপস্টোনের গঠন ও মহড়া",
+      "resources": [
+        {
+          "title": "Speeches and Presentations",
+          "url": "https://elon.io/grammar/arabic-modern-standard/register/public-speaking",
+          "source": "Elon.io",
+          "summary": "বক্তব্য শুরু, সাজানো ও শেষ করার ভাষা।",
+          "type": "guide"
+        },
+        {
+          "title": "CEFR Language Levels",
+          "url": "https://en.wikipedia.org/wiki/Common_European_Framework_of_Reference_for_Languages",
+          "source": "Wikipedia",
+          "summary": "A1 থেকে C2 স্তরে কী কী পারতে হয় তার বর্ণনা।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m12-i10-homework-87",
+      "moduleOrder": 12,
+      "itemOrder": 10,
+      "title": "Homework 87: ক্যাপস্টোনের গঠন ও মহড়া — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "Speeches and Presentations",
+          "url": "https://elon.io/grammar/arabic-modern-standard/register/public-speaking",
+          "source": "Elon.io",
+          "summary": "বক্তব্য শুরু, সাজানো ও শেষ করার ভাষা।",
+          "type": "guide"
+        },
+        {
+          "title": "YouGlish: Arabic",
+          "url": "https://youglish.com/arabic",
+          "source": "YouGlish",
+          "summary": "একটি শব্দ লিখুন, আসল ভিডিওতে মানুষ কীভাবে বলে তা শুনুন।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m12-i11-day-88",
+      "moduleOrder": 12,
+      "itemOrder": 11,
+      "title": "Class 88: মক কথোপকথনের স্পিড রাউন্ড",
+      "resources": [
+        {
+          "title": "Managing Turns in Formal Discussion",
+          "url": "https://elon.io/grammar/arabic-modern-standard/pragmatics/interrupting-turns",
+          "source": "Elon.io",
+          "summary": "আলাপে ভদ্রভাবে ঢোকা ও কথার পালা নেওয়া।",
+          "type": "guide"
+        },
+        {
+          "title": "Question Words, Part 2",
+          "url": "https://madinaharabic.com/free-content/grammar/lesson-42/part-1",
+          "source": "Madinah Arabic",
+          "summary": "متى، أين، كيف দিয়ে প্রশ্ন করার অনুশীলন।",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m12-i12-homework-88",
+      "moduleOrder": 12,
+      "itemOrder": 12,
+      "title": "Homework 88: মক কথোপকথনের স্পিড রাউন্ড — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "Managing Turns in Formal Discussion",
+          "url": "https://elon.io/grammar/arabic-modern-standard/pragmatics/interrupting-turns",
+          "source": "Elon.io",
+          "summary": "আলাপে ভদ্রভাবে ঢোকা ও কথার পালা নেওয়া।",
+          "type": "guide"
+        },
+        {
+          "title": "Arabic Keyboard",
+          "url": "https://www.lexilogos.com/keyboard/arabic.htm",
+          "source": "Lexilogos",
+          "summary": "কিবোর্ড না বদলে ব্রাউজারেই হরকতসহ আরবি লিখুন, তারপর কপি করুন।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m12-i13-day-89",
+      "moduleOrder": 12,
+      "itemOrder": 13,
+      "title": "Class 89: চূড়ান্ত সাবলীলতা ড্রিল ও ফিডব্যাক",
+      "resources": [
+        {
+          "title": "Speech Shadowing",
+          "url": "https://en.wikipedia.org/wiki/Speech_shadowing",
+          "source": "Wikipedia",
+          "summary": "শোনার সাথে সাথে বলার কৌশল এবং কেন তা উচ্চারণে কাজে লাগে।",
+          "type": "docs"
+        },
+        {
+          "title": "Connected-Speech Rhythm in Formal Delivery",
+          "url": "https://elon.io/grammar/arabic-modern-standard/pronunciation/connected-rhythm",
+          "source": "Elon.io",
+          "summary": "বাক্য একটানে বলার ছন্দ।",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m12-i14-homework-89",
+      "moduleOrder": 12,
+      "itemOrder": 14,
+      "title": "Homework 89: চূড়ান্ত সাবলীলতা ড্রিল ও ফিডব্যাক — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "Speech Shadowing",
+          "url": "https://en.wikipedia.org/wiki/Speech_shadowing",
+          "source": "Wikipedia",
+          "summary": "শোনার সাথে সাথে বলার কৌশল এবং কেন তা উচ্চারণে কাজে লাগে।",
+          "type": "docs"
+        },
+        {
+          "title": "Vocaroo: অনলাইন ভয়েস রেকর্ডার",
+          "url": "https://vocaroo.com/",
+          "source": "Vocaroo",
+          "summary": "অ্যাকাউন্ট ছাড়াই ব্রাউজারে রেকর্ড করুন, তারপর লিংকটি এখানে জমা দিন।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m12-i15-day-90-graduation",
+      "moduleOrder": 12,
+      "itemOrder": 15,
+      "title": "Class 90: Graduation: স্বতঃস্ফূর্ত আরবি আলাপ",
+      "resources": [
+        {
+          "title": "Arabic Level Test",
+          "url": "https://learning.aljazeera.net/en/pages/%D8%A7%D8%AE%D8%AA%D8%A8%D8%B1-%D9%85%D8%B3%D8%AA%D9%88%D8%A7%D9%83-level-test",
+          "source": "Al Jazeera Learning Arabic",
+          "summary": "নিজের স্তর যাচাইয়ের বিনামূল্যের পরীক্ষা।",
+          "type": "guide"
+        },
+        {
+          "title": "C1 Learner Path",
+          "url": "https://elon.io/grammar/arabic-modern-standard/learner-paths/c1-path",
+          "source": "Elon.io",
+          "summary": "৯০ দিনের পর কী শিখবেন তার তালিকা।",
+          "type": "guide"
+        }
+      ]
+    },
+    {
+      "itemKey": "m12-i16-homework-90-graduation",
+      "moduleOrder": 12,
+      "itemOrder": 16,
+      "title": "Homework 90: Graduation: স্বতঃস্ফূর্ত আরবি আলাপ — রেকর্ডেড স্পিকিং টাস্ক",
+      "resources": [
+        {
+          "title": "Arabic Level Test",
+          "url": "https://learning.aljazeera.net/en/pages/%D8%A7%D8%AE%D8%AA%D8%A8%D8%B1-%D9%85%D8%B3%D8%AA%D9%88%D8%A7%D9%83-level-test",
+          "source": "Al Jazeera Learning Arabic",
+          "summary": "নিজের স্তর যাচাইয়ের বিনামূল্যের পরীক্ষা।",
+          "type": "guide"
+        },
+        {
+          "title": "Arabic Verb Conjugator",
+          "url": "https://cooljugator.com/ar",
+          "source": "Cooljugator",
+          "summary": "একটি ক্রিয়া লিখুন, সব সর্বনামের রূপ একসঙ্গে দেখে নিজের বাক্য মেলান।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m12-i18-portfolio-06",
+      "moduleOrder": 12,
+      "itemOrder": 18,
+      "title": "Portfolio 06: আরবি সাবলীলতা মহড়ার প্যাক",
+      "resources": [
+        {
+          "title": "Vocaroo: অনলাইন ভয়েস রেকর্ডার",
+          "url": "https://vocaroo.com/",
+          "source": "Vocaroo",
+          "summary": "অ্যাকাউন্ট ছাড়াই ব্রাউজারে রেকর্ড করুন, তারপর লিংকটি এখানে জমা দিন।",
+          "type": "docs"
+        },
+        {
+          "title": "YouGlish: Arabic",
+          "url": "https://youglish.com/arabic",
+          "source": "YouGlish",
+          "summary": "একটি শব্দ লিখুন, আসল ভিডিওতে মানুষ কীভাবে বলে তা শুনুন।",
+          "type": "docs"
+        }
+      ]
+    },
+    {
+      "itemKey": "m12-i19-final-capstone",
+      "moduleOrder": 12,
+      "itemOrder": 19,
+      "title": "Final Capstone: ১০ মিনিটের স্বতঃস্ফূর্ত আরবি বক্তৃতা ও লাইভ কথোপকথন",
+      "resources": [
+        {
+          "title": "Vocaroo: অনলাইন ভয়েস রেকর্ডার",
+          "url": "https://vocaroo.com/",
+          "source": "Vocaroo",
+          "summary": "অ্যাকাউন্ট ছাড়াই ব্রাউজারে রেকর্ড করুন, তারপর লিংকটি এখানে জমা দিন।",
+          "type": "docs"
+        },
+        {
+          "title": "YouGlish: Arabic",
+          "url": "https://youglish.com/arabic",
+          "source": "YouGlish",
+          "summary": "একটি শব্দ লিখুন, আসল ভিডিওতে মানুষ কীভাবে বলে তা শুনুন।",
+          "type": "docs"
+        }
+      ]
+    }
+  ]
+}

@@ -9,8 +9,8 @@ const PUBLIC_PAGES = ["/", "/blog", "/blog/[slug]", "/blog/admin", "/blog/studen
   "/news", "/roadmap", "/roadmap/[slug]", "/verify", "/verify/[trackingNo]"];
 const PUBLIC_API = ["GET /api/blogs", "GET /api/blogs/[slug]", "GET /api/certificates/[trackingNo]/pdf", "GET /api/courses",
   "GET /api/courses/[slug]/roadmap", "GET /api/news", "GET /api/verify/[trackingNo]/badge.json", "GET /api/verify/search"];
-// Better Auth and Inngest check their own requests.
-const OWN_CHECKS = ["/api/auth/[...all]", "/api/inngest"];
+// Better Auth and Inngest check their own requests. The nightly check runs once in 20 hours, whoever asks.
+const OWN_CHECKS = ["/api/auth/[...all]", "/api/inngest", "/api/cron/video-check"];
 const ADMIN_ONLY = ["DELETE /api/blogs/[slug]", "DELETE /api/blogs/[slug]/comments"];
 
 function files(name: string) {
@@ -106,7 +106,7 @@ async function run() {
       return data;
     };
     const [lesson, quizItem] = await sql(`SELECT i.id, q.id AS quiz FROM module_items i JOIN modules m ON m.id=i.module_id
-      LEFT JOIN quizzes q ON q.module_item_id=i.id ORDER BY m.order_index,i.order_index LIMIT 2`);
+      LEFT JOIN quizzes q ON q.module_item_id=i.id WHERE i.item_type IN ('class','quiz') ORDER BY m.order_index,i.order_index LIMIT 2`);
     const notes = "/api/items/" + lesson.id + "/notes";
     await call(notes, "GET", undefined, other, 404);
     for (const session of [owner, other]) await call("/api/courses/pl-demo-101/enroll", "POST", {}, session, 201);

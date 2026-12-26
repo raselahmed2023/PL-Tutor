@@ -8,20 +8,20 @@ export function StreakHeader({ streak }: { streak: StreakSummary }) {
         <p className={styles.statLabel}>Current streak</p>
         <p className={styles.statValue}>{streak.current_streak}</p>
         <p className={styles.statHint}>
-          {streak.current_streak === 1 ? "day" : "days"} of on-time classes
+          {streak.current_streak === 1 ? "class evening" : "class evenings"} in a row. Rest days don&apos;t end it
         </p>
       </div>
       <div className={styles.statCard}>
         <p className={styles.statLabel}>Longest streak</p>
         <p className={styles.statValue}>{streak.longest_streak}</p>
         <p className={styles.statHint}>
-          {streak.longest_streak === 1 ? "day" : "days"} personal record
+          {streak.longest_streak === 1 ? "class evening" : "class evenings"}, your best
         </p>
       </div>
       <div className={`${styles.statCard} ${styles.statGems}`}>
         <p className={styles.statLabel}>Gems balance</p>
         <p className={styles.statValue}>{streak.gems_balance}</p>
-        <p className={styles.statHint}>20 Gems pull the next 9:00 PM drip forward</p>
+        <p className={styles.statHint}>20 Gems open tomorrow&apos;s class 2 or 3 hours early</p>
       </div>
     </section>
   );

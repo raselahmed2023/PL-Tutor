@@ -6,7 +6,7 @@ import { getItemSchedule } from "@/server/workspace";
 
 async function access(sessionUserId: string, itemId: string) {
   const access = await getItemSchedule(sessionUserId, itemId).catch(() => null);
-  return access && !access.homeworkLock && access.unlockAt.getTime() <= Date.now();
+  return access && !access.projectLock && access.unlockAt.getTime() <= Date.now();
 }
 
 export async function POST(_request: Request, { params }: { params: Promise<{ id: string }> }) {

@@ -4,7 +4,7 @@
     {
       "itemKey": "m01-i04-excel-analytics-checkpoint",
       "moduleOrder": 1,
-      "itemOrder": 4,
+      "itemOrder": 5,
       "title": "Excel Analytics Checkpoint",
       "passThreshold": 90,
       "questions": [
@@ -331,7 +331,7 @@
     {
       "itemKey": "m02-i04-bi-dashboard-checkpoint",
       "moduleOrder": 2,
-      "itemOrder": 4,
+      "itemOrder": 5,
       "title": "BI Dashboard Checkpoint",
       "passThreshold": 90,
       "questions": [
@@ -658,7 +658,7 @@
     {
       "itemKey": "m03-i05-sql-postgresql-checkpoint",
       "moduleOrder": 3,
-      "itemOrder": 5,
+      "itemOrder": 6,
       "title": "SQL & PostgreSQL Checkpoint",
       "passThreshold": 90,
       "questions": [
@@ -985,7 +985,7 @@
     {
       "itemKey": "m04-i04-python-eda-checkpoint",
       "moduleOrder": 4,
-      "itemOrder": 4,
+      "itemOrder": 5,
       "title": "Python EDA Checkpoint",
       "passThreshold": 90,
       "questions": [
@@ -1312,7 +1312,7 @@
     {
       "itemKey": "m05-i03-career-prep-final-capstone-checkpoint",
       "moduleOrder": 5,
-      "itemOrder": 3,
+      "itemOrder": 4,
       "title": "Career Prep & Final Capstone checkpoint",
       "passThreshold": 90,
       "questions": [

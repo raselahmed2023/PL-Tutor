@@ -207,9 +207,6 @@
 .showcase [data-accent="sky"] { --accent: #38bdf8; }
 .showcase [data-accent="emerald"] { --accent: #10b981; }
 .showcase [data-accent="rose"] { --accent: #fb7185; }
-.showcase [data-accent="amber"] { --accent: #f59e0b; }
-.showcase [data-accent="violet"] { --accent: #a78bfa; }
-.showcase [data-accent="cyan"] { --accent: #22d3ee; }
 .facultyModule {
   color: var(--accent);
   font: 600 .72rem/1.45 ui-monospace, monospace;
@@ -1291,27 +1288,6 @@
   }
 }
 
-/* ---------- Open-Source Contribute Footer ---------- */
-.contributeBar {
-  display: flex;
-  justify-content: center;
-  margin-top: 1.75rem;
-  padding-top: 1.25rem;
-  border-top: 1px solid #222a25;
-}
-.contributeLink {
-  font-size: .82rem;
-  font-weight: 550;
-  color: #8b9a91;
-  text-decoration: none;
-  transition: color .16s ease;
-}
-.contributeLink:hover {
-  color: #10b981;
-  text-decoration: underline;
-  text-underline-offset: 4px;
-}
-
 /* ---------- Light Theme ("Light On") Overrides ---------- */
 :global(html[data-theme="light"]) .page {
   color: #111827;
@@ -1513,13 +1489,4 @@
 }
 :global(html[data-theme="light"]) .bonusHint {
   color: #6b7280;
-}
-:global(html[data-theme="light"]) .contributeBar {
-  border-top-color: #e5e7eb;
-}
-:global(html[data-theme="light"]) .contributeLink {
-  color: #4b5563;
-}
-:global(html[data-theme="light"]) .contributeLink:hover {
-  color: #047857;
 }
