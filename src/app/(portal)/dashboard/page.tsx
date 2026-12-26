@@ -3,7 +3,7 @@ import { redirect } from "next/navigation";
 import { DashboardClient, type DashboardBadge, type DashboardCertificate, type DashboardCourseCard, type DashboardData } from "@/components/dashboard/DashboardClient";
 import { badges, certificates, courses, db, enrollments, user } from "@/db";
 import { safeTimeZone, visibleStreak } from "@/server/drip-engine";
-import { listActiveEnrollments } from "@/server/enrollment-service";
+import { hasFullAccess, listActiveEnrollments, MAX_ACTIVE_COURSES } from "@/server/enrollment-service";
 import { getSession } from "@/server/auth-guards";
 import { interleaveCurriculumItems } from "@/lib/curriculum";
 import { getWorkspace, type WorkspaceModule } from "@/server/workspace";
@@ -17,6 +17,7 @@ function summarizeCourse(
   enrollment: { courseId: string; slug: string; code: string; title: string; category: string; totalHours: number; activeItemId: string | null },
   workspaceModules: WorkspaceModule[],
   certificateTrackingNo: string | null,
+  fullAccess: boolean,
 ): DashboardCourseCard {
   const coreModules = workspaceModules.filter((mod) => !mod.isBonusReward);
   let totalItems = 0;
@@ -58,6 +59,7 @@ function summarizeCourse(
     nextUnlockTitle: nextLockedClass?.item.title ?? null,
     nextLockReason: nextLockedClass?.item.lockReason ?? null,
     certificateTrackingNo,
+    fullAccess,
   };
 }
 
@@ -113,7 +115,7 @@ export default async function DashboardPage({ searchParams }: PageProps<"/dashbo
   const courseCards = await Promise.all(activeEnrollments.map(async enrollment => {
     const workspace = await getWorkspace(session.user.id, enrollment.slug);
     return summarizeCourse(enrollment, workspace.status === "ok" ? workspace.data.modules : [],
-      certificateByCourse.get(enrollment.courseId) ?? null);
+      certificateByCourse.get(enrollment.courseId) ?? null, hasFullAccess(session.user.role, enrollment.fullAccessAt));
   }));
 
   const data: DashboardData = {
@@ -125,8 +127,9 @@ export default async function DashboardPage({ searchParams }: PageProps<"/dashbo
       currentStreak: visibleStreak(profile.currentStreak, profile.lastStreakDate, profile.timezone),
       longestStreak: profile.longestStreak,
       timezone: safeTimeZone(profile.timezone),
+      isAdmin: session.user.role === "admin",
     },
-    maxActive: 3,
+    maxActive: MAX_ACTIVE_COURSES,
     courses: courseCards,
     completedCourses,
     badges: badgeRows.map((row): DashboardBadge => ({

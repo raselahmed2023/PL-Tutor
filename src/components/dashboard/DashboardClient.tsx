@@ -22,6 +22,8 @@ export interface DashboardCourseCard {
   nextUnlockTitle: string | null;
   nextLockReason: string | null;
   certificateTrackingNo: string | null;
+  /** Every lesson is open, and the course doesn't use a focus slot. */
+  fullAccess: boolean;
 }
 
 export interface DashboardBadge {
@@ -47,6 +49,7 @@ export interface DashboardData {
     currentStreak: number;
     longestStreak: number;
     timezone: string;
+    isAdmin: boolean;
   };
   maxActive: number;
   courses: DashboardCourseCard[];
@@ -94,13 +97,13 @@ export function DashboardClient({
   }, [initialTab]);
 
   return (
-    <main className="mx-auto w-[min(92%,1220px)] py-10 text-zinc-100">
+    <main className="mx-auto w-[min(92%,1220px)] py-10">
       <header className="mb-8 flex flex-wrap items-start justify-between gap-4">
         <div>
           <p className="font-mono text-xs uppercase tracking-[0.16em] text-emerald-300">Dedicated Student Dashboard</p>
           <h1 className="mt-1 text-3xl font-semibold tracking-tight md:text-4xl">Welcome, {data.user.name}</h1>
           <p className="mt-2 text-sm text-zinc-400">
-            Student ID: <span className="font-mono text-emerald-300">{data.user.studentCode}</span> · Max {data.maxActive} Active Focus Slots · Timezone {data.user.timezone}
+            Student ID: <span className="font-mono text-emerald-300">{data.user.studentCode}</span> · {data.user.isAdmin ? "Full access to every course" : `Max ${data.maxActive} Active Focus Slots`} · Timezone {data.user.timezone}
           </p>
         </div>
         <div className="flex flex-wrap items-center gap-2">
@@ -114,7 +117,11 @@ export function DashboardClient({
         <div className="mb-4 flex flex-wrap items-end justify-between gap-2">
           <div>
             <h2 id="my-courses-title" className="text-xl font-semibold">My Courses</h2>
-            <p className="text-sm text-zinc-400">Active focus slots: {data.courses.length} / {data.maxActive}</p>
+            <p className="text-sm text-zinc-400">
+              {data.user.isAdmin
+                ? "You can open every course, and all lessons are unlocked."
+                : `Active focus slots: ${data.courses.filter((course) => !course.fullAccess).length} / ${data.maxActive}`}
+            </p>
           </div>
           <Link href="/courses" className="text-sm font-medium text-emerald-300 hover:text-emerald-200">
             Browse all courses →
@@ -136,7 +143,7 @@ export function DashboardClient({
                   ? formatCountdown(course.nextUnlockAt, now)
                   : null;
               return (
-                <article key={course.courseId} className="rounded-2xl border border-emerald-900/40 bg-[#111317] p-5">
+                <article key={course.courseId} className="rounded-2xl border border-emerald-900/40 bg-[#111113] p-5">
                   <div className="flex flex-wrap items-start justify-between gap-3">
                     <div>
                       <p className="font-mono text-[0.7rem] uppercase tracking-[0.12em] text-emerald-300">
@@ -148,6 +155,9 @@ export function DashboardClient({
                       </p>
                     </div>
                     <div className="flex flex-wrap items-center gap-2">
+                      {course.fullAccess && (
+                        <span className="rounded-full border border-emerald-900/50 bg-emerald-500/15 px-2.5 py-1 text-xs font-semibold text-emerald-300">Full access</span>
+                      )}
                       <Link
                         href={`/courses/${encodeURIComponent(course.slug)}${course.currentStepId ? "?lesson=" + encodeURIComponent(course.currentStepId) : ""}`}
                         className="inline-flex rounded-lg border border-emerald-400/60 bg-emerald-500/15 px-3 py-2 text-sm font-semibold text-emerald-200 hover:bg-emerald-500/25"

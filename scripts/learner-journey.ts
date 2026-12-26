@@ -13,12 +13,12 @@ async function run() {
       if (await fetch(url+"/api/courses").then(r => r.ok).catch(() => false)) break;
       await delay(500);
     }
-    async function login(role:"learner"|"admin") {
+    async function login(role:"learner"|"admin", id:string = role) {
       // This isolated PostgreSQL instance has no OAuth credentials or users from the configured database.
       const token = randomBytes(32).toString("hex");
-      await sql('INSERT INTO "user" (id,name,email,role,email_verified,timezone) VALUES ($1,$2,$3,$1,true,$4)',
-        [role,role==="learner" ? "Nadia Rahman" : "Review Faculty",role+"@example.invalid","UTC"]);
-      await sql("INSERT INTO session(id,user_id,token,updated_at,expires_at) VALUES ($1,$1,$2,now(),now()+interval '1 hour')",[role,token]);
+      await sql('INSERT INTO "user" (id,name,email,role,email_verified,timezone) VALUES ($1,$2,$3,$5,true,$4)',
+        [id,role==="learner" ? "Nadia Rahman" : "Review Faculty",id+"@example.invalid","UTC",role]);
+      await sql("INSERT INTO session(id,user_id,token,updated_at,expires_at) VALUES ($1,$1,$2,now(),now()+interval '1 hour')",[id,token]);
       return "better-auth.session_token="+encodeURIComponent(token+"."+createHmac("sha256",secret).update(token).digest("base64"));
     }
     const learner = await login("learner");
@@ -141,6 +141,64 @@ async function run() {
     const [missing] = await sql("select slug from courses where slug like 'test-%' and id not in (select course_id from enrollments)");
     await call("/api/courses/"+missing.slug+"/enroll","POST",{},201);
     console.log("PASS revision, resubmission, project and capstone approvals, badge, certificate, PDF, verification, analytics and slot release");
+
+    const guest = await login("learner","guest");
+    for (const id of ["test-4","test-5"]) {
+      await sql(`insert into courses(id,code,slug,category,title,summary,language,total_hours,is_published)
+        values ($1,$1,$1,'Science','Test course','Test course','English',1,true)`,[id]);
+    }
+    const enroll = (course:string,cookie:string,status=201) => call("/api/courses/"+course+"/enroll","POST",{},status,cookie);
+    const view = (cookie:string) => call(slug+"/workspace","GET",undefined,200,cookie);
+    type Step = {unlocked:boolean;lockReason:string|null;requiresSubmissionToAdvance:boolean};
+    const allOpen = (workspace:{fullAccess:boolean;modules:{unlocked:boolean;items:Step[]}[]}) => workspace.fullAccess
+      && workspace.modules.every(unit => unit.unlocked && unit.items.every(item => item.unlocked && !item.lockReason && !item.requiresSubmissionToAdvance));
+    for (const course of ["pl-demo-101","test-1","test-2","test-3","test-4"]) await enroll(course,admin);
+    assert.ok(allOpen(await view(admin)));
+
+    const grant = (person:string,status:number,cookie=admin,course_id=catalog[0].id) =>
+      call("/api/admin/access","POST",{course_id,person},status,cookie);
+    const before = await enroll("pl-demo-101",guest);
+    assert.equal(allOpen(await view(guest)),false);
+    await call("/api/items/"+two.id+"/notes","POST",{content:"Too early",video_timestamp:"00:01"},404,guest);
+    await grant("guest@example.invalid",401,"");
+    await grant("guest@example.invalid",403,guest);
+    await call("/api/admin/access","GET",undefined,403,guest);
+    await grant("nobody@example.invalid",404);
+    await grant("guest@example.invalid",404,admin,"missing");
+    await grant("admin@example.invalid",409);
+    assert.equal((await grant(" Guest@Example.invalid",201)).already_granted,false);
+    const [{student_code}] = await sql(`select student_code from "user" where id='guest'`);
+    assert.equal((await grant(student_code.toLowerCase(),200)).already_granted,true);
+    const opened = await view(guest);
+    assert.ok(allOpen(opened));
+    assert.equal(opened.enrollment.id,before.enrollment_id);
+    // Later lessons, homework and quizzes work before any earlier step is finished.
+    await call("/api/items/"+two.id+"/progress","PATCH",{selected:true},204,guest);
+    await call("/api/items/"+two.id+"/notes","POST",{content:"Open at once",video_timestamp:"00:01"},201,guest);
+    await call("/api/assignments/"+homework.assignment+"/submit","POST",{submission_content:"First attempt."},201,guest);
+    const early = await call("/api/quizzes/"+secondQuiz.quiz+"/start","POST",{},200,guest);
+    await call("/api/quizzes/attempts/"+early.attempt_id+"/terminate","POST",{},204,guest);
+    // A grant also enrolls the person, and granted courses leave all three places free.
+    await grant("guest@example.invalid",201,admin,"test-1");
+    await enroll("test-1",guest,200);
+    for (const course of ["test-2","test-3","test-4"]) await enroll(course,guest);
+    await enroll("test-5",guest,409);
+    const {access} = await call("/api/admin/access","GET",undefined,200,admin);
+    assert.deepEqual(access.map((entry:{course_code:string;email:string;granted_by:string}) => [entry.course_code,entry.email,entry.granted_by]),
+      [["test-1","guest@example.invalid","Review Faculty"],["PL-DEMO-101","guest@example.invalid","Review Faculty"]]);
+    await call("/api/admin/access?id="+before.enrollment_id,"DELETE",undefined,403,guest);
+    await call("/api/admin/access?id="+before.enrollment_id,"DELETE",undefined,204,admin);
+    await call("/api/admin/access?id="+before.enrollment_id,"DELETE",undefined,404,admin);
+    const closed = await view(guest);
+    assert.equal(closed.fullAccess,false);
+    assert.equal(closed.enrollment.id,before.enrollment_id);
+    await call("/api/items/"+one.id+"/progress","PATCH",{selected:true},204,guest);
+    await call("/api/items/"+two.id+"/progress","PATCH",{selected:true},404,guest);
+    assert.equal((await sql("select id from lesson_notes where user_id='guest'")).length,1);
+    const notices = await sql("select title from notifications where user_id='guest' order by created_at");
+    assert.deepEqual(notices.map(row => row.title),
+      ["You have full access to this course","You have full access to this course","Your full access has ended"]);
+    console.log("PASS admin access to every course, full access for one person, free places, notices and removal");
   } finally { await fixture.close(); }
 }
 run().catch(error => { console.error(error instanceof assert.AssertionError ? error.message : error.code ?? error.constructor.name);process.exitCode = 1; });

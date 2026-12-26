@@ -11,12 +11,27 @@ export function hasEnrollmentSlot(activeCount: number) {
   return activeCount < MAX_ACTIVE_COURSES;
 }
 
-type Executor = typeof db | Parameters<Parameters<typeof db.transaction>[0]>[0];
+/** Admins can open every course. Anyone else needs an admin to open the course for them. */
+export function hasFullAccess(role: string | null | undefined, grantedAt: Date | null | undefined) {
+  return role === "admin" || !!grantedAt;
+}
 
+type Transaction = Parameters<Parameters<typeof db.transaction>[0]>[0];
+type Executor = typeof db | Transaction;
+type Viewer = { id: string; role?: string | null };
+
+/** Courses that an admin opened for this person don't use one of the three places. */
 export async function countActiveEnrollments(userId: string, executor: Executor = db) {
   const [row] = await executor.select({ count: sql<number>`count(*)::int` }).from(enrollments)
-    .where(and(eq(enrollments.userId, userId), isNull(enrollments.softCancelledAt), isNull(enrollments.completedAt)));
+    .where(and(
+      eq(enrollments.userId, userId), isNull(enrollments.softCancelledAt), isNull(enrollments.completedAt),
+      isNull(enrollments.fullAccessAt),
+    ));
   return row?.count ?? 0;
+}
+
+export async function slotsAreFull(viewer: Viewer) {
+  return viewer.role !== "admin" && !hasEnrollmentSlot(await countActiveEnrollments(viewer.id));
 }
 
 export async function findActiveEnrollment(userId: string, courseId: string, executor: Executor = db) {
@@ -26,12 +41,22 @@ export async function findActiveEnrollment(userId: string, courseId: string, exe
     completedAt: enrollments.completedAt,
     selectedTrack: enrollments.selectedTrack,
     startedAt: enrollments.startedAt,
+    fullAccessAt: enrollments.fullAccessAt,
   }).from(enrollments).where(and(
     eq(enrollments.userId, userId),
     eq(enrollments.courseId, courseId),
     isNull(enrollments.softCancelledAt),
   )).limit(1);
   return row ?? null;
+}
+
+/** Module 1 unlocks instantly; later modules are computed on read. */
+export async function openFirstModule(tx: Transaction, enrollmentId: string, courseId: string) {
+  const [firstModule] = await tx.select({ id: modules.id }).from(modules)
+    .where(eq(modules.courseId, courseId)).orderBy(asc(modules.orderIndex)).limit(1);
+  if (!firstModule) return;
+  await tx.insert(moduleProgress).values({ enrollmentId, moduleId: firstModule.id, unlockedAt: new Date() })
+    .onConflictDoNothing({ target: [moduleProgress.enrollmentId, moduleProgress.moduleId] });
 }
 
 export type EnrollResult =
@@ -42,7 +67,7 @@ export type EnrollResult =
 
 export async function enrollInCourse(userId: string, slug: string): Promise<EnrollResult> {
   return db.transaction(async (tx) => {
-    await tx.select({ id: user.id }).from(user).where(eq(user.id, userId)).for("update");
+    const [viewer] = await tx.select({ role: user.role }).from(user).where(eq(user.id, userId)).for("update");
     const [course] = await tx.select({ id: courses.id }).from(courses)
       .where(and(eq(courses.slug, slug), eq(courses.isPublished, true))).limit(1);
     if (!course) return { status: "course_not_found" };
@@ -50,23 +75,11 @@ export async function enrollInCourse(userId: string, slug: string): Promise<Enro
     const existing = await findActiveEnrollment(userId, course.id, tx);
     if (existing) return { status: "already_enrolled", enrollmentId: existing.id };
 
-    const activeCount = await countActiveEnrollments(userId, tx);
-    if (!hasEnrollmentSlot(activeCount)) return { status: "limit_reached" };
+    if (viewer?.role !== "admin" && !hasEnrollmentSlot(await countActiveEnrollments(userId, tx))) return { status: "limit_reached" };
 
     const [created] = await tx.insert(enrollments).values({ userId, courseId: course.id })
       .returning({ id: enrollments.id });
-
-    // Module 1 unlocks instantly; later modules are computed on read.
-    const [firstModule] = await tx.select({ id: modules.id }).from(modules)
-      .where(eq(modules.courseId, course.id)).orderBy(asc(modules.orderIndex)).limit(1);
-    if (firstModule) {
-      await tx.insert(moduleProgress).values({
-        enrollmentId: created.id,
-        moduleId: firstModule.id,
-        unlockedAt: new Date(),
-      }).onConflictDoNothing({ target: [moduleProgress.enrollmentId, moduleProgress.moduleId] });
-    }
-
+    await openFirstModule(tx, created.id, course.id);
     return { status: "ok", enrollmentId: created.id };
   });
 }
@@ -104,6 +117,7 @@ export async function listActiveEnrollments(userId: string) {
     completedAt: enrollments.completedAt,
     selectedTrack: enrollments.selectedTrack,
     startedAt: enrollments.startedAt,
+    fullAccessAt: enrollments.fullAccessAt,
     courseId: courses.id,
     code: courses.code,
     slug: courses.slug,
@@ -115,4 +129,14 @@ export async function listActiveEnrollments(userId: string) {
   }).from(enrollments).innerJoin(courses, eq(courses.id, enrollments.courseId))
     .where(and(eq(enrollments.userId, userId), isNull(enrollments.softCancelledAt), isNull(enrollments.completedAt)))
     .orderBy(asc(enrollments.startedAt), asc(courses.title));
+}
+
+/** What the catalog cards need to know about the signed-in person. */
+export async function getCatalogState(viewer: Viewer | null | undefined) {
+  if (!viewer) return { enrolledCourseIds: [], slotsFull: false };
+  const active = await listActiveEnrollments(viewer.id);
+  return {
+    enrolledCourseIds: active.map(enrollment => enrollment.courseId),
+    slotsFull: viewer.role !== "admin" && !hasEnrollmentSlot(active.filter(enrollment => !enrollment.fullAccessAt).length),
+  };
 }

@@ -598,7 +598,8 @@
 :global(html[data-theme="light"]) .legendItem,
 :global(html[data-theme="light"]) .heatmapInfo,
 :global(html[data-theme="light"]) .vaultMeta,
-:global(html[data-theme="light"]) .objectives {
+:global(html[data-theme="light"]) .objectives,
+:global(html[data-theme="light"]) .emptyState {
   color: #4b5563;
 }
 :global(html[data-theme="light"]) .statStreak .statValue {

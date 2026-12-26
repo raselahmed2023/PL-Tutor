@@ -665,6 +665,7 @@ export interface AdminStudentCourseRow {
   isFall: boolean;
   isBackToCourse: boolean;
   isCompleted: boolean;
+  fullAccess: boolean;
 }
 
 export interface AdminCourseStudentBreakdown {
@@ -714,6 +715,7 @@ interface EnrollmentAnalysis {
     startedAt: Date;
     completedAt: Date | null;
     softCancelledAt: Date | null;
+    fullAccessAt: Date | null;
     name: string;
     email: string;
     studentCode: string;
@@ -766,6 +768,7 @@ export async function getAdminStudentAnalytics(options: {
     startedAt: enrollments.startedAt,
     completedAt: enrollments.completedAt,
     softCancelledAt: enrollments.softCancelledAt,
+    fullAccessAt: enrollments.fullAccessAt,
     name: user.name,
     email: user.email,
     studentCode: user.studentCode,
@@ -991,6 +994,7 @@ export async function getAdminStudentAnalytics(options: {
         isFall,
         isBackToCourse,
         isCompleted,
+        fullAccess: userAnalyses.some((analysis) => !analysis.row.softCancelledAt && analysis.row.fullAccessAt !== null),
       });
     }
 

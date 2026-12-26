@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { CourseCatalogGrid } from "@/components/courses/CourseCatalogGrid";
 import { getSession } from "@/server/auth-guards";
-import { listActiveEnrollments } from "@/server/enrollment-service";
+import { getCatalogState } from "@/server/enrollment-service";
 import { listPublishedCourses, type PublishedCourse } from "@/server/public-courses";
 import styles from "./home.module.css";
 
@@ -50,9 +50,7 @@ export async function OpenCatalog() {
   });
   const previewCourses = allCourses ? selectFeaturedPreview(allCourses) : null;
   const session = await getSession().catch(() => null);
-  const enrolledCourseIds = session
-    ? (await listActiveEnrollments(session.user.id).catch(() => [])).map((enrollment) => enrollment.courseId)
-    : [];
+  const catalogState = await getCatalogState(session?.user).catch(() => undefined);
 
   return (
     <section id="catalog" className={styles.section} aria-labelledby="catalog-heading">
@@ -64,7 +62,7 @@ export async function OpenCatalog() {
       ) : previewCourses.length === 0 ? (
         <p className={styles.empty}>No published courses yet.</p>
       ) : (
-        <CourseCatalogGrid layout="cards" courses={previewCourses} enrolledCourseIds={enrolledCourseIds} />
+        <CourseCatalogGrid layout="cards" courses={previewCourses} {...catalogState} />
       )}
       <div className="mt-6 flex flex-wrap items-center justify-between gap-3">
         {allCourses && allCourses.length > (previewCourses?.length ?? 0) && (

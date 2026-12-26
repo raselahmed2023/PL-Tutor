@@ -3,7 +3,7 @@ import assert from "node:assert/strict";
 import { clockLabel, hasPlayedEveryChapter, isPlaybackEvent, recordPlayback, videoKey, type PlaybackEvent } from "../src/lib/playback";
 import { adjacentDayKey, computeSequentialHomeworkGate, computeUnlockAt, safeTimeZone, visibleStreak } from "../src/server/drip-engine";
 import { buildSnapshot, gradeSnapshot, publicQuestions, quizExpiry, validCheckpoint } from "../src/server/quiz-service";
-import { hasEnrollmentSlot } from "../src/server/enrollment-service";
+import { hasEnrollmentSlot, hasFullAccess } from "../src/server/enrollment-service";
 import { foundationComplete, scheduleModules } from "../src/server/workspace";
 import { interleaveCurriculumItems } from "../src/lib/curriculum";
 import { hasVerifiedVideo, isWithinEducationalDuration } from "../src/server/video-verification";
@@ -25,6 +25,13 @@ test("Three enrollment slots, rewards and approvals", () => {
   assert.deepEqual(gemAmounts, { daily_video: 10, quiz_pass: 25, early_unlock_redeem: -20 });
   for (const state of [[], ["pending"], ["approved", "revision_requested"]]) assert.equal(qualifiesForHandsOnBadge(state), false);
   assert.equal(qualifiesForHandsOnBadge(["approved", "approved"]), true);
+});
+
+test("Admins and people an admin chose have every lesson open", () => {
+  assert.equal(hasFullAccess("admin", null), true);
+  assert.equal(hasFullAccess("learner", new Date()), true);
+  assert.equal(hasFullAccess("learner", null), false);
+  assert.equal(hasFullAccess(undefined, undefined), false);
 });
 
 test("Day boundaries and DST changes preserve local evening scheduling and streak dates", () => {

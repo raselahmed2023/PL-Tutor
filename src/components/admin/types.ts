@@ -1,3 +1,5 @@
+export type { CourseAccessGrant } from "@/server/course-access";
+
 export interface AdminCourseRequest {
   id: string;
   user_id: string;
@@ -128,6 +130,7 @@ export interface AdminStudentCourseRow {
   isFall: boolean;
   isBackToCourse: boolean;
   isCompleted: boolean;
+  fullAccess: boolean;
 }
 
 export type NoticeTargetScope = "course_all" | "course_inactive" | "specific_student";

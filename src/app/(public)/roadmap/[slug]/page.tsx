@@ -5,7 +5,7 @@ import { InteractiveRoadmapCanvas } from "@/components/roadmap/InteractiveRoadma
 import { RoadmapShowcase } from "@/components/roadmap/RoadmapShowcase";
 import styles from "@/components/roadmap/roadmap.module.css";
 import { getSession } from "@/server/auth-guards";
-import { countActiveEnrollments, findActiveEnrollment } from "@/server/enrollment-service";
+import { findActiveEnrollment, slotsAreFull } from "@/server/enrollment-service";
 import { getPublishedRoadmap } from "@/server/public-courses";
 
 const SHOWCASE_CODES = [
@@ -32,10 +32,9 @@ export default async function RoadmapPage({ params }: PageProps<"/roadmap/[slug]
   const enrollment = session
     ? await findActiveEnrollment(session.user.id, course.id).catch(() => null)
     : null;
-  const activeCount = session && !enrollment
-    ? await countActiveEnrollments(session.user.id).catch(() => 0)
-    : 0;
-  const slotsFull = Boolean(session && !enrollment && activeCount >= 3);
+  const slotsFull = session && !enrollment
+    ? await slotsAreFull(session.user).catch(() => false)
+    : false;
   const enrolled = Boolean(enrollment);
 
   return (

@@ -82,7 +82,7 @@ export default async function Notifications() {
         </h2>
         <ul className="grid gap-3">
           {adminNotices.map((item) => (
-            <li key={item.id} className="rounded-xl border border-emerald-800/50 bg-[#111513] p-4">
+            <li key={item.id} className="rounded-xl border border-emerald-900/40 bg-[#111413] p-4">
               <div className="flex flex-wrap items-center justify-between gap-2">
                 <span className="font-mono text-xs text-emerald-300">
                   {item.courseCode ? `${item.courseCode} · ${item.courseTitle}` : "PL Academy Notice"}

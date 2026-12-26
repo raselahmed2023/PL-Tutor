@@ -67,7 +67,7 @@ export async function PATCH(request: Request, { params }: { params: Promise<{ id
         return apiError(409, "WATCH_REQUIRED", "Play each video and pause to save your progress before marking the lesson complete.");
       }
       const onTime = willComplete && videoLesson
-        ? now.getTime() - schedule.unlockAt.getTime() <= 24 * 60 * 60 * 1000
+        ? now.getTime() - schedule.scheduledAt.getTime() <= 24 * 60 * 60 * 1000
         : existing?.completedOnTime ?? null;
       const watched = Object.values(playback?.positions ?? {}).reduce((n, p) => n + p.watched, 0);
       const values = {

@@ -417,6 +417,9 @@ export function StudentsNoticesTab({
                                   {student.isCompleted && (
                                     <span className={`${styles.badge} ${styles.badgeRunning}`}>Completed</span>
                                   )}
+                                  {student.fullAccess && (
+                                    <span className={`${styles.badge} ${styles.badgeAmber}`}>Full access</span>
+                                  )}
                                 </div>
                               </td>
                               <td>

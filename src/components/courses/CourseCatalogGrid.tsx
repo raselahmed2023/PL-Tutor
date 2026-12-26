@@ -16,10 +16,12 @@ export interface CatalogCourse {
 export function CourseCatalogGrid({
   courses,
   enrolledCourseIds = [],
+  slotsFull = false,
   layout = "rows",
 }: {
   courses: CatalogCourse[];
   enrolledCourseIds?: string[];
+  slotsFull?: boolean;
   /** "cards" shows at most three courses per line; "rows" shows one wide course per line. */
   layout?: "rows" | "cards";
 }) {
@@ -64,7 +66,7 @@ export function CourseCatalogGrid({
               <EnrollButton
                 slug={course.slug}
                 enrolled={enrolled}
-                slotsFull={!enrolled && enrolledCourseIds.length >= 3}
+                slotsFull={slotsFull}
                 compact
               />
               <Link

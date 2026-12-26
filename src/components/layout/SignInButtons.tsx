@@ -77,7 +77,7 @@ export function SignInButtons({
           type="button"
           disabled={pendingProvider !== null}
           onClick={() => void signIn(provider.id)}
-          className="inline-flex min-h-12 w-full items-center justify-center gap-3 rounded-lg border border-white/15 bg-[#111113] px-4 py-3 text-sm font-medium text-white/90 transition hover:border-emerald-500/70 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-400 disabled:cursor-wait disabled:opacity-60"
+          className="inline-flex min-h-12 w-full items-center justify-center gap-3 rounded-lg border border-white/15 bg-[#111113] px-4 py-3 text-sm font-medium text-zinc-100 transition hover:border-emerald-500/70 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-400 disabled:cursor-wait disabled:opacity-60"
         >
           <ProviderIcon provider={provider.id} />
           <span>{pendingProvider === provider.id ? "Connecting…" : provider.label}</span>

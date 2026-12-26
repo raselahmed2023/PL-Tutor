@@ -36,6 +36,49 @@ async function checkDraftStudio(admin: Page, learner: Page) {
   console.log("PASS admin draft creation, curriculum editing and publication gate");
 }
 
+async function checkCourseAccess(admin: Page, learner: Page, measure: (page: Page, label: string) => Promise<void>) {
+  const fullAccess = (page: Page) => page.getByText("Full access", { exact: true });
+  const locked = (page: Page) => page.locator("[data-locked='true']");
+  await admin.getByRole("tab", { name: /^Course Access/ }).click();
+  const form = admin.getByRole("region", { name: "Give full access" });
+  const person = form.getByLabel("Email or student ID");
+  const give = form.getByRole("button", { name: "Give full access" });
+  // The draft course isn't offered.
+  assert.equal(await form.getByRole("option").count(), 2);
+  await form.getByRole("combobox").selectOption({ index: 1 });
+  await person.fill("nobody@example.invalid");
+  await give.click();
+  await admin.getByRole("status").filter({ hasText: "The person must sign in once first." }).waitFor();
+  await person.fill("learner@example.invalid");
+  await give.click();
+  await admin.getByRole("status").filter({ hasText: "Nadia Rahman now has full access to" }).waitFor();
+  await admin.getByRole("tab", { name: "Course Access 1" }).waitFor();
+  const remove = admin.getByRole("row").filter({ hasText: "learner@example.invalid" }).getByRole("button", { name: "Remove" });
+  await remove.waitFor();
+  await measure(admin, "/admin Course Access");
+  await learner.goto("/dashboard");
+  await learner.getByText("Active focus slots: 0 / 3").waitFor();
+  await fullAccess(learner).waitFor();
+  await learner.goto("/courses/pl-demo-101");
+  await fullAccess(learner).waitFor();
+  assert.equal(await locked(learner).count(), 0);
+  admin.once("dialog", dialog => dialog.accept());
+  await remove.click();
+  await admin.getByText("Nobody has full access to a single course yet.").waitFor();
+  await learner.reload();
+  await learner.getByText(/core items complete/).waitFor();
+  assert.equal(await fullAccess(learner).count(), 0);
+  assert.ok(await locked(learner).count() > 0);
+  await admin.goto("/courses");
+  await admin.getByRole("button", { name: "Open course" }).click();
+  await admin.waitForURL("**/courses/pl-demo-101");
+  await fullAccess(admin).waitFor();
+  assert.equal(await locked(admin).count(), 0);
+  await admin.goto("/dashboard");
+  await admin.getByText("You can open every course, and all lessons are unlocked.").waitFor();
+  console.log("PASS full access for one person, its removal, and admin access to every course");
+}
+
 async function run() {
   const fixture = await fixtureServer(process.env.TEST_DEV !== "1", 3182);
   const { client, secret, url } = fixture;
@@ -65,6 +108,10 @@ async function run() {
       await page.locator("main h1").first().waitFor({ timeout: 15000 });
       await page.evaluate(() => document.fonts.ready.then(() => true));
       assert.equal(new URL(page.url()).pathname, path);
+      await measure(page, path);
+    }
+
+    async function measure(page: Page, label: string) {
       for (const width of widths) {
         await page.setViewportSize({ width, height: 850 });
         const overflow = await page.evaluate(async () => {
@@ -78,9 +125,9 @@ async function run() {
               + " right=" + Math.round(el.getBoundingClientRect().right) + " scroll=" + el.scrollWidth);
           return "horizontal overflow by " + extra + " · " + offenders.join(", ");
         });
-        if (overflow) failures.push(path + " · " + width + "px · " + overflow);
+        if (overflow) failures.push(label + " · " + width + "px · " + overflow);
       }
-      console.log(path, "10 widths checked");
+      console.log(label, "10 widths checked");
     }
 
     const learner = await login("learner");
@@ -138,6 +185,7 @@ async function run() {
     console.log("PASS isolated mentor unconfigured state");
     await checkWidths(admin, "/admin");
     await checkDraftStudio(admin, learner);
+    await checkCourseAccess(admin, learner, measure);
     await checkWidths(learner, "/blog");
     await learner.getByText("+ Write Post").click();
     await learner.getByLabel("Title", { exact: true }).fill("Practice journal");

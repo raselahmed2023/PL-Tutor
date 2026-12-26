@@ -54,7 +54,7 @@ export default function LeetCodePractice({ item }: { item: WorkspaceItem }) {
     <form onSubmit={verify} className="grid gap-3 sm:grid-cols-2">
       <label>Username<input className="mt-1 block w-full rounded border border-white/15 p-2" name="username" maxLength={40} required /></label>
       <label>Problem slug<input className="mt-1 block w-full rounded border border-white/15 p-2" name="problem" value={problem} onChange={(e) => setProblem(e.target.value)} placeholder="two-sum" maxLength={180} required /></label>
-      <button className="rounded bg-emerald-900 p-2" disabled={pending}>{pending ? "Checking…" : "Check public submissions"}</button>
+      <button className="rounded bg-emerald-900 p-2 text-white" disabled={pending}>{pending ? "Checking…" : "Check public submissions"}</button>
     </form>
     <p role="status" className="mt-3">{message}</p>
   </details>;

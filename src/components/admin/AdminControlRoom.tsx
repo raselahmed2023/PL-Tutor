@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useCallback, useEffect, useState } from "react";
 import { AssignmentReviewTab } from "./AssignmentReviewTab";
 import { BlogModerationTab } from "./BlogModerationTab";
+import { CourseAccessTab } from "./CourseAccessTab";
 import { DeadLinksTab } from "./DeadLinksTab";
 import { RequestsStudioTab } from "./RequestsStudioTab";
 import { StudentAnalyticsTab } from "./StudentAnalyticsTab";
@@ -16,10 +17,11 @@ import type {
   AdminSentNotice,
   AdminStudentAnalytics,
   AdminSubmission,
+  CourseAccessGrant,
 } from "./types";
 import styles from "./admin.module.css";
 
-type AdminTabKey = "requests" | "assignments" | "dead_links" | "blogs" | "students" | "students_notices";
+type AdminTabKey = "requests" | "assignments" | "dead_links" | "blogs" | "students" | "students_notices" | "access";
 
 export function AdminControlRoom() {
   const [activeTab, setActiveTab] = useState<AdminTabKey>("requests");
@@ -31,6 +33,7 @@ export function AdminControlRoom() {
   const [studentPosts, setStudentPosts] = useState<AdminBlogPost[]>([]);
   const [studentAnalytics, setStudentAnalytics] = useState<AdminStudentAnalytics | null>(null);
   const [adminNotices, setAdminNotices] = useState<AdminSentNotice[]>([]);
+  const [access, setAccess] = useState<CourseAccessGrant[]>([]);
   const [loading, setLoading] = useState(true);
   const [notice, setNotice] = useState<{ text: string; ok: boolean } | null>(null);
 
@@ -119,6 +122,17 @@ export function AdminControlRoom() {
     }
   }, []);
 
+  const loadAccess = useCallback(async () => {
+    try {
+      const response = await fetch("/api/admin/access", { cache: "no-store" });
+      if (!response.ok) return;
+      const data = await response.json() as { access?: CourseAccessGrant[] };
+      setAccess(data.access ?? []);
+    } catch {
+      // Leave the previous snapshot in place.
+    }
+  }, []);
+
   useEffect(() => {
     let cancelled = false;
     void (async () => {
@@ -130,11 +144,12 @@ export function AdminControlRoom() {
         loadBlogs(),
         loadStudentAnalytics(),
         loadAdminNotices(),
+        loadAccess(),
       ]);
       if (!cancelled) setLoading(false);
     })();
     return () => { cancelled = true; };
-  }, [loadRequests, loadCourses, loadSubmissions, loadDeadLinks, loadBlogs, loadStudentAnalytics, loadAdminNotices]);
+  }, [loadRequests, loadCourses, loadSubmissions, loadDeadLinks, loadBlogs, loadStudentAnalytics, loadAdminNotices, loadAccess]);
 
   const tabs: Array<{ key: AdminTabKey; label: string; count: number }> = [
     {
@@ -167,6 +182,11 @@ export function AdminControlRoom() {
       label: "Students & Notices",
       count: studentAnalytics?.metrics.totalLearners ?? 0,
     },
+    {
+      key: "access",
+      label: "Course Access",
+      count: access.length,
+    },
   ];
 
   return (
@@ -177,7 +197,7 @@ export function AdminControlRoom() {
           <h1 className={styles.title}>Operations Console</h1>
           <p className={styles.subtitle}>
             Operational queues for curriculum requests, assignment approvals, video-link health, blog moderation,
-            student retention analytics, and targeted learner notices.
+            student retention analytics, targeted learner notices, and full access to single courses.
           </p>
         </div>
         <Link href="/dashboard" className={styles.backLink}>← Back to learner dashboard</Link>
@@ -255,6 +275,14 @@ export function AdminControlRoom() {
             notices={adminNotices}
             onRefreshStudents={loadStudentAnalytics}
             onRefreshNotices={loadAdminNotices}
+            onNotify={notify}
+          />
+        )}
+        {!loading && activeTab === "access" && (
+          <CourseAccessTab
+            courses={courses}
+            access={access}
+            onRefresh={async () => { await Promise.all([loadAccess(), loadStudentAnalytics()]); }}
             onNotify={notify}
           />
         )}

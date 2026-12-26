@@ -15,6 +15,9 @@ export const enrollments = pgTable("enrollments", {
   startedAt: timestamp("started_at", { withTimezone: true }).notNull().defaultNow(),
   completedAt: timestamp("completed_at", { withTimezone: true }),
   softCancelledAt: timestamp("soft_cancelled_at", { withTimezone: true }),
+  // An admin opened every lesson of this course for this person.
+  fullAccessAt: timestamp("full_access_at", { withTimezone: true }),
+  fullAccessBy: text("full_access_by").references(() => user.id, { onDelete: "set null" }),
 }, (t) => [
   uniqueIndex("enrollments_key").on(t.userId, t.courseId).where(sql`${t.softCancelledAt} is null`),
   selectedTracks.check(t.selectedTrack),

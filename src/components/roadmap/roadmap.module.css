@@ -1369,6 +1369,12 @@
 :global(html[data-theme="light"]) .facultyRole {
   color: #047857;
 }
+:global(html[data-theme="light"]) .facultyModule {
+  color: color-mix(in srgb, var(--accent) 55%, #111827);
+}
+:global(html[data-theme="light"]) .missionTitle {
+  color: #92400e;
+}
 :global(html[data-theme="light"]) .facultyFocus {
   color: #4b5563;
 }

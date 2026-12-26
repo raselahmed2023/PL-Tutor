@@ -171,6 +171,7 @@ export function LearningWorkspace({data}: {data:WorkspaceData}) {
     <div className="mb-5 flex flex-wrap items-center gap-3 text-sm text-zinc-300">
       <progress className="accent-emerald-400" aria-label="Course completion" max={core.length || 1} value={core.filter(i=>i.done).length}/>
       {core.filter(i=>i.done).length} / {core.length} core items complete
+      {data.fullAccess && <span className="rounded-full border border-emerald-900/50 bg-emerald-500/15 px-2.5 py-1 text-xs font-semibold text-emerald-300">Full access</span>}
       {data.course.hasDualTrack && !quizActive && <select className="min-w-0 max-w-full" aria-label="Learning track" value={data.enrollment.selectedTrack ?? ""} disabled={!data.canSelectTrack || busy || refreshing}
         onChange={e=>void save(path+"/track","PATCH",{selected_track:e.target.value})}>
         <option value="" disabled>{data.canSelectTrack ? "Choose track" : "Complete foundation to choose a track"}</option>

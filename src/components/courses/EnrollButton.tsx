@@ -27,6 +27,8 @@ export function EnrollButton({
 }: EnrollButtonProps) {
   const router = useRouter();
   const { data: session, isPending } = authClient.useSession();
+  // An admin has every lesson open at once, so there is nothing to enroll for.
+  const admin = (session?.user as { role?: string } | undefined)?.role === "admin";
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
 
@@ -100,7 +102,7 @@ export function EnrollButton({
         disabled={busy}
         className={`inline-flex items-center justify-center whitespace-nowrap rounded-lg border border-emerald-300/70 bg-emerald-300 px-4 py-2 text-sm font-semibold text-emerald-950 transition hover:bg-emerald-200 disabled:opacity-60 ${compact ? "px-3 py-1.5 text-xs" : ""} ${className}`}
       >
-        {busy ? "Enrolling…" : "Enroll Now"}
+        {admin ? (busy ? "Opening…" : "Open course") : busy ? "Enrolling…" : "Enroll Now"}
       </button>
       {error && (
         <span

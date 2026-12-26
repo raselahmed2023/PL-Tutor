@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { CourseCatalogGrid } from "@/components/courses/CourseCatalogGrid";
 import { getSession } from "@/server/auth-guards";
-import { listActiveEnrollments } from "@/server/enrollment-service";
+import { getCatalogState } from "@/server/enrollment-service";
 import { listPublishedCourses } from "@/server/public-courses";
 
 export const metadata: Metadata = { title: "Courses | PL Academy" };
@@ -23,9 +23,7 @@ export default async function CoursesPage({ searchParams }: PageProps<"/courses"
   }) ?? null;
 
   const session = await getSession().catch(() => null);
-  const enrolledCourseIds = session
-    ? (await listActiveEnrollments(session.user.id).catch(() => [])).map((enrollment) => enrollment.courseId)
-    : [];
+  const catalogState = await getCatalogState(session?.user).catch(() => undefined);
 
   function filterHref(value: string) {
     const search = new URLSearchParams();
@@ -36,7 +34,7 @@ export default async function CoursesPage({ searchParams }: PageProps<"/courses"
   }
 
   return (
-    <main className="mx-auto w-[min(92%,1220px)] py-12 text-zinc-100">
+    <main className="mx-auto w-[min(92%,1220px)] py-12">
       <header className="mb-8">
         <p className="font-mono text-xs uppercase tracking-[0.16em] text-emerald-300">All published courses</p>
         <h1 className="mt-2 text-4xl font-semibold tracking-tight md:text-5xl">Courses</h1>
@@ -86,7 +84,7 @@ export default async function CoursesPage({ searchParams }: PageProps<"/courses"
           The catalog is temporarily unavailable. Please try again shortly.
         </p>
       ) : (
-        <CourseCatalogGrid courses={courses} enrolledCourseIds={enrolledCourseIds} />
+        <CourseCatalogGrid courses={courses} {...catalogState} />
       )}
     </main>
   );

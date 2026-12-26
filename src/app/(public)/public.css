@@ -26,7 +26,10 @@
   border-bottom: 1px solid color-mix(in srgb, var(--chrome-line) 65%, transparent);
 }
 /* Dark text over the dark homepage picture needs a little more backing. */
-html[data-theme="light"] .public-header, .public-site:has(.verification-layout) .public-header { --bar-opacity: 78%; }
+html[data-theme="light"] .public-header { --bar-opacity: 78%; }
+/* The certificate pages keep their paper look in both themes. */
+.public-site:has(.verification-layout) .public-header { --bar-opacity: 100%; --surface-2: transparent; }
+.public-site:has(.verification-layout) .gems-pill { color: var(--chrome-accent); }
 .public-bar, .footer-columns {
   width: min(92%, var(--content-width)); margin-inline: auto;
 }

@@ -119,6 +119,15 @@ html[data-theme="light"] main :is(.border-white\/10, .border-white\/15, .border-
 html[data-theme="light"] main :is(.bg-emerald-500\/15, .bg-emerald-950\/50, .bg-emerald-950\/60, .bg-emerald-950\/70):not([data-keep-dark="true"], [data-keep-dark="true"] *) {
   background-color: var(--accent-tint);
 }
+html[data-theme="light"] main .bg-white\/10:not([data-keep-dark="true"], [data-keep-dark="true"] *) {
+  background-color: var(--border);
+}
+html[data-theme="light"] main :is(.text-amber-100, .text-amber-200, .text-amber-300, .text-amber-400):not([data-keep-dark="true"], [data-keep-dark="true"] *) {
+  color: var(--amber-ink);
+}
+html[data-theme="light"] main :is(.bg-amber-900\/20, .bg-amber-950\/20, .bg-amber-950\/40, .bg-amber-950\/50):not([data-keep-dark="true"], [data-keep-dark="true"] *) {
+  background-color: var(--amber-tint);
+}
 
 @media (prefers-reduced-motion: reduce) {
   /* A nonzero duration on every element also transitions responsive gaps and font sizes. */

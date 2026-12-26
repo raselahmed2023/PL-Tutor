@@ -53,7 +53,7 @@
 .tabBar {
   display: flex;
   flex-wrap: wrap;
-  gap: 8px;
+  gap: 6px 4px;
   margin: 20px 0 18px;
   padding-bottom: 12px;
   border-bottom: 1px solid #27272a;
@@ -62,14 +62,14 @@
 .tab {
   display: inline-flex;
   align-items: center;
-  gap: 7px;
-  padding: 9px 15px;
+  gap: 6px;
+  padding: 9px 11px;
   border: 1px solid transparent;
   border-radius: 999px;
   background: transparent;
   color: #a1a1aa;
   font: inherit;
-  font-size: 0.83rem;
+  font-size: 0.8rem;
   font-weight: 500;
   cursor: pointer;
   transition: background 0.15s ease, color 0.15s ease;
@@ -681,6 +681,10 @@
   vertical-align: middle;
 }
 
+.table .button {
+  white-space: nowrap;
+}
+
 .table tbody tr:hover {
   background: rgba(255, 255, 255, 0.025);
 }
@@ -1031,6 +1035,11 @@
 :global(html[data-theme="light"]) .courseAccordionBody {
   border-color: #e5e7eb;
 }
+/* :where keeps the coloured numbers above this rule. */
+:global(html[data-theme="light"]) :where(.table td),
+:global(html[data-theme="light"]) :is(.avgCell, .blogGroupTitle) {
+  color: #374151;
+}
 :global(html[data-theme="light"]) .tab {
   color: #4b5563;
 }
@@ -1080,11 +1089,12 @@
   border-color: #059669;
   color: #047857;
 }
+:global(html[data-theme="light"]) .input,
+:global(html[data-theme="light"]) .select,
 :global(html[data-theme="light"]) .textarea,
 :global(html[data-theme="light"]) .pre,
 :global(html[data-theme="light"]) .missionRow,
 :global(html[data-theme="light"]) .checkRow,
-:global(html[data-theme="light"]) .swapRow .input,
 :global(html[data-theme="light"]) .studio :is(input, select, textarea) {
   background: #f9fafb;
   border-color: #d1d5db;
@@ -1098,7 +1108,9 @@
   background: #fffbeb;
   color: #b45309;
 }
-:global(html[data-theme="light"]) .badgeRed {
+:global(html[data-theme="light"]) .badgeRed,
+:global(html[data-theme="light"]) .badgeRose,
+:global(html[data-theme="light"]) .buttonDanger {
   background: #fef2f2;
   color: #b91c1c;
 }
