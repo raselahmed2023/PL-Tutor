@@ -1,0 +1,66 @@
+/* The parent needs position: relative and isolation: isolate, so the marks stay behind its content. */
+.backdrop {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  overflow: hidden;
+  pointer-events: none;
+  user-select: none;
+}
+
+.mark {
+  --zoom: 1;
+  --width: calc(var(--size) * var(--zoom));
+  position: absolute;
+  left: var(--x);
+  top: var(--y);
+  color: var(--text);
+  font-size: calc(var(--width) * 1px);
+  line-height: 1;
+  white-space: nowrap;
+  opacity: 0.19;
+  transform: translate(-50%, -50%) rotate(var(--turn));
+  animation: float var(--time) ease-in-out var(--wait) infinite alternate;
+}
+
+.math { font-family: "Instrument Serif", "Cambria Math", "STIX Two Text", "Times New Roman", serif; }
+.code { font-family: ui-monospace, "Cascadia Code", Menlo, Consolas, monospace; }
+.term { font-weight: 600; letter-spacing: 0.2em; }
+.accent { color: var(--accent); opacity: 0.46; }
+
+.figure { opacity: 0.32; }
+.figure svg { display: block; width: calc(var(--width) * 1px); height: auto; }
+.figure path { stroke-width: calc(130px / var(--width)); }
+.guide { opacity: 0.45; }
+.drawn {
+  stroke: var(--accent);
+  stroke-dasharray: 1;
+  animation: draw calc(var(--time) * 1.4) ease-in-out var(--wait) infinite alternate;
+}
+
+@keyframes float {
+  to { transform: translate(-50%, calc(-50% + var(--rise))) rotate(calc(var(--turn) + 5deg)); }
+}
+
+/* After drawing, the finished line stays for a while before it goes back. */
+@keyframes draw {
+  0% { stroke-dashoffset: 1; }
+  45%, 100% { stroke-dashoffset: 0; }
+}
+
+@media (max-width: 1099px), (max-height: 639px) {
+  .mark { --zoom: 0.72; }
+}
+
+@media (max-width: 1099px) {
+  .notOnTablet { display: none; }
+}
+
+@media (max-height: 639px) {
+  .notWhenLow { display: none; }
+}
+
+@media (max-width: 767px) {
+  .mark { --width: var(--phone-size); left: var(--phone-x); top: var(--phone-y); }
+  .notOnPhone { display: none; }
+}

@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { redirect } from "next/navigation";
 import { AcademyEmblem } from "@/components/layout/AcademyEmblem";
 import { SignInButtons } from "@/components/layout/SignInButtons";
+import { SubjectBackdrop } from "@/components/layout/SubjectBackdrop";
 import { getSession } from "@/server/auth-guards";
 import { CompleteEnrollment } from "@/components/layout/CompleteEnrollment";
 import { safeReturnTo } from "@/lib/return-to";
@@ -25,7 +26,8 @@ export default async function LoginPage({ searchParams }: PageProps<"/login">) {
     "/login?" + new URLSearchParams({ next: callbackUrl, error: "1" });
 
   return (
-    <main className="grid min-h-svh place-items-center px-6 py-12">
+    <main className="relative isolate grid min-h-svh place-items-center px-6 py-12">
+      <SubjectBackdrop />
       <div className="w-full max-w-xs">
         <header className="mb-9 flex flex-col items-center gap-4">
           <AcademyEmblem className={styles.beaker} size={76} animated />
