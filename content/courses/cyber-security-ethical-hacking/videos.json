@@ -19853,11 +19853,11 @@
         "backups": [],
         "coverage": {
           "total": 7,
-          "matched": 6
+          "matched": 7
         },
         "searched": 446,
-        "checkedAt": "2026-12-22T15:55:04.544Z",
-        "rationale": "4 parts cover 6 of 7 outline points.",
+        "checkedAt": "2026-12-26T01:27:20.792Z",
+        "rationale": "7 parts cover 7 of 7 outline points.",
         "waterfall": "f82b7ffba7b51deb523e0ea94f6ef7a0cbf84f5bca2166fe0bac4081c98558cf",
         "candidates": [
           {
@@ -20249,6 +20249,141 @@
             ],
             "defaultLanguage": "en",
             "durationSeconds": 688,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 5,
+          "youtubeVideoId": "CCaJtM8JK3M",
+          "title": "What is ARTEX? AI-Powered Attacks and How to Stop Them",
+          "durationSeconds": 576,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 41,
+            "title": "What is ARTEX? AI-Powered Attacks and How to Stop Them",
+            "covers": [
+              1
+            ],
+            "videoId": "CCaJtM8JK3M",
+            "captions": false,
+            "coverage": 0.14285714285714285,
+            "evidence": {
+              "coverage": 6.428571428571428,
+              "duration": 9,
+              "language": 10,
+              "freshness": 9.951052921483255,
+              "credibility": 0,
+              "educational": 6
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCQEhlRARO5HLmHSNdgi_QIw",
+            "estimated": true,
+            "rationale": "Covers: ARTEX: how AI-driven attacks work, and how to check AI-written code.",
+            "thumbnail": "https://i.ytimg.com/vi/CCaJtM8JK3M/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-26T01:27:20.763Z",
+            "description": "",
+            "publishedAt": "2026-12-04T14:34:18Z",
+            "channelTitle": "The CISO Perspective",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              1
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 576,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 6,
+          "youtubeVideoId": "fsxoyJYo4UE",
+          "title": "Maintain excellence in code health with AI Code Assurance",
+          "durationSeconds": 2420,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 44,
+            "title": "Maintain excellence in code health with AI Code Assurance",
+            "covers": [
+              1
+            ],
+            "videoId": "fsxoyJYo4UE",
+            "captions": false,
+            "coverage": 0.2857142857142857,
+            "evidence": {
+              "coverage": 12.857142857142856,
+              "duration": 12,
+              "language": 10,
+              "freshness": 8.775543825919378,
+              "credibility": 0,
+              "educational": 0
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCS5-gTYteN9rnFd98YxYtrA",
+            "estimated": true,
+            "rationale": "Covers: ARTEX: how AI-driven attacks work, and how to check AI-written code.",
+            "thumbnail": "https://i.ytimg.com/vi/fsxoyJYo4UE/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-26T01:27:20.764Z",
+            "description": "",
+            "publishedAt": "2025-07-07T09:09:23Z",
+            "channelTitle": "Sonar",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              0,
+              1
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 2420,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 7,
+          "youtubeVideoId": "JIRfWAiTNEQ",
+          "title": "Trusting AI with Code: How Secure is AI-written code? - Mackenzie Jackson - NDC Security 2026",
+          "durationSeconds": 706,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 48,
+            "title": "Trusting AI with Code: How Secure is AI-written code? - Mackenzie Jackson - NDC Security 2026",
+            "covers": [
+              0
+            ],
+            "videoId": "JIRfWAiTNEQ",
+            "captions": false,
+            "coverage": 0.42857142857142855,
+            "evidence": {
+              "coverage": 19.285714285714285,
+              "duration": 9,
+              "language": 10,
+              "freshness": 9.478923043577458,
+              "credibility": 0,
+              "educational": 0
+            },
+            "language": "English",
+            "available": true,
+            "channelId": "UCTdw38Cw6jcm0atBPA39a0Q",
+            "estimated": true,
+            "rationale": "Covers: Security risks in AI-written code.",
+            "thumbnail": "https://i.ytimg.com/vi/JIRfWAiTNEQ/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-26T01:27:20.763Z",
+            "description": "",
+            "publishedAt": "2026-05-11T16:08:35Z",
+            "channelTitle": "NDC Conferences",
+            "privacyStatus": "public",
+            "matchedBullets": [
+              0,
+              3,
+              4
+            ],
+            "defaultLanguage": "en",
+            "durationSeconds": 706,
             "languageConfirmed": true,
             "defaultAudioLanguage": "en"
           }

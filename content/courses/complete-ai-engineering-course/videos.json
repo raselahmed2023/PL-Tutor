@@ -24735,11 +24735,11 @@
         "backups": [],
         "coverage": {
           "total": 7,
-          "matched": 5
+          "matched": 7
         },
         "searched": 929,
-        "checkedAt": "2026-12-25T17:50:09.087Z",
-        "rationale": "5 parts cover 5 of 7 outline points.",
+        "checkedAt": "2026-12-26T01:27:20.771Z",
+        "rationale": "8 parts cover 7 of 7 outline points.",
         "waterfall": "333ef9175b46f52e2b2ae0d5b46e931c28509e10f104f848b29c1c231ea799ad",
         "candidates": [
           {
@@ -25114,6 +25114,103 @@
             "durationSeconds": 1753,
             "languageConfirmed": true,
             "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 6,
+          "youtubeVideoId": "s4iiEod3CNg",
+          "title": "Conversational turn-taking in human-robot interaction | Prof. Gabriel Skantze | AI Forward Forum",
+          "durationSeconds": 2110,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Conversational turn-taking in human-robot interaction | Prof. Gabriel Skantze | AI Forward Forum",
+            "covers": [
+              1,
+              2
+            ],
+            "videoId": "s4iiEod3CNg",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCidsVd0sJyBDa_wMDPKNGGQ",
+            "rationale": "Covers: Voice Activity Projection (VAP); Turn prediction and anticipation models.",
+            "thumbnail": "https://i.ytimg.com/vi/s4iiEod3CNg/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-26T01:27:20.764Z",
+            "description": "",
+            "publishedAt": "2022-03-31T11:55:07Z",
+            "channelTitle": "AI Forward Forum",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 2110,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-GB"
+          }
+        },
+        {
+          "orderIndex": 7,
+          "youtubeVideoId": "fHz6s0YmNFo",
+          "title": "AI Dev 25 | Justin Uberti: Introduction to the OpenAI Realtime API",
+          "durationSeconds": 5278,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "AI Dev 25 | Justin Uberti: Introduction to the OpenAI Realtime API",
+            "covers": [
+              5
+            ],
+            "videoId": "fHz6s0YmNFo",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCcIXc5mJsHVYTZR1maL5l9w",
+            "rationale": "Covers: Realtime state updates.",
+            "thumbnail": "https://i.ytimg.com/vi/fHz6s0YmNFo/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-26T01:27:20.764Z",
+            "description": "",
+            "publishedAt": "2025-03-27T17:35:48Z",
+            "channelTitle": "DeepLearningAI",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 5278,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en"
+          }
+        },
+        {
+          "orderIndex": 8,
+          "youtubeVideoId": "z8Q3qLi9m78",
+          "title": "How to use Sessions & State in Google ADK - Google Agent Development Kit for Beginners (Part 5)",
+          "durationSeconds": 1050,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "How to use Sessions & State in Google ADK - Google Agent Development Kit for Beginners (Part 5)",
+            "covers": [
+              5
+            ],
+            "videoId": "z8Q3qLi9m78",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCAys-Lg76QcRNGc0dOr_bXA",
+            "rationale": "Covers: Realtime state updates.",
+            "thumbnail": "https://i.ytimg.com/vi/z8Q3qLi9m78/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-26T01:27:20.764Z",
+            "description": "",
+            "publishedAt": "2025-05-23T16:00:28Z",
+            "channelTitle": "Code with Ahsan",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 1050,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-US"
           }
         }
       ],
@@ -26577,11 +26674,11 @@
         "backups": [],
         "coverage": {
           "total": 7,
-          "matched": 6
+          "matched": 7
         },
         "searched": 6,
-        "checkedAt": "2026-12-25T17:50:09.094Z",
-        "rationale": "6 parts cover 6 of 7 outline points.",
+        "checkedAt": "2026-12-26T01:27:20.774Z",
+        "rationale": "8 parts cover 7 of 7 outline points.",
         "waterfall": "5b70378b5b5b49098401439ffc09822884b4e0347ff0cd4ea5dee13b98eb4220",
         "candidates": [
           {
@@ -26876,6 +26973,70 @@
             "durationSeconds": 1138,
             "languageConfirmed": true,
             "defaultAudioLanguage": "en-CA"
+          }
+        },
+        {
+          "orderIndex": 7,
+          "youtubeVideoId": "lfGeaQO-U_Q",
+          "title": "Build a Lead Follow-Up Voice Agent With Retell AI (Free Template)",
+          "durationSeconds": 2556,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Build a Lead Follow-Up Voice Agent With Retell AI (Free Template)",
+            "covers": [
+              3
+            ],
+            "videoId": "lfGeaQO-U_Q",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCCMoj3_WV9iL94r8cv6bB4Q",
+            "rationale": "Covers: Retry and redial policies.",
+            "thumbnail": "https://i.ytimg.com/vi/lfGeaQO-U_Q/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-26T01:27:20.764Z",
+            "description": "",
+            "publishedAt": "2026-07-10T15:00:28Z",
+            "channelTitle": "Tech Tomlet",
+            "privacyStatus": "public",
+            "defaultLanguage": "en",
+            "durationSeconds": 2556,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-US"
+          }
+        },
+        {
+          "orderIndex": 8,
+          "youtubeVideoId": "43vH_lnM7x0",
+          "title": "Retry Pattern: The Secret to Resilient Python Code",
+          "durationSeconds": 1442,
+          "youtubeStatus": "active",
+          "metadata": {
+            "score": 0,
+            "title": "Retry Pattern: The Secret to Resilient Python Code",
+            "covers": [
+              3
+            ],
+            "videoId": "43vH_lnM7x0",
+            "captions": false,
+            "coverage": 0,
+            "language": "English",
+            "available": true,
+            "channelId": "UCVhQ2NnY5Rskt6UjCUkJ_DA",
+            "rationale": "Covers: Retry and redial policies.",
+            "thumbnail": "https://i.ytimg.com/vi/43vH_lnM7x0/hqdefault.jpg",
+            "embeddable": true,
+            "verifiedAt": "2026-12-26T01:27:20.763Z",
+            "description": "",
+            "publishedAt": "2025-12-19T16:00:08Z",
+            "channelTitle": "ArjanCodes",
+            "privacyStatus": "public",
+            "defaultLanguage": "en-US",
+            "durationSeconds": 1442,
+            "languageConfirmed": true,
+            "defaultAudioLanguage": "en-US"
           }
         }
       ],

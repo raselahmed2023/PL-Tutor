@@ -4,15 +4,15 @@ The December 15 catalog held 147 modules, 124 quizzes and 513 assignments and pr
 
 |Course|Missions|Modules|Sessions|Quizzes|Repeated|New drafts|Assignments and projects|Valid rubrics|Draft issues|
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-|PL-AIE-401|6|22|76|22|21|22|31|31|557|
+|PL-AIE-401|6|22|76|22|21|22|31|31|562|
 |PL-AIML-301|4|5|9|5|4|5|8|8|86|
 |PL-AISD-402|5|15|42|15|15|15|22|22|306|
-|PL-ARA-101|6|12|90|12|12|12|97|97|426|
+|PL-ARA-101|6|12|90|12|12|12|97|97|445|
 |PL-ART-102|3|4|4|4|3|4|5|5|40|
 |PL-BI-201|2|4|8|4|0|4|11|11|76|
-|PL-CHN-101|6|12|90|12|12|12|97|97|432|
+|PL-CHN-101|6|12|90|12|12|12|97|97|458|
 |PL-CSF-101|5|6|18|6|5|6|13|13|142|
-|PL-CYB-201|14|14|52|14|5|14|23|23|396|
+|PL-CYB-201|14|14|52|14|5|14|23|23|399|
 |PL-DA-101|3|5|9|5|4|5|6|6|85|
 |PL-DEMO-101|1|2|2|2|0|1|3|3|6|
 |PL-DSA-101|3|4|8|4|4|4|6|6|57|
@@ -23,7 +23,7 @@ The December 15 catalog held 147 modules, 124 quizzes and 513 assignments and pr
 |PL-LC-201|3|6|13|6|0|6|17|17|123|
 |PL-N8N-201|3|6|24|6|6|6|10|10|186|
 |PL-PDM-201|4|7|13|7|0|7|17|17|94|
-|PL-TUR-101|6|12|90|12|12|12|97|97|453|
+|PL-TUR-101|6|12|90|12|12|12|97|97|459|
 
 ## Review findings by module and lesson
 
@@ -484,6 +484,9 @@ All courses require editorial review. The publication check recomputes the revis
 - Module 17: Voice AI Agents: Architecture, Turn-Taking, and Interruptions / Class 62: Context Truncation, VAP & Turn Prediction — confirm teaching language and approve c6t4q0tE61E
 - Module 17: Voice AI Agents: Architecture, Turn-Taking, and Interruptions / Class 62: Context Truncation, VAP & Turn Prediction — confirm teaching language and approve kxu0yL2kJgY
 - Module 17: Voice AI Agents: Architecture, Turn-Taking, and Interruptions / Class 62: Context Truncation, VAP & Turn Prediction — confirm teaching language and approve 2nHM-2I19vo
+- Module 17: Voice AI Agents: Architecture, Turn-Taking, and Interruptions / Class 62: Context Truncation, VAP & Turn Prediction — confirm teaching language and approve s4iiEod3CNg
+- Module 17: Voice AI Agents: Architecture, Turn-Taking, and Interruptions / Class 62: Context Truncation, VAP & Turn Prediction — confirm teaching language and approve fHz6s0YmNFo
+- Module 17: Voice AI Agents: Architecture, Turn-Taking, and Interruptions / Class 62: Context Truncation, VAP & Turn Prediction — confirm teaching language and approve z8Q3qLi9m78
 - Module 17: Voice AI Agents: Architecture, Turn-Taking, and Interruptions / Class 63: Full-Duplex GRPO Benchmarks & Voice Failure Modes — review teaching language, topic coverage and playlist quality.
 - Module 17: Voice AI Agents: Architecture, Turn-Taking, and Interruptions / Class 63: Full-Duplex GRPO Benchmarks & Voice Failure Modes — confirm teaching language and approve 2fxJQs_2GbI
 - Module 17: Voice AI Agents: Architecture, Turn-Taking, and Interruptions / Class 63: Full-Duplex GRPO Benchmarks & Voice Failure Modes — confirm teaching language and approve 4XqexiQSx_Y
@@ -521,6 +524,8 @@ All courses require editorial review. The publication check recomputes the revis
 - Module 18: Voice AI Agents: Latency, Audio, and Telephony / Class 67: Reliability & Warm Call Transfer — confirm teaching language and approve z6l5nyE_6-I
 - Module 18: Voice AI Agents: Latency, Audio, and Telephony / Class 67: Reliability & Warm Call Transfer — confirm teaching language and approve uinxJe-AaBU
 - Module 18: Voice AI Agents: Latency, Audio, and Telephony / Class 67: Reliability & Warm Call Transfer — confirm teaching language and approve NUmOZ3nnS7I
+- Module 18: Voice AI Agents: Latency, Audio, and Telephony / Class 67: Reliability & Warm Call Transfer — confirm teaching language and approve lfGeaQO-U_Q
+- Module 18: Voice AI Agents: Latency, Audio, and Telephony / Class 67: Reliability & Warm Call Transfer — confirm teaching language and approve 43vH_lnM7x0
 - Module 18: Voice AI Agents: Latency, Audio, and Telephony / Module 18 Quiz: Voice AI Agents — Latency, Audio, and Telephony (90% Gate) — review the draft questions and confirm their educational accuracy.
 - Module 19: Voice AI Agents: Conversation Design, Speech Models, and Production / Class 68: Voice System Prompts, Function Calling, Call State & Ending — review teaching language, topic coverage and playlist quality.
 - Module 19: Voice AI Agents: Conversation Design, Speech Models, and Production / Class 68: Voice System Prompts, Function Calling, Call State & Ending — confirm teaching language and approve j-ARPPjJtRQ
@@ -1021,6 +1026,7 @@ All courses require editorial review. The publication check recomputes the revis
 - M02 (দিন ৮–১৫): সূর্য/চন্দ্র অক্ষর, মাখারিজ, অভিবাদন ও পরিচয় / Day 08: সূর্য ও চন্দ্র অক্ষর (الشمسية والقمرية) — review teaching language, topic coverage and playlist quality.
 - M02 (দিন ৮–১৫): সূর্য/চন্দ্র অক্ষর, মাখারিজ, অভিবাদন ও পরিচয় / Day 08: সূর্য ও চন্দ্র অক্ষর (الشمسية والقمرية) — confirm teaching language and approve kPXrfJrNAvA
 - M02 (দিন ৮–১৫): সূর্য/চন্দ্র অক্ষর, মাখারিজ, অভিবাদন ও পরিচয় / Day 08: সূর্য ও চন্দ্র অক্ষর (الشمسية والقمرية) — confirm teaching language and approve vCyCaK_qpdA
+- M02 (দিন ৮–১৫): সূর্য/চন্দ্র অক্ষর, মাখারিজ, অভিবাদন ও পরিচয় / Day 08: সূর্য ও চন্দ্র অক্ষর (الشمسية والقمرية) — confirm teaching language and approve 0Mx30JjF8G4
 - M02 (দিন ৮–১৫): সূর্য/চন্দ্র অক্ষর, মাখারিজ, অভিবাদন ও পরিচয় / Day 09: জোরালো ব্যঞ্জন ও মাখারিজ উচ্চারণ — review teaching language, topic coverage and playlist quality.
 - M02 (দিন ৮–১৫): সূর্য/চন্দ্র অক্ষর, মাখারিজ, অভিবাদন ও পরিচয় / Day 09: জোরালো ব্যঞ্জন ও মাখারিজ উচ্চারণ — confirm teaching language and approve Nz7BUoOpcXA
 - M02 (দিন ৮–১৫): সূর্য/চন্দ্র অক্ষর, মাখারিজ, অভিবাদন ও পরিচয় / Day 09: জোরালো ব্যঞ্জন ও মাখারিজ উচ্চারণ — confirm teaching language and approve I1BEoHQzK8E
@@ -1045,6 +1051,7 @@ All courses require editorial review. The publication check recomputes the revis
 - M02 (দিন ৮–১৫): সূর্য/চন্দ্র অক্ষর, মাখারিজ, অভিবাদন ও পরিচয় / Day 14: স্থানীয় অভিবাদন শোনা — review teaching language, topic coverage and playlist quality.
 - M02 (দিন ৮–১৫): সূর্য/চন্দ্র অক্ষর, মাখারিজ, অভিবাদন ও পরিচয় / Day 14: স্থানীয় অভিবাদন শোনা — confirm teaching language and approve 2MqMNFgloeM
 - M02 (দিন ৮–১৫): সূর্য/চন্দ্র অক্ষর, মাখারিজ, অভিবাদন ও পরিচয় / Day 14: স্থানীয় অভিবাদন শোনা — confirm teaching language and approve lVl7zw3eE9U
+- M02 (দিন ৮–১৫): সূর্য/চন্দ্র অক্ষর, মাখারিজ, অভিবাদন ও পরিচয় / Day 14: স্থানীয় অভিবাদন শোনা — confirm teaching language and approve IJTtZmy0j0A
 - M02 (দিন ৮–১৫): সূর্য/চন্দ্র অক্ষর, মাখারিজ, অভিবাদন ও পরিচয় / Day 15: অভিবাদন ও পরিচয় রোলপ্লে — review teaching language, topic coverage and playlist quality.
 - M02 (দিন ৮–১৫): সূর্য/চন্দ্র অক্ষর, মাখারিজ, অভিবাদন ও পরিচয় / Day 15: অভিবাদন ও পরিচয় রোলপ্লে — confirm teaching language and approve hjWu9Y9oJZ4
 - M02 (দিন ৮–১৫): সূর্য/চন্দ্র অক্ষর, মাখারিজ, অভিবাদন ও পরিচয় / Day 15: অভিবাদন ও পরিচয় রোলপ্লে — confirm teaching language and approve Jv8tdRMkpDo
@@ -1053,6 +1060,8 @@ All courses require editorial review. The publication check recomputes the revis
 - M03 (দিন ১৬–২২): লিঙ্গ, একবচন/দ্বিবচন/বহুবচন, সর্বনাম ও ইদাফা / Day 16: ব্যাকরণিক লিঙ্গ: পুংলিঙ্গ ও স্ত্রীলিঙ্গ — review teaching language, topic coverage and playlist quality.
 - M03 (দিন ১৬–২২): লিঙ্গ, একবচন/দ্বিবচন/বহুবচন, সর্বনাম ও ইদাফা / Day 16: ব্যাকরণিক লিঙ্গ: পুংলিঙ্গ ও স্ত্রীলিঙ্গ — confirm teaching language and approve UT7ph2F-x1Y
 - M03 (দিন ১৬–২২): লিঙ্গ, একবচন/দ্বিবচন/বহুবচন, সর্বনাম ও ইদাফা / Day 16: ব্যাকরণিক লিঙ্গ: পুংলিঙ্গ ও স্ত্রীলিঙ্গ — confirm teaching language and approve QPgKHsb9P2c
+- M03 (দিন ১৬–২২): লিঙ্গ, একবচন/দ্বিবচন/বহুবচন, সর্বনাম ও ইদাফা / Day 16: ব্যাকরণিক লিঙ্গ: পুংলিঙ্গ ও স্ত্রীলিঙ্গ — confirm teaching language and approve pKGVTmJiqII
+- M03 (দিন ১৬–২২): লিঙ্গ, একবচন/দ্বিবচন/বহুবচন, সর্বনাম ও ইদাফা / Day 16: ব্যাকরণিক লিঙ্গ: পুংলিঙ্গ ও স্ত্রীলিঙ্গ — confirm teaching language and approve z6tIcdhFhsE
 - M03 (দিন ১৬–২২): লিঙ্গ, একবচন/দ্বিবচন/বহুবচন, সর্বনাম ও ইদাফা / Day 17: একবচন, দ্বিবচন ও বহুবচন — review teaching language, topic coverage and playlist quality.
 - M03 (দিন ১৬–২২): লিঙ্গ, একবচন/দ্বিবচন/বহুবচন, সর্বনাম ও ইদাফা / Day 17: একবচন, দ্বিবচন ও বহুবচন — confirm teaching language and approve uR4b1demKCI
 - M03 (দিন ১৬–২২): লিঙ্গ, একবচন/দ্বিবচন/বহুবচন, সর্বনাম ও ইদাফা / Day 17: একবচন, দ্বিবচন ও বহুবচন — confirm teaching language and approve R5YXDYM9JNc
@@ -1107,6 +1116,8 @@ All courses require editorial review. The publication check recomputes the revis
 - M04 (দিন ২৩–৩০): সংখ্যা, সময়, অব্যয় ও দৈনন্দিন টিকে থাকা / Day 29: দৈনন্দিন টিকে থাকার অনুরোধ — review teaching language, topic coverage and playlist quality.
 - M04 (দিন ২৩–৩০): সংখ্যা, সময়, অব্যয় ও দৈনন্দিন টিকে থাকা / Day 29: দৈনন্দিন টিকে থাকার অনুরোধ — confirm teaching language and approve SJcaJ9lfpjw
 - M04 (দিন ২৩–৩০): সংখ্যা, সময়, অব্যয় ও দৈনন্দিন টিকে থাকা / Day 29: দৈনন্দিন টিকে থাকার অনুরোধ — confirm teaching language and approve 2eIr1QQoMVs
+- M04 (দিন ২৩–৩০): সংখ্যা, সময়, অব্যয় ও দৈনন্দিন টিকে থাকা / Day 29: দৈনন্দিন টিকে থাকার অনুরোধ — confirm teaching language and approve BuAzW7NvquQ
+- M04 (দিন ২৩–৩০): সংখ্যা, সময়, অব্যয় ও দৈনন্দিন টিকে থাকা / Day 29: দৈনন্দিন টিকে থাকার অনুরোধ — confirm teaching language and approve SbWE9ni_3gU
 - M04 (দিন ২৩–৩০): সংখ্যা, সময়, অব্যয় ও দৈনন্দিন টিকে থাকা / Day 30: সুক, ক্যাফে ও ট্যাক্সি রোলপ্লে — review teaching language, topic coverage and playlist quality.
 - M04 (দিন ২৩–৩০): সংখ্যা, সময়, অব্যয় ও দৈনন্দিন টিকে থাকা / Day 30: সুক, ক্যাফে ও ট্যাক্সি রোলপ্লে — confirm teaching language and approve tks6W5I1YWk
 - M04 (দিন ২৩–৩০): সংখ্যা, সময়, অব্যয় ও দৈনন্দিন টিকে থাকা / Day 30: সুক, ক্যাফে ও ট্যাক্সি রোলপ্লে — confirm teaching language and approve 9ExwrGgKBXo
@@ -1145,6 +1156,8 @@ All courses require editorial review. The publication check recomputes the revis
 - M06 (দিন ৩৮–৪৫): বর্তমান কাল, নেতিবাচকতা ও দৈনন্দিন রুটিন / Day 38: বর্তমান কাল المضارع প্রয়োগ — review teaching language, topic coverage and playlist quality.
 - M06 (দিন ৩৮–৪৫): বর্তমান কাল, নেতিবাচকতা ও দৈনন্দিন রুটিন / Day 38: বর্তমান কাল المضارع প্রয়োগ — confirm teaching language and approve -FJuuodi9LU
 - M06 (দিন ৩৮–৪৫): বর্তমান কাল, নেতিবাচকতা ও দৈনন্দিন রুটিন / Day 38: বর্তমান কাল المضارع প্রয়োগ — confirm teaching language and approve -r408AWxXQg
+- M06 (দিন ৩৮–৪৫): বর্তমান কাল, নেতিবাচকতা ও দৈনন্দিন রুটিন / Day 38: বর্তমান কাল المضارع প্রয়োগ — confirm teaching language and approve GBcfF0qUDtM
+- M06 (দিন ৩৮–৪৫): বর্তমান কাল, নেতিবাচকতা ও দৈনন্দিন রুটিন / Day 38: বর্তমান কাল المضارع প্রয়োগ — confirm teaching language and approve lHjTjCpqH6E
 - M06 (দিন ৩৮–৪৫): বর্তমান কাল, নেতিবাচকতা ও দৈনন্দিন রুটিন / Day 39: বর্তমান কালের ব্যক্তিগত উপসর্গ — review teaching language, topic coverage and playlist quality.
 - M06 (দিন ৩৮–৪৫): বর্তমান কাল, নেতিবাচকতা ও দৈনন্দিন রুটিন / Day 39: বর্তমান কালের ব্যক্তিগত উপসর্গ — confirm teaching language and approve FvLyIxCMC4w
 - M06 (দিন ৩৮–৪৫): বর্তমান কাল, নেতিবাচকতা ও দৈনন্দিন রুটিন / Day 39: বর্তমান কালের ব্যক্তিগত উপসর্গ — confirm teaching language and approve 9pmujy6RCIk
@@ -1157,6 +1170,7 @@ All courses require editorial review. The publication check recomputes the revis
 - M06 (দিন ৩৮–৪৫): বর্তমান কাল, নেতিবাচকতা ও দৈনন্দিন রুটিন / Day 41: বর্তমান কালে দৈনন্দিন রুটিন — review teaching language, topic coverage and playlist quality.
 - M06 (দিন ৩৮–৪৫): বর্তমান কাল, নেতিবাচকতা ও দৈনন্দিন রুটিন / Day 41: বর্তমান কালে দৈনন্দিন রুটিন — confirm teaching language and approve yPD_FXZoHLI
 - M06 (দিন ৩৮–৪৫): বর্তমান কাল, নেতিবাচকতা ও দৈনন্দিন রুটিন / Day 41: বর্তমান কালে দৈনন্দিন রুটিন — confirm teaching language and approve on0UshcNNjU
+- M06 (দিন ৩৮–৪৫): বর্তমান কাল, নেতিবাচকতা ও দৈনন্দিন রুটিন / Day 41: বর্তমান কালে দৈনন্দিন রুটিন — confirm teaching language and approve 8aSHTePSN20
 - M06 (দিন ৩৮–৪৫): বর্তমান কাল, নেতিবাচকতা ও দৈনন্দিন রুটিন / Day 42: সময় ও কম্পাঙ্কের প্রকাশ — review teaching language, topic coverage and playlist quality.
 - M06 (দিন ৩৮–৪৫): বর্তমান কাল, নেতিবাচকতা ও দৈনন্দিন রুটিন / Day 42: সময় ও কম্পাঙ্কের প্রকাশ — confirm teaching language and approve 6AJwVvH601U
 - M06 (দিন ৩৮–৪৫): বর্তমান কাল, নেতিবাচকতা ও দৈনন্দিন রুটিন / Day 42: সময় ও কম্পাঙ্কের প্রকাশ — confirm teaching language and approve tyOpy8lBw7w
@@ -1164,6 +1178,7 @@ All courses require editorial review. The publication check recomputes the revis
 - M06 (দিন ৩৮–৪৫): বর্তমান কাল, নেতিবাচকতা ও দৈনন্দিন রুটিন / Day 43: Professor Tou-এর সাথে রুটিনের স্পারিং — review teaching language, topic coverage and playlist quality.
 - M06 (দিন ৩৮–৪৫): বর্তমান কাল, নেতিবাচকতা ও দৈনন্দিন রুটিন / Day 43: Professor Tou-এর সাথে রুটিনের স্পারিং — confirm teaching language and approve 1MgIeN5EvvA
 - M06 (দিন ৩৮–৪৫): বর্তমান কাল, নেতিবাচকতা ও দৈনন্দিন রুটিন / Day 43: Professor Tou-এর সাথে রুটিনের স্পারিং — confirm teaching language and approve sDfuAXt1srs
+- M06 (দিন ৩৮–৪৫): বর্তমান কাল, নেতিবাচকতা ও দৈনন্দিন রুটিন / Day 43: Professor Tou-এর সাথে রুটিনের স্পারিং — confirm teaching language and approve vtd8nV497uY
 - M06 (দিন ৩৮–৪৫): বর্তমান কাল, নেতিবাচকতা ও দৈনন্দিন রুটিন / Day 44: দৈনন্দিন রুটিন আবার বলা — review teaching language, topic coverage and playlist quality.
 - M06 (দিন ৩৮–৪৫): বর্তমান কাল, নেতিবাচকতা ও দৈনন্দিন রুটিন / Day 44: দৈনন্দিন রুটিন আবার বলা — confirm teaching language and approve acKLIgfw2ME
 - M06 (দিন ৩৮–৪৫): বর্তমান কাল, নেতিবাচকতা ও দৈনন্দিন রুটিন / Day 44: দৈনন্দিন রুটিন আবার বলা — confirm teaching language and approve ENZE1Knq3nU
@@ -1172,6 +1187,8 @@ All courses require editorial review. The publication check recomputes the revis
 - M06 (দিন ৩৮–৪৫): বর্তমান কাল, নেতিবাচকতা ও দৈনন্দিন রুটিন / Day 45: বর্তমান কাল সাবলীলতা ড্রিল — review teaching language, topic coverage and playlist quality.
 - M06 (দিন ৩৮–৪৫): বর্তমান কাল, নেতিবাচকতা ও দৈনন্দিন রুটিন / Day 45: বর্তমান কাল সাবলীলতা ড্রিল — confirm teaching language and approve zWAl6-Pn01s
 - M06 (দিন ৩৮–৪৫): বর্তমান কাল, নেতিবাচকতা ও দৈনন্দিন রুটিন / Day 45: বর্তমান কাল সাবলীলতা ড্রিল — confirm teaching language and approve EdaIUQbw5jg
+- M06 (দিন ৩৮–৪৫): বর্তমান কাল, নেতিবাচকতা ও দৈনন্দিন রুটিন / Day 45: বর্তমান কাল সাবলীলতা ড্রিল — confirm teaching language and approve I3zZwuxQWb4
+- M06 (দিন ৩৮–৪৫): বর্তমান কাল, নেতিবাচকতা ও দৈনন্দিন রুটিন / Day 45: বর্তমান কাল সাবলীলতা ড্রিল — confirm teaching language and approve Ke59gas_g1s
 - M06 (দিন ৩৮–৪৫): বর্তমান কাল, নেতিবাচকতা ও দৈনন্দিন রুটিন / Quiz 06: বর্তমান কাল, নেতিবাচকতা ও দৈনন্দিন রুটিন (৯০% গেট) — review the draft questions and confirm their educational accuracy.
 - M07 (দিন ৪৬–৫২): ভবিষ্যৎ, অনুজ্ঞা ও ভ্রমণ বুকিং / Day 46: ভবিষ্যৎ سـ / سوف — review teaching language, topic coverage and playlist quality.
 - M07 (দিন ৪৬–৫২): ভবিষ্যৎ, অনুজ্ঞা ও ভ্রমণ বুকিং / Day 46: ভবিষ্যৎ سـ / سوف — confirm teaching language and approve TtXiMPq27Z0
@@ -1184,9 +1201,12 @@ All courses require editorial review. The publication check recomputes the revis
 - M07 (দিন ৪৬–৫২): ভবিষ্যৎ, অনুজ্ঞা ও ভ্রমণ বুকিং / Day 48: অনুজ্ঞা الأمر গঠন — review teaching language, topic coverage and playlist quality.
 - M07 (দিন ৪৬–৫২): ভবিষ্যৎ, অনুজ্ঞা ও ভ্রমণ বুকিং / Day 48: অনুজ্ঞা الأمر গঠন — confirm teaching language and approve ikUoajVZKK0
 - M07 (দিন ৪৬–৫২): ভবিষ্যৎ, অনুজ্ঞা ও ভ্রমণ বুকিং / Day 48: অনুজ্ঞা الأمر গঠন — confirm teaching language and approve odaFR9s1BZM
+- M07 (দিন ৪৬–৫২): ভবিষ্যৎ, অনুজ্ঞা ও ভ্রমণ বুকিং / Day 48: অনুজ্ঞা الأمر গঠন — confirm teaching language and approve yE23Wp6-v9s
+- M07 (দিন ৪৬–৫২): ভবিষ্যৎ, অনুজ্ঞা ও ভ্রমণ বুকিং / Day 48: অনুজ্ঞা الأمر গঠন — confirm teaching language and approve CJPjaaIf1_k
 - M07 (দিন ৪৬–৫২): ভবিষ্যৎ, অনুজ্ঞা ও ভ্রমণ বুকিং / Day 49: ভদ্র আদেশ ও অনুরোধ — review teaching language, topic coverage and playlist quality.
 - M07 (দিন ৪৬–৫২): ভবিষ্যৎ, অনুজ্ঞা ও ভ্রমণ বুকিং / Day 49: ভদ্র আদেশ ও অনুরোধ — confirm teaching language and approve 2tRAr178JBU
 - M07 (দিন ৪৬–৫২): ভবিষ্যৎ, অনুজ্ঞা ও ভ্রমণ বুকিং / Day 49: ভদ্র আদেশ ও অনুরোধ — confirm teaching language and approve lYpErI7VYUU
+- M07 (দিন ৪৬–৫২): ভবিষ্যৎ, অনুজ্ঞা ও ভ্রমণ বুকিং / Day 49: ভদ্র আদেশ ও অনুরোধ — confirm teaching language and approve mDZ3y6yNyi4
 - M07 (দিন ৪৬–৫২): ভবিষ্যৎ, অনুজ্ঞা ও ভ্রমণ বুকিং / Day 50: দিকনির্দেশ ও চলাচল — review teaching language, topic coverage and playlist quality.
 - M07 (দিন ৪৬–৫২): ভবিষ্যৎ, অনুজ্ঞা ও ভ্রমণ বুকিং / Day 50: দিকনির্দেশ ও চলাচল — confirm teaching language and approve h1cZYHrG7EY
 - M07 (দিন ৪৬–৫২): ভবিষ্যৎ, অনুজ্ঞা ও ভ্রমণ বুকিং / Day 50: দিকনির্দেশ ও চলাচল — confirm teaching language and approve nCIRXhLPb7s
@@ -1212,6 +1232,8 @@ All courses require editorial review. The publication check recomputes the revis
 - M08 (দিন ৫৩–৬০): MSA বনাম কথ্য উপভাষা সেতু / Day 55: মিশরীয় উচ্চ-ব্যবহৃত phrase — review teaching language, topic coverage and playlist quality.
 - M08 (দিন ৫৩–৬০): MSA বনাম কথ্য উপভাষা সেতু / Day 55: মিশরীয় উচ্চ-ব্যবহৃত phrase — confirm teaching language and approve bEJN8rqWPAM
 - M08 (দিন ৫৩–৬০): MSA বনাম কথ্য উপভাষা সেতু / Day 55: মিশরীয় উচ্চ-ব্যবহৃত phrase — confirm teaching language and approve 7PwCt6q8gyc
+- M08 (দিন ৫৩–৬০): MSA বনাম কথ্য উপভাষা সেতু / Day 55: মিশরীয় উচ্চ-ব্যবহৃত phrase — confirm teaching language and approve W4WZZVhnjIs
+- M08 (দিন ৫৩–৬০): MSA বনাম কথ্য উপভাষা সেতু / Day 55: মিশরীয় উচ্চ-ব্যবহৃত phrase — confirm teaching language and approve 2-oRq9u6K7M
 - M08 (দিন ৫৩–৬০): MSA বনাম কথ্য উপভাষা সেতু / Day 56: উপসাগরীয় উচ্চ-ব্যবহৃত phrase — review teaching language, topic coverage and playlist quality.
 - M08 (দিন ৫৩–৬০): MSA বনাম কথ্য উপভাষা সেতু / Day 56: উপসাগরীয় উচ্চ-ব্যবহৃত phrase — confirm teaching language and approve ZVRVga4yX9U
 - M08 (দিন ৫৩–৬০): MSA বনাম কথ্য উপভাষা সেতু / Day 56: উপসাগরীয় উচ্চ-ব্যবহৃত phrase — confirm teaching language and approve 065ubkEeVis
@@ -1223,6 +1245,7 @@ All courses require editorial review. The publication check recomputes the revis
 - M08 (দিন ৫৩–৬০): MSA বনাম কথ্য উপভাষা সেতু / Day 58: কোড-সুইচিং ও ভাষার ধারা — review teaching language, topic coverage and playlist quality.
 - M08 (দিন ৫৩–৬০): MSA বনাম কথ্য উপভাষা সেতু / Day 58: কোড-সুইচিং ও ভাষার ধারা — confirm teaching language and approve dti-BkzdhfQ
 - M08 (দিন ৫৩–৬০): MSA বনাম কথ্য উপভাষা সেতু / Day 58: কোড-সুইচিং ও ভাষার ধারা — confirm teaching language and approve ZK02MmVXAaQ
+- M08 (দিন ৫৩–৬০): MSA বনাম কথ্য উপভাষা সেতু / Day 58: কোড-সুইচিং ও ভাষার ধারা — confirm teaching language and approve 7tyls4vE1lw
 - M08 (দিন ৫৩–৬০): MSA বনাম কথ্য উপভাষা সেতু / Day 59: উপভাষা বোঝাপড়ার অনুশীলন — review teaching language, topic coverage and playlist quality.
 - M08 (দিন ৫৩–৬০): MSA বনাম কথ্য উপভাষা সেতু / Day 59: উপভাষা বোঝাপড়ার অনুশীলন — confirm teaching language and approve -eHtaK7o4o0
 - M08 (দিন ৫৩–৬০): MSA বনাম কথ্য উপভাষা সেতু / Day 59: উপভাষা বোঝাপড়ার অনুশীলন — confirm teaching language and approve 3eZ9b3hq3PQ
@@ -1397,6 +1420,7 @@ All courses require editorial review. The publication check recomputes the revis
 - M12 (দিন ৮৩–৯০): স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল দূরীকরণ ও ক্যাপস্টোন / Day 87: ক্যাপস্টোনের গঠন ও মহড়া — review teaching language, topic coverage and playlist quality.
 - M12 (দিন ৮৩–৯০): স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল দূরীকরণ ও ক্যাপস্টোন / Day 87: ক্যাপস্টোনের গঠন ও মহড়া — confirm teaching language and approve z6nYlrON7Ng
 - M12 (দিন ৮৩–৯০): স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল দূরীকরণ ও ক্যাপস্টোন / Day 87: ক্যাপস্টোনের গঠন ও মহড়া — confirm teaching language and approve -2LG8dkvuvE
+- M12 (দিন ৮৩–৯০): স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল দূরীকরণ ও ক্যাপস্টোন / Day 87: ক্যাপস্টোনের গঠন ও মহড়া — confirm teaching language and approve ymSpsOEoqbE
 - M12 (দিন ৮৩–৯০): স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল দূরীকরণ ও ক্যাপস্টোন / Day 88: মক কথোপকথনের স্পিড রাউন্ড — review teaching language, topic coverage and playlist quality.
 - M12 (দিন ৮৩–৯০): স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল দূরীকরণ ও ক্যাপস্টোন / Day 88: মক কথোপকথনের স্পিড রাউন্ড — confirm teaching language and approve ObnA_4wXMco
 - M12 (দিন ৮৩–৯০): স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল দূরীকরণ ও ক্যাপস্টোন / Day 88: মক কথোপকথনের স্পিড রাউন্ড — confirm teaching language and approve 2AeUoliMeDc
@@ -1543,10 +1567,15 @@ All courses require editorial review. The publication check recomputes the revis
 - M01 (দিন ১–৭): পিনয়িন, ৪ টোন ও স্ট্রোক অর্ডার / Day 01: পিনয়িন ইনিশিয়াল ও ফাইনাল পরিচিতি — review teaching language, topic coverage and playlist quality.
 - M01 (দিন ১–৭): পিনয়িন, ৪ টোন ও স্ট্রোক অর্ডার / Day 01: পিনয়িন ইনিশিয়াল ও ফাইনাল পরিচিতি — confirm teaching language and approve 4iwv9fHUAbQ
 - M01 (দিন ১–৭): পিনয়িন, ৪ টোন ও স্ট্রোক অর্ডার / Day 01: পিনয়িন ইনিশিয়াল ও ফাইনাল পরিচিতি — confirm teaching language and approve 5pPE8-R1v3E
+- M01 (দিন ১–৭): পিনয়িন, ৪ টোন ও স্ট্রোক অর্ডার / Day 01: পিনয়িন ইনিশিয়াল ও ফাইনাল পরিচিতি — confirm teaching language and approve cjhDVf20W04
+- M01 (দিন ১–৭): পিনয়িন, ৪ টোন ও স্ট্রোক অর্ডার / Day 01: পিনয়িন ইনিশিয়াল ও ফাইনাল পরিচিতি — confirm teaching language and approve pKgFOdD9XPY
 - M01 (দিন ১–৭): পিনয়িন, ৪ টোন ও স্ট্রোক অর্ডার / Day 02: চার টোন ও নিউট্রাল টোন ড্রিল — review teaching language, topic coverage and playlist quality.
 - M01 (দিন ১–৭): পিনয়িন, ৪ টোন ও স্ট্রোক অর্ডার / Day 02: চার টোন ও নিউট্রাল টোন ড্রিল — confirm teaching language and approve Hez0ZHO-ff0
 - M01 (দিন ১–৭): পিনয়িন, ৪ টোন ও স্ট্রোক অর্ডার / Day 02: চার টোন ও নিউট্রাল টোন ড্রিল — confirm teaching language and approve 6kbdM7pQQMs
 - M01 (দিন ১–৭): পিনয়িন, ৪ টোন ও স্ট্রোক অর্ডার / Day 02: চার টোন ও নিউট্রাল টোন ড্রিল — confirm teaching language and approve 9GiSBba4qCU
+- M01 (দিন ১–৭): পিনয়িন, ৪ টোন ও স্ট্রোক অর্ডার / Day 02: চার টোন ও নিউট্রাল টোন ড্রিল — confirm teaching language and approve 1ElcjXQmFNw
+- M01 (দিন ১–৭): পিনয়িন, ৪ টোন ও স্ট্রোক অর্ডার / Day 02: চার টোন ও নিউট্রাল টোন ড্রিল — confirm teaching language and approve Q8LTM16e4Nk
+- M01 (দিন ১–৭): পিনয়িন, ৪ টোন ও স্ট্রোক অর্ডার / Day 02: চার টোন ও নিউট্রাল টোন ড্রিল — confirm teaching language and approve iNtrohDzFz8
 - M01 (দিন ১–৭): পিনয়িন, ৪ টোন ও স্ট্রোক অর্ডার / Day 03: টোন জোড়া ও টোন সান্ধি — review teaching language, topic coverage and playlist quality.
 - M01 (দিন ১–৭): পিনয়িন, ৪ টোন ও স্ট্রোক অর্ডার / Day 03: টোন জোড়া ও টোন সান্ধি — confirm teaching language and approve aJfjZUD67G8
 - M01 (দিন ১–৭): পিনয়িন, ৪ টোন ও স্ট্রোক অর্ডার / Day 03: টোন জোড়া ও টোন সান্ধি — confirm teaching language and approve TqvJqkBp2g0
@@ -1563,6 +1592,8 @@ All courses require editorial review. The publication check recomputes the revis
 - M01 (দিন ১–৭): পিনয়িন, ৪ টোন ও স্ট্রোক অর্ডার / Day 06: স্ট্রোক অর্ডার ও হাতের লেখার বেসিক — review teaching language, topic coverage and playlist quality.
 - M01 (দিন ১–৭): পিনয়িন, ৪ টোন ও স্ট্রোক অর্ডার / Day 06: স্ট্রোক অর্ডার ও হাতের লেখার বেসিক — confirm teaching language and approve AKyu_qSOjVI
 - M01 (দিন ১–৭): পিনয়িন, ৪ টোন ও স্ট্রোক অর্ডার / Day 06: স্ট্রোক অর্ডার ও হাতের লেখার বেসিক — confirm teaching language and approve owyAeRXA5JM
+- M01 (দিন ১–৭): পিনয়িন, ৪ টোন ও স্ট্রোক অর্ডার / Day 06: স্ট্রোক অর্ডার ও হাতের লেখার বেসিক — confirm teaching language and approve ogPkJ3ZWW7c
+- M01 (দিন ১–৭): পিনয়িন, ৪ টোন ও স্ট্রোক অর্ডার / Day 06: স্ট্রোক অর্ডার ও হাতের লেখার বেসিক — confirm teaching language and approve -UYKNdIoMpY
 - M01 (দিন ১–৭): পিনয়িন, ৪ টোন ও স্ট্রোক অর্ডার / Day 07: পিনয়িন ও টোন উচ্চারণ ড্রিল — review teaching language, topic coverage and playlist quality.
 - M01 (দিন ১–৭): পিনয়িন, ৪ টোন ও স্ট্রোক অর্ডার / Day 07: পিনয়িন ও টোন উচ্চারণ ড্রিল — confirm teaching language and approve HOOncE7p1l4
 - M01 (দিন ১–৭): পিনয়িন, ৪ টোন ও স্ট্রোক অর্ডার / Day 07: পিনয়িন ও টোন উচ্চারণ ড্রিল — confirm teaching language and approve kQTRx4ULKy4
@@ -1637,6 +1668,8 @@ All courses require editorial review. The publication check recomputes the revis
 - M04 (দিন ২৩–৩০): দিকনির্দেশনা, যাতায়াত, কেনাকাটা ও মোবাইল পেমেন্ট / Day 23: স্থান: 上/下/里/外/前/后/旁边 — confirm teaching language and approve gAB7uTxl2os
 - M04 (দিন ২৩–৩০): দিকনির্দেশনা, যাতায়াত, কেনাকাটা ও মোবাইল পেমেন্ট / Day 23: স্থান: 上/下/里/外/前/后/旁边 — confirm teaching language and approve B4TicU3CXkc
 - M04 (দিন ২৩–৩০): দিকনির্দেশনা, যাতায়াত, কেনাকাটা ও মোবাইল পেমেন্ট / Day 23: স্থান: 上/下/里/外/前/后/旁边 — confirm teaching language and approve ItauKR6cGgI
+- M04 (দিন ২৩–৩০): দিকনির্দেশনা, যাতায়াত, কেনাকাটা ও মোবাইল পেমেন্ট / Day 23: স্থান: 上/下/里/外/前/后/旁边 — confirm teaching language and approve yF_sMivmMKc
+- M04 (দিন ২৩–৩০): দিকনির্দেশনা, যাতায়াত, কেনাকাটা ও মোবাইল পেমেন্ট / Day 23: স্থান: 上/下/里/外/前/后/旁边 — confirm teaching language and approve EnrDBPL7zt4
 - M04 (দিন ২৩–৩০): দিকনির্দেশনা, যাতায়াত, কেনাকাটা ও মোবাইল পেমেন্ট / Day 24: দিক জিজ্ঞাসা ও দিকনির্দেশ দেওয়া — review teaching language, topic coverage and playlist quality.
 - M04 (দিন ২৩–৩০): দিকনির্দেশনা, যাতায়াত, কেনাকাটা ও মোবাইল পেমেন্ট / Day 24: দিক জিজ্ঞাসা ও দিকনির্দেশ দেওয়া — confirm teaching language and approve Wxi5Qn-47jY
 - M04 (দিন ২৩–৩০): দিকনির্দেশনা, যাতায়াত, কেনাকাটা ও মোবাইল পেমেন্ট / Day 24: দিক জিজ্ঞাসা ও দিকনির্দেশ দেওয়া — confirm teaching language and approve calv1Zn4Pw8
@@ -1664,6 +1697,8 @@ All courses require editorial review. The publication check recomputes the revis
 - M04 (দিন ২৩–৩০): দিকনির্দেশনা, যাতায়াত, কেনাকাটা ও মোবাইল পেমেন্ট / Day 30: যাতায়াত ও কেনাকাটার রোলপ্লে — review teaching language, topic coverage and playlist quality.
 - M04 (দিন ২৩–৩০): দিকনির্দেশনা, যাতায়াত, কেনাকাটা ও মোবাইল পেমেন্ট / Day 30: যাতায়াত ও কেনাকাটার রোলপ্লে — confirm teaching language and approve -azkILWhIEw
 - M04 (দিন ২৩–৩০): দিকনির্দেশনা, যাতায়াত, কেনাকাটা ও মোবাইল পেমেন্ট / Day 30: যাতায়াত ও কেনাকাটার রোলপ্লে — confirm teaching language and approve IEFPcSfGL7Q
+- M04 (দিন ২৩–৩০): দিকনির্দেশনা, যাতায়াত, কেনাকাটা ও মোবাইল পেমেন্ট / Day 30: যাতায়াত ও কেনাকাটার রোলপ্লে — confirm teaching language and approve Tpp2FfQrHZg
+- M04 (দিন ২৩–৩০): দিকনির্দেশনা, যাতায়াত, কেনাকাটা ও মোবাইল পেমেন্ট / Day 30: যাতায়াত ও কেনাকাটার রোলপ্লে — confirm teaching language and approve z8fYuFH9Y7k
 - M04 (দিন ২৩–৩০): দিকনির্দেশনা, যাতায়াত, কেনাকাটা ও মোবাইল পেমেন্ট / Quiz 04: দিকনির্দেশনা, যাতায়াত, কেনাকাটা ও মোবাইল পেমেন্ট (৯০% গেট) — review the draft questions and confirm their educational accuracy.
 - M05 (দিন ৩১–৩৭): অ্যাসপেক্ট 了, 过 ও সময়কাল / Day 31: সম্পন্ন ক্রিয়া 了 — review teaching language, topic coverage and playlist quality.
 - M05 (দিন ৩১–৩৭): অ্যাসপেক্ট 了, 过 ও সময়কাল / Day 31: সম্পন্ন ক্রিয়া 了 — confirm teaching language and approve UJ0i4PQnpho
@@ -1684,6 +1719,7 @@ All courses require editorial review. The publication check recomputes the revis
 - M05 (দিন ৩১–৩৭): অ্যাসপেক্ট 了, 过 ও সময়কাল / Day 35: সময়কাল প্রকাশ ও 多久 — review teaching language, topic coverage and playlist quality.
 - M05 (দিন ৩১–৩৭): অ্যাসপেক্ট 了, 过 ও সময়কাল / Day 35: সময়কাল প্রকাশ ও 多久 — confirm teaching language and approve 0TYldJQSipk
 - M05 (দিন ৩১–৩৭): অ্যাসপেক্ট 了, 过 ও সময়কাল / Day 35: সময়কাল প্রকাশ ও 多久 — confirm teaching language and approve dgRelCW6EYE
+- M05 (দিন ৩১–৩৭): অ্যাসপেক্ট 了, 过 ও সময়কাল / Day 35: সময়কাল প্রকাশ ও 多久 — confirm teaching language and approve wXP-n_Rdv_U
 - M05 (দিন ৩১–৩৭): অ্যাসপেক্ট 了, 过 ও সময়কাল / Day 36: অতীত অভিজ্ঞতা নিয়ে কথা বলা — review teaching language, topic coverage and playlist quality.
 - M05 (দিন ৩১–৩৭): অ্যাসপেক্ট 了, 过 ও সময়কাল / Day 36: অতীত অভিজ্ঞতা নিয়ে কথা বলা — confirm teaching language and approve ynjZYTK28HI
 - M05 (দিন ৩১–৩৭): অ্যাসপেক্ট 了, 过 ও সময়কাল / Day 36: অতীত অভিজ্ঞতা নিয়ে কথা বলা — confirm teaching language and approve JK8nXWkBwbM
@@ -1697,6 +1733,8 @@ All courses require editorial review. The publication check recomputes the revis
 - M06 (দিন ৩৮–৪৫): 的 মডিফায়ার, বর্ণনা ও ডাক্তার দেখানো / Day 38: 的 মডিফায়ার ও অধিকার — confirm teaching language and approve aQ7EPnd4m2w
 - M06 (দিন ৩৮–৪৫): 的 মডিফায়ার, বর্ণনা ও ডাক্তার দেখানো / Day 38: 的 মডিফায়ার ও অধিকার — confirm teaching language and approve sEveOgJn7JA
 - M06 (দিন ৩৮–৪৫): 的 মডিফায়ার, বর্ণনা ও ডাক্তার দেখানো / Day 38: 的 মডিফায়ার ও অধিকার — confirm teaching language and approve eRU8OhH4kbE
+- M06 (দিন ৩৮–৪৫): 的 মডিফায়ার, বর্ণনা ও ডাক্তার দেখানো / Day 38: 的 মডিফায়ার ও অধিকার — confirm teaching language and approve OH0XxOOji4s
+- M06 (দিন ৩৮–৪৫): 的 মডিফায়ার, বর্ণনা ও ডাক্তার দেখানো / Day 38: 的 মডিফায়ার ও অধিকার — confirm teaching language and approve V9jX3VYAIco
 - M06 (দিন ৩৮–৪৫): 的 মডিফায়ার, বর্ণনা ও ডাক্তার দেখানো / Day 39: মানুষের চেহারা ও ব্যক্তিত্ব বর্ণনা — review teaching language, topic coverage and playlist quality.
 - M06 (দিন ৩৮–৪৫): 的 মডিফায়ার, বর্ণনা ও ডাক্তার দেখানো / Day 39: মানুষের চেহারা ও ব্যক্তিত্ব বর্ণনা — confirm teaching language and approve AWV7_-wZ3EY
 - M06 (দিন ৩৮–৪৫): 的 মডিফায়ার, বর্ণনা ও ডাক্তার দেখানো / Day 39: মানুষের চেহারা ও ব্যক্তিত্ব বর্ণনা — confirm teaching language and approve RZVSZhKngvI
@@ -1721,6 +1759,8 @@ All courses require editorial review. The publication check recomputes the revis
 - M06 (দিন ৩৮–৪৫): 的 মডিফায়ার, বর্ণনা ও ডাক্তার দেখানো / Day 44: অতীত স্বাস্থ্য ভিজিট আবার বলা — review teaching language, topic coverage and playlist quality.
 - M06 (দিন ৩৮–৪৫): 的 মডিফায়ার, বর্ণনা ও ডাক্তার দেখানো / Day 44: অতীত স্বাস্থ্য ভিজিট আবার বলা — confirm teaching language and approve CKyZmPTE5Do
 - M06 (দিন ৩৮–৪৫): 的 মডিফায়ার, বর্ণনা ও ডাক্তার দেখানো / Day 44: অতীত স্বাস্থ্য ভিজিট আবার বলা — confirm teaching language and approve o44tIy8fcCE
+- M06 (দিন ৩৮–৪৫): 的 মডিফায়ার, বর্ণনা ও ডাক্তার দেখানো / Day 44: অতীত স্বাস্থ্য ভিজিট আবার বলা — confirm teaching language and approve rTou0bU411o
+- M06 (দিন ৩৮–৪৫): 的 মডিফায়ার, বর্ণনা ও ডাক্তার দেখানো / Day 44: অতীত স্বাস্থ্য ভিজিট আবার বলা — confirm teaching language and approve 5VyCgNqOyxE
 - M06 (দিন ৩৮–৪৫): 的 মডিফায়ার, বর্ণনা ও ডাক্তার দেখানো / Day 45: বর্ণনা ও স্বাস্থ্য রোলপ্লে — review teaching language, topic coverage and playlist quality.
 - M06 (দিন ৩৮–৪৫): 的 মডিফায়ার, বর্ণনা ও ডাক্তার দেখানো / Day 45: বর্ণনা ও স্বাস্থ্য রোলপ্লে — confirm teaching language and approve JjiJu5KjZ_4
 - M06 (দিন ৩৮–৪৫): 的 মডিফায়ার, বর্ণনা ও ডাক্তার দেখানো / Day 45: বর্ণনা ও স্বাস্থ্য রোলপ্লে — confirm teaching language and approve wWgkxn3PPrU
@@ -1734,10 +1774,14 @@ All courses require editorial review. The publication check recomputes the revis
 - M07 (দিন ৪৬–৫২): কমপ্লিমেন্ট ও মোডাল ক্রিয়া / Day 47: ডিরেকশনাল কমপ্লিমেন্ট 来/去/上/下 — confirm teaching language and approve Kyr0L8JZQao
 - M07 (দিন ৪৬–৫২): কমপ্লিমেন্ট ও মোডাল ক্রিয়া / Day 47: ডিরেকশনাল কমপ্লিমেন্ট 来/去/上/下 — confirm teaching language and approve hAx7rv3aGRE
 - M07 (দিন ৪৬–৫২): কমপ্লিমেন্ট ও মোডাল ক্রিয়া / Day 47: ডিরেকশনাল কমপ্লিমেন্ট 来/去/上/下 — confirm teaching language and approve 9HSVZKIbn5Y
+- M07 (দিন ৪৬–৫২): কমপ্লিমেন্ট ও মোডাল ক্রিয়া / Day 47: ডিরেকশনাল কমপ্লিমেন্ট 来/去/上/下 — confirm teaching language and approve U6Shead8n0I
+- M07 (দিন ৪৬–৫২): কমপ্লিমেন্ট ও মোডাল ক্রিয়া / Day 47: ডিরেকশনাল কমপ্লিমেন্ট 来/去/上/下 — confirm teaching language and approve EWAbGU3CB0M
+- M07 (দিন ৪৬–৫২): কমপ্লিমেন্ট ও মোডাল ক্রিয়া / Day 47: ডিরেকশনাল কমপ্লিমেন্ট 来/去/上/下 — confirm teaching language and approve sMG8gdUIwaI
 - M07 (দিন ৪৬–৫২): কমপ্লিমেন্ট ও মোডাল ক্রিয়া / Day 48: পটেনশিয়াল কমপ্লিমেন্ট 得/不 — review teaching language, topic coverage and playlist quality.
 - M07 (দিন ৪৬–৫২): কমপ্লিমেন্ট ও মোডাল ক্রিয়া / Day 48: পটেনশিয়াল কমপ্লিমেন্ট 得/不 — confirm teaching language and approve IZrysoLuilQ
 - M07 (দিন ৪৬–৫২): কমপ্লিমেন্ট ও মোডাল ক্রিয়া / Day 48: পটেনশিয়াল কমপ্লিমেন্ট 得/不 — confirm teaching language and approve oGQO1IkOVxQ
 - M07 (দিন ৪৬–৫২): কমপ্লিমেন্ট ও মোডাল ক্রিয়া / Day 48: পটেনশিয়াল কমপ্লিমেন্ট 得/不 — confirm teaching language and approve 2RsLdsVY-JI
+- M07 (দিন ৪৬–৫২): কমপ্লিমেন্ট ও মোডাল ক্রিয়া / Day 48: পটেনশিয়াল কমপ্লিমেন্ট 得/不 — confirm teaching language and approve g2kiiYJ2tOE
 - M07 (দিন ৪৬–৫২): কমপ্লিমেন্ট ও মোডাল ক্রিয়া / Day 49: মোডাল ক্রিয়া 会, 能, 可以 — review teaching language, topic coverage and playlist quality.
 - M07 (দিন ৪৬–৫২): কমপ্লিমেন্ট ও মোডাল ক্রিয়া / Day 49: মোডাল ক্রিয়া 会, 能, 可以 — confirm teaching language and approve wqOS8FTxpFs
 - M07 (দিন ৪৬–৫২): কমপ্লিমেন্ট ও মোডাল ক্রিয়া / Day 49: মোডাল ক্রিয়া 会, 能, 可以 — confirm teaching language and approve twmLX_CX9iM
@@ -1764,6 +1808,8 @@ All courses require editorial review. The publication check recomputes the revis
 - M08 (দিন ৫৩–৬০): তুলনা, সংযোগ শব্দ ও মতামত / Day 54: নেতিবাচক তুলনা 没有 — review teaching language, topic coverage and playlist quality.
 - M08 (দিন ৫৩–৬০): তুলনা, সংযোগ শব্দ ও মতামত / Day 54: নেতিবাচক তুলনা 没有 — confirm teaching language and approve urj4ZjerieQ
 - M08 (দিন ৫৩–৬০): তুলনা, সংযোগ শব্দ ও মতামত / Day 54: নেতিবাচক তুলনা 没有 — confirm teaching language and approve M9kYM8CE0BI
+- M08 (দিন ৫৩–৬০): তুলনা, সংযোগ শব্দ ও মতামত / Day 54: নেতিবাচক তুলনা 没有 — confirm teaching language and approve g1336RslVv8
+- M08 (দিন ৫৩–৬০): তুলনা, সংযোগ শব্দ ও মতামত / Day 54: নেতিবাচক তুলনা 没有 — confirm teaching language and approve izW28xBzf08
 - M08 (দিন ৫৩–৬০): তুলনা, সংযোগ শব্দ ও মতামত / Day 55: সমানতা 一样 ও 不如 — review teaching language, topic coverage and playlist quality.
 - M08 (দিন ৫৩–৬০): তুলনা, সংযোগ শব্দ ও মতামত / Day 55: সমানতা 一样 ও 不如 — confirm teaching language and approve oK3ycuBEyNg
 - M08 (দিন ৫৩–৬০): তুলনা, সংযোগ শব্দ ও মতামত / Day 55: সমানতা 一样 ও 不如 — confirm teaching language and approve SpNOwk6DGps
@@ -1807,9 +1853,13 @@ All courses require editorial review. The publication check recomputes the revis
 - M09 (দিন ৬১–৬৭): 把, 被 ও ধারাবাহিক সংযোগ শব্দ / Day 63: প্যাসিভ 被 গঠন — review teaching language, topic coverage and playlist quality.
 - M09 (দিন ৬১–৬৭): 把, 被 ও ধারাবাহিক সংযোগ শব্দ / Day 63: প্যাসিভ 被 গঠন — confirm teaching language and approve 5VzCDfUbFsw
 - M09 (দিন ৬১–৬৭): 把, 被 ও ধারাবাহিক সংযোগ শব্দ / Day 63: প্যাসিভ 被 গঠন — confirm teaching language and approve rG3bkzTTvjs
+- M09 (দিন ৬১–৬৭): 把, 被 ও ধারাবাহিক সংযোগ শব্দ / Day 63: প্যাসিভ 被 গঠন — confirm teaching language and approve SQUTQHW3ToA
+- M09 (দিন ৬১–৬৭): 把, 被 ও ধারাবাহিক সংযোগ শব্দ / Day 63: প্যাসিভ 被 গঠন — confirm teaching language and approve D259UTSparM
 - M09 (দিন ৬১–৬৭): 把, 被 ও ধারাবাহিক সংযোগ শব্দ / Day 64: বর্ণনায় 被-এর ব্যবহার — review teaching language, topic coverage and playlist quality.
 - M09 (দিন ৬১–৬৭): 把, 被 ও ধারাবাহিক সংযোগ শব্দ / Day 64: বর্ণনায় 被-এর ব্যবহার — confirm teaching language and approve UnQseY_lnxo
 - M09 (দিন ৬১–৬৭): 把, 被 ও ধারাবাহিক সংযোগ শব্দ / Day 64: বর্ণনায় 被-এর ব্যবহার — confirm teaching language and approve utF5ec4VxSU
+- M09 (দিন ৬১–৬৭): 把, 被 ও ধারাবাহিক সংযোগ শব্দ / Day 64: বর্ণনায় 被-এর ব্যবহার — confirm teaching language and approve oMo4oPeQogU
+- M09 (দিন ৬১–৬৭): 把, 被 ও ধারাবাহিক সংযোগ শব্দ / Day 64: বর্ণনায় 被-এর ব্যবহার — confirm teaching language and approve Spqr3oZ6qq8
 - M09 (দিন ৬১–৬৭): 把, 被 ও ধারাবাহিক সংযোগ শব্দ / Day 65: ধারাবাহিক সংযোগ 先/然后/再/最后 — review teaching language, topic coverage and playlist quality.
 - M09 (দিন ৬১–৬৭): 把, 被 ও ধারাবাহিক সংযোগ শব্দ / Day 65: ধারাবাহিক সংযোগ 先/然后/再/最后 — confirm teaching language and approve Y08MYLjZ2cQ
 - M09 (দিন ৬১–৬৭): 把, 被 ও ধারাবাহিক সংযোগ শব্দ / Day 65: ধারাবাহিক সংযোগ 先/然后/再/最后 — confirm teaching language and approve SP1a6BhfQUM
@@ -2466,6 +2516,9 @@ All courses require editorial review. The publication check recomputes the revis
 - AI and Agentic AI Security / Class 46: ARTEX and AI-Written Code — confirm teaching language and approve _7-xBwEP8Sw
 - AI and Agentic AI Security / Class 46: ARTEX and AI-Written Code — confirm teaching language and approve otF2zoef_b4
 - AI and Agentic AI Security / Class 46: ARTEX and AI-Written Code — confirm teaching language and approve X0UI0O8YzJM
+- AI and Agentic AI Security / Class 46: ARTEX and AI-Written Code — confirm teaching language and approve CCaJtM8JK3M
+- AI and Agentic AI Security / Class 46: ARTEX and AI-Written Code — confirm teaching language and approve fsxoyJYo4UE
+- AI and Agentic AI Security / Class 46: ARTEX and AI-Written Code — confirm teaching language and approve JIRfWAiTNEQ
 - AI and Agentic AI Security / AI and Agentic AI Security checkpoint — review the draft questions and confirm their educational accuracy.
 - GRC, Frameworks and Career Prep / Class 47: Frameworks — review teaching language, topic coverage and playlist quality.
 - GRC, Frameworks and Career Prep / Class 47: Frameworks — confirm teaching language and approve fHquHXsQ7cQ
@@ -4088,6 +4141,8 @@ All courses require editorial review. The publication check recomputes the revis
 - M04 (দিন ২৩–৩০): অধিকারসূচক প্রত্যয়, পরিবার, বাসা ও দিকনির্দেশনা / Day 25: পরিবারের শব্দ ও সম্পর্ক — confirm teaching language and approve EHW21AZ3234
 - M04 (দিন ২৩–৩০): অধিকারসূচক প্রত্যয়, পরিবার, বাসা ও দিকনির্দেশনা / Day 25: পরিবারের শব্দ ও সম্পর্ক — confirm teaching language and approve HEajLN9a5OU
 - M04 (দিন ২৩–৩০): অধিকারসূচক প্রত্যয়, পরিবার, বাসা ও দিকনির্দেশনা / Day 25: পরিবারের শব্দ ও সম্পর্ক — confirm teaching language and approve rQeSGPaIb2s
+- M04 (দিন ২৩–৩০): অধিকারসূচক প্রত্যয়, পরিবার, বাসা ও দিকনির্দেশনা / Day 25: পরিবারের শব্দ ও সম্পর্ক — confirm teaching language and approve VL1fb4UgW5c
+- M04 (দিন ২৩–৩০): অধিকারসূচক প্রত্যয়, পরিবার, বাসা ও দিকনির্দেশনা / Day 25: পরিবারের শব্দ ও সম্পর্ক — confirm teaching language and approve dT5V6Vofs9Y
 - M04 (দিন ২৩–৩০): অধিকারসূচক প্রত্যয়, পরিবার, বাসা ও দিকনির্দেশনা / Day 26: বাসা, ঘর ও আসবাবের বর্ণনা — review teaching language, topic coverage and playlist quality.
 - M04 (দিন ২৩–৩০): অধিকারসূচক প্রত্যয়, পরিবার, বাসা ও দিকনির্দেশনা / Day 26: বাসা, ঘর ও আসবাবের বর্ণনা — confirm teaching language and approve JoZRmXrkm3k
 - M04 (দিন ২৩–৩০): অধিকারসূচক প্রত্যয়, পরিবার, বাসা ও দিকনির্দেশনা / Day 26: বাসা, ঘর ও আসবাবের বর্ণনা — confirm teaching language and approve IwTM9APfYaU
@@ -4412,11 +4467,15 @@ All courses require editorial review. The publication check recomputes the revis
 - M12 (দিন ৮৩–৯০): স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল বিশ্লেষণ ও ক্যাপস্টোন / Day 87: ক্যাপস্টোনের গঠন ও বিষয় নির্বাচন — confirm teaching language and approve 6lFaPTe0HMk
 - M12 (দিন ৮৩–৯০): স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল বিশ্লেষণ ও ক্যাপস্টোন / Day 87: ক্যাপস্টোনের গঠন ও বিষয় নির্বাচন — confirm teaching language and approve WFTzqS5MYgg
 - M12 (দিন ৮৩–৯০): স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল বিশ্লেষণ ও ক্যাপস্টোন / Day 87: ক্যাপস্টোনের গঠন ও বিষয় নির্বাচন — confirm teaching language and approve MvDlpe7voek
+- M12 (দিন ৮৩–৯০): স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল বিশ্লেষণ ও ক্যাপস্টোন / Day 87: ক্যাপস্টোনের গঠন ও বিষয় নির্বাচন — confirm teaching language and approve 8THR_vQHfZo
+- M12 (দিন ৮৩–৯০): স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল বিশ্লেষণ ও ক্যাপস্টোন / Day 87: ক্যাপস্টোনের গঠন ও বিষয় নির্বাচন — confirm teaching language and approve WsrgaZ6EbyI
 - M12 (দিন ৮৩–৯০): স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল বিশ্লেষণ ও ক্যাপস্টোন / Day 88: ফিডব্যাকসহ ক্যাপস্টোন মহড়া — review teaching language, topic coverage and playlist quality.
 - M12 (দিন ৮৩–৯০): স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল বিশ্লেষণ ও ক্যাপস্টোন / Day 88: ফিডব্যাকসহ ক্যাপস্টোন মহড়া — confirm teaching language and approve 4Z7Yw_8ToJQ
 - M12 (দিন ৮৩–৯০): স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল বিশ্লেষণ ও ক্যাপস্টোন / Day 88: ফিডব্যাকসহ ক্যাপস্টোন মহড়া — confirm teaching language and approve iYP6gQtihvI
 - M12 (দিন ৮৩–৯০): স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল বিশ্লেষণ ও ক্যাপস্টোন / Day 88: ফিডব্যাকসহ ক্যাপস্টোন মহড়া — confirm teaching language and approve _36hkqvfNMY
 - M12 (দিন ৮৩–৯০): স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল বিশ্লেষণ ও ক্যাপস্টোন / Day 88: ফিডব্যাকসহ ক্যাপস্টোন মহড়া — confirm teaching language and approve 4tE-dVXRdT0
+- M12 (দিন ৮৩–৯০): স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল বিশ্লেষণ ও ক্যাপস্টোন / Day 88: ফিডব্যাকসহ ক্যাপস্টোন মহড়া — confirm teaching language and approve 3VW0U_lUpyY
+- M12 (দিন ৮৩–৯০): স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল বিশ্লেষণ ও ক্যাপস্টোন / Day 88: ফিডব্যাকসহ ক্যাপস্টোন মহড়া — confirm teaching language and approve _9bOgcBNaeU
 - M12 (দিন ৮৩–৯০): স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল বিশ্লেষণ ও ক্যাপস্টোন / Day 89: মক কথোপকথনের স্পিড রাউন্ড — review teaching language, topic coverage and playlist quality.
 - M12 (দিন ৮৩–৯০): স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল বিশ্লেষণ ও ক্যাপস্টোন / Day 89: মক কথোপকথনের স্পিড রাউন্ড — confirm teaching language and approve nLKPUpK3vI0
 - M12 (দিন ৮৩–৯০): স্বতঃস্ফূর্ত প্রশ্নোত্তর, ভুল বিশ্লেষণ ও ক্যাপস্টোন / Day 89: মক কথোপকথনের স্পিড রাউন্ড — confirm teaching language and approve rFFkkShiAa0
